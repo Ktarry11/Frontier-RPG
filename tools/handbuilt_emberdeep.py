@@ -1,253 +1,118 @@
 """
-Hand-built The Emberdeep (170x180): inside the volcano. SEVEN BOSSES, island hopping.
+Hand-built The Emberdeep, 55-58: inside the volcano. SEVEN BOSSES, island hopping. Rebuilt 22 Dec 2026 (Kyle: "make them more unique or
+beautiful etc. Make them memorable when possible", "keep in mind movement when possible") on the shape he settled in November: "can we keep it
+volcano shaped? ... I still want islands. Don't forget you enter from the NORTH and go south", and "There is not enough landmass and too much
+lava!" So it's still one round caldera, the islands are where they were, and they're bigger. The causeways were three tiles wide and they're
+seven now, with a crust either side you can walk on. It had one prop in it. Every island's made of something different now.
 
-Kyle, 10 Nov: the volcano dungeon is "almost like 'island hopping' style", the islands are
-"platforms in a lava lake", and - after two wrong turns - "can we keep it volcano shaped? ...
-I still want islands. Don't forget you enter from the NORTH and go south."
-
-=========================================================================================
-THE THREE THINGS THIS MAP IS, AND THE TWO WAYS I GOT THEM WRONG
-=========================================================================================
-
-1. IT IS VOLCANO SHAPED. The playable space is a ROUND CALDERA - one circular lava lake with
-   solid rock outside it. An earlier build made it a rectangle cut by a grid of lava rivers,
-   which gave plenty of land and looked like a circuit board. A volcano's inside is a bowl.
-
-2. IT IS ISLANDS, and they are BIG. Kyle on the first attempt: "There is not enough landmass
-   and too much lava!" The islands here are 24-44 tiles across, which is room to actually fight
-   a 55-58 boss on rather than the rafts the first build had. The lava between them is what
-   makes each one a commitment; the lava is not the floor.
-
-3. YOU ENTER FROM THE NORTH AND GO SOUTH. The door is cut into the volcano's north face (see
-   handbuilt_ashen_reach), so the entrance platform is at the TOP of this map and the Caldera
-   Floor - the last fight, and the biggest island - is at the BOTTOM.
+What you remember: there's a ferry. Somebody ran a boat across a lake of lava, and the landing's still there, with the bell and the board with
+the sailings up on it, and the boat's tied up at it burnt down to the waterline.
 
 THE CHAIN, north to south:
 
-    north door -> 1 Cinderhound -> 2 Thrass -> 4 The Serpent -> 5 Ysmel -> 7 The Caldera
-                               \\-> 3 Vok    ->/        \\-> 6 The Mountain's Heart (optional)
+    north door -> 1 Cinderhound -> 2 Thrass (west)  -> 4 The Serpent -> 5 Ysmel -> 7 The Caldera
+                               \\-> 3 Vok (east)    ->/        \\-> 6 The Mountain's Heart (optional)
 
-Island 1 forks west and east, and the two sides rejoin at the Coil - so the first half can be
-run in either order, and both halves have to be cleared to get south.
+EVERY BOSS TEACHES SOMETHING (combat/encounters/batch4.py): the alpha that a long fight's a lost one, Thrass a healing check with a clock, Vok
+armour and dodge together, the Serpent when to stop hitting, Ysmel your weakest resistance, and at the end the volcano gets up.
 
-The lava is REAL collision - b.lobes(base="lava"), the same call Taragaman's lake in Ragefire
-Chasm uses - so the causeways are the only floor between islands. NOTE that
-b.corridor(base="lava") does NOT block: it carves walkable floor and merely tags it, which is
-how an earlier build ended up with lava rivers that painted perfectly and stopped nothing.
-
-EVERY BOSS TEACHES SOMETHING, and after Khaz Varun taught the stats separately this is where
-they get asked for together:
-    1 Pack-Alpha Cinderhound  stacks a buff every hit  -> a long fight is a lost fight
-    2 Thrass                  all_enemies on a cycle   -> a healing check with a clock
-    3 Basalt Guardian Vok     armour AND dodge         -> expertise AND armour penetration
-    4 The Molten Serpent      damage becomes its shield while submerged -> stop attacking
-    5 Flame Oracle Ysmel      flattens resistances to your weakest, rolls maximum
-    7 The Caldera             the volcano itself gets up
-
-HARD CONTRACTS (world/portal_manager.py)
-  (85, 6) <-> The Ashen Reach (115, 132)   the door in the volcano's NORTH face
+HARD CONTRACTS (world/portal_manager.py): (85, 6) <-> The Ashen Reach (115, 132), the door in the volcano's north face. The Firstborn Ember
+stands at (113, 140) on heroic (data/dungeons/heroic_only_bosses.json). THE BUILDING is tools/cave_kit.py; the lake is one of its solid floors.
 """
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
+from tools.cave_kit import CaveKit, lobes, rect, room
 
+NAME, PARENT = "The Emberdeep", "The Ashen Reach"
 BAKED = "assets/tiles/emberdeep/baked"
-W, H = 170, 180
-#: NORTH. The door is on the volcano's north face, so the run starts at the top and descends.
-PORTAL = (85, 6)
+CS, ST, TM = "caves/seamless/", "stonetalon/materials/st_", "tempest/materials/"
 
-#: The caldera: one round bowl of lava with solid rock outside it. This is the "volcano shaped"
-#: requirement, and it is a single ellipse on purpose - no rivers, no grid, no cleverness.
-CALDERA = (85, 96, 80, 82)
-
-#: (name, [lobes], required). BIG islands. Shapes vary so no two fights feel the same, but every
-#: one is a readable blob or ridge rather than a pattern.
+_SPIKE = [("lava_spikes", 4), ("rf_obsidian_spikes", 4), ("rf_lava_stalagmite", 4)]
+#: name: (lobes, what it's made of, what's round the edge)
 ISLANDS = {
-    "The Landing Shelf":    [(85, 36, 22, 16), (68, 30, 10, 8), (102, 30, 10, 8)],
-    "Thrass's Steam":       [(42, 64, 20, 16), (58, 54, 11, 9)],        # west
-    "The Basalt Shelf":     [(128, 66, 21, 17), (112, 56, 11, 9)],      # east
-    "The Serpent's Coil":   [(72, 100, 26, 14), (48, 96, 13, 11),
-                             (96, 104, 13, 11)],                        # a long ridge, mid-map
-    "The Oracle's Ring":    [(128, 126, 22, 18)],                       # south-east, lava heart
-    "The Mountain's Heart": [(34, 128, 17, 14)],                        # south-west, optional
-    "The Caldera Floor":    [(85, 156, 28, 18), (60, 144, 13, 11),
-                             (110, 144, 13, 11)],                       # the arena, at the bottom
+    "The Landing Shelf": (((85, 36, 24, 17), (66, 30, 12, 9), (104, 30, 12, 9)), "basalt", [("rf_obsidian_spikes", 4), ("st_obsidian_boulder", 3), ("rf_lava_stalagmite", 3)]),
+    "Thrass's Steam": (((42, 64, 22, 17), (58, 54, 12, 10)), "steam", [("st_steam_vents", 4), ("st_fumarole", 5), ("rf_steam_vent", 3)]),
+    "The Basalt Shelf": (((128, 66, 23, 18), (112, 56, 12, 10)), "column", [("rf_fallen_pillar", 4), ("st_obsidian_boulder", 4), ("rf_golem_husk", 3)]),
+    "The Serpent's Coil": (((72, 100, 27, 15), (48, 96, 14, 12), (96, 104, 14, 12)), "glass", [("rf_obsidian_spikes", 5), ("st_obsidian_boulder", 4)]),
+    "The Oracle's Ring": (((128, 126, 24, 20),), "ash", [("rf_brazier", 3), ("rf_skull_spears", 4), ("rf_fallen_pillar", 4)]),
+    "The Mountain's Heart": (((31, 125, 17, 14),), "cinder", [("st_cinder_cone", 5), ("rf_lava_stalagmite", 4), ("lava_spikes", 5)]),
+    "The Caldera Floor": (((85, 156, 30, 19), (66, 149, 13, 10), (107, 149, 13, 10)), "heart", _SPIKE),
 }
-#: The hole in the Oracle's Ring, painted back to lava AFTER its island. You cannot cross it,
-#: only go round, and Ysmel stands on the near arc.
-RING_HOLE = (128, 130, 10, 8)
+STEPPING = {"_step_a": (28, 38, 8, 7), "_step_b": (144, 36, 8, 7), "_step_c": (20, 92, 8, 7), "_step_d": (152, 98, 8, 7), "_step_e": (86, 123, 7, 5)}
+ROADS = [([(85, 8), (85, 36)], 9), ([(85, 36), (62, 48), (42, 64)], 7), ([(85, 36), (108, 48), (128, 66)], 7), ([(42, 64), (48, 82), (50, 96)], 7), ([(128, 66), (118, 86), (98, 104)], 7), ([(96, 104), (112, 114), (120, 114)], 7),
+         ([(48, 96), (40, 112), (31, 125)], 7), ([(134, 138), (124, 146), (108, 150)], 8), ([(66, 32), (46, 36), (28, 38)], 5), ([(104, 32), (126, 34), (144, 36)], 5), ([(38, 68), (26, 80), (20, 92)], 5), ([(134, 70), (146, 84), (152, 98)], 5),
+         ([(74, 104), (80, 114), (86, 123)], 5)]
+_all = [e for v in ISLANDS.values() for e in v[0]] + list(STEPPING.values())
+_shore = lobes(*[(cx, cy, rx + 2.6, ry + 2.4) for cx, cy, rx, ry in _all])
+#: rocks standing out of the lake, where nobody can get to them
+_reefs = [(n, x, y, h, "wall") for n, x, y, h in (
+    ("lava_spikes", 85, 72, 7), ("st_cinder_cone", 96, 80, 9), ("rf_obsidian_spikes", 74, 78, 6), ("lava_spikes", 20, 58, 6), ("rf_lava_stalagmite", 104, 76, 5), ("lava_spikes", 150, 62, 6), ("st_cinder_cone", 60, 131, 9), ("rf_obsidian_spikes", 108, 128, 5),
+    ("lava_spikes", 66, 118, 5), ("rf_lava_stalagmite", 100, 122, 5), ("st_cinder_cone", 148, 152, 8), ("lava_spikes", 134, 158, 6), ("lava_spikes", 24, 108, 5), ("rf_obsidian_spikes", 40, 152, 6), ("lava_spikes", 138, 104, 5), ("rf_obsidian_spikes", 74, 60, 5))]
+PLAN = dict(
+    region=PARENT, slug="emberdeep", baked=BAKED, seed=557, size=(170, 180), door=(85, 6), start=(85, 10),
+    desc="Inside the volcano: a round lake of lava with islands stood in it, and no two of them made of the same thing. Somebody used to run a ferry.",
+    rooms={"_under_lake": room(lobes((85, 96, 80, 82)), "lava", edge=[], bits=[]), "_under_shore": room(_shore, "crust", edge=[], bits=[]),
+           "The Ember Gate": room(rect(74, 2, 96, 17, 2), "basalt", edge=[], bits=[]),
+           **{n: room(lobes(*v[0]), v[1], edge=v[2]) for n, v in ISLANDS.items()}, **{n: room(lobes(e), "basalt", edge=[], bits=[]) for n, e in STEPPING.items()},
+           # the hole in the Ring: you go round it, and she stands on the near side
+           "_hole_shore": room(lobes((128, 131, 11.5, 8.5)), "crust", edge=[], bits=[]), "_hole": room(lobes((128, 131, 9, 6.2)), "lava", edge=[], bits=[])},
+    links=[(p, w + 4, "crust") for p, w in ROADS] + [(p, w, "basalt") for p, w in ROADS],
+    solid_floors=("lava",),
+    floors={"lava": (CS + "rf_lava_floor_a", 1.28), "crust": (CS + "rf_ash_floor_a", .74), "basalt": (CS + "rf_basalt_floor_a", 1.15), "steam": (ST + "steaming_ground", 1.0), "column": (ST + "basalt", .74), "glass": (ST + "obsidian", .88), "ash": (ST + "ash_plain", .62),
+            "cinder": (ST + "scoria", .62), "heart": (CS + "rf_molten_floor_a", .62)},
+    walls={"wall": (CS + "rf_basalt_wall_a", .72)},
+    cfg=dict(ao=0.50, lip_col=(1.0, 0.52, 0.30), deep_dark=0.42), glows=[("lava", (255, 104, 26), 3.4, .32)],
+    bosses=[(85, 36, "Pack-Alpha Cinderhound"), (42, 64, "Thrass, the Geyser Spirit"), (128, 66, "Basalt Guardian Vok"), (72, 100, "The Molten Serpent"), (128, 114, "Flame Oracle Ysmel"), (31, 125, "The Mountain's Heart"), (85, 156, "The Caldera")],
+    final="The Caldera",
+    chests=[(28, 38), (144, 36), (20, 92), (152, 98), (86, 123), (62, 150), (106, 152)],
+    bits=[("den_rock_rubble", 1), ("st_obsidian_boulder", 1)],
+    packs=[
+        (55, [(85, 14, "Fire Sprite"), (80, 20, "Fire Sprite"), (90, 20, "Cinder Hound")]),
+        (55, [(85, 28, "Cinder Hound"), (76, 32, "Fire Sprite"), (94, 32, "Cinder Hound")]),
+        (55, [(68, 44, "Flame Elemental"), (60, 50, "Fire Sprite"), (52, 56, "Flame Elemental")]),
+        (55, [(38, 58, "Steam Elemental"), (48, 68, "Geyser Spirit"), (40, 74, "Steam Elemental")]),
+        (56, [(104, 44, "Ash Wraith"), (112, 52, "Ash Wraith"), (120, 60, "Obsidian Shardling")]),
+        (56, [(134, 72, "Basalt Guardian"), (120, 76, "Obsidian Shardling")]),
+        (56, [(46, 82, "Magma Elemental"), (50, 94, "Earth Elemental")]),
+        (56, [(118, 86, "Magma Elemental"), (104, 96, "Earth Elemental")]),
+        (56, [(62, 102, "Sulphur Crawler"), (82, 102, "Molten Serpent"), (94, 106, "Sulphur Crawler")]),
+        (57, [(42, 112, "Earth Elemental"), (34, 120, "Basalt Guardian")]),
+        (57, [(110, 114, "Ember Swarm"), (122, 120, "Flame Oracle"), (136, 120, "Ash Wraith")]),
+        (57, [(128, 138, "Ember Swarm"), (116, 134, "Flame Oracle")]),
+        (58, [(108, 142, "Smoke Drake"), (96, 150, "Smoke Drake"), (85, 142, "Lava Lord")]),
+        (58, [(68, 154, "Magma Elemental"), (102, 154, "Magma Elemental"), (85, 168, "Lava Lord")]),
+    ],
+    dressing=_reefs + [
+        # the ferry
+        ("em_landing", 102, 23, 6, "wall"), ("em_burnt_ferry", 110, 19, 3, "wall"), ("dw_names_board", 96, 31, 3, "core"), ("rf_brazier", 107, 31, 3, "core"), ("stv_ships_bell", 102, 32, 3, "core"),
+        ("rf_brazier", 77, 13, 4, "core"), ("rf_brazier", 93, 13, 4, "core"), ("bone_pile", 78, 40, 3, "core"), ("bone_pile", 94, 41, 3, "core"), ("den_nest_mound", 85, 28, 4, "core"),
+        # thrass's: the pools it comes up out of
+        ("st_fumarole", 42, 54, 7, "core"), ("st_steam_vents", 52, 72, 5, "core"), ("st_steam_vents", 30, 60, 5, "core"),
+        # the basalt shelf: what he's guarding is the ones that didn't get finished
+        ("rf_golem_husk", 118, 62, 5, "core"), ("rf_golem_husk", 138, 62, 5, "core"), ("rf_golem_husk", 122, 76, 5, "core"), ("rf_golem_husk", 136, 77, 5, "core"),
+        ("rf_lava_fissure", 60, 104, 4, False), ("rf_lava_fissure", 88, 98, 4, False),
+        # the ring
+        ("rf_obsidian_throne", 128, 111, 6, "core"), ("rf_brazier", 116, 116, 4, "core"), ("rf_brazier", 140, 116, 4, "core"), ("rf_cult_circle", 128, 120, 5, False),
+        # the heart: it's coming up through the middle of the island
+        ("st_cinder_cone", 31, 117, 9, "core"), ("rf_lava_fissure", 24, 128, 4, False), ("rf_lava_fissure", 39, 128, 4, False),
+        ("rf_lava_fissure", 72, 158, 5, False), ("rf_lava_fissure", 98, 160, 5, False), ("rf_lava_fissure", 85, 147, 5, False), ("st_cinder_cone", 70, 146, 8, "core"), ("st_cinder_cone", 100, 146, 8, "core"),
+    ])
 
-#: (points, width) in chain order, north to south. Width varies because the crossing IS the
-#: fight: a five-tile basalt road and a three-tile rib are different experiences.
-#:
-#: EVERY END SITS ON A LOBE CENTRE, never on a rim. Ends on the rim stranded five of seven bosses
-#: in an earlier build - the same mistake Drywhisker shipped with - and the map looked fine.
-#: WIDTH 3 IS THE FLOOR for anything long or curved: at 2 the corridor spline's own breathing
-#: pinches a causeway shut mid-span while still drawing it.
-CAUSEWAYS = [
-    ([(85, 8), (85, 22), (85, 36)], 5),                     # the door onto the landing shelf
-    ([(85, 36), (68, 44), (56, 54), (42, 64)], 3),          # 1 -> 2, south-west
-    ([(85, 36), (104, 44), (114, 56), (128, 66)], 3),       # 1 -> 3, south-east
-    ([(42, 64), (46, 80), (50, 96), (72, 100)], 3),         # 2 -> 4
-    ([(128, 66), (120, 84), (104, 96), (94, 104)], 3),      # 3 -> 4
-    ([(94, 104), (110, 114), (128, 126)], 4),               # 4 -> 5
-    ([(50, 96), (42, 112), (34, 128)], 3),                  # 4 -> 6, the optional spur
-    ([(128, 126), (108, 142), (85, 156)], 4),               # 5 -> 7, into the arena
-]
-
-#: Stepping stones: single rocks off the thread, each one a chest. Reachable, but only by
-#: standing somewhere with lava on three sides.
-STEPPING = [(28, 38, 6, 5), (144, 36, 6, 5), (22, 92, 6, 5), (152, 98, 6, 5), (85, 128, 7, 6)]
-STEP_LINKS = [
-    ([(85, 36), (56, 36), (28, 38)], 2),
-    ([(85, 36), (116, 36), (144, 36)], 2),
-    ([(42, 64), (30, 78), (22, 92)], 2),
-    ([(128, 66), (142, 82), (152, 98)], 2),
-    ([(72, 100), (78, 114), (85, 128)], 2),
-]
-
-BOSSES = {}
-CHESTS = []
+KIT = CaveKit("emberdeep", {NAME: PLAN})
+W, H = PLAN["size"]
+PORTAL = PLAN["door"]
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES[NAME], KIT.CHESTS[NAME], KIT.ROOM_NAMES[NAME]
 TRASH = []
-
-#: (x, y, name, required). On a ring the boss is NOT at the centre, so each is asserted walkable.
-BOSS_LIST = [
-    (85, 36, "Pack-Alpha Cinderhound", True),
-    (42, 64, "Thrass, the Geyser Spirit", True),
-    (128, 66, "Basalt Guardian Vok", True),
-    (72, 100, "The Molten Serpent", True),
-    (128, 114, "Flame Oracle Ysmel", True),      # the ring's north arc, outside the lava heart
-    (34, 128, "The Mountain's Heart", False),
-    (85, 156, "The Caldera", True),
-]
 
 
 def build_emberdeep():
-    zone = Tilemap("The Emberdeep", W, H,
-                   "Inside the volcano: a round caldera flooded with lava, islands of cooled "
-                   "crust standing in it, and a thread of basalt causeways running south.")
-    zone.is_cave = True
-    #: The PARENT OPEN ZONE, which is also the encounter-table key. "Tempest Isle" is prose and
-    #: names no zone, so a dungeon keyed to it would resolve no table at all.
-    zone.region = "The Ashen Reach"
-    b = Builder(zone, wall_id="wall", floor_id="stone")
-
-    # THE LAKE FIRST, then everything laid back over it. Done the other way round the lava paints
-    # over the platforms and the dungeon is one solid block of collision.
-    b.lobes([CALDERA], base="lava")
-    # the door platform, cut into the caldera's north rim
-    b.rect(76, 2, 94, 14, chamfer=2, base="stone")
-
-    for lobes in ISLANDS.values():
-        b.lobes(lobes, base="stone")
-    for (sx, sy, rx, ry) in STEPPING:
-        b.lobes([(sx, sy, rx, ry)], base="stone")
-    # the ring's lava heart, back over its island
-    b.lobes([RING_HOLE], base="lava")
-    for pts, wdt in CAUSEWAYS:
-        b.corridor(pts, width=wdt)
-    for pts, wdt in STEP_LINKS:
-        b.corridor(pts, width=wdt)
-    b.restyle(0, 0, W - 1, H - 1, wall="cliff")
-
-    px, py = PORTAL
-    zone.collision_layer[py][px] = None
-    zone.collision_layer[py + 1][px] = None
-
-    fixed = []
-    for (x, y, n, _req) in BOSS_LIST:
-        if not zone.is_walkable(x, y):
-            raise AssertionError(("boss standing in lava or rock", n, x, y))
-        fixed.append((x, y, n))
-    BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = (85, 156)
-    zone.boss_positions = list(fixed)
-
-    chests = [(28, 38), (144, 36), (22, 92), (152, 98), (85, 128), (64, 146), (106, 146)]
-    CHESTS[:] = [c for c in chests if zone.is_walkable(*c)]
-
-    zone.add_subzone("The Emberdeep", 0, 0, W, H)
-    for name, lobes in ISLANDS.items():
-        x0 = min(cx - rx for (cx, cy, rx, ry) in lobes)
-        x1 = max(cx + rx for (cx, cy, rx, ry) in lobes)
-        y0 = min(cy - ry for (cx, cy, rx, ry) in lobes)
-        y1 = max(cy + ry for (cx, cy, rx, ry) in lobes)
-        zone.add_subzone(name, int(x0 - 3), int(y0 - 3), int(x1 - x0 + 6), int(y1 - y0 + 6))
-    zone.add_subzone("The Ember Gate", 74, 0, 22, 18)
-    return zone, b
-
-
-def _trash():
-    """Hand-placed, north to south. A pull on a causeway over lava is the map's personality."""
-    T = []
-
-    def pack(lvl, *spots):
-        # one pull: these fight together (world/dungeon_packs.attach_packs fills it to 4-5)
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    pack(55, (85, 14, "Fire Sprite"), (80, 20, "Fire Sprite"), (90, 20, "Cinder Hound"))
-    pack(55, (85, 28, "Cinder Hound"), (76, 32, "Fire Sprite"), (94, 32, "Cinder Hound"))
-    pack(55, (68, 44, "Flame Elemental"), (60, 50, "Fire Sprite"), (52, 56, "Flame Elemental"))
-    pack(55, (38, 58, "Steam Elemental"), (48, 68, "Geyser Spirit"), (40, 74, "Steam Elemental"))
-    pack(56, (104, 44, "Ash Wraith"), (112, 52, "Ash Wraith"), (120, 60, "Obsidian Shardling"))
-    pack(56, (134, 72, "Basalt Guardian"), (120, 76, "Obsidian Shardling"))
-    pack(56, (46, 82, "Magma Elemental"), (50, 94, "Earth Elemental"))
-    pack(56, (118, 86, "Magma Elemental"), (104, 96, "Earth Elemental"))
-    pack(56, (62, 102, "Sulphur Crawler"), (82, 102, "Molten Serpent"), (94, 106, "Sulphur Crawler"))
-    pack(57, (42, 112, "Earth Elemental"), (34, 120, "Basalt Guardian"))
-    pack(57, (110, 114, "Ember Swarm"), (122, 120, "Flame Oracle"), (136, 120, "Ash Wraith"))
-    pack(57, (128, 138, "Ember Swarm"), (116, 134, "Flame Oracle"))
-    pack(58, (108, 142, "Smoke Drake"), (96, 150, "Smoke Drake"), (85, 142, "Lava Lord"))
-    pack(58, (68, 154, "Magma Elemental"), (102, 154, "Magma Elemental"), (85, 168, "Lava Lord"))
-    return T
-
-
-def _snap(zone, spots, rad=8):
-    """Pull any trash spot that landed in lava or rock out to the nearest walkable tile.
-
-    Bosses are asserted walkable and fixed by hand - they are placed deliberately. Trash is a
-    scatter, and on a map that is mostly lava a pack member landing a tile off a causeway is
-    expected rather than a defect; what matters is that every mob can be fought.
-    """
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl)); continue
-        best = None
-        for r in range(1, rad + 1):
-            for dy in range(-r, r + 1):
-                for dx in range(-r, r + 1):
-                    nx, ny = x + dx, y + dy
-                    if 0 <= nx < zone.width and 0 <= ny < zone.height and zone.is_walkable(nx, ny):
-                        d = dx * dx + dy * dy
-                        if best is None or d < best[0]:
-                            best = (d, nx, ny)
-            if best:
-                break
-        if best is None:
-            raise AssertionError(("trash with no walkable tile within reach", m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
-
-
-def build_emberdeep_baked():
-    """The map for the baker to paint from. See handbuilt_khaz_varun for why this is separate."""
-    return build_emberdeep()
+    return KIT.build(NAME)
 
 
 def generate_emberdeep():
-    zone, _b = build_emberdeep()
-    # PACKS, not lone mobs (Kyle, 14 Nov: "in dungeons enemies are in packs of 4 to 5...not
-    # individual!"). Each pack(...) below is one pull, filled to four or five beside itself.
-    from world.dungeon_packs import attach_packs
-    avoid = [PORTAL] + [tuple(b[:2]) for b in zone.boss_positions]
-    packs = attach_packs(zone, [_snap(zone, p) for p in _trash()], avoid=avoid)
-    TRASH[:] = [m for p in packs for m in p]
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED)
+    zone = KIT.generate(NAME)
+    TRASH[:] = list(zone.trash_spawns)
     return zone
 
 
 if __name__ == "__main__":
-    z, _ = build_emberdeep()
-    print(z.name, z.width, "x", z.height, "| bosses", len(z.boss_positions))
+    z = generate_emberdeep()
+    print(z.name, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns))

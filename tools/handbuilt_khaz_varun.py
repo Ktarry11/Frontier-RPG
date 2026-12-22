@@ -1,323 +1,154 @@
 """
-Hand-built Khaz Varun, the Black Hollow (190x200): the dead Dark Iron city. TWELVE BOSSES, two floors.
+Hand-built Khaz Varun, the Black Hollow, 51-56: the dead Dark Iron city. TWELVE BOSSES, two floors. Rebuilt 22 Dec 2026 (Kyle: "make
+them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible") on the ground plan he
+asked for: "the old dark iron city will have 12 bosses over 2 floors ... very rectangular with lots of optional off-rooms". Same names,
+bosses, fights, loot and quests. It had one prop in it. It's a city now: a street with shop fronts down it, a forge with its fires still
+in, cells, a shrine, and a hall with the thanes stood down both sides.
 
-Kyle, 10 Nov: "the old dark iron city will have 12 bosses over 2 floors ... very rectangular with
-lots of optional off-rooms."
+What you remember: the luggage. The city went dark in one night with everybody still inside it, and just inside the Collapsed Gate it's all
+piled up against the door, trunks and carts and a birdcage, as high as you are.
 
-ARCHETYPE: A CITY, NOT A CAVE. This is the Blackrock Depths slot, and the entire point of the
-archetype is that it is BUILT - squared halls, dressed stone, a street you walk down. Every room
-here is b.rect() masonry; the only carved space in the whole dungeon is the Ash Pits, which were a
-natural fissure the dwarves dug into and then stopped using.
+    FLOOR 1 - THE UPPER WORKS (south). The Ember Road runs the full width, and everything hangs off it.
+    FLOOR 2 - THE DEEPS (north), down the Great Stair at the forge end. The Deep Way does the same thing one level down, darker, and ends at
+              the Hall of Ashhold.
 
-THE SHAPE: A SPINE AND ITS OFF-ROOMS, on each of two floors.
+FOUR OF THE TWELVE ARE OPTIONAL and sit in the off-rooms: the Crusher, Powderkeg Nix, the Ashwretch Brood and the Rock-Borer Queen.
+EVERY BOSS TEACHES SOMETHING, and they're in order (combat/encounters/batch4.py): Hrun a dodge wall, Vaud adds, Grall a held buff, Darrok
+magic into armour, the Queen armour, Maud fire, Morrun all of it at once.
 
-    FLOOR 1 - THE UPPER WORKS (south half). The Ember Road runs the full width of the map, and
-    everything hangs off it. You can walk it end to end and fight four bosses; turn aside twice
-    more and you fight six.
-    FLOOR 2 - THE DEEPS (north half). The Deep Way does the same thing one level down, and ends at
-    the Hall of Ashhold, where the thane's ancestor is.
-
-FOUR OF THE TWELVE ARE OPTIONAL and sit in the off-rooms - Kyle's "lots of optional off-rooms", and
-the standing rule that bosses are allowed to be skippable. A group taking the short run fights
-eight; a group that wants everything fights twelve. Nothing on the spine can be skipped, so the
-dungeon always has a shape.
-
-EVERY BOSS TEACHES SOMETHING, and they are ordered so the lesson lands before it is needed:
-    1  Gatewarden Hrun      dodge/parry wall        -> bring EXPERTISE
-    3  Smelter-Master Vaud  damage sharing with adds -> kill the adds first
-    5  Overseer Grall       a second actor holds his buff -> dispel or steal
-    6  Forge-Lord Darrok    magic becomes his armour -> the casters have to stop
-    9  Rock-Borer Queen     armour wall             -> bring ARMOUR PENETRATION
-    10 Flamespeaker Maud    60 fire resist AND heals off fire -> spell pen, or change school
-    12 Thane Morrun         all of it at once
-
-Multi-boss, so trash is HAND-PLACED (TRASH -> zone.trash_spawns), which is the one place the
-standing rule allows it. Roughly 3-4 pulls between bosses, flexible.
-
-DRESS IT AS IT IS BUILT. The measured prop density across 58 existing interiors is 3.7-22.5 per
-1,000 walkable tiles; the one hand-dressed interior is 135. A city dungeon that reads as a cave has
-failed at the one thing the archetype is for. Still "less is more; logical for the room; a few
-centrepieces".
-
-HARD CONTRACTS (world/portal_manager.py)
-  (95, 194) <-> Tempest Shallows (102, 76)   the collapsed gate, in the Shallows' south-west
+HARD CONTRACTS (world/portal_manager.py): (95, 199) <-> Tempest Shallows (102, 76). Elie Khoury stands on the Ember Road at (92, 160)
+(data/npcs/recruits.json) and the Mason at (54, 84) on heroic (data/dungeons/heroic_only_bosses.json). THE BUILDING is tools/cave_kit.py.
 """
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, DP, register_baked  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube, disc
+from tools.cave_kit import CaveKit, lobes, rect, room
 
-RU = "assets/tiles/ruins/"
+NAME, PARENT = "Khaz Varun, the Black Hollow", "Tempest Shallows"
 BAKED = "assets/tiles/khaz_varun/baked"
-W, H = 190, 200
-PORTAL = (95, 194)
+TM, CS, SK, ST = "tempest/materials/", "caves/seamless/", "sky/ground/", "stonetalon/materials/st_"
 
-#: (x0, y0, x1, y1, chamfer, name). CHAMFERS ARE SMALL ON PURPOSE - Kyle asked for "very
-#: rectangular", and at 4-6 the painter's blending rounded every hall into a lobe and the city
-#: came out looking like more caves. Squared masonry: a Dark Iron hold is cut stone and right
-#: angles, and the right angles are the whole visual argument against this being another cave.
-ROOMS = {
-    # ---- FLOOR 1: THE UPPER WORKS ----------------------------------------------------------
-    "gate":     (78, 180, 112, 196, 1, "The Collapsed Gate"),
-    "road":     (14, 158, 176, 176, 2, "The Ember Road"),
-    "gatehall": (58, 136, 118, 156, 2, "The Gatehouse Hall"),
-    "workshop": (14, 130, 52, 154, 1, "The Workshop"),
-    "smelter":  (124, 130, 174, 156, 2, "The Smelter"),
-    "magazine": (16, 106, 50, 126, 1, "The Powder Magazine"),
-    "counting": (62, 108, 114, 130, 2, "The Counting Hall"),
-    "forge":    (122, 100, 176, 126, 2, "The Great Forge"),
-    # ---- FLOOR 2: THE DEEPS ----------------------------------------------------------------
-    "deepway":  (14, 72, 176, 90, 2, "The Deep Way"),
-    "cells":    (16, 48, 56, 68, 1, "The Cells"),
-    "borer":    (120, 46, 174, 68, 2, "The Borer Workings"),
-    "shrine":   (24, 20, 72, 44, 2, "The Shrine of Cinders"),
-    "gallery":  (86, 20, 130, 44, 2, "The Shadow Gallery"),
-    "hall":     (52, 4, 140, 18, 2, "The Hall of Ashhold"),
-}
+#: a street: fronts along the north side of it, lamps and statues down the middle of each lane
+_front = [(n, x, 165, h, "core") for n, x, h in (("di_shop", 22, 7), ("di_inn", 54, 9), ("di_smithy_night", 72, 8), ("di_shop", 108, 7), ("di_barracks", 128, 9), ("di_vault", 168, 8))]
+_lamps = [("di_brazier", x, y, 4, "core") for x in (30, 62, 78, 112, 138, 160) for y in (172,)]
+#: against the inside of the door
+_luggage = [("cs_trunk_stack", 84, 187, 4, "core"), ("di_ore_cart", 89, 185, 3, "core"), ("ae_belongings", 84, 193, 4, "core"), ("dw_supply_stack", 107, 187, 5, "core"), ("cs_trunk_stack", 102, 185, 3, "core"), ("vot_broken_cart", 108, 193, 4, "core"),
+            ("cs_crystal_birdcage", 101, 192, 3, "core"), ("loot_crate_barrel", 81, 184, 3, "core"), ("den_backpack", 98, 183, 2, False), ("den_backpack", 91, 182, 2, False)]
+_hall = [("di_dwarf_statue", x, y, 6, "core") for x in (62, 74, 86, 106, 118, 130) for y in (10,)]
+_WORK = [("di_ore_cart", 3), ("di_slag_heap", 3), ("rf_tool_rack", 3), ("di_steam_pipes", 4), ("di_rubble", 3)]
+_HOT = [("di_crucible", 4), ("di_slag_heap", 3), ("rf_ore_cart", 3), ("di_bellows", 4), ("di_steam_pipes", 4)]
+_OLD = [("di_rubble", 3), ("di_rune_obelisk", 4), ("di_brazier", 3), ("den_stalagmite_pair", 4)]
+PLAN = dict(
+    region=PARENT, slug="khaz_varun", baked=BAKED, seed=521, size=(190, 200), door=(95, 199), start=(95, 194),
+    desc="The old Dark Iron city under Tempest Isle: two floors of dressed stone, a forge nobody banked, and whatever's been living in it. The first thing you "
+         "have to do is climb over the luggage.",
+    rooms={
+        "The Collapsed Gate": room(rect(78, 180, 112, 196, 1), "cobble", edge=[]),
+        "The Ember Road": room(rect(14, 158, 176, 176, 2), "cobble", edge=[]),
+        "The Gatehouse Hall": room(rect(58, 134, 118, 154, 2), "flag", edge=[]),
+        "The Workshop": room(rect(14, 130, 52, 153, 1), "ore", edge=_WORK),
+        "The Smelter": room(rect(124, 130, 174, 154, 2), "ash", "wall_hot", _HOT),
+        "The Powder Magazine": room(rect(16, 104, 50, 124, 1), "flag", edge=[("gob_explosive_barrels", 3), ("st_powder_kegs", 3), ("di_rubble", 3)]),
+        "The Counting Hall": room(rect(60, 106, 114, 128, 2), "flag", edge=[]),
+        "The Great Forge": room(rect(122, 98, 176, 124, 2), "molten", "wall_hot", []),
+        "The Deep Way": room(rect(14, 72, 176, 90, 2), "dark", "wall_deep", _OLD),
+        "The Cells": room(rect(16, 48, 58, 68, 1), "dark", "wall_deep", [("di_cage", 4), ("rf_shackle_frame", 4), ("bbc_chains", 4)]),
+        "The Ash Pits": room(lobes((80, 58, 17, 10), (68, 52, 8, 6), (94, 52, 8, 6)), "pits", "wall_rock", [("rf_lava_stalagmite", 3), ("bone_pile", 2), ("st_obsidian_boulder", 3)]),
+        "The Borer Workings": room(rect(118, 46, 174, 68, 2), "ore", "wall_rock", [("di_mine_head", 5), ("di_ore_cart", 3), ("den_nest_mound", 3), ("di_rubble", 3)]),
+        "The Shrine of Cinders": room(rect(22, 20, 74, 44, 2), "cult", "wall_deep", []),
+        "The Shadow Gallery": room(rect(84, 20, 132, 44, 2), "obs", "wall_deep", []),
+        "The Hall of Ashhold": room(rect(50, 4, 142, 18, 2), "black", "wall_deep", []),
+    },
+    links=[([(95, 190), (95, 168)], 14, "cobble"), ([(88, 164), (88, 146)], 13, "flag"), ([(36, 164), (34, 144)], 11, "ore"), ([(148, 164), (150, 144)], 12, "ash"), ([(88, 140), (88, 120)], 12, "flag"), ([(34, 136), (32, 118)], 10, "flag"),
+           ([(150, 134), (150, 114)], 12, "molten"), ([(48, 142), (64, 144)], 9, "flag"), ([(112, 144), (130, 144)], 9, "flag"), ([(46, 114), (66, 116)], 9, "flag"), ([(110, 116), (128, 112)], 9, "flag"),
+           # the Great Stair, down to the second floor
+           ([(150, 102), (150, 80)], 14, "stair"),
+           ([(34, 76), (34, 60)], 11, "dark"), ([(80, 76), (80, 60)], 12, "pits"), ([(148, 76), (148, 60)], 12, "ore"), ([(50, 74), (50, 36)], 10, "dark"), ([(110, 76), (110, 36)], 11, "obs"), ([(70, 32), (90, 32)], 9, "dark"), ([(108, 28), (104, 12)], 12, "black"),
+           ([(48, 26), (58, 12)], 9, "black")],
+    floors={"cobble": (TM + "tmp_cobble", .62), "flag": (TM + "kv_flagstone", 1.0), "ore": (CS + "rf_ore_floor_a", .92), "ash": (CS + "rf_ash_floor_a", .78), "molten": (CS + "rf_molten_floor_a", .66), "stair": (CS + "rf_scaffold_floor_a", .80),
+            "dark": (TM + "tmp_darkstone", .72), "pits": (ST + "scoria", .60), "cult": (CS + "rf_cult_floor_a", .74), "obs": (ST + "obsidian", .70), "black": (SK + "ab_gold_black_marble", .86)},
+    walls={"wall": (TM + "kv_wall", .92), "wall_hot": (CS + "rf_brick_wall_a", .80), "wall_deep": (TM + "kv_wall", .66), "wall_rock": (CS + "rf_basalt_wall_a", .62)},
+    cfg=dict(ao=0.44, lip_col=(0.80, 0.62, 0.42), deep_dark=0.40),
+    bosses=[(88, 146, "Gatewarden Hrun"), (32, 140, "The Crusher"), (150, 142, "Smelter-Master Vaud"), (32, 114, "Powderkeg Nix"), (88, 118, "Overseer Grall"), (150, 110, "Forge-Lord Darrok"),
+            (36, 58, "The Iron Mask"), (80, 57, "The Ashwretch Brood"), (148, 56, "The Rock-Borer Queen"), (48, 32, "Flamespeaker Maud"), (108, 32, "The Shadow of the Forge"), (96, 12, "Thane Morrun the Unmade")],
+    final="Thane Morrun the Unmade",
+    chests=[(20, 148), (168, 148), (22, 110), (170, 104), (64, 150), (22, 62), (168, 62), (28, 26), (126, 26), (56, 10), (136, 10)],
+    bits=[("den_rock_rubble", 1), ("den_leg_bones", 1)],
+    packs=[
+        # ---- the Ember Road, in from the gate -------------------------------------------------
+        (51, [(95, 176, "Ashclaim Trespasser"), (90, 172, "Crazed Miner"), (100, 172, "Crazed Miner")]),
+        (51, [(60, 168, "Crazed Miner"), (54, 165, "Masked Zealot"), (66, 165, "Crazed Miner")]),
+        (51, [(130, 168, "Crazed Miner"), (136, 165, "Masked Zealot"), (124, 165, "Crazed Miner")]),
+        # ---- to Gatewarden Hrun ----------------------------------------------------------------
+        (52, [(88, 158, "Iron Golem"), (82, 155, "Masked Zealot"), (94, 155, "Masked Zealot")]),
+        # ---- the Workshop (optional) -----------------------------------------------------------
+        (52, [(40, 150, "Clockwork Sentry"), (34, 148, "Steam Automaton"), (46, 147, "Clockwork Sentry")]),
+        # ---- the Smelter -----------------------------------------------------------------------
+        (52, [(140, 150, "Slag Ooze"), (152, 150, "Slag Ooze"), (146, 146, "Ash-Wretch")]),
+        (52, [(160, 152, "Chained Berserker"), (166, 148, "Ash-Wretch")]),
+        # ---- the Counting Hall ------------------------------------------------------------------
+        (53, [(76, 126, "Masked Zealot"), (88, 126, "Iron Hound"), (100, 126, "Masked Zealot")]),
+        (53, [(70, 114, "Iron Golem"), (106, 114, "Iron Golem")]),
+        # ---- the Powder Magazine (optional) -----------------------------------------------------
+        (53, [(30, 122, "Chained Berserker"), (24, 118, "Ash-Wretch"), (38, 118, "Ash-Wretch")]),
+        # ---- the Great Forge --------------------------------------------------------------------
+        (53, [(138, 120, "Stone Golem"), (150, 122, "Forge Titan"), (162, 120, "Stone Golem")]),
+        (54, [(144, 108, "Shadow of the Forge"), (158, 108, "Molten Thane")]),
+        # ---- the Great Stair, and the Deep Way ---------------------------------------------------
+        (54, [(150, 94, "Iron Hound"), (144, 88, "Deep Spider"), (156, 88, "Deep Spider")]),
+        (54, [(120, 82, "Rock Borer"), (112, 80, "Rock Borer"), (128, 80, "Deep Spider")]),
+        (54, [(70, 82, "Ash-Wretch"), (62, 80, "Crazed Miner"), (78, 80, "Ash-Wretch")]),
+        (54, [(28, 82, "Masked Zealot"), (22, 80, "Fire-Worshipper"), (34, 80, "Masked Zealot")]),
+        # ---- the Cells ----------------------------------------------------------------------------
+        (54, [(44, 64, "Chained Berserker"), (28, 62, "Ash-Wretch"), (50, 60, "Ash-Wretch")]),
+        # ---- the Borer Workings (optional) --------------------------------------------------------
+        (54, [(136, 62, "Rock Borer"), (160, 62, "Rock Borer"), (148, 66, "Deep Spider")]),
+        # ---- up to the Shrine ----------------------------------------------------------------------
+        (55, [(48, 62, "Fire-Worshipper"), (42, 54, "Fire-Worshipper"), (54, 54, "Masked Zealot")]),
+        (55, [(36, 38, "Fire-Worshipper"), (60, 38, "Fire-Worshipper"), (48, 42, "Molten Thane")]),
+        # ---- up to the Shadow Gallery ---------------------------------------------------------------
+        (55, [(108, 62, "Shadow of the Forge"), (102, 54, "Deep Spider"), (114, 54, "Deep Spider")]),
+        (55, [(96, 38, "Shadow of the Forge"), (120, 38, "Iron Hound")]),
+        # ---- the Hall of Ashhold ----------------------------------------------------------------------
+        (56, [(80, 14, "Molten Thane"), (112, 14, "Molten Thane"), (96, 18, "Forge Titan")]),
+    ],
+    dressing=_front + _lamps + _luggage + _hall + [
+        ("di_ruined_gate", 95, 182, 6, False), ("vot_broken_cart", 46, 170, 4, "core"), ("di_ore_cart", 122, 170, 3, "core"), ("dw_names_board", 88, 166, 4, "core"), ("di_rubble", 150, 171, 3, "core"),
+        # the gatehouse
+        ("di_gatehouse", 72, 140, 8, "core"), ("di_dwarf_statue", 66, 150, 6, "core"), ("di_dwarf_statue", 111, 150, 6, "core"), ("di_brazier", 80, 138, 4, "core"), ("di_brazier", 97, 138, 4, "core"), ("bbc_weapon_rack", 108, 138, 4, "core"), ("dw_mess_table", 104, 148, 4, "core"),
+        # the smelter and the forge
+        ("di_smeltery", 162, 138, 9, "core"), ("di_blast_furnace", 134, 138, 8, "core"), ("di_forge_anvil", 150, 104, 6, "core"), ("di_blast_furnace", 130, 106, 8, "core"), ("di_blast_furnace", 170, 106, 8, "core"), ("di_crane_hook", 138, 118, 6, "core"),
+        ("di_crane_hook", 164, 118, 6, "core"), ("di_crucible", 140, 104, 4, "core"), ("di_crucible", 161, 104, 4, "core"),
+        # the counting hall: the desks, all still laid out
+        *[("bbc_warlock_desk", x, y, 3, "core") for x in (68, 76, 100, 108) for y in (112, 122)], ("di_vault", 88, 111, 7, "core"), ("bbc_bookshelf", 64, 110, 4, "core"), ("bbc_bookshelf", 110, 110, 4, "core"), ("vz_treasure_pile", 96, 110, 3, "core"),
+        # the workshop
+        ("di_steam_pipes", 32, 134, 5, "core"), ("gob_wrecked_harvester", 22, 142, 4, "core"), ("kh_scaffold", 44, 136, 6, "core"),
+        # the Great Stair
+        ("di_dwarf_statue", 141, 93, 6, "core"), ("di_dwarf_statue", 160, 93, 6, "core"),
+        # the Deep Way: the same street, with nobody home
+        *[(n, x, 78, h, "core") for n, x, h in (("di_ruined_hall", 24, 8), ("di_ruined_tower", 64, 8), ("di_ruined_hall", 96, 8), ("di_ruined_tower", 128, 8), ("di_ruined_hall", 168, 8))], *[("di_brazier", x, 87, 3, "core") for x in (44, 86, 122)],
+        # the shrine
+        ("rf_sacrificial_altar", 48, 24, 6, "core"), ("rf_cult_circle", 48, 34, 7, False), *[("rf_cult_banner", x, 24, 5, "core") for x in (36, 60)], *[("ritual_brazier", x, y, 4, "core") for x, y in ((30, 28), (66, 28), (30, 40), (66, 40))], ("rf_obsidian_throne", 26, 34, 5, "core"),
+        # the gallery: what was cast here is still stood here
+        *[("rf_golem_husk", x, y, 4, "core") for x, y in ((90, 28), (126, 28), (90, 40), (126, 40))], ("rf_void_crystals", 98, 24, 4, "core"), ("rf_void_crystals", 118, 24, 4, "core"), ("di_rune_obelisk", 96, 41, 5, "core"), ("di_rune_obelisk", 121, 41, 5, "core"),
+        # the hall
+        ("rf_obsidian_throne", 96, 9, 6, "core"), ("di_brazier", 80, 15, 3, "core"), ("di_brazier", 112, 15, 3, "core"), ("bone_pile", 72, 60, 3, "core"),
+    ])
 
-#: THE ASH PITS - the one CARVED space in the dungeon. A natural fissure the dwarves dug into and
-#: then walled off, which is why it is the only room here with no right angle in it.
-PITS = (78, 58, 18.0, 9.0, 0, 1.1)
-PIT_BAYS = ((64, 52, 6.0, 4.5, 0, 2.3), (94, 52, 6.0, 4.5, 0, 0.7))
-
-PATHS = {
-    # EVERY END OF EVERY LINK SITS INSIDE THE SPACE IT JOINS, not on its rim. Drywhisker shipped
-    # with all four on the edge and eleven markers - four bosses among them - came back
-    # unreachable. A room's real extent is its rect; read it, do not eyeball it.
-    "in":        ([(95, 190), (95, 182), (95, 170)], 6.0, 6.0),
-    # floor 1: the spine's three doors north
-    "hall_up":   ([(88, 162), (88, 152), (88, 146)], 5.4, 5.4),
-    "shop_in":   ([(40, 162), (36, 152), (34, 144)], 4.6, 4.6),
-    "smelt_in":  ([(148, 162), (150, 152), (150, 144)], 4.8, 4.8),
-    "count_up":  ([(88, 140), (88, 128), (88, 120)], 5.0, 5.0),
-    "mag_in":    ([(40, 140), (34, 130), (32, 118)], 4.4, 4.4),
-    "forge_in":  ([(150, 134), (150, 126), (150, 114)], 5.0, 5.0),
-    # THE GREAT STAIR, floor 1 to floor 2. It comes down at the forge end, so the whole of the
-    # upper works sits between the door and the way down.
-    "stair":     ([(150, 102), (152, 94), (150, 84)], 5.2, 5.2),
-    # floor 2: the Deep Way and its doors
-    "cells_in":  ([(38, 76), (36, 70), (36, 62)], 4.6, 4.6),
-    "pits_in":   ([(78, 76), (78, 68), (78, 62)], 4.4, 4.4),
-    "borer_in":  ([(148, 76), (148, 70), (148, 60)], 4.8, 4.8),
-    "shrine_up": ([(48, 74), (48, 56), (48, 40)], 4.8, 4.8),
-    "gall_up":   ([(108, 74), (108, 56), (108, 40)], 4.8, 4.8),
-    "hall_in":   ([(96, 20), (96, 14), (96, 11)], 5.4, 5.4),
-    "hall_w":    ([(48, 24), (56, 16), (64, 12)], 4.2, 4.2),
-}
-
-#: Rubble and furnaces: what turns two very long halls into a street with lanes rather than a
-#: bowling alley. A Dark Iron road has stuff ON it.
-BLOCKS = [
-    (48, 166, 5, 3, 0), (96, 166, 4, 3, 0), (134, 166, 5, 3, 0), (168, 168, 4, 3, 0),
-    (30, 168, 4, 3, 0), (116, 170, 4, 3, 0),
-    (40, 80, 5, 3, 0), (92, 80, 4, 3, 0), (130, 80, 5, 3, 0), (166, 82, 4, 3, 0),
-    (64, 82, 4, 3, 0),
-    (76, 146, 3, 3, 0), (100, 146, 3, 3, 0),
-    (142, 140, 3.2, 3.2, 0), (158, 140, 3.2, 3.2, 0),
-    (70, 118, 3, 3, 0), (106, 118, 3, 3, 0),
-    (136, 110, 3.4, 3.4, 0), (162, 110, 3.4, 3.4, 0),
-    (40, 32, 3, 3, 0), (58, 32, 3, 3, 0), (98, 32, 3, 3, 0), (118, 32, 3, 3, 0),
-]
-#: Colonnades down the two spines - a hold's road is a vaulted gallery, not a trench.
-COLONNADES = [((28, 44, 60, 76, 92, 108, 124, 140, 156, 170), (162, 172)),
-              ((28, 44, 60, 76, 92, 108, 124, 140, 156, 170), (76, 86))]
-
-BOSSES = {}
-CHESTS = []
+KIT = CaveKit("khaz_varun", {NAME: PLAN})
+W, H = PLAN["size"]
+PORTAL = PLAN["door"]
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES[NAME], KIT.CHESTS[NAME], KIT.ROOM_NAMES[NAME]
 TRASH = []
-
-#: (x, y, name, required). FOUR are optional and every one of them sits in an off-room.
-BOSS_LIST = [
-    # floor 1
-    (88, 146, "Gatewarden Hrun", True),
-    (32, 140, "The Crusher", False),
-    (150, 142, "Smelter-Master Vaud", True),
-    (32, 114, "Powderkeg Nix", False),
-    (88, 118, "Overseer Grall", True),
-    (150, 112, "Forge-Lord Darrok", True),
-    # floor 2
-    (36, 58, "The Iron Mask", True),
-    (78, 58, "The Ashwretch Brood", False),
-    (148, 56, "The Rock-Borer Queen", False),
-    (48, 32, "Flamespeaker Maud", True),
-    (108, 32, "The Shadow of the Forge", True),
-    (96, 11, "Thane Morrun the Unmade", True),
-]
 
 
 def build_khaz_varun():
-    zone = Tilemap("Khaz Varun, the Black Hollow", W, H,
-                   "The old Dark Iron city under Tempest Isle: two floors of dressed stone, a "
-                   "forge nobody banked, and whatever has been living in it.")
-    zone.is_cave = True
-    #: The PARENT OPEN ZONE, which is also the encounter-table key. "Tempest Isle" is prose and
-    #: names no zone, so a dungeon keyed to it would resolve no table at all.
-    zone.region = "Tempest Shallows"
-    L = CaveLayout(zone, (PORTAL[0], PORTAL[1] - 2))
-    b = L.b
-
-    for (x0, y0, x1, y1, ch, _n) in ROOMS.values():
-        b.rect(x0, y0, x1, y1, chamfer=ch)
-    # the one carved room
-    cavern(b, *PITS)
-    for bay in PIT_BAYS:
-        cavern(b, *bay)
-    # the forge's own apse, behind the anvil
-    disc(b, 150, 104, 8, 0.4)
-    for i, (pts, w0, w1) in enumerate(PATHS.values()):
-        tube(b, pts, w0, w1, ph=0.3 + i * 0.6)
-
-    import math as _m
-    for (cx, cy, rx, ry, rot) in BLOCKS:
-        c, s_ = _m.cos(_m.radians(rot)), _m.sin(_m.radians(rot))
-        R = int(max(rx, ry)) + 2
-        for yy in range(int(cy) - R, int(cy) + R + 1):
-            for xx in range(int(cx) - R, int(cx) + R + 1):
-                if not (0 <= xx < W and 0 <= yy < H):
-                    continue
-                dx, dy = xx - cx, yy - cy
-                u, v = (c * dx + s_ * dy) / rx, (-s_ * dx + c * dy) / ry
-                if u * u + v * v <= 1.0:
-                    zone.collision_layer[yy][xx] = "wall"
-                    zone.set_tile(xx, yy, "rock", "collision")
-    for (xs, ys) in COLONNADES:
-        for x in xs:
-            for y in ys:
-                if 0 <= x < W and 0 <= y < H:
-                    zone.collision_layer[y][x] = "wall"
-                    zone.set_tile(x, y, "rock", "collision")
-
-    px, py = PORTAL
-    zone.collision_layer[py][px] = None
-    zone.collision_layer[py - 1][px] = None
-    L.mark("portal", px, py)
-
-    fixed = []
-    for (x, y, n, _req) in BOSS_LIST:
-        if not zone.is_walkable(x, y):
-            raise AssertionError(("boss in solid rock", n, x, y))
-        L.mark("boss_marker", x, y)
-        fixed.append((x, y, n))
-    BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = (96, 11)
-    zone.boss_positions = list(fixed)
-
-    chests = [(24, 140), (166, 148), (24, 112), (166, 108), (70, 150),
-              (24, 60), (164, 58), (30, 26), (122, 26), (64, 10), (128, 10)]
-    for c in chests:
-        if not zone.is_walkable(*c):
-            raise AssertionError(("chest in solid rock", c))
-        L.mark("chest", *c)
-    CHESTS[:] = chests
-
-    zone.add_subzone("Khaz Varun", 0, 0, W, H)
-    for (x0, y0, x1, y1, _ch, name) in ROOMS.values():
-        zone.add_subzone(name, x0 - 2, y0 - 2, (x1 - x0) + 4, (y1 - y0) + 4)
-    zone.add_subzone("The Ash Pits", 56, 46, 44, 26)
-    return zone, L
-
-
-def _trash():
-    """Hand-placed, three to four pulls between bosses."""
-    T = []
-
-    def pack(lvl, *spots):
-        # one pull: these fight together (world/dungeon_packs.attach_packs fills it to 4-5)
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    # ---- the Ember Road, in from the gate -------------------------------------------------
-    pack(51, (95, 176, "Ashclaim Trespasser"), (90, 172, "Crazed Miner"), (100, 172, "Crazed Miner"))
-    pack(51, (60, 168, "Crazed Miner"), (54, 165, "Masked Zealot"), (66, 165, "Crazed Miner"))
-    pack(51, (130, 168, "Crazed Miner"), (136, 165, "Masked Zealot"), (124, 165, "Crazed Miner"))
-    # ---- to Gatewarden Hrun ----------------------------------------------------------------
-    pack(52, (88, 158, "Iron Golem"), (82, 155, "Masked Zealot"), (94, 155, "Masked Zealot"))
-    # ---- the Workshop (optional) -----------------------------------------------------------
-    pack(52, (40, 150, "Clockwork Sentry"), (34, 148, "Steam Automaton"), (46, 147, "Clockwork Sentry"))
-    # ---- the Smelter -----------------------------------------------------------------------
-    pack(52, (140, 150, "Slag Ooze"), (152, 150, "Slag Ooze"), (146, 146, "Ash-Wretch"))
-    pack(52, (160, 152, "Chained Berserker"), (166, 148, "Ash-Wretch"))
-    # ---- the Counting Hall ------------------------------------------------------------------
-    pack(53, (76, 126, "Masked Zealot"), (88, 126, "Iron Hound"), (100, 126, "Masked Zealot"))
-    pack(53, (70, 114, "Iron Golem"), (106, 114, "Iron Golem"))
-    # ---- the Powder Magazine (optional) -----------------------------------------------------
-    pack(53, (30, 122, "Chained Berserker"), (24, 118, "Ash-Wretch"), (38, 118, "Ash-Wretch"))
-    # ---- the Great Forge --------------------------------------------------------------------
-    pack(53, (138, 120, "Stone Golem"), (150, 122, "Forge Titan"), (162, 120, "Stone Golem"))
-    pack(54, (144, 108, "Shadow of the Forge"), (158, 108, "Molten Thane"))
-    # ---- the Great Stair, and the Deep Way ---------------------------------------------------
-    pack(54, (150, 94, "Iron Hound"), (144, 88, "Deep Spider"), (156, 88, "Deep Spider"))
-    pack(54, (120, 82, "Rock Borer"), (112, 80, "Rock Borer"), (128, 80, "Deep Spider"))
-    pack(54, (70, 82, "Ash-Wretch"), (62, 80, "Crazed Miner"), (78, 80, "Ash-Wretch"))
-    pack(54, (28, 82, "Masked Zealot"), (22, 80, "Fire-Worshipper"), (34, 80, "Masked Zealot"))
-    # ---- the Cells ----------------------------------------------------------------------------
-    pack(54, (44, 64, "Chained Berserker"), (28, 62, "Ash-Wretch"), (50, 60, "Ash-Wretch"))
-    # ---- the Borer Workings (optional) --------------------------------------------------------
-    pack(54, (136, 62, "Rock Borer"), (160, 62, "Rock Borer"), (148, 66, "Deep Spider"))
-    # ---- up to the Shrine ----------------------------------------------------------------------
-    pack(55, (48, 62, "Fire-Worshipper"), (42, 54, "Fire-Worshipper"), (54, 54, "Masked Zealot"))
-    pack(55, (36, 38, "Fire-Worshipper"), (60, 38, "Fire-Worshipper"), (48, 42, "Molten Thane"))
-    # ---- up to the Shadow Gallery ---------------------------------------------------------------
-    pack(55, (108, 62, "Shadow of the Forge"), (102, 54, "Deep Spider"), (114, 54, "Deep Spider"))
-    pack(55, (96, 38, "Shadow of the Forge"), (120, 38, "Iron Hound"))
-    # ---- the Hall of Ashhold ----------------------------------------------------------------------
-    pack(56, (80, 14, "Molten Thane"), (112, 14, "Molten Thane"), (96, 18, "Forge Titan"))
-    return T
-
-
-def _snap(zone, spots, rad=5):
-    """Pull any trash spot that landed in masonry out to the nearest open floor.
-
-    Bosses and chests are asserted walkable and must be fixed by hand - they are placed
-    deliberately. Trash is a scatter, and a pack member a tile inside a pillar is not worth a
-    hand edit; what matters is that every mob in a pull can actually be fought. Same helper
-    Stromgarde uses, and for the same reason.
-    """
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl)); continue
-        best = None
-        for r in range(1, rad + 1):
-            for dy in range(-r, r + 1):
-                for dx in range(-r, r + 1):
-                    nx, ny = x + dx, y + dy
-                    if 0 <= nx < zone.width and 0 <= ny < zone.height and zone.is_walkable(nx, ny):
-                        d = dx * dx + dy * dy
-                        if best is None or d < best[0]:
-                            best = (d, nx, ny)
-            if best:
-                break
-        if best is None:
-            raise AssertionError(("trash with no open floor within reach", m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
-
-
-def build_khaz_varun_baked():
-    """The map WITHOUT register_baked, for the baker to paint from.
-
-    tools/bake_tempest_dungeons.py calls this; generate_khaz_varun() is what the game calls, and
-    it registers the baked chunks that this function's output was used to produce. Calling the
-    registering one from the baker is a chicken-and-egg - it refuses to build until the art it is
-    about to make already exists.
-    """
-    # bake_spec unpacks (zone, layout), so hand back both rather than just the map.
-    return build_khaz_varun()
+    return KIT.build(NAME)
 
 
 def generate_khaz_varun():
-    zone, L = build_khaz_varun()
-    # PACKS, not lone mobs (Kyle, 14 Nov: "in dungeons enemies are in packs of 4 to 5...not
-    # individual!"). Each pack(...) below is one pull, filled to four or five beside itself.
-    from world.dungeon_packs import attach_packs
-    avoid = [PORTAL] + [tuple(b[:2]) for b in zone.boss_positions]
-    packs = attach_packs(zone, [_snap(zone, p) for p in _trash()], avoid=avoid)
-    TRASH[:] = [m for p in packs for m in p]
-    register_baked(zone, BAKED)
+    zone = KIT.generate(NAME)
+    TRASH[:] = list(zone.trash_spawns)
     return zone
 
 
 if __name__ == "__main__":
     z = generate_khaz_varun()
-    print(z.name, z.width, "x", z.height, "| bosses", len(z.boss_positions),
-          "| trash", len(z.trash_spawns))
+    print(z.name, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns))

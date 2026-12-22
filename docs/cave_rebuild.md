@@ -104,6 +104,8 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Drowned Barrow | The lamps are lit all the way down the stair, and they're still lit under the water |
 | Wrackline Hold | They gave her a cave instead of a ship, so she's built the front half of one onto the end of it |
 | The Tidewrack | Every bell off every ship it's pulled down is hung up round the edge, and they ring when it moves |
+| **DUNGEONS** Khaz Varun | The city went dark in one night with everybody in it, and all their luggage is still piled up against the inside of the door |
+| The Emberdeep | Somebody used to run a ferry on the lava, and the bell and the sailings are still up, and the boat's burnt down to the waterline |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and
