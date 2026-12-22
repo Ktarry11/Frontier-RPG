@@ -82,6 +82,9 @@ TRIGGER_CHANCE = {
     "boss_down": 0.50,
     "town_arrive": 0.55,
     "zone_arrive": 0.40,
+    # one of the giants that walk has seen you, or given up on you (world/roaming.py)
+    "giant_seen": 0.9,
+    "giant_lost": 0.9,
 }
 
 #: Lines the player has heard lately, by text. A four-person party only has two or three lines for a
@@ -296,7 +299,9 @@ class BanterManager:
         openers = self._unheard(self._eligible(trigger, set(by_id), "open", zone))
         if not openers:
             return None
-        first = self._pick_speaker(openers)
+        # a line written for this very place comes before one that would do anywhere, while it's still fresh
+        here = [x for x in openers if x.zone and x.text not in self.recent_lines]
+        first = self._pick_speaker(here or openers)
         if first is None:
             return None
         beat = [(first.recruit_id, by_id[first.recruit_id].name, first.text)]

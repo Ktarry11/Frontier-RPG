@@ -2237,6 +2237,9 @@ class OverworldScreen(BaseScreen):
             line = data()[who.name].get(what)
             if line:
                 line = line.replace("{way}", who.way_from(self.zone_manager.get_player_pos()))
+                if what != "near":
+                    from world.banter_manager import get_banter_manager
+                    get_banter_manager().fire(f"giant_{what}", self.state_manager.get_party(), zone=zone.name)
                 self._notify(line, (255, 170, 110) if what == "seen" else (190, 200, 190), duration=4.0)
             return False
         foe = get_roaming().fight(who, self.zone_manager.creature_manager)

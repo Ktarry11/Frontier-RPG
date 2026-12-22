@@ -357,6 +357,16 @@ def main():
     # Wave 2: a recruit's file in tools/wave2/ replaces whatever was above for them.
     from tools.wave2_text import banter as wave2_banter
     LINES.update(wave2_banter())
+    # Un'Goro Crater's own lines, added to whatever each of them already says (tools/ungoro_banter.py)
+    from tools.build_tempest_quests import voice_problems
+    from tools.ungoro_banter import LINES as UNGORO
+    LINES.update({rid: {t: list(e) for t, e in b.items()} for rid, b in LINES.items()})
+    wrong = [f"{rid}: {p}" for rid, b in UNGORO.items() for es in b.values() for e in es for p in voice_problems(e["text"])]
+    if wrong:
+        raise SystemExit("Un'Goro banter:\n  " + "\n  ".join(wrong))
+    for rid, blocks in UNGORO.items():
+        for trigger, entries in blocks.items():
+            LINES.setdefault(rid, {}).setdefault(trigger, []).extend(entries)
     names = {r["recruit_id"]: r["name"].split()[0]
              for r in json.loads((ROOT / "data/npcs/recruits.json").read_text(encoding="utf-8"))["recruits"]}
     unknown = set(LINES) - set(names)
