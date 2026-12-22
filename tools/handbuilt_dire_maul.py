@@ -479,12 +479,19 @@ def regions(name):
     owner = np.full((H, W), "", object)
     wall = np.full((H, W), "", object)
     eve = np.zeros((H, W), bool)
+    for rn, r in P["rooms"].items():                       # "_under...": a lake, and the shore of what stands in it
+        if rn.startswith("_under"):
+            g = _cells(r["shape"], W, H)
+            owner[g] = r["floor"]
+            wall[binary_dilation(g, iterations=6)] = r["wall"]
     for pts, wdt, floor, when in P["links"]:
         g = _link_cells(pts, wdt, W, H)
         owner[g], eve[g] = floor, when == E
         big = binary_dilation(g, iterations=4)
         wall[big & (wall == "")] = "wall_w" if when == E else "wall_r"
-    for r in P["rooms"].values():
+    for rn, r in P["rooms"].items():
+        if rn.startswith("_under"):
+            continue
         g = _cells(r["shape"], W, H)
         owner[g], eve[g] = r["floor"], r["when"] == E
         wall[binary_dilation(g, iterations=6)] = r["wall"]
@@ -497,6 +504,7 @@ def _dress(b, name):
     """The plan's props, each at the nearest spot where its base stands on floor, touches no other prop and leaves the
     doors alone."""
     z, taken = b.zone, []
+    wet = PLAN[name].get("wet")                             # lava you can't cross: nothing's stood in it unless it's put there
     keep = [START[name]] + [p for p in ([DOOR[name]] if name in DOOR else [MOUTH_DOOR] + list(MOUTH_DOORS.values()))]
     for (n, x, y, h, solid) in PLAN[name]["dressing"]:
         path = _path(n)
@@ -512,6 +520,8 @@ def _dress(b, name):
                 x0, y0 = cx - w // 2, by - h + 1
                 base = [(xx, yy) for xx in range(x0, x0 + w) for yy in (by - 1, by)]
                 if not all(z.is_walkable(*t) for t in base):
+                    continue
+                if wet is not None and any(wet[t[1], t[0]] for t in base):
                     continue
                 if any(x0 < tx + tw and tx < x0 + w and y0 < ty + th and ty < y0 + h for tx, ty, tw, th in taken):
                     continue

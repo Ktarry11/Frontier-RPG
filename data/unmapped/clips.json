@@ -12678,81 +12678,28 @@
    "h": 30,
    "start": [
     20,
-    18
+    28
    ],
    "arena": [
-    2,
+    28,
     6
    ],
    "pulls": [
     [
-     14,
-     16
-    ],
-    [
-     7,
-     16
-    ],
-    [
-     4,
-     10
-    ]
-   ],
-   "zone": "Khaz Varun, the Black Hollow",
-   "table_zone": "Tempest Shallows",
-   "table_kind": "cave",
-   "cave": "Khaz Varun, the Black Hollow",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Ashclaim Trespasser": 2,
-    "Crazed Miner": 4,
-    "Masked Zealot": 4,
-    "Ash-Wretch": 3,
-    "Chained Berserker": 3,
-    "Fire-Worshipper": 3,
-    "Iron Golem": 3,
-    "Stone Golem": 2,
-    "Clockwork Sentry": 2,
-    "Steam Automaton": 2,
-    "Forge Titan": 1,
-    "Rock Borer": 2,
-    "Deep Spider": 2,
-    "Iron Hound": 2,
-    "Slag Ooze": 2,
-    "Shadow of the Forge": 2,
-    "Molten Thane": 1
-   }
-  },
-  {
-   "x": 90,
-   "y": 150,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    26
-   ],
-   "arena": [
-    26,
-    2
-   ],
-   "pulls": [
-    [
-     12,
-     23
-    ],
-    [
      9,
-     13
+     27
     ],
     [
-     5,
-     6
+     2,
+     20
     ],
     [
-     20,
-     4
+     16,
+     16
+    ],
+    [
+     30,
+     16
     ]
    ],
    "zone": "Khaz Varun, the Black Hollow",
@@ -12783,7 +12730,7 @@
   },
   {
    "x": 70,
-   "y": 0,
+   "y": 160,
    "w": 40,
    "h": 30,
    "start": [
@@ -12791,21 +12738,25 @@
     28
    ],
    "arena": [
-    2,
-    6
+    6,
+    2
    ],
    "pulls": [
     [
-     22,
-     19
+     20,
+     21
     ],
     [
-     9,
+     17,
      16
     ],
     [
-     4,
-     12
+     7,
+     14
+    ],
+    [
+     8,
+     8
     ]
    ],
    "zone": "Khaz Varun, the Black Hollow",
@@ -12835,8 +12786,8 @@
    }
   },
   {
-   "x": 150,
-   "y": 130,
+   "x": 40,
+   "y": 120,
    "w": 40,
    "h": 30,
    "start": [
@@ -12844,25 +12795,25 @@
     28
    ],
    "arena": [
-    20,
-    2
+    2,
+    12
    ],
    "pulls": [
     [
-     6,
-     28
+     16,
+     27
     ],
     [
-     12,
-     24
+     9,
+     27
     ],
     [
-     22,
-     22
+     7,
+     21
     ],
     [
-     22,
-     11
+     7,
+     14
     ]
    ],
    "zone": "Khaz Varun, the Black Hollow",
@@ -12893,7 +12844,7 @@
   },
   {
    "x": 120,
-   "y": 60,
+   "y": 70,
    "w": 40,
    "h": 30,
    "start": [
@@ -12901,25 +12852,21 @@
     28
    ],
    "arena": [
-    2,
-    2
+    6,
+    4
    ],
    "pulls": [
     [
-     28,
+     25,
      22
     ],
     [
-     28,
-     10
+     15,
+     18
     ],
     [
-     16,
-     6
-    ],
-    [
-     5,
-     6
+     12,
+     7
     ]
    ],
    "zone": "Khaz Varun, the Black Hollow",
@@ -12949,7 +12896,7 @@
    }
   },
   {
-   "x": 110,
+   "x": 50,
    "y": 90,
    "w": 40,
    "h": 30,
@@ -12958,21 +12905,78 @@
     28
    ],
    "arena": [
-    37,
+    10,
     9
    ],
    "pulls": [
     [
-     30,
+     16,
      28
     ],
     [
-     35,
-     26
+     14,
+     21
     ],
     [
-     35,
-     14
+     11,
+     11
+    ]
+   ],
+   "zone": "Khaz Varun, the Black Hollow",
+   "table_zone": "Tempest Shallows",
+   "table_kind": "cave",
+   "cave": "Khaz Varun, the Black Hollow",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Ashclaim Trespasser": 2,
+    "Crazed Miner": 4,
+    "Masked Zealot": 4,
+    "Ash-Wretch": 3,
+    "Chained Berserker": 3,
+    "Fire-Worshipper": 3,
+    "Iron Golem": 3,
+    "Stone Golem": 2,
+    "Clockwork Sentry": 2,
+    "Steam Automaton": 2,
+    "Forge Titan": 1,
+    "Rock Borer": 2,
+    "Deep Spider": 2,
+    "Iron Hound": 2,
+    "Slag Ooze": 2,
+    "Shadow of the Forge": 2,
+    "Molten Thane": 1
+   }
+  },
+  {
+   "x": 80,
+   "y": 60,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     13,
+     28
+    ],
+    [
+     4,
+     27
+    ],
+    [
+     4,
+     18
+    ],
+    [
+     4,
+     9
     ]
    ],
    "zone": "Khaz Varun, the Black Hollow",
@@ -39505,8 +39509,168 @@
    }
   },
   {
-   "x": 30,
-   "y": 30,
+   "x": 50,
+   "y": 130,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    36,
+    7
+   ],
+   "pulls": [
+    [
+     30,
+     28
+    ],
+    [
+     38,
+     28
+    ],
+    [
+     38,
+     20
+    ],
+    [
+     38,
+     13
+    ]
+   ],
+   "zone": "The Emberdeep",
+   "table_zone": "The Ashen Reach",
+   "table_kind": "cave",
+   "cave": "The Emberdeep",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Fire Sprite": 3,
+    "Flame Elemental": 4,
+    "Magma Elemental": 3,
+    "Cinder Hound": 3,
+    "Ash Wraith": 3,
+    "Lava Lord": 1,
+    "Earth Elemental": 3,
+    "Obsidian Shardling": 2,
+    "Basalt Guardian": 2,
+    "Steam Elemental": 2,
+    "Geyser Spirit": 2,
+    "Sulphur Crawler": 2,
+    "Ember Swarm": 2,
+    "Molten Serpent": 2,
+    "Smoke Drake": 1,
+    "Flame Oracle": 2
+   }
+  },
+  {
+   "x": 120,
+   "y": 50,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
+    3
+   ],
+   "pulls": [
+    [
+     13,
+     28
+    ],
+    [
+     4,
+     23
+    ],
+    [
+     4,
+     10
+    ]
+   ],
+   "zone": "The Emberdeep",
+   "table_zone": "The Ashen Reach",
+   "table_kind": "cave",
+   "cave": "The Emberdeep",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Fire Sprite": 3,
+    "Flame Elemental": 4,
+    "Magma Elemental": 3,
+    "Cinder Hound": 3,
+    "Ash Wraith": 3,
+    "Lava Lord": 1,
+    "Earth Elemental": 3,
+    "Obsidian Shardling": 2,
+    "Basalt Guardian": 2,
+    "Steam Elemental": 2,
+    "Geyser Spirit": 2,
+    "Sulphur Crawler": 2,
+    "Ember Swarm": 2,
+    "Molten Serpent": 2,
+    "Smoke Drake": 1,
+    "Flame Oracle": 2
+   }
+  },
+  {
+   "x": 50,
+   "y": 100,
+   "w": 40,
+   "h": 30,
+   "start": [
+    29,
+    28
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     30,
+     18
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "zone": "The Emberdeep",
+   "table_zone": "The Ashen Reach",
+   "table_kind": "cave",
+   "cave": "The Emberdeep",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Fire Sprite": 3,
+    "Flame Elemental": 4,
+    "Magma Elemental": 3,
+    "Cinder Hound": 3,
+    "Ash Wraith": 3,
+    "Lava Lord": 1,
+    "Earth Elemental": 3,
+    "Obsidian Shardling": 2,
+    "Basalt Guardian": 2,
+    "Steam Elemental": 2,
+    "Geyser Spirit": 2,
+    "Sulphur Crawler": 2,
+    "Ember Swarm": 2,
+    "Molten Serpent": 2,
+    "Smoke Drake": 1,
+    "Flame Oracle": 2
+   }
+  },
+  {
+   "x": 90,
+   "y": 10,
    "w": 40,
    "h": 30,
    "start": [
@@ -39519,284 +39683,20 @@
    ],
    "pulls": [
     [
-     37,
+     13,
      28
     ],
     [
-     37,
-     13
-    ],
-    [
-     26,
-     6
-    ],
-    [
-     11,
-     6
-    ]
-   ],
-   "zone": "The Emberdeep",
-   "table_zone": "The Ashen Reach",
-   "table_kind": "cave",
-   "cave": "The Emberdeep",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Fire Sprite": 3,
-    "Flame Elemental": 4,
-    "Magma Elemental": 3,
-    "Cinder Hound": 3,
-    "Ash Wraith": 3,
-    "Lava Lord": 1,
-    "Earth Elemental": 3,
-    "Obsidian Shardling": 2,
-    "Basalt Guardian": 2,
-    "Steam Elemental": 2,
-    "Geyser Spirit": 2,
-    "Sulphur Crawler": 2,
-    "Ember Swarm": 2,
-    "Molten Serpent": 2,
-    "Smoke Drake": 1,
-    "Flame Oracle": 2
-   }
-  },
-  {
-   "x": 80,
-   "y": 130,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     31,
-     28
-    ],
-    [
-     35,
-     22
-    ],
-    [
-     35,
-     9
-    ]
-   ],
-   "zone": "The Emberdeep",
-   "table_zone": "The Ashen Reach",
-   "table_kind": "cave",
-   "cave": "The Emberdeep",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Fire Sprite": 3,
-    "Flame Elemental": 4,
-    "Magma Elemental": 3,
-    "Cinder Hound": 3,
-    "Ash Wraith": 3,
-    "Lava Lord": 1,
-    "Earth Elemental": 3,
-    "Obsidian Shardling": 2,
-    "Basalt Guardian": 2,
-    "Steam Elemental": 2,
-    "Geyser Spirit": 2,
-    "Sulphur Crawler": 2,
-    "Ember Swarm": 2,
-    "Molten Serpent": 2,
-    "Smoke Drake": 1,
-    "Flame Oracle": 2
-   }
-  },
-  {
-   "x": 40,
-   "y": 130,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    12
-   ],
-   "pulls": [
-    [
-     29,
-     28
-    ],
-    [
-     36,
-     28
-    ],
-    [
-     35,
-     24
-    ],
-    [
-     35,
-     17
-    ]
-   ],
-   "zone": "The Emberdeep",
-   "table_zone": "The Ashen Reach",
-   "table_kind": "cave",
-   "cave": "The Emberdeep",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Fire Sprite": 3,
-    "Flame Elemental": 4,
-    "Magma Elemental": 3,
-    "Cinder Hound": 3,
-    "Ash Wraith": 3,
-    "Lava Lord": 1,
-    "Earth Elemental": 3,
-    "Obsidian Shardling": 2,
-    "Basalt Guardian": 2,
-    "Steam Elemental": 2,
-    "Geyser Spirit": 2,
-    "Sulphur Crawler": 2,
-    "Ember Swarm": 2,
-    "Molten Serpent": 2,
-    "Smoke Drake": 1,
-    "Flame Oracle": 2
-   }
-  },
-  {
-   "x": 110,
-   "y": 70,
-   "w": 40,
-   "h": 30,
-   "start": [
-    36,
-    28
-   ],
-   "arena": [
-    2,
-    2
-   ],
-   "pulls": [
-    [
-     35,
-     20
-    ],
-    [
-     25,
-     10
-    ],
-    [
-     7,
-     9
-    ]
-   ],
-   "zone": "The Emberdeep",
-   "table_zone": "The Ashen Reach",
-   "table_kind": "cave",
-   "cave": "The Emberdeep",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Fire Sprite": 3,
-    "Flame Elemental": 4,
-    "Magma Elemental": 3,
-    "Cinder Hound": 3,
-    "Ash Wraith": 3,
-    "Lava Lord": 1,
-    "Earth Elemental": 3,
-    "Obsidian Shardling": 2,
-    "Basalt Guardian": 2,
-    "Steam Elemental": 2,
-    "Geyser Spirit": 2,
-    "Sulphur Crawler": 2,
-    "Ember Swarm": 2,
-    "Molten Serpent": 2,
-    "Smoke Drake": 1,
-    "Flame Oracle": 2
-   }
-  },
-  {
-   "x": 60,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    30,
-    4
-   ],
-   "pulls": [
-    [
-     29,
-     28
-    ],
-    [
-     28,
-     20
-    ],
-    [
-     32,
-     9
-    ]
-   ],
-   "zone": "The Emberdeep",
-   "table_zone": "The Ashen Reach",
-   "table_kind": "cave",
-   "cave": "The Emberdeep",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Fire Sprite": 3,
-    "Flame Elemental": 4,
-    "Magma Elemental": 3,
-    "Cinder Hound": 3,
-    "Ash Wraith": 3,
-    "Lava Lord": 1,
-    "Earth Elemental": 3,
-    "Obsidian Shardling": 2,
-    "Basalt Guardian": 2,
-    "Steam Elemental": 2,
-    "Geyser Spirit": 2,
-    "Sulphur Crawler": 2,
-    "Ember Swarm": 2,
-    "Molten Serpent": 2,
-    "Smoke Drake": 1,
-    "Flame Oracle": 2
-   }
-  },
-  {
-   "x": 110,
-   "y": 40,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    10
-   ],
-   "pulls": [
-    [
-     14,
+     5,
      28
     ],
     [
      4,
-     27
+     21
     ],
     [
      4,
-     15
+     12
     ]
    ],
    "zone": "The Emberdeep",
@@ -39825,8 +39725,8 @@
    }
   },
   {
-   "x": 80,
-   "y": 150,
+   "x": 90,
+   "y": 110,
    "w": 40,
    "h": 30,
    "start": [
@@ -39835,39 +39735,101 @@
    ],
    "arena": [
     2,
-    19
+    15
    ],
    "pulls": [
     [
      16,
-     28
+     24
     ],
     [
-     8,
-     28
+     16,
+     14
+    ],
+    [
+     13,
+     7
     ],
     [
      4,
-     23
+     8
     ]
    ],
-   "zone": "The Exclusion Zone",
-   "table_zone": "Deadwind East",
+   "zone": "The Emberdeep",
+   "table_zone": "The Ashen Reach",
    "table_kind": "cave",
-   "cave": "The Exclusion Zone",
+   "cave": "The Emberdeep",
    "hidden": false,
    "dungeon": true,
    "trash": {
-    "Exclusion Ogre": 4,
-    "Heaped Abomination": 4,
-    "Bursting Walker": 4,
-    "Brood Seepwidow": 4,
-    "Brood Hatchling Swarm": 4,
-    "Brood Burrower": 4,
-    "Archive Wraith": 4,
-    "Archive Anomaly": 4,
-    "Hollow Guardian": 4,
-    "Swarming Pages": 4
+    "Fire Sprite": 3,
+    "Flame Elemental": 4,
+    "Magma Elemental": 3,
+    "Cinder Hound": 3,
+    "Ash Wraith": 3,
+    "Lava Lord": 1,
+    "Earth Elemental": 3,
+    "Obsidian Shardling": 2,
+    "Basalt Guardian": 2,
+    "Steam Elemental": 2,
+    "Geyser Spirit": 2,
+    "Sulphur Crawler": 2,
+    "Ember Swarm": 2,
+    "Molten Serpent": 2,
+    "Smoke Drake": 1,
+    "Flame Oracle": 2
+   }
+  },
+  {
+   "x": 80,
+   "y": 40,
+   "w": 40,
+   "h": 30,
+   "start": [
+    23,
+    28
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     22,
+     21
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     4,
+     9
+    ]
+   ],
+   "zone": "The Emberdeep",
+   "table_zone": "The Ashen Reach",
+   "table_kind": "cave",
+   "cave": "The Emberdeep",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Fire Sprite": 3,
+    "Flame Elemental": 4,
+    "Magma Elemental": 3,
+    "Cinder Hound": 3,
+    "Ash Wraith": 3,
+    "Lava Lord": 1,
+    "Earth Elemental": 3,
+    "Obsidian Shardling": 2,
+    "Basalt Guardian": 2,
+    "Steam Elemental": 2,
+    "Geyser Spirit": 2,
+    "Sulphur Crawler": 2,
+    "Ember Swarm": 2,
+    "Molten Serpent": 2,
+    "Smoke Drake": 1,
+    "Flame Oracle": 2
    }
   },
   {
@@ -39895,102 +39857,6 @@
     [
      35,
      15
-    ]
-   ],
-   "zone": "The Exclusion Zone",
-   "table_zone": "Deadwind East",
-   "table_kind": "cave",
-   "cave": "The Exclusion Zone",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Exclusion Ogre": 4,
-    "Heaped Abomination": 4,
-    "Bursting Walker": 4,
-    "Brood Seepwidow": 4,
-    "Brood Hatchling Swarm": 4,
-    "Brood Burrower": 4,
-    "Archive Wraith": 4,
-    "Archive Anomaly": 4,
-    "Hollow Guardian": 4,
-    "Swarming Pages": 4
-   }
-  },
-  {
-   "x": 140,
-   "y": 100,
-   "w": 40,
-   "h": 30,
-   "start": [
-    21,
-    22
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     29,
-     20
-    ],
-    [
-     35,
-     19
-    ],
-    [
-     35,
-     7
-    ]
-   ],
-   "zone": "The Exclusion Zone",
-   "table_zone": "Deadwind East",
-   "table_kind": "cave",
-   "cave": "The Exclusion Zone",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Exclusion Ogre": 4,
-    "Heaped Abomination": 4,
-    "Bursting Walker": 4,
-    "Brood Seepwidow": 4,
-    "Brood Hatchling Swarm": 4,
-    "Brood Burrower": 4,
-    "Archive Wraith": 4,
-    "Archive Anomaly": 4,
-    "Hollow Guardian": 4,
-    "Swarming Pages": 4
-   }
-  },
-  {
-   "x": 10,
-   "y": 70,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    26,
-    2
-   ],
-   "pulls": [
-    [
-     27,
-     26
-    ],
-    [
-     27,
-     19
-    ],
-    [
-     23,
-     13
-    ],
-    [
-     24,
-     7
     ]
    ],
    "zone": "The Exclusion Zone",
@@ -40059,8 +39925,8 @@
    }
   },
   {
-   "x": 110,
-   "y": 20,
+   "x": 10,
+   "y": 70,
    "w": 40,
    "h": 30,
    "start": [
@@ -40068,21 +39934,21 @@
     28
    ],
    "arena": [
-    2,
-    7
+    26,
+    2
    ],
    "pulls": [
     [
-     9,
-     20
+     27,
+     26
     ],
     [
-     4,
-     21
+     27,
+     16
     ],
     [
-     4,
-     13
+     24,
+     7
     ]
    ],
    "zone": "The Exclusion Zone",
@@ -40105,8 +39971,58 @@
    }
   },
   {
-   "x": 100,
-   "y": 110,
+   "x": 140,
+   "y": 100,
+   "w": 40,
+   "h": 30,
+   "start": [
+    21,
+    22
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     29,
+     20
+    ],
+    [
+     36,
+     20
+    ],
+    [
+     35,
+     15
+    ],
+    [
+     35,
+     7
+    ]
+   ],
+   "zone": "The Exclusion Zone",
+   "table_zone": "Deadwind East",
+   "table_kind": "cave",
+   "cave": "The Exclusion Zone",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Exclusion Ogre": 4,
+    "Heaped Abomination": 4,
+    "Bursting Walker": 4,
+    "Brood Seepwidow": 4,
+    "Brood Hatchling Swarm": 4,
+    "Brood Burrower": 4,
+    "Archive Wraith": 4,
+    "Archive Anomaly": 4,
+    "Hollow Guardian": 4,
+    "Swarming Pages": 4
+   }
+  },
+  {
+   "x": 70,
+   "y": 0,
    "w": 40,
    "h": 30,
    "start": [
@@ -40114,74 +40030,90 @@
     28
    ],
    "arena": [
-    36,
-    2
+    37,
+    12
    ],
    "pulls": [
     [
-     31,
+     29,
      28
     ],
     [
-     34,
-     22
+     35,
+     27
     ],
     [
-     34,
-     8
+     35,
+     17
     ]
    ],
-   "zone": "The Exclusion Zone: The Foot",
+   "zone": "The Exclusion Zone",
    "table_zone": "Deadwind East",
    "table_kind": "cave",
-   "cave": "The Exclusion Zone: The Foot",
+   "cave": "The Exclusion Zone",
    "hidden": false,
    "dungeon": true,
    "trash": {
-    "Bubbler Slagcrawler": 4,
-    "Stopped Volunteer": 4,
-    "Moment Without End": 4,
-    "Aged Volunteer": 4
+    "Exclusion Ogre": 4,
+    "Heaped Abomination": 4,
+    "Bursting Walker": 4,
+    "Brood Seepwidow": 4,
+    "Brood Hatchling Swarm": 4,
+    "Brood Burrower": 4,
+    "Archive Wraith": 4,
+    "Archive Anomaly": 4,
+    "Hollow Guardian": 4,
+    "Swarming Pages": 4
    }
   },
   {
-   "x": 100,
-   "y": 60,
+   "x": 70,
+   "y": 30,
    "w": 40,
    "h": 30,
    "start": [
-    20,
-    26
+    29,
+    28
    ],
    "arena": [
-    36,
+    2,
     2
    ],
    "pulls": [
     [
-     31,
-     26
+     30,
+     17
     ],
     [
-     34,
-     21
+     22,
+     11
     ],
     [
-     34,
-     8
+     11,
+     10
+    ],
+    [
+     4,
+     10
     ]
    ],
-   "zone": "The Exclusion Zone: The Foot",
+   "zone": "The Exclusion Zone",
    "table_zone": "Deadwind East",
    "table_kind": "cave",
-   "cave": "The Exclusion Zone: The Foot",
+   "cave": "The Exclusion Zone",
    "hidden": false,
    "dungeon": true,
    "trash": {
-    "Bubbler Slagcrawler": 4,
-    "Stopped Volunteer": 4,
-    "Moment Without End": 4,
-    "Aged Volunteer": 4
+    "Exclusion Ogre": 4,
+    "Heaped Abomination": 4,
+    "Bursting Walker": 4,
+    "Brood Seepwidow": 4,
+    "Brood Hatchling Swarm": 4,
+    "Brood Burrower": 4,
+    "Archive Wraith": 4,
+    "Archive Anomaly": 4,
+    "Hollow Guardian": 4,
+    "Swarming Pages": 4
    }
   },
   {
@@ -40265,6 +40197,90 @@
    }
   },
   {
+   "x": 100,
+   "y": 110,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    36,
+    2
+   ],
+   "pulls": [
+    [
+     31,
+     28
+    ],
+    [
+     34,
+     26
+    ],
+    [
+     34,
+     17
+    ],
+    [
+     34,
+     8
+    ]
+   ],
+   "zone": "The Exclusion Zone: The Foot",
+   "table_zone": "Deadwind East",
+   "table_kind": "cave",
+   "cave": "The Exclusion Zone: The Foot",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Bubbler Slagcrawler": 4,
+    "Stopped Volunteer": 4,
+    "Moment Without End": 4,
+    "Aged Volunteer": 4
+   }
+  },
+  {
+   "x": 100,
+   "y": 60,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    26
+   ],
+   "arena": [
+    36,
+    2
+   ],
+   "pulls": [
+    [
+     31,
+     26
+    ],
+    [
+     34,
+     21
+    ],
+    [
+     34,
+     8
+    ]
+   ],
+   "zone": "The Exclusion Zone: The Foot",
+   "table_zone": "Deadwind East",
+   "table_kind": "cave",
+   "cave": "The Exclusion Zone: The Foot",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Bubbler Slagcrawler": 4,
+    "Stopped Volunteer": 4,
+    "Moment Without End": 4,
+    "Aged Volunteer": 4
+   }
+  },
+  {
    "x": 0,
    "y": 30,
    "w": 40,
@@ -40305,30 +40321,34 @@
    }
   },
   {
-   "x": 70,
-   "y": 0,
+   "x": 80,
+   "y": 130,
    "w": 40,
    "h": 30,
    "start": [
     20,
-    20
+    22
    ],
    "arena": [
-    2,
-    12
+    3,
+    2
    ],
    "pulls": [
     [
-     15,
-     18
+     12,
+     20
     ],
     [
-     9,
-     19
+     4,
+     20
     ],
     [
-     6,
-     14
+     5,
+     15
+    ],
+    [
+     5,
+     8
     ]
    ],
    "zone": "The Exclusion Zone: The Reactor Hall",
@@ -40348,7 +40368,7 @@
   },
   {
    "x": 0,
-   "y": 30,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
@@ -40361,20 +40381,154 @@
    ],
    "pulls": [
     [
-     23,
-     24
-    ],
-    [
-     29,
-     17
+     30,
+     27
     ],
     [
      35,
-     18
+     27
+    ],
+    [
+     37,
+     20
     ],
     [
      35,
      9
+    ]
+   ],
+   "zone": "The Exclusion Zone: The Reactor Hall",
+   "table_zone": "Deadwind East",
+   "table_kind": "cave",
+   "cave": "The Exclusion Zone: The Reactor Hall",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Bubbler Slagcrawler": 4,
+    "Bubbler Wyrm": 4,
+    "Bubbler Ooze": 4,
+    "Stopped Volunteer": 4,
+    "Moment Without End": 4,
+    "Aged Volunteer": 4
+   }
+  },
+  {
+   "x": 120,
+   "y": 10,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    10
+   ],
+   "pulls": [
+    [
+     29,
+     28
+    ],
+    [
+     37,
+     28
+    ],
+    [
+     35,
+     23
+    ],
+    [
+     35,
+     15
+    ]
+   ],
+   "zone": "The Exclusion Zone: The Reactor Hall",
+   "table_zone": "Deadwind East",
+   "table_kind": "cave",
+   "cave": "The Exclusion Zone: The Reactor Hall",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Bubbler Slagcrawler": 4,
+    "Bubbler Wyrm": 4,
+    "Bubbler Ooze": 4,
+    "Stopped Volunteer": 4,
+    "Moment Without End": 4,
+    "Aged Volunteer": 4
+   }
+  },
+  {
+   "x": 60,
+   "y": 50,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    36,
+    5
+   ],
+   "pulls": [
+    [
+     30,
+     28
+    ],
+    [
+     38,
+     23
+    ],
+    [
+     38,
+     11
+    ]
+   ],
+   "zone": "The Exclusion Zone: The Reactor Hall",
+   "table_zone": "Deadwind East",
+   "table_kind": "cave",
+   "cave": "The Exclusion Zone: The Reactor Hall",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Bubbler Slagcrawler": 4,
+    "Bubbler Wyrm": 4,
+    "Bubbler Ooze": 4,
+    "Stopped Volunteer": 4,
+    "Moment Without End": 4,
+    "Aged Volunteer": 4
+   }
+  },
+  {
+   "x": 120,
+   "y": 130,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    20
+   ],
+   "arena": [
+    2,
+    18
+   ],
+   "pulls": [
+    [
+     15,
+     18
+    ],
+    [
+     14,
+     9
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     11
     ]
    ],
    "zone": "The Exclusion Zone: The Reactor Hall",
@@ -40439,12 +40593,12 @@
    }
   },
   {
-   "x": 110,
-   "y": 100,
+   "x": 10,
+   "y": 80,
    "w": 40,
    "h": 30,
    "start": [
-    22,
+    23,
     28
    ],
    "arena": [
@@ -40454,7 +40608,7 @@
    "pulls": [
     [
      33,
-     28
+     27
     ],
     [
      35,
@@ -40463,136 +40617,6 @@
     [
      35,
      8
-    ]
-   ],
-   "zone": "The Exclusion Zone: The Reactor Hall",
-   "table_zone": "Deadwind East",
-   "table_kind": "cave",
-   "cave": "The Exclusion Zone: The Reactor Hall",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Bubbler Slagcrawler": 4,
-    "Bubbler Wyrm": 4,
-    "Bubbler Ooze": 4,
-    "Stopped Volunteer": 4,
-    "Moment Without End": 4,
-    "Aged Volunteer": 4
-   }
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    15,
-    28
-   ],
-   "arena": [
-    37,
-    16
-   ],
-   "pulls": [
-    [
-     19,
-     23
-    ],
-    [
-     28,
-     25
-    ],
-    [
-     36,
-     25
-    ],
-    [
-     35,
-     21
-    ]
-   ],
-   "zone": "The Exclusion Zone: The Reactor Hall",
-   "table_zone": "Deadwind East",
-   "table_kind": "cave",
-   "cave": "The Exclusion Zone: The Reactor Hall",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Bubbler Slagcrawler": 4,
-    "Bubbler Wyrm": 4,
-    "Bubbler Ooze": 4,
-    "Stopped Volunteer": 4,
-    "Moment Without End": 4,
-    "Aged Volunteer": 4
-   }
-  },
-  {
-   "x": 60,
-   "y": 50,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    36,
-    5
-   ],
-   "pulls": [
-    [
-     30,
-     28
-    ],
-    [
-     38,
-     23
-    ],
-    [
-     38,
-     11
-    ]
-   ],
-   "zone": "The Exclusion Zone: The Reactor Hall",
-   "table_zone": "Deadwind East",
-   "table_kind": "cave",
-   "cave": "The Exclusion Zone: The Reactor Hall",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Bubbler Slagcrawler": 4,
-    "Bubbler Wyrm": 4,
-    "Bubbler Ooze": 4,
-    "Stopped Volunteer": 4,
-    "Moment Without End": 4,
-    "Aged Volunteer": 4
-   }
-  },
-  {
-   "x": 140,
-   "y": 130,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    9
-   ],
-   "pulls": [
-    [
-     30,
-     28
-    ],
-    [
-     37,
-     24
-    ],
-    [
-     35,
-     14
     ]
    ],
    "zone": "The Fading Firmament",
@@ -40607,8 +40631,8 @@
    }
   },
   {
-   "x": 250,
-   "y": 110,
+   "x": 240,
+   "y": 80,
    "w": 40,
    "h": 30,
    "start": [
@@ -40649,30 +40673,34 @@
    }
   },
   {
-   "x": 140,
-   "y": 200,
+   "x": 120,
+   "y": 70,
    "w": 40,
    "h": 30,
    "start": [
-    23,
+    20,
     28
    ],
    "arena": [
-    22,
-    3
+    37,
+    10
    ],
    "pulls": [
     [
-     32,
-     26
+     29,
+     28
     ],
     [
-     32,
-     14
+     37,
+     28
     ],
     [
-     25,
-     8
+     35,
+     23
+    ],
+    [
+     35,
+     15
     ]
    ],
    "zone": "The Fading Firmament",
@@ -40687,29 +40715,75 @@
    }
   },
   {
-   "x": 70,
-   "y": 60,
+   "x": 180,
+   "y": 200,
    "w": 40,
    "h": 30,
    "start": [
-    19,
+    18,
     28
    ],
    "arena": [
     37,
+    3
+   ],
+   "pulls": [
+    [
+     18,
+     19
+    ],
+    [
+     17,
+     12
+    ],
+    [
+     23,
+     7
+    ],
+    [
+     29,
+     3
+    ]
+   ],
+   "zone": "The Fading Firmament",
+   "table_zone": "The Fading Firmament",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Dusk Kestrel": 5,
+    "Fading Wisp": 4
+   }
+  },
+  {
+   "x": 100,
+   "y": 200,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
     2
    ],
    "pulls": [
     [
-     22,
-     23
+     13,
+     28
     ],
     [
-     30,
-     20
+     6,
+     25
     ],
     [
-     35,
+     4,
+     18
+    ],
+    [
+     4,
      9
     ]
    ],
@@ -40725,8 +40799,8 @@
    }
   },
   {
-   "x": 30,
-   "y": 150,
+   "x": 200,
+   "y": 30,
    "w": 40,
    "h": 30,
    "start": [
@@ -40734,59 +40808,21 @@
     28
    ],
    "arena": [
-    37,
-    2
+    35,
+    11
    ],
    "pulls": [
     [
-     31,
+     29,
      28
-    ],
-    [
-     35,
-     22
     ],
     [
      37,
-     11
-    ]
-   ],
-   "zone": "The Fading Firmament",
-   "table_zone": "The Fading Firmament",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Dusk Kestrel": 5,
-    "Fading Wisp": 4
-   }
-  },
-  {
-   "x": 160,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    7
-   ],
-   "pulls": [
-    [
-     14,
-     28
+     23
     ],
     [
-     4,
-     25
-    ],
-    [
-     4,
-     13
+     37,
+     16
     ]
    ],
    "zone": "The Fading Firmament",
@@ -40865,8 +40901,12 @@
      28
     ],
     [
-     33,
-     20
+     37,
+     25
+    ],
+    [
+     35,
+     18
     ],
     [
      35,
@@ -40999,7 +41039,11 @@
      22
     ],
     [
-     12,
+     15,
+     13
+    ],
+    [
+     7,
      11
     ],
     [

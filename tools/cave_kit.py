@@ -18,10 +18,13 @@ A plan is a dict:
     floors      floor key -> (texture, brightness)
     pools       [(cx, cy, rx, ry, turn)], water=(shallow, brightness, deep, brightness)
     more_doors  [(x, y)] any door after the first; link it to a room yourself
+    solid_floors (floor key,) floors you can see and not cross: a lava lake with islands in it. Rooms named "_under..." are painted first,
+                then the links, then the rest, so a lake is an "_under" room and a causeway goes over it
     solid_pools True where the pools are lava or a hole, so nobody wades across them (or how much of the pool is, 0 to 1)
     effects     what the air's like (shade, light, weather), where world/zone_effects.py doesn't already say
     glows       [("pool" or a floor key, colour, tiles, strength)]; torches, lamps and the rest light themselves
     bosses      [(x, y, name)], final=, chests=[(x, y)]
+    packs       [(level, [(x, y, creature)])] a dungeon's trash, placed by hand; without it a cave rolls its own
     dressing    [(prop, x, y, height, "core" | "wall" | False)]
     bits        [(prop, height)] low things lying about in the middle of the floor, walked straight over
     edge        [(prop, height)] for along the walls of any room that hasn't its own
@@ -125,6 +128,8 @@ class CaveKit:
             q["dressing"] = list(p["dressing"])
             E.PLAN[n] = q
             self._furnish(q)
+            if p.get("solid_floors"):
+                q["wet"] = self._wet(n)
 
     # ------------------------------------------------------------------------------------------ dressing the walls
     def _furnish(self, P):
@@ -187,6 +192,11 @@ class CaveKit:
                     near.append((x, y))
                     P["dressing"].append((n, int(x), int(y), h, False))
 
+    def _wet(self, name):
+        import numpy as np
+        floors, _w, _e = self.E.regions(name)
+        return np.logical_or.reduce([floors[k] for k in self.plans[name]["solid_floors"]])
+
     # ------------------------------------------------------------------------------------------ the map
     def build(self, name):
         E, P = self.E, self.plans[name]
@@ -195,10 +205,17 @@ class CaveKit:
             zone.collision_layer[y][x] = None
         zone.is_cave = True
         zone.region = P["region"]
-        zone.fixed_spawns = P.get("fixed_spawns", False)
+        zone.fixed_spawns = bool(P.get("packs")) or P.get("fixed_spawns", False)
         self.BOSSES[name].clear()
         self.BOSSES[name].update({n: (x, y) for (x, y, n) in zone.boss_positions})
         reach = E._reach(zone, P["start"])
+        if P.get("solid_floors"):                       # what's left when the lake is
+            wet, kept = E.PLAN[name]["wet"], [list(r) for r in zone.collision_layer]
+            self._flood(zone, wet)
+            reach = E._reach(zone, P["start"])
+            zone.collision_layer[:] = kept
+            lost = [b for b in zone.boss_positions + zone.heroic_boss_positions if tuple(b[:2]) not in reach]
+            assert not lost, (name, "stood in the lake, or cut off by it", lost)
         self.CHESTS[name][:] = []
         for (x, y) in P.get("chests", ()):
             _d, cx, cy = min((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-5, 6) for dx in range(-5, 6)
@@ -210,10 +227,17 @@ class CaveKit:
                 self.ROOM_NAMES[name][s["table_key"]] = (s["x"], s["y"], s["w"], s["h"])
         return zone, b
 
+    @staticmethod
+    def _flood(zone, wet):
+        for y, x in zip(*wet.nonzero()):
+            zone.collision_layer[int(y)][int(x)] = "rock"
+
     def generate(self, name):
         from tools.handbuilt_vot_caves import register_baked
         zone, _b = self.build(name)
         register_baked(zone, self.plans[name]["baked"])
+        if self.plans[name].get("solid_floors"):
+            self._flood(zone, self.E.PLAN[name]["wet"])
         if self.plans[name].get("solid_pools"):
             k = {True: 0.80}.get(self.plans[name]["solid_pools"], self.plans[name]["solid_pools"])
             # lava, or a hole with nothing under it: you go round. (Painted as a pool; only the game's own copy is solid.)
@@ -225,9 +249,22 @@ class CaveKit:
         for (x, y) in self.CHESTS[name]:
             if zone.get_tile(x, y, "interaction") is None:
                 zone.set_tile(x, y, "chest", "interaction")
+        if self.plans[name].get("packs"):                       # a dungeon's: placed by hand, and each fights together
+            from world.dungeon_packs import attach_packs
+            avoid = [self.plans[name]["door"], *self.plans[name].get("more_doors", ())] + [tuple(b[:2]) for b in zone.boss_positions]
+            attach_packs(zone, [self._stand(zone, name, lvl, spots) for lvl, spots in self.plans[name]["packs"]], avoid=avoid)
         for k, v in self.plans[name].get("effects", {}).items():
             setattr(zone, k, list(v) if isinstance(v, list) else dict(v))
         return zone
+
+    def _stand(self, zone, name, lvl, spots):
+        """A pack's members, each on the nearest floor you can walk to."""
+        reach = self.E._reach(zone, self.plans[name]["start"])
+        out = []
+        for (x, y, who) in spots:
+            _d, sx, sy = min((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-7, 8) for dx in range(-7, 8) if (x + dx, y + dy) in reach)
+            out.append((sx, sy, who, lvl))
+        return out
 
     # ------------------------------------------------------------------------------------------ the painting
     def spec(self, name):
@@ -334,10 +371,15 @@ class CaveKit:
         tm = self.build(name)[0]
         for (x, y) in self.CHESTS[name]:
             tm.set_tile(x, y, "chest", "interaction")
+        lake = set()
+        if self.plans[name].get("solid_floors"):        # nothing's hidden across a lake you can't cross, or in it
+            wet = self.E.PLAN[name]["wet"]
+            self._flood(tm, wet)
+            lake = {(int(x), int(y)) for y, x in zip(*wet.nonzero())}
         rest = [s for s in doc["secrets"] if s["zone"] != name]
         done = []
         for s in mine:
-            taken = P3.taken_tiles(rest + done, name)
+            taken = set(P3.taken_tiles(rest + done, name)) | lake
             c = (P3.glades(tm, taken) or P3.nooks(tm, taken) or [None])[0]
             if c is None:
                 raise AssertionError((name, "no wall thick enough for", s["id"]))
