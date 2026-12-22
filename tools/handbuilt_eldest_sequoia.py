@@ -23,77 +23,87 @@ THE SKY IS THE WALL on map 2: off a branch is down. The crown's "rock" is open a
 (tools/bake_eldest_crown.py): the loop the branches ring in is the tree's foliage, everything else is the ground a
 long way below, and every branch has a lush fringe of leaves. No walls anywhere (Kyle, 15 Nov 2026).
 
+Rebuilt 22 Dec 2026 (Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"):
+the trunk on tools/cave_kit.py, the crown on its own painting with branches nearly twice as wide. What you remember: the Venture Co.'s sold the
+tree already, room by room, and there's a sign up in every one with who's bought it. And the roc's nest has a pay cart in it, and somebody's boat.
+
 HARD CONTRACTS (world/portal_manager.py)
-    trunk (50,120) <-> Stonetalon West (96,70)       the burned door
+    trunk (50,123) <-> Stonetalon West (96,70)       the burned door
     trunk (50,3)   <-> crown (56,96)                 the top of the trunk onto the Great Bough
     crown (56,3)   ->  Stonetalon West (96,70)       ONE WAY: after the Eldest, back down to the foot of the tree
 """
 from world.tilemap import Tilemap
 from tools.handbuilt_vot_caves import CaveLayout, register_baked  # noqa: F401
 from tools.handbuilt_echo_caves import cavern, tube
+from tools.cave_kit import CaveKit, lobes, room
 
-STP = "assets/tiles/stonetalon/props/"
 TRUNK, CROWN = "The Eldest Sequoia", "The Eldest's Crown"
 BAKED = {"trunk": "assets/tiles/stonetalon/baked_eldest_trunk", "crown": "assets/tiles/stonetalon/baked_eldest_crown"}
 
-# ------------------------------------------------------------------------------------------------ the trunk
+# ------------------------------------------------------------------------------------------------ the trunk (on tools/cave_kit.py)
 TW, TH = 100, 124
-T_PORTAL, T_UP = (50, 120), (50, 3)
-T_CAVERNS = {   # (cx, cy, rx, ry, rot, phase, name)
-    "door":      (50, 114, 9, 6, 0, 0.4, "The Burned Door"),
-    "rigging":   (50, 94, 18, 10, 0, 1.1, "The Rigging Hall"),
-    "gal_a":     (24, 80, 8, 5, 20, 0.7, "The Galleries"),
-    "gal_b":     (14, 64, 7, 6, 0, 1.9, "The Galleries"),
-    "gal_c":     (30, 58, 6, 5, -15, 2.6, "The Galleries"),
-    "queen":     (18, 42, 11, 8, 0, 1.3, "The Queen's Gallery"),
-    "sapwell":   (80, 62, 12, 9, 0, 0.9, "The Sap Well"),
-    "ring_a":    (50, 66, 12, 7, 0, 2.2, "The Heartwood Stair"),
-    "ring_b":    (54, 42, 11, 7, 0, 0.6, "The Heartwood Stair"),
-    "upper":     (50, 14, 16, 8, 0, 1.6, "The Upper Trunk"),
-}
-T_PATHS = {
-    "in":        ([(50, 120), (50, 112), (50, 104)], 5.5, 6.0),
-    "gal_1":     ([(36, 92), (28, 86), (24, 80)], 4.0, 4.0),
-    "gal_2":     ([(22, 76), (16, 70), (14, 64)], 3.5, 3.5),
-    "gal_3":     ([(16, 62), (24, 60), (30, 58)], 3.5, 3.5),
-    "gal_4":     ([(14, 60), (14, 52), (18, 46)], 3.5, 3.5),
-    "gal_back":  ([(28, 46), (38, 46), (46, 44)], 3.5, 3.5),       # the warren comes out on the stair
-    "sap":       ([(64, 90), (74, 80), (80, 70)], 4.0, 4.0),
-    "stair_1":   ([(50, 84), (50, 76), (50, 70)], 5.0, 5.0),
-    "stair_2":   ([(52, 60), (54, 52), (54, 46)], 5.0, 5.0),
-    "stair_3":   ([(54, 36), (52, 28), (50, 20)], 5.0, 5.0),
-    "out":       ([(50, 10), (50, 6), (50, 3)], 4.0, 4.0),
-}
-T_SPINE = [(50, 30, 3.0, 4.0)]         # a knot in the heartwood the stair winds past
-#: (x, y, name, required)
-T_BOSSES = [(50, 92, "Rigboss Gazzle", True), (18, 40, "The Heartrot Queen", True), (82, 60, "Ambermaw", False)]
-T_CHESTS = [(10, 66), (90, 64), (62, 12)]
+T_PORTAL, T_UP = (50, 123), (50, 3)
+STM = "stonetalon/materials/st_"
+_RIG = [("st_log_redwood", 3), ("st_powder_kegs", 3), ("st_steam_winch", 4), ("st_log_deck", 4), ("st_climbing_rig", 5)]
+_BUG = [("wt_shelf_fungus", 4), ("st_nurse_log", 3), ("den_nest_mound", 3), ("wt_pale_mushrooms", 3)]
+_SAP = [("wt_sap_drip", 4), ("wt_sap_blister", 4), ("wt_sap_barrels", 3)]
+_WOOD = [("wt_knot_hole", 4), ("wt_shelf_fungus", 4), ("wt_sap_drip", 4), ("wt_lichen_tuft", 3)]
+#: they've sold it already, room by room
+_sold = [("sf_signboard", x, y, 3, "core") for x, y in ((56, 110), (44, 98), (27, 74), (24, 34), (88, 66), (46, 62), (60, 40), (42, 12))]
+TRUNK_PLAN = dict(
+    region="Stonetalon West", slug="eldest_trunk", baked=BAKED["trunk"], seed=341, size=(TW, TH), door=T_PORTAL, start=(50, 118), more_doors=[T_UP],
+    desc="Inside the greatest of Stonetalon's sequoias: hollowed by fire, bored by beetles, and the Venture Co. climbing it on ropes.",
+    rooms={"The Burned Door": room(lobes((50, 112, 16, 10)), "ash", "bark", edge=[("st_powder_kegs", 3), ("st_log_redwood", 3)]), "The Rigging Hall": room(lobes((50, 92, 25, 12)), "wood", edge=_RIG),
+           "The Galleries": room(lobes((22, 78, 12, 8), (14, 64, 9, 8), (28, 59, 8, 6)), "bug", "bark", edge=_BUG), "The Queen's Gallery": room(lobes((20, 39, 16, 11)), "bug", "bark", edge=_BUG),
+           "The Sap Well": room(lobes((82, 62, 14, 13)), "wood", edge=_SAP), "The Heartwood Stair": room(lobes((52, 66, 11, 9), (54, 44, 13, 9)), "wood", edge=_WOOD), "The Upper Trunk": room(lobes((50, 14, 24, 11)), "light", edge=_RIG)},
+    links=[([(50, 100), (50, 88)], 14, "wood"), ([(34, 88), (22, 78)], 8, "bug"), ([(20, 76), (14, 64)], 8, "bug"), ([(14, 62), (18, 44)], 8, "bug"), ([(28, 42), (48, 44)], 8, "bug"), ([(66, 88), (80, 70)], 9, "wood"), ([(76, 54), (60, 45)], 7, "wood"),
+           ([(50, 86), (52, 66)], 10, "wood"), ([(52, 64), (54, 46)], 10, "wood"), ([(54, 42), (50, 18)], 11, "wood"), ([(50, 12), (50, 3)], 8, "light")],
+    pools=[(84, 58, 7.5, 5, 0)], water=(STM + "heartwood_floor", .72, STM + "sap_pool", 1.0), glows=[("pool", (235, 150, 40), 3.0, .50)],
+    floors={"ash": (STM + "bark_litter", .66), "wood": (STM + "heartwood_floor", .90), "bug": (STM + "beetle_galleries", .88), "light": (STM + "heartwood_floor", 1.12)},
+    walls={"wall": (STM + "ring_wall", .90), "bark": (STM + "inner_bark_wall", .84)}, cfg=dict(ao=0.42, lip_col=(0.92, 0.66, 0.40), deep_dark=0.35, foam_col=(230, 170, 90)),
+    bosses=[(50, 92, "Rigboss Gazzle"), (18, 38, "The Heartrot Queen"), (78, 66, "Ambermaw")], final="Rigboss Gazzle", chests=[(10, 66), (92, 66), (68, 14)], bits=[("den_rock_rubble", 1), ("wt_fallen_leaf", 1)],
+    packs=[
+        (30, [(50, 108, "Venture Co. Hauler"), (46, 104, "Venture Co. Trunk Rigger"), (54, 104, "Venture Co. Hauler")]),
+        (31, [(36, 100, "Venture Co. Trunk Rigger"), (32, 96, "Venture Co. Hauler"), (40, 100, "Venture Co. Sap Tapper")]),
+        (31, [(64, 100, "Venture Co. Hauler"), (68, 96, "Venture Co. Trunk Rigger"), (60, 100, "Venture Co. Sap Tapper")]),
+        (31, [(24, 80, "Heartrot Borer"), (20, 78, "Heartrot Borer"), (28, 82, "Heartrot Drone")]),
+        (31, [(14, 64, "Heartrot Borer"), (10, 62, "Heartrot Drone"), (18, 66, "Heartrot Borer")]),
+        (32, [(30, 58, "Heartrot Drone"), (26, 56, "Heartrot Borer"), (32, 56, "Heartrot Drone")]),
+        (31, [(78, 72, "Living Sap"), (74, 70, "Venture Co. Sap Tapper"), (84, 70, "Living Sap")]),
+        (31, [(50, 66, "Venture Co. Trunk Rigger"), (46, 64, "Heartrot Borer"), (54, 64, "Venture Co. Hauler")]),
+        (32, [(54, 44, "Living Sap"), (50, 40, "Heartrot Drone"), (58, 40, "Venture Co. Sap Tapper")]),
+        (32, [(50, 18, "Venture Co. Trunk Rigger"), (44, 14, "Venture Co. Hauler"), (56, 14, "Venture Co. Sap Tapper")]),
+    ],
+    dressing=_sold + [("st_climbing_rig", 40, 110, 6, "core"), ("gob_cargo_crane", 34, 92, 7, "core"), ("gob_cargo_crane", 66, 92, 7, "core"), ("st_log_sled", 42, 86, 4, "core"), ("st_saw_rig", 60, 84, 5, "core"), ("wt_great_lift", 50, 82, 7, "core"),
+                      ("wt_sap_tap", 90, 70, 4, "core"), ("wt_sap_tap", 74, 74, 4, "core"), ("wt_sap_barrels", 86, 74, 3, "core"), ("egg_cluster_b", 12, 34, 4, "core"), ("egg_cluster_b", 28, 34, 4, "core"), ("egg_cluster_b", 20, 47, 3, "core"),
+                      ("st_climbing_rig", 34, 14, 6, "core"), ("wt_rope_hooks", 62, 10, 4, "core"), ("gob_strongbox_safe", 64, 98, 3, "core")])
+KIT = CaveKit("eldest_trunk", {TRUNK: TRUNK_PLAN})
 
 # ------------------------------------------------------------------------------------------------ the crown
 CW, CH = 112, 100
 C_IN, C_OUT = (56, 96), (56, 3)
 C_CAVERNS = {
-    "bough":     (56, 86, 14, 6, 0, 0.5, "The Great Bough"),
-    "fork":      (56, 62, 9, 6, 0, 1.4, "The Fork"),
-    "nest":      (22, 34, 15, 11, 0, 0.9, "The Nest"),
-    "rig":       (92, 32, 13, 9, 0, 2.1, "The Topper's Rig"),
-    "crown":     (56, 14, 16, 9, 0, 1.7, "The Crown"),
+    "bough":     (56, 86, 17, 8, 0, 0.5, "The Great Bough"),
+    "fork":      (56, 62, 12, 8, 0, 1.4, "The Fork"),
+    "nest":      (22, 34, 17, 13, 0, 0.9, "The Nest"),
+    "rig":       (91, 32, 16, 11, 0, 2.1, "The Topper's Rig"),
+    "crown":     (56, 14, 20, 10, 0, 1.7, "The Crown"),
 }
 C_PATHS = {   # the branches themselves: narrow, and over nothing
-    "trunk":     ([(56, 96), (56, 90)], 4.5, 4.5),
-    "up":        ([(56, 82), (56, 72), (56, 66)], 4.0, 4.0),
-    "west_limb": ([(50, 60), (40, 52), (30, 44), (24, 40)], 3.2, 3.6),
-    "east_limb": ([(62, 60), (74, 50), (84, 42), (90, 36)], 3.2, 3.6),
-    "nest_up":   ([(26, 26), (36, 18), (44, 14)], 3.2, 3.2),
-    "rig_up":    ([(88, 24), (76, 16), (68, 14)], 3.2, 3.2),
-    "top":       ([(56, 8), (56, 5), (56, 3)], 3.5, 3.5),
-    "spur_w":    ([(42, 86), (30, 82), (20, 78)], 2.8, 2.8),       # a dead-end branch with a chest on it
+    "trunk":     ([(56, 96), (56, 90)], 7.0, 7.0),
+    "up":        ([(56, 82), (56, 72), (56, 66)], 6.5, 6.5),
+    "west_limb": ([(50, 60), (40, 52), (30, 44), (24, 40)], 5.5, 6.0),
+    "east_limb": ([(62, 60), (74, 50), (84, 42), (90, 36)], 5.5, 6.0),
+    "nest_up":   ([(26, 26), (36, 18), (44, 14)], 5.5, 5.5),
+    "rig_up":    ([(88, 24), (76, 16), (68, 14)], 5.5, 5.5),
+    "top":       ([(56, 8), (56, 5), (56, 3)], 5.5, 5.5),
+    "spur_w":    ([(42, 86), (30, 82), (20, 78)], 5.0, 5.0),       # a dead-end branch with a chest on it
 }
 C_BOSSES = [(20, 32, "Old Talonwing", True), (94, 30, "Topper Kezzik", True), (56, 12, "The Eldest", True)]
 C_CHESTS = [(18, 78), (96, 40)]
 
-BOSSES = {"trunk": {}, "crown": {}}
-CHESTS = {"trunk": [], "crown": []}
+BOSSES = {"trunk": KIT.BOSSES[TRUNK], "crown": {}}
+CHESTS = {"trunk": KIT.CHESTS[TRUNK], "crown": []}
 
 
 def _near(zone, x, y, rad=4):
@@ -149,15 +159,16 @@ def _finish_common(zone, L, key, portals, bosses, chests, caverns, name):
         seen.add(sub)
 
 
-def build_trunk():
-    zone = Tilemap(TRUNK, TW, TH, "Inside the greatest of Stonetalon's sequoias: hollowed by fire, bored by beetles, "
-                                  "and the Venture Co. climbing it on ropes.")
-    zone.is_cave = True
-    zone.region = "Stonetalon West"
-    L = CaveLayout(zone, (T_PORTAL[0], T_PORTAL[1] - 2))
-    _carve(zone, L, T_CAVERNS, T_PATHS, T_SPINE)
-    _finish_common(zone, L, "trunk", (T_PORTAL, T_UP), T_BOSSES, T_CHESTS, T_CAVERNS, TRUNK)
-    return zone, L
+def build_trunk_baked():
+    return KIT.build(TRUNK)
+
+
+def generate_eldest_trunk():
+    return KIT.generate(TRUNK)
+
+
+def _trash_trunk():
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in TRUNK_PLAN["packs"]]
 
 
 def build_crown():
@@ -171,54 +182,31 @@ def build_crown():
     return zone, L
 
 
-def dress_trunk(zone, L):
-    P = L.prop
-    # the burned door: char and the first of the goblins' gear
-    P("st_climbing_rig", 44, 112, 5, where=STP)
-    P("st_powder_kegs", 57, 112, 3, where=STP, solid="core")
-    # the Rigging Hall: winches and log sleds hauling up the trunk
-    P("st_steam_winch", 38, 96, 4, where=STP, solid="core")
-    P("st_steam_winch", 62, 96, 4, where=STP, solid="core")
-    P("st_climbing_rig", 50, 86, 5, where=STP)
-    P("st_log_sled", 36, 88, 3, where=STP, solid="core")
-    # the galleries: beetle-bored heartwood and dead wood
-    P("st_nurse_log", 20, 82, 3, where=STP, solid="core")
-    P("st_log_redwood", 26, 56, 3, where=STP, solid="core")
-    # the sap well
-    P("st_moss_boulder", 72, 66, 3, where=STP, solid="core")
-    # the upper trunk: light coming in
-    P("st_climbing_rig", 40, 12, 5, where=STP)
-    return zone, L
+#: what the roc's built its nest out of: whole trees, and whatever else it's picked up
+CROWN_DRESSING = [
+    ("st_harpy_nest", 22, 30, 7, "core"), ("st_log_redwood", 14, 26, 4, "core"), ("st_log_redwood", 30, 26, 4, "core"), ("gob_payroll_cart", 13, 36, 4, "core"), ("wt_rowboat", 31, 34, 3, "core"), ("st_scout_camp", 26, 43, 4, "core"), ("wt_harpy_nest", 12, 42, 3, "core"),
+    ("dm_chair", 18, 44, 2, "core"),
+    ("st_shredder_wreck", 101, 36, 5, "core"), ("st_climbing_rig", 84, 27, 6, "core"), ("st_steam_winch", 102, 28, 4, "core"), ("st_saw_rig", 92, 25, 5, "core"), ("st_powder_kegs", 82, 36, 3, "core"), ("st_log_sled", 92, 41, 3, "core"), ("sf_signboard", 78, 30, 3, "core"),
+    ("st_ferns_big", 42, 15, 4, "core"), ("st_ferns_big", 70, 15, 4, "core"), ("wt_glow_ferns", 46, 21, 3, "core"), ("wt_glow_ferns", 66, 21, 3, "core"), ("wt_leaf_crown", 56, 9, 5, "core"), ("wt_light_seed", 50, 9, 3, "core"), ("wt_light_seed", 62, 9, 3, "core"),
+    ("st_ferns_big", 44, 87, 3, "core"), ("st_ferns_big", 68, 87, 3, "core"), ("wt_side_branch", 42, 82, 4, "core"), ("wt_wind_charms", 64, 81, 4, "core"), ("st_climbing_rig", 66, 91, 5, "core"),
+    ("wt_wind_charms", 47, 61, 4, "core"), ("wt_side_branch", 65, 60, 4, "core"), ("wt_lichen_tuft", 57, 56, 3, "core"), ("wt_gold_branch_tip", 29, 82, 3, "core"), ("wt_fork_boulder", 36, 20, 4, "core"), ("wt_seed_pod", 76, 19, 3, "core"),
+]
 
 
 def dress_crown(zone, L):
-    P = L.prop
-    P("st_harpy_nest", 22, 38, 4, where=STP, solid="core")       # the roc's nest
-    P("st_harpy_nest", 12, 30, 3, where=STP, solid="core")
-    P("st_shredder_wreck", 98, 36, 4, where=STP, solid="core")   # a shredder that fell short
-    P("st_climbing_rig", 86, 28, 5, where=STP)
-    P("st_steam_winch", 100, 28, 4, where=STP, solid="core")
-    P("st_ferns_big", 48, 16, 3, where=STP)
-    P("st_ferns_big", 64, 16, 3, where=STP)
+    """Each thing at the nearest spot with floor under it and nothing else on it, clear of the bosses and the ways in and out."""
+    taken = [(x, y, 3) for x, y in list(BOSSES["crown"].values()) + CHESTS["crown"] + [C_IN, C_OUT]]
+    for (n, x, y, h, solid) in CROWN_DRESSING:
+        path = KIT.E._path(n)
+        w = max(1, round(h * KIT.E._aspect(path)))
+        spots = [(dx * dx + dy * dy, x + dx, y + dy) for dy in range(-5, 6) for dx in range(-5, 6)
+                 if all(zone.is_walkable(x + dx + k, y + dy) for k in range(-(w // 2), w - w // 2))
+                 and not any(abs(x + dx - a) < c + w // 2 and abs(y + dy - b) < max(2, c) for a, b, c in taken)]
+        assert spots, ("no branch to stand it on", n, x, y)
+        _d, sx, sy = min(spots)
+        L.b.prop(path, sx, sy, h, solid=solid, fraction=0.3)
+        taken.append((sx, sy, w // 2 + 1))
     return zone, L
-
-
-def _trash_trunk():
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-    pack(30, (50, 108, "Venture Co. Hauler"), (46, 104, "Venture Co. Trunk Rigger"), (54, 104, "Venture Co. Hauler"))
-    pack(31, (36, 100, "Venture Co. Trunk Rigger"), (32, 96, "Venture Co. Hauler"), (40, 100, "Venture Co. Sap Tapper"))
-    pack(31, (64, 100, "Venture Co. Hauler"), (68, 96, "Venture Co. Trunk Rigger"), (60, 100, "Venture Co. Sap Tapper"))
-    pack(31, (24, 80, "Heartrot Borer"), (20, 78, "Heartrot Borer"), (28, 82, "Heartrot Drone"))
-    pack(31, (14, 64, "Heartrot Borer"), (10, 62, "Heartrot Drone"), (18, 66, "Heartrot Borer"))
-    pack(32, (30, 58, "Heartrot Drone"), (26, 56, "Heartrot Borer"), (32, 56, "Heartrot Drone"))
-    pack(31, (78, 72, "Living Sap"), (74, 70, "Venture Co. Sap Tapper"), (84, 70, "Living Sap"))
-    pack(31, (50, 66, "Venture Co. Trunk Rigger"), (46, 64, "Heartrot Borer"), (54, 64, "Venture Co. Hauler"))
-    pack(32, (54, 44, "Living Sap"), (50, 40, "Heartrot Drone"), (58, 40, "Venture Co. Sap Tapper"))
-    pack(32, (50, 18, "Venture Co. Trunk Rigger"), (44, 14, "Venture Co. Hauler"), (56, 14, "Venture Co. Sap Tapper"))
-    return T
 
 
 def _trash_crown():
@@ -253,25 +241,11 @@ def _packs(zone, trash, portals):
     return attach_packs(zone, [_snap(zone, p) for p in trash], avoid=avoid)
 
 
-def build_trunk_baked():
-    zone, L = build_trunk()
-    dress_trunk(zone, L)
-    L.finish([T_PORTAL, T_UP] + list(BOSSES["trunk"].values()) + CHESTS["trunk"])
-    return zone, L
-
-
 def build_crown_baked():
     zone, L = build_crown()
     dress_crown(zone, L)
     L.finish([C_IN, C_OUT] + list(BOSSES["crown"].values()) + CHESTS["crown"])
     return zone, L
-
-
-def generate_eldest_trunk():
-    zone, L = build_trunk_baked()
-    _packs(zone, _trash_trunk(), (T_PORTAL, T_UP))
-    register_baked(zone, BAKED["trunk"])
-    return zone
 
 
 def generate_eldest_crown():
@@ -282,9 +256,6 @@ def generate_eldest_crown():
 
 
 if __name__ == "__main__":
-    for f in (build_trunk_baked, build_crown_baked):
-        z, L = f()
-        seen = L._reach()
-        crit = [c for c in L.critical if c not in seen]
-        print(z.name, z.width, "x", z.height, "| bosses", z.boss_positions, "| critical unreachable", crit,
-              "| skipped", L.skipped)
+    for f in (generate_eldest_trunk, generate_eldest_crown):
+        z = f()
+        print(z.name, z.width, "x", z.height, "| bosses", z.boss_positions, "| trash", len(z.trash_spawns))

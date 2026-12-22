@@ -108,6 +108,8 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Emberdeep | Somebody used to run a ferry on the lava, and the bell and the sailings are still up, and the boat's burnt down to the waterline |
 | Mazthoril | Every fire stand upstairs is empty, because they've carried every fire in the mountain down to the frozen eggs, and none of it's working |
 | Darkwhisper Gorge | There's a chair in front of every crack in the wall, and downstairs there are five doors one behind the other, all broken from the far side |
+| The Royal Hive | The Hive-Mother's kept every shell she's ever grown out of, lined up along the back wall from the littlest to the last |
+| The Eldest Sequoia | The goblins have sold the tree already, room by room, and the roc's nest at the top has a pay cart in it and somebody's boat |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and

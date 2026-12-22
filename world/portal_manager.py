@@ -562,7 +562,7 @@ class PortalManager:
                 (20, 11): ("The Dry Deep", 95, 40),
                 (84, 52): ("Onyxhollow", 50, 76),
                 # the floor of the Royal Cell goes down into the hive the queen came from
-                (138, 115): ("The Royal Hive", 70, 9),
+                (138, 115): ("The Royal Hive", 70, 10),
             },
             "The Royal Hive": {
                 (70, 6): ("The Black Strand", 138, 112),
@@ -1069,13 +1069,13 @@ class PortalManager:
                 (4, 150): ("Desolace North", 194, 120),     # west down the old road: arrive (194,120)
                 (196, 118): ("Stonetalon East", 4, 118),
                 (150, 40): ("The Ashvent", 74, 131),
-                (96, 70): ("The Eldest Sequoia", 50, 120),
+                (96, 70): ("The Eldest Sequoia", 50, 118),
             },
             # THE ELDEST SEQUOIA (tools/handbuilt_eldest_sequoia.py): in at the foot of the trunk, up through
             # it, out onto the crown. The crown's far end (56,3) is ONE WAY back down to the foot of the tree:
             # after the Eldest you leave, and there is no tile outside that drops you in at the top.
             "The Eldest Sequoia": {
-                (50, 120): ("Stonetalon West", 96, 70),
+                (50, 123): ("Stonetalon West", 96, 70),
                 (50, 3): ("The Eldest's Crown", 56, 96),
             },
             "The Eldest's Crown": {
