@@ -591,6 +591,15 @@ def _challenges(out, runs):
     _a(out, "gordok_tribute_all", "Challenges", "Long Live the King",
        "Beat King Gordok on heroic with all five of his guards still standing.", "legendary", 1,
        ("tally", "gordok_tribute_all"), "King of the Gordok")
+    # The giants that walk (22 Dec 2026, world/roaming.py)
+    _a(out, "giant_king_mosh", "Challenges", "The King Stood Aside", "Beat King Mosh, wherever he's walking.", "rare", 1,
+       ("tally", "giant:King Mosh"))
+    _a(out, "giant_the_duchess", "Challenges", "She'll Remember You", "Beat the Duchess on the Terror Run.", "rare", 1,
+       ("tally", "giant:The Duchess"))
+    for n, title in ((1, None), (10, "the Fleet of Foot")):
+        _a(out, f"giants_lost_{n}", "Challenges", "Too Wide for the Trees" if n == 1 else "Still Faster Than Lunch",
+           f"Get away from a giant that's chasing you{'' if n == 1 else f' {n} times'}.", "uncommon" if n == 1 else "epic",
+           n, ("tally", "giants_lost"), title)
     for n, title in ((1, None), (5, None), (15, "the Librarian")):
         _a(out, f"class_books_{n}", "Challenges", "Returned to the Library" if n == 1 else f"{n} Books Returned",
            f"Have Lorekeeper Lydros rebind {'a class book' if n == 1 else f'{n} class books'} in Dire Maul.",

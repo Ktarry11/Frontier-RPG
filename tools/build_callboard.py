@@ -71,6 +71,8 @@ BOARD_TOWNS = {
     # Kyle, 11 Dec 2026, on the sea: "Callboard quests" - every sea town, the surface's and the three below
     "Pearlwatch": "pw_innkeeper", "Bellmoor": "kb_bell_cook", "Tidelight": "td_guest_keeper",
     "Lastglow": "lg_guest_keeper",
+    # Un'Goro's town (21 Dec 2026), for the crater's two maps at 52 and up
+    "Marshal's Refuge": "rfg_innkeeper",
 }
 #: each board's own look, by its people (the prompts: claude/callboard_art_prompts.md in the project). Until a board's picture
 #: is in assets/buildings/, it stands as the Talrendis notice board.
@@ -81,6 +83,7 @@ BOARD_ART = {
     "The Bulwark": "forsaken", "Onyxhollow": "dwarf", "Halcyon Rest": "aetherian", "Keelstone": "warden",
     "Dawnspear Wreck": "wreck", "Flame Crest": "orc",
     "Pearlwatch": "goblin", "Bellmoor": "goblin", "Tidelight": "oaren", "Lastglow": "oaren",
+    "Marshal's Refuge": "frontier",
 }
 BOARD_PROP = "assets/buildings/tl_notice_board.png"
 #: each board's own last line, so no two boards read the same
@@ -106,6 +109,7 @@ BOARD_LOCAL = {
     "Pearlwatch": "It's nailed to a piling over the lagoon, and the notices at the bottom are always a little wet.",
     "Bellmoor": "Fizzik has bolted it to the bell's own frame, and a hose hisses gently behind it.",
     "Tidelight": "An Oaren has framed it in light-posts, so the notices glow faintly at night.",
+    "Marshal's Refuge": "Something with a very large mouth has taken a bite out of one corner, and nobody's mended it.",
     "Lastglow": "It stands by the Watchfire, and the notices are weighted with small pale stones.",
 }
 BOARD_GREETING = ("The callboard: notices pinned three deep, from every town that's still standing. Today's work is "
@@ -203,6 +207,9 @@ ITEM_ICONS = {
     "cb_cg_lamp_pearl": "pearl", "cb_cg_thorn_spine": "finger_bone", "cb_cg_bleached_coral": "bone_charm",
     "cb_bm_shell_order": "cipher_letter", "cb_bm_eel_crown": "highborne_silver", "cb_bm_carved_chip": "cut_crystal",
     "cb_gp_vent_metal": "forge_slag", "cb_gp_lantern_light": "mote", "cb_gp_diver_tag": "ranger_badge",
+    # Un'Goro Crater (tools/callboard_zones_j.py)
+    "cb_fp_clean_slag": "forge_slag", "cb_fp_ash_ribs": "ash_pouch", "cb_fp_wasp_wing": "phantom_lace",
+    "cb_us_bright_moss": "living_seed", "cb_us_name_plate": "brass_fitting", "cb_us_fresh_resin": "resin_sac",
     "cb_lt_cold_light": "wisp_jar", "cb_lt_slime_jar": "lead_jar_grey", "cb_lt_old_buckle": "gear",
 }
 
@@ -640,6 +647,19 @@ def _board_art(town):
     return art if (ROOT / art).exists() else BOARD_PROP
 
 
+def _under_buildings(t):
+    """The tiles a building's picture covers: nothing of ours stands there (tools/qa_npcs_clear_of_props.py)."""
+    from world import npc_clearance as NC
+    return {(x, y) for lm in t.landmarks if NC.is_building(lm)
+            for x in range(lm["anchor_x"], lm["anchor_x"] + lm["width_tiles"])
+            for y in range(lm["anchor_y"], lm["anchor_y"] + lm["height_tiles"]) if NC.covered(lm, x, y) >= 0.3}
+
+
+def _keeps(t, at, taken):
+    """Where it already stands is still good: open ground with nobody else on it and no building over it."""
+    return at[0] is not None and t.is_walkable(*at) and at not in taken
+
+
 def boards(bad):
     zm, pm = _world_once()
     amb = json.loads(AMBIENT.read_text(encoding="utf-8"))
@@ -660,7 +680,8 @@ def boards(bad):
         occ = {(r["x"], r["y"]) for r in amb["npcs"] if zone_key(str(r.get("zone", ""))) == k and r["npc_id"] != nid}
         occ |= {(v["x"], v["y"]) for v in vendors if zone_key(str(v.get("zone", ""))) == k}
         portals = {(px, py) for (z, px, py) in pm._lookup if zone_key(z) == k}
-        if nid in by_id and B.free_tile(t, by_id[nid]["x"], by_id[nid]["y"], occ, portals):
+        occ |= _under_buildings(t)
+        if nid in by_id and _keeps(t, (by_id[nid]["x"], by_id[nid]["y"]), occ):
             spot = (by_id[nid]["x"], by_id[nid]["y"])
         else:
             spot = B._near_free(t, x, y, occ, portals)
@@ -681,7 +702,9 @@ def boards(bad):
         occ |= {(v["x"], v["y"]) for v in vendors if zone_key(str(v.get("zone", ""))) == k and v["vendor_id"] != vid}
         occ |= {(p["x"], p["y"]) for p in placed if p["zone"] == k}
         portals = {(px, py) for (z, px, py) in pm._lookup if zone_key(z) == k}
-        spot = B._near_free(t, x, y, occ, portals)
+        occ |= _under_buildings(t)
+        now = by_id.get(vid)
+        spot = (now["x"], now["y"]) if now and _keeps(t, (now["x"], now["y"]), occ) else B._near_free(t, x, y, occ, portals)
         if spot is None:
             bad.append(f"quartermaster: no free tile in {town}")
             continue

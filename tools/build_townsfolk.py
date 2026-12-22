@@ -63,6 +63,7 @@ TOWNS = {
     "ratchet": "Ratchet",
     "undercity": "Undercity",
     "sepulcher": "The Sepulcher",
+    "marshals_refuge": "Marshal's Refuge",
     "tarren_mill": "Tarren Mill",
     "southshore": "Southshore",
     "bloodmoon_village": "Bloodmoon Village",

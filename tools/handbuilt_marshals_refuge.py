@@ -85,7 +85,7 @@ NPC_POSITIONS = {
     # ---- the Workings
     "rfg_smith":          (88, 46),
     "pt_rfg_works":       (96, 48),    # mining and blacksmithing
-    "pt_rfg_hide":        (84, 62),    # skinning and leatherworking
+    "pt_rfg_hide":        (90, 63),    # skinning and leatherworking
     "pt_rfg_cloth":       (78, 50),    # tailoring and enchanting
     "pt_rfg_wood":        (100, 58),   # woodcutting and woodworking
     "rfg_tinker":         (94, 64),    # a goblin who buys tar
@@ -98,7 +98,7 @@ NPC_POSITIONS = {
     "rfg_pylon_reader":   (30, 18),    # a dwarf who reads the pylons
     # ---- the Gate
     "rfg_torwa":          (64, 78),    # Torwa Pathfinder
-    "rfg_gate_guard":     (50, 82),
+    "rfg_gate_guard":     (47, 82),
 }
 CHESTS = []
 LIFT = (1.06, 1.22)

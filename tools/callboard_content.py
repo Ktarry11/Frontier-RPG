@@ -840,3 +840,4 @@ from tools import callboard_zones_a, callboard_zones_b, callboard_zones_c, callb
 from tools import callboard_zones_g  # noqa: E402,F401
 from tools import callboard_zones_h  # noqa: E402,F401
 from tools import callboard_zones_i  # noqa: E402,F401
+from tools import callboard_zones_j  # noqa: E402,F401
