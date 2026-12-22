@@ -346,6 +346,16 @@ ZONE_BACKGROUND = {
     "The Drowned Pens": "mossy_dungeon",          # the flooded dragon pens under Grim Batol
     "Kargath": "bd_slot_canyons",                        # the Horde's canyon town
     # --- Desolace (claude/desolace_brief.md; Kyle's BG1, 20 Dec 2026)
+    # --- Un'Goro Crater (docs/ungoro_brief.md, 21 Dec 2026): the game's own backdrops
+    "The Lakkari Basin": "jungle",
+    "Marshal's Refuge": "jungle",
+    "The Terror Run": "jungle",
+    "Hell Creek": "fe_giant_forest",
+    "Fire Plume Ridge": "jungle",
+    "The Plume": "st_ashvent",
+    "The Fire Runs": "sg_gorge_rim",
+    "The Cinder Fields": "sg_gorge_rim",
+    "The Slithering Scar": "hive",
     "Desolace North": "ds_burning_road",          # the grey waste and the road under the fortress
     "Ethel Rethor": "coast",                      # the Highborne ruins on the grey coast
     "The Golden Breaks": "ds_superbloom",         # the graft: badland, Joshua trees, the first flowers

@@ -5946,6 +5946,10 @@ def _build_all_zones():
     from tools import handbuilt_worldtree_aurelion as dwau
     from tools import handbuilt_worldtree_ascendant_bastions as dwab
     from tools import handbuilt_worldtree_fading_firmament as dwff
+    from tools import handbuilt_ungoro_basin as dugb           # UN'GORO CRATER (docs/ungoro_brief.md, 21 Dec 2026)
+    from tools import handbuilt_ungoro_run as dugr
+    from tools import handbuilt_marshals_refuge as dmrf
+    from tools import handbuilt_ungoro_ridge as dugf
     from tools import handbuilt_feralas_high_wilderness as dfhw   # FERALAS (docs/feralas_brief.md, 19 Nov 2026)
     from tools import handbuilt_feralas_forgotten_coast as dffc
     from tools import handbuilt_feralas_twin_colossals as dftc
@@ -6137,6 +6141,10 @@ def _build_all_zones():
         "Wetlands North": dwln.generate_wetlands_north(),       # tools/handbuilt_wetlands_north.py, 30-33
         "Menethil Harbor": dmen.generate_menethil_harbor(),     # the half-drowned harbour, the Wetlands' one town
         "Wetlands South": dwls.generate_wetlands_south(),       # tools/handbuilt_wetlands_south.py, the bayou, 33-37
+        "The Lakkari Basin": dugb.generate_ungoro_basin(),       # Un'Goro's north and east, 48-50
+        "Marshal's Refuge": dmrf.generate_marshals_refuge(),     # Un'Goro's one town, in under the north wall
+        "The Terror Run": dugr.generate_ungoro_run(),            # its west, with Montana in it, 50-52
+        "Fire Plume Ridge": dugf.generate_ungoro_ridge(),        # the volcano and the hive, 52-54
         "Desolace North": ddn.generate_desolace_north(),         # tools/handbuilt_desolace_north.py, the Burning Road, 30-33
         "Desolace Middle": ddm.generate_desolace_middle(),       # tools/handbuilt_desolace_middle.py, the Long Walk, 33-37
         "Desolace South": ddsth.generate_desolace_south(),       # tools/handbuilt_desolace_south.py, the Sunken Coven, 37-40

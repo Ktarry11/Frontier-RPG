@@ -492,6 +492,10 @@ ZONE_POPULATION_MIX = {
     "feathermoon_stronghold": [("night_elf", 100)],
     "the_high_wilderness": [("tauren", 80), ("orc", 20)],
     "the_forgotten_coast": [("night_elf", 60), ("human", 40)],
+    "marshals_refuge": [("human", 55), ("dwarf", 15), ("goblin", 10), ("tauren", 10), ("gnome", 10)],
+    "the_lakkari_basin": [("human", 40), ("goblin", 30), ("dwarf", 30)],
+    "the_terror_run": [("human", 60), ("goblin", 20), ("dwarf", 20)],
+    "fire_plume_ridge": [("human", 40), ("goblin", 30), ("dwarf", 30)],
     "the_twin_colossals": [("night_elf", 70), ("tauren", 30)],
     # the salvage crews out at Eldarath and the Font, and the odd Timbermaw scout
     "central_azshara": [("orc", 45), ("blood_elf", 35), ("human", 10), ("furbolg", 10)],

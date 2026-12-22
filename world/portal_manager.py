@@ -533,6 +533,7 @@ class PortalManager:
             "The Abyssal Sands": {
                 (60, 2): ("Northern Tanaris", 60, 108),
                 (176, 96): ("Glittervein", 6, 96),
+                (46, 157): ("The Lakkari Basin", 184, 19),   # the south gate: down into Un'Goro
                 (140, 22): ("Fourth Peg", 48, 69),      # the town's south gate (tools/handbuilt_fourth_peg.py)
                 # SIX SINKHOLES, ONE UNDERGROUND. Kyle, 13 Nov 2026: "another underground layer
                 # entered by each sinkhole that links up underground." Each pit's centre goes down
@@ -958,6 +959,22 @@ class PortalManager:
             },
             "Sun Rock Retreat": {
                 (3, 46): ("Stonetalon East", 144, 93),
+            },
+            # UN'GORO CRATER (docs/ungoro_brief.md, tools/handbuilt_ungoro_*.py)
+            "The Lakkari Basin": {
+                (186, 14): ("The Abyssal Sands", 46, 153),  # up the Slope: arrive (46,153)
+                (96, 12): ("Marshal's Refuge", 56, 86),     # the Refuge's gate: arrive (56,86)
+                (3, 92): ("The Terror Run", 193, 92),       # west: arrive (193,92)
+                (96, 167): ("Fire Plume Ridge", 104, 7),    # south: arrive (104,7)
+            },
+            "Marshal's Refuge": {(56, 90): ("The Lakkari Basin", 96, 17)},   # out the gate: arrive (96,17)
+            "The Terror Run": {
+                (197, 92): ("The Lakkari Basin", 7, 92),    # east: arrive (7,92)
+                (150, 167): ("Fire Plume Ridge", 50, 7),    # south: arrive (50,7)
+            },
+            "Fire Plume Ridge": {
+                (104, 3): ("The Lakkari Basin", 96, 163),   # north: arrive (96,163)
+                (50, 3): ("The Terror Run", 150, 163),      # north-west: arrive (150,163)
             },
             # DESOLACE (claude/desolace_brief.md, tools/handbuilt_desolace_*.py)
             "Desolace North": {

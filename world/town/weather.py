@@ -92,7 +92,7 @@ _BY_LAND = {
     ("woodland", 0.006): ["Ashenvale West", "Ashenvale East", "Astranaar", "Emerald Sanctuary", "Duskfall Woods", "Dawnrest",
                           "Firstlight Spire", "The High Wilderness", "Stonetalon West", "West Azshara", "Central Azshara",
                           "Talrendis Landing", "Feathermoon Stronghold", "Camp Mojache", "The Forgotten Coast",
-                          "The Twin Colossals", "Splintertree Post", "Zoram Strand", "Wetlands North", "Wetlands South",
+                          "The Twin Colossals", "The Lakkari Basin", "The Terror Run", "Splintertree Post", "Zoram Strand", "Wetlands North", "Wetlands South",
                           "Menethil Harbor", "Western Hillsbrad", "Eastern Hillsbrad", "Southshore", "Tarren Mill",
                           "Arathi West", "Arathi Central", "Arathi East", "Northern Stranglethorn", "Central Stranglethorn",
                           "Southern Stranglethorn", "Grom'gol", "Echo Isles", "Rootwater Isle", "The Lower Boughs",

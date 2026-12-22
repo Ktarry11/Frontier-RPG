@@ -309,9 +309,9 @@ for _p, _maps, _towns in (
     (HIGHWOOD, ("Stonetalon West",), ("Sun Rock Retreat",)),
     (BLASTED, ("Stonetalon East",), ()),
     (JUNGLE, ("Northern Stranglethorn", "Central Stranglethorn", "Southern Stranglethorn", "The High Wilderness",
-              "The Forgotten Coast", "The Twin Colossals", "Rootwater Isle", "The Lower Boughs", "The Middle Boughs",
+              "The Lakkari Basin", "The Terror Run", "Fire Plume Ridge", "The Forgotten Coast", "The Twin Colossals", "Rootwater Isle", "The Lower Boughs", "The Middle Boughs",
               "The Upper Boughs", "The Cloudbreak"),
-     ("Grom'gol", "Booty Bay", "Grom'gol Zeppelin Tower", "Camp Mojache", "Feathermoon Stronghold",
+     ("Grom'gol", "Booty Bay", "Marshal's Refuge", "Grom'gol Zeppelin Tower", "Camp Mojache", "Feathermoon Stronghold",
       "The Great Settlement")),
     (ISLES, ("Echo Isles", "The Crossing", "The Bloodsail Anchorage"), ("Pearlwatch",)),
     (STORM, ("Tempest Shallows", "The Sunless Call", "The Sunless Call: The Rim"), ()),   # the raid's boat and rim

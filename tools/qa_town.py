@@ -386,6 +386,7 @@ def findings():
     bad += _achievements()
     bad += _gem_patterns()
     bad += _hidden_looks()
+    bad += _every_creature_drops_its_look()
     bad += _mounts_and_prizes()
     bad += _hosted_parties()
     bad += _house()
@@ -450,6 +451,38 @@ def _hidden_looks():
     missing = [n for n in hid if C.form_of_creature(n) is None]
     if len(missing) > len(hid) // 4:
         bad.append(f"{len(missing)} of {len(hid)} hidden creatures have no look to drop")
+    return bad
+
+
+def _every_creature_drops_its_look():
+    """Kyle, 21 Dec 2026: "ensure every single mob has a chance to drop their sprites. And each new sprite can be placed
+    on AH sometimes." Every creature with its own picture has a charm to drop, and the auction house can list it unless
+    it's a hidden creature's or the Unmapped's. If this fails after new creatures went in, run
+    PYTHONPATH=. python3 tools/build_collection.py --write"""
+    import json
+    import creature_sprites as CS
+    from world import collection as C
+    creatures = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
+    outpost = {(e["effect"].get("sprite") or "").split("/")[-1][:-4] for e in C.entries()
+               if e["kind"] == "form" and e.get("source") == "unmapped_outpost"}        # sold for Charted Fragments
+    none, shut = [], []
+    for name, c in creatures.items():
+        if not isinstance(c, dict):
+            continue
+        sid = CS.sprite_file(name, c.get("template"))
+        if not CS.sprite_path(sid).exists() or sid in outpost:
+            continue
+        e = C.get_entry(C.form_of_creature(name) or "")
+        if e is None:
+            none.append(name)
+        elif e.get("found_only") and not e.get("secret") and not sid.startswith("um_"):
+            shut.append(name)
+    bad = []
+    if none:
+        bad.append(f"{len(none)} creatures have a picture and no charm to drop (run tools/build_collection.py --write): "
+                   + ", ".join(none[:8]))
+    if shut:
+        bad.append(f"{len(shut)} creatures' charms can never be auctioned: " + ", ".join(shut[:8]))
     return bad
 
 

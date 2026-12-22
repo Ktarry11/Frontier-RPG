@@ -55042,6 +55042,110 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "rfg_innkeeper",
+      "name": "Innkeeper Dossie Pratt",
+      "zone": "marshals_refuge",
+      "x": 44,
+      "y": 64,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 50,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 21,
+      "facing": "down",
+      "greeting": "I built this inn for twelve hunters and a cat. I've got ninety scientists in it now, and they all want to eat at the same table so they can keep arguing. I'll bind your hearth here if you don't mind the noise.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "spiced_stew",
+        "cook_flour",
+        "cook_honey",
+        "cook_spice",
+        "cook_mushroom",
+        "cook_cheese",
+        "cook_ale",
+        "cook_fruit",
+        "cook_roots",
+        "cook_water"
+      ]
+    },
+    {
+      "vendor_id": "rfg_flightmaster",
+      "name": "Gryphon Keeper Orla Stonewing",
+      "zone": "marshals_refuge",
+      "x": 64,
+      "y": 18,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 50,
+      "sells_gear": false,
+      "race": "dwarf",
+      "gender": "female",
+      "appearance_variant": 5,
+      "facing": "down",
+      "greeting": "My gryphons fly high and they don't fly at dusk. There's something out over the rookery with forty feet of wing on it, and they've seen it eat. Tell me where you're headed.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "healing_potion_major",
+        "mana_potion_major"
+      ]
+    },
+    {
+      "vendor_id": "rfg_general",
+      "name": "Nergal Ashby",
+      "zone": "marshals_refuge",
+      "x": 68,
+      "y": 46,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 50,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "male",
+      "appearance_variant": 11,
+      "facing": "down",
+      "greeting": "I sell rope, lamp oil, bandages and boots. You'd be amazed how often it's just the one boot somebody needs.",
+      "sells": [
+        "parchment",
+        "healing_potion_major",
+        "mana_potion_major",
+        "beast_lure",
+        "heavy_arrows",
+        "heavy_bolts",
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "verdant_reagent_case"
+      ]
+    },
+    {
+      "vendor_id": "rfg_smith",
+      "name": "Smith Garrik Holloway",
+      "zone": "marshals_refuge",
+      "x": 88,
+      "y": 46,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 50,
+      "sells_gear": true,
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 30,
+      "facing": "down",
+      "greeting": "Tar gets into everything out there and it eats an edge in a day. Bring me your blade before you clean it, because everybody cleans it wrong.",
+      "sells": [
+        "whetstone",
+        "flux_medium",
+        "coal"
+      ]
     }
   ]
 }
