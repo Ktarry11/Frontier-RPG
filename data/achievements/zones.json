@@ -52,6 +52,19 @@
   "wetlands_north": "Wetlands North",
   "menethil_harbor": "Menethil Harbor",
   "wetlands_south": "Wetlands South",
+  "lakkari_basin": "The Lakkari Basin",
+  "marshals_refuge": "Marshal's Refuge",
+  "terror_run": "The Terror Run",
+  "understory": "The Understory",
+  "fire_plume_ridge": "Fire Plume Ridge",
+  "salt_road": "The Salt Road",
+  "cenarion_hold": "Cenarion Hold",
+  "drowned_dunes": "The Drowned Dunes",
+  "hivelands": "The Hivelands",
+  "desolace_north": "Desolace North",
+  "desolace_middle": "Desolace Middle",
+  "desolace_south": "Desolace South",
+  "shadowprey_village": "Shadowprey Village",
   "badlands_north": "Badlands North",
   "kargath": "Kargath",
   "thorium_point": "Thorium Point",
@@ -108,6 +121,18 @@
   "south_shardcut": "The South Shardcut",
   "crownlands": "The Crownlands",
   "ardenhall": "Ardenhall",
+  "tilting_fields": "The Tilting Fields",
+  "bracewell": "Bracewell",
+  "rootdark": "The Rootdark",
+  "stonefallen": "The Stonefallen",
+  "kindlewatch": "Kindlewatch",
+  "stormbelt": "The Stormbelt",
+  "rodhaven": "Rodhaven",
+  "veyrward_march": "The Veyrward March",
+  "wardenrise": "Wardenrise",
+  "drydock_reach": "The Drydock Reach",
+  "ribhold": "Ribhold",
+  "lanternhang": "Lanternhang",
   "keelstone": "Keelstone",
   "lastlight": "Lastlight",
   "anchorfields": "The Anchorfields",
@@ -186,6 +211,21 @@
   "hanging_deep": "The Hanging Deep",
   "specimen_vaults": "The Specimen Vaults",
   "old_workings": "The Old Workings",
+  "flooded_adit": "The Flooded Adit",
+  "maraudon:_the_wicked_grotto": "Maraudon: The Wicked Grotto",
+  "maraudon:_foulspore_cavern": "Maraudon: Foulspore Cavern",
+  "maraudon:_earth_song_falls": "Maraudon: Earth Song Falls",
+  "tin_tamat": "Tin Tamat",
+  "hives_throat": "The Hive's Throat",
+  "hall_of_sorting": "The Hall of Sorting",
+  "plumes_throat": "The Plume's Throat",
+  "dire_maul": "Dire Maul",
+  "dire_maul:_the_warpwood_quarter": "Dire Maul: The Warpwood Quarter",
+  "dire_maul:_the_capital_gardens": "Dire Maul: The Capital Gardens",
+  "dire_maul:_the_gordok_commons": "Dire Maul: The Gordok Commons",
+  "dire_maul:_the_evening_before": "Dire Maul: The Evening Before",
+  "hollow_below:_the_ancient_burial_grounds": "The Hollow Below: The Ancient Burial Grounds",
+  "thunder_axe_fortress": "Thunder Axe Fortress",
   "uldaman": "Uldaman",
   "black_ordu": "The Black Ordu",
   "drowned_fleet": "The Drowned Fleet",
@@ -193,15 +233,20 @@
   "coral_throne": "The Coral Throne",
   "black_chimneys": "The Black Chimneys",
   "drowned_lantern": "The Drowned Lantern",
-  "meridian_athenaeum": "The Meridian Athenaeum",
   "marrow_shaft": "The Marrow Shaft",
-  "vorgrun_upper": "Vorgrun Hall: The Upper Hall",
-  "vorgrun_deep": "Vorgrun Hall: The Frozen Deep",
+  "vorgrun_hall:_the_upper_hall": "Vorgrun Hall: The Upper Hall",
+  "vorgrun_hall:_the_frozen_deep": "Vorgrun Hall: The Frozen Deep",
   "thunderwell": "The Thunderwell",
-  "admiralty_slipways": "The Admiralty Yards: The Slipways",
-  "admiralty_flagship": "The Admiralty Yards: The Flagship",
+  "admiralty_yards:_the_slipways": "The Admiralty Yards: The Slipways",
+  "admiralty_yards:_the_flagship": "The Admiralty Yards: The Flagship",
   "lapidary": "The Lapidary",
   "founders_deep": "The Founders' Deep",
+  "eighth_ring": "The Eighth Ring",
+  "oubliette": "The Oubliette",
+  "spires_root": "The Spire's Root",
+  "sundered_bastion:_the_keep": "The Sundered Bastion: The Keep",
+  "sundered_bastion:_the_footings": "The Sundered Bastion: The Footings",
+  "meridian_athenaeum": "The Meridian Athenaeum",
   "rotroot_deeps": "The Rotroot Deeps",
   "drowned_palace": "The Drowned Palace",
   "mazthoril": "Mazthoril",
@@ -593,7 +638,7 @@
     "id": "lg_cs_root_arch",
     "name": "Root Arch",
     "sprite": "assets/tiles/caelora/props/cs_root_arch.png",
-    "height": 5.0,
+    "height": 5.5,
     "from": "Rootmother's Hollow"
    },
    {
@@ -628,7 +673,7 @@
     "id": "lg_cs_glow_moss_curtain",
     "name": "Glow Moss Curtain",
     "sprite": "assets/tiles/caelora/props/cs_glow_moss_curtain.png",
-    "height": 4.0,
+    "height": 5.6,
     "from": "The Glimmerpools"
    }
   ],
@@ -646,6 +691,95 @@
     "sprite": "assets/tiles/worldtree/props/wt_root_coral.png",
     "height": 4.0,
     "from": "Rootwater Isle"
+   }
+  ],
+  "salt_road": [
+   {
+    "id": "lg_si_tent_market",
+    "name": "Caravan Market Tent",
+    "sprite": "assets/tiles/silithus/props/si_tent_market.png",
+    "height": 5.9,
+    "from": "The Salt Road"
+   },
+   {
+    "id": "lg_si_camel_resting",
+    "name": "The Resting Camel",
+    "sprite": "assets/tiles/silithus/props/si_camel_resting.png",
+    "height": 4.0,
+    "from": "The Salt Road"
+   }
+  ],
+  "drowned_dunes": [
+   {
+    "id": "lg_si_buried_tower",
+    "name": "The Drowned Tower",
+    "sprite": "assets/tiles/silithus/props/si_buried_tower.png",
+    "height": 7.3,
+    "from": "The Drowned Dunes"
+   },
+   {
+    "id": "lg_si_tent_large",
+    "name": "The Long Tent",
+    "sprite": "assets/tiles/silithus/props/si_tent_large.png",
+    "height": 6.3,
+    "from": "The Drowned Dunes"
+   },
+   {
+    "id": "lg_si_unjoined_mound",
+    "name": "A Quiet Mound",
+    "sprite": "assets/tiles/silithus/props/si_unjoined_mound.png",
+    "height": 6.0,
+    "from": "The Drowned Dunes"
+   }
+  ],
+  "hivelands": [
+   {
+    "id": "lg_si_word_wall",
+    "name": "The Wall of First Words",
+    "sprite": "assets/tiles/silithus/props/si_word_wall.png",
+    "height": 7.0,
+    "from": "The Hivelands"
+   },
+   {
+    "id": "lg_si_hive_crystal_large",
+    "name": "Hive Crystal",
+    "sprite": "assets/tiles/silithus/props/si_hive_crystal_large.png",
+    "height": 8.5,
+    "from": "The Hivelands"
+   },
+   {
+    "id": "lg_si_hive_chimney",
+    "name": "Hive Chimney",
+    "sprite": "assets/tiles/silithus/props/si_hive_chimney.png",
+    "height": 8.0,
+    "from": "The Hivelands"
+   }
+  ],
+  "lakkari_basin": [
+   {
+    "id": "lg_vy_rune_pillar_lit",
+    "name": "Lit Titan Pillar",
+    "sprite": "assets/tiles/sky/props/vy_rune_pillar_lit.png",
+    "height": 6.8,
+    "from": "The Lakkari Basin"
+   }
+  ],
+  "terror_run": [
+   {
+    "id": "lg_ent_runed_waygate",
+    "name": "Runed Waygate",
+    "sprite": "assets/tiles/cave_entrances/ent_runed_waygate.png",
+    "height": 5.6,
+    "from": "The Terror Run"
+   }
+  ],
+  "fire_plume_ridge": [
+   {
+    "id": "lg_st_cinder_cone",
+    "name": "Little Fire Plume",
+    "sprite": "assets/tiles/stonetalon/props/st_cinder_cone.png",
+    "height": 5.5,
+    "from": "Fire Plume Ridge"
    }
   ],
   "stonetalon_east": [

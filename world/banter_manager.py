@@ -228,6 +228,17 @@ class BanterManager:
                 from world.conversations import get_conversations
                 get_conversations().pending_ask = ask
 
+    #: the giants' lines with no map of their own were written for Un'Goro's two animals (tools/ungoro_banter.py)
+    BEAST_MAPS = {"The Lakkari Basin", "The Terror Run", "Fire Plume Ridge"}
+
+    def _elsewhere(self, line, zone):
+        """A line that belongs to another map. A giant's line with no map belongs to Un'Goro's."""
+        if not zone:
+            return False
+        if line.zone:
+            return line.zone != zone
+        return line.trigger in ("giant_seen", "giant_lost") and zone not in self.BEAST_MAPS
+
     def _eligible(self, trigger, party_ids, kind, zone=None, exclude=(), topic=None):
         out = []
         for line in self.by_trigger.get(trigger, []):
@@ -235,7 +246,7 @@ class BanterManager:
                 continue
             if line.recruit_id in exclude:
                 continue
-            if line.zone and zone and line.zone != zone:
+            if self._elsewhere(line, zone):
                 continue
             if topic is not None and line.topic != topic:
                 continue

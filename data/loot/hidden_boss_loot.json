@@ -8612,11 +8612,15 @@
       "required_level": 58,
       "flavor_text": "Dark, quiet and quick.",
       "primary_stats": {
-        "agility": 32,
-        "stamina": 32
+        "agility": 20,
+        "stamina": 20
       },
       "armor_type": "leather",
-      "armor_value": 263
+      "armor_value": 263,
+      "secondary_stats": {
+        "attack_power": 35,
+        "crit_chance_physical": 11
+      }
     },
     {
       "name": "Shut-Window Mantle",
@@ -9442,6 +9446,168 @@
       "secondary_stats": {
         "healing_power": 26,
         "haste": 6
+      }
+    }
+  ],
+  "The One Who Counts Them": [
+    {
+      "name": "Tally of the Whole Sky",
+      "slot": "off_hand",
+      "item_level": 65,
+      "rarity": "epic",
+      "required_level": 58,
+      "flavor_text": "Every star that was up that night, scratched on black shell. It's got one too many.",
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "spell_power": 25
+      }
+    },
+    {
+      "name": "Night-Counter's Sabatons",
+      "slot": "feet",
+      "item_level": 65,
+      "rarity": "rare",
+      "required_level": 58,
+      "flavor_text": "They don't make any noise at all until you want them to.",
+      "primary_stats": {
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "defense_rating": 13,
+        "dodge_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 437
+    },
+    {
+      "name": "Mitts of the Long Sum",
+      "slot": "hands",
+      "item_level": 65,
+      "rarity": "rare",
+      "required_level": 58,
+      "flavor_text": "The fingers are chalky, and it doesn't come off.",
+      "primary_stats": {
+        "intellect": 16,
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "healing_power": 28
+      },
+      "armor_type": "cloth",
+      "armor_value": 91
+    },
+    {
+      "name": "Crossed-Out Leggings",
+      "slot": "legs",
+      "item_level": 65,
+      "rarity": "rare",
+      "required_level": 58,
+      "flavor_text": "There's a neat line through each of the seams.",
+      "primary_stats": {
+        "agility": 32,
+        "stamina": 32
+      },
+      "armor_type": "leather",
+      "armor_value": 263
+    },
+    {
+      "name": "Spyglass-Lens Pendant",
+      "slot": "neck",
+      "item_level": 65,
+      "rarity": "rare",
+      "required_level": 58,
+      "flavor_text": "Hold it up, and there's one more star than there was.",
+      "primary_stats": {
+        "agility": 16,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "attack_power": 19
+      }
+    }
+  ],
+  "The Star That Wouldn't Set": [
+    {
+      "name": "Homesick Light",
+      "slot": "main_hand",
+      "item_level": 65,
+      "rarity": "epic",
+      "required_level": 58,
+      "flavor_text": "It always leans the same way, and it isn't north.",
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 21,
+        "spirit": 21
+      },
+      "secondary_stats": {
+        "healing_power": 49
+      },
+      "weapon_damage_min": 177,
+      "weapon_damage_max": 239,
+      "attack_speed": 2.6
+    },
+    {
+      "name": "Skyfall Hauberk",
+      "slot": "chest",
+      "item_level": 65,
+      "rarity": "rare",
+      "required_level": 58,
+      "flavor_text": "It's warm in the middle, about the size of a hand.",
+      "primary_stats": {
+        "agility": 20,
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "attack_power": 35,
+        "crit_chance_physical": 11
+      },
+      "armor_type": "mail",
+      "armor_value": 421
+    },
+    {
+      "name": "Cloak of the Right Stars",
+      "slot": "back",
+      "item_level": 65,
+      "rarity": "rare",
+      "required_level": 58,
+      "flavor_text": "Bilal would know every one of them.",
+      "primary_stats": {
+        "strength": 20,
+        "agility": 20
+      }
+    },
+    {
+      "name": "Lakeshine Helm",
+      "slot": "head",
+      "item_level": 65,
+      "rarity": "rare",
+      "required_level": 58,
+      "flavor_text": "You can see the sky in it, and it isn't this one.",
+      "primary_stats": {
+        "strength": 27,
+        "stamina": 27
+      },
+      "armor_type": "plate",
+      "armor_value": 535
+    },
+    {
+      "name": "Ring of the Pole Star",
+      "slot": "ring",
+      "item_level": 65,
+      "rarity": "rare",
+      "required_level": 58,
+      "flavor_text": "It doesn't turn on your finger, whichever way you do.",
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 30,
+        "haste": 8
       }
     }
   ]

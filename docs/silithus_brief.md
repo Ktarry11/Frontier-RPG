@@ -36,7 +36,9 @@ Everything below this line is a proposal for Kyle to change.
 desert's people, 36 quests, the two dungeons, the Unjoined's reputation, 7 materials and 25 recipes, the Hold's callboard and 45
 dailies. Rebuild with `tools/build_silithus_all.py`; the dungeons' floors are `tools/bake_silithus_deeps.py`.
 
-**Still to build:** secrets (zones and Easter eggs as well as caches), recruit lines, achievements.
+**And part three:** nine caches, three Easter eggs, one hidden zone (**the Old Sky**, four quests and two bosses, names and counts only),
+lines from 20 recruits, and achievements with eight landmarks for the player town. Silithus is finished except for the gate, which is
+tier 2's. Its ground, props and sprites come to about 35 MB.
 
 **What the art changed:** the listener and the caller came off the sheet white, so they're the Unjoined's. The Thing in the
 Well is wearing the Unjoined's blue rags, so it's one of theirs that got left down there.

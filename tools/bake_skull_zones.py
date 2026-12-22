@@ -158,6 +158,41 @@ def _sky_depth(spec, rgb, X, Y, P):
     return out * (1 + 0.16 * lip)[..., None]
 
 
+def _stars(X, Y, cell, chance, size, salt):
+    """A field of stars, the same on every chunk: one to a cell at most, placed by a hash of the cell."""
+    cx, cy = np.floor(X / cell), np.floor(Y / cell)
+
+    def h(k):
+        v = np.sin(cx * 127.1 + cy * 311.7 + (k + salt) * 74.7) * 43758.5453
+        return v - np.floor(v)
+    px, py = (cx + 0.2 + 0.6 * h(1)) * cell, (cy + 0.2 + 0.6 * h(2)) * cell
+    r2 = ((X - px) ** 2 + (Y - py) ** 2) / (size * (0.6 + 0.9 * h(4))) ** 2
+    return np.exp(-r2) * (h(3) < chance) * (0.45 + 0.55 * h(5)), h(6)
+
+
+def _night(spec, rgb, X, Y, P, d_ci, d_wi):
+    """MOONLIGHT (The Old Sky, 22 Dec 2026). The sand goes silver and blue, and past the dunes' dark shoulders there's no more
+    ground, only a night sky with its long river of stars. The lake holds the same sky."""
+    lum = rgb.mean(axis=-1, keepdims=True)
+    grain = np.clip((lum - 105.0) * 1.35 + 122.0, 0, 255)
+    out = (0.18 * rgb + 0.82 * grain) * np.array([0.74, 0.88, 1.20], np.float32)
+    gx, gy = X / TILE_PX, Y / TILE_PX
+    far = smoothstep(2.0, 5.5, d_ci)
+    wet = smoothstep(0.1, 1.4, d_wi)
+    n = P.sample_field(P.noise(9.0, "river", octaves=3), X, Y)
+    river = np.exp(-((gy - 0.42 * gx - 18 - 16 * (n - 0.5)) / 17.0) ** 2) * (0.45 + 0.9 * n)
+    sky = (np.array([9, 13, 36], np.float32) + river[..., None] * np.array([52, 50, 92], np.float32))
+    light = np.zeros_like(sky)
+    for cell, chance, size, salt, power in ((22, 0.34, 1.0, 1, 150), (47, 0.42, 1.6, 9, 215), (150, 0.40, 2.8, 21, 255)):
+        a, hue = _stars(X, Y, float(cell), chance + 0.25 * river, size, salt)
+        col = np.stack([0.80 + 0.20 * hue, np.full_like(hue, 0.90), 1.0 - 0.25 * hue], axis=-1)
+        light += a[..., None] * col * power
+    out = out * (1 - 0.62 * smoothstep(0.0, 2.2, d_ci))[..., None]
+    out = out * (1 - far[..., None]) + (sky + light) * far[..., None]
+    pool = sky * 1.35 + np.array([6, 16, 30], np.float32) + light * 0.85
+    return out * (1 - 0.88 * wet[..., None]) + pool * (0.88 * wet[..., None])
+
+
 def make_post(spec):
     tint = np.array(spec.get("tint", (1, 1, 1)), np.float32)
     dark = float(spec.get("dark", 0.0))
@@ -185,6 +220,8 @@ def make_post(spec):
             rgb = _prismatic(spec, rgb, X, Y, P, cf)
         if spec.get("sky_depth"):
             rgb = _sky_depth(spec, rgb, X, Y, P)
+        if spec.get("night"):
+            rgb = _night(spec, rgb, X, Y, P, d_ci, d_wi)
         # the mood: a cast over everything and a drift of murk, low and patchy, like weather
         murk = P.sample_field(P.noise(12.0, "murk", octaves=2), X, Y)
         rgb = rgb * tint[None, None, :] * (1 - dark * (0.6 + 0.8 * murk))[..., None]

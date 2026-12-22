@@ -18,7 +18,7 @@ FLOOR = {"sand": (SF + "tan_sand_gold", .74), "dune": (SF + "tan_dune_ripple", .
          "flags": (SF + "tan_flagstone_buried", .74), "floor": (SF + "tan_sandstone_floor", .66), "carved": (SF + "tan_paving_carved", .78),
          "boards": (DM_ + "herringbone", .8), "salt": (SF + "sf_salt_plates", .78), "carpet": (DM_ + "carpet_w", .62),
          "spoil": (SF + "tan_harbour_dirt", .92), "chitin": (SF + "sf_chitin_plate", .86), "hive": (SF + "sf_hive_floor", 1.25),
-         "resin": (SF + "sf_resin_grit", .72), "film": (SF + "sf_hive_film", .8), "molten": ("broodspiral/materials/resin_wall", 1.15),
+         "resin": (SF + "sf_resin_grit", .72), "film": (SF + "sf_hive_film", .8), "molten": ("broodspiral/materials/resin_wall", .60),
          "chalk": (SF + "sf_dust_hardpan", .74)}
 WALL = {"wall_r": (SN + "sn_layered_stone", .5), "wall_hive": (SF + "sf_hive_floor", .62)}
 ROCK = {}

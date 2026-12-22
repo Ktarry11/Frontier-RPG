@@ -114,6 +114,7 @@
     "The Lus of the Eighth Lake": "hh_eighth_lake_khadag",
     "The Olgoi-Khorkhoi": "hh_death_worm_spark",
     "What Nobody Came Back For": "hh_lost_and_found_lantern",
+    "The Star That Wouldn't Set": "hh_first_dark_sandals",
     "The Root-Father": "hh_root_fathers_heartwood",
     "The Stone Womb": "hh_first_kraals_foalstone",
     "The Keeper of the First Page": "hh_page_before_writing",
@@ -7292,7 +7293,7 @@
       "sell_price": 22849,
       "flavor_text": "The blue is the exact colour of the sky over Eldre'Thalas at the moment it stopped.",
       "identity": "caster",
-      "icon_id": "gear_inv_chest_cloth_03",
+      "icon_id": "gear_epic_chest_cloth_1",
       "heroic_only": "Prince Tortheldrin, the Evening Before",
       "bound": true
     },
@@ -9584,6 +9585,32 @@
       "identity": "nature",
       "icon_id": "gear_epic_hh_lantern_left_burning",
       "heroic_only": "What Nobody Came Back For",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_first_dark_sandals": {
+      "name": "Sandals of the First Dark",
+      "slot": "feet",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 60,
+        "crit_chance_spell": 19
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 27408,
+      "flavor_text": "The soles are full of sand, and the sand's full of light.",
+      "identity": "arcane_crit",
+      "icon_id": "gear_epic_hh_sandals_of_the_first_dark",
+      "heroic_only": "The Star That Wouldn't Set",
       "hidden_heroic": true,
       "bound": true,
       "never_on_shelf": true

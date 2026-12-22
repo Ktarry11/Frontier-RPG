@@ -107,6 +107,8 @@ HIDDEN_HEROIC_ONLY = {
                            "The herders say it kills from a distance. So does this.", "skull"),
     "What Nobody Came Back For": ("hh_lost_and_found_lantern", "Lantern Left Burning", "off_hand", "armor", None,
                                   "nature", "Whoever lost it left it lit, so that they could find it again.", "skull"),
+    "The Star That Wouldn't Set": ("hh_first_dark_sandals", "Sandals of the First Dark", "feet", "armor", "cloth",
+                                   "arcane_crit", "The soles are full of sand, and the sand's full of light.", "skull"),
     # ---- frontier zones (69)
     "The Root-Father": ("hh_root_fathers_heartwood", "Root-Father's Heartwood", "main_hand", "weapon", "staff",
                         "bear_weapon", "Cut from the oldest root in the world, and it knows it.", "frontier"),
