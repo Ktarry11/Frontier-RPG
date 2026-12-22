@@ -49,20 +49,40 @@ def lobes(*e):
     return ("lobes", list(e))
 
 
+def poly(*pts):
+    """A room with corners. It carries an ellipse as well, for whatever only needs to know roughly where it is."""
+    xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+    e = ((min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2, (max(xs) - min(xs)) / 2, (max(ys) - min(ys)) / 2)
+    return ("lobes", [tuple(int(round(v)) for v in e)], list(pts))
+
+
+def _poly_cells(pts, W, H):
+    import numpy as np
+    yy, xx = np.mgrid[0:H, 0:W]
+    g = np.zeros((H, W), bool)
+    for (ax, ay), (bx, by) in zip(pts, pts[1:] + pts[:1]):
+        if ay != by:
+            g ^= ((yy + .5 > ay) != (yy + .5 > by)) & (xx + .5 < (bx - ax) * (yy + .5 - ay) / (by - ay) + ax)
+    return g
+
+
 #: things that give light, and what sort (the baker paints it onto the ground round them)
 WARM, BLUE, GREEN, VIOLET, RED = (255, 176, 84), (110, 170, 255), (120, 225, 90), (170, 110, 255), (255, 92, 40)
-LIGHTS = {"warm": (WARM, 2.2, .34), "blue": (BLUE, 2.2, .34), "green": (GREEN, 2.4, .34), "violet": (VIOLET, 2.4, .32),
+PALE = (190, 255, 215)
+LIGHTS = {"pale": (PALE, 2.4, .30), "warm": (WARM, 2.2, .34), "blue": (BLUE, 2.2, .34), "green": (GREEN, 2.4, .34), "violet": (VIOLET, 2.4, .32),
           "red": (RED, 2.2, .34)}
 SHINES = {
+    "pale": ("dc_bleached_cluster", "pw_float_lantern"),
     "warm": ("campfire_ring", "fe_ogre_bonfire", "dw_iron_lamp", "sn_campfire", "den_torch", "sm_candelabra", "candelabra", "ql_lantern_post", "dg_chandelier", "dg_wall_torch", "ps_stone_hearth",
              "ps_elven_lamp_post", "rf_brazier", "vot_fire_pit", "bbc_candelabra", "sm_altar", "den_campfire_ashes", "si_tea_fire",
              "strat_ziggurat_brazier"),
-    "blue": ("ps_bog_lantern_post", "ps_fallen_lantern", "den_glow_mushrooms", "grotto_blue_brazier", "spirit_brazier", "grotto_glow_coral",
+    "blue": ("ab_glow_fan", "ab_sea_pen", "ab_glass_sponge", "ab_deep_clam", "sea_glow_clam", "dc_pillar_coral", "dc_giant_clam",
+             "dc_oaren_lightpost", "dc_oaren_lantern_shrine", "ab_oaren_shrine", "ps_bog_lantern_post", "ps_fallen_lantern", "den_glow_mushrooms", "grotto_blue_brazier", "spirit_brazier", "grotto_glow_coral",
              "glow_coral_cluster", "ps_crystal_wardstone", "fr_crystal_vein"),
     "green": ("dw_fume_vent", "dw_ooze_cauldron", "dw_glow_crater", "dw_seep_pool", "dw_slag_crystals", "pl_cauldron_live", "bbc_fel_brazier", "bbc_fel_bonfire", "bbc_fel_pylon", "scholo_alchemy_table", "pl_plague_mushrooms",
               "vot_fel_crystals", "fr_fel_mushrooms"),
-    "violet": ("fz_rune_stone", "dw_glass_spire", "dw_air_tear", "dw_stopped_fire", "scholo_ritual_stone", "pl_necro_obelisk", "ps_scourge_obelisk", "rf_void_crystals", "fr_ritual_circle", "ritual_circle"),
-    "red": ("ritual_brazier", "rf_lava_stalagmite", "lava_spikes", "dw_ember_ash", "rf_lava_pool", "rf_lava_fissure", "bbc_lava_pool", "fz_slag_pool", "rf_summoning_circle", "rf_cult_circle"),
+    "violet": ("ab_glow_anemones", "ab_vent_cluster", "kf_naga_shrine", "fz_rune_stone", "dw_glass_spire", "dw_air_tear", "dw_stopped_fire", "scholo_ritual_stone", "pl_necro_obelisk", "ps_scourge_obelisk", "rf_void_crystals", "fr_ritual_circle", "ritual_circle"),
+    "red": ("ab_black_smoker", "ab_vent_rock", "ab_ore_vent", "ritual_brazier", "rf_lava_stalagmite", "lava_spikes", "dw_ember_ash", "rf_lava_pool", "rf_lava_fissure", "bbc_lava_pool", "fz_slag_pool", "rf_summoning_circle", "rf_cult_circle"),
 }
 SHINE = {prop: k for k, props in SHINES.items() for prop in props}
 
@@ -77,6 +97,8 @@ class CaveKit:
         self.CHESTS = {n: [] for n in plans}
         self.ROOM_NAMES = {n: {} for n in plans}
         E = self.E
+        plain = E._cells
+        E._cells = lambda shape, W, H: _poly_cells(shape[2], W, H) if len(shape) == 3 else plain(shape, W, H)
         E.PLAN, E.FLOORS = {}, tuple(plans)
         for k in ("SIZE", "SLUG", "BAKED", "DESC", "DOOR", "START"):
             setattr(E, k, {n: p[k.lower()] for n, p in plans.items()})
