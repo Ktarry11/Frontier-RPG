@@ -108,7 +108,7 @@
       {
         "ability_id": "personal_dan_shift_change",
         "name": "Shift Change",
-        "from": "'He takes the front of whatever goes out and he's never once asked to be paid differently for it.'",
+        "from": "'He takes the front of whatever goes out and he's never asked to be paid differently for it.'",
         "engine": "live: swaps_rows (rows.row_of reads forced_front / forced_back until the fight ends) and damage_share for the one hit already coming",
         "effect_type": "buff",
         "target_type": "ally",
@@ -3163,7 +3163,7 @@
       {
         "ability_id": "personal_minh_never_letting_your_voice_carry",
         "name": "Never Letting Your Voice Carry",
-        "from": "'the discipline of never once letting your voice carry what your pulse is doing'",
+        "from": "'the discipline of never letting your voice carry what your pulse is doing'",
         "engine": "live: immediate rewind",
         "effect_type": "buff",
         "target_type": "ally",
@@ -3682,7 +3682,7 @@
       {
         "ability_id": "personal_tomas_hanging_weight",
         "name": "Hanging Weight Overhead",
-        "from": "'hanging weight over the heads of people who'd never once look up'",
+        "from": "'hanging weight over the heads of people who'd never look up'",
         "engine": "live: delayed - the row strike lands two of his turns later",
         "effect_type": "damage",
         "target_type": "enemy_aoe",
@@ -7353,7 +7353,7 @@
     "name": "Yusuf Al-Rawi",
     "passives": {
       "_name": "Never Once By Guess",
-      "_from": "'At the back with a bandolier of vials, dosing by eye and never once by guess.'",
+      "_from": "'At the back with a bandolier of vials, dosing by eye and never by guess.'",
       "healing_done": 7,
       "nature_resistance": 12
     },
@@ -9047,7 +9047,7 @@
     "name": "Emiliano Vargas",
     "passives": {
       "_name": "Never Once Burned Himself",
-      "_from": "'He never once burned himself'",
+      "_from": "'He never burned himself'",
       "fire_damage_pct": 10,
       "fire_resistance": 10
     },
@@ -12852,7 +12852,7 @@
       {
         "ability_id": "personal_erik_never_once_fell",
         "name": "Never Once Fell",
-        "from": "'Leif went up the trees instead, and he never once fell.'",
+        "from": "'Leif went up the trees instead, and he never fell.'",
         "engine": "existing (self buff stat_mods)",
         "effect_type": "buff",
         "target_type": "self",
@@ -17111,7 +17111,7 @@
     "name": "Djeni Fortes",
     "passives": {
       "_name": "Ten Thousand Hours on Kite Beach",
-      "_from": "'the trade wind blows hard from November to June and never once says sorry'",
+      "_from": "'the trade wind blows hard from November to June and never says sorry'",
       "haste": 5,
       "crit_chance_spell": 4
     },

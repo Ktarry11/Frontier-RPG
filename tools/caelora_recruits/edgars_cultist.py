@@ -222,7 +222,7 @@ GROUP = {
   "g_hate_quiet": ["{name} sees a man coming free and says nothing. On the ice, that's how goals happen."],
   "g_hate_fierce": ["{name} plays angry, and angry players take penalties. The rest of us kill them off."],
   "g_hate_warm": ["Ak Dievs, {name} is a hockey mother banging on the glass. Let people play."],
-  "g_respect": ["You and me, {name}, we bump. Still, I've never once seen you leave a teammate alone in the corner, and I'll say so."],
+  "g_respect": ["You and me, {name}, we bump. Still, I've never seen you leave a teammate alone in the corner, and I'll say so."],
   "g_call_out": ["{name}, you went in with nobody behind you. Somebody nearly got carried off today."],
   "g_stung": ["Nu, {name}, that one got through the pads."],
   "g_concede": ["The defenceman misread it and {name} read it right. Write it on the whiteboard."],

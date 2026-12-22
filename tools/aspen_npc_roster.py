@@ -71,7 +71,7 @@ ASPEN_AMBIENT = {
     "asp_camp_hunter": (
         "Hunter Sani Quietstep", "tauren", "female", 9,
         "Elk up here are bigger than anything on the plain and they do not run the same. You lose them in "
-        "timber. I never once lost anything on open ground."),
+        "timber. I never lost anything on open ground."),
 
     # ---- DOWNSLOPE - the meadow and the valley floor
     "asp_meadow_scout": (

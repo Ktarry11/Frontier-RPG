@@ -6,7 +6,7 @@ pronouns now match the data (Eltharaen and Gorada are women). Same stories, same
 VOICE = {
     "ashenvale_grizzly_problem": (
         "Bears don't come down to the water to watch a guard post.",
-        "Bears keep to the trees. A bear wants cover and distance and no part of whatever we're doing. That's what a bear is.\n\nThese ones come down to the lake and stand in the open and watch this post. They aren't pacing and they aren't feeding. They stand facing us for as long as it suits them, and then they go back up.\n\nI've held Maestra's Post for eleven years, and I've never once been watched by something that couldn't tell me why.\n\nPut the boldest of them down before one of them walks into Astranaar's market and we find out what the next stage of this is.",
+        "Bears keep to the trees. A bear wants cover and distance and no part of whatever we're doing. That's what a bear is.\n\nThese ones come down to the lake and stand in the open and watch this post. They aren't pacing and they aren't feeding. They stand facing us for as long as it suits them, and then they go back up.\n\nI've held Maestra's Post for eleven years, and I've never been watched by something that couldn't tell me why.\n\nPut the boldest of them down before one of them walks into Astranaar's market and we find out what the next stage of this is.",
         "The lake shore's empty, and nothing came down to the water today.\n\nI'd be more relieved if I thought we'd solved it. We've removed the ones brave enough to come and look at us, and that isn't the same as removing the reason they wanted to.",
     ),
     "ashenvale_timberling_bark": (

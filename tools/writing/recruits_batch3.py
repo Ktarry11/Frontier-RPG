@@ -9,7 +9,7 @@ BATCH = {
     backstory=(
         "Nineteen years blasting in the Sudbury basin: drill the pattern, charge it, wire it, "
         "walk a long way back, and then the part everybody else finds exciting and she finds "
-        "arithmetic. She has never once been surprised by a bang and holds a low opinion of "
+        "arithmetic. She has never been surprised by a bang and holds a low opinion of "
         "people who are — being surprised means somebody measured wrong, and somebody measuring "
         "wrong is how you lose a hand. She regards the Integration as an inconvenience that "
         "improved her supply situation and will not be moved off that position by anybody, "
@@ -108,7 +108,7 @@ BATCH = {
              "during. I have worked with people who shout during. I did not enjoy any of them.",
     backstory=(
         "Eighteen years up in the grid in Prague, on tour and in houses, at four in the morning, "
-        "hanging weight over the heads of people who would never once look up. The job was "
+        "hanging weight over the heads of people who would never look up. The job was "
         "leverage, timing, and never being the reason something fell. He swings a two-hander "
         "like a man who has spent his life moving heavy things through small gaps, and he has "
         "still not drawn it on anything worse than a training post, which he is in no hurry to "
@@ -117,7 +117,7 @@ BATCH = {
         "A bad shoulder from a truss in 2014 that he worked through because the show was that "
         "night. It still tells him when the weather is turning and he still works through it."),
     adjustment=(
-        "He arrived forty feet up, which should have killed him, and he has never once managed "
+        "He arrived forty feet up, which should have killed him, and he has never managed "
         "to tell that story without it coming out as a brag.\n\n"
         "He has given up trying to fix the delivery and now just gets it over with early."),
     forward=(

@@ -20,7 +20,7 @@ TRAITS = {
                          "very still when everyone else is running.",
     "clara_primalist": "Precise, curious and stubborn about evidence. She talks too fast when she's excited, apologises "
                        "for it and keeps talking.",
-    "raul_barbarian": "Cocky, loud and generous. He takes stupid risks with a grin and never once with somebody "
+    "raul_barbarian": "Cocky, loud and generous. He takes stupid risks with a grin and never with somebody "
                        "else's neck.",
     "federico_templar": "Formal, patient and utterly reliable. He reads everything twice, keeps every word he gives "
                         "and has a dry wit that sneaks up on people.",
@@ -48,7 +48,7 @@ BATCH = {
     backstory=(
         "Álvaro kept bees in the hills above Cartagena for twenty years, eighty hives on his uncle's land and honey "
         "sold off the back of a pickup on the coast road. He's been stung more times than he can count, and he's "
-        "never once panicked about it. He came through on the ground like everyone else and climbed the tree with "
+        "never panicked about it. He came through on the ground like everyone else and climbed the tree with "
         "the first troll crews. On Rootwater Isle the swarms and the spiders leave him alone, and the venomancers "
         "took one look at that and taught him the rest."),
     before=(
@@ -109,7 +109,7 @@ BATCH = {
         "headhunters of the Great Settlement adopted him in a week."),
     before=(
         "A trailer outside Tucson, a pickup with a hitch, a saddle worth more than the trailer and a mother who "
-        "never once watched him ride.\n\n"
+        "never watched him ride.\n\n"
         "She kept every buckle on a shelf in her kitchen anyway, polished, with the dates written underneath."),
     adjustment=(
         "He came through wearing his biggest buckle, the national one, and the first troll who saw it tried to buy "
@@ -133,7 +133,7 @@ BATCH = {
     backstory=(
         "Federico was a notary in Montevideo for nineteen years, in an office on Calle Sarandí with a brass seal, a "
         "fountain pen and a queue of people signing the biggest papers of their lives. He believes a promise is a "
-        "contract and a contract is sacred, and he's never once broken his word. He came through on the ground and "
+        "contract and a contract is sacred, and he's never broken his word. He came through on the ground and "
         "climbed the tree with a party that needed someone to hold the line, and he's held it ever since. The "
         "templars of Heartwatch watched the way he swears an oath and gave him a shield."),
     before=(
@@ -371,7 +371,7 @@ BATCH = {
         "out why, and they're still finding out."),
     before=(
         "A workshop with the doors open to the lagoon, a furnace that never went out and a brother who surfed and "
-        "never once helped.\n\n"
+        "never helped.\n\n"
         "She could tell the heat of the glass by its colour, to within a few degrees, and she never used a "
         "thermometer."),
     adjustment=(

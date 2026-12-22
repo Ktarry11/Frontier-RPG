@@ -16,7 +16,7 @@ LAYERS = {
                          " most Lutheran thing a person can do.",
             "friend": "Their kids, Nils and Kari, grew up and went to Fargo and Denver, and they called every Sunday "
                       "after church. He'd sit at the kitchen table for the calls with Joan beside him, and he never "
-                      "once hung up first.",
+                      "hung up first.",
             "sworn": "He'd paid off the combine the spring before. It was the first time in his life he hadn't owed the"
                      " bank anything, and he took Joan out for steak. He'd planned to tell her that night he wanted to "
                      "sell up and retire, and he lost his nerve, and he's sorry about that every day.",
@@ -41,7 +41,7 @@ LAYERS = {
         "now": {
             "stranger": "He's out in the plagued fields of the east, working them one row at a time. The Argent Dawn "
                         "have stopped asking him to come in at night. He'll come in when the row's done, and he's never"
-                        " once been talked out of it.",
+                        " been talked out of it.",
             "acquaintance": "He's slow-spoken and kind, in a plain Lutheran way that doesn't make a fuss. Hurrying "
                             "annoys him, and waste, and people who don't wipe their boots, and anyone who says nothing "
                             "will grow here. He'll load your cart before you've asked.",
@@ -62,7 +62,7 @@ LAYERS = {
                             " A combine running clean has a sound he could pick out of a storm. He'd trade all three "
                             "for one Sunday phone call with the kids.",
             "companion": "He'd love to stand in a field of wheat moving in the wind, gold all the way to the fence. "
-                         "He's seen it every August of his life, and he says it never once stopped looking like the "
+                         "He's seen it every August of his life, and he says it never stopped looking like the "
                          "first time he saw it.",
             "friend": "Planting in the wrong field is the dread he carries. He's afraid he'll open the packet one "
                       "spring, sow the last of the Brekke seed, and watch it come up grey. He's waited three years to "
@@ -79,11 +79,11 @@ LAYERS = {
                         " checked, he says, and that includes you.",
             "acquaintance": "Richland was built for the plant, and his father fitted pipes there for thirty years. Wes "
                             "went to work on the tank farms at twenty-six, cleaning up waste that'll outlive everyone "
-                            "who made it, in a suit, by the procedure, with a partner. He never once had an incident.",
+                            "who made it, in a suit, by the procedure, with a partner. He never had an incident.",
             "companion": "His wife Diane died of cancer when the girls were six and four. He kept the house, kept the "
                          "boat in the driveway that he took out twice a year, and raised Kelsey and Jenna by himself, "
                          "with lunches packed the night before and a list on the fridge.",
-            "friend": "He coached Jenna's softball team for six seasons and never once raised his voice. She got a "
+            "friend": "He coached Jenna's softball team for six seasons and never raised his voice. She got a "
                       "scholarship to play catcher in college, and he drove six hours to every home game. He says the "
                       "sound of a ball hitting a glove is the best sound there is.",
             "sworn": "He never cried for Diane in front of the girls. He did it in the truck, in the Hanford parking "
@@ -115,7 +115,7 @@ LAYERS = {
                             " Shortcuts annoy him, and people who skip the suit check, and anyone who says it'll be "
                             "fine. He loves his girls, a lake at dawn and a procedure that works.",
             "companion": "He does a suit check on Taras every morning, though Taras has always done it, and Wes has "
-                         "never once found anything wrong. He checks Mariana too, and she checks his back and logs "
+                         "never found anything wrong. He checks Mariana too, and she checks his back and logs "
                          "every exposure in the camp. He says the three of them are a good crew.",
             "friend": "He wants the fallout boxed up, mapped and labelled, the way it should've been done at Hanford. "
                       "After that he'd like a boat again. There's a lake in Ashenvale he's had his eye on, and he's "
@@ -134,7 +134,7 @@ LAYERS = {
                          "crouched behind the plate. He'd drive the six hours tonight if there were a road.",
             "friend": "Somebody else's kid walking onto bad ground without a suit is the thing he can't let happen. He "
                       "knows what the green ground does. He's afraid of being one minute late to the fence, and he's "
-                      "never once been late.",
+                      "never been late.",
             "sworn": "One grave at the first camp had a softball glove nailed to it: Jenna Dahlberg, Washington, "
                      "catcher. He'd been checking suits a mile from her for two years. He finished the map with her "
                      "name on it and stayed at the fence. He didn't buy the boat. His hazmat hood is yours.",
@@ -198,7 +198,7 @@ LAYERS = {
                             " the rugby league on the radio. He says he'd do the last eighteen summits with her, and "
                             "then he'd stop, and mean it.",
             "companion": "He'd love to see a job finished properly, every step signed off, every bolt accounted for. In"
-                         " twenty years at Sellafield he never once saw it, since decommissioning takes longer than a "
+                         " twenty years at Sellafield he never saw it, since decommissioning takes longer than a "
                          "career.",
             "friend": "A job that never ends is what he dreads. He's spent his life on work he'd never see finished, "
                       "and he was fine with that, since he had the fells and Gillian at the end of it. Out here, he's "

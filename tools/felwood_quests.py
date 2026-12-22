@@ -322,7 +322,7 @@ def build():
     q.append(Q("fw_old_mossback", "Old Mossback", THORNBARK, 52, 52, "reclamation",
                "Defeat Old Mossback, the ancient snapjaw of Iris Lake.",
                [boss("Old Mossback", SF)],
-               "Old Mossback and I've known each other for six hundred years, and we've never once got "
+               "Old Mossback and I've known each other for six hundred years, and we've never got "
                "along.\n\nHe's a snapjaw the size of a cart, and he lives at the bottom of Iris Lake. The "
                "fel made him mean. The cleansing made him meaner, because now he can taste the difference.\n\n"
                "He's taken two druids this month. Go back to the lake and wait for him to surface. Tell him "

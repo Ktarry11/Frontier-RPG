@@ -44,7 +44,7 @@ PEOPLE = [
     # ---- the Light Market
     ("bm_tf_oaren_light_trader", "Light-Trader", "oaren", M, "The Light Market",
      "We trade in light here, a glow for a pearl, a pearl for a story. The goblin trades in rope, and he's never "
-     "once understood why we laugh at his prices."),
+     "understood why we laugh at his prices."),
     ("bm_tf_oaren_pearl_seller", "Pearl-Seller", "oaren", F, "The Light Market",
      "These pearls come from the deep beds, and every one has its own light. Hold one up to your eye, and you'll see "
      "the colour it was born in."),

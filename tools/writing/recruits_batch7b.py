@@ -35,7 +35,7 @@ BATCH = {
         "D's about forty times."),
     now=(
         "Southpoint, on the Hillsbrad coast. A working town. He understands working towns.\n\n"
-        "He takes the front of whatever goes out and he's never once asked to be paid "
+        "He takes the front of whatever goes out and he's never asked to be paid "
         "differently for it."),
 ),
 
@@ -152,7 +152,7 @@ BATCH = {
     backstory=(
         "Nineteen years of industrial sewing machines in a Łódź plant, which means nineteen "
         "years of being the only person in the building who could tell what was wrong from the "
-        "sound. Management called her when a line stopped. They never once called her anything "
+        "sound. Management called her when a line stopped. They never called her anything "
         "but by her first name. Goblin engineering is the same noise with more smoke, and she "
         "loves it in a way she'd be embarrassed to have written down."),
     before=(
@@ -300,7 +300,7 @@ BATCH = {
         "decades on three hours of sleep. He is the calmest person in most rooms and it is "
         "entirely professional conditioning rather than temperament."),
     before=(
-        "A dark room, a scope, and the discipline of never once letting your voice carry what "
+        "A dark room, a scope, and the discipline of never letting your voice carry what "
         "your pulse is doing.\n\n"
         "He has a daughter who was studying in Melbourne. Two hubs, two continents, and a "
         "survivable set of assumptions. He has permitted himself the survivable set."),
@@ -406,7 +406,7 @@ BATCH = {
         "A complete record of the Scourge's working, written by something that was inside it. "
         "He is aware of what he is for. He has decided to be for that deliberately rather than "
         "by default.\n\n"
-        "He expects to finish nothing. The expectation has never once slowed him."),
+        "He expects to finish nothing. The expectation has never slowed him."),
     now=(
         "Tirisfal, close to the ground he was processed on, where the ledgers are still legible "
         "if you know the hand.\n\n"

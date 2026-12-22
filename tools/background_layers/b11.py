@@ -221,7 +221,7 @@ LAYERS = {
                          " one who ever said he had a lovely voice.",
             "friend": "His mother Rosario stopped knowing him two years before the light came. She called him Lalo, her"
                       " brother's name. He drove up every Sunday anyway with Emilio, and he answered to Lalo, and he "
-                      "never once corrected her.",
+                      "never corrected her.",
             "sworn": "On the bad Sundays he wished she'd go quickly, for her sake, he told himself. He wasn't sure that"
                      " was the whole truth. He'd told nobody until he told you, and he says it's the worst thing he's "
                      "ever thought about anybody.",

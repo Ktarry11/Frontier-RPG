@@ -91,7 +91,7 @@ LAYERS = {
                          "asked for him by name. Eleni says he sings more than he talks, and he says she's exaggerating.",
             "friend": "When he was sixteen, he and his little brother Manolis took the boat out on a morning their father "
                       "had called too rough. Yiannis came back and Manolis didn't. That winter he started singing to the "
-                      "sea whenever it turned ugly, and he's never once been angry with it.",
+                      "sea whenever it turned ugly, and he's never been angry with it.",
             "sworn": "It was Yiannis who wanted to go out that morning. Manolis said their father was right, and Yiannis "
                      "laughed at him until he got in the boat. He told the harbour it was Manolis's idea, and the harbour "
                      "believed him, and his father died without knowing the truth.",

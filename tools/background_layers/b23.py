@@ -17,7 +17,7 @@ LAYERS = {
                       "wrist, and she made him swear never to tell his aunts. He's told everyone here, since he says "
                       "the aunts can't hear him now.",
             "sworn": "He put his little brother Julián through a good school in Bogotá, ten years younger and the "
-                     "clever one. Santiago paid every month and never once complained. He was proud of Julián in a way "
+                     "clever one. Santiago paid every month and never complained. He was proud of Julián in a way "
                      "he never said out loud, and he's afraid Julián never guessed.",
         },
         "adjustment": {
@@ -283,7 +283,7 @@ LAYERS = {
                         "to stay on the path and leave alone anything that glows.",
             "acquaintance": "He drove a minibus that smelled of instant coffee and walked tourists through Pripyat, "
                             "past the school and the swimming pool. Every tour ended under the yellow Ferris wheel that"
-                            " never once turned. He knows it by heart.",
+                            " never turned. He knows it by heart.",
             "companion": "He lived in a flat in Kyiv with a balcony full of his mother's tomatoes. Halyna grew them "
                          "every summer and gave away more than she ate. He never married, and he says the tomatoes and "
                          "the dogs kept him busy enough.",
@@ -335,7 +335,7 @@ LAYERS = {
                             "checkpoint with the dogs all come back to him on bad nights. He says the Zone was the most"
                             " peaceful place he ever worked, once you knew where not to step.",
             "companion": "He'd love to bring a whole group back from the Zone with nobody missing, the count right both"
-                         " times. He's done it hundreds of times, and he says it never once stopped feeling like a "
+                         " times. He's done it hundreds of times, and he says it never stopped feeling like a "
                          "small miracle.",
             "friend": "Miscounting is the fear he carries. He's afraid of the day he counts heads coming back and gets "
                       "one fewer, and has to walk back in to look. He knows exactly what he'd find, and he knows he'd "

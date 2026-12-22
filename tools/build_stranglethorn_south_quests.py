@@ -330,7 +330,7 @@ def tariff():
 
     A.append(Q("bb_barons_name", "Nothing Leaves This Cove", BARON, BB, 38, 39, "harbour",
         "Baron Revilgaz does not rule Booty Bay. He decides which hulls leave on which tide, which "
-        "after three years turns out to be the same thing, and he has never once said the word out "
+        "after three years turns out to be the same thing, and he has never said the word out "
         "loud.\n\nThere is a Bloodsail camp on the south beach and he wants a number off it. He has "
         "already been given four numbers by four people with four reasons to shade them.",
         [explore(SSK, 105, 150, 8), k("Bloodsail Swab", 10)],
@@ -717,7 +717,7 @@ def spit():
         "have had four years out there with nothing coming in, so do not expect what you fought on the "
         "cape road. These ones have had to work it out.",
         "How many did you see out there. Not how many you killed. How many were on that sand.\n\nI "
-        "counted thirty-one off the hull, because I was paid by the head, and I have never once stopped "
+        "counted thirty-one off the hull, because I was paid by the head, and I have never stopped "
         "being able to tell you the number.\n\nThe spit has never held more than twenty-eight. Two "
         "carters have told me twenty-eight, four years apart, and you have just walked the whole of it, "
         "and it is sand and palms with nothing on it to stand behind.\n\nSo three of them never went "
@@ -726,7 +726,7 @@ def spit():
     A.append(Q("bb_marlas_pot", "A Pot of Something Decent", MARLA, BB, 38, 39, "spit",
         "Keeper Marla pours inside and lets the tide keep whatever gets spilled out on the boards. She "
         "came down here from Lakeshire eleven years ago to cook for a harbour that eats standing up and "
-        "has never once tried to pretend that is a tragedy.\n\nHer stock pot wants spit crab and the "
+        "has never tried to pretend that is a tragedy.\n\nHer stock pot wants spit crab and the "
         "crab pots at the head of the sand bar have not been lifted in a fortnight, because the boy who "
         "lifted them has taken better money on the cart run. She is embarrassed about what she can pay "
         "and says so before she says anything else.",
@@ -822,7 +822,7 @@ def millrace():
         "Hillsbrad put a thousand-year-old answer to work on a millrace, which is more than the cove "
         "has managed in the whole time it has been standing.\n\nHe is in a talking mood and will deny "
         "it if asked. There is room on the pier head beside him, and he has carried all of this by "
-        "himself for a long time, and the port has never once wanted any of it.",
+        "himself for a long time, and the port has never wanted any of it.",
         [dialogue("the_name", "three_cities", "what_the_sluice_got")],
         "No. Not a job. Sit down.\n\nI have given that port leading marks, hulls off the reef, and the "
         "name of the city at the top of the road. The only one of the three it ever took was the marks. "

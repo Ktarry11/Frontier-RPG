@@ -227,7 +227,7 @@ LAYERS = {
             "friend": "He had a long relationship with a sommelier called Tomás, who left for a job in Mendoza a year before "
                       "the worlds joined. Sebastián blames the wine region. He still thinks about Tomás sometimes, he says, "
                       "and it doesn't make him sad any more, and he usually changes the subject to wine.",
-            "sworn": "He's never once sat at his own table. At home he'd have told you he was too busy, and here he tells "
+            "sworn": "He's never sat at his own table. At home he'd have told you he was too busy, and here he tells "
                      "you he isn't hungry. The truth is that sitting down means looking round at who's there, and he never "
                      "learned how to do that without counting.",
         },

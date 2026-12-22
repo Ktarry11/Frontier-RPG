@@ -22,10 +22,10 @@ PEOPLE = [
     ("onx_tf_lamp_boy", "Lamp-Boy Torvi", "dwarf", M, "The Mine Head",
      "The miners' lamps get filled and trimmed before every shift, and that's my job. A dark lamp in the deep is a dead miner, so I never miss one."),
     ("onx_tf_crane_hand", "Crane-Hand Hilde", "dwarf", F, "The Mine Head",
-     "The ore crane lifts the big stones out of the shaft, and it's older than my grandmother. It groans like her too, and it's never once dropped anything."),
+     "The ore crane lifts the big stones out of the shaft, and it's older than my grandmother. It groans like her too, and it's never dropped anything."),
     # ---- the Vault Ward
     ("onx_tf_vault_clerk", "Clerk Ormund Ledgerstone", "dwarf", M, "The Vault Ward",
-     "Every ingot in the vault is weighed, stamped and written down. The thane counts them himself once a year, and the count has never once come up short."),
+     "Every ingot in the vault is weighed, stamped and written down. The thane counts them himself once a year, and the count has never come up short."),
     ("onx_tf_vault_guard", "Vaultguard Ragna", "dwarf", F, "The Vault Ward",
      "Three locks on the vault door, and only the thane holds all three keys. One of them's mine to guard, and I sleep with it on a chain round my neck."),
     ("onx_tf_rune_carver", "Rune-Carver Eldir", "dwarf", M, "The Vault Ward",
@@ -39,7 +39,7 @@ PEOPLE = [
      "The boiler works heat half the hold, and the pipes run under every floor. If your feet are warm in Onyxhollow, you've got the boilers to thank."),
     # ---- the Market Steps
     ("onx_tf_goblin_trader", "Gizmo Brassgrin", "goblin", M, "The Market Steps",
-     "The Dark Iron sell the best steel in Kalimdor, and they let one goblin in to buy it. That's me, and I've never once haggled, because they don't."),
+     "The Dark Iron sell the best steel in Kalimdor, and they let one goblin in to buy it. That's me, and I've never haggled, because they don't."),
     ("onx_tf_market_wife", "Frida Cinderhand", "dwarf", F, "The Market Steps",
      "Bread, cheese and smoked mushrooms from the deep caves, sold on the steps by the shop. The smelters buy the mushrooms, and nobody else is brave enough."),
     ("onx_tf_orc_buyer", "Grulka", "orc", F, "The Market Steps",

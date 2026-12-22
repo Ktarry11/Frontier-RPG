@@ -221,7 +221,7 @@ def build():
         "The council's going to judge Maelis, and they'll do it without ever having seen the Firmament. I've written "
         "it all down: the nine towns, the forges, the ones who stayed. Take it to the First Speaker yourself. He'll "
         "read it if a hero hands it to him.",
-        "The magistrate's account. I've read her reports for thirty years and never once gone to see.\n\nThe council "
+        "The magistrate's account. I've read her reports for thirty years and never gone to see.\n\nThe council "
         "met last night. We're smaller than we thought, and the world under the cloud is bigger and changing faster "
         "than we can study it. We're sending envoys to Orgrimmar. The Horde stood with us at the Crown, and we'll "
         "stand with them now. I wanted you to hear it first.",

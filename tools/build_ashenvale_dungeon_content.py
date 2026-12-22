@@ -114,7 +114,7 @@ def barrows_pools():
              "Plate cold enough to stick to bare skin. The Hunt-King wore it to his grave and then some.",
              armor_type="plate"),
         make("Winterwalker Legguards", "legs", "of the Hunt", 27,
-             "Leather stiffened with frost, cut for a rider who never once dismounted.", armor_type="leather"),
+             "Leather stiffened with frost, cut for a rider who never dismounted.", armor_type="leather"),
         make("Horn-Call Longbow", "ranged", "of the Marksman", 27,
              "A bow of pale heartwood with a horn-mouth carved in the grip. Draw it and something howls back.",
              weapon_type="bow")]

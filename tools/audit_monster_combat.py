@@ -28,7 +28,7 @@ gate, and reports:
   basic     how many of those were slot 0, choose_action's last resort
   dry       first turn of the TERMINAL run where it could no longer act -
             it hesitated from there to the end of the fight
-  unreached abilities it is carrying and never once successfully used
+  unreached abilities it is carrying and never successfully used
 
 COUNTING RULES THAT MATTER, learned the hard way on the pet side:
 
@@ -243,7 +243,7 @@ def run_one(creature_name, level, turns=TURNS, verbose=False):
     stalled_turns = 0
     #: Highest mana the monster ever held at decision time, recorded
     #: SEPARATELY for the healthy and wounded halves. An ability whose cost is
-    #: above the relevant peak was never once affordable while its gate was
+    #: above the relevant peak was never affordable while its gate was
     #: open, which is a different (and more useful) report than "its
     #: condition did not arise".
     #:

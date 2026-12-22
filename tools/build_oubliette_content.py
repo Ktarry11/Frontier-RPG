@@ -209,7 +209,7 @@ LORE_TEXT = {
     "The Bone-Sow": "The Gnawers chewed in from below and found the forgotten, and the Bone-Sow grew fat on them. When "
                     "her brood wakes it goes straight for whoever's healing, and it won't leave off until someone "
                     "pulls it away. Her bite leaves a rot that builds in whoever's holding her.",
-    "Lord-Keeper Aubrec Thrane": "Thrane decides who the houses forget, and he's never once been asked to explain "
+    "Lord-Keeper Aubrec Thrane": "Thrane decides who the houses forget, and he's never been asked to explain "
                                  "himself. He strikes the names of whoever stands at the back from memory, and it "
                                  "builds until it's dispelled. When he's nearly finished, he falls silent, and "
                                  "everything he does gets worse by the moment.",

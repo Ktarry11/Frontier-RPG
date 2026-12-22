@@ -25,7 +25,7 @@ BATCH = {
                      "on for a week's food, and he's been behind that bar ever since. He sings, he pours, and he hears "
                      "everything anybody says after the third drink.",
         "before": "He grew up above his parents' bar in Ruzafa, the youngest of four, and learned to sing by "
-                  "harmonising with the jukebox at closing time. He trained as a sound engineer and never once worked "
+                  "harmonising with the jukebox at closing time. He trained as a sound engineer and never worked "
                   "as one, because the band paid better and the weddings were more fun.\n\n"
                   "He's seen eleven hundred first dances, give or take, and he can tell you which couples were going to "
                   "make it from the second verse.",

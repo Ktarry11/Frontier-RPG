@@ -32,7 +32,7 @@ PEOPLE = [
      "Mama bakes and I carry the baskets. When I'm big I'm going to be a warden and grease the chains like "
      "Ostrel, because he gets to climb the highest of anybody."),
     ("kl_tf_well_keeper", "Mother Ilse Rann", "aetherian", F, "The Anchor Market",
-     "This well's drawn from the same wellstone since before the hall was built, and it's never once run dry. "
+     "This well's drawn from the same wellstone since before the hall was built, and it's never run dry. "
      "When people worry about the anchors, I tell them to come and drink, and most of them feel better."),
     ("kl_tf_annex_clerk", "Clerk Pellan Rook", "aetherian", M, "The Measures' Annex",
      "Every reading from the House of Measures gets copied twice, in case one of us is wrong. The numbers from"

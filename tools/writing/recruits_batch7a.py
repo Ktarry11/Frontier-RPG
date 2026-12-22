@@ -97,7 +97,7 @@ BATCH = {
         "waits long, and the complaining is part of the process."),
     before=(
         "The night shift. He's never in his life been awake at the same hours as everybody "
-        "else, and he's never once called that a sacrifice."),
+        "else, and he's never called that a sacrifice."),
     adjustment=(
         "Four in the morning his time. That's the only reason he wasn't asleep when it "
         "happened, and he says so like a joke. It's not entirely a joke and he knows which "
@@ -418,7 +418,7 @@ BATCH = {
              "during. I've worked with people who shout during. I didn't enjoy any of them.",
     backstory=(
         "Eighteen years up in the grid in Prague, on tour and in houses, at four in the "
-        "morning, hanging weight over the heads of people who'd never once look up. The job was "
+        "morning, hanging weight over the heads of people who'd never look up. The job was "
         "leverage, timing, and never being the reason something fell. He swings a two-hander "
         "like a man who's spent his life moving heavy things through small gaps. He still "
         "hasn't drawn it on anything worse than a training post and he's in no rush to change "
@@ -427,7 +427,7 @@ BATCH = {
         "A bad shoulder from a truss in 2014 that he worked through because the show was that "
         "night. It still tells him when the weather's turning and he still works through it."),
     adjustment=(
-        "He arrived forty feet up, which should have killed him, and he's never once managed to "
+        "He arrived forty feet up, which should have killed him, and he's never managed to "
         "tell that story without it coming out as a brag. He's given up fixing the delivery and "
         "now just gets it over with early."),
     forward=(

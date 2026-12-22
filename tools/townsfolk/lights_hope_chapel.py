@@ -39,7 +39,7 @@ PEOPLE = [
     ("lhc_tf_az_bat_boy", "Stable Lad Wil", "human", M, "The Command Row",
      "The bats at the perch frighten the new recruits, and they don't frighten me at all. Aldous says I've got the hands for it, gentle and quick."),
     ("lhc_tf_forsaken_penitent", "Penitent Ada Ward", "forsaken", F, "The Command Row",
-     "The Dawn lets me stay because I asked to serve, and because I've never once raised my hand to the living. Some of them still won't look at me."),
+     "The Dawn lets me stay because I asked to serve, and because I've never raised my hand to the living. Some of them still won't look at me."),
     # ---- Crown Guard's Corner
     ("lhc_tf_az_cg_sentry", "Sentry Hal Burrows", "human", M, "Crown Guard's Corner",
      "Crown Guard's camp held the tower road for two years before we moved behind these walls. I miss the tower, and I don't miss the nights out there."),

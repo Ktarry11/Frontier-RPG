@@ -52,7 +52,7 @@ VOICE = {
         "before":
             "Orlando cut hair in Santurce, in San Juan, for eleven years, in a shop that was really the whole "
             "neighbourhood's living room. He had two chairs and a radio that was always on. A regular called Don Beni "
-            "came in every Tuesday for nineteen years and never once needed a haircut. Everybody told Orlando "
+            "came in every Tuesday for nineteen years and never needed a haircut. Everybody told Orlando "
             "everything, because a barber is a priest with better gossip. He talked constantly and listened harder "
             "than anyone noticed.",
         "adjustment":
@@ -85,7 +85,7 @@ VOICE = {
         "now":
             "He's aboard the Bloodsail Raider, working as the pirates' hired fire, burning ships for people he doesn't "
             "care about, and he's tired of it. His English is better than he lets on, and he uses as little of it as "
-            "he can. He's blunt to the point of rudeness, and he's never once been unkind about anything that "
+            "he can. He's blunt to the point of rudeness, and he's never been unkind about anything that "
             "mattered. His old trumpet mouthpiece hangs at his throat, and nobody has seen him use it.",
         "forward":
             "Osvaldo won't admit to wanting anything. What anyone can see is that twice now he's stayed up all night "

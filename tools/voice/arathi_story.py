@@ -124,7 +124,7 @@ STORY = {
         'Cut the iron off the face and keep it. I only need to see the grade.',
     ),
     'arc_dry_the_candles': (
-        "There's a kobold in the first gallery of Drywhisker Deeps who's never once let his candle go out, and won't let anyone else carry it. His name's Grubbis Tallow. Two different scouts told me about him, and it's the most useful thing I know about that place.\n\nA mine run by someone that frightened of the dark is a mine with a reason. Every lamp hook and candle stub in that level goes back to him.\n\nTake the gallery, Drywhisker Tunnelers and all, and take him. He's no danger on his own, but while he keeps that level lit, nobody below him has to explain why they won't come up.",
+        "There's a kobold in the first gallery of Drywhisker Deeps who's never let his candle go out, and won't let anyone else carry it. His name's Grubbis Tallow. Two different scouts told me about him, and it's the most useful thing I know about that place.\n\nA mine run by someone that frightened of the dark is a mine with a reason. Every lamp hook and candle stub in that level goes back to him.\n\nTake the gallery, Drywhisker Tunnelers and all, and take him. He's no danger on his own, but while he keeps that level lit, nobody below him has to explain why they won't come up.",
         "Put his candle out. That's the whole job, really.",
     ),
     'arc_dry_the_shift': (

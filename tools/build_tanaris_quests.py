@@ -229,7 +229,7 @@ def build():
     A.append(Q("tan_berth_turned_away", "Four Berths and a Queue", HARBOUR, SP, 41, 41, "quay",
         "Harbourmaster Senna Coil has four berths and has been turning ships away since the second "
         "winter.\n\nShe can tell you to the day when the queue started, because she started the "
-        "queue, and she has never once got to the bottom of it.",
+        "queue, and she has never got to the bottom of it.",
         [k("Drownbell Deckhand", 9), gather("tan_cove_tally", 6)],
         "A ship waiting outside the heads is a ship somebody can board, and twice this season "
         "somebody has.\n\nNine of them off the shore road and bring me their tally sticks. The "
@@ -344,7 +344,7 @@ def build():
         [talk("tan_topic_carried", "tan_topic_the_wells"), gather("tan_chewed_ledger", 5)],
         "Everybody says we LEFT. Like it was a Tuesday and a decision.\n\nAsk me about it properly "
         "and I will tell you, and then ask me about the wells, because that is the part the quay "
-        "crowd have never once asked me about in three years.\n\nAnd bring me whatever the scrapjaws "
+        "crowd have never asked me about in three years.\n\nAnd bring me whatever the scrapjaws "
         "have not finished chewing out of the counting houses. Five will do. I want to see a figure "
         "in my own town's hand.",
         "Those are water rates.\n\nFive pages and they are all water rates, and the number goes up "
@@ -435,7 +435,7 @@ def build():
         "else to go and confirm it so I can stop sounding mad about it at the bar.\n\nWalk up to the "
         "broken face. Ten of the scavengers on the way and six charms.",
         "People in it. Thank you.\n\nThey did not leave. We left, they did not, and their roof is "
-        "off and ours was fine.\n\nI have turned that over for three years and I have never once got "
+        "off and ours was fine.\n\nI have turned that over for three years and I have never got "
         "it to come out in our favour.", nxt="tan_zf_what_happened"))
 
     A.append(Q("tan_zf_what_happened", "What Took the Roof Off", MAZZIC, NT, 42, 43, "sandfury",
@@ -613,7 +613,7 @@ def build():
         nxt="tan_road_the_salt"))
 
     A.append(Q("tan_road_the_salt", "The Woman on the Pan", FISH, SP, 43, 43, "roadwest",
-        "Fishmonger Oda Brack buys her salt off a woman on the pan who has never once been late in "
+        "Fishmonger Oda Brack buys her salt off a woman on the pan who has never been late in "
         "eleven years.\n\nShe has never met her, and until this season she had never thought that "
         "was strange.",
         [k("Thornback Scorpid", 10), gather("tan_scorpid_barb", 7),

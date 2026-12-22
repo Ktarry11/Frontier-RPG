@@ -143,7 +143,7 @@ def quests():
         objectives=[kill("Voidwalker Minion", 4), kill("Jergosh the Invoker", 1)],
         reward_exp=1860, reward_gold=5800,
         accept_text=("Jergosh's chamber lies north of the lake. Mind the voidwalkers - they are his hands, and he has "
-                     "never once had to use his own. When he falls, break the circle. Do not read what is in it."),
+                     "never had to use his own. When he falls, break the circle. Do not read what is in it."),
         turn_in_text=("The circle is broken. Then the debt is paid, at least in part. Take it - a better warlock than "
                       "I was used to carry it. I would be pleased if you were better than either of us."),
         rewards=[

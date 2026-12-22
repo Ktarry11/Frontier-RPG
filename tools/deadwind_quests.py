@@ -169,7 +169,7 @@ def build():
         "The tunnel's in the rock past the fen, east of the Steps. Follow the cart ruts. If you find Tomas, tell him "
         "he still owes me for a sack of salt.",
         "You found the cart and not the boy. I know how that goes.\n\nI'm Corporal Delgado, and this is my fence. "
-        "Tomas made this run forty times, and he never once left his cart.",
+        "Tomas made this run forty times, and he never left his cart.",
         zone=GG, turn_in_npc_id=DELGADO))
     A(Q("dw_still_clicking", "Still Clicking", DELGADO, 55, 55, "Clicking",
         "Tomas's dosimeter was hanging off the handle of his cart, still counting. Corporal Delgado wants Kenji "
@@ -668,7 +668,7 @@ def build():
         "footings.",
         "That's a footing. Heavy as sin.\n\nOn Rongelap the ash came down like snow in 1954, and the children "
         "played in it. They moved us off and back and off again. I build things that keep people away from "
-        "places, and I've never once built something to keep a place away from people."))
+        "places, and I've never built something to keep a place away from people."))
     A(Q("dw_the_four_chains", "The Four Chains", RINE, 58, 58, "Chainwarden's",
         "The wheel's gondolas hang on chains over the glow crater, and Morwen's runes have to be cut into the "
         "chains themselves for the spire to hold. Rine Lajuon has the runes on wax tablets.\n\nShe needs someone "

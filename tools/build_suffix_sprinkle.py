@@ -59,7 +59,7 @@ PIECES = [
     ("of Restoration", "rare", 52, "Bonesetter's Treads", "feet", "leather", "healer", "spi_healer",
      "They're built for running toward trouble instead of away from it. The soles say they did that often."),
     ("of Swiftness", "dungeon", 22, "Courier's Boots", "feet", "leather", "agility", "agi_physical",
-     "The courier who owned these never once delivered a letter late. The heels are nearly gone."),
+     "The courier who owned these never delivered a letter late. The heels are nearly gone."),
     ("of Swiftness", "rare", 49, "Galloper's Cloak", "back", "accessory", "agility", "agi_physical",
      "It's cut short so it won't catch on anything at a sprint. It snaps out behind you like a flag."),
     ("of the Sage", "dungeon", 47, "Inkwell Wand", "ranged", "wand", "caster", "int_caster",

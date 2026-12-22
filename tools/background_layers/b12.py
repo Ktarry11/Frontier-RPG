@@ -174,7 +174,7 @@ LAYERS = {
             "friend": "Something from the ground came through too, from under his tower, and Nikolai was standing on "
                       "that ground. Stoyan has been sure of that since the first night. He asks after his son on every "
                       "skiff and every landing.",
-            "sworn": "He has never once walked toward the Press Yards. He says it's since there's no work there for a "
+            "sworn": "He has never walked toward the Press Yards. He says it's since there's no work there for a "
                      "lineman. The truth is the Admiralty presses young men from the ground into the Yards, and he "
                      "couldn't bear to look and find Nikolai there, or not find him.",
         },
@@ -222,7 +222,7 @@ LAYERS = {
                             "school, and Sundays were lunch for thirty.",
             "companion": "He worked ten years at a rehabilitation clinic, a table, a schedule and people he saw twice a"
                          " week for months. He got them walking again, or got them to accept that they wouldn't, and he"
-                         " never once let them see him give up.",
+                         " never let them see him give up.",
             "friend": "He was single when it happened, after a long relationship ended kindly the year before. His "
                       "mother had already started lining up nice girls from church. He went to every lunch, met every "
                       "girl and charmed every grandmother, and nothing came of any of it.",
@@ -265,7 +265,7 @@ LAYERS = {
         },
         "forward": {
             "stranger": "He'd like to reach Júlio, and through Júlio the rest of them. He says it like a schedule, a "
-                        "stage at a time, and he says he's never once missed an appointment in his life.",
+                        "stage at a time, and he says he's never missed an appointment in his life.",
             "acquaintance": "His family, feijão tropeiro, Atlético on the radio and a big Sunday lunch make up his "
                             "whole picture of home. He describes the table seat by seat, and always puts himself "
                             "nearest the kitchen, since he was always the one fetching things.",

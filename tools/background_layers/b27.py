@@ -35,7 +35,7 @@ LAYERS = {
                       " she is, with scissors in the air or a hand on a wound. The caravan guards have learned to wait.",
             "sworn": "She's afraid the light will stop coming if she stops believing it will. She doesn't doubt God. "
                      "She doubts herself, on bad nights, and she prays harder then, and she says the light has never "
-                     "once noticed the difference.",
+                     "noticed the difference.",
         },
         "now": {
             "stranger": "She sits at the Crossroads by the inn, with a stool, a bowl of water and a queue of caravan "
@@ -95,7 +95,7 @@ LAYERS = {
                         "by a long way.",
             "acquaintance": "She made herself useful immediately and let nobody near her for two years. It worked, in "
                             "the sense that she survived it. She says the other options were for people with more "
-                            "patience than her, and she's never once had patience.",
+                            "patience than her, and she's never had patience.",
             "companion": "She won't take a message she hasn't read. She learned that the hard way in her second month, "
                          "when a sealed letter she carried got a caravan ambushed. She's been insufferable about it "
                          "ever since, and she's never been wrong.",
@@ -337,7 +337,7 @@ LAYERS = {
                         "it down twice.",
             "acquaintance": "A hard match on a wet Saturday, a pint of stout after and the minibus home with eleven "
                             "girls singing badly is her idea of heaven. She says she'd let them pick the music, which "
-                            "she never once did.",
+                            "she never did.",
             "companion": "She'd love to watch a player finally do the thing she's been drilling for weeks, in a real "
                          "match, without thinking. She says the look on their face is better than any trophy she ever "
                          "won.",

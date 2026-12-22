@@ -10,7 +10,7 @@ debuffing and being punching bags".
 WHY A NEW AUDIT. tools/audit_boss_threat.py reads each kit on paper and found every boss "demands" something: it
 counts a big hit that EXISTS. But what a boss does is decided by Monster.choose_action, and a boss never spends a
 turn on a plain buff or debuff while it has an attack ready, so a kit can carry a fearsome-sounding debuff the AI
-never once casts. This one fights each boss with tools/audit_monster_combat.run_one (a real CombatEngine, a party
+never casts. This one fights each boss with tools/audit_monster_combat.run_one (a real CombatEngine, a party
 that cannot die, half the turns healthy and half under every phase gate) and counts what it actually did.
 
 TWO QUESTIONS PER BOSS.

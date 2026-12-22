@@ -152,7 +152,7 @@ def new_quests():
     Q.append(dict(
         quest_id="dur_warm_blanket", title="A Warm Blanket", giver_npc_id="durotar_traveler",
         zone="durotar", level_min=6, level_max=9,
-        description=("Grosk the Wanderer has crossed the Wastes more times than he can count and has never once been cold, "
+        description=("Grosk the Wanderer has crossed the Wastes more times than he can count and has never been cold, "
                      "which is why it took him three nights to notice that Grukk's boy is. The desert freezes after dark, and "
                      "the child has been sleeping on a bedroll thin enough to read through. Prowler pelts are the warmest thing for "
                      "a hundred miles. Grosk has too many knees to hunt them himself."),
@@ -287,7 +287,7 @@ def new_quests():
     Q.append(dict(
         quest_id="dur_houndmaster", title="The Houndmaster", giver_npc_id="durotar_skull_rock_patrol",
         zone="durotar", level_min=10, level_max=13, next_quest_id=None,
-        description=("Houndmaster Kraygh keeps his dogs on the approach and his whip in his hand and he's never once been seen sleeping. "
+        description=("Houndmaster Kraygh keeps his dogs on the approach and his whip in his hand and he's never been seen sleeping. "
                      "The Burning Blade bring him fresh hounds from the caves and he sets them on any traveler who looks too far in. "
                      "He's good with a whip. He's better with an excuse. The Watcher wants him gone before the hounds find a way down to the road."),
         objectives=[kill("Searing Blade Raider", 3), kill("Houndmaster Kraygh", 1)],

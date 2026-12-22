@@ -49,7 +49,7 @@ VOICE = {
         "want to see it made again on the scale of a city.",
         "The way down is Ragefire Chasm, in the south-west corner of the city, a long walk from my door. Inside, "
         "Jergosh's chamber lies north of the lake. Mind the Voidwalker Minions, because they're his hands, and he's "
-        "never once had to use his own. When he falls, break the circle, and don't read what's in it.",
+        "never had to use his own. When he falls, break the circle, and don't read what's in it.",
         "The circle's broken, so the debt's paid, at least in part.\n\n"
         "Take this with you. A better warlock than me used to carry it, and I'd be pleased if you turned out better than "
         "either of us.",

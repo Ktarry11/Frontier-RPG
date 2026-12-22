@@ -27,7 +27,7 @@ VOICE = {
         "forward":
             "What Adrian wants, though he'd never say it, is to feel invited. People fetch him for meals, for the "
             "watch and for Ama's card game, and he goes every time and enjoys himself. But in three years he has "
-            "never once walked up to a fire and sat down without someone waving him over first. If you asked him "
+            "never walked up to a fire and sat down without someone waving him over first. If you asked him "
             "why, he'd say he doesn't want to intrude, and he'd believe it.",
     },
     "alonso_pyromancer": {
@@ -121,7 +121,7 @@ VOICE = {
             "Amber grew up in Astoria, on the Oregon coast, where her dad ran a charter boat and her mom taught "
             "school. She spent twenty-three years restoring wetland, planting sedge and pulling invasive grass, a "
             "job where you do something slow and correct and have nothing to show for it for ten years. She never "
-            "once got to finish a basin, because the grant money always ran out three years into a thirty-year job. "
+            "got to finish a basin, because the grant money always ran out three years into a thirty-year job. "
             "She split from her husband Doug, a forester, in 2016, and lived alone with two dogs after that. She "
             "liked it more than she'd expected.",
         "adjustment":

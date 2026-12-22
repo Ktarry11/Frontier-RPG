@@ -95,7 +95,7 @@ STORY = {
         "Every seam I weld, I weld well when they're watching, because they check. Not every seam gets checked, though. I've marked the ones that won't hold in a storm, every one, ship by ship, on a chart I keep in my boot. The captain at Dawnspear Wreck, west along the quay, will know what it's worth. Take it to her.",
         "Don't run on the quay. Running is what makes the overseers look."),
     'abq_the_overseers': (
-        "Every Yard Overseer on the quay carries a rod, and they don't hesitate to use it. The conscripts work sixteen hours on the slipways west of the pens, and when someone falls asleep on a weld, the overseers wake them up. I welded ships in Valparaiso for ten years and never once saw a rod. One of them broke a boy's wrist last week for dropping a rivet. Take the overseers off the quay for a while.",
+        "Every Yard Overseer on the quay carries a rod, and they don't hesitate to use it. The conscripts work sixteen hours on the slipways west of the pens, and when someone falls asleep on a weld, the overseers wake them up. I welded ships in Valparaiso for ten years and never saw a rod. One of them broke a boy's wrist last week for dropping a rivet. Take the overseers off the quay for a while.",
         'They walk in pairs. Take one, and the other comes running to you.'),
     'abq_the_drones_fix_it': (
         "I weld a seam weak, and two days later a Slipway Repair-Drone finds it and fixes it properly. They're patient, they never stop, and they never miss one. They crawl the hulls on the slipways west of the pens day and night. I've watched one undo a week of my work in an afternoon. If they're gone, my seams stay the way I left them.",

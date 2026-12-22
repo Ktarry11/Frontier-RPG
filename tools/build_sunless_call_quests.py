@@ -115,7 +115,7 @@ def quests():
         "Six of the conches. The Stormscale are all along the Scoured Coast, up the coast road north-west of the Works, and every raider "
         "I've seen this month has one on a cord round its neck.\n\nThey used to come ashore for copper and anything "
         "else that wasn't nailed down. Now they don't take a thing. They just stand there blowing on those shells "
-        "till it's dark, and the sea answers them. I've lost two boats on this coast and I've never once heard the "
+        "till it's dark, and the sea answers them. I've lost two boats on this coast and I've never heard the "
         "sea answer anyone.",
         "Look at this. I cracked one open while you were standing there, sorry. There's a pearl in every throat, "
         "black as tar, and the script's cut round the spiral so the note goes through it.\n\nThis isn't Stormscale "

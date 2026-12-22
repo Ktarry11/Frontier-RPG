@@ -35,7 +35,7 @@ TRAITS = {
                    "moves where nobody's looking, keeps his word as if his life depends on it, and shakes his head when "
                    "he means yes.",
     "markus_warlock": "Loud, warm and cheerful, a quarry blaster who's a little deaf and laughs about it. He shouts "
-                      "every warning three times, counts everybody before the all clear, and is never once careless "
+                      "every warning three times, counts everybody before the all clear, and is never careless "
                       "with a charge.",
     "mantas_witchhunter": "Gruff, dry and economical, a shipyard welder who's hard on apprentices because he loves them. "
                           "He reads a weld like a signature, says ten words where others say fifty, and is gentler "
@@ -66,7 +66,7 @@ BATCH = {
                   "They took the farm over together in 1999. They never had children, and Anke used to say the cows "
                   "were the children, and the cows at least never asked for money.",
         "adjustment": "The first month he slept in the trailer with the heifers, because they were frightened and so "
-                      "was he. Edda Fernhill at the Gatefield gave him work in her tulip rows and never once asked him "
+                      "was he. Edda Fernhill at the Gatefield gave him work in her tulip rows and never asked him "
                       "to talk about it, which he took as the kindest thing anyone had ever done for him.\n\n"
                       "He found the bow the way he finds most things, by needing it. The first Gnawer that came up the "
                       "slide at Edda's goats met a man who'd spent thirty years shooting foxes off a henhouse roof.",
@@ -180,7 +180,7 @@ BATCH = {
                       "know what else to do with his ears. Scout Ferra Quill found him there and asked him what he was "
                       "listening for, and he told her the rock was tired, and she took him to see the Warrens.\n\n"
                       "The cold came into his hands the first time he dug a scout out of a Gnawer collapse, and the "
-                      "mace he picked up after has never once felt heavy.",
+                      "mace he picked up after has never felt heavy.",
         "now": "He props the Warrens with whatever timber the Hangfolk can lower to him, set by set, the old way, and "
                "Ferra says the tunnels haven't stood so well since the wardens fell. He's kind to everyone and lets "
                "no one whistle.\n\n"
@@ -255,7 +255,7 @@ BATCH = {
                       "earthed, the way he'd been taught, and something old and patient came down the metal into his "
                       "palm and stayed, and it has a slow hungry feel to it that he doesn't much like.",
         "now": "He's checked every rod in Rodhaven, roof by roof, and rewired the ones the Kharad's old cables had "
-               "rotted out of. He asks after Nikolai on every skiff and every landing, and he has never once walked "
+               "rotted out of. He asks after Nikolai on every skiff and every landing, and he has never walked "
                "toward the Press Yards.\n\n"
                "On his wrist he wears a martenitsa, a frayed red and white thread that Nikolai tied on him on the "
                "first of March, for health, to be worn until he saw a stork.",
@@ -379,12 +379,12 @@ BATCH = {
         "greeting": "Servus, and stand behind the line, please, there's a charge set. I'm Markus, the blaster, and if I "
                     "shout, you run.",
         "backstory": "Markus Leitner was the blaster at a limestone quarry in the hills outside Graz, in Styria, for "
-                     "twenty years, and in all that time he never once hurt anyone. That morning he'd shouted fire in the "
+                     "twenty years, and in all that time he never hurt anyone. That morning he'd shouted fire in the "
                      "hole three times, with the siren going and his thumb on the button, and when he pressed it the world "
                      "went white instead of loud. He came through on the road into the Veyrward March's Supply Yards with "
                      "the detonator still in his hand. His daughter Lena, twenty, was in a lecture hall in Graz, studying "
                      "how machines think. Now he blasts stone for Wardenrise's wall at the yards beside Quartermaster "
-                     "Halvard Grieg, and he has never once gone inside the wall.",
+                     "Halvard Grieg, and he has never gone inside the wall.",
         "before": "He set off his first explosion at ten, with his father's fireworks and his mother's compost heap, and "
                   "she found eggshell in the gutters for a year. He went into the quarry at eighteen and never left, and "
                   "his hearing went at about the same rate as his hair.\n\n"

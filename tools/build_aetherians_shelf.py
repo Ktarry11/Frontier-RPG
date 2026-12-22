@@ -39,7 +39,7 @@ REVERED = {FID: [
     ("aet_ringwardens_crested_helm", "Ringwarden's Crested Helm", "head", "armor", "plate", "tank", 56,
      "White plate with a gold crest, worn by the wardens who walked the rings before the Ascendancy took the walls."),
     ("aet_spireguard_gauntlets", "Spireguard's Gilded Gauntlets", "hands", "armor", "plate", "plate_healer", 52,
-     "The Keepers of the Spire wear these to tend the city's first stone, and they've never once dropped anything."),
+     "The Keepers of the Spire wear these to tend the city's first stone, and they've never dropped anything."),
     ("aet_conservatory_leggings", "Conservatory Leggings", "legs", "armor", "cloth", "spirit_healer", 54,
      "Woven in the Gardens from silver-grove bark fibre. They smell faintly of gold apples for years."),
     ("aet_skiffrunners_mantle", "Skiffrunner's Mantle", "shoulder", "armor", "leather", "agility", 50,

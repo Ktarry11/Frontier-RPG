@@ -193,7 +193,7 @@ def build():
         "come and find me after.",
         turn_in_npc_id=F_THRALL, requires_any_quests=["mq7_the_old_road", "mq7_torvahs_path"]))
     A(Q("mq7_thralls_watch", "Thrall's Watch", F_THRALL,
-        "Grenna Splitjaw was my War-Captain for eleven years, and she never once told me what I wanted to hear. She "
+        "Grenna Splitjaw was my War-Captain for eleven years, and she never told me what I wanted to hear. She "
         "was right more often than I was, and she made sure I knew it. I've kept watch over her since the fighting "
         "stopped, and I'd like company for the last of it. Sit with me a while, and let me talk about her. Then "
         "she's going home to Orgrimmar.",

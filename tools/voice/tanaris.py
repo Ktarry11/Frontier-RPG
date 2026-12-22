@@ -4,7 +4,7 @@ them would make the crossing"). Same stories, same directions."""
 
 VOICE = {
     "tan_berth_turned_away": (
-        "Harbourmaster Senna Coil has four berths, and she's been turning ships away since the second winter.\n\nShe can tell you to the day when the queue started, because she started it, and she's never once got to the bottom of it.",
+        "Harbourmaster Senna Coil has four berths, and she's been turning ships away since the second winter.\n\nShe can tell you to the day when the queue started, because she started it, and she's never got to the bottom of it.",
         "A ship waiting outside the heads is a ship somebody can board, and twice this season somebody has.\n\nClear the Drownbell Deckhands off the shore road and bring me their tally sticks. The notches aren't days. I've looked at two of them, and they're a count of something, and I'd like to know whether my queue is on that list.",
         "It's a list of hulls, and between them they've counted more ships than I've berthed this year. So they aren't raiding my queue at random. They're working it, the way I work a tide table.\n\nI need two more berths cut, and I needed them a year ago. Go and see Hack, and don't tell her I sent you in those words.",
     ),
@@ -66,7 +66,7 @@ VOICE = {
     "tan_zf_still_there": (
         "Trader Bix Rannow had a shop with a stone front and his name cut into the lintel. It's still standing, in a walled town with nobody in it.\n\nFour days further west, there's a troll ruin with a great many people in it, and he thinks about that more than he lets on.",
         "Everybody calls it the ruins. I've been out there, and it's a broken building with people in it, which is a completely different thing. I'd like somebody else to go and confirm it, so I can stop sounding mad about it at the bar.\n\nWalk up to the broken face. Kill the Sandfury Scavengers on the way, and bring me their charms.",
-        "There are people in it! Thank you.\n\nThey didn't leave. We left, and they didn't, and their roof's off and ours was fine. I've turned that over for three years, and I've never once got it to come out in our favour.",
+        "There are people in it! Thank you.\n\nThey didn't leave. We left, and they didn't, and their roof's off and ours was fine. I've turned that over for three years, and I've never got it to come out in our favour.",
     ),
     "tan_zf_what_happened": (
         "Something happened at Zul'Farrak, and it wasn't three years ago. The break in that pyramid is older than anybody in Steamwheedle.\n\nOld Mazzic has heard four versions and believes none of them, which he considers the right number.",
@@ -119,7 +119,7 @@ VOICE = {
         "The jaws are all one animal, and the animal hasn't changed. Whatever's been dying on that road has been dying on it for a very long time, in roughly the same numbers, through a goblin city rising and falling and a mountain arriving.\n\nThe road's older than any of us. We've been using somebody else's road and calling it ours.",
     ),
     "tan_road_the_salt": (
-        "Fishmonger Oda Brack buys her salt from a woman on the pan who's never once been late in eleven years.\n\nShe's never met her, and until this season she'd never thought that was strange.",
+        "Fishmonger Oda Brack buys her salt from a woman on the pan who's never been late in eleven years.\n\nShe's never met her, and until this season she'd never thought that was strange.",
         "Her town's dying and mine isn't, and she still gets the cart out, and that's the whole trade, really. Somebody keeps turning up.\n\nTake her this. It's an order for next season, and it's bigger than last season's, and I'd like her to hear that from a person rather than read it off a slip. Clear the Thornback Scorpids off the dry crossing and bring their barbs on the way. The crossing is the worst of it, and I'd rather you went light.",
         "Jixa Brinecount reads the order twice, then puts it down and doesn't pick it up again.\n\nIt's bigger than last season. She's been buying from me for eleven years, and not one of those years did the number go up. It went down in the second one, and I didn't say anything, and neither did she. Tell her yes. Tell her the cart will be there, and that it was always going to be there, which she knows, and tell her anyway.",
     ),
@@ -166,7 +166,7 @@ VOICE = {
 STORY = {
     "tan_berth_turned_away": (
         "I've got four berths, and I've been turning ships away since the second winter. I can tell you to the day when "
-        "the queue started, because I started it, and I've never once got to the bottom of it. A ship waiting outside "
+        "the queue started, because I started it, and I've never got to the bottom of it. A ship waiting outside "
         "the heads is a ship somebody can board, and twice this season somebody has. Clear the Drownbell Deckhands off "
         "the shore road and bring me their tally sticks. The notches aren't days, they're a count of something, and I'd "
         "like to know whether my queue is on that list.",
@@ -365,7 +365,7 @@ STORY = {
         "I won't apologise for the detour with the quills.",
     ),
     "tan_road_the_salt": (
-        "I buy my salt from a woman on the pan who's never once been late in eleven years. I've never met her, and until "
+        "I buy my salt from a woman on the pan who's never been late in eleven years. I've never met her, and until "
         "this season I'd never thought that was strange. Her town's dying and mine isn't, and she still gets the cart "
         "out, and that's the whole trade, really. Take her this order for next season, which is bigger than last "
         "season's, because I'd like her to hear that from a person instead of reading it off a slip. Clear the Thornback "

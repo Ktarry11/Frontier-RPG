@@ -191,7 +191,7 @@ VOICE = {
         None,
         "Oswin takes a long time over it.\n\n"
         "I'll put him up by the wall where he used to stop and look at the valley. He always stopped there, every "
-        "round, at the same spot, and I never once asked him what he was looking at.\n\n"
+        "round, at the same spot, and I never asked him what he was looking at.\n\n"
         "That's the part I'll be chewing on, more than the rest of it.",
     ),
     "spn_df_crows": (
@@ -281,7 +281,7 @@ VOICE = {
         "My quarrel is with what follows them. The treants have come down off the ridge and the ghouls come in "
         "behind, and between them the approach has become a thing you have to fight your way along to reach a door "
         "that was built to be open.\n\n"
-        "I've held this gate a long time, and I've never once had to tell a newly risen soul to run the last stretch. "
+        "I've held this gate a long time, and I've never had to tell a newly risen soul to run the last stretch. "
         "Clear the approach.",
         None,
         "The approach is walkable.\n\n"
@@ -347,7 +347,7 @@ VOICE = {
         "Here's something you can actually be paid for, since I can't pay you.\n\n"
         "The Rot Hide slitherers work the pools' edge, and their fangs carry a venom the Apothecary Society has "
         "standing coin out for. I mean properly standing coin. They'll take as many as anyone brings, and they've "
-        "never once asked where from.\n\n"
+        "never asked where from.\n\n"
         "I want them drained for my own reasons, which are that a slitherer has taken two of my patrol in a year, and "
         "I'm not a big enough person to pretend that's professional detachment.\n\n"
         "So you get the Society's coin, I get the pools' edge quieter, and the slitherers get what they've got "
@@ -369,7 +369,7 @@ VOICE = {
         "Go to the Shadowspring Pools. It's in the deep pool at the back, the one with no reflection.",
         "Yaelis stands at the deep pool's edge for a long moment, which she hasn't done in a year.\n\n"
         "It reflects now.\n\n"
-        "I'd never once seen the bottom of that. There's a cart down there, a whole cart, and I've no idea how long "
+        "I'd never seen the bottom of that. There's a cart down there, a whole cart, and I've no idea how long "
         "it's been in my pools.",
     ),
     "spn_sd_skitterers": (

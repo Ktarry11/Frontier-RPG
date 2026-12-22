@@ -348,7 +348,7 @@ def build():
                "the nearest road. Somebody has been doing this work down here before, and doing it "
                "well.",
                "That is mine. Third season, before the camp existed.\n\nI have driven forty of "
-               "those between the Aspen and here and I have never once come back and found one. "
+               "those between the Aspen and here and I have never come back and found one. "
                "You have no idea what it is like to be handed proof that you were somewhere.",
                salt="d"))
 
@@ -566,7 +566,7 @@ def build():
                "gallery dried.\n\nNow I can walk it, and I have walked it, and past the pump "
                "chamber the seam opens into rooms that are made entirely of crystal faces. "
                "Beautiful. Also every surface in there will open you up, and one of them MOVES.",
-               "Nine times I went in on a lungful and I never once got as far as that room.\n\n"
+               "Nine times I went in on a lungful and I never got as far as that room.\n\n"
                "There is a hole in the floor at the back of it. It goes down. I looked at it for a "
                "long time and then I came back up here and had a drink.",
                nxt="gv_ci_further_down", salt="i"))
@@ -602,7 +602,7 @@ def build():
                "You have found the works. Sanna's description is the first thing anybody has told "
                "me in four years that I could not have predicted.\n\nWater does not rise. I have "
                "built an argument on that sentence across five zones and a thousand miles and I "
-               "have never once been able to show anybody the thing that breaks it.\n\nGo and "
+               "have never been able to show anybody the thing that breaks it.\n\nGo and "
                "break it.",
                "So it is real.\n\nFour years. Five places. Every one of them a local problem with a "
                "local cause and every single one of those people was looking at the same "

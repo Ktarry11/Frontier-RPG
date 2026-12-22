@@ -9,7 +9,7 @@ M, F = "male", "female"
 
 PEOPLE = [
     ("th_tf_elder_attendant", "Bramblefur", "furbolg", M, "The Elders' Terrace",
-     "Thirty winters the Great Lodge's fire has burned for the Elders under my care. Never once out, not even "
+     "Thirty winters the Great Lodge's fire has burned for the Elders under my care. Never out, not even "
      "the night the deep gate shook."),
     ("th_tf_old_storyteller", "Grandmother Mossheart", "furbolg", F, "The Elders' Terrace",
      "Sit down, little one. My grandmother's grandmother told me how the Hold was dug, and I'll tell you if "

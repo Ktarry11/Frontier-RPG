@@ -214,7 +214,7 @@ GROUP = {
   "g_hate_funny": ["{name} cracks jokes over somebody bleeding. Jokes keep fine till the bandages are on."],
   "g_hate_brave": ["{name} goes over the edge first and looks down after. I've pulled heifers out of ditches who did that, and buried some."],
   "g_hate_steady": ["{name} stands chewing on it while the ground goes. Calm, they call it, and I call it a stubborn cow."],
-  "g_hate_clever": ["{name} is always the cleverest in the field. The water never once asked who was cleverest."],
+  "g_hate_clever": ["{name} is always the cleverest in the field. The water never asked who was cleverest."],
   "g_hate_honest": ["{name} lets every sharp thought straight out the door. Some of them should stay in the barn overnight."],
   "g_hate_quiet": ["{name} keeps quiet when something's wrong. On a farm, keeping quiet gets you a dead calf by morning."],
   "g_hate_fierce": ["{name} in a fight is a bull in a small pen. Somebody always gets a horn in the leg."],
@@ -371,7 +371,7 @@ GROUP = {
    ]}
  ],
  "milestones": {
-  "friend": {"open": "I'll say a thing I haven't said to anybody, {player}. I look for a long roof on the low side of every island. Our farm, and Anke in it. I've never once seen it, and I keep looking.",
+  "friend": {"open": "I'll say a thing I haven't said to anybody, {player}. I look for a long roof on the low side of every island. Our farm, and Anke in it. I've never seen it, and I keep looking.",
              "options": [
               {"text": "Then we'll look together.", "reply": "Ja, two pairs of eyes see more of an island than one. Thank you for that.", "trust": 3},
               {"text": "Whatever you find, you won't find it alone.", "reply": "A man doesn't forget a sentence like that, and I won't.", "trust": 3}

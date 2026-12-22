@@ -425,7 +425,7 @@ def build():
         "I know which way home would be, and a navigator can live on that for a good while.", zone=CAN,
         requires_quests=["kf_plotting_the_halls"]))
     a(Q("kf_pressure_welds", "Pressure Welds", DIEGO, "Welder's",
-        "I welded oil platforms off Brazil for twenty years, and I never once welded anything this deep. A weld "
+        "I welded oil platforms off Brazil for twenty years, and I never welded anything this deep. A weld "
         "underwater spits and pops, and the sparks burn through any glove I've got. The crawlers on the forest "
         "floor have flat plates on their backs that don't burn, and they're light enough to strap to a forearm. "
         "Fizzik wants the bell's new tanks sealed by the end of the week, and I'm not losing another glove to it. "

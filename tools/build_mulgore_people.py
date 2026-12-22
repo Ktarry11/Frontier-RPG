@@ -478,7 +478,7 @@ AMBIENT.update({
                        "We lived down the well for three years, so the open air's still strange to me. The children "
                        "keep looking up."),
     "wm_well_folk_2": ("west", "Pema Runningstream", "tauren", F, 5, "down",
-                       "Sinaya kept us alive. She rationed the water, she buried our dead, and she never once cried "
+                       "Sinaya kept us alive. She rationed the water, she buried our dead, and she never cried "
                        "where anyone could see."),
     "wm_well_folk_3": ("west", "Little Tahu", "tauren", M, 3, "down",
                        "Are you from Bloodhoof? Mother says there's bread in Bloodhoof. I've never had bread."),

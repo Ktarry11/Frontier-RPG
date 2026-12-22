@@ -495,7 +495,7 @@ HIDDEN = {
     # a caravan under the dunes, the sand moving
     "The Buried Caravan": dict(DUNES, weather=[_shimmer(0.18), {"layer": "wx_sandstorm", "strength": 0.12,
                                                "floor": 0.15, "tile": 16, "speed": (-30, 4)}]),
-    # a grove the moon has never once seen
+    # a grove the moon has never seen
     "The Moonless Glade": {"shade": [{"layer": "shade_night", "strength": 0.3},
                                      {"layer": "shade_haunted", "strength": 0.2}],
                            "weather": [_fog("atm_void_wisps", 0.14, 0.25)], "glows": {"strength": 0.85}},

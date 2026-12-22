@@ -20,7 +20,7 @@ STORY = {
         "They hide behind candlelight, and you can use that. Put the candles out and they'll lose you.",
     ),
     'org_binding_invoker': (
-        "I've spent a lifetime learning where a warlock's contract ends. Jergosh the Invoker has built a chamber in the chasm, and a cult round the idea that it never ends at all, and Voidwalkers he didn't earn walk his ritual hall. I recognise the mistake, because I made it myself twenty years ago, and I don't want to see it made again on the scale of a city. The way down is Ragefire Chasm, in the south-west corner of the city, a long walk from my door, and Jergosh's chamber lies north of the lake. Mind the Voidwalker Minions, because they're his hands, and he's never once had to use his own.",
+        "I've spent a lifetime learning where a warlock's contract ends. Jergosh the Invoker has built a chamber in the chasm, and a cult round the idea that it never ends at all, and Voidwalkers he didn't earn walk his ritual hall. I recognise the mistake, because I made it myself twenty years ago, and I don't want to see it made again on the scale of a city. The way down is Ragefire Chasm, in the south-west corner of the city, a long walk from my door, and Jergosh's chamber lies north of the lake. Mind the Voidwalker Minions, because they're his hands, and he's never had to use his own.",
         "When he falls, break the circle, and don't read what's in it.",
     ),
     'org_ore_deep': (

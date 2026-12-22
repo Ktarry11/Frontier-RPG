@@ -8,8 +8,8 @@ Kyle, 21 Dec 2026: "After this I suggest silithis too." His answers the same nig
 | The Integration's mark | **The desert is waking** (the hives are one mind now, and it's started talking to people), **a piece of the Sahara came through** (Tuareg caravans, salt roads, buried towns), and **one hive changed sides** |
 | Town | **Both**: Cenarion Hold grown up as the hub, and a caravan that camps out in the sand |
 | Ahn'Qiraj | **The gate stays shut** until tier 2 |
-| Dungeons | **"Two 60 only Dungeons. Heroic Ilvl 69 to match water zone"** |
-| Reputation | **"Hive will be rep faction too"** (the one that broke away) |
+| Dungeons | **"Two Dungeons. One is 58-60 and one is 60 only"** (22 Dec 2026), and **"Heroic Ilvl 69 to match water zone"** |
+| Reputation | **"Hive will be rep faction too"** (the one that broke away): **the Unjoined** |
 
 He didn't pick the War of the Shifting Sands coming back up out of the sand, so it stays history.
 
@@ -47,12 +47,12 @@ dumb." So nothing with six legs talks like a person, and how well one talks tell
 - **Cenarion Hold:** the druids who never left, and everybody who came to help hold the line.
 - **The caravan:** Tuareg salt traders who came through with their camels and know how to live on this ground better than
   anyone born on it. It camps on a different map as the story moves on.
-- **The breakaway hive:** a reputation faction of its own. It needs a name, a quartermaster, and somebody to speak for it.
+- **The breakaway hive:** a reputation faction of its own. The Unjoined. It needs a quartermaster and somebody to speak for it.
 
-## Two dungeons, level 60 only
-Heroic item level 69, the sea's rung. Neither goes through the gate.
-1. **The hive's throat**, where the talking comes from.
-2. **The buried town**, which came through with people still in it, and the hive found it first.
+## Two dungeons
+Heroic item level 69 for both, the sea's rung. Neither goes through the gate.
+1. **The hive's throat** (level 60 only), where the talking comes from.
+2. **The buried town** (58-60), which came through with people still in it, and the hive found it first.
 
 ## Crafting, size and art
 - Old art first. The game has nine silithid sprites and Tanaris's, the Shimmering Flats' and the Needles' ground to borrow.

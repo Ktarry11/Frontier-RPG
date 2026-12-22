@@ -19,7 +19,7 @@ VOICE = {
         "They're living, all of them, roots, mites, the lot.\n\nYou said yours smelled like rain on stone. I'm going to think about that for a while.",
     ),
     "hbw_militia": (
-        "Twice a week Hillsbrad's militia walk up the tower road, stand at a respectful distance, look at Southpoint, and walk away. Rethven's orders say hold the tower. They say nothing about men who come to count her walls and never once draw.",
+        "Twice a week Hillsbrad's militia walk up the tower road, stand at a respectful distance, look at Southpoint, and walk away. Rethven's orders say hold the tower. They say nothing about men who come to count her walls and never draw.",
         "Deal with the ones in the fields, and understand that I've thought about this longer than it sounds.\n\nThey're farmers with billhooks and a grievance, and the grievance is fair, because we're standing in their valley. But they've been measuring my gate for a month, and men who measure a gate are deciding something. I'd rather they decided it with fewer of them.\n\nThe Hillsbrad Fields are south-east of this tower. You'll see the fences from the road.",
         None,
     ),
@@ -35,7 +35,7 @@ VOICE = {
     ),
     "hbw_icehide": (
         "One yeti has used the same gully for eleven years. It's cost Maud lambs, two dogs, a fence and most of her patience, and it's old enough now to be white around the muzzle. She's driven it off four times. She'd like this to be the last conversation about it.",
-        "He's in the top gully, where the stream comes out of the rock. He won't run. He's never once run, and I've never been able to explain that to anyone. Eleven years, and he's never run.\n\nTake the cloak off the peg by the door before you go. It was my husband's, and it's seen that gully before.",
+        "He's in the top gully, where the stream comes out of the rock. He won't run. He's never run, and I've never been able to explain that to anyone. Eleven years, and he's never run.\n\nTake the cloak off the peg by the door before you go. It was my husband's, and it's seen that gully before.",
         "That's eleven years, finished.\n\nI thought I'd feel lighter. Keep the cloak. It's been up that hill twice now and come back down once with the business finished, and it's earned a better owner than a peg.",
     ),
     "hbw_calder": (
@@ -45,7 +45,7 @@ VOICE = {
     ),
     "hbw_murlocs": (
         "Nols has counted the Daggerspine on the western strand for three weeks, and the count goes up every week. Murlocs don't breed that fast, which means they aren't breeding. They're arriving, and he'd like to know what from.",
-        "Get them off the shingle, and while you're down there keep half an eye on the water behind them.\n\nThey come up the beach facing inland, every one of them. Whatever they're running from is seaward, and I've been watching that water for three weeks and it's never once looked back at me.",
+        "Get them off the shingle, and while you're down there keep half an eye on the water behind them.\n\nThey come up the beach facing inland, every one of them. Whatever they're running from is seaward, and I've been watching that water for three weeks and it's never looked back at me.",
         None,
     ),
     "hbw_harpooner": (
@@ -74,7 +74,7 @@ VOICE = {
         "The hive'll scatter inside the week. There'll be cider by autumn, and the first barrel's yours, and I won't hear otherwise.",
     ),
     "hbw_southshore_watch": (
-        "Lia Marrow has watched Southshore from the treeline for a year and never once walked into it. It's one of the last living human towns left standing in the north, it knows it, and it has three hundred marines who know it too.",
+        "Lia Marrow has watched Southshore from the treeline for a year and never walked into it. It's one of the last living human towns left standing in the north, it knows it, and it has three hundred marines who know it too.",
         "Southshore's the gate at the end of the trunk road, south of here. Walk in like you've got business there and go straight down the high street to the quay. They don't start fights on their own street, but they'll watch every step you take, so keep your hands where they can see them. I want the dock.\n\nGo unarmed and look poor. And be clear with yourself before you set off: if they take you, nobody is coming. I'll write it up as a loss and move my camp.",
         "How many hulls was it? As many as that?\n\nThen we aren't taking Southshore this year, nor next. I'll send that north, and someone in the Undercity will be disappointed in a way that doesn't reach us, which suits me.",
     ),
@@ -116,7 +116,7 @@ VOICE = {
     "hbe_gnolls": (
         "Gus Mirren has run a trapline in Mudsnout Hollow for eleven years. Last month the gnolls took the whole of it, snares, wire, bait, the lot, and left the stakes standing in the ground in a neat row, which he's chosen to take personally and is entirely right to.",
         "Go into the hollow proper. They den in the low wet ground, so go in from the high side and let them come up to you.\n\nThey left the stakes. Do you understand what that means? They didn't miss them. They pulled the line, coiled the wire, and left me the bits I'd have to dig out. Scavengers don't do that.",
-        "That's done it.\n\nI've been doing this eleven years, and I've never once been mocked by the wildlife. I'd like it on record that I'm handling it well.",
+        "That's done it.\n\nI've been doing this eleven years, and I've never been mocked by the wildlife. I'd like it on record that I'm handling it well.",
     ),
     "hbe_snares": (
         None,
@@ -161,12 +161,12 @@ VOICE = {
     "hbe_ironbeard": (
         None,
         None,
-        "That hammer's dwarven make, and it shows in the balance. You can feel where they put the weight.\n\nKeep it for yourself. I measure things. I've never once had cause to swing one.",
+        "That hammer's dwarven make, and it shows in the balance. You can feel where they put the weight.\n\nKeep it for yourself. I measure things. I've never had cause to swing one.",
     ),
     "hbe_wall_watch": (
         "Thoradin's Wall was raised by Arathor, the first human empire, the one every kingdom since was carved out of, and it still closes the road into Arathi. Ada Rook watches the near face. She's never seen the far side and has never met anyone who has.",
         "Go south-east, and walk the near face end to end. Don't try the gap. There are ogres in it, and they've been in it longer than I've been posted here.\n\nYou'll have seen a lot of new things since you came to this world. That wall was old when Lordaeron was founded. It was old when Alterac was founded. Everything you've watched fall this year was built in its shadow.",
-        "So it's still shut.\n\nAn empire falls, then the kingdoms it made fall, and the wall outlives all of them without a garrison. There's a lesson in that, and I've never once enjoyed it.",
+        "So it's still shut.\n\nAn empire falls, then the kingdoms it made fall, and the wall outlives all of them without a garrison. There's a lesson in that, and I've never enjoyed it.",
     ),
     "hbe_teague": (
         "Somebody else watches the wall. He's been at it thirty years by the state of his gear, on a stretch of stone no army has come near in living memory, and he won't let anyone approach the gap, including, Ada has noticed, anyone who might be going there to open it.",
@@ -329,7 +329,7 @@ STORY = {
     "hbw_militia": (
         "Twice a week, Hillsbrad's militia walk up the tower road, stand at a respectful distance, look at Southpoint, "
         "and walk away. My orders say hold the tower. They say nothing about men who come to count my walls and never "
-        "once draw. They're farmers with billhooks and a grievance, and the grievance is fair, because we're standing "
+        "draw. They're farmers with billhooks and a grievance, and the grievance is fair, because we're standing "
         "in their valley. But men who've measured my gate for a month are deciding something, and I'd rather they "
         "decided it with fewer of them. Deal with the ones in the Hillsbrad Fields, south-east of this tower, where "
         "you'll see the fences from the road.",
@@ -363,7 +363,7 @@ STORY = {
     "hbw_icehide": (
         "One yeti has used the same gully for eleven years. He's cost me lambs, two dogs, a fence and most of my "
         "patience, and he's old enough now to be white around the muzzle. I've driven him off four times, and he's "
-        "never once run, which I've never been able to explain to anyone. He's in the top gully, where the stream "
+        "never run, which I've never been able to explain to anyone. He's in the top gully, where the stream "
         "comes out of the rock. I'd like this to be the last conversation about him.",
         "Take the cloak off the peg by the door before you go. It was my husband's, and it's seen that gully before.",
     ),
@@ -380,7 +380,7 @@ STORY = {
         "I've counted the Daggerspine on the western strand for three weeks, and the count goes up every week. "
         "Murlocs don't breed that fast, which means they aren't breeding, they're arriving. They come up the beach "
         "facing inland, every one of them, so whatever they're running from is seaward. I've watched that water for "
-        "three weeks, and it's never once looked back at me. Get them off the shingle for me.",
+        "three weeks, and it's never looked back at me. Get them off the shingle for me.",
         "While you're down there, keep half an eye on the water behind them.",
     ),
     "hbw_harpooner": (
@@ -428,7 +428,7 @@ STORY = {
         "Her sting puts a grown man down for a slow count of ten. Don't be standing anywhere stupid when it lands.",
     ),
     "hbw_southshore_watch": (
-        "I've watched Southshore from the treeline for a year and never once walked into it. It's one of the last "
+        "I've watched Southshore from the treeline for a year and never walked into it. It's one of the last "
         "living human towns left standing in the north, it knows it, and it has three hundred marines who know it "
         "too. Walk in through the gate at the end of the trunk road, south of here, like you've got business there, "
         "and go straight down the high street to the quay. They don't start fights on their own street, but they'll "
@@ -534,7 +534,7 @@ STORY = {
         "Everything stolen in this valley passes through Gavin's hands, and Gavin keeps a ledger of names, dates, and "
         "what was paid. I don't particularly want him dead. I want the ledger, and he's made it clear those are the "
         "same errand. He's in the centre of the camp at Gavin's Naze, east of the mill. The ledger will be on him, "
-        "because he's never once let it out of reach, which is the single most useful thing about him.",
+        "because he's never let it out of reach, which is the single most useful thing about him.",
         "Everything he owns opens without a sound, the ground under his tent included. If he vanishes, don't assume "
         "he's run.",
     ),

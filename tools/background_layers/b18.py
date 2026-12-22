@@ -122,7 +122,7 @@ LAYERS = {
                      "the desert by his routes and reached the caravan first.",
         },
         "forward": {
-            "stranger": "He'd like a patron worth working for, someone who pays fairly, says please and never once talks about "
+            "stranger": "He'd like a patron worth working for, someone who pays fairly, says please and never talks about "
                         "him as if he isn't in the room. He says he's waited three years and he can wait three more.",
             "acquaintance": "Street food at midnight, a fast route through traffic and his grandmother's stories before sleep are "
                             "what he'd take back. He says the noise of Bangkok at midnight was the best lullaby in the world.",
@@ -169,7 +169,7 @@ LAYERS = {
             "stranger": "He's in the middle of the Great Settlement's market most days, polishing his buckle and arguing about "
                         "technique with any headhunter who'll stop. He lives in a troll longhouse with his old rodeo number on "
                         "the wall.",
-            "acquaintance": "He takes stupid risks with a grin, and never once with somebody else's neck. Anybody stuck up annoys "
+            "acquaintance": "He takes stupid risks with a grin, and never with somebody else's neck. Anybody stuck up annoys "
                             "him, and anybody formal, and anybody who calls rodeo cruel without ever going near a ranch. He loves "
                             "a loud crowd and a good count.",
             "companion": "Renata, a stuntwoman from Mexico City, says she's fallen off a horse on camera eleven times and been "
@@ -218,7 +218,7 @@ LAYERS = {
                         "his leg broken and his father's net needle through his belt. He lay there two days with the tide coming in.",
             "acquaintance": "It was catastrophic. He was alone and hurt, and something in the dark offered, and he said yes. It "
                             "took up residence in him and mended his leg overnight, and it's been there ever since, very quietly.",
-            "companion": "It's very effective. He heals the party with it. It frightens him every day. He's never once tried to "
+            "companion": "It's very effective. He heals the party with it. It frightens him every day. He's never tried to "
                          "make it sound like a good or a brave decision, and he won't say what it is, only what it does.",
             "friend": "He lets people assume the worst about him, since arguing would mean explaining, and explaining is the part "
                       "he can't do. He's almost unbearably gentle. He apologises for everything and would rather go without than "
@@ -267,7 +267,7 @@ LAYERS = {
             "companion": "His wife Graciela taught piano in the next room, and he did his best work to the sound of children "
                          "playing scales badly. Their son Martín grew up between the office and the piano, and Martín's boy "
                          "Bautista played with Federico's seal on Saturdays and stamped his own hand.",
-            "friend": "He believes a promise is a contract and a contract is sacred. He's never once broken his word, and he "
+            "friend": "He believes a promise is a contract and a contract is sacred. He's never broken his word, and he "
                       "reads everything twice. He says a man who signs without reading has promised something to a stranger, and "
                       "the stranger is himself.",
             "sworn": "He promised Martín he'd retire and spend his Saturdays with Bautista. He kept saying next year. Martín "

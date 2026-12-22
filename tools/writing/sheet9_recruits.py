@@ -18,7 +18,7 @@ TRAITS = {
     "ulises_druid": "Bright, curious and talkative, happier in this world than he's ever been, and guilty about that "
                     "in a way he can't explain. He names every plant out loud and teaches whether you asked or not.",
     "wyatt_ranger": "Easygoing, funny and restless, the kind of man who's halfway up something before you've finished "
-                    "arguing about it. He's never once talked about the day he came through without changing the "
+                    "arguing about it. He's never talked about the day he came through without changing the "
                     "subject.",
     "gilberto_paladin": "Dignified, patient and courteous in the old way, with a dry humour that sneaks up on you. He "
                         "builds things to last a hundred years, and he expects the same of people.",
@@ -60,7 +60,7 @@ BATCH = {
                "children would walk through fire for. He's the one they send when something big comes out of the "
                "water.\n\n"
                "He keeps a chartreuse fishing spoon on a ring at his belt that Claire painted when she was eleven. He's "
-               "never once fished with it, because he'd never risk losing it.",
+               "never fished with it, because he'd never risk losing it.",
         "forward": "He wants to find Renee and Claire, and he's very careful never to say so out loud, because saying "
                    "it makes it hurt.\n\n"
                    "Failing that, he wants to keep the Arceneaux children fed and keep everything with teeth on the "
@@ -192,7 +192,7 @@ BATCH = {
                      "of his crew didn't, and he still counts them every morning in his head.",
         "before": "He was born in Sudbury, the son of a miner, and went underground at nineteen because his father "
                   "said it was honest and it paid. He married Chantal, who ran a hair salon on Elm Street, and they "
-                  "had two boys who play hockey and never once wanted to go down a mine.\n\n"
+                  "had two boys who play hockey and never wanted to go down a mine.\n\n"
                   "He was the crew lead for eight years. His partner at the face was Rejean Lacroix, who'd been beside "
                   "him for fifteen of them and talked enough for both.",
         "adjustment": "In the pits he told his crew to keep their heads down and wait, because that's what you do "
@@ -310,7 +310,7 @@ BATCH = {
                       "camp with Najma to repay them, and he brought in more than any eagle that winter, which made him "
                       "very popular with the cooks and very unpopular with Aigerim.",
         "now": "He rides with the Nine Banners in the West Steppes, hunting for the camp and watching the burn line "
-               "with the eagle hunters. He's courteous to all of them, and patient, and he never once raises his "
+               "with the eagle hunters. He's courteous to all of them, and patient, and he never raises his "
                "voice.\n\n"
                "He keeps Najma's little leather hood with the red tassel at his belt, the one his father made. She "
                "doesn't need it any more, and he can't stop carrying it.",

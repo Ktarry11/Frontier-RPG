@@ -55,7 +55,7 @@ VOICE = {
         "before":
             "Sebastian ran the grill at a steakhouse in Palermo, in Buenos Aires, for twelve years, the same "
             "restaurant his grandmother had run before him. It had forty tables, and he supported a football club he'd "
-            "have died for. Every Sunday he cooked asado for his whole family, twenty people, and never once sat down "
+            "have died for. Every Sunday he cooked asado for his whole family, twenty people, and never sat down "
             "at his own table. He's never noticed that.",
         "adjustment":
             "He landed in Tirisfal, among the Forsaken, and the hardest thing he's ever had to accept is that they "

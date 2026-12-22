@@ -93,7 +93,7 @@ AMBIENT = {
                    "Skinning and leather. My people wasted nothing from a kill on the plains, and I won't have you "
                    "wasting anything here either."),
     "pt_mg_fish": ("Ilyssa Moonwater", "night_elf", F, 7, "down",
-                   "Cooking and fishing. The lake's fish have never once been hungry enough to bite in a hurry, so "
+                   "Cooking and fishing. The lake's fish have never been hungry enough to bite in a hurry, so "
                    "you'll learn patience before you learn anything else."),
     "mg_moonwell_keeper": ("Moonwell Keeper Aedris Silverbrook", "night_elf", F, 8, "down",
                            "The great moonwell has never run dry, not in ten thousand years. Lately it runs over at "
@@ -247,7 +247,7 @@ EXALTED = {
         ("cc_thornheart_maul", "Thornheart Maul", "main_hand", "weapon", "mace_2h", "bear_weapon", 310,
          "Hamuul Runetotem carried it out of Thunder Bluff. He says it's for a bear's paw, not a tauren's hand."),
         ("cc_nighthaven_longbow", "Nighthaven Longbow", "ranged", "weapon", "bow", "agility", 290,
-         "Strung with moonwell-soaked gut. The Circle's wardens have never once missed a shot at night with one."),
+         "Strung with moonwell-soaked gut. The Circle's wardens have never missed a shot at night with one."),
     ],
     WAKENED: [
         ("wk_the_waking_ledger", "The Waking Ledger", "off_hand", "weapon", "tome", "spirit_caster", 280,

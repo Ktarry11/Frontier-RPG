@@ -10,7 +10,7 @@ Yards with Quartermaster Halvard Grieg, blasting stone for the wall's repairs. P
 - **Rhythm:** loud, cheerful and slightly too loud, because twenty years of blasting took the top off his hearing. He
   says "what?" a lot and laughs at it. Big plain sentences, a joke in most, and then sudden careful precision whenever
   anything explosive comes up. Not Marcelo (a Chilean demolition man, reckless and fast) or Einar (an Icelandic engineer,
-  technical and dry): Markus is a quarry blaster from Styria, a happy noisy man who is never once careless with a charge.
+  technical and dry): Markus is a quarry blaster from Styria, a happy noisy man who is never careless with a charge.
 - **Words, across his whole life:**
   - The quarry: twenty years as the blaster at a limestone quarry in the hills outside Graz, the drill pattern, the
     charges, the fuse, the siren, the safety distance, shouting "fire in the hole" three times, the last blast of the
@@ -326,7 +326,7 @@ GROUP = {
   "g_quiet_line_alt_after": ["In Styria autumn's coming, and the Sturm will be in every tavern, and I'll be at the face with the siren going."],
   "g_loved_alt_after": ["Yes, yes, danke. Where's my detonator? There's a face to finish."],
   "lately_lean": ["Says Lena's name loudly at the fire, like a man telling you she's on her way."],
-  "lately_lean_alt": ["Blasts stone at the yards from first light to dark, and never once goes inside Wardenrise."],
+  "lately_lean_alt": ["Blasts stone at the yards from first light to dark, and never goes inside Wardenrise."],
   "lately_set": ["Fires the four o'clock bolt from the Rampart with his daughter every day, and the whole wall sets its clocks by it."],
   "lately_set_alt": ["Sets charges after dark now, and the quartermaster has started hiding the powder."],
   "lately_done": ["Laughs louder than anyone at the evening fire, and Lena laughs at him for it."],

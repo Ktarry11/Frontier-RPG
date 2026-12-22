@@ -52,7 +52,7 @@ WAVE2 = {
     "prompt": "He's going round the camp in the dark with a lantern, checking the buckles on everyone's packs and pulling each strap a little tighter.",
     "options": [
      {"text": "Why do you check everyone's straps?", "trust": 12,
-      "reply": "Because a loose strap is how a pack goes over an edge, and then the person goes after the pack. Twenty winters, and I've never once stopped doing it. Dominik says I check his scarf like a harness."},
+      "reply": "Because a loose strap is how a pack goes over an edge, and then the person goes after the pack. Twenty winters, and I've never stopped doing it. Dominik says I check his scarf like a harness."},
      {"text": "I can do my own buckles.", "trust": 0,
       "reply": "I'm sure you can. Humour me anyway, it's how I sleep."}
     ]
@@ -218,7 +218,7 @@ GROUP = {
   "g_hate_funny": ["{name} jokes while somebody's on the ground hurt. We laugh in the helicopter after the patient's handed over."],
   "g_hate_brave": ["{name} goes out onto every slope without a look at the snowpack. I've zipped people like that into bags."],
   "g_hate_steady": ["{name} dawdles with the weather closing in, as if the cloud were going to wait its turn."],
-  "g_hate_clever": ["Ask {name} anything and a lecture comes out, and the mountain has never once attended a lecture."],
+  "g_hate_clever": ["Ask {name} anything and a lecture comes out, and the mountain has never attended a lecture."],
   "g_hate_honest": ["Whatever {name} thinks comes out raw and unbandaged. Some things should wait for the debrief."],
   "g_hate_quiet": ["{name} sees a crack in the snow and says nothing. On the mountain, that kind of quiet gets people buried."],
   "g_hate_fierce": ["In a fight {name} is a loose boulder, and loose boulders take the whole rope with them."],

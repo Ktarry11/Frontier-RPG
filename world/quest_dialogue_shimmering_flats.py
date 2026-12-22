@@ -56,7 +56,7 @@ QUEST_TOPICS = {
             "response": (
                 "I'd crew it tomorrow, or this afternoon. Give me two hours and a wheel and I'll give you a "
                 "crew that can turn a machine round in the time it takes you to walk the straight.\n\nI've "
-                "got four hands on a payroll for a race that doesn't run, and I've never once told them "
+                "got four hands on a payroll for a race that doesn't run, and I've never told them "
                 "that's what it is. They think there's a reason. There is one, it just isn't the one they "
                 "think.\n\nThe answer's yes. Write down yes and don't let him put a question mark after it."),
         },

@@ -106,7 +106,7 @@ VOICE = {
             "went out in a boat his father built, wearing a jumper his mother knitted, through every storm the "
             "Atlantic could send. He lived in a stone cottage at the end of a lane with a dog called Bran, and on "
             "Fridays there was a fiddle at the pub. His father taught him to read the sky before he could read a "
-            "book, and the weather has never once caught him out.",
+            "book, and the weather has never caught him out.",
         "adjustment":
             "He came through wearing his oilskins, which was lucky, because it was raining. He climbed the World "
             "Tree all the way to the top, because the higher he went, the more the weather felt like home. The "

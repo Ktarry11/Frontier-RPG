@@ -388,11 +388,11 @@ SPECS["The Sunken Kraal"] = dict(
     ],
 )
 
-# THE MOONLESS GLADE. A grove in Ashenvale where the moon has never once been seen. The night elves
+# THE MOONLESS GLADE. A grove in Ashenvale where the moon has never been seen. The night elves
 # sealed it with their own hands, and wrote nothing down about why.
 SPECS["The Moonless Glade"] = dict(
     slug="moonless_glade", W=96, H=86, region="Ashenvale West", seed=938,
-    desc="A grove behind Ashenvale's oldest trees where the moon has never once been seen. The "
+    desc="A grove behind Ashenvale's oldest trees where the moon has never been seen. The "
          "Kaldorei sealed it long ago and wrote down nothing about why.",
     materials={"land": ("ashenvale/materials/av_forest_floor", "ashenvale/materials/av_needle_mulch"),
                "night": ("ashenvale/materials/av_nightmare_glade", None),
@@ -1007,7 +1007,7 @@ def _orbit(cx, cy, rx, ry, deg):
 
 # THE STORMROOST. An eyrie the Veyr left so long ago the Aetherians have no name for it, grown on an island shaped like a
 # feather: a long quill up the middle, barbs off either side to the nesting ledges, and a thunderhead parked over the
-# tip that's never once moved off. The thunderbirds came back to the nests when the Veyr didn't.
+# tip that's never moved off. The thunderbirds came back to the nests when the Veyr didn't.
 _SR_C = (50, 52)
 SPECS["The Stormroost"] = dict(
     slug="stormroost", W=100, H=100, region="The Celestial Expanse", seed=971, sky=True,

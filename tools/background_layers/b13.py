@@ -153,7 +153,7 @@ LAYERS = {
                          "him what to shout, and he shouted it.",
             "friend": "When Claire was eleven she painted him a fishing lure with her mother's chartreuse nail polish. "
                       "It was the ugliest lure on the bayou, and it caught more redfish than anything else he owned. He"
-                      " never once let anybody borrow it.",
+                      " never let anybody borrow it.",
             "sworn": "The year before, the shrimp season was bad and he took a loan against the boat without telling "
                      "Renee. He was going to tell her after the opening, when the money came in. Odile is the only "
                      "other one who's heard it, and now you.",

@@ -86,7 +86,7 @@ STARTERS = [
                         "answers when you hold it near a stone. The scholar at the Ring in Arathi has spent years on "
                         "why the old stones stand where they do. He'll want to hear this.",
                  done="Hold it up, higher than that. Do you hear that? The circle's answering it. I've measured these "
-                      "stones for nine years and I've never once heard them make a sound. This shard was cut from "
+                      "stones for nine years and I've never heard them make a sound. This shard was cut from "
                       "the vein the builders used, I'd bet my notes on it."),
          q2=dict(title="Ring the Circle", obj=("explore", "Arathi Central", "The Ring Road"), lvl=(37, 41),
                  desc="Scholar Innik wants the shard carried round the circle on the Ring Road while you listen for "

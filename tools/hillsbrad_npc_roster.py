@@ -163,7 +163,7 @@ EAST_AMBIENT = {
         "Mudsnout gnolls took my whole line of snares and left me the stakes. Insulting, that."),
     "hbe_west_outrider": (
         "Outrider Jace", "forsaken", "male", 8,
-        "I ride the west road all day and most of the night. It has never once been quiet."),
+        "I ride the west road all day and most of the night. It has never been quiet."),
     "hbe_naze_infiltrator": (
         "Infiltrator Vess", "forsaken", "female", 14,
         "Gavin's Naze is a fence's camp with delusions. Everything stolen in this valley passes through it."),
@@ -237,7 +237,7 @@ TOWN_AMBIENT = {
     # --- west bank: the village still working
     "tarren_mill_miller": (
         "Miller Aldous Reed", "human", "male", 2,
-        "The wheel has turned every day for sixty years. Who holds the town has never once stopped it."),
+        "The wheel has turned every day for sixty years. Who holds the town has never stopped it."),
     "tarren_mill_stablemaster": (
         "Stablemaster Brann Teague", "human", "male", 13,
         "Horses will not cross the bridges at night. Clever animals, horses."),

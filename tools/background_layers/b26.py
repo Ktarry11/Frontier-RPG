@@ -217,7 +217,7 @@ LAYERS = {
                             "her mother taught school, and she spent her childhood in waders. She says she was born "
                             "muddy and never got round to cleaning up.",
             "companion": "Her career was waders, a seed bank and grant cycles that funded three years of a thirty-year "
-                         "job. She pulled invasive grass in one basin for nine years. She never once got to finish a "
+                         "job. She pulled invasive grass in one basin for nine years. She never got to finish a "
                          "basin, since the money always ran out first.",
             "friend": "She married Doug, a forester, at twenty-eight. They divorced in 2016, without much drama, when "
                       "he wanted to move inland and she wouldn't leave the coast. She lived alone with two dogs after "
@@ -287,7 +287,7 @@ LAYERS = {
                             "bus. Marta started on the sewing line at nineteen and moved to maintenance at thirty-two, "
                             "since she kept fixing the machines herself and someone finally noticed.",
             "companion": "She could tell what was wrong with a machine from the sound. She was the only person in the "
-                         "building who could, and management called her whenever a line stopped. They never once called"
+                         "building who could, and management called her whenever a line stopped. They never called"
                          " her anything but her first name.",
             "friend": "She married Tomasz, an electrician, at twenty-four. For fifteen years he worked the other shift,"
                       " so one of them was always home with Kuba and Piotr. They saw each other in the doorway twice a "
@@ -338,7 +338,7 @@ LAYERS = {
                             "again, and he'd know she didn't.",
             "companion": "She'd love to hear a machine she's fixed run sweet, the sound when every part's doing what it"
                          " should. She says it sounds like nothing at all, and that's how you know. Goblin machines "
-                         "never once sound like that, and she's working on it.",
+                         "never sound like that, and she's working on it.",
             "friend": "A machine she can't hear is her nightmare, a fault that makes no sound until it's too late. "
                       "She's also afraid of being nobody but a first name again, the way she was for nineteen years, to"
                       " men in offices.",

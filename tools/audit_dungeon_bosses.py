@@ -555,7 +555,7 @@ BLOODSAIL_LORE = {
         "He picks someone from above and lands on them, and whoever stands beside them gets the rest of it. He curses "
         "the ones he hasn't dropped on yet, an old topman's curse that comes down when it's ready. When the deck gets "
         "too hot he goes back up the mast, out of reach, and waits. He's the first one over the rail in every "
-        "boarding, and he has never once used the plank.",
+        "boarding, and he has never used the plank.",
     "First Mate Oskar Vane": "First Mate Oskar Vane holds the raider's hatchway, and he holds it the way first mates do, "
         "as though the ship would sink if he moved. He clears the hatch with his sabre when anyone crowds it. Anyone "
         "who gets too close he press-gangs, clapped in irons where they stand, and a healer has to work to get them "

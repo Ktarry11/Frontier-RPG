@@ -8,13 +8,13 @@ LAYERS = {
                         "a crew for eight. He's quiet, steady and stubborn, and he'll use one sentence where another man uses "
                         "ten, then stand there while you work out what it meant.",
             "acquaintance": "His wife Chantal runs a hair salon on Elm Street, and she does the talking for both of them, which "
-                            "suits him fine. They have two boys who play hockey badly and never once wanted to go down a mine. "
+                            "suits him fine. They have two boys who play hockey badly and never wanted to go down a mine. "
                             "He was proud of both of those things in equal measure.",
             "companion": "His crew was five men: Réjean Lacroix, his partner of fifteen years, plus Sully, Big Tony, Marc-André "
                          "and Dougie. Underground you hang your brass tag on the board when you go down and take it off when you "
                          "come up, and that's how they know.",
             "friend": "Réjean was the one who taught him the face when he was green, and who talked him out of quitting in his "
-                      "second year. Mathieu says Réjean could read rock like a newspaper and never once read an actual "
+                      "second year. Mathieu says Réjean could read rock like a newspaper and never read an actual "
                       "newspaper in his life.",
             "sworn": "Mathieu became crew lead over Réjean, who had more years. Réjean said he didn't mind, and he meant it, and "
                      "Mathieu never quite believed him. He spent eight years trying to deserve the job, and he's still not "
@@ -285,8 +285,8 @@ LAYERS = {
                          "it's like praising a baker for being awake, he says, and he'd rather be praised for his paperwork.",
             "friend": "He's unshockable, and it has nothing to do with callousness. He's very funny about death, which unsettles "
                       "people until they realise how much he respects it. He says jokes are the only flowers some families can "
-                      "afford, and he's never once sent a family home without a few.",
-            "sworn": "He hasn't found Despina or Nikos. He's never once cried in the car for himself, not in three years. He says he'll do it when he knows, "
+                      "afford, and he's never sent a family home without a few.",
+            "sworn": "He hasn't found Despina or Nikos. He's never cried in the car for himself, not in three years. He says he'll do it when he knows, "
                      "and not before, and he keeps the car parked in his head for that day.",
         },
         "now": {

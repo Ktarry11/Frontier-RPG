@@ -335,7 +335,7 @@ CHAINS["porter_forty_one"] = dict(
              accept=("Tell the lady in charge every crate's accounted for, and tell her my name while you're at it. Davie "
                      "Rennie, one R in Rennie and two Ns. I've been forty-one long enough."),
              done=("A year of weights, to the ounce, and the three that went astray accounted for in the same hand. We built "
-                   "the index for things, and I've never once regretted that until today. Look here, I've written Davie Rennie "
+                   "the index for things, and I've never regretted that until today. Look here, I've written Davie Rennie "
                    "beside forty-one, in ink, and I'll have the rest of the porters' names by the end of the week. Aelira "
                    "has already started the list."),
              rewards=[("feet", "armor", "mail", "hunter"), ("shoulder", "armor", "plate", "tank"),

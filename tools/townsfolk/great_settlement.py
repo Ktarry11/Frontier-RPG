@@ -69,7 +69,7 @@ PEOPLE = [
      "I was a museum curator in Oslo, and Scholar Wenzi lets me label her finds. I've never had a collection "
      "like this one, and I've never had to label things in troll."),
     ("gs_tf_falls_washer", "Mother Ti'ana", "troll", F, "The Falls",
-     "De water in de pool under de falls comes from somewhere above us, and it's never once run dry. De loa-"
+     "De water in de pool under de falls comes from somewhere above us, and it's never run dry. De loa-"
      "speaker calls it a gift, and de ward's clothes agree."),
     ("gs_tf_falls_fisher", "Old Bonzu", "troll", M, "The Falls",
      "Dere's fish in de falls pool, little silver ones, and nobody knows how dey got up here. I catch dem "

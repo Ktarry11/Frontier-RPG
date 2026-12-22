@@ -57,7 +57,7 @@ VOICE = {
     "gv_who_drove_this": (
         "It's a survey marker, bent, driven into the second terrace by somebody who knew how.",
         "It's a surveyor's marker, driven properly, into a bench of a hole four days from the nearest road. Somebody has been doing this work down here before, and doing it well.",
-        "That one's mine. I drove it in my third season, before the camp existed.\n\nI've driven forty of those between the Aspen and here and I've never once come back and found one. You've no idea what it's like to be handed proof that you were somewhere.",
+        "That one's mine. I drove it in my third season, before the camp existed.\n\nI've driven forty of those between the Aspen and here and I've never come back and found one. You've no idea what it's like to be handed proof that you were somewhere.",
     ),
     "gv_works_order": (
         "Both halves of the camp sign the same piece of paper, finally.",
@@ -132,7 +132,7 @@ VOICE = {
     "gv_mv_glassmaw": (
         "The vugs are rooms made of knives, and something lives in them.",
         "Forty feet in on a lungful, tie off, forty feet back. That was the job before the gallery dried.\n\nNow I can walk it, and I've walked it, and past the pump chamber the seam opens into rooms made entirely of crystal faces. They're beautiful, and every surface in there will open you up, and one of them moves.\n\nThe crews named it Glassmaw. I want it dead.",
-        "Nine times I went in on a lungful and I never once got as far as that room.\n\nThere's a hole in the floor at the back of it, and it goes down. I looked at it for a long time, and then I came back up here and had a drink.",
+        "Nine times I went in on a lungful and I never got as far as that room.\n\nThere's a hole in the floor at the back of it, and it goes down. I looked at it for a long time, and then I came back up here and had a drink.",
     ),
     "gv_ci_further_down": (
         "Go down the shaft at the back of the glass rooms, into whatever is below it.",
@@ -146,7 +146,7 @@ VOICE = {
     ),
     "gv_ci_the_siphon": (
         "The thing that lifts the water, which is the whole argument made of metal and ice.",
-        "You've found the works. Sanna's description is the first thing anybody has told me in four years that I couldn't have predicted.\n\nWater doesn't rise. I've built an argument on that sentence across five zones and a thousand miles, and I've never once been able to show anybody the thing that breaks it.\n\nGo and break it. Sanna calls it the Siphon.",
+        "You've found the works. Sanna's description is the first thing anybody has told me in four years that I couldn't have predicted.\n\nWater doesn't rise. I've built an argument on that sentence across five zones and a thousand miles, and I've never been able to show anybody the thing that breaks it.\n\nGo and break it. Sanna calls it the Siphon.",
         "So it's real.\n\nFour years, and five places. Every one of them was a local problem with a local cause, and every single one of those people was looking at the same machine.\n\nI'd like a moment, if you don't mind. I'll have the rest of it written up by the time you've climbed back down.",
     ),
     "gv_ci_standing_water": (

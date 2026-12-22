@@ -18,7 +18,7 @@ PEOPLE = [
      " the bark there's a pool that catches all the rain, but she also says the tree talks to her, so take "
      "that how you like."),
     ("mr_tf_elder_grandson", "Tamu", "troll", M, "The Elder's Deck",
-     "Elder Tal'vani is my grandmother, and she's never once let me win at bones. She says the boughs won't "
+     "Elder Tal'vani is my grandmother, and she's never let me win at bones. She says the boughs won't "
      "let me win either, so I may as well get used to it now."),
     ("mr_tf_carver", "Carver Imba", "troll", F, "The Elder's Deck",
      "The loa's marks go into every new plank before it's laid on a deck. The old ones say the tree likes to "
@@ -33,7 +33,7 @@ PEOPLE = [
      "Bridgekeeper Ozzu makes me walk every new rope before anybody else does. He says that's how I'll learn "
      "to trust a knot, but I think he just likes watching me hold my breath."),
     ("mr_tf_hunter_widow", "Old Saba", "troll", F, "The Hunters' Rack",
-     "My husband hunted the west bough for forty years and never once fell. I sit out here where he used to "
+     "My husband hunted the west bough for forty years and never fell. I sit out here where he used to "
      "dress his kills, and the young hunters bring me the gossip along with the meat."),
     ("mr_tf_hammock_guest", "Climber Vurro", "troll", M, "The Hanging Hammocks",
      "One night down from the Settlement to see my mother, and that was a week ago. Wajia's stew does that to "

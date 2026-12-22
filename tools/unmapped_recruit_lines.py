@@ -670,7 +670,7 @@ LINES = {
         "first": "Najma doesn't like this sky. She keeps looking for a horizon that isn't there.",
         "deep": "This is further than we've gone, and Najma's flying well. Slowly now, everyone.",
         "wipe": "It brought us down, like it does everyone there. I'll look you each over, and then her.",
-        "remember": "That was depth {depth}, remember? Najma flew the whole way and never once came back to the glove.",
+        "remember": "That was depth {depth}, remember? Najma flew the whole way and never came back to the glove.",
     },
     "samir_stormbringer": {
         "first": "Nothing in here is on any frequency I know. I'll keep checking in, so please answer me when I do.",

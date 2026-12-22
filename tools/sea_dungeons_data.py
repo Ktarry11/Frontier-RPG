@@ -467,7 +467,7 @@ BOSS_LORE = {
                          "do.",
     "Lady Iskarra, the Queen's Hand": "Sythara's Hand, who speaks for the queen in the kelp and enjoys it.",
     "Gate-Captain Zhaal": "He's held the Throne Door for forty years, and no one's walked through it uninvited.",
-    "Eelmaster Ssorvek": "The queen's eelmaster, and his favourite, Kessa, who's never once been on a lead.",
+    "Eelmaster Ssorvek": "The queen's eelmaster, and his favourite, Kessa, who's never been on a lead.",
     "Tidecaller Nyssa": "The Court's first singer. The whisper under her songs is the part she didn't write.",
     "The Coral Executioner": "Nobody's seen his face. Everybody who's met him has seen his axe.",
     "Court Sorceress Ilvaree": "She keeps the queen's library of pearls, and a few of the pearls have people in them.",

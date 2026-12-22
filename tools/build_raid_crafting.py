@@ -171,7 +171,7 @@ GEAR = [
      "A drowned captain's ring, reset with a stormtide pearl. The crest on it belonged to a fleet nobody remembers.",
      None),
     ("sc_pressure_chronometer", SC, "engineering", "Pressure Chronometer", "trinket", A, None, "tank_any", None,
-     "A diver's watch that measures the weight above you instead of the time. It's never once been wrong.",
+     "A diver's watch that measures the weight above you instead of the time. It's never been wrong.",
      proc("on_damage_taken", 12, 5, "When you're struck, a 12% chance to Equalise: a ward absorbs 40% as much as the "
           "blow you just took, for 3 turns. Can't happen again for 5 turns.",
           shield_pct={"pct": 0.4, "name": "Equalised", "duration": 3})),

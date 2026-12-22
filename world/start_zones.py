@@ -114,7 +114,7 @@ START_ZONES = [
         region="Caelora, above the World Tree",
         levels="Levels 1 to 6",
         lore=("Far above the World Tree, the Aetherians' cities float on a sea of cloud, and for a thousand years they "
-              "never once looked down. Then the world changed, and people from somewhere else entirely started waking "
+              "never looked down. Then the world changed, and people from somewhere else entirely started waking "
               "up on their islands. You wake on the Finding Terraces at the White Expanse's edge, cold stone with the "
               "sky underneath it, where two scholar houses take in the Earthborn they find. First contact is still happening, "
               "and nobody up here is sure yet whether it's going well."),

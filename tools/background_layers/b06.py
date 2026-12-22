@@ -62,7 +62,7 @@ LAYERS = {
             "companion": "He'd like a bowl of tea in Kenji's workshop with the kiln still warm. He says it plainly, the way "
                          "he'd name a brush. It's the only personal thing he'll volunteer, and he volunteers it rarely.",
             "friend": "He fears his hand failing. He fears the discipline dying with him. Most of all he fears that he "
-                      "wasted twenty years with Kenji by never once saying it out loud, and he says that fear the most "
+                      "wasted twenty years with Kenji by never saying it out loud, and he says that fear the most "
                       "quietly of the three.",
             "sworn": "He praised Edrin, which he'd never done, and let you see him cry. The shake will get worse, so the "
                      "reference is his students' to finish. That night he told you about Kenji, all of it, out loud, since "

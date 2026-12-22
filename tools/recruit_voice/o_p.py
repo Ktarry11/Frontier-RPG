@@ -90,7 +90,7 @@ VOICE = {
         "before":
             "Raul rode bulls on the rodeo circuit out of Tucson for fifteen years, and he has a silver buckle for "
             "every ride he won and a scar for every one he didn't. He lived in a trailer with a pickup out front and a "
-            "saddle worth more than the trailer. His mother never once watched him ride. She kept every buckle on a "
+            "saddle worth more than the trailer. His mother never watched him ride. She kept every buckle on a "
             "shelf in her kitchen anyway, polished, with the dates written underneath.",
         "adjustment":
             "He came through wearing his biggest buckle, the national one, and the first troll who saw it tried to "

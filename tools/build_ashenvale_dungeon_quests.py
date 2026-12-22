@@ -176,7 +176,7 @@ quest("groms_void_handmaiden", "The Void Handmaiden", "splintertree_war_mage", "
                   {"intellect": 6, "spirit": 4}, rarity="rare", armor_type="cloth")],
       mult=1.3, boss=True)
 quest("groms_doomguard", "The Doomguard's Approach", "splintertree_war_mage", "splintertree_post", 28, 29,
-      "The only road to the throne runs north from the hub, and a Doomguard Sentinel stands in it. It has never once left its post.",
+      "The only road to the throne runs north from the hub, and a Doomguard Sentinel stands in it. It has never left its post.",
       [boss("Doomguard Sentinel", GR)],
       "It does not tire, it does not sleep, it does not move. You will have to persuade it. Forcefully.",
       "One down. Three rooms behind it, and the throne beyond. Press on.",

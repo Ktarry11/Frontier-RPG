@@ -131,7 +131,7 @@ def pools():
     ]
     P["Cinderfang"] = [                # L16 -> 19
         make("Cinderfang Pelt-Cloak", "back", "of the Wolf", 19,
-             "Scorched fur that has never once been cold.", armor_type="cloth"),
+             "Scorched fur that has never been cold.", armor_type="cloth"),
         make("Emberclaw Grips", "hands", "of the Tiger", 19,
              "Salamander hide, stitched while it was still sulking.", armor_type="leather"),
         make("Salamander-Tooth Spear", "main_hand", "of the Beast", 19,

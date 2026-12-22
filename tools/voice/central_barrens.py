@@ -57,7 +57,7 @@ VOICE = {
         None,
     ),
     "org_seed_and_seal": (
-        "My research has caught up with the legends, and I'd rather it hadn't. There's a fel artifact in Dreadmist Den, the Demon Seed. I'd treated that name as superstition for forty years, because it's exactly what a story would invent.\n\nIt's in the Den, and it's guarded, and it's been guarded without a break, by a cult that's never once relaxed, for longer than this camp has existed. That's what convinced me. Nobody posts a permanent watch on a rumour. Rathorian leads them, and Xelnaz guards whatever they're protecting. Given the company he keeps, I'd wager he's a demon.\n\nKill them both. I need to know what we're dealing with before this becomes Orgrimmar's problem instead of my rumour, because getting that wrong would cost about four hundred dead orcs.",
+        "My research has caught up with the legends, and I'd rather it hadn't. There's a fel artifact in Dreadmist Den, the Demon Seed. I'd treated that name as superstition for forty years, because it's exactly what a story would invent.\n\nIt's in the Den, and it's guarded, and it's been guarded without a break, by a cult that's never relaxed, for longer than this camp has existed. That's what convinced me. Nobody posts a permanent watch on a rumour. Rathorian leads them, and Xelnaz guards whatever they're protecting. Given the company he keeps, I'd wager he's a demon.\n\nKill them both. I need to know what we're dealing with before this becomes Orgrimmar's problem instead of my rumour, because getting that wrong would cost about four hundred dead orcs.",
         "Deep in Dreadmist Den. Kill Rathorian and the felguard Xelnaz.",
         None,
     ),

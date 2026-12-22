@@ -15,7 +15,7 @@ LAYERS = {
                          "they had a point.",
             "friend": "Dev Kessler was his rope partner for twenty years, the loudest and kindest belayer in the desert. Dev "
                       "talked the whole way up every route, every joke and every bit of gossip, and Wyatt says the silence "
-                      "of a solo climb has never once felt like peace.",
+                      "of a solo climb has never felt like peace.",
             "sworn": "The morning of Castleton Tower, Dev said he had a bad feeling and wanted to bail. Wyatt laughed him out of "
                      "it, the way he always did, and Dev tied in. Wyatt was on the wall when everything changed, and Dev was on the "
                      "ledge.",
@@ -57,7 +57,7 @@ LAYERS = {
             "acquaintance": "He'd like someone on the other end of the rope again. He says it lightly, as a joke about belayers, "
                             "and it isn't one. He's tried three partners here and sent them all home after a week.",
             "companion": "A long desert evening at the top of a tower, with a cold drink and nothing to do but watch the light "
-                         "go red, is what he lives for. He'd take it every evening for the rest of his life and never once get bored.",
+                         "go red, is what he lives for. He'd take it every evening for the rest of his life and never get bored.",
             "friend": "He's afraid of ropes now, which is a hard thing for a climber to admit. Ropes get cut. He's caught "
                       "himself climbing without one on the easier pitches, and he knows exactly where that ends.",
             "sworn": "He drew Dev's Line on Priya's map, the north face of the Needle, for the loudest belayer in the desert. He "
@@ -118,10 +118,10 @@ LAYERS = {
         },
         "forward": {
             "stranger": "He'd like to keep moving, as fast as he can, toward whoever's hurt next. He says standing still is "
-                        "the only thing that's ever really frightened him, and the grey never once lets him stop.",
+                        "the only thing that's ever really frightened him, and the grey never lets him stop.",
             "acquaintance": "Strong coffee, Fairuz in the morning and Lina's teasing over breakfast are the things he'd take back. "
                             "He says Lina could take him apart in one sentence, and he misses it more than the coffee.",
-            "companion": "He'd like to argue the arithmetic with someone who's done it, and lose. He's never once lost the "
+            "companion": "He'd like to argue the arithmetic with someone who's done it, and lose. He's never lost the "
                          "argument. He'd like to, just once, to know there was a better answer he missed, and that somebody else could find it.",
             "friend": "He's afraid of the fifth. There's always a fifth. He's afraid one day he won't be able to choose fast "
                       "enough, and he's more afraid that one day choosing will stop costing him anything at all.",
@@ -269,7 +269,7 @@ LAYERS = {
             "companion": "He married Marcia at twenty-five. Their son Andre went to sea on cargo ships, and their daughter Shanice "
                          "is a nurse in Kingston with a little girl, Kezia, who was five and called him Grandy.",
             "friend": "Marcia died of cancer when he was forty-six. He kept working nights, since the nights were when he missed "
-                      "her least. He says the oven was good company, and it never once asked him how he was doing.",
+                      "her least. He says the oven was good company, and it never asked him how he was doing.",
             "sworn": "In Marcia's last month he took the nights anyway, every one, since he couldn't bear to sit with her in the "
                      "dark and listen. Shanice sat with her mother instead. Shanice has never said a word about it, and he's "
                      "never asked her to forgive him.",
@@ -281,7 +281,7 @@ LAYERS = {
             "acquaintance": "A brew is a dough with different patience, he says. The witch doctors at Grom'gol taught him the "
                             "herbs, and he took to it like a man who'd measured by hand and by feel for thirty years.",
             "companion": "He's a night person and always has been. He's never in his life been awake at the same hours as "
-                         "everybody else, and he's never once called that a sacrifice. He says the world is kinder at four in "
+                         "everybody else, and he's never called that a sacrifice. He says the world is kinder at four in "
                          "the morning, and quieter, and it smells of bread.",
             "friend": "He doesn't know where Andre, Shanice or Kezia landed. Andre was at sea, and Delroy thinks that if anyone "
                       "came through near water, it's Andre. He's built his whole system on that thought.",

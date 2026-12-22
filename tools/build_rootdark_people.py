@@ -88,7 +88,7 @@ AMBIENT = {
                      "through, tell me before you tell anybody else, because I'd rather they didn't panic.", {}),
     # ---- the Rootdark: on the mats
     "rd_hoist_hand": (RD, "Hoist Hand Bram Coyle", "aetherian", M, 9, "left",
-                      "I work the bottom of the Fields' hoist and I've never once been this far down before. Those "
+                      "I work the bottom of the Fields' hoist and I've never been this far down before. Those "
                       "lights you can see past the mat are a town, and nobody up top ever told me.", {}),
     "rd_catch_keeper": (RD, "Catchkeeper Nim Ollery", "aetherian", M, 14, "down",
                         "Everything that falls through the Drop lands in my net, and I've sorted it into piles for "

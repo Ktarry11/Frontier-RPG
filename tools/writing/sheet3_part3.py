@@ -56,7 +56,7 @@ BATCH = {
         "A motorcycle mechanic in Santo Domingo who went to church on Sundays because his "
         "grandmother expected it and stayed in the habit after she stopped being able to ask. "
         "He is the calmest person in most rooms. The Light arrived in his second year, during "
-        "nothing in particular, while he was fixing a cart, and he has never once presented it "
+        "nothing in particular, while he was fixing a cart, and he has never presented it "
         "as a sign. He treats it as a tool that showed up and he has been learning its tolerances "
         "ever since."),
     before=(
@@ -93,7 +93,7 @@ BATCH = {
         "was collapsing under him the whole time he was in it. He is soft-spoken, apologetic and "
         "almost unbearably gentle, and he carries something that frightens him badly. He took it "
         "in his first year when the alternative was dying, and he has been paying for it since, "
-        "and he has never once tried to make it sound like a good decision."),
+        "and he has never tried to make it sound like a good decision."),
     before=(
         "Nights out and mornings in, a hold full of fish, and a co-operative that had gone from "
         "forty boats to nine in his working life.\n\n"
@@ -163,7 +163,7 @@ BATCH = {
         "A counter, a wall of drawers, and a queue that was also a social occasion.\n\n"
         "A wife, Suhad, three sons and a daughter, and a house with too many people in it and "
         "a roof they sat on in the summer. He talks about them easily and often, in the present "
-        "tense, and has never once been heard to speculate about where they are."),
+        "tense, and has never been heard to speculate about where they are."),
     adjustment=(
         "Unhurried. He found the work and did it, the way he had found work in two other "
         "countries already.\n\n"
@@ -176,7 +176,7 @@ BATCH = {
         "He is also quietly teaching two people to read the labels he writes, because he has "
         "noticed that a dispensary nobody else can read is a dispensary that dies with him."),
     now=(
-        "At the back with a bandolier of vials, dosing by eye and never once by guess.\n\n"
+        "At the back with a bandolier of vials, dosing by eye and never by guess.\n\n"
         "The brass counting tray is strapped flat on his back. He uses it constantly. He is the "
         "only person in the party whose numbers are always right."),
 ),
@@ -222,7 +222,7 @@ BATCH = {
         "tourists who talked through all of it. He is enormously talented at a thing nobody here "
         "has any use for, and that is most of what is wrong with him. He speaks little English "
         "and has made no particular effort to improve it, and he is blunt to the point of rude "
-        "and has never once been unkind about anything that mattered."),
+        "and has never been unkind about anything that mattered."),
     before=(
         "A bandstand, a residency, and a brother on piano who was better than him and knew it.\n\n"
         "His mother was ninety-one and lived three streets from the hotel. He went every "

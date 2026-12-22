@@ -8,7 +8,7 @@ BATCH = {
              "Right. Give me ten minutes and then we go.",
     backstory=(
         "He ran crews of forty in Lagos and got two men out from under a slab in his second "
-        "year, and he has never once called that heroism — he calls it the day the scaffolding "
+        "year, and he has never called that heroism — he calls it the day the scaffolding "
         "inspection he had argued about turned out to be worth the argument. The thing he was "
         "good at is the part nobody thanks you for: standing in front of the money and the "
         "deadline and the man with the envelope, and not moving. Everyone here keeps waiting "
@@ -223,7 +223,7 @@ BATCH = {
         "Pressed, he says he would like to keep going until something is better than him. He "
         "says it like a joke about retirement. Nobody who has trained with him takes it as one."),
     now=(
-        "Ragefire Chasm, where it is too hot for most people to work and he has never once "
+        "Ragefire Chasm, where it is too hot for most people to work and he has never "
         "mentioned the heat.\n\n"
         "He takes the contracts nobody else will, comes out, and goes back in. The people hiring "
         "him have noticed he never asks what a thing did to deserve it."),

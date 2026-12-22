@@ -42,7 +42,7 @@ BATCH = {
         "mentioning."),
     forward=(
         "He would like to be asked. That is the whole of it.\n\n"
-        "He has never once invited himself along, in three years, to anything. He waits to be "
+        "He has never invited himself along, in three years, to anything. He waits to be "
         "asked and he is asked constantly, and it has not yet occurred to him that this is "
         "because people like him."),
     now=(
@@ -117,7 +117,7 @@ BATCH = {
     now=(
         "At the front of the party, soaking what is aimed at the people behind him.\n\n"
         "He is the one who notices an hour before anybody else that somebody is not right. He "
-        "has never once announced it. He just ends up walking beside them."),
+        "has never announced it. He just ends up walking beside them."),
 ),
 
 # 12 ---- ILEANA, Romanian, mid 30s. RUDE BUT LIKEABLE. Withering, loyal, funny if you earn it.

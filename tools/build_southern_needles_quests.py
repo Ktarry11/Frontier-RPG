@@ -527,8 +527,8 @@ def finale():
         "go down. Tell him yes. Tell him it costs, tell him who it costs, and tell him we are paying it "
         "and that we think the price is fair, and watch his face while you say that last part.",
         "Signed by a centaur. There is a centaur's mark on a tauren document and somebody expects me to "
-        "read it out at the corral gate.\n\nI drove that road for twenty years and I never once paid a "
-        "toll on it. I also never once had to ask who kept it up. Fine. Fine, lass. We will pay.",
+        "read it out at the corral gate.\n\nI drove that road for twenty years and I never paid a "
+        "toll on it. I also never had to ask who kept it up. Fine. Fine, lass. We will pay.",
         requires_quests=["fw_the_parley", "fw_yearmaw"], turn_in_npc_id=TULL,
         grant_items=carry("freewind_accord", "The Freewind Accord",
                           "Two hands at the bottom of it. One of them is not a tauren's and it took "

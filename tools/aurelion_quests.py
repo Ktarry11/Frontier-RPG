@@ -431,7 +431,7 @@ def build():
         "wants the man who keeps it answered for.",
         [boss("Lord-Keeper Aubrec Thrane", OBF)],
         "My house has always known there was an Oubliette. We wrote it down every time someone went into it, because "
-        "remembering is what my house is for, and we never once stood up in the council and said so. I'm not proud "
+        "remembering is what my house is for, and we never stood up in the council and said so. I'm not proud "
         "of that. The man who decides who's forgotten is Lord-Keeper Aubrec Thrane, and he sits in the Chamber of "
         "Silences at the bottom of the shaft. He's never been asked to explain himself, and he won't come up to be "
         "asked now. Go down and end his keeping, so the council has to talk about it in the open.",
@@ -447,7 +447,7 @@ def build():
         "Keeper of the Spire Ulmar Seyth says the Ascendancy has gone down through the palace's own foundations, "
         "and the keepers can't hold the stair against them.",
         [boss("Siege-Marshal Helmund Bramm", SR)],
-        "The keepers have tended the Spire's foundations for a thousand years, and we've never once had to defend "
+        "The keepers have tended the Spire's foundations for a thousand years, and we've never had to defend "
         "them. Last night an Ascendancy siege column came through the palace's lower gate and went straight down. "
         "They knew exactly where they were going, which means someone on the council told them. The column answers "
         "to Siege-Marshal Helmund Bramm, and he's holding the Long Undervault while his crews go deeper. There's a "
@@ -474,7 +474,7 @@ def build():
         "done to himself to take it.",
         [boss("Hierarch Cassius Morvaine", SRH)],
         "The man leading the push is Hierarch Cassius Morvaine. I sat across a table from him for twenty years before "
-        "he left the council for the Ascendancy, and I never once thought he'd do this. The keepers say he's bound "
+        "he left the council for the Ascendancy, and I never thought he'd do this. The keepers say he's bound "
         "himself to the anchor so that whoever holds him holds the city. If he finishes the binding, Aurelion "
         "answers to the Ascendancy, and every house on the council will have let it happen by arguing. I won't let "
         "that be how this ends. Go down to the anchor's heart and stop him.",

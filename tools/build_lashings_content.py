@@ -108,7 +108,7 @@ def pools():
         ],
         "Powder-Master Juss Wick": [
             mk("Wick's Linstock", "main_hand", "of the Archmage", 49,
-               "A yard of match-cord on a pole, and he has never once been seen to hurry.",
+               "A yard of match-cord on a pole, and he has never been seen to hurry.",
                weapon_type="staff"),
             mk("Powder-Hulk Breastplate", "chest", "of the Bear", 49,
                "Scorched in four places and holed in none, which is a career summary.",

@@ -134,7 +134,7 @@ GOLD = {35: 9900, 36: 10200, 37: 10500, 38: 10800, 39: 11100, 40: 11400}
 # ---------------------------------------------------------------------------------------------------
 tirisfal_gear.THEMES.update({
     "raceday": (["Raceday", "Flagfall", "Scrutineer's", "Start-Line", "Course-Record"],
-                ["Laid in the season before the track died, and never once worn.",
+                ["Laid in the season before the track died, and never worn.",
                  "Pit kit. Built for a sport that stopped and never adapted to anything else.",
                  "Somebody stitched a lap count into the lining and then stopped counting.",
                  "Smells of hot oil, which on this pan it has no business doing any more."]),
@@ -661,7 +661,7 @@ def build():
 
     A.append(Q("swf_salt_graded", "Pan Salt, Graded", JIXA, SF, 36, 37, "saltline",
         "Salt from the shore is clean and salt from the crust is not, and the difference is money.\n\n"
-        "Jixa grades it herself, by eye, with a vulture quill, and has never once been wrong in a way "
+        "Jixa grades it herself, by eye, with a vulture quill, and has never been wrong in a way "
         "the buyer noticed.",
         [gather("sf_tunnel_spoil", 7), explore(SF, 60, 36, 9), k("Crustback Scorpid", 8)],
         "Out onto the Crust and bring me seven loads of what the tunnelers have thrown up. It is the "
@@ -698,7 +698,7 @@ def build():
         "Spice-Trader Ovi for eleven years and the two of them have never met.",
         [deliver("sf_graded_salt", "Spice-Trader Ovi, Freewind Post", 4), talk("swf_topic_ovi")],
         "Four sacks, graded, sealed. Ovi has been buying off me since before the sky changed and she "
-        "has never once haggled, which told me everything I needed to know about her and nothing about "
+        "has never haggled, which told me everything I needed to know about her and nothing about "
         "what she looks like.\n\nWhen you get up there, ask her the question I have never been able to "
         "put in a letter. She will know which one. If she does not, she is not the woman I have been "
         "trading with.",
@@ -961,7 +961,7 @@ def build():
         "race. It is hands staying hands.",
         "They had all five apart before I finished telling them what they were.\n\nOne of them cried "
         "about it, in the shed, where he thought I could not see, and I let him, and then I handed him "
-        "the second one.\n\nThat is my whole management philosophy and it has never once failed me."))
+        "the second one.\n\nThat is my whole management philosophy and it has never failed me."))
 
     A.append(Q("swf_solo_shrinking", "By How Much, Exactly", WINNOW, SW, 38, 39, "saltline",
         "Every cart in, every cart out, every barrel of salt, written down twice.\n\nTally-Clerk "
@@ -999,7 +999,7 @@ def build():
     A.append(Q("swf_item_sealed_tin", "Something Is Still Dry Inside", "item:sf_sealed_tin", SF,
         38, 39, "water",
         "You turn the tin over. Lead-sealed at every seam, dug up out of pan that has been bone dry "
-        "for longer than anyone has been counting.\n\nIt rattles. Whatever is in it has never once "
+        "for longer than anyone has been counting.\n\nIt rattles. Whatever is in it has never "
         "been wet.",
         [explore(SF, 86, 92, 9), gather("sf_tunnel_spoil", 6), deliver("sf_sealed_tin",
                                                                       "Brewer Nissa Tolk, Saltwheel")],

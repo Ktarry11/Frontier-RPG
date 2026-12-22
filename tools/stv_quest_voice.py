@@ -80,7 +80,7 @@ CENTRAL = {
         "to look. Deal with them, then walk round to the mouth of the Veilfall Cave, just south of my rack, and "
         "tell me if there's a door. I've spent two years telling myself there isn't.",
         "Carved steps and a lamp bracket with oil still in it? Then I've been camped on someone's doorstep for two "
-        "years, selling their moss, and I never once knocked. I should have looked. Leave me be for a while, would "
+        "years, selling their moss, and I never knocked. I should have looked. Leave me be for a while, would "
         "you? I need to work out what I'm going to say to them.",
     ),
     "stvc_zuljana_names": (
@@ -201,7 +201,7 @@ CENTRAL = {
         "tell you that to your face.",
         "I'll be straight with you. I sold most of my stake this morning, and the part I kept pays best if you last "
         "eleven minutes and then fall. I'm telling you because you'd have found out anyway, and I'd rather it came "
-        "from me. Jen'shala drains the fight out of you and strips your armour, and the house has never once put "
+        "from me. Jen'shala drains the fight out of you and strips your armour, and the house has never put "
         "her on the sand to lose. Go down, do what you're going to do, and collect your winnings in Booty Bay.",
         "The Quiet Man counts out your winnings without looking up. 'Bexxil isn't ruined, just annoyed, and with "
         "her that's close enough. Our betting sheet has a column for where each fighter comes from. Since you lot "
@@ -482,7 +482,7 @@ SOUTH = {
         "Cartel colours under the barnacles. I thought so, and I hoped I was wrong. That ship left this cove for "
         "the north with company money aboard three years ago and never arrived, and the sandbar it's sitting on "
         "didn't exist when it sailed. Either it hit something that wasn't there yet, or somebody put it there "
-        "afterwards. And Factor Weezel has never once asked me about it.",
+        "afterwards. And Factor Weezel has never asked me about it.",
     ),
     "bb_oonas_name": (
         "Dagger-Hand Oona has been locked in the holding cage on the lower gallery for most of a year. They haven't "

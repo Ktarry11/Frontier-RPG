@@ -739,7 +739,7 @@ spec("goldsmith", JC,
      [("The Star Ruby Band",
        "Joris says a goldsmith is the jeweller who makes the setting, and the setting is what turns a stone into "
        "something you can wear. He wants a Star Ruby Band from your own bench. On Earth he worked beside "
-       "goldsmiths for twenty years and never once saw one rush a ring. He doesn't intend to see it here either. "
+       "goldsmiths for twenty years and never saw one rush a ring. He doesn't intend to see it here either. "
        "Bring the band to his shop by the vault in Booty Bay.",
        "The band's the hard part, not the ruby. A ring that doesn't sit round is a ring nobody wears twice.",
        "Perfectly round, and the claws hold the ruby without hiding it. In Antwerp they'd have hired you. Here "

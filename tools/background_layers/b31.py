@@ -79,7 +79,7 @@ LAYERS = {
                         "does it. Patients liked knowing.",
             "acquaintance": "She's the daughter of a steelworker and a schoolteacher. Her older brother Beto ran a taco"
                             " stand by the stadium and fed half the city on match days. She ate there every Saturday, "
-                            "and he never once let her pay.",
+                            "and he never let her pay.",
             "companion": "She spent ten years lining up radiation beams to the millimetre, so they hit the tumour and "
                          "nothing else. She ran every day at five in the morning with a running club, and she was "
                          "always first to the turnaround.",
@@ -154,7 +154,7 @@ LAYERS = {
                          "belonged to nobody and a minibus that took tourists out past the salt flats at midnight. She "
                          "always found the Southern Cross first, for every tour.",
             "friend": "She was studying for an astronomy degree by correspondence and was two courses short. She always"
-                      " cried a little when someone saw the Milky Way for the first time, and she never once pretended "
+                      " cried a little when someone saw the Milky Way for the first time, and she never pretended "
                       "she wasn't crying.",
             "sworn": "Her mother worked double shifts to pay for the correspondence course, and never said a word about"
                      " it. Valentina found out from Pablo. She was going to finish the last two courses that year and "
@@ -264,7 +264,7 @@ LAYERS = {
         },
         "forward": {
             "stranger": "She wants everybody down safe, every time, and she says it like a rule of the mountain. She's "
-                        "never once said it as a wish, since wishes don't hold a rope. Her rope teams know it by heart.",
+                        "never said it as a wish, since wishes don't hold a rope. Her rope teams know it by heart.",
             "acquaintance": "Sunday lunch for twenty at her grandmother's, Yesenia stealing food off the stove and "
                             "Huascarán white in the window is the afternoon she'd give anything for. She says she'd "
                             "even do the dishes. Then she'd go climbing.",

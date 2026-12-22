@@ -145,7 +145,7 @@ VOICE = {
         "Nobody buried him. When it came round to his turn there was nobody left who did that work, and he went into "
         "the ground wrong or not at all.\n\n"
         "He rises every night with the spade still in his hand and goes looking for the grave that was never dug for "
-        "him. He's been at it for years. He's extremely good at digging, and he's never once found it.\n\n"
+        "him. He's been at it for years. He's extremely good at digging, and he's never found it.\n\n"
         "So dig it. That's the whole task, and I'd like you to understand it as a kindness rather than a cull.",
         "Find him among the wretched zombies in the Shadow Grave, with the spade. Understand it as a kindness, not a "
         "cull.",
@@ -309,7 +309,7 @@ VOICE = {
         "and stayed, and when the barn went he stayed anyway, and that's the whole of what happened to him.\n\n"
         "He walks the burned rows now with a rusted scythe, cutting down whatever he finds. He thinks it's harvest. "
         "You can watch him do it and see the rhythm of it, the proper swing, the step between.\n\n"
-        "He took me on when nobody else would, and he never once asked why I'd been let go elsewhere.\n\n"
+        "He took me on when nobody else would, and he never asked why I'd been let go elsewhere.\n\n"
         "I owe him a decent burial, and I can't be the one who does it. Some of the hands will be with him.",
         None,
         "Orrel has already dug it, at the top of the south edge, by hand.\n\n"

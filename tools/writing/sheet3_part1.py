@@ -46,7 +46,7 @@ BATCH = {
     forward=(
         "A workshop with his name over the door, and he will tell you the exact sign he wants, "
         "in two colours, with the lettering slightly crooked because he likes it that way.\n\n"
-        "He is twenty-five and has never once been talked out of anything."),
+        "He is twenty-five and has never been talked out of anything."),
     now=(
         "Wherever there is a pile of broken machinery and somebody willing to let him near it.\n\n"
         "He has a half-built clockwork beetle that has been nearly finished for eleven months. "
@@ -260,7 +260,7 @@ BATCH = {
         "going to talk the whole time."),
     before=(
         "Two chairs, a radio always on, and a Tuesday regular called Don Beni who came in for "
-        "nineteen years and never once needed a haircut.\n\n"
+        "nineteen years and never needed a haircut.\n\n"
         "His whole family were on the island. He says they are fine. He has a reason he believes "
         "this and he will tell you the reason and the reason is thin, and everybody "
         "lets him have it."),

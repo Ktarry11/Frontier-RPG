@@ -147,7 +147,7 @@ REVERED = {
 EXALTED = {
     DEEPCALLERS: [
         ("dc_nenek_s_pearl_knife", "Nenek's Pearl Knife", "main_hand", "weapon", "dagger", "agility", 300,
-         "A diver's short blade with a pearl in the pommel. She's opened ten thousand clams with it and never once "
+         "A diver's short blade with a pearl in the pommel. She's opened ten thousand clams with it and never "
          "cut a pearl."),
         ("dc_brass_salvage_hook", "Brass Salvage Hook", "main_hand", "weapon", "axe_1h", "strength_haste", 310,
          "A heavy brass hook for dragging wreckage out of the holds. It works on other things just as well."),

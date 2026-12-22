@@ -60,7 +60,7 @@ STORY = {
         "Kneel by the water when you get there. You'll feel it better close to.",
     ),
     'fw_old_mossback': (
-        "Old Mossback and I've known each other for six hundred years, and we've never once got along.\n\nHe's a snapjaw the size of a cart, and he lives at the bottom of Iris Lake. The fel made him mean. The cleansing made him meaner, because now he can taste the difference.\n\nHe's taken two druids this month. Go back to the lake and wait for him to surface. Tell him Thornbark sends his regards.",
+        "Old Mossback and I've known each other for six hundred years, and we've never got along.\n\nHe's a snapjaw the size of a cart, and he lives at the bottom of Iris Lake. The fel made him mean. The cleansing made him meaner, because now he can taste the difference.\n\nHe's taken two druids this month. Go back to the lake and wait for him to surface. Tell him Thornbark sends his regards.",
         "Wait at the shallow end. He likes to come up where he thinks you won't expect him.",
     ),
     'fw_bandages_and_bitterroot': (

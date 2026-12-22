@@ -42,7 +42,7 @@ WAVE2 = {
    "acquaintance": "Shkodra, in Albania, on a lake as big as a sea. My grandfather's hill was covered in concrete bunkers, and I made a cafe out of one of them.",
    "companion": "That morning I was opening the shutters on the Bunker, with the lake still grey and the machine warming up. My brother Dritan was taking the first ferry through the gorge at Koman, in the fog. Then white, and I came through on the road into the Supply Yards with a coffee cup in my hand.",
    "friend": "Dritan was in the fog on Lake Koman that morning, with his ferry full of tourists and a pot of coffee on the stove in the wheelhouse. I've asked every Earthborn face on this March about a ferry captain. Nobody looks me in the eye when I ask, and I don't know why.",
-   "sworn": "In my country there's a word that's older than the law, besa, a promise you keep with your life. You have mine now, vella, and I've never once broken it."
+   "sworn": "In my country there's a word that's older than the law, besa, a promise you keep with your life. You have mine now, vella, and I've never broken it."
   },
   "moments": [
    {
@@ -205,7 +205,7 @@ GROUP = {
   "g_love_brave": ["The dark never stops {name}, not once. On any border at night, give me that shoulder beside mine."],
   "g_love_steady": ["Hands like stone, {name}, even with a sentry ten paces away. I'd cross any line with that."],
   "g_love_clever": ["Before we've left the table, {name} already knows every turn of the road. My head's full of coffee, so faleminderit."],
-  "g_love_honest": ["Dritan never once lied to me, and {name} doesn't either, and I'd forgotten how much that's worth."],
+  "g_love_honest": ["Dritan never lied to me, and {name} doesn't either, and I'd forgotten how much that's worth."],
   "g_love_quiet": ["Words from {name} come rarely and land true, and I could sit a whole afternoon over coffee with that kind of quiet."],
   "g_love_fierce": ["When {name} strikes, it's over before the other one knows it started."],
   "g_love_warm": ["Sitting with {name}, even the Trenches feel like the Bunker at sunset. Keep it coming, vella."],

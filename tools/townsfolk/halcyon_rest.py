@@ -20,7 +20,7 @@ PEOPLE = [
      "season they're mostly people with nowhere else to go."),
     ("hr_tf_gardener", "Gardener Tamsin Holl", "aetherian", F, "The Pool Garden",
      "The silver trees round the pool were planted by the third keeper, and I've tended them since I was a "
-     "girl. They drink from the wellstone like everything else here, and they've never once dropped a leaf out"
+     "girl. They drink from the wellstone like everything else here, and they've never dropped a leaf out"
      " of season."),
     ("hr_tf_pool_elder", "Old Corwin Lake", "aetherian", M, "The Pool Garden",
      "The pool's the only quiet place on the river, so every afternoon finds me here. The young talk too fast,"

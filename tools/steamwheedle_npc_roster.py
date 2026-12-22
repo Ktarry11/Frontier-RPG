@@ -59,7 +59,7 @@ STEAMWHEEDLE_VENDORS = {
         "Fishmonger Oda Brack", "goblin", "female", 17,
         ["meal_river_fish", "meal_trailbread", "drink_waterskin", "salt", "curing_salt"], False,
         "Everything on this slab came out of that water this morning and everything on it will be "
-        "gone by noon.\n\nI buy my salt off a woman on the pan who has never once been late in "
+        "gone by noon.\n\nI buy my salt off a woman on the pan who has never been late in "
         "eleven years. Her town is dying and my town is not and she still gets the cart out. That "
         "is the whole trade, really. Someone keeps turning up."),
     "stw_chandler": (

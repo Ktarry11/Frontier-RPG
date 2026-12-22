@@ -589,7 +589,7 @@ def build():
                "Through the east gate, down into the hole with the water in it. There is a camp at "
                "the bottom and there is a tauren in it doing the same job I am doing from the "
                "other end.\n\nI have every collapse date since this began and no theory at all. I am told she has "
-               "four years of theory and has never once had a set of dates from inside a collapse "
+               "four years of theory and has never had a set of dates from inside a collapse "
                "field.\n\nNeither of us knew the other existed. That is not a charming "
                "coincidence, it is a disgrace, and it is the ordinary condition of everybody who "
                "has worked on this since the sky changed.",

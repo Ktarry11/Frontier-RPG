@@ -15,7 +15,7 @@ LAYERS = {
                          "and cheered louder than anybody in the room.",
             "friend": "Her mother refused to watch any of her films. Her brother told her later that their mother "
                       "watched them all, alone at night, with the sound off and her hands over her eyes. Renata has "
-                      "never once mentioned it to her mother, and she never will.",
+                      "never mentioned it to her mother, and she never will.",
             "sworn": "On a car stunt in 2021 a rigger skipped his checks to save time, and her friend Beto went through"
                      " a windscreen that should have been sugar glass. He lived, and he can't work any more. She was "
                      "standing beside the rigger when he signed it off.",
@@ -38,7 +38,7 @@ LAYERS = {
         },
         "now": {
             "stranger": "She lives at Halcyon Rest in the Celestial Expanse, though she's rarely in it. She runs "
-                        "messages between the islands faster than the skiffs, and she never once takes the bridges. She"
+                        "messages between the islands faster than the skiffs, and she never takes the bridges. She"
                         " says bridges are for people with time.",
             "acquaintance": "Skipped checks annoy her, and bossy directors, and anyone who says it can't be done. She "
                             "loves a clean take, a crash mat, the moment just before the jump and a crowd that doesn't "
@@ -83,7 +83,7 @@ LAYERS = {
                          "the priest cried. She says that's her best work, and she's never been able to look at it "
                          "without finding the one arm that's slightly wrong.",
             "friend": "Her father taught her glass. She can tell the heat of the glass by its colour to within a few "
-                      "degrees, and she's never once used a thermometer. Her brother Caio surfs, and he used to drag "
+                      "degrees, and she's never used a thermometer. Her brother Caio surfs, and he used to drag "
                       "their father to the beach on Sundays.",
             "sworn": "When she was twenty her father's workshop burned down. The scars on her forearms are from pulling"
                      " his pipes and molds out of the fire. He never blew glass again after that, and she's never "
@@ -178,7 +178,7 @@ LAYERS = {
         "now": {
             "stranger": "She's in North Felwood, near the Talonbranch camp, hunting what comes out of the fel when the "
                         "light's low. She likes the dark and the cold and long silences, and Felwood has plenty of the "
-                        "first two. She's never once complained about the cold.",
+                        "first two. She's never complained about the cold.",
             "acquaintance": "Light annoys her, and noise, and impatience, and people who call the aurora pretty. She "
                             "loves a clear cold night, black coffee in a thermos and the moment the sky does something "
                             "nobody's seen.",

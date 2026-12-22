@@ -12,7 +12,7 @@ LAYERS = {
                             "cook. His little sister Yari was his best friend. He started sweeping up at a barbershop at "
                             "fourteen and was cutting hair by eighteen.",
             "companion": "He opened his own shop at twenty-two, with two chairs and a radio always playing salsa. A Tuesday "
-                         "regular called Don Beni came in for eight years at Orlando's and never once needed a haircut. "
+                         "regular called Don Beni came in for eight years at Orlando's and never needed a haircut. "
                          "Everybody told Orlando everything, and he never repeated a word.",
             "friend": "He'd been seeing a nurse called Gabriel for a year before everything changed. It was going well. "
                       "Gabriel had started leaving a toothbrush at his place, and Orlando had started clearing a drawer "
@@ -93,7 +93,7 @@ LAYERS = {
             "acquaintance": "He was useful within a week, which embarrassed him. He reorganised a supply tent nobody had asked "
                             "him to touch, then argued with the quartermaster about it for twenty minutes and won. He's been "
                             "winning small arguments like that ever since.",
-            "companion": "He refereed for twenty-one years and never once saw anybody die. Here people die in front of him. "
+            "companion": "He refereed for twenty-one years and never saw anybody die. Here people die in front of him. "
                          "He handles it well in the moment and badly afterwards, and he walks the walls of Astranaar at night "
                          "until it settles.",
             "friend": "When the lists of Earth people went up, he checked them for anyone he knew, and it didn't take long. "
@@ -114,7 +114,7 @@ LAYERS = {
                          "and started waving him over to eat first. Kesten, a clerk, once counted his twenty-six to Adrián's "
                          "about thirty, and Adrián thanked him properly.",
             "friend": "People come and fetch him for meals, for the watch and for Ama's card game, and he always goes and "
-                      "enjoys it. In three years he's never once walked up to a fire and sat down without somebody waving him "
+                      "enjoys it. In three years he's never walked up to a fire and sat down without somebody waving him "
                       "over first.",
             "sworn": "A transplant called Jaime died, and his Earth friends and the night elf family who took him in both "
                      "claimed his things. You helped Adrián find Jaime's own letter. It went against the transplants, and "
@@ -206,7 +206,7 @@ LAYERS = {
                         "above his parents' bar in Ruzafa, the youngest of four, and he's loud, warm and sarcastic, a born "
                         "hype man who roasts you in the same breath.",
             "acquaintance": "He learned to sing by harmonising with the jukebox at closing time while his mother stacked "
-                            "chairs. He trained as a sound engineer and never once worked as one, since the band paid better "
+                            "chairs. He trained as a sound engineer and never worked as one, since the band paid better "
                             "and the weddings were more fun.",
             "companion": "He's seen eleven hundred first dances, give or take, and he can tell you which couples were going to "
                          "make it from the second verse. His drummer Toni was late on every beat for nine years, and Rafa "
@@ -242,7 +242,7 @@ LAYERS = {
                             "sick of crossed out, and he's still sick of most of them. He knows everybody's business within a "
                             "day and tells you straight when a plan is bad.",
             "companion": "Every regular at Molka's has a song, and he picks it for them before they've sat down. He does a "
-                         "first dance for anyone who asks, sailors and goblins included, and he's never once made fun of the "
+                         "first dance for anyone who asks, sailors and goblins included, and he's never made fun of the "
                          "dancing.",
             "friend": "He's far softer than he lets on. He keeps the room laughing until there's nothing left, and some nights "
                       "he goes up to his room behind the bar and sits on the bed with the lights off for an hour. Then he "

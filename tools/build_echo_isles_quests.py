@@ -142,7 +142,7 @@ def quests():
                  "A stingray's barb on a bone grip. It is nasty and it knows it.", "Dagger (Agi/Sta/AP)",
                  weapon="dagger", req=10),
             item("Tarna's Tideproof Waders", "legs", "of the Whale", 13,
-                 "Oiled hide that has never once been dry on the inside. Strangely, that is the point.",
+                 "Oiled hide that has never been dry on the inside. Strangely, that is the point.",
                  "Leather Legs (Sta/Spi)", armor="leather", req=10),
             item("Net-Weaver's Wrist-Cords", "wrist", "of the Owl", 13,
                  "Knotted by a woman who has had a lot of time to practise.", "Cloth Bracers (Int/Spi)",

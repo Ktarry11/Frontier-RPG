@@ -175,7 +175,7 @@ BONDS = {
                 "didn't take long."),
             "friend": (
                 "People here come and get me for meals and the watch and cards, and I always go "
-                "and I enjoy it. But I've never once walked up to a fire and sat down without "
+                "and I enjoy it. But I've never walked up to a fire and sat down without "
                 "somebody waving me over first. I tell myself I don't want to get in the way. I "
                 "think really I'm waiting for somebody to tell me to leave."),
             "sworn": (

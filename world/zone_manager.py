@@ -534,7 +534,7 @@ class ZoneManager:
         real. They were built, tested and correct, but trigger_encounter()
         hardcoded location_type="open_zone" because nothing could tell what
         region the player was standing in - so cave and subzone bonuses have
-        never once fired in actual play.
+        never fired in actual play.
         """
         if not self.current_zone:
             return ("open_zone", None)

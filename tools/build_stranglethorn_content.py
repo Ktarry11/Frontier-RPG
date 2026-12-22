@@ -188,7 +188,7 @@ CREATURES = {
     # NAMED RARES. weight 0 everywhere, boss multipliers, and NEVER quest targets.
     # Their kits put every buff and debuff on a damage rider, because Monster.choose_action
     # refuses to let a boss spend a turn on a bare self-buff while it has an attack - a
-    # standalone "Thrash" on a rare is an ability that never once fires in play.
+    # standalone "Thrash" on a rare is an ability that never fires in play.
     # =====================================================================================
     "Mistvale Longjaw": C("beast_large", 33, 33, "mistvale_longjaw", True, 1.7),
     "Ka'tesh the Last Stairkeeper": C("humanoid_caster", 34, 34, "katesh_last_stairkeeper", True, 1.8),

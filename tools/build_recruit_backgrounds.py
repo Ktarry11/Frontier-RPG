@@ -77,7 +77,7 @@ B = {}   # recruit_id -> {before, adjustment, now, forward}
 B["dan_warrior"] = dict(
     before="Twelve-hour days on a site in Lagos, hard hat, clipboard, and the particular exhaustion of "
            "being the only person on a job who would say no. He ran crews of forty. He got two of them "
-           "out from under a slab in his second year and he has never once described that as heroism - "
+           "out from under a slab in his second year and he has never described that as heroism - "
            "he describes it as the day the scaffolding inspection he had signed off on turned out to "
            "have been worth the argument.\n\n"
            "He was good at the part nobody thanks you for: standing in front of the money and the "
@@ -212,7 +212,7 @@ B["ryan_warlock"] = dict(
         "His demons are on contracts he wrote himself, every clause of which he can recite. He is "
         "meticulous about paying on time, which is not virtue - it is the only thing keeping the "
         "arrangement from going the other way.",
-    forward="He wants out of the business. He has wanted out for fifteen years and has never once "
+    forward="He wants out of the business. He has wanted out for fifteen years and has never "
             "taken a step toward it.\n\n"
             "What he actually does is keep the contracts clean and the terms honest, and tell himself "
             "that is different. Some days it is.")
@@ -291,7 +291,7 @@ B["ivan_warrior"] = dict(
                "No judges. No promoters. No disappointed face in the third row. The violence out here "
                "is clean in a way he could not have explained to anyone on Earth without sounding "
                "like a monster.",
-    now="Ragefire Chasm, where it is too hot for most people to work and he has never once mentioned "
+    now="Ragefire Chasm, where it is too hot for most people to work and he has never mentioned "
         "the heat.\n\n"
         "He takes contracts nobody else wants, comes out, and goes back in. The people who hire him "
         "have noticed he never asks what a thing has done to deserve it.",
@@ -346,7 +346,7 @@ B["owen_cultist"] = dict(
 
 B["mateo_starcaller"] = dict(
     before="Fourteen years of night shifts at a radio array in the Atacama, listening to a sky that "
-           "never once answered.\n\n"
+           "never answered.\n\n"
            "That is not a tragic job if you are built for it, and he was. He kept notebooks - every "
            "pulse, every candidate signal, every eventual boring explanation - in Spanish and English "
            "depending on how tired he was. He slept through the days. He has still never properly "
@@ -431,7 +431,7 @@ B["marta_tinker"] = dict(
     before="Nineteen years blasting in the Sudbury basin. Drill the pattern, charge it, wire it, walk "
            "a long way back, and then the part everybody else finds interesting and she finds "
            "arithmetic.\n\n"
-           "She has never once been surprised by a bang and she has a low opinion of people who are. "
+           "She has never been surprised by a bang and she has a low opinion of people who are. "
            "Being surprised means somebody measured wrong, and somebody measuring wrong is how you "
            "lose a hand.",
     adjustment="She considers the Integration an inconvenience that improved her supply situation and "
@@ -587,7 +587,7 @@ B["kesten_the_catalogued"] = dict(
                "He did not go looking for safety. He went looking for the only people he had met who "
                "were also writing things down. The Codex did not turn him away and did not quite take "
                "him in. They gave him a catalogue number, which is the most anyone has formally given "
-               "him in his life, and he has never once objected.",
+               "him in his life, and he has never objected.",
     now="Kael's Bastion, entry eleven thousand and something, the only line in the index that is a "
         "person.\n\n"
         "He cuts their runes now - the deep ones, in the columns, that have to outlast the people who "

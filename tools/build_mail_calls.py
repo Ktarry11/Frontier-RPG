@@ -33,7 +33,7 @@ CALLS = [
               "a long cold stair that starts in the hills of Eastern Hillsbrad. Bring this letter to the Dawn "
               "Watch on the shelf at the bottom, and I'll tell you what's living down here now.",
          accept="The stair's cold and longer than you'll believe, so pack something warm before you start down.",
-         turn_in="You stopped at the edge, didn't you? Everyone does, and I've never once blamed them for it. "
+         turn_in="You stopped at the edge, didn't you? Everyone does, and I've never blamed them for it. "
                  "That's the Crystalline Underdark, and it's bigger than any map we've managed to draw. Catch your "
                  "breath, because there's plenty down here that won't wait for you to finish looking."),
     dict(id="worldtree_invite", quest_id="mc_a_tree_with_a_coast", level=41, zone="rootwater_isle",

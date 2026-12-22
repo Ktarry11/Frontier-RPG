@@ -20,7 +20,7 @@ PEOPLE = [
     ("fms_tf_hall_veteran", "Sentinel Aerith", "night_elf", F, "The Great Hall",
      "Three hundred years with a glaive, and the knees are finally complaining. The great hall keeps me now, and the young ones get the patrols."),
     ("fms_tf_harbour_boatman", "Boatman Rilen", "night_elf", M, "The Harbour",
-     "The crossing to the mainland takes an hour in good weather and all night in bad. The boat's older than the stronghold, and it's never once sunk."),
+     "The crossing to the mainland takes an hour in good weather and all night in bad. The boat's older than the stronghold, and it's never sunk."),
     ("fms_tf_harbour_cargo", "Cargo-Hand Lyria", "night_elf", F, "The Harbour",
      "Every barrel and crate that feeds the stronghold comes off the boats through my hands. The Sentinels eat more than they let on."),
     ("fms_tf_harbour_fisher", "Fisher Daelan", "night_elf", M, "The Harbour",
