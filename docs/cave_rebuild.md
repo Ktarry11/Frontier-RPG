@@ -26,7 +26,10 @@ the Searing Gorge, Winterspring and Desolace.
 | The Weeping Cave | It rains in there, and people have been leaving lanterns round the pool for her |
 | The Marris Crypt | A whole church with an organ and a choir, and the sexton's dug one grave more than he needs |
 | The Bone Mines | You're walking about inside a giant they're building, and its eyes are lit |
+| The Dreadmaul Den | The warlord keeps a toy village, and it's made out of all the real tents he's stolen |
+| The Kurgan | There's a whole herd buried standing up round the rider, facing in |
+| The Ember Clutch | One egg's gone cold, and she's built fires round it and wrapped it in stolen blankets |
 
 ## Next
-The Kurgan, the Dreadmaul Den, the Ember Clutch (Burning Steppes); the Whale Fall, the Humming Hole, the Bladder Grotto, the Pale
+The Whale Fall, the Humming Hole, the Bladder Grotto, the Pale
 Meander (the sea); the Stormsplit; then Caelora's.
