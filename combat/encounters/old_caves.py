@@ -26,6 +26,22 @@ THE EMBER CLUTCH
   Scaldmaw               Clutch-Call, whelps (kill them); Old Scars, stacks on the tank (cover them).
   The Ashwing Twins      The Other One, a warned blow that carries (brace); Ash in the Lungs jumps (cure the disease).
   Vaelathra              All That Heat, shared by everyone (all brace); Kept Warm, a doom (dispel the magic).
+THE HUMMING HOLE
+  Old Bluejaw            Back Into the Crack, takes somebody (burst them free); Lets You Get Close, a warned blow (brace).
+  Mrrgle                 Hum Along slows the healer (dispel the magic); He Conducts (interrupt it).
+  The Sleeping Note      Turns Over, shared by everyone (all brace); The Hum Gets In, a doom (cure the disease).
+THE BLADDER GROTTO
+  Gaspgill               The Big Breath mends him (interrupt it); Bad Air jumps (cure the poison).
+  Mother Swell           Stretched Tight: every blow that lands is answered (stop hitting her); Goes Off, on a row (brace).
+  The Listener           Your Own Voice: spells come back (hold them); Heard You, stacks on the tank (cover them).
+THE PALE MEANDER
+  The Bleached Matron    Settles On You, a healing absorb (heal them free); Shed Arms (kill them).
+  The Glowing Count      And One More, stacks on the tank (cover them); Counts You Twice takes a turn (be braced).
+  The Pallid Heart       The Last Number (interrupt it); The Count Carries On jumps (dispel the magic).
+THE WHALE FALL
+  Gnawmaw                Her young go for the healer (pull them off); Bored Into, a doom (cure the disease).
+  Morrow                 The Long Hook, takes somebody (burst them free); Working the Line, a row (brace).
+  What Ate the Whale     Swallowed Whole, a healing absorb (heal them free); Closes Its Mouth, shared by everyone (all brace).
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -145,3 +161,81 @@ class Vaelathra(OldCaveBoss):
     MECHS = [M("soak", "All That Heat", every=(6, 5), first=3, turns=2, power=(1.4, 2.6), school="fire"),
              M("doom", "Kept Warm", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
                school="fire", punish=(4, 8))]
+
+
+# ============================================================================== THE SEA
+@boss("Old Bluejaw")
+class OldBluejaw(OldCaveBoss):
+    MECHS = [M("remove", "Back Into the Crack", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical"),
+             M("blow", "Lets You Get Close", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Mrrgle the Hum-Struck")
+class MrrgleTheHumStruck(OldCaveBoss):
+    MECHS = [M("slow", "Hum Along", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="magic"),
+             M("cast", "He Conducts", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="nature", punish=(3, 8))]
+
+
+@boss("The Sleeping Note")
+class TheSleepingNote(OldCaveBoss):
+    MECHS = [M("soak", "Turns Over", every=(6, 5), first=3, turns=2, power=(1.4, 2.6), school="nature"),
+             M("doom", "The Hum Gets In", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="disease",
+               school="nature", punish=(4, 8))]
+
+
+@boss("Gaspgill, Keeper of the Bladders")
+class Gaspgill(OldCaveBoss):
+    MECHS = [M("cast", "The Big Breath", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="nature"),
+             M("spread", "Bad Air", every=(4, 3), first=2, power=(0.2, 0.4), dispel="poison", school="nature")]
+
+
+@boss("Mother Swell")
+class MotherSwell(OldCaveBoss):
+    MECHS = [M("wall", "Stretched Tight", every=(6, 5), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("row", "Goes Off", every=(5, 4), first=2, turns=2, power=(0.5, 1.2), school="nature")]
+
+
+@boss("The Listener in the Stem")
+class TheListenerInTheStem(OldCaveBoss):
+    MECHS = [M("reflect", "Your Own Voice", every=(6, 5), first=3, turns=(2, 2), power=(0.3, 0.8)),
+             M("vuln", "Heard You", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("The Bleached Matron")
+class TheBleachedMatron(OldCaveBoss):
+    MECHS = [M("absorb", "Settles On You", every=(7, 6), first=3, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="nature",
+               punish=(3, 8)),
+             M("summon", "Shed Arms", every=(7, 6), first=2, creature="Pallid Bloom", count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("The Glowing Count")
+class TheGlowingCount(OldCaveBoss):
+    MECHS = [M("vuln", "And One More", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8)),
+             M("steal", "Counts You Twice", every=(6, 5), first=3, turns=(2, 2), punish=(4, 8))]
+
+
+@boss("The Pallid Heart")
+class ThePallidHeart(OldCaveBoss):
+    MECHS = [M("cast", "The Last Number", every=(5, 4), first=2, window=2, power=(0.45, 0.9), school="arcane", punish=(3, 8)),
+             M("spread", "The Count Carries On", every=(4, 3), first=3, power=(0.2, 0.4), dispel="magic", school="arcane")]
+
+
+@boss("Gnawmaw the Hagfish Queen")
+class Gnawmaw(OldCaveBoss):
+    MECHS = [M("fixate", "Her Young", every=(5, 4), first=3, creatures=["Fall Hagfish"]),
+             M("doom", "Bored Into", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="disease",
+               school="nature", punish=(4, 8))]
+
+
+@boss("Morrow, the Last Flenser")
+class Morrow(OldCaveBoss):
+    MECHS = [M("remove", "The Long Hook", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical"),
+             M("row", "Working the Line", every=(5, 4), first=3, turns=2, power=(0.5, 1.2), school="physical")]
+
+
+@boss("What Ate the Whale")
+class WhatAteTheWhale(OldCaveBoss):
+    KIT = (0.6, 0.6)
+    MECHS = [M("absorb", "Swallowed Whole", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="shadow",
+               punish=(3, 8)),
+             M("soak", "Closes Its Mouth", every=(6, 5), first=4, turns=2, power=(1.4, 2.6), school="shadow")]

@@ -29,7 +29,11 @@ the Searing Gorge, Winterspring and Desolace.
 | The Dreadmaul Den | The warlord keeps a toy village, and it's made out of all the real tents he's stolen |
 | The Kurgan | There's a whole herd buried standing up round the rider, facing in |
 | The Ember Clutch | One egg's gone cold, and she's built fires round it and wrapped it in stolen blankets |
+| The Humming Hole | The murlocs have tucked it in, with nets for blankets and floats for nightlights |
+| The Bladder Grotto | There's a room full of open shells, and they're all turned to the thing in the middle, like ears |
+| The Pale Meander | One pale light, then two, then three, and you find yourself counting |
+| The Whale Fall | There's a whole whaling crew in its belly with the boat tied up and the lamps on, still clocking on |
 
 ## Next
-The Whale Fall, the Humming Hole, the Bladder Grotto, the Pale
-Meander (the sea); the Stormsplit; then Caelora's.
+The Stormsplit (Azshara); then Caelora's caves, Deadwind's, Dawnhaven's, the Searing Gorge's, Winterspring's and Desolace's. After the
+caves, the dungeons by the same list: Khaz Varun, the Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.
