@@ -315,6 +315,13 @@ TABLE = {
     # Silithus (22 Dec 2026)
     "Tooth From the Third Row": ("ap_use", "Halfway Down", None),
     "Badge With No Name": ("tank_use", "Nobody Moves", None),
+    "The Merchant's Thumb": ("agi_use", "Pressed on the Scale", None),
+    "Face It Was Practising": ("sp_proc", "Nearly You", None),
+    "Heart of Amber": ("mana_crit", "Five Minutes' Peace", None),
+    "The Throat's First Word": ("ap_use", "Hello", None),
+    "Speech-Giver's Totem": ("relic_buff", "Friends, Neighbours", ("TOTEM_SHOCK", "spell_power")),
+    "Idol of the Planted Ear": ("relic_buff", "Heard You Coming", ("DRUID_CAT", "attack_power")),
+    "Hello Box": ("sp_use", "Says It Again", None),
     # Un'Goro (21 Dec 2026)
     "Lock of the Forty-First Cell": ("tank_use", "Locked In", None),
     "Scale-Pan of the Arbiter": ("mana_crit", "Balanced", None),

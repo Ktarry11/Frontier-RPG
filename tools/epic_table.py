@@ -698,6 +698,8 @@ FINAL_BOSSES = {
     "Prince Tortheldrin": ("Dire Maul: The Capital Gardens", 0.05),
     "King Gordok": ("Dire Maul: The Gordok Commons", 0.05),
     "Prince Tortheldrin, the Evening Before": ("Dire Maul: The Evening Before", 0.05),
+    "The Mayor of Tin Tamat": ("Tin Tamat", 0.05),     # Silithus (22 Dec 2026)
+    "The Throat": ("The Hive's Throat: The Hundred Mouths", 0.05),
     "The Arbiter of Kinds": ("The Hall of Sorting", 0.05),     # Un'Goro (21 Dec 2026)
     "The Plume": ("The Plume's Throat", 0.05),
     "Celebras the Cursed": ("Maraudon: The Wicked Grotto", 0.05),     # Maraudon's three wings (20 Dec 2026)
@@ -893,6 +895,20 @@ DUNGEON = [
     ("Breastplate of the Anchor-Bearer", "chest", "armor", "plate", 63, "str_physical",
      "Worn by the Ascendancy's anchor crews, who carried the cutting gear down three floors under the palace and "
      "never meant to carry it back up.", "gear_wow_chest_plate05", "Hierarch Cassius Morvaine"),
+    # ---- Tin Tamat (the Mayor, 60)
+    ("Key to the Town", "main_hand", "weapon", "mace_1h", 63, "spi_healer",
+     "It's two feet long and made of silver, and it doesn't open anything. Kassoum gave it to everybody he liked.",
+     "gear_epic_si_key_to_the_town", "The Mayor of Tin Tamat"),
+    ("Robes of the Longest Speech", "chest", "armor", "cloth", 63, "int_caster",
+     "There's a pocket in the sleeve with forty folded pages in it, and every one of them begins with 'Friends'.",
+     "gear_epic_si_longest_speech", "The Mayor of Tin Tamat"),
+    # ---- the Hive's Throat (the Throat, 60)
+    ("The Last Word", "two_hand", "weapon", "sword_2h", 63, "str_physical",
+     "The hive had been saving it. It's a very good word, and now you've got it, and it can't say it any more.",
+     "gear_epic_si_last_word", "The Throat"),
+    ("Mask of the Hundred Mouths", "head", "armor", "leather", 63, "agi_physical",
+     "Every so often one of the little mouths moves. You learn to talk over it.",
+     "gear_epic_si_hundred_mouths", "The Throat"),
     # ---- the Hall of Sorting (the Arbiter of Kinds, 55)
     ("Libram of the Last Column", "ranged", "weapon", "libram", 58, "str_int_hybrid",
      "The pylons' newest column, copied out by hand. The last line just says 'both'.",

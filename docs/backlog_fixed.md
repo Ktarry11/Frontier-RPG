@@ -14,6 +14,8 @@ Secrets stay counts and names only here too.
 | Kyle: "why do you always use the tic 'politely'". It was in the game 329 times, nearly always as the punchline | About 280 lines rewritten one at a time, in the game and in the files that build it | `tools/qa_worn_words.py`, in the gate |
 | "Never once" was in 610 sentences, and nearly all of them only meant "never" | Cut to the few where somebody answers with it | the same check |
 | Silithus was a brief | Part one: the Salt Road, the Drowned Dunes, the Hivelands and Cenarion Hold, 41 creatures, 52 rare items, 55 people and 28 quests; art from sheets SI1 to SI3 | the push gate; `tools/build_silithus_all.py` runs its builders in order |
+| Silithus had no dungeons, faction, crafting or dailies | Tin Tamat (58-60) and the Hive's Throat (60 only, two floors), 15 bosses fitted with the sim, heroic item level 69; the Unjoined with a quartermaster, shelf, tabard, title and camel; 7 materials and 25 recipes; 45 dailies | `tools/qa_faction_rewards.py`, `tools/qa_heroic.py`, `tools/qa_callboard.py`, `tools/qa_dropped_materials.py` |
+| The Dungeon Atlas showed every heroic drop at item level 66, even in the water's dungeons, which pay 69 | It asks what the boss's own dungeon pays (`world/heroic.item_level_for`) | `world/atlas.drop_item` |
 | Every silithid in the game shared nine orange pictures | Silithus's hive is ink-black with its own 12 looks, and the Unjoined are white | `tools/qa_town.py`: every creature drops its look |
 | The pass out of Un'Goro was shut, and a notice in Marshal's Refuge said so | It's open, and the notice says who's been through | `tools/qa_portals.py` |
 

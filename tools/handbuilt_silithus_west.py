@@ -29,7 +29,7 @@ W, H = 200, 170
 
 DOORS = {(197, 96): ("The Salt Road", (193, 96)), (142, 167): ("The Drowned Dunes", (142, 163)),
          (48, 66): ("The Hive's Throat", (48, 71))}
-BUILT = {"The Salt Road", "The Drowned Dunes"}
+BUILT = {"The Salt Road", "The Drowned Dunes", "The Hive's Throat"}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest in BUILT}
 ARRIVALS = [a for _xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}

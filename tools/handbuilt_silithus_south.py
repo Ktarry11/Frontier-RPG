@@ -13,7 +13,7 @@ The piece of the Sahara that came through, still moving. The sand's a different 
 
 HARD CONTRACTS (world/portal_manager.py)
   (120, 3)  <-> The Salt Road      its south road (120,167)
-  (58, 122) <-> the buried town
+  (58, 122) <-> Tin Tamat
   (3, 84)   <-> The Hivelands      its south road (142,167)
 """
 import sys
@@ -28,8 +28,8 @@ NAME = "The Drowned Dunes"
 W, H = 200, 170
 
 DOORS = {(120, 3): ("The Salt Road", (120, 7)), (3, 84): ("The Hivelands", (7, 84)),
-         (58, 122): ("The Buried Town", (58, 127))}
-BUILT = {"The Salt Road", "The Hivelands"}
+         (58, 122): ("Tin Tamat", (58, 127))}
+BUILT = {"The Salt Road", "The Hivelands", "Tin Tamat"}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest in BUILT}
 ARRIVALS = [a for _xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}

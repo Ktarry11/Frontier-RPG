@@ -31,6 +31,8 @@ ZONE_MIN_LEVEL = {
     "Tidelight": 60,
     "Lastglow": 60,
     'The White Reef': 60,
+    "The Hive's Throat: The Hundred Mouths": 60,
+    "The Hive's Throat": 60,                               # Silithus's second dungeon (Kyle, 22 Dec 2026: "one is 60 only")
     "The Drowned Fleet": 60,                              # a sea dungeon, heroic only
     "The Tide-Spire": 60,                              # a sea dungeon, heroic only
     "The Coral Throne": 60,                              # a sea dungeon, heroic only
@@ -67,6 +69,8 @@ ZONE_FALLBACK = {
     "Tidelight": ("Booty Bay", 97, 36),
     "Lastglow": ("Booty Bay", 97, 36),
     'The White Reef': ("Booty Bay", 97, 36),
+    "The Hive's Throat": ("The Hivelands", 48, 71),
+    "The Hive's Throat: The Hundred Mouths": ("The Hivelands", 48, 71),
     "The Drowned Fleet": ("Booty Bay", 97, 36),
     "The Tide-Spire": ("Booty Bay", 97, 36),
     "The Coral Throne": ("Booty Bay", 97, 36),

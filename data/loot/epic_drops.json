@@ -169,6 +169,14 @@
       "dungeon": "Dire Maul: The Evening Before",
       "chance": 0.05
     },
+    "The Mayor of Tin Tamat": {
+      "dungeon": "Tin Tamat",
+      "chance": 0.05
+    },
+    "The Throat": {
+      "dungeon": "The Hive's Throat: The Hundred Mouths",
+      "chance": 0.05
+    },
     "The Arbiter of Kinds": {
       "dungeon": "The Hall of Sorting",
       "chance": 0.05
@@ -16916,6 +16924,239 @@
       "heirloom_id": null,
       "power_scale": 3,
       "boss": "Hierarch Cassius Morvaine"
+    },
+    {
+      "item_id": "epic_key_to_the_town",
+      "name": "Key to the Town",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "spell_hit_rating": 10
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 158,
+      "weapon_damage_max": 215,
+      "attack_speed": 2.4,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_si_key_to_the_town",
+      "required_level": 60,
+      "sell_price": 34122,
+      "flavor_text": "It's two feet long and made of silver, and it doesn't open anything. Kassoum gave it to everybody he liked.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "spirit": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Mayor of Tin Tamat"
+    },
+    {
+      "item_id": "epic_robes_of_the_longest_speech",
+      "name": "Robes of the Longest Speech",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "spell_power": 46,
+        "spell_hit_rating": 13
+      },
+      "armor_value": 151,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_si_longest_speech",
+      "required_level": 60,
+      "sell_price": 35918,
+      "flavor_text": "There's a pocket in the sleeve with forty folded pages in it, and every one of them begins with 'Friends'.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "intellect": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Mayor of Tin Tamat"
+    },
+    {
+      "item_id": "epic_the_last_word",
+      "name": "The Last Word",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 93
+      },
+      "secondary_stats": {},
+      "armor_value": 0,
+      "weapon_damage_min": 214,
+      "weapon_damage_max": 290,
+      "attack_speed": 3.5,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_si_last_word",
+      "required_level": 60,
+      "sell_price": 44898,
+      "flavor_text": "The hive had been saving it. It's a very good word, and now you've got it, and it can't say it any more.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "strength": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Throat"
+    },
+    {
+      "item_id": "epic_mask_of_the_hundred_mouths",
+      "name": "Mask of the Hundred Mouths",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 20,
+        "armor_penetration_pct": 28
+      },
+      "armor_value": 256,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_si_hundred_mouths",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "Every so often one of the little mouths moves. You learn to talk over it.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "agility": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Throat"
     },
     {
       "item_id": "epic_libram_of_the_last_column",

@@ -161,6 +161,8 @@ for _fid in FB1:
 # the Unclaimed (20 Dec 2026): the Nine Banners' banner with its eagle taken off and the cloth turned the grey-blue of
 # the waste, because there's no clan mark at Freewater (data/factions/factions.json, their lore)
 BANNERS["the_unclaimed"] = "assets/buildings/fb_the_unclaimed.png"
+# the Unjoined (22 Dec 2026): the same plain banner in the caravan's indigo
+BANNERS["the_unjoined"] = "assets/buildings/fb_the_unjoined.png"
 BANNER_HEIGHT = 3.2
 
 

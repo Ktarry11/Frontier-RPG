@@ -2033,6 +2033,138 @@
       "slot": "trinket",
       "kind": "tank_use"
     },
+    "The Merchant's Thumb": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "agility": 56
+        },
+        "name": "Pressed on the Scale",
+        "describe": "Use: gain 56 agility for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "agi_use"
+    },
+    "Face It Was Practising": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_nearly_you",
+          "name": "Nearly You",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 50
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 50 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Heart of Amber": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 50,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_crit"
+    },
+    "The Throat's First Word": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 126
+        },
+        "name": "Hello",
+        "describe": "Use: gain 126 attack power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_use"
+    },
+    "Speech-Giver's Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_earth_shock",
+          "shaman_flame_shock",
+          "shaman_frost_shock",
+          "primalist_primal_rush"
+        ],
+        "apply_effect": {
+          "effect_id": "item_friends__neighbours",
+          "name": "Friends, Neighbours",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 44
+          },
+          "on_target": false
+        },
+        "describe": "Earth Shock, Flame Shock, Frost Shock and Primal Rush have a chance to grant 44 spell power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Idol of the Planted Ear": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_shred",
+          "druid_claw",
+          "druid_rake",
+          "druid_mangle",
+          "druid_ferocious_bite"
+        ],
+        "apply_effect": {
+          "effect_id": "item_heard_you_coming",
+          "name": "Heard You Coming",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 44
+          },
+          "on_target": false
+        },
+        "describe": "Shred, Claw, Rake, Mangle and Ferocious Bite have a chance to grant 44 attack power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Hello Box": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 87
+        },
+        "name": "Says It Again",
+        "describe": "Use: gain 87 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
     "Lock of the Forty-First Cell": {
       "use": {
         "is_instant": true,

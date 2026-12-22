@@ -1739,7 +1739,14 @@
       58
      ],
      "thumb": "the_drowned_dunes.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "Tin Tamat",
+       "x": 58,
+       "y": 122,
+       "kind": "dungeon"
+      }
+     ],
      "next": [
       {
        "to": "The Hivelands",
@@ -1763,7 +1770,14 @@
       60
      ],
      "thumb": "the_hivelands.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Hive's Throat",
+       "x": 48,
+       "y": 66,
+       "kind": "dungeon"
+      }
+     ],
      "next": [
       {
        "to": "The Drowned Dunes",
@@ -5303,6 +5317,12 @@
    "y": 62,
    "continent": "eastern_kingdoms"
   },
+  "Tin Tamat": {
+   "zone": "The Drowned Dunes",
+   "x": 58,
+   "y": 122,
+   "continent": "kalimdor"
+  },
   "The Hollow Bole": {
    "zone": "The Drydock Reach",
    "x": 14,
@@ -5409,6 +5429,12 @@
    "zone": "The High Wilderness",
    "x": 176,
    "y": 142,
+   "continent": "kalimdor"
+  },
+  "The Hive's Throat": {
+   "zone": "The Hivelands",
+   "x": 48,
+   "y": 66,
    "continent": "kalimdor"
   },
   "Marshal's Refuge": {
@@ -6118,6 +6144,12 @@
    "x": 100,
    "y": 200,
    "continent": "caelora"
+  },
+  "The Hive's Throat: The Hundred Mouths": {
+   "zone": "The Hivelands",
+   "x": 48,
+   "y": 66,
+   "continent": "kalimdor"
   },
   "The Hollow Below: The Hidden Depths": {
    "zone": "Desolace Middle",

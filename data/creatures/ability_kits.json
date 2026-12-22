@@ -181910,6 +181910,1017 @@
           "attack_power": 76
         }
       }
+    ],
+    "tamat_neighbour": [
+      {
+        "name": "Shake Hands",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "How Are the Children",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Stay for Supper",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "tamat_watchman": [
+      {
+        "name": "Wrong End of the Spear",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Nothing to See",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Moved Along",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "floorboard_scuttler": [
+      {
+        "name": "Nip",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Out From Under the Boards",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Itch",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "prize_pupil": [
+      {
+        "name": "Me, Me, Pick Me",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Know the Answer",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sharp Pencil",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "tamat_houseguest": [
+      {
+        "name": "Lovely Home",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "What a Lot of Rooms",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "We Couldn't Possibly",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "sand_drowned_drift": [
+      {
+        "name": "Falling Sand",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Through the Roof",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Mouthful of Dune",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "throat_digger": [
+      {
+        "name": "Spade Claw",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wider, Wider",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Dug Out From Under",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "throat_shieldhead": [
+      {
+        "name": "Flat of the Head",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shut",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Stay Shut",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "throat_spitter": [
+      {
+        "name": "Spit",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "We Saved You Some",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Still Warm",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "throat_wasp": [
+      {
+        "name": "Sting",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Darting Sting",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Swelling Venom",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "throat_longleg": [
+      {
+        "name": "Pinprick Foot",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Down the Wall",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stuck Through",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "word_carrier": [
+      {
+        "name": "One Word",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "The Same Word",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Said Too Often",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "the_night_watch": [
+      {
+        "name": "Butt of the Spear",
+        "kind": "damage",
+        "amount": 531,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Halt, Friend",
+        "kind": "damage",
+        "amount": 664,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lantern in the Face",
+        "kind": "damage",
+        "amount": 265,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Coat Done Up Wrong",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "armor": 1298
+        },
+        "self_only": true
+      }
+    ],
+    "fair_price": [
+      {
+        "name": "Slab of Salt",
+        "kind": "damage",
+        "amount": 531,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Walk Away, Come Back",
+        "kind": "damage",
+        "amount": 664,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Salt in the Cut",
+        "kind": "dot",
+        "amount": 132,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Tip Over the Stall",
+        "kind": "damage",
+        "amount": 265,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "My Children Will Starve",
+        "kind": "heal",
+        "amount": 487,
+        "cooldown": 8,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "the_teacher": [
+      {
+        "name": "Pointing Claw",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Wrong Answer",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Chalk Dust",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Not Good Enough",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 2,
+        "stat_mods": {
+          "intellect": -120
+        }
+      },
+      {
+        "name": "Hands Up, Everybody",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 112
+        }
+      }
+    ],
+    "the_thing_in_the_well": [
+      {
+        "name": "Wet Stone",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Armful of Bucket",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Splash of Dark Water",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Cold to the Bone",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 2,
+        "stat_mods": {
+          "haste": -15
+        }
+      },
+      {
+        "name": "They Left It Here",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 112
+        }
+      }
+    ],
+    "eight_oclock": [
+      {
+        "name": "Clapper",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Down the Bell Rope",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rung",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Six Feet on the Stairs",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      }
+    ],
+    "the_mayor_of_tin_tamat": [
+      {
+        "name": "Firm Handshake",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Kiss the Chain",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "A Few Short Words",
+        "kind": "damage",
+        "amount": 292,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Guest of Honour",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Vote of Thanks",
+        "kind": "damage",
+        "amount": 675,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
+    ],
+    "the_understudy": [
+      {
+        "name": "Your Own Move",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "You, But Quicker",
+        "kind": "damage",
+        "amount": 675,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Your Own Knife",
+        "kind": "dot",
+        "amount": 135,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "dispel_type": "bleed"
+      },
+      {
+        "name": "Off-Putting",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 2,
+        "stat_mods": {
+          "attack_power": -120
+        }
+      }
+    ],
+    "doorkeeper_ikkat": [
+      {
+        "name": "Slam",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wide Swing of the Head",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Off Its Hinges",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Bolted",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "armor": 1320
+        },
+        "self_only": true
+      }
+    ],
+    "amberheart": [
+      {
+        "name": "Amber Scythe",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Heart of Glass",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Ringing Facets",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Chipped",
+        "kind": "dot",
+        "amount": 135,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "dispel_type": "bleed"
+      },
+      {
+        "name": "Cracked Through",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 112
+        }
+      }
+    ],
+    "aunt_many_knees": [
+      {
+        "name": "Kiss on the Cheek",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pinch",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Heel Through the Foot",
+        "kind": "dot",
+        "amount": 135,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "dispel_type": "bleed"
+      },
+      {
+        "name": "Dance With Me",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      }
+    ],
+    "clerk_ossik": [
+      {
+        "name": "Inky Spade",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Pressed Too Hard",
+        "kind": "damage",
+        "amount": 675,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Blotted",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 2,
+        "stat_mods": {
+          "haste": -15
+        }
+      },
+      {
+        "name": "Thrown Inkpot",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      }
+    ],
+    "the_low_note": [
+      {
+        "name": "Long Needle",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Straight Down",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Humming Venom",
+        "kind": "dot",
+        "amount": 135,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Hard to Look At",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge": 12
+        },
+        "self_only": true
+      }
+    ],
+    "the_throat": [
+      {
+        "name": "Nearest Mouth",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Bitten by Nine",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Breathes Out",
+        "kind": "damage",
+        "amount": 292,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Swallowed a Little",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Every Word It Has",
+        "kind": "damage",
+        "amount": 675,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
+    ],
+    "ninth_of_many": [
+      {
+        "name": "Broken Pipe",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Not Its Own Arm",
+        "kind": "damage",
+        "amount": 675,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "One Long Note",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Out of Tune",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 2,
+        "stat_mods": {
+          "spirit": -120
+        }
+      }
+    ],
+    "swallower_uzzit": [
+      {
+        "name": "Swollen Throat",
+        "kind": "damage",
+        "amount": 540,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Mouthful of You",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Brings It Back Up",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Can't Find the Word",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 2,
+        "stat_mods": {
+          "intellect": -120
+        }
+      }
     ]
   }
 }

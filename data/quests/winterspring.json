@@ -649,11 +649,12 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 8,
-            "intellect": 8
+            "strength": 9,
+            "intellect": 9
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 16,
+            "haste": 5
           },
           "armor_value": 161,
           "required_level": 56,
@@ -2757,11 +2758,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 5
+            "agility": 10,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 16,
+            "haste": 5
           },
           "armor_value": 99,
           "required_level": 55,
@@ -7941,11 +7943,12 @@
           "weapon_type": "bow",
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 7,
-            "intellect": 5
+            "agility": 9,
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 19
+            "crit_chance_physical": 5,
+            "hit_rating": 5
           },
           "armor_value": 0,
           "required_level": 58,
@@ -7966,10 +7969,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 16
           },
           "secondary_stats": {
-            "healing_power": 33
+            "healing_power": 24,
+            "haste": 6
           },
           "armor_value": 203,
           "required_level": 58,
@@ -7986,10 +7990,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15
+            "intellect": 20
           },
           "secondary_stats": {
-            "spell_power": 32
+            "spell_power": 26,
+            "haste": 7
           },
           "armor_value": 75,
           "required_level": 58,

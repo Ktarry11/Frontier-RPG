@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-STEPS = [["build_silithus_content.py"], ["build_cenarion_hold.py"], ["build_silithus_quests.py"],
+STEPS = [["build_silithus_content.py"], ["build_silithus_deeps_content.py"], ["build_cenarion_hold.py"], ["build_unjoined_shelf.py"], ["build_silithus_quests.py"], ["build_silithus_patterns.py"],
          ["spread_boss_loot.py", "--write"],
          ["vary_clones.py", "--write"], ["build_epic_drops.py"], ["build_item_effects.py"],
          ["build_atlas_abilities.py"], ["build_collection.py", "--write"]]

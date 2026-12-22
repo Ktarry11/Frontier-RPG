@@ -38,6 +38,9 @@ HEROIC_ONLY = {"The Drowned Fleet": 69, "The Tide-Spire": 69, "The Coral Throne"
                "The Drowned Lantern": 69,
                # the Hollow Below, under Desolace's Bone Fields: three layers, one dungeon (20 Dec 2026)
                "The Hollow Below: The Ancient Burial Grounds": 69, "The Hollow Below: The Hidden Depths": 69, "The Hollow Below: The Forgotten Sanctuary": 69}
+#: ordinary dungeons (a Normal and a Heroic) whose heroic pays more than ITEM_LEVEL. Kyle, 22 Dec 2026, on Silithus:
+#: "Heroic Ilvl 69 to match water zone"
+HEROIC_PAYS = {"Tin Tamat": 69, "The Hive's Throat": 69, "The Hive's Throat: The Hundred Mouths": 69}
 #: a market day is 24 market hours (world/market/market.py's clock)
 DAY_HOURS = 24.0
 
@@ -109,11 +112,16 @@ def heroic_only(zone_name):
 
 
 def item_level_for(zone_name):
-    """What a heroic boss drops here: 66 in a dungeon, 68 in a skull zone or hidden level, 69 in a frontier zone, and a
-    heroic-only dungeon's own level."""
+    """What a heroic boss drops here: 66 in a dungeon, 68 in a skull zone or hidden level, 69 in a frontier zone, a
+    heroic-only dungeon's own level, and 69 in Silithus's two."""
     only = heroic_only(zone_name)
     if only:
         return HEROIC_ONLY[only]
+    if zone_name:
+        from world.zone_classification import dungeon_name
+        pays = HEROIC_PAYS.get(zone_name) or HEROIC_PAYS.get(dungeon_name(zone_name))
+        if pays:
+            return pays
     return SPECIAL_ITEM_LEVEL.get(special_kind(zone_name), ITEM_LEVEL)
 
 

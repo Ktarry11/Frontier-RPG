@@ -9453,6 +9453,197 @@
         "agility": 5
       },
       "hybrid": true
+    },
+    "enchant_gloves_steady_word": {
+      "name": "Enchant Gloves: Steady Word",
+      "title": "Steady Word",
+      "group": "gloves",
+      "family": "si_steady_word",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 292,
+      "stats": {
+        "spell_power": 12,
+        "stamina": 5
+      },
+      "hybrid": true
+    },
+    "inscription_the_unjoined_first_person": {
+      "name": "Inscription of the First Person",
+      "title": "First Person",
+      "group": "shoulder",
+      "family": "rep_the_unjoined_first_person",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 11,
+        "intellect": 4,
+        "hit_rating": 4
+      },
+      "hybrid": false,
+      "faction": "the_unjoined",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ]
+    },
+    "inscription_the_unjoined_first_person_greater": {
+      "name": "Greater Inscription of the First Person",
+      "title": "First Person",
+      "group": "shoulder",
+      "family": "rep_the_unjoined_first_person",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 12,
+        "intellect": 5,
+        "hit_rating": 5,
+        "crit_chance_spell": 4
+      },
+      "hybrid": false,
+      "faction": "the_unjoined",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ]
+    },
+    "inscription_the_unjoined_shut_door": {
+      "name": "Inscription of the Shut Door",
+      "title": "Shut Door",
+      "group": "shoulder",
+      "family": "rep_the_unjoined_shut_door",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "armor": 281,
+        "stamina": 4,
+        "parry_rating": 3
+      },
+      "hybrid": false,
+      "faction": "the_unjoined",
+      "quality": "rare",
+      "for": [
+        "str_tank"
+      ]
+    },
+    "inscription_the_unjoined_shut_door_greater": {
+      "name": "Greater Inscription of the Shut Door",
+      "title": "Shut Door",
+      "group": "shoulder",
+      "family": "rep_the_unjoined_shut_door",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "armor": 302,
+        "stamina": 5,
+        "parry_rating": 4,
+        "strength": 4
+      },
+      "hybrid": false,
+      "faction": "the_unjoined",
+      "quality": "epic",
+      "for": [
+        "str_tank"
+      ]
+    },
+    "legwrap_the_unjoined_kept_stone": {
+      "name": "Runic Legwrap of the Kept Stone",
+      "title": "Kept Stone",
+      "group": "legs",
+      "family": "rep_the_unjoined_kept_stone",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 9,
+        "spirit": 9,
+        "haste": 4
+      },
+      "hybrid": false,
+      "faction": "the_unjoined",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ]
+    },
+    "legwrap_the_unjoined_kept_stone_greater": {
+      "name": "Greater Runic Legwrap of the Kept Stone",
+      "title": "Kept Stone",
+      "group": "legs",
+      "family": "rep_the_unjoined_kept_stone",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 11,
+        "spirit": 11,
+        "haste": 5,
+        "mp5": 2
+      },
+      "hybrid": false,
+      "faction": "the_unjoined",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ]
+    },
+    "legwrap_the_unjoined_long_run": {
+      "name": "Runic Legwrap of the Long Run",
+      "title": "Long Run",
+      "group": "legs",
+      "family": "rep_the_unjoined_long_run",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 9,
+        "attack_power": 9,
+        "stamina": 5
+      },
+      "hybrid": false,
+      "faction": "the_unjoined",
+      "quality": "rare",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ]
+    },
+    "legwrap_the_unjoined_long_run_greater": {
+      "name": "Greater Runic Legwrap of the Long Run",
+      "title": "Long Run",
+      "group": "legs",
+      "family": "rep_the_unjoined_long_run",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 11,
+        "attack_power": 11,
+        "stamina": 6,
+        "crit_chance_physical": 5
+      },
+      "hybrid": false,
+      "faction": "the_unjoined",
+      "quality": "epic",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ]
     }
   },
   "disenchant": [

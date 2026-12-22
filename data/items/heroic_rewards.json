@@ -20,6 +20,8 @@
     "Prince Tortheldrin": "hb_pylonglass_girdle",
     "King Gordok": "hb_breastplate_of_the_challenger",
     "Prince Tortheldrin, the Evening Before": "hb_evening_dyed_vestments",
+    "The Mayor of Tin Tamat": "hb_kassoums_silver_chain",
+    "The Throat": "hb_voiceless_plate",
     "The Arbiter of Kinds": "hb_seal_of_an_unsorted_kind",
     "The Plume": "hb_crater_forged_warplate",
     "Celebras the Cursed": "hb_hood_of_the_grey_grove",
@@ -7290,8 +7292,55 @@
       "sell_price": 22849,
       "flavor_text": "The blue is the exact colour of the sky over Eldre'Thalas at the moment it stopped.",
       "identity": "caster",
-      "icon_id": "gear_epic_chest_cloth_1",
+      "icon_id": "gear_inv_chest_cloth_03",
       "heroic_only": "Prince Tortheldrin, the Evening Before",
+      "bound": true
+    },
+    "hb_kassoums_silver_chain": {
+      "name": "Kassoum's Silver Chain",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 45
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "Zeinabou asked for the chain back, and then she put it in your hands. She said that he'd have wanted it to go to somebody who'd wear it out.",
+      "identity": "tide_healer",
+      "icon_id": "gear_epic_hx_reserve_neck_2",
+      "heroic_only": "The Mayor of Tin Tamat",
+      "bound": true
+    },
+    "hb_voiceless_plate": {
+      "name": "Voiceless Pauldrons",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 20
+      },
+      "secondary_stats": {
+        "attack_power": 52,
+        "haste": 16
+      },
+      "armor_value": 567,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "Black shell with no hum in it at all. You could hear a grain of sand land on them.",
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_shoulder_plate_1",
+      "heroic_only": "The Throat",
       "bound": true
     },
     "hb_seal_of_an_unsorted_kind": {

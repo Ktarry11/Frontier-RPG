@@ -993,12 +993,18 @@ class PortalManager:
             "Cenarion Hold": {(56, 90): ("The Salt Road", 92, 19)},          # out the gate: arrive (92,19)
             "The Drowned Dunes": {
                 (120, 3): ("The Salt Road", 120, 163),      # north: arrive (120,163)
+                (58, 122): ("Tin Tamat", 98, 163),          # down through the roof
                 (3, 84): ("The Hivelands", 142, 163),       # west: arrive (142,163)
             },
             "The Hivelands": {
                 (197, 96): ("The Salt Road", 7, 96),        # east: arrive (7,96)
                 (142, 167): ("The Drowned Dunes", 7, 84),   # south: arrive (7,84)
+                (48, 66): ("The Hive's Throat", 100, 179),  # down into the hive
             },
+            "Tin Tamat": {(98, 167): ("The Drowned Dunes", 58, 127)},
+            "The Hive's Throat": {(100, 183): ("The Hivelands", 48, 71),
+                                  (100, 44): ("The Hive's Throat: The Hundred Mouths", 88, 163)},      # down the hole
+            "The Hive's Throat: The Hundred Mouths": {(88, 167): ("The Hive's Throat", 100, 50)},
             "The Understory": {
                 (10, 14): ("The Terror Run", 12, 45),
                 (154, 130): ("Fire Plume Ridge", 126, 146),

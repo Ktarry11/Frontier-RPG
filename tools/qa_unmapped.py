@@ -82,7 +82,9 @@ def _run():
     check(3 <= len(sp) - len(bosses) <= 4, f"a depth has {len(sp) - len(bosses)} pulls")
     check(all(tm.is_walkable(s.x, s.y) for s in sp), "a pull stands on an unwalkable tile")
     m = zm.cave_spawns.build_monsters(sp[0])[0]
-    check(getattr(m, "_unmapped", None) == 1.0, "depth 1's monsters aren't at the base power")
+    # the first pull can roll an elite when the game's list of creatures grows, and an elite hits harder on purpose
+    want = R.ELITE_POWER if getattr(m, "unmapped_elite", False) else 1.0
+    check(getattr(m, "_unmapped", None) == want, "depth 1's monsters aren't at the base power")
     check(m.level == 60, f"a 60 track trash mob is level {m.level}")
     from world.difficulty import factor, kind_of
     b = zm.cave_spawns.build_monsters(bosses[0])[0]

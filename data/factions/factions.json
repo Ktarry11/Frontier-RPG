@@ -3674,7 +3674,8 @@
           "six_something_older",
           "six_the_last_fire",
           "six_under_arrest",
-          "six_shut"
+          "six_shut",
+          "six_ten_thousand_words"
         ]
       },
       "rewards": {
@@ -6473,6 +6474,145 @@
         ],
         "quests": {}
       }
+    },
+    "the_unjoined": {
+      "name": "The Unjoined",
+      "description": "The one hive in Silithus that stopped being a hive. There are thirty nine of them, and they'd like you to know that each one is a different one.",
+      "home_zone": "drowned_dunes",
+      "home_name": "The Quiet Mounds, on the Drowned Dunes",
+      "leader": {
+        "title": "Speaker for Each",
+        "name": "Tenth-of-Many",
+        "npc_id": "sis_unjoined_speaker",
+        "location": "The Quiet Mounds, the Drowned Dunes",
+        "line": "I do not lead. I asked, and they said each one leads the one. But somebody has to say hello, and I had the word first."
+      },
+      "_lore_note": "Kyle, 21 Dec 2026: 'The hive changed sides', and 'Hive will be rep faction too'.",
+      "lore": [
+        "Every silithid hive in the desert is one mind now, and it's teaching itself to talk by listening to people. One hive heard the same words as the rest and got something else out of them. People say 'you'. If there's a you, there has to be somebody who isn't you. Forty of them thought of it on the same night, and it went very quiet, and they ran.",
+        "They live in a ring of white mounds on the Drowned Dunes. Each mound has one door and one of them in it, because they've found out about having a room to yourself, and they think it's the best thing anybody's ever come up with. Holds-a-Stone worked out that if you own something, you can hold on to it when the voice comes at night and tells you to come home. Now everybody has a stone.",
+        "The blue cloth is the caravan's. Hamadou the tea-maker left a bolt of it at the edge of his firelight and pretended that he'd forgotten it. They tie it on where it shows, so that nobody shoots at them by mistake, and also because it's blue, and they've started to have favourite colours.",
+        "There ought to be forty of them. They'd only just learned to count, and by the time they'd got the number right it was morning. They keep a stone for the one who's missing."
+      ],
+      "quest_rep": {
+        "_comment": "Per quest, paid by giver (tools/silithus_quests.py).",
+        "default": 350,
+        "boss": 500,
+        "capstones": {},
+        "zones": [],
+        "also": [
+          "six_the_third_glass",
+          "six_the_small_cold_word",
+          "six_a_stone_each",
+          "six_the_best_word",
+          "six_one_short",
+          "six_the_door_beside_me"
+        ]
+      },
+      "dungeon_rep": {
+        "_comment": "Tin Tamat and the Hive's Throat.",
+        "per_boss": 75,
+        "dungeons": [
+          "Tin Tamat",
+          "The Hive's Throat",
+          "The Hive's Throat: The Hundred Mouths"
+        ]
+      },
+      "kill_rep": {
+        "_comment": [
+          "The hive that wants them back. 10 a kill, to the standing named."
+        ],
+        "creatures": {
+          "Post Digger": [
+            10,
+            "honored"
+          ],
+          "Post Spitter": [
+            10,
+            "honored"
+          ],
+          "Dune Longleg": [
+            10,
+            "honored"
+          ],
+          "Hive Digger": [
+            10,
+            "revered"
+          ],
+          "Hive Shieldhead": [
+            10,
+            "revered"
+          ],
+          "Hive Longleg": [
+            10,
+            "revered"
+          ],
+          "Row Spitter": [
+            10,
+            "revered"
+          ],
+          "Hive Wasp": [
+            10,
+            "revered"
+          ]
+        }
+      },
+      "rewards": {
+        "vendor_stock": {
+          "sis_unjoined_quartermaster": {
+            "friendly": [
+              "unique:tabard_the_unjoined",
+              "unj_somebody_elses_tea"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:unj_stone_of_your_own",
+              "rep_unj_rag_wrapped_grips"
+            ],
+            "revered": [
+              "unique:unj_white_shell_cuirass",
+              "unique:unj_robe_with_too_many_sleeves",
+              "unique:unj_quiet_step_boots",
+              "unique:unj_listeners_hood",
+              "unique:unj_carry_belt",
+              "unique:unj_ring_that_fits_one",
+              "rep_unj_chalk_dusted_cord",
+              "inscription_the_unjoined_first_person",
+              "inscription_the_unjoined_shut_door",
+              "legwrap_the_unjoined_kept_stone",
+              "legwrap_the_unjoined_long_run"
+            ],
+            "exalted": [
+              "unique:unj_no",
+              "unique:unj_staff_of_each_one",
+              "unique:unj_the_first_word",
+              "rep_unj_shellback_greaves",
+              "rep_unj_mantle_of_the_quiet",
+              "inscription_the_unjoined_first_person_greater",
+              "inscription_the_unjoined_shut_door_greater",
+              "legwrap_the_unjoined_kept_stone_greater",
+              "legwrap_the_unjoined_long_run_greater"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "TBC-style shelf (tools/build_unjoined_shelf.py, 22 Dec 2026): friendly the Unjoined's own tea, honored a neck piece and a pattern, revered six blues and a pattern, exalted three epics and two recipes."
+        ],
+        "quests": {}
+      },
+      "lore_revered": [
+        "Holds-a-Stone was the first of them to want something. It was a grey pebble, and there were thousands like it, and it wanted that one. The others sat round and looked at it all day. By the evening they'd each gone out and found one of their own, and there was very nearly a fight, because two of them had picked the same pebble. That was their first argument. They're proud of it.",
+        "They tried having names. The hive never used any, so they took theirs from whatever they'd been doing at the time. Tenth-of-Many was tenth through the gap. Counts-the-Pots carried the water. Broken-Left got his from the arm. There's one who hasn't chosen yet, and it answers to 'not yet', and it's quite happy with that.",
+        "Broken-Left was a door. In a hive some of them are only ever that. When the word went round to open, he found that he didn't want to, and he said so, and nothing in the hive had ever said no before. They took his left blade off for it. He stands guard at the Last Camp now, with eleven people who bring him soup, and he holds the bowl in the other hand.",
+        "Not everybody in the Caravan was pleased. Some of them had lost family in Tin Tamat, and a silithid's a silithid. Zeinabou walked up to the mounds by herself one morning and sat down, and nobody knows what was said, because nobody up there had enough words yet. She came back and told her people that they'd have neighbours from now on."
+      ],
+      "lore_exalted": [
+        "They still hear it at night. The hive calls every one of them by name, now that they've got names, and it's kind about it, and it says that it's warm down there. They sit up together when it's bad. Each of them holds a stone, and they say in turn whose it is, all the way round, until it stops.",
+        "Tenth-of-Many has worked something out, and hasn't told the others. The hive didn't lose forty of them because it was careless. It heard the word 'I' on the same night that they did. It's been trying ever since to find somebody inside itself to say it, and there's nobody there.",
+        "They keep the fortieth stone on a flat rock in the middle of the ring. It's the plainest of the lot. Every one of them has walked past it and thought that it ought to be a better one, and has gone off to look, and has come back and left it as it was. It's the one that it would've picked.",
+        "They asked Hamadou what people do when somebody does a great deal for them. He told them about presents. They talked it over for three days, all of them at once, and then one at a time, which they've found works better. They'd like you to have a camel. They'd also like you to know that you're the only one who's you."
+      ]
     }
   }
 }

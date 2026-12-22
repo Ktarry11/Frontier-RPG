@@ -37,7 +37,10 @@
     "glow_plains": "The Glow Plains",
     "lantern_trench": "The Lantern Trench",
     "fire_plume_ridge": "Fire Plume Ridge",
-    "understory": "The Understory"
+    "understory": "The Understory",
+    "the_salt_road": "The Salt Road",
+    "the_drowned_dunes": "The Drowned Dunes",
+    "the_hivelands": "The Hivelands"
   },
   "gear_recipes": {
     "Copper Chain Belt": "blacksmith_copper_chain_belt",
@@ -155,6 +158,7 @@
     "Deepfire Greaves": "sea_deepfire_greaves",
     "Reefiron Gauntlets": "sea_reefiron_gauntlets",
     "Reefiron Legplates": "sea_reefiron_legplates",
+    "Salt Road Greaves": "sip_salt_road_greaves",
     "Ironbulwark Breastplate": "spx_armorsmith_chest_45_0",
     "Stonewarden Sabatons": "spx_armorsmith_feet_52_5",
     "Runeplate Breastplate": "spx_spellforger_chest_45_0",
@@ -526,6 +530,7 @@
     "Darklight Pearl Choker": "sea_darklight_pearl_choker",
     "Lagoon Pearl Necklace": "sea_lagoon_pearl_necklace",
     "Red Coral Band": "sea_red_coral_band",
+    "Ring of Clear Sand": "sip_ring_of_clear_sand",
     "Goldspun Spellband": "spx_goldsmith_ring_45_0",
     "Filigree Orrery Charm": "spx_goldsmith_trinket_52_5",
     "Fly-in-Tar Ring": "ugp_fly_in_tar_ring",
@@ -24658,7 +24663,7 @@
           "count": 1,
           "label": "Check the leaning posts in the Moss Fields",
           "target_x": 28,
-          "target_y": 81
+          "target_y": 80
         }
       ],
       "accept_text": "Count the dark ones out loud as you go. It passes the time, and most of what's down there will take you for a machine.",
@@ -24860,7 +24865,7 @@
           "radius": 8,
           "count": 1,
           "label": "See how the Hall Door's standing",
-          "target_x": 148,
+          "target_x": 149,
           "target_y": 20
         },
         {
@@ -25090,7 +25095,7 @@
           "radius": 8,
           "count": 1,
           "label": "Find the wet line in the Pale Wood",
-          "target_x": 45,
+          "target_x": 44,
           "target_y": 121
         },
         {
@@ -25111,6 +25116,2002 @@
       "callboard": {
         "tab": "zone",
         "zone": "understory",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_knots",
+      "title": "Wanted: Mother of Knots",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "In a healer's quick, slanting hand: I've got a man in here who was bitten through a boot, a sock and a shin. He says that the snake was as long as the road is wide. I'd have said it was the fever talking, but it's bitten two more since. She's called Mother of Knots, and she lies up at the foot of our own rock. Signed, Maren Holt, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Mother of Knots",
+          "count": 1,
+          "zone": "salt_road",
+          "label": "Kill Mother of Knots at the Foot of the Hold"
+        }
+      ],
+      "accept_text": "Bring a group, and don't stand anywhere she could get all the way round you.",
+      "turn_in_text": "I went down myself to have a look at her, and I'll be apologising to that man. There's a big pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_sr_road_open",
+      "title": "One Wagon a Day",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Printed in square letters by somebody who digs for a living: we said that one wagon a day would get through this road, and today none did. There were scorpids under the first wheel and vipers under the second. The hyenas had the mule's dinner, and the vultures have been sitting on the wagon since noon. I'd like it back. Signed, Joss Merrick, the Salt Road.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Saltback Scorpid",
+          "count": 4,
+          "zone": "salt_road",
+          "label": "Saltback Scorpids on the road"
+        },
+        {
+          "type": "kill",
+          "target": "Road Viper",
+          "count": 4,
+          "zone": "salt_road",
+          "label": "Road Vipers on the road"
+        },
+        {
+          "type": "kill",
+          "target": "Dry Wash Hyena",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Dry Wash Hyenas"
+        },
+        {
+          "type": "kill",
+          "target": "Pan Vulture",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Pan Vultures over the road"
+        }
+      ],
+      "accept_text": "The wagon's the one with the vultures on it. You can't miss it.",
+      "turn_in_text": "It rolled in at sunset with one bird still riding on the back. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_too_many_hellos",
+      "title": "Too Many Hellos",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Neat green ink, with the edges of the page chewed: I counted four hundred and eleven hellos last night. I don't mind the first hundred. The scuttlers say it, the spitters say it back, and the diggers thump on the ground to keep time. Then the wasps join in, and they haven't got any words, so they just do it louder. I'd like one night off. Signed, Myrrhin, the Listening Posts.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Post Scuttler",
+          "count": 4,
+          "zone": "salt_road",
+          "label": "Post Scuttlers at the Listening Posts"
+        },
+        {
+          "type": "kill",
+          "target": "Post Spitter",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Post Spitters at the Listening Posts"
+        },
+        {
+          "type": "kill",
+          "target": "Post Digger",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Post Diggers at the Listening Posts"
+        },
+        {
+          "type": "kill",
+          "target": "Post Wasp",
+          "count": 4,
+          "zone": "salt_road",
+          "label": "Post Wasps at the Listening Posts"
+        }
+      ],
+      "accept_text": "If one of them says your name, come straight back and tell me, and we'll have some tea.",
+      "turn_in_text": "It got to forty, and then it stopped, and I slept until the sun was on my face. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_clean_salt",
+      "title": "Salt That Hasn't Been Sat On",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A cook's round hand, with a thumbprint in gravy: the salt comes up to me in blocks, and every block's had a scorpid sitting on it. I've got sixty people to feed. What I want is the salt that they carry about on their own backs, because it's clean, and it's ground up already. The devils out on the pans leave a good heap behind them as well. Signed, Oshawi, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_sr_fine_salt",
+          "count": 8,
+          "label": "Fine White Salt from Saltback Scorpids and Salt Devils"
+        }
+      ],
+      "accept_text": "Shake it before you bag it, dear, in case it's still got somebody in it.",
+      "turn_in_text": "That's supper seasoned for a week. I've left a pie with your marks, and don't let Rurik see it.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_three_waters",
+      "title": "Nobody Drinks Until It's Checked",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written on the back of a water ledger: a well's only as good as the last person who looked in it. I can't leave mine. Would somebody walk down and look at First Well for me, and make sure it's still got the sky in it? After that, go by the pans and see if there's any standing water there, and then see if the old river's thought about it. Signed, Taklit, First Well.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "radius": 8,
+          "count": 1,
+          "label": "Look into First Well",
+          "target_x": 154,
+          "target_y": 63
+        },
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "radius": 8,
+          "count": 1,
+          "label": "Look for standing water on the White Pans",
+          "target_x": 104,
+          "target_y": 117
+        },
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "radius": 8,
+          "count": 1,
+          "label": "See whether the Dry Wash is still dry",
+          "target_x": 41,
+          "target_y": 122
+        }
+      ],
+      "accept_text": "If the water looks back at you, that's only you. If it waves, come and get me.",
+      "turn_in_text": "One well's full, one pan's dry and there's no river. I'd have liked a river. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_second_word",
+      "title": "Wanted: Second Word",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "On good paper, with a drawing of a spitter in the margin: most of them have only ever learned the one word. There's one at the Listening Posts that's learned two, and it's teaching the second one to the rest. I'd dearly love to sit and take notes. I've been told very firmly that I can't. It's called Second Word, and it spits when you correct it. Signed, Lorien Vael'tar, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Second Word",
+          "count": 1,
+          "zone": "salt_road",
+          "label": "Kill Second Word at the Listening Posts"
+        }
+      ],
+      "accept_text": "Take a group, and please try to remember what it says. It'd mean a great deal to me.",
+      "turn_in_text": "The second word was 'please', and I had to go and stand outside. There's a big pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_sr_wash_and_brush",
+      "title": "The Back Door",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Scratched on so hard that the nail went through: everybody guards the front. I've walked the river bed twice this week, and it's filling up. There are pincers in the gravel, and hyenas in the shade, and vipers under the arch. The big stone ones have started walking down from the column to stand and look at it. Clear me a way through. Signed, Grenda Scarhand, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dry Wash Pincer",
+          "count": 4,
+          "zone": "salt_road",
+          "label": "Dry Wash Pincers in the river bed"
+        },
+        {
+          "type": "kill",
+          "target": "Dry Wash Hyena",
+          "count": 4,
+          "zone": "salt_road",
+          "label": "Dry Wash Hyenas in the river bed"
+        },
+        {
+          "type": "kill",
+          "target": "Road Viper",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Road Vipers under the arch"
+        },
+        {
+          "type": "kill",
+          "target": "Column Watcher",
+          "count": 2,
+          "zone": "salt_road",
+          "label": "Column Watchers by the Broken Column"
+        }
+      ],
+      "accept_text": "Go up it, not down it. You want them between you and home, so they've got somewhere they'd rather not be.",
+      "turn_in_text": "I walked it this morning with my hands in my pockets. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_pan_shift",
+      "title": "Second Shift on the Pans",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A saw blade's been used to cut the paper: I've got a second crew who'll work nights, and they won't start until it's quiet. The devils blow all day. When they stop the vultures come down, and then the scorpids come up. Last night a viper went to sleep in a man's hat, and he'd only put it down for a minute. Give them one clear evening. Signed, Idriss, the White Pans.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Salt Devil",
+          "count": 4,
+          "zone": "salt_road",
+          "label": "Salt Devils on the White Pans"
+        },
+        {
+          "type": "kill",
+          "target": "Pan Vulture",
+          "count": 4,
+          "zone": "salt_road",
+          "label": "Pan Vultures on the White Pans"
+        },
+        {
+          "type": "kill",
+          "target": "Saltback Scorpid",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Saltback Scorpids on the White Pans"
+        },
+        {
+          "type": "kill",
+          "target": "Road Viper",
+          "count": 2,
+          "zone": "salt_road",
+          "label": "Road Vipers near the crew's things"
+        }
+      ],
+      "accept_text": "If you see a hat out there, tip it over with a stick first.",
+      "turn_in_text": "They cut nineteen slabs before the moon was up, and they sang the whole time. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_wing_glass",
+      "title": "Something for the Schoolroom Window",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Tidy round letters, the sort that you learn on a blackboard: the children in the Caravan do their lessons in a tent, and it's dark in there. A tent hasn't got a window. A wasp's wing lets the light through, though, and it's stronger than you'd think. I've asked the smith, and he says he can set them in a frame. Would you bring me some whole ones off the Post Wasps? Signed, Ngaio Tamihana, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_sr_whole_wing",
+          "count": 6,
+          "label": "Whole Wasp Wings from Post Wasps"
+        }
+      ],
+      "accept_text": "Whole ones, please, and carry them flat, the way you would a good drawing.",
+      "turn_in_text": "There's a square of light on the floor now, and they all want to sit in it. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_read_the_road",
+      "title": "Three Things I Can't See From Here",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "In a sentinel's small, straight hand: the gate's as far as I go, and that's a rule, and I made it. I'd still like to know. Is the lamp lit at Un'Goro's pass? Has anything new been piled up in front of the Listening Posts? And is that old column still leaning the same way that it was last week? Signed, Ilyra Dawnwatch, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "radius": 8,
+          "count": 1,
+          "label": "See whether the lamp's lit at Un'Goro's Pass",
+          "target_x": 184,
+          "target_y": 52
+        },
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "radius": 8,
+          "count": 1,
+          "label": "Look at what's piled up by the Listening Posts",
+          "target_x": 169,
+          "target_y": 120
+        },
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "radius": 8,
+          "count": 1,
+          "label": "See which way the Broken Column's leaning",
+          "target_x": 35,
+          "target_y": 41
+        }
+      ],
+      "accept_text": "Tell me what you saw, and not what you think it means. I'll do that part.",
+      "turn_in_text": "Lamp's lit, pile's bigger, and the column's moved. I'll be on the wall. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_taxman",
+      "title": "Wanted: Tax Collector",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A long list of names, each one crossed out: that's Fatima, that's Grey Ears, that's the one who bit my uncle. They were all good camels, or at any rate they were mine. The hyena who had them lives in the Dry Wash, and we call him the Tax Collector, and it's due again on Thursday. I'm not paying this month. Signed, Ghali ag Hamma, First Well.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Tax Collector",
+          "count": 1,
+          "zone": "salt_road",
+          "label": "Kill the Tax Collector in the Dry Wash"
+        }
+      ],
+      "accept_text": "Bring some friends, and leave the camels at home. He can smell a camel in your clothes.",
+      "turn_in_text": "Thursday's been and gone, and there are still eleven of them, and one of them's asleep on my foot. The big pouch is under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_sr_wake_the_neighbours",
+      "title": "The Column's Neighbours",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "In thick charcoal, by somebody who doesn't often write: I go and bow to that column every new moon, and I've done it for thirty years. This time I couldn't get near. The stone ones are up and walking in a ring. The vipers have come in under them for the shade, and the hyenas have come in for the vipers. The scorpids just like company. Signed, Hanu Stillhorn, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Column Watcher",
+          "count": 4,
+          "zone": "salt_road",
+          "label": "Column Watchers in their ring"
+        },
+        {
+          "type": "kill",
+          "target": "Road Viper",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Road Vipers in the shade"
+        },
+        {
+          "type": "kill",
+          "target": "Dry Wash Hyena",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Dry Wash Hyenas near the column"
+        },
+        {
+          "type": "kill",
+          "target": "Saltback Scorpid",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Saltback Scorpids near the column"
+        }
+      ],
+      "accept_text": "Bow to it first. I can't tell you why, but I'd feel better about it.",
+      "turn_in_text": "I went last night, and I got all the way up to it, and it was good to see it again. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_front_step",
+      "title": "Off Our Front Step",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned up with a hatpin: I've got a customer who won't come up the hill. She says that something's at the bottom of it. I went to look, and she's right, and there's four kinds of it. There are scuttlers out here now, right on our road, and I saw one trying a hat on. That's my stock out there. Get them off the step, would you? Signed, Pesk Sunbonnet, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Post Scuttler",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Post Scuttlers"
+        },
+        {
+          "type": "kill",
+          "target": "Road Viper",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Road Vipers"
+        },
+        {
+          "type": "kill",
+          "target": "Dry Wash Hyena",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Dry Wash Hyenas"
+        },
+        {
+          "type": "kill",
+          "target": "Pan Vulture",
+          "count": 3,
+          "zone": "salt_road",
+          "label": "Pan Vultures"
+        }
+      ],
+      "accept_text": "If you find a straw hat with bite marks in the brim, that's still nine silver.",
+      "turn_in_text": "She came up, and she bought two, and one of them was the chewed one. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_shell_grit",
+      "title": "Grit for the Grindstone",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Black fingermarks all round the edge: I've given up on whetstones. The only thing out here that'll take a clean edge off a hive shell is another hive shell, ground up small and stuck on a wheel. The diggers have the hardest claws, and the pincers' aren't bad. I need a bucket of tips. Mind your fingers, because they're still sharp when they're off. Signed, Dornan Ashby, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_sr_claw_tip",
+          "count": 8,
+          "label": "Hard Claw Tips from Post Diggers and Dry Wash Pincers"
+        }
+      ],
+      "accept_text": "Snap them off at the joint. If you try to cut them, you'll owe me a knife.",
+      "turn_in_text": "I put an edge on a shovel with it, just to see, and I've shaved with it since. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sr_tea_run",
+      "title": "Hamadou Forgot the Sugar",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "salt_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written very large, with a drawing of a teapot: I've sent the boy ahead with the sugar, and I forgot to tell him where. He'll have gone to First Well, or else to the pans, or he's sitting at the bottom of the Hold because he's a sensible boy. Go to all three, please, and shout for Younes. He'll have eaten some of it. Signed, Hamadou, the Caravan.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "radius": 8,
+          "count": 1,
+          "label": "Shout for Younes at First Well",
+          "target_x": 154,
+          "target_y": 63
+        },
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "radius": 8,
+          "count": 1,
+          "label": "Shout for Younes on the White Pans",
+          "target_x": 104,
+          "target_y": 117
+        },
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "radius": 8,
+          "count": 1,
+          "label": "Shout for Younes at the Foot of the Hold",
+          "target_x": 92,
+          "target_y": 29
+        }
+      ],
+      "accept_text": "He answers faster if you say there's supper.",
+      "turn_in_text": "He was at the Foot of the Hold, asleep on the sack, and the sack was half empty. Marks are under the board, and they're sticky.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_salt_road",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_helpful",
+      "title": "Wanted: The Helpful One",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "In a steady, old-fashioned hand: there's a man on the roofs who'll carry your bags for you. He's very kind. He'll fetch you water, and he'll tell you to sit, and he won't hear of you getting up again. We've found three people sitting very neatly in a row. It isn't a man, of course. We call it the Helpful One. Signed, Zeinabou walet Attaher, the Caravan.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Helpful One",
+          "count": 1,
+          "zone": "drowned_dunes",
+          "label": "Kill the Helpful One on the Buried Town's Roofs"
+        }
+      ],
+      "accept_text": "Go in a group, and whatever it offers you, stay on your feet.",
+      "turn_in_text": "We've brought the three of them home, and they're lying with their own people. There's a big pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_dd_roofs",
+      "title": "Somebody Is Walking on My Ceiling",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Chalked onto a piece of slate: I taught in that town, so I know which roof is which. The scuttlers have got the bakery. The neighbours stand on the mayor's house and wave, and there's a watchman walking round the school as if I'd let him. The long ones step right over the lot. I'd like my town left alone, please. Signed, Moussa Diallo, the Caravan.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Roof Scuttler",
+          "count": 4,
+          "zone": "drowned_dunes",
+          "label": "Roof Scuttlers on the rooftops"
+        },
+        {
+          "type": "kill",
+          "target": "Borrowed Neighbour",
+          "count": 4,
+          "zone": "drowned_dunes",
+          "label": "Borrowed Neighbours on the rooftops"
+        },
+        {
+          "type": "kill",
+          "target": "Borrowed Watchman",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Borrowed Watchmen on the rooftops"
+        },
+        {
+          "type": "kill",
+          "target": "Dune Longleg",
+          "count": 2,
+          "zone": "drowned_dunes",
+          "label": "Dune Longlegs from the Long Dunes"
+        }
+      ],
+      "accept_text": "The bakery's roof is the weak one. Walk round the edge of it.",
+      "turn_in_text": "I sat up there for an hour, over my own classroom, and nobody waved at me. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_wind_day",
+      "title": "It's Going to Be a Brown Day",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The writing slopes, as though the page was moving: I smelled it before the sun came up. The big winds have stood up all along the east side, and the glass ones are coming in behind them, and those cut. When the wind's like this the vipers come out on the road, and the addax run straight through the tents. If someone goes out now, we might keep the tents. Signed, Bilal ag Rissa, the Caravan.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Haboob",
+          "count": 4,
+          "zone": "drowned_dunes",
+          "label": "Haboobs on the dunes"
+        },
+        {
+          "type": "kill",
+          "target": "Glass Devil",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Glass Devils from the Glass Field"
+        },
+        {
+          "type": "kill",
+          "target": "Dune Viper",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Dune Vipers on the road"
+        },
+        {
+          "type": "kill",
+          "target": "Dune Addax",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Dune Addax near the tents"
+        }
+      ],
+      "accept_text": "Put your veil on. If you haven't got one, put somebody else's on.",
+      "turn_in_text": "It turned at noon and went out over nothing at all. We lost one tent peg. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_lost_buttons",
+      "title": "Whose Is This?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A list of small things, written very carefully: a button from a blue coat, a ring that was too big for her, a whistle, a key. The things on the roofs wear our people's clothes, and they don't go through the pockets. I want whatever's in there. I'll know who each one belongs to, and if I don't, then somebody here will. Signed, Mina, the Caravan.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_dd_pocket_thing",
+          "count": 7,
+          "label": "Small Things From Pockets from Borrowed Neighbours and Borrowed Watchmen"
+        }
+      ],
+      "accept_text": "Don't sort them. Put them all in the one bag, and I'll do it at the fire tonight, with everybody.",
+      "turn_in_text": "The whistle was my brother's. The key's for a door that we'll never open, and his wife wanted it anyway. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_wells_and_song",
+      "title": "The Song's Got a Gap in It",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Set out in short lines, like verses: the song tells you where things are, so if one of them's moved, then the song's wrong. I've got three that I'm not sure of. Stand at Second Well, and see if you can still see the camp. Stand at the glass and see how wide it is. Then stand in the Long Dunes and just feel with your feet. Signed, Bilal ag Rissa, the Caravan.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "radius": 8,
+          "count": 1,
+          "label": "See whether you can see the camp from Second Well",
+          "target_x": 96,
+          "target_y": 63
+        },
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "radius": 8,
+          "count": 1,
+          "label": "See how wide the Glass Field is",
+          "target_x": 113,
+          "target_y": 108
+        },
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "radius": 8,
+          "count": 1,
+          "label": "Stand in the Long Dunes and feel with your feet",
+          "target_x": 168,
+          "target_y": 106
+        }
+      ],
+      "accept_text": "Take your boots off for the last one. You'll thank me, or you'll run.",
+      "turn_in_text": "Camp's still there, and the glass is a stride wider. I'll have to change a word. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_glasswake",
+      "title": "Wanted: Glasswake",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Silver dust in the folds of the page: I went to the Glass Field for my crosses, and it was hot. It's been cold for a year. There's a wind that goes round and round in the middle of it, and it's got a shape, and wherever it's been the sand's gone clear again. If it gets to our wells, there won't be any wells. They call it Glasswake. Signed, Mina, the Caravan.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Glasswake",
+          "count": 1,
+          "zone": "drowned_dunes",
+          "label": "Kill Glasswake in the Glass Field"
+        }
+      ],
+      "accept_text": "Get some friends together, and don't wear any silver. It's a very good way to get burned.",
+      "turn_in_text": "I put my hand flat on the glass this morning, and it was as cold as a coin. The big pouch is under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_dd_glass_and_sting",
+      "title": "Mind Your Feet",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned up with a splinter of glass: I've had nine people through here with cut feet, and none of them would tell me what they were doing. They were picking up the pretty bits, that's what. The scorpids have grown it on their backs now, and the wind's full of it, and the vipers lie in the warm patches. The addax come to lick it. Signed, Maren Holt, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glass Scorpid",
+          "count": 5,
+          "zone": "drowned_dunes",
+          "label": "Glass Scorpids on the Glass Field"
+        },
+        {
+          "type": "kill",
+          "target": "Glass Devil",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Glass Devils on the Glass Field"
+        },
+        {
+          "type": "kill",
+          "target": "Dune Viper",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Dune Vipers in the warm patches"
+        },
+        {
+          "type": "kill",
+          "target": "Dune Addax",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Dune Addax round the edges"
+        }
+      ],
+      "accept_text": "If you cut yourself, don't pull it out. Walk back on your heels and swear a lot. That does help.",
+      "turn_in_text": "Two through the door today, and they both had shoes on. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_our_houses",
+      "title": "They Step on Our Houses",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Somebody at the Hold has written this out for somebody else, and has left the words as they were: tall ones come. They put foot here, foot here, foot on my roof. The winds come also and take the door cloth. The vipers come and they're in the bed! One bed's for one. The small ones come on the roofs and shout for us to come home. This one's our home. Signed, each of us, the Quiet Mounds.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dune Longleg",
+          "count": 5,
+          "zone": "drowned_dunes",
+          "label": "Dune Longlegs near the mounds"
+        },
+        {
+          "type": "kill",
+          "target": "Haboob",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Haboobs near the mounds"
+        },
+        {
+          "type": "kill",
+          "target": "Dune Viper",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Dune Vipers in the beds"
+        },
+        {
+          "type": "kill",
+          "target": "Roof Scuttler",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Roof Scuttlers, shouting"
+        }
+      ],
+      "accept_text": "You'll do it, and it's you that said so! Mind the third house, because the door's new, and it's blue.",
+      "turn_in_text": "Nobody stepped on a house. We made a mark on the wall for you, and it's a good mark, and it's yours. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_horn_tips",
+      "title": "Pegs That Don't Bend",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written by a man leaning on a camel: a wooden peg lasts a week in this sand, and an iron one gets stolen. My grandfather used addax horn. You sharpen the end and you knock it in, and you can hang a whole market off it. There are plenty of them on the dunes, and they drop the tips when they fight each other, or when they fight you. Signed, Ghali ag Hamma, First Well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_dd_horn_tip",
+          "count": 6,
+          "label": "Addax Horn Tips from Dune Addax"
+        }
+      ],
+      "accept_text": "Not the big white one with the crown on. Leave that one for somebody with more friends.",
+      "turn_in_text": "I hung a camel saddle off one of them, and then I hung my cousin off it. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_night_round",
+      "title": "Somebody Has to Say Good Night",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "In a tea-stained scrawl: I used to walk round the whole camp of an evening and say good night to each fire. There's three places now that I can't get to on these knees. Say it at the white mounds, because they like it, and they say it back wrong. Say it at the well. And stand on the edge of the roofs, and say it there as well. You know why. Signed, Hamadou, the Caravan.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "radius": 8,
+          "count": 1,
+          "label": "Say good night at the Quiet Mounds",
+          "target_x": 40,
+          "target_y": 44
+        },
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "radius": 8,
+          "count": 1,
+          "label": "Say good night at Second Well",
+          "target_x": 96,
+          "target_y": 63
+        },
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "radius": 8,
+          "count": 1,
+          "label": "Say good night at the Buried Town's Roofs",
+          "target_x": 60,
+          "target_y": 124
+        }
+      ],
+      "accept_text": "If something answers you at the last one, then you've said it, and you can go.",
+      "turn_in_text": "I heard you from here. You've got a good voice for it. Marks are under the board, and the pot's still warm.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_lodger",
+      "title": "Wanted: The Lodger",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Very cross handwriting, with the lines ruled first: there's one tower in Tin Tamat that still sticks up out of the sand, and I used to keep the chalk in it. Something's moved in at the top. It's got six legs, and each of them's as long as the stairs, and when you knock it puts one down through the roof. We call it the Lodger. It hasn't paid. Signed, Moussa Diallo, the Caravan.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Lodger",
+          "count": 1,
+          "zone": "drowned_dunes",
+          "label": "Kill the Lodger on the Buried Town's Roofs"
+        }
+      ],
+      "accept_text": "Bring people with you, and make it come down to you. You don't want to meet it on a staircase.",
+      "turn_in_text": "The chalk was still there! There are eleven sticks, and one of them's red. There's a big pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_dd_long_way_round",
+      "title": "The Long Way Round",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written on the back of a price list: I've got salt to go west, and I'm not in a hurry, so I'll take the long way round. The long way's got longlegs on it. It's also got addax who won't move, a wind that won't stop and a scorpid under every stone. I'm eighty years old, and I'd like to be able to take my time in peace. Signed, Akli ag Moussa, the Caravan.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dune Longleg",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Dune Longlegs on the long way"
+        },
+        {
+          "type": "kill",
+          "target": "Dune Addax",
+          "count": 4,
+          "zone": "drowned_dunes",
+          "label": "Dune Addax on the long way"
+        },
+        {
+          "type": "kill",
+          "target": "Haboob",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Haboobs on the long way"
+        },
+        {
+          "type": "kill",
+          "target": "Glass Scorpid",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "Glass Scorpids under the stones"
+        }
+      ],
+      "accept_text": "There's no rush. Do it by sundown, though.",
+      "turn_in_text": "It took me nine hours, and I enjoyed all of them. Marks are under the board, and I didn't haggle about it.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_same_song",
+      "title": "Four Verses",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Copied out by a child, with the spelling corrected in red: the first verse is the snake who sleeps on the road. The second verse is the horned one, who's proud. The third verse is the man on the roof, who isn't a man. The last verse is the wind, and you have to shout that one. Teacher says that we can't go out to play until all four of them have gone in. Signed, the whole class, the Caravan.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dune Viper",
+          "count": 4,
+          "zone": "drowned_dunes",
+          "label": "The snake who sleeps on the road"
+        },
+        {
+          "type": "kill",
+          "target": "Dune Addax",
+          "count": 4,
+          "zone": "drowned_dunes",
+          "label": "The horned one, who's proud"
+        },
+        {
+          "type": "kill",
+          "target": "Borrowed Neighbour",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "The man on the roof, who isn't a man"
+        },
+        {
+          "type": "kill",
+          "target": "Haboob",
+          "count": 3,
+          "zone": "drowned_dunes",
+          "label": "The wind"
+        }
+      ],
+      "accept_text": "You have to do them in order, or it doesn't count.",
+      "turn_in_text": "We played until it was dark, and then we played some more. Your marks are under the board, and Fatima drew you a camel.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_thin_shell",
+      "title": "Drums",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a tune written out along the bottom: I play the one string, and it's lonely. I want drums. You can stretch a goatskin over nearly anything, but the best sound I've ever had was out of a shell, one of the little round ones off the rooftops. It has to be thin, and it can't be cracked. I need a set of them, all different sizes. Signed, Tahat, the Caravan.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_dd_thin_shell",
+          "count": 7,
+          "label": "Thin Round Shells from Roof Scuttlers"
+        }
+      ],
+      "accept_text": "Flick each one before you pack it. If it goes 'tock', leave it where it is.",
+      "turn_in_text": "You'll hear them tonight, and so will everybody as far as the wells. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dd_three_edges",
+      "title": "I've Run Out of Map",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drowned_dunes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A neat grid, with a coffee ring on it: I've been drawing a map of this desert, and it keeps on moving about. If I've got three fixed points, I can hang the rest off them. The mounds don't move, because their owners would be upset. The glass can't. And the town's not going anywhere. Take a sighting from each one, please. Signed, Priya Raman, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "radius": 8,
+          "count": 1,
+          "label": "Take a sighting from the Quiet Mounds",
+          "target_x": 40,
+          "target_y": 44
+        },
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "radius": 8,
+          "count": 1,
+          "label": "Take a sighting from the Glass Field",
+          "target_x": 113,
+          "target_y": 108
+        },
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "radius": 8,
+          "count": 1,
+          "label": "Take a sighting from the Buried Town's Roofs",
+          "target_x": 60,
+          "target_y": 124
+        }
+      ],
+      "accept_text": "Point at the sun, write down where your thumb is and don't look at the sun.",
+      "turn_in_text": "They line up! I've got a triangle, and I've had it framed. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_drowned_dunes",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_constable",
+      "title": "Wanted: Constable Same",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Stamped CAMP COPY, and then somebody's written underneath it: I've been arrested six times this week. The charge is walking about. He's called Constable Same, because he says 'same' when you tell him your name, and he's put two of my scouts in a house with no door. It took us an hour to get them out through the wall. I've had enough of the law. Signed, Sefa Leota, the Last Camp.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Constable Same",
+          "count": 1,
+          "zone": "hivelands",
+          "label": "Kill Constable Same on the Copied Street"
+        }
+      ],
+      "accept_text": "Go down there together. If he arrests one of you, the rest of you can object.",
+      "turn_in_text": "He's off duty for good. I've kept the badge, and it's got nothing written on it. There's a big pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_hl_throat_door",
+      "title": "In Front of the Throat",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "In a small, square, careful hand: I timed them. A shieldhead walks across the front of that hole every ninety breaths, and it never turns its head. The longlegs go up and over. The wasps go in and out like it's a market. Take enough of them off the door that somebody could get a look in, and take the scuttlers too, because they tell. Signed, Ilyra Dawnwatch, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hive Shieldhead",
+          "count": 4,
+          "zone": "hivelands",
+          "label": "Hive Shieldheads at the Throat"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Longleg",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Longlegs at the Throat"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Wasp",
+          "count": 4,
+          "zone": "hivelands",
+          "label": "Hive Wasps at the Throat"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Scuttler",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Scuttlers near the Throat"
+        }
+      ],
+      "accept_text": "It's ninety breaths. If you're puffed out, call it sixty.",
+      "turn_in_text": "My scout got close enough to see the first bend, and she says that it's warm. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_good_morning",
+      "title": "Good Morning, Good Morning",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It starts off neatly and gets worse: good morning! That's what they say. They come out, they say it, they go back in. The constables walk past and say it. The scuttlers say it from the drains, and there aren't any drains, they've just dug the holes. Even the wasps slow down in front of the well. I said it back today without thinking. You'd better hurry up. Signed, a lookout, the Last Camp.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Street Neighbour",
+          "count": 5,
+          "zone": "hivelands",
+          "label": "Street Neighbours on the Copied Street"
+        },
+        {
+          "type": "kill",
+          "target": "Street Constable",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Street Constables on the Copied Street"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Scuttler",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Scuttlers in the holes"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Wasp",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Wasps over the street"
+        }
+      ],
+      "accept_text": "Hum something while you're down there. It's hard to say good morning if you're humming.",
+      "turn_in_text": "It's afternoon now, and nobody's told me so, and it's a wonderful feeling. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_humming_seed",
+      "title": "Three of Them Hum in Tune",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a smear of amber on the corner, and the page buzzes if you hold it to your teeth: I said I'd put mine back, and I did, but I've had a thought since. If they all listen, then I could make one that listens to them. I'll need the seed crystals, and I'll need them fresh, off the spitters that water the rows, or the diggers that plant them. Signed, Hild Emberlode, the Last Camp.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_hl_fresh_seed",
+          "count": 8,
+          "label": "Fresh Crystal Seeds from Row Spitters and Hive Diggers"
+        }
+      ],
+      "accept_text": "Wrap each one up on its own, or they'll get talking.",
+      "turn_in_text": "It works, and it's very dull, because they mostly talk about digging. Marks are under the board, and they're the ones that aren't humming.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_whats_new",
+      "title": "What Have They Built Today?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Just a list, with a box next to each line: every morning I get somebody to walk round and tell me what's been added. Count the houses on that street. Count the rows of crystals. Then have a look at the black wall, and see how far down the writing's got. Don't stop at any of them for longer than it takes. Signed, Sefa Leota, the Last Camp.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "radius": 8,
+          "count": 1,
+          "label": "Count the houses on the Copied Street",
+          "target_x": 129,
+          "target_y": 61
+        },
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "radius": 8,
+          "count": 1,
+          "label": "Count the rows of crystals",
+          "target_x": 75,
+          "target_y": 34
+        },
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "radius": 8,
+          "count": 1,
+          "label": "See how far down the writing's got",
+          "target_x": 96,
+          "target_y": 107
+        }
+      ],
+      "accept_text": "If there's a house there with our tents painted on it, I want to know before breakfast.",
+      "turn_in_text": "Eight houses, one new row and four more lines. That's a slow day, and I'll take it. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_loud_one",
+      "title": "Wanted: The Loud One",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The letters have been gone over three times: I CAN'T HEAR MYSELF WRITE. It's a wasp, over by the black wall, and it only knows how to shout. It found out that people turn round when you shout hello, and now it can't stop. Two of our lot have been deaf since Monday. They call it the Loud One. I don't need to tell you which one it is. Signed, a lookout, the Last Camp.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Loud One",
+          "count": 1,
+          "zone": "hivelands",
+          "label": "Kill the Loud One at the Practice Wall"
+        }
+      ],
+      "accept_text": "Take a group, and agree on some hand signals before you go.",
+      "turn_in_text": "I can hear the fire crackling. I'd forgotten that it does that. There's a big pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_hl_weeding",
+      "title": "Weeding",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Dirt on the page, and a pressed leaf that has no business being there: I know a garden when I see one, and that's a garden. It's straight, it's watered and it's looked after, and I'd be proud of it myself. It's got to go. See to the ones with the trowels and the ones with the water. The wasps come for the flowers, only there aren't any flowers. Signed, Fenwick Lowe, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hive Digger",
+          "count": 4,
+          "zone": "hivelands",
+          "label": "Hive Diggers in the Crystal Rows"
+        },
+        {
+          "type": "kill",
+          "target": "Row Spitter",
+          "count": 4,
+          "zone": "hivelands",
+          "label": "Row Spitters in the Crystal Rows"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Wasp",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Wasps over the rows"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Scuttler",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Scuttlers between the rows"
+        }
+      ],
+      "accept_text": "Tread on the rows if you have to. It'll hurt you more than it hurts them, if you're a gardener.",
+      "turn_in_text": "I felt bad about it all evening, and then I went and talked to my tomatoes. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_the_queue",
+      "title": "The Queue",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Elegant writing from a very long time ago: they stand in front of the gate in lines. I've been told that there are more of them this week. A line's a patient thing, and I don't care to find out what they're being patient about. The shieldheads stand at the front, the diggers stand behind them, and the long ones look over the top. Thin it out for me. Signed, Thaelis Oakshade, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hive Shieldhead",
+          "count": 5,
+          "zone": "hivelands",
+          "label": "Hive Shieldheads in front of the Shut Gate"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Digger",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Diggers in the line"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Longleg",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Longlegs, looking over the top"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Scuttler",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Scuttlers at the back"
+        }
+      ],
+      "accept_text": "Start at the back. It's rude, but it's safer.",
+      "turn_in_text": "There were gaps in the line this morning, and nobody had moved up to fill them. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_street_buttons",
+      "title": "For the Costume Box",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Violet ink, and it smells of lamp oil: our weaver can tell a real coat from a copied one by the thread. The copies are sewn with resin, and it's as strong as wire. I'd like as much of it as you can pull out. It comes away in one long piece, if you find the end. The street's full of coats, and none of them need theirs. Signed, Solenne, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_hl_resin_thread",
+          "count": 7,
+          "label": "Resin Thread from Street Neighbours and Street Constables"
+        }
+      ],
+      "accept_text": "Wind it round your hand, and don't let go of the end, or it'll wind itself back.",
+      "turn_in_text": "I've sewn a tent, a boot and a very surprised hippogryph with it. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_hold_the_line",
+      "title": "Walk the Line for Me",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written with the left hand, by somebody who used to use the other one: I'd do this myself, if they'd let me past the forge. There are three spots out there where you can see the whole of their ground. One's at the Throat, and one's up in the crystals, and the last one's the gate. Stand on each. If the ground's shaking, count how long between. Signed, Grenda Scarhand, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "radius": 8,
+          "count": 1,
+          "label": "Stand at the Throat and count",
+          "target_x": 49,
+          "target_y": 70
+        },
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "radius": 8,
+          "count": 1,
+          "label": "Stand in the Crystal Rows and count",
+          "target_x": 75,
+          "target_y": 34
+        },
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "radius": 8,
+          "count": 1,
+          "label": "Stand at the Shut Gate and count",
+          "target_x": 35,
+          "target_y": 141
+        }
+      ],
+      "accept_text": "It's the short gaps that you've got to worry about.",
+      "turn_in_text": "Long gaps at all three. I had a drink on the strength of that. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_shut_door",
+      "title": "Wanted: Shut-the-Door",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "One of the Unjoined said this, and I've only written it down: there's one at the gate, and it's the oldest door. It has one thing it says. Shut the door! It says it when the door's shut. It says it to the sun. I think it was told once, and nobody told it to stop. It won't move, and it won't sleep. It should be allowed to sleep. Signed for Broken-Left, the Last Camp.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Shut-the-Door",
+          "count": 1,
+          "zone": "hivelands",
+          "label": "Kill Shut-the-Door at the Shut Gate"
+        }
+      ],
+      "accept_text": "Many of you should go. It is a very good door.",
+      "turn_in_text": "It's quiet now at the gate. I said to it, well done, you can stop now. I don't know if it heard. There's a big pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_hl_wall_watch",
+      "title": "Keep It Off the Bottom Line",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Ink everywhere: I've nearly got the whole wall copied out. There's one corner that I can't get to. The scuttlers are up and down it all day with the chalk, the spitters keep wetting it, and the wasps hang there like they're reading. If you could keep them busy for an hour, I could finish. It's for science, and it's also for me. Signed, Lorien Vael'tar, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hive Scuttler",
+          "count": 5,
+          "zone": "hivelands",
+          "label": "Hive Scuttlers at the Practice Wall"
+        },
+        {
+          "type": "kill",
+          "target": "Row Spitter",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Row Spitters at the Practice Wall"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Wasp",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Wasps at the Practice Wall"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Digger",
+          "count": 2,
+          "zone": "hivelands",
+          "label": "Hive Diggers nearby"
+        }
+      ],
+      "accept_text": "An hour would be marvellous. I'd settle for ten minutes and a stool.",
+      "turn_in_text": "I've got it all, and I was right about the bottom line, and I rather wish that I hadn't been. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_one_of_each",
+      "title": "One of Each, and Then Some",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A page of drawings, each with a number beside it: I'm painting the whole set for the wall at the Hold, so that people know what they're looking at. It'd help if they kept still. I've done the shieldhead from memory, and I've made him look like my father. Bring me word of how they fall and which way the legs go. Signed, one of the clerks, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hive Shieldhead",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Shieldheads"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Longleg",
+          "count": 4,
+          "zone": "hivelands",
+          "label": "Hive Longlegs"
+        },
+        {
+          "type": "kill",
+          "target": "Row Spitter",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Row Spitters"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Wasp",
+          "count": 3,
+          "zone": "hivelands",
+          "label": "Hive Wasps"
+        },
+        {
+          "type": "kill",
+          "target": "Street Constable",
+          "count": 2,
+          "zone": "hivelands",
+          "label": "Street Constables"
+        }
+      ],
+      "accept_text": "Which way do the knees go? Nobody ever remembers the knees.",
+      "turn_in_text": "They go backwards! I'd got them all wrong. The painting's up, and my father's still in it. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_bronze_edges",
+      "title": "The Bronze Bits",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The nail's been driven in with something heavier than a hammer: every one of those shields has got a rim on it, and it's metal. It isn't worked, it's grown. I've been at a forge for fifty years, and I've never seen a bug grow a bronze edge. I want to melt some down and see what's in it. Take it off the shieldheads. The diggers have a bit on the claw as well. Signed, Rurik Sunpeel, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_hl_bronze_rim",
+          "count": 6,
+          "label": "Grown Bronze Rims from Hive Shieldheads and Hive Diggers"
+        }
+      ],
+      "accept_text": "It'll come off with a chisel. If it won't come off with a chisel, use my bigger chisel.",
+      "turn_in_text": "It's a third copper and a third tin, and the last third isn't on my chart. Marks are under the board, and my nose has come off again.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hl_listen_twice",
+      "title": "Lesson Three",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written in chalk, on a slate with a string through it: lesson one's hello, and lesson two's a question. I've been waiting to see what it does for lesson three. Go and stand somewhere that it's been practising. Try the street, then the wall, and then the hole itself. If it asks you why, come back at once. That's the big one. Signed, Ngaio Tamihana, Cenarion Hold.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "radius": 8,
+          "count": 1,
+          "label": "Listen on the Copied Street",
+          "target_x": 129,
+          "target_y": 61
+        },
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "radius": 8,
+          "count": 1,
+          "label": "Listen at the Practice Wall",
+          "target_x": 96,
+          "target_y": 107
+        },
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "radius": 8,
+          "count": 1,
+          "label": "Listen at the Throat",
+          "target_x": 49,
+          "target_y": 70
+        }
+      ],
+      "accept_text": "You don't have to answer it. A good teacher waits.",
+      "turn_in_text": "It said 'when', and then it said 'when' again. That's not why, but it's close. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "the_hivelands",
         "set": 2,
         "slot": 4,
         "group": false,
@@ -25357,24 +27358,53 @@
       }
     },
     {
-      "quest_id": "cbc_blacksmithing_m60_spx_weaponsmith_main_hand_60_9",
-      "title": "Wanted, by Nightfall: Anvilheart Mace",
+      "quest_id": "cbc_blacksmithing_spx_weaponsmith_main_hand_45_0",
+      "title": "Wanted, by Nightfall: Keenedge Longsword",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A hurried notice from the Bulwark's armourer: 2 Anvilheart Mace, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
+      "description": "A hurried notice from the Bulwark's armourer: 2 Keenedge Longsword, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Keenedge Longsword",
+          "count": 2,
+          "label": "Keenedge Longsword (Blacksmithing)"
+        }
+      ],
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes blacksmithing at 225.",
+      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "craft",
+        "trade": "blacksmithing",
+        "band": "high",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbc_blacksmithing_m60_spx_weaponsmith_main_hand_60_9",
+      "title": "For the Front: Anvilheart Mace",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Cinderwharf's harbour smith, in a firm hand: 3 Anvilheart Mace for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
           "target": "gear:Anvilheart Mace",
-          "count": 2,
+          "count": 3,
           "label": "Anvilheart Mace (Blacksmithing)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes blacksmithing at 320.",
-      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
+      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -25393,7 +27423,7 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by Cinderwharf's harbour smith, in a firm hand: 3 Frostforged Girdle for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
+      "description": "Pinned by Forgemaster Garrun of Onyxhollow, in a firm hand: 3 Frostforged Girdle for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
@@ -25403,35 +27433,6 @@
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes blacksmithing at 310.",
-      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "craft",
-        "trade": "blacksmithing",
-        "band": "high",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbc_blacksmithing_m60_frostforged_warmace",
-      "title": "For the Front: Frostforged Warmace",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Pinned by Forgemaster Garrun of Onyxhollow, in a firm hand: 3 Frostforged Warmace for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "gear:Frostforged Warmace",
-          "count": 3,
-          "label": "Frostforged Warmace (Blacksmithing)"
-        }
-      ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes blacksmithing at 318.",
       "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -25445,25 +27446,25 @@
     },
     {
       "quest_id": "cbc_blacksmithing_pair_high",
-      "title": "A Double Order from Coralforged Helm",
+      "title": "A Double Order from Frostforged Warmace",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Bulwark's armourer, who clearly ran out of patience with the last crafter: 3 Coralforged Helm, and 2 Deepfire Greatsword besides. They want both halves of the order in one delivery, not in dribs and drabs. It's twice the work, and the board pays for it. Bring the lot to any board.",
+      "description": "Posted by the Bulwark's armourer, who clearly ran out of patience with the last crafter: 3 Frostforged Warmace, and 2 Coralforged Helm besides. They want both halves of the order in one delivery, not in dribs and drabs. It's twice the work, and the board pays for it. Bring the lot to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "gear:Coralforged Helm",
+          "target": "gear:Frostforged Warmace",
           "count": 3,
-          "label": "Coralforged Helm (Blacksmithing)"
+          "label": "Frostforged Warmace (Blacksmithing)"
         },
         {
           "type": "fetch",
-          "target": "gear:Deepfire Greatsword",
+          "target": "gear:Coralforged Helm",
           "count": 2,
-          "label": "Deepfire Greatsword (Blacksmithing)"
+          "label": "Coralforged Helm (Blacksmithing)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it.",
@@ -26385,23 +28386,23 @@
       }
     },
     {
-      "quest_id": "cbc_alchemy_spc_transmute_truesilver",
-      "title": "A Standing Order: Transmute: Dark Iron to Truesilver",
+      "quest_id": "cbc_alchemy_spc_transmute_elementium",
+      "title": "A Standing Order: Transmute: Elementium",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by a Deadwind liquidator: they need 6 Transmute: Dark Iron to Truesilver, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "Posted by a Deadwind liquidator: they need 6 Transmute: Elementium, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:bar_truesilver",
+          "target": "mat:bar_elementium",
           "count": 6,
-          "label": "Transmute: Dark Iron to Truesilver (Alchemy)"
+          "label": "Transmute: Elementium (Alchemy)"
         }
       ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes alchemy at 230.",
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes alchemy at 320.",
       "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -26414,23 +28415,23 @@
       }
     },
     {
-      "quest_id": "cbc_alchemy_spc_flask_distilled_might",
-      "title": "For the Front: Flask of Distilled Might",
+      "quest_id": "cbc_alchemy_spc_elixir_striking_serpent",
+      "title": "For the Front: Elixir of the Striking Serpent",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by a Deadwind liquidator, in a firm hand: 6 Flask of Distilled Might for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
+      "description": "Pinned by a Deadwind liquidator, in a firm hand: 6 Elixir of the Striking Serpent for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "con:spc_flask_distilled_might",
+          "target": "con:spc_elixir_striking_serpent",
           "count": 6,
-          "label": "Flask of Distilled Might (Alchemy)"
+          "label": "Elixir of the Striking Serpent (Alchemy)"
         }
       ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes alchemy at 320.",
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes alchemy at 235.",
       "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -26472,23 +28473,23 @@
       }
     },
     {
-      "quest_id": "cbc_alchemy_alch_x16r_calm_50",
-      "title": "Wanted, by Nightfall: Superior Draught of Calm",
+      "quest_id": "cbc_alchemy_alch_x16r_flask_x16_wilds",
+      "title": "Wanted, by Nightfall: Flask of the Wilds",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A hurried notice from a Deadwind liquidator: 5 Superior Draught of Calm, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
+      "description": "A hurried notice from a Deadwind liquidator: 5 Flask of the Wilds, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "con:alch_x16_calm_50",
+          "target": "con:flask_x16_wilds",
           "count": 5,
-          "label": "Superior Draught of Calm (Alchemy)"
+          "label": "Flask of the Wilds (Alchemy)"
         }
       ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes alchemy at 245.",
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes alchemy at 290.",
       "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -27472,23 +29473,23 @@
     },
     {
       "quest_id": "cbc_jewelcrafting_jc_cut_teardrop_eclipse_garnet",
-      "title": "Wanted, by Nightfall: Teardrop Eclipse Garnet",
+      "title": "For the Front: Teardrop Eclipse Garnet",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A hurried notice from the Sunreach Conclave: 3 Teardrop Eclipse Garnet, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
+      "description": "Pinned by an Aurelion gem-cutter, in a firm hand: 6 Teardrop Eclipse Garnet for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
           "target": "mat:cut_teardrop_eclipse_garnet",
-          "count": 3,
+          "count": 6,
           "label": "Teardrop Eclipse Garnet (Jewelcrafting)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 318.",
-      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
+      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -27501,23 +29502,23 @@
     },
     {
       "quest_id": "cbc_jewelcrafting_m60_spx_goldsmith_ring_60_6",
-      "title": "For the Front: Goldsmith's Signet of Oaths",
+      "title": "A Standing Order: Goldsmith's Signet of Oaths",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by an Aurelion gem-cutter, in a firm hand: 3 Goldsmith's Signet of Oaths for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
+      "description": "Posted by the Sunreach Conclave: they need 4 Goldsmith's Signet of Oaths, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
       "objectives": [
         {
           "type": "fetch",
           "target": "gear:Goldsmith's Signet of Oaths",
-          "count": 3,
+          "count": 4,
           "label": "Goldsmith's Signet of Oaths (Jewelcrafting)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 320.",
-      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
+      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -27536,7 +29537,7 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by an Aurelion gem-cutter: they need 2 Red Coral Band, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "Posted by the Sunreach Conclave: they need 2 Red Coral Band, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
       "objectives": [
         {
           "type": "fetch",
@@ -27546,7 +29547,7 @@
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 315.",
-      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
+      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -27559,13 +29560,13 @@
     },
     {
       "quest_id": "cbc_jewelcrafting_sea_cut_abalone_inlay",
-      "title": "A Standing Order: Abalone Inlay",
+      "title": "Wanted, by Nightfall: Abalone Inlay",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by a Booty Bay fence with good taste: they need 3 Abalone Inlay, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "A hurried notice from an Aurelion gem-cutter: 3 Abalone Inlay, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
       "objectives": [
         {
           "type": "fetch",
@@ -27575,7 +29576,7 @@
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 305.",
-      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
+      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -27588,23 +29589,23 @@
     },
     {
       "quest_id": "cbc_jewelcrafting_jc_ring_thorium_str_physical",
-      "title": "A Standing Order: Heartsblood Garnet Signet",
+      "title": "For the Front: Heartsblood Garnet Signet",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Sunreach Conclave: they need 3 Heartsblood Garnet Signet, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "Pinned by an Aurelion gem-cutter, in a firm hand: 2 Heartsblood Garnet Signet for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
           "target": "gear:Heartsblood Garnet Signet",
-          "count": 3,
+          "count": 2,
           "label": "Heartsblood Garnet Signet (Jewelcrafting)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 275.",
-      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
+      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -27623,23 +29624,23 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A long notice from a Booty Bay fence with good taste: they're kitting out a new post, and they need 6 Gleaming Sunscar Topaz and 3 Teardrop Black Diamond before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
+      "description": "A long notice from an Aurelion gem-cutter: they're kitting out a new post, and they need 3 Gleaming Sunscar Topaz and 6 Bright Eclipse Garnet before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
       "objectives": [
         {
           "type": "fetch",
           "target": "mat:cut_gleaming_sunscar_topaz",
-          "count": 6,
+          "count": 3,
           "label": "Gleaming Sunscar Topaz (Jewelcrafting)"
         },
         {
           "type": "fetch",
-          "target": "mat:cut_teardrop_black_diamond",
-          "count": 3,
-          "label": "Teardrop Black Diamond (Jewelcrafting)"
+          "target": "mat:cut_bright_eclipse_garnet",
+          "count": 6,
+          "label": "Bright Eclipse Garnet (Jewelcrafting)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it.",
-      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
+      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
       "repeatable": true,
       "reward_gold": 19200,
       "reward_exp": 0,
@@ -27652,48 +29653,19 @@
       }
     },
     {
-      "quest_id": "cbc_enchanting_ench_gloves_lesser_strength",
-      "title": "Wanted, by Nightfall: Enchant Gloves: Lesser Strength",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "A hurried notice from an Aurelion scholar house: 8 Enchant Gloves: Lesser Strength, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "mat:enchant_gloves_lesser_strength",
-          "count": 8,
-          "label": "Enchant Gloves: Lesser Strength (Enchanting)"
-        }
-      ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes enchanting at 35.",
-      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "craft",
-        "trade": "enchanting",
-        "band": "low",
-        "marks": 3
-      }
-    },
-    {
       "quest_id": "cbc_enchanting_ench_weapon_lesser_spirit",
-      "title": "For the Front: Enchant Weapon: Lesser Spirit",
+      "title": "Wanted, by Nightfall: Enchant Weapon: Lesser Spirit",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Sunreach Conclave's arcanists, in a firm hand: 6 Enchant Weapon: Lesser Spirit for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
+      "description": "A hurried notice from the Sunreach Conclave's arcanists: 8 Enchant Weapon: Lesser Spirit, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
       "objectives": [
         {
           "type": "fetch",
           "target": "mat:enchant_weapon_lesser_spirit",
-          "count": 6,
+          "count": 8,
           "label": "Enchant Weapon: Lesser Spirit (Enchanting)"
         }
       ],
@@ -27711,13 +29683,13 @@
     },
     {
       "quest_id": "cbc_enchanting_ench_shield_lesser_blocking",
-      "title": "A Standing Order: Enchant Shield: Lesser Blocking",
+      "title": "For the Front: Enchant Shield: Lesser Blocking",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Sunreach Conclave's arcanists: they need 6 Enchant Shield: Lesser Blocking, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "Pinned by the Sunreach Conclave's arcanists, in a firm hand: 6 Enchant Shield: Lesser Blocking for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
@@ -27727,64 +29699,6 @@
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes enchanting at 91.",
-      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "craft",
-        "trade": "enchanting",
-        "band": "low",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbc_enchanting_ench_off_hand_spirit",
-      "title": "A Standing Order: Enchant Off-Hand: Spirit",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Posted by the Sunreach Conclave's arcanists: they need 6 Enchant Off-Hand: Spirit, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "mat:enchant_off_hand_spirit",
-          "count": 6,
-          "label": "Enchant Off-Hand: Spirit (Enchanting)"
-        }
-      ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes enchanting at 121.",
-      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "craft",
-        "trade": "enchanting",
-        "band": "low",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbc_enchanting_ench_off_hand_spell_power",
-      "title": "For the Front: Enchant Off-Hand: Spell Power",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Pinned by the Sunreach Conclave's arcanists, in a firm hand: 6 Enchant Off-Hand: Spell Power for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "mat:enchant_off_hand_spell_power",
-          "count": 6,
-          "label": "Enchant Off-Hand: Spell Power (Enchanting)"
-        }
-      ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes enchanting at 123.",
       "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -27797,26 +29711,113 @@
       }
     },
     {
-      "quest_id": "cbc_enchanting_pair_low",
-      "title": "A Double Order from Enchant Gloves: Lesser Agility",
+      "quest_id": "cbc_enchanting_ench_off_hand_spirit",
+      "title": "Wanted, by Nightfall: Enchant Off-Hand: Spirit",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by an Aurelion scholar house, who clearly ran out of patience with the last crafter: 8 Enchant Gloves: Lesser Agility, and 8 Enchant Off-Hand: Intellect besides. They want both halves of the order in one delivery, not in dribs and drabs. It's twice the work, and the board pays for it. Bring the lot to any board.",
+      "description": "A hurried notice from the Sunreach Conclave's arcanists: 6 Enchant Off-Hand: Spirit, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:enchant_off_hand_spirit",
+          "count": 6,
+          "label": "Enchant Off-Hand: Spirit (Enchanting)"
+        }
+      ],
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes enchanting at 121.",
+      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "craft",
+        "trade": "enchanting",
+        "band": "low",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbc_enchanting_ench_off_hand_spell_power",
+      "title": "Wanted, by Nightfall: Enchant Off-Hand: Spell Power",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A hurried notice from the Sunreach Conclave's arcanists: 6 Enchant Off-Hand: Spell Power, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:enchant_off_hand_spell_power",
+          "count": 6,
+          "label": "Enchant Off-Hand: Spell Power (Enchanting)"
+        }
+      ],
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes enchanting at 123.",
+      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "craft",
+        "trade": "enchanting",
+        "band": "low",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbc_enchanting_ench_gloves_lesser_agility",
+      "title": "A Standing Order: Enchant Gloves: Lesser Agility",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Posted by an Aurelion scholar house: they need 6 Enchant Gloves: Lesser Agility, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
       "objectives": [
         {
           "type": "fetch",
           "target": "mat:enchant_gloves_lesser_agility",
-          "count": 8,
+          "count": 6,
           "label": "Enchant Gloves: Lesser Agility (Enchanting)"
-        },
+        }
+      ],
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes enchanting at 56.",
+      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "craft",
+        "trade": "enchanting",
+        "band": "low",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbc_enchanting_pair_low",
+      "title": "A Double Order from Enchant Off-Hand: Intellect",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Posted by an Aurelion scholar house, who clearly ran out of patience with the last crafter: 8 Enchant Off-Hand: Intellect, and 8 Enchant Gloves: Lesser Strength besides. They want both halves of the order in one delivery, not in dribs and drabs. It's twice the work, and the board pays for it. Bring the lot to any board.",
+      "objectives": [
         {
           "type": "fetch",
           "target": "mat:enchant_off_hand_intellect",
           "count": 8,
           "label": "Enchant Off-Hand: Intellect (Enchanting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:enchant_gloves_lesser_strength",
+          "count": 8,
+          "label": "Enchant Gloves: Lesser Strength (Enchanting)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it.",
@@ -28557,23 +30558,23 @@
       }
     },
     {
-      "quest_id": "cbc_cooking_ugp_cook_dinosaur_steak",
-      "title": "A Standing Order: Dinosaur Steak",
+      "quest_id": "cbc_cooking_sip_cook_taguella",
+      "title": "A Standing Order: Bread From the Ashes",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by Ariden's Watch's cook tent: they need 4 Dinosaur Steak, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "Posted by Ariden's Watch's cook tent: they need 4 Bread From the Ashes, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "con:ug_meal_dinosaur_steak",
+          "target": "con:si_meal_taguella",
           "count": 4,
-          "label": "Dinosaur Steak (Cooking)"
+          "label": "Bread From the Ashes (Cooking)"
         }
       ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 262.",
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 280.",
       "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -28673,23 +30674,23 @@
       }
     },
     {
-      "quest_id": "cbc_cooking_cookx_duskcap_roulade",
-      "title": "Wanted, by Nightfall: Duskcap Roulade",
+      "quest_id": "cbc_cooking_fishx_lobster_stew",
+      "title": "Wanted, by Nightfall: Lobster Stew",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A hurried notice from the Bulwark's mess: 5 Duskcap Roulade, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
+      "description": "A hurried notice from the Bulwark's mess: 5 Lobster Stew, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "con:meal_cooked_duskcap_roulade",
+          "target": "con:meal_cooked_lobster_stew",
           "count": 5,
-          "label": "Duskcap Roulade (Cooking)"
+          "label": "Lobster Stew (Cooking)"
         }
       ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 258.",
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 270.",
       "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -28703,25 +30704,25 @@
     },
     {
       "quest_id": "cbc_cooking_pair_high",
-      "title": "Outfitting Order: Old Country Omelette",
+      "title": "Outfitting Order: Darklight Lily Tea",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A long notice from the Bulwark's mess: they're kitting out a new post, and they need 3 Old Country Omelette and 3 Darklight Lily Tea before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
+      "description": "A long notice from the Bulwark's mess: they're kitting out a new post, and they need 3 Darklight Lily Tea and 3 Sungrass Tea before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
       "objectives": [
-        {
-          "type": "fetch",
-          "target": "con:meal_cooked_x16_omelette_47",
-          "count": 3,
-          "label": "Old Country Omelette (Cooking)"
-        },
         {
           "type": "fetch",
           "target": "con:drink_darklight_lily_tea",
           "count": 3,
           "label": "Darklight Lily Tea (Cooking)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:drink_cooked_x16_tea_47",
+          "count": 3,
+          "label": "Sungrass Tea (Cooking)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it.",
@@ -30238,7 +32239,7 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice from Cinderwharf's harbourmaster, and it's a strange one: 3 Enchant 2H Weapon: Major Agility, 5 Bolt of Imperial Silk and 3 Elixir of the Striking Serpent. No single crafter in the world has every one of those trades, and they know it. Make what you can, buy what you can't, and bring the whole bundle in together. It pays like three orders in one, because it is.",
+      "description": "A notice from Cinderwharf's harbourmaster, and it's a strange one: 3 Enchant 2H Weapon: Major Agility, 5 Bolt of Imperial Silk and 3 Greater Panacea. No single crafter in the world has every one of those trades, and they know it. Make what you can, buy what you can't, and bring the whole bundle in together. It pays like three orders in one, because it is.",
       "objectives": [
         {
           "type": "fetch",
@@ -30254,9 +32255,9 @@
         },
         {
           "type": "fetch",
-          "target": "con:spc_elixir_striking_serpent",
+          "target": "con:spc_cure_greater_panacea",
           "count": 3,
-          "label": "Elixir of the Striking Serpent (Alchemy)"
+          "label": "Greater Panacea (Alchemy)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -30622,13 +32623,13 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Pale Watch's quartermaster: 6 Transmute: Dark Iron to Truesilver, 4 Prismatic Large Opal, 12 Sylvanite Ore and 12 Golden Sansam, raw and finished together in one delivery. They're stocking a whole outpost and they'd rather have one runner than six. The board pays well over the usual rate for it. Bring all of it to any board at once.",
+      "description": "Posted by the Pale Watch's quartermaster: 6 Transmute: Elementium, 4 Prismatic Large Opal, 12 Sylvanite Ore and 12 Golden Sansam, raw and finished together in one delivery. They're stocking a whole outpost and they'd rather have one runner than six. The board pays well over the usual rate for it. Bring all of it to any board at once.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:bar_truesilver",
+          "target": "mat:bar_elementium",
           "count": 6,
-          "label": "Transmute: Dark Iron to Truesilver (Alchemy)"
+          "label": "Transmute: Elementium (Alchemy)"
         },
         {
           "type": "fetch",
@@ -33145,6 +35146,35 @@
       }
     },
     {
+      "quest_id": "cbd_tin_tamat",
+      "title": "The Heart of Tin Tamat",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tin_tamat",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Tin Tamat has filled up again. They want The Mayor of Tin Tamat brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Mayor of Tin Tamat",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat The Mayor of Tin Tamat on a heroic run of Tin Tamat"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of Tin Tamat. Only a heroic run counts, and only The Mayor of Tin Tamat, at the end of it.",
+      "turn_in_text": "The Mayor of Tin Tamat is dead again, and Tin Tamat is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "Tin Tamat",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_drowned_palace",
       "title": "The Heart of The Drowned Palace",
       "giver_npc_id": "callboard",
@@ -33204,13 +35234,13 @@
     },
     {
       "quest_id": "cbd_dire_maul:_the_evening_before",
-      "title": "The Heart of Dire Maul: The Evening Before",
+      "title": "Heroic: Dire Maul: The Evening Before",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "dire_maul:_the_evening_before",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Dire Maul: The Evening Before has filled up again. They want Prince Tortheldrin, the Evening Before brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Prince Tortheldrin, the Evening Before has been seen at the heart of Dire Maul: The Evening Before again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -33221,7 +35251,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Dire Maul: The Evening Before. Only a heroic run counts, and only Prince Tortheldrin, the Evening Before, at the end of it.",
-      "turn_in_text": "Prince Tortheldrin, the Evening Before is dead again, and Dire Maul: The Evening Before is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Prince Tortheldrin, the Evening Before is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -33233,13 +35263,13 @@
     },
     {
       "quest_id": "cbd_ascendant_spire",
-      "title": "Heroic: The Ascendant Spire",
+      "title": "The Heart of The Ascendant Spire",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "ascendant_spire",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Exarch Lucan Thessaly has been seen at the heart of The Ascendant Spire again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Ascendant Spire has filled up again. They want Exarch Lucan Thessaly brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -33250,7 +35280,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Ascendant Spire. Only a heroic run counts, and only Exarch Lucan Thessaly, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Exarch Lucan Thessaly is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Exarch Lucan Thessaly is dead again, and The Ascendant Spire is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -33291,13 +35321,13 @@
     },
     {
       "quest_id": "cbd_coral_throne",
-      "title": "The Heart of The Coral Throne",
+      "title": "Heroic: The Coral Throne",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "coral_throne",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Coral Throne has filled up again. They want Queen Sythara brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Queen Sythara has been seen at the heart of The Coral Throne again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -33308,7 +35338,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Coral Throne. Only a heroic run counts, and only Queen Sythara, at the end of it.",
-      "turn_in_text": "Queen Sythara is dead again, and The Coral Throne is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Queen Sythara is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -33377,14 +35407,43 @@
       }
     },
     {
+      "quest_id": "cbd_hives_throat",
+      "title": "The Heart of The Hive's Throat",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hives_throat",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Hive's Throat has filled up again. They want The Throat brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Throat",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat The Throat on a heroic run of The Hive's Throat"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Hive's Throat. Only a heroic run counts, and only The Throat, at the end of it.",
+      "turn_in_text": "The Throat is dead again, and The Hive's Throat is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Hive's Throat",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_hollow_below:_the_ancient_burial_grounds",
-      "title": "Heroic: The Hollow Below: The Ancient Burial Grounds",
+      "title": "The Heart of The Hollow Below: The Ancient Burial Grounds",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "hollow_below:_the_ancient_burial_grounds",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Heart Below has been seen at the heart of The Hollow Below: The Ancient Burial Grounds again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Hollow Below: The Ancient Burial Grounds has filled up again. They want The Heart Below brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -33395,7 +35454,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Hollow Below: The Ancient Burial Grounds. Only a heroic run counts, and only The Heart Below, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Heart Below is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Heart Below is dead again, and The Hollow Below: The Ancient Burial Grounds is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -33436,13 +35495,13 @@
     },
     {
       "quest_id": "cbd_tide-spire",
-      "title": "The Heart of The Tide-Spire",
+      "title": "Heroic: The Tide-Spire",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "tide-spire",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Tide-Spire has filled up again. They want Lady Iskarra, the Queen's Hand brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Lady Iskarra, the Queen's Hand has been seen at the heart of The Tide-Spire again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -33453,7 +35512,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Tide-Spire. Only a heroic run counts, and only Lady Iskarra, the Queen's Hand, at the end of it.",
-      "turn_in_text": "Lady Iskarra, the Queen's Hand is dead again, and The Tide-Spire is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Lady Iskarra, the Queen's Hand is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
