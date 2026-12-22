@@ -2198,9 +2198,55 @@ class OverworldScreen(BaseScreen):
                         self.state_manager.current_enemies = enemies
                         self.state_manager.transition_to(GameState.COMBAT)
         
+        # THE ONES THAT WALK (world/roaming.py): a giant on this map takes its step, and may have caught you
+        if self._tick_roamers(dt, zone):
+            return
+
         # Update camera to follow player (where the player is drawn, so a slide carries the view)
         dx, dy = self._slide_pos()
         self.camera.update(dx, dy, zone.width, zone.height, self.tilemap_renderer.tile_size)
+        from world.roaming import get_roaming
+        sx, sy = get_roaming().shake()              # its steps, felt through the ground
+        self.camera.camera_x += sx
+        self.camera.camera_y += sy
+
+    @staticmethod
+    def _roamers_here(zone):
+        from world.roaming import get_roaming
+        g = get_roaming()
+        return g.here if g.zone == zone.name else ()
+
+    def _tick_roamers(self, dt, zone):
+        """Move whatever walks this map. True when it's caught you and the fight's begun."""
+        from world.roaming import data, get_roaming
+        try:
+            in_cave = self.zone_manager.is_in_cave()
+            busy = bool(self.talk or self.arg_modal or self.teleport_menu_open or self.heroic_door or self.waystone_menu
+                        or self.biome_picker or self.rest_picker or self.mount_picker or self.difficulty_open)
+            if busy:
+                return False                        # a window's open: the world waits
+            hit = get_roaming().tick(dt, None if in_cave else zone, self.zone_manager.creature_manager,
+                                     self.zone_manager.get_player_pos(), awake=self.encounters_enabled)
+        except Exception as exc:                    # noqa: BLE001 - a giant never stops the game
+            print(f"roamers: {exc}")
+            return False
+        if not hit:
+            return False
+        what, who = hit
+        if what in ("near", "seen", "lost"):
+            line = data()[who.name].get(what)
+            if line:
+                line = line.replace("{way}", who.way_from(self.zone_manager.get_player_pos()))
+                self._notify(line, (255, 170, 110) if what == "seen" else (190, 200, 190), duration=4.0)
+            return False
+        foe = get_roaming().fight(who, self.zone_manager.creature_manager)
+        if foe is None:
+            return False
+        self._release_movement_keys()
+        self.state_manager.current_enemy = foe
+        self.state_manager.current_enemies = [foe]
+        self.state_manager.transition_to(GameState.COMBAT)
+        return True
 
     def _slide_pos(self):
         """Where the player is DRAWN: part way from the last tile to this one while a step slides
@@ -2715,7 +2761,7 @@ class OverworldScreen(BaseScreen):
         try:
                     from world.market.market import bind_live as _bind_live
                     _bind_live(party=self.state_manager.get_party())       # the Pathfinder's Lantern looks in the whole party's bags
-                    self.tilemap_renderer.render_tilemap(screen, zone, player_pos, camera=self.camera, viewport_rect=self.viewport_rect, vendors=vendors_in_zone, recruits=recruits_in_zone, ambient_npcs=ambient_npcs_in_zone, cave_spawns=cave_spawn_positions, gathering_nodes=gathering_node_positions, creature_manager=self.zone_manager.creature_manager, player=player, player_facing=self.zone_manager.player_facing, quest_indicators=quest_indicators, player_draw_pos=self._slide_pos())
+                    self.tilemap_renderer.render_tilemap(screen, zone, player_pos, camera=self.camera, viewport_rect=self.viewport_rect, vendors=vendors_in_zone, recruits=recruits_in_zone, ambient_npcs=ambient_npcs_in_zone, cave_spawns=cave_spawn_positions, gathering_nodes=gathering_node_positions, creature_manager=self.zone_manager.creature_manager, player=player, player_facing=self.zone_manager.player_facing, quest_indicators=quest_indicators, player_draw_pos=self._slide_pos(), roamers=self._roamers_here(zone))
                     self._render_tracking(screen)
                     self._render_cast(screen)
         finally:

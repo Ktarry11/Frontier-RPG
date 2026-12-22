@@ -112,6 +112,8 @@ class SaveSystem:
         state["town"] = own_town().to_dict()            # your town (world/town), never a friend's you're visiting
         from world import speedruns
         state["speedruns"] = speedruns.to_dict()       # your speed run times (world/speedruns.py)
+        from world.roaming import get_roaming
+        state["roamers"] = get_roaming().to_dict()     # the giants that walk, and how long a beaten one stays away
         return state
 
     # ------------------------------------------------------------------

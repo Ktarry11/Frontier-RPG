@@ -2120,6 +2120,41 @@
       "slot": "trinket",
       "kind": "sp_proc"
     },
+    "Tooth of King Mosh": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 120
+        },
+        "name": "Bigger Than You",
+        "describe": "Use: gain 120 attack power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_use"
+    },
+    "Eye of the Duchess": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_she_s_seen_you",
+          "name": "She's Seen You",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 48
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 48 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
     "Pylon Regulator": {
       "use": {
         "is_instant": true,

@@ -97,6 +97,11 @@ ROSTER = {
                                ["Snap", "Sail Flare", "Sunblind"], RUN),
     "Run Ravasaur":           ("beast_fast", 50, 51, None, "raptor_2", "beast", "nature",
                                ["Bite", "Leaping Rake", "Venom Spur"], RUN),
+    # THE TWO THAT WALK (world/roaming.py): never a dice roll, always somewhere on the map
+    "King Mosh":              ("beast_large", 57, 57, 2.6, "ug_king_mosh", "rare", "physical",
+                               ["Crown Breaker", "Tail Across the Trees", "The King's Roar", "Old Hunger"], BASIN),
+    "The Duchess":            ("beast_large", 57, 57, 2.6, "ug_the_duchess", "rare", "physical",
+                               ["Eleven Tons of Bite", "Shake the Plain", "Pinned Underfoot", "Sixty-Six Million Years"], RUN),
     "Run Devilsaur":          ("beast_large", 51, 52, None, "ug_devilsaur", "bruiser", "physical",
                                ["Crushing Bite", "Terrifying Roar", "Shaken"], RUN),
     "Pylon Sorting Drone":    ("elemental_caster", 51, 52, None, "ug_sorting_drone", "caster", "arcane",
@@ -184,11 +189,12 @@ ROSTER = {
     "Wall-Mother Zeshk":      ("beast_large", 55, 55, 1.8, "fe_boss_deep_mother", "rare", "nature",
                                ["Zeshk's Mandibles", "Hatch", "Sealed in Resin", "Half a Hive Behind Her"], UNDER),
 }
+WALKERS = {"King Mosh", "The Duchess"}         # listed at weight 0: world/roaming.py puts them on the map
 RARES = {n for n, r in ROSTER.items() if r[3]}
 
-BASIN_OPEN = {"Ravasaur Runner": 4, "Crater Stegodon": 3, "Young Diemetradon": 3, "Bloodpetal Snapper": 2}
-RUN_OPEN = {"Run Ravasaur": 4, "Springs Diemetradon": 3, "Rookery Pterrordax": 2, "Run Devilsaur": 1}
-RIDGE_OPEN = {"Ridge Gorilla": 4, "Ridge Pterrordax": 3, "Ridge Devilsaur": 1}
+BASIN_OPEN = {"King Mosh": 0, "Ravasaur Runner": 4, "Crater Stegodon": 3, "Young Diemetradon": 3, "Bloodpetal Snapper": 2}
+RUN_OPEN = {"The Duchess": 0, "Run Ravasaur": 4, "Springs Diemetradon": 3, "Rookery Pterrordax": 2, "Run Devilsaur": 1}
+RIDGE_OPEN = {"King Mosh": 0, "Ridge Gorilla": 4, "Ridge Pterrordax": 3, "Ridge Devilsaur": 1}
 UNDER_OPEN = {"Lampless Stalker": 3, "Blind Water Crab": 3, "Pale Wood Spinner": 2}
 #: map subzone -> its table (None = safe)
 TABLES = {
@@ -233,6 +239,16 @@ BANDS = {BASIN: (48, 50), RUN: (50, 52), RIDGE: (52, 54), UNDER: (53, 55)}
 
 #: rare -> four (name, slot, suffix, (a|w, type) or None, template)
 RARE_POOLS = {
+    "King Mosh": [
+        ("Tooth of King Mosh", "trinket", "of the Assassin", None, "agi_physical"),
+        ("The King's Spined Mantle", "shoulder", "of the Ramparts", ("a", "plate"), "str_physical"),
+        ("Moshhide Moccasins", "feet", "of the Restorer", ("a", "leather"), "spi_healer"),
+        ("Staff of the Long Walk", "two_hand", "of the Pyre", ("w", "staff"), "int_caster")],
+    "The Duchess": [
+        ("Eye of the Duchess", "trinket", "of the Witchfire", None, "int_caster"),
+        ("Duchess-Bitten Greataxe", "two_hand", "of the Executioner", ("w", "axe_2h"), "str_physical"),
+        ("Great-Grandmother's Mail Leggings", "legs", "of the Longbow", ("a", "mail"), "agi_physical"),
+        ("Ring of the Last Summer", "ring", "of the Dawn", None, "spi_healer")],
     "Blackmouth": [
         ("Tar-Sealed Breastplate", "chest", "of the Unbroken", ("a", "plate"), "str_physical"),
         ("Pit-Swallowed Signet", "ring", "of the Witchfire", None, "int_caster"),
@@ -360,6 +376,8 @@ def check(rare_loot):
             named |= set(table or {})
             for n in table or {}:
                 r = ROSTER[n]
+                if n in WALKERS:
+                    continue            # above the map on purpose, and King Mosh walks two of them
                 if r[1] < lo or r[2] > hi or r[8] != zone:
                     bad.append(f"{zone} / {sz}: {n} is {r[1]}-{r[2]} and rostered to {r[8]}")
     if named != set(ROSTER):
@@ -417,6 +435,8 @@ def main():
         e = {"template": template, "level_range": [lo, hi], "is_boss": bool(mult), "ability_kit": kit_slug(name)}
         if mult:
             e["boss_multiplier"] = mult
+        if name in WALKERS:
+            e["tune"] = {"health": 2.0, "damage": 6.5}       # a party of five at 55, not one hero (21 Dec 2026)
         creatures[name] = e
     merge_json(CREATURES, "creatures", creatures, "creatures.json")
     merge_json(KITS, "kits", {kit_slug(n): D.kit(n) for n in ROSTER}, "ability_kits.json")

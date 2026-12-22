@@ -74,6 +74,24 @@ def Q(qid, title, giver, lo, hi, prefix, desc, objs, accept, done, rewards=None,
     return q
 
 
+#: scripted fights (world/quest_fights.py). Both giants at once, between the plain and the pass; nobody dies for good
+FIGHTS = {
+    "ugx_the_same_water": {
+        "zone": RUN, "at": [172, 87], "radius": 4, "level": 57, "scales": False, "tune": {"health": 0.75, "damage": 0.25},
+        "waves": [["King Mosh", "The Duchess"]],
+        "intro": ("The whole road's shaking. King Mosh has come out of the pass with his head down, and the Duchess has "
+                  "walked up off the plain to meet him, and they've both just noticed you standing in between."),
+        "between": [],
+        "won": ("King Mosh goes first, limping, back toward the Basin. The Duchess watches him all the way to the trees. "
+                "Then she looks at you for a long moment, and she turns round and walks home."),
+    },
+}
+
+
+def fight(fid, label):
+    return {"type": "fight", "target": fid, "count": 1, "label": label}
+
+
 def build():
     out = []
     A = out.append
@@ -502,6 +520,43 @@ def build():
         "She's dead, and I slept in the cave last night with the door open, the way we used to.\n\nIt doesn't tell us why the drones "
         "like them. Father always said that when you can't find the answer, you've got to write the question down properly, so I "
         "have, and I've pinned it over the stove.",
+        elite=True))
+    A(Q("ugx_the_king_is_walking", "The King Is Walking", TORWA, 54, 56, "Kingwalker's",
+        "You'll have felt him by now. The cups on Dossie's shelf start to rattle, and everybody in the Refuge stops talking "
+        "until they've finished. That's King Mosh. He walks the Basin and he walks Fire Plume Ridge, always the same way round, "
+        "and for years he let the road alone. Since the young ones hatched he's been coming right up to the gate. I don't want "
+        "him dead, and I'm not sure you could manage it. He has to be beaten once, properly, by something that lives here, and "
+        "then he'll remember where his ground stops. Take your friends and go and stand up to King Mosh.",
+        [boss("King Mosh", BASIN)],
+        "He can't follow you between the trees, because he's too wide. If it's going badly, that's the way to run.",
+        "He got up again. I watched him from the ridge, and he shook himself like a wet dog and went off the long way round.\n\n"
+        "He'll keep his distance from the gate for a while, and then one day he won't, and we'll do this again. My father had it "
+        "out with his mother, you know. It's how you live next to somebody like that.",
+        elite=True))
+    A(Q("ugx_a_spears_throw", "A Spear's Throw", KENNA, 54, 56, "Longspear's",
+        "She came by again last night. I was on watch, and the Duchess walked past the end of the tents, near enough to hit with "
+        "a spear, and I had one in my hand and I didn't throw it. The professors slept through the whole thing. In the morning "
+        "they measured the prints and cheered. She's not angry with us. I think she's working out whether we're food, and it "
+        "won't take her much longer. Doctor Balogun won't hear of killing her. So go out on the Terror Run and hurt the Duchess "
+        "badly enough that she decides we aren't worth it.",
+        [boss("The Duchess", RUN)],
+        "You'll feel her before you see her. She walks the whole plain round, and she never leaves the trail for long.",
+        "She's lying down by the creek, and she's breathing, and three of my scholars are crying about it.\n\nI told them what "
+        "you did and why. The oldest one asked me whether you were frightened. I said that I hoped so, and he wrote it down.",
+        zone=RUN, elite=True))
+    A(Q("ugx_the_same_water", "The Same Water", RENATA, 55, 56, "Both Crowns",
+        "I want you to picture something. King Mosh walks the Basin, and the Duchess walks the Terror Run, and there's one gap in "
+        "the rock between the two of them. The creek's low this month, so they've both started coming to that gap to drink. "
+        "Torwa's seen the prints cross. Neither one's ever met another animal its own size that wasn't family. When they do meet, "
+        "one of them's going to die there, and then I'll have lost either the last king of this crater or the only grown "
+        "Tyrannosaurus anybody's ever going to see. So get in between them, please, and give them both something worse to worry "
+        "about.",
+        [fight("ugx_the_same_water", "Break up the fight where the Terror Run meets the Basin")],
+        "It's the gap at the east end of the plain, where the Basin road comes through. I know what I'm asking, and I've got no "
+        "right to.",
+        "They both walked away. I had Torwa tell me twice, and then I had to go and sit with the drawers for a bit.\n\nWhen I was "
+        "a girl there was a painting on my wall of two of them fighting over something, and I used to lie there and wish I could "
+        "see it. I'd forgotten that. I think I'd like it better if somebody painted this one.",
         elite=True))
     A(Q("ugx_both", "Both", BRUNNA, 55, 55, "Runekeeper's",
         "Here it is, then. There's a judge at the top of the Hall of Sorting, and it's called the Arbiter of Kinds, and the pylons "

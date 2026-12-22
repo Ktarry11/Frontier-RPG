@@ -715,6 +715,8 @@ class CombatScreen(BaseScreen):
                                 _raid_won(_now(), party, getattr(party, "mail", None))
                     else:
                         _fights().lost(fled=bool(getattr(engine, "fled", False)))
+                from world.roaming import get_roaming
+                get_roaming().fight_over(engine.victory)     # a giant that walks: gone for a while, or back to its walk
                 wiped = not engine.victory and not getattr(engine, "fled", False) and \
                     (_coop_fight or party.is_wiped())
                 if wiped:

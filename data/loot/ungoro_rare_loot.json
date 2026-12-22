@@ -1,5 +1,150 @@
 {
   "_notes": "Un'Goro's open-world rares (48-54). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_ungoro_content.py.",
+  "King Mosh": [
+    {
+      "name": "Tooth of King Mosh",
+      "slot": "trinket",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "agility": 11
+      },
+      "secondary_stats": {
+        "hit_rating": 8,
+        "crit_chance_physical": 8
+      },
+      "stat_template": "agi_physical",
+      "item_id": "ung_tooth_of_king_mosh"
+    },
+    {
+      "name": "The King's Spined Mantle",
+      "slot": "shoulder",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "stamina": 15,
+        "strength": 11
+      },
+      "secondary_stats": {
+        "block_value": 13
+      },
+      "armor_type": "plate",
+      "armor_value": 399,
+      "stat_template": "str_physical",
+      "item_id": "ung_the_kings_spined_mantle"
+    },
+    {
+      "name": "Moshhide Moccasins",
+      "slot": "feet",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 32,
+        "mp5": 3
+      },
+      "armor_type": "leather",
+      "armor_value": 136,
+      "stat_template": "spi_healer",
+      "item_id": "ung_moshhide_moccasins"
+    },
+    {
+      "name": "Staff of the Long Walk",
+      "slot": "two_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "fire_spell_power": 59,
+        "crit_chance_spell": 22
+      },
+      "weapon_damage_min": 57,
+      "weapon_damage_max": 77,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "ung_staff_of_the_long_walk"
+    }
+  ],
+  "The Duchess": [
+    {
+      "name": "Eye of the Duchess",
+      "slot": "trinket",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 19,
+        "fire_spell_power": 19,
+        "haste": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "ung_eye_of_the_duchess"
+    },
+    {
+      "name": "Duchess-Bitten Greataxe",
+      "slot": "two_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 43
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 54,
+        "crit_chance_physical": 32
+      },
+      "weapon_damage_min": 141,
+      "weapon_damage_max": 191,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ung_duchess_bitten_greataxe"
+    },
+    {
+      "name": "Great-Grandmother's Mail Leggings",
+      "slot": "legs",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "agility": 15
+      },
+      "secondary_stats": {
+        "attack_power": 29,
+        "crit_chance_physical": 12
+      },
+      "armor_type": "mail",
+      "armor_value": 315,
+      "stat_template": "agi_physical",
+      "item_id": "ung_great_grandmothers_mail_leggings"
+    },
+    {
+      "name": "Ring of the Last Summer",
+      "slot": "ring",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "holy_spell_power": 21,
+        "healing_power": 17
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ung_ring_of_the_last_summer"
+    }
+  ],
   "Blackmouth": [
     {
       "name": "Tar-Sealed Breastplate",

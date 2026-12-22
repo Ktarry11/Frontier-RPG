@@ -240,6 +240,7 @@ def factor(monster, what):
     # a depth of the Unmapped: 1% stronger a depth, more for an elite (world/unmapped/run.dress)
     f *= float(getattr(monster, "_unmapped", None) or 1.0)
     f *= float(getattr(monster, f"_unmapped_{what}", None) or 1.0)       # Fortified, Tyrannical
+    f *= float(getattr(monster, f"_fight_{what}", None) or 1.0)          # a scripted fight's own fit (world/quest_fights.py)
     if what == "damage" and kind_of(monster) == "rare":
         f *= rare_tune(getattr(monster, "name", None))
     # Hidden places keep their own rows (qa_hidden_zones holds them to it): they are brutal on purpose, so only the

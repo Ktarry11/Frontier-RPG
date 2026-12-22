@@ -23,16 +23,18 @@
    1.6,
    1.8
   ],
-  "fights": 20
+  "fights": 16
  },
  "rares": {
   "Abbot Varenne": 1.8,
   "Antilus the Soarer": 0.85,
   "Archivist Thelun, Unlisted": 1.8,
+  "Attendant Zero": 0.72,
   "Axleback": 1.8,
   "Baron Ashbury": 1.6,
   "Berard the Forgotten": 1.3,
   "Bethor Iceshard": 1.3,
+  "Blackmouth": 0.6,
   "Bloodmaw the Alpha": 1.45,
   "Bloodtide Harpooner": 1.15,
   "Borrik the Unhoused": 0.72,
@@ -45,9 +47,12 @@
   "Captain's Ghost": 1.8,
   "Cartmaster Corin": 1.8,
   "Chief Grik": 1.8,
+  "Clinkerback": 0.5,
+  "Clutch-Lord Ssirk": 0.6,
   "Crusader Brennic": 0.72,
   "Cult Overseer Thaddeus": 1.45,
   "Deathguard Captain": 0.85,
+  "Drone Forty": 0.6,
   "Drowned Ferryman": 1.6,
   "Dustmaw the Rift-Lurker": 1.6,
   "Elder Timberling": 1.8,
@@ -65,6 +70,7 @@
   "Gorbash the Thick": 1.3,
   "Gorbuk the Shelf-King": 0.85,
   "Grimfang": 0.85,
+  "Gutterflame": 0.6,
   "Harbinger Veska": 1.15,
   "Hargol Bloodhorn": 0.85,
   "Hask'zar the Scarred": 0.85,
@@ -85,6 +91,7 @@
   "Matron Sowbelly": 0.85,
   "Meven Korgal": 0.6,
   "Mistvale Longjaw": 1.45,
+  "Moss-and-Lantern": 0.5,
   "Mother Venomweb": 0.72,
   "Murk the Bloated": 1.3,
   "Old Barnacle-Beard": 1.3,
@@ -96,12 +103,15 @@
   "Old Icehide": 1.6,
   "Old Riser": 0.72,
   "Old Seven-Point": 0.72,
+  "Old Shingleback": 0.85,
   "Old Tusk": 0.6,
   "Oldcrest": 1.8,
   "Overseer Mull": 0.85,
   "Paneater": 1.45,
   "Pathfinder Harrok": 0.85,
+  "Pebblecount": 0.6,
   "Queen Skitterwing": 0.85,
+  "Rampart": 0.72,
   "Ranger-Lord Saelith": 1.8,
   "Redrock Matriarch": 1.15,
   "Ressan the Needler": 0.72,
@@ -129,14 +139,20 @@
   "The Half-Written": 1.3,
   "The Last Kodo": 1.8,
   "The Last Tenant": 0.85,
+  "The Long Shadow": 0.5,
+  "The One That Listens": 0.5,
   "The Saltquern": 1.6,
   "The Terror of the Dale": 1.8,
   "The Thermal": 0.5,
   "The Thing in the Throat": 1.8,
   "The Tidewrack": 1.8,
+  "The Vinemother": 0.6,
+  "Two Sisters' Mother": 0.5,
+  "Uhk'loc's Heir": 0.85,
   "Ursal the Mauler": 1.6,
   "Vexa the Tunnel-Queen": 1.6,
   "Vrexx the Hornbreaker": 0.85,
+  "Wall-Mother Zeshk": 0.5,
   "Wall-Watcher Teague": 1.8,
   "Warbringer Gorrak": 0.85,
   "What Walks in the Dim": 0.6
@@ -10102,6 +10118,998 @@
      "mage_fire": [
       0.9,
       0.328
+     ]
+    }
+   }
+  },
+  "Attendant Zero": {
+   "level": 55,
+   "t": 0.72,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.188,
+      0.009
+     ],
+     "priest_holy": [
+      0.5,
+      0.383
+     ],
+     "mage_fire": [
+      0.938,
+      0.264
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.625,
+      0.096
+     ],
+     "priest_holy": [
+      0.812,
+      0.671
+     ],
+     "mage_fire": [
+      0.75,
+      0.271
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      1.0,
+      0.199
+     ],
+     "priest_holy": [
+      0.938,
+      0.749
+     ],
+     "mage_fire": [
+      1.0,
+      0.384
+     ]
+    }
+   }
+  },
+  "Blackmouth": {
+   "level": 50,
+   "t": 0.6,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.312,
+      0.023
+     ],
+     "priest_holy": [
+      0.312,
+      0.293
+     ],
+     "mage_fire": [
+      0.875,
+      0.528
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.562,
+      0.085
+     ],
+     "priest_holy": [
+      0.375,
+      0.354
+     ],
+     "mage_fire": [
+      1.0,
+      0.704
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      0.625,
+      0.11
+     ],
+     "priest_holy": [
+      0.812,
+      0.78
+     ],
+     "mage_fire": [
+      0.938,
+      0.597
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      0.875,
+      0.167
+     ],
+     "priest_holy": [
+      1.0,
+      0.918
+     ],
+     "mage_fire": [
+      1.0,
+      0.731
+     ]
+    }
+   }
+  },
+  "Clutch-Lord Ssirk": {
+   "level": 54,
+   "t": 0.6,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.062,
+      0.032
+     ],
+     "priest_holy": [
+      0.438,
+      0.438
+     ],
+     "mage_fire": [
+      1.0,
+      0.402
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.125,
+      0.042
+     ],
+     "priest_holy": [
+      0.812,
+      0.78
+     ],
+     "mage_fire": [
+      0.938,
+      0.481
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      0.5,
+      0.027
+     ],
+     "priest_holy": [
+      0.938,
+      0.876
+     ],
+     "mage_fire": [
+      0.875,
+      0.432
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      0.75,
+      0.055
+     ],
+     "priest_holy": [
+      1.0,
+      0.919
+     ],
+     "mage_fire": [
+      1.0,
+      0.658
+     ]
+    }
+   }
+  },
+  "Clinkerback": {
+   "level": 54,
+   "t": 0.5,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.0,
+      0.0
+     ],
+     "priest_holy": [
+      0.375,
+      0.337
+     ],
+     "mage_fire": [
+      0.125,
+      0.011
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.062,
+      0.0
+     ],
+     "priest_holy": [
+      0.75,
+      0.699
+     ],
+     "mage_fire": [
+      0.438,
+      0.067
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      0.5,
+      0.032
+     ],
+     "priest_holy": [
+      0.875,
+      0.845
+     ],
+     "mage_fire": [
+      0.438,
+      0.063
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      0.562,
+      0.098
+     ],
+     "priest_holy": [
+      1.0,
+      0.922
+     ],
+     "mage_fire": [
+      0.5,
+      0.141
+     ]
+    },
+    "0.5": {
+     "warrior_protection": [
+      0.938,
+      0.174
+     ],
+     "priest_holy": [
+      1.0,
+      0.919
+     ],
+     "mage_fire": [
+      0.688,
+      0.213
+     ]
+    }
+   }
+  },
+  "Drone Forty": {
+   "level": 50,
+   "t": 0.6,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.062,
+      0.0
+     ],
+     "priest_holy": [
+      0.188,
+      0.176
+     ],
+     "mage_fire": [
+      0.5,
+      0.136
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.312,
+      0.033
+     ],
+     "priest_holy": [
+      0.438,
+      0.314
+     ],
+     "mage_fire": [
+      0.875,
+      0.212
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      0.75,
+      0.155
+     ],
+     "priest_holy": [
+      0.688,
+      0.548
+     ],
+     "mage_fire": [
+      0.938,
+      0.334
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      1.0,
+      0.315
+     ],
+     "priest_holy": [
+      0.938,
+      0.801
+     ],
+     "mage_fire": [
+      1.0,
+      0.368
+     ]
+    }
+   }
+  },
+  "Gutterflame": {
+   "level": 54,
+   "t": 0.6,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.25,
+      0.018
+     ],
+     "priest_holy": [
+      0.625,
+      0.606
+     ],
+     "mage_fire": [
+      0.5,
+      0.117
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.5,
+      0.046
+     ],
+     "priest_holy": [
+      0.625,
+      0.581
+     ],
+     "mage_fire": [
+      0.625,
+      0.231
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      0.812,
+      0.123
+     ],
+     "priest_holy": [
+      1.0,
+      0.893
+     ],
+     "mage_fire": [
+      0.625,
+      0.223
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      1.0,
+      0.306
+     ],
+     "priest_holy": [
+      1.0,
+      0.945
+     ],
+     "mage_fire": [
+      0.812,
+      0.309
+     ]
+    }
+   }
+  },
+  "Old Shingleback": {
+   "level": 49,
+   "t": 0.85,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.875,
+      0.402
+     ],
+     "priest_holy": [
+      0.438,
+      0.373
+     ],
+     "mage_fire": [
+      0.812,
+      0.386
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      1.0,
+      0.434
+     ],
+     "priest_holy": [
+      0.875,
+      0.709
+     ],
+     "mage_fire": [
+      1.0,
+      0.596
+     ]
+    }
+   }
+  },
+  "Moss-and-Lantern": {
+   "level": 54,
+   "t": 0.5,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.062,
+      0.0
+     ],
+     "priest_holy": [
+      0.25,
+      0.217
+     ],
+     "mage_fire": [
+      0.875,
+      0.336
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.062,
+      0.001
+     ],
+     "priest_holy": [
+      0.875,
+      0.821
+     ],
+     "mage_fire": [
+      0.938,
+      0.414
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      0.5,
+      0.066
+     ],
+     "priest_holy": [
+      1.0,
+      0.958
+     ],
+     "mage_fire": [
+      0.938,
+      0.488
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      0.688,
+      0.154
+     ],
+     "priest_holy": [
+      1.0,
+      0.967
+     ],
+     "mage_fire": [
+      1.0,
+      0.601
+     ]
+    },
+    "0.5": {
+     "warrior_protection": [
+      0.938,
+      0.182
+     ],
+     "priest_holy": [
+      1.0,
+      0.912
+     ],
+     "mage_fire": [
+      1.0,
+      0.622
+     ]
+    }
+   }
+  },
+  "Pebblecount": {
+   "level": 52,
+   "t": 0.6,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.0,
+      0.0
+     ],
+     "priest_holy": [
+      0.5,
+      0.5
+     ],
+     "mage_fire": [
+      0.875,
+      0.421
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.312,
+      0.017
+     ],
+     "priest_holy": [
+      0.812,
+      0.777
+     ],
+     "mage_fire": [
+      0.938,
+      0.455
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      0.625,
+      0.051
+     ],
+     "priest_holy": [
+      0.938,
+      0.89
+     ],
+     "mage_fire": [
+      0.938,
+      0.555
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      0.875,
+      0.143
+     ],
+     "priest_holy": [
+      0.938,
+      0.845
+     ],
+     "mage_fire": [
+      1.0,
+      0.624
+     ]
+    }
+   }
+  },
+  "Rampart": {
+   "level": 52,
+   "t": 0.72,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      1.0,
+      0.441
+     ],
+     "priest_holy": [
+      0.562,
+      0.5
+     ],
+     "mage_fire": [
+      0.688,
+      0.299
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      1.0,
+      0.525
+     ],
+     "priest_holy": [
+      0.625,
+      0.556
+     ],
+     "mage_fire": [
+      0.938,
+      0.56
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      1.0,
+      0.637
+     ],
+     "priest_holy": [
+      0.938,
+      0.882
+     ],
+     "mage_fire": [
+      0.938,
+      0.609
+     ]
+    }
+   }
+  },
+  "The Long Shadow": {
+   "level": 52,
+   "t": 0.5,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.875,
+      0.307
+     ],
+     "priest_holy": [
+      0.0,
+      0.0
+     ],
+     "mage_fire": [
+      0.438,
+      0.094
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.812,
+      0.349
+     ],
+     "priest_holy": [
+      0.125,
+      0.125
+     ],
+     "mage_fire": [
+      0.75,
+      0.263
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      0.938,
+      0.498
+     ],
+     "priest_holy": [
+      0.125,
+      0.125
+     ],
+     "mage_fire": [
+      0.875,
+      0.351
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      1.0,
+      0.592
+     ],
+     "priest_holy": [
+      0.188,
+      0.157
+     ],
+     "mage_fire": [
+      0.875,
+      0.452
+     ]
+    },
+    "0.5": {
+     "warrior_protection": [
+      1.0,
+      0.666
+     ],
+     "priest_holy": [
+      0.5,
+      0.493
+     ],
+     "mage_fire": [
+      0.875,
+      0.608
+     ]
+    }
+   }
+  },
+  "The One That Listens": {
+   "level": 55,
+   "t": 0.5,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      1.0,
+      0.488
+     ],
+     "priest_holy": [
+      0.0,
+      0.0
+     ],
+     "mage_fire": [
+      0.5,
+      0.119
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      1.0,
+      0.562
+     ],
+     "priest_holy": [
+      0.125,
+      0.124
+     ],
+     "mage_fire": [
+      0.625,
+      0.217
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      1.0,
+      0.634
+     ],
+     "priest_holy": [
+      0.312,
+      0.303
+     ],
+     "mage_fire": [
+      0.625,
+      0.248
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      1.0,
+      0.704
+     ],
+     "priest_holy": [
+      0.375,
+      0.343
+     ],
+     "mage_fire": [
+      0.688,
+      0.29
+     ]
+    },
+    "0.5": {
+     "warrior_protection": [
+      1.0,
+      0.76
+     ],
+     "priest_holy": [
+      0.562,
+      0.513
+     ],
+     "mage_fire": [
+      1.0,
+      0.68
+     ]
+    }
+   }
+  },
+  "The Vinemother": {
+   "level": 50,
+   "t": 0.6,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.125,
+      0.054
+     ],
+     "priest_holy": [
+      0.312,
+      0.307
+     ],
+     "mage_fire": [
+      0.812,
+      0.328
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.188,
+      0.003
+     ],
+     "priest_holy": [
+      0.562,
+      0.531
+     ],
+     "mage_fire": [
+      0.875,
+      0.329
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      0.375,
+      0.03
+     ],
+     "priest_holy": [
+      0.812,
+      0.776
+     ],
+     "mage_fire": [
+      0.938,
+      0.533
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      0.75,
+      0.107
+     ],
+     "priest_holy": [
+      0.938,
+      0.774
+     ],
+     "mage_fire": [
+      0.938,
+      0.506
+     ]
+    }
+   }
+  },
+  "Two Sisters' Mother": {
+   "level": 51,
+   "t": 0.5,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.812,
+      0.313
+     ],
+     "priest_holy": [
+      0.062,
+      0.062
+     ],
+     "mage_fire": [
+      0.5,
+      0.251
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      1.0,
+      0.457
+     ],
+     "priest_holy": [
+      0.312,
+      0.3
+     ],
+     "mage_fire": [
+      0.375,
+      0.101
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      1.0,
+      0.547
+     ],
+     "priest_holy": [
+      0.375,
+      0.28
+     ],
+     "mage_fire": [
+      0.75,
+      0.301
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      1.0,
+      0.633
+     ],
+     "priest_holy": [
+      0.188,
+      0.188
+     ],
+     "mage_fire": [
+      0.812,
+      0.361
+     ]
+    },
+    "0.5": {
+     "warrior_protection": [
+      1.0,
+      0.704
+     ],
+     "priest_holy": [
+      0.375,
+      0.367
+     ],
+     "mage_fire": [
+      0.688,
+      0.352
+     ]
+    }
+   }
+  },
+  "Uhk'loc's Heir": {
+   "level": 53,
+   "t": 0.85,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      1.0,
+      0.452
+     ],
+     "priest_holy": [
+      0.688,
+      0.587
+     ],
+     "mage_fire": [
+      0.875,
+      0.401
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      1.0,
+      0.548
+     ],
+     "priest_holy": [
+      0.875,
+      0.825
+     ],
+     "mage_fire": [
+      0.812,
+      0.42
+     ]
+    }
+   }
+  },
+  "Wall-Mother Zeshk": {
+   "level": 55,
+   "t": 0.5,
+   "tried": {
+    "1.0": {
+     "warrior_protection": [
+      0.062,
+      0.04
+     ],
+     "priest_holy": [
+      0.438,
+      0.423
+     ],
+     "mage_fire": [
+      0.812,
+      0.271
+     ]
+    },
+    "0.85": {
+     "warrior_protection": [
+      0.188,
+      0.004
+     ],
+     "priest_holy": [
+      0.875,
+      0.84
+     ],
+     "mage_fire": [
+      0.812,
+      0.344
+     ]
+    },
+    "0.72": {
+     "warrior_protection": [
+      0.312,
+      0.019
+     ],
+     "priest_holy": [
+      0.938,
+      0.878
+     ],
+     "mage_fire": [
+      0.938,
+      0.463
+     ]
+    },
+    "0.6": {
+     "warrior_protection": [
+      0.625,
+      0.094
+     ],
+     "priest_holy": [
+      1.0,
+      0.858
+     ],
+     "mage_fire": [
+      0.938,
+      0.446
+     ]
+    },
+    "0.5": {
+     "warrior_protection": [
+      0.875,
+      0.245
+     ],
+     "priest_holy": [
+      1.0,
+      0.904
+     ],
+     "mage_fire": [
+      1.0,
+      0.705
      ]
     }
    }

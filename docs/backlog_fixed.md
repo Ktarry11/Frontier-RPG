@@ -7,6 +7,16 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 21 Dec 2026 (with Un'Goro Crater)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Un'Goro was a brief | Three maps outside, one underground, Marshal's Refuge, the Hall of Sorting, the Plume's Throat, three caves, 42 quests, 7 materials and 26 recipes | the push gate; `tools/build_ungoro_all.py` runs its builders in order |
+| Nothing in the open world could walk about where you see it | `world/roaming.py`: King Mosh and the Duchess walk a loop, you feel them and see them first, they chase, and trees stop them | `tools/qa_roaming.py`, in the gate |
+| The 48 creatures of Dire Maul couldn't drop their looks | `tools/build_collection.py --write` run again | `tools/qa_town.py`, in the gate: every creature drops its look |
+| The crater's 16 rares hit a lone hero up to twice as hard as they should | Fitted with `tools/tune_rares.py`, which takes several names now | `data/balance/rare_tune.json` |
+| A crafting material could drop with nothing to make from it | The check asks | `tools/qa_dropped_materials.py`, in the gate |
+
 ## 21 Dec 2026 (with Dire Maul)
 
 | What was wrong | What fixed it | Guard |
