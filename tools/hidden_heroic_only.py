@@ -105,6 +105,8 @@ HIDDEN_HEROIC_ONLY = {
                                    "frontier"),
     "The Olgoi-Khorkhoi": ("hh_death_worm_spark", "The Death Worm's Spark", "ranged", "weapon", "wand", "precise_caster",
                            "The herders say it kills from a distance. So does this.", "skull"),
+    "What Nobody Came Back For": ("hh_lost_and_found_lantern", "Lantern Left Burning", "off_hand", "armor", None,
+                                  "nature", "Whoever lost it left it lit, so that they could find it again.", "skull"),
     # ---- frontier zones (69)
     "The Root-Father": ("hh_root_fathers_heartwood", "Root-Father's Heartwood", "main_hand", "weapon", "staff",
                         "bear_weapon", "Cut from the oldest root in the world, and it knows it.", "frontier"),

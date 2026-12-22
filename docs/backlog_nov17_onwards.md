@@ -22,9 +22,7 @@ How this file works:
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
   come, waiting on art: its own fight backdrops (`docs/dire_maul_brief.md`).
-- **Un'Goro Crater, what's left of it** (`docs/ungoro_brief.md`): a hidden zone and Easter eggs (Kyle, 21 Dec 2026:
-  "secrets can be zones, Easter eggs....not always caches").
-- **Silithus.** Nothing exists yet. The Zukk'ash Hive and the Dry Deep already hint at the silithids digging.
+- **Silithus** (55-60, three maps, two level 60 dungeons). Kyle's decisions are in, nothing's built: `docs/silithus_brief.md`.
 
 ## 2. Dungeons whose doors are already on the map
 - **Moonglade's three dungeons**: the Barrow Dens, the Dreaming Arch and the one under the lake. Their people and

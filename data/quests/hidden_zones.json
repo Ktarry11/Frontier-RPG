@@ -13194,6 +13194,301 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_lost_minding",
+      "title": "Minding the Counter",
+      "giver_npc_id": "hz_lost_winnie",
+      "zone": "lost_property",
+      "level_min": 54,
+      "level_max": 56,
+      "elite": false,
+      "description": "I'm Winnie, and I ran the lost property office at a big railway station for twenty six years. Then there was a very bright light, and I was still sitting on my stool, only my stool was here. I thought that I'd died, to be honest with you, and I thought it was a bit on the nose. The machines bring down whatever they can't find a place for, and they put a number on it, and nobody ever comes. It's no way to run an office. The Aisle Drones keep moving my shelves about, and half of the trunks have started biting. Clear me some room, and I'll get this place straight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Aisle Drone",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Hungry Trunk",
+          "count": 6
+        }
+      ],
+      "reward_exp": 5899,
+      "reward_gold": 22572,
+      "accept_text": "If a trunk's got its lid open and it's smiling at you, then it isn't a trunk any more.",
+      "turn_in_text": "That's better, I can see the floor.\n\nDo you know, in twenty six years I gave back eleven thousand umbrellas. People always looked so pleased. It was never about the umbrella.",
+      "unique_item_defs": [
+        {
+          "name": "Counter-Minder's Shawl",
+          "slot": "back",
+          "item_level": 58,
+          "rarity": "rare",
+          "required_level": 54,
+          "primary_stats": {
+            "intellect": 14,
+            "spirit": 14
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Swept-Aisle Slippers",
+          "slot": "feet",
+          "item_level": 58,
+          "rarity": "rare",
+          "required_level": 54,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "armor_type": "cloth",
+          "armor_value": 65,
+          "label": "Cloth Boots (Int/Spi/Healing)"
+        },
+        {
+          "name": "Trunk-Hide Vambraces",
+          "slot": "wrist",
+          "item_level": 58,
+          "rarity": "rare",
+          "required_level": 54,
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "armor_type": "plate",
+          "armor_value": 316,
+          "label": "Plate Bracers (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_lost_names"
+    },
+    {
+      "quest_id": "hz_lost_names",
+      "title": "In Red Thread",
+      "giver_npc_id": "hz_lost_winnie",
+      "zone": "lost_property",
+      "level_min": 55,
+      "level_max": 57,
+      "elite": false,
+      "description": "My mum sewed my name into everything I owned, down to my socks. I was so embarrassed. She said to me, one day you'll lose this, Winifred, and somebody kind will want to know who to give it to. Everything down here's got a number on it, and the machines think that's the same thing, and it isn't. I've been going through the coats, and there were names in some of them, but the Hungry Trunks have been eating the collars. Bring me whatever name tapes you can get back out of them, because I'm going to write a proper list.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "lost_name_tape",
+          "count": 6
+        }
+      ],
+      "reward_exp": 6008,
+      "reward_gold": 22990,
+      "accept_text": "They'll be at the bottom, under the teeth. I'm ever so sorry about the teeth.",
+      "turn_in_text": "Look at that one, there's a little boat sewn next to the name. Somebody sat up late over that.\n\nI've put them all in the book. It's only a list, but now if anybody does come, I can say yes, we've been expecting you.",
+      "unique_item_defs": [
+        {
+          "name": "Listkeeper's Pendant",
+          "slot": "neck",
+          "item_level": 59,
+          "rarity": "rare",
+          "required_level": 55,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "label": "Necklace (Int/Spi)"
+        },
+        {
+          "name": "Red-Thread Jerkin",
+          "slot": "chest",
+          "item_level": 59,
+          "rarity": "rare",
+          "required_level": 55,
+          "primary_stats": {
+            "agility": 23,
+            "stamina": 23
+          },
+          "armor_type": "leather",
+          "armor_value": 193,
+          "label": "Leather Chest (Agi/Sta)"
+        },
+        {
+          "name": "Name-Taped Leggings",
+          "slot": "legs",
+          "item_level": 59,
+          "rarity": "rare",
+          "required_level": 55,
+          "primary_stats": {
+            "agility": 16,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_type": "mail",
+          "armor_value": 309,
+          "label": "Mail Legs (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": "hz_lost_clerk"
+    },
+    {
+      "quest_id": "hz_lost_clerk",
+      "title": "Item Forty Thousand and Six (Elite)",
+      "giver_npc_id": "hz_lost_winnie",
+      "zone": "lost_property",
+      "level_min": 56,
+      "level_max": 58,
+      "elite": true,
+      "description": "I've had a visit from the head office, love. There's a tall one in white that works in the Last Bay, up at the top of the aisle, and he's called the Forwarding Clerk. He's been down with his stamp. He looked at my stool, and he looked at me, and he wrote something on a label, and he tied it on my wrist. It says that I'm item forty thousand and six. I've worn it all morning, and I don't mind telling you that it upset me. I'm not lost. I know exactly where I am. Go and see the Clerk for me, and mind the overdue books on your way, because they've got very sharp.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Forwarding Clerk",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Library Book, Overdue",
+          "count": 5
+        }
+      ],
+      "reward_exp": 10640,
+      "reward_gold": 42560,
+      "accept_text": "If he starts to write you a label, then don't stand there and let him finish it.",
+      "turn_in_text": "I've cut it off, and I've put it in the bin, and then I took it out of the bin and I wrote my name on the back.\n\nI'm keeping it. You should always keep one thing to remind you.",
+      "unique_item_defs": [
+        {
+          "name": "Item Forty Thousand and Six",
+          "slot": "ring",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 56,
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 15
+          },
+          "label": "Ring (Str/Sta)"
+        },
+        {
+          "name": "Clerk-Stamped Robe",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 56,
+          "primary_stats": {
+            "intellect": 20,
+            "stamina": 20
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_type": "cloth",
+          "armor_value": 98,
+          "label": "Cloth Chest (Int/Sta)"
+        },
+        {
+          "name": "Last Bay Spaulders",
+          "slot": "shoulder",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 56,
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 7
+          },
+          "armor_type": "mail",
+          "armor_value": 266,
+          "label": "Mail Shoulders (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": "hz_lost_coats"
+    },
+    {
+      "quest_id": "hz_lost_coats",
+      "title": "What Nobody Came Back For (Elite)",
+      "giver_npc_id": "hz_lost_winnie",
+      "zone": "lost_property",
+      "level_min": 56,
+      "level_max": 58,
+      "elite": true,
+      "description": "There was always one shelf at the back. Every office has got one. It's where you put the things that are never going to be collected, and you can tell which ones they are, and you put them there anyway, just in case. Well, the machines have got a whole bay like that, at the end of the long one with the statues in. Everything in it has been waiting so long that it's got up. I can hear it at night, walking about, and I think it's looking for someone. I went and stood at the end of the bay last week, and I couldn't make myself go in. Will you go and see to What Nobody Came Back For, please? Do it kindly, if there's a kind way.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "What Nobody Came Back For",
+          "count": 1
+        }
+      ],
+      "reward_exp": 10640,
+      "reward_gold": 42560,
+      "accept_text": "It'll say names while you're fighting it. I don't think it means you any harm by them.",
+      "turn_in_text": "I heard it stop. It's so quiet, isn't it?\n\nI walked down there after, and I hung them all up, every coat, with the names facing out. It took me most of the night. I'm going to stay on a while. Somebody ought to be on the counter, just in case.",
+      "unique_item_defs": [
+        {
+          "name": "Kindly Meant",
+          "slot": "main_hand",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 56,
+          "weapon_type": "dagger",
+          "primary_stats": {
+            "strength": 21,
+            "agility": 21
+          },
+          "weapon_damage_min": 104,
+          "weapon_damage_max": 141,
+          "attack_speed": 1.7,
+          "label": "Dagger (Agi/Crit)"
+        },
+        {
+          "name": "Coat-Hook Cudgel",
+          "slot": "main_hand",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 56,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 46,
+            "stamina": 46
+          },
+          "weapon_damage_min": 141,
+          "weapon_damage_max": 191,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Mace (Str/Sta)"
+        },
+        {
+          "name": "Vestments of the Long Wait",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 56,
+          "primary_stats": {
+            "intellect": 14,
+            "spirit": 14
+          },
+          "secondary_stats": {
+            "healing_power": 39,
+            "haste": 9
+          },
+          "armor_type": "cloth",
+          "armor_value": 98,
+          "label": "Cloth Chest (Int/Spi/Healing)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

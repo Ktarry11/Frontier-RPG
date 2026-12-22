@@ -55,7 +55,8 @@ stuff", "But hidden and subtle..."
   character.
 - **Our own words.** Lines are written fresh in the spirit of the thing, never quoted from it.
 - **The world's rules still hold.** No Earth objects built into the world (the Ferris wheel in Deadwind stays the only
-  one) unless Kyle says so; nothing hints at what the Integration was or who caused it.
+  one, with **Lost Property's** props the one exception, in that hidden zone only: Kyle, 21 Dec 2026) unless Kyle says so; nothing hints at what the Integration was or who caused it.
 - **Placed blind like any secret**, in one with no seller and no door yet, outside the hidden zones.
 
-The eggs so far: Tiny Tina, a goblin sapper with a brick she's very fond of (`tools/build_easter_eggs.py`).
+The eggs so far: Tiny Tina, a goblin sapper with a brick she's very fond of (`tools/build_easter_eggs.py`), and four in Un'Goro Crater
+(`tools/build_ungoro_secrets.py`).

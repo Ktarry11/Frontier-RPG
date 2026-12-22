@@ -2105,6 +2105,9 @@ def _scatter(spec, kind):
                     ok = k == SKY_CLOUD and not near(x, y, (SKY_DROP,), 2)
                 else:
                     ok = k == 0
+                if ok and spec.get("scatter_clear"):       # never on top of anything placed by hand
+                    ok = not any(abs(x - q[2]) < (h + q[4]) * 0.6 + 1 and -(q[4] + 1) < y - q[3] < h + 1
+                                 for q in spec.get("props", []))
                 if ok:
                     cands.append((x, y))
         rng.shuffle(cands)
@@ -2598,6 +2601,96 @@ SPECS["The Eight Lakes"] = dict(
         ("st_obsidian_boulder", WSP_ST, 106, 22, 3, "core"), ("st_obsidian_boulder", WSP_ST, 122, 24, 3, "core"),
         # the eighth lake: a fallen larch into the water, and the bones of what the spirit took
         ("asp_snag_standing", WSP_AS, 48, 50, 6, "core"), ("ps_bone_heap_snow", WSP_PS, 80, 64, 2, False),
+    ],
+)
+
+# ============================================================================ UN'GORO (22 Dec 2026)
+# LOST PROPERTY. The crater's machines sort everything that comes in by where it belongs. What belongs to nobody they can
+# find goes here. A new topology, THE COMB: one long aisle up the west side with straight bays running off it like the
+# teeth of a comb, every bay a different length and holding one kind of thing, because that's how a machine puts away
+# what it can't throw out. Two of the bays have been knocked through at the back, by something that wouldn't stay in its
+# own.
+LP_NV, LP_ASH, LP_SK = "assets/tiles/caelora/props/", "assets/tiles/ashenvale/props/", "assets/tiles/sky/props/"
+LP_FE, LP_AZ, LP_GO = "assets/tiles/feralas/props/", "assets/tiles/azshara/props/", "assets/tiles/goblin_shared/props/"
+LP_BL = "assets/buildings/"
+LP_EA = "assets/tiles/lost_property/props/"
+SPECS["Lost Property"] = dict(
+    slug="lost_property", scatter_clear=True, W=116, H=100, region="The Understory", seed=1141,
+    desc="A stone aisle with bays running off it, swept clean, and every bay stacked to the roof with things that somebody "
+         "must have wanted once. A good many of them never came from Azeroth. There's a number on each of them. It's very quiet.",
+    mode="canyon", shore_w=1.0, lakes=[], rivers=[], flats=[],
+    open=[(94, 14, 11, 7, 0), (100, 53, 10, 8, 0), (13, 90, 9, 7, 0)],
+    outline=[],
+    passes=[([(13, 99), (13, 10)], 9),                 # the aisle
+            ([(13, 14), (94, 14)], 11),                # wheels and hulls
+            ([(13, 34), (58, 34)], 10),                # small things
+            ([(13, 53), (100, 53)], 11),               # the likenesses
+            ([(13, 71), (74, 71)], 9),                 # lights
+            ([(13, 88), (46, 88)], 10),                # the counter
+            ([(58, 34), (66, 42), (68, 53)], 5)],      # knocked through at the back
+    rocks=[],
+    roads=[],
+    portal=(13, 97),
+    giver=("hz_lost_winnie", (36, 87)),
+    subzones=[("Lost Property", 0, 0, 116, 100), ("The Counter", 18, 80, 34, 16), ("Lights", 18, 65, 60, 13),
+              ("Small Things", 18, 28, 46, 13), ("Things That Went", 18, 6, 62, 16), ("The Last Bay", 80, 4, 30, 20),
+              ("Likenesses", 18, 46, 66, 14), ("The Long Wait", 86, 42, 28, 22)],
+    materials={"land": ("sky/ground/sk_ancient_slabs", "sky/ground/sk_ruin_rubble"),
+               "sand": ("sky/ground/kh_temple_floor_clean", None),
+               "inlay": ("sky/ground/sk_broken_inlay", None),
+               "bronze": ("sky/ground/sk_ancient_bronze", None),
+               "runes": ("sky/ground/vy_rune_platform", None),
+               "water_s": ("stonetalon/materials/st_crater_shallow", None),
+               "water_d": ("stonetalon/materials/st_crater_deep", None),
+               "rock": ("underdark/materials/ud_rock_wall", None)},
+    regions={"bronze": [(94, 14, 9, 5)], "runes": [(100, 53, 8, 6)], "inlay": [(36, 88, 9, 4), (40, 34, 14, 4)]},
+    tint=(0.92, 0.96, 1.04), dark=0.12,
+    scatter=[("lp_suitcase_wall", LP_EA, 3, "core", 7, "edge", 1142, 7), ("lp_umbrella_heap", LP_EA, 2, "core", 5, "edge", 1143, 9),
+             ("lp_shoe_heap", LP_EA, 2, "core", 5, "edge", 1144, 9), ("ash_travel_trunks", LP_ASH, 3, "core", 7, "edge", 1145, 7),
+             ("cs_trunk_stack", LP_NV, 3, "core", 6, "edge", 1146, 8), ("lp_bicycle_heap", LP_EA, 3, "core", 3, "edge", 1147, 12),
+             ("cs_scroll_crate", LP_NV, 2, "core", 6, "edge", 1148, 7), ("lp_suitcase_open", LP_EA, 2, "core", 4, "edge", 1149, 9)],
+    props=[
+        # Earth's things, here and nowhere else in the world (Kyle, 21 Dec 2026; docs/archive/lost_property_props_prompt.md)
+        ("lp_counter", LP_EA, 33, 86, 3, "core"),
+        ("lp_umbrella_rack", LP_EA, 41, 85, 2, "core"),
+        ("lp_grandfather_clock", LP_EA, 28, 85, 4, "core"),
+        ("lp_coat_rail", LP_EA, 45, 90, 3, "core"),
+        ("lp_suitcase_open", LP_EA, 26, 91, 2, "core"),
+        ("lp_street_lamp", LP_EA, 24, 68, 5, "core"),
+        ("lp_traffic_light", LP_EA, 34, 68, 4, "core"),
+        ("lp_vending_machine", LP_EA, 44, 68, 4, "core"),
+        ("lp_television", LP_EA, 54, 68, 3, "core"),
+        ("lp_street_lamp", LP_EA, 64, 68, 5, "core"),
+        ("lp_washing_machine", LP_EA, 30, 75, 3, "core"),
+        ("lp_rotary_phone", LP_EA, 50, 75, 2, "core"),
+        ("lp_phone_box", LP_EA, 72, 71, 5, "core"),
+        ("lp_suitcase_wall", LP_EA, 26, 31, 4, "core"),
+        ("lp_teddy_shelf", LP_EA, 34, 31, 3, "core"),
+        ("lp_dolls_house", LP_EA, 42, 31, 4, "core"),
+        ("lp_rocking_horse", LP_EA, 50, 31, 3, "core"),
+        ("lp_gumball", LP_EA, 56, 31, 3, "core"),
+        ("lp_shoe_heap", LP_EA, 30, 38, 3, "core"),
+        ("lp_umbrella_heap", LP_EA, 44, 38, 3, "core"),
+        ("lp_guitar_case", LP_EA, 36, 38, 2, "core"),
+        ("lp_city_bus", LP_EA, 28, 12, 8, "core"),
+        ("lp_bus_shelter", LP_EA, 38, 10, 4, "core"),
+        ("lp_taxi", LP_EA, 47, 11, 4, "core"),
+        ("lp_bicycle_heap", LP_EA, 55, 10, 3, "core"),
+        ("lp_motor_scooter", LP_EA, 61, 11, 2, "core"),
+        ("lp_bicycle", LP_EA, 34, 18, 2, "core"),
+        ("lp_shopping_trolley", LP_EA, 42, 19, 2, "core"),
+        ("lp_pram", LP_EA, 66, 18, 2, "core"),
+        ("lp_exercise_bike", LP_EA, 72, 10, 2, "core"),
+        ("stv_rowboat", STV, 70, 19, 3, "core"),
+        ("vot_broken_cart", DP, 52, 19, 3, "core"),
+        # likenesses: every statue nobody would claim, all of them facing the aisle
+        ("kh_kneeling_statue", LP_BL, 30, 50, 5, "core"), ("fe_statue_head", LP_FE, 44, 58, 3, "core"),
+        ("ash_elune_statue", LP_ASH, 52, 50, 5, "core"), ("az_noble_statue", LP_AZ, 66, 50, 4, "core"),
+        ("ab_knight_statue", LP_SK, 74, 58, 4, "core"), ("ash_elf_statue_head", LP_ASH, 84, 58, 3, "core"),
+        # the two far ends: the clerk's forwarding pile, and the bay nobody came back to
+        ("cs_salvage_pile", LP_NV, 100, 9, 4, "core"), ("lp_suitcase_wall", LP_EA, 88, 9, 4, "core"),
+        ("lp_piano", LP_EA, 94, 47, 4, "core"), ("lp_coat_rail", LP_EA, 104, 48, 3, "core"),
+        ("lp_coat_rail", LP_EA, 107, 56, 3, "core"), ("lp_rocking_horse", LP_EA, 96, 59, 2, "core"),
     ],
 )
 

@@ -14,9 +14,9 @@ Kyle, 21 Dec 2026: "Let's do dire maul, then ugoro (4 maps)". His answers the sa
 
 ## Where it stands (21 Dec 2026)
 
-Built and in the game: all four maps, Marshal's Refuge, both dungeons and the three caves, 42 quests, the materials and
-recipes, and the two giants. The Refuge has its callboard, 30 dailies and 18 residents. The
-recruits have 53 lines about it, and there are 12 hidden caches. Still to come: a hidden zone and some Easter eggs. The crater came to about 46 MB with its art, against the 40 MB it was given.
+**Finished.** All four maps, Marshal's Refuge with its board and residents, both dungeons and three caves, 42 quests and 30
+dailies, the materials and recipes, the two giants, the recruits' lines, and the secrets: 12 caches, one hidden zone (Lost
+Property) and four Easter eggs. The crater came to about 46 MB with its art, against the 40 MB it was given.
 
 ## The idea: who belongs here?
 

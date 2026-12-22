@@ -15,6 +15,7 @@ Secrets stay counts and names only here too.
 | Nothing in the open world could walk about where you see it | `world/roaming.py`: King Mosh and the Duchess walk a loop, you feel them and see them first, they chase, and trees stop them | `tools/qa_roaming.py`, in the gate |
 | The 48 creatures of Dire Maul couldn't drop their looks | `tools/build_collection.py --write` run again | `tools/qa_town.py`, in the gate: every creature drops its look |
 | The crater's 16 rares hit a lone hero up to twice as hard as they should | Fitted with `tools/tune_rares.py`, which takes several names now | `data/balance/rare_tune.json` |
+| Un'Goro's secrets were going to be caches and nothing else | One hidden zone, Lost Property (four quests, two bosses, Earth's own props from sheet LP1), four Easter eggs and 12 caches | `tools/qa_hidden_zones.py`, `tools/qa_secrets.py` |
 | The Refuge had shopkeepers and nobody living there, and no callboard | 18 residents, a board, and 30 dailies for Fire Plume Ridge and the Understory (`tools/callboard_zones_j.py`) | `tools/qa_townsfolk.py`, `tools/qa_callboard.py` |
 | Callboards moved off good spots and stayed on bad ones, some of them under a building | `tools/build_callboard.py` had its free-tile test backwards; it keeps a good spot now and stays clear of buildings | `tools/qa_npcs_clear_of_props.py` |
 | A crafting material could drop with nothing to make from it | The check asks | `tools/qa_dropped_materials.py`, in the gate |

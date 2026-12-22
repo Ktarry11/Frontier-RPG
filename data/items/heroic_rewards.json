@@ -111,6 +111,7 @@
     "The Yule Cat": "hh_yule_cat_bell",
     "The Lus of the Eighth Lake": "hh_eighth_lake_khadag",
     "The Olgoi-Khorkhoi": "hh_death_worm_spark",
+    "What Nobody Came Back For": "hh_lost_and_found_lantern",
     "The Root-Father": "hh_root_fathers_heartwood",
     "The Stone Womb": "hh_first_kraals_foalstone",
     "The Keeper of the First Page": "hh_page_before_writing",
@@ -9509,6 +9510,31 @@
       "attack_speed": 2.0,
       "block_value": 0,
       "heroic_only": "The Olgoi-Khorkhoi",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_lost_and_found_lantern": {
+      "name": "Lantern Left Burning",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 38
+      },
+      "secondary_stats": {
+        "nature_spell_power": 103
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 25300,
+      "flavor_text": "Whoever lost it left it lit, so that they could find it again.",
+      "identity": "nature",
+      "icon_id": "gear_epic_hh_lantern_left_burning",
+      "heroic_only": "What Nobody Came Back For",
       "hidden_heroic": true,
       "bound": true,
       "never_on_shelf": true
