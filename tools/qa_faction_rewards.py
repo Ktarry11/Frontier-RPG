@@ -96,16 +96,17 @@ def main():
     import build_thorium_point as TPB           # the Thorium Brotherhood (Dec 2026)
     import build_nine_banners as NB             # the Nine Banners (Dec 2026)
     import build_unclaimed_shelf as UNC         # Desolace's Unclaimed (20 Dec 2026)
+    import build_unjoined_shelf as UNJ          # Silithus's Unjoined (22 Dec 2026)
     NEW = (EVL, TPB, NB)
     # shelves of a different shape, each held to its own check: the sea's two (tools/qa_sea_factions.py) and the
     # Unbroken Horn (tools/qa_unbroken_horn.py)
     OWN_CHECK = {"deepcallers", "oaren", "unbroken_horn"}
-    QMS = {**B.QM, **PR.QM, TM.FID: TM.QM_ID, SC.FID: SC.QM, LQ.FID: LQ.QM, **MGF.QM, **FMS.QM, **HBT.QM, **AET.QM, **UNC.QM, **{m.FID: m.QM for m in NEW}}
+    QMS = {**B.QM, **PR.QM, TM.FID: TM.QM_ID, SC.FID: SC.QM, LQ.FID: LQ.QM, **MGF.QM, **FMS.QM, **HBT.QM, **AET.QM, **UNJ.QM, **UNC.QM, **{m.FID: m.QM for m in NEW}}
     REVERED = {**B.REVERED, **PR.REVERED, TM.FID: TM.REVERED, SC.FID: SC.REVERED, LQ.FID: LQ.REVERED,
-               **MGF.REVERED, **FMS.REVERED, **HBT.REVERED, **AET.REVERED, **UNC.REVERED,
+               **MGF.REVERED, **FMS.REVERED, **HBT.REVERED, **AET.REVERED, **UNJ.REVERED, **UNC.REVERED,
                 **{m.FID: m.REVERED for m in NEW}}
     EXALTED = {**B.EXALTED, **PR.EXALTED, TM.FID: TM.EXALTED, SC.FID: SC.EXALTED, LQ.FID: LQ.EXALTED,
-               **MGF.EXALTED, **FMS.EXALTED, **HBT.EXALTED, **AET.EXALTED, **UNC.EXALTED,
+               **MGF.EXALTED, **FMS.EXALTED, **HBT.EXALTED, **AET.EXALTED, **UNJ.EXALTED, **UNC.EXALTED,
                **{m.FID: m.EXALTED for m in NEW}}
     EXALTED_RECIPES = {**B.EXALTED_RECIPES, **PR.EXALTED_RECIPES, TM.FID: TM.EXALTED_RECIPES,
                        SC.FID: [r[:8] for r in SC.EXALTED_RECIPES], LQ.FID: [r[:8] for r in LQ.EXALTED_RECIPES],
@@ -114,6 +115,7 @@ def main():
                        **{f: [r[:8] for r in v] for f, v in HBT.EXALTED_RECIPES.items()},
                        **{f: [r[:8] for r in v] for f, v in AET.EXALTED_RECIPES.items()},
                        **{f: [r[:8] for r in v] for f, v in UNC.EXALTED_RECIPES.items()},
+                       **{f: [r[:8] for r in v] for f, v in UNJ.EXALTED_RECIPES.items()},
                        **{m.FID: [r[:8] for r in m.EXALTED_RECIPES] for m in NEW}}
     shelved = {fid for fid, f in fd.items() if not f.get("secret") and (f.get("rewards") or {}).get("vendor_stock")}
     check(shelved <= set(QMS) | OWN_CHECK, f"factions with a shelf this check doesn't know: {sorted(shelved - set(QMS) - OWN_CHECK)}")

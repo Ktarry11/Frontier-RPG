@@ -348,6 +348,9 @@ ZONE_BACKGROUND = {
     # --- Desolace (claude/desolace_brief.md; Kyle's BG1, 20 Dec 2026)
     # --- Silithus (docs/silithus_brief.md, 22 Dec 2026): Tanaris's backdrops, and the hive's own
     "The Salt Road": "desert",
+    "Tin Tamat": "tn_gadgetzan_ruins",
+    "The Hive's Throat": "hive",
+    "The Hive's Throat: The Hundred Mouths": "hive",
     "Cenarion Hold": "desert",
     "The White Pans": "salt_flat",
     "The Listening Posts": "hive",

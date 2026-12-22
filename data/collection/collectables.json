@@ -30244,7 +30244,9 @@
         "worn_by": [
           "Borrowed Watchman",
           "Constable Same",
-          "Street Constable"
+          "Street Constable",
+          "Tamat Watchman",
+          "The Night Watch"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30264,12 +30266,35 @@
         "sprite": "assets/creatures/si_borrowed_man.png",
         "worn_by": [
           "Borrowed Neighbour",
+          "Fair Price",
           "Street Neighbour",
-          "The Helpful One"
+          "Tamat Houseguest",
+          "Tamat Neighbour",
+          "The Helpful One",
+          "The Understudy"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_si_borrowed_man",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_boss_crystal",
+      "name": "Charm of Amberheart",
+      "kind": "form",
+      "price": 6680000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Amberheart, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_si_boss_crystal",
+        "form_name": "Amberheart",
+        "sprite": "assets/creatures/si_boss_crystal.png",
+        "worn_by": [
+          "Amberheart"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_boss_crystal",
       "needs_art": false
     },
     {
@@ -30292,6 +30317,101 @@
       "needs_art": false
     },
     {
+      "id": "form_si_boss_mayor",
+      "name": "Charm of The Mayor of Tin Tamat",
+      "kind": "form",
+      "price": 4300000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Mayor of Tin Tamat, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_si_boss_mayor",
+        "form_name": "The Mayor of Tin Tamat",
+        "sprite": "assets/creatures/si_boss_mayor.png",
+        "worn_by": [
+          "The Mayor of Tin Tamat"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_boss_mayor",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_boss_teacher",
+      "name": "Charm of The Teacher",
+      "kind": "form",
+      "price": 6840000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Teacher, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_si_boss_teacher",
+        "form_name": "The Teacher",
+        "sprite": "assets/creatures/si_boss_teacher.png",
+        "worn_by": [
+          "The Teacher"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_boss_teacher",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_boss_throat",
+      "name": "Charm of The Throat",
+      "kind": "form",
+      "price": 7470000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Throat, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_si_boss_throat",
+        "form_name": "The Throat",
+        "sprite": "assets/creatures/si_boss_throat.png",
+        "worn_by": [
+          "The Throat"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_boss_throat",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_boss_well",
+      "name": "Charm of The Thing in the Well",
+      "kind": "form",
+      "price": 7090000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Thing in the Well, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_si_boss_well",
+        "form_name": "The Thing in the Well",
+        "sprite": "assets/creatures/si_boss_well.png",
+        "worn_by": [
+          "The Thing in the Well"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_boss_well",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_caller",
+      "name": "Charm of Ninth-of-Many",
+      "kind": "form",
+      "price": 6730000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Ninth-of-Many, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_si_caller",
+        "form_name": "Ninth-of-Many",
+        "sprite": "assets/creatures/si_caller.png",
+        "worn_by": [
+          "Ninth-of-Many"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_caller",
+      "needs_art": false
+    },
+    {
       "id": "form_si_digger",
       "name": "Charm of the Post Digger",
       "kind": "form",
@@ -30303,9 +30423,11 @@
         "form_name": "Post Digger",
         "sprite": "assets/creatures/si_digger.png",
         "worn_by": [
+          "Clerk Ossik",
           "Hive Digger",
           "Post Digger",
-          "Row-Keeper Ixith"
+          "Row-Keeper Ixith",
+          "Throat Digger"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30326,7 +30448,8 @@
         "worn_by": [
           "Glass Devil",
           "Glasswake",
-          "Haboob"
+          "Haboob",
+          "Sand-Drowned Drift"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30345,9 +30468,12 @@
         "form_name": "Dune Longleg",
         "sprite": "assets/creatures/si_longleg.png",
         "worn_by": [
+          "Aunt Many-Knees",
           "Dune Longleg",
+          "Eight O'Clock",
           "Hive Longleg",
-          "The Lodger"
+          "The Lodger",
+          "Throat Longleg"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30366,9 +30492,12 @@
         "form_name": "Post Scuttler",
         "sprite": "assets/creatures/si_scuttler.png",
         "worn_by": [
+          "Floorboard Scuttler",
           "Hive Scuttler",
           "Post Scuttler",
-          "Roof Scuttler"
+          "Prize Pupil",
+          "Roof Scuttler",
+          "Word-Carrier"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30387,8 +30516,10 @@
         "form_name": "Hive Shieldhead",
         "sprite": "assets/creatures/si_shieldhead.png",
         "worn_by": [
+          "Doorkeeper Ikkat",
           "Hive Shieldhead",
-          "Shut-the-Door"
+          "Shut-the-Door",
+          "Throat Shieldhead"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30409,7 +30540,9 @@
         "worn_by": [
           "Post Spitter",
           "Row Spitter",
-          "Second Word"
+          "Second Word",
+          "Swallower Uzzit",
+          "Throat Spitter"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30451,7 +30584,9 @@
         "worn_by": [
           "Hive Wasp",
           "Post Wasp",
-          "The Loud One"
+          "The Loud One",
+          "The Low Note",
+          "Throat Wasp"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -45941,6 +46076,22 @@
       "source": "exalted:the_unclaimed"
     },
     {
+      "id": "title_exalted_the_unjoined",
+      "name": "Title: a Different One",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, a Different One. Earned at Exalted with The Unjoined.",
+      "effect": {
+        "title": "{name}, a Different One"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_exalted_the_unjoined",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_unjoined"
+    },
+    {
       "id": "title_wc_the_long_count",
       "name": "Title: of the Long Count",
       "kind": "title",
@@ -47180,6 +47331,25 @@
       "needs_art": false,
       "found_only": true,
       "source": "exalted:highbough_tribes"
+    },
+    {
+      "id": "unjoined_own_camel",
+      "name": "Reins of the Somebody's Own Camel",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A white-blanketed road camel. One of the Unjoined bought it with its own money, and then found out about presents. Sold at Exalted with The Unjoined.",
+      "effect": {
+        "mount_id": "unjoined_own_camel",
+        "mount_name": "Somebody's Own Camel",
+        "tier": 1,
+        "exalted_mount_of": "the_unjoined"
+      },
+      "icon_id": "col_reins_golden_dromedary",
+      "art": "col_unjoined_own_camel",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_unjoined"
     },
     {
       "id": "aetherian_lumen_stag",

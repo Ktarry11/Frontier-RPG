@@ -4708,6 +4708,78 @@
       "stat_bonuses": {
         "spell_power": 26
       }
+    },
+    {
+      "consumable_id": "si_elixir_first_glass",
+      "name": "Elixir of the First Glass",
+      "consumable_type": "elixir",
+      "description": "+30 Attack Power for 30 minutes. Battle elixir: one at a time. It's bitter like life.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 56,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 12125,
+      "sell_price": 430,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "attack_power": 30
+      }
+    },
+    {
+      "consumable_id": "si_elixir_second_glass",
+      "name": "Elixir of the Second Glass",
+      "consumable_type": "elixir",
+      "description": "+48 Healing Power for 30 minutes. Battle elixir: one at a time. It's sweet like love.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 58,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13000,
+      "sell_price": 440,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "healing_power": 48
+      }
+    },
+    {
+      "consumable_id": "si_elixir_third_glass",
+      "name": "Elixir of the Third Glass",
+      "consumable_type": "elixir",
+      "description": "+24 Stamina for 30 minutes. Guardian elixir: one at a time. It's gentle like the other thing.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 450,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 24
+      }
+    },
+    {
+      "consumable_id": "unj_somebody_elses_tea",
+      "name": "Tea, Nearly",
+      "consumable_type": "elixir",
+      "description": "They've watched Hamadou make it many times. There's a leaf in it, and it's hot. +26 Intellect for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 56,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9800,
+      "sell_price": 90,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "intellect": 26
+      }
     }
   ],
   "food": [
@@ -10746,6 +10818,63 @@
       "stat_bonuses": {
         "spell_power": 18,
         "spirit": 10
+      }
+    },
+    {
+      "consumable_id": "si_meal_taguella",
+      "name": "Bread From the Ashes",
+      "consumable_type": "meal",
+      "description": "Flat bread baked under hot sand, broken up in broth. Restores health over 30 seconds while you rest, and leaves you well fed (+18 Stamina, +12 Strength) for 30 minutes.",
+      "effect_value": 2000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 55,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 120,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "stamina": 18,
+        "strength": 12
+      }
+    },
+    {
+      "consumable_id": "si_meal_stuffed_dates",
+      "name": "Stuffed Dates",
+      "consumable_type": "meal",
+      "description": "One's never enough, and nine's a mistake. Restores health over 30 seconds while you rest, and leaves you well fed (+20 Spell Power, +10 Intellect) for 30 minutes.",
+      "effect_value": 2050,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 57,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 122,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "spell_power": 20,
+        "intellect": 10
+      }
+    },
+    {
+      "consumable_id": "si_meal_salt_crust_viper",
+      "name": "Viper in a Salt Crust",
+      "consumable_type": "meal",
+      "description": "You crack it open with a hammer at the table. Restores health over 30 seconds while you rest, and leaves you well fed (+16 Agility, +12 Stamina) for 30 minutes.",
+      "effect_value": 2100,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 59,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 125,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "agility": 16,
+        "stamina": 12
       }
     }
   ],

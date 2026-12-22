@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Silithus's quests (55-60): Cenarion Hold and the three outside maps. Idempotent.
+Silithus's quests (55-60): Cenarion Hold, the three outside maps and the two dungeons. Idempotent.
 
     PYTHONPATH=. python3 tools/build_silithus_quests.py
 
@@ -34,8 +34,11 @@ B.MAPS = {
     SQ.WEST: ("tools.handbuilt_silithus_west", "START", ("The Hivelands",)),
     SQ.TOWN: ("tools.handbuilt_cenarion_hold", "START", None),
     SQ.RIDGE: ("tools.handbuilt_ungoro_ridge", "START", ("Fire Plume Ridge",)),
+    SQ.TAMAT: (None, None, ("The Drowned Dunes", "Tin Tamat")),
+    SQ.THROAT: (None, None, ("The Hivelands", "The Hive's Throat")),
+    SQ.MOUTHS: (None, None, ("The Hivelands", "The Hive's Throat: The Hundred Mouths")),
 }
-B.CAVES = set()
+B.CAVES = {SQ.TAMAT, SQ.THROAT, SQ.MOUTHS}
 
 #: the Unjoined's own lines, which are broken on purpose (Kyle, 22 Dec 2026: "Like a bug trying")
 _voice = B.voice_problems

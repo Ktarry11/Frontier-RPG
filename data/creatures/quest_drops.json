@@ -11945,6 +11945,433 @@
         "callboard": true
       }
     ],
+    "Hungry Trunk": [
+      {
+        "item_id": "lost_name_tape",
+        "name": "Sewn-In Name Tape",
+        "category": "quest",
+        "description": "A strip of cloth out of somebody's collar, with a name on it in red thread. The stitches are very small and very neat.",
+        "chance": 0.75
+      }
+    ],
+    "Pan Vulture": [
+      {
+        "item_id": "siq_vulture_plume",
+        "name": "Vulture Plume",
+        "category": "quest",
+        "description": "A long grey-brown feather with a curl at the end. It smells of lunch, and it wasn't a nice lunch.",
+        "chance": 0.75
+      }
+    ],
+    "Road Viper": [
+      {
+        "item_id": "siq_viper_gland",
+        "name": "Road Viper Gland",
+        "category": "quest",
+        "description": "A little gold sac about the size of a grape. Keep it upright, and don't think about grapes.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "si_viper_skin",
+        "name": "Dune Viper Skin",
+        "category": "material",
+        "chance": 0.42,
+        "description": "A long dry skin the colour of the road. It still tries to coil up when you put it down.",
+        "icon_id": "si_viper_skin",
+        "rarity": "uncommon",
+        "sell_price": 540
+      }
+    ],
+    "Post Spitter": [
+      {
+        "item_id": "siq_amber_sac",
+        "name": "Amber Voice-Sac",
+        "category": "quest",
+        "description": "A soft amber bag from under a spitter's jaw. If you squeeze it, it says half of a word.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "si_silithid_amber",
+        "name": "Silithid Amber",
+        "category": "material",
+        "chance": 0.42,
+        "description": "A lump of the hive's amber. Hold it to your ear and there's somebody a long way off saying half of something.",
+        "icon_id": "si_silithid_amber",
+        "rarity": "uncommon",
+        "sell_price": 520
+      }
+    ],
+    "Glass Scorpid": [
+      {
+        "item_id": "siq_clear_glass",
+        "name": "Shard of Clear Glass",
+        "category": "quest",
+        "description": "Sand that melted all at once and set before it could settle. You can see your hand through it, and your hand looks further away than it is.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "si_desert_glass",
+        "name": "Desert Glass",
+        "category": "material",
+        "chance": 0.42,
+        "description": "Sand that melted the moment the Sahara landed. It's as clear as water, and it's always cool.",
+        "icon_id": "si_desert_glass",
+        "rarity": "uncommon",
+        "sell_price": 500
+      }
+    ],
+    "Roof Scuttler": [
+      {
+        "item_id": "siq_salt_slab",
+        "name": "Stolen Salt Slab",
+        "category": "quest",
+        "description": "A corner of a grey slab with a rope mark across it, and tooth marks across that.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_dd_thin_shell",
+        "name": "Thin Round Shell",
+        "category": "quest",
+        "icon_id": "cb_scale",
+        "description": "A black shell the size of a soup bowl. If you flick the edge of it, it goes on ringing for quite a while.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Haboob": [
+      {
+        "item_id": "siq_round_stone",
+        "name": "Wind-Rounded Stone",
+        "category": "quest",
+        "description": "A pebble that's been blown round and round until there's nothing left to knock off. No two of them are quite the same.",
+        "chance": 0.75
+      }
+    ],
+    "Row Spitter": [
+      {
+        "item_id": "siq_seed_crystal",
+        "name": "Seed Crystal",
+        "category": "quest",
+        "description": "An amber crystal no longer than your thumb. It's humming, and it hums louder when you point it west.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "si_silithid_amber",
+        "name": "Silithid Amber",
+        "category": "material",
+        "chance": 0.42,
+        "description": "A lump of the hive's amber. Hold it to your ear and there's somebody a long way off saying half of something.",
+        "icon_id": "si_silithid_amber",
+        "rarity": "uncommon",
+        "sell_price": 520
+      },
+      {
+        "item_id": "cb_hl_fresh_seed",
+        "name": "Fresh Crystal Seed",
+        "category": "quest",
+        "icon_id": "cb_cut_crystal",
+        "description": "A splinter of amber wrapped in wet cloth. It's stopped humming, as if it knows that you're there.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Post Digger": [
+      {
+        "item_id": "si_black_chitin",
+        "name": "Black Chitin",
+        "category": "material",
+        "chance": 0.4,
+        "description": "A plate of ink-black shell with a bronze edge. It'll blunt a file before it takes a mark.",
+        "icon_id": "si_black_chitin",
+        "rarity": "uncommon",
+        "sell_price": 560
+      },
+      {
+        "item_id": "cb_sr_claw_tip",
+        "name": "Hard Claw Tip",
+        "category": "quest",
+        "icon_id": "cb_bone_shard",
+        "description": "The last inch of a digging claw. It's scratched the inside of your bag already.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Hive Digger": [
+      {
+        "item_id": "si_black_chitin",
+        "name": "Black Chitin",
+        "category": "material",
+        "chance": 0.4,
+        "description": "A plate of ink-black shell with a bronze edge. It'll blunt a file before it takes a mark.",
+        "icon_id": "si_black_chitin",
+        "rarity": "uncommon",
+        "sell_price": 560
+      },
+      {
+        "item_id": "cb_hl_fresh_seed",
+        "name": "Fresh Crystal Seed",
+        "category": "quest",
+        "icon_id": "cb_cut_crystal",
+        "description": "A splinter of amber wrapped in wet cloth. It's stopped humming, as if it knows that you're there.",
+        "chance": 0.75,
+        "callboard": true
+      },
+      {
+        "item_id": "cb_hl_bronze_rim",
+        "name": "Grown Bronze Rim",
+        "category": "quest",
+        "icon_id": "cb_brass_fitting",
+        "description": "A curved strip of dull metal with a grain in it, like wood.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Hive Shieldhead": [
+      {
+        "item_id": "si_black_chitin",
+        "name": "Black Chitin",
+        "category": "material",
+        "chance": 0.4,
+        "description": "A plate of ink-black shell with a bronze edge. It'll blunt a file before it takes a mark.",
+        "icon_id": "si_black_chitin",
+        "rarity": "uncommon",
+        "sell_price": 560
+      },
+      {
+        "item_id": "cb_hl_bronze_rim",
+        "name": "Grown Bronze Rim",
+        "category": "quest",
+        "icon_id": "cb_brass_fitting",
+        "description": "A curved strip of dull metal with a grain in it, like wood.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Throat Digger": [
+      {
+        "item_id": "si_black_chitin",
+        "name": "Black Chitin",
+        "category": "material",
+        "chance": 0.4,
+        "description": "A plate of ink-black shell with a bronze edge. It'll blunt a file before it takes a mark.",
+        "icon_id": "si_black_chitin",
+        "rarity": "uncommon",
+        "sell_price": 560
+      }
+    ],
+    "Throat Shieldhead": [
+      {
+        "item_id": "si_black_chitin",
+        "name": "Black Chitin",
+        "category": "material",
+        "chance": 0.4,
+        "description": "A plate of ink-black shell with a bronze edge. It'll blunt a file before it takes a mark.",
+        "icon_id": "si_black_chitin",
+        "rarity": "uncommon",
+        "sell_price": 560
+      }
+    ],
+    "Throat Spitter": [
+      {
+        "item_id": "si_silithid_amber",
+        "name": "Silithid Amber",
+        "category": "material",
+        "chance": 0.42,
+        "description": "A lump of the hive's amber. Hold it to your ear and there's somebody a long way off saying half of something.",
+        "icon_id": "si_silithid_amber",
+        "rarity": "uncommon",
+        "sell_price": 520
+      }
+    ],
+    "Word-Carrier": [
+      {
+        "item_id": "si_silithid_amber",
+        "name": "Silithid Amber",
+        "category": "material",
+        "chance": 0.42,
+        "description": "A lump of the hive's amber. Hold it to your ear and there's somebody a long way off saying half of something.",
+        "icon_id": "si_silithid_amber",
+        "rarity": "uncommon",
+        "sell_price": 520
+      }
+    ],
+    "Salt Devil": [
+      {
+        "item_id": "si_rock_salt",
+        "name": "Rock Salt",
+        "category": "material",
+        "chance": 0.35,
+        "description": "A corner of a slab off the White Pans. The caravan can tell you which pan by the taste.",
+        "icon_id": "si_rock_salt",
+        "rarity": "uncommon",
+        "sell_price": 440
+      },
+      {
+        "item_id": "cb_sr_fine_salt",
+        "name": "Fine White Salt",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A twist of paper with a spoonful of salt in it, ground as fine as flour.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Saltback Scorpid": [
+      {
+        "item_id": "si_rock_salt",
+        "name": "Rock Salt",
+        "category": "material",
+        "chance": 0.35,
+        "description": "A corner of a slab off the White Pans. The caravan can tell you which pan by the taste.",
+        "icon_id": "si_rock_salt",
+        "rarity": "uncommon",
+        "sell_price": 440
+      },
+      {
+        "item_id": "cb_sr_fine_salt",
+        "name": "Fine White Salt",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A twist of paper with a spoonful of salt in it, ground as fine as flour.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Glass Devil": [
+      {
+        "item_id": "si_desert_glass",
+        "name": "Desert Glass",
+        "category": "material",
+        "chance": 0.42,
+        "description": "Sand that melted the moment the Sahara landed. It's as clear as water, and it's always cool.",
+        "icon_id": "si_desert_glass",
+        "rarity": "uncommon",
+        "sell_price": 500
+      }
+    ],
+    "Dune Viper": [
+      {
+        "item_id": "si_viper_skin",
+        "name": "Dune Viper Skin",
+        "category": "material",
+        "chance": 0.42,
+        "description": "A long dry skin the colour of the road. It still tries to coil up when you put it down.",
+        "icon_id": "si_viper_skin",
+        "rarity": "uncommon",
+        "sell_price": 540
+      }
+    ],
+    "Post Wasp": [
+      {
+        "item_id": "si_smoke_wing",
+        "name": "Smoke-Grey Wing",
+        "category": "material",
+        "chance": 0.42,
+        "description": "A wasp's wing as long as your arm. It weighs nothing, and it hums when the wind gets up.",
+        "icon_id": "si_smoke_wing",
+        "rarity": "uncommon",
+        "sell_price": 520
+      },
+      {
+        "item_id": "cb_sr_whole_wing",
+        "name": "Whole Wasp Wing",
+        "category": "quest",
+        "icon_id": "cb_phantom_lace",
+        "description": "A long grey wing without a tear in it. Hold it up and the whole desert goes quiet and soft.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Hive Wasp": [
+      {
+        "item_id": "si_smoke_wing",
+        "name": "Smoke-Grey Wing",
+        "category": "material",
+        "chance": 0.42,
+        "description": "A wasp's wing as long as your arm. It weighs nothing, and it hums when the wind gets up.",
+        "icon_id": "si_smoke_wing",
+        "rarity": "uncommon",
+        "sell_price": 520
+      }
+    ],
+    "Throat Wasp": [
+      {
+        "item_id": "si_smoke_wing",
+        "name": "Smoke-Grey Wing",
+        "category": "material",
+        "chance": 0.42,
+        "description": "A wasp's wing as long as your arm. It weighs nothing, and it hums when the wind gets up.",
+        "icon_id": "si_smoke_wing",
+        "rarity": "uncommon",
+        "sell_price": 520
+      }
+    ],
+    "Borrowed Neighbour": [
+      {
+        "item_id": "si_indigo_cloth",
+        "name": "Indigo Cloth",
+        "category": "material",
+        "chance": 0.42,
+        "description": "Blue cloth, beaten until it shines. The colour comes off on your hands, and that's how you know it's the real thing.",
+        "icon_id": "si_indigo_cloth",
+        "rarity": "uncommon",
+        "sell_price": 480
+      },
+      {
+        "item_id": "cb_dd_pocket_thing",
+        "name": "Small Thing From a Pocket",
+        "category": "quest",
+        "icon_id": "cb_gear",
+        "description": "A bone button with a thread still through it. Somebody sewed it on twice, because it kept coming off.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Street Neighbour": [
+      {
+        "item_id": "si_indigo_cloth",
+        "name": "Indigo Cloth",
+        "category": "material",
+        "chance": 0.42,
+        "description": "Blue cloth, beaten until it shines. The colour comes off on your hands, and that's how you know it's the real thing.",
+        "icon_id": "si_indigo_cloth",
+        "rarity": "uncommon",
+        "sell_price": 480
+      },
+      {
+        "item_id": "cb_hl_resin_thread",
+        "name": "Length of Resin Thread",
+        "category": "quest",
+        "icon_id": "cb_silk_spool",
+        "description": "Yards of fine black thread that won't break and won't tangle. It's a bit sticky, and it smells of nothing.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Tamat Neighbour": [
+      {
+        "item_id": "si_indigo_cloth",
+        "name": "Indigo Cloth",
+        "category": "material",
+        "chance": 0.42,
+        "description": "Blue cloth, beaten until it shines. The colour comes off on your hands, and that's how you know it's the real thing.",
+        "icon_id": "si_indigo_cloth",
+        "rarity": "uncommon",
+        "sell_price": 480
+      }
+    ],
+    "Tamat Houseguest": [
+      {
+        "item_id": "si_indigo_cloth",
+        "name": "Indigo Cloth",
+        "category": "material",
+        "chance": 0.42,
+        "description": "Blue cloth, beaten until it shines. The colour comes off on your hands, and that's how you know it's the real thing.",
+        "icon_id": "si_indigo_cloth",
+        "rarity": "uncommon",
+        "sell_price": 480
+      }
+    ],
     "Haldarr Felsworn": [
       {
         "item_id": "cb_wa_brand",
@@ -13323,76 +13750,48 @@
         "callboard": true
       }
     ],
-    "Hungry Trunk": [
+    "Dry Wash Pincer": [
       {
-        "item_id": "lost_name_tape",
-        "name": "Sewn-In Name Tape",
+        "item_id": "cb_sr_claw_tip",
+        "name": "Hard Claw Tip",
         "category": "quest",
-        "description": "A strip of cloth out of somebody's collar, with a name on it in red thread. The stitches are very small and very neat.",
-        "chance": 0.75
+        "icon_id": "cb_bone_shard",
+        "description": "The last inch of a digging claw. It's scratched the inside of your bag already.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Pan Vulture": [
+    "Borrowed Watchman": [
       {
-        "item_id": "siq_vulture_plume",
-        "name": "Vulture Plume",
+        "item_id": "cb_dd_pocket_thing",
+        "name": "Small Thing From a Pocket",
         "category": "quest",
-        "description": "A long grey-brown feather with a curl at the end. It smells of lunch, and it wasn't a nice lunch.",
-        "chance": 0.75
+        "icon_id": "cb_gear",
+        "description": "A bone button with a thread still through it. Somebody sewed it on twice, because it kept coming off.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Road Viper": [
+    "Dune Addax": [
       {
-        "item_id": "siq_viper_gland",
-        "name": "Road Viper Gland",
+        "item_id": "cb_dd_horn_tip",
+        "name": "Addax Horn Tip",
         "category": "quest",
-        "description": "A little gold sac about the size of a grape. Keep it upright, and don't think about grapes.",
-        "chance": 0.75
+        "icon_id": "cb_finger_bone",
+        "description": "A hand's length of spiral horn, worn smooth on one side.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Post Spitter": [
+    "Street Constable": [
       {
-        "item_id": "siq_amber_sac",
-        "name": "Amber Voice-Sac",
+        "item_id": "cb_hl_resin_thread",
+        "name": "Length of Resin Thread",
         "category": "quest",
-        "description": "A soft amber bag from under a spitter's jaw. If you squeeze it, it says half of a word.",
-        "chance": 0.75
-      }
-    ],
-    "Glass Scorpid": [
-      {
-        "item_id": "siq_clear_glass",
-        "name": "Shard of Clear Glass",
-        "category": "quest",
-        "description": "Sand that melted all at once and set before it could settle. You can see your hand through it, and your hand looks further away than it is.",
-        "chance": 0.75
-      }
-    ],
-    "Roof Scuttler": [
-      {
-        "item_id": "siq_salt_slab",
-        "name": "Stolen Salt Slab",
-        "category": "quest",
-        "description": "A corner of a grey slab with a rope mark across it, and tooth marks across that.",
-        "chance": 0.75
-      }
-    ],
-    "Haboob": [
-      {
-        "item_id": "siq_round_stone",
-        "name": "Wind-Rounded Stone",
-        "category": "quest",
-        "description": "A pebble that's been blown round and round until there's nothing left to knock off. No two of them are quite the same.",
-        "chance": 0.75
-      }
-    ],
-    "Row Spitter": [
-      {
-        "item_id": "siq_seed_crystal",
-        "name": "Seed Crystal",
-        "category": "quest",
-        "description": "An amber crystal no longer than your thumb. It's humming, and it hums louder when you point it west.",
-        "chance": 0.75
+        "icon_id": "cb_silk_spool",
+        "description": "Yards of fine black thread that won't break and won't tangle. It's a bit sticky, and it smells of nothing.",
+        "chance": 0.75,
+        "callboard": true
       }
     ]
   }

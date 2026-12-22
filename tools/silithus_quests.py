@@ -1,6 +1,6 @@
 """
-Silithus's quests (55-60): Cenarion Hold and the three outside maps (docs/silithus_brief.md). Read by
-tools/build_silithus_quests.py. The two dungeons' quests come with the dungeons.
+Silithus's quests (55-60): Cenarion Hold, the three outside maps and the two dungeons (docs/silithus_brief.md). Read by
+tools/build_silithus_quests.py.
 
 THE STORY. The hives have become one mind and it's teaching itself to talk, by listening. It learned hello from the druids'
 posts and haggling from the salt traders. Then a town came through from the Sahara and went under the sand, and the hive
@@ -18,6 +18,7 @@ from tools.shattered_reaches_quests import R, explore as _explore, deliver, carr
 
 EAST, SOUTH, WEST = "salt_road", "drowned_dunes", "hivelands"
 TOWN, RIDGE = "cenarion_hold", "fire_plume_ridge"
+TAMAT, THROAT, MOUTHS = "tin_tamat", "hives_throat", "hives_throat:_the_hundred_mouths"
 
 CALANDRATH, RUNELA, PESK, DORNAN, OSHAWI, HANU, THAELIS, TAWA, LORIEN, NGAIO, GRENDA, MAREN, ILYRA, VROKKA = (
     "chd_innkeeper", "chd_flightmaster", "chd_general", "chd_smith", "chd_cook", "chd_elder", "chd_archdruid", "pt_chd_herbs",
@@ -31,10 +32,14 @@ QUINTIS = "ugf_hive_reader"
 
 #: the caravan is the zone's second hub (Kyle: "Both")
 HUB_GIVERS = {CALANDRATH, RUNELA, PESK, DORNAN, OSHAWI, HANU, THAELIS, TAWA, LORIEN, NGAIO, GRENDA, MAREN, ILYRA, VROKKA,
-              ZEINABOU, AKLI, MINA, HAMADOU, BILAL, MOUSSA}
+              ZEINABOU, AKLI, MINA, HAMADOU, BILAL, MOUSSA,
+              # the Quiet Mounds and the Last Camp are safe camps with several people in them, and send you to the door beside them
+              TENTH, BROKEN, HILD}
 UNJOINED = {TENTH, STONE, BROKEN}
-#: the druids' own pay the Circle. The Unjoined's standing starts when their quartermaster's in (docs/silithus_brief.md)
-FACTIONS = {g: "cenarion_circle" for g in (HANU, THAELIS, TAWA, MYRRHIN, ILYRA, QUINTIS)}
+#: the druids' own pay the Circle. The Unjoined's pay the Unjoined (tools/build_unjoined_shelf.py), and so does Hamadou, who
+#: sends you to them
+FACTIONS = {**{g: "cenarion_circle" for g in (HANU, THAELIS, TAWA, MYRRHIN, ILYRA, QUINTIS)},
+            **{g: "the_unjoined" for g in (TENTH, STONE, BROKEN, HAMADOU)}}
 FIGHTS = {}
 
 
@@ -372,4 +377,87 @@ def build():
         "It ought to be cold. That's all I want to know. Just tell me that it's cold.",
         "It was warm, then.\n\nWell, it's still shut, and that's a good door, and I helped to hang it. Thank you for telling me the truth. I'm going to "
         "go and sit by the moonwell for a while, and then I'm going to start writing some letters."))
+    # ================================================================================= TIN TAMAT (58-60)
+    A(Q("six_class_dismissed", "Class Dismissed", MOUSSA, 58, 60, "Schoolmaster's",
+        "I've had time to think about it, and I'm not frightened now, I'm cross. That's my room. I painted the wall myself, and I "
+        "built each of those benches to fit a child that I knew. There's a thing at the front of it called the Teacher, and it makes "
+        "them say the same line all day, and it's never told them that they've done well. I don't care what they are. Nobody "
+        "learns anything that way. Go down through the roof into Tin Tamat with your friends, and end the lesson for me.",
+        [boss("The Teacher", TAMAT)],
+        "It's the west side of the long street. You'll hear them before you see them, and please be careful of the benches.",
+        "It's quiet, isn't it? I didn't hear the bell this morning, and I'd been standing here waiting to be angry.\n\nWhat was on the "
+        "wall? 'We will be good.' I never wrote that. I've never made a child write that in my life. I wonder where it heard it.",
+        elite=True))
+    A(Q("six_no_deal", "No Deal", AKLI, 58, 60, "Salt-Trader's",
+        "You remember the one in a hurry? He's opened a shop. He's down there in Tin Tamat with my scales and my stock, and he "
+        "calls himself Fair Price, and Bilal says that he does me to the life, right down to the cough. I've been copied before. My son "
+        "did it for years. But my son knew when to shake hands, and this one doesn't. He keeps on until there's nothing left of whoever "
+        "he's talking to. Two of our people went down to buy the salt back. Go and close his shop.",
+        [boss("Fair Price", TAMAT)],
+        "Don't let him start. If he says that he's got children, he hasn't, and if you say a number, you're finished.",
+        "You didn't pay him anything? Not even a little? Good, because he'd have taken it as a sign.\n\nThis is my own scale, and he's "
+        "had his thumb on it for so long that there's a dent. That's a compliment, I think. I'm going to keep it like that."))
+    A(Q("six_one_short", "One Short", TENTH, 59, 60, "Unjoined",
+        "When we left, it was night. Forty of us. We ran. We did not know how to count then, it was a new thing. In the morning we "
+        "count. Thirty nine. We count again, and it is still thirty nine! One went to the well for water. In the town, under. We did not "
+        "wait. Nobody said wait. I did not say wait. I hear it at night now, and it does not say we, and it does not say I. It only "
+        "makes the sound. It cannot come back from that. The caravan calls it "
+        "the Thing in the Well. Go into Tin Tamat. Please make it stop hurting.",
+        [boss("The Thing in the Well", TAMAT)],
+        "It wears our blue. If it stops when it sees the blue, then be quick, while it is remembering.",
+        "It stopped? It looked at you, and it stopped, for a little. Then it knew.\n\nWe are thirty nine. But there is a stone here, "
+        "and it is for number forty, and nobody else can have it. That is how you do it? You keep the place? Yes. I will keep the place.",
+        zone=SOUTH, elite=True))
+    A(Q("six_the_mayors_chain", "The Mayor's Chain", ZEINABOU, 59, 60, "Attaher's",
+        "Tin Tamat had a mayor called Kassoum. He was vain and he was kind, and he'd meet us at the edge of the town in "
+        "his silver chain, and he'd make a speech so long that the camels sat down. He pushed eleven people up through that roof "
+        "before the sand took him. Something's wearing the chain now. It came to the hole last night, and it called me by name, and it "
+        "started the speech. It had every word right. Go down with your friends to the Mayor of Tin Tamat, and bring me what's his.",
+        [boss("The Mayor of Tin Tamat", TAMAT)],
+        "It'll want to shake your hand. Kassoum had a good handshake. Try not to think about it.",
+        "It's lighter than I remember. He always said that it was heavy, and that nobody understood how heavy.\n\nWe'll put it in the "
+        "sand by the well tonight, and I'll do the speech. I know it as well as that thing did. I'll do it slower.",
+        elite=True))
+
+    # ================================================================================= THE HIVE'S THROAT (60)
+    A(Q("six_what_the_ears_are_for", "What the Ears Are For", HILD, 60, 60, "Emberlode",
+        "I've worked out what they're doing with the crystals. It's one big ear, and the middle of it's down in the hive, where they "
+        "started the first row. There's a digger grown into it. The lads call it Amberheart. It was standing in the row when the row "
+        "came up, poor beast, and now all the listening goes through it. Four hundred ears, and one head to put it in. If it goes, the "
+        "whole field's just a field. Take some friends down the Hive's Throat, and break it as clean as you can.",
+        [boss("Amberheart", THROAT)],
+        "Don't shout at it. I mean it. It can hear your boots from up here, so think what shouting must be like.",
+        "I heard it from here. Every crystal in the Rows went off at once, one long note, and then there wasn't anything.\n\nI held one "
+        "up to my ear just now, and it's only a rock. I've never been so glad to be holding a rock.",
+        zone=WEST, elite=True))
+    A(Q("six_the_door_beside_me", "The Door Beside Me", BROKEN, 60, 60, "Unjoined",
+        "There were two of us, at the first chamber. I was left door. Right door was Doorkeeper Ikkat. A long time. When I said no, Ikkat was there. "
+        "Ikkat heard it. I looked at Ikkat, and I thought, now you. Say it now! It is easy, it is short. And Ikkat shut. It was Ikkat who "
+        "took my arm. I am not angry. I have tried angry. It does not fit. But nobody goes down past Ikkat, and you have to go down. So. "
+        "Go to the Hive's Throat. Open the door.",
+        [boss("Doorkeeper Ikkat", THROAT)],
+        "Ikkat is stronger on the left side. That was always my side.",
+        "It is open. Did Ikkat say... no. It is all right. You do not have to tell me.\n\nI will tell you what I think. I think Ikkat "
+        "heard me, and wanted to, and was afraid. I can think that. Nobody can make me think a different thing.",
+        zone=WEST, elite=True))
+    A(Q("six_corrections", "Corrections", LORIEN, 60, 60, "Vael'tar's",
+        "It has a scribe! I might have known. I found the same hand on the Practice Wall and on the back of my own tent. It's called "
+        "Clerk Ossik, and it copies out every word that the hive has ever heard, and then it goes back and corrects them. It's got a wall "
+        "that's only names. I've seen it. Yours was on there, and it had been crossed out twice and done again. I've got the most awful "
+        "feeling that I'd like it. Go down the Hive's Throat to the copying room, and see that it doesn't finish the list.",
+        [boss("Clerk Ossik", THROAT)],
+        "If there's a page with my name on it, I'd rather you didn't tell me how I was spelled.",
+        "Thank you. I'm going to sharpen my pens for a while, if that's all right with you.\n\nIt had four hundred words for sand, "
+        "you know. We've got one. I can't stop thinking about that. It was paying such very close attention."))
+    A(Q("six_ten_thousand_words", "Ten Thousand Words", HANU, 60, 60, "Stillhorn",
+        "It said good evening to me on the night this all began, and I've never told anybody that I said it back. I was tired, and "
+        "I'd had thirty years of nobody saying it. So I've got some share in this. All the voices come from the one place. It's down "
+        "at the bottom of the hive, and it's nothing but mouths, and they call it the Throat. It's got every word that we were ever careless enough to say "
+        "out loud. It could call this whole Hold out of the gate, one by one, each in the right voice. Take your friends to the "
+        "Hive's Throat. Go down through the hole at the back of it, all the way to the bottom, and make it quiet.",
+        [boss("The Throat", MOUTHS)],
+        "It'll talk to you. It might even be sorry. I don't know what to tell you about that. Do it anyway.",
+        "The desert went quiet at sunset. I sat on the wall, and I waited, and for the first time since the spring nobody wished me "
+        "a good evening.\n\nI thought that I'd be pleased. Sit with me a minute. You might say it, if you don't mind.",
+        elite=True))
     return out

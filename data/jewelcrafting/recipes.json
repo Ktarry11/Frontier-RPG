@@ -9809,6 +9809,107 @@
         281
       ],
       "source": "trainer"
+    },
+    "sip_silver_cross_of_here": {
+      "name": "Silver Cross of Here",
+      "inputs": {
+        "si_desert_glass": 3,
+        "si_rock_salt": 2,
+        "bar_thorium": 3
+      },
+      "skill_required": 296,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 62,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "caster",
+        "flavor": "Mina's own pattern. It's meant to tell a stranger where to carry you home to.",
+        "fixed_item_level": true,
+        "required_level": 59,
+        "armor_type": "accessory",
+        "item": {
+          "name": "Silver Cross of Here",
+          "slot": "neck",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 12022,
+          "flavor_text": "Mina's own pattern. It's meant to tell a stranger where to carry you home to.",
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      },
+      "skill_range": [
+        296,
+        301,
+        306,
+        311
+      ],
+      "source": "drop",
+      "found_on": "The Lodger"
+    },
+    "sip_ring_of_clear_sand": {
+      "name": "Ring of Clear Sand",
+      "inputs": {
+        "si_desert_glass": 4,
+        "bar_thorium": 2
+      },
+      "skill_required": 282,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_physical",
+        "item_level": 58,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "agility",
+        "flavor": "There's a whole small dune in it, and if you wear it long enough it moves.",
+        "fixed_item_level": true,
+        "required_level": 55,
+        "armor_type": "accessory",
+        "item": {
+          "name": "Ring of Clear Sand",
+          "slot": "ring",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 10451,
+          "flavor_text": "There's a whole small dune in it, and if you wear it long enough it moves.",
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      },
+      "skill_range": [
+        282,
+        287,
+        292,
+        297
+      ],
+      "source": "trainer"
     }
   }
 }

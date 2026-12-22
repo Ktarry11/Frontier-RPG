@@ -6506,6 +6506,256 @@
       "block_value": 0,
       "price": 3000000,
       "faction": "the_unclaimed"
+    },
+    "unj_stone_of_your_own": {
+      "name": "Stone of Your Own",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 24,
+        "strength": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 19
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 50000,
+      "flavor_text": "A small grey stone on a blue string. It isn't magic. Hold it when it's dark, and say whose it is.",
+      "identity": "tank",
+      "icon_id": "gear_inv_jewelry_necklace_07",
+      "price": 400000,
+      "faction": "the_unjoined"
+    },
+    "unj_white_shell_cuirass": {
+      "name": "White Shell Cuirass",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "block_value": 26,
+        "defense_rating": 15
+      },
+      "armor_value": 670,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "They shed twice a year, and it's rude to ask whose this was. She's delighted that you're wearing it.",
+      "identity": "bulwark",
+      "icon_id": "gear_inv_chest_plate12",
+      "price": 640000,
+      "faction": "the_unjoined"
+    },
+    "unj_robe_with_too_many_sleeves": {
+      "name": "Robe With Too Many Sleeves",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 20,
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "healing_power": 54
+      },
+      "armor_value": 139,
+      "required_level": 60,
+      "sell_price": 77500,
+      "flavor_text": "The first one had six sleeves. They looked at you for a while and took four of them off, and you can see where.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_inv_shirt_guildtabard_01",
+      "price": 620000,
+      "faction": "the_unjoined"
+    },
+    "unj_quiet_step_boots": {
+      "name": "Quiet-Step Boots",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 15,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 38
+      },
+      "armor_value": 193,
+      "required_level": 60,
+      "sell_price": 70000,
+      "flavor_text": "Made for somebody with two feet by somebody who had to keep checking.",
+      "identity": "agility",
+      "icon_id": "gear_inv_boots_08",
+      "price": 560000,
+      "faction": "the_unjoined"
+    },
+    "unj_listeners_hood": {
+      "name": "Listener's Hood",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "spell_power": 48,
+        "crit_chance_spell": 9
+      },
+      "armor_value": 378,
+      "required_level": 60,
+      "sell_price": 72500,
+      "flavor_text": "The wide plates over the ears were a listener's own idea, and nobody else was allowed to help.",
+      "identity": "mail_caster",
+      "icon_id": "gear_inv_helmet_19",
+      "price": 580000,
+      "faction": "the_unjoined"
+    },
+    "unj_carry_belt": {
+      "name": "Water-Carrier's Belt",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 13,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 39
+      },
+      "armor_value": 309,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "It holds a pot steady at a run. The one who made it has carried eleven thousand pots, and has counted them.",
+      "identity": "hunter",
+      "icon_id": "gear_inv_belt_22",
+      "price": 520000,
+      "faction": "the_unjoined"
+    },
+    "unj_ring_that_fits_one": {
+      "name": "Ring That Fits One",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "spell_power": 36
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 68750,
+      "flavor_text": "They couldn't see what a ring was for. Then Mina told them that you only give it to one person.",
+      "identity": "caster",
+      "icon_id": "gear_inv_jewelry_ring_26",
+      "price": 550000,
+      "faction": "the_unjoined"
+    },
+    "unj_no": {
+      "name": "No",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 28,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "attack_power": 73
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 387500,
+      "flavor_text": "Broken-Left's lost arm, given an edge and a grip. It has a name, and the name's the best word there is.",
+      "identity": "agility",
+      "icon_id": "gear_epic_fist_weapon_2",
+      "weapon_damage_min": 208,
+      "weapon_damage_max": 282,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "price": 3100000,
+      "faction": "the_unjoined"
+    },
+    "unj_staff_of_each_one": {
+      "name": "Bell of Each One",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "healing_power": 65
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 400000,
+      "flavor_text": "It's a handbell, and they'd never seen one, so it's made to hit things with. There are forty marks cut into it by forty different hands. One of the marks was made by somebody else, for the one who couldn't be there.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_mace_1h_3",
+      "weapon_damage_min": 208,
+      "weapon_damage_max": 282,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "price": 3200000,
+      "faction": "the_unjoined"
+    },
+    "unj_the_first_word": {
+      "name": "The First Word",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 32
+      },
+      "secondary_stats": {
+        "spell_power": 59
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 362500,
+      "flavor_text": "It's a book with one letter in it, very large, on every page. Tenth-of-Many learned to write on it.",
+      "identity": "spirit_caster",
+      "icon_id": "gear_epic_tome_3",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "price": 2900000,
+      "faction": "the_unjoined"
     }
   }
 }

@@ -387,10 +387,10 @@ def drop_item(boss, diff, name):
     or anything else that isn't gear."""
     try:
         from entities.boss_loot import _load_boss_loot_tables, _item_from_def, _heroic as _rebuild
-        from world.heroic import ITEM_LEVEL
+        from world.heroic import item_level_for
         for d in _load_boss_loot_tables().get(boss, []):
             if d.get("name") == name:
-                return _item_from_def(_rebuild(d, ITEM_LEVEL if diff == "heroic" else None))
+                return _item_from_def(_rebuild(d, item_level_for(run_of_boss(boss)) if diff == "heroic" else None))
         from entities.epic_drops import _pool, _item
         for d in _pool().get("dungeon", []):
             if d.get("boss") == boss and d.get("name") == name:

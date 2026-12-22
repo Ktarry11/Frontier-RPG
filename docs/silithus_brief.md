@@ -32,11 +32,11 @@ Everything below this line is a proposal for Kyle to change.
 | The Hivelands | 58-60 | The hive's country: the Copied Street, the Crystal Rows, the Practice Wall, the Throat, the Shut Gate | tools/handbuilt_silithus_west.py |
 | Cenarion Hold | town | The hub, on the Salt Road's north rim | tools/handbuilt_cenarion_hold.py |
 
-**Built so far:** the maps, 41 creatures (12 rares and one giant that walks), 52 rare items, the Hold's and the desert's
-36 people and 19 residents, and 28 quests. Rebuild with `tools/build_silithus_all.py`.
+**Built:** the maps, 68 creatures (12 rares, 15 bosses and one giant that walks), 52 rare and 60 boss items, the Hold's and the
+desert's people, 36 quests, the two dungeons, the Unjoined's reputation, 7 materials and 25 recipes, the Hold's callboard and 45
+dailies. Rebuild with `tools/build_silithus_all.py`; the dungeons' floors are `tools/bake_silithus_deeps.py`.
 
-**Still to build:** the two dungeons and their quests, the Unjoined's reputation (standing, quartermaster, rewards), materials
-and recipes, the callboard and its dailies, secrets, recruit lines, achievements.
+**Still to build:** secrets (zones and Easter eggs as well as caches), recruit lines, achievements.
 
 **What the art changed:** the listener and the caller came off the sheet white, so they're the Unjoined's. The Thing in the
 Well is wearing the Unjoined's blue rags, so it's one of theirs that got left down there.
@@ -59,10 +59,17 @@ dumb." So nothing with six legs talks like a person, and how well one talks tell
   anyone born on it. It camps on a different map as the story moves on.
 - **The breakaway hive:** a reputation faction of its own. The Unjoined. It needs a quartermaster and somebody to speak for it.
 
-## Two dungeons
-Heroic item level 69 for both, the sea's rung. Neither goes through the gate.
-1. **The hive's throat** (level 60 only), where the talking comes from.
-2. **The buried town** (58-60), which came through with people still in it, and the hive found it first.
+## Two dungeons (built 22 Dec 2026)
+Heroic item level 69 for both, the sea's rung (`world/heroic.HEROIC_PAYS`). Neither goes through the gate.
+1. **Tin Tamat** (58-60), the buried town: the Night Watch, Fair Price, the Teacher, the Thing in the Well, Eight O'Clock, the
+   Mayor of Tin Tamat, and the Understudy on heroic.
+2. **The Hive's Throat** (level 60 only), where the talking comes from, on two floors. Upstairs: Doorkeeper Ikkat, Amberheart,
+   Aunt Many-Knees, Clerk Ossik and the Low Note. Down the hole, in the Hundred Mouths: Swallower Uzzit, the Throat, and
+   Ninth-of-Many on heroic.
+
+## The Unjoined (tools/build_unjoined_shelf.py)
+Quests from Tenth-of-Many, Holds-a-Stone, Broken-Left and Hamadou pay them, the hive pays by the kill, and the dungeons' bosses
+by the boss. The quartermaster is Counts-the-Pots, at the Quiet Mounds. Exalted: the title "a Different One" and a camel.
 
 ## Crafting, size and art
 - Old art first. The game has nine silithid sprites and Tanaris's, the Shimmering Flats' and the Needles' ground to borrow.

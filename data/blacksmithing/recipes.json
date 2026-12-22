@@ -22580,6 +22580,274 @@
       ],
       "source": "drop",
       "found_on": "Gutterflame"
+    },
+    "sip_black_chitin_breastplate": {
+      "name": "Black Chitin Breastplate",
+      "inputs": {
+        "si_black_chitin": 8,
+        "bar_thorium": 10,
+        "flux_strong": 3
+      },
+      "skill_required": 298,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "str_physical",
+        "item_level": 62,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "tank",
+        "flavor": "It closes with a click, and then it doesn't want to open again.",
+        "fixed_item_level": true,
+        "required_level": 59,
+        "armor_type": "plate",
+        "item": {
+          "name": "Black Chitin Breastplate",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 30,
+            "strength": 12
+          },
+          "secondary_stats": {
+            "defense_rating": 23
+          },
+          "armor_value": 530,
+          "required_level": 59,
+          "sell_price": 20037,
+          "flavor_text": "It closes with a click, and then it doesn't want to open again.",
+          "identity": "tank",
+          "icon_id": "gear_inv_chest_plate11"
+        }
+      },
+      "skill_range": [
+        298,
+        303,
+        308,
+        313
+      ],
+      "source": "drop",
+      "found_on": "Shut-the-Door"
+    },
+    "sip_doorkeepers_wall": {
+      "name": "Doorkeeper's Wall",
+      "inputs": {
+        "si_black_chitin": 6,
+        "si_silithid_amber": 3,
+        "bar_thorium": 8,
+        "flux_strong": 2
+      },
+      "skill_required": 300,
+      "output": {
+        "kind": "weapon",
+        "slot": "off_hand",
+        "stat_template": "str_physical",
+        "item_level": 63,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "shield_tank",
+        "flavor": "If you knock on it, something inside knocks back.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "shield",
+        "item": {
+          "name": "Doorkeeper's Wall",
+          "slot": "off_hand",
+          "item_level": 63,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "block_value": 14
+          },
+          "armor_value": 728,
+          "required_level": 60,
+          "sell_price": 16578,
+          "flavor_text": "If you knock on it, something inside knocks back.",
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 85
+        }
+      },
+      "skill_range": [
+        300,
+        305,
+        310,
+        315
+      ],
+      "source": "drop",
+      "found_on": "Doorkeeper Ikkat"
+    },
+    "sip_amber_edged_cleaver": {
+      "name": "Amber-Edged Cleaver",
+      "inputs": {
+        "si_silithid_amber": 5,
+        "bar_thorium": 10,
+        "flux_strong": 2
+      },
+      "skill_required": 294,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 61,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "strength_crit",
+        "flavor": "The edge is one long flake of amber. It repeats the last thing it heard.",
+        "fixed_item_level": true,
+        "required_level": 58,
+        "weapon_type": "axe_1h",
+        "item": {
+          "name": "Amber-Edged Cleaver",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "crit_chance_physical": 11
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 18397,
+          "flavor_text": "The edge is one long flake of amber. It repeats the last thing it heard.",
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_axe_02",
+          "weapon_damage_min": 110,
+          "weapon_damage_max": 149,
+          "attack_speed": 2.7,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        294,
+        299,
+        304,
+        309
+      ],
+      "source": "drop",
+      "found_on": "Constable Same"
+    },
+    "sip_salt_road_greaves": {
+      "name": "Salt Road Greaves",
+      "inputs": {
+        "si_rock_salt": 5,
+        "bar_thorium": 8,
+        "flux_strong": 2
+      },
+      "skill_required": 284,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "spi_healer",
+        "item_level": 59,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "plate_healer",
+        "flavor": "Rubbed all over with salt, so they squeak, but they'll never rust.",
+        "fixed_item_level": true,
+        "required_level": 56,
+        "armor_type": "plate",
+        "item": {
+          "name": "Salt Road Greaves",
+          "slot": "feet",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 35
+          },
+          "armor_value": 321,
+          "required_level": 56,
+          "sell_price": 11736,
+          "flavor_text": "Rubbed all over with salt, so they squeak, but they'll never rust.",
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_boots_plate_05"
+        }
+      },
+      "skill_range": [
+        284,
+        289,
+        294,
+        299
+      ],
+      "source": "trainer"
+    },
+    "rep_unj_shellback_greaves": {
+      "name": "Shellback Greaves",
+      "inputs": {
+        "bar_sylvanite": 12,
+        "bar_frostforged_silver": 4,
+        "flux_strong": 2,
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "str_physical",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "White shell riveted over thorium. The rivets are all different, and each one was somebody's turn.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Shellback Greaves",
+          "slot": "legs",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 56,
+            "strength": 22
+          },
+          "secondary_stats": {
+            "defense_rating": 45
+          },
+          "armor_value": 974,
+          "required_level": 60,
+          "sell_price": 42167,
+          "flavor_text": "White shell riveted over thorium. The rivets are all different, and each one was somebody's turn.",
+          "identity": "tank",
+          "icon_id": "gear_unj_shellback_greaves"
+        }
+      },
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "vendor",
+      "faction": "the_unjoined"
     }
   }
 }

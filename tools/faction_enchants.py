@@ -228,6 +228,12 @@ DESIGNS = {
          P("on_weapon_swing", 10, 3, "Thundering Hooves", {"haste": 60})),
         ("legs", "the Felt Wall", ("agi_tank",), "agi1 sta2 def1", "dodge"),
     ]),
+    "the_unjoined": ("Scratched by each of them in turn, so no two lines of it match.", [
+        ("shoulder", "the First Person", ("caster", "int_melee"), "sp2 int1 hit1", "scrit"),
+        ("shoulder", "the Shut Door", ("str_tank",), "armor2 sta1 parry1", "str"),
+        ("legs", "the Kept Stone", ("healer",), "hp1 spi2 haste1", "mp5"),
+        ("legs", "the Long Run", ("agi_melee", "agi_ranged"), "agi2 ap1 sta1", "crit"),
+    ]),
     "the_unclaimed": ("Stitched at Freewater, with no clan's mark anywhere on it.", [
         ("shoulder", "the Deserter's Ride", ("agi_melee", "agi_ranged"), "ap1 agi2 haste1", "crit"),
         ("shoulder", "the Water Carrier", ("healer",), "hp2 int1 mp5 2", "sta"),

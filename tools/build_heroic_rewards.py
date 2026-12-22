@@ -704,6 +704,13 @@ HEROIC_ONLY = {
                                                "armor", "cloth", "caster", "The blue is the exact colour of the "
                                                "sky over Eldre'Thalas at the moment it stopped.",
                                                "gear_epic_chest_cloth_1"),
+    # Silithus's two dungeons (22 Dec 2026)
+    "The Mayor of Tin Tamat": ("hb_kassoums_silver_chain", "Kassoum's Silver Chain", "neck", "armor", None, "tide_healer",
+                               "Zeinabou asked for the chain back, and then she put it in your hands. She said that he'd "
+                               "have wanted it to go to somebody who'd wear it out.", "gear_epic_hx_reserve_neck_2"),
+    "The Throat": ("hb_voiceless_plate", "Voiceless Pauldrons", "shoulder", "armor", "plate", "strength_haste",
+                   "Black shell with no hum in it at all. You could hear a grain of sand land on them.",
+                   "gear_epic_shoulder_plate_1"),
     # Un'Goro's two dungeons (21 Dec 2026)
     "The Arbiter of Kinds": ("hb_seal_of_an_unsorted_kind", "Seal of an Unsorted Kind", "ring", "armor", None, "caster",
                              "The Arbiter had a mark ready for every living thing in the crater. This is the one it made "

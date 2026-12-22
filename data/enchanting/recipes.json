@@ -8227,6 +8227,30 @@
       "tool": [
         "runed_truesilver_rod"
       ]
+    },
+    "sip_enchant_gloves_steady_word": {
+      "name": "Enchant Gloves: Steady Word",
+      "inputs": {
+        "illusion_dust": 6,
+        "greater_eternal_essence": 2,
+        "si_silithid_amber": 4
+      },
+      "skill_required": 292,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_steady_word"
+      },
+      "skill_range": [
+        292,
+        295,
+        298,
+        300
+      ],
+      "source": "drop",
+      "found_on": "Eight O'Clock",
+      "tool": [
+        "runed_truesilver_rod"
+      ]
     }
   }
 }

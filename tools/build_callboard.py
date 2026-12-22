@@ -73,6 +73,8 @@ BOARD_TOWNS = {
     "Lastglow": "lg_guest_keeper",
     # Un'Goro's town (21 Dec 2026), for the crater's two maps at 52 and up
     "Marshal's Refuge": "rfg_innkeeper",
+    # Silithus's hub (22 Dec 2026)
+    "Cenarion Hold": "chd_innkeeper",
 }
 #: each board's own look, by its people (the prompts: claude/callboard_art_prompts.md in the project). Until a board's picture
 #: is in assets/buildings/, it stands as the Talrendis notice board.
@@ -84,6 +86,7 @@ BOARD_ART = {
     "Dawnspear Wreck": "wreck", "Flame Crest": "orc",
     "Pearlwatch": "goblin", "Bellmoor": "goblin", "Tidelight": "oaren", "Lastglow": "oaren",
     "Marshal's Refuge": "frontier",
+    "Cenarion Hold": "druid",
 }
 BOARD_PROP = "assets/buildings/tl_notice_board.png"
 #: each board's own last line, so no two boards read the same
@@ -109,6 +112,7 @@ BOARD_LOCAL = {
     "Pearlwatch": "It's nailed to a piling over the lagoon, and the notices at the bottom are always a little wet.",
     "Bellmoor": "Fizzik has bolted it to the bell's own frame, and a hose hisses gently behind it.",
     "Tidelight": "An Oaren has framed it in light-posts, so the notices glow faintly at night.",
+    "Cenarion Hold": "The druids grew it out of a stump, and it puts out a new leaf every time somebody takes a notice down.",
     "Marshal's Refuge": "Something with a very large mouth has taken a bite out of one corner, and nobody's mended it.",
     "Lastglow": "It stands by the Watchfire, and the notices are weighted with small pale stones.",
 }
@@ -207,6 +211,10 @@ ITEM_ICONS = {
     "cb_cg_lamp_pearl": "pearl", "cb_cg_thorn_spine": "finger_bone", "cb_cg_bleached_coral": "bone_charm",
     "cb_bm_shell_order": "cipher_letter", "cb_bm_eel_crown": "highborne_silver", "cb_bm_carved_chip": "cut_crystal",
     "cb_gp_vent_metal": "forge_slag", "cb_gp_lantern_light": "mote", "cb_gp_diver_tag": "ranger_badge",
+    # Silithus (tools/callboard_zones_k.py)
+    "cb_sr_fine_salt": "ash_pouch", "cb_sr_whole_wing": "phantom_lace", "cb_sr_claw_tip": "bone_shard",
+    "cb_dd_pocket_thing": "gear", "cb_dd_horn_tip": "finger_bone", "cb_dd_thin_shell": "scale",
+    "cb_hl_fresh_seed": "cut_crystal", "cb_hl_resin_thread": "silk_spool", "cb_hl_bronze_rim": "brass_fitting",
     # Un'Goro Crater (tools/callboard_zones_j.py)
     "cb_fp_clean_slag": "forge_slag", "cb_fp_ash_ribs": "ash_pouch", "cb_fp_wasp_wing": "phantom_lace",
     "cb_us_bright_moss": "living_seed", "cb_us_name_plate": "brass_fitting", "cb_us_fresh_resin": "resin_sac",

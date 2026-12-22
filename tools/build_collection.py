@@ -540,6 +540,7 @@ EXALTED_TITLES = {
     "deepcallers": "{name}, Bell-Diver of Pearlwatch",
     "oaren": "{name}, Who Speaks in Light",
     "the_unclaimed": "{name}, Claimed by No Khan",
+    "the_unjoined": "{name}, a Different One",
 }
 _FACTIONS = json.loads((ROOT / "data/factions/factions.json").read_text(encoding="utf-8"))["factions"]
 for _fid, _fmt in EXALTED_TITLES.items():
@@ -694,6 +695,9 @@ EXALTED_MOUNTS = (
      "A snowy owl as big as a horse, in violet and silver barding with crescent moons on its chest."),
     ("highbough_tribes", "highbough_cloudtop_wyvern", "Cloudtop Wyvern",
      "A wild wyvern off the Upper Boughs, tamed the way Gu'lok tames them, in teal and red with a heartwood saddle."),
+    # Silithus (22 Dec 2026), off sheet SI1
+    ("the_unjoined", "unjoined_own_camel", "Somebody's Own Camel",
+     "A white-blanketed road camel. One of the Unjoined bought it with its own money, and then found out about presents."),
     ("aetherians", "aetherian_lumen_stag", "Lumen Stag",
      "A tall white stag with crystal antlers that hold the light, in the scholar houses' white and gold."),
     # sheet SG3 (claude/ek_zones_art_prompts.md, 8 Dec 2026): the Brotherhood's, and the two factions that had none
@@ -878,7 +882,7 @@ UNIQUE_REINS = {
                 "thorium_war_ram": "jadehorn_elk", "everlook_snow_yak": "golden_dromedary",
                 "unbroken_war_kodo": "kodo", "petrified_raptor": "coinscale_raptor",
                 "seamborn_charger": "nightmare", "unchained_drake": "rose",
-                "nine_banners_steppe_horse": "golden_dromedary",
+                "nine_banners_steppe_horse": "golden_dromedary", "unjoined_own_camel": "golden_dromedary",
                 }
 SERVICE_ICON = {"bank": "col_satchel_bank", "peddler": "col_peddler_bell", "mail": "col_courier_horn",
                 "class_trainer": "col_book_master", "profession_trainer": "col_book_professions",
