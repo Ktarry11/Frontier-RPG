@@ -106,6 +106,8 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Tidewrack | Every bell off every ship it's pulled down is hung up round the edge, and they ring when it moves |
 | **DUNGEONS** Khaz Varun | The city went dark in one night with everybody in it, and all their luggage is still piled up against the inside of the door |
 | The Emberdeep | Somebody used to run a ferry on the lava, and the bell and the sailings are still up, and the boat's burnt down to the waterline |
+| Mazthoril | Every fire stand upstairs is empty, because they've carried every fire in the mountain down to the frozen eggs, and none of it's working |
+| Darkwhisper Gorge | There's a chair in front of every crack in the wall, and downstairs there are five doors one behind the other, all broken from the far side |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and

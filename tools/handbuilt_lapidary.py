@@ -105,8 +105,9 @@ def _path(name):
             return f"{d}{name}.png"
     if not _PROP_INDEX:
         import glob
-        for p in glob.glob("assets/tiles/*/props/*.png"):
-            _PROP_INDEX.setdefault(os.path.basename(p)[:-4], p)
+        for where in ("assets/tiles/*/props/*.png", "assets/tiles/*_props/*.png", "assets/tiles/*/*_props/*.png", "assets/tiles/*/*/props/*.png"):
+            for p in sorted(glob.glob(where)):
+                _PROP_INDEX.setdefault(os.path.basename(p)[:-4], p)
     if name in _PROP_INDEX:
         return _PROP_INDEX[name]
     raise FileNotFoundError(name)
