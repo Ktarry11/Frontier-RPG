@@ -351,6 +351,17 @@ ZONE_BACKGROUND = {
     "The Golden Breaks": "ds_superbloom",         # the graft: badland, Joshua trees, the first flowers
     "Thunder Axe Fortress": "ds_thunder_axe",     # the Burning Blade's courtyard (tools/handbuilt_thunder_axe_fortress.py)
     "The Fel Pit": "ds_sunken_coven",
+    # DIRE MAUL (21 Dec 2026): the ruin's rooms, and the rooms where it's still the evening before
+    "Dire Maul": "mossy_dungeon",
+    "Dire Maul: The Warpwood Quarter": "mossy_dungeon",
+    "The Whole Glasshouse": "cb_orrery_gardens",
+    "The Moonlit Walk": "cb_orrery_gardens",
+    "Dire Maul: The Capital Gardens": "cb_athenaeum_sealed_wing",
+    "The Long Table": "cb_athenaeum_academy",
+    "Dire Maul: The Gordok Commons": "dark_dungeon",
+    "The Hall of Guests": "cb_athenaeum_academy",
+    "Dire Maul: The Evening Before": "cb_athenaeum_academy",
+    "The Moon Garden": "cb_orrery_gardens",
     "Maraudon": "ds_maraudon",                    # Maraudon's mouth and its wings (tools/handbuilt_maraudon.py)
     "Maraudon: The Wicked Grotto": "ds_maraudon",
     "Maraudon: Foulspore Cavern": "fungal",       # the poisoned wing: spore and slime

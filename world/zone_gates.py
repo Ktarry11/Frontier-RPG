@@ -114,6 +114,10 @@ PORTAL_NEEDS_QUEST = {
                                    "Velanthe's door is dark. The Grand Magister says it needs something to hold it "
                                    "open on the far side first."),
     ("The Bloodhoof Approach", 72, 62): ("mq4_the_door_opens", "Velanthe's door is dark, and the pad is cold."),
+    # DIRE MAUL (21 Dec 2026): the great stair behind the stopped clock, once its three hands are back
+    ("Dire Maul", 52, 18): ("dm_the_stopped_clock",
+                            "The clock over the stair has stopped, and all three of its hands are gone. The stair "
+                            "behind it just ends in stone. Somebody in the court might know where the hands went."),
     # Act 6: the west road opens once the south is done (docs/mulgore_act6_plan.md)
     # Act 7: the north bridge opens once the west is home (docs/mulgore_act7_plan.md)
     ("The Bloodhoof Approach", 80, 2): ("mq6_a_full_town",

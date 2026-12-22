@@ -260,7 +260,7 @@ def dress(L):
     S("st_grim_stone_circle", 106, 48, 4, solid="core")
     S("st_grim_drum", 120, 48, 3, solid="core")
     S("st_grim_tent", 98, 44, 5, solid="core")
-    # ---- the Gate of Dire Maul: Highborne stone, barricaded by ogres; the dungeon comes later
+    # ---- the Gate of Dire Maul: Highborne stone, barricaded by ogres; Dire Maul is through it (21 Dec 2026)
     B("fe_dire_maul_gate", 84, 62, 11, solid=False, road_ok=True)
     G("fe_highborne_arch", 70, 70, 7, solid="core")
     G("fe_statue_head", 98, 72, 4, solid="core")

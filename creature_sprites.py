@@ -280,6 +280,8 @@ SHEETS = {
     'desolace_ds4': ['taf_gatewatch', 'taf_cutthroat', 'taf_felcaller', 'taf_bladesworn', 'taf_gate_reaver', 'taf_boss_urzog', 'taf_boss_skarra', 'taf_boss_ishkara', 'taf_boss_torvash', 'taf_boss_kazhrok', 'taf_felhound', 'taf_kennel_felhound', 'taf_pit_imp', 'taf_pit_voidwalker', 'taf_pit_infernal', 'taf_moon_sentinel', 'taf_unquiet_highborne', 'taf_boss_saelthera', 'dch_boss_ozhar', 'dch_boss_teshra', 'dch_boss_gnashmaw', 'dch_boss_zyrelle', 'dch_boss_qethra', 'dch_boss_xalthoren'],  # DS4, Thunder Axe Fortress and the Desolace caves' bosses (claude/desolace_ds4_prompt.md)
     'desolace_ds5': ['mar_raider', 'mar_stonecaller', 'mar_grotto_satyr', 'mar_grotto_trickster', 'mar_grotto_felhound', 'mar_thornlasher', 'mar_orange_shardling', 'mar_boss_kolk', 'mar_boss_meshlok', 'mar_boss_thessala', 'mar_boss_vyletongue', 'mar_boss_maraudos', 'mar_foulspore_creeper', 'mar_foulspore_ooze', 'mar_noxious_slime', 'mar_noxxion_spawn', 'mar_mire_toad', 'mar_rot_beetle', 'mar_spore_shambler', 'mar_boss_noxxion', 'mar_boss_razorlash', 'mar_boss_sludge_tyrant', 'mar_boss_veshka', 'mar_boss_ashkesh'],  # DS5, Maraudon's orange and purple wings (claude/desolace_ds5_ds6_prompts.md)
     'desolace_ds6': ['mar_falls_crocolisk', 'mar_gizlock_digger', 'mar_gizlock_bot', 'mar_constrictor_vine', 'mar_theradrim_guardian', 'mar_theradrim_shardling', 'mar_deepstone_behemoth', 'mar_boss_gizlock', 'mar_boss_glimmerback', 'mar_boss_landslide', 'mar_boss_meliora', 'mar_boss_rotgrip', 'mar_boss_theradras', 'mar_boss_zaetar', 'mar_boss_foulspore_heart', 'mar_boss_sporethroat', 'hz_mar_gaoler', 'hz_mar_stoneling', 'hz_mar_boss_gaolmaster', 'hz_mar_boss_stonefed', 'hz_mar_ancestor', 'hz_mar_boss_first_spear', 'hz_mar_boss_weeping_stone', 'hz_mar_boss_stone_womb'],  # DS6, Earth Song Falls and eight more
+    'dire_maul_dm3': ['dm_warpwood_crusher', 'dm_warpwood_tangler', 'dm_wildspawn_betrayer', 'dm_wildspawn_hellcaller', 'dm_whip_lasher', 'dm_pimgib', 'dm_shendralar_ancient', 'dm_shendralar_wraith', 'dm_arcane_aberration', 'dm_mana_remnant', 'dm_eye_of_immolthar', 'dm_ferra', 'dm_gordok_brute', 'dm_gordok_reaver', 'dm_gordok_magelord', 'dm_gordok_mastiff', 'dm_chorush', 'dm_boss_unspent_hour', 'dm_eventide_guard', 'dm_evening_magister', 'dm_lamplighter', 'dm_noble_host', 'dm_noble_lady', 'dm_noble_general'],  # DM3, Dire Maul's trash and the living Highborne (claude/dire_maul_art_prompts.md)
+    'dire_maul_dm4': ['dm_boss_pusillin', 'dm_boss_lethtendris', 'dm_boss_hydrospawn', 'dm_boss_naevrin', 'dm_boss_zevrim', 'dm_boss_alzzin', 'dm_boss_isalien', 'dm_boss_tendris', 'dm_boss_illyanna', 'dm_boss_kalendris', 'dm_boss_ilveran', 'dm_boss_immolthar', 'dm_boss_tortheldrin', 'dm_boss_revanchion', 'dm_boss_moldar', 'dm_boss_kreeg', 'dm_boss_fengus', 'dm_boss_slipkik', 'dm_boss_kromcrush', 'dm_boss_gordok', 'dm_boss_saelhir', 'dm_boss_thalendir', 'dm_boss_ilthalas', 'dm_boss_young_tortheldrin'],  # DM4, Dire Maul's bosses
     'hollow_below_hb1': ['hb_bone_kept_kodo', 'hb_spirit_light', 'hb_unburied_rider', 'hb_grave_singer', 'hb_boss_gravemaw', 'hb_boss_bone_collector', 'hb_boss_kharzul', 'hb_boss_yorga', 'hb_root_lasher', 'hb_spring_crawler', 'hb_amberglass_stalker', 'hb_shrinekeeper', 'hb_boss_deep_tangle', 'hb_boss_tharok', 'hb_boss_crystal_devourer', 'hb_boss_korgath', 'hb_sanctuary_lancer', 'hb_blackened_acolyte', 'hb_blackstone_sentinel', 'hb_throne_courtier', 'hb_boss_tharaz', 'hb_boss_blackened_oracle', 'hb_boss_chained_abomination', 'hb_boss_heart_below'],  # HB1, the Hollow Below (claude/hollow_below_hb1_prompt.md)
     'tilting_fields_tf1': ['tf_bulb_hare', 'tf_kestrel', 'tf_bolted_scarecrow', 'tf_tulip_wasp', 'tf_furrow_boar', 'tf_grain_weevil', 'tf_fair_goat', 'tf_orchard_mantis', 'tf_pearbore_beetle', 'tf_slipped_root', 'tf_survey_engineer', 'tf_millrace_wisp', 'tf_lavender_drone', 'tf_rime_ram', 'tf_cloudwool_ram', 'tf_yard_sapper', 'tf_anchor_cutter', 'tf_seedgrub', 'tf_sprouted_seedling', 'tf_cold_store_wisp', 'tf_upturned_root', 'tf_rare_bulbnose', 'tf_rare_hogsworth', 'tf_rare_orchard_mother', 'tf_rare_hask', 'tf_rare_rimefleece', 'tf_rare_whirling_tithe', 'tf_boss_pale_shoot', 'tf_boss_rook_hallam', 'tf_boss_venna_crale'],  # TF1, the Tilting Fields (docs/tilting_fields_art_prompts.md)
     'caelora_cs25_26': ['cw_gilded_hart', 'cw_hunting_lynx', 'cw_sunwing_falcon', 'cw_runaway_topiary', 'cw_gilded_peafowl', 'cw_honeyguard_wasp', 'sa_flamingo', 'cw_menagerie_ape', 'cw_levy_assessor', 'cw_checkpoint_construct', 'cw_founder_statue', 'cw_monument_sentinel', 'cw_plinth_wisp', 'sa_salt_walker', 'cw_marble_hound', 'cw_valcrest_guard', 'cw_shell_crawler', 'cw_folly_wisp', 'cw_rare_emperor_stag', 'cw_rare_hedge_wyrm', 'sa_boss_mallku', 'cw_rare_tollmaster', 'cw_rare_first_founder', 'cw_rare_castellan', 'cw_rare_gate_captain', 'cw_boss_sovereign', 'cw_boss_kestrane', 'sa_boss_salt_memory'],  # CS25 and CS26 drawn as one 7 x 4 sheet (docs/archive/caelora_crownlands_art_prompts.md)
@@ -1646,6 +1648,57 @@ _RULES = [
     (r"^the\ chained\ abomination$", "hb_boss_chained_abomination"),
     (r"^the\ heart\ below$", "hb_boss_heart_below"),
     # END THE HOLLOW BELOW
+    # DIRE MAUL (generated by tools/build_dire_maul_content.py; do not edit by hand)
+    (r"^warpwood\ crusher$", "dm_warpwood_crusher"),
+    (r"^warpwood\ tangler$", "dm_warpwood_tangler"),
+    (r"^wildspawn\ betrayer$", "dm_wildspawn_betrayer"),
+    (r"^wildspawn\ hellcaller$", "dm_wildspawn_hellcaller"),
+    (r"^whip\ lasher$", "dm_whip_lasher"),
+    (r"^shen'dralar\ ancient$", "dm_shendralar_ancient"),
+    (r"^shen'dralar\ wraith$", "dm_shendralar_wraith"),
+    (r"^arcane\ aberration$", "dm_arcane_aberration"),
+    (r"^mana\ remnant$", "dm_mana_remnant"),
+    (r"^gordok\ brute$", "dm_gordok_brute"),
+    (r"^gordok\ reaver$", "dm_gordok_reaver"),
+    (r"^gordok\ mage\-lord$", "dm_gordok_magelord"),
+    (r"^gordok\ mastiff$", "dm_gordok_mastiff"),
+    (r"^eventide\ guard$", "dm_eventide_guard"),
+    (r"^evening\ magister$", "dm_evening_magister"),
+    (r"^lamplighter$", "dm_lamplighter"),
+    (r"^pimgib$", "dm_pimgib"),
+    (r"^pusillin's\ cousin$", "imp_1"),
+    (r"^eye\ of\ immol'thar$", "dm_eye_of_immolthar"),
+    (r"^ferra$", "dm_ferra"),
+    (r"^cho'rush\ the\ observer$", "dm_chorush"),
+    (r"^the\ lady\ at\ supper$", "dm_noble_lady"),
+    (r"^the\ general\ at\ supper$", "dm_noble_general"),
+    (r"^pusillin$", "dm_boss_pusillin"),
+    (r"^lethtendris$", "dm_boss_lethtendris"),
+    (r"^hydrospawn$", "dm_boss_hydrospawn"),
+    (r"^glasskeeper\ naevrin$", "dm_boss_naevrin"),
+    (r"^zevrim\ thornhoof$", "dm_boss_zevrim"),
+    (r"^alzzin\ the\ wildshaper$", "dm_boss_alzzin"),
+    (r"^isalien$", "dm_boss_isalien"),
+    (r"^tendris\ warpwood$", "dm_boss_tendris"),
+    (r"^illyanna\ ravenoak$", "dm_boss_illyanna"),
+    (r"^magister\ kalendris$", "dm_boss_kalendris"),
+    (r"^chamberlain\ ilveran$", "dm_boss_ilveran"),
+    (r"^immol'thar$", "dm_boss_immolthar"),
+    (r"^prince\ tortheldrin$", "dm_boss_tortheldrin"),
+    (r"^revanchion$", "dm_boss_revanchion"),
+    (r"^guard\ mol'dar$", "dm_boss_moldar"),
+    (r"^stomper\ kreeg$", "dm_boss_kreeg"),
+    (r"^guard\ fengus$", "dm_boss_fengus"),
+    (r"^guard\ slip'kik$", "dm_boss_slipkik"),
+    (r"^captain\ kromcrush$", "dm_boss_kromcrush"),
+    (r"^king\ gordok$", "dm_boss_gordok"),
+    (r"^majordomo\ saelhir$", "dm_boss_saelhir"),
+    (r"^captain\ thalendir$", "dm_boss_thalendir"),
+    (r"^starwright\ ilthalas$", "dm_boss_ilthalas"),
+    (r"^the\ host\ at\ supper$", "dm_noble_host"),
+    (r"^prince\ tortheldrin,\ the\ evening\ before$", "dm_boss_young_tortheldrin"),
+    (r"^the\ unspent\ hour$", "dm_boss_unspent_hour"),
+    # END DIRE MAUL
     # MARAUDON (generated by tools/build_maraudon_content.py; do not edit by hand)
     (r"^deep\ maraudine\ stonecaller$", "mar_stonecaller"),
     (r"^deep\ maraudine\ raider$", "mar_raider"),

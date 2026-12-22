@@ -1795,6 +1795,198 @@
       "slot": "ranged",
       "kind": "relic_buff"
     },
+    "Pane of the Whole Glasshouse": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_unbroken_light",
+          "name": "Unbroken Light",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 50
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 50 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Seed of the Warpwood": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 5,
+        "splash_heal": {
+          "pct": 0.2,
+          "max_targets": 3
+        },
+        "describe": "Your heals have a chance to also heal up to three other allies for a fifth as much."
+      },
+      "slot": "trinket",
+      "kind": "splash"
+    },
+    "Wildshaper's Knotted Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 20,
+        "icd": 5,
+        "ability_filter": [
+          "shaman_earth_shock",
+          "shaman_flame_shock",
+          "shaman_frost_shock",
+          "primalist_primal_rush"
+        ],
+        "reset_cooldown": {
+          "abilities": [
+            "shaman_lava_burst",
+            "primalist_magma_fissure"
+          ]
+        },
+        "describe": "Earth Shock, Flame Shock, Frost Shock and Primal Rush have a chance to finish the cooldown on Lava Burst and Magma Fissure."
+      },
+      "slot": "ranged",
+      "kind": "relic_reset"
+    },
+    "Ferra's Harness-Buckle": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "strength": 56
+        },
+        "name": "Bear and Huntress",
+        "describe": "Use: gain 56 strength for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "str_use"
+    },
+    "Eyestalk of Immol'thar": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 50,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_crit"
+    },
+    "Palace Doorknob": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 854,
+          "stamina": 37
+        },
+        "name": "Shut the Door",
+        "describe": "Use: gain 854 armour and 37 stamina for 3 turns. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "tank_use"
+    },
+    "Kreeg's Mug": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 122
+        },
+        "name": "One for the Road",
+        "describe": "Use: gain 122 attack power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_use"
+    },
+    "Captain's Lucky Shrunken Head": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "item_lucky_head",
+          "name": "Lucky Head",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 76
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to grant 76 attack power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_crit"
+    },
+    "Gate-Lamp Lens": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.04
+        },
+        "describe": "Your heals have a chance to give back 4% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_heal"
+    },
+    "Ilthalas's Pocket Orrery": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 88
+        },
+        "name": "Aligned Stars",
+        "describe": "Use: gain 88 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Idol of the Last Shape": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_shred",
+          "druid_claw",
+          "druid_rake",
+          "druid_mangle",
+          "druid_ferocious_bite"
+        ],
+        "apply_effect": {
+          "effect_id": "item_every_shape_at_once",
+          "name": "Every Shape at Once",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 51
+          },
+          "on_target": false
+        },
+        "describe": "Shred, Claw, Rake, Mangle and Ferocious Bite have a chance to grant 51 attack power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
     "Khan's Spirit Totem": {
       "proc": {
         "trigger": "on_cast",

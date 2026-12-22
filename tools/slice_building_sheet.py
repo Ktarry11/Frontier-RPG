@@ -49,6 +49,13 @@ _set("desolace_ds2", 6, 5, "assets/tiles/desolace/props", """
     ds_kodo_skull_giant ds_kodo_ribcage ds_kodo_spine ds_burial_marker ds_horn_ring ds_spirit_cairn
     ds_gelkis_totem ds_gelkis_stones ds_gelkis_drum ds_magram_banner ds_magram_trophies ds_magram_stakes
     ds_unclaimed_tent ds_earthmother_shrine ds_water_trough ds_jars_baskets ds_watch_post ds_desert_spring""")
+#: DIRE MAUL (docs/dire_maul_art_prompts.md DM2, Kyle 21 Dec 2026): ruined (_r) and whole (_w) pairs
+_set("dire_maul_dm2", 6, 5, "assets/tiles/dire_maul/props", """
+    dm_column_r dm_column_w dm_lamp_r dm_lamp_w dm_fountain_r dm_fountain_w
+    dm_glasshouse_r dm_glasshouse_w dm_planter_r dm_planter_w dm_bench_r dm_bench_w
+    dm_pylon_live dm_pylon_dead dm_bookcase dm_reading_desk dm_orrery dm_stopped_clock
+    dm_banquet_w dm_banquet_r dm_chair dm_candelabrum dm_harp dm_throne
+    dm_ogre_throne dm_ogre_keg dm_ogre_rack dm_ogre_cookpot dm_ogre_barricade dm_tribute_chest""")
 #: THE PLAGUELANDS (docs/archive/plaguelands_art_prompts.md sheets 2 and 3, Kyle 16 Nov 2026).
 _set("plaguelands_buildings", 6, 6, "assets/buildings", """
     pl_bulwark_gate pl_bulwark_apothecary pl_bulwark_palisade pl_bulwark_barracks pl_bulwark_bat_roost pl_bulwark_wagon_shed

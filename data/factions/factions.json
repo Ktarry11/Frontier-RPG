@@ -482,7 +482,13 @@
           "dsx_where_the_herd_goes",
           "dsx_the_fouled_spring",
           "dsx_satyrs_of_mannoroc",
-          "dsx_infernals_in_the_basin"
+          "dsx_infernals_in_the_basin",
+          "dm_the_door_is_open",
+          "dm_the_imp_with_the_key",
+          "dm_seeds_that_bite",
+          "dm_green_grog",
+          "dm_the_drum_and_the_horn",
+          "dm_whoever_beats_the_king"
         ],
         "_rate_note": "Kyle, 14 Dec 2026: \"reduce rep gain for main factions\". Lowered so Exalted comes about 70% of the way through the faction's quests, not 40-50% (qa_factions)."
       },
@@ -3881,7 +3887,18 @@
           "fe_watch_fires",
           "fe_stalkers_on_the_north_coast",
           "fe_windwings_over_the_arches",
-          "fe_the_road_under_ravenwind"
+          "fe_the_road_under_ravenwind",
+          "dm_what_shandris_asked",
+          "dm_the_stopped_clock",
+          "dm_the_weaver_of_hate",
+          "dm_what_the_garden_was",
+          "dm_names_on_ribbons",
+          "dm_ten_thousand_years_of_supper",
+          "dm_the_prince_of_nobody",
+          "dm_the_last_good_evening",
+          "dm_the_sky_that_stopped",
+          "dm_how_it_ends",
+          "dm_a_letter_for_the_morning"
         ]
       },
       "rewards": {
@@ -3939,7 +3956,17 @@
         "The Hatecrest were Highborne once themselves. They went down with Azshara's city and came back as naga, and the ruin-diggers wrap whatever they find in kelp as though it were holy. Shandris believes they're opening the road so that whatever the Highborne carried inland can be carried back to the sea, and that whoever is waiting at the bottom of it is the one who sent them.",
         "She has also noticed that the strange forest's roots run out under the sea along the same line as the Highborne road. Nobody on the island can tell her whether that's chance. The forest's people insist it can't be anything else. Kindal says nothing has been chance since the merge.",
         "Shandris means to reach whatever lies at the end of the road first. She has written twice to the High Priestess to ask what she knows, and had no answer either time. She has asked the people she trusts most to be on the coast with her when she goes, and she has told them plainly that if Tyrande won't tell the Sentinels what they're walking into, they'll find out for themselves."
-      ]
+      ],
+      "dungeon_rep": {
+        "_comment": "A boss kill in Dire Maul pays 75: the Sentinels have wanted to know what's still alive in Eldre'Thalas since Feralas opened (Kyle, 21 Dec 2026).",
+        "per_boss": 75,
+        "dungeons": [
+          "Dire Maul: The Warpwood Quarter",
+          "Dire Maul: The Capital Gardens",
+          "Dire Maul: The Gordok Commons",
+          "Dire Maul: The Evening Before"
+        ]
+      }
     },
     "highbough_tribes": {
       "name": "The Highbough Tribes",

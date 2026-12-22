@@ -1973,7 +1973,7 @@ class CombatEngine:
                     icon_id=drop_def.get("icon_id"),
                     sell_price=drop_def.get("sell_price", 0),
                     rarity=drop_def.get("rarity"),
-                    starts_quest_id=drop_def.get("starts_quest"),
+                    starts_quest_id=drop_def.get("starts_quest") or drop_def.get("starts_quest_id"),
                 )
                 if fit:
                     self.combat_log.append(f"{enemy.name} dropped: {drop_def['name']}!")
@@ -1992,7 +1992,7 @@ class CombatEngine:
                                   if isinstance(it, LootItem) and it.item_id == item_id), None)
                     if stack is not None:
                         self.loot_gained.append(stack)
-                    if drop_def.get("starts_quest"):
+                    if drop_def.get("starts_quest") or drop_def.get("starts_quest_id"):
                         self.combat_log.append("It looks important - open your bag and click it to read it.")
                 else:
                     self.combat_log.append(

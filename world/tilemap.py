@@ -3,6 +3,7 @@
 Tilemap system. Handles zone tilemaps with 4 layers (base, visual, collision, interaction).
 """
 from world.tiles import get_tile, is_walkable
+from world.chunk_grid import ChunkGrid
 from world.chunk_paths import resolve as _chunk_resolve
 
 
@@ -74,7 +75,7 @@ class Tilemap:
         # TILES so the renderer scales the source image to cover exactly
         # that many tiles, matching the landmarks convention.
         self.ground_chunks = []
-        self._ground_chunk_lookup = {}  # (x,y) -> chunk dict
+        self._ground_chunk_lookup = ChunkGrid(width, height)  # (x,y) -> chunk dict
 
         # Layer 3a: water override chunks. Only ever checked against
         # tiles whose base_layer tile_id is actually shallow_water/
@@ -85,7 +86,7 @@ class Tilemap:
         # through to ground_chunks normally. No kind-tag, no ambiguity -
         # this list ONLY ever contains water chunks.
         self.water_chunks = []
-        self._water_chunk_lookup = {}  # (x,y) -> chunk dict
+        self._water_chunk_lookup = ChunkGrid(width, height)  # (x,y) -> chunk dict
 
         # Layer 3b: road segments - linear paths, not rectangular fills.
         # See add_road_segment for the real shape (a start/end tile pair
@@ -111,7 +112,7 @@ class Tilemap:
         # over real walkable ground the way the unclipped water chunk
         # briefly did before that bug was caught and fixed this session.
         self.obstacle_chunks = []
-        self._obstacle_chunk_lookup = {}  # (x,y) -> chunk dict
+        self._obstacle_chunk_lookup = ChunkGrid(width, height)  # (x,y) -> chunk dict
 
         # Where this map sits relative to the world, purely for the map
         # screen's "you are here" labelling. Optional.
@@ -202,15 +203,11 @@ class Tilemap:
             "width_tiles": width_tiles, "height_tiles": height_tiles,
         }
         self.ground_chunks.append(chunk)
-        for dy in range(height_tiles):
-            for dx in range(width_tiles):
-                x, y = anchor_x + dx, anchor_y + dy
-                if 0 <= x < self.width and 0 <= y < self.height:
-                    self._ground_chunk_lookup[(x, y)] = chunk
+        self._ground_chunk_lookup.fill(chunk, anchor_x, anchor_y, width_tiles, height_tiles)
 
     def get_ground_chunk_at(self, x, y):
         """Return the ground chunk covering this tile, or None."""
-        return self._ground_chunk_lookup.get((x, y))
+        return self._ground_chunk_lookup.at(x, y)
 
     def add_water_chunk(self, sprite_key, anchor_x, anchor_y, width_tiles, height_tiles):
         """Register a large WATER texture (layer 3a) covering
@@ -232,17 +229,13 @@ class Tilemap:
             "width_tiles": width_tiles, "height_tiles": height_tiles,
         }
         self.water_chunks.append(chunk)
-        for dy in range(height_tiles):
-            for dx in range(width_tiles):
-                x, y = anchor_x + dx, anchor_y + dy
-                if 0 <= x < self.width and 0 <= y < self.height:
-                    self._water_chunk_lookup[(x, y)] = chunk
+        self._water_chunk_lookup.fill(chunk, anchor_x, anchor_y, width_tiles, height_tiles)
 
     def get_water_chunk_at(self, x, y):
         """Return the water chunk covering this tile, or None. Callers
         should only trust this for tiles whose base_layer tile_id is
         actually shallow_water/deep_water - see add_water_chunk."""
-        return self._water_chunk_lookup.get((x, y))
+        return self._water_chunk_lookup.at(x, y)
 
     def add_road_segment(self, sprite_key, x0, y0, x1, y1, width_tiles=1):
         """Register a linear road/path (layer 3b) from (x0,y0) to
@@ -343,17 +336,13 @@ class Tilemap:
             "width_tiles": width_tiles, "height_tiles": height_tiles,
         }
         self.obstacle_chunks.append(chunk)
-        for dy in range(height_tiles):
-            for dx in range(width_tiles):
-                x, y = anchor_x + dx, anchor_y + dy
-                if 0 <= x < self.width and 0 <= y < self.height:
-                    self._obstacle_chunk_lookup[(x, y)] = chunk
+        self._obstacle_chunk_lookup.fill(chunk, anchor_x, anchor_y, width_tiles, height_tiles)
 
     def get_obstacle_chunk_at(self, x, y):
         """Return the obstacle chunk covering this tile, or None.
         Callers should only trust this for tiles whose collision_layer
         tile_id is actually "cliff"/"wall" - see add_obstacle_chunk."""
-        return self._obstacle_chunk_lookup.get((x, y))
+        return self._obstacle_chunk_lookup.at(x, y)
 
     def add_subzone(self, table_key, x, y, w, h, display_name=None, base_tiles=None):
         """Register a rectangular named region inside this map.

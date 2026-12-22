@@ -1,0 +1,1892 @@
+{
+  "_notes": "Boss loot for Dire Maul (58-60), the High Wilderness's dungeon: its three wings, the evening under the city, and their heroic-only bosses. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_dire_maul_content.py.",
+  "Pusillin": [
+    {
+      "name": "Pusillin's Stolen Trousers",
+      "slot": "legs",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 28,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "haste": 12
+      },
+      "armor_type": "leather",
+      "armor_value": 208,
+      "stat_template": "agi_physical",
+      "item_id": "dm_pusillins_stolen_trousers"
+    },
+    {
+      "name": "Pocket-Warm Ember",
+      "slot": "off_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "fire_spell_power": 30,
+        "crit_chance_spell": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "dm_pocket_warm_ember"
+    },
+    {
+      "name": "Imp-Chewed Belt",
+      "slot": "waist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 34,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 72,
+      "stat_template": "spi_healer",
+      "item_id": "dm_imp_chewed_belt"
+    },
+    {
+      "name": "Key-Ring of the Warpwood",
+      "slot": "ring",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "strength": 10
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "hit_rating": 9
+      },
+      "stat_template": "str_physical",
+      "item_id": "dm_key_ring_of_the_warpwood"
+    }
+  ],
+  "Lethtendris": [
+    {
+      "name": "Lethtendris's Web-Frame",
+      "slot": "off_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 27,
+        "spell_hit_rating": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "dm_lethtendriss_web_frame"
+    },
+    {
+      "name": "Hate-Spun Slippers",
+      "slot": "feet",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "healing_power": 27,
+        "haste": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 76,
+      "stat_template": "spi_healer",
+      "item_id": "dm_hate_spun_slippers"
+    },
+    {
+      "name": "Pimgib's Collar",
+      "slot": "neck",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 18,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "haste": 14
+      },
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dm_pimgibs_collar"
+    },
+    {
+      "name": "Bower-Shadow Cinch",
+      "slot": "waist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 19
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 12,
+        "armor_penetration_pct": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "agi_physical",
+      "item_id": "dm_bower_shadow_cinch"
+    }
+  ],
+  "Hydrospawn": [
+    {
+      "name": "Drowned Statue's Arm",
+      "slot": "two_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 50
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 98,
+        "attack_power": 74
+      },
+      "weapon_damage_min": 145,
+      "weapon_damage_max": 196,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "dm_drowned_statues_arm"
+    },
+    {
+      "name": "Waterlogged Spaulders",
+      "slot": "shoulder",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "spirit": 24
+      },
+      "secondary_stats": {
+        "nature_spell_power": 23,
+        "frost_spell_power": 23
+      },
+      "armor_type": "mail",
+      "armor_value": 299,
+      "stat_template": "int_caster",
+      "item_id": "dm_waterlogged_spaulders"
+    },
+    {
+      "name": "Bracers of the Dry Fountain",
+      "slot": "wrist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 245,
+      "stat_template": "spi_healer",
+      "item_id": "dm_bracers_of_the_dry_fountain"
+    },
+    {
+      "name": "Lily-Pad Buckler",
+      "slot": "off_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 30
+      },
+      "armor_value": 687,
+      "block_value": 80,
+      "stat_template": "str_physical",
+      "item_id": "dm_lily_pad_buckler"
+    }
+  ],
+  "Glasskeeper Naevrin": [
+    {
+      "name": "Naevrin's Long Shears",
+      "slot": "main_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 22
+      },
+      "secondary_stats": {
+        "haste": 14,
+        "hit_rating": 17
+      },
+      "weapon_damage_min": 107,
+      "weapon_damage_max": 145,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "dm_naevrins_long_shears"
+    },
+    {
+      "name": "Evening Gardener's Apron",
+      "slot": "chest",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 39
+      },
+      "armor_type": "cloth",
+      "armor_value": 110,
+      "stat_template": "spi_healer",
+      "item_id": "dm_evening_gardeners_apron"
+    },
+    {
+      "name": "Pane of the Whole Glasshouse",
+      "slot": "trinket",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "dm_pane_of_the_whole_glasshouse"
+    },
+    {
+      "name": "Greenhouse Keeper's Gauntlets",
+      "slot": "hands",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 14,
+        "parry_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 367,
+      "stat_template": "str_physical",
+      "item_id": "dm_greenhouse_keepers_gauntlets"
+    }
+  ],
+  "Zevrim Thornhoof": [
+    {
+      "name": "Zevrim's Offering Knife",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 21,
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 11
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.7,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dm_zevrims_offering_knife"
+    },
+    {
+      "name": "Thornhoof's Cloister Hood",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 27,
+        "fire_spell_power": 27,
+        "haste": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "int_caster",
+      "item_id": "dm_thornhoofs_cloister_hood"
+    },
+    {
+      "name": "Briar-Laced Handguards",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 28,
+        "crit_chance_spell": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 162,
+      "stat_template": "spi_healer",
+      "item_id": "dm_briar_laced_handguards"
+    },
+    {
+      "name": "Hedge-Prowler's Cloak",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 33,
+        "attack_power": 25
+      },
+      "stat_template": "agi_physical",
+      "item_id": "dm_hedge_prowlers_cloak"
+    }
+  ],
+  "Alzzin the Wildshaper": [
+    {
+      "name": "Alzzin's Shed Antler",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 44,
+        "spirit": 34
+      },
+      "secondary_stats": {
+        "attack_power": 66
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "dm_alzzins_shed_antler"
+    },
+    {
+      "name": "Barkhide Breastplate",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 45
+      },
+      "secondary_stats": {
+        "parry_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 562,
+      "stat_template": "str_physical",
+      "item_id": "dm_barkhide_breastplate"
+    },
+    {
+      "name": "Wildshaper's Knotted Totem",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "totem",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "nature_spell_power": 35,
+        "haste": 12
+      },
+      "stat_template": "int_caster",
+      "item_id": "dm_wildshapers_knotted_totem"
+    },
+    {
+      "name": "Seed of the Warpwood",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "healing_power": 21,
+        "haste": 8
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dm_seed_of_the_warpwood"
+    }
+  ],
+  "Isalien": [
+    {
+      "name": "Isalien's Crescent Stave",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 37
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 88
+      },
+      "weapon_damage_min": 67,
+      "weapon_damage_max": 91,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "dm_isaliens_crescent_stave"
+    },
+    {
+      "name": "Moonlit Mail Leggings",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 19
+      },
+      "secondary_stats": {
+        "healing_power": 40
+      },
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "spi_healer",
+      "item_id": "dm_moonlit_mail_leggings"
+    },
+    {
+      "name": "Starsworn Helm",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 19,
+        "intellect": 19,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 476,
+      "stat_template": "str_int_hybrid",
+      "item_id": "dm_starsworn_helm"
+    },
+    {
+      "name": "Quiver-Strap of the Last Watch",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 12
+      },
+      "secondary_stats": {
+        "attack_power": 24,
+        "hit_rating": 10
+      },
+      "armor_type": "mail",
+      "armor_value": 259,
+      "stat_template": "agi_physical",
+      "item_id": "dm_quiver_strap_of_the_last_watch"
+    }
+  ],
+  "Tendris Warpwood": [
+    {
+      "name": "Tendris's Broken Bough",
+      "slot": "two_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "spirit": 39
+      },
+      "secondary_stats": {
+        "healing_power": 59,
+        "crit_chance_spell": 22
+      },
+      "weapon_damage_min": 58,
+      "weapon_damage_max": 79,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "dm_tendriss_broken_bough"
+    },
+    {
+      "name": "Warden's Gate-Stone Girdle",
+      "slot": "waist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "stamina": 13,
+        "strength": 10
+      },
+      "secondary_stats": {
+        "block_value": 11
+      },
+      "armor_type": "plate",
+      "armor_value": 346,
+      "stat_template": "str_physical",
+      "item_id": "dm_wardens_gate_stone_girdle"
+    },
+    {
+      "name": "Rootwalker Treads",
+      "slot": "feet",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 17,
+        "intellect": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 231,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dm_rootwalker_treads"
+    },
+    {
+      "name": "Grey Bark Mantle",
+      "slot": "shoulder",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_penetration": 29,
+        "spell_power": 27
+      },
+      "armor_type": "leather",
+      "armor_value": 176,
+      "stat_template": "int_caster",
+      "item_id": "dm_grey_bark_mantle"
+    }
+  ],
+  "Illyanna Ravenoak": [
+    {
+      "name": "Ravenoak Longbow",
+      "slot": "ranged",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 11
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 9
+      },
+      "weapon_damage_min": 91,
+      "weapon_damage_max": 123,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "dm_ravenoak_longbow"
+    },
+    {
+      "name": "Colonnade Stalker's Hood",
+      "slot": "head",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 27,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "haste": 16
+      },
+      "armor_type": "mail",
+      "armor_value": 299,
+      "stat_template": "agi_physical",
+      "item_id": "dm_colonnade_stalkers_hood"
+    },
+    {
+      "name": "Ferra's Harness-Buckle",
+      "slot": "trinket",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "stat_template": "str_physical",
+      "item_id": "dm_ferras_harness_buckle"
+    },
+    {
+      "name": "Raven-Feather Wraps",
+      "slot": "wrist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 30,
+        "haste": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 76,
+      "stat_template": "spi_healer",
+      "item_id": "dm_raven_feather_wraps"
+    }
+  ],
+  "Magister Kalendris": [
+    {
+      "name": "Kalendris's Cracked Mask",
+      "slot": "head",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {},
+      "secondary_stats": {
+        "shadow_spell_power": 38,
+        "arcane_spell_power": 38
+      },
+      "armor_type": "cloth",
+      "armor_value": 93,
+      "stat_template": "int_caster",
+      "item_id": "dm_kalendriss_cracked_mask"
+    },
+    {
+      "name": "Cloister-Dark Grips",
+      "slot": "hands",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "hit_rating": 10,
+        "crit_chance_physical": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "agi_physical",
+      "item_id": "dm_cloister_dark_grips"
+    },
+    {
+      "name": "Magister's Pylon Rod",
+      "slot": "ranged",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "spell_penetration": 21,
+        "spell_power": 20
+      },
+      "weapon_damage_min": 91,
+      "weapon_damage_max": 123,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "dm_magisters_pylon_rod"
+    },
+    {
+      "name": "Shaded Cloister Greaves",
+      "slot": "feet",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 22,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "haste": 13
+      },
+      "armor_type": "plate",
+      "armor_value": 367,
+      "stat_template": "str_int_hybrid",
+      "item_id": "dm_shaded_cloister_greaves"
+    }
+  ],
+  "Chamberlain Ilveran": [
+    {
+      "name": "Ilveran's Guest List",
+      "slot": "off_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "spirit": 23
+      },
+      "secondary_stats": {
+        "healing_power": 26,
+        "haste": 9
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dm_ilverans_guest_list"
+    },
+    {
+      "name": "Chamberlain's Silver Buttons",
+      "slot": "ring",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "haste": 9,
+        "crit_chance_spell": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "dm_chamberlains_silver_buttons"
+    },
+    {
+      "name": "Long-Table Carving Blade",
+      "slot": "main_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 17
+      },
+      "secondary_stats": {
+        "hit_rating": 12,
+        "crit_chance_physical": 12
+      },
+      "weapon_damage_min": 107,
+      "weapon_damage_max": 145,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "dm_long_table_carving_blade"
+    },
+    {
+      "name": "Usher's Soft-Soled Boots",
+      "slot": "feet",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 23
+      },
+      "secondary_stats": {
+        "haste": 9,
+        "hit_rating": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "agi_physical",
+      "item_id": "dm_ushers_soft_soled_boots"
+    }
+  ],
+  "Immol'thar": [
+    {
+      "name": "Eyestalk of Immol'thar",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "spell_hit_rating": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "dm_eyestalk_of_immolthar"
+    },
+    {
+      "name": "Broken Prison Chain",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 23,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "haste": 14
+      },
+      "armor_type": "plate",
+      "armor_value": 389,
+      "stat_template": "str_physical",
+      "item_id": "dm_broken_prison_chain"
+    },
+    {
+      "name": "Demon-Hide Vest",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 17,
+        "armor_penetration_pct": 21
+      },
+      "armor_type": "leather",
+      "armor_value": 234,
+      "stat_template": "agi_physical",
+      "item_id": "dm_demon_hide_vest"
+    },
+    {
+      "name": "Pylon-Lit Pendant",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21,
+        "spell_power": 16,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dm_pylon_lit_pendant"
+    }
+  ],
+  "Prince Tortheldrin": [
+    {
+      "name": "Tortheldrin's Tarnished Blade",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 43,
+        "intellect": 33
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 32
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.4,
+      "stat_template": "str_int_hybrid",
+      "item_id": "dm_tortheldrins_tarnished_blade"
+    },
+    {
+      "name": "Shen'dralar Prince's Mantle",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "int_caster",
+      "item_id": "dm_shendralar_princes_mantle"
+    },
+    {
+      "name": "Band of Ten Thousand Years",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 14,
+        "spirit": 14
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dm_band_of_ten_thousand_years"
+    },
+    {
+      "name": "Prince's Riding Leathers",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 34
+      },
+      "secondary_stats": {
+        "haste": 12,
+        "attack_power": 30
+      },
+      "armor_type": "leather",
+      "armor_value": 234,
+      "stat_template": "agi_physical",
+      "item_id": "dm_princes_riding_leathers"
+    }
+  ],
+  "Revanchion": [
+    {
+      "name": "Revanchion's Empty Gauntlets",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 17,
+        "agility": 13
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 389,
+      "stat_template": "str_physical",
+      "item_id": "dm_revanchions_empty_gauntlets"
+    },
+    {
+      "name": "Ash-Shroud of the Gallery",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 18
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 9,
+        "spell_power": 14
+      },
+      "stat_template": "int_caster",
+      "item_id": "dm_ash_shroud_of_the_gallery"
+    },
+    {
+      "name": "Smoke-Cured Jerkin",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "attack_power": 30
+      },
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "agi_physical",
+      "item_id": "dm_smoke_cured_jerkin"
+    },
+    {
+      "name": "Burned Gallery Censer",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "healing_power": 31,
+        "haste": 10
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dm_burned_gallery_censer"
+    }
+  ],
+  "Guard Mol'dar": [
+    {
+      "name": "Mol'dar's Door-Hinge",
+      "slot": "main_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 17,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "hit_rating": 8
+      },
+      "weapon_damage_min": 106,
+      "weapon_damage_max": 143,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "dm_moldars_door_hinge"
+    },
+    {
+      "name": "Gordok Bruiser's Hide Wraps",
+      "slot": "wrist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 14,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "hit_rating": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 144,
+      "stat_template": "agi_physical",
+      "item_id": "dm_gordok_bruisers_hide_wraps"
+    },
+    {
+      "name": "Yard-Dog Boots",
+      "slot": "feet",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "stamina": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 231,
+      "stat_template": "spi_healer",
+      "item_id": "dm_yard_dog_boots"
+    },
+    {
+      "name": "Palace Doorknob",
+      "slot": "trinket",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 7
+      },
+      "stat_template": "str_physical",
+      "item_id": "dm_palace_doorknob"
+    }
+  ],
+  "Stomper Kreeg": [
+    {
+      "name": "Kreeg's Mug",
+      "slot": "trinket",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "stat_template": "str_physical",
+      "item_id": "dm_kreegs_mug"
+    },
+    {
+      "name": "Taproom Bouncer's Belt",
+      "slot": "waist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "strength": 22
+      },
+      "secondary_stats": {
+        "haste": 8,
+        "crit_chance_physical": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 231,
+      "stat_template": "str_physical",
+      "item_id": "dm_taproom_bouncers_belt"
+    },
+    {
+      "name": "Ale-Soaked Cowl",
+      "slot": "head",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 88,
+      "stat_template": "spi_healer",
+      "item_id": "dm_ale_soaked_cowl"
+    },
+    {
+      "name": "Tapping Hammer",
+      "slot": "main_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "attack_power": 29,
+        "haste": 10
+      },
+      "weapon_damage_min": 106,
+      "weapon_damage_max": 143,
+      "attack_speed": 2.6,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dm_tapping_hammer"
+    }
+  ],
+  "Guard Fengus": [
+    {
+      "name": "Fengus's Bent War Horn",
+      "slot": "ranged",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "gun",
+      "primary_stats": {
+        "agility": 11
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 9
+      },
+      "weapon_damage_min": 91,
+      "weapon_damage_max": 123,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "dm_fenguss_bent_war_horn"
+    },
+    {
+      "name": "Kennelmaster's Gloves",
+      "slot": "hands",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dm_kennelmasters_gloves"
+    },
+    {
+      "name": "Mastiff-Fur Shawl",
+      "slot": "shoulder",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 33
+      },
+      "armor_type": "cloth",
+      "armor_value": 93,
+      "stat_template": "spi_healer",
+      "item_id": "dm_mastiff_fur_shawl"
+    },
+    {
+      "name": "Spiked Dog Collar",
+      "slot": "neck",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 19
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 15,
+        "crit_chance_physical": 9
+      },
+      "stat_template": "str_physical",
+      "item_id": "dm_spiked_dog_collar"
+    }
+  ],
+  "Guard Slip'kik": [
+    {
+      "name": "Slip'kik's Frozen Club",
+      "slot": "main_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 14
+      },
+      "secondary_stats": {
+        "attack_power": 29,
+        "hit_rating": 12
+      },
+      "weapon_damage_min": 107,
+      "weapon_damage_max": 145,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "dm_slipkiks_frozen_club"
+    },
+    {
+      "name": "Cellar-Frost Robe",
+      "slot": "chest",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {},
+      "secondary_stats": {
+        "shadow_spell_power": 44,
+        "frost_spell_power": 44
+      },
+      "armor_type": "cloth",
+      "armor_value": 110,
+      "stat_template": "int_caster",
+      "item_id": "dm_cellar_frost_robe"
+    },
+    {
+      "name": "Hobnailed Ice Treads",
+      "slot": "feet",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 367,
+      "stat_template": "str_physical",
+      "item_id": "dm_hobnailed_ice_treads"
+    },
+    {
+      "name": "Chilblain Ring",
+      "slot": "ring",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 16
+      },
+      "secondary_stats": {
+        "nature_spell_power": 16,
+        "hit_rating": 9
+      },
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dm_chilblain_ring"
+    }
+  ],
+  "Captain Kromcrush": [
+    {
+      "name": "Kromcrush's Second-Best Axe",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 59
+      },
+      "secondary_stats": {
+        "haste": 33,
+        "crit_chance_physical": 33
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "dm_kromcrushs_second_best_axe"
+    },
+    {
+      "name": "Rampart Lookout's Leggings",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 17
+      },
+      "secondary_stats": {
+        "attack_power": 35,
+        "crit_chance_physical": 15
+      },
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "agi_physical",
+      "item_id": "dm_rampart_lookouts_leggings"
+    },
+    {
+      "name": "Captain's Lucky Shrunken Head",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 19
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 11,
+        "armor_penetration_pct": 13
+      },
+      "stat_template": "agi_physical",
+      "item_id": "dm_captains_lucky_shrunken_head"
+    },
+    {
+      "name": "Officer's Looted Robe",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "spell_power": 37,
+        "spell_hit_rating": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 117,
+      "stat_template": "int_caster",
+      "item_id": "dm_officers_looted_robe"
+    }
+  ],
+  "King Gordok": [
+    {
+      "name": "Dented Crown of the Gordok",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 476,
+      "stat_template": "str_physical",
+      "item_id": "dm_dented_crown_of_the_gordok"
+    },
+    {
+      "name": "King's Curtain",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "haste": 9,
+        "spell_hit_rating": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "dm_kings_curtain"
+    },
+    {
+      "name": "Barrel-Stave Bulwark",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 32
+      },
+      "armor_value": 728,
+      "block_value": 85,
+      "stat_template": "str_physical",
+      "item_id": "dm_barrel_stave_bulwark"
+    },
+    {
+      "name": "Treaty of the Gordok",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 24,
+        "crit_chance_spell": 9
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dm_treaty_of_the_gordok"
+    }
+  ],
+  "Majordomo Saelhir": [
+    {
+      "name": "Saelhir's Rapier",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 33,
+        "parry_rating": 29
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "dm_saelhirs_rapier"
+    },
+    {
+      "name": "Spotless White Gloves",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "spell_power": 26
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "int_caster",
+      "item_id": "dm_spotless_white_gloves"
+    },
+    {
+      "name": "Silver Serving Dome",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 32
+      },
+      "armor_value": 728,
+      "block_value": 85,
+      "stat_template": "spi_healer",
+      "item_id": "dm_silver_serving_dome"
+    },
+    {
+      "name": "Under-Butler's Waistcoat",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 29,
+        "intellect": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 234,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dm_under_butlers_waistcoat"
+    }
+  ],
+  "Captain Thalendir": [
+    {
+      "name": "Thalendir's Crescent Glaive",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 40
+      },
+      "secondary_stats": {
+        "hit_rating": 30,
+        "crit_chance_physical": 30
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "dm_thalendirs_crescent_glaive"
+    },
+    {
+      "name": "Eventide Watch Pauldrons",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 27,
+        "strength": 21
+      },
+      "secondary_stats": {
+        "parry_rating": 16
+      },
+      "armor_type": "plate",
+      "armor_value": 476,
+      "stat_template": "str_physical",
+      "item_id": "dm_eventide_watch_pauldrons"
+    },
+    {
+      "name": "Gate-Lamp Lens",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 24
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dm_gate_lamp_lens"
+    },
+    {
+      "name": "Watchman's Quiet Boots",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 24
+      },
+      "secondary_stats": {
+        "haste": 9,
+        "attack_power": 21
+      },
+      "armor_type": "leather",
+      "armor_value": 162,
+      "stat_template": "agi_physical",
+      "item_id": "dm_watchmans_quiet_boots"
+    }
+  ],
+  "Starwright Ilthalas": [
+    {
+      "name": "Ilthalas's Pocket Orrery",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "haste": 9,
+        "spell_hit_rating": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "dm_ilthalass_pocket_orrery"
+    },
+    {
+      "name": "Star-Pale Vestments",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 26
+      },
+      "secondary_stats": {
+        "spell_power": 34,
+        "spell_hit_rating": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 117,
+      "stat_template": "int_caster",
+      "item_id": "dm_star_pale_vestments"
+    },
+    {
+      "name": "Ring of the Fixed Star",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 11
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 9
+      },
+      "stat_template": "agi_physical",
+      "item_id": "dm_ring_of_the_fixed_star"
+    },
+    {
+      "name": "Astronomer's Spyglass Rod",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 28,
+        "haste": 8
+      },
+      "weapon_damage_min": 104,
+      "weapon_damage_max": 141,
+      "attack_speed": 1.9,
+      "stat_template": "spi_healer",
+      "item_id": "dm_astronomers_spyglass_rod"
+    }
+  ],
+  "The Host at Supper": [
+    {
+      "name": "The Host's Carving Knife",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 30
+      },
+      "secondary_stats": {
+        "haste": 11,
+        "crit_chance_physical": 11
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "dm_the_hosts_carving_knife"
+    },
+    {
+      "name": "The Lady's Bladed Fan",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 23
+      },
+      "secondary_stats": {
+        "hit_rating": 11,
+        "crit_chance_physical": 11
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "dm_the_ladys_bladed_fan"
+    },
+    {
+      "name": "The General's Dress Bracers",
+      "slot": "wrist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 17,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 389,
+      "stat_template": "str_int_hybrid",
+      "item_id": "dm_the_generals_dress_bracers"
+    },
+    {
+      "name": "Napkin of the Unfinished Supper",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 10,
+        "spell_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "int_caster",
+      "item_id": "dm_napkin_of_the_unfinished_supper"
+    }
+  ],
+  "Prince Tortheldrin, the Evening Before": [
+    {
+      "name": "Tortheldrin's Untarnished Blade",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 20,
+        "agility": 16
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 13
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "dm_tortheldrins_untarnished_blade"
+    },
+    {
+      "name": "Mantle of the Last Good Evening",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "healing_power": 38,
+        "haste": 11
+      },
+      "armor_type": "mail",
+      "armor_value": 317,
+      "stat_template": "spi_healer",
+      "item_id": "dm_mantle_of_the_last_good_evening"
+    },
+    {
+      "name": "Prince's Answered Question",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "haste": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "dm_princes_answered_question"
+    },
+    {
+      "name": "Evening Court Leggings",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 35
+      },
+      "secondary_stats": {
+        "haste": 12,
+        "hit_rating": 15
+      },
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "agi_physical",
+      "item_id": "dm_evening_court_leggings"
+    }
+  ],
+  "The Unspent Hour": [
+    {
+      "name": "Second Hand of the Stopped Clock",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 23
+      },
+      "secondary_stats": {
+        "haste": 15,
+        "attack_power": 35
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "dm_second_hand_of_the_stopped_clock"
+    },
+    {
+      "name": "Hourglass-Sand Slippers",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "haste": 10,
+        "spell_hit_rating": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "int_caster",
+      "item_id": "dm_hourglass_sand_slippers"
+    },
+    {
+      "name": "Minute-Hand Mace",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 28
+      },
+      "secondary_stats": {
+        "healing_power": 29,
+        "haste": 11
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "dm_minute_hand_mace"
+    },
+    {
+      "name": "Clockface Guard",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 32
+      },
+      "armor_value": 728,
+      "block_value": 85,
+      "stat_template": "str_physical",
+      "item_id": "dm_clockface_guard"
+    }
+  ]
+}

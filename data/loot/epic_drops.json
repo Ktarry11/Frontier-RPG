@@ -153,6 +153,22 @@
       "dungeon": "The Ascendant Spire: The Command Spire",
       "chance": 0.05
     },
+    "Alzzin the Wildshaper": {
+      "dungeon": "Dire Maul: The Warpwood Quarter",
+      "chance": 0.05
+    },
+    "Prince Tortheldrin": {
+      "dungeon": "Dire Maul: The Capital Gardens",
+      "chance": 0.05
+    },
+    "King Gordok": {
+      "dungeon": "Dire Maul: The Gordok Commons",
+      "chance": 0.05
+    },
+    "Prince Tortheldrin, the Evening Before": {
+      "dungeon": "Dire Maul: The Evening Before",
+      "chance": 0.05
+    },
     "Celebras the Cursed": {
       "dungeon": "Maraudon: The Wicked Grotto",
       "chance": 0.05
@@ -16892,6 +16908,446 @@
       "heirloom_id": null,
       "power_scale": 3,
       "boss": "Hierarch Cassius Morvaine"
+    },
+    {
+      "item_id": "epic_idol_of_the_last_shape",
+      "name": "Idol of the Last Shape",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "idol",
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "mp5": 7
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_idol_idolofferocity",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "Carved with a wolf, a bear, a cat and a stag, and one face at the bottom that's been scratched out.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [],
+      "socket_bonus": {},
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Alzzin the Wildshaper"
+    },
+    {
+      "item_id": "epic_robe_of_the_watered_garden",
+      "name": "Robe of the Watered Garden",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "healing_power": 60,
+        "haste": 17
+      },
+      "armor_value": 151,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_inv_chest_cloth_45",
+      "required_level": 60,
+      "sell_price": 35918,
+      "flavor_text": "The hem's still wet. It belonged to a gardener who hasn't finished her rounds yet.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "spirit": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Alzzin the Wildshaper"
+    },
+    {
+      "item_id": "epic_sceptre_of_the_five_pylons",
+      "name": "Sceptre of the Five Pylons",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 41
+      },
+      "secondary_stats": {},
+      "armor_value": 0,
+      "weapon_damage_min": 158,
+      "weapon_damage_max": 215,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_inv_mace_15",
+      "required_level": 60,
+      "sell_price": 34122,
+      "flavor_text": "Five blue stones run up the handle. Four of them have gone dark, and the last one flickers when you hold it.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "intellect": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Prince Tortheldrin"
+    },
+    {
+      "item_id": "epic_sabatons_of_the_long_avenue",
+      "name": "Sabatons of the Long Avenue",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 11,
+        "crit_chance_physical": 11
+      },
+      "armor_value": 504,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_feet_plate_01",
+      "required_level": 60,
+      "sell_price": 23347,
+      "flavor_text": "The prince's own guard walked the avenue in these every night for ten thousand years, and the soles show it.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "strength": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Prince Tortheldrin"
+    },
+    {
+      "item_id": "epic_gordoks_big_mantle",
+      "name": "Gordok's Big Mantle",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "attack_power": 32
+      },
+      "armor_value": 410,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_shoulder_mail_1",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "It's a rug. It was a very good rug before the king cut a hole in it for his head.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "agility": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "King Gordok"
+    },
+    {
+      "item_id": "epic_the_clans_good_shield",
+      "name": "The Clan's Good Shield",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": null,
+      "primary_stats": {
+        "stamina": 35
+      },
+      "secondary_stats": {},
+      "armor_value": 943,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 110,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_shield_2",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "The Gordok only have one good shield. It's been passed down from king to king, usually by hitting the last one with it.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "stamina": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "King Gordok"
+    },
+    {
+      "item_id": "epic_lamplight_greatstaff",
+      "name": "Lamplight Greatstaff",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "spell_power": 93,
+        "crit_chance_spell": 25
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 87,
+      "weapon_damage_max": 118,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_staff_2",
+      "required_level": 60,
+      "sell_price": 44898,
+      "flavor_text": "The lamp at the top was lit ten thousand years ago this evening, and nobody's needed to light it since.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "red",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "intellect": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Prince Tortheldrin, the Evening Before"
+    },
+    {
+      "item_id": "epic_circlet_of_the_unbroken_city",
+      "name": "Circlet of the Unbroken City",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {},
+      "armor_value": 128,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_inv_crown_02",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "Tortheldrin was going to give it to his sister in the morning.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "spirit": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Prince Tortheldrin, the Evening Before"
     },
     {
       "item_id": "epic_mantle_of_the_penitent_son",
