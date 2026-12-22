@@ -249,6 +249,15 @@ class Roamer:
 
 
 # --------------------------------------------------------------------------------------------------- all of them
+def _count(key):
+    """For the achievements (world/achievements.py)."""
+    try:
+        from world.atlas import record
+        record().bump(key)
+    except Exception:                          # noqa: BLE001
+        pass
+
+
 class Roaming:
     def __init__(self):
         self.clock = 0.0                 # play time out in the world, which decides which of its maps one is on
@@ -293,6 +302,8 @@ class Roaming:
         for r in self.here:
             said = r.tick(min(dt, 0.1), hero, awake)
             if said:
+                if said == "lost":
+                    _count("giants_lost")
                 return said, r
         return None
 
@@ -323,6 +334,7 @@ class Roaming:
         if r is None:
             return
         if won:
+            _count(f"giant:{r.name}")
             self.down[r.name] = float(data()[r.name].get("back_after", 1800))
             self.here = [x for x in self.here if x is not r]
         else:

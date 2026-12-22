@@ -35,7 +35,9 @@
     "coral_gardens": "The Coral Gardens",
     "brine_marches": "The Brine Marches",
     "glow_plains": "The Glow Plains",
-    "lantern_trench": "The Lantern Trench"
+    "lantern_trench": "The Lantern Trench",
+    "fire_plume_ridge": "Fire Plume Ridge",
+    "understory": "The Understory"
   },
   "gear_recipes": {
     "Copper Chain Belt": "blacksmith_copper_chain_belt",
@@ -159,6 +161,7 @@
     "Sigilforged Chain Leggings": "spx_spellforger_legs_52_5",
     "Keenedge Longsword": "spx_weaponsmith_main_hand_45_0",
     "Ripclaw Knuckles": "spx_weaponsmith_main_hand_52_5",
+    "Stegoplate Shield": "ugp_stegoplate_shield",
     "Heavy Leather Boots": "lw_heavy_leather_boots",
     "Hexhide Belt": "lw_light_agint_belt",
     "Hexhide Bracers": "lw_light_agint_bracers",
@@ -525,6 +528,7 @@
     "Red Coral Band": "sea_red_coral_band",
     "Goldspun Spellband": "spx_goldsmith_ring_45_0",
     "Filigree Orrery Charm": "spx_goldsmith_trinket_52_5",
+    "Fly-in-Tar Ring": "ugp_fly_in_tar_ring",
     "Greater Magic Wand": "ench_greater_magic_wand",
     "Lesser Magic Wand": "ench_lesser_magic_wand",
     "Lesser Eternal Wand": "ench_lesser_eternal_wand"
@@ -23788,6 +23792,1332 @@
       }
     },
     {
+      "quest_id": "cb_fp_gutterflame",
+      "title": "Wanted: Gutterflame",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in an ash scout's small, smudged hand, with one corner burned away: there's a fire elemental in the Fire Runs that's stopped wandering and started digging. He's called Gutterflame, and he scrapes at the banks until the lava spills over and finds itself a new way down. He's moved one stream forty paces toward the west road already. Take a group, because he gets bigger whenever he stands in the flow. Signed, Merrin Vale, Fire Plume Ridge.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Gutterflame",
+          "count": 1,
+          "zone": "fire_plume_ridge",
+          "label": "Kill Gutterflame in the Fire Runs"
+        }
+      ],
+      "accept_text": "Keep him out on the cold rock and don't let him back into the stream. He's half the size when he's dry.",
+      "turn_in_text": "The stream's running where it used to, and the road's still a road. There's a big pouch under the board, and it only smells a little bit of smoke.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_fp_west_road",
+      "title": "The West Road Is Warm",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Printed in a lookout's enormous capitals, so that nobody can say they didn't see it: I can watch the west road from my tower, and I don't like what I'm watching. The scorchers climb out of the Fire Runs and stand about on it. The slag comes after them, the cinders blow down off the Plume, and the pterrordax sit up on the rocks and wait for somebody to fall over. I can't leave the tower, or I'd do it myself. Signed, Lookout Jonty, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fire Run Scorcher",
+          "count": 4,
+          "zone": "fire_plume_ridge",
+          "label": "Fire Run Scorchers in the Fire Runs"
+        },
+        {
+          "type": "kill",
+          "target": "Living Slag",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Living Slag in the Fire Runs"
+        },
+        {
+          "type": "kill",
+          "target": "Plume Cinder",
+          "count": 4,
+          "zone": "fire_plume_ridge",
+          "label": "Plume Cinders blowing off the Plume"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Pterrordax",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Ridge Pterrordax over the ridge"
+        }
+      ],
+      "accept_text": "The bridges of black crust are safe to walk on. If one of them's glowing, it isn't finished yet.",
+      "turn_in_text": "I watched you the whole way through the spyglass, and I cheered twice. You won't have heard it. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_cinder_fields",
+      "title": "Tails in the Cinders",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned up by a Norwegian professor, with a careful drawing of a tail club and an arrow showing which end to avoid: the ankylosaurs in the Cinder Fields have found out that hot ash is good for their skin, and now they won't share it. They've broken two of my tripods and one of my students. The tar beasts are out there as well, with the slag behind them and the big gorillas wandering through. Please thin them out a little, and stand at the front end of everything. Signed, Sverre Lien, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ashfoot Ankylosaur",
+          "count": 4,
+          "zone": "fire_plume_ridge",
+          "label": "Ashfoot Ankylosaurs in the Cinder Fields"
+        },
+        {
+          "type": "kill",
+          "target": "Cinder Tar Beast",
+          "count": 4,
+          "zone": "fire_plume_ridge",
+          "label": "Cinder Tar Beasts in the Cinder Fields"
+        },
+        {
+          "type": "kill",
+          "target": "Living Slag",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Living Slag among the cinders"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Gorilla",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Ridge Gorillas near the Third Pylon"
+        }
+      ],
+      "accept_text": "The club swings low. If the tail goes up and to the left, then you should already be going to the right.",
+      "turn_in_text": "The tripods are back up, and so is the student. He wants to know if you'll sign his cast. Marks are in the tin under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_slag",
+      "title": "Garrik Wants the Good Slag",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A smith's short, square writing: there's slag that's rubbish, and there's slag that's been through the volcano so many times that nothing's left in it but the good part. The Living Slag up in the Fire Runs is the second kind, and the scorchers carry bits of it about stuck to their feet. I melt it into hinges, and they never squeak. Bring me enough of it for the Refuge's new gate. Signed, Garrik Holloway, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_fp_clean_slag",
+          "count": 8,
+          "label": "Clean Slag from Living Slag and Fire Run Scorchers"
+        }
+      ],
+      "accept_text": "If it rings when you knock it, that's the good stuff. If it swears at you, it isn't dead yet.",
+      "turn_in_text": "That'll hang a gate that even King Mosh would have to think about. Marks are under the board, and the hinges are going to be beautiful.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_plume_round",
+      "title": "Once Round the Mountain",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned on a scrap of brown wrapping paper, in an ash scout's hand: somebody has to go once round the mountain every day and look at it, and today I've twisted my ankle. You start in the Fire Runs and see how high the lava's come. You go across to the Cinder Fields and see how much of it's new. Then you go right up to the foot of the Plume and listen. Signed, Merrin Vale, Fire Plume Ridge.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "radius": 8,
+          "count": 1,
+          "label": "See how high the lava's come in the Fire Runs",
+          "target_x": 60,
+          "target_y": 115
+        },
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Cinder Fields",
+          "target_x": 163,
+          "target_y": 107
+        },
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "radius": 8,
+          "count": 1,
+          "label": "Listen at the foot of the Plume",
+          "target_x": 107,
+          "target_y": 86
+        }
+      ],
+      "accept_text": "A mountain that grumbles is all right. It's when it stops that I want to hear about it straight away.",
+      "turn_in_text": "Grumbling, you say, and about the same as yesterday. Then we can all sleep in our beds. Marks are under the board, and thank you for being my ankle.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_clinkerback",
+      "title": "Wanted: Clinkerback",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written by a very excited professor who's run out of room and carried on up the side of the page: there's an ankylosaur in the Cinder Fields that's lain in the embers for so long that his armour's gone red hot, and it hasn't cooled since. We've named him Clinkerback. He'd be the finest animal on this whole ridge if he hadn't started setting fire to the east road. I've been told that somebody has to stop him, and I've been told that it can't be me. Signed, Sverre Lien, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Clinkerback",
+          "count": 1,
+          "zone": "fire_plume_ridge",
+          "label": "Kill Clinkerback in the Cinder Fields"
+        }
+      ],
+      "accept_text": "Don't let him turn round on you. When he bowls somebody into the ash, pull them out quickly, because it's still burning underneath.",
+      "turn_in_text": "I've written his measurements in my good book, and I've cried on the page a bit. The east road's open. Your pouch is under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_fp_scar_edge",
+      "title": "Along the Edge of the Scar",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A night elf's thin, beautiful writing, pressed so hard that it's torn the paper: the hive at the Slithering Scar doesn't sleep any more. The workers haul dirt out all night, the tunnelers go down after them, and the wasps and the reavers stand guard round the whole edge of it. They're coming up a little farther east every morning. Please push them back to where they were last week, and don't follow them down. Signed, Quintis Jonespyre, above the Scar.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gorishi Worker",
+          "count": 4,
+          "zone": "fire_plume_ridge",
+          "label": "Gorishi Workers at the Slithering Scar"
+        },
+        {
+          "type": "kill",
+          "target": "Gorishi Wasp",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Gorishi Wasps over the Scar"
+        },
+        {
+          "type": "kill",
+          "target": "Gorishi Reaver",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Gorishi Reavers round the edge"
+        },
+        {
+          "type": "kill",
+          "target": "Gorishi Tunneler",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Gorishi Tunnelers at the Scar"
+        }
+      ],
+      "accept_text": "Kill the ones that are facing away from the hole first. Those are the ones that know where they're going.",
+      "turn_in_text": "They've gone back to last week's line. I moved my stakes this morning and it felt like winning something. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_under_the_third",
+      "title": "Noise Round the Third Pylon",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A dwarf runekeeper's tidy print, with a rune in the margin that's been crossed out and done again: I take a reading at the Third Pylon every day, and I need ten minutes of quiet to do it in. I don't get ten minutes. The gorillas come through and pick up my instruments. The devilsaurs come through after the gorillas, the pterrordax come down on whatever's been dropped, and the cinders blow about and singe the paper. Give me one quiet morning, please. Signed, Brunna Flintlock, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ridge Gorilla",
+          "count": 4,
+          "zone": "fire_plume_ridge",
+          "label": "Ridge Gorillas round the Third Pylon"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Devilsaur",
+          "count": 2,
+          "zone": "fire_plume_ridge",
+          "label": "Ridge Devilsaurs near the Third Pylon"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Pterrordax",
+          "count": 4,
+          "zone": "fire_plume_ridge",
+          "label": "Ridge Pterrordax over the ridge"
+        },
+        {
+          "type": "kill",
+          "target": "Plume Cinder",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Plume Cinders drifting down"
+        }
+      ],
+      "accept_text": "If you see a gorilla holding a brass thing with a needle in it, I'd like that back.",
+      "turn_in_text": "Eleven whole minutes, and I got my reading. It says the same as yesterday, but it says it very clearly. Marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_ribs",
+      "title": "Hot Off the Ridge",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Painted in gravy, or something very like gravy, in big friendly letters: the ankylosaurs in the Cinder Fields lie in hot ash all day long, so the meat's half cooked before I ever get to it. The big gorillas roll about in the same ash, and they come up spicy. I've got forty people to feed, and eleven of those are scholars, and scholars eat like calves. Bring me a good load of it and don't let it go cold. Signed, Big Hanno, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_fp_ash_ribs",
+          "count": 8,
+          "label": "Ash-Baked Meat from Ashfoot Ankylosaurs and Ridge Gorillas"
+        }
+      ],
+      "accept_text": "Wrap it in big leaves and walk fast. If you eat any on the way, then I'll know, because you'll look happy.",
+      "turn_in_text": "There's one plate left, and it's got your name on it in gravy. Marks are under the board, and under the marks there's a napkin.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_three_views",
+      "title": "What the Pass Looks Like Today",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "In a tauren hunter's careful hand, with a paw print at the bottom that isn't his: I like to know who's come in by the back gate. Go down and look at the Silithus Pass, and don't try the way through, because it's shut. Look over the edge of the Slithering Scar on your way back and see whether they've dug it any wider. Then climb up to the Third Pylon, where you can see the lot of it at once. Signed, Torwa Pathfinder, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "radius": 8,
+          "count": 1,
+          "label": "Look at the Silithus Pass",
+          "target_x": 16,
+          "target_y": 124
+        },
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the edge of the Slithering Scar",
+          "target_x": 124,
+          "target_y": 145
+        },
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "radius": 8,
+          "count": 1,
+          "label": "Look back over it all from the Third Pylon",
+          "target_x": 181,
+          "target_y": 59
+        }
+      ],
+      "accept_text": "Count the feet, and don't bother with the bodies. They've got six each, so it goes quicker than you'd think.",
+      "turn_in_text": "Nobody new in the pass, then, and the hole's no wider. That's a good day out there. Marks are under the board, and my raptor says hello.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_ssirk",
+      "title": "Wanted: Clutch-Lord Ssirk",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned with four different pins by somebody who really wanted it to stay up: the hive's made itself a general. The reavers used to fight as if they'd never met each other, and since last week they've fought in lines. There's a big one behind them called Clutch-Lord Ssirk, and wherever he looks, they go. If he learns much more, then I don't think the ridge will hold. Take friends who listen to each other. Signed, Quintis Jonespyre, above the Scar.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Clutch-Lord Ssirk",
+          "count": 1,
+          "zone": "fire_plume_ridge",
+          "label": "Kill Clutch-Lord Ssirk at the Slithering Scar"
+        }
+      ],
+      "accept_text": "Watch the ground as much as you watch him. When he goes quiet, he's already underneath somebody.",
+      "turn_in_text": "They were tripping over each other again by the evening, and I've never been so pleased to see bad soldiering. Your pouch is under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_fp_east_road",
+      "title": "Ten Yards of Road",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A stonemason's pencil on the back of an invoice: I've been asked to mend the east road, and I can mend it at ten yards a day if nothing's on fire. Something's always on fire. The slag crawls up and lies down in the holes I've dug, the tar beasts put out my lamps and the cinders light them again, and the scorchers stand there and watch. I'm a patient woman, and I've run out. Signed, Dunna Copperlode, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Living Slag",
+          "count": 4,
+          "zone": "fire_plume_ridge",
+          "label": "Living Slag on the east road"
+        },
+        {
+          "type": "kill",
+          "target": "Cinder Tar Beast",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Cinder Tar Beasts in the Cinder Fields"
+        },
+        {
+          "type": "kill",
+          "target": "Plume Cinder",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Plume Cinders off the Plume"
+        },
+        {
+          "type": "kill",
+          "target": "Fire Run Scorcher",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Fire Run Scorchers"
+        }
+      ],
+      "accept_text": "If one of them's lying in a hole that I've dug, then get it out before you kill it. I'm not digging it twice.",
+      "turn_in_text": "I did twelve yards today, and it's the best twelve yards in Kalimdor. Marks are under the board, and do mind the wet bit.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_big_things",
+      "title": "Too Many Big Things",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "From the lookout again, and underlined so hard that the pencil's gone through: I keep a list of what I can see from the tower, and it's meant to fit on one page. Today it's gone over. There's ankylosaurs on the road, gorillas on the rocks, pterrordax on everything, and I've counted more devilsaurs than I've got fingers to hold up. Please get my list back onto one page. Signed, Lookout Jonty, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ashfoot Ankylosaur",
+          "count": 3,
+          "zone": "fire_plume_ridge",
+          "label": "Ashfoot Ankylosaurs in the Cinder Fields"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Gorilla",
+          "count": 4,
+          "zone": "fire_plume_ridge",
+          "label": "Ridge Gorillas on the ridge"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Pterrordax",
+          "count": 4,
+          "zone": "fire_plume_ridge",
+          "label": "Ridge Pterrordax on the ridge"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Devilsaur",
+          "count": 2,
+          "zone": "fire_plume_ridge",
+          "label": "Ridge Devilsaurs near the Third Pylon"
+        }
+      ],
+      "accept_text": "If the ground starts shaking, that isn't on my list, that's the king. You want to be in the trees for that one.",
+      "turn_in_text": "One page, with room for a drawing at the bottom, so I've drawn you. Marks are under the board. The drawing's not very good.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_wasp_wings",
+      "title": "Wings for Fizzy",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A goblin's writing, in three colours of ink and with a very hopeful diagram: a wasp the size of a dog can hover in a hot wind and carry another wasp, and I can't get one lousy barrel off the ground. It's got to be the wings. The Gorishi Wasps out at the Slithering Scar have the big clear ones, and the reavers grow a small stiff pair that they never use. I need both kinds, and I need them with no holes in. Signed, Fizzy Quillbucket, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_fp_wasp_wing",
+          "count": 8,
+          "label": "Silithid Wings from Gorishi Wasps and Gorishi Reavers"
+        }
+      ],
+      "accept_text": "Hit them anywhere that isn't a wing. I know it's mostly wing, and I didn't say it'd be easy.",
+      "turn_in_text": "It got off the ground! It went straight in through the inn window, and Dossie isn't speaking to me, but it flew. Marks are under the board, if they're not on the roof.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_fp_dinner_rounds",
+      "title": "Lunch for the Lonely Ones",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fire_plume_ridge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "More of the gravy handwriting, and this time there's a list: some of our people sit out on that ridge all day by themselves, and they forget that they've got stomachs. So I leave a basket for them, and today my knees say that I'm not going. Take one to the druid's rocks by the Slithering Scar. Leave one at the Third Pylon where Brunna does her sums, and one in the Cinder Fields for whichever professor's stuck out there. Signed, Big Hanno, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "radius": 8,
+          "count": 1,
+          "label": "Leave a basket by the Slithering Scar",
+          "target_x": 124,
+          "target_y": 145
+        },
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "radius": 8,
+          "count": 1,
+          "label": "Leave a basket at the Third Pylon",
+          "target_x": 181,
+          "target_y": 59
+        },
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "radius": 8,
+          "count": 1,
+          "label": "Leave a basket in the Cinder Fields",
+          "target_x": 163,
+          "target_y": 107
+        }
+      ],
+      "accept_text": "Put a stone on the lid. The gorillas can undo a knot, but they haven't worked out stones.",
+      "turn_in_text": "All three baskets came back empty, and one's got a note in it that says 'more pie'. Marks are under the board, and so is a bit of the pie.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fire_plume_ridge",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_moss_and_lantern",
+      "title": "Wanted: Moss-and-Lantern",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A lampwright's notice, on good paper, with a smear of glowing green across the top: the biggest of the mossbacks has walked in under the lamps and she won't walk out again. We call her Moss-and-Lantern. She sat down on the main cable, and half the Lamp Garden's been dark for two days. I've asked her nicely, and I've pushed, and I've tried a carrot. Take a group, because she's older than the lamps are and she isn't afraid of anybody. Signed, Odda Kettlestone, Lampside Camp.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Moss-and-Lantern",
+          "count": 1,
+          "zone": "understory",
+          "label": "Kill Moss-and-Lantern in the Moss Fields"
+        }
+      ],
+      "accept_text": "She's slow, but when she decides to sit on somebody, she means it. Get them out from under her quickly.",
+      "turn_in_text": "The lamps came back on one after the other, all down the garden, and I'm not ashamed to say that I clapped. Your pouch is under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_us_lamp_garden",
+      "title": "Moths Round the Lamps",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The same hand, a little crosser: there's a wonderful thing about a lamp that's burned for ten thousand years, and it's that every moth in the world knows about it. They put the glass out with their dust. The bloodpetals have grown up the posts, the drones are trying to sort the bloodpetals, and the mossbacks come and eat the mess. I can only clean one lamp at a time. Please thin them all out for me. Signed, Odda Kettlestone, Lampside Camp.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Garden Moth",
+          "count": 4,
+          "zone": "understory",
+          "label": "Garden Moths in the Lamp Garden"
+        },
+        {
+          "type": "kill",
+          "target": "Lamplit Bloodpetal",
+          "count": 4,
+          "zone": "understory",
+          "label": "Lamplit Bloodpetals in the Lamp Garden"
+        },
+        {
+          "type": "kill",
+          "target": "Garden Sorting Drone",
+          "count": 3,
+          "zone": "understory",
+          "label": "Garden Sorting Drones"
+        },
+        {
+          "type": "kill",
+          "target": "Understory Mossback",
+          "count": 3,
+          "zone": "understory",
+          "label": "Understory Mossbacks in the Moss Fields"
+        }
+      ],
+      "accept_text": "Don't breathe in when one of the moths goes off. It's only dust, but you'll be glowing for a week.",
+      "turn_in_text": "Nine clean lamps, and I could read my own writing by them. It isn't very good, is it? Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_quiet_water",
+      "title": "What's Under the Blind Water",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by a professor from Spain who writes very fast and underlines the frightening parts: nothing in the Blind Water has ever needed eyes, so everything that lives in it listens instead. The crocolisks lie on the bottom and wait for a footstep. The crabs feel you through the stones. The drones walk through the shallows as if none of that mattered, and the keepers from the Long Gallery come down to see what the noise is. I've got samples to take on that shore. Signed, Ines Vidal, the Nursery.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Blind Water Crocolisk",
+          "count": 4,
+          "zone": "understory",
+          "label": "Blind Water Crocolisks"
+        },
+        {
+          "type": "kill",
+          "target": "Blind Water Crab",
+          "count": 4,
+          "zone": "understory",
+          "label": "Blind Water Crabs"
+        },
+        {
+          "type": "kill",
+          "target": "Garden Sorting Drone",
+          "count": 3,
+          "zone": "understory",
+          "label": "Garden Sorting Drones along the shore"
+        },
+        {
+          "type": "kill",
+          "target": "Gallery Keeper",
+          "count": 2,
+          "zone": "understory",
+          "label": "Gallery Keepers from the Long Gallery"
+        }
+      ],
+      "accept_text": "Throw a stone in first and then stand somewhere else. It's a cheap trick, and it's worked on them every single time.",
+      "turn_in_text": "I got all my samples, and I still have both my boots. That's never happened on the same day before. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_moss",
+      "title": "A Bag of Bright Moss",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A herbalist's round, unhurried writing: the moss that grows on the mossbacks isn't like any other moss in the crater. It keeps its light for a month after it's picked, and if you mash it up it takes the sting out of a burn. We get a lot of burns here. The moths carry bits of it off for their nests, so you'll find it on them as well. Fill a bag for me, please. Signed, Suri Wexley, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_us_bright_moss",
+          "count": 8,
+          "label": "Bright Moss from Understory Mossbacks and Garden Moths"
+        }
+      ],
+      "accept_text": "Pull it off gently and keep it damp. If it's gone dim, then it's no use to me, but the children like it.",
+      "turn_in_text": "That's three pots of salve, and a lamp for Spraggle, who doesn't like the dark. Marks are under the board, and mind the green fingerprints.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_lamp_walk",
+      "title": "Walk the Lamps",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "From the lampwright, in pencil, and in a hurry: I've got a list of every lamp down here, and somebody's got to go and see which ones are lit. Start at the Old Stair and work along through the Lamp Garden. Then go out by the Moss Fields, where the posts lean, and see whether they've leaned any more. You don't have to fix anything, you've just got to look up. Signed, Odda Kettlestone, Lampside Camp.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "understory",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the lamps at the Old Stair",
+          "target_x": 17,
+          "target_y": 23
+        },
+        {
+          "type": "explore",
+          "target": "understory",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the lamps in the Lamp Garden",
+          "target_x": 62,
+          "target_y": 40
+        },
+        {
+          "type": "explore",
+          "target": "understory",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the leaning posts in the Moss Fields",
+          "target_x": 28,
+          "target_y": 81
+        }
+      ],
+      "accept_text": "Count the dark ones out loud as you go. It passes the time, and most of what's down there will take you for a machine.",
+      "turn_in_text": "There's four out and one flickering, and that's two better than last week. I'll get my ladder. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_the_listener",
+      "title": "Wanted: The One That Listens",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This one's written very small, and there's a line at the top asking you not to read it out loud: there's an old stalker in the Pale Wood that doesn't hunt with the others. They call her The One That Listens. She stood outside the Lampside tents on Tuesday, for the whole night, and she learned who snores. I don't want to find out what she's going to do with that. Take a group and go quietly. Signed, Torwa Pathfinder, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The One That Listens",
+          "count": 1,
+          "zone": "understory",
+          "label": "Kill The One That Listens in the Pale Wood"
+        }
+      ],
+      "accept_text": "She'll go for whoever's making the most noise. Decide who that's going to be before you get there.",
+      "turn_in_text": "Everyone at Lampside slept last night, and they all snored, and nothing came. Your pouch is under the board. I've written this at a normal size.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_us_pale_wood",
+      "title": "Nobody Goes to the Pale Wood",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "In a young woman's clear, firm writing, with the date and the hour beside it: my father's rule was that nobody goes into a place until somebody's counted what comes out of it. So I've sat at the edge of the Pale Wood and counted. There were stalkers and spinners, and moths with pieces missing. A crab had walked up out of the water, and I think it was running away. That's too many. Signed, Karna Marshal, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lampless Stalker",
+          "count": 5,
+          "zone": "understory",
+          "label": "Lampless Stalkers in the Pale Wood"
+        },
+        {
+          "type": "kill",
+          "target": "Pale Wood Spinner",
+          "count": 4,
+          "zone": "understory",
+          "label": "Pale Wood Spinners"
+        },
+        {
+          "type": "kill",
+          "target": "Garden Moth",
+          "count": 3,
+          "zone": "understory",
+          "label": "Garden Moths"
+        },
+        {
+          "type": "kill",
+          "target": "Blind Water Crab",
+          "count": 2,
+          "zone": "understory",
+          "label": "Blind Water Crabs out of the water"
+        }
+      ],
+      "accept_text": "They don't mind a light at all, so don't trust yours. If it goes quiet all round you, put your back against something.",
+      "turn_in_text": "I sat there again this morning, and in one hour I counted two moths and a leaf. Marks are under the board, and I've put you down in the book.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_nursery",
+      "title": "They Won't Leave the Beds Alone",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A professor's quick writing, and it slopes more and more as it goes on: every bed in the Nursery is empty, and every bed gets made again each morning. The attendants do it. I'd leave them to it, but yesterday one of them tried to put me in. The keepers hold the door for them, the drones write down that I'm here, and a mossback's fallen asleep in the doorway. I'd like to do my work without being tucked in. Signed, Ines Vidal, the Nursery.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Nursery Attendant",
+          "count": 5,
+          "zone": "understory",
+          "label": "Nursery Attendants in the Nursery"
+        },
+        {
+          "type": "kill",
+          "target": "Gallery Keeper",
+          "count": 2,
+          "zone": "understory",
+          "label": "Gallery Keepers"
+        },
+        {
+          "type": "kill",
+          "target": "Garden Sorting Drone",
+          "count": 3,
+          "zone": "understory",
+          "label": "Garden Sorting Drones"
+        },
+        {
+          "type": "kill",
+          "target": "Understory Mossback",
+          "count": 2,
+          "zone": "understory",
+          "label": "Understory Mossbacks"
+        }
+      ],
+      "accept_text": "They'll sing to you, and it's lovely, and you mustn't sit down. I sat down, and I lost two hours.",
+      "turn_in_text": "I worked all day, and nobody told me that it was bedtime. I did miss the singing a little, at the end. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_hush_plates",
+      "title": "The Little Brass Plates",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A palaeontologist's writing, very neat, with a stain on it that's probably coffee: every attendant and every keeper down there has a small brass plate on it with a mark. I had two of them in my hand last week, and Brunna says that they're names. I don't mean numbers, I mean names. Somebody sat down and thought of one for each of them. I'd like to have the whole list before they're all worn smooth. Signed, Renata Falk, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_us_name_plate",
+          "count": 8,
+          "label": "Name Plates from Nursery Attendants and Gallery Keepers"
+        }
+      ],
+      "accept_text": "They're on the inside of the left wrist. You'd only ever see one if you were holding its hand.",
+      "turn_in_text": "Brunna's read me all eight. One of them's called something like 'Goes Gently', and I had to go for a walk. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_doors",
+      "title": "Try Every Handle",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The runekeeper's print, with a rubbing of a door handle taking up half the page: there are doors down there that were shut last week and aren't now, and there are some that went the other way. I want to know which are which. Go to the Hall Door and see how it's standing. Walk down the Long Gallery and try what's there. Then look in at the Nursery, and shut whatever's been left open. Signed, Brunna Flintlock, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "understory",
+          "radius": 8,
+          "count": 1,
+          "label": "See how the Hall Door's standing",
+          "target_x": 148,
+          "target_y": 20
+        },
+        {
+          "type": "explore",
+          "target": "understory",
+          "radius": 8,
+          "count": 1,
+          "label": "Try the doors in the Long Gallery",
+          "target_x": 137,
+          "target_y": 71
+        },
+        {
+          "type": "explore",
+          "target": "understory",
+          "radius": 8,
+          "count": 1,
+          "label": "Look in at the Nursery",
+          "target_x": 123,
+          "target_y": 32
+        }
+      ],
+      "accept_text": "You'll want to knock first. I can't tell you why, but the ones who knock have all come back.",
+      "turn_in_text": "There's two open and one shut, and one that wasn't there before, is that right? Then I'll need a bigger page. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_zeshk",
+      "title": "Wanted: Wall-Mother Zeshk",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written on the back of a map, and you can see the map through it: the hole in the Broken Wall doesn't stay the size that we leave it. There's a big silithid that lives in the gap, and we've called her Wall-Mother Zeshk, because she lays her eggs in the wall itself and the wall falls down when they hatch. She's brought down thirty feet of it since the new moon. Take a group, and bring somebody who can clear a crowd. Signed, Karna Marshal, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Wall-Mother Zeshk",
+          "count": 1,
+          "zone": "understory",
+          "label": "Kill Wall-Mother Zeshk at the Broken Wall"
+        }
+      ],
+      "accept_text": "When the wall behind her starts to crack, that's the eggs. You've got about a breath before they're all awake.",
+      "turn_in_text": "I measured the gap this morning, and it's the same as it was last night. I measured it twice. Your pouch is under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_us_broken_wall",
+      "title": "Hold the Broken Wall",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A list, really, from somebody who's been writing lists since she was six: Gorishi Wallbreakers, digging. Gorishi Vanguards, standing behind them. Gorishi Swarmers, all over the ceiling. Two keepers have walked down from the Long Gallery, and they're only standing there and watching it happen. I don't know whose side they're on, and I'd like fewer of everybody. Signed, Karna Marshal, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gorishi Wallbreaker",
+          "count": 4,
+          "zone": "understory",
+          "label": "Gorishi Wallbreakers at the Broken Wall"
+        },
+        {
+          "type": "kill",
+          "target": "Gorishi Vanguard",
+          "count": 4,
+          "zone": "understory",
+          "label": "Gorishi Vanguards at the Broken Wall"
+        },
+        {
+          "type": "kill",
+          "target": "Gorishi Swarmer",
+          "count": 4,
+          "zone": "understory",
+          "label": "Gorishi Swarmers at the Broken Wall"
+        },
+        {
+          "type": "kill",
+          "target": "Gallery Keeper",
+          "count": 2,
+          "zone": "understory",
+          "label": "Gallery Keepers from the Long Gallery"
+        }
+      ],
+      "accept_text": "Keep the wall on your left hand, and then nothing can get round behind you. My father taught me that one.",
+      "turn_in_text": "We've got the near side back, and I've put a chair there. It's a silly thing to be proud of, but it's our chair. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_spraggle",
+      "title": "Spraggle's Shortcut",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "In crayon, and every letter's a slightly different size: I went for a walk, and I went down some stairs, and I found the best shortcut there is! It's got big mushrooms, and it goes past the water. There's only four bad things on it. There's bitey turtles, and there's spiders, and there's a pinchy one, and there's one with no eyes that came right up and smelled my hat. If you did something about them, then I could use it every day! Signed, Spraggle Frock, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Understory Mossback",
+          "count": 4,
+          "zone": "understory",
+          "label": "The bitey turtles in the Moss Fields"
+        },
+        {
+          "type": "kill",
+          "target": "Pale Wood Spinner",
+          "count": 4,
+          "zone": "understory",
+          "label": "The spiders in the Pale Wood"
+        },
+        {
+          "type": "kill",
+          "target": "Blind Water Crab",
+          "count": 3,
+          "zone": "understory",
+          "label": "The pinchy ones by the Blind Water"
+        },
+        {
+          "type": "kill",
+          "target": "Lampless Stalker",
+          "count": 3,
+          "zone": "understory",
+          "label": "The ones with no eyes"
+        }
+      ],
+      "accept_text": "Don't tell Torwa! He goes a funny colour when I talk about the stairs.",
+      "turn_in_text": "Torwa found out, and I'm not allowed to use the shortcut, but you can! Your marks are under the board, and I've put a mushroom with them. Don't eat it.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_resin",
+      "title": "Priddy's Drawer",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A fossil hunter's scrawl, with the prices worked out down the side: everybody back home would've sold their mother for one good piece of amber with a bug in it. Down at the Broken Wall the bugs make the stuff fresh. The wallbreakers sweat it, and the swarmers have it all over their feet. I'm not selling it. I've got a drawer, that's all, and I'd like to see it full once in my life. Signed, Clem Priddy, Marshal's Refuge.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_us_fresh_resin",
+          "count": 8,
+          "label": "Fresh Resin from Gorishi Wallbreakers and Gorishi Swarmers"
+        }
+      ],
+      "accept_text": "Let it set in the open air for a bit before you put it in your pocket. I've only got the one pair of trousers now.",
+      "turn_in_text": "It's full, right to the front. I've opened it and shut it about thirty times this morning. Marks are under the board, friend.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_us_water_line",
+      "title": "How High's the Water?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "understory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The professor from the Nursery, in green ink: the Blind Water goes up and down, and there isn't any rain in here and there isn't any moon. I want to know what it's listening to. Go and stand on the shore of the Blind Water and see where the wet line is. Do the same down at the Pale Wood, where it seeps in among the roots, and once more at the Broken Wall. Signed, Ines Vidal, the Nursery.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "understory",
+          "radius": 8,
+          "count": 1,
+          "label": "Find the wet line at the Blind Water",
+          "target_x": 81,
+          "target_y": 90
+        },
+        {
+          "type": "explore",
+          "target": "understory",
+          "radius": 8,
+          "count": 1,
+          "label": "Find the wet line in the Pale Wood",
+          "target_x": 45,
+          "target_y": 121
+        },
+        {
+          "type": "explore",
+          "target": "understory",
+          "radius": 8,
+          "count": 1,
+          "label": "Find the wet line at the Broken Wall",
+          "target_x": 128,
+          "target_y": 115
+        }
+      ],
+      "accept_text": "Mark it with chalk and don't stand there admiring it. The shore's a good place to be heard from.",
+      "turn_in_text": "It's gone up by a hand since yesterday, in all three places, at the same hour. I don't have an answer, and I haven't been this happy in months. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "understory",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
       "quest_id": "cbc_blacksmithing_bs_bronze_crusader_gloves",
       "title": "For the Front: Bronze Crusader Gloves",
       "giver_npc_id": "callboard",
@@ -24005,17 +25335,17 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by Cinderwharf's harbour smith, in a firm hand: 3 Wavecaller's Leggings for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
+      "description": "Pinned by Forgemaster Garrun of Onyxhollow, in a firm hand: 4 Wavecaller's Leggings for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
           "target": "gear:Wavecaller's Leggings",
-          "count": 3,
+          "count": 4,
           "label": "Wavecaller's Leggings (Blacksmithing)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes blacksmithing at 225.",
-      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
+      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -24027,20 +25357,49 @@
       }
     },
     {
-      "quest_id": "cbc_blacksmithing_m60_path_bl_plate_spi_healer_head_60",
-      "title": "A Standing Order: Hallowed Helm",
+      "quest_id": "cbc_blacksmithing_m60_spx_weaponsmith_main_hand_60_9",
+      "title": "Wanted, by Nightfall: Anvilheart Mace",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Bulwark's armourer: they need 3 Hallowed Helm, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "A hurried notice from the Bulwark's armourer: 2 Anvilheart Mace, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "gear:Hallowed Helm",
+          "target": "gear:Anvilheart Mace",
+          "count": 2,
+          "label": "Anvilheart Mace (Blacksmithing)"
+        }
+      ],
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes blacksmithing at 320.",
+      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "craft",
+        "trade": "blacksmithing",
+        "band": "high",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbc_blacksmithing_m60_frostforged_girdle",
+      "title": "For the Front: Frostforged Girdle",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Cinderwharf's harbour smith, in a firm hand: 3 Frostforged Girdle for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Frostforged Girdle",
           "count": 3,
-          "label": "Hallowed Helm (Blacksmithing)"
+          "label": "Frostforged Girdle (Blacksmithing)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes blacksmithing at 310.",
@@ -24056,52 +25415,23 @@
       }
     },
     {
-      "quest_id": "cbc_blacksmithing_m60_lightbringer_chestguard",
-      "title": "Wanted, by Nightfall: Frostforged Lightbringer Chestguard",
+      "quest_id": "cbc_blacksmithing_m60_frostforged_warmace",
+      "title": "For the Front: Frostforged Warmace",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A hurried notice from Cinderwharf's harbour smith: 4 Frostforged Lightbringer Chestguard, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
+      "description": "Pinned by Forgemaster Garrun of Onyxhollow, in a firm hand: 3 Frostforged Warmace for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "gear:Frostforged Lightbringer Chestguard",
-          "count": 4,
-          "label": "Frostforged Lightbringer Chestguard (Blacksmithing)"
+          "target": "gear:Frostforged Warmace",
+          "count": 3,
+          "label": "Frostforged Warmace (Blacksmithing)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes blacksmithing at 318.",
-      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "craft",
-        "trade": "blacksmithing",
-        "band": "high",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbc_blacksmithing_sea_brinesilver_helm",
-      "title": "Wanted, by Nightfall: Brinesilver Helm",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "A hurried notice from Cinderwharf's harbour smith: 3 Brinesilver Helm, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "gear:Brinesilver Helm",
-          "count": 3,
-          "label": "Brinesilver Helm (Blacksmithing)"
-        }
-      ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes blacksmithing at 308.",
       "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -24115,29 +25445,29 @@
     },
     {
       "quest_id": "cbc_blacksmithing_pair_high",
-      "title": "A Double Order from Frostforged Girdle",
+      "title": "A Double Order from Coralforged Helm",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by Forgemaster Garrun of Onyxhollow, who clearly ran out of patience with the last crafter: 2 Frostforged Girdle, and 3 Ironbulwark Breastplate besides. They want both halves of the order in one delivery, not in dribs and drabs. It's twice the work, and the board pays for it. Bring the lot to any board.",
+      "description": "Posted by the Bulwark's armourer, who clearly ran out of patience with the last crafter: 3 Coralforged Helm, and 2 Deepfire Greatsword besides. They want both halves of the order in one delivery, not in dribs and drabs. It's twice the work, and the board pays for it. Bring the lot to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "gear:Frostforged Girdle",
-          "count": 2,
-          "label": "Frostforged Girdle (Blacksmithing)"
+          "target": "gear:Coralforged Helm",
+          "count": 3,
+          "label": "Coralforged Helm (Blacksmithing)"
         },
         {
           "type": "fetch",
-          "target": "gear:Ironbulwark Breastplate",
-          "count": 3,
-          "label": "Ironbulwark Breastplate (Blacksmithing)"
+          "target": "gear:Deepfire Greatsword",
+          "count": 2,
+          "label": "Deepfire Greatsword (Blacksmithing)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it.",
-      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
+      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 19200,
       "reward_exp": 0,
@@ -24150,48 +25480,19 @@
       }
     },
     {
-      "quest_id": "cbc_leatherworking_lw_medium_int_leggings",
-      "title": "For the Front: Mistweave Leggings",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Pinned by a Timbermaw hidewright, in a firm hand: 5 Mistweave Leggings for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "gear:Mistweave Leggings",
-          "count": 5,
-          "label": "Mistweave Leggings (Leatherworking)"
-        }
-      ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes leatherworking at 118.",
-      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "craft",
-        "trade": "leatherworking",
-        "band": "low",
-        "marks": 3
-      }
-    },
-    {
       "quest_id": "cbc_leatherworking_path_le_mail_agi_physical_feet_17",
-      "title": "Wanted, by Nightfall: Tracker's Greaves",
+      "title": "For the Front: Tracker's Greaves",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A hurried notice from a Mojache tanner: 8 Tracker's Greaves, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
+      "description": "Pinned by a Timbermaw hidewright, in a firm hand: 5 Tracker's Greaves for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
           "target": "gear:Tracker's Greaves",
-          "count": 8,
+          "count": 5,
           "label": "Tracker's Greaves (Leatherworking)"
         }
       ],
@@ -24209,22 +25510,51 @@
     },
     {
       "quest_id": "cbc_leatherworking_lw_light_str_bracers",
-      "title": "A Standing Order: Roughhide Bracers",
+      "title": "Wanted, by Nightfall: Roughhide Bracers",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Pale Watch's quartermaster: they need 5 Roughhide Bracers, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "A hurried notice from a Mojache tanner: 8 Roughhide Bracers, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
       "objectives": [
         {
           "type": "fetch",
           "target": "gear:Roughhide Bracers",
-          "count": 5,
+          "count": 8,
           "label": "Roughhide Bracers (Leatherworking)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes leatherworking at 28.",
+      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "craft",
+        "trade": "leatherworking",
+        "band": "low",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbc_leatherworking_path_le_mail_agi_physical_chest_8",
+      "title": "A Standing Order: Trapper's Hauberk",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Posted by the Pale Watch's quartermaster: they need 5 Trapper's Hauberk, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Trapper's Hauberk",
+          "count": 5,
+          "label": "Trapper's Hauberk (Leatherworking)"
+        }
+      ],
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes leatherworking at 35.",
       "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -26287,19 +27617,19 @@
     },
     {
       "quest_id": "cbc_jewelcrafting_pair_high",
-      "title": "Outfitting Order: Brilliant Sunscar Topaz",
+      "title": "Outfitting Order: Gleaming Sunscar Topaz",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A long notice from a Booty Bay fence with good taste: they're kitting out a new post, and they need 6 Brilliant Sunscar Topaz and 3 Teardrop Black Diamond before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
+      "description": "A long notice from a Booty Bay fence with good taste: they're kitting out a new post, and they need 6 Gleaming Sunscar Topaz and 3 Teardrop Black Diamond before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:cut_brilliant_sunscar_topaz",
+          "target": "mat:cut_gleaming_sunscar_topaz",
           "count": 6,
-          "label": "Brilliant Sunscar Topaz (Jewelcrafting)"
+          "label": "Gleaming Sunscar Topaz (Jewelcrafting)"
         },
         {
           "type": "fetch",
@@ -27227,19 +28557,48 @@
       }
     },
     {
-      "quest_id": "cbc_cooking_sea_cook_sunweed_tea",
-      "title": "A Standing Order: Sunweed Tea",
+      "quest_id": "cbc_cooking_ugp_cook_dinosaur_steak",
+      "title": "A Standing Order: Dinosaur Steak",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by Ariden's Watch's cook tent: they need 4 Sunweed Tea, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "Posted by Ariden's Watch's cook tent: they need 4 Dinosaur Steak, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:ug_meal_dinosaur_steak",
+          "count": 4,
+          "label": "Dinosaur Steak (Cooking)"
+        }
+      ],
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 262.",
+      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "craft",
+        "trade": "cooking",
+        "band": "high",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbc_cooking_sea_cook_sunweed_tea",
+      "title": "For the Front: Sunweed Tea",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Innkeeper Lo'mai at Highrest, in a firm hand: 5 Sunweed Tea for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
           "target": "con:sea_drink_sunweed_tea",
-          "count": 4,
+          "count": 5,
           "label": "Sunweed Tea (Cooking)"
         }
       ],
@@ -27257,51 +28616,22 @@
     },
     {
       "quest_id": "cbc_cooking_cook300_lanternfish_fillet",
-      "title": "For the Front: Lanternfish Fillet",
+      "title": "Wanted, by Nightfall: Lanternfish Fillet",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by Innkeeper Lo'mai at Highrest, in a firm hand: 5 Lanternfish Fillet for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
+      "description": "A hurried notice from Innkeeper Lo'mai at Highrest: 6 Lanternfish Fillet, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
       "objectives": [
         {
           "type": "fetch",
           "target": "con:meal_lanternfish_fillet",
-          "count": 5,
+          "count": 6,
           "label": "Lanternfish Fillet (Cooking)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 318.",
-      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "craft",
-        "trade": "cooking",
-        "band": "high",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbc_cooking_cook_x16_infusion_59",
-      "title": "Wanted, by Nightfall: Icecap Infusion",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "A hurried notice from Innkeeper Lo'mai at Highrest: 6 Icecap Infusion, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "con:drink_cooked_x16_infusion_59",
-          "count": 6,
-          "label": "Icecap Infusion (Cooking)"
-        }
-      ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 290.",
       "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -27314,23 +28644,23 @@
       }
     },
     {
-      "quest_id": "cbc_cooking_cookx_duskcap_roulade",
-      "title": "For the Front: Duskcap Roulade",
+      "quest_id": "cbc_cooking_cook_x16_infusion_59",
+      "title": "For the Front: Icecap Infusion",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Bulwark's mess, in a firm hand: 4 Duskcap Roulade for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
+      "description": "Pinned by the Bulwark's mess, in a firm hand: 4 Icecap Infusion for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "con:meal_cooked_duskcap_roulade",
+          "target": "con:drink_cooked_x16_infusion_59",
           "count": 4,
-          "label": "Duskcap Roulade (Cooking)"
+          "label": "Icecap Infusion (Cooking)"
         }
       ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 258.",
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 290.",
       "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -27343,23 +28673,23 @@
       }
     },
     {
-      "quest_id": "cbc_cooking_cook_x16_omelette_47",
-      "title": "Wanted, by Nightfall: Old Country Omelette",
+      "quest_id": "cbc_cooking_cookx_duskcap_roulade",
+      "title": "Wanted, by Nightfall: Duskcap Roulade",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A hurried notice from the Bulwark's mess: 5 Old Country Omelette, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
+      "description": "A hurried notice from the Bulwark's mess: 5 Duskcap Roulade, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "con:meal_cooked_x16_omelette_47",
+          "target": "con:meal_cooked_duskcap_roulade",
           "count": 5,
-          "label": "Old Country Omelette (Cooking)"
+          "label": "Duskcap Roulade (Cooking)"
         }
       ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 230.",
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes cooking at 258.",
       "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -27373,25 +28703,25 @@
     },
     {
       "quest_id": "cbc_cooking_pair_high",
-      "title": "Outfitting Order: Darklight Lily Tea",
+      "title": "Outfitting Order: Old Country Omelette",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A long notice from the Bulwark's mess: they're kitting out a new post, and they need 3 Darklight Lily Tea and 3 Sungrass Tea before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
+      "description": "A long notice from the Bulwark's mess: they're kitting out a new post, and they need 3 Old Country Omelette and 3 Darklight Lily Tea before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
       "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:meal_cooked_x16_omelette_47",
+          "count": 3,
+          "label": "Old Country Omelette (Cooking)"
+        },
         {
           "type": "fetch",
           "target": "con:drink_darklight_lily_tea",
           "count": 3,
           "label": "Darklight Lily Tea (Cooking)"
-        },
-        {
-          "type": "fetch",
-          "target": "con:drink_cooked_x16_tea_47",
-          "count": 3,
-          "label": "Sungrass Tea (Cooking)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it.",
@@ -31322,14 +32652,43 @@
       }
     },
     {
+      "quest_id": "cbd_plumes_throat",
+      "title": "The Heart of The Plume's Throat",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "plumes_throat",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Plume's Throat has filled up again. They want The Plume brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Plume",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat The Plume on a heroic run of The Plume's Throat"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Plume's Throat. Only a heroic run counts, and only The Plume, at the end of it.",
+      "turn_in_text": "The Plume is dead again, and The Plume's Throat is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Plume's Throat",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_oubliette",
-      "title": "The Heart of The Oubliette",
+      "title": "Heroic: The Oubliette",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "oubliette",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Oubliette has filled up again. They want Lord-Keeper Aubrec Thrane brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Lord-Keeper Aubrec Thrane has been seen at the heart of The Oubliette again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31340,13 +32699,42 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Oubliette. Only a heroic run counts, and only Lord-Keeper Aubrec Thrane, at the end of it.",
-      "turn_in_text": "Lord-Keeper Aubrec Thrane is dead again, and The Oubliette is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Lord-Keeper Aubrec Thrane is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
       "callboard": {
         "tab": "dungeon",
         "dungeon": "The Oubliette",
+        "marks": 6
+      }
+    },
+    {
+      "quest_id": "cbd_hall_of_sorting",
+      "title": "Heroic: The Hall of Sorting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hall_of_sorting",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A war-council notice with a capital's seal: The Arbiter of Kinds has been seen at the heart of The Hall of Sorting again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Arbiter of Kinds",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat The Arbiter of Kinds on a heroic run of The Hall of Sorting"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Hall of Sorting. Only a heroic run counts, and only The Arbiter of Kinds, at the end of it.",
+      "turn_in_text": "The councils' scouts confirm it: The Arbiter of Kinds is down, on a heroic run. Well fought. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Hall of Sorting",
         "marks": 6
       }
     },
@@ -31439,13 +32827,13 @@
     },
     {
       "quest_id": "cbd_rotroot_deeps",
-      "title": "Heroic: The Rotroot Deeps",
+      "title": "The Heart of The Rotroot Deeps",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "rotroot_deeps",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Xavras the Gloomtender has been seen at the heart of The Rotroot Deeps again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Rotroot Deeps has filled up again. They want Xavras the Gloomtender brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31456,7 +32844,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Rotroot Deeps. Only a heroic run counts, and only Xavras the Gloomtender, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Xavras the Gloomtender is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Xavras the Gloomtender is dead again, and The Rotroot Deeps is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31468,13 +32856,13 @@
     },
     {
       "quest_id": "cbd_gravity_foundry",
-      "title": "Heroic: The Gravity Foundry",
+      "title": "The Heart of The Gravity Foundry",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "gravity_foundry",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Warheart has been seen at the heart of The Gravity Foundry again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Gravity Foundry has filled up again. They want The Warheart brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31485,7 +32873,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Gravity Foundry. Only a heroic run counts, and only The Warheart, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Warheart is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Warheart is dead again, and The Gravity Foundry is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31497,13 +32885,13 @@
     },
     {
       "quest_id": "cbd_scholomance",
-      "title": "The Heart of Scholomance",
+      "title": "Heroic: Scholomance",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "scholomance",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Scholomance has filled up again. They want Darkmaster Gandling brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Darkmaster Gandling has been seen at the heart of Scholomance again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31514,7 +32902,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Scholomance. Only a heroic run counts, and only Darkmaster Gandling, at the end of it.",
-      "turn_in_text": "Darkmaster Gandling is dead again, and Scholomance is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Darkmaster Gandling is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31584,13 +32972,13 @@
     },
     {
       "quest_id": "cbd_dire_maul:_the_capital_gardens",
-      "title": "The Heart of Dire Maul: The Capital Gardens",
+      "title": "Heroic: Dire Maul: The Capital Gardens",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "dire_maul:_the_capital_gardens",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Dire Maul: The Capital Gardens has filled up again. They want Prince Tortheldrin brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Prince Tortheldrin has been seen at the heart of Dire Maul: The Capital Gardens again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31601,7 +32989,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Dire Maul: The Capital Gardens. Only a heroic run counts, and only Prince Tortheldrin, at the end of it.",
-      "turn_in_text": "Prince Tortheldrin is dead again, and Dire Maul: The Capital Gardens is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Prince Tortheldrin is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31613,13 +33001,13 @@
     },
     {
       "quest_id": "cbd_dire_maul:_the_gordok_commons",
-      "title": "Heroic: Dire Maul: The Gordok Commons",
+      "title": "The Heart of Dire Maul: The Gordok Commons",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "dire_maul:_the_gordok_commons",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: King Gordok has been seen at the heart of Dire Maul: The Gordok Commons again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Dire Maul: The Gordok Commons has filled up again. They want King Gordok brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31630,7 +33018,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Dire Maul: The Gordok Commons. Only a heroic run counts, and only King Gordok, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: King Gordok is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "King Gordok is dead again, and Dire Maul: The Gordok Commons is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31642,13 +33030,13 @@
     },
     {
       "quest_id": "cbd_dire_maul:_the_warpwood_quarter",
-      "title": "Heroic: Dire Maul: The Warpwood Quarter",
+      "title": "The Heart of Dire Maul: The Warpwood Quarter",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "dire_maul:_the_warpwood_quarter",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Alzzin the Wildshaper has been seen at the heart of Dire Maul: The Warpwood Quarter again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Dire Maul: The Warpwood Quarter has filled up again. They want Alzzin the Wildshaper brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31659,7 +33047,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Dire Maul: The Warpwood Quarter. Only a heroic run counts, and only Alzzin the Wildshaper, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Alzzin the Wildshaper is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Alzzin the Wildshaper is dead again, and Dire Maul: The Warpwood Quarter is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31845,13 +33233,13 @@
     },
     {
       "quest_id": "cbd_ascendant_spire",
-      "title": "The Heart of The Ascendant Spire",
+      "title": "Heroic: The Ascendant Spire",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "ascendant_spire",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Ascendant Spire has filled up again. They want Exarch Lucan Thessaly brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Exarch Lucan Thessaly has been seen at the heart of The Ascendant Spire again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31862,7 +33250,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Ascendant Spire. Only a heroic run counts, and only Exarch Lucan Thessaly, at the end of it.",
-      "turn_in_text": "Exarch Lucan Thessaly is dead again, and The Ascendant Spire is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Exarch Lucan Thessaly is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31903,13 +33291,13 @@
     },
     {
       "quest_id": "cbd_coral_throne",
-      "title": "Heroic: The Coral Throne",
+      "title": "The Heart of The Coral Throne",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "coral_throne",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Queen Sythara has been seen at the heart of The Coral Throne again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Coral Throne has filled up again. They want Queen Sythara brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31920,7 +33308,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Coral Throne. Only a heroic run counts, and only Queen Sythara, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Queen Sythara is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Queen Sythara is dead again, and The Coral Throne is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31932,13 +33320,13 @@
     },
     {
       "quest_id": "cbd_drowned_fleet",
-      "title": "The Heart of The Drowned Fleet",
+      "title": "Heroic: The Drowned Fleet",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "drowned_fleet",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Drowned Fleet has filled up again. They want Admiral Halloway Grey brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Admiral Halloway Grey has been seen at the heart of The Drowned Fleet again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31949,7 +33337,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Drowned Fleet. Only a heroic run counts, and only Admiral Halloway Grey, at the end of it.",
-      "turn_in_text": "Admiral Halloway Grey is dead again, and The Drowned Fleet is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Admiral Halloway Grey is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31961,13 +33349,13 @@
     },
     {
       "quest_id": "cbd_drowned_lantern",
-      "title": "The Heart of The Drowned Lantern",
+      "title": "Heroic: The Drowned Lantern",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "drowned_lantern",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Drowned Lantern has filled up again. They want The First Lantern brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The First Lantern has been seen at the heart of The Drowned Lantern again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31978,7 +33366,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Drowned Lantern. Only a heroic run counts, and only The First Lantern, at the end of it.",
-      "turn_in_text": "The First Lantern is dead again, and The Drowned Lantern is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The First Lantern is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -32019,13 +33407,13 @@
     },
     {
       "quest_id": "cbd_spires_root",
-      "title": "Heroic: The Spire's Root",
+      "title": "The Heart of The Spire's Root",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "spires_root",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Hierarch Cassius Morvaine has been seen at the heart of The Spire's Root again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Spire's Root has filled up again. They want Hierarch Cassius Morvaine brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -32036,7 +33424,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Spire's Root. Only a heroic run counts, and only Hierarch Cassius Morvaine, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Hierarch Cassius Morvaine is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Hierarch Cassius Morvaine is dead again, and The Spire's Root is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -32048,13 +33436,13 @@
     },
     {
       "quest_id": "cbd_tide-spire",
-      "title": "Heroic: The Tide-Spire",
+      "title": "The Heart of The Tide-Spire",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "tide-spire",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Lady Iskarra, the Queen's Hand has been seen at the heart of The Tide-Spire again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Tide-Spire has filled up again. They want Lady Iskarra, the Queen's Hand brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -32065,7 +33453,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Tide-Spire. Only a heroic run counts, and only Lady Iskarra, the Queen's Hand, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Lady Iskarra, the Queen's Hand is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Lady Iskarra, the Queen's Hand is dead again, and The Tide-Spire is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
