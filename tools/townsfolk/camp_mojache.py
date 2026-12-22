@@ -39,4 +39,11 @@ PEOPLE = [
      "Ogres come down from the hills more often than they used to. The gate's strong, and so are the braves behind it."),
     ("mj_tf_lantern_lighter", "Lighter Kanti", "tauren", F, "The Gate",
      "The lantern poles by the gate get lit every dusk, so travellers on the road can see the camp from the hills. Feralas nights are darker than anywhere I've known."),
+    # Dire Maul's gate stood open from 21 Dec 2026, and three of the people above have work to give out about it now
+    ("mj_tf_gate_watcher", "Watcher Tahoma", "tauren", M, "The Gate",
+     "People keep walking up to the old elf city with full packs and coming back with half of them. The ones who come back quiet get a bowl of stew before anybody asks."),
+    ("mj_tf_hive_listener", "Listener Aiyana", "tauren", F, "The Great Totem",
+     "Put your ear to the ground by the totem and you'll hear digging. It's a long way down, and it doesn't stop at night the way a miner would."),
+    ("mj_tf_ogre_trader", "Bargainer Chaska", "tauren", M, "The Traders' Ring",
+     "One of the Gordunni sells me firewood on market days. He says there's a king in the elf palace now, and that the king's guards are very bored."),
 ]

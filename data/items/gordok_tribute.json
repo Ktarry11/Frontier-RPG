@@ -1,0 +1,289 @@
+{
+ "_about": "Built by tools/build_gordok_tribute.py: edit that, not this.",
+ "items": {
+  "gt_handshake": {
+   "name": "Gordok Handshake",
+   "slot": "hands",
+   "item_level": 66,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 14,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 32,
+    "hit_rating": 10
+   },
+   "armor_value": 464,
+   "required_level": 60,
+   "sell_price": 14852,
+   "flavor_text": "It's how the Gordok say hello, and it's how they say most other things.",
+   "identity": "gt_handshake",
+   "icon_id": "gear_cb_gordok_handshake",
+   "bound": true,
+   "never_drops": true,
+   "tribute": "court"
+  },
+  "gt_good_boots": {
+   "name": "Mol'dar's Good Boots",
+   "slot": "feet",
+   "item_level": 66,
+   "rarity": "rare",
+   "armor_type": "mail",
+   "weapon_type": null,
+   "stat_template": "agi_int_hybrid",
+   "primary_stats": {
+    "agility": 12,
+    "intellect": 10
+   },
+   "secondary_stats": {
+    "attack_power": 40,
+    "haste": 7
+   },
+   "armor_value": 309,
+   "required_level": 60,
+   "sell_price": 14852,
+   "flavor_text": "He only wears them for company, and he's never had any before. The bows took him all morning.",
+   "identity": "gt_good_boots",
+   "icon_id": "gear_cb_mol_dar_s_good_boots",
+   "bound": true,
+   "never_drops": true,
+   "tribute": "court"
+  },
+  "gt_clean_shirt": {
+   "name": "Kreeg's Clean Shirt",
+   "slot": "chest",
+   "item_level": 66,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 14,
+    "intellect": 12
+   },
+   "secondary_stats": {
+    "healing_power": 67,
+    "haste": 13
+   },
+   "armor_value": 279,
+   "required_level": 60,
+   "sell_price": 22849,
+   "flavor_text": "There's only one stain on it, and he's told everybody about it.",
+   "identity": "gt_clean_shirt",
+   "icon_id": "gear_cb_kreeg_s_clean_shirt",
+   "bound": true,
+   "never_drops": true,
+   "tribute": "court"
+  },
+  "gt_dog_whistle": {
+   "name": "Fengus's Dog Whistle",
+   "slot": "neck",
+   "item_level": 66,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 6
+   },
+   "secondary_stats": {
+    "attack_power": 27,
+    "crit_chance_physical": 13
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 13709,
+   "flavor_text": "The mastiffs come when it's blown. So does Fengus.",
+   "identity": "gt_dog_whistle",
+   "icon_id": "gear_cb_fengus_s_dog_whistle",
+   "bound": true,
+   "never_drops": true,
+   "tribute": "court"
+  },
+  "gt_woolly_socks": {
+   "name": "Slip'kik's Woolly Socks",
+   "slot": "feet",
+   "item_level": 66,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "stamina": 11,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "spell_power": 32,
+    "crit_chance_spell": 13
+   },
+   "armor_value": 96,
+   "required_level": 60,
+   "sell_price": 14852,
+   "flavor_text": "He knitted them himself, after the third time he froze to the floor.",
+   "identity": "gt_woolly_socks",
+   "icon_id": "gear_cb_slip_kik_s_woolly_socks",
+   "bound": true,
+   "never_drops": true,
+   "tribute": "court"
+  },
+  "gt_second_best_belt": {
+   "name": "Kromcrush's Second-Best Belt",
+   "slot": "waist",
+   "item_level": 66,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 25,
+    "strength": 10
+   },
+   "secondary_stats": {
+    "defense_rating": 22,
+    "parry_rating": 11
+   },
+   "armor_value": 464,
+   "required_level": 60,
+   "sell_price": 12567,
+   "flavor_text": "He's wearing the best one. You're welcome to try for it.",
+   "identity": "gt_second_best_belt",
+   "icon_id": "gear_cb_kromcrush_s_second_best_belt",
+   "bound": true,
+   "never_drops": true,
+   "tribute": "court"
+  },
+  "gt_unbeaten_crown": {
+   "name": "The Unbeaten Crown",
+   "slot": "head",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 24,
+    "stamina": 10
+   },
+   "secondary_stats": {
+    "attack_power": 76,
+    "haste": 20
+   },
+   "armor_value": 364,
+   "required_level": 60,
+   "sell_price": 34784,
+   "flavor_text": "It was a door-ring off the palace gate until somebody large needed a hat. Every king it's had was beaten by the next one, so they've started a new count for you.",
+   "identity": "gt_unbeaten_crown",
+   "icon_id": "gear_epic_cb_the_unbeaten_crown",
+   "bound": true,
+   "never_drops": true,
+   "tribute": "crown"
+  },
+  "gt_treaty": {
+   "name": "Treaty of the Five Guards",
+   "slot": "off_hand",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 13,
+    "spirit": 7
+   },
+   "secondary_stats": {
+    "healing_power": 70,
+    "mp5": 5
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 26088,
+   "flavor_text": "It says that they won't hit you, and you won't hit them. All five signed it with a thumb, and Slip'kik signed it twice.",
+   "identity": "gt_treaty",
+   "icon_id": "gear_epic_cb_treaty_of_the_five_guards",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "bound": true,
+   "never_drops": true,
+   "tribute": "crown"
+  },
+  "gt_kingmaker": {
+   "name": "Barrel-Stave Kingmaker",
+   "slot": "main_hand",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "mace_2h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 49
+   },
+   "secondary_stats": {
+    "attack_power": 131,
+    "crit_chance_physical": 49
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 54349,
+   "flavor_text": "It's still half full. That's where the weight comes from, and it's why nobody's allowed to swing it near Kreeg.",
+   "identity": "gt_kingmaker",
+   "icon_id": "gear_epic_cb_barrel_stave_kingmaker",
+   "weapon_damage_min": 297,
+   "weapon_damage_max": 402,
+   "attack_speed": 3.8,
+   "block_value": 0,
+   "bound": true,
+   "never_drops": true,
+   "tribute": "crown"
+  },
+  "gt_chair_leg": {
+   "name": "The King's Own Chair Leg",
+   "slot": "main_hand",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 41,
+    "stamina": 20
+   },
+   "secondary_stats": {
+    "spell_power": 153,
+    "spell_hit_rating": 41
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 54349,
+   "flavor_text": "It's off the throne of Eldre'Thalas. The Gordok use a pile of doors now, because the throne kept falling over.",
+   "identity": "gt_chair_leg",
+   "icon_id": "gear_epic_cb_the_king_s_own_chair_leg",
+   "weapon_damage_min": 121,
+   "weapon_damage_max": 164,
+   "attack_speed": 3.4,
+   "block_value": 0,
+   "bound": true,
+   "never_drops": true,
+   "tribute": "crown"
+  }
+ },
+ "court": [
+  "gt_handshake",
+  "gt_good_boots",
+  "gt_clean_shirt",
+  "gt_dog_whistle",
+  "gt_woolly_socks",
+  "gt_second_best_belt"
+ ],
+ "crown": [
+  "gt_unbeaten_crown",
+  "gt_treaty",
+  "gt_kingmaker",
+  "gt_chair_leg"
+ ]
+}

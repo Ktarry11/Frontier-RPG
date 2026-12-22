@@ -741,7 +741,7 @@ class QuestDialogScreen(BaseScreen):
     # ------------------------------------------------------------------ greeting action row
     SERVICE_LABELS = {"revive": "Revive the Fallen", "rest": "Rest at the Inn", "inn": "Bind Hearthstone", "flight": "Fly", "riding": "Train Riding", "mounts": "Buy Mounts",
                       "train_class": "Train Skills", "train_prof": "Train Profession",
-                      "set_exchange": "Exchange Set Gear", "jeweller": "Remove Gems",
+                      "set_exchange": "Exchange Set Gear", "book_exchange": "Rebind a Class Book", "jeweller": "Remove Gems",
                       "auction": "Browse Auctions", "inn2": "Bind Second Home"}
 
     def _offered(self):
@@ -867,7 +867,7 @@ class QuestDialogScreen(BaseScreen):
             screen = sm.states.get(GameState.SOCKETING)
             screen.start("remove", return_state=GameState.OVERWORLD)
             sm.transition_to(GameState.SOCKETING)
-        elif action in ("flight", "riding", "mounts", "train_class", "train_prof", "set_exchange"):
+        elif action in ("flight", "riding", "mounts", "train_class", "train_prof", "set_exchange", "book_exchange"):
             screen = sm.states.get(GameState.TRAVEL)
             screen.open_service(action, self.npc)
             sm.transition_to(GameState.TRAVEL)

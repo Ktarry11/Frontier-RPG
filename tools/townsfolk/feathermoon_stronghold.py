@@ -39,4 +39,11 @@ PEOPLE = [
      "A Sentinel who can't hit a target at a hundred paces doesn't leave the island. Most of them get there, and the ones who don't become very good cooks."),
     ("fms_tf_earth_visitor", "Elena Popescu", "human", F, "The Harbour",
      "A marine biologist from Constanta, washed up on the mainland and rowed over by a Sentinel who took pity on me. The sea life here is extraordinary, and nobody here has ever heard of a dolphin."),
+    # Dire Maul's gate stood open from 21 Dec 2026, and three of the people above have work to give out about it now
+    ("fms_tf_hall_mapper", "Mapkeeper Orlaith", "night_elf", F, "The Great Hall",
+     "My grandmother drew the streets of Eldre'Thalas from memory, and there's a hall on her map that nobody has ever found the door to. She was quite cross about it."),
+    ("fms_tf_harbour_troll", "Boatman Zenji", "troll", M, "The Harbour",
+     "The run up to Shadowprey takes a day if the wind's kind. The elves pay in silver and don't talk, and that suits me and the boat."),
+    ("fms_tf_range_returned", "Sentinel Isuldei", "night_elf", F, "The South Range",
+     "A supper table was laid in the old palace, with the candles lit and the soup still hot, and we were only gone an hour. They've told me to rest until I stop dreaming about it."),
 ]
