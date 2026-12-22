@@ -30,6 +30,7 @@ REGIONAL = {
     "fourth_peg": "sandstone_coffer", "glittervein": "sandstone_coffer", "the_shimmering_flats": "sandstone_coffer",
     "saltwheel": "goblin_lockbox", "southern_thousand_needles": "savannah", "freewind_post": "savannah",
     "the_forgotten_coast": "wildwood", "the_high_wilderness": "wildwood", "the_twin_colossals": "wildwood",
+    "the_lakkari_basin": "wildwood", "the_terror_run": "wildwood", "fire_plume_ridge": "wildwood",
     "camp_mojache": "wildwood", "feathermoon_stronghold": "moonwood", "stonetalon_west": "wildwood",
     "stonetalon_east": "wildwood", "sun_rock_retreat": "savannah", "the_aspen_wilderness": "wildwood",
     # sheet CH2 (22 Nov 2026): the Eastern Kingdoms' regions and the lands that had no chest of their own

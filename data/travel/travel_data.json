@@ -837,6 +837,16 @@
         20
       ],
       "continent": "kalimdor"
+    },
+    "marshals_refuge": {
+      "name": "Marshal's Refuge",
+      "zone": "Marshal's Refuge",
+      "master": "rfg_flightmaster",
+      "pos": [
+        64,
+        20
+      ],
+      "continent": "kalimdor"
     }
   },
   "flight_cost": {
@@ -1369,6 +1379,12 @@
       "inn"
     ],
     "sp_flightmaster": [
+      "flight"
+    ],
+    "rfg_innkeeper": [
+      "inn"
+    ],
+    "rfg_flightmaster": [
       "flight"
     ]
   }

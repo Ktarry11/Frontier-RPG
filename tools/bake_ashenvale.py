@@ -105,6 +105,8 @@ NORTH_SHEET = {
 #: grass and black ground; the Grimtotem's trampled earth), the West (redwood duff, sorrel, ferns and moss in the
 #: vale, the volcano's scoria and steaming ground on the cone, the crater lake), and Sun Rock (red sandstone and
 #: the painted tauren plaza).
+
+
 _STM = T / "stonetalon" / "materials"
 
 
@@ -2018,6 +2020,73 @@ SHADOWPREY_SHEET.update({
     "av_mossy_cobble":   _ds("ds_desert_pavement", _DWG / "dw_broken_cobble.png"),
     "av_forest_grass":   _ds("ds_yellow_grass", _CLG / "cl_silver_grass.png"),
 })
+#: UN'GORO CRATER (tools/handbuilt_ungoro_*.py, docs/ungoro_brief.md; Kyle, 21 Dec 2026: "Use old art and props first"):
+#: Stranglethorn's, Feralas's and the World Tree's jungle ground, mossed black rock for the rim, and tar in the pools
+_STVM = T / "stranglethorn" / "materials"
+_WTG = T / "worldtree" / "ground"
+_UGG = T / "ungoro" / "ground"
+_STM = T / "stonetalon" / "materials"
+
+
+def _ug(path, off=0.5, extra=None):
+    return (path, off, None, extra)
+
+
+UNGORO_SHEET = dict(FERALAS_SHEET)
+UNGORO_SHEET.update({
+    "av_forest_floor":   _ug(_STVM / "stv_jungle_b.png"),
+    "av_forest_grass":   _ug(_WTG / "wt_jungle_grass.png"),
+    "av_fern_floor":     _ug(T / "feralas" / "ground" / "fe_fern_floor.png"),
+    "av_root_earth":     _ug(_WTG / "wt_garden_soil.png"),
+    "av_needle_mulch":   _ug(_WTG / "wt_leaf_mat.png"),
+    "av_bluebell":       _ug(_STVM / "stv_flower_grass.png"),
+    "av_road_centre":    _ug(_STVM / "stv_road.png"),
+    "av_road_edge":      _ug(_STVM / "stv_trampled.png"),
+    "av_elven_paving":   _ug(T / "tempest" / "materials" / "kv_flagstone.png"),
+    "av_mossy_cobble":   _ug(T / "tempest" / "materials" / "kv_flagstone.png"),
+    "av_plaza_stone":    _ug(T / "tempest" / "materials" / "kv_flagstone.png"),
+    "av_rocky_ground":   _ug(T / "feralas" / "ground" / "fe_moss_stones.png"),
+    "av_lake_shallow":   _ug(T / "feralas" / "ground" / "fe_reed_water.png"),
+    "av_moon_water":     _ug(_UGG / "ug_tar_mud.png"),
+    "av_moon_deep":      _ug(_UGG / "ug_tar.png"),
+    "av_moon_rim":       _ug(_UGG / "ug_tar_mud.png"),
+    "av_cliff_a":        _ug(_STVM / "stv_cliff_b.png"),
+    "av_cliff_b":        _ug(_STVM / "stv_cliff_b.png", 0.2),
+    "av_canopy":         _ug(_STVM / "stv_fern.png", 0.5, "canopy"),
+    "av_satyr_earth":    _ug(_STVM / "stv_trampled.png"),
+    "av_corrupt_ground": _ug(T / "feralas" / "ground" / "fe_dug_earth.png"),
+    "av_scorched":       _ug(_STM / "st_ash_plain.png"),
+    "av_burned_forest":  _ug(_STM / "st_ash_plain.png"),
+})
+#: Marshal's Refuge: the jungle cleared back to grass, with the Bone Yard's trodden earth
+UNGORO_REFUGE_SHEET = dict(UNGORO_SHEET)
+UNGORO_REFUGE_SHEET.update({
+    "av_forest_grass":   _ug(T / "feralas" / "ground" / "fe_lush_grass.png"),
+    "av_satyr_earth":    _ug(T / "feralas" / "ground" / "fe_camp_earth.png"),
+    "av_plaza_stone":    _ug(T / "feralas" / "ground" / "fe_marble_moss.png"),
+    "av_elven_paving":   _ug(T / "feralas" / "ground" / "fe_marble_moss.png"),
+    "av_mossy_cobble":   _ug(T / "feralas" / "ground" / "fe_marble_moss.png"),
+})
+#: The Terror Run: the same jungle, with the Golakka hot springs in the pools and Montana's river silt on the banks
+UNGORO_RUN_SHEET = dict(UNGORO_SHEET)
+UNGORO_RUN_SHEET.update({
+    "av_moon_water":     _ug(_STM / "st_crater_shallow.png"),
+    "av_moon_deep":      _ug(_STM / "st_crater_deep.png"),
+    "av_moon_rim":       _ug(T / "caelora" / "ground" / "cs_travertine.png"),
+    "av_lake_shallow":   _ug(T / "feralas" / "ground" / "fe_river_shallow.png"),
+})
+#: Fire Plume Ridge: lava in the pools and streams, ash and scoria down the volcano's sides, resin where the hive's up
+UNGORO_RIDGE_SHEET = dict(UNGORO_SHEET)
+UNGORO_RIDGE_SHEET.update({
+    "av_moon_water":     _ug(_STM / "st_obsidian.png"),
+    "av_moon_deep":      _ug(T / "caves" / "seamless" / "rf_lava_floor_a.png"),
+    "av_moon_rim":       _ug(_STM / "st_scoria.png"),
+    "av_cliff_a":        _ug(_STM / "st_basalt_cliff.png"),
+    "av_scorched":       _ug(_STM / "st_scoria.png"),
+    "av_burned_forest":  _ug(_STM / "st_ash_plain.png"),
+    "av_corrupt_ground": _ug(T / "feralas" / "ground" / "fe_dug_earth.png"),
+    "av_fel_earth":      _ug(T / "feralas" / "ground" / "fe_resin_crust.png"),
+})
 #: THE SEARING GORGE (tools/handbuilt_gorge_rim.py, handbuilt_the_cauldron.py, claude/badlands_gorge_steppes_brief.md):
 #: Iceland's rift painted from Stonetalon's blast zone (basalt, scoria, steaming ground, sulphur, wet moss, obsidian,
 #: columnar basalt cliffs), Hillsbrad's moss over rock for the old lava, the Underdark's ice for the glacier tongue,
@@ -2156,7 +2225,7 @@ MULGORE_BLOODHOOF_SHEET.update({
     "av_stream_bed":     _mu("mu_red_hoof_mud"),
 })
 
-ZONE_SHEETS = {"desolace_north": DESOLACE_SHEET, "desolace_middle": DESOLACE_SHEET, "desolace_south": DESOLACE_SHEET, "shadowprey_village": SHADOWPREY_SHEET, "pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEET, "sea_outer_reef": SHALLOWS_SHEET, "sea_sunlit_canopy": KELP_SHEET, "sea_kelp_halls": HALLS_SHEET, "sea_holdfasts": HOLDFAST_SHEET, "sea_reef_wall": CORAL_SHEET, "sea_coral_gardens": GARDENS_SHEET, "sea_brine_marches": MARCHES_SHEET, "sea_glow_plains": ABYSS_SHEET, "sea_lantern_trench": TRENCH_SHEET, "sea_bellmoor": BELLMOOR_SHEET, "sea_tidelight": TIDELIGHT_SHEET, "sea_lastglow": LASTGLOW_SHEET, "sea_white_reef": SHALLOWS_SHEET, "sea_bakunawa_cradle": HALLS_SHEET, "sea_ryugu_ruin": GARDENS_SHEET, "sea_taniwha_deep": TRENCH_SHEET, "sea_challenger_deep": LASTGLOW_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
+ZONE_SHEETS = {"marshals_refuge": UNGORO_REFUGE_SHEET, "ungoro_basin": UNGORO_SHEET, "ungoro_run": UNGORO_RUN_SHEET, "ungoro_ridge": UNGORO_RIDGE_SHEET, "desolace_north": DESOLACE_SHEET, "desolace_middle": DESOLACE_SHEET, "desolace_south": DESOLACE_SHEET, "shadowprey_village": SHADOWPREY_SHEET, "pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEET, "sea_outer_reef": SHALLOWS_SHEET, "sea_sunlit_canopy": KELP_SHEET, "sea_kelp_halls": HALLS_SHEET, "sea_holdfasts": HOLDFAST_SHEET, "sea_reef_wall": CORAL_SHEET, "sea_coral_gardens": GARDENS_SHEET, "sea_brine_marches": MARCHES_SHEET, "sea_glow_plains": ABYSS_SHEET, "sea_lantern_trench": TRENCH_SHEET, "sea_bellmoor": BELLMOOR_SHEET, "sea_tidelight": TIDELIGHT_SHEET, "sea_lastglow": LASTGLOW_SHEET, "sea_white_reef": SHALLOWS_SHEET, "sea_bakunawa_cradle": HALLS_SHEET, "sea_ryugu_ruin": GARDENS_SHEET, "sea_taniwha_deep": TRENCH_SHEET, "sea_challenger_deep": LASTGLOW_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
                "stonetalon_west": STONETALON_WEST_SHEET, "sun_rock": SUN_ROCK_SHEET,
                "azshara_west": AZSHARA_SHEET,
                "dawnhaven_amberleaf": AMBERLEAF_SHEET, "dawnhaven_duskfall": DUSKFALL_SHEET,
@@ -2667,6 +2736,8 @@ def post(rgb, X, Y, P):
     rgb *= (1 - 0.14 * wet)[..., None]
     foam = (1 - smoothstep(0.0, 0.30, d_wo + d_wi)) * 0.26
     foam = foam * (1 - smoothstep(-0.05, 0.12, cf))
+    for (cx, cy, r) in getattr(P, "no_foam", None) or ():        # tar and lava don't foam at the edge (Un'Goro)
+        foam = foam * smoothstep(r - 1.0, r, np.hypot(X / TILE_PX - cx, Y / TILE_PX - cy))
     drop = getattr(P, "drop", None)
     if drop:
         # a map over a long fall (the World Tree's tiers, M.DROP): the module's sea field is the drop, so no surf
@@ -2750,7 +2821,7 @@ def bake(zone="west", preview=None, scale=4, only=None):
     elif zone == "deadwind_east":
         # Deadwind East: the gorge, broken time, Karazhan's crag and the rupture under the wheel (DEADWIND_EAST_SHEET)
         from tools import handbuilt_deadwind_east as M
-    elif zone.startswith(("sea_", "feralas_", "worldtree_", "caelora_", "mulgore_", "winterspring_", "wetlands_", "badlands_", "gorge_", "the_cauldron", "east_steppes", "west_steppes", "the_scorch", "desolace_")):
+    elif zone.startswith(("ungoro_", "sea_", "feralas_", "worldtree_", "caelora_", "mulgore_", "winterspring_", "wetlands_", "badlands_", "gorge_", "the_cauldron", "east_steppes", "west_steppes", "the_scorch", "desolace_")):
         # Feralas (docs/feralas_brief.md): the three open maps, FERALAS_SHEET / FERALAS_COAST_SHEET
         import importlib
         M = importlib.import_module(f"tools.handbuilt_{zone}")
@@ -2774,6 +2845,7 @@ def bake(zone="west", preview=None, scale=4, only=None):
     P.sealed_land = getattr(L, "sealed_land", [])
     P.sealed_water = getattr(L, "sealed_water", [])
     P.grade = getattr(M, "GRADE", None)
+    P.no_foam = getattr(M, "NO_FOAM", None)
     P.lift = getattr(M, "LIFT", None)
     P.tint = getattr(M, "TINT", None)
     P.relief = None
@@ -2819,7 +2891,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("desolace_north", "desolace_middle", "desolace_south", "sea_pearl_lagoon", "sea_outer_reef", "sea_sunlit_canopy", "sea_kelp_halls", "sea_holdfasts", "sea_reef_wall", "sea_coral_gardens", "sea_brine_marches", "sea_glow_plains", "sea_lantern_trench", "sea_bellmoor", "sea_tidelight", "sea_lastglow", "sea_white_reef", "sea_bakunawa_cradle", "sea_ryugu_ruin", "sea_taniwha_deep", "sea_challenger_deep", "east_steppes", "west_steppes", "the_scorch", "the_cauldron", "gorge_rim", "badlands_north", "badlands_south", "wetlands_north", "wetlands_south", "caelora_ardenhall", "caelora_tilting_fields", "caelora_rootdark", "caelora_stonefallen", "caelora_stormbelt", "caelora_veyrward_march", "caelora_drydock_reach", "caelora_ribhold", "caelora_wardenrise", "caelora_rodhaven", "caelora_kindlewatch", "caelora_lanternhang", "caelora_bracewell", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "mulgore_bloodhoof", "mulgore_west", "mulgore_north", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("ungoro_basin", "ungoro_run", "ungoro_ridge", "desolace_north", "desolace_middle", "desolace_south", "sea_pearl_lagoon", "sea_outer_reef", "sea_sunlit_canopy", "sea_kelp_halls", "sea_holdfasts", "sea_reef_wall", "sea_coral_gardens", "sea_brine_marches", "sea_glow_plains", "sea_lantern_trench", "sea_bellmoor", "sea_tidelight", "sea_lastglow", "sea_white_reef", "sea_bakunawa_cradle", "sea_ryugu_ruin", "sea_taniwha_deep", "sea_challenger_deep", "east_steppes", "west_steppes", "the_scorch", "the_cauldron", "gorge_rim", "badlands_north", "badlands_south", "wetlands_north", "wetlands_south", "caelora_ardenhall", "caelora_tilting_fields", "caelora_rootdark", "caelora_stonefallen", "caelora_stormbelt", "caelora_veyrward_march", "caelora_drydock_reach", "caelora_ribhold", "caelora_wardenrise", "caelora_rodhaven", "caelora_kindlewatch", "caelora_lanternhang", "caelora_bracewell", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "mulgore_bloodhoof", "mulgore_west", "mulgore_north", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))

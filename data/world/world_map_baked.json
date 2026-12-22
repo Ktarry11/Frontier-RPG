@@ -1227,6 +1227,12 @@
      ],
      "next": [
       {
+       "to": "The Lakkari Basin",
+       "x": 46,
+       "y": 157,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Northern Tanaris",
        "x": 60,
        "y": 2,
@@ -1453,6 +1459,91 @@
       }
      ]
     },
+    "The Lakkari Basin": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      48,
+      50
+     ],
+     "thumb": "the_lakkari_basin.png",
+     "ways": [
+      {
+       "to": "Marshal's Refuge",
+       "x": 96,
+       "y": 12,
+       "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Terror Run",
+       "x": 3,
+       "y": 92,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Fire Plume Ridge",
+       "x": 96,
+       "y": 167,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Abyssal Sands",
+       "x": 186,
+       "y": 14,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "The Terror Run": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      50,
+      52
+     ],
+     "thumb": "the_terror_run.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "Fire Plume Ridge",
+       "x": 150,
+       "y": 167,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Lakkari Basin",
+       "x": 197,
+       "y": 92,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Fire Plume Ridge": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      52,
+      54
+     ],
+     "thumb": "fire_plume_ridge.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Terror Run",
+       "x": 50,
+       "y": 3,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Lakkari Basin",
+       "x": 104,
+       "y": 3,
+       "continent": "kalimdor"
+      }
+     ]
+    },
     "Desolace North": {
      "w": 200,
      "h": 170,
@@ -1461,7 +1552,20 @@
       33
      ],
      "thumb": "desolace_north.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "Hoofrock Hollow",
+       "x": 36,
+       "y": 30,
+       "kind": "cave"
+      },
+      {
+       "to": "Thunder Axe Fortress",
+       "x": 100,
+       "y": 22,
+       "kind": "dungeon"
+      }
+     ],
      "next": [
       {
        "to": "Desolace Middle",
@@ -1491,6 +1595,18 @@
        "x": 20,
        "y": 96,
        "kind": "town"
+      },
+      {
+       "to": "The Hollow Below: The Ancient Burial Grounds",
+       "x": 156,
+       "y": 58,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Salt Sink",
+       "x": 162,
+       "y": 150,
+       "kind": "cave"
       }
      ],
      "next": [
@@ -1523,7 +1639,14 @@
       40
      ],
      "thumb": "desolace_south.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Hollow of Masks",
+       "x": 150,
+       "y": 84,
+       "kind": "cave"
+      }
+     ],
      "next": [
       {
        "to": "Desolace Middle",
@@ -4499,6 +4622,36 @@
    "y": 96,
    "continent": "kalimdor"
   },
+  "The Hollow Below: The Ancient Burial Grounds": {
+   "zone": "Desolace Middle",
+   "x": 156,
+   "y": 58,
+   "continent": "kalimdor"
+  },
+  "The Salt Sink": {
+   "zone": "Desolace Middle",
+   "x": 162,
+   "y": 150,
+   "continent": "kalimdor"
+  },
+  "Hoofrock Hollow": {
+   "zone": "Desolace North",
+   "x": 36,
+   "y": 30,
+   "continent": "kalimdor"
+  },
+  "Thunder Axe Fortress": {
+   "zone": "Desolace North",
+   "x": 100,
+   "y": 22,
+   "continent": "kalimdor"
+  },
+  "The Hollow of Masks": {
+   "zone": "Desolace South",
+   "x": 150,
+   "y": 84,
+   "continent": "kalimdor"
+  },
   "Dustwind Cave": {
    "zone": "Durotar",
    "x": 40,
@@ -5127,6 +5280,12 @@
    "zone": "The High Wilderness",
    "x": 176,
    "y": 142,
+   "continent": "kalimdor"
+  },
+  "Marshal's Refuge": {
+   "zone": "The Lakkari Basin",
+   "x": 96,
+   "y": 12,
    "continent": "kalimdor"
   },
   "The Specimen Vaults": {
@@ -5812,6 +5971,18 @@
    "x": 100,
    "y": 200,
    "continent": "caelora"
+  },
+  "The Hollow Below: The Hidden Depths": {
+   "zone": "Desolace Middle",
+   "x": 156,
+   "y": 58,
+   "continent": "kalimdor"
+  },
+  "The Hollow Below: The Forgotten Sanctuary": {
+   "zone": "Desolace Middle",
+   "x": 156,
+   "y": 58,
+   "continent": "kalimdor"
   },
   "The Eldest's Crown": {
    "zone": "Stonetalon West",

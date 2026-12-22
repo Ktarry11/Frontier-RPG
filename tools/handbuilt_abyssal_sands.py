@@ -64,8 +64,9 @@ PORTALS = {(60, 2): "Northern Tanaris", (176, 96): "Glittervein",
            (36, 92): "The Dry Deep", (84, 112): "The Dry Deep", (148, 116): "The Dry Deep",
            # FOURTH PEG is a town of its own now (tools/handbuilt_fourth_peg.py; Kyle, 16 Nov 2026: "Lets make
            # Fourth Peg an ACTUAL town"). Its gate stands where the camp was, on the northeast flat.
-           (140, 22): "Fourth Peg"}
-ARRIVALS = [(60, 8), (170, 96), (46, 152), (140, 24)]
+           (140, 22): "Fourth Peg",
+           (46, 157): "The Lakkari Basin"}      # down into Un'Goro Crater (21 Dec 2026)
+ARRIVALS = [(60, 8), (170, 96), (46, 153), (140, 24)]
 START = (60, 8)
 
 #: THE PITS. (name, cx, cy, rx, ry, rim) - rim is how far the raised lip extends past the hole.

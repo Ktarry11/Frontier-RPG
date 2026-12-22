@@ -13909,6 +13909,210 @@
           }
         }
       }
+    },
+    "The Lakkari Basin": {
+      "name": "The Lakkari Basin",
+      "open_zone": {
+        "name": "The Lakkari Basin",
+        "creatures": {
+          "Ravasaur Runner": 4,
+          "Crater Stegodon": 3,
+          "Young Diemetradon": 3,
+          "Bloodpetal Snapper": 2
+        }
+      },
+      "subzones": {
+        "The Slope": {
+          "name": "The Slope",
+          "creatures": {
+            "Ravasaur Runner": 4,
+            "Crater Stegodon": 3,
+            "Young Diemetradon": 2
+          }
+        },
+        "The Lakkari Tar Pits": {
+          "name": "The Lakkari Tar Pits",
+          "creatures": {
+            "Lakkari Tar Lurker": 4,
+            "Lakkari Tar Beast": 4,
+            "Crater Pterrordax": 2,
+            "Blackmouth": 0
+          }
+        },
+        "The Refuge's Gate": {
+          "name": "The Refuge's Gate",
+          "safe": true,
+          "creatures": {}
+        },
+        "The First Pylon": {
+          "name": "The First Pylon",
+          "creatures": {
+            "Basin Sorting Drone": 5,
+            "Ravasaur Hunter": 2,
+            "Drone Forty": 0
+          }
+        },
+        "The Bloodpetal Hollow": {
+          "name": "The Bloodpetal Hollow",
+          "creatures": {
+            "Bloodpetal Lasher": 5,
+            "Bloodpetal Snapper": 4,
+            "The Vinemother": 0
+          }
+        },
+        "The Marshlands": {
+          "name": "The Marshlands",
+          "creatures": {
+            "Marsh Slitherer": 4,
+            "Lakkari Gorilla": 4,
+            "Crater Stegodon": 2,
+            "Old Shingleback": 0
+          }
+        },
+        "The Great Nest": {
+          "name": "The Great Nest",
+          "creatures": {
+            "Ravasaur Hunter": 3,
+            "Crater Devilsaur": 2,
+            "Crater Pterrordax": 3
+          }
+        }
+      }
+    },
+    "The Terror Run": {
+      "name": "The Terror Run",
+      "open_zone": {
+        "name": "The Terror Run",
+        "creatures": {
+          "Run Ravasaur": 4,
+          "Springs Diemetradon": 3,
+          "Rookery Pterrordax": 2,
+          "Run Devilsaur": 1
+        }
+      },
+      "subzones": {
+        "Hell Creek": {
+          "name": "Hell Creek",
+          "creatures": {
+            "Hell Creek Duckbill": 4,
+            "Bonehead Ram": 3,
+            "Hell Creek Triceratops": 3,
+            "Dakotaraptor": 2,
+            "Rampart": 0
+          }
+        },
+        "The Golakka Springs": {
+          "name": "The Golakka Springs",
+          "creatures": {
+            "Golakka Bather": 4,
+            "Springs Diemetradon": 4,
+            "Run Ravasaur": 2
+          }
+        },
+        "The Rookery": {
+          "name": "The Rookery",
+          "creatures": {
+            "Rookery Quetzalcoatlus": 4,
+            "Rookery Pterrordax": 4,
+            "The Long Shadow": 0
+          }
+        },
+        "The Duchess's Ground": {
+          "name": "The Duchess's Ground",
+          "creatures": {
+            "Dakotaraptor": 4,
+            "Young Tyrant": 2,
+            "Hell Creek Ankylosaur": 3,
+            "Two Sisters' Mother": 0
+          }
+        },
+        "Cutbank Camp": {
+          "name": "Cutbank Camp",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Second Pylon": {
+          "name": "The Second Pylon",
+          "creatures": {
+            "Pylon Sorting Drone": 5,
+            "Hell Creek Ankylosaur": 2,
+            "Pebblecount": 0
+          }
+        },
+        "The Old Way Down": {
+          "name": "The Old Way Down",
+          "creatures": {
+            "Way-Down Keeper": 4,
+            "Pylon Sorting Drone": 3
+          }
+        }
+      }
+    },
+    "Fire Plume Ridge": {
+      "name": "Fire Plume Ridge",
+      "open_zone": {
+        "name": "Fire Plume Ridge",
+        "creatures": {
+          "Ridge Gorilla": 4,
+          "Ridge Pterrordax": 3,
+          "Ridge Devilsaur": 1
+        }
+      },
+      "subzones": {
+        "The Plume": {
+          "name": "The Plume",
+          "creatures": {
+            "Plume Cinder": 4,
+            "Fire Run Scorcher": 3,
+            "Ridge Pterrordax": 2,
+            "Uhk'loc's Heir": 0
+          }
+        },
+        "The Fire Runs": {
+          "name": "The Fire Runs",
+          "creatures": {
+            "Fire Run Scorcher": 4,
+            "Living Slag": 4,
+            "Plume Cinder": 2,
+            "Gutterflame": 0
+          }
+        },
+        "The Cinder Fields": {
+          "name": "The Cinder Fields",
+          "creatures": {
+            "Ashfoot Ankylosaur": 4,
+            "Cinder Tar Beast": 4,
+            "Living Slag": 3,
+            "Clinkerback": 0
+          }
+        },
+        "The Third Pylon": {
+          "name": "The Third Pylon",
+          "creatures": {
+            "Ridge Gorilla": 3,
+            "Ridge Devilsaur": 2,
+            "Ridge Pterrordax": 3
+          }
+        },
+        "The Slithering Scar": {
+          "name": "The Slithering Scar",
+          "creatures": {
+            "Gorishi Worker": 3,
+            "Gorishi Wasp": 3,
+            "Gorishi Reaver": 4,
+            "Gorishi Tunneler": 4,
+            "Clutch-Lord Ssirk": 0
+          }
+        },
+        "The Silithus Pass": {
+          "name": "The Silithus Pass",
+          "creatures": {
+            "Gorishi Worker": 4,
+            "Gorishi Wasp": 3,
+            "Ridge Gorilla": 2
+          }
+        }
+      }
     }
   }
 }

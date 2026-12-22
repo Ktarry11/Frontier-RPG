@@ -412,6 +412,10 @@ ZONE_BIOME = {
     "The Fading Firmament": "tropical",           # the dying heart: painted ground (baked)
     "Aurelion": "tropical",                       # the capital: painted ground (baked)
     "The Great Settlement": "tropical",           # the troll city in the tree's heart: painted ground (baked)
+    "The Lakkari Basin": "mythical_forest",      # Un'Goro: painted ground (baked)
+    "The Terror Run": "mythical_forest",
+    "Marshal's Refuge": "mythical_forest",
+    "Fire Plume Ridge": "mythical_forest",
     "The High Wilderness": "mythical_forest",     # Feralas: painted ground (baked); the biome only names the fallback
     "The Forgotten Coast": "mythical_forest",
     "The Twin Colossals": "mythical_forest",
