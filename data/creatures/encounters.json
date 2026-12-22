@@ -14349,6 +14349,192 @@
           }
         }
       }
+    },
+    "The Salt Road": {
+      "name": "The Salt Road",
+      "open_zone": {
+        "name": "The Salt Road",
+        "creatures": {
+          "Saltback Scorpid": 4,
+          "Road Viper": 3,
+          "Pan Vulture": 3,
+          "Dry Wash Hyena": 2
+        }
+      },
+      "subzones": {
+        "Un'Goro's Pass": {
+          "name": "Un'Goro's Pass",
+          "creatures": {
+            "Saltback Scorpid": 4,
+            "Road Viper": 3
+          }
+        },
+        "First Well": {
+          "name": "First Well",
+          "safe": true,
+          "creatures": {}
+        },
+        "The White Pans": {
+          "name": "The White Pans",
+          "creatures": {
+            "Salt Devil": 4,
+            "Pan Vulture": 3,
+            "Saltback Scorpid": 3
+          }
+        },
+        "The Listening Posts": {
+          "name": "The Listening Posts",
+          "creatures": {
+            "Post Scuttler": 4,
+            "Post Digger": 3,
+            "Post Spitter": 3,
+            "Post Wasp": 3,
+            "Second Word": 0
+          }
+        },
+        "The Broken Column": {
+          "name": "The Broken Column",
+          "creatures": {
+            "Column Watcher": 5,
+            "Road Viper": 2,
+            "The Leaning Watcher": 0
+          }
+        },
+        "The Foot of the Hold": {
+          "name": "The Foot of the Hold",
+          "creatures": {
+            "Road Viper": 3,
+            "Dry Wash Hyena": 3,
+            "Mother of Knots": 0
+          }
+        },
+        "The Dry Wash": {
+          "name": "The Dry Wash",
+          "creatures": {
+            "Dry Wash Pincer": 4,
+            "Dry Wash Hyena": 4,
+            "Tax Collector": 0
+          }
+        }
+      }
+    },
+    "The Drowned Dunes": {
+      "name": "The Drowned Dunes",
+      "open_zone": {
+        "name": "The Drowned Dunes",
+        "creatures": {
+          "The Landlord": 0,
+          "Dune Addax": 4,
+          "Dune Viper": 3,
+          "Haboob": 2
+        }
+      },
+      "subzones": {
+        "The Caravan": {
+          "name": "The Caravan",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Quiet Mounds": {
+          "name": "The Quiet Mounds",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Buried Town's Roofs": {
+          "name": "The Buried Town's Roofs",
+          "creatures": {
+            "Roof Scuttler": 4,
+            "Borrowed Neighbour": 4,
+            "Borrowed Watchman": 3,
+            "The Helpful One": 0,
+            "The Lodger": 0
+          }
+        },
+        "The Glass Field": {
+          "name": "The Glass Field",
+          "creatures": {
+            "Glass Scorpid": 4,
+            "Glass Devil": 4,
+            "Glasswake": 0
+          }
+        },
+        "The Long Dunes": {
+          "name": "The Long Dunes",
+          "creatures": {
+            "Dune Longleg": 4,
+            "Haboob": 3,
+            "Dune Addax": 3,
+            "Crown-of-Dusk": 0
+          }
+        },
+        "Second Well": {
+          "name": "Second Well",
+          "creatures": {
+            "Dune Addax": 4,
+            "Dune Viper": 3
+          }
+        }
+      }
+    },
+    "The Hivelands": {
+      "name": "The Hivelands",
+      "open_zone": {
+        "name": "The Hivelands",
+        "creatures": {
+          "Hive Scuttler": 4,
+          "Hive Longleg": 3,
+          "Hive Wasp": 3,
+          "Hive Digger": 2
+        }
+      },
+      "subzones": {
+        "The Last Camp": {
+          "name": "The Last Camp",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Copied Street": {
+          "name": "The Copied Street",
+          "creatures": {
+            "Street Neighbour": 5,
+            "Street Constable": 3,
+            "Constable Same": 0
+          }
+        },
+        "The Crystal Rows": {
+          "name": "The Crystal Rows",
+          "creatures": {
+            "Hive Digger": 4,
+            "Row Spitter": 4,
+            "Row-Keeper Ixith": 0
+          }
+        },
+        "The Practice Wall": {
+          "name": "The Practice Wall",
+          "creatures": {
+            "Hive Scuttler": 5,
+            "Row Spitter": 3,
+            "Hive Wasp": 2,
+            "The Loud One": 0
+          }
+        },
+        "The Throat": {
+          "name": "The Throat",
+          "creatures": {
+            "Hive Shieldhead": 4,
+            "Hive Longleg": 3,
+            "Hive Wasp": 3
+          }
+        },
+        "The Shut Gate": {
+          "name": "The Shut Gate",
+          "creatures": {
+            "Hive Shieldhead": 5,
+            "Hive Digger": 3,
+            "Shut-the-Door": 0
+          }
+        }
+      }
     }
   }
 }

@@ -2002,6 +2002,37 @@
       "slot": "ranged",
       "kind": "relic_buff"
     },
+    "Tooth From the Third Row": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 126
+        },
+        "name": "Halfway Down",
+        "describe": "Use: gain 126 attack power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_use"
+    },
+    "Badge With No Name": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 882,
+          "stamina": 38
+        },
+        "name": "Nobody Moves",
+        "describe": "Use: gain 882 armour and 38 stamina for 3 turns. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "tank_use"
+    },
     "Lock of the Forty-First Cell": {
       "use": {
         "is_instant": true,

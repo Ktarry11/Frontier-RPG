@@ -291,7 +291,7 @@ for _p, _maps, _towns in (
              "Badlands South"),
      ("Razor Hill", "Orgrimmar", "Ratchet", "Freewind Post", "Zeppelin Tower", "Kargath")),
     (SAVANNA, ("Northern Barrens", "Central Barrens", "Southern Barrens"), ("Crossroads", "Camp Taurajo")),
-    (DUNES, ("Northern Tanaris", "The Abyssal Sands", "The Black Strand", "Glittervein", "The Shimmering Flats"),
+    (DUNES, ("The Salt Road", "The Drowned Dunes", "The Hivelands", "Northern Tanaris", "The Abyssal Sands", "The Black Strand", "Glittervein", "The Shimmering Flats"),
      ("Steamwheedle Port", "Fourth Peg", "Onyxhollow", "Saltwheel")),
     (ASPEN, ("The Aspen Wilderness",), ()),
     (TIRISFAL, ("Western Tirisfal", "Deathknell", "Scarlet Monastery Grounds"),

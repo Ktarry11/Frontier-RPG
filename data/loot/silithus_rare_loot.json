@@ -1,0 +1,970 @@
+{
+  "_notes": "Silithus's open-world rares (55-60). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_silithus_content.py.",
+  "Mother of Knots": [
+    {
+      "name": "Knotted Fang",
+      "slot": "main_hand",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 21
+      },
+      "secondary_stats": {
+        "nature_spell_power": 18,
+        "hit_rating": 10
+      },
+      "weapon_damage_min": 103,
+      "weapon_damage_max": 139,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sil_knotted_fang"
+    },
+    {
+      "name": "Seven-Coil Girdle",
+      "slot": "waist",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 31,
+        "mp5": 3
+      },
+      "armor_type": "leather",
+      "armor_value": 134,
+      "stat_template": "spi_healer",
+      "item_id": "sil_seven_coil_girdle"
+    },
+    {
+      "name": "Shed-Scale Leggings",
+      "slot": "legs",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {
+        "agility": 26
+      },
+      "secondary_stats": {
+        "attack_power": 24,
+        "crit_chance_physical": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 309,
+      "stat_template": "agi_physical",
+      "item_id": "sil_shed_scale_leggings"
+    },
+    {
+      "name": "Coldblood Circlet",
+      "slot": "head",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "fire_spell_power": 32,
+        "crit_chance_spell": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "int_caster",
+      "item_id": "sil_coldblood_circlet"
+    }
+  ],
+  "Second Word": [
+    {
+      "name": "Amber Throat-Stone",
+      "slot": "neck",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 19,
+        "fire_spell_power": 19,
+        "haste": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "sil_amber_throat_stone"
+    },
+    {
+      "name": "Mispronounced Mace",
+      "slot": "main_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 32,
+        "crit_chance_spell": 12
+      },
+      "weapon_damage_min": 104,
+      "weapon_damage_max": 141,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "sil_mispronounced_mace"
+    },
+    {
+      "name": "Post-Shell Sabatons",
+      "slot": "feet",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "stamina": 18,
+        "strength": 15
+      },
+      "secondary_stats": {
+        "parry_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 327,
+      "stat_template": "str_physical",
+      "item_id": "sil_post_shell_sabatons"
+    },
+    {
+      "name": "Gloves of the Long Pause",
+      "slot": "hands",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 12,
+        "armor_penetration_pct": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 136,
+      "stat_template": "agi_physical",
+      "item_id": "sil_gloves_of_the_long_pause"
+    }
+  ],
+  "The Leaning Watcher": [
+    {
+      "name": "Watcher's Capstone",
+      "slot": "off_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 23
+      },
+      "armor_value": 612,
+      "block_value": 71,
+      "stat_template": "str_physical",
+      "item_id": "sil_watchers_capstone",
+      "secondary_stats": {
+        "defense_rating": 12,
+        "parry_rating": 7
+      }
+    },
+    {
+      "name": "Column-Dust Mantle",
+      "slot": "shoulder",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "haste": 12,
+        "spell_hit_rating": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 83,
+      "stat_template": "int_caster",
+      "item_id": "sil_column_dust_mantle"
+    },
+    {
+      "name": "Band of Worn Letters",
+      "slot": "ring",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "stamina": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sil_band_of_worn_letters"
+    },
+    {
+      "name": "Sun-Split Pauldrons",
+      "slot": "shoulder",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "strength": 16,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 12
+      },
+      "armor_type": "plate",
+      "armor_value": 399,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sil_sun_split_pauldrons"
+    }
+  ],
+  "Tax Collector": [
+    {
+      "name": "The Collector's Jawbone",
+      "slot": "main_hand",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 24
+      },
+      "secondary_stats": {
+        "haste": 10,
+        "crit_chance_physical": 10
+      },
+      "weapon_damage_min": 103,
+      "weapon_damage_max": 139,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "sil_the_collectors_jawbone"
+    },
+    {
+      "name": "Stolen Saddle Belt",
+      "slot": "waist",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {
+        "stamina": 16,
+        "agility": 11
+      },
+      "secondary_stats": {
+        "dodge_rating": 8
+      },
+      "armor_type": "leather",
+      "armor_value": 134,
+      "stat_template": "agi_physical",
+      "item_id": "sil_stolen_saddle_belt",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Someone Else's Good Boots",
+      "slot": "feet",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "nature_spell_power": 18,
+        "frost_spell_power": 18
+      },
+      "armor_type": "mail",
+      "armor_value": 214,
+      "stat_template": "int_caster",
+      "item_id": "sil_someone_elses_good_boots"
+    },
+    {
+      "name": "Unpaid Silver Ring",
+      "slot": "ring",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {
+        "agility": 16
+      },
+      "secondary_stats": {
+        "haste": 7,
+        "hit_rating": 9
+      },
+      "stat_template": "agi_physical",
+      "item_id": "sil_unpaid_silver_ring"
+    }
+  ],
+  "The Landlord": [
+    {
+      "name": "Tooth From the Third Row",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 21
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 15,
+        "crit_chance_physical": 9
+      },
+      "stat_template": "str_physical",
+      "item_id": "sil_tooth_from_the_third_row"
+    },
+    {
+      "name": "Worm-Ring Breastplate",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 22,
+        "strength": 17
+      },
+      "secondary_stats": {
+        "block_value": 20
+      },
+      "armor_type": "plate",
+      "armor_value": 562,
+      "stat_template": "str_physical",
+      "item_id": "sil_worm_ring_breastplate"
+    },
+    {
+      "name": "Staff of the Shifting Ground",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 33
+      },
+      "secondary_stats": {
+        "healing_power": 53,
+        "spell_power": 40,
+        "mp5": 9
+      },
+      "weapon_damage_min": 67,
+      "weapon_damage_max": 91,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "sil_staff_of_the_shifting_ground"
+    },
+    {
+      "name": "Swallowed Prince's Signet",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "mp5": 2
+      },
+      "stat_template": "int_caster",
+      "item_id": "sil_swallowed_princes_signet"
+    }
+  ],
+  "Crown-of-Dusk": [
+    {
+      "name": "Spiral-Horn Polearm",
+      "slot": "two_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 28
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "crit_chance_physical": 24
+      },
+      "weapon_damage_min": 141,
+      "weapon_damage_max": 191,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "sil_spiral_horn_polearm"
+    },
+    {
+      "name": "White Herd Shawl",
+      "slot": "back",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "holy_spell_power": 21,
+        "healing_power": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 60,
+      "stat_template": "spi_healer",
+      "item_id": "sil_white_herd_shawl"
+    },
+    {
+      "name": "Dusk-Hide Tunic",
+      "slot": "chest",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "stamina": 28,
+        "agility": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 196,
+      "stat_template": "agi_physical",
+      "item_id": "sil_dusk_hide_tunic"
+    },
+    {
+      "name": "Horn-Tip Pendant",
+      "slot": "neck",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "strength": 10
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 9
+      },
+      "stat_template": "str_physical",
+      "item_id": "sil_horn_tip_pendant"
+    }
+  ],
+  "The Helpful One": [
+    {
+      "name": "Borrowed Indigo Robe",
+      "slot": "chest",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 14,
+        "spirit": 14
+      },
+      "secondary_stats": {
+        "healing_power": 38
+      },
+      "armor_type": "cloth",
+      "armor_value": 104,
+      "stat_template": "spi_healer",
+      "item_id": "sil_borrowed_indigo_robe"
+    },
+    {
+      "name": "Tea Tray of the Helpful One",
+      "slot": "off_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 23
+      },
+      "armor_value": 648,
+      "block_value": 75,
+      "stat_template": "str_physical",
+      "item_id": "sil_tea_tray_of_the_helpful_one",
+      "secondary_stats": {
+        "defense_rating": 9,
+        "hit_rating": 6
+      }
+    },
+    {
+      "name": "Badly Tied Turban",
+      "slot": "head",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {},
+      "secondary_stats": {
+        "shadow_spell_power": 37,
+        "arcane_spell_power": 37
+      },
+      "armor_type": "cloth",
+      "armor_value": 88,
+      "stat_template": "int_caster",
+      "item_id": "sil_badly_tied_turban"
+    },
+    {
+      "name": "Too Many Bracelets",
+      "slot": "wrist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "hit_rating": 10,
+        "crit_chance_physical": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 144,
+      "stat_template": "agi_physical",
+      "item_id": "sil_too_many_bracelets"
+    }
+  ],
+  "Glasswake": [
+    {
+      "name": "Glasswake Shard-Blade",
+      "slot": "main_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "fire_spell_power": 33,
+        "crit_chance_spell": 12
+      },
+      "weapon_damage_min": 106,
+      "weapon_damage_max": 143,
+      "attack_speed": 2.4,
+      "stat_template": "int_caster",
+      "item_id": "sil_glasswake_shard_blade"
+    },
+    {
+      "name": "Fused-Sand Gauntlets",
+      "slot": "hands",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 346,
+      "stat_template": "str_physical",
+      "item_id": "sil_fused_sand_gauntlets"
+    },
+    {
+      "name": "Clear-Glass Band",
+      "slot": "ring",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "spirit": 7,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 31
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sil_clear_glass_band",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Wind-Scoured Hauberk",
+      "slot": "chest",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 29
+      },
+      "secondary_stats": {
+        "nature_spell_power": 35,
+        "haste": 12
+      },
+      "armor_type": "mail",
+      "armor_value": 333,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sil_wind_scoured_hauberk"
+    }
+  ],
+  "The Lodger": [
+    {
+      "name": "The Lodger's Shin",
+      "slot": "ranged",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 10
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 9
+      },
+      "weapon_damage_min": 90,
+      "weapon_damage_max": 122,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "sil_the_lodgers_shin"
+    },
+    {
+      "name": "Top-Stair Slippers",
+      "slot": "feet",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 30,
+        "haste": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 72,
+      "stat_template": "spi_healer",
+      "item_id": "sil_top_stair_slippers"
+    },
+    {
+      "name": "Tower-Beam Greatclub",
+      "slot": "two_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "stamina": 48,
+        "spirit": 27
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "weapon_damage_min": 143,
+      "weapon_damage_max": 193,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sil_tower_beam_greatclub"
+    },
+    {
+      "name": "Spindle-Leg Bracers",
+      "slot": "wrist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 13,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 231,
+      "stat_template": "agi_physical",
+      "item_id": "sil_spindle_leg_bracers"
+    }
+  ],
+  "Constable Same": [
+    {
+      "name": "The Constable's Upside-Down Spear",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 43,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "attack_power": 75
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "sil_the_constables_upside_down_spear"
+    },
+    {
+      "name": "Long Coat of the Law",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 35
+      },
+      "secondary_stats": {
+        "attack_power": 31,
+        "haste": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 234,
+      "stat_template": "agi_physical",
+      "item_id": "sil_long_coat_of_the_law"
+    },
+    {
+      "name": "Badge With No Name",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "block_rating": 9,
+        "block_value": 9
+      },
+      "stat_template": "str_physical",
+      "item_id": "sil_badge_with_no_name"
+    },
+    {
+      "name": "Arresting Gloves",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "holy_spell_power": 25,
+        "healing_power": 21
+      },
+      "armor_type": "mail",
+      "armor_value": 259,
+      "stat_template": "spi_healer",
+      "item_id": "sil_arresting_gloves"
+    }
+  ],
+  "Shut-the-Door": [
+    {
+      "name": "Door That Bit Back",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 29
+      },
+      "armor_value": 728,
+      "block_value": 85,
+      "stat_template": "str_physical",
+      "item_id": "sil_door_that_bit_back",
+      "secondary_stats": {
+        "dodge_rating": 8,
+        "parry_rating": 6
+      }
+    },
+    {
+      "name": "Bolted Helm",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 476,
+      "stat_template": "str_physical",
+      "item_id": "sil_bolted_helm"
+    },
+    {
+      "name": "Hinge-Shell Spaulders",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "attack_power": 29,
+        "haste": 11
+      },
+      "armor_type": "mail",
+      "armor_value": 317,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sil_hinge_shell_spaulders"
+    },
+    {
+      "name": "Doorstep Charm",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "mp5": 2
+      },
+      "stat_template": "int_caster",
+      "item_id": "sil_doorstep_charm"
+    }
+  ],
+  "The Loud One": [
+    {
+      "name": "Smoke-Wing Cloak",
+      "slot": "back",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 68,
+      "stat_template": "str_physical",
+      "item_id": "sil_smoke_wing_cloak",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Shouting Horn",
+      "slot": "off_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sil_shouting_horn"
+    },
+    {
+      "name": "Needle-Tail Rapier",
+      "slot": "main_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 28
+      },
+      "secondary_stats": {
+        "haste": 10,
+        "hit_rating": 12
+      },
+      "weapon_damage_min": 107,
+      "weapon_damage_max": 145,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "sil_needle_tail_rapier"
+    },
+    {
+      "name": "Ringing-Ear Cowl",
+      "slot": "head",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 27
+      },
+      "secondary_stats": {
+        "haste": 10,
+        "attack_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 93,
+      "stat_template": "int_caster",
+      "item_id": "sil_ringing_ear_cowl"
+    }
+  ],
+  "Row-Keeper Ixith": [
+    {
+      "name": "Ixith's Planting Spade",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 52
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 64,
+        "crit_chance_physical": 38
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sil_ixiths_planting_spade"
+    },
+    {
+      "name": "Crystal-Row Leggings",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "spell_power": 37,
+        "mp5": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 117,
+      "stat_template": "int_caster",
+      "item_id": "sil_crystal_row_leggings"
+    },
+    {
+      "name": "Seed-Amber Ring",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 24,
+        "crit_chance_spell": 9
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sil_seed_amber_ring"
+    },
+    {
+      "name": "Straight-Furrow Belt",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 17,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 389,
+      "stat_template": "str_physical",
+      "item_id": "sil_straight_furrow_belt"
+    }
+  ]
+}

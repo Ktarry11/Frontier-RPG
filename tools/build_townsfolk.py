@@ -64,6 +64,7 @@ TOWNS = {
     "undercity": "Undercity",
     "sepulcher": "The Sepulcher",
     "marshals_refuge": "Marshal's Refuge",
+    "cenarion_hold": "Cenarion Hold",
     "tarren_mill": "Tarren Mill",
     "southshore": "Southshore",
     "bloodmoon_village": "Bloodmoon Village",

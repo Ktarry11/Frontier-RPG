@@ -346,6 +346,15 @@ ZONE_BACKGROUND = {
     "The Drowned Pens": "mossy_dungeon",          # the flooded dragon pens under Grim Batol
     "Kargath": "bd_slot_canyons",                        # the Horde's canyon town
     # --- Desolace (claude/desolace_brief.md; Kyle's BG1, 20 Dec 2026)
+    # --- Silithus (docs/silithus_brief.md, 22 Dec 2026): Tanaris's backdrops, and the hive's own
+    "The Salt Road": "desert",
+    "Cenarion Hold": "desert",
+    "The White Pans": "salt_flat",
+    "The Listening Posts": "hive",
+    "The Drowned Dunes": "abyssal_sands",
+    "The Buried Town's Roofs": "tn_gadgetzan_ruins",
+    "The Hivelands": "hive",
+    "The Copied Street": "tn_gadgetzan_ruins",
     # --- Un'Goro Crater (docs/ungoro_brief.md, 21 Dec 2026): the game's own backdrops
     "The Lakkari Basin": "jungle",
     "Marshal's Refuge": "jungle",

@@ -13,6 +13,9 @@ Secrets stay counts and names only here too.
 |---|---|---|
 | Kyle: "why do you always use the tic 'politely'". It was in the game 329 times, nearly always as the punchline | About 280 lines rewritten one at a time, in the game and in the files that build it | `tools/qa_worn_words.py`, in the gate |
 | "Never once" was in 610 sentences, and nearly all of them only meant "never" | Cut to the few where somebody answers with it | the same check |
+| Silithus was a brief | Part one: the Salt Road, the Drowned Dunes, the Hivelands and Cenarion Hold, 41 creatures, 52 rare items, 55 people and 28 quests; art from sheets SI1 to SI3 | the push gate; `tools/build_silithus_all.py` runs its builders in order |
+| Every silithid in the game shared nine orange pictures | Silithus's hive is ink-black with its own 12 looks, and the Unjoined are white | `tools/qa_town.py`: every creature drops its look |
+| The pass out of Un'Goro was shut, and a notice in Marshal's Refuge said so | It's open, and the notice says who's been through | `tools/qa_portals.py` |
 
 ## 21 Dec 2026 (with Un'Goro Crater)
 

@@ -312,6 +312,9 @@ TABLE = {
     "Ilthalas's Pocket Orrery": ("sp_use", "Aligned Stars", None),
     "The Stopped Clock, Restarted": ("sp_use", "Catching Up", None),
     "Idol of the Last Shape": ("relic_buff", "Every Shape at Once", ("DRUID_CAT", "attack_power")),
+    # Silithus (22 Dec 2026)
+    "Tooth From the Third Row": ("ap_use", "Halfway Down", None),
+    "Badge With No Name": ("tank_use", "Nobody Moves", None),
     # Un'Goro (21 Dec 2026)
     "Lock of the Forty-First Cell": ("tank_use", "Locked In", None),
     "Scale-Pan of the Arbiter": ("mana_crit", "Balanced", None),

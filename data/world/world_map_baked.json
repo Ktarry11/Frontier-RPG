@@ -1557,6 +1557,12 @@
      ],
      "next": [
       {
+       "to": "The Salt Road",
+       "x": 3,
+       "y": 128,
+       "continent": "kalimdor"
+      },
+      {
        "to": "The Terror Run",
        "x": 50,
        "y": 3,
@@ -1684,6 +1690,91 @@
        "to": "The Twin Colossals",
        "x": 155,
        "y": 168,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "The Salt Road": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      55,
+      57
+     ],
+     "thumb": "the_salt_road.png",
+     "ways": [
+      {
+       "to": "Cenarion Hold",
+       "x": 92,
+       "y": 14,
+       "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Hivelands",
+       "x": 3,
+       "y": 96,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Drowned Dunes",
+       "x": 120,
+       "y": 167,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Fire Plume Ridge",
+       "x": 197,
+       "y": 52,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "The Drowned Dunes": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      56,
+      58
+     ],
+     "thumb": "the_drowned_dunes.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Hivelands",
+       "x": 3,
+       "y": 84,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Salt Road",
+       "x": 120,
+       "y": 3,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "The Hivelands": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      58,
+      60
+     ],
+     "thumb": "the_hivelands.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Drowned Dunes",
+       "x": 142,
+       "y": 167,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Salt Road",
+       "x": 197,
+       "y": 96,
        "continent": "kalimdor"
       }
      ]
@@ -5433,6 +5524,12 @@
    "x": 228,
    "y": 120,
    "continent": "caelora"
+  },
+  "Cenarion Hold": {
+   "zone": "The Salt Road",
+   "x": 92,
+   "y": 14,
+   "continent": "kalimdor"
   },
   "The Ember Clutch": {
    "zone": "The Scorch",

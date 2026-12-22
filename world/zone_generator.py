@@ -5951,6 +5951,10 @@ def _build_all_zones():
     from tools import handbuilt_marshals_refuge as dmrf
     from tools import handbuilt_ungoro_understory as dugu
     from tools import handbuilt_ungoro_ridge as dugf
+    from tools import handbuilt_silithus_east as dsie          # SILITHUS (docs/silithus_brief.md, 22 Dec 2026)
+    from tools import handbuilt_cenarion_hold as dchd
+    from tools import handbuilt_silithus_south as dsis
+    from tools import handbuilt_silithus_west as dsiw
     from tools import handbuilt_feralas_high_wilderness as dfhw   # FERALAS (docs/feralas_brief.md, 19 Nov 2026)
     from tools import handbuilt_feralas_forgotten_coast as dffc
     from tools import handbuilt_feralas_twin_colossals as dftc
@@ -6147,6 +6151,10 @@ def _build_all_zones():
         "The Terror Run": dugr.generate_ungoro_run(),            # its west, with Montana in it, 50-52
         "The Understory": dugu.generate_ungoro_understory(),     # the cavern under all of it, 53-55
         "Fire Plume Ridge": dugf.generate_ungoro_ridge(),        # the volcano and the hive, 52-54
+        "The Salt Road": dsie.generate_silithus_east(),          # Silithus's east, 55-57
+        "Cenarion Hold": dchd.generate_cenarion_hold(),          # Silithus's hub, up on its rock
+        "The Drowned Dunes": dsis.generate_silithus_south(),     # the piece of the Sahara, 56-58
+        "The Hivelands": dsiw.generate_silithus_west(),          # the hive's own country, 58-60
         "Desolace North": ddn.generate_desolace_north(),         # tools/handbuilt_desolace_north.py, the Burning Road, 30-33
         "Desolace Middle": ddm.generate_desolace_middle(),       # tools/handbuilt_desolace_middle.py, the Long Walk, 33-37
         "Desolace South": ddsth.generate_desolace_south(),       # tools/handbuilt_desolace_south.py, the Sunken Coven, 37-40

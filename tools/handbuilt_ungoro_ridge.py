@@ -10,7 +10,7 @@ The volcano, the ash round it, and the Slithering Scar where the hive comes up.
     The Third Pylon ...... (180,56): the one that's gone out
     The Glass Pipes ...... the east rim (191,102): a lava tube
     The Slithering Scar .. the south (90-150, 130-160): the hive's ground, its hole (130,150) broken into the Understory
-    The Silithus Pass .... the west edge (3,128): shut until Silithus is built
+    The Silithus Pass .... the west edge (3,128): out to the Salt Road (dug through 22 Dec 2026)
 
 HARD CONTRACTS (world/portal_manager.py)
   (104, 3)   <-> The Lakkari Basin
@@ -18,7 +18,7 @@ HARD CONTRACTS (world/portal_manager.py)
   (100, 90)  <-> The Plume's Throat
   (191, 102) <-> The Glass Pipes
   (130, 150) <-> The Understory
-  (3, 128)   <-> Silithus (later)
+  (3, 128)   <-> The Salt Road
 """
 import sys
 
@@ -33,8 +33,8 @@ W, H = 200, 170
 
 DOORS = {(104, 3): ("The Lakkari Basin", (104, 7)), (50, 3): ("The Terror Run", (50, 7)),
          (100, 90): ("The Plume's Throat", (100, 95)), (191, 102): ("The Glass Pipes", (187, 104)),
-         (130, 150): ("The Understory", (126, 146)), (3, 128): ("Silithus", (7, 128))}
-BUILT = {"The Lakkari Basin", "The Terror Run", "The Plume's Throat", "The Glass Pipes", "The Understory"}
+         (130, 150): ("The Understory", (126, 146)), (3, 128): ("The Salt Road", (7, 128))}
+BUILT = {"The Lakkari Basin", "The Terror Run", "The Plume's Throat", "The Glass Pipes", "The Understory", "The Salt Road"}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest in BUILT}
 ARRIVALS = [a for _xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}
@@ -198,7 +198,7 @@ def dress(L):
                          ("fe_resin_tree", 102, 140, 6), ("fe_trench_edge", 126, 158, 3)):
         P["fe"](n, x, y, h, solid="core", nudge=6)
     P["fe"]("fe_hive_mound", 130, 150, 8, solid=False, road_ok=True, nudge=0)           # the hole into the Understory
-    # ---- the pass to Silithus, walled off by a rockfall
+    # ---- the pass to Silithus, dug out at last
     P["fe"]("fe_dig_mound", 14, 122, 3, solid="core", nudge=6)
     P["sn"]("sn_cairn", 10, 134, 3, solid="core", nudge=6)
 

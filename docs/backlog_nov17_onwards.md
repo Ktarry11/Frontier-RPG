@@ -22,7 +22,8 @@ How this file works:
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
   come, waiting on art: its own fight backdrops (`docs/dire_maul_brief.md`).
-- **Silithus** (55-60, three maps, two dungeons, one 58-60 and one 60 only). Kyle's decisions are in, nothing's built: `docs/silithus_brief.md`.
+- **Silithus, part two** (part one, the maps, the Hold, the people and 28 quests, is in): the two dungeons (Tin Tamat 58-60 and the Hive's Throat 60 only), the Unjoined's reputation, materials and recipes, the callboard's dailies, secrets, recruit lines and achievements. `docs/silithus_brief.md`.
+- **A new level-60-only region, after Silithus** (Kyle, 22 Dec 2026: "After silithis we can have you build a new 60 only zone. Similar to the water. So it'll have ilvl 69 Dungeons and also ilvl 75 raid bosses. This will be similar to how the underwater is"). Heroic-only dungeons at item level 69 and raid bosses at 75, the way the sea does it. Where it is and what it's about hasn't been settled.
 
 ## 2. Dungeons whose doors are already on the map
 - **Moonglade's three dungeons**: the Barrow Dens, the Dreaming Arch and the one under the lake. Their people and
