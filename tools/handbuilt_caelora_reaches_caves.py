@@ -3,11 +3,7 @@ Hand-built underground of the Shattered Reaches (docs/shattered_reaches_brief.md
 dungeon", "Under a fallen island", "Something below the cloud", then "10-12 works bro... 5 bosses". Kyle's standing
 rules: rooms with loops, no hallway simulators, no blobs, no shape the game already has.
 
-  THE SEVERED VEIN   off the Pylon Fields (122,110), 8-9, a cave: one boss, trash rolled from its own table.
-                     THE CRACK AND THE BORES. The anchor's crystal root runs down through the rock in a jagged crack,
-                     and the Gnawers have bored round tunnels straight across it, so the cave is one zig-zag fissure
-                     crossed by smooth round bores, their nests at the bores' ends, and at the top the gnawed root
-                     itself, where you first catch one at work: the Root-Gnawer.
+  THE SEVERED VEIN   off the Pylon Fields (122,110), 8-9, a cave: tools/handbuilt_severed_vein.py.
 
   THE HANGING DEEP   off the Tether (134,162), 10-12, a 5-player dungeon, five bosses. VEYL, UPSIDE DOWN. You climb
                      down the Tether's chains onto the island that tore loose, and go down through it:
@@ -28,7 +24,7 @@ rules: rooms with loops, no hallway simulators, no blobs, no shape the game alre
 The open sky under Veyl is real collision (lava tiles under the hood), painted as cloud far below.
 
 HARD CONTRACTS (world/portal_manager.py)
-  the Severed Vein   (40,81) <-> the Shattered Reaches (122,110)
+  the Severed Vein   (64,133) <-> the Shattered Reaches (122,110)
   the Hanging Deep   (90,3) <-> the Shattered Reaches (134,162); FAST_EXIT (128,146) -> the Tether, one way
 """
 from world.tilemap import Tilemap
@@ -45,17 +41,8 @@ VEIN = "The Severed Vein"
 DEEP = "The Hanging Deep"
 
 # ============================================================================================ THE SEVERED VEIN
-VEIN_SIZE = (80, 84)
-VEIN_PORTAL = (40, 81)
-VEIN_BAKED = "assets/tiles/caelora/baked_severed_vein"
-VEIN_BOSSES = {}
-VEIN_CHESTS = []
-VEIN_ROOMS = {}
-#: the crack, zig-zagging up the anchor's root from the mouth to the gnawed root
-CRACK = [(40, 74), (31, 64), (38, 52), (27, 40), (35, 27), (40, 18)]
-#: the Gnawers' bores, round and straight, cut across the crack; each ends in a nest
-BORES = [[(8, 66), (72, 58)], [(10, 44), (68, 32)], [(66, 58), (64, 32)]]
-NESTS = [(70, 58, 6, 5), (66, 31, 6, 5), (11, 44, 5, 4), (9, 66, 5, 4)]
+from tools.handbuilt_severed_vein import (  # noqa: E402,F401  (rebuilt 22 Dec 2026 in a file of its own)
+    VEIN_BAKED, VEIN_BOSSES, VEIN_CHESTS, VEIN_PORTAL, VEIN_ROOMS, VEIN_SIZE, build_vein_full, generate_vein)
 
 
 def _near_walkable(zone, x, y, rad=5, dry=True):
@@ -73,89 +60,6 @@ def _near_walkable(zone, x, y, rad=5, dry=True):
     return None if best is None else (best[1], best[2])
 
 
-def build_vein():
-    W, H = VEIN_SIZE
-    zone = Tilemap(VEIN, W, H, "The crack where the anchor's crystal root runs down through the rock, and the round "
-                              "bores something has chewed straight across it.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = VEIN_PORTAL
-    L = CaveLayout(zone, (px, py - 2))
-    b = L.b
-    tube(b, [VEIN_PORTAL, (40, 74)], 4.0, 4.5, ph=0.3)
-    tube(b, CRACK, 3.4, 3.0, ph=1.1)                       # the crack: narrow and jagged
-    for i, (cx, cy) in enumerate(CRACK[1:-1]):              # it opens a little at every turn
-        cavern(b, cx, cy, 4, 3, 25 * i, 0.5 + 0.4 * i)
-    for i, pts in enumerate(BORES):                         # the bores: even, round and straight
-        tube(b, pts, 3.6, 3.6, ph=0.0 + 0.01 * i)
-    for i, (cx, cy, rx, ry) in enumerate(NESTS):
-        cavern(b, cx, cy, rx, ry, 15 * i, 1.0 + 0.5 * i)
-    cavern(b, 40, 12, 14, 8, 0, 0.8)                        # the gnawed root, at the top
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    boss = _near_walkable(zone, 40, 12)
-    VEIN_BOSSES.clear()
-    VEIN_BOSSES["The Root-Gnawer"] = boss
-    L.mark("boss_marker", *boss)
-    zone.boss_position = boss
-    zone.boss_positions = [(boss[0], boss[1], "The Root-Gnawer")]
-    VEIN_CHESTS[:] = []
-    for (x, y) in [(72, 60), (64, 29), (9, 42), (8, 68)]:
-        p = _near_walkable(zone, x, y)
-        VEIN_CHESTS.append(p)
-        L.mark("chest", *p)
-    zone.add_subzone(VEIN, 0, 0, W, H)
-    VEIN_ROOMS.clear()
-    VEIN_ROOMS.update({"The Crack": (22, 18, 22, 60), "The Low Bore": (4, 58, 72, 14),
-                       "The High Bore": (4, 26, 68, 22), "The Gnawed Root": (24, 2, 34, 18)})
-    for rname, r in VEIN_ROOMS.items():
-        zone.add_subzone(rname, *r)
-    return zone, L
-
-
-def dress_vein(zone, L):
-    def P(name, x, y, h, where, solid="core"):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, where=where, solid=solid) if p else L.skipped.append((name, x, y))
-    P("cs_crystal_grey_core", 40, 8, 6, CSP)          # the anchor's root, gnawed half through
-    P("cs_crystal_dark", 30, 14, 4, CSP)
-    P("cs_crystal_dark", 50, 14, 4, CSP)
-    P("cs_mite_eggs", 70, 60, 3, CSP, solid=False)    # what the Gnawers leave in their nests
-    P("cs_mite_eggs", 66, 33, 3, CSP, solid=False)
-    P("cs_crystal_burst", 32, 62, 4, CSP)
-    P("sk_crystal_dim", 36, 50, 3, SKP)
-    P("cs_chain_pile", 26, 40, 3, CSP)
-    P("sk_crystal_blue", 36, 26, 3, SKP)
-    return zone, L
-
-
-def build_vein_full():
-    zone, L = build_vein()
-    dress_vein(zone, L)
-    L.finish([VEIN_PORTAL] + list(VEIN_BOSSES.values()) + VEIN_CHESTS)
-    return zone, L
-
-
-def build_vein_baked():
-    return build_vein_full()
-
-
-VEIN_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.5},
-                    light={"layer": "light_crystal_cave", "strength": 0.3, "breathe": 0.3},
-                    particles={"sprites": ["p_shard_crystal", "p_dust_mote"], "count": 6, "size": 0.4, "fall": 6,
-                               "wind": 0, "sway": 8, "spin": 30})
-
-
-def generate_vein():
-    zone, _L = build_vein_full()
-    register_baked(zone, VEIN_BAKED)
-    for k, v in VEIN_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
-# ============================================================================================ THE HANGING DEEP
 DEEP_BAKED = "assets/tiles/caelora/baked_hanging_deep"
 W, H = 180, 160
 PORTAL = (90, 3)

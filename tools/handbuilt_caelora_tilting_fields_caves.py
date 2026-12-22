@@ -1,357 +1,147 @@
 """
-Hand-built underground of the Tilting Fields (project doc claude/caelora_24_48_brief.md). Kyle's standing rules: rooms
-with loops, no hallway simulators, no blobs, shapes that vary from the caves before (the Crownlands had a serpentine
-grotto and a wheel of strongrooms, the Coffer Ring a hanging pocket and a comb, the Lenswold a lab grid and a rift),
-and, from 14 Dec 2026, "zones in zones": each cave has a part of it that doesn't look like the rest.
+Hand-built underground of the Tilting Fields (project doc claude/caelora_24_48_brief.md). Rebuilt 22 Dec 2026 (Kyle: "make them more
+unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same names, bosses and quests.
 
-  THE SEEDVAULT    under the Long Furrows (150,30), 24-25, a cave: one boss.
-                   MAN-MADE, THE STACKS. The Fields' seed bank, a thousand years of seed in drawers: five aisles of
-                   drawer-walls running north, two cross-aisles through them so every aisle loops, the Receiving Hall
-                   at the foot of the stair, and two rooms off the top. The Cold Store (north-east) is kept frozen, and
-                   it is: snow on the floor and ice on the walls. The Sprouting Room (north-west) is where a broken
-                   drawer spilled its seed in the dark and something grew: the Pale Shoot. The Gnawers have tunnelled
-                   in from the side, two round burrows breaking the grid.
+  THE SEEDVAULT    under the Long Furrows, 24-25. THE STACKS. Five aisles of drawer-walls, a cross-aisle through them, the Cold Store
+                   off one corner and the Sprouting Room off the other. What you remember: the thing in the Sprouting Room has been
+                   eating a thousand years of farming, and it's learned how. It's planted rows. It's put up a scarecrow.
+  SLIP HOLLOW      in the Leaning Acre's tear, 26. THE TEAR. One long wide crack with a ledge above it. What you remember: the
+                   Fallen Acre, which dropped in whole. The trees are still in blossom, and there's a swing on one of them, and
+                   somebody's washing is still out.
+  THE ANCHOR PIT   under the Anchor Yards, 28-29. THE TERRACES. Two square terraces cut down round the root, one inside the other, with
+                   ramps between them. What you remember: the board in the canteen. It's a list of islands, and most of them have
+                   been crossed off, and there's money on the rest.
 
-  SLIP HOLLOW      in the Leaning Acre's tear (196,176), 26, a cave: one boss.
-                   NATURAL, THE TEAR. The crack the island tore open as it tipped: one long zigzag split, narrow and
-                   wide by turns, with a ledge above it that rejoins it at both ends. Halfway along, the Fallen Acre: a
-                   slab of orchard that dropped into the crack and still has its earth. Below, the Crystal Seam, the
-                   anchor's crystal showing in the rock. At the far end the walls go square: the Sapper's Post, cut
-                   by tools, where the first person who knows what's happening is waiting.
-
-  THE ANCHOR PIT   under the Anchor Yards (30,24), 28-29, the Fields' story cave and its finale: one boss.
-                   MAN-MADE, A SPIRAL. The works cut down round the fallen farm's anchor: a ramp spiralling twice round
-                   the shaft, scaffold shortcuts across the turns, the Saw Gallery and the Hauling Bay off the outer
-                   turn, and at the bottom the Anchor Root, the crystal itself, the saws in it, and the master sapper.
-                   Dust from the bowl above lies on the upper ramp; the root chamber is gravity stone.
-
-HARD CONTRACTS (world/portal_manager.py)
-  the Seedvault    (48,69)  <-> the Tilting Fields (150,30)
-  Slip Hollow      (3,28)   <-> the Tilting Fields (196,176)
-  the Anchor Pit   (50,3)   <-> the Tilting Fields (30,24)
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan. Slip Hollow's Fallen Acre has to keep (52, 30) clear
+(tools/tilting_fields_quests.py). THE BUILDING is tools/cave_kit.py.
 """
-import math
-import os
-
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-from tools.handbuilt_caelora_canopy_caves import _near_walkable, _place
+from tools.cave_kit import CaveKit, lobes, rect, room
 
 PARENT = "The Tilting Fields"
-SEEDVAULT = "The Seedvault"
-SLIP = "Slip Hollow"
-PIT = "The Anchor Pit"
-
-_PROP_INDEX = {}
+SEEDVAULT, SLIP, PIT = "The Seedvault", "Slip Hollow", "The Anchor Pit"
+CS, SK, CL, FT, TN, MU = ("caelora/ground/", "sky/ground/", "cold_lands/ground/", "frontier_town/ground/", "shimmering_flats/materials/",
+                          "mulgore/ground/")
 
 
-def _dir(name):
-    for d in ("assets/tiles/caelora/props/", "assets/tiles/sky/props/", "assets/buildings/"):
-        if os.path.exists(f"{d}{name}.png"):
-            return d
-    if not _PROP_INDEX:
-        import glob
-        for path in glob.glob("assets/tiles/*/props/*.png"):
-            _PROP_INDEX.setdefault(os.path.basename(path)[:-4], os.path.dirname(path) + "/")
-    if name in _PROP_INDEX:
-        return _PROP_INDEX[name]
-    raise FileNotFoundError(name)
+def _plan(slug, seed, **kw):
+    return dict(region=PARENT, slug=slug, baked=f"assets/tiles/caelora/baked_{slug}", seed=seed, **kw)
 
 
-def _snapped(zone, L):
-    def P(name, x, y, h, solid="core"):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, where=_dir(name), solid=solid) if p else L.skipped.append((name, x, y))
-    return P
+#: its farm: wheat, cabbages and stooks, in rows
+_rows = [(n, x, y, 3, "core") for y, n in ((14, "cs_sky_wheat"), (21, "cs_sky_cabbage"), (29, "cs_sky_wheat")) for x in (13, 20, 27, 41, 48, 55)]
+P_SEED = _plan(
+    "seedvault", 961, size=(130, 116), door=(64, 115), start=(64, 111),
+    desc="The Fields' seed bank, with a thousand years of seed in drawers. It's dark, and it's cold at the back, and most of the drawers along "
+         "the north side have been pulled out and emptied. Something smells of turned earth.",
+    rooms={
+        "The Receiving Hall": room(rect(44, 94, 84, 109, 1), "hall", edge=[("cs_tarp_crates", 3), ("cs_scholar_desk", 3), ("cs_wheelbarrow", 2), ("cs_lamp_sign", 4)]),
+        "The Stacks": room(rect(18, 44, 110, 88, 1), "flags", edge=[]),
+        "The Sprouting Room": room(rect(7, 6, 61, 36, 2), "furrows", "wall_root", []),
+        "The Cold Store": room(rect(74, 7, 122, 36, 2), "snow", "wall_ice", []),
+        "The Borers' Hole": room(lobes((9, 66, 7, 9)), "loam", "wall_root", [("cs_mite_eggs", 2), ("cs_gnawer_burrow", 3)]),
+    },
+    links=[([(64, 98), (64, 84)], 9, "hall"), ([(34, 48), (34, 32)], 9, "furrows"), ([(96, 48), (96, 32)], 9, "snow"), ([(58, 20), (78, 20)], 8, "flags"),
+           ([(12, 66), (22, 66)], 7, "loam")],
+    rocks=[(x, y0, x + 2, y1) for x in (34, 52, 74, 92) for y0, y1 in ((49, 62), (70, 83))],
+    floors={"hall": (CS + "cs_vault_floor", .76), "flags": (CS + "cs_cellar_flags", .78), "furrows": (CS + "cs_sprout_furrows", .74),
+            "snow": (FT + "ft_snow_powder", .74), "loam": (CS + "cs_rootlet_loam", .78)},
+    walls={"wall": (CS + "cs_wall_cellar", .52), "wall_root": (CS + "cs_wall_deep_bark", .56), "wall_ice": (CL + "cl_glacier_wall", .60)},
+    bosses=[(34, 23, "The Pale Shoot")], final="The Pale Shoot", chests=[(116, 14), (104, 82), (10, 70)], bits=[("wt_fallen_leaf", 1), ("wt_lichen_tuft", 1)],
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.3}, light={"layer": "light_crystal_cave", "strength": 0.18, "breathe": 0.12},
+                 particles={"sprites": ["p_petal_gold"], "count": 3, "size": 0.3, "fall": 1, "wind": 0, "sway": 6, "spin": 10}),
+    dressing=_rows + [
+        ("cs_scarecrow", 34, 14, 5, "core"), ("cs_farm_gate", 26, 34, 3, "core"), ("cs_wheelbarrow", 44, 34, 2, "core"), ("cs_hay_cart", 54, 34, 3, "core"),
+        # the stacks: a lamp and a ladder at the ends of the aisles
+        *[("cs_lamp_sign", x, 67, 4, "core") for x in (27, 45, 82, 101)], *[("cs_scroll_crate", x, y, 3, "core") for x in (24, 63, 104) for y in (55, 79)],
+        ("cs_specimen_case", 63, 50, 4, "core"),
+        # the cold store
+        *[("cs_specimen_case", x, y, 3, "core") for x in (82, 98, 114) for y in (16, 27)], ("ud_ice_stalagmites", 90, 13, 4, "core"), ("ud_frozen_crate", 107, 13, 3, "core"),
+        ("ud_frozen_crate", 90, 29, 3, "core"), ("ps_glacier_seracs", 118, 32, 4, "core"),
+    ])
+
+P_SLIP = _plan(
+    "slip_hollow", 967, size=(150, 106), door=(1, 54), start=(6, 54),
+    desc="The crack that the Leaning Acre tore open as it tipped. There's a ledge along the top of it, and a long way in there's a slab of "
+         "somebody's orchard, sat on the bottom as if it had always been there. There's a swing on it, and it's still going.",
+    rooms={
+        "The Mouth of the Tear": room(lobes((15, 54, 13, 11)), "rock"),
+        "The Fallen Acre": room(lobes((56, 31, 22, 14)), "acre", edge=[]),
+        "The High Ledge": room(rect(26, 5, 104, 12, 1), "rock", edge=[]),
+        "The Low Tear": room(lobes((84, 58, 18, 12)), "rock"),
+        "The Crystal Seam": room(lobes((58, 86, 26, 13)), "seam", "wall_seam"),
+        "The Sapper's Post": room(rect(112, 34, 142, 66, 1), "cut", "wall_cut", []),
+    },
+    links=[([(18, 58), (34, 64), (48, 40)], 11, "rock"), ([(64, 40), (74, 56)], 11, "rock"), ([(94, 54), (104, 44), (116, 48)], 10, "rock"),
+           ([(16, 46), (18, 20), (30, 9)], 8, "rock"), ([(100, 9), (120, 18), (126, 36)], 8, "rock"), ([(56, 10), (56, 22)], 7, "acre"),
+           ([(34, 66), (44, 80)], 8, "seam"), ([(74, 80), (84, 66)], 8, "seam"), ([(84, 86), (112, 80), (124, 64)], 7, "seam")],
+    floors={"rock": (CS + "cs_fissured_rock", .78), "acre": (MU + "na_orchard_earth", .86), "seam": (CS + "cs_sapphire_veins", .80), "cut": (CS + "cs_sawn_crystal_floor", .74)},
+    walls={"wall": (SK + "sk_island_underside", .58), "wall_seam": (CS + "cs_wall_sapphire", .54), "wall_cut": (CS + "cs_wall_cut_face", .58)},
+    bosses=[(127, 50, "Sapper-Sergeant Rook Hallam")], final="Sapper-Sergeant Rook Hallam", chests=[(98, 9), (40, 88), (76, 92)],
+    edge=[("cs_heaved_slab", 3), ("cs_split_outcrop", 3), ("cs_crystal_burst", 3), ("cs_gnawed_root", 3)], bits=[("wt_fallen_leaf", 1), ("den_rock_rubble", 1)],
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.3}, light={"layer": "light_crystal_cave", "strength": 0.22, "breathe": 0.2},
+                 particles={"sprites": ["p_mote_arcane"], "count": 3, "size": 0.35, "fall": 3, "wind": 0, "sway": 4, "spin": 0}),
+    dressing=[
+        # the acre
+        ("sk_fruit_tree", 42, 27, 6, "core"), ("sk_fruit_tree", 70, 27, 6, "core"), ("sk_blossom_tree", 63, 25, 6, "core"), ("sk_blossom_tree", 45, 38, 6, "core"),
+        ("cs_bough_swing", 61, 35, 5, "core"), ("cs_washing_line", 70, 37, 4, "core"), ("cs_fruit_baskets", 46, 31, 2, "core"), ("cs_wheelbarrow", 58, 42, 2, "core"),
+        ("cs_farm_wall", 40, 34, 3, "core"),
+        # the ledge
+        ("cs_rope_rail_lantern", 38, 10, 4, "core"), ("cs_rope_rail_lantern", 72, 10, 4, "core"), ("cs_rope_rail_lantern", 90, 10, 4, "core"),
+        # the seam, half cut
+        ("cs_gnawed_crystal_boulder", 50, 82, 4, "core"), ("cs_crystal_burst", 66, 80, 5, "core"), ("cs_crystal_saw_frame", 58, 92, 4, "core"), ("cs_cut_block_stack", 46, 93, 3, "core"),
+        # the post: everything square, everything in its place
+        *[("cs_cut_block_stack", 117, y, 3, "core") for y in (41, 47, 57)], ("cs_crystal_saw_rig", 136, 43, 5, "core"), ("cs_crystal_saw_rig", 136, 60, 5, "core"),
+        ("cs_cutters_rack", 124, 39, 4, "core"), ("cs_chalkboard", 130, 39, 4, "core"), ("cs_cut_crystal_lantern", 121, 62, 4, "core"), ("cs_cut_crystal_lantern", 130, 62, 4, "core"),
+        ("cs_crystal_haul_cart", 125, 58, 3, "core"),
+    ])
+
+P_PIT = _plan(
+    "anchor_pit", 971, size=(142, 142), door=(70, 1), start=(70, 6),
+    desc="The works under the Anchor Yards: a square cut down round the fallen farm's anchor, one terrace inside another, and the root of it at the "
+         "bottom with a saw on either side. There's a canteen. They've been running a book.",
+    rooms={
+        "The Head of the Works": room(rect(54, 5, 86, 16, 1), "earth"),
+        "The Outer Terrace": room(rect(14, 16, 126, 28, 1), "earth"),
+        "_the west side": room(rect(14, 28, 26, 126, 1), "earth"), "_the east side": room(rect(114, 28, 126, 126, 1), "earth"),
+        "_the south side": room(rect(14, 114, 126, 126, 1), "earth"),
+        "The Canteen": room(rect(104, 10, 134, 34, 1), "bay", edge=[]),
+        "The Saw Gallery": room(rect(6, 10, 36, 34, 1), "cut", edge=[("cs_cut_block_stack", 3), ("cs_cutters_rack", 3), ("cs_crystal_saw_frame", 4)]),
+        "The Hauling Bay": room(rect(6, 106, 36, 132, 1), "bay", edge=[("cs_crystal_haul_cart", 3), ("cs_tarp_crates", 3), ("cs_lift_tower", 5)]),
+        "The Spoil Bank": room(rect(104, 106, 134, 132, 1), "earth", edge=[("cs_spoil_pile", 3), ("cs_salvage_pile", 3), ("cs_wheelbarrow", 2)]),
+        "The Inner Terrace": room(rect(42, 42, 98, 52, 1), "cut", "wall_grav"),
+        "_the inner west": room(rect(42, 52, 52, 98, 1), "cut", "wall_grav"), "_the inner east": room(rect(88, 52, 98, 98, 1), "cut", "wall_grav"),
+        "_the inner south": room(rect(42, 88, 98, 98, 1), "cut", "wall_grav"),
+        "The Anchor Root": room(rect(58, 58, 82, 82, 4), "root", "wall_grav", []),
+    },
+    links=[([(70, 24), (70, 46)], 9, "earth"), ([(22, 70), (46, 70)], 9, "earth"), ([(118, 70), (94, 70)], 9, "earth"), ([(70, 118), (70, 94)], 9, "earth"),
+           ([(70, 48), (70, 62)], 8, "root"), ([(70, 92), (70, 78)], 8, "root"), ([(48, 70), (62, 70)], 7, "root"), ([(92, 70), (78, 70)], 7, "root")],
+    floors={"earth": (TN + "tan_hardpan_orange", .72), "bay": (TN + "tan_sand_pebble", .76), "cut": (CS + "cs_sawn_crystal_floor", .74), "root": (SK + "kh_gravity_paving_clean", .80)},
+    walls={"wall": (CS + "cs_wall_cut_face", .56), "wall_grav": (SK + "kh_gravity_cracks", .60)},
+    bosses=[(70, 73, "Master Sapper Venna Crale")], final="Master Sapper Venna Crale", chests=[(12, 14), (12, 128), (128, 128)],
+    edge=[("cs_cutters_rack", 3), ("cs_lamp_sign", 4), ("cs_crystal_winch", 4), ("cs_cut_block_stack", 3)], bits=[("den_rock_rubble", 1), ("ab_chain_coil", 1)],
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.3}, light={"layer": "light_crystal_cave", "strength": 0.24, "breathe": 0.18},
+                 particles={"sprites": ["p_mote_arcane"], "count": 4, "size": 0.35, "fall": 4, "wind": 2, "sway": 4, "spin": 0}),
+    dressing=[
+        # the book
+        ("cs_chalkboard", 119, 15, 5, "core"), ("cs_note_board", 112, 16, 4, "core"), ("cs_mismatched_chairs", 118, 24, 4, "core"), ("cs_mismatched_chairs", 128, 26, 4, "core"),
+        ("cs_cider_barrel", 129, 16, 3, "core"), ("cs_camp_kettle", 110, 28, 3, "core"),
+        # the root, and what they've got on it
+        ("sk_float_crystal", 70, 66, 8, "core"), ("cs_crystal_saw_rig", 62, 69, 5, "core"), ("cs_crystal_saw_rig", 79, 69, 5, "core"), ("cs_chain_anchor", 63, 79, 4, "core"),
+        ("cs_chain_anchor", 78, 79, 4, "core"), ("cs_toppled_crane", 45, 94, 5, "core"), ("cs_lift_tower", 95, 48, 6, "core"),
+        *[("cs_cut_crystal_lantern", x, y, 4, "core") for x, y in ((56, 47), (84, 47), (56, 95), (84, 95), (47, 60), (93, 80))], ("cs_crystal_haul_cart", 40, 21, 3, "core"),
+        ("cs_crystal_haul_cart", 96, 121, 3, "core"),
+    ])
+
+KIT = CaveKit("tilting_fields", {SEEDVAULT: P_SEED, SLIP: P_SLIP, PIT: P_PIT})
 
 
-def _rect(b, x0, y0, x1, y1):
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            b._open(x, y)
+def _exports(name):
+    p = KIT.plans[name]
+    return (p["size"], p["door"], p["baked"], KIT.BOSSES[name], KIT.CHESTS[name], KIT.ROOM_NAMES[name],
+            lambda: KIT.build(name), lambda: KIT.generate(name))
 
 
-def _octagon(b, cx, cy, r):
-    k = r * 0.42
-    for y in range(int(cy - r), int(cy + r) + 1):
-        for x in range(int(cx - r), int(cx + r) + 1):
-            dx, dy = abs(x - cx), abs(y - cy)
-            if dx <= r and dy <= r and dx + dy <= r + k:
-                b._open(x, y)
-
-
-# ============================================================================================ THE SEEDVAULT
-SEED_SIZE = (96, 74)
-SEED_PORTAL = (48, 71)
-SEED_BAKED = "assets/tiles/caelora/baked_seedvault"
-SEED_BOSSES = {}
-SEED_CHESTS = []
-SEED_ROOMS = {}
-AISLES = [16, 31, 48, 65, 80]          # the drawer aisles' x
-AISLE_Y = (16, 54)                     # where they run
-CROSS = [24, 40]                       # the cross-aisles' y
-COLD = (80, 8, 7)                      # the Cold Store (octagon)
-SPROUT = (18, 9, 11, 6, -6)            # the Sprouting Room (cavern)
-
-
-def build_seedvault():
-    W, H = SEED_SIZE
-    zone = Tilemap(SEEDVAULT, W, H, "The Fields' seed bank under the Long Furrows: aisles of drawers holding a thousand "
-                                     "years of seed, a frozen cold store, and a room where spilled seed grew in the "
-                                     "dark.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = SEED_PORTAL
-    L = CaveLayout(zone, (px, py - 2))
-    b = L.b
-    _rect(b, 46, 58, 50, 71)                                  # the stair down from the hatch
-    _rect(b, 24, 54, 72, 61)                                  # the Receiving Hall
-    for x in AISLES:                                          # the aisles between the drawer-walls
-        _rect(b, x - 2, AISLE_Y[0], x + 2, AISLE_Y[1])
-    for y in CROSS:                                           # the cross-aisles, so every aisle loops
-        _rect(b, AISLES[0] - 2, y - 2, AISLES[-1] + 2, y + 2)
-    _rect(b, AISLES[0] - 2, AISLE_Y[0] - 2, AISLES[-1] + 2, AISLE_Y[0] + 2)   # the top aisle
-    _octagon(b, COLD[0], COLD[1], COLD[2])                    # the Cold Store
-    _rect(b, 79, 14, 81, 17)
-    cavern(b, *SPROUT, ph=0.7)                                # the Sprouting Room
-    tube(b, [(18, 14), (16, 16)], 3.0, 3.0, ph=1.1)
-    tube(b, [(3, 46), (8, 42), (12, 36), (15, 32)], 2.8, 2.4, ph=1.6)   # a Gnawer burrow in from the west...
-    tube(b, [(3, 46), (8, 52), (16, 58), (24, 58)], 2.6, 2.8, ph=2.2)   # ...round to the hall: a loop
-    tube(b, [(92, 30), (86, 34), (82, 40)], 2.6, 2.6, ph=2.8)           # and one from the east
-    tube(b, [(92, 30), (90, 46), (80, 54)], 2.4, 2.8, ph=3.3)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The Receiving Hall": (24, 54, 49, 8), "The Stacks": (12, 14, 72, 41),
-             "The Cold Store": (COLD[0] - 7, COLD[1] - 7, 15, 15), "The Sprouting Room": (6, 2, 24, 14),
-             "The Burrows": (0, 28, 12, 30)}
-    _place(zone, L, SEEDVAULT, "The Pale Shoot", (16, 8), [(84, 6), (40, 40), (4, 46)],
-           rooms, SEED_BOSSES, SEED_CHESTS, SEED_ROOMS)
-    return zone, L
-
-
-def dress_seedvault(zone, L):
-    """Drawers and seed sacks in the aisles, the receiving desk, ice in the cold store, the pale growth spreading out of
-    the Sprouting Room, and the Gnawers' spoil where their burrows break in."""
-    P = _snapped(zone, L)
-    P("ae_supply_crates", 30, 57, 3)                 # the Receiving Hall
-    P("ab_lectern", 56, 56, 3)
-    P("ft_cold_lean_to", 66, 57, 4)
-    for x, y in [(16, 30), (48, 47), (65, 31), (80, 47)]:     # spilled drawers among the stacks
-        P("cs_overturned_cart", x, y, 2)
-    P("ashx_ice_stalagmites", 76, 6, 4)              # the Cold Store
-    P("ps_ice_boulder_frozen", 85, 10, 3)
-    P("ashx_black_ice_patch", 80, 12, 2, solid=False)
-    P("cs_root_knot", 24, 8, 3)                      # the Sprouting Room
-    P("cs_glow_mushrooms", 10, 10, 2, solid=False)
-    P("cs_root_knot", 12, 4, 3)
-    P("ab_slag_heap", 6, 40, 2)                      # the burrows' spoil
-    P("ab_slag_heap", 88, 38, 2)
-    return zone, L
-
-
-def build_seedvault_full():
-    zone, L = build_seedvault()
-    dress_seedvault(zone, L)
-    L.finish([SEED_PORTAL] + list(SEED_BOSSES.values()) + SEED_CHESTS)
-    return zone, L
-
-
-SEED_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.5},
-                    light={"layer": "light_crystal_cave", "strength": 0.18, "breathe": 0.12},
-                    particles={"sprites": ["p_petal_gold"], "count": 3, "size": 0.3, "fall": 1,
-                               "wind": 0, "sway": 6, "spin": 10})
-
-
-def generate_seedvault():
-    zone, _L = build_seedvault_full()
-    register_baked(zone, SEED_BAKED)
-    for k, v in SEED_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
-# ============================================================================================ SLIP HOLLOW
-SLIP_SIZE = (112, 58)
-SLIP_PORTAL = (3, 28)
-SLIP_BAKED = "assets/tiles/caelora/baked_slip_hollow"
-SLIP_BOSSES = {}
-SLIP_CHESTS = []
-SLIP_ROOMS = {}
-#: the tear, west to east, each leg with its own width: narrow, wide, narrow, wide
-TEAR = [((3, 28), (16, 24), 2.4), ((16, 24), (28, 31), 4.6), ((28, 31), (40, 23), 2.2), ((40, 23), (52, 30), 5.2),
-        ((52, 30), (64, 21), 2.4), ((64, 21), (76, 31), 4.8), ((76, 31), (90, 27), 2.6)]
-LEDGE = [(24, 25), (30, 14), (46, 9), (64, 11), (80, 16), (84, 26)]
-FALLEN = (52, 32, 9, 6, 8)             # the Fallen Acre (cavern)
-SEAM = (68, 45, 9, 5, -10)             # the Crystal Seam (cavern)
-POST = (92, 18, 107, 38)               # the Sapper's Post (cut square)
-
-
-def build_slip():
-    W, H = SLIP_SIZE
-    zone = Tilemap(SLIP, W, H, "The crack the Leaning Acre tore open as it tipped: a long zigzag split with a ledge "
-                               "above it, a fallen slab of orchard, the anchor's crystal in the rock, and a square "
-                               "room at the end that no crack ever made.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = SLIP_PORTAL
-    L = CaveLayout(zone, (px + 2, py))
-    b = L.b
-    for i, (a, c, w) in enumerate(TEAR):
-        tube(b, [a, c], w, TEAR[i + 1][2] if i + 1 < len(TEAR) else w, ph=0.4 * i)
-    tube(b, LEDGE, 2.4, 2.4, ph=2.1)                          # the ledge, rejoining the tear at both ends
-    cavern(b, *FALLEN, ph=0.9)                                # the Fallen Acre
-    tube(b, [(66, 28), (68, 36), (68, 40)], 2.6, 2.6, ph=1.3)  # down to the Crystal Seam...
-    cavern(b, *SEAM, ph=1.8)
-    tube(b, [(76, 46), (84, 40), (88, 32)], 2.4, 2.4, ph=2.6)  # ...and back up to the tear's end: a loop
-    _rect(b, *POST)                                           # the Sapper's Post, cut square
-    _rect(b, 88, 25, 92, 29)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The Tear": (3, 18, 90, 18), "The Ledge": (24, 6, 62, 22), "The Fallen Acre": (42, 25, 20, 14),
-             "The Crystal Seam": (58, 38, 22, 14), "The Sapper's Post": (POST[0], POST[1], POST[2] - POST[0] + 1,
-                                                                       POST[3] - POST[1] + 1)}
-    _place(zone, L, SLIP, "Sapper-Sergeant Rook Hallam", (102, 28), [(46, 9), (70, 48), (106, 20)],
-           rooms, SLIP_BOSSES, SLIP_CHESTS, SLIP_ROOMS)
-    return zone, L
-
-
-def dress_slip(zone, L):
-    """Rock fallen into the tear, the orchard slab's trees still standing in their earth, crystal in the seam, and the
-    sapper's post: a saw rig, a winch, crates of cut crystal, a lamp, all very tidy."""
-    P = _snapped(zone, L)
-    P("cs_split_outcrop", 20, 26, 3)                 # the tear
-    P("sk_gold_boulder", 36, 26, 2)
-    P("cs_split_outcrop", 78, 30, 3)
-    P("sk_fruit_tree", 48, 32, 5)                    # the Fallen Acre
-    P("sk_fruit_tree", 56, 34, 5)
-    P("cs_haystack", 52, 28, 3)
-    P("cs_tilted_pylon", 64, 47, 4)                  # the Crystal Seam
-    P("sk_crystal_boulder", 72, 44, 3)
-    P("cs_crystal_saw_rig", 98, 22, 4)               # the Sapper's Post
-    P("cs_crystal_winch", 104, 34, 4)
-    P("ae_crystal_crates", 96, 34, 3)
-    P("ae_lamp_post", 94, 26, 3, solid=False)
-    return zone, L
-
-
-def build_slip_full():
-    zone, L = build_slip()
-    dress_slip(zone, L)
-    L.finish([SLIP_PORTAL] + list(SLIP_BOSSES.values()) + SLIP_CHESTS)
-    return zone, L
-
-
-SLIP_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.45},
-                    light={"layer": "light_crystal_cave", "strength": 0.24, "breathe": 0.2},
-                    particles={"sprites": ["p_mote_arcane"], "count": 3, "size": 0.35, "fall": 3,
-                               "wind": 0, "sway": 4, "spin": 0})
-
-
-def generate_slip():
-    zone, _L = build_slip_full()
-    register_baked(zone, SLIP_BAKED)
-    for k, v in SLIP_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
-# ============================================================================================ THE ANCHOR PIT
-PIT_SIZE = (100, 100)
-PIT_PORTAL = (50, 3)
-PIT_BAKED = "assets/tiles/caelora/baked_anchor_pit"
-PIT_BOSSES = {}
-PIT_CHESTS = []
-PIT_ROOMS = {}
-PC = (50, 54)                          # the shaft's centre
-SPIRAL = (42.0, 14.0, 2.0)             # outer radius, inner radius, turns
-
-
-def _spiral_pts(n=90):
-    r0, r1, turns = SPIRAL
-    out = []
-    for i in range(n + 1):
-        t = i / n
-        r = r0 + (r1 - r0) * t
-        a = math.radians(-90 + 360 * turns * t)
-        out.append((PC[0] + r * math.cos(a), PC[1] + r * math.sin(a)))
-    return out
-
-
-def build_pit():
-    W, H = PIT_SIZE
-    zone = Tilemap(PIT, W, H, "The works cut down round the fallen farm's anchor: a ramp spiralling twice round the "
-                              "shaft, scaffolds across the turns, and at the bottom the anchor's root with the saws "
-                              "in it.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = PIT_PORTAL
-    L = CaveLayout(zone, (px, py + 2))
-    b = L.b
-    _rect(b, 48, 3, 52, 13)                                   # the way down from the yards
-    pts = _spiral_pts()
-    for i in range(0, len(pts) - 1, 6):                       # the ramp, in pieces so it keeps its width round
-        tube(b, pts[i:i + 7], 3.4, 3.4, ph=0.2 * i)
-    cavern(b, PC[0], PC[1], 11, 10, 0, ph=1.7)                # the Anchor Root
-    tube(b, [pts[-1], (PC[0], PC[1] - 8)], 3.4, 3.4, ph=1.9)  # the ramp's foot, into the root chamber
-    for ang in (0, 180):                                      # scaffold shortcuts across the turns, east and west
-        a = math.radians(ang)
-        tube(b, [(PC[0] + 41 * math.cos(a), PC[1] + 41 * math.sin(a)),
-                 (PC[0] + 22 * math.cos(a), PC[1] + 22 * math.sin(a))], 2.2, 2.2, ph=ang / 60)
-    cavern(b, 82, 16, 9, 6, 20, ph=2.4)                       # the Saw Gallery, off the outer turn
-    tube(b, [(74, 22), (80, 18)], 2.8, 2.8, ph=2.9)
-    cavern(b, 16, 86, 9, 6, -15, ph=3.2)                      # the Hauling Bay
-    tube(b, [(22, 80), (26, 76)], 2.8, 2.8, ph=3.6)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The Spiral": (6, 10, 88, 88), "The Anchor Root": (PC[0] - 11, PC[1] - 10, 23, 21),
-             "The Saw Gallery": (72, 8, 20, 16), "The Hauling Bay": (6, 78, 20, 16)}
-    _place(zone, L, PIT, "Master Sapper Venna Crale", (PC[0], PC[1] + 4), [(86, 14), (12, 88), (92, 54)],
-           rooms, PIT_BOSSES, PIT_CHESTS, PIT_ROOMS)
-    return zone, L
-
-
-def dress_pit(zone, L):
-    """Winches and scaffold down the spiral, the saws in their gallery, carts in the hauling bay, and at the bottom the
-    anchor itself with the cutting rig in it."""
-    P = _snapped(zone, L)
-    P("na_pit_winch", 56, 10, 4)                     # the way down
-    P("na_scaffold_tower", 84, 40, 5)                # on the ramp
-    P("wm_dig_scaffold", 14, 50, 4)
-    P("sf_hand_winch", 70, 84, 3)
-    P("cs_crystal_saw_frame", 82, 14, 4)             # the Saw Gallery
-    P("cs_crystal_saw_rig", 88, 18, 4)
-    P("cs_crystal_haul_cart", 20, 84, 3)             # the Hauling Bay
-    P("ae_crystal_crates", 20, 90, 3)
-    P("ae_gravity_anchor", PC[0], PC[1] - 2, 8)      # the Anchor Root: the anchor, the rig cutting into it
-    P("cs_crystal_saw_rig", PC[0] - 7, PC[1] + 2, 4)
-    P("cs_crystal_winch", PC[0] + 7, PC[1] + 2, 4)
-    return zone, L
-
-
-def build_pit_full():
-    zone, L = build_pit()
-    dress_pit(zone, L)
-    L.finish([PIT_PORTAL] + list(PIT_BOSSES.values()) + PIT_CHESTS)
-    return zone, L
-
-
-PIT_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.5},
-                   light={"layer": "light_crystal_cave", "strength": 0.26, "breathe": 0.18},
-                   particles={"sprites": ["p_mote_arcane"], "count": 4, "size": 0.35, "fall": 4,
-                              "wind": 2, "sway": 4, "spin": 0})
-
-
-def generate_pit():
-    zone, _L = build_pit_full()
-    register_baked(zone, PIT_BAKED)
-    for k, v in PIT_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
+SEED_SIZE, SEED_PORTAL, SEED_BAKED, SEED_BOSSES, SEED_CHESTS, SEED_ROOMS, build_seedvault_full, generate_seedvault = _exports(SEEDVAULT)
+SLIP_SIZE, SLIP_PORTAL, SLIP_BAKED, SLIP_BOSSES, SLIP_CHESTS, SLIP_ROOMS, build_slip_full, generate_slip = _exports(SLIP)
+PIT_SIZE, PIT_PORTAL, PIT_BAKED, PIT_BOSSES, PIT_CHESTS, PIT_ROOMS, build_pit_full, generate_pit = _exports(PIT)
 CAVES = {SEEDVAULT: generate_seedvault, SLIP: generate_slip, PIT: generate_pit}
-BUILDS = {SEEDVAULT: build_seedvault_full, SLIP: build_slip_full, PIT: build_pit_full}

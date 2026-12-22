@@ -1,5 +1,6 @@
 """
-Bake the Shattered Reaches' underground (tools/handbuilt_caelora_reaches_caves.py).
+Bake the Shattered Reaches' underground (tools/handbuilt_caelora_reaches_caves.py). The Severed Vein is
+tools/bake_severed_vein.py since its rebuild (22 Dec 2026).
 
     PYTHONPATH=. python3 tools/bake_caelora_reaches_caves.py [severed_vein hanging_deep] [--preview DIR]
 
@@ -27,26 +28,6 @@ UD = "underdark/materials/"
 def _vein_room(rname, pad=0):
     x, y, w, h = RC.VEIN_ROOMS[rname]
     return (x + w // 2, y + h // 2, w // 2 + pad, h // 2 + pad)
-
-
-def spec_vein():
-    RC.build_vein_full()
-    return dict(
-        build="build_vein_baked", seed=741, slug="severed_vein",
-        materials={"floor": M(dim(CS + "cs_fissured_rock", 0.75), UD + "ud_geode_rubble"),
-                   "crystal": M(UD + "ud_crystal_floor_v", UD + "ud_crystal_floor_c"),
-                   "lattice": M(UD + "ud_lattice_floor"),
-                   "water_s": M(UD + "ud_lumen_shallow"), "water_d": M(UD + "ud_lumen_deep"),
-                   "wall": M(UD + "ud_geode_wall"), "crys_w": M(UD + "ud_crystal_wall_v", UD + "ud_crystal_wall_c")},
-        floor_keys=["floor", "crystal", "lattice"],
-        wall_keys=["wall", "crys_w"],
-        floors={"crystal": [_vein_room("The Low Bore"), _vein_room("The High Bore")],
-                "lattice": [_vein_room("The Gnawed Root", -3)]},
-        walls={"crys_w": [_vein_room("The Gnawed Root", 6)]},
-        pools=[],
-        cfg=dict(ao=0.42, depth=0.70, lip=14, lip_col=(0.80, 0.85, 1.0), deep_dark=0.40,
-                 foam_col=(200, 225, 245), glows=[]),
-    )
 
 
 def _deep_room(name, pad=2):
@@ -80,7 +61,7 @@ def spec_deep():
     )
 
 
-SPECS = {"severed_vein": (RC.VEIN, spec_vein, RC.VEIN_BAKED), "hanging_deep": (RC.DEEP, spec_deep, RC.DEEP_BAKED)}
+SPECS = {"hanging_deep": (RC.DEEP, spec_deep, RC.DEEP_BAKED)}
 
 if __name__ == "__main__":
     pv = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None

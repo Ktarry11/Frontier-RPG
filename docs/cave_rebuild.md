@@ -40,8 +40,17 @@ the Searing Gorge, Winterspring and Desolace.
 | The Sallyports | All the hidden doors have gone, and her nest's made out of them |
 | The Bastion Undercroft | The dead garrison's armour is stood up along the chapel, and somebody's been polishing it |
 | The Hollow Nest | There's a row of small perches by the drop, and it's a queue |
+| The Severed Vein | The Gnawers sort what they chew, and every nest is one colour |
+| Strikeglass Hollow | There's a grove of glass trees at the end of every crack, and they ring when you brush past |
+| The Flooded Adit | The wheel that drowns the gallery is next to her desk, with her tea on it |
+| The Sleeping Tomb | It's a ward of giants' beds, and at the end of the top row there's a small one with a lamp by it |
+| The Rime Cellars | There's an egg behind every barrel, put there as carefully as the barrels were |
+| The Snapped Chain | He's laid the broken links out down the ice in the order that he broke them |
+| The Seedvault | It's eaten a thousand years of farming and learned how, and it's put up a scarecrow |
+| Slip Hollow | An orchard fell in whole, and the swing's still there and the washing's still out |
+| The Anchor Pit | There's a board in the canteen with the islands on it, and they've been running a book |
 
 ## Next
-The rest of Caelora's caves (the Stormbelt, the Shattered Reaches, Stonefallen, the Tilting Fields, the Crownlands, Rootdark), then
-Deadwind's, Dawnhaven's, the Searing Gorge's, Winterspring's and Desolace's. After the caves, the dungeons by the same list: Khaz Varun,
-the Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.
+The rest of Caelora's caves (the Crownlands, Rootdark, the White Expanse, the Shardcut, the Coffer Ring), then Deadwind's, Dawnhaven's,
+the Searing Gorge's, Winterspring's, Desolace's and Azshara's. After the caves, the dungeons by the same list: Khaz Varun, the
+Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.
