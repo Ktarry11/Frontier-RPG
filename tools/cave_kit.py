@@ -17,6 +17,7 @@ A plan is a dict:
     walls       wall key -> (texture, brightness); "wall" is what the links get
     floors      floor key -> (texture, brightness)
     pools       [(cx, cy, rx, ry, turn)], water=(shallow, brightness, deep, brightness)
+    more_doors  [(x, y)] any door after the first; link it to a room yourself
     solid_pools True where the pools are lava or a hole, so nobody wades across them (or how much of the pool is, 0 to 1)
     effects     what the air's like (shade, light, weather), where world/zone_effects.py doesn't already say
     glows       [("pool" or a floor key, colour, tiles, strength)]; torches, lamps and the rest light themselves
@@ -190,6 +191,8 @@ class CaveKit:
     def build(self, name):
         E, P = self.E, self.plans[name]
         zone, b = E.build_floor(name)
+        for (x, y) in P.get("more_doors", ()):          # a second way in, or the stair on down
+            zone.collision_layer[y][x] = None
         zone.is_cave = True
         zone.region = P["region"]
         zone.fixed_spawns = P.get("fixed_spawns", False)
@@ -342,7 +345,9 @@ class CaveKit:
             s.update(kind=c["kind"], passage=c["passage"], area=c["area"], mask=c.get("mask"), ground=c.get("ground"))
             if s.get("cache"):
                 s["cache"].update(x=sx, y=sy)
-            assert not s.get("vendor") and not s.get("door"), (name, s["id"], "a seller or a door needs its own hand")
+            if s.get("door"):               # the way back up is worked out from this one (world/portal_manager.py)
+                s["door"].update(x=sx, y=sy)
+            assert not s.get("vendor"), (name, s["id"], "a seller needs their own hand")
             done.append(s)
         path.write_text(json.dumps(doc, ensure_ascii=False) + "\n", encoding="utf-8")
         return len(mine), len(done)
