@@ -12,9 +12,10 @@ Secrets stay counts and names only here too.
 | What was wrong | What fixed it | Guard |
 |---|---|---|
 | The game held over 5 GB of memory from launch: three dictionaries a map, 24.5 million entries, saying which painted picture covers each tile. Three checks died of it (`qa_exits_framed`, `qa_map_vendor_icons`, `qa_start_zones`) | `world/chunk_grid.py` keeps the same answer in two bytes a tile. The whole game now peaks near 1.4 GB, and the three checks run and pass | `tools/qa_chunk_grid.py`, in the gate |
-| Quest items that start a quest by `starts_quest_id` never offered it when they dropped (about 53 items) | `combat/combat_engine.py` reads both names for the field | none yet |
+| Quest items that start a quest by `starts_quest_id` never offered it when they dropped (about 53 items) | `combat/combat_engine.py` reads both names for the field | `tools/qa_dropped_materials.py`, in the gate |
 | Dire Maul's own gate was drawn, then swept off its doorway by the pass that clears props off exits, and a plain arch put there | `world/portal_art.py` knows the gate is an entrance | `tools/qa_exits_framed.py` |
 | Both boats off Feathermoon's pier stood under one arch, so one had no way out drawn | The Shadowprey boat is at (109, 50), and each has its own landing | `tools/qa_exits_framed.py` |
+| Eclipse Scrap off Mulgore's creatures landed in the bag as loot, where neither a crafting bench nor a barter stall could see it | A dropped crafting material goes in the material bag (`combat/combat_engine.py`), and old saves' stacks move over on load | `tools/qa_dropped_materials.py`, in the gate |
 | Each T0 token slot had one dungeon | Every slot has a second home in the 58 to 60 dungeons (`tools/build_second_token_homes.py`) | `tools/qa_tempest_loot.py` |
 
 ## 21 Dec 2026 (before Dire Maul)

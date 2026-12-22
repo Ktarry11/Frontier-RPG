@@ -3777,6 +3777,30 @@
       "procs": [],
       "text": "Your heals are 45% stronger on allies under 35% health. But your heals are 12% weaker all the time.",
       "raid": "sunless_call"
+    },
+    "rune_patience_3": {
+      "name": "Shen'dralar Rune of Patience",
+      "family": "patience",
+      "rank": 3,
+      "capstone": false,
+      "role": "any",
+      "level": 60,
+      "dungeon": "Dire Maul",
+      "effects": {
+        "crit_chance": -3
+      },
+      "procs": [
+        {
+          "trigger": "on_cast",
+          "chance": 12,
+          "icd": 4,
+          "reset_cooldown": {
+            "all": true,
+            "turns": 1
+          }
+        }
+      ],
+      "text": "Every ability you use has a 12% chance to take a turn off all your cooldowns. But you crit 3% less often."
     }
   }
 }

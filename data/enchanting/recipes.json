@@ -8179,6 +8179,30 @@
         320
       ],
       "source": "vendor"
+    },
+    "dmp_enchant_weapon_borrowed_hour": {
+      "name": "Enchant Weapon: Borrowed Hour",
+      "inputs": {
+        "nexus_crystal": 2,
+        "greater_eternal_essence": 6,
+        "unfaded_gilt": 8
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_borrowed_hour"
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "found_on": "Magister Kalendris",
+      "tool": [
+        "runed_arcanite_rod"
+      ]
     }
   }
 }

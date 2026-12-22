@@ -113,7 +113,9 @@ own health unless it's stopped, and bosses that share a fight and have to fall t
   from anything in the city, and four pieces, one from the last boss of each wing and of the evening, on heroic only
   (`world/class_books.py`). `tools/qa_class_book_specs.py` proves that each spec's trinket answers to what it casts.
 - **Feathermoon Sentinels:** every kill pays them (to Revered on normal, further on heroic).
-- **Crafting:** patterns that only drop here, for every trade.
+- **Crafting:** thirteen patterns that only drop here, each on its own boss, for every trade
+  (`tools/build_dire_maul_patterns.py`): nine epics at item level 69, a weapon enchantment, a rune, an elixir and a meal.
+  They need Unfaded Gilt, which comes off everything in the city that isn't a boss.
 - **Quests:** about 16, most of them from Camp Mojache and Feathermoon, picking up "everybody's digging" where it stopped.
 - **The rest:** Atlas pages, callboard heroics, achievements and secrets.
 

@@ -46,6 +46,9 @@ def main():
             loot = json.loads((ROOT / r["loot"]).read_text(encoding="utf-8"))
             if (loot.get("_material") or {}).get("item_id"):
                 raid_mats.add(loot["_material"]["item_id"])
+    # ...and a dungeon's own material, off its creatures' drop rows (Dire Maul's Unfaded Gilt)
+    rows = json.loads((ROOT / "data/creatures/quest_drops.json").read_text(encoding="utf-8"))["drops"]
+    sea |= {d["item_id"] for v in rows.values() for d in v if d.get("category") == "material" and d["item_id"] in mob}
     elsewhere = {k for k in mob if k in sea or (k in raid_mats and mob[k].get("source") == "raid")}
     if len(drops) < 48 or set(mob) - elsewhere != set(drops):
         bad.append(f"{len(mob)} mob_reagent materials ({len(elsewhere)} from the sea's table or a raid) and "

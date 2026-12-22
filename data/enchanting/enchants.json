@@ -9409,6 +9409,35 @@
       "for": [
         "str_tank"
       ]
+    },
+    "enchant_weapon_borrowed_hour": {
+      "name": "Enchant Weapon: Borrowed Hour",
+      "title": "Borrowed Hour",
+      "group": "weapon",
+      "family": "dm_borrowed_hour",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "ench_dm_borrowed_hour",
+          "name": "Borrowed Hour",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 60,
+            "spell_power": 40
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to borrow an hour: 60 Haste Rating and 40 spell power for 3 turns."
+      }
     }
   },
   "disenchant": [

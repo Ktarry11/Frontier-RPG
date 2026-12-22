@@ -5818,6 +5818,28 @@
           ],
           "source": "drop",
           "raid": "sunless_call"
+        },
+        "dmp_brew_long_evening": {
+          "name": "Elixir of the Long Evening",
+          "inputs": {
+            "herb_sunweed": 3,
+            "unfaded_gilt": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "dm_elixir_long_evening",
+            "count": 2
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "found_on": "Glasskeeper Naevrin"
         }
       }
     },
@@ -20478,6 +20500,110 @@
           ],
           "source": "vendor",
           "faction": "the_unclaimed"
+        },
+        "dmp_supper_guests_mantle": {
+          "name": "Supper-Guest's Mantle",
+          "inputs": {
+            "bolt_chronoweave": 8,
+            "unfaded_gilt": 6,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "int_caster",
+            "item_level": 69,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "caster_crit",
+            "flavor": "Evening blue, with stars at the hem. You'll be overdressed for everything you ever do in it.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Supper-Guest's Mantle",
+              "slot": "shoulder",
+              "item_level": 69,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 17
+              },
+              "secondary_stats": {
+                "spell_power": 64,
+                "crit_chance_spell": 25
+              },
+              "armor_value": 182,
+              "required_level": 60,
+              "sell_price": 34784,
+              "flavor_text": "Evening blue, with stars at the hem. You'll be overdressed for everything you ever do in it.",
+              "identity": "caster_crit",
+              "icon_id": "gear_epic_shoulder_cloth_1"
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "found_on": "The Host at Supper"
+        },
+        "dmp_silkbound_gloves": {
+          "name": "Gloves of Bound Silk",
+          "inputs": {
+            "bolt_chronoweave": 7,
+            "unfaded_gilt": 6,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "spi_healer",
+            "item_level": 69,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "mender",
+            "flavor": "Lethtendris worked out how to spin the web of hate into a thread. Somebody kinder worked out what to do with it.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Gloves of Bound Silk",
+              "slot": "hands",
+              "item_level": 69,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 16
+              },
+              "secondary_stats": {
+                "healing_power": 60,
+                "crit_chance_spell": 16
+              },
+              "armor_value": 149,
+              "required_level": 60,
+              "sell_price": 28262,
+              "flavor_text": "Lethtendris worked out how to spin the web of hate into a thread. Somebody kinder worked out what to do with it.",
+              "identity": "mender",
+              "icon_id": "gear_epic_hands_cloth_1"
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "found_on": "Lethtendris"
         }
       }
     },
@@ -37220,6 +37346,62 @@
           ],
           "source": "drop",
           "raid": "sunless_call"
+        },
+        "dmp_warpwood_crook": {
+          "name": "Unwarped Shepherd's Crook",
+          "inputs": {
+            "plank_dreamwillow": 12,
+            "unfaded_gilt": 8,
+            "gem_sylvan_emerald": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "spi_healer",
+            "item_level": 69,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "mender",
+            "flavor": "It took a month to steam the hate out of the wood, and there's still a kink in it on cold days.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Unwarped Shepherd's Crook",
+              "slot": "main_hand",
+              "item_level": 69,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 42
+              },
+              "secondary_stats": {
+                "healing_power": 168,
+                "crit_chance_spell": 42
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 54349,
+              "flavor_text": "It took a month to steam the hate out of the wood, and there's still a kink in it on cold days.",
+              "identity": "mender",
+              "icon_id": "gear_epic_staff_1",
+              "weapon_damage_min": 121,
+              "weapon_damage_max": 164,
+              "attack_speed": 3.4,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "found_on": "Zevrim Thornhoof"
         }
       }
     },
@@ -46712,6 +46894,59 @@
           ],
           "source": "drop",
           "raid": "sunless_call"
+        },
+        "dmp_restarted_clock": {
+          "name": "The Stopped Clock, Restarted",
+          "inputs": {
+            "bar_sylvanite": 5,
+            "part_pressure_valve": 3,
+            "unfaded_gilt": 8,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "int_caster",
+            "item_level": 69,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "haste_caster",
+            "flavor": "It runs. It's ten thousand years slow, and it's trying very hard to catch up.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "accessory",
+            "item": {
+              "name": "The Stopped Clock, Restarted",
+              "slot": "trinket",
+              "item_level": 69,
+              "rarity": "epic",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 19
+              },
+              "secondary_stats": {
+                "spell_power": 58,
+                "haste": 16
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 30436,
+              "flavor_text": "It runs. It's ten thousand years slow, and it's trying very hard to catch up.",
+              "identity": "haste_caster",
+              "icon_id": "gear_epic_trinket_4"
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "found_on": "Starwright Ilthalas"
         }
       }
     },
@@ -51256,6 +51491,28 @@
           ],
           "source": "drop",
           "raid": "sunless_call"
+        },
+        "dmp_cook_bar_snacks": {
+          "name": "Kreeg's Bar Snacks",
+          "inputs": {
+            "meat_select": 2,
+            "cook_spice": 1,
+            "salt": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "dm_meal_kreegs_bar_snacks",
+            "count": 3
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "found_on": "Stomper Kreeg"
         }
       }
     }

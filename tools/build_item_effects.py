@@ -310,6 +310,7 @@ TABLE = {
     "Captain's Lucky Shrunken Head": ("ap_crit", "Lucky Head", None),
     "Gate-Lamp Lens": ("mana_heal", "Lamplight", None),
     "Ilthalas's Pocket Orrery": ("sp_use", "Aligned Stars", None),
+    "The Stopped Clock, Restarted": ("sp_use", "Catching Up", None),
     "Idol of the Last Shape": ("relic_buff", "Every Shape at Once", ("DRUID_CAT", "attack_power")),
     # Maraudon (20 Dec 2026)
     "Khan's Spirit Totem": ("relic_mana", "Spirit of the Khans", ("TOTEM_NUKE",)),
