@@ -222,7 +222,7 @@ def problems(stem, people, known_ids):
         seen.add(nid)
         if nid in known_ids:
             bad.append(f"{nid}: already a quest giver, vendor or someone else's id")
-        if any(ord(c) > 127 for c in greet + name):
+        if any(ord(c) > 127 for c in greet):      # a name keeps its accents (Rogério, Fábio)
             bad.append(f"{nid}: non-ASCII")
         for p in voice_problems(greet):
             bad.append(f"{nid}: {p}")

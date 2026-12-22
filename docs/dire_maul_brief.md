@@ -83,10 +83,10 @@ rooms are left, and the Highborne servants in them have decided the ogres must b
 | King Gordok | classic, last, with Cho'Rush | War Stomp, shared by everyone (all brace); Cho'Rush heals him (interrupt or kill him); Mortal Wound on the tank | Both of them, awake and angry |
 | Majordomo Saelhir | ours, heroic only, a living Highborne | | Serves the king's dinner, then the king's enemies |
 
-**The tribute run (heroic only).** Walk past the king's guards instead of killing them: bribe one, get one drunk, chain
-one, lock one in, talk one round. Beat King Gordok and the ogres crown you. The chest gets better for each of the five
-guards still standing, and all five alive gives the one with its own pool. Anyone you couldn't get past, you fight, and
-the run still counts.
+**The tribute run (heroic only).** Walk past the king's guards instead of killing them; there's a way round every one.
+When King Gordok falls, whoever's still standing pays: 2 Frontier Marks for each guard, a piece from the king's court
+(6 blues, item level 66) for three or more, and one from the king's own chair-side (4 epics, item level 69) as well for
+all five (`world/gordok_tribute.py`). Walking past is the whole trick: nobody has to be bribed, chained or got drunk.
 
 ### The Evening Before (under the city, 60, opens from the Broken Court)
 There's no ruin here at all. The palace is whole, the last evening is going on, and it's the most beautiful place in
@@ -107,8 +107,11 @@ own health unless it's stopped, and bosses that share a fight and have to fall t
 
 - **Every boss:** a pool spread across the roles on normal, rebuilt for heroic, plus heroic-only pieces and the epics.
   Every trinket and relic does something.
-- **The class books:** one for each class, dropping anywhere in the city. Take yours to the library and the Shen'dralar
-  trade it for a trinket or relic with an effect made for that class.
+- **The class books:** one for each class, dropping anywhere in the city, three times in four for somebody in the
+  party. Lorekeeper Lydros rebinds one in the library for an epic trinket at item level 69, and the player picks which:
+  one for each way the class is played (a druid's are moonkin, bear, cat and healer). It takes the book, ten loose pages
+  from anything in the city, and four pieces, one from the last boss of each wing and of the evening, on heroic only
+  (`world/class_books.py`). `tools/qa_class_book_specs.py` proves that each spec's trinket answers to what it casts.
 - **Feathermoon Sentinels:** every kill pays them (to Revered on normal, further on heroic).
 - **Crafting:** patterns that only drop here, for every trade.
 - **Quests:** about 16, most of them from Camp Mojache and Feathermoon, picking up "everybody's digging" where it stopped.

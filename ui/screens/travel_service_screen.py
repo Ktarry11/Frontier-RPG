@@ -30,7 +30,7 @@ RED = (230, 130, 130)
 class TravelServiceScreen(BaseScreen):
     TITLES = {"flight": "Windrider Flight Master", "riding": "Riding Trainer", "mounts": "Mount Vendor",
               "train_class": "Class Trainer", "train_prof": "Profession Trainer",
-              "set_exchange": "Set Gear Exchange"}
+              "set_exchange": "Set Gear Exchange", "book_exchange": "The Shen'dralar Library"}
 
     def __init__(self, state_manager):
         super().__init__(state_manager)
@@ -135,6 +135,19 @@ class TravelServiceScreen(BaseScreen):
                                  sub="Bring a set token, or a class set piece that comes in more than one version.",
                                  price=None, label="-", enabled=False, reason=None,
                                  action="set_exchange", arg=None))
+        elif self.kind == "book_exchange":
+            # one row for each trinket a book could be: the player picks (world/class_books.py)
+            from world import class_books
+            from world.vendor_stock import make_unique
+            short = class_books.still_needs(player)
+            for book, title, iid, name, cls, suits in class_books.redeemable(player, self._party()):
+                rows.append(dict(name=name, sub=f"{cls}: {suits}  -  for {title}", price=None, label="Rebind",
+                                 enabled=not short, reason=f"I still need {short}." if short else None,
+                                 action="class_book", arg=(book, iid), item=make_unique(iid)))
+            if not rows:
+                rows.append(dict(name="No book for anybody here",
+                                 sub="Class books turn up all over Eldre'Thalas. Bring one for somebody in your party.",
+                                 price=None, label="-", enabled=False, reason=None, action="class_book", arg=None))
         elif self.kind == "mounts":
             for mount in travel.mounts_for_vendor(self._npc_id()):
                 owned = mount["id"] in travel.owned_mounts
@@ -265,6 +278,10 @@ class TravelServiceScreen(BaseScreen):
             from world import set_tokens
             token_id, member = arg
             ok, msg = set_tokens.redeem(self.state_manager.player, token_id, member)
+            return self._say(msg, GREEN if ok else RED)
+        if action == "class_book":
+            from world import class_books
+            ok, msg = class_books.redeem(self.state_manager.player, *arg)
             return self._say(msg, GREEN if ok else RED)
         if action == "set_exchange":
             from world.gear_sets import exchange
@@ -464,6 +481,10 @@ class TravelServiceScreen(BaseScreen):
         elif self.kind == "set_exchange":
             hint = ("Bring me a set token and I'll trade it for your class's piece. I'll also swap a "
                     "set piece for another spec's version of it. There's no charge for either.")
+        elif self.kind == "book_exchange":
+            from world import class_books
+            hint = "A book, and what it takes to bind it:  " + "    ".join(
+                f"{name} {min(have, need)}/{need}" for name, have, need in class_books.wanted(self.state_manager.player))
         else:
             hint = (f"Riding skill: {travel.riding_skill(travel.riding_rank)['name']}" if travel.riding_rank
                     else "You need to learn riding first (level 20, any riding trainer).")
@@ -481,6 +502,7 @@ class TravelServiceScreen(BaseScreen):
             return
 
         self._row_buttons = []
+        hover_items = []         # (panel rect, the Item on offer): the bag's own tooltip
         hover_rows = []          # (panel rect, the thing to describe) for the tooltip pass below
         y = 130
         rows = self._rows()
@@ -507,6 +529,8 @@ class TravelServiceScreen(BaseScreen):
             self._row_buttons.append((btn, row["action"], row["arg"], row["enabled"], row.get("reason")))
             if row.get("tip") is not None:
                 hover_rows.append((panel, row["tip"]))
+            if row.get("item") is not None:
+                hover_items.append((panel, row["item"]))
             y += ROW_H + ROW_GAP
 
         # Drawn AFTER every row, so the tooltip is never painted over by the next panel down.
@@ -516,6 +540,13 @@ class TravelServiceScreen(BaseScreen):
                 from ui.ability_tooltip import draw_ability_tooltip
                 draw_ability_tooltip(self.renderer, screen, tip, mouse,
                                      getattr(self.state_manager, "player", None))
+                break
+
+        for panel, item in hover_items:
+            if panel.collidepoint(mouse):
+                bags = self.state_manager.states.get(GameState.INVENTORY)
+                if bags is not None:
+                    bags._draw_item_tooltip(screen, item, mouse)
                 break
 
         if self.message:

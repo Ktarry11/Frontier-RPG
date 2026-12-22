@@ -1833,6 +1833,18 @@ class CombatEngine:
                     only = roll_heroic_only(enemy.name)
                     if only is not None:
                         drops.append(only)
+                    # the Gordok's tribute: their king beaten with his guards still standing (world/gordok_tribute.py)
+                    from world import gordok_tribute as _gordok
+                    if enemy.name == _gordok.KING:
+                        extra, gifts, line = _gordok.pay(_gordok.standing())
+                        if line:
+                            self.combat_log.append(line)
+                            drops.extend(gifts)
+                            more = frontier_mark(extra)
+                            if more is not None:
+                                self.player.add_material(more)
+                                self.loot_gained.append(more)
+                                self.combat_log.append(f"The Gordok gave you: {more.name} x{more.quantity}.")
                 except Exception as exc:  # a bonus; never let it break victory
                     print(f"WARNING: heroic mark or heroic-only drop failed: {exc}")
             if getattr(self, "timewalk", False) and getattr(enemy, "is_boss", False):
@@ -1948,7 +1960,9 @@ class CombatEngine:
             # ...plus a T0 set token, if this is one of the bosses that carries them
             # (world/set_tokens.py: 20% a kill, guaranteed on a dungeon's last boss).
             from world import set_tokens as _set_tokens
-            for drop_def in list(self._get_loot_item_drops(enemy.name)) + _set_tokens.roll(enemy.name):
+            from world import class_books as _books       # Dire Maul's books, pages and binding pieces
+            for drop_def in list(self._get_loot_item_drops(enemy.name)) + _set_tokens.roll(enemy.name) \
+                    + _books.roll(enemy.name, self.player, self.party, heroic=bool(getattr(self, "heroic", False))):
                 import random as _random
                 if _random.random() > drop_def.get("chance", 1.0):
                     continue

@@ -1,0 +1,3775 @@
+{
+ "_about": "Built by tools/build_class_books.py: edit that, not this.",
+ "books": {
+  "class_book_barbarian": {
+   "class": "Barbarian",
+   "name": "Hitting Things: The Complete Edition",
+   "icon_id": "cb_book_barbarian",
+   "description": "Every page is the same page. Somebody has underlined it. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Barbarian who helps him rebind it."
+  },
+  "class_book_bloodmage": {
+   "class": "Bloodmage",
+   "name": "A Vein Pursuit",
+   "icon_id": "cb_book_bloodmage",
+   "description": "The ink never dried, and the librarians stopped asking what it was. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Bloodmage who helps him rebind it."
+  },
+  "class_book_chronomancer": {
+   "class": "Chronomancer",
+   "name": "The Book You Haven't Written Yet",
+   "icon_id": "cb_book_chronomancer",
+   "description": "It's in your handwriting. There's a coffee ring on page nine that isn't there yet. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Chronomancer who helps him rebind it."
+  },
+  "class_book_cultist": {
+   "class": "Cultist",
+   "name": "Whispers and How to Ignore Them",
+   "icon_id": "cb_book_cultist",
+   "description": "The last chapter is blank, and it hums. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Cultist who helps him rebind it."
+  },
+  "class_book_druid": {
+   "class": "Druid",
+   "name": "The Emerald Dream: Field Notes",
+   "icon_id": "cb_book_druid",
+   "description": "Half of it was written by a bear, and the handwriting is better in that half. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Druid who helps him rebind it."
+  },
+  "class_book_felsworn": {
+   "class": "Felsworn",
+   "name": "Bargains I Regret, Volume One",
+   "icon_id": "cb_book_felsworn",
+   "description": "There's no volume two. There's a scorch mark where volume two would go. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Felsworn who helps him rebind it."
+  },
+  "class_book_guardian": {
+   "class": "Guardian",
+   "name": "Standing Your Ground",
+   "icon_id": "cb_book_guardian",
+   "description": "It's bound in iron. Several people have used it as a shield, and it shows. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Guardian who helps him rebind it."
+  },
+  "class_book_hunter": {
+   "class": "Hunter",
+   "name": "The Greatest Race of Hunters",
+   "icon_id": "cb_book_hunter",
+   "description": "The author doesn't say which race. The margins are full of people arguing about it. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Hunter who helps him rebind it."
+  },
+  "class_book_knight_of_xoroth": {
+   "class": "Knight of Xoroth",
+   "name": "The Care and Feeding of Burning Horses",
+   "icon_id": "cb_book_knight_of_xoroth",
+   "description": "Chapter one is about gloves. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Knight of Xoroth who helps him rebind it."
+  },
+  "class_book_mage": {
+   "class": "Mage",
+   "name": "The Arcanist's Cookbook",
+   "icon_id": "cb_book_mage",
+   "description": "It really does have recipes in it. Don't make the souffle. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Mage who helps him rebind it."
+  },
+  "class_book_necromancer": {
+   "class": "Necromancer",
+   "name": "Raising a Family",
+   "icon_id": "cb_book_necromancer",
+   "description": "It was shelved with the parenting books for about nine hundred years. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Necromancer who helps him rebind it."
+  },
+  "class_book_paladin": {
+   "class": "Paladin",
+   "name": "The Light and How to Swing It",
+   "icon_id": "cb_book_paladin",
+   "description": "The diagrams are mostly of hammers. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Paladin who helps him rebind it."
+  },
+  "class_book_priest": {
+   "class": "Priest",
+   "name": "What the Light Won't Tell You",
+   "icon_id": "cb_book_priest",
+   "description": "Somebody has torn out the page with the answer on it. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Priest who helps him rebind it."
+  },
+  "class_book_primalist": {
+   "class": "Primalist",
+   "name": "Conversations with Rocks",
+   "icon_id": "cb_book_primalist",
+   "description": "The rocks get most of the good lines. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Primalist who helps him rebind it."
+  },
+  "class_book_pyromancer": {
+   "class": "Pyromancer",
+   "name": "Indoor Fires for Every Occasion",
+   "icon_id": "cb_book_pyromancer",
+   "description": "It's the only copy. There used to be four. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Pyromancer who helps him rebind it."
+  },
+  "class_book_ranger": {
+   "class": "Ranger",
+   "name": "Walking Quietly, and Other Lost Arts",
+   "icon_id": "cb_book_ranger",
+   "description": "Nobody has ever seen it being returned. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Ranger who helps him rebind it."
+  },
+  "class_book_reaper": {
+   "class": "Reaper",
+   "name": "Overdue",
+   "icon_id": "cb_book_reaper",
+   "description": "The lending card has one name on it, over and over, in the same careful hand. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Reaper who helps him rebind it."
+  },
+  "class_book_rogue": {
+   "class": "Rogue",
+   "name": "A Study in Stealth and Treachery",
+   "icon_id": "cb_book_rogue",
+   "description": "It wasn't on the shelf. Check your pockets. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Rogue who helps him rebind it."
+  },
+  "class_book_runemaster": {
+   "class": "Runemaster",
+   "name": "Runes for the Impatient",
+   "icon_id": "cb_book_runemaster",
+   "description": "The short version of a nine-volume work. The author apologises on every page. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Runemaster who helps him rebind it."
+  },
+  "class_book_shaman": {
+   "class": "Shaman",
+   "name": "Frost Shock and You",
+   "icon_id": "cb_book_shaman",
+   "description": "It's a slim volume, and there's a surprising amount in it about manners. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Shaman who helps him rebind it."
+  },
+  "class_book_starcaller": {
+   "class": "Starcaller",
+   "name": "Naming the Dark Between Stars",
+   "icon_id": "cb_book_starcaller",
+   "description": "The charts are of a sky that hasn't been overhead for ten thousand years. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Starcaller who helps him rebind it."
+  },
+  "class_book_stormbringer": {
+   "class": "Stormbringer",
+   "name": "Please Do Not Read Outdoors",
+   "icon_id": "cb_book_stormbringer",
+   "description": "The title is a warning. The scorched edges are why. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Stormbringer who helps him rebind it."
+  },
+  "class_book_sun_cleric": {
+   "class": "Sun Cleric",
+   "name": "Mornings, a Defence",
+   "icon_id": "cb_book_sun_cleric",
+   "description": "It's a cheerful book, and you'd be surprised how much of it is about hitting people. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Sun Cleric who helps him rebind it."
+  },
+  "class_book_templar": {
+   "class": "Templar",
+   "name": "Oaths and Their Loopholes",
+   "icon_id": "cb_book_templar",
+   "description": "The loopholes section says there aren't any, for sixty pages. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Templar who helps him rebind it."
+  },
+  "class_book_tideweaver": {
+   "class": "Tideweaver",
+   "name": "On the Weight of Water",
+   "icon_id": "cb_book_tideweaver",
+   "description": "It's damp. It has been damp since before the city fell. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Tideweaver who helps him rebind it."
+  },
+  "class_book_tinker": {
+   "class": "Tinker",
+   "name": "Some Assembly Required",
+   "icon_id": "cb_book_tinker",
+   "description": "There are three screws taped inside the back cover, and no word about where they go. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Tinker who helps him rebind it."
+  },
+  "class_book_venomancer": {
+   "class": "Venomancer",
+   "name": "Delicious Things You Must Not Eat",
+   "icon_id": "cb_book_venomancer",
+   "description": "The author's notes stop halfway through a sentence about mushrooms. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Venomancer who helps him rebind it."
+  },
+  "class_book_warlock": {
+   "class": "Warlock",
+   "name": "Harnessing Shadows",
+   "icon_id": "cb_book_warlock",
+   "description": "It's chained shut. The chain is on the inside. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Warlock who helps him rebind it."
+  },
+  "class_book_warrior": {
+   "class": "Warrior",
+   "name": "Codex of Defense",
+   "icon_id": "cb_book_warrior",
+   "description": "It has stopped at least three swords, going by the cover. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Warrior who helps him rebind it."
+  },
+  "class_book_witch_doctor": {
+   "class": "Witch Doctor",
+   "name": "Big Voodoo, Little Voodoo",
+   "icon_id": "cb_book_witch_doctor",
+   "description": "A small doll falls out when you open it. It looks a bit like you. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Witch Doctor who helps him rebind it."
+  },
+  "class_book_witch_hunter": {
+   "class": "Witch Hunter",
+   "name": "Is Your Neighbour a Witch?",
+   "icon_id": "cb_book_witch_hunter",
+   "description": "There's a checklist. Your neighbour is a witch. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Witch Hunter who helps him rebind it."
+  }
+ },
+ "pieces": {
+  "dm_living_thread": {
+   "name": "Living Thread",
+   "icon_id": "cb_living_thread",
+   "count": 1,
+   "boss": "Alzzin the Wildshaper",
+   "description": "Vine, spun as fine as silk, and still growing. Highborne binders swore by it, because a book sewn with it mends itself."
+  },
+  "dm_pylonglass_clasp": {
+   "name": "Pylonglass Clasp",
+   "icon_id": "cb_pylonglass_clasp",
+   "count": 1,
+   "boss": "Prince Tortheldrin",
+   "description": "A silver book clasp set with a splinter of the prince's last pylon. It's made to hold things shut."
+  },
+  "dm_kings_boot_leather": {
+   "name": "King's Boot-Leather",
+   "icon_id": "cb_kings_boot_leather",
+   "count": 1,
+   "boss": "King Gordok",
+   "description": "It's the toughest hide in the city, and it's been on the king's foot. Air it first."
+  },
+  "dm_still_evening": {
+   "name": "An Hour of Still Evening",
+   "icon_id": "cb_an_hour_of_still_evening",
+   "count": 1,
+   "boss": "Prince Tortheldrin, the Evening Before",
+   "description": "One hour of the last good evening, stoppered. Ink dries properly in it."
+  },
+  "dm_loose_page": {
+   "name": "Loose Page",
+   "icon_id": "cb_loose_pages",
+   "count": 10,
+   "boss": null,
+   "description": "Ten thousand years of draughts have spread the library over the whole city. Lorekeeper Lydros knows where every one of them goes."
+  }
+ },
+ "items": {
+  "classbook_barbarian_damage": {
+   "name": "Page Nine, Folded Small",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 13
+   },
+   "secondary_stats": {
+    "attack_power": 46,
+    "crit_chance_physical": 15
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It says to hit them again.",
+   "identity": "cb_classbook_barbarian_damage",
+   "icon_id": "gear_epic_cb_page_nine__folded_small",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "barbarian_ancestral_strike",
+     "barbarian_savage_strike",
+     "barbarian_brutal_swing",
+     "barbarian_smash",
+     "barbarian_gutspiller"
+    ],
+    "apply_effect": {
+     "effect_id": "item_page_nine",
+     "name": "Page Nine",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "attack_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Ancestral Strike, Savage Strike, Brutal Swing, Smash and Gutspiller have a chance to grant 56 attack power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Barbarian",
+   "job": "damage",
+   "suits": "Ancestry, Brutality and Headhunting"
+  },
+  "classbook_bloodmage_damage": {
+   "name": "Stoppered Heartsblood",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 21
+   },
+   "secondary_stats": {
+    "attack_power": 55,
+    "haste": 17
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It keeps time, faintly, with yours.",
+   "identity": "cb_classbook_bloodmage_damage",
+   "icon_id": "gear_epic_cb_stoppered_heartsblood",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "bloodmage_bloodbolt",
+     "bloodmage_bloodmoon_blast",
+     "bloodmage_reave",
+     "bloodmage_claw_sweep"
+    ],
+    "damage_flat": 175,
+    "describe": "Bloodbolt, Bloodmoon Blast, Reave and Claw Sweep have a chance to deal 175 extra shadow damage.",
+    "school": "shadow",
+    "power": "attack"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Bloodmage",
+   "job": "damage",
+   "suits": "Sanguine"
+  },
+  "classbook_bloodmage_tanking": {
+   "name": "The Second Pulse",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 34,
+    "agility": 14
+   },
+   "secondary_stats": {
+    "dodge_rating": 19
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "A spare, in case.",
+   "identity": "cb_classbook_bloodmage_tanking",
+   "icon_id": "gear_epic_cb_the_second_pulse",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 30,
+    "icd": 4,
+    "ability_filter": [
+     "bloodmage_bloodfang_bite",
+     "bloodmage_reave",
+     "bloodmage_claw_sweep",
+     "bloodmage_vampyrs_kiss"
+    ],
+    "heal_flat": 238,
+    "describe": "Bloodfang Bite, Reave, Claw Sweep and Vampyr's Kiss have a chance to heal you for 238."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Bloodmage",
+   "job": "tanking",
+   "suits": "Eternal"
+  },
+  "classbook_bloodmage_healing": {
+   "name": "Physician's Red Lancet",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11
+   },
+   "secondary_stats": {
+    "healing_power": 53,
+    "crit_chance_spell": 16
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The blade's never been sharpened and never needed it.",
+   "identity": "cb_classbook_bloodmage_healing",
+   "icon_id": "gear_epic_cb_physician_s_red_lancet",
+   "proc": {
+    "trigger": "on_heal_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "bloodmage_sanguine_mend",
+     "bloodmage_dark_liturgy",
+     "bloodmage_hemoglobe"
+    ],
+    "splash_heal": {
+     "pct": 0.25,
+     "max_targets": 3
+    },
+    "describe": "Sanguine Mend, Dark Liturgy and Hemoglobe have a chance to also heal up to three other allies for a quarter as much."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Bloodmage",
+   "job": "healing",
+   "suits": "Fleshweaver"
+  },
+  "classbook_chronomancer_damage": {
+   "name": "Tomorrow's Bookmark",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 20
+   },
+   "secondary_stats": {
+    "spell_power": 56,
+    "haste": 20
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It marks a page you'll reach on Thursday.",
+   "identity": "cb_classbook_chronomancer_damage",
+   "icon_id": "gear_epic_cb_tomorrow_s_bookmark",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "chronomancer_decomposition",
+     "chronomancer_chromatic_shard",
+     "chronomancer_anomaly_spike",
+     "chronomancer_shatter_echo",
+     "chronomancer_wand_of_time"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "chronomancer_melt_reality",
+      "chronomancer_timerend"
+     ]
+    },
+    "describe": "Decomposition, Chromatic Shard, Anomaly Spike, Shatter Echo and Wand of Time have a chance to finish the cooldown on Melt Reality and Timerend."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Chronomancer",
+   "job": "damage",
+   "suits": "Artificer and Infinite"
+  },
+  "classbook_chronomancer_healing": {
+   "name": "The Unbroken Hourglass",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 18
+   },
+   "secondary_stats": {
+    "healing_power": 61,
+    "haste": 10
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The sand falls up when nobody's hurt.",
+   "identity": "cb_classbook_chronomancer_healing",
+   "icon_id": "gear_epic_cb_the_unbroken_hourglass",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "chronomancer_reverse_wound",
+     "chronomancer_accelerated_recovery",
+     "chronomancer_epoch"
+    ],
+    "apply_effect": {
+     "effect_id": "item_borrowed_minutes",
+     "name": "Borrowed Minutes",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "healing_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Reverse Wound, Accelerated Recovery and Epoch have a chance to grant 56 healing power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Chronomancer",
+   "job": "healing",
+   "suits": "Time"
+  },
+  "classbook_cultist_damage": {
+   "name": "An Eye That Closed Politely",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "intellect": 21,
+    "strength": 15
+   },
+   "secondary_stats": {
+    "attack_power": 47
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It opens again if you're rude to it.",
+   "identity": "cb_classbook_cultist_damage",
+   "icon_id": "gear_epic_cb_an_eye_that_closed_politely",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "cultist_horrorbolt",
+     "cultist_netherstrike",
+     "cultist_darkwither",
+     "cultist_eldritch_shock",
+     "cultist_abyssal_decay"
+    ],
+    "damage_flat": 175,
+    "describe": "Horrorbolt, Netherstrike, Darkwither, Eldritch Shock and Abyssal Decay have a chance to deal 175 extra shadow damage.",
+    "school": "shadow",
+    "power": "best"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Cultist",
+   "job": "damage",
+   "suits": "Corruption"
+  },
+  "classbook_cultist_tanking": {
+   "name": "Barnacled Prayer-Stone",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 34,
+    "strength": 14
+   },
+   "secondary_stats": {
+    "defense_rating": 27
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Something is still growing on it, and it seems happy.",
+   "identity": "cb_classbook_cultist_tanking",
+   "icon_id": "gear_epic_cb_barnacled_prayer_stone",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "cultist_twilight_shieldtoss",
+     "cultist_entropic_strike",
+     "cultist_entropic_slam",
+     "cultist_dreadfall_tank"
+    ],
+    "apply_effect": {
+     "effect_id": "item_barnacled",
+     "name": "Barnacled",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Twilight Shieldtoss, Entropic Strike, Entropic Slam and Dreadfall have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Cultist",
+   "job": "tanking",
+   "suits": "Dreadnought"
+  },
+  "classbook_cultist_healing": {
+   "name": "The Kindest Whisper",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 14
+   },
+   "secondary_stats": {
+    "healing_power": 66
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It only ever says nice things. That's what's wrong with it.",
+   "identity": "cb_classbook_cultist_healing",
+   "icon_id": "gear_epic_cb_the_kindest_whisper",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "cultist_eldritch_mending",
+     "cultist_devour_curse",
+     "cultist_void_embrace"
+    ],
+    "grant_resource": {
+     "resource": "mana",
+     "pct_max": 0.03
+    },
+    "describe": "Eldritch Mending, Devour Curse and Void Embrace have a chance to give back 3% of your mana."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Cultist",
+   "job": "healing",
+   "suits": "Heretic"
+  },
+  "classbook_druid_damage": {
+   "name": "Pressed Moonflower",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 15
+   },
+   "secondary_stats": {
+    "spell_power": 42,
+    "spell_hit_rating": 19
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It was pressed between two pages about the moon, and it still opens at night.",
+   "identity": "cb_classbook_druid_damage",
+   "icon_id": "gear_epic_cb_pressed_moonflower",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "druid_wrath",
+     "druid_starfire",
+     "druid_moonfire"
+    ],
+    "apply_effect": {
+     "effect_id": "item_moonflower",
+     "name": "Moonflower",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "spell_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Wrath, Starfire and Moonfire have a chance to grant 56 spell power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Druid",
+   "job": "damage",
+   "suits": "Balance"
+  },
+  "classbook_druid_tanking": {
+   "name": "Bear's Own Margin Note",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 33,
+    "agility": 18
+   },
+   "secondary_stats": {
+    "dodge_rating": 20
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's a claw mark. Scholars agree that it's a very good point.",
+   "identity": "cb_classbook_druid_tanking",
+   "icon_id": "gear_epic_cb_bear_s_own_margin_note",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "druid_maul",
+     "druid_mangle",
+     "druid_swipe_bear"
+    ],
+    "apply_effect": {
+     "effect_id": "item_thick_skin",
+     "name": "Thick Skin",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Maul, Mangle and Swipe have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Druid",
+   "job": "tanking",
+   "suits": "Feral, as a bear"
+  },
+  "classbook_druid_healing": {
+   "name": "Acorn from a Dream",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 18
+   },
+   "secondary_stats": {
+    "healing_power": 61,
+    "haste": 10
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Plant it anywhere, and it comes up somewhere else.",
+   "identity": "cb_classbook_druid_healing",
+   "icon_id": "gear_epic_cb_acorn_from_a_dream",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "druid_rejuvenation",
+     "druid_regrowth",
+     "druid_healing_touch"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "druid_swiftmend"
+     ]
+    },
+    "describe": "Rejuvenation, Regrowth and Healing Touch have a chance to finish the cooldown on Swiftmend."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Druid",
+   "job": "healing",
+   "suits": "Restoration"
+  },
+  "classbook_felsworn_damage": {
+   "name": "Unsigned Contract",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 18,
+    "intellect": 18
+   },
+   "secondary_stats": {
+    "attack_power": 47
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's waiting very patiently for a name.",
+   "identity": "cb_classbook_felsworn_damage",
+   "icon_id": "gear_epic_cb_unsigned_contract",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "felsworn_twin_slice",
+     "felsworn_fel_fireball",
+     "felsworn_chaos_rush",
+     "felsworn_felwrath"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "felsworn_annihilan_strike",
+      "felsworn_felglare"
+     ]
+    },
+    "describe": "Twin Slice, Fel Fireball, Chaos Rush and Felwrath have a chance to finish the cooldown on Annihilan Strike and Felglare."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Felsworn",
+   "job": "damage",
+   "suits": "Infernal"
+  },
+  "classbook_felsworn_tanking": {
+   "name": "Warden's Broken Glaive-Tip",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 40
+   },
+   "secondary_stats": {
+    "dodge_rating": 19,
+    "parry_rating": 17
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Whoever broke it is still in one piece, which is more than you can say for the glaive.",
+   "identity": "cb_classbook_felsworn_tanking",
+   "icon_id": "gear_epic_cb_warden_s_broken_glaive_tip",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 30,
+    "icd": 4,
+    "ability_filter": [
+     "felsworn_sunder",
+     "felsworn_immolation_aura",
+     "felsworn_felrend",
+     "felsworn_carve"
+    ],
+    "heal_flat": 238,
+    "describe": "Sunder, Immolation Aura, Felrend and Carve have a chance to heal you for 238."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Felsworn",
+   "job": "tanking",
+   "suits": "Tyrant"
+  },
+  "classbook_guardian_damage": {
+   "name": "Drum-Major's Mouthpiece",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 20,
+    "stamina": 12
+   },
+   "secondary_stats": {
+    "attack_power": 50
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Blow through it and everybody within a mile stands up straight.",
+   "identity": "cb_classbook_guardian_damage",
+   "icon_id": "gear_epic_cb_drum_major_s_mouthpiece",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "guardian_heavy_blow",
+     "guardian_ram",
+     "guardian_pulverize",
+     "guardian_sound_of_war"
+    ],
+    "apply_effect": {
+     "effect_id": "item_the_old_marching_tune",
+     "name": "The Old Marching Tune",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "attack_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Heavy Blow, Ram, Pulverize and Sound of War have a chance to grant 56 attack power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Guardian",
+   "job": "damage",
+   "suits": "Gladiator and Inspiration"
+  },
+  "classbook_guardian_tanking": {
+   "name": "Rivet from the Last Gate",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 20
+   },
+   "secondary_stats": {
+    "defense_rating": 17,
+    "block_value": 22
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The gate fell in the end, and this rivet didn't.",
+   "identity": "cb_classbook_guardian_tanking",
+   "icon_id": "gear_epic_cb_rivet_from_the_last_gate",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "guardian_bastion_slam",
+     "guardian_reprisal",
+     "guardian_broad_sweep",
+     "guardian_advance"
+    ],
+    "apply_effect": {
+     "effect_id": "item_the_gate_held",
+     "name": "The Gate Held",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Bastion Slam, Reprisal, Broad Sweep and Advance have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Guardian",
+   "job": "tanking",
+   "suits": "Vanguard"
+  },
+  "classbook_hunter_damage": {
+   "name": "The Disputed Feather",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 13
+   },
+   "secondary_stats": {
+    "attack_power": 48,
+    "hit_rating": 16
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Four races say it's from their bird.",
+   "identity": "cb_classbook_hunter_damage",
+   "icon_id": "gear_epic_cb_the_disputed_feather",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "hunter_steady_shot",
+     "hunter_arcane_shot",
+     "hunter_multi_shot"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "hunter_aimed_shot",
+      "hunter_chimera_shot",
+      "hunter_black_arrow"
+     ]
+    },
+    "describe": "Steady Shot, Arcane Shot and Multi-Shot have a chance to finish the cooldown on Aimed Shot, Chimera Shot and Black Arrow."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Hunter",
+   "job": "damage",
+   "suits": "Beast Mastery, Marksmanship and Survival"
+  },
+  "classbook_knight_of_xoroth_damage": {
+   "name": "Horseshoe, Still Warm",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 21
+   },
+   "secondary_stats": {
+    "attack_power": 55,
+    "haste": 17
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's been warm for as long as anybody's been brave enough to check.",
+   "identity": "cb_classbook_knight_of_xoroth_damage",
+   "icon_id": "gear_epic_cb_horseshoe__still_warm",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "knight_of_xoroth_infernal_strike",
+     "knight_of_xoroth_sever",
+     "knight_of_xoroth_gore",
+     "knight_of_xoroth_skulltaker",
+     "knight_of_xoroth_flamewrath"
+    ],
+    "damage_flat": 175,
+    "describe": "Infernal Strike, Sever, Gore, Skulltaker and Flamewrath have a chance to deal 175 extra fire damage.",
+    "school": "fire",
+    "power": "attack"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Knight of Xoroth",
+   "job": "damage",
+   "suits": "Hellfire and War"
+  },
+  "classbook_knight_of_xoroth_tanking": {
+   "name": "Dreadsteed's Bridle-Ring",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 39
+   },
+   "secondary_stats": {
+    "defense_rating": 26,
+    "parry_rating": 16
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The horse let go of it. Nobody took it off the horse.",
+   "identity": "cb_classbook_knight_of_xoroth_tanking",
+   "icon_id": "gear_epic_cb_dreadsteed_s_bridle_ring",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "knight_of_xoroth_shieldgore",
+     "knight_of_xoroth_searing_blade",
+     "knight_of_xoroth_chainwhip",
+     "knight_of_xoroth_hellmaw"
+    ],
+    "apply_effect": {
+     "effect_id": "item_rein_it_in",
+     "name": "Rein It In",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Shieldgore, Searing Blade, Chainwhip and Hellmaw have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Knight of Xoroth",
+   "job": "tanking",
+   "suits": "Defiance"
+  },
+  "classbook_mage_damage": {
+   "name": "Cook's Tasting Spoon",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 16
+   },
+   "secondary_stats": {
+    "spell_power": 42,
+    "crit_chance_spell": 19
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Fire on one side, frost on the other. Mind which side you lick.",
+   "identity": "cb_classbook_mage_damage",
+   "icon_id": "gear_epic_cb_cook_s_tasting_spoon",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "mage_fireball",
+     "mage_fire_blast",
+     "mage_frostbolt",
+     "mage_ice_lance",
+     "mage_arcane_blast",
+     "mage_arcane_missiles"
+    ],
+    "apply_effect": {
+     "effect_id": "item_a_pinch_more",
+     "name": "A Pinch More",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "spell_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Fireball, Fire Blast, Frostbolt, Ice Lance, Arcane Blast and Arcane Missiles have a chance to grant 56 spell power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Mage",
+   "job": "damage",
+   "suits": "Arcane, Fire and Frost"
+  },
+  "classbook_necromancer_damage": {
+   "name": "Baby's First Femur",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 19
+   },
+   "secondary_stats": {
+    "spell_power": 59,
+    "spell_penetration": 19
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's been gnawed, lovingly.",
+   "identity": "cb_classbook_necromancer_damage",
+   "icon_id": "gear_epic_cb_baby_s_first_femur",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "necromancer_crypt_swarm",
+     "necromancer_lichfrost",
+     "necromancer_corpse_explosion",
+     "necromancer_plague_of_undeath"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "necromancer_lichplague",
+      "necromancer_lich_bolt",
+      "necromancer_ice_barrage",
+      "necromancer_animate_skeletal_archers"
+     ]
+    },
+    "describe": "Crypt Swarm, Lichfrost, Corpse Explosion and Plague of Undeath have a chance to finish the cooldown on Lichplague, Lich Bolt, Ice Barrage and Animate: Skeletal Archers."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Necromancer",
+   "job": "damage",
+   "suits": "Animation, Death and Rime"
+  },
+  "classbook_paladin_damage": {
+   "name": "Well-Swung Hinge",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 16
+   },
+   "secondary_stats": {
+    "attack_power": 42,
+    "crit_chance_physical": 16
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It came off a chapel door, and the door went first.",
+   "identity": "cb_classbook_paladin_damage",
+   "icon_id": "gear_epic_cb_well_swung_hinge",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "paladin_crusader_strike",
+     "paladin_judgement",
+     "paladin_exorcism"
+    ],
+    "damage_flat": 175,
+    "describe": "Crusader Strike, Judgement and Exorcism have a chance to deal 175 extra holy damage.",
+    "school": "holy",
+    "power": "attack"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Paladin",
+   "job": "damage",
+   "suits": "Retribution"
+  },
+  "classbook_paladin_tanking": {
+   "name": "The Stubborn Candle",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 34,
+    "intellect": 14
+   },
+   "secondary_stats": {
+    "defense_rating": 27
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "You can't blow it out. Several people have tried, and one of them was a dragon.",
+   "identity": "cb_classbook_paladin_tanking",
+   "icon_id": "gear_epic_cb_the_stubborn_candle",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "paladin_avengers_shield",
+     "paladin_hammer_of_the_righteous",
+     "paladin_consecration"
+    ],
+    "apply_effect": {
+     "effect_id": "item_stubborn_light",
+     "name": "Stubborn Light",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Avenger's Shield, Hammer of the Righteous and Consecration have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Paladin",
+   "job": "tanking",
+   "suits": "Protection"
+  },
+  "classbook_paladin_healing": {
+   "name": "Thumbed-Down Psalter Ribbon",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 16
+   },
+   "secondary_stats": {
+    "healing_power": 59,
+    "crit_chance_spell": 8
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It always falls at the verse you needed.",
+   "identity": "cb_classbook_paladin_healing",
+   "icon_id": "gear_epic_cb_thumbed_down_psalter_ribbon",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "paladin_holy_light",
+     "paladin_flash_of_light",
+     "paladin_holy_shock"
+    ],
+    "apply_effect": {
+     "effect_id": "item_found_the_page",
+     "name": "Found the Page",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "healing_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Holy Light, Flash of Light and Holy Shock have a chance to grant 56 healing power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Paladin",
+   "job": "healing",
+   "suits": "Holy"
+  },
+  "classbook_priest_damage": {
+   "name": "The Torn-Out Page",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "spirit": 19
+   },
+   "secondary_stats": {
+    "spell_power": 43,
+    "spell_hit_rating": 16
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Reading it once is a mistake that everybody makes.",
+   "identity": "cb_classbook_priest_damage",
+   "icon_id": "gear_epic_cb_the_torn_out_page",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "priest_mind_flay",
+     "priest_shadow_word_pain",
+     "priest_vampiric_touch",
+     "priest_smite"
+    ],
+    "damage_flat": 175,
+    "describe": "Mind Flay, Shadow Word: Pain, Vampiric Touch and Smite have a chance to deal 175 extra shadow damage.",
+    "school": "shadow",
+    "power": "spell"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Priest",
+   "job": "damage",
+   "suits": "Shadow"
+  },
+  "classbook_priest_healing": {
+   "name": "Pillow-Book Rosary",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 20,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "healing_power": 56
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The beads are worn smooth from being held for other people.",
+   "identity": "cb_classbook_priest_healing",
+   "icon_id": "gear_epic_cb_pillow_book_rosary",
+   "proc": {
+    "trigger": "on_heal_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "priest_heal",
+     "priest_flash_heal",
+     "priest_greater_heal",
+     "priest_penance"
+    ],
+    "splash_heal": {
+     "pct": 0.25,
+     "max_targets": 3
+    },
+    "describe": "Heal, Flash Heal, Greater Heal and Penance have a chance to also heal up to three other allies for a quarter as much."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Priest",
+   "job": "healing",
+   "suits": "Discipline and Holy"
+  },
+  "classbook_primalist_damage": {
+   "name": "A Rock with Opinions",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 18,
+    "intellect": 18
+   },
+   "secondary_stats": {
+    "attack_power": 47
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It thinks you should have gone left.",
+   "identity": "cb_classbook_primalist_damage",
+   "icon_id": "gear_epic_cb_a_rock_with_opinions",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "primalist_seismic_wave",
+     "primalist_stoneshard",
+     "primalist_geode_barrage",
+     "primalist_primal_rush"
+    ],
+    "damage_flat": 175,
+    "describe": "Seismic Wave, Stoneshard, Geode Barrage and Primal Rush have a chance to deal 175 extra nature damage.",
+    "school": "nature",
+    "power": "best"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Primalist",
+   "job": "damage",
+   "suits": "Geomancy"
+  },
+  "classbook_primalist_tanking": {
+   "name": "Mountain's Little Brother",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 22,
+    "strength": 11
+   },
+   "secondary_stats": {
+    "block_value": 22
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's small for a mountain, and it's sensitive about it.",
+   "identity": "cb_classbook_primalist_tanking",
+   "icon_id": "gear_epic_cb_mountain_s_little_brother",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "primalist_seismic_crash",
+     "primalist_terrasurge",
+     "primalist_mountain_fury",
+     "primalist_rock_shower"
+    ],
+    "apply_effect": {
+     "effect_id": "item_sit_down",
+     "name": "Sit Down",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Seismic Crash, Terrasurge, Mountain Fury and Rock Shower have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Primalist",
+   "job": "tanking",
+   "suits": "Mountain King"
+  },
+  "classbook_primalist_healing": {
+   "name": "Mossy Paperweight",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 18,
+    "intellect": 15
+   },
+   "secondary_stats": {
+    "healing_power": 54
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's kept the same page open since the city fell, and the page is about patience.",
+   "identity": "cb_classbook_primalist_healing",
+   "icon_id": "gear_epic_cb_mossy_paperweight",
+   "proc": {
+    "trigger": "on_heal_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "primalist_hand_of_the_earthmother",
+     "primalist_grove_tender",
+     "primalist_primal_pulse"
+    ],
+    "splash_heal": {
+     "pct": 0.25,
+     "max_targets": 3
+    },
+    "describe": "Hand of the Earthmother, Grove Tender and Primal Pulse have a chance to also heal up to three other allies for a quarter as much."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Primalist",
+   "job": "healing",
+   "suits": "Grovekeeper"
+  },
+  "classbook_pyromancer_damage": {
+   "name": "The Fourth Copy's Ashes",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "stamina": 20,
+    "intellect": 14
+   },
+   "secondary_stats": {
+    "spell_power": 50
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "They're still reading, in their way.",
+   "identity": "cb_classbook_pyromancer_damage",
+   "icon_id": "gear_epic_cb_the_fourth_copy_s_ashes",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "pyromancer_dragonfire",
+     "pyromancer_explode",
+     "pyromancer_ignite",
+     "pyromancer_scalding_brand",
+     "pyromancer_flare_bolt"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "pyromancer_meteor",
+      "pyromancer_destroyers_maw",
+      "pyromancer_pyroclasm",
+      "pyromancer_echo_of_nozdormu"
+     ]
+    },
+    "describe": "Dragonfire, Explode, Ignite, Scalding Brand and Flare Bolt have a chance to finish the cooldown on Meteor, Destroyer's Maw, Pyroclasm and Echo of Nozdormu."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Pyromancer",
+   "job": "damage",
+   "suits": "Draconic and Incineration"
+  },
+  "classbook_pyromancer_healing": {
+   "name": "Hearthkeeper's Poker",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 13
+   },
+   "secondary_stats": {
+    "healing_power": 65,
+    "haste": 16
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's for keeping a fire in, which is harder than starting one.",
+   "identity": "cb_classbook_pyromancer_healing",
+   "icon_id": "gear_epic_cb_hearthkeeper_s_poker",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "pyromancer_ember_touch",
+     "pyromancer_kindle",
+     "pyromancer_cinderheart"
+    ],
+    "apply_effect": {
+     "effect_id": "item_banked_coals",
+     "name": "Banked Coals",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "healing_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Ember Touch, Kindle and Cinderheart have a chance to grant 56 healing power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Pyromancer",
+   "job": "healing",
+   "suits": "Flameweaving"
+  },
+  "classbook_ranger_damage": {
+   "name": "Sole of a Silent Boot",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 14
+   },
+   "secondary_stats": {
+    "attack_power": 45,
+    "crit_chance_physical": 12,
+    "hit_rating": 9
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Drop it. Go on, you won't hear it land.",
+   "identity": "cb_classbook_ranger_damage",
+   "icon_id": "gear_epic_cb_sole_of_a_silent_boot",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "ranger_quick_shot",
+     "ranger_power_shot",
+     "ranger_toxic_dart",
+     "ranger_javelin_toss",
+     "ranger_wild_strike"
+    ],
+    "apply_effect": {
+     "effect_id": "item_not_a_sound",
+     "name": "Not a Sound",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "attack_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Quick Shot, Power Shot, Toxic Dart, Javelin Toss and Wild Strike have a chance to grant 56 attack power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Ranger",
+   "job": "damage",
+   "suits": "Archery and Farstrider"
+  },
+  "classbook_reaper_damage": {
+   "name": "Library Fine, Unpaid",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 20,
+    "stamina": 12
+   },
+   "secondary_stats": {
+    "attack_power": 50
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It comes to nine thousand years at two coppers a day.",
+   "identity": "cb_classbook_reaper_damage",
+   "icon_id": "gear_epic_cb_library_fine__unpaid",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "reaper_soul_strike",
+     "reaper_soulrend",
+     "reaper_wraithblade",
+     "reaper_reliquary_of_the_lost",
+     "reaper_reap"
+    ],
+    "damage_flat": 175,
+    "describe": "Soul Strike, Soulrend, Wraithblade, Reliquary of the Lost and Reap have a chance to deal 175 extra shadow damage.",
+    "school": "shadow",
+    "power": "attack"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Reaper",
+   "job": "damage",
+   "suits": "Harvest and Soul"
+  },
+  "classbook_reaper_tanking": {
+   "name": "Mourner's Black Button",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 31
+   },
+   "secondary_stats": {
+    "dodge_rating": 19,
+    "defense_rating": 23
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It came off a coat that somebody expected to be buried in.",
+   "identity": "cb_classbook_reaper_tanking",
+   "icon_id": "gear_epic_cb_mourner_s_black_button",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 30,
+    "icd": 4,
+    "ability_filter": [
+     "reaper_soulslam",
+     "reaper_dreadwake",
+     "reaper_corporeal_flay",
+     "reaper_reap"
+    ],
+    "heal_flat": 238,
+    "describe": "Soulslam, Dreadwake, Corporeal Flay and Reap have a chance to heal you for 238."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Reaper",
+   "job": "tanking",
+   "suits": "Domination"
+  },
+  "classbook_rogue_damage": {
+   "name": "Somebody Else's Library Card",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 19
+   },
+   "secondary_stats": {
+    "attack_power": 50,
+    "hit_rating": 10,
+    "haste": 8
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The name's been scratched out, and then somebody else's name has been scratched out.",
+   "identity": "cb_classbook_rogue_damage",
+   "icon_id": "gear_epic_cb_somebody_else_s_library_card",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "rogue_sinister_strike",
+     "rogue_backstab",
+     "rogue_mutilate",
+     "rogue_eviscerate",
+     "rogue_envenom",
+     "rogue_shiv"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "rogue_ambush",
+      "rogue_riposte",
+      "rogue_ghostly_strike"
+     ]
+    },
+    "describe": "Sinister Strike, Backstab, Mutilate, Eviscerate, Envenom and Shiv have a chance to finish the cooldown on Ambush, Riposte and Ghostly Strike."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Rogue",
+   "job": "damage",
+   "suits": "Assassination, Combat and Subtlety"
+  },
+  "classbook_runemaster_damage": {
+   "name": "Rune for Hurry",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "stamina": 19
+   },
+   "secondary_stats": {
+    "spell_power": 38,
+    "crit_chance_spell": 19
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's missing two strokes, because the carver was in one.",
+   "identity": "cb_classbook_runemaster_damage",
+   "icon_id": "gear_epic_cb_rune_for_hurry",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "runemaster_runeblade",
+     "runemaster_frost_blade",
+     "runemaster_fire_blade",
+     "runemaster_primordial_blast",
+     "runemaster_runic_obliteration"
+    ],
+    "apply_effect": {
+     "effect_id": "item_skipped_to_the_end",
+     "name": "Skipped to the End",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "spell_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Runeblade, Frost Blade, Fire Blade, Primordial Blast and Runic Obliteration have a chance to grant 56 spell power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Runemaster",
+   "job": "damage",
+   "suits": "Engravement and Glyphic"
+  },
+  "classbook_shaman_damage": {
+   "name": "Polite Icicle",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 22
+   },
+   "secondary_stats": {
+    "spell_power": 50,
+    "haste": 9,
+    "crit_chance_spell": 7
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It says sorry just before, and that's the frightening part.",
+   "identity": "cb_classbook_shaman_damage",
+   "icon_id": "gear_epic_cb_polite_icicle",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "shaman_lightning_bolt",
+     "shaman_earth_shock",
+     "shaman_flame_shock",
+     "shaman_frost_shock"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "shaman_lava_burst",
+      "shaman_chain_lightning"
+     ]
+    },
+    "describe": "Lightning Bolt, Earth Shock, Flame Shock and Frost Shock have a chance to finish the cooldown on Lava Burst and Chain Lightning."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Shaman",
+   "job": "damage",
+   "suits": "Elemental"
+  },
+  "classbook_shaman_healing": {
+   "name": "Jar of the Last Good Rain",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 10
+   },
+   "secondary_stats": {
+    "healing_power": 55,
+    "mp5": 5
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The label says which Tuesday.",
+   "identity": "cb_classbook_shaman_healing",
+   "icon_id": "gear_epic_cb_jar_of_the_last_good_rain",
+   "proc": {
+    "trigger": "on_heal_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "shaman_healing_wave",
+     "shaman_lesser_healing_wave",
+     "shaman_riptide"
+    ],
+    "splash_heal": {
+     "pct": 0.25,
+     "max_targets": 3
+    },
+    "describe": "Healing Wave, Lesser Healing Wave and Riptide have a chance to also heal up to three other allies for a quarter as much."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Shaman",
+   "job": "healing",
+   "suits": "Restoration"
+  },
+  "classbook_starcaller_damage": {
+   "name": "Lens Ground for a Dead Star",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 17,
+    "intellect": 14
+   },
+   "secondary_stats": {
+    "spell_power": 31,
+    "attack_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The light's still on its way.",
+   "identity": "cb_classbook_starcaller_damage",
+   "icon_id": "gear_epic_cb_lens_ground_for_a_dead_star",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "starcaller_lunar_lance",
+     "starcaller_celestial_strike",
+     "starcaller_moon_arrow",
+     "starcaller_starfire_shot",
+     "starcaller_astral_flare"
+    ],
+    "damage_flat": 175,
+    "describe": "Lunar Lance, Celestial Strike, Moon Arrow, Starfire Shot and Astral Flare have a chance to deal 175 extra arcane damage.",
+    "school": "arcane",
+    "power": "best"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Starcaller",
+   "job": "damage",
+   "suits": "Sentinel"
+  },
+  "classbook_starcaller_tanking": {
+   "name": "Moonward Door-Knocker",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 42,
+    "strength": 18
+   },
+   "secondary_stats": {
+    "parry_rating": 21
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's shaped like the moon, and it's been knocked on by worse than you.",
+   "identity": "cb_classbook_starcaller_tanking",
+   "icon_id": "gear_epic_cb_moonward_door_knocker",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "starcaller_starsunder",
+     "starcaller_starsweep",
+     "starcaller_celestial_cleave",
+     "starcaller_vengeance_of_elune"
+    ],
+    "apply_effect": {
+     "effect_id": "item_nobody_s_home",
+     "name": "Nobody's Home",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Starsunder, Starsweep, Celestial Cleave and Vengeance of Elune have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Starcaller",
+   "job": "tanking",
+   "suits": "Moon Guard"
+  },
+  "classbook_starcaller_healing": {
+   "name": "Dew off the Moonwell Steps",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 13
+   },
+   "secondary_stats": {
+    "healing_power": 55,
+    "crit_chance_spell": 13
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It was gathered on the last clear night, and it hasn't noticed that the night ended.",
+   "identity": "cb_classbook_starcaller_healing",
+   "icon_id": "gear_epic_cb_dew_off_the_moonwell_steps",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "starcaller_moonwell_splash",
+     "starcaller_hand_of_elune"
+    ],
+    "grant_resource": {
+     "resource": "mana",
+     "pct_max": 0.03
+    },
+    "describe": "Moonwell Splash and Hand of Elune have a chance to give back 3% of your mana."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Starcaller",
+   "job": "healing",
+   "suits": "Moon Priest"
+  },
+  "classbook_stormbringer_damage": {
+   "name": "Lightning's Forwarding Address",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 25
+   },
+   "secondary_stats": {
+    "spell_power": 51,
+    "haste": 21
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It never strikes the same place twice, unless you leave this there.",
+   "identity": "cb_classbook_stormbringer_damage",
+   "icon_id": "gear_epic_cb_lightning_s_forwarding_address",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "stormbringer_shock",
+     "stormbringer_electrocute",
+     "stormbringer_volt",
+     "stormbringer_gale",
+     "stormbringer_drown",
+     "stormbringer_megawatt_missile"
+    ],
+    "damage_flat": 175,
+    "describe": "Shock, Electrocute, Volt, Gale, Drown and Megawatt Missile have a chance to deal 175 extra nature damage.",
+    "school": "nature",
+    "power": "spell"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Stormbringer",
+   "job": "damage",
+   "suits": "Lightning, Maelstrom and Wind"
+  },
+  "classbook_sun_cleric_damage": {
+   "name": "First Light, Bottled",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 15,
+    "intellect": 15
+   },
+   "secondary_stats": {
+    "attack_power": 44,
+    "crit_chance_physical": 9
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Open it before breakfast, and stand back.",
+   "identity": "cb_classbook_sun_cleric_damage",
+   "icon_id": "gear_epic_cb_first_light__bottled",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "sun_cleric_sunflare",
+     "sun_cleric_justice",
+     "sun_cleric_dawnsear",
+     "sun_cleric_gavel_of_light",
+     "sun_cleric_flash"
+    ],
+    "apply_effect": {
+     "effect_id": "item_up_already",
+     "name": "Up Already",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "attack_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Sunflare, Justice, Dawnsear, Gavel of Light and Flash have a chance to grant 56 attack power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Sun Cleric",
+   "job": "damage",
+   "suits": "Piety"
+  },
+  "classbook_sun_cleric_tanking": {
+   "name": "Sundial That Won't Budge",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 36,
+    "intellect": 15
+   },
+   "secondary_stats": {
+    "defense_rating": 15,
+    "dodge_rating": 10
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's been noon on it for ten thousand years.",
+   "identity": "cb_classbook_sun_cleric_tanking",
+   "icon_id": "gear_epic_cb_sundial_that_won_t_budge",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "sun_cleric_sunslam",
+     "sun_cleric_justicars_wrath",
+     "sun_cleric_radiant_flame",
+     "sun_cleric_gavel_of_light"
+    ],
+    "apply_effect": {
+     "effect_id": "item_high_noon",
+     "name": "High Noon",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Sunslam, Justicar's Wrath, Radiant Flame and Gavel of Light have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Sun Cleric",
+   "job": "tanking",
+   "suits": "Seraphim"
+  },
+  "classbook_sun_cleric_healing": {
+   "name": "Somebody's Warm Windowsill",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 12
+   },
+   "secondary_stats": {
+    "healing_power": 66,
+    "haste": 12
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "A cat slept on it once, and it never quite got over that.",
+   "identity": "cb_classbook_sun_cleric_healing",
+   "icon_id": "gear_epic_cb_somebody_s_warm_windowsill",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "sun_cleric_illumination",
+     "sun_cleric_shine",
+     "sun_cleric_radiant_cascade"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "sun_cleric_daybreak"
+     ]
+    },
+    "describe": "Illumination, Shine and Radiant Cascade have a chance to finish the cooldown on Daybreak."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Sun Cleric",
+   "job": "healing",
+   "suits": "Blessings"
+  },
+  "classbook_templar_damage": {
+   "name": "The Sixty-First Page",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 15
+   },
+   "secondary_stats": {
+    "attack_power": 54,
+    "haste": 7,
+    "crit_chance_physical": 9
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's the loophole.",
+   "identity": "cb_classbook_templar_damage",
+   "icon_id": "gear_epic_cb_the_sixty_first_page",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "templar_righteous_lunge",
+     "templar_chastise",
+     "templar_condemn",
+     "templar_vindication",
+     "templar_sacred_swing"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "templar_righteous_upheaval",
+      "templar_blade_of_faith",
+      "templar_scarlet_hammer"
+     ]
+    },
+    "describe": "Righteous Lunge, Chastise, Condemn, Vindication and Sacred Swing have a chance to finish the cooldown on Righteous Upheaval, Blade of Faith and Scarlet Hammer."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Templar",
+   "job": "damage",
+   "suits": "Crusader and Zealot"
+  },
+  "classbook_templar_tanking": {
+   "name": "Knuckle-Worn Oathstone",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 42
+   },
+   "secondary_stats": {
+    "parry_rating": 21,
+    "dodge_rating": 15
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Everybody who ever swore on it is dead, and not one of them broke it.",
+   "identity": "cb_classbook_templar_tanking",
+   "icon_id": "gear_epic_cb_knuckle_worn_oathstone",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 30,
+    "icd": 4,
+    "ability_filter": [
+     "templar_holy_cleave",
+     "templar_vindication",
+     "templar_reckoning",
+     "templar_righteous_lunge"
+    ],
+    "heal_flat": 238,
+    "describe": "Holy Cleave, Vindication, Reckoning and Righteous Lunge have a chance to heal you for 238."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Templar",
+   "job": "tanking",
+   "suits": "Oathkeeper"
+  },
+  "classbook_tideweaver_damage": {
+   "name": "Pebble from the Deepest Place",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "spirit": 19
+   },
+   "secondary_stats": {
+    "spell_power": 47,
+    "crit_chance_spell": 13
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's far too heavy, and it's wet.",
+   "identity": "cb_classbook_tideweaver_damage",
+   "icon_id": "gear_epic_cb_pebble_from_the_deepest_place",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "tideweaver_saltlash",
+     "tideweaver_blackwater_lance",
+     "tideweaver_fathom_spike",
+     "tideweaver_crosscurrent",
+     "tideweaver_sleet_squall",
+     "tideweaver_salt_spray"
+    ],
+    "damage_flat": 175,
+    "describe": "Saltlash, Blackwater Lance, Fathom Spike, Crosscurrent, Sleet Squall and Salt Spray have a chance to deal 175 extra frost damage.",
+    "school": "frost",
+    "power": "spell"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Tideweaver",
+   "job": "damage",
+   "suits": "Abyss and Tempest"
+  },
+  "classbook_tideweaver_tanking": {
+   "name": "Leviathan's Milk Tooth",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 34,
+    "spirit": 14
+   },
+   "secondary_stats": {
+    "dodge_rating": 19
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's as long as your arm. The grown-up ones are longer than your boat.",
+   "identity": "cb_classbook_tideweaver_tanking",
+   "icon_id": "gear_epic_cb_leviathan_s_milk_tooth",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "tideweaver_leviathans_grip",
+     "tideweaver_brine_tremor",
+     "tideweaver_rime_lash",
+     "tideweaver_fathom_pressure"
+    ],
+    "apply_effect": {
+     "effect_id": "item_something_big_is_near",
+     "name": "Something Big Is Near",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Leviathan's Grip, Brine Tremor, Rime Lash and Fathom Pressure have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Tideweaver",
+   "job": "tanking",
+   "suits": "Leviathan"
+  },
+  "classbook_tideweaver_healing": {
+   "name": "Harbourmaster's Tide Table",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 11
+   },
+   "secondary_stats": {
+    "healing_power": 63
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's accurate for a harbour that's under the sea now.",
+   "identity": "cb_classbook_tideweaver_healing",
+   "icon_id": "gear_epic_cb_harbourmaster_s_tide_table",
+   "proc": {
+    "trigger": "on_heal_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "tideweaver_mending_current",
+     "tideweaver_spring_rain",
+     "tideweaver_high_water"
+    ],
+    "splash_heal": {
+     "pct": 0.25,
+     "max_targets": 3
+    },
+    "describe": "Mending Current, Spring Rain and High Water have a chance to also heal up to three other allies for a quarter as much."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Tideweaver",
+   "job": "healing",
+   "suits": "Wellspring"
+  },
+  "classbook_tinker_damage": {
+   "name": "The Three Spare Screws",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "intellect": 20,
+    "agility": 12
+   },
+   "secondary_stats": {
+    "attack_power": 50
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It works fine without them, mostly.",
+   "identity": "cb_classbook_tinker_damage",
+   "icon_id": "gear_epic_cb_the_three_spare_screws",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "tinker_scrap_shot",
+     "tinker_spanner_smash",
+     "tinker_blasting_charge",
+     "tinker_bomb_toss"
+    ],
+    "damage_flat": 175,
+    "describe": "Scrap Shot, Spanner Smash, Blasting Charge and Bomb Toss have a chance to deal 175 extra fire damage.",
+    "school": "fire",
+    "power": "best"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Tinker",
+   "job": "damage",
+   "suits": "Demolition"
+  },
+  "classbook_tinker_healing": {
+   "name": "Self-Winding Stethoscope",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 21
+   },
+   "secondary_stats": {
+    "healing_power": 59,
+    "haste": 7
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It listens to you, and then it gives you a look.",
+   "identity": "cb_classbook_tinker_healing",
+   "icon_id": "gear_epic_cb_self_winding_stethoscope",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "tinker_repair_shot",
+     "tinker_emergency_heal",
+     "tinker_zap"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "tinker_my_greatest_invention",
+      "tinker_med_pack"
+     ]
+    },
+    "describe": "Repair Shot, Emergency Heal and Zap! have a chance to finish the cooldown on My Greatest Invention and Med Pack."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Tinker",
+   "job": "healing",
+   "suits": "Invention"
+  },
+  "classbook_venomancer_damage": {
+   "name": "The Unfinished Sentence",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 20
+   },
+   "secondary_stats": {
+    "attack_power": 44,
+    "hit_rating": 14
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Whatever the author ate, it's on the page.",
+   "identity": "cb_classbook_venomancer_damage",
+   "icon_id": "gear_epic_cb_the_unfinished_sentence",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "venomancer_serpents_fang",
+     "venomancer_venom_bolt",
+     "venomancer_wilt",
+     "venomancer_mycosis",
+     "venomancer_spore"
+    ],
+    "damage_flat": 175,
+    "describe": "Serpent's Fang, Venom Bolt, Wilt, Mycosis and Spore have a chance to deal 175 extra nature damage.",
+    "school": "nature",
+    "power": "best"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Venomancer",
+   "job": "damage",
+   "suits": "Venom"
+  },
+  "classbook_venomancer_tanking": {
+   "name": "Shed Carapace Clasp",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 31,
+    "agility": 21
+   },
+   "secondary_stats": {
+    "defense_rating": 23
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The spider that grew out of it is somewhere in the stacks.",
+   "identity": "cb_classbook_venomancer_tanking",
+   "icon_id": "gear_epic_cb_shed_carapace_clasp",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "venomancer_hivebreak",
+     "venomancer_chitin_rush",
+     "venomancer_carapace_crash",
+     "venomancer_widowmaker"
+    ],
+    "apply_effect": {
+     "effect_id": "item_a_size_too_big",
+     "name": "A Size Too Big",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Hivebreak, Chitin Rush, Carapace Crash and Widowmaker have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Venomancer",
+   "job": "tanking",
+   "suits": "Fortitude"
+  },
+  "classbook_venomancer_healing": {
+   "name": "Antidote of Last Resort",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 21
+   },
+   "secondary_stats": {
+    "healing_power": 46,
+    "crit_chance_spell": 14
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The instructions are one word long, and the word's 'quickly'.",
+   "identity": "cb_classbook_venomancer_healing",
+   "icon_id": "gear_epic_cb_antidote_of_last_resort",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "venomancer_emerald_veil",
+     "venomancer_green_salve",
+     "venomancer_shadras_prayer",
+     "venomancer_shadras_balm"
+    ],
+    "grant_resource": {
+     "resource": "mana",
+     "pct_max": 0.03
+    },
+    "describe": "Emerald Veil, Green Salve, Shadra's Prayer and Shadra's Balm have a chance to give back 3% of your mana."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Venomancer",
+   "job": "healing",
+   "suits": "Vizier"
+  },
+  "classbook_warlock_damage": {
+   "name": "The Inside Link of the Chain",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "stamina": 19
+   },
+   "secondary_stats": {
+    "spell_power": 52,
+    "spell_hit_rating": 9
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's been pulling since you picked it up.",
+   "identity": "cb_classbook_warlock_damage",
+   "icon_id": "gear_epic_cb_the_inside_link_of_the_chain",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "warlock_shadow_bolt",
+     "warlock_corruption",
+     "warlock_immolate",
+     "warlock_curse_of_agony",
+     "warlock_searing_pain"
+    ],
+    "apply_effect": {
+     "effect_id": "item_let_me_out",
+     "name": "Let Me Out",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "spell_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Shadow Bolt, Corruption, Immolate, Curse of Agony and Searing Pain have a chance to grant 56 spell power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Warlock",
+   "job": "damage",
+   "suits": "Affliction, Demonology and Destruction"
+  },
+  "classbook_warrior_damage": {
+   "name": "Third Sword's Splinter",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 11
+   },
+   "secondary_stats": {
+    "attack_power": 44,
+    "crit_chance_physical": 14,
+    "hit_rating": 8
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The book won, but it was close.",
+   "identity": "cb_classbook_warrior_damage",
+   "icon_id": "gear_epic_cb_third_sword_s_splinter",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "warrior_heroic_strike",
+     "warrior_bloodthirst",
+     "warrior_cleave",
+     "warrior_rend",
+     "warrior_execute"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "warrior_mortal_strike",
+      "warrior_whirlwind",
+      "warrior_overpower"
+     ]
+    },
+    "describe": "Heroic Strike, Bloodthirst, Cleave, Rend and Execute have a chance to finish the cooldown on Mortal Strike, Whirlwind and Overpower."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Warrior",
+   "job": "damage",
+   "suits": "Arms and Fury"
+  },
+  "classbook_warrior_tanking": {
+   "name": "Dent from the Codex",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 25,
+    "strength": 8
+   },
+   "secondary_stats": {
+    "defense_rating": 18,
+    "block_value": 17
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's only the dent. The rest of the cover wouldn't come off.",
+   "identity": "cb_classbook_warrior_tanking",
+   "icon_id": "gear_epic_cb_dent_from_the_codex",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "warrior_devastate",
+     "warrior_shockwave",
+     "warrior_thunder_clap",
+     "warrior_concussion_blow"
+    ],
+    "apply_effect": {
+     "effect_id": "item_by_the_book",
+     "name": "By the Book",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Devastate, Shockwave, Thunder Clap and Concussion Blow have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Warrior",
+   "job": "tanking",
+   "suits": "Protection"
+  },
+  "classbook_witch_doctor_damage": {
+   "name": "A Doll That Looks a Bit Like You",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 19,
+    "intellect": 13
+   },
+   "secondary_stats": {
+    "attack_power": 43,
+    "crit_chance_physical": 9
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's got your nose.",
+   "identity": "cb_classbook_witch_doctor_damage",
+   "icon_id": "gear_epic_cb_a_doll_that_looks_a_bit_like_you",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "witch_doctor_malefic_wrath",
+     "witch_doctor_hex_of_malice",
+     "witch_doctor_bad_juju",
+     "witch_doctor_hexing_strike",
+     "witch_doctor_hexfire"
+    ],
+    "damage_flat": 175,
+    "describe": "Malefic Wrath, Hex of Malice, Bad Juju, Hexing Strike and Hexfire have a chance to deal 175 extra shadow damage.",
+    "school": "shadow",
+    "power": "best"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Witch Doctor",
+   "job": "damage",
+   "suits": "Shadowhunting and Voodoo"
+  },
+  "classbook_witch_doctor_healing": {
+   "name": "Bottom of the Good Pot",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 14,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 59,
+    "crit_chance_spell": 6
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "All the flavour's down here.",
+   "identity": "cb_classbook_witch_doctor_healing",
+   "icon_id": "gear_epic_cb_bottom_of_the_good_pot",
+   "proc": {
+    "trigger": "on_heal_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "witch_doctor_loas_brew",
+     "witch_doctor_revitalize",
+     "witch_doctor_potion_toss",
+     "witch_doctor_mojo_beam"
+    ],
+    "splash_heal": {
+     "pct": 0.25,
+     "max_targets": 3
+    },
+    "describe": "Loa's Brew, Revitalize, Potion Toss and Mojo Beam have a chance to also heal up to three other allies for a quarter as much."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Witch Doctor",
+   "job": "healing",
+   "suits": "Brewing"
+  },
+  "classbook_witch_hunter_damage": {
+   "name": "The Checklist, Completed",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 10
+   },
+   "secondary_stats": {
+    "attack_power": 44,
+    "crit_chance_physical": 18
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Every box is ticked, and there's a drawing of a duck.",
+   "identity": "cb_classbook_witch_hunter_damage",
+   "icon_id": "gear_epic_cb_the_checklist__completed",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "witch_hunter_dawn_blade",
+     "witch_hunter_shadowblast",
+     "witch_hunter_shadow_brand",
+     "witch_hunter_torchlight",
+     "witch_hunter_smite_evil",
+     "witch_hunter_tormentor"
+    ],
+    "damage_flat": 175,
+    "describe": "Dawn Blade, Shadowblast, Shadow Brand, Torchlight, Smite Evil and Tormentor have a chance to deal 175 extra holy damage.",
+    "school": "holy",
+    "power": "best"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Witch Hunter",
+   "job": "damage",
+   "suits": "Inquisition and Houndmaster"
+  },
+  "classbook_witch_hunter_tanking": {
+   "name": "Neighbour's Garden Gate-Latch",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 38,
+    "agility": 24
+   },
+   "secondary_stats": {
+    "parry_rating": 13
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "They'll want that back.",
+   "identity": "cb_classbook_witch_hunter_tanking",
+   "icon_id": "gear_epic_cb_neighbour_s_garden_gate_latch",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "witch_hunter_guard_strike",
+     "witch_hunter_pommel_smash",
+     "witch_hunter_desecrate",
+     "witch_hunter_repulse"
+    ],
+    "apply_effect": {
+     "effect_id": "item_good_fences",
+     "name": "Good Fences",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Guard Strike, Pommel Smash, Desecrate and Repulse have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Witch Hunter",
+   "job": "tanking",
+   "suits": "Black Knight"
+  },
+  "classbook_bloodmage_damage2": {
+   "name": "Cursed Thimble",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 14
+   },
+   "secondary_stats": {
+    "attack_power": 50,
+    "hit_rating": 8,
+    "crit_chance_physical": 8
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's drawn blood from everybody who ever wore it, and that's rather the point of a thimble.",
+   "identity": "cb_classbook_bloodmage_damage2",
+   "icon_id": "gear_epic_cb_cursed_thimble",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "bloodmage_bloodfang_bite",
+     "bloodmage_lunge",
+     "bloodmage_aortic_assault",
+     "bloodmage_crimson_maw"
+    ],
+    "apply_effect": {
+     "effect_id": "item_pricked",
+     "name": "Pricked",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "attack_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Bloodfang Bite, Lunge, Aortic Assault and Crimson Maw have a chance to grant 56 attack power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Bloodmage",
+   "job": "damage2",
+   "suits": "Accursed"
+  },
+  "classbook_cultist_damage2": {
+   "name": "Whetstone That Hums Along",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 16
+   },
+   "secondary_stats": {
+    "attack_power": 47,
+    "crit_chance_physical": 13
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It knows the tune before you do.",
+   "identity": "cb_classbook_cultist_damage2",
+   "icon_id": "gear_epic_cb_whetstone_that_hums_along",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "cultist_blade_of_the_empire",
+     "cultist_hammer_of_twilight",
+     "cultist_entropic_strike"
+    ],
+    "damage_flat": 175,
+    "describe": "Blade of the Empire, Hammer of Twilight and Entropic Strike have a chance to deal 175 extra shadow damage.",
+    "school": "shadow",
+    "power": "attack"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Cultist",
+   "job": "damage2",
+   "suits": "Godblade"
+  },
+  "classbook_druid_damage2": {
+   "name": "Ball of Very Good Yarn",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 16
+   },
+   "secondary_stats": {
+    "attack_power": 42,
+    "crit_chance_physical": 16
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Ten thousand years old, and still impossible to leave alone.",
+   "identity": "cb_classbook_druid_damage2",
+   "icon_id": "gear_epic_cb_ball_of_very_good_yarn",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "druid_claw",
+     "druid_rake",
+     "druid_shred",
+     "druid_ferocious_bite"
+    ],
+    "damage_flat": 175,
+    "describe": "Claw, Rake, Shred and Ferocious Bite have a chance to deal 175 extra damage."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Druid",
+   "job": "damage2",
+   "suits": "Feral, as a cat"
+  },
+  "classbook_felsworn_damage2": {
+   "name": "Blindfold with Two Holes In",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 12,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "attack_power": 49,
+    "crit_chance_physical": 12
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Somebody had second thoughts about the whole arrangement.",
+   "identity": "cb_classbook_felsworn_damage2",
+   "icon_id": "gear_epic_cb_blindfold_with_two_holes_in",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "felsworn_twin_slice",
+     "felsworn_sargeron_smite",
+     "felsworn_azzinoths_assault",
+     "felsworn_glaiving"
+    ],
+    "damage_flat": 175,
+    "describe": "Twin Slice, Sargeron Smite, Azzinoth's Assault and Glaiving have a chance to deal 175 extra fire damage.",
+    "school": "fire",
+    "power": "attack"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Felsworn",
+   "job": "damage2",
+   "suits": "Slayer"
+  },
+  "classbook_primalist_damage2": {
+   "name": "Lynx's Favourite Stick",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 15,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "attack_power": 56,
+    "haste": 8
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It brought you this. You should be honoured.",
+   "identity": "cb_classbook_primalist_damage2",
+   "icon_id": "gear_epic_cb_lynx_s_favourite_stick",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "primalist_wildclaw",
+     "primalist_rylaks_bite"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "primalist_primal_shred",
+      "primalist_raptor_talons",
+      "primalist_wildaxe"
+     ]
+    },
+    "describe": "Wildclaw and Rylak's Bite have a chance to finish the cooldown on Primal Shred, Raptor Talons and Wildaxe."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Primalist",
+   "job": "damage2",
+   "suits": "Wildwalker"
+  },
+  "classbook_ranger_damage2": {
+   "name": "Highwayman's Polite Note",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 19
+   },
+   "secondary_stats": {
+    "attack_power": 57,
+    "haste": 13
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It says please twice, and it's signed with love.",
+   "identity": "cb_classbook_ranger_damage2",
+   "icon_id": "gear_epic_cb_highwayman_s_polite_note",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "ranger_ravage",
+     "ranger_wild_strike",
+     "ranger_flank"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "ranger_assault",
+      "ranger_venom_blade",
+      "ranger_vipers_bite"
+     ]
+    },
+    "describe": "Ravage, Wild Strike and Flank have a chance to finish the cooldown on Assault, Venom Blade and Viper's Bite."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Ranger",
+   "job": "damage2",
+   "suits": "Brigand"
+  },
+  "classbook_runemaster_damage2": {
+   "name": "Folding Rune-Razor",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 23
+   },
+   "secondary_stats": {
+    "spell_power": 42,
+    "hit_rating": 13
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It cuts paper, stone and conversations short.",
+   "identity": "cb_classbook_runemaster_damage2",
+   "icon_id": "gear_epic_cb_folding_rune_razor",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "runemaster_runeblade",
+     "runemaster_smolder",
+     "runemaster_prismatic_blade",
+     "runemaster_primordial_blast"
+    ],
+    "damage_flat": 175,
+    "describe": "Runeblade, Smolder, Prismatic Blade and Primordial Blast have a chance to deal 175 extra arcane damage.",
+    "school": "arcane",
+    "power": "spell"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Runemaster",
+   "job": "damage2",
+   "suits": "Riftblade"
+  },
+  "classbook_shaman_damage2": {
+   "name": "Two Left Gloves, Sparking",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 22
+   },
+   "secondary_stats": {
+    "attack_power": 55,
+    "haste": 10
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "One's for the thunder and one's for the lightning, and neither of them's for the right.",
+   "identity": "cb_classbook_shaman_damage2",
+   "icon_id": "gear_epic_cb_two_left_gloves__sparking",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "shaman_stormstrike",
+     "shaman_lava_lash",
+     "shaman_earth_shock"
+    ],
+    "damage_flat": 175,
+    "describe": "Stormstrike, Lava Lash and Earth Shock have a chance to deal 175 extra nature damage.",
+    "school": "nature",
+    "power": "attack"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Shaman",
+   "job": "damage2",
+   "suits": "Enhancement"
+  },
+  "classbook_starcaller_damage2": {
+   "name": "Warden's Loose Shadow",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 16
+   },
+   "secondary_stats": {
+    "attack_power": 59,
+    "haste": 16
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It came unstitched, and it's been following people home.",
+   "identity": "cb_classbook_starcaller_damage2",
+   "icon_id": "gear_epic_cb_warden_s_loose_shadow",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "starcaller_starsunder",
+     "starcaller_celestial_strike",
+     "starcaller_lunar_lance"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "starcaller_umbral_blade",
+      "starcaller_wardens_blade",
+      "starcaller_astral_blade",
+      "starcaller_moonblade"
+     ]
+    },
+    "describe": "Starsunder, Celestial Strike and Lunar Lance have a chance to finish the cooldown on Umbral Blade, Warden's Blade, Astral Blade and Moonblade."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Starcaller",
+   "job": "damage2",
+   "suits": "Warden"
+  },
+  "classbook_sun_cleric_damage2": {
+   "name": "Feather off a Falling Valkyr",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 18
+   },
+   "secondary_stats": {
+    "attack_power": 55,
+    "haste": 7,
+    "hit_rating": 6
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "She wasn't falling, she says. She was arriving.",
+   "identity": "cb_classbook_sun_cleric_damage2",
+   "icon_id": "gear_epic_cb_feather_off_a_falling_valkyr",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "sun_cleric_sunslam",
+     "sun_cleric_justice",
+     "sun_cleric_glorious_execution",
+     "sun_cleric_justicars_wrath"
+    ],
+    "damage_flat": 175,
+    "describe": "Sunslam, Justice, Glorious Execution and Justicar's Wrath have a chance to deal 175 extra holy damage.",
+    "school": "holy",
+    "power": "attack"
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Sun Cleric",
+   "job": "damage2",
+   "suits": "Valkyrie"
+  },
+  "classbook_tinker_damage2": {
+   "name": "Knuckle of the First Mechsuit",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 19
+   },
+   "secondary_stats": {
+    "attack_power": 47,
+    "crit_chance_physical": 11
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The second mechsuit had better brakes.",
+   "identity": "cb_classbook_tinker_damage2",
+   "icon_id": "gear_epic_cb_knuckle_of_the_first_mechsuit",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "tinker_spanner_smash",
+     "tinker_scrap_shot"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "tinker_curb_stomp",
+      "tinker_mechsuit_combustion",
+      "tinker_mechsuit_laser_beam"
+     ]
+    },
+    "describe": "Spanner Smash and Scrap Shot have a chance to finish the cooldown on Bot: C.U.R.B. Stomp, Mechsuit: Combustion and Mechsuit: Laser Beam."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Tinker",
+   "job": "damage2",
+   "suits": "Mechanics"
+  },
+  "classbook_venomancer_damage2": {
+   "name": "Eight-Fingered Glove",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 18
+   },
+   "secondary_stats": {
+    "attack_power": 55,
+    "haste": 7,
+    "hit_rating": 6
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It fits, if you don't think about it.",
+   "identity": "cb_classbook_venomancer_damage2",
+   "icon_id": "gear_epic_cb_eight_fingered_glove",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "venomancer_venom_fang",
+     "venomancer_nerubian_sting",
+     "venomancer_widowmaker",
+     "venomancer_hivebreak"
+    ],
+    "apply_effect": {
+     "effect_id": "item_all_eight",
+     "name": "All Eight",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "attack_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Venom Fang, Nerubian Sting, Widowmaker and Hivebreak have a chance to grant 56 attack power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Venomancer",
+   "job": "damage2",
+   "suits": "Stalking"
+  },
+  "classbook_mage_healing": {
+   "name": "Snow Globe of a Kinder Winter",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 24
+   },
+   "secondary_stats": {
+    "spell_power": 53,
+    "haste": 16
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "There's a tiny hospital in it, and the lights are on.",
+   "identity": "cb_classbook_mage_healing",
+   "icon_id": "gear_epic_cb_snow_globe_of_a_kinder_winter",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "mage_frostbolt",
+     "mage_ice_lance"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "mage_icy_penance"
+     ]
+    },
+    "describe": "Frostbolt and Ice Lance have a chance to finish the cooldown on Icy Penance."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Mage",
+   "job": "healing",
+   "suits": "Frost, as a Cryotherapist"
+  },
+  "classbook_shaman_tanking": {
+   "name": "Pet Boulder on a String",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 35,
+    "agility": 17
+   },
+   "secondary_stats": {
+    "defense_rating": 23
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It doesn't come when it's called, and it doesn't leave when it's told to either.",
+   "identity": "cb_classbook_shaman_tanking",
+   "icon_id": "gear_epic_cb_pet_boulder_on_a_string",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "shaman_earth_shock",
+     "shaman_stormstrike",
+     "shaman_frost_shock",
+     "shaman_stone_summons"
+    ],
+    "apply_effect": {
+     "effect_id": "item_good_boulder",
+     "name": "Good Boulder",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Earth Shock, Stormstrike, Frost Shock and Stone Summons have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Shaman",
+   "job": "tanking",
+   "suits": "Enhancement, as an Earthen Guardian"
+  },
+  "classbook_witch_hunter_damage2": {
+   "name": "Last Silver Bolt",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 16
+   },
+   "secondary_stats": {
+    "attack_power": 49,
+    "hit_rating": 13
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "It's been the last one for about six hundred years.",
+   "identity": "cb_classbook_witch_hunter_damage2",
+   "icon_id": "gear_epic_cb_last_silver_bolt",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 20,
+    "icd": 5,
+    "ability_filter": [
+     "witch_hunter_shadowblast",
+     "witch_hunter_tormentor",
+     "witch_hunter_torchlight",
+     "witch_hunter_dawn_blade"
+    ],
+    "reset_cooldown": {
+     "abilities": [
+      "witch_hunter_witchblaster",
+      "witch_hunter_burrow_bolt",
+      "witch_hunter_collect_bounty"
+     ]
+    },
+    "describe": "Shadowblast, Tormentor, Torchlight and Dawn Blade have a chance to finish the cooldown on Witchblaster, Burrow Bolt and Collect Bounty."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Witch Hunter",
+   "job": "damage2",
+   "suits": "Boltslinger"
+  }
+ },
+ "bosses": [
+  "Alzzin the Wildshaper",
+  "Captain Kromcrush",
+  "Captain Thalendir",
+  "Chamberlain Ilveran",
+  "Glasskeeper Naevrin",
+  "Guard Fengus",
+  "Guard Mol'dar",
+  "Guard Slip'kik",
+  "Hydrospawn",
+  "Illyanna Ravenoak",
+  "Immol'thar",
+  "Isalien",
+  "King Gordok",
+  "Lethtendris",
+  "Magister Kalendris",
+  "Majordomo Saelhir",
+  "Prince Tortheldrin",
+  "Prince Tortheldrin, the Evening Before",
+  "Pusillin",
+  "Revanchion",
+  "Starwright Ilthalas",
+  "Stomper Kreeg",
+  "Tendris Warpwood",
+  "The Host at Supper",
+  "The Unspent Hour",
+  "Zevrim Thornhoof"
+ ],
+ "creatures": [
+  "Arcane Aberration",
+  "Cho'Rush the Observer",
+  "Evening Magister",
+  "Eventide Guard",
+  "Eye of Immol'thar",
+  "Ferra",
+  "Gordok Brute",
+  "Gordok Mage-Lord",
+  "Gordok Mastiff",
+  "Gordok Reaver",
+  "Lamplighter",
+  "Mana Remnant",
+  "Pimgib",
+  "Pusillin's Cousin",
+  "Shen'dralar Ancient",
+  "Shen'dralar Wraith",
+  "The General at Supper",
+  "The Lady at Supper",
+  "Warpwood Crusher",
+  "Warpwood Tangler",
+  "Whip Lasher",
+  "Wildspawn Betrayer",
+  "Wildspawn Hellcaller"
+ ]
+}

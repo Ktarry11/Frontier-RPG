@@ -260,6 +260,9 @@ def main():
     _cg = _sp.run([sys.executable, "tools/qa_chunk_grid.py"], capture_output=True, text=True)
     if _cg.returncode:
         bad.append("chunk grid: " + _cg.stdout.strip()[-300:])
+    # Dire Maul's class books and the Gordok's tribute, every trade made (tools/qa_class_books.py)
+    from qa_class_books import findings as class_book_findings
+    bad += [f"class books: {x}" for x in class_book_findings()]
     # Every boss's drops spread across the roles (tools/qa_boss_loot_spread.py; Kyle: "dont pigeon hole people")
     from qa_boss_loot_spread import findings as spread_findings
     bad += [f"boss loot spread: {x}" for x in spread_findings()]
