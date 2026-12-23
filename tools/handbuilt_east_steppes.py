@@ -1,31 +1,28 @@
 """
 Hand-built Burning Steppes: the East Steppes (200x170), levels 51-54 (claude/badlands_gorge_steppes_brief.md).
+Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 8 Dec 2026: the Burning Steppes are 51-60, "at least one portion being more of a 58-60", built after the Searing
-Gorge from the art the game already has, towns as their own maps. The graft is A REAL STEPPE: Mongolian and Kazakh
-grassland, golden grass to the horizon, braided rivers, salt lakes and granite outcrops under a huge sky. The twist is
-THE SEA OF GRASS THAT'S ALWAYS BURNING: the steppe came through with its herders and their horses, the black
-dragonflight keeps it alight, and the herders (the Nine Banners) live as riders the dragons can't pin down. The east
-half is where the grass is still mostly gold; the burning starts at its south-east edge.
+THERE'S A HORSE CUT IN THE GRASS, and it's a hundred and thirty paces long. The graft is a real steppe, Mongolian and Kazakh, and the real
+one has pictures like this on it, too big for anyone standing on them to see. The Nine Banners' grandmothers cut this one down to the white
+clay, every family scrapes a length of it clean each spring, and the dragons haven't managed to burn it off yet. Walk it and you'll think
+it's a road. Look at your map and it's running.
 
     The Cauldron Road ..... west (24,64): in from the Searing Gorge's Cauldron                       51-52
-    The First Camp ........ east middle (154,86): the Nine Banners' first camp                        51-52
+    The First Camp ........ east middle (154,86): the Nine Banners' first camp, by the horse's haunch 51-52
     The Grass Sea ......... everywhere else: the open steppe and the braided river                   51-53
-    The Kopjes ............ south-west (30,130): granite outcrops in the grass                         52-53
-    The Smoke Line ........ south-east (164,126): where the grass is burning                            52-53
-    Dreadmaul Rock ........ north-east (170,32): the ogres' rock, and their den under it               52-54
-                            (this map's cave) at (168,20)
-    The Altar of Storms ... north (100,26): the ogres' standing stones                                 53-54
-    The Ridge Road ........ south (110,146): up onto the ridge to Flame Crest                          53-54
+    The Kopjes ............ south-west (30,130): granite outcrops in the grass                       52-53
+    The Smoke Line ........ south-east (164,126): where the grass is burning, a heel's length off it 52-53
+    Dreadmaul Rock ........ north-east (170,32): the ogres' rock, and their den under it (168,20)    52-54
+    The Altar of Storms ... north (100,26): the ogres' standing stones, on their own hill            53-54
+    The Ridge Road ........ south (110,146): up onto the ridge to Flame Crest                        53-54
 
-HARD CONTRACTS (world/portal_manager.py)
-  (2, 64)     <-> The Cauldron        its east end (198,150)
-  (110, 168)  <-> Flame Crest         its north gate
-  (168, 20)   <-> The Dreadmaul Den   the cave
+HARD CONTRACTS (world/portal_manager.py): (2,64) the Cauldron, (110,168) Flame Crest, (168,20) the Dreadmaul Den.
+The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/burning_steppes/baked_east"
@@ -42,63 +39,61 @@ PORTALS = {(2, 64): "The Cauldron", (110, 168): "Flame Crest", (168, 20): "The D
 ARRIVALS = [(5, 64), (110, 165), (168, 23)]
 START = (8, 64)
 
-# ------------------------------------------------------------------ the plan
-ROADS = {
-    # in from the Cauldron, east across the river and the grass sea, then south up the ridge to Flame Crest
-    "cauldron": ([(1, 64), (24, 66), (50, 72), (76, 82), (100, 92), (110, 110), (110, 132), (110, 169)], 3.2),
-    # north from the grass sea to the Altar of Storms
-    "altar":    ([(76, 82), (80, 62), (90, 42), (100, 30)], 2.6),
-    # east to the Nine Banners' first camp, and north to Dreadmaul Rock
-    "east":     ([(100, 92), (128, 88), (152, 86), (164, 66), (168, 44), (168, 24)], 2.8),
-}
-
-#: the braided river: one wide, shallow river running down the west side, splitting round gravel bars
-RIVERS = [([(40, 1), (46, 24), (56, 48), (56, 72), (48, 96), (36, 122), (22, 146), (10, 169)], 3.0, 0.7),
-          # the braids: channels that leave the main bed round gravel bars and come back to it
-          ([(50, 34), (64, 52), (68, 78), (58, 100), (44, 108)], 2.2, 0.0),
-          ([(40, 112), (26, 122), (20, 140), (18, 150)], 2.0, 0.0)]
-FORDS = [(56, 72, 5.0), (68, 78, 4.0), (44, 104, 3.5)]
-#: salt lakes in the grass, one by the camp
-LAKES = {"salt": [(132, 132, 8, 5, 0.2, 0.4), (180, 146, 5, 3, 0.0, 1.0), (128, 66, 4, 3, 0.3, 2.0)]}
-DEEP_SHRINK = {"salt": 2.2}
-
-#: kopjes: granite outcrops standing out of the grass
-MESAS = [
-    (30, 30, 8, 6, 0), (124, 40, 7, 5, 20), (186, 98, 8, 10, 0), (150, 150, 9, 7, 0), (70, 140, 8, 6, 0),
-    (192, 40, 5, 10, 0), (20, 120, 6, 5, 0), (40, 150, 7, 5, 30), (88, 110, 5, 4, 0), (140, 112, 4, 4, 0),
-    (16, 18, 6, 5, 0), (64, 20, 5, 4, 0),
-]
-RIDGES = [
-    # the long ridge Flame Crest stands on, with the road through it
-    ([(60, 160), (90, 156), (104, 156)], 3.0),
-    ([(116, 156), (140, 158), (170, 154), (190, 160)], 3.0),
-    # Dreadmaul Rock's flank
-    ([(150, 44), (160, 52), (176, 50)], 2.8),
-]
-WOODS = []
-BELTS = []
-CLEARINGS = [(100, 26, 10, 7), (154, 86, 12, 8), (168, 38, 10, 6)]
-#: wildflowers in the grass
-BLUEBELL_PATCHES = [(40, 96, 14, 8), (130, 58, 10, 6), (84, 52, 10, 6)]
-#: the burn scars: where the grass is black
-CORRUPT_PATCHES = [(164, 126, 34, 20), (92, 130, 14, 9), (190, 110, 10, 18), (142, 146, 14, 8)]
-#: still smouldering
-BURNED_PATCHES = [(168, 128, 14, 8), (186, 112, 6, 8)]
-#: the altar's flagstones
-PAVED_PATCHES = [(100, 26, 6, 4)]
 LUSH = 0.0
+PAVED_PATCHES = [(100, 26, 6, 4)]
+BURNED_PATCHES = [(168, 128, 14, 8), (186, 112, 6, 8)]
+CORRUPT_PATCHES = [(164, 126, 34, 20), (92, 130, 14, 9), (190, 110, 10, 18), (142, 146, 14, 8)]
+BLUEBELL_PATCHES = [(40, 96, 14, 8), (130, 58, 10, 6), (84, 52, 10, 6)]
+BELTS = []
+WOODS = []
 
+ROADS = {
+    # in from the Cauldron, over the river, under the horse's chin and between its legs, up the ridge to Flame Crest
+    "cauldron": ([(1, 64), (24, 65), (44, 74), (60, 88), (78, 104), (96, 116), (108, 128), (110, 146), (110, 169)], 3.2),
+    # north from the river to the Altar of Storms
+    "altar":    ([(44, 74), (56, 58), (72, 40), (88, 32), (100, 30)], 2.6),
+    # east along the horse's belly to the first camp, and north to Dreadmaul Rock
+    "east":     ([(96, 116), (116, 106), (132, 98), (152, 88), (172, 78), (178, 58), (170, 40), (168, 24)], 2.8),
+}
+S = Shapes(W, H, seed=51)
+#: the horse, nose to the west, at a full gallop. Long single strokes and nothing drawn that didn't need to be
+HORSE = S.many([
+    S.stroke([(190, 50), (180, 48), (170, 56), (158, 64), (144, 70), (128, 72), (110, 70), (96, 63), (85, 53), (76, 45)], (1.6, 4, 5, 6, 9.5, 10, 9, 8, 7, 6), rough=0.35, seed=1),
+    S.stroke([(77, 45), (69, 48), (61, 53), (54, 60)], (6.4, 6, 4.4, 2.6), rough=0.3, seed=2),                       # the head
+    S.stroke([(76, 46), (79, 37)], (3.4, 1.2), rough=0.2, seed=3), S.stroke([(72, 46), (73, 38)], (3, 1.2), rough=0.2, seed=4),
+    S.stroke([(104, 71), (92, 80), (78, 84), (64, 80), (56, 72)], (8, 5.4, 4, 3.2, 2), rough=0.3, seed=5),            # forelegs, out in front
+    S.stroke([(108, 72), (100, 86), (88, 95), (74, 97)], (8, 5, 3.8, 2), rough=0.3, seed=6),
+    S.stroke([(146, 70), (148, 84), (140, 97), (146, 109), (158, 114)], (9, 6, 4.4, 3.4, 2), rough=0.3, seed=7),      # hind legs, just left the ground
+    S.stroke([(152, 68), (164, 78), (166, 92), (177, 103), (189, 104)], (8.4, 5.6, 4.2, 3.4, 2), rough=0.3, seed=8),
+    S.stroke([(92, 58), (100, 52), (108, 53)], (3.2, 2, 1), rough=0.2, seed=9), S.stroke([(86, 52), (93, 44), (101, 44)], (3.2, 2, 1), rough=0.2, seed=10),
+    S.stroke([(100, 64), (108, 60), (116, 62)], (3, 2, 1), rough=0.2, seed=11)]) - S.ell(68.5, 50, 1.3, 1.1)          # the mane, and one eye
+#: the braided river down the west side, splitting round gravel bars
+RIVERS = [([(34, -4), (38, 22), (30, 46), (30, 70), (22, 96), (26, 122), (14, 146), (12, 176)], 3.0, 0.7),
+          ([(36, 30), (46, 48), (42, 70), (34, 88), (24, 100)], 2.2, 0.0), ([(28, 60), (18, 74), (20, 90)], 1.8, 0.0),
+          ([(24, 116), (36, 134), (30, 152), (14, 160)], 2.0, 0.0)]
+FORDS = [(30, 67, 6.0), (42, 73, 5.0), (26, 120, 5.0), (24, 98, 5.0)]
+LAKES = {"salt": [(62, 142, 12, 6, 0.2, 0.4), (182, 146, 7, 4, 0.0, 1.0), (134, 40, 9, 4, 0.3, 2.0)]}
+DEEP_SHRINK = {"salt": 2.2}
+KOPJES = S.many([S.ell(x, y, r, r * 0.8, a, 1.3, seed=20 + i) for i, (x, y, r, a) in enumerate(
+    [(48, 118, 6, 0), (20, 134, 5, 20), (44, 150, 6, 0), (54, 128, 3.4, 0), (8, 108, 5, 0), (38, 160, 4, 0), (70, 160, 5, 0)])])
+RIM = S.outside(S.poly([(-20, 48), (6, 44), (3, 20), (14, 6), (36, -10), (60, 6), (86, 4), (112, 6), (130, 10), (146, 5), (172, 4), (194, 10), (190, 34), (198, 56),
+                        (194, 84), (199, 110), (196, 134), (199, 166), (180, 169), (160, 158), (138, 162), (124, 154), (122, 190), (98, 190), (97, 156),
+                        (84, 166), (60, 168), (40, 190), (-20, 190)], rough=2.2, seed=30))
+MOUND = S.ell(100, 27, 18, 12, 0, 1.0, seed=31)
+ROCK = S.many([S.ell(184, 24, 10, 12, 0, 1.6, seed=32), S.ell(156, 14, 7, 7, 0, 1.4, seed=33), S.ell(188, 48, 6, 8, 0, 1.4, seed=34)])
+CLEARINGS = [(154, 86, 12, 8), (100, 26, 12, 8), (168, 32, 12, 9)]
 HIDDEN_DOOR = (192, 164)
-GAPS = [
-    ("ell", 2, 64, 6, 5), ("ell", 110, 168, 6, 6), ("ell", 168, 22, 5, 4), ("ell", 110, 156, 6, 6),
-    ("ell", 100, 26, 10, 7), ("ell", 154, 86, 12, 8), ("ell", 168, 38, 8, 6),
-    ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
-]
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 5, "east": 5, "south": 5, "west": 5}, gaps=GAPS, fords=FORDS,
-              thicket=None)
+GAPS = [("ell", 2, 64, 6, 6), ("ell", 110, 168, 6, 6), ("ell", 168, 24, 6, 6), ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5)]
+#: the fire, and what it's left behind it
+BURNT = S.poly([(150, 118), (166, 112), (184, 116), (210, 108), (210, 160), (186, 156), (170, 146), (156, 144), (144, 134)], 3.0, seed=35)
+FIRE = S.stroke([(210, 106), (184, 115), (166, 111), (150, 117), (143, 133), (156, 145), (170, 147)], (2.4, 2.2, 2.4, 2.2, 2.4, 2.0, 1), rough=1.0, seed=36)
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, clearings=CLEARINGS, gaps=GAPS, fords=FORDS, rock=RIM + KOPJES + ROCK)
+dress_module(globals(), SPEC, sunk=[(HORSE, 0.9), (MOUND, -1.8)],
+             ground=[("clay", ("southern_needles/materials/sn_salt_crust.png", 1.16, 0.25), HORSE, 2.2, 0.35),
+                     ("verge", ("aspen/materials/asp_grass_seed.png", 0.92), HORSE.grow(1.5), 0.9, 1.0),
+                     ("burnt", "aspen/materials/asp_char_ground.png", BURNT, 1.25, 2.4),
+                     ("mound", ("aspen/materials/asp_turf_grazed.png", 1.0), MOUND, 0.9, 2.0)],
+             glows=[(FIRE, (255, 130, 40), 5.0, 0.62)])
 
 
 def plaza_field(P, wp):
@@ -112,6 +107,7 @@ def satyr_field(P, wp):
 
 
 #: the people out in the east (Flame Crest gives most of the quests; tools/build_burning_steppes_people.py)
+
 NPC_POSITIONS = {
     "es_camp_elder": (156, 90),        # the Nine Banners' first camp
     "es_road_scout": (30, 70),         # a Flame Crest scout on the Cauldron road
@@ -162,6 +158,7 @@ def build_layout():
     E.place_portals(L, PORTALS, ARRIVALS, CAVES)
     E.seal_unreachable(L, START)
     dress(L)
+    burn(L)
     E.build_free_mask(L, NPC_POSITIONS.values())
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
@@ -265,6 +262,17 @@ def dress(L):
     A("asp_snag_charred", 168, 116, 5, solid="core")
     # ---- the ridge road up: a Horde marker
     S("sn_cairn", 104, 140, 3, solid="core")
+
+
+def burn(L):
+    """The flames, along the fire's own line, wherever it hasn't burned itself out."""
+    from tools.terrain_painter import Painter
+    pts, k = Painter.spline([(196, 110), (184, 115), (166, 111), (150, 117), (143, 133), (156, 145), (168, 147)]), 0
+    for i in range(0, len(pts), 11):
+        x, y = float(pts[i][0]), float(pts[i][1])
+        if 3 < x < W - 3 and 6 < y < H - 2 and FIRE(np.array([x]), np.array([y]))[0] > 0.2 and SPEC.road_dist(np.array([x]), np.array([y]))[0] < -2.5:
+            L.deco("bs_grass_fire_" + "abc"[k % 3], int(x), int(y) + 1, 3 + k % 2, path_dir="assets/tiles/burning_steppes/props/")
+            k += 1
 
 
 def register_baked(zone):
