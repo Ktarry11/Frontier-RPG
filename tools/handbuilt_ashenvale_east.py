@@ -113,7 +113,7 @@ def _square(i, j, side=_SIDE, rough=0.35):
 
 
 #: nobody ever put a ruler on Raynewood
-UNCUT = S.poly([(0, 112), (34, 108), (60, 114), (76, 130), (72, 200), (0, 200)], 2, seed=20)
+UNCUT = S.outside(S.poly([(92, 50), (232, 44), (232, 182), (112, 182), (106, 140), (84, 122), (82, 78)], 3, seed=20))      # they've only got this far
 _ALL = [(i, j) for i in range(-5, 6) for j in range(-5, 5)]
 STANDING = S.many([_square(i, j) for i, j in _ALL if (i + j) % 2 == 0]) - UNCUT
 CUT = S.many([_square(i, j) for i, j in _ALL if (i + j) % 2]) - UNCUT
@@ -160,6 +160,7 @@ GAPS = [
     ("ell", 135, 66, 10, 8),
     ("ell", 186, 108, 9, 7),
     ("ell", 215, 102, 7, 5),
+    ("ell", 212, 157, 4.5, 3.5), ("ell", 207, 160, 4, 4),
 ]
 
 
