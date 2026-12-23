@@ -923,11 +923,11 @@ class PortalManager:
             # The Timbermaw tunnel (94,4) goes in when Winterspring exists.
             "North Felwood": {
                 (70, 176): ("South Felwood", 70, 4),
-                (19, 106): ("Jaedenar", 80, 186),
+                (19, 106): ("Jaedenar", 80, 183),
                 (94, 4): ("Timbermaw Tunnel", 90, 196),            # the tunnel up: arrive (90,194), at its south mouth
             },
             "Jaedenar": {
-                (80, 186): ("North Felwood", 19, 106),
+                (80, 189): ("North Felwood", 19, 106),
             },
             "Emerald Sanctuary": {
                 (3, 44): ("South Felwood", 100, 118),

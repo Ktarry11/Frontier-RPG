@@ -37,257 +37,104 @@ EVERY BOSS ASKS ONE THING (kits in tools/build_isle_dungeon_kits.py, JAEDENAR):
 Packs of four or five between bosses (Kyle: "in dungeons enemies are in packs of 4 to 5"), through
 world/dungeon_packs.attach_packs.
 
+Rebuilt 22 Dec 2026 (Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible") on
+tools/cave_kit.py: the same halls, bosses, fights, loot and quests, with room to turn round in. What you remember: they've got Grimbark chained up in
+the grove, and every little tree round him's got a little chain on as well.
+
 HARD CONTRACTS (world/portal_manager.py)
-  (80, 186) <-> North Felwood (19, 106)   the Black Gate, cut into North Felwood's west wall
+  (80, 189) <-> North Felwood (19, 106)   the Black Gate, cut into North Felwood's west wall
 """
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
+from tools.cave_kit import CaveKit, lobes, rect, room
 
-NAME = "Jaedenar"
+NAME, PARENT = "Jaedenar", "North Felwood"
 BAKED = "assets/tiles/jaedenar/baked"
-W, H = 160, 190
-PORTAL = (80, 186)
-
-#: (x0, y0, x1, y1, chamfer, name). The hold is cut stone and right angles.
-ROOMS = {
-    "gate":     (66, 172, 94, 188, 1, "The Black Gate"),
-    "yard":     (24, 146, 136, 168, 2, "The Bloodied Yard"),
-    "barracks": (6, 116, 40, 140, 1, "The Felguard Barracks"),
-    "kennels":  (120, 116, 154, 140, 1, "The Kennels"),
-    "hall":     (52, 114, 108, 138, 2, "The Hall of Whispers"),
-    "library":  (8, 82, 46, 106, 1, "The Black Library"),
-    "chapel":   (114, 82, 152, 106, 1, "The Shadow Chapel"),
-    "sanctum":  (54, 82, 106, 106, 2, "The Summoner's Sanctum"),
-}
-#: (cx, cy, rx, ry, rot, phase, name). The pit is carved, round and uneven.
-CAVERNS = {
-    "descent": (80, 70, 12, 6, 0, 0.4, "The Descent"),
-    "cells":   (34, 58, 14, 9, 0, 1.2, "The Binding Cells"),
-    "maw":     (128, 56, 13, 9, 0, 2.1, "The Maw"),
-    "pit":     (80, 42, 22, 11, 0, 0.8, "The Summoning Pit"),
-    "grove":   (30, 24, 14, 9, 0, 1.7, "The Chained Grove"),
-    "throne":  (80, 14, 18, 8, 0, 2.6, "The Burning Throne"),
-}
-#: EVERY END OF EVERY LINK SITS INSIDE THE SPACE IT JOINS (the Drywhisker lesson).
-PATHS = {
-    "in":       ([(80, 186), (80, 178), (80, 170)], 6.0, 6.0),
-    "gate_up":  ([(80, 176), (80, 166), (80, 158)], 6.0, 6.0),
-    "barracks": ([(30, 152), (26, 144), (22, 132)], 4.4, 4.4),
-    "kennels":  ([(130, 152), (134, 144), (138, 132)], 4.4, 4.4),
-    "hall_up":  ([(80, 152), (80, 142), (80, 130)], 5.4, 5.4),
-    "library":  ([(60, 126), (44, 114), (28, 98)], 4.6, 4.6),
-    "chapel":   ([(100, 126), (116, 114), (132, 98)], 4.6, 4.6),
-    "sanctum":  ([(80, 120), (80, 110), (80, 98)], 5.4, 5.4),
-    # THE STAIR DOWN: from behind the Summoner's dais into the pit
-    "stair":    ([(80, 88), (80, 80), (80, 70)], 5.0, 4.6),
-    "cells":    ([(72, 68), (54, 62), (36, 58)], 4.2, 4.2),
-    "maw":      ([(88, 68), (108, 62), (126, 56)], 4.2, 4.2),
-    "pit":      ([(80, 68), (80, 58), (80, 46)], 5.0, 5.0),
-    "grove":    ([(34, 54), (32, 40), (30, 26)], 4.0, 4.0),
-    "throne":   ([(80, 38), (80, 28), (80, 16)], 5.2, 5.2),
-}
-#: Pillars down the hold's halls, so they read as vaulted rooms, not boxes.
-COLONNADES = [((32, 48, 64, 96, 112, 128), (150, 164)),
-              ((58, 70, 90, 102), (118, 134)),
-              ((60, 72, 88, 100), (86, 102))]
-
-#: (x, y, name, required)
-BOSS_LIST = [
-    (80, 154, "Hold-Warden Gorvash", True),
-    (80, 122, "Inquisitor Xel'thas", True),
-    (24, 92, "The Duskwhisper Sisters", True),
-    (80, 90, "Master Summoner Kaz'reth", True),
-    (130, 54, "The Entropic Horror", False),
-    (80, 40, "Doomlord Kazrak", True),
-    (30, 22, "Grimbark the Chained", False),
-    (80, 10, "Zar'gothrax the Unbound", True),
-]
+SP, CS, AV = "silverpine/materials/", "caves/seamless/", "ashenvale/materials/av_"
 #: One encounter, two bosses: Zeth'rak folds into the Sisters' spawn (world/cave_spawns, zone.boss_pack).
-SISTERS_PACK = {"The Duskwhisper Sisters": [(28, 92, "Zeth'rak the Pactbound")]}
-BOSSES = {}
-CHESTS = []
+SISTERS_PACK = {"The Duskwhisper Sisters": [(29, 93, "Zeth'rak the Pactbound")]}
+
+_PIT = [("rf_obsidian_spikes", 4), ("fw_fel_crystals", 4), ("fw_demon_bones", 3), ("bbc_obsidian_spikes", 4)]
+#: he's the big one. They've done the saplings too.
+_grove = [("fw_corrupted_tree", 28, 21, 11, "core"), ("na_chain_pillar", 20, 24, 5, "core"), ("na_chain_pillar", 36, 24, 5, "core")] + \
+         [t for x, y in ((14, 21), (15, 29), (20, 34), (36, 34), (41, 29), (42, 20)) for t in (("fw_dead_ironwood", x, y, 5, "core"), ("na_shackle_stake", x + 3, y + 1, 3, "core"))]
+PLAN = dict(
+    region=PARENT, slug="jaedenar", baked=BAKED, seed=571, size=(160, 190), door=(80, 189), start=(80, 183),
+    desc="The Shadow Council's hold in North Felwood: Highborne halls they made their own, and under them the pit where they open the way for the Legion.",
+    rooms={"The Black Gate": room(rect(62, 170, 98, 188, 1), "keep", edge=[]), "The Bloodied Yard": room(rect(20, 143, 140, 167, 2), "yard", edge=[]), "The Felguard Barracks": room(rect(4, 114, 42, 137, 1), "keep", edge=[("bbc_weapon_rack", 4), ("rf_supply_crates", 3), ("bbc_tent", 5)]),
+           "The Kennels": room(rect(118, 114, 156, 137, 1), "yard", edge=[("kennel_cage_worg", 4), ("kennel_cage_empty", 4), ("bone_pile", 2)]), "The Hall of Whispers": room(rect(50, 112, 110, 137, 2), "keep", edge=[]),
+           "The Black Library": room(rect(4, 80, 48, 106, 1), "cult", edge=[("bbc_bookshelf", 5), ("bbc_bookshelf", 5), ("bbc_warlock_desk", 3)]), "The Shadow Chapel": room(rect(112, 80, 156, 106, 1), "cult", edge=[]),
+           "The Summoner's Sanctum": room(rect(54, 80, 106, 106, 2), "ritual", edge=[]), "The Descent": room(lobes((80, 69, 15, 7)), "ash", "rock", edge=_PIT), "The Binding Cells": room(lobes((32, 58, 18, 11)), "ash", "rock", edge=[("rf_prison_cage", 4), ("rf_shackle_frame", 4), ("bbc_cage", 4), ("bbc_skull_pile", 3)]),
+           "The Maw": room(lobes((130, 56, 17, 11)), "fel", "rock", edge=_PIT), "The Summoning Pit": room(lobes((80, 42, 26, 13)), "fel", "rock", edge=_PIT), "The Chained Grove": room(lobes((28, 25, 20, 14)), "corrupt", "rock", edge=[("fw_fel_mushrooms", 3)]),
+           "The Burning Throne": room(lobes((80, 13, 24, 11)), "fel", "rock", edge=[("bbc_fel_pylon", 5), ("rf_obsidian_spikes", 4)])},
+    links=[([(80, 178), (80, 154)], 15, "keep"), ([(26, 152), (22, 126)], 11, "yard"), ([(134, 152), (138, 126)], 11, "yard"), ([(80, 152), (80, 126)], 14, "keep"), ([(56, 118), (44, 109), (34, 96)], 9, "cult"), ([(104, 118), (116, 109), (126, 96)], 9, "cult"),
+           ([(80, 118), (80, 96)], 13, "ritual"), ([(80, 86), (80, 70)], 12, "ash"), ([(74, 68), (40, 60)], 9, "ash"), ([(86, 68), (122, 58)], 9, "ash"), ([(80, 68), (80, 46)], 13, "ash"), ([(30, 54), (28, 30)], 9, "ash"), ([(80, 38), (80, 16)], 14, "fel")],
+    pools=[(136, 53, 7.5, 4.6, 0)], solid_pools=True, water=("stonetalon/materials/st_obsidian", .60, AV + "fel_pool_water", 1.0), glows=[("pool", (100, 210, 45), 3.2, .52)],
+    floors={"keep": (SP + "sp_keep_floor", 1.10), "ritual": (SP + "sp_ritual_floor", 1.0), "yard": (CS + "rf_basalt_floor_a", 1.05), "cult": (CS + "rf_cult_floor_a", .74), "ash": (CS + "rf_ash_floor_a", .80), "fel": (AV + "fel_earth", .86), "corrupt": (AV + "corrupt_ground", .80)},
+    walls={"wall": (SP + "sp_keep_wall", .90), "rock": (CS + "rf_basalt_wall_a", .72)}, cfg=dict(ao=0.42, lip_col=(0.52, 0.78, 0.36), deep_dark=0.40),
+    bosses=[(80, 153, "Hold-Warden Gorvash"), (80, 122, "Inquisitor Xel'thas"), (24, 92, "The Duskwhisper Sisters"), (80, 91, "Master Summoner Kaz'reth"), (128, 58, "The Entropic Horror"), (80, 40, "Doomlord Kazrak"), (28, 28, "Grimbark the Chained"), (80, 13, "Zar'gothrax the Unbound")],
+    final="Zar'gothrax the Unbound", chests=[(10, 120), (150, 120), (150, 86), (8, 102), (22, 64), (142, 62), (42, 24)], bits=[("den_rock_rubble", 1), ("bone_pile", 1)],
+    packs=[
+            (52, [(80, 180, "Shadow Council Acolyte"), (76, 176, "Jaedenar Felguard"), (84, 176, "Shadow Council Acolyte")]),
+            (52, [(44, 160, "Jaedenar Hound Handler"), (48, 156, "Jaedenar Felhound"), (40, 156, "Jaedenar Felhound")]),
+            (52, [(116, 160, "Jaedenar Felguard"), (112, 156, "Shadow Council Acolyte"), (120, 156, "Jaedenar Imp")]),
+            (53, [(22, 128, "Jaedenar Felguard"), (16, 132, "Jaedenar Felguard"), (28, 132, "Shadow Council Warlock")]),
+            (53, [(136, 128, "Jaedenar Hound Handler"), (130, 132, "Jaedenar Felhound"), (142, 124, "Jaedenar Felhound")]),
+            (53, [(80, 136, "Shadow Council Warlock"), (74, 132, "Bound Voidwalker"), (86, 132, "Shadow Council Acolyte")]),
+            (53, [(64, 120, "Jaedenar Felguard"), (60, 126, "Shadow Council Warlock")]),
+            (53, [(96, 120, "Jaedenar Felguard"), (100, 126, "Shadow Council Warlock")]),
+            (54, [(36, 102, "Shadow Council High Warlock"), (40, 96, "Bound Voidwalker"), (30, 104, "Shadow Council Acolyte")]),
+            (54, [(126, 100, "Shadow Council High Warlock"), (132, 104, "Bound Voidwalker"), (140, 98, "Jaedenar Imp")]),
+            (54, [(140, 90, "Shadow Council Summoner"), (130, 92, "Jaedenar Felguard")]),
+            (54, [(80, 104, "Shadow Council Summoner"), (72, 100, "Jaedenar Imp"), (88, 100, "Jaedenar Imp")]),
+            (54, [(64, 96, "Shadow Council High Warlock"), (96, 96, "Shadow Council High Warlock")]),
+            (54, [(80, 74, "Jaedenar Doomguard"), (74, 70, "Jaedenar Felhound"), (86, 70, "Jaedenar Felhound")]),
+            (54, [(44, 60, "Bound Voidwalker"), (36, 62, "Shadow Council Summoner"), (28, 56, "Bound Voidwalker")]),
+            (55, [(116, 58, "Jaedenar Infernal"), (124, 62, "Jaedenar Imp"), (122, 50, "Jaedenar Imp")]),
+            (55, [(80, 52, "Jaedenar Doomguard"), (72, 48, "Jaedenar Felguard"), (88, 48, "Jaedenar Felguard")]),
+            (55, [(64, 42, "Jaedenar Infernal"), (96, 42, "Jaedenar Infernal")]),
+            (55, [(32, 32, "Jaedenar Felhound"), (26, 28, "Bound Voidwalker"), (38, 26, "Jaedenar Felhound")]),
+            (55, [(80, 26, "Jaedenar Doomguard"), (72, 20, "Jaedenar Doomguard"), (88, 20, "Shadow Council High Warlock")]),
+    ],
+    dressing=_grove + [
+        ("rf_cult_banner", 70, 173, 6, "core"), ("rf_cult_banner", 90, 173, 6, "core"), ("bbc_fel_brazier", 67, 184, 4, "core"), ("bbc_fel_brazier", 93, 184, 4, "core"),
+        # the yard: whose court it was's still stood along the front of it
+        *[("fw_highborne_column", x, y, 7, "core") for x in (30, 46, 62, 98, 114, 130) for y in (149, 165)], ("fw_fallen_statue", 54, 158, 6, "core"), ("bbc_fel_bonfire", 104, 158, 5, "core"), ("bbc_weapon_rack", 38, 149, 4, "core"), ("rf_prison_cage", 122, 150, 5, "core"), ("fw_cult_tent", 122, 163, 5, "core"), ("bbc_fel_barrels", 26, 163, 3, "core"),
+        ("sm_training_dummy", 16, 126, 4, "core"), ("sm_training_dummy", 28, 126, 4, "core"),
+        # the hall
+        *[("bbc_rune_pillar", x, y, 6, "core") for x in (58, 68, 92, 102) for y in (118, 134)], *[("bbc_candelabra", x, 126, 4, "core") for x in (56, 104)], ("bbc_idol", 68, 126, 5, "core"), ("bbc_idol", 92, 126, 5, "core"),
+        ("ab_lectern", 24, 88, 3, "core"), ("bbc_candelabra", 16, 96, 4, "core"), ("bbc_candelabra", 38, 88, 4, "core"), ("bbc_summon_circle", 24, 99, 5, False),
+        # the chapel, pews and all
+        ("bbc_altar", 134, 86, 5, "core"), ("bbc_candelabra", 124, 86, 4, "core"), ("bbc_candelabra", 144, 86, 4, "core"), *[("sm_pew", x, y, 3, "core") for x in (122, 146) for y in (93, 97, 101)], ("rf_cult_banner", 118, 85, 5, "core"), ("rf_cult_banner", 151, 85, 5, "core"),
+        # the sanctum
+        ("fw_summoning_dais", 80, 97, 7, False), ("fw_fel_obelisk", 60, 88, 7, "core"), ("fw_fel_obelisk", 100, 88, 7, "core"), ("fw_fel_brazier", 60, 102, 4, "core"), ("fw_fel_brazier", 100, 102, 4, "core"), ("fw_shard_cage", 68, 85, 5, "core"), ("fw_shard_cage", 92, 85, 5, "core"),
+        # the pit, and the two doors they've got open
+        ("fw_demon_portal", 63, 38, 8, "core"), ("fw_demon_portal", 97, 38, 8, "core"), ("rf_summoning_circle", 80, 47, 6, False), ("fw_infernal_crater", 68, 50, 4, "core"), ("fw_infernal_crater", 93, 50, 4, "core"),
+        ("rf_obsidian_throne", 80, 8, 7, "core"), ("bbc_fel_brazier", 70, 9, 4, "core"), ("bbc_fel_brazier", 90, 9, 4, "core")])
+
+KIT = CaveKit("jaedenar", {NAME: PLAN})
+W, H = PLAN["size"]
+PORTAL = PLAN["door"]
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES[NAME], KIT.CHESTS[NAME], KIT.ROOM_NAMES[NAME]
 TRASH = []
-CHEST_SPOTS = [(12, 122), (148, 122), (146, 88), (12, 102), (24, 64), (138, 62), (40, 18)]
 
 
 def build_jaedenar():
-    zone = Tilemap(NAME, W, H,
-                   "The Shadow Council's hold in North Felwood: Highborne halls they made their own, "
-                   "and under them the pit where they open the way for the Legion.")
-    zone.is_cave = True
-    #: the PARENT OPEN ZONE, which is also the encounter-table key
-    zone.region = "North Felwood"
-    L = CaveLayout(zone, (PORTAL[0], PORTAL[1] - 2))
-    b = L.b
-
-    for (x0, y0, x1, y1, ch, _n) in ROOMS.values():
-        b.rect(x0, y0, x1, y1, chamfer=ch)
-    for (cx, cy, rx, ry, rot, ph, _n) in CAVERNS.values():
-        cavern(b, cx, cy, rx, ry, rot, ph)
-    for i, (pts, w0, w1) in enumerate(PATHS.values()):
-        tube(b, pts, w0, w1, ph=0.3 + i * 0.6)
-    for (xs, ys) in COLONNADES:
-        for x in xs:
-            for y in ys:
-                zone.collision_layer[y][x] = "wall"
-                zone.set_tile(x, y, "rock", "collision")
-    dress(zone, L)
-
-    px, py = PORTAL
-    zone.collision_layer[py][px] = None
-    zone.collision_layer[py - 1][px] = None
-    L.mark("portal", px, py)
-
-    fixed = []
-    for (x, y, n, _req) in BOSS_LIST:
-        if not zone.is_walkable(x, y):
-            raise AssertionError(("boss in solid rock", n, x, y))
-        L.mark("boss_marker", x, y)
-        fixed.append((x, y, n))
-    for lead, members in SISTERS_PACK.items():
-        for (x, y, n) in members:
-            if not zone.is_walkable(x, y):
-                raise AssertionError(("pack boss in solid rock", n, x, y))
-    BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = (80, 10)
-    zone.boss_positions = list(fixed)
-    zone.boss_pack = SISTERS_PACK
-
-    chests = []
-    for c in CHEST_SPOTS:
-        # a carved chamber's edge is uneven: a chest takes the nearest floor within four tiles
-        x, y = _snap(zone, [(c[0], c[1], "chest", 0)], rad=4)[0][:2]
-        L.mark("chest", x, y)
-        chests.append((x, y))
-    CHESTS[:] = chests
-
-    zone.add_subzone(NAME, 0, 0, W, H)
-    for (x0, y0, x1, y1, _ch, name) in ROOMS.values():
-        zone.add_subzone(name, x0 - 2, y0 - 2, (x1 - x0) + 4, (y1 - y0) + 4)
-    for (cx, cy, rx, ry, _r, _p, name) in CAVERNS.values():
-        zone.add_subzone(name, int(cx - rx - 2), int(cy - ry - 2), int(2 * rx + 4), int(2 * ry + 4))
-    return zone, L
-
-
-_DP = "assets/tiles/dungeon_props/"
-_FP = "assets/tiles/felwood/props/"
-#: (sprite, x, base_y, height, solid). Less is more: a few centrepieces, logical for the room.
-DRESSING = [
-    # the gate and the yard: the Council's banners over what was a Highborne court
-    (_DP + "bbc_banner.png", 70, 175, 5, "core"), (_DP + "bbc_banner.png", 90, 175, 5, "core"),
-    (_FP + "fw_fel_brazier.png", 60, 158, 4, "core"), (_FP + "fw_fel_brazier.png", 100, 158, 4, "core"),
-    (_DP + "bbc_weapon_rack.png", 40, 150, 3, False), (_DP + "rf_prison_cage.png", 120, 150, 4, "core"),
-    # the barracks and the kennels
-    (_DP + "bbc_weapon_rack.png", 14, 120, 3, False), (_DP + "bbc_tent.png", 30, 124, 5, "core"),
-    (_DP + "kennel_cage_empty.png", 128, 122, 4, "core"), (_DP + "kennel_cage_worg.png", 144, 132, 4, "core"),
-    # the Hall of Whispers
-    (_DP + "bbc_candelabra.png", 62, 128, 4, False), (_DP + "bbc_candelabra.png", 98, 128, 4, False),
-    (_DP + "bbc_rune_pillar.png", 80, 116, 5, "core"),
-    # the Black Library and the Shadow Chapel
-    (_DP + "bbc_bookshelf.png", 14, 86, 4, "core"), (_DP + "bbc_bookshelf.png", 38, 86, 4, "core"),
-    (_DP + "bbc_warlock_desk.png", 32, 98, 3, "core"),
-    (_DP + "bbc_altar.png", 134, 86, 4, "core"), (_DP + "bbc_chains.png", 122, 96, 3, False),
-    # the Summoner's Sanctum
-    (_FP + "fw_summoning_dais.png", 80, 94, 4, False),
-    (_FP + "fw_fel_obelisk.png", 62, 88, 6, "core"), (_FP + "fw_fel_obelisk.png", 98, 88, 6, "core"),
-    # the pit: fel and what came through it
-    (_FP + "fw_fel_crystals.png", 70, 72, 3, False), (_FP + "fw_fel_crystals.png", 92, 72, 3, False),
-    (_DP + "rf_prison_cage.png", 26, 54, 4, "core"), (_DP + "bbc_chains.png", 42, 60, 3, False),
-    (_FP + "fw_fel_pool.png", 138, 52, 4, False), (_FP + "fw_demon_bones.png", 120, 60, 2, False),
-    (_DP + "bbc_summon_circle.png", 80, 46, 3, False),
-    (_FP + "fw_demon_portal.png", 66, 36, 7, "core"), (_FP + "fw_demon_portal.png", 94, 36, 7, "core"),
-    (_FP + "fw_corrupted_tree.png", 20, 20, 8, "core"), (_FP + "fw_dead_ironwood.png", 42, 28, 8, "core"),
-    (_FP + "fw_fel_mushrooms.png", 34, 30, 3, False),
-    (_DP + "bbc_throne.png", 80, 8, 5, "core"),
-    (_DP + "bbc_fel_pylon.png", 66, 12, 5, "core"), (_DP + "bbc_fel_pylon.png", 94, 12, 5, "core"),
-]
-
-
-def dress(zone, L):
-    for (path, x, y, h, solid) in DRESSING:
-        if not zone.is_walkable(x, y):
-            raise AssertionError(("prop base not on the floor", path, x, y))
-        L.b.prop(path, x, y, h, solid=solid, fraction=0.4)
-
-
-def _trash():
-    """Hand-placed pulls, door to throne: each pack(...) is one pull, filled to four or five."""
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    # ---- the gate and the yard
-    pack(52, (80, 180, "Shadow Council Acolyte"), (76, 176, "Jaedenar Felguard"), (84, 176, "Shadow Council Acolyte"))
-    pack(52, (44, 160, "Jaedenar Hound Handler"), (48, 156, "Jaedenar Felhound"), (40, 156, "Jaedenar Felhound"))
-    pack(52, (116, 160, "Jaedenar Felguard"), (112, 156, "Shadow Council Acolyte"), (120, 156, "Jaedenar Imp"))
-    # ---- the barracks and the kennels (off the yard)
-    pack(53, (22, 128, "Jaedenar Felguard"), (16, 132, "Jaedenar Felguard"), (28, 132, "Shadow Council Warlock"))
-    pack(53, (136, 128, "Jaedenar Hound Handler"), (130, 132, "Jaedenar Felhound"), (142, 124, "Jaedenar Felhound"))
-    # ---- the Hall of Whispers
-    pack(53, (80, 136, "Shadow Council Warlock"), (74, 132, "Bound Voidwalker"), (86, 132, "Shadow Council Acolyte"))
-    pack(53, (64, 120, "Jaedenar Felguard"), (60, 126, "Shadow Council Warlock"))
-    pack(53, (96, 120, "Jaedenar Felguard"), (100, 126, "Shadow Council Warlock"))
-    # ---- the Black Library and the Shadow Chapel
-    pack(54, (36, 102, "Shadow Council High Warlock"), (40, 96, "Bound Voidwalker"), (30, 104, "Shadow Council Acolyte"))
-    pack(54, (126, 100, "Shadow Council High Warlock"), (132, 104, "Bound Voidwalker"), (140, 98, "Jaedenar Imp"))
-    pack(54, (140, 90, "Shadow Council Summoner"), (130, 92, "Jaedenar Felguard"))
-    # ---- the Summoner's Sanctum
-    pack(54, (80, 104, "Shadow Council Summoner"), (72, 100, "Jaedenar Imp"), (88, 100, "Jaedenar Imp"))
-    pack(54, (64, 96, "Shadow Council High Warlock"), (96, 96, "Shadow Council High Warlock"))
-    # ---- down into the pit
-    pack(54, (80, 74, "Jaedenar Doomguard"), (74, 70, "Jaedenar Felhound"), (86, 70, "Jaedenar Felhound"))
-    pack(54, (44, 60, "Bound Voidwalker"), (36, 62, "Shadow Council Summoner"), (28, 56, "Bound Voidwalker"))
-    pack(55, (116, 58, "Jaedenar Infernal"), (124, 62, "Jaedenar Imp"), (122, 50, "Jaedenar Imp"))
-    pack(55, (80, 52, "Jaedenar Doomguard"), (72, 48, "Jaedenar Felguard"), (88, 48, "Jaedenar Felguard"))
-    pack(55, (64, 42, "Jaedenar Infernal"), (96, 42, "Jaedenar Infernal"))
-    # ---- the Chained Grove
-    pack(55, (32, 32, "Jaedenar Felhound"), (26, 28, "Bound Voidwalker"), (38, 26, "Jaedenar Felhound"))
-    # ---- the Burning Throne
-    pack(55, (80, 26, "Jaedenar Doomguard"), (72, 20, "Jaedenar Doomguard"), (88, 20, "Shadow Council High Warlock"))
-    return T
-
-
-def _snap(zone, spots, rad=5):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = None
-        for dy in range(-rad, rad + 1):
-            for dx in range(-rad, rad + 1):
-                nx, ny = x + dx, y + dy
-                if 0 <= nx < zone.width and 0 <= ny < zone.height and zone.is_walkable(nx, ny):
-                    d = dx * dx + dy * dy
-                    if best is None or d < best[0]:
-                        best = (d, nx, ny)
-        if best is None:
-            raise AssertionError(("trash with no walkable tile within reach", m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
-
-
-def build_jaedenar_baked():
-    """The map for the baker to paint from (no register_baked: the art doesn't exist yet)."""
-    return build_jaedenar()
+    zone, b = KIT.build(NAME)
+    zone.boss_pack = {k: list(v) for k, v in SISTERS_PACK.items()}
+    return zone, b
 
 
 def generate_jaedenar():
-    zone, L = build_jaedenar()
-    from world.dungeon_packs import attach_packs
-    avoid = [PORTAL] + [tuple(b[:2]) for b in zone.boss_positions]
-    packs = attach_packs(zone, [_snap(zone, p) for p in _trash()], avoid=avoid)
-    TRASH[:] = [m for p in packs for m in p]
-    register_baked(zone, BAKED)
+    zone = KIT.generate(NAME)
+    zone.boss_pack = {k: list(v) for k, v in SISTERS_PACK.items()}
+    TRASH[:] = list(zone.trash_spawns)
     return zone
 
 
+def _trash():
+    """The packs as (x, y, creature, level), for tools/build_isle_dungeon_kits.py."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLAN["packs"]]
+
+
 if __name__ == "__main__":
-    z, L = build_jaedenar()
-    seen = L._reach()
-    crit = [c for c in L.critical if c not in seen]
-    print(z.name, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| reachable", len(seen),
-          "| critical unreachable", crit, "| skipped props", L.skipped)
+    z = generate_jaedenar()
+    print(z.name, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", KIT.E.SKIPPED)
