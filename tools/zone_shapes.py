@@ -563,3 +563,13 @@ def tex_dir(M, base):
         if f.is_file():
             (tmp / f.name).symlink_to(f.resolve())
     return tmp
+
+
+def carve(zone, land, base):
+    """Open every tile of a rock-filled map whose middle is on the land (for the few towns built straight onto a Tilemap)."""
+    ys, xs = np.mgrid[0:zone.height, 0:zone.width]
+    on = land(xs + 0.5, ys + 0.5) > 0
+    for y, x in zip(*np.nonzero(on)):
+        if 0 < x < zone.width - 1 and 0 < y < zone.height - 1:
+            zone.collision_layer[int(y)][int(x)] = None
+            zone.set_tile(int(x), int(y), base, "base")
