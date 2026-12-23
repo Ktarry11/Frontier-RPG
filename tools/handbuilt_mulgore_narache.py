@@ -25,11 +25,15 @@ Mulgore's (MG1, MG2) with the new MN1 tiles only where the place is its own: the
 HARD CONTRACTS (world/portal_manager.py)
   portals  The Quillboar Ground's Narache Road (4,118) <-> (196,140); the survivors' cave (66,166); the bridge's tip
            (100,18) <-> the Bloodhoof Approach (80,126), open after mq3_across
+
+THE STITCHES (redrawn 23 Dec 2026). What you'd tell a friend: somebody's sewn the ground shut. There's a wound across Narache from one side to the other, and it's been stitched, with stitches of
+bone as long as a cart, and it's good neat work. It's holding. You can see it pull a little when it breathes.
 """
 import math
 
 import numpy as np
 
+from tools.zone_shapes import Shapes, dress_module
 from tools import ashenvale_engine as E
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402
 
@@ -159,6 +163,15 @@ class NaracheSpec(E.Spec):
         return kind
 
 
+S = Shapes(W, H, 605)
+_W = [(18, 64), (46, 60), (74, 68), (98, 92), (122, 112), (150, 116), (184, 138)]
+WOUND = S.stroke(_W, [0.8, 3.4, 5.2, 6.4, 5.4, 3.8, 0.8], 0.6, seed=1)
+_run = [(_W[k][0] + (_W[k + 1][0] - _W[k][0]) * t, _W[k][1] + (_W[k + 1][1] - _W[k][1]) * t, math.atan2(_W[k + 1][1] - _W[k][1], _W[k + 1][0] - _W[k][0])) for k in range(6) for t in (0.18, 0.52, 0.86)]
+STITCHES = S.many([S.stroke([(x - 7.5 * math.sin(a + 0.25), y + 7.5 * math.cos(a + 0.25)), (x + 7.5 * math.sin(a + 0.25), y - 7.5 * math.cos(a + 0.25))], 1.3, 0.2, smooth=False, seed=2 + i % 6) for i, (x, y, a) in enumerate(_run)])
+HOLES = S.many([S.ell(x + q * 7.5 * math.sin(a + 0.25), y - q * 7.5 * math.cos(a + 0.25), 1.5, 1.3, 0, 0.2, seed=3 + i % 5) for i, (x, y, a) in enumerate(_run) for q in (-1, 1)])
+_KEEP = S.many([S.ell(100, 24, 14, 14)])
+
+
 SPEC = NaracheSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=gorge,
                    mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
                    rim={}, rock_rim={"south": 9, "west": 8, "east": 6}, gaps=GAPS, fords=FORDS)
@@ -223,6 +236,18 @@ SUBZONES = [   # (table_key, x, y, w, h, display_name) - later registrations win
     ("The Hook Orchard", 138, 36, 40, 32, None),
     ("The Spawning Pits", 122, 72, 64, 58, None),
 ]
+
+
+SPEC.rock = SPEC.chasm = None
+_own_land = elevation
+dress_module(globals(), SPEC, rock_h=0.0, sunk=[(WOUND, 1.7), (WOUND.grow(4.0) - WOUND, -0.6), (STITCHES, -1.0), (HOLES, 1.0)], ground=[("raw", ("mulgore/ground/na_pit_membrane.png", 0.95), WOUND, 4.6, 0.7), ("sore", ("mulgore/ground/na_pit_membrane.png", 0.62, 0.8), WOUND.grow(3.2) - WOUND, 1.5, 2.0), ("hole", ("deadwind/ground/dw_root_soil.png", 0.35), HOLES, 5.0, 0.2, True),
+             ("bone", ("azshara/ground/az_wet_marble.png", 1.0, 0.35, (1.12, 1.02, 0.84)), STITCHES, 6.0, 0.2, True)])
+_drawn = elevation                                        # noqa: F821
+
+
+def elevation(gx, gy):                                    # noqa: F811
+    """The zone's own land with the drawing pressed into it."""
+    return _own_land(gx, gy) + _drawn(gx, gy)
 
 
 def build_layout():
