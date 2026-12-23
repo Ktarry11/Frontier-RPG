@@ -1,27 +1,28 @@
 """
-Hand-built North Western Plaguelands (180x140), level 53-56. docs/plaguelands_design.md.
+Hand-built North Western Plaguelands (180x140), level 53-56. docs/plaguelands_design.md, redrawn 22 Dec 2026 (docs/zone_rebuild.md).
 
-The top half of WoW's Western Plaguelands, read north-up: the Scarlet Crusade's country. Hearthglen sits on its hill
-at the top of the map behind its walls (the new dungeon, its own map), the Crusade works Northridge for timber, the
-fourth cauldron poisons Gahrron's Withering, and the Thondroril runs down the east side to the Eastern Plaguelands.
-
-Structure (tile coords, y down):
+THREE LINES OF TRENCHES. The Scarlet Crusade has dug in on Hearthglen's hill and the Scourge has dug in facing it, and the two lines have
+been looking at each other across the same dead field for so long that nobody mans the one in the middle any more. You come in at the
+bottom behind the Scourge's line and walk up through all three to the hill.
 
     South gate ......... (96,137): back to South WPL
-    The Pale Watch ..... the Order of the Pale Flame's walled town, its gate off the road at (80,112). The town is its
-                         own map (tools/handbuilt_pale_watch.py; Kyle, 16 Nov 2026: "when a town is made it's always
-                         a seperate map")
-    Northridge ......... the Scarlet lumber camp in the west (40,60)
-    Gahrron's Withering  the fourth cauldron, east of centre (128,82)
-    Hearthglen Fields .. Scarlet patrols and pyres on the slope below the walls (100,34)
+    The Pale Watch ..... the Order of the Pale Flame's walled town, its gate off the road at (80,112), behind the first line. The town is
+                         its own map (tools/handbuilt_pale_watch.py; Kyle, 16 Nov 2026: "when a town is made it's always a seperate map")
+    The first line ..... the Scourge's, bone and black mud, about y 98
+    The middle line .... nobody's, half fallen in, about y 72
+    Gahrron's Withering  the fourth cauldron (128,82), a farm between two lines
+    The third line ..... the Crusade's, sandbags and banners, about y 50
+    Northridge ......... the Scarlet lumber camp (40,60): the whole wood's been cut to hold the trenches up, and it's stumps now
+    Hearthglen Fields .. the slope below the walls (100,34), cut into steps by the Crusade's earthworks
     Hearthglen ......... the gate at the top (100,6): the dungeon, its own map
-    The Thondroril ..... the river on the east side; the crossing (176,70) leads to West EPL
+    The Thondroril ..... the river down the east side; the ford (165,71), and the way to West EPL (176,70)
 
-LATER PORTALS (their ground is cut; they go live with their maps): Hearthglen (100,6), West EPL (176,70).
+The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/plaguelands/baked_wpl_north"
@@ -39,58 +40,78 @@ ARRIVALS = [(96, 133), (172, 70), (146, 26), (83, 112), (100, 8)]
 LATER_PORTALS = {}
 START = (96, 128)
 
+S = Shapes(W, H, seed=53)
+
+
+def _zigzag(x0, x1, y, step, amp, lean=0.0):
+    """The way a trench is really dug, so nobody can shoot along it."""
+    out, k, x = [], 0, x0
+    while x <= x1:
+        out.append((x, y + (amp if k % 2 else -amp) + lean * (x - x0)))
+        out.append((x + step * 0.62, y + (amp if k % 2 else -amp) + lean * (x - x0)))
+        x, k = x + step, k + 1
+    return out
+
+
+FIRST = S.stroke(_zigzag(10, 152, 99, 13, 2.6, -0.03), 4.2, rough=0.5, smooth=False, seed=1)
+MIDDLE = S.stroke(_zigzag(16, 116, 74, 12, 2.4, -0.02), 3.8, rough=1.0, smooth=False, seed=2)
+THIRD = S.stroke(_zigzag(14, 154, 50, 13, 2.6, -0.02), 4.2, rough=0.4, smooth=False, seed=3)
+SAPS = S.many([S.stroke(p, 3.0, rough=0.4, smooth=False, seed=4 + i) for i, p in enumerate([       # the little ones that join them up
+    [(30, 97), (34, 91), (30, 86), (35, 80)], [(118, 94), (114, 89), (117, 84)], [(64, 48), (68, 54), (63, 60)], [(112, 51), (116, 57), (111, 62)],
+    [(140, 47), (144, 41), (139, 36)], [(68, 96), (64, 90), (69, 85)]])])
+#: planks over them, wherever a road goes and a few places besides
+PLANKS = S.many([S.stroke(q, 5.6, smooth=False) for q in [
+    [(92, 90), (91, 108)], [(94, 68), (92, 82)], [(100, 42), (98, 58)], [(56, 91), (57, 107)], [(130, 88), (131, 104)], [(22, 92), (22, 106)],
+    [(50, 66), (52, 82)], [(66, 40), (76, 58)], [(128, 40), (128, 56)], [(36, 42), (32, 58)], [(24, 68), (24, 82)], [(150, 40), (152, 56)],
+    [(148, 88), (156, 100)], [(74, 68), (76, 82)], [(112, 90), (108, 102)], [(108, 44), (110, 56)]]])
+RIVER = S.stroke([(160, -12), (164, 14), (158, 36), (163, 56), (165, 72), (161, 92), (167, 112), (163, 128), (168, 154)],
+                 (14, 13, 15, 13, 12, 14, 13, 15, 16), rough=1.6, seed=12)
+LAND = S.poly([(8, 150), (6, 116), (10, 92), (5, 70), (10, 44), (18, 22), (34, 14), (52, 18), (66, 8), (88, 8), (92, -4), (108, -4), (112, 8),
+               (134, 8), (150, 14), (158, -10), (200, -10), (200, 150)], rough=2.2, seed=13)
+SHORE = S.poly([(172, -10), (178, 20), (172, 44), (174, 58), (200, 60), (200, 84), (172, 84), (176, 104), (171, 124), (180, 150), (200, 150), (200, -10)], 2, seed=14)
+SOUTH = S.poly([(-10, 126), (40, 124), (66, 130), (84, 134), (86, 160), (-10, 160)], 2, seed=15) + S.poly([(108, 134), (130, 126), (152, 130), (156, 160), (106, 160)], 2, seed=16)
+#: the Crusade's earthworks: two banks round the hill, with gaps where the road and the patrols go
+BANK_A = S.ring(100, 4, 23, 2.6, 0.5, seed=17, squash=0.88)
+BANK_B = S.ring(100, 4, 40, 2.8, 0.6, seed=18, squash=0.86)
+BANKS = (BANK_A + BANK_B) - S.many([S.stroke([(100, 0), (100, 60)], 11, smooth=False), S.stroke([(100, 4), (70, 34)], 7, smooth=False),
+                                    S.stroke([(100, 4), (132, 34)], 7, smooth=False), S.rect(40, -30, 160, 8)])
+
 ROADS = {
-    # the King's Road north to Hearthglen
-    "kings":      ([(96, 138), (96, 124), (92, 110), (90, 94), (94, 76), (98, 60), (100, 44), (100, 26), (100, 14),
-                    (100, 5)], 3.4),
-    # west to Northridge
-    "northridge": ([(92, 98), (76, 90), (60, 78), (46, 66), (40, 60)], 2.8),
+    # the King's Road north to Hearthglen, over all three lines
+    "kings":      ([(96, 138), (96, 124), (92, 110), (91, 98), (94, 84), (93, 74), (98, 60), (99, 50), (100, 36), (100, 20), (100, 5)], 3.4),
+    # west to Northridge, along behind the middle line
+    "northridge": ([(94, 64), (80, 62), (64, 64), (50, 61), (40, 60)], 2.8),
     # east to Gahrron's and on to the river crossing
-    "gahrron":    ([(94, 80), (110, 82), (126, 82)], 2.6),
+    "gahrron":    ([(94, 84), (110, 80), (126, 82)], 2.6),
     # the spur to the Pale Watch's gate
     "pale_watch": ([(92, 112), (86, 112), (80, 112)], 2.8),
-    "crossing":   ([(126, 82), (142, 78), (160, 72), (176, 70)], 2.8),
+    "crossing":   ([(126, 82), (142, 78), (158, 72), (176, 70)], 2.8),
+    "cave":       ([(100, 44), (122, 44), (138, 34), (146, 28)], 2.2),
 }
-
-RIVERS = [   # the Thondroril, out of the north down the east side
-    ([(164, 0), (166, 24), (162, 48), (166, 70), (164, 96), (168, 120), (166, 140)], 3.6, 1.6),
-]
-FORDS = [(165, 71, 7)]
-
-LAKES = {"ponds": [(60, 110, 5, 3.5, 0, 0.7), (140, 30, 4, 3, 0, 1.9)]}
-DEEP_SHRINK = {"ponds": 1.8}
-
-MESAS = [
-    (70, 30, 7, 6, 10), (130, 50, 6, 8, 0), (24, 100, 6, 7, 0), (120, 118, 5, 5, 0), (56, 40, 4, 5, 0),
-    (144, 104, 4, 6, 0),
-]
-RIDGES = [
-    ([(76, 20), (86, 14), (90, 22)], 2.4),        # the shoulder of Hearthglen's hill, west
-    ([(112, 22), (120, 14), (128, 20)], 2.4),     # ... and east
-]
-WOODS = [
-    (28, 30, 10, 9, 0, 1.1), (54, 120, 8, 6, 0, 0.3), (150, 124, 8, 7, 0, 2.2), (136, 98, 5, 6, 0, 1.4),
-    (20, 76, 6, 9, 0, 0.6), (112, 64, 5, 6, 0, 2.6),
-]
-BELTS = []
-CLEARINGS = [
-    (96, 132, 9, 6),            # the south gate
-    (92, 112, 10, 7),           # the Pale Watch
-    (40, 60, 15, 12),           # Northridge
-    (128, 82, 13, 10),          # Gahrron's Withering
-    (100, 34, 18, 12),          # Hearthglen Fields
-    (100, 10, 10, 7),           # Hearthglen's gate
-    (168, 70, 9, 7),            # the crossing
-]
-GAPS = [
-    ("ell", 96, 137, 8, 6), ("ell", 100, 6, 9, 6), ("ell", 176, 70, 7, 6),
-    ("ell", 92, 112, 8, 6), ("ell", 82, 112, 5, 4), ("ell", 40, 60, 12, 9), ("ell", 128, 82, 10, 8), ("ell", 100, 34, 15, 10),
-]
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"north": 4, "south": 4}, rock_rim={"west": 7, "east": 4}, gaps=GAPS, fords=FORDS,
-              thicket=(0.78, 9.0, 0.4))
+FORDS = [(165, 71, 9)]
+CLEARINGS = [(96, 132, 9, 6), (92, 112, 10, 7), (40, 60, 15, 12), (128, 82, 13, 10), (100, 34, 18, 12), (100, 10, 10, 7), (168, 70, 9, 7)]
+GAPS = [("ell", 96, 137, 8, 6), ("ell", 100, 6, 9, 6), ("ell", 176, 70, 7, 6), ("ell", 92, 112, 8, 6), ("ell", 82, 112, 5, 4), ("ell", 146, 30, 5, 4)]
+WOOD = S.many([S.poly([(12, 40), (22, 30), (34, 32), (30, 44), (16, 48)], 1.6, seed=20), S.poly([(44, 34), (58, 30), (56, 40), (46, 42)], 1.4, seed=21),
+               S.poly([(30, 114), (46, 110), (52, 120), (36, 124)], 1.6, seed=22), S.poly([(132, 110), (148, 108), (150, 122), (134, 122)], 1.6, seed=23),
+               S.poly([(142, 58), (152, 56), (150, 66), (143, 66)], 1.0, seed=24)])
+SPEC = ZoneSpec(NAME, W, H, ROADS, clearings=CLEARINGS, gaps=GAPS, fords=FORDS, rock=S.outside(LAND) + SHORE + SOUTH + BANKS,
+                chasm=FIRST + MIDDLE + THIRD + SAPS, bridges=PLANKS, water=RIVER, water_deep=1.8, wood=WOOD)
+_rnd = np.random.default_rng(53)
+#: shell holes, thickest between the lines
+CRATERS = [S.ell(float(x), float(y), float(r), float(r) * 0.8, 0, 0.5, seed=30 + i) for i, (x, y, r) in enumerate(
+    [(_rnd.uniform(16, 150), _rnd.choice([_rnd.uniform(56, 69), _rnd.uniform(79, 93), _rnd.uniform(79, 93)]), _rnd.uniform(1.4, 3.4)) for _ in range(46)])
+    if abs(x - 96) > 5 and not (118 < x < 140 and 74 < y < 92) and not (90 < x < 102 and 60 < y < 70)]
+HOLES = S.many(CRATERS)
+NOMANS = S.poly([(8, 53), (158, 48), (158, 96), (8, 101)], 3, seed=80)
+STUMPS = S.ell(38, 60, 26, 18, 0, 3, seed=81)
+HILL = S.ell(100, 4, 44, 38, 0, 1, seed=82)
+dress_module(globals(), SPEC, sunk=[(HILL, -1.2), (S.ell(100, 4, 25, 21, 0, 0.6, seed=83), -1.2), (HOLES, 1.6)], chasm_d=4.0, dark=0.96, deep_col=(9, 7, 6),
+             ground=[("nomans", "plaguelands/ground/pl_corpse_pit.png", NOMANS, 0.98, 6.0),
+                     ("hole", "plaguelands/ground/pl_blight_mud.png", HOLES, 1.3, 1.0),
+                     ("spoil", "plaguelands/ground/pl_farm_earth.png", (FIRST + MIDDLE + THIRD + SAPS).grow(1.9), 1.3, 1.2),
+                     ("chips", "plaguelands/ground/pl_plaguewood_floor.png", STUMPS, 0.98, 5.0),
+                     ("green", "plaguelands/ground/pl_wpl_grass.png", HILL, 0.95, 4.0)],
+             glows=[(S.ell(128, 84, 3, 2), (150, 235, 60), 10.0, 0.22)])
 
 NPC_POSITIONS = {}            # the Pale Watch's people live in its own map now (tools/handbuilt_pale_watch.py)
 
@@ -125,11 +146,16 @@ TREES = {   # Kyle's dead oaks lead; Northridge keeps its tall pines (it's a lum
     "woods": [(EK + "ek_pine_trio.png", 9), (PL + "pl_dead_oak.png", 9), (PL + "pl_blight_pine.png", 9)],
 }
 
-BLUEBELL_PATCHES = [(40, 60, 10, 7), (100, 36, 14, 8)]          # cut timber and trampled fields
+BLUEBELL_PATCHES = []          # cut timber and trampled fields
 CORRUPT_PATCHES = [(128, 84, 7, 5)]                               # the cauldron's blight
-BURNED_PATCHES = [(100, 30, 6, 4), (40, 58, 6, 4)]                # the pyres and the burned stumps
+BURNED_PATCHES = [(92, 44, 3, 2), (110, 44, 3, 2)]                # the pyres and the burned stumps
 PAVED_PATCHES = [(100, 12, 7, 4), (92, 112, 5, 4)]
-GRADE = (1.0, 1.05)        # (saturation, value): Kyle's ground sheet is lit already; a touch of lift
+GRADE = (1.05, 1.14)        # (saturation, value): Kyle's ground sheet is lit already; a touch of lift
+
+
+STP = "assets/tiles/stonetalon/props/"
+ASP = "assets/tiles/aspen/props/"
+SB = "assets/buildings/"
 
 
 def build_layout():
@@ -148,6 +174,8 @@ def build_layout():
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
+    ys, xs = np.mgrid[0:H, 0:W]                                           # Northridge has cut every tree it had
+    L.free_mask &= STUMPS(xs + 0.5, ys + 0.5) < 0
     E.scatter_trees(L, TREES, seed=6201, spacing=7.6, scale=1.0)
     sprinkle(L)
     E.seal_unreachable(L, START)
@@ -175,7 +203,7 @@ def sprinkle(L):
     L.clutter = n
 
 
-CHEST_SPOTS = [(30, 50), (52, 70), (118, 76), (140, 88), (84, 30), (116, 36), (70, 110), (140, 116), (26, 120),
+CHEST_SPOTS = [(30, 50), (52, 70), (118, 76), (140, 88), (84, 30), (116, 36), (70, 110), (122, 120), (26, 120),
                (150, 60)]
 
 
@@ -204,6 +232,10 @@ def dress(L):
     P("ek_scarlet_banner", 44, 52, 5)
     P("ek_scarlet_crates", 42, 66, 3)
     P("ek_farm_cart", 34, 68, 3)
+    for (n, x, y, h) in (("st_logged_stump", 20, 58, 4), ("st_logged_stump", 26, 68, 3), ("asp_stump_burned", 46, 72, 3), ("st_logged_stump", 58, 66, 4),
+                         ("st_logged_stump", 24, 54, 3), ("st_logged_stump", 58, 57, 3), ("asp_stump_burned", 18, 66, 3), ("st_logged_stump", 40, 70, 3),
+                         ("st_log_deck", 28, 60, 4), ("st_log_deck", 48, 64, 4), ("st_log_sled", 56, 62, 4), ("st_logged_stump", 52, 72, 4)):
+        L.prop(n, x, y, h, path_dir=(ASP if n.startswith("asp") else STP))
 
     # ---- Gahrron's Withering: the fourth cauldron
     BQ("pl_farmhouse_burned", 122, 76, 7)
@@ -225,6 +257,23 @@ def dress(L):
 
     # ---- Hearthglen's gate (the dungeon is its own map)
     B("hearthglen_gatehouse", 100, 14, 9, road_ok=True, nudge=0)
+
+    # ---- what's stood along the lines: bone for the Scourge, sandbags for the Crusade, and nobody's in the middle
+    for (x, y) in [(28, 105), (44, 104), (70, 104), (108, 103), (124, 102), (142, 101)]:
+        Q("pl_bone_barricade", x, y, 4)
+    for (x, y) in [(38, 106), (76, 106), (116, 105)]:
+        Q("pl_scourge_banner", x, y, 5)
+    Q("pl_meat_wagon", 60, 110, 4)
+    Q("pl_corpse_sacks", 48, 110, 3)
+    for (x, y) in [(24, 45), (46, 45), (58, 44), (84, 44), (118, 43), (134, 42), (148, 42)]:
+        L.prop("mw_sandbag_wall", x, y, 3, path_dir=SB)
+    for (x, y) in [(52, 46), (90, 46), (122, 40)]:
+        P("ek_scarlet_banner", x, y, 5)
+    for (x, y) in [(66, 86), (84, 68), (42, 82), (110, 68), (142, 90), (28, 88)]:
+        Q("pl_dead_oak", x, y, 6)
+    Q("pl_ruin_wall", 74, 90, 5)
+    Q("pl_skull_pile", 104, 92, 3, solid=False)
+    Q("pl_ghoul_pit", 46, 90, 3, solid=False)
 
     # ---- the crossing
     P("ek_signpost", 158, 66, 4)
