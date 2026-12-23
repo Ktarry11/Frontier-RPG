@@ -28,11 +28,17 @@ the sea closes the south.
 HARD CONTRACTS (world/portal_manager.py): portal (48,1) <-> Western Hillsbrad (94,127). Arrivals land two tiles
 north of the destination tile: you come in at (48,8) under the gatehouse and go out at (94,125) on the trunk road.
 NPC ids are the hbw_ss_* people already in data/npcs/*.json; tools/sync_hillsbrad_npcs.py moves them here.
+
+THE COD (redrawn 23 Dec 2026). What you'd tell a friend: there's a cod on the hill above the harbour, seventy paces nose to tail, and it's made of shells. Every boat that comes home throws its shells on it.
+On a clear night you can see it from Fenris Isle, and that's how they get in.
 """
 import sys
 
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, kit_zone
 from tools import town_kit as K
 from tools import tirisfal_kit as T
 from tools.tirisfal_kit import wob
@@ -147,6 +153,14 @@ PAINT = {
     "forest": [(8, 12, 7, 6, 0.7), (88, 14, 7, 6, 0.7)],
 }
 COBBLE = [(48, 31, 8, 5.5, 0.95), (48, 51, 7, 2.6, 0.85)]
+
+# ---- the cod, in shells
+S = Shapes(W, H, 602)
+_top, _bot = [(15, 29), (22, 22), (34, 16.5), (48, 15.5), (60, 19), (70, 24.5)], [(70, 29.5), (60, 35), (48, 39.5), (34, 39), (22, 35), (15, 31)]
+FISH = S.poly(_top + [(77, 20), (86, 12), (83, 27), (86, 42), (77, 34)] + _bot, 0.35, smooth=False, seed=1) + S.poly([(38, 16.5), (45, 8), (54, 11), (57, 18)], 0.3, seed=2) + S.poly([(40, 38.5), (46, 46), (53, 44), (54, 37)], 0.3, seed=3)
+MARKS = S.many([S.ell(22.5, 27, 1.7, 1.6, 0, 0.1, seed=4), S.stroke([(30, 19), (33, 28), (30, 37)], 0.9, 0.1, seed=5)] + [S.stroke([(x, y - 3), (x + 2.6, y), (x, y + 3)], 0.7, 0.1, seed=6 + i % 5) for i, (x, y) in enumerate(((40, 23), (40, 32), (47, 27.5), (54, 23.5), (54, 32), (61, 27.5)))])
+kit_zone(globals(), sunk=[(FISH, -0.6)], ground=[("shell", ("feralas/ground/fe_beach_sand.png", 1.22, 0.45), FISH - MARKS, 4.4, 0.4, True)])
+
 
 # ---- NPC spots ------------------------------------------------------------------------------------------------------
 #: The nine hbw_ss_* people (tools/hillsbrad_npc_roster.py), moved in off Western Hillsbrad's coast.
