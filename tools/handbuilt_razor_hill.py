@@ -13,6 +13,10 @@ HARD CONTRACTS
   portal   (30,55) -> Durotar (65,108)   (world/portal_manager.py)
   NPC ids  are referenced by data/quests/razor_hill.json - positions below are
            written back to data/npcs/*.json by tools/sync_razor_hill_npcs.py
+
+THE CUT (redrawn 23 Dec 2026). What you'd tell a friend: that's not just a name. Something cut the hill in half with one stroke, dead straight, and
+the south half's slid down a foot. You can put your eye to it where it goes out through the cliff on either side and see right to the horizon.
+The orcs measured it, because somebody has to have been holding the razor.
 """
 import math
 import os
@@ -20,6 +24,7 @@ import os
 import numpy as np
 from PIL import Image
 
+from tools.zone_shapes import Shapes, kit_zone
 from world.tilemap import Tilemap
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -81,7 +86,18 @@ def cliff_field(gx, gy):
 
 
 def fields(gx, gy):
-    return dict(cliff=cliff_field(gx, gy))
+    n = np.full(np.shape(gx), -9.0)
+    return dict(cliff=cliff_field(gx, gy), shallow=n, deep=n)
+
+
+# ---- the cut: one straight stroke through the hill and the rock on both sides of it
+S = Shapes(W, H, 404)
+_a, _b = (-12, 9.5), (72, 47.5)
+CUT = S.stroke([_a, _b], 1.5, 0.12, smooth=False, seed=1)
+SLOTS = S.stroke([_a, _b], 5.0, 0.2, smooth=False, seed=2) & S.rect(2.5, 2.5, W - 2.5, H - 2.5)
+LOW = S.poly([_a, _b, (72, 80), (-12, 80)], 0.0)                                             # the half that's dropped
+kit_zone(globals(), cut=SLOTS, sunk=[(LOW, 1.5), (CUT, 0.9)],
+         ground=[("glass", ("stonetalon/materials/st_obsidian.png", 0.9, 0.8), CUT, 6.0, 0.15, True), ("fresh", ("mulgore/ground/na_mesa_clay.png", 1.12, 1.0), CUT.grow(1.3) - CUT, 3.6, 0.5, True)])
 
 
 _ASPECT = {}
