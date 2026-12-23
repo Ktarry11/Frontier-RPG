@@ -64,6 +64,11 @@ def pins(name, links=None, zone=None):
     for r in _load("data/npcs/recruits.json")["recruits"]:
         if r.get("zone") == name:
             out.append(("recruit", r["x"], r["y"], 1, r["name"]))
+    kept = {s.get("vendor") for s in _load("data/world/secrets.json")["secrets"]}
+    vs = _load("data/npcs/vendors.json")
+    for v in (vs["vendors"] if isinstance(vs, dict) else vs):          # a seller who isn't anybody's secret stands where the data says
+        if v.get("zone") in me and v.get("x") is not None and (v.get("vendor_id") or v.get("id")) not in kept:
+            out.append(("seller", v["x"], v["y"], 1, v.get("name", "")))
     for p in _load("data/creatures/spawn_points.json").get(name, []) or []:
         if isinstance(p, dict) and "x" in p:
             out.append(("spawn", p["x"], p["y"], 0, p.get("creature", "")))

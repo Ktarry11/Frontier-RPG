@@ -18,7 +18,8 @@ The bar is in `docs/place_standard.md`, "Zones, subzones and towns".
   (`tools/barrens_hides.py`, `tools/durotar_tally.py`), so nothing about where you can walk changed there.
 - **`dress_module` goes after the zone's own ground** (`extra_scores`, `EXTRA_MATERIALS`), or the zone's own ground is painted over it.
 - **Shapes are worked out when something asks for them**, so what's only painted costs the game nothing.
-- **A pattern has to vary**: different sizes, thick in one place and gone in another. All one size and one distance apart is wallpaper.
+- **A pattern has to vary**: different sizes, thick in one place and gone in another. All one size and one distance apart is wallpaper. And it gets a third of the map
+  at most (`docs/place_standard.md`).
 - **Tall trees hide what's on the ground.** `thin(...)` keeps them off a shape; give it the trees' height.
 
 ## Done
@@ -74,9 +75,9 @@ The bar is in `docs/place_standard.md`, "Zones, subzones and towns".
 | **The Drowned Dunes** | Seventeen rows of dunes, all still walking. There are sixteen in the song |
 | **The Lakkari Basin** | The tar pits met. It's one black lake now, and you cross it on the ribs of what didn't make it |
 | **The Terror Run** | The whole plain's nests, fifty of them, mud bowls as big as a house and every one a body length from the next |
-| **Central Barrens** | It's a leopard. Bare round spots in the gold grass as far as you can see |
-| **Northern Barrens** | It's a tiger. Dark bands of bush that wander right across the country side by side and never touch |
-| **Southern Barrens** | It's a giraffe. Brown plates of dried mud with pale dust between them, and the Rift like a scar in it |
+| **Central Barrens** | Something with a leopard's hide is lying down under the grass, and in two places it shows through |
+| **Northern Barrens** | Dark bands of bush that wander along side by side and never touch, like a tiger's lying under the grass and its flank shows |
+| **Southern Barrens** | Brown plates of dried mud with pale dust between them, a giraffe's hide, with the Rift like a scar in it |
 | **Western Tirisfal** | You come out of Deathknell and it's open graves in rows, all the way to Brill, and nobody in any of them |
 | **Eastern Tirisfal** | Mushroom rings sixty paces across, glowing, all pushing into each other, and dead ground everywhere they've already been |
 | **Amberleaf Glade** | The island's a maple leaf, veins and all. Some of the people who wash up on it burst out laughing and won't say why |
