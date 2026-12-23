@@ -100,12 +100,23 @@ The bar is in `docs/place_standard.md`, "Zones, subzones and towns".
 | **Talrendis Landing** | The elves rake the leaves into a phoenix every morning, and every night the wind takes it to pieces |
 | **Everlook** | Something lay down in the snow and made an angel, a hundred paces from hand to hand |
 | **Menethil Harbor** | The town's inside a ship lying on her back. The keel's the main street and her ribs go off it in pairs |
+| **Tidelight** | The whole town's in the bottom half of a scallop, and the ribs are its streets |
+| **Lastglow** | It's built on an anglerfish. That's its eye by the west side, and it's the last light there is |
+| **The White Reef** | One coral, as big as the map, and it's bleached at every tip |
+| **The Bakunawa's Cradle** | It's what's left of a moon, and you can count the teeth along the inside |
+| **Ryugu's Ruin** | The palace was on a turtle's back. The palace is gone and the turtle hasn't noticed |
+| **The Taniwha's Deep** | It's a fish hook, bound with cord at the shank, and you'd not want to meet what it was for |
+| **The Challenger Deep** | The deepest place in the sea is the shape of a keyhole |
+| **Spearhold** | The bough's been cut to a point, barbs and all, and it's aimed at the ground |
+| **Dawnrest** | There's a great tree's shadow lying across the village, and there isn't a tree |
+| **Narache** | Somebody's sewn the ground shut, with stitches of bone as long as a cart |
+| **The Quillboar Ground** | Two tusks sixty paces long are coming up out of the ground, and the boar would be underneath |
+| **Brill** | The town's inside a coffin. The fence is its sides and they've left the lid off |
+| **Southshore** | The fishermen laid a cod in crushed shell right through the middle of town, eighty paces nose to tail |
+| **Fourth Peg** | They drove the peg in and the desert broke, seven ways out to the walls, so they built on the pieces and laid planks across |
+| **Onyxhollow** | The town's in the floor of a great stone dwarf's face, and his eyes are lit |
+| **Scarlet Monastery Grounds** | The Cathedral's window lies across the grass in colours, and there's somebody in it who isn't in the window |
 
 ## Next
-Every open zone on the ground has been round, and Orgrimmar. On 23 Dec 2026 every other town and subzone was laid side by side and looked at.
-Most have a shape of their own. These don't yet: an oval, a square, or the same crossroads as the one next door. One commit each, struck off as they're done.
-
-- Brill, the Scarlet Monastery grounds, Southshore, Narache, the Quillboar Ground, Dawnrest, the Fourth Peg, Onyxhollow, Spearhold
-- **The sea, seven round maps too much alike:** Tidelight, Lastglow, the White Reef, the Bakunawa's Cradle, Ryugu's Ruin, the Taniwha's Deep, the Challenger Deep
-
-After those, the smaller caves in `docs/cave_rebuild.md`.
+Nothing. Every open zone, Orgrimmar, and every town, subzone and sea map that was plain has been round (23 Dec 2026). A new place is drawn to
+`docs/place_standard.md` from the start. After this come the smaller caves in `docs/cave_rebuild.md`.
