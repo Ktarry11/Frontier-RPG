@@ -83,6 +83,7 @@ The bar is in `docs/place_standard.md`, "Zones, subzones and towns".
 | **Amberleaf Glade** | The island's a maple leaf, veins and all. Some of the people who wash up on it burst out laughing and won't say why |
 | **Duskfall Woods** | There's a line down through the woods. It's a red afternoon on one side and it's always night on the other |
 | **Durotar** | Someone's been cutting a tally in the clay since the day of the Integration, four and one across, and it's got as far as the sea |
+| **Orgrimmar** | It's built in the dent. Thrall hit the cliff once with the Doomhammer to make room, the market's in the print of its head, and every crack that ran out from it is a valley with people in it |
 
 ## Next
 Every open zone on the ground has been round. The sky, the sea and the World Tree already had shapes of their own, and so did Thousand
