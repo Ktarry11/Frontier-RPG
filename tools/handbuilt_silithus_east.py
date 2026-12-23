@@ -2,6 +2,11 @@
 Hand-built The Salt Road (200x170), levels 55-57: the first of Silithus's three outside maps (docs/silithus_brief.md).
 Down out of Un'Goro's pass and into the desert, along the road the caravans have worn since they came through.
 
+THE WHITE (redrawn 23 Dec 2026). There was a sea here. It came through with the piece of desert, it was gone by the end of
+the week, and it left everything it had in it. The whole middle of the country's a plate of salt, white to the edges and
+split into six-sided pieces, and the rocks stand up out of it like islands, because that's what they were. In the heat you
+can't see where the salt stops and the sky starts. The caravans go across it at night, by the lamps.
+
     Un'Goro's Pass ....... the east edge (197,52)
     The Salt Road ........ west from the pass, past the wells and the Hold, and out at the far side (3,96)
     First Well ........... (156,62): the caravan's first water
@@ -18,11 +23,13 @@ HARD CONTRACTS (world/portal_manager.py)
   (120, 167) <-> the dune sea
   (3, 96)    <-> the hive country
 """
+import math
 import sys
 
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools import silithus_kit as K
 
 BAKED_DIR = "assets/tiles/silithus/baked_east"
@@ -62,9 +69,9 @@ NO_FOAM = [(156, 58, 9)]
 MESAS = [
     (92, 6, 26, 7, 0), (66, 18, 14, 9, 0), (118, 20, 13, 10, 0),              # the Hold's rock, either side of its road
     (150, 30, 16, 9, 0), (180, 34, 10, 7, 0), (186, 76, 9, 9, 0),             # the pass's shoulders
-    (152, 84, 7, 5, 0), (110, 82, 11, 8, 0), (96, 92, 6, 4, 0),               # the middle
+                   # the middle
     (18, 24, 11, 9, 0), (14, 70, 7, 9, 0), (50, 62, 8, 6, 0),                 # the west
-    (54, 108, 9, 5, 0), (14, 150, 12, 9, 0), (58, 150, 13, 8, 0),
+    (14, 150, 12, 9, 0), (58, 150, 13, 8, 0),
     (98, 152, 11, 8, 0), (150, 152, 12, 7, 0), (190, 122, 7, 10, 0),
 ]
 RIDGES = [([(132, 32), (134, 44), (144, 50)], 2.4), ([(84, 142), (74, 134), (76, 120)], 2.2),
@@ -81,9 +88,18 @@ LUSH = 0.45
 LIFT = (1.12, 1.26)
 GAPS = [("ell", 195, 52, 7, 6), ("ell", 92, 17, 5, 7), ("ell", 120, 165, 7, 7), ("ell", 5, 96, 8, 6),
         ("ell", 156, 62, 11, 8), ("ell", 34, 42, 11, 8), ("ell", 106, 116, 18, 11), ("ell", 170, 126, 13, 11)]
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES,
+S = Shapes(W, H, 108)
+WHITE = S.poly([(34, 74), (58, 66), (76, 58), (100, 64), (122, 70), (142, 74), (160, 88), (158, 104), (150, 122), (142, 138), (118, 150), (92, 146), (72, 152), (50, 138), (36, 126), (28, 106), (24, 88)], 3.4, smooth=True, seed=1)
+#: the joints in it: every plate six-sided, near enough
+JOINTS = S.cracked(S.scatter(18, 52, 170, 160, 7.6, seed=2, jitter=0.20), 0.75, 0.5, seed=3) & WHITE.grow(-1.4)
+SHORE = WHITE.grow(3.2)
+#: the islands
+ISLES = S.many([S.poly([(x + r * c * k, y + r * 0.72 * s * k) for k, (c, s) in zip((1.1, .9, 1.05, .86, 1.0, .92, 1.08), ((math.cos(t * 0.898), math.sin(t * 0.898)) for t in range(7)))], 0.9, seed=4 + i)
+                for i, (x, y, r) in enumerate(((112, 84, 9), (92, 96, 5), (56, 106, 8), (148, 92, 6), (84, 136, 5.5), (44, 92, 0.1), (112, 136, 4.5), (128, 104, 3.4), (66, 124, 3.6), (52, 124, 3.0), (146, 116, 3.2)))])
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES,
               woods=WOODS, belts=BELTS, clearings=CLEARINGS, rim={},
-              rock_rim={"north": 6, "east": 6, "south": 6, "west": 5}, gaps=GAPS, fords=FORDS, thicket=None)
+              rock_rim={"north": 6, "east": 6, "south": 6, "west": 5}, gaps=GAPS, fords=FORDS, thicket=None, rock=ISLES)
 
 NPC_POSITIONS = {
     "sie_pass_watcher": (184, 50),       # counts who comes over from the crater
@@ -192,6 +208,11 @@ def dress(L):
     P["sn"]("sn_rock_arch", 58, 100, 7, solid="core", nudge=6)
     P["sn"]("sn_rib_bones", 48, 126, 4, solid="core", nudge=6)
     P["sn"]("sn_driftwood_salt", 40, 140, 3, solid="core", nudge=6)
+
+
+dress_module(globals(), SPEC, sunk=[(WHITE, 1.2)], rock_h=2.6,
+             ground=[("strand", ("feralas/ground/fe_beach_sand.png", 1.10, 0.7), SHORE, 1.3, 2.4), ("salt", ("cold_lands/ground/cl_snow_wind.png", 1.16, 0.25, (1.03, 1.0, 0.95)), WHITE, 2.4, 1.0), ("joint", ("cold_lands/ground/cl_snow_trampled.png", 0.80, 0.3, (1.04, 0.98, 0.90)), JOINTS, 4.4, 0.2)],
+             glows=[(WHITE, (255, 250, 238), 3.0, 0.08)])
 
 
 def build_layout():
