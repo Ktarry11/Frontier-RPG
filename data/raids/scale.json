@@ -1,0 +1,32 @@
+{
+ "_about": "Raid bosses' and leviathans' own scale: health, scripted hits, and ordinary attacks. Fitted by tools/fit_raids.py, read by combat/encounters/raid.py.",
+ "bosses": {
+  "Overseer Sannoreth": {
+   "health": 4.574,
+   "hits": 2.309,
+   "kit": 2.309
+  },
+  "The Counterpart": {
+   "health": 5.402,
+   "hits": 2.756,
+   "kit": 2.756
+  },
+  "The Hinge": {
+   "health": 3.169,
+   "hits": 3.049,
+   "kit": 3.049
+  },
+  "Doorwatch Colossus": {
+   "health": 1.118,
+   "hits": 4.539,
+   "kit": 4.539
+  }
+ },
+ "trash": {
+  "gallery_zero": {
+   "health": 3.094,
+   "damage": 2.715,
+   "hits": 2.715
+  }
+ }
+}

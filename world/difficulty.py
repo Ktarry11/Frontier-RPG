@@ -110,6 +110,12 @@ def creature_tune(name, what):
         try:
             data = json.loads((_PATH.parent.parent / "creatures" / "creatures.json").read_text(encoding="utf-8"))
             _TUNES = {n: d["tune"] for n, d in (data.get("creatures") or {}).items() if d.get("tune")}
+            # a raid's ordinary creatures share a scale on top of their own (data/raids/scale.json, tools/fit_raids.py)
+            raids = json.loads((_PATH.parent.parent / "raids" / "scale.json").read_text(encoding="utf-8"))
+            for n, d in (data.get("creatures") or {}).items():
+                t = (raids.get("trash") or {}).get(d.get("raid"))
+                if t and not d.get("is_boss") and n not in raids["bosses"]:
+                    _TUNES[n] = {k: v * t.get(k, 1.0) for k, v in d["tune"].items()}
         except (OSError, ValueError):
             _TUNES = {}
     return float((_TUNES.get(name) or {}).get(what, 1.0))

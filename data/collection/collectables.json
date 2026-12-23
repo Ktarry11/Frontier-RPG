@@ -17531,6 +17531,25 @@
       "needs_art": false
     },
     {
+      "id": "form_gz_open_door",
+      "name": "Charm of The Open Door",
+      "kind": "form",
+      "price": 2350000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a The Open Door.",
+      "effect": {
+        "form_id": "form_gz_open_door",
+        "form_name": "The Open Door",
+        "sprite": "assets/creatures/gz_open_door.png",
+        "worn_by": [
+          "The Open Door"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_gz_open_door",
+      "needs_art": false
+    },
+    {
       "id": "form_gz_sannoreth",
       "name": "Charm of Overseer Sannoreth",
       "kind": "form",

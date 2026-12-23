@@ -43849,6 +43849,22 @@
       "ability_kit": "hidden_the_star_that_wouldnt_set",
       "is_boss": true,
       "boss_multiplier": 2.5
+    },
+    "The Open Door": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_the_open_door",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "add",
+      "tune": {
+        "health": 1.0,
+        "damage": 1.0
+      }
     }
   }
 }

@@ -127,8 +127,11 @@ class Encounter:
         before start()."""
         h, d = self.v("kit_health"), self.v("kit_damage")
         if h and abs(h - 1.0) > 1e-9:
+            whole = self.boss.current_health >= self.boss.max_health
             self.boss.max_health = max(1, int(self.boss.max_health * h))
-            self.boss.current_health = min(self.boss.current_health, self.boss.max_health)
+            # a fight that lengthens a boss has to fill it up too, or it starts nearly dead (23 Dec 2026, the raids)
+            self.boss.current_health = self.boss.max_health if whole else min(self.boss.current_health,
+                                                                              self.boss.max_health)
         if d and abs(d - 1.0) > 1e-9:
             self.effect_on(self.boss, "enc_kit_scale", "Fight Tuning", 999,
                            stat_mods={"damage_dealt_pct": (d - 1.0) * 100}, kind="buff")

@@ -183291,6 +183291,21 @@
         "mana_cost": 0,
         "school": "fire"
       }
+    ],
+    "gz_the_open_door": [
+      {
+        "name": "Stands Open",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 1,
+        "self_only": true,
+        "stat_mods": {
+          "armor": 0
+        }
+      }
     ]
   }
 }
