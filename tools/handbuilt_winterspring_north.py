@@ -1,33 +1,29 @@
 """
-Hand-built Winterspring North (200x180), levels 58-60: Frostsaber Rock, the High Glacier, the Braided Flats, the
-trapline camp and the two doors of the Winterfall Deeps (docs/winterspring_brief.md).
+Hand-built Winterspring North (200x180), levels 58-60 (docs/winterspring_brief.md). Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 4 Dec 2026: North sits above Everlook and has no door to town. It has two ways in: one from the eastern side of
-Winterspring West, one from the western side of Winterspring East, so a player can go West, North, East, South and
-round again without passing through Everlook. "Have the northern cave have 2 entrances to one large cave system": the
-Winterfall Deeps open near each of the two ways in, so the cave doubles as a shortcut under the snow.
+A RIVER OF ICE WITH STRIPES DOWN IT. The High Glacier comes off the black peaks in the corner and runs half the length of the map, and wherever
+two arms of it have met on the way down there's a dark line of broken rock carried along the join, so it looks like a road with lanes on it
+that somebody built for giants. It moves a yard a day. At the bottom it turns into an actual river, all of it at once, spread out over a mile
+of gravel.
 
-The Earth that came through is the Yukon at its biggest, land only: a glacial river running wide over a mile of
-gravel, a glacier coming down off black peaks, and permafrost slumping where the ground's thawed.
+Kyle, 4 Dec 2026: North sits above Everlook and has no door to town. It has two ways in: one from the eastern side of Winterspring West, one
+from the western side of Winterspring East. "Have the northern cave have 2 entrances to one large cave system".
 
     The two ways in ........ the south edge: from West (30,177), from East (170,177)
     The Deeps' doors ....... (44,148) by the West way, (156,148) by the East way: one cave, two doors
     The Trapline ........... west (56,100): a transplant trapper's camp; Wade Lindgren camps here
-    Frostsaber Rock ........ north-west (44,40): a great rock in the snow, the frostsabers' ground
-    The High Glacier ....... north and north-east (134,28): seracs, black peaks, the river's source
+    Frostsaber Rock ........ north-west (44,40): a great rock in the snow with a bowl in it, the frostsabers' ground
+    The High Glacier ....... from the north-east corner to its snout at (112,66). You can walk on it
     The Braided Flats ...... the middle (100,96): the river running wide across the gravel
-    The Slumps ............. east (166,90): where the frozen ground has thawed and fallen in
+    The Slumps ............. east (166,90): where the frozen ground has thawed and gone down in steps
 
-THE ART is the same kit as West and East (docs/winterspring_art_audit.md): WINTERSPRING_SHEET for the ground, the Long
-Winter's snow and ice set, the aspen conifers and creek props, Felwood's corruption at the Deeps' doors.
-
-HARD CONTRACTS (world/portal_manager.py)
-  portals  Winterspring West (30,177) <-> West's north way (176,2); Winterspring East (170,177) <-> East's north way
-           (26,2); the Winterfall Deeps (44,148) and (156,148) <-> the cave's two doors when it goes in
+HARD CONTRACTS (world/portal_manager.py): Winterspring West (30,177), Winterspring East (170,177), the Winterfall Deeps (44,148) and (156,148).
+The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/winterspring/baked_north"
@@ -46,87 +42,78 @@ PORTALS = {(30, 177): "Winterspring West", (170, 177): "Winterspring East",
 ARRIVALS = [(30, 174), (170, 174), (44, 151), (156, 151)]
 START = (30, 170)
 
-# ------------------------------------------------------------------ the plan
+LUSH = 0.0
+PAVED_PATCHES = []
+BURNED_PATCHES = [(56, 100, 3, 2)]
+CORRUPT_PATCHES = [(44, 148, 6, 4), (156, 148, 6, 4)]
+BLUEBELL_PATCHES = [(100, 100, 12, 6), (70, 108, 6, 4), (130, 100, 7, 4)]
+
 ROADS = {
     "west_in":   ([(30, 178), (30, 164), (36, 150), (48, 136)], 3.0),
     "east_in":   ([(170, 178), (170, 164), (164, 150), (152, 136)], 3.0),
     # the crossing between the two ways in: the ring's top
-    "cross":     ([(48, 136), (70, 128), (100, 124), (130, 128), (152, 136)], 3.2),
+    "cross":     ([(48, 136), (70, 130), (100, 128), (130, 130), (152, 136)], 3.2),
     # up the west side to the trapline and on to Frostsaber Rock
-    "trapline":  ([(48, 136), (52, 118), (56, 100), (52, 80), (48, 60), (44, 46)], 2.8),
-    # up the east side past the slumps to the glacier
-    "glacier":   ([(152, 136), (158, 116), (164, 96), (156, 72), (146, 52), (136, 36)], 2.8),
+    "trapline":  ([(48, 136), (52, 118), (56, 100), (52, 80), (47, 62), (45, 48)], 2.8),
+    # up the east side past the slumps to the ice
+    "glacier":   ([(152, 136), (160, 116), (164, 96), (160, 76), (152, 60), (144, 48)], 2.8),
     # across the flats from the trapline to the slumps
-    "flats":     ([(56, 100), (78, 96), (100, 94), (124, 92), (146, 92), (164, 96)], 2.4),
+    "flats":     ([(56, 100), (78, 97), (104, 98), (126, 96), (146, 92), (164, 92)], 2.4),
     # an old track north off the flats toward the glacier's moraine, that stops at a lone block of ice
-    "moraine":   ([(124, 92), (118, 78), (110, 68), (107, 63)], 1.8),
+    "moraine":   ([(92, 97), (96, 82), (100, 70), (104, 60)], 1.8),
     # the short spurs to the Deeps' doors
-    "deeps_w":   ([(36, 150), (44, 148)], 2.2),
-    "deeps_e":   ([(164, 150), (156, 148)], 2.2),
+    "deeps_w":   ([(36, 150), (44, 151)], 2.2),
+    "deeps_e":   ([(164, 150), (156, 151)], 2.2),
 }
+S = Shapes(W, H, seed=58)
+FLOW = [(208, -14), (184, 8), (164, 20), (146, 30), (130, 42), (119, 54), (112, 64)]
+WIDE = (62, 52, 44, 38, 32, 25, 15)
+GLACIER = S.stroke(FLOW, WIDE, rough=1.3, seed=1) + S.stroke([(130, -14), (138, 6), (148, 18), (152, 28)], (26, 22, 18, 12), rough=1.0, seed=2)
 
-#: the river off the glacier's snout, south-west across the flats (two channels braiding round long gravel bars was
-#: tried: the engine paints the bars between close channels as mud, so it's one wide river with gravel shoals)
-RIVERS = [
-    ([(128, 40), (122, 56), (112, 72), (104, 86), (96, 100), (86, 112), (72, 120), (60, 132), (50, 160),
-      (44, 179)], 2.8, 0.9),
-]
-FORDS = [(62, 130, 6), (97, 96, 6), (52, 154, 5)]
 
-LAKES = {"tarn": [(140, 22, 10, 6, 0.2, 0.5), (60, 30, 5, 4, 0, 1.4)],
-         "kettle": [(70, 72, 5, 4, 0, 2.2), (176, 120, 6, 4, 0, 0.8), (136, 108, 4, 3, 0, 2.9)]}
-DEEP_SHRINK = {"tarn": 3.0, "kettle": 2.4}
+def _lane(k):
+    """A line of rock carried along inside the ice: k is how far across it is, -1 to 1."""
+    out = []
+    for i, ((x, y), w) in enumerate(zip(FLOW, WIDE)):
+        (ax, ay), (bx, by) = FLOW[max(0, i - 1)], FLOW[min(len(FLOW) - 1, i + 1)]
+        n = np.hypot(bx - ax, by - ay)
+        out.append((x - (by - ay) / n * w * 0.5 * k, y + (bx - ax) / n * w * 0.5 * k))
+    return out
 
-MESAS = [
-    # Frostsaber Rock: a great rock with its top a walkable shelf, ringed by four shoulders
-    (32, 30, 9, 8, 0), (56, 28, 6, 6, 0), (30, 52, 6, 7, 0), (60, 48, 5, 5, 0),
-    # the black peaks behind the glacier, the north rim
-    (100, 8, 20, 8, 0), (168, 8, 22, 9, 0), (192, 36, 8, 18, 0), (12, 10, 12, 8, 0),
-    # the east and west hills, the south ridge between the ways in
-    (8, 90, 8, 22, 0), (194, 76, 6, 16, 0), (100, 172, 30, 8, 0), (8, 140, 8, 12, 0), (194, 150, 6, 14, 0),
-    (100, 148, 10, 6, 0),
-    # knuckles on the flats and by the slumps
-    (180, 92, 6, 6, 0), (150, 112, 5, 4, 0), (76, 150, 6, 5, 0), (126, 154, 6, 5, 0),
-]
-RIDGES = [
-    ([(116, 30), (124, 22), (134, 16)], 2.4),     # the glacier's lateral moraine
-]
 
-WOODS = [
-    (28, 112, 9, 12, 0, 1.0), (80, 52, 9, 8, 0, 2.0), (172, 128, 8, 8, 0, 0.6), (116, 140, 8, 6, 0, 2.3),
-    (84, 140, 8, 6, 0, 1.1), (180, 56, 6, 9, 0, 0.2), (36, 74, 6, 7, 0, 2.6), (150, 64, 6, 6, 0, 1.7),
-    (24, 160, 6, 6, 0, 0.9), (178, 162, 6, 6, 0, 2.2),
-]
-BELTS = []
-#: a hidden way in (tools/handbuilt_skull_zones.EXTRA_DOORS): kept clear of trees, with its cover in front
+LANES = S.many([S.stroke(_lane(k), w, rough=0.35, seed=3 + i) for i, (k, w) in enumerate([(-0.62, 1.1), (-0.30, 2.0), (0.06, 1.2), (0.40, 2.3), (0.70, 1.1)])]) & GLACIER
+SPLITS = S.many([S.stroke(p, w, rough=0.3, seed=9 + i) for i, (p, w) in enumerate([
+    ([(156, 6), (162, 10), (166, 16)], (0.8, 2.2, 0.8)), ([(168, 26), (174, 32), (178, 40)], (0.8, 2.4, 0.8)), ([(116, 40), (121, 45), (123, 51)], (0.8, 2.0, 0.8)),
+    ([(134, 46), (140, 51), (143, 56)], (0.8, 2.0, 0.8)), ([(138, 16), (143, 21), (147, 23)], (0.8, 2.0, 0.8)), ([(184, 18), (191, 24), (194, 32)], (0.8, 2.6, 0.8))])])
+#: the river: it comes out from under the ice all at once and can't decide
+GRAVEL = S.poly([(106, 64), (122, 66), (128, 80), (138, 98), (132, 112), (112, 118), (96, 122), (82, 134), (70, 150), (64, 178), (62, 200), (36, 200), (42, 176), (50, 156), (56, 140), (62, 124), (68, 106), (78, 92), (92, 80), (100, 72)], 2.4, seed=16)
+STRANDS = S.many([S.stroke(p, w, rough=0.4, seed=17 + i) for i, (p, w) in enumerate([
+    ([(112, 66), (108, 80), (96, 90), (84, 104), (78, 120), (68, 136), (58, 154), (52, 186)], (5, 4, 3.4, 4, 3.6, 4.4, 5, 6)), ([(114, 68), (118, 82), (112, 96), (98, 106), (88, 118), (78, 130), (68, 146), (60, 160)], (4, 3.2, 3, 3.4, 3, 3.4, 3, 2)),
+    ([(108, 80), (102, 96), (106, 108), (96, 114), (84, 122)], (2.6, 2.4, 2.2, 2.4, 1.6)), ([(118, 82), (128, 94), (122, 106), (108, 112), (98, 116)], (2.6, 2.4, 2.4, 2.2, 1.6)), ([(84, 104), (72, 112), (66, 126), (62, 140)], (2.4, 2.2, 2.4, 1.6)),
+    ([(94, 90), (80, 94), (72, 104)], (2, 1.8, 1.4))])])
+RIVERS, WOODS, BELTS = [], [], []
+FORDS = [(62, 132, 8), (72, 131, 8), (84, 130, 6), (100, 98, 10), (112, 98, 8), (124, 97, 8), (84, 98, 9), (72, 100, 7)]
+LAKES = {"tarn": [(146, 38, 4, 2.6, 0.2, 0.5)], "kettle": [(70, 72, 5, 4, 0, 2.2), (178, 122, 5, 4, 0, 0.8), (124, 146, 5, 3, 0, 2.9)]}
+DEEP_SHRINK = {"tarn": 1.4, "kettle": 2.4}
+#: Frostsaber Rock: one great block with a bowl worn into its south side
+ROCK = S.poly([(18, 24), (30, 14), (50, 12), (68, 20), (74, 34), (70, 50), (60, 57), (30, 58), (20, 50), (15, 38)], 1.6, seed=26) - S.poly([(34, 60), (32, 44), (36, 32), (46, 27), (56, 32), (59, 44), (55, 60)], 1.0, seed=27)
+PEAKS = S.many([S.poly([(74, -20), (128, -20), (126, 6), (118, 16), (110, 30), (98, 40), (92, 30), (84, 20), (76, 8)], 2.4, seed=28), S.poly([(152, -20), (176, -20), (166, 2), (156, 6), (150, -2)], 1.4, seed=29),
+                S.poly([(220, 22), (220, 200), (184, 200), (184, 176), (190, 160), (184, 146), (192, 130), (188, 108), (194, 90), (188, 70), (184, 56), (192, 44)], 2.4, seed=30),
+                S.poly([(-20, -20), (74, -20), (70, 6), (44, 5), (22, 8), (8, 20), (10, 40), (5, 58), (12, 78), (8, 98), (14, 116), (9, 134), (15, 154), (16, 200), (-20, 200)], 2.2, seed=31),
+                S.poly([(82, 200), (84, 172), (98, 162), (116, 166), (136, 160), (156, 168), (156, 200)], 2.2, seed=32), S.ell(166, 56, 8, 5, 40, 1.4, seed=33), S.ell(142, 74, 7, 5, 0, 1.3, seed=34), S.ell(136, 118, 6, 5, 0, 1.2, seed=35),
+                S.ell(76, 74, 5, 6, 0, 1.2, seed=36), S.ell(28, 82, 7, 9, 0, 1.4, seed=37)])
+#: the slumps: the ground's let go in three steps, each with a raw face on it
+STEPS = [S.ell(173, 92, r, r * 1.05, 0, 1.0, seed=38 + i) for i, r in enumerate((17, 11.5, 6.5))]
+CLEARINGS = [(30, 170, 7, 8), (170, 170, 7, 8), (56, 100, 11, 9), (45, 44, 10, 11), (165, 90, 9, 8), (44, 150, 7, 5), (156, 150, 7, 5)]
 HIDDEN_DOOR = (104, 55)
-
-CLEARINGS = [
-    (30, 168, 7, 8), (170, 168, 7, 8),          # the two ways in
-    (44, 150, 7, 5), (156, 150, 7, 5),          # the Deeps' doors
-    (56, 100, 11, 8),                           # the trapline camp
-    (44, 40, 9, 8),                             # the top of Frostsaber Rock
-    (134, 34, 11, 7),                           # the glacier's foot
-    (166, 90, 9, 8),                            # the slumps
-    (HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
-]
-BLUEBELL_PATCHES = [(100, 100, 12, 6), (70, 108, 6, 4), (130, 100, 7, 4)]
-#: the rot coming up out of the Deeps' two doors
-CORRUPT_PATCHES = [(44, 148, 6, 4), (156, 148, 6, 4)]
-#: the trapline's fire
-BURNED_PATCHES = [(56, 100, 3, 2)]
-PAVED_PATCHES = []
-LUSH = 0.0
-
-GAPS = [
-    ("ell", 30, 177, 6, 6), ("ell", 170, 177, 6, 6), ("ell", 44, 148, 5, 4), ("ell", 156, 148, 5, 4),
-    ("ell", 44, 40, 7, 6), ("ell", 46, 58, 4, 8),
-]
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 7, "east": 6, "south": 7, "west": 6}, gaps=GAPS, fords=FORDS,
-              thicket=None)
+GAPS = [("ell", 30, 177, 6, 6), ("ell", 170, 177, 6, 6), ("ell", 44, 149, 6, 5), ("ell", 156, 150, 6, 5), ("ell", 165, 90, 9, 8), ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5), ("ell", 46, 46, 8, 8)]
+SPRUCE = S.many([S.poly([(20, 104), (34, 100), (38, 118), (24, 124)], 1.8, seed=41), S.poly([(76, 40), (88, 44), (88, 62), (78, 60)], 1.6, seed=42), S.poly([(108, 136), (120, 136), (118, 148), (106, 148)], 1.4, seed=43),
+                 S.poly([(172, 126), (184, 130), (180, 144), (170, 140)], 1.6, seed=44), S.poly([(88, 142), (98, 140), (100, 152), (90, 154)], 1.4, seed=45), S.poly([(136, 142), (146, 144), (144, 156), (134, 156)], 1.4, seed=46), S.poly([(60, 66), (66, 60), (68, 68)], 1.0, seed=47)])
+SPEC = ZoneSpec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, fords=FORDS, clearings=CLEARINGS, gaps=GAPS, rock=(PEAKS - GLACIER.grow(1)) + ROCK, chasm=SPLITS, water=STRANDS - GLACIER, water_deep=1.0, wood=SPRUCE - GLACIER)
+dress_module(globals(), SPEC, sunk=[(GLACIER, -2.0), *[(s, 1.1) for s in STEPS]], chasm_d=5.0, dark=0.75, deep_col=(14, 52, 96), rock_h=2.8,
+             ground=[("snow", ("cold_lands/ground/cl_snow_wind.png", 1.22, 0.85), S.rect(-20, -20, 220, 200), 0.93), ("drift", ("cold_lands/ground/cl_snow_trampled.png", 1.14, 0.85), S.rect(-20, -20, 220, 200), 0.80), ("ice", "cold_lands/ground/cl_glacier_ice.png", GLACIER, 2.4, 1.0), ("lane", ("cold_lands/ground/cl_moraine.png", 0.72), LANES, 3.2, 0.4), ("bar", ("cold_lands/ground/cl_moraine.png", 1.05), GRAVEL - GLACIER, 1.4, 2.4),
+                     ("till", ("cold_lands/ground/cl_scree_snow.png", 0.9), GLACIER.grow(3.5) - GLACIER, 1.5, 2.0), ("raw", ("cold_lands/ground/cl_mud_bank.png", 0.62), S.many([STEPS[0] - STEPS[1].grow(3.4), STEPS[1] - STEPS[2].grow(3.0), STEPS[2]]), 1.5, 1.0)],
+             floor=[("under", ("cold_lands/ground/cl_snow_wind.png", 0.86, 0.9), SPRUCE)])
 
 
 def plaza_field(P, wp):
@@ -138,7 +125,6 @@ def satyr_field(P, wp):
     """Trodden snow: the trapline camp, the frostsabers' shelf, the gravel at the glacier's foot."""
     return np.maximum.reduce([P.blob(56, 100, 8, 6, 0.6, wp), P.blob(44, 40, 7, 6, 0.6, wp),
                               P.blob(134, 34, 8, 5, 0.6, wp)])
-
 
 NPC_POSITIONS = {
     "ws_n_trap_mattie":  (62, 96),      # Mattie Kaye, a trapper from Carmacks who runs the trapline
@@ -195,6 +181,8 @@ def build_layout():
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
     open_ground(L)
+    ys, xs = np.mgrid[0:H, 0:W]
+    L.free_mask &= (GLACIER + GRAVEL)(xs + 0.5, ys + 0.5) < -1.5                    # nothing grows there
     E.scatter_trees(L, TREES, seed=6301, spacing=6.2, grove_keep=0.5)
     sprinkle(L)
     E.seal_unreachable(L, START)
