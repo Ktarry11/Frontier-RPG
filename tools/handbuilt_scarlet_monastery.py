@@ -72,6 +72,8 @@ from tools.cave_kit import CaveKit, poly, rect, room
 from tools.dungeon_builder import Builder
 from world.tilemap import Tilemap
 
+from pathlib import Path
+
 GROUNDS, GRAVEYARD, LIBRARY, ARMORY, CATHEDRAL = (
     "Scarlet Monastery Grounds", "Scarlet Monastery: Graveyard", "Scarlet Monastery: Library",
     "Scarlet Monastery: Armory", "Scarlet Monastery: Cathedral")
@@ -87,6 +89,7 @@ EK = "assets/tiles/eastern_kingdoms/props/"
 UF = "assets/tiles/undead_farmland/props/"
 PL = "assets/tiles/plaguelands/props/"
 BLD = "assets/buildings/"
+ROOT_PL = Path(__file__).resolve().parents[1] / PL
 
 #: the door in from each wing's grounds side, and where it lands in the grounds
 GROUNDS_DOORS = {GRAVEYARD: (12, 34), LIBRARY: (14, 13), ARMORY: (32, 13), CATHEDRAL: (50, 13)}
@@ -196,6 +199,33 @@ def generate_wing(name):
     return zone
 
 
+#: THE LIGHT (redrawn 23 Dec 2026). What you'd tell a friend: the Cathedral's big window's lying on the grass. The light comes through it and falls right
+#: across the lawn in colours, noon or midnight, it makes no odds. And there's somebody standing in it with
+#: their hands up. You look at the window, and there isn't.
+from tools.zone_shapes import Shapes  # noqa: E402
+
+GS = Shapes(64, 52, 811)
+LAND = GS.poly([(3, 9), (24, 9), (40, 8), (60, 9), (62, 20), (59, 28), (62, 38), (58, 48), (46, 50), (36, 48), (32, 51), (28, 48), (14, 50), (4, 46), (2, 34), (5, 24), (2, 15)], 0.7, seed=2)
+
+
+def _pane(u0, v0, u1, v1):
+    """A pane of the window where it lies on the grass: u across it (-1 to 1), v from the Cathedral's step (0) to the point of the arch (1)."""
+    at = lambda u, v: (49.5 - 8.5 * v + u * (6.0 + 2.6 * v), 17.5 + 28.5 * v)                                      # noqa: E731
+    return GS.poly([at(u0, v0), at(u1, v0), at(u1, v1), at(u0, v1)], 0.06, smooth=False, seed=3)
+
+
+_at = lambda u, v: (49.5 - 8.5 * v + u * (6.0 + 2.6 * v), 17.5 + 28.5 * v)                                         # noqa: E731
+WINDOW = GS.poly([_at(-1, 0), _at(1, 0), _at(1, 0.62), _at(0.8, 0.79), _at(0.45, 0.92), _at(0, 1.02), _at(-0.45, 0.92), _at(-0.8, 0.79), _at(-1, 0.62)], 0.1, smooth=False, seed=4)
+_us, _vs = (-1.0, -0.36, 0.36, 1.0), (0.0, 0.17, 0.34, 0.51, 0.68, 0.85, 1.05)
+_COL = ("red", "blue", "gold", "blue", "red", "green", "gold", "blue", "red", "red", "green", "blue", "blue", "red", "gold", "green", "blue", "red")
+_who = GS.many([GS.ell(*_at(0.0, 0.255), 1.25, 1.35, 0, 0.08, seed=5), GS.poly([_at(-0.07, 0.29), _at(0.07, 0.29), _at(0.27, 0.335), _at(0.17, 0.47), _at(0.36, 0.76), _at(-0.36, 0.76), _at(-0.17, 0.47), _at(-0.27, 0.335)], 0.08, smooth=False, seed=6),
+    *[GS.stroke([_at(q * 0.20, 0.345), _at(q * 0.52, 0.33), _at(q * 0.58, 0.215)], [0.75, 0.6, 0.55], 0.06, smooth=False, seed=7) for q in (-1, 1)]])
+PANES = {c: (GS.many([_pane(_us[k % 3] + 0.035, _vs[k // 3] + 0.010, _us[k % 3 + 1] - 0.035, _vs[k // 3 + 1] - 0.010) for k in range(18) if _COL[k] == c]) & WINDOW.grow(-0.35)) - _who.grow(0.3) for c in ("red", "blue", "gold", "green")}
+WALKS = GS.many([GS.stroke(p, w, 0.35, seed=1 + i) for i, (p, w) in enumerate([([(32, 51), (32, 32)], 2.2), ([(32, 32), (32, 14)], 2.2), ([(32, 30), (24, 22), (14, 15)], 1.7), ([(32, 30), (42, 19), (50, 15)], 1.7), ([(32, 33), (22, 36), (12, 35.5)], 1.7)])]) + GS.ell(32, 30, 5.6, 4.6, 0, 0.4, seed=4)
+STEPS = GS.many([GS.ell(x, 13.5, 6, 3, 0, 0.4, seed=5) for x in (14, 32, 50)])
+EARTH = GS.poly([(4, 20), (16, 18), (24, 26), (22, 36), (24, 44), (12, 48), (4, 44)], 0.8, seed=6)
+
+
 def build_grounds():
     W, H = 64, 52
     zone = Tilemap(GROUNDS, W, H, "The walled close inside the Scarlet Monastery's gate: the burial ground to the "
@@ -203,7 +233,8 @@ def build_grounds():
     zone.is_cave = False
     zone.region = "Eastern Tirisfal"
     b = Builder(zone, wall_id="wall", floor_id="stone")
-    b.rect(3, 9, 60, 50, chamfer=3)                       # the close
+    from tools.zone_shapes import carve
+    carve(zone, LAND, "stone")                            # the close
     gx, gy = GROUNDS_GATE
     zone.collision_layer[gy][gx] = None
     zone.collision_layer[gy - 1][gx] = None
@@ -215,24 +246,22 @@ def build_grounds():
         b.prop(path, x, y - 1, h, solid=True)
     for (x, y) in GROUNDS_DOORS.values():
         zone.collision_layer[y][x] = None
-    for (x, y) in [(6, 22), (18, 22), (6, 40), (18, 40), (22, 31)]:
-        b.prop(UF + "gravestone_cluster.png", x, y, 3, solid=False)
+    # the burial ground, in no kind of order
+    for i, (x, y) in enumerate([(7, 22), (17, 21), (21, 27), (5, 28), (19, 32), (6, 40), (10, 45), (17, 41), (21, 39), (15, 46)]):
+        b.prop(UF + "gravestone_cluster.png" if i % 3 else PL + "dw_gravestone.png" if (ROOT_PL / "dw_gravestone.png").exists() else UF + "gravestone_cluster.png", x, y, 3, solid=False)
     b.prop(EK + "ek_cemetery_fence.png", 12, 19, 3, solid=False)
-    b.prop(EK + "ek_cemetery_fence.png", 12, 44, 3, solid=False)
     b.prop(EK + "ek_angel_statue.png", 23, 17, 5, solid="core")
     b.prop(EK + "ek_angel_statue.png", 41, 17, 5, solid="core")
     b.prop(EK + "ek_dry_fountain.png", 32, 32, 7, solid="core")            # the close's centre
-    for (x, y) in [(46, 22), (54, 22), (46, 40), (54, 40)]:
+    for (name, x, y, h) in [("ek_dead_oak", 25, 45, 7), ("ek_dead_oak", 7, 34, 7), ("ek_pine_tall", 59, 20, 7), ("ek_pine_tall", 60, 45, 7), ("ek_pine_tall", 56, 49, 6), ("ek_dead_oak", 23, 24, 6), ("ek_willow", 58, 34, 6)]:
+        b.prop(EK + name + ".png", x, y, h, solid="core")
+    for (x, y) in [(28, 46), (36, 46), (28, 18), (36, 18)]:                # the Crusade's banners, along the walk
         b.prop(EK + "ek_scarlet_banner.png", x, y, 4, solid=False)
-    b.prop(PL + "sc_war_tent.png", 52, 31, 5, solid="core")
-    b.prop(EK + "ek_scarlet_crates.png", 44, 46, 3, solid="core")
+    b.prop(PL + "sc_war_tent.png", 56, 28, 5, solid="core")
+    b.prop(EK + "ek_scarlet_crates.png", 58, 40, 3, solid="core")
     b.verify((gx, gy - 2), [(x, y, n) for n, (x, y) in GROUNDS_DOORS.items()])
     zone.add_subzone(GROUNDS, 0, 0, W, H)
     return zone, b
-
-
-def build_grounds_baked():
-    return build_grounds()
 
 
 def build_grounds_baked():
