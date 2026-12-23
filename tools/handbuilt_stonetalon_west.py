@@ -5,6 +5,11 @@ Kyle, 15 Nov 2026: Stonetalon is SCARRED vs UNTOUCHED, and the Earth that landed
 in the low valleys, giant sequoias higher up, the volcano at the top. The East is what the blast knocked flat.
 This is what stood behind the ridge and kept standing, and what the Venture Co. are cutting into now.
 
+THE ROOTS (redrawn 23 Dec 2026). It's all one tree. The Eldest stands in the middle and its roots go out over the whole of
+the west, nine of them, each as high as a house where it leaves the trunk and still as high as a wall when it reaches the
+edge of the map. The valleys are what's between them. Greatwood Vale's one gap and the Sequoia Slopes are another, and the
+haul road goes through a root at the Cutline because the goblins got a saw into it. It took them a month. It's healing.
+
     Stonetalon Peak ...... north: the volcano. A ring of rim you can walk, the crater lake inside it, steam vents,
                            and the elementals the mountain woke. The Ashvent (a lava tube cave) opens on its
                            east flank (150,40)
@@ -31,6 +36,7 @@ import os
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/stonetalon/baked_west"
@@ -47,7 +53,6 @@ ARRIVALS = [a for xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}
 START = (186, 118)
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # the Cutline: in from the East, the goblins' haul road
     "cutline":  ([(197, 118), (184, 118), (170, 116), (156, 114), (142, 112)], 3.2),
@@ -67,6 +72,7 @@ ROADS = {
     "fern":     ([(86, 136), (92, 152), (104, 164)], 2.0),
 }
 
+
 RIVERS = [   # Mistfall Creek: down from the peak through the vale to the south edge
     ([(70, 40), (66, 62), (58, 84), (52, 108), (58, 128), (76, 150), (84, 180)], 2.6, 1.0),
 ]
@@ -78,25 +84,30 @@ LAKES = {
 }
 DEEP_SHRINK = {"crater": 3.4, "tarns": 1.8}
 
-# ---- rock (impassable): the volcano's cone round the rim, its flanks, and granite through the slopes
-MESAS = [
-    # the cone: rock all round the rim, outside it
-    (70, 18, 10, 14, 0), (134, 18, 10, 14, 0), (102, 40, 14, 5, 0),
-    # the flanks
-    (40, 30, 16, 12, 10), (168, 30, 16, 12, -10), (20, 60, 10, 12, 0), (180, 70, 10, 10, 0),
-    # granite outcrops among the sequoias
-    (78, 78, 5, 4, 0), (140, 84, 6, 4, 20), (110, 100, 4, 3, 0),
-]
-RIDGES = [
-    ([(150, 140), (162, 150), (176, 152)], 2.4),     # south of the Cutline
-    ([(20, 100), (30, 110), (36, 120)], 2.2),        # west of the vale
-]
 
-# ---- woods (impassable redwood forest): the vale is thick with it
+S = Shapes(W, H, 92)
+TRUNK = (96, 60)
+#: the nine roots, from the trunk outwards
+_ROOTS = [[(86, 58), (70, 52), (56, 54), (44, 48), (30, 50)], [(86, 64), (72, 72), (60, 72), (44, 82), (26, 80), (10, 88)], [(88, 70), (80, 86), (66, 94), (60, 108), (42, 114), (24, 110), (8, 120)],
+          [(92, 72), (90, 92), (80, 106), (82, 120), (70, 126)], [(98, 74), (104, 94), (100, 112), (110, 124), (104, 142), (116, 154), (112, 176)], [(102, 72), (116, 84), (124, 94), (138, 100), (146, 98), (160, 104), (178, 98), (196, 102)],
+          [(106, 66), (122, 72), (138, 70), (150, 76), (166, 72), (184, 80)], [(106, 58), (120, 54), (132, 62)], [(88, 74), (76, 116), (84, 146), (72, 158), (74, 178)]]
+_ROOTS[8] = [(82, 122), (90, 144), (78, 156), (72, 178)]                                     # the fourth one goes on under the vale road and comes up again
+_CROSS = S.many([S.stroke(p, w + 2.6) for p, w in ROADS.values()] + [S.ell(x, y, 5.5, 5.5, 0, 0.8, seed=9) for x, y in ((62, 53), (46, 81), (62, 104), (30, 111), (40, 48), (28, 80), (90, 92), (107, 119), (126, 95), (150, 100), (180, 99), (136, 70), (168, 73), (84, 146))])         # where one's rotted through, or never touched down
+ROOTS = S.many([S.stroke(p, [max(2.0, 7.4 - 5.2 * k / (len(p) - 1)) for k in range(len(p))], 0.8, seed=2 + i) for i, p in enumerate(_ROOTS)] + [S.ell(TRUNK[0], TRUNK[1], 11, 9, 0, 0.8, seed=1)]) - _CROSS
+#: little ones that come off them
+_TWIGS = [[(44, 48), (40, 38), (46, 28)], [(60, 72), (50, 66), (40, 68)], [(44, 82), (40, 92), (30, 96)], [(42, 114), (38, 126), (28, 132)], [(100, 112), (90, 118)], [(110, 124), (122, 130)], [(116, 154), (130, 160), (148, 158), (162, 166)],
+          [(160, 104), (166, 92), (178, 88)], [(150, 76), (156, 64), (168, 60)], [(24, 110), (18, 100)]]
+RUNNERS = S.many([S.stroke(p, [3.4, 2.6, 1.8, 1.4][:len(p)], 0.6, seed=4 + i % 6) for i, p in enumerate(_TWIGS)]) - _CROSS
+
+# ---- rock (impassable): the volcano's cone round the rim
+MESAS = [(70, 18, 10, 14, 0), (134, 18, 10, 14, 0), (102, 41, 12, 4, 0)]
+RIDGES = []
+FLANKS = S.many([S.poly([(-20, -20), (62, -20), (62, 24), (50, 34), (38, 28), (24, 36), (12, 50), (-20, 54)], 2.4, seed=5), S.poly([(142, -20), (220, -20), (220, 60), (194, 46), (180, 36), (164, 30), (150, 30), (144, 20)], 2.4, seed=6)]) - S.stroke([(36, 18), (38, 28), (46, 38), (52, 44)], 6.5, 0.8, seed=8)
+
+# ---- woods (impassable redwood forest)
 WOODS = [
-    (30, 168, 22, 10, 0, 1.2), (130, 172, 22, 8, 0, 0.6), (100, 148, 10, 8, 0, 2.0), (16, 128, 8, 14, 0, 1.0),
-    (88, 112, 8, 7, 0, 2.5), (156, 160, 14, 8, 0, 0.9), (40, 90, 10, 9, 0, 0.3), (176, 96, 10, 8, 0, 1.6),
-    (160, 66, 8, 8, 0, 2.2),
+    (28, 168, 18, 9, 0, 1.2), (140, 172, 16, 7, 0, 0.6), (96, 160, 7, 7, 0, 2.0), (14, 134, 7, 8, 0, 1.0), (52, 92, 6, 5, 0, 2.5), (178, 140, 9, 9, 0, 0.9), (84, 76, 3, 4, 0, 0.3), (182, 90, 7, 4, 0, 1.6), (128, 116, 6, 4, 0, 2.2),
+    (56, 40, 6, 5, 0, 1.4), (118, 104, 5, 4, 0, 0.8), (30, 70, 7, 5, 0, 1.9), (186, 168, 10, 8, 0, 0.4),
 ]
 BELTS = []
 CLEARINGS = [
@@ -106,15 +117,16 @@ CLEARINGS = [
     (8, 150, 8, 7),            # the way west
 ]
 
+
 # painting-only patches for the baker
 #: the volcano's ash and cinder, on the cone and the rim
 BURNED_PATCHES = [(102, 20, 40, 22), (150, 40, 10, 8)]
-#: sorrel and fern carpets in the vale
 BLUEBELL_PATCHES = [(70, 150, 18, 10), (110, 140, 14, 8), (40, 136, 10, 8)]
 CORRUPT_PATCHES = []
 PAVED_PATCHES = []
 GRADE = (1.10, 1.10)
 BURN_SUPPRESS = 1.3
+
 
 GAPS = [
     ("ell", 196, 118, 8, 7),
@@ -125,12 +137,15 @@ GAPS = [
     ("ell", 104, 30, 6, 4),
 ]
 
-SPEC = E.Spec("Stonetalon West", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"south": 6, "west": 6}, rock_rim={"north": 5, "east": 6}, gaps=GAPS, fords=FORDS,
-              thicket=(0.70, 10.0, 1.3))
+
+SPEC = ZoneSpec("Stonetalon West", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+                rim={"south": 6, "west": 5}, rock_rim={"north": 5, "east": 5}, gaps=GAPS, fords=FORDS, thicket=(0.74, 10.0, 1.3), rock=ROOTS + RUNNERS + FLANKS)
+dress_module(globals(), SPEC, sunk=[(ROOTS.grow(-1.6), -1.6)], rock_h=2.2,
+             ground=[("humus", ("stonetalon/materials/st_bark_litter.png", 0.9), ROOTS.grow(2.4) + RUNNERS.grow(1.4), 1.3, 2.0)],
+             floor=[("root", ("stonetalon/materials/st_inner_bark_wall.png", 0.85), ROOTS + RUNNERS)])
 
 #: Mistwalker Camp's quest givers stand here (tools/sync_stonetalon_npcs.py, with the quests).
+
 NPC_POSITIONS = {
     "mw_camp_leader":    (56, 138),   # Mistwalker Iyana Rainsong, by the fire
     "mw_arborist":       (52, 141),   # Tamsin Reyes, by her climbing gear
