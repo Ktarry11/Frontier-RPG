@@ -13,6 +13,11 @@ The west is the part of Deadwind that still looks like Deadwind: a forest that d
 ogres. The fallout is here, but it's thin. It runs down the Sickwater and pools in the Black Tarn, it's in the rock of
 the tunnel, and it gets thicker the further east you go.
 
+THE WEB (redrawn 23 Dec 2026). The Widows' Wood isn't a wood with a web in it any more. It's a web with a wood in it. It
+starts at the nest in the crag and goes out over the whole north-east of the pass, sixty yards in every direction, pinned
+down to the rock all the way round and lying on the ground everywhere else. You can see the pattern of it from the
+Crossing. The threads are as thick as your leg. It doesn't stick to you, which is worse, because it means it isn't for you.
+
     The Cracked Tunnel ... south-west: the way in from Northern Stranglethorn (34,177), a crack through the mountain
                            that opened when the worlds came together, glowing more the further north you walk
     Delgado's Fence ...... the tunnel's mouth (50,130): the liquidators' quarantine line and the first sight of the pass
@@ -32,9 +37,11 @@ HARD CONTRACTS (world/portal_manager.py)
   portals  Northern Stranglethorn (34,177) <-> its tunnel mouth (182,115); Ariden's Watch (96,74) <-> its gate;
            Deadwind East (196,62) <-> its west road (4,62); The Widows' Nest (150,24) <-> its way out
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/deadwind/baked_west"
@@ -79,7 +86,7 @@ MESAS = [
     (28, 162, 24, 18, 0), (12, 128, 12, 16, 0), (62, 168, 12, 8, 0), (54, 154, 9, 13, 0),
     (22, 140, 10, 8, 0),                                                    # the mountain round the tunnel
     (58, 24, 9, 9, 0), (18, 62, 11, 7, 0), (52, 62, 6, 5, 0),             # Deadwind Ravine's walls
-    (178, 138, 9, 15, 0), (160, 162, 16, 7, 0),                             # the cliff over Morgan's Plot
+    (178, 130, 9, 11, 0), (154, 163, 13, 6, 0),                             # the cliff over Morgan's Plot
     (150, 14, 12, 8, 0),                                                    # the crag the Widows' Nest is in
     (72, 140, 7, 5, 0), (128, 40, 5, 5, 0), (180, 30, 9, 7, 0), (86, 26, 6, 5, 0), (120, 120, 5, 4, 0),
 ]
@@ -89,8 +96,8 @@ RIDGES = [
 
 # ---- the dead forest (impassable): (cx, cy, rx, ry, rot, phase)
 WOODS = [
-    (24, 96, 12, 18, 0, 1.0), (82, 30, 12, 9, 0, 2.0), (178, 92, 10, 12, 0, 0.6), (84, 110, 9, 8, 0, 2.3),
-    (118, 142, 8, 10, 0, 1.1), (176, 42, 8, 8, 0, 0.2), (62, 156, 8, 6, 0, 2.6), (104, 30, 8, 10, 0, 1.7),
+    (24, 96, 12, 18, 0, 1.0), (82, 30, 12, 9, 0, 2.0), (186, 98, 8, 9, 0, 0.6), (84, 110, 9, 8, 0, 2.3),
+    (118, 142, 8, 10, 0, 1.1), (176, 42, 8, 8, 0, 0.2), (62, 156, 8, 6, 0, 2.6), (100, 26, 7, 9, 0, 1.7),
     (158, 96, 7, 8, 0, 0.9), (126, 104, 6, 7, 0, 2.2), (44, 100, 7, 9, 0, 1.3), (70, 74, 7, 6, 0, 0.5),
 ]
 BELTS = []
@@ -121,11 +128,37 @@ GAPS = [
     ("ell", 138, 90, 7, 5),
 ]
 
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
+S = Shapes(W, H, 96)
+#: the great web: where it hangs from, which way the threads go and how far
+NEST = (152, 33)
+_THREADS = [(-172, 60), (-152, 44), (-24, 40), (-4, 50), (14, 52), (31, 56), (48, 62), (66, 66), (84, 72), (101, 76), (119, 74), (137, 68), (154, 64), (171, 64)]
+_AT = [(NEST[0] + r * math.cos(math.radians(a)), NEST[1] + r * math.sin(math.radians(a))) for a, r in _THREADS]
+
+
+def _ring_of_web(k):
+    """One turn of it, sagging in between the threads the way they do."""
+    out = []
+    for (a, r), (b, q) in zip(_THREADS[2:], _THREADS[3:]):
+        if min(r, q) < k:
+            continue
+        p0 = (NEST[0] + k * math.cos(math.radians(a)), NEST[1] + k * math.sin(math.radians(a)))
+        p1 = (NEST[0] + k * math.cos(math.radians(b)), NEST[1] + k * math.sin(math.radians(b)))
+        m = math.radians((a + b) / 2)
+        out.append(S.stroke([p0, (NEST[0] + k * 0.90 * math.cos(m), NEST[1] + k * 0.90 * math.sin(m)), p1], 0.62, 0.12, seed=int(k) % 7 + 1))
+    return out
+
+
+THREADS = S.many([S.stroke([NEST, p], [1.3, 0.7], 0.15, smooth=False, seed=2 + i % 6) for i, p in enumerate(_AT)])
+WEB = THREADS + S.many([q for k in (11, 17, 23.5, 30.5, 38, 46, 54.5, 63.5) for q in _ring_of_web(k)])
+SHROUD = S.poly([NEST, *_AT[2:]], 1.0, seed=9)               # the ground under it, gone grey
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
               mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
               rim={}, rock_rim={"north": 9, "east": 6, "south": 7, "west": 6}, gaps=GAPS, fords=FORDS,
-              thicket=(0.66, 10.0, 1.1))
-
+              thicket=(0.66, 10.0, 1.1), clear=WEB.grow(1.4))
+dress_module(globals(), SPEC, sunk=[(WEB, -0.5)], rock_h=2.4,
+             ground=[("shroud", ("deadwind/ground/dw_web_floor.png", 0.80), SHROUD, 0.95, 5.0), ("silk", ("cold_lands/ground/cl_snow_wind.png", 0.98, 0.25), WEB, 4.0, 0.2)],
+             glows=[(WEB, (210, 220, 235), 1.6, 0.12)])
 
 def plaza_field(P, wp):
     """Grave earth over Morgan's Plot."""
@@ -197,6 +230,7 @@ def build_layout():
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
     open_ground(L)
+    thin(L, WEB.grow(1.6))
     E.scatter_trees(L, TREES, seed=5501, spacing=5.6, grove_keep=0.6)
     sprinkle(L)
     E.seal_unreachable(L, START)
