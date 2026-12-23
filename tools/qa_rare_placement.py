@@ -67,6 +67,7 @@ HOMES = {
 def audit(enc, creatures, pinned):
     """[(zone, rare, 'in a subzone already' | 'nowhere else')] for every rare in an open_zone table."""
     out = []
+    walks = json.loads((ENC.parent.parent / "world/roamers.json").read_text(encoding="utf-8"))["roamers"]
     for zn, z in enc["zones"].items():
         in_sub = set()
         for s in z.get("subzones", {}).values():
@@ -74,6 +75,8 @@ def audit(enc, creatures, pinned):
         for n in z.get("open_zone", {}).get("creatures", {}):
             if not creatures.get(n, {}).get("is_boss"):
                 continue
+            if zn in walks.get(n, {}).get("maps", {}):
+                continue                          # it walks this map where you can see it (world/roaming.py)
             if n in in_sub:
                 out.append((zn, n, "already in a subzone"))
             elif zn in pinned:

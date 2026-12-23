@@ -62,6 +62,23 @@ def _save_unless_same(img, fn, **kw):
     img.save(fn, "WEBP", **kw)
     return True
 
+
+def between(field, cy, cx):
+    """ndi.map_coordinates(field, [cy, cx], order=1, mode="nearest"), about ten times quicker when the points are a plain grid
+    (every chunk the bakers paint is one): once down the rows and once along them."""
+    cy, cx = np.asarray(cy), np.asarray(cx)
+    if cx.ndim != 2 or field.dtype.kind != "f" or not (np.array_equal(cx[0], cx[-1]) and np.array_equal(cy[:, 0], cy[:, -1])):
+        return ndi.map_coordinates(field, [cy, cx], order=1, mode="nearest")
+    (h, w), ys, xs = field.shape, cy[:, 0], cx[0]
+    ys, xs = np.clip(ys, 0, h - 1), np.clip(xs, 0, w - 1)
+    y0, x0 = np.minimum(ys.astype(np.int64), max(h - 2, 0)), np.minimum(xs.astype(np.int64), max(w - 2, 0))
+    fy, fx = (ys - y0).astype(field.dtype)[:, None], (xs - x0).astype(field.dtype)[None, :]
+    a, b = x0.min(), min(w, x0.max() + 2)
+    part = field[:, a:b]
+    rows = part[y0] * (1 - fy) + part[np.minimum(y0 + 1, h - 1)] * fy
+    return rows[:, x0 - a] * (1 - fx) + rows[:, np.minimum(x0 + 1, w - 1) - a] * fx
+
+
 class Painter:
     def __init__(self, width_tiles, height_tiles, tex_dir, seed=7):
         self.W, self.H = width_tiles, height_tiles
@@ -195,7 +212,7 @@ class Painter:
         """Bilinear sample a mask-grid field at pixel coords X,Y (world px)."""
         cx = X / (TILE_PX / MASK_PX) - 0.5
         cy = Y / (TILE_PX / MASK_PX) - 0.5
-        return ndi.map_coordinates(field, [cy, cx], order=1, mode="nearest")
+        return between(field, cy, cx)
 
     def bake(self, materials, scores, out_dir, chunk_tiles=20, tau=0.10, hscale=0.22,
              post=None, quality=90, prefix="ground", variant_mix=None, only=None):

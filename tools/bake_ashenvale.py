@@ -2634,15 +2634,20 @@ RELIEF_SHADOW_STEPS = 12
 
 def _relief(M, gx, gy):
     from scipy import ndimage as _ndi
-    elev = np.asarray(M.elevation(gx, gy), np.float32)
-    dzdx = ((M.elevation(gx + 1.0, gy) - M.elevation(gx - 1.0, gy)) * 0.5).astype(np.float32)
-    dzdy = ((M.elevation(gx, gy + 1.0) - M.elevation(gx, gy - 1.0)) * 0.5).astype(np.float32)
+    mpt = int(round(gx.shape[1] / M.W))                       # mask cells per tile
+    p, st = 9 * mpt, 3 * mpt // 4                             # (every step below is a whole number of cells, so the land's asked for once)
+    assert st * 4 == 3 * mpt
+    x0, y0, h, w = float(gx[0, 0]), float(gy[0, 0]), *gx.shape
+    wx, wy = np.meshgrid(x0 + np.arange(-p, w + mpt) / mpt, y0 + np.arange(-p, h + mpt) / mpt)
+    wide = np.asarray(M.elevation(wx, wy), np.float32)
+    cut = lambda dx, dy: wide[p + dy:p + dy + h, p + dx:p + dx + w]                          # noqa: E731
+    elev = cut(0, 0)
+    dzdx = ((cut(mpt, 0) - cut(-mpt, 0)) * 0.5).astype(np.float32)
+    dzdy = ((cut(0, mpt) - cut(0, -mpt)) * 0.5).astype(np.float32)
     shadow = np.zeros_like(elev)
     for k in range(1, RELIEF_SHADOW_STEPS + 1):
-        ahead = np.asarray(M.elevation(gx - k * 0.75, gy - k * 0.75), np.float32)
-        shadow = np.maximum(shadow, smoothstep(0.3, 1.8, ahead - elev - k * 0.22))
+        shadow = np.maximum(shadow, smoothstep(0.3, 1.8, cut(-k * st, -k * st) - elev - k * 0.22))
     high = smoothstep(0.6, 1.4, elev)
-    mpt = gx.shape[1] / M.W                                   # mask cells per tile
     around = _ndi.gaussian_filter(high, sigma=3.0 * mpt)
     enclosure = (around * (1 - high)).astype(np.float32)
     return dict(dzdx=dzdx, dzdy=dzdy, shadow=shadow.astype(np.float32), enclosure=enclosure, high=high)

@@ -203,10 +203,15 @@ def main():
     preview = None
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
-    P = Painter(D.W, D.H, TEX_DIR, seed=23)
+    from tools.durotar_tally import tally
+    from tools.zone_shapes import hook_baker, tex_dir
+    print(f"the count's at {tally(D) * 5}")
+    mat_dir = tex_dir(D, TEX_DIR)
+    P = Painter(D.W, D.H, mat_dir, seed=23)
     scores = build_scores(P)
     out = ROOT / D.BAKED_DIR
-    written = P.bake(MATERIALS, scores, out, chunk_tiles=20, post=post)
+    mats, finish = hook_baker(D, P, scores, MATERIALS, mat_dir, post)
+    written = P.bake(mats, scores, out, chunk_tiles=20, post=finish)
     print(f"baked {len(written)} chunks -> {out}")
     if preview:
         sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 6
