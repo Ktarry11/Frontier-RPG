@@ -55,6 +55,17 @@ def dim(name, f):
     return out
 
 
+def tint(name, rgb, tag):
+    """A coloured copy of a seamless material (generated once, committed)."""
+    out = f"durotar_caves/materials/{Path(name).name}_{tag}"
+    fn = TEX / (out + ".png")
+    if not fn.exists():
+        im = np.asarray(Image.open(TEX / (name + ".png")).convert("RGB"), np.float32)
+        im = im.mean(2, keepdims=True) * 0.65 + im * 0.35
+        Image.fromarray(np.clip(im * np.array(rgb, np.float32), 0, 255).astype(np.uint8)).save(fn)
+    return out
+
+
 # ---------------------------------------------------------------- the specs
 SPECS = {}
 
@@ -301,6 +312,11 @@ def bake_spec(key, preview=None):
         for i, (k, grid) in enumerate(spec.get(group, {}).items()):
             soft = P.tile_mask(grid, 0.5, spec.get("mask_noise", 0.05), key + "_" + k, sigma=0.55, soft=True)
             S[k] = np.where(soft > 0, 1.2 + 0.02 * i + 6 * np.clip(soft, 0, 0.3), -1.0).astype(np.float32)
+    # FLOOR SHAPES (23 Dec 2026): {key: a tools/zone_shapes.py shape}, for a drawing on the floor too fine for a tile grid.
+    shapes = spec.get("floor_shapes", {})
+    for i, (k, sh) in enumerate(shapes.items()):
+        v = sh(P.gx, P.gy)
+        S[k] = np.where(v > 0, 1.6 + 0.5 * i + 6 * np.clip(v, 0, 0.3), -1.0).astype(np.float32)
     S = finish_scores(S, fk, wk, wall_f, d_in, n_big)
 
     fields = dict(wall_f=wall_f.astype(np.float32), d_in=d_in.astype(np.float32),
@@ -312,6 +328,10 @@ def bake_spec(key, preview=None):
     # its rooms from whatever material is actually in them.
     for gk in spec.get("glow_floors", ()):
         ell = spec["floors"].get(gk, [])
+        if gk in shapes:
+            m = (shapes[gk](P.gx, P.gy) > 0) & (wall_f <= 0.1)
+            fields[f"d_{gk}"] = ndi.gaussian_filter(P.edt(~m) / MASK_PX, 1.0).astype(np.float32)
+            continue
         if gk in masks:                                             # an exact region (glow_masks), measured the same way
             m = (P.tile_mask(masks[gk], 0.5, 0.05, key + "_glow_" + gk, sigma=0.8)) & (wall_f <= 0.1)
             fields[f"d_{gk}"] = ndi.gaussian_filter(P.edt(~m) / MASK_PX, 1.0).astype(np.float32)

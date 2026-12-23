@@ -138,7 +138,7 @@ def rehome(module, seed=0, also_open=()):
         if r.get("zone") in slugs and r.get("x") is not None:
             opened |= {(r["x"] + dx, r["y"] + dy) for dx in range(-1, 2) for dy in range(-1, 2)}
     spec = getattr(M, "SPEC", None)
-    if spec is None:
+    if spec is None and not getattr(M, "LAND", None):
         print(f"{name}: only its paint changed, so its secrets are where they were")
         return
     if getattr(spec, "chasm", None):

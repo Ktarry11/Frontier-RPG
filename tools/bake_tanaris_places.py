@@ -204,57 +204,45 @@ def _rect_dots(x0, y0, x1, y1, r):
     return _dots([((x0 + x1) / 2, y0), ((x0 + x1) / 2, y1)], r=r)
 
 
-# ONYXHOLLOW. A town cut into rock, lit by its own forges. Three grounds and no more: the swept
-# stone of the two streets, the trodden grit everywhere else, and slag where the fires are. The
-# only light is the forge glow, which is warm, and it falls where the work is.
+# ONYXHOLLOW, THE FACE (23 Dec 2026). The rock he's made of, his skin (the hollow's grit), and two things lit: his eyes and the slag that runs
+# down the braids of his beard. The hall, the Row and the road are his nose, his moustache and the parting.
 SPECS["onyxhollow"] = lambda: dict(
     build="build_onyxhollow_baked", seed=5054, slug="onyxhollow",
     materials={
         "yard":    M(dim(TM + "tmp_basalt", 0.62), None, 1.5),
+        "socket":  M(dim(TM + "tmp_basalt", 0.26), None, 1.5),
         "street":  M(dim(TM + "kv_flagstone", 1.35), None, 1.0),
-        "ember":   M(dim(TM + "tmp_ironslag", 0.70), None, 1.5),
+        "stone":   M(dim(TM + "kv_flagstone", 1.75), None, 1.0),
+        "ember":   M(dim(TM + "tmp_ironslag", 0.95), None, 1.5),
+        "braid":   M(dim(TM + "tmp_ironslag", 0.70), None, 1.5),
+        "pupil":   M(dim(TM + "tmp_basalt", 0.20), None, 1.5),
         "wall":    M(dim(UD + "ud_rock_wall", 0.80), None, 2.0),
     },
-    floor_keys=["yard", "street", "ember"],
-    wall_keys=["wall"],
-    floors={
-        "street": _rect_dots(*OH.ANVIL_ROAD, r=3.6) + _rect_dots(*OH.FORGE_ROW, r=2.8)
-                  + [(50, 30, 12, 6), (50, 77, 5, 5)],
-        "ember":  [(77, 69, 7, 3.5), (22, 69, 6, 3), (86, 46, 4, 3), (32, 60, 3, 2.5)],
-    },
-    walls={},
-    pools=[],
-    glow_floors=("ember",),
+    floor_keys=["yard", "socket", "street", "stone", "ember", "braid", "pupil"],
+    wall_keys=["wall"], floors={}, walls={}, pools=[],
+    floor_shapes={"socket": OH.SOCKETS, "street": OH.ROAD, "stone": OH.BROWS + OH.NOSE + OH.MOUSTACHE, "braid": OH.BRAIDS, "ember": OH.EYES, "pupil": OH.PUPILS},
+    glow_floors=("ember", "braid"),
     cfg=dict(ao=0.44, depth=0.70, lip=18, lip_col=(1.0, 0.70, 0.45), deep_dark=0.40,
-             foam_col=(170, 210, 215), glows=[("d_ember", (170, 70, 16), 3.2, 0.80)]),
+             foam_col=(170, 210, 215), glows=[("d_ember", (215, 96, 20), 3.4, 1.0), ("d_braid", (150, 58, 14), 1.8, 0.75)]),
 )
 
 
-# FOURTH PEG (Kyle, 16 Nov 2026: "Lets make Fourth Peg an ACTUAL town"). The Sands' own gold sand, so the town reads
-# as the same desert; the streets are beaten hardpan, where the carts and the survey crews walk; the square is buried
-# flagstone round the peg, the one paved thing a road survey has managed to lay.
-def _fp_floors():
-    S, C, Q = FP.STREET, FP.CROSS, FP.SQUARE
-    street = _rect_dots(S["x0"], S["y0"], S["x1"], S["y1"], 2.8) + _rect_dots(C["x0"], C["y0"], C["x1"], C["y1"], 2.8)
-    for (p, q) in FP.LANES:
-        street += _dots([p, q], r=2.0)
-    square = [((Q["x0"] + Q["x1"]) / 2, (Q["y0"] + Q["y1"]) / 2, (Q["x1"] - Q["x0"]) / 2 + 1, (Q["y1"] - Q["y0"]) / 2 + 1)]
-    return {"street": street, "square": square}
-
-
+# FOURTH PEG (Kyle, 16 Nov 2026: "Lets make Fourth Peg an ACTUAL town"). The Sands' own gold sand, so the town reads as the same desert; the
+# streets are beaten hardpan and the square's buried flagstone round the peg. THE CRACK (23 Dec 2026) runs out from it to the walls.
 SPECS["fourth_peg"] = lambda: dict(
     build="build_fourth_peg_baked", seed=774, slug="fourth_peg",
     materials={
         "floor":   M(SF + "tan_sand_gold", None, 1.5),
         "street":  M(SF + "tan_hardpan_orange", None, 1.5),
         "square":  M(SF + "tan_flagstone_buried"),
+        "lip":     M(dim(SF + "tan_hardpan_orange", 0.60), None, 1.5),
+        "crack":   M(dim(SF + "tan_basalt_grit", 0.09), None, 1.5),
+        "plank":   M(SF + "tan_plank_bleached"),
         "wall":    M(SF + "tan_sandstone_floor", None, 2.0),
     },
-    floor_keys=["floor", "street", "square"],
-    wall_keys=["wall"],
-    floors=_fp_floors(),
-    walls={},
-    pools=[],
+    floor_keys=["floor", "street", "square", "lip", "crack", "plank"],
+    wall_keys=["wall"], floors={}, walls={}, pools=[],
+    floor_shapes={"street": FP.STREETS, "square": FP.FLAGS, "lip": FP.CRACKS.grow(0.3), "crack": FP.CRACKS, "plank": FP.PLANKS},
     cfg=dict(ao=0.22, depth=0.26, lip=14, lip_col=(1.0, 0.94, 0.78), deep_dark=0.22,
              foam_col=(215, 240, 240), glows=[]),
 )
