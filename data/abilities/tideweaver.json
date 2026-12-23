@@ -31,7 +31,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Lash an enemy with freezing brine, dealing Frost damage.",
+      "description": "Deals Frost damage.",
       "ranks": [
         {
           "rank": 1,
@@ -96,6 +96,132 @@
       "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_frostbolt: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
     },
     {
+      "ability_id": "tideweaver_salt_in_the_wound",
+      "name": "Salt in the Wound",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_dot",
+      "duration": 3,
+      "stat_mods": {},
+      "description": "Deals Nature damage each turn for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 2,
+          "cost": 25,
+          "effect_value": 39
+        },
+        {
+          "rank": 2,
+          "level_req": 11,
+          "cost": 30,
+          "effect_value": 49
+        },
+        {
+          "rank": 3,
+          "level_req": 19,
+          "cost": 36,
+          "effect_value": 61
+        },
+        {
+          "rank": 4,
+          "level_req": 28,
+          "cost": 44,
+          "effect_value": 73
+        },
+        {
+          "rank": 5,
+          "level_req": 37,
+          "cost": 50,
+          "effect_value": 85
+        },
+        {
+          "rank": 6,
+          "level_req": 46,
+          "cost": 57,
+          "effect_value": 97
+        },
+        {
+          "rank": 7,
+          "level_req": 56,
+          "cost": 63,
+          "effect_value": 110
+        }
+      ],
+      "cast_speed": "instant",
+      "damage_school": "nature",
+      "icon_id": "tideweaver_salt_in_the_wound",
+      "tide": "rises",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from shaman_flame_shock: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_undertow",
+      "name": "Undertow",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Frost damage. Always a critical strike on an enemy with Salt in the Wound.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 4,
+          "cost": 20,
+          "effect_value": 32
+        },
+        {
+          "rank": 2,
+          "level_req": 10,
+          "cost": 24,
+          "effect_value": 37
+        },
+        {
+          "rank": 3,
+          "level_req": 16,
+          "cost": 29,
+          "effect_value": 42
+        },
+        {
+          "rank": 4,
+          "level_req": 22,
+          "cost": 34,
+          "effect_value": 46
+        },
+        {
+          "rank": 5,
+          "level_req": 30,
+          "cost": 40,
+          "effect_value": 52
+        },
+        {
+          "rank": 6,
+          "level_req": 38,
+          "cost": 45,
+          "effect_value": 58
+        },
+        {
+          "rank": 7,
+          "level_req": 46,
+          "cost": 51,
+          "effect_value": 64
+        },
+        {
+          "rank": 8,
+          "level_req": 54,
+          "cost": 57,
+          "effect_value": 70
+        }
+      ],
+      "damage_school": "frost",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_undertow",
+      "tide": "rises",
+      "wave": true,
+      "crits_if_target_has": "tideweaver_salt_in_the_wound",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_frostbolt: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
       "ability_id": "tideweaver_mending_current",
       "name": "Mending Current",
       "resource_type": "mana",
@@ -103,7 +229,7 @@
       "effect_type": "hot",
       "duration": 4,
       "stat_mods": {},
-      "description": "Wrap an ally in a small current that heals them each turn.",
+      "description": "Heals an ally each turn.",
       "ranks": [
         {
           "rank": 1,
@@ -169,11 +295,11 @@
       "effect_type": "buff",
       "duration": 3,
       "stat_mods": {},
-      "description": "Cover an ally in a skin of brine that absorbs damage.",
+      "description": "Shields an ally, absorbing damage.",
       "ranks": [
         {
           "rank": 1,
-          "level_req": 8,
+          "level_req": 6,
           "cost": 45,
           "effect_value": 33
         },
@@ -224,7 +350,7 @@
       "effect_type": "dispel",
       "duration": 0,
       "stat_mods": {},
-      "description": "Wash the blood clean, removing a poison and a disease from an ally.",
+      "description": "Removes one poison and one disease from an ally.",
       "target_type": "ally",
       "ranks": [
         {
@@ -253,11 +379,11 @@
       "stat_mods": {
         "hit_chance_spell": -80
       },
-      "description": "Still the water round an enemy caster, interrupting them. They can't cast for a turn.",
+      "description": "Interrupts an enemy caster and stops them casting for 1 turn.",
       "ranks": [
         {
           "rank": 1,
-          "level_req": 14,
+          "level_req": 8,
           "cost": 45,
           "effect_value": 100
         }
@@ -277,7 +403,7 @@
       "effect_type": "debuff",
       "duration": 1,
       "stat_mods": {},
-      "description": "Low tide only. The deep pulls at one enemy and it loses its next turn. The current holds you too, so the next spell you cast can't rise the tide.",
+      "description": "Only at low tide (2 or less). An enemy loses its next turn. The next spell you cast doesn't raise the tide.",
       "ranks": [
         {
           "rank": 1,
@@ -313,7 +439,7 @@
       "effect_type": "restore_resource",
       "duration": 0,
       "target_type": "self",
-      "description": "Breathe in the sea. You recover a large share of your Mana.",
+      "description": "Restores Mana to you.",
       "ranks": [
         {
           "rank": 1,
@@ -341,7 +467,7 @@
       "stat_mods": {
         "hp5": 1
       },
-      "description": "Bind the party to your tide. Everyone regains a little health every turn.",
+      "description": "The party regains health every turn.",
       "ranks": [
         {
           "rank": 1,
@@ -403,7 +529,7 @@
       "stat_mods": {
         "spell_damage_taken_pct": 3
       },
-      "description": "Salt eats through an enemy's protection. Its magic shields are stripped away, any new one it gains for three turns is only half as strong, and it takes 3% more spell damage.",
+      "description": "Removes an enemy's magic shields. For 3 turns, new shields it gains are 50% weaker.",
       "ranks": [
         {
           "rank": 1,
@@ -472,7 +598,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.4
       },
-      "description": "Slip beneath the surface. You take less damage this turn and enemies lose interest in you.",
+      "description": "You take 40% less damage for 1 turn, and enemies lose interest in you.",
       "ranks": [
         {
           "rank": 1,
@@ -496,7 +622,7 @@
       "effect_type": "shapeshift",
       "duration": 0,
       "stat_mods": {},
-      "description": "Wake the leviathan in your blood. Your armor from gear is greatly increased, you take on more Stamina, and the health you regain each turn from Spirit is doubled. Your threat is tripled and your damage is lower while you hold this shape.",
+      "description": "Tank form. Dodge rises with your Spirit, and Leviathan's Blood heals you for twice as much.",
       "target_type": "self",
       "ranks": [
         {
@@ -525,7 +651,7 @@
       "stat_mods": {
         "taunt": 1
       },
-      "description": "Taunt. A bellow from the deep forces an enemy to attack you.",
+      "description": "Taunt. Forces an enemy to attack you.",
       "ranks": [
         {
           "rank": 1,
@@ -556,7 +682,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Crush an enemy in the leviathan's grip, dealing Frost damage and a great deal of threat.",
+      "description": "Deals Frost damage and causes twice the usual threat.",
       "ranks": [
         {
           "rank": 1,
@@ -620,7 +746,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Sweep the great tail through an enemy and up to two beside it, dealing Frost damage.",
+      "description": "Deals Frost damage to an enemy and up to 2 beside it.",
       "target_type": "enemy_aoe",
       "ranks": [
         {
@@ -678,7 +804,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Strike the seabed. Brine bursts up under every enemy in a row, dealing a little Frost damage and plenty of threat.",
+      "description": "Deals Frost damage to every enemy in a row, with extra threat.",
       "ranks": [
         {
           "rank": 1,
@@ -736,7 +862,7 @@
       "effect_type": "dot",
       "duration": 3,
       "stat_mods": {},
-      "description": "Lash an enemy with the leviathan's frozen tail. The cold bites into it as Frost damage every turn for three turns, and the lash itself draws its attention to you.",
+      "description": "Deals Frost damage each turn for 3 turns, with extra threat.",
       "ranks": [
         {
           "rank": 1,
@@ -799,7 +925,7 @@
       "effect_type": "heal",
       "duration": 0,
       "target_type": "self",
-      "description": "Draw on the leviathan's blood to heal yourself.",
+      "description": "Heals you.",
       "ranks": [
         {
           "rank": 1,
@@ -865,7 +991,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.1
       },
-      "description": "At the crest. Every barnacle you've grown hardens into a shell that absorbs damage, more for each one, and you take less damage for three turns. Your health per turn stops while it holds.",
+      "description": "Only at the crest (5 tide). Shields you, absorbing damage, 20% more for each barnacle it spends. You take 10% less damage for 3 turns, and your health per turn stops while it lasts.",
       "ranks": [
         {
           "rank": 1,
@@ -908,7 +1034,7 @@
       "stat_mods": {
         "threat_generation_pct": -30
       },
-      "description": "Low tide only. Settle into your old hide. Your health per turn is doubled for two turns, but your threat drops while it lasts.",
+      "description": "Only at low tide (2 or less). Doubles your health per turn for 2 turns. Your threat is 30% lower while it lasts.",
       "ranks": [
         {
           "rank": 1,
@@ -962,7 +1088,7 @@
       "stat_mods": {
         "taunt": 1
       },
-      "description": "Call out with the leviathan's voice. Every enemy in a row turns to attack you.",
+      "description": "Taunt. Forces every enemy in a row to attack you.",
       "target_type": "enemy_aoe",
       "ranks": [
         {
@@ -993,7 +1119,7 @@
       "stat_mods": {
         "max_health_pct": 0.3
       },
-      "description": "Tear off the old hide. Your maximum health rises by 30% for four turns.",
+      "description": "Increases your maximum health by 30% for 4 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1022,7 +1148,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.5
       },
-      "description": "Endure like the deep endures. You take half damage for two turns.",
+      "description": "You take 50% less damage for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1049,7 +1175,7 @@
       "effect_type": "heal",
       "duration": 0,
       "target_type": "self",
-      "description": "Ebb. Let the tide bleed out of you and heal yourself, more for every point you let go.",
+      "description": "Uses all your tide. Heals you, plus 4% of your maximum health for each point used.",
       "ranks": [
         {
           "rank": 1,
@@ -1113,7 +1239,7 @@
       "effect_type": "hot",
       "duration": 4,
       "stat_mods": {},
-      "description": "Lay a strong current on an ally. It heals them each turn and washes out a poison or a disease as it runs.",
+      "description": "Heals an ally each turn, and removes a poison or a disease each time it heals.",
       "ranks": [
         {
           "rank": 1,
@@ -1189,7 +1315,7 @@
       "effect_type": "hot",
       "duration": 2,
       "stat_mods": {},
-      "description": "Gentle rain on the whole party, healing everyone a little each turn.",
+      "description": "Heals the whole party each turn.",
       "ranks": [
         {
           "rank": 1,
@@ -1241,7 +1367,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "A heal that rises with the water: the higher the tide, the more it heals.",
+      "description": "Heals an ally, 8% more for each point of tide you have.",
       "ranks": [
         {
           "rank": 1,
@@ -1316,7 +1442,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "At the crest. A great wave heals the whole party. It washes away every current you have running, but the healing they still had left becomes a short shield on whoever they were on.",
+      "description": "Only at the crest (5 tide). Heals the whole party and ends all your currents. Each ally gets a shield worth half the healing their current had left, up to 15% of their maximum health, for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1367,7 +1493,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "Low tide only. A cheap, gentle heal that settles on an ally at the start of your next turn.",
+      "description": "Only at low tide (2 or less). Heals an ally at the start of your next turn.",
       "ranks": [
         {
           "rank": 1,
@@ -1443,7 +1569,7 @@
       "cooldown": 4,
       "effect_type": "hot",
       "duration": 4,
-      "description": "Call up a spring beneath the party that heals everyone each turn.",
+      "description": "Heals the whole party each turn.",
       "target_type": "party",
       "ranks": [
         {
@@ -1489,7 +1615,7 @@
       "effect_type": "restore_resource",
       "duration": 0,
       "target_type": "self",
-      "description": "Low tide only. Your currents on allies who are already well run back to you as Mana. The currents it pays for end.",
+      "description": "Only at low tide (2 or less). Ends your currents on allies above 80% health. You get back 3% of your maximum Mana for each one.",
       "ranks": [
         {
           "rank": 1,
@@ -1523,7 +1649,7 @@
         "hp5": 8,
         "mp5": 6
       },
-      "description": "The Bell Mother's grace. The whole party regains health and Mana each turn for three turns.",
+      "description": "The whole party regains health and Mana each turn for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1550,7 +1676,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "Emergency. Water surges up under an ally and heals them for a great deal at once.",
+      "description": "Emergency heal for one ally.",
       "ranks": [
         {
           "rank": 1,
@@ -1597,7 +1723,7 @@
       "target_type": "ally",
       "buff_scope": "combat",
       "stat_mods": {},
-      "description": "Emergency. The leviathan holds an ally. For two turns they can't fall below 1 health.",
+      "description": "An ally can't fall below 1 health for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1632,7 +1758,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.2
       },
-      "description": "Emergency. A dome of water over the whole party. Everyone takes 20% less damage for two turns.",
+      "description": "The whole party takes 20% less damage for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1659,7 +1785,7 @@
       "effect_type": "hot",
       "duration": 3,
       "stat_mods": {},
-      "description": "Ebb. The spring spills over its banks. Every point you let go becomes a short healing current, most injured ally first, one each before anyone gets a second.",
+      "description": "Uses all your tide. Each point becomes a short healing current on an ally, the most injured first.",
       "ranks": [
         {
           "rank": 1,
@@ -1734,7 +1860,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Crush an enemy with the weight of the deep, dealing Shadow damage and laying a stack of Pressure that pushes it back in the turn order.",
+      "description": "Deals Shadow damage and lays 1 stack of Pressure, which pushes the enemy's next turn back.",
       "ranks": [
         {
           "rank": 1,
@@ -1809,7 +1935,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A lance of black water and ice. It deals Frost damage, more for each stack of Pressure on the target.",
+      "description": "Deals Frost damage, 8% more for each stack of Pressure on the target.",
       "ranks": [
         {
           "rank": 1,
@@ -1859,7 +1985,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A spike of black ice through an enemy and the one beside it, dealing Frost damage.",
+      "description": "Deals Frost damage to an enemy and the one beside it.",
       "ranks": [
         {
           "rank": 1,
@@ -1912,7 +2038,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Drag a whole row down into the dark. Every enemy in it takes Shadow damage and a stack of Pressure.",
+      "description": "Deals Shadow damage to every enemy in a row and lays 1 stack of Pressure on each.",
       "ranks": [
         {
           "rank": 1,
@@ -1970,7 +2096,7 @@
       "effect_type": "spell_dot",
       "duration": 4,
       "stat_mods": {},
-      "description": "Soak an enemy in black brine from the trench floor. It takes Frost damage every turn for four turns and a stack of Pressure that pushes it back in the turn order.",
+      "description": "Deals Frost damage each turn for 4 turns and lays 1 stack of Pressure.",
       "ranks": [
         {
           "rank": 1,
@@ -2045,7 +2171,7 @@
       "effect_type": "dot",
       "duration": 4,
       "stat_mods": {},
-      "description": "Something pale fastens on an enemy from far below. It takes Shadow damage every turn, and the bite grows heavier the longer it holds.",
+      "description": "Deals Shadow damage each turn.",
       "ranks": [
         {
           "rank": 1,
@@ -2108,7 +2234,7 @@
       "effect_type": "spell_dot",
       "duration": 3,
       "stat_mods": {},
-      "description": "Stir up a choking cloud of silt over a whole row. Every enemy in it takes Shadow damage each turn for three turns.",
+      "description": "Deals Shadow damage to every enemy in a row each turn for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -2159,7 +2285,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "At the crest. Every stack of Pressure on every enemy in a row collapses at once, dealing Shadow damage for each stack and pushing them back. You sink with them, so your own next turn comes later.",
+      "description": "Only at the crest (5 tide). Spends all Pressure on a row of enemies. Deals Shadow damage, 20% more for each stack, and pushes their next turns back 25%. Your own next turn is pushed back 15%.",
       "ranks": [
         {
           "rank": 1,
@@ -2207,7 +2333,7 @@
       "stat_mods": {
         "crit_chance_spell": 100
       },
-      "description": "Low tide only. The cold of the trench settles in. Your next Abyss spell is certain to strike critically, but it can't rise the tide.",
+      "description": "Only at low tide (2 or less). Your next Abyss spell is a critical strike. It doesn't raise the tide.",
       "ranks": [
         {
           "rank": 1,
@@ -2259,7 +2385,7 @@
       "effect_type": "debuff",
       "duration": 2,
       "stat_mods": {},
-      "description": "Low tide only. Seal an enemy in a bubble of black water for two turns. Damage breaks it, and it acts the moment it's free.",
+      "description": "Only at low tide (2 or less). Traps an enemy for 2 turns. Damage breaks it, and the enemy acts as soon as it's free.",
       "ranks": [
         {
           "rank": 1,
@@ -2286,7 +2412,7 @@
       "effect_type": "dispel",
       "duration": 0,
       "stat_mods": {},
-      "description": "The Trench Ghost's stare removes a magic effect from an enemy.",
+      "description": "Removes one magic effect from an enemy.",
       "ranks": [
         {
           "rank": 1,
@@ -2314,7 +2440,7 @@
       "stat_mods": {
         "magic_damage_taken_pct": 5
       },
-      "description": "Chain an enemy to the seabed. It takes 5% more magic damage for four turns.",
+      "description": "The enemy takes 5% more magic damage for 4 turns.",
       "dispel_type": "curse",
       "ranks": [
         {
@@ -2371,7 +2497,7 @@
       "effect_type": "buff",
       "duration": 4,
       "stat_mods": {},
-      "description": "Wrap yourself in a shell of black ice that absorbs damage.",
+      "description": "Shields you, absorbing damage.",
       "ranks": [
         {
           "rank": 1,
@@ -2414,7 +2540,7 @@
       "stat_mods": {
         "haste": 20
       },
-      "description": "For three turns every stack of Pressure you lay counts twice, and you cast faster.",
+      "description": "For 3 turns, you lay twice as many stacks of Pressure and have more haste.",
       "ranks": [
         {
           "rank": 1,
@@ -2442,7 +2568,7 @@
       "effect_type": "restore_resource",
       "duration": 0,
       "target_type": "self",
-      "description": "Ebb. Gasp for air. You recover Mana, and your next turn comes sooner, more for every point you let go.",
+      "description": "Uses all your tide. Each point gives back 2.5% of your maximum Mana and brings your next turn 12% sooner.",
       "ranks": [
         {
           "rank": 1,
@@ -2471,7 +2597,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A quick burst of stinging spray, dealing Nature damage.",
+      "description": "Deals Nature damage.",
       "ranks": [
         {
           "rank": 1,
@@ -2546,7 +2672,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A wave breaks across a whole row, dealing Frost damage to every enemy in it.",
+      "description": "Deals Frost damage to every enemy in a row.",
       "target_type": "enemy_aoe",
       "ranks": [
         {
@@ -2604,7 +2730,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Two currents cross, striking two different enemies for Nature damage.",
+      "description": "Deals Nature damage to 2 enemies.",
       "ranks": [
         {
           "rank": 1,
@@ -2657,7 +2783,7 @@
       "effect_type": "spell_dot",
       "duration": 4,
       "stat_mods": {},
-      "description": "A squall of freezing sleet settles over an enemy and won't blow out. It takes Frost damage every turn for four turns.",
+      "description": "Deals Frost damage each turn for 4 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -2733,7 +2859,7 @@
       "stat_mods": {
         "forced_front": 1
       },
-      "description": "A whirlpool churns through a row, dealing Frost damage and dragging its enemies into the front row for two turns.",
+      "description": "Deals Frost damage to every enemy in a row and drags them into the front row for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -2785,7 +2911,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "At the top of the flood. A towering wave crashes into one enemy for massive Frost damage, more for every stack of Groundswell it spends.",
+      "description": "Only at the top of the flood (5 tide). Deals Frost damage, 5% more for each stack of Groundswell it spends.",
       "ranks": [
         {
           "rank": 1,
@@ -2848,7 +2974,7 @@
       "effect_type": "enable_instant_cast",
       "duration": 0,
       "stat_mods": {},
-      "description": "Low tide only. The calm before the storm. Your next spell is instant, but this one doesn't move the tide.",
+      "description": "Only at low tide (2 or less). Your next spell is instant. This one doesn't move the tide.",
       "ranks": [
         {
           "rank": 1,
@@ -2877,7 +3003,7 @@
       "stat_mods": {
         "forced_back": 1
       },
-      "description": "Low tide only. The wake shoves an enemy into the back row for two turns. The backwash pulls one from the back row forward to take its place.",
+      "description": "Only at low tide (2 or less). Moves an enemy into the back row for 2 turns and pulls one from the back row to the front.",
       "ranks": [
         {
           "rank": 1,
@@ -2926,7 +3052,7 @@
         "nature_damage_taken_pct": 5,
         "frost_damage_taken_pct": 5
       },
-      "description": "Drench an enemy in freezing spray. It takes 5% more Nature and Frost damage from everyone for four turns.",
+      "description": "The enemy takes 5% more Nature and Frost damage from everyone for 4 turns.",
       "dispel_type": "curse",
       "ranks": [
         {
@@ -2983,7 +3109,7 @@
       "effect_type": "buff",
       "duration": 4,
       "stat_mods": {},
-      "description": "A wall of storm water circles you, absorbing damage.",
+      "description": "Shields you, absorbing damage.",
       "ranks": [
         {
           "rank": 1,
@@ -3026,7 +3152,7 @@
       "stat_mods": {
         "haste": 20
       },
-      "description": "For three turns one spell a turn moves the tide an extra step, Groundswell can't break, and you cast faster.",
+      "description": "For 3 turns, one spell each turn moves the tide 1 extra step, Groundswell can't reset, and you have more haste.",
       "ranks": [
         {
           "rank": 1,
@@ -3056,7 +3182,7 @@
       "stat_mods": {
         "haste": 10
       },
-      "description": "Ebb. Turn the tide early, from any height between low and high. You cast a little faster for two turns as it swings.",
+      "description": "Changes the tide's direction. Needs between 1 and 4 tide. You have more haste for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -3086,7 +3212,7 @@
       "stat_mods": {
         "armor_pct": 15
       },
-      "description": "Grow coral over an ally's armor, raising it by 15% for three turns.",
+      "description": "Increases an ally's armor by 15% for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -3097,13 +3223,13 @@
         {
           "cost": 45,
           "rank": 2,
-          "level_req": 27,
+          "level_req": 28,
           "effect_value": 46
         },
         {
           "cost": 45,
           "rank": 3,
-          "level_req": 34,
+          "level_req": 35,
           "effect_value": 60
         },
         {
@@ -3146,7 +3272,7 @@
       "stat_mods": {
         "damage_dealt_pct": -10
       },
-      "description": "A great wake rolls out from you. Every enemy in a row gives you threat and hits 10% softer for two turns.",
+      "description": "Gives you threat on every enemy in a row, and they deal 10% less damage for 2 turns.",
       "target_type": "enemy_aoe",
       "ranks": [
         {
@@ -3213,7 +3339,7 @@
       "stat_mods": {
         "armor_pct": 10
       },
-      "description": "The Walking Hill rises in you. For three turns the tide can't fall, every blow on you rises it, and every crest breaks into a half-strength Barnacle Skin by itself.",
+      "description": "For 3 turns, your tide can't fall, every hit you take raises it by 1, and reaching the crest casts a Barnacle Skin at half strength.",
       "ranks": [
         {
           "rank": 1,
@@ -3243,7 +3369,7 @@
       "target_type": "self",
       "buff_scope": "combat",
       "stat_mods": {},
-      "description": "For three turns, the next blow that would kill you leaves you at 1 health and fills the tide.",
+      "description": "For 3 turns, the next hit that would kill you leaves you at 1 health and fills your tide.",
       "ranks": [
         {
           "rank": 1,
@@ -3274,7 +3400,7 @@
       "effect_type": "dispel",
       "duration": 0,
       "stat_mods": {},
-      "description": "A bell rings under the water, removing one magic effect from every member of the party.",
+      "description": "Removes one magic effect from every member of the party.",
       "ranks": [
         {
           "rank": 1,
@@ -3303,7 +3429,7 @@
       "effect_type": "hot",
       "duration": 2,
       "stat_mods": {},
-      "description": "Water flowers open round the whole party, laying a healing current on everyone.",
+      "description": "Puts a healing current on everyone in the party.",
       "ranks": [
         {
           "rank": 1,
@@ -3355,7 +3481,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "The great bell tolls. The whole party is healed, every current you have running ticks at once, and the tide rises two.",
+      "description": "Heals the whole party, makes every current you have running heal once at once, and raises the tide by 2.",
       "ranks": [
         {
           "rank": 1,
@@ -3408,7 +3534,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.8
       },
-      "description": "Sink out of sight. For a turn almost nothing can touch you, and you come back with two points of tide.",
+      "description": "You take 80% less damage for 1 turn, and the tide rises by 2.",
       "ranks": [
         {
           "rank": 1,
@@ -3438,7 +3564,7 @@
       "stat_mods": {
         "haste": 10
       },
-      "description": "The Trench Ghost rises behind you for three turns, pushing every enemy back a little each turn and rising the tide.",
+      "description": "For 3 turns, every enemy's next turn is pushed back 12% each turn and the tide rises by 1.",
       "ranks": [
         {
           "rank": 1,
@@ -3466,7 +3592,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "The old serpent's tail thrashes through a row, dealing Nature damage to every enemy in it.",
+      "description": "Deals Nature damage to every enemy in a row.",
       "ranks": [
         {
           "rank": 1,
@@ -3528,7 +3654,7 @@
         "forced_front": 1,
         "magic_damage_taken_pct": 5
       },
-      "description": "Kelp tangles a row. Its enemies are held in the front row and take 5% more magic damage for three turns.",
+      "description": "Holds a row of enemies in the front row for 3 turns. They take 5% more magic damage.",
       "dispel_type": "curse",
       "ranks": [
         {
@@ -3589,7 +3715,7 @@
       "stat_mods": {
         "haste": 20
       },
-      "description": "Grandmother Coil wraps round you. For three turns every spell counts as both flood and ebb, and Groundswell can't break.",
+      "description": "For 3 turns, every spell gets both the flood and ebb bonuses, and Groundswell can't reset.",
       "ranks": [
         {
           "rank": 1,

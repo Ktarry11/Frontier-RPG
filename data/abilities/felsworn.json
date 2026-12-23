@@ -110,7 +110,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A slow green ball of fel fire.",
+      "description": "Deals Fire and Shadow damage.",
       "ranks": [
         {
           "rank": 1,
@@ -395,7 +395,7 @@
       "effect_type": "buff",
       "duration": 3,
       "stat_mods": {},
-      "description": "Hatred holds together better than most armour: a shield for 15% of your maximum health.",
+      "description": "Shields you, absorbing damage for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -436,11 +436,11 @@
       "stat_mods": {
         "haste": -20.0
       },
-      "description": "Their legs go heavy and their words come slow.",
+      "description": "Lowers an enemy's haste for 3 turns.",
       "ranks": [
         {
           "rank": 1,
-          "level_req": 10,
+          "level_req": 4,
           "cost": 20,
           "effect_value": 0
         }
@@ -698,7 +698,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "One strike with everything behind it, and it lands clean on anything still healthy enough to be confident.",
+      "description": "Strikes with both weapons, dealing Physical damage.",
       "ranks": [
         {
           "rank": 1,
@@ -1072,7 +1072,7 @@
       "stat_mods": {
         "armor": -140
       },
-      "description": "Their armour stops being the point.",
+      "description": "Lowers an enemy's armor for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1262,7 +1262,7 @@
       "effect_type": "spell_dot",
       "duration": 3,
       "stat_mods": {},
-      "description": "A slow, patient ruin set working inside them.",
+      "description": "Deals Shadow damage each turn for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1875,7 +1875,7 @@
       "stat_mods": {
         "strength": 3
       },
-      "description": "Brands your party with fel: increases their Strength for thirty minutes.",
+      "description": "Increases your party's Strength.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",
@@ -1924,7 +1924,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Take up the mantle of a fel tyrant, and dare them to come at you. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [

@@ -372,7 +372,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Your presence under the moon commands attention. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [
@@ -2448,7 +2448,7 @@
       "stat_mods": {
         "mp5": 4
       },
-      "description": "The moonwell's water, carried with you: increases your party's mana per turn for thirty minutes.",
+      "description": "Increases your party's mana per turn.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",

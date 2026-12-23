@@ -174,7 +174,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Consumes your active Seal, detonating it against the target for holy damage plus the Seal's own Judgement bonus. Requires an active Seal - matches real WoW: Judgement with no Seal up cannot be cast. Double threat while you're tanking.",
+      "description": "Consumes your active Seal and deals Holy damage, plus that Seal's own Judgement bonus. Needs an active Seal. Double threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,
@@ -1048,7 +1048,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "Calls on the Light to pull an ally back from the brink, restoring a great deal of health.",
+      "description": "Heals an ally for a large amount.",
       "ranks": [
         {
           "rank": 1,
@@ -1106,7 +1106,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "An emergency heal that restores a huge amount of health, at no Mana cost.",
+      "description": "Heals an ally for a very large amount. Costs no Mana.",
       "ranks": [
         {
           "rank": 1,
@@ -1285,7 +1285,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Holy fury draws every enemy's eye. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [
@@ -1394,7 +1394,7 @@
       "stat_mods": {
         "magic_damage_taken_pct": -20
       },
-      "description": "Your aura swells: the party takes 20% less magic damage for 2 turns.",
+      "description": "The party takes 20% less magic damage for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1550,7 +1550,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.15
       },
-      "description": "You shoulder part of every blow: the party takes 15% less damage for 2 turns.",
+      "description": "The party takes 15% less damage for 2 turns.",
       "ranks": [
         {
           "rank": 1,

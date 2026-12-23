@@ -30,7 +30,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Open a vein and throw what comes out. It costs you a little health and leaves you angrier than you were.",
+      "description": "Deals Shadow damage.",
       "ranks": [
         {
           "rank": 1,
@@ -107,7 +107,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A slower, heavier pull on your own blood that leaves you thirsty for someone else's.",
+      "description": "Deals Shadow damage.",
       "ranks": [
         {
           "rank": 1,
@@ -797,7 +797,7 @@
       "effect_type": "spell_dot",
       "duration": 4,
       "stat_mods": {},
-      "description": "A slow, patient wound that keeps you supplied while it works.",
+      "description": "Deals Shadow damage each turn for 4 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -2689,7 +2689,7 @@
       "stat_mods": {
         "stamina": 3
       },
-      "description": "Binds your party's blood to yours: increases their Stamina for thirty minutes.",
+      "description": "Increases your party's Stamina.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",
@@ -2736,7 +2736,7 @@
       "resource_type": "health",
       "cooldown": 4,
       "effect_type": "spell_damage",
-      "description": "Try to turn an enemy inside out, dealing heavy Shadow damage.",
+      "description": "Deals heavy Shadow damage.",
       "ranks": [
         {
           "rank": 1,
@@ -2805,7 +2805,7 @@
         "damage_taken_pct": -0.2,
         "healing_taken_pct": 20.0
       },
-      "description": "Enter a blood trance: you take 20% less damage and receive 20% more healing for 3 turns.",
+      "description": "You take 20% less damage and receive 20% more healing for 3 turns.",
       "target_type": "self",
       "ranks": [
         {
@@ -2846,7 +2846,7 @@
       "cooldown": 4,
       "effect_type": "spell_dot",
       "duration": 3,
-      "description": "Flood the minds of up to 5 enemies with unravelling visions, dealing Shadow damage every turn for 3 turns.",
+      "description": "Deals Shadow damage to up to 5 enemies each turn for 3 turns.",
       "target_type": "enemy_aoe",
       "max_targets": 5,
       "ranks": [
@@ -2925,7 +2925,7 @@
       "stat_mods": {
         "taunt": 1
       },
-      "description": "Calls to the blood in the target's veins, and it can think of nothing but you.",
+      "description": "Taunt. Forces an enemy to attack you.",
       "ranks": [
         {
           "rank": 1,

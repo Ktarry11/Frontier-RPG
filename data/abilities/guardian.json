@@ -105,7 +105,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Drive your shield into an enemy, the blow landing harder the heavier the shield you carry.",
+      "description": "Deals damage with your shield.",
       "ranks": [
         {
           "rank": 1,
@@ -319,11 +319,11 @@
       "stat_mods": {
         "block": 25.0
       },
-      "description": "Set your feet and angle your shield, turning aside blows that would have landed clean.",
+      "description": "Increases your chance to block for 2 turns.",
       "ranks": [
         {
           "rank": 1,
-          "level_req": 8,
+          "level_req": 4,
           "cost": 15,
           "effect_value": 0
         }
@@ -344,7 +344,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.4
       },
-      "description": "Plant your shield and weather everything coming at you.",
+      "description": "You take 40% less damage for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -416,7 +416,7 @@
         "block": 10.0,
         "haste": -5.0
       },
-      "description": "Take a braced stance: more Armor and Block, at the cost of a little haste.",
+      "description": "Increases your armor and block and lowers your haste. Only one Formation at a time.",
       "ranks": [
         {
           "rank": 1,
@@ -441,7 +441,7 @@
       "stat_mods": {
         "physical_damage_taken_pct": -10
       },
-      "description": "Hold formation with your allies, every shield covering the one beside it.",
+      "description": "You take 10% less Physical damage. Only one Formation at a time.",
       "ranks": [
         {
           "rank": 1,
@@ -468,7 +468,7 @@
         "taunt": 1,
         "threat_generation_pct": 150
       },
-      "description": "Batter your shield and single out one enemy, who can think of nothing else.",
+      "description": "Taunt. Forces an enemy to attack you.",
       "ranks": [
         {
           "rank": 1,
@@ -1264,7 +1264,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 12,
+          "level_req": 8,
           "cost": 17,
           "effect_value": 9
         },
@@ -1438,7 +1438,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Catch the blow on your shield and answer it in the same breath.",
+      "description": "Deals damage.",
       "ranks": [
         {
           "rank": 1,
@@ -1493,7 +1493,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A practised, heavy strike - the kind that buys you another turn behind the shield.",
+      "description": "Deals heavy damage.",
       "ranks": [
         {
           "rank": 1,
@@ -1585,7 +1585,7 @@
         "strength": 3,
         "agility": 3
       },
-      "description": "A song for the road: increases your party's Strength and Agility for thirty minutes.",
+      "description": "Increases your party's Strength and Agility.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",
@@ -1634,7 +1634,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Plant your feet behind the shield and hold the line. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [

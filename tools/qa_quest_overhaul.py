@@ -272,6 +272,11 @@ def main():
     # Words the writing leans on too hard (tools/qa_worn_words.py)
     from qa_worn_words import findings as worn_findings
     bad += [f"worn words: {x}" for x in worn_findings()]
+    # Five skills before level 10, talents that say their numbers, and skill text that explains (Kyle, 23 Dec 2026)
+    for _t in ("qa_early_skills", "qa_talent_numbers", "plain_skill_words"):
+        _r = _sp.run([sys.executable, f"tools/{_t}.py"], capture_output=True, text=True)
+        if _r.returncode:
+            bad.append(f"{_t}: " + "; ".join(x.strip() for x in _r.stdout.splitlines() if "FAIL" in x)[:400])
     # The creatures that walk the open world: their loops, their eyes, and getting away from them (tools/qa_roaming.py)
     from qa_roaming import findings as roaming_findings
     bad += [f"roaming: {x}" for x in roaming_findings()]

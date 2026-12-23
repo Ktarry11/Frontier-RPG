@@ -260,7 +260,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 10,
+          "level_req": 4,
           "cost": 0,
           "effect_value": 0
         }
@@ -490,7 +490,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Short, ugly, and it lands where the armour does not reach.",
+      "description": "Deals damage.",
       "ranks": [
         {
           "rank": 1,
@@ -1260,7 +1260,7 @@
       "effect_type": "buff",
       "duration": 3,
       "stat_mods": {},
-      "description": "Drive the shield into the dirt and work from behind it.",
+      "description": "Shields you, absorbing damage for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -2226,7 +2226,7 @@
       "stat_mods": {
         "shadow_resistance": 12
       },
-      "description": "Wards your party against dark magic: increases their Shadow Resistance for thirty minutes.",
+      "description": "Increases your party's Shadow Resistance.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",
@@ -2275,7 +2275,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Mark yourself as the one they have to kill first. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [

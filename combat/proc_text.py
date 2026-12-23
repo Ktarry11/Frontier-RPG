@@ -61,3 +61,40 @@ def with_odds(text, proc):
     if isinstance(icd, (int, float)) and icd > 0 and not re.search(r"once every", text, re.I):
         text = text.rstrip() + (" (Once every turn.)" if icd == 1 else f" (Once every {icd:g} turns.)")
     return text
+
+
+def talent_lines(node, character):
+    """What a proc talent does, in numbers, from the proc itself (Kyle, 23 Dec 2026: "Also values. Like what % increase?"): 55 of them said
+    "restores some mana" or "heals you", and a three-rank talent that only fires a third of the time at one point didn't say so."""
+    proc = getattr(node, "proc", None)
+    if not isinstance(proc, dict):
+        return []
+    ranks, spent = node.max_points or 1, max(1, node.points_spent or 0)
+    chance, shown, lead = proc.get("chance", 100), dict(proc), ""
+    if ranks > 1 and not proc.get("rank_scale"):
+        shown["chance"] = min(100, chance * spent)
+        # three ranks of 33% are a sure thing in the game's own rounding, and read as one
+        top = 100 if chance * ranks >= 98.5 else chance * ranks
+        lead = f"{chance:g}% chance per rank ({top:g}% at {ranks}/{ranks})"
+    elif proc.get("rank_scale"):
+        import copy
+        shown = copy.deepcopy(proc)
+        spec = shown.get("apply_effect") or {}
+        for field in proc["rank_scale"]:
+            holder, _, key = field.rpartition(".")
+            box = spec.get(holder) if holder else spec
+            if isinstance(box, dict) and isinstance(box.get(key), (int, float)):
+                box[key] = box[key] * spent
+        lead = f"At {spent}/{ranks}:"
+    book = getattr(character, "ability_book", None)
+    any_skill = next(iter(book.get_all_abilities()), None) if book is not None else None
+    text = any_skill.proc_summary(character, proc=shown) if any_skill is not None else ""
+    if not text or text.split(": ", 1)[-1].startswith("applies "):
+        return []                       # "applies Extinction for 3 turns" says less than the talent's own sentence
+    if not lead and re.search(r"\d", node.description or ""):
+        return []                       # one rank, and its sentence already has the numbers
+    if lead.startswith("At "):
+        return [f"{lead} {text}"]
+    if lead:
+        text = lead + " " + re.sub(r"^\d+% chance ", "", text[0].lower() + text[1:] if not text[0].isdigit() else text)
+    return [text]

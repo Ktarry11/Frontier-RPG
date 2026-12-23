@@ -223,6 +223,36 @@ def can_wear_weapon_type(char_class, weapon_type):
     return weapon_type in class_map[char_class]
 
 
+def equip_lists(character):
+    """(can, cannot, notes) for the character sheet: each of the first two is [("Armor", [names]), ("Weapons", [names])], in the words
+    the item tooltips use. A thing anybody can hold (a tome) is on neither side of the weapons, and in the notes."""
+    cls = character.char_class
+    armor = [a for a in ARMOR_LADDER if can_wear_armor_type(cls, a)]
+    types = _load_weapon_types().get("weapon_types", {})
+    yes, no, anybody = [], [], []
+    for wt, info in types.items():
+        name = info.get("display_name", wt.replace("_", " ").title())
+        plural = {"Staff": "Staves", "Throwing Knife": "Throwing Knives"}.get(name, name + "s")
+        if info.get("non_weapon"):
+            anybody.append(plural)
+        else:
+            (yes if can_wear_weapon_type(cls, wt) else no).append(plural)
+    notes = []
+    if anybody:
+        notes.append(f"Anybody can hold {' and '.join(anybody)}.")
+    if can_dual_wield(character):
+        notes.append("Can hold a one-handed weapon in each hand.")
+    elif dual_wield_level(character):
+        specs = _load_weapon_types()["dual_wield"][cls]
+        specs = specs.get("specs", "all") if isinstance(specs, dict) else specs
+        who = "" if specs == "all" else " in " + " or ".join(s.split("_", len(cls.split()))[-1].replace("_", " ").title() for s in specs)
+        notes.append(f"Learns to hold a weapon in each hand at level {dual_wield_level(character)}{who}.")
+    else:
+        notes.append("Can't hold a weapon in each hand.")
+    return ([("Armor", [a.title() for a in armor]), ("Weapons", yes)],
+            [("Armor", [a.title() for a in ARMOR_LADDER if a not in armor]), ("Weapons", no)], notes)
+
+
 def can_equip(character, item, slot=None):
     """
     Full equip check. Returns (allowed: bool, reason: str).

@@ -1965,7 +1965,9 @@ class Character(StatusEffectMixin):
         # (combat/tide.py owns the numbers and the soft cap, which needs max health, so it comes after it)
         if self.char_class == "Tideweaver":
             from combat.tide import leviathans_blood_hp5
-            self.hp5 += leviathans_blood_hp5(self, eff_spirit)
+            _blood = leviathans_blood_hp5(self, eff_spirit)
+            self.hp5 += _blood
+            self.leviathans_blood_health = int(round(_blood * _ws))      # what the Skills screen says it heals a turn
         old_mana_max = self.mana
 
         # Only Mana-resource classes actually get a Mana pool. Rage/Energy
@@ -2567,6 +2569,8 @@ class Character(StatusEffectMixin):
                     if "chance" in proc and node.max_points > 1 and not proc.get("rank_scale"):
                         effective_proc = dict(proc)
                         effective_proc["chance"] = min(100, proc["chance"] * node.points_spent)
+                        if node.points_spent >= node.max_points and effective_proc["chance"] >= 98.5:
+                            effective_proc["chance"] = 100      # three ranks of 33% are meant to be every time
                     # rank_scale: the proc always fires and its SIZE grows by rank instead (Kyle, 4 Dec 2026, on
                     # Staffguard at 1/3: "doesnt work" - it was a 33% chance a rank, so a guard that should come off
                     # every Sacred Swing mostly didn't). Each listed apply_effect field, "stat_mods.<stat>" for a stat,

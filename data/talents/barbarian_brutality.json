@@ -438,7 +438,7 @@
         "trigger": "on_weapon_swing",
         "chance": 25,
         "icd": 0,
-        "leech_pct": 15,
+        "leech_pct": 0.15,
         "extra_attack": true
       },
       "_source": "CoA: 'Melee attacks now have an 8% chance to heal you for 10% of the damage dealt and cause your next Ancestral Strike to deal 50% increased damage.' THE LEECH PORTS EXACTLY: leech_pct is one of only THREE proc payloads that READ the triggering hit's amount, so '% of the damage dealt' is literally what it computes - and on_weapon_swing is the right trigger for it, unlike the avoidance triggers where the amount is always zero and it would silently heal nothing. 'Your next Ancestral Strike deals 50% more' cannot be built: nothing marks a specific ability's next cast. Replaced with CoA's own Rancor ('your Brutal Swing now triggers an additional auto attack'), since `extra_attack` is a BOOLEAN giving exactly one extra attack, which is precisely what Rancor asks for. One proc can carry both payloads, which is why the capstone does both halves. 8% -> 25% because it is the capstone."

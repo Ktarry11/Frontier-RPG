@@ -171,7 +171,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 12,
+          "level_req": 4,
           "cost": 20,
           "effect_value": 100
         }
@@ -303,7 +303,7 @@
       "stat_mods": {
         "attack_power": -35
       },
-      "description": "Thrown at the legs. They can still come for you, just slowly.",
+      "description": "Lowers an enemy's Attack Power for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -959,7 +959,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 10,
+          "level_req": 2,
           "cost": 20,
           "effect_value": 15
         },
@@ -1324,7 +1324,7 @@
       "effect_type": "ranged_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Taken slowly, aimed properly, thrown once.",
+      "description": "Deals damage to an enemy from range.",
       "ranks": [
         {
           "rank": 1,
@@ -1373,7 +1373,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 12,
+          "level_req": 6,
           "cost": 35,
           "effect_value": 46
         },
@@ -1699,7 +1699,7 @@
         "attack_power": 60,
         "haste": 15
       },
-      "description": "A noise that makes the people beside you faster and the people in front of you slower.",
+      "description": "Increases your party's Attack Power and haste for 4 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1981,7 +1981,7 @@
         "crit_chance_physical": 20.0,
         "damage_taken_pct": 0.1
       },
-      "description": "Fly into an outrage: your haste and critical strike chance are increased by 20%, but you take 10% more damage, for 3 turns.",
+      "description": "Increases your haste and critical strike chance by 20% for 3 turns. You take 10% more damage while it lasts.",
       "target_type": "self",
       "ranks": [
         {
@@ -2022,7 +2022,7 @@
       "cooldown": 10,
       "effect_type": "hot",
       "duration": 4,
-      "description": "Set down a keg your party drinks from, healing every ally each turn for 4 turns.",
+      "description": "Heals the whole party each turn for 4 turns.",
       "target_type": "party",
       "ranks": [
         {
@@ -2072,7 +2072,7 @@
       "stat_mods": {
         "damage_dealt_pct": 15
       },
-      "description": "Work yourself into a drunken frenzy: your damage is increased by 15% for 3 turns.",
+      "description": "Increases your damage by 15% for 3 turns.",
       "target_type": "self",
       "ranks": [
         {

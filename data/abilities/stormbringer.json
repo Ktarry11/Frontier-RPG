@@ -465,7 +465,7 @@
         "armor": 60,
         "haste": 3
       },
-      "description": "Wrap yourself in turning air. It thickens what blows land on you and quickens what you cast. Only one Aegis can be up at a time.",
+      "description": "Increases your armor and haste. Only one Aegis at a time.",
       "_source": "Confirmed screenshot: Lvl 4, 'Increases your Armor by 60 and increases your spell haste by 3%.' Part of the mutually-exclusive Aegis family (Whirlwind/Shocking/Tempest) - implemented via exclusive_group like Tinker's Rounds.  DESCRIPTION: removed stat-sheet figures per Kyle's standing rule, and real-world durations - \"Lasts 30 min\" means nothing in a turn-based game, and the real duration lives in this entry's own duration/buff_scope fields. Original: \"Increases your Armor and spell haste. Lasts 30 min. Only 1 Aegis can be up at a time.\"",
       "target_type": "self",
       "ranks": [
@@ -660,7 +660,7 @@
       "stat_mods": {
         "damage_taken_pct": 0.05
       },
-      "description": "Thicken the air around the target until it can barely stand: it takes 5% more damage from every source. Only 1 Pressure spell can be active at a time.",
+      "description": "The target takes 5% more damage from every source. Only one Pressure spell at a time.",
       "_source": "Confirmed screenshot: Lvl 18, 'increasing the duration of movement impairing, fear, and horrify effects on enemies by 20%.'",
       "ranks": [
         {
@@ -685,7 +685,7 @@
       "stat_mods": {
         "damage_dealt_pct": -8
       },
-      "description": "Lock the target in static: it deals 8% less damage for 2 turns.",
+      "description": "The target deals 8% less damage for 2 turns.",
       "_source": "Kept from earlier pass (not re-confirmed or contradicted by this screenshot batch).",
       "ranks": [
         {
@@ -742,7 +742,7 @@
         "crit_chance_spell": 5,
         "crit_taken_reduction": 5
       },
-      "description": "Wrap yourself in standing charge. Your own strikes find the gaps more often, and theirs find yours less. Only one Aegis can be up at a time.",
+      "description": "Increases your spell critical strike chance and lowers the chance that you're critically hit. Only one Aegis at a time.",
       "_source": "Confirmed screenshot: Lvl 26, exact numbers verbatim. Part of the mutually-exclusive Aegis family.  DESCRIPTION: removed stat-sheet figures per Kyle's standing rule, and real-world durations - \"Lasts 30 min\" means nothing in a turn-based game, and the real duration lives in this entry's own duration/buff_scope fields. Original: \"Increases your chance to critically strike and reduces your chance to be critically struck. Lasts 30 min. Only 1 Aegis can be up at a time.\"",
       "target_type": "self",
       "ranks": [
@@ -793,7 +793,7 @@
       "stat_mods": {
         "haste": 4
       },
-      "description": "Still the air around you so nothing breaks your rhythm: +4% haste. Only 1 Pressure spell can be active at a time.",
+      "description": "Increases your haste. Only one Pressure spell at a time.",
       "_source": "Confirmed screenshot: Lvl 30, exact numbers verbatim.",
       "target_type": "self",
       "ranks": [
@@ -841,7 +841,7 @@
         "nature_resistance": 23,
         "frost_resistance": 23
       },
-      "description": "Wrap yourself in gathering storm. It turns your learning into power and blunts nature and frost alike. Only one Aegis can be up at a time.",
+      "description": "Increases your Nature and Frost Resistance. Only one Aegis at a time.",
       "_source": "Confirmed screenshot: Lvl 44, 'increases your spell power by 10% of your Intellect and increases your Nature and Frost Resistance by 23.' Part of the mutually-exclusive Aegis family.  DESCRIPTION: removed stat-sheet figures per Kyle's standing rule, and real-world durations - \"Lasts 30 min\" means nothing in a turn-based game, and the real duration lives in this entry's own duration/buff_scope fields. Original: \"Increases your spell power based on your Intellect and increases your Nature and Frost Resistance. Lasts 30 min. Only 1 Aegis can be up at a time.\"",
       "target_type": "self",
       "ranks": [
@@ -1846,6 +1846,7 @@
       "duration": 0,
       "stat_mods": {},
       "description": "Infuse an ally with lightning, restoring 15% of their maximum Mana.",
+      "restore_resource_type": "mana",
       "target_type": "ally",
       "ranks": [
         {

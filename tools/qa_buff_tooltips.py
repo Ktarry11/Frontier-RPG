@@ -40,7 +40,7 @@ def main():
                             bad.append(f"{c} {a.name} rank {i + 1}: tooltip doesn't say '{want}'")
                         checked += 1
                     if a.buff_scope == "raid" and "turn" in text.split(";")[-1] and "lasts" in text \
-                            and "lasts 30 minutes" not in text:
+                            and "lasts until you log out" not in text:
                         bad.append(f"{c} {a.name}: a thirty-minute buff whose tooltip counts turns")
                 a.current_rank_index = 0
             if c in HEALING_TREE and a.effect_type in ("heal", "hot", "revive") and not a.requires_talent:

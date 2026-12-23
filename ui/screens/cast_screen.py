@@ -59,7 +59,7 @@ class CastScreen(BaseScreen):
     TAB_H = 34
     VISIBLE_ROWS = (ABILITY_HEIGHT - TAB_H) // ABILITY_ROW_HEIGHT
 
-    #: (key, label). A long buff is buff_scope "raid" (thirty minutes, carries between fights: Fortitude, Mark
+    #: (key, label). A long buff is buff_scope "raid" (until you log out, carries between fights: Fortitude, Mark
     #: of the Wild, weapon imbues, the long totems); a short one lasts the fight it's cast in.
     CATEGORIES = (("all", "All"), ("heal", "Heals"), ("long", "Long Buffs"), ("short", "Short Buffs"),
                   ("utility", "Utility"))

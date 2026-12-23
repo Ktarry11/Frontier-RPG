@@ -404,7 +404,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 6,
+          "level_req": 4,
           "cost": 30,
           "effect_value": 54
         },
@@ -750,7 +750,7 @@
       "stat_mods": {
         "crit_chance_spell": 20
       },
-      "description": "Your spells burn hotter, increasing Spell Critical Strike chance for a few turns.",
+      "description": "Increases your spell critical strike chance.",
       "ranks": [
         {
           "rank": 1,
@@ -789,7 +789,7 @@
       "effect_type": "reset_cooldowns",
       "duration": 0,
       "stat_mods": {},
-      "description": "A shock of cold clears your mind, instantly resetting all of your ability cooldowns.",
+      "description": "Resets the cooldowns of all your abilities.",
       "ranks": [
         {
           "rank": 1,
@@ -961,7 +961,7 @@
       "effect_type": "buff",
       "duration": 3,
       "stat_mods": {},
-      "description": "Wraps you in raw mana, absorbing damage for a short time.",
+      "description": "Shields you, absorbing damage.",
       "ranks": [
         {
           "rank": 1,

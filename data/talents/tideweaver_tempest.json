@@ -151,7 +151,7 @@
     {
       "talent_id": "tideweaver_tempest_kept_swell",
       "name": "Kept Swell",
-      "description": "When Groundswell breaks, it keeps 1 stack per rank.",
+      "description": "When Groundswell resets, it keeps 1 stack per rank.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -205,7 +205,7 @@
     {
       "talent_id": "tideweaver_tempest_coils_thrash",
       "name": "Coil's Thrash",
-      "description": "Teaches Coil's Thrash: the old serpent's tail thrashes through a row, dealing Nature damage to every enemy in it.",
+      "description": "Teaches Coil's Thrash, which deals Nature damage to every enemy in a row.",
       "node_type": "active",
       "tier": 2,
       "max_points": 1,
@@ -259,7 +259,7 @@
     {
       "talent_id": "tideweaver_tempest_storm_glint",
       "name": "Storm Glint",
-      "description": "Lightning on the water sharpens your aim: you gain spell critical strike rating equal to 5% of your Spirit per rank.",
+      "description": "You gain spell critical strike rating equal to 5% of your Spirit per rank.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -295,7 +295,7 @@
     {
       "talent_id": "tideweaver_tempest_kelp_snare",
       "name": "Kelp Snare",
-      "description": "Teaches Kelp Snare: kelp tangles a row, holding its enemies in the front row, where they take 5% more magic damage for three turns.",
+      "description": "Teaches Kelp Snare, which holds a row of enemies in the front row for 3 turns. They take 5% more magic damage.",
       "node_type": "active",
       "tier": 4,
       "max_points": 1,
@@ -331,7 +331,7 @@
     {
       "talent_id": "tideweaver_tempest_sea_quickened",
       "name": "Sea-Quickened",
-      "description": "The sea quickens your casting: you gain haste rating equal to 5% of your Spirit per rank.",
+      "description": "You gain haste rating equal to 5% of your Spirit per rank.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -403,7 +403,7 @@
     {
       "talent_id": "tideweaver_tempest_swell_unbroken",
       "name": "Swell Unbroken",
-      "description": "Once a fight, being stunned or silenced leaves a full Groundswell untouched.",
+      "description": "Once a fight, being stunned or silenced doesn't reset a full Groundswell.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -439,7 +439,7 @@
     {
       "talent_id": "tideweaver_tempest_grandmothers_coil",
       "name": "Grandmother's Coil",
-      "description": "Teaches Grandmother's Coil: for three turns every spell counts as both flood and ebb, and Groundswell can't break.",
+      "description": "Teaches Grandmother's Coil. For 3 turns, every spell gets both the flood and ebb bonuses, and Groundswell can't reset.",
       "node_type": "active",
       "tier": 6,
       "max_points": 1,

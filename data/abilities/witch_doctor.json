@@ -1606,7 +1606,7 @@
       "stat_mods": {
         "magic_damage_taken_pct": -10
       },
-      "description": "Clean water in the base. Everything you heal leaves a skin behind it.",
+      "description": "Shields the party, absorbing damage, and lowers the magic damage they take for 3 turns. Only one Base at a time.",
       "ranks": [
         {
           "rank": 1,
@@ -2061,7 +2061,7 @@
         "spirit": 3,
         "mp5": 4
       },
-      "description": "Hangs a fetish on your party: increases their Spirit and mana per turn for thirty minutes.",
+      "description": "Increases your party's Spirit and mana per turn.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",

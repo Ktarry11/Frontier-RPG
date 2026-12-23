@@ -743,7 +743,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Put the spikes of your shield through them. It is the loudest thing you can do. Double threat while you're tanking.",
+      "description": "Deals Fire damage. Double threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,
@@ -1382,7 +1382,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "The fire goes and finds them. It is slower to leave than to arrive.",
+      "description": "Deals Fire damage.",
       "ranks": [
         {
           "rank": 1,
@@ -1614,7 +1614,7 @@
       "stat_mods": {
         "fire_resistance": 12
       },
-      "description": "Wards your party with Xoroth's own fire: increases their Fire Resistance for thirty minutes.",
+      "description": "Increases your party's Fire Resistance.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",
@@ -1663,7 +1663,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Let dread pour off you until nothing else on the field matters. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [
@@ -1983,7 +1983,7 @@
       "stat_mods": {
         "taunt": 1
       },
-      "description": "A challenge in the voice of the pit. The target turns on you.",
+      "description": "Taunt. Forces an enemy to attack you.",
       "ranks": [
         {
           "rank": 1,
