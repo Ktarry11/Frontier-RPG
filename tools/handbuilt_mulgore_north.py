@@ -16,6 +16,12 @@ Bloodhoof's north bridge on the south edge and the road runs north to the cliffs
                                though. Keep it in mind"): four great mesas carved into the land, standing high over a
                                cliff wall. Terrain, never a prop (Kyle's gorge rule).
 
+THE FALLEN BLUFF (23 Dec 2026). There was a fifth bluff, an outlier south of the others, and it's lying down. It came over
+northward and broke across the plain like a column: five great drums of it end to end, a hundred tiles long, with the
+bands in the rock running the wrong way up. The stump's still standing by the bridge. The village that was on top is
+strewn on the ground in front of its head, and the blocks that flew off went skipping away east and left a furrow each.
+The Thunder Road runs beside it the whole way. It's the wall of Torvah's Path, too: you go in through the break.
+
 A SPOT FOR ASHER (Kyle, 6 Dec 2026: "save a spot for Asher at the foot of the bluffs"): ASHER_SPOT is kept clear of
 props and people at the siege camp's east side. Nothing stands there yet. Asher Coleman's profile guardrails govern
 whatever goes there later.
@@ -30,6 +36,7 @@ import os
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402
 
 BAKED_DIR = "assets/tiles/mulgore/baked_north"
@@ -65,14 +72,52 @@ FORDS = []
 LAKES = {}
 DEEP_SHRINK = {}
 
-#: the ridge between Torvah's path and the plain (a chain of mesas you can't cross), and the plain's outcrops
-MESAS = [(50, y, 5, 7, 0.2) for y in range(70, 178, 9)] + [
-    (128, 140, 7, 5, 0.3), (150, 160, 8, 6, 0.1), (120, 70, 6, 5, 0.4), (66, 120, 5, 4, 0.2), (160, 60, 6, 9, 0.2),
-    (168, 130, 6, 12, 0), (112, 180, 9, 5, 0.3),
-]
+S = Shapes(W, H, 71)
+#: the drums of the fallen bluff: (x, y, half width, half length, degrees off true)
+DRUMS = [(54, 165, 10.0, 11.0, -9), (52, 142, 10.5, 10.5, 7), (54, 120, 10.0, 10.0, -6), (51, 98.5, 11.0, 10.5, 10), (54, 77, 11.5, 9.5, -12)]
+
+
+def _slab(cx, cy, hw, y0, y1, rot, rough=0.7, seed=1):
+    """A piece of a drum, from y0 to y1 along its own length."""
+    c, s = math.cos(math.radians(rot)), math.sin(math.radians(rot))
+    return S.poly([(cx + x * c - y * s, cy + x * s + y * c) for x, y in ((-hw, y0), (hw, y0), (hw, y1), (-hw, y1))], rough, seed=seed)
+
+
+BODY = S.many([_slab(x, y, hw, -hl, hl, r, 0.9, 3 + i) for i, (x, y, hw, hl, r) in enumerate(DRUMS)])
+#: the bands in the rock, that used to be level
+BANDS = [S.many([_slab(x, y, hw + 1, -hl + a * 2 * hl, -hl + b * 2 * hl, r, 0.5, 9 + i) for i, (x, y, hw, hl, r) in enumerate(DRUMS)]) & BODY
+         for (a, b) in ((0.16, 0.34), (0.46, 0.58), (0.72, 0.92))]
+CROWN = _slab(54, 77, 12.5, -9.5, -5.0, -12, 0.6, 8) & BODY                      # the grass that was on top of it
+RUBBLE = S.stroke([(54, 172), (53, 142), (53, 110), (53, 80)], 11, 2.0, seed=10)
+STUMP = S.poly([(20, 200), (24, 190), (31, 192), (36, 187.6), (44, 190), (50, 187.4), (58, 189.5), (66, 188), (72, 192), (77, 200)], 0.8, seed=11)
+STUMP_BAND = STUMP & S.poly([(16, 194), (80, 193), (80, 196.5), (16, 197)], 0.5, seed=15)
+#: what flew off it: (x, y, size, turn). Each one ploughed a furrow on its way.
+BLOCKS = [(74, 150, 3.4, 20), (72, 112, 3.0, 50), (110, 134, 5.0, 15), (128, 150, 7.0, 40), (154, 164, 8.0, 10), (112, 174, 5.5, 60), (140, 184, 4.5, 30), (120, 86, 4.6, 25),
+          (144, 76, 7.0, 55), (164, 90, 4.0, 5), (128, 122, 4.0, 70), (160, 130, 6.0, 35)]
+
+
+def _block(x, y, r, a, i):
+    return S.poly([(x + r * k * math.cos(math.radians(a + t)), y + r * k * 0.86 * math.sin(math.radians(a + t))) for t, k in ((0, 1.1), (62, .92), (118, 1.0), (176, 1.12), (240, .9), (300, 1.0))], 0.4, seed=20 + i)
+
+
+THROWN = S.many([_block(*b, i) for i, b in enumerate(BLOCKS)])
+
+
+def _furrow(x, y, r, _a, i):
+    dx, dy = x - 60, (y - 122) * 0.55
+    d = math.hypot(dx, dy)
+    n = min(d - 8, 9 + r * 3.2)
+    return S.stroke([(x, y), (x - dx / d * n * 0.5, y - dy / d * n * 0.5 + 0.8), (x - dx / d * n, y - dy / d * n)], [r * 1.5, r * 1.15, 0.8], 0.6, seed=40 + i)
+
+
+FURROWS = S.many([_furrow(*b, i) for i, b in enumerate(BLOCKS)])
+HILLS = S.many([S.poly([(-20, 30), (14, 34), (18, 52), (12, 70), (20, 84), (15, 104), (22, 122), (16, 146), (20, 164), (16, 182), (24, 200), (-20, 200)], 2.0, seed=12),
+                S.poly([(200, 30), (168, 36), (160, 50), (170, 64), (176, 82), (168, 104), (174, 122), (166, 146), (172, 170), (164, 186), (166, 220), (200, 220)], 2.4, seed=13),
+                S.poly([(100, 220), (101, 194), (118, 189), (132, 193), (150, 191), (166, 196), (170, 220)], 1.8, seed=14)])
 RIDGES = []
 WOODS = []
 BELTS = []
+
 CLEARINGS = [(FOOT[0], FOOT[1], 26, 12), (WELL[0], WELL[1], 12, 9), (OLD_CAMP[0], OLD_CAMP[1], 8, 7),
              (SOUTH_DOOR[0], SOUTH_DOOR[1] - 4, 8, 6), (LIFTS[0], LIFTS[1] + 2, 16, 5)]
 GAPS = [("ell", SOUTH_DOOR[0], SOUTH_DOOR[1], 8, 6)]
@@ -99,7 +144,7 @@ def _rises(gx, gy):
     return wall, m
 
 
-class NorthSpec(E.Spec):
+class NorthSpec(ZoneSpec):
     """Everything above the cliff wall is rock: the rises are the raid's, and nobody walks up them."""
 
     def tile_kind(self, gx, gy):
@@ -109,9 +154,12 @@ class NorthSpec(E.Spec):
         return kind
 
 
-SPEC = NorthSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=None,
-                 mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-                 rim={}, rock_rim={"north": 6, "south": 8, "west": 18, "east": 8}, gaps=GAPS, fords=FORDS)
+SPEC = NorthSpec(NAME, W, H, ROADS, clearings=CLEARINGS, gaps=GAPS, rock=HILLS + BODY + RUBBLE + STUMP + THROWN, rock_rim={"north": 6})
+dress_module(globals(), SPEC, sunk=[(FURROWS, 1.3), (BODY, -2.0), (BODY.grow(5.0), -0.5)], rock_h=2.6,
+             ground=[("furrow", ("mulgore/ground/mu_burial_earth.png", 0.72), FURROWS, 1.6, 1.2), ("shoved", ("mulgore/ground/mu_burial_earth.png", 1.0), BODY.grow(4.5) + STUMP.grow(3.0), 1.15, 4.0)],
+             floor=[("flesh", ("mulgore/ground/mu_red_sandstone.png", 1.4), BODY.grow(0.3) + THROWN + STUMP), ("band", ("mulgore/ground/mu_granite_cliff.png", 1.75), BANDS[0] + BANDS[2] + STUMP_BAND),
+                    ("pale", ("mulgore/ground/na_mesa_clay.png", 2.0, 0.5), BANDS[1]), ("crown", ("mulgore/ground/mu_rot_gold_grass.png", 1.1), CROWN)])
+_land = elevation                                                               # noqa: F821  (dress_module's)
 
 #: who stands here (tools/build_mulgore_people.py MAPS["north"]): the siege camp, which the story brings
 NPC_POSITIONS = {
@@ -134,13 +182,10 @@ def _smooth(a, b, x):
 
 
 def elevation(gx, gy):
-    """The plain at 0, the rock 3 high, the cliff wall under the rises 6, and the rises themselves towering 12 over the
-    foot, so they throw their shade down across the camp."""
-    gx = np.asarray(gx, float)
-    gy = np.asarray(gy, float)
-    rock = _smooth(-0.6, 2.2, SPEC.fields(gx, gy)["cliff"])
+    """The land's own shape, the cliff wall under the rises, and the rises themselves towering over the foot, so they throw
+    their shade down across the camp."""
     wall, rises = _rises(gx, gy)
-    return 3.0 * rock + 3.0 * wall + 6.0 * rises
+    return _land(gx, gy) + 3.0 * wall + 6.0 * rises
 
 
 def satyr_field(P, wp):
@@ -253,7 +298,7 @@ def sprinkle(L):
     L.clutter = got
 
 
-CHEST_SPOTS = [(160, 150), (24, 130), (130, 80), (60, 96), (150, 186), (110, 120)]
+CHEST_SPOTS = [(160, 150), (24, 130), (130, 80), (72, 98), (152, 184), (110, 120)]
 
 
 def chests(L):
@@ -297,6 +342,11 @@ def dress(L):
     N("wm_kodo_pen", wx + 9, wy + 4, 5, solid="core", nudge=2)
     N("mu_bone_scatter", wx + 3, wy + 7, 2, nudge=2)
     N("mu_spear_shield", wx - 4, wy + 8, 3, nudge=2)
+
+    # ---- the village that was on top of the bluff, where it landed
+    for (n, x, y, h) in [("na_collapsed_roof", 72, 72, 5), ("mu_split_tent", 76, 82, 5), ("mu_rr_fallen_totem", 70, 88, 4), ("bh_split_totem", 68, 64, 4), ("na_broken_tent", 80, 76, 4),
+                         ("mu_slashed_windbreak", 74, 94, 4), ("mu_split_oak", 66, 104, 7), ("na_abandoned_goods", 80, 86, 3), ("mu_hide_frame", 70, 80, 3), ("mu_falling_tree", 72, 126, 6)]:
+        N(n, x, y, h, solid="core", nudge=3)
 
     # ---- the Thunder Road: the earlier attempts' wrecks, a little further north each time
     for (x, y) in [(98, 166), (84, 138), (98, 118), (82, 92), (98, 76)]:
