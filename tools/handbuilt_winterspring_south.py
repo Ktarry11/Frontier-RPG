@@ -1,33 +1,27 @@
 """
-Hand-built Winterspring South (200x180), levels 58-60: the glacier foot, Mazthoril's caves, Darkwhisper Gorge and the
-Hyjal border (docs/winterspring_brief.md).
+Hand-built Winterspring South (200x180), levels 58-60 (docs/winterspring_brief.md). Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 4 Dec 2026: South sits below Everlook and has no door to town. It has two ways in: one from the eastern side of
-Winterspring West, one from the western side of Winterspring East, the bottom of the ring. No caves here ("0 caves in
-the south"): it has the two dungeons, Mazthoril (58-60) and Darkwhisper Gorge (60), both with heroics. The Hyjal
-border stays sealed, a raid hook for later. The three threats are separate: the blue dragonflight's caves have nothing
-to do with what's in the gorge.
+SPRING'S LEAKING OUT. Hyjal's border is a wall of light across the south-west corner, and nobody's getting through it, but it doesn't fit as well
+as it did. For sixty paces this side of it the snow's gone. There's grass, and there are flowers, and water running, in the middle of a country
+that's been frozen since before anybody was counting. Then it stops, in a line, and it's winter again.
 
-The Earth that came through is the Yukon and Alaska, land only: here a valley glacier coming down to its terminal
-moraine, a milky meltwater lake, and the first green beyond the snow at the Hyjal edge.
+Kyle, 4 Dec 2026: South sits below Everlook and has no door to town. It has two ways in: one from the eastern side of Winterspring West, one from
+the western side of Winterspring East. No caves here: it has the two dungeons, Mazthoril (58-60) and Darkwhisper Gorge (60).
 
     The two ways in ........ the north edge: from West (30,2), from East (170,2), joined by the moraine road
-    The Glacier Foot ....... the middle (104,82): the icefall, the moraine, the meltwater lake (Ximena's camp)
+    The Glacier Foot ....... the middle (104,82): a tongue of ice with the rubble it pushed ahead of it in rings (Ximena's camp)
     Mazthoril .............. west (42,98): the blue dragonflight's caves, the dungeon door in the cliff
-    The Hyjal Border ....... south-west (24,156): where winter stops at a wall of pale light (sealed)
+    The Hyjal Border ....... south-west (24,156): the wall of light, and the spring in front of it
     Darkwhisper Gorge ...... far south (124,166): a black gorge, the dungeon door cut into its end wall
     The Frostsaber Run ..... east (166,96): open snow where the cats hunt
 
-THE ART is the same kit as the other three (docs/winterspring_art_audit.md), with Felwood's fel at the gorge and the
-crystal and ward stones of the Long Winter for Mazthoril and the border.
-
-HARD CONTRACTS (world/portal_manager.py)
-  portals  Winterspring West (30,2) <-> West's south way (176,177); Winterspring East (170,2) <-> East's south way
-           (26,177); Mazthoril (42,92) and Darkwhisper Gorge (124,176) <-> their dungeons when they go in
+HARD CONTRACTS (world/portal_manager.py): Winterspring West (30,2), Winterspring East (170,2), Mazthoril (42,92), Darkwhisper Gorge (124,158).
+The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/winterspring/baked_south"
@@ -45,81 +39,65 @@ PORTALS = {(30, 2): "Winterspring West", (170, 2): "Winterspring East",
 ARRIVALS = [(30, 5), (170, 5), (42, 95), (124, 161)]
 START = (30, 10)
 
-# ------------------------------------------------------------------ the plan
-ROADS = {
-    "west_in":   ([(30, 1), (30, 16), (38, 30), (52, 40)], 3.0),
-    "east_in":   ([(170, 1), (170, 16), (162, 30), (148, 40)], 3.0),
-    # the moraine road between the two ways in: the bottom of the ring
-    "cross":     ([(52, 40), (76, 46), (100, 48), (124, 46), (148, 40)], 3.2),
-    # down the west to Mazthoril's door
-    "mazthoril": ([(52, 40), (50, 60), (46, 78), (42, 94)], 2.8),
-    # down the middle to the glacier foot and on south to the gorge
-    "foot":      ([(100, 48), (100, 66), (104, 80)], 2.6),
-    "gorge":     ([(104, 80), (116, 96), (130, 112), (132, 132), (128, 150), (124, 166), (124, 170)], 2.8),
-    # off to the Hyjal border, and east to the frostsabers' run
-    "hyjal":     ([(46, 78), (40, 110), (32, 134), (26, 152)], 2.4),
-    "run":       ([(148, 40), (158, 60), (166, 80), (166, 100), (156, 118), (132, 132)], 2.4),
-}
-
-RIVERS = [   # the meltwater out of the lake, west past Mazthoril's foot to the border
-    ([(96, 96), (84, 104), (72, 114), (60, 122), (48, 130), (36, 140), (22, 150), (8, 156)], 2.4, 1.0),
-]
-FORDS = [(42, 135, 5), (85, 103, 5)]
-
-LAKES = {"melt": [(104, 98, 11, 6, 0.2, 0.6)],
-         "kettle": [(150, 70, 5, 4, 0, 1.4), (70, 70, 4, 3, 0, 2.6), (176, 140, 5, 4, 0, 0.9)]}
-DEEP_SHRINK = {"melt": 3.0, "kettle": 2.4}
-
-MESAS = [
-    # the icefall and the peaks the glacier comes down from, north of the foot
-    (104, 62, 14, 6, 0), (84, 58, 6, 6, 0), (124, 58, 6, 6, 0),
-    # Mazthoril's mountain: the door is cut into its east face
-    (28, 92, 14, 14, 0), (40, 76, 6, 6, 0),
-    # Darkwhisper Gorge's two walls, closing in towards the door
-    (110, 152, 8, 18, 0), (140, 152, 8, 18, 0), (108, 128, 5, 7, 0), (154, 132, 6, 8, 0),
-    # the rims
-    (8, 40, 8, 22, 0), (194, 60, 6, 22, 0), (194, 150, 6, 18, 0), (100, 6, 26, 7, 0), (70, 172, 22, 7, 0),
-    (170, 172, 20, 7, 0), (8, 110, 6, 10, 0),
-    (180, 112, 5, 5, 0), (76, 136, 5, 5, 0),
-]
-RIDGES = [
-    ([(118, 140), (120, 156), (118, 170)], 2.0),   # the gorge's west lip
-    ([(132, 140), (130, 156), (130, 170)], 2.0),   # and its east lip
-]
-
-WOODS = [
-    (70, 26, 10, 8, 0, 1.0), (134, 26, 10, 8, 0, 2.0), (66, 96, 7, 9, 0, 0.6), (150, 100, 6, 8, 0, 2.3),
-    (180, 36, 6, 8, 0, 1.1), (56, 150, 9, 7, 0, 0.2), (176, 160, 6, 6, 0, 2.6), (90, 130, 6, 6, 0, 1.7),
-    # the Hyjal edge: the trees get greater towards the barrier
-    (16, 172, 10, 6, 0, 0.9), (40, 168, 8, 6, 0, 2.2),
-]
-BELTS = []
-CLEARINGS = [
-    (30, 10, 7, 8), (170, 10, 7, 8),            # the two ways in
-    (104, 82, 12, 8),                           # the glacier foot
-    (44, 96, 6, 6),                             # before Mazthoril's door
-    (26, 152, 8, 7),                            # the Hyjal border
-    (124, 168, 5, 8),                           # the gorge floor before the door
-    (166, 96, 9, 8),                            # the frostsabers' run
-]
-BLUEBELL_PATCHES = [(26, 158, 8, 5), (38, 160, 6, 4), (112, 86, 6, 3)]
-#: the fel up the gorge, worst at its end
-CORRUPT_PATCHES = [(124, 160, 6, 14), (130, 136, 5, 6)]
-#: scorched ground where the fel has burned through the snow
-BURNED_PATCHES = [(124, 150, 4, 6), (126, 170, 3, 3)]
-#: the old ward ring at the Hyjal edge, the blue-veined floor before Mazthoril
-PAVED_PATCHES = [(26, 152, 5, 3), (44, 96, 3, 3)]
 LUSH = 0.0
+PAVED_PATCHES = [(26, 152, 5, 3), (44, 96, 3, 3)]
+BURNED_PATCHES = [(124, 150, 4, 6), (126, 170, 3, 3)]
+CORRUPT_PATCHES = [(124, 160, 6, 14), (130, 136, 5, 6)]
+BLUEBELL_PATCHES = [(26, 158, 8, 5), (38, 160, 6, 4), (112, 86, 6, 3)]
 
-GAPS = [
-    ("ell", 30, 2, 6, 6), ("ell", 170, 2, 6, 6), ("ell", 42, 92, 5, 5),
-    ("ell", 124, 164, 5, 9), ("ell", 104, 82, 9, 6),
-]
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 7, "east": 6, "south": 7, "west": 6}, gaps=GAPS, fords=FORDS,
-              thicket=None)
+ROADS = {
+    "west_in":   ([(30, 1), (30, 16), (38, 30), (54, 38)], 3.0),
+    "east_in":   ([(170, 1), (170, 16), (162, 30), (146, 38)], 3.0),
+    # the moraine road between the two ways in, straight over the ice
+    "cross":     ([(54, 38), (76, 40), (100, 38), (124, 40), (146, 38)], 3.2),
+    # down the west to Mazthoril's door
+    "mazthoril": ([(54, 38), (54, 60), (52, 80), (42, 97)], 2.8),
+    # down off the ice to the glacier foot and on south to the gorge
+    "foot":      ([(130, 40), (134, 60), (126, 78), (106, 86)], 2.6),
+    "gorge":     ([(106, 86), (118, 98), (130, 112), (132, 132), (128, 148), (124, 162)], 2.8),
+    # off to the Hyjal border, and east to the frostsabers' run
+    "hyjal":     ([(52, 80), (58, 104), (52, 128), (42, 146), (34, 152)], 2.4),
+    "run":       ([(146, 38), (158, 60), (166, 80), (168, 98), (156, 118), (132, 132)], 2.4),
+}
+S = Shapes(W, H, seed=59)
+CORNER = (-6, 190)
+#: the wall of light, and how far the warm gets
+BEYOND = S.ell(*CORNER, 38, 38, 0, 0.0, seed=1)
+WALL = S.ring(*CORNER, 38, 2.0, 0.0, seed=2)
+THAW = S.ell(*CORNER, 92, 88, 0, 5.0, seed=3)
+SLUSH = S.ell(*CORNER, 104, 99, 0, 5.0, seed=4)
+MELT = S.many([S.stroke([(44, 116), (40, 132), (46, 146), (58, 156), (60, 172), (58, 200)], (1.4, 2.4, 3, 3.4, 4, 5), rough=0.5, seed=5), S.stroke([(74, 142), (66, 150), (59, 158)], (1.2, 2.2, 2.6), rough=0.4, seed=6)])
+#: the ice, and the rubble in front of it: every time it's stopped for a rest it's left a ring
+TONGUE = S.poly([(72, -20), (134, -20), (132, 10), (126, 34), (122, 54), (114, 70), (104, 75), (94, 70), (86, 54), (80, 34), (74, 10)], 1.6, seed=7)
+RINGS = S.many([S.ring(104, 26, r, w, 0.8, seed=8 + i, squash=q) for i, (r, w, q) in enumerate([(67, 3.0, 1.0), (82, 2.6, 0.98)])]) & S.rect(30, 62, 178, 140)
+RINGS = RINGS - S.many([S.stroke([(104, 26), (x, y)], w, smooth=False) for (x, y, w) in ((104, 140, 12), (150, 130, 10), (54, 110, 9), (176, 90, 9), (76, 130, 8), (30, 90, 9), (128, 140, 10))])
+LANES = S.many([S.stroke(p, 1.3, rough=0.3, seed=11 + i) for i, p in enumerate([[(88, -10), (92, 20), (96, 44), (100, 66)], [(104, -10), (104, 20), (105, 44), (105, 70)], [(120, -10), (117, 20), (113, 44), (109, 66)]])]) & TONGUE
+SPLITS = S.many([S.stroke(p, w, rough=0.3, seed=14 + i) for i, (p, w) in enumerate([([(88, 52), (95, 55), (102, 54)], (0.8, 2.2, 0.8)), ([(108, 60), (114, 59), (119, 55)], (0.8, 2.0, 0.8)), ([(84, 20), (92, 23), (100, 21)], (0.8, 2.2, 0.8)),
+                                                                              ([(108, 14), (116, 17), (125, 15)], (0.8, 2.2, 0.8))])])
+RIVERS, WOODS, BELTS = [], [], []
+FORDS = [(52, 126, 6), (44, 144, 7)]
+LAKES = {"melt": [(92, 84, 8, 4, 0.2, 0.6), (118, 86, 5, 3, 0, 1.0)], "kettle": [(150, 74, 5, 4, 0, 1.4), (178, 142, 5, 4, 0, 0.9)]}
+DEEP_SHRINK = {"melt": 2.0, "kettle": 2.4}
+#: Darkwhisper Gorge, coming to a point
+GORGE = S.poly([(110, 128), (152, 128), (146, 142), (136, 154), (130, 168), (118, 168), (116, 154), (112, 142)], 1.0, seed=18)
+WALLS = S.poly([(94, 200), (98, 160), (104, 146), (102, 130), (110, 124), (118, 127), (146, 126), (158, 122), (166, 132), (156, 150), (148, 166), (152, 200)], 1.8, seed=19) - GORGE - S.stroke([(130, 112), (132, 136)], 12, smooth=False) - S.stroke([(146, 126), (132, 134)], 8, smooth=False)
+CRACKS = S.many([S.stroke(p, w, rough=0.4, seed=20 + i) for i, (p, w) in enumerate([([(114, 134), (118, 142), (117, 150)], (0.8, 2.2, 0.8)), ([(146, 134), (141, 144), (136, 152)], (0.8, 2.2, 0.8))])])
+MOUNT = S.poly([(-20, 70), (14, 68), (30, 74), (40, 82), (38, 91), (42, 90), (46, 92), (40, 104), (28, 112), (10, 114), (-20, 112)], 1.6, seed=22)
+HILLS = S.many([S.poly([(-20, -20), (20, -20), (18, 14), (10, 30), (16, 48), (8, 70), (-20, 72)], 2.2, seed=23), S.poly([(42, -20), (72, -20), (74, 12), (64, 22), (52, 14), (42, 8)], 1.8, seed=24), S.poly([(134, -20), (158, -20), (158, 10), (146, 22), (134, 14)], 1.8, seed=25),
+                S.poly([(182, -20), (220, -20), (220, 200), (152, 200), (154, 170), (172, 164), (186, 154), (190, 130), (184, 112), (192, 92), (186, 70), (192, 48), (184, 24)], 2.2, seed=26), S.poly([(70, 200), (72, 170), (84, 160), (96, 168), (96, 200)], 1.8, seed=27),
+                S.ell(70, 66, 6, 5, 0, 1.2, seed=28), S.ell(146, 98, 6, 5, 0, 1.2, seed=29)])
+CLEARINGS = [(30, 10, 7, 8), (170, 10, 7, 8), (104, 84, 12, 8), (46, 97, 7, 6), (32, 150, 10, 9), (124, 162, 7, 6), (170, 94, 12, 9)]
+GAPS = [("ell", 30, 2, 6, 6), ("ell", 170, 2, 6, 6), ("ell", 42, 95, 6, 4), ("ell", 124, 160, 6, 5), ("ell", 104, 86, 9, 5), ("ell", 172, 95, 8, 6), ("ell", 31, 150, 6, 6), ("ell", 28, 160, 4, 4), ("ell", 128, 145, 6, 5)]
+SPRUCE = S.many([S.poly([(60, 46), (70, 48), (72, 58), (62, 58)], 1.4, seed=30), S.poly([(142, 50), (152, 54), (150, 66), (142, 64)], 1.4, seed=31), S.poly([(176, 40), (184, 44), (182, 62), (174, 58)], 1.6, seed=32), S.poly([(76, 104), (88, 104), (88, 116), (78, 116)], 1.4, seed=33),
+                 S.poly([(164, 116), (178, 118), (176, 130), (166, 130)], 1.6, seed=34)])
+SPEC = ZoneSpec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, fords=FORDS, clearings=CLEARINGS, gaps=GAPS, rock=((HILLS + MOUNT + WALLS + RINGS) - BEYOND.grow(2) + BEYOND) - TONGUE, chasm=SPLITS + CRACKS,
+                water=MELT - BEYOND, water_deep=1.4, wood=SPRUCE)
+dress_module(globals(), SPEC, sunk=[(TONGUE, -1.8)], chasm_d=5.0, dark=0.8, deep_col=(14, 40, 86), rock_h=2.6,
+             ground=[("snow", ("cold_lands/ground/cl_snow_wind.png", 1.22, 0.85), S.rect(-20, -20, 220, 200), 0.93), ("drift", ("cold_lands/ground/cl_snow_trampled.png", 1.14, 0.85), S.rect(-20, -20, 220, 200), 0.80), ("ice", "cold_lands/ground/cl_glacier_ice.png", TONGUE, 2.4, 1.0), ("lane", ("cold_lands/ground/cl_moraine.png", 0.72), LANES, 3.2, 0.4),
+                     ("wet", ("cold_lands/ground/cl_snow_steppe.png", 0.95), SLUSH, 1.6, 6.0), ("grass", ("moonglade/ground/mg_clover.png", 0.80, 0.9), THAW, 1.9, 5.0), ("bloom", ("ashenvale/materials/av_bluebell.png", 1.0), S.ell(*CORNER, 72, 68, 0, 6, seed=35), 1.1, 9.0),
+                     ("dark", ("deadwind/ground/dw_black_rock.png", 0.95), GORGE, 1.8, 1.6)],
+             floor=[("under", ("cold_lands/ground/cl_snow_wind.png", 0.86, 0.9), SPRUCE - S.ell(-6, 190, 100, 96)), ("sealed", ("moonglade/ground/mg_clover.png", 0.95), BEYOND), ("light", ("shimmering_flats/materials/sf_salt_white.png", 1.1, 0.2), WALL)],
+             glows=[(WALL, (255, 240, 170), 11.0, 1.0), (CRACKS, (170, 80, 255), 5.0, 0.35)])
 
 
 def plaza_field(P, wp):
@@ -131,7 +109,6 @@ def satyr_field(P, wp):
     """Trodden snow: the glacier foot camp, the frostsabers' run, the gorge mouth."""
     return np.maximum.reduce([P.blob(104, 82, 9, 6, 0.6, wp), P.blob(166, 96, 7, 6, 0.6, wp),
                               P.blob(132, 132, 6, 5, 0.6, wp)])
-
 
 NPC_POSITIONS = {
     "ws_s_tomas":        (98, 78),      # Tomas Quispe, a porter from Caraz in the Cordillera Blanca
@@ -189,6 +166,8 @@ def build_layout():
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
     open_ground(L)
+    ys, xs = np.mgrid[0:H, 0:W]
+    L.free_mask &= (TONGUE + THAW + GORGE)(xs + 0.5, ys + 0.5) < -1.5                    # nothing grows there
     E.scatter_trees(L, TREES, seed=6401, spacing=5.8, grove_keep=0.55)
     sprinkle(L)
     E.seal_unreachable(L, START)
@@ -233,7 +212,7 @@ def sprinkle(L):
 
 CHEST_SPOTS = [
     (20, 30), (88, 30), (184, 20), (60, 64), (150, 54), (180, 84), (74, 120), (110, 112), (52, 136),
-    (166, 134), (184, 164), (20, 124), (94, 154),
+    (166, 134), (178, 108), (20, 124), (94, 154),
 ]
 
 
@@ -248,6 +227,15 @@ def dress(L):
     F = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=FW, **kw)         # noqa: E731
     M = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=MG, **kw)         # noqa: E731
     C = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=CE, **kw)         # noqa: E731
+
+    # ---- spring: what's grown on this side of the light, and the summer you can see on the other side of it
+    for (n, x, y, h) in (("mg_blossom_tree", 38, 134, 8), ("mg_silver_birch", 52, 142, 8), ("mg_blossom_tree", 56, 166, 9), ("mg_silver_birch", 40, 166, 8), ("mg_sapling", 30, 138, 4),
+                         ("mg_sapling", 48, 160, 4), ("mg_flower_hedge", 66, 144, 3), ("mg_silver_birch", 18, 124, 8), ("mg_blossom_tree", 68, 158, 8)):
+        M(n, x, y, h, solid="core", nudge=3)
+    for i, (x, y) in enumerate(((24, 142), (36, 142), (44, 138), (50, 150), (38, 158), (46, 172), (64, 166), (58, 134), (30, 126), (12, 132), (66, 174), (50, 128))):
+        M(("mg_gold_flowers", "mg_lupins", "mg_star_flowers", "mg_moon_lilies")[i % 4], x, y, 2 + i % 2, solid=False, nudge=3)
+    for (n, x, y, h) in (("mg_ancient_oak", 8, 172, 13), ("mg_willow", 2, 162, 10), ("mg_blossom_tree", 16, 178, 9), ("mg_violet_tree", 22, 178, 8)):
+        L.deco(n, x, y, h, path_dir=MG)
 
     # ---- the two ways in
     C("ent_gate_snowpine", 30, 6, 7, solid=False, road_ok=True)
@@ -273,11 +261,11 @@ def dress(L):
     P_("ps_wardstone", 18, 150, 5, solid="core")
     P_("ps_wardstone", 34, 158, 5, solid="core")
     P_("ps_broken_wardstone", 26, 146, 4, solid="core")
-    F("fw_ashenvale_tree", 14, 164, 11, solid="core")
+    L.deco("fw_ashenvale_tree", 9, 164, 11, path_dir=FW)
     F("fw_ashenvale_tree", 30, 168, 11, solid="core")
     F("fw_half_cleansed_tree", 40, 156, 9, solid="core")
     F("fw_moonflowers", 22, 156, 2, solid=False)
-    C("ent_runed_waygate", 22, 170, 9, solid="core")
+    L.deco("ent_runed_waygate", 22, 167, 9, path_dir=CE)
     # ---- Darkwhisper Gorge: broken stones at the mouth, the fel coming up, demon bones, the door at the end
     P_("ps_broken_wardstone", 126, 134, 4, solid="core")
     M("mg_elven_pillar", 136, 128, 6, solid="core")
