@@ -7,6 +7,12 @@ south-west corner are open water, with two islands off the shore. This is also w
 the forest here came from our world, a Pacific Northwest rainforest of redwoods, sword ferns and fog, and a few
 transplants live under it.
 
+THE SQUARE (redrawn 23 Dec 2026). The piece of our world is a square. It's two miles on a side, it's been set down a bit
+crooked, and it doesn't match. It stands six feet proud of the ground all the way round, the creek hits the edge of it
+and stops, and there's a gravel logging road on it that starts at one side and finishes at the other and goes nowhere.
+All the trees on it are redwoods and none of the trees off it are. The fog stays on it. There's a ramp wherever a road
+wanted one, because Cedar Hollow got sick of the ladder.
+
     East road ............. the east edge (196,110): from the High Wilderness
     The Fog Groves ........ the south-east: the grafted rainforest, redwoods and fog
     Cedar Hollow .......... in the Fog Groves (150,152): the settlers' cabins (safe)
@@ -26,9 +32,11 @@ HARD CONTRACTS (world/portal_manager.py)
   portals  The High Wilderness (196,110) <-> its west road (4,110); Feathermoon Stronghold (62,118) <-> its harbour
            (the boat); The Twin Colossals (112,4) <-> its south road
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools.handbuilt_central_barrens import _gauss, _smooth
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -45,68 +53,6 @@ ARRIVALS = [(193, 110), (65, 118), (112, 7)]
 LATER_PORTALS = {}
 START = (150, 112)     # the crossroads in the forest: everything must be reachable from here
 
-
-def coast_x(gy):
-    """The west shore: a headland at the Hatecrest beaches, the landing's bay, then the shore swinging east to the
-    south-west corner."""
-    gy = np.asarray(gy, float)
-    return (52.0 + 10.0 * _gauss(gy, 40, 14) - 8.0 * _gauss(gy, 118, 12) + 26.0 * _smooth(150, 200, gy)
-            + 1.8 * np.sin(0.21 * gy + 0.6) + 1.0 * np.sin(0.47 * gy + 1.3))
-
-
-def sea(gx, gy):
-    """The sea west of the shore and across the south-west corner. Extent > 0 is sea."""
-    gx = np.asarray(gx, float)
-    gy = np.asarray(gy, float)
-    west = coast_x(gy) - gx
-    south = gy - (184.0 + 10.0 * _smooth(60, 120, gx) + 1.5 * np.sin(0.2 * gx))
-    return np.maximum(west, np.where(gx < 120, south, -99.0))
-
-
-#: Sardor Isle and the Isle of Dread, each joined to the shore by a sandbar you can wade
-ISLETS = [(26, 58, 14, 12, 0, 0.9), (40, 61, 12, 2.6, 0, 0.0),
-          (40, 178, 15, 10, 0, 1.4), (58, 170, 10, 2.6, -25, 0.0)]
-
-LAKES = {
-    "pools": [(130, 64, 6, 4, 0, 0.5), (176, 150, 5, 4, 0, 1.2)],
-}
-DEEP_SHRINK = {"pools": 2.0}
-RIVERS = [   # a creek down out of the highlands, past the groves, to the sea south of the landing
-    ([(184, 40), (170, 64), (150, 84), (130, 102), (112, 122), (94, 138), (76, 146), (56, 150)], 2.6, 1.0),
-]
-FORDS = [(139, 93, 6), (92, 138, 6), (116, 118, 6)]
-
-# ---- rock: the Frayfeather crags in the north-east, outcrops in the forest
-MESAS = [(176, 24, 14, 10, 0), (192, 70, 6, 12, 0), (152, 40, 6, 5, 0), (96, 160, 6, 5, 0)]
-RIDGES = [([(150, 14), (160, 24), (154, 34)], 2.2)]
-
-WOODS = [
-    (110, 140, 10, 8, 0, 1.0), (80, 82, 8, 7, 0, 2.0), (172, 104, 7, 6, 0, 0.6), (134, 186, 12, 6, 0, 1.4),
-    (100, 40, 8, 6, 0, 0.4), (180, 186, 10, 6, 0, 2.2), (70, 150, 7, 6, 0, 1.1), (190, 132, 6, 8, 0, 2.6),
-]
-BELTS = [([(120, 197), (160, 198), (200, 197)], 5.0), ([(60, 2), (90, 3), (140, 2), (200, 3)], 4.0)]
-CLEARINGS = [
-    (150, 112, 12, 9),          # the crossroads
-    (150, 152, 12, 10),         # Cedar Hollow
-    (118, 62, 16, 12),          # Ruins of Isildien
-    (68, 118, 10, 8),           # Feathermoon Landing
-    (70, 46, 12, 12),           # the Hatecrest Shore
-    (176, 56, 12, 10),          # Frayfeather Highlands
-    (186, 110, 9, 7),           # the east road in
-    (112, 12, 9, 8),            # the north road out
-    (40, 178, 8, 6),            # the Isle of Dread's tower ground (the giant trees filled the island, 19 Nov 2026)
-]
-#: the Fog Groves (the graft): painted as "corrupt" ground, which FERALAS_COAST_SHEET maps to redwood duff
-CORRUPT_PATCHES = [(150, 150, 30, 26), (124, 168, 14, 12), (176, 136, 12, 14)]
-BLUEBELL_PATCHES = [(146, 170, 10, 7), (130, 140, 8, 6), (178, 140, 6, 6)]   # redwood sorrel in the groves
-PAVED_PATCHES = [(118, 62, 9, 7)]                                    # Isildien's paving
-LUSH = 1.2
-GRADE = None           # Kyle's own ground (19 Nov 2026) is rich already; the lift was for the borrowed Ashenvale ground
-
-GAPS = [
-    ("ell", 196, 110, 8, 7), ("ell", 112, 4, 7, 7), ("ell", 62, 118, 6, 5), ("ell", 150, 152, 10, 8),
-    ("ell", 118, 62, 10, 8),
-]
 
 ROADS = {
     # west from the High Wilderness to the crossroads
@@ -126,7 +72,90 @@ ROADS = {
 }
 
 
-class _Spec(E.Spec):
+
+def coast_x(gy):
+    """The west shore: a headland at the Hatecrest beaches, the landing's bay, then the shore swinging east to the
+    south-west corner."""
+    gy = np.asarray(gy, float)
+    return (52.0 + 10.0 * _gauss(gy, 40, 14) - 8.0 * _gauss(gy, 118, 12) + 26.0 * _smooth(150, 200, gy)
+            + 1.8 * np.sin(0.21 * gy + 0.6) + 1.0 * np.sin(0.47 * gy + 1.3))
+
+
+def sea(gx, gy):
+    """The sea west of the shore and across the south-west corner. Extent > 0 is sea."""
+    gx = np.asarray(gx, float)
+    gy = np.asarray(gy, float)
+    west = coast_x(gy) - gx
+    south = gy - (184.0 + 10.0 * _smooth(60, 120, gx) + 1.5 * np.sin(0.2 * gx))
+    return np.maximum(west, np.where(gx < 120, south, -99.0))
+
+
+ISLETS = [(26, 58, 14, 12, 0, 0.9), (40, 61, 12, 2.6, 0, 0.0),
+          (40, 178, 15, 10, 0, 1.4), (58, 170, 10, 2.6, -25, 0.0)]
+
+LAKES = {
+    "pools": [(130, 64, 6, 4, 0, 0.5), (176, 150, 5, 4, 0, 1.2)],
+}
+DEEP_SHRINK = {"pools": 2.0}
+
+RIVERS = [   # a creek down out of the highlands to the sea south of the landing. It used to go straight on.
+    ([(184, 40), (170, 64), (150, 84), (130, 102), (112, 118), (94, 134), (76, 146), (56, 150)], 2.6, 1.0),
+]
+FORDS = [(139, 93, 6), (92, 136, 6), (112, 118, 6)]
+
+S = Shapes(W, H, 87)
+_TILT = math.radians(9)
+
+
+def _sq(u0, v0, u1, v1, rough=0.0, seed=1):
+    """A rectangle on the square's own grid, whose middle's (152,154)."""
+    c, s = math.cos(_TILT), math.sin(_TILT)
+    return S.poly([(152 + u * c - v * s, 154 + u * s + v * c) for u, v in ((u0, v0), (u1, v0), (u1, v1), (u0, v1))], rough, seed=seed)
+
+
+SQUARE = _sq(-35, -31, 35, 31)
+RAMPS = S.many([S.stroke(ROADS["groves"][0], 9, smooth=False), _sq(-40, 6, -30, 14), _sq(30, -14, 40, -6), _sq(-8, 27, 4, 36)])
+#: the bank it stands on: rock, as steep as a wall, broken for the ramps
+EDGE = (SQUARE - _sq(-32.6, -28.6, 32.6, 28.6)) - RAMPS
+#: the logging road that doesn't go anywhere
+GRAVEL = _sq(-32.6, 8.0, 32.6, 12.0, 0.3, 2) + _sq(12.0, -28.6, 15.6, 10, 0.3, 3)
+#: planted in rows, the way they'd been replanted after the last cut
+ROWS = [(152 + u * math.cos(_TILT) - v * math.sin(_TILT), 154 + u * math.sin(_TILT) + v * math.cos(_TILT)) for v in (-25, -18.5, -12, 17, 23.5) for u in range(-29, 31, 7)]
+
+MESAS = [(152, 40, 6, 5, 0), (96, 160, 6, 5, 0)]
+CRAGS = S.many([S.poly([(154, -20), (156, 10), (164, 22), (176, 26), (184, 18), (192, 34), (220, 36), (220, -20)], 2.4, seed=5), S.poly([(220, 60), (194, 60), (190, 72), (196, 86), (220, 90)], 1.8, seed=6)])
+RIDGES = []
+WOODS = [
+    (96, 146, 8, 7, 0, 1.0), (82, 84, 8, 8, 0, 2.0), (174, 98, 7, 5, 0, 0.6), (96, 38, 9, 8, 0, 0.4), (138, 24, 7, 9, 0, 2.2), (104, 96, 8, 6, 0, 1.1), (126, 122, 5, 4, 0, 2.6), (98, 72, 6, 5, 0, 1.4), (92, 176, 6, 5, 0, 0.8),
+    (156, 56, 6, 6, 0, 1.8),
+]
+BELTS = [([(112, 198), (130, 197), (160, 199), (200, 198)], 5.0), ([(60, 2), (90, 3), (140, 2), (200, 3)], 4.0)]
+CLEARINGS = [
+    (150, 112, 12, 9),          # the crossroads
+    (150, 152, 12, 10),         # Cedar Hollow
+    (118, 62, 16, 12),          # Ruins of Isildien
+    (68, 118, 10, 8),           # Feathermoon Landing
+    (70, 46, 12, 12),           # the Hatecrest Shore
+    (176, 56, 12, 10),          # Frayfeather Highlands
+    (186, 110, 9, 7),           # the east road in
+    (112, 12, 9, 8),            # the north road out
+    (40, 178, 8, 6),            # the Isle of Dread's tower ground (the giant trees filled the island, 19 Nov 2026)
+]
+#: the graft: painted as "corrupt" ground, which FERALAS_COAST_SHEET maps to redwood duff
+CORRUPT_PATCHES = []
+BLUEBELL_PATCHES = []
+PAVED_PATCHES = [(118, 62, 9, 7)]                                    # Isildien's paving
+LUSH = 1.2
+GRADE = None           # Kyle's own ground (19 Nov 2026) is rich already; the lift was for the borrowed Ashenvale ground
+
+GAPS = [
+    ("ell", 196, 110, 8, 7), ("ell", 112, 4, 7, 7), ("ell", 62, 118, 6, 5), ("ell", 150, 152, 10, 8),
+    ("ell", 118, 62, 10, 8),
+]
+
+
+
+class _Spec(ZoneSpec):
     """No woods in the sea or on the beach."""
 
     def woods_raw(self, gx, gy):
@@ -134,12 +163,20 @@ class _Spec(E.Spec):
         sh, _dp = self.water_fields(gx, gy)
         return np.minimum(out, -(np.asarray(sh) + 3.0))
 
+    def water_fields(self, gx, gy):
+        sh, dp = super().water_fields(gx, gy)
+        off = SQUARE.grow(0.4)(gx, gy)                       # the creek stops dead at the edge of it
+        return np.minimum(sh, -off), np.minimum(dp, -off)
 
-SPEC = _Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, islets=ISLETS,
-             mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-             rim={"east": 5}, gaps=GAPS, fords=FORDS, thicket=(0.72, 10.0, 1.6))
+
+SPEC = _Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, islets=ISLETS, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+             rim={"east": 5}, gaps=GAPS, fords=FORDS, thicket=(0.72, 10.0, 1.6), rock=CRAGS + EDGE, clear=SQUARE)
+dress_module(globals(), SPEC, sunk=[(SQUARE, -1.8)], rock_h=1.6,
+             ground=[("duff", ("feralas/ground/fe_redwood_duff.png", 1.05), SQUARE, 1.6, 0.4), ("gravel", ("feralas/ground/fe_river_gravel.png", 1.0, 0.7), GRAVEL, 3.0, 0.4), ("fern", ("feralas/ground/fe_swordfern.png", 0.95), _sq(-30, -26, 9, 4, 1.5, 7), 1.15, 5.0)],
+             floor=[("bank", ("feralas/ground/fe_dug_earth.png", 0.75), EDGE)], haze=(SQUARE.grow(3.0), (196, 208, 210), 0.20))
 
 #: the settlers of Cedar Hollow and the Sentinel at the landing (the quest pass, docs/feralas_quest_plan.md)
+
 NPC_POSITIONS = {"fe_settler_june": (146, 150), "fe_settler_walt": (156, 148), "fe_settler_rosa": (148, 153),
                  "fe_settler_sam": (142, 156), "fe_landing_sentinel": (72, 114)}
 
@@ -194,6 +231,11 @@ def build_layout():
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
+    for i, (x, y) in enumerate(ROWS):
+        if i % 6 != 4 and L.free_mask[int(y), int(x)] and GRAVEL(np.array([x]), np.array([y]))[0] < -2:
+            L.prop("fe_red_cedar" if i % 5 == 2 else "fe_coast_redwood", int(x), int(y), 12 + i % 3, path_dir=FE, solid="core", nudge=0)
+    thin(L, SQUARE.grow(1.0))
+    thin(L, S.stroke([(46, 176), (58, 170), (70, 164)], 11) + S.stroke([(26, 60), (54, 61)], 11))      # the sandbars
     E.scatter_trees(L, TREES, seed=4601, spacing=5.8, grove_keep=0.5)          # Kyle, 19 Nov 2026: "Keep in mind the number of collisions (Trees) in feralas" (0.8 before: a quarter fewer groves)
     sprinkle(L)
     E.seal_unreachable(L, START)
@@ -243,12 +285,6 @@ def dress(L):
 
     A("ash_horde_signpost", 156, 106, 5)
     A("ash_signpost", 104, 106, 4)
-    # ---- the Fog Groves: the redwoods and cedars that came over, standing in their own fog
-    for (x, y, n, h) in [(132, 136, "fe_coast_redwood", 14), (166, 128, "fe_red_cedar", 12),
-                         (172, 166, "fe_coast_redwood", 14), (128, 176, "fe_red_cedar", 11),
-                         (186, 150, "fe_coast_redwood", 14), (118, 150, "fe_red_cedar", 12),
-                         (160, 182, "fe_red_cedar", 11)]:
-        G(n, x, y, h, solid="core", nudge=6)
     G("fe_nurse_log", 148, 176, 4, solid="core")
     G("fe_swordferns", 136, 166, 3, solid=False)
     G("fe_swordferns", 178, 140, 3, solid=False)
