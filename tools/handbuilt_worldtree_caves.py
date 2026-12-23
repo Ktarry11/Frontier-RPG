@@ -68,7 +68,6 @@ P_VAULT = _plan(
         # the crews, on their biers beside their work
         *[("kh_bench", x, y, 3, "core") for y in (69, 79, 89) for x in (102, 112, 122)], ("kh_ancestor_statue", 98, 66, 5, "core"), ("kh_ancestor_statue", 128, 66, 5, "core"), ("kh_urn", 98, 92, 3, "core"),
         ("kh_lantern", 50, 116, 5, "core"), ("kh_lantern", 90, 116, 5, "core"), ("kh_ancestor_statue", 38, 112, 6, "core"), ("kh_ancestor_statue", 103, 112, 6, "core"), ("sk_obelisk", 60, 130, 5, "core"), ("sk_obelisk", 81, 130, 5, "core"),
-        ("ent_door_stairs_down", 70, 139, 5, False),
     ])
 
 SX, SY = 74, 92
@@ -119,7 +118,6 @@ P_HEARTH = _plan(
         ("di_forge_anvil", 48, 124, 5, "core"), ("kh_forge", 40, 116, 6, "core"), ("vy_storm_altar", 106, 117, 6, "core"), ("ab_furnace", 98, 129, 5, "core"), ("kh_lantern", 58, 131, 4, "core"), ("kh_lantern", 91, 131, 4, "core"),
         ("sk_giant_stair", 27, 66, 7, "core"), ("kh_kneeling_statue", 27, 88, 6, "core"), ("ae_crystal_heater", 74, 66, 4, "core"), ("ae_engine_bench", 64, 74, 3, "core"), ("ae_engine_bench", 85, 74, 3, "core"), ("ab_crystal_lathe", 64, 92, 4, "core"), ("ae_hover_cart", 84, 92, 4, "core"),
         ("vy_wind_engine", 122, 72, 6, "core"), ("vy_nest_bowl", 114, 88, 4, "core"), ("vy_nest_bowl", 130, 84, 4, "core"), ("ff_giant_hand", 44, 34, 5, "core"), ("ff_cold_forge", 104, 34, 5, "core"),
-        ("ent_door_stairs_down", 74, 143, 5, False),
     ])
 
 #: a bed, its seeds, and the marker at its head
