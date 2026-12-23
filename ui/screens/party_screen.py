@@ -963,11 +963,6 @@ class PartyScreen(BaseScreen):
             ("Parry", self._num(getattr(member, "parry", 0), pct=True), "parry"),
             ("Block chance", self._num(getattr(member, "block_chance", 0), pct=True), "block_chance"),
             ("Block value", self._num(getattr(member, "block_value", 0)), "block_value"),
-            # What actually comes back each turn - Spirit's share AND mp5 - not the bare mp5
-            # stat, which read "0" on a caster regenerating 40 a turn.
-            ("Mana per turn", self._num(member.mana_per_turn() if hasattr(member, "mana_per_turn") else 0), "mana_per_turn"),
-            ("  while casting", self._num(member.mana_per_turn(casting=True) if hasattr(member, "mana_per_turn") else 0), "mana_per_turn_casting"),
-            ("Health per turn", self._num(member.hp5_total() if hasattr(member, "hp5_total") else 0), "hp5"),
             ("Spell pen.", f"{self._num(getattr(member, 'spell_penetration', 0))} / "
                            f"{getattr(member, 'SPELL_PEN_USEFUL_MAX', 30)}", "spell_penetration"),
         ], col2, start)
@@ -987,6 +982,12 @@ class PartyScreen(BaseScreen):
         # No "hover any stat" line under it (Kyle, 18 Dec 2026: "bro....")
 
         y3 = block("HIT  (your level / boss)", self._hit_rows(member), col3, start)
+        # what actually comes back each turn, Spirit's share as well, by the names people look for
+        regen = []
+        if member.mana_per_turn() > 0:
+            regen = [("MP5", self._num(member.mana_per_turn()), "mana_per_turn"),
+                     ("  while casting", self._num(member.mana_per_turn(casting=True)), "mana_per_turn_casting")]
+        y3 = block("REGENERATION", regen + [("HP5", self._num(member.hp5_total()), "hp5")], col3, y3)
         y3 = block("FOOD & ELIXIRS", self._consumable_rows(member) or [("none", "")], col3, y3)
         self._draw_stat_tooltip(screen, member)
 
