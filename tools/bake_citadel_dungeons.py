@@ -1,7 +1,7 @@
 """
-Bake the Citadel of Ascent's four dungeon floors (tools/handbuilt_gravity_foundry.py, tools/handbuilt_ascendant_spire.py).
+Bake the Gravity Foundry's two floors (tools/handbuilt_gravity_foundry.py). The Ascendant Spire has its own: tools/bake_ascendant_spire.py.
 
-    PYTHONPATH=. python3 tools/bake_citadel_dungeons.py [halls keel spire command] [--preview DIR]
+    PYTHONPATH=. python3 tools/bake_citadel_dungeons.py [halls keel] [--preview DIR]
 
 Painted from Kyle's sheet AB4 (21 Nov 2026) and the Aetherian ground the sky already has:
   THE FOUNDRY HALLS   riveted iron plate everywhere, rail tracks in the Intake where the carts come in, slag-spattered
@@ -11,13 +11,6 @@ Painted from Kyle's sheet AB4 (21 Nov 2026) and the Aetherian ground the sky alr
   THE KEELWORKS       iron plate, hazard bronze on the Lift Landing, deck grating round the drop, gravity-cracked
                       paving in the Gravity Chamber, the forge grating in the Core Vault, rails down the Great Slip.
                       Every drop is open sky, cold blue light off it. Gearwork walls.
-  THE HALLS OF ASCENT pale marble; parade flagstones in the Muster Yard, grand paving down the Lancer Halls, the
-                      storm-scorched balcony on the Storm Gallery, ash-strewn boards in the Burning Archive, the
-                      rune-circle slate in the Inquisitorium. White-and-gold walls, black stone round the
-                      Inquisitorium, shelves round the Archive. The Gallery's open side is the storm sky.
-  THE COMMAND SPIRE   palace marble; the rune floor in the Aegis Hall, royal carpet in the War Room, gold-veined black
-                      marble down the Guard's Walk, gold floor in the Sanctum. Blue tile walls, crystal round the
-                      Sanctum, which is open to the sky at both ends.
 """
 import sys
 
@@ -25,7 +18,6 @@ from tools import bake_durotar_caves as BD
 from tools.bake_durotar_caves import M, dim
 
 from tools import handbuilt_gravity_foundry as GF
-from tools import handbuilt_ascendant_spire as AS
 from tools.citadel_dungeon_kit import room_box
 
 G = "sky/ground/"
@@ -78,54 +70,13 @@ def spec_keel():
     )
 
 
-def spec_spire():
-    F = AS.HALLS
-    return dict(
-        build="build_halls_baked", seed=601, slug="ascendant_spire", lava=True, mod=AS, floor=F,
-        materials={"floor": M(G + "ae_palace_marble"), "parade_f": M(G + "ab_parade_flags"),
-                   "paving_f": M(G + "ae_grand_paving"), "storm_f": M(G + "ab_storm_balcony"),
-                   "boards_f": M(G + "ab_archive_boards"), "rune_f": M(G + "ab_rune_slate"),
-                   "wall": M(dim(G + "ab_wall_white_gold", 0.8)), "black_w": M(dim(G + "ab_wall_black_stone", 0.8)),
-                   "shelf_w": M(dim(G + "ab_wall_shelves", 0.8)), "lava": M(G + "sk_cloud_storm")},
-        floor_keys=["floor", "parade_f", "paving_f", "storm_f", "boards_f", "rune_f"],
-        wall_keys=["wall", "black_w", "shelf_w"],
-        floors={"parade_f": _room(AS, F, "The Muster Yard"), "paving_f": _room(AS, F, "The Lancer Halls"),
-                "storm_f": _room(AS, F, "The Storm Gallery"), "boards_f": _room(AS, F, "The Burning Archive"),
-                "rune_f": _room(AS, F, "The Inquisitorium")},
-        walls={"black_w": _room(AS, F, "The Inquisitorium", 8), "shelf_w": _room(AS, F, "The Burning Archive", 6)},
-        pools=[],
-        cfg=dict(ao=0.35, depth=0.70, lip=18, lip_col=(0.85, 0.92, 1.0), deep_dark=0.25,
-                 foam_col=(230, 240, 255), glows=[("d_lava", (150, 180, 255), 2.4, 0.55)]),
-    )
-
-
-def spec_command():
-    F = AS.COMMAND
-    return dict(
-        build="build_command_baked", seed=602, slug="command_spire", lava=True, mod=AS, floor=F,
-        materials={"floor": M(G + "ae_palace_marble"), "rune_f": M(G + "ae_rune_floor"),
-                   "carpet_f": M(G + "ae_royal_carpet"), "black_f": M(G + "ab_gold_black_marble"),
-                   "gold_f": M(G + "ae_gold_floor"),
-                   "wall": M(dim(G + "ab_wall_blue_tile", 0.8)), "crystal_w": M(dim(G + "ab_wall_crystal", 0.8)),
-                   "lava": M(G + "sk_sky_deep")},
-        floor_keys=["floor", "rune_f", "carpet_f", "black_f", "gold_f"],
-        wall_keys=["wall", "crystal_w"],
-        floors={"rune_f": _room(AS, F, "The Aegis Hall", 0), "carpet_f": _room(AS, F, "The War Room"),
-                "black_f": _room(AS, F, "The Guard's Walk"), "gold_f": _room(AS, F, "The Exarch's Sanctum")},
-        walls={"crystal_w": _room(AS, F, "The Exarch's Sanctum", 8)},
-        pools=[],
-        cfg=dict(ao=0.35, depth=0.70, lip=20, lip_col=(0.85, 0.95, 1.0), deep_dark=0.25,
-                 foam_col=(230, 245, 255), glows=[("d_lava", (140, 180, 255), 2.6, 0.6)]),
-    )
-
-
 class _Shim:
     def __init__(self, mod, build_name, baked):
         self.BAKED = baked
         setattr(self, build_name, getattr(mod, build_name))
 
 
-SPECS = {"halls": spec_halls, "keel": spec_keel, "spire": spec_spire, "command": spec_command}
+SPECS = {"halls": spec_halls, "keel": spec_keel}
 
 if __name__ == "__main__":
     pv = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None

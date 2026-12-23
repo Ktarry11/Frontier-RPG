@@ -131,6 +131,9 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Hollow Below: The Ancient Burial Grounds | The whole floor's the inside of one kodo the size of a town. You walk up its spine, the side rooms are down its ribs, and one of its eyes is still lit |
 | The Hollow Below: The Hidden Depths | The kodo's hoofprints go down to the lake and into it, and there aren't any coming out |
 | The Hollow Below: The Forgotten Sanctuary | There's a chain with links as big as a horse running through every hall in the city, and they all go to the same pit |
+| The Eighth Ring | Somebody's washing is still out, strung between two halves of the ring with nothing but sky under it |
+| The Ascendant Spire: The Halls of Ascent | Every cage in the Inquisitorium's turned to face the one chair |
+| The Ascendant Spire: The Command Spire | There are two seats in the Sanctum, and the Exarch isn't sitting in the big one |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and
