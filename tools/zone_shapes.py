@@ -132,6 +132,33 @@ class Shapes:
         return self.ell(cx, cy, r + width / 2, (r + width / 2) * squash, 0, rough, seed) - \
             self.ell(cx, cy, r - width / 2, (r - width / 2) * squash, 0, rough, seed + 1)
 
+    def cells(self, seeds):
+        """Which seed each cell of the map is nearest, and how far it is from the line between that one and the next (tiles)."""
+        from scipy.spatial import cKDTree
+        seeds = np.asarray(seeds, float)
+        yy, xx = np.mgrid[0:self.h, 0:self.w]
+        q = np.stack([xx.ravel() / R - PAD, yy.ravel() / R - PAD], 1)
+        d, i = cKDTree(seeds).query(q, k=2)
+        gap = np.maximum(np.hypot(*(seeds[i[:, 0]] - seeds[i[:, 1]]).T), 1e-3)
+        edge = (d[:, 1] ** 2 - d[:, 0] ** 2) / (2 * gap)
+        return i[:, 0].reshape(self.h, self.w), edge.reshape(self.h, self.w).astype(np.float32)
+
+    def cracked(self, seeds, width, wander=1.4, seed=1):
+        """The lines between the seeds, the way mud dries or glass breaks: width is one number, or a function of (x, y)."""
+        _i, edge = self.cells(seeds)
+        yy, xx = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
+        w = width(xx / R - PAD, yy / R - PAD) if callable(width) else width
+        return Shape(self, edge < w / 2 + (wander * 0.5 * self.noise(seed) if wander else 0))
+
+    def scatter(self, x0, y0, x1, y1, gap, seed=1, jitter=0.36):
+        """Points about `gap` apart, never in rows."""
+        rng = np.random.default_rng(self.seed * 77 + seed)
+        out = []
+        for j, y in enumerate(np.arange(y0, y1, gap * 0.87)):
+            for x in np.arange(x0 + (gap / 2 if j % 2 else 0), x1, gap):
+                out.append((x + rng.uniform(-jitter, jitter) * gap, y + rng.uniform(-jitter, jitter) * gap))
+        return out
+
     def outside(self, land):
         """Everything that isn't this."""
         return Shape(self, ~land.solid())
@@ -201,7 +228,7 @@ def _texture(t):
     return out
 
 
-def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=(), glows=(), dark=0.80, deep_col=(10, 10, 16), haze=None):
+def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=(), glows=(), dark=0.80, deep_col=(10, 10, 16), haze=None, decals=()):
     """Give a zone module (its globals()) the baker's hooks.
 
     sunk    [(Shape, how deep)]         low ground, or high ground for a minus: only the light on its edges changes
@@ -209,9 +236,18 @@ def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=
     ground  [(key, texture, Shape, how strong[, feather in tiles])]    ground of the zone's own, laid where the shape is
     floor   [(key, texture, Shape)]     what's at the bottom of a chasm, or on top of rock (slime, lava, ice): it covers the rock
     glows   [(Shape, (r, g, b), reach in tiles, strength)]             light coming off a shape
+    decals  [(picture under assets/tiles, x, y, w, h)]     something lying flat on the ground, pressed into it with a shadow: you walk over it
     dark    how black the bottom of a chasm goes; deep_col what colour it goes to; haze (Shape, colour, amount) a mist lying on the land
     """
     from tools.terrain_painter import smoothstep
+    pressed = []
+    for (path, x0, y0, w, h) in decals:
+        from pathlib import Path
+
+        from PIL import Image
+        im = Image.open(Path(__file__).resolve().parent.parent / "assets/tiles" / path).convert("RGBA")
+        a = np.asarray(im.resize((int(w * 32), int(h * 32)), Image.LANCZOS), np.float32)
+        pressed.append((a, ndi.gaussian_filter(a[..., 3], 9) / 255.0, x0, y0, w, h))
 
     def elevation(gx, gy):
         z = np.zeros(np.shape(gx), np.float32)
@@ -240,6 +276,15 @@ def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=
             rgb = rgb * (1 - k) + np.array(deep_col, np.float32) * k
             lip = smoothstep(-1.3, -0.5, c) * (1 - smoothstep(-0.5, 0.1, c))
             rgb = rgb + (22.0 * lip)[..., None]                                  # the lip catches the light, so the edge reads
+        for (a, shadow, x0, y0, w, h) in pressed:
+            if not (gx.max() >= x0 - 1 and gx.min() <= x0 + w + 1 and gy.max() >= y0 - 1 and gy.min() <= y0 + h + 1):
+                continue
+            px, py = (gx - x0) * 32 - 0.5, (gy - y0) * 32 - 0.5
+            sm = ndi.map_coordinates(shadow, [py - 9, px - 9], order=1, mode="constant")[..., None]
+            rgb = rgb * (1 - 0.62 * sm)
+            al = ndi.map_coordinates(a[..., 3], [py, px], order=1, mode="constant")[..., None] / 255.0
+            pic = np.stack([ndi.map_coordinates(a[..., c], [py, px], order=1, mode="nearest") for c in range(3)], -1)
+            rgb = rgb * (1 - al) + pic * al
         for (sh, col, reach, amt) in glows:
             s = sh(gx, gy)
             k = np.where(s > 0, 1.0, np.clip(1 + s / reach, 0, 1) ** 2.0)[..., None] * amt
@@ -265,7 +310,7 @@ def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=
                             - 1.2 * amt * np.clip(S["road"] - 0.1, 0, 1)).astype(np.float32)
             for (key, _t, sh) in floor:
                 s = sh(P.gx, P.gy) + (n - 0.5) * 1.2
-                out[key] = np.where(s > -1.5, -4.0 + 26.0 * smoothstep(-0.7, 0.7, s), -14.0).astype(np.float32)
+                out[key] = np.where(s > -1.5, -4.0 + 130.0 * smoothstep(-0.7, 0.7, s), -14.0).astype(np.float32)
             return out
 
         M["extra_scores"] = extra_scores
