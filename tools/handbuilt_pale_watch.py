@@ -18,10 +18,15 @@ It has its own innkeeper and roostkeeper: the first bed and the first flight any
 HARD CONTRACTS (world/portal_manager.py)
   portal   (85,36) -> Western Plaguelands North (83,112);  arrival (82,36)
   NPC ids  wpln_pf_*, written by tools/sync_wpl_north_npcs.py from NPC_POSITIONS
+
+THE EYE (redrawn 23 Dec 2026). What you'd tell a friend: it's an eye. The clearing's the shape of one, corner to corner, and in the middle there's a ring of white
+grass round a black patch where nothing's grown since the Integration. It isn't always looking the same way. The sentries write down which.
 """
+import math
 import sys
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "pale_watch"
 NAME = "The Pale Watch"
@@ -60,6 +65,14 @@ DECKS = []
 CLEARING_GRASS = False
 DECK_PAINT = False
 GRADE = (1.0, 1.05)
+
+# ---- the eye
+S = Shapes(W, H, 412)
+LAND = S.poly([(-4, 34), (6, 28), (14, 17), (26, 9), (42, 5), (58, 8), (72, 16), (82, 28), (92, 33), (92, 42), (82, 48), (76, 57), (62, 66), (44, 70), (24, 67), (12, 58), (5, 48), (-4, 41)], 0.8, smooth=True, seed=1)
+PUPIL = S.ell(42, 38, 5.6, 6.6, 0, 0.3, seed=2)
+IRIS = S.ell(42, 38, 14.0, 13.6, 0, 0.4, seed=3) - PUPIL
+_at = lambda r, a: (42 + r * math.cos(math.radians(a)), 38 + r * math.sin(math.radians(a)))                 # noqa: E731
+FLECKS = S.many([S.stroke([_at(7 + (i * 5) % 3, a), _at(11.5 + (i * 7) % 3, a + 2)], [1.0, 0.4], 0.1, smooth=False, seed=4 + i % 5) for i, a in enumerate(range(0, 360, 19))])
 
 NPC_POSITIONS = {
     "wpln_pf_watch_captain": (44, 32),    # Watch Captain Lena Fischer, at the command tent on the square
@@ -106,3 +119,5 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[(PUPIL, 0.8)], ground=[("iris", ("desolace/ground/ds_yellow_grass.png", 1.35, 0.25), IRIS, 3.4, 0.5, True), ("fleck", ("deadwind/ground/dw_grave_earth.png", 0.8, 0.5), FLECKS, 4.0, 0.2, True),
+             ("pupil", ("deadwind/ground/dw_root_soil.png", 0.36), PUPIL, 6.0, 0.3, True), ("lash", ("deadwind/ground/dw_grave_earth.png", 0.9), LAND - LAND.grow(-3.0), 1.6, 1.4)])
