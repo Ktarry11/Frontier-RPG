@@ -23,11 +23,18 @@ The wall is still down the west side, with the gate out to the quillboar ground 
 HARD CONTRACTS (world/portal_manager.py, data/quests/quest_fights.json mq_hold_the_wall)
   portals  (94,40) -> Camp Taurajo (3,25)          arrival (92,40), inside the east gate
            (1,40)  -> The Quillboar Ground          arrival (4,40), inside the west gate
+
+THE ECLIPSE ON THE GROUND (redrawn 23 Dec 2026). What you'd tell a friend: it's lying on the floor as well. Where the sun ought to fall on the
+council fire there's a disc of dark thirty paces across that a torch won't light, with a ring of fire round it that doesn't burn. They hold the
+council in it, because in there nobody can see who's frightened.
 """
 import sys
 
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, kit_zone
 from tools import town_kit as K
 from tools.handbuilt_central_barrens import _wob, blob
 
@@ -104,6 +111,18 @@ def fields(gx, gy):
 
 def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
+
+
+# ---- the eclipse, lying on the ground round the council fire (paint and light)
+S = Shapes(W, H, 403)
+_at = lambda r, a: (CX + r * math.cos(math.radians(a)), CY + r * 0.94 * math.sin(math.radians(a)))             # noqa: E731
+DARK = S.ell(CX, CY, 13.5, 12.7, 0, 0.15, seed=1)
+_streams = S.many([S.poly([_at(13.6, a - w), _at(17.5 + (i * 7) % 9, a + (i % 3 - 1) * 3), _at(13.6, a + w)], 0.35, seed=3 + i % 6) for i, (a, w) in enumerate(
+    [(4, 9), (33, 7), (58, 10), (95, 8), (121, 11), (158, 8), (187, 10), (216, 7), (243, 11), (281, 9), (309, 8), (337, 10)])])
+CORONA = (S.ring(CX, CY, 14.4, 2.0, 0.3, seed=2, squash=0.94) + _streams) - DARK
+kit_zone(globals(), sunk=[(DARK, 0.7)],
+         ground=[("umbra", ("deadwind/ground/dw_root_soil.png", 0.30), DARK, 6.0, 0.3, True), ("corona", ("mulgore/ground/na_mesa_clay.png", 1.55, 1.2, (1.2, 0.9, 0.62)), CORONA, 5.0, 0.5, True)],
+         glows=[(CORONA, (255, 120, 50), 3.5, 0.5)])
 
 
 # ---- painter config -----------------------------------------------------------------------------------
