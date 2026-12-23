@@ -290,6 +290,9 @@ class DispelType:
 #: what ends them. Elixirs, food and flasks are used up when you take them and keep their own clocks (entities/consumable.py).
 #: DoTs/HoTs are unaffected; they keep their turn-based duration since they only make sense inside a fight.
 BUFF_DURATION_SECONDS = 10 ** 9
+#: What a buff gets when whoever made it said nothing about time. Only a skill somebody casts lasts until you log out (Kyle, 23 Dec 2026: "don't remove
+#: buff durations on consumables. Only player cast skills"), and combat/abilities.py asks for that by name.
+UNSAID_SECONDS = 1800
 
 
 def lasts_until_logout(seconds):
@@ -666,7 +669,7 @@ class StatusEffect:
 
         if effect_type in (EffectType.BUFF, EffectType.DEBUFF):
             if real_time_seconds is _UNSET:
-                self.real_time_seconds = BUFF_DURATION_SECONDS
+                self.real_time_seconds = UNSAID_SECONDS
             else:
                 # Explicit None (or an explicit number) is respected as-is -
                 # None means "turn-based", handled by is_expired() falling
