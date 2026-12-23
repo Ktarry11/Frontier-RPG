@@ -6,9 +6,15 @@ to be secrets"). Nothing here says how to find it: the door is placed by tools/b
 
 BUILT LIKE A SKY MAP (world/underwater_effects, the coral's look), one table over the deep. Its way out is its one
 portal at (55, 87); arriving puts you two tiles north of it. Content: tools/build_hidden_content.py.
+
+THE TURTLE (redrawn 23 Dec 2026). What you'd tell a friend: the palace is on a turtle's back, and you go in over its tail. It's the turtle from the story, the one that brought the fisherman, and it's
+been waiting here for somebody to take home.
 """
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, dress_module
 from tools import ashenvale_engine as E
 from tools.handbuilt_worldtree_lenswatch import _poly, _seg_dist, _wob
 from world import underwater_effects as UW
@@ -43,12 +49,22 @@ def land_field(gx, gy):
     return out
 
 
+S = Shapes(W, H, 598)
+SHELL = S.ell(55, 46, 33, 28, 0, 0.5, seed=1)
+LAND = S.many([SHELL, S.stroke([(55, 24), (55, 10)], [16, 19], 0.6, seed=2), S.stroke([(34, 30), (20, 20), (7, 9)], [19, 17, 9], 0.7, seed=3), S.stroke([(76, 30), (90, 20), (103, 9)], [19, 17, 9], 0.7, seed=4),
+               S.stroke([(36, 64), (24, 76), (13, 84)], [16, 14, 8], 0.7, seed=5), S.stroke([(74, 64), (86, 76), (97, 84)], [16, 14, 8], 0.7, seed=6), S.stroke([(55, 70), (55, 95)], [18, 10], 0.6, seed=7), S.ell(46, 75, 8, 6, 0, 0.4, seed=8)])
+_hex = [(47, 33), (63, 33), (70, 46), (63, 59), (47, 59), (40, 46)]
+SEAMS = S.many([S.stroke([_hex[k], _hex[(k + 1) % 6]], 1.2, 0.12, smooth=False, seed=3 + k) for k in range(6)] +
+               [S.stroke([_hex[k], (55 + (_hex[k][0] - 55) * 2.4, 46 + (_hex[k][1] - 46) * 2.4)], 1.2, 0.12, smooth=False, seed=3 + k) for k in range(6)]) & SHELL.grow(-0.5)
+RIM = SHELL - SHELL.grow(-1.8)
+
+
 def sea(gx, gy):
     """The drop: the blue round the table and down its holes. Extent > 0 is a fall into the deep."""
     gx = np.asarray(gx, float)
     gy = np.asarray(gy, float)
     edge = np.maximum.reduce([2.0 - gx, gx - (W - 3.0), 2.0 - gy, gy - (H - 1.0)])
-    return np.maximum(land_field(gx, gy), edge * 3.0)
+    return np.maximum(-LAND(gx, gy), edge * 3.0)
 
 
 ISLETS = []
@@ -114,6 +130,10 @@ def open_the_drop(L):
     z.sea_drop = {(int(x), int(y)) for y, x in zip(*np.nonzero(drop_mask(L)))}
 
 
+SPEC.rock = SPEC.chasm = None
+dress_module(globals(), SPEC, sunk=[(SHELL, -0.9), (SEAMS, 0.6)], ground=[("seam", ("azshara/ground/az_wet_marble.png", 0.62, 0.8), SEAMS, 3.6, 0.2, True), ("rim", ("azshara/ground/az_wet_marble.png", 1.0, 0.7), RIM, 3.0, 0.4, True)])
+
+
 def build_layout():
     AL = E.make_layout_class(SPEC, NAME, 'The drowned palace of the old story, Ryugu-jo, its halls of red coral fallen in, guarded by the Isonade and haunted by the Umibozu.', "Eastern Kingdoms - The Eastern Sea", {}, ARRIVALS,
                              NPC_POSITIONS)
@@ -145,7 +165,7 @@ def dress(L):
     P(SEA, 'dc_anemone_garden', 24, 64, 4)
     P(SEA, 'dc_trained_fan', 86, 70, 5)
     P(SEA, 'pw_float_lantern', 40, 78, 3)
-    P(SEA, 'dc_staghorn_thicket', 96, 46, 5)
+    P(SEA, 'dc_staghorn_thicket', 88, 22, 5)
 
 
 def register_baked(zone):
