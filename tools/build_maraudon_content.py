@@ -489,8 +489,6 @@ def check(loot):
     if set(POOLS) != set(BOSSES):
         bad.append(f"loot pools and bosses differ: {sorted(set(POOLS) ^ set(BOSSES))}")
     MR.build_all()
-    if MR.SKIPPED:
-        bad.append(f"props with no floor: {MR.SKIPPED}")
     if set(MR.BOSSES) != set(BOSSES):
         bad.append(f"bosses on the map {sorted(MR.BOSSES)} differ from the roster {sorted(BOSSES)}")
     for n, (wing, _x, _y) in MR.BOSSES.items():

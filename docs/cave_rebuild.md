@@ -152,6 +152,7 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | Drywhisker Deeps | There's a ring of candles round one bigger candle, and the kobolds bow to it |
 | The Survivors' Cave | There are five of them, and a lot more chairs than that round the fire |
 | The Venture Co. Mine | The iron door at the end's barred from this side, and somebody's put a chair in front of it |
+| Maraudon, the mouth and all three wings | Were round caves on thin tunnels, three times over. The Wicked Grotto is now the satyrs' court with a wedding laid out in the pens where every guest is a thorn bush; Foulspore is a lake of poison you cross on mushroom caps; Earth Song Falls is one great cavern round a lake under three falls, with the only flowers in Maraudon where Theradras keeps Zaetar. Packs stand clear of the bosses. Two grounds made from the game's own art (`tools/draw_foulspore_ground.py`) |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and
