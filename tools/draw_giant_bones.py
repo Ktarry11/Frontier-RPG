@@ -1,0 +1,119 @@
+"""The giant in the Pestilent Scar (tools/handbuilt_epl_east.py, 22 Dec 2026): a pair of ribs off a length of backbone, seen from above,
+at three angles so the ribcage can follow the gash; a skull; and a hand.
+
+    PYTHONPATH=. python3 tools/draw_giant_bones.py
+"""
+import math
+
+import numpy as np
+from PIL import Image
+from scipy import ndimage as ndi
+
+OUT = "assets/tiles/plaguelands/props/"
+N = 640
+RNG = np.random.default_rng(9)
+GRAIN = ndi.gaussian_filter(RNG.random((N, N)), 1.2) * 0.5 + ndi.gaussian_filter(RNG.random((N, N)), 9) * 3.0
+GRAIN = (GRAIN - GRAIN.min()) / (GRAIN.max() - GRAIN.min())
+
+
+class Bones:
+    def __init__(self):
+        self.z = np.full((N, N), -1e9, np.float32)                       # how high the bone stands here
+        self.own = np.zeros((N, N), np.float32)
+
+    def tube(self, pts, ws, lift=0.0, knob=False):
+        """A bone along pts, thick as ws at each point, higher in the middle than at its sides."""
+        pts, ws = np.array(pts, float), np.array(ws, float)
+        t = np.linspace(0, len(pts) - 1, 160)
+        i = np.arange(len(pts))
+        from scipy.interpolate import CubicSpline
+        xs, ys = CubicSpline(i, pts[:, 0])(t), CubicSpline(i, pts[:, 1])(t)
+        w = np.interp(t, i, ws)
+        if knob:
+            w[:10] *= np.linspace(1.5, 1.0, 10)
+            w[-10:] *= np.linspace(1.0, 1.5, 10)
+        yy, xx = np.mgrid[0:N, 0:N].astype(np.float32)
+        for x, y, r in zip(xs, ys, w):
+            x0, x1, y0, y1 = (int(max(0, min(N, v))) for v in (x - r - 1, x + r + 2, y - r - 1, y + r + 2))
+            d2 = ((xx[y0:y1, x0:x1] - x) ** 2 + (yy[y0:y1, x0:x1] - y) ** 2) / (r * r)
+            h = np.where(d2 < 1, np.sqrt(np.maximum(0, 1 - d2)) * r + lift, -1e9)
+            self.z[y0:y1, x0:x1] = np.maximum(self.z[y0:y1, x0:x1], h)
+
+    def hole(self, x, y, rx, ry, deep=60):
+        yy, xx = np.mgrid[0:N, 0:N]
+        d = ((xx - x) / rx) ** 2 + ((yy - y) / ry) ** 2
+        k = np.clip(1.3 - d, 0, 1)
+        self.own = np.maximum(self.own, k * (self.z > -1e8))
+
+    def image(self, name, tone=(204, 190, 158), deep=False):
+        solid = self.z > -1e8
+        z = np.where(solid, self.z, self.z[solid].min() - 4)
+        z = ndi.gaussian_filter(z, 1.1) + GRAIN * 3.0
+        gy, gx = np.gradient(z)
+        lit = np.clip(0.62 + 0.26 * gx + 0.36 * gy, 0.12, 1.30)
+        lit = lit * (0.78 + 0.34 * GRAIN)
+        rgb = np.array(tone, np.float32) * lit[..., None]
+        moss = np.clip((ndi.gaussian_filter(GRAIN, 6) - 0.52) * 6, 0, 1)[..., None] * 0.55
+        rgb = rgb * (1 - moss) + np.array([96, 112, 58], np.float32) * lit[..., None] * moss
+        rgb = rgb * (1 - 0.90 * self.own)[..., None]
+        edge = solid & ~ndi.binary_erosion(solid, iterations=2)
+        rgb[edge] *= 0.35
+        if deep:                                                          # lying down in the pit, so the dark's got hold of it
+            yy = np.mgrid[0:N, 0:N][0] / N
+            k = (0.40 + 0.30 * np.clip(self.z / max(self.z.max(), 1), 0, 1) ** 1.5 + 0.10 * (1 - yy))[..., None]
+            rgb = rgb * k * np.array([0.92, 0.90, 1.12], np.float32) + np.array([12, 8, 26], np.float32) * (1 - k)
+        al = ndi.gaussian_filter(solid.astype(np.float32), 0.7) * 255
+        im = Image.fromarray(np.dstack([np.clip(rgb, 0, 255), al]).astype(np.uint8), "RGBA")
+        im = im.crop(im.getbbox())
+        im.save(OUT + name + ".png")
+        print(name, im.size)
+
+
+def ribs(angle, name):
+    b = Bones()
+    c, s = math.cos(math.radians(angle)), math.sin(math.radians(angle))
+    r = lambda p: (N / 2 + p[0] * c - p[1] * s, N / 2 + p[0] * s + p[1] * c)       # noqa: E731
+    for side in (-1, 1):
+        b.tube([r((side * x, y)) for x, y in ((18, 0), (95, -52), (190, -48), (258, 6), (268, 66), (246, 100))], (17, 19, 18, 15, 10, 4), lift=14)
+    for dy in (-62, 0, 62):                                              # three joints of the backbone
+        b.tube([r((-20, dy)), r((0, dy - 5)), r((20, dy))], (23, 27, 23), lift=0)
+        b.tube([r((0, dy + 10)), r((0, dy - 26))], (10, 7), lift=26)
+    b.image(name)
+
+
+def skull():
+    b = Bones()
+    b.tube([(320, 215), (320, 255), (320, 290)], (138, 150, 122), lift=0)
+    b.tube([(320, 330), (320, 420)], (92, 74), lift=6)                   # the face and the top jaw
+    for sd in (-1, 1):
+        b.tube([(320 + sd * 128, 296), (320 + sd * 120, 346), (320 + sd * 74, 380)], (26, 26, 18), lift=70)
+        b.tube([(320 + sd * 112, 286), (320 + sd * 64, 268), (320 + sd * 10, 292)], (13, 17, 13), lift=112)
+        b.hole(320 + sd * 60, 326, 40, 32)
+        b.hole(320 + sd * 60, 326, 34, 26)
+        b.tube([(320 + sd * 124, 390), (320 + sd * 112, 470), (320 + sd * 40, 520)], (18, 22, 24), lift=0)      # the jaw, fallen open
+    b.hole(320, 382, 15, 24)
+    for i in range(-3, 4):
+        b.tube([(320 + i * 19, 440), (320 + i * 18, 466)], (9, 7), lift=66)
+        b.tube([(320 + i * 15, 506 - abs(i) * 3), (320 + i * 15, 490 - abs(i) * 3)], (7, 6), lift=40)
+    b.image("pl_giant_skull", deep=True)
+
+
+def hand():
+    b = Bones()
+    for i, (dx, n) in enumerate(((-150, 210), (-80, 270), (0, 290), (80, 262), (170, 170))):
+        x0, y0 = 320 + dx * 0.45, 420
+        ex, ey = 320 + dx * 1.25, 420 - n
+        P = [(x0 + (ex - x0) * k, y0 + (ey - y0) * k) for k in (0.02, 0.36, 0.66, 0.98)]
+        for a, c, w in zip(P, P[1:], (20, 17, 13)):
+            b.tube([a, ((a[0] + c[0]) / 2, (a[1] + c[1]) / 2 - 6), c], (w, w * 0.72, w * 0.9), lift=6 * i % 9, knob=True)
+    b.tube([(250, 450), (320, 440), (390, 450)], (34, 42, 34))
+    b.tube([(300, 480), (296, 610)], (24, 26), knob=True)
+    b.tube([(346, 480), (350, 610)], (20, 22), knob=True)
+    b.image("pl_giant_hand", deep=True)
+
+
+if __name__ == "__main__":
+    for a, n in ((0, "a"), (18, "b"), (-20, "c")):
+        ribs(a, "pl_giant_ribs_" + n)
+    skull()
+    hand()
