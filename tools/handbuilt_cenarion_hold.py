@@ -99,7 +99,7 @@ LIFT = (1.06, 1.02)
 def dress(L):
     A, B = L.p, L.b
     # ---- the Gate
-    A("ent_town_nightelf_bridge", 56, 88, 11, solid=False, road_ok=True)
+    A("ent_town_nightelf_bridge", 56, 90, 11, solid=False, road_ok=True)
     B("mg_warden_post", 46, 86, 7)
     B("mg_warden_post", 68, 86, 7)
     A("si_camel_resting", 70, 78, 4)

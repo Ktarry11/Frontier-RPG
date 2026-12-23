@@ -13,6 +13,13 @@ The bar is in `docs/place_standard.md`, "Zones, subzones and towns".
 - **The shapes** are `tools/zone_shapes.py`: land, chasms, water, hedges, banks and ground of any outline, for the same painter as before.
 - **Secrets** are the same ones, cut into the new land by `tools/zone_pins.py --rehome <module>`. Counts only, never where.
 - **Taking one back:** each zone is its own commit (its builder and its painted ground).
+- **Any zone can use the shapes now, whoever bakes it.** Zones on the shared engine take a `ZoneSpec` and `dress_module`; the ones on the
+  Tirisfal kit (Tirisfal, Silverpine, Hillsbrad, Arathi, Dawnhaven) call `kit_zone` after `tile_kind`. The Barrens and Durotar are paint only
+  (`tools/barrens_hides.py`, `tools/durotar_tally.py`), so nothing about where you can walk changed there.
+- **`dress_module` goes after the zone's own ground** (`extra_scores`, `EXTRA_MATERIALS`), or the zone's own ground is painted over it.
+- **Shapes are worked out when something asks for them**, so what's only painted costs the game nothing.
+- **A pattern has to vary**: different sizes, thick in one place and gone in another. All one size and one distance apart is wallpaper.
+- **Tall trees hide what's on the ground.** `thin(...)` keeps them off a shape; give it the trees' height.
 
 ## Done
 | Zone | What you'd tell a friend |
@@ -28,8 +35,56 @@ The bar is in `docs/place_standard.md`, "Zones, subzones and towns".
 | **The East Steppes** | There's a horse a hundred and thirty paces long cut in the grass. You think you're on a road until you look at the map |
 | **The West Steppes** | A line of fire runs corner to corner. Gold one side, black the other, and nine great barrows where it's burned past |
 | **The Scorch** | A mile of black glass that something hit in the middle, and it broke like a window |
+| **Desolace North** | A fleet of stone ships, dozens of them, all sailing the same way across the desert and none of them moving |
+| **Desolace Middle** | The kodo's long walk: one road of bones out onto the salt, and they get closer together |
+| **Desolace South** | The stones walk. Every one's dragged a track behind it, and all the tracks go to Mannoroc Coven |
+| **Winterspring West** | There's a whole drowned city under the ice of the lake, streets and squares, and you walk across the top of it |
+| **Winterspring East** | More holes than ground. Black ponds packed together like lace, and the caribou know the way through |
+| **Winterspring North** | A striped glacier coming down out of the corner with a braided river running off the end of it |
+| **Winterspring South** | Spring's leaking out of Hyjal. There's a wall of light in the corner, and it's green and in flower for sixty yards round it |
+| **Western Mulgore** | The dead kodo never stopped walking. They've worn a ring as deep as a man, and inside it's the last gold grass in Mulgore |
+| **The Fallen Bluff Approach** | A whole bluff's come down and broken like a column, a hundred paces of it, and the village that was on top is lying in front |
+| **Ashenvale West** | The moon fell in it. The lake's a crescent eighty tiles across, still shining, and the Moonwell's where the rest of the moon would be |
+| **Ashenvale East** | The Warsong got a surveyor. The forest's been cut into squares like a games board, and the demons burned theirs without going over the lines |
+| **West Azshara** | The Queen's garden: an eight-pointed star of water and red hedges with dead straight avenues going out to every place on the map |
+| **Central Azshara** | The coast's been torn like a page, and nine leylines come up through the ground and meet at the Font |
+| **East Azshara** | The city plan. Zin-Azshari's streets go out under the clear water one way and right through the red forest the other |
+| **The High Wilderness** | Something walked across it in seven steps, and every footprint's a lake |
+| **The Forgotten Coast** | A square of British Columbia, dead square, standing six feet proud of the ground, with a logging road that starts and stops at the edges |
+| **The Twin Colossals** | The two pillars' shadows don't move. It's been night in them since the Integration, and things grow there that only grow at night |
+| **South Felwood** | The clearing's a hand. The druids put theirs on the ground and it healed in the shape of one, fingers and thumb and all |
+| **North Felwood** | The valley's cracked like a windscreen from Jaedenar's door, with fel fire in the bottom of every crack |
+| **Stonetalon East** | Everything's grey except behind the rocks. Every crag's got a green tail of living forest where the blast couldn't see |
+| **Stonetalon West** | It's all one tree. The ridges are its roots, and the zone's what's between them |
+| **Northern Stranglethorn** | There's a snake asleep under the jungle, a hundred and eighty yards of it, and it's lying in a coil with its chin on its own back |
+| **Central Stranglethorn** | A ring of round blue wells you could lose a house in, where something hit the ground a very long time ago |
+| **Southern Stranglethorn** | Zul'Kundaraz isn't on a hill, it is the hill: a step pyramid with its corner in the sea, and the steps go on down under the bay |
+| **Deadwind West** | A web a hundred and twenty yards across, lying over the whole Widows' Wood. It isn't sticky, which is worse |
+| **Deadwind East** | The ground went out from under the wheel in waves and then stopped. The waves are still standing there, higher than your head |
+| **Wetlands North** | A silver tree lying on its side: one creek that forks, and forks again, nineteen times before the sea |
+| **Wetlands South** | A black river that can't make its mind up, and seven horseshoes it's left behind |
+| **Silverpine North** | Four claw marks, right across the forest, deep enough to lose a cart in and full of black water |
+| **Silverpine South** | The Greymane Wall used to be here. And here. And here. It goes south a mile at a time and nobody's ever seen it move |
+| **Western Hillsbrad** | The hills are farmed in steps, barley and water, barley and water, and on a still morning the valley's full of sky |
+| **Eastern Hillsbrad** | All the ice on Alterac melted in an afternoon and cut a canyon through the middle of the country to the sea |
+| **Arathi West** | Four thousand years of peat cutting. The whole moor's been combed like the bones in a fish |
+| **Arathi Central** | Four countries in four stripes, burned, flooded, broken and blown away, one round every ring. You can stand with a foot in each |
+| **The Hivelands** | The hive's drawn a person in the sand, a hundred and thirty paces tall. It's given them six arms |
+| **The Salt Road** | A white sea of salt with the rocks standing up out of it like islands, because that's what they were |
+| **The Drowned Dunes** | Seventeen rows of dunes, all still walking. There are sixteen in the song |
+| **The Lakkari Basin** | The tar pits met. It's one black lake now, and you cross it on the ribs of what didn't make it |
+| **The Terror Run** | The whole plain's nests, fifty of them, mud bowls as big as a house and every one a body length from the next |
+| **Central Barrens** | It's a leopard. Bare round spots in the gold grass as far as you can see |
+| **Northern Barrens** | It's a tiger. Dark bands of bush that wander right across the country side by side and never touch |
+| **Southern Barrens** | It's a giraffe. Brown plates of dried mud with pale dust between them, and the Rift like a scar in it |
+| **Western Tirisfal** | You come out of Deathknell and it's open graves in rows, all the way to Brill, and nobody in any of them |
+| **Eastern Tirisfal** | Mushroom rings sixty paces across, glowing, all pushing into each other, and dead ground everywhere they've already been |
+| **Amberleaf Glade** | The island's a maple leaf, veins and all. Some of the people who wash up on it burst out laughing and won't say why |
+| **Duskfall Woods** | There's a line down through the woods. It's a red afternoon on one side and it's always night on the other |
+| **Durotar** | Someone's been cutting a tally in the clay since the day of the Integration, four and one across, and it's got as far as the sea |
 
 ## Next
-Mulgore, Desolace, Winterspring, the forests (Ashenvale, Azshara, Feralas,
-Felwood, Stonetalon, Stranglethorn), Deadwind, the Wetlands, Silverpine, Hillsbrad, Arathi, Un'Goro, Silithus and the Barrens. The
-starting zones go last.
+Every open zone on the ground has been round. The sky, the sea and the World Tree already had shapes of their own, and so did Thousand
+Needles, Tanaris, the Aspen Wilderness, Moonglade, Fire Plume Ridge, the Understory, Arathi East, the Echo Isles, the Valley of Trials and
+Deathknell, so they were left. What's left of this job is the towns and subzones that are still plain (`docs/place_standard.md`), and then the
+smaller caves in `docs/cave_rebuild.md`.
