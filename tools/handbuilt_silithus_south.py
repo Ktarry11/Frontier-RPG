@@ -2,6 +2,11 @@
 Hand-built The Drowned Dunes (200x170), levels 56-58: the second of Silithus's outside maps (docs/silithus_brief.md).
 The piece of the Sahara that came through, still moving. The sand's a different colour here, and so are the stars.
 
+THE ROWS (redrawn 23 Dec 2026). They're still going. The dunes came through already moving and nobody told them they'd
+arrived, so there are seventeen lines of them, one behind another from edge to edge, all going the same way at about a yard
+a day. Tin Tamat's under the ninth. The Tuareg have a song that's got all of them in it, in order, with where you'd find
+water between each two, and there are only sixteen in the song.
+
     The dune road ........ the north edge (120,3), down off the Salt Road
     The Caravan .......... (138,44): the Tuareg camp, and the best tea in Kalimdor
     The Long Dunes ....... the east (150-190, 70-140): crest after crest, and a worm under them
@@ -16,11 +21,13 @@ HARD CONTRACTS (world/portal_manager.py)
   (58, 122) <-> Tin Tamat
   (3, 84)   <-> The Hivelands      its south road (142,167)
 """
+import math
 import sys
 
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools import silithus_kit as K
 
 BAKED_DIR = "assets/tiles/silithus/baked_south"
@@ -53,12 +60,12 @@ NO_FOAM = [(94, 60, 8)]
 #: sandstone, worn low, coming up through the dunes
 MESAS = [
     (92, 24, 13, 9, 0), (158, 22, 15, 9, 0), (18, 20, 9, 9, 0), (70, 14, 8, 6, 0),
-    (184, 60, 8, 9, 0), (152, 84, 8, 6, 0), (186, 134, 7, 11, 0), (118, 82, 7, 5, 0),
-    (24, 112, 10, 9, 0), (54, 96, 7, 5, 0), (96, 122, 7, 5, 0), (142, 126, 7, 5, 0),
+    (184, 60, 8, 9, 0), (186, 134, 7, 11, 0), 
+    (24, 112, 10, 9, 0), (54, 96, 7, 5, 0), 
     (30, 148, 11, 8, 0), (122, 158, 14, 6, 0), (168, 152, 10, 7, 0),
 ]
 #: the dunes' crests, too steep to climb on the lee side
-RIDGES = [([(148, 70), (160, 74), (164, 86)], 1.9), ([(176, 86), (184, 96), (182, 110)], 1.9),
+RIDGES = [
           ([(148, 98), (158, 98), (164, 104)], 1.6), ([(146, 118), (154, 114), (164, 116)], 1.6),
           ([(70, 84), (62, 88), (52, 86)], 1.8), ([(104, 38), (112, 44), (114, 50)], 1.8),
           ([(28, 62), (36, 66), (46, 64)], 1.7)]
@@ -74,7 +81,40 @@ LUSH = 0.2
 LIFT = (1.12, 1.26)
 GAPS = [("ell", 120, 5, 7, 7), ("ell", 138, 46, 14, 9), ("ell", 40, 44, 15, 11), ("ell", 60, 124, 16, 12),
         ("ell", 112, 108, 11, 7), ("ell", 5, 84, 8, 6)]
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES,
+S = Shapes(W, H, 109)
+
+
+def _rows():
+    """The dunes, in lines: (the whole back of each one, its crest)."""
+    backs, crests = [], []
+    rng = np.random.default_rng(17)
+    for i in range(17):
+        x0 = -34 + i * 15.6
+        ph, amp = rng.uniform(0, 6.28), rng.uniform(2.6, 4.4)
+        pts = [(x0 + t * 0.42 + amp * math.sin(t / 17.0 + ph) + 1.6 * math.sin(t / 7.0 + ph * 2), t) for t in range(-12, 186, 9)]
+        breaks = sorted(rng.uniform(10, 160, 2))
+        run, runs = [], []
+        for p in pts:
+            if any(abs(p[1] - b) < 6 for b in breaks):
+                if len(run) > 2:
+                    runs.append(run)
+                run = []
+            else:
+                run.append(p)
+        runs += [run] if len(run) > 2 else []
+        for r in runs:
+            n = len(r)
+            w = [2.0 + 7.4 * min(1.0, 3.2 * min(k, n - 1 - k) / n + 0.12) for k in range(n)]
+            backs.append(S.stroke(r, w, 0.6, seed=2 + i % 9))
+            crests.append(S.stroke([(x + ww * 0.24, y) for (x, y), ww in zip(r, w)], [max(0.6, ww * 0.16) for ww in w], 0.25, seed=3 + i % 9))
+    return S.many(backs), S.many(crests)
+
+
+_FLAT = S.many([S.ell(x, y, rx, ry, seed=2) for (x, y, rx, ry) in CLEARINGS])
+BACKS, CRESTS = _rows()
+BACKS, CRESTS = BACKS - _FLAT, CRESTS - _FLAT
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES,
               woods=WOODS, belts=BELTS, clearings=CLEARINGS, rim={},
               rock_rim={"north": 6, "east": 5, "south": 6, "west": 5}, gaps=GAPS, fords=FORDS, thicket=None)
 
@@ -169,6 +209,10 @@ def dress(L):
     P["sf"]("tan_skeleton", 158, 108, 4, solid="core", nudge=6)
     P["sf"]("tan_skeleton", 150, 132, 4, solid="core", nudge=6)
     P["sf"]("sf_crate_stack", 168, 116, 3, solid="core", nudge=6)
+
+
+dress_module(globals(), SPEC, sunk=[(BACKS, -1.5), (BACKS.grow(-2.2), -1.5)], rock_h=2.6,
+             ground=[("back", ("feralas/ground/fe_beach_sand.png", 1.02, 1.25, (1.06, 0.94, 0.76)), BACKS, 1.3, 1.4), ("crest", ("feralas/ground/fe_beach_sand.png", 1.24, 1.0, (1.04, 0.98, 0.86)), CRESTS, 2.4, 0.6)])
 
 
 def build_layout():
