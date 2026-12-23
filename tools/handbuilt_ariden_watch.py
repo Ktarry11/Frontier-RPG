@@ -24,12 +24,18 @@ the props his Deadwind props sheets. The ground is Deadwind's (tools/bake_ashenv
 HARD CONTRACTS (world/portal_manager.py)
   portal   (48,1) <-> Deadwind West (96,74): you arrive at (48,5) coming in and (96,72) going out
   NPC ids  dw_*, written by tools/build_deadwind.py from NPC_POSITIONS
+
+THE WATCH (redrawn 23 Dec 2026). What you'd tell a friend: it's a watch. There's a clock face laid in the ground in grey stone, fifty paces across, with twelve marks and two
+hands, and the camp's pitched on it. The hands say ten to four. Every few weeks somebody swears they've moved, and then everybody goes and stands round
+and looks, and it's ten to four.
 """
+import math
 import sys
 
 import numpy as np  # noqa: F401
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "ariden_watch"
 NAME = "Ariden's Watch"
@@ -75,6 +81,14 @@ CLEARING_GRASS = False
 LIFT = (1.10, 1.32)
 EXTRA_PATCHES = {"satyr": [(48, 38, 22, 15, 1.2), (48, 8, 6, 5, 1.0)], "scorch": [(48, 34, 7, 5, 1.4)],
                  "burned": [(60, 30, 3, 2, 1.0), (24, 60, 3, 2, 0.8)]}
+
+# ---- the watch
+S = Shapes(W, H, 414)
+_CX, _CY = 47, 38
+_at = lambda r, a: (_CX + r * math.cos(math.radians(a - 90)), _CY + r * math.sin(math.radians(a - 90)))        # noqa: E731
+RING = S.ring(_CX, _CY, 25.5, 1.8, 0.2, seed=1) + S.ring(_CX, _CY, 28.6, 0.8, 0.15, seed=2)
+MARKS = S.many([S.stroke([_at(23.0, h * 30), _at(17.5 if h % 3 == 0 else 20.0, h * 30)], 2.2 if h % 3 == 0 else 1.2, 0.12, smooth=False, seed=3 + h % 5) for h in range(12)])
+HANDS = S.stroke([_at(-4, 115), _at(11, 115)], [1.4, 2.4], 0.1, smooth=False, seed=8) + S.stroke([_at(-5, 300), _at(18, 300)], [1.0, 1.8], 0.1, smooth=False, seed=9) + S.ell(_CX, _CY, 2.4, 2.4, 0, 0.1, seed=10)
 
 NPC_POSITIONS = {
     # the gate and the troughs
@@ -157,3 +171,4 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[(RING, -0.6), (MARKS, -0.5), (HANDS, -0.6)], ground=[("clock", ("hillsbrad/materials/hb_flagstone.png", 1.15, 0.25), RING + MARKS, 4.2, 0.2, True), ("hands", ("sky/ground/ab_iron_plates.png", 0.75), HANDS, 5.2, 0.15, True)])
