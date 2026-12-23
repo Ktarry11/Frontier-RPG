@@ -1,29 +1,26 @@
 """
 Hand-built Searing Gorge: the Gorge Rim (200x170), levels 44-48 (claude/badlands_gorge_steppes_brief.md).
+Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 8 Dec 2026: the Searing Gorge is 44-52, built zone by zone after the Badlands from the art the game already has,
-towns as their own maps ("i want seperate maps bro"). The graft is ICELAND'S RIFT: black basalt and columnar cliffs,
-moss grown over old lava, steam fields and hot springs, and one glacier tongue melting into the north-west. The twist
-is THE SEAM: where the two worlds' crusts ground together they never stopped, and the Gorge widens every week. The rim
-is the cold side of it; the Cauldron, past Thorium Point, is the hot one.
+THE LAND'S COMING APART IN STRIPS. The graft is Iceland's rift, and the two worlds' crusts never stopped grinding, so the whole rim is torn
+into long strips running south-west to north-east with splits between them that get wider every week. The ones nearest the glacier have
+filled with meltwater so clear you can see all the way down. The ones nearest the Cauldron haven't got water in them.
 
     The Gorge Pass ........ east (198,124): in from Badlands South's Gorge pass                       44-45
-    The Moss Fields ....... east middle (150,90): old lava under thick grey-green moss                44-45
+    The Moss Fields ....... east middle (150,90): a strip of old lava under thick grey-green moss     44-45
     The Thorium Road ...... south (60,150): down to Thorium Point's gate                              44-46
-    The Steam Fields ...... the middle (96,96): fumaroles, sulphur, blue hot springs                  45-46
-    The Glacier Tongue .... north-west (40,36): the ice and its meltwater river                       46-47
-    Firewatch Ridge ....... north (100,30): the Dark Irons' watch over the rim                        47-48
-    The Slag Pits ......... north-east (156,36): the Dark Iron slave pits, and the tunnels under them
-                            (this map's cave) at (172,18)                                             46-48
+    The Steam Fields ...... the middle (96,104): fumaroles, sulphur, blue hot springs                 45-46
+    The Glacier Tongue .... north-west (36,34): the ice, lying on the first strip                     46-47
+    Firewatch Ridge ....... north (104,34): the Dark Irons' watch over the rim                        47-48
+    The Slag Pits ......... north-east (156,34): the Dark Iron slave pits, and the tunnels under them (172,18)  46-48
 
-HARD CONTRACTS (world/portal_manager.py)
-  (198, 124)  <-> Badlands South      the Gorge pass (2,150)
-  (60, 168)   <-> Thorium Point       its north gate
-  (172, 18)   <-> The Slave Tunnels   the cave
+HARD CONTRACTS (world/portal_manager.py): (198,124) Badlands South, (60,168) Thorium Point, (172,18) the Slave Tunnels.
+The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/searing_gorge/baked_rim"
@@ -41,62 +38,67 @@ PORTALS = {(198, 124): "Badlands South", (60, 168): "Thorium Point", (172, 18): 
 ARRIVALS = [(195, 124), (60, 165), (172, 21)]
 START = (192, 124)
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
-    # in from the pass, west across the moss fields and the steam fields to the town road
-    "pass":     ([(199, 124), (180, 120), (160, 112), (140, 104), (118, 100), (96, 104), (78, 116), (66, 132),
-                  (60, 150), (60, 169)], 3.2),
+    # in from the pass, west over the splits and the steam fields to the town road
+    "pass":     ([(199, 124), (184, 121), (166, 114), (146, 106), (126, 102), (104, 108), (84, 118), (68, 132), (61, 150), (60, 169)], 3.2),
     # north from the steam fields up onto Firewatch Ridge and east to the slag pits
-    "ridge":    ([(118, 100), (110, 76), (104, 52), (104, 36), (124, 30), (148, 30), (166, 24), (172, 21)], 2.8),
+    "ridge":    ([(108, 106), (112, 82), (112, 60), (106, 42), (124, 32), (148, 32), (166, 26), (172, 21)], 2.8),
     # west from the steam fields to the glacier's foot
-    "glacier":  ([(96, 104), (76, 88), (58, 66), (44, 50)], 2.6),
+    "glacier":  ([(96, 112), (80, 92), (60, 70), (44, 50)], 2.6),
 }
-
-#: the meltwater river off the glacier tongue, south-east through the steam fields to a sink in the moss
-RIVERS = [([(30, 22), (44, 40), (60, 58), (76, 72), (90, 82), (104, 86), (122, 80), (138, 70)], 3.0, 0.6)]
-FORDS = [(76, 72, 4.0), (104, 86, 4.0)]
-#: blue hot springs in the steam fields, a glacial lagoon under the tongue
-LAKES = {"spring": [(88, 118, 5, 3, 0.2, 0.4), (110, 126, 4, 3, 0, 1.2), (78, 100, 3, 2, 0.5, 2.2)],
-         "lagoon": [(26, 18, 9, 5, 0.3, 0.8)]}
-DEEP_SHRINK = {"spring": 2.0, "lagoon": 2.4}
-
-#: the columnar basalt: rock standing up in hexagonal pillars, and the black cliffs of the gorge's edge
-MESAS = [
-    (40, 96, 12, 10, 0), (20, 140, 10, 12, 0), (130, 150, 12, 8, 0), (170, 150, 10, 10, 0),   # the south walls
-    (72, 24, 8, 6, 20), (140, 56, 7, 6, 0), (186, 70, 8, 18, 0), (60, 84, 5, 4, 0),          # the ridge and the east
-    (160, 92, 5, 4, 0), (128, 120, 5, 4, 0), (12, 64, 6, 12, 0),
-    (36, 60, 6, 4, 30), (124, 40, 6, 4, 0), (176, 140, 5, 4, 0), (100, 136, 6, 5, 0), (64, 40, 4, 4, 0),
-]
-RIDGES = [
-    ([(80, 40), (90, 52), (88, 64)], 3.0),          # the ridge's western spine
-    ([(150, 46), (166, 56), (178, 50)], 3.2),       # the slag pits' southern rim
-    # the first crack of the Seam: a long split in the black ground, east of the steam fields
-    ([(132, 62), (146, 70), (160, 72), (174, 80), (182, 94)], 2.4),
-]
-WOODS = []
-BELTS = []
+S = Shapes(W, H, seed=44)
+#: the splits: the first two are full of meltwater, the other three aren't full of anything you'd want to touch
+COLD = [S.stroke([(6, 122), (16, 102), (34, 82), (52, 58), (66, 38), (74, 14)], (2, 5, 8, 9, 7, 2), rough=1.0, seed=1),
+        S.stroke([(26, 156), (38, 134), (58, 110), (78, 80), (92, 54), (94, 34)], (2, 7, 10, 10, 7, 2), rough=1.0, seed=2)]
+HOT = [S.stroke([(82, 164), (90, 146), (108, 130), (126, 112), (136, 86), (140, 62), (138, 46)], (2, 6, 9, 10, 9, 6, 2), rough=1.0, seed=3),
+       S.stroke([(116, 164), (134, 146), (152, 128), (164, 104), (172, 78), (178, 54), (190, 38)], (3, 9, 12, 13, 12, 8, 3), rough=1.0, seed=4),
+       S.stroke([(158, 168), (174, 152), (184, 136), (189, 116), (190, 92), (196, 74)], (3, 7, 9, 9, 7, 3), rough=1.0, seed=5)]
+#: the ones that opened this week
+NEW = S.many([S.stroke(p, w, rough=0.4, seed=6 + i) for i, (p, w) in enumerate([
+    ([(48, 104), (56, 92), (68, 82)], (1, 2.6, 1)), ([(98, 140), (112, 118), (118, 100)], (1, 2.4, 1)), ([(140, 128), (150, 110), (154, 90), (160, 68)], (1, 2.6, 2.4, 1)),
+    ([(118, 74), (124, 58), (122, 46)], (1, 2.4, 1)), ([(66, 60), (78, 42), (84, 26)], (1, 2.4, 1)), ([(20, 140), (28, 124), (40, 112)], (1, 2.6, 1)),
+    ([(172, 128), (180, 112), (182, 98)], (1, 2.4, 1))])])
+WAYS = S.many([S.stroke(q, 5.8, rough=0.3, smooth=False) for q in [
+    [(116, 104), (138, 104)], [(146, 106), (176, 118)], [(178, 121), (198, 123)], [(38, 118), (62, 130)], [(66, 74), (92, 92)], [(36, 62), (58, 74)],
+    [(12, 94), (26, 104)], [(80, 52), (104, 56)], [(128, 58), (152, 62)], [(164, 60), (190, 66)], [(80, 142), (104, 150)], [(126, 144), (146, 156)],
+    [(146, 40), (128, 48)], [(60, 24), (82, 32)], [(148, 84), (182, 90)], [(166, 146), (186, 152)], [(104, 108), (126, 116)], [(106, 62), (130, 66)], [(70, 118), (52, 100)]]] + [S.ell(186, 116, 5.5, 4.5)])
+MESHES = S.many([S.ell(16, 70, 9, 13, 20, 1.6, seed=20), S.ell(128, 146, 7, 5, -40, 1.4, seed=21), S.ell(166, 80, 5, 8, 20, 1.2, seed=22) , S.ell(12, 144, 9, 10, 0, 1.6, seed=23),
+                 S.ell(88, 20, 9, 6, 0, 1.4, seed=24), S.ell(46, 142, 6, 8, 30, 1.3, seed=25), S.ell(152, 52, 7, 4, -30, 1.2, seed=26), S.ell(122, 86, 4, 7, 20, 1.2, seed=27)])
+RIM = S.outside(S.poly([(-20, 96), (6, 94), (4, 60), (10, 36), (6, 14), (20, 5), (50, 8), (70, 4), (96, 10), (120, 5), (150, 9), (186, 5), (195, 24), (190, 48),
+                        (196, 80), (193, 108), (220, 112), (220, 136), (193, 138), (190, 160), (160, 165), (130, 160), (100, 166), (76, 161), (74, 190), (46, 190),
+                        (44, 162), (16, 163), (5, 142), (8, 116), (-20, 112)], rough=2.4, seed=28))
+#: the glacier, come down off the mountain onto the first strip
+ICE = S.poly([(-20, -20), (66, -20), (58, 10), (54, 26), (48, 40), (40, 48), (32, 50), (26, 42), (20, 46), (12, 36), (-20, 40)], rough=1.8, seed=29)
+CREVASSES = S.many([S.stroke(p, w, rough=0.3, seed=30 + i) for i, (p, w) in enumerate([
+    ([(14, 22), (24, 18), (36, 20)], (1, 2.4, 1)), ([(20, 32), (32, 29), (44, 32)], (1, 2.4, 1)), ([(36, 10), (46, 13), (54, 12)], (1, 2, 1))])])
+RIVERS, FORDS, WOODS, BELTS = [], [], [], []
+#: blue hot springs in the steam fields
+LAKES = {"spring": [(92, 126, 5, 3, 0.2, 0.4), (112, 122, 3.4, 2.4, 0, 1.2), (84, 104, 3.4, 2.4, 0.5, 2.2)]}
+DEEP_SHRINK = {"spring": 1.6}
 CLEARINGS = [(156, 34, 12, 8), (104, 34, 10, 6), (96, 104, 12, 8)]
-#: thick moss over the old lava
-BLUEBELL_PATCHES = [(150, 92, 22, 16), (176, 116, 12, 8), (40, 120, 12, 8), (130, 134, 10, 6)]
-#: the glacier tongue's ice and old snow
-CORRUPT_PATCHES = [(34, 30, 20, 14), (54, 46, 10, 6)]
-#: the slag pits' slag and the steam fields' sulphur
-BURNED_PATCHES = [(156, 34, 12, 8)]
-#: the Dark Irons' flagstones at the watch on the ridge
+BLUEBELL_PATCHES, CORRUPT_PATCHES = [], []
+BURNED_PATCHES = [(156, 34, 14, 9)]
 PAVED_PATCHES = [(104, 34, 6, 4)]
 LUSH = 0.0
-
 HIDDEN_DOOR = (8, 104)
-GAPS = [
-    ("ell", 198, 124, 6, 5), ("ell", 60, 168, 6, 6), ("ell", 172, 20, 5, 4),
-    ("ell", 156, 34, 12, 8), ("ell", 104, 34, 8, 6), ("ell", 96, 104, 10, 8),
-    ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
-]
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 6, "east": 5, "south": 5, "west": 5}, gaps=GAPS, fords=FORDS,
-              thicket=None)
+GAPS = [("ell", 198, 124, 6, 5), ("ell", 60, 168, 6, 6), ("ell", 172, 20, 5, 4), ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5)]
+SPLITS = S.many([*COLD, *HOT]) + NEW + CREVASSES
+_WATER = S.many(COLD).grow(-1.0) - WAYS.grow(0.5)
+_FIRE = S.many(HOT).grow(-1.5) - WAYS.grow(0.6)
+SPEC = ZoneSpec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, clearings=CLEARINGS, gaps=GAPS, rock=(RIM + MESHES) - ICE.grow(-6), chasm=SPLITS, bridges=WAYS,
+                road_corridor=1.6)
+MOSS = S.poly([(110, 158), (128, 136), (142, 112), (148, 84), (150, 60), (172, 56), (166, 84), (158, 108), (144, 130), (126, 152)], 3, seed=35)
+STEAM = S.poly([(66, 150), (80, 120), (98, 90), (104, 74), (128, 76), (126, 100), (108, 124), (88, 142)], 3, seed=36)
+dress_module(globals(), SPEC, sunk=[(ICE, -1.6)], chasm_d=6.0, dark=0.9, deep_col=(8, 8, 12), rock_h=2.6,
+             ground=[("moss", ("stonetalon/materials/st_wet_moss.png", 1.05, 0.95), MOSS, 1.05, 5.0),
+                     ("sulphur", ("stonetalon/materials/st_steaming_ground.png", 1.12), STEAM, 0.95, 6.0),
+                     ("yellow", "stonetalon/materials/st_sulphur.png", S.many([S.ell(92, 126, 9, 6), S.ell(112, 122, 7, 5), S.ell(84, 104, 7, 5)]), 0.9, 3.0),
+                     ("ice", "cold_lands/ground/cl_glacier_ice.png", ICE, 1.3, 1.6),
+                     ("snow", "underdark/materials/ud_snow_pack.png", ICE.grow(6), 0.8, 5.0),
+                     ("raw", ("stonetalon/materials/st_scoria.png", 0.9), S.many(HOT).grow(2.4), 1.0, 2.0)],
+             floor=[("melt", ("stonetalon/materials/st_crater_shallow.png", 1.0), _WATER), ("deepm", ("stonetalon/materials/st_crater_deep.png", 0.92), _WATER.grow(-1.8)),
+                    ("fire", "searing_gorge/materials/sg_molten.png", _FIRE)],
+             glows=[(_FIRE, (255, 120, 40), 6.0, 0.30), (_WATER, (120, 215, 255), 4.0, 0.12)])
 
 
 def plaza_field(P, wp):
@@ -106,10 +108,11 @@ def plaza_field(P, wp):
 
 def satyr_field(P, wp):
     """Steaming ground: the fumarole fields."""
-    return np.maximum(P.blob(96, 110, 14, 9, 0.6, wp), P.blob(120, 118, 8, 5, 0.6, wp))
+    return P.blob(96, 110, 12, 8, 0.6, wp)
 
 
 #: the people out on the rim (Thorium Point gives most of the quests; tools/build_searing_gorge_people.py)
+
 NPC_POSITIONS = {
     "gr_pass_lookout": (186, 116),     # a Thorium Brotherhood lookout at the pass
     "gr_vent_crew": (100, 112),        # an Icelandic engineer measuring the vents
