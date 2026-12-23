@@ -165,3 +165,41 @@ if __name__ == "__main__":
         ribs(a, "pl_giant_ribs_" + n)
     skull()
     hand()
+
+
+def kodo(k):
+    """A kodo that lay down on the salt, seen from above, facing down the map (tools/handbuilt_desolace_middle.py)."""
+    rng = np.random.default_rng(40 + k)
+    j = lambda a=7: float(rng.uniform(-a, a))                                          # noqa: E731
+    b = Bones(520, 600)
+    sp = [(262 + j(14), 40), (258 + j(10), 110), (258 + j(), 200), (262 + j(), 300), (264 + j(), 390), (262 + j(10), 452)]
+    from scipy.interpolate import CubicSpline
+    P = np.array(sp)
+    X, Y = CubicSpline(np.arange(6), P[:, 0]), CubicSpline(np.arange(6), P[:, 1])
+    for i in range(9):
+        u = 1.5 + i * 0.28
+        x, y, ln = float(X(u)), float(Y(u)), 118 - abs(i - 4.2) * 11
+        for s in (-1, 1):
+            if rng.random() > 0.08:
+                b.tube([(x, y), (x + s * ln * 0.62, y - 14 + j(4)), (x + s * ln + j(5), y + 26 + j(5))], (11, 10, 4), lift=6)
+    for u in np.linspace(0, 5, 27):
+        r = 6 + 12 * math.exp(-((u - 2.9) / 1.5) ** 2)
+        x, y = float(X(u)), float(Y(u))
+        b.tube([(x - r, y), (x + r, y)], (r * 0.66, r * 0.66), lift=14)
+    for (yy, reach) in ((190, 1.0), (372, 0.9)):                                        # legs, folded anyhow
+        for s in (-1, 1):
+            kx, ky = 262 + s * (112 + j()) * reach, yy + 40 + j(12)
+            b.tube([(262 + s * 26, yy), (kx, ky)], (19, 15), lift=0, knob=True)
+            b.tube([(kx, ky), (kx + s * j(26), ky + 74 + j())], (14, 12), lift=0, knob=True)
+    b.tube([(262, 462), (264, 505), (264, 566)], (44, 46, 26), lift=22)                  # the skull, the horn on its nose and the two behind
+    b.tube([(264, 540), (264, 572), (266, 592)], (13, 10, 4), lift=60)
+    for s in (-1, 1):
+        b.tube([(264 + s * 38, 482), (264 + s * 92, 486), (264 + s * 118, 530)], (15, 12, 4), lift=26)
+        b.hole(264 + s * 24, 512, 10, 13)
+    b.image(f"ds_kodo_bones_{k}", tone=(226, 214, 188), out="assets/tiles/desolace/decals/", mossy=0.0)
+
+
+if __name__ == "__main__":
+    os.makedirs("assets/tiles/desolace/decals", exist_ok=True)
+    for _k in range(3):
+        kodo(_k)

@@ -440,7 +440,9 @@ def bake(key, mat_dir, preview=None, sc=4, only=None):
     else:
         scores = build_scores_town(P, M)
     out = ROOT / M.BAKED_DIR
-    written = P.bake(MATERIALS, scores, out, chunk_tiles=20, post=post, only=only)
+    from tools.zone_shapes import hook_baker
+    mats, finish = hook_baker(M, P, scores, MATERIALS, mat_dir, post)
+    written = P.bake(mats, scores, out, chunk_tiles=20, post=finish, only=only)
     print(f"{key}: baked {len(written)} chunks -> {out}")
     if preview:
         full = Image.new("RGB", (M.W * TILE_PX, M.H * TILE_PX))

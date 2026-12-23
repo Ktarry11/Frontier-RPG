@@ -146,10 +146,13 @@ def post(rgb, X, Y, P):
 
 def bake(key, preview=None, sc=8):
     M = importlib.import_module(ZONES[key])
-    P = Painter(M.W, M.H, TEX_DIR, seed=getattr(M, "SEED", 61))
+    from tools.zone_shapes import hook_baker, tex_dir
+    mat_dir = tex_dir(M, TEX_DIR)
+    P = Painter(M.W, M.H, mat_dir, seed=getattr(M, "SEED", 61))
     scores = build_scores(P, M)
     out = ROOT / M.BAKED_DIR
-    written = P.bake(MATERIALS, scores, out, chunk_tiles=20, post=post)
+    mats, finish = hook_baker(M, P, scores, MATERIALS, mat_dir, post)
+    written = P.bake(mats, scores, out, chunk_tiles=20, post=finish)
     print(f"{key}: baked {len(written)} chunks -> {out}")
     if preview:
         full = Image.new("RGB", (M.W * TILE_PX, M.H * TILE_PX))

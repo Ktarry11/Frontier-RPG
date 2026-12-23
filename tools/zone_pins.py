@@ -50,7 +50,7 @@ def pins(name, links=None, zone=None):
     def objectives(o, f):
         if isinstance(o, dict):
             if "target_x" in o and o.get("target") in me:
-                out.append(("quest spot", o["target_x"], o["target_y"], max(1, min(4, int(o.get("radius", 4)))), f"{f}: {o.get('label', '')}"))
+                out.append(("quest spot", o["target_x"], o["target_y"], max(1, int(o.get("radius", 4))), f"{f}: {o.get('label', '')}"))
             for v in o.values():
                 objectives(v, f)
         elif isinstance(o, list):
@@ -118,7 +118,8 @@ def rehome(module, seed=0):
     sys.path.insert(0, str(ROOT / "tools"))
     import build_secrets_pass3 as P3
     M = importlib.import_module(f"tools.handbuilt_{module}")
-    name, tm = M.NAME, M.build_layout().zone
+    tm = M.build_layout().zone
+    name = getattr(M, "NAME", tm.name)
     path, vpath = ROOT / "data/world/secrets.json", ROOT / "data/npcs/vendors.json"
     doc, vdoc = _load(path), _load(vpath)
     vendors = {v.get("vendor_id") or v.get("id"): v for v in (vdoc["vendors"] if isinstance(vdoc, dict) else vdoc)}
@@ -126,7 +127,10 @@ def rehome(module, seed=0):
     rest = [s for s in doc["secrets"] if s["zone"] != name]
     hold = {(x, y) for k, x, y, _r, _w in pins(name) if k != "way out" or not any(
         s.get("door") and (s["door"]["x"], s["door"]["y"]) == (x, y) for s in mine)}
-    spec = M.SPEC
+    spec = getattr(M, "SPEC", None)
+    if spec is None:
+        print(f"{name}: only its paint changed, so its secrets are where they were")
+        return
     if getattr(spec, "chasm", None):
         import numpy as np
         ys, xs = np.mgrid[0:tm.height, 0:tm.width]

@@ -142,9 +142,13 @@ def main():
     if provisional:
         print(f"PROVISIONAL textures for {len(provisional)} materials")
     P = Painter(SB.W, SB.H, mat_dir, seed=47)
+    from tools import barrens_hides
+    barrens_hides.southern(SB)
     scores = build_scores(P)
     out = ROOT / SB.BAKED_DIR
-    written = P.bake(MATERIALS, scores, out, chunk_tiles=20, post=post)
+    from tools.zone_shapes import hook_baker
+    mats, finish = hook_baker(SB, P, scores, MATERIALS, mat_dir, post)
+    written = P.bake(mats, scores, out, chunk_tiles=20, post=finish)
     print(f"baked {len(written)} chunks -> {out}")
     if preview:
         sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
