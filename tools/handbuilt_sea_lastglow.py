@@ -22,9 +22,15 @@ BUILT LIKE A SKY MAP (world/underwater_effects, the abyss's look): the ring stan
 HARD CONTRACTS (world/portal_manager.py)
   portal   (50,1) <-> The Glow Plains: arrive (50,6) here, (90,16) there
   NPC ids  lg_* (tools/build_sea_lastglow_people.py) and the townsfolk (tools/townsfolk/lastglow.py)
+
+THE FISH (redrawn 23 Dec 2026). What you'd tell a friend: you come down to the last light before the dark, and it's the light on the front of an anglerfish. The town's on its back. It
+hasn't moved in living memory, and nobody shouts here, and the children learn to walk before they learn to run.
 """
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, dress_module
 from tools import ashenvale_engine as E
 from tools.handbuilt_worldtree_lenswatch import _poly, _seg_dist, _wob
 from world import underwater_effects as UW
@@ -63,12 +69,21 @@ def land_field(gx, gy):
     return out
 
 
+S = Shapes(W, H, 584)
+_mouth = S.poly([(-6, 34.5), (17, 39.6), (-6, 42.5)], 0.2, seed=2)
+LAND = S.poly([(3, 33), (8, 22), (22, 12), (40, 8), (44, -4), (56, -4), (59, 6), (70, 3), (91, 3), (91, 15), (86, 23), (98, 18), (99, 30), (93, 41), (99, 56), (90, 60), (84, 65), (80, 77), (66, 75), (54, 82), (42, 75), (28, 79), (20, 68), (8, 60),
+               (3, 46)], 0.7, smooth=True, seed=1) - _mouth
+TEETH = S.many([S.poly([(x - 1.3, y0), (x + 1.3, y0), (x, y0 + q * 4.2)], 0.1, seed=3) for x, y0, q in ((4, 32.0, -1), (8, 32.8, -1), (12, 34.4, -1), (5, 44.6, 1), (9, 43.8, 1), (13, 42.4, 1))])
+EYE = S.ring(30, 26, 4.6, 1.8, 0.2, seed=5) + S.ell(30, 26, 1.8, 1.8, 0, 0.1, seed=6)
+RAYS = S.many([S.stroke([(x, 12), (x + 5, 24), (x + 4, 33)], [1.5, 1.0, 0.4], 0.15, seed=7 + i) for i, x in enumerate((64, 72, 80))] + [S.stroke([(86, 40), (94, y)], [1.4, 0.7], 0.15, seed=11 + i) for i, y in enumerate((27, 34, 47, 53))])
+
+
 def sea(gx, gy):
     """The drop: the blue round the table and down its holes. Extent > 0 is a fall into the deep."""
     gx = np.asarray(gx, float)
     gy = np.asarray(gy, float)
     edge = np.maximum.reduce([-1.0 - gx, gx - (W - 1.0), 2.0 - gy, gy - (H - 2.0)])
-    return np.maximum(land_field(gx, gy), edge * 3.0)
+    return np.maximum(-LAND(gx, gy), edge * 3.0)
 
 
 ISLETS = []
@@ -158,6 +173,10 @@ def open_the_drop(L):
         z.set_tile(int(x), int(y), "cliff", "collision")
     # the open blue, for fishing: you cast off a ledge into it (world/gathering_manager.is_water)
     z.sea_drop = {(int(x), int(y)) for y, x in zip(*np.nonzero(drop_mask(L)))}
+
+
+SPEC.rock = SPEC.chasm = None
+dress_module(globals(), SPEC, sunk=[(EYE, -0.6), (RAYS, -0.8)], ground=[("tooth", ("azshara/ground/az_wet_marble.png", 1.15, 0.5), TEETH, 4.0, 0.2), ("ray", ("azshara/ground/az_wet_marble.png", 0.72, 0.7), RAYS, 2.6, 0.4), ("eye", ("sky/ground/wt_glow_water.png", 1.1), EYE, 4.0, 0.3)], glows=[(EYE, (120, 230, 255), 7.0, 0.35)])
 
 
 def build_layout():
