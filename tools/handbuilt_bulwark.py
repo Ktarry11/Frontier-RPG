@@ -25,10 +25,16 @@ HARD CONTRACTS (world/portal_manager.py)
   portals  (3,40) -> Eastern Tirisfal (84,126);  (100,40) -> Western Plaguelands South (7,84)
   arrivals (6,40), (97,40)
   NPC ids  wpl_bulwark_*, wpl_pf_*, written by tools/sync_wpl_south_npcs.py from NPC_POSITIONS
+
+THE SHIELD (redrawn 23 Dec 2026). What you'd tell a friend: the whole camp's the shape of a shield, and it's two colours. The Forsaken have the top half,
+where nothing grows, and the Argent Dawn have the bottom, where it all does, and there's a line down the middle as straight as a ruler that neither
+lot's grass will cross. Nobody planted it like that. They've stopped arguing about who's winning.
 """
+import math
 import sys
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "bulwark"
 NAME = "The Bulwark"
@@ -74,6 +80,13 @@ DECK_PAINT = False
 CORRUPT_PATCHES = [(86, 30, 6, 3)]
 BURNED_PATCHES = [(46, 52, 6, 3)]
 GRADE = (1.0, 1.05)
+
+# ---- the shield, and the line across it
+S = Shapes(W, H, 411)
+LAND = S.poly([(6, 7), (30, 5), (52, 9), (74, 5), (98, 7), (99, 30), (106, 33), (106, 47), (97, 48), (93, 58), (84, 68), (70, 75), (52, 79), (34, 75), (20, 68), (11, 58), (7, 48), (-2, 47), (-2, 33), (5, 30)], 0.7, smooth=False, seed=1)
+DEAD = LAND.grow(-0.5) & S.rect(-9, -9, 120, 41, 0.0)
+ALIVE = LAND.grow(-0.5) & S.rect(-9, 41, 120, 99, 0.0)
+RIM = LAND - LAND.grow(-2.2)
 
 NPC_POSITIONS = {
     # ---- the Forsaken
@@ -142,3 +155,4 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[], ground=[("dead", ("deadwind/ground/dw_dead_grass.png", 0.9), DEAD, 1.7, 0.5), ("alive", ("hillsbrad/materials/hb_grass2.png", 1.0), ALIVE, 1.5, 0.5), ("rim", ("hillsbrad/materials/hb_flagstone.png", 0.85, 0.5), RIM, 2.4, 0.8)])
