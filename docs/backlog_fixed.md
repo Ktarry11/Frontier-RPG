@@ -32,6 +32,7 @@ Secrets stay counts and names only here too.
 | Opening the auction house for the first time stopped the game for about 7 seconds | A town with an auctioneer fills the book a few milliseconds a frame while you walk over, so it's full in under 20 seconds and there's nothing to wait for. A half-filled book is never saved | `tools/qa_auction_house.py`, `Market.warm` |
 | The Witch Doctor's healing cost twice what anyone else's did: everything but its quickest heal was priced off that quick one | Its other heals cost 30 to 58% less, and its whole kit a little less from 40 up. It keeps a party up about as long as the other healers now, where it used to manage half | `tools/sim_heal_scenarios.py` |
 | Wellspring looked 20 to 40% high, the Valkyrie 18% low, and the Cryotherapist a third of a healer | Wellspring's strong on one person and average on a party (7 to 9% over), so it's trimmed 3 to 5% from 20 to 50. The Valkyrie is within 10% at 20, 40 and 60. The Cryotherapist was only being measured without his stance on. A few damage specs were nudged where two different runs agreed | `tools/sim_heal_parity.py`, `tools/sim_dps_parity.py` |
+| In the bigger towns the mailbox was at the inn and nowhere near the bank or the auction house | Seven more mailboxes, beside the auctioneers and banks of Orgrimmar, the Undercity, Everlook and Freewind Post. Booty Bay, Ratchet and Steamwheedle Port already had theirs together | `tools/qa_map_mail_auction_icons.py` |
 
 ## 22 Dec 2026
 

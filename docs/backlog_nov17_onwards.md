@@ -16,8 +16,8 @@ How this file works:
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **The Fallen Bluff raid**, Thunder Bluff. Mulgore and its seven acts are built; the raid itself isn't. Its 14
-  bosses are drawn and sliced (`assets/creatures/_src/mulgore/`, `fb_`), plan in `docs/raid_tier1_design.md` and
-  `docs/mulgore_act7_plan.md`. It's the last of the four tier 1 raids: Gallery Zero, the Sunless Call and the
+  bosses are drawn and sliced (`assets/creatures/_src/mulgore/`, `fb_`). **The design is written and waiting on Kyle**
+  (`docs/fallen_bluff_raid_design.md`, 23 Dec 2026, four questions at the end); nothing is built until he's read it. It's the last of the four tier 1 raids: Gallery Zero, the Sunless Call and the
   Underforge of the First House are in `data/raids/raids.json`.
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
@@ -65,8 +65,6 @@ How this file works:
   there's little room to differ. From item level 23 up there are none (`tools/vary_clones.py`, in the push gate).
 
 ## 7. Not re-checked since November (look before working on them)
-- **Banks, auction houses and mailboxes standing together** in Orgrimmar, the Undercity, Freewind Post, Booty Bay,
-  Ratchet and Steamwheedle Port.
 - **Screen backgrounds**: a faint per-zone underlay in the quest dialog, then the profession and Soul screens.
 - **Earth people in the older zones**: transplants with a purpose, more of them the higher the zone.
 - **New chains that connect zones and build to something.**
