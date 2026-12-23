@@ -77,6 +77,11 @@ class Spec:
         return self._rt[n]
 
     def road_dist(self, gx, gy, names=None):
+        if names is None and np.size(gx) == 1:                   # the props ask about one tile at a time, tens of thousands of times
+            from tools.town_kit import one_tile
+            v = one_tile(self.__dict__.setdefault("_road_blocks", {}), self.road_dist, gx, gy)
+            if v is not None:
+                return v
         q = np.stack([np.ravel(gx), np.ravel(gy)], 1)
         best = None
         for n in (names or self.roads):

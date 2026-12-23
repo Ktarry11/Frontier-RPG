@@ -357,7 +357,7 @@ def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=
 
     sunk    [(Shape, how deep)]         low ground, or high ground for a minus: only the light on its edges changes
     a texture is a path under assets/tiles, or (path, how bright[, how much colour[, (r, g, b) to tint it]]) to lay it darker, lighter or duller than it was drawn
-    ground  [(key, texture, Shape, how strong[, feather in tiles])]    ground of the zone's own, laid where the shape is
+    ground  [(key, texture, Shape, how strong[, feather in tiles[, True to go over the roads as well]])]    ground of the zone's own
     floor   [(key, texture, Shape)]     what's at the bottom of a chasm, or on top of rock (slime, lava, ice): it covers the rock
     glows   [(Shape, (r, g, b), reach in tiles, strength)]             light coming off a shape
     decals  [(picture under assets/tiles, x, y, w, h[, how much shadow])]     something lying flat on the ground, pressed into it with a shadow: you walk over it
@@ -446,7 +446,7 @@ def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=
                 feather = g[4] if len(g) > 4 else 2.0
                 s = sh(P.gx, P.gy) + (n - 0.5) * feather
                 out[key] = (0.02 + amt * smoothstep(-feather * 0.5, feather * 0.5, s) * clear - 14.0 * (1 - clear)
-                            - 1.2 * amt * np.clip(S["road"] - 0.1, 0, 1)).astype(np.float32)
+                            - (0.0 if len(g) > 5 and g[5] else 1.2) * amt * np.clip(S["road"] - 0.1, 0, 1)).astype(np.float32)
             for (key, _t, sh) in floor:
                 s = sh(P.gx, P.gy) + (n - 0.5) * 1.2
                 out[key] = np.where(s > -1.5, -4.0 + 130.0 * smoothstep(-0.7, 0.7, s), -14.0).astype(np.float32)

@@ -108,6 +108,8 @@ def install(M):
         for (cx, cy, rx, ry) in M.CLEARINGS:
             clear = np.maximum(clear, _ell(gx, gy, cx, cy, rx, ry))
         clear = clear + 1.1 * _wob(gx, gy)
+        if getattr(M, "LAND", None) is not None:          # a town with a shape of its own (tools/zone_shapes.py) stands on that, not on ovals
+            clear = np.asarray(M.LAND(gx, gy), float)
         for (cx, cy, rx, ry) in getattr(M, "GAPS", []):
             clear = np.maximum(clear, _ell(gx, gy, cx, cy, rx, ry))
         clear = np.maximum(clear, M.road_dist(gx, gy) + 2.6)
@@ -170,6 +172,14 @@ def install(M):
         K.register_baked(L.zone, mod)
         return L.zone
     setattr(M, f"generate_{M.KEY}", generate)
+
+
+def dress(M, **kw):
+    """A town's own drawing on the ground: relief, ground and light (tools/zone_shapes.dress_module). Call it after install()."""
+    from tools.zone_shapes import KitSpec, dress_module
+    M.SPEC = KitSpec(M.fields)
+    M.SPEC.fords = []
+    dress_module(M.__dict__, M.SPEC, **kw)
 
 
 # ------------------------------------------------------------------------------------------ layout / placement

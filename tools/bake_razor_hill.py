@@ -111,10 +111,13 @@ def post(rgb, X, Y, P):
 
 def main():
     preview = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
-    P = Painter(R.W, R.H, TEX_DIR, seed=31)
+    from tools.zone_shapes import hook_baker, tex_dir
+    mat_dir = tex_dir(R, TEX_DIR)
+    P = Painter(R.W, R.H, mat_dir, seed=31)
     scores = build_scores(P)
     out = ROOT / R.BAKED_DIR
-    written = P.bake(MATERIALS, scores, out, chunk_tiles=20, post=post)
+    mats, finish = hook_baker(R, P, scores, MATERIALS, mat_dir, post)
+    written = P.bake(mats, scores, out, chunk_tiles=20, post=finish)
     print(f"baked {len(written)} chunks -> {out}")
     if preview:
         sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 14
