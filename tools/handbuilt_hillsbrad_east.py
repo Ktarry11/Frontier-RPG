@@ -15,6 +15,11 @@ Classic map - Silverpine borders Hillsbrad's north-WEST, and Tarren Mill sits no
 country and runs east to reach the Forsaken. This half is therefore the second leg: higher band, Tarren Mill as its hub,
 and the zone's heavy set-pieces (Durnholde, the ogre stead, the shut Arathi wall).
 
+THE CUT (redrawn 23 Dec 2026). On the day, every bit of ice on the Frostward side of Alterac melted at once and came out
+through the pass. It took an afternoon. It went straight through the middle of the country to the sea and it left a canyon
+behind it, sixty feet down with a green river in the bottom, and Tarren Mill on one side and everything the Syndicate's
+got on the other. Four bridges cross it. There used to be a village called Hollin. It was about where the third one is.
+
 Laid out on the REAL Classic Hillsbrad map, eastern half (north is up; Alterac's peaks are the north and east rim, the
 sea is the south coast, Arathi lies beyond the south-east wall):
     W     the road in from Western Hillsbrad arrives at (5,86)
@@ -41,6 +46,7 @@ import numpy as np
 
 from tools import town_kit as K
 from tools import tirisfal_kit as T
+from tools.zone_shapes import Shape, Shapes, kit_zone
 from tools.tirisfal_kit import wob, lobe, water_body, rock_spurs
 
 KEY = "eastern_hillsbrad"
@@ -144,8 +150,8 @@ SPURS = [
     (84, 146, 112, 150, 2.8),       # the southern ridge over the Dun Garok road
 ]
 OUTCROPS = [
-    (40, 36, 2.6, 2.0), (84, 40, 2.4, 2.0), (108, 48, 2.6, 2.0), (30, 70, 2.4, 2.0), (118, 100, 2.6, 2.2),
-    (140, 70, 2.8, 2.2), (46, 108, 2.4, 2.0), (96, 92, 2.6, 2.0), (138, 128, 2.6, 2.0), (26, 28, 2.4, 2.0),
+    (40, 36, 2.6, 2.0), (108, 48, 2.6, 2.0), (30, 70, 2.4, 2.0), (118, 100, 2.6, 2.2),
+    (140, 70, 2.8, 2.2), (46, 108, 2.4, 2.0), (138, 128, 2.6, 2.0), (26, 28, 2.4, 2.0),
     (78, 118, 2.2, 1.8), (104, 122, 2.4, 2.0), (20, 110, 2.4, 2.0),
 ]
 
@@ -172,6 +178,21 @@ def fields(gx, gy):
 
 def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
+
+
+S = Shapes(W, H, 104)
+_KEEP = S.many([S.ell(x, y, rx, ry, seed=2) for (x, y, rx, ry) in ((118, 14, 8, 6), (94, 137, 9, 7), (62, 30, 12, 9), (112, 77, 11, 9))])
+_COURSE = [(107, -6), (104, 10), (95, 24), (92, 40), (82, 52), (84, 68), (92, 82), (84, 96), (80, 110), (70, 122), (74, 136), (72, 146), (71, 151)]
+_ROADS = S.many([S.stroke(p, w + 1.8) for p, w in ROADS.values()])
+_WHOLE = S.stroke(_COURSE, [9, 10, 10.5, 11, 12, 11.5, 12.5, 12, 12, 11.5, 12.5, 14, 15], 1.3, seed=3) - _KEEP
+CUT = _WHOLE - _ROADS
+BRIDGES = _ROADS & _WHOLE.grow(1.2)
+RIVER_BED = S.stroke(_COURSE, [4.4, 4.6, 5, 5, 5.6, 5.2, 6, 5.6, 5.6, 5.4, 6, 7, 8], 0.8, seed=4) - _KEEP - _ROADS
+LEDGES = CUT.grow(-1.6) - RIVER_BED.grow(1.0)
+kit_zone(globals(), water=CUT, water_deep=-0.4, cut=CUT.grow(1.0), sunk=[(CUT, 3.0), (CUT.grow(-1.8), 2.4)],
+         ground=[("rimrock", ("deadwind/ground/dw_scree.png", 1.25, 0.6), CUT.grow(1.8), 1.7, 1.2), ("bridge", ("azshara/ground/az_plank_walk.png", 0.85, 0.8), BRIDGES, 4.0, 0.3)],
+         floor=[("wall", ("feralas/ground/fe_granite_cliff.png", 0.86), CUT.grow(-0.2)), ("ledge", ("feralas/ground/fe_moss_stones.png", 0.80), LEDGES), ("melt", ("azshara/ground/az_lake_water.png", 1.15, 1.0, (0.75, 1.12, 1.0)), RIVER_BED & CUT.grow(-1.0))],
+         haze=(RIVER_BED, (190, 225, 220), 0.16))
 
 
 # ---- subzones (x, y, w, h) ---------------------------------------------------------------------------------------
