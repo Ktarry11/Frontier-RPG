@@ -20,9 +20,15 @@ in is on the camp's SOUTH edge.
 HARD CONTRACTS (world/portal_manager.py)
   portal   (40,61) <-> The Sunward Crown (36,121): arrive (40,56) coming in, (38,126) going out
   NPC ids  sc_*: written by tools/build_sunward_crown_people.py from NPC_POSITIONS
+
+THE SPEARHEAD (redrawn 23 Dec 2026). What you'd tell a friend: the bough's been cut to a point. It took one man a winter with a hand axe, and it's aimed at the only gap in the leaves you
+can see the ground through, and he won't say what he's expecting to come up.
 """
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, dress_module
 from tools import ashenvale_engine as E
 from tools.handbuilt_worldtree_lenswatch import _poly, _seg_dist, _wob
 
@@ -58,11 +64,16 @@ def bridge_mask(gx, gy):
     return out
 
 
+S = Shapes(W, H, 633)
+LAND = S.poly([(40, -1), (54, 9), (66, 21), (74, 35), (78, 57), (64, 49), (49, 53), (46, 57), (46, 70), (34, 70), (34, 57), (31, 53), (16, 50), (2, 57), (6, 35), (14, 19), (26, 9)], 0.5, smooth=False, seed=1)
+MIDRIB = S.stroke([(40, 4), (40, 30), (40, 54)], [0.9, 2.4, 2.8], 0.15, smooth=False, seed=2)
+
+
 def sea(gx, gy):
     """The drop off the bough. Extent > 0 is a fall into the sky."""
     gx = np.asarray(gx, float)
     gy = np.asarray(gy, float)
-    land = np.minimum.reduce([_poly(gx, gy, BOUGH) + _wob(gx, gy), bridge_mask(gx, gy)])
+    land = np.minimum(-LAND(gx, gy), bridge_mask(gx, gy))
     edge = np.maximum.reduce([-1.0 - gx, gx - (W - 1.0), 2.0 - gy, gy - (H - 2.0)])
     return np.maximum(land, edge * 3.0)
 
@@ -153,6 +164,10 @@ def open_the_drop(L):
     for y, x in zip(*np.nonzero(drop_mask(L))):
         z.set_tile(int(x), int(y), "grass", "base")
         z.set_tile(int(x), int(y), "cliff", "collision")
+
+
+SPEC.rock = SPEC.chasm = None
+dress_module(globals(), SPEC, sunk=[], ground=[("rib", ("azshara/ground/az_plank_walk.png", 0.95, 1.0), MIDRIB, 3.4, 0.3, True)])
 
 
 def build_layout():
