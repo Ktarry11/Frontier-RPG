@@ -173,8 +173,9 @@ def stat_tooltip(member, stat_id):
         return [(f"Block value {int(round(_pct(member, 'block_value')))}", "title"),
                 ("How much damage a blocked attack loses.", "body")]
     if stat_id in ("mana_per_turn", "mana_per_turn_casting"):
-        lines = [("Mana per turn", "title"),
-                 ("Mana that comes back every turn. Spirit's share is smaller while you're casting; mp5 isn't.",
+        lines = [("MP5 (mana per 5)", "title"),
+                 ("Mana that comes back every turn. Mana per 5 from gear always counts in full. Spirit's share is smaller "
+                  "while you're casting.",
                   "body")]
         with contextlib.suppress(Exception):
             lines.append((f"  {int(round(member.mana_per_turn()))} a turn when you're not casting", "body"))
@@ -186,7 +187,7 @@ def stat_tooltip(member, stat_id):
             lines.append((f"  {int(round(sp))} of it from Spirit", "good"))
         return lines
     if stat_id == "hp5":
-        return [("Health per turn", "title"), ("Health that comes back every turn, in a fight or out of one.",
+        return [("HP5 (health per 5)", "title"), ("Health that comes back every turn, in a fight or out of one.",
                                                "body")]
     if stat_id == "spell_penetration":
         cap = getattr(member, "SPELL_PEN_USEFUL_MAX", 30)

@@ -280,7 +280,20 @@ class CharacterSheetScreen(BaseScreen):
         self.renderer.draw_text(screen, f"Block: {derived['block']}", (left_x, y_pos))
         y_pos += 22
         self.renderer.draw_text(screen, f"Parry: {derived['parry']}", (left_x, y_pos))
-        y_pos += 32
+        y_pos += 28
+
+        # MP5 AND HP5 (a friend of Kyle's, 22 Dec 2026: "I tried to find a stat for mp5 and hp5 but couldn't locate
+        # them"). They were on a recruit's sheet and not on this one. By the names people look for, with what they come
+        # to after Spirit and talents.
+        self.renderer.draw_text(screen, "REGENERATION", (left_x, y_pos), color=COLOR_GOLD)
+        y_pos += 24
+        if player.mana_per_turn() > 0:
+            self.renderer.draw_text(screen, f"MP5 (mana a turn): {round(player.mana_per_turn())}  "
+                                            f"({round(player.mana_per_turn(casting=True))} casting)", (left_x, y_pos))
+            self.core_stat_rects.append(("mana_per_turn", pygame.Rect(left_x, y_pos - 2, 260, 22)))
+            y_pos += 20
+        self.renderer.draw_text(screen, f"HP5 (health a turn): {round(player.hp5_total())}", (left_x, y_pos))
+        self.core_stat_rects.append(("hp5", pygame.Rect(left_x, y_pos - 2, 260, 22)))
 
         # Real per-school resistances (Fire/Frost/Nature/Shadow/Arcane/
         # Holy - see Character.get_resistance/get_resistance_percent).
@@ -515,11 +528,19 @@ class CharacterSheetScreen(BaseScreen):
         if not hovered:
             return
 
+        if hovered in ("mana_per_turn", "hp5"):
+            from ui.stat_tooltips import stat_tooltip
+            self._draw_tooltip_lines(screen, [t for t, _kind in stat_tooltip(player, hovered)], mouse_pos)
+            return
         lines = player.get_stat_contributions(hovered)
         if not lines:
             return
-        lines = [hovered.capitalize()] + lines
+        self._draw_tooltip_lines(screen, [hovered.capitalize()] + lines, mouse_pos)
 
+    def _draw_tooltip_lines(self, screen, lines, mouse_pos):
+        """A title and what's under it, in a box by the mouse."""
+        import textwrap
+        lines = lines[:1] + [w for t in lines[1:] for w in (textwrap.wrap(t, 44, subsequent_indent=" " * (len(t) - len(t.lstrip()))) or [""])]
         box_w = 320
         box_h = 20 * len(lines) + 16
         x = min(mouse_pos[0] + 16, SCREEN_WIDTH - box_w - 10)

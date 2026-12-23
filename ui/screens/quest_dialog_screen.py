@@ -228,7 +228,15 @@ class QuestDialogScreen(BaseScreen):
             self.active_quest = None
             self.came_from_menu = False
             return
-        if len(self.menu_entries) > 1:
+        # WHAT THEY DO FOR A LIVING COMES FIRST. A flight master, an innkeeper or a shopkeeper with a quest opens on the
+        # list too, with Fly or Shop as its first row, however few quests there are. One quest used to open by itself and
+        # take the whole screen (Kyle, 23 Dec 2026: "move quests off wind riders so the quest doesn't override the
+        # flight button").
+        work = self._work_rows()
+        if work:
+            self.menu_entries += [("dialogue", q) for q in self.quest_mgr.get_in_progress_dialogue_quests(self.npc_id)]
+        if len(self.menu_entries) > 1 or (work and self.menu_entries):
+            self.menu_entries = work + self.menu_entries
             self.mode = "menu"
             self.active_quest = None
             self.came_from_menu = False
@@ -615,6 +623,9 @@ class QuestDialogScreen(BaseScreen):
                 if kind == "header":
                     continue
                 if rect.collidepoint(mouse_pos):
+                    if kind == "service":
+                        self._do_greeting_action(quest[1])
+                        return
                     self.mode = kind
                     self.active_quest = quest
                     self.came_from_menu = True
@@ -761,6 +772,15 @@ class QuestDialogScreen(BaseScreen):
             out.insert(out.index("inn") + 1, "inn2")
         return out
 
+    def _work_rows(self):
+        """[("service", (label, action))]: what this person does besides hand out quests, for the top of the pick list."""
+        rows = [(self.SERVICE_LABELS[s], s) for s in self._offered() if s in self.SERVICE_LABELS]
+        if self.is_vendor:
+            rows.insert(0, ("Shop", "shop"))
+        if self.is_banker:
+            rows.append(("Bank", "bank"))
+        return [("service", row) for row in rows]
+
     def _has_action_row(self):
         """Vendors (Shop/Leave) and travel-service NPCs get a row of action buttons instead of a lone Close."""
         return self.is_vendor or self.is_banker or bool(self.services)
@@ -785,14 +805,9 @@ class QuestDialogScreen(BaseScreen):
         it was, so nothing about taking a quest changes shape. Shopping is a
         separate errand and now reads as one.
         """
-        if self.mode == "greeting":
-            return []           # greeting already lays these out across the bottom
-        entries = [(self.SERVICE_LABELS[s], s) for s in self._offered()
-                   if s in self.SERVICE_LABELS]
-        if self.is_vendor:
-            entries.insert(0, ("Shop", "shop"))
-        if self.is_banker:
-            entries.append(("Bank", "bank"))
+        if self.mode == "greeting" or (self.mode == "menu" and not self.is_board):
+            return []           # greeting lays these out across the bottom, and the pick list has them as its first rows
+        entries = [row for _kind, row in self._work_rows()]
         if not entries:
             return []
         # A ROW ACROSS THE TOP RIGHT, beside the NPC's name. They used to be a column on the
@@ -984,10 +999,10 @@ class QuestDialogScreen(BaseScreen):
             y += 14
 
         ready = sum(1 for kind, _ in self.menu_entries if kind == "turn_in")
-        n = sum(1 for kind, _ in self.menu_entries if kind != "header")
-        header = (f"{n} things to discuss"
+        n = sum(1 for kind, _ in self.menu_entries if kind not in ("header", "service"))
+        header = (f"{n} thing{'s' if n != 1 else ''} to discuss"
                   if not ready else
-                  f"{n} things to discuss "
+                  f"{n} thing{'s' if n != 1 else ''} to discuss "
                   f"({ready} ready to hand in)")
         if self.is_board:
             header = f"{n} on this tab" + (f" ({ready} ready to hand in)" if ready else "")
@@ -1021,6 +1036,14 @@ class QuestDialogScreen(BaseScreen):
             pygame.draw.rect(screen, (30, 30, 38) if hovered else (20, 20, 26), rect)
             pygame.draw.rect(screen, (90, 82, 60), rect, 1)
 
+            if kind == "service":
+                pygame.draw.rect(screen, (64, 52, 26) if hovered else (44, 36, 20), rect)
+                pygame.draw.rect(screen, COLOR_GOLD, rect, 1)
+                self.renderer.draw_text(screen, quest[0], (rect.x + 36, rect.y + 8), color=COLOR_GOLD)
+                self.menu_rects.append(rect)
+                y += ROW_H
+                continue
+
             mark, mark_col = ("?", (255, 214, 92)) if kind == "turn_in" else ("!", (240, 196, 48))
             if self.is_board:
                 mark_col = (90, 170, 255)           # dailies wear blue
@@ -1035,7 +1058,7 @@ class QuestDialogScreen(BaseScreen):
             self.renderer.draw_text(screen, quest.title, (rect.x + 36, rect.y + 8),
                                     color=title_col)
 
-            right = f"lvl {quest.level_min}" if kind == "offer" else "Complete"
+            right = f"lvl {quest.level_min}" if kind == "offer" else "Complete" if kind == "turn_in" else "Talk"
             right_col = (200, 90, 90) if too_low else (
                 (120, 220, 120) if kind == "turn_in" else (160, 160, 160))
             self.renderer.draw_text(screen, right,
@@ -1044,6 +1067,10 @@ class QuestDialogScreen(BaseScreen):
 
             self.menu_rects.append(rect)
             y += ROW_H
+
+        if self.result_message and not self.is_board:
+            for i, line in enumerate(str(self.result_message).split("\n")[:3]):
+                self.renderer.draw_text(screen, line, (40, SCREEN_HEIGHT - 66 + i * 20), color=(120, 220, 140), font_size=16)
 
         if self.menu_max_scroll:
             self.renderer.draw_text(
