@@ -2,6 +2,11 @@
 Hand-built Duskfall Woods (160x140), levels 5-9: the north of Dawnhaven, deep red forest under a low sun, the old
 outpost's heart and the road up to Firstlight Spire (docs/dawnhaven_brief.md).
 
+THE LINE (redrawn 23 Dec 2026). Duskfall isn't a time of day any more, it's a place. There's a line down through the woods from
+the headland to the south shore. West of it it's a red autumn afternoon. East of it it's night, and it's been night since the
+Integration, and the trees that grow there have gone the colours trees go when they've never seen the sun. You can stand
+on it with a boot in each. The dead at the Withered Spires don't come over it. Nobody's sure they can see this side.
+
     The Glade road ....... south edge (80,136): up from Amberleaf Glade
     The Old Camp ......... (80,108): where Dawnrest's camp stood before it moved down the road into the waystation,
                            its own map since 22 Nov 2026 (Kyle: "a small town ... near the entrance between duskfall and
@@ -23,6 +28,7 @@ HARD CONTRACTS (world/portal_manager.py)
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools.handbuilt_central_barrens import _gauss
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -105,16 +111,25 @@ GAPS = [
 ]
 
 
-class _Spec(E.Spec):
+class _Spec(ZoneSpec):
     def woods_raw(self, gx, gy):
         out = super().woods_raw(gx, gy)
         sh, _dp = self.water_fields(gx, gy)
         return np.minimum(out, -(np.asarray(sh) + 3.0))
 
 
+NIGHT_TREES = ("mg_violet_tree.png", "mg_willow.png", "mg_violet_tree.png", "mg_twisted_tree.png")
+S = Shapes(W, H, 124)
+NIGHT = S.poly([(104, -20), (101, 20), (105, 44), (99, 66), (103, 88), (100, 104), (106, 124), (104, 160), (200, 160), (200, -20)], 0.25, seed=1)
+EDGE = NIGHT.grow(0.5) - NIGHT.grow(-0.5)
+STARS = S.many([S.ell(x, y, 2.6, 1.9, 20, 1.0, seed=2 + i % 5) for i, (x, y) in enumerate(S.scatter(104, 8, 154, 134, 11, seed=3))]) & NIGHT.grow(-2.0)
+
 SPEC = _Spec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea,
              woods=WOODS, belts=BELTS, clearings=CLEARINGS, rim={"south": 5}, gaps=GAPS,
              thicket=(0.80, 10.0, 1.6))
+dress_module(globals(), SPEC,
+             ground=[("dark", ("moonglade/ground/mg_clover.png", 0.62, 0.7, (0.80, 0.86, 1.30)), NIGHT, 1.5, 0.3), ("nightbloom", ("feralas/ground/fe_dream_flowers.png", 0.85, 0.9, (0.75, 0.70, 1.45)), STARS, 2.0, 1.0)],
+             haze=(NIGHT.grow(-3.0), (16, 14, 48), 0.46), glows=[(EDGE, (255, 150, 90), 1.6, 0.30)])
 
 NPC_POSITIONS = {
     # Dawnrest
@@ -180,6 +195,12 @@ def build_layout():
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
     E.scatter_trees(L, TREES, seed=6201, spacing=6.6, grove_keep=0.82)
+    k = 0
+    for lm in L.z.landmarks:                                       # what grows on the dark side of the line
+        x, y = lm["anchor_x"] + lm["width_tiles"] / 2, lm["anchor_y"] + lm["height_tiles"] - 1
+        if any(t in lm["sprite_key"] for t in ("az_autumn_tree", "az_gold_tree", "az_birch_trio")) and NIGHT(np.array([x]), np.array([y]))[0] > 0:
+            lm["sprite_key"] = "assets/tiles/moonglade/props/" + NIGHT_TREES[k % len(NIGHT_TREES)]
+            k += 1
     sprinkle(L)
     E.seal_unreachable(L, START)
     chests(L)
