@@ -126,7 +126,7 @@ TAILS = S.many([t for _c, t in _BUILT]) + S.poly([(-20, 128), (20, 130), (44, 15
 STANDING = TAILS.grow(-1.4) - S.many([S.stroke([(x + (x + 34) * 0.12, y + (y + 40) * 0.12 - 8), (x + (x + 34) * 0.12 - 4, y + (y + 40) * 0.12 + 9)], 4, smooth=False) for (x, y, r, ln) in _CRAGS if ln > 24])
 FLANK = S.many([S.poly([(-20, -20), (48, -20), (46, 8), (36, 18), (30, 34), (16, 46), (14, 66), (-20, 76)], 2.4, seed=10), S.poly([(200, 30), (190, 32), (188, 40), (192, 56), (220, 58), (220, 30)], 1.2, seed=11)])
 #: the ground scoured in lines, all of them pointing away from the peak
-SCOUR = S.many([S.stroke([(x, y), (x + (x - SOURCE[0]) * 0.13, y + (y - SOURCE[1]) * 0.13)], [2.4, 0.8], 0.3, smooth=False, seed=i % 7 + 1) for i, (x, y) in enumerate(S.scatter(20, 14, 184, 150, 13, seed=12, jitter=0.42))]) - TAILS.grow(2.0)
+SCOUR = S.many([S.stroke([(x, y), (x + (x - SOURCE[0]) * 0.13, y + (y - SOURCE[1]) * 0.13)], [2.4, 0.8], 0.3, smooth=False, seed=i % 7 + 1) for i, (x, y) in enumerate(S.scatter(20, 14, 184, 150, 13, seed=12, jitter=0.42)) if math.hypot((x - 104) / 56, (y - 78) / 42) < 0.8 + 0.25 * math.sin(x * 0.9 + y * 0.4)]) - TAILS.grow(2.0)
 
 # ---- rock (impassable)
 MESAS = [(144, 80, 13, 10, 0), (194, 40, 6, 10, 0), (70, 168, 12, 5, 0), (96, 170, 9, 4, 0), (190, 150, 5, 8, 0)]
@@ -168,7 +168,7 @@ GAPS = [
 
 SPEC = ZoneSpec("Stonetalon East", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
                 rim={"south": 5}, rock_rim={"north": 5, "west": 4, "east": 5}, gaps=GAPS, fords=FORDS, thicket=None, rock=CRAG + FLANK, wood=STANDING)
-_ASH = S.rect(-20, -20, 220, 200) - TAILS - S.ell(184, 164, 26, 18, 0, 3, seed=13)
+_ASH = S.ell(104, 78, 70, 54, -10, 9, seed=14) - TAILS - S.ell(184, 164, 26, 18, 0, 3, seed=13)
 dress_module(globals(), SPEC, sunk=[(SCOUR, 0.8), (TAILS, -0.6)], rock_h=2.8,
              ground=[("ashfall", ("stonetalon/materials/st_ash_plain.png", 0.95), _ASH, 1.25, 1.6), ("scour", ("stonetalon/materials/st_ash_gully.png", 0.85), SCOUR, 1.7, 0.8), ("alive", ("stonetalon/materials/st_sword_ferns.png", 1.1), TAILS, 1.35, 1.2)])
 
