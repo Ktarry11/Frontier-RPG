@@ -21,7 +21,7 @@ How this file works:
   Underforge of the First House are in `data/raids/raids.json`.
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
-  come, waiting on art: its own fight backdrops (`docs/dire_maul_brief.md`).
+  come, waiting on art: its own five fight backdrops; the prompts are written (`docs/dire_maul_background_prompts.md`).
 - **A new level-60-only region, after Silithus** (Kyle, 22 Dec 2026: "After silithis we can have you build a new 60 only zone. Similar to the water. So it'll have ilvl 69 Dungeons and also ilvl 75 raid bosses. This will be similar to how the underwater is"). Heroic-only dungeons at item level 69 and raid bosses at 75, the way the sea does it. Where it is and what it's about hasn't been settled. Its dungeons get more than one floor where it suits them (Kyle, the same day: "Don't forget Dungeons can be multiple levels / floors too").
 
 ## 2. Dungeons whose doors are already on the map
