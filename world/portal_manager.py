@@ -1087,15 +1087,15 @@ class PortalManager:
             # wing is one map with one door, so it needs no fast exit (world/hidden_zones.py, qa_dungeon_fast_exits).
             "Scarlet Monastery Grounds": {
                 (32, 50): ("Eastern Tirisfal", 70, 34),          # back out through the gate (lands south of it)
-                (12, 34): ("Scarlet Monastery: Graveyard", 50, 81),
-                (14, 13): ("Scarlet Monastery: Library", 55, 93),
-                (32, 13): ("Scarlet Monastery: Armory", 55, 87),
-                (50, 13): ("Scarlet Monastery: Cathedral", 60, 107),
+                (12, 34): ("Scarlet Monastery: Graveyard", 64, 105),
+                (14, 13): ("Scarlet Monastery: Library", 70, 115),
+                (32, 13): ("Scarlet Monastery: Armory", 70, 111),
+                (50, 13): ("Scarlet Monastery: Cathedral", 75, 135),
             },
-            "Scarlet Monastery: Graveyard": {(50, 81): ("Scarlet Monastery Grounds", 12, 36)},
-            "Scarlet Monastery: Library": {(55, 93): ("Scarlet Monastery Grounds", 14, 15)},
-            "Scarlet Monastery: Armory": {(55, 87): ("Scarlet Monastery Grounds", 32, 15)},
-            "Scarlet Monastery: Cathedral": {(60, 107): ("Scarlet Monastery Grounds", 50, 15)},
+            "Scarlet Monastery: Graveyard": {(64, 111): ("Scarlet Monastery Grounds", 12, 36)},
+            "Scarlet Monastery: Library": {(70, 121): ("Scarlet Monastery Grounds", 14, 15)},
+            "Scarlet Monastery: Armory": {(70, 117): ("Scarlet Monastery Grounds", 32, 15)},
+            "Scarlet Monastery: Cathedral": {(75, 141): ("Scarlet Monastery Grounds", 50, 15)},
             "The Ashvent": {
                 (74, 135): ("Stonetalon West", 150, 40),
             },
@@ -1901,8 +1901,8 @@ class PortalManager:
                 (3, 80): ("Western Plaguelands North", 172, 70),
                 (167, 80): ("Eastern Plaguelands East", 7, 80),
                 (66, 122): ("The Marris Crypt", 62, 119),
-                (40, 5): ("Stratholme", 25, 108),                   # the Main Gate: the Scarlet side
-                (88, 5): ("Stratholme: Service Entrance", 130, 97),  # the service gate: the Scourge's side
+                (40, 5): ("Stratholme", 30, 143),                   # the Main Gate: the Scarlet side
+                (88, 5): ("Stratholme: Service Entrance", 166, 123),  # the service gate: the Scourge's side
             },
             # ===== THE PLAGUELANDS' DUNGEONS (docs/plaguelands_dungeons_structure.md). Every multi-floor one ends on
             # a ONE-WAY fast exit past its last boss (Kyle: "ensure these end of dungeon portals are ONE WAY"): no
@@ -1915,14 +1915,14 @@ class PortalManager:
                 (60, 4): ("Scholomance", 100, 12),                  # back up to the Laboratory
                 (60, 97): ("Western Plaguelands South", 156, 133),  # past Gandling, one way out
             },
-            "Stratholme": {(25, 108): ("Eastern Plaguelands West", 40, 10)},
+            "Stratholme": {(30, 149): ("Eastern Plaguelands West", 40, 10)},
             "Stratholme: Service Entrance": {
-                (130, 97): ("Eastern Plaguelands West", 88, 10),
-                (10, 72): ("Stratholme: Slaughter Square", 55, 93),  # the portcullis down
+                (166, 129): ("Eastern Plaguelands West", 88, 10),
+                (8, 95): ("Stratholme: Slaughter Square", 70, 117),  # the portcullis down
             },
             "Stratholme: Slaughter Square": {
-                (55, 93): ("Stratholme: Service Entrance", 10, 72),
-                (72, 12): ("Eastern Plaguelands West", 88, 10),      # past the Baron, one way out
+                (70, 123): ("Stratholme: Service Entrance", 13, 88),
+                (98, 19): ("Eastern Plaguelands West", 88, 10),      # past the Baron, one way out
             },
             "Hearthglen": {
                 (70, 111): ("Western Plaguelands North", 100, 10),
