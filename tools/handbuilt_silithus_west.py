@@ -2,6 +2,11 @@
 Hand-built The Hivelands (200x170), levels 58-60: the last of Silithus's outside maps (docs/silithus_brief.md).
 The hive's own country. It's stopped building for itself and started building what it's seen people build.
 
+THE DRAWING (redrawn 23 Dec 2026). It's drawn us. There's a person scraped into the sand, a hundred and thirty paces from the
+top of the head to the feet, so it's either meant for somebody a long way up or it's got no idea what size we are. It's
+given them a round head, two legs and six arms. You can see the first two goes at it off to the side. The hive counted
+the arms on everybody who came past the Last Camp for a month and it's never worked out which of us was wrong.
+
     The Salt Road ........ the east edge (197,96)
     The dune road ........ the south edge (142,167)
     The Last Camp ........ (176,92): as far as the Hold's people go
@@ -21,6 +26,7 @@ import sys
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools import silithus_kit as K
 
 BAKED_DIR = "assets/tiles/silithus/baked_west"
@@ -58,11 +64,10 @@ NO_FOAM = MOON_POOLS
 MESAS = [
     (48, 58, 13, 7, 0),                                                      # the rock over the Throat
     (178, 66, 13, 10, 0), (182, 128, 11, 14, 0), (166, 28, 16, 10, 0), (134, 26, 9, 7, 0),
-    (20, 44, 9, 12, 0), (30, 16, 12, 7, 0), (132, 92, 9, 6, 0), (86, 74, 6, 5, 0), (30, 78, 7, 5, 0),
-    (108, 138, 9, 6, 0), (166, 152, 10, 7, 0), (20, 118, 8, 6, 0), (70, 148, 9, 7, 0), (118, 158, 9, 5, 0),
+    (20, 44, 9, 12, 0), (30, 16, 12, 7, 0), (140, 104, 6, 5, 0), (30, 78, 7, 5, 0),
+     (166, 152, 10, 7, 0), (20, 118, 8, 6, 0), (70, 148, 9, 7, 0), (118, 158, 9, 5, 0),
 ]
-RIDGES = [([(14, 146), (18, 158), (34, 160), (48, 154)], 3.4), ([(80, 92), (90, 94), (96, 98)], 2.0),
-          ([(78, 18), (90, 20), (98, 28)], 2.2), ([(62, 44), (66, 50), (78, 50)], 2.0)]
+RIDGES = [([(14, 146), (18, 158), (34, 160), (48, 154)], 3.4), ([(78, 18), (90, 20), (98, 28)], 2.2), ([(62, 44), (66, 50), (78, 50)], 2.0)]
 WOODS = []
 BELTS = []
 CLEARINGS = [(192, 96, 8, 6), (176, 94, 11, 7), (142, 163, 7, 7), (128, 62, 22, 12), (74, 34, 20, 12), (94, 106, 14, 9),
@@ -75,7 +80,29 @@ LUSH = 0.15
 LIFT = (1.06, 0.90)          # duller than the road: nothing out here has been weathered by anybody but the hive
 GAPS = [("ell", 195, 96, 7, 6), ("ell", 142, 165, 7, 7), ("ell", 128, 62, 20, 10), ("ell", 74, 34, 17, 9),
         ("ell", 94, 106, 12, 7), ("ell", 48, 71, 7, 5), ("ell", 32, 142, 11, 7)]
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES,
+S = Shapes(W, H, 107)
+
+
+def _person(x, y, k, arms, seed, lean=0.0):
+    """A person, the way the hive sees one: (x, y) is the middle of the head, k the size, arms the heights the arms come off at."""
+    at = lambda u, v: (x + (u + lean * v) * k, y + v * k)                                     # noqa: E731
+    out = [S.ring(x, y, 12 * k, 3.0 * k ** 0.5, 0.5, seed=seed), S.stroke([at(0, 13), at(1, 40), at(0, 76)], 3.2 * k ** 0.5, 0.5, seed=seed + 1)]
+    for sd in (-1, 1):
+        hip, foot = at(0, 75), at(sd * 27, 118)
+        out += [S.stroke([hip, at(sd * 16, 94), foot], 3.0 * k ** 0.5, 0.5, seed=seed + 2), S.stroke([foot, at(sd * 37, 119)], 2.8 * k ** 0.5, 0.4, smooth=False, seed=seed + 3)]
+        for i, (v, reach, up) in enumerate(arms):
+            hand = at(sd * reach, v + up)
+            out.append(S.stroke([at(0, v), at(sd * reach * 0.5, v + up * 0.2 - 3), hand], 2.8 * k ** 0.5, 0.5, seed=seed + 4 + i))
+            for f in (-1, 0, 1):
+                out.append(S.stroke([hand, (hand[0] + sd * (6 - abs(f)) * k, hand[1] + (f * 5 + up * 0.12) * k)], 1.9 * k ** 0.5, 0.3, smooth=False, seed=seed + 5))
+    return out
+
+
+PERSON = S.many(_person(104, 30, 1.0, [(22, 44, -14), (36, 52, 4), (50, 42, 22)], 2))
+FIRST_GOES = S.many(_person(28, 92, 0.30, [(20, 60, 0)], 4, 0.10) + _person(172, 118, 0.33, [(18, 30, -10), (34, 14, 8)], 6, -0.06) + [S.stroke([(18, 88), (40, 126)], 1.7, 0.3, smooth=False, seed=9), S.stroke([(162, 114), (186, 154)], 1.8, 0.3, smooth=False, seed=8)])
+DRAWN = PERSON + FIRST_GOES
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES,
               woods=WOODS, belts=BELTS, clearings=CLEARINGS, rim={},
               rock_rim={"north": 6, "east": 5, "south": 6, "west": 6}, gaps=GAPS, fords=FORDS, thicket=None)
 
@@ -162,6 +189,10 @@ def dress(L):
     P["sf"]("tan_obelisk", 43, 140, 9, solid="core", nudge=4)
     P["si"]("si_shut_gate", 32, 138, 13, solid="core", nudge=4)
     K.hive(P, (("si_hive_crystal", 26, 150, 6), ("si_hive_crystal", 40, 150, 6)))
+
+
+dress_module(globals(), SPEC, sunk=[(DRAWN, 1.0), (DRAWN.grow(1.6), -0.4)],
+             ground=[("spoil", ("feralas/ground/fe_beach_sand.png", 1.02, 0.9), DRAWN.grow(1.8), 1.7, 0.7), ("scraped", ("deadwind/ground/dw_cracked_earth.png", 0.62), DRAWN, 4.0, 0.3)])
 
 
 def build_layout():
