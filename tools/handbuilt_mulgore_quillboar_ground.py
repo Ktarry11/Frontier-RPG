@@ -26,11 +26,15 @@ of it, the lip included, is impassable (MulgoreSpec.tile_kind).
 
 HARD CONTRACTS (world/portal_manager.py)
   portals  Eclipsed Taurajo (216,80) <-> its west gate (1,40); the Narache road (4,118), linked when Narache is built
+
+THE TUSKS (redrawn 23 Dec 2026). What you'd tell a friend: there's a pair of tusks coming up out of the plain, eighty paces long, one either side, and they're still in whatever they belong to. The
+quillboar say it's their mother. Nobody's dug to see.
 """
 import math
 
 import numpy as np
 
+from tools.zone_shapes import Shapes, dress_module
 from tools import ashenvale_engine as E
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -145,6 +149,12 @@ class MulgoreSpec(E.Spec):
         return kind
 
 
+S = Shapes(W, H, 668)
+_T = [(64, 100), (47, 86), (44, 66), (52, 48), (66, 36)]
+TUSKS = S.stroke(_T, [10, 9, 7, 4.6, 0.9], 0.35, seed=1) + S.stroke([(166 - x, y + 2) for x, y in _T], [10, 9, 7, 4.6, 0.9], 0.35, seed=2)
+GUMS = S.ell(65, 101, 12, 8, 20, 0.8, seed=3) + S.ell(101, 103, 12, 8, -20, 0.8, seed=4)
+
+
 SPEC = MulgoreSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=chasm,
                    mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
                    rim={}, rock_rim={"south": 7, "west": 6}, gaps=GAPS, fords=FORDS)
@@ -194,6 +204,17 @@ SUBZONES = [   # (table_key, x, y, w, h, display_name) - later registrations win
     ("Brambleblade Ravine", 30, 116, 58, 44, None),
     ("The Narache Road", 0, 96, 34, 40, None),
 ]
+
+
+SPEC.rock = SPEC.chasm = None
+_own_land = elevation
+dress_module(globals(), SPEC, rock_h=0.0, sunk=[(TUSKS, -2.2), (GUMS, 0.8)], ground=[("gum", ("mulgore/ground/mu_burial_earth.png", 0.75), GUMS, 2.0, 1.2), ("tusk", ("azshara/ground/az_wet_marble.png", 0.98, 0.35, (1.12, 1.03, 0.84)), TUSKS, 5.0, 0.3, True)])
+_drawn = elevation                                        # noqa: F821
+
+
+def elevation(gx, gy):                                    # noqa: F811
+    """The zone's own land with the drawing pressed into it."""
+    return _own_land(gx, gy) + _drawn(gx, gy)
 
 
 def build_layout():
