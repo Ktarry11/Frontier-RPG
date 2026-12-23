@@ -731,7 +731,7 @@ class PortalManager:
             },
             "The Exclusion Zone: The Foot": {
                 (75, 2): ("The Exclusion Zone: The Reactor Hall", 92, 78),   # back up into the Lid: arrive (92,76)
-                (30, 84): ("Deadwind East", 152, 93),              # the fast exit past the Wound's Heart, one way
+                (36, 84): ("Deadwind East", 152, 93),              # the fast exit past the Wound's Heart, one way
             },
             # Azshara's caves: one door each, back out to the mouth (arrive two tiles north of it)
             "Haldarr Den": {(70, 135): ("West Azshara", 166, 154)},

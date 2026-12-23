@@ -134,6 +134,9 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Eighth Ring | Somebody's washing is still out, strung between two halves of the ring with nothing but sky under it |
 | The Ascendant Spire: The Halls of Ascent | Every cage in the Inquisitorium's turned to face the one chair |
 | The Ascendant Spire: The Command Spire | There are two seats in the Sanctum, and the Exarch isn't sitting in the big one |
+| The Exclusion Zone: The Wheel's Shadow | It's the wheel, whole, lying flat in black water, and you walk round it. A quarter of the rim's broken off and gone under |
+| The Exclusion Zone: The Reactor Hall | Three volunteers' packs are set down in a row at the edge of the Bubbler Pools, and nobody came back for them |
+| The Exclusion Zone: The Foot | It's a foot, toes and all, out in the middle of the melt |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and
