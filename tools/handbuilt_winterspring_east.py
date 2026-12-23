@@ -1,34 +1,28 @@
 """
-Hand-built Winterspring East (200x180), levels 56-58: Owl Wing Thicket, Winterfall Village, the muskeg, the Ice
-Thistle Hills and Frostwhisper Gorge (docs/winterspring_brief.md).
+Hand-built Winterspring East (200x180), levels 56-58 (docs/winterspring_brief.md). Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 4 Dec 2026: four zones round one huge Everlook. You come in here out of Everlook's east gate, on the west edge;
-and the west side of this map has a way north into Winterspring North and a way south into Winterspring South (the
-ring). The Earth that came through is the Yukon and Alaska, land only: here it's the muskeg, a wide wet flat of black
-spruce, kettle ponds and cotton grass under the snow, in the middle of the map. It keeps WoW's shape: Owl Wing Thicket
-north of the road, Winterfall Village in the north-east, the Ice Thistle Hills to the south-east, Frostwhisper Gorge
-cut into the south.
+MORE HOLES THAN GROUND. The muskeg fills the whole middle of the map now: hundreds of small round black ponds, packed so close there's only a
+strip of moss and snow between one and the next, so from above it's a piece of lace. The caribou know the way through it. Everybody else goes
+in circles, and the frost giants just walk straight across.
+
+Kyle, 4 Dec 2026: four zones round one huge Everlook. You come in here out of Everlook's east gate, on the west edge; and the west side of this
+map has a way north into Winterspring North and a way south into Winterspring South (the ring).
 
     The Everlook Road ..... west edge (2,92): out of Everlook's east gate, east across the snow
-    Owl Wing Thicket ...... north (78,38): the oldest, darkest spruce in Winterspring, and the giant owls' roost
+    Owl Wing Thicket ...... north (78,38): the oldest, darkest spruce in Winterspring, grown in a ring with one way in
     Winterfall Village .... north-east (150,40): the Winterfall's home, and where the rot is worst
-    The Muskeg ............ the middle (94,104): black spruce, kettle ponds and frozen bog
-    The Ice Thistle Hills . south-east (152,134): bare wind-scoured hills, the yetis, and their caves (the East cave)
+    The Muskeg ............ the middle (98,108): the ponds
+    The Ice Thistle Hills . south-east (152,134): bare wind-scoured crests, the yetis, and their caves (170,140)
     Frostwhisper Gorge .... south (102,158): a cold gorge, and the Watchers' camp at its mouth
     The North and South ways  the west side: up to Winterspring North (26,2), down to Winterspring South (26,177)
 
-THE ART is what the game already has (docs/winterspring_art_audit.md), the same kit as West: the ground paints from
-cold_lands and aspen (WINTERSPRING_SHEET), the Long Winter's snow set, the aspen conifers, the Timbermaw buildings for
-the Winterfall's village (theirs is the same people's work, gone wrong), Felwood's corruption, the night elf kit for
-the Watchers. Owl Wing Thicket is a roost of the giant owls already drawn (the audit's open point: owlkin aren't).
-
-HARD CONTRACTS (world/portal_manager.py)
-  portals  Everlook (2,92) <-> its east gate (158,60); Winterspring North (26,2), Winterspring South (26,177) and the
-           Ice Thistle Caves (170,140) <-> their own doors as each map goes in
+HARD CONTRACTS (world/portal_manager.py): Everlook (2,92), Winterspring North (26,2), Winterspring South (26,177), the Ice Thistle Caves
+(170,140). The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/winterspring/baked_east"
@@ -47,86 +41,70 @@ PORTALS = {(2, 92): "Everlook", (26, 2): "Winterspring North", (26, 177): "Winte
 ARRIVALS = [(5, 92), (26, 5), (26, 174), (170, 143)]
 START = (8, 92)       # just inside from Everlook: everything must be reachable from here
 
-# ------------------------------------------------------------------ the plan
+LUSH = 0.0
+PAVED_PATCHES = [(102, 150, 4, 3)]
+BURNED_PATCHES = [(102, 150, 3, 3), (128, 46, 5, 4)]
+CORRUPT_PATCHES = [(150, 42, 15, 11), (160, 62, 6, 7), (140, 76, 5, 6)]
+BLUEBELL_PATCHES = [(86, 112, 9, 5), (108, 106, 7, 4), (70, 122, 6, 4), (124, 116, 6, 4)]
+
 ROADS = {
     # the main road: out of Everlook's east gate, past the muskeg's north edge, up to Winterfall Village
-    "main":      ([(1, 92), (20, 92), (40, 90), (60, 86), (80, 82), (100, 76), (118, 66), (134, 54),
-                   (150, 44)], 3.4),
+    "main":      ([(1, 92), (20, 92), (38, 88), (56, 78), (76, 70), (98, 68), (118, 62), (134, 52), (150, 44)], 3.4),
     # the west side's way north to Winterspring North
-    "north":     ([(20, 92), (24, 74), (26, 54), (26, 34), (26, 14), (26, 1)], 3.0),
+    "north":     ([(20, 92), (22, 74), (28, 54), (24, 34), (26, 14), (26, 1)], 3.0),
     # and south to Winterspring South
-    "south":     ([(20, 92), (22, 112), (24, 132), (26, 154), (26, 178)], 3.0),
+    "south":     ([(20, 92), (24, 112), (20, 132), (27, 154), (26, 178)], 3.0),
     # off the main road north into Owl Wing Thicket
-    "thicket":   ([(70, 84), (74, 66), (78, 50), (78, 40)], 2.4),
-    # down from the main road across the muskeg's boardless trail to the hills and the gorge
-    "muskeg":    ([(60, 86), (72, 100), (90, 110), (108, 116), (126, 122), (144, 130), (156, 134)], 2.6),
+    "thicket":   ([(72, 71), (76, 60), (78, 50), (78, 40)], 2.4),
+    # the caribou's way through the ponds, to the hills and the gorge
+    "muskeg":    ([(56, 78), (66, 92), (80, 102), (94, 114), (110, 118), (126, 122), (142, 128), (156, 134)], 2.6),
     # up into the Ice Thistle Hills to the caves
-    "hills":     ([(156, 134), (164, 138), (170, 140)], 2.4),
+    "hills":     ([(156, 134), (162, 142), (170, 143)], 2.4),
     # off the muskeg trail south into Frostwhisper Gorge
-    "gorge":     ([(108, 116), (106, 132), (104, 146), (102, 158), (100, 170)], 2.6),
+    "gorge":     ([(110, 118), (106, 132), (104, 146), (102, 158), (103, 168)], 2.6),
 }
+RIVERS, FORDS, WOODS, BELTS, LAKES, DEEP_SHRINK = [], [], [], [], {}, {}
+S = Shapes(W, H, seed=56)
+MUSKEG = S.poly([(44, 100), (56, 88), (76, 80), (100, 76), (124, 74), (142, 80), (160, 92), (170, 106), (160, 118), (138, 118), (124, 130), (114, 134), (92, 132), (78, 138), (56, 134), (42, 120)], 3, seed=1)
+_FEET = [(84, 98, 5), (71, 110, 5), (94, 112, 4.5), (98, 110, 5), (150, 125, 6), (151, 74, 5), (124, 60, 5), (98, 148, 6)]
 
-RIVERS = [   # the creek off Winterfall's ridge down through the muskeg
-    ([(176, 2), (168, 20), (158, 52), (146, 74), (128, 92), (110, 100), (94, 104)], 2.6, 1.0),
-]
-FORDS = [(131, 90, 6), (154, 60, 5)]
 
-LAKES = {"kettle": [(94, 104, 9, 6, 0.3, 0.5), (76, 116, 6, 4, 0, 1.4), (116, 98, 5, 4, 0, 2.2),
-                    (60, 128, 5, 4, 0, 0.8), (128, 108, 4, 3, 0, 2.9)],
-         "tarn": [(178, 96, 6, 5, 0, 1.1)]}
-DEEP_SHRINK = {"kettle": 2.6, "tarn": 2.2}
+def _ponds():
+    """Kettle ponds: no two alike. Some are puddles, some are long, and here and there two or three have run together."""
+    out, rnd = [], np.random.default_rng(9)
+    road = E.Spec("r", W, H, ROADS)
+    for i, (x, y) in enumerate(S.scatter(40, 72, 174, 142, 7.4, seed=2, jitter=0.44)):
+        r = float(rnd.choice([1.5, 2.2, 2.9, 3.6, 4.6], p=[.2, .25, .25, .2, .1]))
+        if MUSKEG(np.array([x]), np.array([y]))[0] < 0.5 or road.road_dist(np.array([[x]]), np.array([[y]]))[0, 0] > -(r + 2.0):
+            continue
+        if any(np.hypot(x - a, y - b) < r + k + 0.6 for a, b, k in _FEET):
+            continue
+        rot = float(rnd.uniform(0, 180))
+        out.append(S.ell(x, y, r * float(rnd.uniform(1.0, 1.35)), r * float(rnd.uniform(0.55, 0.95)), rot, min(1.0, r * 0.34), seed=3 + i % 9))
+    return S.many(out)
 
-# ---- rock: the hills round the edge, the Ice Thistle crests, the gorge's two walls
-MESAS = [
-    (8, 30, 8, 18, 0), (8, 150, 8, 14, 0), (110, 10, 18, 8, 0), (196, 50, 6, 18, 0),       # the edges
-    (196, 120, 6, 16, 0), (60, 172, 16, 7, 0), (160, 174, 18, 7, 0),
-    (140, 124, 7, 6, 0), (164, 120, 8, 6, 0), (182, 140, 7, 10, 0), (150, 152, 9, 6, 0),   # the Ice Thistle crests
-    (172, 160, 7, 5, 0), (134, 142, 5, 4, 0),
-    (90, 158, 6, 12, 0), (116, 160, 6, 12, 0),                                             # Frostwhisper's walls
-    (48, 46, 5, 5, 0), (120, 30, 5, 4, 0),
-]
-RIDGES = [
-    ([(94, 146), (92, 156), (94, 168)], 2.2),     # the gorge's west lip
-    ([(112, 146), (114, 156), (112, 168)], 2.2),  # and its east lip
-]
 
-# ---- the boreal forest (cx, cy, rx, ry, rot, phase): Owl Wing Thicket is the big one
-WOODS = [
-    (78, 38, 22, 16, 0, 1.0), (46, 66, 8, 10, 0, 2.0), (176, 70, 8, 10, 0, 0.6), (140, 84, 8, 6, 0, 2.3),
-    (52, 112, 8, 9, 0, 1.1), (80, 136, 9, 7, 0, 0.2), (130, 18, 10, 7, 0, 2.6), (46, 150, 7, 9, 0, 1.7),
-    (176, 18, 7, 6, 0, 0.9), (120, 138, 6, 6, 0, 2.2),
-]
-BELTS = []
-CLEARINGS = [   # carved back out of the forest
-    (8, 92, 8, 6),              # inside Everlook's gate
-    (78, 38, 10, 8),            # the owls' roost in the thicket
-    (150, 42, 16, 12),          # Winterfall Village
-    (94, 104, 14, 9),           # the muskeg round the big kettle
-    (156, 134, 9, 7),           # the Ice Thistle crossing
-    (102, 150, 6, 6),           # the Watchers' camp at the gorge mouth
-    (102, 166, 6, 6),           # the gorge floor
-    (26, 10, 7, 8),             # the north way out
-    (26, 170, 7, 8),            # the south way out
-]
-#: cotton grass and frost moss on the muskeg
-BLUEBELL_PATCHES = [(86, 112, 9, 5), (108, 106, 7, 4), (70, 122, 6, 4), (124, 116, 6, 4)]
-#: the Winterfall's rot, soaked into their village and running down the creek
-CORRUPT_PATCHES = [(150, 42, 15, 11), (160, 62, 6, 7), (140, 76, 5, 6)]
-#: old fire: the Watchers' camp, a burned stand by the village
-BURNED_PATCHES = [(102, 150, 3, 3), (128, 46, 5, 4)]
-#: the Watchers' ring of standing stones
-PAVED_PATCHES = [(102, 150, 4, 3)]
-LUSH = 0.0
-
-GAPS = [
-    ("ell", 2, 92, 7, 6), ("ell", 26, 2, 6, 6), ("ell", 26, 177, 6, 6), ("ell", 170, 140, 6, 5),
-    ("ell", 150, 42, 12, 9), ("ell", 78, 38, 8, 6), ("ell", 102, 158, 4, 12),
-]
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 7, "east": 6, "south": 7, "west": 6}, gaps=GAPS, fords=FORDS,
-              thicket=None)
+PONDS = _ponds()
+#: the thicket, grown in a ring: the oldest trees are the outside ones
+THICKET = S.ring(79, 37, 17.5, 12, 1.6, seed=13, squash=0.84) - S.stroke([(78, 40), (78, 66)], 6, smooth=False)
+SPRUCE = S.many([THICKET, S.poly([(38, 60), (46, 56), (50, 68), (42, 74)], 1.4, seed=14), S.poly([(168, 60), (182, 56), (186, 74), (174, 80), (168, 72)], 1.8, seed=15), S.poly([(36, 136), (46, 140), (48, 158), (38, 156)], 1.6, seed=16),
+                 S.poly([(64, 146), (78, 146), (80, 158), (66, 160)], 1.6, seed=17), S.poly([(112, 18), (124, 16), (128, 34), (116, 38)], 1.6, seed=18), S.poly([(124, 142), (132, 140), (136, 154), (128, 156)], 1.4, seed=19)])
+#: the Ice Thistle crests: long knife-backed ridges, all leaning the one way
+CRESTS = S.boats(134, 114, 200, 172, 15, 68, seed=5, size=(13, 22), thick=0.18, clear=lambda x, y, ln: any(np.hypot(x - a, y - b) < k for a, b, k in (
+    (150, 125, 12), (156, 134, 9), (160, 143, 10), (170, 142, 10))) or x - 134 + (y - 114) < 14 or E.Spec("r", W, H, ROADS).road_dist(np.array([[x]]), np.array([[y]]))[0, 0] > -4)
+GORGE = S.poly([(88, 200), (90, 172), (93, 158), (92, 146), (97, 142), (112, 142), (116, 150), (112, 160), (114, 172), (118, 200)], 1.0, seed=20)
+GORGE_WALLS = S.poly([(74, 200), (78, 170), (84, 156), (84, 142), (92, 138), (116, 138), (124, 146), (120, 160), (126, 174), (128, 200)], 1.6, seed=21) - GORGE - S.stroke([(107, 130), (105, 150)], 10, smooth=False)
+HILLS = S.many([S.poly([(-20, -20), (17, -20), (15, 20), (12, 40), (14, 60), (10, 84), (-20, 85)], 2.2, seed=22), S.poly([(-20, 100), (8, 100), (13, 116), (9, 136), (15, 156), (14, 200), (-20, 200)], 2.2, seed=23),
+                S.poly([(36, -20), (220, -20), (220, 60), (192, 58), (186, 40), (194, 24), (176, 14), (150, 18), (134, 8), (110, 12), (88, 6), (62, 12), (48, 6), (38, 12)], 2.4, seed=24),
+                S.poly([(220, 60), (220, 200), (128, 200), (130, 174), (150, 166), (170, 170), (186, 162), (193, 140), (188, 120), (194, 98), (188, 80)], 2.2, seed=25), S.poly([(38, 200), (38, 170), (54, 164), (74, 168), (80, 200)], 2.0, seed=26),
+                S.ell(40, 46, 6, 8, 0, 1.4, seed=27), S.ell(118, 44, 5, 4, 0, 1.0, seed=28)])
+CLEARINGS = [(78, 38, 9, 7), (150, 42, 20, 13), (156, 134, 12, 8), (103, 158, 8, 12), (8, 92, 8, 7)]
+GAPS = [("ell", 2, 92, 6, 6), ("ell", 26, 2, 6, 6), ("ell", 26, 177, 6, 6), ("ell", 170, 142, 6, 5), ("ell", 150, 42, 19, 12), ("ell", 172, 96, 5, 4), ("ell", 172, 95, 6, 5)]
+SPEC = ZoneSpec(NAME, W, H, ROADS, clearings=CLEARINGS, gaps=GAPS, rock=HILLS + CRESTS + GORGE_WALLS, water=PONDS, water_deep=0.9, wood=SPRUCE)
+dress_module(globals(), SPEC, sunk=[(GORGE, 2.2)], rock_h=2.6,
+             ground=[("snow", ("cold_lands/ground/cl_snow_wind.png", 1.22, 0.85), S.rect(-20, -20, 220, 200), 0.93), ("drift", ("cold_lands/ground/cl_snow_trampled.png", 1.14, 0.85), S.rect(-20, -20, 220, 200), 0.80), ("moss", ("cold_lands/ground/cl_sphagnum.png", 0.95), MUSKEG, 1.15, 5.0), ("peat", ("cold_lands/ground/cl_peat_water.png", 0.8), PONDS.grow(0.9) - PONDS, 1.9, 0.4),
+                     ("scour", "cold_lands/ground/cl_scree_snow.png", S.poly([(136, 116), (200, 104), (200, 172), (140, 168), (134, 140)], 3, seed=29), 1.0, 6.0), ("cold", ("cold_lands/ground/cl_stone_frost.png", 0.72), GORGE, 1.5, 1.6)],
+             floor=[("under", ("cold_lands/ground/cl_snow_wind.png", 0.86, 0.9), SPRUCE), ("black", ("cold_lands/ground/cl_mere_deep.png", 0.62), PONDS.grow(-0.5))])
 
 
 def plaza_field(P, wp):
@@ -139,8 +117,6 @@ def satyr_field(P, wp):
     return np.maximum.reduce([P.blob(150, 42, 13, 9, 0.6, wp), P.blob(78, 38, 7, 5, 0.6, wp),
                               P.blob(156, 134, 6, 5, 0.6, wp)])
 
-
-#: the people out in the zone (Everlook gives most of the quests; tools/build_winterspring_people.py)
 NPC_POSITIONS = {
     "ws_e_tm_burr":      (124, 60),     # Burr Ashpelt, the Timbermaw scout watching his cousins' village
     "ws_e_owl_maelis":   (72, 42),      # Maelis Featherveil, a druid keeping the owls' roost
@@ -197,6 +173,8 @@ def build_layout():
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
     open_ground(L)
+    ys, xs = np.mgrid[0:H, 0:W]
+    L.free_mask &= (PONDS.grow(-1.2) + GORGE)(xs + 0.5, ys + 0.5) < -1.5                    # nothing grows there
     E.scatter_trees(L, TREES, seed=6201, spacing=5.4, grove_keep=0.6)
     sprinkle(L)
     E.seal_unreachable(L, START)
@@ -243,7 +221,7 @@ def sprinkle(L):
 
 
 CHEST_SPOTS = [
-    (36, 70), (60, 26), (100, 30), (118, 46), (172, 36), (186, 84), (150, 100), (46, 128), (72, 150),
+    (36, 70), (60, 26), (100, 30), (118, 46), (172, 36), (186, 84), (150, 100), (46, 128), (54, 146),
     (136, 160), (186, 160), (122, 132), (40, 168),
 ]
 
@@ -266,7 +244,7 @@ def dress(L):
     A("asp_talus_pile", 16, 84, 4, solid="core")
     # ---- Owl Wing Thicket: the roost, a ring of the oldest trees, feathers and pellets, a druid's lean-to
     F("fw_dead_ironwood", 70, 32, 10, solid="core")
-    F("fw_dead_ironwood", 90, 30, 10, solid="core")
+    L.deco("fw_dead_ironwood", 91, 33, 10, path_dir=FW)
     F("fw_ashenvale_tree", 88, 44, 9, solid="core")
     M("mg_pine", 62, 42, 9, solid="core")
     P_("ps_bone_heap_snow", 80, 36, 3, solid="core")
