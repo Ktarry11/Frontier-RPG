@@ -634,15 +634,42 @@ def _family(mid, m):
     return t
 
 
-@lru_cache(maxsize=1)
+#: the catalog as it's being made: the finished dict, or the job still making it (warm)
+_MADE = {"out": None, "job": None}
+
+
 def entries():
     """Every NPC-listable thing, keyed by market key."""
+    while _MADE["out"] is None:
+        warm()
+    return _MADE["out"]
+
+
+def warm():
+    """Make one small piece of the catalog. True once it's all there. Making it in one go is about a second and a half,
+    which is why the auction house stood still the first time anyone opened it (23 Dec 2026): a town with an
+    auctioneer in it makes it a piece a frame instead (market.Market.warm)."""
+    if _MADE["out"] is not None:
+        return True
+    if _MADE["job"] is None:
+        _MADE["job"] = _entries_job()
+    try:
+        next(_MADE["job"])
+    except StopIteration as done:
+        _MADE["out"], _MADE["job"] = done.value, None
+    return _MADE["out"] is not None
+
+
+def _entries_job():
     from world.market import goods as G
     out = {}
     vendor = _vendor_stock()
+    yield
     ok = obtainable()
+    yield
     mats = materials()
     for mid, m in mats.items():
+        yield
         if mid not in ok or mid in vendor or m.get("secret"):
             continue
         from world.rep_items import is_rep_key
@@ -663,6 +690,7 @@ def entries():
                                 cat=cat, sub=sub, value=v, demand=d, weight=d, stacks=stacks,
                                 source="material", family=_family(mid, m))
     for cid, c in consumables().items():
+        yield
         if cid not in ok:
             continue
         # a vendor's potion is only on the auction house when somebody can make it, and then it sells under the
@@ -679,7 +707,7 @@ def entries():
                                 level=int(c.get("required_level") or 1), rarity="common",
                                 cat="Consumables", sub=CONSUMABLE_SUB.get(ctype, "Other"), value=v, demand=d,
                                 weight=d, stacks=[1, 5, 5, 10, 20], source="consumable", family=ctype)
-    _add_gear(out)
+    yield from _add_gear(out)
     return out
 
 
@@ -691,6 +719,7 @@ def _add_gear(out):
         hidden_creatures = set(creature_kinds())
     except Exception:
         pass
+    yield
     secret_ids = set()
     for name in ("secret_uniques.json", "faction_rewards.json", "unnamed_rewards.json", "tabards.json",
                  "heroic_rewards.json", "mulgore_rewards.json"):   # Mulgore's barter stalls (Act 6): bound too
@@ -724,6 +753,7 @@ def _add_gear(out):
     # crafted gear and bags from open recipes
     from world import crafted_items
     for prof, rid, r in recipes():
+        yield
         o = r.get("output") or {}
         if o.get("kind") in ("armor", "weapon"):
             try:
@@ -744,6 +774,7 @@ def _add_gear(out):
     ep = _load("data/loot/epic_drops.json")
     for bucket in ("world", "dungeon"):
         for row in ep.get(bucket, []):
+            yield
             it = Item.from_dict({**row, "power_scale": 3})
             add(it, "epic_" + bucket, 0.02, 0.06)
     # dungeon and rare loot, from open-world bosses and rares only
@@ -758,6 +789,7 @@ def _add_gear(out):
             for row in rows:
                 if not isinstance(row, dict):
                     continue
+                yield
                 try:
                     it = _item_from_def(row)
                 except Exception:
@@ -770,6 +802,7 @@ def _add_gear(out):
         from world.recipe_manager import all_recipes_by_source, make_recipe_scroll
         open_ids = {rid for _p, rid, _r in recipes()}
         for rid in all_recipes_by_source("drop"):
+            yield
             if rid not in open_ids:
                 continue
             it = make_recipe_scroll(rid)
@@ -790,6 +823,7 @@ def _add_gear(out):
     # and also rarity"): a share of the market value of one craft, by the scroll's rarity, which is the rarity of
     # what it teaches. Never under the old level price, and the rare ones are listed rarely.
     for rid, key in scroll_keys.items():
+        yield
         e = out.get(key)
         if e is None:
             continue

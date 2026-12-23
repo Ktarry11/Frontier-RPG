@@ -71,6 +71,10 @@ def healing_per_turn(spec, level, turns, gen, cm, fight_seed=0, gear_seed=0):
         _P.neutralize(cm, level, foe)      # neutral target (pass 6): Cryotherapist heals by hitting it
         engine = CombatEngine(char, foe, party=Party(char))
         R.precast_stances(char, engine)
+        # Cryotherapy is a healer's stance and nothing in the kit asks for it (combat/forms.py): without it on, Frostbolt
+        # heals nobody, and the Cryotherapist read as a third of a healer until 23 Dec 2026
+        if spec in HEALS_BY_FIGHTING and getattr(char, "current_form", None) is None:
+            char.shift_form("cryotherapy")
     random.seed(fight_seed)
     learned = char.get_learned_abilities()
     # COUNT EVERY HEAL IN FULL, overheal included. The target sits at 30%, so measuring the health bar caps a
