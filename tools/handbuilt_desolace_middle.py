@@ -1,41 +1,34 @@
 """
 Hand-built Desolace Middle (220x180), levels 33-37: THE LONG WALK (claude/desolace_brief.md).
+Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 20 Dec 2026: "Let's see if you can make desolace not boring". For thousands of years the kodo walked to the Bone
-Fields to die. Death Valley landed across their path and cut it in half, and now the dead herd walks the old trail as
-ghosts, straight into a salt pan that wasn't there before. The centaur clans fight over the springs the graft didn't
-swallow. In the middle of the grey part of the graft is in superbloom, a field of desert gold that shouldn't exist, and
-Shadowprey on the coast is the one lively place.
-
-(The Barrens already has a Kodo Graveyard, so Desolace's is the Bone Fields: the old one, the place the herds walked to.)
+A ROAD THE KODO MADE, THAT GOES OUT ONTO THE SALT AND STOPS. For thousands of years the herds walked one line across this country to die in the
+Bone Fields, and they've worn it into the ground, sixty paces wide and as deep as a man. Then Death Valley landed across the end of it. The
+dead herd still walks. They come down out of the hills, through the Bone Fields and straight on, out over a white salt sea that wasn't there
+before, and their bones lie across it nose to tail, closer and closer together, all facing the same way.
+(The Barrens already has a Kodo Graveyard, so Desolace's is the Bone Fields.)
 
     The road in .......... north edge (94,2): down from Desolace North
-    The Old Kodo Trail ... the north-east: the ghost herd's route, from the far hills down to the Bone Fields
-    The Bone Fields ...... (156,50): the great graveyard, ribcages and skulls the size of huts, and something waking
+    The Old Kodo Trail ... the north-east: where the groove comes down out of the hills
+    The Bone Fields ...... (156,50): the great graveyard, and the way down under it (156,58)
     Freewater ............ (76,62): the Unclaimed's camp on a spring, the centaur who quit the war
     The Shadowprey Road .. west to the coast (20,96), the town's door, with Maraudine scouts working it
     The Desert Gold ...... (60,124): the superbloom, gold and primrose in the middle of the grey
     Gelkis Village ....... the south-west (46,150): the Gelkis round their stones and drums
-    Magram Village ....... the east (194,110): the Magram's stakes and trophies
-    The Saltglass ........ the south-east (150,140): the salt pan, white crust, mirror pools and salt pinnacles,
-                           where the ghost herd loses its way. The Salt Sink (162,150) goes down under it
+    Magram Village ....... the east (194,110): the Magram's stakes and trophies, on the salt's shore
+    The Saltglass ........ the whole south-east: white crust cracked into plates, mirror pools and salt pinnacles. The Salt Sink
+                           (162,150) goes down under it
     The road south ....... south edge (106,177): on to Desolace South
 
-ART: Kyle's DS1 ground and DS2 props (claude/desolace_art_prompts.md); everything else is reused (Kyle, 20 Dec 2026: "use
-existing for what we can before going for new art too"): Mojache and tauren tents for the Unclaimed, the Barrens' salt
-sinkhole for the cave, Southern Needles' bones and stones.
-
-HARD CONTRACTS (world/portal_manager.py)
-  (94, 2)    <-> Desolace North        its south road (94,168)
-  (20, 96)   <-> Shadowprey Village    (later, the town)
-  (106, 177) <-> Desolace South        (later)
-  (162, 150) <-> The Salt Sink         (later, the cave)
+HARD CONTRACTS (world/portal_manager.py): (94,2) Desolace North, (20,96) Shadowprey Village, (106,177) Desolace South, (162,150) the Salt Sink,
+(156,58) the Hollow Below. The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import os
 
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from tools.handbuilt_central_barrens import _gauss
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402
 
@@ -73,65 +66,58 @@ def sea(gx, gy):
 
 
 ROADS = {
-    # the trail down the middle, north to south
-    "trail":      ([(94, 2), (96, 20), (102, 38), (110, 54), (116, 72), (122, 92), (118, 112), (112, 132),
-                    (108, 152), (106, 177)], 3.2),
+    # the road down the middle, north to south, along the salt's west shore
+    "trail":      ([(94, 2), (96, 20), (102, 38), (108, 54), (112, 72), (112, 92), (108, 112), (104, 132), (102, 152), (106, 177)], 3.2),
     # west to Shadowprey on the coast
-    "shadowprey": ([(122, 92), (100, 94), (78, 98), (56, 100), (38, 98), (23, 96)], 3.0),
-    # east to the Magram
-    "magram":     ([(122, 92), (146, 96), (170, 102), (188, 108)], 2.4),
+    "shadowprey": ([(112, 92), (96, 94), (78, 98), (56, 100), (38, 98), (23, 96)], 3.0),
+    # east over the old trail to the Magram
+    "magram":     ([(112, 92), (134, 92), (152, 94), (172, 101), (188, 108)], 2.4),
     # up to the Bone Fields
-    "bones":      ([(110, 54), (130, 52), (146, 50)], 2.4),
+    "bones":      ([(108, 54), (126, 52), (142, 52)], 2.4),
     # south-west to the Gelkis
-    "gelkis":     ([(112, 132), (92, 138), (72, 144), (54, 150)], 2.4),
+    "gelkis":     ([(104, 132), (90, 138), (72, 144), (54, 150)], 2.4),
     # a track to the Unclaimed's spring
     "freewater":  ([(102, 38), (90, 48), (80, 58)], 2.0),
-    # out onto the pan to the Salt Sink
-    "salt":       ([(118, 112), (136, 128), (152, 140), (162, 147)], 2.0),
 }
-
-RIVERS = []
-FORDS = []
+RIVERS, FORDS, WOODS, BELTS = [], [], [], []
 #: the springs the graft didn't swallow: Freewater, the Gelkis', the Magram's, one in the Desert Gold
-LAKES = {"spring": [(72, 66, 5, 3, 0.3, 0.4), (40, 156, 4, 3, 0.2, 1.1), (200, 118, 4, 3, 0.6, 2.0),
-                    (66, 118, 3, 2, 0.0, 0.7)]}
+LAKES = {"spring": [(72, 66, 5, 3, 0.3, 0.4), (40, 156, 4, 3, 0.2, 1.1), (200, 118, 4, 3, 0.6, 2.0), (66, 118, 3, 2, 0.0, 0.7)]}
 DEEP_SHRINK = {"spring": 2.6}
-
-MESAS = [
-    (40, 20, 12, 8, 0), (150, 16, 16, 7, 0), (196, 40, 10, 12, 0), (60, 40, 6, 5, 0),
-    (176, 70, 6, 5, 0), (140, 78, 5, 4, 0), (90, 76, 6, 4, 0), (200, 150, 9, 10, 0),
-    (80, 170, 10, 5, 0), (30, 128, 6, 5, 0), (132, 172, 10, 5, 0), (182, 172, 8, 5, 0),
-    (88, 112, 4, 4, 0),
-]
-RIDGES = [
-    ([(120, 22), (128, 34), (124, 44)], 2.6),            # the Bone Fields' western wall
-    ([(176, 32), (182, 46), (178, 60)], 2.6),            # and its eastern
-    ([(36, 72), (48, 80), (52, 90)], 2.4),               # between Freewater and the coast
-    ([(160, 112), (176, 120), (190, 128)], 2.4),         # the pan's northern lip
-]
-WOODS = []
-BELTS = []
-
-CLEARINGS = [(156, 50, 18, 12), (76, 62, 10, 7), (46, 150, 11, 8), (194, 110, 10, 8), (150, 140, 26, 16),
-             (60, 124, 18, 11), (26, 96, 6, 6)]
-#: the Desert Gold's superbloom (the gold layer)
+S = Shapes(W, H, seed=33)
+WALK = [(224, -8), (208, 10), (190, 24), (172, 40), (157, 54), (148, 72), (145, 92), (146, 112), (150, 130), (156, 146), (166, 160)]
+TRAIL = S.stroke(WALK[:9], (17, 16, 15, 17, 19, 15, 14, 13, 9), rough=1.4, seed=1)
+SALT = S.poly([(122, 128), (128, 120), (142, 117), (156, 119), (172, 124), (186, 130), (198, 134), (204, 146), (240, 146), (240, 200), (122, 200), (118, 168), (116, 150), (118, 138)],
+              rough=2.6, seed=2)
+PLATES = S.cracked(S.scatter(108, 108, 232, 196, 7.5, seed=3, jitter=0.34), 0.55, wander=0.25, seed=4) & SALT.grow(-1)
+POOLS = S.many([S.ell(x, y, a, b, r, 1.0, seed=5 + i) for i, (x, y, a, b, r) in enumerate([(132, 142, 7, 3, 10), (178, 142, 8, 3.4, -8), (142, 160, 9, 3.6, 5), (188, 158, 7, 3, 0), (128, 156, 4, 2, 0)])])
+BONEFIELD = S.ell(156, 50, 24, 17, -10, 2.0, seed=12)
+HILLS = S.many([S.poly([(-10, -20), (86, -20), (86, 4), (70, 9), (52, 6), (36, 14), (28, 28), (14, 30)], 2.2, seed=13), S.poly([(102, -20), (188, -20), (190, 8), (176, 18), (160, 26), (146, 24), (130, 14), (112, 8), (102, 4)], 2.4, seed=14),
+                S.poly([(240, 14), (240, 98), (212, 94), (206, 78), (212, 58), (200, 46), (194, 36), (208, 24)], 2.4, seed=15), S.poly([(240, 122), (240, 150), (214, 148), (212, 130)], 1.8, seed=16),
+                S.poly([(20, 200), (18, 170), (40, 172), (66, 166), (92, 172), (96, 200)], 2.2, seed=17), S.poly([(114, 200), (114, 176), (140, 174), (170, 170), (200, 174), (240, 168), (240, 200)], 1.6, seed=18),
+                S.ell(40, 78, 9, 7, 10, 1.6, seed=19), S.ell(128, 74, 7, 9, 0, 1.6, seed=20), S.ell(184, 74, 11, 9, 0, 1.8, seed=21), S.ell(56, 40, 8, 6, 0, 1.5, seed=22),
+                S.ell(90, 118, 6, 5, 0, 1.4, seed=23), S.ell(172, 88, 6, 4, 0, 1.2, seed=24), S.ell(30, 126, 6, 7, 0, 1.4, seed=25)])
+CLEARINGS = [(156, 50, 18, 12), (76, 62, 10, 7), (46, 150, 11, 8), (194, 110, 10, 8), (60, 124, 18, 11), (26, 96, 6, 6)]
 BLUEBELL_PATCHES = [(60, 124, 22, 13)]
-#: bleached bone ground: the Bone Fields, and the old trail's strays
-CORRUPT_PATCHES = [(156, 50, 18, 12), (186, 24, 8, 5)]
-BURNED_PATCHES = []
-PAVED_PATCHES = []
+CORRUPT_PATCHES = []
+BURNED_PATCHES, PAVED_PATCHES = [], []
 LUSH = 0.0
-
-GAPS = [
-    ("ell", 94, 3, 6, 5), ("ell", 22, 96, 6, 5), ("ell", 106, 176, 6, 5), ("ell", 162, 149, 5, 4),
-    ("ell", 156, 50, 16, 10), ("ell", 76, 62, 9, 7), ("ell", 46, 150, 10, 7), ("ell", 194, 110, 9, 7),
-    ("ell", 150, 140, 22, 13), ("ell", 60, 124, 16, 10),
-]
+GAPS = [("ell", 94, 3, 6, 5), ("ell", 22, 96, 6, 5), ("ell", 106, 176, 6, 5), ("ell", 162, 149, 5, 4), ("ell", 76, 62, 9, 7), ("ell", 46, 150, 10, 7), ("ell", 194, 110, 9, 7)]
+SPEC = ZoneSpec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, clearings=CLEARINGS, gaps=GAPS, rock=HILLS - TRAIL.grow(1.5) - BONEFIELD, road_corridor=1.6)
 
 
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 5, "east": 6, "south": 5}, gaps=GAPS, fords=FORDS, thicket=None)
+def _herd():
+    """The ones that didn't get to the other side. Each lies where it dropped, facing the way it was going, and the last ones all but touch."""
+    from tools.terrain_painter import Painter
+    pts, out, d, nxt, rnd = Painter.spline(WALK), [], 0.0, 0.0, np.random.default_rng(3)
+    start = int(np.argmin(np.hypot(pts[:, 0] - 145, pts[:, 1] - 86)))
+    for i in range(start + 1, len(pts)):
+        d += float(np.hypot(*(pts[i] - pts[i - 1])))
+        if d >= nxt:
+            x, y = pts[i] + rnd.uniform(-2.6, 2.6, 2)
+            if SPEC.road_dist(np.array([[x]]), np.array([[y]]))[0, 0] < -3 and np.hypot(x - 162, y - 149) > 5.5:
+                out.append(("desolace/decals/ds_kodo_bones_%d.png" % (int(rnd.integers(3))), float(x) - 4, float(y) - 4.6, 8, 9.2))
+            nxt = d + max(4.6, 13 - d * 0.13)
+    return out
 
 
 def plaza_field(P, wp):
@@ -238,7 +224,16 @@ def extra_scores(P, S):
     }
 
 
-#: the people out on this map (tools/build_desolace_people.py): the Unclaimed at Freewater
+
+
+dress_module(globals(), SPEC, sunk=[(TRAIL, 1.5), (SALT, 0.9)], rock_h=2.6, decals=_herd(),
+             ground=[("hooves", ("desolace/ground/ds_hoof_trampled.png", 0.92), TRAIL - SALT, 1.7, 2.0),
+                     ("bones", "desolace/ground/ds_bone_dust.png", BONEFIELD, 1.8, 4.0),
+                     ("salt", ("shimmering_flats/materials/sf_salt_white.png", 1.0), SALT, 1.9, 2.0),
+                     ("plate", ("shimmering_flats/materials/sf_salt_dark.png", 0.72), PLATES, 2.6, 0.2),
+                     ("mirror", "desolace/ground/ds_mirror_flat.png", POOLS, 2.8, 1.4),
+                     ("shore", "desolace/ground/ds_salt_mud.png", SALT.grow(3.2) - SALT, 1.2, 2.0)])
+
 NPC_POSITIONS = {
     "dm_unclaimed_elder": (74, 58),
     "dm_unclaimed_scout": (84, 60),
@@ -426,8 +421,8 @@ def dress(L):
     for (x, y, h) in ((136, 132, 6), (166, 134, 7), (142, 150, 5), (172, 146, 5), (130, 144, 4), (158, 128, 5),
                       (182, 156, 6)):
         P("ds_salt_pinnacles", x, y, h, solid="core")
-    P("ds_kodo_ribcage", 150, 140, 5, solid="core")
-    P("ds_kodo_skull_giant", 156, 136, 4, solid="core")
+    P("ds_kodo_ribcage", 128, 134, 5, solid="core")
+    P("ds_kodo_skull_giant", 174, 134, 4, solid="core")
 
 
 def register_baked(zone):
