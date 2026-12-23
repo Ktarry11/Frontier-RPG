@@ -1,20 +1,23 @@
 """
-Hand-built Ashenvale West (220x200): the night elf heartland - ancient forest, silver rivers, moonwells.
+Hand-built Ashenvale West (220x200): the night elf heartland, and the moon that came down in it.
 
-Ashenvale West and East are ONE continuous country split at x=220/x=0 (the seam road at y=100 matches on
-both sides).  West is the old, living half: Kaldorei Sentinels, furbolg clans, druid groves and a long
-wild coast.  Structure (tile coords, y down):
+THE FALLEN MOON (redrawn 23 Dec 2026). Lake Elune'ara used to be a lake. On the night of the Integration it took the
+shape of what was over it, and it's kept it: a crescent of moon water eighty tiles across, lying on its back in the
+middle of the forest, still shining. Nothing grows in its arms but grass and bluebells, and all of that is silver. The
+old Moonwell stands between the horns, exactly where the rest of the moon would be. The forest is thick and black on the
+outside right up to the shore, so you come out of the trees and there it is.
+
+Ashenvale West and East are ONE continuous country split at x=220/x=0 (the seam road at y=100 matches on both sides).
 
     Zoram Strand gate ... NW sand cove (15,30); Blackfathom Deeps cliff-cave at (30,20) on the headland
-    Coast Road .......... a long road down the west bluff from Zoram to Astranaar, fords at the river mouth
-    Maestra's Post ...... Sentinel camp (85,53) on the east shore of Lake Maestra (70,55)
-    Silverwind River .... Lake Maestra -> south past the Moonwell -> Lake Elune'ara (104,132) -> the bay
-    Mystral Falls River . from the Ragged Highlands (150,18) south into Lake Elune'ara, fords at the roads
-    The Moonwell ........ a real surface moonwell pool (110,90) in a clearing; the cave portal (110,82)
-                          sits on its north rim (Moonwell Hollow lies beneath)
+    Coast Road .......... a long road down the west bluff from Zoram to Astranaar, with the sea on one side
+    Maestra's Post ...... Sentinel camp (85,53) on the east shore of Lake Maestra (70,55), which drains west to the sea
+    The Moonwell ........ (110,90) between the horns; the cave portal (110,82) is under the bluff on its north rim
+    Lake Elune'ara ...... the crescent. The roads go over it on causeways
+    Mystral Falls River . from the Ragged Highlands (150,18) south into the east horn
     Ragged Highlands .... NE rock plateaus and furbolg country; den (165,45), totem (145,35)
     Moonwhisper Grove ... SE-central druid glade: a ring of ancient trees round a moon pond (178,108)
-    Astranaar ........... town zone, gate (110,160) south of Lake Elune'ara
+    Astranaar ........... town zone, gate (110,160) under the crescent
     Greenwood Gate ...... the east seam (215,100): a ruined stone arch in the woods, continues in East at x=4
     The Night Run ....... SE dense forest trails, nightsaber country; Starfall Pond + ruined arch (175,120)
 
@@ -23,9 +26,11 @@ HARD CONTRACTS (world/portal_manager.py):
              Zoram Strand (15,30)
     arrivals are 2 tiles NORTH of the portal tile; cave exits land 1 south of it.
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools.handbuilt_central_barrens import BP, DP, BLD, ENT, CP, blob, _gauss, _smooth
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -36,7 +41,16 @@ PORTALS = {(215, 100): "Ashenvale East", (30, 20): "Blackfathom Deeps", (110, 82
            (110, 160): "Astranaar", (15, 30): "Zoram Strand", (68, 196): "Stonetalon East"}
 ARRIVALS = [(215, 98), (30, 21), (110, 83), (110, 158), (15, 31), (68, 194)]
 
-# ------------------------------------------------------------------ the plan
+def coast_x(gy):
+    return (18.0 + 14.0 * _gauss(gy, 80, 22) + 20.0 * _gauss(gy, 150, 18) + 6.0 * _gauss(gy, 188, 9)
+            - 12.0 * _gauss(gy, 35, 14) + 2.0 * np.sin(0.33 * gy + 0.5) + 1.5 * np.sin(0.19 * gy)
+            + 1.0 * np.sin(0.53 * gy + 1.0))
+
+
+def sea(gx, gy):
+    return coast_x(gy) - gx
+
+
 ROADS = {
     # the great road: east seam -> Moonwhisper -> river ford -> the Moonwell clearing
     "seam":      ([(216, 100), (204, 101), (192, 104), (181, 106)], 3.4),
@@ -62,86 +76,65 @@ ROADS = {
     "talondeep": ([(72, 166), (70, 176), (68, 186), (68, 197)], 2.6),
 }
 
-# the sea: west coast with a cove at Zoram, a headland at Blackfathom and two bays
-def coast_x(gy):
-    return (18.0 + 14.0 * _gauss(gy, 80, 22) + 20.0 * _gauss(gy, 150, 18) + 6.0 * _gauss(gy, 188, 9)
-            - 12.0 * _gauss(gy, 35, 14) + 2.0 * np.sin(0.33 * gy + 0.5) + 1.5 * np.sin(0.19 * gy)
-            + 1.0 * np.sin(0.53 * gy + 1.0))
-
-
-def sea(gx, gy):
-    return coast_x(gy) - gx
-
 
 RIVERS = [   # (pts, half-width shallow, half-width deep)
-    # Silverwind: Lake Maestra -> Moonwell glade west -> Lake Elune'ara north shore
-    ([(74, 63), (82, 72), (90, 80), (97, 92), (100, 104), (102, 118)], 3.4, 1.6),
-    # Elune'ara outflow -> south-west to the bay
-    ([(88, 140), (78, 150), (68, 157), (58, 160), (48, 158), (40, 154)], 3.6, 1.6),
-    # Mystral Falls: from the Highlands down into Lake Elune'ara (east)
-    ([(150, 14), (148, 30), (146, 48), (145, 66), (143, 84), (140, 100), (134, 114), (124, 124)], 3.8, 1.8),
+    # Lake Maestra drains west, under the coast road, over the bluff
+    ([(60, 59), (52, 66), (42, 71), (32, 74), (20, 77)], 3.4, 1.6),
+    # the crescent's outflow -> south-west to the bay
+    ([(87, 137), (80, 142), (70, 149), (60, 158), (48, 158), (38, 154)], 3.6, 1.6),
+    # Mystral Falls: from the Highlands down into the east horn
+    ([(150, 14), (148, 30), (146, 48), (147, 66), (151, 80), (153, 92), (154, 101), (150, 113)], 3.8, 1.8),
 ]
-FORDS = [(143, 97, 6), (127, 122, 5), (58, 160, 6), (97, 90, 5), (60, 162, 5), (76, 150, 4)]
+FORDS = [(40, 72, 6), (58, 160, 6), (66, 153, 4), (153, 101, 7)]
 
 LAKES = {
     "maestra": [(70, 55, 13, 10, 0, 0.6)],
-    "elune": [(104, 132, 16, 11, 8, 0.9), (90, 139, 9, 6, -10, 2.2), (118, 124, 8, 6, 10, 1.1)],
-    "tarns": [(138, 58, 5, 3.8, 0, 1.2), (60, 128, 6, 4, 10, 2.1), (186, 152, 8, 6, 0, 0.4),
-              (30, 100, 4, 3, 0, 3.0)],
+    "tarns": [(136, 58, 5, 3.8, 0, 1.2), (60, 128, 6, 4, 10, 2.1), (186, 152, 8, 6, 0, 0.4), (30, 100, 4, 3, 0, 3.0)],
     "moonwell": [(110, 91, 5.6, 4.6, 0, 0.0)],
     "glade": [(178, 110, 5.2, 4.0, 0, 1.0)],
 }
-DEEP_SHRINK = {"maestra": 3.4, "elune": 4.0, "tarns": 2.0, "moonwell": 2.6, "glade": 2.2}
-ISLETS = [(106, 131, 3.4, 2.6, 0, 0.7)]
+DEEP_SHRINK = {"maestra": 3.4, "tarns": 2.0, "moonwell": 2.6, "glade": 2.2}
 
-# ---- rock (impassable cliffs)
+S = Shapes(W, H, 81)
+#: the crescent: a whole moon, with another one's bite out of it
+MOON = S.ell(112, 105, 43, 42, 0, 0.25, seed=1)
+ARMS = S.ell(117.4, 90.4, 44, 43.4, 0, 0.25, seed=2)
+CAUSEWAYS = S.many([S.stroke(ROADS[k][0], 5.4) for k in ("great", "maestra", "astra_n", "ruins", "seam")])
+CRESCENT = MOON - ARMS - CAUSEWAYS
+GLADE = (MOON & ARMS).grow(-1.0)
+SILVER = GLADE + MOON.grow(3.0) - S.poly([(58, 40), (162, 40), (160, 80), (146, 74), (130, 80), (112, 72), (92, 79), (76, 74), (62, 84)], 2.5, seed=8)
+
 MESAS = [
     (30, 12, 15, 6, 0),                # Blackfathom headland cliff (cave face at 30,20)
     (110, 75, 15, 6, 0),               # Moonwell bluff (cave face)
     (150, 24, 12, 7, -10), (176, 21, 14, 8, 8), (190, 44, 9, 12, 0), (134, 44, 5, 9, 0),
     (172, 62, 8, 5, -15), (196, 72, 6, 9, 0), (120, 30, 7, 5, 20),
     (36, 106, 5, 9, 0), (60, 92, 6, 4, 20), (66, 112, 4, 3, 0),
-    (186, 134, 6, 4, -20), (150, 118, 5, 3.5, 12), (196, 112, 5, 4, 0),
+    (186, 134, 6, 4, -20), (196, 112, 5, 4, 0),
 ]
 RIDGES = [
-    ([(128, 8), (144, 12), (158, 10)], 3.0),
-    ([(196, 22), (205, 36), (207, 52)], 3.2),
-    ([(26, 70), (30, 84), (28, 98)], 2.6),
-    ([(90, 100), (96, 112), (94, 124)], 2.2),
-    ([(160, 82), (174, 80), (186, 84)], 2.4),
+    ([(128, 8), (144, 12), (158, 10)], 3.0), ([(196, 22), (205, 36), (207, 52)], 3.2), ([(26, 70), (30, 84), (28, 98)], 2.6), ([(160, 82), (174, 80), (186, 84)], 2.4),
 ]
 
 # ---- woods (impassable dense forest): (cx, cy, rx, ry, rot, phase)
 WOODS = [
-    (112, 52, 9, 24, 6, 1.2), (126, 70, 6, 14, 0, 0.4),
-    (52, 76, 7, 12, -8, 0.7), (52, 112, 6, 14, 6, 2.1), (62, 144, 7, 9, 0, 3.0),
-    (76, 100, 7, 9, 10, 1.7), (84, 124, 5, 8, 0, 0.5), (130, 124, 3, 7, 0, 2.2),
-    (60, 186, 34, 9, 0, 0.3), (160, 186, 40, 10, 0, 1.4), (110, 190, 14, 8, 0, 2.6),
-    (206, 66, 10, 22, 0, 0.9), (206, 148, 10, 30, 0, 1.9), (190, 176, 16, 8, 0, 2.4),
-    (150, 148, 8, 9, 0, 0.8), (168, 156, 9, 7, 0, 2.0), (140, 78, 5, 8, 0, 1.0),
-    (20, 126, 4, 14, 0, 1.2), (24, 168, 5, 12, 0, 2.4),
-    (88, 28, 10, 7, 0, 0.6), (190, 90, 6, 10, 0, 1.3), (146, 112, 6, 7, 0, 2.7), (40, 52, 6, 7, 0, 3.3),
+    (112, 48, 9, 16, 6, 1.2), (126, 62, 6, 9, 0, 0.4), (52, 80, 6, 9, -8, 0.7), (52, 112, 6, 14, 6, 2.1), (60, 142, 7, 7, 0, 3.0),
+    (60, 186, 34, 9, 0, 0.3), (160, 186, 40, 10, 0, 1.4), (110, 190, 14, 8, 0, 2.6), (206, 66, 10, 22, 0, 0.9), (206, 148, 10, 30, 0, 1.9), (190, 176, 16, 8, 0, 2.4),
+    (168, 156, 9, 7, 0, 2.0), (138, 78, 5, 6, 0, 1.0), (20, 126, 4, 14, 0, 1.2), (24, 168, 5, 12, 0, 2.4), (88, 28, 10, 7, 0, 0.6), (190, 90, 6, 10, 0, 1.3), (40, 52, 6, 7, 0, 3.3),
     (136, 168, 8, 6, 0, 0.9), (84, 176, 12, 6, 0, 1.8), (195, 125, 6, 8, 0, 2.5),
 ]
-BELTS = [
-    ([(8, 60), (16, 68), (24, 76)], 2.5),
-]
+BELTS = [([(8, 60), (16, 68), (24, 76)], 2.5)]
+#: the black forest that stands right up to the lake all the way round
+SHORE_WOODS = (S.ell(112, 105, 58, 56, 0, 2.4, seed=3) - MOON.grow(5.5)) & S.many([S.poly([(46, 90), (70, 88), (76, 132), (56, 138), (44, 120)], 3, seed=4), S.poly([(136, 126), (166, 104), (172, 130), (156, 150), (140, 146)], 3, seed=5),
+                S.poly([(60, 76), (84, 70), (84, 60), (100, 56), (106, 70), (82, 86), (66, 92)], 2, seed=6), S.poly([(136, 72), (166, 82), (166, 98), (150, 86)], 2, seed=7)])
 CLEARINGS = [   # carved back out of the woods
-    (110, 90, 14, 10),          # the Moonwell glade
-    (178, 108, 20, 16),         # Moonwhisper Grove
-    (68, 52, 26, 20),           # Maestra's vale
-    (108, 154, 22, 10),         # Astranaar flats
-    (163, 44, 14, 10),          # furbolg den yard
-    (176, 124, 10, 7),          # ruined arch
-    (26, 40, 14, 10),           # Zoram approach
-    (215, 100, 8, 8),           # Greenwood Gate
+    (110, 90, 14, 10), (178, 108, 20, 16), (68, 52, 26, 18), (108, 156, 22, 9), (163, 44, 14, 10), (176, 124, 10, 7), (26, 40, 14, 10), (215, 100, 8, 8),
 ]
-# painting-only patches for the baker (cx, cy, rx, ry)
-BLUEBELL_PATCHES = [(178, 108, 17, 13), (110, 90, 12, 8), (68, 52, 13, 9), (108, 154, 12, 5)]
+BLUEBELL_PATCHES = [(178, 108, 17, 13), (110, 90, 12, 8), (68, 52, 13, 9), (90, 112, 9, 10), (134, 108, 9, 11), (112, 122, 14, 5)]
 CORRUPT_PATCHES = [(165, 46, 12, 9), (134, 66, 6, 5), (182, 172, 9, 6), (152, 166, 5, 4)]
 BURNED_PATCHES = [(161, 50, 5, 4), (181, 171, 4, 3)]
 PAVED_PATCHES = [(110, 159, 9, 4.5), (215, 100, 5, 5), (110, 85, 7, 3.2), (96, 56, 4, 3.5)]
-MOON_POOLS = [(110, 91, 9), (178, 110, 8)]      # lakes drawn with moon water instead of lake water
+MOON_POOLS = [(110, 91, 9), (178, 110, 8), (112, 108, 48)]      # lakes drawn with moon water instead of lake water
 
 GAPS = [
     ("ell", 215, 100, 8, 8),
@@ -152,11 +145,16 @@ GAPS = [
     ("ell", 68, 195, 7, 6),
 ]
 
-SPEC = E.Spec("Ashenvale West", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              islets=ISLETS, sea=sea, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"north": 6, "south": 8, "east": 5}, gaps=GAPS, fords=FORDS, thicket=(0.66, 10.0, 0.0))
+
+SPEC = ZoneSpec("Ashenvale West", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+                rim={"north": 6, "south": 8, "east": 5}, gaps=GAPS, fords=FORDS, thicket=(0.70, 10.0, 0.0), water=CRESCENT, water_deep=3.4, wood=SHORE_WOODS, clear=SILVER)
+dress_module(globals(), SPEC, sunk=[(MOON, 0.7)], rock_h=2.4,
+             ground=[("silver", ("ashenvale/materials/av_forest_grass.png", 1.7, 0.45, (0.80, 0.98, 1.16)), SILVER, 1.35, 4.0), ("path", ("ashenvale/materials/av_elven_paving.png", 1.0), CAUSEWAYS & (MOON - ARMS).grow(1.0), 1.9, 0.6)],
+             floor=[("moonwater", ("azshara/ground/az_lake_water.png", 1.65, 0.8, (0.92, 1.05, 1.12)), CRESCENT.grow(-0.9))],
+             glows=[(CRESCENT, (170, 215, 255), 5.0, 0.30)])
 
 # Quest hubs (positions synced by tools/sync_ashenvale_npcs.py); existing ids keep their ids
+
 NPC_POSITIONS = {
     "ashenvale_maestra": (85, 53),       # Sentinel Maestra, Maestra's Post
 }
@@ -213,6 +211,7 @@ def build_layout():
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
+    thin(L, SILVER.grow(1.0))                       # nothing much grows in the moon's arms
     E.scatter_trees(L, TREES, seed=2101, spacing=4.0)
     sprinkle(L)
     E.seal_unreachable(L, (181, 106))
@@ -395,7 +394,11 @@ def dress(L):
     A("fallen_log", 180, 124, 3, solid=False)
 
     # ---- Lake Elune'ara: the island shrine ---------------------------------------------------------------------
-    L.deco("stone_archway", 106, 133, 5, path_dir=E.AP)
+    L.deco("stone_archway", 98, 134, 5, path_dir=E.AP)
+    for (sx, sy) in ((84, 98), (92, 122), (112, 126), (134, 118), (142, 98), (136, 106)):
+        A("ash_moon_sigil_stone", sx, sy, 5, solid="core")
+    for (sx, sy) in ((97, 112), (128, 114), (110, 110)):
+        A("ash_moon_lantern", sx, sy, 6, solid="core")
 
     # ---- Astranaar's gate (the town itself is its own zone south of here) ---------------------------------------
     L.bld("moon_guard_tower", 101, 157, 11)
