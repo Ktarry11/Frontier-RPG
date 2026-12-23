@@ -14,11 +14,18 @@ tile data + landform fields; tools/bake_barrens_towns.py paints from the same fi
 HARD CONTRACTS (world/portal_manager.py)
   portal   (35,65) -> Central Barrens (150,150);  arrival (35,63)
   NPC ids  referenced by data/quests/*.json; positions below are written back by tools/sync_barrens_town_npcs.py
+
+THE WHEEL (redrawn 23 Dec 2026). What you'd tell a friend: there's a cart wheel lying in the grass, sixty paces across, and the town's
+built between the spokes. It came down flat the night of the Integration with a noise they heard in Ratchet. Nobody's seen the cart. The
+caravans were already meeting here, and a wheel's a wheel, so they put the watchtower on the hub and got on with it.
 """
 import sys
 
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, kit_zone
 from tools import town_kit as K
 from tools.handbuilt_central_barrens import _wob
 
@@ -74,6 +81,19 @@ def fields(gx, gy):
 
 def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
+
+
+# ---- the wheel (paint: you walk over it, and it's half sunk in the ground)
+S = Shapes(W, H, 401)
+_at = lambda r, a: (35 + r * math.cos(math.radians(a)), 35 + r * math.sin(math.radians(a)))                 # noqa: E731
+_GONE = S.poly([_at(20, -62), _at(38, -66), _at(38, -30), _at(21, -34)], 0.8, seed=7)                         # the piece that broke out of it
+RIM = S.ring(35, 35, 26.5, 3.6, 0.35, seed=2) - _GONE + S.poly([_at(29.5, -50), _at(33, -48), _at(32.5, -36), _at(29.5, -37)], 0.4, seed=8)
+TYRE = S.ring(35, 35, 28.9, 0.9, 0.2, seed=3) - _GONE
+SPOKES = S.many([S.stroke([_at(7.5, a), _at(25.5, a)], [2.6, 2.0], 0.18, smooth=False, seed=4 + i % 5) for i, a in enumerate(range(22, 382, 45))])
+HUB = S.ring(35, 35, 7.2, 2.8, 0.3, seed=5)
+kit_zone(globals(), sunk=[(RIM, -1.0), (SPOKES, -0.9), (HUB, -1.1), (_GONE - RIM, 0.5)],
+         ground=[("wood", ("azshara/ground/az_plank_walk.png", 0.84, 1.0), RIM + SPOKES + HUB, 5.0, 0.3, True), ("tyre", ("sky/ground/ab_iron_plates.png", 0.9, 0.7), TYRE, 5.2, 0.2, True),
+                 ("scar", ("mulgore/ground/mu_burial_earth.png", 0.85), _GONE - RIM, 1.5, 1.4)])
 
 
 # ---- painter config (read by tools/bake_barrens_towns.py) ----------------------------------------
