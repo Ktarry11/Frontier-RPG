@@ -1,11 +1,10 @@
 """
 Hand-built Desolace South (210x170), levels 37-40: THE SUNKEN COVEN (claude/desolace_brief.md).
+Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 20 Dec 2026: "Let's see if you can make desolace not boring". Death Valley is the lowest, hottest ground on Earth,
-and the demons sank Mannoroc Coven into the bottom of that basin: a ring of cliffs round a pit of fel salt, heat
-shimmer, and green light coming up out of the floor. North-east the graft's salt flats turn to a mirror wherever the
-brine lies. Up the ravine in the north-west the Maraudine guard Maraudon's door, and the Earthborn who came through with
-Death Valley run an aid camp on the coast and named it after the lowest place back home.
+THE STONES ARE WALKING. Death Valley has a dry lake where the boulders move by themselves and leave a track in the mud, and nobody ever sees
+one go. That came through too. The demons sank Mannoroc Coven in the lowest ground there was, and now every loose stone for a mile is dragging
+itself toward it. You can see how far each one's come by the line behind it, and none of them has turned back.
 
     The road in .......... north edge (106,2): down from Desolace Middle
     Maraudon's Ravine .... the north-west: a narrow cut between two ridges up to Maraudon's door (36,34)
@@ -17,22 +16,15 @@ Death Valley run an aid camp on the coast and named it after the lowest place ba
     The Grey Strand ...... the west coast
     The Feralas Road ..... the south-east, down to the south edge (155,168) and the Twin Colossals
 
-ART: Kyle's DS1 ground and DS2 props (claude/desolace_art_prompts.md); everything else is reused (Kyle, 20 Dec 2026: "use
-existing for what we can before going for new art too"): Felwood's and the Burning Blade's demon kit for the Coven, the
-crystal rift for Maraudon's door, the fel obsidian mouth for the Hollow, Mojache tents and Stranglethorn's spear racks
-for the Maraudine.
-
-HARD CONTRACTS (world/portal_manager.py)
-  (106, 2)   <-> Desolace Middle       its south road (106,177)
-  (155, 168) <-> The Twin Colossals    its new north road (60,2)
-  (36, 34)   <-> Maraudon              (later, the dungeon)
-  (150, 84)  <-> The Hollow of Masks   (later, the cave)
+HARD CONTRACTS (world/portal_manager.py): (106,2) Desolace Middle, (155,168) the Twin Colossals, (36,34) Maraudon, (150,84) the Hollow of Masks.
+The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import os
 
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from tools.handbuilt_central_barrens import _gauss
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402
 
@@ -70,67 +62,60 @@ def sea(gx, gy):
 
 ROADS = {
     # the sunken road: down from Middle, round the Coven's west rim, on south-east to Feralas
-    "sunken":   ([(106, 2), (104, 20), (98, 40), (92, 62), (94, 84), (92, 108), (100, 132), (124, 148),
-                  (146, 158), (155, 168)], 3.2),
+    "sunken":   ([(106, 2), (104, 20), (98, 40), (90, 62), (86, 84), (86, 108), (94, 132), (116, 152), (140, 158), (155, 168)], 3.2),
     # up the ravine to Maraudon's door
-    "ravine":   ([(98, 40), (76, 40), (56, 38), (36, 37)], 2.6),
+    "ravine":   ([(98, 40), (76, 40), (56, 39), (36, 37)], 2.6),
     # down off the ravine road to the Valley of Spears
     "spears":   ([(76, 40), (68, 60), (58, 78)], 2.4),
     # west to Badwater Camp on the coast
-    "badwater": ([(92, 108), (76, 118), (62, 126)], 2.6),
+    "badwater": ([(86, 108), (74, 118), (62, 126)], 2.6),
     # down into the Coven
-    "coven":    ([(100, 132), (114, 126), (126, 120)], 2.4),
+    "coven":    ([(90, 122), (102, 122), (114, 120), (126, 119)], 2.4),
     # north-east to the Mirror Flats
     "mirror":   ([(104, 20), (128, 30), (154, 42), (170, 50)], 2.4),
     # off the flats road down to the Hollow of Masks on the rim
-    "hollow":   ([(154, 42), (156, 62), (150, 86)], 2.0),
+    "hollow":   ([(154, 42), (158, 62), (150, 88)], 2.0),
 }
-
-RIVERS = []
-FORDS = []
+RIVERS, FORDS, WOODS, BELTS = [], [], [], []
 #: Badwater's spring, and the Maraudine's in the Valley of Spears
 LAKES = {"spring": [(50, 132, 4, 3, 0.4, 0.5), (46, 88, 4, 3, 0.2, 1.4)]}
 DEEP_SHRINK = {"spring": 2.6}
+S = Shapes(W, H, seed=37)
+COVEN = (132, 119)
+PIT = S.ell(*COVEN, 27, 19, 0, 1.4, seed=1)
+STEP = S.ell(*COVEN, 17, 11.5, 0, 0.9, seed=2)
+LIP = S.ring(*COVEN, 29.5, 3.6, 0.9, seed=3, squash=0.72) - S.many([S.stroke([(96, 122), (120, 119)], 9, smooth=False), S.stroke([COVEN, (172, 140)], 8, smooth=False),
+                                                                S.stroke([COVEN, (150, 90)], 8, smooth=False), S.stroke([COVEN, (116, 152)], 7, smooth=False)])
+#: (where it's got to, where it set out from, how far its path bends)
+_STONES = ('asp_boulder', 'asp_boulder_lichen', 'asp_boulder_split')
+WALKERS = [((84, 74), (44, 58), 6), ((116, 88), (92, 26), -8), ((130, 88), (128, 38), 6), ((140, 90), (158, 28), 7), ((168, 100), (198, 60), -8), ((172, 112), (204, 96), 5),
+           ((174, 126), (204, 134), -5), ((166, 142), (196, 160), 6), ((148, 146), (172, 164), -4), ((124, 146), (112, 164), 5), ((106, 142), (74, 160), 7), ((92, 118), (56, 108), -5),
+           ((98, 98), (62, 72), -7), ((104, 90), (76, 46), 8), ((158, 92), (186, 42), -6), ((180, 106), (206, 82), 4), ((100, 134), (60, 146), -6), ((78, 96), (38, 100), 5),
+           ((136, 150), (132, 164), 3), ((158, 134), (184, 146), 4), ((122, 80), (112, 50), 4), ((176, 86), (200, 40), 7), ((112, 104), (98, 84), 2), ((150, 100), (164, 78), -2)]
 
-MESAS = [
-    (20, 20, 10, 8, 0), (130, 12, 12, 6, 0), (196, 20, 9, 12, 0), (120, 66, 6, 4, 0), (188, 98, 8, 10, 0),
-    (76, 150, 10, 6, 0), (30, 104, 6, 5, 0), (196, 150, 8, 10, 0), (112, 164, 8, 4, 0), (70, 96, 4, 4, 0),
-]
-RIDGES = [
-    # MARAUDON'S RAVINE: two ridges either side of the road up to the door
-    ([(86, 31), (66, 29), (48, 28), (28, 26)], 4.2),
-    ([(86, 50), (68, 48), (50, 47), (28, 45)], 4.2),
-    # MANNOROC COVEN: the basin's ring of cliffs, open on the west (the road down) and the north (the Hollow)
-    ([(104, 106), (108, 96), (122, 91), (140, 93)], 3.8),
-    ([(160, 94), (168, 104), (170, 118), (166, 134)], 4.0),
-    ([(160, 142), (144, 146), (128, 144), (110, 138)], 3.8),
-    # the Mirror Flats' south lip
-    ([(150, 72), (166, 76), (184, 74)], 2.2),
-]
-WOODS = []
-BELTS = []
 
-CLEARINGS = [(132, 118, 24, 17), (56, 84, 11, 8), (62, 126, 11, 8), (172, 50, 24, 14), (40, 36, 8, 6),
-             (150, 84, 6, 5), (106, 6, 6, 5), (155, 164, 6, 5)]
-#: no badland gold here
+def _track(to, frm, bend):
+    (x1, y1), (x0, y0) = to, frm
+    n = np.hypot(x1 - x0, y1 - y0)
+    px, py = -(y1 - y0) / n, (x1 - x0) / n
+    return [(x0, y0), (x0 + (x1 - x0) * 0.33 + px * bend, y0 + (y1 - y0) * 0.33 + py * bend), (x0 + (x1 - x0) * 0.68 - px * bend * 0.5, y0 + (y1 - y0) * 0.68 - py * bend * 0.5), (x1, y1)]
+
+
+TRACKS = S.many([S.stroke(_track(*w), (0.7, 1.7, 2.2, 2.6), rough=0.15, seed=4) for w in WALKERS])
+RAVINE = S.many([S.poly([(20, 14), (50, 20), (78, 24), (92, 28), (90, 33), (66, 34), (46, 33), (26, 28)], 1.3, seed=5), S.poly([(24, 44), (46, 44), (62, 45), (64, 52), (46, 56), (28, 54)], 1.3, seed=6)])
+HILLS = S.many([S.poly([(18, -20), (98, -20), (98, 5), (80, 10), (60, 6), (40, 12), (22, 8)], 2.0, seed=7), S.poly([(114, -20), (230, -20), (230, 22), (204, 20), (184, 10), (160, 14), (136, 8), (114, 5)], 2.0, seed=8),
+                S.poly([(230, 20), (230, 200), (205, 200), (201, 160), (206, 130), (202, 100), (208, 70), (203, 44)], 2.0, seed=9), S.poly([(30, 200), (28, 164), (60, 166), (100, 163), (130, 167), (147, 164), (147, 200)], 1.6, seed=10),
+                S.poly([(163, 200), (163, 165), (190, 166), (210, 160), (210, 200)], 1.6, seed=11), S.ell(36, 70, 7, 5, 0, 1.3, seed=12), S.ell(70, 92, 5, 4, 0, 1.0, seed=13), S.ell(44, 112, 5, 4, 0, 1.0, seed=14),
+                S.ell(188, 118, 5, 4, 0, 1.0, seed=15), S.ell(136, 60, 6, 4, 0, 1.2, seed=16)])
+CLEARINGS = [(132, 118, 24, 17), (56, 84, 11, 8), (62, 126, 11, 8), (172, 50, 24, 14), (40, 36, 8, 6), (150, 84, 6, 5), (106, 6, 6, 5), (155, 164, 6, 5)]
 BLUEBELL_PATCHES = []
-#: bone dust under the Coven's altars
 CORRUPT_PATCHES = [(126, 116, 6, 4)]
-#: the Coven's fel-scorched floor
 BURNED_PATCHES = [(132, 118, 20, 14), (150, 84, 5, 4)]
 PAVED_PATCHES = [(132, 118, 6, 4)]
 LUSH = 0.0
-
-GAPS = [
-    ("ell", 106, 3, 6, 5), ("ell", 155, 167, 6, 5), ("ell", 36, 36, 5, 4), ("ell", 150, 86, 4, 4),
-    ("ell", 132, 118, 22, 15), ("ell", 56, 84, 10, 7), ("ell", 62, 126, 10, 7), ("ell", 172, 50, 22, 12),
-    ("ell", 60, 38, 22, 4),         # the ravine's floor stays open between its ridges
-]
-
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 5, "east": 6, "south": 5}, gaps=GAPS, fords=FORDS, thicket=None)
+GAPS = [("ell", 106, 3, 6, 5), ("ell", 155, 167, 6, 5), ("ell", 36, 36, 5, 4), ("ell", 150, 86, 5, 5), ("ell", 56, 84, 10, 7), ("ell", 62, 126, 10, 7), ("ell", 60, 39, 24, 4)]
+SPEC = ZoneSpec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, clearings=CLEARINGS, gaps=GAPS, rock=HILLS + RAVINE + LIP, road_corridor=1.6)
+FLAT = S.poly([(60, 60), (98, 48), (112, 24), (150, 20), (200, 24), (206, 90), (204, 150), (180, 164), (120, 164), (70, 162), (56, 146), (60, 110), (50, 74)], 4, seed=17) - PIT
 
 
 def plaza_field(P, wp):
@@ -218,7 +203,15 @@ def extra_scores(P, S):
     }
 
 
-#: the people out on this map (tools/build_desolace_people.py): Badwater Camp
+
+
+dress_module(globals(), SPEC, sunk=[(PIT, 2.0), (STEP, 2.0), (TRACKS - PIT, 0.7)], rock_h=2.6,
+             ground=[("mud", ("desolace/ground/ds_ash_cracked.png", 1.10), FLAT, 1.0, 7.0),
+                     ("track", ("desolace/ground/ds_ash_dirt.png", 0.52), TRACKS - PIT, 2.6, 0.3),
+                     ("heave", ("desolace/ground/ds_ash_pale.png", 1.22), (TRACKS.grow(0.6) - TRACKS) - PIT, 2.0, 0.3),
+                     ("felfloor", "desolace/ground/ds_fel_salt.png", STEP, 1.9, 1.6), ("felring", "desolace/ground/ds_fel_basin.png", PIT - STEP, 1.7, 2.0)],
+             glows=[(STEP, (130, 230, 70), 12.0, 0.20)])
+
 NPC_POSITIONS = {
     "dsth_aid_keeper": (58, 122),       # an Unclaimed healer who keeps the camp
     "dsth_geologist": (70, 124),        # an Earthborn geologist reading the Mirror Flats
@@ -336,6 +329,10 @@ def chests(L):
 
 
 def dress(L):
+    # ---- the walking stones, each at the end of its own line
+    for i, ((x, y), _from, _b) in enumerate(WALKERS):
+        L.prop(_STONES[i % len(_STONES)], x, y + 1, 3 + (i * 5 % 3 == 0),
+               path_dir=ASP, solid="core", nudge=0, road_ok=True)
     P = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=DS, **kw)       # noqa: E731
     D = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=DW, **kw)       # noqa: E731
     S = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=SN, **kw)       # noqa: E731
