@@ -48,6 +48,32 @@ def whole_stats(primary_stats, secondary_stats, armor_value=0):
 
 
 
+#: STAMINA ON EVERYTHING FROM ITEM LEVEL 60 (Kyle, 23 Dec 2026: "Yes bro. Treat it like wow", "On 60+ gear"). Only gear made
+#: for tanks carried any: 387 of the 441 other hand-made pieces at item level 69 had none, so a mage walked into a raid on
+#: 1,400 health beside a tank on 19,000, and any hit the tank would notice killed everybody else. In WoW every piece from
+#: there up has some, whoever it's for. This is the least a piece carries: a chest at 60, then 6% more an item level (the
+#: curve everything else past 60 is on), shared out over the slots. A piece with more keeps what it has.
+STAMINA_FROM = 60
+STAMINA_CHEST = 20.0
+STAMINA_SLOTS = {"chest": 1.0, "legs": 1.0, "head": 1.0, "shoulder": 0.75, "hands": 0.75, "feet": 0.75, "waist": 0.75,
+                 "wrist": 0.55, "back": 0.55, "neck": 0.55, "ring": 0.5, "main_hand": 0.5, "off_hand": 0.5,
+                 "ranged": 0.4, "two_hand": 1.0}
+STAMINA_RARITY = {"uncommon": 0.8, "rare": 0.9, "epic": 1.0, "legendary": 1.1}
+_TWO_HANDERS = {"axe_2h", "mace_2h", "sword_2h", "polearm", "staff"}
+
+
+def stamina_floor(slot, item_level, rarity, weapon_type=None, armor_type=None):
+    """The least Stamina a piece carries. 0 under item level 60, and for the slots that are about what they do and not
+    what they give: trinkets, and the idols, librams and totems that go where a bow would."""
+    if (item_level or 0) < STAMINA_FROM or rarity not in STAMINA_RARITY or armor_type == "bag":
+        return 0
+    if weapon_type in ("idol", "libram", "totem", "relic", "sigil") or armor_type in ("idol", "libram", "totem", "relic"):
+        return 0
+    base = str(slot or "").rstrip("0123456789").rstrip("_")
+    share = STAMINA_SLOTS.get("two_hand" if weapon_type in _TWO_HANDERS else base, 0)
+    return whole(STAMINA_CHEST * 1.06 ** (item_level - STAMINA_FROM) * share * STAMINA_RARITY[rarity])
+
+
 def _saved_price(data):
     """A saved item's sell price. Quest rewards from before the price curve (16 Nov 2026) were saved at 0, which
     the constructor reads as "deliberately worthless" (a recruit's kit, starting gear) and keeps, so they sold for
@@ -120,6 +146,9 @@ class Item:
         # two rules can be enforced for all of them. See whole_stats below.
         self.primary_stats, self.secondary_stats, self.armor_value = whole_stats(
             primary_stats, secondary_stats, armor_value)
+
+        if not recipe_id and not bag_capacity:
+            self.hold_stamina()
 
         # Weapon combat stats (0 for non-weapons and shields).
         # weapon_damage_min/max is the per-hit damage roll range at 1.0x speed;
@@ -365,6 +394,14 @@ class Item:
     @property
     def market_locked(self):
         return bool(self.heirloom_id) or bool(getattr(self, "waymark_bound", False))
+
+    def hold_stamina(self):
+        """At least stamina_floor's Stamina on it. Called as it's made, and again by anything that takes a share off its
+        stats or lifts its item level (sockets, a rework, an upgrade kit, a set piece changed for another spec's)."""
+        least = stamina_floor(self.slot, self.item_level, self.rarity, self.weapon_type, self.armor_type)
+        if least > (self.primary_stats or {}).get("stamina", 0):
+            self.primary_stats = {**(self.primary_stats or {}), "stamina": least}
+        return self
 
     def to_dict(self):
         """Serialize for save system."""

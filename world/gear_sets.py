@@ -155,6 +155,7 @@ def exchange(item, variant):
         # their cost comes off again (world/jewelcrafting.charge_sockets)
         from world.jewelcrafting import charge_sockets
         charge_sockets(item)
+    item.hold_stamina()
     return True
 
 

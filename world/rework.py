@@ -373,6 +373,7 @@ def rework(character, item, stat, party=None):
     item.rework_log = list(getattr(item, "rework_log", None) or []) + [{"stat": stat, "amount": amt}]
     item.rework_count = getattr(item, "rework_count", 0) + 1
     item.item_level = (item.item_level or 0) + ILVL_PER_REWORK
+    item.hold_stamina()
     return True, f"{item.name}: +{amt} {stat.replace('_', ' ').title()}."
 
 
