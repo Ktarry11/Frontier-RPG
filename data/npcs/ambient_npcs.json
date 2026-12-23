@@ -45685,6 +45685,97 @@
       "race": "human",
       "gender": "female",
       "appearance_variant": 6
+    },
+    {
+      "npc_id": "mailbox_org_auction",
+      "name": "Mailbox",
+      "zone": "orgrimmar",
+      "x": 127,
+      "y": 93,
+      "greeting": "A mailbox beside the auctioneer. What you win, what you sell and the letters from home are all in here.",
+      "facing": "down",
+      "race": "orc",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/tiles/market/props/mailbox_orc_b.png"
+    },
+    {
+      "npc_id": "mailbox_org_bank",
+      "name": "Mailbox",
+      "zone": "orgrimmar",
+      "x": 76,
+      "y": 95,
+      "greeting": "The bank's mailbox. You can empty it and walk straight to the vault.",
+      "facing": "down",
+      "race": "orc",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/tiles/market/props/mailbox_orc_b.png"
+    },
+    {
+      "npc_id": "mailbox_uc_auction",
+      "name": "Mailbox",
+      "zone": "undercity",
+      "x": 122,
+      "y": 75,
+      "greeting": "A mailbox beside the auctioneer. Your winnings and your gold land here, and so do your letters.",
+      "facing": "down",
+      "race": "forsaken",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/tiles/market/props/mailbox_forsaken.png"
+    },
+    {
+      "npc_id": "mailbox_uc_bank",
+      "name": "Mailbox",
+      "zone": "undercity",
+      "x": 72,
+      "y": 75,
+      "greeting": "The vault's mailbox. It's cold to the touch, but the letters inside are dry.",
+      "facing": "down",
+      "race": "forsaken",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/tiles/market/props/mailbox_forsaken.png"
+    },
+    {
+      "npc_id": "mailbox_fw_auction",
+      "name": "Mailbox",
+      "zone": "freewind_post",
+      "x": 44,
+      "y": 105,
+      "greeting": "A mailbox beside the auctioneer, tied down so the wind can't take it. Parcels and letters come here as well as the inn.",
+      "facing": "down",
+      "race": "human",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/tiles/market/props/mailbox_tauren_b.png"
+    },
+    {
+      "npc_id": "mailbox_ev_auction",
+      "name": "Mailbox",
+      "zone": "everlook",
+      "x": 93,
+      "y": 24,
+      "greeting": "A mailbox beside the auctioneer. There's snow on the lid, but whatever you've won is inside.",
+      "facing": "down",
+      "race": "goblin",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/tiles/market/props/mailbox_goblin.png"
+    },
+    {
+      "npc_id": "mailbox_ev_bank",
+      "name": "Mailbox",
+      "zone": "everlook",
+      "x": 66,
+      "y": 27,
+      "greeting": "The bank's mailbox. Somebody has scratched \"no refunds\" into the lid.",
+      "facing": "down",
+      "race": "goblin",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/tiles/market/props/mailbox_goblin.png"
     }
   ]
 }
