@@ -6,6 +6,12 @@ follows the same L shape", three maps, the east arm first, in from "the west end
 Rockies come down into the giant forest. So you arrive on the east edge at the foot of the range and walk west along
 the arm toward the coast.
 
+THE WALK (redrawn 23 Dec 2026). Something came down out of the mountains on the day of the Integration and walked to the
+sea. It took seven steps to cross the High Wilderness. Every one of them is a hole forty feet deep and forty yards long
+with five toes on the end, and the forest's flat in the bottom of it. The first ones are still mud. The ones in the west
+have filled up and there are ducks. Nobody's ever said they saw it, and there's nobody at Camp Mojache who'll talk about
+the noise.
+
     The Aspen Descent ...... the east edge (216,80): down out of the aspens, the forest starting at the foot of the rock
     Camp Mojache ........... its door (160,86): the tauren camp, its own map
     Woodpaw Hills .......... the north-east hills: the gnolls
@@ -25,9 +31,11 @@ HARD CONTRACTS (world/portal_manager.py)
   portals  The Aspen Wilderness (216,80) <-> its west bench (2,152); Camp Mojache (160,86) <-> its gate;
            The Forgotten Coast (4,110) <-> its east road (196,110); The Zukk'ash Hive (176,142) <-> its way out
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/feralas/baked_high_wilderness"
@@ -44,7 +52,6 @@ ARRIVALS = [(213, 80), (160, 89), (7, 110), (176, 139)]
 LATER_PORTALS = {(84, 66): "Dire Maul"}
 START = (160, 92)      # outside Camp Mojache: everything must be reachable from here
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # down out of the aspens to Camp Mojache
     "descent":  ([(216, 80), (204, 82), (190, 86), (176, 88), (160, 90)], 3.4),
@@ -64,33 +71,51 @@ ROADS = {
     "outpost":  ([(46, 98), (42, 80), (40, 62), (40, 48)], 2.6),
 }
 
+
 RIVERS = [   # (pts, half-width shallow, half-width deep): down out of the hills, through the Lower Wilds, away south
     ([(140, 0), (136, 20), (130, 44), (128, 70), (126, 96), (122, 116), (112, 132), (96, 146), (84, 160)], 3.6, 1.6),
 ]
 FORDS = [(126, 94, 6)]
 
+
 LAKES = {
     "wilds": [(96, 128, 13, 8, 0, 0.7), (134, 144, 9, 6, 0, 1.4)],     # the marsh pools
-    "tarns": [(196, 30, 4, 3, 0, 0.4), (30, 140, 5, 4, 0, 1.8)],
+    "tarns": [(196, 30, 4, 3, 0, 0.4), (34, 142, 5, 4, 0, 1.8)],
 }
 DEEP_SHRINK = {"wilds": 3.0, "tarns": 1.8}
 
-# ---- rock: the range along the east (where the Rockies come down), crags across the north, outcrops in the forest
-MESAS = [
-    (210, 30, 12, 26, 0), (212, 132, 10, 24, 0),        # the range either side of the descent
-    (64, 22, 14, 10, 0), (150, 18, 10, 8, 0),            # the northern crags
-    (60, 132, 8, 6, 0), (140, 66, 5, 4, 0), (24, 72, 6, 5, 0),
-]
-RIDGES = [
-    ([(196, 60), (190, 50), (196, 40)], 2.4),           # the descent's north wall
-    ([(196, 100), (190, 112), (198, 120)], 2.4),        # and its south wall
-]
 
-# ---- woods (impassable giant forest): (cx, cy, rx, ry, rot, phase)
+S = Shapes(W, H, 86)
+
+
+def _foot(x, y, heading, left, size=1.0):
+    """One footprint. (x, y) is the middle of the sole, heading is which way it was going."""
+    c, s = math.cos(math.radians(heading)), math.sin(math.radians(heading))
+    f = -1 if left else 1
+    at = lambda u, v: (x + (u * c - f * v * s) * size, y + (u * s + f * v * c) * size)         # noqa: E731
+    sole = S.poly([at(*p) for p in ((-17, -1), (-15.5, -5), (-11, -6.4), (-6, -5), (0, -4.4), (6, -6.6), (11, -7), (14, -4), (14.5, 1), (13, 5.5), (8, 7), (1, 5.4), (-6, 4.6), (-12, 5), (-16, 3))], 0.5, smooth=True, seed=2)
+    toes = [S.ell(*at(u, v), r * size, r * size * 0.86, heading, 0.2, seed=3 + i) for i, (u, v, r) in enumerate(((18.0, -5.0, 3.5), (19.6, 0.2, 2.6), (18.8, 4.2, 2.3), (16.8, 7.4, 2.0), (14.0, 9.8, 1.8)))]
+    return S.many([sole] + toes)
+
+
+#: the seven steps, east to west: (x, y, heading, left foot)
+STEPS = [(196, 64, 196, True), (184, 104, 172, False), (147, 62, 186, True), (138, 112, 190, False), (108, 86, 178, True), (62, 118, 186, False), (30, 84, 172, True)]
+PRINTS = [_foot(*st) for st in STEPS]
+#: the four in the west and the middle have filled up
+WET = [PRINTS[k].grow(-0.4) for k in (3, 5, 6)]
+_ROAD = S.many([S.stroke(p, w + 3.4) for p, w in ROADS.values()])
+POOLS = S.many(WET) - _ROAD
+TROD = S.many(PRINTS)
+
+# ---- rock: the range along the east (where the Rockies come down), crags across the north, outcrops in the forest
+RANGE = S.many([S.poly([(240, -20), (240, 66), (207, 70), (204, 52), (210, 40), (200, 24), (186, 14), (184, -20)], 2.4, seed=8), S.poly([(240, 94), (207, 92), (200, 108), (206, 122), (196, 134), (200, 150), (190, 180), (240, 180)], 2.4, seed=9),
+                S.poly([(40, -20), (44, 10), (56, 20), (70, 30), (80, 22), (92, 16), (94, -20)], 2.2, seed=10), S.poly([(138, -20), (140, 10), (150, 22), (160, 16), (164, -20)], 2.0, seed=11)])
+MESAS = [(66, 138, 7, 5, 0), (12, 66, 5, 6, 0)]
+RIDGES = []
+#: the giant forest, in stands with room between, and none of it standing in a footprint
 WOODS = [
-    (30, 130, 12, 10, 0, 1.0), (60, 108, 9, 8, 0, 2.0), (140, 120, 9, 8, 0, 0.6), (196, 152, 10, 6, 0, 1.4),
-    (88, 36, 10, 8, 0, 0.4), (136, 38, 8, 9, 0, 2.2), (10, 40, 10, 12, 0, 1.1), (100, 66, 6, 6, 0, 2.6),
-    (186, 66, 7, 5, 0, 0.9), (150, 152, 9, 5, 0, 1.7), (20, 90, 8, 6, 0, 0.3),
+    (28, 122, 9, 8, 0, 1.0), (84, 100, 7, 6, 0, 2.0), (160, 124, 6, 9, 0, 0.6), (146, 150, 9, 5, 0, 1.7), (92, 40, 9, 9, 0, 0.4), (138, 34, 7, 8, 0, 2.2), (10, 40, 10, 12, 0, 1.1),
+    (118, 62, 6, 8, 0, 2.6), (176, 76, 6, 6, 0, 0.9), (52, 84, 6, 8, 0, 0.3), (118, 136, 6, 6, 0, 1.4), (62, 48, 5, 8, 0, 2.9), (196, 116, 5, 6, 0, 0.2),
 ]
 BELTS = [
     ([(0, 156), (60, 157), (120, 155), (180, 157), (220, 156)], 5.0),     # the south rim
@@ -119,12 +144,14 @@ GAPS = [
     ("ell", 84, 66, 8, 6), ("ell", 112, 42, 9, 7), ("ell", 174, 40, 9, 7), ("ell", 40, 56, 9, 7),
 ]
 
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"west": 5, "south": 5, "north": 4}, rock_rim={"east": 8}, gaps=GAPS, fords=FORDS,
-              thicket=(0.70, 10.0, 2.3))
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+                rim={"west": 5, "south": 5, "north": 4}, rock_rim={"east": 4}, gaps=GAPS, fords=FORDS, thicket=(0.70, 10.0, 2.3), rock=RANGE, water=POOLS, water_deep=1.8, clear=TROD.grow(3.5))
+dress_module(globals(), SPEC, sunk=[(TROD, 4.2), (TROD.grow(2.6), -0.9)], rock_h=2.8,
+             ground=[("lip", ("feralas/ground/fe_dug_earth.png", 1.0), TROD.grow(2.8), 1.35, 1.6), ("sole", ("feralas/ground/fe_river_mud.png", 0.95), TROD, 2.0, 0.8)])
 
 #: the open-world people (the quest pass, docs/feralas_quest_plan.md): Mojache's lookout at the foot of the descent
+
 NPC_POSITIONS = {"fe_scout_wapi": (200, 86)}
 
 
@@ -176,6 +203,7 @@ def build_layout():
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
+    thin(L, TROD.grow(1.0), tall=9)                      # nothing's standing in them
     E.scatter_trees(L, TREES, seed=4401, spacing=5.6, grove_keep=0.5)          # Kyle, 19 Nov 2026: "Keep in mind the number of collisions (Trees) in feralas" (0.8 before: a quarter fewer groves)
     sprinkle(L)
     E.seal_unreachable(L, START)
