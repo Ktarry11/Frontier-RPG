@@ -4,6 +4,11 @@ Hand-built Western Mulgore (200x170), level 60: Mulgore Act 6, the West (docs/mu
 Classic western Mulgore's shape under the eclipse. You come in from the Bloodhoof Approach's west road on the east edge
 and the plain opens out west to the mountains.
 
+THE HERD'S RING (23 Dec 2026). The kodo died and didn't stop walking. They go round the middle of the Golden Plains, the
+same way, all day and all night, and they've worn a road eighteen inches deep in the first week and as deep as a man by
+now: a great trampled ring of red mud with banks on it. Nothing's trodden on the inside. That's the last gold grass in
+Mulgore, an island of it, and it's the colour the whole plain used to be.
+
     The East Road ........... the east edge (196,92): in from the Bloodhoof Approach.
     The Golden Plains ....... the open middle, red now, where the dead kodo herds walk.
     Wildmane Water Well ..... the south-west (44,132): the tauren camp that lived down the well. Sinaya's.
@@ -30,6 +35,7 @@ import os
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402
 
 BAKED_DIR = "assets/tiles/mulgore/baked_west"
@@ -73,18 +79,27 @@ FORDS = []
 LAKES = {}
 DEEP_SHRINK = {}
 
-MESAS = [
-    # Windfury Ridge's spires, the aeries stand between them
-    (128, 18, 5, 7, 0.3), (140, 14, 4, 6, 0), (160, 16, 6, 8, 0.2), (170, 30, 4, 5, 0.4), (122, 34, 3, 4, 0),
-    # the plain's outcrops
-    (100, 60, 5, 3, 0.4), (86, 132, 6, 4, 0), (178, 112, 5, 6, 0.2), (30, 104, 5, 4, 0.3), (110, 152, 6, 3, 0),
-    # the mountains' feet breaking the edges, so the plain isn't a box
-    (16, 36, 9, 12, 0.3), (18, 116, 8, 10, 0.2), (62, 164, 14, 6, 0.1), (146, 166, 16, 6, 0), (90, 6, 14, 6, 0.2),
-    (40, 8, 10, 5, 0.3), (192, 130, 6, 14, 0), (190, 50, 6, 12, 0.2),
-]
+S = Shapes(W, H, 61)
+#: the ring the dead herd has worn, and the island of gold grass nothing has trodden
+HERD = S.poly([(60, 92), (68, 70), (92, 57), (120, 54), (146, 62), (161, 82), (158, 106), (142, 120), (114, 127), (86, 124), (68, 112)], 1.0, smooth=True, seed=1)
+ISLAND = HERD.grow(-13.5)
+TRACK = HERD - ISLAND
+#: the banks: as high as a man where the turn is tight, and nothing at all where the herd spills out wide
+BANKS = ((HERD.grow(3.4) - HERD.grow(0.8)) & S.many([S.poly([(80, 40), (126, 40), (122, 70), (92, 70)], 2, seed=2), S.poly([(150, 50), (176, 62), (172, 84), (150, 80)], 2, seed=3),
+         S.poly([(150, 104), (176, 100), (160, 126), (146, 124)], 2, seed=4), S.poly([(78, 116), (112, 118), (112, 140), (76, 136)], 2, seed=5), S.poly([(50, 88), (66, 92), (70, 110), (52, 112)], 2, seed=6)])) + \
+        ((ISLAND.grow(0.2) - ISLAND.grow(-2.4)) & S.many([S.poly([(76, 80), (90, 66), (96, 84), (84, 94)], 1.5, seed=7), S.poly([(112, 104), (146, 98), (140, 116), (112, 118)], 1.5, seed=8)]))
+#: Windfury Ridge: the wind's cut it into fins, and the harpies nest between them
+FINS = S.boats(104, 6, 188, 50, 13, 62, seed=9, size=(11, 21), thick=0.24, clear=lambda x, y, ln: np.hypot(x - 146, y - 36) < 8 + ln * 0.2 or abs(x - 150) < 5 and y > 34)
+HILLS = S.many([S.poly([(-20, -20), (112, -20), (106, 6), (92, 12), (80, 6), (66, 14), (48, 11), (36, 22), (24, 20), (30, 36), (20, 50), (24, 62), (12, 72), (-20, 72)], 2.4, seed=10),
+                S.poly([(-20, 84), (12, 85), (22, 92), (17, 104), (27, 112), (22, 126), (12, 134), (20, 150), (40, 153), (52, 162), (74, 158), (86, 164), (84, 200), (-20, 200)], 2.4, seed=11),
+                S.poly([(84, 200), (86, 166), (104, 160), (124, 163), (140, 156), (152, 162), (180, 160), (186, 148), (182, 128), (190, 116), (188, 101), (220, 100), (220, 200)], 2.2, seed=12),
+                S.poly([(220, 84), (189, 83), (184, 70), (191, 56), (182, 44), (190, 28), (176, 12), (150, 5), (128, 8), (110, -20), (220, -20)], 2.2, seed=13),
+                S.poly([(10, 72), (-20, 72), (-20, 86), (10, 86)], 0.6, seed=14),
+                S.ell(40, 104, 6, 4, 30, 1.4, seed=15), S.ell(100, 146, 8, 4, -12, 1.4, seed=16), S.ell(76, 34, 5, 7, 20, 1.2, seed=17)])
 RIDGES = []
 WOODS = []
 BELTS = []
+
 CLEARINGS = [(PLAINS[0], PLAINS[1], 14, 10), (WILDMANE[0], WILDMANE[1], 14, 10), (MINE_YARD[0], MINE_YARD[1], 12, 9),
              (BAELDUN[0], BAELDUN[1], 18, 18), (RIDGE[0], RIDGE[1] + 6, 12, 8), (CARAVAN[0], CARAVAN[1], 9, 6),
              (KODO_ROCK[0], KODO_ROCK[1], 9, 7), (EAST_DOOR[0] - 4, EAST_DOOR[1], 8, 6)]
@@ -125,7 +140,7 @@ def _pit_parts(gx, gy):
     return depth, wall, ramp
 
 
-class WestSpec(E.Spec):
+class WestSpec(ZoneSpec):
     """A pit's wall is rock; its floor and its ramp are ground."""
 
     def tile_kind(self, gx, gy):
@@ -136,9 +151,12 @@ class WestSpec(E.Spec):
         return kind
 
 
-SPEC = WestSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=None,
-                mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-                rim={}, rock_rim={"north": 9, "south": 8, "west": 11, "east": 6}, gaps=GAPS, fords=FORDS)
+SPEC = WestSpec(NAME, W, H, ROADS, clearings=CLEARINGS, gaps=GAPS, rock=HILLS + BANKS + FINS)
+dress_module(globals(), SPEC, sunk=[(TRACK, 1.7), (ISLAND, -0.5)], rock_h=2.8,
+             ground=[("mud", ("mulgore/ground/mu_red_hoof_mud.png", 1.0), TRACK.grow(-1.5), 1.35, 3.0), ("worn", ("mulgore/ground/mu_hoof_trail.png", 1.0), TRACK.grow(1.5), 1.05, 3.0),
+                     ("gold", ("mulgore/ground/mu_rot_gold_grass.png", 1.22, 1.05), ISLAND.grow(-0.5), 1.5, 3.0), ("scoured", ("mulgore/ground/na_mesa_clay.png", 0.8, 0.9), S.poly([(104, 0), (190, 0), (188, 54), (150, 60), (112, 48)], 4, seed=18), 0.9, 8.0)],
+             floor=[("capstone", ("mulgore/ground/mu_red_sandstone.png", 0.92), FINS)])
+_land = elevation                                                               # noqa: F821  (dress_module's)
 
 #: who stands out here (tools/build_mulgore_people.py MAPS["west"]): the Wildmane camp round the well until it walks
 #: home, and Gazzik's lookouts at the mine yard
@@ -160,14 +178,9 @@ def _smooth(a, b, x):
 
 
 def elevation(gx, gy):
-    """The plain at 0, the rock 3 high, Windfury Ridge a little up, and Bael'dun sunk PIT_DEPTH below the plain, so its
-    wall throws shade across its floor."""
-    gx = np.asarray(gx, float)
-    gy = np.asarray(gy, float)
-    rock = _smooth(-0.6, 2.2, SPEC.fields(gx, gy)["cliff"])
+    """The land's own shape, with Bael'dun sunk PIT_DEPTH below the plain, so its wall throws shade across its floor."""
     pit, _, _ = _pit_parts(gx, gy)
-    rise = 1.2 * np.exp(-(((gx - RIDGE[0]) / 30.0) ** 2 + ((gy - RIDGE[1]) / 18.0) ** 2))
-    return 3.0 * rock + rise - PIT_DEPTH * pit
+    return _land(gx, gy) - PIT_DEPTH * pit
 
 
 def satyr_field(P, wp):
@@ -341,6 +354,9 @@ def dress(L):
 
     # ---- the open plain: a few of the Quillboar Ground's set pieces, reused
     N("mu_fused_kodo", 100, 78, 4, solid="core", nudge=3)
+    for (n, x, y, h) in [("mu_kodo_regrowing", 72, 88, 4), ("mu_fused_kodo", 126, 62, 4), ("mu_kodo_regrowing", 152, 78, 4), ("mu_kodo_ribcage", 146, 110, 4), ("mu_kodo_regrowing", 118, 121, 4),
+                         ("mu_kodo_ribcage", 82, 70, 4), ("mu_kodo_skull", 98, 119, 3), ("mu_kodo_skull", 154, 98, 3)]:      # the ones that fell and were walked round
+        N(n, x, y, h, nudge=3)
     N("mu_handprint_marker", 160, 96, 4, solid="core", nudge=3)
     N("mu_sinew_bone_heap", 74, 140, 4, solid="core", nudge=3)
     N("mu_fused_column", 128, 62, 4, solid="core", nudge=3)
