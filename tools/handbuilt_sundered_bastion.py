@@ -37,7 +37,7 @@ from world.tilemap import Tilemap
 from tools.dungeon_builder import Builder
 from tools.handbuilt_lapidary import _path, _shape, _reach, _seal, _dress, _snap  # noqa: F401 (shared helpers)
 from tools import handbuilt_lapidary as _LP
-from tools.handbuilt_oubliette import _more_props
+from tools.handbuilt_lapidary import _more_props
 
 NAME = "The Sundered Bastion"
 KEEP = "The Sundered Bastion: The Keep"

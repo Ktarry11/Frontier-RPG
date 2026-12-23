@@ -127,6 +127,7 @@ PLANS = {
 }
 for _n, _p in PLANS.items():
     _p.update(region=REGION, baked=BAKED[_n], size=(180, 150), desc=DESC[_n], bits=[])
+PLANS[COMMAND]["pack"] = {"Ascendant Guard Corvo": [(154, 58, "Ascendant Guard Lysse")]}
 KIT = CaveKit("ascendant_spire", PLANS)
 BOSSES = KIT.BOSSES
 FLOOR = PLANS
@@ -139,7 +140,7 @@ def build_floor(name):
 def generate(name):
     zone = KIT.generate(name)
     if name == COMMAND:                                     # the Exarch's own guard: they fight as one
-        zone.boss_pack = {"Ascendant Guard Corvo": [(154, 58, "Ascendant Guard Lysse")]}
+        zone.boss_pack = {k: list(v) for k, v in PLANS[COMMAND]["pack"].items()}
     return zone
 
 

@@ -25,283 +25,110 @@ Every room is the shape of what it's for, and none of them is square except the 
 The halls loop (the Borings and the Grit Mill both reach the Brood Halls; the Swallowed Post and the Shed Hall both
 reach the Marrow), so a party can take the bosses in more than one order.
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: the heart of the island is one enormous crystal, it's the only
+light in the place, and there are bites out of it.
+
 HARD CONTRACTS (world/portal_manager.py)
   DOOR (80,149) <-> the Rootdark (108,12)
   FAST_EXIT (158,22) -> the Rootdark, past the Marrowmaw
 """
-import os
-from collections import deque
+import math
 
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Marrow Shaft"
 BAKED = "assets/tiles/caelora/baked_marrow_shaft"
 REGION = "The Rootdark"
 DOOR = (80, 149)
 FAST_EXIT = (158, 22)
-_DIRS = ("assets/tiles/caelora/props/", "assets/tiles/sky/props/", "assets/buildings/")
-_PROP_INDEX = {}
+SLUG = {NAME: "marrow_shaft"}
+DESC = {NAME: "The Gnawers' bore, chewed up from the Crystal Heart toward the island's marrow: egg halls, a mill for grinding crystal, a ward-post "
+              "they swallowed whole, and at the top the heart crystal itself with bites out of it."}
+EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.45},
+               light={"layer": "light_crystal_cave", "strength": 0.26, "breathe": 0.28},
+               particles={"sprites": ["p_mote_arcane"], "count": 5, "size": 0.4, "fall": -4, "wind": 0,
+                          "sway": 6, "spin": 0})
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
 
-SPEC = dict(
-    size=(160, 152), start=(80, 145),
-    rooms={
-        "The Gnawed Mouth":   ("lobes", [(80, 132, 18, 10), (70, 138, 8, 6), (90, 138, 8, 6)]),
-        "The Borings":        ("lobes", [(36, 112, 11, 9), (24, 96, 10, 8), (46, 94, 9, 8), (30, 80, 8, 6)]),
-        "The Grit Mill":      ("lobes", [(124, 106, 17, 14)]),
-        "The Brood Halls":    ("lobes", [(80, 80, 19, 11), (60, 70, 9, 7), (100, 70, 9, 7)]),
-        "The Swallowed Post": ("rect", 18, 34, 54, 60, 3),
-        "The Shed Hall":      ("lobes", [(130, 56, 12, 10), (142, 44, 6, 6)]),
-        "The Marrow":         ("lobes", [(94, 22, 24, 14), (80, 32, 10, 6)]),
-    },
-    passages=[([(80, 151), (80, 140)], 3),                    # in from the Crystal Heart
-              ([(66, 128), (46, 116)], 3),                    # the mouth to the Borings
-              ([(94, 128), (112, 116)], 3),                   # the mouth to the Grit Mill
-              ([(42, 88), (62, 76)], 2),                      # the Borings up to the Brood Halls
-              ([(114, 96), (100, 76)], 2),                    # the Grit Mill up to the Brood Halls
-              ([(56, 64), (50, 58)], 2),                      # the Brood Halls to the Swallowed Post
-              ([(104, 66), (122, 60)], 2),                    # the Brood Halls to the Shed Hall
-              ([(128, 92), (130, 66)], 2),                    # the Grit Mill up to the Shed Hall
-              ([(48, 36), (72, 30)], 2),                      # the Swallowed Post up to the Marrow
-              ([(124, 48), (112, 30)], 2),                    # the Shed Hall up to the Marrow
-              ([(118, 22), (158, 22)], 2),                    # past the Marrowmaw: the fast exit
-              # inside the rooms: the chambers of each joined properly, never just touching
-              ([(34, 106), (26, 98)], 2), ([(40, 106), (46, 96)], 2), ([(26, 90), (30, 82)], 2),
-              ([(46, 90), (34, 80)], 2),
-              ([(66, 74), (74, 78)], 2), ([(94, 74), (86, 78)], 2),
-              ([(86, 30), (90, 24)], 2), ([(136, 50), (140, 46)], 2),
-              ([(70, 136), (76, 132)], 2), ([(90, 136), (84, 132)], 2)],
-    cells=[(6, 116, 16, 126), (146, 108, 156, 118), (62, 98, 72, 106)],
-    cell_links=[([(16, 120), (26, 116)], 1), ([(136, 110), (148, 112)], 1), ([(67, 99), (76, 86)], 1)],
-    pillars=[(26, 40), (26, 52), (36, 40), (36, 52), (46, 40), (46, 52)],
-    bosses=[(26, 96, "Tunnelmaster Krrik"), (124, 104, "The Grindstone"), (80, 78, "Brood Matron Ssiv"),
-            (36, 46, "Warden-Captain Orrin Vale, Broodbound"), (96, 18, "The Marrowmaw")],
-    final="The Marrowmaw",
-    heroic_bosses=[(133, 52, "Elder Skrrath, Half-Moulted")],              # heroic only (tools/build_route_heroic_bosses.py)
-    doors=[DOOR, FAST_EXIT],
-    dressing=[("cs_gnawer_burrow", 72, 128, 3, False), ("cs_gnawed_crystal_boulder", 92, 134, 3, True),
-              ("cs_gnawer_burrow", 30, 106, 3, False), ("cs_gnawer_burrow", 50, 98, 3, False),
-              ("cs_gnawed_root", 22, 86, 4, True),
-              ("cs_crystal_dark", 116, 96, 3, True), ("cs_gnawed_crystal_boulder", 134, 116, 4, True),
-              ("cs_crystal_burst", 112, 112, 3, True),
-              ("ud_cocooned_shape", 70, 74, 3, True), ("ud_cocooned_shape", 90, 86, 3, True),
-              ("ud_cocooned_shape", 98, 72, 3, True), ("dw_bone_nest", 62, 70, 3, False),
-              ("cs_chained_gate", 50, 58, 4, False), ("ud_statue_armless", 22, 38, 5, True),
-              ("ud_arcane_brazier", 50, 38, 3, True), ("dh_weapon_rack", 22, 58, 3, True),
-              ("bone_pile", 136, 60, 3, False), ("dw_bone_heap", 126, 50, 3, False),
-              ("ud_crystal_spire", 84, 14, 6, True), ("ud_crystal_violet", 106, 12, 5, True),
-              ("cs_root_crystal", 110, 28, 5, True), ("ud_crystal_cyan", 76, 26, 4, True)],
-)
 
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+_CHEW = [("cs_gnawer_burrow", 4), ("cs_gnawed_crystal_boulder", 4), ("cs_gnawed_root", 5), ("ud_stalagmites", 5)]
+_EGGS = [("cs_mite_eggs", 4), ("dw_egg_sacs", 4), ("ud_cocooned_shape", 5), ("ud_fungal_shelf", 4)]
+PLANS = {
+    NAME: dict(
+        seed=1261, size=(160, 152), door=DOOR, start=(80, 145), more_doors=[FAST_EXIT],
+        rooms={"The Gnawed Mouth": room(lobes((80, 130, 26, 14), (60, 122, 13, 10), (102, 124, 13, 10)), "bored", edge=_CHEW), "The Borings": room(lobes((30, 106, 20, 13), (20, 88, 13, 12), (44, 88, 13, 11)), "chewed", edge=_CHEW), "The Grit Mill": room(lobes((130, 100, 24, 20)), "grit", edge=[("cs_spoil_pile", 5), ("cs_crystal_burst", 5), ("cs_gnawed_crystal_boulder", 5)]),
+               "The Brood Halls": room(lobes((80, 84, 26, 15), (58, 74, 13, 10), (103, 74, 13, 10)), "brood", edge=_EGGS), "The Swallowed Post": room(poly((8, 34), (20, 30), (46, 30), (56, 38), (56, 58), (46, 66), (20, 66), (8, 60)), "post", edge=[("dh_weapon_rack", 4), ("cs_torn_standard", 5), ("ud_masonry_rubble", 4)]), "_swallow": room(lobes((8, 48, 7, 9), (32, 66, 9, 6)), "bored", **_quiet),
+               "The Shed Hall": room(lobes((136, 58, 19, 13), (146, 46, 10, 9)), "shed", edge=[("dw_shed_skin", 5), ("cs_armour_pile", 5), ("dw_shed_skin", 6)]), "The Marrow": room(lobes((88, 26, 44, 21), (116, 22, 18, 15)), "bored", edge=[("ud_crystal_spire", 7), ("cs_crystal_burst", 5), ("ud_crystal_cyan", 5), ("ud_geode_open", 5)]),
+               "_grind": room(lobes((130, 98, 9, 7)), "drift", **_quiet), "_heart": room(lobes((84, 21, 27, 12)), "heart", **_quiet), "_b1": room(lobes((62, 28, 7, 6)), "bored", **_quiet), "_b2": room(lobes((78, 34, 8, 6)), "bored", **_quiet), "_b3": room(lobes((98, 32, 8, 6)), "bored", **_quiet), "_b4": room(lobes((111, 20, 6, 6)), "bored", **_quiet),
+               "_c1": room(lobes((10, 130, 7, 6)), "chewed", **_quiet), "_c2": room(lobes((148, 130, 8, 6)), "grit", **_quiet), "_c3": room(lobes((64, 106, 7, 4)), "brood", **_quiet)},
+        links=[([(56, 122), (40, 112)], 11, "bored"), ([(106, 122), (120, 112)], 11, "bored"), ([(48, 86), (62, 78)], 10, "chewed"), ([(118, 88), (106, 78)], 10, "grit"), ([(52, 70), (46, 62)], 10, "bored"), ([(110, 70), (124, 62)], 10, "brood"), ([(138, 84), (138, 68)], 10, "grit"), ([(52, 40), (62, 32)], 10, "bored"), ([(134, 50), (118, 32)], 10, "shed"), ([(128, 22), (158, 22)], 7, "bored"), ([(22, 114), (11, 128)], 6, "chewed"), ([(140, 116), (147, 128)], 6, "grit"), ([(70, 96), (65, 105)], 6, "brood")],
+        solid_floors=("heart", "drift"), glows=[("heart", (80, 150, 255), 7.0, .36), ("brood", (150, 220, 190), 1.4, .08)],
+        floors={"bored": (CG + "bored_rock", .74), "chewed": (CG + "chewed_crystal", .84), "grit": (CG + "crystal_dust", .82), "drift": (CG + "crystal_dust", 1.2), "brood": (UD + "fungal_mat", .84), "post": (CG + "cellar_flags", .80), "shed": (CG + "chitin_litter", .84), "heart": (CG + "sapphire_veins", 1.35)}, walls={"wall": (UD + "rock_wall", .62)}, cfg=dict(ao=0.44, lip_col=(0.60, 0.62, 0.74), deep_dark=0.40, foam_col=(150, 205, 255)),
+        bosses=[(28, 100, "Tunnelmaster Krrik"), (130, 110, "The Grindstone"), (80, 82, "Brood Matron Ssiv"), (32, 46, "Warden-Captain Orrin Vale, Broodbound"), (96, 40, "The Marrowmaw")], final="The Marrowmaw", heroic_bosses=[(144, 54, "Elder Skrrath, Half-Moulted")], chests=[(9, 131), (149, 131), (63, 107)],
+        dressing=[*_ring("cs_gnawed_crystal_boulder", 5, 130, 98, 13, 11, (200, 340)), ("dw_bone_nest", 80, 74, 8, "core"), *_ring("cs_mite_eggs", 4, 80, 84, 19, 11, (20, 60, 120, 160)), ("cs_chained_gate", 32, 34, 7, "core"), ("ud_statue_armless", 18, 38, 7, "core"), ("ud_statue_armless", 46, 38, 7, "core"), ("ud_arcane_brazier", 24, 54, 4, "core"), ("ud_arcane_brazier", 42, 54, 4, "core"), ("ud_cocooned_shape", 32, 58, 5, "core"),
+                  ("dw_shed_skin", 132, 54, 9, "core"), ("dw_shed_skin", 148, 44, 7, "core"), *[("ud_crystal_spire", x, y, h, "wall") for x, y, h in ((74, 18, 12), (88, 15, 13), (101, 20, 10), (66, 21, 8))], ("dw_tunnel_mouth", 18, 82, 7, "core"), ("dw_tunnel_mouth", 46, 82, 7, "core"), ("dw_tunnel_mouth", 20, 98, 6, "core")],
+        bits=[("bones_1", 1), ("ud_masonry_rubble", 2), ("cs_mite_eggs", 2)]),
+}
+PACKS = {
+    NAME: [
+            (26, [(65, 126, "Shaft Borer"), (69, 124, "Shaft Borer"), (63, 130, "Marrow Mite"), (67, 132, "Marrow Mite")]),
+            (26, [(95, 128, "Shaft Drone"), (99, 126, "Shaft Borer"), (97, 132, "Marrow Mite"), (93, 134, "Shaft Borer")]),
+            (26, [(44, 107, "Shaft Borer"), (46, 104, "Shaft Borer"), (40, 109, "Grit Hauler"), (38, 104, "Shaft Borer")]),
+            (27, [(42, 93, "Shaft Borer"), (46, 89, "Shaft Drone"), (40, 97, "Shaft Borer"), (48, 93, "Marrow Mite"), (44, 88, "Marrow Mite")]),
+            (27, [(17, 91, "Shaft Drone"), (15, 87, "Shaft Borer"), (21, 89, "Shaft Borer"), (19, 93, "Marrow Spitter")]),
+            (27, [(117, 103, "Grit Hauler"), (121, 105, "Grit Hauler"), (115, 100, "Chewed Shard"), (119, 100, "Chewed Shard")]),
+            (27, [(141, 107, "Grit Hauler"), (143, 102, "Chewed Shard"), (139, 110, "Shaft Drone"), (145, 105, "Chewed Shard")]),
+            (28, [(138, 90, "Grit Hauler"), (134, 88, "Marrow Spitter"), (142, 88, "Chewed Shard"), (140, 92, "Grit Hauler"), (136, 92, "Chewed Shard")]),
+            (28, [(62, 74, "Brood Nurse"), (58, 70, "Brood Nurse"), (56, 76, "Broodling"), (60, 78, "Broodling"), (54, 72, "Broodling")]),
+            (28, [(100, 74, "Brood Nurse"), (104, 71, "Brood Nurse"), (102, 76, "Broodling"), (106, 74, "Broodling")]),
+            (28, [(67, 93, "Marrow Spitter"), (71, 95, "Brood Nurse"), (65, 90, "Broodling"), (69, 90, "Broodling")]),
+            (29, [(96, 91, "Marrow Spitter"), (92, 93, "Brood Nurse"), (98, 88, "Broodling"), (94, 88, "Broodling"), (100, 90, "Crystal-Fed Hulk")]),
+            (29, [(19, 57, "Broodbound Warden"), (23, 57, "Shaft Drone"), (21, 59, "Marrow Spitter"), (17, 59, "Shaft Drone")]),
+            (29, [(45, 48, "Broodbound Warden"), (49, 46, "Broodbound Warden"), (43, 49, "Crystal-Fed Hulk"), (47, 49, "Marrow Mite")]),
+            (29, [(125, 59, "Crystal-Fed Hulk"), (128, 61, "Shaft Drone"), (132, 57, "Marrow Spitter"), (127, 63, "Shaft Drone")]),
+            (29, [(143, 47, "Crystal-Fed Hulk"), (147, 49, "Marrow Mite"), (145, 43, "Marrow Mite"), (149, 45, "Shaft Drone")]),
+            (30, [(70, 39, "Crystal-Fed Hulk"), (74, 41, "Marrow Spitter"), (68, 35, "Chewed Shard"), (76, 37, "Chewed Shard")]),
+            (30, [(116, 28, "Crystal-Fed Hulk"), (120, 25, "Marrow Spitter"), (112, 30, "Marrow Mite"), (118, 32, "Chewed Shard"), (114, 25, "Marrow Mite")]),
+    ],
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED, desc=DESC[_n], effects=EFFECTS, packs=PACKS[_n])
+KIT = CaveKit("marrow_shaft", PLANS)
+SKIPPED = KIT.E.SKIPPED
+SPEC = PLANS[NAME]
 BOSSES = {}
-#: props that found no floor (the content check fails on any)
-SKIPPED = []
 
 
-def _path(name):
-    for d in _DIRS:
-        if os.path.exists(f"{d}{name}.png"):
-            return f"{d}{name}.png"
-    if not _PROP_INDEX:
-        import glob
-        for p in glob.glob("assets/tiles/*/props/*.png"):
-            _PROP_INDEX.setdefault(os.path.basename(p)[:-4], p)
-    if name in _PROP_INDEX:
-        return _PROP_INDEX[name]
-    raise FileNotFoundError(name)
-
-
-def _shape(b, spec):
-    if spec[0] == "rect":
-        _k, x0, y0, x1, y1 = spec[:5]
-        b.rect(x0, y0, x1, y1, chamfer=(spec[5] if len(spec) > 5 else 0))
-    else:
-        b.lobes(spec[1])
-
-
-def _reach(zone, start):
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and 0 <= n[0] < zone.width and 0 <= n[1] < zone.height and zone.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    return seen
-
-
-def _seal(zone, start):
-    seen = _reach(zone, start)
-    for y in range(zone.height):
-        for x in range(zone.width):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-
-
-def _dress(b, spec):
-    z = b.zone
-    for (name, x, y, h, solid) in spec["dressing"]:
-        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-3, 4) for dx in range(-3, 4)
-                    if z.is_walkable(x + dx, y + dy)), default=None)
-        if spot is None:
-            SKIPPED.append((name, x, y))
-            continue
-        b.prop(_path(name), spot[1], spot[2], h, solid=solid, fraction=0.3)
-
-
-def build():
-    spec = SPEC
-    W, H = spec["size"]
-    zone = Tilemap(NAME, W, H, "A Gnawer bore climbing up through the rock from the Crystal Heart to the island's marrow: "
-                               "borings, a grit mill, brood halls, a ward-post the warren swallowed, and at the top the "
-                               "heart crystal itself, half eaten.")
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x, y) in spec["pillars"]:
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-    _seal(zone, spec["start"])
-    SKIPPED.clear()
-    _dress(b, spec)
-    _seal(zone, spec["start"])
-    fixed = []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    # heroic-only bosses (Kyle, 17 Dec 2026: "an extra boss or two in Dungeons" on heroic): they join the boss list
-    # only on a heroic run (world/zone_manager.heroic_boss_positions)
-    heroic = []
-    for (x, y, n) in spec.get("heroic_bosses", ()):
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "heroic boss standing in rock", n, x, y))
-        heroic.append((x, y, n))
-    zone.heroic_boss_positions = heroic
+def build(name=NAME):
+    zone, b = KIT.build(name)
     BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed + heroic})
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((NAME, "unreachable", missing))
-    zone.add_subzone(NAME, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        if r[0] == "rect":
-            zone.add_subzone(rname, r[1], r[2], r[3] - r[1] + 1, r[4] - r[2] + 1)
-        else:
-            lb = r[1]
-            x0 = min(cx - rx for (cx, cy, rx, ry) in lb)
-            y0 = min(cy - ry for (cx, cy, rx, ry) in lb)
-            x1 = max(cx + rx for (cx, cy, rx, ry) in lb)
-            y1 = max(cy + ry for (cx, cy, rx, ry) in lb)
-            zone.add_subzone(rname, x0, y0, x1 - x0 + 1, y1 - y0 + 1)
+    BOSSES.update({n: (x, y) for (x, y, n) in zone.boss_positions + zone.heroic_boss_positions})
     return zone, b
 
 
-def build_baked():
-    return build()[0], None
+def generate(name=NAME):
+    return KIT.generate(name)
 
 
 def trash():
-    """Packs of four and five (Kyle: dungeon trash comes in packs of 4-5), climbing 26 to 30."""
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    # the Gnawed Mouth
-    pack(26, (74, 130, "Shaft Borer"), (78, 128, "Shaft Borer"), (72, 134, "Marrow Mite"), (76, 136, "Marrow Mite"))
-    pack(26, (88, 130, "Shaft Drone"), (92, 128, "Shaft Borer"), (90, 134, "Marrow Mite"), (86, 136, "Shaft Borer"))
-    # the Borings
-    pack(26, (38, 114, "Shaft Borer"), (40, 110, "Shaft Borer"), (34, 116, "Grit Hauler"), (32, 110, "Shaft Borer"))
-    pack(27, (44, 96, "Shaft Borer"), (48, 92, "Shaft Drone"), (42, 100, "Shaft Borer"), (50, 96, "Marrow Mite"),
-         (46, 90, "Marrow Mite"))
-    pack(27, (30, 82, "Shaft Drone"), (28, 78, "Shaft Borer"), (34, 80, "Shaft Borer"), (32, 84, "Marrow Spitter"))
-    # the Grit Mill
-    pack(27, (114, 112, "Grit Hauler"), (118, 114, "Grit Hauler"), (112, 108, "Chewed Shard"), (116, 108, "Chewed Shard"))
-    pack(27, (134, 110, "Grit Hauler"), (136, 104, "Chewed Shard"), (132, 114, "Shaft Drone"), (138, 108, "Chewed Shard"))
-    pack(28, (124, 96, "Grit Hauler"), (120, 94, "Marrow Spitter"), (128, 94, "Chewed Shard"), (126, 98, "Grit Hauler"),
-         (122, 98, "Chewed Shard"))
-    # the Brood Halls
-    pack(28, (64, 72, "Brood Nurse"), (60, 68, "Brood Nurse"), (58, 74, "Broodling"), (62, 76, "Broodling"),
-         (56, 70, "Broodling"))
-    pack(28, (98, 72, "Brood Nurse"), (102, 68, "Brood Nurse"), (100, 74, "Broodling"), (104, 72, "Broodling"))
-    pack(28, (70, 86, "Marrow Spitter"), (74, 88, "Brood Nurse"), (68, 82, "Broodling"), (72, 82, "Broodling"))
-    pack(29, (90, 86, "Marrow Spitter"), (86, 88, "Brood Nurse"), (92, 82, "Broodling"), (88, 82, "Broodling"),
-         (94, 84, "Crystal-Fed Hulk"))
-    # the Swallowed Post
-    pack(29, (28, 56, "Broodbound Warden"), (32, 56, "Shaft Drone"), (30, 58, "Marrow Spitter"), (26, 58, "Shaft Drone"))
-    pack(29, (44, 56, "Broodbound Warden"), (48, 54, "Broodbound Warden"), (42, 58, "Crystal-Fed Hulk"),
-         (46, 58, "Marrow Mite"))
-    # the Shed Hall
-    pack(29, (126, 60, "Crystal-Fed Hulk"), (130, 62, "Shaft Drone"), (134, 58, "Marrow Spitter"),
-         (128, 64, "Shaft Drone"))
-    pack(29, (138, 46, "Crystal-Fed Hulk"), (142, 48, "Marrow Mite"), (140, 42, "Marrow Mite"), (144, 44, "Shaft Drone"))
-    # the Marrow
-    pack(30, (78, 32, "Crystal-Fed Hulk"), (82, 34, "Marrow Spitter"), (76, 28, "Chewed Shard"), (84, 30, "Chewed Shard"))
-    pack(30, (108, 30, "Crystal-Fed Hulk"), (112, 26, "Marrow Spitter"), (104, 32, "Marrow Mite"),
-         (110, 34, "Chewed Shard"), (106, 26, "Marrow Mite"))
-    return T
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in SPEC["packs"]]
 
 
 def trash_names():
     return {m for p in trash() for (_x, _y, m, _l) in p}
 
 
-def _snap(zone, spots, rad=8):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1) for dx in range(-rad, rad + 1)
-                    if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)),
-                   default=None)
-        if best is None:
-            raise AssertionError(("trash with no floor within reach", zone.name, m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
-
-
-EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.45},
-               light={"layer": "light_crystal_cave", "strength": 0.26, "breathe": 0.28},
-               particles={"sprites": ["p_mote_arcane"], "count": 5, "size": 0.4, "fall": -4, "wind": 0,
-                          "sway": 6, "spin": 0})
-
-
-def generate():
-    zone, _b = build()
-    from world.dungeon_packs import attach_packs
-    avoid = list(SPEC["doors"]) + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in trash()], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED)
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
 if __name__ == "__main__":
-    z, _b = build()
-    walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-    print(NAME, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions))
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])

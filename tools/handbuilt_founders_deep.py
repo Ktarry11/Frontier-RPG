@@ -29,193 +29,101 @@ Charter.
         5 Founder Casimir Ardenne            House Ardenne's founder, risen to keep the Charter where it lies
     then the fast exit, one way, up the apse's stair and back out onto the Founders' Isles
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: it's one great cross, and down the whole length of the nave every founder's
+statue stands guard over its own tomb. The tombs at the door end are open.
+
 HARD CONTRACTS (world/portal_manager.py)
   DOOR (76,129) <-> the Crownlands, the Ascendancy's dig on the Founders' Isles
   FAST_EXIT (76,0) -> the Crownlands, past Founder Casimir Ardenne
 """
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
-from tools.handbuilt_lapidary import _path, _shape, _reach, _seal, _dress, _snap  # noqa: F401 (shared helpers)
-from tools import handbuilt_lapidary as _LP
+import math
+
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Founders' Deep"
 BAKED = "assets/tiles/sky/baked_founders_deep"
 REGION = "The Crownlands"
 DOOR = (76, 129)
 FAST_EXIT = (76, 0)
+SLUG = {NAME: "founders_deep"}
+DESC = {NAME: "The burial church of Aurelion's founders, laid out as one great cross under the Founders' Isles. The Ascendancy's dig has broken in "
+              "through the foot of the nave, and past the crossing the founders are still in their tombs."}
+EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.42},
+               light={"layer": "light_crystal_cave", "strength": 0.18, "breathe": 0.2},
+               particles={"sprites": ["p_mote_holy", "p_dust_puff"], "count": 4, "size": 0.3, "fall": 1, "wind": 0,
+                          "sway": 4, "spin": 0})
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
 
-SPEC = dict(
-    size=(152, 130), start=(76, 124),
-    rooms={
-        "The Dig":              ("lobes", [(76, 116, 14, 8), (64, 110, 6, 5), (88, 112, 6, 5)]),
-        "The Nave":             ("rect", 66, 38, 86, 104, 0),
-        "The Transept":         ("rect", 22, 52, 130, 66, 0),
-        "The Herald's Chapel":  ("lobes", [(14, 59, 10, 10), (8, 50, 4, 4), (8, 68, 4, 4)]),
-        "The Bearers' Chapel":  ("rect", 130, 46, 148, 72, 4),
-        "The Vigil Chapel":     ("rect", 38, 80, 58, 98, 3),
-        "The Ossuary":          ("rect", 94, 80, 114, 98, 2),
-        "The Apse":             ("rect", 54, 6, 98, 36, 9),
-    },
-    passages=[([(76, 129), (76, 122)], 5),
-              ([(76, 108), (76, 103)], 6),                       # the dig breaks into the foot of the nave
-              ([(66, 90), (58, 90)], 4),                         # the nave into the vigil chapel
-              ([(86, 90), (94, 90)], 4),                         # the nave into the ossuary
-              ([(22, 59), (20, 59)], 6),                         # the transept into the herald's chapel
-              ([(76, 38), (76, 34)], 6),                         # the nave's head into the apse
-              ([(76, 8), (76, 0)], 4)],                          # past the founder: the fast exit
-    cells=[(2, 104, 12, 114), (138, 10, 148, 20), (116, 100, 126, 110)],
-    cell_links=[([(64, 110), (12, 109)], 2), ([(98, 20), (138, 15)], 2), ([(112, 98), (120, 101)], 2)],
-    #: the nave's columns and the apse's ring of founders' statues on plinths
-    pillars=([(x, y) for x in (68, 83) for y in range(42, 102, 8) if not 52 <= y <= 66]
-             + [(62, 14), (88, 14), (62, 28), (88, 28)]),
-    bosses=[(76, 80, "Excavation-Master Dorran Teague"), (12, 59, "The Bound Herald"),
-            (140, 59, "The Pallbearers"), (48, 89, "Lady Ermina Vael"), (76, 18, "Founder Casimir Ardenne")],
-    final="Founder Casimir Ardenne",
-    #: heroic only (Kyle, 17 Dec 2026: "an extra boss or two in Dungeons")
-    heroic_bosses=[(104, 89, "The Sexton")],
-    doors=[DOOR, FAST_EXIT],
-    #: (prop, x, y, height, solid)
-    dressing=[("az_dig_scaffold", 66, 114, 5, True), ("az_dig_cart", 86, 118, 3, True),
-              ("az_relic_crate", 70, 120, 3, True), ("ae_rubble", 82, 110, 3, False),
-              ("ae_soldier_tent", 62, 112, 4, True),
-              ("cs_magister_lens_statue", 72, 46, 6, True), ("cs_magister_lens_statue", 80, 70, 6, True),
-              ("ae_crystal_memorial", 30, 56, 4, True), ("ae_crystal_memorial", 120, 62, 4, True),
-              ("ae_crystal_memorial", 44, 62, 4, True), ("ae_crystal_memorial", 108, 56, 4, True),
-              ("cs_crystal_lantern", 10, 52, 3, True), ("cs_crystal_lantern", 10, 66, 3, True),
-              ("ae_crystal_stand", 136, 50, 3, True), ("ae_crystal_stand", 144, 68, 3, True),
-              ("cs_cut_crystal_lantern", 42, 84, 3, True), ("cs_cut_crystal_lantern", 54, 94, 3, True),
-              ("ae_crystal_memorial", 48, 84, 4, True),
-              ("di_rubble", 98, 84, 3, False), ("az_relic_crate", 110, 94, 3, True),
-              ("cs_quiet_lens_banner", 66, 10, 5, True), ("cs_quiet_lens_banner", 86, 10, 5, True),
-              ("ae_crystal_memorial", 76, 12, 6, True), ("cs_crystal_lantern", 58, 22, 3, True),
-              ("cs_crystal_lantern", 94, 22, 3, True)],
-)
 
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+#: the tombs down the nave, a statue at the head of each; the dig's got the ones at the door end open
+_TOMBS = [(y, x) for y in (44, 76, 92) for x in (63, 89)]
+PLANS = {
+    NAME: dict(
+        seed=1211, size=(152, 130), door=DOOR, start=(76, 125), more_doors=[FAST_EXIT],
+        rooms={"The Dig": room(lobes((76, 116, 24, 12), (56, 112, 12, 9), (98, 113, 12, 9)), "earth", edge=[("ae_rubble", 5), ("az_dig_cart", 4), ("az_relic_crate", 4), ("cs_salvaged_blocks", 5)]), "The Nave": room(rect(58, 32, 94, 106, 0), "stone", edge=[]), "The Transept": room(rect(18, 48, 134, 68, 0), "stone", edge=[]),
+               "The Herald's Chapel": room(poly((4, 48), (10, 42), (22, 42), (26, 50), (26, 66), (22, 74), (10, 74), (4, 68)), "marble", edge=[]), "The Bearers' Chapel": room(poly((130, 42), (142, 42), (149, 49), (149, 67), (142, 74), (130, 74), (124, 66), (124, 50)), "marble", edge=[]), "The Vigil Chapel": room(rect(26, 78, 50, 100, 4), "marble", edge=[]), "The Ossuary": room(rect(102, 78, 128, 100, 2), "earth", edge=[("dw_ossuary", 5), ("dw_ossuary", 5), ("uc_bone_heap", 3)]),
+               "The Apse": room(poly((62, 3), (90, 3), (102, 12), (106, 24), (100, 34), (90, 40), (62, 40), (52, 34), (46, 24), (50, 12)), "marble", edge=[]), "_run": room(rect(73, 30, 79, 100, 0), "carpet", **_quiet), "_run2": room(rect(24, 56, 128, 60, 0), "carpet", **_quiet), "_cross": room(poly((76, 49), (85, 58), (76, 67), (67, 58)), "gold", **_quiet), "_dais": room(lobes((76, 18, 14, 9)), "gold", **_quiet), "_hole": room(lobes((76, 104, 13, 6), (66, 100, 6, 4)), "earth", **_quiet),
+               "_c1": room(rect(6, 106, 17, 114, 2), "earth", **_quiet), "_c2": room(rect(130, 14, 142, 23, 2), "stone", **_quiet), "_c3": room(rect(126, 108, 137, 116, 2), "earth", **_quiet)},
+        links=[([(62, 89), (46, 89)], 8, "stone"), ([(90, 89), (106, 89)], 8, "stone"), ([(76, 8), (76, 0)], 7, "marble"), ([(48, 110), (12, 110)], 6, "earth"), ([(100, 20), (134, 18)], 5, "stone"), ([(118, 96), (131, 111)], 5, "earth")],
+        glows=[("gold", (255, 225, 160), 3.0, .16)],
+        floors={"stone": (CG + "vault_floor", .80), "marble": (CG + "silver_marble", .74), "earth": (DS + "grey_pebbles", .84), "carpet": (CG + "blue_slate", .92), "gold": (SK + "ae_palace_marble", .92)}, walls={"wall": (CG + "wall_marble_gold", .48)}, cfg=dict(ao=0.40, lip_col=(0.80, 0.74, 0.60), deep_dark=0.42),
+        bosses=[(76, 84, "Excavation-Master Dorran Teague"), (14, 58, "The Bound Herald"), (138, 58, "The Pallbearers"), (38, 90, "Lady Ermina Vael"), (76, 24, "Founder Casimir Ardenne")], final="Founder Casimir Ardenne", heroic_bosses=[(115, 90, "The Sexton")], chests=[(11, 111), (136, 19), (131, 113)],
+        dressing=[*[("sm_sarcophagus", x, y, 5, "core") for y, x in _TOMBS], *[("cs_guardian_statue", x, y - 4, 7, "core") for y, x in _TOMBS], ("dw_open_grave", 63, 101, 5, "core"), ("dw_open_grave", 90, 102, 5, "core"), ("az_dig_scaffold", 62, 112, 7, "core"), ("az_dig_scaffold", 92, 114, 7, "core"), ("ae_soldier_tent", 52, 113, 6, "core"), ("ae_soldier_tent", 102, 113, 6, "core"), ("cs_lift_pulley", 84, 108, 5, "core"),
+                  *_rows("cs_guardian_statue", 7, (34, 48, 104, 118), (51,)), *_rows("sm_sarcophagus", 5, (34, 48, 104, 118), (65,)), *_rows("ae_candelabra", 4, (62, 90), (52, 65)), ("kh_face_monolith", 8, 48, 7, "core"), ("ae_crystal_memorial", 14, 48, 6, "core"), *_rows("cs_banner_pole", 6, (8, 22), (68,)), ("sm_sarcophagus", 138, 50, 6, "core"), *_rows("ae_colossus", 8, (131, 145), (48, 68)),
+                  *_ring("dh_memorial_stone", 4, 38, 88, 9, 7, (200, 250, 290, 340)), ("ae_crystal_memorial", 38, 83, 5, "core"), ("dw_body_sacks", 122, 84, 4, "core"), ("ab_vault_door", 115, 81, 5, "core"), ("ae_crystal_tree", 76, 11, 10, "core"), *_ring("ae_winged_guardian", 8, 76, 21, 24, 14, (0, 40, 140, 180, 220, 320)), ("cs_glowing_book", 76, 17, 4, "core")]),
+}
+PACKS = {
+    NAME: [
+            (21, [(60, 117, "Ascendancy Digger"), (62, 116, "Ascendancy Digger"), (65, 117, "Ascendancy Archivist"), (61, 118, "Crypt Hound")]),
+            (21, [(91, 114, "Ascendancy Digger"), (95, 116, "Ascendancy Archivist"), (93, 120, "Crypt Hound"), (89, 122, "Ascendancy Digger")]),
+            (22, [(73, 95, "Founders' Guard"), (79, 95, "Founders' Guard"), (77, 91, "Restless Shade"), (75, 99, "Ascendancy Digger")]),
+            (22, [(72, 71, "Ascendancy Archivist"), (80, 71, "Ascendancy Digger"), (76, 69, "Crypt Hound"), (78, 75, "Crypt Hound"), (74, 75, "Ascendancy Digger")]),
+            (22, [(34, 57, "Founders' Guard"), (38, 60, "Restless Shade"), (32, 60, "Marble Sentinel"), (40, 55, "Restless Shade")]),
+            (23, [(52, 56, "Marble Sentinel"), (56, 59, "Founders' Guard"), (58, 54, "Restless Shade"), (50, 59, "Founders' Guard"), (54, 61, "Restless Shade")]),
+            (23, [(96, 57, "Marble Sentinel"), (100, 60, "Founders' Guard"), (102, 55, "Restless Shade"), (94, 60, "Restless Shade")]),
+            (23, [(114, 57, "Founders' Guard"), (118, 61, "Marble Sentinel"), (120, 55, "Restless Shade"), (112, 63, "Founders' Guard"), (116, 54, "Restless Shade")]),
+            (24, [(73, 42, "Founders' Guard"), (80, 42, "Marble Sentinel"), (76, 39, "Restless Shade"), (75, 44, "Ascendancy Archivist")]),
+            (25, [(72, 37, "Founders' Guard"), (80, 37, "Founders' Guard"), (73, 35, "Restless Shade"), (79, 35, "Restless Shade"), (76, 37, "Marble Sentinel")]),
+    ],
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED, desc=DESC[_n], effects=EFFECTS, packs=PACKS[_n])
+KIT = CaveKit("founders_deep", PLANS)
+SKIPPED = KIT.E.SKIPPED
+SPEC = PLANS[NAME]
 BOSSES = {}
-SKIPPED = []
 
 
-def build():
-    spec = SPEC
-    W, H = spec["size"]
-    zone = Tilemap(NAME, W, H, "The crypt under the Founders' Isles where Aurelion's great houses laid their founders: "
-                               "a long nave and a transept in a cross, a chapel at every arm, and the apse at its "
-                               "head where the Founders' Charter lies. The Ascendancy's dig broke into its foot.")
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x, y) in spec["pillars"]:
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-        for xx in (dx - 1, dx, dx + 1):
-            if 0 <= xx < W:
-                zone.collision_layer[dy][xx] = None
-    _seal(zone, spec["start"])
-    _LP.SKIPPED.clear()
-    _dress(b, spec)
-    SKIPPED[:] = list(_LP.SKIPPED)
-    _seal(zone, spec["start"])
-    fixed, heroic = [], []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    for (x, y, n) in spec["heroic_bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "heroic boss standing in rock", n, x, y))
-        heroic.append((x, y, n))
-    zone.heroic_boss_positions = heroic
+def build(name=NAME):
+    zone, b = KIT.build(name)
     BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed + heroic})
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((NAME, "unreachable", missing))
-    zone.add_subzone(NAME, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        if r[0] == "rect":
-            zone.add_subzone(rname, r[1], r[2], r[3] - r[1] + 1, r[4] - r[2] + 1)
-        else:
-            xs = [cx - rx for (cx, cy, rx, ry) in r[1]] + [cx + rx for (cx, cy, rx, ry) in r[1]]
-            ys = [cy - ry for (cx, cy, rx, ry) in r[1]] + [cy + ry for (cx, cy, rx, ry) in r[1]]
-            zone.add_subzone(rname, min(xs), min(ys), max(xs) - min(xs) + 1, max(ys) - min(ys) + 1)
+    BOSSES.update({n: (x, y) for (x, y, n) in zone.boss_positions + zone.heroic_boss_positions})
     return zone, b
 
 
-def build_baked():
-    return build()[0], None
+def generate(name=NAME):
+    return KIT.generate(name)
 
 
 def trash():
-    """Packs of four and five, climbing 21 to 25. The rule (Restless Dead) raises a fallen guardian or shade once unless
-    fire or holy finished it, so packs mix the founders' dead with the Ascendancy's living diggers."""
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    D, A, H = "Ascendancy Digger", "Ascendancy Archivist", "Crypt Hound"
-    G, S, M = "Founders' Guard", "Restless Shade", "Marble Sentinel"
-    # the Dig
-    pack(21, (70, 114, D), (74, 112, D), (80, 116, A), (72, 118, H))
-    pack(21, (84, 112, D), (88, 114, A), (86, 118, H), (82, 120, D))
-    # the Nave, south of the crossing
-    pack(22, (72, 98, G), (78, 98, G), (76, 94, S), (74, 102, D))
-    pack(22, (72, 88, A), (80, 88, D), (76, 86, H), (78, 92, H), (74, 92, D))
-    # the Transept
-    pack(22, (34, 58, G), (38, 62, S), (32, 62, M), (40, 56, S))
-    pack(23, (50, 58, M), (54, 62, G), (56, 56, S), (48, 62, G), (52, 64, S))
-    pack(23, (98, 58, M), (102, 62, G), (104, 56, S), (96, 62, S))
-    pack(23, (116, 58, G), (120, 62, M), (122, 56, S), (114, 64, G), (118, 54, S))
-    # the Nave, north of the crossing
-    pack(24, (72, 48, G), (80, 48, M), (76, 44, S), (74, 50, A))
-    # the Apse's approach
-    pack(25, (66, 30, G), (86, 30, G), (70, 26, S), (82, 26, S), (76, 32, M))
-    return T
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in SPEC["packs"]]
 
 
 def trash_names():
     return {m for p in trash() for (_x, _y, m, _l) in p}
 
 
-EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.42},
-               light={"layer": "light_crystal_cave", "strength": 0.18, "breathe": 0.2},
-               particles={"sprites": ["p_mote_holy", "p_dust_puff"], "count": 4, "size": 0.3, "fall": 1, "wind": 0,
-                          "sway": 4, "spin": 0})
-
-
-def generate():
-    zone, _b = build()
-    from world.dungeon_packs import attach_packs
-    avoid = list(SPEC["doors"]) + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in trash()], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED)
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
 if __name__ == "__main__":
-    z, _b = build()
-    walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-    print(NAME, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions), "| skipped", SKIPPED)
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])

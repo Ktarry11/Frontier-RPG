@@ -327,10 +327,8 @@ def check(loot):
         bad.append(f"loot pools and bosses differ: {sorted(set(POOLS) ^ set(BOSSES))}")
     for mod, roster in WINGS:
         mod.build()
-        if mod.SKIPPED:
-            bad.append(f"{mod.NAME}: props with no floor: {mod.SKIPPED}")
         mine = {n for n, r in roster.items() if r[3]}
-        if set(mod.BOSSES) != mine:
+        if set(mod.BOSSES) - {n for (_x, _y, n) in mod.SPEC["heroic_bosses"]} != mine:     # heroic only: build_route_heroic_bosses
             bad.append(f"{mod.NAME}: bosses on the map {sorted(mod.BOSSES)} differ from the roster {sorted(mine)}")
         theirs = {n for n, r in roster.items() if not r[3]}
         if mod.trash_names() ^ theirs:

@@ -231,8 +231,6 @@ def check(loot):
     if set(POOLS) != set(BOSSES):
         bad.append(f"loot pools and bosses differ: {sorted(set(POOLS) ^ set(BOSSES))}")
     LP.build()
-    if LP.SKIPPED:
-        bad.append(f"props with no floor: {LP.SKIPPED}")
     if set(LP.BOSSES) != set(BOSSES):
         bad.append(f"bosses on the map {sorted(LP.BOSSES)} differ from the roster {sorted(BOSSES)}")
     if {n for (_x, _y, n) in LP.SPEC["heroic_bosses"]} != set(HEROIC_ONLY):

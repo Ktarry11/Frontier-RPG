@@ -30,20 +30,23 @@ THE OUBLIETTE: THE FORGETTING (170x140, 54-56), the bottom of the shaft
         6 Lord-Keeper Aubrec Thrane         the council's keeper of the Oubliette, who decides who's forgotten
     then the fast exit, one way, back up to the Council Ring
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: every cell looks out on the drop, so everyone in here could see
+where they'd be sent. Downstairs you walk out into the one patch of light, under that same hole, on a hill of everything that was ever thrown in.
+
 HARD CONTRACTS (world/portal_manager.py)
   the Gaol's DOOR (85,0) <-> Aurelion (115,62), beside the Council Hall; the Gaol's STAIR_DOWN (0,114) <-> the
   Forgetting's STAIR_UP (0,22); the Forgetting's FAST_EXIT (169,26) -> Aurelion
 """
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
-from tools.handbuilt_lapidary import _path, _shape, _reach, _seal, _dress, _snap  # noqa: F401 (shared helpers)
-from tools import handbuilt_lapidary as _LP
+import math
+
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Oubliette"
 GAOL = NAME
 FORGETTING = "The Oubliette: The Forgetting"
 FLOORS = (GAOL, FORGETTING)
 REGION = "Aurelion"
+SLUG = {GAOL: "oubliette", FORGETTING: "oubliette_forgetting"}
 BAKED = {GAOL: "assets/tiles/sky/baked_oubliette", FORGETTING: "assets/tiles/sky/baked_oubliette_forgetting"}
 DESC = {
     GAOL: "The High Houses' gaol under the Council Ring: cells round the mouth of a shaft, and a study where the scholar "
@@ -57,246 +60,6 @@ DOOR = {GAOL: (85, 0)}
 STAIR_DOWN = {GAOL: (0, 114)}
 STAIR_UP = {FORGETTING: (0, 22)}
 FAST_EXIT = {FORGETTING: (169, 26)}
-
-#: the shaft's mouth on the Gaol: walled off, and baked as a drop
-PIT = (63, 47, 107, 79)
-
-
-def _comb(x_spine, y0, y1, left, right):
-    """A cell block: a spine corridor with a cell either side every ten tiles. Returns rooms as rects."""
-    out = {}
-    for i, y in enumerate(range(y0, y1, 10)):
-        if left:
-            out[f"cell_l{x_spine}_{i}"] = ("rect", x_spine - 11, y, x_spine - 3, y + 5)
-        if right:
-            out[f"cell_r{x_spine}_{i}"] = ("rect", x_spine + 3, y, x_spine + 11, y + 5)
-    return out
-
-
-FLOOR = {
-    GAOL: dict(
-        size=(170, 130), start=(85, 4), levels=(52, 54),
-        rooms={
-            "The Receiving Hall":  ("rect", 68, 3, 102, 22, 2),
-            "The Galleries":       ("rect", 53, 37, 117, 89, 3),
-            "The Quiet Cell":      ("rect", 8, 61, 22, 74, 2),
-            "The Breach":          ("lobes", [(156, 62, 10, 9), (162, 74, 6, 5), (150, 52, 5, 4)]),
-            "The Study":           ("rect", 64, 97, 106, 119, 2),
-            "The Chain Lift":      ("rect", 6, 104, 28, 123, 2),
-            **_comb(36, 34, 96, True, True),
-            **_comb(134, 38, 88, True, True),
-        },
-        passages=[([(85, 0), (85, 4)], 5),
-                  ([(85, 22), (85, 38)], 5),                    # down from the Receiving Hall to the Galleries
-                  ([(36, 32), (36, 98)], 4),                    # the West Block's spine
-                  ([(36, 50), (54, 50)], 4), ([(36, 78), (54, 78)], 4),
-                  ([(22, 67), (36, 67)], 3),                    # the Quiet Cell
-                  ([(134, 36), (134, 90)], 4),                  # the East Block's spine
-                  ([(116, 63), (134, 63)], 4),
-                  ([(134, 62), (148, 62)], 5),                  # through the blown wall
-                  ([(85, 88), (85, 98)], 5),                    # down to the Study
-                  ([(64, 113), (28, 113)], 4),                  # west to the Chain Lift
-                  ([(6, 114), (0, 114)], 4)],                   # the lift down
-        cells=[(150, 82, 158, 88), (108, 104, 116, 110), (40, 102, 48, 108)],
-        cell_links=[([(156, 78), (154, 82)], 2), ([(106, 107), (108, 107)], 2), ([(36, 98), (44, 102)], 2)],
-        pillars=[(74, 8), (94, 8), (74, 16), (94, 16), (72, 102), (96, 102), (72, 112), (96, 112)],
-        bosses=[(85, 13, "Head Turnkey Jory Crask"), (157, 63, "Breaker-Captain Isolf Marrak"),
-                (85, 108, "Proctor Aldine Sere")],
-        heroic_bosses=[(15, 67, "Lieutenant Kessa Marrak")],
-        doors=[DOOR[GAOL], STAIR_DOWN[GAOL]],
-        dressing=[("cs_notetaking_desk", 78, 18, 3, True), ("ab_officer_chair", 92, 18, 3, True),
-                  ("scholo_iron_cage", 70, 6, 3, True), ("scholo_iron_cage", 100, 6, 3, True),
-                  ("uc_cage_cell", 26, 36, 3, True), ("rf_shackle_frame", 44, 46, 3, True),
-                  ("dh_bedrolls", 26, 56, 2, False), ("na_shackle_stake", 44, 66, 3, True),
-                  ("uc_cage_cell", 26, 86, 3, True), ("dh_bedrolls", 44, 86, 2, False),
-                  ("na_iron_cage", 128, 40, 3, True), ("rf_shackle_frame", 140, 50, 3, True),
-                  ("dh_bedrolls", 128, 70, 2, False), ("ae_rubble", 146, 60, 3, False),
-                  ("di_rubble", 160, 56, 3, False), ("az_relic_crate", 164, 70, 3, True),
-                  ("ae_rubble", 152, 72, 3, False),
-                  ("cs_lab_bench", 70, 100, 3, True), ("cs_specimen_case", 100, 100, 4, True),
-                  ("scholo_specimen_jars", 68, 116, 3, True), ("cs_assay_table", 102, 116, 3, True),
-                  ("uc_jar_shelf", 78, 100, 3, True), ("ab_interrogation_chair", 92, 116, 3, True),
-                  ("cs_scholar_desk", 80, 116, 3, True),
-                  ("az_dig_cart", 12, 108, 3, True), ("az_relic_crate", 22, 120, 3, True),
-                  ("ab_cage", 14, 64, 3, True)],
-    ),
-    FORGETTING: dict(
-        size=(170, 140), start=(4, 22), levels=(54, 56),
-        rooms={
-            "The Landing":         ("lobes", [(10, 22, 9, 9), (16, 30, 5, 4)]),
-            "The Sorting":         ("rect", 26, 12, 86, 34, 2),
-            "The Pit Floor":       ("lobes", [(80, 68, 18, 12), (64, 78, 10, 7), (98, 80, 11, 8), (84, 54, 8, 5)]),
-            "The Gnawed Warren":   ("lobes", [(114, 94, 8, 6), (128, 102, 9, 7), (116, 112, 7, 6),
-                                              (140, 116, 12, 9), (132, 126, 6, 5)]),
-            "The Chamber of Silences": ("rect", 118, 10, 160, 44, 3),
-        },
-        passages=[([(0, 22), (4, 22)], 4),
-                  ([(18, 22), (26, 22)], 5),                    # into the Sorting
-                  ([(64, 34), (68, 48), (76, 60)], 5),          # down to the Pit Floor
-                  ([(104, 84), (114, 92)], 4),                  # into the warren
-                  ([(120, 96), (124, 106)], 3), ([(122, 108), (134, 112)], 3),   # the warren's braids
-                  ([(118, 116), (130, 122)], 3),
-                  ([(96, 70), (112, 60), (124, 48), (130, 44)], 5),  # back up north to the Chamber
-                  ([(160, 26), (169, 26)], 4)],                 # the fast exit
-        cells=[(38, 44, 46, 52), (138, 52, 146, 60), (40, 96, 48, 104)],
-        cell_links=[([(42, 34), (42, 44)], 2), ([(128, 46), (140, 56)], 2), ([(64, 82), (48, 100)], 2)],
-        pillars=[(36, 17), (36, 28), (50, 17), (50, 28), (64, 17), (64, 28), (78, 17), (78, 28),
-                 (126, 16), (152, 16), (126, 36), (152, 36)],
-        bosses=[(57, 23, "The Hollow Warden"), (141, 116, "The Bone-Sow"), (139, 26, "Lord-Keeper Aubrec Thrane")],
-        heroic_bosses=[],
-        doors=[STAIR_UP[FORGETTING], FAST_EXIT[FORGETTING]],
-        dressing=[("na_sorted_bones", 30, 14, 3, True), ("ab_lectern", 44, 32, 3, True),
-                  ("uc_cage_cell", 82, 14, 3, True), ("cs_notetaking_desk", 70, 32, 3, True),
-                  ("bones_2", 74, 64, 2, False), ("bone_pile", 86, 74, 3, False), ("bones_3", 62, 80, 2, False),
-                  ("uc_bone_heap", 100, 82, 3, True), ("bones_1", 90, 58, 2, False),
-                  ("cs_gnawer_burrow", 110, 98, 3, True), ("cs_gnawed_root", 132, 100, 4, True),
-                  ("cs_mite_eggs", 146, 122, 3, True), ("cs_gnawed_crystal_boulder", 118, 114, 3, True),
-                  ("bones_4", 136, 110, 2, False), ("cs_gnawer_burrow", 130, 128, 3, True),
-                  ("sm_lectern", 139, 14, 3, True), ("ab_officer_chair", 130, 30, 3, True),
-                  ("cs_scholar_desk", 148, 30, 3, True), ("scholo_iron_cage", 122, 40, 3, True),
-                  ("scholo_iron_cage", 156, 40, 3, True)],
-    ),
-}
-
-def _more_props():
-    """The shared prop lookup (tools/handbuilt_lapidary._path) only reads assets/tiles/*/props: this dungeon also uses
-    the cave props' bones, Ragefire's shackles and Scholomance's cages and jars."""
-    import glob
-    import os
-    for pat in ("assets/tiles/*/props/*.png", "assets/tiles/cave_props/*.png", "assets/tiles/dungeon_props/*.png",
-                "assets/tiles/plaguelands/dungeon_props/*.png"):
-        for f in glob.glob(pat):
-            _LP._PROP_INDEX.setdefault(os.path.basename(f)[:-4], f)
-
-
-#: every boss in the run, both floors (tools/build_oubliette_content.py checks it)
-BOSSES = {}
-SKIPPED = []
-
-
-def build_floor(name):
-    spec = FLOOR[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    if name == GAOL:                                   # the shaft's mouth: nobody walks on it
-        x0, y0, x1, y1 = PIT
-        for y in range(y0, y1 + 1):
-            for x in range(x0, x1 + 1):
-                zone.collision_layer[y][x] = "rock"
-    for (x, y) in spec["pillars"]:
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-        for xx in (dx - 1, dx, dx + 1):
-            if 0 <= xx < W:
-                zone.collision_layer[dy][xx] = None
-    _seal(zone, spec["start"])
-    _LP.SKIPPED.clear()
-    _more_props()
-    _dress(b, spec)
-    SKIPPED.extend((name,) + s for s in _LP.SKIPPED)
-    _seal(zone, spec["start"])
-    fixed, heroic = [], []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    for (x, y, n) in spec["heroic_bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "heroic boss standing in rock", n, x, y))
-        heroic.append((x, y, n))
-    zone.heroic_boss_positions = heroic
-    for (x, y, n) in fixed + heroic:
-        BOSSES[n] = (name, x, y)
-    zone.boss_position = fixed[-1][:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((name, "unreachable", missing))
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        if rname.startswith("cell_"):
-            continue
-        if r[0] == "rect":
-            _k, x0, y0, x1, y1 = r[:5]
-        else:
-            x0 = min(cx - rx for (cx, cy, rx, ry) in r[1])
-            x1 = max(cx + rx for (cx, cy, rx, ry) in r[1])
-            y0 = min(cy - ry for (cx, cy, rx, ry) in r[1])
-            y1 = max(cy + ry for (cx, cy, rx, ry) in r[1])
-        zone.add_subzone(rname, x0, y0, x1 - x0 + 1, y1 - y0 + 1)
-    if name == GAOL:
-        zone.add_subzone("The West Block", 22, 32, 30, 68)
-        zone.add_subzone("The East Block", 120, 36, 28, 56)
-    return zone, b
-
-
-def build_all():
-    BOSSES.clear()
-    SKIPPED.clear()
-    return {f: build_floor(f)[0] for f in FLOORS}
-
-
-def build_gaol_baked():
-    return build_floor(GAOL)[0], None
-
-
-def build_forgetting_baked():
-    return build_floor(FORGETTING)[0], None
-
-
-def trash(name):
-    """Packs of four and five. Up top: the gaolers holding what's left, the Ascendancy's breakers in the east block, the
-    loosed convicts and the Study's staff. Down below: what the Warden keeps, the forgotten, and the Gnawers."""
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    if name == GAOL:
-        TK, GL, CV = "Gaol Turnkey", "Council Gaoler", "Loosed Convict"
-        BR, LB = "Ascendancy Breaker", "Ascendancy Lockbreaker"
-        AT, SW = "Study Attendant", "Specimen Warden"
-        pack(52, (80, 28, TK), (90, 28, GL), (84, 32, TK), (88, 24, GL))
-        pack(52, (58, 44, GL), (62, 40, CV), (56, 50, CV), (64, 42, TK), (58, 56, CV))
-        pack(53, (36, 42, CV), (34, 48, GL), (38, 58, CV), (34, 62, CV))
-        pack(53, (112, 44, BR), (106, 40, LB), (114, 52, BR), (110, 40, LB))
-        pack(53, (134, 46, BR), (132, 56, LB), (136, 72, BR), (134, 80, CV), (130, 76, LB))
-        pack(54, (60, 84, AT), (70, 86, SW), (100, 84, AT), (110, 82, SW))
-        pack(54, (40, 112, AT), (48, 114, SW), (52, 112, AT), (34, 112, SW), (44, 110, AT))
-    else:
-        HT, SK = "Hollow Turnkey", "Silence-Keeper"
-        FG = "Forgotten Prisoner"
-        GN, BR = "Gnawer Bonegnasher", "Gnawer Brood-Runner"
-        pack(54, (30, 15, HT), (31, 30, FG), (29, 22, FG), (42, 23, HT))
-        pack(55, (80, 52, FG), (86, 52, FG), (84, 56, HT), (88, 56, SK))
-        pack(55, (72, 70, GN), (80, 66, BR), (88, 72, GN), (78, 76, BR), (94, 78, BR))
-        pack(55, (110, 92, GN), (118, 96, BR), (126, 100, GN), (120, 104, BR))
-        pack(56, (104, 66, SK), (112, 58, HT), (116, 54, SK), (108, 62, FG))
-        pack(56, (124, 18, SK), (154, 20, HT), (128, 40, SK), (150, 40, HT), (136, 36, SK))
-    return T
-
-
-def trash_names():
-    return {m for f in FLOORS for p in trash(f) for (_x, _y, m, _l) in p}
-
-
 EFFECTS = {
     GAOL: dict(shade={"layer": "shade_cave_vignette", "strength": 0.26},
                light={"layer": "light_crystal_cave", "strength": 0.12, "breathe": 0.2},
@@ -307,32 +70,106 @@ EFFECTS = {
                      particles={"sprites": ["p_dust_puff"], "count": 3, "size": 0.3, "fall": 2, "wind": 0,
                                 "sway": 3, "spin": 0}),
 }
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
+
+
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+_CELL = [("na_clothes_nest", 3), ("na_shackle_stake", 3)]
+_YS = (34, 47, 74, 87)
+#: the shaft, the same eight sides on both floors
+_HOLE = ((70, 42), (100, 42), (115, 54), (115, 71), (100, 83), (70, 83), (55, 71), (55, 54))
+PLANS = {
+    GAOL: dict(
+        seed=1552, size=(170, 130), door=DOOR[GAOL], start=(85, 5), more_doors=[STAIR_DOWN[GAOL]], levels=(52, 54),
+        rooms={"The Receiving Hall": room(rect(60, 3, 110, 19, 4), "hall", edge=[("cs_scroll_crate", 4), ("ab_plate_shelves", 5), ("ae_bench", 4), ("ae_candelabra", 4)]),
+               "The Galleries": room(poly((62, 27), (108, 27), (133, 46), (133, 79), (108, 97), (62, 97), (37, 79), (37, 46)), "flags", edge=[]),
+               "The Quiet Cell": room(poly((4, 56), (16, 56), (22, 61), (22, 71), (16, 76), (4, 76)), "slate", edge=[]), "The Breach": room(lobes((156, 62, 13, 12), (162, 78, 7, 8), (160, 48, 8, 7)), "rubble", edge=[("ae_rubble", 5), ("di_rubble", 4), ("cs_salvaged_blocks", 5)]),
+               "The Study": room(rect(58, 104, 114, 126, 4), "lab", edge=[("cs_specimen_case", 5), ("scholo_specimen_jars", 5), ("cs_scroll_crate", 4), ("sm_bookshelf", 6)]), "The Chain Lift": room(rect(4, 102, 32, 126, 4), "deck", edge=[("na_chain_heap", 3), ("az_relic_crate", 4), ("ae_deck_cargo", 5)]),
+               **{f"_w{i}": room(rect(18, y, 29, y + 8, 1), "slate", **_quiet) for i, y in enumerate(_YS)}, **{f"_e{i}": room(rect(141, y, 152, y + 8, 1), "slate", **_quiet) for i, y in enumerate((22, 34, 88, 101))},
+               "_c1": room(rect(124, 110, 135, 119, 2), "lab", **_quiet), "_c2": room(rect(40, 104, 50, 109, 1), "slate", **_quiet), "_c3": room(rect(156, 116, 166, 124, 2), "rubble", **_quiet), "_pit": room(poly(*_HOLE), "drop", **_quiet)},
+        links=[([(85, 16), (85, 30)], 11, "hall"), *[([(26, y + 4), (47, y + 4)], 6, "flags") for y in _YS], ([(20, 66), (42, 66)], 6, "slate"), ([(144, 27), (118, 42)], 6, "flags"), ([(144, 39), (124, 48)], 6, "flags"), ([(144, 92), (122, 80)], 6, "flags"), ([(144, 105), (114, 86)], 6, "flags"), ([(130, 62), (146, 62)], 11, "rubble"), ([(85, 94), (85, 108)], 11, "flags"), ([(60, 116), (30, 114)], 9, "flags"), ([(8, 114), (0, 114)], 7, "deck"), ([(112, 115), (126, 115)], 5, "lab"), ([(45, 113), (45, 107)], 5, "slate"), ([(162, 82), (161, 118)], 5, "rubble")],
+        solid_floors=("drop",), glows=[("rubble", (190, 215, 255), 2.0, .14)],
+        floors={"hall": (CG + "vault_floor", .84), "flags": (CG + "cellar_flags", .80), "slate": (CG + "blue_slate", .84), "lab": (CG + "lab_tile", .62), "rubble": (CG + "paving_cracked", .66), "deck": (CG + "crystal_decking", .78), "drop": (CG + "blue_slate", .07)},
+        walls={"wall": (CG + "wall_cellar", .54)}, cfg=dict(ao=0.44, lip_col=(0.62, 0.62, 0.68), deep_dark=0.40, foam_col=(36, 38, 48)),
+        bosses=[(85, 12, "Head Turnkey Jory Crask"), (155, 63, "Breaker-Captain Isolf Marrak"), (85, 118, "Proctor Aldine Sere")], heroic_bosses=[(13, 67, "Lieutenant Kessa Marrak")], final="Proctor Aldine Sere", chests=[(130, 114), (45, 106), (161, 120)],
+        dressing=[("cs_notetaking_desk", 76, 9, 5, "core"), ("ab_officer_chair", 94, 9, 4, "core"), ("na_tally_wall", 66, 9, 5, "core"), *_ring("cs_chain_anchor", 5, 85, 62, 36, 26, (22, 67, 112, 157, 202, 247, 292, 337)), *[("rf_prison_cage", x, y, 7, "wall") for x, y in ((72, 56), (98, 56), (85, 68), (68, 74), (103, 74))], ("ae_chain_hoist", 85, 91, 7, "core"), ("ae_chain_hoist", 46, 62, 7, "core"),
+                  *[(n, 22, y + 4, 3, "core") for n, y in zip(("na_clothes_nest", "na_shackle_stake", "uc_cage_cell", "na_clothes_nest"), _YS)], *[(n, 148, y + 4, 3, "core") for n, y in zip(("na_shackle_stake", "na_clothes_nest", "na_iron_cage", "na_clothes_nest"), (22, 34, 88, 101))], ("na_tally_wall", 13, 60, 6, "core"), ("na_clothes_nest", 8, 70, 3, "core"),
+                  ("ae_rubble", 141, 57, 5, "core"), ("ae_rubble", 142, 68, 4, "core"), ("ab_ore_cart", 160, 72, 4, "core"), ("ab_interrogation_chair", 85, 112, 5, "core"), ("cs_lab_bench", 72, 112, 5, "core"), ("cs_lab_bench", 98, 112, 5, "core"), ("cs_assay_table", 72, 120, 4, "core"), ("cs_scholar_desk", 98, 120, 4, "core"), ("uc_elevator", 16, 110, 9, "core"), ("na_cable_winch", 24, 119, 5, "core")]),
+    FORGETTING: dict(
+        seed=1553, size=(170, 140), door=STAIR_UP[FORGETTING], start=(5, 22), more_doors=[FAST_EXIT[FORGETTING]], levels=(54, 56),
+        rooms={"The Landing": room(lobes((12, 22, 12, 11), (18, 34, 8, 7)), "wet", edge=[("na_chain_heap", 3), ("cs_salvaged_blocks", 4)]), "The Sorting": room(rect(30, 6, 92, 34, 3), "slate", edge=[]),
+               "The Pit Floor": room(lobes((85, 72, 40, 27), (58, 82, 16, 13), (116, 82, 15, 12)), "rock", edge=[("bone_pile", 3), ("uc_bone_heap", 4), ("cs_heaved_slab", 5)]), "_lit": room(poly(*[(x, y + 10) for x, y in _HOLE]), "lit", **_quiet),
+               "The Gnawed Warren": room(lobes((126, 106, 16, 11), (146, 118, 18, 14), (120, 126, 15, 10)), "slime", edge=[("cs_gnawer_burrow", 4), ("cs_mite_eggs", 4), ("cs_gnawed_crystal_boulder", 4), ("cs_gnawed_root", 5)]), "The Chamber of Silences": room(rect(112, 6, 162, 46, 7), "vault", edge=[]),
+               "_c1": room(lobes((20, 56, 8, 6)), "wet", **_quiet), "_c2": room(rect(152, 58, 162, 66, 2), "vault", **_quiet), "_c3": room(lobes((36, 110, 9, 7)), "rock", **_quiet)},
+        links=[([(20, 22), (34, 22)], 9, "wet"), ([(62, 30), (68, 54)], 11, "slate"), ([(112, 88), (122, 104)], 10, "slime"), ([(108, 60), (124, 42)], 11, "rock"), ([(158, 26), (169, 26)], 7, "vault"), ([(19, 36), (20, 52)], 5, "wet"), ([(148, 44), (156, 60)], 5, "vault"), ([(52, 90), (40, 106)], 6, "rock")],
+        glows=[("lit", (190, 205, 245), 4.0, .22)],
+        floors={"wet": (CG + "wet_stone", .74), "slate": (CG + "blue_slate", .82), "rock": (CG + "fissured_rock", .54), "lit": (CG + "fissured_rock", .78), "slime": (CG + "gnawer_slime", .84), "vault": (CG + "vault_floor", .82)}, walls={"wall": (CG + "wall_cellar", .48)}, cfg=dict(ao=0.46, lip_col=(0.58, 0.58, 0.66), deep_dark=0.36),
+        bosses=[(60, 20, "The Hollow Warden"), (146, 118, "The Bone-Sow"), (137, 24, "Lord-Keeper Aubrec Thrane")], heroic_bosses=[], final="Lord-Keeper Aubrec Thrane", chests=[(19, 57), (157, 62), (35, 111)],
+        dressing=[*_rows("cs_trunk_stack", 4, (40, 48, 74, 82), (12, 28)), *_rows("na_sorted_bones", 3, (56, 66), (11,)), ("ab_lectern", 60, 28, 4, "core"), ("na_register_stone", 46, 20, 4, "core"),
+                  # the hill of everything that was thrown in
+                  ("cs_mismatched_chairs", 85, 70, 7, "core"), ("cs_overturned_cart", 95, 74, 6, "core"), ("cs_tarp_crates", 75, 74, 6, "core"), ("ae_belongings", 85, 79, 5, "core"), ("cs_trunk_stack", 92, 65, 5, "core"), ("cs_broken_lens", 77, 65, 5, "core"), ("ae_captain_chair", 100, 66, 4, "core"), ("dh_wrecked_skiff", 68, 67, 6, "core"), ("cs_washing_line", 102, 82, 5, "core"), ("dh_toppled_ranger", 66, 80, 6, "core"), ("cs_crystal_birdcage", 90, 85, 4, "core"), ("na_old_backpack", 79, 86, 3, "core"), ("sm_interrogation_chair", 110, 73, 4, "core"),
+                  *_rows("cs_scholar_statue", 7, (118, 128, 146, 156), (16, 36)), ("ab_command_seat", 137, 12, 7, "core"), ("sm_lectern", 137, 34, 4, "core"), ("dw_bone_nest", 146, 108, 7, "core"), ("dw_egg_sacs", 158, 122, 5, "core"), ("dw_egg_sacs", 134, 122, 5, "core")],
+        bits=[("bones_1", 1), ("bones_3", 1), ("bones_4", 1)]),
+}
+PACKS = {
+    GAOL: [
+            (52, [(83, 29, "Gaol Turnkey"), (87, 29, "Council Gaoler"), (84, 31, "Gaol Turnkey"), (86, 27, "Council Gaoler")]),
+            (52, [(57, 38, "Council Gaoler"), (60, 34, "Loosed Convict"), (55, 43, "Loosed Convict"), (62, 36, "Gaol Turnkey"), (57, 49, "Loosed Convict")]),
+            (53, [(45, 61, "Loosed Convict"), (44, 66, "Council Gaoler"), (47, 75, "Loosed Convict"), (44, 79, "Loosed Convict")]),
+            (53, [(113, 40, "Ascendancy Breaker"), (108, 36, "Ascendancy Lockbreaker"), (115, 47, "Ascendancy Breaker"), (112, 36, "Ascendancy Lockbreaker")]),
+            (53, [(125, 46, "Ascendancy Breaker"), (123, 55, "Ascendancy Lockbreaker"), (127, 69, "Ascendancy Breaker"), (125, 77, "Loosed Convict"), (121, 73, "Ascendancy Lockbreaker")]),
+            (54, [(87, 90, "Study Attendant"), (91, 91, "Specimen Warden"), (105, 90, "Study Attendant"), (109, 89, "Specimen Warden")]),
+            (54, [(42, 116, "Study Attendant"), (46, 117, "Specimen Warden"), (48, 116, "Study Attendant"), (40, 116, "Specimen Warden"), (44, 115, "Study Attendant")]),
+    ],
+    FORGETTING: [
+            (54, [(36, 17, "Hollow Turnkey"), (36, 23, "Forgotten Prisoner"), (35, 20, "Forgotten Prisoner"), (41, 20, "Hollow Turnkey")]),
+            (55, [(70, 52, "Forgotten Prisoner"), (75, 52, "Forgotten Prisoner"), (74, 56, "Hollow Turnkey"), (77, 56, "Silence-Keeper")]),
+            (55, [(55, 83, "Gnawer Bonegnasher"), (59, 81, "Gnawer Brood-Runner"), (63, 84, "Gnawer Bonegnasher"), (58, 86, "Gnawer Brood-Runner"), (65, 87, "Gnawer Brood-Runner")]),
+            (55, [(114, 99, "Gnawer Bonegnasher"), (118, 101, "Gnawer Brood-Runner"), (121, 103, "Gnawer Bonegnasher"), (119, 105, "Gnawer Brood-Runner")]),
+            (56, [(109, 65, "Silence-Keeper"), (113, 61, "Hollow Turnkey"), (115, 59, "Silence-Keeper"), (111, 63, "Forgotten Prisoner")]),
+            (56, [(131, 34, "Silence-Keeper"), (144, 35, "Hollow Turnkey"), (132, 44, "Silence-Keeper"), (142, 44, "Hollow Turnkey"), (136, 42, "Silence-Keeper")]),
+    ],
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED[_n], desc=DESC[_n], effects=EFFECTS[_n], packs=PACKS[_n])
+KIT = CaveKit("oubliette", PLANS)
+SKIPPED = KIT.E.SKIPPED
+FLOOR = PLANS
+BOSSES = {}
+
+def build_floor(name):
+    zone, b = KIT.build(name)
+    BOSSES.update({n: (name, x, y) for (x, y, n) in zone.boss_positions + zone.heroic_boss_positions})
+    return zone, b
+
+
+def build_all():
+    SKIPPED.clear()
+    return {f: build_floor(f)[0] for f in FLOORS}
 
 
 def generate_floor(name):
-    zone, _b = build_floor(name)
-    from world.dungeon_packs import attach_packs
-    spec = FLOOR[name]
-    avoid = list(spec["doors"]) + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in trash(name)], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS[name].items():
-        setattr(zone, k, dict(v))
-    return zone
+    return KIT.generate(name)
 
 
-def generate():
-    return {f: generate_floor(f) for f in FLOORS}
+def trash(name):
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
+
+
+def trash_names():
+    return {m for f in FLOORS for p in trash(f) for (_x, _y, m, _l) in p}
 
 
 if __name__ == "__main__":
-    zs = build_all()
-    for f, z in zs.items():
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(f, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions),
-              "| heroic", len(z.heroic_boss_positions))
-    print("skipped", SKIPPED)
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])

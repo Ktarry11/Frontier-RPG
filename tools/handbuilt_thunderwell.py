@@ -26,261 +26,116 @@ one. Straight traces at right angles between pads, every room a part:
 The traces loop (the intake, the press floor, the banks and the rail make one circuit; the rail, the gallery and the
 relay another), so a party can take the middle bosses in either order.
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: there's one live wire set into the floor. It starts by the
+prisoners' cages at the door, runs through every hall in the place, and it's going where you're going.
+
 HARD CONTRACTS (world/portal_manager.py)
   DOOR (0,112) <-> the Stormbelt (100,82), the Eye
   FAST_EXIT (149,40) -> the Stormbelt, past the Heart
 """
-import os
-from collections import deque
+import math
 
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Thunderwell"
 BAKED = "assets/tiles/sky/baked_thunderwell"
 REGION = "The Stormbelt"
 DOOR = (0, 112)
 FAST_EXIT = (149, 40)
-_DIRS = ("assets/tiles/caelora/props/", "assets/tiles/sky/props/", "assets/buildings/")
-_PROP_INDEX = {}
+SLUG = {NAME: "thunderwell"}
+DESC = {NAME: "The Kharad's storm-engine under the Eye, rewired by the Ascendancy. One live wire runs through the floor of every hall, past "
+              "the cages and the coils and along the charging rail, and it ends at the well where the storm comes down."}
+EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.42},
+               light={"layer": "light_crystal_cave", "strength": 0.30, "breathe": 0.40},
+               particles={"sprites": ["p_spark_lightning"], "count": 5, "size": 0.35, "fall": 0, "wind": 3,
+                          "sway": 8, "spin": 30})
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
 
-SPEC = dict(
-    size=(150, 130), start=(6, 112),
-    rooms={
-        "The Intake":              ("rect", 4, 100, 30, 124, 2),
-        "The Press Floor":         ("rect", 50, 100, 76, 122, 2),
-        "The Capacitor Banks":     ("rect", 96, 94, 140, 124, 0),
-        "The Charging Rail":       ("rect", 14, 60, 128, 70, 0),
-        "The Artificers' Gallery": ("rect", 6, 18, 40, 48, 3),
-        "The Relay":               ("rect", 58, 30, 78, 48, 0),
-        "The Well":                ("rect", 102, 24, 134, 56, 8),
-    },
-    #: the traces: straight, at right angles, three wide
-    passages=[([(0, 112), (7, 112)], 3),
-              ([(28, 112), (53, 112)], 3),                    # the intake to the press floor
-              ([(73, 110), (99, 110)], 3),                    # the press floor to the banks
-              ([(18, 103), (18, 67)], 3),                     # the intake up onto the rail
-              ([(120, 97), (120, 67)], 3),                    # the banks up onto the rail
-              ([(26, 63), (26, 45)], 3),                      # the rail up to the gallery
-              ([(68, 63), (68, 45)], 3),                      # the rail up to the relay
-              ([(37, 34), (61, 34)], 3),                      # the gallery across to the relay
-              ([(75, 40), (105, 40)], 3),                     # the relay across to the well
-              ([(131, 40), (149, 40)], 2)],                   # past the Heart: the fast exit
-    cells=[(36, 74, 44, 82), (84, 74, 92, 82), (82, 16, 92, 24)],
-    cell_links=[([(40, 68), (40, 76)], 1), ([(88, 68), (88, 76)], 1), ([(70, 32), (70, 20), (85, 20)], 1)],
-    #: the capacitor banks' coils, in rows; the rail's pylons; the relay's four posts
-    pillars=[(x, y) for x in range(102, 138, 8) for y in (100, 108, 116)]
-            + [(x, 64) for x in range(30, 124, 12)]
-            + [(62, 34), (74, 34), (62, 44), (74, 44)],
-    bosses=[(64, 110, "Press-Captain Orrel Dask"), (118, 112, "The Bottled Tempest"),
-            (22, 30, "Chief Artificer Maren Coyle"), (68, 39, "Stormwright Ilsabeth Quist"),
-            (118, 40, "The Thunderwell's Heart")],
-    final="The Thunderwell's Heart",
-    heroic_bosses=[(71, 65, "Railmaster Odo Pryce")],              # heroic only (tools/build_route_heroic_bosses.py)
-    doors=[DOOR, FAST_EXIT],
-    dressing=[("ae_crystal_crates", 10, 104, 3, True), ("ab_cage", 24, 120, 4, True), ("ab_cage", 10, 120, 4, True),
-              ("ae_storm_artillery", 26, 104, 6, True),
-              ("ab_cage", 54, 104, 4, True), ("ab_cage", 72, 104, 4, True), ("ab_ore_cart", 60, 120, 3, True),
-              ("ae_storm_collector", 98, 96, 6, True), ("ae_crystal_boiler", 136, 96, 6, True),
-              ("cs_crystal_haul_cart", 20, 66, 3, False), ("cs_crystal_haul_cart", 100, 66, 3, False),
-              ("ab_crystal_lathe", 12, 22, 4, True), ("ae_crystal_engine", 34, 22, 5, True),
-              ("ab_test_core", 10, 44, 4, True),
-              ("ae_engine_pylon", 60, 32, 5, True), ("ae_engine_pylon", 76, 32, 5, True),
-              ("kh_lightning_core", 118, 30, 8, True), ("sk_rune_circle_storm", 118, 46, 3, False),
-              ("ab_storm_pillar", 106, 28, 5, True), ("ab_storm_pillar", 130, 28, 5, True),
-              ("ab_storm_pillar", 106, 52, 5, True), ("ab_storm_pillar", 130, 52, 5, True)],
-)
 
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+_COIL = [("ae_engine_pylon", 6), ("cs_storm_rod", 5), ("kh_lantern", 5)]
+PLANS = {
+    NAME: dict(
+        seed=1301, size=(150, 130), door=DOOR, start=(6, 112), more_doors=[FAST_EXIT],
+        rooms={"The Intake": room(poly((3, 98), (34, 98), (42, 106), (42, 119), (34, 127), (3, 127)), "plates", edge=[("ae_supply_crates", 5), ("ab_standard", 5), ("ae_crystal_crates", 4), ("ab_rivet_bin", 3)]),
+               "The Press Floor": room(rect(52, 96, 88, 126, 4), "iron", edge=[("ab_chain_coil", 3), ("ab_standard", 5), ("ab_workbench", 4)]),
+               "The Capacitor Banks": room(rect(98, 88, 146, 127, 8), "iron", edge=_COIL), "The Charging Rail": room(rect(8, 56, 140, 76, 4), "plates", edge=_COIL),
+               "The Artificers' Gallery": room(poly((14, 8), (38, 8), (48, 18), (48, 36), (38, 46), (14, 46), (4, 36), (4, 18)), "bronze", edge=[("ab_workbench", 4), ("ae_gauge_panel", 5), ("ab_plate_shelves", 5), ("ab_limb_rack", 4), ("ae_gear_bank", 5)]),
+               "The Relay": room(poly((60, 22), (78, 22), (88, 32), (88, 42), (78, 50), (60, 50), (52, 42), (52, 32)), "bronze", edge=_COIL), "The Well": room(poly((108, 8), (130, 8), (144, 20), (144, 42), (130, 52), (108, 52), (96, 42), (96, 20)), "kharad", edge=[("kh_obelisk", 6), ("kh_lantern", 5), ("kh_ancestor_statue", 7), ("kh_urn", 3)]),
+               "_c1": room(rect(36, 82, 46, 90, 2), "iron", **_quiet), "_c2": room(rect(90, 80, 99, 85, 1), "iron", **_quiet), "_c3": room(rect(80, 6, 91, 14, 2), "kharad", **_quiet),
+               "_rail": room(rect(12, 60, 136, 65, 0), "rail", **_quiet),
+               "_pit": room(poly((114, 19), (125, 19), (132, 26), (132, 33), (125, 39), (114, 39), (107, 33), (107, 26)), "storm", **_quiet),
+               **{f"_vat{x}_{y}": room(rect(x, y, x + 6, y + 6, 2), "charge", **_quiet) for x in (107, 119, 131) for y in (97, 111)},
+               # the wire, from the cages to the well: four wide, set in the floor
+               **{f"_wire{i}": room(rect(*r, 0), "live", **_quiet) for i, r in enumerate([(12, 111, 101, 114), (101, 105, 104, 114), (104, 105, 126, 108), (126, 69, 129, 108), (28, 69, 129, 72), (28, 27, 31, 72), (31, 34, 103, 37), (100, 28, 107, 37)])}},
+        links=[([(40, 112), (54, 112)], 9, "plates"), ([(86, 110), (100, 110)], 9, "iron"), ([(18, 100), (18, 74)], 9, "plates"), ([(128, 92), (128, 74)], 9, "iron"), ([(29, 58), (29, 44)], 9, "bronze"), ([(70, 58), (70, 48)], 9, "bronze"), ([(46, 34), (54, 34)], 9, "bronze"), ([(86, 35), (98, 35)], 9, "kharad"), ([(140, 34), (149, 40)], 7, "kharad"), ([(41, 74), (41, 84)], 5, "iron"), ([(94, 74), (94, 82)], 5, "iron"), ([(72, 24), (82, 11)], 5, "kharad")],
+        solid_floors=("storm", "charge"), glows=[("live", (110, 180, 255), 2.2, .24), ("storm", (100, 150, 255), 4.0, .32), ("charge", (90, 220, 255), 2.2, .34)],
+        floors={"plates": (SK + "ae_engine_plates", .92), "iron": (SK + "ab_iron_plates", 1.0), "bronze": (SK + "ae_hot_metal", .96), "kharad": (SK + "ae_grand_paving", .66), "rail": (SK + "ab_rail_floor", .86), "live": (SK + "ae_rune_floor", .68), "storm": (SK + "ae_gravity_well", 1.15), "charge": (SK + "ae_coolant", .90)},
+        walls={"wall": (SK + "ab_wall_foundry_pipes", .56)}, cfg=dict(ao=0.40, lip_col=(0.72, 0.62, 0.44), deep_dark=0.42, foam_col=(180, 220, 255)),
+        bosses=[(70, 106, "Press-Captain Orrel Dask"), (116, 107, "The Bottled Tempest"), (24, 22, "Chief Artificer Maren Coyle"), (70, 42, "Stormwright Ilsabeth Quist"), (120, 45, "The Thunderwell's Heart")], final="The Thunderwell's Heart",
+        heroic_bosses=[(74, 68, "Railmaster Odo Pryce")], chests=[(41, 87), (95, 83), (86, 9)],
+        dressing=[*_rows("ab_cage", 5, (8, 16), (104, 121)), *_rows("ab_cage", 5, (58, 82), (102, 110, 118)), ("ab_interrogation_chair", 70, 99, 4, "core"), ("ae_storm_artillery", 34, 104, 7, "core"), ("ae_storm_collector", 122, 93, 8, "core"), ("ae_crystal_boiler", 140, 106, 7, "core"),
+                  *_rows("cs_crystal_haul_cart", 4, (22, 52, 104), (62,), False), *_rows("ab_gantry_pillar", 8, (44, 84, 122), (59,)), ("ae_crystal_engine", 24, 13, 8, "core"), ("ab_assembly_cradle", 14, 16, 5, "core"), ("ab_assembly_cradle", 36, 16, 5, "core"), ("ab_test_core", 14, 38, 5, "core"), ("ae_engine_bench", 40, 34, 5, "core"),
+                  ("ae_heart_engine", 70, 27, 7, "core"), ("kh_lightning_core", 120, 14, 10, "core"), *_ring("ab_storm_pillar", 7, 120, 30, 19, 15, (35, 145, 215, 325)), ("kh_face_monolith", 104, 46, 6, "core"), ("kh_face_monolith", 137, 46, 6, "core")],
+        bits=[]),
+}
+PACKS = {
+    NAME: [
+            (30, [(23, 105, "Press-Ganger"), (27, 103, "Press-Ganger"), (25, 108, "Ascendancy Artificer"), (21, 108, "Press-Ganger")]),
+            (30, [(31, 120, "Press-Ganger"), (35, 116, "Press-Ganger"), (33, 124, "Loose Spark"), (29, 124, "Loose Spark")]),
+            (31, [(61, 113, "Press-Ganger"), (65, 111, "Press-Ganger"), (63, 118, "Ascendancy Artificer"), (59, 118, "Loose Spark")]),
+            (31, [(77, 119, "Press-Ganger"), (79, 116, "Storm Construct"), (75, 123, "Loose Spark"), (81, 123, "Loose Spark")]),
+            (32, [(103, 99, "Charged Elemental"), (107, 99, "Loose Spark"), (101, 107, "Loose Spark"), (105, 107, "Storm Construct")]),
+            (32, [(137, 114, "Charged Elemental"), (133, 114, "Storm Construct"), (139, 122, "Loose Spark"), (135, 122, "Loose Spark"), (141, 118, "Loose Spark")]),
+            (32, [(115, 122, "Storm Construct"), (117, 122, "Charged Elemental"), (113, 122, "Loose Spark"), (119, 122, "Loose Spark")]),
+            (32, [(41, 68, "Storm Construct"), (45, 68, "Ascendancy Artificer"), (43, 64, "Press-Ganger"), (47, 64, "Press-Ganger")]),
+            (33, [(60, 74, "Charged Elemental"), (64, 74, "Storm Construct"), (62, 71, "Loose Spark"), (66, 71, "Loose Spark"), (58, 71, "Loose Spark")]),
+            (33, [(91, 70, "Storm Construct"), (95, 70, "Ascendancy Artificer"), (93, 66, "Press-Ganger"), (97, 66, "Press-Ganger")]),
+            (33, [(111, 72, "Charged Elemental"), (115, 72, "Storm Construct"), (113, 68, "Loose Spark"), (117, 68, "Loose Spark")]),
+            (33, [(15, 28, "Ascendancy Artificer"), (19, 28, "Ascendancy Artificer"), (17, 32, "Storm Construct"), (13, 32, "Loose Spark")]),
+            (33, [(37, 25, "Ascendancy Artificer"), (41, 23, "Storm Construct"), (39, 28, "Press-Ganger"), (35, 28, "Press-Ganger")]),
+            (34, [(60, 38, "Ascendancy Artificer"), (64, 38, "Storm Construct"), (58, 26, "Charged Elemental"), (66, 26, "Loose Spark")]),
+            (34, [(101, 39, "Charged Elemental"), (103, 45, "Storm Construct"), (101, 34, "Loose Spark"), (105, 34, "Loose Spark"), (105, 48, "Loose Spark")]),
+            (34, [(137, 39, "Charged Elemental"), (136, 45, "Storm Construct"), (137, 34, "Loose Spark"), (134, 34, "Loose Spark")]),
+    ],
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED, desc=DESC[_n], effects=EFFECTS, packs=PACKS[_n])
+KIT = CaveKit("thunderwell", PLANS)
+SKIPPED = KIT.E.SKIPPED
+SPEC = PLANS[NAME]
 BOSSES = {}
-#: props that found no floor (the content check fails on any)
-SKIPPED = []
 
 
-def _path(name):
-    for d in _DIRS:
-        if os.path.exists(f"{d}{name}.png"):
-            return f"{d}{name}.png"
-    if not _PROP_INDEX:
-        import glob
-        for p in glob.glob("assets/tiles/*/props/*.png"):
-            _PROP_INDEX.setdefault(os.path.basename(p)[:-4], p)
-    if name in _PROP_INDEX:
-        return _PROP_INDEX[name]
-    raise FileNotFoundError(name)
-
-
-def _shape(b, spec):
-    _k, x0, y0, x1, y1 = spec[:5]
-    b.rect(x0, y0, x1, y1, chamfer=(spec[5] if len(spec) > 5 else 0))
-
-
-def _reach(zone, start):
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and 0 <= n[0] < zone.width and 0 <= n[1] < zone.height and zone.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    return seen
-
-
-def _seal(zone, start):
-    seen = _reach(zone, start)
-    for y in range(zone.height):
-        for x in range(zone.width):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-
-
-def _dress(b, spec):
-    z = b.zone
-    for (name, x, y, h, solid) in spec["dressing"]:
-        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-3, 4) for dx in range(-3, 4)
-                    if z.is_walkable(x + dx, y + dy)), default=None)
-        if spot is None:
-            SKIPPED.append((name, x, y))
-            continue
-        b.prop(_path(name), spot[1], spot[2], h, solid=solid, fraction=0.3)
-
-
-def build():
-    spec = SPEC
-    W, H = spec["size"]
-    zone = Tilemap(NAME, W, H, "The Kharad's storm-engine under the Eye, rewired by the Ascendancy: straight traces at "
-                               "right angles between its rooms, banks of coils holding the charge, a long rail where "
-                               "crystal rides under the lightning, and the well at the end where the storm comes down.")
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x, y) in spec["pillars"]:
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-    _seal(zone, spec["start"])
-    SKIPPED.clear()
-    _dress(b, spec)
-    _seal(zone, spec["start"])
-    fixed = []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    # heroic-only bosses (Kyle, 17 Dec 2026: "an extra boss or two in Dungeons" on heroic): they join the boss list
-    # only on a heroic run (world/zone_manager.heroic_boss_positions)
-    heroic = []
-    for (x, y, n) in spec.get("heroic_bosses", ()):
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "heroic boss standing in rock", n, x, y))
-        heroic.append((x, y, n))
-    zone.heroic_boss_positions = heroic
+def build(name=NAME):
+    zone, b = KIT.build(name)
     BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed + heroic})
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((NAME, "unreachable", missing))
-    zone.add_subzone(NAME, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        zone.add_subzone(rname, r[1], r[2], r[3] - r[1] + 1, r[4] - r[2] + 1)
+    BOSSES.update({n: (x, y) for (x, y, n) in zone.boss_positions + zone.heroic_boss_positions})
     return zone, b
 
 
-def build_baked():
-    return build()[0], None
+def generate(name=NAME):
+    return KIT.generate(name)
 
 
 def trash():
-    """Packs of four and five (Kyle: dungeon trash comes in packs of 4-5), climbing 30 to 34."""
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    G, A, C, S, E_ = "Press-Ganger", "Ascendancy Artificer", "Storm Construct", "Loose Spark", "Charged Elemental"
-    # the Intake
-    pack(30, (12, 108, G), (16, 106, G), (14, 112, A), (10, 112, G))
-    pack(30, (22, 116, G), (26, 112, G), (24, 120, S), (20, 120, S))
-    # the Press Floor
-    pack(31, (56, 106, G), (60, 104, G), (58, 112, A), (54, 112, S))
-    pack(31, (70, 116, G), (72, 112, C), (68, 120, S), (74, 120, S))
-    # the Capacitor Banks
-    pack(32, (106, 104, E_), (110, 104, S), (104, 112, S), (108, 112, C))
-    pack(32, (130, 104, E_), (126, 104, C), (132, 112, S), (128, 112, S), (134, 108, S))
-    pack(32, (112, 120, C), (116, 120, E_), (108, 120, S), (120, 120, S))
-    # the Charging Rail
-    pack(32, (36, 66, C), (40, 66, A), (38, 62, G), (42, 62, G))
-    pack(33, (60, 66, E_), (64, 66, C), (62, 62, S), (66, 62, S), (58, 62, S))
-    pack(33, (88, 66, C), (92, 66, A), (90, 62, G), (94, 62, G))
-    pack(33, (110, 66, E_), (114, 66, C), (112, 62, S), (116, 62, S))
-    # the Artificers' Gallery
-    pack(33, (14, 40, A), (18, 40, A), (16, 44, C), (12, 44, S))
-    pack(33, (30, 40, A), (34, 38, C), (32, 44, G), (28, 44, G))
-    # the Relay
-    pack(34, (66, 46, A), (70, 46, C), (64, 32, E_), (72, 32, S))
-    # the Well
-    pack(34, (108, 40, E_), (110, 46, C), (108, 34, S), (112, 34, S), (112, 50, S))
-    pack(34, (128, 40, E_), (126, 46, C), (128, 34, S), (124, 34, S))
-    return T
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in SPEC["packs"]]
 
 
 def trash_names():
     return {m for p in trash() for (_x, _y, m, _l) in p}
 
 
-def _snap(zone, spots, rad=8):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1) for dx in range(-rad, rad + 1)
-                    if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)),
-                   default=None)
-        if best is None:
-            raise AssertionError(("trash with no floor within reach", zone.name, m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
-
-
-EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.42},
-               light={"layer": "light_crystal_cave", "strength": 0.30, "breathe": 0.40},
-               particles={"sprites": ["p_spark_lightning"], "count": 5, "size": 0.35, "fall": 0, "wind": 3,
-                          "sway": 8, "spin": 30})
-
-
-def generate():
-    zone, _b = build()
-    from world.dungeon_packs import attach_packs
-    avoid = list(SPEC["doors"]) + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in trash()], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED)
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
 if __name__ == "__main__":
-    z, _b = build()
-    walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-    print(NAME, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions), "| skipped", SKIPPED)
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])

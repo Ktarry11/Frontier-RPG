@@ -24,307 +24,34 @@ THE SEALED WING (160x130), 21-23: the lower layer, the part its scholars sealed 
         9 Archmagister Solenne     the founder, who sealed the Athenaeum with herself inside to hold what it found
     then the fast exit, one way, out to the Athenaeum's door
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: upstairs the observatory's floor is the night sky. Downstairs
+they turned the biggest lens in the world the other way up and set it in the floor, and it's still looking down.
+
 HARD CONTRACTS (world/portal_manager.py)
   DOOR (85,139) <-> the Lenswold (100,200)
   STAIR_DOWN (85,2) on the Academy <-> STAIR_UP (20,2) on the Sealed Wing
   FAST_EXIT (158,111) on the Sealed Wing -> the Lenswold, past Archmagister Solenne
 """
-import os
-from collections import deque
+import math
 
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Meridian Athenaeum"
 ACADEMY, SEALED = NAME, "The Meridian Athenaeum: The Sealed Wing"
 FLOORS = (ACADEMY, SEALED)
-BAKED = {ACADEMY: "assets/tiles/caelora/baked_athenaeum_academy",
-         SEALED: "assets/tiles/caelora/baked_athenaeum_sealed_wing"}
 REGION = "The Lenswold"
-
+SLUG = {ACADEMY: "athenaeum_academy", SEALED: "athenaeum_sealed_wing"}
+BAKED = {ACADEMY: "assets/tiles/caelora/baked_athenaeum_academy", SEALED: "assets/tiles/caelora/baked_athenaeum_sealed_wing"}
+DESC = {
+    ACADEMY: "The Meridian Athenaeum, shut four hundred years and working again on its own: lecture theatre, "
+             "observatory, library and works, still keeping their hours.",
+    SEALED: "The wing the Athenaeum's scholars sealed off first: the labs, the breach where something came up "
+                "from below, the instrument they built to look down, and the founder's vault.",
+}
 DOOR = (85, 139)
 STAIR_DOWN = (85, 2)
 STAIR_UP = (20, 2)
 FAST_EXIT = (158, 111)
-_DIRS = ("assets/tiles/caelora/props/", "assets/tiles/sky/props/", "assets/buildings/")
-
-#: the sealed labs' grid on the lower layer: the benches and partitions left standing between the aisles
-LAB_BLOCKS = [(50, 10, 58, 16), (64, 10, 72, 16), (78, 10, 86, 16), (50, 26, 58, 32), (64, 26, 72, 32),
-              (78, 26, 86, 32)]
-
-FLOOR = {
-    ACADEMY: dict(
-        size=(170, 140), start=(85, 134),
-        rooms={
-            "The Entrance Hall":     ("rect", 64, 112, 106, 136, 3),
-            "The Lecture Theatre":   ("lobes", [(40, 94, 22, 13), (40, 104, 14, 6)]),
-            "The Observatory Dome":  ("lobes", [(130, 92, 17, 15)]),
-            "The Great Library":     ("rect", 18, 28, 80, 62, 2),
-            "The Artifice Works":    ("rect", 100, 24, 152, 56, 2),
-            "The Dean's Court":      ("rect", 68, 4, 102, 20, 2),
-            "The Reading Room":      ("rect", 86, 64, 104, 80, 1),
-        },
-        passages=[([(85, 139), (85, 134)], 2),                   # the door, in from the terrace
-                  ([(66, 122), (52, 108)], 2),                   # the hall to the theatre
-                  ([(104, 122), (120, 106)], 2),                 # the hall to the dome
-                  ([(40, 81), (40, 62)], 2),                     # the theatre up to the library
-                  ([(130, 77), (128, 56)], 2),                   # the dome up to the works
-                  ([(80, 46), (100, 46)], 2),                    # the library across to the works
-                  ([(95, 112), (95, 80)], 1),                    # the hall up to the reading room
-                  ([(95, 64), (95, 56)], 1),                     # and on into the works' south door
-                  ([(70, 30), (76, 20)], 2),                     # the library up to the court
-                  ([(104, 26), (98, 20)], 2),                    # the works up to the court
-                  ([(85, 4), (85, 2)], 2)],                      # the stair down, behind the court
-        cells=[(6, 100, 16, 110), (152, 96, 162, 106), (148, 30, 160, 40)],
-        cell_links=[([(16, 103), (22, 99), (26, 97)], 1), ([(146, 100), (152, 100)], 1), ([(150, 36), (148, 36)], 1)],
-        blocks=[],
-        pillars=[(26, 34), (26, 44), (26, 54), (40, 34), (40, 44), (40, 54), (58, 34), (58, 44), (58, 54),
-                 (72, 34), (72, 54), (110, 30), (110, 50), (126, 30), (126, 50), (142, 50)],
-        bosses=[(40, 90, "The Proctor"), (130, 98, "Astronomer Venn's Echo"), (50, 32, "The Keeper of the Index"),
-                (126, 40, "The Masterwork"), (85, 9, "Dean Aurelian Vey")],
-        final="Dean Aurelian Vey",
-        doors=[DOOR, STAIR_DOWN],
-        dressing=[("ae_grand_stair", 85, 134, 4, False), ("ae_winged_column", 70, 118, 6, True),
-                  ("ae_winged_column", 100, 118, 6, True), ("ae_magister_statue", 85, 116, 6, True),
-                  ("ab_lectern", 40, 84, 3, True), ("ae_bench", 30, 100, 2, False), ("ae_bench", 50, 100, 2, False),
-                  ("ae_great_telescope", 130, 84, 6, True), ("ae_astrolabe", 118, 96, 4, True),
-                  ("cs_orrery", 142, 96, 4, True),
-                  ("cs_floating_books", 34, 40, 2, False), ("cs_floating_books", 66, 50, 2, False),
-                  ("cs_scroll_crate", 76, 58, 3, True),
-                  ("ae_construct_cradle", 116, 44, 4, True), ("ab_crystal_lathe", 140, 30, 4, True),
-                  ("ab_broken_construct", 106, 52, 3, True),
-                  ("ae_light_fountain", 95, 72, 3, True),
-                  ("cs_scholar_statue", 74, 8, 4, True), ("cs_scholar_statue", 96, 8, 4, True)],
-    ),
-    SEALED: dict(
-        size=(160, 130), start=(20, 6),
-        rooms={
-            "The Quarantine Stair":      ("rect", 8, 4, 34, 24, 2),
-            "The Sealed Laboratories":   ("rect", 44, 6, 92, 36, 0),
-            "The Gnawer Breach":         ("lobes", [(124, 42, 15, 11), (136, 58, 11, 9), (116, 54, 7, 6)]),
-            "The Instrument of the Deep": ("rect", 36, 70, 126, 86, 2),
-            "The Founders' Vault":       ("rect", 40, 96, 140, 126, 8),
-        },
-        passages=[([(20, 2), (20, 8)], 2),                       # down from the stair
-                  ([(34, 14), (44, 14)], 2),                     # the stair to the labs
-                  ([(92, 22), (110, 36)], 2),                    # the labs out to the breach
-                  ([(60, 36), (60, 70)], 2),                     # the labs down to the instrument hall
-                  ([(132, 66), (118, 72)], 2),                   # the breach down to the instrument hall
-                  ([(82, 86), (82, 96)], 3),                     # the hall into the vault
-                  ([(140, 111), (158, 111)], 2)],                # past Solenne: the fast exit
-        cells=[(10, 34, 22, 44), (140, 76, 152, 86), (24, 104, 34, 114)],
-        cell_links=[([(16, 24), (16, 34)], 1), ([(126, 80), (140, 80)], 1), ([(34, 110), (40, 110)], 1)],
-        blocks=LAB_BLOCKS,
-        pillars=[(56, 74), (56, 82), (76, 74), (76, 82), (92, 74), (92, 82), (108, 74), (108, 82)],
-        bosses=[(88, 20, "The Founding Specimen"), (136, 56, "The Breach-Queen"), (82, 78, "The Downward Lens"),
-                (128, 111, "Archmagister Solenne")],
-        final="Archmagister Solenne",
-        doors=[STAIR_UP, FAST_EXIT],
-        dressing=[("cs_vault_door_white", 20, 22, 4, False), ("cs_specimen_case", 61, 22, 3, True),
-                  ("cs_specimen_case", 75, 22, 3, True), ("ab_quench_tank", 90, 10, 4, True),
-                  ("cs_lab_bench", 47, 34, 3, True), ("cs_gnawer_burrow", 128, 36, 3, False),
-                  ("cs_gnawed_root", 112, 52, 4, True), ("cs_gnawer_burrow", 142, 64, 3, False),
-                  ("cs_lens_telescope", 82, 72, 5, True), ("cs_broken_lens", 46, 76, 3, True),
-                  ("cs_crystal_sundial", 118, 80, 3, True),
-                  ("ae_crystal_stand", 60, 104, 3, True), ("ae_crystal_stand", 104, 104, 3, True),
-                  ("cs_magister_lens_statue", 82, 118, 6, True), ("ae_candelabra", 50, 118, 3, True),
-                  ("ae_candelabra", 114, 118, 3, True), ("ae_grand_stair", 150, 111, 4, False)],
-    ),
-}
-
-BOSSES = {}
-
-
-def _path(name):
-    for d in _DIRS:
-        if os.path.exists(f"{d}{name}.png"):
-            return f"{d}{name}.png"
-    raise FileNotFoundError(name)
-
-
-def _shape(b, spec, base=None):
-    if spec[0] == "rect":
-        _k, x0, y0, x1, y1 = spec[:5]
-        b.rect(x0, y0, x1, y1, chamfer=(spec[5] if len(spec) > 5 else 0), base=base)
-    elif spec[0] == "lobes":
-        b.lobes(spec[1], base=base)
-    else:
-        b.lobes([spec], base=base)
-
-
-def _reach(zone, start):
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and 0 <= n[0] < zone.width and 0 <= n[1] < zone.height and zone.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    return seen
-
-
-def _seal(zone, start):
-    seen = _reach(zone, start)
-    for y in range(zone.height):
-        for x in range(zone.width):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-
-
-def _dress(b, spec):
-    z = b.zone
-    for (name, x, y, h, solid) in spec["dressing"]:
-        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-3, 4) for dx in range(-3, 4)
-                    if z.is_walkable(x + dx, y + dy)), default=None)
-        if spot is None:
-            raise AssertionError((z.name, "prop with no floor within reach", name, x, y))
-        b.prop(_path(name), spot[1], spot[2], h, solid=solid, fraction=0.3)
-
-
-def build_floor(name):
-    spec = FLOOR[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, {
-        ACADEMY: "The Meridian Athenaeum, shut four hundred years and working again on its own: lecture theatre, "
-                 "observatory, library and works, still keeping their hours.",
-        SEALED: "The wing the Athenaeum's scholars sealed off first: the labs, the breach where something came up "
-                "from below, the instrument they built to look down, and the founder's vault.",
-    }[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x0, y0, x1, y1) in spec.get("blocks", []):
-        for yy in range(y0, y1 + 1):
-            for xx in range(x0, x1 + 1):
-                zone.collision_layer[yy][xx] = "rock"
-    for (x, y) in spec.get("pillars", []):
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-    _seal(zone, spec["start"])
-    _dress(b, spec)
-    _seal(zone, spec["start"])
-
-    fixed = []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    BOSSES[name] = {n: (x, y) for (x, y, n) in fixed}
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((name, "unreachable", missing))
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        if r[0] == "rect":
-            zone.add_subzone(rname, r[1], r[2], r[3] - r[1] + 1, r[4] - r[2] + 1)
-        else:
-            lb = r[1]
-            x0 = min(cx - rx for (cx, cy, rx, ry) in lb)
-            y0 = min(cy - ry for (cx, cy, rx, ry) in lb)
-            x1 = max(cx + rx for (cx, cy, rx, ry) in lb)
-            y1 = max(cy + ry for (cx, cy, rx, ry) in lb)
-            zone.add_subzone(rname, x0, y0, x1 - x0 + 1, y1 - y0 + 1)
-    return zone, b
-
-
-def build_academy_baked():
-    return build_floor(ACADEMY)[0], None
-
-
-def build_sealed_baked():
-    return build_floor(SEALED)[0], None
-
-
-def _trash(name):
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    if name == ACADEMY:
-        # the Entrance Hall
-        pack(18, (74, 128, "Athenaeum Doorwarden"), (78, 126, "Lecture Hall Phantom"), (72, 124, "Lecture Hall Phantom"))
-        pack(18, (98, 128, "Athenaeum Doorwarden"), (94, 124, "Lecture Hall Phantom"), (100, 124, "Lecture Hall Phantom"))
-        # the Lecture Theatre's tiers
-        pack(18, (28, 96, "Lecture Hall Phantom"), (30, 102, "Lecture Hall Phantom"), (26, 100, "Athenaeum Doorwarden"))
-        pack(19, (52, 96, "Lecture Hall Phantom"), (54, 102, "Waking Page Golem"), (50, 100, "Lecture Hall Phantom"))
-        # the Observatory Dome
-        pack(19, (120, 100, "Fallen Starlight"), (122, 104, "Fallen Starlight"), (118, 96, "Athenaeum Doorwarden"))
-        pack(19, (140, 100, "Fallen Starlight"), (142, 92, "Spark-Arm Prototype"), (138, 104, "Fallen Starlight"))
-        # the Reading Room
-        pack(19, (92, 72, "Loose Bookswarm"), (98, 74, "Loose Bookswarm"), (94, 68, "Athenaeum Ink Thrall"))
-        # the Great Library, between the shelves
-        pack(20, (32, 50, "Waking Page Golem"), (34, 56, "Loose Bookswarm"), (30, 46, "Athenaeum Ink Thrall"))
-        pack(20, (64, 40, "Waking Page Golem"), (66, 46, "Athenaeum Ink Thrall"), (62, 36, "Loose Bookswarm"))
-        pack(20, (48, 58, "Loose Bookswarm"), (52, 60, "Loose Bookswarm"), (46, 56, "Athenaeum Ink Thrall"))
-        # the Artifice Works
-        pack(20, (106, 40, "Artifice Apprentice"), (112, 36, "Spark-Arm Prototype"), (104, 34, "Artifice Apprentice"))
-        pack(20, (140, 42, "Artifice Apprentice"), (144, 38, "Spark-Arm Prototype"), (138, 46, "Artifice Apprentice"))
-        pack(21, (118, 52, "Spark-Arm Prototype"), (134, 52, "Artifice Apprentice"), (126, 52, "Artifice Apprentice"))
-        # the Dean's Court
-        pack(21, (74, 14, "Fellow's Revenant"), (78, 16, "Fellow's Revenant"), (72, 10, "Athenaeum Doorwarden"))
-        pack(21, (96, 14, "Fellow's Revenant"), (92, 16, "Athenaeum Ink Thrall"), (98, 10, "Athenaeum Doorwarden"))
-    else:
-        # the Quarantine Stair
-        pack(21, (16, 16, "Sealed Specimen"), (24, 18, "Lab Homunculus"), (20, 14, "Lab Homunculus"))
-        # the Sealed Laboratories' aisles
-        pack(21, (48, 22, "Sealed Specimen"), (50, 20, "Lab Homunculus"), (46, 24, "Lab Homunculus"))
-        pack(21, (62, 20, "Sealed Specimen"), (68, 20, "Lab Homunculus"), (66, 24, "Sealed Specimen"))
-        pack(22, (76, 34, "Sealed Specimen"), (80, 34, "Founder's Warden"), (74, 34, "Lab Homunculus"))
-        pack(22, (62, 8, "Founder's Warden"), (68, 8, "Sealed Specimen"), (74, 8, "Lab Homunculus"))
-        # the Gnawer Breach
-        pack(22, (116, 40, "Breach Gnawer"), (120, 44, "Breach Gnawer"), (114, 46, "Breach Spitter"))
-        pack(22, (130, 36, "Breach Gnawer"), (134, 40, "Breach Spitter"), (128, 42, "Breach Gnawer"))
-        pack(22, (118, 56, "Breach Spitter"), (114, 54, "Breach Gnawer"), (116, 58, "Breach Gnawer"))
-        # the Instrument of the Deep
-        pack(22, (44, 78, "Deep-Lens Shard"), (48, 74, "Deep-Lens Shard"), (46, 82, "Founder's Warden"))
-        pack(22, (64, 78, "Sealed Fellow"), (68, 74, "Deep-Lens Shard"), (66, 82, "Sealed Fellow"))
-        pack(23, (100, 78, "Deep-Lens Shard"), (104, 74, "Sealed Fellow"), (102, 82, "Founder's Warden"))
-        pack(23, (118, 78, "Breach Gnawer"), (120, 82, "Deep-Lens Shard"), (114, 74, "Breach Spitter"))
-        # the Founders' Vault
-        pack(23, (56, 110, "Founder's Warden"), (60, 114, "Sealed Fellow"), (54, 116, "Founder's Warden"))
-        pack(23, (82, 104, "Sealed Fellow"), (86, 108, "Founder's Warden"), (78, 108, "Sealed Fellow"))
-        pack(23, (104, 116, "Founder's Warden"), (108, 112, "Sealed Fellow"), (100, 112, "Sealed Fellow"))
-    return T
-
-
-def trash_names():
-    return {m for floor in FLOORS for p in _trash(floor) for (_x, _y, m, _l) in p}
-
-
-def _snap(zone, spots, rad=8):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1) for dx in range(-rad, rad + 1)
-                    if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)),
-                   default=None)
-        if best is None:
-            raise AssertionError(("trash with no floor within reach", zone.name, m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
-
-
 EFFECTS = {ACADEMY: dict(shade={"layer": "shade_cave_vignette", "strength": 0.35},
                          light={"layer": "light_crystal_cave", "strength": 0.28, "breathe": 0.25},
                          particles={"sprites": ["p_mote_arcane"], "count": 6, "size": 0.4, "fall": -4, "wind": 0,
@@ -333,25 +60,115 @@ EFFECTS = {ACADEMY: dict(shade={"layer": "shade_cave_vignette", "strength": 0.35
                         light={"layer": "light_crystal_cave", "strength": 0.24, "breathe": 0.35},
                         particles={"sprites": ["p_mote_arcane"], "count": 5, "size": 0.4, "fall": 6, "wind": 0,
                                    "sway": 4, "spin": 0})}
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
+
+
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+_HALL = [("ae_planter", 4), ("ae_bench", 4), ("cs_scholar_statue", 6), ("ae_lamp_post", 5)]
+#: the Great Library's stacks: aisles between the shelves, (x0, y0, x1, y1)
+_AISLES = [(10, 24, 84, 33), (10, 41, 84, 48), (10, 57, 84, 66), (10, 24, 19, 66), (32, 24, 40, 66), (54, 24, 62, 66), (76, 24, 84, 66)]
+PLANS = {
+    ACADEMY: dict(
+        seed=1118, size=(170, 140), door=DOOR, start=(85, 134), more_doors=[STAIR_DOWN],
+        rooms={"The Entrance Hall": room(poly((64, 112), (74, 106), (96, 106), (106, 112), (108, 128), (98, 136), (72, 136), (62, 128)), "marble", edge=[]), "The Lecture Theatre": room(poly((4, 80), (62, 80), (60, 94), (50, 108), (38, 116), (28, 116), (16, 108), (6, 94)), "wood", edge=[]),
+               "The Observatory Dome": room(lobes((136, 94, 28, 22)), "sky", edge=[]), "The Great Library": room(rect(10, 41, 84, 48, 0), "library", "shelf", edge=[]), **{f"_a{i}": room(rect(*r, 0), "library", "shelf", **_quiet) for i, r in enumerate(_AISLES)},
+               "The Artifice Works": room(rect(98, 22, 158, 60, 5), "bronze", edge=[("ab_workbench", 5), ("ab_limb_rack", 4), ("ae_gauge_panel", 5), ("ab_plate_shelves", 5)]), "The Dean's Court": room(poly((62, 4), (108, 4), (112, 9), (108, 19), (62, 19), (58, 9)), "marble", edge=[]), "The Reading Room": room(poly((86, 66), (106, 66), (112, 72), (112, 86), (106, 92), (86, 92), (80, 86), (80, 72)), "wood", "shelf", edge=[]),
+               "_c1": room(rect(4, 122, 14, 131, 2), "wood", **_quiet), "_c2": room(rect(154, 124, 164, 132, 2), "marble", **_quiet), "_c3": room(rect(134, 6, 146, 14, 2), "bronze", **_quiet)},
+        links=[([(68, 116), (48, 104)], 9, "marble"), ([(102, 116), (118, 104)], 9, "marble"), ([(36, 84), (36, 62)], 8, "wood"), ([(134, 76), (130, 56)], 9, "bronze"), ([(80, 44), (102, 44)], 8, "marble"), ([(94, 108), (94, 88)], 7, "marble"), ([(98, 70), (106, 56)], 7, "bronze"), ([(74, 28), (74, 16)], 8, "marble"), ([(110, 26), (102, 16)], 8, "marble"), ([(85, 6), (85, 2)], 7, "marble"), ([(22, 108), (10, 124)], 5, "wood"), ([(148, 108), (158, 126)], 5, "marble"), ([(138, 26), (139, 12)], 5, "bronze")],
+        glows=[("sky", (110, 150, 255), 1.8, .16)],
+        floors={"marble": (CG + "silver_marble", .82), "wood": (CG + "library_wood", .98), "sky": (SK + "ae_night_floor", 1.35), "library": (CG + "library_wood", .72), "bronze": (SK + "ae_bronze_floor", .78)}, walls={"wall": (CG + "wall_college", .66), "shelf": (CG + "wall_bookshelves", .74)}, cfg=dict(ao=0.36, lip_col=(0.82, 0.78, 0.66), deep_dark=0.44),
+        bosses=[(33, 90, "The Proctor"), (136, 98, "Astronomer Venn's Echo"), (47, 45, "The Keeper of the Index"), (130, 42, "The Masterwork"), (85, 12, "Dean Aurelian Vey")], final="Dean Aurelian Vey", chests=[(9, 126), (159, 128), (140, 10)],
+        dressing=[*_rows("ae_winged_column", 8, (70, 100), (114, 126)), ("ae_magister_statue", 85, 112, 9, "core"), ("ab_lectern", 33, 84, 5, "core"), ("cs_chalkboard", 22, 84, 5, "core"), ("cs_chalkboard", 44, 84, 5, "core"), *_ring("ae_bench", 4, 33, 82, 20, 16, (40, 65, 115, 140)), *_ring("ae_bench", 4, 33, 82, 24, 24, (30, 55, 125, 150)),
+                  ("ae_great_telescope", 136, 80, 10, "core"), *_ring("cs_orrery", 5, 136, 94, 20, 14, (0, 180)), *_ring("ae_star_globe", 5, 136, 94, 21, 16, (45, 135, 225, 315)), ("cs_floating_books", 36, 53, 3, False), ("cs_floating_books", 58, 37, 3, False), ("cs_glowing_book", 14, 45, 4, "core"), ("ab_lectern", 80, 53, 4, "core"), ("cs_scroll_crate", 15, 62, 4, "core"), ("ae_star_globe", 58, 61, 4, "core"),
+                  ("ab_conveyor", 116, 36, 5, "core"), ("ab_conveyor", 116, 50, 5, "core"), *_rows("ab_assembly_cradle", 6, (126, 136, 146), (30, 53)), ("ab_crystal_lathe", 106, 30, 5, "core"), ("ab_broken_construct", 150, 42, 5, "core"), *_rows("cs_scholar_statue", 7, (68, 102), (8,)), ("ae_golden_throne", 85, 7, 5, "core"), ("ae_light_fountain", 96, 78, 6, "core"), ("sm_interrogation_chair", 87, 82, 4, "core"), ("sm_interrogation_chair", 106, 80, 4, "core"), ("cs_scholar_desk", 87, 72, 4, "core"), ("cs_scholar_desk", 106, 72, 4, "core")]),
+    SEALED: dict(
+        seed=1121, size=(160, 130), door=STAIR_UP, start=(20, 7), more_doors=[FAST_EXIT],
+        rooms={"The Quarantine Stair": room(rect(5, 4, 37, 26, 4), "flags", edge=[("dw_sample_crate", 4), ("cs_scroll_crate", 4), ("dw_vial_rack", 4)]), "The Sealed Laboratories": room(rect(46, 18, 98, 25, 0), "lab", edge=[]), **{f"_l{i}": room(rect(*r, 0), "lab", **_quiet) for i, r in enumerate([(46, 4, 98, 11), (46, 32, 98, 40), (46, 4, 53, 40), (62, 4, 69, 40), (76, 4, 83, 40), (91, 4, 98, 40)])},
+               "The Gnawer Breach": room(lobes((128, 34, 23, 16), (142, 52, 14, 12), (116, 52, 13, 10)), "chewed", edge=[("cs_gnawer_burrow", 5), ("cs_mite_eggs", 4), ("cs_gnawed_root", 5), ("cs_gnawed_crystal_boulder", 5)]), "The Instrument of the Deep": room(rect(24, 60, 134, 88, 6), "observ", edge=[]), "The Founders' Vault": room(poly((44, 96), (130, 96), (142, 104), (142, 118), (130, 126), (44, 126), (32, 118), (32, 104)), "vault", edge=[]), "_lens": room(poly((56, 68), (106, 68), (114, 74), (106, 81), (56, 81), (48, 74)), "deep", **_quiet),
+               "_c1": room(rect(8, 36, 20, 46, 2), "flags", **_quiet), "_c2": room(rect(142, 78, 154, 88, 2), "observ", **_quiet), "_c3": room(rect(8, 104, 20, 114, 2), "vault", **_quiet)},
+        links=[([(34, 14), (50, 14)], 8, "flags"), ([(95, 22), (112, 32)], 8, "chewed"), ([(65, 38), (65, 64)], 8, "lab"), ([(136, 58), (124, 68)], 9, "chewed"), ([(80, 84), (80, 100)], 11, "observ"), ([(138, 111), (158, 111)], 7, "vault"), ([(14, 24), (14, 38)], 5, "flags"), ([(130, 78), (144, 82)], 5, "observ"), ([(36, 110), (16, 110)], 5, "vault")],
+        solid_floors=("deep",), glows=[("deep", (80, 120, 255), 5.0, .34), ("chewed", (120, 160, 230), 1.4, .08)],
+        floors={"flags": (CG + "cellar_flags", .80), "lab": (CG + "lab_tile", .78), "chewed": (CG + "chewed_crystal", .80), "observ": (CG + "blue_slate", .92), "deep": (SK + "ae_gravity_well", 1.2), "vault": (CG + "vault_floor", .88)}, walls={"wall": (CG + "wall_vault", .60)}, cfg=dict(ao=0.42, lip_col=(0.74, 0.72, 0.66), deep_dark=0.40, foam_col=(170, 200, 255)),
+        bosses=[(80, 22, "The Founding Specimen"), (140, 50, "The Breach-Queen"), (80, 86, "The Downward Lens"), (122, 111, "Archmagister Solenne")], final="Archmagister Solenne", chests=[(13, 42), (149, 83), (13, 109)],
+        dressing=[("cs_vault_door_white", 26, 9, 6, "core"), *[("cs_specimen_case", x, y, 5, "wall") for x in (57, 72, 87) for y in (14, 28)], ("ab_quench_tank", 94, 7, 4, "core"), ("cs_lab_bench", 49, 37, 4, "core"), ("cs_lab_bench", 94, 37, 4, "core"),
+                  ("ae_great_telescope", 81, 64, 9, "core"), *_ring("ae_lens_bench", 5, 81, 74, 44, 9, (0, 180)), *_ring("cs_star_ring", 6, 81, 74, 42, 11, (30, 150, 210, 330)), ("cs_broken_lens", 128, 82, 6, "core"), *_rows("ae_guard_statue", 8, (52, 68, 96, 112), (102, 121)), ("cs_magister_lens_statue", 122, 101, 9, "core"), ("cs_vault_door_white", 38, 105, 6, "core"), *_ring("ae_candelabra", 4, 122, 112, 12, 8, (35, 145)), ("dw_bone_nest", 142, 58, 6, "core")],
+        bits=[]),
+}
+PACKS = {
+    ACADEMY: [
+            (18, [(75, 124, "Athenaeum Doorwarden"), (79, 122, "Lecture Hall Phantom"), (74, 120, "Lecture Hall Phantom")]),
+            (18, [(95, 124, "Athenaeum Doorwarden"), (91, 121, "Lecture Hall Phantom"), (96, 121, "Lecture Hall Phantom")]),
+            (18, [(20, 95, "Lecture Hall Phantom"), (22, 100, "Lecture Hall Phantom"), (18, 99, "Athenaeum Doorwarden")]),
+            (19, [(46, 95, "Lecture Hall Phantom"), (48, 100, "Waking Page Golem"), (44, 99, "Lecture Hall Phantom")]),
+            (19, [(124, 86, "Fallen Starlight"), (126, 90, "Fallen Starlight"), (122, 82, "Athenaeum Doorwarden")]),
+            (19, [(148, 89, "Fallen Starlight"), (150, 82, "Spark-Arm Prototype"), (146, 93, "Fallen Starlight")]),
+            (19, [(94, 85, "Loose Bookswarm"), (99, 86, "Loose Bookswarm"), (95, 81, "Athenaeum Ink Thrall")]),
+            (20, [(16, 37, "Waking Page Golem"), (18, 43, "Loose Bookswarm"), (14, 34, "Athenaeum Ink Thrall")]),
+            (20, [(58, 51, "Waking Page Golem"), (60, 57, "Athenaeum Ink Thrall"), (56, 48, "Loose Bookswarm")]),
+            (20, [(47, 62, "Loose Bookswarm"), (51, 64, "Loose Bookswarm"), (46, 60, "Athenaeum Ink Thrall")]),
+            (20, [(107, 43, "Artifice Apprentice"), (112, 39, "Spark-Arm Prototype"), (105, 38, "Artifice Apprentice")]),
+            (20, [(141, 40, "Artifice Apprentice"), (145, 36, "Spark-Arm Prototype"), (140, 44, "Artifice Apprentice")]),
+            (21, [(124, 48, "Spark-Arm Prototype"), (132, 48, "Artifice Apprentice"), (128, 48, "Artifice Apprentice")]),
+            (21, [(69, 15, "Fellow's Revenant"), (73, 16, "Fellow's Revenant"), (68, 11, "Athenaeum Doorwarden")]),
+            (21, [(102, 15, "Fellow's Revenant"), (98, 16, "Athenaeum Ink Thrall"), (103, 11, "Athenaeum Doorwarden")]),
+    ],
+    SEALED: [
+            (21, [(22, 18, "Sealed Specimen"), (30, 20, "Lab Homunculus"), (26, 16, "Lab Homunculus")]),
+            (21, [(50, 22, "Sealed Specimen"), (52, 20, "Lab Homunculus"), (48, 24, "Lab Homunculus")]),
+            (21, [(63, 13, "Sealed Specimen"), (68, 13, "Lab Homunculus"), (67, 16, "Sealed Specimen")]),
+            (22, [(79, 36, "Sealed Specimen"), (83, 36, "Founder's Warden"), (78, 36, "Lab Homunculus")]),
+            (22, [(71, 8, "Founder's Warden"), (74, 8, "Sealed Specimen"), (77, 8, "Lab Homunculus")]),
+            (22, [(117, 27, "Breach Gnawer"), (121, 31, "Breach Gnawer"), (116, 32, "Breach Spitter")]),
+            (22, [(133, 25, "Breach Gnawer"), (137, 29, "Breach Spitter"), (132, 30, "Breach Gnawer")]),
+            (22, [(118, 54, "Breach Spitter"), (114, 52, "Breach Gnawer"), (116, 56, "Breach Gnawer")]),
+            (22, [(34, 74, "Deep-Lens Shard"), (38, 70, "Deep-Lens Shard"), (36, 78, "Founder's Warden")]),
+            (22, [(60, 64, "Sealed Fellow"), (64, 60, "Deep-Lens Shard"), (62, 68, "Sealed Fellow")]),
+            (23, [(102, 85, "Deep-Lens Shard"), (106, 81, "Sealed Fellow"), (104, 89, "Founder's Warden")]),
+            (23, [(125, 72, "Breach Gnawer"), (126, 76, "Deep-Lens Shard"), (121, 68, "Breach Spitter")]),
+            (23, [(49, 109, "Founder's Warden"), (53, 113, "Sealed Fellow"), (48, 114, "Founder's Warden")]),
+            (23, [(80, 108, "Sealed Fellow"), (84, 111, "Founder's Warden"), (76, 111, "Sealed Fellow")]),
+            (23, [(100, 113, "Founder's Warden"), (104, 110, "Sealed Fellow"), (96, 110, "Sealed Fellow")]),
+    ],
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED[_n], desc=DESC[_n], effects=EFFECTS[_n], packs=PACKS[_n])
+KIT = CaveKit("meridian_athenaeum", PLANS)
+SKIPPED = KIT.E.SKIPPED
+FLOOR = PLANS
+BOSSES = KIT.BOSSES
+
+def build_floor(name):
+    zone, b = KIT.build(name)
+    return zone, b
+
+
+def build_all():
+    SKIPPED.clear()
+    return {f: build_floor(f)[0] for f in FLOORS}
 
 
 def generate_floor(name):
-    zone, _b = build_floor(name)
-    from world.dungeon_packs import attach_packs
-    avoid = list(FLOOR[name]["doors"]) + [tuple(b[:2]) for b in zone.boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in _trash(name)], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS[name].items():
-        setattr(zone, k, dict(v))
-    return zone
+    return KIT.generate(name)
+
+
+def _trash(name):
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
+
+
+def trash_names():
+    return {m for f in FLOORS for p in _trash(f) for (_x, _y, m, _l) in p}
 
 
 if __name__ == "__main__":
-    for n in FLOORS:
-        z, _b = build_floor(n)
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions))
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])
