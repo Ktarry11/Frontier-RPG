@@ -48,6 +48,15 @@ are the same ones, moved into the new walls. Anything he's signed off isn't touc
 
 ## Zones, subzones and towns
 
+**The bar (Kyle, 22 Dec 2026, 20:59):** "Feel free to redesign zones to your need ... Each zone should be memorable! That'll be the bar to clear. Right
+now a lot of zones are almost similar shape. You have full creative liberty to adjust, durotar is durotar....but frontier durotar isn't wow durotar".
+
+- **You'd know it from its map alone.** Every zone has an outline and a plan of its own, and no two are the same rough square with roads across it.
+- **One big idea the land is built round,** which is the thing you'd tell a friend.
+- **It's the Frontier's version.** WoW gives the name, the people and the heart of the place. What the Integration did there gives the shape.
+- The land may be redrawn completely, starting zones too. When something moves, everything pinned to it (doors, people, quests, secrets, rares, nodes)
+  moves with it and is checked.
+
 The same ideas, outdoors, for every open zone once the caves and dungeons are done. Kyle, 22 Dec 2026: "just get you to grind out all the open world
 zones after ... won't have much hands on over the next 2 to 3 days." So he gets before and after pictures of the first one, and the work carries on
 unless he says it's wrong. One zone to a push, so any one can be taken back by itself. The starting zones go last.
@@ -60,7 +69,11 @@ it's what's already there made to mean something. It isn't more quests, more peo
 - **Ground first.** Paths go where people would walk, the ground changes between subzones, and ravines and water are cut into the land.
 - **Focal pieces with room round them.** Fewer things, in groups that mean something, never sprinkled evenly.
 - **People are spread out** and doing something. Nobody's bunched.
-- **What's kept:** every town, name, person, quest, road out, secret, spawn, node and rare. Outdoors those are pinned to exact spots, so a zone is
-  redressed and repainted where it stands. Its land only moves where there's a reason, and then everything on it is moved and checked as well.
-- **What isn't touched without asking:** anything Kyle's signed off, and the starting zones he's walked most.
+- **What's kept:** every town, name, person, quest, road out, secret, spawn, node and rare. Outdoors those are pinned to exact
+  spots, so when the land's redrawn they're all moved with it and every one is checked.
+- **Secrets (Kyle, 22 Dec 2026, 21:05):** "a bit intuitive and still really hidden ... If you look at a map and see something 'potentially off' there might
+  be a secret there. To move a bit away from face slamming into every wall ... But a healthy balance....just because there's a ravine or crevice doesn't
+  mean there MUST be a secret. So still 90% hidden maybe 10% 'that might have a secret' ... Some zones". So about nine in ten are properly hidden and about
+  one in ten has a tell a sharp eye can catch, in some zones and not in others. Plenty of odd-looking places have nothing in them, or the trick's learned.
+  Nobody tells Kyle which is which.
 - **The order** comes from an audit like the one for interiors, worst first.

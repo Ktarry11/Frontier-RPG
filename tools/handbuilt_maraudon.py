@@ -10,6 +10,10 @@ Maraudine are the clan that never left her, and the satyrs came down later and p
 (the brief): the graft's salt and borax are in Maraudon's stone, white seams through the violet and orange crystal.
 
 Kyle, 20 Dec 2026 on caves: "No spirals or half spirals", "Try some more creative builds", and his page of cave maps.
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. Each wing was the same round caves on the same thin tunnels; now each has a shape of its own.
+What you remember: a wedding laid out in the Satyr Pens, where every guest is a thorn bush. Foulspore is a lake of poison, and you cross it on
+mushroom caps. And there's one patch of flowers in the whole of Maraudon, and it's where she keeps him.
+
 Every room here is a cavern: lobed chambers with islands and fingers of rock to go round, narrow necks between them,
 side chambers, and the routes loop, so a party can take the first bosses of each wing in more than one order.
 
@@ -47,18 +51,17 @@ MARAUDON: EARTH SONG FALLS (238x210 as built, 49-52), inner Maraudon, the great 
     The Seat of Theradras ... north                              6 Princess Theradras
     Zaetar's Grave .......... north-east, off the falls          The Echo of Zaetar (heroic only)
 
-HARD CONTRACTS (world/portal_manager.py). The wings are built at SCALE (1.4) times the plan below, so their doors are
+HARD CONTRACTS (world/portal_manager.py)
   the mouth's DOOR (48,71) <-> Desolace South (36,34)
   the mouth's west (1,36) <-> the Wicked Grotto (105,173); east (95,36) <-> Foulspore Cavern (105,173);
   north (48,1) <-> Earth Song Falls (119,209)
 """
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
-from tools.handbuilt_lapidary import _path, _shape, _reach, _seal, _dress, _snap  # noqa: F401 (shared helpers)
+import glob
+import math
+import os
+
 from tools import handbuilt_lapidary as _LP
-from tools.handbuilt_oubliette import _more_props
-from tools.handbuilt_desolace_caves import chamber, rock
-from tools.handbuilt_echo_caves import tube
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 MOUTH = "Maraudon"
 ORANGE = "Maraudon: The Wicked Grotto"
@@ -73,28 +76,7 @@ BAKED = {f: f"assets/tiles/desolace/baked_{SLUG[f]}" for f in FLOORS}
 LEVELS = {MOUTH: (44, 52), ORANGE: (44, 47), PURPLE: (46, 49), INNER: (49, 52)}
 MOUTH_DOOR = (48, 71)
 MOUTH_DOORS = {ORANGE: (1, 36), PURPLE: (95, 36), INNER: (48, 1)}
-#: Kyle, 20 Dec 2026: "Feel free to make the wings bigger bro." The layouts below are the plan, drawn small; every wing
-#: is built at SCALE times the plan (rooms, positions, packs and props), tubes and fingers of rock a little wider.
-SCALE = 1.4
-PLAN_DOOR = {ORANGE: (75, 123), PURPLE: (75, 123), INNER: (85, 149)}
-
-
-def _s(v):
-    return int(round(v * SCALE))
-
-
-def _pt(p):
-    return (_s(p[0]), _s(p[1]))
-
-
-def _size(f):
-    w, h = FLOOR[f]["size"]
-    return _s(w), _s(h)
-
-
-def _door(f):
-    """A wing's door, on the bottom edge of its scaled map."""
-    return (_s(PLAN_DOOR[f][0]), _size(f)[1] - 1)
+DOOR = {ORANGE: (105, 173), PURPLE: (105, 173), INNER: (119, 209)}
 DESC = {
     MOUTH: "The mouth of Maraudon, under the crystal door: a cavern of violet and orange crystal with white salt seams "
            "through the stone. One way goes down into the Wicked Grotto, one into Foulspore Cavern, and a long stair "
@@ -106,370 +88,6 @@ DESC = {
     INNER: "Inner Maraudon: a cavern so big it has weather, round a lake fed by falls, and at the far end the seat "
            "where Theradras keeps Zaetar's body.",
 }
-
-FLOOR = {
-    ORANGE: dict(
-        size=(150, 124), start=(75, 120),
-        rooms={},
-        caverns=[(75, 104, 16, 5, 911, 1.0), (30, 94, 15, 4, 912, 1.1), (124, 80, 14, 4, 913, 1.2),
-                 (78, 64, 22, 6, 914, 0.85), (70, 24, 20, 6, 915, 0.75), (42, 20, 11, 3, 916, 1.0),
-                 (128, 24, 11, 4, 917, 1.0), (22, 48, 11, 4, 918, 1.0), (128, 50, 11, 4, 919, 1.1)],
-        subzones={"The Orange Pool": (58, 88, 36, 34), "The Khans' Rest": (14, 80, 34, 30),
-                  "The Harvest Hollow": (108, 62, 34, 36), "Vyletongue's Court": (56, 44, 46, 40),
-                  "The Twisted Grove": (32, 4, 62, 34), "Maraudos's Barrow": (116, 12, 28, 26),
-                  "The Old Kraal": (10, 36, 24, 24), "The Satyr Pens": (116, 38, 24, 24)},
-        tubes=[([(75, 104), (52, 100), (30, 94)], 3.0, 3.4), ([(75, 104), (76, 84), (78, 64)], 3.4, 3.8),
-               ([(30, 94), (44, 74), (78, 64)], 2.8, 3.0), ([(78, 64), (104, 72), (124, 80)], 3.0, 3.0),
-               ([(75, 104), (106, 96), (124, 80)], 2.8, 3.0), ([(78, 64), (74, 44), (70, 24)], 3.2, 3.4),
-               ([(70, 24), (100, 22), (128, 24)], 2.6, 2.8), ([(70, 24), (42, 20)], 3.0, 3.0),
-               ([(30, 94), (22, 48)], 2.8, 3.0), ([(22, 48), (42, 20)], 2.6, 2.8),
-               ([(124, 80), (128, 50)], 2.8, 3.0), ([(128, 50), (128, 24)], 2.4, 2.6)],
-        passages=[([(75, 123), (75, 112)], 4)],
-        cells=[(6, 60, 14, 68), (136, 104, 144, 112), (96, 4, 104, 10)],
-        cell_links=[([(30, 94), (10, 64)], 2), ([(124, 80), (140, 108)], 2), ([(70, 24), (100, 7)], 2)],
-        rocks=[([(70, 62), (76, 58), (80, 62)], 2.2, 921), ([(88, 70), (92, 68)], 1.6, 922),
-               ([(66, 108), (70, 110)], 1.5, 923), ([(28, 100), (34, 102)], 1.4, 924),
-               ([(120, 72), (126, 74)], 1.5, 925), ([(64, 24), (68, 20), (74, 22)], 2.0, 926)],
-        pools=[(80, 108, 6.0, 3.0, 0.0), (60, 16, 5.0, 3.0, 0.4)],
-        bosses=[(30, 94, "The Shrouded Khan"), (22, 48, "Kolk, the First Khan's Ghost"),
-                (126, 80, "Meshlok the Harvester"), (128, 50, "Thessala the Thorn-Wed"), (80, 54, "Lord Vyletongue"),
-                (74, 18, "Celebras the Cursed")],
-        final="Celebras the Cursed",
-        heroic_bosses=[(130, 24, "Maraudos, Last of the Four Khans")],
-        dressing=[("mu_rift_crystal", 66, 98, 4, True), ("sk_crystal_gold", 86, 98, 4, True),
-                  ("ds_burial_marker", 22, 90, 3, True), ("ds_spirit_cairn", 36, 88, 4, True),
-                  ("ds_kodo_skull_giant", 26, 100, 3, False), ("ps_barrow_mound", 20, 96, 4, True),
-                  ("ek_thorn_bush", 118, 76, 3, True), ("fe_vine_tangle", 130, 86, 3, False),
-                  ("cs_root_cocoon", 132, 76, 3, True),
-                  ("bbc_fel_bonfire", 70, 70, 2, True), ("satyr_throne", 80, 50, 4, True),
-                  ("bbc_fel_brazier", 88, 58, 3, True), ("sk_crystal_gold", 66, 56, 4, True),
-                  ("twisted_root_arch", 72, 30, 5, False), ("fr_root_throne", 66, 14, 4, True),
-                  ("ash_glow_mushrooms", 56, 24, 2, False), ("cs_root_heart", 82, 14, 4, True),
-                  ("ds_spirit_cairn", 128, 18, 4, True), ("ds_burial_marker", 136, 26, 3, True),
-                  ("ds_horn_ring", 16, 44, 3, False), ("ds_gelkis_stones", 28, 42, 4, True),
-                  ("satyr_throne", 132, 46, 3, True), ("fw_fel_mushrooms", 122, 56, 2, False)],
-    ),
-    PURPLE: dict(
-        size=(150, 124), start=(75, 120),
-        rooms={},
-        caverns=[(75, 104, 15, 5, 931, 1.0), (118, 96, 16, 5, 932, 0.9), (32, 88, 15, 4, 933, 1.1),
-                 (75, 64, 14, 5, 934, 1.0), (40, 40, 17, 5, 935, 1.0), (108, 32, 20, 6, 936, 0.8),
-                 (16, 16, 10, 4, 937, 1.0), (140, 62, 11, 4, 938, 1.0), (75, 22, 10, 4, 939, 1.0)],
-        subzones={"The Spore Mouth": (60, 90, 32, 32), "The Noxious Pools": (102, 80, 34, 32),
-                  "The Thorn Gallery": (16, 72, 32, 32), "The Rotting Gallery": (60, 50, 30, 28),
-                  "Veshka's Garden": (22, 22, 36, 36), "The Foulspore Heart": (86, 12, 46, 40),
-                  "The Mire": (4, 4, 24, 24), "The Sunken Pool": (128, 50, 24, 24), "The Rot Shrine": (64, 10, 22, 24)},
-        tubes=[([(75, 104), (118, 96)], 3.0, 3.4), ([(75, 104), (32, 88)], 3.0, 3.2),
-               ([(75, 104), (75, 64)], 3.2, 3.6), ([(75, 64), (40, 40)], 3.0, 3.0),
-               ([(75, 64), (108, 32)], 3.0, 3.2), ([(32, 88), (36, 64), (40, 40)], 2.8, 3.0),
-               ([(118, 96), (120, 64), (108, 32)], 2.8, 3.0), ([(40, 40), (16, 16)], 2.6, 2.8),
-               ([(118, 96), (140, 62)], 2.8, 3.0), ([(40, 40), (75, 22)], 2.6, 2.8), ([(75, 22), (108, 32)], 2.6, 2.8)],
-        passages=[([(75, 123), (75, 112)], 4)],
-        cells=[(140, 108, 148, 116), (4, 96, 12, 104), (136, 6, 144, 12)],
-        cell_links=[([(118, 96), (144, 112)], 2), ([(32, 88), (8, 100)], 2), ([(108, 32), (140, 9)], 2)],
-        rocks=[([(112, 92), (118, 88)], 1.8, 941), ([(28, 84), (34, 86)], 1.5, 942),
-               ([(72, 62), (78, 66)], 1.8, 943), ([(36, 36), (42, 34)], 1.6, 944),
-               ([(104, 28), (110, 24), (116, 28)], 2.0, 945)],
-        pools=[(124, 100, 7.0, 4.0, 0.4), (110, 104, 4.0, 2.5, 0.0), (114, 38, 6.0, 3.5, 0.5),
-               (12, 12, 4.0, 3.0, 0.4), (143, 58, 4.0, 3.0, 0.4)],
-        bosses=[(114, 93, "Noxxion"), (30, 87, "Razorlash"), (137, 66, "The Sludge Tyrant"),
-                (44, 40, "Veshka, the Blighted Daughter"), (75, 22, "Ashkesh the Rot-Shaman"),
-                (102, 30, "The Foulspore Heart")],
-        final="The Foulspore Heart",
-        heroic_bosses=[(18, 18, "Old Sporethroat")],
-        dressing=[("ud_crystal_violet", 66, 98, 4, True), ("pl_plague_mushrooms", 84, 110, 3, False),
-                  ("fr_spore_vent", 122, 90, 3, False), ("ud_spore_vent", 130, 104, 3, False),
-                  ("fw_fel_mushrooms", 106, 100, 2, False),
-                  ("ek_thorn_bush", 24, 82, 3, True), ("ashx_nightmare_thorns", 38, 94, 3, True),
-                  ("mu_bone_thorn_bush", 26, 96, 3, True),
-                  ("cs_crystal_tree_violet", 80, 60, 5, True), ("wd_violet_mushrooms", 68, 70, 2, False),
-                  ("cs_root_arch", 40, 30, 5, False), ("ash_glow_mushroom_ring", 34, 46, 2, False),
-                  ("cs_tree_shrine", 50, 36, 4, True),
-                  ("fr_spore_vent", 96, 24, 3, False), ("fe_giant_mushrooms", 120, 28, 4, True),
-                  ("rf_void_crystals", 112, 18, 3, True), ("pl_plague_mushrooms", 100, 40, 3, False),
-                  ("bog_reeds_cluster", 16, 22, 3, False),
-                  ("pl_plague_mushrooms", 132, 60, 3, False), ("ud_spore_vent", 146, 68, 3, False),
-                  ("ashx_demon_skull_altar", 75, 16, 4, True), ("pl_plague_mushrooms", 68, 28, 3, False)],
-    ),
-    INNER: dict(
-        size=(170, 150), start=(85, 146),
-        rooms={},
-        caverns=[(85, 128, 14, 5, 951, 1.0), (34, 118, 14, 4, 952, 1.0), (136, 112, 15, 5, 953, 1.0),
-                 (85, 72, 36, 8, 954, 0.8), (85, 22, 19, 6, 955, 0.75), (148, 40, 11, 4, 956, 1.0),
-                 (24, 60, 12, 4, 957, 1.0), (150, 84, 10, 4, 958, 1.0)],
-        subzones={"The Falls Approach": (70, 114, 30, 34), "Gizlock's Camp": (18, 102, 34, 32),
-                  "The Stone Deep": (120, 96, 34, 34), "Earth Song Falls": (50, 44, 72, 56),
-                  "The Seat of Theradras": (64, 4, 44, 34), "Zaetar's Grave": (136, 28, 26, 26),
-                  "The Crystal Shelf": (10, 46, 28, 28), "The Weeping Ledge": (138, 72, 24, 24)},
-        tubes=[([(85, 128), (34, 118)], 3.0, 3.4), ([(85, 128), (136, 112)], 3.0, 3.4),
-               ([(85, 128), (85, 72)], 3.6, 4.0), ([(34, 118), (50, 96), (64, 84)], 2.8, 3.0),
-               ([(136, 112), (122, 96), (108, 84)], 2.8, 3.0), ([(85, 60), (85, 22)], 3.4, 3.6),
-               ([(110, 56), (148, 40)], 2.6, 2.8), ([(60, 66), (24, 60)], 2.8, 3.0),
-               ([(34, 118), (24, 60)], 2.6, 2.8), ([(112, 80), (150, 84)], 2.6, 2.8), ([(150, 84), (136, 112)], 2.6, 2.8)],
-        passages=[([(85, 149), (85, 136)], 4)],
-        cells=[(6, 130, 14, 138), (156, 128, 164, 136), (40, 10, 48, 16)],
-        cell_links=[([(34, 118), (10, 134)], 2), ([(136, 112), (160, 132)], 2), ([(85, 22), (44, 13)], 2)],
-        rocks=[([(70, 60), (74, 56)], 2.0, 961), ([(100, 88), (106, 86)], 1.8, 962),
-               ([(60, 90), (64, 94)], 1.6, 963), ([(30, 112), (36, 110)], 1.4, 964),
-               ([(140, 106), (134, 104)], 1.5, 965), ([(78, 16), (82, 12)], 1.6, 966)],
-        pools=[(88, 74, 18.0, 10.0, 0.65)],
-        bosses=[(34, 118, "Tinkerer Gizlock"), (24, 58, "Glimmerback"), (138, 112, "Landslide"),
-                (150, 84, "Meliora, Daughter of the Falls"), (58, 70, "Rotgrip"), (85, 18, "Princess Theradras")],
-        final="Princess Theradras",
-        heroic_bosses=[(148, 40, "The Echo of Zaetar")],
-        dressing=[("mu_rift_crystal", 76, 124, 4, True), ("ud_crystal_violet", 94, 124, 4, True),
-                  ("gob_steam_drill", 26, 112, 4, True), ("gob_dynamite_crate", 40, 124, 3, True),
-                  ("na_gear_crate", 28, 124, 3, True), ("sk_buried_machine", 42, 112, 4, True),
-                  ("sk_crystal_boulder", 130, 106, 4, True), ("mu_rift_crystal", 144, 116, 4, True),
-                  ("tw_stepped_falls", 88, 54, 6, True), ("tw_waterfall_pond", 108, 66, 4, True),
-                  ("mg_lily_cluster", 70, 80, 2, False), ("tw_reed_marsh", 106, 84, 3, False),
-                  ("wt_crystal_shard", 62, 62, 3, True), ("sk_crystal_gold", 112, 74, 4, True),
-                  ("ds_earthmother_shrine", 85, 12, 5, True), ("fr_root_throne", 74, 22, 4, True),
-                  ("mu_rift_crystal", 96, 24, 4, True), ("cs_root_heart", 100, 16, 4, True),
-                  ("ash_druid_altar", 148, 34, 4, True), ("ash_glow_mushrooms", 142, 44, 2, False),
-                  ("sk_crystal_gold", 16, 54, 4, True), ("mu_rift_crystal", 32, 66, 4, True),
-                  ("mg_lily_cluster", 146, 90, 2, False), ("tw_crystal_lily_pond", 156, 80, 3, False)],
-    ),
-}
-
-#: each wing's door, on its scaled map's bottom edge
-DOOR = {f: _door(f) for f in WINGS}
-
-#: every boss in every wing (tools/build_maraudon_content.py checks it)
-BOSSES = {}
-SKIPPED = []
-
-
-def _props():
-    import glob
-    import os
-    _more_props()
-    for f in glob.glob("assets/props/interiors/*.png") + glob.glob("assets/props/town/*.png") + \
-            glob.glob("assets/tiles/feralas/writhing_deep_props/*.png"):
-        _LP._PROP_INDEX.setdefault(os.path.basename(f)[:-4], f)
-
-
-def build_mouth():
-    W, H = 96, 72
-    zone = Tilemap(MOUTH, W, H, DESC[MOUTH])
-    zone.is_cave = False                       # no monsters: the Scarlet Monastery grounds' way
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    chamber(b, 48, 40, 20, 6, 901, 0.8)
-    chamber(b, 30, 32, 8, 3, 902, 1.0)
-    chamber(b, 66, 32, 8, 3, 903, 1.0)
-    for pts, w0, w1 in ([(48, 64), (48, 46)], 3.6, 4.0), ([(28, 36), (8, 36)], 3.0, 3.4), \
-            ([(68, 36), (88, 36)], 3.0, 3.4), ([(48, 24), (48, 8)], 3.4, 3.8):
-        tube(b, pts, w0, w1, ph=0.3)
-    for pts in ([(48, 71), (48, 62)], [(10, 36), (1, 36)], [(86, 36), (95, 36)], [(48, 10), (48, 1)]):
-        b.corridor(pts, width=3)
-    rock(zone, [(44, 42), (48, 38), (52, 42)], 2.0, 904)
-    doors = [MOUTH_DOOR] + list(MOUTH_DOORS.values())
-    for (dx, dy) in doors:
-        for d in (-1, 0, 1):
-            if 0 <= dy + d < H:
-                zone.collision_layer[dy + d][dx] = None
-            if 0 <= dx + d < W:
-                zone.collision_layer[dy][dx + d] = None
-    start = (48, 67)
-    _seal(zone, start)
-    _LP.SKIPPED.clear()
-    _props()
-    _dress(b, dict(dressing=[("sk_crystal_gold", 24, 30, 4, True), ("mu_rift_crystal", 34, 46, 4, True),
-                             ("ud_crystal_violet", 72, 30, 4, True), ("cs_crystal_tree_violet", 62, 46, 5, True),
-                             ("ds_spirit_cairn", 40, 54, 3, True)]))
-    SKIPPED.extend((MOUTH,) + s for s in _LP.SKIPPED)
-    _seal(zone, start)
-    seen = _reach(zone, start)
-    missing = [d for d in doors if d not in seen]
-    if missing:
-        raise AssertionError((MOUTH, "doors unreachable", missing))
-    zone.add_subzone(MOUTH, 0, 0, W, H)
-    zone.boss_positions = []
-    zone.heroic_boss_positions = []
-    return zone, b
-
-
-def scaled(name):
-    """The wing's plan at SCALE: every position and room grown, tubes and rock a little wider (sqrt of the scale)."""
-    P = FLOOR[name]
-    k = SCALE ** 0.5
-    W, H = _size(name)
-    door = _door(name)
-    return dict(
-        size=(W, H), start=(door[0], door[1] - 4), door=door, final=P["final"],
-        rooms={},
-        caverns=[(_s(cx), _s(cy), r * SCALE, lobes, seed, squash) for (cx, cy, r, lobes, seed, squash) in P["caverns"]],
-        subzones={n: (_s(x), _s(y), _s(w), _s(h)) for n, (x, y, w, h) in P["subzones"].items()},
-        tubes=[([_pt(q) for q in pts], w0 * k, w1 * k) for pts, w0, w1 in P["tubes"]],
-        passages=[([door, (door[0], door[1] - _s(14))], 4)] +
-                 [([_pt(q) for q in pts], w) for pts, w in P["passages"][1:]],
-        cells=[(_s(x0), _s(y0), _s(x0) + (x1 - x0), _s(y0) + (y1 - y0)) for (x0, y0, x1, y1) in P["cells"]],
-        cell_links=[([_pt(q) for q in pts], w) for pts, w in P["cell_links"]],
-        rocks=[([_pt(q) for q in pts], w * k, seed) for pts, w, seed in P["rocks"]],
-        pools=[(_s(cx), _s(cy), rx * SCALE, ry * SCALE, deep) for (cx, cy, rx, ry, deep) in P["pools"]],
-        bosses=[(_s(x), _s(y), n) for (x, y, n) in P["bosses"]],
-        heroic_bosses=[(_s(x), _s(y), n) for (x, y, n) in P["heroic_bosses"]],
-        dressing=[(n, _s(x), _s(y), h, solid) for (n, x, y, h, solid) in P["dressing"]],
-    )
-
-
-def _nearest_floor(zone, x, y, seen, rad=6):
-    if (x, y) in seen:
-        return (x, y)
-    best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1) for dx in range(-rad, rad + 1)
-                if (x + dx, y + dy) in seen), default=None)
-    return None if best is None else (best[1], best[2])
-
-
-def build_floor(name):
-    if name == MOUTH:
-        return build_mouth()
-    spec = scaled(name)
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (cx, cy, r, lobes, seed, squash) in spec["caverns"]:
-        chamber(b, cx, cy, r, lobes, seed, squash)
-    for pts, w0, w1 in spec["tubes"]:
-        for a, c in zip(pts, pts[1:]):                 # a bent tube comes out broken: one straight tube a leg
-            tube(b, [a, c], w0, w1, ph=0.4)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for pts, w, seed in spec["rocks"]:
-        rock(zone, pts, w, seed)
-    from tools.handbuilt_vot_caves import _apply_pools
-    _apply_pools(zone, spec["pools"], shallow_only=False)
-    door = spec["door"]
-    for d in (-1, 0, 1):
-        if 0 <= door[1] + d < H:
-            zone.collision_layer[door[1] + d][door[0]] = None
-        if 0 <= door[0] + d < W:
-            zone.collision_layer[door[1]][door[0] + d] = None
-    _seal(zone, spec["start"])
-    _LP.SKIPPED.clear()
-    _props()
-    _dress(b, spec)
-    SKIPPED.extend((name,) + s for s in _LP.SKIPPED)
-    _seal(zone, spec["start"])
-    fixed, heroic = [], []
-    seen = _reach(zone, spec["start"])
-    for out, key in ((fixed, "bosses"), (heroic, "heroic_bosses")):
-        for (x, y, n) in spec[key]:
-            spot = _nearest_floor(zone, x, y, seen)      # the plan's spot, grown: the nearest floor to it
-            if spot is None:
-                raise AssertionError((name, "boss with no floor near its spot", n, x, y))
-            out.append((spot[0], spot[1], n))
-    zone.heroic_boss_positions = heroic
-    for (x, y, n) in fixed + heroic:
-        BOSSES[n] = (name, x, y)
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(door[0], door[1], "door")] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((name, "unreachable", missing))
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, (x0, y0, w, h) in spec["subzones"].items():
-        zone.add_subzone(rname, x0, y0, w, h)
-    return zone, b
-
-
-def build_all():
-    BOSSES.clear()
-    SKIPPED.clear()
-    return {f: build_floor(f)[0] for f in FLOORS}
-
-
-def build_mouth_baked():
-    return build_floor(MOUTH)[0], None
-
-
-def build_orange_baked():
-    return build_floor(ORANGE)[0], None
-
-
-def build_purple_baked():
-    return build_floor(PURPLE)[0], None
-
-
-def build_inner_baked():
-    return build_floor(INNER)[0], None
-
-
-def trash(name):
-    """The plan's packs, grown to the wing's scale."""
-    return [[(_s(x), _s(y), m, lvl) for (x, y, m, lvl) in p] for p in _plan_trash(name)]
-
-
-def _plan_trash(name):
-    """Packs of four and five. The Wicked Grotto: the Maraudine who stayed, the satyrs who came down, and the cursed
-    growth. Foulspore Cavern: spore, slime and thorn, and the poisoned water's creatures. Earth Song Falls: Theradras's
-    own stone children, the lake's crocolisks and Gizlock's diggers."""
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    if name == ORANGE:
-        SC, MR, GS, GT = "Deep Maraudine Stonecaller", "Deep Maraudine Raider", "Grotto Satyr", "Grotto Trickster"
-        TL, OS = "Cursed Thornlasher", "Orange Crystal Shardling"
-        pack(44, (70, 108, MR), (76, 112, MR), (83, 107, SC), (72, 100, OS))
-        pack(44, (40, 98, MR), (35, 104, SC), (42, 92, MR), (34, 90, OS), (44, 98, SC))
-        pack(45, (111, 92, TL), (107, 96, TL), (116, 89, OS), (102, 98, TL))
-        pack(45, (118, 72, TL), (122, 86, TL), (128, 70, OS), (114, 82, TL), (132, 84, OS))
-        pack(45, (70, 76, GS), (78, 74, GT), (84, 78, GS), (74, 82, GS))
-        pack(46, (66, 68, GS), (62, 60, GT), (68, 52, GS), (60, 70, GT), (64, 64, GS))
-        pack(46, (92, 64, GS), (95, 61, GT), (90, 72, GS), (98, 68, GT))
-        pack(46, (50, 72, MR), (46, 74, SC), (54, 72, GT), (42, 78, MR))
-        pack(47, (60, 26, TL), (54, 20, GT), (62, 14, TL), (56, 28, GS), (49, 16, TL))
-        pack(47, (84, 26, GS), (90, 22, GT), (88, 30, TL), (82, 32, GS))
-        pack(45, (16, 53, MR), (28, 54, SC), (18, 42, MR), (28, 44, OS))
-        pack(46, (120, 56, GS), (133, 56, GT), (122, 44, GS), (134, 44, GT), (128, 58, GS))
-    elif name == PURPLE:
-        FC, SS, FO, NS = "Foulspore Creeper", "Spore Shambler", "Foulspore Ooze", "Noxious Slime"
-        RB, MT = "Rot Beetle", "Bloated Mire Toad"
-        pack(46, (70, 106, SS), (78, 108, SS), (82, 100, RB), (68, 98, RB))
-        pack(46, (104, 98, FO), (108, 92, NS), (112, 100, FO), (120, 88, NS), (126, 92, FO))
-        pack(47, (128, 104, NS), (122, 108, FO), (132, 98, MT), (118, 100, MT))
-        pack(47, (44, 92, FC), (40, 86, FC), (36, 96, RB), (45, 84, FC))
-        pack(47, (24, 92, FC), (20, 86, RB), (28, 98, FC), (22, 80, RB), (34, 80, FC))
-        pack(48, (70, 68, SS), (80, 70, RB), (76, 58, SS), (68, 60, FO))
-        pack(48, (32, 46, FC), (36, 52, SS), (48, 48, FC), (52, 42, SS), (30, 38, FC))
-        pack(48, (40, 28, MT), (48, 30, SS), (34, 30, MT), (44, 25, FC))
-        pack(49, (96, 38, FO), (102, 44, NS), (92, 30, FO), (100, 22, NS), (108, 44, FO))
-        pack(49, (118, 30, SS), (124, 24, NS), (122, 36, RB), (112, 20, SS))
-        pack(47, (132, 68, FO), (146, 66, NS), (136, 56, NS), (148, 60, FO))
-        pack(48, (68, 26, SS), (82, 24, FC), (70, 17, RB), (80, 30, SS), (76, 28, FC))
-    else:
-        GD, SG, SH, BH = "Gizlock's Digger", "Theradrim Guardian", "Theradrim Shardling", "Deepstone Behemoth"
-        FC, CL = "Falls Crocolisk", "Constrictor Vine"
-        pack(49, (78, 132, SH), (84, 124, SH), (92, 132, SG), (88, 136, SH))
-        pack(49, (44, 120, GD), (40, 126, GD), (46, 114, GD), (30, 126, GD))
-        pack(50, (23, 112, GD), (30, 107, GD), (22, 120, SH), (38, 108, GD), (28, 107, SH))
-        pack(50, (126, 112, SG), (130, 118, SH), (144, 108, SH), (134, 120, SG))
-        pack(50, (140, 100, BH), (146, 112, SH), (132, 102, SH), (148, 106, SG))
-        pack(51, (70, 92, FC), (64, 86, FC), (76, 96, CL), (60, 82, CL))
-        pack(51, (104, 92, FC), (110, 86, CL), (98, 96, FC), (114, 80, CL), (102, 84, FC))
-        pack(51, (66, 56, SG), (72, 52, SH), (60, 62, CL), (64, 50, SH), (76, 56, SG))
-        pack(52, (110, 58, BH), (105, 64, SG), (116, 62, SH), (104, 54, SH))
-        pack(52, (74, 28, SG), (96, 28, SG), (79, 34, SH), (92, 34, SH), (86, 38, BH))
-        pack(50, (16, 64, SH), (32, 63, SG), (19, 52, SH), (30, 54, BH))
-        pack(51, (144, 90, CL), (156, 88, FC), (144, 78, CL), (156, 80, SH), (150, 92, FC))
-    return T
-
-
-def trash_names():
-    return {m for f in WINGS for p in trash(f) for (_x, _y, m, _l) in p}
-
 
 EFFECTS = {
     MOUTH: dict(shade={"layer": "shade_cave_vignette", "strength": 0.24},
@@ -491,30 +109,176 @@ EFFECTS = {
 }
 
 
+DS, CG, GV = "desolace/ground/ds_", "caelora/ground/cs_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
+
+
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+_AMBER = [("sk_crystal_gold", 6), ("ds_badland_boulder", 5), ("mu_rift_crystal", 5), ("ds_badland_hoodoo", 6)]
+_THORN = [("ek_thorn_bush", 4), ("cs_root_arch", 6), ("fe_vine_tangle", 4), ("ashx_nightmare_thorns", 5), ("cs_root_cocoon", 5)]
+_CENTAUR = [("ds_burial_marker", 5), ("ds_gelkis_stones", 4), ("ds_kodo_skull_giant", 4), ("ds_magram_banner", 5)]
+_SPORE = [("fe_giant_mushrooms", 6), ("ud_shroom_canopy", 7), ("pl_plague_mushrooms", 4), ("ud_shroom_tall_violet", 7), ("fr_spore_vent", 4)]
+_STONE = [("mu_rift_crystal", 5), ("sk_crystal_boulder", 5), ("sk_crag", 6), ("ds_salt_pinnacles", 5)]
+_WATER = [("mg_lily_cluster", 3), ("tw_reed_marsh", 4), ("sk_crystal_boulder", 5), ("cs_glow_mushrooms", 4), ("st_ferns_big", 4)]
+#: the caps you cross on, between the islands
+_CROSS = [((105, 146), (105, 98)), ((124, 150), (148, 138)), ((86, 150), (60, 130)), ((94, 84), (70, 66)), ((116, 82), (140, 54)), ((42, 108), (50, 72)), ((170, 120), (168, 60)), ((174, 124), (190, 100)), ((46, 46), (28, 28)), ((66, 48), (94, 32)), ((114, 28), (136, 38))]
+
+
+def _stepping():
+    """Round caps along each crossing, big and small by turns and a little off the line, so they overlap like shelf fungus."""
+    out = []
+    for i, ((x0, y0), (x1, y1)) in enumerate(_CROSS):
+        far = math.hypot(x1 - x0, y1 - y0)
+        n = max(2, round(far / 9))
+        for k in range(n + 1):
+            r, off = (9, 7, 8, 6.5)[(k + i) % 4], (0 if k in (0, n) else (2.5, -2.5, 1.5)[(k + i) % 3])
+            out.append((round(x0 + (x1 - x0) * k / n - (y1 - y0) / far * off), round(y0 + (y1 - y0) * k / n + (x1 - x0) / far * off), r, r * .82))
+    return out
+
+
+_CAPS = _stepping() + [(105, 121, 12, 10), (134, 142, 9, 7), (76, 138, 9, 7), (80, 74, 9, 8), (130, 70, 9, 8), (46, 90, 9, 8), (170, 82, 10, 8), (180, 110, 8, 7), (38, 38, 8, 7), (80, 40, 8, 7), (124, 34, 8, 7)]
+
+PLANS = {
+    MOUTH: dict(
+        seed=901, size=(96, 72), door=MOUTH_DOOR, start=(48, 66), more_doors=list(MOUTH_DOORS.values()),
+        rooms={"The Crystal Door": room(lobes((48, 42, 25, 16), (30, 34, 12, 9), (66, 34, 12, 9), (48, 58, 13, 9)), "salt", edge=[("ds_salt_pinnacles", 5), ("sk_crag", 6), ("ds_spirit_cairn", 4)]), "_west": room(poly((2, 32), (22, 30), (34, 34), (34, 40), (22, 42), (2, 40)), "amber", **_quiet), "_east": room(poly((94, 32), (74, 30), (62, 34), (62, 40), (74, 42), (94, 40)), "violet", **_quiet),
+               "_north": room(poly((44, 2), (52, 2), (54, 20), (52, 30), (44, 30), (42, 20)), "moss", **_quiet), "_pool": room(lobes((48, 39, 7, 4)), "water", **_quiet)},
+        links=[([(8, 36), (1, 36)], 7, "amber"), ([(88, 36), (95, 36)], 7, "violet"), ([(48, 6), (48, 1)], 7, "moss")], solid_floors=("water",), glows=[("amber", (255, 170, 70), 2.4, .30), ("violet", (180, 110, 255), 2.4, .30), ("moss", (130, 230, 170), 2.4, .22), ("water", (170, 220, 255), 2.2, .30)],
+        floors={"salt": (DS + "borax_crust", .66), "amber": (DS + "badland_gold", .72), "violet": (CG + "violet_rubble", .74), "moss": (GV + "cen_limestone_moss", .78), "water": (DS + "spring_water", 1.0)}, walls={"wall": (DS + "ridge_stone", .56)}, cfg=dict(ao=0.40, lip_col=(0.66, 0.62, 0.68), deep_dark=0.40, foam_col=(200, 200, 215)),
+        bosses=[], final=None, chests=[], bits=[("den_rock_rubble", 1)],
+        dressing=[*[("sk_crystal_gold", x, y, h, "core") for x, y, h in ((12, 32, 6), (22, 32, 5), (18, 41, 5))], *[("ud_crystal_violet", x, y, h, "core") for x, y, h in ((84, 32, 6), (74, 32, 5), (78, 41, 5))], *[("cs_root_crystal", x, y, 5, "core") for x, y in ((43, 18), (53, 14))], ("ds_kodo_skull_giant", 36, 54, 5, "core"), ("ds_magram_banner", 40, 58, 5, "core"), ("ds_magram_banner", 56, 58, 5, "core"), ("ds_earthmother_shrine", 48, 33, 5, "core"), ("ds_gelkis_stones", 60, 48, 4, "core")]),
+    ORANGE: dict(
+        seed=1145, size=(210, 174), door=DOOR[ORANGE], start=(105, 167),
+        rooms={"The Orange Pool": room(lobes((105, 151, 34, 17), (78, 157, 16, 11), (132, 157, 16, 11)), "mud", edge=_AMBER), "The Khans' Rest": room(poly((14, 116), (34, 110), (62, 114), (72, 124), (72, 142), (58, 152), (28, 152), (12, 140)), "barrow", edge=_CENTAUR), "The Old Kraal": room(lobes((30, 66, 25, 19), (46, 82, 14, 11)), "red", edge=[("ds_magram_stakes", 4), ("ds_unclaimed_tent", 5), ("ds_gelkis_totem", 6), ("ds_magram_trophies", 4)]),
+               "The Harvest Hollow": room(lobes((178, 116, 26, 20), (158, 130, 16, 11)), "root", edge=_THORN), "The Satyr Pens": room(poly((152, 54), (200, 54), (206, 62), (206, 80), (198, 88), (156, 88), (148, 80), (148, 62)), "clay", edge=[("fw_fel_brazier", 4), ("fw_fel_mushrooms", 4), ("ek_thorn_bush", 4)]), "Vyletongue's Court": room(poly((82, 70), (100, 62), (126, 64), (142, 76), (144, 96), (130, 110), (100, 112), (78, 102), (74, 84)), "clay", edge=[("fw_fel_brazier", 5), ("sk_crystal_gold", 6), ("satyr_throne", 5), ("rf_prison_cage", 4)]),
+               "The Twisted Grove": room(lobes((100, 32, 42, 21), (56, 28, 19, 15)), "root", edge=_THORN + [("cs_root_wall", 8), ("cs_colossal_trunk", 9)]), "Maraudos's Barrow": room(lobes((180, 27, 20, 15)), "barrow", edge=_CENTAUR), "_c1": room(lobes((9, 92, 7, 6)), "red", **_quiet), "_c2": room(lobes((198, 150, 8, 6)), "root", **_quiet), "_c3": room(lobes((146, 10, 8, 6)), "root", **_quiet)},
+        links=[([(78, 148), (62, 138)], 11, "mud"), ([(105, 140), (107, 106)], 15, "red"), ([(66, 124), (86, 98)], 10, "red"), ([(34, 116), (32, 80)], 11, "red"), ([(40, 56), (56, 38)], 11, "red"), ([(108, 68), (102, 46)], 13, "root"), ([(138, 94), (160, 110)], 11, "red"), ([(136, 150), (158, 132)], 11, "mud"), ([(180, 102), (178, 84)], 11, "root"), ([(180, 58), (180, 36)], 9, "clay"), ([(138, 30), (164, 27)], 9, "root"), ([(24, 74), (10, 90)], 6, "red"), ([(190, 128), (197, 148)], 6, "root"), ([(132, 18), (145, 11)], 6, "root")],
+        pools=[(76, 158, 10, 5, 0), (134, 158, 10, 5, 0), (88, 20, 11, 5, 0)], water=(CG + "sap_glaze", 1.0, CG + "sap_glaze", .7), glows=[("pool", (255, 190, 110), 2.0, .24), ("clay", (255, 150, 70), 1.4, .07)],
+        floors={"red": (DS + "badland_red", .78), "mud": (DS + "spring_mud", .74), "clay": ("azshara/ground/az_honey_clay", .78), "barrow": (DS + "bone_dust", .74), "root": ("deadwind/ground/dw_root_soil", 1.05)}, walls={"wall": (DS + "badland_cliff", .56)}, cfg=dict(ao=0.40, lip_col=(0.78, 0.56, 0.34), deep_dark=0.40, foam_col=(220, 190, 140)),
+        bosses=[(40, 134, "The Shrouded Khan"), (30, 66, "Kolk, the First Khan's Ghost"), (178, 114, "Meshlok the Harvester"), (178, 66, "Thessala the Thorn-Wed"), (112, 80, "Lord Vyletongue"), (104, 26, "Celebras the Cursed")], final="Celebras the Cursed", heroic_bosses=[(182, 28, "Maraudos, Last of the Four Khans")], chests=[(8, 92), (199, 151), (146, 9)],
+        dressing=[*_rows("ds_spirit_cairn", 4, (26, 54), (122, 132, 142)), ("ds_kodo_ribcage", 40, 122, 9, "core"), ("ps_barrow_mound", 22, 132, 7, "core"), ("ds_horn_ring", 30, 74, 7, "core"), *_ring("ds_magram_stakes", 4, 30, 66, 16, 12, (200, 230, 260, 290, 320, 350)), ("satyr_throne", 112, 71, 8, "core"), ("bbc_fel_bonfire", 108, 94, 6, "core"), *_ring("rf_prison_cage", 5, 108, 88, 26, 16, (150, 180, 20, 0)),
+                  # the wedding: an arch, a table, and rows of thorn bushes sat in the guests' places
+                  ("cs_root_arch", 178, 60, 8, "core"), ("dm_banquet_r", 196, 72, 5, "core"), ("sm_candelabra", 172, 61, 4, "core"), ("sm_candelabra", 184, 61, 4, "core"), *_rows("ek_thorn_bush", 4, (162, 168, 188), (72, 77, 82)), *_rows("sm_pew", 3, (159, 193), (74, 80)),
+                  ("cs_root_heart", 104, 16, 10, "core"), ("twisted_root_arch", 102, 44, 10, False), ("fr_root_throne", 88, 32, 6, "core"), ("cs_colossal_trunk", 56, 24, 11, "core"), ("cs_colossal_trunk", 128, 26, 10, "core"), ("cs_wheat_stook", 166, 122, 4, "core"), ("cs_wheat_stook", 172, 126, 4, "core"), ("cs_hay_cart", 160, 130, 5, "core"), ("ek_scarecrow", 184, 124, 6, "core"), ("ps_barrow_mound", 180, 20, 8, "core"), ("sk_crystal_gold", 105, 148, 8, "core")],
+        bits=[("den_rock_rubble", 1), ("den_leg_bones", 1)]),
+    PURPLE: dict(
+        seed=1146, size=(210, 174), door=DOOR[PURPLE], start=(105, 167),
+        rooms={"_under_poison": room(lobes((106, 90, 62, 66), (52, 98, 44, 46), (160, 100, 44, 50), (60, 48, 48, 32), (150, 46, 50, 34), (106, 142, 40, 22)), "ooze", **_quiet), "The Spore Mouth": room(lobes((105, 156, 30, 16)), "moss", edge=_SPORE), "The Noxious Pools": room(lobes((166, 134, 28, 20), (186, 146, 14, 11)), "slime", edge=[("ud_spore_vent", 4), ("pl_plague_mushrooms", 4), ("fr_spore_vent", 4), ("dw_seep_pool", 3)]), "The Thorn Gallery": room(lobes((42, 122, 27, 21), (26, 108, 13, 11)), "root", edge=_THORN + [("mu_bone_thorn_bush", 4)]),
+               "The Rotting Gallery": room(lobes((105, 92, 22, 16)), "cap", edge=_SPORE), "Veshka's Garden": room(lobes((54, 58, 28, 21), (34, 66, 13, 11)), "moss", edge=[("cs_crystal_tree_violet", 7), ("cs_glow_mushrooms", 4), ("ash_glow_mushroom_ring", 3), ("cs_mote_bush", 3)]), "The Foulspore Heart": room(lobes((156, 42, 34, 23), (178, 54, 16, 13)), "slime", edge=_SPORE + [("rf_void_crystals", 5)]),
+               "The Sunken Pool": room(lobes((192, 92, 14, 15)), "slime", edge=[("bog_reeds_cluster", 4), ("ud_spore_vent", 4), ("pl_plague_mushrooms", 4)]), "The Rot Shrine": room(lobes((104, 27, 20, 14)), "cap", edge=[("ashx_nightmare_thorns", 5), ("pl_plague_mushrooms", 4), ("wd_violet_mushrooms", 3)]), "The Mire": room(lobes((22, 22, 18, 15)), "slime", edge=[("bog_reeds_cluster", 4), ("dw_seep_pool", 3), ("ud_shroom_tall_violet", 6)]),
+               **{f"_cap{i}": room(lobes(c), "cap", **_quiet) for i, c in enumerate(_CAPS)}, "_c1": room(lobes((200, 163, 8, 6)), "slime", **_quiet), "_c2": room(lobes((9, 138, 7, 6)), "root", **_quiet), "_c3": room(lobes((196, 18, 8, 7)), "slime", **_quiet)},
+        links=[([(105, 146), (105, 98)], 5, "cap"), ([(124, 150), (148, 138)], 5, "cap"), ([(86, 150), (60, 130)], 5, "cap"), ([(94, 84), (70, 66)], 5, "cap"), ([(116, 82), (140, 54)], 5, "cap"), ([(42, 108), (50, 72)], 5, "cap"), ([(170, 120), (168, 60)], 5, "cap"), ([(174, 124), (190, 100)], 5, "cap"), ([(46, 46), (28, 28)], 5, "cap"), ([(66, 48), (94, 32)], 5, "cap"), ([(114, 28), (136, 38)], 5, "cap"), ([(188, 150), (199, 162)], 6, "slime"), ([(24, 128), (10, 137)], 6, "root"), ([(180, 34), (195, 20)], 6, "slime")],
+        solid_floors=("ooze",), glows=[("ooze", (150, 90, 220), 3.0, .34), ("cap", (200, 150, 255), 1.6, .10), ("slime", (150, 210, 70), 1.6, .10)],
+        floors={"ooze": (DS + "foulspore_poison", .86), "moss": (CG + "lilac_moss", .74), "slime": ("deadwind/ground/dw_ooze_mud", .82), "root": ("deadwind/ground/dw_root_soil", 1.0), "cap": (DS + "foulspore_cap", .82)}, walls={"wall": (CG + "wall_crystal_vault", .50)}, cfg=dict(ao=0.42, lip_col=(0.70, 0.52, 0.84), deep_dark=0.40, foam_col=(200, 160, 230)),
+        bosses=[(162, 130, "Noxxion"), (42, 122, "Razorlash"), (192, 92, "The Sludge Tyrant"), (60, 56, "Veshka, the Blighted Daughter"), (104, 27, "Ashkesh the Rot-Shaman"), (152, 42, "The Foulspore Heart")], final="The Foulspore Heart", heroic_bosses=[(22, 22, "Old Sporethroat")], chests=[(201, 164), (8, 138), (197, 17)],
+        dressing=[*_ring("ud_shroom_canopy", 9, 156, 44, 24, 15, (200, 240, 300, 340)), ("fe_giant_mushrooms", 154, 32, 11, "core"), ("cs_tree_shrine", 56, 46, 8, "core"), *_ring("cs_crystal_tree_violet", 7, 54, 60, 18, 12, (0, 40, 140)), ("ashx_demon_skull_altar", 104, 21, 6, "core"), ("dw_ooze_cauldron", 92, 27, 5, "core"), ("dw_ooze_cauldron", 116, 26, 5, "core"), ("dw_seep_pool", 160, 142, 5, "core"), ("dw_seep_pool", 176, 126, 5, "core"), ("ud_glow_pool", 188, 144, 5, "core"),
+                  *[(n, x, y, h, "wall") for n, x, y, h in (("ud_shroom_tall_violet", 74, 108, 9), ("ud_shroom_canopy", 134, 112, 10), ("ud_shroom_canopy", 78, 24, 8), ("ud_shroom_tall_violet", 144, 88, 8), ("ud_shroom_squat_ochre", 22, 88, 7), ("ud_shroom_canopy", 196, 66, 8), ("mg_lily_cluster", 88, 120, 3), ("mg_lily_cluster", 146, 104, 3), ("mg_lily_cluster", 72, 90, 3), ("ud_shroom_tall_violet", 20, 50, 8), ("cs_glow_lilies", 128, 100, 4), ("cs_glow_lilies", 150, 74, 4))]],
+        bits=[("wd_violet_mushrooms", 1), ("den_rock_rubble", 1)]),
+    INNER: dict(
+        seed=1147, size=(238, 210), door=DOOR[INNER], start=(119, 203),
+        rooms={"The Falls Approach": room(lobes((119, 186, 30, 18), (96, 178, 14, 11), (142, 178, 14, 11)), "lime", edge=_STONE), "Gizlock's Camp": room(poly((18, 150), (38, 142), (66, 146), (78, 158), (76, 176), (58, 186), (30, 184), (16, 170)), "pebble", edge=[("gob_scrap_heap", 4), ("gob_oil_drums", 3), ("gob_ore_cart", 4), ("gob_tarp_leanto", 5)]), "The Stone Deep": room(lobes((194, 158, 30, 23), (176, 174, 15, 12)), "lime", edge=_STONE + [("ds_badland_boulder", 5)]),
+               "Earth Song Falls": room(lobes((119, 104, 66, 40), (76, 84, 24, 20), (164, 82, 24, 20), (84, 130, 26, 17), (156, 130, 26, 17)), "moss", edge=_WATER), "_shore": room(lobes((114, 104, 40, 27), (142, 112, 32, 21), (98, 116, 24, 17)), "wet", **_quiet), "_lake": room(lobes((114, 104, 33, 21), (142, 112, 25, 15), (98, 116, 17, 11)), "lake", **_quiet), "_deep": room(lobes((114, 104, 23, 13), (140, 111, 17, 9)), "deep", **_quiet), "_isle": room(lobes((122, 106, 9, 6)), "moss", **_quiet),
+               "The Seat of Theradras": room(poly((86, 16), (100, 6), (138, 6), (152, 16), (154, 36), (140, 48), (98, 48), (84, 36)), "flags", edge=[("mu_rift_crystal", 6), ("ds_gelkis_stones", 5), ("sk_crag", 6)]), "The Crystal Shelf": room(lobes((36, 86, 24, 20), (28, 100, 14, 11)), "gem", edge=[("sk_crystal_gold", 6), ("mu_rift_crystal", 6), ("ud_crystal_violet", 6), ("ds_salt_pinnacles", 5)]), "The Weeping Ledge": room(lobes((212, 116, 19, 18)), "wet", edge=_WATER + [("sk_mist_fountain", 5)]),
+               "Zaetar's Grave": room(lobes((206, 54, 22, 17)), "bloom", edge=[("sk_heather_clump", 3), ("cs_mote_bush", 3), ("sk_sun_lilies", 3), ("sk_bellflowers", 3), ("ds_phacelia", 3)]), "_c1": room(lobes((12, 194, 8, 6)), "pebble", **_quiet), "_c2": room(lobes((226, 186, 8, 7)), "lime", **_quiet), "_c3": room(lobes((62, 18, 9, 7)), "flags", **_quiet)},
+        links=[([(94, 182), (72, 172)], 12, "lime"), ([(144, 182), (170, 172)], 12, "lime"), ([(119, 172), (119, 138)], 16, "lime"), ([(60, 150), (78, 132)], 11, "pebble"), ([(178, 146), (160, 132)], 11, "lime"), ([(119, 68), (119, 42)], 15, "flags"), ([(170, 74), (190, 60)], 10, "moss"), ([(60, 86), (54, 87)], 14, "moss"), ([(38, 148), (34, 104)], 10, "pebble"), ([(180, 106), (200, 114)], 12, "wet"), ([(210, 130), (200, 142)], 11, "lime"), ([(26, 180), (13, 193)], 6, "pebble"), ([(212, 172), (225, 185)], 6, "lime"), ([(90, 22), (64, 18)], 6, "flags")],
+        solid_floors=("lake", "deep"), glows=[("lake", (120, 220, 230), 3.4, .30), ("bloom", (255, 225, 160), 2.6, .24), ("gem", (255, 180, 110), 1.6, .10)],
+        floors={"lime": (GV + "cen_limestone_moss", .78), "wet": (GV + "cen_limestone_wet", .84), "moss": ("feralas/ground/fe_moss_stones", .80), "pebble": (DS + "grey_pebbles", .74), "flags": ("mulgore/ground/mu_sacred_flags", .82), "gem": (DS + "borax_crust", .62), "bloom": ("sky/ground/sk_skyflower_meadow", .84), "lake": ("ashenvale/materials/av_lake_shallow", 1.05), "deep": ("ashenvale/materials/av_lake_deep", 1.0)}, walls={"wall": (DS + "grey_cliff", .56)}, cfg=dict(ao=0.36, lip_col=(0.60, 0.70, 0.64), deep_dark=0.42, foam_col=(190, 220, 210)),
+        bosses=[(46, 164, "Tinkerer Gizlock"), (36, 86, "Glimmerback"), (194, 156, "Landslide"), (212, 116, "Meliora, Daughter of the Falls"), (70, 104, "Rotgrip"), (119, 24, "Princess Theradras")], final="Princess Theradras", heroic_bosses=[(206, 58, "The Echo of Zaetar")], chests=[(11, 195), (227, 187), (61, 17)],
+        dressing=[("tw_stepped_falls", 122, 84, 16, "wall"), ("tw_stepped_falls", 96, 90, 10, "wall"), ("tw_stepped_falls", 148, 90, 10, "wall"), ("st_sequoia_mature", 122, 107, 12, "wall"), *_ring("mg_lily_cluster", 4, 122, 106, 33, 18, (30, 70, 150, 190, 350), "wall"), ("gob_steam_drill", 36, 154, 7, "core"), ("gob_dynamite_crate", 58, 154, 4, "core"), ("gob_wrecked_harvester", 62, 176, 6, "core"), ("sk_buried_machine", 28, 168, 7, "core"), ("na_gear_crate", 52, 178, 3, "core"), ("vot_fire_pit", 48, 172, 3, "core"),
+                  *_ring("sk_crag", 9, 194, 156, 22, 15, (200, 240, 300, 340)), ("fr_root_throne", 119, 14, 10, "core"), *_rows("ds_gelkis_totem", 9, (102, 136), (20, 34)), ("ds_earthmother_shrine", 108, 12, 5, "core"), ("ds_earthmother_shrine", 130, 12, 5, "core"), ("ps_barrow_mound", 206, 48, 8, "core"), ("sk_blossom_tree", 194, 48, 8, "core"), ("sk_blossom_tree", 220, 50, 8, "core"), *_ring("sk_sun_lilies", 3, 206, 54, 12, 9, (20, 60, 100, 140, 180, 0)), ("sk_mist_fountain", 214, 104, 7, "core"), ("sk_crystal_gold", 34, 74, 9, "core"), ("ud_crystal_violet", 46, 78, 8, "core")],
+        bits=[("den_rock_rubble", 1), ("sk_wind_tuft", 1)]),
+}
+PACKS = {
+    ORANGE: [
+            (44, [(102, 151, "Deep Maraudine Raider"), (105, 153, "Deep Maraudine Raider"), (110, 150, "Deep Maraudine Stonecaller"), (103, 146, "Orange Crystal Shardling")]),
+            (44, [(63, 123, "Deep Maraudine Raider"), (60, 127, "Deep Maraudine Stonecaller"), (64, 119, "Deep Maraudine Raider"), (59, 118, "Orange Crystal Shardling"), (65, 123, "Deep Maraudine Stonecaller")]),
+            (45, [(148, 141, "Cursed Thornlasher"), (146, 143, "Cursed Thornlasher"), (151, 139, "Orange Crystal Shardling"), (143, 144, "Cursed Thornlasher")]),
+            (45, [(161, 120, "Cursed Thornlasher"), (164, 128, "Cursed Thornlasher"), (167, 119, "Orange Crystal Shardling"), (159, 126, "Cursed Thornlasher"), (169, 127, "Orange Crystal Shardling")]),
+            (45, [(103, 123, "Grotto Satyr"), (108, 122, "Grotto Trickster"), (112, 124, "Grotto Satyr"), (106, 127, "Grotto Satyr")]),
+            (46, [(91, 101, "Grotto Satyr"), (89, 96, "Grotto Trickster"), (92, 92, "Grotto Satyr"), (88, 102, "Grotto Trickster"), (90, 99, "Grotto Satyr")]),
+            (46, [(133, 87, "Grotto Satyr"), (135, 85, "Grotto Trickster"), (132, 91, "Grotto Satyr"), (136, 89, "Grotto Trickster")]),
+            (46, [(77, 111, "Deep Maraudine Raider"), (75, 112, "Deep Maraudine Stonecaller"), (80, 111, "Grotto Trickster"), (73, 114, "Deep Maraudine Raider")]),
+            (47, [(68, 33, "Cursed Thornlasher"), (65, 30, "Grotto Trickster"), (69, 26, "Cursed Thornlasher"), (66, 34, "Grotto Satyr"), (62, 27, "Cursed Thornlasher")]),
+            (47, [(123, 37, "Grotto Satyr"), (126, 35, "Grotto Trickster"), (125, 39, "Cursed Thornlasher"), (122, 41, "Grotto Satyr")]),
+            (45, [(40, 85, "Deep Maraudine Raider"), (47, 85, "Deep Maraudine Stonecaller"), (41, 78, "Deep Maraudine Raider"), (47, 80, "Orange Crystal Shardling")]),
+            (46, [(156, 82, "Grotto Satyr"), (163, 82, "Grotto Trickster"), (157, 76, "Grotto Satyr"), (164, 76, "Grotto Trickster"), (160, 84, "Grotto Satyr")]),
+    ],
+    PURPLE: [
+            (46, [(102, 134, "Spore Shambler"), (107, 135, "Spore Shambler"), (110, 130, "Rot Beetle"), (101, 129, "Rot Beetle")]),
+            (46, [(140, 138, "Foulspore Ooze"), (142, 135, "Noxious Slime"), (145, 140, "Foulspore Ooze"), (150, 132, "Noxious Slime"), (153, 135, "Foulspore Ooze")]),
+            (47, [(184, 145, "Noxious Slime"), (180, 147, "Foulspore Ooze"), (186, 141, "Bloated Mire Toad"), (178, 143, "Bloated Mire Toad")]),
+            (47, [(64, 132, "Foulspore Creeper"), (61, 128, "Foulspore Creeper"), (59, 134, "Rot Beetle"), (64, 127, "Foulspore Creeper")]),
+            (47, [(27, 113, "Foulspore Creeper"), (25, 109, "Rot Beetle"), (29, 116, "Foulspore Creeper"), (26, 106, "Rot Beetle"), (33, 106, "Foulspore Creeper")]),
+            (48, [(103, 96, "Spore Shambler"), (109, 98, "Rot Beetle"), (106, 90, "Spore Shambler"), (102, 92, "Foulspore Ooze")]),
+            (48, [(36, 68, "Foulspore Creeper"), (38, 72, "Spore Shambler"), (45, 70, "Foulspore Creeper"), (47, 66, "Spore Shambler"), (34, 64, "Foulspore Creeper")]),
+            (48, [(79, 38, "Bloated Mire Toad"), (84, 39, "Spore Shambler"), (76, 39, "Bloated Mire Toad"), (82, 36, "Foulspore Creeper")]),
+            (49, [(132, 57, "Foulspore Ooze"), (136, 61, "Noxious Slime"), (130, 53, "Foulspore Ooze"), (134, 48, "Noxious Slime"), (139, 61, "Foulspore Ooze")]),
+            (49, [(173, 55, "Spore Shambler"), (177, 52, "Noxious Slime"), (176, 59, "Rot Beetle"), (170, 50, "Spore Shambler")]),
+            (47, [(164, 99, "Foulspore Ooze"), (172, 98, "Noxious Slime"), (166, 92, "Noxious Slime"), (173, 95, "Foulspore Ooze")]),
+            (48, [(92, 33, "Spore Shambler"), (100, 33, "Foulspore Creeper"), (93, 28, "Rot Beetle"), (99, 36, "Spore Shambler"), (96, 35, "Foulspore Creeper")]),
+    ],
+    INNER: [
+            (49, [(114, 185, "Theradrim Shardling"), (118, 180, "Theradrim Shardling"), (123, 185, "Theradrim Guardian"), (120, 187, "Theradrim Shardling")]),
+            (49, [(69, 167, "Gizlock's Digger"), (66, 171, "Gizlock's Digger"), (69, 164, "Gizlock's Digger"), (60, 171, "Gizlock's Digger")]),
+            (50, [(31, 159, "Gizlock's Digger"), (35, 156, "Gizlock's Digger"), (30, 163, "Theradrim Shardling"), (40, 156, "Gizlock's Digger"), (34, 156, "Theradrim Shardling")]),
+            (50, [(171, 169, "Theradrim Guardian"), (174, 172, "Theradrim Shardling"), (182, 166, "Theradrim Shardling"), (176, 173, "Theradrim Guardian")]),
+            (50, [(205, 143, "Deepstone Behemoth"), (209, 150, "Theradrim Shardling"), (201, 144, "Theradrim Shardling"), (210, 146, "Theradrim Guardian")]),
+            (51, [(75, 134, "Falls Crocolisk"), (72, 130, "Falls Crocolisk"), (79, 136, "Constrictor Vine"), (70, 128, "Constrictor Vine")]),
+            (51, [(161, 135, "Falls Crocolisk"), (165, 131, "Constrictor Vine"), (157, 137, "Falls Crocolisk"), (167, 128, "Constrictor Vine"), (160, 130, "Falls Crocolisk")]),
+            (51, [(83, 74, "Theradrim Guardian"), (87, 72, "Theradrim Shardling"), (80, 78, "Constrictor Vine"), (82, 71, "Theradrim Shardling"), (89, 74, "Theradrim Guardian")]),
+            (52, [(157, 75, "Deepstone Behemoth"), (154, 79, "Theradrim Guardian"), (160, 77, "Theradrim Shardling"), (153, 73, "Theradrim Shardling")]),
+            (52, [(112, 53, "Theradrim Guardian"), (125, 53, "Theradrim Guardian"), (115, 57, "Theradrim Shardling"), (123, 57, "Theradrim Shardling"), (119, 59, "Deepstone Behemoth")]),
+            (50, [(32, 125, "Theradrim Shardling"), (42, 125, "Theradrim Guardian"), (34, 118, "Theradrim Shardling"), (40, 120, "Deepstone Behemoth")]),
+            (51, [(191, 115, "Constrictor Vine"), (197, 113, "Falls Crocolisk"), (191, 107, "Constrictor Vine"), (197, 109, "Theradrim Shardling"), (194, 116, "Falls Crocolisk")]),
+    ]}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED[_n], desc=DESC[_n], effects=EFFECTS[_n], packs=PACKS.get(_n, []))
+KIT = CaveKit("maraudon", PLANS)
+for _f in glob.glob("assets/props/town/tw_*.png"):          # the falls are drawn with the town pieces
+    _LP._PROP_INDEX.setdefault(os.path.basename(_f)[:-4], _f)
+FLOOR = PLANS
+BOSSES = {}
+SKIPPED = KIT.E.SKIPPED
+
+
+def build_floor(name):
+    zone, b = KIT.build(name)
+    if name == MOUTH:
+        zone.is_cave = False                       # no monsters: the Scarlet Monastery grounds' way
+    BOSSES.update({n: (name, x, y) for (x, y, n) in zone.boss_positions + zone.heroic_boss_positions})
+    return zone, b
+
+
+def build_all():
+    BOSSES.clear()
+    SKIPPED.clear()
+    return {f: build_floor(f)[0] for f in FLOORS}
+
+
+def trash(name):
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
+
+
+def trash_names():
+    return {m for f in WINGS for p in trash(f) for (_x, _y, m, _l) in p}
+
+
 def generate_floor(name):
-    zone, _b = build_floor(name)
-    if name != MOUTH:
-        from world.dungeon_packs import attach_packs
-        avoid = [DOOR[name]] + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
-        attach_packs(zone, [_snap(zone, p) for p in trash(name)], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in getattr(zone, "chest_spots", []):
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS[name].items():
-        setattr(zone, k, dict(v))
+    zone = KIT.generate(name)
+    if name == MOUTH:
+        zone.is_cave = False
     return zone
 
 
 if __name__ == "__main__":
-    zs = build_all()
-    for f, z in zs.items():
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(f, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions),
-              "| heroic", len(z.heroic_boss_positions))
-    print("skipped", SKIPPED)
-    for f in WINGS:
-        z = zs[f]
-        bad = [(x, y, m) for p in trash(f) for (x, y, m, _l) in p if not z.is_walkable(x, y)]
-        print(f, "packs in rock:", bad)
+    for n in FLOORS:
+        z = generate_floor(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(getattr(z, "trash_spawns", None) or []), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])
