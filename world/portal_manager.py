@@ -267,14 +267,14 @@ class PortalManager:
                 (150, 256): ("Central Barrens", 150, 4),
                 (150, 4): ("Ashenvale East", 110, 195),
                 (255, 45): ("Boulder Lode Mine", 50, 76),
-                (60, 150): ("Serena's Hollow", 30, 48),
+                (60, 150): ("Serena's Hollow", 42, 71),
                 (4, 92): ("Stonetalon East", 196, 96),        # west out of the Dry Hills
             },
             "Boulder Lode Mine": {
                 (50, 76): ("Northern Barrens", 255, 45),
             },
             "Serena's Hollow": {
-                (30, 48): ("Northern Barrens", 60, 150),
+                (42, 77): ("Northern Barrens", 60, 150),
             },
             "Southern Barrens": {
                 (130, 2): ("Camp Taurajo", 32, 53),

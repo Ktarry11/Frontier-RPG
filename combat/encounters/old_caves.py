@@ -164,6 +164,26 @@ ARATHI
   Ledger-Keeper Ashkin   Reads Out Your Account: (interrupt it); Settles It Tonight: a doom (dispel the magic).
   The Wrack-Drowned      Wound Into the Chain: takes somebody (burst them free); Rolls Right Over: shared by everyone (all brace).
   Brinemaw               Salt in the Bite: jumps (dispel the poison); Barnacled Shut: every blow that lands is answered (stop hitting).
+THE DEN, NIGHT WEB'S HOLLOW AND THE SCOURGE CAVE (a new player's first bosses: one thing each, and gentle)
+  Nest Guardian          The Shells Crack: more of them (kill them).
+  Broodmother Nesh'ka    All the Eggs Come In: more of them (kill them).
+  Hatchery Warden Skrix  Stands Over the Eggs: a warned blow (brace).
+  The Pale Weaver        Wrapped Up for Later: takes somebody (burst them free).
+  Scourge Abomination    Both Hooks: a warned blow (brace); Comes Apart on You: jumps (dispel the disease).
+  Ghoulmaster Krag       Rings the Dinner Bell: more of them (kill them).
+  Plaguemaster Orvyn     Reads the Label Out Loud: (interrupt it); Tries It on You First: jumps (dispel the disease).
+SERENA'S HOLLOW
+  Harpy Matriarch        The Whole Roost Comes Down: on a row (brace); Up Off the Nest: more of them (kill them).
+  Windcaller Skreeva     Calls the Updraft: (interrupt it); Dropped From Higher Up: takes somebody (burst them free).
+AZURELODE MINE
+  Overseer Ashlan Silver Nobody Goes Up Yet: more of them (kill them); The Big Pick: a warned blow (brace).
+  Grimewick the Drowned  Opens Every Valve: shared by everyone (all brace); A Lungful of Sump: slows the healer (dispel the magic).
+  Deepmuck               Muck in the Cut: jumps (dispel the poison); Goes Under for a Bit: every blow that lands is answered (stop hitting).
+DRYWHISKER DEEPS
+  Grubbis Tallow         Hot Tallow: (interrupt it); That Candle Is Yours: a doom (dispel the magic).
+  Overseer Ratch         Cracks It Again: stacks on the tank (cover them); Get Digging: more of them (kill them).
+  The Pick-Mother        That One, Boys: they go for the healer (pull them off); Swings With Both Arms: on a row (brace).
+  What They Dug Into     Fills You Up: a healing absorb (heal them free); The Sump Comes In: shared by everyone (all brace).
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -1067,3 +1087,101 @@ class TheWrackDrowned(OldCaveBoss):
 class Brinemaw(OldCaveBoss):
     MECHS = [M("spread", "Salt in the Bite", every=(4, 3), first=3, power=(0.2, 0.4), dispel="poison", school="nature"),
              M("wall", "Barnacled Shut", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25))]
+
+# ============================================================================== THE DEN, NIGHT WEB'S HOLLOW AND THE SCOURGE CAVE (a new player's first bosses: one thing each, and gentle)
+@boss("Nest Guardian")
+class NestGuardian(OldCaveBoss):
+    KIT = (0.5, 0.5)
+    MECHS = [M("summon", "The Shells Crack", creature="Husk Crawler", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("Broodmother Nesh'ka")
+class BroodmotherNeshka(OldCaveBoss):
+    KIT = (0.5, 0.5)
+    MECHS = [M("summon", "All the Eggs Come In", creature="Brood Hatchling", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("Hatchery Warden Skrix")
+class HatcheryWardenSkrix(OldCaveBoss):
+    KIT = (0.5, 0.5)
+    MECHS = [M("blow", "Stands Over the Eggs", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("The Pale Weaver")
+class ThePaleWeaver(OldCaveBoss):
+    KIT = (0.5, 0.5)
+    MECHS = [M("remove", "Wrapped Up for Later", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical")]
+
+
+@boss("Scourge Abomination")
+class ScourgeAbomination(FirstCaveBoss):
+    MECHS = [M("blow", "Both Hooks", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8)),
+             M("spread", "Comes Apart on You", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
+
+
+@boss("Ghoulmaster Krag")
+class GhoulmasterKrag(FirstCaveBoss):
+    MECHS = [M("summon", "Rings the Dinner Bell", creature="Scourge Ghoul", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("Plaguemaster Orvyn")
+class PlaguemasterOrvyn(FirstCaveBoss):
+    MECHS = [M("cast", "Reads the Label Out Loud", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="nature", punish=(3, 8)),
+             M("spread", "Tries It on You First", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
+
+# ============================================================================== SERENA'S HOLLOW
+@boss("Harpy Matriarch")
+class HarpyMatriarch(FirstCaveBoss):
+    KIT = (0.4, 0.4)
+    MECHS = [M("row", "The Whole Roost Comes Down", every=(6, 5), first=3, turns=2, power=(0.3, 0.8), school="nature"),
+             M("summon", "Up Off the Nest", creature="Roost Bonepicker", every=(8, 7), first=4, count=(1, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("Windcaller Skreeva")
+class WindcallerSkreeva(FirstCaveBoss):
+    MECHS = [M("cast", "Calls the Updraft", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="nature", punish=(3, 8)),
+             M("remove", "Dropped From Higher Up", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical")]
+
+# ============================================================================== AZURELODE MINE
+@boss("Overseer Ashlan Silvervein")
+class OverseerAshlanSilvervein(FirstCaveBoss):
+    MECHS = [M("summon", "Nobody Goes Up Yet", creature="Syndicate Prospector", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("blow", "The Big Pick", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Grimewick the Drowned")
+class GrimewickTheDrowned(FirstCaveBoss):
+    MECHS = [M("soak", "Opens Every Valve", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost"),
+             M("slow", "A Lungful of Sump", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="magic")]
+
+
+@boss("Deepmuck")
+class Deepmuck(FirstCaveBoss):
+    MECHS = [M("spread", "Muck in the Cut", every=(4, 3), first=3, power=(0.2, 0.4), dispel="poison", school="nature"),
+             M("wall", "Goes Under for a Bit", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25))]
+
+# ============================================================================== DRYWHISKER DEEPS
+@boss("Grubbis Tallow")
+class GrubbisTallow(OldCaveBoss):
+    MECHS = [M("cast", "Hot Tallow", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="fire", punish=(3, 8)),
+             M("doom", "That Candle Is Yours", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
+               school="fire", punish=(4, 8))]
+
+
+@boss("Overseer Ratch")
+class OverseerRatch(OldCaveBoss):
+    MECHS = [M("vuln", "Cracks It Again", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8)),
+             M("summon", "Get Digging", creature="Drywhisker Digger", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("The Pick-Mother")
+class ThePickMother(OldCaveBoss):
+    MECHS = [M("fixate", "That One, Boys", every=(5, 4), first=3, creatures=["Drywhisker Tunneler"]),
+             M("row", "Swings With Both Arms", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical")]
+
+
+@boss("What They Dug Into")
+class WhatTheyDugInto(OldCaveBoss):
+    MECHS = [M("absorb", "Fills You Up", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="frost",
+               punish=(3, 8)),
+             M("soak", "The Sump Comes In", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost")]

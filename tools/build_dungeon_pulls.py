@@ -45,9 +45,6 @@ CONFIG = {
     # pulls each; The Vault-Thing is down there behind a knock-through and is reached last either
     # way you walk the keep.
     "Stromgarde Keep": dict(p_main=4, p_rare=1, rares=(), top_up=True),
-    # Drywhisker is four stacked galleries joined by three inclines - the route is forced, so
-    # three pulls a boss rather than four, same reasoning as Durnholde.
-    "Drywhisker Deeps": dict(p_main=4, p_rare=1, rares=(), top_up=True),
 }
 
 ROLE = {"humanoid_warrior": "melee", "beast_large": "melee", "elemental_bruiser": "melee", "undead_basic": "melee",

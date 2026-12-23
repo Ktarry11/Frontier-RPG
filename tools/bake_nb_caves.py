@@ -1,8 +1,7 @@
 """
-Bake the two Northern Barrens caves: Boulder Lode Mine (quarried rock + a blue-violet crystal vein chamber) and
-Serena's Hollow (weathered cliff gorge + a woven-nest roost).
+Bake Boulder Lode Mine (quarried rock + a blue-violet crystal vein chamber). Serena's Hollow is tools/bake_last_caves.py.
 
-    PYTHONPATH=. python3 tools/bake_nb_caves.py [boulder_lode_mine|serenas_hollow ...] [--preview DIR]
+    PYTHONPATH=. python3 tools/bake_nb_caves.py [boulder_lode_mine] [--preview DIR]
 
 The 8 source textures (assets/tiles/boulder_lode_mine/*.png, assets/tiles/serenas_hollow/*.png) are tall (~300x612)
 and NOT seamless, so the first run makes 256px seamless copies in each folder's materials/ dir and the Durotar cave
@@ -15,7 +14,6 @@ from PIL import Image
 
 from tools import bake_durotar_caves as BD
 from tools import handbuilt_boulder_lode as BL
-from tools import handbuilt_serenas_hollow as SH
 from tools.bake_durotar_caves import M, TEX, dim
 
 SIZE = 256
@@ -63,30 +61,8 @@ def spec_lode():
     )
 
 
-def spec_hollow():
-    f = make_seamless("serenas_hollow", "floor")
-    fn = make_seamless("serenas_hollow", "floor_nest")
-    w = make_seamless("serenas_hollow", "wall")
-    wn = make_seamless("serenas_hollow", "wall_nest")
-    R = SH.ROOMS
-    rx, ry = R["roost"][:2]
-    sx, sy = R["ledge"][:2]
-    ax, ay = R["nest_a"][:2]
-    return dict(
-        build="build_serenas_hollow_baked", seed=311, slug="serenas_hollow",
-        materials={"floor": M(f), "nest_f": M(fn), "wall": M(w), "nest_w": M(wn)},
-        floor_keys=["floor", "nest_f"],
-        wall_keys=["wall", "nest_w"],
-        floors={"nest_f": [(rx, ry, 22, 11), (sx, sy, 10, 8), (ax, ay, 9, 7), (R["nest_w"][0], R["nest_w"][1], 8, 7)]},
-        walls={"nest_w": [(rx, ry, 27, 15)]},
-        pools=[],
-        cfg=dict(ao=0.46, depth=0.85, lip=20, lip_col=(0.82, 0.70, 0.55), deep_dark=0.4,
-                 foam_col=(220, 210, 190), glows=[]),
-    )
-
-
-MODULES = {"boulder_lode_mine": BL, "serenas_hollow": SH}
-SPECS = {"boulder_lode_mine": spec_lode, "serenas_hollow": spec_hollow}
+MODULES = {"boulder_lode_mine": BL}
+SPECS = {"boulder_lode_mine": spec_lode}
 
 if __name__ == "__main__":
     pv = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None

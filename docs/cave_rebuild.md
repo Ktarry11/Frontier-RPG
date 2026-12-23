@@ -144,6 +144,14 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | Stratholme | Everything on Market Row's burned but the Postmaster's, and his post's stacked and ready to go |
 | Stratholme: Service Entrance | There's a queue of meat wagons nose to tail down the whole of the Gauntlet |
 | Stratholme: Slaughter Square | The Baron keeps a stall for his horse, with fresh hay in it |
+| The Den | There's a sword in a stone on an island in the middle of the lake, and you can't get to it |
+| Night Web's Hollow | The whole cave's one web, and the threads are what you're walking on |
+| Scourge Cave | The cult aren't digging the bones up. There's scaffolding and winches all the way down the ribs, because they're wiring them back together |
+| Serena's Hollow | There's a whole wagon up on the top ledge, and nobody's worked out how the harpies carried it |
+| Azurelode Mine | The pump's still running, and it's been pumping the water in |
+| Drywhisker Deeps | There's a ring of candles round one bigger candle, and the kobolds bow to it |
+| The Survivors' Cave | There are five of them, and a lot more chairs than that round the fire |
+| The Venture Co. Mine | The iron door at the end's barred from this side, and somebody's put a chair in front of it |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and

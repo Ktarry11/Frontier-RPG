@@ -1,23 +1,15 @@
 """
-Hand-built layouts for Deathknell's two caves (2026-10-22):
+Hand-built layout for Deathknell's Scarlet Crypt (2026-10-22). Night Web's Hollow is in tools/handbuilt_last_caves.py.
 
-  Night Web's Hollow   90x75   a SPIDER WEB: a spiral strand winds in to the Broodmother, radial threads
-                               cut across the turns, a brood chamber hangs in every corner
-                               (portal 45,71 / boss Broodmother Nesh'ka 45,34)
   Scarlet Crypt        95x80   a CRUCIFORM crusader crypt: gatehouse, long nave, two ring-shaped catacombs
                                (a bone ossuary west, a candle reliquary east), a chapel crossing with a
                                transept each side, and the Inquisitor's sanctum at the head of the nave
                                (portal 47,76 / boss High Inquisitor Fairbanks 47,11)
 
-Both are CAVES, not dungeons: boss + named rares are pinned (zone.boss_positions), trash comes from the random
+A CAVE, not a dungeon: boss + named rares are pinned (zone.boss_positions), trash comes from the random
 per-tile roll (zone.fixed_spawns = False).  Hand-placed mobs are for full multi-boss dungeons only.
 
-Portal contracts (world/portal_manager.py): Deathknell (17,21) <-> Night Web's Hollow (45,71);
-Deathknell (83,19) <-> Scarlet Crypt (47,76).
-
-LAYOUT VARIETY: Deathknell's valley is a lobed flower.  Night Web's Hollow is a spiral + radial threads (a web),
-Scarlet Crypt a formal cross with two circular catacombs - neither is a spine with symmetric wings, and neither
-matches the Den (lake hall), Echo's rotunda / C-warren or Durotar's caves.
+Portal contract (world/portal_manager.py): Deathknell (83,19) <-> Scarlet Crypt (47,76).
 
 Prop rule (Kyle): less is more, props logical for the room, a few centrepieces.
 """
@@ -75,140 +67,6 @@ def wall_disc(zone, cx, cy, r):
         for x in range(int(cx - r) - 1, int(cx + r) + 2):
             if (x - cx) ** 2 + (y - cy) ** 2 < r * r and 1 <= x < zone.width - 1 and 1 <= y < zone.height - 1:
                 zone.set_tile(x, y, "rock", "collision")
-
-
-# =================================================================== NIGHT WEB'S HOLLOW
-NWH_W, NWH_H = 90, 75
-NWH_PORTAL = (45, 71)
-NWH_C = (45, 34)
-NWH_BOSS = (45, 34)
-NWH_RARES = [(12, 12), (79, 58)]            # named rares - NW hatchery, SE brood chamber (named in the content pass)
-NWH_CHESTS = [(45, 22), (80, 10), (9, 59)]
-RX, RY = 31.0, 25.0
-TURNS = 2.0
-
-
-def _web_s(f):
-    return 1.0 - 0.62 * f
-
-
-def web_pt(f):
-    th = math.radians(90 + 360 * TURNS * f)
-    s = _web_s(f)
-    return (NWH_C[0] + RX * s * math.cos(th), NWH_C[1] + RY * s * math.sin(th))
-
-
-def web_at(deg, turn):
-    """Point on the spiral at compass angle `deg` (y down) on the given turn (0 = outer)."""
-    f = ((deg - 90) % 360) / (360 * TURNS) + turn / TURNS
-    return web_pt(f)
-
-
-def build_nwh():
-    zone, L = _cave("Night Web's Hollow", NWH_W, NWH_H,
-                    "A spider-infested burrow beneath Deathknell: one long silk strand spiralling in to the Broodmother.",
-                    NWH_PORTAL)
-    b = L.b
-    cx, cy = NWH_C
-
-    # the Maw (entrance) and the first throat of the strand
-    cavern(b, 45, 67, 11, 5, 0, 0.4)
-    tube(b, [(45, 62), (45, 58)], 4)
-    # the spiral strand: outer turn -> inner turn -> the nest
-    N = 56
-    line = [web_pt(i / N) for i in range(N + 1)]
-    tube(b, line, 5.2, 4.2, ph=0.7)
-    cavern(b, cx, cy, 10, 8, 0, 0.5)                                     # Nesh'ka's Nest
-    tube(b, [line[-1], (cx, cy + 4)], 3.4)
-    # radial threads: short straight silk lines that cut across the turns and make shortcuts
-    for deg in (270, 0):
-        a, c = web_at(deg, 0), web_at(deg, 1)
-        tube(b, [a, c], 3.0)
-    # the direct strand: straight from the Maw to the second ring, so the outer turn (and its four brood chambers)
-    # is the optional scenic route and the cave is not a long walk to its heart (Kyle: it is a STARTING cave)
-    a, c = web_at(90, 0), web_at(90, 1)
-    tube(b, [a, c], 4.2)
-    # a brood chamber in every corner, each hung off the outer turn; the south two also loop back to the Maw
-    cavern(b, 12, 12, 9, 7, -20, 1.2)                                    # The Hatchery (NW)
-    p = web_at(225, 0)
-    tube(b, [p, ((p[0] + 19) / 2, (p[1] + 15) / 2), (19, 14)], 3.2, ph=0.3)
-    cavern(b, 78, 12, 9, 7, 20, 2.0)                                     # The Silk Larder (NE)
-    p = web_at(315, 0)
-    tube(b, [p, ((p[0] + 72) / 2, (p[1] + 14) / 2), (72, 14)], 3.2, ph=0.9)
-    cavern(b, 11, 58, 8, 6, 10, 0.8)                                     # The Drained Pit (SW)
-    p = web_at(135, 0)
-    tube(b, [p, ((p[0] + 16) / 2, (p[1] + 56) / 2), (16, 56)], 3.2, ph=0.2)
-    tube(b, [(19, 60), (27, 64), (35, 65)], 3.2, ph=1.4)                 # pit -> Maw (loop)
-    cavern(b, 79, 58, 8, 6, -10, 1.7)                                    # The Brood Chamber (SE)
-    p = web_at(45, 0)
-    tube(b, [p, ((p[0] + 74) / 2, (p[1] + 54) / 2), (74, 54)], 3.2, ph=1.1)
-    tube(b, [(71, 60), (63, 64), (55, 65)], 3.2, ph=0.6)                 # chamber -> Maw (loop)
-    # the nest's back alcove (chest)
-    cavern(b, 45, 22, 6, 3, 0, 0.3)
-    tube(b, [(45, 27), (45, 24)], 3)
-
-    _subzones(zone, [("The Maw", 33, 61, 24, 13), ("The Outer Strand", 14, 9, 62, 56),
-                     ("The Inner Strand", 27, 20, 38, 34), ("Nesh'ka's Nest", 33, 17, 25, 24),
-                     ("The Hatchery", 2, 3, 22, 18), ("The Silk Larder", 66, 3, 22, 18),
-                     ("The Drained Pit", 2, 50, 20, 16), ("The Brood Chamber", 68, 50, 20, 16)],
-              "Night Web's Hollow")
-
-    _finish(L, zone, NWH_PORTAL, [(NWH_BOSS[0], NWH_BOSS[1], "Broodmother Nesh'ka"),
-                              (NWH_RARES[0][0], NWH_RARES[0][1], "Hatchery Warden Skrix"),
-                              (NWH_RARES[1][0], NWH_RARES[1][1], "The Pale Weaver")], NWH_CHESTS)
-    L.critical += NWH_RARES                       # keep the named-rare spots clear of props
-
-    p = L.prop
-    # the Maw: torches either side of the mouth, a curtain of silk across the throat
-    p("den_torch", 38, 69, 4)
-    p("den_torch", 52, 69, 4)
-    p("den_web_wall", 40, 64, 5)
-    p("den_glow_mushrooms", 51, 65, 3)
-    # outer strand: just enough to say 'spiders live here'
-    for (x, y) in (web_at(180, 0), web_at(270, 0)):
-        p("den_web_boulder", round(x) + 3, round(y) + 1, 3, where=DP)
-    x, y = web_at(0, 0)
-    p("den_glow_mushrooms", round(x) - 2, round(y), 3)
-    x, y = web_at(135, 0)
-    p("spider_husk", round(x) + 2, round(y) + 1, 3)
-    x, y = web_at(270, 1)
-    p("web_tangle", round(x) - 7, round(y) + 1, 4)
-    x, y = web_at(180, 1)
-    p("den_stalagmite_pair", round(x) - 2, round(y) + 3, 4, solid="core")
-    x, y = web_at(90, 1)
-    p("den_glow_mushrooms", round(x) + 3, round(y) - 1, 3)
-    # the Hatchery (NW): the eggs
-    p("egg_cluster_a", 6, 13, 4, solid="core", where=DEN)
-    p("egg_cluster_b", 16, 15, 4, solid="core", where=DEN)
-    p("den_egg_cluster", 8, 16, 4, solid="core")
-    p("den_eggshell_pile", 14, 9, 2)
-    # the Silk Larder (NE): cocoons of the unlucky
-    p("den_web_cocoon", 75, 11, 4)
-    p("den_web_cocoon", 82, 14, 4)
-    p("cocoon_victim", 75, 8, 4)
-    p("den_dead_recruit", 80, 16, 3)
-    p("den_backpack", 73, 15, 2)
-    # the Drained Pit (SW): husks and bones
-    p("den_chitin_husk", 9, 56, 3)
-    p("den_leg_bones", 14, 62, 2)
-    p("spider_husk", 8, 62, 3)
-    p("den_rock_rubble", 13, 55, 2)
-    # the Brood Chamber (SE): nests
-    p("spider_nest", 84, 55, 4, solid="core")
-    p("den_egg_cluster", 74, 60, 4, solid="core")
-    p("den_eggshell_pile", 84, 61, 2)
-    # Nesh'ka's Nest: the mound behind her, eggs and silk to the sides
-    p("den_nest_mound", 45, 29, 6, solid="core", avoid=2)
-    p("den_egg_cluster", 37, 31, 4, solid="core")
-    p("den_egg_cluster", 53, 31, 4, solid="core")
-    p("den_web_wall", 38, 38, 5)
-    p("den_web_wall", 52, 38, 5)
-    p("spider_nest", 45, 41, 4, solid="core")
-    # back alcove
-    p("den_eggshell_pile", 41, 21, 2)
-
-    L.finish([NWH_PORTAL, NWH_BOSS] + NWH_CHESTS + NWH_RARES)
-    return zone, L
 
 
 # ======================================================================= SCARLET CRYPT
@@ -343,7 +201,8 @@ def _gen(build, slug):
 
 
 def generate_night_webs_hollow():
-    return _gen(build_nwh, "nwh")
+    from tools.handbuilt_last_caves import generate          # rebuilt on the cave kit (22 Dec 2026)
+    return generate("Night Web's Hollow")
 
 
 def generate_scarlet_crypt():

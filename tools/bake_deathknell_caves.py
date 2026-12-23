@@ -1,7 +1,7 @@
 """
 Bake the two Deathknell cave paintings.
 
-    python3 tools/bake_deathknell_caves.py [nwh|crypt ...] [--preview DIR]
+    python3 tools/bake_deathknell_caves.py [crypt] [--preview DIR]
 
 Reuses the Durotar cave baker (tools/bake_durotar_caves.bake_spec) with Deathknell's own layouts
 (tools/handbuilt_deathknell_caves) and the seamless Tirisfal materials (assets/tiles/tirisfal/materials).
@@ -15,31 +15,6 @@ from tools.bake_durotar_caves import M, dim
 TF = "tirisfal/materials/tf_"
 
 SPECS = {}
-
-# Night Web's Hollow: damp burrow earth, silk everywhere, roots in the nurseries, bone in the pit
-_web_pts = [DC.web_pt(f) for f in (0.30, 0.45, 0.60, 0.72, 0.85, 0.95)]
-SPECS["nwh"] = dict(
-    build="build_nwh", seed=131, slug="nwh",
-    materials={
-        "floor":  M(TF + "cave_floor"),
-        "web":    M(TF + "cobweb_floor"),
-        "roots":  M(TF + "root_floor"),
-        "bones":  M(TF + "bone_dirt"),
-        "wall":   M(TF + "cave_wall"),
-        "rock":   M(TF + "rock_wall"),
-    },
-    floor_keys=["floor", "web", "roots", "bones"],
-    wall_keys=["wall", "rock"],
-    floors={
-        "web": [(45, 34, 11, 9), (79, 58, 9, 7), (78, 12, 9, 7)] + [(round(x), round(y), 5, 4) for x, y in _web_pts],
-        "roots": [(12, 12, 9, 7), (45, 66, 8, 4)],
-        "bones": [(11, 58, 8, 6)],
-    },
-    walls={"rock": [(12, 12, 14, 11), (78, 12, 14, 11), (11, 58, 13, 10), (79, 58, 13, 10)]},
-    pools=[],
-    cfg=dict(ao=0.48, depth=0.88, lip=20, lip_col=(0.85, 0.95, 0.9), deep_dark=0.4,
-             foam_col=(200, 220, 220), glows=[]),
-)
 
 # Scarlet Crypt: dressed crypt stone, a bone ossuary west, marble reliquary east, scarlet tile in the sanctum
 SPECS["crypt"] = dict(
