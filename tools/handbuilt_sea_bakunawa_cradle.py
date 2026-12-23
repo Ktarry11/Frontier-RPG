@@ -6,9 +6,15 @@ to be secrets"). Nothing here says how to find it: the door is placed by tools/b
 
 BUILT LIKE A SKY MAP (world/underwater_effects, the kelp's look), one table over the deep. Its way out is its one
 portal at (55, 87); arriving puts you two tiles north of it. Content: tools/build_hidden_content.py.
+
+THE BITE (redrawn 23 Dec 2026). What you'd tell a friend: the clearing's a crescent moon, and the piece that's missing has got tooth marks round the edge. The story says it ate six of the
+seven moons. Nobody tells you what it did with them.
 """
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, dress_module
 from tools import ashenvale_engine as E
 from tools.handbuilt_worldtree_lenswatch import _poly, _seg_dist, _wob
 from world import underwater_effects as UW
@@ -43,12 +49,18 @@ def land_field(gx, gy):
     return out
 
 
+S = Shapes(W, H, 633)
+_bite = S.many([S.ell(68 + 30 * math.cos(math.radians(a)), 35 + 27 * math.sin(math.radians(a)), 7.5, 7.0, 0, 0.3, seed=4 + i % 5) for i, a in enumerate(range(60, 270, 19))]) + S.ell(72, 32, 32, 28, 0, 0.4, seed=2)
+LAND = (S.ell(53, 45, 50, 42, 0, 0.8, seed=1) - _bite) + S.stroke([(55, 92), (55, 80)], [10, 13], 0.6, seed=3)
+SHINE = LAND.grow(-1) & S.ell(68, 38, 44, 40, 0, 1.0, seed=7)
+
+
 def sea(gx, gy):
     """The drop: the blue round the table and down its holes. Extent > 0 is a fall into the deep."""
     gx = np.asarray(gx, float)
     gy = np.asarray(gy, float)
     edge = np.maximum.reduce([2.0 - gx, gx - (W - 3.0), 2.0 - gy, gy - (H - 1.0)])
-    return np.maximum(land_field(gx, gy), edge * 3.0)
+    return np.maximum(-LAND(gx, gy), edge * 3.0)
 
 
 ISLETS = []
@@ -114,6 +126,10 @@ def open_the_drop(L):
     z.sea_drop = {(int(x), int(y)) for y, x in zip(*np.nonzero(drop_mask(L)))}
 
 
+SPEC.rock = SPEC.chasm = None
+dress_module(globals(), SPEC, sunk=[], ground=[("shine", ("sky/ground/wt_glow_water.png", 0.8, 0.6), LAND - LAND.grow(-1.8), 1.8, 1.6)], glows=[(SHINE, (170, 225, 255), 8.0, 0.14)])
+
+
 def build_layout():
     AL = E.make_layout_class(SPEC, NAME, 'A round hole in the kelp forest where the moonlight comes straight down, and where the Bakunawa sleeps coiled under it, waiting for the moon.', "Eastern Kingdoms - The Eastern Sea", {}, ARRIVALS,
                              NPC_POSITIONS)
@@ -136,16 +152,16 @@ def dress(L):
         return L.prop(n, x, y, h, path_dir=d, **kw)
 
     P(SEA, 'kf_kelp_stalk', 14, 24, 8)
-    P(SEA, 'kf_kelp_stalk', 96, 24, 8)
+    P(SEA, 'kf_kelp_stalk', 20, 20, 8)
     P(SEA, 'kf_kelp_stalk', 12, 64, 8)
-    P(SEA, 'kf_kelp_stalk', 98, 70, 8)
+    P(SEA, 'kf_kelp_stalk', 84, 76, 8)
     P(SEA, 'kf_murloc_hut', 20, 24, 5)
     P(SEA, 'kf_murloc_hut', 30, 40, 5)
     P(SEA, 'kf_naga_shrine', 84, 70, 6)
-    P(SEA, 'kf_holdfast', 88, 18, 6)
+    P(SEA, 'kf_holdfast', 16, 58, 6)
     P(SEA, 'kf_gas_bladders', 60, 82, 4)
     P(SEA, 'kf_fallen_stalk', 40, 76, 4)
-    P(SEA, 'sea_glow_clam', 55, 40, 3)
+    P(SEA, 'sea_glow_clam', 24, 42, 3)
 
 
 def register_baked(zone):
