@@ -1,38 +1,31 @@
 """
-Hand-built South Western Plaguelands (180x160), level 51-54. docs/plaguelands_design.md.
+Hand-built South Western Plaguelands (180x160), level 51-54. docs/plaguelands_design.md, redrawn 22 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 16 Nov 2026: "WPL and EPL? School, strath, and maybe a new Scarlet Crusade dungeon? Keep the similar cauldron
-quests", and "The Geography can be somewhat similar with minor adjustments as the integration didn't change this too
-too much geographically. It should feel familar-ish for players."
+THE QUILT WITH HOLES BURNED IN IT. This was Lordaeron's best farmland, hedged into squares, and from above it still is: wheat, clover,
+pumpkins, plough. Each of the Scourge's cauldrons has killed everything exactly as far as it reaches, so there's a perfect circle of dead
+ground round every one of them, straight through hedge and field alike.
 
-So this is WoW's Western Plaguelands read north-up, cut across the middle. The southern half holds what a player
-remembers arriving to: the Bulwark on the Tirisfal border, the cauldrons at Felstone Field, Dalson's Tears and the
-Writhing Haunt, Andorhal's ruins, Sorrow Hill and Uther's Tomb, and Darrowmere Lake with Caer Darrow on its island.
-North WPL (Gahrron's Withering, Northridge, the Thondroril and Hearthglen's gates) is the next map up.
-
-Structure (tile coords, y down):
-
-    West gate .......... (3,84): the Bulwark's east gate (the Bulwark is its own town map, tools/handbuilt_bulwark.py;
-                         the road from Eastern Tirisfal runs through it)
+    West gate .......... (3,84): the Bulwark's east gate (its own town map, tools/handbuilt_bulwark.py)
     Bulwark Gate ....... the wall's outer works on this side (12,84): the gate, the palisade, the sewer track
-    Felstone Field ..... a farm and its cauldron in the north-west (38,40)
-    Dalson's Tears ..... a farm, a barn and a cauldron, north of the crossroads (90,36)
-    The Writhing Haunt . a haunted homestead and its cauldron in the east (146,62), over the creek
-    Andorhal ........... the ruined city in the south-west (56,116): Scourge and Forsaken fighting through it
-    Sorrow Hill ........ graves on the old road (100,128), and Uther's Tomb (114,142). The Order of the Pale Flame's
-                         keep stood here until they moved into the Bulwark (Kyle, 16 Nov 2026: "Remove Sorrow
-                         Hill and Move these people into the Bulwark"); the dead came back up the hill.
+    Felstone Field ..... a farm and its cauldron in the north-west (38,40), in the first circle
+    Dalson's Tears ..... a farm, a barn and a cauldron, north of the crossroads (90,36), in the second
+    The Writhing Haunt . a haunted homestead and its cauldron in the east (146,62), over the creek, in the third
+    Andorhal ........... the ruined city in the south-west (56,116), its street plan still there: Scourge and Forsaken fight through it
+    Sorrow Hill ........ graves on the old road (100,128), and Uther's Tomb (114,142). The Order of the Pale Flame's keep stood here
+                         until they moved into the Bulwark (Kyle, 16 Nov 2026: "Remove Sorrow Hill and Move these people into the
+                         Bulwark"); the dead came back up the hill.
     Darrowmere Lake .... the south-east (150,128); Caer Darrow is the island, reached by a causeway
     North gate ......... (96,3): on into North WPL
 
-LATER PORTALS (laid when the maps behind them exist; the ground for each is already cut):
-    North WPL (96,3), the Alterac foothills road (40,157), the Undercity sewer door (6,102), Scholomance (156,128).
+LATER PORTALS (their ground is already cut): the Alterac foothills road (40,157), the Undercity sewer door (6,102).
+The spots roads, quests and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import math
 
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/plaguelands/baked_wpl_south"
@@ -56,17 +49,16 @@ LATER_PORTALS = {
 }
 START = (12, 84)
 
-# ------------------------------------------------------------------ the plan
+S = Shapes(W, H, seed=51)
 ROADS = {
-    # the King's Road: the west gate, the Bulwark, the crossroads, the north gate
-    "kings":      ([(2, 84), (12, 84), (24, 84), (40, 83), (56, 81), (72, 79), (84, 72), (90, 58), (92, 44),
-                    (94, 28), (96, 14), (96, 2)], 3.4),
+    # the King's Road: the west gate, the crossroads, the north gate
+    "kings":      ([(2, 84), (12, 84), (30, 84), (52, 82), (72, 79), (84, 72), (93, 60), (96, 44), (98, 28), (96, 14), (96, 2)], 3.4),
     # south from the crossroads to Sorrow Hill, then east to the lake
     "sorrow":     ([(72, 79), (82, 92), (92, 108), (98, 122), (106, 128), (120, 129), (132, 128)], 3.0),
-    # the causeway to Caer Darrow (a deck over the water)
+    # the causeway to Caer Darrow
     "causeway":   ([(132, 128), (146, 128)], 2.2),
     # south-west into Andorhal and on toward the Alterac foothills
-    "andorhal":   ([(56, 81), (54, 94), (56, 106), (54, 120), (48, 136), (42, 150), (40, 158)], 3.0),
+    "andorhal":   ([(56, 81), (55, 94), (56, 106), (55, 122), (50, 138), (42, 150), (40, 158)], 3.0),
     # north-west to Felstone Field
     "felstone":   ([(30, 84), (32, 70), (36, 56), (38, 44)], 2.6),
     # east over the creek to the Writhing Haunt
@@ -74,67 +66,65 @@ ROADS = {
     # the Bulwark's south track to the sewer door
     "sewer":      ([(14, 86), (10, 94), (6, 102)], 2.0),
     # the farm lane to Dalson's Tears
-    "dalson":     ([(92, 44), (86, 38)], 2.2),
+    "dalson":     ([(96, 44), (90, 40), (86, 38)], 2.2),
 }
-
-# a slow creek out of the north, down the east side into Darrowmere
-RIVERS = [
-    ([(124, 0), (126, 24), (132, 50), (134, 66), (138, 88), (142, 106), (146, 116)], 3.0, 1.2),
-]
+#: the three dead circles: exactly round, because that's how far a cauldron reaches
+DEAD = {"felstone": (38, 45, 17), "dalson": (87, 38, 15.5), "haunt": (148, 63, 16)}
+CIRCLES = S.many([S.ell(x, y, r, r) for (x, y, r) in DEAD.values()])
+RIVERS = [([(124, -4), (122, 18), (129, 40), (131, 64), (136, 88), (142, 106), (146, 116)], 3.0, 1.2)]
 FORDS = [(131, 64, 6)]
+LAKE = S.poly([(134, 118), (138, 108), (150, 104), (164, 98), (178, 100), (192, 96), (192, 176), (150, 176), (140, 160), (136, 150), (130, 140)], 2.0, seed=2)
+ISLET = S.ell(157, 128, 11, 8.5, 0, 1.2, seed=3)
+CAUSEWAY = S.stroke([(128, 128), (150, 128)], 4.6, rough=0.3, smooth=False, seed=4)
+#: the hedges. Every field's a square off the road, each a bit off true, the way they were laid out four hundred years ago
+_ROWS = [(12, 18), (17, 37), (21, 58), (15, 74)]
+HEDGES = [
+    [(16, 24), (28, 20), (60, 19), (84, 16)], [(60, 19), (62, 36), (60, 58), (58, 74)], [(20, 60), (36, 62), (60, 58)], [(60, 58), (78, 60), (86, 62)],
+    [(62, 36), (74, 38)], [(16, 24), (18, 44), (20, 60), (18, 74)], [(108, 14), (110, 34), (108, 52), (110, 64)], [(110, 34), (122, 34)],
+    [(108, 52), (124, 50)], [(100, 76), (102, 92), (100, 106)], [(102, 92), (118, 90), (134, 94)], [(118, 90), (120, 106), (118, 120)],
+    [(140, 40), (152, 42), (168, 40)], [(152, 42), (150, 24), (152, 14)], [(134, 24), (150, 24), (168, 26)], [(140, 80), (156, 82), (170, 80)],
+    [(156, 82), (158, 96)], [(20, 92), (30, 94), (34, 104)], [(74, 96), (80, 108), (84, 118)], [(12, 116), (24, 114), (32, 120)], [(24, 114), (26, 132), (30, 146)],
+    [(70, 146), (84, 148), (100, 150)], [(116, 76), (118, 90)], [(40, 19), (41, 28)]]
+GATES = S.many([S.ell(x, y, 3.8, 3.8) for (x, y) in [
+    (44, 19), (61, 28), (61, 50), (48, 60), (70, 59), (68, 37), (18, 34), (19, 66), (109, 24), (109, 44), (116, 34), (116, 51), (101, 84), (110, 91),
+    (126, 92), (119, 98), (119, 114), (146, 41), (160, 41), (151, 33), (142, 24), (160, 25), (148, 81), (164, 81), (157, 90), (26, 93), (77, 102),
+    (18, 115), (25, 122), (27, 140), (78, 147), (92, 149), (117, 84), (30, 20), (72, 18), (82, 113), (59, 67)]])
+HEDGE = S.many([S.stroke(h, 2.7, rough=0.5, smooth=False, seed=10 + i) for i, h in enumerate(HEDGES)]) - GATES - CIRCLES.grow(0.5)
+LAND = S.poly([(-20, 72), (6, 70), (10, 48), (8, 26), (18, 12), (44, 10), (66, 12), (86, 10), (88, -10), (104, -10), (106, 8), (130, 6), (156, 8), (172, 18),
+               (170, 44), (176, 64), (172, 90), (200, 96), (200, 180), (130, 180), (122, 156), (104, 156), (84, 154), (66, 156), (52, 148), (50, 180), (30, 180),
+               (28, 150), (14, 146), (12, 128), (4, 110), (-20, 106)], rough=2.0, seed=40)
+CLEARINGS = [(12, 84, 8, 6), (22, 84, 13, 10), (38, 42, 13, 10), (88, 36, 14, 10), (146, 62, 13, 10), (56, 116, 20, 16), (102, 130, 15, 12),
+             (114, 144, 7, 5), (72, 80, 9, 7), (96, 8, 9, 6), (40, 152, 8, 6)]
+GAPS = [("ell", 3, 84, 7, 6), ("ell", 96, 3, 8, 6), ("ell", 40, 157, 7, 5), ("ell", 6, 102, 5, 4), ("ell", 22, 84, 9, 7), ("ell", 114, 144, 6, 4)]
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, clearings=CLEARINGS, gaps=GAPS, fords=FORDS, rock=S.outside(LAND),
+                water=LAKE - ISLET - CAUSEWAY, water_deep=3.0, wood=HEDGE)
+#: Andorhal: its walls are down but the streets are still there, a crossroads inside a ring
+CITY = S.ell(56, 116, 23, 18, 0, 1.2, seed=41)
+STREETS = S.many([S.ring(56, 116, 13, 3.6, 0.4, seed=42, squash=0.8), S.stroke([(34, 116), (78, 116)], 3.6, 0.4, seed=44), S.stroke([(56, 98), (55, 135)], 4, 0.4, seed=45)])
+HILL = S.ell(100, 130, 18, 12, 0, 1.0, seed=46)
 
-LAKES = {
-    "darrowmere": [(152, 130, 24, 19, 0, 0.6), (168, 112, 8, 8, 0, 1.4)],
-    "ponds": [(58, 22, 5, 3.5, 0, 0.9), (18, 132, 4, 3, 0, 2.1)],
-}
-DEEP_SHRINK = {"darrowmere": 4.0, "ponds": 1.8}
-ISLETS = [(156, 128, 9, 6.5, 0, 0.8)]           # Caer Darrow
-DECKS = [(133, 150, 127, 129)]                   # the causeway's planks (x0, x1, y0, y1)
 
-# ---- rock (impassable): hills between the farms, the ridges that hold the map's edges
-MESAS = [
-    (62, 50, 7, 5, 15), (118, 40, 6, 9, 0), (24, 108, 5, 7, 0), (80, 108, 5, 4, -10),
-    (126, 96, 4, 6, 0), (70, 140, 6, 5, 0), (160, 80, 5, 7, 0), (112, 16, 5, 6, 0),
-]
-RIDGES = [
-    ([(4, 60), (14, 54), (22, 60)], 2.4),          # shoulders the Bulwark's north
-    ([(106, 92), (114, 104), (110, 114)], 2.2),    # between the crossroads and the lake
-    ([(140, 30), (152, 40), (162, 36)], 2.6),      # the east hills above the Haunt
-]
+def _field(x0, y0, x1, y1, k):
+    return S.rect(x0, y0, x1, y1, 0.8, seed=50 + k)
 
-# ---- dead woods (impassable thickets of grey, plague-killed trees)
-WOODS = [
-    (20, 28, 10, 8, 0, 1.2), (68, 18, 8, 7, 0, 0.4), (150, 20, 9, 8, 0, 2.0), (112, 54, 6, 7, 0, 1.6),
-    (28, 140, 8, 7, 0, 0.8), (82, 150, 9, 5, 0, 2.4), (160, 64, 6, 8, 0, 0.3), (40, 100, 5, 6, 0, 1.1),
-]
-BELTS = []
-CLEARINGS = [
-    (12, 84, 8, 6),             # the west gate
-    (22, 84, 13, 10),           # the Bulwark
-    (38, 42, 13, 10),           # Felstone Field
-    (88, 36, 14, 10),           # Dalson's Tears
-    (146, 62, 13, 10),          # the Writhing Haunt
-    (56, 116, 20, 16),          # Andorhal
-    (102, 130, 15, 12),         # Sorrow Hill
-    (114, 144, 7, 5),           # Uther's Tomb
-    (72, 80, 9, 7),             # the crossroads
-    (96, 8, 9, 6),              # the north gate
-    (40, 152, 8, 6),            # the foothills road
-]
 
-GAPS = [
-    ("ell", 3, 84, 7, 6), ("ell", 96, 3, 8, 6), ("ell", 40, 157, 7, 5), ("ell", 6, 102, 5, 4),
-    ("ell", 22, 84, 11, 8), ("ell", 38, 42, 10, 8), ("ell", 88, 36, 11, 8), ("ell", 146, 62, 10, 8),
-    ("ell", 56, 116, 17, 13), ("ell", 102, 130, 12, 10), ("ell", 114, 144, 6, 4), ("ell", 72, 80, 8, 6),
-]
+WHEAT = S.many([_field(18, 21, 60, 60, 0), _field(110, 34, 126, 52, 1), _field(102, 91, 119, 122, 2), _field(134, 8, 151, 24, 3), _field(26, 114, 34, 146, 4)])
+PLOUGH = S.many([_field(61, 38, 86, 60, 5), _field(110, 8, 124, 34, 6), _field(140, 82, 157, 100, 7), _field(20, 60, 59, 79, 8), _field(70, 146, 100, 156, 9)])
+CLOVER = S.many([_field(61, 14, 108, 38, 10), _field(119, 92, 140, 118, 11), _field(152, 24, 172, 41, 12), _field(12, 92, 34, 114, 13), _field(101, 76, 117, 91, 14)])
+STUBBLE = S.many([_field(152, 8, 172, 25, 15), _field(134, 25, 152, 80, 16), _field(157, 82, 174, 100, 17), _field(74, 92, 101, 118, 18), _field(12, 115, 26, 146, 19)])
+RINGS = [S.ring(x, y, r - 0.8, 1.6) for (x, y, r) in DEAD.values()]
+HEARTS = [S.ell(x, y, 3, 2.4) for (x, y, r) in DEAD.values()]
+dress_module(globals(), SPEC, sunk=[(HILL, -1.8), (CIRCLES, 0.7)], dark=0.5,
+             ground=[("wheat", ("plaguelands/ground/pl_wheat_stubble.png", 1.18, 1.15), WHEAT, 0.98, 1.2),
+                     ("plough", ("hillsbrad/materials/hb_field.png", 0.95), PLOUGH, 0.98, 1.2),
+                     ("clover", ("moonglade/ground/mg_clover.png", 0.62, 0.62), CLOVER, 0.98, 1.2),
+                     ("stubble", ("tirisfal/materials/tf_farm_field.png", 1.0), STUBBLE, 0.98, 1.2),
+                     ("city", "plaguelands/ground/pl_ash_soil.png", CITY, 1.2, 3.0),
+                     ("street", "plaguelands/ground/pl_andorhal_paving.png", STREETS, 1.6, 0.8),
+                     ("dead", "plaguelands/ground/pl_scourge_cracked.png", CIRCLES, 1.7, 0.5)],
+             floor=[("hedge", ("dire_maul/ground/dm_hedge.png", 0.74, 0.85), HEDGE)],
+             glows=[(h, (150, 235, 60), 13.0, 0.26) for h in HEARTS] + [(r, (120, 210, 50), 1.6, 0.13) for r in RINGS])
 
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, islets=ISLETS,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"north": 4, "south": 4}, rock_rim={"west": 7, "east": 6}, gaps=GAPS, decks=DECKS, fords=FORDS,
-              thicket=(0.78, 9.0, 1.7))
-
-#: Nobody lives out here now. The Bulwark's people and the Order (down from Sorrow Hill) are in the Bulwark's own map
-#: (tools/handbuilt_bulwark.py); the Order's innkeeper and roostkeeper went to the Pale Watch.
 NPC_POSITIONS = {}
 
 SUBZONES = [   # (table_key, x, y, w, h, display_name) - later registrations win on overlap
@@ -175,11 +165,11 @@ TREES = {   # Kyle's dead oaks lead; his purple blight pines only show up inside
 
 #: painting-only patches for the baker (cx, cy, rx, ry). The baker's names are Ashenvale's: "bluebell" paints the dead
 #: crop rows here, "corrupt" the blight round each cauldron, "burned" Andorhal's ash.
-BLUEBELL_PATCHES = [(38, 42, 12, 8), (88, 36, 13, 8), (146, 62, 10, 7), (24, 60, 8, 5), (110, 80, 9, 6)]
-CORRUPT_PATCHES = [(38, 44, 6, 4), (88, 38, 6, 4), (148, 64, 6, 4), (56, 116, 9, 7)]
-BURNED_PATCHES = [(56, 116, 18, 14), (140, 56, 6, 4)]
+BLUEBELL_PATCHES = []
+CORRUPT_PATCHES = [(38, 46, 5, 4), (88, 38, 5, 4), (148, 64, 5, 4)]
+BURNED_PATCHES = [(66, 122, 6, 4)]
 PAVED_PATCHES = [(14, 84, 5, 4), (114, 144, 5, 3), (158, 126, 5, 4)]
-GRADE = (1.0, 1.05)        # (saturation, value): Kyle's ground sheet is lit already; a touch of lift
+GRADE = (1.10, 1.16)        # (saturation, value): Kyle's ground sheet is lit already; a touch of lift
 
 
 def build_layout():
@@ -199,6 +189,8 @@ def build_layout():
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
+    ys, xs = np.mgrid[0:H, 0:W]                                           # trees stand in the hedges, not out in the crops
+    L.free_mask &= (HEDGE(xs + 0.5, ys + 0.5) > -3.5) & (CIRCLES(xs + 0.5, ys + 0.5) < -2)
     E.scatter_trees(L, TREES, seed=6101, spacing=7.6, scale=1.0)       # less is more: a dead land, thinly treed
     sprinkle(L)
     E.seal_unreachable(L, START)
