@@ -62,6 +62,7 @@ class LairVenom(BossRule):
 
 @boss("Broodmother Silka")
 class BroodmotherSilka(Encounter):
+    DANGERS = ("adds",)
     OWNS = ('Web Wrap',)
     NORMAL = {"every": 5, "count": 2, "hp": 0.03, "per": 10, "wrap": False}
     HEROIC = {"every": 5, "count": 2, "hp": 0.03, "per": 22, "wrap": True, "wrap_every": 5, "free": 0.07}

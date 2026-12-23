@@ -330,7 +330,7 @@ def dress(L):
     b("forsaken_house_medium", 100, 106, 9, nudge=2)
     p(HF + "burned_house_ruin.png", 74, 104, 7)
     p(HF + "burned_house_ruin.png", 70, 92, 7)
-    b("forsaken_town_hall", 88, 84, 10, nudge=1)                  # Pyrewood Hall
+    b("forsaken_town_hall", 80, 96, 10, nudge=1)                  # Pyrewood Hall
     p("ek_farm_well", 86, 102, 4)
     p("ek_dry_fountain", 90, 98, 5)
     for x in (72, 78, 94, 100):

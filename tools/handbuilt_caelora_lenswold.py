@@ -46,7 +46,7 @@ _DIRS = (CSP, SKP, BLD)
 PORTALS = {(100, 2): CANOPY, (66, 27): "Lowstair", (22, 118): "The Specimen Vaults", (58, 188): "The Undercroft",
            (100, 200): "The Meridian Athenaeum", (198, 123): "The Coffer Ring", (1, 32): "The South Shardcut",
            (130, 218): "The Crownlands"}
-ARRIVALS = [(100, 5), (70, 28), (22, 121), (61, 188), (100, 197), (193, 122), (5, 32), (130, 214)]
+ARRIVALS = [(100, 5), (70, 28), (22, 121), (61, 188), (100, 203), (193, 122), (5, 32), (130, 214)]
 LATER_PORTALS = {}
 START = (100, 5)
 
@@ -552,7 +552,7 @@ def dress(L):
     P("ae_wall_tower", 140, 136, 9)
     # ---- the Meridian Athenaeum: the shut academy across the top of the slope, its door (the dungeon), the spiral
     # library and the archive either side, the court pool, the Undercroft's mouth in the south-west terrace
-    P("ae_academy", 100, 196, 22, nudge=0, road_ok=True)
+    L.door(BLD + "ae_academy.png", 100, 200, 18, solid=True)
     P("ae_spiral_library", 72, 198, 15)
     P("ae_archive", 128, 186, 12)
     P("ae_winged_column", 88, 184, 6)
@@ -561,7 +561,7 @@ def dress(L):
     P("ae_guard_statue", 108, 176, 5)
     P("cs_scholar_statue", 66, 180, 5)
     P("sk_dome_fragment", 137, 185, 4)
-    P("cs_chained_gate", 58, 184, 4, nudge=0, road_ok=True)
+    L.door(CSP + "cs_chained_gate.png", 58, 188, 5)
     # ---- the Crown Stair: lanterns down the last bridge
     P("sk_lantern_pillar", 126, 208, 4, solid=False)
     P("sk_lantern_pillar", 134, 208, 4, solid=False)

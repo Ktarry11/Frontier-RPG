@@ -466,6 +466,24 @@ class Layout:
         self.skipped.append((name, cx, base_y, first_bad))
         return False
 
+    def door(self, name, px, py, height, path_dir=BP, solid=False):
+        """Entrance art standing over a door: bottom-centre on the portal tile itself, which prop() won't do (it keeps
+        everything off a door). The name has to be entrance art (world/portal_art.py). solid=True walls the front of a
+        building either side of its doorway."""
+        from world.portal_art import is_entrance_art
+        path = name if name.startswith("assets/") else f"{path_dir}{name}.png"
+        if not is_entrance_art(path):
+            raise ValueError(f"{path} isn't entrance art: world/portal_art.py would take it off the door")
+        wt = max(1, round(height * _aspect(path)))
+        ax, ay = px - wt // 2, py - height + 1
+        self.z.add_landmark(path, ax, ay, wt, height, solid=False)
+        if solid:
+            for y in range(max(0, py - max(1, height // 3) + 1), py + 1):
+                for x in range(max(0, ax + round(wt * 0.12)), min(self.W, ax + round(wt * 0.88))):
+                    if (abs(x - px) > 1 or y < py) and self.z.interaction_layer[y][x] is None:
+                        self.z.collision_layer[y][x] = "landmark"
+        self.placed += 1
+
     def deco(self, name, cx, base_y, height, path_dir=CP):
         """Purely visual sprite (no collision, no checks) - dock furniture over water."""
         path = f"{path_dir}{name}.png"

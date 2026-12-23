@@ -201,7 +201,7 @@ def dress(L):
         P(SEA, "kf_ancient_column", 72, y, 7)
         P(SEA, "kf_ancient_column", 88, y, 7)
     # ---- the Throne Door: the great gate in the cliff, guard posts and the Court's banners before it
-    P(SEA, "dc_throne_door", 80, 113, 9)
+    L.door(SEA + "dc_throne_door.png", 80, 116, 8)
     P(SEA, "dc_guard_post", 70, 104, 5)
     P(SEA, "dc_guard_post", 90, 104, 5)
     P(SEA, "kf_court_banner", 74, 100, 5)

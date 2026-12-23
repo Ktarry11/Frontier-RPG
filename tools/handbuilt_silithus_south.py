@@ -202,7 +202,7 @@ def dress(L):
                          ("si_buried_roof", 52, 106, 5), ("si_buried_roof", 36, 122, 6), ("si_buried_roof", 82, 116, 5),
                          ("si_buried_tower", 38, 142, 7), ("si_buried_roof", 66, 148, 6), ("si_buried_roof", 30, 134, 5)):
         P["si"](n, x, y, h, solid="core", nudge=6)
-    P["sf"]("sf_tunnel_mouth", 58, 120, 7, solid=False, road_ok=True, nudge=0)      # the hole in the roof
+    L.door("assets/tiles/shimmering_flats/props/sf_tunnel_mouth.png", 58, 122, 7)      # the hole in the roof
     P["sf"]("tan_dead_palm", 52, 142, 7, solid="core", nudge=6)
     # ---- the Long Dunes: what the worm's left
     P["sn"]("sn_rib_bones", 178, 98, 5, solid="core", nudge=6)

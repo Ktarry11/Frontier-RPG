@@ -107,6 +107,7 @@ class GiantCrab(Encounter):
 
 @boss("Captain Silas Blackwake")
 class UndeadPirateCaptain(Encounter):
+    DANGERS = ("big hit",)
     OWNS = ('Cursed Blade',)
     NORMAL = {"every": 5, "fuse": 2, "cut": 0.3, "passes": False}
     HEROIC = {"every": 3, "fuse": 2, "cut": 3.2, "passes": True, "kit_damage": 0.8}

@@ -332,7 +332,7 @@ def dress(L):
     # ---- Azurelode Mine: the silver mine in the western rock
     # The adit is the PORTAL tile (33,60) -> Azurelode Mine, so the mouth is drawn but not solid:
     # a solid prop here would wall off the entrance it is advertising.
-    p(ENT + "ent_collapsed_mine.png", 33, 60, 7, solid=False, nudge=0)
+    L.door(ENT + "ent_collapsed_mine.png", 33, 60, 6)
     p("ek_farm_cart", 42, 64, 4)
     p("ek_ruin_wall", 34, 68, 4)
     p("ek_signpost", 48, 60, 4)

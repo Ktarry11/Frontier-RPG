@@ -165,7 +165,7 @@ def dress(L):
     B("gs_cook_stall", 66, 62, 5)
     B("gg_supply_store", 54, 40, 8)
     B("orc_bank", 84, 38, 9)
-    B("gg_forge", 100, 66, 8)
+    B("gg_forge", 105, 56, 8)
     A("mailbox_troll", 62, 58, 4)
     A("stv_troll_baskets", 58, 62, 3)
     A("stv_troll_charms", 86, 52, 4)

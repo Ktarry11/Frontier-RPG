@@ -648,9 +648,9 @@ def dress(L):
     p(A("tau_hide_tent_small"), 96, 72, 5, nudge=4)
     p(A("tau_cook_fire"), 92, 74, 3)
     p(A("tau_timber_stack"), 84, 76, 3)
-    p(A("tau_drying_rack"), 100, 76, 4, nudge=4)
+    p(A("tau_drying_rack"), 114, 78, 4, nudge=4)
     p(A("tau_totem_carved"), 92, 66, 6)
-    p(A("tau_hitching_post"), 82, 70, 3)
+    p(A("tau_hitching_post"), 84, 67, 3)
 
     # ---- the way west into Feralas: cairns either side of the trail down off the bench (19 Nov 2026) --------
     p("assets/tiles/cave_entrances/ent_gate_pass_cairns.png", 6, 151, 6, solid=False)
@@ -660,7 +660,7 @@ def dress(L):
     p(A("asp_elk_skull"), 72, 120, 2, solid=False)
     p(A("asp_talus_pile"), 90, 160, 5)
     p(A("asp_talus_pile"), 120, 158, 5)
-    p(A("asp_boulder_lichen"), 104, 146, 4)
+    p(A("asp_boulder_lichen"), 114, 150, 4)
     return n
 
 

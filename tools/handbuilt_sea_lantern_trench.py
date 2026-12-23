@@ -211,7 +211,7 @@ def dress(L):
     for (x, y) in [(60, 108), (98, 108), (30, 104)]:
         P(SEA, "ab_whispering_crack", x, y, 4)
     # ---- the Lantern Floor: the Oaren's sealed door, their light-posts dark or fallen, a stone ring, the last shrine
-    P(SEA, "ab_lantern_door", 70, 145, 8)
+    L.door(SEA + "ab_lantern_door.png", 70, 148, 7)
     for (x, y) in [(52, 128), (88, 128), (56, 140)]:
         P(SEA, "ab_dark_lightpost", x, y, 5)
     P(SEA, "ab_fallen_lightpost", 84, 140, 4)

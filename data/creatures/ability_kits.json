@@ -5654,6 +5654,16 @@
           "attack_power": 50
         },
         "boss_rework": "audit"
+      },
+      {
+        "name": "Belly Down",
+        "kind": "damage",
+        "amount": 118,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true,
+        "boss_rework": "turns_pass"
       }
     ],
     "bristleback_quilboar": [
@@ -12258,6 +12268,15 @@
           "attack_power": 40
         },
         "boss_rework": "audit"
+      },
+      {
+        "name": "Full Weight of the Shell",
+        "kind": "damage",
+        "amount": 267,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "turns_pass"
       }
     ],
     "the_broodkeeper": [
@@ -12323,6 +12342,15 @@
           "attack_power": 45
         },
         "boss_rework": "audit"
+      },
+      {
+        "name": "Mouthful of Venom",
+        "kind": "damage",
+        "amount": 315,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "turns_pass"
       }
     ],
     "larval_broodguard": [
@@ -12488,6 +12516,16 @@
           "attack_power": 40
         },
         "boss_rework": "audit"
+      },
+      {
+        "name": "Stinger Sweep",
+        "kind": "damage",
+        "amount": 143,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true,
+        "boss_rework": "turns_pass"
       }
     ],
     "gnash_hollow_maw": [
@@ -16519,6 +16557,15 @@
           "attack_power": 30
         },
         "boss_rework": "audit"
+      },
+      {
+        "name": "Snap the Big Claw",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "turns_pass"
       }
     ],
     "naga_shrine_guardian": [
@@ -17257,6 +17304,15 @@
           "attack_power": 45
         },
         "boss_rework": "audit"
+      },
+      {
+        "name": "Both Fangs Deep",
+        "kind": "damage",
+        "amount": 192,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "turns_pass"
       }
     ],
     "matriarch_velaxis": [
@@ -50792,6 +50848,16 @@
           "attack_power": 136
         },
         "boss_rework": "audit"
+      },
+      {
+        "name": "Scalding Jelly",
+        "kind": "damage",
+        "amount": 313,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true,
+        "boss_rework": "turns_pass"
       }
     ],
     "resin_mother_vexith": [
@@ -73839,6 +73905,15 @@
           "attack_power": 152
         },
         "boss_rework": "audit"
+      },
+      {
+        "name": "Break Them on the Gate",
+        "kind": "damage",
+        "amount": 684,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "turns_pass"
       }
     ],
     "huntsman_radley": [
@@ -75948,15 +76023,18 @@
       },
       {
         "name": "Blighted Bark",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 314,
         "cooldown": 6,
         "mana_cost": 0,
         "school": "nature",
-        "duration": 3,
-        "self_only": true,
-        "stat_mods": {},
-        "absorb": 444
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb": 444
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Thorn Storm",
@@ -119419,15 +119497,18 @@
       },
       {
         "name": "Reform",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 332,
         "cooldown": 6,
         "mana_cost": 0,
         "school": "arcane",
-        "duration": 3,
-        "self_only": true,
-        "stat_mods": {},
-        "absorb": 507
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb": 507
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Thousand Shards",
@@ -174867,6 +174948,16 @@
         "mana_cost": 0,
         "school": "arcane",
         "is_aoe": true
+      },
+      {
+        "name": "Shatter the Glasshouse",
+        "kind": "damage",
+        "amount": 504,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true,
+        "boss_rework": "turns_pass"
       }
     ],
     "zevrim_thornhoof": [
@@ -175179,28 +175270,45 @@
       },
       {
         "name": "Wrong Fork",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 451,
         "cooldown": 6,
         "mana_cost": 0,
         "school": "arcane",
-        "duration": 2,
-        "stat_mods": {
-          "attack_power": -118
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 2,
+          "stat_mods": {
+            "attack_power": -118
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Perfect Posture",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 451,
         "cooldown": 7,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 2,
-        "stat_mods": {
-          "armor": 1180
+        "rider": {
+          "effect": "buff",
+          "duration": 2,
+          "stat_mods": {
+            "armor": 1180
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
+      },
+      {
+        "name": "Clear the Table",
+        "kind": "damage",
+        "amount": 489,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true,
+        "boss_rework": "turns_pass"
       }
     ],
     "immolthar": [
@@ -175790,28 +175898,44 @@
       },
       {
         "name": "Out of Step",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 459,
         "cooldown": 6,
         "mana_cost": 0,
         "school": "arcane",
-        "duration": 2,
-        "stat_mods": {
-          "haste": -15
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 2,
+          "stat_mods": {
+            "haste": -15
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Turning Rings",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 459,
         "cooldown": 7,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 2,
-        "stat_mods": {
-          "armor": 1200
+        "rider": {
+          "effect": "buff",
+          "duration": 2,
+          "stat_mods": {
+            "armor": 1200
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
+      },
+      {
+        "name": "Drop a Star",
+        "kind": "damage",
+        "amount": 972,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane",
+        "boss_rework": "turns_pass"
       }
     ],
     "the_host_at_supper": [
@@ -179686,6 +179810,15 @@
         "mana_cost": 0,
         "school": "nature",
         "is_aoe": true
+      },
+      {
+        "name": "The Pot Tips",
+        "kind": "damage",
+        "amount": 793,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "fire",
+        "boss_rework": "turns_pass"
       }
     ],
     "hivebreaker_kryzz": [
@@ -180291,7 +180424,7 @@
         "name": "No Such Address",
         "kind": "debuff",
         "amount": 0,
-        "cooldown": 4,
+        "cooldown": 5,
         "mana_cost": 12,
         "school": "magic",
         "duration": 3,
@@ -180304,7 +180437,7 @@
         "name": "Closed for Lunch",
         "kind": "buff",
         "amount": 0,
-        "cooldown": 5,
+        "cooldown": 7,
         "mana_cost": 0,
         "school": "arcane",
         "duration": 3,
@@ -182342,6 +182475,15 @@
         "cooldown": 8,
         "mana_cost": 0,
         "school": "nature"
+      },
+      {
+        "name": "Pay in Full",
+        "kind": "damage",
+        "amount": 861,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "turns_pass"
       }
     ],
     "the_teacher": [
@@ -183061,30 +183203,37 @@
       },
       {
         "name": "Start Again",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 348,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -22,
-          "intellect": -22
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -22,
+            "intellect": -22
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Do Not Interrupt",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 348,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "arcane",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 100,
-          "magic_resistance": 60
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 100,
+            "magic_resistance": 60
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Puts One Out",

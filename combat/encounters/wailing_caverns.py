@@ -159,6 +159,7 @@ class LordCobrahn(Encounter):
 
 @boss("Kresh")
 class Kresh(Encounter):
+    DANGERS = ("big hit",)
     OWNS = ('Withdraw',)
     NORMAL = {"every": 4, "snap": 0.25, "withdraw": 0}
     HEROIC = {"every": 3, "snap": 2.6, "withdraw": 0.05, "withdraw_every": 6}

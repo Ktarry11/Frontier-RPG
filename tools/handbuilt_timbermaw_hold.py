@@ -220,7 +220,7 @@ def dress(L):
     A("tm_bonfire_pit", 120, 122, 5)
     A("tm_drum_circle", 132, 108, 5)
     B("tm_market_stall", 110, 128, 6)
-    B("tm_deep_gate", 130, 92, 14)
+    L.door("assets/buildings/tm_deep_gate.png", 129, 96, 12, solid=True)
     A("tm_gate_guard_post", 146, 92, 7)
     A("tm_warning_totem", 116, 90, 6)
     A("tm_fel_crack", 138, 100, 4, solid=False)

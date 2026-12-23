@@ -226,7 +226,7 @@ def dress(L):
     p("ek_grave_hand", 98, 76, 3)
     # ---- Solliden Farmstead: pumpkin fields, a farmhouse, Scarlet hands working it
     b("forsaken_house_small", 52, 72, 8, nudge=2)
-    p(HF + "burned_house_ruin.png", 66, 66, 7)
+    p(HF + "burned_house_ruin.png", 69, 64, 7)
     p("ek_farm_well", 61, 71, 4)
     p("ek_farm_cart", 48, 76, 4)
     for (x, y) in [(56, 80), (62, 80), (68, 78)]:
@@ -276,7 +276,7 @@ def dress(L):
     p("ek_cross_crows", 92, 20, 4)
     p("ek_gibbet", 78, 20, 6)
     # ---- Garren's Haunt: the burned house in its crescent of rock
-    p(HF + "burned_house_ruin.png", 110, 40, 7)
+    p(HF + "burned_house_ruin.png", 103, 42, 7)
     p(UF + "gravestone_cluster.png", 106, 44, 3)
     p("ek_gibbet", 114, 46, 6)
     p("ek_cross_crows", 108, 48, 4)

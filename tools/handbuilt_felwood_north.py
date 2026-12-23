@@ -350,7 +350,7 @@ def dress(L):
         F("fw_dead_ironwood", int(round(40 + 13.0 * math.cos(ang))), int(round(42 + 9.0 * math.sin(ang))), 11)
     F("fw_corrupted_log", 36, 44, 3, solid=False)
     F("fw_fel_mushrooms", 44, 40, 3)
-    F("fw_half_cleansed_tree", 50, 34, 9, nudge=4)             # the druids got this far once
+    F("fw_half_cleansed_tree", 44, 38, 9, nudge=4)             # the druids got this far once
     A("rock_outcrop_large", 30, 32, 5)
 
     # ---- Felpaw Village: the Deadwood ----------------------------------------------------------------------------

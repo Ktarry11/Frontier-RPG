@@ -48,8 +48,11 @@ NAMES = [
     # 14 Dec 2026 (qa_water_tiles_wrap): the Shardcut's cyan pool, cut from the CS22 sheet with its edges in; its
     # caves' deep water is a dimmed copy, remade from this after the fix (bake_durotar_caves.dim)
     "cs_cyan_pool",
+    # 23 Dec 2026: the Cold Lands' river ice and the Sky's rain pool, wrapped only, with their caves' dimmed copies
+    "cl_river_ice", "vy_rain_pool_clean", "cl_river_ice_dim72", "vy_rain_pool_clean_dim66",
 ]
-NO_TRIM = {"tmp_sea_shallow", "tmp_sea_deep", "tmp_pool_shallow"}
+NO_TRIM = {"tmp_sea_shallow", "tmp_sea_deep", "tmp_pool_shallow", "cl_river_ice", "vy_rain_pool_clean",
+           "cl_river_ice_dim72", "vy_rain_pool_clean_dim66"}
 #: Already done by hand on 12 Nov (same two steps); listed so the QA covers them.
 ALREADY = ["stv_sea_s", "stv_sea_d"]
 

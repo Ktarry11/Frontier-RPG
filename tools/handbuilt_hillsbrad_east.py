@@ -299,7 +299,7 @@ def dress(L):
     p(RU + "ruin_archway.png", 109, 72, 9, solid=False, nudge=0, road_ok=True, allow_overlap=True)
     for (x, y) in [(102, 70), (116, 70), (102, 82), (116, 82)]:
         p(RU + "ruin_wall_arch.png", x, y, 6)
-    p(RU + "ruin_tower_skulls.png", 113, 80, 8)
+    p(RU + "ruin_tower_skulls.png", 121, 79, 8)
     p(RU + "ruin_stone_ring.png", 104, 86, 4, solid=False)
     p("ek_scarlet_banner", 105, 78, 5)
     p("ek_scarlet_banner", 115, 86, 5)
@@ -321,7 +321,6 @@ def dress(L):
     # The fort door is the PORTAL tile (95,138), cut into the ridge rock that starts at y=139. Drawn but
     # passable - a solid prop here would wall off the door it advertises (the mistake Azurelode's adit and
     # Durnholde's archway both had).
-    p(ENT + "ent_cliff_road_tunnel.png", 95, 138, 8, solid=False, nudge=0, allow_overlap=True)
     p("ek_forsaken_banner", 90, 136, 5)
     p("ek_signpost", 84, 130, 4)
     p(RU + "ruin_wall_arch.png", 96, 140, 6)
@@ -335,7 +334,7 @@ def dress(L):
     p(CO + "rowboat_wreck.png", 52, 146, 3, shore_ok=True)
     p(CO + "fish_drying_rack.png", 62, 140, 4)
     p(CO + "mooring_posts.png", 54, 149, 3, shore_ok=True)
-    p(CO + "coral_reef_outcrop.png", 44, 150, 3, shore_ok=True)
+    p(CO + "coral_reef_outcrop.png", 41, 146, 3, shore_ok=True)
     p("ek_signpost", 64, 132, 4)
 
     # ---- Thoradin's Wall: the Arathi border, OPEN

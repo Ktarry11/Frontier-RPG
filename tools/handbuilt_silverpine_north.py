@@ -246,7 +246,7 @@ def dress(L):
     # ---- the Sepulcher: the Forsaken crypt-keep above the sea bay (the town is the interior zone)
     L.cave(32, 98, "ent_iron_crypt_gate", 9, 7)                   # the gate over the portal
     b("crypt_chapel", 24, 92, 11, nudge=1)
-    b("forsaken_town_hall", 43, 91, 11, nudge=1)
+    b("forsaken_town_hall", 49, 93, 11, nudge=1)
     p("ek_forsaken_banner", 27, 103, 5)
     p("ek_forsaken_banner", 38, 103, 5)
     p("ek_cemetery_fence", 22, 104, 3, solid=True)

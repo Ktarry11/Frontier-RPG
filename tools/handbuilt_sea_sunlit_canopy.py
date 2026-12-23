@@ -186,7 +186,7 @@ def dress(L):
     P(SEA, "kf_gas_bladders", 73, 30, 4, solid=False)
 
     # ---- the Air-Bell (Kyle's KP1): the goblins' diving bell anchored to the kelp, its pump, the divers' platform
-    P(SEA, "kf_air_bell", 14, 50, 7)
+    P(SEA, "kf_air_bell", 14, 53, 7)
     P(SEA, "kf_air_pump", 6, 62, 4)
     P(SEA, "kf_supply_platform", 22, 68, 4)
     P(SEA, "kf_mooring_post", 6, 52, 4)

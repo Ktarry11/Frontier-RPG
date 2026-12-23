@@ -197,7 +197,7 @@ def dress(L):
     # ---- the tar pits: what walked in and didn't walk out
     P["sn"]("sn_rib_bones", 154, 80, 4, solid="core", nudge=6)
     P["dp"]("den_leg_bones", 166, 80, 3, solid="core", nudge=6)
-    P["ds"]("ds_kodo_ribcage", 156, 102, 5, solid="core", nudge=6)
+    P["ds"]("ds_kodo_ribcage", 163, 101, 5, solid="core", nudge=6)
     P["stv"]("stv_bone_arch", 166, 112, 5, solid="core", nudge=6)
     P["stv"]("stv_tree_dead_giant", 136, 92, 8, solid="core", nudge=6)
     P["stv"]("stv_tree_dead_giant", 180, 78, 8, solid="core", nudge=6)

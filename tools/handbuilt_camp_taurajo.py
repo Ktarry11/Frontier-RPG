@@ -204,7 +204,7 @@ def dress(L):
     P("br_kodo_skeleton", 25, 52, 4)
     P("br_dead_tree_vulture", 40, 52, 7)
     # ---- plains scatter: acacia, scrub, boulders, tufts
-    for (x, y) in [(8, 8), (57, 9), (9, 52), (53, 20), (24, 37)]:
+    for (x, y) in [(8, 8), (58, 29), (9, 52), (53, 20), (24, 37)]:
         P("br_umbrella_acacia" if (x + y) % 3 else "acacia_tree", x, y, 7)
     for (x, y) in [(15, 10), (47, 9), (54, 45), (6, 20), (16, 52)]:
         P("br_thorn_scrub" if (x * y) % 3 else "br_agave_spike", x, y, 3)

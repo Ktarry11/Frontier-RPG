@@ -25,6 +25,10 @@ Secrets stay counts and names only here too.
 | The first launch after an update built all 470 maps again, about four minutes on the test machine | Each map keeps a saved copy of its own, keyed on the files that ran to build it, so an update builds the maps it changed and reads the rest back. One changed town: 28 seconds to the game, from 245 | `tools/qa_map_cache.py`, in the gate; `--world` compares all 470 |
 | About 12,000 lines of the first map generators were still in the game, with every map they made drawn by hand since | Gone: `world/zone_generator.py` is the list of maps and nothing else, and four old modules are deleted. Every map comes out the same to the last tile | `tools/qa_map_cache.py --world` |
 | Kyle: "don't remove buff durations on consumables. Only player cast skills" | They never lost them, and nothing can now by leaving the time out (`UNSAID_SECONDS`) | `tools/qa_flasks.py`, `tools/qa_buff_scope.py` |
+| Thirty-eight bosses failed the check for doing something dangerous | Twenty-three were fine and the check couldn't read their fights; it can now. Thirteen had nothing, and each has a heavy move of its own, with its damage refitted so the fight is no harder overall. Four carried moves they never used | `tools/qa_dungeon_boss_turns.py`, simmed normal and heroic |
+| Forty-five things a map's builder had asked for weren't standing anywhere | Every one is placed or cut, and the ceiling is nought. Eleven were doors: the Athenaeum, the Undercroft, the Coral Throne, the Drowned Lantern, Tin Tamat, the Glass Pipes, Azurelode, the Rotroot Deeps and the World Tree's lifts have their own fronts instead of the stock stairs (`Layout.door`) | `tools/qa_authored_pieces_appear.py`, `tools/qa_exits_framed.py` |
+| Three water textures showed a line when tiled | The river ice and the rain pool are wrapped; the cyan pool was only re-saved. Maps pick it up when they're next painted | `tools/qa_water_tiles_wrap.py` |
+| Working out every achievement took 70 ms | It takes about 7. The check was timing the lists being read off disk, once a session | `tools/qa_quest_marker_speed.py`, limit now 30 |
 
 ## 22 Dec 2026
 

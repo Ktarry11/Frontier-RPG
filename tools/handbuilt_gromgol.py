@@ -193,7 +193,7 @@ def dress(L):
     L.prop("stv_troll_totem", 20, 8, 7, path_dir=SP)                    # the trolls got here first; the orcs left it standing
 
     # ---- the beach: the wreck, the boats, and the sand the camp actually landed on ---------------
-    J("stv_wreck_hull", 18, 41, 11, shore_ok=True)
+    J("stv_wreck_hull", 18, 41, 7, shore_ok=True, nudge=6)
     J("stv_wreck_bow", 10, 15, 7, shore_ok=True)
     L.prop("boat_orc", 12, 27, 6, shore_ok=True, path_dir=CPD)
     L.prop("stv_outrigger", 11, 22, 4, shore_ok=True, path_dir=SP)
@@ -267,8 +267,8 @@ def dress(L):
     for (x, y) in [(55, 24), (22, 49), (45, 49), (50, 10)]:
         L.prop("stv_boulder_mossy", x, y, 4, path_dir=SP)
     # the troll stonework the camp was pitched on top of
-    J("stv_troll_ziggurat_block", 31, 50, 8, nudge=8)
-    J("stv_troll_idol_head", 51, 17, 8, nudge=5)
+    J("stv_troll_ziggurat_block", 31, 50, 5, nudge=8)
+    J("stv_troll_idol_head", 59, 29, 8, nudge=5)
 
 
 def build_layout():

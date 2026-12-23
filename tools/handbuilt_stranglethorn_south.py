@@ -406,7 +406,7 @@ def dress(L):
     L.prop("stv_mangrove", 29, 84, 7, shore_ok=True, path_dir=SP)
     L.prop("stv_mangrove", 26, 90, 7, shore_ok=True, path_dir=SP)
     J("stv_tide_pool", 28, 64, 3, solid=False, shore_ok=True)
-    L.prop("stv_sea_stack", 20, 50, 10, shore_ok=True, path_dir=SP)
+    L.prop("stv_sea_stack", 32, 58, 10, shore_ok=True, path_dir=SP)
     L.prop("stv_boat_wreck", 30, 118, 5, shore_ok=True, path_dir=SP)
     J("stv_palm_frond", 35, 112, 8)
     J("stv_palm_young", 38, 132, 9)
@@ -480,7 +480,6 @@ def dress(L):
     X("stv_bramble", 178, 100, 5)
     J("stv_troll_idol_head", 168, 108, 8)
     A("stv_stone_pile", 176, 106, 6)
-    L.prop("stv_coral_outcrop", 186, 130, 6, shore_ok=True, path_dir=SP)
 
     # ---- odd things in the jungle between the roads, so the middle is not just trees -------------
     L.prop("stv_troll_hut", 116, 97, 9, path_dir=SP)
