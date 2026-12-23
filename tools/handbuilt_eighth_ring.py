@@ -10,6 +10,9 @@ inside the cloud where nobody up top can see it. The Ascendancy found it from th
 crystal, the ring's wardens still keep their posts, the herds have gone wild, and the dead of the Eighth still walk its
 streets.
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py (it was grey rock with twenty things in it): the pieces hang in open sky now, and there's
+something on every street. What you remember: somebody's washing is still out, strung between two halves of the ring with the sky under it.
+
 A BROKEN CRESCENT, the only plan of its kind: the ring's arc seen from above, curving across the map, in five pieces
 with walkable cloud between them. The pieces run west to east along the arc:
     The Breach ............ the west end, where the Rest's old hoist line comes down; the Ascendancy's salvage camp
@@ -32,168 +35,96 @@ HARD CONTRACTS (world/portal_manager.py)
 """
 import math
 
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
-from tools.handbuilt_lapidary import _path, _shape, _reach, _seal, _dress, _snap  # noqa: F401 (shared helpers)
-from tools import handbuilt_lapidary as _LP
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Eighth Ring"
 BAKED = "assets/tiles/sky/baked_eighth_ring"
 REGION = "Aurelion"
 DOOR = (0, 110)
+START = (6, 108)
 FAST_EXIT = (199, 92)
-
+DESC = ("The last great arc of Aurelion's Eighth Ring, caught on the anchor-roots under the city inside the cloud: five broken pieces of a "
+        "district with cloud between them, its pasture, its gate, its hall, and its cracked anchor crystal at the far end.")
 #: the ring's arc: its centre (far below the map's foot, under the city), the band's inner and outer radius
 ARC_C = (100, 140)
-ARC_R = (86, 104)
+ARC_R = (85, 105)
 #: the five pieces, by angle (degrees, 180 west to 360 east, measured round ARC_C), and the cloud between them
-PIECES = {"The Breach": (199, 222), "The Pasture": (227, 252), "The Warden's Gate": (257, 271),
-          "The Magistracy": (271, 300), "The Anchor Socket": (305, 341)}
-CLOUD = [(222, 227), (252, 257), (300, 305)]
-#: a cloud crossing is a bank this wide, at the middle of the band
-CLOUD_WIDTH = 8
+PIECES = {"The Breach": (198, 221), "The Pasture": (228, 251), "The Warden's Gate": (258, 272),
+          "The Magistracy": (271, 299), "The Anchor Socket": (306, 341)}
+CLOUD = [(219, 230), (249, 260), (297, 308)]
 
 
-def arc_pt(deg, r):
+def arc_pt(deg, r, down=0):
     a = math.radians(deg)
-    return (ARC_C[0] + r * math.cos(a), ARC_C[1] + r * math.sin(a))
+    return (round(ARC_C[0] + r * math.cos(a)), round(ARC_C[1] + r * math.sin(a)) + down)
 
 
-SPEC = dict(
-    size=(200, 130), start=(6, 108),
-    #: rooms off the arc (the arc itself is carved from PIECES); lobes are (cx, cy, rx, ry)
-    rooms={
-        "The Upper Pasture":   ("lobes", [(41, 34, 15, 9), (28, 40, 6, 5)]),
-        "The Gate Tower":      ("lobes", [(90, 66, 8, 6)]),
-        "The Magistracy Hall": ("lobes", [(122, 70, 11, 7)]),
-        "The Nest":            ("lobes", [(146, 28, 10, 7)]),
-        "The Socket":          ("lobes", [(182, 90, 13, 12)]),
-        "The Salvage Camp":    ("lobes", [(24, 78, 9, 7)]),
-    },
-    passages=[([(0, 110), (8, 108)], 5),                       # in off the Rest's hoist line
-              ([(41, 43), (44, 52)], 5),                       # the pasture out over the edge
-              ([(90, 60), (91, 55)], 5),                       # the gate tower off the arc's inner edge
-              ([(119, 63), (117, 58)], 5),                     # the magistracy off the arc's inner edge
-              ([(141, 34), (139, 47)], 3),                     # out over the edge to the nest
-              ([(195, 92), (199, 92)], 4)],                    # past the anchor: the fast exit
-    cells=[(2, 84, 10, 92), (60, 10, 70, 20), (156, 52, 166, 62)],
-    cell_links=[([(10, 88), (16, 90)], 2), ([(60, 15), (52, 28)], 2), ([(156, 57), (150, 54)], 2)],
-    #: the magistracy's columns, the gate tower's posts
-    pillars=[(114, 66), (130, 66), (114, 73), (130, 73), (86, 62), (93, 62)],
-    bosses=[(24, 78, "Salvage-Captain Ottilie Brand"), (41, 34, "The Old Bellwether"),
-            (90, 66, "The Last Ringwarden"), (122, 70, "Magistrate Odile Ashlane"), (183, 90, "The Eighth Anchor")],
-    final="The Eighth Anchor",
-    heroic_bosses=[(146, 28, "Sorrowgill, the Cloud Eel")],
-    doors=[DOOR, FAST_EXIT],
-    #: (prop, x, y, height, solid)
-    dressing=[("ae_soldier_tent", 18, 74, 4, True), ("az_dig_cart", 30, 82, 3, True),
-              ("az_relic_crate", 28, 74, 3, True), ("ae_rubble", 12, 100, 3, False),
-              ("di_rubble", 36, 64, 3, False),
-              ("ae_crystal_memorial", 52, 52, 4, True), ("ae_rubble", 60, 58, 3, False),
-              ("ae_crystal_stand", 84, 70, 3, True), ("ae_crystal_stand", 96, 70, 3, True),
-              ("cs_crystal_lantern", 108, 50, 3, True), ("ae_rubble", 140, 52, 3, False),
-              ("cs_magister_lens_statue", 122, 64, 6, True), ("cs_cut_crystal_lantern", 112, 76, 3, True),
-              ("cs_cut_crystal_lantern", 132, 76, 3, True), ("ae_crystal_memorial", 160, 72, 4, True),
-              ("di_rubble", 172, 80, 3, False), ("cs_crystal_lantern", 190, 100, 3, True),
-              ("di_rubble", 150, 30, 3, False), ("ae_rubble", 76, 46, 3, False)],
+def _band(a0, a1, r0=ARC_R[0], r1=ARC_R[1], down=0):
+    """A piece of the ring. Its two ends are broken, not cut."""
+    ds = list(range(a0, a1 + 1, 3)) + ([a1] if (a1 - a0) % 3 else [])
+    out = [arc_pt(d, r1, down) for d in ds]
+    mid = (r0 + r1) / 2
+    out += [arc_pt(a1 + 1.6, mid + 4, down), arc_pt(a1 - 1.2, mid, down), arc_pt(a1 + 1.4, mid - 5, down)]
+    out += [arc_pt(d, r0, down) for d in reversed(ds)]
+    return poly(*out, arc_pt(a0 - 1.4, mid - 5, down), arc_pt(a0 + 1.0, mid, down), arc_pt(a0 - 1.6, mid + 5, down))
+
+
+def _on(*things):
+    """What's standing on the ring: (thing, degrees, radius, height)"""
+    return [(n, *arc_pt(d, r), h, "core") for n, d, r, h in things]
+
+
+ISLANDS = {"The Salvage Camp": ((24, 78, 14, 10),), "The Upper Pasture": ((42, 24, 19, 11), (28, 31, 9, 7)), "The Gate Tower": ((90, 72, 13, 9),),
+           "The Magistracy Hall": ((124, 74, 17, 11),), "The Nest": ((147, 21, 14, 10),), "The Socket": ((183, 89, 14, 14),), "_c1": ((7, 60, 6, 5),), "_c2": ((72, 13, 6, 5),), "_c3": ((161, 50, 7, 5),)}
+_quiet = dict(edge=[], bits=[])
+
+
+def _down(shape, by):
+    return poly(*[(x, y + by) for x, y in shape[2]]) if len(shape) == 3 else lobes(*[(x, y + by, rx + 1, ry) for x, y, rx, ry in shape[1]])
+
+
+_ring = {n: _band(*a) for n, a in PIECES.items()}
+_isle = {n: lobes(*e) for n, e in ISLANDS.items()}
+_FLOOR = {"The Breach": "camp", "The Pasture": "grass", "The Warden's Gate": "hall", "The Magistracy": "pave", "The Anchor Socket": "vein", "The Salvage Camp": "boards", "The Upper Pasture": "grass", "The Gate Tower": "hall", "The Magistracy Hall": "hall",
+          "The Nest": "storm", "The Socket": "vein", "_c1": "camp", "_c2": "grass", "_c3": "pave"}
+_EDGE = {"The Salvage Camp": [("ae_supply_crates", 3), ("ae_crystal_crates", 4), ("cs_tarp_crates", 3)], "The Upper Pasture": [("sk_wind_tree", 7), ("cs_sky_wheat", 3), ("cs_farm_wall", 3), ("sk_skyblossom", 3)],
+         "The Gate Tower": [("ae_guard_statue", 5), ("ae_guard_post", 5)], "The Magistracy Hall": [("ae_instrument_shelf", 4), ("cs_scroll_crate", 3), ("ae_lamp_post", 5)], "The Nest": [("cs_bird_nest", 4), ("cs_crashed_walkway", 3), ("sk_column_nest", 5)], "The Socket": [("sk_crystal_spire", 6), ("sk_crystal_slab", 4)]}
+
+PLAN = dict(
+    region=REGION, slug="eighth_ring", baked=BAKED, seed=1049, fixed_spawns=True, size=(200, 130), door=DOOR, start=START, desc=DESC, more_doors=[FAST_EXIT],
+    rooms={"_under_sky": room(rect(0, 0, 199, 129), "sky", **_quiet), **{f"_under_{n}": room(_down(s, 5), "root", **_quiet) for n, s in {**_ring, **_isle}.items()},
+           **{n: room(s, _FLOOR[n], edge=[]) for n, s in _ring.items()}, **{n: room(s, _FLOOR[n], edge=_EDGE.get(n, [])) for n, s in _isle.items()}},
+    links=[([arc_pt(a, 95), arc_pt((a + b) / 2, 96), arc_pt(b, 95)], 11, "cloud") for a, b in CLOUD] + [([(24, 86), (22, 96)], 8, "camp"), ([(42, 32), (48, 56)], 7, "boards"), ([(90, 66), (91, 50)], 8, "pave"), ([(122, 66), (117, 50)], 8, "pave"), ([(145, 28), (139, 48)], 6, "cloud"), ([(192, 92), (199, 92)], 6, "vein"),
+                                                                                                       ([(9, 62), (20, 72)], 5, "boards"), ([(70, 14), (54, 20)], 5, "boards"), ([(158, 51), (146, 56)], 5, "boards")],
+    solid_floors=("sky", "root"), glows=[("cloud", (225, 235, 255), 2.2, .20), ("vein", (110, 180, 255), 2.2, .16)],
+    floors={"sky": ("sky/ground/sk_cloud_shadow", .74), "root": ("sky/ground/sk_island_underside", .62), "cloud": ("sky/ground/sk_cloud_sun", .92), "pave": ("sky/ground/ae_cracked_paving", .74), "camp": ("sky/ground/sk_broken_inlay", .74), "boards": ("sky/ground/sk_torn_boards", .72),
+            "grass": ("sky/ground/sk_skyflower_meadow", .72), "hall": ("caelora/ground/cs_abandoned_marble", .78), "vein": ("sky/ground/sk_crystal_veins", .84), "storm": ("sky/ground/sk_cloud_storm", .82)},
+    walls={"wall": ("sky/ground/sk_cloud_shadow", .52)}, cfg=dict(ao=0.26, lip_col=(0.9, 0.94, 1.0), deep_dark=0.6, foam_col=(230, 236, 246)),
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.16}, light={"layer": "light_crystal_cave", "strength": 0.12, "breathe": 0.25},
+                 particles={"sprites": ["p_mote_holy", "p_dust_puff"], "count": 6, "size": 0.3, "fall": 0, "wind": 3, "sway": 6, "spin": 0}),
+    bosses=[(24, 78, "Salvage-Captain Ottilie Brand"), (42, 25, "The Old Bellwether"), (90, 72, "The Last Ringwarden"), (124, 76, "Magistrate Odile Ashlane"), (184, 90, "The Eighth Anchor")], final="The Eighth Anchor",
+    heroic_bosses=[(147, 21, "Sorrowgill, the Cloud Eel")], chests=[(7, 60), (72, 13), (161, 50)],
+    bits=[("ae_rubble", 2), ("sk_wind_tuft", 1)],
+    dressing=_on(("ae_chain_hoist", 203, 100, 5), ("ae_capstan", 207, 89, 3), ("cs_salvage_pile", 212, 101, 3), ("ae_soldier_tent", 216, 89, 4), ("ae_crystal_crates", 210, 101, 3), ("ae_damaged_house", 219, 101, 6), ("cs_toppled_crane", 201, 89, 5),
+                 ("ae_gold_orchard", 230, 101, 7), ("ae_gold_orchard", 237, 102, 7), ("ae_gold_orchard", 245, 101, 7), ("cs_haystack", 232, 89, 4), ("cs_stone_trough", 239, 89, 3), ("cs_farm_gate", 247, 89, 4), ("cs_sky_wheat", 241, 101, 3), ("cs_hay_cart", 249, 100, 4),
+                 ("ae_fortress_wall", 259.5, 102, 5), ("ae_city_gate", 264, 102, 8), ("ae_fortress_wall", 268.5, 102, 5), ("ae_guard_statue", 260, 88, 5), ("ae_guard_statue", 270, 88, 5),
+                 ("ae_house_small", 275, 102, 6), ("cs_cottage_ruin", 280, 102, 6), ("ae_house_medium", 286, 102, 7), ("ae_damaged_house", 292.5, 102, 6), ("ae_leaning_tower", 298, 101, 7), ("ae_lamp_post", 276, 89, 5), ("cs_name_memorial", 287, 88, 3), ("ae_lamp_post", 291, 89, 5), ("sk_dry_fountain", 296, 89, 4),
+                 ("ae_crystal_memorial", 311, 101, 4), ("ae_failing_pylon", 317, 88, 6), ("sk_float_crystal", 321, 101, 5), ("ae_dead_engine", 326, 88, 5), ("sk_crystal_dim", 331, 101, 5), ("ae_failing_pylon", 336, 100, 6)) +
+    [("cs_washing_line", *arc_pt(254.6, r), 5, "wall") for r in (103, 86)] + [("cs_washing_line", 67, 45, 5, "wall")] +
+    [("ae_ring_gate", 90, 67, 7, "core"), ("ae_council_table", 118, 71, 4, "core"), ("ae_chart_desk", 131, 71, 4, "core"), ("cs_magister_lens_statue", 124, 67, 6, "core"), ("ae_capstan", 17, 74, 3, "core"), ("ae_soldier_tent", 31, 74, 4, "core"), ("cs_barn", 32, 19, 6, "core"), ("sk_ancient_bell", 53, 19, 4, "core"),
+     *[("ae_gravity_anchor", x, y, 7, "core") for x, y in ((175, 83), (191, 83), (175, 98))], ("cs_broken_signal", 183, 79, 7, "core"),
+     ("ae_floating_villa", 62, 88, 12, "wall"), ("cs_floating_chunk", 76, 104, 7, "wall"), ("sk_float_ruin", 104, 100, 8, "wall"), ("cs_floating_chunk", 134, 112, 8, "wall"), ("sk_float_cluster", 48, 112, 7, "wall"), ("tf_drift_gate", 60, 66, 6, "wall"), ("tf_drift_haystack", 16, 40, 6, "wall"), ("sk_float_ruin", 176, 42, 8, "wall"),
+     ("cs_floating_chunk", 110, 18, 7, "wall"), ("sk_cloud_bank", 90, 122, 8, "wall"), ("sk_cloud_bank", 30, 124, 8, "wall"), ("sk_cloud_bank", 154, 96, 8, "wall"), ("sk_cloud_wisp", 118, 118, 6, "wall"), ("sk_cloud_wisp", 188, 22, 6, "wall"), ("sk_cloud_bank", 96, 12, 7, "wall"), ("sk_cloud_wisp", 12, 18, 6, "wall"), ("ae_airship_cargo", 44, 84, 11, "wall"),
+     *[("sk_sky_chain", x, y, 9, "wall") for x, y in ((166, 104), (180, 116), (196, 112))]],
 )
-
-BOSSES = {}
-SKIPPED = []
-
-
-def _carve_arc(b, zone):
-    """The ring's pieces as full bands, and the cloud between them as a bank down the band's middle."""
-    W, H = zone.width, zone.height
-    mid = (ARC_R[0] + ARC_R[1]) / 2
-    for y in range(H):
-        for x in range(W):
-            dx, dy = x - ARC_C[0], y - ARC_C[1]
-            r = math.hypot(dx, dy)
-            if not ARC_R[0] <= r <= ARC_R[1]:
-                continue
-            deg = math.degrees(math.atan2(dy, dx)) % 360
-            if any(a0 <= deg <= a1 for (a0, a1) in PIECES.values()):
-                b._open(x, y)
-            elif any(a0 <= deg <= a1 for (a0, a1) in CLOUD) and abs(r - mid) <= CLOUD_WIDTH / 2:
-                b._open(x, y)
-
-
-def in_cloud(x, y):
-    """True on a cloud crossing (the bake paints these as cloud)."""
-    dx, dy = x - ARC_C[0], y - ARC_C[1]
-    r = math.hypot(dx, dy)
-    deg = math.degrees(math.atan2(dy, dx)) % 360
-    return ARC_R[0] - 1 <= r <= ARC_R[1] + 1 and any(a0 - 1 <= deg <= a1 + 1 for (a0, a1) in CLOUD)
+KIT = CaveKit("eighth_ring", {NAME: PLAN})
+SPEC = PLAN
+BOSSES = KIT.BOSSES[NAME]
+SKIPPED = KIT.E.SKIPPED
 
 
 def build():
-    spec = SPEC
-    W, H = spec["size"]
-    zone = Tilemap(NAME, W, H, "The last great arc of Aurelion's Eighth Ring, caught on the anchor-roots under the city "
-                               "inside the cloud: five broken pieces of a district with cloud between them, its pasture, "
-                               "its gate, its hall, and its cracked anchor crystal at the far end.")
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    _carve_arc(b, zone)
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x, y) in spec["pillars"]:
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-        for xx in (dx - 1, dx, dx + 1):
-            if 0 <= xx < W:
-                zone.collision_layer[dy][xx] = None
-    _seal(zone, spec["start"])
-    _LP.SKIPPED.clear()
-    _dress(b, spec)
-    SKIPPED[:] = list(_LP.SKIPPED)
-    _seal(zone, spec["start"])
-    fixed, heroic = [], []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    for (x, y, n) in spec["heroic_bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "heroic boss standing in rock", n, x, y))
-        heroic.append((x, y, n))
-    zone.heroic_boss_positions = heroic
-    BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed + heroic})
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((NAME, "unreachable", missing))
-    zone.add_subzone(NAME, 0, 0, W, H)
-    for pname, (a0, a1) in PIECES.items():
-        pts = [arc_pt(d, rr) for d in range(a0, a1 + 1, 2) for rr in ARC_R]
-        xs, ys = [p[0] for p in pts], [p[1] for p in pts]
-        zone.add_subzone(pname, int(min(xs)), int(min(ys)), int(max(xs) - min(xs)) + 1, int(max(ys) - min(ys)) + 1)
-    for rname, r in spec["rooms"].items():
-        xs = [cx - rx for (cx, cy, rx, ry) in r[1]] + [cx + rx for (cx, cy, rx, ry) in r[1]]
-        ys = [cy - ry for (cx, cy, rx, ry) in r[1]] + [cy + ry for (cx, cy, rx, ry) in r[1]]
-        zone.add_subzone(rname, min(xs), min(ys), max(xs) - min(xs) + 1, max(ys) - min(ys) + 1)
-    return zone, b
-
-
-def build_baked():
-    return build()[0], None
+    return KIT.build(NAME)
 
 
 def trash():
@@ -229,28 +160,14 @@ def trash_names():
     return {m for p in trash() for (_x, _y, m, _l) in p}
 
 
-EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.22},
-               light={"layer": "light_crystal_cave", "strength": 0.16, "breathe": 0.25},
-               particles={"sprites": ["p_mote_holy", "p_dust_puff"], "count": 5, "size": 0.3, "fall": 0, "wind": 2,
-                          "sway": 6, "spin": 0})
-
-
 def generate():
-    zone, _b = build()
+    zone = KIT.generate(NAME)
     from world.dungeon_packs import attach_packs
-    avoid = list(SPEC["doors"]) + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in trash()], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED)
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS.items():
-        setattr(zone, k, dict(v))
+    avoid = [DOOR, FAST_EXIT] + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
+    attach_packs(zone, [KIT._stand(zone, NAME, p[0][3], [(x, y, m) for x, y, m, _l in p]) for p in trash()], avoid=avoid)
     return zone
 
 
 if __name__ == "__main__":
-    z, _b = build()
-    walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-    print(NAME, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions), "| skipped", SKIPPED)
+    z = generate()
+    print(NAME, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", SKIPPED)

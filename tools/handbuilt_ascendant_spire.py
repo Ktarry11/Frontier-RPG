@@ -8,11 +8,14 @@ Kyle, 21 Nov 2026: "For the Bastion, let's have a 'Hellfire Citadel' like style.
 floors." The Foundry is where the Ascendancy builds; the Spire is where it gives orders. Ascendant-General Maelis Ardane
 isn't here (she's the Fading Firmament's): her right hand is, and he's the last fight.
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py (it was cream floor with a chair in the corner). What you remember: downstairs, every cage in the
+Inquisitorium is turned to face the one chair. Upstairs, there are two seats in the Sanctum, and the Exarch isn't sitting in the big one.
+
 THE HALLS OF ASCENT (180x150), 60. In at the top from the north gate, out by the great stair at the bottom.
     the Muster Yard (Kaine Vorr drills his recruits) -> west down the Lancer Halls (Aris Thane rides the length of
     them) or east along the Storm Gallery, open to the sky (the Storm Choir) -> either way round into the Inquisitorium
-    (Seren Vash) -> the great stair up. The Burning Archive sits between, off the Inquisitorium's north door, and its
-    Censor is optional.
+    (Seren Vash) -> the great stair up. The Burning Archive stands in the storm-well in the middle, at the end of one bridge off the
+    Inquisitorium's north door, and its Censor is optional.
         1 Drillmaster Kaine Vorr          the drill: shield wall, and he calls his recruits in
         2 Lance-Commander Aris Thane      mounted: the charge down the hall, and the lance through the front line
         3 The Storm Choir                 three callers, one voice: the storm builds while they sing
@@ -30,11 +33,12 @@ THE COMMAND SPIRE (180x150), 60. Up the stair into the top of the keep.
 
 HARD CONTRACTS (world/portal_manager.py)
   DOOR (90,1) <-> the Bastions' north gate (160,54)
-  STAIR_DOWN (90,147) on the Halls of Ascent <-> STAIR_UP (90,147) on the Command Spire (it's a stair up, but it's
-  the same kind of door)
+  STAIR_DOWN (90,147) on the Halls of Ascent <-> STAIR_UP (90,147) on the Command Spire
   FAST_EXIT (90,2) on the Command Spire -> the Bastions, past the Exarch
 """
-from tools import citadel_dungeon_kit as K
+import math
+
+from tools.cave_kit import CaveKit, lobes, rect, room
 
 NAME = "The Ascendant Spire"
 HALLS, COMMAND = NAME, "The Ascendant Spire: The Command Spire"
@@ -46,179 +50,97 @@ DESC = {
            "storms and questions whoever it's caught.",
     COMMAND: "The top of the keep, the Ascendancy's command, where the general's right hand gives her orders.",
 }
-BLD = "assets/buildings/"
-SKP = "assets/tiles/sky/props/"
-ENT = "assets/tiles/cave_entrances/"
-COLUMN = BLD + "ae_winged_column.png"
-
 DOOR = (90, 1)
 STAIR_DOWN = (90, 147)
 STAIR_UP = (90, 147)
 FAST_EXIT = (90, 2)
+G = "sky/ground/"
+_quiet = dict(edge=[], bits=[])
+#: every cage in the room's turned to face the chair
+_cages = [("ab_cage", round(90 + 27 * math.cos(math.radians(d))), round(122 + 15 * math.sin(math.radians(d))), 4, "core") for d in (150, 170, 190, 210, 232, 308, 330, 350, 10, 30)]
+_ranks = [("ab_training_dummy", x, y, 3, "core") for y in (11, 17) for x in (58, 64, 70, 76, 104, 110, 116, 122)] + [("ab_training_dummy", x, y, 3, "core") for y in (24, 30) for x in (58, 64, 70, 110, 116, 122)]
+_AIR = dict(shade={"layer": "shade_cave_vignette", "strength": 0.18}, light={"layer": "light_crystal_cave", "strength": 0.12, "breathe": 0.25})
 
-FLOOR = {
+PLANS = {
     HALLS: dict(
-        size=(180, 150), start=(90, 5),
-        rooms={
-            "The Muster Yard":    ("rect", 60, 4, 120, 34, 3),
-            "The Lancer Halls":   ("rect", 10, 20, 44, 104, 3),
-            "The Storm Gallery":  ("rect", 136, 14, 174, 104, 3),
-            "The Burning Archive": ("rect", 64, 46, 116, 84, 2),
-            "The Inquisitorium":  ("rect", 62, 100, 118, 140, 3),
-        },
-        # the Storm Gallery is open to the sky down its east side
-        deep=[("rect", 162, 18, 174, 100)],
-        land=[],
-        passages=[([(90, 0), (90, 7)], 2),                       # in from the north gate
-                  ([(62, 20), (42, 20)], 3),                     # the Muster Yard -> the Lancer Halls
-                  ([(118, 20), (138, 20)], 3),                   # the Muster Yard -> the Storm Gallery
-                  ([(27, 102), (27, 120), (64, 120)], 3),        # the Lancer Halls -> the Inquisitorium
-                  ([(150, 102), (150, 120), (116, 120)], 3),     # the Storm Gallery -> the Inquisitorium
-                  ([(90, 102), (90, 82)], 2),                    # the Inquisitorium -> the Burning Archive
-                  ([(90, 138), (90, 148)], 2)],                  # the great stair up, past the Inquisitor
-        cells=[(48, 40, 58, 50), (124, 40, 132, 50), (124, 124, 134, 134)],
-        cell_links=[([(42, 45), (50, 45)], 1), ([(138, 45), (130, 45)], 1), ([(116, 129), (126, 129)], 1)],
-        pillars=[(18, 32), (34, 32), (18, 52), (34, 52), (18, 72), (34, 72),
-                 (70, 108), (108, 108), (70, 130), (108, 130)],
-        bosses=[(90, 26, "Drillmaster Kaine Vorr"), (27, 92, "Lance-Commander Aris Thane"),
-                (150, 60, "The Storm Choir"), (90, 56, "Archivist-Censor Mallen Roe"),
-                (90, 130, "High Inquisitor Seren Vash")],
-        pack={},
-        final="High Inquisitor Seren Vash",
-        doors=[DOOR, STAIR_DOWN],
-        dressing=[(ENT + "ent_exit_crypt_stairs.png", 90, 4, 5, False),
-                  # the Muster Yard: the dummies, the standards, the armour racks
-                  (SKP + "ab_training_dummy.png", 74, 14, 3, "core"), (SKP + "ab_training_dummy.png", 82, 14, 3, "core"),
-                  (SKP + "ab_training_dummy.png", 98, 14, 3, "core"), (SKP + "ab_training_dummy.png", 106, 14, 3, "core"),
-                  (SKP + "ab_armour_rack.png", 66, 30, 3, "core"), (SKP + "ab_armour_rack.png", 114, 30, 3, "core"),
-                  (SKP + "ab_standard.png", 66, 10, 4, "core"), (SKP + "ab_standard.png", 114, 10, 4, "core"),
-                  # the Lancer Halls: lance racks down both walls
-                  (SKP + "ab_lance_rack.png", 14, 42, 3, "core"), (SKP + "ab_lance_rack.png", 40, 42, 3, "core"),
-                  (SKP + "ab_lance_rack.png", 14, 62, 3, "core"), (SKP + "ab_lance_rack.png", 40, 62, 3, "core"),
-                  (SKP + "ab_lance_rack.png", 14, 82, 3, "core"), (SKP + "ab_lance_rack.png", 40, 82, 3, "core"),
-                  # the Storm Gallery: the storm pillars along the open edge
-                  (SKP + "ab_storm_pillar.png", 158, 30, 5, "core"), (SKP + "ab_storm_pillar.png", 158, 60, 5, "core"),
-                  (SKP + "ab_storm_pillar.png", 158, 90, 5, "core"), (SKP + "ab_sky_window.png", 142, 20, 5, "core"),
-                  # the Burning Archive
-                  (SKP + "ab_plate_shelves.png", 70, 50, 4, "core"), (SKP + "ab_plate_shelves.png", 80, 50, 4, "core"),
-                  (SKP + "ab_plate_shelves.png", 100, 50, 4, "core"), (SKP + "ab_plate_shelves.png", 110, 50, 4, "core"),
-                  (SKP + "ab_scroll_brazier.png", 76, 66, 3, "core"), (SKP + "ab_scroll_brazier.png", 104, 66, 3, "core"),
-                  (SKP + "ab_lectern.png", 90, 64, 3, "core"),
-                  # the Inquisitorium: the chair, the cages, the braziers
-                  (SKP + "ab_interrogation_chair.png", 90, 136, 3, "core"),
-                  (SKP + "ab_cage.png", 68, 118, 3, "core"), (SKP + "ab_cage.png", 112, 118, 3, "core"),
-                  (SKP + "ab_cage.png", 68, 124, 3, "core"), (SKP + "ab_cage.png", 112, 124, 3, "core"),
-                  (SKP + "ab_scroll_brazier.png", 80, 130, 3, "core"), (SKP + "ab_scroll_brazier.png", 100, 130, 3, "core")],
-    ),
+        seed=561, slug="ascendant_spire", door=DOOR, start=(90, 6), more_doors=[STAIR_DOWN],
+        rooms={"_under_well": room(rect(46, 36, 134, 102), "storm", **_quiet), "The Muster Yard": room(rect(50, 4, 130, 36, 3), "parade", edge=[("ab_armour_rack", 4), ("ab_standard", 5)]),
+               "The Lancer Halls": room(rect(8, 18, 46, 108, 3), "paving", edge=[("ab_lance_rack", 4), ("ab_knight_statue", 6), ("ab_standard", 5)]), "_lane": room(rect(22, 24, 32, 103), "lane", **_quiet),
+               "The Storm Gallery": room(rect(134, 14, 173, 108, 3), "balcony", edge=[("ab_storm_pillar", 6), ("ab_sky_window", 6)]), "_open": room(rect(163, 20, 172, 102), "storm", **_quiet),
+               "The Burning Archive": room(rect(66, 46, 114, 84, 6), "boards", "shelf", edge=[("ab_plate_shelves", 5), ("ab_plate_shelves", 5), ("cs_scroll_crate", 3)]), "_burnt": room(lobes((90, 63, 14, 9)), "ash", **_quiet),
+               "The Inquisitorium": room(rect(54, 102, 126, 143, 3), "slate", "black", edge=[("ab_scroll_brazier", 4), ("ab_standard", 5)]), "_c1": room(rect(48, 42, 58, 53, 1), "paving", **_quiet), "_c2": room(rect(122, 42, 132, 53, 1), "balcony", **_quiet), "_c3": room(rect(132, 124, 144, 138, 1), "slate", "black", **_quiet)},
+        links=[([(54, 22), (40, 22)], 10, "parade"), ([(126, 22), (140, 22)], 10, "parade"), ([(27, 104), (27, 122), (58, 122)], 9, "paving"), ([(150, 104), (150, 122), (122, 122)], 9, "balcony"), ([(90, 106), (90, 80)], 8, "boards"), ([(90, 140), (90, 148)], 8, "slate"),
+               ([(42, 47), (52, 47)], 5, "paving"), ([(138, 47), (128, 47)], 5, "balcony"), ([(122, 131), (136, 131)], 5, "slate")],
+        solid_floors=("storm",), glows=[("storm", (150, 170, 255), 3.0, .34), ("slate", (90, 160, 255), 1.4, .08)],
+        floors={"parade": (G + "ab_parade_flags", .82), "paving": (G + "ae_grand_paving", .80), "lane": (G + "ae_royal_carpet", .84), "balcony": (G + "ae_cracked_paving", .80), "boards": (G + "ab_archive_boards", .84), "ash": ("desolace/ground/ds_ash_cracked", .56), "slate": (G + "ab_rune_slate", 1.0), "storm": (G + "sk_cloud_storm", .72)},
+        walls={"wall": (G + "ab_wall_white_gold", .62), "black": (G + "ab_wall_black_stone", .85), "shelf": (G + "ab_wall_shelves", .72)}, cfg=dict(ao=0.34, lip_col=(0.85, 0.9, 1.0), deep_dark=0.34, foam_col=(230, 240, 255)),
+        bosses=[(90, 27, "Drillmaster Kaine Vorr"), (27, 90, "Lance-Commander Aris Thane"), (149, 60, "The Storm Choir"), (90, 62, "Archivist-Censor Mallen Roe"), (90, 131, "High Inquisitor Seren Vash")], final="High Inquisitor Seren Vash", chests=[(53, 46), (127, 46), (139, 130)],
+        dressing=_ranks + _cages + [("ab_interrogation_chair", 90, 122, 6, "core"), *[("ab_scroll_brazier", x, y, 4, "core") for x, y in ((78, 57), (102, 57), (78, 70), (102, 70))], ("ab_lectern", 90, 55, 4, "core"), *[("cs_floating_books", x, y, 4, "wall") for x, y in ((60, 62), (120, 58), (58, 78), (122, 76))],
+                                    *[("ab_storm_pillar", 160, y, 8, "core") for y in (30, 50, 70, 90)], *[("ae_winged_column", x, y, 8, "core") for x in (16, 38) for y in (34, 52, 70)], ("ab_banquet_table", 140, 98, 4, "core"), ("ae_storm_collector", 141, 34, 6, "core"), ("ae_storm_collector", 141, 80, 6, "core")],
+        effects=dict(**_AIR, particles={"sprites": ["p_mote_holy", "p_dust_puff"], "count": 4, "size": 0.3, "fall": 0, "wind": 2, "sway": 6, "spin": 0}),
+        packs=[
+            (60, [(72, 22, "Spire Recruit"), (76, 24, "Spire Recruit"), (74, 18, "Spire Drill Sergeant")]),
+            (60, [(108, 22, "Spire Recruit"), (104, 24, "Spire Recruit"), (106, 18, "Spire Drill Sergeant")]),
+            (60, [(27, 30, "Spire Lancer"), (22, 34, "Spire Lancer"), (32, 34, "Mounted Spire Lancer")]),
+            (60, [(27, 50, "Mounted Spire Lancer"), (22, 56, "Spire Lancer")]),
+            (60, [(27, 70, "Spire Lancer"), (32, 74, "Mounted Spire Lancer"), (22, 74, "Spire Drill Sergeant")]),
+            (60, [(148, 28, "Storm Chorister"), (144, 32, "Spire Warden"), (152, 32, "Storm Chorister")]),
+            (60, [(146, 46, "Bound Storm"), (152, 46, "Bound Storm")]),
+            (60, [(148, 78, "Storm Chorister"), (144, 84, "Bound Storm"), (152, 84, "Spire Warden")]),
+            (60, [(74, 76, "Ash-Page Wisp"), (78, 80, "Ash-Page Wisp"), (72, 72, "Spire Inquisitor")]),
+            (60, [(106, 76, "Ash-Page Wisp"), (102, 80, "Spire Warden"), (108, 72, "Spire Inquisitor")]),
+            (60, [(76, 108, "Spire Inquisitor"), (80, 112, "Spire Warden"), (72, 112, "Spire Inquisitor")]),
+            (60, [(104, 108, "Spire Inquisitor"), (100, 112, "Spire Warden"), (108, 112, "Spire Warden")]),
+            (60, [(40, 120, "Spire Lancer"), (46, 120, "Spire Warden")]),
+            (60, [(134, 120, "Storm Chorister"), (128, 120, "Spire Warden")]),
+        ]),
     COMMAND: dict(
-        size=(180, 150), start=(90, 143),
-        rooms={
-            "The Stair Head":       ("rect", 70, 124, 110, 144, 2),
-            "The Aegis Hall":       ("lobes", [(90, 100, 24, 16)]),
-            "The War Room":         ("rect", 10, 60, 56, 104, 3),
-            "The Guard's Walk":     ("rect", 124, 40, 170, 104, 3),
-            "The Exarch's Sanctum": ("rect", 40, 6, 140, 36, 4),
-        },
-        # the Sanctum is open to the sky at either end
-        deep=[("rect", 40, 6, 52, 36), ("rect", 128, 6, 140, 36)],
-        land=[],
-        passages=[([(90, 148), (90, 142)], 2),                   # up the great stair from the Halls of Ascent
-                  ([(90, 126), (90, 114)], 3),                   # the Stair Head -> the Aegis Hall
-                  ([(68, 98), (54, 98)], 3),                     # the Aegis Hall -> the War Room
-                  ([(112, 98), (126, 98)], 3),                   # the Aegis Hall -> the Guard's Walk
-                  ([(30, 62), (30, 24), (56, 24)], 3),           # the War Room -> the Sanctum
-                  ([(147, 42), (147, 24), (124, 24)], 3),        # the Guard's Walk -> the Sanctum
-                  ([(90, 8), (90, 1)], 2)],                      # past the Exarch: the fast exit
-        cells=[(2, 112, 12, 122), (172, 108, 178, 118), (150, 8, 160, 16)],
-        cell_links=[([(14, 102), (7, 114)], 1), ([(166, 102), (175, 110)], 1), ([(146, 24), (155, 14)], 1)],
-        pillars=[(132, 50), (160, 50), (132, 66), (160, 66), (132, 82), (160, 82),
-                 (62, 12), (118, 12), (62, 28), (118, 28)],
-        bosses=[(90, 92, "The Aegis Engine"), (30, 72, "Warmarshal Dravin Kell"),
-                (140, 58, "Ascendant Guard Corvo"), (90, 16, "Exarch Lucan Thessaly")],
-        pack={"Ascendant Guard Corvo": [(152, 58, "Ascendant Guard Lysse")]},
-        final="Exarch Lucan Thessaly",
-        doors=[STAIR_UP, FAST_EXIT],
-        dressing=[(SKP + "ab_knight_statue.png", 76, 128, 4, "core"), (SKP + "ab_knight_statue.png", 104, 128, 4, "core"),
-                  # the Aegis Hall: the shield domes round the engine
-                  (SKP + "ab_shield_dome.png", 72, 96, 3, "core"), (SKP + "ab_shield_dome.png", 108, 96, 3, "core"),
-                  (SKP + "ab_shield_dome.png", 78, 110, 3, "core"), (SKP + "ab_shield_dome.png", 102, 110, 3, "core"),
-                  # the War Room: the table, the chairs, the officers' dinner nobody's eaten
-                  (SKP + "ab_war_table.png", 30, 80, 4, "core"), (SKP + "ab_officer_chair.png", 22, 80, 3, "core"),
-                  (SKP + "ab_officer_chair.png", 38, 80, 3, "core"), (SKP + "ab_banquet_table.png", 40, 98, 3, "core"),
-                  (SKP + "ab_standard.png", 14, 64, 4, "core"), (SKP + "ab_standard.png", 52, 64, 4, "core"),
-                  # the Guard's Walk: statues between the columns
-                  (SKP + "ab_knight_statue.png", 146, 50, 4, "core"), (SKP + "ab_knight_statue.png", 146, 82, 4, "core"),
-                  (SKP + "ab_armour_rack.png", 166, 96, 3, "core"),
-                  # the Exarch's Sanctum: the command seat, the vault, the windows on the sky
-                  (SKP + "ab_command_seat.png", 90, 11, 5, "core"), (SKP + "ab_vault_door.png", 110, 10, 5, "core"),
-                  (SKP + "ab_sky_window.png", 70, 9, 5, "core"), (SKP + "ab_storm_pillar.png", 58, 20, 5, "core"),
-                  (SKP + "ab_storm_pillar.png", 122, 20, 5, "core")],
-    ),
+        seed=602, slug="command_spire", door=STAIR_UP, start=(90, 142), more_doors=[FAST_EXIT],
+        rooms={"_under_sky": room(rect(20, 2, 160, 50), "sky", **_quiet), "The Stair Head": room(rect(66, 122, 114, 147, 3), "marble", edge=[("ab_knight_statue", 6), ("ab_standard", 5)]), "The Aegis Hall": room(lobes((90, 97, 29, 19)), "marble", edge=[("ab_shield_dome", 5), ("ab_test_core", 5)]), "_ward": room(lobes((90, 96, 19, 12)), "rune", **_quiet),
+               "The War Room": room(rect(8, 56, 58, 107, 3), "carpet", edge=[("ab_officer_chair", 4), ("ab_standard", 5), ("ae_star_globe", 5), ("ab_plate_shelves", 5)]), "_map": room(rect(19, 68, 47, 94), "chart", **_quiet),
+               "The Guard's Walk": room(rect(122, 36, 172, 107, 3), "black", edge=[("ab_knight_statue", 7), ("ab_armour_rack", 4)]), "_aisle": room(rect(142, 40, 152, 104), "aisle", **_quiet),
+               "The Exarch's Sanctum": room(rect(38, 6, 142, 40, 6), "gold", edge=[]), "_dais": room(rect(70, 7, 110, 18, 2), "marble", **_quiet), "_c1": room(rect(3, 116, 16, 130, 1), "marble", **_quiet), "_c2": room(rect(163, 116, 176, 130, 1), "black", **_quiet), "_c3": room(rect(160, 5, 174, 18, 1), "marble", **_quiet)},
+        links=[([(90, 126), (90, 110)], 10, "marble"), ([(66, 98), (54, 98)], 9, "marble"), ([(114, 98), (126, 98)], 9, "marble"), ([(30, 60), (30, 28), (46, 28)], 9, "marble"), ([(147, 40), (147, 28), (134, 28)], 9, "marble"), ([(90, 10), (90, 1)], 6, "marble"), ([(12, 104), (10, 120)], 5, "marble"), ([(168, 104), (170, 120)], 5, "black"), ([(138, 16), (164, 12)], 5, "marble")],
+        solid_floors=("sky",), glows=[("rune", (120, 200, 255), 2.4, .22), ("sky", (190, 215, 255), 2.6, .20)],
+        floors={"sky": (G + "sk_cloud_shadow", .86), "marble": (G + "ae_palace_marble", .74), "rune": (G + "ae_rune_floor", .82), "carpet": (G + "ab_blue_carpet", .78), "chart": (G + "ae_star_floor", .88), "black": (G + "ab_gold_black_marble", .92), "gold": (G + "ae_gold_floor", .66), "aisle": (G + "ae_royal_carpet", .84)},
+        walls={"wall": (G + "ab_wall_blue_tile", .66)}, cfg=dict(ao=0.34, lip_col=(0.85, 0.95, 1.0), deep_dark=0.32, foam_col=(230, 245, 255)),
+        bosses=[(90, 95, "The Aegis Engine"), (32, 74, "Warmarshal Dravin Kell"), (142, 58, "Ascendant Guard Corvo"), (92, 23, "Exarch Lucan Thessaly")], final="Exarch Lucan Thessaly", chests=[(9, 125), (170, 125), (168, 11)],
+        dressing=[("ab_war_table", 33, 84, 7, "core"), *[("ab_officer_chair", x, y, 4, "core") for x, y in ((23, 82), (43, 82), (26, 91), (40, 91))], ("ab_banquet_table", 20, 100, 4, "core"), ("ab_banquet_table", 46, 100, 4, "core"), ("ae_nav_table", 48, 64, 5, "core"), ("ae_astrolabe", 14, 64, 5, "core"),
+                  *[("ae_winged_column", x, y, 9, "core") for x in (134, 160) for y in (50, 66, 82, 98)], *[("ae_winged_column", x, y, 9, "core") for x in (52, 66, 114, 128) for y in (16, 36)], ("ae_golden_throne", 79, 14, 10, "core"), ("ab_command_seat", 101, 14, 5, "core"), ("ab_vault_door", 122, 9, 6, "core"),
+                  ("ae_deck_cannon", 46, 13, 5, "core"), ("ae_great_telescope", 134, 13, 6, "core"), ("ab_storm_pillar", 44, 34, 7, "core"), ("ab_storm_pillar", 137, 36, 7, "core"), *[("ab_shield_dome", x, y, 5, "core") for x, y in ((76, 91), (104, 91), (76, 105), (104, 105))],
+                  ("sk_cloud_bank", 70, 47, 8, "wall"), ("sk_cloud_bank", 108, 48, 8, "wall"), ("sk_cloud_wisp", 90, 46, 6, "wall"), ("ae_airship_war", 26, 14, 11, "wall"), ("sk_cloud_bank", 152, 24, 6, "wall")],
+        effects=dict(**_AIR, particles={"sprites": ["p_mote_holy"], "count": 5, "size": 0.3, "fall": -1, "wind": 1, "sway": 6, "spin": 0}),
+        packs=[
+            (60, [(80, 134, "Ascendant Honour Guard"), (84, 136, "Aegis Drone"), (78, 138, "Ascendant Honour Guard")]),
+            (60, [(100, 134, "Ascendant Honour Guard"), (96, 136, "Aegis Drone"), (102, 138, "Ascendant Battle-Mage")]),
+            (60, [(74, 102, "Aegis Drone"), (78, 104, "Aegis Drone"), (72, 106, "Ascendant Battle-Mage")]),
+            (60, [(106, 102, "Aegis Drone"), (102, 104, "Aegis Drone"), (108, 106, "Ascendant Honour Guard")]),
+            (60, [(20, 92, "War-Room Strategist"), (26, 94, "Ascendant Honour Guard"), (16, 96, "War-Room Strategist")]),
+            (60, [(46, 70, "War-Room Strategist"), (48, 76, "Ascendant Honour Guard")]),
+            (60, [(30, 40, "Ascendant Honour Guard"), (30, 48, "Ascendant Battle-Mage")]),
+            (60, [(140, 94, "Ascendant Honour Guard"), (146, 94, "Exarch's Sentinel"), (152, 94, "Ascendant Honour Guard")]),
+            (60, [(140, 74, "Ascendant Battle-Mage"), (152, 74, "Exarch's Sentinel")]),
+            (60, [(147, 34, "Exarch's Sentinel"), (147, 28, "Ascendant Battle-Mage")]),
+            (60, [(64, 20, "Ascendant Battle-Mage"), (68, 24, "Exarch's Sentinel"), (70, 18, "Ascendant Battle-Mage")]),
+            (60, [(116, 20, "Ascendant Battle-Mage"), (112, 24, "Exarch's Sentinel"), (110, 18, "Ascendant Honour Guard")]),
+        ]),
 }
-
-BOSSES = {}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, baked=BAKED[_n], size=(180, 150), desc=DESC[_n], bits=[])
+KIT = CaveKit("ascendant_spire", PLANS)
+BOSSES = KIT.BOSSES
+FLOOR = PLANS
 
 
 def build_floor(name):
-    zone, b = K.build_floor(name, FLOOR[name], DESC[name], REGION, COLUMN)
-    BOSSES[name] = {n: (x, y) for (x, y, n) in FLOOR[name]["bosses"]}
-    return zone, b
-
-
-def build_halls_baked():
-    return build_floor(HALLS)[0], None
-
-
-def build_command_baked():
-    return build_floor(COMMAND)[0], None
-
-
-def trash(name):
-    T, pack = K.pack_builder()
-    if name == HALLS:
-        # the Muster Yard
-        pack(60, (72, 22, "Spire Recruit"), (76, 24, "Spire Recruit"), (74, 18, "Spire Drill Sergeant"))
-        pack(60, (108, 22, "Spire Recruit"), (104, 24, "Spire Recruit"), (106, 18, "Spire Drill Sergeant"))
-        # the Lancer Halls
-        pack(60, (27, 30, "Spire Lancer"), (22, 34, "Spire Lancer"), (32, 34, "Mounted Spire Lancer"))
-        pack(60, (27, 50, "Mounted Spire Lancer"), (22, 56, "Spire Lancer"))
-        pack(60, (27, 70, "Spire Lancer"), (32, 74, "Mounted Spire Lancer"), (22, 74, "Spire Drill Sergeant"))
-        # the Storm Gallery
-        pack(60, (148, 28, "Storm Chorister"), (144, 32, "Spire Warden"), (152, 32, "Storm Chorister"))
-        pack(60, (146, 46, "Bound Storm"), (152, 46, "Bound Storm"))
-        pack(60, (148, 78, "Storm Chorister"), (144, 84, "Bound Storm"), (152, 84, "Spire Warden"))
-        # the Burning Archive
-        pack(60, (74, 76, "Ash-Page Wisp"), (78, 80, "Ash-Page Wisp"), (72, 72, "Spire Inquisitor"))
-        pack(60, (106, 76, "Ash-Page Wisp"), (102, 80, "Spire Warden"), (108, 72, "Spire Inquisitor"))
-        # the Inquisitorium
-        pack(60, (76, 108, "Spire Inquisitor"), (80, 112, "Spire Warden"), (72, 112, "Spire Inquisitor"))
-        pack(60, (104, 108, "Spire Inquisitor"), (100, 112, "Spire Warden"), (108, 112, "Spire Warden"))
-        pack(60, (40, 120, "Spire Lancer"), (46, 120, "Spire Warden"))
-        pack(60, (134, 120, "Storm Chorister"), (128, 120, "Spire Warden"))
-    else:
-        # the Stair Head
-        pack(60, (80, 134, "Ascendant Honour Guard"), (84, 136, "Aegis Drone"), (78, 138, "Ascendant Honour Guard"))
-        pack(60, (100, 134, "Ascendant Honour Guard"), (96, 136, "Aegis Drone"), (102, 138, "Ascendant Battle-Mage"))
-        # the Aegis Hall
-        pack(60, (74, 102, "Aegis Drone"), (78, 104, "Aegis Drone"), (72, 106, "Ascendant Battle-Mage"))
-        pack(60, (106, 102, "Aegis Drone"), (102, 104, "Aegis Drone"), (108, 106, "Ascendant Honour Guard"))
-        # the War Room
-        pack(60, (20, 92, "War-Room Strategist"), (26, 94, "Ascendant Honour Guard"), (16, 96, "War-Room Strategist"))
-        pack(60, (46, 70, "War-Room Strategist"), (48, 76, "Ascendant Honour Guard"))
-        pack(60, (30, 40, "Ascendant Honour Guard"), (30, 48, "Ascendant Battle-Mage"))
-        # the Guard's Walk
-        pack(60, (140, 94, "Ascendant Honour Guard"), (146, 94, "Exarch's Sentinel"), (152, 94, "Ascendant Honour Guard"))
-        pack(60, (140, 74, "Ascendant Battle-Mage"), (152, 74, "Exarch's Sentinel"))
-        pack(60, (147, 34, "Exarch's Sentinel"), (147, 28, "Ascendant Battle-Mage"))
-        # the Exarch's Sanctum
-        pack(60, (64, 20, "Ascendant Battle-Mage"), (68, 24, "Exarch's Sentinel"), (70, 18, "Ascendant Battle-Mage"))
-        pack(60, (116, 20, "Ascendant Battle-Mage"), (112, 24, "Exarch's Sentinel"), (110, 18, "Ascendant Honour Guard"))
-    return T
+    return KIT.build(name)
 
 
 def generate(name):
-    zone, _b = build_floor(name)
-    return K.generate(zone, FLOOR[name], trash(name), BAKED[name])
+    zone = KIT.generate(name)
+    if name == COMMAND:                                     # the Exarch's own guard: they fight as one
+        zone.boss_pack = {"Ascendant Guard Corvo": [(154, 58, "Ascendant Guard Lysse")]}
+    return zone
 
 
 def generate_halls():
@@ -229,8 +151,12 @@ def generate_command():
     return generate(COMMAND)
 
 
+def trash(name):
+    """The packs as (x, y, creature, level), for the content builder."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
+
+
 if __name__ == "__main__":
     for n in FLOORS:
-        z, _b = build_floor(n)
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions))
+        z = generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in KIT.E.SKIPPED if k[0] == n])
