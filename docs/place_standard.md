@@ -67,6 +67,10 @@ it's what's already there made to mean something. It isn't more quests, more peo
 - **Every named subzone has its own sentence.** You should know which one you're in with the name covered up.
 - **Every town has one too**, about the people who live there and what they've done to the place, and each district looks like what goes on in it.
 - **Ground first.** Paths go where people would walk, the ground changes between subzones, and ravines and water are cut into the land.
+- **A pattern is a place in the zone, not the zone's wallpaper (Kyle, 23 Dec 2026):** "For repeating patterns or things like Graves. Ensure they're not like
+  75% of the map", and "be aware of how it'd feel to run along a pattern that's constantly repeating". Anything that repeats (graves, stripes, plates, spots,
+  squares, streets) gets about a third of the map at most, in one or two ragged pieces that thin out at the edges, with plain country round them. Then ask how
+  it is on foot: nobody should run for more than a minute with nothing changing. One big drawing (a snake, a hand, a leaf) is different: it never repeats.
 - **Focal pieces with room round them.** Fewer things, in groups that mean something, never sprinkled evenly.
 - **People are spread out** and doing something. Nobody's bunched.
 - **What's kept:** every town, name, person, quest, road out, secret, spawn, node and rare. Outdoors those are pinned to exact

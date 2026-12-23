@@ -1257,25 +1257,70 @@
    "w": 40,
    "h": 30,
    "start": [
+    19,
+    28
+   ],
+   "arena": [
+    37,
+    23
+   ],
+   "pulls": [
+    [
+     22,
+     21
+    ],
+    [
+     26,
+     3
+    ],
+    [
+     35,
+     13
+    ]
+   ],
+   "zone": "Ashenvale East",
+   "table_zone": "Ashenvale East",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Burning Blade Cultist": 2,
+    "Charred Wolf": 2,
+    "Ashenvale Grizzly": 1,
+    "Nightsaber Stalker": 1,
+    "Ashenvale Wraith": 1
+   }
+  },
+  {
+   "x": 80,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
     20,
     28
    ],
    "arena": [
-    30,
-    25
+    37,
+    2
    ],
    "pulls": [
     [
-     23,
+     19,
+     20
+    ],
+    [
+     31,
      19
     ],
     [
-     27,
-     3
+     35,
+     18
     ],
     [
-     30,
-     16
+     35,
+     9
     ]
    ],
    "zone": "Ashenvale East",
@@ -1294,32 +1339,69 @@
   },
   {
    "x": 130,
-   "y": 90,
+   "y": 30,
    "w": 40,
    "h": 30,
    "start": [
-    20,
+    21,
     28
    ],
    "arena": [
-    36,
+    3,
+    7
+   ],
+   "pulls": [
+    [
+     32,
+     25
+    ],
+    [
+     20,
+     19
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "zone": "Ashenvale East",
+   "table_zone": "Ashenvale East",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Burning Blade Cultist": 2,
+    "Charred Wolf": 2,
+    "Ashenvale Grizzly": 1,
+    "Nightsaber Stalker": 1,
+    "Ashenvale Wraith": 1
+   }
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "w": 40,
+   "h": 30,
+   "start": [
+    22,
+    28
+   ],
+   "arena": [
+    34,
     2
    ],
    "pulls": [
     [
-     25,
-     26
-    ],
-    [
-     27,
-     19
+     32,
+     28
     ],
     [
      36,
-     15
+     20
     ],
     [
-     38,
+     36,
      8
     ]
    ],
@@ -1338,49 +1420,8 @@
    }
   },
   {
-   "x": 170,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    21,
-    28
-   ],
-   "arena": [
-    2,
-    27
-   ],
-   "pulls": [
-    [
-     29,
-     21
-    ],
-    [
-     18,
-     12
-    ],
-    [
-     4,
-     17
-    ]
-   ],
-   "zone": "Ashenvale East",
-   "table_zone": "Ashenvale East",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Burning Blade Cultist": 2,
-    "Charred Wolf": 2,
-    "Ashenvale Grizzly": 1,
-    "Nightsaber Stalker": 1,
-    "Ashenvale Wraith": 1
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
+   "x": 130,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
@@ -1388,20 +1429,24 @@
     28
    ],
    "arena": [
-    2,
+    37,
     2
    ],
    "pulls": [
     [
-     14,
-     27
+     31,
+     28
     ],
     [
-     11,
-     16
+     34,
+     26
     ],
     [
-     4,
+     34,
+     17
+    ],
+    [
+     35,
      9
     ]
    ],
@@ -1421,47 +1466,6 @@
   },
   {
    "x": 170,
-   "y": 60,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    33,
-    6
-   ],
-   "pulls": [
-    [
-     29,
-     28
-    ],
-    [
-     35,
-     19
-    ],
-    [
-     31,
-     11
-    ]
-   ],
-   "zone": "Ashenvale East",
-   "table_zone": "Ashenvale East",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Burning Blade Cultist": 2,
-    "Charred Wolf": 2,
-    "Ashenvale Grizzly": 1,
-    "Nightsaber Stalker": 1,
-    "Ashenvale Wraith": 1
-   }
-  },
-  {
-   "x": 170,
    "y": 0,
    "w": 40,
    "h": 30,
@@ -1470,24 +1474,20 @@
     25
    ],
    "arena": [
-    2,
-    3
+    37,
+    6
    ],
    "pulls": [
     [
-     15,
-     20
+     37,
+     24
     ],
     [
-     10,
-     21
+     37,
+     17
     ],
     [
-     4,
-     18
-    ],
-    [
-     4,
+     33,
      9
     ]
    ],
@@ -9007,8 +9007,215 @@
    }
   },
   {
-   "x": 80,
+   "x": 40,
    "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    7,
+    28
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     9,
+     20
+    ],
+    [
+     22,
+     17
+    ],
+    [
+     34,
+     17
+    ],
+    [
+     35,
+     11
+    ]
+   ],
+   "zone": "East Azshara",
+   "table_zone": "East Azshara",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Reef Shorecrab": 4,
+    "Drowned Hound": 3,
+    "Autumn Timber Wolf": 2
+   }
+  },
+  {
+   "x": 40,
+   "y": 120,
+   "w": 40,
+   "h": 30,
+   "start": [
+    25,
+    28
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     29,
+     18
+    ],
+    [
+     17,
+     16
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "zone": "East Azshara",
+   "table_zone": "East Azshara",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Reef Shorecrab": 4,
+    "Drowned Hound": 3,
+    "Autumn Timber Wolf": 2
+   }
+  },
+  {
+   "x": 140,
+   "y": 110,
+   "w": 40,
+   "h": 30,
+   "start": [
+    16,
+    28
+   ],
+   "arena": [
+    37,
+    15
+   ],
+   "pulls": [
+    [
+     10,
+     17
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     27,
+     1
+    ],
+    [
+     38,
+     5
+    ]
+   ],
+   "zone": "East Azshara",
+   "table_zone": "East Azshara",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Reef Shorecrab": 4,
+    "Drowned Hound": 3,
+    "Autumn Timber Wolf": 2
+   }
+  },
+  {
+   "x": 0,
+   "y": 160,
+   "w": 40,
+   "h": 30,
+   "start": [
+    24,
+    28
+   ],
+   "arena": [
+    21,
+    4
+   ],
+   "pulls": [
+    [
+     33,
+     26
+    ],
+    [
+     32,
+     19
+    ],
+    [
+     30,
+     12
+    ],
+    [
+     25,
+     8
+    ]
+   ],
+   "zone": "East Azshara",
+   "table_zone": "East Azshara",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Reef Shorecrab": 4,
+    "Drowned Hound": 3,
+    "Autumn Timber Wolf": 2
+   }
+  },
+  {
+   "x": 0,
+   "y": 120,
+   "w": 40,
+   "h": 30,
+   "start": [
+    19,
+    28
+   ],
+   "arena": [
+    37,
+    3
+   ],
+   "pulls": [
+    [
+     20,
+     22
+    ],
+    [
+     34,
+     18
+    ],
+    [
+     35,
+     10
+    ]
+   ],
+   "zone": "East Azshara",
+   "table_zone": "East Azshara",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Reef Shorecrab": 4,
+    "Drowned Hound": 3,
+    "Autumn Timber Wolf": 2
+   }
+  },
+  {
+   "x": 90,
+   "y": 90,
    "w": 40,
    "h": 30,
    "start": [
@@ -9025,93 +9232,11 @@
      28
     ],
     [
-     35,
-     27
+     38,
+     21
     ],
     [
      35,
-     18
-    ],
-    [
-     35,
-     9
-    ]
-   ],
-   "zone": "East Azshara",
-   "table_zone": "East Azshara",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Reef Shorecrab": 4,
-    "Drowned Hound": 3,
-    "Autumn Timber Wolf": 2
-   }
-  },
-  {
-   "x": 120,
-   "y": 120,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    2
-   ],
-   "pulls": [
-    [
-     13,
-     28
-    ],
-    [
-     4,
-     23
-    ],
-    [
-     4,
-     9
-    ]
-   ],
-   "zone": "East Azshara",
-   "table_zone": "East Azshara",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Reef Shorecrab": 4,
-    "Drowned Hound": 3,
-    "Autumn Timber Wolf": 2
-   }
-  },
-  {
-   "x": 120,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    2
-   ],
-   "pulls": [
-    [
-     13,
-     28
-    ],
-    [
-     4,
-     23
-    ],
-    [
-     4,
      9
     ]
    ],
@@ -9129,7 +9254,95 @@
   },
   {
    "x": 80,
+   "y": 60,
+   "w": 40,
+   "h": 30,
+   "start": [
+    18,
+    28
+   ],
+   "arena": [
+    11,
+    2
+   ],
+   "pulls": [
+    [
+     22,
+     25
+    ],
+    [
+     22,
+     18
+    ],
+    [
+     20,
+     14
+    ],
+    [
+     16,
+     7
+    ]
+   ],
+   "zone": "Eastern Hillsbrad",
+   "table_zone": "Eastern Hillsbrad",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Syndicate Bandit": 3,
+    "Worg Prowler": 3,
+    "Mudsnout Gnoll": 2,
+    "Giant Spider": 2
+   }
+  },
+  {
+   "x": 80,
    "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    31,
+    2
+   ],
+   "pulls": [
+    [
+     30,
+     27
+    ],
+    [
+     33,
+     22
+    ],
+    [
+     35,
+     15
+    ],
+    [
+     35,
+     6
+    ]
+   ],
+   "zone": "Eastern Hillsbrad",
+   "table_zone": "Eastern Hillsbrad",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Syndicate Bandit": 3,
+    "Worg Prowler": 3,
+    "Mudsnout Gnoll": 2,
+    "Giant Spider": 2
+   }
+  },
+  {
+   "x": 80,
+   "y": 30,
    "w": 40,
    "h": 30,
    "start": [
@@ -9152,215 +9365,6 @@
     [
      35,
      9
-    ]
-   ],
-   "zone": "East Azshara",
-   "table_zone": "East Azshara",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Reef Shorecrab": 4,
-    "Drowned Hound": 3,
-    "Autumn Timber Wolf": 2
-   }
-  },
-  {
-   "x": 50,
-   "y": 150,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     25,
-     26
-    ],
-    [
-     37,
-     25
-    ],
-    [
-     35,
-     18
-    ],
-    [
-     35,
-     9
-    ]
-   ],
-   "zone": "East Azshara",
-   "table_zone": "East Azshara",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Reef Shorecrab": 4,
-    "Drowned Hound": 3,
-    "Autumn Timber Wolf": 2
-   }
-  },
-  {
-   "x": 100,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    14,
-    2
-   ],
-   "pulls": [
-    [
-     16,
-     27
-    ],
-    [
-     16,
-     17
-    ],
-    [
-     16,
-     7
-    ]
-   ],
-   "zone": "East Azshara",
-   "table_zone": "East Azshara",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Reef Shorecrab": 4,
-    "Drowned Hound": 3,
-    "Autumn Timber Wolf": 2
-   }
-  },
-  {
-   "x": 90,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    32,
-    7
-   ],
-   "pulls": [
-    [
-     25,
-     28
-    ],
-    [
-     34,
-     26
-    ],
-    [
-     34,
-     19
-    ],
-    [
-     34,
-     12
-    ]
-   ],
-   "zone": "Eastern Hillsbrad",
-   "table_zone": "Eastern Hillsbrad",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Syndicate Bandit": 3,
-    "Worg Prowler": 3,
-    "Mudsnout Gnoll": 2,
-    "Giant Spider": 2
-   }
-  },
-  {
-   "x": 50,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    3,
-    6
-   ],
-   "pulls": [
-    [
-     14,
-     28
-    ],
-    [
-     5,
-     24
-    ],
-    [
-     5,
-     12
-    ]
-   ],
-   "zone": "Eastern Hillsbrad",
-   "table_zone": "Eastern Hillsbrad",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Syndicate Bandit": 3,
-    "Worg Prowler": 3,
-    "Mudsnout Gnoll": 2,
-    "Giant Spider": 2
-   }
-  },
-  {
-   "x": 40,
-   "y": 60,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    8,
-    2
-   ],
-   "pulls": [
-    [
-     14,
-     28
-    ],
-    [
-     10,
-     24
-    ],
-    [
-     10,
-     16
-    ],
-    [
-     10,
-     8
     ]
    ],
    "zone": "Eastern Hillsbrad",
@@ -9418,7 +9422,7 @@
   },
   {
    "x": 0,
-   "y": 60,
+   "y": 30,
    "w": 40,
    "h": 30,
    "start": [
@@ -9426,20 +9430,20 @@
     28
    ],
    "arena": [
-    6,
+    36,
     2
    ],
    "pulls": [
     [
-     16,
+     30,
+     27
+    ],
+    [
+     38,
      22
     ],
     [
-     9,
-     20
-    ],
-    [
-     8,
+     38,
      8
     ]
    ],
@@ -9457,30 +9461,30 @@
    }
   },
   {
-   "x": 40,
-   "y": 120,
+   "x": 120,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
-    18,
-    26
+    20,
+    28
    ],
    "arena": [
-    37,
+    2,
     5
    ],
    "pulls": [
     [
-     23,
-     18
+     13,
+     28
     ],
     [
-     21,
-     4
+     4,
+     24
     ],
     [
-     30,
-     2
+     4,
+     11
     ]
    ],
    "zone": "Eastern Hillsbrad",
@@ -9497,47 +9501,8 @@
    }
   },
   {
-   "x": 0,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    19,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     28,
-     26
-    ],
-    [
-     35,
-     23
-    ],
-    [
-     35,
-     9
-    ]
-   ],
-   "zone": "Eastern Plaguelands East",
-   "table_zone": "Eastern Plaguelands East",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Blighted Warhorse": 3,
-    "Plague-Rotted Bear": 4,
-    "Carrion Bat": 4
-   }
-  },
-  {
    "x": 40,
-   "y": 30,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
@@ -9554,12 +9519,12 @@
      28
     ],
     [
-     4,
-     23
+     7,
+     20
     ],
     [
-     2,
-     11
+     4,
+     9
     ]
    ],
    "zone": "Eastern Plaguelands East",
@@ -9575,8 +9540,8 @@
    }
   },
   {
-   "x": 50,
-   "y": 0,
+   "x": 120,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
@@ -9584,7 +9549,7 @@
     28
    ],
    "arena": [
-    32,
+    35,
     2
    ],
    "pulls": [
@@ -9593,11 +9558,15 @@
      28
     ],
     [
-     36,
-     19
+     35,
+     24
     ],
     [
-     36,
+     35,
+     15
+    ],
+    [
+     32,
      7
     ]
    ],
@@ -9614,30 +9583,30 @@
    }
   },
   {
-   "x": 0,
+   "x": 120,
    "y": 120,
    "w": 40,
    "h": 30,
    "start": [
-    34,
+    16,
     26
    ],
    "arena": [
-    11,
+    37,
     2
    ],
    "pulls": [
     [
-     27,
+     26,
+     24
+    ],
+    [
+     33,
      21
     ],
     [
-     20,
-     17
-    ],
-    [
-     14,
-     8
+     35,
+     9
     ]
    ],
    "zone": "Eastern Plaguelands East",
@@ -9671,8 +9640,12 @@
      22
     ],
     [
-     31,
-     16
+     29,
+     18
+    ],
+    [
+     38,
+     15
     ],
     [
      35,
@@ -9692,30 +9665,73 @@
    }
   },
   {
-   "x": 80,
-   "y": 120,
+   "x": 90,
+   "y": 90,
    "w": 40,
    "h": 30,
    "start": [
     20,
-    17
+    28
    ],
    "arena": [
-    36,
+    18,
+    16
+   ],
+   "pulls": [
+    [
+     30,
+     26
+    ],
+    [
+     31,
+     12
+    ],
+    [
+     21,
+     10
+    ]
+   ],
+   "zone": "Eastern Plaguelands East",
+   "table_zone": "Eastern Plaguelands East",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Blighted Warhorse": 3,
+    "Plague-Rotted Bear": 4,
+    "Carrion Bat": 4
+   }
+  },
+  {
+   "x": 0,
+   "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    19,
+    28
+   ],
+   "arena": [
+    37,
     2
    ],
    "pulls": [
     [
-     26,
-     15
-    ],
-    [
-     33,
-     15
+     28,
+     26
     ],
     [
      38,
-     7
+     26
+    ],
+    [
+     35,
+     18
+    ],
+    [
+     35,
+     9
     ]
    ],
    "zone": "Eastern Plaguelands East",
@@ -9815,6 +9831,50 @@
    }
   },
   {
+   "x": 30,
+   "y": 120,
+   "w": 40,
+   "h": 30,
+   "start": [
+    29,
+    25
+   ],
+   "arena": [
+    7,
+    2
+   ],
+   "pulls": [
+    [
+     27,
+     19
+    ],
+    [
+     23,
+     14
+    ],
+    [
+     15,
+     12
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "zone": "Eastern Plaguelands West",
+   "table_zone": "Eastern Plaguelands West",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Plague Hound": 5,
+    "Carrion Grub": 3,
+    "Frenzied Ghoul": 4,
+    "Stone-Winged Gargoyle": 2
+   }
+  },
+  {
    "x": 10,
    "y": 30,
    "w": 40,
@@ -9855,8 +9915,8 @@
    }
   },
   {
-   "x": 120,
-   "y": 50,
+   "x": 0,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
@@ -9864,65 +9924,21 @@
     28
    ],
    "arena": [
-    37,
-    2
+    2,
+    4
    ],
    "pulls": [
     [
-     31,
+     13,
      28
     ],
     [
-     35,
-     27
+     4,
+     24
     ],
     [
-     35,
-     18
-    ],
-    [
-     35,
-     9
-    ]
-   ],
-   "zone": "Eastern Plaguelands West",
-   "table_zone": "Eastern Plaguelands West",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Plague Hound": 5,
-    "Carrion Grub": 3,
-    "Frenzied Ghoul": 4,
-    "Stone-Winged Gargoyle": 2
-   }
-  },
-  {
-   "x": 50,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     31,
-     28
-    ],
-    [
-     35,
-     22
-    ],
-    [
-     35,
-     9
+     4,
+     10
     ]
    ],
    "zone": "Eastern Plaguelands West",
@@ -9957,12 +9973,8 @@
      28
     ],
     [
-     34,
-     26
-    ],
-    [
      38,
-     17
+     21
     ],
     [
      35,
@@ -9980,6 +9992,52 @@
     "Carrion Grub": 3,
     "Frenzied Ghoul": 4,
     "Stone-Winged Gargoyle": 2
+   }
+  },
+  {
+   "x": 0,
+   "y": 60,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    5,
+    2
+   ],
+   "pulls": [
+    [
+     28,
+     23
+    ],
+    [
+     28,
+     11
+    ],
+    [
+     15,
+     10
+    ],
+    [
+     10,
+     7
+    ]
+   ],
+   "zone": "Eastern Tirisfal",
+   "table_zone": "Eastern Tirisfal",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Mangy Duskbat": 2,
+    "Rotting Dead": 2,
+    "Young Nightcrawler": 1,
+    "Wretched Zombie": 1,
+    "Bleak Worg": 1,
+    "Rattlecage Skeleton": 1
    }
   },
   {
@@ -10025,98 +10083,6 @@
    }
   },
   {
-   "x": 0,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    31,
-    2
-   ],
-   "pulls": [
-    [
-     31,
-     28
-    ],
-    [
-     36,
-     24
-    ],
-    [
-     35,
-     16
-    ],
-    [
-     33,
-     9
-    ]
-   ],
-   "zone": "Eastern Tirisfal",
-   "table_zone": "Eastern Tirisfal",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Mangy Duskbat": 2,
-    "Rotting Dead": 2,
-    "Young Nightcrawler": 1,
-    "Wretched Zombie": 1,
-    "Bleak Worg": 1,
-    "Rattlecage Skeleton": 1
-   }
-  },
-  {
-   "x": 40,
-   "y": 90,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    3
-   ],
-   "pulls": [
-    [
-     13,
-     28
-    ],
-    [
-     2,
-     26
-    ],
-    [
-     4,
-     19
-    ],
-    [
-     4,
-     10
-    ]
-   ],
-   "zone": "Eastern Tirisfal",
-   "table_zone": "Eastern Tirisfal",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Mangy Duskbat": 2,
-    "Rotting Dead": 2,
-    "Young Nightcrawler": 1,
-    "Wretched Zombie": 1,
-    "Bleak Worg": 1,
-    "Rattlecage Skeleton": 1
-   }
-  },
-  {
    "x": 50,
    "y": 60,
    "w": 40,
@@ -10141,48 +10107,6 @@
     [
      4,
      13
-    ]
-   ],
-   "zone": "Eastern Tirisfal",
-   "table_zone": "Eastern Tirisfal",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Mangy Duskbat": 2,
-    "Rotting Dead": 2,
-    "Young Nightcrawler": 1,
-    "Wretched Zombie": 1,
-    "Bleak Worg": 1,
-    "Rattlecage Skeleton": 1
-   }
-  },
-  {
-   "x": 0,
-   "y": 90,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    6,
-    4
-   ],
-   "pulls": [
-    [
-     14,
-     28
-    ],
-    [
-     11,
-     19
-    ],
-    [
-     11,
-     7
     ]
    ],
    "zone": "Eastern Tirisfal",
@@ -10243,6 +10167,98 @@
    }
   },
   {
+   "x": 0,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    6,
+    4
+   ],
+   "pulls": [
+    [
+     14,
+     28
+    ],
+    [
+     11,
+     23
+    ],
+    [
+     11,
+     15
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "zone": "Eastern Tirisfal",
+   "table_zone": "Eastern Tirisfal",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Mangy Duskbat": 2,
+    "Rotting Dead": 2,
+    "Young Nightcrawler": 1,
+    "Wretched Zombie": 1,
+    "Bleak Worg": 1,
+    "Rattlecage Skeleton": 1
+   }
+  },
+  {
+   "x": 0,
+   "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    31,
+    2
+   ],
+   "pulls": [
+    [
+     31,
+     28
+    ],
+    [
+     36,
+     24
+    ],
+    [
+     35,
+     16
+    ],
+    [
+     33,
+     9
+    ]
+   ],
+   "zone": "Eastern Tirisfal",
+   "table_zone": "Eastern Tirisfal",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Mangy Duskbat": 2,
+    "Rotting Dead": 2,
+    "Young Nightcrawler": 1,
+    "Wretched Zombie": 1,
+    "Bleak Worg": 1,
+    "Rattlecage Skeleton": 1
+   }
+  },
+  {
    "x": 70,
    "y": 110,
    "w": 40,
@@ -10283,46 +10299,6 @@
    }
   },
   {
-   "x": 90,
-   "y": 80,
-   "w": 40,
-   "h": 30,
-   "start": [
-    13,
-    28
-   ],
-   "arena": [
-    37,
-    13
-   ],
-   "pulls": [
-    [
-     15,
-     24
-    ],
-    [
-     36,
-     24
-    ],
-    [
-     35,
-     19
-    ]
-   ],
-   "zone": "Echo Isles",
-   "table_zone": "Echo Isles",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Bloodtalon Raptor": 3,
-    "Jungle Panther": 2,
-    "Isle Serpent": 2,
-    "Isle Screecher": 2
-   }
-  },
-  {
    "x": 10,
    "y": 30,
    "w": 40,
@@ -10347,6 +10323,130 @@
     [
      14,
      10
+    ]
+   ],
+   "zone": "Echo Isles",
+   "table_zone": "Echo Isles",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Bloodtalon Raptor": 3,
+    "Jungle Panther": 2,
+    "Isle Serpent": 2,
+    "Isle Screecher": 2
+   }
+  },
+  {
+   "x": 30,
+   "y": 110,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    31,
+    2
+   ],
+   "pulls": [
+    [
+     30,
+     28
+    ],
+    [
+     34,
+     19
+    ],
+    [
+     33,
+     8
+    ]
+   ],
+   "zone": "Echo Isles",
+   "table_zone": "Echo Isles",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Bloodtalon Raptor": 3,
+    "Jungle Panther": 2,
+    "Isle Serpent": 2,
+    "Isle Screecher": 2
+   }
+  },
+  {
+   "x": 50,
+   "y": 80,
+   "w": 40,
+   "h": 30,
+   "start": [
+    18,
+    28
+   ],
+   "arena": [
+    35,
+    2
+   ],
+   "pulls": [
+    [
+     13,
+     20
+    ],
+    [
+     23,
+     16
+    ],
+    [
+     33,
+     16
+    ],
+    [
+     37,
+     9
+    ]
+   ],
+   "zone": "Echo Isles",
+   "table_zone": "Echo Isles",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Bloodtalon Raptor": 3,
+    "Jungle Panther": 2,
+    "Isle Serpent": 2,
+    "Isle Screecher": 2
+   }
+  },
+  {
+   "x": 50,
+   "y": 20,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    11
+   ],
+   "pulls": [
+    [
+     29,
+     28
+    ],
+    [
+     37,
+     25
+    ],
+    [
+     35,
+     16
     ]
    ],
    "zone": "Echo Isles",
@@ -10407,131 +10507,6 @@
    }
   },
   {
-   "x": 90,
-   "y": 40,
-   "w": 40,
-   "h": 30,
-   "start": [
-    21,
-    28
-   ],
-   "arena": [
-    8,
-    2
-   ],
-   "pulls": [
-    [
-     20,
-     22
-    ],
-    [
-     9,
-     19
-    ],
-    [
-     10,
-     9
-    ]
-   ],
-   "zone": "Echo Isles",
-   "table_zone": "Echo Isles",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Bloodtalon Raptor": 3,
-    "Jungle Panther": 2,
-    "Isle Serpent": 2,
-    "Isle Screecher": 2
-   }
-  },
-  {
-   "x": 50,
-   "y": 20,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    11
-   ],
-   "pulls": [
-    [
-     29,
-     28
-    ],
-    [
-     36,
-     28
-    ],
-    [
-     37,
-     21
-    ],
-    [
-     35,
-     16
-    ]
-   ],
-   "zone": "Echo Isles",
-   "table_zone": "Echo Isles",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Bloodtalon Raptor": 3,
-    "Jungle Panther": 2,
-    "Isle Serpent": 2,
-    "Isle Screecher": 2
-   }
-  },
-  {
-   "x": 10,
-   "y": 40,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     16,
-     20
-    ],
-    [
-     11,
-     9
-    ],
-    [
-     31,
-     4
-    ]
-   ],
-   "zone": "Fenris Isle",
-   "table_zone": "Fenris Isle",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Feral Worgen Stalker": 3,
-    "Rabid Wolf": 2,
-    "Cursed Villager": 2,
-    "Isle Banshee": 2,
-    "Tidewrack Crawler": 2
-   }
-  },
-  {
    "x": 30,
    "y": 90,
    "w": 40,
@@ -10577,8 +10552,8 @@
    }
   },
   {
-   "x": 120,
-   "y": 50,
+   "x": 50,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
@@ -10587,24 +10562,20 @@
    ],
    "arena": [
     2,
-    6
+    2
    ],
    "pulls": [
     [
-     15,
-     26
+     18,
+     23
     ],
     [
-     7,
-     26
+     10,
+     17
     ],
     [
      5,
-     20
-    ],
-    [
-     4,
-     12
+     8
     ]
    ],
    "zone": "Fenris Isle",
@@ -10622,13 +10593,13 @@
    }
   },
   {
-   "x": 70,
-   "y": 110,
+   "x": 10,
+   "y": 40,
    "w": 40,
    "h": 30,
    "start": [
-    11,
-    20
+    20,
+    28
    ],
    "arena": [
     37,
@@ -10636,57 +10607,16 @@
    ],
    "pulls": [
     [
-     17,
-     15
+     16,
+     20
     ],
     [
-     26,
-     14
+     11,
+     9
     ],
     [
-     34,
-     8
-    ]
-   ],
-   "zone": "Fenris Isle",
-   "table_zone": "Fenris Isle",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Feral Worgen Stalker": 3,
-    "Rabid Wolf": 2,
-    "Cursed Villager": 2,
-    "Isle Banshee": 2,
-    "Tidewrack Crawler": 2
-   }
-  },
-  {
-   "x": 80,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    2
-   ],
-   "pulls": [
-    [
-     14,
-     27
-    ],
-    [
-     9,
-     18
-    ],
-    [
-     5,
-     8
+     31,
+     4
     ]
    ],
    "zone": "Fenris Isle",
@@ -10745,93 +10675,52 @@
    }
   },
   {
-   "x": 10,
-   "y": 0,
+   "x": 40,
+   "y": 10,
    "w": 40,
    "h": 30,
    "start": [
-    20,
+    19,
     28
    ],
    "arena": [
-    2,
-    27
+    37,
+    5
    ],
    "pulls": [
     [
      28,
+     26
+    ],
+    [
+     36,
+     26
+    ],
+    [
+     34,
      19
     ],
     [
-     22,
+     35,
      11
-    ],
-    [
-     6,
-     8
-    ],
-    [
-     4,
-     16
     ]
    ],
-   "zone": "Fire Plume Ridge",
-   "table_zone": "Fire Plume Ridge",
+   "zone": "Fenris Isle",
+   "table_zone": "Fenris Isle",
    "table_kind": "open_zone",
    "cave": null,
    "hidden": false,
    "dungeon": false,
    "trash": {
-    "Ridge Gorilla": 4,
-    "Ridge Pterrordax": 3,
-    "Ridge Devilsaur": 1
+    "Feral Worgen Stalker": 3,
+    "Rabid Wolf": 2,
+    "Cursed Villager": 2,
+    "Isle Banshee": 2,
+    "Tidewrack Crawler": 2
    }
   },
   {
-   "x": 130,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    36,
-    7
-   ],
-   "pulls": [
-    [
-     26,
-     28
-    ],
-    [
-     30,
-     24
-    ],
-    [
-     38,
-     20
-    ],
-    [
-     38,
-     13
-    ]
-   ],
-   "zone": "Fire Plume Ridge",
-   "table_zone": "Fire Plume Ridge",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Ridge Gorilla": 4,
-    "Ridge Pterrordax": 3,
-    "Ridge Devilsaur": 1
-   }
-  },
-  {
-   "x": 130,
+   "x": 80,
    "y": 30,
    "w": 40,
    "h": 30,
@@ -10845,12 +10734,61 @@
    ],
    "pulls": [
     [
-     13,
+     14,
+     27
+    ],
+    [
+     9,
+     22
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "zone": "Fenris Isle",
+   "table_zone": "Fenris Isle",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Feral Worgen Stalker": 3,
+    "Rabid Wolf": 2,
+    "Cursed Villager": 2,
+    "Isle Banshee": 2,
+    "Tidewrack Crawler": 2
+   }
+  },
+  {
+   "x": 90,
+   "y": 120,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     9,
      28
     ],
     [
-     4,
-     23
+     9,
+     22
+    ],
+    [
+     9,
+     13
     ],
     [
      4,
@@ -10909,8 +10847,47 @@
    }
   },
   {
-   "x": 50,
-   "y": 120,
+   "x": 40,
+   "y": 60,
+   "w": 40,
+   "h": 30,
+   "start": [
+    16,
+    28
+   ],
+   "arena": [
+    29,
+    2
+   ],
+   "pulls": [
+    [
+     16,
+     22
+    ],
+    [
+     22,
+     15
+    ],
+    [
+     31,
+     8
+    ]
+   ],
+   "zone": "Fire Plume Ridge",
+   "table_zone": "Fire Plume Ridge",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Ridge Gorilla": 4,
+    "Ridge Pterrordax": 3,
+    "Ridge Devilsaur": 1
+   }
+  },
+  {
+   "x": 10,
+   "y": 0,
    "w": 40,
    "h": 30,
    "start": [
@@ -10923,16 +10900,12 @@
    ],
    "pulls": [
     [
-     20,
-     15
+     28,
+     19
     ],
     [
-     19,
-     1
-    ],
-    [
-     4,
-     1
+     17,
+     8
     ],
     [
      4,
@@ -10952,7 +10925,7 @@
    }
   },
   {
-   "x": 160,
+   "x": 80,
    "y": 90,
    "w": 40,
    "h": 30,
@@ -10970,8 +10943,12 @@
      28
     ],
     [
-     4,
-     23
+     7,
+     24
+    ],
+    [
+     7,
+     15
     ],
     [
      4,
@@ -10991,55 +10968,13 @@
    }
   },
   {
-   "x": 90,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    38,
-    28
-   ],
-   "arena": [
-    6,
-    2
-   ],
-   "pulls": [
-    [
-     34,
-     22
-    ],
-    [
-     22,
-     15
-    ],
-    [
-     14,
-     5
-    ]
-   ],
-   "zone": "Glittervein",
-   "table_zone": "Glittervein",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Rimfall Jackal": 5,
-    "Shardback Crawler": 4,
-    "Terrace Basilisk": 4,
-    "Sunbleached Stalker": 3,
-    "Shelf Prowler": 3,
-    "Vein-Lit Wisp": 2
-   }
-  },
-  {
-   "x": 120,
-   "y": 140,
+   "x": 50,
+   "y": 0,
    "w": 40,
    "h": 30,
    "start": [
     20,
-    18
+    28
    ],
    "arena": [
     2,
@@ -11048,7 +10983,11 @@
    "pulls": [
     [
      13,
-     16
+     28
+    ],
+    [
+     9,
+     22
     ],
     [
      6,
@@ -11056,7 +10995,46 @@
     ],
     [
      4,
-     7
+     9
+    ]
+   ],
+   "zone": "Fire Plume Ridge",
+   "table_zone": "Fire Plume Ridge",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Ridge Gorilla": 4,
+    "Ridge Pterrordax": 3,
+    "Ridge Devilsaur": 1
+   }
+  },
+  {
+   "x": 50,
+   "y": 60,
+   "w": 40,
+   "h": 30,
+   "start": [
+    19,
+    28
+   ],
+   "arena": [
+    27,
+    2
+   ],
+   "pulls": [
+    [
+     19,
+     21
+    ],
+    [
+     23,
+     16
+    ],
+    [
+     33,
+     13
     ]
    ],
    "zone": "Glittervein",
@@ -11117,30 +11095,30 @@
    }
   },
   {
-   "x": 60,
+   "x": 90,
    "y": 60,
    "w": 40,
    "h": 30,
    "start": [
-    19,
+    17,
     28
    ],
    "arena": [
-    11,
-    3
+    8,
+    4
    ],
    "pulls": [
     [
-     13,
-     27
+     21,
+     22
     ],
     [
-     13,
+     17,
      14
     ],
     [
-     6,
-     6
+     11,
+     9
     ]
    ],
    "zone": "Glittervein",
@@ -11159,34 +11137,76 @@
    }
   },
   {
-   "x": 0,
-   "y": 120,
+   "x": 80,
+   "y": 130,
    "w": 40,
    "h": 30,
    "start": [
-    18,
+    20,
     28
    ],
    "arena": [
-    31,
+    37,
+    11
+   ],
+   "pulls": [
+    [
+     29,
+     28
+    ],
+    [
+     35,
+     27
+    ],
+    [
+     37,
+     18
+    ]
+   ],
+   "zone": "Glittervein",
+   "table_zone": "Glittervein",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Rimfall Jackal": 5,
+    "Shardback Crawler": 4,
+    "Terrace Basilisk": 4,
+    "Sunbleached Stalker": 3,
+    "Shelf Prowler": 3,
+    "Vein-Lit Wisp": 2
+   }
+  },
+  {
+   "x": 80,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
     2
    ],
    "pulls": [
     [
-     26,
+     15,
      26
     ],
     [
-     32,
-     23
+     11,
+     20
     ],
     [
-     32,
+     7,
      15
     ],
     [
-     33,
-     8
+     4,
+     9
     ]
    ],
    "zone": "Glittervein",
@@ -11205,8 +11225,54 @@
    }
   },
   {
-   "x": 130,
-   "y": 10,
+   "x": 90,
+   "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    38,
+    28
+   ],
+   "arena": [
+    6,
+    2
+   ],
+   "pulls": [
+    [
+     34,
+     22
+    ],
+    [
+     28,
+     15
+    ],
+    [
+     18,
+     13
+    ],
+    [
+     14,
+     5
+    ]
+   ],
+   "zone": "Glittervein",
+   "table_zone": "Glittervein",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Rimfall Jackal": 5,
+    "Shardback Crawler": 4,
+    "Terrace Basilisk": 4,
+    "Sunbleached Stalker": 3,
+    "Shelf Prowler": 3,
+    "Vein-Lit Wisp": 2
+   }
+  },
+  {
+   "x": 40,
+   "y": 120,
    "w": 40,
    "h": 30,
    "start": [
@@ -11231,19 +11297,149 @@
      14
     ]
    ],
-   "zone": "Glittervein",
-   "table_zone": "Glittervein",
-   "table_kind": "open_zone",
-   "cave": null,
+   "zone": "Grom's Rest",
+   "table_zone": "Ashenvale East",
+   "table_kind": "cave",
+   "cave": "Grom's Rest",
    "hidden": false,
-   "dungeon": false,
+   "dungeon": true,
    "trash": {
-    "Rimfall Jackal": 5,
-    "Shardback Crawler": 4,
-    "Terrace Basilisk": 4,
-    "Sunbleached Stalker": 3,
-    "Shelf Prowler": 3,
-    "Vein-Lit Wisp": 2
+    "Satyr Cultist": 3,
+    "Dread Imp": 3,
+    "Corrupted Felhound": 2,
+    "Corrupted Void Construct": 2,
+    "Felguard Legionnaire": 2,
+    "Doomguard Warden": 2
+   }
+  },
+  {
+   "x": 80,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     29,
+     26
+    ],
+    [
+     35,
+     22
+    ],
+    [
+     35,
+     9
+    ]
+   ],
+   "zone": "Grom's Rest",
+   "table_zone": "Ashenvale East",
+   "table_kind": "cave",
+   "cave": "Grom's Rest",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Satyr Cultist": 3,
+    "Dread Imp": 3,
+    "Corrupted Felhound": 2,
+    "Corrupted Void Construct": 2,
+    "Felguard Legionnaire": 2,
+    "Doomguard Warden": 2
+   }
+  },
+  {
+   "x": 0,
+   "y": 100,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    9,
+    9
+   ],
+   "pulls": [
+    [
+     21,
+     23
+    ],
+    [
+     14,
+     19
+    ],
+    [
+     11,
+     13
+    ]
+   ],
+   "zone": "Grom's Rest",
+   "table_zone": "Ashenvale East",
+   "table_kind": "cave",
+   "cave": "Grom's Rest",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Satyr Cultist": 3,
+    "Dread Imp": 3,
+    "Corrupted Felhound": 2,
+    "Corrupted Void Construct": 2,
+    "Felguard Legionnaire": 2,
+    "Doomguard Warden": 2
+   }
+  },
+  {
+   "x": 120,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     13,
+     28
+    ],
+    [
+     4,
+     27
+    ],
+    [
+     4,
+     18
+    ],
+    [
+     4,
+     9
+    ]
+   ],
+   "zone": "Grom's Rest",
+   "table_zone": "Ashenvale East",
+   "table_kind": "cave",
+   "cave": "Grom's Rest",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Satyr Cultist": 3,
+    "Dread Imp": 3,
+    "Corrupted Felhound": 2,
+    "Corrupted Void Construct": 2,
+    "Felguard Legionnaire": 2,
+    "Doomguard Warden": 2
    }
   },
   {
@@ -11293,201 +11489,33 @@
    }
   },
   {
-   "x": 70,
-   "y": 0,
+   "x": 100,
+   "y": 150,
    "w": 40,
    "h": 30,
    "start": [
     20,
-    25
-   ],
-   "arena": [
-    37,
-    6
-   ],
-   "pulls": [
-    [
-     28,
-     23
-    ],
-    [
-     35,
-     23
-    ],
-    [
-     35,
-     11
-    ]
-   ],
-   "zone": "Grom's Rest",
-   "table_zone": "Ashenvale East",
-   "table_kind": "cave",
-   "cave": "Grom's Rest",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Satyr Cultist": 3,
-    "Dread Imp": 3,
-    "Corrupted Felhound": 2,
-    "Corrupted Void Construct": 2,
-    "Felguard Legionnaire": 2,
-    "Doomguard Warden": 2
-   }
-  },
-  {
-   "x": 160,
-   "y": 130,
-   "w": 40,
-   "h": 30,
-   "start": [
-    24,
     28
    ],
    "arena": [
-    37,
+    2,
     2
    ],
    "pulls": [
     [
-     31,
-     25
-    ],
-    [
-     35,
-     20
-    ],
-    [
-     35,
-     8
-    ]
-   ],
-   "zone": "Grom's Rest",
-   "table_zone": "Ashenvale East",
-   "table_kind": "cave",
-   "cave": "Grom's Rest",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Satyr Cultist": 3,
-    "Dread Imp": 3,
-    "Corrupted Felhound": 2,
-    "Corrupted Void Construct": 2,
-    "Felguard Legionnaire": 2,
-    "Doomguard Warden": 2
-   }
-  },
-  {
-   "x": 80,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    28,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     37,
+     13,
      28
     ],
     [
-     35,
+     4,
+     27
+    ],
+    [
+     4,
      18
     ],
     [
-     35,
-     7
-    ]
-   ],
-   "zone": "Grom's Rest",
-   "table_zone": "Ashenvale East",
-   "table_kind": "cave",
-   "cave": "Grom's Rest",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Satyr Cultist": 3,
-    "Dread Imp": 3,
-    "Corrupted Felhound": 2,
-    "Corrupted Void Construct": 2,
-    "Felguard Legionnaire": 2,
-    "Doomguard Warden": 2
-   }
-  },
-  {
-   "x": 190,
-   "y": 100,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    6
-   ],
-   "pulls": [
-    [
-     30,
-     28
-    ],
-    [
-     30,
-     23
-    ],
-    [
-     35,
-     20
-    ],
-    [
-     35,
-     12
-    ]
-   ],
-   "zone": "Grom's Rest",
-   "table_zone": "Ashenvale East",
-   "table_kind": "cave",
-   "cave": "Grom's Rest",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Satyr Cultist": 3,
-    "Dread Imp": 3,
-    "Corrupted Felhound": 2,
-    "Corrupted Void Construct": 2,
-    "Felguard Legionnaire": 2,
-    "Doomguard Warden": 2
-   }
-  },
-  {
-   "x": 70,
-   "y": 180,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     31,
-     28
-    ],
-    [
-     34,
-     21
-    ],
-    [
-     35,
+     4,
      9
     ]
    ],
@@ -11552,29 +11580,29 @@
    }
   },
   {
-   "x": 80,
+   "x": 40,
    "y": 70,
    "w": 40,
    "h": 30,
    "start": [
-    20,
+    22,
     28
    ],
    "arena": [
     36,
-    3
+    2
    ],
    "pulls": [
     [
-     27,
+     33,
      28
     ],
     [
-     37,
+     38,
      21
     ],
     [
-     33,
+     38,
      8
     ]
    ],
@@ -11621,6 +11649,47 @@
     [
      31,
      7
+    ]
+   ],
+   "zone": "Haldarr Den",
+   "table_zone": "West Azshara",
+   "table_kind": "cave",
+   "cave": "Haldarr Den",
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Haldarr Cursed": 4,
+    "Haldarr Fel-Sorcerer": 4,
+    "Haldarr Houndmaster": 4,
+    "Crystalback Felhound": 4,
+    "Bound Highborne Servant": 4
+   }
+  },
+  {
+   "x": 80,
+   "y": 40,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    13,
+    5
+   ],
+   "pulls": [
+    [
+     30,
+     25
+    ],
+    [
+     30,
+     9
+    ],
+    [
+     21,
+     3
     ]
    ],
    "zone": "Haldarr Den",
@@ -11697,8 +11766,12 @@
      28
     ],
     [
+     36,
+     28
+    ],
+    [
      37,
-     25
+     21
     ],
     [
      37,
@@ -11720,8 +11793,8 @@
    }
   },
   {
-   "x": 40,
-   "y": 30,
+   "x": 0,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
@@ -11729,39 +11802,36 @@
     28
    ],
    "arena": [
-    2,
-    5
+    10,
+    3
    ],
    "pulls": [
     [
-     25,
-     20
+     15,
+     28
     ],
     [
-     25,
+     12,
+     19
+    ],
+    [
+     12,
      8
-    ],
-    [
-     19,
-     3
-    ],
-    [
-     9,
-     2
     ]
    ],
-   "zone": "Haldarr Den",
-   "table_zone": "West Azshara",
+   "zone": "Hearthglen",
+   "table_zone": "Western Plaguelands North",
    "table_kind": "cave",
-   "cave": "Haldarr Den",
+   "cave": "Hearthglen",
    "hidden": false,
-   "dungeon": false,
+   "dungeon": true,
    "trash": {
-    "Haldarr Cursed": 4,
-    "Haldarr Fel-Sorcerer": 4,
-    "Haldarr Houndmaster": 4,
-    "Crystalback Felhound": 4,
-    "Bound Highborne Servant": 4
+    "Hearthglen Arbalest": 4,
+    "Hearthglen Cleric": 4,
+    "Hearthglen Field Medic": 4,
+    "Hearthglen Mastiff": 4,
+    "Hearthglen Templar": 4,
+    "Hearthglen Zealot": 4
    }
   },
   {
@@ -11849,8 +11919,8 @@
    }
   },
   {
-   "x": 40,
-   "y": 80,
+   "x": 80,
+   "y": 0,
    "w": 40,
    "h": 30,
    "start": [
@@ -11858,21 +11928,25 @@
     28
    ],
    "arena": [
-    2,
-    10
+    33,
+    8
    ],
    "pulls": [
     [
-     12,
-     26
+     29,
+     28
     ],
     [
-     5,
-     26
+     35,
+     27
     ],
     [
-     5,
-     14
+     35,
+     20
+    ],
+    [
+     35,
+     13
     ]
    ],
    "zone": "Hearthglen",
@@ -11909,8 +11983,12 @@
      28
     ],
     [
+     6,
+     28
+    ],
+    [
      4,
-     26
+     22
     ],
     [
      4,
@@ -11979,220 +12057,6 @@
    }
   },
   {
-   "x": 90,
-   "y": 60,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    3
-   ],
-   "pulls": [
-    [
-     31,
-     28
-    ],
-    [
-     35,
-     23
-    ],
-    [
-     35,
-     9
-    ]
-   ],
-   "zone": "Hearthglen",
-   "table_zone": "Western Plaguelands North",
-   "table_kind": "cave",
-   "cave": "Hearthglen",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Hearthglen Arbalest": 4,
-    "Hearthglen Cleric": 4,
-    "Hearthglen Field Medic": 4,
-    "Hearthglen Mastiff": 4,
-    "Hearthglen Templar": 4,
-    "Hearthglen Zealot": 4
-   }
-  },
-  {
-   "x": 60,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     10,
-     26
-    ],
-    [
-     7,
-     12
-    ],
-    [
-     18,
-     9
-    ],
-    [
-     34,
-     7
-    ]
-   ],
-   "zone": "Hearthglen: Mardenholde Keep",
-   "table_zone": "Western Plaguelands North",
-   "table_kind": "cave",
-   "cave": "Hearthglen: Mardenholde Keep",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Mardenholde Battle Priest": 4,
-    "Mardenholde Crossbowman": 4,
-    "Mardenholde Halberdier": 4,
-    "Mardenholde Knight": 4
-   }
-  },
-  {
-   "x": 70,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    22,
-    28
-   ],
-   "arena": [
-    37,
-    5
-   ],
-   "pulls": [
-    [
-     32,
-     28
-    ],
-    [
-     37,
-     21
-    ],
-    [
-     35,
-     11
-    ]
-   ],
-   "zone": "Hearthglen: Mardenholde Keep",
-   "table_zone": "Western Plaguelands North",
-   "table_kind": "cave",
-   "cave": "Hearthglen: Mardenholde Keep",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Mardenholde Battle Priest": 4,
-    "Mardenholde Crossbowman": 4,
-    "Mardenholde Halberdier": 4,
-    "Mardenholde Knight": 4
-   }
-  },
-  {
-   "x": 80,
-   "y": 60,
-   "w": 40,
-   "h": 30,
-   "start": [
-    17,
-    21
-   ],
-   "arena": [
-    36,
-    3
-   ],
-   "pulls": [
-    [
-     18,
-     16
-    ],
-    [
-     25,
-     11
-    ],
-    [
-     33,
-     11
-    ],
-    [
-     36,
-     7
-    ]
-   ],
-   "zone": "Hearthglen: Mardenholde Keep",
-   "table_zone": "Western Plaguelands North",
-   "table_kind": "cave",
-   "cave": "Hearthglen: Mardenholde Keep",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Mardenholde Battle Priest": 4,
-    "Mardenholde Crossbowman": 4,
-    "Mardenholde Halberdier": 4,
-    "Mardenholde Knight": 4
-   }
-  },
-  {
-   "x": 20,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    4,
-    2
-   ],
-   "pulls": [
-    [
-     34,
-     26
-    ],
-    [
-     34,
-     12
-    ],
-    [
-     18,
-     10
-    ],
-    [
-     4,
-     10
-    ]
-   ],
-   "zone": "Hearthglen: Mardenholde Keep",
-   "table_zone": "Western Plaguelands North",
-   "table_kind": "cave",
-   "cave": "Hearthglen: Mardenholde Keep",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Mardenholde Battle Priest": 4,
-    "Mardenholde Crossbowman": 4,
-    "Mardenholde Halberdier": 4,
-    "Mardenholde Knight": 4
-   }
-  },
-  {
    "x": 30,
    "y": 0,
    "w": 40,
@@ -12233,6 +12097,170 @@
    }
   },
   {
+   "x": 60,
+   "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     10,
+     26
+    ],
+    [
+     16,
+     10
+    ],
+    [
+     34,
+     7
+    ]
+   ],
+   "zone": "Hearthglen: Mardenholde Keep",
+   "table_zone": "Western Plaguelands North",
+   "table_kind": "cave",
+   "cave": "Hearthglen: Mardenholde Keep",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Mardenholde Battle Priest": 4,
+    "Mardenholde Crossbowman": 4,
+    "Mardenholde Halberdier": 4,
+    "Mardenholde Knight": 4
+   }
+  },
+  {
+   "x": 20,
+   "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    4,
+    2
+   ],
+   "pulls": [
+    [
+     34,
+     26
+    ],
+    [
+     25,
+     10
+    ],
+    [
+     4,
+     10
+    ]
+   ],
+   "zone": "Hearthglen: Mardenholde Keep",
+   "table_zone": "Western Plaguelands North",
+   "table_kind": "cave",
+   "cave": "Hearthglen: Mardenholde Keep",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Mardenholde Battle Priest": 4,
+    "Mardenholde Crossbowman": 4,
+    "Mardenholde Halberdier": 4,
+    "Mardenholde Knight": 4
+   }
+  },
+  {
+   "x": 80,
+   "y": 60,
+   "w": 40,
+   "h": 30,
+   "start": [
+    17,
+    21
+   ],
+   "arena": [
+    36,
+    3
+   ],
+   "pulls": [
+    [
+     18,
+     16
+    ],
+    [
+     29,
+     11
+    ],
+    [
+     36,
+     7
+    ]
+   ],
+   "zone": "Hearthglen: Mardenholde Keep",
+   "table_zone": "Western Plaguelands North",
+   "table_kind": "cave",
+   "cave": "Hearthglen: Mardenholde Keep",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Mardenholde Battle Priest": 4,
+    "Mardenholde Crossbowman": 4,
+    "Mardenholde Halberdier": 4,
+    "Mardenholde Knight": 4
+   }
+  },
+  {
+   "x": 40,
+   "y": 60,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     14,
+     27
+    ],
+    [
+     8,
+     19
+    ],
+    [
+     4,
+     18
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "zone": "Hearthglen: Mardenholde Keep",
+   "table_zone": "Western Plaguelands North",
+   "table_kind": "cave",
+   "cave": "Hearthglen: Mardenholde Keep",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Mardenholde Battle Priest": 4,
+    "Mardenholde Crossbowman": 4,
+    "Mardenholde Halberdier": 4,
+    "Mardenholde Knight": 4
+   }
+  },
+  {
    "x": 0,
    "y": 60,
    "w": 40,
@@ -12251,8 +12279,8 @@
      16
     ],
     [
-     15,
-     10
+     14,
+     11
     ],
     [
      7,
@@ -12270,88 +12298,6 @@
     "Mardenholde Crossbowman": 4,
     "Mardenholde Halberdier": 4,
     "Mardenholde Knight": 4
-   }
-  },
-  {
-   "x": 50,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    10
-   ],
-   "pulls": [
-    [
-     29,
-     28
-    ],
-    [
-     35,
-     26
-    ],
-    [
-     35,
-     15
-    ]
-   ],
-   "zone": "Hetaera's Grotto",
-   "table_zone": "Central Azshara",
-   "table_kind": "cave",
-   "cave": "Hetaera's Grotto",
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Clutch Tidehunter": 4,
-    "Clutch Siren": 4,
-    "Clutch Brute": 4,
-    "Hetaera's Brood": 4,
-    "Barnacled Shorecrab": 4
-   }
-  },
-  {
-   "x": 40,
-   "y": 80,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    2
-   ],
-   "pulls": [
-    [
-     18,
-     23
-    ],
-    [
-     10,
-     17
-    ],
-    [
-     4,
-     9
-    ]
-   ],
-   "zone": "Hetaera's Grotto",
-   "table_zone": "Central Azshara",
-   "table_kind": "cave",
-   "cave": "Hetaera's Grotto",
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Clutch Tidehunter": 4,
-    "Clutch Siren": 4,
-    "Clutch Brute": 4,
-    "Hetaera's Brood": 4,
-    "Barnacled Shorecrab": 4
    }
   },
   {
@@ -12441,6 +12387,51 @@
    }
   },
   {
+   "x": 60,
+   "y": 50,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     16,
+     25
+    ],
+    [
+     9,
+     22
+    ],
+    [
+     6,
+     16
+    ],
+    [
+     4,
+     9
+    ]
+   ],
+   "zone": "Hetaera's Grotto",
+   "table_zone": "Central Azshara",
+   "table_kind": "cave",
+   "cave": "Hetaera's Grotto",
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Clutch Tidehunter": 4,
+    "Clutch Siren": 4,
+    "Clutch Brute": 4,
+    "Hetaera's Brood": 4,
+    "Barnacled Shorecrab": 4
+   }
+  },
+  {
    "x": 0,
    "y": 60,
    "w": 40,
@@ -12459,12 +12450,57 @@
      24
     ],
     [
-     11,
-     18
+     13,
+     20
+    ],
+    [
+     9,
+     16
     ],
     [
      9,
      8
+    ]
+   ],
+   "zone": "Hetaera's Grotto",
+   "table_zone": "Central Azshara",
+   "table_kind": "cave",
+   "cave": "Hetaera's Grotto",
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Clutch Tidehunter": 4,
+    "Clutch Siren": 4,
+    "Clutch Brute": 4,
+    "Hetaera's Brood": 4,
+    "Barnacled Shorecrab": 4
+   }
+  },
+  {
+   "x": 90,
+   "y": 20,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     15,
+     26
+    ],
+    [
+     12,
+     15
+    ],
+    [
+     4,
+     9
     ]
    ],
    "zone": "Hetaera's Grotto",
@@ -12501,11 +12537,7 @@
     ],
     [
      7,
-     24
-    ],
-    [
-     7,
-     15
+     19
     ],
     [
      6,
@@ -12524,50 +12556,6 @@
     "Clutch Brute": 4,
     "Hetaera's Brood": 4,
     "Barnacled Shorecrab": 4
-   }
-  },
-  {
-   "x": 0,
-   "y": 60,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    32,
-    2
-   ],
-   "pulls": [
-    [
-     30,
-     28
-    ],
-    [
-     34,
-     24
-    ],
-    [
-     34,
-     16
-    ],
-    [
-     30,
-     8
-    ]
-   ],
-   "zone": "Hoofrock Hollow",
-   "table_zone": "Desolace North",
-   "table_kind": "cave",
-   "cave": "Hoofrock Hollow",
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Kolkar Den-Guard": 4,
-    "Kolkar Pen-Keeper": 4,
-    "Kolkar Stormspeaker": 4,
-    "Den Hyena": 4
    }
   },
   {
@@ -12615,6 +12603,50 @@
    }
   },
   {
+   "x": 10,
+   "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     20,
+     21
+    ],
+    [
+     22,
+     14
+    ],
+    [
+     27,
+     10
+    ],
+    [
+     33,
+     7
+    ]
+   ],
+   "zone": "Hoofrock Hollow",
+   "table_zone": "Desolace North",
+   "table_kind": "cave",
+   "cave": "Hoofrock Hollow",
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Kolkar Den-Guard": 4,
+    "Kolkar Pen-Keeper": 4,
+    "Kolkar Stormspeaker": 4,
+    "Den Hyena": 4
+   }
+  },
+  {
    "x": 90,
    "y": 10,
    "w": 40,
@@ -12634,15 +12666,99 @@
     ],
     [
      7,
-     26
-    ],
-    [
-     4,
-     21
+     22
     ],
     [
      4,
      13
+    ]
+   ],
+   "zone": "Hoofrock Hollow",
+   "table_zone": "Desolace North",
+   "table_kind": "cave",
+   "cave": "Hoofrock Hollow",
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Kolkar Den-Guard": 4,
+    "Kolkar Pen-Keeper": 4,
+    "Kolkar Stormspeaker": 4,
+    "Den Hyena": 4
+   }
+  },
+  {
+   "x": 0,
+   "y": 60,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    32,
+    2
+   ],
+   "pulls": [
+    [
+     30,
+     28
+    ],
+    [
+     34,
+     24
+    ],
+    [
+     34,
+     16
+    ],
+    [
+     30,
+     8
+    ]
+   ],
+   "zone": "Hoofrock Hollow",
+   "table_zone": "Desolace North",
+   "table_kind": "cave",
+   "cave": "Hoofrock Hollow",
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Kolkar Den-Guard": 4,
+    "Kolkar Pen-Keeper": 4,
+    "Kolkar Stormspeaker": 4,
+    "Den Hyena": 4
+   }
+  },
+  {
+   "x": 10,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    35,
+    2
+   ],
+   "pulls": [
+    [
+     33,
+     28
+    ],
+    [
+     37,
+     26
+    ],
+    [
+     37,
+     16
+    ],
+    [
+     37,
+     5
     ]
    ],
    "zone": "Hoofrock Hollow",
@@ -12677,100 +12793,12 @@
      22
     ],
     [
-     19,
-     12
-    ],
-    [
-     14,
-     8
+     18,
+     9
     ],
     [
      7,
      6
-    ]
-   ],
-   "zone": "Hoofrock Hollow",
-   "table_zone": "Desolace North",
-   "table_kind": "cave",
-   "cave": "Hoofrock Hollow",
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Kolkar Den-Guard": 4,
-    "Kolkar Pen-Keeper": 4,
-    "Kolkar Stormspeaker": 4,
-    "Den Hyena": 4
-   }
-  },
-  {
-   "x": 10,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     20,
-     21
-    ],
-    [
-     24,
-     11
-    ],
-    [
-     33,
-     7
-    ]
-   ],
-   "zone": "Hoofrock Hollow",
-   "table_zone": "Desolace North",
-   "table_kind": "cave",
-   "cave": "Hoofrock Hollow",
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Kolkar Den-Guard": 4,
-    "Kolkar Pen-Keeper": 4,
-    "Kolkar Stormspeaker": 4,
-    "Den Hyena": 4
-   }
-  },
-  {
-   "x": 80,
-   "y": 70,
-   "w": 40,
-   "h": 30,
-   "start": [
-    16,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     19,
-     23
-    ],
-    [
-     24,
-     18
-    ],
-    [
-     26,
-     10
-    ],
-    [
-     37,
-     7
     ]
    ],
    "zone": "Hoofrock Hollow",
@@ -12805,11 +12833,11 @@
      23
     ],
     [
-     20,
-     20
+     21,
+     19
     ],
     [
-     8,
+     12,
      20
     ]
    ],
@@ -12869,104 +12897,6 @@
    }
   },
   {
-   "x": 40,
-   "y": 120,
-   "w": 40,
-   "h": 30,
-   "start": [
-    19,
-    28
-   ],
-   "arena": [
-    12,
-    2
-   ],
-   "pulls": [
-    [
-     33,
-     27
-    ],
-    [
-     26,
-     15
-    ],
-    [
-     14,
-     11
-    ]
-   ],
-   "zone": "Jaedenar",
-   "table_zone": "North Felwood",
-   "table_kind": "cave",
-   "cave": "Jaedenar",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Shadow Council High Warlock": 4,
-    "Shadow Council Summoner": 4,
-    "Bound Voidwalker": 4,
-    "Jaedenar Felguard": 4,
-    "Jaedenar Felhound": 4,
-    "Jaedenar Imp": 4,
-    "Jaedenar Doomguard": 4,
-    "Jaedenar Infernal": 4,
-    "Shadow Council Acolyte": 4,
-    "Shadow Council Warlock": 4,
-    "Jaedenar Hound Handler": 3
-   }
-  },
-  {
-   "x": 50,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    23,
-    28
-   ],
-   "arena": [
-    36,
-    2
-   ],
-   "pulls": [
-    [
-     33,
-     28
-    ],
-    [
-     38,
-     24
-    ],
-    [
-     38,
-     16
-    ],
-    [
-     38,
-     8
-    ]
-   ],
-   "zone": "Jaedenar",
-   "table_zone": "North Felwood",
-   "table_kind": "cave",
-   "cave": "Jaedenar",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Shadow Council High Warlock": 4,
-    "Shadow Council Summoner": 4,
-    "Bound Voidwalker": 4,
-    "Jaedenar Felguard": 4,
-    "Jaedenar Felhound": 4,
-    "Jaedenar Imp": 4,
-    "Jaedenar Doomguard": 4,
-    "Jaedenar Infernal": 4,
-    "Shadow Council Acolyte": 4,
-    "Shadow Council Warlock": 4,
-    "Jaedenar Hound Handler": 3
-   }
-  },
-  {
    "x": 20,
    "y": 150,
    "w": 40,
@@ -12991,53 +12921,6 @@
     [
      4,
      7
-    ]
-   ],
-   "zone": "Jaedenar",
-   "table_zone": "North Felwood",
-   "table_kind": "cave",
-   "cave": "Jaedenar",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Shadow Council High Warlock": 4,
-    "Shadow Council Summoner": 4,
-    "Bound Voidwalker": 4,
-    "Jaedenar Felguard": 4,
-    "Jaedenar Felhound": 4,
-    "Jaedenar Imp": 4,
-    "Jaedenar Doomguard": 4,
-    "Jaedenar Infernal": 4,
-    "Shadow Council Acolyte": 4,
-    "Shadow Council Warlock": 4,
-    "Jaedenar Hound Handler": 3
-   }
-  },
-  {
-   "x": 0,
-   "y": 10,
-   "w": 40,
-   "h": 30,
-   "start": [
-    21,
-    28
-   ],
-   "arena": [
-    37,
-    7
-   ],
-   "pulls": [
-    [
-     31,
-     28
-    ],
-    [
-     35,
-     20
-    ],
-    [
-     37,
-     15
     ]
    ],
    "zone": "Jaedenar",
@@ -13127,11 +13010,7 @@
     ],
     [
      4,
-     27
-    ],
-    [
-     4,
-     18
+     23
     ],
     [
      4,
@@ -13159,8 +13038,8 @@
    }
   },
   {
-   "x": 70,
-   "y": 160,
+   "x": 0,
+   "y": 70,
    "w": 40,
    "h": 30,
    "start": [
@@ -13168,162 +13047,93 @@
     28
    ],
    "arena": [
-    6,
-    2
+    37,
+    12
    ],
    "pulls": [
     [
-     20,
-     21
+     29,
+     28
     ],
     [
-     17,
-     16
+     38,
+     26
     ],
     [
-     7,
-     14
-    ],
-    [
-     8,
-     8
+     35,
+     17
     ]
    ],
-   "zone": "Khaz Varun, the Black Hollow",
-   "table_zone": "Tempest Shallows",
+   "zone": "Jaedenar",
+   "table_zone": "North Felwood",
    "table_kind": "cave",
-   "cave": "Khaz Varun, the Black Hollow",
+   "cave": "Jaedenar",
    "hidden": false,
    "dungeon": true,
    "trash": {
-    "Ashclaim Trespasser": 2,
-    "Crazed Miner": 4,
-    "Masked Zealot": 4,
-    "Ash-Wretch": 3,
-    "Chained Berserker": 3,
-    "Fire-Worshipper": 3,
-    "Iron Golem": 3,
-    "Stone Golem": 2,
-    "Clockwork Sentry": 2,
-    "Steam Automaton": 2,
-    "Forge Titan": 1,
-    "Rock Borer": 2,
-    "Deep Spider": 2,
-    "Iron Hound": 2,
-    "Slag Ooze": 2,
-    "Shadow of the Forge": 2,
-    "Molten Thane": 1
+    "Shadow Council High Warlock": 4,
+    "Shadow Council Summoner": 4,
+    "Bound Voidwalker": 4,
+    "Jaedenar Felguard": 4,
+    "Jaedenar Felhound": 4,
+    "Jaedenar Imp": 4,
+    "Jaedenar Doomguard": 4,
+    "Jaedenar Infernal": 4,
+    "Shadow Council Acolyte": 4,
+    "Shadow Council Warlock": 4,
+    "Jaedenar Hound Handler": 3
    }
   },
   {
-   "x": 10,
-   "y": 30,
+   "x": 90,
+   "y": 40,
    "w": 40,
    "h": 30,
    "start": [
-    20,
+    15,
     28
    ],
    "arena": [
-    14,
-    7
+    37,
+    10
    ],
    "pulls": [
+    [
+     22,
+     24
+    ],
     [
      34,
-     28
+     24
     ],
     [
-     36,
-     14
-    ],
-    [
-     16,
-     12
+     35,
+     16
     ]
    ],
-   "zone": "Khaz Varun, the Black Hollow",
-   "table_zone": "Tempest Shallows",
+   "zone": "Jaedenar",
+   "table_zone": "North Felwood",
    "table_kind": "cave",
-   "cave": "Khaz Varun, the Black Hollow",
+   "cave": "Jaedenar",
    "hidden": false,
    "dungeon": true,
    "trash": {
-    "Ashclaim Trespasser": 2,
-    "Crazed Miner": 4,
-    "Masked Zealot": 4,
-    "Ash-Wretch": 3,
-    "Chained Berserker": 3,
-    "Fire-Worshipper": 3,
-    "Iron Golem": 3,
-    "Stone Golem": 2,
-    "Clockwork Sentry": 2,
-    "Steam Automaton": 2,
-    "Forge Titan": 1,
-    "Rock Borer": 2,
-    "Deep Spider": 2,
-    "Iron Hound": 2,
-    "Slag Ooze": 2,
-    "Shadow of the Forge": 2,
-    "Molten Thane": 1
+    "Shadow Council High Warlock": 4,
+    "Shadow Council Summoner": 4,
+    "Bound Voidwalker": 4,
+    "Jaedenar Felguard": 4,
+    "Jaedenar Felhound": 4,
+    "Jaedenar Imp": 4,
+    "Jaedenar Doomguard": 4,
+    "Jaedenar Infernal": 4,
+    "Shadow Council Acolyte": 4,
+    "Shadow Council Warlock": 4,
+    "Jaedenar Hound Handler": 3
    }
   },
   {
-   "x": 50,
-   "y": 90,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    10,
-    9
-   ],
-   "pulls": [
-    [
-     16,
-     28
-    ],
-    [
-     14,
-     21
-    ],
-    [
-     11,
-     11
-    ]
-   ],
-   "zone": "Khaz Varun, the Black Hollow",
-   "table_zone": "Tempest Shallows",
-   "table_kind": "cave",
-   "cave": "Khaz Varun, the Black Hollow",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Ashclaim Trespasser": 2,
-    "Crazed Miner": 4,
-    "Masked Zealot": 4,
-    "Ash-Wretch": 3,
-    "Chained Berserker": 3,
-    "Fire-Worshipper": 3,
-    "Iron Golem": 3,
-    "Stone Golem": 2,
-    "Clockwork Sentry": 2,
-    "Steam Automaton": 2,
-    "Forge Titan": 1,
-    "Rock Borer": 2,
-    "Deep Spider": 2,
-    "Iron Hound": 2,
-    "Slag Ooze": 2,
-    "Shadow of the Forge": 2,
-    "Molten Thane": 1
-   }
-  },
-  {
-   "x": 80,
-   "y": 60,
+   "x": 120,
+   "y": 70,
    "w": 40,
    "h": 30,
    "start": [
@@ -13332,23 +13142,70 @@
    ],
    "arena": [
     2,
+    12
+   ],
+   "pulls": [
+    [
+     15,
+     28
+    ],
+    [
+     8,
+     28
+    ],
+    [
+     5,
+     23
+    ],
+    [
+     4,
+     17
+    ]
+   ],
+   "zone": "Jaedenar",
+   "table_zone": "North Felwood",
+   "table_kind": "cave",
+   "cave": "Jaedenar",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Shadow Council High Warlock": 4,
+    "Shadow Council Summoner": 4,
+    "Bound Voidwalker": 4,
+    "Jaedenar Felguard": 4,
+    "Jaedenar Felhound": 4,
+    "Jaedenar Imp": 4,
+    "Jaedenar Doomguard": 4,
+    "Jaedenar Infernal": 4,
+    "Shadow Council Acolyte": 4,
+    "Shadow Council Warlock": 4,
+    "Jaedenar Hound Handler": 3
+   }
+  },
+  {
+   "x": 90,
+   "y": 100,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
     2
    ],
    "pulls": [
     [
-     13,
-     28
+     22,
+     23
     ],
     [
-     4,
-     27
-    ],
-    [
-     4,
+     35,
      18
     ],
     [
-     4,
+     35,
      9
     ]
    ],
@@ -13432,8 +13289,8 @@
    }
   },
   {
-   "x": 0,
-   "y": 60,
+   "x": 50,
+   "y": 90,
    "w": 40,
    "h": 30,
    "start": [
@@ -13441,21 +13298,25 @@
     28
    ],
    "arena": [
-    37,
-    2
+    10,
+    9
    ],
    "pulls": [
     [
-     31,
+     16,
      28
     ],
     [
-     35,
-     22
+     14,
+     24
     ],
     [
-     35,
-     9
+     14,
+     17
+    ],
+    [
+     11,
+     11
     ]
    ],
    "zone": "Khaz Varun, the Black Hollow",
@@ -13482,6 +13343,203 @@
     "Slag Ooze": 2,
     "Shadow of the Forge": 2,
     "Molten Thane": 1
+   }
+  },
+  {
+   "x": 110,
+   "y": 160,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    16
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     13,
+     14
+    ],
+    [
+     6,
+     14
+    ],
+    [
+     4,
+     7
+    ]
+   ],
+   "zone": "Khaz Varun, the Black Hollow",
+   "table_zone": "Tempest Shallows",
+   "table_kind": "cave",
+   "cave": "Khaz Varun, the Black Hollow",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Ashclaim Trespasser": 2,
+    "Crazed Miner": 4,
+    "Masked Zealot": 4,
+    "Ash-Wretch": 3,
+    "Chained Berserker": 3,
+    "Fire-Worshipper": 3,
+    "Iron Golem": 3,
+    "Stone Golem": 2,
+    "Clockwork Sentry": 2,
+    "Steam Automaton": 2,
+    "Forge Titan": 1,
+    "Rock Borer": 2,
+    "Deep Spider": 2,
+    "Iron Hound": 2,
+    "Slag Ooze": 2,
+    "Shadow of the Forge": 2,
+    "Molten Thane": 1
+   }
+  },
+  {
+   "x": 10,
+   "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    14,
+    7
+   ],
+   "pulls": [
+    [
+     34,
+     28
+    ],
+    [
+     36,
+     14
+    ],
+    [
+     16,
+     12
+    ]
+   ],
+   "zone": "Khaz Varun, the Black Hollow",
+   "table_zone": "Tempest Shallows",
+   "table_kind": "cave",
+   "cave": "Khaz Varun, the Black Hollow",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Ashclaim Trespasser": 2,
+    "Crazed Miner": 4,
+    "Masked Zealot": 4,
+    "Ash-Wretch": 3,
+    "Chained Berserker": 3,
+    "Fire-Worshipper": 3,
+    "Iron Golem": 3,
+    "Stone Golem": 2,
+    "Clockwork Sentry": 2,
+    "Steam Automaton": 2,
+    "Forge Titan": 1,
+    "Rock Borer": 2,
+    "Deep Spider": 2,
+    "Iron Hound": 2,
+    "Slag Ooze": 2,
+    "Shadow of the Forge": 2,
+    "Molten Thane": 1
+   }
+  },
+  {
+   "x": 10,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    16
+   ],
+   "pulls": [
+    [
+     28,
+     28
+    ],
+    [
+     34,
+     28
+    ],
+    [
+     35,
+     20
+    ]
+   ],
+   "zone": "Khaz Varun, the Black Hollow",
+   "table_zone": "Tempest Shallows",
+   "table_kind": "cave",
+   "cave": "Khaz Varun, the Black Hollow",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Ashclaim Trespasser": 2,
+    "Crazed Miner": 4,
+    "Masked Zealot": 4,
+    "Ash-Wretch": 3,
+    "Chained Berserker": 3,
+    "Fire-Worshipper": 3,
+    "Iron Golem": 3,
+    "Stone Golem": 2,
+    "Clockwork Sentry": 2,
+    "Steam Automaton": 2,
+    "Forge Titan": 1,
+    "Rock Borer": 2,
+    "Deep Spider": 2,
+    "Iron Hound": 2,
+    "Slag Ooze": 2,
+    "Shadow of the Forge": 2,
+    "Molten Thane": 1
+   }
+  },
+  {
+   "x": 40,
+   "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    27
+   ],
+   "arena": [
+    2,
+    4
+   ],
+   "pulls": [
+    [
+     26,
+     20
+    ],
+    [
+     22,
+     9
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "zone": "Lost Property",
+   "table_zone": "Lost Property",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": true,
+   "dungeon": false,
+   "trash": {
+    "Aisle Drone": 3,
+    "Hungry Trunk": 2
    }
   },
   {
@@ -13541,58 +13599,12 @@
      24
     ],
     [
-     18,
-     16
-    ],
-    [
-     27,
+     22,
      15
     ],
     [
      37,
      15
-    ]
-   ],
-   "zone": "Lost Property",
-   "table_zone": "Lost Property",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": true,
-   "dungeon": false,
-   "trash": {
-    "Aisle Drone": 3,
-    "Hungry Trunk": 2
-   }
-  },
-  {
-   "x": 40,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    27
-   ],
-   "arena": [
-    2,
-    4
-   ],
-   "pulls": [
-    [
-     26,
-     20
-    ],
-    [
-     25,
-     11
-    ],
-    [
-     16,
-     6
-    ],
-    [
-     8,
-     7
     ]
    ],
    "zone": "Lost Property",
@@ -13625,7 +13637,11 @@
      21
     ],
     [
-     21,
+     15,
+     12
+    ],
+    [
+     22,
      8
     ],
     [
@@ -13645,30 +13661,30 @@
    }
   },
   {
-   "x": 120,
-   "y": 30,
+   "x": 90,
+   "y": 110,
    "w": 40,
    "h": 30,
    "start": [
-    7,
+    20,
     28
    ],
    "arena": [
-    24,
-    2
+    37,
+    17
    ],
    "pulls": [
     [
-     5,
-     19
+     28,
+     28
     ],
     [
-     19,
-     15
+     37,
+     28
     ],
     [
-     19,
-     6
+     35,
+     21
     ]
    ],
    "zone": "Maraudon: Earth Song Falls",
@@ -13687,8 +13703,8 @@
    }
   },
   {
-   "x": 30,
-   "y": 120,
+   "x": 70,
+   "y": 0,
    "w": 40,
    "h": 30,
    "start": [
@@ -13696,20 +13712,154 @@
     28
    ],
    "arena": [
-    3,
+    37,
+    8
+   ],
+   "pulls": [
+    [
+     30,
+     28
+    ],
+    [
+     37,
+     23
+    ],
+    [
+     33,
+     12
+    ]
+   ],
+   "zone": "Maraudon: Earth Song Falls",
+   "table_zone": "Desolace South",
+   "table_kind": "cave",
+   "cave": "Maraudon: Earth Song Falls",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Constrictor Vine": 4,
+    "Deepstone Behemoth": 4,
+    "Falls Crocolisk": 4,
+    "Gizlock's Digger": 4,
+    "Theradrim Guardian": 4,
+    "Theradrim Shardling": 4
+   }
+  },
+  {
+   "x": 190,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
+    17
+   ],
+   "pulls": [
+    [
+     16,
+     28
+    ],
+    [
+     10,
+     28
+    ],
+    [
+     4,
+     27
+    ],
+    [
+     4,
+     21
+    ]
+   ],
+   "zone": "Maraudon: Earth Song Falls",
+   "table_zone": "Desolace South",
+   "table_kind": "cave",
+   "cave": "Maraudon: Earth Song Falls",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Constrictor Vine": 4,
+    "Deepstone Behemoth": 4,
+    "Falls Crocolisk": 4,
+    "Gizlock's Digger": 4,
+    "Theradrim Guardian": 4,
+    "Theradrim Shardling": 4
+   }
+  },
+  {
+   "x": 10,
+   "y": 60,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    12
+   ],
+   "pulls": [
+    [
+     29,
+     28
+    ],
+    [
+     36,
+     28
+    ],
+    [
+     35,
+     24
+    ],
+    [
+     37,
+     19
+    ]
+   ],
+   "zone": "Maraudon: Earth Song Falls",
+   "table_zone": "Desolace South",
+   "table_kind": "cave",
+   "cave": "Maraudon: Earth Song Falls",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Constrictor Vine": 4,
+    "Deepstone Behemoth": 4,
+    "Falls Crocolisk": 4,
+    "Gizlock's Digger": 4,
+    "Theradrim Guardian": 4,
+    "Theradrim Shardling": 4
+   }
+  },
+  {
+   "x": 180,
+   "y": 150,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
     2
    ],
    "pulls": [
     [
-     13,
-     28
+     15,
+     26
     ],
     [
-     5,
-     22
+     4,
+     23
     ],
     [
-     5,
+     4,
      9
     ]
    ],
@@ -13775,182 +13925,6 @@
    }
   },
   {
-   "x": 180,
-   "y": 150,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    2
-   ],
-   "pulls": [
-    [
-     15,
-     26
-    ],
-    [
-     6,
-     25
-    ],
-    [
-     4,
-     18
-    ],
-    [
-     4,
-     9
-    ]
-   ],
-   "zone": "Maraudon: Earth Song Falls",
-   "table_zone": "Desolace South",
-   "table_kind": "cave",
-   "cave": "Maraudon: Earth Song Falls",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Constrictor Vine": 4,
-    "Deepstone Behemoth": 4,
-    "Falls Crocolisk": 4,
-    "Gizlock's Digger": 4,
-    "Theradrim Guardian": 4,
-    "Theradrim Shardling": 4
-   }
-  },
-  {
-   "x": 180,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    15
-   ],
-   "pulls": [
-    [
-     28,
-     28
-    ],
-    [
-     33,
-     27
-    ],
-    [
-     34,
-     18
-    ]
-   ],
-   "zone": "Maraudon: Earth Song Falls",
-   "table_zone": "Desolace South",
-   "table_kind": "cave",
-   "cave": "Maraudon: Earth Song Falls",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Constrictor Vine": 4,
-    "Deepstone Behemoth": 4,
-    "Falls Crocolisk": 4,
-    "Gizlock's Digger": 4,
-    "Theradrim Guardian": 4,
-    "Theradrim Shardling": 4
-   }
-  },
-  {
-   "x": 90,
-   "y": 170,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    3
-   ],
-   "pulls": [
-    [
-     15,
-     26
-    ],
-    [
-     8,
-     24
-    ],
-    [
-     4,
-     19
-    ],
-    [
-     4,
-     10
-    ]
-   ],
-   "zone": "Maraudon: Earth Song Falls",
-   "table_zone": "Desolace South",
-   "table_kind": "cave",
-   "cave": "Maraudon: Earth Song Falls",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Constrictor Vine": 4,
-    "Deepstone Behemoth": 4,
-    "Falls Crocolisk": 4,
-    "Gizlock's Digger": 4,
-    "Theradrim Guardian": 4,
-    "Theradrim Shardling": 4
-   }
-  },
-  {
-   "x": 110,
-   "y": 40,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     23,
-     24
-    ],
-    [
-     37,
-     20
-    ],
-    [
-     35,
-     9
-    ]
-   ],
-   "zone": "Maraudon: Foulspore Cavern",
-   "table_zone": "Desolace South",
-   "table_kind": "cave",
-   "cave": "Maraudon: Foulspore Cavern",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Bloated Mire Toad": 4,
-    "Foulspore Creeper": 4,
-    "Foulspore Ooze": 4,
-    "Noxious Slime": 4,
-    "Rot Beetle": 4,
-    "Spore Shambler": 4
-   }
-  },
-  {
    "x": 40,
    "y": 120,
    "w": 40,
@@ -13979,144 +13953,6 @@
     [
      4,
      10
-    ]
-   ],
-   "zone": "Maraudon: Foulspore Cavern",
-   "table_zone": "Desolace South",
-   "table_kind": "cave",
-   "cave": "Maraudon: Foulspore Cavern",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Bloated Mire Toad": 4,
-    "Foulspore Creeper": 4,
-    "Foulspore Ooze": 4,
-    "Noxious Slime": 4,
-    "Rot Beetle": 4,
-    "Spore Shambler": 4
-   }
-  },
-  {
-   "x": 0,
-   "y": 120,
-   "w": 40,
-   "h": 30,
-   "start": [
-    9,
-    24
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     13,
-     19
-    ],
-    [
-     22,
-     14
-    ],
-    [
-     33,
-     14
-    ],
-    [
-     35,
-     10
-    ]
-   ],
-   "zone": "Maraudon: Foulspore Cavern",
-   "table_zone": "Desolace South",
-   "table_kind": "cave",
-   "cave": "Maraudon: Foulspore Cavern",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Bloated Mire Toad": 4,
-    "Foulspore Creeper": 4,
-    "Foulspore Ooze": 4,
-    "Noxious Slime": 4,
-    "Rot Beetle": 4,
-    "Spore Shambler": 4
-   }
-  },
-  {
-   "x": 150,
-   "y": 50,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    2
-   ],
-   "pulls": [
-    [
-     17,
-     24
-    ],
-    [
-     15,
-     16
-    ],
-    [
-     6,
-     12
-    ],
-    [
-     4,
-     9
-    ]
-   ],
-   "zone": "Maraudon: Foulspore Cavern",
-   "table_zone": "Desolace South",
-   "table_kind": "cave",
-   "cave": "Maraudon: Foulspore Cavern",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Bloated Mire Toad": 4,
-    "Foulspore Creeper": 4,
-    "Foulspore Ooze": 4,
-    "Noxious Slime": 4,
-    "Rot Beetle": 4,
-    "Spore Shambler": 4
-   }
-  },
-  {
-   "x": 130,
-   "y": 10,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    13
-   ],
-   "pulls": [
-    [
-     29,
-     28
-    ],
-    [
-     36,
-     28
-    ],
-    [
-     32,
-     22
-    ],
-    [
-     35,
-     18
     ]
    ],
    "zone": "Maraudon: Foulspore Cavern",
@@ -14181,54 +14017,50 @@
    }
   },
   {
-   "x": 80,
-   "y": 120,
+   "x": 160,
+   "y": 140,
    "w": 40,
    "h": 30,
    "start": [
-    20,
+    36,
     28
    ],
    "arena": [
-    32,
+    4,
     2
    ],
    "pulls": [
     [
-     28,
-     26
+     35,
+     19
     ],
     [
-     34,
-     24
+     18,
+     13
     ],
     [
-     34,
-     16
-    ],
-    [
-     30,
-     8
+     6,
+     11
     ]
    ],
-   "zone": "Maraudon: The Wicked Grotto",
+   "zone": "Maraudon: Foulspore Cavern",
    "table_zone": "Desolace South",
    "table_kind": "cave",
-   "cave": "Maraudon: The Wicked Grotto",
+   "cave": "Maraudon: Foulspore Cavern",
    "hidden": false,
    "dungeon": true,
    "trash": {
-    "Cursed Thornlasher": 4,
-    "Deep Maraudine Raider": 4,
-    "Deep Maraudine Stonecaller": 4,
-    "Grotto Satyr": 4,
-    "Grotto Trickster": 4,
-    "Orange Crystal Shardling": 4
+    "Bloated Mire Toad": 4,
+    "Foulspore Creeper": 4,
+    "Foulspore Ooze": 4,
+    "Noxious Slime": 4,
+    "Rot Beetle": 4,
+    "Spore Shambler": 4
    }
   },
   {
-   "x": 0,
-   "y": 40,
+   "x": 20,
+   "y": 30,
    "w": 40,
    "h": 30,
    "start": [
@@ -14236,40 +14068,44 @@
     28
    ],
    "arena": [
-    37,
-    10
+    5,
+    2
    ],
    "pulls": [
     [
-     29,
-     28
+     16,
+     25
     ],
     [
-     35,
-     26
-    ],
-    [
-     37,
+     16,
      17
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     7,
+     8
     ]
    ],
-   "zone": "Maraudon: The Wicked Grotto",
+   "zone": "Maraudon: Foulspore Cavern",
    "table_zone": "Desolace South",
    "table_kind": "cave",
-   "cave": "Maraudon: The Wicked Grotto",
+   "cave": "Maraudon: Foulspore Cavern",
    "hidden": false,
    "dungeon": true,
    "trash": {
-    "Cursed Thornlasher": 4,
-    "Deep Maraudine Raider": 4,
-    "Deep Maraudine Stonecaller": 4,
-    "Grotto Satyr": 4,
-    "Grotto Trickster": 4,
-    "Orange Crystal Shardling": 4
+    "Bloated Mire Toad": 4,
+    "Foulspore Creeper": 4,
+    "Foulspore Ooze": 4,
+    "Noxious Slime": 4,
+    "Rot Beetle": 4,
+    "Spore Shambler": 4
    }
   },
   {
-   "x": 110,
+   "x": 0,
    "y": 0,
    "w": 40,
    "h": 30,
@@ -14279,86 +14115,40 @@
    ],
    "arena": [
     37,
-    7
+    20
    ],
    "pulls": [
     [
      27,
-     25
-    ],
-    [
-     27,
-     17
-    ],
-    [
-     35,
-     13
-    ]
-   ],
-   "zone": "Maraudon: The Wicked Grotto",
-   "table_zone": "Desolace South",
-   "table_kind": "cave",
-   "cave": "Maraudon: The Wicked Grotto",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Cursed Thornlasher": 4,
-    "Deep Maraudine Raider": 4,
-    "Deep Maraudine Stonecaller": 4,
-    "Grotto Satyr": 4,
-    "Grotto Trickster": 4,
-    "Orange Crystal Shardling": 4
-   }
-  },
-  {
-   "x": 110,
-   "y": 60,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    5
-   ],
-   "pulls": [
-    [
-     13,
      28
     ],
     [
-     6,
-     27
+     33,
+     28
     ],
     [
-     6,
-     18
-    ],
-    [
-     6,
-     9
+     35,
+     24
     ]
    ],
-   "zone": "Maraudon: The Wicked Grotto",
+   "zone": "Maraudon: Foulspore Cavern",
    "table_zone": "Desolace South",
    "table_kind": "cave",
-   "cave": "Maraudon: The Wicked Grotto",
+   "cave": "Maraudon: Foulspore Cavern",
    "hidden": false,
    "dungeon": true,
    "trash": {
-    "Cursed Thornlasher": 4,
-    "Deep Maraudine Raider": 4,
-    "Deep Maraudine Stonecaller": 4,
-    "Grotto Satyr": 4,
-    "Grotto Trickster": 4,
-    "Orange Crystal Shardling": 4
+    "Bloated Mire Toad": 4,
+    "Foulspore Creeper": 4,
+    "Foulspore Ooze": 4,
+    "Noxious Slime": 4,
+    "Rot Beetle": 4,
+    "Spore Shambler": 4
    }
   },
   {
-   "x": 70,
-   "y": 10,
+   "x": 10,
+   "y": 90,
    "w": 40,
    "h": 30,
    "start": [
@@ -14367,24 +14157,70 @@
    ],
    "arena": [
     37,
-    9
+    2
    ],
    "pulls": [
     [
-     30,
-     28
-    ],
-    [
-     37,
+     31,
      28
     ],
     [
      35,
-     22
+     27
     ],
     [
      35,
-     14
+     18
+    ],
+    [
+     35,
+     9
+    ]
+   ],
+   "zone": "Maraudon: Foulspore Cavern",
+   "table_zone": "Desolace South",
+   "table_kind": "cave",
+   "cave": "Maraudon: Foulspore Cavern",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Bloated Mire Toad": 4,
+    "Foulspore Creeper": 4,
+    "Foulspore Ooze": 4,
+    "Noxious Slime": 4,
+    "Rot Beetle": 4,
+    "Spore Shambler": 4
+   }
+  },
+  {
+   "x": 10,
+   "y": 130,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    21
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     28,
+     19
+    ],
+    [
+     32,
+     20
+    ],
+    [
+     35,
+     15
+    ],
+    [
+     35,
+     7
     ]
    ],
    "zone": "Maraudon: The Wicked Grotto",
@@ -14449,71 +14285,202 @@
    }
   },
   {
-   "x": 10,
-   "y": 60,
+   "x": 70,
+   "y": 10,
    "w": 40,
    "h": 30,
    "start": [
     20,
-    17
+    28
    ],
    "arena": [
     37,
-    5
+    9
    ],
    "pulls": [
     [
-     32,
-     15
+     30,
+     28
     ],
     [
      37,
-     13
+     28
+    ],
+    [
+     35,
+     22
+    ],
+    [
+     35,
+     14
+    ]
+   ],
+   "zone": "Maraudon: The Wicked Grotto",
+   "table_zone": "Desolace South",
+   "table_kind": "cave",
+   "cave": "Maraudon: The Wicked Grotto",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Cursed Thornlasher": 4,
+    "Deep Maraudine Raider": 4,
+    "Deep Maraudine Stonecaller": 4,
+    "Grotto Satyr": 4,
+    "Grotto Trickster": 4,
+    "Orange Crystal Shardling": 4
+   }
+  },
+  {
+   "x": 120,
+   "y": 130,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    3
+   ],
+   "pulls": [
+    [
+     23,
+     24
+    ],
+    [
+     28,
+     16
     ],
     [
      35,
      9
     ]
    ],
-   "zone": "Mazthoril",
-   "table_zone": "Winterspring South",
+   "zone": "Maraudon: The Wicked Grotto",
+   "table_zone": "Desolace South",
    "table_kind": "cave",
-   "cave": "Mazthoril",
+   "cave": "Maraudon: The Wicked Grotto",
    "hidden": false,
    "dungeon": true,
    "trash": {
-    "Mazthoril Frostguard": 4,
-    "Azure Spellweaver": 4,
-    "Mazthoril Crystal Guardian": 4,
-    "Rime Elemental": 4,
-    "Clutch Whelp": 4
+    "Cursed Thornlasher": 4,
+    "Deep Maraudine Raider": 4,
+    "Deep Maraudine Stonecaller": 4,
+    "Grotto Satyr": 4,
+    "Grotto Trickster": 4,
+    "Orange Crystal Shardling": 4
    }
   },
   {
-   "x": 70,
-   "y": 0,
+   "x": 0,
+   "y": 100,
    "w": 40,
    "h": 30,
    "start": [
     20,
-    22
+    28
    ],
    "arena": [
-    2,
-    10
+    37,
+    2
    ],
    "pulls": [
     [
-     14,
-     20
+     31,
+     28
     ],
     [
-     7,
-     20
+     34,
+     21
     ],
     [
-     4,
-     14
+     35,
+     9
+    ]
+   ],
+   "zone": "Maraudon: The Wicked Grotto",
+   "table_zone": "Desolace South",
+   "table_kind": "cave",
+   "cave": "Maraudon: The Wicked Grotto",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Cursed Thornlasher": 4,
+    "Deep Maraudine Raider": 4,
+    "Deep Maraudine Stonecaller": 4,
+    "Grotto Satyr": 4,
+    "Grotto Trickster": 4,
+    "Orange Crystal Shardling": 4
+   }
+  },
+  {
+   "x": 60,
+   "y": 70,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     31,
+     28
+    ],
+    [
+     35,
+     22
+    ],
+    [
+     35,
+     9
+    ]
+   ],
+   "zone": "Maraudon: The Wicked Grotto",
+   "table_zone": "Desolace South",
+   "table_kind": "cave",
+   "cave": "Maraudon: The Wicked Grotto",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Cursed Thornlasher": 4,
+    "Deep Maraudine Raider": 4,
+    "Deep Maraudine Stonecaller": 4,
+    "Grotto Satyr": 4,
+    "Grotto Trickster": 4,
+    "Orange Crystal Shardling": 4
+   }
+  },
+  {
+   "x": 120,
+   "y": 10,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    34,
+    2
+   ],
+   "pulls": [
+    [
+     28,
+     25
+    ],
+    [
+     26,
+     15
+    ],
+    [
+     32,
+     8
     ]
    ],
    "zone": "Mazthoril",
@@ -14532,7 +14499,7 @@
   },
   {
    "x": 0,
-   "y": 30,
+   "y": 10,
    "w": 40,
    "h": 30,
    "start": [
@@ -14545,16 +14512,102 @@
    ],
    "pulls": [
     [
-     27,
+     31,
      28
     ],
     [
-     36,
-     19
+     35,
+     27
+    ],
+    [
+     35,
+     18
     ],
     [
      35,
      9
+    ]
+   ],
+   "zone": "Mazthoril",
+   "table_zone": "Winterspring South",
+   "table_kind": "cave",
+   "cave": "Mazthoril",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Mazthoril Frostguard": 4,
+    "Azure Spellweaver": 4,
+    "Mazthoril Crystal Guardian": 4,
+    "Rime Elemental": 4,
+    "Clutch Whelp": 4
+   }
+  },
+  {
+   "x": 0,
+   "y": 40,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     31,
+     28
+    ],
+    [
+     27,
+     14
+    ],
+    [
+     32,
+     6
+    ]
+   ],
+   "zone": "Mazthoril",
+   "table_zone": "Winterspring South",
+   "table_kind": "cave",
+   "cave": "Mazthoril",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Mazthoril Frostguard": 4,
+    "Azure Spellweaver": 4,
+    "Mazthoril Crystal Guardian": 4,
+    "Rime Elemental": 4,
+    "Clutch Whelp": 4
+   }
+  },
+  {
+   "x": 40,
+   "y": 0,
+   "w": 40,
+   "h": 30,
+   "start": [
+    6,
+    28
+   ],
+   "arena": [
+    33,
+    10
+   ],
+   "pulls": [
+    [
+     1,
+     22
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     35,
+     18
     ]
    ],
    "zone": "Mazthoril",
@@ -14617,51 +14670,6 @@
    }
   },
   {
-   "x": 30,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    16,
-    28
-   ],
-   "arena": [
-    37,
-    10
-   ],
-   "pulls": [
-    [
-     11,
-     23
-    ],
-    [
-     22,
-     20
-    ],
-    [
-     32,
-     20
-    ],
-    [
-     35,
-     17
-    ]
-   ],
-   "zone": "Mazthoril",
-   "table_zone": "Winterspring South",
-   "table_kind": "cave",
-   "cave": "Mazthoril",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Mazthoril Frostguard": 4,
-    "Azure Spellweaver": 4,
-    "Mazthoril Crystal Guardian": 4,
-    "Rime Elemental": 4,
-    "Clutch Whelp": 4
-   }
-  },
-  {
    "x": 70,
    "y": 50,
    "w": 40,
@@ -14684,6 +14692,10 @@
      25
     ],
     [
+     37,
+     21
+    ],
+    [
      38,
      14
     ]
@@ -14700,94 +14712,6 @@
     "Mazthoril Crystal Guardian": 4,
     "Rime Elemental": 4,
     "Clutch Whelp": 4
-   }
-  },
-  {
-   "x": 70,
-   "y": 70,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    3
-   ],
-   "pulls": [
-    [
-     10,
-     27
-    ],
-    [
-     4,
-     23
-    ],
-    [
-     4,
-     10
-    ]
-   ],
-   "zone": "Mazthoril: The Deep Lair",
-   "table_zone": "Winterspring South",
-   "table_kind": "cave",
-   "cave": "Mazthoril: The Deep Lair",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Mazthoril Frostguard": 4,
-    "Azure Spellweaver": 4,
-    "Mazthoril Crystal Guardian": 4,
-    "Rime Elemental": 4,
-    "Clutch Whelp": 4,
-    "Hoard Drake": 4
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    27
-   ],
-   "arena": [
-    36,
-    11
-   ],
-   "pulls": [
-    [
-     27,
-     25
-    ],
-    [
-     36,
-     27
-    ],
-    [
-     38,
-     23
-    ],
-    [
-     34,
-     16
-    ]
-   ],
-   "zone": "Mazthoril: The Deep Lair",
-   "table_zone": "Winterspring South",
-   "table_kind": "cave",
-   "cave": "Mazthoril: The Deep Lair",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Mazthoril Frostguard": 4,
-    "Azure Spellweaver": 4,
-    "Mazthoril Crystal Guardian": 4,
-    "Rime Elemental": 4,
-    "Clutch Whelp": 4,
-    "Hoard Drake": 4
    }
   },
   {
@@ -14809,7 +14733,7 @@
      28
     ],
     [
-     36,
+     33,
      28
     ],
     [
@@ -14833,8 +14757,8 @@
    }
   },
   {
-   "x": 60,
-   "y": 40,
+   "x": 70,
+   "y": 70,
    "w": 40,
    "h": 30,
    "start": [
@@ -14843,66 +14767,24 @@
    ],
    "arena": [
     2,
-    5
+    3
    ],
    "pulls": [
     [
-     17,
-     24
-    ],
-    [
-     14,
-     14
+     10,
+     27
     ],
     [
      5,
+     27
+    ],
+    [
+     4,
+     19
+    ],
+    [
+     4,
      10
-    ]
-   ],
-   "zone": "Mazthoril: The Deep Lair",
-   "table_zone": "Winterspring South",
-   "table_kind": "cave",
-   "cave": "Mazthoril: The Deep Lair",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Mazthoril Frostguard": 4,
-    "Azure Spellweaver": 4,
-    "Mazthoril Crystal Guardian": 4,
-    "Rime Elemental": 4,
-    "Clutch Whelp": 4,
-    "Hoard Drake": 4
-   }
-  },
-  {
-   "x": 20,
-   "y": 40,
-   "w": 40,
-   "h": 30,
-   "start": [
-    2,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     7,
-     22
-    ],
-    [
-     15,
-     17
-    ],
-    [
-     25,
-     14
-    ],
-    [
-     35,
-     11
     ]
    ],
    "zone": "Mazthoril: The Deep Lair",
@@ -14967,46 +14849,133 @@
    }
   },
   {
-   "x": 10,
-   "y": 30,
+   "x": 60,
+   "y": 40,
    "w": 40,
    "h": 30,
    "start": [
-    21,
+    20,
     28
    ],
    "arena": [
-    23,
-    4
+    2,
+    5
    ],
    "pulls": [
     [
-     15,
+     17,
      24
     ],
     [
-     7,
-     13
+     14,
+     14
     ],
     [
-     18,
-     6
+     5,
+     10
     ]
    ],
-   "zone": "Moonwell Hollow",
-   "table_zone": "Ashenvale West",
+   "zone": "Mazthoril: The Deep Lair",
+   "table_zone": "Winterspring South",
    "table_kind": "cave",
-   "cave": "Moonwell Hollow",
+   "cave": "Mazthoril: The Deep Lair",
    "hidden": false,
-   "dungeon": false,
+   "dungeon": true,
    "trash": {
-    "Hollow Rotlasher": 3,
-    "Gloomcap Sporeling": 3,
-    "Moonwell Mothwing": 2,
-    "Corrupted Moon Guard": 2,
-    "Twilight Rootbinder": 2,
-    "Twilight Adept": 2,
-    "Satyr Soulstealer": 1
+    "Mazthoril Frostguard": 4,
+    "Azure Spellweaver": 4,
+    "Mazthoril Crystal Guardian": 4,
+    "Rime Elemental": 4,
+    "Clutch Whelp": 4,
+    "Hoard Drake": 4
+   }
+  },
+  {
+   "x": 110,
+   "y": 70,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
+    11
+   ],
+   "pulls": [
+    [
+     12,
+     27
+    ],
+    [
+     4,
+     24
+    ],
+    [
+     4,
+     16
+    ]
+   ],
+   "zone": "Mazthoril: The Deep Lair",
+   "table_zone": "Winterspring South",
+   "table_kind": "cave",
+   "cave": "Mazthoril: The Deep Lair",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Mazthoril Frostguard": 4,
+    "Azure Spellweaver": 4,
+    "Mazthoril Crystal Guardian": 4,
+    "Rime Elemental": 4,
+    "Clutch Whelp": 4,
+    "Hoard Drake": 4
+   }
+  },
+  {
+   "x": 20,
+   "y": 40,
+   "w": 40,
+   "h": 30,
+   "start": [
+    2,
+    28
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     7,
+     22
+    ],
+    [
+     15,
+     17
+    ],
+    [
+     25,
+     14
+    ],
+    [
+     35,
+     11
+    ]
+   ],
+   "zone": "Mazthoril: The Deep Lair",
+   "table_zone": "Winterspring South",
+   "table_kind": "cave",
+   "cave": "Mazthoril: The Deep Lair",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Mazthoril Frostguard": 4,
+    "Azure Spellweaver": 4,
+    "Mazthoril Crystal Guardian": 4,
+    "Rime Elemental": 4,
+    "Clutch Whelp": 4,
+    "Hoard Drake": 4
    }
   },
   {
@@ -15028,12 +14997,63 @@
      26
     ],
     [
+     37,
+     26
+    ],
+    [
      35,
-     25
+     22
     ],
     [
      35,
      15
+    ]
+   ],
+   "zone": "Moonwell Hollow",
+   "table_zone": "Ashenvale West",
+   "table_kind": "cave",
+   "cave": "Moonwell Hollow",
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Hollow Rotlasher": 3,
+    "Gloomcap Sporeling": 3,
+    "Moonwell Mothwing": 2,
+    "Corrupted Moon Guard": 2,
+    "Twilight Rootbinder": 2,
+    "Twilight Adept": 2,
+    "Satyr Soulstealer": 1
+   }
+  },
+  {
+   "x": 10,
+   "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    21,
+    28
+   ],
+   "arena": [
+    23,
+    4
+   ],
+   "pulls": [
+    [
+     15,
+     24
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     18,
+     6
     ]
    ],
    "zone": "Moonwell Hollow",
@@ -15071,54 +15091,12 @@
      25
     ],
     [
-     29,
+     32,
      25
     ],
     [
-     36,
-     25
-    ]
-   ],
-   "zone": "Narache",
-   "table_zone": "Narache",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Thornback Prairie Wolf": 2,
-    "Splithorn Kodo": 2,
-    "Hollowed Plainstrider": 2,
-    "Pitborn Wretch": 2,
-    "Seam Hound": 2,
-    "Penitent Brave": 1
-   }
-  },
-  {
-   "x": 10,
-   "y": 50,
-   "w": 40,
-   "h": 30,
-   "start": [
-    25,
-    28
-   ],
-   "arena": [
-    2,
-    27
-   ],
-   "pulls": [
-    [
-     30,
-     17
-    ],
-    [
-     18,
-     6
-    ],
-    [
-     4,
-     16
+     35,
+     22
     ]
    ],
    "zone": "Narache",
@@ -15179,52 +15157,6 @@
    }
   },
   {
-   "x": 120,
-   "y": 150,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    23
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     27,
-     20
-    ],
-    [
-     36,
-     21
-    ],
-    [
-     35,
-     16
-    ],
-    [
-     35,
-     8
-    ]
-   ],
-   "zone": "Narache",
-   "table_zone": "Narache",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Thornback Prairie Wolf": 2,
-    "Splithorn Kodo": 2,
-    "Hollowed Plainstrider": 2,
-    "Pitborn Wretch": 2,
-    "Seam Hound": 2,
-    "Penitent Brave": 1
-   }
-  },
-  {
    "x": 90,
    "y": 80,
    "w": 40,
@@ -15249,6 +15181,98 @@
     [
      4,
      9
+    ]
+   ],
+   "zone": "Narache",
+   "table_zone": "Narache",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Thornback Prairie Wolf": 2,
+    "Splithorn Kodo": 2,
+    "Hollowed Plainstrider": 2,
+    "Pitborn Wretch": 2,
+    "Seam Hound": 2,
+    "Penitent Brave": 1
+   }
+  },
+  {
+   "x": 120,
+   "y": 120,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    3,
+    2
+   ],
+   "pulls": [
+    [
+     24,
+     20
+    ],
+    [
+     18,
+     16
+    ],
+    [
+     9,
+     15
+    ],
+    [
+     5,
+     9
+    ]
+   ],
+   "zone": "Narache",
+   "table_zone": "Narache",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Thornback Prairie Wolf": 2,
+    "Splithorn Kodo": 2,
+    "Hollowed Plainstrider": 2,
+    "Pitborn Wretch": 2,
+    "Seam Hound": 2,
+    "Penitent Brave": 1
+   }
+  },
+  {
+   "x": 10,
+   "y": 50,
+   "w": 40,
+   "h": 30,
+   "start": [
+    25,
+    28
+   ],
+   "arena": [
+    2,
+    27
+   ],
+   "pulls": [
+    [
+     30,
+     17
+    ],
+    [
+     24,
+     8
+    ],
+    [
+     10,
+     6
+    ],
+    [
+     4,
+     16
     ]
    ],
    "zone": "Narache",
@@ -15350,47 +15374,6 @@
    }
   },
   {
-   "x": 0,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    5,
-    9
-   ],
-   "pulls": [
-    [
-     19,
-     24
-    ],
-    [
-     12,
-     20
-    ],
-    [
-     7,
-     14
-    ]
-   ],
-   "zone": "Night Web's Hollow",
-   "table_zone": "Deathknell",
-   "table_kind": "cave",
-   "cave": "Night Web's Hollow",
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Night Web Spider": 3,
-    "Brood Hatchling": 3,
-    "Night Web Matriarch": 1,
-    "Web Wrapped Corpse": 1,
-    "Ravenclaw Drudger": 1
-   }
-  },
-  {
    "x": 40,
    "y": 30,
    "w": 40,
@@ -15415,6 +15398,47 @@
     [
      15,
      9
+    ]
+   ],
+   "zone": "Night Web's Hollow",
+   "table_zone": "Deathknell",
+   "table_kind": "cave",
+   "cave": "Night Web's Hollow",
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Night Web Spider": 3,
+    "Brood Hatchling": 3,
+    "Night Web Matriarch": 1,
+    "Web Wrapped Corpse": 1,
+    "Ravenclaw Drudger": 1
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    5,
+    9
+   ],
+   "pulls": [
+    [
+     19,
+     24
+    ],
+    [
+     12,
+     20
+    ],
+    [
+     7,
+     14
     ]
    ],
    "zone": "Night Web's Hollow",
@@ -15473,94 +15497,6 @@
    }
   },
   {
-   "x": 60,
-   "y": 90,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     19,
-     20
-    ],
-    [
-     30,
-     18
-    ],
-    [
-     28,
-     11
-    ],
-    [
-     38,
-     8
-    ]
-   ],
-   "zone": "North Felwood",
-   "table_zone": "North Felwood",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Plaguefang Wolf": 5,
-    "Fel-Rotted Bear": 4,
-    "Jadefire Stag": 3,
-    "Seepage Ooze": 2
-   }
-  },
-  {
-   "x": 70,
-   "y": 30,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    2
-   ],
-   "pulls": [
-    [
-     31,
-     28
-    ],
-    [
-     35,
-     27
-    ],
-    [
-     35,
-     18
-    ],
-    [
-     35,
-     9
-    ]
-   ],
-   "zone": "North Felwood",
-   "table_zone": "North Felwood",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Plaguefang Wolf": 5,
-    "Fel-Rotted Bear": 4,
-    "Jadefire Stag": 3,
-    "Seepage Ooze": 2
-   }
-  },
-  {
    "x": 20,
    "y": 150,
    "w": 40,
@@ -15601,8 +15537,48 @@
    }
   },
   {
-   "x": 80,
-   "y": 130,
+   "x": 20,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    29,
+    28
+   ],
+   "arena": [
+    32,
+    2
+   ],
+   "pulls": [
+    [
+     34,
+     24
+    ],
+    [
+     22,
+     18
+    ],
+    [
+     27,
+     4
+    ]
+   ],
+   "zone": "North Felwood",
+   "table_zone": "North Felwood",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Plaguefang Wolf": 5,
+    "Fel-Rotted Bear": 4,
+    "Jadefire Stag": 3,
+    "Seepage Ooze": 2
+   }
+  },
+  {
+   "x": 0,
+   "y": 120,
    "w": 40,
    "h": 30,
    "start": [
@@ -15610,21 +15586,61 @@
     28
    ],
    "arena": [
-    5,
-    5
+    22,
+    2
    ],
    "pulls": [
     [
-     12,
+     26,
      28
     ],
     [
-     2,
-     23
+     27,
+     16
     ],
     [
-     2,
-     11
+     24,
+     7
+    ]
+   ],
+   "zone": "North Felwood",
+   "table_zone": "North Felwood",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Plaguefang Wolf": 5,
+    "Fel-Rotted Bear": 4,
+    "Jadefire Stag": 3,
+    "Seepage Ooze": 2
+   }
+  },
+  {
+   "x": 70,
+   "y": 30,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     31,
+     28
+    ],
+    [
+     35,
+     22
+    ],
+    [
+     35,
+     9
     ]
    ],
    "zone": "North Felwood",
@@ -15681,30 +15697,30 @@
    }
   },
   {
-   "x": 110,
-   "y": 30,
+   "x": 40,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
-    19,
+    25,
     28
    ],
    "arena": [
-    2,
-    2
+    5,
+    9
    ],
    "pulls": [
     [
-     12,
-     28
+     36,
+     25
     ],
     [
-     7,
-     19
+     27,
+     15
     ],
     [
-     2,
-     11
+     14,
+     5
     ]
    ],
    "zone": "North Felwood",
@@ -15721,8 +15737,8 @@
    }
   },
   {
-   "x": 200,
-   "y": 60,
+   "x": 60,
+   "y": 180,
    "w": 40,
    "h": 30,
    "start": [
@@ -15730,21 +15746,21 @@
     28
    ],
    "arena": [
-    2,
+    3,
     2
    ],
    "pulls": [
     [
-     13,
-     28
+     35,
+     26
     ],
     [
-     4,
-     23
+     26,
+     13
     ],
     [
-     4,
-     9
+     9,
+     5
     ]
    ],
    "zone": "Northern Barrens",
@@ -15805,12 +15821,96 @@
    }
   },
   {
-   "x": 80,
-   "y": 120,
+   "x": 90,
+   "y": 150,
    "w": 40,
    "h": 30,
    "start": [
-    21,
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    2
+   ],
+   "pulls": [
+    [
+     27,
+     24
+    ],
+    [
+     34,
+     17
+    ],
+    [
+     30,
+     4
+    ]
+   ],
+   "zone": "Northern Barrens",
+   "table_zone": "Northern Barrens",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Plainstrider": 4,
+    "Zhevra Runner": 3,
+    "Harpy": 2,
+    "Harpy Windcaller": 1
+   }
+  },
+  {
+   "x": 240,
+   "y": 130,
+   "w": 40,
+   "h": 30,
+   "start": [
+    16,
+    28
+   ],
+   "arena": [
+    34,
+    2
+   ],
+   "pulls": [
+    [
+     20,
+     25
+    ],
+    [
+     23,
+     18
+    ],
+    [
+     28,
+     14
+    ],
+    [
+     32,
+     9
+    ]
+   ],
+   "zone": "Northern Barrens",
+   "table_zone": "Northern Barrens",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Plainstrider": 4,
+    "Zhevra Runner": 3,
+    "Harpy": 2,
+    "Harpy Windcaller": 1
+   }
+  },
+  {
+   "x": 160,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
     28
    ],
    "arena": [
@@ -15819,12 +15919,12 @@
    ],
    "pulls": [
     [
-     14,
-     27
+     13,
+     28
     ],
     [
-     8,
-     24
+     4,
+     27
     ],
     [
      4,
@@ -15850,7 +15950,7 @@
   },
   {
    "x": 0,
-   "y": 210,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
@@ -15859,20 +15959,16 @@
    ],
    "arena": [
     37,
-    2
+    3
    ],
    "pulls": [
     [
-     20,
-     21
-    ],
-    [
-     32,
-     20
+     31,
+     28
     ],
     [
      35,
-     18
+     23
     ],
     [
      35,
@@ -15890,137 +15986,6 @@
     "Zhevra Runner": 3,
     "Harpy": 2,
     "Harpy Windcaller": 1
-   }
-  },
-  {
-   "x": 160,
-   "y": 60,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    2
-   ],
-   "pulls": [
-    [
-     13,
-     28
-    ],
-    [
-     4,
-     23
-    ],
-    [
-     4,
-     9
-    ]
-   ],
-   "zone": "Northern Barrens",
-   "table_zone": "Northern Barrens",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Plainstrider": 4,
-    "Zhevra Runner": 3,
-    "Harpy": 2,
-    "Harpy Windcaller": 1
-   }
-  },
-  {
-   "x": 40,
-   "y": 60,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    9,
-    2
-   ],
-   "pulls": [
-    [
-     12,
-     28
-    ],
-    [
-     6,
-     24
-    ],
-    [
-     6,
-     14
-    ],
-    [
-     3,
-     5
-    ]
-   ],
-   "zone": "Northern Barrens",
-   "table_zone": "Northern Barrens",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Plainstrider": 4,
-    "Zhevra Runner": 3,
-    "Harpy": 2,
-    "Harpy Windcaller": 1
-   }
-  },
-  {
-   "x": 130,
-   "y": 90,
-   "w": 40,
-   "h": 30,
-   "start": [
-    22,
-    28
-   ],
-   "arena": [
-    2,
-    5
-   ],
-   "pulls": [
-    [
-     20,
-     23
-    ],
-    [
-     13,
-     21
-    ],
-    [
-     12,
-     13
-    ],
-    [
-     5,
-     11
-    ]
-   ],
-   "zone": "Northern Stranglethorn",
-   "table_zone": "Northern Stranglethorn",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Vinecrest Raptor": 5,
-    "Greenpelt Panther": 4,
-    "Rootgrubber Boar": 3,
-    "Coilvine Python": 3,
-    "Thornback Ape": 2,
-    "Mistvale Crocolisk": 2,
-    "Zul'Marosh Stonehand": 2
    }
   },
   {
@@ -16043,7 +16008,11 @@
     ],
     [
      14,
-     13
+     20
+    ],
+    [
+     17,
+     10
     ],
     [
      29,
@@ -16067,77 +16036,30 @@
    }
   },
   {
-   "x": 40,
-   "y": 90,
+   "x": 90,
+   "y": 20,
    "w": 40,
    "h": 30,
    "start": [
-    20,
+    14,
     28
    ],
    "arena": [
-    2,
-    2
+    31,
+    5
    ],
    "pulls": [
     [
-     16,
+     18,
      25
     ],
     [
-     12,
-     15
+     25,
+     20
     ],
     [
-     2,
-     7
-    ]
-   ],
-   "zone": "Northern Stranglethorn",
-   "table_zone": "Northern Stranglethorn",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Vinecrest Raptor": 5,
-    "Greenpelt Panther": 4,
-    "Rootgrubber Boar": 3,
-    "Coilvine Python": 3,
-    "Thornback Ape": 2,
-    "Mistvale Crocolisk": 2,
-    "Zul'Marosh Stonehand": 2
-   }
-  },
-  {
-   "x": 70,
-   "y": 60,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    8
-   ],
-   "pulls": [
-    [
-     11,
-     27
-    ],
-    [
-     15,
-     19
-    ],
-    [
-     14,
-     12
-    ],
-    [
-     9,
-     9
+     33,
+     11
     ]
    ],
    "zone": "Northern Stranglethorn",
@@ -16175,8 +16097,12 @@
      23
     ],
     [
-     12,
-     15
+     7,
+     17
+    ],
+    [
+     23,
+     14
     ],
     [
      38,
@@ -16200,34 +16126,34 @@
    }
   },
   {
-   "x": 40,
-   "y": 120,
+   "x": 80,
+   "y": 130,
    "w": 40,
    "h": 30,
    "start": [
-    19,
+    20,
     28
    ],
    "arena": [
-    27,
-    26
+    2,
+    6
    ],
    "pulls": [
     [
-     15,
-     19
+     13,
+     28
     ],
     [
-     18,
-     9
+     9,
+     24
     ],
     [
-     35,
-     9
+     4,
+     21
     ],
     [
-     33,
-     20
+     4,
+     12
     ]
    ],
    "zone": "Northern Stranglethorn",
@@ -16247,7 +16173,97 @@
    }
   },
   {
-   "x": 40,
+   "x": 0,
+   "y": 100,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    34,
+    2
+   ],
+   "pulls": [
+    [
+     31,
+     28
+    ],
+    [
+     30,
+     23
+    ],
+    [
+     36,
+     17
+    ],
+    [
+     36,
+     8
+    ]
+   ],
+   "zone": "Northern Stranglethorn",
+   "table_zone": "Northern Stranglethorn",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Vinecrest Raptor": 5,
+    "Greenpelt Panther": 4,
+    "Rootgrubber Boar": 3,
+    "Coilvine Python": 3,
+    "Thornback Ape": 2,
+    "Mistvale Crocolisk": 2,
+    "Zul'Marosh Stonehand": 2
+   }
+  },
+  {
+   "x": 90,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    6,
+    20
+   ],
+   "pulls": [
+    [
+     29,
+     19
+    ],
+    [
+     24,
+     2
+    ],
+    [
+     8,
+     9
+    ]
+   ],
+   "zone": "Northern Stranglethorn",
+   "table_zone": "Northern Stranglethorn",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Vinecrest Raptor": 5,
+    "Greenpelt Panther": 4,
+    "Rootgrubber Boar": 3,
+    "Coilvine Python": 3,
+    "Thornback Ape": 2,
+    "Mistvale Crocolisk": 2,
+    "Zul'Marosh Stonehand": 2
+   }
+  },
+  {
+   "x": 130,
    "y": 40,
    "w": 40,
    "h": 30,
@@ -16257,19 +16273,66 @@
    ],
    "arena": [
     37,
-    3
+    2
    ],
    "pulls": [
     [
-     30,
-     27
-    ],
-    [
      31,
-     19
+     28
     ],
     [
      35,
+     22
+    ],
+    [
+     35,
+     9
+    ]
+   ],
+   "zone": "Northern Tanaris",
+   "table_zone": "Northern Tanaris",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Thornback Scorpid": 5,
+    "Dunecrest Raptor": 4,
+    "Carrion Vulture of Tanaris": 4,
+    "Bonefield Hyena": 3,
+    "Sunbleached Basilisk": 3,
+    "Sandfury Scavenger": 2,
+    "Sunstone Elemental": 2
+   }
+  },
+  {
+   "x": 120,
+   "y": 70,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    2,
+    2
+   ],
+   "pulls": [
+    [
+     18,
+     23
+    ],
+    [
+     7,
+     20
+    ],
+    [
+     4,
+     18
+    ],
+    [
+     4,
      9
     ]
    ],
@@ -16308,7 +16371,7 @@
      28
     ],
     [
-     38,
+     35,
      28
     ],
     [
@@ -16333,8 +16396,8 @@
    }
   },
   {
-   "x": 130,
-   "y": 40,
+   "x": 170,
+   "y": 50,
    "w": 40,
    "h": 30,
    "start": [
@@ -16342,21 +16405,21 @@
     28
    ],
    "arena": [
-    37,
+    2,
     2
    ],
    "pulls": [
     [
-     31,
-     28
+     15,
+     26
     ],
     [
-     35,
-     22
+     6,
+     21
     ],
     [
-     35,
-     9
+     5,
+     8
     ]
    ],
    "zone": "Northern Tanaris",
@@ -16419,8 +16482,8 @@
    }
   },
   {
-   "x": 120,
-   "y": 70,
+   "x": 40,
+   "y": 40,
    "w": 40,
    "h": 30,
    "start": [
@@ -16428,20 +16491,24 @@
     28
    ],
    "arena": [
-    2,
-    2
+    37,
+    3
    ],
    "pulls": [
     [
-     18,
+     30,
+     27
+    ],
+    [
+     35,
      23
     ],
     [
-     1,
-     22
+     31,
+     14
     ],
     [
-     4,
+     35,
      9
     ]
    ],
@@ -16459,102 +16526,6 @@
     "Sunbleached Basilisk": 3,
     "Sandfury Scavenger": 2,
     "Sunstone Elemental": 2
-   }
-  },
-  {
-   "x": 150,
-   "y": 10,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    13
-   ],
-   "pulls": [
-    [
-     15,
-     28
-    ],
-    [
-     8,
-     28
-    ],
-    [
-     4,
-     25
-    ],
-    [
-     4,
-     18
-    ]
-   ],
-   "zone": "Northern Tanaris",
-   "table_zone": "Northern Tanaris",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Thornback Scorpid": 5,
-    "Dunecrest Raptor": 4,
-    "Carrion Vulture of Tanaris": 4,
-    "Bonefield Hyena": 3,
-    "Sunbleached Basilisk": 3,
-    "Sandfury Scavenger": 2,
-    "Sunstone Elemental": 2
-   }
-  },
-  {
-   "x": 60,
-   "y": 0,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    37,
-    6
-   ],
-   "pulls": [
-    [
-     30,
-     28
-    ],
-    [
-     34,
-     19
-    ],
-    [
-     37,
-     10
-    ]
-   ],
-   "zone": "Plague Depths",
-   "table_zone": "Undercity",
-   "table_kind": "cave",
-   "cave": "Plague Depths",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Plagued Rat": 3,
-    "Rot Worm": 3,
-    "Plagued Hound": 2,
-    "Plague Spore": 2,
-    "Plague Zombie": 3,
-    "Forsaken Traitor": 2,
-    "Forsaken Witch": 2,
-    "Infected Retainer": 2,
-    "Blighted Courtier": 2,
-    "Plague Surgeon": 2,
-    "Blight Cultist": 2,
-    "Failed Experiment": 2,
-    "Plague Abomination": 2
    }
   },
   {
@@ -16586,108 +16557,6 @@
     [
      38,
      8
-    ]
-   ],
-   "zone": "Plague Depths",
-   "table_zone": "Undercity",
-   "table_kind": "cave",
-   "cave": "Plague Depths",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Plagued Rat": 3,
-    "Rot Worm": 3,
-    "Plagued Hound": 2,
-    "Plague Spore": 2,
-    "Plague Zombie": 3,
-    "Forsaken Traitor": 2,
-    "Forsaken Witch": 2,
-    "Infected Retainer": 2,
-    "Blighted Courtier": 2,
-    "Plague Surgeon": 2,
-    "Blight Cultist": 2,
-    "Failed Experiment": 2,
-    "Plague Abomination": 2
-   }
-  },
-  {
-   "x": 170,
-   "y": 180,
-   "w": 40,
-   "h": 30,
-   "start": [
-    24,
-    26
-   ],
-   "arena": [
-    2,
-    2
-   ],
-   "pulls": [
-    [
-     20,
-     22
-    ],
-    [
-     14,
-     14
-    ],
-    [
-     5,
-     8
-    ]
-   ],
-   "zone": "Plague Depths",
-   "table_zone": "Undercity",
-   "table_kind": "cave",
-   "cave": "Plague Depths",
-   "hidden": false,
-   "dungeon": true,
-   "trash": {
-    "Plagued Rat": 3,
-    "Rot Worm": 3,
-    "Plagued Hound": 2,
-    "Plague Spore": 2,
-    "Plague Zombie": 3,
-    "Forsaken Traitor": 2,
-    "Forsaken Witch": 2,
-    "Infected Retainer": 2,
-    "Blighted Courtier": 2,
-    "Plague Surgeon": 2,
-    "Blight Cultist": 2,
-    "Failed Experiment": 2,
-    "Plague Abomination": 2
-   }
-  },
-  {
-   "x": 160,
-   "y": 120,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    5
-   ],
-   "pulls": [
-    [
-     13,
-     28
-    ],
-    [
-     5,
-     28
-    ],
-    [
-     5,
-     19
-    ],
-    [
-     4,
-     11
     ]
    ],
    "zone": "Plague Depths",
@@ -16767,7 +16636,7 @@
   },
   {
    "x": 160,
-   "y": 60,
+   "y": 120,
    "w": 40,
    "h": 30,
    "start": [
@@ -16776,24 +16645,179 @@
    ],
    "arena": [
     2,
-    15
+    5
    ],
    "pulls": [
     [
-     15,
+     13,
      28
     ],
     [
-     9,
+     5,
+     23
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "zone": "Plague Depths",
+   "table_zone": "Undercity",
+   "table_kind": "cave",
+   "cave": "Plague Depths",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Plagued Rat": 3,
+    "Rot Worm": 3,
+    "Plagued Hound": 2,
+    "Plague Spore": 2,
+    "Plague Zombie": 3,
+    "Forsaken Traitor": 2,
+    "Forsaken Witch": 2,
+    "Infected Retainer": 2,
+    "Blighted Courtier": 2,
+    "Plague Surgeon": 2,
+    "Blight Cultist": 2,
+    "Failed Experiment": 2,
+    "Plague Abomination": 2
+   }
+  },
+  {
+   "x": 40,
+   "y": 150,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    6,
+    2
+   ],
+   "pulls": [
+    [
+     19,
+     22
+    ],
+    [
+     20,
+     14
+    ],
+    [
+     16,
+     9
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "zone": "Plague Depths",
+   "table_zone": "Undercity",
+   "table_kind": "cave",
+   "cave": "Plague Depths",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Plagued Rat": 3,
+    "Rot Worm": 3,
+    "Plagued Hound": 2,
+    "Plague Spore": 2,
+    "Plague Zombie": 3,
+    "Forsaken Traitor": 2,
+    "Forsaken Witch": 2,
+    "Infected Retainer": 2,
+    "Blighted Courtier": 2,
+    "Plague Surgeon": 2,
+    "Blight Cultist": 2,
+    "Failed Experiment": 2,
+    "Plague Abomination": 2
+   }
+  },
+  {
+   "x": 160,
+   "y": 150,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    34,
+    2
+   ],
+   "pulls": [
+    [
+     18,
+     19
+    ],
+    [
+     20,
+     13
+    ],
+    [
+     24,
+     9
+    ],
+    [
+     29,
+     5
+    ]
+   ],
+   "zone": "Plague Depths",
+   "table_zone": "Undercity",
+   "table_kind": "cave",
+   "cave": "Plague Depths",
+   "hidden": false,
+   "dungeon": true,
+   "trash": {
+    "Plagued Rat": 3,
+    "Rot Worm": 3,
+    "Plagued Hound": 2,
+    "Plague Spore": 2,
+    "Plague Zombie": 3,
+    "Forsaken Traitor": 2,
+    "Forsaken Witch": 2,
+    "Infected Retainer": 2,
+    "Blighted Courtier": 2,
+    "Plague Surgeon": 2,
+    "Blight Cultist": 2,
+    "Failed Experiment": 2,
+    "Plague Abomination": 2
+   }
+  },
+  {
+   "x": 60,
+   "y": 0,
+   "w": 40,
+   "h": 30,
+   "start": [
+    20,
+    28
+   ],
+   "arena": [
+    37,
+    6
+   ],
+   "pulls": [
+    [
+     30,
      28
     ],
     [
-     4,
-     26
+     34,
+     23
     ],
     [
-     4,
-     20
+     34,
+     15
+    ],
+    [
+     37,
+     10
     ]
    ],
    "zone": "Plague Depths",
@@ -16838,7 +16862,11 @@
     ],
     [
      5,
-     22
+     27
+    ],
+    [
+     5,
+     18
     ],
     [
      5,
@@ -16868,34 +16896,34 @@
    }
   },
   {
-   "x": 80,
-   "y": 120,
+   "x": 30,
+   "y": 140,
    "w": 40,
    "h": 30,
    "start": [
-    31,
+    20,
     28
    ],
    "arena": [
-    2,
-    2
+    37,
+    9
    ],
    "pulls": [
     [
-     26,
-     21
+     30,
+     28
     ],
     [
-     21,
-     18
+     37,
+     28
     ],
     [
-     14,
-     13
+     35,
+     22
     ],
     [
-     8,
-     7
+     35,
+     14
     ]
    ],
    "zone": "Ragefire Chasm",
@@ -17019,30 +17047,34 @@
    }
   },
   {
-   "x": 130,
-   "y": 100,
+   "x": 80,
+   "y": 120,
    "w": 40,
    "h": 30,
    "start": [
-    20,
+    31,
     28
    ],
    "arena": [
-    37,
-    10
+    2,
+    2
    ],
    "pulls": [
     [
-     29,
-     28
+     26,
+     21
     ],
     [
-     30,
+     21,
      18
     ],
     [
-     35,
-     15
+     14,
+     13
+    ],
+    [
+     8,
+     7
     ]
    ],
    "zone": "Ragefire Chasm",
@@ -17068,8 +17100,8 @@
    }
   },
   {
-   "x": 30,
-   "y": 140,
+   "x": 130,
+   "y": 100,
    "w": 40,
    "h": 30,
    "start": [
@@ -17078,24 +17110,20 @@
    ],
    "arena": [
     37,
-    9
+    10
    ],
    "pulls": [
     [
+     29,
+     28
+    ],
+    [
      30,
-     28
-    ],
-    [
-     37,
-     28
+     21
     ],
     [
      35,
-     22
-    ],
-    [
-     35,
-     14
+     15
     ]
    ],
    "zone": "Ragefire Chasm",
@@ -82434,30 +82462,34 @@
    }
   },
   {
-   "x": 40,
-   "y": 90,
+   "x": 10,
+   "y": 60,
    "w": 40,
    "h": 30,
    "start": [
-    22,
+    20,
     28
    ],
    "arena": [
-    4,
+    2,
     2
    ],
    "pulls": [
     [
-     22,
-     21
+     15,
+     26
     ],
     [
-     16,
-     13
+     5,
+     26
     ],
     [
-     8,
-     7
+     4,
+     18
+    ],
+    [
+     4,
+     9
     ]
    ],
    "zone": "Western Tirisfal",
@@ -82503,6 +82535,51 @@
     [
      2,
      14
+    ]
+   ],
+   "zone": "Western Tirisfal",
+   "table_zone": "Western Tirisfal",
+   "table_kind": "open_zone",
+   "cave": null,
+   "hidden": false,
+   "dungeon": false,
+   "trash": {
+    "Mangy Duskbat": 2,
+    "Rotting Dead": 2,
+    "Wretched Zombie": 1,
+    "Bleak Worg": 1,
+    "Rattlecage Skeleton": 1
+   }
+  },
+  {
+   "x": 40,
+   "y": 90,
+   "w": 40,
+   "h": 30,
+   "start": [
+    22,
+    28
+   ],
+   "arena": [
+    4,
+    2
+   ],
+   "pulls": [
+    [
+     22,
+     21
+    ],
+    [
+     18,
+     15
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     8,
+     7
     ]
    ],
    "zone": "Western Tirisfal",
@@ -82589,51 +82666,6 @@
     [
      35,
      14
-    ]
-   ],
-   "zone": "Western Tirisfal",
-   "table_zone": "Western Tirisfal",
-   "table_kind": "open_zone",
-   "cave": null,
-   "hidden": false,
-   "dungeon": false,
-   "trash": {
-    "Mangy Duskbat": 2,
-    "Rotting Dead": 2,
-    "Wretched Zombie": 1,
-    "Bleak Worg": 1,
-    "Rattlecage Skeleton": 1
-   }
-  },
-  {
-   "x": 10,
-   "y": 60,
-   "w": 40,
-   "h": 30,
-   "start": [
-    20,
-    28
-   ],
-   "arena": [
-    2,
-    2
-   ],
-   "pulls": [
-    [
-     15,
-     26
-    ],
-    [
-     5,
-     26
-    ],
-    [
-     4,
-     18
-    ],
-    [
-     4,
-     9
     ]
    ],
    "zone": "Western Tirisfal",
