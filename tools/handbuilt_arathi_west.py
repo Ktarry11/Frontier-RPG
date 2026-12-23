@@ -9,6 +9,12 @@ available fall from 90 at level 24 to 24 at level 29) and 38-40. Arathi is three
 both of them, and the door was already built - Eastern Hillsbrad has Thoradin's Wall at (136,148), dressed,
 shut, with Ada Rook standing at the gap who has never seen the far side. This zone is what she has not seen.
 
+THE CUTTINGS (redrawn 23 Dec 2026). They've been digging the moor up for fuel since before there was an Arathor. You cut a line,
+lift the peat, lay it out to dry, move over and cut another, and when you get to the end you turn round and come back the
+other way. Four thousand years of that and the whole high moor looks like it's been combed, up one side and down the
+other, like the bones in a fish. The black ones are this century's. There's a man under one of them who's better
+preserved than most of Stromgarde.
+
 ARCHETYPE: THE ESCARPMENT. Every other Lordaeron zone is country ringed by mountains - a bowl you move
 around inside. Arathi West is a bowl cut in HALF. One rock scarp runs north-west to south-east across the
 whole map, and it divides the zone into two countries that do not look alike:
@@ -41,12 +47,14 @@ HARD CONTRACTS (world/portal_manager.py)
   (176, 84)  <-> Arathi Central          the east seam
   (44, 34)   <-> Boulder'gor             the ogre cave, this zone's one cave
 """
+import math
 import sys
 
 import numpy as np
 
 from tools import town_kit as K
 from tools import tirisfal_kit as T
+from tools.zone_shapes import Shape, Shapes, kit_zone
 from tools.tirisfal_kit import wob, lobe, water_body, rock_spurs
 
 KEY = "arathi_west"
@@ -205,6 +213,32 @@ def fields(gx, gy):
 
 def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
+
+
+S = Shapes(W, H, 105)
+#: the banks they've cut: (x, y, w, h, which way the spine leans)
+_BANKS = [(22, 18, 40, 44, 6), (68, 12, 38, 32, -4), (112, 12, 44, 28, 5), (66, 58, 34, 28, -6), (108, 58, 30, 24, 4), (16, 72, 30, 26, -3), (74, 118, 40, 34, 3), (124, 126, 36, 30, -5)]
+
+
+def _comb(x, y, w, h, lean, seed):
+    """Cuts either side of a spine, slanting into it, like a fish's bones."""
+    out, rows = [], int(w // 15) or 1
+    for r in range(rows):
+        cx = x + (r + 0.5) * w / rows
+        for k in range(int(h / 3.9)):
+            yy = y + 2 + k * 3.9 + (r % 2) * 1.6
+            sx = cx + (yy - y - h / 2) * math.tan(math.radians(lean))
+            ln = w / rows / 2 - 1.2
+            out += [S.stroke([(sx - 0.9, yy), (sx - ln, yy - ln * 0.62)], [1.9, 1.4], 0.25, smooth=False, seed=seed + k % 5), S.stroke([(sx + 0.9, yy), (sx + ln, yy - ln * 0.62)], [1.9, 1.4], 0.25, smooth=False, seed=seed + 2 + k % 5)]
+    return S.many(out)
+
+
+_ROADS = S.many([S.stroke(p, w + 3.0) for p, w in ROADS.values()])
+CUTS = S.many([_comb(*b, 3 + i) for i, b in enumerate(_BANKS)]) - _ROADS - S.many([S.ell(x, y, 9, 7, seed=2) for x, y in ((44, 34), (62, 100), (134, 108), (150, 38), (88, 142), (46, 141))])
+FRESH = CUTS & S.many([S.ell(x, y, rx, ry, 0, 3, seed=4) for x, y, rx, ry in ((38, 40, 14, 16), (92, 24, 14, 12), (132, 26, 16, 12), (84, 74, 16, 10), (96, 134, 14, 14), (140, 142, 12, 12))])
+MOOR = S.many([S.poly([(x - 2, y - 2), (x + w + 2, y - 3), (x + w + 1, y + h + 2), (x - 1, y + h + 3)], 2.6, seed=5 + i) for i, (x, y, w, h, _l) in enumerate(_BANKS)])
+kit_zone(globals(), sunk=[(CUTS, 1.1)],
+         ground=[("heather", ("feralas/ground/fe_blight_grass.png", 0.92, 0.75, (1.06, 0.90, 1.10)), MOOR, 1.05, 5.0), ("oldcut", ("cold_lands/ground/cl_sphagnum.png", 0.92), CUTS, 2.4, 0.4), ("peat", ("cold_lands/ground/cl_peat_water.png", 0.72), FRESH, 3.6, 0.4)])
 
 
 # ---- subzones (x, y, w, h) -------------------------------------------------------------------------------
