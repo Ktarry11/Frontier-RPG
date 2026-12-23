@@ -6,9 +6,15 @@ to be secrets"). Nothing here says how to find it: the door is placed by tools/b
 
 BUILT LIKE A SKY MAP (world/underwater_effects, the abyss's look), one table over the deep. Its way out is its one
 portal at (55, 87); arriving puts you two tiles north of it. Content: tools/build_hidden_content.py.
+
+THE HOOK (redrawn 23 Dec 2026). What you'd tell a friend: it's a fish hook, ninety paces of it, lying where it was dropped. It's the one that pulled an island up out of the sea, and what guards
+it is what it was baited with.
 """
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, dress_module
 from tools import ashenvale_engine as E
 from tools.handbuilt_worldtree_lenswatch import _poly, _seg_dist, _wob
 from world import underwater_effects as UW
@@ -43,12 +49,18 @@ def land_field(gx, gy):
     return out
 
 
+S = Shapes(W, H, 612)
+LAND = S.many([S.ell(82, 14, 17, 10.5, 0, 0.7, seed=1), S.stroke([(82, 14), (85, 36), (82, 58), (68, 76), (48, 80), (29, 71), (21, 54), (23, 36)], [19, 18, 20, 22, 21, 18, 15, 5], 0.8, seed=2),
+               S.poly([(24, 30), (15, 46), (30, 48), (42, 53), (33, 40)], 0.5, smooth=False, seed=3), S.stroke([(26, 68), (12, 67), (-4, 66)], [13, 9, 8], 0.5, seed=4), S.stroke([(55, 95), (55, 78)], [10, 13], 0.5, seed=5)])
+LASHING = S.many([S.stroke([(72, y), (97, y - 2)], 1.1, 0.1, smooth=False, seed=3 + i) for i, y in enumerate((21, 24, 27, 30))]) & LAND.grow(-0.5)
+
+
 def sea(gx, gy):
     """The drop: the blue round the table and down its holes. Extent > 0 is a fall into the deep."""
     gx = np.asarray(gx, float)
     gy = np.asarray(gy, float)
     edge = np.maximum.reduce([2.0 - gx, gx - (W - 3.0), 2.0 - gy, gy - (H - 1.0)])
-    return np.maximum(land_field(gx, gy), edge * 3.0)
+    return np.maximum(-LAND(gx, gy), edge * 3.0)
 
 
 ISLETS = []
@@ -114,6 +126,10 @@ def open_the_drop(L):
     z.sea_drop = {(int(x), int(y)) for y, x in zip(*np.nonzero(drop_mask(L)))}
 
 
+SPEC.rock = SPEC.chasm = None
+dress_module(globals(), SPEC, sunk=[(LASHING, -0.6)], ground=[("lash", ("azshara/ground/az_wet_marble.png", 0.95, 0.6), LASHING, 3.8, 0.2, True)])
+
+
 def build_layout():
     AL = E.make_layout_class(SPEC, NAME, 'A deep shelf where the taniwha guards the way down, and the Ponaturi come out of their dark houses at night.', "Eastern Kingdoms - The Eastern Sea", {}, ARRIVALS,
                              NPC_POSITIONS)
@@ -136,15 +152,15 @@ def dress(L):
         return L.prop(n, x, y, h, path_dir=d, **kw)
 
     P(SEA, 'ab_glow_anemones', 20, 70, 4)
-    P(SEA, 'ab_dark_lightpost', 24, 16, 5)
-    P(SEA, 'ab_dark_lightpost', 40, 20, 5)
-    P(SEA, 'ab_bones_helmet', 16, 30, 4)
+    P(SEA, 'ab_dark_lightpost', 78, 20, 5)
+    P(SEA, 'ab_dark_lightpost', 90, 46, 5)
+    P(SEA, 'ab_bones_helmet', 40, 84, 4)
     P(SEA, 'ab_glass_sponge', 80, 18, 5)
     P(SEA, 'ab_sea_pen', 94, 28, 5)
     P(SEA, 'ab_tube_worms', 84, 64, 4)
-    P(SEA, 'ab_glow_fan', 60, 30, 4)
+    P(SEA, 'ab_glow_fan', 84, 38, 4)
     P(SEA, 'ab_whispering_crack', 76, 78, 4)
-    P(SEA, 'ab_deep_clam', 40, 64, 3)
+    P(SEA, 'ab_deep_clam', 66, 78, 3)
 
 
 def register_baked(zone):
