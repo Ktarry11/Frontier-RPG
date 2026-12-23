@@ -78,10 +78,6 @@ the Searing Gorge, Winterspring and Desolace.
 | The Bonded Vaults | They've confiscated a whole cottage, and a windmill, and there's a number on both of them |
 | The Specimen Vaults | Eight of the cases were opened from the inside, and the ninth was opened from the outside |
 | The Undercroft | There's a blackboard at every station with a number on it, and it's one less every time |
-
-## After every batch
-`tools/build_recruit_quests.py` and `tools/build_unmapped_clips.py`, because recruits' scenes and the Unmapped's stretches are placed on
-these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in the push check).
 | The Frostfire Grotto | It's a bath-house, each bath's hotter than the last, and somebody's still sat in the fifth one |
 | The Ice Thistle Caves | There's a merchant's cart in the middle that she had dragged in so the young ones could practise |
 | The Winterfall Deeps | There's a line of cups from both dens to the old shaman's pot, and he's filled every one for whoever's next |
@@ -203,6 +199,10 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Weeping Ice | It's an eye, and it's crying. There's somebody frozen in the middle of it with a lantern, and the lantern's lit |
 | The Drowning Floor | Twelve pillars in a ring, one for every month, and a rowing boat tied up in the middle of a dry floor on a very long rope |
 | The Frostward Descent | A snowflake at the top of it and a cut stone at the bottom. The Cartographer's scratched the map of it on the floor, and his goes on further than the cave does |
+
+## After every batch
+`tools/build_recruit_quests.py` and `tools/build_unmapped_clips.py`, because recruits' scenes and the Unmapped's stretches are placed on
+these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in the push check).
 
 ## Next
 Nothing. Every dungeon and cave in the game has been looked at and every weak one's been rebuilt (23 Dec 2026). The last twenty-two are in

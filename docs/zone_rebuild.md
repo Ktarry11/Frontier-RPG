@@ -119,4 +119,4 @@ The bar is in `docs/place_standard.md`, "Zones, subzones and towns".
 
 ## Next
 Nothing. Every open zone, Orgrimmar, and every town, subzone and sea map that was plain has been round (23 Dec 2026). A new place is drawn to
-`docs/place_standard.md` from the start. After this come the smaller caves in `docs/cave_rebuild.md`.
+`docs/place_standard.md` from the start.
