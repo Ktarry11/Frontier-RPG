@@ -1,37 +1,31 @@
 """
-Hand-built Winterspring West (200x180), levels 55-57: the way in from the Timbermaw Tunnel and Moonglade, Lake
-Kel'Theril, Starfall Village and the Frostfire Hot Springs (docs/winterspring_brief.md).
+Hand-built Winterspring West (200x180), levels 55-57 (docs/winterspring_brief.md). Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 4 Dec 2026: four zones round one huge Everlook. You come in here from the Timbermaw Tunnel; Everlook's west gate
-is on the east edge; and the east side of this map has a way north into Winterspring North and a way south into
-Winterspring South (the ring). The Earth that came through is the Yukon and Alaska, land only: boreal spruce on deep
-snow, braided creeks, kettle ponds, muskeg, and the old bones the permafrost gives up. It keeps WoW's shape: the
-Timbermaw's post at the tunnel's mouth in the south-west, Lake Kel'Theril and its highborne ruins in the middle,
-Starfall in the north-west, the hot springs to the south.
+THERE'S A CITY UNDER THE ICE. Lake Kel'Theril used to be Kel'Theril, and when the lake's frozen, which is always, you can stand in the middle
+of it and look down at the streets. You can make out the avenues, and the roofs, and the big round hall in the middle. Some of the windows have
+got a light in them. The ice is thick enough to walk on, and most people go round.
+
+Kyle, 4 Dec 2026: four zones round one huge Everlook. You come in here from the Timbermaw Tunnel; Everlook's west gate is on the east edge; and
+the east side has a way north into Winterspring North and a way south into Winterspring South (the ring). The Earth that came through is the
+Yukon and Alaska, land only.
 
     The Tunnel Mouth ...... south-west (20,177): out of the Timbermaw Tunnel, the switchback down into the snow
     Timbermaw Post ........ (34,150): the Hold's foothold here, a lodge, a den and a fire
     Moonglade Pass ........ west edge (2,40): the old pass over from Moonglade, open again
     Starfall Village ...... north-west (60,44): a small night elf camp round a moonwell (quest givers, no town)
-    Lake Kel'Theril ....... the middle (92,94): a frozen lake, the highborne ruins along its north shore
+    Lake Kel'Theril ....... the middle (91,97): the ice, and the ruins that stick out of it along the north shore
     Winterfall Hollow ..... north-east (132,60): the first Winterfall camp gone bad, fel in the snow
-    Frostfire Hot Springs . south (130,146): steaming pools in the snow, and the grotto under them (the West cave)
+    Frostfire Hot Springs . south (130,146): pools down the hillside in steps, and the grotto under them
     The Everlook Road ..... east, out to Everlook's west gate (197,92)
     The North and South ways  the east side: up to Winterspring North (176,2), down to Winterspring South (176,177)
 
-THE ART is what the game already has (Kyle: "Use what we have before adding more art"; docs/winterspring_art_audit.md):
-the ground paints from cold_lands and aspen (WINTERSPRING_SHEET in tools/bake_ashenvale.py), the props are the Long
-Winter's snow set (plaguelands_secrets), the aspen conifers and creek props, the Timbermaw buildings, Felwood's
-highborne ruins and Moonglade's and Feathermoon's night elf kit.
-
-HARD CONTRACTS (world/portal_manager.py)
-  portals  Timbermaw Tunnel (20,177) <-> its Winterspring door (146,8); Moonglade (2,40) <-> its north-east pass;
-           Everlook (197,92), Winterspring North (176,2), Winterspring South (176,177) and the Frostfire Grotto
-           (130,152) <-> their own doors as each map goes in
+HARD CONTRACTS (world/portal_manager.py): Timbermaw Tunnel (20,177), Moonglade (2,40), Everlook (197,92), Winterspring North (176,2),
+Winterspring South (176,177), the Frostfire Grotto (130,152). The spots roads, quests, people and doors are pinned to haven't moved.
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/winterspring/baked_west"
@@ -52,95 +46,65 @@ PORTALS = {(20, 177): "Timbermaw Tunnel", (2, 40): "Moonglade", (197, 92): "Ever
 ARRIVALS = [(20, 174), (5, 40), (194, 92), (176, 5), (176, 174), (130, 155)]
 START = (34, 156)     # Timbermaw Post: everything must be reachable from here
 
-# ------------------------------------------------------------------ the plan
+LUSH = 0.0
+PAVED_PATCHES = [(92, 64, 10, 4), (60, 44, 5, 4)]
+BURNED_PATCHES = [(34, 150, 4, 3), (148, 70, 5, 4)]
+CORRUPT_PATCHES = [(134, 60, 11, 8), (110, 46, 5, 6)]
+BLUEBELL_PATCHES = [(70, 76, 8, 5), (150, 110, 7, 5), (40, 130, 6, 5), (120, 50, 6, 4)]
+
 ROADS = {
     # up out of the tunnel to the Timbermaw's post
     "tunnel":    ([(20, 178), (20, 168), (24, 160), (32, 154)], 3.0),
-    # the main road: the post, the lake's south shore, out east to Everlook
-    "main":      ([(32, 154), (46, 144), (60, 134), (76, 124), (96, 120), (116, 116), (136, 108), (156, 100),
-                   (174, 94), (197, 92)], 3.4),
+    # the main road: the post, round the south of the ice, out east to Everlook
+    "main":      ([(32, 154), (46, 146), (62, 138), (80, 134), (100, 132), (120, 126), (138, 114), (156, 101), (174, 94), (197, 92)], 3.4),
     # the old pass from Moonglade down to Starfall
     "moonglade": ([(1, 40), (14, 42), (30, 44), (48, 44), (60, 44)], 2.8),
     # Starfall south along the lake's west shore, to join the main road
-    "westshore": ([(60, 48), (54, 66), (50, 84), (48, 104), (50, 122), (56, 136)], 2.6),
+    "westshore": ([(60, 48), (52, 64), (46, 82), (44, 102), (48, 122), (58, 138)], 2.6),
     # Starfall east to the ruins on the north shore
-    "ruins":     ([(60, 44), (74, 52), (88, 60), (100, 64)], 2.4),
+    "ruins":     ([(60, 44), (74, 50), (86, 56), (94, 63), (95, 70)], 2.4),
     # the north way, up the east side to Winterspring North
-    "north":     ([(174, 94), (176, 76), (176, 56), (176, 34), (176, 14), (176, 1)], 3.0),
+    "north":     ([(174, 94), (176, 76), (172, 56), (176, 34), (176, 14), (176, 1)], 3.0),
     # the south way, down the east side to Winterspring South
-    "south":     ([(174, 94), (172, 114), (172, 134), (174, 154), (176, 178)], 3.0),
+    "south":     ([(174, 94), (170, 114), (174, 134), (172, 154), (176, 178)], 3.0),
     # off the north way west to Winterfall Hollow
-    "hollow":    ([(176, 66), (160, 64), (144, 62), (134, 60)], 2.4),
+    "hollow":    ([(174, 64), (160, 64), (144, 62), (134, 60)], 2.4),
     # off the main road down to the hot springs
-    "springs":   ([(116, 116), (122, 128), (128, 140), (130, 150)], 2.4),
+    "springs":   ([(124, 124), (120, 134), (124, 144), (130, 154)], 2.4),
     # an old track south off the main road toward the ridge, that stops at a lone stone
-    "spur":      ([(76, 124), (78, 136), (82, 146), (84, 150)], 1.8),
+    "spur":      ([(84, 134), (82, 142), (84, 150)], 1.8),
 }
-
-RIVERS = [   # the braided creek off the north hills into Lake Kel'Theril
-    ([(112, 0), (110, 18), (106, 36), (102, 54), (98, 68), (94, 76)], 2.8, 1.1),
-]
-FORDS = [(101, 63, 6)]
-
-LAKES = {"kel": [(92, 94, 30, 17, 0.1, 0.4), (70, 100, 12, 10, 0, 1.3)],
-         "kettle": [(150, 132, 7, 5, 0, 0.6), (40, 112, 5, 4, 0, 1.9), (160, 40, 6, 4, 0, 2.4)]}
-DEEP_SHRINK = {"kel": 3.6, "kettle": 2.4}
-
-# ---- rock: the hills round the edge, the crag the springs steam out of, the knuckles above the lake
-MESAS = [
-    (12, 120, 10, 22, 0), (8, 76, 8, 14, 0), (26, 12, 18, 9, 0), (70, 10, 14, 7, 0),     # the west and north hills
-    (140, 18, 12, 9, 0), (196, 40, 6, 14, 0), (194, 150, 7, 16, 0),                     # the north-east, the east
-    (106, 168, 18, 9, 0), (60, 172, 14, 7, 0), (150, 172, 12, 7, 0),                    # the south ridge
-    (142, 150, 8, 6, 0),                                                               # the springs' crag
-    (122, 86, 6, 5, 0), (40, 24, 5, 5, 0), (154, 80, 5, 4, 0),
-]
-RIDGES = [
-    ([(16, 170), (12, 160), (16, 150)], 2.4),     # the tunnel mouth's west wall
-]
-
-# ---- the boreal forest: black spruce too thick to walk through (cx, cy, rx, ry, rot, phase)
-WOODS = [
-    (30, 86, 10, 16, 0, 1.0), (84, 30, 14, 10, 0, 2.0), (150, 128, 10, 8, 0, 0.6), (128, 30, 10, 9, 0, 2.3),
-    (186, 118, 8, 12, 0, 1.1), (100, 146, 10, 7, 0, 0.2), (20, 56, 8, 8, 0, 2.6), (156, 44, 6, 7, 0, 1.7),
-    (66, 158, 9, 6, 0, 0.9), (130, 84, 6, 6, 0, 2.2), (186, 64, 6, 10, 0, 1.3), (44, 168, 6, 5, 0, 0.5),
-]
-BELTS = []
-#: a hidden way in (tools/handbuilt_skull_zones.EXTRA_DOORS): kept clear of trees, with its cover in front
+S = Shapes(W, H, seed=55)
+LAKE = S.poly([(58, 86), (68, 76), (82, 72), (96, 71), (110, 74), (122, 82), (128, 94), (127, 108), (117, 119), (102, 126), (84, 127), (68, 121), (57, 110), (53, 97)],
+              rough=1.6, seed=1)
+LINES = (S.cracked(S.scatter(48, 64, 136, 134, 17, seed=2, jitter=0.45), 0.42, wander=0.5, seed=3) & LAKE.grow(-0.6))
+CREEK = S.stroke([(116, -8), (112, 14), (116, 32), (108, 48), (106, 62), (104, 74)], (5, 5, 6, 5, 6, 8), rough=0.7, seed=4)
+RIVERS, WOODS, BELTS = [], [], []
+FORDS = [(100, 65, 6)]
+#: the springs come out hot at the top and go down the hill in basins, each a bit cooler than the last
+BASINS = [(143, 131, 5.2, 3.2, -14), (137, 136, 5.6, 3.2, -10), (143, 141, 4.4, 2.6, 8), (135.5, 143, 4.6, 2.6, -6), (141, 148, 5.2, 2.8, 4), (150, 137, 4.0, 2.6, 10), (148, 146, 4.2, 2.6, -8)]
+SPRINGS = S.many([S.ell(x, y, a, b, r, 0.5, seed=5 + i) for i, (x, y, a, b, r) in enumerate(BASINS)])
+LAKES = {"kettle": [(160, 40, 6, 4, 0, 2.4), (28, 116, 5, 4, 0, 1.9)]}
+DEEP_SHRINK = {"kettle": 2.4}
+HILLS = S.many([S.poly([(-20, -20), (104, -20), (102, 4), (88, 10), (70, 8), (54, 18), (38, 16), (24, 30), (-20, 34)], 2.4, seed=13), S.poly([(-20, 47), (8, 48), (22, 58), (20, 76), (28, 92), (18, 108), (22, 126), (14, 146), (8, 160), (-20, 164)], 2.4, seed=14),
+                S.poly([(122, -20), (170, -20), (168, 8), (156, 22), (142, 16), (130, 24), (122, 10)], 2.4, seed=15), S.poly([(182, -20), (220, -20), (220, 86), (196, 85), (186, 74), (190, 52), (182, 34), (186, 14)], 2.2, seed=16),
+                S.poly([(220, 99), (220, 200), (184, 200), (184, 172), (190, 150), (183, 130), (190, 112), (197, 100)], 2.2, seed=17), S.poly([(30, 200), (32, 176), (52, 166), (70, 172), (78, 162), (92, 162), (104, 170), (120, 164), (140, 168), (158, 162), (168, 172), (168, 200)], 2.2, seed=18),
+                S.poly([(147, 124), (156, 126), (160, 138), (156, 150), (146, 154), (138, 153), (146, 150), (154, 141), (153, 131)], 0.9, seed=19), S.ell(152, 82, 7, 5, 10, 1.4, seed=20), S.ell(74, 60, 5, 4, 0, 1.1, seed=21)])
+CLEARINGS = [(34, 152, 13, 10), (60, 44, 14, 10), (92, 64, 18, 7), (132, 60, 13, 10), (130, 145, 12, 9), (190, 92, 9, 7), (8, 40, 7, 6)]
 HIDDEN_DOOR = (84, 156)
-
-CLEARINGS = [   # carved back out of the forest
-    (34, 152, 12, 9),           # Timbermaw Post
-    (20, 170, 6, 6),            # the tunnel mouth
-    (60, 44, 12, 9),            # Starfall Village
-    (8, 40, 7, 5),              # the Moonglade pass
-    (92, 64, 16, 7),            # the ruins on the north shore
-    (134, 60, 12, 9),           # Winterfall Hollow
-    (130, 144, 12, 10),         # the hot springs
-    (186, 92, 10, 8),           # before Everlook's gate
-    (176, 10, 7, 8),            # the north way out
-    (176, 170, 7, 8),           # the south way out
-    (HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
-]
-#: frost moss and ice heather where the snow's blown thin
-BLUEBELL_PATCHES = [(70, 76, 8, 5), (150, 110, 7, 5), (40, 130, 6, 5), (120, 50, 6, 4)]
-#: the Winterfall's fel, soaked into the snow round their camp and down the creek
-CORRUPT_PATCHES = [(134, 60, 11, 8), (110, 46, 5, 6)]
-#: char and old ash: the Timbermaw's fire pit and the burned line of spruce near the hollow
-BURNED_PATCHES = [(34, 150, 4, 3), (148, 70, 5, 4)]
-#: the highborne flags under the snow on the north shore, and Starfall's ring
-PAVED_PATCHES = [(92, 64, 10, 4), (60, 44, 5, 4)]
-LUSH = 0.0
-
-GAPS = [
-    ("ell", 20, 177, 6, 6), ("ell", 2, 40, 6, 5), ("ell", 197, 92, 7, 6), ("ell", 176, 2, 6, 6),
-    ("ell", 176, 177, 6, 6), ("ell", 130, 150, 6, 5), ("ell", 34, 152, 9, 7), ("ell", 60, 44, 9, 7),
-    ("ell", 134, 60, 9, 7), ("ell", 92, 64, 10, 5),
-]
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 7, "east": 6, "south": 7, "west": 6}, gaps=GAPS, fords=FORDS,
-              thicket=None)
+GAPS = [("ell", 20, 177, 6, 6), ("ell", 2, 40, 6, 6), ("ell", 197, 92, 7, 6), ("ell", 176, 2, 6, 6), ("ell", 176, 177, 6, 6), ("ell", 130, 153, 5, 4), ("ell", 34, 152, 13, 9),
+        ("ell", 60, 44, 13, 9), ("ell", 132, 60, 12, 9), ("ell", 32, 68, 5, 5), ("ell", 39, 91, 6, 5), ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5)]
+SPRUCE = S.many([S.poly([(26, 58), (40, 54), (44, 66), (38, 76), (28, 74)], 1.8, seed=22), S.poly([(30, 96), (38, 98), (38, 112), (32, 112)], 1.4, seed=23), S.poly([(136, 78), (146, 72), (152, 92), (142, 100), (136, 92)], 1.8, seed=24),
+                 S.poly([(148, 30), (160, 28), (164, 52), (152, 54)], 1.8, seed=25), S.poly([(60, 146), (74, 142), (76, 158), (60, 160)], 1.6, seed=26), S.poly([(98, 142), (112, 138), (114, 156), (100, 158)], 1.6, seed=27),
+                 S.poly([(76, 16), (96, 18), (98, 36), (82, 40), (74, 30)], 1.8, seed=28), S.poly([(154, 110), (164, 108), (164, 126), (156, 122)], 1.4, seed=29)])
+SPEC = ZoneSpec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, fords=FORDS, clearings=CLEARINGS, gaps=GAPS, rock=HILLS - LAKE.grow(2), water=CREEK - LAKE, wood=SPRUCE - LAKE.grow(2))
+dress_module(globals(), SPEC, sunk=[(LAKE, 1.4), (SPRINGS, 0.9)], decals=[("winterspring/decals/ws_drowned_city.png", 54, 72, 74, 54, 0.0)],
+             ground=[("snow", ("cold_lands/ground/cl_snow_wind.png", 1.22, 0.85), S.rect(-20, -20, 220, 200), 0.93), ("drift", ("cold_lands/ground/cl_snow_trampled.png", 1.14, 0.85), S.rect(-20, -20, 220, 200), 0.80), ("ice", ("cold_lands/ground/cl_river_ice.png", 0.86), LAKE, 2.4, 0.8), ("line", ("cold_lands/ground/cl_snow_wind.png", 1.05), LINES, 3.2, 0.15),
+                     ("shore", "cold_lands/ground/cl_snow_wind.png", LAKE.grow(3) - LAKE, 1.6, 2.0),
+                     ("pool", ("stonetalon/materials/st_crater_shallow.png", 1.25), SPRINGS, 2.8, 0.4), ("rime", ("shimmering_flats/materials/sf_salt_white.png", 1.0), SPRINGS.grow(1.1) - SPRINGS, 2.4, 0.4),
+                     ("warm", "cold_lands/ground/cl_snow_steppe.png", SPRINGS.grow(6), 1.0, 5.0)],
+             floor=[("under", ("cold_lands/ground/cl_snow_wind.png", 0.86, 0.9), SPRUCE)],
+             glows=[(LAKE.grow(-4), (110, 200, 255), 8.0, 0.08), (SPRINGS, (150, 240, 240), 5.0, 0.14)])
 
 
 def plaza_field(P, wp):
@@ -153,8 +117,6 @@ def satyr_field(P, wp):
     return np.maximum.reduce([P.blob(34, 152, 9, 6, 0.6, wp), P.blob(134, 60, 8, 6, 0.6, wp),
                               P.blob(130, 144, 8, 6, 0.6, wp)])
 
-
-#: the people out in the zone (Everlook gives most of the quests; tools/build_winterspring_people.py)
 NPC_POSITIONS = {
     "ws_tm_ruuk":        (38, 148),     # Ruuk Frostpaw, the Timbermaw's post-keeper
     "ws_tm_ghala":       (28, 156),     # Ghala, the post's shaman
@@ -216,6 +178,8 @@ def build_layout():
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
     open_ground(L)
+    ys, xs = np.mgrid[0:H, 0:W]
+    L.free_mask &= (LAKE + SPRINGS.grow(1))(xs + 0.5, ys + 0.5) < -1.5                    # nothing grows there
     E.scatter_trees(L, TREES, seed=6101, spacing=5.4, grove_keep=0.6)
     sprinkle(L)
     E.seal_unreachable(L, START)
