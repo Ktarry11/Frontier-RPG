@@ -5,6 +5,11 @@ Kyle, 23 Dec 2026: "then we need 100/10 peak raid design bro! No half ass boring
 **Status: a design for Kyle to read. Nothing here is built.** Mulgore is the place he said to talk through first ("Do
 not just assume, we will talk....especially with this"), so building starts when he's happy with it.
 
+**Second version, the same day.** The first one built whole fights out of a trick. Kyle: "Some of the fallen bluff
+abilities feel a bit off. Like the healing killing, or healing to damage etc. A small section, sure. But not a whole
+fight etc. Gimmicks are fun in small phases. Like a phase where we must do x or y, not a whole fight like that." Every
+boss below is now a proper fight first, with its trick kept to a short phase.
+
 ## What's already settled (Kyle's calls, not up for redesign)
 
 - Fourteen bosses for a party of five: Hunter Rise 3, Spirit Rise 3, Elder Rise 3, Central 5. Cairne is last, and only
@@ -18,15 +23,18 @@ not just assume, we will talk....especially with this"), so building starts when
 
 ## The bar
 
-Every fight has to pass four tests.
+**The fight comes first.** You play your class. The tank tanks, the healer heals, the damage does damage, and the boss
+hits hard enough, in enough different ways, that doing it well is the challenge.
 
-1. **You'd tell a friend about it in one sentence.** The sentence is written under each boss below.
-2. **Nobody else in the game does it.** No fight here is an older one with bigger numbers.
-3. **It changes partway through.** The second half asks something the first half didn't.
-4. **It asks something of all five.** The healer and the tank get their own moments, not only the damage.
+**The gimmick is a phase.** Each boss has one short stretch, two to four turns, once or twice in the fight, where you
+have to do one particular thing. It's warned, it's clear, and then the fight goes on. All of a boss's gimmick turns
+together are about a quarter of the fight at most.
 
-And three rules from the audits: the answer is never something you'd have done anyway, missing it hurts the party and
-not one person, and every class can take part whatever school it uses.
+**Nobody's job gets taken off them.** A phase can ask you for something extra. It can't leave a healer unable to heal or
+a class unable to play for more than a turn or two.
+
+And from the audits: the answer isn't something you'd have done anyway, missing it hurts the party and not one person,
+and every class can take part whatever school it uses.
 
 ## The shape of the raid
 
@@ -35,7 +43,8 @@ top. Kill it and three bridges open, one to each rise, and you can take them in 
 stair to **the High Rise** opens: the Totem, the Butcher and the Mother of Hooks. After them there's one door left.
 
 **The order you choose matters.** The eclipse feeds whatever is still standing. The rise you leave until last is
-**Darkened**: its three bosses each keep one extra trick, and each drops one more item for it. Every week you decide
+**Darkened**: its three bosses hit harder and use their phase once more (Neyani's still only happens once), and each
+drops one more item for it. Every week you decide
 which three you want to fight at their worst, and the extra loot is the same whichever you pick, so nobody is punished
 for choosing.
 
@@ -55,18 +64,12 @@ for choosing.
 ## 1. The Lift-Warden
 *A dead kodo with the great elevator's cage grown into its back.*
 
-**Tell a friend: "It picks two of you up and you fight on two floors at once."**
-
-- **Going Up.** It scoops two of the party into the cage and rears. Those two are upstairs now. They can only reach
-  what's up there, which is the old passengers and the three chains holding the cage. The other three are downstairs
-  with the kodo. Nobody can heal between floors.
-- **You get a say in who goes.** It takes whoever is nearest the cage, and the bar shows the two names a turn ahead. One
-  person can use their turn to ring the lift bell, and it takes them instead.
-- **Break a chain** and the cage tips and drops everyone back down. Take too long and it reaches the top, and the fall
-  does the damage.
-- **Halfway:** the cage tears loose. It swings on its last chain over the whole party every third turn, and now you want
-  somebody up there to hold it still.
-- **The tank's moment:** two floors, one tank. Somebody else is going to have to take a hit.
+- **The fight.** A big, honest opener. Gore is the tank hit, warned a turn ahead. Stampede runs through the front row.
+  The dead in the cage throw hooks at the back row, and every hook left in somebody bleeds until it's cleansed or healed
+  through.
+- **The phase: Going Up** (at two thirds and at one third, three turns each). It scoops two of you into the cage. Up
+  there you break the chain before it reaches the top. The other three hold the kodo. Then everyone's back down.
+- **The end.** The cage is torn loose and swings over the whole party every third turn.
 
 ---
 
@@ -75,45 +78,34 @@ for choosing.
 ## 2. The Hungering Pack
 *Wolves, kodo and plainstriders grown into one animal.*
 
-**Tell a friend: "You choose which of its heads to leave till last, and that's the fight you get."**
-
-- **Five heads, one body.** The Wolf bites the weakest, the Kodo tramples the front row, the Strider pecks the back row,
-  the Lion goes for the healer's throat and the Hyena eats what falls. Each one has its own turn on the timeline.
-- **Kill a head and its attack is gone for good.** But the ones left share its turns, so every head you take makes the
-  others quicker.
-- **At one head** the Pack goes still, and then the body itself wakes up, wearing whichever head you left. Leave the
-  Strider and you get a nasty race. Leave the Lion and your healer had better be ready.
-- Five different last phases, and you pick yours with the order you kill in.
-- **Darkened:** the second-to-last head doesn't stay dead.
+- **The fight.** Three heads worth fearing, each with its own turn: the Wolf goes for whoever's weakest, the Kodo
+  tramples the front row, the Lion pounces on the back row and bleeds them. Blood Frenzy builds the longer it goes.
+- **The phase: The Kill** (at half, three turns). It drags somebody down and starts to feed. Everyone hits the head
+  that's holding them until it lets go.
+- **The end.** The head you hit most is dead. The other two share its turns, so the last quarter is quicker, and it's a
+  little different depending on which one you took.
 
 ## 3. Skorrag the Tanner
 *A thin demon in a coat of other people's hides.*
 
-**Tell a friend: "He steals your tank's skin and wears it."**
-
-- **Measured For It.** He sizes someone up a turn ahead, then takes their hide. He puts it on, and he gets what made
-  them good. In the tank's he shrugs off most of what you throw at him. In the healer's he mends himself every turn. In a
-  fighter's he hits like one. Whoever he robbed goes without it until you get it back.
-- **He's vain.** He wants the best coat in the room, and that's whoever was shielded or guarded last. So put a shield on
-  the one whose hide you'd like him to wear. That's the whole fight, and it's yours to work out.
-- **Halfway** he stops choosing and wears two.
-- **Darkened:** he keeps the last one he took.
+- **The fight.** Fast and nasty. Flensing Knife stacks a wound on the tank that takes armour off with every cut, so
+  somebody has to help. He throws tanning acid down a row, and hangs a hook on the healer that has to come off.
+- **The phase: Measured For It** (twice, three turns each). He takes one person's hide and wears it, and he's much
+  harder to hurt while he does. Tear it off him. He goes for whoever had the last shield or guard on them, so a sharp
+  group can choose who.
+- **The end.** He stops being careful. The knives come out in both hands and the wounds stack twice as fast.
 
 ## 4. Nahari, the Huntress Who Rises *(the token: legs)*
 *She's been killed a hundred times and she's sick of it.*
 
-**Tell a friend: "Everybody has to kill her once. Even the healer."**
-
-- **She has five lives, and none of them is long.** She goes down fast. Two turns later she gets up.
-- **She remembers who killed her.** Whoever landed the last blow can barely scratch her from then on, and she hunts
-  them through her next life.
-- **So all five of you have to take one.** Kill her twice with the same person and she learns the whole party, and it's
-  close to over. The careful group plans it: who's strong enough to be hunted next, and how to leave her on a sliver so
-  the healer can finish her.
-- **Each life is a different hunter.** First the bow, then snares, then her hounds, then a knife, and last she doesn't
-  bother with weapons.
-- **On the fifth** she thanks whoever does it.
-- **Darkened:** a sixth life, and anybody can take it, if there's anybody left she doesn't know.
+- **The fight.** A duel with a hunter. Aimed shots, warned, at one person at a time. Snares that hold somebody for a turn
+  unless they're freed. Two hounds that have to be picked up by the tank before they reach the healer. She marks one of
+  you, and everything she does hurts them more until the mark moves.
+- **She gets up.** Twice in the fight she dies. Two turns later she's back at part health with something new: first the
+  hounds, then the knife.
+- **The phase: Remembers You** (each time she gets up, three turns). She hunts whoever landed the killing blow, and
+  only them. Keep that person alive and she loses the scent. So it's worth thinking about who finishes her.
+- **The end.** The third time she stays down, and she thanks whoever did it.
 
 ---
 
@@ -122,44 +114,35 @@ for choosing.
 ## 5. Oroken, the Strung Shaman
 *Hung in the air on chains from four totems.*
 
-**Tell a friend: "My healer did the most damage, by healing the boss."**
-
-- **The World Turned Over.** Every so often the totems tip and everything means its opposite, for three turns, with two
-  turns' warning. **Healing hurts. Harm heals.** For everybody.
-- So the healer turns on Oroken and heals him to death, and the damage has to be aimed at your own friends to keep them
-  standing. Regrowth left on somebody when it turns is poison. Bleeds left on Oroken are doing him good.
-- **The careful group sets the table:** clear the heals off yourselves before it turns, and be ready the moment it turns
-  back.
-- **Halfway** two of the four totems fall and it stops being regular. You get one turn's warning.
-- **Darkened:** it only turns over for one of the two rows, so you're playing both rules at once.
+- **The fight.** A shaman gone wrong, and the raid's caster fight. Chain lightning that jumps along a row. A Healing Rain
+  on himself that has to be interrupted. A shock on the tank. One of the four totems wakes at a time and changes what he
+  leans on: fire burns, water slows, earth hits like a truck, air speeds him up. Kill the totem and it stops.
+- **The phase: The World Turned Over** (once, at half, two turns). The totems tip, and for two turns **healing him hurts
+  him.** That's all it does. Your own heals still work on your friends, and your damage still works on him. It's a burst
+  window with the healer invited: one big heal thrown at the boss, or two, and then it's back to normal.
+- **The end.** The last two totems wake together.
 
 ## 6. The Vision-Drinker
 *It drank the Pools of Vision, and it hasn't stopped seeing.*
 
-**Tell a friend: "It tells you what you're about to do, and you have to do something else."**
-
-- **It's Already Seen This.** It looks at three of you and says what each will do next: attack, cast, heal, or guard. It
-  picks what that person has done the most, so it's usually right.
-- **Do what it saw** and it's waiting for you, and the whole party pays for it. **Do anything else** and the vision
-  breaks, one of its eyes bursts, and it takes more damage for the rest of the fight.
-- The rotation you've had since level 40 is the thing that kills you here.
-- **Halfway** it stops telling you what it saw for one of the three. You only know that it's looking.
-- **Darkened:** it sees all five.
+- **The fight.** Gross and heavy. Gaze sweeps a row, warned, and stuns whoever isn't braced for it. Eyes drop off it and
+  float round the party, each one casting until it's popped. It drinks from somebody's mana or strength, and that has to
+  be dispelled.
+- **The phase: It's Already Seen This** (twice, one round each). It says what each of you is about to do. Do something
+  else for that one turn. Everyone who does breaks an eye and it takes more damage for a while. Everyone who doesn't
+  feeds a blast on the party. One turn of thinking, and you're back to playing.
+- **The end.** Every eye opens at once and the Gaze comes every other turn.
 
 ## 7. The Mourning Mother *(the token: feet)*
 *She's crying. She has a great many arms, and she only wants to hold you.*
 
-**Tell a friend: "She pulls you inside her cloak and you're in there alone."**
-
-- **Hands.** They come out of the cloak and take hold of people. You can't pull a hand off yourself. Somebody else has to
-  spend a turn on you, and there are always more hands than turns.
-- One hand slows you. Two and you can't cast. **Three and you go inside.**
-- **Inside the cloak** it's only you, in the dark, with the dead she's kept. Everyone else is still outside fighting. You
-  have three turns to put down what's in there with you, and whatever your class is, that's what you've got.
-- Win and you come out carrying something of hers, and she's weaker for it. Lose and she keeps you until she's dead.
-- So there's a choice in it. A careful group sends in the one who can handle it, on purpose, when it suits them.
-- **At a quarter** she stops weeping, and every hand comes out at once.
-- **Darkened:** she takes two at a time, separately.
+- **The fight.** The raid's healing fight. Her weeping hurts everyone a little, every turn, and it grows. She slams with
+  the big arms, and the tank has to be ready. Hands come up out of the ground and hold people, and a hand is something
+  you can kill. The dead she's kept come out of her cloak in pairs.
+- **The phase: Come Here** (twice, three turns each). She pulls one person inside the cloak. In there it's one enemy, on
+  your own, built so any class can beat it, healers and tanks included. Win and she's hurt by it. The four outside keep
+  going a man down.
+- **The end.** She stops weeping, and every hand comes out at once.
 
 ---
 
@@ -168,50 +151,37 @@ for choosing.
 ## 8. The Choir of Elders
 *Four old druids in one robe.*
 
-**Tell a friend: "One of the four heads is still on your side, and you have to work out which."**
-
-- **They sing in turn,** four notes, one a turn, and you can see the song coming. If all four are sung in a row the rise
-  sings with them, and that hits everyone.
-- **Break any one note** and the song starts over. But whoever you silenced comes in louder next time, so you can't lean
-  on the same head.
-- **One of them is still himself.** His note mends you. Break it and you've lost the only friend up here. It's a
-  different head every time you pull, and you find out by listening.
-- **Halfway** the other three notice him. Now you're keeping him alive as well.
-- **Darkened:** the song is five notes, and the fifth is all four together.
+- **The fight.** Four heads and four kinds of trouble: one throws moonfire, one roots people, one mends the rest, one
+  claws the tank. It's about interrupts and what's worth one. Letting the mender through is slow death. Letting the
+  roots through is a quick one.
+- **The phase: The Old Song** (at two thirds and one third, four turns). They sing together, one note a turn. Break any
+  one note before the fourth and it falls apart. If the fourth sounds, it hits like a wall.
+- **The end.** One of the four remembers himself. For the last quarter he's mending you and not them.
 
 ## 9. The Ancestor-Engine
 *A wheel with the tauren dead bound to its spokes.*
 
-**Tell a friend: "It's a wheel of fortune, and you can cheat."**
-
-- **Eight spokes, and you can see all of them.** The wheel turns one notch each round, and whatever is at the bottom
-  happens: Burn, Drown, Bleed, Crush, Feed the Wheel, Sleep, Turn Back (the whole turn order runs in reverse), and
-  **Rest**.
-- **Anyone can spend their turn to push it one more notch.** So you're always working out where it lands three rounds
-  from now, and whose turn you can spare.
-- **Land on Rest** and one of the ancestors gets free, and fights beside you until the end.
-- **Halfway** it starts turning two notches at a time.
-- **Darkened:** it turns the other way whenever it likes, and tells you one turn before.
+- **The fight.** The big machine fight. It crushes whoever's in front, throws loose chains down the back row, and lets
+  bound ancestors off the wheel to fight you. Put an ancestor down quickly and gently and it goes free. Leave it and the
+  wheel takes it back and gets stronger.
+- **The phase: The Wheel** (twice, three turns each). It spins and slows, and you can see what it's about to stop on.
+  Anyone can spend their turn to push it one more notch. Three of the spokes are bad, one is very bad, and one gives the
+  whole party its breath back.
+- **The end.** A spoke snaps, and it hits harder and wilder.
 
 ## 10. Neyani Gloomwalker, the Unbloomed
 *Roots, bone and a tauren girl.*
 
-**Tell a friend: "She holds up two of your party and tells you to pick one."**
-
-- **Choose.** Three times in the fight she lifts two of you off the ground and asks which one you want back. You choose,
-  on the screen, by name. The other goes into the roots.
-- **What she keeps, she uses.** The one you gave up is grown into her, and their best ability is hers until you've torn
-  a fifth of her health away and pulled them out. So it's a real decision each time. Can you do without your healer
-  more than you can stand her having one?
-- **She never offers the same person twice after you've given them up.** By the third time you're choosing between the
-  two you've been avoiding.
-- **Don't answer** and she takes both.
-- **Buds** open on her as she goes. Everything in you says to kill them. Leave one alone for three turns and it flowers,
-  and she's calmer for it.
+- **The fight.** A druid's fight, sad and dangerous. Roots spread across a row and have to be burned back. Thorns grow in
+  the tank and burst if they're left. Buds open on her and heal her unless they're cut. She lashes out whenever the
+  healing on your side gets big.
+- **The phase: Choose** (once, at half). She lifts two of you off the ground and asks which one you want back. You pick,
+  by name, on the screen. The other is held in the roots for three turns while the rest of you tear them free. It
+  happens one time, and people will remember it.
+- **The end.** She blooms, briefly, and it's the hardest she hits all fight.
 - She never says why she does this, and neither does anyone else. A player who reaches Exalted with the Unbroken Horn
   finds out, and then remembers this fight. **Nothing in the raid says more than that**, because the Horn's story is
   held behind its reputation.
-- **Darkened:** she gives you one turn to decide.
 
 ---
 
@@ -220,45 +190,34 @@ for choosing.
 ## 11. The Totem of Mouths
 *A totem pole of tauren faces, and all of them are awake.*
 
-**Tell a friend: "It shouts your own spells back at you, so you spend three turns feeding it rubbish."**
-
-- **Four mouths, top to bottom.** Every ability any of you uses goes into the next one, and you can see what's in there.
-  When the fourth is full it says them all back, in order, at you, and harder.
-- Feed it your four best hits and that's what comes back. Feed it a shout, a taunt, a buff and a poke, and it shouts,
-  taunts, buffs itself and pokes you.
-- Give it a heal and it heals itself.
-- **Halfway** the pole cracks and there are two sets of mouths, and it won't tell you which one your next ability goes
-  into until you've picked it.
-- **The best group plays it like music:** burst while three mouths are full of nonsense, and make the fourth count for
-  nothing.
+- **The fight.** Loud. Each mouth has a scream of its own: one frightens, one silences, one hurts everybody, one calls
+  the risen in. They take turns, and you can see whose turn is next, so it's about saving the right answer for the right
+  mouth. Its arms grab at the front row all the while.
+- **The phase: Say It Again** (twice, three turns each). The mouths go quiet and listen, and then they shout back the
+  last things you did. So for those three turns you use small things, or shields, or you hold your best hit. Then you
+  let go with everything.
+- **The end.** Two mouths scream at a time.
 
 ## 12. Vorghast, the Butcher of the Bluff
 *An apron, a cleaver the size of a door, and a rack on his back.*
 
-**Tell a friend: "He cut a piece off me, hung it up, and ate it."**
-
-- **The Cut.** Each time he lands a cleave, a tenth of that person's health comes off for good and goes on his rack with
-  their name on it. *Kyle's Cut.*
-- **It's yours if you can get it.** Every cut on the rack can be hit. Break it down and its owner gets it back.
-- **He gets hungry.** Every few turns he eats one, his choice. That one's gone until the fight is over, and he's bigger.
-- There's no trick to him past that. He's the fight where it's loud, everything costs you, and you're always one turn
-  behind on two things.
-- **At a third** he puts the cleaver down and starts eating with both hands.
+- **The fight.** The raid's straight-up brawl, with no clever part. Cleave through the front row. A meat-hook that drags
+  somebody out of the back. Bleeds that never quite stop. He gets angrier the longer you take. Gear, cooldowns and
+  nerve.
+- **The phase: The Rack** (twice, three turns each). He cuts a piece off somebody, hangs it up with their name on it, and
+  they're missing some of their health until they get it back. *Kyle's Cut.* Smash the rack before he eats it and it's
+  returned. If he eats it, he heals, and it comes back after the fight.
+- **The end.** He puts the cleaver down and uses his hands.
 
 ## 13. Ixaveth, Mother of Hooks
 *She never raises her voice.*
 
-**Tell a friend: "Everything you do hurts whoever you're chained to."**
-
-- **She runs a chain through all five of you** in a loop, and you can see who's on either side. When you act, the next
-  person along is hurt for it. The bigger the thing you did, the more it pulls.
-- **It carries kindness too.** Heal somebody and a share goes down the chain.
-- So every turn is a question about somebody else. Can they take it if I do this? The careful group acts in the right
-  order, lets the hurt ones rest, and puts the strong ones next to whoever has to swing hardest.
-- **She changes the order** every few turns, and tells you.
-- **At two thirds** she adds herself to the loop. Now somebody's turns are hurting her, and everyone wants to be the one
-  next to her.
-- **At a third** she drops the chain, one end in each hand, and pulls.
+- **The fight.** Cold, precise, and the hardest before the last. Hooks go into people and have to come out. She swaps
+  somebody in the front row with somebody in the back. A slow, warned execution on the tank, and a lash for whoever did
+  the most since she last looked. Her handmaids mend her and have to die first.
+- **The phase: The Chain** (twice, three turns each). She runs a chain through two pairs of you. While it's on, what
+  hurts one hurts the other. Break it, or get both of them through it alive.
+- **The end.** She takes a chain in each hand and pulls, and the whole party moves with it every other turn.
 
 ---
 
@@ -267,24 +226,24 @@ for choosing.
 ## 14. Cairne Bloodhoof, Unmade *(the token: head)*
 *He held on for three years.*
 
-**Tell a friend: "He tells you how to kill him. Then something else starts talking in his voice."**
+The longest fight in the game, in four parts. Each one plays like a boss of its own.
 
-**First: Cairne, Chained.** He's fighting you because he can't stop, and he hates it. **He warns you.** "Left, brave.
-Get your shield up." Everything he calls is true, and everything he does would kill you if he didn't. It's the fairest
-fight in the raid, with the best tank blows in it. He asks you to be quick.
+**Cairne, Chained.** He's fighting you because he can't stop, and he hates it. The old chieftain's own moves: the
+runespear, War Stomp, a cleave across the front. They're the heaviest honest hits in the raid. **He calls them out before
+they land.** "Get your shield up, brave." It's the warning bar, in his voice.
 
-**At three quarters: he splits.** Now there are two voices, and **one of them lies.** Both call out the next blow. They
-disagree. Cairne calls you *brave*, the way he has since the start. The other one has worked out that he does that, and
-it's learning. You have to listen to how he speaks and not only what he says.
+**At three quarters: Splitting.** A second set of arms and a second voice. Double strikes, shadow on everyone, and the
+first of the light going. Twice in this part both voices call out the next blow and they disagree. One's him. He's the
+one who calls you *brave*. Listen to the right one, brace the right person, and carry on.
 
-**At half: Two of Him.** They come apart, and **Cairne is on your side.** He stands in your front row, with a health bar
-your healer has to look after, and he hits the thing wearing his body harder than any of you can. It wants him back. If
-he falls, it has all of him, and you fight the last part without him. If he's still standing at the end of it, he walks
-back into it himself, because that's the only way to finish this, and he leaves you something when he does.
+**At half: Two of Him.** They come apart, and **Cairne is on your side.** He stands in your front row and hits the thing
+wearing his body harder than any of you can. Your healer has one more to look after. If he's still standing at the end
+of it you go into the last part stronger. If he falls, it's harder. He walks back into it himself, because that's the
+only way to finish this.
 
-**At a quarter: Unmade.** The eclipse opens in his chest. The light goes a little more each turn, and there's no
-waiting it out. The rises answer it in the order you broke them: the wheel turns, the world tips over, somebody's hands
-come out of the dark. One turn each, all things you've already learned to beat.
+**At a quarter: Unmade.** The eclipse opens in his chest. The light goes a little more each turn and there's no waiting
+it out. Everything you've got. Three times, the rises answer it: one turn of the wheel, one hand out of the dark, one
+note of the song.
 
 **The last of it.** With almost nothing left he gets hold of the sun and stops it, for one round. Nothing in the fight
 moves but you. All five of you get a turn, and he says one word.
@@ -295,25 +254,25 @@ Then it's quiet. You take what you came for, and you walk back to the stair, and
 
 # What it needs built
 
-Six new pieces of combat. Each one is used by at least one fight here, and all of them are there for later raids.
+Most of every fight runs on what the game already has. The phases need five new pieces, and they're there for later
+raids too.
 
 | Piece | Used by |
 |---|---|
-| **Two places at once**: a split party, each half reaching only its own side | Lift-Warden, Mourning Mother, Cairne |
-| **A turn spent on the room**: ring the bell, push the wheel, pull a hand off, break a cut down | Lift-Warden, Mourning Mother, Ancestor-Engine, Butcher |
-| **The world turned over**: healing and harm swapped, with who you can target changing to match | Oroken |
-| **Choices in the middle of a fight** | Neyani |
-| **What's coming, drawn on screen**: heads, mouths, notes, spokes and the chain loop, all read at a glance | Pack, Choir, Engine, Totem, Ixaveth |
+| **Two places at once**, for a few turns | Lift-Warden, Mourning Mother |
+| **A turn spent on the room**: push the wheel, smash the rack | Ancestor-Engine, Butcher |
+| **One choice in the middle of a fight** | Neyani |
+| **What's coming, drawn on screen**: whose mouth is next, where the wheel stops, how far along the song is | Choir, Engine, Totem |
 | **A boss who fights for you** | Cairne |
 
-Every one of them needs the practice party in the sims to know how to play it, or the numbers mean nothing. Targets are
-the other raids': a heroic-geared party that plays it properly beats the first bosses, the High Rise wants some raid
-gear, and a party that ignores what a fight is asking loses.
+The practice party in the sims has to learn every phase, or the numbers mean nothing. Targets are the other raids': a
+heroic-geared party that plays it properly beats the first bosses, the High Rise wants some raid gear, and a party that
+ignores its phases loses.
 
 **Art:** the bosses are done. It needs ground and props for the rises, about a dozen kinds of trash, and a painted
 backdrop for each map. We have a lot of Mulgore already, so the ask would be small.
 
-**Order:** the six pieces first, tested on their own. Then the Landing and the Hunter Rise, playable end to end. Then
+**Order:** the five pieces first, tested on their own. Then the Landing and the Hunter Rise, playable end to end. Then
 Spirit, Elder, the High Rise, and Cairne on his own at the end with all the time he needs. Loot (168 boss items and 14
 trash epics) is written rise by rise as they go in.
 
