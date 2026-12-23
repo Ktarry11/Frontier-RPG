@@ -1,28 +1,27 @@
 """
 Hand-built Burning Steppes: the West Steppes (200x170), levels 54-57 (claude/badlands_gorge_steppes_brief.md).
+Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-The burning half. The grass is still gold in the north-west, round the Nine Banners' main camp, and the burn line runs
-across the map from north-east to south-west: everything south and east of it is black. Past the line, the Blackrock
-orcs have their warcamp, and the steppe's old dead lie in the kurgans, the burial mounds that came through with the
-grass, and something has woken them.
+THE FIRE'S HALFWAY ACROSS. A line of burning grass runs right through the map from corner to corner. On one side it's gold and there are
+tents and horses. On the other side it's black, and what the fire's uncovered is the herders' dead: nine great round barrows, ringed with
+ditches and with long curved arms of stone laid out in front of them, the way they're laid on the real steppe. Three of the nine are open.
 
     The Ridge Road ........ north-east (150,14): down from Flame Crest's south gate                      54-55
     The Banners' Camp ..... north-west (52,40): the Nine Banners' main camp, Aigerim's tents             54-55
     The Golden Edge ....... the north: the grass that hasn't burned yet                                  54-55
-    The Burn Line ......... the middle diagonal: fire moving through the grass                          55-56
-    The Kurgan Field ...... west (30,112): the burial mounds and their stone guardians, and the
-                            barrow under them (this map's cave) at (22,124)                             55-57
+    The Burn Line ......... corner to corner through (122,79), with gaps where it's burned itself out     55-56
+    The Kurgan Field ...... west (30,112): the oldest barrows, still in the gold, and the one you can get
+                            into (22,124)                                                                55-57
     The Black Grass ....... south (100,146): burned to the root                                          56-57
     The Blackrock Warcamp . south-east (164,124): the Blackrock orcs' camp below the mountain            56-57
 
-HARD CONTRACTS (world/portal_manager.py)
-  (150, 2)    <-> Flame Crest         its south gate
-  (198, 60)   <-> The Scorch          the road under the mountain
-  (22, 124)   <-> The Kurgan          the cave
+HARD CONTRACTS (world/portal_manager.py): (150,2) Flame Crest, (198,60) the Scorch, (22,124) the Kurgan, (100,164) the Black Ordu.
+The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/burning_steppes/baked_west"
@@ -41,73 +40,62 @@ PORTALS = {(150, 2): "Flame Crest", (198, 60): "The Scorch", (22, 124): "The Kur
 ARRIVALS = [(150, 5), (195, 60), (25, 124), (100, 160)]
 START = (150, 8)
 
-# ------------------------------------------------------------------ the plan
+LUSH = 0.0
+PAVED_PATCHES = [(164, 120, 8, 5)]
+BURNED_PATCHES = [(140, 76, 10, 6), (112, 96, 12, 6), (84, 120, 10, 6), (56, 136, 8, 5), (166, 60, 8, 5)]
+CORRUPT_PATCHES = [(160, 120, 30, 24), (110, 140, 30, 20), (150, 84, 20, 14), (60, 150, 18, 12)]
+BLUEBELL_PATCHES = [(30, 30, 10, 6), (110, 26, 12, 6)]
+BELTS = []
+WOODS = []
+
 ROADS = {
     # down from Flame Crest, west along the golden edge to the Banners' camp
-    "ridge":    ([(150, 1), (146, 18), (130, 30), (104, 38), (76, 40), (56, 40)], 3.2),
+    "ridge":    ([(150, 1), (148, 16), (134, 28), (104, 36), (76, 41), (56, 40)], 3.2),
     # south-east across the burn line to the warcamp, and east to the Scorch
-    "warpath":  ([(130, 30), (140, 52), (150, 64), (176, 62), (199, 60)], 3.0),
-    "warcamp":  ([(150, 64), (156, 90), (164, 116)], 2.6),
+    "warpath":  ([(134, 28), (140, 50), (152, 64), (176, 62), (199, 60)], 3.0),
+    "warcamp":  ([(152, 64), (158, 90), (165, 116)], 2.6),
     # south-west from the camp to the kurgans
-    "kurgan":   ([(56, 40), (44, 66), (34, 92), (26, 118)], 2.6),
+    "kurgan":   ([(56, 40), (46, 64), (40, 88), (32, 108), (27, 120)], 2.6),
     # across the black grass, the old herding track
-    "track":    ([(34, 92), (64, 116), (100, 140), (132, 140)], 2.4),
+    "track":    ([(40, 88), (62, 112), (84, 130), (104, 140), (132, 142)], 2.4),
     # down off the track into the burned hollow, to the Tenth Banner's ordu (9 Dec 2026)
-    "ordu":     ([(100, 140), (98, 152), (100, 162)], 2.2),
+    "ordu":     ([(104, 140), (99, 152), (100, 162)], 2.2),
 }
-
-#: a slow river along the north, and a salt lake in the black grass
-RIVERS = [([(1, 22), (24, 24), (40, 16), (70, 18), (96, 10), (118, 1)], 2.8, 0.6)]
-FORDS = [(70, 18, 4.0)]
-LAKES = {"salt": [(108, 112, 8, 5, 0.1, 0.4), (60, 150, 6, 4, 0.3, 1.4)]}
-DEEP_SHRINK = {"salt": 2.2}
-
-#: kopjes, and the warcamp's rock behind it
-MESAS = [
-    (20, 40, 7, 6, 0), (96, 64, 6, 5, 20), (180, 100, 10, 12, 0), (186, 146, 9, 10, 0), (130, 96, 6, 5, 0),
-    (74, 124, 5, 4, 0), (12, 150, 6, 8, 0), (168, 30, 6, 5, 0), (120, 158, 8, 5, 0), (46, 102, 4, 4, 0),
-]
-RIDGES = [
-    ([(150, 140), (172, 150), (190, 136)], 3.0),          # the warcamp's back wall
-    ([(80, 86), (92, 96), (100, 92)], 2.4),
-]
-WOODS = []
-BELTS = []
-CLEARINGS = [(52, 40, 14, 9), (164, 120, 14, 9), (30, 116, 12, 8)]
-#: wildflowers on the golden edge
-BLUEBELL_PATCHES = [(30, 30, 10, 6), (110, 26, 12, 6)]
-#: THE BURN: everything south-east of the line, in overlapping scars so the edge is ragged
-CORRUPT_PATCHES = [(160, 120, 30, 24), (110, 140, 30, 20), (150, 84, 20, 14), (60, 150, 18, 12)]
-#: the line itself, still burning
-BURNED_PATCHES = [(140, 76, 10, 6), (112, 96, 12, 6), (84, 120, 10, 6), (56, 136, 8, 5), (166, 60, 8, 5)]
-#: the warcamp's trodden ground
-PAVED_PATCHES = [(164, 120, 8, 5)]
-LUSH = 0.0
-
+S = Shapes(W, H, seed=54)
+LINE = [(214, 22), (192, 30), (172, 28), (156, 40), (142, 52), (128, 72), (112, 80), (96, 88), (82, 100), (70, 106), (58, 122), (46, 138), (28, 146), (-14, 160)]
+BLACK = S.poly([(230, 10), *LINE, (-24, 200), (230, 200)], rough=2.4, seed=1)
+FIRE = (S.stroke(LINE, (3, 3, 3, 3, 3.4, 3.4, 3, 3, 3.4, 3, 3, 3, 3, 3), rough=1.8, seed=2) - S.many([
+    S.ell(140, 52, 7, 5), S.ell(122, 78, 7, 5), S.ell(60, 116, 7, 6), S.ell(88, 94, 5, 4), S.ell(180, 30, 6, 5), S.ell(38, 142, 6, 5)]))
+#: the nine: (x, y, how big, which way its arms point, open)
+KURGANS = [(18, 98, 6.5, 0, False), (40, 116, 6.0, 0, False), (46, 100, 5.0, 0, False), (20, 124, 0, 0, True), (76, 124, 8, 0, False), (100, 124, 7, 0, True),
+           (122, 96, 6.5, 0, True), (132, 124, 7.5, 0, False), (68, 148, 7, 0, False)]
+MOUNDS = [S.ell(x, y, r, r * 0.86, 0, 0.5, seed=10 + i) for i, (x, y, r, _a, _o) in enumerate(KURGANS) if r]
+CAPS = S.many([S.ell(x, y - 0.5, r * 0.58, r * 0.46, 0, 0.4, seed=30 + i) for i, (x, y, r, _a, o) in enumerate(KURGANS) if r and not o])
+PITS = S.many([S.ell(x, y, r * 0.50, r * 0.40, 0, 0.4, seed=40 + i) for i, (x, y, r, _a, o) in enumerate(KURGANS) if r and o])
+DITCHES = S.many([S.ring(x, y, r + 2.2, 1.7, 0.2, seed=50 + i, squash=0.88) for i, (x, y, r, _a, _o) in enumerate(KURGANS) if r])
+ARMS = S.many([S.stroke([(x - 2 * s, y + s * 0), (x + r + 9, y + s * (r + 3)), (x + r + 19, y + s * (r * 0.7 + 1))], (1.6, 1.5, 1.8), rough=0.2, seed=60 + i)
+               for i, (x, y, r, s) in enumerate([(76, 124, 8, 1), (76, 124, 8, -1), (132, 124, 7.5, 1), (132, 124, 7.5, -1), (68, 148, 7, 1), (68, 148, 7, -1),
+                                                 (122, 96, 6.5, 1), (122, 96, 6.5, -1), (18, 98, 6.5, 1), (100, 124, 7, -1)])])
+RIVERS = [([(-4, 26), (18, 22), (34, 12), (58, 14), (80, 20), (98, 14), (112, -6)], 3.0, 0.7)]
+FORDS = [(58, 15, 5.0), (90, 18, 5.0)]
+LAKES = {"salt": [(148, 104, 7, 4, 0.1, 0.4), (40, 160, 8, 4, 0.3, 1.4)]}
+DEEP_SHRINK = {"salt": 2.0}
+RIM = S.outside(S.poly([(-20, -20), (112, -20), (124, 6), (138, 8), (139, -20), (162, -20), (164, 10), (182, 12), (196, 22), (192, 44), (220, 50), (220, 72), (192, 76),
+                        (196, 100), (190, 126), (196, 146), (180, 156), (156, 160), (136, 154), (118, 160), (112, 176), (88, 176), (84, 162), (66, 166), (46, 172),
+                        (20, 166), (8, 150), (12, 134), (4, 116), (8, 96), (3, 72), (9, 52), (-20, 44)], rough=2.4, seed=70))
+CRAGS = S.many([S.ell(184, 142, 9, 7, 0, 1.4, seed=71), S.ell(186, 92, 6, 9, 0, 1.4, seed=72), S.ell(148, 142, 6, 5, 0, 1.2, seed=73), S.ell(86, 58, 6, 4, 10, 1.2, seed=74),
+                S.ell(20, 62, 7, 6, 0, 1.4, seed=75), S.ell(112, 54, 5, 4, 0, 1.1, seed=76), S.ell(172, 44, 5, 4, 0, 1.0, seed=77)])
+CLEARINGS = [(52, 38, 14, 10), (30, 112, 14, 11), (164, 124, 14, 10)]
 HIDDEN_DOOR = (8, 8)
-GAPS = [
-    ("ell", 150, 2, 6, 5), ("ell", 198, 60, 6, 5), ("ell", 22, 126, 5, 4),
-    ("ell", 100, 162, 7, 5),
-    ("ell", 52, 40, 12, 8), ("ell", 164, 120, 12, 8), ("ell", 30, 116, 10, 7),
-    ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
-]
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 5, "east": 5, "south": 5, "west": 5}, gaps=GAPS, fords=FORDS,
-              thicket=None)
-
-
-#: inside the burn nothing green shows through
-BURN_SUPPRESS = 0.85
-DARK_SUPPRESS = 0.6
-BURN_LINE = 150.0      # x * 0.85 + y = BURN_LINE: the line from north-east to south-west
-
-
-def burned_field(P, wp):
-    """Everything south-east of the burn line is black, with a ragged edge where the fire is still walking."""
-    d = P.gx * 0.85 + P.gy - BURN_LINE + 7.0 * np.sin(P.gx / 9.0) + 5.0 * np.cos(P.gy / 7.0)
-    return np.clip((d + 4.0) / 14.0, 0.0, 1.0)
+GAPS = [("ell", 150, 2, 6, 6), ("ell", 198, 60, 6, 6), ("ell", 24, 124, 5, 4), ("ell", 100, 162, 6, 6), ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5)]
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, clearings=CLEARINGS, gaps=GAPS, fords=FORDS, rock=RIM + CRAGS + CAPS, chasm=PITS)
+dress_module(globals(), SPEC, sunk=[(m, -1.5) for m in MOUNDS] + [(DITCHES, 1.0)], chasm_d=3.0, dark=0.9, deep_col=(10, 8, 8), rock_h=1.6,
+             ground=[("burnt", ("aspen/materials/asp_char_ground.png", 0.92), BLACK, 1.5, 2.0),
+                     ("ashy", "aspen/materials/asp_ash_patch.png", S.ell(108, 132, 48, 26, 0, 6, seed=80) & BLACK, 0.8, 9.0),
+                     ("turf", ("aspen/materials/asp_turf_grazed.png", 0.92), S.many(MOUNDS), 1.5, 1.0),
+                     ("ditch", ("aspen/materials/asp_dry_dirt.png", 0.70), DITCHES, 1.7, 0.5),
+                     ("arm", ("aspen/materials/asp_granite.png", 1.18), ARMS - S.many(MOUNDS), 2.0, 0.4)],
+             glows=[(FIRE, (255, 130, 40), 5.5, 0.66), (PITS.grow(-0.4), (90, 190, 220), 3.0, 0.16)])
 
 
 def plaza_field(P, wp):
@@ -121,6 +109,7 @@ def satyr_field(P, wp):
 
 
 #: the people out in the west: the Nine Banners' leader and their quartermaster are at their main camp
+
 NPC_POSITIONS = {
     "ws_aigerim": (48, 36),            # Aigerim, who leads the Nine Banners
     "ws_banners_quartermaster": (60, 44),   # the Nine Banners' quartermaster
@@ -172,6 +161,7 @@ def build_layout():
     E.place_portals(L, PORTALS, ARRIVALS, CAVES)
     E.seal_unreachable(L, START)
     dress(L)
+    burn(L)
     E.build_free_mask(L, NPC_POSITIONS.values())
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
@@ -208,7 +198,7 @@ def sprinkle(L):
         if not L.free_mask[y, x]:
             continue
         r = rnd.random()
-        burnt = x * 0.85 + y > BURN_LINE + 4
+        burnt = bool(BLACK(np.array([x + 0.5]), np.array([y + 0.5]))[0] > 2)
         if burnt:
             if n["stump"] < 10 and r < 0.05:
                 n["stump"] += bool(L.prop("asp_stump_burned", x, y, 2, path_dir=AS, solid=False, nudge=0))
@@ -264,8 +254,8 @@ def dress(L):
     N("nb_cart", 26, 52, 4, solid="core")
     N("nb_ovoo", 38, 52, 5, solid="core")
     # ---- the kurgans: burial mounds and their stone guardians
-    L.prop("mu_rr_standing_stone", 36, 110, 5, path_dir=MUL, solid="core")
-    L.prop("mu_rr_standing_stone", 24, 104, 5, path_dir=MUL, solid="core")
+    L.prop("mu_rr_standing_stone", 33, 104, 5, path_dir=MUL, solid="core")
+    L.prop("mu_rr_standing_stone", 26, 108, 5, path_dir=MUL, solid="core")
     L.prop("mu_rr_standing_stone", 40, 122, 4, path_dir=MUL, solid="core")
     D("dw_graves", 14, 116, 4, solid="core")
     # ---- the burn line: charred snags, ash
@@ -281,6 +271,17 @@ def dress(L):
     D("dw_bone_heap", 180, 108, 3, solid="core")
     # ---- the road under the mountain: a cairn
     S("sn_cairn", 186, 58, 3, solid="core")
+
+
+def burn(L):
+    """The flames, along the fire's own line, wherever it hasn't burned itself out."""
+    from tools.terrain_painter import Painter
+    pts, k = Painter.spline(LINE), 0
+    for i in range(0, len(pts), 11):
+        x, y = float(pts[i][0]), float(pts[i][1])
+        if 3 < x < W - 3 and 6 < y < H - 2 and FIRE(np.array([x]), np.array([y]))[0] > 0.2 and SPEC.road_dist(np.array([x]), np.array([y]))[0] < -2.5:
+            L.deco("bs_grass_fire_" + "abc"[k % 3], int(x), int(y) + 1, 3 + k % 2, path_dir="assets/tiles/burning_steppes/props/")
+            k += 1
 
 
 def register_baked(zone):
