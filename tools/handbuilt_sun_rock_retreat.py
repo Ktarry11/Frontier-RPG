@@ -24,10 +24,16 @@ falls away as ROCK (EDGE), not woods. Every building is the tauren set.
 HARD CONTRACTS (world/portal_manager.py)
   portal   (3,46) -> Stonetalon East (144,93);  arrival (5,46)
   NPC ids  sr_*, ct_sun_rock, pt_sun_rock_*, written by tools/sync_sun_rock_npcs.py from NPC_POSITIONS
+
+THE SUN (redrawn 23 Dec 2026). What you'd tell a friend: there's a sun painted on the mountain, eighty paces across, in yellow earth they carried up on
+their backs from Mulgore. It's the only thing they brought. The rays go right out to the rock on every side, and wherever the real one's got to,
+somebody's sitting on that ray having their dinner.
 """
+import math
 import sys
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "sun_rock_retreat"
 NAME = "Sun Rock Retreat"
@@ -63,6 +69,12 @@ DECKS = []
 CLEARING_GRASS = False
 DECK_PAINT = False
 GRADE = (1.0, 1.05)
+
+# ---- the sun, in yellow earth
+S = Shapes(W, H, 408)
+_at = lambda r, a: (50 + r * 1.18 * math.cos(math.radians(a)), 44 + r * math.sin(math.radians(a)))             # noqa: E731
+SUN = S.ell(50, 44, 9.6, 8.2, 0, 0.3, seed=1)
+RAYS = S.many([S.poly([_at(10.6, a - (8 if i % 2 else 10)), _at(24 if i % 2 else 37, a + (2 if i % 2 else -2)), _at(10.6, a + (8 if i % 2 else 10))], 0.3, seed=2 + i % 6) for i, a in enumerate(range(0, 360, 24))])
 
 NPC_POSITIONS = {
     # the hold's own
@@ -140,6 +152,8 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[(SUN, -0.3)],
+         ground=[("sunpaint", ("shimmering_flats/materials/sf_alkali_yellow.png", 1.05, 1.1), SUN + RAYS, 3.0, 0.9)])
 
 #: the districts, where the townsfolk live (Kyle, 22 Nov 2026: "ensure ALL towns are actually populated"; names made up to
 #: fit, "a lot of these are homebrew so make up names fitting the lore"). (key, x, y, w, h, display name)
