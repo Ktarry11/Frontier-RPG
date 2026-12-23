@@ -6,9 +6,14 @@ to be secrets"). Nothing here says how to find it: the door is placed by tools/b
 
 BUILT LIKE A SKY MAP (world/underwater_effects, the shallows's look), one table over the deep. Its way out is its one
 portal at (55, 87); arriving puts you two tiles north of it. Content: tools/build_hidden_content.py.
+
+THE BRANCH (redrawn 23 Dec 2026). What you'd tell a friend: it's all one coral. A hundred paces from the root to the tips, white as a bone, and you walk up it like a squirrel.
 """
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, dress_module
 from tools import ashenvale_engine as E
 from tools.handbuilt_worldtree_lenswatch import _poly, _seg_dist, _wob
 from world import underwater_effects as UW
@@ -43,12 +48,18 @@ def land_field(gx, gy):
     return out
 
 
+S = Shapes(W, H, 598)
+LAND = S.many([S.stroke(p, w, 1.3, seed=1 + i) for i, (p, w) in enumerate([([(55, 95), (55, 80), (55, 64)], [12, 15, 19]), ([(55, 66), (32, 52), (17, 34), (12, 8)], [18, 16, 14, 9]), ([(32, 52), (37, 30), (36, 6)], [14, 12, 8]), ([(17, 36), (6, 44)], [11, 7]),
+    ([(55, 66), (59, 44), (57, 24), (58, 6)], [18, 16, 13, 9]), ([(59, 44), (75, 28), (80, 8)], [14, 13, 9]), ([(55, 66), (80, 62), (96, 44), (103, 20)], [18, 18, 14, 9]), ([(80, 63), (103, 72)], [15, 9]), ([(94, 46), (90, 28)], [11, 7])])])
+TIPS = S.many([S.ell(x, y, 5, 5, 0, 0.6, seed=3) for x, y in ((12, 9), (36, 8), (58, 8), (80, 10), (103, 21), (101, 71), (7, 43))]) & LAND
+
+
 def sea(gx, gy):
     """The drop: the blue round the table and down its holes. Extent > 0 is a fall into the deep."""
     gx = np.asarray(gx, float)
     gy = np.asarray(gy, float)
     edge = np.maximum.reduce([2.0 - gx, gx - (W - 3.0), 2.0 - gy, gy - (H - 1.0)])
-    return np.maximum(land_field(gx, gy), edge * 3.0)
+    return np.maximum(-LAND(gx, gy), edge * 3.0)
 
 
 ISLETS = []
@@ -114,6 +125,10 @@ def open_the_drop(L):
     z.sea_drop = {(int(x), int(y)) for y, x in zip(*np.nonzero(drop_mask(L)))}
 
 
+SPEC.rock = SPEC.chasm = None
+dress_module(globals(), SPEC, sunk=[], ground=[("tip", ("azshara/ground/az_wet_marble.png", 1.25, 0.4), TIPS, 1.8, 2.5)])
+
+
 def build_layout():
     AL = E.make_layout_class(SPEC, NAME, 'A reef that died white: the bleached table of a coral garden nobody tends, out past the Outer Reef where the Moha-Moha grazes the dead coral and the Abaia keeps its pool.', "Eastern Kingdoms - The Eastern Sea", {}, ARRIVALS,
                              NPC_POSITIONS)
@@ -138,14 +153,14 @@ def dress(L):
     P(SEA, 'sea_table_coral', 86, 62, 5)
     P(SEA, 'sea_anemone_bed', 90, 70, 3)
     P(SEA, 'pw_dive_buoy', 80, 70, 3)
-    P(SEA, 'dc_bleached_cluster', 24, 22, 5)
+    P(SEA, 'dc_bleached_cluster', 20, 32, 5)
     P(SEA, 'dc_bleached_cluster', 40, 62, 5)
     P(SEA, 'dc_bleached_cluster', 72, 18, 5)
     P(SEA, 'dc_brain_coral_ring', 30, 40, 4)
     P(SEA, 'dc_bleached_cluster', 96, 46, 5)
     P(SEA, 'sea_barnacle_rock', 14, 48, 3)
     P(SEA, 'pw_brass_heap', 62, 78, 3)
-    P(SEA, 'dc_giant_clam', 46, 24, 4)
+    P(SEA, 'dc_giant_clam', 57, 32, 4)
 
 
 def register_baked(zone):
