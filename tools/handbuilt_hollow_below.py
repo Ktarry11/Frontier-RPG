@@ -1,43 +1,28 @@
 """
 Hand-built THE HOLLOW BELOW, level 60, heroic only: under the Bone Fields in Desolace Middle (claude/hollow_below_brief.md).
 
-Kyle, 20 Dec 2026: "I kind of want a kodo graveyard one too. This one can be lvl 60 + heroic one only", and his spec:
-three layers under the oldest part of the graveyard, four bosses each, older, stranger and more corrupted the deeper the
-party goes. (The Barrens already has a Kodo Graveyard, so Desolace's is the Bone Fields, and the door is there.)
+Kyle, 20 Dec 2026: "I kind of want a kodo graveyard one too. This one can be lvl 60 + heroic one only", and his spec: three
+layers under the oldest part of the graveyard, four bosses each, older, stranger and more corrupted the deeper the party goes.
+"No spirals or half spirals", "Try some more creative builds", and "each layer looks same???", so each has a shape of its own.
+Rebuilt 22 Dec 2026 on tools/cave_kit.py (it had sixteen things in it a floor). Same rooms, bosses, fights and loot.
 
-Kyle on caves (20 Dec 2026): "No spirals or half spirals", "Try some more creative builds", and his page of cave maps:
-lobed chambers, rock islands you can go round, narrow necks, side chambers. Each layer is its own run, like Maraudon's
-wings: the way down from one layer is the door into the next, and the last layer's far end is the way back up.
+THE ANCIENT BURIAL GROUNDS (150x130): the whole layer is the inside of one kodo, the size of a town. You come in at the hips (the Bone Gate, 1
+    Gravemaw), the Burial Gallery is its spine, and the ways off it are its ribs: west to the Ossuary Field (2 The Bone Collector) and the Calf
+    Graves, east to the Warlord's Barrow (3 Kharzul the Unburied) and the Old Kraal Tombs. The Spirit Well is its skull (4 Spiritcaller Yorga): one
+    eye's full of blue light, the other's empty, and the way down goes out through its mouth.
+THE HIDDEN DEPTHS (160x140): one great cavern round the spring lake. The kodo's hoofprints go down to the water and into it, and there aren't any
+    coming out. The Spring Shrine's on its island (6 High Shaman Tharok), the Root Hall's west (5 The Deep Tangle), the Crystal Gallery's
+    east (7 The Crystal Devourer), and the Warden's Gate is north (8 Stonewarden Korgath).
+THE FORGOTTEN SANCTUARY (160x150): the old centaur city, straight streets and halls, split by a green crack. A chain runs through every hall in it, and
+    they all go to the same pit in the middle (11 The Chained Abomination). The Throne of Tharaz is west (9), the Oracle's Temple east (10),
+    and the Heart's Chamber north (12), the one place the city broke open into cave.
 
-THE HOLLOW BELOW: THE ANCIENT BURIAL GROUNDS (150x130), natural caverns and burial chambers, bones in the walls
-    The Bone Gate ........... the way in                          1 Gravemaw
-    The Ossuary Field ....... west, round a ridge of skulls       2 The Bone Collector
-    The Warlord's Barrow .... east                                3 Kharzul the Unburied
-    The Spirit Well ......... north, the way down behind it       4 Spiritcaller Yorga
-THE HOLLOW BELOW: THE HIDDEN DEPTHS (160x140), springs, roots and crystal, a world under the world
-    The Root Hall ........... west                                5 The Deep Tangle
-    The Spring Shrine ....... the middle, round the sacred pool   6 High Shaman Tharok
-    The Crystal Gallery ..... east                                7 The Crystal Devourer
-    The Warden's Gate ....... north, the way down behind it       8 Stonewarden Korgath
-THE HOLLOW BELOW: THE FORGOTTEN SANCTUARY (160x150), the old centaur city, blackened and lit green
-    The Throne of Tharaz .... west                                9 King Tharaz
-    The Oracle's Temple ..... east                                10 The Blackened Oracle
-    The Chained Pit ......... the middle                          11 The Chained Abomination
-    The Heart's Chamber ..... north, the way up behind it         12 The Heart Below
-
-HARD CONTRACTS (world/portal_manager.py)
-  the Ancient Burial Grounds' door (70,129) <-> Desolace Middle's Bone Fields (DOOR_IN)
-  the Burial Grounds' way down (78,0)        <-> the Hidden Depths' door (86,139)
-  the Hidden Depths' way down (80,0)         <-> the Forgotten Sanctuary's door (76,149)
-  the Forgotten Sanctuary's way up (80,0)    ->  Desolace Middle's Bone Fields, beside the door
+HARD CONTRACTS (world/portal_manager.py): the Burial Grounds' door <-> Desolace Middle's Bone Fields (DOOR_IN); each layer's DOWN <-> the next
+one's DOOR; and the Forgotten Sanctuary's DOWN is a way up, out beside the first door (WAY_UP_ARRIVE).
 """
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
-from tools.handbuilt_lapidary import _path, _shape, _reach, _seal, _dress, _snap  # noqa: F401 (shared helpers)
-from tools import handbuilt_lapidary as _LP
-from tools.handbuilt_oubliette import _more_props
-from tools.handbuilt_desolace_caves import chamber, rock
-from tools.handbuilt_echo_caves import tube
+import math
+
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 BURIAL = "The Hollow Below: The Ancient Burial Grounds"
 DEPTHS = "The Hollow Below: The Hidden Depths"
@@ -55,216 +40,145 @@ DESC = {
     SANCTUARY: "The deepest layer, the ruins of a centaur city older than any clan. The stone is blackened, the crystals "
                "have gone dark, and a sickly green light comes up from underneath.",
 }
-
-#: Kyle, 20 Dec 2026: "each layer looks same???". So each layer has a shape of its own, not just its own paint:
-#:   the Burial Grounds are one long winding gallery with tomb niches cut into both sides and the bigger rooms off it;
-#:   the Hidden Depths are one huge open cavern round the spring lake, root pillars and rock islands instead of tunnels;
-#:   the Forgotten Sanctuary is a city: straight streets, a plaza, halls with rows of pillars, and rubble where it fell in.
-FLOOR = {
-    BURIAL: dict(
-        size=(150, 130), door=(70, 129), down=(78, 0),
-        caverns=[(68, 106, 13, 4, 1201, 0.85), (72, 58, 10, 3, 1204, 1.1), (78, 22, 16, 5, 1205, 0.75),
-                 (28, 70, 18, 6, 1202, 0.85), (26, 32, 10, 4, 1206, 1.0), (120, 26, 10, 4, 1207, 1.0),
-                 (48, 96, 5, 3, 1221, 1.0), (46, 74, 6, 3, 1222, 1.0), (52, 48, 5, 2, 1223, 1.0),
-                 (52, 30, 5, 3, 1224, 1.0), (92, 92, 5, 3, 1225, 1.0), (94, 68, 6, 3, 1226, 1.0),
-                 (96, 40, 5, 3, 1227, 1.0), (90, 112, 4, 2, 1228, 1.0)],
-        #: the winding gallery, south to north: it turns, but it never curls back on itself
-        tubes=[([(70, 118), (66, 100)], 4.4, 4.8), ([(66, 100), (74, 84)], 4.2, 4.6), ([(74, 84), (68, 66)], 4.2, 4.6),
-               ([(68, 66), (76, 50)], 4.0, 4.4), ([(76, 50), (70, 34)], 4.0, 4.4), ([(70, 34), (78, 22)], 4.2, 4.6),
-               ([(46, 74), (34, 72)], 2.6, 2.8), ([(26, 54), (26, 40)], 2.4, 2.6)],
-        rects=[(106, 60, 132, 86, 3)],                    # Kharzul's tomb, walled and squared off
-        #: short cuts from the gallery into each niche, and the niches that lead on
-        passages=[([(70, 129), (70, 116)], 4), ([(78, 10), (78, 0)], 3),
-                  ([(66, 98), (48, 96)], 2), ([(70, 76), (46, 74)], 2), ([(74, 50), (52, 48)], 2),
-                  ([(72, 32), (52, 30)], 2), ([(52, 30), (32, 32)], 2), ([(70, 90), (92, 92)], 2),
-                  ([(70, 70), (94, 68)], 2), ([(94, 68), (106, 72)], 3), ([(76, 44), (96, 40)], 2),
-                  ([(96, 40), (114, 30)], 2), ([(120, 36), (120, 60)], 2), ([(74, 108), (90, 112)], 2),
-                  ([(28, 86), (46, 96)], 2)],
-        cells=[(4, 104, 12, 112), (138, 104, 146, 112), (40, 4, 48, 10)],
-        cell_links=[([(28, 80), (8, 108)], 2), ([(132, 80), (142, 108)], 2), ([(78, 22), (44, 7)], 2)],
-        rocks=[([(24, 68), (30, 64), (34, 72)], 2.4, 1211), ([(64, 104), (72, 100)], 1.8, 1213),
-               ([(72, 18), (84, 16)], 1.8, 1214)],
-        #: stone coffins down the middle of Kharzul's tomb
-        pillars=[(112, 66), (112, 72), (112, 78), (126, 66), (126, 72), (126, 78)],
-        pools=[(78, 14, 5.0, 3.0, 0.5)],
-        subzones={"The Bone Gate": (52, 92, 34, 30), "The Ossuary Field": (8, 52, 40, 40),
-                  "The Warlord's Barrow": (104, 58, 30, 30), "The Hall of Lights": (60, 48, 24, 22),
-                  "The Spirit Well": (60, 2, 38, 34), "The Calf Graves": (14, 22, 24, 22),
-                  "The Old Kraal Tombs": (108, 16, 24, 22), "The Burial Gallery": (56, 26, 30, 92)},
-        bosses=[(68, 104, "Gravemaw"), (28, 70, "The Bone Collector"), (119, 74, "Kharzul the Unburied"),
-                (78, 24, "Spiritcaller Yorga")],
-        final="Spiritcaller Yorga",
-        dressing=[("sn_kodo_skull", 60, 110, 3, True), ("sn_rib_bones", 76, 112, 3, True),
-                  ("dragon_bones", 20, 78, 6, True), ("vot_beast_ribcage", 36, 62, 3, True),
-                  ("ds_burial_marker", 108, 62, 3, True), ("ds_burial_marker", 130, 84, 3, True),
-                  ("ds_spirit_cairn", 70, 26, 4, True), ("ds_spirit_cairn", 88, 26, 4, True),
-                  ("sn_kodo_skull", 22, 30, 3, True), ("ds_burial_marker", 120, 22, 3, True),
-                  ("sn_rib_bones", 48, 94, 2, True), ("ds_burial_marker", 46, 72, 2, True),
-                  ("sn_kodo_skull", 52, 46, 2, True), ("ds_burial_marker", 92, 90, 2, True),
-                  ("ds_spirit_cairn", 96, 38, 2, True), ("ds_spirit_cairn", 72, 56, 3, True)],
-    ),
-    DEPTHS: dict(
-        size=(160, 140), door=(86, 139), down=(80, 0),
-        #: one cavern, not rooms: the big lumps overlap into a single open space round the lake
-        caverns=[(84, 118, 13, 4, 1301, 0.9), (80, 82, 30, 7, 1302, 0.65), (52, 74, 20, 5, 1303, 0.9),
-                 (110, 74, 20, 5, 1304, 0.9), (80, 58, 18, 5, 1305, 0.8), (44, 82, 10, 3, 1309, 1.0),
-                 (28, 88, 18, 6, 1306, 0.9), (122, 66, 10, 3, 1310, 1.0), (136, 58, 16, 5, 1307, 0.9),
-                 (80, 18, 15, 5, 1308, 0.8), (24, 42, 10, 4, 1311, 1.0), (136, 106, 10, 4, 1312, 1.0)],
-        tubes=[([(80, 44), (80, 30)], 2.2, 2.4), ([(28, 76), (24, 52)], 2.6, 2.8), ([(108, 96), (130, 104)], 2.6, 2.8)],
-        rects=[],
-        passages=[([(86, 139), (86, 128)], 4), ([(80, 10), (80, 0)], 3), ([(84, 106), (82, 96)], 4)],
-        cells=[(4, 118, 12, 126), (148, 120, 156, 126), (140, 8, 148, 14)],
-        cell_links=[([(28, 96), (8, 122)], 2), ([(136, 110), (152, 123)], 2), ([(88, 16), (144, 11)], 2)],
-        #: root pillars and rock islands standing in the open water-cave, and the roots choking the west
-        rocks=[([(58, 66), (62, 62)], 2.0, 1321), ([(100, 92), (104, 88)], 2.0, 1322), ([(64, 94), (66, 98)], 1.8, 1323),
-               ([(104, 62), (100, 58)], 1.8, 1324), ([(48, 82), (52, 78)], 1.6, 1325), ([(116, 80), (120, 84)], 1.6, 1326),
-               ([(22, 82), (26, 78), (32, 80)], 1.6, 1327), ([(20, 96), (26, 98)], 1.4, 1328),
-               ([(34, 94), (36, 88)], 1.4, 1329), ([(132, 54), (138, 50)], 1.6, 1330), ([(74, 16), (86, 16)], 1.6, 1331)],
-        pillars=[],
-        pools=[(80, 80, 13.0, 7.0, 0.6), (24, 38, 4.0, 3.0, 0.3), (136, 108, 3.0, 2.0, 0.2)],
-        subzones={"The Spring Stair": (72, 104, 26, 34), "The Root Hall": (10, 72, 36, 34),
-                  "The Spring Shrine": (50, 50, 62, 50), "The Crystal Gallery": (120, 42, 34, 32),
-                  "The Warden's Gate": (62, 4, 36, 32), "The Amber Seep": (12, 30, 24, 24),
-                  "The Mineral Shelf": (124, 94, 24, 24)},
-        bosses=[(28, 88, "The Deep Tangle"), (80, 66, "High Shaman Tharok"), (138, 58, "The Crystal Devourer"),
-                (80, 20, "Stonewarden Korgath")],
-        final="Stonewarden Korgath",
-        dressing=[("cs_root_arch", 18, 90, 5, True), ("fr_root_throne", 38, 98, 4, True),
-                  ("cs_root_heart", 30, 78, 4, True), ("ud_crystal_violet", 128, 50, 4, True),
-                  ("sk_crystal_gold", 144, 64, 4, True), ("mu_rift_crystal", 126, 66, 3, True),
-                  ("ds_earthmother_shrine", 80, 62, 4, True), ("ds_spirit_cairn", 66, 74, 3, True),
-                  ("ud_statue_armless", 70, 24, 5, True), ("ud_statue_armless", 90, 24, 5, True),
-                  ("fe_giant_mushrooms", 28, 46, 4, True), ("sk_crystal_boulder", 138, 102, 3, True),
-                  ("cs_root_arch", 50, 64, 4, True), ("sk_crystal_boulder", 112, 66, 3, True)],
-    ),
-    SANCTUARY: dict(
-        size=(160, 150), door=(76, 149), down=(80, 0),
-        caverns=[(80, 22, 18, 6, 1405, 0.75)],             # the Heart's chamber: the one place the city broke open
-        tubes=[],
-        #: the city: a plaza, the throne hall, the temple, the pit court, the tombs and the library
-        rects=[(56, 112, 100, 132, 2), (14, 72, 50, 104, 1), (104, 70, 144, 104, 1), (58, 62, 100, 86, 4),
-               (12, 34, 38, 56, 1), (122, 34, 148, 56, 1)],
-        #: the streets, all straight: the steps, the great avenue, the two side streets and the back ways
-        passages=[([(76, 149), (76, 130)], 5), ([(78, 112), (78, 84)], 6), ([(56, 122), (40, 122), (40, 102)], 4),
-                  ([(100, 122), (122, 122), (122, 102)], 4), ([(80, 64), (80, 36)], 5), ([(28, 74), (28, 54)], 3),
-                  ([(132, 72), (132, 54)], 3), ([(36, 44), (64, 28)], 3), ([(124, 44), (96, 28)], 3),
-                  ([(80, 10), (80, 0)], 3)],
-        cells=[(4, 122, 12, 130), (148, 112, 156, 120), (40, 6, 48, 12)],
-        cell_links=[([(16, 100), (8, 126)], 2), ([(142, 100), (152, 116)], 2), ([(66, 22), (44, 9)], 2)],
-        #: rubble where the city fell in: across the avenue's edge, a corner of the plaza, the temple's east side
-        rocks=[([(58, 128), (62, 130)], 2.0, 1411), ([(84, 98), (86, 102)], 1.6, 1412),
-               ([(140, 94), (142, 100)], 2.0, 1413), ([(16, 36), (20, 38)], 1.8, 1414), ([(92, 64), (98, 66)], 1.6, 1415)],
-        #: the halls' columns, two rows in each, and a ring round the plaza
-        pillars=[(24, 82), (24, 90), (24, 98), (40, 82), (40, 90), (40, 98),
-                 (112, 80), (112, 88), (112, 96), (136, 80), (136, 88), (136, 96),
-                 (62, 116), (94, 116), (62, 128), (94, 128), (130, 40), (140, 40), (130, 50), (140, 50)],
-        pools=[(79, 70, 6.0, 3.0, 0.7)],
-        subzones={"The Sanctuary Steps": (66, 132, 20, 18), "The Grand Plaza": (56, 112, 45, 21),
-                  "The Throne of Tharaz": (14, 72, 37, 33), "The Oracle's Temple": (104, 70, 41, 35),
-                  "The Chained Pit": (58, 62, 43, 25), "The Heart's Chamber": (60, 2, 42, 36),
-                  "The Royal Tombs": (12, 34, 27, 23), "The Blackened Library": (122, 34, 27, 23)},
-        bosses=[(32, 76, "King Tharaz"), (124, 76, "The Blackened Oracle"), (79, 78, "The Chained Abomination"),
-                (80, 20, "The Heart Below")],
-        final="The Heart Below",
-        dressing=[("ud_statue_armless", 70, 136, 4, True), ("ud_statue_armless", 84, 136, 4, True),
-                  ("fr_root_throne", 32, 74, 5, True), ("ud_rune_stone", 20, 102, 3, True),
-                  ("ashx_demon_skull_altar", 124, 74, 4, True), ("rf_void_crystals", 108, 100, 3, True),
-                  ("stv_chain_heap", 68, 70, 3, True), ("rf_shackle_frame", 90, 70, 3, True),
-                  ("rf_void_crystals", 70, 16, 4, True), ("rf_void_crystals", 92, 16, 4, True),
-                  ("ud_rune_stone", 18, 50, 3, True), ("ud_statue_armless", 146, 36, 4, True),
-                  ("ud_statue_armless", 72, 106, 4, True), ("ud_statue_armless", 86, 106, 4, True)],
-    ),
-}
 #: each floor's door, on its bottom edge; and its way on, on its top edge
-DOOR = {f: FLOOR[f]["door"] for f in FLOORS}
-DOWN = {f: FLOOR[f]["down"] for f in FLOORS}
+DOOR = {BURIAL: (75, 129), DEPTHS: (84, 139), SANCTUARY: (78, 149)}
+START = {BURIAL: (75, 123), DEPTHS: (84, 132), SANCTUARY: (78, 143)}
+DOWN = {BURIAL: (75, 0), DEPTHS: (80, 0), SANCTUARY: (80, 0)}
 #: Desolace Middle's door into the Burial Grounds, and where the last layer's way up comes out (both on the Bone Fields)
 DOOR_IN = (156, 58)
 DOOR_IN_ARRIVE = (156, 61)
 WAY_UP_ARRIVE = (161, 61)
+DS, DW, CS = "desolace/ground/ds_", "deadwind/ground/dw_", "caelora/ground/cs_"
+EFFECTS = {
+    BURIAL: dict(shade={"layer": "shade_cave_vignette", "strength": 0.30}, light={"layer": "light_crystal_cave", "strength": 0.18, "breathe": 0.35},
+                 particles={"sprites": ["p_mote_arcane"], "count": 8, "size": 0.35, "fall": -2, "wind": 0, "sway": 6, "spin": 0}),
+    DEPTHS: dict(shade={"layer": "shade_cave_vignette", "strength": 0.26}, light={"layer": "light_crystal_cave", "strength": 0.22, "breathe": 0.3},
+                 particles={"sprites": ["p_mote_arcane"], "count": 6, "size": 0.35, "fall": -3, "wind": 0, "sway": 6, "spin": 0}),
+    SANCTUARY: dict(shade={"layer": "shade_cave_vignette", "strength": 0.32}, light={"layer": "light_crystal_cave", "strength": 0.14, "breathe": 0.4},
+                    particles={"sprites": ["p_spore_fel"], "count": 6, "size": 0.35, "fall": -1, "wind": 0, "sway": 6, "spin": 0}),
+}
+_quiet = dict(edge=[], bits=[])
+
+
+def _pack(level, *packs):
+    """(middle, who): the members stand in a loose knot round it"""
+    ring = [(0, 0), (3, 1), (-3, 1), (1, -3), (-1, 3)]
+    who = {"K": "Bone-Kept Kodo", "W": "Burial Spirit-Light", "R": "Unburied Rider", "G": "Grave-Singer", "L": "Deep Root Lasher", "C": "Spring-Fed Crawler", "A": "Amberglass Stalker", "S": "Shrinekeeper Sentinel",
+           "l": "Sanctuary Lancer", "a": "Blackened Acolyte", "s": "Blackstone Sentinel", "t": "Throne Courtier"}
+    return [(level, [(x + dx, y + dy, who[c]) for c, (dx, dy) in zip(mix, ring)]) for (x, y), mix in packs]
+
+
+def _along(prop, h, pts, step=3.0, how=False):
+    out = []
+    for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+        n = max(1, int(math.hypot(bx - ax, by - ay) / step))
+        out += [(prop, round(ax + (bx - ax) * i / n), round(ay + (by - ay) * i / n), h, how) for i in range(n)]
+    return out
+
+
+# ------------------------------------------------------------------------------------------------ the kodo
+def _both(pts):
+    return pts, [(150 - x, y) for x, y in pts]
+
+
+_RIBS = [r for pts in ([(70, 101), (54, 103), (40, 98), (28, 86)], [(70, 85), (56, 86), (40, 78)], [(70, 65), (56, 62), (40, 64)], [(70, 48), (54, 44), (36, 32)]) for r in _both(pts)]
+_HORNS = [r for r in _both([(58, 22), (47, 17), (42, 9), (46, 4)])]
+_TAIL = [(56, 114), (40, 120), (22, 116), (12, 108)]
+_BONE = [("ds_kodo_ribcage", 5), ("sn_kodo_skull", 3), ("ds_burial_marker", 5), ("dw_bone_heap", 3), ("ds_spirit_cairn", 4)]
+_GRAVE = [("ds_burial_marker", 5), ("ds_spirit_cairn", 4), ("dw_open_grave", 4), ("ds_jars_baskets", 3)]
+
+# ------------------------------------------------------------------------------------------------ the lake
+_LAKE = (80, 80, 36, 19)
+_ROOTS = [("cs_root_wall", 7), ("cs_root_arch", 6), ("cs_root_knot", 4), ("wd_wall_root", 6), ("cs_root_cocoon", 5)]
+_SHORE = [("wd_wall_root", 7), ("ud_shroom_cluster_blue", 4), ("cs_glow_mushrooms", 4), ("cs_root_arch", 5), ("ds_gelkis_stones", 4), ("cs_root_wall", 8)]
+
+# ------------------------------------------------------------------------------------------------ the city
+_CITY = [("ud_statue_armless", 6), ("ud_broken_column", 6), ("fw_fel_brazier", 4), ("ud_masonry_rubble", 3)]
+#: a link every three tiles: one lying flat, the next on its edge
+_CHAINS = [("hb_link_%s_%s" % ("flat" if i % 2 else "edge", t), x, y, 5, "wall") for t, pts in (("h", [(x, 86) for x in range(14, 68, 3)]), ("h", [(146 - x, 86) for x in range(0, 54, 3)]), ("v", [(80, y) for y in range(91, 113, 3)]), ("v", [(80, y) for y in range(34, 66, 3)])) for i, (x, y) in enumerate(pts)]
+_CRACKS = [((62, 14), (70, 17), (73, 13), (82, 15), (90, 12), (97, 16), (91, 15), (82, 18), (74, 16), (70, 20)),
+           ((122, 95), (127, 92), (132, 96), (138, 94), (133, 99), (128, 95), (125, 98)),
+           ((90, 113), (95, 117), (93, 121), (99, 127), (95, 127), (90, 121), (92, 117)),
+           ((16, 40), (22, 43), (27, 41), (33, 46), (27, 44), (22, 46))]
+
+PLANS = {
+    BURIAL: dict(
+        seed=1201, size=(150, 130),
+        rooms={"The Bone Gate": room(lobes((75, 111, 26, 12), (75, 119, 14, 8)), "bone", edge=_BONE),
+               "The Burial Gallery": room(poly((67, 106), (66, 92), (68, 76), (66, 60), (68, 44), (67, 34), (83, 34), (82, 44), (84, 60), (82, 76), (84, 92), (83, 106)), "earth", edge=[]),
+               "The Hall of Lights": room(lobes((75, 66, 14, 10)), "earth", edge=[]),
+               **{f"_vert_{i}": room(lobes((75, y, 5, 2)), "pale", **_quiet) for i, y in enumerate(range(40, 104, 7))},
+               "The Ossuary Field": room(lobes((25, 70, 20, 20), (18, 82, 13, 10)), "crust", edge=[("ds_kodo_ribcage", 6), ("dw_ossuary", 5), ("dw_bone_heap", 3), ("vot_beast_ribcage", 5), ("ds_kodo_skull_giant", 5)]),
+               "The Warlord's Barrow": room(rect(104, 56, 136, 88, 3), "flag", edge=[("ashx_burial_niche_wall", 5), ("ds_magram_banner", 5), ("ds_magram_trophies", 4), ("ds_burial_marker", 5)]),
+               "The Calf Graves": room(lobes((25, 27, 16, 13)), "earth", edge=[("ds_spirit_cairn", 3), ("ds_burial_marker", 3), ("sn_kodo_skull", 2), ("ds_jars_baskets", 2)]),
+               "The Old Kraal Tombs": room(lobes((125, 27, 16, 13)), "flag", edge=[("sm_sarcophagus", 3), ("ds_magram_stakes", 4), ("ds_gelkis_totem", 5), ("dw_open_grave", 4)]),
+               "The Spirit Well": room(lobes((75, 23, 24, 13), (75, 10, 14, 9)), "pale", edge=[("ds_spirit_cairn", 4), ("dw_bone_nest", 3)]),
+               "_eye": room(lobes((63, 21, 6, 4)), "well", **_quiet), "_socket": room(lobes((87, 21, 6, 4)), "socket", **_quiet)},
+        links=[(r, 8, "bone") for r in _RIBS] + [(h, 6, "pale") for h in _HORNS] + [(_TAIL, 6, "bone"), ([(24, 38), (24, 54)], 7, "earth"), ([(125, 38), (122, 58)], 7, "earth"), ([(75, 8), (75, 0)], 7, "pale")],
+        solid_floors=("well", "socket"), glows=[("well", (110, 175, 255), 5.0, .55), ("pale", (150, 180, 230), 1.6, .07)],
+        floors={"bone": (DS + "bone_dust", .74), "earth": (DW + "grave_earth", .84), "pale": (DS + "ash_pale", .92), "crust": (DW + "bone_crust", .78), "flag": (DW + "grave_flags", .86), "well": (DS + "spring_water", 1.0), "socket": (DW + "black_pond", .7)},
+        walls={"wall": (DS + "grey_cliff", .50)}, cfg=dict(ao=0.45, lip_col=(0.62, 0.64, 0.68), deep_dark=0.36, foam_col=(170, 200, 230)),
+        bosses=[(75, 103, "Gravemaw"), (24, 68, "The Bone Collector"), (120, 73, "Kharzul the Unburied"), (75, 27, "Spiritcaller Yorga")], final="Spiritcaller Yorga", chests=[(46, 5), (104, 5), (12, 109)],
+        bits=[("dw_bone_heap", 1), ("den_rock_rubble", 1), ("pl_skull_pile", 1)],
+        dressing=[*[("ds_kodo_ribcage", x, y, 7, "core") for y in (94, 76, 57, 41) for x in (69, 81)], *[("ds_spirit_cairn", x, y, 4, "core") for x, y in ((66, 62), (84, 62), (66, 71), (84, 71), (75, 58))], ("ds_kodo_spine", 63, 114, 8, "core"), ("ds_kodo_spine", 89, 114, 8, "core"), ("ds_kodo_skull_giant", 56, 108, 6, "core"),
+                  ("ds_kodo_skull_giant", 95, 107, 6, "core"), ("ds_horn_ring", 25, 62, 6, "core"), ("den_leg_bones", 30, 78, 4, "core"), ("dw_many_ribs", 14, 74, 6, "core"), ("na_sorted_bones", 34, 68, 3, "core"), ("na_sorted_bones", 34, 74, 3, "core"), ("na_sorted_bones", 18, 64, 3, "core"),
+                  *[("sm_sarcophagus", x, y, 4, "core") for x in (111, 129) for y in (66, 74, 82)], ("sarcophagus", 120, 63, 5, "core"), ("ds_gelkis_drum", 114, 60, 3, "core"), ("ds_gelkis_drum", 126, 60, 3, "core"), *[("ds_magram_banner", x, 58, 6, "core") for x in (108, 132)],
+                  *[("ds_spirit_cairn", x, y, 2, "core") for x, y in ((18, 24), (23, 21), (29, 22), (33, 27), (20, 31), (27, 33))], ("sm_sarcophagus", 120, 23, 3, "core"), ("sm_sarcophagus", 129, 23, 3, "core"), ("ashx_burial_niche_wall", 125, 17, 5, "core"),
+                  ("ds_earthmother_shrine", 75, 18, 4, "core"), ("ds_gelkis_totem", 70, 35, 6, "core"), ("ds_gelkis_totem", 80, 35, 6, "core"), ("ds_spirit_cairn", 52, 26, 4, "core"), ("ds_spirit_cairn", 98, 26, 4, "core"), ("ds_kodo_spine", 34, 117, 6, "core")],
+        packs=_pack(60, ((60, 112), "RRGW"), ((91, 113), "KRGW"), ((75, 91), "KWRW"), ((74, 77), "KWGRW"), ((50, 102), "RGRW"), ((50, 62), "KRGW"), ((20, 84), "KWRW"), ((100, 102), "WWGR"), ((99, 63), "KRWG"), ((75, 52), "RGWRW"), ((50, 41), "KWRG"), ((100, 41), "KGRW"), ((125, 29), "KWRW"), ((25, 28), "RGWW"))),
+    DEPTHS: dict(
+        seed=1301, size=(160, 140),
+        rooms={"The Spring Stair": room(lobes((84, 121, 17, 13)), "mud", edge=_SHORE), "The Spring Shrine": room(lobes((80, 80, 52, 31), (54, 62, 22, 15), (108, 101, 23, 14), (50, 100, 19, 12), (110, 59, 20, 13)), "soil", edge=_SHORE), "_lake": room(lobes(_LAKE), "lake", **_quiet), "_deep": room(lobes((80, 80, 26, 13)), "deep", **_quiet), "_island": room(lobes((80, 78, 15, 9)), "mud", **_quiet),
+               "_rootw": room(poly((40, 82), (68, 76), (68, 82), (40, 89)), "roots", **_quiet), "_roote": room(poly((92, 74), (120, 68), (121, 75), (92, 80)), "roots", **_quiet), "_track": room(poly((79, 118), (75, 104), (76, 95), (84, 95), (84, 104), (88, 118)), "hoof", **_quiet),
+               "The Root Hall": room(lobes((25, 84, 20, 16), (19, 99, 16, 12)), "roots", edge=_ROOTS), "The Crystal Gallery": room(lobes((138, 55, 18, 12), (143, 71, 14, 12)), "gem", edge=[("ud_crystal_violet", 6), ("cs_root_crystal", 6), ("sk_crystal_gold", 5), ("ud_geode_open", 5), ("ud_crystal_spire", 6)]),
+               "The Warden's Gate": room(rect(60, 6, 100, 34, 3), "flag", edge=[("ud_statue_armless", 6), ("ds_gelkis_stones", 4), ("ud_crystal_violet", 4), ("ud_broken_column", 6)]), "The Amber Seep": room(lobes((20, 40, 15, 12), (32, 31, 12, 9)), "amber", edge=[("cs_sap_column", 6), ("cs_amber_sap_pool", 3), ("cs_root_cocoon", 5), ("cs_sap_crystal_cluster", 4)]),
+               "The Mineral Shelf": room(lobes((136, 106, 14, 11), (147, 115, 11, 9)), "gem", edge=[("ud_lattice_growth", 4), ("ud_crystal_cyan", 5), ("ud_stalagmites", 5), ("sk_crystal_boulder", 3)])},
+        links=[([(80, 50), (80, 32)], 9, "soil"), ([(84, 114), (82, 104)], 14, "mud"), ([(22, 48), (22, 72)], 7, "amber"), ([(32, 42), (50, 60)], 7, "soil"), ([(128, 105), (114, 98)], 7, "soil"), ([(140, 98), (140, 78)], 7, "gem"), ([(80, 8), (80, 0)], 7, "flag")],
+        solid_floors=("lake", "deep"), glows=[("lake", (110, 215, 205), 3.2, .24), ("gem", (160, 120, 255), 2.0, .12), ("amber", (255, 180, 80), 1.8, .12)],
+        floors={"soil": (DW + "root_soil", .86), "mud": (DS + "spring_mud", .80), "lake": (DS + "spring_water", .92), "deep": (DS + "spring_water", .58), "hoof": (DS + "hoof_trail", .62), "roots": (CS + "woven_roots", .62), "gem": (CS + "amethyst_gravel", .74), "amber": (CS + "amber_litter", .66), "flag": (DW + "grave_flags", .96)},
+        walls={"wall": (CS + "wall_lichen_drip", .52)}, cfg=dict(ao=0.42, lip_col=(0.5, 0.65, 0.6), deep_dark=0.34, foam_col=(190, 225, 215)),
+        bosses=[(24, 90, "The Deep Tangle"), (80, 80, "High Shaman Tharok"), (140, 60, "The Crystal Devourer"), (80, 22, "Stonewarden Korgath")], final="Stonewarden Korgath", chests=[(12, 34), (148, 114), (96, 10)],
+        bits=[("den_rock_rubble", 1), ("ud_shroom_small", 1)],
+        dressing=[("ds_earthmother_shrine", 80, 73, 6, "core"), ("ds_gelkis_totem", 71, 75, 6, "core"), ("ds_gelkis_totem", 89, 75, 6, "core"), ("ds_spirit_cairn", 73, 84, 3, "core"), ("ds_spirit_cairn", 87, 84, 3, "core"), ("vot_beast_ribcage", 76, 96, 5, "wall"), ("ds_kodo_ribcage", 66, 92, 6, "wall"), ("ds_kodo_skull_giant", 97, 92, 6, "wall"),
+                  ("ds_kodo_ribcage", 104, 86, 5, "wall"), ("ds_kodo_spine", 57, 72, 6, "wall"), ("sn_kodo_skull", 60, 90, 3, "wall"), ("sn_kodo_skull", 88, 96, 3, "wall"), ("ds_kodo_skull_giant", 90, 65, 5, "wall"), ("ds_kodo_ribcage", 70, 66, 5, "wall"), ("cs_glow_lilies", 52, 80, 3, "wall"), ("cs_glow_lilies", 108, 78, 3, "wall"), ("cs_glow_lilies", 80, 63, 3, "wall"),
+                  ("cs_colossal_trunk", 46, 66, 12, "core"), ("cs_colossal_trunk", 112, 97, 11, "core"), ("wd_wall_root", 60, 106, 9, "core"), ("cs_travertine_lip", 96, 118, 7, "core"), ("cs_travertine_lip", 73, 126, 6, "core"), ("cs_glow_moss_curtain", 60, 53, 6, "core"), ("cs_glow_moss_curtain", 100, 53, 6, "core"),
+                  ("cs_root_heart", 24, 78, 9, "core"), ("fr_root_cage", 14, 90, 5, "core"), ("fr_root_cage", 35, 94, 5, "core"), ("wt_root_offerings", 24, 100, 4, "core"), ("cs_colossal_trunk", 14, 102, 8, "core"), ("ud_crystal_violet", 131, 56, 8, "core"), ("cs_root_crystal", 148, 68, 7, "core"), ("sk_crystal_gold", 133, 70, 6, "core"), ("cs_gnawed_crystal_boulder", 144, 51, 5, "core"), ("cs_gnawed_crystal_boulder", 128, 66, 4, "core"),
+                  ("ud_fallen_arch", 80, 30, 8, False), ("ds_gelkis_totem", 73, 32, 7, "core"), ("ds_gelkis_totem", 87, 32, 7, "core"), ("ud_statue_armless", 70, 14, 7, "core"), ("ud_statue_armless", 90, 14, 7, "core"), ("cs_sap_column", 22, 32, 8, "core"), ("ud_glow_pool", 139, 108, 5, "core")],
+        packs=_pack(60, ((84, 118), "CCSC"), ((62, 104), "LLCL"), ((100, 102), "CCSS"), ((40, 76), "LLCSL"), ((122, 84), "AACS"), ((100, 56), "SCSC"), ((62, 57), "SCSS"), ((36, 100), "LLCL"), ((122, 62), "AASA"), ((80, 42), "SLACA"), ((22, 42), "LCLS"), ((138, 104), "AACS"))),
+    SANCTUARY: dict(
+        seed=1401, size=(160, 150),
+        rooms={"The Sanctuary Steps": room(rect(64, 134, 92, 148, 2), "flag", edge=_CITY), "The Grand Plaza": room(rect(54, 106, 104, 132, 3), "flag", edge=_CITY), "The Throne of Tharaz": room(rect(10, 70, 50, 106, 2), "black", edge=[("ds_magram_banner", 5), ("ds_water_trough", 3), ("ds_jars_baskets", 3), ("fw_fel_brazier", 4)]),
+               "The Oracle's Temple": room(rect(110, 70, 150, 106, 2), "black", edge=[("fw_fel_brazier", 4), ("dw_candle_shrine", 4), ("dw_slag_crystals", 4), ("ud_rune_stone", 5)]), "The Chained Pit": room(rect(55, 58, 105, 94, 5), "vein", edge=[]), "_pit": room(lobes((80, 76, 18, 11)), "hole", **_quiet), "_stand": room(lobes((80, 76, 10, 6)), "vein", **_quiet),
+               "_bs": room(rect(77, 80, 83, 90), "vein", **_quiet), "_bn": room(rect(77, 62, 83, 72), "vein", **_quiet),
+               "The Royal Tombs": room(rect(8, 32, 40, 58, 2), "flag", edge=[("ashx_burial_niche_wall", 5), ("sm_sarcophagus", 4), ("ud_statue_armless", 5)]), "The Blackened Library": room(rect(120, 32, 152, 58, 2), "flag", edge=[("vz_drowned_shelf", 5), ("ud_rune_stone", 5)]),
+               "The Heart's Chamber": room(lobes((80, 23, 28, 16), (58, 22, 11, 9), (102, 22, 11, 9)), "glass", "rock", edge=[("rf_void_crystals", 5), ("dw_slag_crystals", 5), ("dw_hand_roots", 5), ("dw_flesh_mass", 5)]),
+               "_c1": room(rect(4, 118, 20, 132, 1), "flag", **_quiet), "_c2": room(rect(140, 118, 156, 132, 1), "flag", **_quiet), "_c3": room(rect(32, 4, 48, 16, 1), "flag", **_quiet), **{f"_crack_{i}": room(poly(*c), "crack", **_quiet) for i, c in enumerate(_CRACKS)}},
+        links=[([(78, 136), (78, 128)], 12, "flag"), ([(80, 108), (80, 90)], 12, "flag"), ([(80, 62), (80, 34)], 11, "flag"), ([(56, 122), (30, 122), (30, 102)], 8, "flag"), ([(102, 122), (130, 122), (130, 102)], 8, "flag"), ([(46, 84), (62, 84)], 7, "black"), ([(114, 84), (98, 84)], 7, "black"), ([(24, 74), (24, 54)], 7, "flag"), ([(136, 74), (136, 54)], 7, "flag"),
+               ([(36, 42), (54, 28)], 7, "flag"), ([(124, 42), (106, 28)], 7, "flag"), ([(32, 124), (16, 125)], 6, "flag"), ([(128, 124), (144, 125)], 6, "flag"), ([(54, 18), (44, 10)], 6, "flag"), ([(80, 8), (80, 0)], 7, "glass")],
+        solid_floors=("hole", "crack"), glows=[("crack", (120, 240, 90), 3.6, .50), ("hole", (110, 220, 90), 2.4, .16)],
+        floors={"flag": (DW + "grave_flags", .92), "black": (DW + "black_rock", .96), "vein": (DW + "black_veins", 1.0), "glass": (DW + "black_glass", .92), "hole": (DS + "fel_basin", .50), "crack": ("ashenvale_corruption/fel_pool_water", 1.0)},
+        walls={"wall": (CS + "wall_ruined_marble", .46), "rock": (DW + "black_rock", .60)}, cfg=dict(ao=0.42, lip_col=(0.5, 0.56, 0.5), deep_dark=0.34, foam_col=(130, 220, 110)),
+        bosses=[(30, 80, "King Tharaz"), (130, 78, "The Blackened Oracle"), (80, 77, "The Chained Abomination"), (80, 25, "The Heart Below")], final="The Heart Below", chests=[(11, 125), (149, 125), (39, 9)],
+        bits=[("ud_masonry_rubble", 2), ("den_rock_rubble", 1)],
+        dressing=_CHAINS + [*[("sm_stone_column", x, y, 8, "core") for x in (20, 40) for y in (79, 92, 101)], *[("sm_stone_column", x, y, 8, "core") for x in (120, 140) for y in (79, 92, 101)], ("dm_ogre_throne", 30, 75, 9, "core"), ("ds_magram_banner", 22, 73, 7, "core"), ("ds_magram_banner", 38, 73, 7, "core"), ("ds_horn_ring", 30, 96, 5, "core"),
+                            ("ashx_demon_skull_altar", 130, 74, 7, "core"), ("dw_candle_shrine", 122, 73, 5, "core"), ("dw_candle_shrine", 138, 73, 5, "core"), *[("ud_statue_armless", x, y, 7, "core") for x in (72, 88) for y in (102, 54, 44)], *[("fw_fel_brazier", x, y, 5, "core") for x, y in ((62, 64), (98, 64), (62, 88), (98, 88))],
+                            *[("kh_chain_anchor", x, y, 4, "core") for x, y in ((70, 60), (90, 60), (60, 72), (100, 72))], ("cs_empty_basin", 80, 119, 7, "core"), ("dw_stable_ruin", 9, 122, 6, "core"), ("dw_stable_ruin", 151, 122, 6, "core"), ("dw_stable_ruin", 36, 119, 5, "core"), ("ud_masonry_rubble", 26, 126, 3, "core"), ("ud_masonry_rubble", 134, 126, 3, "core"), ("dw_stable_ruin", 124, 119, 5, "core"), ("ds_jars_baskets", 17, 129, 3, "core"), ("ds_water_trough", 144, 130, 3, "core"), ("ds_jars_baskets", 45, 125, 2, "core"), ("ds_water_trough", 114, 125, 3, "core"), *[("ud_broken_column", x, y, 7, "core") for x, y in ((62, 112), (98, 111), (62, 126), (70, 112), (90, 110), (70, 126), (88, 128))], *[("ud_broken_column", x, y, 6, "core") for x, y in ((16, 38), (32, 38), (16, 52), (32, 52))],
+                            ("sarcophagus", 24, 48, 5, "core"), ("vz_drowned_shelf", 130, 44, 5, "core"), ("vz_drowned_shelf", 142, 44, 5, "core"), ("vz_drowned_shelf", 130, 50, 5, "core"), ("vz_drowned_shelf", 142, 50, 5, "core"), ("rf_void_crystals", 66, 30, 7, "core"), ("rf_void_crystals", 95, 30, 7, "core"),
+                            ("dw_tumour_growth", 60, 18, 8, "core"), ("dw_tumour_growth", 101, 18, 8, "core"), ("dw_hand_roots", 72, 34, 5, "core")],
+        packs=_pack(60, ((78, 138), "llsa"), ((64, 119), "latl"), ((92, 122), "aasat"), ((30, 112), "tlsl"), ((130, 112), "asaa"), ((80, 99), "ssal"), ((30, 90), "ttls"), ((130, 94), "aasat"), ((62, 77), "lsat"), ((80, 50), "lsalt"), ((22, 44), "tlst"), ((136, 40), "asaa"), ((56, 26), "lsat"))),
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED[_n], door=DOOR[_n], start=START[_n], more_doors=[DOWN[_n]], desc=DESC[_n], effects=EFFECTS[_n])
+KIT = CaveKit("hollow_below", PLANS)
+#: what tools/build_hollow_below_content.py asks
+FLOOR = PLANS
 BOSSES = {}
-SKIPPED = []
-
-
-def _props():
-    import glob
-    import os
-    _more_props()
-    for d in ("southern_needles/props", "cave_landmarks", "underdark/props", "stranglethorn/props", "desolace/props",
-              "caelora/props", "dungeon_props", "ashenvale_corruption/props", "feralas/writhing_deep_props"):
-        for f in glob.glob(f"assets/tiles/{d}/*.png"):
-            _LP._PROP_INDEX.setdefault(os.path.basename(f)[:-4], f)
-
-
-def _nearest_floor(seen, x, y, rad=6):
-    if (x, y) in seen:
-        return (x, y)
-    best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1) for dx in range(-rad, rad + 1)
-                if (x + dx, y + dy) in seen), default=None)
-    return None if best is None else (best[1], best[2])
+SKIPPED = KIT.E.SKIPPED
 
 
 def build_floor(name):
-    spec = FLOOR[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for (cx, cy, r, lobes, seed, squash) in spec["caverns"]:
-        chamber(b, cx, cy, r, lobes, seed, squash)
-    for pts, w0, w1 in spec["tubes"]:
-        for a, c in zip(pts, pts[1:]):                 # a bent tube comes out broken: one straight tube a leg
-            tube(b, [a, c], w0, w1, ph=0.4)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for (x0, y0, x1, y1, ch) in spec["rects"]:
-        b.rect(x0, y0, x1, y1, chamfer=ch)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for pts, w, seed in spec["rocks"]:
-        rock(zone, pts, w, seed)
-    for (px, py) in spec["pillars"]:                  # a column, two tiles square
-        for yy in (py, py + 1):
-            for xx in (px, px + 1):
-                zone.collision_layer[yy][xx] = "rock"
-                zone.set_tile(xx, yy, "dirt", "base")
-    from tools.handbuilt_vot_caves import _apply_pools
-    _apply_pools(zone, spec["pools"], shallow_only=False)
-    door, down = spec["door"], spec["down"]
-    for (px, py) in (door, down):
-        for d in (-1, 0, 1):
-            if 0 <= py + d < H:
-                zone.collision_layer[py + d][px] = None
-            if 0 <= px + d < W:
-                zone.collision_layer[py][px + d] = None
-    start = (door[0], door[1] - 4)
-    _seal(zone, start)
-    _LP.SKIPPED.clear()
-    _props()
-    _dress(b, spec)
-    SKIPPED.extend((name,) + s for s in _LP.SKIPPED)
-    _seal(zone, start)
-    seen = _reach(zone, start)
-    fixed = []
-    for (x, y, n) in spec["bosses"]:
-        spot = _nearest_floor(seen, x, y)
-        if spot is None:
-            raise AssertionError((name, "boss with no floor near its spot", n, x, y))
-        fixed.append((spot[0], spot[1], n))
-        BOSSES[n] = (name, spot[0], spot[1])
-    zone.heroic_boss_positions = []
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    missing = [t for t in fixed + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(door[0], door[1], "door"), (down[0], down[1], "way on")] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((name, "unreachable", missing))
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, (x0, y0, w, h) in spec["subzones"].items():
-        zone.add_subzone(rname, x0, y0, w, h)
+    zone, b = KIT.build(name)
+    BOSSES.update({n: (name, x, y) for (x, y, n) in zone.boss_positions})
     return zone, b
 
 
@@ -274,83 +188,20 @@ def build_all():
     return {f: build_floor(f)[0] for f in FLOORS}
 
 
-def build_burial_baked():
-    return build_floor(BURIAL)[0], None
-
-
-def build_depths_baked():
-    return build_floor(DEPTHS)[0], None
-
-
-def build_sanctuary_baked():
-    return build_floor(SANCTUARY)[0], None
+def generate_floor(name):
+    return KIT.generate(name)
 
 
 def trash(name):
-    """Packs of four and five, every one level 60 (the run is heroic only, so the heroic makes them elite). Each pack is
-    a centre and its mix; the members stand in a loose knot round it."""
-    ring = [(0, 0), (3, 1), (-3, 1), (1, -3), (-1, 3)]
-    P = {
-        BURIAL: (("Bone-Kept Kodo", "Burial Spirit-Light", "Unburied Rider", "Grave-Singer"), [
-            ((70, 120), "RRGW"), ((68, 90), "KWRW"), ((72, 78), "KWGRW"), ((48, 96), "RGRW"), ((46, 74), "KRGW"),
-            ((32, 86), "KWRW"), ((92, 92), "WWGR"), ((94, 68), "KRWG"), ((72, 58), "RGWRW"), ((96, 40), "KGRW"),
-            ((52, 30), "KWRG"), ((120, 30), "KWRW"), ((26, 34), "RGWW")]),
-        DEPTHS: (("Deep Root Lasher", "Spring-Fed Crawler", "Amberglass Stalker", "Shrinekeeper Sentinel"), [
-            ((86, 124), "CCSC"), ((64, 100), "LLCL"), ((96, 96), "CCSS"), ((50, 70), "LLCSL"), ((112, 76), "AACS"),
-            ((98, 56), "SCSC"), ((62, 54), "SCSS"), ((42, 92), "LLCL"), ((124, 66), "AASA"), ((80, 40), "SLACA"),
-            ((24, 44), "LCLS"), ((136, 104), "AACS")]),
-        SANCTUARY: (("Sanctuary Lancer", "Blackened Acolyte", "Blackstone Sentinel", "Throne Courtier"), [
-            ((76, 138), "LLSA"), ((66, 122), "LATL"), ((90, 122), "AASAT"), ((40, 112), "TLSL"), ((122, 112), "ASAA"),
-            ((78, 96), "SSAL"), ((32, 96), "TTLS"), ((124, 96), "AASAT"), ((66, 74), "LSAT"), ((80, 50), "LSALT"),
-            ((24, 44), "TLST"), ((136, 46), "ASAA"), ((66, 28), "LSAT")]),
-    }
-    names, packs = P[name]
-    key = dict(zip({BURIAL: "KWRG", DEPTHS: "LCAS", SANCTUARY: "LAST"}[name], names))
-    return [[(cx + dx, cy + dy, key[c], 60) for c, (dx, dy) in zip(mix, ring)] for (cx, cy), mix in packs]
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
 
 
 def trash_names():
     return {m for f in FLOORS for p in trash(f) for (_x, _y, m, _l) in p}
 
 
-EFFECTS = {
-    BURIAL: dict(shade={"layer": "shade_cave_vignette", "strength": 0.34},
-                 light={"layer": "light_crystal_cave", "strength": 0.16, "breathe": 0.35},
-                 particles={"sprites": ["p_mote_arcane"], "count": 6, "size": 0.35, "fall": -2, "wind": 0,
-                            "sway": 6, "spin": 0}),
-    DEPTHS: dict(shade={"layer": "shade_cave_vignette", "strength": 0.3},
-                 light={"layer": "light_crystal_cave", "strength": 0.22, "breathe": 0.3},
-                 particles={"sprites": ["p_mote_arcane"], "count": 5, "size": 0.35, "fall": -3, "wind": 0,
-                            "sway": 6, "spin": 0}),
-    SANCTUARY: dict(shade={"layer": "shade_cave_vignette", "strength": 0.38},
-                    light={"layer": "light_crystal_cave", "strength": 0.14, "breathe": 0.4},
-                    particles={"sprites": ["p_spore_fel"], "count": 5, "size": 0.35, "fall": -1, "wind": 0,
-                               "sway": 6, "spin": 0}),
-}
-
-
-def generate_floor(name):
-    zone, _b = build_floor(name)
-    from world.dungeon_packs import attach_packs
-    avoid = [DOOR[name], DOWN[name]] + [tuple(b[:2]) for b in zone.boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in trash(name)], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in getattr(zone, "chest_spots", []):
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS[name].items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
 if __name__ == "__main__":
-    zs = build_all()
-    for f, z in zs.items():
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(f, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions))
-    print("skipped", SKIPPED)
-    for f in FLOORS:
-        z = zs[f]
-        bad = [(x, y, m) for p in trash(f) for (x, y, m, _l) in p if not z.is_walkable(x, y)]
-        print(f, "packs in rock:", bad)
+    for n in FLOORS:
+        z = generate_floor(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])

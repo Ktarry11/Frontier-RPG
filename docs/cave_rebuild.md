@@ -128,6 +128,9 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Coral Throne | The prince has got a throne in the room before hers, and it's the same as hers, only littler |
 | The Black Chimneys | The expedition's air pump's still going, and the line off it runs over the edge and into the fire |
 | The Drowned Lantern | The lamplighter's still on his round: every lamp behind him's lit, and every one in front of him's dark |
+| The Hollow Below: The Ancient Burial Grounds | The whole floor's the inside of one kodo the size of a town. You walk up its spine, the side rooms are down its ribs, and one of its eyes is still lit |
+| The Hollow Below: The Hidden Depths | The kodo's hoofprints go down to the lake and into it, and there aren't any coming out |
+| The Hollow Below: The Forgotten Sanctuary | There's a chain with links as big as a horse running through every hall in the city, and they all go to the same pit |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and
