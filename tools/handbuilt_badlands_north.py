@@ -1,31 +1,28 @@
 """
 Hand-built Badlands North (200x170), levels 35-41: the Badlands with the American desert Southwest laid over them
-(claude/badlands_gorge_steppes_brief.md).
+(claude/badlands_gorge_steppes_brief.md). Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 8 Dec 2026: the Badlands are 35-47, built zone by zone after the Wetlands, "bit of both" classic and reimagined,
-from the art the game already has ("We have 1000s of art props"). The twist is THE DOUBLED LAND: two deserts came down
-on top of each other. Utah and Arizona slickrock, banded buttes and slot canyons sit in among the Badlands' red ground,
-and under it all Uldaman's titan vault woke at the Integration. Its stone keepers are out on the land cataloguing what
-came through, and whatever doesn't fit their records they turn to stone.
+ONE GREAT SLAB, SMASHED. When Utah came down on top of the Badlands it came down as a single slab of banded sandstone, and it broke. In the
+middle of the map the pieces still fit together, and the cracks between them are the Slot Canyons, two abreast and forty feet deep. The
+further out you go the further the pieces have slid, until the last of them are buttes standing by themselves in the flats. Under it all
+Uldaman's titan vault woke at the Integration, and its keepers are out on the land cataloguing what came through.
 
     The Algaz Road ........ west edge (2,80): in from the Dun Algaz pass out of the Wetlands
-    The Uldaman Dig ....... north-west (50,34): the old dwarven dig, the titan doors (Uldaman, the dungeon) at (46,18)
+    The Uldaman Dig ....... north-west (50,34): the old dwarven dig in its quarry, the titan doors (46,18)
     The Trogg Runs ........ west middle (36,60): where the troggs pour out of the dig
-    The Slot Canyons ...... the middle (100,80): the graft, narrow red canyons through banded rock
-    The Dustbelch Mounds .. north-east (160,40): the ogres' mounds, and their grotto (this map's cave) at (176,24)
+    The Slot Canyons ...... the middle (100,96): where the cracks are narrowest
+    The Dustbelch Mounds .. north-east (160,40): the ogres' mounds, and their grotto (176,24)
     The First Statues ..... east (150,104): the keepers' first catalogue ground, travellers turned to stone
-    The Buttes ............ south-east (160,140): banded buttes, Monument Valley's, standing over the flats
-    The Kargath Road ...... south edge (46,168): down to Kargath, the Badlands' town, and on to the south
+    The Buttes ............ south-east (160,140): the pieces that slid furthest
+    The Kargath Road ...... south edge (46,168): down to Kargath and on to the south
 
-HARD CONTRACTS (world/portal_manager.py)
-  (2, 80)     <-> Wetlands South       the Dun Algaz pass (196,150)
-  (46, 168)   <-> Kargath              its north gate
-  (46, 16)    <-> Uldaman              the dungeon's door, when Uldaman goes in
-  (176, 24)   <-> Dustbelch Grotto     the cave
+HARD CONTRACTS (world/portal_manager.py): (2,80) Wetlands South, (46,168) Kargath, (46,16) Uldaman, (176,24) Dustbelch Grotto.
+The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/badlands/baked_north"
@@ -43,97 +40,59 @@ PORTALS = {(2, 80): "Wetlands South", (46, 168): "Kargath", (46, 16): "Uldaman",
 ARRIVALS = [(5, 80), (46, 165), (46, 19), (176, 27)]
 START = (8, 80)
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
-    # in from the pass, east along the old dwarven road, north of the slot canyons, then down to the statues
-    "algaz":    ([(1, 80), (18, 82), (36, 78), (54, 74), (74, 70), (94, 66), (114, 66), (132, 76), (144, 90),
-                  (150, 104)], 3.2),
+    # in from the pass, east along the old dwarven road, along the top of the slot canyons, then down to the statues
+    "algaz":    ([(1, 80), (18, 82), (36, 78), (54, 74), (74, 66), (94, 62), (116, 62), (134, 74), (144, 90), (150, 104)], 3.2),
     # north off it to the dig and the titan doors
     "dig":      ([(36, 78), (40, 60), (44, 42), (46, 30), (46, 19)], 3.0),
     # south off it down to Kargath's gate
     "kargath":  ([(54, 74), (52, 100), (48, 124), (46, 146), (46, 169)], 3.2),
     # east from the road up to the ogre mounds
-    "mounds":   ([(114, 66), (130, 56), (148, 48), (162, 40), (176, 28)], 2.6),
-    # out to the buttes, a track that ends at a lone hoodoo
-    "buttes":   ([(150, 104), (156, 122), (162, 138), (168, 150)], 2.2),
+    "mounds":   ([(116, 62), (130, 54), (148, 48), (162, 40), (176, 28)], 2.6),
+    # out to the buttes, a track that gives up
+    "buttes":   ([(150, 104), (156, 122), (162, 138), (166, 146)], 2.2),
 }
+S = Shapes(W, H, seed=35)
+MID = (100, 98)
+_SEEDS = S.scatter(-20, -20, 222, 192, 21, seed=4, jitter=0.33)
 
-RIVERS = []   # no running water in the Badlands
-FORDS = []
 
-#: water's scarce: a spring under the dig and the cattle tank the keepers keep clean (cx, cy, rx, ry, rot, phase)
-LAKES = {"spring": [(28, 40, 5, 3, 0.3, 0.6), (112, 130, 4, 3, 0, 1.4)]}
+def _gap(x, y):
+    """How far the pieces have slid: two abreast in the middle, a day's ride at the edges."""
+    d = np.hypot((x - MID[0]) / 1.15, y - MID[1])
+    return 5.4 + 13.5 * np.clip((d - 30) / 62, 0, 1) ** 1.25
+
+
+SLAB = S.outside(S.cracked(_SEEDS, _gap, wander=1.8, seed=2))
+#: what's been kept clear: the dig's quarry, the ogres' ground, the statues, the troggs, and the places in the canyons with room to stand
+OPEN = S.many([S.ell(46, 33, 17, 15, 0, 1.6, seed=5), S.ell(160, 40, 19, 13, 0, 1.6, seed=6), S.ell(150, 105, 15, 11, 0, 1.6, seed=7),
+               S.ell(33, 60, 11, 9, 0, 1.4, seed=8), S.ell(98, 97, 7, 5.5, 0, 1, seed=9), S.ell(122, 97, 8, 6, 0, 1, seed=10), S.ell(101, 91, 5, 4),
+               S.ell(161, 129, 5, 4), S.ell(165, 145, 6, 5), S.ell(8, 80, 11, 9), S.ell(46, 163, 9, 9), S.ell(112, 130, 7, 5)])
+RIM = S.outside(S.poly([(-20, 70), (6, 66), (9, 44), (6, 24), (16, 10), (34, 8), (60, 6), (84, 10), (108, 5), (130, 9), (152, 5), (184, 8), (194, 24),
+                        (189, 48), (195, 74), (190, 100), (196, 124), (197, 160), (178, 165), (150, 160), (120, 165), (92, 161), (66, 164), (60, 190),
+                        (34, 190), (32, 162), (12, 160), (5, 136), (10, 110), (-20, 92)], rough=2.4, seed=12))
+RIVERS, FORDS, WOODS, BELTS = [], [], [], []
+LAKES = {"spring": [(28, 44, 5, 3, 0.3, 0.6), (112, 130, 4, 3, 0, 1.4)]}
 DEEP_SHRINK = {"spring": 2.6}
-
-# ---- rock: the buttes and mesas (the graft), the slot canyons' walls, the dig's quarry faces
-MESAS = [
-    (160, 140, 12, 8, 0), (186, 124, 8, 14, 0), (132, 150, 7, 6, 0),       # the buttes
-    (120, 24, 10, 7, 0), (84, 22, 12, 8, 0), (190, 70, 8, 16, 0),          # the north mesas, the east wall
-    (20, 120, 10, 14, 0), (90, 146, 12, 8, 0), (70, 122, 6, 5, 0),         # the west mesa, the south rocks
-    (24, 18, 10, 6, 0),                                                  # the dig's quarry face
-    (100, 42, 9, 6, 20), (138, 70, 6, 5, 0), (76, 48, 5, 4, 0),          # the middle mesas
-    (126, 130, 5, 6, 0), (22, 150, 6, 5, 0),
-]
-#: THE SLOT CANYONS: banded rock with narrow, winding canyons cut through it, wide enough to walk two abreast
-SLOT_ROCK = [(100, 100, 24, 19, 0)]
-RIDGES = [
-    ([(64, 34), (70, 48), (68, 62)], 3.0),          # the dig's east rim
-]
-
-WOODS = []          # no forest in the Badlands: the mesas and the canyons are the walls
-BELTS = []
-
 CLEARINGS = [(46, 34, 10, 7), (160, 42, 10, 7), (150, 104, 8, 6)]
-#: slickrock: pale banded sandstone showing through the red
-BLUEBELL_PATCHES = [(100, 100, 22, 18), (160, 128, 16, 8), (80, 30, 12, 6), (124, 40, 10, 6)]
+BLUEBELL_PATCHES = []
 #: the keepers' catalogue ground: the red bleached pale where they've walked, stone dust over everything
-CORRUPT_PATCHES = [(150, 104, 14, 10), (140, 118, 8, 6)]
-#: the ogres' fire pits and burned ground
-BURNED_PATCHES = [(160, 40, 9, 6)]
-#: the dig's terraces and the old dwarven flagstones at the titan doors
-PAVED_PATCHES = [(46, 24, 8, 5), (40, 40, 6, 4)]
+CORRUPT_PATCHES = [(150, 104, 14, 10)]
+BURNED_PATCHES = [(160, 40, 9, 6)]                      # the ogres' fire pits
+PAVED_PATCHES = [(46, 24, 8, 5), (40, 40, 6, 4)]        # the dig's terraces and the old flagstones at the titan doors
 LUSH = 0.0
-
 #: a hidden way in (tools/handbuilt_skull_zones.EXTRA_DOORS): kept clear, with its cover in front
 HIDDEN_DOOR = (190, 152)
-GAPS = [
-    ("ell", 2, 80, 6, 5), ("ell", 46, 168, 6, 6), ("ell", 46, 18, 6, 5), ("ell", 176, 26, 5, 4),
-    ("ell", 46, 34, 12, 9), ("ell", 160, 42, 12, 8), ("ell", 150, 104, 10, 8),
-    ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
-    # the canyon mouths, so each canyon opens onto the flats
-    ("ell", 76, 92, 4, 3), ("ell", 124, 92, 4, 3), ("ell", 76, 110, 4, 3), ("ell", 124, 110, 4, 3),
-    ("ell", 96, 81, 3, 4), ("ell", 96, 119, 3, 4),
-]
-
-
-def _slot_rock(gx, gy):
-    """The slot canyons: a block of banded rock with three winding canyons cut through it, each about four wide."""
-    gx = np.asarray(gx, float)
-    gy = np.asarray(gy, float)
-    block = np.full(np.shape(gx), -99.0)
-    for (cx, cy, rx, ry, _r) in SLOT_ROCK:
-        d = np.sqrt(((gx - cx) / rx) ** 2 + ((gy - cy) / ry) ** 2)
-        block = np.maximum(block, (1 - d) * min(rx, ry) + 0.8 * np.sin(gx * 0.31) * np.cos(gy * 0.27))
-    # the canyons: sinuous lines through the block, cut back out of it
-    cut = np.full(np.shape(gx), -99.0)
-    for (y0, amp, ph) in ((92, 4.0, 0.0), (110, 4.0, 2.4)):
-        line = y0 + amp * np.sin(gx * 0.16 + ph)
-        cut = np.maximum(cut, 1.7 - np.abs(gy - line))
-    for (x0, amp, ph) in ((96, 3.0, 0.8),):
-        line = x0 + amp * np.sin(gy * 0.18 + ph)
-        cut = np.maximum(cut, 1.6 - np.abs(gx - line))
-    return np.minimum(block, -cut)
-
-
-class _Spec(E.Spec):
-    def cliff_raw(self, gx, gy):
-        return np.maximum(super().cliff_raw(gx, gy), _slot_rock(gx, gy))
-
-
-SPEC = _Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-             mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-             rim={}, rock_rim={"north": 6, "east": 5, "south": 5, "west": 5}, gaps=GAPS, fords=FORDS,
-             thicket=None)
+GAPS = [("ell", 2, 80, 6, 5), ("ell", 46, 168, 6, 6), ("ell", 46, 18, 6, 5), ("ell", 176, 26, 5, 4), ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5)]
+ROCK = (SLAB - OPEN) + RIM
+SPEC = ZoneSpec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, clearings=CLEARINGS, gaps=GAPS, rock=ROCK, road_corridor=1.6)
+QUARRY = S.ell(46, 32, 19, 16, 0, 1.0, seed=13)
+dress_module(globals(), SPEC, sunk=[(QUARRY, 1.2), (S.ell(46, 31, 13, 11, 0, 0.8, seed=14), 1.2)], rock_h=3.4,
+             ground=[("sand", "southern_needles/materials/sn_red_sand.png", S.ell(100, 98, 52, 42, 0, 4, seed=15), 0.9, 10.0),
+                     ("sage", "southern_needles/materials/sn_desert_scrub.png", S.poly([(-20, 110), (40, 96), (46, 130), (90, 146), (150, 150), (200, 118), (220, 200), (-20, 200)], 4, seed=16), 0.85, 9.0),
+                     ("dug", "southern_needles/materials/sn_dry_mud.png", QUARRY, 1.0, 2.0)],
+             floor=[("top", ("southern_needles/materials/sn_sandstone_pale.png", 0.96), ROCK.grow(-2.6) - RIM.grow(2)),
+                    ("band", "southern_needles/materials/sn_layered_stone.png", RIM.grow(-3.0))])
 
 
 def plaza_field(P, wp):
@@ -147,6 +106,7 @@ def satyr_field(P, wp):
 
 
 #: the people out in the zone (Kargath gives most of the quests; tools/build_badlands_people.py)
+
 NPC_POSITIONS = {
     "bn_dig_foreman": (56, 40),        # a dwarf of the old excavation, who stayed when the doors opened
     "bn_geologist": (126, 100),        # an Earthborn geologist from Moab, reading the doubled rock
@@ -213,7 +173,7 @@ def build_layout():
 
 
 NO_TREES = [(46, 26, 12, 10), (160, 40, 12, 8), (150, 104, 10, 8), (8, 80, 8, 6), (46, 162, 6, 6),
-            (100, 100, 26, 21)]
+            (100, 98, 34, 28)]
 
 
 def open_ground(L):
