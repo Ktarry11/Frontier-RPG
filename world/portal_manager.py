@@ -1322,7 +1322,7 @@ class PortalManager:
             },
             "The Spire's Root: The Brace Halls": {
                 (90, 0): ("The Spire's Root", 85, 119),    # back up to the Foundation Gate
-                (179, 71): ("The Spire's Root: The Anchor Heart", 4, 22),       # down to the anchor
+                (179, 71): ("The Spire's Root: The Anchor Heart", 5, 20),       # down to the anchor
             },
             "The Spire's Root: The Anchor Heart": {
                 (0, 20): ("The Spire's Root: The Brace Halls", 175, 73),        # back up to the Aetherian brace

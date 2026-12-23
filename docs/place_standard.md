@@ -48,7 +48,9 @@ are the same ones, moved into the new walls. Anything he's signed off isn't touc
 
 ## Zones, subzones and towns
 
-The same ideas, outdoors. After the dungeons, one zone gets done first and Kyle walks it before the rest follow.
+The same ideas, outdoors, for every open zone once the caves and dungeons are done. Kyle, 22 Dec 2026: "just get you to grind out all the open world
+zones after ... won't have much hands on over the next 2 to 3 days." So he gets before and after pictures of the first one, and the work carries on
+unless he says it's wrong. One zone to a push, so any one can be taken back by itself. The starting zones go last.
 Kyle, 22 Dec 2026: "None of the zones really bugged me. But a lot of them kind of felt like they're just missing....something? ... Like they're not
 capturing the RPG feel. So lets just focus on caves and Dungeons first", and "Improve what's present than tacking on 100 new things." So
 it's what's already there made to mean something. It isn't more quests, more people or more props.

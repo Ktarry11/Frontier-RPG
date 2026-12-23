@@ -28,15 +28,16 @@ THE SPIRE'S ROOT: THE ANCHOR HEART (170x150)
         6 Hierarch Cassius Morvaine          leads the push, and has bound himself to the anchor to take it
     then the fast exit, one way, back up to the palace isle
 
+Rebuilt 22 Dec 2026 (Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible") on
+tools/cave_kit.py: the same rooms, bosses, fights, loot, quests and the same silence about the cut. What you remember: up top there's a vault with
+all the old thrones in it, five of them, and each one's bigger than the last. And at the bottom you walk out over nothing on a bridge, and the thing at
+the far end's what's holding the city up.
+
 HARD CONTRACTS (world/portal_manager.py)
   the Undervaults' DOOR (85,0) <-> Aurelion (112,112); STAIR_DOWN (85,123) <-> the Brace Halls' STAIR_UP (90,0);
   the Brace Halls' STAIR_DOWN (179,71) <-> the Anchor Heart's STAIR_UP (0,20); FAST_EXIT (169,95) -> Aurelion
 """
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
-from tools.handbuilt_lapidary import _path, _shape, _reach, _seal, _dress, _snap  # noqa: F401 (shared helpers)
-from tools import handbuilt_lapidary as _LP
-from tools.handbuilt_oubliette import _more_props
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Spire's Root"
 VAULTS = NAME
@@ -61,241 +62,7 @@ STAIR_DOWN = {VAULTS: (85, 123), BRACES: (179, 71)}
 STAIR_UP = {BRACES: (90, 0), HEART: (0, 20)}
 FAST_EXIT = {HEART: (169, 95)}
 
-#: walled off and baked as a drop: the anchor's shaft through the Rotunda
-SHAFT = (83, 63, 97, 77)
-#: the Anchor Heart: a diamond round the anchor, centre and radii, and the anchor itself (solid)
-DIAMOND = (115, 95, 38, 32)
-ANCHOR = (111, 91, 119, 99)
-
-
-FLOOR = {
-    VAULTS: dict(
-        size=(170, 124), start=(85, 4),
-        rooms={
-            "The Breach Stair":     ("rect", 74, 2, 96, 15, 2),
-            "The Long Undervault":  ("rect", 70, 16, 100, 90, 2),
-            "The West Vaults":      ("rect", 46, 22, 64, 36, 1),
-            "The Record Vault":     ("rect", 46, 48, 64, 62, 1),
-            "The East Vaults":      ("rect", 106, 22, 124, 36, 1),
-            "The Treasury Vault":   ("rect", 130, 40, 152, 58, 2),
-            "The Foundation Gate":  ("rect", 62, 96, 108, 116, 3),
-            "The Old Cistern":      ("rect", 18, 40, 34, 82, 2),
-        },
-        passages=[([(85, 0), (85, 4)], 5),
-                  ([(64, 29), (70, 29)], 4), ([(64, 55), (70, 55)], 4),
-                  ([(100, 29), (106, 29)], 4), ([(124, 29), (141, 29), (141, 40)], 4),
-                  ([(46, 29), (26, 29), (26, 40)], 4),                  # a way round by the old cistern
-                  ([(26, 82), (26, 88), (70, 88)], 4),
-                  ([(85, 90), (85, 96)], 6),
-                  ([(85, 116), (85, 123)], 5)],                         # down to the brace halls
-        cells=[(46, 72, 56, 80), (114, 70, 124, 78), (150, 64, 158, 72)],
-        cell_links=[([(56, 76), (70, 76)], 2), ([(100, 74), (114, 74)], 2), ([(141, 58), (154, 64)], 2)],
-        pillars=[(74, 22), (94, 22), (74, 34), (94, 34), (74, 46), (94, 46), (74, 58), (94, 58), (74, 70), (94, 70),
-                 (74, 82), (94, 82), (70, 102), (98, 102), (70, 110), (98, 110)],
-        bosses=[(85, 48, "Siege-Marshal Helmund Bramm"), (85, 106, "The Root Sentinel")],
-        heroic_bosses=[(141, 49, "Halverd, the Last Spireguard")],
-        doors=[DOOR[VAULTS], STAIR_DOWN[VAULTS]],
-        dressing=[("ab_standard", 78, 6, 4, True), ("ab_standard", 92, 6, 4, True),
-                  ("ab_war_table", 84, 30, 3, True), ("ae_candelabra", 72, 40, 3, True),
-                  ("ae_candelabra", 98, 40, 3, True), ("ab_knight_statue", 48, 24, 4, True),
-                  ("ab_plate_shelves", 62, 24, 3, True), ("cs_scroll_crate", 50, 58, 3, True),
-                  ("ab_lectern", 60, 50, 3, True), ("ab_vault_door", 150, 42, 4, True),
-                  ("ab_armour_rack", 110, 24, 3, True), ("ab_lance_rack", 120, 34, 3, True),
-                  ("sk_dry_fountain", 26, 60, 4, True), ("sk_broken_column", 22, 46, 4, True),
-                  ("sk_ancient_arch", 85, 94, 5, False), ("ae_gold_doorway", 85, 98, 5, False),
-                  ("sk_dormant_golem", 66, 112, 4, True), ("sk_dormant_golem", 104, 112, 4, True)],
-    ),
-    BRACES: dict(
-        size=(180, 150), start=(90, 4),
-        rooms={
-            "The Rotunda":          ("rect", 68, 48, 112, 92, 10),
-            "The Kharad Brace":     ("rect", 4, 54, 62, 88, 3),
-            "The Aetherian Brace":  ("rect", 118, 58, 174, 84, 3),
-            "The Veyr Brace":       ("rect", 76, 98, 104, 132, 2),
-            "The Cut":              ("rect", 70, 132, 110, 146, 1),
-        },
-        passages=[([(90, 0), (90, 48)], 6),
-                  ([(62, 71), (68, 71)], 8), ([(112, 71), (118, 71)], 8),
-                  ([(90, 92), (90, 98)], 6),
-                  ([(174, 71), (179, 71)], 5)],                         # down to the anchor heart
-        cells=[(20, 20, 30, 30), (150, 30, 160, 40), (20, 110, 30, 120)],
-        cell_links=[([(25, 30), (25, 54)], 2), ([(155, 40), (155, 58)], 2), ([(25, 88), (25, 110)], 2)],
-        pillars=[(10, 60), (10, 80), (56, 60), (56, 80), (124, 62), (124, 78), (166, 62), (166, 78)],
-        bosses=[(28, 71, "The Stone Hand"), (150, 71, "Grand Artificer Isembard Tolle")],
-        heroic_bosses=[],
-        doors=[STAIR_UP[BRACES], STAIR_DOWN[BRACES]],
-        dressing=[("ff_giant_hand", 12, 70, 7, True), ("sk_giant_stair", 46, 58, 5, True),
-                  ("sk_ancestor_pillar", 40, 84, 5, True), ("sk_giant_head", 18, 58, 5, True),
-                  ("ae_crystal_stand", 168, 70, 4, True), ("sk_crystal_spire", 132, 64, 5, True),
-                  ("ab_crane", 140, 80, 5, True), ("ab_crystal_lathe", 158, 62, 4, True),
-                  ("sk_broken_channel", 84, 106, 4, True), ("vy_rune_pillar_broken", 98, 116, 4, True),
-                  ("vy_rune_pillar_broken", 80, 124, 4, True), ("sk_broken_column", 100, 140, 4, False),
-                  ("sk_gravity_cradle", 74, 56, 4, True), ("sk_gravity_cradle", 106, 84, 4, True)],
-    ),
-    HEART: dict(
-        size=(170, 150), start=(4, 20),
-        rooms={
-            "The Long Bridge":      ("rect", 0, 17, 56, 23, 0),
-            "The Choir Ledge":      ("lobes", [(66, 30, 12, 9), (76, 42, 8, 6)]),
-        },
-        passages=[([(0, 20), (4, 20)], 4),
-                  ([(54, 20), (64, 26)], 6),                            # off the bridge onto the ledge
-                  ([(80, 46), (96, 68), (106, 82)], 6),                 # down from the ledge into the heart
-                  ([(153, 95), (169, 95)], 4)],                         # the fast exit
-        cells=[(40, 50, 48, 58), (140, 40, 148, 48), (100, 136, 108, 144)],
-        cell_links=[([(60, 36), (44, 50)], 2), ([(128, 74), (144, 48)], 2), ([(114, 122), (104, 136)], 2)],
-        pillars=[(96, 80), (134, 80), (96, 108), (134, 108)],
-        bosses=[(68, 30, "Cutter-General Odalys Vantren"), (115, 80, "Hierarch Cassius Morvaine")],
-        heroic_bosses=[],
-        doors=[STAIR_UP[HEART], FAST_EXIT[HEART]],
-        dressing=[("ab_crane", 58, 24, 5, True), ("ab_crystal_lathe", 74, 26, 4, True),
-                  ("ab_standard", 62, 38, 4, True), ("sk_crystal_spire", 92, 92, 5, True),
-                  ("sk_crystal_spire", 138, 98, 5, True), ("sk_crystal_gold", 115, 118, 4, True),
-                  ("sk_crystal_blue", 104, 74, 3, True), ("sk_crystal_blue", 128, 112, 3, True),
-                  ("sk_float_crystal", 115, 100, 12, True)],          # the anchor itself, over its solid core
-    ),
-}
-
-BOSSES = {}
-SKIPPED = []
-
-
-def _diamond(b, zone):
-    cx, cy, rx, ry = DIAMOND
-    for y in range(zone.height):
-        for x in range(zone.width):
-            if abs(x - cx) / rx + abs(y - cy) / ry <= 1.0:
-                b._open(x, y)
-
-
-def build_floor(name):
-    spec = FLOOR[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    if name == HEART:
-        _diamond(b, zone)
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    walled = {BRACES: [SHAFT], HEART: [ANCHOR]}.get(name, [])
-    for (x0, y0, x1, y1) in walled:                    # the shaft and the anchor: nobody walks there
-        for y in range(y0, y1 + 1):
-            for x in range(x0, x1 + 1):
-                zone.collision_layer[y][x] = "rock"
-    for (x, y) in spec["pillars"]:
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-        for xx in (dx - 1, dx, dx + 1):
-            if 0 <= xx < W:
-                zone.collision_layer[dy][xx] = None
-    _seal(zone, spec["start"])
-    _LP.SKIPPED.clear()
-    _more_props()
-    _dress(b, spec)
-    SKIPPED.extend((name,) + s for s in _LP.SKIPPED)
-    _seal(zone, spec["start"])
-    fixed, heroic = [], []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    for (x, y, n) in spec["heroic_bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "heroic boss standing in rock", n, x, y))
-        heroic.append((x, y, n))
-    zone.heroic_boss_positions = heroic
-    for (x, y, n) in fixed + heroic:
-        BOSSES[n] = (name, x, y)
-    zone.boss_position = fixed[-1][:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((name, "unreachable", missing))
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        if r[0] == "rect":
-            _k, x0, y0, x1, y1 = r[:5]
-        else:
-            x0 = min(cx - rx for (cx, cy, rx, ry) in r[1])
-            x1 = max(cx + rx for (cx, cy, rx, ry) in r[1])
-            y0 = min(cy - ry for (cx, cy, rx, ry) in r[1])
-            y1 = max(cy + ry for (cx, cy, rx, ry) in r[1])
-        zone.add_subzone(rname, x0, y0, x1 - x0 + 1, y1 - y0 + 1)
-    if name == HEART:
-        cx, cy, rx, ry = DIAMOND
-        zone.add_subzone("The Anchor Heart", cx - rx, cy - ry, 2 * rx + 1, 2 * ry + 1)
-    return zone, b
-
-
-def build_all():
-    BOSSES.clear()
-    SKIPPED.clear()
-    return {f: build_floor(f)[0] for f in FLOORS}
-
-
-def build_vaults_baked():
-    return build_floor(VAULTS)[0], None
-
-
-def build_braces_baked():
-    return build_floor(BRACES)[0], None
-
-
-def build_heart_baked():
-    return build_floor(HEART)[0], None
-
-
-def trash(name):
-    """Packs of four and five, all 60. The Ascendancy's push all the way down, and what the push woke up: the palace's
-    own guardians in the Undervaults, the braces' stone in the halls, the anchor's crystal at the heart."""
-    T = []
-
-    def pack(*spots):
-        T.append([(x, y, m, 60) for (x, y, m) in spots])
-
-    if name == VAULTS:
-        VG, SP, RW = "Ascendancy Vanguard", "Ascendancy Vault-Sapper", "Undervault Warden"
-        pack((80, 10, VG), (90, 10, VG), (84, 13, SP), (88, 7, SP))
-        pack((78, 26, VG), (90, 28, SP), (84, 24, VG), (86, 36, RW), (80, 32, SP))
-        pack((52, 28, RW), (58, 32, RW), (50, 34, SP), (60, 26, VG))
-        pack((112, 28, VG), (118, 30, SP), (114, 34, VG), (120, 26, RW))
-        pack((80, 66, RW), (90, 64, RW), (84, 72, VG), (86, 78, SP), (78, 76, RW))
-        pack((24, 52, RW), (28, 64, RW), (22, 72, SP), (30, 76, VG))
-    elif name == BRACES:
-        BC, LA, BG = "Ascendancy Brace-Cutter", "Ascendancy Lens-Adept", "Brace-Stone Golem"
-        pack((88, 20, BC), (92, 26, LA), (88, 32, BC), (92, 40, LA))
-        pack((80, 54, BG), (100, 54, BC), (74, 86, LA), (104, 86, BG), (90, 52, BC))
-        pack((48, 64, BG), (52, 76, BG), (40, 70, BG), (56, 70, BC))
-        pack((126, 70, BC), (136, 74, LA), (132, 78, BC), (138, 70, LA), (128, 66, BC))
-        pack((86, 104, BG), (94, 110, BG), (88, 118, BC), (92, 124, LA))
-    else:
-        AB, CS, HE = "Ascendancy Anchor-Binder", "Choir Shard", "Heart-Crystal Elemental"
-        pack((10, 20, AB), (18, 19, AB), (26, 21, CS), (34, 20, CS))
-        pack((60, 26, AB), (72, 34, CS), (58, 34, AB), (70, 38, CS), (66, 38, AB))
-        pack((100, 94, HE), (104, 88, CS), (102, 100, CS), (106, 92, HE))
-        pack((130, 90, HE), (136, 96, CS), (128, 100, HE), (122, 108, CS), (140, 94, AB))
-        pack((104, 112, HE), (110, 118, CS), (118, 114, AB), (112, 106, HE))
-    return T
-
-
-def trash_names():
-    return {m for f in FLOORS for p in trash(f) for (_x, _y, m, _l) in p}
-
-
+SK, CG = "sky/ground/", "caelora/ground/cs_"
 EFFECTS = {
     VAULTS: dict(shade={"layer": "shade_cave_vignette", "strength": 0.24},
                  light={"layer": "light_crystal_cave", "strength": 0.14, "breathe": 0.2},
@@ -311,28 +78,119 @@ EFFECTS = {
                            "spin": 0}),
 }
 
+_STONE = [("sk_ancestor_pillar", 5), ("sk_broken_column", 4), ("sk_fallen_column", 3), ("sk_cold_brazier", 3)]
+_CRYS = [("sk_crystal_blue", 4), ("sk_crystal_spire", 5), ("sk_crystal_slab", 4), ("sk_crystal_dim", 4)]
+_nave = [("sk_ancestor_pillar", x, y, 7, "core") for x in (69, 101) for y in (24, 38, 52, 66, 80)] + [("ae_candelabra", x, y, 4, "core") for x in (69, 101) for y in (31, 59, 73)]
+#: the old thrones, in order
+_thrones = [("dm_chair", 41, 25, 2, "core"), ("dm_throne", 44, 26, 3, "core"), ("ae_golden_throne", 48, 26, 4, "core"), ("ab_command_seat", 53, 27, 5, "core"), ("ae_golden_throne", 45, 36, 6, "core")]
+#: what hangs over nothing: every platform's own rock, showing underneath it
+_BRIDGE, _DIAMOND = (0, 13, 60, 27), ((115, 58), (158, 95), (115, 132), (72, 95))
+_drop = lambda d: tuple((x, y + d) for x, y in _DIAMOND)
+PLANS = {
+    VAULTS: dict(
+        region=REGION, slug="spires_root", baked=BAKED[VAULTS], seed=1060, size=(170, 124), door=DOOR[VAULTS], start=(85, 6), more_doors=[STAIR_DOWN[VAULTS]], desc=DESC[VAULTS], effects=EFFECTS[VAULTS],
+        rooms={"The Breach Stair": room(rect(69, 2, 101, 16, 2), "slabs", edge=[]), "The Long Undervault": room(rect(64, 17, 106, 90, 2), "slabs", edge=[]), "The West Vaults": room(rect(38, 19, 57, 38, 1), "silver", edge=[]),
+               "The Record Vault": room(rect(38, 46, 57, 63, 1), "carpet", edge=[]), "The East Vaults": room(rect(113, 19, 132, 38, 1), "silver", edge=[]), "The Treasury Vault": room(rect(134, 44, 158, 63, 2), "gold", edge=[]),
+               "The Foundation Gate": room(rect(55, 95, 115, 118, 3), "temple", edge=_STONE), "The Old Cistern": room(rect(9, 40, 31, 86, 2), "wet", edge=[("sk_ruin_corner", 4), ("sk_rubble_flowers", 3), ("sk_vine_column", 5)]),
+               "_c1": room(rect(38, 69, 56, 79, 1), "slabs", edge=[]), "_c2": room(rect(114, 69, 131, 80, 1), "slabs", edge=[]), "_c3": room(rect(148, 71, 164, 83, 1), "gold", edge=[])},
+        links=[([(85, 6), (85, 24)], 17, "slabs"), ([(48, 28), (68, 28)], 9, "slabs"), ([(48, 55), (68, 55)], 9, "slabs"), ([(102, 28), (118, 28)], 9, "slabs"), ([(128, 30), (146, 30), (146, 50)], 9, "slabs"), ([(42, 30), (20, 30), (20, 46)], 9, "slabs"),
+               ([(20, 80), (30, 86), (68, 86)], 7, "slabs"), ([(85, 84), (85, 100)], 15, "temple"), ([(85, 112), (85, 123)], 11, "temple"), ([(50, 75), (68, 75)], 6, "slabs"), ([(102, 74), (118, 74)], 6, "slabs"), ([(152, 58), (156, 76)], 6, "gold")],
+        pools=[(20, 63, 5.5, 15, 0)], solid_pools=True, water=(SK + "vy_wet_flags", .60, SK + "ae_reflecting_pool", .92), glows=[("pool", (70, 140, 220), 2.4, .34)],
+        floors={"slabs": (SK + "sk_ancient_slabs", .66), "silver": (CG + "silver_marble", .60), "carpet": (SK + "ab_blue_carpet", .74), "gold": (SK + "ab_gold_black_marble", .84), "temple": (SK + "kh_temple_floor_clean", .66), "wet": (SK + "vy_wet_flags", .66)},
+        walls={"wall": (SK + "sk_ancient_wall", .48)}, cfg=dict(ao=0.42, lip_col=(0.6, 0.56, 0.5), deep_dark=0.34),
+        bosses=[(85, 48, "Siege-Marshal Helmund Bramm"), (85, 106, "The Root Sentinel")], heroic_bosses=[(145, 53, "Halverd, the Last Spireguard")], final="The Root Sentinel", chests=[(43, 73), (126, 74), (156, 78)], bits=[("den_rock_rubble", 1)],
+        packs=[
+            (60, [(80, 10, "Ascendancy Vanguard"), (90, 10, "Ascendancy Vanguard"), (84, 13, "Ascendancy Vault-Sapper"), (88, 7, "Ascendancy Vault-Sapper")]),
+            (60, [(78, 26, "Ascendancy Vanguard"), (90, 28, "Ascendancy Vault-Sapper"), (84, 24, "Ascendancy Vanguard"), (86, 36, "Undervault Warden"), (80, 32, "Ascendancy Vault-Sapper")]),
+            (60, [(52, 28, "Undervault Warden"), (58, 32, "Undervault Warden"), (50, 34, "Ascendancy Vault-Sapper"), (60, 26, "Ascendancy Vanguard")]),
+            (60, [(112, 28, "Ascendancy Vanguard"), (118, 30, "Ascendancy Vault-Sapper"), (114, 34, "Ascendancy Vanguard"), (120, 26, "Undervault Warden")]),
+            (60, [(80, 66, "Undervault Warden"), (90, 64, "Undervault Warden"), (84, 72, "Ascendancy Vanguard"), (86, 78, "Ascendancy Vault-Sapper"), (78, 76, "Undervault Warden")]),
+            (60, [(24, 52, "Undervault Warden"), (28, 64, "Undervault Warden"), (22, 72, "Ascendancy Vault-Sapper"), (30, 76, "Ascendancy Vanguard")]),
+        ],
+        dressing=_nave + _thrones + [("ab_standard", 74, 8, 5, "core"), ("ab_standard", 96, 8, 5, "core"), ("sk_rubble_flowers", 72, 14, 3, "core"), ("ab_war_table", 85, 31, 4, "core"), ("ab_standard", 78, 40, 5, "core"), ("ab_standard", 92, 40, 5, "core"), ("ab_armour_rack", 78, 60, 4, "core"),
+                                     *[("ab_plate_shelves", x, 50, 4, "core") for x in (41, 47, 53)], *[("cs_scroll_crate", x, 61, 3, "core") for x in (41, 46)], ("ab_lectern", 52, 59, 3, "core"), *[("ab_armour_rack", x, 23, 4, "core") for x in (117, 123, 129)], *[("ab_lance_rack", x, 36, 4, "core") for x in (117, 128)],
+                                     ("ab_vault_door", 146, 48, 5, "core"), *[("vz_treasure_pile", x, y, 4, "core") for x, y in ((138, 50), (154, 50), (138, 60))], *[("dm_tribute_chest", x, y, 3, "core") for x, y in ((138, 55), (145, 61), (154, 55))], ("sk_dry_fountain", 20, 45, 5, "core"),
+                                     ("ab_vault_door", 85, 98, 8, "wall"), ("sk_dormant_golem", 62, 113, 5, "core"), ("sk_dormant_golem", 108, 113, 5, "core"), ("sk_lantern_pillar", 74, 113, 6, "core"), ("sk_lantern_pillar", 96, 113, 6, "core"), ("sk_lantern_pillar", 74, 101, 6, "core"), ("sk_lantern_pillar", 96, 101, 6, "core")]),
+    BRACES: dict(
+        region=REGION, slug="spires_root_braces", baked=BAKED[BRACES], seed=1061, size=(180, 150), door=STAIR_UP[BRACES], start=(90, 6), more_doors=[STAIR_DOWN[BRACES]], desc=DESC[BRACES], effects=EFFECTS[BRACES],
+        rooms={"_way_down": room(rect(83, 0, 97, 46), "slabs", edge=[]), "The Rotunda": room(rect(60, 40, 120, 100, 16), "gravity", edge=[]), "_lip": room(rect(79, 59, 101, 81, 7), "inlay", edge=[]), "_shaft": room(rect(82, 62, 98, 78, 6), "void", edge=[]),
+               "The Kharad Brace": room(rect(2, 50, 54, 92, 3), "kharad", edge=[("kh_obelisk", 5), ("kh_quarry_blocks", 4), ("sk_ancestor_pillar", 6)]), "The Aetherian Brace": room(rect(126, 53, 176, 89, 3), "white", edge=[("ab_crane", 5), ("ab_crystal_lathe", 4), ("ab_rivet_bin", 3), ("ae_crystal_stand", 4)]),
+               "The Veyr Brace": room(rect(72, 106, 108, 134, 2), "slate", edge=[]), "The Cut": room(rect(66, 134, 114, 148, 1), "slate", edge=[]), "_gone": room(rect(66, 141, 114, 148, 0), "void", edge=[]),
+               "_c1": room(rect(16, 16, 34, 32, 1), "kharad", edge=[]), "_c2": room(rect(146, 26, 164, 41, 1), "white", edge=[]), "_c3": room(rect(16, 108, 34, 122, 1), "kharad", edge=[])},
+        links=[([(90, 2), (90, 48)], 14, "slabs"), ([(48, 71), (68, 71)], 13, "slabs"), ([(112, 71), (132, 71)], 13, "slabs"), ([(90, 92), (90, 112)], 13, "slate"), ([(172, 71), (179, 71)], 11, "white"), ([(25, 28), (25, 56)], 6, "kharad"), ([(155, 38), (155, 60)], 6, "white"), ([(25, 86), (25, 114)], 6, "kharad")],
+        solid_floors=("void",), glows=[("void", (70, 130, 255), 3.0, .30)],
+        floors={"slabs": (SK + "sk_ancient_slabs", .62), "gravity": (SK + "kh_gravity_paving_clean", .72), "inlay": (SK + "sk_ancient_inlay", .84), "void": (SK + "sk_cloud_shadow", .58), "kharad": (SK + "kh_temple_floor_clean", .68), "white": (SK + "sk_white_stone", .66), "slate": (SK + "vy_slate_gravel_clean", .66)},
+        walls={"wall": (SK + "sk_ancient_wall", .46)}, cfg=dict(ao=0.44, lip_col=(0.55, 0.6, 0.75), deep_dark=0.34),
+        bosses=[(28, 71, "The Stone Hand"), (150, 71, "Grand Artificer Isembard Tolle")], final="Grand Artificer Isembard Tolle", chests=[(25, 21), (155, 31), (25, 118)], bits=[],
+        packs=[
+            (60, [(88, 20, "Ascendancy Brace-Cutter"), (92, 26, "Ascendancy Lens-Adept"), (88, 32, "Ascendancy Brace-Cutter"), (92, 40, "Ascendancy Lens-Adept")]),
+            (60, [(80, 54, "Brace-Stone Golem"), (100, 54, "Ascendancy Brace-Cutter"), (74, 86, "Ascendancy Lens-Adept"), (104, 86, "Brace-Stone Golem"), (90, 52, "Ascendancy Brace-Cutter")]),
+            (60, [(48, 64, "Brace-Stone Golem"), (52, 76, "Brace-Stone Golem"), (40, 70, "Brace-Stone Golem"), (56, 70, "Ascendancy Brace-Cutter")]),
+            (60, [(126, 70, "Ascendancy Brace-Cutter"), (136, 74, "Ascendancy Lens-Adept"), (132, 78, "Ascendancy Brace-Cutter"), (138, 70, "Ascendancy Lens-Adept"), (128, 66, "Ascendancy Brace-Cutter")]),
+            (60, [(86, 104, "Brace-Stone Golem"), (94, 110, "Brace-Stone Golem"), (88, 118, "Ascendancy Brace-Cutter"), (92, 124, "Ascendancy Lens-Adept")]),
+        ],
+        dressing=[*[("sk_gravity_cradle", x, y, 6, "core") for x, y in ((72, 58), (108, 58), (72, 90), (108, 90))], *[("sk_lantern_pillar", x, y, 6, "core") for x, y in ((80, 48), (100, 48), (68, 80), (112, 80))], ("sk_lantern_pillar", 82, 20, 6, "core"), ("sk_lantern_pillar", 98, 20, 6, "core"), ("sk_lantern_pillar", 82, 34, 6, "core"), ("sk_lantern_pillar", 98, 34, 6, "core"),
+                  # the brace cut for a giant's hands
+                  ("ff_giant_hand", 10, 72, 11, "core"), ("sk_giant_stair", 46, 60, 6, "core"), ("sk_giant_head", 16, 88, 6, "core"),
+                  # the one they're cutting
+                  ("ae_crystal_engine", 166, 70, 9, "core"), ("sk_crystal_spire", 140, 60, 7, "core"), ("ab_crane", 158, 84, 7, "core"), ("ab_crystal_lathe", 144, 84, 5, "core"), ("ab_standard", 132, 60, 5, "core"), ("ab_standard", 132, 82, 5, "core"),
+                  # and the one that isn't there
+                  ("vy_rune_pillar_broken", 78, 124, 6, "core"), ("vy_rune_pillar_broken", 102, 124, 6, "core")]),
+    HEART: dict(
+        region=REGION, slug="spires_root_heart", baked=BAKED[HEART], seed=1062, size=(170, 150), door=STAIR_UP[HEART], start=(5, 20), more_doors=[FAST_EXIT[HEART]], desc=DESC[HEART], effects=EFFECTS[HEART],
+        rooms={"_under_void": room(rect(0, 0, 169, 149), "void", edge=[]), "_under_a": room(rect(0, 18, 60, 31), "rock", edge=[]), "_under_b": room(lobes((68, 36, 18, 13.5), (81, 50, 12, 9.5)), "rock", edge=[]), "_under_c": room(poly(*_drop(6)), "rock", edge=[]),
+               "_under_d": room(rect(34, 57, 50, 68, 1), "rock", edge=[]), "_under_e": room(rect(136, 40, 152, 54, 1), "rock", edge=[]),
+               "The Long Bridge": room(rect(0, 14, 60, 26), "bronze", edge=[]), "The Choir Ledge": room(lobes((68, 32, 18, 13.5), (81, 46, 12, 9.5)), "temple", edge=[]), "The Anchor Heart": room(poly(*_DIAMOND), "glass", edge=[], bits=[]),
+               "_heart": room(lobes((115, 95, 20, 16)), "veins", edge=[]), "_core": room(lobes((115, 95, 6.5, 5)), "core", edge=[]), "_c1": room(rect(34, 52, 50, 64, 1), "temple", edge=[]), "_c2": room(rect(136, 36, 152, 50, 1), "glass", edge=[]), "_c3": room(rect(94, 134, 110, 147, 1), "glass", edge=[])},
+        links=[([(54, 20), (68, 30)], 11, "temple"), ([(82, 50), (100, 78)], 9, "bronze"), ([(148, 95), (169, 95)], 9, "bronze"), ([(60, 40), (44, 56)], 6, "bronze"), ([(130, 78), (144, 46)], 6, "bronze"), ([(110, 122), (102, 140)], 6, "bronze")],
+        solid_floors=("void", "rock", "core"), glows=[("core", (110, 190, 255), 6.0, .55), ("veins", (70, 140, 255), 2.6, .22)],
+        floors={"void": (SK + "sk_cloud_shadow", .62), "rock": (SK + "sk_island_underside", .50), "bronze": (SK + "sk_ancient_bronze", .72), "temple": (SK + "kh_temple_floor_clean", .70), "glass": (SK + "sk_crystal_glass", .66), "veins": (SK + "sk_crystal_veins", .66), "core": (SK + "wt_prism_shards", .9)},
+        walls={"wall": (CG + "sapphire_veins", .3)}, cfg=dict(ao=0.30, lip_col=(0.6, 0.75, 1.0), deep_dark=0.5),
+        bosses=[(68, 30, "Cutter-General Odalys Vantren"), (115, 80, "Hierarch Cassius Morvaine")], final="Hierarch Cassius Morvaine", chests=[(38, 58), (148, 42), (98, 142)], bits=[],
+        packs=[
+            (60, [(10, 20, "Ascendancy Anchor-Binder"), (18, 19, "Ascendancy Anchor-Binder"), (26, 21, "Choir Shard"), (34, 20, "Choir Shard")]),
+            (60, [(60, 26, "Ascendancy Anchor-Binder"), (72, 34, "Choir Shard"), (58, 34, "Ascendancy Anchor-Binder"), (70, 38, "Choir Shard"), (66, 38, "Ascendancy Anchor-Binder")]),
+            (60, [(100, 94, "Heart-Crystal Elemental"), (104, 88, "Choir Shard"), (102, 100, "Choir Shard"), (106, 92, "Heart-Crystal Elemental")]),
+            (60, [(130, 90, "Heart-Crystal Elemental"), (136, 96, "Choir Shard"), (128, 100, "Heart-Crystal Elemental"), (122, 108, "Choir Shard"), (140, 94, "Ascendancy Anchor-Binder")]),
+            (60, [(104, 112, "Heart-Crystal Elemental"), (110, 118, "Choir Shard"), (118, 114, "Ascendancy Anchor-Binder"), (112, 106, "Heart-Crystal Elemental")]),
+        ],
+        dressing=[("sk_float_crystal", 115, 98, 17, "wall"), *[("sk_lantern_pillar", x, y, 5, "core") for x in (12, 28, 44) for y in (16, 26)], ("ab_crane", 58, 26, 6, "core"), ("ab_crystal_lathe", 76, 26, 4, "core"), ("ab_standard", 60, 40, 5, "core"), ("ab_standard", 78, 38, 5, "core"), ("ab_war_table", 70, 42, 3, "core"),
+                  *[("sk_crystal_spire", x, y, 6, "core") for x, y in ((98, 82), (133, 82), (98, 110), (133, 110))], *[("sk_crystal_blue", x, y, 5, "core") for x, y in ((84, 96), (146, 97), (115, 70), (115, 124))], *[("sk_crystal_gold", x, y, 4, "core") for x, y in ((104, 72), (126, 72), (104, 120), (126, 120))],
+                  # the chains it's hung on
+                  *[("sk_float_rock", x, y, 6, "wall") for x, y in ((24, 100), (40, 120), (158, 130), (152, 20), (104, 18), (18, 60))], ("sk_float_cluster", 60, 92, 7, "wall"), ("sk_float_cluster", 124, 26, 6, "wall"), ("sk_cloud_bank", 26, 130, 8, "wall"), ("sk_cloud_bank", 150, 66, 7, "wall"), ("sk_cloud_wisp", 60, 116, 6, "wall"), ("sk_cloud_wisp", 100, 44, 6, "wall"), ("sk_cloud_bank", 86, 10, 7, "wall")]),
+}
+KIT = CaveKit("spires_root", PLANS)
+BOSSES = {}
+SKIPPED = KIT.E.SKIPPED
+
+
+def build_floor(name):
+    zone, b = KIT.build(name)
+    BOSSES.update({n: (name, x, y) for (x, y, n) in zone.boss_positions + zone.heroic_boss_positions})
+    return zone, b
+
+
+def build_all():
+    BOSSES.clear()
+    SKIPPED.clear()
+    return {f: build_floor(f)[0] for f in FLOORS}
+
 
 def generate_floor(name):
-    zone, _b = build_floor(name)
-    from world.dungeon_packs import attach_packs
-    spec = FLOOR[name]
-    avoid = list(spec["doors"]) + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in trash(name)], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS[name].items():
-        setattr(zone, k, dict(v))
-    return zone
+    build_floor(name)
+    return KIT.generate(name)
+
+
+def trash(name):
+    """The packs as (x, y, creature, level), for tools/build_spires_root_content.py."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
+
+
+def trash_names():
+    return {m for f in FLOORS for p in trash(f) for (_x, _y, m, _l) in p}
 
 
 if __name__ == "__main__":
-    zs = build_all()
-    for f, z in zs.items():
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        bad = sum(not z.is_walkable(x, y) for p in trash(f) for (x, y, m, l) in p)
-        print(f, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions),
-              "| heroic", len(z.heroic_boss_positions), "| packs off floor", bad)
-    print("skipped", SKIPPED)
+    for n in FLOORS:
+        z = generate_floor(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| heroic", len(z.heroic_boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])
