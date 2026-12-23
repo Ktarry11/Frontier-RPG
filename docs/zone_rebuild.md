@@ -84,9 +84,28 @@ The bar is in `docs/place_standard.md`, "Zones, subzones and towns".
 | **Duskfall Woods** | There's a line down through the woods. It's a red afternoon on one side and it's always night on the other |
 | **Durotar** | Someone's been cutting a tally in the clay since the day of the Integration, four and one across, and it's got as far as the sea |
 | **Orgrimmar** | It's built in the dent. Thrall hit the cliff once with the Doomhammer to make room, the market's in the print of its head, and every crack that ran out from it is a valley with people in it |
+| **Crossroads** | There's a cart wheel lying in the grass sixty paces across, and the town's built between the spokes. Nobody's seen the cart |
+| **Ratchet** | It's called Ratchet because it's built on one: a bronze cog forty paces wide, every tooth leaning the same way |
+| **Eclipsed Taurajo** | The eclipse is lying on the ground as well, a disc of dark a torch won't light, with a ring of fire round it that doesn't burn |
+| **Razor Hill** | Something cut the hill in half with one straight stroke, and the south half's slid down a foot |
+| **Kargath** | Two crossed axes a hundred paces long, laid out in white stone for the dragons to read |
+| **Flame Crest** | It's the bit the fire didn't take, and it's the shape of a flame, green in the middle and black to the edge |
+| **Thorium Point** | The dwarves cut the whole place in the shape of an anvil, horn and heel and waist |
+| **Sun Rock Retreat** | There's a sun painted on the mountain, in yellow earth they carried up on their backs from Mulgore |
+| **The Bulwark** | The camp's a shield in two colours, dead grass for the Forsaken and living for the Argent Dawn, and neither will cross the line |
+| **The Pale Watch** | It's an eye, and it isn't always looking the same way |
+| **Light's Hope Chapel** | There's only grass where the light from the chapel's windows falls |
+| **Ariden's Watch** | It's a watch. There's a clock face in the ground fifty paces across, and it says ten to four |
+| **Emerald Sanctuary** | The clearing's cut like a stone, eight straight sides and a facet to each |
+| **Talrendis Landing** | The elves rake the leaves into a phoenix every morning, and every night the wind takes it to pieces |
+| **Everlook** | Something lay down in the snow and made an angel, a hundred paces from hand to hand |
+| **Menethil Harbor** | The town's inside a ship lying on her back. The keel's the main street and her ribs go off it in pairs |
 
 ## Next
-Every open zone on the ground has been round. The sky, the sea and the World Tree already had shapes of their own, and so did Thousand
-Needles, Tanaris, the Aspen Wilderness, Moonglade, Fire Plume Ridge, the Understory, Arathi East, the Echo Isles, the Valley of Trials and
-Deathknell, so they were left. What's left of this job is the towns and subzones that are still plain (`docs/place_standard.md`), and then the
-smaller caves in `docs/cave_rebuild.md`.
+Every open zone on the ground has been round, and Orgrimmar. On 23 Dec 2026 every other town and subzone was laid side by side and looked at.
+Most have a shape of their own. These don't yet: an oval, a square, or the same crossroads as the one next door. One commit each, struck off as they're done.
+
+- Brill, the Scarlet Monastery grounds, Southshore, Narache, the Quillboar Ground, Dawnrest, the Fourth Peg, Onyxhollow, Spearhold
+- **The sea, seven round maps too much alike:** Tidelight, Lastglow, the White Reef, the Bakunawa's Cradle, Ryugu's Ruin, the Taniwha's Deep, the Challenger Deep
+
+After those, the smaller caves in `docs/cave_rebuild.md`.
