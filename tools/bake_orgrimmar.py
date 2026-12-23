@@ -46,9 +46,8 @@ MATERIALS = {
     "cliff_d":  ("vot_rock_dark", None, 1.0),
 }
 
-DISTRICT_MAT = {"wisdom": "wisdom", "magic": "magic", "honor": "honor", "strength": "strength",
-                "warlock": "warlock", "cleft": "cleft", "craft_w": "craft", "craft_e": "craft",
-                "stables": "stables"}
+#: valley -> its ground (the Gate Ward and the back ways are plain clay)
+DISTRICT_MAT = {"wisdom": "wisdom", "wyvern": "magic", "honor": "honor", "forge": "strength", "cleft": "cleft", "low": "craft", "pens": "stables", "gate": "craft"}
 
 
 def build_scores(P):
@@ -60,7 +59,7 @@ def build_scores(P):
 
     F = O.fields(gx, gy)
     cliff = F["cliff"].astype(np.float32)
-    wall = F["wall"].astype(np.float32)
+    wall = np.full_like(cliff, -9.0)
     cliff_f = np.clip(cliff * 0.5, -0.4, 0.6).astype(np.float32)
     wall_f = np.clip(wall * 0.8, -0.4, 0.6).astype(np.float32)
     d_co = ndi.gaussian_filter(np.maximum(-cliff, 0), 1.2)
@@ -74,20 +73,19 @@ def build_scores(P):
 
     # district floors: each wins inside its own walls
     for dname, mat in DISTRICT_MAT.items():
-        sd = O.district_sd(gx, gy, dname).astype(np.float32)
-        inside = smoothstep(0.0, 1.6, sd)
+        sd = O.VALLEYS[dname](gx, gy).astype(np.float32) - 1.5 + 5.0 * (n_mid - 0.5)      # it comes and goes at the edges, the way ground does
+        inside = smoothstep(0.0, 4.0, sd)
         key = mat
-        S[key] = np.maximum(S.get(key, np.full_like(n_big, -1.0)), -1.0 + 3.6 * inside).astype(np.float32)
+        S[key] = np.maximum(S.get(key, np.full_like(n_big, -1.0)), -1.0 + 1.9 * inside).astype(np.float32)
     for k in ("wisdom", "magic", "honor", "strength", "warlock", "cleft", "craft", "stables"):
         S.setdefault(k, np.full_like(n_big, -1.0))
     # the central market
-    px0, py0, px1, py1, pr = O.PLAZA
-    sdp = O.rrect(gx, gy, px0, py0, px1, py1, pr).astype(np.float32)
-    S["plaza"] = (-1.0 + 3.0 * smoothstep(0.0, 2.5, sdp)).astype(np.float32)
+    sdp = np.maximum(O.HEAD(gx, gy), O.HAFT(gx, gy)).astype(np.float32)
+    S["plaza"] = (-1.0 + 4.0 * smoothstep(-0.2, 0.8, sdp)).astype(np.float32)
 
     core, verge, _ = P.road_field(list(O.ROADS.values()))
-    S["road"] = 0.05 + 4.2 * core
-    S["hard"] = np.maximum(S["hard"], 0.3 + 0.8 * verge * (1 - core))
+    S["road"] = 0.05 + 4.2 * core * (1 - smoothstep(-0.5, 1.0, sdp))      # the print's paved, so the road stops at it
+    S["hard"] = np.maximum(S["hard"], 0.3 + 0.8 * verge * (1 - core) * (1 - smoothstep(-0.5, 1.0, sdp)))
 
     # brick walls
     S["wall"] = (-2.0 + 14 * np.clip(wall_f + 0.1, 0, 0.7)).astype(np.float32)
@@ -129,10 +127,13 @@ def post(rgb, X, Y, P):
 
 def main():
     preview = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
-    P = Painter(O.W, O.H, TEX_DIR, seed=47)
+    from tools.zone_shapes import hook_baker, tex_dir
+    mat_dir = tex_dir(O, TEX_DIR)
+    P = Painter(O.W, O.H, mat_dir, seed=47)
     scores = build_scores(P)
     out = ROOT / O.BAKED_DIR
-    written = P.bake(MATERIALS, scores, out, chunk_tiles=20, post=post)
+    mats, finish = hook_baker(O, P, scores, MATERIALS, mat_dir, post)
+    written = P.bake(mats, scores, out, chunk_tiles=20, post=finish)
     print(f"baked {len(written)} chunks -> {out}")
     if preview:
         sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 6
