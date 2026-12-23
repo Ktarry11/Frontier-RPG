@@ -8,6 +8,12 @@ east, but here the forest is dead or dying, the river runs fel-green and the Leg
 the Jadefire satyrs and the Deadwood hold the ground. The Emerald Reclamation has one foothold: a small
 Sentinel camp in Talonbranch Glade.
 
+THE CRACK (redrawn 23 Dec 2026). It started at Jaedenar's door. Whatever the Council let out went through the ground the way
+a stone goes through a windscreen, and the whole valley's split from that one spot: a black crack as wide as a road, and
+off that another and another, forking all the way out to the mountains, with fel fire lying in the bottom of every one.
+You're never more than a minute from one of them. They're still getting longer. South Felwood's got a hand on it that's
+holding it shut.
+
 Structure (tile coords, y down), WoW's north Felwood read north-up:
 
     South gate .......... south edge (70,176): back down into South Felwood's Fel Line
@@ -32,6 +38,7 @@ import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/felwood/baked_north"
@@ -44,7 +51,6 @@ ARRIVALS = [(70, 174), (19, 108), (94, 7)]
 LATER_PORTALS = {}
 START = (70, 170)      # a road tile: everything must be reachable from here
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # the spine: the Fel Line -> over the Bloodvenom -> Talonbranch -> the Timbermaw gate
     "spine":     ([(70, 177), (71, 166), (74, 154), (77, 142), (78, 130), (77, 118), (78, 104), (81, 90),
@@ -61,10 +67,12 @@ ROADS = {
     "glen":      ([(72, 160), (58, 158), (44, 154), (32, 152)], 2.4),
 }
 
+
 RIVERS = [   # (pts, half-width shallow, half-width deep): the Bloodvenom, out of the falls pool
     ([(100, 118), (88, 126), (78, 133), (68, 141), (60, 150), (54, 162), (51, 172), (50, 180)], 3.4, 1.5),
 ]
 FORDS = [(76, 135, 6), (56, 157, 6)]
+
 
 LAKES = {
     "bloodvenom": [(108, 113, 9, 6, 0, 0.6)],
@@ -73,36 +81,7 @@ LAKES = {
 DEEP_SHRINK = {"bloodvenom": 3.0, "tarns": 1.8}
 MOON_POOLS = []     # nothing up here is pure
 
-# ---- rock (impassable): Hyjal's wall on the east, the west wall Jaedenar is cut into, crater rims
-MESAS = [
-    # the falls: the cliff the Bloodvenom comes off
-    (128, 108, 7, 11, 0), (122, 96, 5, 5, 0),
-    # Felbrand Crater's rim, broken
-    (40, 78, 3.5, 2.5, 10), (57, 81, 3, 2.2, -10), (45, 95, 3.2, 2.4, 0), (54, 93, 2.6, 2.0, 0),
-    # the notch in the west wall Jaedenar stands in
-    (14, 92, 6, 8, 0), (14, 121, 6, 7, 0),
-    # the narrows above the south gate
-    (54, 169, 6, 5, 0), (88, 169, 7, 5, 0),
-    # the narrows below the Timbermaw gate
-    (82, 11, 6, 5, 0), (108, 11, 6, 5, 0),
-    # east foothills and west crags
-    (127, 152, 8, 12, 0), (128, 64, 6, 10, 0), (16, 152, 5, 6, 0), (16, 60, 6, 8, 0),
-]
-RIDGES = [
-    ([(100, 140), (108, 152), (104, 164)], 2.2),     # east of the road above the gate
-    ([(112, 70), (118, 82), (114, 92)], 2.2),        # between Felpaw and the falls
-    ([(60, 96), (66, 103), (63, 108)], 2.0),         # the crater's east shoulder
-]
 
-# ---- woods (impassable dead forest): (cx, cy, rx, ry, rot, phase)
-WOODS = [
-    # Irontree Woods: dead ironwood standing too thick to pass
-    (24, 26, 8, 7, 0, 1.2), (60, 50, 5, 6, 0, 0.8), (22, 50, 5, 6, 0, 2.2), (66, 16, 6, 5, 0, 0.3),
-    # the rest of the valley, dying
-    (110, 140, 6, 8, 0, 1.4), (40, 136, 6, 5, 0, 0.7), (100, 90, 5, 6, 0, 2.0), (122, 24, 6, 6, 0, 0.9),
-    (62, 128, 4, 5, 0, 1.6), (108, 74, 4, 4, 0, 2.6), (34, 168, 7, 5, 0, 0.5), (104, 170, 7, 5, 0, 1.1),
-]
-BELTS = []
 CLEARINGS = [   # carved back out of the woods
     (70, 172, 10, 7),           # the south gate
     (32, 152, 14, 11),          # Jadefire Glen
@@ -116,23 +95,55 @@ CLEARINGS = [   # carved back out of the woods
     (94, 8, 10, 6),             # the Timbermaw gate
 ]
 
+
+S = Shapes(W, H, 90)
+DOOR = (19, 106)
+
+
+def _forks(p, heading, length, width, depth, rng, out):
+    """One crack and everything that comes off it."""
+    pts, ws, (x, y) = [p], [width], p
+    steps = max(3, int(length / 7))
+    for k in range(steps):
+        heading += rng.uniform(-24, 24)
+        x, y = x + length / steps * math.cos(math.radians(heading)), y + length / steps * math.sin(math.radians(heading))
+        pts.append((x, y))
+        ws.append(max(0.7, width * (1 - 0.72 * (k + 1) / steps)))
+        if depth and k in (1, 3, 5) and rng.random() < 0.86:
+            _forks((x, y), heading + rng.choice((-1, 1)) * rng.uniform(34, 62), length * rng.uniform(0.42, 0.62), ws[-1] * 0.82, depth - 1, rng, out)
+    out.append((pts, ws))
+
+
+def _cracks():
+    out, rng = [], np.random.default_rng(1906)
+    for (a, ln, w) in ((-66, 104, 5.4), (-34, 112, 5.6), (-8, 118, 5.0), (24, 96, 5.0), (58, 70, 4.6)):
+        r = 13.0
+        _forks((DOOR[0] + r * math.cos(math.radians(a)), DOOR[1] + r * math.sin(math.radians(a))), a, ln, w, 2, rng, out)
+    return S.many([S.stroke(p, ws, 0.3, smooth=False, seed=3 + i % 7) for i, (p, ws) in enumerate(out)])
+
+
+#: the roads go over on causeways, and nothing's opened up under a camp
+BRIDGES = S.many([S.stroke(p, w + 5.0) for p, w in ROADS.values()] + [S.ell(x, y, rx * 0.92, ry * 0.92, seed=5) for (x, y, rx, ry) in CLEARINGS])
+CRACKS = _cracks() - BRIDGES
+
+# ---- rock (impassable): Hyjal's wall on the east, the west wall Jaedenar is cut into
+MESAS = [(128, 108, 7, 11, 0), (122, 96, 5, 5, 0), (14, 92, 6, 8, 0), (14, 121, 6, 7, 0), (54, 170, 6, 5, 0), (88, 170, 7, 5, 0), (82, 10, 6, 5, 0), (108, 10, 6, 5, 0), (16, 156, 5, 6, 0), (16, 56, 6, 9, 0)]
+RIDGES = [([(112, 70), (118, 82), (114, 92)], 2.2)]
+EASTWALL = S.many([S.poly([(170, -20), (150, -20), (138, 12), (142, 30), (138, 60), (124, 66), (126, 78), (138, 90), (170, 92)], 2.0, seed=6), S.poly([(170, 118), (134, 118), (138, 134), (126, 146), (118, 158), (128, 200), (170, 200)], 2.2, seed=7)])
+WOODS = [(24, 26, 8, 7, 0, 1.2), (62, 26, 6, 7, 0, 0.8), (20, 72, 5, 6, 0, 2.2), (108, 142, 6, 8, 0, 1.4), (100, 82, 5, 6, 0, 2.0), (122, 22, 6, 6, 0, 0.9), (36, 172, 7, 5, 0, 0.5), (104, 172, 7, 5, 0, 1.1)]
+BELTS = []
+
 # ---- the painting. North Felwood is painted from the corruption palette everywhere (the baker's
 # NORTH materials in tools/bake_ashenvale.py): blighted earth, fel water, Hyjal's black rock.
 CORRUPT_PATCHES = [(38, 40, 46, 46), (112, 40, 46, 46), (38, 112, 46, 46), (112, 112, 46, 46),
                    (75, 160, 60, 30), (75, 80, 30, 40)]
 BURNED_PATCHES = [(48, 87, 14, 10), (18, 106, 9, 7), (124, 47, 10, 7), (96, 34, 4, 3)]
-#: the North's "bluebell" layer is the Twisting Nether showing through (void floor): round Jaedenar's
-#: gate, the crater's summoning dais and the Council's camp
 BLUEBELL_PATCHES = [(16, 106, 7, 5), (48, 87, 4, 3), (30, 112, 4, 3)]
 PAVED_PATCHES = [(16, 106, 5, 4), (96, 34, 3, 2.5), (94, 8, 4, 3)]
 LUSH = 0.0
 GRADE = None
 LIFT = (1.25, 1.55)     # (saturation, value) over the whole map: the blighted textures are dark at source
 
-
-def satyr_field(P, wp):
-    """The Jadefire satyrs' trodden earth (baker hook)."""
-    return np.maximum(P.blob(32, 152, 13, 9, 0.8, wp), P.blob(22, 140, 6, 4, 0.8, wp)) * 0.95
 
 
 GAPS = [
@@ -147,12 +158,22 @@ GAPS = [
     ("ell", 100, 108, 6, 4),
 ]
 
-SPEC = E.Spec("North Felwood", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"north": 5, "south": 6}, rock_rim={"west": 9, "east": 11}, gaps=GAPS, fords=FORDS,
-              thicket=(0.70, 10.0, 3.1))
+
+SPEC = ZoneSpec("North Felwood", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+                rim={"north": 5, "south": 6}, rock_rim={"west": 7, "east": 5}, gaps=GAPS, fords=FORDS, thicket=(0.76, 10.0, 3.1), rock=EASTWALL, chasm=CRACKS, clear=CRACKS.grow(3.0))
+dress_module(globals(), SPEC, chasm_d=4.0, rock_h=2.6, dark=0.72,
+             ground=[("scorch", ("ashenvale/materials/av_scorched.png", 1.0), CRACKS.grow(2.6), 1.7, 2.0)],
+             floor=[("felfire", ("ashenvale/materials/av_fel_pool_water.png", 1.15, 1.2), CRACKS.grow(-1.0))],
+             glows=[(CRACKS.grow(-0.8), (120, 255, 60), 4.2, 0.46)])
+
+
+def satyr_field(P, wp):
+    """The Jadefire satyrs' trodden earth (baker hook)."""
+    return np.maximum(P.blob(32, 152, 13, 9, 0.8, wp), P.blob(22, 140, 6, 4, 0.8, wp)) * 0.95
+
 
 #: Talonbranch Glade, the Reclamation's camp (people written by tools/sync_felwood_north_npcs.py)
+
 NPC_POSITIONS = {
     "fn_talonbranch_captain": (98, 32),      # the camp's captain, at the tower door
     "fn_talonbranch_druid":   (91, 36),      # a druid keeping the camp's ground clean
