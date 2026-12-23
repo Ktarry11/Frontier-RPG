@@ -26,10 +26,16 @@ HARD CONTRACTS (world/portal_manager.py)
   portal   (70,2)    <-> Badlands North (46,168): arrive (70,5) coming in, (46,165) going out
   portal   (138,72)  <-> Badlands South's west road, when that map goes in
   NPC ids  kg_*, ct_kargath, pt_kg_*, written by tools/build_kargath.py from NPC_POSITIONS
+
+THE CROSSED AXES (redrawn 23 Dec 2026). What you'd tell a friend: from the air it's two axes. The canyon's a cross already, so Grenna had the
+garrison lay the rest out in white stone, handles a hundred paces long and a blade at the top of each, for the dragons to read on their way over.
+Nothing's landed here since.
 """
+import math
 import sys
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "kargath"
 NAME = "Kargath"
@@ -77,10 +83,28 @@ PAVED_PATCHES = [(72, 52, 13, 8), (40, 26, 12, 7), (104, 28, 8, 5)]
 CLEARINGS = [(70, 12, 12, 14), (72, 52, 28, 20), (38, 28, 22, 14), (104, 28, 18, 13), (40, 84, 24, 18),
              (82, 88, 22, 16), (112, 70, 24, 12), (132, 72, 8, 6)]
 GAPS = [(70, 4, 5, 5), (134, 72, 6, 5)]
-ROCKS = [(96, 50, 6, 5), (52, 64, 5, 4)]       # rock knuckles left standing on the canyon floor
+ROCKS = []
 CLEARING_GRASS = False
 EXTRA_PATCHES = {"satyr": [(82, 90, 12, 8, 1.2), (40, 30, 10, 6, 0.8)], "burned": [(72, 52, 6, 4, 0.6)],
                  "bell": [(40, 84, 12, 8, 0.9)]}
+
+# ---- the canyon: two long arms that cross, and the gates
+S = Shapes(W, H, 405)
+LAND = S.many([S.stroke([(118, 14), (98, 30), (72, 52), (44, 80), (20, 98)], [30, 32, 36, 38, 26], 2.2, seed=1), S.stroke([(20, 14), (42, 30), (72, 52), (96, 74), (112, 90)], [26, 34, 36, 34, 22], 2.2, seed=2),
+               S.stroke([(70, -4), (70, 30)], [24, 20], 1.4, seed=3), S.stroke([(96, 70), (142, 72)], [26, 15], 1.6, seed=4), S.ell(80, 88, 20, 13, 0, 1.6, seed=5)])
+
+
+def _axe(x0, y0, x1, y1, side):
+    """One axe from its butt to its head, with the blade hung on one side."""
+    d = math.hypot(x1 - x0, y1 - y0)
+    ux, uy = (x1 - x0) / d, (y1 - y0) / d
+    q = lambda along, off: (x0 + ux * along - uy * off * side, y0 + uy * along + ux * off * side)               # noqa: E731
+    return S.many([S.stroke([(x0, y0), (x1, y1)], 2.6, 0.15, smooth=False, seed=6),
+                   S.poly([q(d - 5, 1), q(d - 9, 7), q(d - 14, 13), q(d - 6, 15.5), q(d + 3, 14), q(d + 8, 11), q(d + 3, 6), q(d + 1, 1)], 0.2, seed=7),
+                   S.poly([q(d - 5, -1), q(d - 2.5, -8), q(d - 1, -1)], 0.1, seed=8)])
+
+
+AXES = S.many([_axe(24, 96, 102, 26, 1), _axe(112, 90, 40, 26, -1)])
 
 NPC_POSITIONS = {
     # ---- the Warlord's Ledge
@@ -171,3 +195,5 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[(AXES, -0.5)], rock_h=3.0,
+         ground=[("whitestone", ("sky/ground/ae_marble_cobbles.png", 0.95, 0.5), AXES, 4.6, 0.35, True)])
