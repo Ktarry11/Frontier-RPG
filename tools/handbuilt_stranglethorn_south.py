@@ -11,6 +11,11 @@ sea is on the right of you going south-west, and by the bottom the land is headl
 with water on two sides.  The only built thing left down here is a goblin harbour gate, and the only
 reason anyone comes this far is the ruin.
 
+THE STEPS OF KUNDARAZ (redrawn 23 Dec 2026). Zul'Kundaraz isn't on a hill. It is the hill. It's a step pyramid eighty yards
+along the side, five terraces of it, set down square on the coast by people who didn't care which way the coast ran, and
+the sea's had the corner. You can see the bottom two steps go on down under the bay, as straight as they are on land.
+There's a stair up the middle of each side and the jungle's got everything else.
+
     The Cape Road ......... north seam (100,3) -> south-west -> Booty Bay's gate (36,150)
     Booty Bay ............. town zone, gate (36,150).  The gate sits on a shelf above the harbour;
                             this zone owns the apron in front of it and nothing past it
@@ -32,9 +37,11 @@ the Echo Isles tropical materials; the props are the Ashenvale canopy set, the E
 ruin, and the coastal set for the wrecks and the mangrove.  claude/stranglethorn_design.md carries the
 prompts for the troll architecture that would improve Zul'Kundaraz and none of it is load-bearing.
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools.handbuilt_central_barrens import BP, DP, BLD, ENT, CP  # noqa: F401
 
 JP = "assets/tiles/echo_isles/props/"
@@ -57,7 +64,6 @@ PORTALS = {(100, 3): "Central Stranglethorn", (36, 150): "Booty Bay", (170, 116)
 ARRIVALS = [(100, 5), (36, 148), (170, 117)]
 START = (99, 10)
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # the Cape Road: the Vine Road comes over the seam and takes this name for the rest of its life
     "cape":     ([(100, 2), (97, 16), (93, 32), (89, 48), (84, 64), (77, 80), (69, 95), (61, 110),
@@ -72,25 +78,20 @@ ROADS = {
     "spit":     ([(40, 144), (34, 150), (30, 155)], 2.0),
 }
 
+
 RIVERS = [   # (pts, hw_shallow, hw_deep)
     # the Kundaraz river: off the north-east, right across the zone, out the west coast
     ([(152, 14), (137, 26), (121, 36), (105, 44), (89, 53), (73, 60), (57, 68), (42, 74), (26, 78)],
      3.4, 1.6),
-    # the ruin's own water: down the OUTSIDE of the east shelf, then in through the drowned courts.
-    # It has to stay clear of the Kundaraz mesas or the rock swallows it and the river dead-ends.
-    ([(190, 54), (189, 70), (188, 86), (186, 102), (182, 114), (176, 124)], 2.8, 1.2),
 ]
-FORDS = [(86, 54, 7), (171, 116, 8)]
+FORDS = [(86, 54, 7)]
 
 LAKES = {
-    # standing water over cut stone - never deep, you wade the whole drowned quarter.
-    # The bottom two run it down into the bay, because the bay is where the water came from.
-    "drowned": [(175, 112, 15, 10, 0, 0.7), (166, 126, 12, 8, 0, 1.9), (182, 97, 8, 6, 0, 1.2),
-                (160, 112, 7, 5, 0, 2.4), (171, 136, 11, 8, 0, 1.5), (178, 146, 9, 7, 0, 0.9)],
-    "pools":   [(110, 100, 6, 4, 0, 1.3), (78, 136, 5, 4, 0, 0.4), (147, 139, 6, 5, 0, 2.1),
-                (57, 58, 5, 4, 0, 0.8)],
+    "pools":   [(110, 104, 6, 4, 0, 1.3), (78, 136, 5, 4, 0, 0.4), (57, 58, 5, 4, 0, 0.8)],
 }
 DEEP_SHRINK = {"drowned": 9.0, "pools": 2.2}
+
+
 
 
 def _seg_dist(gx, gy, x0, y0, x1, y1):
@@ -109,6 +110,8 @@ BARS = [   # (x0, y0, x1, y1, halfwidth) - sand bars off the south coast; they s
 BAR_LEVEL = 2.4                         # sea extent clamped to this over a bar: wet, never deep
 
 
+
+
 def sea(gx, gy):
     """West coast and south coast, max'd together so they meet cleanly at the south-west cape.
 
@@ -125,7 +128,7 @@ def sea(gx, gy):
     west = (24.5 + 0.052 * gy + 5.2 * np.sin(0.039 * gy + 0.6) + 2.4 * np.sin(0.101 * gy + 1.8)
             + 1.0 * np.sin(0.29 * gy)) - gx
     base = (23.0 + 4.0 * np.sin(0.030 * gx + 0.4) + 1.8 * np.sin(0.083 * gx + 1.2)
-            + 0.9 * np.sin(0.24 * gx) + 23.0 * np.exp(-((gx - 176.0) / 22.0) ** 2))
+            + 0.9 * np.sin(0.24 * gx) + 44.0 * np.exp(-((gx - 188.0) / 24.0) ** 2))
     south = gy - (H - base)
     ext = np.maximum(west, south)
     for (x0, y0, x1, y1, hw) in BARS:
@@ -136,48 +139,47 @@ def sea(gx, gy):
 
 
 ISLETS = [(14, 52, 4, 3, 0, 0.9), (11, 100, 5, 3.5, 0, 2.0), (18, 136, 4, 3, 0, 1.4),
-          (62, 170, 5, 3.5, 0, 0.5), (116, 172, 4, 3, 0, 2.2), (150, 168, 4.5, 3, 0, 1.1)]
+          (62, 170, 5, 3.5, 0, 0.5), (116, 172, 4, 3, 0, 2.2)]
 
-# ---- rock.  The east edge is the shoulder the ruin is built against; the rest is headland.
-MESAS = [
-    # Zul'Kundaraz: one rock shelf with its terraces stacked round it.  The city is the SHAPE of
-    # this - the road climbs the north-west side and the courts are cut back out of it in GAPS.
-    (152, 80, 21, 13, 0), (134, 76, 9, 8, -20), (147, 62, 10, 7, 0), (168, 70, 11, 9, 10),
-    (176, 88, 9, 11, 0), (158, 97, 14, 9, 0), (138, 94, 8, 7, 0), (166, 108, 7, 6, 0),
-    # the drowned quarter's walls, still standing out of the water
-    (187, 136, 6, 5, 0), (178, 132, 5, 4, 0),
-    # inland crags
-    (71, 30, 6, 5, 0), (113, 78, 5, 4, 15), (126, 120, 6, 5, 0),
-    # headlands on the west coast
-    (32, 42, 5, 6, 0), (31, 96, 4, 7, 0), (37, 126, 5, 5, 0),
-    # broken ground either side of the north seam
-    (84, 12, 6, 5, 0), (119, 10, 7, 5, 0),
-    # the last rock before the south beach
-    (97, 140, 6, 4, 0), (136, 150, 7, 5, -10),
-]
-RIDGES = [
-    ([(144, 60), (150, 50), (146, 38)], 2.2),
-    ([(176, 40), (184, 50), (182, 62)], 2.0),
-    ([(66, 100), (58, 92), (60, 80)], 2.0),
-    ([(106, 112), (114, 122), (112, 134)], 2.0),
-]
 
-# ---- jungle (impassable dense growth): (cx, cy, rx, ry, rot, phase)
-# Heavy across the top, patchy through the middle, nearly gone below the beach track.
+S = Shapes(W, H, 95)
+TOP = (158, 86)                      # the middle of the pyramid
+_TURN = math.radians(17)
+
+
+def _tier(half, rough=0.25, seed=1):
+    c, s = math.cos(_TURN), math.sin(_TURN)
+    return S.poly([(TOP[0] + u * c - v * s, TOP[1] + u * s + v * c) for u, v in ((-half, -half), (half, -half), (half, half), (-half, half))], rough, seed=seed)
+
+
+def _slot(u0, v0, u1, v1):
+    c, s = math.cos(_TURN), math.sin(_TURN)
+    return S.poly([(TOP[0] + u * c - v * s, TOP[1] + u * s + v * c) for u, v in ((u0, v0), (u1, v0), (u1, v1), (u0, v1))], 0.0)
+
+
+#: the five terraces, and the stairs up the middle of every side
+TIERS = [_tier(h, 0.3, 2 + i) for i, h in enumerate((40, 32.5, 25, 17.5, 10))]
+STAIRS = _slot(-44, -3.6, 44, 3.6) + _slot(-3.6, -44, 3.6, 44)
+WALLS = S.many([t - t.grow(-2.3) for t in TIERS[:4]] + [TIERS[4] - TIERS[4].grow(-1.4)]) - STAIRS - S.many([S.stroke(ROADS[k][0], 7.0) for k in ("kundaraz", "shrine")]) - \
+    S.many([S.ell(x, y, rx, ry, seed=3) for x, y, rx, ry in ((130, 104, 5, 5), (186, 72, 5, 5), (146, 116, 5, 4), (170, 58, 5, 5), (136, 62, 5, 5))])          # and where it's fallen in
+DRY = S.many(TIERS[:1])
+
+# ---- rock
+MESAS = [(71, 30, 6, 5, 0), (126, 126, 6, 5, 0), (32, 42, 5, 6, 0), (31, 96, 4, 7, 0), (37, 126, 5, 5, 0), (84, 12, 6, 5, 0), (119, 10, 7, 5, 0), (97, 140, 6, 4, 0), (136, 150, 7, 5, -10), (192, 26, 8, 14, 0)]
+RIDGES = [([(66, 100), (58, 92), (60, 80)], 2.0), ([(100, 112), (106, 122), (104, 132)], 2.0)]
 WOODS = [
     # the north: still proper Stranglethorn
     (58, 22, 12, 11, 0, 0.7), (90, 26, 11, 10, 0, 2.0), (126, 24, 11, 10, 0, 1.3),
-    (160, 28, 10, 9, 0, 0.5), (46, 48, 9, 10, 0, 1.9), (186, 44, 7, 10, 0, 1.6),
+    (160, 28, 10, 9, 0, 0.5), (46, 48, 9, 10, 0, 1.9), (182, 34, 6, 7, 0, 1.6),
     # the middle: broken by the river and the two roads
-    (70, 64, 10, 10, 0, 1.1), (104, 70, 10, 11, 0, 2.6), (128, 48, 9, 9, 0, 0.4),
-    (52, 88, 9, 10, 0, 2.2), (88, 98, 9, 10, 0, 1.5), (176, 60, 8, 9, 0, 1.4),
+    (70, 64, 10, 10, 0, 1.1), (104, 70, 10, 11, 0, 2.6), (124, 44, 8, 7, 0, 0.4),
+    (52, 88, 9, 10, 0, 2.2), (88, 98, 9, 10, 0, 1.5), 
     # the thinning south: smaller, scrubbier, further apart
-    (66, 120, 8, 8, 0, 0.9), (98, 122, 7, 8, 0, 2.3), (132, 110, 8, 9, 0, 2.0),
-    (146, 128, 7, 7, 0, 0.6), (86, 148, 6, 6, 0, 1.2),
+    (66, 120, 8, 8, 0, 0.9), (98, 122, 7, 8, 0, 2.3), 
+    (116, 140, 6, 6, 0, 0.6), (86, 148, 6, 6, 0, 1.2),
 ]
 BELTS = [
     ([(76, 44), (86, 38), (98, 42)], 2.6),
-    ([(118, 92), (126, 100), (122, 110)], 2.4),
 ]
 CLEARINGS = [
     (100, 3, 15, 9),           # the north seam
@@ -192,13 +194,13 @@ CLEARINGS = [
     (119, 58, 11, 8),          # the fork on the climb
 ]
 
-# painting-only patches for the baker
 TRAMPLED = [(36, 150, 11, 8), (100, 3, 9, 6), (105, 150, 8, 6), (61, 110, 7, 5), (140, 72, 6, 4)]
 RUIN_STONE = [(152, 84, 24, 16), (166, 68, 10, 8), (140, 94, 9, 7), (176, 112, 14, 10),
               (182, 124, 8, 6), (119, 58, 7, 5), (144, 62, 7, 5), (160, 104, 9, 7)]
 ROT_PATCHES = [(172, 120, 20, 16), (150, 122, 12, 10), (158, 136, 11, 8), (144, 106, 10, 8),
                (184, 102, 10, 9)]
 MANGROVE = [(170, 126, 16, 11), (24, 140, 10, 8), (28, 82, 8, 7)]
+
 
 GAPS = [
     ("ell", 100, 3, 9, 7),
@@ -228,10 +230,20 @@ GAPS = [
     ("ell", 119, 58, 7, 5),
 ]
 
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, islets=ISLETS,
-              sea=sea, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"north": 7}, rock_rim={"east": 6}, gaps=GAPS, fords=FORDS,
-              thicket=(0.62, 10.5, 1.6))
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, islets=ISLETS, sea=sea, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+                rim={"north": 7}, rock_rim={"east": 6}, gaps=GAPS, fords=FORDS, thicket=(0.68, 11.0, 1.4), rock=WALLS, clear=DRY.grow(1.5))
+
+
+def _under(gx, gy):
+    """The part of the steps that's under the bay."""
+    f = SPEC.fields(gx, gy)
+    return np.minimum(np.maximum.reduce([t(gx, gy) - 2.6 * k for k, t in ((0, TIERS[0] - TIERS[0].grow(-3.0)), (0, TIERS[1] - TIERS[1].grow(-3.0)), (0, TIERS[2] - TIERS[2].grow(-3.0)))]), f["shallow"] - 0.8)
+
+
+dress_module(globals(), SPEC, sunk=[(t, -1.7) for t in TIERS], rock_h=0.9,
+             ground=[("terrace", ("feralas/ground/fe_marble_moss.png", 0.84, 0.9), DRY, 1.6, 1.2), ("stair", ("feralas/ground/fe_marble_moss.png", 1.22, 0.6), STAIRS & DRY, 3.0, 0.3), ("court", ("feralas/ground/fe_marble_moss.png", 1.10, 0.8), TIERS[4], 2.4, 0.4)],
+             floor=[("course", ("feralas/ground/fe_moss_stones.png", 0.66, 0.8), WALLS), ("sunken", ("azshara/ground/az_wet_marble.png", 0.72, 0.8, (0.62, 1.05, 1.1)), _under)])
 
 NPC_POSITIONS = {}      # wilderness: its quests are given from Booty Bay
 
@@ -288,6 +300,7 @@ def build_layout():
     L.dead_mask = rot
     saved = L.free_mask.copy()
     L.free_mask = saved & ~rot
+    thin(L, DRY.grow(1.0), 0.05)
     E.scatter_trees(L, TREES, seed=3401, spacing=3.8)
     L.free_mask = saved
     rot_trees(L)
