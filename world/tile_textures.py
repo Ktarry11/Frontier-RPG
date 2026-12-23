@@ -1217,8 +1217,7 @@ BIOME_TILES = {
         # REAL BUG FIXED this session (Kyle: "the trees are still too
         # small and look weird") - this is the exact mapping behind the
         # tiny tree-shaped sprites in Slug Fens' pond-edge fringe
-        # (traced directly, see zone_expansion_generators.py's "bushes"
-        # fringe placement). Bare-tree crop replaced with a real round
+        # (the "bushes" fringe). Bare-tree crop replaced with a real round
         # bush, native 32x32 so no stretching.
         "bushes": [
             ("bush_1", (0, 0, 32, 32), False),
@@ -1829,7 +1828,7 @@ BIOME_TILES = {
 }
 
 
-# Derived dungeon biomes (hand-built dungeons - tools/handbuilt_dungeons.py).
+# Derived dungeon biomes (hand-built dungeons).
 # Floors are picked by BASE tile_id, walls by COLLISION tile_id, so each
 # themed wing of a dungeon can get its own texture via Builder.restyle().
 #   cave_sunken (Blackfathom):  dirt=wet naga cave floor, stone=temple floor,

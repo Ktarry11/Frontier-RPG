@@ -356,18 +356,24 @@ def _flood(z, W, H, start):
     """Every tile you can walk to from start, crossing the map's links (world/links.py) as if they were bridges."""
     from world.links import edges
     jumps = edges(z)
-    seen = {start}
-    q = collections.deque([start])
-    while q:
-        x, y = q.popleft()
-        steps = [(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)]
-        if (x, y) in jumps:
-            steps.append(jumps[(x, y)])
-        for n in steps:
-            if 0 <= n[0] < W and 0 <= n[1] < H and n not in seen and z.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    return seen
+    from scipy.ndimage import label
+    ok = z.walk_mask()[:H, :W]
+    if not (0 <= start[0] < W and 0 <= start[1] < H):
+        return {start}
+    ok[start[1], start[0]] = True                    # you're standing on it, whatever it is
+    lab, _n = label(ok)
+    got = {int(lab[start[1], start[0]])}
+    grew = bool(jumps)
+    while grew:                                      # a link joins the ground at one end to the ground at the other
+        grew = False
+        for (x, y), (tx, ty) in jumps.items():
+            if 0 <= x < W and 0 <= y < H and 0 <= tx < W and 0 <= ty < H and ok[y, x] and ok[ty, tx] \
+                    and int(lab[y, x]) in got and int(lab[ty, tx]) not in got:
+                got.add(int(lab[ty, tx]))
+                grew = True
+    import numpy as _np
+    ys, xs = _np.isin(lab, list(got)).nonzero()
+    return set(zip(xs.tolist(), ys.tolist()))
 
 
 def place_links(L, links):
@@ -383,9 +389,9 @@ def seal_unreachable(L, start):
     n_sealed = 0
     if not hasattr(L, "sealed_land"):
         L.sealed_land, L.sealed_water = [], []        # so the baker can paint sealed pockets as canopy / deep water
-    for y in range(H):
-        for x in range(W):
-            if (x, y) not in seen and z.is_walkable(x, y):
+    for y, x in zip(*(v.tolist() for v in z.walk_mask()[:H, :W].nonzero())):
+        if (x, y) not in seen:
+            if True:
                 if z.base_layer[y][x] == "shallow_water":
                     z.set_tile(x, y, "deep_water", "base")
                     L.sealed_water.append((x, y))

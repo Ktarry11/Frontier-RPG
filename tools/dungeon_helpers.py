@@ -46,7 +46,7 @@ def _reach(zone, start):
     """Every tile you can walk to from start."""
     import numpy as np
     from scipy.ndimage import label
-    ok = np.array([[zone.is_walkable(x, y) for x in range(zone.width)] for y in range(zone.height)], bool)
+    ok = zone.walk_mask()
     ok[start[1]][start[0]] = True                    # you're standing on it, whatever it is
     lab, _n = label(ok)
     ys, xs = np.nonzero(lab == lab[start[1], start[0]])
@@ -54,11 +54,13 @@ def _reach(zone, start):
 
 
 def _seal(zone, start):
-    seen = _reach(zone, start)
-    for y in range(zone.height):
-        for x in range(zone.width):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
+    from scipy.ndimage import label
+    ok = zone.walk_mask()
+    ok[start[1], start[0]] = True
+    lab, _n = label(ok)
+    ok[start[1], start[0]] = zone.is_walkable(*start)
+    for y, x in zip(*(ok & (lab != lab[start[1], start[0]])).nonzero()):
+        zone.collision_layer[int(y)][int(x)] = "rock"
 
 
 def _dress(b, spec):

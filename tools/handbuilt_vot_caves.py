@@ -73,17 +73,17 @@ class CaveLayout:
             self.critical.append((x, y))
 
     def _reach(self, blocked=frozenset()):
-        z = self.z
-        seen = {self.start}
-        q = deque([self.start])
-        while q:
-            x, y = q.popleft()
-            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-                n = (x + dx, y + dy)
-                if n not in seen and n not in blocked and z.is_walkable(*n):
-                    seen.add(n)
-                    q.append(n)
-        return seen
+        from scipy.ndimage import label
+        ok = self.z.walk_mask()
+        H, W = ok.shape
+        for (x, y) in blocked:
+            if 0 <= x < W and 0 <= y < H:
+                ok[y, x] = False
+        sx, sy = self.start
+        ok[sy, sx] = True
+        lab, _n = label(ok)
+        ys, xs = (lab == lab[sy, sx]).nonzero()
+        return set(zip(xs.tolist(), ys.tolist()))
 
     def prop(self, name, cx, base_y, height, solid=False, fraction=0.5, avoid=2,
              where=DP, near_ok=False):

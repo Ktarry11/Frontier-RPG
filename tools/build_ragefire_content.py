@@ -2,7 +2,7 @@
 """Ragefire Chasm content pass (2026-10-21).
 
  * Boss levels set to the ladder (Oggleflint 15, Taragaman 16, Jergosh 16, Bazzalan 17).
- * 5 new trash types + 3 named optional rares (pinned in handbuilt_dungeons).
+ * 5 new trash types + 3 named optional rares (pinned in handbuilt_ragefire_chasm).
  * Encounter table for Orgrimmar > Ragefire Chasm.
  * Hand-crafted loot: ONE item drops per kill from a pool of 4 (rares: 3-4);
    item_level = boss level + 3, primary + secondary stats, spread across archetypes.
