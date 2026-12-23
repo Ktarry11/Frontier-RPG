@@ -7,6 +7,11 @@ reimagined, built "one zone at a time"; "wetlands be 30-37 is great". The Earth 
 bayou laid over the Wetlands' south; this map is the old country with the bayou only starting, and Wetlands South is
 the bayou proper. Art is what the game already has (Kyle: "use old tiles / props... We have 1000s of art props").
 
+THE FAN (redrawn 23 Dec 2026). The Mosshide creek comes down off Dun Modr's hills in one piece, gets to the edge of the
+fen and forks, and every branch of it forks again, and by the time it gets to the sea there are nineteen of them. From the
+top of the span it's a silver tree lying on its side with its roots in the hills. None of it's over your knees. The
+murlocs, the gnolls and the raptors each have their own part of it and nobody can agree which channel's the border.
+
     The Thandol Span ...... north edge (150,2): down off the span from Arathi Central's south road
     Dun Modr .............. north-east (166,34): a dwarven hold the Dark Irons squat in
     Thelgen Rock .......... north middle (96,40): the ooze cave under the crag (this map's cave)
@@ -27,6 +32,7 @@ HARD CONTRACTS (world/portal_manager.py)
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/wetlands/baked_north"
@@ -66,8 +72,8 @@ ROADS = {
     "sundown":  ([(36, 110), (42, 124), (50, 136)], 1.8),
 }
 
-RIVERS = [   # the Mosshide creek off Dun Modr's hills, down through the fen to the bayou
-    ([(184, 60), (166, 74), (148, 86), (130, 92), (112, 96)], 2.6, 0.9),
+RIVERS = [   # the Mosshide creek off Dun Modr's hills, in one piece as far as the fen
+    ([(184, 60), (166, 74), (148, 86), (128, 92)], 3.6, 1.2),
 ]
 FORDS = [(129, 92, 6), (112, 100, 6)]
 
@@ -150,11 +156,24 @@ GAPS = [
     ("ell", 164, 34, 10, 7), ("ell", 100, 96, 10, 6), ("ell", 40, 52, 8, 7), ("ell", 132, 72, 5, 4),
 ]
 
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, islets=ISLETS,
+S = Shapes(W, H, 98)
+#: the branches: (points, width at the top, width at the end)
+_FAN = [([(130, 91), (110, 83), (90, 77), (70, 70), (50, 66), (20, 62)], 6.5, 4.0), ([(128, 92), (108, 88), (86, 89), (66, 95), (44, 89), (20, 92), (8, 90)], 5.5, 3.6), ([(118, 90), (110, 106), (92, 109), (74, 114), (52, 118), (30, 124), (4, 130)], 6.0, 3.6),
+        ([(110, 106), (100, 122), (82, 130), (62, 136), (44, 148), (30, 172)], 5.0, 3.4), ([(110, 106), (116, 122), (108, 138), (98, 150), (92, 174)], 5.0, 4.0), ([(130, 92), (138, 108), (136, 124), (142, 142), (150, 174)], 6.0, 4.4),
+        ([(90, 77), (76, 82), (58, 80), (40, 76), (16, 78)], 3.6, 2.6), ([(70, 70), (62, 58), (50, 50), (34, 44), (18, 38)], 3.6, 2.8), ([(66, 95), (56, 104), (38, 104), (18, 104)], 3.4, 2.4), ([(74, 114), (66, 124), (48, 130), (28, 138), (4, 148)], 3.6, 2.6),
+        ([(82, 130), (76, 144), (66, 158), (62, 174)], 3.8, 3.0), ([(108, 138), (120, 150), (122, 174)], 3.4, 3.0), ([(138, 108), (152, 114), (164, 124), (176, 138), (190, 150)], 4.2, 3.0), ([(136, 124), (126, 134), (128, 150)], 3.0, 2.0),
+        ([(164, 124), (166, 140), (172, 156), (170, 174)], 3.2, 2.8), ([(50, 66), (40, 58), (24, 54)], 2.8, 2.0), ([(44, 148), (34, 150), (14, 156)], 2.8, 2.0), ([(100, 122), (90, 120), (78, 122)], 2.6, 1.6)]
+_DRY = S.many([S.ell(x, y, rx * 0.95, ry * 0.95, seed=2) for (x, y, rx, ry) in CLEARINGS if (x, y) not in ((124, 162),)])
+FAN = S.many([S.stroke(p, [w0 + (w1 - w0) * k / (len(p) - 1) for k in range(len(p))], 0.8, seed=3 + i % 8) for i, (p, w0, w1) in enumerate(_FAN)]) - _DRY
+SILT = FAN.grow(2.4)
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, islets=ISLETS,
               mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
               rim={}, rock_rim={"north": 5, "east": 6, "south": 4}, gaps=GAPS, fords=FORDS,
-              thicket=None)
-
+              thicket=None, water=FAN, water_deep=60.0, clear=FAN.grow(1.6))
+dress_module(globals(), SPEC, sunk=[(FAN, 0.7)], rock_h=2.4,
+             ground=[("silt", ("feralas/ground/fe_river_mud.png", 1.15, 0.9), SILT, 1.25, 1.4), ("sedge", ("feralas/ground/fe_marsh_grass.png", 1.05, 0.9), FAN.grow(7.0), 0.75, 4.0)],
+             glows=[(FAN, (190, 220, 225), 1.4, 0.26)])
 
 def plaza_field(P, wp):
     """Dun Modr's flagged yard."""
@@ -228,6 +247,7 @@ def build_layout():
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
     open_ground(L)
+    thin(L, FAN.grow(1.0))
     E.scatter_trees(L, TREES, seed=7101, spacing=5.8, grove_keep=0.55)
     sprinkle(L)
     E.seal_unreachable(L, START)
