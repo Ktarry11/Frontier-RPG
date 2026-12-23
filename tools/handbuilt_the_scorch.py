@@ -1,26 +1,25 @@
 """
 Hand-built Burning Steppes: the Scorch (200x170), levels 58-60 (claude/badlands_gorge_steppes_brief.md).
+Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 8 Dec 2026: the Steppes need "at least one portion being more of a 58-60". This is it: the ground under Blackrock
-Mountain, burned so often it melted and set into black glass. The steppe ends here. The Blackrock orcs hold their
-stronghold at the mountain's foot, the black dragonflight hunts the open glass, and their clutch is in a cave under
-the north-east rise. Elite-heavy.
+A SHEET OF BLACK GLASS, AND SOMETHING HIT IT. The ground under Blackrock Mountain has been burned so often that it melted and set, a mile of
+it, smooth as a window. Then something came down in the middle, hard, and it broke the way a window does: long straight cracks out from one
+spot, shorter ones joining them up, and the fire that made it still showing in every crack. You walk from pane to pane.
 
     The Scorched Road ..... west (24,140): in from the West Steppes                                       58
-    The Glass Plain ....... everywhere else: black glass, lava seams, old fires                           58-59
+    The Glass Plain ....... everywhere else: the panes, and the hole in the middle (122,66)               58-59
     The Bone Field ........ south (100,140): the bones of what the dragons brought down                   58-59
     The Hunting Ground .... east (164,100): where the black dragons hunt                                 59-60
     Blackrock Stronghold .. north (90,34): the Blackrock orcs' fortress at the mountain's foot           59-60
-    The Ember Clutch ...... north-east (168,30): the brood's rise, and their eggs in the cave
-                            under it (this map's cave) at (176,18)                                       59-60
+    The Ember Clutch ...... north-east (168,30): the brood's rise, and their eggs in the cave (176,18)    59-60
 
-HARD CONTRACTS (world/portal_manager.py)
-  (2, 145)    <-> The West Steppes    the road under the mountain (198,60)
-  (176, 18)   <-> The Ember Clutch    the cave
+HARD CONTRACTS (world/portal_manager.py): (2,145) the West Steppes, (176,18) the Ember Clutch.
+The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/burning_steppes/baked_scorch"
@@ -41,71 +40,97 @@ PORTALS = {(2, 145): "The West Steppes", (176, 18): "The Ember Clutch"}
 ARRIVALS = [(5, 145), (176, 21)]
 START = (8, 145)
 
-# ------------------------------------------------------------------ the plan
+HIDDEN_DOOR = None
+LUSH = 0.0
+PAVED_PATCHES = [(90, 38, 10, 6)]
+BURNED_PATCHES = [(150, 100, 30, 20), (60, 130, 24, 16), (110, 60, 20, 12)]
+CORRUPT_PATCHES = [(100, 90, 90, 70)]
+BLUEBELL_PATCHES = []
+CLEARINGS = [(90, 38, 16, 10), (168, 34, 10, 7), (108, 142, 14, 8)]
+BELTS = []
+WOODS = []
+
 ROADS = {
     # in from the west, the old road across the glass toward the stronghold
-    "road":     ([(1, 145), (30, 138), (60, 120), (80, 96), (90, 70), (90, 46)], 3.0),
+    "road":     ([(1, 145), (30, 140), (58, 122), (78, 98), (88, 72), (90, 48)], 3.0),
     # east across the hunting ground to the brood's rise
-    "hunt":     ([(80, 96), (120, 98), (150, 92), (168, 70), (174, 40), (176, 22)], 2.6),
+    "hunt":     ([(78, 98), (104, 104), (134, 104), (158, 98), (172, 76), (176, 48), (174, 32), (176, 22)], 2.6),
     # south to the bone field
-    "bones":    ([(60, 120), (84, 134), (110, 142)], 2.4),
+    "bones":    ([(58, 122), (82, 134), (104, 142)], 2.4),
 }
-
-#: lava seams across the glass, crossed where the crust has set
-RIVERS = [([(40, 1), (52, 30), (46, 60), (30, 86), (20, 110), (8, 130)], 2.2, 0.8),
-          ([(199, 120), (176, 124), (150, 130), (136, 150), (130, 169)], 2.2, 0.8)]
-FORDS = [(36, 80, 4.0), (150, 130, 4.0)]
-LAKES = {"lava": [(120, 64, 7, 5, 0.2, 0.4), (60, 156, 6, 4, 0.3, 1.4), (182, 150, 5, 4, 0.0, 2.0)]}
-DEEP_SHRINK = {"lava": 2.4}
-
-#: the mountain's foot along the north, and glass ridges standing out of the plain
-MESAS = [
-    (24, 20, 14, 12, 0), (60, 12, 16, 9, 0), (130, 14, 18, 10, 0), (190, 50, 8, 14, 0), (150, 150, 8, 6, 0),
-    (100, 110, 6, 5, 20), (40, 104, 6, 5, 0), (134, 112, 5, 4, 0), (70, 70, 5, 4, 0), (186, 100, 6, 8, 0),
-]
-RIDGES = [
-    ([(110, 40), (124, 46), (140, 40)], 3.0),
-    ([(64, 40), (72, 52), (66, 62)], 2.6),
-]
-WOODS = []
-BELTS = []
-CLEARINGS = [(90, 38, 16, 10), (168, 34, 10, 7), (108, 142, 14, 8)]
-BLUEBELL_PATCHES = []
-CORRUPT_PATCHES = [(100, 90, 90, 70)]
-BURNED_PATCHES = [(150, 100, 30, 20), (60, 130, 24, 16), (110, 60, 20, 12)]
-PAVED_PATCHES = [(90, 38, 10, 6)]
-LUSH = 0.0
-BURN_SUPPRESS = 0.95
-DARK_SUPPRESS = 0.9
-
-HIDDEN_DOOR = None
-GAPS = [
-    ("ell", 2, 145, 6, 5), ("ell", 176, 20, 5, 4),
-    ("ell", 90, 38, 14, 9), ("ell", 168, 34, 8, 6), ("ell", 108, 142, 12, 7),
-]
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 8, "east": 5, "south": 5, "west": 5}, gaps=GAPS, fords=FORDS,
-              thicket=None)
+S = Shapes(W, H, seed=60)
+HIT = (122, 66)
+_rnd = np.random.default_rng(6)
+_ANG = [2 * np.pi * (i + _rnd.uniform(-0.26, 0.26)) / 15 for i in range(15)]
 
 
-def burned_field(P, wp):
-    """The whole plain is burned: nothing grows through it."""
-    return np.full_like(P.gx, 0.85, dtype=np.float32)
+def _at(a, r):
+    return (HIT[0] + r * np.cos(a) * 1.08, HIT[1] + r * np.sin(a) * 0.94)
 
 
-def plaza_field(P, wp):
-    """The stronghold's yard."""
-    return P.blob(90, 38, 10, 6, 0.6, wp)
+def _breaks():
+    """Straight cracks out from where it was hit, each in a few lengths a hair off true, and short ones across between them."""
+    out, rings = [], []
+    for i, a in enumerate(_ANG):
+        r, pts, b = 11.0, [_at(a, 11.0)], a
+        while r < 190:
+            r += _rnd.uniform(26, 44)
+            b += _rnd.uniform(-0.035, 0.035)
+            pts.append(_at(b, r))
+        out.append((pts, [max(1.2, 4.6 - 0.45 * k) if i % 3 else max(1.6, 6.0 - 0.6 * k) for k in range(len(pts))]))
+        rings.append(b)
+    for i, a in enumerate(_ANG):
+        nxt = _ANG[(i + 1) % len(_ANG)] + (2 * np.pi if i + 1 == len(_ANG) else 0)
+        for r in (30, 52, 80, 112, 148):
+            if _rnd.random() < 0.80:
+                out.append(([_at(a, r * _rnd.uniform(0.92, 1.08)), _at(nxt, r * _rnd.uniform(0.92, 1.08))], [2.6, 1.6]))
+    return out
 
 
-def satyr_field(P, wp):
-    """Ash round the bone field and the brood's rise."""
-    return np.maximum(P.blob(108, 142, 12, 7, 0.6, wp), P.blob(168, 34, 9, 6, 0.6, wp))
+_LINES = _breaks()
+CRACKS = S.many([S.stroke(p, w, rough=0.25, smooth=False, seed=1 + i % 9) for i, (p, w) in enumerate(_LINES)])
+HOLE = S.poly([_at(a + (0.21 if k else 0), 13.5 if k else 9.5) for a in _ANG for k in (0, 1)], 0.4, seed=12)
+#: where a pane's edge has crumbled in and you can step over: the roads, and a good many besides
+STEPS = S.many([S.ell(x, y, 3.6, 3.3) for (x, y) in S.scatter(6, 6, 196, 166, 17, seed=13, jitter=0.4) if (x - HIT[0]) ** 2 + (y - HIT[1]) ** 2 > 26 ** 2]
+               + [S.stroke(p, 5.4) for p, _w in ROADS.values()] + [S.ell(82, 88, 6, 5), S.ell(90, 54, 14, 8), S.ell(92, 36, 26, 12), S.ell(104, 140, 14, 9), S.ell(164, 97, 9, 7),
+                  S.ell(168, 31, 12, 10), S.ell(25, 142, 9, 7), S.ell(120, 124, 6, 5), S.ell(22, 136, 6, 5), S.ell(156, 141, 5, 5), S.ell(178, 126, 5, 5), S.ell(148, 150, 5, 5)])
+RIM = S.outside(S.poly([(-20, 130), (6, 128), (4, 100), (10, 72), (5, 44), (16, 26), (40, 20), (58, 22), (62, 12), (118, 12), (122, 24), (142, 20), (156, 6), (188, 5),
+                        (195, 26), (190, 52), (197, 84), (192, 116), (197, 146), (180, 162), (150, 157), (120, 165), (90, 160), (60, 165), (34, 158), (-20, 162)], rough=2.4, seed=14))
+#: panes that have tipped and stand up on edge
+STOOD = S.many([S.poly([(x, y), (x + a, y + b), (x + c, y + d)], 0.3, seed=20 + i) for i, (x, y, a, b, c, d) in enumerate(
+    [(50, 58, 12, -8, 4, 7), (34, 98, 10, 8, -3, 8), (142, 52, 13, 5, 3, 7), (60, 146, 12, 6, 1, 8), (138, 128, 12, -7, 6, 6), (182, 126, 8, 9, -4, 7), (106, 88, 10, -4, 7, 5),
+     (40, 40, 9, 7, -2, 8), (184, 66, 7, 10, -3, 8), (24, 76, 9, -6, 5, 5), (150, 146, 11, 3, 3, 7)])])
+RIVERS, FORDS, LAKES, DEEP_SHRINK = [], [], {}, {}
+NO_FOAM = [(100, 85, 400)]
+GAPS = [("ell", 2, 145, 6, 6), ("ell", 176, 20, 5, 4), ("ell", 90, 40, 26, 12)]
+SPEC = ZoneSpec(NAME, W, H, ROADS, clearings=CLEARINGS, gaps=GAPS, rock=RIM + STOOD, chasm=(CRACKS - RIM.grow(-1)) + HOLE, bridges=STEPS, road_corridor=1.8)
+#: every pane lies at its own tilt, so the light catches each one differently
+_PANES = S.many([S.stroke(p, 1.4, smooth=False) for p, _w in _LINES])
 
 
-#: the people out on the Scorch
+def _panes():
+    from scipy import ndimage as ndi
+    lab, n = ndi.label(~_PANES.solid())
+    rng = np.random.default_rng(8)
+    groups = rng.integers(0, 4, n + 1)
+    from tools.zone_shapes import Shape
+    return [Shape(S, (groups[lab] == g) & (lab > 0)) for g in range(4)]
+
+
+TILTS = _panes()
+FIRE = ((CRACKS - RIM.grow(-1)) + HOLE).grow(-0.35) - STEPS.grow(0.5)
+dress_module(globals(), SPEC, sunk=[(TILTS[0], 0.5), (TILTS[2], -0.5)], chasm_d=3.0, dark=0.5, deep_col=(30, 10, 4), rock_h=2.4,
+             ground=[("paneA", ("stonetalon/materials/st_obsidian.png", 1.45, 0.9), TILTS[0] - RIM, 1.6, 0.4),
+                     ("paneB", ("stonetalon/materials/st_obsidian.png", 1.00, 0.8), TILTS[1] - RIM, 1.6, 0.4),
+                     ("paneC", ("stonetalon/materials/st_obsidian.png", 1.95, 0.7), TILTS[2] - RIM, 1.6, 0.4),
+                     ("paneD", ("stonetalon/materials/st_obsidian.png", 1.22, 1.1), TILTS[3] - RIM, 1.6, 0.4),
+                     ("yard", "aspen/materials/asp_char_ground.png", S.ell(90, 40, 30, 15, 0, 2, seed=40), 1.9, 3.0)],
+             floor=[("molten", "searing_gorge/materials/sg_molten.png", FIRE)],
+             glows=[(FIRE, (255, 120, 40), 3.6, 0.34), (HOLE, (255, 140, 50), 16.0, 0.22)])
+
+
+#: the people out in the zone
+
 NPC_POSITIONS = {
     "sc_road_rider": (22, 136),        # a Nine Banners rider at the edge of the glass
     "sc_horde_scout": (120, 124),      # a Flame Crest scout watching the stronghold
