@@ -19,10 +19,16 @@ camp and help where they're needed.
 HARD CONTRACTS (world/portal_manager.py)
   portal   (48,77) -> Eastern Plaguelands East (128,75), its gate up the spur off the Tyr's Hand road;  arrival (48,74)
   NPC ids  epl_lh_*, epl_cg_*, written by tools/sync_epl_east_npcs.py from NPC_POSITIONS
+
+WHERE THE LIGHT FALLS (redrawn 23 Dec 2026). What you'd tell a friend: the chapel's the only thing for forty miles that keeps the plague off, and you can see exactly how
+far it gets. There's grass and flowers in the shape of the light from its windows and its door, laid on the ground like a carpet, and one step to
+either side it's all dead. The door's never been shut.
 """
+import math
 import sys
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "lights_hope"
 NAME = "Light's Hope Chapel"
@@ -62,6 +68,13 @@ DECKS = []
 CLEARING_GRASS = True          # holy ground: the one place in the east where the grass came back
 DECK_PAINT = False
 GRADE = (1.05, 1.10)
+
+# ---- the light from the chapel's door and its four windows
+S = Shapes(W, H, 413)
+_beam = lambda a, w, r, i: S.poly([(48 + 5 * math.cos(math.radians(a - 60)), 31 + 2 * math.sin(math.radians(a - 60))), (48 + r * math.cos(math.radians(a - w)), 31 + r * math.sin(math.radians(a - w))),
+                                   (48 + (r + 2) * math.cos(math.radians(a)), 31 + (r + 2) * math.sin(math.radians(a))), (48 + r * math.cos(math.radians(a + w)), 31 + r * math.sin(math.radians(a + w))),
+                                   (48 + 5 * math.cos(math.radians(a + 60)), 31 + 2 * math.sin(math.radians(a + 60)))], 0.5, seed=i)                                          # noqa: E731
+LIGHT_ON = S.many([_beam(90, 21, 50, 1), _beam(38, 8, 42, 2), _beam(142, 8, 42, 3), _beam(8, 6, 38, 4), _beam(172, 6, 38, 5), _beam(-50, 7, 26, 6), _beam(230, 7, 26, 7)])
 
 NPC_POSITIONS = {
     # ---- the Argent Dawn
@@ -124,3 +137,5 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[], ground=[("dead", ("deadwind/ground/dw_dead_grass.png", 0.9, 0.8), S.outside(LIGHT_ON.grow(1.0)), 0.9, 2.5), ("alive", ("hillsbrad/materials/hb_grass2.png", 1.0), LIGHT_ON, 2.6, 0.7)],
+         glows=[(LIGHT_ON, (255, 226, 150), 2.5, 0.16)])
