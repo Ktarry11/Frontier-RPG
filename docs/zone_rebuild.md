@@ -21,8 +21,15 @@ The bar is in `docs/place_standard.md`, "Zones, subzones and towns".
 | **Eastern Plaguelands East** | A gash goes right through from the mountains to the sea, with a giant lying in it, ribs up over the edges |
 | **Western Plaguelands North** | Three lines of trenches to walk through before you get to Hearthglen's hill, and nobody's in the middle one |
 | **Western Plaguelands South** | A patchwork of hedged fields with a perfect dead circle burned round every cauldron |
+| **Badlands North** | One slab of desert came down whole and smashed. In the middle the pieces still fit and the cracks are canyons; further out they've slid apart into buttes |
+| **Badlands South** | A dragon came down here on fire and ploughed a furrow the length of the map. The sand in it's gone to black glass and he's still lying at the end |
+| **The Gorge Rim** | The land's coming apart in strips. The splits by the glacier are full of blue meltwater and the ones by the Cauldron are full of fire |
+| **The Cauldron** | It's an actual cauldron: a round pit going down in rings to a lake of lava, with a road across it |
+| **The East Steppes** | There's a horse a hundred and thirty paces long cut in the grass. You think you're on a road until you look at the map |
+| **The West Steppes** | A line of fire runs corner to corner. Gold one side, black the other, and nine great barrows where it's burned past |
+| **The Scorch** | A mile of black glass that something hit in the middle, and it broke like a window |
 
 ## Next
-The Badlands, the Searing Gorge and the Burning Steppes, then Mulgore, Desolace, Winterspring, the forests (Ashenvale, Azshara, Feralas,
+Mulgore, Desolace, Winterspring, the forests (Ashenvale, Azshara, Feralas,
 Felwood, Stonetalon, Stranglethorn), Deadwind, the Wetlands, Silverpine, Hillsbrad, Arathi, Un'Goro, Silithus and the Barrens. The
 starting zones go last.
