@@ -171,6 +171,16 @@ def place(z, people, taken, existing_pos):
                 for xx in range(lm["anchor_x"], lm["anchor_x"] + lm["width_tiles"]):
                     under.add((xx, yy))
 
+    # somewhere a person would stand: by a house, a stall or a fire, and not with their back against the rock (Kyle, 23 Dec 2026:
+    # "keep people logically spread out or not clumped")
+    feet = [(lm["anchor_x"] + lm["width_tiles"] / 2, lm["anchor_y"] + lm["height_tiles"]) for lm in z.landmarks if lm["width_tiles"] >= 3]
+    rock = {(x, y) for y in range(z.height) for x in range(z.width) if z.collision_layer[y][x] in ("cliff", "wall", "deep_water", "water")}
+
+    def homely(x, y):
+        by = any(abs(x - fx) <= 6 and -1 <= y - fy <= 5 for fx, fy in feet)
+        cornered = any((x + dx, y + dy) in rock for dx in (-3, 0, 3) for dy in (-3, 0, 3))
+        return (4000 if by else 0) - (6000 if cornered else 0)
+
     def good(x, y):
         if (x, y) in under:
             return False
@@ -199,6 +209,8 @@ def place(z, people, taken, existing_pos):
                     continue
                 d = min((max(abs(x - ox), abs(y - oy)) for ox, oy in occupied), default=99)
                 d = min(d, 12) * 1000 + ((x * 31 + y * 17 + h) % 997)     # spread first, then a stable shuffle
+                if d >= 4000:
+                    d = max(2000, d + homely(x, y))
                 if d > best_d:
                     best, best_d = (x, y), d
         if best is None or best_d < 2000:
