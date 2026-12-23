@@ -2,6 +2,11 @@
 Hand-built Terror Run (200x170), levels 50-52: the west of the Un'Goro Crater (docs/ungoro_brief.md). The jungle gives
 way to a piece of Montana from sixty-six million years ago: a flat river plain with herds on it.
 
+THE NURSERY (redrawn 23 Dec 2026). The whole plain's nests. They're bowls of mud as wide as a house, they're all the same,
+and there's one body length between each and the next, because that's how close you can get to your neighbour before she
+stands on you. There are fifty of them. They came through with somebody sitting on every one of them. From the crags it looks
+like the ground's been struck with a hammer, over and over, by someone being very careful.
+
     The Basin road ....... east edge (197,92)
     The Golakka Springs .. the north-east (120-168, 26-70): hot pools on white stone
     Hell Creek ........... the plain in the west and south (12-126, 78-160), its river running south through it
@@ -25,6 +30,7 @@ import sys
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools import ungoro_kit as K
 
 BAKED_DIR = "assets/tiles/ungoro/baked_run"
@@ -87,9 +93,17 @@ LUSH = 0.9
 LIFT = (1.06, 1.16)
 GAPS = [("ell", 195, 92, 7, 6), ("ell", 150, 165, 7, 7), ("ell", 11, 44, 6, 5), ("ell", 120, 13, 6, 5),
         ("ell", 26, 106, 8, 6), ("ell", 62, 42, 8, 6), ("ell", 66, 122, 38, 28), ("ell", 80, 166, 6, 6)]
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES,
+S = Shapes(W, H, 111)
+_CLEAR_ = S.many([S.stroke(p, w + 1.0) for p, w in ROADS.values()] + [S.stroke(RIVERS[0][0], 9.5)] + [S.ell(x, y, rx, ry, seed=2) for (x, y, rx, ry) in ((108, 112, 10, 8), (26, 106, 11, 9), (68, 120, 9, 6), (112, 152, 9, 7), (150, 160, 10, 8), (54, 116, 4, 3), (76, 142, 4, 3))])
+_GROUND = S.poly([(12, 92), (40, 84), (68, 96), (104, 98), (126, 104), (140, 122), (138, 146), (134, 166), (60, 168), (18, 164), (8, 130)], 2.0, seed=3)
+#: one body length apart
+SITES = [(x, y) for x, y in S.scatter(12, 86, 136, 166, 9.4, seed=4, jitter=0.10) if _GROUND(np.array([x]), np.array([y]))[0] > 1.0 and _CLEAR_(np.array([x]), np.array([y]))[0] < -3.4]
+NESTS = S.many([S.ell(x, y, 3.7, 3.1, 0, 0.35, seed=5 + i % 9) for i, (x, y) in enumerate(SITES)])
+BOWLS = S.many([S.ell(x, y, 2.1, 1.7, 0, 0.25, seed=6 + i % 9) for i, (x, y) in enumerate(SITES)])
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES,
               woods=WOODS, belts=BELTS, clearings=CLEARINGS, rim={"east": 4},
-              rock_rim={"north": 8, "west": 7, "south": 5}, gaps=GAPS, fords=FORDS, thicket=(0.76, 10.0, 0.6))
+              rock_rim={"north": 8, "west": 7, "south": 5}, gaps=GAPS, fords=FORDS, thicket=(0.76, 10.0, 0.6), clear=NESTS.grow(2.0))
 
 NPC_POSITIONS = {
     "ugr_camp_lead": (110, 114),         # Cutbank Camp: runs it
@@ -164,6 +178,10 @@ def road_dist(gx, gy, names=None):
 
 
 def dress(L):
+    for i, (x, y) in enumerate(SITES):                       # most of them have still got something in
+        if i % 5 not in (1, 3):
+            L.prop("br_raptor_nest", int(x), int(y) + 1, 3, path_dir="assets/tiles/barrens/props/", solid=False, nudge=0)
+
     P = K.props(L)
     # ---- the Second Pylon, which has been busy: cleared stone and swept bones
     K.pylon(P, 26, 100)
@@ -200,6 +218,10 @@ def dress(L):
     # ---- the old way down, and Titan stone either side of it
     P["sk"]("vy_rune_pillar", 18, 38, 6, solid="core", nudge=5)
     P["sk"]("vy_rune_pillar_broken", 16, 52, 5, solid="core", nudge=5)
+
+
+dress_module(globals(), SPEC, sunk=[(NESTS, -1.3), (BOWLS, 1.9)], rock_h=2.6,
+             ground=[("trampled", ("mulgore/ground/mu_camp_earth.png", 0.95, 0.75), NESTS.grow(2.6), 1.0, 2.0), ("mud", ("feralas/ground/fe_river_mud.png", 1.20, 0.9), NESTS, 2.6, 0.5), ("bed", ("feralas/ground/fe_leaf_litter.png", 0.92), BOWLS, 4.0, 0.3)])
 
 
 def build_layout():
