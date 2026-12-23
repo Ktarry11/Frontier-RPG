@@ -13,11 +13,17 @@ Same recipe as Crossroads (tools/town_kit.py + tools/tirisfal_kit.py): this modu
 HARD CONTRACTS (world/portal_manager.py)
   portals  Western Tirisfal(5,44)  Eastern Tirisfal(91,44)
   NPC ids  referenced by data/quests/*.json; positions below are written back by tools/sync_tirisfal_npcs.py
+
+THE COFFIN (redrawn 23 Dec 2026). What you'd tell a friend: the whole town's the shape of a coffin. It wasn't when they were alive. The first year they all woke up, somebody measured it, and there was a meeting,
+and they voted to leave it. There's a plank edge now. They keep it varnished.
 """
 import sys
 
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, kit_zone
 from tools import town_kit as K
 from tools import tirisfal_kit as T
 from tools.tirisfal_kit import wob, superlobe
@@ -109,6 +115,14 @@ PAINT = {
     "cobble": [(49, 29, 8, 5, 1.0), (65, 33, 6, 4, 0.9), (36, 46, 7, 5, 0.9), (73, 50, 6, 4, 0.8)],
 }
 COBBLE = []
+
+# ---- the coffin, shoulders to the west
+S = Shapes(W, H, 601)
+LAND = S.poly([(-6, 30), (29, 3), (102, 24), (102, 62), (29, 76), (-6, 57)], 0.35, smooth=False, seed=1)
+PLANK = LAND - LAND.grow(-2.4)
+kit_zone(globals(), rock=S.outside(LAND), cut=LAND, sunk=[(PLANK, -0.7)], rock_h=2.6,
+         ground=[("plank", ("hillsbrad/materials/hb_planks.png", 0.95, 0.9, (1.12, 0.96, 0.8)), PLANK, 4.0, 0.25)])
+
 
 # ---- NPC spots -------------------------------------------------------------------------------------
 NPC_POSITIONS = {
