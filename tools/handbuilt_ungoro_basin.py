@@ -2,6 +2,11 @@
 Hand-built Lakkari Basin (200x170), levels 48-50: the first of the Un'Goro Crater's three outside maps
 (docs/ungoro_brief.md). The north and east of the crater, and the crater as it always was: jungle, tar and marsh.
 
+THE BLACK LAKE (redrawn 23 Dec 2026). There were six tar pits. They've met. It's a lake now, half a mile across and black as a
+hat, with the jungle standing up to its ankles in the edge of it, and it's still warm. The way over is on the backs of the
+things that didn't make it: somebody's laid planks from rib to rib. You can hear it all night. It sounds like someone
+very large thinking about it.
+
     The Slope ............ north-east (186,14): down off the Abyssal Sands
     The Refuge's gate .... north (96,12): Marshal's Refuge, its own map, in under the rim
     The Crater Road ...... from the Slope past the Refuge and south to Fire Plume Ridge (96,167)
@@ -25,6 +30,7 @@ import sys
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools import ungoro_kit as K
 
 BAKED_DIR = "assets/tiles/ungoro/baked_basin"
@@ -67,23 +73,22 @@ FORDS = [(46, 93, 6)]
 TAR = [(144, 76, 7, 5, 0.2, 0.4), (172, 72, 6, 4, 0, 1.2), (146, 98, 6, 6, 0, 2.0), (172, 102, 7, 5, 0.3, 0.9),
        (138, 112, 5, 3, 0, 1.6), (176, 118, 4, 3, 0, 0.2)]
 LAKES = {
-    "tar": TAR,
     "marsh": [(46, 132, 10, 6, 0.2, 0.7), (68, 146, 9, 5, 0, 1.5), (26, 142, 7, 6, 0, 2.3), (72, 120, 6, 4, 0, 0.3)],
     "tarn": [(128, 24, 5, 3, 0, 1.1)],
 }
-DEEP_SHRINK = {"tar": 1.3, "marsh": 3.0, "tarn": 1.8}
-MOON_POOLS = [(cx, cy, max(rx, ry) + 4) for (cx, cy, rx, ry, _r, _p) in TAR]
+DEEP_SHRINK = {"marsh": 3.0, "tarn": 1.8}
+MOON_POOLS = [(156, 92, 38)]
 
 MESAS = [
     (60, 16, 16, 9, 0), (140, 14, 14, 7, 0),                      # buttresses off the north rim
-    (188, 52, 9, 12, 0), (190, 112, 8, 12, 0),                    # and the east rim, either side of the seep
-    (118, 148, 8, 6, 0), (88, 64, 6, 4, 0), (132, 84, 4, 4, 0),    # outcrops in the jungle
+    (188, 52, 9, 12, 0), (194, 116, 5, 10, 0),                    # and the east rim, either side of the seep
+    (118, 148, 8, 6, 0), (88, 64, 6, 4, 0),     # outcrops in the jungle
     (18, 60, 9, 8, 0), (150, 150, 9, 6, 0),
 ]
 RIDGES = [([(166, 24), (156, 34), (142, 36)], 2.6), ([(176, 148), (186, 134), (190, 124)], 2.6)]
 WOODS = [
     (110, 68, 7, 9, 0, 0.6), (92, 108, 7, 8, 0, 1.4), (60, 74, 7, 5, 0, 0.2), (78, 30, 9, 8, 0, 2.2),
-    (140, 62, 5, 5, 0, 1.0), (128, 118, 6, 5, 0, 2.6), (20, 118, 7, 6, 0, 0.9), (60, 106, 8, 5, 0, 1.8),
+    (20, 118, 7, 6, 0, 0.9), (60, 106, 8, 5, 0, 1.8),
     (112, 158, 9, 5, 0, 0.5), (76, 156, 10, 5, 0, 1.1), (18, 36, 7, 9, 0, 2.0), (182, 156, 10, 7, 0, 0.7),
 ]
 BELTS = [([(0, 160), (40, 162), (84, 161)], 5.0), ([(110, 162), (150, 163), (200, 160)], 5.0)]
@@ -98,9 +103,20 @@ LIFT = (1.06, 1.16)          # Stranglethorn's ground is dark at source
 NO_FOAM = MOON_POOLS
 GAPS = [("ell", 186, 16, 7, 7), ("ell", 96, 14, 7, 6), ("ell", 5, 92, 8, 6), ("ell", 96, 165, 7, 7),
         ("ell", 186, 84, 6, 5), ("ell", 48, 40, 9, 7), ("ell", 174, 138, 8, 6)]
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES,
+S = Shapes(W, H, 110)
+_ROADS_ = S.many([S.stroke(p, w + 3.0) for p, w in ROADS.values()])
+_LAKE = S.poly([(130, 72), (138, 64), (150, 60), (166, 62), (178, 70), (180, 84), (178, 98), (182, 112), (176, 122), (164, 124), (150, 122), (136, 118), (128, 108), (134, 96), (130, 84)], 3.0, smooth=True, seed=1)
+_ARMS = S.many([S.stroke([(132, 76), (122, 78), (116, 74)], [5, 3, 1.4], 0.8, seed=2), S.stroke([(130, 108), (120, 112), (112, 120)], [6, 4, 1.6], 0.8, seed=3), S.stroke([(166, 122), (166, 130), (158, 138)], [6, 4, 1.6], 0.8, seed=4), S.stroke([(168, 62), (172, 54), (170, 46)], [6, 4, 1.4], 0.8, seed=5)])
+#: hard ground out in the middle of it, where the bones stop
+ISLES = S.many([S.ell(152, 82, 5, 3.6, 10, 0.9, seed=6), S.ell(168, 108, 5, 4, 0, 0.9, seed=7), S.ell(142, 104, 4, 3, 0, 0.8, seed=8), S.ell(170, 74, 4, 3, 0, 0.8, seed=9)])
+_WALKS = [[(159, 78), (152, 82), (140, 88), (126, 90)], [(160, 98), (170, 108), (184, 112)]]
+WALKS = S.many([S.stroke(p, 4.8, 1.0, seed=6 + i) for i, p in enumerate(_WALKS)])
+TARRED = (_LAKE + _ARMS) - ISLES - WALKS - _ROADS_ - S.ell(186, 84, 8, 6)
+SHORE = (_LAKE + _ARMS).grow(2.8)
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES,
               woods=WOODS, belts=BELTS, clearings=CLEARINGS, rim={"west": 4, "south": 4},
-              rock_rim={"north": 8, "east": 8}, gaps=GAPS, fords=FORDS, thicket=(0.74, 10.0, 1.7))
+              rock_rim={"north": 8, "east": 8}, gaps=GAPS, fords=FORDS, thicket=(0.74, 10.0, 1.7), water=TARRED, water_deep=0.9, clear=SHORE.grow(1.5))
 
 NPC_POSITIONS = {
     "ugb_slope_warden": (178, 26),       # counts people down off the Sands
@@ -203,6 +219,11 @@ def dress(L):
     P["fe"]("fe_reeds", 52, 140, 3, solid=False, nudge=5)
     P["fe"]("fe_reeds", 74, 126, 3, solid=False, nudge=5)
     P["stv"]("stv_lily_pads", 46, 132, 3, solid=False, nudge=5)
+
+
+dress_module(globals(), SPEC, sunk=[(TARRED, 1.4)], rock_h=2.6,
+             ground=[("ooze", ("deadwind/ground/dw_ooze_mud.png", 0.85, 0.7), SHORE, 1.5, 1.6), ("bones", ("mulgore/ground/mu_bone_earth.png", 1.05, 0.7), (WALKS + ISLES + _ROADS_) & SHORE, 2.0, 0.6)],
+             floor=[("tarblack", ("deadwind/ground/dw_black_pond.png", 0.66, 0.4), TARRED.grow(-0.2))])
 
 
 def build_layout():
