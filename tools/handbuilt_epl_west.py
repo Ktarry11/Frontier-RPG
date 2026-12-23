@@ -1,27 +1,26 @@
 """
-Hand-built West Eastern Plaguelands (170x150), level 55-58. docs/plaguelands_design.md.
+Hand-built West Eastern Plaguelands (170x150), level 55-58. docs/plaguelands_design.md, redrawn 22 Dec 2026 (docs/zone_rebuild.md).
 
-The western half of WoW's Eastern Plaguelands, read north-up: where the plague went worst. Stratholme's gates stand at
-the top of the map behind Plaguewood's webs, Terrordale's dust lies along the Thondroril, the plague carts still meet
-at Corin's Crossing, and the Marris Stead is a burned farmhouse nobody rebuilt.
-
-Structure (tile coords, y down):
+THE LAND HAS VEINS. The plague was poured into the Fungal Vale until the ground there gave way, and it's been running out through the
+rock ever since: four great cracks with the stuff glowing at the bottom, out to Plaguewood, Terrordale, the Marris Stead and the east.
+Everything here stands on a piece of land between two of them, and the roads go over on the few places the rock held.
 
     West gate .......... (3,80): over the Thondroril from North WPL
-    Terrordale ......... the ruined vale along the river in the south-west (26,104)
-    The Marris Stead ... a burned farmhouse in the south (64,124)
-    Plaguewood ......... the dead, web-hung forest in the north-west (42,46)
-    Stratholme ......... the city gates at the top (40,5): the dungeon, its own map
-    The Fungal Vale .... a sick hollow of mushrooms north of centre (110,38)
-    Corin's Crossing ... the crossroads in the middle (100,82), where the plague carts meet
+    Stratholme ......... the city's wall runs along the whole top of the map, still burning behind it; the Main Gate (40,5), the
+                         service gate (88,5)
+    The Fungal Vale .... the heart (110,38): a sunken bowl you can walk down into, a pool of plague at the back of it
+    Plaguewood ......... the dead, web-hung forest in the north-west (42,46), and the vein that feeds it
+    Corin's Crossing ... between two veins in the middle (100,82), where the plague carts meet
+    Terrordale ......... the ruined vale by the river (26,104), at the end of its vein
+    The Marris Stead ... a burned farmhouse in the south (64,124), and its crypt (66,122)
     East gate .......... (167,80): on to East EPL and Light's Hope
 
-LATER PORTALS (their ground is cut; they go live with their maps): Stratholme's Main Gate (40,5) and its service
-gate (88,5) (tools/handbuilt_stratholme.py).
+The spots roads, quests and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/plaguelands/baked_epl_west"
@@ -30,6 +29,7 @@ UF = "assets/tiles/undead_farmland/props/"
 HF = "assets/tiles/haunted_forest/props/"
 CI = "assets/tiles/cursed_isle/props/"
 PL = "assets/tiles/plaguelands/props/"
+FR = "assets/tiles/dungeon_props/"
 W, H = 170, 150
 NAME = "Eastern Plaguelands West"
 
@@ -40,38 +40,58 @@ ARRIVALS = [(7, 80), (163, 80), (66, 120), (40, 8), (88, 8)]
 LATER_PORTALS = {}
 START = (12, 80)
 
+S = Shapes(W, H, seed=55)
+#: the four veins, each from the heart outwards, thick to thin
+VEINS = {
+    "plaguewood": S.stroke([(112, 30), (96, 34), (82, 44), (68, 42), (56, 52), (42, 60), (28, 57), (17, 64)], (8, 8, 6.5, 6, 5.5, 5, 4, 1.5), rough=0.9, seed=1),
+    "terrordale": S.stroke([(104, 32), (98, 48), (88, 60), (74, 66), (62, 80), (52, 94), (44, 107), (32, 116), (18, 118)],
+                           (6, 7, 6.5, 6, 6, 5.5, 5, 3.5, 1.5), rough=0.9, seed=2),
+    "marris": S.stroke([(122, 32), (122, 50), (128, 68), (124, 84), (112, 100), (100, 108), (92, 122), (78, 134), (64, 138)],
+                       (6, 7, 6.5, 6, 6, 5.5, 5, 3.5, 1.5), rough=0.9, seed=3),
+    "east": S.stroke([(118, 28), (136, 36), (147, 48), (149, 64), (146, 80), (152, 96), (145, 112), (147, 130)], (8, 7, 6, 6, 5.5, 5, 4, 1.5), rough=0.9, seed=4),
+}
+#: thin ones off the thick ones, the way veins go
+TWIGS = [([(70, 43), (64, 34), (67, 25), (63, 20)], (4.5, 3.4, 2.4, 1)), ([(46, 58), (40, 68), (30, 73), (24, 80)], (4, 3, 2.2, 1)),
+         ([(55, 90), (43, 95), (36, 93)], (4, 3, 1)), ([(110, 102), (120, 112), (117, 124), (121, 134)], (4.5, 3.6, 2.6, 1)),
+         ([(151, 94), (160, 102), (161, 114)], (4, 3, 1)), ([(144, 44), (154, 38), (158, 28)], (4.5, 3, 1)),
+         ([(102, 107), (88, 105), (78, 111)], (4, 3, 1)), ([(74, 66), (72, 74), (78, 79)], (3.4, 2.4, 1)), ([(128, 66), (137, 72), (138, 90)], (3.6, 2.6, 1)),
+         ([(86, 45), (82, 56), (84, 62)], (3.6, 2.4, 1)), ([(100, 32), (98, 20), (108, 14)], (3.6, 2.6, 1)), ([(136, 36), (134, 22), (142, 16)], (4, 3, 1)),
+         ([(46, 104), (54, 114), (52, 122)], (3.6, 2.6, 1)), ([(94, 120), (104, 126), (106, 134)], (3.6, 2.6, 1))]
+POOL = S.ell(116, 27, 14, 6.5, -6, rough=1.6, seed=5)                  # the heart itself, at the back of the bowl
+ALL_VEINS = S.many([*VEINS.values(), *[S.stroke(p, w, rough=0.6, seed=7 + i) for i, (p, w) in enumerate(TWIGS)], POOL,
+                    S.ell(91, 45, 7, 7)])                                 # the ground between the first two went as well
+BOWL = S.ell(111, 38, 25, 17, 0, rough=1.6, seed=6)                    # the ground that gave way
+#: where the rock held, or somebody's laid a crossing: every road's, and a few more so nobody walks a long way round
+CROSSINGS = S.many([S.stroke(q, 5.6, rough=0.5, smooth=False, seed=40 + i) for i, q in enumerate([
+    [(50, 88), (62, 85), (74, 81)], [(116, 81), (134, 80)], [(138, 80), (156, 80)], [(46, 50), (52, 66)], [(108, 98), (116, 106)],
+    [(24, 50), (30, 68)], [(144, 104), (158, 108)], [(37, 104), (52, 110)], [(75, 34), (76, 54)], [(94, 56), (106, 52)], [(84, 122), (96, 132)],
+    [(97, 24), (93, 24)], [(90, 25), (100, 27), (106, 46)], [(116, 56), (134, 58)], [(66, 100), (92, 112)], [(142, 58), (156, 60)]])])
+#: the lie of the land: an outline with bays in it, pulled in wherever a vein comes out to the edge
+LAND = S.poly([(-20, 66), (10, 60), (14, 34), (22, 20), (24, 9), (35, 9), (35, 2), (45, 2), (45, 9), (83, 9), (83, 2), (93, 2), (93, 9),
+               (128, 9), (150, 11), (160, 22), (163, 44), (158, 62), (190, 72), (190, 90), (164, 94), (164, 116), (152, 134), (132, 142), (112, 132),
+               (100, 138), (82, 146), (58, 144), (44, 134), (30, 126), (14, 122), (10, 98), (-20, 94)], rough=2.2, smooth=False, seed=8)
+
 ROADS = {
     # the old road east from the river to Corin's Crossing and on toward Light's Hope
-    "east":       ([(2, 80), (14, 80), (30, 84), (52, 86), (76, 84), (100, 82), (124, 80), (146, 80), (168, 80)], 3.4),
-    # north from the Crossing past the Fungal Vale, then west through Plaguewood to Stratholme's gates
-    "strat":      ([(100, 82), (104, 64), (108, 46), (96, 30), (76, 22), (56, 14), (42, 8), (40, 4)], 3.0),
-    # south-west into Terrordale and the Marris Stead
-    "terrordale": ([(30, 84), (28, 96), (26, 104)], 2.6),
-    "marris":     ([(76, 84), (70, 100), (66, 114), (64, 124)], 2.6),
+    "east":       ([(2, 80), (14, 80), (30, 86), (46, 90), (58, 85), (70, 82), (84, 82), (100, 82), (118, 81), (132, 80), (150, 80), (168, 80)], 3.4),
+    # north from the Crossing down into the bowl and up the other side, then under the city wall to both gates
+    "strat":      ([(100, 82), (106, 66), (110, 52), (104, 40), (94, 26), (89, 14), (88, 4)], 3.0),
+    "wall":       ([(92, 20), (76, 18), (60, 18), (46, 14), (41, 8), (40, 4)], 3.0),
+    # down through Plaguewood, over its vein, to the old road
+    "wood":       ([(48, 16), (42, 30), (44, 44), (49, 56), (52, 68), (48, 80), (46, 90)], 2.6),
+    "terrordale": ([(30, 86), (28, 96), (26, 104)], 2.6),
+    "marris":     ([(84, 82), (74, 98), (68, 112), (64, 124)], 2.6),
+    "south":      ([(100, 82), (106, 96), (117, 107), (128, 116)], 2.4),
 }
 
 RIVERS = [   # the Thondroril's east bank: just the river's edge along the west side
-    ([(10, 0), (8, 30), (12, 60), (9, 96), (12, 130), (10, 150)], 3.0, 1.2),
+    ([(4, 40), (6, 60), (10, 80), (7, 100), (6, 118)], 3.0, 1.2),
 ]
 FORDS = [(10, 80, 7)]
-
-LAKES = {"ponds": [(132, 120, 6, 4, 0, 0.9), (150, 34, 4, 3, 0, 2.1)]}
-DEEP_SHRINK = {"ponds": 2.0}
-
-MESAS = [
-    (74, 48, 7, 6, 10), (130, 56, 6, 9, 0), (46, 140, 6, 5, 0), (96, 120, 6, 6, 0), (150, 100, 5, 7, 0),
-    (128, 30, 5, 5, 0),
-]
-RIDGES = [
-    ([(18, 24), (26, 14), (34, 20)], 2.4),        # the shoulder west of Stratholme's gates
-    ([(48, 22), (58, 26), (64, 20)], 2.2),        # ... and east of them
-]
+LAKES, DEEP_SHRINK, MESAS, RIDGES, BELTS = {}, {}, [], [], []
 #: Plaguewood is the densest dead forest anywhere: the woods here are mostly in the north-west
-WOODS = [
-    (32, 46, 14, 12, 0, 1.0), (58, 56, 8, 8, 0, 2.2), (20, 66, 6, 6, 0, 0.4), (138, 132, 9, 7, 0, 1.7),
-    (156, 56, 6, 9, 0, 2.6), (84, 132, 7, 5, 0, 0.8),
-]
-BELTS = []
+WOOD = S.many([S.poly([(16, 32), (34, 24), (38, 38), (32, 50), (18, 52)], 2.0, seed=9), S.poly([(52, 26), (62, 22), (60, 38), (50, 42)], 2.0, seed=10),
+               S.poly([(56, 58), (66, 52), (72, 60), (60, 72), (56, 68)], 1.6, seed=11), S.poly([(128, 128), (142, 122), (140, 136), (126, 140)], 2.0, seed=12)])
 CLEARINGS = [
     (12, 80, 8, 6),             # the west gate
     (26, 104, 13, 10),          # Terrordale
@@ -83,15 +103,30 @@ CLEARINGS = [
     (160, 80, 8, 6),            # the east gate
 ]
 GAPS = [
-    ("ell", 3, 80, 7, 6), ("ell", 40, 5, 9, 6), ("ell", 167, 80, 7, 6),
-    ("ell", 26, 104, 11, 8), ("ell", 64, 124, 9, 7), ("ell", 42, 44, 7, 6), ("ell", 110, 38, 11, 8),
+    ("ell", 3, 80, 7, 6), ("ell", 40, 5, 9, 6), ("ell", 88, 5, 7, 6), ("ell", 167, 80, 7, 6),
+    ("ell", 26, 104, 11, 8), ("ell", 64, 124, 9, 7), ("ell", 42, 44, 7, 6), ("ell", 110, 40, 11, 8),
     ("ell", 100, 82, 10, 8),
 ]
 
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"north": 4, "south": 4}, rock_rim={"west": 3, "east": 6}, gaps=GAPS, fords=FORDS,
-              thicket=(0.76, 9.0, 2.3))
+SLIME = ALL_VEINS.grow(-0.7) - CROSSINGS.grow(0.4)
+VALE_DUST = S.ell(26, 105, 19, 15, 10, rough=3, seed=60)               # Terrordale
+STEAD = S.ell(65, 124, 18, 13, 0, rough=3, seed=61)                    # the Marris Stead
+CARTS = S.ell(100, 82, 17, 12, 0, rough=3, seed=62)                    # Corin's Crossing
+DEADWOOD = S.poly([(16, 26), (60, 20), (68, 40), (62, 68), (36, 72), (14, 62)], rough=3, seed=63)      # Plaguewood
+EAST = S.poly([(152, 20), (170, 20), (170, 136), (150, 140), (156, 100), (150, 70), (154, 48)], rough=3, seed=64)
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, clearings=CLEARINGS, gaps=GAPS, fords=FORDS,
+                rock=S.outside(LAND), chasm=ALL_VEINS, bridges=CROSSINGS, wood=WOOD)
+dress_module(globals(), SPEC, sunk=[(BOWL, 2.6)], dark=0.74, deep_col=(8, 14, 8),
+              ground=[("ash", "plaguelands/ground/pl_scourge_cracked.png", ALL_VEINS.grow(1.4), 1.0, 1.8),
+                     ("spore", "plaguelands/ground/pl_green_puddles.png", BOWL.grow(-1.0), 1.0, 4.0),
+                     ("dust", "plaguelands/ground/pl_grey_shore.png", VALE_DUST, 0.95, 5.0),
+                     ("burnt", "plaguelands/ground/pl_scorched_stone.png", STEAD.grow(-6), 0.95, 5.0),
+                     ("stubble", "plaguelands/ground/pl_wheat_stubble.png", STEAD, 0.85, 5.0),
+                     ("cobble", "plaguelands/ground/pl_cobble_weeds.png", CARTS, 0.85, 6.0),
+                     ("violet", "plaguelands/ground/pl_grass_violet.png", EAST, 0.85, 8.0),
+                     ("litter", "plaguelands/ground/pl_plaguewood_floor.png", DEADWOOD, 0.75, 8.0)],
+             floor=[("plague", "tirisfal/materials/tf_plague_slime.png", SLIME)],
+             glows=[(SLIME, (150, 235, 60), 5.0, 0.34)])
 
 NPC_POSITIONS = {}
 
@@ -131,7 +166,7 @@ BLUEBELL_PATCHES = [(64, 124, 9, 6), (100, 82, 8, 6)]
 CORRUPT_PATCHES = [(110, 38, 12, 9), (42, 44, 14, 12), (40, 10, 9, 6), (26, 104, 9, 7)]
 BURNED_PATCHES = [(64, 124, 6, 4), (100, 82, 6, 5)]
 PAVED_PATCHES = [(40, 8, 7, 4)]
-GRADE = (0.95, 1.05)
+GRADE = (1.10, 1.24)
 
 
 def build_layout():
@@ -150,6 +185,7 @@ def build_layout():
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
+    L.free_mask[:16] = False                                              # nothing grows on the city's wall
     E.scatter_trees(L, TREES, seed=6301, spacing=7.0, scale=1.0)
     sprinkle(L)
     E.seal_unreachable(L, START)
@@ -219,18 +255,27 @@ def dress(L):
     Q("pl_plague_mushrooms", 24, 52, 4, nudge=8)
 
     # ---- Stratholme's gates (the city is its own map)
-    B("strat_gates", 40, 12, 10, road_ok=True, nudge=0)
-    B("strat_gates", 88, 11, 8, road_ok=True, nudge=0)          # the service gate, smaller, on the dead side
     P("ek_gibbet", 28, 14, 5)
     Q("pl_meat_wagon", 52, 16, 4)
     Q("pl_scourge_banner", 32, 18, 5)
     Q("pl_scourge_banner", 48, 18, 5)
 
-    # ---- the Fungal Vale
+    # the city's wall, all the way along, with the Main Gate and (smaller, on the dead side) the service gate in it
+    for i, x in enumerate(range(5, 172, 9)):
+        L.deco("pl_city_wall_broken" if i in (3, 8, 13, 16) else "pl_city_wall", x, 9, 9, path_dir=PL)
+    L.deco("strat_gates", 40, 9, 10, path_dir="assets/buildings/")
+    L.deco("strat_gates", 88, 9, 9, path_dir="assets/buildings/")
+
+    # ---- the Fungal Vale: the biggest caps grow nearest the pool
     Q("pl_plague_mushrooms", 106, 36, 4)
     Q("pl_plague_mushrooms", 116, 40, 4)
-    P("ek_toadstools", 110, 44, 3)
-    Q("pl_runoff_pool", 100, 44, 3, solid=False)
+    Q("pl_plague_mushrooms", 130, 46, 5)
+    Q("pl_plague_mushrooms", 101, 38, 5)
+    Q("pl_plague_mushrooms", 119, 48, 3)
+    P("ek_toadstools", 110, 42, 3)
+    G = lambda x, y, h: L.prop("fr_fel_mushrooms", x, y, h, path_dir=FR)
+    for (x, y, h) in ((102, 28, 9), (127, 40, 8), (131, 29, 6), (113, 48, 6), (106, 44, 5)):
+        G(x, y, h)
 
     # ---- Corin's Crossing: where the plague carts meet, and the Scourge's ziggurat
     BQ("pl_farmhouse_burned", 92, 76, 7)
