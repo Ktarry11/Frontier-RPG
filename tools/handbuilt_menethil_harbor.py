@@ -24,12 +24,18 @@ HARD CONTRACTS (world/portal_manager.py)
   portal   (148,52) <-> Wetlands North (2,112): arrive (145,52) coming in, (5,112) going out
   portal   (112,108) <-> Wetlands South's north-west road, when that map goes in
   NPC ids  mh_*, ct_menethil, pt_mh_*, written by tools/build_menethil.py from NPC_POSITIONS
+
+THE HULL (redrawn 23 Dec 2026). What you'd tell a friend: the town's inside a ship. She's lying on her back with her bow to the hills, and there's nothing left of her above ground, but the
+keel's the main street and her ribs go off it on both sides in pairs, each one bent like a bow, and that's where the houses' plots start and stop.
+She'd have been four times the size of anything that's ever tied up here.
 """
+import math
 import sys
 
 import numpy as np
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "menethil_harbor"
 NAME = "Menethil Harbor"
@@ -103,6 +109,12 @@ GAPS = []
 ROCKS = [(118, 8, 8, 4), (70, 8, 6, 4)]
 CLEARING_GRASS = False
 EXTRA_PATCHES = {"satyr": [(126, 42, 8, 5, 1.2)], "mud": [(62, 78, 10, 4, 1.0)]}
+
+# ---- her keel and her ribs
+S = Shapes(W, H, 418)
+KEEL = S.stroke([(44, 53), (90, 53), (138, 53)], [3.4, 3.4, 1.6], 0.2, smooth=False, seed=1)
+RIBS = S.many([S.stroke([(x, 53), (x + 3.5, 53 + q * h * 0.45), (x + 1.5, 53 + q * h * 0.8), (x - 4, 53 + q * h)], [2.2, 1.8, 1.5, 0.9], 0.18, seed=2 + i % 6) for q in (-1, 1) for i, (x, h) in enumerate(
+    [(52, 25), (62, 31), (72, 35), (83, 37), (94, 36), (105, 32), (116, 25), (126, 15)])])
 
 NPC_POSITIONS = {
     # ---- the Harbour
@@ -208,3 +220,4 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[(KEEL, -0.7), (RIBS, -0.9)], ground=[("hull", ("hillsbrad/materials/hb_planks.png", 0.80, 0.7, (1.1, 0.98, 0.84)), KEEL + RIBS, 4.4, 0.25, True)])
