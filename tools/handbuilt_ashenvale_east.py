@@ -1,10 +1,14 @@
 """
-Hand-built Ashenvale East (220x200): the contested half - Horde lumber camps in the west, the Burning Legion's
-satyr and twilight cults in the north and east, and the Demon Wastes in the south-east.
+Hand-built Ashenvale East (220x200): the half of the forest that's been cut into squares.
 
-Ashenvale West and East are ONE continuous country split at x=220/x=0 (the seam road at y=100 matches).  The
-corruption is NOT the whole zone (the old procedural East was one big dead dirt rect): the west third is healthy
-forest and it frays into dead ground only around the three real trouble spots.  Structure (tile coords, y down):
+THE CUTS (redrawn 23 Dec 2026). The Warsong got a goblin surveyor, and the goblin surveyor had a ruler. They've logged it
+in squares: one cut to the stumps, the next left standing, one cut, one left, with a road between every pair, right across
+the map like a games board. It was meant to let the forest grow back. In the west it's still ferns and fresh stumps. In
+the north the satyrs have moved into the squares, in the east the Twilight have, and in the south-east the Demon Wastes
+have burned every one of them, standing or not, and kept neatly inside the lines, which is the part people don't like to
+talk about. Raynewood is the one corner nobody ever put a ruler on.
+
+Ashenvale West and East are ONE continuous country split at x=220/x=0 (the seam road at y=100 matches).
 
     Greenwood Gate ...... west seam (4,100): the road continues from Ashenvale West
     Talondeep River ..... north -> south at x~65-78, fords where the seam road crosses (62,100);
@@ -24,9 +28,11 @@ HARD CONTRACTS (world/portal_manager.py):
              Splintertree Post (110,160)
     arrivals are 2 tiles NORTH of the portal tile; cave exits land 1 south of it.
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools.handbuilt_central_barrens import BP, DP, BLD, ENT, CP, blob, _gauss, _smooth
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -39,7 +45,6 @@ PORTALS = {(4, 100): "Ashenvale West", (165, 175): "Grom's Rest", (110, 195): "N
 ARRIVALS = [(4, 98), (165, 176), (110, 193), (200, 41), (110, 158), (40, 6), (215, 100)]
 START = (30, 102)      # a seam-road tile: everything must be reachable from here
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # the seam road: Greenwood Gate -> river ford -> The Crossing
     "seam":      ([(3, 100), (16, 101), (30, 102), (46, 102), (58, 100), (66, 99), (80, 101), (96, 104)], 3.4),
@@ -67,6 +72,7 @@ ROADS = {
     "felwood":   ([(42, 51), (41, 38), (40, 24), (40, 12), (40, 3)], 2.8),
 }
 
+
 RIVERS = [   # (pts, half-width shallow, half-width deep)
     # Talondeep River: from the north rim down into Raynewood Pool
     ([(78, 0), (75, 22), (71, 46), (68, 70), (64, 92), (62, 108), (60, 120)], 3.6, 1.7),
@@ -75,6 +81,7 @@ RIVERS = [   # (pts, half-width shallow, half-width deep)
 ]
 FORDS = [(62, 100, 7), (50, 150, 4)]
 
+
 LAKES = {
     "pool": [(56, 132, 15, 11, 0, 0.5)],
     "tarns": [(162, 131, 6, 4.5, 0, 0.5), (44, 35, 5, 3.8, 0, 1.4), (104, 60, 5, 4, 0, 2.0),
@@ -82,54 +89,41 @@ LAKES = {
 }
 DEEP_SHRINK = {"pool": 3.6, "tarns": 2.0}
 
+
 # ---- rock (impassable cliffs)
 MESAS = [
-    # Satyr's Throne basin
-    (106, 56, 6, 10, 0), (118, 44, 8, 5, 15), (148, 42, 10, 6, -10), (168, 58, 7, 10, 0), (174, 80, 6, 5, 10),
-    (128, 90, 5, 4, 0), (158, 74, 5, 4, -12),
-    # Twilight Barrow country
-    (206, 92, 5, 10, 0), (204, 128, 6, 8, 0), (174, 88, 5, 3.5, 0), (170, 142, 6, 4, -15), (196, 100, 4, 4, 0),
-    (176, 118, 4, 3, -15), (190, 124, 4, 3, 0),
-    (211, 109, 6, 3.5, 0),             # the shoulder south of the Azshara road (17 Nov 2026): keeps the rim strip shut
-    # Howling canyon walls and the cave face (cave sprite sits just under the mesa at (200,40))
-    (200, 31, 16, 6, 0), (182, 68, 5, 12, -8), (212, 66, 6, 16, 0), (184, 30, 8, 7, 0),
-    # Demon Wastes crags
-    (150, 160, 4, 3, 0), (184, 162, 6, 4, 10), (196, 184, 6, 5, 0), (144, 188, 5, 4, 0), (176, 190, 8, 4, 0),
-    (165, 166, 14, 4, 0),              # the face behind Grom's Rest
-    # west bluffs
-    (14, 140, 5, 8, 0), (60, 74, 4, 5, 0), (86, 130, 5, 4, 15), (12, 60, 5, 6, 0), (82, 150, 5, 4, 0),
+    (118, 44, 8, 5, 15), (148, 42, 10, 6, -10), (206, 92, 5, 10, 0), (204, 128, 6, 8, 0), (211, 109, 6, 3.5, 0), (200, 31, 16, 6, 0), (182, 68, 5, 12, -8), (212, 66, 6, 16, 0),
+    (184, 30, 8, 7, 0), (196, 184, 6, 5, 0), (176, 190, 8, 4, 0), (165, 166, 14, 4, 0), (14, 140, 5, 8, 0), (12, 60, 5, 6, 0),
 ]
-RIDGES = [
-    ([(118, 12), (134, 16), (150, 12)], 3.0),
-    ([(160, 22), (172, 28), (184, 26)], 2.8),
-    ([(130, 120), (136, 134), (132, 146)], 2.2),
-    ([(92, 130), (88, 142), (92, 154)], 2.0),
-    # Satyr's Throne basin walls (the road and the yard stay open: roads carve their own gaps)
-    ([(102, 40), (126, 33), (152, 32)], 2.6),
-    ([(180, 40), (183, 54), (179, 68)], 2.4),
-    ([(102, 44), (104, 58), (102, 70)], 2.2),
-    # Twilight Barrow: broken ground north-west and south of the ring
-    ([(160, 92), (168, 86), (178, 84)], 2.2),
-    ([(160, 138), (176, 142), (192, 140)], 2.4),
-]
+RIDGES = [([(118, 12), (134, 16), (150, 12)], 3.0), ([(160, 22), (172, 28), (184, 26)], 2.8), ([(102, 40), (126, 33), (152, 32)], 2.6)]
+WOODS = [(14, 120, 6, 12, 0, 2.2), (16, 182, 12, 8, 0, 1.8), (36, 186, 10, 6, 0, 2.5), (12, 162, 5, 12, 0, 0.4), (44, 116, 7, 7, 0, 0.9), (124, 190, 12, 5, 0, 2.6), (96, 188, 12, 7, 0, 0.8), (206, 180, 8, 12, 0, 0.9)]
+BELTS = []
 
-# ---- woods (impassable dense forest): (cx, cy, rx, ry, rot, phase)
-WOODS = [
-    # healthy forest, west of the river
-    (20, 76, 8, 14, 0, 1.2), (46, 78, 8, 12, -8, 0.7), (22, 18, 12, 12, 0, 0.3), (56, 16, 10, 10, 0, 1.4),
-    (14, 120, 6, 14, 0, 2.2), (46, 118, 6, 8, 0, 0.9), (16, 180, 12, 8, 0, 1.8), (36, 184, 10, 6, 0, 2.5),
-    (60, 176, 8, 10, 0, 0.4), (70, 60, 5, 12, 0, 3.0), (10, 40, 6, 10, 0, 1.0),
-    # east bank healthy forest
-    (88, 30, 10, 14, 0, 0.6), (96, 66, 6, 10, 0, 1.7), (88, 124, 5, 8, 0, 0.5), (80, 160, 8, 12, 0, 2.1),
-    (124, 188, 12, 6, 0, 2.6), (96, 186, 12, 8, 0, 0.8), (130, 150, 8, 8, 0, 1.3), (92, 84, 5, 6, 0, 3.1),
-    (120, 124, 5, 8, 0, 2.0),
-    # sparse dead forest in the corrupt lands
-    (122, 22, 10, 7, 0, 1.1), (160, 40, 6, 6, 0, 0.2), (150, 100, 4, 5, 0, 1.6), (196, 150, 8, 8, 0, 2.2),
-    (206, 180, 8, 12, 0, 0.9), (136, 176, 5, 6, 0, 2.8), (182, 142, 5, 5, 0, 1.9),
-]
-BELTS = [
-    ([(4, 68), (10, 78), (14, 90)], 2.5),
-]
+S = Shapes(W, H, 82)
+_TURN = math.radians(-7)
+_STEP, _SIDE = 24.0, 19.0
+
+
+def _square(i, j, side=_SIDE, rough=0.35):
+    """Square (i, j) of the survey, counted from the Crossing."""
+    c, s = math.cos(_TURN), math.sin(_TURN)
+    u, v = (i + 0.5) * _STEP, (j + 0.5) * _STEP
+    k = side / 2
+    return S.poly([(96 + a * c - b * s, 104 + a * s + b * c) for a, b in ((u - k, v - k), (u + k, v - k), (u + k, v + k), (u - k, v + k))], rough, seed=(i * 7 + j * 3) % 11 + 1)
+
+
+#: nobody ever put a ruler on Raynewood
+UNCUT = S.poly([(0, 112), (34, 108), (60, 114), (76, 130), (72, 200), (0, 200)], 2, seed=20)
+_ALL = [(i, j) for i in range(-5, 6) for j in range(-5, 5)]
+STANDING = S.many([_square(i, j) for i, j in _ALL if (i + j) % 2 == 0]) - UNCUT
+CUT = S.many([_square(i, j) for i, j in _ALL if (i + j) % 2]) - UNCUT
+#: the Wastes: every square burned, right up to its own line and not a foot over
+_WASTE = [(1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2), (3, 3), (4, 1), (4, 2), (4, 3), (0, 3), (5, 2), (5, 3)]
+BURNED_SQ = S.many([_square(i, j, 20.5) for i, j in _WASTE])
+_HEXED = [(0, -2), (1, -2), (2, -2), (1, -3), (2, -3), (1, -1), (2, -1), (3, -1), (3, 0), (4, 0), (4, -1), (3, -2), (4, 1)]
+HEXED_SQ = S.many([_square(i, j, 20.5) for i, j in _HEXED]) - BURNED_SQ
+STUMPS = [(x, y) for x, y in S.scatter(6, 8, 214, 194, 4.4, seed=21, jitter=0.10) if CUT(np.array([x]), np.array([y]))[0] > 1.6]
+
 CLEARINGS = [   # carved back out of the woods
     (4, 100, 10, 9),            # Greenwood Gate
     (96, 104, 14, 10),          # The Crossing
@@ -145,20 +139,13 @@ CLEARINGS = [   # carved back out of the woods
     (40, 7, 10, 7),             # the Felwood road at the rim
     (212, 102, 8, 5),           # the Azshara road at the east edge
 ]
-# painting-only patches for the baker (cx, cy, rx, ry)
 BLUEBELL_PATCHES = [(30, 153, 12, 8), (20, 100, 12, 6), (96, 110, 8, 5)]
 CORRUPT_PATCHES = [(135, 66, 26, 18), (118, 48, 11, 8), (160, 52, 10, 8),               # Satyr's Throne
                    (186, 108, 22, 17), (196, 130, 10, 8), (194, 70, 8, 12),               # Twilight Barrow
                    (168, 174, 32, 20), (150, 158, 14, 9), (190, 184, 12, 8), (142, 176, 8, 6)]  # Demon Wastes
-BURNED_PATCHES = [(166, 172, 18, 12), (186, 184, 9, 6), (141, 168, 7, 5), (138, 64, 6, 5), (200, 44, 6, 5)]
+BURNED_PATCHES = []
 PAVED_PATCHES = [(4, 100, 5, 5), (110, 159, 10, 4.5), (110, 193, 6, 3.5), (96, 104, 4, 3.5), (186, 108, 5, 4)]
 MOON_POOLS = []
-
-
-def satyr_field(P, wp):
-    """Satyr camp earth round the throne yard (baker hook)."""
-    return np.maximum(P.blob(135, 66, 15, 10, 0.8, wp), P.blob(122, 74, 7, 5, 0.8, wp)) * 0.95
-
 
 GAPS = [
     ("ell", 4, 100, 8, 8),
@@ -175,10 +162,20 @@ GAPS = [
     ("ell", 215, 102, 7, 5),
 ]
 
-SPEC = E.Spec("Ashenvale East", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"north": 6, "south": 8, "west": 5}, rock_rim={"east": 5}, gaps=GAPS, fords=FORDS,
-              thicket=(0.68, 10.0, 2.0))
+
+
+def satyr_field(P, wp):
+    """Satyr camp earth round the throne yard (baker hook)."""
+    return np.maximum(P.blob(135, 66, 15, 10, 0.8, wp), P.blob(122, 74, 7, 5, 0.8, wp)) * 0.95
+
+
+SPEC = ZoneSpec("Ashenvale East", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+                rim={"north": 6, "south": 8, "west": 5}, rock_rim={"east": 5}, gaps=GAPS, fords=FORDS, wood=STANDING, clear=CUT.grow(-0.2), thicket=(0.90, 10.0, 2.0))
+dress_module(globals(), SPEC, sunk=[(BURNED_SQ, 0.9)], rock_h=2.4,
+             ground=[("sawdust", ("ashenvale/materials/av_sawdust_ground.png", 1.45, 0.9), CUT - BURNED_SQ - HEXED_SQ, 1.45, 0.8), ("hexed", ("ashenvale/materials/av_corrupt_ground.png", 1.1), HEXED_SQ, 1.4, 0.8),
+                     ("burned", ("ashenvale/materials/av_ember_ash.png", 0.9), BURNED_SQ, 1.6, 0.6)],
+             floor=[("charred", ("ashenvale/materials/av_burned_forest.png", 0.9), STANDING & BURNED_SQ)],
+             glows=[(BURNED_SQ.grow(0.4) - BURNED_SQ.grow(-0.4), (255, 120, 40), 1.4, 0.35)])
 
 NPC_POSITIONS = {}      # East is wilderness: its quests are given from Splintertree Post
 
@@ -244,9 +241,17 @@ def build_layout():
     for (cx, cy, rx, ry) in CORRUPT_PATCHES:
         dead |= np.hypot((xs - cx) / rx, (ys - cy) / ry) < 0.85
     L.dead_mask = dead
+    for k, (x, y) in enumerate(STUMPS):
+        if k % 5 and L.free_mask[int(y), int(x)]:
+            _stump(L, int(x), int(y), k)
+    thin(L, S.outside(UNCUT))                    # cut means cut: the only trees are in the squares they left
     saved = L.free_mask.copy()
     L.free_mask = saved & ~dead
     E.scatter_trees(L, TREES, seed=2102, spacing=4.0)
+    for lm in L.z.landmarks:                     # and what's standing in the burned squares isn't alive
+        x, y = lm["anchor_x"] + lm["width_tiles"] / 2, lm["anchor_y"] + lm["height_tiles"] - 1
+        if "canopy" in lm["sprite_key"] and max(BURNED_SQ(np.array([x]), np.array([y]))[0], HEXED_SQ(np.array([x]), np.array([y]))[0]) > -1.5:
+            lm["sprite_key"] = E.AP + "dead_corrupted_tree.png"
     L.free_mask = saved & dead & (L.free_mask | True)
     dead_trees(L)
     L.free_mask = saved
@@ -255,6 +260,14 @@ def build_layout():
     chests(L)
     E.register_subzones(L, SUBZONES)
     return L
+
+
+def _stump(L, x, y, k):
+    """One stump of a clear-cut, burned in the Wastes."""
+    if L.dead_mask[y, x] or BURNED_SQ(np.array([x]), np.array([y]))[0] > 0:
+        L.prop("asp_stump_burned", x, y, 2 + k % 2, path_dir="assets/tiles/aspen/props/", solid=False, nudge=0)
+    else:
+        L.prop("st_logged_stump" if k % 3 else "cs_felled_stump", x, y, 2 + k % 2, path_dir="assets/tiles/stonetalon/props/" if k % 3 else "assets/tiles/caelora/props/", solid=False, nudge=0)
 
 
 def dead_trees(L):
