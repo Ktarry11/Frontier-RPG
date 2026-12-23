@@ -19,6 +19,11 @@ The Witherbark built their village at the west end of the line. The ogres hold t
 That gives the zone its playable shape: the RINGS are the road. You travel the axis, and everything that
 matters hangs off it within sight of the next ring.
 
+THE FOUR COUNTRIES (redrawn 23 Dec 2026). Each ring's got something bound in it, and since the Integration they've all been
+leaning on the walls. Round the first ring the ground's burned black and it's still warm. Round the second it's flooded.
+Round the third it's broken up into slabs the size of a barn floor, and round the fourth the wind's never stopped, and
+everything loose has gone to the edge of the map. They meet in straight lines. You can stand with a foot in each.
+
 PLACES (north is up; Arathi West lies west, Arathi East beyond the seam):
     W     the west seam (4,84): back to Arathi West
     WC    WITHERBARK VILLAGE (44,112): the troll hold at the west end of the ring line
@@ -41,6 +46,7 @@ import numpy as np
 
 from tools import town_kit as K
 from tools import tirisfal_kit as T
+from tools.zone_shapes import Shape, Shapes, kit_zone
 from tools.tirisfal_kit import wob, lobe, water_body, rock_spurs
 
 KEY = "arathi_central"
@@ -198,6 +204,27 @@ def fields(gx, gy):
 
 def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
+
+
+S = Shapes(W, H, 106)
+#: the four, west to east, each one round its ring
+FIRE = S.poly([(18, 22), (74, 30), (80, 62), (77, 104), (82, 146), (30, 150), (14, 110), (20, 64)], 1.6, seed=2)
+FLOOD = S.poly([(76, 30), (106, 24), (109, 60), (107, 104), (111, 150), (84, 147), (79, 104), (82, 62)], 1.0, seed=3)
+STONE = S.poly([(108, 24), (134, 22), (136, 60), (136, 104), (139, 148), (113, 150), (109, 104), (111, 60)], 1.0, seed=4)
+WIND = S.poly([(136, 22), (174, 36), (178, 90), (172, 140), (141, 148), (138, 104), (138, 60)], 1.6, seed=5)
+_ROADS = S.many([S.stroke(p, w + 3.4) for p, w in ROADS.values()])
+_KEEP = S.many([S.ell(x, y, rx, ry, seed=2) for x, y, rx, ry in ((62, 88, 14, 12), (94, 88, 14, 12), (122, 88, 14, 12), (150, 90, 14, 12), (138, 60, 14, 11), (38, 42, 8, 7), (72, 14, 7, 6), (97, 134, 6, 5), (96, 118, 9, 7), (170, 112, 8, 6), (44, 112, 13, 10), (80, 28, 6, 5), (94, 40, 6, 5), (160, 108, 7, 5), (88, 114, 6, 5))])
+#: what each of them's done to the ground
+VENTS = S.cracked(S.scatter(10, 14, 90, 156, 15, seed=6), 1.5, seed=7) & FIRE.grow(-1.0)
+POOLS_ = (S.many([S.ell(x, y, rx, ry, rot, 1.3, seed=8 + i) for i, (x, y, rx, ry, rot) in enumerate(((92, 36, 8, 5, 10), (100, 54, 5, 7, 0), (87, 66, 5, 5, 0), (98, 106, 7, 4, 5), (90, 142, 5, 5, 0), (104, 124, 5, 7, 0), (103, 140, 5, 5, 0)))]) & FLOOD.grow(-0.6)) - _KEEP - _ROADS
+JOINTS = S.cracked(S.scatter(100, 14, 146, 156, 9.5, seed=9), 1.5, seed=10) & STONE.grow(-0.4)
+_ids, _edge = S.cells(S.scatter(100, 14, 146, 156, 9.5, seed=9))
+SLABS = (Shape(S, (_ids % 4 == 1) & (_edge > 1.1)) & STONE.grow(-1.2)) - _KEEP - _ROADS
+SAILS = S.boats(140, 26, 174, 146, 13, 12, seed=11, size=(8, 15), thick=0.24, clear=lambda x, y, ln: _KEEP(np.array([x]), np.array([y]))[0] > -ln * 0.4 or _ROADS(np.array([x]), np.array([y]))[0] > -ln * 0.4 or WIND(np.array([x]), np.array([y]))[0] < 4)
+kit_zone(globals(), rock=SLABS + SAILS, water=POOLS_, water_deep=1.4, rock_h=1.8, sunk=[(VENTS, 1.0), (JOINTS, 1.0), (FLOOD, 0.6)],
+         ground=[("char", ("ashenvale/materials/av_scorched.png", 1.15), FIRE, 1.6, 1.0), ("fen", ("feralas/ground/fe_marsh_grass.png", 1.05, 1.0, (0.85, 1.05, 1.05)), FLOOD, 1.6, 1.0), ("slab", ("mulgore/ground/mu_granite.png", 1.15, 0.8), STONE, 1.6, 1.0),
+                 ("blown", ("azshara/ground/az_grass_gold.png", 1.10, 0.62), WIND, 1.6, 1.0), ("ember", ("searing_gorge/materials/sg_molten.png", 1.0), VENTS, 4.0, 0.3), ("joint", ("deadwind/ground/dw_cracked_earth.png", 0.55), JOINTS, 3.0, 0.4)],
+         floor=[("slabtop", ("mulgore/ground/mu_granite_cliff.png", 1.15, 0.6), SLABS), ("sail", ("feralas/ground/fe_beach_sand.png", 0.90, 0.6), SAILS)], glows=[(VENTS, (255, 120, 40), 2.0, 0.32)])
 
 
 # ---- subzones (x, y, w, h) ---------------------------------------------------------------------------
