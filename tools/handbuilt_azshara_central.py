@@ -7,6 +7,11 @@ the satyr and demon camps, and the naga grotto on the Bay of Storms." Still Clas
 comes in: the north coast and the Bay of Storms in the north-east, Southridge Beach in the south-east. Drowned spires
 already stand out in the bay, the first sign of Zin-Azshari coming up.
 
+THE TORN COAST (redrawn 23 Dec 2026). This is where the world ripped. The whole north-east is torn the way you'd tear a
+page: long fingers of land with the red wood still standing on them, and between them long slots of sea, going back in as
+far as the road. The other thing you can see from above is the leylines. They all come to the Mennar Font, dead straight
+from every edge of the map, and since the Integration they've come up through the ground and you can walk along them.
+
     West road ........... west edge (4,96): from West Azshara's east road (196,96)
     The Eldarath Road ... the crossroads (104,98)
     Legash Encampment ... the north, under the mountains: the satyrs' war camp
@@ -31,6 +36,7 @@ HARD CONTRACTS (world/portal_manager.py)
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools.handbuilt_central_barrens import blob, _smooth
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -45,7 +51,6 @@ ARRIVALS = [(6, 96), (194, 130), (186, 56)]
 LATER_PORTALS = {}
 START = (104, 100)     # the crossroads: everything must be reachable from here
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # in from West Azshara to the crossroads on the Eldarath Road
     "west":     ([(4, 96), (22, 97), (40, 99), (56, 100), (74, 98), (90, 96), (104, 98)], 3.4),
@@ -65,6 +70,7 @@ ROADS = {
     "forlorn":  ([(112, 142), (98, 150), (84, 160), (68, 168), (54, 172)], 2.6),
 }
 
+
 RIVERS = [   # (pts, half-width shallow, half-width deep)
     # down out of the northern mountains into Lake Mennar
     ([(46, 20), (48, 44), (50, 68), (54, 92), (57, 112), (60, 128)], 3.0, 1.3),
@@ -72,6 +78,7 @@ RIVERS = [   # (pts, half-width shallow, half-width deep)
     ([(74, 148), (84, 158), (96, 168), (110, 178), (124, 188), (134, 199)], 3.0, 1.3),
 ]
 FORDS = [(54, 98, 6), (88, 160, 6)]
+
 
 LAKES = {
     "mennar": [(62, 140, 18, 12, 10, 0.8)],
@@ -82,33 +89,39 @@ MOON_POOLS = [(87, 124, 6)]        # the Font paints as arcane water
 
 
 def sea(gx, gy):
-    """The north coast (the sea along the top east of x~115), the Bay of Storms biting south into it, and Southridge
+    """The north coast (the sea along the top east of x~115), and Southridge
     Beach's coast along the bottom east of x~130. Extent > 0 is sea."""
     gx = np.asarray(gx, float)
     gy = np.asarray(gy, float)
     north = (-44.0 + 66.0 * _smooth(98, 126, gx) + 2.2 * np.sin(0.21 * gx + 0.4) + 1.3 * np.sin(0.37 * gx + 1.1)) - gy
     south = gy - (244.0 - 56.0 * _smooth(110, 144, gx) - 2.0 * np.sin(0.17 * gx + 0.8) - 1.2 * np.sin(0.41 * gx))
-    bay = np.maximum(blob(gx, gy, 152, 60, 19, 36, 6, 1.1), blob(gx, gy, 150, 26, 24, 12, 0, 0.4))   # and its mouth
-    return np.maximum(np.maximum(north, south), bay)
+    return np.maximum(north, south)
 
 
-# ---- rock: the mountains across the north-west, the headland's crag, Forlorn Ridge in the south-west
+S = Shapes(W, H, 84)
+_TEARS = [([(128, -6), (124, 24), (119, 50), (113, 74), (110, 86)], [15, 11, 8, 5, 1.5]),
+          ([(150, -6), (147, 24), (143, 52), (137, 76), (131, 95)], [17, 15, 13, 8, 1.5]),
+          ([(174, -6), (168, 26), (163, 54), (157, 82), (152, 105)], [15, 13, 12, 8, 1.5]),
+          ([(206, 40), (199, 62), (197, 84), (193, 104), (188, 116)], [10, 8, 9, 6, 1.5]),
+          ([(178, 206), (180, 186), (178, 166), (173, 148), (168, 139)], [18, 13, 10, 6, 1.5]),
+          ([(202, 206), (204, 184), (202, 164), (198, 146)], [20, 15, 9, 2]),
+          ([(140, 206), (138, 190), (133, 174), (127, 160)], [16, 10, 6, 1.5])]
+TORN = S.many([S.stroke(p, w, 0.9, seed=2 + i) for i, (p, w) in enumerate(_TEARS)]) - S.ell(160, 178, 12, 6) - S.ell(186, 60, 7, 6) - S.ell(182, 80, 6, 16)
+#: the leylines: (x, y) where each one comes in from. They all go to the Font.
+_LEY = [(-6, 58), (40, -6), (78, 30), (118, -6), (206, 98), (206, 176), (118, 206), (30, 206), (-6, 150)]
+LEYS = S.many([S.stroke([(87, 124), p], [2.6, 1.5], 0.35, smooth=False, seed=5 + i) for i, p in enumerate(_LEY)])
+VEINS = LEYS + S.ring(87, 124, 13, 1.5, 0.3, seed=4) + S.ring(87, 124, 24, 1.1, 0.3, seed=6)
+
 MESAS = [
     (22, 22, 20, 16, 0), (64, 16, 18, 11, 0), (100, 14, 12, 8, 0),       # the northern mountains
     (189, 48, 8, 9, 0),                                                    # the crag the grotto opens under
     (14, 184, 12, 12, 0),                                                  # Forlorn Ridge's end
 ]
-RIDGES = [
-    ([(14, 150), (26, 160), (34, 172), (30, 186)], 3.2),                   # Forlorn Ridge
-    ([(30, 40), (36, 50), (34, 60)], 2.4),                                 # a spur off the mountains
-]
+RIDGES = [([(14, 150), (26, 160), (34, 172), (30, 186)], 3.2), ([(30, 40), (36, 50), (34, 60)], 2.4)]
 
-# ---- woods (impassable autumn forest): (cx, cy, rx, ry, rot, phase)
 WOODS = [
-    (28, 64, 11, 9, 0, 1.0), (118, 62, 8, 9, 0, 0.6), (34, 130, 7, 8, 0, 2.0), (136, 166, 10, 8, 0, 1.4),
-    (174, 152, 9, 10, 0, 0.9), (80, 74, 10, 8, 0, 2.4), (124, 128, 7, 6, 0, 1.7), (20, 112, 8, 7, 0, 0.5),
-    (142, 140, 7, 7, 0, 2.2), (36, 84, 8, 7, 0, 1.3), (96, 180, 9, 6, 0, 0.8), (112, 36, 8, 7, 0, 2.7),
-    (166, 100, 5, 8, 0, 1.9), (66, 160, 6, 5, 0, 0.3),
+    (28, 64, 11, 9, 0, 1.0), (34, 128, 7, 8, 0, 2.0), (150, 134, 6, 6, 0, 1.4), (80, 76, 8, 7, 0, 2.4), (20, 112, 8, 7, 0, 0.5), (36, 84, 8, 7, 0, 1.3), (96, 182, 9, 6, 0, 0.8), (112, 30, 5, 12, 0, 2.7),
+    (66, 162, 6, 5, 0, 0.3), (134, 30, 4, 14, 8, 1.1), (155, 34, 4, 16, 8, 1.9), (126, 72, 4, 8, 12, 0.6), (148, 76, 4, 9, 10, 1.7), (174, 60, 4, 14, 8, 2.2), (188, 172, 4, 12, 0, 0.9), (150, 168, 5, 6, 0, 1.2),
 ]
 BELTS = [
     ([(0, 194), (30, 196), (70, 196), (100, 194), (116, 190)], 6.0),       # the south-west rim
@@ -122,7 +135,7 @@ CLEARINGS = [   # carved back out of the woods
     (84, 119, 10, 7),           # the Mennar Font
     (54, 172, 12, 9),           # Forlorn Ridge's demon camp
     (160, 178, 14, 8),          # Southridge Beach
-    (182, 76, 10, 14),          # Hetaera's Clutch
+    (183, 76, 7, 14),          # Hetaera's Clutch
     (10, 96, 9, 7),             # the west road in
     (188, 130, 9, 7),           # the east road out
     (60, 124, 9, 5),            # Lake Mennar's north shore, where the stream comes in
@@ -136,9 +149,10 @@ GRADE = (1.30, 1.14)
 PAVED_PATCHES = [(112, 144, 11, 7), (104, 98, 5, 3)]        # Highborne paving through Eldarath
 DIGS = [(121, 151, 7, 5), (101, 152, 4, 3)]                  # the Talrendis crews' trenches (dig earth)
 
-#: open ground the tree scatter leaves alone: the camps and the ruin need room to read as places
+
 OPEN_GROUND = [(104, 98, 7, 5), (78, 45, 19, 13), (112, 145, 21, 13), (86, 121, 13, 9), (52, 172, 12, 8),
                (184, 78, 7, 14), (160, 178, 12, 5)]
+
 
 GAPS = [
     ("ell", 4, 96, 8, 7), ("ell", 196, 130, 8, 7), ("ell", 186, 61, 5, 3), ("ell", 104, 98, 9, 7),
@@ -146,21 +160,32 @@ GAPS = [
 ]
 
 
-class _Spec(E.Spec):
+
+
+class _Spec(ZoneSpec):
     """No woods in the water: the shared thicket noise knows nothing of the sea and the lakes, and woods win over
     water in tile_kind, so the forest is pulled back off every shore here."""
 
     def woods_raw(self, gx, gy):
         out = super().woods_raw(gx, gy)
         sh, _dp = self.water_fields(gx, gy)
-        return np.minimum(out, -(np.asarray(sh) + 2.5))
+        return np.minimum(np.minimum(out, -(np.asarray(sh) + 2.5)), -(LEYS(gx, gy) + 1.6))
 
 
-SPEC = _Spec("Central Azshara", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea,
-             mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-             rock_rim={"west": 7}, gaps=GAPS, fords=FORDS, thicket=(0.70, 10.0, 2.3))
+SPEC = _Spec("Central Azshara", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+             rock_rim={"west": 7}, gaps=GAPS, fords=FORDS, thicket=(0.70, 10.0, 2.3), water=TORN, water_deep=2.6)
+dress_module(globals(), SPEC, sunk=[(TORN - S.rect(-20, -20, 220, 24) - S.rect(100, 184, 220, 220), 2.4), (LEYS, 0.4)],
+             ground=[("ley", ("azshara/ground/az_leyline_grass.png", 1.05), VEINS.grow(2.6), 1.35, 2.4), ("vein", ("azshara/ground/az_crystal_glass.png", 1.1), VEINS, 3.0, 0.5)],
+             glows=[(VEINS, (90, 170, 255), 3.6, 0.40)])
+
+
+def plaza_field(P, wp):
+    """The baker's plaza layer: the dig's trenches (AZSHARA_CENTRAL_SHEET paints it as dig earth)."""
+    return np.maximum.reduce([P.blob(*d, 0.6, wp) for d in DIGS])
+
 
 #: Most of Azshara's quests are given in its two hubs (Kyle's ~70%); the open-world people come with the quest pass.
+
 NPC_POSITIONS = {}
 
 
@@ -174,11 +199,6 @@ def tile_kind(gx, gy):
 
 def road_dist(gx, gy, names=None):
     return SPEC.road_dist(gx, gy, names)
-
-
-def plaza_field(P, wp):
-    """The baker's plaza layer: the dig's trenches (AZSHARA_CENTRAL_SHEET paints it as dig earth)."""
-    return np.maximum.reduce([P.blob(*d, 0.6, wp) for d in DIGS])
 
 
 CAVES = {(186, 58): ("ent_sea_cave", 9, 7)}     # Hetaera's Grotto's mouth
@@ -218,6 +238,7 @@ def build_layout():
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
+    thin(L, LEYS.grow(1.0))
     E.scatter_trees(L, TREES, seed=5401, spacing=5.6, grove_keep=0.75)
     sprinkle(L)
     E.seal_unreachable(L, START)
