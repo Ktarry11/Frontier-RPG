@@ -10,6 +10,11 @@ Laid out on the REAL Tirisfal map (Brill 60,55 is the pivot; 1 map unit = 2.6 ti
     SE   BALNIR FARMSTEAD (73,62) with the Cult of the Damned's cellar (Scourge Cave), and the barred BULWARK road (84,70):
          the way on to the Plaguelands is closed
 
+THE RINGS (redrawn 23 Dec 2026). There've always been mushroom rings in the Glades and people have always gone round them. They
+used to be four paces across. The biggest one's sixty now, it goes from the zeppelin tower to Balnir's barn, and there are
+five of them all pushing into each other. They glow. The grass on the ring's as green as Hillsbrad and everything inside it's
+dead, because that's where the ring's already been. The Apothecaries measure them every night. It's a yard, usually.
+
 AREA ARCHETYPE: RIDGE ROAD.  Western is one open glade and Deathknell a lobed valley; this zone is a long, winding trade road
 that climbs through three rock-ridge steps - each step opens onto its own pocket (lakeshore, watch, vale, farm).  Ridges, not rings.
 
@@ -17,12 +22,14 @@ HARD CONTRACTS (world/portal_manager.py)
   portals  Western Tirisfal(4,62)  Brill(6,86)  Zeppelin Tower(21,97)  Undercity(10,112)  Silverpine North(16,136)  Scourge Cave(52,112)
   NPC ids  referenced by data/quests/*.json; positions below are written back by tools/sync_tirisfal_npcs.py
 """
+import math
 import sys
 
 import numpy as np
 
 from tools import town_kit as K
 from tools import tirisfal_kit as T
+from tools.zone_shapes import Shape, Shapes, kit_zone
 from tools.tirisfal_kit import wob, lobe, superlobe, water_body, rock_spurs
 
 KEY = "eastern_tirisfal"
@@ -120,6 +127,22 @@ def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
 
 
+S = Shapes(W, H, 122)
+#: the rings: (x, y, how far out it's got, how flat it looks)
+_RINGS = [(34, 104, 29.0, 0.90), (62, 72, 21.0, 0.88), (24, 62, 17.0, 0.86), (52, 36, 15.0, 0.90), (74, 118, 14.0, 0.88)]
+_ROADS = S.many([S.stroke(p, w + 1.0) for p, w in ROADS.values()])
+RINGS = S.many([S.ring(x, y, r, 2.2, 0.9, seed=2 + i, squash=q) for i, (x, y, r, q) in enumerate(_RINGS)]) - _ROADS
+GREEN = S.many([S.ring(x, y, r + 1.4, 6.4, 1.0, seed=2 + i, squash=q) for i, (x, y, r, q) in enumerate(_RINGS)])
+SPENT = S.many([S.ell(x, y, r - 2.4, (r - 2.4) * q, 0, 1.2, seed=8 + i) for i, (x, y, r, q) in enumerate(_RINGS)])
+OLDER = S.many([S.ring(x, y, r * k, 0.8, 0.8, seed=5 + i, squash=q) for i, (x, y, r, q) in enumerate(_RINGS) for k in (0.42, 0.70)]) - _ROADS
+#: where the caps stand
+CAPS = [(x + r * math.cos(a) + 0.7 * math.sin(a * 7), y + r * q * math.sin(a) + 0.7 * math.cos(a * 5)) for (x, y, r, q) in _RINGS for a in [k * 5.2 / r for k in range(int(6.283 * r / 5.2))]]
+kit_zone(globals(), sunk=[(SPENT, 0.5), (RINGS, -0.3)],
+         ground=[("spent", ("deadwind/ground/dw_dead_floor.png", 1.15), SPENT, 1.0, 2.0), ("green", ("ashenvale/materials/av_forest_grass.png", 1.15, 1.0), GREEN, 1.35, 1.6), ("older", ("moonglade/ground/mg_clover.png", 0.70, 0.6), OLDER, 1.6, 0.5),
+                 ("ring", ("azshara/ground/az_moss_shroom.png", 1.25), RINGS, 3.2, 0.5)],
+         glows=[(RINGS, (110, 240, 210), 3.2, 0.34)])
+
+
 # ---- subzones (x, y, w, h[, display]) -------------------------------------------------------------
 SUBZONES = [
     ("Brightwater Lake", 10, 38, 34, 28),
@@ -167,6 +190,10 @@ FOREST = dict(seed=37, count=80, rim=10, thorn=18, names=[
 
 
 def dress(L):
+    for i, (x, y) in enumerate(CAPS):                          # the caps, standing on the ring
+        if 3 < x < W - 3 and 3 < y < H - 3:
+            L.prop("assets/tiles/ashenvale/props/ash_glow_mushroom_ring.png" if i % 3 else "assets/tiles/azshara/props/az_glow_shrooms.png", int(x), int(y), 2 + (i % 4 == 0), solid=False, nudge=0)
+
     p, b = L.prop, L.bld
     UF, HF, CI, UC = T.UFP, T.HFP, T.CIP, T.UCP
     # ---- Brill's east gate and the bypass road in from Western Tirisfal
