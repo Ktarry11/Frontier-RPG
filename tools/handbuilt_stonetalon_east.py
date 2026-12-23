@@ -11,6 +11,12 @@ THE BLAST CAME FROM THE NORTH-WEST. Stonetalon Peak is a volcano now, and it's i
 landed, its side blew out toward the south-east, the way St. Helens blew north. So this map is laid out along
 that line:
 
+THE TAILS (redrawn 23 Dec 2026). It was over in four minutes and it went in a dead straight line. Everything the blast
+could see is grey: ash to the knee, and the forest lying down in it. Everything that happened to be standing behind a rock
+is still there. So every crag on this map has a tail, a long strip of living green forest running out behind it to the
+south-east and getting narrower, like a comet's, and there's nothing alive in between. The animals have all worked it out.
+The big one behind the fold in the ground's the Standing Grove.
+
     The north-west .......... the volcano's flank: rock, the way the blast came from
     The Blowdown ............ north and middle: the blast zone. Ash ground, the forest laid flat in rows, every
                               trunk pointing away from the peak. The Venture Co. salvage it
@@ -42,6 +48,7 @@ import os
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/stonetalon/baked_east"
@@ -60,7 +67,6 @@ ARRIVALS = [a for xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}
 START = (180, 97)      # a road tile on the Barrens road: everything must be reachable from here
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # the Barrens road: in from the east to the junction under Sun Rock
     "barrens":   ([(197, 96), (184, 97), (168, 99), (152, 101), (140, 104)], 3.2),
@@ -83,6 +89,7 @@ ROADS = {
     "grove":     ([(44, 106), (40, 122), (36, 138), (34, 150)], 2.2),
 }
 
+
 RIVERS = [   # Ashfall Creek: off the volcano, grey with silt, down through the Blowdown to the south
     ([(52, 0), (56, 22), (64, 40), (82, 62), (104, 74), (116, 96), (114, 120), (106, 146), (100, 180)], 2.8, 1.1),
 ]
@@ -94,61 +101,52 @@ LAKES = {
 }
 DEEP_SHRINK = {"pond": 2.2, "mudpool": 2.0}
 
-# ---- rock (impassable)
-MESAS = [
-    # Sun Rock: the town's mesa, north of the junction (the town is its own map; its gate is on the south face)
-    (144, 80, 13, 10, 0),
-    # the volcano's flank pushing in from the north-west
-    (14, 26, 14, 18, 20), (32, 12, 16, 8, 0), (8, 62, 7, 12, 0),
-    # Windshear Crag: a loose field of spires round the harpies' bowl
-    (176, 24, 4.4, 3.8, 0), (186, 34, 4.0, 3.4, 0), (150, 30, 4.6, 4.0, 0), (144, 46, 4.0, 3.4, 0),
-    (184, 60, 4.2, 3.6, 0), (190, 44, 5.5, 8, 0),
-    # the mine's cliff face (the cave sprite stands against it)
-    (194, 40, 6, 10, 0),
-    # the fold of ground that sheltered the Standing Grove
-    (60, 126, 9, 5, 25), (70, 118, 6, 4, 10),
-    # the Grimtotem's back wall
-    (70, 166, 12, 5, 0), (96, 168, 9, 4, 0),
-    # broken country near the Rim
-    (178, 132, 6, 5, 0), (190, 150, 5, 8, 0),
-]
-RIDGES = [
-    ([(120, 40), (128, 54), (126, 70)], 2.6),        # a spur between the Blowdown and the crag
-    # the blast's hummocks: long low ribs of debris, all lying along the line the blast travelled (NW -> SE),
-    # so the Blowdown reads as one event and walks as lanes rather than one open field
-    ([(28, 34), (40, 44), (50, 52)], 2.4),
-    ([(76, 18), (88, 28), (96, 36)], 2.2),
-    ([(38, 60), (50, 70), (58, 76)], 2.2),
-    ([(96, 50), (106, 58)], 2.0),
-    ([(24, 80), (34, 88)], 2.0),
-    ([(120, 150), (128, 162), (140, 168)], 2.4),     # between the Grimtotem and the Rim
-]
 
-# ---- woods (impassable standing forest): only where the blast didn't reach
-WOODS = [
-    (22, 150, 14, 16, 0, 1.2), (48, 166, 12, 8, 0, 0.5), (12, 98, 6, 8, 0, 2.2),
-    (110, 170, 10, 6, 0, 1.7), (196, 120, 5, 10, 0, 0.9),
-]
+S = Shapes(W, H, 91)
+SOURCE = (-34, -40)                # where the peak went off
+
+
+def _shelter(x, y, r, length):
+    """A crag, and the strip of forest it saved."""
+    a = math.atan2(y - SOURCE[1], x - SOURCE[0])
+    ux, uy = math.cos(a), math.sin(a)
+    at = lambda d, o: (x + ux * d - uy * o, y + uy * d + ux * o)                              # noqa: E731
+    crag = S.poly([at(-r * 0.95, 0), at(-r * 0.6, -r * 0.9), at(r * 0.25, -r * 1.15), at(r * 0.8, -r * 0.55), at(r * 0.8, r * 0.55), at(r * 0.25, r * 1.15), at(-r * 0.6, r * 0.9)], 0.7, seed=int(x) % 9 + 1)
+    tail = S.poly([at(0, -r * 1.12), at(length * 0.45, -r * 0.94), at(length, -0.6), at(length, 0.6), at(length * 0.45, r * 0.94), at(0, r * 1.12)], 0.9, seed=int(y) % 9 + 1)
+    return crag, tail
+
+
+#: (x, y, how big, how long a tail)
+_CRAGS = [(34, 56, 5.5, 40), (28, 84, 4.6, 30), (92, 22, 6.0, 44), (100, 56, 5.0, 26), (124, 34, 6.5, 46), (118, 76, 4.0, 18), (150, 28, 5.0, 34), (146, 52, 4.2, 26), (56, 118, 10.0, 62), (26, 132, 7.0, 50),
+          (66, 74, 3.6, 20), (182, 26, 4.6, 26), (184, 64, 5.0, 28), (112, 136, 5.0, 34), (150, 116, 4.6, 30), (178, 118, 4.6, 26)]
+_BUILT = [_shelter(*c) for c in _CRAGS]
+CRAG = S.many([c for c, _t in _BUILT])
+TAILS = S.many([t for _c, t in _BUILT]) + S.poly([(-20, 128), (20, 130), (44, 150), (60, 176), (56, 200), (-20, 200)], 2, seed=9)
+#: the forest in them. It's thick, but the deer paths go through.
+STANDING = TAILS.grow(-1.4) - S.many([S.stroke([(x + (x + 34) * 0.12, y + (y + 40) * 0.12 - 8), (x + (x + 34) * 0.12 - 4, y + (y + 40) * 0.12 + 9)], 4, smooth=False) for (x, y, r, ln) in _CRAGS if ln > 24])
+FLANK = S.many([S.poly([(-20, -20), (48, -20), (46, 8), (36, 18), (30, 34), (16, 46), (14, 66), (-20, 76)], 2.4, seed=10), S.poly([(200, 30), (190, 32), (188, 40), (192, 56), (220, 58), (220, 30)], 1.2, seed=11)])
+#: the ground scoured in lines, all of them pointing away from the peak
+SCOUR = S.many([S.stroke([(x, y), (x + (x - SOURCE[0]) * 0.13, y + (y - SOURCE[1]) * 0.13)], [2.4, 0.8], 0.3, smooth=False, seed=i % 7 + 1) for i, (x, y) in enumerate(S.scatter(20, 14, 184, 150, 13, seed=12, jitter=0.42))]) - TAILS.grow(2.0)
+
+# ---- rock (impassable)
+MESAS = [(144, 80, 13, 10, 0), (194, 40, 6, 10, 0), (70, 168, 12, 5, 0), (96, 170, 9, 4, 0), (190, 150, 5, 8, 0)]
+RIDGES = []
+WOODS = []
 BELTS = []
-CLEARINGS = [   # carved back out of the woods
-    (34, 146, 9, 8),            # the hunters' clearing in the Standing Grove
-    (8, 118, 8, 7),             # the Cutline gate
-]
+CLEARINGS = [(34, 146, 9, 8), (8, 118, 8, 7), (80, 150, 17, 11), (64, 47, 14, 11), (143, 103, 12, 6), (168, 160, 12, 8)]
 
 # painting-only patches for the baker (cx, cy, rx, ry)
-#: the blast zone: grey ash over everything the blast flattened (bake: "burned" ash, "scorch" char)
-BURNED_PATCHES = [(72, 58, 58, 42), (112, 44, 22, 22), (40, 92, 22, 16), (104, 92, 20, 14)]
+BURNED_PATCHES = []
 #: fireweed is the first thing back after a burn, coming up pink through the ash (bake: the "bell" layer)
 BLUEBELL_PATCHES = [(58, 76, 10, 6), (96, 52, 8, 5), (40, 46, 8, 6), (84, 98, 7, 4)]
 #: the Mulgore Rim: the dark creeping in from the south-east (bake: "corrupt" and "fel")
 CORRUPT_PATCHES = [(182, 162, 24, 16), (192, 140, 10, 16), (160, 172, 16, 8)]
-#: Sun Rock's packed red earth at the foot of the gate, and the Grimtotem's trampled ground
 PAVED_PATCHES = [(138, 104, 5, 3)]
 GRADE = (1.0, 1.04)
-#: inside the blast, ash covers the living ground completely (tools/bake_ashenvale.py)
 BURN_SUPPRESS = 1.3
-#: and at the Rim the dark covers it too
 DARK_SUPPRESS = 1.2
+
+
 
 
 def satyr_field(P, wp):
@@ -167,13 +165,16 @@ GAPS = [
     ("ell", 168, 160, 8, 6),         # the overlook
 ]
 
-SPEC = E.Spec("Stonetalon East", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"south": 5}, rock_rim={"north": 8, "west": 7, "east": 6}, gaps=GAPS, fords=FORDS,
-              thicket=None)
+
+SPEC = ZoneSpec("Stonetalon East", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+                rim={"south": 5}, rock_rim={"north": 5, "west": 4, "east": 5}, gaps=GAPS, fords=FORDS, thicket=None, rock=CRAG + FLANK, wood=STANDING)
+_ASH = S.rect(-20, -20, 220, 200) - TAILS - S.ell(184, 164, 26, 18, 0, 3, seed=13)
+dress_module(globals(), SPEC, sunk=[(SCOUR, 0.8), (TAILS, -0.6)], rock_h=2.8,
+             ground=[("ashfall", ("stonetalon/materials/st_ash_plain.png", 0.95), _ASH, 1.25, 1.6), ("scour", ("stonetalon/materials/st_ash_gully.png", 0.85), SCOUR, 1.7, 0.8), ("alive", ("stonetalon/materials/st_sword_ferns.png", 1.1), TAILS, 1.35, 1.2)])
 
 #: Quests are given in Sun Rock Retreat (its own map). Two of Sun Rock's people stand at the Rim overlook: it's
 #: where the town watches the dark from. Written by tools/sync_stonetalon_npcs.py.
+
 NPC_POSITIONS = {}
 
 CAVES = {   # portal tile -> (sprite, w, h)
