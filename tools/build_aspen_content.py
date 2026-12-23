@@ -33,7 +33,7 @@ under it":
                   eating it ever since.
   THE YETIS       the cave. They came across inside the glacier, the glacier is melting out from under
                   them, and they are cornered at the one end of it that is still frozen. See
-                  tools/handbuilt_weeping_ice.py - the cave's shape IS this story.
+                  tools/handbuilt_deep_caves.py - the cave's shape IS this story.
 
 CAVE RULE (claude/dungeon_authoring_rules.md): The Weeping Ice is a CAVE, not a dungeon - random trash
 from its own table, `fixed_spawns = False`, one pinned boss and two named rares. No hand-placed packs.

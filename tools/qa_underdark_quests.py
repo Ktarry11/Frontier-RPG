@@ -249,11 +249,10 @@ def main():
     #: it lives. A dungeon or cave boss is also is_boss and also weight 0, but it is hand-placed at a fixed
     #: point, so it is always there. The difference is the map, not the record.
     fixed = set()
-    for mod in ("handbuilt_frostward_descent", "handbuilt_hollow_geode", "handbuilt_deep_bloom"):
-        m = __import__(f"tools.{mod}", fromlist=["x"])
-        fn = next(f for f in dir(m) if f.startswith("build_") and not f.endswith("_baked"))
-        getattr(m, fn)()
-        fixed |= set(m.BOSSES)
+    from tools import handbuilt_deep_bloom as DB
+    from tools import handbuilt_deep_caves as DC
+    DB.build_deep_bloom()
+    fixed |= set(DB.BOSSES) | {b[2] for n in (DC.DESCENT, DC.GEODE) for b in DC.PLANS[n]["bosses"]}
     rares = {n for n, c in cre.items() if c.get("is_boss") and n not in fixed}
     for q in quests:
         for o in q["objectives"]:

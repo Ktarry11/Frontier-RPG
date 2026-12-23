@@ -2,7 +2,7 @@
 """Durotar cave content pass (2026-10-21).
 
 Creatures, per-cave encounter tables and hand-crafted boss loot pools for the six
-hand-built Durotar caves (tools/handbuilt_durotar_caves.py).
+hand-built Durotar caves (tools/handbuilt_first_caves.py).
 
  * One item drops per boss kill, drawn from a pool of 4.
  * item_level = boss level + 3; ilvl >= 10 so primary + secondary stats.

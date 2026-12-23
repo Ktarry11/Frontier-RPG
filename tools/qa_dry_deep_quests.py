@@ -99,7 +99,7 @@ def main():
         for k in row:
             if k:
                 kinds[k] = kinds.get(k, 0) + 1
-    if kinds.get("chest", 0) != len(D.CHESTS) or kinds.get("boss_marker", 0) != len(D.BOSSES):
+    if kinds.get("chest", 0) != len(D.CHESTS) or len(zone.boss_positions) != len(D.BOSSES):
         bad.append(f"chests / boss markers on the map: {kinds}")
     for c in list(D.CHESTS) + list(D.BOSSES.values()):
         if not any((c[0] + dx, c[1] + dy) in seen for dx in (-1, 0, 1) for dy in (-1, 0, 1)):

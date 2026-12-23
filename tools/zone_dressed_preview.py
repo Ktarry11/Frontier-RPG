@@ -76,11 +76,9 @@ ZONES = {
     "fading_firmament": "tools.handbuilt_worldtree_fading_firmament",
     "felwood_north": "tools.handbuilt_felwood_north",
     "felwood_south": "tools.handbuilt_felwood_south",
-    "weeping_ice": "tools.handbuilt_weeping_ice",
     "southern_needles": "tools.handbuilt_southern_needles",
     "shimmering_flats": "tools.handbuilt_shimmering_flats",
     "freewind": "tools.handbuilt_freewind_post",
-    "drowning_floor": "tools.handbuilt_drowning_floor",
     "rocky_pass": "tools.handbuilt_rocky_pass",
     "crossing": "tools.handbuilt_return_voyage",
     "raider_deck": "tools.handbuilt_bloodsail_raider",
@@ -93,7 +91,6 @@ ZONES = {
     "glittervein": "tools.handbuilt_glittervein",
     "abyssal_sands": "tools.handbuilt_abyssal_sands",
     "onyxhollow": "tools.handbuilt_onyxhollow",
-    "dry_deep": "tools.handbuilt_dry_deep",
     "hammerfall": "tools.handbuilt_hammerfall",
     "arathi_central": "tools.handbuilt_arathi_central",
     "arathi_east": "tools.handbuilt_arathi_east",
@@ -156,13 +153,10 @@ ZONES = {
 #: A cave module's entry point is build_<slug>_baked() rather than build_layout(), and it returns
 #: (zone, layout) instead of a layout object. Both shapes are handled in build().
 BUILDERS = {
-    "weeping_ice": "build_weeping_ice_baked",
     "black_strand": "build_black_strand_baked",
     "onyxhollow": "build_onyxhollow_baked",
-    "dry_deep": "build_dry_deep_baked",
     "timbermaw_tunnel": "build_tunnel_baked",
     "freewind": "build_freewind_baked",
-    "drowning_floor": "build_drowning_floor_baked",
     "rocky_pass": "build_rocky_pass_baked",
     "crossing": "build_crossing_baked",
     "raider_deck": "build_raider_deck_baked",

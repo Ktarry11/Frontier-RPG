@@ -483,7 +483,7 @@ class PortalManager:
             # have two entrances in the overworld and each entrance will take us to a different part
             # in the cave." The Crustfall drops you in the shallow galleries at the west end; the
             # Deep Shaft, most of the way across the pan under the oldest hive on the map, drops you
-            # straight into the deep end. tools/handbuilt_undercrust.verify_two_mouths measures that
+            # straight into the deep end. tools/handbuilt_deep_caves.py keeps them at either end:
             # they really are opposite ends - 132 tiles apart by path - because it is exactly the
             # kind of property that quietly stops being true when a chamber moves.
             "The Shimmering Flats": {

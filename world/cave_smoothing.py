@@ -117,7 +117,7 @@ def apply(zones):
         if z is None:
             continue
         for x, y in tiles:
-            # "cliff" too: some bakers paint a cave's cliff walls as rock (bake_small_caves,
+            # "cliff" too: some bakers paint a cave's cliff walls as rock (the older bakers,
             # bake_ashenvale_dungeons), so their smoothing saw rock where the game has cliff.
             if z.collision_layer[y][x] in WALL_IDS + ("cliff",):
                 for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):

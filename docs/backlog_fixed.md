@@ -7,6 +7,22 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 23 Dec 2026 (the last caves, and a player's notes)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| The last twenty-two small caves were only just over the bar, and 49 of their bosses had no fight of their own | Rebuilt on the cave kit: a dig in the shape of a doll, a barrow that's a horn, a geode with a mirror in it, a ship at the bottom of a desert. Every secret, recruit and quest spot kept. 49 fights, run through the sim; Zalazane, the Thunder Broodmother, Valorin, Grills and Delvik were softened after it | `docs/cave_rebuild.md`; `tools/qa_secrets.py`, `tools/qa_cave_spots.py` |
+| Eighteen old cave scripts were still there beside the new ones | Deleted, with what only they used | `tools/cave_kit.py` is the one way to build a cave |
+| "All the buffs should last until you log out" | They do. Food, flasks and elixirs keep their half hour, because they're used up | `tools/qa_buff_scope.py`, `tools/qa_effect_tooltips.py` |
+| Nothing on the character sheet said what you can and can't equip | "Can Equip" and "Can't Equip" under the stats | `entities/proficiency.equip_lists` |
+| The Tideweaver had one spell until level 8, and other classes were nearly as thin (the Barbarian had two skills before 10). Kyle: "All classes should get about 4-5 skills before lvl 10" | Two new Tideweaver skills, Salt in the Wound and Undertow, and 16 skills in 11 classes taught sooner. Every class has at least five before level 10 and never waits more than four levels for the next | `tools/qa_early_skills.py`, in the gate |
+| A Tideweaver talent named Leviathan's Blood, and nothing said what that was | Class passives are on the Skills screen's Core tab, with their real numbers, and the whole text comes up on hover | `data/class_passives.json`, `world/personal_kits._filled` |
+| Kyle: "Also values. Like what % increase?" Talents that fire off a hit, a crit or a heal said "restores some mana", and never said that one point of three only works a third of the time | Every one of the 791 has its chance per rank and what it comes to for you. A talent that teaches a skill shows the skill itself. Restores and revives say how much | `tools/qa_talent_numbers.py`, in the gate |
+| Five talents (Sustaining Swings, Scars of the Past, Pilfering, Lamenting, Borrowed Time) healed for 10 to 25 times the damage instead of 10 to 25%, and Living Seed healed 0.3% instead of 30% | The numbers are what their text says | the same check |
+| Body of Lightning said it filled an ally's Mana and filled the caster's | It fills the ally's | `combat/abilities.py` (restore_resource) |
+| Arcane Bionics lowered the healing its party received when it says it raises it | It raises it by 3% | its tooltip reads the stat |
+| Kyle: "We don't need clever writing like 'pass a turn and it's gone'" | 116 skills had a line of mood where the explanation should be, and so did most of the Tideweaver's. They say what they do now | `docs/skill_text_standard.md`; `tools/plain_skill_words.py`, in the gate |
+
 ## 22 Dec 2026
 
 | What was wrong | What fixed it | Guard |

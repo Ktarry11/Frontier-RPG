@@ -181,9 +181,30 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | Shadowpine Altar | The moon's cut into the floor three times, a crescent, a half and a full one, and you're going deeper as it fills |
 | Widow's Lair | The floor's a web. The dark between the threads is where the floor isn't |
 | The Hanging Deep | Roots over open cloud, and nothing else to stand on |
+| Burning Blade Coven | A star with a pool of fel in the middle. They've been practising: there's a row of chalk circles in the hall, and the last one's got a chair in it. That's what they've managed to summon so far |
+| Dustwind Cave | It's the shape of the thing that dug it, claws and all, and Gorge lives between the claws. There's a skin in the hall the size of a cart, split down the back |
+| Thunder Ridge | One bolt of lightning from the door to the top, fused into the rock. The Broodmother's built her nest round an iron rod, and the eggs hatch when it's struck |
+| Tiragarde Keep | A storm put a ship through the wall of the great hall, and they've left her there and moved the captain's desk in beside her |
+| Skull Rock | It's called that for what it looks like from above. You go in at the teeth, and its eyes are lit |
+| Drygulch Ravine | A feather. There's a stolen bell on every corner, and the harpies know where you are by which one rings |
+| Scarlet Crypt | A cross. There are eleven stone hands in the reliquary, and all the labels say they're the same saint's |
+| Sunken Temple Grotto | Six arms round a drowned hall. There's a ring of statues round the middle, and every one of them has its back to it |
+| Zalazane's Hollow | He dug it in the shape of a doll, with the pins still in. You come in along the string |
+| Howling Barrows | It howls because it's a horn. The whole barrow's one, mouthpiece to bell, and the wind's blowing it |
+| Moonwell Hollow | A flower with five petals round the silver, and each petal's further gone than the last. One of them's still fine |
+| Boulder Lode Mine | They dug it in the shape of a pickaxe. Delvik's fenced off his own claim in the middle of it and planted a garden |
+| Rotvine Hollow | It's a heart, roots for veins and all, and it's what pumps the bad water down the hill |
+| Veilfall Cave | A splash, with every drop of it a room, and the spray off the pool goes up and doesn't come down |
+| The Drowned Shrine | The wall-tops you're walking on make a face. Down in the eyes there are rooms, and somebody's table's still laid |
+| The Drownbell | The cave's a bell on its side, and the diving bell's where the clapper would be |
+| The Dry Deep | There's a ship down there, upright, at the bottom of a desert. Under each hole there's a heap of whatever's fallen in |
+| The Undercrust | The crust's that thin the light comes through where people have trodden, so there's a line of bootprints going over your head and you can follow it from one way in to the other |
+| The Hollow Geode | Six sides inside six sides. One face in the core's grown flat as a mirror, and your reflection's a bit late |
+| The Weeping Ice | It's an eye, and it's crying. There's somebody frozen in the middle of it with a lantern, and the lantern's lit |
+| The Drowning Floor | Twelve pillars in a ring, one for every month, and a rowing boat tied up in the middle of a dry floor on a very long rope |
+| The Frostward Descent | A snowflake at the top of it and a cut stone at the bottom. The Cartographer's scratched the map of it on the floor, and his goes on further than the cave does |
 
 ## Next
-Every dungeon's done. About 22 smaller caves were just over the bar and come after the open zones: the Howling Barrows, the Drownbell, the
-Dry Deep, Dustwind Cave, Skull Rock, Moonwell Hollow, the Scarlet Crypt, the Undercrust, Zalazane's Hollow, the Burning Blade Coven,
-Rotvine Hollow, the Boulder Lode Mine, the Hollow Geode, Thunder Ridge, Tiragarde Keep, the Drowned Shrine, Veilfall Cave, Drygulch Ravine,
-the Weeping Ice, the Sunken Temple Grotto, the Drowning Floor and the Frostward Descent. Several of their bosses have no fight of their own.
+Nothing. Every dungeon and cave in the game has been looked at and every weak one's been rebuilt (23 Dec 2026). The last twenty-two are in
+`tools/handbuilt_first_caves.py` and `tools/handbuilt_deep_caves.py`, and the scripts they replaced are gone. New ones are built to
+`docs/place_standard.md`.

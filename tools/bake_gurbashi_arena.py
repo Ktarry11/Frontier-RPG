@@ -3,7 +3,7 @@ Bake the Gurbashi Arena painting.
 
     python3 tools/bake_gurbashi_arena.py [--preview DIR]
 
-Same pipeline as tools/bake_echo_caves.py: the Durotar cave baker
+Same pipeline as the older caves': the Durotar cave baker
 (tools/bake_durotar_caves.bake_spec) pointed at this dungeon's own layout
 (tools/handbuilt_gurbashi_arena) and material spec.
 

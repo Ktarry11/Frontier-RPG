@@ -3,7 +3,7 @@
 
     PYTHONPATH=. python3 tools/bake_hidden_layers.py [slug ...] [--preview DIR]
 
-Same pipeline as tools/bake_small_caves.py. Kyle, 14 Nov 2026: "hidden Dungeons can look similar to
+Same pipeline as the older caves'. Kyle, 14 Nov 2026: "hidden Dungeons can look similar to
 their base Dungeons", so each is painted in its parent's own materials, a shade darker and deeper.
 
 WATER IN THE LIGHTLESS REACH is read off the built map's water tiles (the baker's tile_water, the
