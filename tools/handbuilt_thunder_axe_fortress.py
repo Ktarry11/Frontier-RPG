@@ -34,7 +34,7 @@ from world.tilemap import Tilemap
 from tools.dungeon_builder import Builder
 from tools.handbuilt_lapidary import _path, _shape, _reach, _seal, _dress, _snap  # noqa: F401 (shared helpers)
 from tools import handbuilt_lapidary as _LP
-from tools.handbuilt_oubliette import _more_props
+from tools.handbuilt_lapidary import _more_props
 from tools.handbuilt_desolace_caves import chamber, rock
 from tools.handbuilt_echo_caves import tube
 

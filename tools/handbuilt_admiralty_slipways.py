@@ -26,260 +26,106 @@ slip's foot.
 The launch ways loop (the east and middle slips, the middle and west slips), so a party can take the east and middle
 bosses in either order; the loft and the west slip are the only way down to the foundry.
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: each hall is open to the sky down its middle, with a hull hung over it, and
+you walk the staging either side. And the loft's floor has the hulls drawn on it full size, and then one drawing that isn't a hull. It's a tree.
+
 HARD CONTRACTS (world/portal_manager.py)
   DOOR (75,129) <-> the Drydock Reach (104,193), the Great Slip
   FAST_EXIT (0,116) -> the Drydock Reach, past Commodore Sarth
 """
-import os
-from collections import deque
+import math
 
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Admiralty Yards: The Slipways"
 BAKED = "assets/tiles/sky/baked_admiralty_slipways"
 REGION = "The Drydock Reach"
 DOOR = (75, 129)
 FAST_EXIT = (0, 116)
-_DIRS = ("assets/tiles/sky/props/", "assets/tiles/caelora/props/", "assets/buildings/")
-_PROP_INDEX = {}
+SLUG = {NAME: "admiralty_slipways"}
+DESC = {NAME: "The Admiralty's own covered slips under the Great Slip: three long halls open to the sky down the middle with a hull hung in each, "
+              "the mould loft across their heads where every hull is drawn out full size, and the foundry that pours their plate."}
+EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.40},
+               light={"layer": "light_ember_underglow", "strength": 0.18, "breathe": 0.2},
+               particles={"sprites": ["p_ash"], "count": 4, "size": 0.35, "fall": 2, "wind": 3, "sway": 6, "spin": 12})
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
 
-SLIPS_X = {"The West Slip": (24, 46), "The Middle Slip": (64, 86), "The East Slip": (104, 126)}
 
-SPEC = dict(
-    size=(150, 130), start=(75, 124),
-    rooms={
-        "The Gate Shed":    ("rect", 56, 108, 94, 126, 2),
-        "The East Slip":    ("rect", 104, 24, 126, 100, 0),
-        "The Middle Slip":  ("rect", 64, 24, 86, 100, 0),
-        "The West Slip":    ("rect", 24, 24, 46, 100, 0),
-        "The Mould Loft":   ("rect", 18, 4, 132, 18, 2),
-        "The Plate Foundry": ("lobes", [(22, 116, 16, 9), (8, 108, 6, 6), (38, 120, 7, 5)]),
-    },
-    passages=[([(75, 129), (75, 120)], 5),
-              ([(75, 108), (75, 99)], 6),                      # the gate shed up into the middle slip
-              ([(92, 116), (115, 116), (115, 99)], 5),          # the gate shed round into the east slip
-              ([(35, 25), (35, 17)], 6),                       # each slip's head into the loft
-              ([(75, 25), (75, 17)], 6),
-              ([(115, 25), (115, 17)], 6),
-              ([(45, 62), (65, 62)], 4),                       # the launch ways across between the halls
-              ([(85, 62), (105, 62)], 4),
-              ([(35, 99), (35, 108)], 6),                      # the west slip's foot down into the foundry
-              ([(8, 110), (0, 116)], 4)],                      # past the commodore: the fast exit
-    cells=[(130, 112, 140, 122), (52, 34, 60, 42), (136, 6, 144, 14)],
-    cell_links=[([(115, 116), (131, 116)], 2), ([(63, 38), (59, 38)], 2), ([(131, 10), (137, 10)], 2)],
-    #: the slips' gantry posts, down both sides of every hall
-    pillars=[(x, y) for (x0, x1) in SLIPS_X.values() for x in (x0 + 2, x1 - 3) for y in range(32, 96, 12)
-             if not (58 <= y <= 66)],
-    bosses=[(115, 60, "Yard Bosun Harrow Quaile"), (75, 40, "The Riveting Engine"),
-            (75, 10, "Master Loftsman Severin Ash"), (22, 116, "Commodore Ilona Sarth")],
-    final="Commodore Ilona Sarth",
-    heroic_bosses=[(35, 62, "Shipwright Dorcas Fenn")],              # heroic only (tools/build_route_heroic_bosses.py)
-    doors=[DOOR, FAST_EXIT],
-    #: (prop, x, y, height, solid): a hull at a different stage in each slip, the loft's drawing tables, the foundry
-    dressing=[("ab_ship_ribs", 115, 84, 14, True), ("ab_ship_ribs", 75, 84, 12, True),
-              ("ae_dock_cradle", 35, 84, 11, True),
-              ("ab_crane", 110, 40, 8, True), ("ab_crane", 80, 70, 8, True), ("ab_crane", 30, 44, 8, True),
-              ("ab_rivet_bin", 70, 52, 3, True), ("ab_rivet_bin", 120, 74, 3, True), ("ab_chain_coil", 40, 70, 2, False),
-              ("ab_cage", 62, 112, 4, True), ("ab_cage", 88, 112, 4, True), ("ae_crystal_crates", 66, 122, 3, True),
-              ("ab_war_table", 50, 10, 3, True), ("ab_war_table", 100, 10, 3, True), ("ab_lectern", 24, 8, 3, True),
-              ("ab_lectern", 126, 8, 3, True), ("ab_plate_shelves", 60, 6, 4, True),
-              ("ab_furnace", 12, 106, 7, True), ("ab_furnace", 34, 108, 7, True), ("ab_crucible", 40, 122, 5, True),
-              ("ab_casting_mould", 12, 124, 3, True), ("ab_quench_tank", 6, 116, 3, True)],
-)
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
 
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+_YARD = [("ab_rivet_bin", 3), ("ae_supply_crates", 5), ("ab_chain_coil", 3), ("ab_workbench", 4), ("ab_standard", 5)]
+_SLIPS = {"The West Slip": 12, "The Middle Slip": 58, "The East Slip": 104}
+PLANS = {
+    NAME: dict(
+        seed=1431, size=(150, 130), door=DOOR, start=(75, 124), more_doors=[FAST_EXIT],
+        rooms={"The Gate Shed": room(rect(54, 104, 96, 127, 4), "iron", edge=_YARD), **{n: room(rect(x, 24, x + 34, 98, 2), "deck", edge=[]) for n, x in _SLIPS.items()}, "The Mould Loft": room(rect(8, 2, 142, 19, 3), "loft", edge=[]),
+               "The Plate Foundry": room(lobes((26, 115, 24, 12), (9, 114, 8, 9)), "slag", edge=[("ab_slag_heap", 4), ("ab_rivet_bin", 3), ("ab_casting_mould", 4)]),
+               **{f"_sky{x}": room(poly((x + 17, 32), (x + 23, 40), (x + 23, 84), (x + 20, 91), (x + 14, 91), (x + 11, 84), (x + 11, 40)), "sky", **_quiet) for x in _SLIPS.values()}, **{f"_way{x}": room(rect(x + 10, 58, x + 24, 65, 0), "iron", **_quiet) for x in _SLIPS.values()},
+               # the loft's drawings, full size: two hulls, and the thing Ash has started on instead
+               "_h1": room(poly((14, 10), (22, 6), (44, 6), (56, 10), (44, 15), (22, 15)), "chalk", **_quiet), "_h1i": room(poly((17, 10), (23, 7), (43, 7), (52, 10), (43, 14), (23, 14)), "loft", **_quiet), "_h1k": room(rect(20, 10, 50, 10, 0), "chalk", **_quiet),
+               "_h2": room(poly((62, 10), (68, 6), (86, 6), (96, 10), (86, 15), (68, 15)), "chalk", **_quiet), "_h2i": room(poly((65, 10), (69, 7), (85, 7), (92, 10), (85, 14), (69, 14)), "loft", **_quiet), "_h2k": room(rect(67, 10, 90, 10, 0), "chalk", **_quiet),
+               "_tr": room(rect(106, 9, 130, 11, 0), "chalk", **_quiet), **{f"_t{i}": room(poly(*p), "chalk", **_quiet) for i, p in enumerate([((109, 9), (102, 4), (100, 6), (106, 12)), ((109, 12), (102, 17), (100, 15), (106, 9)), ((107, 9), (99, 9), (99, 12), (107, 12)), ((117, 9), (124, 3), (127, 4), (120, 11)), ((117, 12), (124, 18), (127, 17), (120, 10)), ((125, 9), (133, 3), (136, 5), (128, 12)), ((125, 12), (133, 18), (136, 16), (128, 9)), ((129, 9), (139, 9), (139, 12), (129, 12))])},
+               "_c1": room(rect(134, 104, 145, 113, 2), "iron", **_quiet), "_c2": room(rect(48, 36, 54, 42, 0), "iron", **_quiet), "_c3": room(rect(96, 80, 101, 86, 0), "iron", **_quiet)},
+        links=[([(75, 108), (75, 94)], 13, "iron"), ([(92, 116), (121, 116), (121, 94)], 11, "iron"), *[([(x + 17, 28), (x + 17, 16)], 13, "loft") for x in _SLIPS.values()], ([(42, 61), (62, 61)], 8, "iron"), ([(88, 61), (108, 61)], 8, "iron"), ([(29, 94), (29, 108)], 13, "slag"), ([(6, 116), (0, 116)], 7, "slag"), ([(124, 112), (138, 109)], 6, "iron"), ([(51, 39), (60, 39)], 5, "iron"), ([(90, 83), (98, 83)], 5, "iron")],
+        solid_floors=("sky",), glows=[("sky", (150, 190, 255), 2.6, .22), ("slag", (255, 130, 50), 1.4, .08)],
+        floors={"iron": (SK + "ab_iron_plates", 1.05), "deck": (CG + "inn_planks", .66), "loft": (CG + "plank_walk", .66), "chalk": (CG + "loft_chalk", 1.0), "slag": (SK + "ab_slag_stone", .74), "sky": (SK + "sk_cloud_shadow", .92)}, walls={"wall": (SK + "ab_wall_black_stone", .66)}, cfg=dict(ao=0.40, lip_col=(0.70, 0.62, 0.48), deep_dark=0.42, foam_col=(190, 210, 245)),
+        bosses=[(121, 61, "Yard Bosun Harrow Quaile"), (75, 61, "The Riveting Engine"), (88, 16, "Master Loftsman Severin Ash"), (24, 116, "Commodore Ilona Sarth")], final="Commodore Ilona Sarth", heroic_bosses=[(29, 61, "Shipwright Dorcas Fenn")], chests=[(140, 108), (51, 38), (98, 83)],
+        dressing=[("ab_warship_great", 121, 80, 17, "wall"), ("ab_ship_ribs", 121, 50, 12, "wall"), ("ab_ship_ribs", 75, 79, 13, "wall"), ("ab_ship_ribs", 75, 49, 11, "wall"), ("ae_dock_cradle", 29, 79, 12, "wall"), ("ae_dock_cradle", 29, 49, 10, "wall"),
+                  *[("ab_gantry_pillar", x + dx, y, 8, "core") for x in _SLIPS.values() for dx in (4, 30) for y in (34, 50, 72, 88)], *[("ab_crane", x + 5, 43, 7, "core") for x in _SLIPS.values()], *[("ab_rivet_bin", x + 30, 80, 3, "core") for x in _SLIPS.values()], ("ab_chain_coil", 16, 64, 3, "core"),
+                  *_rows("ab_cage", 5, (60, 90), (110, 118)), ("ab_lectern", 58, 15, 4, "core"), ("ab_war_table", 98, 6, 5, "core"), ("ab_plate_shelves", 12, 5, 5, "core"), ("ab_plate_shelves", 138, 15, 5, "core"), ("ab_furnace", 16, 107, 8, "core"), ("ab_furnace", 40, 108, 8, "core"), ("ab_crucible", 44, 119, 6, "core"), ("ab_quench_tank", 14, 122, 5, "core")]),
+}
+PACKS = {
+    NAME: [
+            (43, [(63, 120, "Pressed Yardhand"), (67, 118, "Pressed Yardhand"), (65, 123, "Admiralty Overseer"), (61, 123, "Pressed Yardhand")]),
+            (43, [(85, 120, "Pressed Yardhand"), (89, 118, "Pressed Yardhand"), (87, 123, "Rivet Drone"), (83, 123, "Rivet Drone")]),
+            (43, [(107, 90, "Pressed Yardhand"), (110, 88, "Admiralty Overseer"), (114, 90, "Pressed Yardhand"), (109, 93, "Rivet Drone")]),
+            (44, [(129, 75, "Yard Construct"), (132, 77, "Rivet Drone"), (136, 75, "Rivet Drone"), (134, 81, "Pressed Yardhand"), (129, 81, "Pressed Yardhand")]),
+            (44, [(108, 35, "Admiralty Overseer"), (109, 33, "Yard Construct"), (111, 35, "Pressed Yardhand"), (112, 32, "Rivet Drone")]),
+            (44, [(62, 91, "Yard Construct"), (63, 92, "Rivet Drone"), (65, 91, "Rivet Drone"), (66, 93, "Pressed Yardhand")]),
+            (44, [(84, 75, "Admiralty Overseer"), (86, 75, "Yard Construct"), (88, 75, "Pressed Yardhand"), (85, 77, "Pressed Yardhand"), (87, 77, "Rivet Drone")]),
+            (44, [(27, 15, "Admiralty Overseer"), (30, 16, "Admiralty Overseer"), (34, 15, "Yard Construct"), (29, 18, "Pressed Yardhand")]),
+            (45, [(123, 13, "Admiralty Overseer"), (126, 14, "Yard Construct"), (130, 13, "Admiralty Overseer"), (125, 16, "Rivet Drone")]),
+            (45, [(16, 35, "Yard Construct"), (18, 36, "Rivet Drone"), (20, 35, "Rivet Drone"), (18, 38, "Admiralty Overseer")]),
+            (45, [(38, 75, "Foundry Scald"), (40, 75, "Yard Construct"), (43, 75, "Foundry Scald"), (41, 77, "Pressed Yardhand"), (39, 77, "Pressed Yardhand")]),
+            (45, [(38, 98, "Foundry Scald"), (41, 102, "Foundry Scald"), (34, 98, "Admiralty Overseer"), (39, 106, "Yard Construct")]),
+    ],
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED, desc=DESC[_n], effects=EFFECTS, packs=PACKS[_n])
+KIT = CaveKit("admiralty_slipways", PLANS)
+SKIPPED = KIT.E.SKIPPED
+SPEC = PLANS[NAME]
 BOSSES = {}
-#: props that found no floor (the content check fails on any)
-SKIPPED = []
 
 
-def _path(name):
-    for d in _DIRS:
-        if os.path.exists(f"{d}{name}.png"):
-            return f"{d}{name}.png"
-    if not _PROP_INDEX:
-        import glob
-        for p in glob.glob("assets/tiles/*/props/*.png"):
-            _PROP_INDEX.setdefault(os.path.basename(p)[:-4], p)
-    if name in _PROP_INDEX:
-        return _PROP_INDEX[name]
-    raise FileNotFoundError(name)
-
-
-def _shape(b, spec):
-    if spec[0] == "rect":
-        _k, x0, y0, x1, y1 = spec[:5]
-        b.rect(x0, y0, x1, y1, chamfer=(spec[5] if len(spec) > 5 else 0))
-    else:
-        b.lobes(spec[1])
-
-
-def _reach(zone, start):
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and 0 <= n[0] < zone.width and 0 <= n[1] < zone.height and zone.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    return seen
-
-
-def _seal(zone, start):
-    seen = _reach(zone, start)
-    for y in range(zone.height):
-        for x in range(zone.width):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-
-
-def _dress(b, spec):
-    z = b.zone
-    for (name, x, y, h, solid) in spec["dressing"]:
-        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-3, 4) for dx in range(-3, 4)
-                    if z.is_walkable(x + dx, y + dy)), default=None)
-        if spot is None:
-            SKIPPED.append((name, x, y))
-            continue
-        b.prop(_path(name), spot[1], spot[2], h, solid=solid, fraction=0.3)
-
-
-def build():
-    spec = SPEC
-    W, H = spec["size"]
-    zone = Tilemap(NAME, W, H, "The Admiralty's own covered slips under the Great Slip: three long halls side by side "
-                               "with a hull framing in each, their heads joined in the mould loft where the hulls are "
-                               "drawn out full-size, and the plate foundry off the west slip's foot.")
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x, y) in spec["pillars"]:
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-    _seal(zone, spec["start"])
-    SKIPPED.clear()
-    _dress(b, spec)
-    _seal(zone, spec["start"])
-    fixed = []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    # heroic-only bosses (Kyle, 17 Dec 2026: "an extra boss or two in Dungeons" on heroic): they join the boss list
-    # only on a heroic run (world/zone_manager.heroic_boss_positions)
-    heroic = []
-    for (x, y, n) in spec.get("heroic_bosses", ()):
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "heroic boss standing in rock", n, x, y))
-        heroic.append((x, y, n))
-    zone.heroic_boss_positions = heroic
+def build(name=NAME):
+    zone, b = KIT.build(name)
     BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed + heroic})
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((NAME, "unreachable", missing))
-    zone.add_subzone(NAME, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        if r[0] == "rect":
-            zone.add_subzone(rname, r[1], r[2], r[3] - r[1] + 1, r[4] - r[2] + 1)
-        else:
-            xs = [cx - rx for (cx, cy, rx, ry) in r[1]] + [cx + rx for (cx, cy, rx, ry) in r[1]]
-            ys = [cy - ry for (cx, cy, rx, ry) in r[1]] + [cy + ry for (cx, cy, rx, ry) in r[1]]
-            zone.add_subzone(rname, min(xs), min(ys), max(xs) - min(xs) + 1, max(ys) - min(ys) + 1)
+    BOSSES.update({n: (x, y) for (x, y, n) in zone.boss_positions + zone.heroic_boss_positions})
     return zone, b
 
 
-def build_baked():
-    return build()[0], None
+def generate(name=NAME):
+    return KIT.generate(name)
 
 
 def trash():
-    """Packs of four and five (Kyle: dungeon trash comes in packs of 4-5), climbing 43 to 45."""
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    G, O, C, R, F = "Pressed Yardhand", "Admiralty Overseer", "Yard Construct", "Rivet Drone", "Foundry Scald"
-    # the Gate Shed
-    pack(43, (64, 116, G), (68, 114, G), (66, 120, O), (62, 120, G))
-    pack(43, (84, 116, G), (88, 114, G), (86, 120, R), (82, 120, R))
-    # the East Slip
-    pack(43, (110, 92, G), (114, 90, O), (118, 92, G), (112, 96, R))
-    pack(44, (110, 70, C), (114, 72, R), (118, 70, R), (116, 76, G), (110, 76, G))
-    pack(44, (110, 40, O), (114, 36, C), (118, 40, G), (120, 34, R))
-    # the Middle Slip
-    pack(44, (70, 92, C), (74, 94, R), (78, 92, R), (80, 96, G))
-    pack(44, (70, 72, O), (76, 70, C), (80, 72, G), (72, 76, G), (78, 76, R))
-    # the Mould Loft
-    pack(44, (30, 10, O), (34, 12, O), (38, 10, C), (32, 14, G))
-    pack(45, (110, 10, O), (114, 12, C), (118, 10, O), (112, 14, R))
-    # the West Slip
-    pack(45, (30, 40, C), (34, 42, R), (40, 40, R), (36, 46, O))
-    pack(45, (30, 74, F), (34, 72, C), (40, 74, F), (36, 78, G), (32, 78, G))
-    # the Plate Foundry
-    pack(45, (34, 104, F), (38, 108, F), (30, 104, O), (36, 112, C))
-    return T
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in SPEC["packs"]]
 
 
 def trash_names():
     return {m for p in trash() for (_x, _y, m, _l) in p}
 
 
-def _snap(zone, spots, rad=8):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1) for dx in range(-rad, rad + 1)
-                    if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)),
-                   default=None)
-        if best is None:
-            raise AssertionError(("trash with no floor within reach", zone.name, m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
-
-
-EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.40},
-               light={"layer": "light_ember_underglow", "strength": 0.18, "breathe": 0.2},
-               particles={"sprites": ["p_ash"], "count": 4, "size": 0.35, "fall": 2, "wind": 3, "sway": 6, "spin": 12})
-
-
-def generate():
-    zone, _b = build()
-    from world.dungeon_packs import attach_packs
-    avoid = list(SPEC["doors"]) + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in trash()], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED)
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
 if __name__ == "__main__":
-    z, _b = build()
-    walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-    print(NAME, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions), "| skipped", SKIPPED)
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])

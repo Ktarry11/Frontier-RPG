@@ -114,6 +114,15 @@ def _path(name):
     raise FileNotFoundError(name)
 
 
+def _more_props():
+    """Also the cave props' bones, Ragefire's shackles and Scholomance's cages and jars: _path only reads assets/tiles/*/props."""
+    import glob
+    for pat in ("assets/tiles/*/props/*.png", "assets/tiles/cave_props/*.png", "assets/tiles/dungeon_props/*.png",
+                "assets/tiles/plaguelands/dungeon_props/*.png"):
+        for f in glob.glob(pat):
+            _PROP_INDEX.setdefault(os.path.basename(f)[:-4], f)
+
+
 def _shape(b, spec):
     if spec[0] == "rect":
         _k, x0, y0, x1, y1 = spec[:5]

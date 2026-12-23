@@ -31,16 +31,22 @@ THE KEELWORKS (180x150), 57-58. Down the lift into the dry-dock where the first 
         8 The Coreless                 an engine core with no ship: unstable, and it overloads
         9 The Warheart                 the first warship's heart, awake: cannons, and the engine burns hotter
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: the pour. It leaves the crucible orange, runs down the middle of the hall beside
+you, goes into the assembly pit, and comes out the other side blue and cold. Downstairs there's a warship.
+
 HARD CONTRACTS (world/portal_manager.py)
   DOOR (90,138) <-> the Bastions' south gate (160,124)
   STAIR_DOWN (90,3) on the Foundry Halls <-> STAIR_UP (90,2) on the Keelworks
   FAST_EXIT (176,136) on the Keelworks -> the Bastions, past the Warheart
 """
-from tools import citadel_dungeon_kit as K
+import math
+
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Gravity Foundry"
 HALLS, KEEL = NAME, "The Gravity Foundry: The Keelworks"
 FLOORS = (HALLS, KEEL)
+SLUG = {HALLS: "gravity_foundry", KEEL: "keelworks"}
 BAKED = {HALLS: "assets/tiles/sky/baked_gravity_foundry", KEEL: "assets/tiles/sky/baked_keelworks"}
 REGION = "The Ascendant Bastions"
 DESC = {
@@ -48,196 +54,114 @@ DESC = {
            "constructs.",
     KEEL: "The dry-dock under the foundry, where the Ascendancy is building the engine for its first warship.",
 }
-BLD = "assets/buildings/"
-SKP = "assets/tiles/sky/props/"
-ENT = "assets/tiles/cave_entrances/"
-COLUMN = BLD + "ae_avenue_column.png"
-
 DOOR = (90, 138)
 STAIR_DOWN = (90, 3)
 STAIR_UP = (90, 2)
 FAST_EXIT = (176, 136)
+EFFECTS = {f: dict(shade={"layer": "shade_cave_vignette", "strength": 0.34}, light={"layer": "light_ember_underglow", "strength": 0.14, "breathe": 0.2},
+                   particles={"sprites": ["p_ember"] if f == HALLS else ["p_mote_arcane"], "count": 4, "size": 0.3, "fall": -2, "wind": 0, "sway": 5, "spin": 0})
+           for f in FLOORS}
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
 
-FLOOR = {
+
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+_FORGE = [("ab_slag_heap", 4), ("ab_rivet_bin", 3), ("ab_casting_mould", 4), ("ab_limb_rack", 4)]
+_COLD = [("ab_workbench", 4), ("ab_crystal_lathe", 4), ("ab_plate_shelves", 5), ("ab_rivet_bin", 3)]
+_DOCK = [("ae_supply_crates", 5), ("ab_chain_coil", 3), ("ab_rivet_bin", 3), ("ae_ammo_rack", 4)]
+PLANS = {
     HALLS: dict(
-        size=(180, 140), start=(90, 134),
-        rooms={
-            "The Intake":             ("rect", 64, 106, 116, 134, 3),
-            "The Casting Floor":      ("rect", 10, 68, 54, 122, 3),
-            "The Quench Halls":       ("rect", 124, 68, 156, 122, 3),
-            "The Testing Hall":       ("rect", 162, 60, 176, 104, 2),
-            "The Assembly Ring":      ("lobes", [(90, 58, 22, 17)]),
-            "The Overseer's Gallery": ("rect", 52, 6, 128, 30, 3),
-        },
-        # molten crystal: the pour on the Casting Floor, and the assembly pit in the Ring
-        deep=[(32, 99, 8, 9), (90, 58, 7, 5)],
-        land=[],
-        passages=[([(90, 139), (90, 132)], 2),                  # in from the south gate
-                  ([(66, 120), (52, 120)], 3),                  # the Intake -> the Casting Floor
-                  ([(114, 120), (126, 120)], 3),                # the Intake -> the Quench Halls
-                  ([(154, 96), (164, 96)], 2),                  # the Quench Halls -> the Testing Hall
-                  ([(32, 70), (32, 58), (70, 58)], 3),          # the Casting Floor -> the Ring
-                  ([(140, 70), (140, 58), (110, 58)], 3),       # the Quench Halls -> the Ring
-                  ([(90, 43), (90, 28)], 3),                    # the Ring -> the Gallery
-                  ([(16, 70), (16, 18), (54, 18)], 2),          # the Casting Floor's back stair up to the Gallery
-                  ([(90, 8), (90, 2)], 2)],                     # the lift down, behind the Foundry-Master
-        cells=[(2, 36, 10, 46), (136, 10, 146, 18), (2, 126, 12, 134)],
-        cell_links=[([(16, 41), (8, 41)], 1), ([(126, 14), (138, 14)], 1), ([(14, 120), (7, 128)], 1)],
-        pillars=[(72, 114), (106, 114), (62, 20), (116, 20)],
-        bosses=[(90, 112, "Intake-Warden Brannoc Teal"), (32, 80, "The Slag Colossus"),
-                (134, 82, "Pourmaster Ilka"), (169, 70, "Prototype Nine"),
-                (90, 14, "Foundry-Master Cassor Vane")],
-        pack={"Pourmaster Ilka": [(146, 82, "Pourmaster Dov")]},
-        final="Foundry-Master Cassor Vane",
-        doors=[DOOR, STAIR_DOWN],
-        dressing=[(ENT + "ent_exit_crypt_stairs.png", 90, 137, 5, False),
-                  # the Intake: the ore carts come in on their rails, and the rivets and chain go out
-                  (SKP + "ab_ore_cart.png", 72, 128, 3, "core"), (SKP + "ab_ore_cart.png", 108, 128, 3, "core"),
-                  (SKP + "ab_rivet_bin.png", 70, 110, 3, "core"), (BLD + "ae_crystal_crates.png", 110, 110, 3, "core"),
-                  (SKP + "ab_chain_coil.png", 100, 132, 2, False),
-                  # the Casting Floor: the crucible over the pour, the furnace that heats it, the moulds it fills
-                  (SKP + "ab_crucible.png", 22, 98, 5, "core"), (SKP + "ab_furnace.png", 18, 76, 6, "core"),
-                  (SKP + "ab_casting_mould.png", 46, 90, 3, False), (SKP + "ab_casting_mould.png", 46, 106, 3, False),
-                  (SKP + "ab_slag_heap.png", 44, 76, 3, "core"), (SKP + "ab_slag_heap.png", 20, 116, 3, "core"),
-                  (SKP + "ab_crane.png", 46, 118, 5, "core"),
-                  # the Quench Halls: the tanks the castings cool in
-                  (SKP + "ab_quench_tank.png", 130, 76, 3, "core"), (SKP + "ab_quench_tank.png", 150, 76, 3, "core"),
-                  (SKP + "ab_quench_tank.png", 130, 104, 3, "core"), (SKP + "ab_quench_tank.png", 150, 104, 3, "core"),
-                  (SKP + "ab_crystal_lathe.png", 140, 118, 3, "core"),
-                  # the Testing Hall: the shield pylons, and what's left of the prototypes before Nine
-                  (BLD + "ae_shield_pylon.png", 165, 100, 6, "core"), (BLD + "ae_shield_pylon.png", 174, 100, 6, "core"),
-                  (SKP + "ab_broken_construct.png", 165, 86, 3, "core"), (SKP + "ab_broken_construct.png", 174, 80, 3, "core"),
-                  # the Assembly Ring: a cradle at each quarter, the conveyor and the limb racks between
-                  (SKP + "ab_assembly_cradle.png", 76, 50, 5, "core"), (SKP + "ab_assembly_cradle.png", 104, 50, 5, "core"),
-                  (SKP + "ab_assembly_cradle.png", 76, 70, 5, "core"), (SKP + "ab_assembly_cradle.png", 104, 70, 5, "core"),
-                  (SKP + "ab_limb_rack.png", 90, 46, 3, "core"), (SKP + "ab_conveyor.png", 90, 72, 2, False),
-                  # the Overseer's Gallery: the engine the Foundry-Master runs it all from, his bench and his standards
-                  (BLD + "ae_crystal_engine.png", 68, 14, 7, "core"), (SKP + "ab_workbench.png", 112, 14, 3, "core"),
-                  (SKP + "ab_standard.png", 80, 10, 4, "core"), (SKP + "ab_standard.png", 100, 10, 4, "core"),
-                  (SKP + "ab_test_core.png", 74, 26, 3, "core")],
-    ),
+        seed=1561, size=(180, 140), door=DOOR, start=(90, 134), more_doors=[STAIR_DOWN],
+        rooms={"The Intake": room(rect(62, 104, 118, 137, 5), "plates", edge=_DOCK), "The Casting Floor": room(rect(6, 66, 58, 126, 6), "slag", edge=_FORGE), "The Quench Halls": room(rect(122, 66, 156, 126, 6), "iron", edge=_COLD), "The Testing Hall": room(rect(163, 58, 177, 108, 2), "iron", edge=[]),
+               "The Assembly Ring": room(lobes((90, 58, 30, 22)), "plates", edge=[("ab_limb_rack", 4), ("ab_assembly_cradle", 6), ("ae_gear_bank", 5)]), "The Overseer's Gallery": room(poly((52, 6), (60, 3), (120, 3), (128, 6), (132, 16), (124, 30), (56, 30), (48, 16)), "bronze", edge=[]),
+               "_pour": room(lobes((32, 102, 14, 13)), "molten", **_quiet), "_m1": room(rect(30, 56, 34, 92, 0), "molten", **_quiet), "_m2": room(rect(30, 56, 82, 59, 0), "molten", **_quiet), "_pit": room(lobes((90, 58, 11, 8)), "molten", **_quiet), "_pitc": room(poly((91, 49), (102, 53), (102, 63), (91, 67)), "cold", **_quiet), "_k2": room(rect(98, 56, 141, 59, 0), "cold", **_quiet), "_k1": room(rect(138, 56, 141, 92, 0), "cold", **_quiet), "_quench": room(rect(130, 90, 148, 112, 3), "cold", **_quiet),
+               "_br1": room(rect(64, 54, 70, 61, 0), "bronze", **_quiet), "_br2": room(rect(110, 54, 116, 61, 0), "bronze", **_quiet), "_br3": room(rect(28, 76, 36, 81, 0), "bronze", **_quiet), "_br4": room(rect(136, 76, 143, 81, 0), "bronze", **_quiet), "_rails": room(rect(80, 108, 101, 132, 0), "rail", **_quiet),
+               "_c1": room(rect(4, 34, 14, 42, 1), "iron", **_quiet), "_c2": room(rect(142, 8, 153, 17, 1), "iron", **_quiet), "_c3": room(rect(66, 86, 77, 94, 1), "iron", **_quiet)},
+        links=[([(90, 137), (90, 130)], 9, "plates"), ([(66, 120), (54, 120)], 11, "plates"), ([(114, 120), (126, 120)], 11, "plates"), ([(152, 84), (166, 84)], 8, "iron"), ([(32, 72), (32, 57), (70, 57)], 16, "slag"), ([(139, 72), (139, 57), (110, 57)], 16, "iron"), ([(90, 40), (90, 26)], 13, "bronze"), ([(12, 70), (12, 16), (54, 16)], 8, "iron"), ([(90, 6), (90, 3)], 8, "bronze"), ([(12, 38), (8, 38)], 6, "iron"), ([(128, 14), (146, 13)], 6, "iron"), ([(56, 98), (72, 91)], 6, "iron")],
+        solid_floors=("molten", "cold"), glows=[("molten", (255, 140, 40), 4.0, .46), ("cold", (90, 180, 255), 3.4, .36)],
+        floors={"plates": (SK + "ae_engine_plates", .92), "slag": (SK + "ab_slag_stone", .66), "iron": (SK + "ab_iron_plates", 1.05), "bronze": (SK + "ae_bronze_floor", .74), "rail": (SK + "ab_rail_floor", .90), "molten": (SK + "ab_molten_crystal", 1.0), "cold": (SK + "ab_quench_water", 1.0)}, walls={"wall": (SK + "ab_wall_vent_brick", .60)}, cfg=dict(ao=0.40, lip_col=(0.72, 0.58, 0.40), deep_dark=0.40, foam_col=(255, 210, 150)),
+        bosses=[(90, 112, "Intake-Warden Brannoc Teal"), (18, 86, "The Slag Colossus"), (134, 70, "Pourmaster Ilka"), (170, 68, "Prototype Nine"), (90, 14, "Foundry-Master Cassor Vane")], final="Foundry-Master Cassor Vane", pack={"Pourmaster Ilka": [(146, 70, "Pourmaster Dov")]}, chests=[(8, 37), (148, 12), (71, 90)],
+        dressing=[*_rows("ab_ore_cart", 4, (83, 98), (112, 128), False), ("ab_crucible", 32, 88, 10, "wall"), ("ab_furnace", 14, 72, 9, "core"), ("ab_furnace", 48, 72, 9, "core"), ("ab_crane", 50, 110, 8, "core"), ("ab_casting_mould", 50, 98, 5, "core"), ("ab_casting_mould", 14, 116, 5, "core"), *[("ab_casting_mould", x, y, 5, "core") for x, y in ((26, 120), (40, 120))],
+                  *[("ab_limb_rack", x, y, 4, "wall") for x, y in ((135, 97), (143, 97), (135, 106), (143, 106))], ("ab_quench_tank", 127, 118, 5, "core"), ("ab_quench_tank", 151, 118, 5, "core"), ("ae_shield_pylon", 170, 102, 7, "core"), ("ab_broken_construct", 166, 90, 4, "core"), ("ab_broken_construct", 174, 78, 4, "core"), ("ab_broken_construct", 166, 76, 4, "core"), ("ab_training_dummy", 174, 94, 4, "core"),
+                  *_ring("ab_assembly_cradle", 7, 90, 58, 20, 15, (45, 135, 225, 315)), *_rows("ae_guard_statue", 8, (62, 76, 104, 118), (24,)), ("ae_crystal_engine", 62, 11, 8, "core"), ("ae_bridge_console", 90, 8, 6, "core"), ("ab_workbench", 118, 11, 5, "core"), ("ab_standard", 80, 8, 6, "core"), ("ab_standard", 100, 8, 6, "core")]),
     KEEL: dict(
-        size=(180, 150), start=(90, 6),
-        rooms={
-            "The Lift Landing":    ("rect", 72, 4, 108, 24, 2),
-            "The Gantry Walks":    ("rect", 8, 20, 62, 82, 2),
-            "The Gravity Chamber": ("rect", 118, 20, 172, 82, 3),
-            "The Core Vault":      ("lobes", [(90, 102, 24, 16)]),
-            "The Great Slip":      ("rect", 14, 126, 166, 146, 4),
-        },
-        # the drop under the gantries, the gravity pits, the core's well and the slip under the warship's hull
-        deep=[("rect", 16, 32, 54, 70),
-              (132, 38, 6, 5), (158, 38, 6, 5), (132, 64, 6, 5), (158, 64, 6, 5),
-              (90, 107, 6, 4),
-              ("rect", 50, 135, 130, 146)],
-        # the gantry across the drop, and the platform Dessa Marn works from
-        land=[("rect", 32, 32, 38, 70), ("lobes", [(35, 51, 7, 6)])],
-        passages=[([(90, 1), (90, 8)], 2),                       # up the lift to the Foundry Halls
-                  ([(74, 14), (36, 14), (36, 24)], 2),           # the Landing -> the Gantry Walks
-                  ([(106, 14), (145, 14), (145, 24)], 2),        # the Landing -> the Gravity Chamber
-                  ([(35, 78), (35, 100), (70, 100)], 3),         # the Gantry Walks -> the Core Vault
-                  ([(145, 78), (145, 100), (110, 100)], 3),      # the Gravity Chamber -> the Core Vault
-                  ([(90, 116), (90, 128)], 3),                   # the Core Vault -> the Great Slip
-                  ([(162, 136), (178, 136)], 2)],                # past the Warheart: the fast exit
-        cells=[(2, 92, 12, 102), (168, 92, 178, 102), (2, 128, 10, 136)],
-        cell_links=[([(10, 80), (7, 94)], 1), ([(168, 79), (173, 94)], 1), ([(16, 132), (8, 132)], 1)],
-        pillars=[(40, 130), (138, 130), (40, 142), (138, 142)],
-        bosses=[(35, 51, "Gantry-Chief Dessa Marn"), (145, 51, "Gravity-Wright Iselle Varr"),
-                (90, 94, "The Coreless"), (90, 130, "The Warheart")],
-        pack={},
-        final="The Warheart",
-        doors=[STAIR_UP, FAST_EXIT],
-        dressing=[(BLD + "ae_gravity_lift.png", 100, 12, 6, "core"), (SKP + "ab_crane.png", 80, 12, 5, "core"),
-                  # the Gantry Walks: the gantry pillars at the drop's corners, and the bomb-crystal stores
-                  (SKP + "ab_gantry_pillar.png", 14, 26, 5, "core"), (SKP + "ab_gantry_pillar.png", 56, 26, 5, "core"),
-                  (SKP + "ab_gantry_pillar.png", 14, 78, 5, "core"), (SKP + "ab_gantry_pillar.png", 56, 78, 5, "core"),
-                  (BLD + "ae_ammo_rack.png", 24, 24, 3, "core"), (BLD + "ae_crystal_crates.png", 46, 24, 3, "core"),
-                  # the Gravity Chamber
-                  (BLD + "ae_gravity_anchor.png", 124, 28, 6, "core"), (BLD + "ae_gravity_anchor.png", 166, 28, 6, "core"),
-                  (SKP + "ab_chain_coil.png", 124, 76, 2, False), (BLD + "ae_gear_bank.png", 166, 78, 5, "core"),
-                  # the Core Vault: the engine cores on their test stands round the well
-                  (SKP + "ab_test_core.png", 72, 98, 4, "core"), (SKP + "ab_test_core.png", 108, 98, 4, "core"),
-                  (BLD + "ae_engine_pylon.png", 76, 112, 6, "core"), (BLD + "ae_engine_pylon.png", 104, 112, 6, "core"),
-                  # the Great Slip: the ship's ribs waiting their turn, the cranes, the cradles
-                  (SKP + "ab_ship_ribs.png", 26, 140, 4, "core"), (SKP + "ab_ship_ribs.png", 154, 140, 4, "core"),
-                  (SKP + "ab_crane.png", 30, 130, 6, "core"), (SKP + "ab_crane.png", 150, 130, 6, "core"),
-                  (BLD + "ae_dock_cradle.png", 46, 132, 4, "core"), (BLD + "ae_dock_cradle.png", 134, 132, 4, "core"),
-                  (SKP + "ab_rivet_bin.png", 62, 130, 3, "core"), (SKP + "ab_workbench.png", 118, 130, 3, "core")],
-        # drawn over the slip without a floor under them: the warship on its keel
-        over=[(BLD + "ae_airship_war.png", 90, 147, 13)],
-    ),
+        seed=1571, size=(180, 150), door=STAIR_UP, start=(90, 7), more_doors=[FAST_EXIT],
+        rooms={"The Lift Landing": room(rect(66, 4, 114, 27, 4), "plates", edge=_DOCK), "The Gantry Walks": room(rect(4, 18, 68, 86, 3), "iron", edge=[]), "The Gravity Chamber": room(rect(112, 18, 176, 86, 5), "bronze", edge=[]), "The Core Vault": room(lobes((90, 104, 32, 19)), "plates", edge=[("ab_test_core", 5), ("ae_gauge_panel", 5), ("ae_engine_pylon", 6)]), "The Great Slip": room(rect(6, 122, 172, 148, 5), "iron", edge=[]),
+               "_dropw": room(rect(14, 28, 58, 76, 2), "sky", **_quiet), "_g1": room(rect(32, 26, 40, 78, 0), "iron", **_quiet), "_g2": room(rect(12, 48, 60, 55, 0), "iron", **_quiet), "_g3": room(lobes((36, 52, 10, 8)), "hazard", **_quiet),
+               **{f"_p{i}": room(lobes(p), "well", **_quiet) for i, p in enumerate([(128, 34, 8, 6), (160, 34, 8, 6), (128, 70, 8, 6), (160, 70, 8, 6)])}, "_core": room(lobes((90, 106, 9, 6)), "well", **_quiet), "_slip": room(poly((46, 134), (54, 129), (120, 129), (136, 136), (120, 143), (54, 143), (46, 139)), "sky", **_quiet),
+               "_c1": room(rect(4, 98, 15, 107, 1), "iron", **_quiet), "_c2": room(rect(164, 98, 175, 107, 1), "bronze", **_quiet), "_c3": room(rect(134, 106, 145, 114, 1), "iron", **_quiet)},
+        links=[([(70, 14), (36, 14), (36, 24)], 10, "iron"), ([(110, 14), (144, 14), (144, 24)], 10, "bronze"), ([(36, 82), (36, 104), (66, 104)], 11, "iron"), ([(144, 82), (144, 98), (114, 102)], 11, "bronze"), ([(90, 118), (90, 126)], 15, "plates"), ([(168, 136), (176, 136)], 7, "iron"), ([(10, 82), (9, 100)], 6, "iron"), ([(170, 82), (170, 100)], 6, "bronze"), ([(140, 124), (140, 112)], 6, "iron")],
+        solid_floors=("sky", "well"), glows=[("sky", (150, 190, 255), 2.6, .20), ("well", (120, 120, 255), 3.4, .36)],
+        floors={"plates": (SK + "ae_engine_plates", .92), "iron": (SK + "ab_iron_plates", 1.05), "bronze": (SK + "ae_bronze_floor", .70), "hazard": (SK + "ab_hazard_bronze", .80), "sky": (SK + "sk_cloud_shadow", .86), "well": (SK + "ae_gravity_well", 1.15)}, walls={"wall": (SK + "ab_wall_gearwork", .50)}, cfg=dict(ao=0.40, lip_col=(0.70, 0.60, 0.44), deep_dark=0.40, foam_col=(180, 200, 250)),
+        bosses=[(36, 52, "Gantry-Chief Dessa Marn"), (144, 52, "Gravity-Wright Iselle Varr"), (90, 94, "The Coreless"), (90, 126, "The Warheart")], final="The Warheart", chests=[(9, 102), (169, 102), (140, 109)],
+        dressing=[("ae_gravity_lift", 102, 12, 9, "core"), ("ab_crane", 78, 12, 7, "core"), *_rows("ab_gantry_pillar", 9, (9, 63), (26, 80)), *_rows("ae_crystal_crates", 4, (22, 50), (22, 82)), *_rows("ae_gravity_anchor", 9, (118, 170), (24, 80)), *[(n, x, y, 6, "wall") for n, x, y in (("kh_gravity_sled", 128, 34), ("ab_ore_cart", 160, 34), ("ab_broken_construct", 128, 70), ("ae_rubble", 160, 70))], ("ae_gravity_fountain", 144, 40, 7, "core"), ("ae_engine_core", 90, 106, 9, "wall"),
+                  ("ab_warship_great", 90, 143, 22, "wall"), ("ab_ship_ribs", 24, 134, 12, "core"), ("ab_ship_ribs", 152, 142, 10, "core"), ("ab_crane", 42, 128, 9, "core"), ("ab_crane", 134, 128, 9, "core"), ("ae_dock_cradle", 38, 142, 8, "core"), ("ab_furnace", 14, 128, 8, "core")]),
 }
-
-BOSSES = {}
-
+PACKS = {
+    HALLS: [
+            (56, [(86, 125, "Foundry Guard"), (94, 125, "Foundry Guard"), (90, 123, "Crucible Tender")]),
+            (56, [(72, 126, "Intake Hound"), (76, 128, "Intake Hound"), (68, 130, "Foundry Guard")]),
+            (56, [(106, 124, "Foundry Smith"), (110, 128, "Crucible Tender")]),
+            (56, [(50, 104, "Foundry Smith"), (52, 99, "Slag Elemental"), (48, 109, "Foundry Smith")]),
+            (57, [(13, 105, "Slag Elemental"), (15, 97, "Slag Elemental"), (13, 110, "Crucible Tender")]),
+            (57, [(46, 80, "Crucible Tender"), (38, 80, "Foundry Smith")]),
+            (56, [(125, 103, "Quench Hand"), (131, 103, "Quench Hand"), (128, 100, "Foundry Smith")]),
+            (57, [(146, 89, "Quench Hand"), (154, 89, "Foundry Guard"), (150, 87, "Crucible Tender")]),
+            (57, [(171, 94, "Proving Frame"), (169, 86, "Proving Frame")]),
+            (57, [(70, 68, "Assembly Construct"), (74, 72, "Foundry Gravity-Binder"), (72, 64, "Assembly Construct")]),
+            (57, [(112, 48, "Assembly Construct"), (108, 52, "Foundry Gravity-Binder"), (110, 44, "Foundry Guard")]),
+            (57, [(90, 73, "Foundry Overseer"), (87, 74, "Assembly Construct"), (93, 74, "Assembly Construct")]),
+            (57, [(66, 19, "Foundry Overseer"), (64, 20, "Foundry Guard"), (68, 20, "Foundry Gravity-Binder")]),
+            (57, [(114, 19, "Foundry Overseer"), (116, 20, "Foundry Guard"), (112, 20, "Foundry Gravity-Binder")]),
+            (57, [(9, 40, "Intake Hound"), (12, 40, "Intake Hound"), (15, 40, "Foundry Guard")]),
+    ],
+    KEEL: [
+            (57, [(78, 20, "Keelworks Rigger"), (83, 22, "Keelworks Rigger"), (79, 18, "Hull Welder")]),
+            (57, [(104, 19, "Keelworks Marine"), (100, 21, "Hull Welder")]),
+            (57, [(10, 37, "Gantry Bomber"), (8, 44, "Keelworks Rigger"), (10, 51, "Gantry Bomber")]),
+            (58, [(63, 55, "Keelworks Marine"), (63, 62, "Hull Welder"), (63, 69, "Keelworks Rigger")]),
+            (58, [(36, 20, "Gantry Bomber"), (36, 48, "Gantry Bomber")]),
+            (58, [(31, 80, "Keelworks Marine"), (41, 80, "Keelworks Marine"), (36, 81, "Hull Welder")]),
+            (57, [(144, 25, "Gravity Adept"), (141, 24, "Keel Sentinel"), (147, 24, "Gravity Adept")]),
+            (58, [(118, 54, "Keel Sentinel"), (120, 50, "Gravity Adept")]),
+            (58, [(171, 54, "Keel Sentinel"), (169, 50, "Gravity Adept")]),
+            (58, [(144, 75, "Keelworks Marine"), (141, 76, "Gravity Adept"), (147, 76, "Keel Sentinel")]),
+            (58, [(67, 104, "Repair Swarm"), (71, 109, "Repair Swarm"), (66, 99, "Hull Welder")]),
+            (58, [(113, 106, "Repair Swarm"), (109, 111, "Keel Sentinel"), (114, 101, "Hull Welder")]),
+            (58, [(24, 142, "Keelworks Marine"), (28, 145, "Keelworks Marine"), (20, 145, "Hull Welder")]),
+            (58, [(65, 126, "Keel Sentinel"), (71, 124, "Keelworks Rigger")]),
+            (58, [(148, 128, "Keelworks Marine"), (144, 131, "Keel Sentinel"), (152, 131, "Hull Welder")]),
+    ],
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED[_n], desc=DESC[_n], effects=EFFECTS[_n], packs=PACKS[_n])
+KIT = CaveKit("gravity_foundry", PLANS)
+SKIPPED = KIT.E.SKIPPED
+FLOOR = PLANS
+BOSSES = KIT.BOSSES
 
 def build_floor(name):
-    zone, b = K.build_floor(name, FLOOR[name], DESC[name], REGION, COLUMN)
-    for (path, x, y, h) in FLOOR[name].get("over", []):
-        b.prop(path, x, y, h, solid=False)
-    BOSSES[name] = {n: (x, y) for (x, y, n) in FLOOR[name]["bosses"]}
+    zone, b = KIT.build(name)
     return zone, b
 
 
-def build_halls_baked():
-    return build_floor(HALLS)[0], None
-
-
-def build_keel_baked():
-    return build_floor(KEEL)[0], None
-
-
-def trash(name):
-    T, pack = K.pack_builder()
-    if name == HALLS:
-        # the Intake
-        pack(56, (80, 128, "Foundry Guard"), (100, 128, "Foundry Guard"), (90, 124, "Crucible Tender"))
-        pack(56, (76, 118, "Intake Hound"), (80, 120, "Intake Hound"), (72, 122, "Foundry Guard"))
-        pack(56, (104, 118, "Foundry Smith"), (108, 122, "Crucible Tender"))
-        # the Casting Floor
-        pack(56, (44, 104, "Foundry Smith"), (46, 98, "Slag Elemental"), (42, 110, "Foundry Smith"))
-        pack(57, (18, 104, "Slag Elemental"), (20, 96, "Slag Elemental"), (18, 110, "Crucible Tender"))
-        pack(57, (40, 88, "Crucible Tender"), (24, 88, "Foundry Smith"))
-        # the Quench Halls
-        pack(56, (134, 112, "Quench Hand"), (146, 112, "Quench Hand"), (140, 106, "Foundry Smith"))
-        pack(57, (132, 96, "Quench Hand"), (148, 96, "Foundry Guard"), (140, 92, "Crucible Tender"))
-        # the Testing Hall
-        pack(57, (169, 94, "Proving Frame"), (166, 86, "Proving Frame"))
-        # the Assembly Ring, round the pit
-        pack(57, (74, 58, "Assembly Construct"), (78, 62, "Foundry Gravity-Binder"), (76, 54, "Assembly Construct"))
-        pack(57, (106, 58, "Assembly Construct"), (102, 62, "Foundry Gravity-Binder"), (104, 54, "Foundry Guard"))
-        pack(57, (90, 70, "Foundry Overseer"), (84, 72, "Assembly Construct"), (96, 72, "Assembly Construct"))
-        # the Overseer's Gallery
-        pack(57, (66, 24, "Foundry Overseer"), (60, 26, "Foundry Guard"), (70, 26, "Foundry Gravity-Binder"))
-        pack(57, (114, 24, "Foundry Overseer"), (120, 26, "Foundry Guard"), (110, 26, "Foundry Gravity-Binder"))
-        pack(57, (30, 20, "Intake Hound"), (36, 20, "Intake Hound"), (42, 20, "Foundry Guard"))   # the back stair
-    else:
-        # the Lift Landing
-        pack(57, (80, 18, "Keelworks Rigger"), (86, 20, "Keelworks Rigger"), (82, 16, "Hull Welder"))
-        pack(57, (100, 18, "Keelworks Marine"), (96, 20, "Hull Welder"))
-        # the Gantry Walks, on the ring round the drop and the gantry across it
-        pack(57, (14, 40, "Gantry Bomber"), (12, 48, "Keelworks Rigger"), (14, 56, "Gantry Bomber"))
-        pack(58, (58, 44, "Keelworks Marine"), (58, 52, "Hull Welder"), (58, 60, "Keelworks Rigger"))
-        pack(58, (35, 36, "Gantry Bomber"), (35, 66, "Gantry Bomber"))
-        pack(58, (24, 76, "Keelworks Marine"), (46, 76, "Keelworks Marine"), (35, 78, "Hull Welder"))
-        # the Gravity Chamber, between the pits
-        pack(57, (145, 32, "Gravity Adept"), (138, 30, "Keel Sentinel"), (152, 30, "Gravity Adept"))
-        pack(58, (124, 51, "Keel Sentinel"), (126, 46, "Gravity Adept"))
-        pack(58, (166, 51, "Keel Sentinel"), (164, 46, "Gravity Adept"))
-        pack(58, (145, 72, "Keelworks Marine"), (138, 74, "Gravity Adept"), (152, 74, "Keel Sentinel"))
-        # the Core Vault
-        pack(58, (74, 106, "Repair Swarm"), (78, 112, "Repair Swarm"), (72, 100, "Hull Welder"))
-        pack(58, (106, 106, "Repair Swarm"), (102, 112, "Keel Sentinel"), (108, 100, "Hull Welder"))
-        # the Great Slip
-        pack(58, (30, 134, "Keelworks Marine"), (34, 138, "Keelworks Marine"), (26, 138, "Hull Welder"))
-        pack(58, (60, 132, "Keel Sentinel"), (66, 130, "Keelworks Rigger"))
-        pack(58, (150, 134, "Keelworks Marine"), (146, 138, "Keel Sentinel"), (154, 138, "Hull Welder"))
-    return T
+def build_all():
+    SKIPPED.clear()
+    return {f: build_floor(f)[0] for f in FLOORS}
 
 
 def generate(name):
-    zone, _b = build_floor(name)
-    return K.generate(zone, FLOOR[name], trash(name), BAKED[name])
+    zone = KIT.generate(name)
+    if name == HALLS:                                       # the twins: one fight
+        zone.boss_pack = {k: list(v) for k, v in PLANS[HALLS]["pack"].items()}
+    return zone
 
 
 def generate_halls():
@@ -248,8 +172,16 @@ def generate_keel():
     return generate(KEEL)
 
 
+def trash(name):
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
+
+
+def trash_names():
+    return {m for f in FLOORS for p in trash(f) for (_x, _y, m, _l) in p}
+
+
 if __name__ == "__main__":
-    for n in FLOORS:
-        z, _b = build_floor(n)
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions))
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])

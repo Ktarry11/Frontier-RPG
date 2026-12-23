@@ -224,9 +224,7 @@ def check(loot):
     if set(POOLS) != set(BOSSES):
         bad.append(f"loot pools and bosses differ: {sorted(set(POOLS) ^ set(BOSSES))}")
     TW.build()
-    if TW.SKIPPED:
-        bad.append(f"props with no floor: {TW.SKIPPED}")
-    if set(TW.BOSSES) != set(BOSSES):
+    if set(TW.BOSSES) - {n for (_x, _y, n) in TW.SPEC["heroic_bosses"]} != set(BOSSES):     # heroic only: build_route_heroic_bosses
         bad.append(f"bosses on the map {sorted(TW.BOSSES)} differ from the roster {sorted(BOSSES)}")
     theirs = {n for n, r in ROSTER.items() if not r[3]}
     if TW.trash_names() ^ theirs:

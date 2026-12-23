@@ -66,7 +66,7 @@ from world.tilemap import Tilemap
 from tools.dungeon_builder import Builder, _aspect
 from tools.handbuilt_lapidary import _path, _reach, _seal, _snap  # noqa: F401
 from tools import handbuilt_lapidary as _LP
-from tools.handbuilt_oubliette import _more_props
+from tools.handbuilt_lapidary import _more_props
 
 MOUTH = "Dire Maul"
 EAST = "Dire Maul: The Warpwood Quarter"

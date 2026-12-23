@@ -153,6 +153,13 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Survivors' Cave | There are five of them, and a lot more chairs than that round the fire |
 | The Venture Co. Mine | The iron door at the end's barred from this side, and somebody's put a chair in front of it |
 | Maraudon, the mouth and all three wings | Were round caves on thin tunnels, three times over. The Wicked Grotto is now the satyrs' court with a wedding laid out in the pens where every guest is a thorn bush; Foulspore is a lake of poison you cross on mushroom caps; Earth Song Falls is one great cavern round a lake under three falls, with the only flowers in Maraudon where Theradras keeps Zaetar. Packs stand clear of the bosses. Two grounds made from the game's own art (`tools/draw_foulspore_ground.py`) |
+| The Thunderwell | One live wire is set into the floor from the cages at the door, through every hall, to the storm in the well. Coils in vats, the rail, the Kharad's stone round the pit |
+| The Oubliette, both floors | The gaol is built round the drop, with cages hung over it and every cell looking at it. Below, you come out under the same hole, on a hill of everything that was thrown in |
+| The Marrow Shaft | The island's heart is one huge lit crystal with bites out of it. A mill, egg halls, the ward-post half swallowed |
+| The Meridian Athenaeum, both floors | The observatory's floor is the night sky, the library's a grid of shelves you walk between; below, the great lens set in the floor, looking down |
+| The Admiralty Yards, both wings | The slips are open to the sky with a hull hung in each, and the loft has the hulls chalked on the floor full size and then a tree. The Flagship is a whole ship over open cloud |
+| The Founders' Deep | One great cross, a founder's statue standing guard over each tomb down the nave, and the tombs at the dig's end open |
+| The Gravity Foundry, both floors | The pour runs orange down one hall, into the assembly pit, and out the other side blue. Below, a gantry over cloud, pits with things floating in them, and the warship in her slip |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and
