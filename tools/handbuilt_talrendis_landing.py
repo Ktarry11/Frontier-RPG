@@ -31,12 +31,18 @@ THE SUNREACH CONCLAVE'S PEOPLE ARE MOVABLE. Kyle: "Don't tie leader or anything 
 HARD CONTRACTS (world/portal_manager.py)
   portal   (30,1) <-> West Azshara (40,150): you arrive at (30,5) coming in and (40,148) going out
   NPC ids  tl_*, written by tools/build_talrendis_landing.py from NPC_POSITIONS
+
+THE PHOENIX (redrawn 23 Dec 2026). What you'd tell a friend: the elves rake the leaves. Every morning before breakfast, the whole Landing turns out with rakes and makes a phoenix
+eighty paces from wing to wing out of the gold ones, on a ground of red, and every night the wind off the sea takes it to pieces. They've not missed a
+day. It's the only thing here that's theirs.
 """
+import math
 import sys
 
 import numpy as np
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 from tools.handbuilt_central_barrens import _gauss
 
 KEY = "talrendis_landing"
@@ -93,6 +99,14 @@ def shore(gx):
 def sea(gx, gy):
     return np.asarray(gy, float) - shore(gx)
 
+
+# ---- the phoenix, in raked leaves
+S = Shapes(W, H, 416)
+_half = [(58, 22), (60.5, 25), (60, 29), (62, 33), (70, 31), (80, 25), (90, 15), (101, 12), (97, 19), (102, 22), (95, 26), (99, 31), (91, 32), (93, 38), (85, 37), (85, 43), (78, 41), (76, 47), (70, 44), (65, 47), (64, 52),
+         (72, 62), (66, 60), (67, 66), (61, 60), (58, 67)]
+BIRD = S.poly(_half + [(116 - x, y) for x, y in reversed(_half[1:-1])], 0.35, smooth=False, seed=1)
+FEATHERS = S.many([S.stroke([(58 + q * a, b), (58 + q * c, d)], [0.5, 0.9], 0.1, smooth=False, seed=3 + i % 5) for q in (-1, 1) for i, (a, b, c, d) in enumerate(
+    [(8, 34, 37, 20), (9, 37, 36, 27), (9, 40, 31, 34), (8, 43, 24, 39), (2, 52, 10, 61), (1, 54, 5, 63)])])
 
 NPC_POSITIONS = {
     # by the gate, shared
@@ -166,6 +180,7 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[(BIRD, -0.4)], ground=[("bird", ("azshara/ground/az_leaf_gold.png", 1.45, 1.1, (1.15, 1.05, 0.55)), BIRD, 3.4, 0.35, True), ("feather", ("azshara/ground/az_leaf_gold.png", 0.72, 1.1, (1.2, 0.7, 0.5)), FEATHERS, 4.2, 0.2, True)])
 
 #: the districts, where the townsfolk live (Kyle, 22 Nov 2026: "ensure ALL towns are actually populated"; names made up to
 #: fit). (key, x, y, w, h, display name)
