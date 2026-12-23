@@ -71,7 +71,7 @@ ROSTER = {
     "Smokewing, Keeper of the Bargain": ("beast_large", 57, "hb_smokewing", "black_drake", "physical", "Raking Talons",
                                          "Wing Buffet", "The Black Ordu", (66, 72), None),
     "Lecturer Morlaine Vosk": ("humanoid_caster", 58, "hb_vosk", "pl_cult_lieutenant", "shadow", "Pointer of Bone",
-                               "Graded Harshly", "Scholomance", (58, 79),
+                               "Graded Harshly", "Scholomance", (36, 112),
                                ("Practical Demonstration", "Reanimated Corpse", 3)),
     "Bellringer Aldous": ("undead_caster", 59, "hb_bellringer", "banshee", "shadow", "Bell-Rope Lash", "Toll",
                           "Stratholme", (134, 72), ("Answer the Bell", "Ghostly Citizen", 2)),

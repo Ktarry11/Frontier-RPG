@@ -160,6 +160,12 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Admiralty Yards, both wings | The slips are open to the sky with a hull hung in each, and the loft has the hulls chalked on the floor full size and then a tree. The Flagship is a whole ship over open cloud |
 | The Founders' Deep | One great cross, a founder's statue standing guard over each tomb down the nave, and the tombs at the dig's end open |
 | The Gravity Foundry, both floors | The pour runs orange down one hall, into the assembly pit, and out the other side blue. Below, a gantry over cloud, pits with things floating in them, and the warship in her slip |
+| The Lapidary | The halls are the shapes of the stones cut in them (an emerald cut, a pear, a baguette and a brilliant), with the facets lit across the floor |
+| The Rotroot Deeps | The floor goes as you go down: a stone hall, a cavern with holes in it, roots over a lake, and Xavras on the only island |
+| The Sundered Bastion, both wings | The keep's torn in half with sky in the gap, and the carpet carries on eight paces to one side. Below, half the piers stand over open air |
+| The Black Ordu, both floors | One trampled track runs through the camp and down a hole, every hoofprint going the same way. The kiln has a lava river through it, armour piled on one side and eggshell on the other |
+| Scholomance, both floors | A third bigger. A viewing room of empty chairs faces the bone pit, and the great hall's a classroom with something still at every desk. Kyle's own Scholomance stone. Its doors moved, and the Lecturer's in the south lecture room her lore says she's in |
+| Thunder Axe Fortress | The map is the axe: the gate and yard are the haft, the hall's the eye, the kennels and the moonwell are the blades |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and

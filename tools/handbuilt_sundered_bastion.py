@@ -28,22 +28,24 @@ THE SUNDERED BASTION: THE FOOTINGS (150x150, 41-43), in by the stair at the bast
     the Demolition Works ...... 4 Engineer-Commander Lysander Quell    who gave the order
                                 then the fast exit, east, out past the crack
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: the keep's been torn in half, and the halves don't line up any more. The carpet
+stops at the edge and carries on eight paces to the left. Underneath, half the piers that held it up are standing over open sky.
+
 HARD CONTRACTS (world/portal_manager.py)
   the Keep's DOOR (80,0) <-> the March (139,150); the Keep's FAST_EXIT (159,118) -> the March
   the Footings' DOOR (75,0) <-> the March (131,178); the Footings' FAST_EXIT (149,128) -> the March
 The wings are separate runs: no portal joins them.
 """
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
-from tools.handbuilt_lapidary import _path, _shape, _reach, _seal, _dress, _snap  # noqa: F401 (shared helpers)
-from tools import handbuilt_lapidary as _LP
-from tools.handbuilt_lapidary import _more_props
+import math
+
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Sundered Bastion"
 KEEP = "The Sundered Bastion: The Keep"
 FOOTINGS = "The Sundered Bastion: The Footings"
 FLOORS = (KEEP, FOOTINGS)
 REGION = "The Veyrward March"
+SLUG = {KEEP: "sundered_keep", FOOTINGS: "sundered_footings"}
 BAKED = {KEEP: "assets/tiles/sky/baked_sundered_keep", FOOTINGS: "assets/tiles/sky/baked_sundered_footings"}
 DESC = {
     KEEP: "The south bastion's keep, sealed since the bastion broke off the wall. A crack runs right through it, and the "
@@ -55,243 +57,6 @@ DESC = {
 DOOR = {KEEP: (80, 0), FOOTINGS: (75, 0)}
 FAST_EXIT = {KEEP: (159, 118), FOOTINGS: (149, 128)}
 
-#: the Sundering in the Keep: where the crack runs, baked as a drop. Walls already, apart from the Span at x 78-82
-CRACK = [(36, 63, 56, 69), (54, 65, 77, 73), (83, 64, 102, 71), (100, 61, 124, 67)]
-SPAN = (77, 58, 83, 82)
-#: the crack in the Footings, east: the cut piers and the open sky under the bastion
-OPEN_CRACK = (121, 52, 149, 112)
-
-
-def _grid(xs, ys):
-    return [(x, y) for x in xs for y in ys]
-
-
-FLOOR = {
-    KEEP: dict(
-        size=(160, 130), start=(80, 4), levels=(39, 41),
-        rooms={
-            "The Gatehouse":    ("rect", 62, 3, 98, 20, 2),
-            "The Bailey":       ("rect", 36, 30, 124, 58, 3),
-            "The Kennels":      ("rect", 6, 32, 30, 52, 2),
-            "The Stores":       ("rect", 6, 62, 32, 86, 2),
-            "The Chapel Tower": ("rect", 132, 18, 154, 40, 5),
-            "The Great Hall":   ("rect", 46, 82, 114, 104, 2),
-            "The Broken Tower": ("rect", 126, 72, 152, 100, 4),
-            "The Solar":        ("rect", 62, 112, 98, 126, 2),
-        },
-        passages=[([(80, 0), (80, 4)], 5),
-                  ([(80, 20), (80, 31)], 5),                    # the gate passage into the Bailey
-                  ([(36, 42), (30, 42)], 4),                    # west to the Kennels
-                  ([(18, 52), (18, 62)], 4),                    # the Kennels to the Stores
-                  ([(32, 80), (40, 90), (46, 90)], 4),          # the Stores to the Great Hall
-                  ([(80, 58), (80, 82)], 4),                    # the Span, over the Sundering
-                  ([(124, 36), (132, 30)], 4),                  # the Chapel Tower's stair
-                  ([(114, 88), (126, 86)], 4),                  # the Great Hall to the Broken Tower
-                  ([(138, 72), (138, 58), (124, 50)], 3),       # the Broken Tower's back way to the Bailey
-                  ([(80, 104), (80, 112)], 5),                  # up to the Solar
-                  ([(98, 118), (159, 118)], 4)],                # the fast exit
-        cells=[(10, 92, 18, 98), (116, 108, 124, 114), (140, 46, 148, 54)],
-        cell_links=[([(14, 86), (14, 92)], 2), ([(110, 104), (118, 108)], 2), ([(140, 58), (144, 54)], 2)],
-        pillars=_grid((54, 66, 94, 106), (86, 98)) + [(68, 8), (90, 8)],
-        bosses=[(80, 12, "Sergeant-at-Arms Brunn Halloway"), (19, 74, "Quartermaster Wynne Harrow"),
-                (139, 86, "Skyreaver Talvesh"), (80, 119, "Castellan Odo Brevard")],
-        heroic_bosses=[(143, 29, "Brother Anselm Croy")],
-        doors=[DOOR[KEEP], FAST_EXIT[KEEP]],
-        dressing=[("uf_shield_rack", 66, 4, 3, True), ("ab_lance_rack", 94, 4, 3, True),
-                  ("tiragarde_barrel_crate_cluster", 64, 16, 3, True), ("war_banner", 96, 16, 3, True),
-                  ("tiragarde_rubble_pile", 44, 34, 3, False), ("sm_weapon_rack", 60, 32, 3, True),
-                  ("dh_bedrolls", 92, 34, 2, False), ("dh_camp_hearth", 70, 46, 3, True),
-                  ("tiragarde_rubble_beam", 116, 54, 3, False), ("ab_knight_statue", 118, 34, 3, True),
-                  ("tiragarde_scaffold", 42, 52, 4, True), ("sm_supply_crates", 88, 52, 3, True),
-                  ("ab_war_table", 98, 36, 3, True), ("dh_bedrolls", 74, 36, 2, False),
-                  ("tiragarde_banner_pole", 62, 54, 3, True), ("dh_weapon_rack", 112, 40, 3, True),
-                  ("kennel_cage_empty", 8, 34, 3, True), ("kennel_cage_worg", 26, 34, 3, True),
-                  ("hg_kennel", 8, 48, 3, True), ("bones_2", 22, 46, 2, False),
-                  ("crate_stack", 8, 64, 3, True), ("dh_barrels", 28, 64, 3, True), ("mail_sacks", 8, 82, 2, False),
-                  ("goods_table", 26, 82, 3, True), ("sm_supply_crates", 14, 70, 3, True),
-                  ("sm_pew", 136, 22, 3, True), ("sm_altar", 143, 20, 3, True), ("sm_pew", 148, 34, 3, True),
-                  ("wm_bunks", 136, 34, 3, True),
-                  ("banquet_table", 74, 90, 3, True), ("ab_banquet_table", 84, 96, 3, True),
-                  ("uc_royal_banner", 50, 84, 3, True), ("uc_royal_banner", 110, 84, 3, True),
-                  ("dh_camp_hearth", 60, 92, 3, True),
-                  ("tiragarde_rubble_pile", 130, 76, 3, False), ("bbc_rubble", 148, 92, 3, False),
-                  ("vy_rune_pillar_broken", 146, 76, 3, True), ("na_torn_banner", 130, 96, 3, True),
-                  ("hg_war_table", 72, 114, 3, True), ("hg_throne", 80, 113, 3, True),
-                  ("tiragarde_war_table", 90, 122, 3, True), ("ab_officer_chair", 66, 122, 3, True),
-                  ("coin_chest", 94, 114, 2, True)],
-    ),
-    FOOTINGS: dict(
-        size=(150, 150), start=(75, 4), levels=(41, 43),
-        rooms={
-            "The Stair Foot":         ("rect", 60, 3, 90, 16, 2),
-            "The Sappers' Gallery":   ("rect", 14, 24, 134, 46, 2),
-            "The Cistern":            ("rect", 8, 58, 48, 100, 3),
-            "The Keystone Vault":     ("rect", 58, 62, 94, 96, 6),
-            "The Brink":              ("rect", 104, 58, 118, 104, 1),
-            "The Windward Ledge":     ("rect", 120, 74, 134, 88, 2),
-            "The Demolition Works":   ("rect", 30, 112, 124, 140, 2),
-        },
-        passages=[([(75, 0), (75, 4)], 5),
-                  ([(75, 16), (75, 25)], 5),                    # down off the stair into the gallery
-                  ([(28, 46), (28, 58)], 4),                    # the gallery to the Cistern
-                  ([(112, 46), (112, 58)], 4),                  # the gallery to the Brink
-                  ([(48, 80), (58, 80)], 4),                    # the Cistern to the Keystone Vault
-                  ([(104, 80), (94, 80)], 4),                   # the Brink to the Keystone Vault
-                  ([(76, 96), (76, 112)], 5),                   # down to the Demolition Works
-                  ([(28, 100), (36, 112)], 3),                  # the Cistern's overflow, a loop to the Works
-                  ([(112, 104), (112, 112)], 3),                # the Brink's end, down to the Works
-                  ([(118, 81), (120, 81)], 3),                  # out onto the Windward Ledge
-                  ([(124, 128), (149, 128)], 4)],               # the fast exit
-        cells=[(6, 106, 14, 112), (136, 30, 144, 38), (70, 143, 80, 148)],
-        cell_links=[([(14, 100), (10, 106)], 2), ([(134, 34), (136, 34)], 2), ([(75, 140), (75, 143)], 2)],
-        pillars=_grid(range(26, 123, 12), (28, 40)) + _grid((16, 38), (66, 90)) + _grid((44, 108), (118, 132)),
-        bosses=[(74, 35, "Chief Sapper Maudie Renn"), (28, 79, "The Cistern Keeper"),
-                (76, 79, "The Cracked Keystone"), (77, 126, "Engineer-Commander Lysander Quell")],
-        heroic_bosses=[(127, 81, "The Wind in the Crack")],
-        doors=[DOOR[FOOTINGS], FAST_EXIT[FOOTINGS]],
-        dressing=[("st_powder_kegs", 64, 6, 3, True), ("gz_shaft_winch", 86, 6, 3, True),
-                  ("gob_dynamite_crate", 18, 26, 3, True), ("st_powder_kegs", 46, 42, 3, True),
-                  ("na_tool_table", 56, 26, 3, True), ("gob_explosive_barrels", 92, 42, 3, True),
-                  ("wm_dig_scaffold", 128, 26, 3, True), ("rf_tool_rack", 104, 26, 3, True),
-                  ("cs_pump_stone", 12, 60, 3, True), ("uc_pipe_cluster", 44, 60, 3, True),
-                  ("kf_air_pump", 44, 96, 3, True),
-                  ("cracked_pillar", 62, 66, 3, True), ("cracked_pillar", 90, 66, 3, True),
-                  ("cs_wellstone_cracked", 76, 70, 4, True), ("ud_masonry_rubble", 62, 92, 3, False),
-                  ("gz_cave_in_rubble", 88, 92, 3, False),
-                  ("tiragarde_rubble_beam", 106, 62, 3, False), ("sk_sky_chain", 116, 70, 3, True),
-                  ("rf_fallen_pillar", 108, 100, 3, False), ("wm_broken_winch", 130, 76, 3, True),
-                  ("ff_command_table", 70, 116, 3, True), ("uf_blueprint_lectern", 84, 116, 3, True),
-                  ("gob_dynamite_crate", 34, 114, 3, True), ("st_powder_kegs", 34, 136, 3, True),
-                  ("na_cable_winch", 120, 114, 3, True), ("gob_explosive_barrels", 120, 136, 3, True),
-                  ("na_drafting_table", 60, 136, 3, True), ("na_gear_crate", 94, 136, 3, True),
-                  ("sn_scaffold", 46, 126, 4, True), ("na_cable_winch", 104, 128, 3, True),
-                  ("st_powder_kegs", 86, 132, 3, True), ("gz_tool_rack", 66, 128, 3, True),
-                  ("na_scaffold_tower", 22, 36, 4, True), ("gob_dynamite_crate", 122, 34, 3, True)],
-    ),
-}
-
-#: every boss in both wings (tools/build_sundered_bastion_content.py checks it)
-BOSSES = {}
-SKIPPED = []
-
-
-def _rock_rect(zone, x0, y0, x1, y1, keep=None):
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            if keep and keep[0] <= x <= keep[2] and keep[1] <= y <= keep[3]:
-                continue
-            zone.collision_layer[y][x] = "rock"
-
-
-def build_floor(name):
-    spec = FLOOR[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    if name == KEEP:                                   # the Sundering: nobody walks in it but on the Span
-        for r in CRACK:
-            _rock_rect(zone, *r, keep=SPAN)
-    for (x, y) in spec["pillars"]:
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-        for xx in (dx - 1, dx, dx + 1):
-            if 0 <= xx < W:
-                zone.collision_layer[dy][xx] = None
-    _seal(zone, spec["start"])
-    _LP.SKIPPED.clear()
-    _more_props()
-    _dress(b, spec)
-    SKIPPED.extend((name,) + s for s in _LP.SKIPPED)
-    _seal(zone, spec["start"])
-    fixed, heroic = [], []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    for (x, y, n) in spec["heroic_bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "heroic boss standing in rock", n, x, y))
-        heroic.append((x, y, n))
-    zone.heroic_boss_positions = heroic
-    for (x, y, n) in fixed + heroic:
-        BOSSES[n] = (name, x, y)
-    zone.boss_position = fixed[-1][:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((name, "unreachable", missing))
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        _k, x0, y0, x1, y1 = r[:5]
-        zone.add_subzone(rname, x0, y0, x1 - x0 + 1, y1 - y0 + 1)
-    return zone, b
-
-
-def build_all():
-    BOSSES.clear()
-    SKIPPED.clear()
-    return {f: build_floor(f)[0] for f in FLOORS}
-
-
-def build_keep_baked():
-    return build_floor(KEEP)[0], None
-
-
-def build_footings_baked():
-    return build_floor(FOOTINGS)[0], None
-
-
-def trash(name):
-    """Packs of four and five. The Keep: the garrison that held it, its hounds and hedge-priests, and the Veyr who came
-    in with the fall. The Footings: the Ascendancy's sappers still at work, what the cistern woke, the loose stone of
-    the cut piers, and the shrikes that come in through the crack."""
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    if name == KEEP:
-        BH, HC, WH = "Bastion Holdout", "Holdout Crossbowman", "Hungry War-Hound"
-        HP, TV = "Holdout Hedge-Priest", "Trapped Veyr Raider"
-        pack(39, (50, 36, BH), (56, 40, HC), (48, 46, BH), (58, 50, HC))
-        pack(39, (104, 38, BH), (110, 44, WH), (100, 50, HC), (114, 52, WH), (106, 48, BH))
-        pack(40, (12, 40, WH), (20, 40, WH), (14, 44, BH), (24, 48, WH))
-        pack(40, (58, 92, BH), (62, 90, HP), (58, 101, HC), (50, 94, HP))
-        pack(40, (130, 78, TV), (136, 76, TV), (146, 80, TV), (148, 86, TV))
-        pack(41, (98, 92, BH), (104, 90, HP), (100, 101, HC), (110, 95, BH))
-    else:
-        AS, AD, CS = "Ascendancy Sapper", "Ascendancy Demolitionist", "Cistern Seep"
-        FG, WS = "Footing Golem", "Wind Shrike"
-        pack(41, (22, 32, AS), (30, 35, AD), (20, 42, AS), (34, 37, AS))
-        pack(41, (96, 33, AS), (104, 36, AD), (108, 32, AS), (116, 36, AD), (101, 43, AS))
-        pack(42, (14, 72, CS), (22, 64, CS), (40, 72, CS), (32, 94, FG))
-        pack(42, (108, 64, WS), (113, 70, WS), (108, 96, FG), (114, 100, WS))
-        pack(42, (66, 68, FG), (86, 68, FG), (66, 90, CS), (86, 90, FG))
-        pack(43, (40, 117, AS), (50, 124, AD), (40, 133, AS), (56, 136, AD), (60, 116, AS))
-        pack(43, (100, 116, AD), (110, 124, AS), (98, 134, FG), (114, 136, AS))
-    return T
-
-
-def trash_names():
-    return {m for f in FLOORS for p in trash(f) for (_x, _y, m, _l) in p}
-
-
 EFFECTS = {
     KEEP: dict(shade={"layer": "shade_cave_vignette", "strength": 0.22},
                light={"layer": "light_crystal_cave", "strength": 0.08, "breathe": 0.2},
@@ -302,35 +67,105 @@ EFFECTS = {
                    particles={"sprites": ["p_dust_puff"], "count": 4, "size": 0.3, "fall": 2, "wind": 2,
                               "sway": 3, "spin": 0}),
 }
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
+
+
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+def _line(x0, y0, x1, y1, w=2.0):
+    """A straight line on the floor, from one point to another."""
+    far = math.hypot(x1 - x0, y1 - y0)
+    dx, dy = (y1 - y0) / far * w / 2, -(x1 - x0) / far * w / 2
+    return poly((x0 + dx, y0 + dy), (x1 + dx, y1 + dy), (x1 - dx, y1 - dy), (x0 - dx, y0 - dy))
+
+
+_GARRISON = [("dh_weapon_rack", 4), ("sm_supply_crates", 4), ("crate_stack", 4), ("dh_barrels", 4)]
+_SAP = [("st_powder_kegs", 4), ("gob_dynamite_crate", 3), ("na_tool_table", 4), ("gob_explosive_barrels", 4)]
+PLANS = {
+    KEEP: dict(
+        seed=1391, size=(160, 130), door=DOOR[KEEP], start=(80, 5), more_doors=[FAST_EXIT[KEEP]], levels=(39, 41),
+        rooms={"_under_sky": room(poly((1, 52), (24, 60), (40, 56), (58, 64), (78, 58), (98, 66), (118, 58), (136, 64), (158, 54), (158, 74), (138, 80), (116, 74), (98, 82), (76, 74), (56, 80), (38, 72), (22, 78), (1, 70)), "sky", **_quiet), "The Gatehouse": room(rect(60, 3, 100, 22, 3), "stone", edge=_GARRISON), "The Bailey": room(poly((34, 28), (126, 28), (130, 32), (130, 57), (118, 55), (98, 63), (78, 55), (58, 61), (40, 53), (30, 56), (30, 32)), "yard", edge=[]),
+               "The Kennels": room(poly((3, 28), (24, 28), (26, 32), (26, 56), (14, 53), (3, 50)), "yard", edge=[]), "The Stores": room(poly((3, 74), (20, 80), (34, 76), (36, 80), (36, 104), (3, 104)), "boards", edge=_GARRISON + [("mail_sacks", 3), ("goods_table", 4)]), "The Chapel Tower": room(poly((138, 12), (150, 12), (157, 19), (157, 37), (150, 44), (138, 44), (133, 38), (133, 18)), "stone", edge=[]),
+               "The Great Hall": room(poly((44, 80), (56, 83), (76, 77), (98, 85), (116, 77), (120, 80), (120, 106), (44, 106)), "stone", edge=[]), "The Broken Tower": room(poly((128, 82), (138, 83), (156, 77), (156, 98), (150, 105), (134, 105), (126, 98)), "stone", edge=[("tiragarde_rubble_pile", 4), ("tiragarde_rubble_beam", 4), ("bbc_rubble", 4)]), "The Solar": room(rect(54, 113, 106, 127, 3), "boards", edge=[]),
+               "_run1": room(rect(77, 4, 83, 58, 0), "carpet", **_quiet), "_run2": room(rect(69, 78, 75, 122, 0), "carpet", **_quiet), "_hall2": room(rect(56, 92, 110, 96, 0), "carpet", **_quiet),
+               "_c1": room(rect(8, 112, 19, 120, 2), "boards", **_quiet), "_c2": room(rect(126, 112, 136, 114, 0), "stone", **_quiet), "_c3": room(rect(110, 4, 121, 13, 2), "stone", **_quiet)},
+        links=[([(80, 3), (80, 0)], 7, "stone"), ([(80, 18), (80, 32)], 11, "stone"), ([(32, 42), (22, 42)], 9, "yard"), ([(14, 50), (14, 80)], 8, "span"), ([(32, 92), (48, 92)], 9, "stone"), ([(80, 54), (73, 82)], 9, "span"), ([(126, 34), (138, 30)], 9, "stone"), ([(116, 94), (130, 94)], 9, "stone"), ([(124, 52), (134, 86)], 8, "span"), ([(74, 104), (74, 116)], 11, "stone"), ([(102, 119), (159, 118)], 7, "stone"), ([(12, 100), (13, 114)], 5, "boards"), ([(131, 118), (131, 112)], 5, "stone"), ([(96, 10), (114, 9)], 5, "stone")],
+        solid_floors=("sky",), glows=[("sky", (160, 195, 255), 2.4, .22)],
+        floors={"sky": (SK + "sk_cloud_shadow", .88), "stone": ("deadwind/ground/dw_forsaken_path", 1.30), "yard": (CG + "garrison_yard", .72), "boards": (CG + "library_wood", .78), "carpet": ("frontier_town/interiors/floor_carpet_red", .74), "span": (CG + "platform_planks", .78)}, walls={"wall": (CG + "wall_ivory_brick", .46)}, cfg=dict(ao=0.40, lip_col=(0.72, 0.66, 0.56), deep_dark=0.40, foam_col=(180, 190, 215)),
+        bosses=[(80, 12, "Sergeant-at-Arms Brunn Halloway"), (20, 92, "Quartermaster Wynne Harrow"), (142, 92, "Skyreaver Talvesh"), (80, 120, "Castellan Odo Brevard")], heroic_bosses=[(145, 30, "Brother Anselm Croy")], final="Castellan Odo Brevard", chests=[(13, 116), (131, 113), (116, 8)],
+        dressing=[("ab_lance_rack", 68, 7, 5, "core"), ("uf_shield_rack", 92, 7, 5, "core"), ("tiragarde_scaffold", 40, 36, 7, "core"), ("dh_camp_hearth", 58, 44, 6, "core"), ("dh_camp_hearth", 104, 44, 6, "core"), *_rows("ab_knight_statue", 7, (70, 90), (36, 50)), ("sm_weapon_rack", 52, 34, 4, "core"), ("ab_war_table", 112, 36, 5, "core"), ("dh_training_dummy", 46, 50, 5, "core"), ("dh_training_dummy", 118, 48, 5, "core"), *_rows("hg_kennel", 5, (7, 19), (33,)), ("kennel_cage_worg", 7, 45, 4, "core"), ("kennel_cage_worg", 20, 48, 4, "core"),
+                  ("sm_altar", 145, 19, 6, "core"), *_rows("wm_bunks", 5, (138, 152), (27, 35)), ("sm_saint_statue", 138, 18, 6, "core"), *_rows("ab_banquet_table", 6, (60, 88, 102), (90, 101)), ("uc_royal_banner", 48, 88, 6, "core"), ("uc_royal_banner", 116, 88, 6, "core"), ("vy_talon_arch", 141, 85, 7, "core"), ("vy_rune_pillar_broken", 150, 96, 6, "core"), ("na_torn_banner", 131, 100, 5, "core"), ("hg_throne", 80, 116, 6, "core"), ("hg_war_table", 64, 119, 5, "core"), ("sm_bookshelf", 96, 116, 6, "core"), ("sm_candelabra", 72, 116, 5, "core"), ("sm_candelabra", 88, 116, 5, "core"),
+                  *[(n, x, y, h, "wall") for n, x, y, h in (("tiragarde_rubble_pile", 48, 70, 4), ("ab_knight_statue", 108, 72, 6), ("sm_pew", 64, 72, 4), ("dw_floating_rock", 148, 66, 5), ("cs_floating_chunk", 30, 70, 6), ("cs_floating_chunk", 92, 74, 5))]]),
+    FOOTINGS: dict(
+        seed=1411, size=(150, 150), door=DOOR[FOOTINGS], start=(75, 5), more_doors=[FAST_EXIT[FOOTINGS]], levels=(41, 43),
+        rooms={"_under_sky": room(poly((104, 44), (148, 40), (148, 118), (122, 112), (108, 104), (112, 90), (104, 76), (110, 60)), "sky", **_quiet), "The Stair Foot": room(rect(58, 3, 92, 19, 3), "flags", edge=_SAP), "The Sappers' Gallery": room(rect(8, 23, 138, 49, 3), "earth", edge=[]), "The Cistern": room(rect(5, 57, 51, 103, 5), "wet", edge=[]), "The Keystone Vault": room(poly((68, 58), (86, 58), (100, 70), (100, 90), (86, 102), (68, 102), (56, 90), (56, 70)), "stone", edge=[]),
+               "The Brink": room(poly((106, 54), (118, 54), (116, 66), (120, 78), (116, 90), (118, 108), (106, 108), (104, 90), (106, 78), (104, 66)), "stone", edge=[]), "The Windward Ledge": room(lobes((134, 80, 11, 9)), "stone", edge=[]), "The Demolition Works": room(rect(22, 112, 132, 144, 4), "earth", edge=_SAP), "_cist": room(rect(15, 67, 41, 93, 3), "water", **_quiet), "_cw": room(rect(24, 63, 31, 97, 0), "wet", **_quiet), "_cc": room(rect(20, 74, 36, 86, 2), "wet", **_quiet), "_key": room(lobes((78, 80, 10, 8)), "rift", **_quiet),
+               "_c1": room(rect(3, 112, 12, 120, 1), "wet", **_quiet), "_c2": room(rect(139, 28, 147, 35, 0), "earth", **_quiet), "_c3": room(rect(136, 134, 146, 143, 1), "earth", **_quiet)},
+        links=[([(75, 3), (75, 0)], 7, "flags"), ([(75, 16), (75, 27)], 11, "flags"), ([(28, 45), (28, 62)], 10, "wet"), ([(111, 45), (111, 58)], 9, "stone"), ([(48, 80), (60, 80)], 9, "stone"), ([(108, 80), (96, 80)], 9, "stone"), ([(77, 98), (77, 116)], 11, "stone"), ([(30, 100), (34, 116)], 8, "wet"), ([(111, 104), (111, 116)], 9, "stone"), ([(116, 80), (128, 80)], 7, "span"), ([(128, 128), (149, 128)], 7, "earth"), ([(8, 98), (7, 116)], 5, "wet"), ([(134, 32), (142, 32)], 5, "earth"), ([(128, 138), (140, 138)], 5, "earth")],
+        solid_floors=("sky", "water", "rift"), glows=[("sky", (160, 195, 255), 3.0, .26), ("rift", (120, 160, 255), 4.0, .42), ("water", (90, 170, 200), 2.0, .18)],
+        floors={"sky": (SK + "sk_cloud_shadow", .88), "flags": (CG + "cellar_flags", .82), "earth": ("deadwind/ground/dw_gorge_floor", 1.15), "wet": (CG + "wet_stone", .80), "stone": (CG + "vault_floor", .80), "water": (CG + "wellstone_dim", .56), "rift": (SK + "ae_gravity_well", 1.2), "span": (CG + "platform_planks", .78)}, walls={"wall": (CG + "wall_cellar", .56)}, cfg=dict(ao=0.42, lip_col=(0.66, 0.62, 0.56), deep_dark=0.40, foam_col=(180, 200, 225)),
+        bosses=[(75, 37, "Chief Sapper Maudie Renn"), (28, 80, "The Cistern Keeper"), (78, 94, "The Cracked Keystone"), (77, 130, "Engineer-Commander Lysander Quell")], heroic_bosses=[(135, 80, "The Wind in the Crack")], final="Engineer-Commander Lysander Quell", chests=[(7, 116), (143, 31), (141, 138)],
+        dressing=[*_rows("kh_quarry_blocks", 7, (20, 36, 52, 98, 114, 130), (31, 45)), *_rows("kh_quarry_blocks", 7, (40, 60, 94, 114), (120, 138)), ("na_scaffold_tower", 28, 38, 7, "core"), ("wm_dig_scaffold", 122, 38, 7, "core"), ("st_powder_kegs", 66, 45, 4, "core"), ("gob_explosive_barrels", 86, 45, 4, "core"), ("na_cable_winch", 106, 38, 5, "core"), ("cs_pump_stone", 11, 63, 6, "core"), ("uc_pipe_cluster", 44, 63, 6, "core"), ("kf_air_pump", 44, 97, 5, "core"), ("cs_valve_wheel", 11, 97, 4, "core"),
+                  ("cs_wellstone_cracked", 78, 81, 13, "wall"), *_ring("cs_chain_anchor", 7, 78, 80, 18, 16, (45, 135, 225, 315)), *_ring("cracked_pillar", 6, 78, 80, 17, 17, (0, 180)), *[(n, x, y, h, "wall") for n, x, y, h in (("kh_quarry_blocks", 128, 58, 7), ("kh_quarry_blocks", 140, 66, 9), ("kh_quarry_blocks", 128, 100, 9), ("kh_quarry_blocks", 142, 106, 9), ("cs_floating_chunk", 140, 52, 6), ("dw_floating_rock", 134, 94, 5))], ("wm_broken_winch", 138, 76, 5, "core"), ("rf_fallen_pillar", 111, 98, 4, "core"), ("ff_command_table", 77, 120, 5, "core"), ("uf_blueprint_lectern", 86, 119, 5, "core"), ("na_drafting_table", 68, 119, 5, "core"), ("sn_scaffold", 50, 130, 7, "core"), ("sn_scaffold", 104, 130, 7, "core")]),
+}
+PACKS = {
+    KEEP: [
+            (39, [(47, 39, "Bastion Holdout"), (49, 41, "Holdout Crossbowman"), (46, 43, "Bastion Holdout"), (50, 45, "Holdout Crossbowman")]),
+            (39, [(113, 38, "Bastion Holdout"), (115, 41, "Hungry War-Hound"), (111, 44, "Holdout Crossbowman"), (117, 45, "Hungry War-Hound"), (114, 43, "Bastion Holdout")]),
+            (40, [(12, 41, "Hungry War-Hound"), (15, 41, "Hungry War-Hound"), (12, 42, "Bastion Holdout"), (17, 44, "Hungry War-Hound")]),
+            (40, [(54, 94, "Bastion Holdout"), (56, 93, "Holdout Hedge-Priest"), (54, 98, "Holdout Crossbowman"), (51, 95, "Holdout Hedge-Priest")]),
+            (40, [(130, 95, "Trapped Veyr Raider"), (132, 94, "Trapped Veyr Raider"), (137, 96, "Trapped Veyr Raider"), (138, 99, "Trapped Veyr Raider")]),
+            (41, [(102, 94, "Bastion Holdout"), (104, 93, "Holdout Hedge-Priest"), (103, 98, "Holdout Crossbowman"), (107, 95, "Bastion Holdout")]),
+    ],
+    FOOTINGS: [
+            (41, [(38, 36, "Ascendancy Sapper"), (42, 37, "Ascendancy Demolitionist"), (37, 40, "Ascendancy Sapper"), (43, 38, "Ascendancy Sapper")]),
+            (41, [(100, 36, "Ascendancy Sapper"), (104, 37, "Ascendancy Demolitionist"), (105, 35, "Ascendancy Sapper"), (109, 37, "Ascendancy Demolitionist"), (102, 40, "Ascendancy Sapper")]),
+            (42, [(22, 62, "Cistern Seep"), (26, 59, "Cistern Seep"), (34, 62, "Cistern Seep"), (30, 72, "Footing Golem")]),
+            (42, [(109, 51, "Wind Shrike"), (113, 57, "Wind Shrike"), (109, 80, "Footing Golem"), (114, 84, "Wind Shrike")]),
+            (42, [(62, 73, "Footing Golem"), (70, 73, "Footing Golem"), (62, 83, "Cistern Seep"), (70, 83, "Footing Golem")]),
+            (43, [(40, 126, "Ascendancy Sapper"), (44, 129, "Ascendancy Demolitionist"), (40, 134, "Ascendancy Sapper"), (47, 135, "Ascendancy Demolitionist"), (49, 126, "Ascendancy Sapper")]),
+            (43, [(110, 125, "Ascendancy Demolitionist"), (114, 128, "Ascendancy Sapper"), (109, 133, "Footing Golem"), (116, 134, "Ascendancy Sapper")]),
+    ],
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED[_n], desc=DESC[_n], effects=EFFECTS[_n], packs=PACKS[_n])
+KIT = CaveKit("sundered_bastion", PLANS)
+SKIPPED = KIT.E.SKIPPED
+FLOOR = PLANS
+BOSSES = {}
+
+def build_floor(name):
+    zone, b = KIT.build(name)
+    BOSSES.update({n: (name, x, y) for (x, y, n) in zone.boss_positions + zone.heroic_boss_positions})
+    return zone, b
+
+
+def build_all():
+    SKIPPED.clear()
+    return {f: build_floor(f)[0] for f in FLOORS}
 
 
 def generate_floor(name):
-    zone, _b = build_floor(name)
-    from world.dungeon_packs import attach_packs
-    spec = FLOOR[name]
-    avoid = list(spec["doors"]) + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in trash(name)], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS[name].items():
-        setattr(zone, k, dict(v))
-    return zone
+    return KIT.generate(name)
 
 
-def generate():
-    return {f: generate_floor(f) for f in FLOORS}
+def trash(name):
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
+
+
+def trash_names():
+    return {m for f in FLOORS for p in trash(f) for (_x, _y, m, _l) in p}
 
 
 if __name__ == "__main__":
-    zs = build_all()
-    for f, z in zs.items():
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(f, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions),
-              "| heroic", len(z.heroic_boss_positions))
-    print("skipped", SKIPPED)
-    for f, z in zs.items():
-        bad = [(x, y, m) for p in trash(f) for (x, y, m, _l) in p if not z.is_walkable(x, y)]
-        print(f, "packs in rock:", bad)
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])

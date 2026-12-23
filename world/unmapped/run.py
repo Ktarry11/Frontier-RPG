@@ -407,11 +407,15 @@ class Run:
         ax, ay = _open_near(tm, ax, ay)
         members = [(ax, ay, boss, level)]
         # CURSE OF ECHOES: the last boss stands beside this one at half health
-        if "echoes" in self.curses and self.prev_boss and self.prev_boss != boss and tm.is_walkable(ax - 1, ay):
-            members.append((ax - 1, ay, self.prev_boss, level))
+        # (on whichever tile beside the boss is open: with a wall or a prop on the one tile it used to try, the curse did nothing)
+        beside = [(ax + dx, ay + dy) for dx, dy in ((-1, 0), (1, 0), (0, 1), (0, -1), (-1, 1), (1, 1), (-1, -1), (1, -1),
+                                                    (-2, 0), (2, 0), (0, 2), (0, -2)) if tm.is_walkable(ax + dx, ay + dy)]
+        if "echoes" in self.curses and self.prev_boss and self.prev_boss != boss and beside:
+            members.append((*beside.pop(0), self.prev_boss, level))
         # CURSE OF THE UNWELCOME GUEST: an elite from the pulls joins the boss
-        if "unwelcome_guest" in self.curses and tm.is_walkable(ax + 1, ay):
-            members.append((ax + 1, ay, rng.choices(names, weights=weights, k=1)[0], level))
+        if "unwelcome_guest" in self.curses and beside:
+            east = (ax + 1, ay) if (ax + 1, ay) in beside else beside[0]
+            members.append((*east, rng.choices(names, weights=weights, k=1)[0], level))
         bp = SpawnPoint(ax, ay, boss, True, level, members)
         self.warp, self.nemesis = door.get("warp"), bool(door.get("nemesis"))
         bp.unmapped = {"power": power, "elite": 0, "echo": self.prev_boss if "echoes" in self.curses else None,

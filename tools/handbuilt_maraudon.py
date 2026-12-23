@@ -60,7 +60,7 @@ import glob
 import math
 import os
 
-from tools import handbuilt_lapidary as _LP
+from tools import dungeon_helpers as _LP
 from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 MOUTH = "Maraudon"

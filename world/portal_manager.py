@@ -1888,7 +1888,7 @@ class PortalManager:
                 (3, 84): ("The Bulwark", 97, 40),
                 (96, 3): ("Western Plaguelands North", 96, 133),
                 (150, 53): ("The Writhing Deep", 66, 119),           # the zone's cave (tools/handbuilt_plaguelands_caves.py)
-                (156, 128): ("Scholomance", 60, 97),                # down under Caer Darrow
+                (156, 128): ("Scholomance", 78, 122),                # down under Caer Darrow
             },
             "Western Plaguelands North": {
                 (96, 137): ("Western Plaguelands South", 96, 7),
@@ -1908,12 +1908,12 @@ class PortalManager:
             # a ONE-WAY fast exit past its last boss (Kyle: "ensure these end of dungeon portals are ONE WAY"): no
             # tile outside leads back onto it. Stratholme's living side is one floor: you walk back out the gate.
             "Scholomance": {
-                (60, 97): ("Western Plaguelands South", 156, 133),  # up onto Caer Darrow
-                (100, 8): ("Scholomance: Lower Halls", 60, 8),      # the Laboratory's stair down
+                (78, 127): ("Western Plaguelands South", 156, 133),  # up onto Caer Darrow
+                (130, 9): ("Scholomance: Lower Halls", 78, 10),      # the Laboratory's stair down
             },
             "Scholomance: Lower Halls": {
-                (60, 4): ("Scholomance", 100, 12),                  # back up to the Laboratory
-                (60, 97): ("Western Plaguelands South", 156, 133),  # past Gandling, one way out
+                (78, 4): ("Scholomance", 130, 14),                  # back up to the Laboratory
+                (78, 127): ("Western Plaguelands South", 156, 133),  # past Gandling, one way out
             },
             "Stratholme": {(30, 149): ("Eastern Plaguelands West", 40, 10)},
             "Stratholme: Service Entrance": {
