@@ -668,6 +668,20 @@ class GameStateManager:
         gc.collect()
         gc.freeze()
 
+    def _auctioneer_here(self):
+        """Is there an auctioneer on this map? Worked out once a map: the auction house's book is filled a few
+        milliseconds a frame while you're on one (world/market/market.py warm)."""
+        try:
+            zone = getattr(getattr(self._live_zone_manager(), "current_zone", None), "name", None)
+            if zone != getattr(self, "_auction_zone", (None, False))[0]:
+                from world.travel_manager import services_for_npc
+                from world.ambient_npc_manager import get_ambient_npc_manager
+                here = any("auction" in services_for_npc(n) for n in get_ambient_npc_manager().get_npcs_in_zone(zone))
+                self._auction_zone = (zone, here)
+            return getattr(self, "_auction_zone", (None, False))[1]
+        except Exception:                                       # noqa: BLE001
+            return False
+
     def update(self, dt):
         """Delegate update to current state."""
         if self.current_state == GameState.OVERWORLD and getattr(self, "player", None) is not None:
@@ -686,7 +700,7 @@ class GameStateManager:
                 party = self.get_party()
                 if party is not None:
                     from world.market.market import market_of
-                    market_of(party).on_play_seconds(dt)
+                    market_of(party).on_play_seconds(dt, near=self._auctioneer_here())
             except Exception as exc:
                 print(f"market clock: {exc}")
             # THE SPEED RUN CLOCK runs on the same play time (world/speedruns.py)

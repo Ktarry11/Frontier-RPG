@@ -57,15 +57,10 @@ How this file works:
 
 ## 6. Found by the full QA sweep (21 Dec 2026: all 344 tools, one at a time)
 305 passed, 36 failed and 3 ran out of memory. What was fixed is on `docs/backlog_fixed.md`. Still open:
-- **Sun Cleric Valkyrie's kit is weak at 20 to 60.** Its hidden damage aura sits at the top of the allowed range and it's
-  still 18% low at 40. It needs a look by hand. Runemaster's Glyphic and Riftblade lean on it at 40 too.
-- **Tideweaver's Wellspring** puts out 20 to 40% more healing than other healers on a single target (`sim_heal_parity`).
 - **Silverpine: 69% of quests come from town**, one point under the floor (`qa_quest_hubs`).
 - **The "????" faction has no cloth piece for a spirit tank** (`qa_unnamed_faction`). Its seller isn't in the game yet.
 - **The Tideweaver healer gives its party no mana**, unlike every other healing class (`qa_long_party_buffs`). Kyle's
   call: Tidebond gives health per turn, on purpose.
-- **Opening the auction house for the first time takes about 7 seconds** on the test machine, and co-op calls a friend
-  lost after 10 silent ones. Worth starting the market on a loading screen.
 - **About 390 sets of low-level items still share stats under different names**, nearly all under item level 23, where
   there's little room to differ. From item level 23 up there are none (`tools/vary_clones.py`, in the push gate).
 

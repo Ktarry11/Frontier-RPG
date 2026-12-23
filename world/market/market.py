@@ -22,6 +22,7 @@ docs/auction_house_design.md is the plan and explains every number here. The sho
 Nothing here touches the screen. The party owns one Market (party.market) and one Mailbox (party.mail); everything
 the market pays out or hands back goes through the mail, the way WoW does it.
 """
+import itertools
 import json
 import math
 import random
@@ -400,6 +401,7 @@ class Market:
         #: market hours owed but not worked yet, and the job working them a few milliseconds a frame (pump)
         self.pending = 0.0
         self._job = None
+        self._filling = None           # the job filling the book the first time (warm)
 
     # ------------------------------------------------------------ keys and values
     def good_of(self, a):
@@ -632,6 +634,7 @@ class Market:
         return "material"
 
     _POOLS = None
+    _CUM = {}
 
     def _pools(self):
         if Market._POOLS is None:
@@ -645,6 +648,10 @@ class Market:
                     what = "epic"
                 band = min(11, max(0, (int(e.level or 1) - 1) // 5))
                 pools.setdefault(what, {}).setdefault(band, []).append(e)
+            # and each band's running weights, so a pick is one lookup and not a list as long as the band
+            for what, bands in pools.items():
+                for band, es in bands.items():
+                    Market._CUM[(what, band)] = list(itertools.accumulate(max(0.01, e.weight or 0.1) for e in es))
             Market._POOLS = pools
         return Market._POOLS
 
@@ -660,7 +667,7 @@ class Market:
             return self.rng.choices(es, weights=w, k=1)[0]
         band = self.rng.choice(list(bands))           # a wide spread of levels, every band as likely
         es = bands[band]
-        return self.rng.choices(es, weights=[max(0.01, e.weight or 0.1) for e in es], k=1)[0]
+        return self.rng.choices(es, cum_weights=Market._CUM[(what, band)], k=1)[0]
 
     def spawn_npc_listing(self, market, posted_at=None, duration=None):
         rng = self.rng
@@ -835,20 +842,41 @@ class Market:
         return None
 
     def ensure_started(self):
+        while not self.started:
+            self.warm(budget=3600.0)
+
+    def warm(self, budget=0.004):
+        """Fill the book for the first time, for at most `budget` seconds. True once it's full. A map with an auctioneer
+        on it calls this every frame (on_play_seconds), so by the time you've walked over, the book's there."""
         if self.started:
-            return
-        self.started = True
+            return True
+        import time as _t
+        start = _t.perf_counter()
+        if self._filling is None:
+            self._filling = self._fill()
+        try:
+            while _t.perf_counter() - start < budget:
+                next(self._filling)
+        except StopIteration:
+            self._filling = None
+        return self.started
+
+    def _fill(self):
+        while not C.warm():
+            yield
         for market, conf in MARKETS.items():
             for _ in range(conf["target"]):
+                yield
                 dur = self.rng.choice(DURATIONS)
                 self.spawn_npc_listing(market, posted_at=self.clock - self.rng.uniform(0, dur * 0.95),
                                        duration=dur)
             for _ in range(COLLECTION_TARGET[market]):
+                yield
                 self._list_collectable(market, force=True)
+        self.started = True
         # thousands of new listings: freeze them out of the garbage collector's full passes (core/game_state
         # _settle_memory), or the next one stalls on them
         import gc
-        gc.collect()
         gc.freeze()
 
     # ------------------------------------------------------------ the clock
@@ -929,8 +957,8 @@ class Market:
             import logging
             logging.getLogger(__name__).warning("town deed: %s", e)
 
-    def on_play_seconds(self, seconds):
-        """Overworld time. Whole market hours are worked as they accrue."""
+    def on_play_seconds(self, seconds, near=False):
+        """Overworld time. Whole market hours are worked as they accrue. `near`: there's an auctioneer on this map."""
         self.play_seconds += max(0.0, seconds)
         if self.started:
             self._trickle()
@@ -940,6 +968,8 @@ class Market:
             self.advance(n, now=False)
         if self.started:
             self.pump()
+        elif near:
+            self.warm()
         return n
 
     def on_event(self, kind):
@@ -1663,7 +1693,8 @@ class Market:
         books = {}
         for m, b in self.books.items():
             rows = []
-            for a in b.values():
+            # a book that's only half filled isn't a book: it's filled again from the start after the load
+            for a in (b.values() if self.started else ()):
                 if "good" in (a.src or {}) and a.src["good"] is None:
                     continue
                 rows.append(a.to_row())
