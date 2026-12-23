@@ -22,9 +22,15 @@ BUILT LIKE A SKY MAP (world/underwater_effects, the coral's look): the table sta
 HARD CONTRACTS (world/portal_manager.py)
   portal   (60,88) <-> The Coral Gardens: arrive (60,82) here, (84,50) there
   NPC ids  td_* (tools/build_sea_tidelight_people.py) and the townsfolk (tools/townsfolk/tidelight.py)
+
+THE SHELL (redrawn 23 Dec 2026). What you'd tell a friend: the town's in a scallop shell. It's lying open side up on the sea floor, a hundred paces across, with the gate at the
+hinge and the ribs going up from it like a fan, and at the turn of the tide the whole thing hums.
 """
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, dress_module
 from tools import ashenvale_engine as E
 from tools.handbuilt_worldtree_lenswatch import _poly, _seg_dist, _wob
 from world import underwater_effects as UW
@@ -64,12 +70,20 @@ def land_field(gx, gy):
     return out
 
 
+S = Shapes(W, H, 591)
+_rim = [(180 + 9 + k * 162 / 10) for k in range(11)]
+_edge = lambda a, k=1.0: (60 + 57 * k * math.cos(math.radians(a)), 56 + 54 * k * math.sin(math.radians(a)))          # noqa: E731
+LAND = S.many([S.ell(60, 47, 52, 40, 0, 0.4, seed=1), S.poly([(8, 44), (112, 44), (110, 78), (92, 85), (70, 88), (50, 88), (28, 80), (10, 66)], 0.8, smooth=True, seed=2), S.rect(54, 80, 66, 95)] +
+              [S.ell(*_edge(a, 0.86), 10.5, 9.5, 0, 0.3, seed=3 + i % 6) for i, a in enumerate(_rim)])
+RIBS = S.many([S.stroke([(60 + 6 * math.cos(math.radians(a)), 80 + 5 * math.sin(math.radians(a))), _edge(a, 0.55), _edge(a, 0.93)], [0.8, 1.7, 2.6], 0.2, smooth=False, seed=4 + i % 5) for i, a in enumerate(_rim)]) & LAND.grow(-1.0)
+
+
 def sea(gx, gy):
     """The drop: the blue round the table and down its holes. Extent > 0 is a fall into the deep."""
     gx = np.asarray(gx, float)
     gy = np.asarray(gy, float)
     edge = np.maximum.reduce([-1.0 - gx, gx - (W - 1.0), 2.0 - gy, gy - (H - 2.0)])
-    return np.maximum(land_field(gx, gy), edge * 3.0)
+    return np.maximum(-LAND(gx, gy), edge * 3.0)
 
 
 ISLETS = []
@@ -163,6 +177,10 @@ def open_the_drop(L):
         z.set_tile(int(x), int(y), "cliff", "collision")
     # the open blue, for fishing: you cast off a ledge into it (world/gathering_manager.is_water)
     z.sea_drop = {(int(x), int(y)) for y, x in zip(*np.nonzero(drop_mask(L)))}
+
+
+SPEC.rock = SPEC.chasm = None
+dress_module(globals(), SPEC, sunk=[(RIBS, -1.1)], ground=[("rib", ("azshara/ground/az_wet_marble.png", 1.12, 0.6), RIBS, 3.6, 0.5)])
 
 
 def build_layout():
