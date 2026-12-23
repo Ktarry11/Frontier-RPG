@@ -26,10 +26,16 @@ HARD CONTRACTS (world/portal_manager.py)
   portal   (70,2)    <-> The East Steppes (110,168): arrive (70,5) coming in, (110,165) going out
   portal   (70,108)  <-> The West Steppes, when that map goes in
   NPC ids  fc_*, ct_flame_crest, pt_fc_*, written by tools/build_flame_crest.py from NPC_POSITIONS
+
+THE FLAME (redrawn 23 Dec 2026). What you'd tell a friend: it's the bit the fire didn't take. It came over this ridge from both sides at once and went
+round, and what it left is the shape of a flame, tongues and all, green in the middle and black to the edge. The edge is still warm. The blood elves
+think it's a sign. The orcs think it's a good place for a fort.
 """
+import math
 import sys
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "flame_crest"
 NAME = "Flame Crest"
@@ -77,10 +83,17 @@ PAVED_PATCHES = [(72, 52, 13, 8), (40, 26, 12, 7), (104, 28, 8, 5)]
 CLEARINGS = [(70, 12, 12, 14), (72, 52, 28, 20), (38, 28, 22, 14), (104, 28, 18, 13), (40, 84, 24, 18),
              (106, 84, 20, 14), (70, 96, 12, 14)]
 GAPS = [(70, 4, 5, 5), (70, 104, 5, 5)]
-ROCKS = [(96, 52, 5, 4), (50, 62, 4, 4)]       # rock knuckles left standing on the ridge
+ROCKS = []
 CLEARING_GRASS = True
 EXTRA_PATCHES = {"satyr": [(40, 84, 14, 9, 1.2)], "burned": [(72, 52, 6, 4, 0.6), (110, 90, 8, 5, 0.8)],
                  "bell": [(30, 70, 8, 5, 0.6)]}
+
+# ---- what the fire left
+S = Shapes(W, H, 406)
+LAND = S.poly([(58, 114), (54, 106), (34, 103), (17, 97), (8, 84), (12, 70), (24, 60), (36, 52), (28, 44), (13, 36), (8, 24), (12, 12), (22, 3), (28, 9), (40, 9), (52, 12), (57, 6), (64, -6), (76, -6), (82, 5),
+               (87, 15), (98, 14), (108, 8), (120, 1), (127, 14), (127, 28), (118, 40), (104, 47), (108, 57), (122, 64), (132, 78), (128, 93), (112, 102), (90, 104), (84, 114)], 0.9, smooth=True, seed=1)
+BURNED = LAND.grow(3) - LAND.grow(-5.5)
+EMBER = LAND.grow(0.8) - LAND.grow(-1.6)
 
 NPC_POSITIONS = {
     # ---- the War Hall
@@ -165,3 +178,6 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[], rock_h=2.8,
+         ground=[("burned", ("ashenvale/materials/av_ember_ash.png", 0.85), BURNED, 2.2, 2.6), ("ember", ("searing_gorge/materials/sg_molten.png", 1.5, 1.1, (1.1, 0.85, 0.7)), EMBER, 2.0, 2.4)],
+         glows=[(EMBER, (255, 110, 40), 5.0, 0.30)])
