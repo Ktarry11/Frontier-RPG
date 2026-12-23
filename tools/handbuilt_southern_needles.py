@@ -76,7 +76,7 @@ PORTALS = {(110, 4): "The Aspen Wilderness",
            #: Freewind a thing you walk past.
            (168, 88): "Freewind Post",
            #: THE SOAK. A hole at the foot of Broadback where a wash runs in and stops. See
-           #: tools/handbuilt_drowning_floor.py - the cave is what the flood built under the mesa.
+           #: tools/handbuilt_deep_caves.py - the cave is what the flood built under the mesa.
            (104, 112): "The Drowning Floor"}
 ARRIVALS = [(110, 10), (164, 90), (104, 115)]
 START = (110, 11)

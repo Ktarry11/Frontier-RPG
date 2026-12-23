@@ -127,9 +127,9 @@ POOLS = {
 
 
 def main():
-    import tools.handbuilt_undercrust as U
+    import tools.handbuilt_deep_caves as U
 
-    declared = set(U.TRASH) | set(U.BOSSES)
+    declared = U.roster(U.CRUST)
     unknown, unused = declared - set(ROSTER), set(ROSTER) - declared
     if unknown or unused:
         print("FAILED: the zone module and this file disagree about the roster")

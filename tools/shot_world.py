@@ -10,7 +10,7 @@ walls, floor, and props."
 
 There was no way to do that. tools/zone_dressed_preview.py only knows the
 handbuilt modules listed in its ZONES dict and paints its own composite;
-tools/dungeon_preview.py draws a schematic of three specific caves. Neither
+tools/cave_kit.py look draws one cave from its plan. Neither
 shows Arathi, and neither shows what the PLAYER sees - they draw the whole map
 from above at their own scale, which is the view that made Arathi's dungeons
 measure fine and play wrong.

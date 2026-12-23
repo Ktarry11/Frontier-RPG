@@ -5811,14 +5811,14 @@ def _build_all_zones():
     from tools.handbuilt_central_barrens import generate_central_barrens as generate_central_barrens_handbuilt
     from tools.handbuilt_southern_barrens import generate_southern_barrens as generate_southern_barrens_handbuilt
     from tools.handbuilt_northern_barrens import generate_northern_barrens as generate_northern_barrens_handbuilt
-    from tools.handbuilt_boulder_lode import generate_boulder_lode_mine as generate_boulder_lode_mine_handbuilt
     from tools.handbuilt_serenas_hollow import generate_serenas_hollow as generate_serenas_hollow_handbuilt
     from tools.handbuilt_crossroads import generate_crossroads as generate_crossroads_handbuilt
     from tools.handbuilt_camp_taurajo import generate_camp_taurajo as generate_camp_taurajo_handbuilt
     from tools.handbuilt_ratchet import generate_ratchet as generate_ratchet_handbuilt
-    from tools import handbuilt_vot_caves as vot_caves
-    from tools import handbuilt_durotar_caves as dcaves
-    from tools import handbuilt_echo_caves as ecaves
+    from tools import handbuilt_durotar_caves as dcaves      # the Sunken Grotto of the Deep
+    from tools import handbuilt_first_caves as first_caves   # Durotar's, Deathknell's and the Echo Isles' caves
+    from tools import handbuilt_last_caves as last_caves
+    from tools import handbuilt_deep_caves as deep_caves     # the thirteen from the Barrows to the Frostward Descent
     from tools import handbuilt_razor_hill as dcaves_razor
     from tools import handbuilt_orgrimmar as dorg
     from tools import handbuilt_zeppelin_tower as dzep
@@ -5976,29 +5976,22 @@ def _build_all_zones():
     from tools import handbuilt_cinderwharf as dcw
     from tools import handbuilt_khaz_varun as dkv
     from tools import handbuilt_emberdeep as ded
-    from tools import handbuilt_frostward_descent as dfwd
     from tools import handbuilt_underdark as dud
     from tools import handbuilt_kaels_bastion as dkb
-    from tools import handbuilt_hollow_geode as dhg
     from tools import handbuilt_deep_bloom as ddb
     from tools import handbuilt_azurelode as dazl
     from tools import handbuilt_durnholde as ddur
     from tools import handbuilt_dun_garok as dgar
     from tools import handbuilt_shadowpine_altar as dsa
     from tools import handbuilt_aspen_wilderness as dasp
-    from tools import handbuilt_weeping_ice as dwi
     from tools import handbuilt_southern_needles as dsn
-    from tools import handbuilt_drowning_floor as ddf
     from tools import handbuilt_rocky_pass as drp
     from tools import handbuilt_shimmering_flats as dsf
-    from tools import handbuilt_undercrust as ducr   # NOT duc - that is handbuilt_undercity
     from tools import handbuilt_saltwheel as dswl
     from tools import handbuilt_northern_tanaris as dnt
     from tools import handbuilt_steamwheedle_port as dstw
     from tools import handbuilt_fourth_peg as dfpeg
-    from tools import handbuilt_drownbell as ddrow   # NOT ddb - that is handbuilt_deep_bloom
     from tools import handbuilt_abyssal_sands as dabs
-    from tools import handbuilt_dry_deep as dunder   # NOT ddry - that is handbuilt_drywhisker_deeps
     from tools import handbuilt_black_strand as dstrand
     from tools import handbuilt_royal_hive as droyal
     from tools import handbuilt_jaedenar as djae
@@ -6033,7 +6026,6 @@ def _build_all_zones():
     from tools.handbuilt_western_tirisfal import generate_western_tirisfal as generate_western_tirisfal_handbuilt
     from tools.handbuilt_eastern_tirisfal import generate_eastern_tirisfal as generate_eastern_tirisfal_handbuilt
     from tools.handbuilt_brill import generate_brill as generate_brill_handbuilt
-    from tools import handbuilt_deathknell_caves as ddkc
     from tools import handbuilt_scourge_cave as hscourge
     from tools.handbuilt_dungeons import (
         generate_sunken_grotto_of_the_deep,
@@ -6283,10 +6275,10 @@ def _build_all_zones():
         "The Emberdeep": ded.generate_emberdeep(),                   # 55-58  # tools/handbuilt_saltspur_landing.py
 
         # ===== THE CRYSTALLINE UNDERDARK CLUSTER - the first home-brew zone =====
-        "The Frostward Descent": dfwd.generate_frostward_descent(),  # (tools/handbuilt_frostward_descent.py)
+        "The Frostward Descent": deep_caves.generate("The Frostward Descent"),
         "The Crystalline Underdark": dud.generate_underdark(),  # (tools/handbuilt_underdark.py)
         "Kael's Bastion": dkb.generate_kaels_bastion(),  # (tools/handbuilt_kaels_bastion.py)
-        "The Hollow Geode": dhg.generate_hollow_geode(),  # (tools/handbuilt_hollow_geode.py)
+        "The Hollow Geode": deep_caves.generate("The Hollow Geode"),
         "The Deep Bloom": ddb.generate_deep_bloom(),  # (tools/handbuilt_deep_bloom.py)
 
         # ===== NORTHERN THOUSAND NEEDLES - the Rockies overlay, and the way south out of Kalimdor =====
@@ -6294,16 +6286,16 @@ def _build_all_zones():
         # before editing. Key must stay exactly this string - portal_manager keys on zone.name.
         "The Aspen Wilderness": dasp.generate_aspen_wilderness(),  # (tools/handbuilt_aspen_wilderness.py)
         # The zone's one cave: a glacier remnant, melting out. Bears and yetis.
-        "The Weeping Ice": dwi.generate_weeping_ice(),  # (tools/handbuilt_weeping_ice.py)
+        "The Weeping Ice": deep_caves.generate("The Weeping Ice"),
         # The range's own summit: an outdoor dungeon, 33-36 (tools/handbuilt_rocky_pass.py)
         "Rocky Pass": drp.generate_rocky_pass(),
         # The salt pan east of both, 35-40, and the hive under it with two mouths.
         "The Shimmering Flats": dsf.generate_shimmering_flats(),
-        "The Undercrust": ducr.generate_undercrust(),
+        "The Undercrust": deep_caves.generate("The Undercrust"),
         # Mesa country. Terrain is hand-placed plateaux, NOT derived - see the module docstring
         # for why slope-derived rock is wrong for a range and exactly right for a mesa.
         "Southern Thousand Needles": dsn.generate_southern_needles(),  # (tools/handbuilt_southern_needles.py)
-        "The Drowning Floor": ddf.generate_drowning_floor(),  # (tools/handbuilt_drowning_floor.py)
+        "The Drowning Floor": deep_caves.generate("The Drowning Floor"),
         # Three mesa tops over a long drop. The tauren capital-in-exile.
         "Freewind Post": dfw.generate_freewind_post(),  # (tools/handbuilt_freewind_post.py)
         # The goblin town on the start line of a dead racetrack. An inn and deliberately no
@@ -6348,10 +6340,10 @@ def _build_all_zones():
         dsm.ARMORY: dsm.generate_wing(dsm.ARMORY),
         dsm.CATHEDRAL: dsm.generate_wing(dsm.CATHEDRAL),
         # The pirate cove. A CAVE, not a dungeon: fixed_spawns False, boss pinned.
-        "The Drownbell": ddrow.generate_drownbell(),
+        "The Drownbell": deep_caves.generate("The Drownbell"),
         # The void under the Abyssal Sands, reached down six of its sinkholes (Kyle, 13 Nov 2026).
         # A CAVE, not a dungeon: fixed_spawns False, boss and rare pinned.
-        "The Dry Deep": dunder.generate_dry_deep(),
+        "The Dry Deep": deep_caves.generate("The Dry Deep"),
         # The layer under the Dry Deep (Kyle, 13 Nov 2026): black sand, fungi and silithid, 50-53.
         # An OPEN ZONE that happens to have a roof - subzone tables and rares, not a pinned boss.
         "The Black Strand": dstrand.generate_black_strand(),
@@ -6469,9 +6461,9 @@ def _build_all_zones():
     # boxes - moot now since The Den doesn't use that feature table at
     # all anymore, but still true for the other "bones"-feature caves
     # still on the shared generator).
-    zones["Sunken Temple Grotto"] = ecaves.generate_sunken_temple_grotto()  # hand-built (tools/handbuilt_echo_caves.py)
-    zones["Zalazane's Hollow"] = ecaves.generate_zalazane_hollow()  # hand-built
-    zones["Boulder Lode Mine"] = generate_boulder_lode_mine_handbuilt()  # hand-built (tools/handbuilt_boulder_lode.py)
+    zones["Sunken Temple Grotto"] = first_caves.generate("Sunken Temple Grotto")
+    zones["Zalazane's Hollow"] = first_caves.generate("Zalazane's Hollow")
+    zones["Boulder Lode Mine"] = deep_caves.generate("Boulder Lode Mine")
     zones["Serena's Hollow"] = generate_serenas_hollow_handbuilt()  # hand-built (tools/handbuilt_serenas_hollow.py)
     from tools.handbuilt_windshear_mine import generate_windshear_mine
     zones["Windshear Mine"] = generate_windshear_mine()  # Stonetalon East's cave (tools/handbuilt_windshear_mine.py)
@@ -6636,20 +6628,18 @@ def _build_all_zones():
     from tools.handbuilt_eldest_sequoia import generate_eldest_trunk, generate_eldest_crown
     zones["The Eldest Sequoia"] = generate_eldest_trunk()   # Stonetalon's dungeon, map 1: up the trunk
     zones["The Eldest's Crown"] = generate_eldest_crown()   # map 2: the branches, open air (tools/bake_eldest_crown.py)
-    from tools.handbuilt_moonwell_hollow import generate_moonwell_hollow
-    from tools.handbuilt_howling_barrows import generate_howling_barrows
-    zones["Howling Barrows"] = generate_howling_barrows()  # hand-built (tools/handbuilt_howling_barrows.py)
+    zones["Howling Barrows"] = deep_caves.generate("Howling Barrows")
     from tools.handbuilt_groms_rest import generate_groms_rest
     zones["Grom's Rest"] = generate_groms_rest()  # hand-built, 6 bosses (tools/handbuilt_groms_rest.py)
-    zones["Moonwell Hollow"] = generate_moonwell_hollow()  # hand-built (tools/handbuilt_moonwell_hollow.py)
-    zones["The Den"] = vot_caves.generate_the_den()  # hand-built (tools/handbuilt_vot_caves.py)
-    zones["Dustwind Cave"] = dcaves.generate_dustwind_cave()  # hand-built (tools/handbuilt_durotar_caves.py)
-    zones["Thunder Ridge"] = dcaves.generate_thunder_ridge()  # hand-built
-    zones["Burning Blade Coven"] = vot_caves.generate_burning_blade_coven()  # hand-built
-    zones["Tiragarde Keep"] = dcaves.generate_tiragarde_keep()  # hand-built
-    zones["Skull Rock"] = dcaves.generate_skull_rock()  # hand-built
-    zones["Night Web's Hollow"] = ddkc.generate_night_webs_hollow()
-    zones["Scarlet Crypt"] = ddkc.generate_scarlet_crypt()
+    zones["Moonwell Hollow"] = deep_caves.generate("Moonwell Hollow")
+    zones["The Den"] = last_caves.generate("The Den")
+    zones["Dustwind Cave"] = first_caves.generate("Dustwind Cave")
+    zones["Thunder Ridge"] = first_caves.generate("Thunder Ridge")
+    zones["Burning Blade Coven"] = first_caves.generate("Burning Blade Coven")
+    zones["Tiragarde Keep"] = first_caves.generate("Tiragarde Keep")
+    zones["Skull Rock"] = first_caves.generate("Skull Rock")
+    zones["Night Web's Hollow"] = last_caves.generate("Night Web's Hollow")
+    zones["Scarlet Crypt"] = first_caves.generate("Scarlet Crypt")
     zones["Scourge Cave"] = hscourge.generate_scourge_cave()  # hand-built (tools/handbuilt_scourge_cave.py)
 
     # ===== STRANGLETHORN =====
@@ -6667,18 +6657,17 @@ def _build_all_zones():
     zones["Grom'gol"] = stvg.generate_gromgol()
     zones["Booty Bay"] = stvb.generate_booty_bay()
     zones["Grom'gol Zeppelin Tower"] = dzep.generate("Grom'gol Zeppelin Tower")
-    from tools import handbuilt_stranglethorn_caves as stvcav
     from tools import handbuilt_gurbashi_arena as stvarena
-    zones["Rotvine Hollow"] = stvcav.generate_rotvine_hollow()
-    zones["Veilfall Cave"] = stvcav.generate_veilfall_cave()
-    zones["The Drowned Shrine"] = stvcav.generate_drowned_shrine()
+    zones["Rotvine Hollow"] = deep_caves.generate("Rotvine Hollow")
+    zones["Veilfall Cave"] = deep_caves.generate("Veilfall Cave")
+    zones["The Drowned Shrine"] = deep_caves.generate("The Drowned Shrine")
     zones["Gurbashi Arena"] = stvarena.generate_gurbashi_arena()
 
     # Drygulch Ravine is NOT run through generate_cave() - see that
     # function's own docstring note and generate_drygulch_ravine()'s
     # docstring for why an open-air canyon needed a different generator
     # shape than the room-and-corridor dungeon carver.
-    zones["Drygulch Ravine"] = dcaves.generate_drygulch_ravine()  # hand-built
+    zones["Drygulch Ravine"] = first_caves.generate("Drygulch Ravine")
     zones["Sunken Grotto of the Deep"] = dcaves.generate_sunken_grotto_of_the_deep()  # hand-built
     
     # Add the massive pre-designed dungeons

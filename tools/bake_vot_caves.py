@@ -1,12 +1,6 @@
 """
-Bake the Burning Blade Coven. (The Den is tools/bake_last_caves.py.)
-
-    python3 tools/bake_vot_caves.py [bbc] [--preview DIR]
-
-Same pipeline as tools/bake_vot_terrain.py (continuous painting from seamless
-materials, registered as ground+water+obstacle chunks), but caves get hard
-cave lighting: walls fall to near-black a few tiles in, floors darken against
-walls, lava / fel pools cast coloured glow.
+The cave light every cave baker shares: walls that fall to near-black a few tiles in, floors that darken against walls, and lava and fel that light what's
+round them. (The Burning Blade Coven is baked by tools/bake_first_caves.py and The Den by tools/bake_last_caves.py.)
 """
 import os
 import sys
@@ -25,23 +19,6 @@ from tools import handbuilt_vot_caves as C                       # noqa: E402
 from tools.terrain_painter import Painter, smoothstep, MASK_PX, TILE_PX  # noqa: E402
 
 TEX = ROOT / "assets/tiles/vot_cluster"
-
-BBC_MATERIALS = {
-    "floor":  ("bbc_floor_a", "bbc_floor_cracks", 1.0),
-    "obs":    ("bbc_floor_obsidian", None, 1.0),
-    "bones":  ("bbc_floor_bones", None, 1.0),
-    "grate":  ("bbc_floor_grate", None, 1.0),
-    "rune_r": ("bbc_rune_red", None, 1.0),
-    "rune_g": ("bbc_rune_green", None, 1.0),
-    "lava":   ("bbc_floor_lava", None, 1.0),
-    "fel":    ("bbc_puddle_fel", None, 1.0),
-    "water_s": ("bbc_water_shallow", None, 1.0),
-    "water_d": ("bbc_water_shallow", None, 1.0),
-    "wall":   ("bbc_wall_a", None, 1.0),
-    "crys_r": ("bbc_wall_crystal_red", None, 1.0),
-    "crys_p": ("bbc_wall_crystal_purple", None, 1.0),
-    "runed":  ("bbc_wall_runed", None, 1.0),
-}
 
 
 # ------------------------------------------------------------------ helpers
@@ -108,91 +85,3 @@ def make_post(cfg):
             rgb = rgb + gl[..., None] * np.array(col, np.float32)
         return rgb
     return post
-
-
-def bake(zone, out_dir, materials, scores, fields, cfg, preview=None):
-    P = scores["_P"]
-    P.fields = fields
-    del scores["_P"]
-    out = ROOT / out_dir
-    written = P.bake(materials, scores, out, chunk_tiles=20, post=make_post(cfg), hscale=0.20)
-    print(f"{zone.name}: baked {len(written)} chunks -> {out}")
-    if preview:
-        full = Image.new("RGB", (zone.width * TILE_PX, zone.height * TILE_PX))
-        for fn, cx, cy, w, h in written:
-            full.paste(Image.open(fn), (cx * TILE_PX, cy * TILE_PX))
-        Path(preview).mkdir(parents=True, exist_ok=True)
-        pth = Path(preview) / f"{zone.name.replace(' ', '_')}_full.png"
-        full.resize((zone.width * 10, zone.height * 10), Image.LANCZOS).save(pth)
-        print("preview", pth)
-
-
-# ======================================================================= DEN
-def bake_bbc(preview=None):
-    zone, L = C.build_bbc()
-    P = Painter(zone.width, zone.height, TEX, seed=33)
-    wall_f, wall, d_in, d_out = wall_fields(P, zone)
-    n_big = P.noise(9.0, "bbc_big", octaves=3)
-    n_mid = P.noise(4.0, "bbc_mid", octaves=3)
-    n_fine = P.noise(2.0, "bbc_fine", octaves=2)
-    wp = P.warp("bbc_regions", amp_tiles=1.4, scale=8.0)
-    S = {}
-    lava_b = np.array([[b == "lava" for b in row] for row in zone.base_layer])
-    lava_f = P.tile_mask(lava_b, 0.5, 0.18, "lavam", sigma=0.9, soft=True)
-    lava = lava_f > 0
-    d_lava = ndi.gaussian_filter(P.edt(~lava) / MASK_PX, 1.0)
-    # ---- floors
-    S["floor"] = np.full_like(n_big, 0.50)
-    S["floor"] = S["floor"] + 0.0
-    S["obs"] = 0.05 + 1.0 * np.maximum.reduce([P.blob(50, 60, 11, 7.5, 0.6, wp), P.blob(79, 63, 10, 7, 0.6, wp),
-                                               P.blob(78, 47, 13, 9, 0.6, wp), P.blob(50, 16, 8, 5, 0.6, wp),
-                                               P.blob(50, 78, 10, 4, 0.7, wp)]) * (0.7 + 0.3 * n_mid)
-    S["bones"] = 0.02 + 1.0 * np.maximum(P.blob(20, 63, 7, 5, 0.9, wp), P.blob(50, 17, 5, 3, 0.9, wp)) * smoothstep(0.38, 0.55, n_fine + 0.2 * n_mid)
-    S["grate"] = -0.5 + 2.2 * P.blob(50, 76.5, 4.5, 1.8, 0.7, wp)
-    S["rune_r"] = -0.3 + 2.4 * P.blob(78, 48, 5.4, 4.2, 0.5, wp)
-    S["rune_g"] = -0.3 + 2.4 * P.blob(50, 33.5, 4.6, 3.2, 0.5, wp)
-    # lava + glow handled by score (continuous) and post glow
-    S["lava"] = (1.4 + 10 * np.clip(lava_f, -0.4, 0.6)).astype(np.float32)
-    # ---- walls
-    S["wall"] = np.full_like(n_big, 0.0)
-    red = np.maximum(P.blob(78, 46, 17, 13, 0.8, wp), P.blob(50, 58, 20, 12, 0.8, wp))
-    pur = np.maximum(P.blob(22, 26, 16, 12, 0.8, wp), P.blob(50, 36, 18, 11, 0.8, wp))
-    rud = np.maximum.reduce([P.blob(50, 78, 14, 8, 0.8, wp), P.blob(21, 63, 13, 9, 0.8, wp), P.blob(79, 64, 13, 9, 0.8, wp)])
-    S["crys_r"] = -0.6 + 2.4 * red * smoothstep(0.30, 0.55, n_mid)
-    S["crys_p"] = -0.6 + 2.4 * pur * smoothstep(0.30, 0.55, n_fine + 0.2 * n_mid)
-    S["runed"] = -0.6 + 2.6 * rud * smoothstep(0.35, 0.6, n_big)
-    fs = ["floor", "obs", "bones", "grate", "rune_r", "rune_g"]
-    S = finish_scores(S, fs, ["wall", "crys_r", "crys_p", "runed"], wall_f, d_in, n_big)
-    # lava wins only on lava tiles; floors lose there
-    for k in fs:
-        S[k] = np.where(lava_f > 0.05, -2.0, S[k]).astype(np.float32)
-    S["lava"] = np.where(wall_f > 0.1, -2.0, S["lava"]).astype(np.float32)
-    # ---- pools: fel puddle (shallow) + dark pool (deep)
-    fs_ext, _ = C.pool_fields(C.BBC_FEL_POOLS, P.gx, P.gy)
-    wob = (P.noise(3.0, "felwob", octaves=3) - 0.5) * 0.6
-    fel = np.clip(fs_ext + wob, -4, 6)
-    S["fel"] = (1.6 + 10 * fel).astype(np.float32)
-    for k in fs:
-        S[k] = np.where(fel > 0.45, -2.0, S[k]).astype(np.float32)
-    ds, dd = pool_water_scores(P, S, C.BBC_DARK_POOLS)
-    for k in fs:
-        S[k] = np.where(ds > 0.45, -2.0, S[k]).astype(np.float32)
-    S["fel"] = np.where(ds > -1, -2.0, S["fel"]).astype(np.float32)
-    S["_P"] = P
-    fields = dict(wall_f=wall_f.astype(np.float32), d_in=d_in.astype(np.float32), d_out=d_out.astype(np.float32),
-                  pool_s=ds.astype(np.float32), pool_d=dd.astype(np.float32),
-                  d_lava=d_lava.astype(np.float32), d_fel=np.maximum(-fs_ext, 0).astype(np.float32))
-    cfg = dict(ao=0.50, depth=0.90, lip=34, lip_col=(1.0, 0.45, 0.30), deep_dark=0.55,
-               foam_col=np.array([140, 170, 190], np.float32),
-               glows=[("d_lava", (150, 52, 10), 2.4, 0.9), ("d_fel", (14, 100, 18), 2.8, 0.8)])
-    bake(zone, C.BAKED_BBC, BBC_MATERIALS, S, fields, cfg, preview)
-
-
-if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    pv = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
-    if pv and pv in args:
-        args.remove(pv)
-    which = args or ["bbc"]
-    if "bbc" in which:
-        bake_bbc(pv)

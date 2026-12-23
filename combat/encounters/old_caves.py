@@ -184,6 +184,57 @@ DRYWHISKER DEEPS
   Overseer Ratch         Cracks It Again: stacks on the tank (cover them); Get Digging: more of them (kill them).
   The Pick-Mother        That One, Boys: they go for the healer (pull them off); Swings With Both Arms: on a row (brace).
   What They Dug Into     Fills You Up: a healing absorb (heal them free); The Sump Comes In: shared by everyone (all brace).
+THE FIRST CAVES (Durotar, Deathknell and the Echo Isles, 5-16; one plain thing at a time)
+  Yarrog Baneshadow      Another One Through, familiars (kill them); Has Another Go at the Circle (interrupt it).
+  Gorge the Corpsegrinder  Down the Back, a warned blow (brace); Something in the Sand jumps (cure the poison).
+  Thunder Broodmother    That One's Hatching (kill it); Everything the Rod Took, on a row (brace).
+  Captain Thalenvorde    Broadside, shared by everyone (all brace); In the Brig With You, takes somebody (burst them free).
+  Neru Fireblade         Heats You Up First, stacks on the tank (cover them); Throws the Whole Forge, on a row (brace).
+  Gazz'uz                Signed For, a doom (dispel the magic); Calls Up the Rest of It mends him (interrupt it).
+  Matriarch Vess'ra      Rings the Big Bell (interrupt it); Up to the Nest, takes somebody (burst them free).
+  High Inquisitor Fairbanks  Tell Me Again (interrupt it); Written Down Against You, a doom (dispel the magic).
+  Valdric Bonewarden     One of Yours Gets Up (kill it); Grave Cough jumps (cure the disease).
+  Brother Wystan         Eleven Hands, takes somebody (burst them free); Behind the Glass: every blow that lands is answered (stop hitting him).
+  Tidelord Gharesh       The Tide Comes In, shared by everyone (all brace); Water in Your Ears slows the healer (dispel the magic).
+  Moj'bashi the Drowned  Fills You Up, a healing absorb (heal them free); Drags You Under, a warned blow (brace).
+  Zalazane               A Pin in the Doll, a doom (remove the curse); Threads the Needle (interrupt it).
+  Houndmaster Gor'tek    Whistles Them Up (kill them); The Long Whip, on a row (brace).
+  Mam'toth the Hexweaver Carves Your Name, jumps (remove the curse); Under the Knife, takes somebody (burst them free).
+THE DEEP CAVES (the thirteen from the Howling Barrows to the Frostward Descent, 23-52)
+  Hunt-King Valorin      Sounds the Horn (interrupt it); Marked for the Hunt, a doom (dispel the magic).
+  Wintermaw the Howling  Off the Leash, hounds (kill them); Has You by the Arm, a warned blow (brace).
+  Maelwyn Blightbloom    Drinks From the Well mends her (interrupt it); Goes to Seed jumps (cure the poison).
+  Mosshide the Gloomcap Elder  Covered in Caps: every blow that lands is answered (stop hitting it); Breathes Out Slowly, shared by everyone (all brace).
+  Foreman Grills         Everybody Back to Work, miners (kill them); Fire in the Hole, on a row (brace).
+  Prospector Delvik      Off My Claim, takes somebody (burst them free); Reads You the Deed (interrupt it).
+  Rootmaw                Drinks the Cistern mends it (interrupt it); Pulled Into the Roots, takes somebody (burst them free).
+  Hap'ka the Drowned     Bad Water jumps (cure the disease); Comes Up Under You, a warned blow (brace).
+  Veilspeaker Zul'Rath   Counts the Falls (interrupt it); Behind the Curtain slows the healer (dispel the magic).
+  Sheetfall              The Whole Fall at Once, shared by everyone (all brace); Under the Sheet, a healing absorb (heal them free).
+  Tide-Priestess Myzrai  Lets the Water In, shared by everyone (all brace); Reads the Wall (interrupt it).
+  Saltgorge              Salt in the Cut, stacks on the tank (cover them); Round the Corner, on a row (brace).
+  Captain Vaile Drownbell  All Hands, cutthroats (kill them); A Shot Across, on a row (brace).
+  The Bellwarden         The Bell Goes, a doom (dispel the magic); Still on Watch: every blow that lands is answered (stop hitting it).
+  The Weight of the Floor  The Roof Comes With It, shared by everyone (all brace); Leans On You, stacks on the tank (cover them).
+  Old Dry-Eye            Hasn't Blinked Yet, a doom (remove the curse); Snaps, a warned blow (brace).
+  The Salt Widow         Packed in Salt, takes somebody (burst them free); Salt in the Lungs jumps (cure the poison).
+  Coil of the Old Sea    Remembers the Tide (interrupt it); One More Coil, on a row (brace).
+  Mother of Crawlers     More of Them, crawlers (kill them); Shuts Her Shell: every blow that lands is answered (stop hitting her).
+  The Hollow Queen       Fills the Hollow, swarmers (kill them); Eats What's Left of You, a healing absorb (heal them free).
+  Saltback               Crusted Over: every blow that lands is answered (stop hitting it); Through the Crust, a warned blow (brace).
+  Riftjaw                Both Jaws, stacks on the tank (cover them); Spits It Back jumps (cure the poison).
+  Shardmaw               Splinters, on a row (brace); Bites Off a Piece, stacks on the tank (cover them).
+  The Prism Warden       Sends It Back: spells come back (hold them); Six Ways at Once (interrupt it).
+  Heartgrown             Grows Another Face mends it (interrupt it); Set in the Wall, takes somebody (burst them free).
+  Rimehowl               Howls the Ice Down, on a row (brace); Cold Right Through slows the healer (dispel the magic).
+  Snowmaw                Digs You In, takes somebody (burst them free); Falls On You, a warned blow (brace).
+  The Last Drift         Snowed Under, a healing absorb (heal them free); Whites Out (interrupt it).
+  Yearmaw                The Flood Comes Early, shared by everyone (all brace); A Year's Worth of Hungry, stacks on the tank (cover them).
+  The Leavings           What the Water Left, shamblers (kill them); Silt in Your Mouth jumps (cure the disease).
+  Old Saltbed            Turns Over in Bed, a warned blow (brace); Lies Still: every blow that lands is answered (stop hitting it).
+  Hoarfang               Breath You Can See, on a row (brace); Carries You Off, takes somebody (burst them free).
+  The Frozen Cartographer  Puts You on the Map, a doom (dispel the magic); Asks You the Way (interrupt it).
+  Latticeborn            Comes Together Again, shardlings (kill them); The Pattern Tightens, a healing absorb (heal them free).
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -1185,3 +1236,301 @@ class WhatTheyDugInto(OldCaveBoss):
     MECHS = [M("absorb", "Fills You Up", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="frost",
                punish=(3, 8)),
              M("soak", "The Sump Comes In", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost")]
+
+
+# ============================================================================== THE FIRST CAVES (tools/handbuilt_first_caves.py)
+
+@boss("Yarrog Baneshadow")
+class YarrogBaneshadow(FirstCaveBoss):
+    MECHS = [M("summon", "Another One Through", creature="Vile Familiar", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("cast", "Has Another Go at the Circle", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="shadow", punish=(3, 8))]
+
+
+@boss("Gorge the Corpsegrinder")
+class GorgeTheCorpsegrinder(FirstCaveBoss):
+    MECHS = [M("blow", "Down the Back", at="tank", every=(5, 4), first=3, turns=2, power=(0.8, 1.6), spill=(0.3, 0.4), school="physical", punish=(4, 8)),
+             M("spread", "Something in the Sand", every=(4, 3), first=3, power=(0.2, 0.4), dispel="poison", school="nature")]
+
+
+@boss("Thunder Broodmother")
+class ThunderBroodmother(FirstCaveBoss):
+    MECHS = [M("summon", "That One's Hatching", creature="Static Hatchling", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("row", "Everything the Rod Took", every=(6, 4), first=3, turns=2, power=(0.25, 1.0), school="nature")]
+
+
+@boss("Captain Thalenvorde")
+class CaptainThalenvorde(FirstCaveBoss):
+    MECHS = [M("soak", "Broadside", every=(6, 5), first=3, turns=2, power=(1.2, 2.2), school="fire"),
+             M("remove", "In the Brig With You", every=(7, 6), first=3, turns=(2, 3), free=(0.06, 0.13), dot=(0.2, 0.7), school="physical")]
+
+
+@boss("Neru Fireblade")
+class NeruFireblade(FirstCaveBoss):
+    MECHS = [M("vuln", "Heats You Up First", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8)),
+             M("row", "Throws the Whole Forge", every=(5, 4), first=3, turns=2, power=(0.4, 1.0), school="fire")]
+
+
+@boss("Gazz'uz")
+class Gazzuz(FirstCaveBoss):
+    MECHS = [M("doom", "Signed For", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic", school="shadow", punish=(4, 8)),
+             M("cast", "Calls Up the Rest of It", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="shadow")]
+
+
+@boss("Matriarch Vess'ra")
+class MatriarchVessra(FirstCaveBoss):
+    MECHS = [M("cast", "Rings the Big Bell", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="nature", punish=(3, 8)),
+             M("remove", "Up to the Nest", every=(7, 6), first=3, turns=(2, 3), free=(0.06, 0.13), dot=(0.2, 0.7), school="physical")]
+
+
+@boss("High Inquisitor Fairbanks")
+class HighInquisitorFairbanks(FirstCaveBoss):
+    MECHS = [M("cast", "Tell Me Again", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="holy", punish=(3, 8)),
+             M("doom", "Written Down Against You", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic", school="holy", punish=(4, 8))]
+
+
+@boss("Valdric Bonewarden")
+class ValdricBonewarden(FirstCaveBoss):
+    MECHS = [M("summon", "One of Yours Gets Up", creature="Restless Crypt Fiend", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("spread", "Grave Cough", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="shadow")]
+
+
+@boss("Brother Wystan")
+class BrotherWystan(FirstCaveBoss):
+    MECHS = [M("remove", "Eleven Hands", every=(7, 6), first=3, turns=(2, 3), free=(0.06, 0.13), dot=(0.2, 0.7), school="shadow"),
+             M("wall", "Behind the Glass", every=(6, 5), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25))]
+
+
+@boss("Tidelord Gharesh")
+class TidelordGharesh(FirstCaveBoss):
+    MECHS = [M("soak", "The Tide Comes In", every=(6, 5), first=3, turns=2, power=(1.2, 2.2), school="frost"),
+             M("slow", "Water in Your Ears", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="magic")]
+
+
+@boss("Moj'bashi the Drowned")
+class MojbashiTheDrowned(FirstCaveBoss):
+    MECHS = [M("absorb", "Fills You Up", every=(7, 6), first=2, fill=(0.14, 0.26), turns=(4, 4), burst=(0.22, 0.6), school="frost", punish=(3, 8)),
+             M("blow", "Drags You Under", at="tank", every=(5, 4), first=3, turns=2, power=(0.8, 1.6), spill=(0.3, 0.4), school="physical", punish=(4, 8))]
+
+
+@boss("Zalazane")
+class Zalazane(FirstCaveBoss):
+    MECHS = [M("doom", "A Pin in the Doll", every=(7, 5), first=3, turns=(3, 3), power=(0.25, 1.0), spill=(0.3, 0.4), dispel="curse", school="shadow", punish=(4, 8)),
+             M("cast", "Threads the Needle", every=(6, 4), first=2, window=2, power=(0.15, 0.9), school="shadow", punish=(2, 8))]
+
+
+@boss("Houndmaster Gor'tek")
+class HoundmasterGortek(FirstCaveBoss):
+    MECHS = [M("summon", "Whistles Them Up", creature="Shadowfang Guardian", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("row", "The Long Whip", every=(5, 4), first=3, turns=2, power=(0.4, 1.0), school="physical")]
+
+
+@boss("Mam'toth the Hexweaver")
+class MamtothTheHexweaver(FirstCaveBoss):
+    MECHS = [M("spread", "Carves Your Name", every=(4, 3), first=3, power=(0.2, 0.4), dispel="curse", school="shadow"),
+             M("remove", "Under the Knife", every=(7, 6), first=3, turns=(2, 3), free=(0.06, 0.13), dot=(0.2, 0.7), school="shadow")]
+
+
+# ============================================================================== THE DEEP CAVES (tools/handbuilt_deep_caves.py)
+
+@boss("Hunt-King Valorin")
+class HuntKingValorin(OldCaveBoss):
+    MECHS = [M("cast", "Sounds the Horn", every=(6, 5), first=2, window=2, power=(0.2, 0.45), school="frost", punish=(3, 8)),
+             M("doom", "Marked for the Hunt", every=(7, 6), first=3, turns=(3, 3), power=(0.4, 0.7), spill=(0.15, 0.25), dispel="magic", school="frost", punish=(4, 8))]
+
+
+@boss("Wintermaw the Howling")
+class WintermawTheHowling(OldCaveBoss):
+    MECHS = [M("summon", "Off the Leash", creature="Rimebone Hound", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("blow", "Has You by the Arm", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), school="physical", punish=(4, 8))]
+
+
+@boss("Maelwyn Blightbloom")
+class MaelwynBlightbloom(OldCaveBoss):
+    MECHS = [M("cast", "Drinks From the Well", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="nature"),
+             M("spread", "Goes to Seed", every=(4, 3), first=3, power=(0.2, 0.4), dispel="poison", school="nature")]
+
+
+@boss("Mosshide the Gloomcap Elder")
+class MosshideTheGloomcapElder(OldCaveBoss):
+    MECHS = [M("wall", "Covered in Caps", every=(6, 5), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("soak", "Breathes Out Slowly", every=(6, 5), first=3, turns=2, power=(1.1, 2.0), school="nature")]
+
+
+@boss("Foreman Grills")
+class ForemanGrills(OldCaveBoss):
+    MECHS = [M("summon", "Everybody Back to Work", creature="Venture Co. Miner", every=(9, 8), first=3, count=(1, 1), hp=(0.05, 0.05), damage=(0.3, 0.5)),
+             M("row", "Fire in the Hole", every=(6, 5), first=3, turns=2, power=(0.3, 0.6), school="fire")]
+
+
+@boss("Prospector Delvik")
+class ProspectorDelvik(OldCaveBoss):
+    MECHS = [M("remove", "Off My Claim", every=(7, 6), first=3, turns=(2, 3), free=(0.08, 0.13), dot=(0.2, 0.4), school="physical"),
+             M("cast", "Reads You the Deed", every=(5, 4), first=2, window=2, power=(0.2, 0.45), school="shadow", punish=(3, 8))]
+
+
+@boss("Rootmaw")
+class Rootmaw(OldCaveBoss):
+    MECHS = [M("cast", "Drinks the Cistern", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="nature"),
+             M("remove", "Pulled Into the Roots", every=(7, 6), first=3, turns=(2, 3), free=(0.08, 0.13), dot=(0.3, 0.7), school="nature")]
+
+
+@boss("Hap'ka the Drowned")
+class HapkaTheDrowned(OldCaveBoss):
+    MECHS = [M("spread", "Bad Water", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="shadow"),
+             M("blow", "Comes Up Under You", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), school="physical", punish=(4, 8))]
+
+
+@boss("Veilspeaker Zul'Rath")
+class VeilspeakerZulRath(OldCaveBoss):
+    MECHS = [M("cast", "Counts the Falls", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="frost", punish=(3, 8)),
+             M("slow", "Behind the Curtain", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="magic")]
+
+
+@boss("Sheetfall")
+class Sheetfall(OldCaveBoss):
+    MECHS = [M("soak", "The Whole Fall at Once", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost"),
+             M("absorb", "Under the Sheet", every=(7, 6), first=2, fill=(0.14, 0.26), turns=(4, 4), burst=(0.22, 0.6), school="frost", punish=(3, 8))]
+
+
+@boss("Tide-Priestess Myzrai")
+class TidePriestessMyzrai(OldCaveBoss):
+    MECHS = [M("soak", "Lets the Water In", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost"),
+             M("cast", "Reads the Wall", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="frost", punish=(3, 8))]
+
+
+@boss("Saltgorge")
+class Saltgorge(OldCaveBoss):
+    MECHS = [M("vuln", "Salt in the Cut", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8)),
+             M("row", "Round the Corner", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical")]
+
+
+@boss("Captain Vaile Drownbell")
+class CaptainVaileDrownbell(OldCaveBoss):
+    MECHS = [M("summon", "All Hands", creature="Drownbell Cutthroat", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("row", "A Shot Across", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="fire")]
+
+
+@boss("The Bellwarden")
+class TheBellwarden(OldCaveBoss):
+    MECHS = [M("doom", "The Bell Goes", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic", school="shadow", punish=(4, 8)),
+             M("wall", "Still on Watch", every=(6, 5), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25))]
+
+
+@boss("The Weight of the Floor")
+class TheWeightOfTheFloor(OldCaveBoss):
+    MECHS = [M("soak", "The Roof Comes With It", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="physical"),
+             M("vuln", "Leans On You", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Old Dry-Eye")
+class OldDryEye(OldCaveBoss):
+    MECHS = [M("doom", "Hasn't Blinked Yet", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="curse", school="shadow", punish=(4, 8)),
+             M("blow", "Snaps", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), school="physical", punish=(4, 8))]
+
+
+@boss("The Salt Widow")
+class TheSaltWidow(OldCaveBoss):
+    MECHS = [M("remove", "Packed in Salt", every=(7, 6), first=3, turns=(2, 3), free=(0.08, 0.13), dot=(0.3, 0.7), school="nature"),
+             M("spread", "Salt in the Lungs", every=(4, 3), first=3, power=(0.2, 0.4), dispel="poison", school="nature")]
+
+
+@boss("Coil of the Old Sea")
+class CoilOfTheOldSea(OldCaveBoss):
+    MECHS = [M("cast", "Remembers the Tide", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="frost", punish=(3, 8)),
+             M("row", "One More Coil", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical")]
+
+
+@boss("Mother of Crawlers")
+class MotherOfCrawlers(OldCaveBoss):
+    MECHS = [M("summon", "More of Them", creature="Limestone Crawler", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("wall", "Shuts Her Shell", every=(6, 5), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25))]
+
+
+@boss("The Hollow Queen")
+class TheHollowQueen(OldCaveBoss):
+    MECHS = [M("summon", "Fills the Hollow", creature="Undercrust Swarmer", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("absorb", "Eats What's Left of You", every=(7, 6), first=2, fill=(0.14, 0.26), turns=(4, 4), burst=(0.22, 0.6), school="nature", punish=(3, 8))]
+
+
+@boss("Saltback")
+class Saltback(OldCaveBoss):
+    MECHS = [M("wall", "Crusted Over", every=(6, 5), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("blow", "Through the Crust", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), school="physical", punish=(4, 8))]
+
+
+@boss("Riftjaw")
+class Riftjaw(OldCaveBoss):
+    MECHS = [M("vuln", "Both Jaws", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8)),
+             M("spread", "Spits It Back", every=(4, 3), first=3, power=(0.2, 0.4), dispel="poison", school="nature")]
+
+
+@boss("Shardmaw")
+class Shardmaw(OldCaveBoss):
+    MECHS = [M("row", "Splinters", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical"),
+             M("vuln", "Bites Off a Piece", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("The Prism Warden")
+class ThePrismWarden(OldCaveBoss):
+    MECHS = [M("reflect", "Sends It Back", every=(6, 5), first=3, turns=(2, 2), power=(0.3, 0.8)),
+             M("cast", "Six Ways at Once", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="arcane", punish=(3, 8))]
+
+
+@boss("Heartgrown")
+class Heartgrown(OldCaveBoss):
+    MECHS = [M("cast", "Grows Another Face", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="arcane"),
+             M("remove", "Set in the Wall", every=(7, 6), first=3, turns=(2, 3), free=(0.08, 0.13), dot=(0.3, 0.7), school="arcane")]
+
+
+@boss("Rimehowl")
+class Rimehowl(OldCaveBoss):
+    MECHS = [M("row", "Howls the Ice Down", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="frost"),
+             M("slow", "Cold Right Through", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="magic")]
+
+
+@boss("Snowmaw")
+class Snowmaw(OldCaveBoss):
+    MECHS = [M("remove", "Digs You In", every=(7, 6), first=3, turns=(2, 3), free=(0.08, 0.13), dot=(0.3, 0.7), school="frost"),
+             M("blow", "Falls On You", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), school="physical", punish=(4, 8))]
+
+
+@boss("The Last Drift")
+class TheLastDrift(OldCaveBoss):
+    MECHS = [M("absorb", "Snowed Under", every=(7, 6), first=2, fill=(0.14, 0.26), turns=(4, 4), burst=(0.22, 0.6), school="frost", punish=(3, 8)),
+             M("cast", "Whites Out", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="frost", punish=(3, 8))]
+
+
+@boss("Yearmaw")
+class Yearmaw(OldCaveBoss):
+    MECHS = [M("soak", "The Flood Comes Early", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost"),
+             M("vuln", "A Year's Worth of Hungry", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("The Leavings")
+class TheLeavings(OldCaveBoss):
+    MECHS = [M("summon", "What the Water Left", creature="Saltbound Shambler", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("spread", "Silt in Your Mouth", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
+
+
+@boss("Old Saltbed")
+class OldSaltbed(OldCaveBoss):
+    MECHS = [M("blow", "Turns Over in Bed", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), school="physical", punish=(4, 8)),
+             M("wall", "Lies Still", every=(6, 5), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25))]
+
+
+@boss("Hoarfang")
+class Hoarfang(OldCaveBoss):
+    MECHS = [M("row", "Breath You Can See", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="frost"),
+             M("remove", "Carries You Off", every=(7, 6), first=3, turns=(2, 3), free=(0.08, 0.13), dot=(0.3, 0.7), school="physical")]
+
+
+@boss("The Frozen Cartographer")
+class TheFrozenCartographer(OldCaveBoss):
+    MECHS = [M("doom", "Puts You on the Map", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic", school="frost", punish=(4, 8)),
+             M("cast", "Asks You the Way", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="frost", punish=(3, 8))]
+
+
+@boss("Latticeborn")
+class Latticeborn(OldCaveBoss):
+    MECHS = [M("summon", "Comes Together Again", creature="Shardling", every=(7, 6), first=3, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6)),
+             M("absorb", "The Pattern Tightens", every=(7, 6), first=2, fill=(0.14, 0.26), turns=(4, 4), burst=(0.22, 0.6), school="arcane", punish=(3, 8))]

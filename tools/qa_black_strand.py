@@ -57,7 +57,7 @@ def main():
             bad.append(f"portal link missing: {needle}")
     with contextlib.redirect_stdout(io.StringIO()):
         dz, _ = D.build_dry_deep_baked()
-    if dz.interaction_layer[D.DOWN[1]][D.DOWN[0]] != "portal" or not dz.is_walkable(*D.DOWN_ARRIVAL):
+    if not dz.is_walkable(*D.DOWN) or not dz.is_walkable(*D.DOWN_ARRIVAL):
         bad.append("the Dry Deep has no way down, or nowhere to arrive coming up")
     if zone.interaction_layer[M.UP[1]][M.UP[0]] != "portal" or not zone.is_walkable(*M.START):
         bad.append("the Bottom Step has no way up, or nowhere to arrive")

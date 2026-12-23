@@ -267,7 +267,7 @@ def main():
     import os
     os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
     import tools.handbuilt_northern_tanaris as T
-    import tools.handbuilt_drownbell as D
+    import tools.handbuilt_deep_caves as D
 
     # THE ZONE MODULES ARE THE AUTHORITY ON THEIR OWN SUBZONES AND ROSTERS. Retyping either here is
     # how a table ends up attached to a subzone that does not exist, silently, until a player walks
@@ -277,7 +277,7 @@ def main():
     if mine != declared:
         print(f"FAILED: subzones disagree: {sorted(mine ^ declared)}")
         return 1
-    cave_declared = set(D.TRASH) | set(D.BOSSES)
+    cave_declared = D.roster(D.BELL)
     if cave_declared != set(DROWNBELL_CREATURES):
         print(f"FAILED: the cave's roster disagrees with the zone module: "
               f"{sorted(cave_declared ^ set(DROWNBELL_CREATURES))}")

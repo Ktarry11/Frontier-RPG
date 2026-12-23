@@ -39,7 +39,7 @@ BLD = ROOT / "assets/buildings"
 
 FILES = ["tools/handbuilt_stranglethorn_north.py", "tools/handbuilt_stranglethorn_central.py",
          "tools/handbuilt_stranglethorn_south.py", "tools/handbuilt_gromgol.py",
-         "tools/handbuilt_booty_bay.py", "tools/handbuilt_stranglethorn_caves.py",
+         "tools/handbuilt_booty_bay.py",
          "tools/handbuilt_gurbashi_arena.py"]
 
 #: old sprite name -> new sprite name. Everything on the right lives in SP unless it starts with

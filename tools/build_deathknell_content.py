@@ -11,7 +11,7 @@ rare / boss loot for Deathknell (valley), Night Web's Hollow and Scarlet Crypt. 
 LEVEL LADDER                    Valley floor 1-4 | Deathknell Graves 1-3 | Shadow Grave 2-4 | Overrun Claim 3-5
                                 Weeping Pond 3-5 | Burned Farmstead 4-6 | Scarlet Forecourt 5-6
                                 Night Web's Hollow 5-7 (Nesh'ka 7) | Scarlet Crypt 6-8 (Fairbanks 8)
-CAVE RULE                       Caves: random trash, boss + named rares pinned (handbuilt_deathknell_caves.py).
+CAVE RULE                       Caves: random trash, boss + named rares pinned (handbuilt_first_caves.py).
 LOOT RULES                      Same as the VoT / Durotar passes: ONE item per kill from the creature's pool, real
   formulas, item_level = creature level + 3, primary stats only below item level 10.
 """
