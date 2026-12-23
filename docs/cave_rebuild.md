@@ -123,6 +123,11 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Spire's Root: The Brace Halls | You look down the shaft in the middle of the floor and there's sky |
 | The Spire's Root: The Anchor Heart | You walk out over nothing on a bridge, and the thing at the far end's what's holding the city up |
 | Jaedenar | They've got Grimbark chained up in the grove, and every little tree round him's got a little chain on as well |
+| The Drowned Fleet | Eight ships lying across each other with planks between them, and somebody's scratched a tally on every deck. There's a new one started by the way in |
+| The Tide-Spire | The naga built a barricade round the middle of their own outpost, and all the spikes are pointing in |
+| The Coral Throne | The prince has got a throne in the room before hers, and it's the same as hers, only littler |
+| The Black Chimneys | The expedition's air pump's still going, and the line off it runs over the edge and into the fire |
+| The Drowned Lantern | The lamplighter's still on his round: every lamp behind him's lit, and every one in front of him's dark |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and

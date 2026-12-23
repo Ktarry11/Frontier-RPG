@@ -412,7 +412,7 @@ class PortalManager:
             "The Outer Reef": {
                 (1, 60): ("The Pearl Lagoon", 134, 56),          # back in through the mouth
                 (130, 62): ("The Sunlit Canopy", 6, 60),         # the Long Drop down the wall (the second breath)
-                (24, 100): ("The Drowned Fleet", 100, 144),      # into the wrecks: the heroic-only dungeon
+                (24, 100): ("The Drowned Fleet", 100, 142),      # into the wrecks: the heroic-only dungeon
             },
             "The Sunlit Canopy": {
                 (69, 29): ("The Bladder Grotto", 6, 58),         # into the stems under the bladders: a cave
@@ -427,7 +427,7 @@ class PortalManager:
             "The Holdfasts": {
                 (40, 1): ("The Kelp Halls", 70, 112),            # up the Root-Stair to the Hollow
                 (100, 110): ("The Reef Wall", 80, 6),            # over the Brink and down the wall (the third breath)
-                (126, 34): ("The Tide-Spire", 90, 164),          # into the Tide-Spire: the heroic-only dungeon
+                (126, 34): ("The Tide-Spire", 90, 163),          # into the Tide-Spire: the heroic-only dungeon
             },
             "The Reef Wall": {
                 (80, 1): ("The Holdfasts", 100, 104),            # back up over the Brink to the forest floor
@@ -436,7 +436,7 @@ class PortalManager:
             },
             "The Brine Marches": {
                 (60, 1): ("The Reef Wall", 60, 122),             # back up to the foot of the wall
-                (80, 116): ("The Coral Throne", 85, 184),        # through the Throne Door: the heroic-only dungeon
+                (80, 116): ("The Coral Throne", 85, 183),        # through the Throne Door: the heroic-only dungeon
             },
             "The Coral Gardens": {
                 (127, 97): ("The Pale Meander", 12, 6),           # into the brain coral off the shelf: a cave
@@ -448,7 +448,7 @@ class PortalManager:
                 (60, 1): ("The Coral Gardens", 140, 86),         # back up the shelf to the gardens
                 (90, 12): ("Lastglow", 50, 6),                   # up the Shelf Stair to the Oaren's vigil
                 (110, 128): ("The Lantern Trench", 70, 6),       # down into the trench
-                (158, 22): ("The Black Chimneys", 20, 154),      # under the vents: the heroic-only dungeon
+                (158, 22): ("The Black Chimneys", 20, 152),      # under the vents: the heroic-only dungeon
             },
             # THE SEA'S FOUR CAVES (tools/handbuilt_sea_caves.py), level 60: one door each, back out to its map
             "The Humming Hole": {(64, 1): ("The Pearl Lagoon", 104, 30)},
@@ -457,12 +457,12 @@ class PortalManager:
             "The Whale Fall": {(1, 58): ("The Lantern Trench", 87, 102)},
             # THE SEA'S FIVE DUNGEONS (tools/handbuilt_sea_dungeons.py), heroic only: a door and a fast exit each,
             # both out to the map they open off
-            "The Drowned Fleet": {(100, 148): ("The Outer Reef", 24, 97), (186, 8): ("The Outer Reef", 24, 97)},
-            "The Tide-Spire": {(90, 168): ("The Holdfasts", 126, 31), (174, 152): ("The Holdfasts", 126, 31)},
-            "The Coral Throne": {(85, 188): ("The Brine Marches", 80, 112), (85, 2): ("The Brine Marches", 80, 112)},
-            "The Black Chimneys": {(20, 158): ("The Glow Plains", 158, 19), (186, 8): ("The Glow Plains", 158, 19)},
-            "The Drowned Lantern": {(95, 188): ("The Lantern Trench", 70, 145),
-                                    (95, 70): ("The Lantern Trench", 70, 145)},
+            "The Drowned Fleet": {(100, 149): ("The Outer Reef", 24, 97), (186, 8): ("The Outer Reef", 24, 97)},
+            "The Tide-Spire": {(90, 169): ("The Holdfasts", 126, 31), (174, 152): ("The Holdfasts", 126, 31)},
+            "The Coral Throne": {(85, 189): ("The Brine Marches", 80, 112), (85, 2): ("The Brine Marches", 80, 112)},
+            "The Black Chimneys": {(20, 159): ("The Glow Plains", 158, 19), (186, 8): ("The Glow Plains", 158, 19)},
+            "The Drowned Lantern": {(95, 189): ("The Lantern Trench", 70, 145),
+                                    (95, 62): ("The Lantern Trench", 70, 145)},
             "Lastglow": {
                 (50, 1): ("The Glow Plains", 90, 16),            # down the Shelf Stair to the plains
             },
@@ -475,7 +475,7 @@ class PortalManager:
             "The Lantern Trench": {
                 (87, 105): ("The Whale Fall", 6, 58),            # in through the whale's tail: a cave
                 (70, 1): ("The Glow Plains", 110, 122),          # back up to the plains
-                (70, 148): ("The Drowned Lantern", 95, 184),     # through the sealed door: the heroic-only dungeon
+                (70, 148): ("The Drowned Lantern", 95, 183),     # through the sealed door: the heroic-only dungeon
             },
 
             # ===== THE SHIMMERING FLATS, and the hive under it =====
