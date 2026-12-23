@@ -9,6 +9,11 @@ Northern Stranglethorn ends at a seam and this one picks the road straight up ag
 sea on the west, same Vine Road - and carries it to the southern seam without ever offering a bed.  You
 walk it or you don't get south.  Everything here hangs off that road:
 
+THE WELLS (redrawn 23 Dec 2026). The middle of the jungle's got holes in it. There are sixteen, they're all as round as a
+coin with sides you can't climb and water at the bottom that's bluer than the sea, and if you put them on a map they
+make a ring. Something hit the ground here a very long time ago and the rock's been rotten in a circle ever since. The
+trolls threw people in them. The Integration's cleaned them out, and nobody's wanted to say what that means.
+
     The Vine Road ........ north seam (100,3) -> south seam (100,177).  Two fords, four spurs
     Veilfall Basin ....... north-west.  A river comes off the shelf, runs west, and goes over a lip into
                            a plunge pool.  The cave mouth sits on the dry shoulder of the lip, so you
@@ -36,6 +41,7 @@ by the baker by name; TRAMPLED is the big one here because the Flats are bare di
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools.handbuilt_central_barrens import BP, DP, BLD, ENT, CP  # noqa: F401
 
 JP = "assets/tiles/echo_isles/props/"
@@ -61,7 +67,6 @@ PORTALS = {(100, 3): "Northern Stranglethorn",
 ARRIVALS = [(100, 5), (100, 175), (40, 59), (150, 101)]
 START = (99, 10)
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # the Vine Road: straight through, north seam to south seam, bending round the worst of the jungle
     "vine":     ([(100, 2), (98, 14), (104, 28), (108, 42), (104, 58), (96, 72), (92, 88), (96, 104),
@@ -82,6 +87,7 @@ ROADS = {
     "coast":    ([(44, 60), (42, 74), (38, 88), (34, 102), (36, 116), (40, 130), (46, 144), (50, 156)], 2.2),
 }
 
+
 RIVERS = [   # (pts, hw_shallow, hw_deep)
     # the Veilfall: off the shelf's western shoulder, west across the zone, over the lip into the pool
     ([(134, 14), (124, 24), (114, 32), (102, 38), (90, 42), (78, 45), (66, 47), (54, 49), (46, 52)],
@@ -91,14 +97,17 @@ RIVERS = [   # (pts, hw_shallow, hw_deep)
 ]
 FORDS = [(107, 37, 8), (68, 47, 8), (70, 156, 8)]
 
+
 LAKES = {
     "plunge": [(36, 68, 10, 7, 0, 0.6)],
     "marsh":  [(44, 164, 15, 9, 0, 0.6), (28, 150, 11, 7, 0, 1.4), (66, 170, 11, 6, 0, 2.1),
                (34, 172, 9, 5, 0, 0.9)],
-    "pools":  [(126, 66, 6, 4, 0, 1.1), (182, 118, 6, 5, 0, 2.0), (108, 152, 5, 4, 0, 0.7),
-               (90, 110, 5, 4, 0, 1.6)],
+    "pools":  [(108, 152, 5, 4, 0, 0.7),
+               ],
 }
 DEEP_SHRINK = {"plunge": 3.4, "marsh": 4.6, "pools": 2.2}
+
+
 
 
 def sea(gx, gy):
@@ -109,46 +118,32 @@ def sea(gx, gy):
 
 ISLETS = [(13, 44, 4, 3, 0, 0.9), (11, 106, 5, 3.5, 0, 2.0)]
 
+
+S = Shapes(W, H, 94)
+#: the wells: (x, y, how big), in a ring round (122,102)
+WELLS = [(68, 128, 6.5), (62, 110, 5.0), (64, 88, 7.0), (76, 72, 5.4), (118, 60, 6.6), (128, 44, 4.6), (134, 68, 4.4), (152, 74, 8.0), (172, 86, 5.6), (180, 104, 7.6), (178, 126, 5.2), (164, 142, 7.4), (142, 152, 5.0), (124, 146, 6.4),
+         (124, 126, 4.4), (86, 120, 4.8), (114, 108, 3.8)]
+CENOTES = S.many([S.ell(x, y, r, r * 0.95, 0, 0.45, seed=1 + i % 9) for i, (x, y, r) in enumerate(WELLS)])
+LIPS = CENOTES.grow(1.6)
+
 # ---- rock
 MESAS = [
     # the Mosh'Ogg Shelf: a ring of mesas with one notch in it, which the shelf road goes through
-    (152, 16, 18, 8, 0), (178, 20, 12, 10, 0), (190, 44, 10, 14, 0), (172, 56, 13, 7, 0),
-    (146, 50, 11, 8, -10), (136, 34, 7, 10, 0), (160, 30, 7, 5, 15), (176, 38, 6, 5, 0),
+    (152, 16, 18, 8, 0), (178, 20, 12, 10, 0), (190, 44, 10, 14, 0), (172, 56, 13, 6, 0), (146, 50, 10, 7, -10), (136, 34, 6, 9, 0), (160, 30, 7, 5, 15), (176, 38, 6, 5, 0),
     # the Veilfall basin walls - the river has to come over them, which is the whole idea
-    (26, 52, 8, 7, 0), (22, 78, 7, 9, 0), (48, 70, 7, 6, 0), (52, 46, 6, 5, 0),
-    # rock in the eastern jungle, round the Flats
-    (168, 88, 7, 6, 0), (172, 116, 8, 7, 0),
+    (26, 52, 8, 7, 0), (22, 78, 7, 9, 0), (48, 70, 6, 5, 0), (52, 46, 6, 5, 0),
     # the east edge
-    (194, 80, 6, 12, 0), (190, 128, 7, 8, 0), (186, 160, 8, 7, 0),
-    # broken ground either side of the south seam
-    (120, 164, 8, 6, 0), (158, 170, 9, 6, 0), (82, 172, 7, 5, 0),
+    (196, 80, 5, 14, 0), (194, 132, 6, 12, 0), (188, 164, 8, 7, 0), (120, 166, 8, 5, 0), (160, 172, 9, 5, 0), (82, 173, 7, 4, 0),
 ]
-RIDGES = [
-    ([(118, 60), (126, 72), (122, 84)], 2.2),
-    ([(132, 110), (140, 120), (136, 132)], 2.2),
-    ([(72, 100), (64, 110), (68, 122)], 2.0),
-    ([(166, 70), (174, 78), (170, 90)], 2.0),
-]
+RIDGES = [([(132, 110), (140, 118), (138, 130)], 2.0)]
 
 # ---- jungle (impassable dense growth): (cx, cy, rx, ry, rot, phase)
 WOODS = [
-    # the north-west: the belt between the coast and the Vine Road
-    (50, 18, 10, 11, 0, 1.2), (62, 34, 9, 10, 0, 0.5), (76, 16, 11, 10, 0, 2.1), (36, 36, 8, 10, 0, 1.7),
-    (88, 30, 9, 10, 0, 0.9), (118, 48, 9, 10, 0, 2.4),
-    # the west-centre, downhill of the basin
-    (58, 72, 9, 11, 0, 0.3), (66, 90, 8, 10, 0, 1.5), (52, 98, 8, 9, 0, 2.2), (60, 116, 9, 10, 0, 0.8),
-    # the east: the solid stuff the Flats are cut out of
-    (128, 78, 10, 11, 0, 1.3), (132, 122, 10, 10, 0, 0.4), (170, 78, 10, 11, 0, 2.0),
-    (176, 104, 9, 10, 0, 1.1), (168, 130, 10, 10, 0, 0.6), (150, 138, 9, 10, 0, 2.5),
-    (186, 92, 7, 9, 0, 1.9),
-    # the south, thinning into the marsh
-    (80, 128, 9, 10, 0, 1.0), (118, 146, 9, 9, 0, 2.3), (84, 160, 8, 8, 0, 0.4),
-    (140, 164, 8, 7, 0, 1.6), (172, 154, 9, 8, 0, 2.1),
+    (52, 20, 9, 10, 0, 1.2), (62, 34, 7, 7, 0, 0.5), (78, 14, 10, 8, 0, 2.1), (36, 38, 7, 8, 0, 1.7), (88, 34, 7, 5, 0, 0.9), (118, 14, 9, 6, 0, 2.4), (52, 84, 6, 7, 0, 0.3), (50, 100, 6, 8, 0, 2.2), (54, 124, 6, 7, 0, 0.8), (84, 100, 6, 9, 0, 1.5),
+    (112, 76, 6, 7, 0, 1.3), (138, 84, 7, 6, 0, 0.4), (166, 72, 6, 5, 0, 2.0), (172, 116, 5, 5, 0, 1.1), (152, 130, 8, 7, 0, 0.6), (110, 134, 5, 7, 0, 2.3), (84, 134, 7, 5, 0, 1.0), (84, 164, 7, 6, 0, 0.4), (142, 166, 8, 6, 0, 1.6), (176, 156, 8, 8, 0, 2.1),
+    (74, 142, 6, 4, 0, 1.8),
 ]
-BELTS = [
-    ([(78, 56), (86, 62), (94, 58)], 2.6),
-    ([(110, 160), (118, 168), (112, 176)], 2.4),
-]
+BELTS = []
 CLEARINGS = [
     (100, 3, 14, 9),           # the north seam
     (100, 177, 15, 9),         # the south seam
@@ -164,12 +159,12 @@ CLEARINGS = [
     (48, 156, 16, 11),         # the marsh landing
 ]
 
-# painting-only patches for the baker
 TRAMPLED = [(150, 100, 16, 11), (152, 112, 11, 7), (150, 88, 9, 6), (138, 106, 8, 5), (160, 110, 7, 5),
             (164, 40, 9, 6), (92, 88, 7, 5)]
 RUIN_STONE = [(40, 58, 8, 6), (164, 40, 10, 7), (150, 100, 9, 6), (122, 94, 5, 4)]
 ROT_PATCHES = [(44, 158, 24, 18), (30, 148, 13, 10), (64, 168, 12, 8)]
 MANGROVE = [(44, 160, 18, 12), (28, 150, 11, 8), (66, 170, 10, 6)]
+
 
 GAPS = [
     ("ell", 100, 3, 9, 7),
@@ -183,10 +178,12 @@ GAPS = [
     ("ell", 48, 156, 9, 7),
 ]
 
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, islets=ISLETS,
-              sea=sea, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"east": 5, "north": 7, "south": 6}, gaps=GAPS, fords=FORDS,
-              thicket=(0.60, 11.0, 1.4))
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, islets=ISLETS, sea=sea, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+                rim={"east": 5, "north": 7, "south": 6}, gaps=GAPS, fords=FORDS, thicket=(0.68, 11.0, 1.4), water=CENOTES, water_deep=0.5, clear=LIPS.grow(1.0))
+dress_module(globals(), SPEC, sunk=[(CENOTES.grow(0.5), 4.6)], rock_h=2.4,
+             ground=[("lime", ("vot_cluster/vot_limestone.png", 1.05), LIPS, 2.2, 0.9)],
+             floor=[("well", ("azshara/ground/az_arcane_water.png", 0.86, 1.05, (0.75, 1.0, 1.05)), CENOTES.grow(-0.2))], glows=[(CENOTES.grow(-0.5), (90, 220, 255), 2.4, 0.22)])
 
 NPC_POSITIONS = {}      # wilderness: its quests come from Grom'gol in the north and Booty Bay in the south
 
@@ -243,6 +240,7 @@ def build_layout():
     L.dead_mask = rot
     saved = L.free_mask.copy()
     L.free_mask = saved & ~rot
+    thin(L, LIPS.grow(1.0), tall=6)
     E.scatter_trees(L, TREES, seed=3401, spacing=3.8)
     L.free_mask = saved
     rot_trees(L)
@@ -411,7 +409,7 @@ def dress(L):
 
     # ---- the fork: where the arena road leaves the Vine Road ----------------------------------------
     P("br_signpost", 90, 92, 5)
-    A("stv_troll_steps", 88, 84, 4, solid=False)
+    A("stv_troll_steps", 86, 86, 4, solid=False)
     A("stv_tree_buttress", 86, 96, 12)
     A("stv_tree_buttress", 100, 84, 12)
 
