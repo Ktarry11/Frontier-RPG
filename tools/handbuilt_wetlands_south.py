@@ -8,6 +8,12 @@ moss, sawgrass and duckweed, alligators in with the crocolisks. It drowned the b
 red dragons broke loose and nest out here, and the Dragonmaw are hunting them. The bayou families' landing is the one
 friendly place on the map.
 
+THE RIVER THAT CAN'T MAKE ITS MIND UP (redrawn 23 Dec 2026). Black Water isn't a lake, it's a river, and it comes out of the
+Drowned Pens and takes eleven bends to cross forty minutes' walk. Every so often it gets bored with a bend and cuts straight
+through the neck of it, and the bend stays behind, full of black water and going nowhere, in the shape of a horseshoe.
+There are seven of those. Something big lives in most of them, and the loose reds nest in the middle of two, because
+there's only one way in.
+
     The North Road ........ north edge (124,2): up into Wetlands North
     The Menethil Road ..... west edge (2,30): to Menethil Harbor's south gate
     The Families' Landing . west (40,62): the bayou families' camp on the one dry bank for a mile
@@ -26,9 +32,11 @@ HARD CONTRACTS (world/portal_manager.py)
   (168, 70)   <-> The Drowned Pens      the cave
   (196, 150)  <-> Badlands North        the Dun Algaz pass, when the Badlands go in (fails safe until then)
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/wetlands/baked_south"
@@ -65,13 +73,8 @@ ROADS = {
     "blackwater": ([(84, 44), (92, 62), (100, 80), (104, 100), (108, 122), (112, 150)], 2.4),
 }
 
-RIVERS = [   # the bayou's channels: wide, slow, black (pts, shallow half-width, deep half-width)
-    ([(0, 104), (24, 100), (48, 96), (72, 98), (96, 104), (120, 100), (144, 90), (170, 92), (200, 96)], 5.0, 2.6),
-    ([(76, 0), (78, 20), (72, 34), (62, 46)], 3.0, 1.0),
-    ([(150, 170), (148, 150), (152, 128), (164, 112), (178, 100)], 4.4, 2.0),
-]
-#: where the roads cross the channels the deep core stops: logs, a fallen cypress, the families' boardwalks
-FORDS = [(52, 97, 7), (104, 102, 7), (66, 41, 6), (150, 152, 7), (186, 97, 6)]
+RIVERS = []
+FORDS = []
 
 
 #: the bayou's broken water: wide wading flats with black cores (cx, cy, rx, ry, rot, phase)
@@ -79,17 +82,11 @@ LAKES = {
     "flats": [(90, 30, 14, 6, 0.2, 0.4), (104, 54, 9, 5, -0.3, 1.2), (60, 26, 8, 5, 0.5, 2.0),
               (126, 64, 8, 5, -0.6, 1.6)],
     # the bayou proper: wading water spread wide under the cypress, only its middles deep
-    "bayou": [(96, 112, 46, 16, 0.05, 0.3), (40, 128, 30, 18, 0.3, 1.1), (150, 120, 30, 14, -0.2, 2.2),
-              (110, 148, 34, 10, 0.1, 1.7), (30, 92, 16, 10, 0.4, 0.7), (72, 80, 14, 8, 0.6, 1.8),
-              (176, 92, 14, 10, 0.2, 2.9)],
-    "black": [(120, 128, 12, 7, 0.1, 0.9), (40, 146, 10, 6, 0.3, 1.3), (176, 128, 9, 7, 0.2, 2.6),
-              (16, 130, 7, 10, 0, 0.5)],
+    "bayou": [(150, 134, 9, 5, -0.2, 2.2), (92, 156, 10, 4, 0.1, 1.7)],
 }
-DEEP_SHRINK = {"flats": 3.6, "bayou": 12.0, "black": 2.6}
+DEEP_SHRINK = {"flats": 3.6, "bayou": 9.0, "black": 2.6}
 #: dry hummocks in the bayou where the cypress stands and the gators haul out, and the nesting isles
-ISLETS = [(124, 130, 7, 5, 0.3, 1.1), (112, 122, 4, 3, 0, 0.4), (178, 128, 5, 4, 0, 2.2), (40, 146, 5, 3, 0.2, 0.8),
-          (70, 118, 6, 4, 0.5, 1.4), (90, 102, 5, 3, -0.4, 2.0), (138, 108, 6, 4, 0.2, 0.6),
-          (52, 112, 5, 4, 0.7, 1.9), (160, 140, 5, 3, 0, 2.4), (24, 118, 4, 5, 0, 0.3), (100, 146, 6, 3, 0.1, 1.0)]
+ISLETS = []
 
 # ---- rock: Grim Batol's mountain on the east edge, the pass's walls, the hill the landing sits under
 MESAS = [
@@ -136,11 +133,34 @@ GAPS = [
     ("ell", 40, 62, 10, 7), ("ell", 146, 40, 10, 7), ("ell", 184, 56, 6, 5),
 ]
 
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, islets=ISLETS,
+S = Shapes(W, H, 99)
+BLACK_WATER = [(206, 96), (190, 92), (180, 104), (166, 114), (152, 106), (152, 90), (139, 82), (126, 90), (126, 108), (115, 120), (102, 114), (98, 98), (90, 82), (78, 88), (80, 106), (78, 124), (64, 134), (53, 126), (58, 110), (52, 96), (38, 96),
+               (32, 112), (36, 128), (24, 138), (10, 132), (-6, 138)]
+
+
+def _oxbow(x, y, r, opens, squash=0.86):
+    """A bend the river left behind: a horseshoe round (x, y), open the way it points (degrees)."""
+    a = [math.radians(opens + d) for d in range(48, 313, 12)]
+    n = len(a)
+    return S.stroke([(x + r * math.cos(t), y + r * math.sin(t) * squash) for t in a], [2.0 + 4.4 * math.sin(math.pi * k / (n - 1)) for k in range(n)], 0.6, seed=int(x) % 9 + 1)
+
+
+#: the seven horseshoes: (x, y, how big, which way they open)
+_BENDS = [(124, 131, 13, -60), (177, 128, 11.5, 200), (96, 138, 10, 20), (40, 146, 9.5, 250), (112, 62, 9, 100), (66, 74, 8, 0), (20, 88, 8, 300)]
+_ROADS = S.many([S.stroke(p, w + 2.8) for p, w in ROADS.values()])
+_PLACES = S.many([S.ell(x, y, rx, ry, seed=2) for (x, y, rx, ry) in ((40, 62, 12, 9), (146, 40, 12, 9), (168, 74, 8, 7), (184, 56, 7, 6), (HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5), (105, 87, 5, 4), (66, 116, 5, 4))])
+RIVER = S.stroke(BLACK_WATER, [9.0, 8.4, 8.0, 8.4, 7.6, 8.0, 8.4, 7.6, 8.2, 8.6, 7.8, 8.0, 8.4, 7.8, 8.0, 8.6, 8.8, 8.0, 7.6, 8.0, 8.2, 8.0, 8.6, 9.4, 10.0, 11.0], 0.8, seed=3)
+HORSESHOES = S.many([_oxbow(*b) for b in _BENDS])
+BLACK = (RIVER + HORSESHOES) - _ROADS - _PLACES
+#: the outside of every bend's been cut away and the inside's silted up
+MUD = (RIVER + HORSESHOES).grow(3.2)
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, islets=ISLETS,
               mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
               rim={}, rock_rim={"north": 4, "east": 5, "south": 5, "west": 4}, gaps=GAPS, fords=FORDS,
-              thicket=None)
-
+              thicket=None, water=BLACK, water_deep=1.3, clear=(RIVER + HORSESHOES).grow(1.4))
+dress_module(globals(), SPEC, sunk=[(BLACK, 1.1)], rock_h=2.4,
+             ground=[("mud", ("feralas/ground/fe_river_mud.png", 0.85, 0.85), MUD, 1.35, 1.8), ("walk", ("azshara/ground/az_plank_walk.png", 0.72, 0.7), _ROADS & (RIVER + HORSESHOES).grow(1.2), 3.4, 0.3)])
 
 def plaza_field(P, wp):
     """Grim Batol's flagged approach."""
@@ -212,6 +232,7 @@ def build_layout():
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
     open_ground(L)
+    thin(L, BLACK.grow(1.2))
     E.scatter_trees(L, TREES, seed=7201, spacing=5.2, grove_keep=0.6)
     sprinkle(L)
     E.seal_unreachable(L, START)
