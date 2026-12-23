@@ -31,59 +31,24 @@ THE STORM HEART
                                 thirds it calls in conduits that feed it every turn they stand; at a third it overloads
                                 and the clock starts.
 
-The raid's elites can't be stunned (combat/encounters/gallery_zero.steady). Lines say what happens, plainly.
+The raid's elites can't be stunned (combat/encounters/raid.RaidTrash). Lines say what happens, plainly.
 """
 import random
 
 from combat.encounters import boss
 from combat.encounters.base import tank_of, warn, unwarn
-from combat.encounters.gallery_zero import steady
 from combat.encounters.patterns import M, Patterned
+from combat.encounters.raid import RaidBoss, RaidTrash
 
 ISSELT, BRANNOC = "Isselt the Grafted", "Brannoc the Grafted"
 
 
-class ForgeBoss(Patterned):
-    """Level 60, raid strength, three phases, like the other T1 raids."""
-    KIT = (0.85, 0.85)
-    PHASES = (0.66, 0.33)
-    OPEN = ""
-
-    def start(self):
-        super().start()
-        if self.OPEN:
-            self.say(self.OPEN)
-        self.begin()
-
-    def begin(self):
-        pass
-
-    def sig(self):
-        return False
-
-    def boss_turn(self):
-        for i, line in enumerate(self.PHASES):
-            if self.crossed(line, f"p{i + 2}"):
-                self.phase = i + 2
-                if i < len(self.PHASE_LINES):
-                    self.say(self.PHASE_LINES[i])
-                self.on_phase(self.phase)
-        if self.sig():
-            return True
-        return super().boss_turn()
-
-    def on_phase(self, phase):
-        pass
+class ForgeBoss(RaidBoss):
+    """The Underforge's bosses."""
 
 
-class ForgeTrash(Patterned):
-    KIT = (1.0, 1.0)
-    ELITE = False
-
-    def start(self):
-        super().start()
-        if self.ELITE:
-            steady(self)
+class ForgeTrash(RaidTrash):
+    RAID = "underforge"
 
 
 # ====================================================================== the Thanes' Watch
@@ -368,7 +333,7 @@ class KharadSealWarden(ForgeTrash):
 
 
 @boss("Lancer Prime Kaedris")
-class LancerPrimeKaedris(ForgeTrash):
+class LancerPrimeKaedris(ForgeBoss):
     """The copy of their greatest lancer copies the one in front of it: every few turns it takes the tank's own guard
     for itself, half the tank's armour, for three turns."""
     ELITE = True

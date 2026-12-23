@@ -12,12 +12,11 @@ the whole party bracing for the soaks.
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
+from combat.encounters.raid import RaidBoss
 
 
-class Leviathan(Patterned):
-    """Level 60, out in the open, raid-level: the kit hits like a heroic last boss's."""
-    KIT = (0.85, 0.85)
-    PHASES = (0.66, 0.33)
+class Leviathan(RaidBoss):
+    """The sea's seven: out in the open, raid strength."""
 
 
 @boss("Grandmother Coil")

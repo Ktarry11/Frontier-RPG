@@ -18,60 +18,25 @@ whom the naga have got wrong: "They don't know what the gods look like....so it 
                           He seals someone away in the dark, and the party has to break them out. Each phase another
                           piece of the naga's mould tears off him, and every piece that goes lets more of him through.
 
-The raid's elites can't be stunned (Gallery Zero's rule, combat/encounters/gallery_zero.steady). Lines say what
+The raid's elites can't be stunned (Gallery Zero's rule, combat/encounters/raid.RaidTrash). Lines say what
 happens, plainly, and never name what he is.
 """
 import random
 
 from combat.encounters import boss
 from combat.encounters.base import tank_of, warn, unwarn
-from combat.encounters.gallery_zero import steady
 from combat.encounters.patterns import M, Patterned
+from combat.encounters.raid import RaidBoss, RaidTrash
 
 LOW, HIGH, BROKEN = "Chorus Siren, the Low Voice", "Chorus Siren, the High Voice", "Chorus Siren, the Broken Voice"
 
 
-class SunlessBoss(Patterned):
-    """Level 60, raid strength, three phases, like Gallery Zero's."""
-    KIT = (0.85, 0.85)
-    PHASES = (0.66, 0.33)
-    OPEN = ""
-
-    def start(self):
-        super().start()
-        if self.OPEN:
-            self.say(self.OPEN)
-        self.begin()
-
-    def begin(self):
-        pass
-
-    def sig(self):
-        return False
-
-    def boss_turn(self):
-        for i, line in enumerate(self.PHASES):
-            if self.crossed(line, f"p{i + 2}"):
-                self.phase = i + 2
-                if i < len(self.PHASE_LINES):
-                    self.say(self.PHASE_LINES[i])
-                self.on_phase(self.phase)
-        if self.sig():
-            return True
-        return super().boss_turn()
-
-    def on_phase(self, phase):
-        pass
+class SunlessBoss(RaidBoss):
+    """The Sunless Call's bosses."""
 
 
-class SunlessTrash(Patterned):
-    KIT = (1.0, 1.0)
-    ELITE = False
-
-    def start(self):
-        super().start()
-        if self.ELITE:
-            steady(self)
+class SunlessTrash(RaidTrash):
+    RAID = "sunless_call"
 
 
 # ====================================================================== the boat

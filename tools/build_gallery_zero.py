@@ -175,6 +175,9 @@ ROWS = {
     "Crystal Seal": ("elemental_bruiser", [
         buff("Holds Still", 99, {"armor": 0}, 1),
     ], {"health": 1.0, "damage": 1.0}, False, "add"),
+    "The Open Door": ("elemental_bruiser", [
+        buff("Stands Open", 99, {"armor": 0}, 1),
+    ], {"health": 1.0, "damage": 1.0}, False, "add"),
 }
 
 #: creature -> its sprite (assets/creatures/<id>.png, Kyle's sheet GZ1)
@@ -184,7 +187,7 @@ SPRITE = {SANNORETH: "gz_sannoreth", COUNTERPART: "gz_counterpart", HINGE: "gz_h
           "Mosaic Sentinel": "gz_mosaic_sentinel", "Glass Flutter": "gz_glass_flutter",
           "Antechamber Keeper": "gz_antechamber_keeper", "Door-Kept": "gz_door_kept",
           "Unfinished Thing": "gz_unfinished_thing", "Breach Hound": "gz_breach_hound",
-          "Grown Copy": "gz_counterpart", "Crystal Seal": "gz_echo_shard"}
+          "Grown Copy": "gz_counterpart", "Crystal Seal": "gz_echo_shard", "The Open Door": "gz_open_door"}
 
 #: each creature's fitted health and damage (tools/sim_gallery_zero.py); filled in by the tuning pass
 TUNE_PATH = ROOT / "data/raids/gallery_zero_tune.json"
@@ -192,7 +195,7 @@ ENCOUNTERS = ROOT / "data/creatures/encounters.json"
 #: the map's parent, for its encounter table (like the Hollow Geode and the Deep Bloom)
 PARENT = "The Crystalline Underdark"
 #: what only a fight calls in
-ADDS = ("Grown Copy", "Crystal Seal")
+ADDS = ("Grown Copy", "Crystal Seal", "The Open Door")
 
 
 def kit_id(name):
