@@ -9,6 +9,11 @@ the tower in the south. The old road to the Swamp of Sorrows still leaves to the
 shut it. What's new is the middle: this is where the leylines tore. The ground is ash and old dust, and the further
 in you go the less time behaves.
 
+THE WAVE (redrawn 23 Dec 2026). When the leylines tore, the ground went out from under the wheel in rings, the way water
+does when you drop a stone in it. Then it stopped. The rings are still standing there. There are five of them, higher
+than your head, with the crests curled over and the grass still on them, and dust hanging off the edge that hasn't come
+down. You walk to the rupture through the gaps, and every one you go through it gets quieter.
+
     West road ............ west edge (4,62): from Deadwind West, to the rim of the gorge
     The Sleeping Gorge ... the chasm down the west of the map. The road goes down into it at (58,60) and follows the
                            floor south. A black stream runs along it, and in one stretch it has stopped. The old high
@@ -31,9 +36,11 @@ HARD CONTRACTS (world/portal_manager.py)
   portals  Deadwind West (4,62) <-> its east road (196,62); The Exclusion Zone (152,93) <-> its way out;
            The Drowned Seep (30,145) <-> its way out
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/deadwind/baked_east"
@@ -89,13 +96,13 @@ MESAS = [
     (172, 146, 16, 12, 0),                                                        # Karazhan's crag
     (98, 20, 12, 7, 0),                                                           # the cliff the slide hangs on
     (28, 134, 8, 6, 0),                                                           # the hill over the Drowned Seep
-    (130, 52, 6, 5, 0), (182, 80, 7, 9, 0), (24, 84, 6, 5, 0), (130, 108, 6, 4, 0),
+    (24, 84, 6, 5, 0),
 ]
 RIDGES = []
 
 # ---- what's left of the forest: (cx, cy, rx, ry, rot, phase)
 WOODS = [
-    (120, 38, 8, 6, 0, 1.0), (182, 50, 8, 12, 0, 0.4), (126, 100, 6, 6, 0, 2.0), (186, 98, 6, 8, 0, 1.4),
+    (188, 40, 5, 8, 0, 0.4), (118, 26, 6, 5, 0, 1.0),
     (28, 32, 10, 8, 0, 0.6), (18, 104, 6, 10, 0, 2.3), (150, 30, 10, 7, 0, 1.1),
 ]
 BELTS = []
@@ -127,11 +134,23 @@ GAPS = [
     ("ell", 96, 44, 6, 4),
 ]
 
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
+S = Shapes(W, H, 97)
+WHEEL = (152, 94)
+_KEEP = S.many([S.stroke(p, w + 5.4) for p, w in ROADS.values()] + [S.ell(x, y, rx, ry, seed=2) for (x, y, rx, ry) in CLEARINGS if (x, y) not in ((152, 90), (112, 70))] +
+               [S.ell(112, 71, 12, 8.5, seed=3), S.poly([(-20, -20), (88, -20), (88, 130), (142, 128), (200, 134), (220, 220), (-20, 220)], 1.0, seed=4)])
+#: the rings of ground, stopped on their way out: (how far, how thick)
+RINGS = [S.ring(WHEEL[0], WHEEL[1], r, w, 1.1, seed=5 + i, squash=0.88) for i, (r, w) in enumerate(((20, 2.6), (30, 3.2), (41, 3.8), (53.5, 4.2), (67, 4.4)))]
+_SPLIT = S.many([S.stroke([WHEEL, (WHEEL[0] + 90 * math.cos(math.radians(a)), WHEEL[1] + 90 * math.sin(math.radians(a)))], [5.0, 11.0], 0.8, smooth=False, seed=6) for a in (-118, -72, -28, 22, 150)])
+CRESTS = S.many(RINGS) - _KEEP - _SPLIT
+TROUGHS = S.many([S.ring(WHEEL[0], WHEEL[1], r, 5.0, 0.8, seed=8 + i, squash=0.88) for i, r in enumerate((25, 35.5, 47, 60))]) - S.poly([(-20, -20), (90, -20), (90, 132), (142, 130), (200, 134), (220, 220), (-20, 220)], 1.0, seed=4)
+
+SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
               mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
               rim={}, rock_rim={"north": 9, "east": 7, "south": 7, "west": 5}, gaps=GAPS, fords=FORDS,
-              thicket=(0.74, 9.0, 0.6))
-
+              thicket=(0.74, 9.0, 0.6), rock=CRESTS, clear=CRESTS.grow(2.0))
+dress_module(globals(), SPEC, sunk=[(CRESTS, -1.0), (TROUGHS, 1.4)], rock_h=2.6,
+             ground=[("trough", ("deadwind/ground/dw_aged_dust.png", 1.0), TROUGHS, 1.3, 2.0), ("flung", ("deadwind/ground/dw_scree.png", 1.0), CRESTS.grow(2.0), 1.2, 1.4)],
+             floor=[("crest", ("deadwind/ground/dw_shattered_time.png", 0.95), CRESTS)], glows=[(CRESTS.grow(-1.2), (150, 130, 255), 1.6, 0.16)])
 
 def plaza_field(P, wp):
     """Stained rings of old seep round the rupture."""
@@ -200,6 +219,7 @@ def build_layout():
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
     open_ground(L)
+    thin(L, CRESTS.grow(1.5))
     E.scatter_trees(L, TREES, seed=5601, spacing=6.4, grove_keep=0.6)
     sprinkle(L)
     E.seal_unreachable(L, START)
