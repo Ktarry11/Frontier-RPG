@@ -21,10 +21,16 @@ tools/bake_ashenvale.py), the cleansed heart of the forest.
 HARD CONTRACTS (world/portal_manager.py)
   portal   (3,44) -> South Felwood (100,118);  arrival (5,44)
   NPC ids  es_*, written by tools/sync_emerald_sanctuary_npcs.py from NPC_POSITIONS
+
+THE EMERALD (redrawn 23 Dec 2026). What you'd tell a friend: from the watchtower you can see it's cut like a stone. The clearing's got eight straight sides, and the grass
+grows in facets, light, dark, light, dark, with edges you could rule a line by. The druids say Ysera's got one eye open. The furbolgs say it's
+always been like that and what's everybody staring at.
 """
+import math
 import sys
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "emerald_sanctuary"
 NAME = "Emerald Sanctuary"
@@ -60,6 +66,16 @@ DECK_PAINT = False
 BLUEBELL_PATCHES = [(50, 74, 12, 6), (84, 60, 6, 4), (20, 58, 6, 4), (70, 26, 6, 4)]
 LUSH = 1.0
 GRADE = (1.40, 1.14)
+
+# ---- the stone and its facets
+S = Shapes(W, H, 415)
+_out = [(24, 4), (78, 4), (100, 24), (102, 60), (80, 84), (26, 84), (4, 62), (4, 24)]
+_in = [(34, 24), (68, 24), (82, 36), (82, 52), (68, 64), (34, 64), (22, 52), (22, 36)]
+LAND = S.poly(_out, 0.35, smooth=False, seed=1) + S.rect(-4, 38, 10, 52, 0.4, seed=2)
+_facet = lambda k: S.poly([_out[k], _out[(k + 1) % 8], _in[(k + 1) % 8], _in[k]], 0.0)                         # noqa: E731
+PALE, DEEP = S.many([_facet(0), _facet(7), _facet(6)]), S.many([_facet(2), _facet(3), _facet(4)])
+TABLE = S.poly(_in, 0.0)
+EDGES = S.many([S.stroke([_in[k], _in[(k + 1) % 8]], 0.9, 0.0, smooth=False) for k in range(8)] + [S.stroke([_in[k], _out[k]], 0.8, 0.0, smooth=False) for k in range(8)]) & LAND.grow(-0.6)
 
 NPC_POSITIONS = {
     # the four who lead it
@@ -135,6 +151,8 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[(TABLE, -0.5)], ground=[("pale", ("moonglade/ground/mg_grass.png", 1.02, 0.85), PALE, 1.8, 0.2), ("deep", ("moonglade/ground/mg_grass.png", 0.60, 0.9, (0.8, 1.0, 1.05)), DEEP, 1.8, 0.2),
+             ("table", ("moonglade/ground/mg_grass.png", 0.84, 0.9, (0.88, 1.02, 1.0)), TABLE, 1.4, 0.2), ("edge", ("moonglade/ground/mg_grass.png", 1.45, 0.5), EDGES, 3.4, 0.1)])
 
 #: the districts, where the townsfolk live (Kyle, 22 Nov 2026: "ensure ALL towns are actually populated"; names made up to
 #: fit). (key, x, y, w, h, display name)
