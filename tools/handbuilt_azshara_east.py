@@ -111,10 +111,10 @@ ISLETS = [(177, 110, 15, 22, 0, 0.9), (157, 110, 9, 3.2, 0, 0.0)]
 
 S = Shapes(W, H, 85)
 PALACE = (216, 110)                # where the middle of it all was
-_RINGS = [32, 45, 58, 72, 87, 103, 120, 138, 157, 177, 198]
+_RINGS = [32, 45, 58, 72, 87, 103, 120, 138]                # the forest's had the rest
 _SPOKES = [-82, -70, -58, -47, -36, -25, -13, 0, 13, 25, 36, 47, 58, 70, 82]
 STREETS = S.many([S.ring(*PALACE, r, 3.4, 0.25, seed=2 + i % 5) for i, r in enumerate(_RINGS)] +
-                 [S.stroke([(PALACE[0] - 24 * math.cos(math.radians(a)), PALACE[1] + 24 * math.sin(math.radians(a))), (PALACE[0] - 236 * math.cos(math.radians(a)), PALACE[1] + 236 * math.sin(math.radians(a)))],
+                 [S.stroke([(PALACE[0] - 24 * math.cos(math.radians(a)), PALACE[1] + 24 * math.sin(math.radians(a))), (PALACE[0] - 140 * math.cos(math.radians(a)), PALACE[1] + 140 * math.sin(math.radians(a)))],
                            3.0, 0.25, smooth=False, seed=7 + i % 5) for i, a in enumerate(_SPOKES)])
 
 
@@ -127,8 +127,8 @@ def _block(ring, spoke):
 
 
 #: the blocks the forest's filled right up. The rest are open, with a tree or two.
-_FULL = [(i, j) for i in range(4, 10) for j in range(1, 13) if (i * 5 + j * 3 + i * j) % 7 in (0, 1, 2, 5)]
-GROWN = S.many([_block(i, j) for i, j in _FULL])
+_FULL = [(i, j) for i in range(4, len(_RINGS) - 1) for j in range(1, 13) if (i * 5 + j * 3 + i * j) % 7 in (0, 1, 2, 5)]
+GROWN = S.many([_block(i, j) for i, j in _FULL] + [S.ell(x, y, 5.5 + (i * 5) % 4, 5 + (i * 3) % 4, i * 40, 2.2, seed=3 + i % 7) for i, (x, y) in enumerate(S.scatter(4, 8, 74, 196, 19, seed=9, jitter=0.4))])
 DRY = S.poly([(-20, -20), (150, -20), (140, 60), (138, 200), (-20, 220)], 2, seed=9)
 
 MESAS = []
