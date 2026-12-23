@@ -1,29 +1,27 @@
 """
 Hand-built Searing Gorge: the Cauldron (200x170), levels 48-52 (claude/badlands_gorge_steppes_brief.md).
+Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-The hot side of the Seam. Past Thorium Point the rim drops into the open rift: a river of lava runs down the middle
-where the two crusts grind together, black crust round it, and fissures splitting off it that weren't there last week.
-Ragnaros's loyalist Dark Irons hold the Cauldron and mean to feed the rift; the Firelord's elementals come up out of
-it. At the south end Blackrock Mountain stands over everything, its gate sealed (Kyle: "we set it up but no dungeon
-yet"), and the road runs on south-east toward the Burning Steppes.
+IT'S AN ACTUAL CAULDRON. One round pit, half a mile across, going down in rings like a pot's been turned out of the ground, with a lake of
+lava at the bottom of it and a road across the lake on what's cooled. Ragnaros's loyalist Dark Irons hold the rings and mean to feed the
+fire; the Firelord's elementals come up out of it. At the south end Blackrock Mountain stands over everything, its gate sealed.
 
     The Thorium Descent ... north (100,16): down from Thorium Point's south gate                       48-49
-    The Black Crust ....... north-west (40,50): cooled lava fields, golems and lava spiders            48-50
-    The Seam .............. the middle: the lava river, its crust bridges and the fissures             49-51
-    The Slag Works ........ east (156,60): the loyalists' smelters and slag heaps                       49-50
-    The Firelord's Camp ... west (40,118): the loyalist priests' camp round a fire altar                50-51
-    The Cinder Rise ....... south-east (154,126): where the fire elementals come up                     50-52
-    The Blackrock Gate .... south (96,152): Blackrock Mountain's sealed gate                            51-52
+    The Black Crust ....... north-west (40,50): cooled lava on the top ring, golems and lava spiders   48-50
+    The Seam .............. the middle: the lava lake, the road over it, and the river it lets out     49-51
+    The Slag Works ........ east (156,60): the loyalists' smelters, on the second ring                 49-50
+    The Firelord's Camp ... west (40,118): the loyalist priests' camp round a fire altar               50-51
+    The Cinder Rise ....... south-east (154,126): where the fire elementals come up                    50-52
+    The Blackrock Gate .... south (96,152): Blackrock Mountain's sealed gate                           51-52
 
-HARD CONTRACTS (world/portal_manager.py)
-  (100, 2)    <-> Thorium Point        its Cauldron gate (70,108)
-  (198, 150)  <-> The East Steppes     the Steppes road (5,64)
-  (184, 120)  <-> The Seam Below       the cave under the cinder rise
-  Blackrock Mountain's gate (96,160) is a picture and a sealed door, not a portal.
+HARD CONTRACTS (world/portal_manager.py): (100,2) Thorium Point, (198,150) the East Steppes, (184,120) the Seam Below.
+Blackrock Mountain's gate (96,160) is a picture and a sealed door, not a portal.
+The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/searing_gorge/baked_cauldron"
@@ -41,66 +39,61 @@ PORTALS = {(100, 2): "Thorium Point", (198, 150): "The East Steppes", (184, 120)
 ARRIVALS = [(100, 5), (195, 150), (184, 123)]
 START = (100, 8)
 
-# ------------------------------------------------------------------ the plan
-ROADS = {
-    # down from Thorium Point, south along the Seam's east side to the Blackrock gate
-    "descent":  ([(100, 1), (102, 16), (112, 34), (124, 52), (128, 76), (122, 100), (110, 122), (100, 140),
-                  (96, 152)], 3.2),
-    # west across the Seam's northern bridge to the black crust
-    "crust":    ([(102, 16), (84, 26), (66, 40), (44, 50)], 2.8),
-    # east to the slag works
-    "works":    ([(124, 52), (142, 56), (158, 60)], 2.8),
-    # across the southern bridge to the Firelord's camp
-    "camp":     ([(110, 122), (88, 118), (64, 116), (42, 118)], 2.8),
-    # south-east past the cinder rise to the Steppes road
-    "steppes":  ([(100, 140), (130, 140), (154, 132), (176, 142), (199, 150)], 3.0),
-}
-
-#: THE SEAM: lava down the middle where the two crusts grind (shallow = black crust you can walk, deep = molten).
-#: Its crust bridges are the fords.
-RIVERS = [([(150, 2), (128, 20), (96, 36), (82, 60), (90, 84), (78, 104), (84, 128), (66, 150), (56, 168)],
-           7.5, 5.5),
-          # a fissure splitting off east toward the cinder rise
-          ([(90, 84), (112, 92), (138, 104), (158, 112)], 4.5, 3.0)]
-FORDS = [(108, 26, 9.0), (84, 118, 9.0), (123, 99, 7.0)]
-#: lava pools: the Firelord's altar pool, the slag works' run-off, the cinder rise's vent
-LAKES = {"lava": [(36, 124, 6, 4, 0.2, 0.6), (166, 50, 5, 3, 0, 1.4), (160, 128, 7, 5, 0.4, 2.2),
-                  (40, 40, 4, 3, 0, 3.1)]}
-DEEP_SHRINK = {"lava": 1.6}
-
-MESAS = [
-    (20, 80, 10, 14, 0), (60, 84, 6, 5, 0), (146, 88, 8, 6, 0), (178, 92, 8, 14, 0), (20, 150, 10, 8, 0),
-    (130, 160, 14, 6, 0), (176, 26, 10, 8, 0), (52, 14, 12, 6, 0), (140, 30, 6, 4, 0),
-    # Blackrock Mountain's foot, either side of its gate
-    (74, 164, 14, 8, 0), (120, 164, 14, 8, 0),
-]
-RIDGES = [
-    ([(150, 150), (164, 156), (176, 164)], 3.0),
-]
-WOODS = []
-BELTS = []
-CLEARINGS = [(42, 118, 12, 8), (158, 60, 12, 8), (154, 128, 12, 9), (96, 150, 10, 6)]
-#: obsidian glass where lava cooled fast
-BLUEBELL_PATCHES = [(44, 52, 16, 10), (150, 108, 10, 6)]
-#: ash fields round the cinder rise
-CORRUPT_PATCHES = [(154, 128, 16, 12), (100, 150, 10, 6)]
-#: the slag works' slag, the Firelord's camp's burned ground
-BURNED_PATCHES = [(158, 60, 12, 8), (42, 118, 10, 7)]
-#: the loyalists' flagstones before the Blackrock gate
-PAVED_PATCHES = [(96, 152, 8, 5)]
 LUSH = 0.0
+PAVED_PATCHES = [(96, 152, 8, 5)]
+BURNED_PATCHES = [(158, 60, 12, 8), (42, 118, 10, 7)]
+CORRUPT_PATCHES = [(154, 128, 16, 12), (100, 150, 10, 6)]
+BLUEBELL_PATCHES = [(44, 52, 16, 10), (150, 108, 10, 6)]
 
+ROADS = {
+    # down from Thorium Point, round the lake's east side ring by ring, to the Blackrock gate
+    "descent":  ([(100, 1), (101, 16), (108, 30), (122, 44), (130, 60), (132, 82), (126, 102), (114, 118), (104, 134), (96, 150)], 3.2),
+    # west to the black crust, along the top ring
+    "crust":    ([(101, 16), (84, 24), (62, 34), (44, 48)], 2.8),
+    # east to the slag works
+    "works":    ([(130, 58), (144, 58), (158, 60)], 2.8),
+    # over the river the lake lets out, to the Firelord's camp
+    "camp":     ([(114, 118), (98, 119), (84, 118), (64, 117), (42, 118)], 2.8),
+    # straight over the lake on the crust
+    "over":     ([(131, 80), (112, 78), (92, 80), (72, 78), (54, 76), (46, 62), (44, 48)], 2.4),
+    # south-east past the cinder rise to the Steppes road
+    "steppes":  ([(102, 138), (130, 140), (154, 134), (176, 142), (199, 150)], 3.0),
+}
+S = Shapes(W, H, seed=48)
+C = (92, 79)
+LAKE = S.ell(C[0], C[1], 27, 22.5, 0, 1.3, seed=1)
+CRUST = S.stroke([(120, 80), (112, 78), (92, 80), (72, 78), (62, 78)], 6.0, rough=0.7, seed=2) + S.ell(92, 79, 7.5, 6, 0, 0.8, seed=3)
+OUTLET = S.stroke([(86, 98), (83, 110), (85, 122), (76, 138), (64, 152), (56, 176)], (7, 7, 8, 8, 9, 11), rough=0.9, seed=4)
+INLET = S.stroke([(158, -6), (146, 12), (128, 24), (116, 40), (106, 58)], (5, 6, 5, 5, 6), rough=0.8, seed=5)
+FISSURE = S.stroke([(130, 112), (142, 108), (156, 114), (168, 112)], (2, 5, 6, 3), rough=0.8, seed=6)
+POOLS = S.many([S.ell(36, 126, 7, 4.5, 10, 0.7, seed=7), S.ell(168, 50, 6, 3.6, 0, 0.7, seed=8), S.ell(160, 127, 8, 5, 20, 0.8, seed=9), S.ell(30, 54, 5, 3.4, 0, 0.6, seed=10)])
+LAVA = ((LAKE - CRUST) + OUTLET + INLET + FISSURE + POOLS)
+#: the rings: cliffs all the way round, each a step up from the last, with a ramp wherever there's a road and a few besides
+RINGS = [S.ring(C[0], C[1], r, w, 0.7, seed=11 + i, squash=q) for i, (r, w, q) in enumerate([(41, 3.0, 0.84), (60, 3.4, 0.84), (81, 3.8, 0.84)])]
+RAMPS = S.many([S.stroke([C, (x, y)], w, smooth=False) for (x, y, w) in ((20, 60, 9), (30, 130, 9), (150, 150, 9), (178, 60, 9), (92, 190, 14), (108, -20, 13), (160, 14, 7), (4, 96, 7), (190, 104, 8))])
+LANDINGS = S.many([S.ell(40, 46, 13, 9, 0, 1, seed=15), S.ell(158, 58, 15, 11, 0, 1, seed=16), S.ell(40, 116, 17, 11, 0, 1, seed=17), S.ell(156, 128, 19, 12, 0, 1, seed=18),
+                   S.ell(96, 150, 15, 9, 0, 1, seed=19), S.ell(94, 28, 7, 5, 0, 1, seed=20)])
+RIM = S.outside(S.ell(98, 84, 101, 82, 0, 3.2, seed=21) + S.poly([(150, 138), (220, 140), (220, 160), (150, 158)], 1.5, seed=22) + S.rect(90, -30, 110, 16)
+                + S.poly([(172, 108), (192, 112), (192, 130), (172, 132)], 1.2, seed=23) + S.ell(188, 14, 8, 8, 0, 1, seed=24) + S.stroke([(188, 14), (166, 26)], 8)
+                + S.poly([(6, 130), (30, 124), (36, 150), (14, 150)], 2, seed=25))
+FORDS = [(84, 118, 9.0), (123, 32, 8.0)]
+RIVERS, WOODS, BELTS = [], [], []
+LAKES, DEEP_SHRINK = {}, {}
+NO_FOAM = [(100, 85, 400)]
+CLEARINGS = [(158, 58, 12, 8), (42, 116, 12, 8), (96, 150, 10, 6)]
 HIDDEN_DOOR = (190, 12)
-GAPS = [
-    ("ell", 100, 2, 6, 5), ("ell", 198, 150, 6, 6),
-    ("ell", 42, 118, 10, 7), ("ell", 158, 60, 10, 7), ("ell", 96, 152, 8, 5), ("ell", 184, 122, 5, 4),
-    ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
-]
-
-SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={}, rock_rim={"north": 6, "east": 5, "south": 6, "west": 5}, gaps=GAPS, fords=FORDS,
-              thicket=None)
+GAPS = [("ell", 100, 2, 6, 5), ("ell", 198, 150, 6, 5), ("ell", 184, 122, 5, 4), ("ell", 96, 152, 11, 7), ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5)]
+SPEC = ZoneSpec(NAME, W, H, ROADS, clearings=CLEARINGS, gaps=GAPS, fords=FORDS, rock=((S.many(RINGS) - RAMPS - LANDINGS) + RIM) - LAVA.grow(1.0),
+                water=LAVA, water_deep=0.8, road_corridor=1.4)
+STEPS = [S.ell(C[0], C[1], r, r * 0.84, 0, 0.6, seed=30 + i) for i, r in enumerate((42, 61, 82))]
+dress_module(globals(), SPEC, sunk=[(s, 1.5) for s in STEPS], rock_h=2.4,
+             ground=[("low", ("stonetalon/materials/st_scoria.png", 0.80), STEPS[0], 1.1, 2.0),
+                     ("mid", ("stonetalon/materials/st_basalt.png", 1.15), STEPS[1] - STEPS[0], 0.95, 2.0),
+                     ("top", ("stonetalon/materials/st_ash_plain.png", 0.92), STEPS[2] - STEPS[1], 0.95, 2.0),
+                     ("crust", ("stonetalon/materials/st_obsidian.png", 1.1), CRUST + LAVA.grow(2.0) - LAVA, 1.2, 1.6),
+                     ("slagw", "tempest/materials/tmp_ironslag.png", LANDINGS & S.rect(136, 40, 180, 74), 1.0, 3.0)],
+             floor=[("molten", "searing_gorge/materials/sg_molten.png", LAVA.grow(-0.8) - S.many([S.ell(84, 118, 7, 5), S.ell(123, 32, 6, 5)]))],
+             glows=[(LAVA, (255, 120, 40), 7.0, 0.20), (S.ell(C[0], C[1], 30, 25), (255, 130, 50), 24.0, 0.10)])
 
 
 def plaza_field(P, wp):
@@ -114,6 +107,7 @@ def satyr_field(P, wp):
 
 
 #: the people out in the Cauldron (tools/build_searing_gorge_people.py)
+
 NPC_POSITIONS = {
     "ca_vent_team": (92, 28),         # the Icelandic crew's forward vent team on the descent
     "ca_brotherhood_scout": (136, 112),  # a Brotherhood scout watching the cinder rise
