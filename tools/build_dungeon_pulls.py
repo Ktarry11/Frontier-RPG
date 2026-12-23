@@ -30,21 +30,8 @@ OUT = os.path.join(ROOT, "data", "dungeons", "trash_packs.json")
 
 # p_main = pulls before each main boss, p_rare = pulls guarding a rare's nook, rares = optional-nook bosses.
 CONFIG = {
-    "Wailing Caverns": dict(p_main=3, p_rare=1, rares=("Old Hissfang", "Drowsyroot the Dreamer", "Sporeback the Bloated")),
-    "The Broodspiral": dict(p_main=4, p_rare=1, rares=("Mother Amberwing", "Gnash the Hollow-Maw", "Chitterlord Skrix")),
-    "Razorfen Kraul": dict(p_main=4, p_rare=1, rares=("Blind Hunter", "Earthcaller Halmgar", "Thornjaw the Gorger")),
-    "Grom's Rest": dict(p_main=4, p_rare=1, rares=()),
-    "Shadowfang Keep": dict(p_main=4, p_rare=1, rares=()),
-    "Plague Depths": dict(p_main=4, p_rare=1, rares=()),
-    "Ragefire Chasm": dict(p_main=3, p_rare=1, rares=()),
-    "Blackfathom Deeps": dict(p_main=4, p_rare=1, rares=()),
-    # Durnholde has five bosses and a ring you can walk either way, so three pulls each keeps the total
-    # sane rather than four (Kyle: "about 3-4 groups between each boss. Sometimes less").
-    "Durnholde Keep": dict(p_main=3, p_rare=1, rares=()),
-    # Stromgarde's four bosses sit along one spine with the undercroft hanging off it, so four
-    # pulls each; The Vault-Thing is down there behind a knock-through and is reached last either
-    # way you walk the keep.
-    "Stromgarde Keep": dict(p_main=4, p_rare=1, rares=(), top_up=True),
+    # (a dungeon on tools/cave_kit.py keeps its packs in its own plan and is never in here. Since 22 Dec 2026 that's
+    # every one of them, so there's nothing for this to write unless a dungeon's built some other way)
 }
 
 ROLE = {"humanoid_warrior": "melee", "beast_large": "melee", "elemental_bruiser": "melee", "undead_basic": "melee",

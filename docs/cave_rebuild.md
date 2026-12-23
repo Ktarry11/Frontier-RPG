@@ -166,8 +166,24 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Black Ordu, both floors | One trampled track runs through the camp and down a hole, every hoofprint going the same way. The kiln has a lava river through it, armour piled on one side and eggshell on the other |
 | Scholomance, both floors | A third bigger. A viewing room of empty chairs faces the bone pit, and the great hall's a classroom with something still at every desk. Kyle's own Scholomance stone. Its doors moved, and the Lecturer's in the south lecture room her lore says she's in |
 | Thunder Axe Fortress | The map is the axe: the gate and yard are the haft, the hall's the eye, the kennels and the moonwell are the blades |
+| The Broodspiral | The hive's a honeycomb you walk the walls of, with the honey run down through the floor and still lit |
+| Wailing Caverns | One river the whole way, and the further in you go the more flowers there are, until you're standing in Naralex's dream |
+| Ragefire Chasm | You walk beside the chasm it's named for, burning all the way down, and cross it to reach the shadow under the city |
+| Blackfathom Deeps | A temple's processional way, pillar by pillar, over black water with nothing under it |
+| Razorfen Kraul | The whole place is inside one bramble, and the paths are where the thorns let you through |
+| Grom's Rest | You go in along the inside of a fallen tree with fel fire burning underneath it |
+| Plague Depths | Four vats, four colours, one to a wing. In the last room all four have been poured into the one floor |
+| Shadowfang Keep | A real castle with mist round it, and you walk the tops of the walls in the moonlight |
+| Stromgarde Keep | The city's gone back to meadow, with one muddy track worn through the walls by everyone still fighting over it |
+| Durnholde Keep | The moat's still full, so the only ways in are the two places the wall's come down |
+| Dun Garok | A trench of coals runs down the hall and the thanes are sat in their chairs either side |
+| Ambermill Tower | Every floor's split down the middle, Dalaran's flagstones on one side and the Forsaken's rot on the other |
+| Shadowpine Altar | The moon's cut into the floor three times, a crescent, a half and a full one, and you're going deeper as it fills |
+| Widow's Lair | The floor's a web. The dark between the threads is where the floor isn't |
+| The Hanging Deep | Roots over open cloud, and nothing else to stand on |
 
 ## Next
-The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and
-Howling Barrows (starter ones Kyle's walked a lot, so go gently). After the caves, the dungeons by the same list: Khaz Varun, the
-Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.
+Every dungeon's done. About 22 smaller caves were just over the bar and come after the open zones: the Howling Barrows, the Drownbell, the
+Dry Deep, Dustwind Cave, Skull Rock, Moonwell Hollow, the Scarlet Crypt, the Undercrust, Zalazane's Hollow, the Burning Blade Coven,
+Rotvine Hollow, the Boulder Lode Mine, the Hollow Geode, Thunder Ridge, Tiragarde Keep, the Drowned Shrine, Veilfall Cave, Drygulch Ravine,
+the Weeping Ice, the Sunken Temple Grotto, the Drowning Floor and the Frostward Descent. Several of their bosses have no fight of their own.

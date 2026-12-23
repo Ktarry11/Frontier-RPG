@@ -333,6 +333,8 @@ def main():
             continue
         if want and name not in want:
             continue
+        if getattr(z, "hand_dressed", False):       # tools/cave_kit.py: its furniture is in its plan
+            continue
         tag = get_biome_for_zone(name, is_cave=True) or ""
         if tag in ALIASES or tag in TABLES:
             biome = ALIASES.get(tag, tag)

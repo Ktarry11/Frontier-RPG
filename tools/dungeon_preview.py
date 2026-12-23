@@ -1,6 +1,6 @@
 """Quick structural picture of a hand-built cave (walls / floor / water / props / markers / trash packs).
 
-    PYTHONPATH=. python3 tools/dungeon_preview.py moonwell|barrows|groms [out.png]
+    PYTHONPATH=. python3 tools/dungeon_preview.py moonwell|barrows [out.png]
 """
 import importlib
 import os
@@ -11,8 +11,7 @@ import numpy as np  # noqa: E402
 from PIL import Image, ImageDraw  # noqa: E402
 
 KEYS = {"moonwell": ("tools.handbuilt_moonwell_hollow", "build_moonwell_baked"),
-        "barrows": ("tools.handbuilt_howling_barrows", "build_barrows_baked"),
-        "groms": ("tools.handbuilt_groms_rest", "build_groms_baked")}
+        "barrows": ("tools.handbuilt_howling_barrows", "build_barrows_baked")}
 
 
 def render(zone, L, path, scale=8, trash=None):

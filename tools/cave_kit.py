@@ -239,6 +239,7 @@ class CaveKit:
         from tools.handbuilt_vot_caves import register_baked
         zone, _b = self.build(name)
         register_baked(zone, self.plans[name]["baked"])
+        zone.hand_dressed = True
         if self.plans[name].get("solid_floors"):
             self._flood(zone, self.E.PLAN[name]["wet"])
         if self.plans[name].get("solid_pools"):
@@ -264,9 +265,9 @@ class CaveKit:
         """A pack's members, each on the nearest floor you can walk to."""
         reach = self.E._reach(zone, self.plans[name]["start"])
         out = []
-        for (x, y, who) in spots:
+        for (x, y, who, *own) in spots:
             _d, sx, sy = min((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-7, 8) for dx in range(-7, 8) if (x + dx, y + dy) in reach)
-            out.append((sx, sy, who, lvl))
+            out.append((sx, sy, who, own[0] if own else lvl))
         return out
 
     # ------------------------------------------------------------------------------------------ the painting
@@ -378,6 +379,11 @@ class CaveKit:
         if self.plans[name].get("solid_floors"):        # nothing's hidden across a lake you can't cross, or in it
             wet = self.E.PLAN[name]["wet"]
             self._flood(tm, wet)
+            hide = self.plans[name].get("hide_in", ())      # but a rampart or a bramble's a wall like any other: it can hold one
+            if hide:
+                import numpy as np
+                floors = self.E.regions(name)[0]
+                wet = np.logical_or.reduce([floors[k] for k in self.plans[name]["solid_floors"] if k not in hide] or [wet & False])
             lake = {(int(x), int(y)) for y, x in zip(*wet.nonzero())}
         rest = [s for s in doc["secrets"] if s["zone"] != name]
         done = []
