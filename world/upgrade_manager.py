@@ -437,6 +437,7 @@ def upgrade_item(character, item, kit_material_id):
         # ever read it for a (nonexistent) 3rd application.
         item.upgrade_deltas = None
 
+    item.hold_stamina()
     # item.name is deliberately NOT touched - an upgraded Iron Sword is still
     # "Iron Sword". The "Refined"/"Superior" state is read off upgrade_count
     # by the UI via upgrade_tag(item) and drawn as a badge beside the name.

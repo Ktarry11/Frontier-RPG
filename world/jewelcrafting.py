@@ -219,7 +219,7 @@ def roll_sockets(item, total_budget, rng=random):
                     del group[k]
     stat = TEMPLATE_BONUS.get(item.stat_template, "stamina")
     item.socket_bonus = stats_for({stat: 1.0}, gb * BONUS_SHARE)
-    return item
+    return item.hold_stamina() if hasattr(item, "hold_stamina") else item
 
 
 # ---------------------------------------------------------------- hand-made gear
@@ -309,7 +309,7 @@ def charge_sockets(item):
                     # paying for the socket mustn't leave a sliver of a rating behind (dribble)
                     del group[k]
     item.socket_bonus = stats_for({TEMPLATE_BONUS[_template_of(item)]: 1.0}, gb * BONUS_SHARE)
-    return item
+    return item.hold_stamina() if hasattr(item, "hold_stamina") else item
 
 
 # ---------------------------------------------------------------- putting gems in, taking them out

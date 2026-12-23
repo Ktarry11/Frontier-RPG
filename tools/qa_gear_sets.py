@@ -188,12 +188,15 @@ def main():
         bad.append(f"3 Enhancement + 1 Elemental should pay only Enhancement's 2-piece; paid "
                    f"{GS.active_bonuses(sh)} - versions are being mixed")
     it = sh.equipment.slots["head"]
-    if (it.name, it.set_variant, it.primary_stats) != ("Enh head", "enh", {"strength": 10}):
+    from entities.item import stamina_floor        # every piece from item level 60 has some (23 Dec 2026)
+    sta = stamina_floor(it.slot, it.item_level, it.rarity)
+    sta = {"stamina": sta} if sta else {}
+    if (it.name, it.set_variant, it.primary_stats) != ("Enh head", "enh", {"strength": 10, **sta}):
         bad.append(f"an Enhancement piece is {it.name} / {it.set_variant} / {it.primary_stats}")
     if [k for k, _l, _n in GS.exchange_options(it)] != ["ele"]:
         bad.append("an Enhancement piece does not offer exactly the Elemental exchange")
     lvl, rar, slot = it.item_level, it.rarity, it.slot
-    if not GS.exchange(it, "ele") or (it.name, it.set_variant, it.primary_stats) != ("Ele head", "ele", {"intellect": 10}):
+    if not GS.exchange(it, "ele") or (it.name, it.set_variant, it.primary_stats) != ("Ele head", "ele", {"intellect": 10, **sta}):
         bad.append("exchanging to Elemental did not change the name, version and stats")
     if (it.item_level, it.rarity, it.slot, it.set_id) != (lvl, rar, slot, H):
         bad.append("an exchange changed the piece's level, rarity, slot or set")

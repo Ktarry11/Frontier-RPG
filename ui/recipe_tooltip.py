@@ -52,7 +52,13 @@ def _effect_lines(out):
         if item.get("armor_value"):
             lines.append((f"Armor: {item['armor_value']}", GREY))
         from entities.power_scale import item_stat_line
-        for stat, val in (item.get("primary_stats") or {}).items():
+        from entities.item import stamina_floor
+        prim = dict(item.get("primary_stats") or {})
+        least = stamina_floor(out.get("slot"), item.get("item_level") or out.get("item_level"), out.get("rarity"),
+                              out.get("weapon_type"), out.get("armor_type"))
+        if least > prim.get("stamina", 0):
+            prim["stamina"] = least
+        for stat, val in prim.items():
             lines.append((f"+{val} {stat.replace('_', ' ').title()}", GREY))
         for stat, val in (item.get("secondary_stats") or {}).items():
             lines.append((item_stat_line(stat, val), STAT))
