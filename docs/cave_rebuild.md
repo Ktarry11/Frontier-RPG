@@ -122,6 +122,7 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Spire's Root | There's a vault with all the old thrones in it, five of them, each one bigger than the last |
 | The Spire's Root: The Brace Halls | You look down the shaft in the middle of the floor and there's sky |
 | The Spire's Root: The Anchor Heart | You walk out over nothing on a bridge, and the thing at the far end's what's holding the city up |
+| Jaedenar | They've got Grimbark chained up in the grove, and every little tree round him's got a little chain on as well |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and
