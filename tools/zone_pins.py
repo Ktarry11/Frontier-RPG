@@ -44,7 +44,7 @@ def pins(name, links=None, zone=None):
     for src, m in links.items():
         for _at, dest in m.items():
             if dest[0] == name:
-                out.append(("way in", dest[1], dest[2], 0, src))
+                out.append(("way in", dest[1], dest[2], 6, src))              # the game steps you clear of a doorway's art
     me = {slug(name), "the_" + slug(name), re.sub(r"^the_", "", slug(name)), name}
 
     def objectives(o, f):
@@ -100,7 +100,7 @@ def flood(z, starts):
 
 def lost(name, z, links):
     P = pins(name, links, z)
-    door = next(((x, y) for k, x, y, _r, _w in P if k == "way in"), None)
+    door = next(((x, y) for k, x, y, _r, _w in P if k == "way in" and z.is_walkable(x, y)), None)
     seen = flood(z, [door]) if door else set()
     if not seen:
         return P, [("way in", *(door or (0, 0)), 0, "nobody can stand there")]

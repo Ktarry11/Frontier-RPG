@@ -17,9 +17,10 @@ GRAIN = (GRAIN - GRAIN.min()) / (GRAIN.max() - GRAIN.min())
 
 
 class Bones:
-    def __init__(self):
-        self.z = np.full((N, N), -1e9, np.float32)                       # how high the bone stands here
-        self.own = np.zeros((N, N), np.float32)
+    def __init__(self, w=N, h=N):
+        self.w, self.h = w, h
+        self.z = np.full((h, w), -1e9, np.float32)                       # how high the bone stands here
+        self.own = np.zeros((h, w), np.float32)
 
     def tube(self, pts, ws, lift=0.0, knob=False):
         """A bone along pts, thick as ws at each point, higher in the middle than at its sides."""
@@ -32,40 +33,42 @@ class Bones:
         if knob:
             w[:10] *= np.linspace(1.5, 1.0, 10)
             w[-10:] *= np.linspace(1.0, 1.5, 10)
-        yy, xx = np.mgrid[0:N, 0:N].astype(np.float32)
+        yy, xx = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
         for x, y, r in zip(xs, ys, w):
-            x0, x1, y0, y1 = (int(max(0, min(N, v))) for v in (x - r - 1, x + r + 2, y - r - 1, y + r + 2))
+            x0, x1 = (int(max(0, min(self.w, v))) for v in (x - r - 1, x + r + 2))
+            y0, y1 = (int(max(0, min(self.h, v))) for v in (y - r - 1, y + r + 2))
             d2 = ((xx[y0:y1, x0:x1] - x) ** 2 + (yy[y0:y1, x0:x1] - y) ** 2) / (r * r)
             h = np.where(d2 < 1, np.sqrt(np.maximum(0, 1 - d2)) * r + lift, -1e9)
             self.z[y0:y1, x0:x1] = np.maximum(self.z[y0:y1, x0:x1], h)
 
     def hole(self, x, y, rx, ry, deep=60):
-        yy, xx = np.mgrid[0:N, 0:N]
+        yy, xx = np.mgrid[0:self.h, 0:self.w]
         d = ((xx - x) / rx) ** 2 + ((yy - y) / ry) ** 2
         k = np.clip(1.3 - d, 0, 1)
         self.own = np.maximum(self.own, k * (self.z > -1e8))
 
-    def image(self, name, tone=(204, 190, 158), deep=False):
+    def image(self, name, tone=(204, 190, 158), deep=False, out=OUT, mossy=0.55):
         solid = self.z > -1e8
         z = np.where(solid, self.z, self.z[solid].min() - 4)
-        z = ndi.gaussian_filter(z, 1.1) + GRAIN * 3.0
+        grain = np.tile(GRAIN, (self.h // N + 1, self.w // N + 1))[:self.h, :self.w]
+        z = ndi.gaussian_filter(z, 1.1) + grain * 3.0
         gy, gx = np.gradient(z)
         lit = np.clip(0.62 + 0.26 * gx + 0.36 * gy, 0.12, 1.30)
-        lit = lit * (0.78 + 0.34 * GRAIN)
+        lit = lit * (0.78 + 0.34 * grain)
         rgb = np.array(tone, np.float32) * lit[..., None]
-        moss = np.clip((ndi.gaussian_filter(GRAIN, 6) - 0.52) * 6, 0, 1)[..., None] * 0.55
+        moss = np.clip((ndi.gaussian_filter(grain, 6) - 0.52) * 6, 0, 1)[..., None] * mossy
         rgb = rgb * (1 - moss) + np.array([96, 112, 58], np.float32) * lit[..., None] * moss
         rgb = rgb * (1 - 0.90 * self.own)[..., None]
         edge = solid & ~ndi.binary_erosion(solid, iterations=2)
         rgb[edge] *= 0.35
         if deep:                                                          # lying down in the pit, so the dark's got hold of it
-            yy = np.mgrid[0:N, 0:N][0] / N
+            yy = np.mgrid[0:self.h, 0:self.w][0] / self.h
             k = (0.40 + 0.30 * np.clip(self.z / max(self.z.max(), 1), 0, 1) ** 1.5 + 0.10 * (1 - yy))[..., None]
             rgb = rgb * k * np.array([0.92, 0.90, 1.12], np.float32) + np.array([12, 8, 26], np.float32) * (1 - k)
         al = ndi.gaussian_filter(solid.astype(np.float32), 0.7) * 255
         im = Image.fromarray(np.dstack([np.clip(rgb, 0, 255), al]).astype(np.uint8), "RGBA")
         im = im.crop(im.getbbox())
-        im.save(OUT + name + ".png")
+        im.save(out + name + ".png")
         print(name, im.size)
 
 
@@ -112,7 +115,52 @@ def hand():
     b.image("pl_giant_hand", deep=True)
 
 
+def dragon():
+    """The one in Badlands South's Scar, lying where it stopped: head to the east, one wing under it, its tail out behind down the furrow."""
+    b = Bones(1500, 860)
+    spine = [(40, 560), (170, 530), (300, 500), (420, 470), (540, 446), (660, 430), (780, 424), (900, 430), (1000, 420), (1080, 384), (1160, 340)]
+    from scipy.interpolate import CubicSpline
+    t = np.linspace(0, len(spine) - 1, 58)
+    P = np.array(spine, float)
+    X, Y = CubicSpline(np.arange(len(P)), P[:, 0]), CubicSpline(np.arange(len(P)), P[:, 1])
+    for side, tips in ((-1, ((560, 40), (720, 16), (900, 60), (1040, 130))), (1, ((470, 780), (640, 830), (820, 820), (960, 740)))):
+        el = (800, 424 + side * 170)
+        b.tube([(850, 430 + side * 20), (840, 430 + side * 100), el], (22, 17, 19), lift=4, knob=True)          # the wing, and its long fingers
+        wr = (760, 424 + side * 270)
+        b.tube([el, wr], (17, 14), lift=4, knob=True)
+        for i, tip in enumerate(tips):
+            b.tube([wr, ((wr[0] + tip[0]) / 2 + 18, (wr[1] + tip[1]) / 2 - side * 26), tip], (12, 8, 3), lift=2)
+    for k in range(11):                                                              # ribs, longest in the middle
+        u = 5.15 + k * 0.29
+        x, y, ln = float(X(u)), float(Y(u)), 128 - abs(k - 5.5) * 13
+        for side in (-1, 1):
+            b.tube([(x, y), (x - 14, y + side * ln * 0.55), (x - 42, y + side * ln)], (11, 10, 4), lift=8)
+    for i, u in enumerate(t):                                                        # the backbone, tail to neck
+        r = 5 + 17 * math.exp(-((u - 6.6) / 3.0) ** 2)
+        x, y = float(X(u)), float(Y(u))
+        b.tube([(x, y - r * 0.9), (x, y + r * 0.9)], (r * 0.72, r * 0.72), lift=16)
+        b.tube([(x - 1, y), (x + 1, y)], (r * 0.55, r * 0.4), lift=34)
+    for (hx, hy, side) in ((560, 446, 1), (575, 440, -1), (905, 436, 1)):              # legs folded where it slid
+        b.tube([(hx, hy), (hx + 60, hy + side * 90)], (17, 14), lift=0, knob=True)
+        b.tube([(hx + 60, hy + side * 90), (hx - 30, hy + side * 150)], (13, 10), lift=0, knob=True)
+        for d in (-22, 0, 22):
+            b.tube([(hx - 30, hy + side * 150), (hx - 70, hy + side * 160 + d)], (7, 3), lift=0)
+    b.tube([(1150, 344), (1230, 318), (1300, 306)], (52, 58, 44), lift=22)               # the skull
+    b.tube([(1290, 306), (1370, 306), (1440, 318)], (42, 31, 20), lift=16)
+    for side in (-1, 1):
+        b.tube([(1180, 330 + side * 40), (1110, 318 + side * 82), (1040, 330 + side * 92)], (17, 12, 4), lift=30)
+        b.tube([(1215, 318 + side * 46), (1160, 300 + side * 104), (1120, 310 + side * 128)], (11, 8, 3), lift=26)
+        b.hole(1262, 311 + side * 28, 21, 13)
+        b.hole(1416, 314 + side * 9, 7, 5)
+        for i in range(7):
+            b.tube([(1310 + i * 19, 310 + side * (38 - i * 2.6)), (1312 + i * 19, 310 + side * (52 - i * 2.6))], (5, 2.4), lift=8)
+    b.image("bl_dragon_skeleton", tone=(214, 198, 164), out="assets/tiles/badlands/decals/", mossy=0.10)
+
+
 if __name__ == "__main__":
+    import os
+    os.makedirs("assets/tiles/badlands/decals", exist_ok=True)
+    dragon()
     for a, n in ((0, "a"), (18, "b"), (-20, "c")):
         ribs(a, "pl_giant_ribs_" + n)
     skull()
