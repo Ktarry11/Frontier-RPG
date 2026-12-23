@@ -1,7 +1,7 @@
 """
-Bake The Den and Burning Blade Coven paintings.
+Bake the Burning Blade Coven. (The Den is tools/bake_last_caves.py.)
 
-    python3 tools/bake_vot_caves.py [den|bbc] [--preview DIR]
+    python3 tools/bake_vot_caves.py [bbc] [--preview DIR]
 
 Same pipeline as tools/bake_vot_terrain.py (continuous painting from seamless
 materials, registered as ground+water+obstacle chunks), but caves get hard
@@ -25,19 +25,6 @@ from tools import handbuilt_vot_caves as C                       # noqa: E402
 from tools.terrain_painter import Painter, smoothstep, MASK_PX, TILE_PX  # noqa: E402
 
 TEX = ROOT / "assets/tiles/vot_cluster"
-
-DEN_MATERIALS = {
-    "floor":  ("den_floor_a", "den_floor_pebble", 1.0),
-    "sand":   ("den_floor_sand", None, 1.0),
-    "damp":   ("den_floor_damp", None, 1.0),
-    "web":    ("den_floor_web", None, 1.0),
-    "nest":   ("den_floor_nest", None, 1.0),
-    "water_s": ("den_water_shallow", None, 1.0),
-    "water_d": ("den_water_deep", None, 1.0),
-    "wall":   ("den_wall_a", "den_wall_b", 1.0),
-    "roots":  ("den_wall_roots", None, 1.0),
-    "bones":  ("den_wall_bones", None, 1.0),
-}
 
 BBC_MATERIALS = {
     "floor":  ("bbc_floor_a", "bbc_floor_cracks", 1.0),
@@ -141,47 +128,6 @@ def bake(zone, out_dir, materials, scores, fields, cfg, preview=None):
 
 
 # ======================================================================= DEN
-def bake_den(preview=None):
-    zone, L = C.build_den()
-    P = Painter(zone.width, zone.height, TEX, seed=21)
-    wall_f, wall, d_in, d_out = wall_fields(P, zone)
-    n_big = P.noise(9.0, "den_big", octaves=3)
-    n_mid = P.noise(4.0, "den_mid", octaves=3)
-    n_fine = P.noise(2.0, "den_fine", octaves=2)
-    wp = P.warp("den_regions", amp_tiles=1.6, scale=9.0)
-    S = {}
-    # ---- floors
-    S["floor"] = np.full_like(n_big, 0.50)
-    S["sand"] = 0.10 + 0.95 * np.maximum(P.blob(42, 64, 9, 4.5, 0.7, wp), P.blob(42, 59, 4, 3, 0.8, wp)) * (0.6 + 0.4 * smoothstep(0.3, 0.6, n_mid))
-    s_ext, d_ext = C.pool_fields(C.DEN_POOLS, P.gx, P.gy)
-    shore = np.maximum(-s_ext, 0)
-    S["damp"] = 0.08 + 0.95 * np.maximum(1 - smoothstep(0.5, 4.5, shore), P.blob(14, 22, 8, 6, 0.8, wp)) * (0.55 + 0.45 * smoothstep(0.2, 0.55, n_mid))
-    web_zones = np.maximum.reduce([P.blob(34, 61, 4.5, 3.5, 0.9, wp), P.blob(62, 52, 8, 5, 0.8, wp),
-                                   P.blob(42, 10, 12, 7, 0.8, wp), P.blob(50, 61, 4, 3, 0.9, wp)])
-    S["web"] = 0.10 + 0.95 * web_zones * smoothstep(0.30, 0.52, n_mid)
-    nest_zones = np.maximum.reduce([P.blob(69, 24, 8, 6, 0.8, wp), P.blob(16, 54, 7, 5, 0.8, wp),
-                                    P.blob(42, 8, 7, 4.5, 0.8, wp)])
-    S["nest"] = 0.12 + 0.95 * nest_zones * smoothstep(0.35, 0.58, n_fine + 0.15 * n_mid)
-    # ---- walls: rock base + roots in the green north-west, bones near the husk warren / larder
-    S["wall"] = np.full_like(n_big, 0.0)
-    S["roots"] = -0.8 + 2.4 * np.maximum(P.blob(12, 16, 14, 12, 0.8, wp), P.blob(42, 2, 16, 6, 0.9, wp)) * smoothstep(0.35, 0.6, n_mid)
-    S["bones"] = -0.9 + 2.8 * np.maximum(P.blob(8, 62, 9, 6, 0.9, wp), P.blob(70, 57, 8, 5, 0.9, wp)) * smoothstep(0.45, 0.65, n_fine)
-    fs = [k for k in ("floor", "sand", "damp", "web", "nest")]
-    S = finish_scores(S, fs, ["wall", "roots", "bones"], wall_f, d_in, n_big)
-    # ---- water
-    s, d = pool_water_scores(P, S, C.DEN_POOLS)
-    inw = s > 0.45
-    for k in fs:
-        S[k] = np.where(inw, -2.0, S[k]).astype(np.float32)
-    S["_P"] = P
-    fields = dict(wall_f=wall_f.astype(np.float32), d_in=d_in.astype(np.float32), d_out=d_out.astype(np.float32),
-                  pool_s=s.astype(np.float32), pool_d=d.astype(np.float32))
-    cfg = dict(ao=0.42, depth=0.88, lip=26, lip_col=(1.0, 0.82, 0.62), deep_dark=0.35,
-               foam_col=np.array([200, 235, 235], np.float32), glows=[])
-    bake(zone, C.BAKED_DEN, DEN_MATERIALS, S, fields, cfg, preview)
-
-
-# ======================================================================= BBC
 def bake_bbc(preview=None):
     zone, L = C.build_bbc()
     P = Painter(zone.width, zone.height, TEX, seed=33)
@@ -247,8 +193,6 @@ if __name__ == "__main__":
     pv = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
     if pv and pv in args:
         args.remove(pv)
-    which = args or ["den", "bbc"]
-    if "den" in which:
-        bake_den(pv)
+    which = args or ["bbc"]
     if "bbc" in which:
         bake_bbc(pv)

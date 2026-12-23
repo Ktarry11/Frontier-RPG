@@ -1,7 +1,7 @@
 """
-Hand-built layouts for the two Valley of Trials caves:
+Hand-built layout for the Burning Blade Coven, and the helpers most of the older caves share. (The Den, the Valley of Trials' other
+cave, is in tools/handbuilt_last_caves.py.)
 
-  The Den               85x70   spider/scorpid brood cave   (portal 42,66 / boss 42,12)
   Burning Blade Coven   100x85  fel-ritual orc stronghold   (portal 50,81 / boss 78,50)
 
 Both are drawn room by room with tools.dungeon_builder.Builder, dressed with a
@@ -26,7 +26,6 @@ from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jp
 
 DP = "assets/tiles/dungeon_props/"
 OLD_DEN = "assets/tiles/the_den/props/"
-BAKED_DEN = "assets/tiles/the_den/baked"
 BAKED_BBC = "assets/tiles/burning_blade_coven/baked"
 
 
@@ -48,7 +47,6 @@ def pool_fields(pools, gx, gy):
     return s_best, d_best
 
 
-DEN_POOLS = [(42, 39, 9.0, 6.5, 0.7), (14, 22, 3.8, 3.2, 2.1)]
 BBC_FEL_POOLS = [(50, 40, 6.5, 4.2, 1.3)]          # shallow fel puddle (walkable, painted green)
 BBC_DARK_POOLS = [(20, 28, 4.2, 3.2, 0.4)]          # deep dark pool in the crystal cavern
 
@@ -153,100 +151,6 @@ class CaveLayout:
         if total != len(seen):
             raise AssertionError(f"{self.z.name}: {total - len(seen)} walkable tiles unreachable (isolated pockets)")
         return len(seen)
-
-
-# ================================================================== THE DEN
-DEN_PORTAL = (42, 66)
-DEN_BOSS = (42, 12)
-DEN_CHESTS = [(42, 10), (63, 52), (21, 58)]
-
-
-def build_den():
-    zone = Tilemap("The Den", 85, 70,
-                   "A scorpid-and-spider brood cave beneath the Valley of Trials.")
-    zone.is_cave = True
-    zone.region = "Valley of Trials"
-    zone.fixed_spawns = False
-    L = CaveLayout(zone, DEN_PORTAL)
-    b = L.b
-
-    # --- rooms (entrance in the south, boss in the north, a loop around the lake)
-    b.lobes([(42, 63, 9, 4), (34, 61, 4, 3), (50, 61, 4, 3)])               # Burrow Mouth
-    b.corridor([(42, 59), (42, 51)], width=3)
-    b.corridor([(49, 61), (55, 57), (60, 53)], width=2)                       # to the larder
-    b.lobes([(62, 52, 7, 4), (67, 55, 3, 3)])                                 # The Larder
-    b.lobes([(42, 40, 16, 11), (29, 36, 6, 5), (55, 35, 6, 5), (42, 29, 5, 3)])  # Weeping Pool hall
-    b.corridor([(27, 36), (21, 40), (15, 45), (15, 50)], width=2)             # west route
-    b.lobes([(16, 54, 9, 6), (9, 59, 4, 3), (23, 59, 5, 3)])                  # Husk Warren
-    b.corridor([(28, 33), (22, 28), (17, 25)], width=2)                       # north-west route
-    b.lobes([(14, 22, 9, 7), (7, 27, 3, 3)])                                  # Mushroom Grotto
-    b.corridor([(17, 17), (21, 13), (29, 12)], width=2)                       # grotto -> boss (loop)
-    b.corridor([(56, 34), (62, 30), (66, 28)], width=2)                       # east route
-    b.lobes([(68, 24, 9, 7), (75, 29, 4, 3)])                                 # The Nursery
-    b.corridor([(64, 18), (58, 14), (54, 12)], width=2)                       # nursery -> boss (loop)
-    b.corridor([(42, 28), (42, 21)], width=3)                                 # north: boss approach
-    b.lobes([(42, 12, 13, 8), (31, 11, 5, 4), (53, 11, 5, 4), (42, 5, 7, 3)])  # Brood Throne
-
-    _apply_pools(zone, DEN_POOLS)
-
-    for name, x, y, w, h in [("The Burrow Mouth", 28, 56, 30, 14), ("The Larder", 54, 47, 20, 14),
-                             ("The Weeping Pool", 24, 27, 38, 26), ("The Husk Warren", 4, 47, 26, 17),
-                             ("The Mushroom Grotto", 3, 14, 22, 18), ("The Nursery", 58, 16, 24, 20),
-                             ("The Brood Throne", 26, 2, 34, 22)]:
-        zone.add_subzone(name, x, y, w, h)
-    zone.add_subzone("The Den", 0, 0, zone.width, zone.height)
-
-    # --- markers
-    L.mark("portal", *DEN_PORTAL)
-    L.mark("boss_marker", *DEN_BOSS)
-    for c in DEN_CHESTS:
-        L.mark("chest", *c)
-    zone.boss_position = DEN_BOSS
-    zone.boss_positions = [(DEN_BOSS[0], DEN_BOSS[1], "Nest Guardian")]
-
-    # --- props: few, logical.  Eggs in nurseries, webs near silk, mushrooms in
-    # the damp, husks where prey was dragged; one big centrepiece in the throne.
-    p = L.prop
-    # burrow mouth: a torch either side of the door, one web in a corner
-    p("den_torch", 36, 63, 4)
-    p("den_torch", 48, 63, 4)
-    p("den_web_wall", 33, 60, 4)
-    # weeping pool hall: glow mushrooms on the damp shore, stalagmites as a frame
-    p("den_glow_mushrooms", 30, 42, 3)
-    p("den_glow_mushrooms", 55, 43, 3)
-    p("den_stalagmites", 28, 33, 4, solid="core")
-    p("den_stalagmite_pair", 56, 31, 4, solid="core")
-    # larder: cocoons of the unlucky
-    p("den_web_cocoon", 59, 53, 4)
-    p("den_web_cocoon", 65, 50, 4)
-    p("den_dead_recruit", 66, 54, 3)
-    p("den_backpack", 60, 55, 2)
-    # husk warren
-    p("den_chitin_husk", 13, 55, 3)
-    p("den_chitin_husk", 21, 56, 3)
-    p("den_leg_bones", 10, 60, 2)
-    p("den_eggshell_pile", 17, 52, 2)
-    # mushroom grotto
-    p("den_glow_mushrooms", 11, 19, 3)
-    p("den_glow_mushrooms", 18, 26, 3)
-    p("den_rock_rubble", 8, 25, 2)
-    # nursery: the eggs
-    p("den_egg_cluster", 66, 22, 4, solid="core")
-    p("den_egg_cluster", 72, 26, 4, solid="core")
-    p("den_egg_cluster", 69, 19, 4, solid="core")
-    p("den_eggshell_pile", 64, 27, 2)
-    # brood throne: the nest mound is the centrepiece
-    p("den_nest_mound", 42, 8, 6, solid="core", avoid=1)
-    p("den_egg_cluster", 34, 10, 4, solid="core")
-    p("den_egg_cluster", 50, 10, 4, solid="core")
-    p("den_web_wall", 36, 5, 5)
-    p("den_web_wall", 48, 5, 5)
-
-    L.finish([DEN_PORTAL, DEN_BOSS] + DEN_CHESTS)
-
-    # Cave rule (Kyle): hand-placed mobs are for full multi-boss dungeons only.  The Den is a cave - boss pinned,
-    # trash from the random per-tile roll (zone.fixed_spawns = False, set at the top).
-    return zone, L
 
 
 # ===================================================== BURNING BLADE COVEN
@@ -360,9 +264,8 @@ def register_baked(zone, baked_dir, chunk=20):
 
 
 def generate_the_den():
-    zone, _ = build_den()
-    register_baked(zone, BAKED_DEN)
-    return zone
+    from tools.handbuilt_last_caves import generate          # rebuilt on the cave kit (22 Dec 2026)
+    return generate("The Den")
 
 
 def generate_burning_blade_coven():
