@@ -430,6 +430,17 @@ class Tilemap:
         
         return False
     
+    def walk_mask(self):
+        """is_walkable for the whole map at once, [y, x] -> bool. Asking a tile at a time was 80 million calls in a build of the world."""
+        import numpy as np
+        from world.tiles import _WALKABLE_IDS as ok
+        out = np.array([[(c in ok) if c else (b in ok) for c, b in zip(cr, br)]
+                        for cr, br in zip(self.collision_layer, self.base_layer)], bool)
+        for (x, y) in getattr(self, "secret_walkable", ()):
+            if 0 <= x < self.width and 0 <= y < self.height:
+                out[y, x] = True
+        return out
+
     def get_interaction(self, x, y):
         """Get interaction at position (if any)."""
         if 0 <= x < self.width and 0 <= y < self.height:

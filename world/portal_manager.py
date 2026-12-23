@@ -97,8 +97,7 @@ class PortalManager:
                 # player onto the zeppelin platform (Kyle: "gets the
                 # player stuck arriving INSIDE the Org gates"). Repointed
                 # at the new dedicated arrival tile just inside the real
-                # gate opening - see orgrimmar_undercity_expansion.py's
-                # South Gate section.
+                # gate opening.
                 (65, 26): ("Orgrimmar", 100, 197),
                 (95, 25): ("Drygulch Ravine", 47, 71),
                 (112, 35): ("Zeppelin Tower", 32, 57),

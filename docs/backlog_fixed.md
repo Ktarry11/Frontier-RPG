@@ -22,6 +22,9 @@ Secrets stay counts and names only here too.
 | Body of Lightning said it filled an ally's Mana and filled the caster's | It fills the ally's | `combat/abilities.py` (restore_resource) |
 | Arcane Bionics lowered the healing its party received when it says it raises it | It raises it by 3% | its tooltip reads the stat |
 | Kyle: "We don't need clever writing like 'pass a turn and it's gone'" | 116 skills had a line of mood where the explanation should be, and so did most of the Tideweaver's. They say what they do now | `docs/skill_text_standard.md`; `tools/plain_skill_words.py`, in the gate |
+| The first launch after an update built all 470 maps again, about four minutes on the test machine | Each map keeps a saved copy of its own, keyed on the files that ran to build it, so an update builds the maps it changed and reads the rest back. One changed town: 28 seconds to the game, from 245 | `tools/qa_map_cache.py`, in the gate; `--world` compares all 470 |
+| About 12,000 lines of the first map generators were still in the game, with every map they made drawn by hand since | Gone: `world/zone_generator.py` is the list of maps and nothing else, and four old modules are deleted. Every map comes out the same to the last tile | `tools/qa_map_cache.py --world` |
+| Kyle: "don't remove buff durations on consumables. Only player cast skills" | They never lost them, and nothing can now by leaving the time out (`UNSAID_SECONDS`) | `tools/qa_flasks.py`, `tools/qa_buff_scope.py` |
 
 ## 22 Dec 2026
 

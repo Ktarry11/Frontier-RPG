@@ -36,8 +36,7 @@ MODULE_PACKS = {
     "Widow's Lair": "tools.handbuilt_widows_lair",
     "Ambermill Tower": "tools.handbuilt_ambermill_tower",
     "Shadowpine Altar": "tools.handbuilt_shadowpine_altar",
-    # The Grotto has no handbuilt module and no entry in trash_packs.json - it is generated in
-    # tools/ashenvale_silverpine_fenris_generators.py and its trash is not authored as a pack list, so
+    # The Grotto has no handbuilt module and no entry in trash_packs.json - its trash is not authored as a pack list, so
     # its per-clear number here is BOSSES ONLY and is a floor, not the real figure.
 }
 

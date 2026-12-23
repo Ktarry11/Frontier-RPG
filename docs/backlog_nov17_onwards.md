@@ -51,9 +51,6 @@ How this file works:
 - **The game is about 2.5 GB** (counted 21 Dec 2026), and about half of it is PNG art. Most of that could be saved as
   lossless WebP, the way the baked ground already is, without changing a pixel. It touches every loader, so it's a job of
   its own.
-- **The first launch after an update builds all 470 maps again**, about four and a half minutes on the test machine (measured 23 Dec 2026), even
-  when one map changed. `world/zone_generator.create_all_zones` keeps one saved world with one key. Give each map its own saved copy and its own
-  key (the files that build it), and only the changed ones get built. Asking the road's distance a block at a time took about 50 seconds off.
 - **The baker darkens a whole map when any tile is sealed.** `tools/bake_ashenvale.py` still lifts the woods field
   to at least 0.4 everywhere once a map has a sealed tile (checked 21 Dec). The fix is one line, but it re-lights
   every zone baked with sealed tiles, so it needs a before-and-after look at each.
