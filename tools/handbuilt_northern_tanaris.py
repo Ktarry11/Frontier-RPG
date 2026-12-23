@@ -412,7 +412,7 @@ GADGETZAN_BUILDINGS = [
     ("ek_burnt_cottage", 101, 56, 8, "core"),
     ("bud_ruined_tower", 112, 52, 13, "core"),
     # the east gate, where the caravan road leaves for Steamwheedle
-    ("ek_ruined_gatehouse", 118, 52, 12, "core"),
+    ("ek_ruined_gatehouse", 128, 54, 12, "core"),
 ]
 
 

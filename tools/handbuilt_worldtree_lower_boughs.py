@@ -284,7 +284,7 @@ def dress(L):
 
     # ---- the trunk: the stair up from the island, the lift to the city, the loa's face in the bark
     B("wt_root_stair", 35, 19, 9, solid="core", road_ok=True, nudge=2)
-    B("wt_great_lift", 130, 14, 12, solid="core", road_ok=True, nudge=2)
+    L.door(BLD + "wt_great_lift.png", 130, 16, 12)
     B("wt_loa_face", 92, 12, 12, solid="core", allow_overlap=True, nudge=2)
     G("wt_stair_landing", 46, 20, 4, solid="core", nudge=3)
     G("wt_knot_hole", 62, 13, 9, solid="core", road_ok=True, allow_overlap=True, nudge=1)

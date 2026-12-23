@@ -325,7 +325,6 @@ def dress(L):
     A("stv_stone_pile", 36, 44, 5)
     J("stv_tide_pool", 20, 96, 3, solid=False, shore_ok=True)
     J("stv_shells", 23, 130, 3, solid=False, shore_ok=True)
-    J("stv_wreck_hull", 24, 164, 9, shore_ok=True)
 
     # ---- Mistvale Lagoon: mangrove water, a troll fishing camp gone to rot ------------------------
     J("stv_palm_young", 36, 126, 9)

@@ -133,7 +133,7 @@ def dress(L):
     A("ds_kodo_spine", 30, 64, 4)
     A("sn_rib_bones", 18, 60, 4)
     A("ds_kodo_skull_giant", 20, 53, 4)
-    B("tb_herb_garden", 34, 72, 8)
+    B("tb_herb_garden", 26, 61, 8)
     # ---- the Workings
     B("tb_engineer_shop", 102, 46, 10)
     B("gg_forge", 86, 40, 7)
@@ -143,7 +143,7 @@ def dress(L):
     A("az_dig_cart", 94, 56, 3)
     # ---- the Ledge
     B("mg_flight_roost", 66, 14, 10)
-    B("tb_home_timber_1", 82, 24, 8)
+    B("tb_home_timber_1", 79, 33, 8)
     B("tb_hunting_lodge", 90, 32, 8)
     B("tb_watchtower", 76, 22, 9)
     # ---- the Old Cave: where it started

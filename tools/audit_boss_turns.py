@@ -76,7 +76,10 @@ def dangers(m, success):
 #: isn't answered. Hold, cast, remove, wall, reflect and fixate change the fight without being the threat themselves.
 SCRIPT_DANGER = {"blow": "big hit", "row": "party blast", "soak": "party blast", "adds": "adds", "summon": "adds",
                  "stack": "killing DoT", "spread": "killing DoT", "drain": "killing DoT", "ramp": "ramp",
-                 "timer": "ramp"}
+                 "timer": "ramp", "doom": "big hit"}
+#: and these when they're written to hurt (a power, or a hold that burns): a stack on somebody that ends in a blow, a
+#: gathered spell that lands on whoever's there if nobody stops it (one that only heals him isn't), a captive's burn
+SCRIPT_DANGER_IF = {"vuln": ("power", "big hit"), "cast": ("power", "party blast"), "remove": ("dot", "killing DoT")}
 
 
 def script_dangers(name, kit_id):
@@ -98,6 +101,10 @@ def script_dangers(name, kit_id):
     for mech in getattr(cls, "MECHS", None) or []:
         if not getattr(mech, "heroic", False) and getattr(mech, "kind", None) in SCRIPT_DANGER:
             found.add(SCRIPT_DANGER[mech.kind])
+        elif not getattr(mech, "heroic", False) and getattr(mech, "kind", None) in SCRIPT_DANGER_IF:
+            field, danger = SCRIPT_DANGER_IF[mech.kind]
+            if mech.kw.get(field) and not mech.kw.get("effect"):
+                found.add(danger)
     # a hand-written script owns kit moves by name: judge those by the same sizes as any kit move
     owned = set(getattr(cls, "OWNS", ()) or ())
     if owned:

@@ -373,7 +373,7 @@ def _dress(L):
     b("orc_supply_store", 53, 66, 7, nudge=3)              # provisioner
     p("vot_crate_stack", 59, 71, 3)
     b("orc_elder_house", 70, 60, 7, nudge=3)               # elixirs
-    b("orc_watch_tower", 60, 62, 7, nudge=3)
+    b("orc_watch_tower", 60, 62, 7, nudge=9)
 
     # ================================================================ THE WYVERN TERRACE
     b("orc_training_hall", 93, 24, 11, nudge=2)
@@ -406,7 +406,7 @@ def _dress(L):
 
     # ================================================================ THE FORGE ROW
     b("orc_war_forge", 30, 90, 13, nudge=2)
-    p("rf_ore_cart", 24, 85, 4)
+    p("rf_ore_cart", 24, 85, 4, nudge=9)
     p("rf_tool_rack", 40, 93, 4)
     p("rf_supply_crates", 20, 97, 4)
     b("orc_armoury", 54, 91, 8, nudge=3)

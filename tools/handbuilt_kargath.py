@@ -176,7 +176,7 @@ def dress(L):
     A("sn_clay_vessel", 34, 84, 2)
     A("sn_water_trough", 24, 96, 3)
     A("sn_lookout_platform", 54, 94, 7)
-    A("sn_saguaro", 18, 80, 7)
+    A("sn_saguaro", 21, 85, 7)
     A("sn_barrel_cactus", 46, 92, 3)
     # ---- the Pens: the kodo stable, the kennels, the tannery
     B("orc_warbeast_stable", 86, 96, 10)

@@ -221,7 +221,6 @@ def dress(L):
     p("ek_scarlet_crates", 23, 47, 4)
 
     # ---- the bluff cut
-    b("orc_great_gatehouse", 6, 28, 12, solid=False, road_ok=True, nudge=0)
     b("orc_watch_tower", 10, 20, 11, nudge=4)
     b("orc_watch_tower", 10, 36, 11, nudge=4)
 

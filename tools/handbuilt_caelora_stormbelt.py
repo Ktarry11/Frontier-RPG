@@ -563,7 +563,7 @@ def dress(L):
     for (n, x, y, h) in HANGING:
         L.deco(n, x, y, h, path_dir=_dir(n))
     # ---- the Breakwater: the storm's edge, a stormwarden's shelter, a storm rod over Rodhaven's gate
-    Pr("ae_shield_pylon", 180, 80, 7)
+    Pr("ae_shield_pylon", 189, 92, 7)
     Pr("cs_storm_rod", 168, 98, 7)
     Pr("mg_rain_barrel", 182, 96, 3)
     # ---- the Glass Fields: lightning holes, a picker's cart
@@ -577,9 +577,9 @@ def dress(L):
     x, y = _ip(_on("The Drowned Terraces", 0.55))
     Pr("mg_rain_barrel", x, y + 3, 3)
     # ---- the Press Yards: the mine heads, the haul carts, the cages, the Ascendancy's artillery over all of it
-    Pr("di_mine_head", 30, 40, 9)
+    Pr("di_mine_head", 50, 43, 9)
     Pr("gz_shaft_winch", 22, 60, 6)
-    Pr("ab_ore_cart", 40, 58, 3)
+    Pr("ab_ore_cart", 34, 53, 3)
     Pr("ab_cage", 26, 74, 4)
     Pr("ab_cage", 34, 76, 4)
     x, y = _ip(_on("The Press Yards", 0.55))

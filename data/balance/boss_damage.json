@@ -81,7 +81,7 @@
   "Captain Vachon": 0.905,
   "Captain Vaile Drownbell": 0.713,
   "Captain's Ghost": 0.579,
-  "Carapace Warden": 1.0,
+  "Carapace Warden": 0.666,
   "Cartmaster Corin": 0.404,
   "Charlga Razorflank": 0.713,
   "Chief Grik": 0.775,
@@ -141,7 +141,7 @@
   "General Twinbraid": 0.714,
   "Ghamoo-ra": 1.0,
   "Ghoulmaster Krag": 0.698,
-  "Old Ironshell": 1.0,
+  "Old Ironshell": 0.986,
   "Gillfin the Net-Cutter": 0.849,
   "Gilnean Wall-Warden": 0.875,
   "Glassmaw": 0.808,
@@ -186,7 +186,7 @@
   "High Inquisitor Faulk": 0.392,
   "High Inquisitor Whitemane": 0.511,
   "High Protector Lorik": 0.89,
-  "High Protector Tarsen": 0.855,
+  "High Protector Tarsen": 0.443,
   "Hive Champion Khix'ar": 0.624,
   "Hive Queen Zil'kesh": 0.475,
   "Hive-Mother Ahn'thera": 0.893,
@@ -265,7 +265,7 @@
   "Mistvale Longjaw": 0.463,
   "Moj'bashi the Drowned": 1.0,
   "Mosshide the Gloomcap Elder": 0.685,
-  "Mother Amberwing": 1.0,
+  "Mother Amberwing": 0.645,
   "Mother Canopy": 0.583,
   "Mother Venomweb": 0.869,
   "Mother of the Haunt": 0.431,
@@ -388,7 +388,7 @@
   "Sister Mollis": 0.614,
   "Skinwalker Garn": 0.84,
   "Skul": 0.431,
-  "Skum": 1.0,
+  "Skum": 0.878,
   "Skyfang the Plunderer": 0.789,
   "Skyreach": 0.661,
   "Skyshriek Matron": 0.51,
@@ -421,8 +421,8 @@
   "The Bloodvenom Rot": 0.422,
   "The Bone Choir": 0.37,
   "The Bone Colossus": 0.756,
-  "The Brood Nurse": 0.737,
-  "The Broodkeeper": 0.709,
+  "The Brood Nurse": 0.58,
+  "The Broodkeeper": 0.373,
   "The Caldera": 0.765,
   "The Cargo": 0.515,
   "The Crusher": 1.0,
@@ -523,7 +523,7 @@
   "Warden Ssaleth": 0.931,
   "Warden Stillwater": 1.0,
   "Warlord Krellian": 0.737,
-  "Weaver Skitter": 1.0,
+  "Weaver Skitter": 0.823,
   "What They Dug Into": 0.387,
   "What Walks in the Dim": 0.433,
   "Windcaller Skreeva": 0.565,
@@ -548,7 +548,7 @@
   "Old Mossjaw": 0.769,
   "Mother Sporeheart": 0.498,
   "Rotwarden Kaz'thul": 0.427,
-  "Thornblight": 0.457,
+  "Thornblight": 0.423,
   "Xavras the Gloomtender": 0.437,
   "Lady Ssiriss": 0.408,
   "The Drowned Chamberlain": 0.441,
@@ -779,7 +779,7 @@
   "The Bound Watcher": 0.461,
   "The Frostfire Matriarch": 0.341,
   "The Scalding Spring": 0.364,
-  "The Shardmother": 0.463,
+  "The Shardmother": 0.315,
   "The Thaw-Mother": 0.727,
   "The Thawed Matriarch": 0.744,
   "The Torn Elder": 0.126,
@@ -789,8 +789,8 @@
   "Alzzin the Wildshaper": 0.538,
   "Captain Kromcrush": 0.698,
   "Captain Thalendir": 0.542,
-  "Chamberlain Ilveran": 0.58,
-  "Glasskeeper Naevrin": 0.592,
+  "Chamberlain Ilveran": 0.5,
+  "Glasskeeper Naevrin": 0.528,
   "Guard Fengus": 0.765,
   "Guard Mol'dar": 0.881,
   "Guard Slip'kik": 0.637,
@@ -806,12 +806,13 @@
   "Prince Tortheldrin, the Evening Before": 0.49,
   "Pusillin": 0.549,
   "Revanchion": 0.252,
-  "Starwright Ilthalas": 0.267,
+  "Starwright Ilthalas": 0.211,
   "Stomper Kreeg": 1.0,
   "Tendris Warpwood": 0.446,
   "The Host at Supper": 0.213,
   "The Unspent Hour": 0.087,
-  "Zevrim Thornhoof": 0.103
+  "Zevrim Thornhoof": 0.103,
+  "Fair Price": 0.85
  },
  "measured": {
   "Abbot Varenne": {
@@ -1312,9 +1313,9 @@
   "Carapace Warden": {
    "level": 19,
    "kind": "boss",
-   "avg": 280.2,
-   "share": 0.243,
-   "target": 0.291
+   "avg": 733,
+   "share": 0.635,
+   "target": 0.42
   },
   "Cartmaster Corin": {
    "level": 57,
@@ -1738,9 +1739,9 @@
   "Old Ironshell": {
    "level": 13,
    "kind": "boss",
-   "avg": 188.0,
-   "share": 0.254,
-   "target": 0.296
+   "avg": 247.9,
+   "share": 0.335,
+   "target": 0.33
   },
   "Gillfin the Net-Cutter": {
    "level": 11,
@@ -2089,9 +2090,9 @@
   "High Protector Tarsen": {
    "level": 58,
    "kind": "boss",
-   "avg": 1311.8,
-   "share": 0.307,
-   "target": 0.262
+   "avg": 3640.5,
+   "share": 0.851,
+   "target": 0.377
   },
   "Hive Champion Khix'ar": {
    "level": 53,
@@ -2666,9 +2667,9 @@
   "Mother Amberwing": {
    "level": 20,
    "kind": "boss",
-   "avg": 373.5,
-   "share": 0.304,
-   "target": 0.321
+   "avg": 835,
+   "share": 0.679,
+   "target": 0.434
   },
   "Mother Canopy": {
    "level": 53,
@@ -3593,9 +3594,9 @@
   "Skum": {
    "level": 21,
    "kind": "boss",
-   "avg": 352.7,
-   "share": 0.27,
-   "target": 0.312
+   "avg": 553.0,
+   "share": 0.424,
+   "target": 0.364
   },
   "Skyfang the Plunderer": {
    "level": 18,
@@ -3854,16 +3855,16 @@
   "The Brood Nurse": {
    "level": 54,
    "kind": "tuned_boss",
-   "avg": 1815.0,
-   "share": 0.474,
-   "target": 0.318
+   "avg": 2027.2,
+   "share": 0.529,
+   "target": 0.331
   },
   "The Broodkeeper": {
    "level": 21,
    "kind": "boss",
-   "avg": 858.5,
-   "share": 0.658,
-   "target": 0.446
+   "avg": 1653.8,
+   "share": 1.267,
+   "target": 0.472
   },
   "The Caldera": {
    "level": 58,
@@ -4688,9 +4689,9 @@
   "Weaver Skitter": {
    "level": 18,
    "kind": "boss",
-   "avg": 270.7,
-   "share": 0.251,
-   "target": 0.303
+   "avg": 488.1,
+   "share": 0.452,
+   "target": 0.372
   },
   "What They Dug Into": {
    "level": 40,
@@ -4863,9 +4864,9 @@
   "Thornblight": {
    "level": 57,
    "kind": "boss",
-   "avg": 3542.4,
-   "share": 0.851,
-   "target": 0.381
+   "avg": 3878.2,
+   "share": 0.932,
+   "target": 0.394
   },
   "Xavras the Gloomtender": {
    "level": 58,
@@ -6666,9 +6667,9 @@
   "The Shardmother": {
    "level": 59,
    "kind": "boss",
-   "avg": 3462.6,
-   "share": 0.787,
-   "target": 0.365
+   "avg": 6571.2,
+   "share": 1.494,
+   "target": 0.471
   },
   "The Thaw-Mother": {
    "level": 59,
@@ -6736,16 +6737,16 @@
   "Chamberlain Ilveran": {
    "level": 59,
    "kind": "boss",
-   "avg": 2141.7,
-   "share": 0.487,
-   "target": 0.282
+   "avg": 2493.3,
+   "share": 0.567,
+   "target": 0.32
   },
   "Glasskeeper Naevrin": {
    "level": 59,
    "kind": "boss",
-   "avg": 2065.0,
-   "share": 0.47,
-   "target": 0.278
+   "avg": 2784.7,
+   "share": 0.633,
+   "target": 0.334
   },
   "Guard Fengus": {
    "level": 59,
@@ -6855,9 +6856,9 @@
   "Starwright Ilthalas": {
    "level": 60,
    "kind": "boss",
-   "avg": 7891.8,
-   "share": 1.746,
-   "target": 0.466
+   "avg": 10114.0,
+   "share": 2.238,
+   "target": 0.472
   },
   "Stomper Kreeg": {
    "level": 58,

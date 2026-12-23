@@ -306,8 +306,8 @@ def dress(L):
     A("asp_boulder_split", 118, 148, 4, solid="core")
     # ---- out on the snowfields: what the permafrost gives up, and the frozen falls off the north hills
     P_("ps_mammoth_skull", 44, 116, 4, solid="core")
-    P_("ps_bone_heap_snow", 160, 116, 3, solid="core")
-    P_("ps_frozen_waterfall", 124, 12, 9, solid="core")
+    P_("ps_bone_heap_snow", 165, 119, 3, solid="core")
+    P_("ps_frozen_waterfall", 118, 15, 9, solid="core")
     A("asp_elk_skull", 76, 140, 3, solid="core")
     P_("ps_glacier_seracs", 148, 22, 6, solid="core")
     A("asp_talus_pile", 22, 126, 4, solid="core")

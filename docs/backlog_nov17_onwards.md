@@ -60,16 +60,10 @@ How this file works:
 - **Sun Cleric Valkyrie's kit is weak at 20 to 60.** Its hidden damage aura sits at the top of the allowed range and it's
   still 18% low at 40. It needs a look by hand. Runemaster's Glyphic and Riftblade lean on it at 40 too.
 - **Tideweaver's Wellspring** puts out 20 to 40% more healing than other healers on a single target (`sim_heal_parity`).
-- **23 bosses spend their turns harmlessly** (`qa_dungeon_boss_turns`; `tools/fix_dungeon_boss_turns.py` is the fixer).
-  Silka, Kresh, Skum, Stonespine and Old Ironshell are among them.
-- **34 authored pieces missing from their maps**, over the ceiling of 30 (`qa_authored_pieces_appear`).
 - **Silverpine: 69% of quests come from town**, one point under the floor (`qa_quest_hubs`).
 - **The "????" faction has no cloth piece for a spirit tank** (`qa_unnamed_faction`). Its seller isn't in the game yet.
 - **The Tideweaver healer gives its party no mana**, unlike every other healing class (`qa_long_party_buffs`). Kyle's
   call: Tidebond gives health per turn, on purpose.
-- **Three water textures show a seam when tiled** (`qa_water_tiles_wrap`).
-- **Working out every achievement takes 69 ms** against a limit of 60, a small hitch every four seconds
-  (`qa_quest_marker_speed`).
 - **Opening the auction house for the first time takes about 7 seconds** on the test machine, and co-op calls a friend
   lost after 10 silent ones. Worth starting the market on a loading screen.
 - **About 390 sets of low-level items still share stats under different names**, nearly all under item level 23, where

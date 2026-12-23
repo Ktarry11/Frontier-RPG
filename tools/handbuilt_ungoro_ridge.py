@@ -186,7 +186,7 @@ def dress(L):
         P["st"](n, x, y, h, solid="core", nudge=6)
     for (x, y) in ((48, 90), (156, 126), (170, 106), (76, 114), (130, 82)):
         P["fe"]("fe_dead_snag", x, y, 6, solid="core", nudge=6)
-    P["st"]("st_lava_tube_mouth", 191, 102, 7, solid=False, road_ok=True, nudge=0)      # the Glass Pipes
+    L.door("assets/tiles/stonetalon/props/st_lava_tube_mouth.png", 191, 102, 7)      # the Glass Pipes
     # ---- the Third Pylon, dark, its crystals cracked off
     P["sk"]("vy_rune_pillar", 180, 54, 9, solid="core", nudge=4)
     P["sk"]("vy_rune_pillar_broken", 188, 64, 5, solid="core", nudge=6)

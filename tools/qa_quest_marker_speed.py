@@ -29,7 +29,7 @@ LIMIT_US = 40
 #: microseconds a callboard daily's "can I take this?" may take; working out the board each time took about 4000
 WHY_NOT_LIMIT_US = 100
 #: milliseconds one achievement check may take; it took about 500
-ACH_LIMIT_MS = 60
+ACH_LIMIT_MS = 30
 
 
 def findings():
@@ -64,10 +64,11 @@ def findings():
     from world import achievements
     hero = Character(name="Tester", char_class="warrior", level=60)
     achievements.progress(achievements.all_achievements()[0], hero, None)
-    t = time.perf_counter()
-    for a in achievements.all_achievements():
-        if not achievements.done(a["id"]):
-            achievements.progress(a, hero, None)
+    for turn in range(2):            # the first pass reads the lists it counts from files, once a session
+        t = time.perf_counter()
+        for a in achievements.all_achievements():
+            if not achievements.done(a["id"]):
+                achievements.progress(a, hero, None)
     ms = (time.perf_counter() - t) * 1000
     if ms > ACH_LIMIT_MS:
         bad.append(f"working out every achievement's progress takes {ms:.0f} ms (limit {ACH_LIMIT_MS}): the "

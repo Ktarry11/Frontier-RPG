@@ -250,6 +250,7 @@ class TopperKezzik(Encounter):
 
 @boss("The Eldest")
 class TheEldest(Encounter):
+    DANGERS = ("ramp",)
     OWNS = ("Rooted", "The Weight of a Thousand Years")
     # the wardens only on heroic (the 18 Dec 2026 audit): Gazzle's riggers already ask the Sequoia to kill adds, so the
     # normal fight is the two light phases, Rooted (a magic dispel) and the Weight (a race)

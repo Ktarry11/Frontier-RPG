@@ -271,7 +271,7 @@ def dress(L):
 
     # ---- the trunk ledge: the two lifts, the gate, the palace wrapped round the trunk, the temple, homes on the trunk
     B("wt_great_lift", 24, 13, 13, road_ok=True, allow_overlap=True)
-    B("gs_rope_lift", 162, 14, 12, road_ok=True, allow_overlap=True)
+    L.door(BLD + "gs_rope_lift.png", 162, 14, 12)
     B("gs_great_gate", 46, 23, 15, road_ok=True, allow_overlap=True)
     B("gs_heart_palace", 92, 17, 24, allow_overlap=True)
     B("gs_loa_temple", 68, 20, 15)

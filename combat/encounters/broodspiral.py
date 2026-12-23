@@ -144,6 +144,7 @@ class Broodkeeper(Encounter):
 
 @boss("Larval Broodguard")
 class LarvalBroodguard(Encounter):
+    DANGERS = ("adds",)
     NORMAL = {"every": 4, "count": 2, "cut": 50, "hp": 0.025}
     HEROIC = {"every": 4, "count": 2, "cut": 55, "hp": 0.025, "kit_damage": 0.92}
     ATLAS = (
@@ -187,6 +188,7 @@ class LarvalBroodguard(Encounter):
 
 @boss("Broodspiral Queen")
 class BroodspiralQueen(Encounter):
+    DANGERS = ("ramp",)
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     # the Royal Guardians only on heroic (the 17 Dec 2026 audit): the Broodguard's screen is the same answer
     NORMAL = {"screech": 5, "screech_dmg": 0.1, "guard_hp": 0.09, "guard_cut": 0.6, "frenzy": 6, "kit_health": 0.67,
@@ -281,6 +283,7 @@ class MotherAmberwing(Encounter):
 
 @boss("Gnash the Hollow-Maw")
 class GnashHollowMaw(Encounter):
+    DANGERS = ("killing DoT",)
     NORMAL = {"every": 5, "turns": 3, "acid": 0.06, "free": 0.08, "digest": 0.25}
     HEROIC = {"every": 3, "turns": 3, "acid": 0.14, "free": 0.16, "digest": 0.75}
     ATLAS = (

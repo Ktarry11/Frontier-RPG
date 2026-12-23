@@ -232,7 +232,6 @@ def dress(L):
     B = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=BLD, **kw)      # noqa: E731
     G = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=DP, **kw)       # noqa: E731
 
-    S("sn_layered_stack", HIDDEN_DOOR[0] + 3, HIDDEN_DOOR[1] + 4, 6, solid="core", nudge=0)
     # ---- the pass in: the Brotherhood's stone gate and a cairn
     C("ent_gate_stone_pillars", 194, 124, 7, solid=False, road_ok=True)
     S("sn_cairn", 176, 112, 3, solid="core")

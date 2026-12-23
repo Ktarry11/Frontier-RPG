@@ -364,7 +364,7 @@ def dress(L):
         M(("mu_qb_bone_heap", "mu_qb_slop_trough", "mu_qb_chopping_stump", "mu_qb_bone_cage")[w], cx - 10, cy + 1, 3,
           solid="core", nudge=3)
         M(("mu_qb_egg_nest", "mu_qb_crimson_pod", "mu_qb_pen", "mu_qb_ritual_slab")[w], cx, cy + 9, 4,
-          solid="core", nudge=3)
+          solid="core", nudge=6)
     # ---- Brambleblade Ravine: barricades either side of the mouth, the chieftain's den under the Great Bramble
     M("mu_qb_barricade", 84, 114, 4, solid="core", nudge=2)
     M("mu_qb_barricade", 70, 113, 4, solid="core", nudge=2)
