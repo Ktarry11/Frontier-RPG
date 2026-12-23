@@ -29,12 +29,18 @@ HARD CONTRACTS (world/portal_manager.py)
   portal   (1,60) <-> Winterspring West (197,92): you arrive at (4,60) coming in and (194,92) going out
   portal   (158,60) <-> Winterspring East's west gate, when that map goes in
   NPC ids  ev_*, ct_everlook, pt_ev_*, written by tools/build_everlook.py from NPC_POSITIONS
+
+THE SNOW ANGEL (redrawn 23 Dec 2026). What you'd tell a friend: something lay down in the snow here and made an angel. It's a hundred paces from hand to hand. The goblins had the
+ground cheap, because nobody else would take it, and they've sold tickets to the head end ever since. It must have been enjoying itself. That's what
+people can't get over.
 """
+import math
 import sys
 
 import numpy as np  # noqa: F401
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "everlook"
 NAME = "Everlook"
@@ -88,6 +94,15 @@ DECKS = []
 CLEARING_GRASS = False
 EXTRA_PATCHES = {"satyr": [(126, 92, 12, 8, 1.2)],
                  "scorch": [(132, 98, 5, 3, 1.2)]}
+
+# ---- the angel
+S = Shapes(W, H, 417)
+_wing = [(74, 40), (62, 30), (46, 25), (31, 27), (23, 36), (24, 47), (32, 56), (44, 62), (58, 65), (73, 66)]
+_leg = [(72, 74), (62, 84), (48, 93), (44, 102), (54, 107), (68, 104), (77, 96), (80, 84)]
+ANGEL = S.many([S.ell(80, 25, 9.5, 9.5, 0, 0.5, seed=1), S.poly([(73, 33), (87, 33), (90, 50), (89, 70), (90, 82), (70, 82), (71, 70), (70, 50)], 0.5, smooth=True, seed=2),
+                S.poly(_wing, 0.7, smooth=True, seed=3), S.poly([(160 - x, y) for x, y in _wing], 0.7, smooth=True, seed=4), S.poly(_leg, 0.7, smooth=True, seed=5), S.poly([(160 - x, y) for x, y in _leg], 0.7, smooth=True, seed=6)])
+SWEEPS = S.many([S.stroke([(80 + q * r * math.cos(math.radians(a)), 52 + r * math.sin(math.radians(a))) for a in range(-28, 15, 6)], 0.7, 0.15, seed=7 + r % 5) for q in (-1, 1) for r in (24, 33, 42, 50)]) & ANGEL.grow(-1.5)
+BANKED = ANGEL.grow(1.8) - ANGEL
 
 NPC_POSITIONS = {
     # ---- Boomtown Square
@@ -235,3 +250,4 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[(ANGEL, 1.7), (BANKED, -0.9)], ground=[("pressed", ("cold_lands/ground/cl_snow_trampled.png", 0.92, 0.9, (0.84, 0.94, 1.12)), ANGEL, 2.6, 0.5, True), ("sweep", ("cold_lands/ground/cl_snow_wind.png", 1.15, 0.3), SWEEPS + BANKED, 2.6, 0.4)])
