@@ -8,6 +8,12 @@ autumn forest full of Highborne ruins, with the sea a long way east. It holds th
 Talrendis Landing (the orc and blood elf salvage camp) on the point in the south-west, and Timbermaw Hold (the
 furbolgs' caldera city) up the Ursolan pass in the northern mountains.
 
+THE QUEEN'S GARDEN (redrawn 23 Dec 2026). All of it was a garden. Azshara had the forest laid out from one spot, the
+monument in the middle: seven dead straight avenues of gold trees going out from it as far as you can see, clipped red
+hedges between them, and an eight-pointed star of water round the lot, a quarter of a mile from point to point. It's had
+ten thousand years to go wild and it had. Then the Integration came through and it all went back into its beds. The hedges
+are cut every morning. Nobody's seen who does it.
+
     Ashenvale road ...... west edge (4,104): from Ashenvale East
     Talrendis Point ..... the south-west: the lake, and the Landing's gate (40,150)
     Ravencrest Monument . the crossroads (100,104): a broken Highborne monument where the roads meet
@@ -27,9 +33,11 @@ HARD CONTRACTS (world/portal_manager.py)
            Talrendis Landing (40,150) <-> its gate (30,1); Timbermaw Hold (62,4) <-> its south gate (120,198);
            Central Azshara (196,96) <-> its west road (4,96); Haldarr Den (166,154) <-> its way out (48,97)
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/azshara/baked_west"
@@ -43,55 +51,62 @@ ARRIVALS = [(6, 104), (120, 194), (40, 148), (62, 7), (194, 96), (166, 152)]
 LATER_PORTALS = {}
 START = (100, 106)     # the crossroads: everything must be reachable from here
 
-# ------------------------------------------------------------------ the plan
-ROADS = {
-    # west from Ashenvale to the crossroads at Ravencrest Monument
-    "ashenvale": ([(4, 104), (20, 106), (40, 110), (62, 112), (84, 110), (100, 106)], 3.4),
-    # south from the crossroads, past Valormok, down to Orgrimmar
-    "orgrimmar": ([(100, 106), (108, 124), (114, 144), (118, 166), (120, 184), (120, 197)], 3.4),
-    # east from the crossroads to Central Azshara
-    "east":      ([(100, 106), (122, 100), (146, 96), (170, 96), (196, 96)], 3.2),
-    # north up the Ursolan pass to Timbermaw Hold's gate
-    "ursolan":   ([(100, 106), (96, 88), (86, 70), (74, 50), (66, 30), (62, 14), (62, 4)], 3.0),
-    # south-west down the point to Talrendis Landing's gate
-    "talrendis": ([(40, 110), (38, 124), (39, 138), (40, 150)], 2.8),
-    # north-east to Shadowsong Shrine
-    "shrine":    ([(146, 96), (151, 80), (156, 64)], 2.6),
-    # south-east, over the river, to Haldarr
-    "haldarr":   ([(114, 144), (130, 148), (146, 152), (160, 154), (166, 154)], 2.6),
+ROADS = {   # the avenues: every one of them ruled from the monument
+    "ashenvale": ([(4, 104), (100, 104)], 3.6),
+    "orgrimmar": ([(100, 104), (120, 197)], 3.6),
+    "east":      ([(100, 104), (196, 96)], 3.6),
+    "ursolan":   ([(100, 104), (62, 14), (62, 4)], 3.4),
+    "talrendis": ([(100, 104), (40, 150)], 3.2),
+    "shrine":    ([(100, 104), (156, 64)], 3.0),
+    "haldarr":   ([(100, 104), (166, 154)], 3.0),
 }
 
-RIVERS = [   # (pts, half-width shallow, half-width deep): out of the Ursolan snows into the Sundering Mere
-    ([(140, 0), (136, 24), (130, 48), (126, 72), (124, 90), (128, 110), (134, 128), (142, 148), (148, 164)],
-     3.2, 1.4),
+RIVERS = [   # (pts, half-width shallow, half-width deep): out of the Ursolan snows into the star, and out of it into the Sundering Mere
+    ([(140, 0), (137, 20), (134, 40), (136, 58)], 3.2, 1.4), ([(142, 148), (147, 156), (150, 166)], 3.2, 1.4),
 ]
-FORDS = [(125, 99, 6), (143, 150, 6)]
+FORDS = []
 
 LAKES = {
     "talrendis": [(22, 164, 12, 9, 0, 0.7)],
     "mere": [(152, 176, 14, 9, 0, 1.3)],
-    "tarns": [(176, 60, 4, 3, 0, 0.4), (56, 76, 3.5, 2.6, 0, 1.8)],
+    "tarns": [(176, 60, 4, 3, 0, 0.4)],
 }
 DEEP_SHRINK = {"talrendis": 3.0, "mere": 3.0, "tarns": 1.8}
 MOON_POOLS = [(156, 60, 5)]        # the Shadowsong moonwell paints silver
 
-# ---- rock: the Ursolan mountains across the north, crags along the east, outcrops in the forest
-MESAS = [
-    (30, 36, 16, 14, 0), (104, 34, 18, 12, 0), (176, 30, 14, 14, 0),     # the Ursolan peaks
-    (44, 64, 6, 5, 0), (182, 128, 7, 12, 0), (80, 132, 5, 4, 0), (186, 180, 8, 8, 0),
-    (52, 22, 5, 6, 0), (74, 22, 5, 6, 0),                                  # the pass's walls
-]
-RIDGES = [
-    ([(150, 40), (162, 48), (168, 40)], 2.4),       # behind the shrine
-    ([(64, 88), (56, 96), (50, 92)], 2.2),          # a spur west of the crossroads
-]
+S = Shapes(W, H, 83)
+HUB = (100, 104)
 
-# ---- woods (impassable autumn forest): (cx, cy, rx, ry, rot, phase)
-WOODS = [
-    (28, 76, 12, 10, 0, 1.0), (160, 122, 10, 12, 0, 2.0), (70, 152, 10, 8, 0, 0.6), (176, 184, 10, 8, 0, 1.4),
-    (20, 192, 12, 6, 0, 0.4), (84, 182, 8, 8, 0, 2.2), (140, 64, 8, 8, 0, 1.1), (70, 128, 6, 6, 0, 2.6),
-    (170, 76, 8, 6, 0, 0.9), (60, 182, 6, 6, 0, 1.7),
-]
+
+def _star(outer, inner, turn=0.0):
+    """An eight-pointed star round the monument."""
+    return S.poly([(HUB[0] + r * math.cos(math.radians(turn + k * 22.5)), HUB[1] + r * math.sin(math.radians(turn + k * 22.5))) for k in range(16) for r in ((outer, inner)[k % 2],)], 0.12, seed=1)
+
+
+AVENUES = S.many([S.stroke(ROADS[k][0], 11.0, smooth=False) for k in ROADS])
+STAR = _star(63, 45)
+CANAL = STAR - _star(55.5, 38.5) - S.many([S.stroke(ROADS[k][0], 6.6, smooth=False) for k in ROADS]) - S.ell(157, 62, 13, 10)
+#: the clipped hedges: two more stars inside the first, broken for the avenues and once or twice between them
+_DOORS = S.many([S.stroke([HUB, (HUB[0] + 60 * math.cos(math.radians(a)), HUB[1] + 60 * math.sin(math.radians(a)))], 5.5, smooth=False) for a in (22, 112, 205, 272, 318)])
+HEDGES = S.many([_star(47, 31) - _star(42.5, 26.8), _star(29.5, 19.5) - _star(25.5, 15.8)]) - AVENUES - _DOORS
+BED_IN = _star(41.5, 26) - _star(30.5, 20.5) - AVENUES
+BED_OUT = _star(54, 37.5) - _star(48, 32) - AVENUES
+#: the gold trees, planted in two rows down every avenue
+ROWS = []
+for _k, (_pts, _w) in ROADS.items():
+    (_ax, _ay), (_bx, _by) = HUB, (_pts[1] if _k != "ashenvale" else _pts[0])
+    _n = math.hypot(_bx - _ax, _by - _ay)
+    _ux, _uy = (_bx - _ax) / _n, (_by - _ay) / _n
+    ROWS += [(_ax + _ux * d - _uy * 7.2 * sd, _ay + _uy * d + _ux * 7.2 * sd) for d in range(26, int(_n) - 7, 9) for sd in (-1, 1)]
+
+# ---- rock: the Ursolan mountains across the north, crags along the east
+MESAS = [(182, 126, 7, 9, 0), (186, 180, 8, 8, 0)]
+RIDGES = [([(150, 40), (162, 48), (168, 40)], 2.4)]
+PEAKS = S.many([S.poly([(-20, -20), (55, -20), (54, 16), (50, 30), (40, 44), (28, 48), (18, 60), (-20, 62)], 2.6, seed=2), S.poly([(69, -20), (128, -20), (126, 14), (116, 30), (104, 34), (92, 26), (80, 28), (74, 16)], 2.6, seed=3),
+                S.poly([(146, -20), (220, -20), (220, 78), (194, 74), (188, 56), (176, 44), (162, 40), (152, 24)], 2.6, seed=4)])
+# ---- woods (impassable autumn forest), all of it outside the star
+WOODS = [(24, 78, 14, 11, 0, 1.0), (176, 136, 7, 6, 0, 2.0), (72, 166, 12, 8, 0, 0.6), (176, 184, 10, 8, 0, 1.4), (20, 192, 14, 6, 0, 0.4), (90, 186, 10, 7, 0, 2.2), (178, 76, 9, 6, 0, 0.9), (18, 126, 9, 7, 0, 2.6),
+         (142, 190, 9, 6, 0, 1.7)]
 BELTS = []
 CLEARINGS = [   # carved back out of the woods
     (100, 104, 14, 10),         # the crossroads, Ravencrest Monument
@@ -104,12 +119,12 @@ CLEARINGS = [   # carved back out of the woods
     (120, 190, 10, 8),          # the Orgrimmar road out
     (186, 96, 10, 8),           # the east road out
 ]
-BLUEBELL_PATCHES = [(100, 104, 10, 7), (40, 148, 8, 6), (156, 64, 10, 7), (118, 170, 9, 6), (60, 112, 10, 6)]
+BLUEBELL_PATCHES = [(40, 148, 8, 6), (156, 64, 10, 7), (118, 170, 9, 6)]
 CORRUPT_PATCHES = [(160, 152, 12, 8)]       # Haldarr: the satyrs' cursed ground
 BURNED_PATCHES = [(118, 170, 7, 5)]         # Valormok, burned
 LUSH = 1.0
 GRADE = (1.30, 1.14)
-PAVED_PATCHES = [(100, 104, 6, 4), (156, 64, 5, 4)]
+PAVED_PATCHES = [(100, 104, 11, 9), (156, 64, 5, 4)]
 
 GAPS = [
     ("ell", 4, 104, 8, 7), ("ell", 120, 196, 8, 7), ("ell", 196, 96, 8, 7), ("ell", 62, 6, 7, 8),
@@ -117,13 +132,17 @@ GAPS = [
     ("ell", 160, 152, 9, 7),
 ]
 
-SPEC = E.Spec("West Azshara", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"west": 5, "south": 6}, rock_rim={"north": 12, "east": 7}, gaps=GAPS, fords=FORDS,
-              thicket=(0.70, 10.0, 2.3))
+
+SPEC = ZoneSpec("West Azshara", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+                rim={"west": 5, "south": 6}, rock_rim={"north": 4, "east": 5}, gaps=GAPS, fords=FORDS, thicket=(0.70, 10.0, 2.3), rock=PEAKS, water=CANAL, water_deep=2.6, wood=HEDGES, clear=STAR.grow(2.0) - HEDGES)
+dress_module(globals(), SPEC, sunk=[(CANAL, 1.2), (HEDGES, -1.6)], rock_h=2.6,
+             ground=[("avenue", ("azshara/ground/az_paving_leaves.png", 0.82, 0.9), S.many([S.stroke(ROADS[k][0], 5.2, smooth=False) for k in ROADS]) + (STAR.grow(1.6) - STAR) + (_star(55.5, 38.5) - _star(54, 37)), 2.6, 0.5),
+                     ("lawn", ("azshara/ground/az_grass_gold.png", 1.12), STAR - AVENUES, 1.1, 0.8), ("goldbed", ("azshara/ground/az_leaf_gold.png", 1.1), BED_IN, 1.7, 0.5), ("redbed", ("azshara/ground/az_leaf_floor.png", 1.05), BED_OUT, 1.7, 0.5)],
+             floor=[("hedge", ("azshara/ground/az_crimson_brush.png", 1.15, 1.1), HEDGES)])
 
 #: Most of Azshara's quests are given in its two hubs (Kyle's ~70%); the open-world people come with the quest pass.
 #: Valormok's last grunt (tools/build_sunreach_conclave.py writes him; docs/azshara_quest_plan.md)
+
 NPC_POSITIONS = {"az_valormok_grunt": (116, 172)}
 
 
@@ -173,6 +192,10 @@ def build_layout():
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
+    for (x, y) in ROWS:                          # the avenues, planted
+        if L.free_mask[int(y), int(x)]:
+            L.prop("az_gold_tree", int(x), int(y), 9, path_dir=AZP, solid="core", nudge=0)
+    thin(L, STAR.grow(2.0))                      # nothing's allowed to seed itself in the Queen's garden
     E.scatter_trees(L, TREES, seed=5201, spacing=5.6, grove_keep=0.86)
     sprinkle(L)
     E.seal_unreachable(L, START)
@@ -252,7 +275,7 @@ def dress(L):
     A("ash_moon_rune_stone", 148, 66, 6, solid="core")
     A("ash_moon_sigil_stone", 164, 68, 5, solid="core")
     F("fw_fallen_statue", 162, 74, 6, solid="core")
-    Z("az_leyline_node", 140, 84, 5, solid="core")
+    Z("az_leyline_node", 168, 78, 5, solid="core")
     Z("az_mana_tower", 172, 54, 10, solid="core")
     # ---- Haldarr Encampment: the satyrs' camp, and the den's mouth
     Z("az_satyr_totem", 152, 148, 6, solid="core")
