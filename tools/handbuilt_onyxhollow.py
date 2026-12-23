@@ -12,6 +12,10 @@ the smithy at the west end, the smeltery at the east, and the inn and the stores
 streets meet because that is where everybody passes. The mine head is in the north-west corner and
 the vault in the north-east, as far from the gate as the hall can keep them.
 
+THE FACE (redrawn 23 Dec 2026). What you'd tell a friend: the town's in the floor of a great stone dwarf. You come in through his beard, the
+Row's his moustache, the hall's sat on his forehead between two eyes as big as houses, and they're lit. Nobody in the Hollow
+carved him. They dug down to him, and they've been very careful since about where they put the furnaces.
+
 AN INN AND NO FLIGHT MASTER. You walk here - down a sinkhole, through the Dry Deep, across the Black
 Strand - and the inn is the reason that is bearable: bind here and the walk is done once.
 tools/sync_onyxhollow_npcs.py registers the inn and fails if the town ever acquires a flight point.
@@ -37,7 +41,6 @@ W, H = 100, 84
 PORTAL = (50, 80)
 ARRIVAL = (50, 76)
 
-TOWN = dict(x0=8, y0=10, x1=92, y1=76, chamfer=12)
 #: The Anvil Road (gate to hall) and Forge Row (smithy to smeltery). (x0, y0, x1, y1)
 ANVIL_ROAD = (47, 26, 53, 78)
 FORGE_ROW = (14, 46, 86, 50)
@@ -57,6 +60,22 @@ BUILDINGS = [
     ("di_barracks", 37, 70, 10),
     ("di_shrine", 64, 58, 8),
 ]
+
+from tools.zone_shapes import Shapes  # noqa: E402
+
+S = Shapes(W, H, 5054)
+_both = lambda pts: [pts, [(100 - x, y) for x, y in pts]]                                                    # noqa: E731
+#: the helmet with its two horns, the cheeks, and the beard in points
+_half = [(50, 8), (62, 9), (69, 15), (77, 14), (86, 7), (96, 2), (96, 16), (93, 32), (94, 46), (92, 56), (91, 66), (85, 77), (79, 72), (72, 80), (66, 75), (60, 81), (54, 78)]
+LAND = S.poly(_half + [(100 - x, y) for x, y in reversed(_half[1:])], 0.7, smooth=False, seed=3)
+SOCKETS = S.many([S.ell(x, 22, 8.2, 5.2, a, 0.3, seed=2) for x, a in ((33.5, 0.2), (66.5, -0.2))])
+EYES = S.many([S.ell(x, 22.6, 5.6, 2.9, a, 0.25, seed=3) for x, a in ((33.5, 0.2), (66.5, -0.2))])
+PUPILS = S.many([S.ell(x, 22.6, 1.3, 2.7, 0, 0.1, seed=4) for x in (34.2, 65.8)])
+BROWS = S.many([S.stroke(p, [0.8, 2.6, 2.2], 0.4, seed=5) for p in _both([(24, 17), (34, 14.5), (43, 18.5)])])
+NOSE = S.poly([(48, 27), (52, 27), (53, 36), (56.5, 41), (54, 45), (46, 45), (43.5, 41), (47, 36)], 0.3, seed=6)
+MOUSTACHE = S.many([S.stroke(p, [3.0, 3.9, 3.2, 0.7], 0.5, seed=7) for p in _both([(49, 47.5), (34, 47.5), (18, 50.5), (9.5, 61)])])
+BRAIDS = S.many([S.stroke(p, [0.9, 1.0, 0.8, 0.4], 0.35, seed=8 + i) for q in ([(41, 53), (42.5, 61), (40.5, 70), (40, 79)], [(31, 54), (29.5, 62), (31, 71), (28.5, 78)], [(20, 56), (18.5, 62), (19, 69), (15.5, 75)]) for i, p in enumerate(_both(q))])
+ROAD = S.stroke([(50, 44), (50, 82)], 3.0, 0.4, smooth=False, seed=9)
 
 FORGE = (32, 58)      # the working anvil, beside the smithy (forges.json)
 
@@ -118,9 +137,9 @@ def build_onyxhollow():
             zone.collision_layer[y][x] = "rock"
             zone.set_tile(x, y, "rock", "base")
 
-    b.rect(TOWN["x0"], TOWN["y0"], TOWN["x1"], TOWN["y1"], chamfer=TOWN["chamfer"], base="dirt")
-    b.rect(ANVIL_ROAD[0], ANVIL_ROAD[1], ANVIL_ROAD[2], ANVIL_ROAD[3], base="path")
-    b.rect(FORGE_ROW[0], FORGE_ROW[1], FORGE_ROW[2], FORGE_ROW[3], base="path")
+    # THE LAND (23 Dec 2026) is a shape, not a box with its corners off
+    from tools.zone_shapes import carve
+    carve(zone, LAND, "dirt")
     b.corridor([(50, 81), (50, 74)], width=3, base="path")      # the gate passage
 
     px, py = PORTAL
@@ -164,8 +183,8 @@ def dress(zone, L):
     # the hall's forecourt
     P("di_dwarf_statue", 44, 34, 5, solid="base", fraction=0.4, **D)
     P("di_dwarf_statue", 56, 34, 5, solid="base", fraction=0.4, **D)
-    P("di_rune_obelisk", 38, 26, 4, solid="base", fraction=0.3, **D)
-    P("di_rune_obelisk", 62, 26, 4, solid="base", fraction=0.3, **D)
+    P("di_rune_obelisk", 26, 32, 4, solid="base", fraction=0.3, **D)
+    P("di_rune_obelisk", 74, 32, 4, solid="base", fraction=0.3, **D)
     # the smithy's yard: the working anvil, and what feeds it
     P("di_forge_anvil", FORGE[0], FORGE[1] - 1, 4, solid="base", fraction=0.4, near_ok=True, **D)
     P("di_bellows", 36, 58, 4, solid="base", fraction=0.4, **D)
@@ -174,9 +193,9 @@ def dress(zone, L):
     P("di_slag_heap", 88, 62, 3, **D)
     P("di_steam_pipes", 68, 66, 4, solid="base", fraction=0.4, **D)
     # the mine head: carts in, carts out
-    P("di_ore_cart", 27, 24, 3, **D)
+    P("di_ore_cart", 9, 27, 3, **D)
     P("di_ore_cart", 14, 30, 3, **D)
-    P("di_crane_hook", 30, 22, 5, solid="base", fraction=0.3, **D)
+    P("di_crane_hook", 9, 20, 5, solid="base", fraction=0.3, **D)
     # the cage outside the barracks is empty. It is still there.
     P("di_cage", 29, 73, 4, solid="base", fraction=0.4, **D)
     return zone, L
@@ -206,6 +225,12 @@ def build_onyxhollow_baked():
     dress(zone, L)
     finish(zone, L)
     return zone, L
+
+
+def build_layout():
+    zone, L = build_onyxhollow_baked()
+    L.zone = zone
+    return L
 
 
 def generate_onyxhollow():
