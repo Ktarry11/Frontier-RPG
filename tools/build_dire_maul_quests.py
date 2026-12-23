@@ -39,7 +39,7 @@ B.CAVES = set()                            # who may give a dungeon quest is che
 def _zones():
     """The shared reader wants open maps; these are dungeon floors, so walk them here."""
     enc = json.loads((ROOT / "data/creatures/encounters.json").read_text(encoding="utf-8"))["zones"][P]["caves"]
-    from tools.handbuilt_lapidary import _reach
+    from tools.dungeon_helpers import _reach
     out = {}
     for key, f in ((SQ.COURT, DM.MOUTH), (SQ.EAST, DM.EAST), (SQ.WEST, DM.WEST), (SQ.NORTH, DM.NORTH), (SQ.DEEP, DM.DEEP)):
         z, _b = DM.build_floor(f)
@@ -57,7 +57,7 @@ def people():
     ids = {p["npc_id"] for p in SQ.PEOPLE}
     d["npcs"] = [n for n in d["npcs"] if n["npc_id"] not in ids] + [dict(p) for p in SQ.PEOPLE]
     zones = {SQ.COURT: DM.MOUTH, SQ.WEST: DM.WEST}
-    from tools.handbuilt_lapidary import _reach
+    from tools.dungeon_helpers import _reach
     for p in SQ.PEOPLE:
         z, _b = DM.build_floor(zones[p["zone"]])
         if (p["x"], p["y"]) not in _reach(z, DM.START[zones[p["zone"]]]):

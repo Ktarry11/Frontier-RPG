@@ -27,287 +27,137 @@ in it. The ooze is real collision (lava under the hood, painted as fel water), s
 
 Trash comes in packs: four or five from level 30 up (world/dungeon_packs).
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: the floor goes. It's a stone hall at the top, then a cavern with holes in it, then
+roots over a lake, and by the time you get to Xavras he's on the only bit of ground there is.
+
 HARD CONTRACTS (world/portal_manager.py)
   (22, 3) <-> Timbermaw Hold's deep gate (130, 92)
 """
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
+import math
+
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "The Rotroot Deeps"
 BAKED = "assets/tiles/azshara/baked_rotroot_deeps"
-W, H = 200, 180
+REGION = "Timbermaw Hold"
 PORTAL = (22, 3)
+SLUG = {NAME: "rotroot_deeps"}
+DESC = {NAME: "Under Timbermaw Hold, where the rot that took the Deadwood came from. The furbolgs' burial halls first, then a floor the fel ooze has "
+              "eaten, until the last hall is an island in it."}
+EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.34}, light={"layer": "light_crystal_cave", "strength": 0.12, "breathe": 0.3},
+               particles={"sprites": ["p_spore_fel"], "count": 5, "size": 0.35, "fall": -1, "wind": 1, "sway": 6, "spin": 0})
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
 
-#: name -> ("rect", x0, y0, x1, y1, chamfer) or ("lobes", [(cx, cy, rx, ry)]): the floor, cut first
-ROOMS = {
-    "The Burial Halls":      ("rect", 14, 10, 52, 50, 4),
-    "The Sporegarden":       ("lobes", [(86, 66, 22, 16), (104, 56, 10, 8), (70, 76, 9, 7)]),
-    "The Warden's Gauntlet": ("rect", 120, 70, 176, 84, 2),
-    "The Root Cathedral":    ("lobes", [(150, 124, 30, 22)]),
-    "The Gloomhollow":       ("lobes", [(78, 150, 30, 20), (46, 144, 9, 8)]),
+
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+def _line(x0, y0, x1, y1, w=2.0):
+    """A straight line on the floor, from one point to another."""
+    far = math.hypot(x1 - x0, y1 - y0)
+    dx, dy = (y1 - y0) / far * w / 2, -(x1 - x0) / far * w / 2
+    return poly((x0 + dx, y0 + dy), (x1 + dx, y1 + dy), (x1 - dx, y1 - dy), (x0 - dx, y0 - dy))
+
+
+_SPORES = [("fr_fel_mushrooms", 4), ("fr_spore_vent", 4), ("fw_fel_mushrooms", 5), ("dw_eye_mushrooms", 4)]
+_ROOTS = [("fr_root_wall", 6), ("fr_root_cage", 5), ("fr_fel_mushrooms", 4)]
+#: the Hold's roots, come down through the roof and across the lake
+_ROOT = [((172, 104), (170, 120), (168, 134)), ((168, 134), (158, 130), (146, 126)), ((146, 126), (136, 118), (126, 114)), ((126, 114), (120, 128), (118, 144)), ((146, 126), (142, 140), (132, 150)), ((132, 150), (124, 150), (118, 146)), ((118, 146), (106, 148), (98, 142))]
+PLANS = {
+    NAME: dict(
+        seed=1551, size=(200, 180), door=PORTAL, start=(22, 7),
+        rooms={"_under_lake": room(lobes((146, 126, 46, 36), (76, 146, 54, 31), (110, 140, 40, 26), (60, 112, 14, 22), (88, 72, 26, 17)), "ooze", **_quiet), "The Burial Halls": room(rect(8, 8, 60, 54, 5), "flags", edge=[]),
+               "The Sporegarden": room(poly((66, 50), (88, 44), (112, 48), (122, 60), (120, 74), (112, 70), (100, 60), (86, 58), (74, 64), (70, 76), (78, 86), (92, 90), (88, 95), (70, 94), (58, 84), (56, 64)), "moss", edge=_SPORES), "_isl": room(lobes((92, 74, 13, 10)), "moss", **_quiet), "_is2": room(lobes((112, 82, 7, 5)), "moss", **_quiet),
+               "The Warden's Gauntlet": room(rect(120, 60, 186, 88, 4), "boards", edge=[]), "The Root Cathedral": room(lobes((146, 126, 15, 11)), "root", edge=[]), "_k1": room(lobes((170, 106, 14, 10)), "root", **_quiet), "_k2": room(lobes((168, 134, 11, 8)), "root", **_quiet), "_k3": room(lobes((126, 114, 11, 8)), "root", **_quiet), "_k4": room(lobes((118, 146, 11, 8)), "root", **_quiet), "_k5": room(lobes((134, 150, 9, 7)), "root", **_quiet),
+               "The Gloomhollow": room(lobes((72, 150, 17, 12)), "rune", edge=[]), **{f"_g{i}": room(lobes(g), "dark", **_quiet) for i, g in enumerate([(98, 142, 11, 8), (92, 168, 10, 7), (50, 168, 10, 7), (34, 148, 10, 8), (50, 128, 11, 8)])},
+               "_c1": room(rect(3, 60, 13, 68, 2), "flags", **_quiet), "_c2": room(lobes((190, 150, 7, 6)), "root", **_quiet), "_c3": room(lobes((16, 170, 8, 6)), "dark", **_quiet)},
+        links=[([(50, 48), (64, 60)], 11, "flags"), ([(76, 60), (86, 70)], 7, "root"), ([(98, 78), (110, 82)], 6, "root"), ([(112, 80), (118, 72)], 6, "root"), ([(114, 62), (126, 70)], 11, "moss"), ([(174, 84), (172, 100)], 11, "boards"), *[(list(r), 7, "root") for r in _ROOT], ([(98, 142), (84, 148)], 7, "root"), ([(96, 148), (94, 164)], 6, "dark"), ([(88, 170), (54, 170)], 6, "dark"), ([(46, 164), (36, 152)], 6, "dark"), ([(36, 144), (48, 132)], 6, "dark"), ([(56, 128), (66, 142)], 6, "root"), ([(66, 90), (62, 108), (54, 124)], 7, "dark"), ([(12, 50), (8, 62)], 5, "flags"), ([(176, 138), (188, 149)], 6, "root"), ([(44, 170), (18, 170)], 6, "dark")],
+        solid_floors=("ooze",), glows=[("ooze", (150, 235, 60), 3.4, .22), ("rune", (150, 235, 60), 2.0, .12)],
+        floors={"flags": ("deadwind/ground/dw_grave_flags", 1.0), "moss": ("deadwind/ground/dw_sick_moss", 1.1), "boards": ("ashenvale/materials/av_horde_planks", .84), "root": ("ashenvale/materials/av_root_earth", .96), "dark": ("deadwind/ground/dw_black_rock", 1.15), "rune": ("deadwind/ground/dw_glow_roots", 1.15), "ooze": ("deadwind/ground/dw_toxic_water", .56)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .92)}, cfg=dict(ao=0.42, lip_col=(0.62, 0.58, 0.40), deep_dark=0.40, foam_col=(200, 240, 120)),
+        bosses=[(34, 44, "Old Mossjaw"), (92, 74, "Mother Sporeheart"), (178, 74, "Rotwarden Kaz'thul"), (146, 126, "Thornblight"), (72, 150, "Xavras the Gloomtender")], final="Xavras the Gloomtender", chests=[(7, 64), (191, 151), (15, 171)],
+        dressing=[*_rows("fr_burial_niche", 6, (12, 56), (16, 26, 36)), *_rows("sm_stone_column", 7, (24, 44), (18, 30)), *_rows("dw_iron_lamp", 5, (28, 40), (24,)), ("sm_sarcophagus", 34, 36, 6, "core"), ("fr_corrupt_totem", 26, 46, 6, "core"), ("fr_corrupt_totem", 42, 46, 6, "core"), ("fe_giant_mushrooms", 92, 67, 9, "core"), ("fr_fungus_gate", 118, 64, 8, "core"), *_rows("fr_root_cage", 5, (128, 138, 148, 158, 168), (64, 86)), ("bbc_chains", 180, 64, 5, "core"), ("fw_demon_bones", 152, 78, 3, False),
+                  ("cs_root_wall", 146, 118, 9, "core"), ("cs_root_arch", 170, 102, 7, "core"), ("fr_root_throne", 72, 142, 10, "core"), ("fr_ritual_circle", 98, 142, 5, False), ("fr_ritual_circle", 92, 168, 5, False), ("fr_ritual_circle", 50, 168, 5, False), ("fr_ritual_circle", 34, 148, 5, False), ("fr_ritual_circle", 50, 128, 5, False), *[("fw_fel_obelisk", x, y, 6, "core") for x, y in ((60, 144), (84, 144), (60, 156), (84, 156))],
+                  *[(n, x, y, h, "wall") for n, x, y, h in (("cs_colossal_trunk", 158, 112, 12), ("cs_colossal_trunk", 134, 134, 11), ("cs_colossal_trunk", 108, 130, 11), ("fw_corrupted_tree", 182, 122, 9), ("fr_fel_mushrooms", 72, 128, 4), ("fw_corrupted_tree", 30, 130, 9), ("fr_fel_mushrooms", 72, 164, 4), ("fw_corrupted_log", 112, 160, 5), ("fr_ooze_pool", 156, 146, 4))]],
+        bits=[("den_leg_bones", 1), ("fr_fel_mushrooms", 2)]),
 }
-#: the fel ooze, laid back over the floor (impassable): (cx, cy, rx, ry)
-OOZE = [
-    (84, 68, 17, 11), (100, 60, 6, 5),                      # the Sporegarden's pools
-    (150, 124, 31, 23),                                     # the Root Cathedral's lake, wall to wall: roots or nothing
-    (78, 152, 24, 15),                                      # the Gloomhollow's lake
-    (62, 104, 2, 20),                                       # the fel fall beside the Rotting Stair
-]
-#: islands and knots standing in the ooze: (cx, cy, rx, ry)
-ISLANDS = [
-    (86, 68, 7, 5),                                         # Sporeheart's island
-    (74, 62, 4, 3), (98, 72, 4, 3),                         # fungus islands
-    (150, 126, 8, 6), (132, 118, 5, 4), (168, 132, 5, 4),   # the cathedral's three root knots
-    (172, 104, 5, 4), (122, 140, 5, 4),                     # the cathedral's two landings, in and out
-    (78, 152, 7, 5),                                        # Xavras's throne island
-    (58, 142, 3, 3), (98, 142, 3, 3), (78, 164, 3, 3),      # ritual platforms on the Gloomhollow's rim
-]
-#: (points, width): passages, spits, root bridges and the causeway, every end on floor. Widths are _carve_path's,
-#: about 2w + 1 tiles across: a root bridge or a spit (w 1) is three tiles wide, a passage (w 2) five
-PASSAGES = [
-    ([(22, 4), (22, 12)], 2),                                   # the gate stair down into the halls
-    ([(48, 46), (58, 54), (66, 60)], 2),                        # 1 -> 2, the first slope
-    # the Sporegarden's spits: the way round the pools to its far side, and out to the islands
-    ([(66, 62), (74, 62), (86, 68), (98, 72), (110, 66)], 1),
-    ([(104, 56), (114, 62), (122, 70)], 2),                     # 2 -> 3, into the gauntlet
-    ([(174, 84), (176, 94), (172, 102)], 2),                    # 3 -> 4, down into the cathedral
-    # the root bridges: the cathedral's south rim to the knots, knot to knot
-    ([(172, 104), (168, 118), (168, 132)], 1),
-    ([(168, 132), (160, 129), (150, 126)], 1),
-    ([(150, 126), (140, 122), (132, 118)], 1),
-    ([(132, 118), (124, 128), (122, 140)], 1),
-    ([(122, 140), (112, 144), (104, 146)], 2),                  # 4 -> 5, down to the Gloomhollow's rim
-    ([(104, 146), (92, 150), (78, 152)], 1),                    # the causeway out to the throne
-    # the Rotting Stair: from the Sporegarden down the west wall beside the fel fall, to the rim
-    ([(66, 80), (66, 92), (66, 116), (60, 132), (50, 140)], 1),
-]
-#: rock left standing: the halls' pillars, and the gauntlet's cage walls
-PILLARS = [(24, 20, 1), (24, 30, 1), (24, 40, 1), (42, 20, 1), (42, 30, 1), (42, 40, 1)]
-#: the gauntlet's cage alcoves: (x0, y0, x1, y1), cut out of the rock either side of the hall
-ALCOVES = ([(x, 64, x + 4, 69) for x in range(124, 172, 8)]
-           + [(x, 85, x + 4, 90) for x in range(124, 172, 8)])
-#: the halls' burial niches, cut into the side walls
-NICHES = ([(9, y, 13, y + 4) for y in range(14, 46, 8)] + [(53, y, 57, y + 4) for y in range(14, 42, 8)])
-
-BOSS_LIST = [
-    (33, 46, "Old Mossjaw"),                 # on his bier at the far (south) end of the nave, before the slope down
-    (86, 67, "Mother Sporeheart"),
-    (172, 77, "Rotwarden Kaz'thul"),
-    (150, 126, "Thornblight"),
-    (78, 151, "Xavras the Gloomtender"),
-]
+PACKS = {
+    NAME: [
+            (55, [(20, 18, "Rotroot Furbolg"), (25, 19, "Rotroot Furbolg"), (21, 23, "Rotroot Mystic")]),
+            (55, [(48, 18, "Rotroot Furbolg"), (43, 19, "Rotroot Furbolg"), (47, 23, "Rotroot Mystic")]),
+            (55, [(31, 29, "Rotroot Mauler"), (37, 29, "Rotroot Furbolg"), (34, 26, "Drifting Sporecloud")]),
+            (55, [(14, 36, "Rotroot Furbolg"), (19, 40, "Rotroot Mystic"), (21, 44, "Rotroot Furbolg")]),
+            (55, [(53, 40, "Rotroot Furbolg"), (49, 42, "Drifting Sporecloud"), (48, 38, "Rotroot Mauler")]),
+            (56, [(57, 53, "Rotroot Furbolg"), (61, 57, "Rotroot Mystic"), (56, 52, "Drifting Sporecloud")]),
+            (56, [(60, 72, "Drifting Sporecloud"), (62, 76, "Drifting Sporecloud"), (64, 80, "Rotroot Mauler")]),
+            (56, [(84, 50, "Rotroot Mystic"), (86, 49, "Rotroot Furbolg"), (82, 50, "Drifting Sporecloud")]),
+            (56, [(77, 62, "Drifting Sporecloud"), (79, 62, "Rotroot Furbolg")]),
+            (56, [(111, 82, "Rotroot Mauler"), (113, 82, "Drifting Sporecloud")]),
+            (56, [(116, 65, "Rotroot Mauler"), (118, 61, "Drifting Sporecloud"), (114, 54, "Rotroot Mystic")]),
+            (57, [(129, 71, "Satyr Rot-Tender"), (132, 75, "Gloomhollow Satyr"), (129, 76, "Gloomhollow Satyr")]),
+            (57, [(145, 71, "Gloomhollow Satyr"), (148, 75, "Rotroot Bodyguard"), (145, 76, "Satyr Rot-Tender")]),
+            (57, [(166, 76, "Satyr Rot-Tender"), (165, 79, "Gloomhollow Satyr"), (155, 73, "Rootbound Horror")]),
+            (57, [(157, 68, "Rootbound Horror"), (151, 68, "Rotroot Bodyguard")]),
+            (57, [(179, 82, "Rotroot Bodyguard"), (177, 86, "Satyr Rot-Tender")]),
+            (58, [(171, 108, "Rotroot Bodyguard"), (174, 106, "Satyr Rot-Tender"), (172, 104, "Gloomhollow Satyr")]),
+            (58, [(168, 132, "Rootbound Horror"), (166, 136, "Gloomhollow Satyr"), (170, 134, "Drifting Sporecloud")]),
+            (58, [(126, 114, "Rootbound Horror"), (124, 116, "Drifting Sporecloud"), (128, 112, "Satyr Rot-Tender")]),
+            (58, [(118, 146, "Gloomhollow Satyr"), (116, 148, "Rotroot Bodyguard"), (120, 145, "Satyr Rot-Tender")]),
+            (58, [(100, 140, "Gloomhollow Satyr"), (96, 142, "Satyr Rot-Tender"), (98, 144, "Rotroot Bodyguard")]),
+            (58, [(94, 165, "Rotroot Bodyguard"), (92, 169, "Gloomhollow Satyr"), (90, 170, "Satyr Rot-Tender")]),
+            (58, [(33, 148, "Rootbound Horror"), (37, 152, "Rotroot Mystic"), (32, 144, "Gloomhollow Satyr")]),
+            (58, [(46, 168, "Gloomhollow Satyr"), (51, 168, "Satyr Rot-Tender"), (53, 168, "Rotroot Bodyguard")]),
+            (58, [(46, 128, "Gloomhollow Satyr"), (50, 128, "Rotroot Bodyguard"), (54, 128, "Satyr Rot-Tender")]),
+            (57, [(64, 95, "Rotroot Mauler"), (64, 101, "Rotroot Furbolg")]),
+            (57, [(59, 114, "Rootbound Horror"), (57, 118, "Rotroot Mystic")]),
+    ],
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED, desc=DESC[_n], effects=EFFECTS, packs=PACKS[_n])
+KIT = CaveKit("rotroot_deeps", PLANS)
+SKIPPED = KIT.E.SKIPPED
+SPEC = PLANS[NAME]
 BOSSES = {}
-CHESTS = []
-TRASH = []
 
 
-FR = "assets/tiles/dungeon_props/fr_"
-#: Kyle's Rotroot props (the Azshara dungeon sheet, rows 1, 2 and 5): (prop, x, base y, height, solid)
-DRESSING = (
-    # the burial halls: a niche in every alcove, the clan totem at the gate, the bier's totems
-    [("burial_niche", (x0 + x1) // 2, y1, 4, False) for (x0, y0, x1, y1) in NICHES]
-    + [("corrupt_totem", 18, 14, 4, False), ("corrupt_totem", 48, 14, 4, False),
-       ("corrupt_totem", 28, 47, 4, False), ("corrupt_totem", 38, 47, 4, False),
-       ("rotten_beam", 33, 22, 3, False)]
-    # the Sporegarden: mushrooms round the rim, spore vents on the fungus islands
-    + [("fel_mushrooms", 68, 71, 3, False), ("fel_mushrooms", 90, 55, 3, False), ("fel_mushrooms", 108, 63, 3, False),
-       ("fel_mushrooms", 72, 79, 3, False), ("spore_vent", 74, 63, 3, False), ("spore_vent", 98, 73, 3, False),
-       ("fungus_gate", 118, 66, 5, False)]
-    # the gauntlet: a root cage in every alcove
-    + [("root_cage", (x0 + x1) // 2, y1, 4, False) for (x0, y0, x1, y1) in ALCOVES]
-    # the cathedral: roots coming down on the landings, a crystal vein on the far knot
-    + [("root_wall", 172, 102, 4, False), ("root_wall", 122, 143, 4, False), ("crystal_vein", 132, 116, 3, False)]
-    # the Gloomhollow: ritual circles on the platforms, the ooze pool in the side room, the throne
-    + [("ritual_circle", 58, 143, 3, False), ("ritual_circle", 98, 143, 3, False), ("ritual_circle", 78, 165, 3, False),
-       ("ooze_pool", 46, 146, 3, False), ("root_throne", 78, 149, 5, "core")]
-)
-
-
-def _dress(b):
-    """Each prop's base pulled onto the nearest floor within three tiles (the ooze's edge wanders)."""
-    z = b.zone
-    for (name, x, y, h, solid) in DRESSING:
-        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-3, 4) for dx in range(-3, 4)
-                    if z.is_walkable(x + dx, y + dy)), default=None)
-        if spot is None:
-            raise AssertionError(("prop with no floor within reach", name, x, y))
-        b.prop(f"{FR}{name}.png", spot[1], spot[2], h, solid=solid, fraction=0.3)
-
-
-def _seal_strays(zone):
-    """Any floor the gate can't walk to (a corner the ooze cut off) goes back to rock."""
-    from collections import deque
-    start = (PORTAL[0], PORTAL[1] + 1)
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and 0 <= n[0] < W and 0 <= n[1] < H and zone.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    for y in range(H):
-        for x in range(W):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-
-
-def build_rotroot():
-    zone = Tilemap(NAME, W, H,
-                   "Under Timbermaw Hold, where the rot that took the Deadwood came from. The furbolgs' burial halls "
-                   "first, then a floor the fel ooze has eaten, until the last hall is an island in it.")
-    zone.is_cave = True
-    #: the parent open zone, which is also the encounter-table key
-    zone.region = "Timbermaw Hold"
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for name, spec in ROOMS.items():
-        if spec[0] == "rect":
-            _k, x0, y0, x1, y1, ch = spec
-            b.rect(x0, y0, x1, y1, chamfer=ch)
-        else:
-            b.lobes(spec[1])
-    for (x0, y0, x1, y1) in ALCOVES + NICHES:
-        b.rect(x0, y0, x1, y1)
-    # THE OOZE OVER THE FLOOR, then the islands and bridges back over the ooze (the Emberdeep's order)
-    b.lobes(OOZE, base="lava")
-    b.lobes(ISLANDS)
-    for pts, wdt in PASSAGES:
-        b.corridor(pts, width=wdt)
-    for (px, py, r) in PILLARS:
-        for y in range(py - r, py + r + 1):
-            for x in range(px - r, px + r + 1):
-                if (x - px) ** 2 + (y - py) ** 2 <= r * r + 1:
-                    zone.collision_layer[y][x] = "rock"
-
-    px, py = PORTAL
-    zone.collision_layer[py][px] = None
-    zone.collision_layer[py + 1][px] = None
-    _seal_strays(zone)
-    _dress(b)
-    _seal_strays(zone)                  # the throne's base can wall off a corner of the island
-
-    fixed = []
-    for (x, y, n) in BOSS_LIST:
-        if not zone.is_walkable(x, y):
-            raise AssertionError(("boss standing in rock or ooze", n, x, y))
-        fixed.append((x, y, n))
+def build(name=NAME):
+    zone, b = KIT.build(name)
     BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = BOSS_LIST[-1][:2]
-    zone.boss_positions = list(fixed)
-
-    chests = [(11, 16), (55, 32), (74, 62), (126, 66), (166, 88), (132, 118), (98, 142), (46, 144)]
-    CHESTS[:] = [c for c in chests if zone.is_walkable(*c)]
-
-    zone.add_subzone(NAME, 0, 0, W, H)
-    for name, spec in ROOMS.items():
-        if spec[0] == "rect":
-            _k, x0, y0, x1, y1, _c = spec
-            zone.add_subzone(name, x0 - 5, y0 - 6, x1 - x0 + 11, y1 - y0 + 13)
-        else:
-            lobes = spec[1]
-            x0 = min(cx - rx for (cx, cy, rx, ry) in lobes)
-            x1 = max(cx + rx for (cx, cy, rx, ry) in lobes)
-            y0 = min(cy - ry for (cx, cy, rx, ry) in lobes)
-            y1 = max(cy + ry for (cx, cy, rx, ry) in lobes)
-            zone.add_subzone(name, x0 - 2, y0 - 2, x1 - x0 + 4, y1 - y0 + 4)
-    zone.add_subzone("The Rotting Stair", 56, 80, 16, 56)
+    BOSSES.update({n: (x, y) for (x, y, n) in zone.boss_positions + zone.heroic_boss_positions})
     return zone, b
 
 
+def generate(name=NAME):
+    return KIT.generate(name)
+
+
+def trash():
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in SPEC["packs"]]
+
+
 def _trash():
-    """Hand-placed, from the gate down. Each pack(...) is one pull, filled to four or five beside itself."""
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    # THE BURIAL HALLS: the Timbermaw dead the rot got up, down both aisles and out of the niches
-    pack(55, (20, 22, "Rotroot Furbolg"), (26, 24, "Rotroot Furbolg"), (22, 28, "Rotroot Mystic"))
-    pack(55, (46, 22, "Rotroot Furbolg"), (40, 24, "Rotroot Furbolg"), (44, 28, "Rotroot Mystic"))
-    pack(55, (30, 34, "Rotroot Mauler"), (36, 34, "Rotroot Furbolg"), (33, 30, "Drifting Sporecloud"))
-    pack(55, (11, 32, "Rotroot Furbolg"), (16, 36, "Rotroot Mystic"), (18, 40, "Rotroot Furbolg"))
-    pack(55, (54, 36, "Rotroot Furbolg"), (50, 38, "Drifting Sporecloud"), (48, 34, "Rotroot Mauler"))
-    # the first slope
-    pack(56, (56, 52, "Rotroot Furbolg"), (60, 56, "Rotroot Mystic"), (54, 50, "Drifting Sporecloud"))
-    # THE SPOREGARDEN: round the rim, and out on the fungus
-    pack(56, (68, 70, "Drifting Sporecloud"), (70, 74, "Drifting Sporecloud"), (72, 78, "Rotroot Mauler"))
-    pack(56, (90, 54, "Rotroot Mystic"), (96, 52, "Rotroot Furbolg"), (86, 54, "Drifting Sporecloud"))
-    pack(56, (74, 62, "Drifting Sporecloud"), (76, 63, "Rotroot Furbolg"))
-    pack(56, (98, 72, "Rotroot Mauler"), (100, 72, "Drifting Sporecloud"))
-    pack(56, (108, 64, "Rotroot Mauler"), (110, 60, "Drifting Sporecloud"), (106, 52, "Rotroot Mystic"))
-    # THE WARDEN'S GAUNTLET: the run past the cages
-    pack(57, (130, 74, "Satyr Rot-Tender"), (134, 78, "Gloomhollow Satyr"), (130, 80, "Gloomhollow Satyr"))
-    pack(57, (148, 74, "Gloomhollow Satyr"), (152, 78, "Rotroot Bodyguard"), (148, 80, "Satyr Rot-Tender"))
-    pack(57, (162, 74, "Satyr Rot-Tender"), (160, 80, "Gloomhollow Satyr"), (138, 66, "Rootbound Horror"))
-    pack(57, (154, 88, "Rootbound Horror"), (142, 88, "Rotroot Bodyguard"))
-    pack(57, (176, 92, "Rotroot Bodyguard"), (174, 96, "Satyr Rot-Tender"))
-    # THE ROOT CATHEDRAL: the landings and the knots, nothing but ooze between
-    pack(58, (170, 106, "Rotroot Bodyguard"), (173, 104, "Satyr Rot-Tender"), (171, 102, "Gloomhollow Satyr"))
-    pack(58, (168, 130, "Rootbound Horror"), (166, 134, "Gloomhollow Satyr"), (170, 132, "Drifting Sporecloud"))
-    pack(58, (132, 118, "Rootbound Horror"), (130, 120, "Drifting Sporecloud"), (134, 116, "Satyr Rot-Tender"))
-    pack(58, (122, 140, "Gloomhollow Satyr"), (120, 142, "Rotroot Bodyguard"), (124, 139, "Satyr Rot-Tender"))
-    # THE GLOOMHOLLOW: round the ring, and at the causeway's foot
-    pack(58, (102, 140, "Gloomhollow Satyr"), (98, 142, "Satyr Rot-Tender"), (100, 144, "Rotroot Bodyguard"))
-    pack(58, (104, 152, "Rotroot Bodyguard"), (102, 156, "Gloomhollow Satyr"), (100, 158, "Satyr Rot-Tender"))
-    pack(58, (46, 144, "Rootbound Horror"), (50, 148, "Rotroot Mystic"), (44, 140, "Gloomhollow Satyr"))
-    pack(58, (70, 166, "Gloomhollow Satyr"), (80, 168, "Satyr Rot-Tender"), (86, 167, "Rotroot Bodyguard"))
-    pack(58, (70, 134, "Gloomhollow Satyr"), (80, 132, "Rotroot Bodyguard"), (88, 133, "Satyr Rot-Tender"))
-    # THE ROTTING STAIR
-    pack(57, (66, 90, "Rotroot Mauler"), (66, 96, "Rotroot Furbolg"))
-    pack(57, (64, 122, "Rootbound Horror"), (62, 126, "Rotroot Mystic"))
-    return T
+    return trash()
 
 
-def _snap(zone, spots, rad=8):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl)); continue
-        best = None
-        for r in range(1, rad + 1):
-            for dy in range(-r, r + 1):
-                for dx in range(-r, r + 1):
-                    nx, ny = x + dx, y + dy
-                    if 0 <= nx < zone.width and 0 <= ny < zone.height and zone.is_walkable(nx, ny):
-                        d = dx * dx + dy * dy
-                        if best is None or d < best[0]:
-                            best = (d, nx, ny)
-            if best:
-                break
-        if best is None:
-            raise AssertionError(("trash with no floor within reach", m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
-
-
-def build_rotroot_baked():
-    return build_rotroot()
+def build_rotroot():
+    return build()
 
 
 def generate_rotroot_deeps():
-    zone, _b = build_rotroot()
-    from world.dungeon_packs import attach_packs
-    avoid = [PORTAL] + [tuple(b[:2]) for b in zone.boss_positions]
-    packs = attach_packs(zone, [_snap(zone, p) for p in _trash()], avoid=avoid)
-    TRASH[:] = [m for p in packs for m in p]
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED)
-    return zone
+    return generate()
+
+
+def trash_names():
+    return {m for p in trash() for (_x, _y, m, _l) in p}
 
 
 if __name__ == "__main__":
-    from collections import deque
-    z, _ = build_rotroot()
-    start = (PORTAL[0], PORTAL[1] + 2)
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and z.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    walk = sum(z.is_walkable(x, y) for y in range(H) for x in range(W))
-    print(z.name, W, "x", H, "| walkable", walk, "| reached", len(seen),
-          "| bosses reached", all(tuple(b[:2]) in seen for b in z.boss_positions))
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])

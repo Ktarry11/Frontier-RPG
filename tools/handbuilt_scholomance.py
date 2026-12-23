@@ -30,259 +30,152 @@ LOWER SCHOLOMANCE (120x100), 58-60: the faculty. A great hall with the masters' 
         the Vault of the Ravenian     10 The Ravenian                cleaves the whole front line
         the Barov Family Vault        11 Lord Alexei Barov and Lady Illucia Barov, one fight: he rots, she charms
         the Headmaster's Study        12 Darkmaster Gandling         sends you to a cell and fights you alone
+
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: upstairs there's a room of empty chairs facing a window, and the window looks down on the
+bone pit. Downstairs it's a classroom. The desks are still in rows, and something's sitting at every one of them.
+
+HARD CONTRACTS (world/portal_manager.py)
+  Upper's DOOR (78,127) <-> Western Plaguelands South (156,128); its STAIR_DOWN (130,9) <-> Lower's STAIR_UP (78,4);
+  Lower's FAST_EXIT (78,127) -> Western Plaguelands South, past Gandling
 """
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
+import math
+
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 UPPER, LOWER = "Scholomance", "Scholomance: Lower Halls"
 FLOORS = (UPPER, LOWER)
-BAKED = {UPPER: "assets/tiles/scholomance/baked_upper", LOWER: "assets/tiles/scholomance/baked_lower"}
 REGION = "Western Plaguelands South"
+SLUG = {UPPER: "upper", LOWER: "lower"}
+BAKED = {UPPER: "assets/tiles/scholomance/baked_upper", LOWER: "assets/tiles/scholomance/baked_lower"}
+DOOR = (78, 127)                      # Upper's south edge; Caer Darrow (156,128) lands here
+STAIR_DOWN = (130, 9)                 # Upper's Laboratory -> Lower's stair
+STAIR_UP = (78, 4)                    # Lower's stair -> back up to the Laboratory
+FAST_EXIT = (78, 127)                 # past Gandling, one way out (Kyle: a fast exit at the end of every multi-tiered dungeon)
+DESC = {
+    UPPER: "The working floor of the Cult's school under Caer Darrow: the reliquary, the libraries, the bone pit with its viewing room, and the "
+           "laboratory where the dead are taught to stand.",
+    LOWER: "Scholomance's lower halls. The masters keep their rooms round the great hall, where the desks are still in rows and the class is still "
+           "sitting at them, and the Headmaster keeps his study at the end.",
+}
+EFFECTS = {f: dict(shade={"layer": "shade_cave_vignette", "strength": 0.34}, light={"layer": "light_crystal_cave", "strength": 0.10, "breathe": 0.3},
+                   particles={"sprites": ["p_dust_puff"], "count": 4, "size": 0.3, "fall": 1, "wind": 0, "sway": 4, "spin": 0}) for f in FLOORS}
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
 
-DP = "assets/tiles/dungeon_props/"
-EK = "assets/tiles/eastern_kingdoms/props/"
-UF = "assets/tiles/undead_farmland/props/"
-PL = "assets/tiles/plaguelands/props/"
-COLUMN = "assets/tiles/scarlet_monastery/props/sm_stone_column.png"   # grey stone; Kyle's Scholomance art replaces it
 
-#: the way in from Caer Darrow, and the stair between the floors
-DOOR = (60, 97)                       # Upper's south edge; Caer Darrow (156,128) lands here
-STAIR_DOWN = (100, 8)                 # Upper's Laboratory -> Lower's stair (60,6)
-STAIR_UP = (60, 4)                    # Lower's stair -> back up to the Laboratory
-#: past Gandling, one way out to Caer Darrow (Kyle: a fast exit at the end of every multi-tiered dungeon)
-FAST_EXIT = (60, 97)
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
 
-FLOOR = {
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+def _line(x0, y0, x1, y1, w=2.0):
+    """A straight line on the floor, from one point to another."""
+    far = math.hypot(x1 - x0, y1 - y0)
+    dx, dy = (y1 - y0) / far * w / 2, -(x1 - x0) / far * w / 2
+    return poly((x0 + dx, y0 + dy), (x1 + dx, y1 + dy), (x1 - dx, y1 - dy), (x0 - dx, y0 - dy))
+
+
+_BOOKS = [("sm_bookshelf", 6), ("bbc_bookshelf", 6), ("scholo_desk", 4), ("sm_bookshelf", 6)]
+_DEAD = [("scholo_iron_cage", 5), ("dw_ossuary", 5), ("skull_pile", 3), ("sm_candelabra", 5)]
+PL_, KS = "plaguelands/ground/pl_", "durotar_caves/materials/"          # KS: Kyle's own Scholomance floors
+PLANS = {
     UPPER: dict(
-        size=(120, 100), door=DOOR,
-        rooms={"The Reliquary": (44, 70, 76, 94, 3), "The Herald's Balcony": (82, 72, 104, 90, 2),
-               "Hall of Secrets": (8, 64, 38, 92, 2), "Chamber of Summoning": (10, 30, 40, 56, 3),
-               "The Great Ossuary": (46, 30, 80, 60, 4), "The Viewing Room": (86, 30, 112, 52, 2),
-               "The Laboratory": (48, 4, 108, 22, 3)},
-        corridors=[([(60, 97), (60, 94)], 4), ([(76, 82), (82, 82)], 4), ([(44, 80), (38, 80)], 4),
-                   ([(22, 64), (22, 56)], 4), ([(40, 44), (46, 44)], 4), ([(80, 42), (86, 42)], 4),
-                   ([(64, 30), (64, 22)], 4)],
-        cells=[(2, 40, 8, 48), (112, 74, 118, 82), (24, 14, 32, 22)],
-        cell_links=[([(10, 44), (8, 44)], 2), ([(104, 78), (112, 78)], 2), ([(28, 22), (28, 30)], 2)],
-        pillars=[(50, 74), (70, 74), (50, 88), (70, 88), (52, 34), (74, 34), (52, 56), (74, 56)],
-        bosses=[(94, 80, "Kirtonos the Herald", True), (22, 76, "Jandice Barov", True),
-                (63, 46, "Rattlegore", True), (94, 40, "Marduk Blackpool", True), (104, 40, "Vectus", True),
-                (78, 12, "Ras Frostwhisper", True)],
-        final="Ras Frostwhisper", pack={},
-        dressing=[(DP + "skull_pile", 48, 92, 2, False), (DP + "skull_pile", 72, 92, 2, False),
-                  (DP + "candelabra", 54, 72, 3, False), (DP + "candelabra", 66, 72, 3, False),
-                  (DP + "twilight_altar", 60, 72, 3, "core"),                   # the Reliquary's reliquary
-                  (DP + "rf_sacrificial_altar", 99, 76, 3, "core"),             # the herald's brazier
-                  (DP + "bbc_bookshelf", 12, 67, 4, "core"), (DP + "bbc_bookshelf", 20, 67, 4, "core"),
-                  (DP + "bbc_bookshelf", 28, 67, 4, "core"), (DP + "bbc_bookshelf", 12, 89, 4, "core"),
-                  (DP + "bbc_bookshelf", 28, 89, 4, "core"), (DP + "wizard_desk", 30, 78, 3, "core"),
-                  (DP + "twilight_altar", 25, 33, 3, "core"), (DP + "candelabra", 16, 34, 3, False),
-                  (DP + "candelabra", 34, 34, 3, False), (DP + "skull_pile", 14, 52, 2, False),
-                  (DP + "skull_pile", 50, 36, 2, False), (DP + "skull_pile", 76, 38, 2, False),
-                  (DP + "skull_pile", 52, 54, 2, False), (DP + "skull_pile", 72, 56, 2, False),
-                  (DP + "sarcophagus", 90, 48, 3, "core"), (DP + "sarcophagus", 108, 48, 3, "core"),
-                  (DP + "wizard_desk", 56, 8, 3, "core"), (DP + "wizard_desk", 90, 8, 3, "core"),
-                  (DP + "rf_prison_cage", 54, 18, 3, "core"), (DP + "bbc_bookshelf", 70, 6, 4, "core"),
-                  (DP + "candelabra", 64, 18, 3, False), (DP + "candelabra", 92, 18, 3, False)],
-        trash=[[(56, 90, "Scholomance Student", 56), (64, 90, "Scholomance Neophyte", 56),
-                (60, 86, "Scholomance Student", 56)],
-               [(52, 80, "Plagued Hatchling", 56), (56, 78, "Plagued Hatchling", 56)],
-               [(68, 80, "Plagued Hatchling", 56), (64, 78, "Plagued Hatchling", 56)],
-               [(88, 84, "Scholomance Necrolyte", 57), (92, 86, "Scholomance Student", 57)],
-               [(30, 84, "Scholomance Neophyte", 57), (34, 74, "Scholomance Necrolyte", 57)],
-               [(14, 78, "Scholomance Student", 57), (14, 84, "Scholomance Neophyte", 57)],
-               [(20, 46, "Scholomance Dark Summoner", 57), (26, 42, "Risen Guard", 57),
-                (30, 48, "Scholomance Necrolyte", 57)],
-               [(54, 40, "Reanimated Corpse", 57), (58, 52, "Risen Guard", 57)],
-               [(72, 48, "Reanimated Corpse", 57), (70, 40, "Necrofiend", 57)],
-               [(98, 46, "Scholomance Dark Summoner", 58), (92, 34, "Risen Guard", 58)],
-               [(58, 14, "Necrofiend", 58), (66, 12, "Scholomance Dark Summoner", 58)],
-               [(92, 14, "Risen Guard", 58), (98, 18, "Scholomance Necrolyte", 58)]],
-    ),
+        seed=1561, size=(156, 130), door=DOOR, start=(78, 122), more_doors=[STAIR_DOWN],
+        rooms={"The Reliquary": room(poly((60, 92), (96, 92), (102, 98), (102, 118), (96, 124), (60, 124), (54, 118), (54, 98)), "flags", edge=[]), "The Herald's Balcony": room(poly((112, 94), (138, 94), (148, 102), (148, 116), (138, 122), (112, 122)), "slab", edge=[]), "Hall of Secrets": room(rect(6, 84, 48, 122, 4), "boards", edge=_BOOKS), "Chamber of Summoning": room(poly((18, 38), (38, 38), (48, 47), (48, 66), (38, 75), (18, 75), (8, 66), (8, 47)), "slab", edge=[]),
+               "The Great Ossuary": room(lobes((79, 60, 26, 23)), "bone", edge=[("dw_ossuary", 6), ("dw_bone_heap", 4), ("dw_ossuary", 6), ("uc_bone_heap", 4)]), "The Viewing Room": room(rect(113, 40, 150, 82, 4), "boards", edge=[]), "The Laboratory": room(rect(52, 5, 146, 29, 4), "grate", edge=[("scholo_specimen_jars", 5), ("scholo_alchemy_table", 4), ("scholo_iron_cage", 5), ("dw_vial_rack", 4)]),
+               "_pit": room(lobes((79, 60, 12, 10)), "pit", **_quiet), "_run": room(rect(75, 88, 81, 127, 0), "carpet", **_quiet), "_circ": room(lobes((28, 57, 10, 9)), "rune", **_quiet), "_glass": room(rect(106, 52, 113, 70, 0), "glass", **_quiet),
+               "_c1": room(rect(3, 24, 14, 32, 2), "slab", **_quiet), "_c2": room(rect(144, 84, 153, 90, 1), "slab", **_quiet), "_c3": room(rect(20, 6, 32, 15, 2), "flags", **_quiet)},
+        links=[([(78, 124), (78, 127)], 9, "flags"), ([(98, 108), (116, 108)], 9, "flags"), ([(58, 104), (44, 104)], 9, "flags"), ([(28, 88), (28, 70)], 9, "flags"), ([(44, 57), (58, 59)], 9, "slab"), ([(78, 96), (78, 78)], 10, "flags"), ([(98, 74), (118, 78)], 8, "slab"), ([(79, 42), (79, 24)], 10, "slab"), ([(136, 44), (136, 24)], 8, "slab"), ([(130, 12), (130, 9)], 7, "grate"), ([(14, 46), (9, 28)], 5, "slab"), ([(146, 78), (148, 87)], 5, "slab"), ([(56, 14), (28, 11)], 5, "flags")],
+        solid_floors=("glass",), glows=[("rune", (170, 100, 255), 2.4, .30), ("glass", (150, 180, 230), 2.0, .22)],
+        floors={"flags": (KS + "scholo_flag_dgsl", .86), "slab": (KS + "scholo_crypt_dgsl", .92), "boards": (KS + "mh_library_dgsl", .84), "bone": (KS + "scholo_ossuary_dgsl", .86), "pit": ("deadwind/ground/dw_bone_crust", .84), "grate": (PL_ + "ash_soil", 1.05), "carpet": (CG + "carpet_silver", .62), "rune": (PL_ + "scourge_slab", 1.1), "glass": (SK + "ae_crystal_stone", .80)}, walls={"wall": (KS + "scholo_wall_dgsl", .62)}, cfg=dict(ao=0.42, lip_col=(0.60, 0.58, 0.60), deep_dark=0.42, foam_col=(150, 160, 185)),
+        bosses=[(132, 108, "Kirtonos the Herald"), (22, 104, "Jandice Barov"), (79, 60, "Rattlegore"), (126, 56, "Marduk Blackpool"), (138, 56, "Vectus"), (100, 16, "Ras Frostwhisper")], final="Ras Frostwhisper", chests=[(8, 27), (149, 87), (25, 10)],
+        dressing=[("hg_reliquary", 66, 98, 7, "core"), ("hg_reliquary", 90, 98, 7, "core"), *_rows("sm_stone_column", 7, (62, 94), (108, 119)), ("sm_altar", 70, 104, 5, "core"), ("sm_candelabra", 87, 104, 5, "core"), ("rf_sacrificial_altar", 140, 102, 6, "core"), *_rows("dw_rotted_angel", 7, (120, 142), (117,)), ("dw_rotted_angel", 120, 99, 7, "core"), ("scholo_ritual_stone", 28, 57, 7, False), *_ring("sm_candelabra", 5, 28, 56, 14, 12, (0, 60, 120, 180, 240, 300)),
+                  ("dw_bone_rock", 72, 56, 6, "core"), ("dw_many_ribs", 88, 55, 7, "core"), *_ring("dw_iron_fence", 4, 79, 62, 15, 13, (20, 160, 200, 340)), *_rows("sm_pew", 4, (122, 132, 142), (66, 72)), ("sm_lectern", 118, 48, 5, "core"), ("scholo_desk", 144, 48, 5, "core"), ("sm_bookshelf", 124, 44, 6, "core"), ("sm_bookshelf", 146, 62, 6, "core"), *_rows("scholo_golem_table", 5, (66, 90, 112), (22,)), ("dw_containment_spire", 100, 10, 7, "core"), ("dw_laboratory", 78, 11, 7, "core"), ("dw_copper_still", 122, 11, 6, "core"), ("scholo_desk", 14, 104, 4, "core"), ("sm_lectern", 34, 96, 5, "core")],
+        bits=[("skull_pile", 2), ("bones_1", 1)]),
     LOWER: dict(
-        size=(120, 100), door=STAIR_UP,
-        rooms={"The Stairwell": (52, 2, 68, 14, 2), "The Great Hall": (40, 30, 80, 66, 4),
-               "The Coven": (6, 22, 30, 40, 2), "The Shadow Vault": (6, 48, 30, 64, 2),
-               "Hall of the Damned": (6, 72, 32, 92, 2), "Vault of the Ravenian": (90, 22, 114, 40, 2),
-               "Barov Family Vault": (88, 50, 114, 70, 2), "The Headmaster's Study": (46, 76, 74, 96, 3)},
-        corridors=[([(60, 14), (60, 30)], 4), ([(40, 34), (30, 34)], 4), ([(40, 56), (30, 56)], 4),
-                   ([(44, 66), (44, 82), (32, 82)], 4), ([(80, 34), (90, 34)], 4), ([(80, 60), (88, 60)], 4),
-                   ([(60, 66), (60, 76)], 4)],
-        cells=[(108, 82, 116, 90), (2, 2, 10, 10), (84, 6, 92, 14)],
-        cell_links=[([(100, 70), (100, 78), (108, 86)], 2), ([(6, 22), (6, 10)], 2), ([(94, 24), (88, 20), (88, 14)], 2)],
-        pillars=[(46, 36), (74, 36), (46, 60), (74, 60), (52, 80), (68, 80)],
-        bosses=[(18, 30, "Instructor Malicia", True), (18, 56, "Doctor Theolen Krastinov", True),
-                (19, 84, "Lorekeeper Polkelt", True), (102, 30, "The Ravenian", True),
-                (100, 58, "Lord Alexei Barov", True), (60, 88, "Darkmaster Gandling", True)],
-        final="Darkmaster Gandling",
-        pack={"Lord Alexei Barov": [(105, 58, "Lady Illucia Barov")]},
-        dressing=[(DP + "candelabra", 54, 6, 3, False), (DP + "candelabra", 66, 6, 3, False),
-                  (DP + "twilight_altar", 60, 48, 3, "core"),                   # the hall's centre
-                  (DP + "skull_pile", 44, 44, 2, False), (DP + "skull_pile", 76, 52, 2, False),
-                  (DP + "bbc_bookshelf", 10, 25, 4, "core"), (DP + "bbc_bookshelf", 26, 25, 4, "core"),
-                  (DP + "wizard_desk", 18, 36, 3, "core"),
-                  (DP + "rf_tool_rack", 10, 51, 3, "core"), (DP + "rf_sacrificial_altar", 24, 60, 3, "core"),
-                  (DP + "rf_shackle_frame", 10, 60, 4, "core"),
-                  (DP + "sarcophagus", 10, 76, 3, "core"), (DP + "sarcophagus", 28, 76, 3, "core"),
-                  (DP + "skull_pile", 12, 90, 2, False), (DP + "skull_pile", 26, 90, 2, False),
-                  (DP + "skull_pile", 94, 26, 2, False), (DP + "skull_pile", 110, 36, 2, False),
-                  (DP + "bbc_throne", 100, 52, 3, "core"), (DP + "banquet_table", 96, 66, 3, "core"),
-                  (DP + "bbc_candelabra", 92, 54, 3, False), (DP + "bbc_candelabra", 110, 54, 3, False),
-                  (DP + "wizard_desk", 60, 92, 3, "core"), (DP + "bbc_bookshelf", 50, 79, 4, "core"),
-                  (DP + "bbc_bookshelf", 70, 79, 4, "core"), (DP + "bbc_candelabra", 52, 92, 3, False),
-                  (DP + "bbc_candelabra", 68, 92, 3, False)],
-        trash=[[(56, 10, "Spectral Tutor", 58), (64, 10, "Spectral Researcher", 58)],
-               [(56, 22, "Risen Construct", 58), (64, 22, "Bone Minion", 58)],
-               [(48, 40, "Scholomance Necromancer", 58), (52, 44, "Risen Aberration", 58)],
-               [(72, 40, "Spectral Researcher", 58), (68, 44, "Scholomance Necromancer", 58)],
-               [(48, 58, "Risen Construct", 59), (54, 62, "Spectral Tutor", 59)],
-               [(72, 58, "Risen Aberration", 59), (66, 62, "Bone Minion", 59)],
-               [(24, 32, "Scholomance Necromancer", 59), (12, 36, "Spectral Tutor", 59)],
-               [(24, 58, "Risen Aberration", 59), (12, 52, "Bone Minion", 59)],
-               [(26, 82, "Unstable Corpse", 59), (12, 86, "Unstable Corpse", 59)],
-               [(96, 34, "Risen Construct", 59), (108, 26, "Spectral Researcher", 59)],
-               [(94, 62, "Spectral Tutor", 60), (108, 64, "Scholomance Necromancer", 60)],
-               [(52, 84, "Risen Construct", 60), (68, 84, "Scholomance Necromancer", 60)]],
-    ),
+        seed=1581, size=(156, 130), door=STAIR_UP, start=(78, 9), more_doors=[FAST_EXIT],
+        rooms={"The Stairwell": room(rect(64, 3, 92, 20, 3), "flags", edge=[]), "The Great Hall": room(rect(48, 32, 108, 88, 5), "flags", edge=[]), "The Coven": room(rect(4, 26, 40, 50, 3), "boards", edge=_BOOKS), "The Shadow Vault": room(poly((8, 58), (36, 58), (40, 62), (40, 80), (36, 84), (8, 84), (4, 80), (4, 62)), "blood", edge=[]), "Hall of the Damned": room(rect(4, 92, 42, 124, 4), "slab", edge=_BOOKS), "Vault of the Ravenian": room(poly((122, 24), (146, 24), (152, 30), (152, 46), (146, 52), (122, 52), (116, 46), (116, 30)), "bone", edge=_DEAD),
+               "Barov Family Vault": room(rect(116, 62, 153, 92, 4), "carpetf", edge=[]), "The Headmaster's Study": room(poly((60, 98), (96, 98), (102, 104), (102, 119), (96, 125), (60, 125), (54, 119), (54, 104)), "boards", edge=[]), "_run": room(rect(75, 12, 81, 104, 0), "carpet", **_quiet), "_rug": room(rect(66, 106, 90, 120, 2), "carpetf", **_quiet), "_well": room(lobes((22, 71, 7, 5)), "gore", **_quiet),
+               "_c1": room(rect(140, 100, 151, 109, 2), "slab", **_quiet), "_c2": room(rect(4, 6, 15, 15, 2), "slab", **_quiet), "_c3": room(rect(108, 6, 119, 15, 2), "slab", **_quiet)},
+        links=[([(78, 16), (78, 38)], 11, "flags"), ([(52, 40), (36, 40)], 8, "flags"), ([(52, 70), (36, 70)], 8, "flags"), ([(56, 84), (56, 94), (40, 106)], 8, "flags"), ([(104, 40), (120, 40)], 8, "flags"), ([(104, 76), (120, 76)], 8, "flags"), ([(78, 84), (78, 104)], 11, "flags"), ([(78, 122), (78, 127)], 7, "boards"), ([(142, 88), (145, 104)], 5, "slab"), ([(10, 30), (9, 12)], 5, "slab"), ([(122, 28), (113, 11)], 5, "slab")],
+        solid_floors=("gore",), glows=[("gore", (220, 60, 50), 1.8, .20)],
+        floors={"flags": (KS + "scholo_flag_dgsl", .86), "slab": (KS + "scholo_crypt_dgsl", .92), "boards": (KS + "mh_library_dgsl", .84), "bone": (KS + "scholo_ossuary_dgsl", .86), "blood": (PL_ + "corpse_pit", 1.15), "gore": ("deadwind/ground/dw_rust_water", .80), "carpet": (CG + "carpet_silver", .62), "carpetf": ("frontier_town/interiors/floor_carpet_red", .58)}, walls={"wall": (KS + "scholo_wall_dgsl", .62)}, cfg=dict(ao=0.42, lip_col=(0.60, 0.58, 0.60), deep_dark=0.42, foam_col=(150, 90, 80)),
+        bosses=[(20, 38, "Instructor Malicia"), (22, 78, "Doctor Theolen Krastinov"), (22, 108, "Lorekeeper Polkelt"), (134, 38, "The Ravenian"), (130, 76, "Lord Alexei Barov"), (78, 114, "Darkmaster Gandling")], final="Darkmaster Gandling", pack={"Lord Alexei Barov": [(138, 76, "Lady Illucia Barov")]}, chests=[(145, 104), (9, 10), (113, 10)],
+        dressing=[*_rows("sm_candelabra", 5, (69, 87), (8,)), *_rows("sm_stone_column", 7, (52, 104), (37, 52, 64, 83)),
+                  # the class: desks in rows, and what's left of the students at them
+                  *_rows("scholo_desk", 4, (60, 68, 88, 96), (48, 58, 68)), *_rows("skull_pile", 2, (60, 68, 88, 96), (51, 61, 71)), ("sm_lectern", 70, 80, 5, "core"), ("cs_chalkboard", 86, 81, 6, "core"),
+                  ("dw_candle_shrine", 20, 30, 5, "core"), ("rf_tool_rack", 10, 63, 5, "core"), ("dw_exam_table", 32, 64, 5, "core"), ("rf_shackle_frame", 10, 78, 5, "core"), ("dw_exam_table", 32, 78, 5, "core"), ("scholo_iron_cage", 22, 62, 5, "core"), *_rows("scholo_specimen_jars", 5, (12, 34), (97,)), ("dw_wash_trough", 30, 118, 4, "core"), ("dw_bone_rock", 142, 34, 6, "core"),
+                  *_rows("sm_sarcophagus", 6, (122, 147), (68, 86)), ("hg_reliquary", 134, 67, 7, "core"), ("sm_candelabra", 128, 67, 5, "core"), ("sm_candelabra", 140, 67, 5, "core"), ("ab_banquet_table", 134, 87, 6, "core"), ("hg_throne", 78, 101, 7, "core"), *_rows("sm_bookshelf", 7, (62, 94), (102, 121)), ("scholo_desk", 70, 105, 5, "core"), ("scholo_desk", 86, 105, 5, "core"), ("sm_candelabra", 60, 112, 5, "core"), ("sm_candelabra", 97, 112, 5, "core")],
+        bits=[("bones_3", 1)]),
 }
-
-
-#: Kyle's dungeon props (sheet 8), set into the rooms by tools/plaguelands_dungeon_kit.auto_dress:
-#: room -> [(prop, height in tiles, "wall" | "free" | "floor", how many)]
-DECOR = {
-    UPPER: {
-        "The Reliquary": [("hg_reliquary", 4, "wall", 2), ("sm_sarcophagus", 3, "free", 1)],
-        "The Herald's Balcony": [("dg_wall_torch", 3, "wall", 2), ("scholo_iron_cage", 4, "wall", 1)],
-        "Hall of Secrets": [("sm_bookshelf", 4, "wall", 4), ("scholo_desk", 3, "free", 2)],
-        "Chamber of Summoning": [("scholo_ritual_stone", 3, "free", 1), ("sm_candelabra", 4, "floor", 3)],
-        "The Great Ossuary": [("scourge_bone_chest", 3, "free", 1), ("scholo_iron_cage", 4, "wall", 2)],
-        "The Viewing Room": [("scholo_desk", 3, "free", 2), ("sm_bookshelf", 4, "wall", 2)],
-        "The Laboratory": [("scholo_alchemy_table", 3, "free", 2), ("scholo_specimen_jars", 4, "wall", 3),
-                           ("scholo_golem_table", 3, "free", 1)],
-    },
-    LOWER: {
-        "The Great Hall": [("dg_wall_torch", 3, "wall", 4), ("sm_candelabra", 4, "floor", 4)],
-        "The Coven": [("scholo_desk", 3, "free", 3), ("sm_lectern", 4, "wall", 1)],
-        "The Shadow Vault": [("scholo_golem_table", 3, "free", 1), ("scholo_iron_cage", 4, "wall", 2)],
-        "Hall of the Damned": [("sm_bookshelf", 4, "wall", 4), ("scholo_specimen_jars", 4, "wall", 1)],
-        "Vault of the Ravenian": [("scourge_bone_chest", 3, "free", 1), ("dg_wall_torch", 3, "wall", 2)],
-        "Barov Family Vault": [("sm_sarcophagus", 3, "free", 2), ("hg_reliquary", 4, "wall", 1)],
-        "The Headmaster's Study": [("scholo_desk", 3, "free", 1), ("sm_bookshelf", 4, "wall", 3),
-                                   ("hg_throne", 4, "wall", 1)],
-    },
+PACKS = {
+    UPPER: [
+            (56, [(74, 113, "Scholomance Student"), (82, 113, "Scholomance Neophyte"), (78, 110, "Scholomance Student")]),
+            (56, [(60, 113, "Plagued Hatchling"), (64, 111, "Plagued Hatchling")]),
+            (56, [(96, 113, "Plagued Hatchling"), (92, 111, "Plagued Hatchling")]),
+            (57, [(114, 111, "Scholomance Necrolyte"), (118, 113, "Scholomance Student")]),
+            (57, [(36, 112, "Scholomance Neophyte"), (40, 104, "Scholomance Necrolyte")]),
+            (57, [(14, 93, "Scholomance Student"), (14, 99, "Scholomance Neophyte")]),
+            (57, [(26, 62, "Scholomance Dark Summoner"), (28, 60, "Risen Guard"), (30, 63, "Scholomance Necrolyte")]),
+            (57, [(60, 63, "Reanimated Corpse"), (64, 73, "Risen Guard")]),
+            (57, [(95, 56, "Reanimated Corpse"), (93, 48, "Necrofiend")]),
+            (58, [(133, 73, "Scholomance Dark Summoner"), (127, 63, "Risen Guard")]),
+            (58, [(62, 15, "Necrofiend"), (70, 13, "Scholomance Dark Summoner")]),
+            (58, [(117, 16, "Risen Guard"), (123, 20, "Scholomance Necrolyte")]),
+    ],
+    LOWER: [
+            (58, [(74, 16, "Spectral Tutor"), (82, 16, "Spectral Researcher")]),
+            (58, [(74, 28, "Risen Construct"), (82, 28, "Bone Minion")]),
+            (58, [(56, 40, "Scholomance Necromancer"), (60, 44, "Risen Aberration")]),
+            (58, [(100, 40, "Spectral Researcher"), (96, 44, "Scholomance Necromancer")]),
+            (59, [(55, 76, "Risen Construct"), (61, 80, "Spectral Tutor")]),
+            (59, [(101, 76, "Risen Aberration"), (95, 80, "Bone Minion")]),
+            (59, [(33, 43, "Scholomance Necromancer"), (27, 45, "Spectral Tutor")]),
+            (59, [(17, 73, "Risen Aberration"), (11, 71, "Bone Minion")]),
+            (59, [(37, 109, "Unstable Corpse"), (31, 111, "Unstable Corpse")]),
+            (59, [(123, 46, "Risen Construct"), (129, 42, "Spectral Researcher")]),
+            (60, [(121, 82, "Spectral Tutor"), (127, 82, "Scholomance Necromancer")]),
+            (60, [(58, 116, "Risen Construct"), (66, 116, "Scholomance Necromancer")]),
+    ],
 }
-
-
-def _room_box(r):
-    x0, y0, x1, y1, _c = r
-    return x0, y0, x1 - x0 + 1, y1 - y0 + 1
-
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED[_n], desc=DESC[_n], effects=EFFECTS[_n], packs=PACKS[_n])
+KIT = CaveKit("scholomance", PLANS)
+SKIPPED = KIT.E.SKIPPED
+#: the shape the content builder and the quests read: the bosses all have to die, and the trash is by the pack
+FLOOR = {n: dict(p, bosses=[(x, y, b, True) for (x, y, b) in p["bosses"]], pack=p.get("pack", {}),
+                 trash=[[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in p["packs"]]) for n, p in PLANS.items()}
+BOSSES = KIT.BOSSES
 
 def build_floor(name):
-    spec = FLOOR[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, {
-        UPPER: "The working floor of the Cult's school under Caer Darrow: the reliquary, the libraries, the bone pit "
-               "and the laboratory where the dead are taught to stand.",
-        LOWER: "Scholomance's lower halls, where the masters keep their rooms around the great hall and the "
-               "Headmaster keeps his study.",
-    }[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="wall", floor_id="stone")
-    for r in spec["rooms"].values():
-        b.rect(r[0], r[1], r[2], r[3], chamfer=r[4])
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["corridors"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x, y) in spec["pillars"]:
-        b.pillars([x], [y], size=2, sprite=COLUMN, height=4)
-    for (path, x, y, h, solid) in spec["dressing"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "prop base not on the floor", path, x, y))
-        b.prop(path + ".png", x, y, h, solid=solid, fraction=0.4)
-
-    doors = [spec["door"]] + ([STAIR_DOWN] if name == UPPER else [FAST_EXIT])
-    for (dx, dy) in doors:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-    fixed = []
-    for (x, y, n, _req) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.boss_pack = dict(spec["pack"])
-    chests = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    zone.chest_spots = chests
-    start = (spec["door"][0], spec["door"][1] - 2) if name == UPPER else (STAIR_UP[0], STAIR_UP[1] + 2)
-    targets = list(fixed) + [(x, y, "chest") for (x, y) in chests]
-    if name == UPPER:
-        targets.append((STAIR_DOWN[0], STAIR_DOWN[1], "stair"))
-    else:
-        targets.append((FAST_EXIT[0], FAST_EXIT[1], "the fast exit past Gandling"))
-    # Kyle's Scholomance props (sheet 8), set into the rooms beside the older dressing above
-    from tools.plaguelands_dungeon_kit import auto_dress
-    kit_spec = {"rooms": {rn: ("rect",) + tuple(r) for rn, r in spec["rooms"].items()}, "decor": DECOR.get(name, {})}
-    avoid = [(t[0], t[1]) for t in targets] + [start] + [(x, y) for p in spec["trash"] for (x, y, _m, _l) in p]
-    zone.dressed = auto_dress(zone, b, kit_spec, avoid, sum(map(ord, name)))
-    b.verify(start, targets)
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        zone.add_subzone(rname, *_room_box(r))
+    zone, b = KIT.build(name)
     return zone, b
 
 
-def build_upper_baked():
-    return build_floor(UPPER)
-
-
-def build_lower_baked():
-    return build_floor(LOWER)
-
-
-def _snap(zone, spots, rad=6):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = None
-        for dy in range(-rad, rad + 1):
-            for dx in range(-rad, rad + 1):
-                nx, ny = x + dx, y + dy
-                if 0 <= nx < zone.width and 0 <= ny < zone.height and zone.is_walkable(nx, ny):
-                    d = dx * dx + dy * dy
-                    if best is None or d < best[0]:
-                        best = (d, nx, ny)
-        if best is None:
-            raise AssertionError(("trash with no walkable tile within reach", zone.name, m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
+def build_all():
+    SKIPPED.clear()
+    return {f: build_floor(f)[0] for f in FLOORS}
 
 
 def generate_floor(name):
-    zone, _b = build_floor(name)
-    from world.dungeon_packs import attach_packs
-    avoid = [FLOOR[name]["door"]] + [tuple(b[:2]) for b in zone.boss_positions]
-    if name == UPPER:
-        avoid.append(STAIR_DOWN)
-    attach_packs(zone, [_snap(zone, p) for p in FLOOR[name]["trash"]], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
+    zone = KIT.generate(name)
+    zone.boss_pack = {k: list(v) for k, v in FLOOR[name]["pack"].items()}      # the Barovs: one fight
     return zone
 
 
+def trash(name):
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
+
+
+def trash_names():
+    return {m for f in FLOORS for p in trash(f) for (_x, _y, m, _l) in p}
+
+
 if __name__ == "__main__":
-    for n in FLOOR:
-        z, b = build_floor(n)
-        d = FLOOR[n]["door"]
-        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| reachable",
-              len(b.reachable((d[0], d[1] - 2) if n == UPPER else (d[0], d[1] + 2))))
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])

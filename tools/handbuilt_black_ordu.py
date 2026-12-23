@@ -22,26 +22,22 @@ THE BLACK ORDU: THE KILN BELOW (170x140, 57-58)
 Nothing is forced: every boss but each floor's way down can be walked past (Kyle: "if people want to skip bosses they
 can").
 
+Rebuilt 22 Dec 2026 on tools/cave_kit.py. What you remember: one track runs through the whole camp, beaten flat by hundreds of horses, and it
+goes past the khan's ger and down a hole. All the hoofprints point the same way.
+
 HARD CONTRACTS (world/portal_manager.py)
   The Ordu (95,138) <-> the West Steppes (100,164); its STAIR_DOWN <-> the Kiln's STAIR_UP; the Kiln's FAST_EXIT ->
   the West Steppes.
 """
-from collections import deque
+import math
 
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
-
-DP = "assets/tiles/dungeon_props/"
-SN = "assets/tiles/southern_needles/props/"
-BLD = "assets/buildings/"
-NB = "assets/tiles/burning_steppes/props/"
-CL = "assets/tiles/cave_landmarks/"
-MU = "assets/tiles/mulgore/props/"
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 ORDU = "The Black Ordu"
 KILN = "The Black Ordu: The Kiln Below"
 FLOORS = (ORDU, KILN)
 REGION = "The West Steppes"
+SLUG = {ORDU: "black_ordu", KILN: "kiln_below"}
 BAKED = {ORDU: "assets/tiles/burning_steppes/baked_black_ordu", KILN: "assets/tiles/burning_steppes/baked_kiln_below"}
 DESC = {
     ORDU: "A khan's camp in a burned hollow, every ger in it black felt and every standard black horsehair. It was a "
@@ -55,315 +51,132 @@ STAIR_DOWN = {ORDU: (118, 4)}
 STAIR_UP = {KILN: (20, 2)}
 FAST_EXIT = {KILN: (166, 126)}
 
-FLOOR = {
+EFFECTS = {f: dict(shade={"layer": "shade_cave_vignette", "strength": 0.30}, light={"layer": "light_ember_underglow", "strength": 0.14, "breathe": 0.2},
+                   particles={"sprites": ["p_ash"], "count": 5, "size": 0.35, "fall": 3, "wind": 4, "sway": 6, "spin": 12}) for f in FLOORS}
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
+
+
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+def _line(x0, y0, x1, y1, w=2.0):
+    """A straight line on the floor, from one point to another."""
+    far = math.hypot(x1 - x0, y1 - y0)
+    dx, dy = (y1 - y0) / far * w / 2, -(x1 - x0) / far * w / 2
+    return poly((x0 + dx, y0 + dy), (x1 + dx, y1 + dy), (x1 - dx, y1 - dy), (x0 - dx, y0 - dy))
+
+
+_CAMP = [("tb_ger_black_small", 7), ("tb_black_standard", 6), ("tb_cart_charred", 4), ("nb_felt_rack", 5), ("tb_ger_black", 9)]
+_FORGE = [("bbc_obsidian_spikes", 5), ("rf_lava_stalagmite", 5), ("rf_skull_spears", 4), ("bbc_red_stalagmites", 5)]
+PLANS = {
     ORDU: dict(
-        size=(190, 140), start=(95, 134),
-        rooms={
-            "The Ash Gate":           ("rect", 80, 118, 110, 136, 3),
-            "The Horse Lines":        ("lobes", [(44, 110, 18, 10), (24, 100, 8, 7), (56, 96, 7, 5)]),
-            "The Felt Press":         ("lobes", [(146, 110, 18, 10), (166, 100, 8, 7), (134, 96, 7, 5)]),
-            "The Archery Field":      ("rect", 40, 66, 150, 80, 2),
-            "The Eagle Mews":         ("lobes", [(36, 36, 16, 11), (18, 26, 8, 7), (50, 24, 6, 5)]),
-            "The Shaman's Ring":      ("lobes", [(154, 36, 16, 11), (172, 26, 8, 7), (140, 24, 6, 5)]),
-            "The Khan's Great Ger":   ("lobes", [(95, 24, 22, 13), (72, 14, 7, 6), (118, 14, 7, 6)]),
-        },
-        deep=[],
-        passages=[([(95, 139), (95, 132)], 2),
-                  ([(82, 124), (70, 120), (60, 116)], 2), ([(108, 124), (120, 120), (130, 116)], 2),
-                  ([(38, 100), (36, 88), (44, 80)], 2), ([(152, 100), (154, 88), (146, 80)], 2),
-                  ([(46, 66), (42, 56), (38, 47)], 2), ([(144, 66), (148, 56), (152, 47)], 2),
-                  ([(52, 32), (62, 28), (74, 26)], 2), ([(138, 32), (128, 28), (116, 26)], 2),
-                  ([(118, 9), (118, 4)], 1)],
-        cells=[(2, 60, 12, 70), (178, 60, 188, 70), (88, 48, 102, 56)],
-        cell_links=[([(12, 65), (40, 72)], 1), ([(178, 65), (150, 72)], 1), ([(95, 56), (95, 66)], 1)],
-        pillars=[],
-        bosses=[(24, 100, "Ongar the Herd-Burner"), (166, 100, "Mother Saran, the Felt-Presser"),
-                (142, 73, "Arslan the Black Bow"), (18, 26, "Burnfeather"), (172, 26, "Tulga the Black Drum"),
-                (95, 20, "Khan Temir of the Tenth Banner")],
-        final="Khan Temir of the Tenth Banner",
-        doors=[DOOR[ORDU], STAIR_DOWN[ORDU]],
-        dressing=[
-            # the Ash Gate: two black standards and a burned cart
-            (NB + "tb_black_standard", 84, 122, 6, False), (NB + "tb_black_standard", 106, 122, 6, False),
-            (NB + "tb_cart_charred", 102, 132, 4, False),
-            # the Horse Lines: the corral where the steeds are branded
-            (NB + "nb_corral", 44, 112, 5, False), (NB + "tb_ger_black_small", 58, 104, 5, False),
-            (SN + "sn_cook_fire", 32, 104, 2, False), (NB + "tb_black_standard", 22, 94, 5, False),
-            # the Felt Press: the felt racks and the presser's ger
-            (NB + "nb_felt_rack", 140, 112, 4, False), (NB + "nb_felt_rack", 154, 106, 4, False),
-            (NB + "tb_ger_black", 166, 94, 7, False), (NB + "tb_cart_charred", 130, 104, 4, False),
-            # the Archery Field: targets of stacked felt down one side, standards along the other
-            (DP + "bbc_weapon_rack", 52, 70, 3, False), (DP + "bbc_weapon_rack", 74, 70, 3, False),
-            (NB + "tb_black_standard", 64, 78, 5, False), (NB + "tb_black_standard", 110, 78, 5, False),
-            (DP + "bbc_skull_pile", 128, 70, 2, False), (NB + "tb_ger_black_small", 148, 68, 5, False),
-            # the Eagle Mews: the perches, and what the eagle brings home
-            (NB + "nb_eagle_perch", 28, 32, 5, False), (NB + "nb_eagle_perch", 44, 30, 5, False),
-            (SN + "sn_rib_bones", 20, 34, 3, False), (SN + "sn_kodo_skull", 50, 40, 3, False),
-            # the Shaman's Ring: the black ovoo and the fires round it
-            (NB + "nb_ovoo", 156, 30, 6, False), (SN + "sn_cook_fire", 146, 40, 2, False),
-            (SN + "sn_cook_fire", 166, 40, 2, False), (NB + "tb_black_standard", 172, 20, 5, False),
-            # the Khan's Great Ger: the ger itself behind him, his standards either side
-            (NB + "tb_ger_black", 95, 12, 10, False), (NB + "tb_black_standard", 80, 20, 6, False),
-            (NB + "tb_black_standard", 110, 20, 6, False), (BLD + "di_brazier", 86, 30, 3, False),
-            (BLD + "di_brazier", 104, 30, 3, False)],
-    ),
+        seed=1555, size=(190, 140), door=DOOR[ORDU], start=(95, 134), more_doors=[STAIR_DOWN[ORDU]],
+        rooms={"The Ash Gate": room(lobes((95, 126, 26, 13)), "ash", edge=[("tb_black_standard", 7), ("tb_cart_charred", 4)]), "The Horse Lines": room(lobes((40, 108, 32, 18), (22, 92, 16, 12)), "ash", edge=_CAMP), "The Felt Press": room(lobes((150, 108, 32, 18), (168, 92, 16, 12)), "ash", edge=_CAMP), "The Archery Field": room(poly((24, 60), (166, 60), (172, 68), (166, 82), (24, 82), (18, 72)), "burnt", edge=[]),
+               "The Eagle Mews": room(lobes((34, 32, 26, 18), (16, 22, 12, 11)), "ash", edge=[("nb_eagle_perch", 7), ("sn_rib_bones", 4), ("nb_eagle_perch", 6), ("sn_kodo_skull", 4)]), "The Shaman's Ring": room(lobes((156, 32, 26, 18), (174, 22, 12, 11)), "ash", edge=[("tb_black_standard", 6), ("rf_skull_spears", 4), ("bbc_obsidian_spikes", 5)]), "The Khan's Great Ger": room(lobes((95, 27, 34, 21), (112, 14, 16, 10)), "ash", edge=_CAMP),
+               "_felt": room(lobes((95, 26, 17, 11)), "felt", **_quiet), "_trk1": room(poly((90, 139), (101, 139), (99, 118), (103, 100), (99, 82), (92, 82), (95, 100), (91, 118)), "hoof", **_quiet), "_trk2": room(poly((92, 84), (99, 84), (104, 66), (118, 48), (124, 30), (122, 4), (114, 4), (116, 30), (110, 44), (96, 62)), "hoof", **_quiet), "_ring": room(lobes((156, 32, 10, 7)), "ember", **_quiet),
+               "_c1": room(lobes((9, 50, 7, 6)), "ash", **_quiet), "_c2": room(lobes((181, 50, 7, 6)), "ash", **_quiet), "_c3": room(lobes((62, 46, 8, 5)), "ash", **_quiet)},
+        links=[([(76, 124), (60, 116)], 13, "ash"), ([(114, 124), (130, 116)], 13, "ash"), ([(96, 118), (99, 78)], 15, "ash"), ([(30, 96), (34, 78)], 12, "ash"), ([(160, 96), (156, 78)], 12, "ash"), ([(36, 64), (34, 44)], 12, "burnt"), ([(154, 64), (156, 44)], 12, "burnt"), ([(98, 66), (116, 44)], 15, "ash"), ([(56, 30), (66, 28)], 12, "ash"), ([(134, 30), (124, 28)], 12, "ash"), ([(118, 12), (118, 4)], 11, "ash"), ([(12, 28), (9, 48)], 6, "ash"), ([(178, 28), (181, 48)], 6, "ash"), ([(66, 62), (63, 48)], 6, "burnt")],
+        glows=[("ember", (255, 110, 40), 2.4, .24)],
+        floors={"ash": ("deadwind/ground/dw_ash_floor", .66), "burnt": ("ashenvale/materials/av_scorched", .92), "hoof": (DS + "hoof_trampled", 1.12), "felt": ("frontier_town/interiors/floor_carpet_red", .52), "ember": ("ashenvale/materials/av_ember_ash", 1.1)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .88)}, cfg=dict(ao=0.40, lip_col=(0.56, 0.46, 0.38), deep_dark=0.40),
+        bosses=[(20, 92, "Ongar the Herd-Burner"), (170, 92, "Mother Saran, the Felt-Presser"), (154, 72, "Arslan the Black Bow"), (18, 24, "Burnfeather"), (162, 32, "Tulga the Black Drum"), (92, 27, "Khan Temir of the Tenth Banner")], final="Khan Temir of the Tenth Banner", chests=[(8, 50), (182, 50), (61, 46)],
+        dressing=[("tb_black_standard", 86, 118, 8, "core"), ("tb_black_standard", 107, 118, 8, "core"), *_rows("nb_corral", 9, (34, 52), (100, 114)), ("sn_cook_fire", 24, 104, 4, "core"), *_rows("nb_felt_rack", 6, (138, 148, 158), (104, 114)), ("dw_wash_trough", 166, 104, 4, "core"), *_rows("vy_archery_range", 6, (30,), (66, 78)), *_rows("tb_black_standard", 6, (52, 74, 122, 144), (62,)), *_rows("bbc_weapon_rack", 4, (62, 84, 132), (80,)), ("tb_ger_black", 92, 15, 14, "core"), ("tb_black_standard", 76, 22, 9, "core"), ("tb_black_standard", 108, 22, 9, "core"), *_rows("di_brazier", 4, (80, 106), (34,)),
+                  ("nb_ovoo", 156, 28, 9, "core"), *_ring("sn_cook_fire", 4, 156, 32, 15, 11, (30, 90, 150, 210, 270, 330)), ("na_wired_drum", 168, 36, 5, "core"), ("nb_eagle_perch", 34, 26, 9, "core"), ("sn_rib_bones", 26, 38, 5, "core")],
+        bits=[("den_leg_bones", 1)]),
     KILN: dict(
-        size=(170, 140), start=(20, 6),
-        rooms={
-            "The Smoke Shaft":       ("rect", 8, 4, 34, 22, 2),
-            "The Branding Pens":     ("rect", 14, 40, 74, 58, 2),
-            "The Brood Cells":       ("lobes", [(116, 42, 13, 9), (136, 30, 8, 6), (138, 54, 8, 6), (154, 42, 8, 7)]),
-            "The Remaking Kiln":     ("lobes", [(86, 86, 22, 13), (64, 84, 6, 5), (108, 80, 6, 5)]),
-            "The Witch's Hollow":    ("lobes", [(32, 106, 14, 10), (16, 116, 7, 6)]),
-            "The Bargain Hall":      ("lobes", [(132, 110, 24, 15), (158, 112, 7, 6), (110, 100, 6, 5)]),
-        },
-        # the kiln's lava, and the two pools in the Bargain Hall; the walkways go round them
-        deep=[(86, 92, 8, 3), (120, 120, 5, 2), (146, 100, 4, 2)],
-        passages=[([(20, 2), (20, 8)], 2), ([(22, 22), (22, 40)], 2),
-                  ([(74, 48), (90, 44), (103, 42)], 2), ([(50, 58), (60, 70), (66, 80)], 2),
-                  ([(120, 51), (112, 66), (104, 76)], 2), ([(66, 90), (52, 98), (44, 102)], 2),
-                  ([(106, 94), (110, 100)], 2), ([(44, 112), (76, 118), (110, 114)], 2),
-                  ([(156, 118), (166, 126)], 2)],
-        cells=[(150, 6, 160, 16), (4, 70, 14, 80), (64, 124, 76, 134)],
-        cell_links=[([(154, 35), (155, 16)], 1), ([(14, 75), (24, 58)], 1), ([(70, 112), (70, 125)], 1)],
-        pillars=[],
-        bosses=[(66, 50, "Pyrestoker Vaegrim"), (154, 42, "Ashmaw the Broodguard"), (86, 78, "The Remade"),
-                (18, 114, "Altani, the Dragon's Voice"), (134, 106, "Ghazrath the Patient")],
-        final="Ghazrath the Patient",
-        doors=[STAIR_UP[KILN], FAST_EXIT[KILN]],
-        dressing=[
-            # the Smoke Shaft: the way down, and the ash that falls through it
-            (DP + "rf_supply_crates", 30, 10, 3, False), (NB + "tb_black_standard", 12, 8, 5, False),
-            # the Branding Pens: the irons, and the riders' kit piled where they left it
-            (BLD + "di_forge_anvil", 20, 56, 3, False), (BLD + "di_brazier", 30, 56, 3, False),
-            (BLD + "di_brazier", 60, 56, 3, False), (NB + "tb_cart_charred", 70, 42, 4, False),
-            (DP + "bbc_weapon_rack", 40, 56, 3, False), (NB + "nb_corral", 30, 46, 5, False),
-            (NB + "nb_corral", 48, 46, 5, False),
-            # the Brood Cells: eggs in every cell
-            (MU + "mu_qb_egg_nest", 136, 28, 4, False), (MU + "mu_qb_egg_nest", 138, 52, 4, False),
-            (MU + "mu_qb_egg_nest", 156, 38, 4, False), (DP + "den_eggshell_pile", 112, 46, 3, False),
-            # the Remaking Kiln: the riders' armour, emptied, round the fire
-            (DP + "bbc_skull_pile", 72, 82, 2, False), (DP + "rf_summoning_circle", 86, 80, 3, False),
-            (NB + "tb_black_standard", 70, 92, 5, False), (NB + "tb_black_standard", 102, 92, 5, False),
-            # the Witch's Hollow: Altani's ger, the last of the felt down here
-            (NB + "tb_ger_black_small", 30, 100, 5, False), (NB + "nb_felt_rack", 40, 110, 4, False),
-            (BLD + "di_brazier", 22, 108, 3, False),
-            # the Bargain Hall: what the dragon was paid in
-            (CL + "dragon_bones", 150, 116, 6, False), (DP + "bbc_skull_pile", 116, 108, 2, False),
-            (NB + "tb_black_standard", 124, 98, 6, False), (NB + "tb_black_standard", 144, 120, 6, False)],
-    ),
+        seed=1575, size=(170, 140), door=STAIR_UP[KILN], start=(20, 7), more_doors=[FAST_EXIT[KILN]],
+        rooms={"The Smoke Shaft": room(lobes((22, 14, 18, 12)), "ash", edge=[("tb_cart_charred", 4), ("tb_black_standard", 6)]), "The Branding Pens": room(rect(6, 34, 76, 58, 4), "burnt", edge=[]), "The Brood Cells": room(lobes((122, 40, 22, 14), (142, 24, 14, 11), (146, 52, 14, 11), (158, 38, 11, 11)), "rock", edge=[("mu_qb_egg_nest", 6), ("den_eggshell_pile", 4), ("bbc_obsidian_spikes", 5)]), "The Remaking Kiln": room(lobes((86, 86, 33, 22)), "slag", edge=[]),
+               "The Witch's Hollow": room(lobes((28, 110, 21, 15), (16, 122, 12, 9)), "ash", edge=[("tb_ger_black_small", 6), ("nb_felt_rack", 5), ("dw_candle_shrine", 5)]), "The Bargain Hall": room(poly((112, 92), (146, 88), (162, 98), (166, 114), (158, 130), (128, 134), (108, 124), (104, 106)), "rock", edge=_FORGE), "_fire": room(lobes((86, 86, 13, 9)), "lava", **_quiet), "_riv1": room(poly((98, 82), (112, 74), (128, 70), (148, 72), (169, 66), (169, 74), (148, 80), (128, 78), (114, 82), (98, 90)), "lava", **_quiet), "_hoard": room(lobes((142, 104, 13, 8)), "gold", **_quiet),
+               "_riv2": room(poly((74, 84), (60, 78), (40, 74), (18, 76), (1, 70), (1, 78), (18, 84), (40, 82), (60, 86), (74, 90)), "lava", **_quiet), "_br1": room(rect(57, 74, 65, 94, 0), "slag", **_quiet), "_br2": room(rect(105, 70, 113, 94, 0), "slag", **_quiet), "_c1": room(lobes((160, 10, 8, 6)), "rock", **_quiet), "_c2": room(lobes((9, 94, 7, 5)), "ash", **_quiet), "_c3": room(lobes((78, 130, 9, 6)), "ash", **_quiet)},
+        links=[([(22, 20), (22, 40)], 11, "ash"), ([(72, 46), (106, 42)], 12, "burnt"), ([(58, 54), (74, 72)], 11, "burnt"), ([(118, 50), (104, 74)], 11, "rock"), ([(64, 96), (44, 106)], 11, "slag"), ([(104, 96), (116, 102)], 12, "slag"), ([(44, 114), (78, 118), (110, 116)], 10, "ash"), ([(160, 122), (166, 126)], 7, "rock"), ([(152, 20), (159, 12)], 6, "rock"), ([(16, 104), (10, 95)], 6, "ash"), ([(78, 118), (78, 128)], 6, "ash")],
+        solid_floors=("lava",), glows=[("lava", (255, 120, 30), 4.0, .46), ("gold", (255, 200, 90), 2.4, .22)],
+        floors={"ash": ("deadwind/ground/dw_ash_floor", .84), "burnt": ("ashenvale/materials/av_scorched", 1.10), "rock": ("deadwind/ground/dw_black_rock", 1.15), "slag": (SK + "ab_slag_stone", .62), "lava": (SK + "ab_molten_crystal", .92), "gold": (SK + "ae_gold_floor", .70)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .80)}, cfg=dict(ao=0.42, lip_col=(0.62, 0.42, 0.30), deep_dark=0.40, foam_col=(255, 200, 120)),
+        bosses=[(68, 46, "Pyrestoker Vaegrim"), (156, 40, "Ashmaw the Broodguard"), (86, 72, "The Remade"), (20, 118, "Altani, the Dragon's Voice"), (142, 116, "Ghazrath the Patient")], final="Ghazrath the Patient", chests=[(161, 10), (8, 94), (78, 131)],
+        dressing=[*_rows("nb_corral", 9, (22, 42), (42, 54)), ("di_forge_anvil", 58, 39, 5, "core"), ("di_brazier", 12, 40, 4, "core"), ("di_brazier", 12, 54, 4, "core"), ("bbc_chains", 32, 38, 5, "core"), ("bbc_weapon_rack", 58, 55, 4, "core"),
+                  # the riders go in on the west side and leave their gear; what's on the east side came out
+                  *[("cs_armour_pile", x, y, 4, "core") for x, y in ((58, 80), (60, 98), (68, 102), (62, 74))], ("tb_black_standard", 66, 80, 7, "core"), *[("den_eggshell_pile", x, y, 5, "core") for x, y in ((110, 90), (108, 98), (100, 102))], ("rf_golem_husk", 104, 74, 5, "core"), ("di_blast_furnace", 86, 103, 9, "core"), ("tb_ger_black", 30, 101, 10, "core"), ("dw_ooze_cauldron", 24, 112, 4, "core"), ("mu_qb_egg_nest", 122, 32, 7, "core"),
+                  ("dw_many_ribs", 118, 122, 8, "core"), ("bbc_skull_pile", 126, 98, 5, "core"), ("dw_horse_skeleton", 114, 112, 6, "core"), ("dw_horse_skeleton", 132, 128, 6, "core"), ("bbc_idol", 154, 100, 7, "core"), ("tb_black_standard", 128, 92, 8, "core"), ("tb_black_standard", 156, 92, 8, "core"), ("bbc_chest", 138, 101, 4, "core"), ("bbc_chest", 147, 105, 4, "core")],
+        bits=[("den_leg_bones", 1), ("den_rock_rubble", 1)]),
 }
-
-BOSSES = {}
-
-
-def _shape(b, spec, base=None):
-    if spec[0] == "rect":
-        _k, x0, y0, x1, y1 = spec[:5]
-        b.rect(x0, y0, x1, y1, chamfer=(spec[5] if len(spec) > 5 else 0), base=base)
-    elif spec[0] == "lobes":
-        b.lobes(spec[1], base=base)
-        hub = spec[1][0][:2]
-        for lobe in spec[1][1:]:                # each side lobe opens off the main one
-            b.corridor([hub, lobe[:2]], width=2)
-    else:
-        b.lobes([spec], base=base)
-
-
-def _reach(zone, start):
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and 0 <= n[0] < zone.width and 0 <= n[1] < zone.height and zone.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    return seen
-
-
-def _seal(zone, start):
-    seen = _reach(zone, start)
-    for y in range(zone.height):
-        for x in range(zone.width):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-
-
-def _dress(b, spec):
-    z = b.zone
-    for (path, x, y, h, solid) in spec["dressing"]:
-        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-3, 4) for dx in range(-3, 4)
-                    if z.is_walkable(x + dx, y + dy)), default=None)
-        if spot is None:
-            raise AssertionError((z.name, "prop with no floor within reach", path, x, y))
-        b.prop(f"{path}.png", spot[1], spot[2], h, solid=solid, fraction=0.3)
-
+PACKS = {
+    ORDU: [
+            (55, [(79, 129, "Tenth Banner Rider"), (85, 129, "Tenth Banner Rider"), (82, 127, "Tenth Banner Felt-Burner")]),
+            (55, [(93, 108, "Tenth Banner Bowman"), (97, 108, "Ordu Ash Hound"), (95, 107, "Ordu Ash Hound")]),
+            (55, [(62, 110, "Black-Branded Steed"), (66, 113, "Black-Branded Steed"), (58, 113, "Tenth Banner Rider")]),
+            (55, [(42, 107, "Black-Branded Steed"), (40, 109, "Tenth Banner Rider"), (44, 105, "Ordu Ash Hound")]),
+            (56, [(20, 106, "Black-Branded Steed"), (16, 102, "Tenth Banner Felt-Burner")]),
+            (55, [(128, 110, "Tenth Banner Felt-Burner"), (124, 113, "Tenth Banner Rider"), (132, 113, "Tenth Banner Bowman")]),
+            (55, [(150, 109, "Tenth Banner Felt-Burner"), (152, 111, "Tenth Banner Felt-Burner"), (148, 107, "Ordu Ash Hound")]),
+            (56, [(171, 102, "Tenth Banner Rider"), (173, 106, "Tenth Banner Felt-Burner")]),
+            (56, [(46, 73, "Tenth Banner Bowman"), (50, 69, "Tenth Banner Bowman"), (42, 74, "Tenth Banner Rider")]),
+            (56, [(68, 74, "Tenth Banner Bowman"), (72, 71, "Ordu Ash Hound"), (64, 71, "Tenth Banner Rider")]),
+            (56, [(88, 73, "Tenth Banner Bowman"), (92, 69, "Tenth Banner Bowman"), (84, 74, "Tenth Banner Felt-Burner")]),
+            (56, [(125, 74, "Tenth Banner Rider"), (126, 71, "Tenth Banner Bowman"), (121, 71, "Ordu Ash Hound")]),
+            (56, [(36, 54, "Ordu Ash Hound"), (32, 50, "Tenth Banner Rider")]),
+            (57, [(41, 34, "Tenth Banner Bowman"), (37, 35, "Tenth Banner Felt-Burner"), (42, 32, "Ordu Ash Hound")]),
+            (56, [(153, 54, "Tenth Banner Felt-Burner"), (157, 50, "Tenth Banner Rider")]),
+            (57, [(146, 39, "Tenth Banner Felt-Burner"), (154, 39, "Tenth Banner Felt-Burner"), (150, 42, "Tenth Banner Rider")]),
+            (57, [(75, 32, "Tenth Banner Rider"), (79, 30, "Tenth Banner Rider"), (74, 28, "Tenth Banner Bowman")]),
+            (57, [(111, 32, "Tenth Banner Rider"), (110, 28, "Tenth Banner Felt-Burner"), (115, 30, "Tenth Banner Bowman")]),
+            (57, [(94, 41, "Tenth Banner Rider"), (92, 40, "Ordu Ash Hound"), (96, 40, "Ordu Ash Hound")]),
+    ],
+    KILN: [
+            (57, [(21, 15, "Half-Remade Rider"), (27, 15, "Half-Remade Rider"), (24, 17, "Kiln Whelp")]),
+            (57, [(22, 28, "Kiln Whelp"), (20, 31, "Kiln Whelp"), (24, 31, "Half-Remade Rider")]),
+            (57, [(24, 47, "Half-Remade Rider"), (28, 49, "Kiln Dragonspawn")]),
+            (57, [(45, 44, "Kiln Dragonspawn"), (47, 49, "Half-Remade Rider"), (40, 51, "Kiln Whelp")]),
+            (57, [(59, 45, "Brood Flamecaller"), (57, 51, "Kiln Dragonspawn")]),
+            (57, [(91, 44, "Kiln Whelp"), (95, 42, "Kiln Whelp"), (90, 46, "Brood Flamecaller")]),
+            (58, [(112, 42, "Clutch Drake"), (117, 46, "Kiln Whelp"), (119, 38, "Brood Flamecaller")]),
+            (58, [(140, 26, "Kiln Whelp"), (138, 22, "Kiln Whelp"), (142, 24, "Brood Flamecaller")]),
+            (58, [(145, 53, "Clutch Drake"), (143, 55, "Kiln Whelp")]),
+            (58, [(63, 88, "Half-Remade Rider"), (67, 84, "Kiln Dragonspawn"), (62, 92, "Half-Remade Rider")]),
+            (58, [(107, 83, "Kiln Dragonspawn"), (111, 82, "Brood Flamecaller"), (106, 87, "Half-Remade Rider")]),
+            (58, [(83, 102, "Half-Remade Rider"), (89, 102, "Half-Remade Rider"), (86, 103, "Kiln Dragonspawn")]),
+            (58, [(46, 104, "Brood Flamecaller"), (42, 108, "Half-Remade Rider")]),
+            (58, [(30, 111, "Kiln Dragonspawn"), (26, 105, "Brood Flamecaller")]),
+            (58, [(67, 118, "Kiln Dragonspawn"), (73, 116, "Half-Remade Rider")]),
+            (58, [(115, 102, "Clutch Drake"), (113, 106, "Brood Flamecaller")]),
+            (58, [(127, 115, "Kiln Dragonspawn"), (128, 111, "Clutch Drake"), (123, 110, "Brood Flamecaller")]),
+            (58, [(149, 119, "Clutch Drake"), (153, 123, "Kiln Dragonspawn"), (148, 124, "Half-Remade Rider")]),
+    ],
+}
+for _n, _p in PLANS.items():
+    _p.update(region=REGION, slug=SLUG[_n], baked=BAKED[_n], desc=DESC[_n], effects=EFFECTS[_n], packs=PACKS[_n])
+KIT = CaveKit("black_ordu", PLANS)
+SKIPPED = KIT.E.SKIPPED
+FLOOR = PLANS
+BOSSES = KIT.BOSSES
 
 def build_floor(name):
-    spec = FLOOR[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for d in spec["deep"]:
-        _shape(b, d, base="lava")
-    for (x, y) in spec.get("pillars", []):
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-                if zone.base_layer[yy][dx] == "lava":
-                    zone.set_tile(dx, yy, "stone", "base")
-    _seal(zone, spec["start"])
-    _dress(b, spec)
-    _seal(zone, spec["start"])
-
-    fixed = []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "boss standing in rock or lava", n, x, y))
-        fixed.append((x, y, n))
-    BOSSES[name] = {n: (x, y) for (x, y, n) in fixed}
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((name, "unreachable", missing))
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        if r[0] == "rect":
-            zone.add_subzone(rname, r[1], r[2], r[3] - r[1] + 1, r[4] - r[2] + 1)
-        else:
-            lb = r[1]
-            x0 = min(cx - rx for (cx, cy, rx, ry) in lb)
-            y0 = min(cy - ry for (cx, cy, rx, ry) in lb)
-            x1 = max(cx + rx for (cx, cy, rx, ry) in lb)
-            y1 = max(cy + ry for (cx, cy, rx, ry) in lb)
-            zone.add_subzone(rname, x0, y0, x1 - x0 + 1, y1 - y0 + 1)
+    zone, b = KIT.build(name)
     return zone, b
 
 
-def _baked(name):
-    def f():
-        return build_floor(name)[0], None
-    return f
-
-
-build_ordu_baked, build_kiln_baked = _baked(ORDU), _baked(KILN)
-
-
-def _trash(name):
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    R, BW, FB, ST, HD = ("Tenth Banner Rider", "Tenth Banner Bowman", "Tenth Banner Felt-Burner",
-                         "Black-Branded Steed", "Ordu Ash Hound")
-    if name == ORDU:
-        # the gate
-        pack(55, (88, 128, R), (102, 128, R), (95, 124, FB))
-        pack(55, (90, 120, BW), (100, 120, HD), (95, 118, HD))
-        # the Horse Lines
-        pack(55, (64, 116, ST), (68, 120, ST), (60, 120, R))
-        pack(55, (46, 112, ST), (40, 116, R), (50, 106, HD))
-        pack(56, (32, 108, ST), (28, 104, FB))
-        # the Felt Press
-        pack(55, (126, 116, FB), (122, 120, R), (130, 120, BW))
-        pack(55, (144, 112, FB), (150, 116, FB), (140, 106, HD))
-        pack(56, (158, 106, R), (160, 110, FB))
-        # the Archery Field
-        pack(56, (50, 74, BW), (54, 70, BW), (46, 76, R))
-        pack(56, (74, 74, BW), (78, 70, HD), (70, 70, R))
-        pack(56, (100, 74, BW), (104, 70, BW), (96, 76, FB))
-        pack(56, (124, 74, R), (126, 70, BW), (120, 70, HD))
-        # the Eagle Mews
-        pack(56, (40, 52, HD), (36, 48, R))
-        pack(57, (40, 38, BW), (32, 40, FB), (44, 34, HD))
-        # the Shaman's Ring
-        pack(56, (150, 52, FB), (154, 48, R))
-        pack(57, (150, 40, FB), (158, 40, FB), (154, 44, R))
-        # the Khan's Great Ger
-        pack(57, (80, 30, R), (84, 28, R), (78, 26, BW))
-        pack(57, (108, 30, R), (106, 26, FB), (112, 28, BW))
-        pack(57, (95, 34, R), (90, 32, HD), (100, 32, HD))
-    else:
-        RR, KS, FC, KW, CD = ("Half-Remade Rider", "Kiln Dragonspawn", "Brood Flamecaller", "Kiln Whelp", "Clutch Drake")
-        pack(57, (14, 14, RR), (28, 14, RR), (20, 18, KW))
-        pack(57, (22, 30, KW), (20, 34, KW), (24, 34, RR))
-        # the Branding Pens
-        pack(57, (28, 48, RR), (32, 50, KS))
-        pack(57, (48, 48, KS), (50, 54, RR), (42, 56, KW))
-        pack(57, (60, 48, FC), (58, 54, KS))
-        # the Brood Cells
-        pack(57, (96, 44, KW), (100, 42, KW), (94, 46, FC))
-        pack(58, (112, 42, CD), (118, 46, KW), (120, 38, FC))
-        pack(58, (136, 32, KW), (134, 28, KW), (138, 30, FC))
-        pack(58, (138, 54, CD), (136, 56, KW))
-        # the Remaking Kiln
-        pack(58, (66, 84, RR), (70, 80, KS), (64, 88, RR))
-        pack(58, (100, 82, KS), (104, 80, FC), (98, 86, RR))
-        pack(58, (80, 96, RR), (92, 96, RR), (86, 98, KS))
-        # the Witch's Hollow
-        pack(58, (40, 104, FC), (36, 108, RR))
-        pack(58, (28, 110, KS), (24, 104, FC))
-        # the south road and the Bargain Hall
-        pack(58, (70, 118, KS), (76, 116, RR))
-        pack(58, (114, 102, CD), (112, 106, FC))
-        pack(58, (126, 114, KS), (128, 110, CD), (122, 108, FC))
-        pack(58, (142, 112, CD), (146, 116, KS), (140, 118, RR))
-    return T
-
-
-def _snap(zone, spots, rad=8):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1) for dx in range(-rad, rad + 1)
-                    if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)),
-                   default=None)
-        if best is None:
-            raise AssertionError(("trash with no floor within reach", zone.name, m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
+def build_all():
+    SKIPPED.clear()
+    return {f: build_floor(f)[0] for f in FLOORS}
 
 
 def generate_floor(name):
-    zone, _b = build_floor(name)
-    from world.dungeon_packs import attach_packs
-    avoid = list(FLOOR[name]["doors"]) + [tuple(b[:2]) for b in zone.boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in _trash(name)], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    return zone
+    return KIT.generate(name)
+
+
+def _trash(name):
+    """The packs as (x, y, creature, level)."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
+
+
+def trash_names():
+    return {m for f in FLOORS for p in _trash(f) for (_x, _y, m, _l) in p}
 
 
 if __name__ == "__main__":
-    for n in FLOORS:
-        z, _b = build_floor(n)
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions))
-        for y in range(0, z.height, 2):
-            print(''.join('B' if any(abs(x - bx) < 2 and abs(y - by) < 2 for bx, by, _n in z.boss_positions)
-                          else ('~' if z.base_layer[y][x] == "lava" else ('.' if z.is_walkable(x, y) else ' '))
-                          for x in range(0, z.width, 2)))
+    for n in PLANS:
+        z = KIT.generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED if k[0] == n])
