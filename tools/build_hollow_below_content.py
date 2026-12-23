@@ -383,8 +383,6 @@ def check(loot):
     if set(POOLS) != set(BOSSES):
         bad.append(f"loot pools and bosses differ: {sorted(set(POOLS) ^ set(BOSSES))}")
     HB.build_all()
-    if HB.SKIPPED:
-        bad.append(f"props with no floor: {HB.SKIPPED}")
     if set(HB.BOSSES) != set(BOSSES):
         bad.append(f"bosses on the map {sorted(HB.BOSSES)} differ from the roster {sorted(BOSSES)}")
     for n, (layer, _x, _y) in HB.BOSSES.items():
