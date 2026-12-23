@@ -103,7 +103,8 @@ def _path(name):
     for d in _DIRS:
         if os.path.exists(f"{d}{name}.png"):
             return f"{d}{name}.png"
-    if not _PROP_INDEX:
+    if name not in _PROP_INDEX and "" not in _PROP_INDEX:        # "" marks that everything's been looked through once
+        _PROP_INDEX[""] = ""
         import glob
         for where in ("assets/tiles/*/props/*.png", "assets/tiles/*_props/*.png", "assets/tiles/*/*_props/*.png", "assets/tiles/*/*/props/*.png"):
             for p in sorted(glob.glob(where)):
