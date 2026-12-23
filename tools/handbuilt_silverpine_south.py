@@ -12,6 +12,11 @@ Laid out on the REAL Silverpine Forest map (north is up; the Great Sea is the we
     SW   BERARD'S TALON (46,126) and SHADOWFANG KEEP (48,144): the keep's portcullis gate under the ridge
     S/SE BEREN'S PERIL (96,126) worgen hills, then the GREYMANE WALL along the south rim (the Gilnean gate stands shut)
 
+THE WALL THAT'S LEAVING (redrawn 23 Dec 2026). The Greymane Wall isn't where it was. It used to run past Olivia's Pond. There
+are three lines of footings across this country, one behind the other, each with its towers, and each one was the wall
+until the night it wasn't. It goes south a mile at a time. Nobody's ever seen it move and nobody inside's answering the
+door, but if it does it twice more there won't be any Gilneas for it to be the wall of.
+
 AREA ARCHETYPE: OPEN FARM-AND-FOREST COUNTRY with four set-pieces: a marsh pond, a timber pier, a ridge with a castle gate and the
 long ruined wall.  The trunk road branches seven ways; pine groves separate the districts.
 
@@ -25,6 +30,7 @@ import numpy as np
 
 from tools import town_kit as K
 from tools import tirisfal_kit as T
+from tools.zone_shapes import Shape, Shapes, kit_zone
 from tools.tirisfal_kit import wob, lobe, superlobe, water_body, rock_spurs
 
 KEY = "silverpine_south"
@@ -144,6 +150,33 @@ def fields(gx, gy):
 
 def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
+
+
+S = Shapes(W, H, 102)
+#: where it's stood: (points, how much of it's still up)
+_LINES = [([(14, 127), (40, 121), (70, 127), (100, 121), (128, 125), (146, 121)], 0.80), ([(12, 82), (36, 79), (62, 84), (96, 80), (118, 84), (146, 79)], 0.58), ([(18, 46), (46, 43), (74, 47), (104, 43), (128, 47)], 0.40)]
+_KEEP = S.many([S.ell(x, y, rx, ry, seed=2) for (x, y, rx, ry) in ((31, 64, 14, 11), (24, 98, 8, 7), (82, 50, 12, 7), (120, 78, 13, 8), (138, 90, 7, 5), (88, 98, 15, 13), (47, 127, 6, 5), (48, 145, 10, 8), (140, 42, 10, 6), (40, 35, 9, 7), (79, 65, 4, 4), (24, 72, 6, 6))])
+
+
+def _wall_line(pts, up, seed):
+    """One line of it: courses still standing, towers, and the footings where it's down."""
+    import random
+    rnd, stand, towers = random.Random(seed), [], []
+    walk = [(ax + (bx - ax) * k / 6, ay + (by - ay) * k / 6) for (ax, ay), (bx, by) in zip(pts, pts[1:]) for k in range(6)] + [pts[-1]]
+    for k, (a, b) in enumerate(zip(walk, walk[1:])):
+        if rnd.random() < up:
+            stand.append(S.stroke([a, b], 3.2, 0.35, smooth=False, seed=seed + k % 5))
+        if k % 4 == 1 and rnd.random() < up + 0.25:
+            towers.append(S.poly([(a[0] - 3, a[1] - 3), (a[0] + 3, a[1] - 3), (a[0] + 3, a[1] + 3), (a[0] - 3, a[1] + 3)], 0.3, seed=seed + k % 5))
+    return S.many(stand + towers), S.stroke(pts, 4.4, 0.5, smooth=False, seed=seed)
+
+
+_BUILT = [_wall_line(p, up, 5 + 9 * i) for i, (p, up) in enumerate(_LINES)]
+STANDING = S.many([a for a, _b in _BUILT]) - _KEEP
+FOOTINGS = S.many([b for _a, b in _BUILT])
+kit_zone(globals(), rock=STANDING, rock_h=2.6, sunk=[(FOOTINGS, 0.6)],
+         ground=[("footing", ("vot_cluster/vot_limestone.png", 0.56, 0.5), FOOTINGS, 2.2, 0.8), ("rubble", ("deadwind/ground/dw_broken_cobble.png", 1.0), FOOTINGS.grow(2.6), 1.1, 2.4)],
+         floor=[("course", ("vot_cluster/vot_limestone.png", 0.74, 0.35), STANDING)])
 
 
 # ---- subzones (x, y, w, h[, display]) ---------------------------------------------------------------------------
