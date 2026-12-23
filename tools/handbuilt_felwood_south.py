@@ -12,6 +12,12 @@ north". So everything below the Fel Line (y ~30) is living, high-level Ashenvale
 animals and territorial treants in it; Shatter Scar Vale's craters are healed scars grown over with moss
 and flowers. Only the northern band bleeds: dying trees, a few demons, the first fel.
 
+THE HAND (redrawn 23 Dec 2026). The druids healed it by kneeling down together and putting their hands on the ground, and
+it took in the shape of a hand. There's one great clearing in the middle of the valley, all grass and flowers, with the
+wrist at the Ashenvale road, the palm at the Sanctuary's gate, the thumb at Constellas and four long fingers reaching up
+through the forest for the Fel Line. The trees round it are as thick as Ashenvale's ever were. You can't see what it is
+from the ground. The hippogryph riders worked it out.
+
 Structure (tile coords, y down):
 
     Ashenvale road ...... south edge (74,196): the road up from Ashenvale East
@@ -34,6 +40,7 @@ import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools.handbuilt_central_barrens import ENT
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -48,7 +55,6 @@ ARRIVALS = [(74, 194), (98, 119), (70, 6)]
 LATER_PORTALS = {}
 START = (76, 186)      # a road tile: everything must be reachable from here
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # the spine: Ashenvale -> Morlos'Aren -> the Sanctuary fork -> Shatter Scar -> the north gate
     "spine":      ([(74, 197), (76, 186), (80, 176), (84, 162), (89, 146), (92, 130), (91, 120), (86, 108),
@@ -62,11 +68,13 @@ ROADS = {
     "iris":       ([(85, 158), (96, 160), (106, 165)], 2.4),
 }
 
+
 RIVERS = [   # (pts, half-width shallow, half-width deep): the river, out of the north
     ([(50, 0), (49, 26), (47, 52), (52, 76), (55, 96), (55, 116), (51, 136), (47, 156), (43, 178), (40, 200)],
      3.4, 1.5),
 ]
 FORDS = [(55, 94, 6), (47, 155, 6)]
+
 
 LAKES = {
     "iris": [(108, 156, 9, 6.5, 0, 0.6)],
@@ -75,32 +83,23 @@ LAKES = {
 DEEP_SHRINK = {"iris": 3.0, "tarns": 1.8}
 MOON_POOLS = [(108, 156, 11)]       # Iris Lake is purified water: it paints silver, not brown
 
-# ---- rock (impassable): Hyjal's foothills on the east, crags on the west, the scar's crater rims
-MESAS = [
-    # Shatter Scar Vale: broken crater rims
-    (58, 44, 4, 3, 10), (84, 48, 5, 3, -10), (76, 34, 3, 2.5, 0), (60, 62, 3, 2.5, 0),
-    # east foothills pushing into the valley
-    (126, 64, 8, 14, 0), (130, 120, 7, 12, 0), (124, 182, 8, 8, 0), (118, 34, 6, 8, 0),
-    # west crags
-    (18, 64, 7, 12, 0), (14, 176, 6, 10, 0), (22, 132, 5, 6, 0),
-    # the narrows below the north gate
-    (52, 18, 6, 6, 0), (86, 18, 7, 6, 0),
-]
-RIDGES = [
-    ([(100, 70), (108, 84), (104, 100)], 2.4),      # a spur east of the spine
-    ([(30, 74), (40, 80), (44, 70)], 2.2),          # behind Constellas
-    ([(96, 186), (104, 178), (110, 184)], 2.0),     # east of Morlos'Aren
-]
 
-# ---- woods (impassable dense forest): (cx, cy, rx, ry, rot, phase)
-WOODS = [
-    # the living south: Ashenvale-deep forest
-    (54, 184, 9, 8, 0, 1.2), (100, 196, 10, 5, 0, 0.6), (112, 140, 7, 10, 0, 2.0), (66, 140, 6, 9, 0, 0.9),
-    (100, 100, 6, 7, 0, 1.6), (30, 170, 7, 6, 0, 2.4), (114, 172, 6, 6, 0, 0.3),
-    # the corrupting north
-    (34, 40, 8, 10, 0, 1.4), (98, 44, 7, 9, 0, 0.7), (96, 140, 4, 6, 0, 2.7), (62, 108, 4, 6, 0, 1.0),
-    (40, 120, 5, 6, 0, 2.1), (110, 116, 5, 5, 0, 0.5),
-]
+S = Shapes(W, H, 89)
+_FINGERS = [([(68, 108), (70, 74), (69, 38)], [16, 12.5, 10.5]), ([(86, 108), (91, 68), (93, 31)], [16, 12.5, 10.5]), ([(100, 110), (110, 76), (114, 48)], [15, 12, 10]), ([(110, 122), (124, 98), (131, 78)], [14, 10.5, 9]),
+            ([(66, 146), (48, 122), (32, 97)], [20, 17, 14])]
+HAND = S.many([S.poly([(59, 102), (76, 97), (98, 98), (114, 108), (119, 126), (113, 146), (101, 164), (98, 180), (102, 204), (56, 204), (62, 182), (62, 164), (55, 142)], 1.2, smooth=True, seed=1)] +
+              [S.stroke(p, w, 0.8, seed=2 + i) for i, (p, w) in enumerate(_FINGERS)] + [S.ell(*p[-1], w[-1] * 0.58, w[-1] * 0.66, 0, 0.5, seed=3 + i) for i, (p, w) in enumerate(_FINGERS)])
+#: the lines across the palm: the ground dips along them and the bluebells come up thickest
+CREASES = S.many([S.stroke([(62, 124), (78, 118), (96, 124), (112, 134)], [1.0, 2.2, 1.0, 0.8], 0.3, seed=9), S.stroke([(64, 114), (84, 109), (106, 116)], [0.8, 2.0, 0.8], 0.3, seed=10), S.stroke([(68, 118), (72, 138), (68, 160)], [1.0, 2.2, 1.0], 0.3, seed=11)])
+#: the deep forest that stands round it
+TRAILS = S.many([S.stroke([(41, 95), (39, 85), (33, 73), (32, 58), (37, 44), (35, 30), (38, 16)], 7.5, 0.8, seed=12), S.stroke([(131, 76), (126, 58), (126, 42), (116, 28), (108, 16)], 6.5, 0.8, seed=13), S.stroke([(38, 156), (26, 162), (28, 176), (44, 184), (62, 186)], 6.0, 0.8, seed=14),
+                 S.stroke([(114, 150), (124, 154), (124, 168), (112, 178), (98, 180)], 6.0, 0.8, seed=15), S.stroke([(24, 104), (18, 120), (28, 132), (32, 144)], 6.0, 0.8, seed=16), S.ell(30, 56, 9, 8, 0, 1.6, seed=17), S.ell(122, 48, 8, 9, 0, 1.6, seed=18), S.ell(32, 178, 9, 6, 0, 1.4, seed=19)])
+FOREST = S.poly([(-20, 27), (34, 25), (70, 28), (104, 24), (170, 27), (170, 220), (-20, 220)], 3.0, seed=20) - HAND.grow(1.6) - TRAILS
+
+# ---- rock (impassable): Hyjal's foothills on the east, crags on the west
+MESAS = [(140, 66, 6, 12, 0), (138, 128, 6, 12, 0), (134, 182, 7, 8, 0), (128, 32, 8, 7, 0), (14, 66, 6, 12, 0), (14, 180, 6, 10, 0), (18, 142, 5, 7, 0), (50, 17, 7, 6, 0), (86, 17, 7, 6, 0)]
+RIDGES = []
+WOODS = []
 BELTS = []
 CLEARINGS = [   # carved back out of the woods
     (74, 191, 10, 7),           # the Ashenvale road in
@@ -112,9 +111,7 @@ CLEARINGS = [   # carved back out of the woods
     (70, 50, 20, 14),           # Shatter Scar Vale
     (70, 8, 10, 7),             # the north gate
 ]
-# painting-only patches for the baker (cx, cy, rx, ry)
-BLUEBELL_PATCHES = [(104, 160, 12, 8), (80, 178, 10, 6), (96, 122, 8, 5), (86, 140, 8, 6), (36, 148, 12, 8),
-                    (70, 50, 14, 9), (34, 99, 10, 6)]
+BLUEBELL_PATCHES = [(104, 160, 12, 8), (80, 178, 10, 6), (36, 148, 12, 8), (70, 50, 10, 9), (34, 99, 10, 6), (93, 42, 5, 7), (113, 58, 5, 7), (129, 84, 5, 6)]
 # Only the Fel Line bleeds (y < ~30). Everything south of it is reclaimed forest.
 CORRUPT_PATCHES = [(70, 12, 46, 12), (44, 24, 12, 6), (98, 22, 12, 6)]
 BURNED_PATCHES = [(66, 10, 6, 4)]
@@ -124,6 +121,7 @@ BURNED_PATCHES = [(66, 10, 6, 4)]
 LUSH = 1.0
 GRADE = (1.35, 1.12)        # (saturation, value) on living ground
 PAVED_PATCHES = [(80, 176, 5, 4), (34, 99, 7, 5), (98, 119, 4, 3)]
+
 
 
 GAPS = [
@@ -137,15 +135,17 @@ GAPS = [
     ("ell", 104, 160, 8, 6),
 ]
 
-SPEC = E.Spec("South Felwood", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK,
-              mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-              rim={"north": 5, "south": 6}, rock_rim={"west": 9, "east": 11}, gaps=GAPS, fords=FORDS,
-              thicket=(0.70, 10.0, 3.1))
+
+SPEC = ZoneSpec("South Felwood", W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+                rim={"north": 5, "south": 6}, rock_rim={"west": 7, "east": 8}, gaps=GAPS, fords=FORDS, thicket=(0.70, 10.0, 3.1), wood=FOREST, clear=HAND.grow(1.0))
+dress_module(globals(), SPEC, sunk=[(HAND, 0.8), (CREASES, 0.7)], rock_h=2.4,
+             ground=[("meadow", ("ashenvale/materials/av_forest_grass.png", 1.42, 1.25), HAND - S.rect(-20, -20, 170, 30), 1.25, 1.6), ("crease", ("ashenvale/materials/av_bluebell.png", 1.2, 1.15), CREASES.grow(1.4), 1.9, 1.6)])
 
 #: Quests are given in Emerald Sanctuary (its own map). Morlos'Aren is a "safe" settlement in the encounter
 #: tables, and "The Watch at Morlos'Aren" ends with Captain Saranis saying "I'll send two of my people down
 #: there with a lantern", yet nobody stood in it (Felwood audit, 15 Nov 2026). These are those two, written
 #: by tools/sync_felwood_south_npcs.py. They don't give quests: Kyle keeps the givers in the hubs.
+
 NPC_POSITIONS = {
     "fs_morlosaren_sentinel": (77, 174),      # by the tent
     "fs_morlosaren_lookout": (84, 175),       # under the tower
@@ -213,6 +213,8 @@ def build_layout():
     L.dead_mask = dead
     saved = L.free_mask.copy()
     L.free_mask = saved & ~dead
+    thin(L, TRAILS.grow(2.5))
+    thin(L, HAND.grow(1.0), 0.004)               # it's a clearing: a tree here and there, and no more
     E.scatter_trees(L, TREES, seed=5101, spacing=4.2)
     L.free_mask = saved & dead
     dead_trees(L)
