@@ -15,6 +15,11 @@ AREA ARCHETYPE: PINE WOODS.  Tirisfal's zones are lobes and ridges; this one is 
 that wall the clearings off from one another, a sea bay in the west rim and spring pools in the south-east.  Few cliffs; the
 forest itself is the wall.
 
+THE CLAW MARKS (redrawn 23 Dec 2026). Something raked the forest. There are four marks, side by side, from the Dead Field
+right across the trunk road to the sea cliffs, and each one's a trench deep enough to lose a cart in with the trees
+snapped off along both edges. They've filled up with rain and pine needles and the water's black. The Forsaken put
+planks over them for the road. The worgen won't cross them at all, and that's the bit the Rear Guard's worried about.
+
 HARD CONTRACTS (world/portal_manager.py)
   portals  Eastern Tirisfal <- (80,5)   The Sepulcher (32,98)   Widow's Lair (150,84)   Silverpine South (80,156)
   NPC ids  referenced by data/quests/*.json; positions below are written back by tools/sync_silverpine_npcs.py
@@ -25,6 +30,7 @@ import numpy as np
 
 from tools import town_kit as K
 from tools import tirisfal_kit as T
+from tools.zone_shapes import Shape, Shapes, kit_zone
 from tools.tirisfal_kit import wob, lobe, superlobe, water_body, rock_spurs
 
 KEY = "silverpine_north"
@@ -125,6 +131,18 @@ def fields(gx, gy):
 
 def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
+
+
+S = Shapes(W, H, 101)
+#: the four marks: where each one starts, how it bends, where it stops, and how deep it bit
+_MARKS = [([(88, 24), (66, 58), (42, 88), (24, 128)], [0.8, 5.4, 6.4, 0.8]), ([(106, 28), (84, 66), (58, 104), (36, 150)], [0.8, 7.0, 7.6, 0.8]), ([(122, 34), (102, 74), (78, 112), (58, 152)], [0.8, 7.0, 7.2, 0.8]), ([(134, 48), (119, 82), (98, 118), (84, 146)], [0.8, 5.6, 5.8, 0.8])]
+_KEEP = S.many([S.ell(x, y, rx, ry, seed=2) for (x, y, rx, ry) in ((32, 98, 8, 7), (48, 98, 5, 4), (43, 28, 14, 10), (36, 62, 14, 11), (47, 77, 6, 5), (46, 127, 10, 6), (80, 16, 20, 14), (112, 50, 13, 9), (88, 107, 5, 4), (112, 108, 18, 14), (148, 85, 10, 6), (55, 65, 5, 4))])
+_ROADS = S.many([S.stroke(p, w + 1.8) for p, w in ROADS.values()])
+MARKS = S.many([S.stroke(p, w, 0.7, seed=3 + i) for i, (p, w) in enumerate(_MARKS)]) - _KEEP - _ROADS
+PLANKS = _ROADS & (S.many([S.stroke(p, w, 0.7, seed=3 + i) for i, (p, w) in enumerate(_MARKS)]) - _KEEP).grow(0.8)
+kit_zone(globals(), water=MARKS, water_deep=0.7, sunk=[(MARKS, 3.4), (MARKS.grow(3.0), -0.7)],
+         ground=[("torn", ("deadwind/ground/dw_root_soil.png", 1.05), MARKS.grow(3.2), 1.5, 1.6), ("plank", ("azshara/ground/az_plank_walk.png", 0.62, 0.6), PLANKS, 4.0, 0.3)],
+         floor=[("black", ("deadwind/ground/dw_black_pond.png", 0.80), MARKS.grow(-0.4))])
 
 
 # ---- subzones (x, y, w, h[, display]) ---------------------------------------------------------------------------
