@@ -26,10 +26,16 @@ HARD CONTRACTS (world/portal_manager.py)
   portal   (70,2)    <-> The Gorge Rim (60,168): arrive (70,5) coming in, (60,165) going out
   portal   (70,108)  <-> The Cauldron's north road, when that map goes in
   NPC ids  tp_*, ct_thorium_point, pt_tp_*, written by tools/build_thorium_point.py from NPC_POSITIONS
+
+THE ANVIL (redrawn 23 Dec 2026). What you'd tell a friend: the Brotherhood cut the whole place in the shape of an anvil. It took them two years, horn and
+heel and waist, with a road down the middle where the hammer would land. Ask one of them why and he'll look at you as if you'd asked why a door's
+the shape of a door.
 """
+import math
 import sys
 
 from tools import ashenvale_town_kit as AK
+from tools.zone_shapes import Shapes
 
 KEY = "thorium_point"
 NAME = "Thorium Point"
@@ -77,10 +83,16 @@ PAVED_PATCHES = [(70, 56, 13, 8), (34, 28, 12, 7), (116, 72, 8, 5)]
 CLEARINGS = [(70, 12, 12, 14), (70, 56, 26, 18), (34, 28, 22, 14), (108, 32, 22, 14), (116, 72, 18, 12),
              (28, 70, 18, 12), (70, 94, 14, 14)]
 GAPS = [(70, 4, 5, 5), (70, 104, 5, 5)]
-ROCKS = [(96, 50, 5, 4), (48, 46, 4, 3)]
+ROCKS = []
 CLEARING_GRASS = False
 EXTRA_PATCHES = {"satyr": [(108, 32, 14, 8, 1.2), (70, 94, 8, 6, 0.8)], "burned": [(34, 28, 8, 5, 0.9)],
                  "bell": [(28, 70, 10, 6, 0.7)]}
+
+# ---- the anvil: the face along the top with the horn to the west, the waist, and the foot
+S = Shapes(W, H, 407)
+LAND = S.poly([(58, -6), (82, -6), (82, 8), (136, 8), (136, 46), (108, 47), (99, 52), (97, 58), (101, 61), (134, 62), (135, 86), (92, 87), (86, 91), (85, 116), (55, 116), (54, 91), (48, 87), (8, 86), (9, 61),
+               (40, 61), (45, 58), (43, 51), (36, 45), (18, 42), (7, 33), (2, 23), (9, 14), (24, 8), (58, 8)], 0.45, smooth=False, seed=1)
+FACE = (S.rect(40, 24, 134, 33, 0.3, seed=2) - S.rect(64, 20, 76, 40)) & LAND.grow(-2)
 
 NPC_POSITIONS = {
     # ---- the Forge Terrace
@@ -164,3 +176,5 @@ def dress(L):
 
 
 AK.install(sys.modules[__name__])
+AK.dress(sys.modules[__name__], sunk=[(FACE, -0.5)], rock_h=3.2,
+         ground=[("ash", ("stonetalon/materials/st_ash_plain.png", 0.95, 0.6), LAND.grow(-4), 1.1, 5.0), ("face", ("sky/ground/ab_iron_plates.png", 1.05, 0.7), FACE, 2.6, 0.8), ("scale", ("stonetalon/materials/st_ash_gully.png", 0.75), LAND - LAND.grow(-2.6), 1.6, 1.4)])
