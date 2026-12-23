@@ -18,6 +18,10 @@ possible. They're just doing it from somewhere that won't blow away.
     the east side ...... the forge, the quartermaster's depot, the brewer's shed, Vizzi's winch yard
     the north rise ..... the survey office, the instrument shed, and the wyvern roost on the high ground
 
+THE CRACK (redrawn 23 Dec 2026). What you'd tell a friend: they drove the peg in and the desert broke. It went off in seven directions at
+once, right out to the walls, and the surveyor looked at it, checked the peg hadn't moved, and wrote down that it was sound. So they
+built the town on the pieces and laid planks where the streets go over. There's a draught comes up. It's hollow under there.
+
 The flight point is new, and it is the point: the sync used to assert there would never be one ("it is a ten-person
 camp on a rock and it does not get a wyvern"). It's a town now, and Kyle asked for one inn and one flight point.
 
@@ -41,15 +45,29 @@ BAKED_DIR = BAKED
 #: the south gate: the way in off the Abyssal Sands
 PORTAL = (48, 70)
 
-#: the town's ground, a walled flat with its corners cut
-TOWN = dict(x0=6, y0=6, x1=90, y1=67, chamfer=9)
-#: Peg Street, gate to square, and the cross street through the square
-STREET = dict(x0=46, y0=40, x1=50, y1=70)
-CROSS = dict(x0=10, y0=37, x1=86, y1=41)
 SQUARE = dict(x0=38, y0=29, x1=58, y1=44)
-#: the lanes off the cross street, up to the north rise and down to the yards
-LANES = [((24, 37), (24, 22)), ((70, 37), (70, 22)), ((48, 29), (48, 14)), ((24, 41), (24, 58)),
-         ((70, 41), (70, 60)), ((48, 14), (76, 14))]
+
+from tools.zone_shapes import Shapes  # noqa: E402
+
+S = Shapes(W, H, 774)
+#: seven cracks and what forks off them: (points, width at each)
+_CRACKS = [
+    ([(48, 34), (53, 25), (61, 16), (66, 3)], [1.5, 1.2, 1.1, 1.6]), ([(49, 35), (58, 34.4), (74, 36), (81, 39), (93, 34)], [1.5, 1.2, 1.0, 1.0, 1.6]),
+    ([(50, 36), (55, 46), (57, 55), (66, 60), (75, 69)], [1.6, 1.3, 1.1, 1.0, 1.6]), ([(47, 36), (42, 46), (43, 53), (39, 62), (35, 70)], [1.6, 1.3, 1.0, 0.9, 1.6]),
+    ([(46, 35), (38, 39.5), (30, 43), (27, 52), (17, 60), (4, 63)], [1.6, 1.3, 1.1, 1.0, 0.9, 1.6]), ([(46, 34), (37, 29), (32, 23), (26, 16), (18, 4)], [1.5, 1.2, 1.0, 0.9, 1.6]),
+    ([(47, 33), (43, 22), (41, 13), (43, 3)], [1.4, 1.1, 0.8, 1.4]),
+    ([(57, 21), (66, 21), (74, 25), (84, 24)], [0.8, 0.6, 0.5, 0.3]), ([(74, 36), (72, 46), (76, 54), (86, 57)], [0.8, 0.7, 0.5, 0.3]), ([(30, 43), (20, 42), (9, 38)], [0.8, 0.6, 0.3]),
+    ([(43, 53), (50, 58), (52, 65)], [0.7, 0.5, 0.3]), ([(32, 23), (20, 24), (9, 27)], [0.7, 0.5, 0.3])]
+CRACKS = S.many([S.stroke(p, w, 0.35, smooth=False, seed=1 + i) for i, (p, w) in enumerate(_CRACKS)])
+#: where each one gets to the rock it takes a bite out of it
+_BITES = S.many([S.poly(p, 0.4, smooth=False, seed=2 + i) for i, p in enumerate((
+    [(62, 2), (72, 2), (65, 12)], [(94, 28), (94, 41), (85, 36)], [(68, 71), (80, 71), (70, 63)], [(30, 71), (40, 71), (38, 64)], [(2, 58), (2, 68), (13, 61)], [(13, 2), (24, 2), (23, 11)], [(38, 2), (47, 2), (42, 9)]))])
+LAND = S.poly([(27, 5), (38, 4), (60, 5), (76, 3), (89, 8), (92, 20), (88, 32), (93, 46), (90, 58), (82, 67), (66, 65), (52, 69), (43, 69), (28, 67), (12, 68), (5, 56), (8, 44), (3, 32), (6, 16), (14, 7)], 0.9, smooth=False, seed=5) - _BITES
+_ROADS = [([(48, 71), (48, 56), (47, 44)], 2.6), ([(10, 40), (28, 38.5), (48, 39), (68, 39.5), (86, 39)], 2.3), ([(25, 38), (24, 30)], 1.6), ([(70, 39), (69, 31)], 1.6), ([(48, 31), (47, 22), (48, 12)], 1.8),
+          ([(48, 15), (62, 17), (76, 14)], 1.6), ([(25, 39), (23, 50), (20, 57)], 1.6), ([(69, 40), (70, 50), (64, 53)], 1.6), ([(47, 18), (36, 17)], 1.3)]
+STREETS = S.many([S.stroke(p, w, 0.4, seed=1 + i) for i, (p, w) in enumerate(_ROADS)])
+FLAGS = S.ell(48, 36, 11, 7.5, 0, 0.8, seed=4)
+PLANKS = CRACKS.grow(0.5) & S.many([S.stroke(p, w * 0.75, 0.0, seed=1) for p, w in _ROADS])
 
 NPC_POSITIONS = {
     # ---- the square: the peg and the woman who drove it
@@ -109,12 +127,10 @@ def build_fourth_peg():
             zone.collision_layer[y][x] = "rock"
             zone.set_tile(x, y, "rock", "base")
 
-    b.rect(TOWN["x0"], TOWN["y0"], TOWN["x1"], TOWN["y1"], chamfer=TOWN["chamfer"], base="sand")
-    b.rect(STREET["x0"], STREET["y0"], STREET["x1"], STREET["y1"], base="path")
-    b.rect(CROSS["x0"], CROSS["y0"], CROSS["x1"], CROSS["y1"], base="path")
-    b.rect(SQUARE["x0"], SQUARE["y0"], SQUARE["x1"], SQUARE["y1"], base="path")
-    for (p, q) in LANES:
-        b.corridor([p, q], width=3, base="path")
+    # THE LAND (23 Dec 2026) is a shape, not a box with its corners off
+    from tools.zone_shapes import carve
+    carve(zone, LAND, "sand")
+    b.rect(47, 66, 49, 70, base="path")                       # the gate's own way through
 
     import numpy as np
     zone._fp_ground = np.array([[zone.is_walkable(x, y) for x in range(W)] for y in range(H)])
@@ -208,6 +224,12 @@ def build_fourth_peg_baked():
     dress(zone, L)
     finish(zone, L)
     return zone, L
+
+
+def build_layout():
+    zone, L = build_fourth_peg_baked()
+    L.zone = zone
+    return L
 
 
 def generate_fourth_peg():
