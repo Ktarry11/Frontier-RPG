@@ -12,10 +12,17 @@ HARD CONTRACTS (world/portal_manager.py)
   portal   (2,30) -> Central Barrens (285,270);  arrival (2,28)
   boat     interaction tile at (64,30) (flavour; zone_manager has no link for it)
   NPC ids  referenced by data/quests/*.json; positions are written back by tools/sync_barrens_town_npcs.py
+
+THE RATCHET (redrawn 23 Dec 2026). What you'd tell a friend: the town's called Ratchet because it's built on one. There's a brass cog under it
+forty paces wide, with every tooth leaning the same way. The goblins say they've always known. Every so often, at night, it goes round one
+click, and everybody's front door faces a slightly different way in the morning. Gazlowe charges for the service.
 """
 import sys
 
+import math
+
 import numpy as np
+from tools.zone_shapes import Shapes, kit_zone
 from tools.tint_goblin_buildings import path_for as tint_path
 
 from tools import town_kit as K
@@ -131,6 +138,20 @@ def fields(gx, gy):
 
 def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
+
+
+# ---- the ratchet the town's named for (paint, with the edge of it standing a hand higher than the dirt)
+S = Shapes(W, H, 402)
+_CX, _CY, _N = 23.5, 32.0, 16
+_at = lambda r, a: (_CX + r * math.cos(math.radians(a)), _CY + r * math.sin(math.radians(a)))                 # noqa: E731
+_teeth = [p for k in range(_N) for p in (_at(17.6, k * 360 / _N), _at(21.4, k * 360 / _N + 3))]                 # every tooth leans the same way
+_wheel = S.poly(_teeth, 0.0)
+_holes = S.many([S.ell(*_at(11.2, 36 + k * 72), 3.5, 3.5, 0, 0.1, seed=2 + k) for k in range(5)])
+COG = _wheel - _holes
+AXLE = S.ell(_CX, _CY, 3.4, 3.4, 0, 0.1, seed=9)
+kit_zone(globals(), sunk=[(COG, -1.2), (AXLE, -1.0)],
+         ground=[("brass", ("sky/ground/sk_ancient_bronze.png", 0.80, 0.8), COG - AXLE, 5.0, 0.2, True), ("iron", ("sky/ground/ab_iron_plates.png", 1.0), AXLE, 6.0, 0.2, True),
+                 ("grease", ("mulgore/ground/mu_burial_earth.png", 0.60), _holes, 4.0, 0.3, True)])
 
 
 # ---- painter config ------------------------------------------------------------------------------------
