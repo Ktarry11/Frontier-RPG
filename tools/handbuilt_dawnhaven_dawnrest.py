@@ -25,9 +25,15 @@ HARD CONTRACTS (world/portal_manager.py)
   portals  (45,73) <-> Amberleaf Glade (75,4): arrive (45,69) coming up, (75,7) going back down
            (45,2) <-> Duskfall Woods (80,136): arrive (45,6) coming back, (80,133) going on into the woods
   NPC ids  dh_* and dr_*: written by tools/build_dawnhaven_people.py from NPC_POSITIONS
+
+THE SHADOW (redrawn 23 Dec 2026). What you'd tell a friend: there's a tree's shadow lying across the village, trunk and branches and all, and there isn't a tree. It turns with the sun like any
+other. In the hot weather people take their chairs out and sit in it.
 """
+import math
+
 import numpy as np
 
+from tools.zone_shapes import Shapes, dress_module
 from tools import ashenvale_engine as E
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -69,6 +75,13 @@ LUSH = 0.9
 GRADE = (1.24, 1.10)
 PAVED_PATCHES = [(34, 35, 8, 5), (66, 34, 6, 4)]
 GAPS = [("ell", 45, 6, 6, 4), ("ell", 45, 70, 6, 4), ("ell", 34, 36, 9, 6)]
+
+S = Shapes(W, H, 626)
+_b = lambda pts, w, i: S.stroke(pts, w, 0.25, seed=1 + i % 6)                                         # noqa: E731
+SHADOW = S.many([_b(p, w, i) for i, (p, w) in enumerate([([(49, 80), (46, 66), (45, 52)], [9, 6.5, 5.5]), ([(45, 54), (36, 42), (24, 32), (12, 27)], [5, 4, 2.6, 0.8]), ([(33, 39), (30, 26), (24, 13)], [3.2, 2.2, 0.7]), ([(24, 32), (15, 18)], [2.2, 0.6]),
+    ([(45, 53), (47, 36), (44, 20), (47, 4)], [5, 4, 2.6, 0.8]), ([(46.5, 34), (56, 20), (59, 7)], [3.2, 2.2, 0.7]), ([(44.5, 22), (36, 9)], [2, 0.6]), ([(45, 55), (58, 43), (70, 34), (81, 20)], [5, 4, 2.8, 0.8]), ([(61, 41), (74, 44), (84, 40)], [3, 2, 0.7]),
+    ([(68, 35.5), (70, 23), (68, 13)], [2.4, 1.6, 0.6]), ([(47, 62), (60, 57), (74, 58)], [2.8, 1.8, 0.6]), ([(45.5, 60), (32, 55), (18, 54)], [2.8, 1.8, 0.6])])])
+
 
 SPEC = E.Spec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea,
               woods=WOODS, belts=BELTS, clearings=CLEARINGS, rim={"east": 6, "west": 6}, gaps=GAPS,
@@ -133,6 +146,10 @@ TREES = {
 SCREEN_LIGHT = {"layer": "light_dusk", "strength": 0.30, "breathe": 0.2}
 SCREEN_PARTICLES = {"sprites": ["p_leaf_maple", "p_leaf_dry", "p_leaf_elven"], "count": 10,
                     "size": 0.55, "fall": 30, "wind": -12, "sway": 22, "spin": 70}
+
+
+SPEC.rock = SPEC.chasm = None
+dress_module(globals(), SPEC, sunk=[], ground=[("shade", ("azshara/ground/az_leaf_floor.png", 0.36, 0.7, (0.86, 0.9, 1.15)), SHADOW, 4.6, 0.5, True)])
 
 
 def build_layout():
