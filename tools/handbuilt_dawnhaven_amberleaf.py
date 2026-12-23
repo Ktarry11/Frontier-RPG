@@ -7,6 +7,12 @@ boat to take you to Durotar from their main city", "the zones should be autumn s
 and "A story of survival, rebirth, and progress". The island was a high elf outpost long before the change; the
 Sunreach Conclave has taken it back, and it takes in whoever wakes up on its shore.
 
+THE LEAF (redrawn 23 Dec 2026). The outpost called it Amberleaf because of the colour. Then a hippogryph rider went up. The
+whole south of the island's a leaf, with the stalk up at the Duskfall road and eleven points to it, and there are veins: seams
+of amber in the ground as wide as a cart, one down the middle and one out to every point, that shine a bit at sundown.
+Some of the people who wash up here burst out laughing when they see the map, and then they get upset. They won't
+say why. They're all from the same place.
+
     The Waking Shore .... the south beach (75,112): where the sea gives up the people the change brings
     Amberwatch .......... the hub (75,88): the Conclave's camp in the outpost's ruined outer gatehouse
     Leafwhisper Grove ... the west (34,78): old gold woods, lynxes and boars and stags
@@ -25,9 +31,11 @@ HARD CONTRACTS (world/portal_manager.py)
   portals  Dawnrest (75,4) <-> its south gate (45,73) (Duskfall Woods is through Dawnrest, on the same road); Brinecoil Grotto (126,94) <-> its way out;
            the Quiet Vault (34,20) <-> its way out
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools.handbuilt_central_barrens import _gauss
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -83,7 +91,7 @@ def sea(gx, gy):
     """The sea round three sides; the north runs on into Duskfall Woods. Extent > 0 is sea."""
     gx = np.asarray(gx, float)
     gy = np.asarray(gy, float)
-    return np.maximum.reduce([gy - coast_south(gx), gx - coast_east(gy), coast_west(gy) - gx])
+    return -LEAF(gx, gy)
 
 
 # ---- woods (impassable gold and red forest): (cx, cy, rx, ry, rot, phase)
@@ -115,7 +123,7 @@ GAPS = [
 ]
 
 
-class _Spec(E.Spec):
+class _Spec(ZoneSpec):
     """No woods on the beach or in the sea."""
 
     def woods_raw(self, gx, gy):
@@ -124,9 +132,27 @@ class _Spec(E.Spec):
         return np.minimum(out, -(np.asarray(sh) + 3.0))
 
 
+S = Shapes(W, H, 123)
+LEAF = S.poly([(66, -20), (84, -20), (82, 13), (97, 15), (112, 7), (121, 14), (137, 12), (130, 28), (137, 38), (116, 42), (141, 47), (148, 58), (140, 65), (146, 78), (135, 83), (143, 94), (137, 109), (123, 107), (112, 105), (104, 111), (95, 102), (91, 108),
+               (93, 122), (84, 120), (75, 129), (66, 120), (57, 122), (60, 110), (54, 103), (46, 111), (38, 105), (27, 111), (13, 106), (17, 94), (7, 88), (13, 78), (3, 69), (11, 60), (8, 49), (33, 45), (14, 36), (20, 28), (11, 13), (26, 13), (38, 5), (54, 14), (68, 12)], 0.7, seed=1)
+_BASE = (75, 20)
+_TIPS = [(75, 124), (134, 101), (141, 58), (128, 18), (26, 103), (10, 69), (20, 18)]
+VEINS = S.many([S.stroke([_BASE, ((_BASE[0] + x) / 2 + 0, (_BASE[1] + y) / 2), (x, y)], [2.6, 1.8, 0.6], 0.35, seed=2 + i) for i, (x, y) in enumerate(_TIPS)])
+_SIDE = []
+for _i, (_tx, _ty) in enumerate(_TIPS):
+    for _k in (0.34, 0.50, 0.66, 0.80):
+        _px, _py = _BASE[0] + (_tx - _BASE[0]) * _k, _BASE[1] + (_ty - _BASE[1]) * _k
+        _a = math.atan2(_ty - _BASE[1], _tx - _BASE[0])
+        for _sd in (-1, 1):
+            _ln = 15 * (1.05 - _k)
+            _SIDE.append(S.stroke([(_px, _py), (_px + _ln * math.cos(_a + _sd * 0.72), _py + _ln * math.sin(_a + _sd * 0.72))], [1.1, 0.4], 0.25, smooth=False, seed=3 + _i))
+SMALL = S.many(_SIDE)
+
 SPEC = _Spec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea,
              woods=WOODS, belts=BELTS, clearings=CLEARINGS, rim={"north": 6}, gaps=GAPS,
-             thicket=(0.80, 10.0, 0.4))
+             thicket=(0.80, 10.0, 0.4), clear=VEINS.grow(1.4))
+dress_module(globals(), SPEC, sunk=[(VEINS, -0.5)],
+             ground=[("vein", ("feralas/ground/fe_resin_crust.png", 1.12), VEINS + SMALL, 3.4, 0.4), ("fall", ("azshara/ground/az_leaf_gold.png", 1.06), VEINS.grow(3.2), 1.0, 2.6)], glows=[(VEINS, (255, 190, 70), 2.2, 0.22)])
 
 #: the people (tools/build_dawnhaven_people.py writes them from here)
 NPC_POSITIONS = {
@@ -208,6 +234,7 @@ def build_layout():
     for lm in L.z.landmarks:
         ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
         L.free_mask[max(0, ay):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
+    thin(L, VEINS.grow(1.0))
     E.scatter_trees(L, TREES, seed=6101, spacing=7.0, grove_keep=0.80)
     sprinkle(L)
     E.seal_unreachable(L, START)
