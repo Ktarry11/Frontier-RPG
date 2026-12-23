@@ -120,7 +120,9 @@ def bake(key, mat_dir, preview=None, sc=10):
     P = Painter(M.W, M.H, mat_dir, seed=53)
     scores = build_scores(P, M)
     out = ROOT / M.BAKED_DIR
-    written = P.bake(MATERIALS, scores, out, chunk_tiles=20, post=post)
+    from tools.zone_shapes import hook_baker
+    mats, finish = hook_baker(M, P, scores, MATERIALS, mat_dir, post)
+    written = P.bake(mats, scores, out, chunk_tiles=20, post=finish)
     # A town can grade its own ground after painting (Eclipsed Taurajo: Camp T's ground under the eclipse).
     if hasattr(M, "grade"):
         for fn, *_ in written:

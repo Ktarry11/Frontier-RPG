@@ -92,7 +92,9 @@ def bake(key, mat_dir, preview=None, sc=8):
     P.lift = getattr(M, "LIFT", None)
     scores = build_scores(P, M)
     out = ROOT / M.BAKED_DIR
-    written = P.bake(MATS, scores, out, chunk_tiles=20, post=AV.post)
+    from tools.zone_shapes import hook_baker
+    mats, finish = hook_baker(M, P, scores, MATS, mat_dir, AV.post)
+    written = P.bake(mats, scores, out, chunk_tiles=20, post=finish)
     print(f"{key}: baked {len(written)} chunks -> {out}")
     if preview:
         full = Image.new("RGB", (M.W * TILE_PX, M.H * TILE_PX))

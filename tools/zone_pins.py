@@ -115,7 +115,7 @@ def lost(name, z, links):
     return P, bad
 
 
-def rehome(module, seed=0):
+def rehome(module, seed=0, also_open=()):
     """The zone's same secrets (same ids, same rewards), cut into its new land. Counts only, never where. Nothing's put near a pin, in a
     chasm or out past the edge of the land; which of the good places each one gets is a roll of the dice, so there's no habit to learn."""
     import importlib
@@ -132,6 +132,11 @@ def rehome(module, seed=0):
     rest = [s for s in doc["secrets"] if s["zone"] != name]
     hold = {(x, y) for k, x, y, _r, _w in pins(name) if k != "way out" or not any(
         s.get("door") and (s["door"]["x"], s["door"]["y"]) == (x, y) for s in mine)}
+    # the game opens the ground round everybody (world/zone_manager.py), so a hidden path beside somebody would show
+    opened, slugs = set(also_open), {slug(name), re.sub(r"^the_", "", slug(name)), name}
+    for r in _load("data/npcs/ambient_npcs.json")["npcs"] + list(vendors.values()):
+        if r.get("zone") in slugs and r.get("x") is not None:
+            opened |= {(r["x"] + dx, r["y"] + dy) for dx in range(-1, 2) for dy in range(-1, 2)}
     spec = getattr(M, "SPEC", None)
     if spec is None:
         print(f"{name}: only its paint changed, so its secrets are where they were")
@@ -145,6 +150,7 @@ def rehome(module, seed=0):
         taken = P3.taken_tiles(rest + done, name) | hold
         cs = P3.glades(tm, taken) or P3.nooks(tm, taken)
         assert cs, (name, "nowhere to put", s["id"])
+        cs = [c for c in cs if not opened & {tuple(p) for p in c["passage"]}] or cs
         c = rnd.choice(cs)
         sx, sy = c["spot"]
         s.update(kind=c["kind"], passage=c["passage"], area=c["area"], mask=c.get("mask"), ground=c.get("ground"))

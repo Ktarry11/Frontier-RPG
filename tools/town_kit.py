@@ -20,12 +20,30 @@ from world.tilemap import Tilemap
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 
+def one_tile(blocks, dist, gx, gy):
+    """dist(gx, gy) for the middle of one tile, from a 16 by 16 block of them worked out together the first time (a tree query for 256
+    points costs about what one for a single point does). None when it isn't the middle of a tile."""
+    x, y = float(np.ravel(gx)[0]), float(np.ravel(gy)[0])
+    i, j = int(np.floor(x)), int(np.floor(y))
+    if x != i + 0.5 or y != j + 0.5:
+        return None
+    key = (i >> 4, j >> 4)
+    if key not in blocks:
+        bx, by = np.meshgrid(np.arange(key[0] * 16, key[0] * 16 + 16) + 0.5, np.arange(key[1] * 16, key[1] * 16 + 16) + 0.5)
+        blocks[key] = np.asarray(dist(bx, by), float)
+    return np.full(np.shape(gx), blocks[key][j & 15, i & 15])
+
+
 class RoadSet:
     def __init__(self, roads):
         self.roads = roads
         self._trees = {}
 
     def dist(self, gx, gy):
+        if np.size(gx) == 1:
+            v = one_tile(self.__dict__.setdefault("_blocks", {}), self.dist, gx, gy)
+            if v is not None:
+                return v
         from tools.terrain_painter import Painter
         q = np.stack([np.ravel(gx), np.ravel(gy)], 1)
         best = None

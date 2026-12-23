@@ -43,15 +43,14 @@ def _shape(b, spec):
 
 
 def _reach(zone, start):
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and 0 <= n[0] < zone.width and 0 <= n[1] < zone.height and zone.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    return seen
+    """Every tile you can walk to from start."""
+    import numpy as np
+    from scipy.ndimage import label
+    ok = np.array([[zone.is_walkable(x, y) for x in range(zone.width)] for y in range(zone.height)], bool)
+    ok[start[1]][start[0]] = True                    # you're standing on it, whatever it is
+    lab, _n = label(ok)
+    ys, xs = np.nonzero(lab == lab[start[1], start[0]])
+    return set(zip(xs.tolist(), ys.tolist()))
 
 
 def _seal(zone, start):
