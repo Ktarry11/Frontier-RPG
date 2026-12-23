@@ -5828,11 +5828,12 @@ class Ability:
                     for e in list(other._effects()):
                         if e.effect_id == self.ability_id and e.source_name == caster.name:
                             other._discard_effect(e)
-            # "raid" buffs (Fortitude, Mark of the Wild, ...) run on the
-            # 30-min real-time clock and survive between fights; "combat"
+            # "raid" buffs (Fortitude, Mark of the Wild, ...) last until you
+            # log out and survive between fights; "combat"
             # buffs (Icy Veins-style cooldowns) are turn-based via `duration`
             # and expire within the same fight. See buff_scope in __init__.
-            real_time = None if self.buff_scope == "combat" else _UNSET
+            from combat.status_effects import BUFF_DURATION_SECONDS
+            real_time = None if self.buff_scope == "combat" else BUFF_DURATION_SECONDS
             # absorb_pct_max_health / absorb: a buff ability can raise a real
             # damage-absorbing shield. The proc path has had this for a while
             # via apply_effect, but a cast buff had NO way to express a shield

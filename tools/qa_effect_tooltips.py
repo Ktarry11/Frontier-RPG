@@ -43,7 +43,7 @@ def main():
     from entities.character import Character
     from entities.party import Party
     from entities.monster import Monster
-    from combat.status_effects import StatusEffect, EffectType, DispelType, is_displayable_buff
+    from combat.status_effects import StatusEffect, EffectType, DispelType, is_displayable_buff, BUFF_DURATION_SECONDS
     from ui.screens.combat_screen import CombatScreen
     from ui.effect_tooltip import effect_lines, effect_icon_path
 
@@ -70,7 +70,7 @@ def main():
                                      source_name="Hero")),
         "buff": (player, StatusEffect("priest_power_word_fortitude", "Power Word: Fortitude",
                                       EffectType.BUFF, 0, stat_mods={"stamina": 20},
-                                      source_name="Hero")),
+                                      source_name="Hero", real_time_seconds=BUFF_DURATION_SECONDS)),
         "shield": (player, StatusEffect("priest_power_word_shield", "Power Word: Shield",
                                         EffectType.BUFF, 4, absorb=250, source_name="Hero",
                                         real_time_seconds=T)),
