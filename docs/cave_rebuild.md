@@ -119,6 +119,9 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | Uldaman: The Hall of Records | The shelves are full from one end of the hall to the other, and they've got the next one ready |
 | Hearthglen | There's a Scarlet banner outside every house in town but one, and that one's been burned down |
 | Hearthglen: Mardenholde Keep | The general's sleeping on a camp bed behind her own throne, because he's got her rooms |
+| The Spire's Root | There's a vault with all the old thrones in it, five of them, each one bigger than the last |
+| The Spire's Root: The Brace Halls | You look down the shaft in the middle of the floor and there's sky |
+| The Spire's Root: The Anchor Heart | You walk out over nothing on a bridge, and the thing at the far end's what's holding the city up |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and
