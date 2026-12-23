@@ -1,37 +1,32 @@
 """
 Hand-built Desolace North (200x170), levels 30-33: THE BURNING ROAD (claude/desolace_brief.md).
+Redrawn 23 Dec 2026 (docs/zone_rebuild.md).
 
-Kyle, 20 Dec 2026: Desolace is 30-40 over three maps, with Death Valley grafted into the grey waste, and "Let's see if
-you can make desolace not boring". Each map gets one identity. This one is war country: the road in from Stonetalon
-runs under Thunder Axe Fortress, where the Burning Blade's fel fires burn on the ridge, the Kolkar raid anything that
-moves on it, and the first gold wedge of Death Valley's badland cuts into the grey in the south-east.
+A FLEET MADE OF STONE. The wind comes down off Stonetalon in one direction and never lets up, and it's carved every rock in the waste into the
+same long low shape, blunt end first, so from any height it's a harbour full of ships all at anchor in a tide. In the south-east, where
+Death Valley's gold rock came through, it's started on that too. The road to the fortress goes between the hulls, and there's always
+somebody waiting behind one.
 
     The Stonetalon Road .. east edge (197,120): in from Stonetalon West's closed road, which opens here
     Ghost Walker Post .... (154,108): the tauren's quest camp on the road (quest givers only, no inn or flight)
-    The Burning Road ..... the road west and then south through the middle, past the fortress's ridge
-    Thunder Axe Ridge .... the north: the fortress on its ridge, its gate (100,22) the dungeon's door
+    The Burning Road ..... the road west and then south through the middle, past the fortress's cliff
+    Thunder Axe Ridge .... the north: a cliff right across the map with the fortress on the point of it (100,22)
     The Ashen Approach ... under the ridge (100-136, 44-76): the Burning Blade's camps, fel fires and summoning stones
     Kolkar Village ....... the north-west (44,46): the Kolkar's camp on the last spring, their den (36,30) behind it
     Ethel Rethor ......... the west coast (34,116): Highborne ruins, ley hunters nosing through them
-    The Golden Breaks .... the south-east (156,140): the graft's first gold badland, banded rock and narrow breaks
+    The Golden Breaks .... the south-east (156,140): the graft's gold rock, carved the same way as the grey
     The road south ....... south edge (94,168): on to Desolace Middle and Shadowprey
 
-ART: Kyle's DS1 ground and DS2 props (claude/desolace_art_prompts.md, 20 Dec 2026) paint the waste and the graft, and
-everything else is reused (Kyle, 20 Dec 2026: "use existing for what we can before going for new art too..always keep
-that in mind"): the Burning Blade Coven's camp kit, Mojache's hide tents for the Kolkar, the ruined gate and towers on the
-ridge, Deadwind's dead trees and Aspen's grey boulders. The Barrens' props carry baked orange ground, so none here. ds() falls back to a stand-in if a DS2 prop is ever missing.
-
-HARD CONTRACTS (world/portal_manager.py)
-  (197, 120) <-> Stonetalon West       its west road (4,150)
-  (94, 168)  <-> Desolace Middle       (later, when the middle's built)
-  (100, 22)  <-> Thunder Axe Fortress  (later, the dungeon)
-  (36, 30)   <-> Hoofrock Hollow       (later, the Kolkar den)
+ART: Kyle's DS1 ground and DS2 props (claude/desolace_art_prompts.md, 20 Dec 2026), and everything else reused.
+HARD CONTRACTS (world/portal_manager.py): (197,120) Stonetalon West, (94,168) Desolace Middle, (100,22) Thunder Axe Fortress, (36,30) Hoofrock
+Hollow. The spots roads, quests, people and doors are pinned to haven't moved (tools/zone_pins.py).
 """
 import os
 
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 from tools.handbuilt_central_barrens import _gauss
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -69,7 +64,6 @@ def sea(gx, gy):
     return coast_x(gy) - gx
 
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # THE BURNING ROAD: in from Stonetalon, west under the ridge, then south to the middle
     "burning":  ([(198, 120), (184, 118), (168, 112), (154, 108), (138, 102), (122, 100), (108, 104), (98, 114),
@@ -83,76 +77,51 @@ ROADS = {
     # a track off the road into the Golden Breaks
     "breaks":   ([(154, 108), (154, 122), (152, 134)], 2.2),
 }
-
-RIVERS = []          # no running water in the waste
-FORDS = []
+RIVERS, FORDS, WOODS, BELTS = [], [], [], []
 #: the last springs: the Kolkar's, and a seep below the tauren camp (cx, cy, rx, ry, rot, phase)
 LAKES = {"spring": [(52, 44, 5, 3, 0.4, 0.6), (162, 96, 3, 2, 0, 1.3)]}
 DEEP_SHRINK = {"spring": 2.6}
+S = Shapes(W, H, seed=30)
+WIND = 24                                                 # degrees: the way it blows
+OPEN = [(154, 108, 15, 11), (44, 46, 17, 12), (36, 116, 14, 11), (112, 60, 17, 13), (134, 72, 9, 7), (100, 34, 14, 9), (84, 146, 13, 10), (8, 80, 12, 200),
+        (192, 120, 12, 9), (94, 164, 9, 7)]
 
-#: grey rock: the fortress's ridge along the north, stacks out in the waste, the Golden Breaks' banded block
-MESAS = [
-    (100, 12, 18, 8, 0),                                                # the fortress stands on this
-    (66, 20, 12, 7, 0), (140, 18, 14, 8, 0), (176, 26, 10, 9, 0),       # the rest of the ridge
-    (72, 140, 6, 5, 0), (124, 128, 6, 5, 0), (120, 82, 5, 4, 0),         # stacks out in the waste
-    (186, 70, 7, 12, 0), (60, 160, 10, 5, 0), (118, 158, 8, 6, 0), (164, 66, 6, 5, 0),
-    (40, 150, 7, 5, 0), (82, 60, 5, 4, 0),
-]
-RIDGES = [
-    ([(40, 22), (56, 28), (66, 30)], 2.8),          # the ridge's west arm, round behind the Kolkar
-    ([(150, 28), (164, 36), (176, 40)], 2.8),        # and its east arm
-    ([(58, 98), (66, 112), (62, 126), (70, 136)], 2.6),   # the Broken Spine: a split ridge between the roads
-    ([(176, 140), (188, 150)], 2.2),
-]
-#: the Golden Breaks: a block of banded badland with two narrow breaks through it
-BREAKS = [(164, 142, 20, 14, 0)]
 
-WOODS = []           # no forest: the ridge, the stacks and the breaks are the walls
-BELTS = []
+def _clear(x, y, ln):
+    """Nobody parks a ship in a camp, or across the road."""
+    if any(((x - cx) / (rx + ln * 0.4)) ** 2 + ((y - cy) / (ry + ln * 0.22)) ** 2 < 1 for cx, cy, rx, ry in OPEN):
+        return True
+    return E.Spec("r", W, H, ROADS).road_dist(np.array([[x]]), np.array([[y]]))[0, 0] > -(3.0 + ln * 0.24) or sea(np.array([x]), np.array([y]))[0] > -(4 + ln * 0.4)
 
+
+GREY = S.boats(16, 40, 200, 172, 19, WIND, seed=2, clear=lambda x, y, ln: _clear(x, y, ln) or (x > 134 and y > 121)) + S.boats(
+    20, 44, 196, 168, 27, WIND, seed=8, size=(5, 9), clear=lambda x, y, ln: _clear(x, y, ln) or (x > 134 and y > 121), thick=0.30)
+GOLD = S.boats(138, 126, 200, 172, 14, WIND, seed=5, size=(11, 20), clear=_clear, thick=0.32)
+#: the cliff the fortress stands on, and the hills that shut the map in
+RIDGE = S.poly([(30, -20), (220, -20), (220, 40), (200, 46), (184, 38), (166, 44), (148, 34), (132, 38), (118, 30), (108, 30), (92, 30), (80, 38), (62, 30), (48, 20), (30, 14)],
+               rough=2.6, seed=6) - S.poly([(88, 40), (92, 20), (108, 20), (114, 40)], 0.8, seed=7) - S.ell(36, 30, 8, 8, 0, 1, seed=9)
+RIM = S.poly([(192, 30), (220, 30), (220, 112), (195, 111), (190, 92), (196, 70), (189, 52)], 2, seed=10) + S.poly(
+    [(195, 129), (220, 128), (220, 200), (102, 200), (102, 165), (130, 164), (160, 168), (186, 164), (194, 150)], 2, seed=11) + S.poly(
+    [(86, 200), (86, 165), (60, 164), (40, 168), (24, 163), (14, 200)], 2, seed=12)
 CLEARINGS = [(154, 108, 10, 7), (44, 46, 11, 8), (36, 116, 10, 8), (112, 58, 12, 10), (100, 30, 8, 5)]
-#: the Golden Breaks' banded ground showing through the grey
-BLUEBELL_PATCHES = [(162, 140, 26, 18), (138, 152, 10, 6)]
-#: bleached bone ground: the first kodo bones, strays that never reached the Graveyard
+BLUEBELL_PATCHES = [(164, 142, 28, 20)]
 CORRUPT_PATCHES = [(84, 146, 10, 7), (132, 120, 6, 4)]
-#: the Burning Blade's fel-scorched ground on the Ashen Approach
 BURNED_PATCHES = [(112, 58, 13, 9), (132, 72, 7, 5), (92, 64, 6, 4)]
-#: Ethel Rethor's Highborne paving, and the fortress's forecourt
 PAVED_PATCHES = [(36, 116, 8, 6), (100, 30, 6, 3)]
 LUSH = 0.0
-
-GAPS = [
-    ("ell", 197, 120, 7, 6), ("ell", 94, 167, 6, 5), ("ell", 100, 24, 5, 5), ("ell", 36, 32, 5, 4),
-    ("ell", 154, 108, 10, 7), ("ell", 44, 46, 10, 8), ("ell", 36, 116, 9, 7), ("ell", 112, 58, 10, 8),
-    # the breaks' mouths, so each break opens onto the waste
-    ("ell", 84, 146, 8, 6),
-    ("ell", 146, 136, 4, 3), ("ell", 182, 136, 4, 3), ("ell", 146, 148, 4, 3), ("ell", 182, 148, 4, 3),
-]
+GAPS = [("ell", 197, 120, 7, 6), ("ell", 94, 167, 6, 5), ("ell", 100, 24, 6, 6), ("ell", 36, 32, 5, 4), ("ell", 84, 146, 8, 6)]
+SPEC = ZoneSpec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, clearings=CLEARINGS, gaps=GAPS, rock=GREY + GOLD + RIDGE + RIM, road_corridor=1.4)
+#: the lee of every rock: a tail of pale sand, pointing the same way the rock does
+_dx, _dy = np.cos(np.radians(WIND)), np.sin(np.radians(WIND))
 
 
-def _breaks_rock(gx, gy):
-    """The Golden Breaks: a block of banded rock with two winding breaks cut through it, each about four wide."""
-    gx = np.asarray(gx, float)
-    gy = np.asarray(gy, float)
-    block = np.full(np.shape(gx), -99.0)
-    for (cx, cy, rx, ry, _r) in BREAKS:
-        d = np.sqrt(((gx - cx) / rx) ** 2 + ((gy - cy) / ry) ** 2)
-        block = np.maximum(block, (1 - d) * min(rx, ry) + 0.8 * np.sin(gx * 0.29) * np.cos(gy * 0.31))
-    cut = np.full(np.shape(gx), -99.0)
-    for (y0, amp, ph) in ((136, 2.6, 0.3), (148, 2.6, 2.1)):
-        line = y0 + amp * np.sin(gx * 0.18 + ph)
-        cut = np.maximum(cut, 1.7 - np.abs(gy - line))
-    return np.minimum(block, -cut)
-
-
-class _Spec(E.Spec):
-    def cliff_raw(self, gx, gy):
-        return np.maximum(super().cliff_raw(gx, gy), _breaks_rock(gx, gy))
-
-
-SPEC = _Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea,
-             mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-             rim={}, rock_rim={"north": 6, "east": 5, "south": 4}, gaps=GAPS, fords=FORDS, thicket=None)
+def _tails(shape):
+    from scipy import ndimage as ndi
+    from tools.zone_shapes import R, Shape
+    m, out = shape.solid(), shape.solid().copy()
+    for k in range(1, 9):
+        out |= ndi.shift(ndi.binary_erosion(m, iterations=int(k * 0.55) or 1).astype(np.uint8), (_dy * k * 1.5 * R, _dx * k * 1.5 * R), order=0) > 0
+    return Shape(S, out)
 
 
 def plaza_field(P, wp):
@@ -232,7 +201,12 @@ def extra_scores(P, S):
     }
 
 
-#: the people out on this map (tools/build_desolace_people.py): the tauren's quest camp on the road
+
+
+dress_module(globals(), SPEC, rock_h=2.6,
+             ground=[("tail", ("desolace/ground/ds_ash_pale.png", 1.14), _tails(GREY) - GREY, 1.7, 1.6), ("gtail", ("desolace/ground/ds_joshua_flats.png", 1.05), _tails(GOLD) - GOLD, 1.7, 1.6)],
+             floor=[("goldrock", "desolace/ground/ds_badland_gold.png", GOLD.grow(-0.2))])
+
 NPC_POSITIONS = {
     "dn_ghostwalker_elder": (150, 104),      # the camp's elder, who keeps the road for Sun Rock
     "dn_ghostwalker_scout": (160, 104),      # a scout who's watched the fortress since the fires came back
@@ -382,13 +356,13 @@ def dress(L):
     put(ds("ds_jars_baskets", ("sn_plank_stack", SN)), 140, 108, 3, solid="core", nudge=10)
     put(ds("ds_burial_marker", ("br_tauren_totem", BR)), 166, 106, 5, solid="core", nudge=10)
     # ---- Thunder Axe Ridge: the fortress gate between ruined towers, the Burning Blade's banners and fires on it
-    B("di_ruined_tower", 90, 18, 9, solid="core", nudge=6)
-    B("di_ruined_tower", 110, 18, 9, solid="core", nudge=6)
+    B("di_ruined_tower", 86, 20, 9, solid="core", nudge=0, allow_overlap=True)
+    B("di_ruined_tower", 115, 20, 9, solid="core", nudge=0, allow_overlap=True)
     G("bbc_banner", 94, 28, 5, solid="core")
     G("bbc_banner", 106, 28, 5, solid="core")
     G("bbc_fel_brazier", 96, 34, 4, solid="core")
     G("bbc_fel_brazier", 104, 34, 4, solid="core")
-    B("be_ruined_tower", 140, 26, 8, solid="core", nudge=8)
+    B("be_ruined_tower", 140, 40, 8, solid="core", nudge=8)
     B("be_ruined_tower", 66, 26, 7, solid="core", nudge=8)
     # ---- the Ashen Approach: the Blade's camps under the ridge, a summoning circle, pylons and cages
     G("bbc_summon_circle", 112, 58, 5, solid=False)
