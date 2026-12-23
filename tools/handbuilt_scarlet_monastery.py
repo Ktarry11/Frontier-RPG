@@ -21,7 +21,12 @@ the Armory's training yard and the Cathedral's gardens. Every boss asks one thin
 tools/build_scarlet_monastery_content.py). FIVE ENCOUNTERS A WING (Kyle: "Lets aim for about 4-6 bosses per
 dungeon"), classic's own where it has them and new ones where it doesn't; trash is fixed, in packs of four or five.
 
-THE GRAVEYARD (100x84), 28-32: the halls, the torture room, the burial ground, the tomb.
+Rebuilt 22 Dec 2026 on tools/cave_kit.py, the four wings bigger and furnished; the same rooms in the same order, bosses, fights and
+loot. What you remember of each: the Graveyard's front row has an empty grave with its headstone already up. There's a pyre stacked ready
+in the middle of the Library. Every training dummy in the Armory's yard is wearing the Crusade's own tabard. And in the Cathedral there are two
+tombs either side of the altar, both empty and both already carved.
+
+THE GRAVEYARD (130x112), 28-32: the halls, the torture room, the burial ground, the tomb.
     door (south) -> the Penitents' Hall -> the Chamber of Atonement (west) -> the Forlorn Cloister (open air, north)
     -> Honor's Tomb (east)
         the Chamber of Atonement             1 Interrogator Maelis           burns and breaks: cleanse, heal through
@@ -30,7 +35,7 @@ THE GRAVEYARD (100x84), 28-32: the halls, the torture room, the burial ground, t
         behind the mausoleum (opt.)          4 the Fallen Champion           hits harder as it falls
         Honor's Tomb                         5 Bloodmage Thalnos             spells feed his ward: hit him with steel
 
-THE LIBRARY (110x96), 32-36: long halls that keep turning, the kennels, the gallery, the Athenaeum.
+THE LIBRARY (140x122), 32-36: long halls that keep turning, the kennels, the gallery, the Athenaeum.
     door -> the Scriptorium -> the west hall -> the north hall -> Huntsman's Cloister (open air) -> the Gallery of
     Treasures -> the Athenaeum
         the Hall of Judgement                1 Inquisitor Vellan Rook        marks a heretic: heal the mark
@@ -41,7 +46,7 @@ THE LIBRARY (110x96), 32-36: long halls that keep turning, the kennels, the gall
         the Gallery of Treasures             4 Curator Halbrecht             calls the gallery's monks: kill them first
         the Athenaeum                        5 Arcanist Doan                 detonates: get away from him at the brink
 
-THE ARMORY (110x90), 35-39: the yard, the two armouries, the hall the Crusade keeps for its champions.
+THE ARMORY (142x118), 35-39: the yard, the two armouries, the hall the Crusade keeps for its champions.
     door -> the Gate Hall -> the Training Grounds (open air) -> the Footman's Armory -> the Crusader's Armory -> the
     Hall of Champions
         the Training Grounds                 1 Sergeant Major Cole Brennan   a transplant drill instructor: his recruits
@@ -51,7 +56,7 @@ THE ARMORY (110x90), 35-39: the yard, the two armouries, the hall the Crusade ke
         the Armory Forge, north (opt.)       4 Smithmaster Corra Bellweather burns that spread, plate she tempers
         the Hall of Champions                5 Herod                         whirlwinds and enrages: the party moves
 
-THE CATHEDRAL (120x110), 38-42: the gardens first, then the chapel.
+THE CATHEDRAL (150x142), 38-42: the gardens first, then the chapel.
     door -> the Chapel Gardens (open air, a fountain at the centre) -> up the steps -> the Crusader's Chapel -> the
     Chancel
         the Chapel Gardens, by the fountain  1 Brother Garrick Thorne        the gardener: thorns and roots
@@ -63,8 +68,9 @@ THE CATHEDRAL (120x110), 38-42: the gardens first, then the chapel.
         the Chancel                          5 High Inquisitor Whitemane and Scarlet Commander Mograine, one fight:
                                                he holds the front and gets back up once; she mends herself. Three drops.
 """
-from world.tilemap import Tilemap
+from tools.cave_kit import CaveKit, poly, rect, room
 from tools.dungeon_builder import Builder
+from world.tilemap import Tilemap
 
 GROUNDS, GRAVEYARD, LIBRARY, ARMORY, CATHEDRAL = (
     "Scarlet Monastery Grounds", "Scarlet Monastery: Graveyard", "Scarlet Monastery: Library",
@@ -81,252 +87,113 @@ EK = "assets/tiles/eastern_kingdoms/props/"
 UF = "assets/tiles/undead_farmland/props/"
 PL = "assets/tiles/plaguelands/props/"
 BLD = "assets/buildings/"
-BLD_ = BLD                 # (dressing entries take a path without ".png")
 
 #: the door in from each wing's grounds side, and where it lands in the grounds
 GROUNDS_DOORS = {GRAVEYARD: (12, 34), LIBRARY: (14, 13), ARMORY: (32, 13), CATHEDRAL: (50, 13)}
 GROUNDS_GATE = (32, 50)
 
-# ============================================================================================ data per wing
-#: name -> dict(size, door, rooms {name: (x0, y0, x1, y1, chamfer)}, corridors [(points, width)],
-#:              cells [(x0, y0, x1, y1)], cell_links, pillars [(x, y)], bosses [(x, y, name, required)],
-#:              final, pack (2-for-1 members), dressing [(sprite, x, y, h, solid)], trash [[(x, y, name, lvl)]])
-WING = {
-    # THE GRAVEYARD: the halls, Vishas's old torture room, the open-air graveyard with its mausoleum, the tomb.
+PG, DC, TF, DG = "plaguelands/ground/", "durotar_caves/materials/", "tirisfal/materials/", "plaguelands/dungeon_ground/"
+_quiet = dict(edge=[], bits=[])
+_WALL = {"wall": (DG + "sm_wall", .46), "crypt_w": (DC + "tf_crypt_wall_dim55", 1.0)}
+
+
+def _p(level, x, y, *who):
+    """A pull: whoever's in it, in a loose knot round the spot"""
+    return (level, [(x + dx, y + dy, n) for n, (dx, dy) in zip(who, ((0, 0), (4, 1), (-4, 1), (1, -3), (-1, 3)))])
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+_BANNER, _CANDLE = "ek_scarlet_banner", "sm_candelabra"
+_graves = [(("gravestone_cluster", "ek_cross_crows", "dw_gravestone", "gravestone_cluster", "ek_grave_hand")[(x * 3 + y) % 5], x, y, 4, "core") for y in (18, 26, 42, 50) for x in (18, 25, 32, 39, 64, 71, 78, 85) if (x, y) != (64, 50)]
+
+#: NO REPEATING MOTIFS on a floor (Kyle on the first Cathedral: "having a repeating pattern like that looks weird"): plain stone, boards and one runner
+PLANS = {
     GRAVEYARD: dict(
-        size=(100, 84), door=(50, 81),
-        rooms={"The Penitents' Hall": (42, 62, 58, 80, 2), "The Chamber of Atonement": (6, 54, 30, 74, 2),
-               "The Forlorn Cloister": (10, 8, 74, 46, 4), "Honor's Tomb": (78, 6, 97, 40, 3)},
-        corridors=[([(50, 81), (50, 80)], 4), ([(44, 67), (30, 67)], 3), ([(18, 54), (18, 46)], 3),
-                   ([(74, 24), (78, 24)], 3)],
-        cells=[(34, 50, 40, 56), (84, 46, 92, 52), (2, 76, 10, 82)],
-        cell_links=[([(30, 58), (36, 53)], 2), ([(88, 40), (88, 46)], 2), ([(10, 74), (6, 77)], 2)],
-        pillars=[(82, 12), (92, 12), (82, 22), (92, 22), (82, 32), (92, 32)],
-        open_air=["The Forlorn Cloister"],
-        bosses=[(18, 64, "Interrogator Maelis", True), (24, 30, "Ironspine", False),
-                (64, 22, "Azshir the Sleepless", True), (42, 14, "The Fallen Champion", False),
-                (87, 10, "Bloodmage Thalnos", True)],
-        final="Bloodmage Thalnos", pack={},
-        dressing=[(DP + "rf_shackle_frame", 10, 58, 4, "core"), (DP + "rf_prison_cage", 27, 58, 4, "core"),
-                  (DP + "rf_sacrificial_altar", 18, 71, 3, "core"), (DP + "rf_tool_rack", 27, 72, 3, "core"),
-                  (EK + "ek_scarlet_banner", 44, 64, 4, False), (EK + "ek_scarlet_banner", 56, 64, 4, False),
-                  (DP + "candelabra", 45, 76, 3, False), (DP + "candelabra", 55, 76, 3, False),
-                  # the cloister: graves around the mausoleum, the Fallen Champion behind it
-                  (BLD_ + "crypt_chapel", 42, 31, 10, True),
-                  (UF + "gravestone_cluster", 18, 16, 3, False), (UF + "gravestone_cluster", 26, 24, 3, False),
-                  (UF + "gravestone_cluster", 16, 34, 3, False), (UF + "gravestone_cluster", 56, 14, 3, False),
-                  (UF + "gravestone_cluster", 58, 34, 3, False), (UF + "gravestone_cluster", 68, 40, 3, False),
-                  (EK + "ek_open_grave", 30, 40, 2, False), (EK + "ek_grave_hand", 50, 40, 2, False),
-                  (EK + "ek_dead_oak", 14, 42, 6, "core"), (EK + "ek_dead_oak", 70, 12, 6, "core"),
-                  (UF + "dead_tree_bare", 34, 12, 5, "core"), (EK + "ek_angel_statue", 52, 26, 5, "core"),
-                  # the tomb
-                  (DP + "sarcophagus", 81, 36, 3, "core"), (DP + "sarcophagus", 94, 36, 3, "core"),
-                  (DP + "twilight_altar", 87, 7, 3, "core"), (DP + "candelabra", 82, 8, 3, False),
-                  (DP + "candelabra", 93, 8, 3, False), (DP + "skull_pile", 80, 28, 2, False)],
-        trash=[[(48, 74, "Scarlet Torturer", 28), (52, 74, "Scarlet Scryer", 28), (50, 70, "Scarlet Torturer", 28)],
-               [(46, 65, "Scarlet Scryer", 28), (54, 65, "Scarlet Torturer", 28)],
-               [(26, 66, "Scarlet Torturer", 29), (26, 62, "Scarlet Scryer", 29)],
-               [(12, 64, "Scarlet Scryer", 29), (14, 68, "Scarlet Torturer", 29)],
-               [(20, 40, "Anguished Dead", 30), (24, 36, "Haunting Phantasm", 30)],
-               [(16, 22, "Unfettered Spirit", 30), (22, 18, "Anguished Dead", 30)],
-               [(58, 40, "Haunting Phantasm", 30), (64, 38, "Anguished Dead", 30)],
-               [(68, 30, "Unfettered Spirit", 31), (60, 30, "Haunting Phantasm", 31)],
-               [(84, 28, "Haunting Phantasm", 31), (90, 28, "Unfettered Spirit", 31), (87, 32, "Anguished Dead", 31)]],
-    ),
-    # THE LIBRARY: long halls that turn and turn, the kennels' cloister, the gallery, the Athenaeum.
+        seed=812, slug="graveyard", size=(130, 112), door=(64, 111), start=(64, 105),
+        desc="The crypts under the Scarlet Monastery's burial ground, where the Crusade questions its prisoners and its dead won't stay down.",
+        rooms={"The Penitents' Hall": room(rect(50, 78, 80, 109, 2), "flag", edge=[(_BANNER, 5), (_CANDLE, 3), ("sm_saint_statue", 5)]), "The Chamber of Atonement": room(rect(8, 72, 42, 100, 3), "crypt", "crypt_w", edge=[("rf_prison_cage", 4), ("rf_shackle_frame", 4), ("rf_tool_rack", 4), ("dg_wall_torch", 3)]),
+               "The Forlorn Cloister": room(rect(10, 8, 94, 60, 5), "grass", edge=[("sm_stone_column", 6), ("ek_cemetery_fence", 3), ("ek_dead_oak", 7), ("ek_cemetery_fence", 3)]), "_walk1": room(rect(12, 32, 92, 37), "gravel", **_quiet), "_walk2": room(rect(49, 30, 55, 58), "gravel", **_quiet), "_round": room(rect(41, 20, 63, 38, 4), "gravel", **_quiet),
+               "Honor's Tomb": room(rect(98, 8, 126, 62, 3), "marble", "crypt_w", edge=[("sm_sarcophagus", 4), ("sm_saint_statue", 5), ("sm_sarcophagus", 4), ("bbc_candelabra", 4)]), "_c1": room(rect(44, 64, 56, 72, 1), "crypt", "crypt_w", **_quiet), "_c2": room(rect(108, 70, 122, 80, 1), "marble", "crypt_w", **_quiet), "_c3": room(rect(2, 103, 16, 111, 1), "crypt", "crypt_w", **_quiet)},
+        links=[([(54, 90), (38, 90)], 8, "crypt"), ([(24, 74), (24, 56)], 8, "crypt"), ([(90, 34), (102, 34)], 8, "gravel"), ([(38, 76), (48, 68)], 5, "crypt"), ([(114, 58), (114, 74)], 6, "marble"), ([(12, 97), (9, 106)], 5, "crypt")],
+        floors={"flag": (DC + "pl_mossy_flag_sl", .86), "crypt": (DC + "pl_scourge_cracked_sl", .96), "grass": (TF + "tf_dead_grass", .84), "gravel": (TF + "tf_grave_gravel", .86), "marble": (TF + "tf_mausoleum_marble", .80)}, walls=_WALL, cfg=dict(ao=0.42, lip_col=(0.62, 0.58, 0.54), deep_dark=0.40, foam_col=(180, 170, 160)),
+        bosses=[(25, 88, "Interrogator Maelis"), (28, 34, "Ironspine"), (78, 34, "Azshir the Sleepless"), (52, 15, "The Fallen Champion"), (112, 18, "Bloodmage Thalnos")], final="Bloodmage Thalnos", chests=[(50, 68), (116, 76), (8, 107)],
+        dressing=_graves + [("dw_great_crypt", 52, 30, 13, "core"), ("ek_open_grave", 64, 50, 4, False), ("dw_gravestone", 64, 47, 4, "core"), ("ek_angel_statue", 42, 40, 6, "core"), ("ek_angel_statue", 62, 40, 6, "core"), ("ek_cemetery_gate", 52, 57, 6, False), ("sm_interrogation_chair", 25, 81, 5, "core"), ("rf_sacrificial_altar", 25, 97, 4, "core"), ("scholo_golem_table", 14, 88, 4, "core"), ("scholo_golem_table", 36, 97, 4, "core"),
+                            *_rows("sm_pew", 3, (58, 71), (88, 93, 98)), ("sm_altar", 65, 82, 4, "core"), *_rows("sm_stone_column", 7, (104, 120), (24, 34, 44, 54)), ("twilight_altar", 112, 12, 5, "core"), ("bbc_candelabra", 107, 13, 4, "core"), ("bbc_candelabra", 117, 13, 4, "core"), ("uc_coffin_stack", 101, 58, 4, "core")],
+        bits=[("den_rock_rubble", 1)],
+        packs=[_p(28, 64, 98, "Scarlet Torturer", "Scarlet Scryer", "Scarlet Torturer"), _p(28, 62, 85, "Scarlet Scryer", "Scarlet Torturer"), _p(29, 38, 90, "Scarlet Torturer", "Scarlet Scryer"), _p(29, 14, 94, "Scarlet Scryer", "Scarlet Torturer"), _p(30, 24, 52, "Anguished Dead", "Haunting Phantasm"),
+               _p(30, 22, 20, "Unfettered Spirit", "Anguished Dead"), _p(30, 74, 53, "Haunting Phantasm", "Anguished Dead"), _p(31, 76, 18, "Unfettered Spirit", "Haunting Phantasm"), _p(31, 112, 46, "Haunting Phantasm", "Unfettered Spirit", "Anguished Dead"), _p(31, 112, 32, "Unfettered Spirit", "Haunting Phantasm")]),
     LIBRARY: dict(
-        size=(110, 96), door=(55, 93),
-        rooms={"The Scriptorium": (48, 80, 62, 92, 2), "The Hall of Judgement": (6, 80, 24, 92, 2),
-               "Huntsman's Cloister": (4, 34, 34, 62, 3),
-               "The Closed Stacks": (26, 66, 44, 80, 2), "Gallery of Treasures": (38, 38, 100, 50, 2),
-               "The Athenaeum": (50, 4, 106, 30, 4)},
-        corridors=[([(55, 93), (55, 92)], 4), ([(48, 86), (16, 86)], 4), ([(16, 88), (16, 62)], 4),
-                   ([(18, 72), (26, 72)], 3), ([(34, 44), (38, 44)], 4), ([(92, 38), (92, 30)], 4)],
-        cells=[(46, 53, 54, 59), (78, 53, 86, 59), (60, 32, 68, 36)],
-        cell_links=[([(50, 50), (50, 53)], 2), ([(82, 50), (82, 53)], 2), ([(64, 30), (64, 32)], 2)],
-        pillars=[(10, 40), (27, 40), (10, 55), (27, 55), (60, 12), (60, 22), (96, 12), (96, 22)],
-        open_air=["Huntsman's Cloister"],
-        bosses=[(14, 86, "Inquisitor Vellan Rook", True), (19, 48, "Houndmaster Loksey", True),
-                (36, 73, "Archivist Dana Mercer", False), (80, 44, "Curator Halbrecht", True),
-                (78, 10, "Arcanist Doan", True)],
-        final="Arcanist Doan", pack={},
-        dressing=[(DP + "kennel_cage_worg", 8, 61, 3, "core"), (DP + "kennel_cage_empty", 30, 61, 3, "core"),
-                  (DP + "kennel_cage_empty", 8, 37, 3, "core"), (DP + "kennel_cage_worg", 30, 37, 3, "core"),
-                  (EK + "ek_thorn_bush", 14, 46, 2, False), (EK + "ek_thorn_bush", 24, 52, 2, False),
-                  (DP + "bbc_bookshelf", 30, 69, 4, "core"), (DP + "bbc_bookshelf", 36, 69, 4, "core"),
-                  (DP + "bbc_bookshelf", 42, 69, 4, "core"), (DP + "wizard_desk", 34, 78, 3, "core"),
-                  (EK + "ek_scarlet_banner", 44, 40, 4, False), (EK + "ek_scarlet_banner", 60, 40, 4, False),
-                  (EK + "ek_scarlet_banner", 76, 40, 4, False), (DP + "priestess_statue", 92, 48, 4, "core"),
-                  (DP + "bbc_candelabra", 52, 48, 3, False), (DP + "bbc_candelabra", 70, 48, 3, False),
-                  (DP + "bbc_bookshelf", 56, 7, 4, "core"), (DP + "bbc_bookshelf", 66, 7, 4, "core"),
-                  (DP + "bbc_bookshelf", 90, 7, 4, "core"), (DP + "bbc_bookshelf", 100, 7, 4, "core"),
-                  (DP + "bbc_bookshelf", 70, 27, 4, "core"), (DP + "bbc_bookshelf", 80, 27, 4, "core"),
-                  (DP + "bbc_altar", 78, 6, 3, "core"), (DP + "wizard_desk", 102, 26, 3, "core"),
-                  (DP + "banquet_table", 55, 86, 3, "core"), (DP + "bbc_throne", 15, 82, 3, "core"),
-                  (EK + "ek_scarlet_banner", 9, 83, 4, False), (EK + "ek_scarlet_banner", 21, 83, 4, False), (DP + "bbc_candelabra", 50, 82, 3, False),
-                  (DP + "bbc_candelabra", 60, 82, 3, False)],
-        trash=[[(52, 89, "Scarlet Adept", 32), (58, 89, "Scarlet Gallant", 32), (55, 84, "Scarlet Adept", 32)],
-               [(36, 86, "Scarlet Gallant", 33), (30, 86, "Scarlet Monk", 33)],
-               [(16, 76, "Scarlet Adept", 33), (16, 70, "Scarlet Gallant", 33)],
-               [(8, 48, "Scarlet Beastmaster", 33), (10, 44, "Scarlet Tracking Hound", 33),
-                (8, 52, "Scarlet Tracking Hound", 33)],
-               [(30, 46, "Scarlet Gallant", 34), (30, 52, "Scarlet Monk", 34)],
-               [(28, 77, "Scarlet Adept", 34), (42, 77, "Scarlet Monk", 34)],
-               [(46, 44, "Scarlet Monk", 34), (50, 46, "Scarlet Adept", 34), (46, 47, "Scarlet Gallant", 34)],
-               [(66, 44, "Scarlet Gallant", 35), (70, 46, "Scarlet Monk", 35), (66, 47, "Scarlet Adept", 35)],
-               [(88, 44, "Scarlet Beastmaster", 35), (92, 45, "Scarlet Tracking Hound", 35)],
-               [(92, 26, "Scarlet Adept", 35), (86, 24, "Scarlet Gallant", 35)],
-               [(70, 18, "Scarlet Monk", 35), (88, 16, "Scarlet Adept", 35)]],
-    ),
-    # THE ARMORY: the open training yard, the two armouries, the Hall of Champions.
+        seed=813, slug="library", size=(140, 122), door=(70, 121), start=(70, 115),
+        desc="The Crusade's archive: every book it has ever burned a copy of, and the kennels of the hounds it hunts heretics with.",
+        rooms={"The Scriptorium": room(rect(56, 98, 86, 119, 2), "parquet", edge=[("sm_bookshelf", 5), ("sm_lectern", 4), (_CANDLE, 3)]), "The Hall of Judgement": room(rect(6, 96, 34, 118, 2), "stone", edge=[(_BANNER, 5), ("sm_pew", 3), (_CANDLE, 3)]),
+               "Huntsman's Cloister": room(rect(5, 38, 45, 80, 3), "stone", edge=[("hg_kennel", 4), ("hg_kennel", 4), ("sm_stone_column", 6)]), "_lawn": room(rect(13, 46, 37, 71, 2), "grass", **_quiet), "The Closed Stacks": room(rect(52, 72, 82, 92, 2), "parquet", edge=[("sm_bookshelf", 5), ("sm_bookshelf", 5), ("cs_scroll_crate", 3)]),
+               "Gallery of Treasures": room(rect(52, 45, 135, 64, 2), "stone", edge=[("cs_specimen_case", 4), ("sm_glass_window", 5), ("gz_guardian_statue", 5), ("bs_globe_stand", 4)]), "_runner": room(rect(54, 52, 133, 57), "red", **_quiet),
+               "The Athenaeum": room(rect(56, 5, 135, 38, 5), "mosaic", edge=[("sm_bookshelf", 6), ("sm_bookshelf", 6), ("sm_glass_window", 6)]), "_pyre": room(poly((88, 14), (104, 14), (110, 20), (110, 26), (104, 32), (88, 32), (82, 26), (82, 20)), "stone", **_quiet),
+               "_c1": room(rect(92, 72, 104, 82, 1), "parquet", **_quiet), "_c2": room(rect(116, 72, 128, 82, 1), "stone", **_quiet), "_c3": room(rect(38, 16, 50, 27, 1), "parquet", **_quiet)},
+        links=[([(60, 108), (30, 108)], 9, "stone"), ([(20, 100), (20, 76)], 9, "stone"), ([(20, 88), (56, 86)], 7, "stone"), ([(42, 54), (56, 54)], 9, "stone"), ([(122, 48), (122, 34)], 9, "red"), ([(98, 60), (98, 76)], 6, "parquet"), ([(122, 60), (122, 76)], 6, "stone"), ([(58, 22), (44, 22)], 6, "parquet")],
+        floors={"stone": (DC + "pl_lightshope_stone_sl", .74), "parquet": (DG + "sm_parquet", .92), "grass": (TF + "tf_dead_grass", .86), "red": ("frontier_town/interiors/floor_carpet_red", .66), "mosaic": (DC + "pl_keep_floor_sl", .92)}, walls=_WALL, cfg=dict(ao=0.38, lip_col=(0.66, 0.58, 0.50), deep_dark=0.40, foam_col=(180, 170, 160)),
+        bosses=[(18, 106, "Inquisitor Vellan Rook"), (25, 58, "Houndmaster Loksey"), (66, 81, "Archivist Dana Mercer"), (106, 54, "Curator Halbrecht"), (96, 28, "Arcanist Doan")], final="Arcanist Doan", chests=[(98, 78), (122, 78), (43, 21)],
+        dressing=[("dw_pyre_unlit", 96, 21, 7, "core"), *[("cs_scroll_crate", x, y, 3, "core") for x, y in ((87, 19), (105, 19), (86, 27), (106, 27))], *_rows("sm_bookshelf", 6, (66, 74), (17, 28)), *_rows("sm_bookshelf", 6, (118, 126), (17, 28)), ("hg_organ", 96, 9, 7, "core"), ("sm_lectern", 96, 34, 4, "core"), *[("sm_candelabra", x, y, 4, "core") for x, y in ((84, 14), (108, 14), (84, 35), (108, 35))],
+                  *_rows("sm_bookshelf", 5, (60, 67, 74), (77, 87)), ("scholo_desk", 78, 82, 4, "core"), *_rows("dm_reading_desk", 4, (63, 78), (105, 111)), ("hg_throne", 18, 100, 6, "core"), (_BANNER, 13, 100, 6, "core"), (_BANNER, 23, 100, 6, "core"), ("ek_pillory", 11, 112, 4, "core"), ("ek_dead_oak", 16, 49, 6, "core"), ("ek_thorn_bush", 34, 50, 3, "core"), ("ek_thorn_bush", 16, 68, 3, "core"), ("ek_farm_well", 34, 67, 4, "core"),
+                  ("hg_reliquary", 70, 50, 5, "core"), ("sm_saint_statue", 86, 50, 6, "core"), ("hg_reliquary", 118, 50, 5, "core"), ("dm_harp", 78, 61, 4, "core"), ("dm_orrery", 92, 61, 4, "core"), ("bs_treasure_open", 110, 61, 3, "core")],
+        bits=[],
+        packs=[_p(32, 70, 108, "Scarlet Adept", "Scarlet Gallant", "Scarlet Adept"), _p(33, 46, 108, "Scarlet Gallant", "Scarlet Monk"), _p(33, 20, 90, "Scarlet Adept", "Scarlet Gallant"), _p(33, 14, 60, "Scarlet Beastmaster", "Scarlet Tracking Hound", "Scarlet Tracking Hound"), _p(34, 37, 46, "Scarlet Gallant", "Scarlet Monk"),
+               _p(34, 57, 89, "Scarlet Adept", "Scarlet Monk"), _p(34, 60, 55, "Scarlet Monk", "Scarlet Adept", "Scarlet Gallant"), _p(35, 84, 55, "Scarlet Gallant", "Scarlet Monk", "Scarlet Adept"), _p(35, 127, 55, "Scarlet Beastmaster", "Scarlet Tracking Hound"), _p(35, 122, 33, "Scarlet Adept", "Scarlet Gallant"), _p(35, 78, 23, "Scarlet Monk", "Scarlet Adept")]),
     ARMORY: dict(
-        size=(110, 90), door=(55, 87),
-        rooms={"The Gate Hall": (50, 76, 60, 88, 2), "Training Grounds": (20, 50, 90, 76, 4),
-               "Footman's Armory": (4, 20, 34, 46, 2), "Crusader's Armory": (40, 18, 70, 40, 2),
-               "The Armory Forge": (44, 4, 66, 14, 2),
-               "Hall of Champions": (74, 4, 106, 44, 3)},
-        corridors=[([(55, 87), (55, 86)], 4), ([(26, 52), (20, 44)], 4), ([(34, 30), (40, 30)], 4),
-                   ([(70, 30), (74, 30)], 4), ([(55, 18), (55, 14)], 3)],
-        cells=[(96, 52, 106, 60), (4, 52, 12, 60), (40, 43, 48, 48)],
-        cell_links=[([(90, 60), (96, 56)], 2), ([(20, 58), (12, 56)], 2), ([(44, 40), (44, 43)], 2)],
-        pillars=[(79, 12), (99, 12), (79, 22), (99, 22), (79, 32), (99, 32)],
-        open_air=["Training Grounds"],
-        bosses=[(55, 63, "Sergeant Major Cole Brennan", True), (19, 31, "Quartermaster Bram Ellison", True),
-                (56, 25, "Master-at-Arms Dorran Pike", True), (55, 8, "Smithmaster Corra Bellweather", False),
-                (89, 9, "Herod", True)],
-        final="Herod", pack={},
-        dressing=[(DP + "vot_training_dummy", 30, 58, 3, "core"), (DP + "vot_training_dummy", 36, 58, 3, "core"),
-                  (DP + "vot_training_dummy", 30, 68, 3, "core"), (DP + "vot_training_dummy", 36, 68, 3, "core"),
-                  (DP + "vot_archery_target", 78, 56, 3, "core"), (DP + "vot_archery_target", 84, 56, 3, "core"),
-                  (DP + "vot_archery_target", 84, 66, 3, "core"), (PL + "pf_weapon_rack", 60, 52, 3, "core"),
-                  (EK + "ek_scarlet_banner", 46, 54, 4, False), (EK + "ek_scarlet_banner", 64, 54, 4, False),
-                  (EK + "ek_haystack", 76, 72, 3, "core"), (DP + "vot_crate_stack", 24, 72, 3, "core"),
-                  (DP + "weapon_rack", 8, 24, 3, "core"), (DP + "weapon_rack", 16, 24, 3, "core"),
-                  (DP + "bbc_weapon_rack", 28, 24, 3, "core"), (EK + "ek_scarlet_crates", 8, 43, 3, "core"),
-                  (EK + "ek_scarlet_crates", 30, 43, 3, "core"), (DP + "bbc_weapon_rack", 46, 21, 3, "core"),
-                  (DP + "bbc_weapon_rack", 56, 21, 3, "core"), (DP + "weapon_rack", 66, 21, 3, "core"),
-                  (EK + "ek_scarlet_crates", 66, 37, 3, "core"),
-                  (PL + "pl_knight_statue", 77, 8, 4, "core"), (PL + "pl_knight_statue", 102, 8, 4, "core"),
-                  (EK + "ek_scarlet_banner", 84, 6, 4, False), (EK + "ek_scarlet_banner", 94, 6, 4, False),
-                  (DP + "bbc_throne", 89, 6, 3, "core"),
-                  (DP + "vot_fire_pit", 48, 8, 2, "core"), (DP + "rf_tool_rack", 62, 6, 3, "core"),
-                  (DP + "rf_ore_cart", 63, 12, 3, "core"), (DP + "weapon_rack", 47, 13, 3, "core")],
-        trash=[[(53, 82, "Scarlet Trainee", 35), (57, 82, "Scarlet Trainee", 35)],
-               [(70, 70, "Scarlet Trainee", 35), (74, 66, "Scarlet Soldier", 35), (66, 66, "Scarlet Trainee", 35)],
-               [(42, 70, "Scarlet Soldier", 35), (46, 66, "Scarlet Trainee", 35)],
-               [(40, 56, "Scarlet Soldier", 36), (44, 58, "Scarlet Trainee", 36)],
-               [(12, 40, "Scarlet Defender", 36), (24, 40, "Scarlet Soldier", 36), (18, 44, "Scarlet Evoker", 36)],
-               [(8, 30, "Scarlet Myrmidon", 37), (30, 30, "Scarlet Defender", 37)],
-               [(44, 34, "Scarlet Myrmidon", 37), (48, 37, "Scarlet Defender", 37), (44, 30, "Scarlet Evoker", 37)],
-               [(64, 34, "Scarlet Myrmidon", 37), (67, 30, "Scarlet Evoker", 37)],
-               [(48, 11, "Scarlet Soldier", 37), (62, 9, "Scarlet Evoker", 37)],
-               [(84, 38, "Scarlet Defender", 38), (94, 38, "Scarlet Myrmidon", 38), (89, 34, "Scarlet Evoker", 38)],
-               [(84, 24, "Scarlet Myrmidon", 38), (94, 24, "Scarlet Defender", 38)]],
-    ),
-    # THE CATHEDRAL: the Chapel Gardens first, out in the open, then up the steps into the Crusader's Chapel.
+        seed=814, slug="armory", size=(142, 118), door=(70, 117), start=(70, 111),
+        desc="The Crusade's training yard and armouries, and the hall it keeps for its champions.",
+        rooms={"The Gate Hall": room(rect(58, 101, 82, 115, 2), "iron", edge=[(_BANNER, 5), ("dg_wall_torch", 3)]), "Training Grounds": room(rect(18, 64, 122, 101, 5), "yard", edge=[("vot_archery_target", 4), (_BANNER, 5), ("sm_weapon_rack", 4), ("ek_haystack", 3)]), "_ring": room(poly((60, 72), (80, 72), (90, 78), (90, 88), (80, 94), (60, 94), (50, 88), (50, 78)), "cobble", **_quiet),
+               "Footman's Armory": room(rect(5, 24, 46, 57, 3), "plank", edge=[("sm_weapon_rack", 4), ("sm_supply_crates", 4), ("cs_armour_pile", 3), ("ek_scarlet_crates", 4)]), "Crusader's Armory": room(rect(54, 25, 90, 55, 3), "iron", edge=[("sm_weapon_rack", 5), ("gz_guardian_statue", 5), (_BANNER, 5)]),
+               "The Armory Forge": room(rect(56, 3, 88, 18, 2), "plank", edge=[("rf_tool_rack", 4), ("rf_ore_cart", 3), ("sm_supply_crates", 3)]), "Hall of Champions": room(rect(98, 5, 137, 58, 3), "square", edge=[(_BANNER, 6), (_CANDLE, 4)]), "_aisle": room(rect(113, 12, 123, 56), "red", **_quiet),
+               "_c1": room(rect(127, 72, 139, 82, 1), "yard", **_quiet), "_c2": room(rect(2, 70, 13, 80, 1), "plank", **_quiet), "_c3": room(rect(48, 58, 60, 62), "iron", **_quiet)},
+        links=[([(70, 104), (70, 96)], 10, "yard"), ([(26, 70), (24, 52)], 9, "yard"), ([(42, 40), (58, 40)], 9, "plank"), ([(86, 40), (102, 40)], 9, "iron"), ([(72, 28), (72, 14)], 7, "plank"), ([(118, 78), (132, 77)], 6, "yard"), ([(22, 78), (8, 75)], 6, "yard"), ([(62, 52), (55, 60)], 5, "iron")],
+        floors={"iron": (DG + "sm_armory", 1.0), "yard": (DC + "pl_dirt_road_sl", .86), "cobble": (DC + "hg_cobble_dgsl", .66), "plank": (DC + "hg_barracks_dgsl", .86), "square": (DC + "mh_flag_dgsl", .92), "red": ("frontier_town/interiors/floor_carpet_red", .66)}, walls=_WALL, cfg=dict(ao=0.38, lip_col=(0.66, 0.58, 0.50), deep_dark=0.40, foam_col=(180, 170, 160)),
+        bosses=[(70, 83, "Sergeant Major Cole Brennan"), (25, 40, "Quartermaster Bram Ellison"), (72, 38, "Master-at-Arms Dorran Pike"), (72, 10, "Smithmaster Corra Bellweather"), (118, 18, "Herod")], final="Herod", chests=[(134, 77), (6, 75), (54, 60)],
+        dressing=[*_rows("sm_training_dummy", 4, (28, 34, 40), (74, 80, 86, 92)), *_rows("sm_training_dummy", 4, (98, 104, 110), (74, 86, 92)), ("ek_scarlet_tent", 32, 100, 6, "core"), ("pf_training_yard", 108, 100, 7, "core"), ("bs_water_barrel", 48, 72, 3, "core"), ("bs_cannon_deck", 92, 72, 4, "core"), ("bs_cannon_deck", 92, 95, 4, "core"),
+                  *_rows("sm_supply_crates", 4, (15, 36), (34, 48)), ("hg_war_table", 25, 32, 4, "core"), ("cs_cadet_armour", 60, 32, 5, "core"), ("cs_cadet_armour", 84, 32, 5, "core"), ("cs_cadet_armour", 60, 50, 5, "core"), ("cs_cadet_armour", 84, 50, 5, "core"), ("ek_smithy_forge", 62, 11, 7, "core"), ("di_forge_anvil", 82, 12, 4, "core"), ("di_bellows", 67, 8, 4, "core"),
+                  *_rows("pl_knight_statue", 7, (106, 130), (20, 30, 40, 50)), *_rows("sm_stone_column", 8, (109, 127), (14, 25, 35, 45)), ("hg_throne", 118, 11, 6, "core")],
+        bits=[],
+        packs=[_p(35, 70, 107, "Scarlet Trainee", "Scarlet Trainee"), _p(35, 104, 80, "Scarlet Trainee", "Scarlet Soldier", "Scarlet Trainee"), _p(35, 88, 92, "Scarlet Soldier", "Scarlet Trainee"), _p(36, 46, 82, "Scarlet Soldier", "Scarlet Trainee"), _p(36, 24, 52, "Scarlet Defender", "Scarlet Soldier", "Scarlet Evoker"), _p(37, 14, 40, "Scarlet Myrmidon", "Scarlet Defender"),
+               _p(37, 62, 41, "Scarlet Myrmidon", "Scarlet Defender", "Scarlet Evoker"), _p(37, 80, 46, "Scarlet Myrmidon", "Scarlet Evoker"), _p(37, 72, 17, "Scarlet Soldier", "Scarlet Evoker"), _p(38, 118, 50, "Scarlet Defender", "Scarlet Myrmidon", "Scarlet Evoker"), _p(38, 118, 33, "Scarlet Myrmidon", "Scarlet Defender")]),
     CATHEDRAL: dict(
-        size=(120, 110), door=(60, 107),
-        rooms={"Chapel Gardens": (14, 58, 106, 104, 5), "Crusader's Chapel": (40, 14, 80, 52, 2),
-               "The Chancel": (34, 3, 86, 16, 3), "The Inquisitor's Cell": (90, 18, 110, 38, 2)},
-        corridors=[([(60, 107), (60, 104)], 4), ([(60, 58), (60, 52)], 8), ([(80, 28), (90, 28)], 2)],
-        cells=[(4, 62, 12, 70), (108, 62, 116, 70), (88, 42, 96, 48)],
-        cell_links=[([(14, 66), (12, 66)], 2), ([(106, 66), (108, 66)], 2), ([(80, 45), (88, 45)], 2)],
-        pillars=[(47, 20), (72, 20), (47, 29), (72, 29), (47, 38), (72, 38), (47, 46), (72, 46)],
-        open_air=["Chapel Gardens"],
-        bosses=[(60, 71, "Brother Garrick Thorne", True), (60, 50, "Captain Elric Stane", True),
-                (100, 28, "High Inquisitor Aldric", False), (60, 34, "Brother Corwin Ashe", True),
-                (60, 9, "High Inquisitor Whitemane", True)],
-        final="High Inquisitor Whitemane",
-        pack={"High Inquisitor Whitemane": [(64, 11, "Scarlet Commander Mograine")]},
-        dressing=[(EK + "ek_dry_fountain", 60, 85, 8, "core"),         # the gardens' centre
-                  (EK + "ek_angel_statue", 40, 70, 5, "core"), (EK + "ek_angel_statue", 80, 70, 5, "core"),
-                  (EK + "ek_pine_tall", 22, 66, 6, "core"), (EK + "ek_pine_tall", 98, 66, 6, "core"),
-                  (EK + "ek_pine_tall", 24, 98, 6, "core"), (EK + "ek_pine_tall", 96, 98, 6, "core"),
-                  (EK + "ek_willow", 34, 94, 6, "core"), (EK + "ek_willow", 86, 94, 6, "core"),
-                  (EK + "ek_thorn_bush", 44, 76, 2, False), (EK + "ek_thorn_bush", 76, 76, 2, False),
-                  (EK + "ek_thorn_bush", 44, 90, 2, False), (EK + "ek_thorn_bush", 76, 90, 2, False),
-                  (PL + "ql_lantern_post", 54, 98, 3, "core"), (PL + "ql_lantern_post", 66, 98, 3, "core"),
-                  (PL + "ql_lantern_post", 54, 64, 3, "core"), (PL + "ql_lantern_post", 66, 64, 3, "core"),
-                  (EK + "ek_scarlet_banner", 52, 61, 4, False), (EK + "ek_scarlet_banner", 68, 61, 4, False),
-                  # the chapel
-                  (DP + "candelabra", 44, 17, 3, False), (DP + "candelabra", 76, 17, 3, False),
-                  (EK + "ek_scarlet_banner", 42, 26, 4, False), (EK + "ek_scarlet_banner", 78, 26, 4, False),
-                  (EK + "ek_scarlet_banner", 42, 42, 4, False), (EK + "ek_scarlet_banner", 78, 42, 4, False),
-                  (DP + "wizard_desk", 60, 31, 2, "core"),
-                  (DP + "bbc_altar", 60, 5, 3, "core"), (DP + "bbc_candelabra", 52, 6, 3, False),
-                  (DP + "bbc_candelabra", 68, 6, 3, False), (EK + "ek_scarlet_banner", 38, 8, 5, False),
-                  (EK + "ek_scarlet_banner", 82, 8, 5, False),
-                  (DP + "sarcophagus", 106, 22, 3, "core"), (DP + "rf_prison_cage", 94, 36, 3, "core")],
-        trash=[[(56, 98, "Scarlet Centurion", 38), (64, 98, "Scarlet Sorcerer", 38), (60, 94, "Scarlet Centurion", 38)],
-               [(28, 84, "Scarlet Champion", 38), (32, 78, "Scarlet Monk", 38), (24, 76, "Scarlet Wizard", 38)],
-               [(92, 84, "Scarlet Centurion", 39), (88, 78, "Scarlet Abbot", 39), (96, 76, "Scarlet Sorcerer", 39)],
-               [(46, 64, "Scarlet Champion", 39), (50, 68, "Scarlet Wizard", 39)],
-               [(74, 64, "Scarlet Monk", 39), (70, 68, "Scarlet Centurion", 39)],
-               [(50, 43, "Scarlet Champion", 40), (70, 43, "Scarlet Abbot", 40), (60, 42, "Scarlet Monk", 40)],
-               [(52, 25, "Scarlet Sorcerer", 40), (68, 25, "Scarlet Wizard", 40)],
-               [(93, 34, "Scarlet Centurion", 40), (94, 22, "Scarlet Wizard", 40)],
-               [(48, 15, "Scarlet Champion", 41), (72, 15, "Scarlet Champion", 41), (60, 18, "Scarlet Abbot", 41)],
-               [(40, 9, "Scarlet Wizard", 41), (80, 9, "Scarlet Sorcerer", 41)]],
-    ),
+        seed=815, slug="cathedral", size=(150, 142), door=(75, 141), start=(75, 135),
+        desc="The Scarlet Cathedral: the courtyard, the nave, and the chancel where the Crusade's leaders keep court.",
+        rooms={"Chapel Gardens": room(rect(14, 82, 136, 139, 8), "grass", edge=[("ek_pine_tall", 8), ("ek_cemetery_fence", 3), ("ek_willow", 7), ("ek_cemetery_fence", 3), ("ek_thorn_bush", 3)]), "_p1": room(rect(71, 82, 79, 139), "cobble", **_quiet), "_p2": room(rect(16, 106, 134, 113), "cobble", **_quiet), "_p3": room(poly((66, 96), (84, 96), (94, 104), (94, 115), (84, 123), (66, 123), (56, 115), (56, 104)), "cobble", **_quiet),
+               "Crusader's Chapel": room(rect(46, 22, 104, 74, 2), "chapel", edge=[("sm_glass_window", 6), (_BANNER, 6)]), "_nave": room(rect(70, 20, 80, 80), "nave", **_quiet), "The Chancel": room(rect(40, 3, 110, 24, 3), "square", edge=[(_CANDLE, 4), (_BANNER, 6)]), "_dais": room(rect(60, 4, 90, 14, 2), "chapel", **_quiet),
+               "The Inquisitor's Cell": room(rect(114, 32, 142, 58, 2), "crypt", "crypt_w", edge=[("rf_prison_cage", 4), ("rf_shackle_frame", 4), ("sm_sarcophagus", 4)]), "_c1": room(rect(2, 90, 12, 101, 1), "cobble", **_quiet), "_c2": room(rect(138, 90, 148, 101, 1), "cobble", **_quiet), "_c3": room(rect(114, 62, 126, 72, 1), "chapel", **_quiet)},
+        links=[([(75, 86), (75, 70)], 14, "nave"), ([(100, 45), (118, 45)], 7, "chapel"), ([(18, 96), (8, 96)], 6, "cobble"), ([(132, 96), (142, 96)], 6, "cobble"), ([(100, 67), (118, 67)], 6, "chapel")],
+        floors={"grass": (TF + "tf_dead_grass", .86), "cobble": (TF + "tf_old_cobble", .84), "chapel": (DC + "pl_andorhal_paving_sl", .92), "nave": ("frontier_town/interiors/floor_carpet_red", .66), "square": (DC + "pl_lightshope_stone_sl", .80), "crypt": (DC + "pl_scourge_cracked_sl", .96)}, walls=_WALL, cfg=dict(ao=0.38, lip_col=(0.66, 0.58, 0.50), deep_dark=0.40, foam_col=(180, 170, 160)),
+        bosses=[(75, 93, "Brother Garrick Thorne"), (75, 66, "Captain Elric Stane"), (127, 44, "High Inquisitor Aldric"), (75, 36, "Brother Corwin Ashe"), (74, 15, "High Inquisitor Whitemane")], final="High Inquisitor Whitemane", chests=[(6, 95), (144, 95), (120, 67)],
+        dressing=[("ek_dry_fountain", 75, 113, 9, "core"), *[("ek_angel_statue", x, y, 6, "core") for x, y in ((60, 101), (90, 101), (60, 120), (90, 120))], *_rows("ql_lantern_post", 5, (68, 82), (90, 100, 124, 133)), *_rows("dm_planter_r", 3, (34, 44, 106, 116), (103, 117)), ("ek_wayshrine", 26, 101, 5, "core"), ("ek_wayshrine", 124, 101, 5, "core"), ("ek_cross_crows", 32, 126, 5, "core"), ("ek_cross_crows", 118, 126, 5, "core"),
+                  ("ek_stable_block", 44, 132, 7, "core"), ("ek_scarlet_tent", 106, 132, 7, "core"), (_BANNER, 66, 84, 6, "core"), (_BANNER, 84, 84, 6, "core"), *_rows("sm_pew", 4, (56, 64, 86, 94), (42, 48, 54, 60)), *_rows("sm_stone_column", 9, (51, 99), (32, 42, 52, 62)), ("sm_lectern", 75, 30, 4, "core"), *_rows("dg_chandelier", 5, (75,), (50,), "wall"),
+                  ("sm_altar", 75, 9, 5, "core"), ("sm_sarcophagus", 61, 11, 5, "core"), ("sm_sarcophagus", 89, 11, 5, "core"), ("hg_organ", 48, 12, 7, "core"), ("hg_reliquary", 101, 12, 6, "core"), ("hg_choir_stall", 52, 20, 4, "core"), ("hg_choir_stall", 98, 20, 4, "core"), ("sm_candelabra", 68, 9, 5, "core"), ("sm_candelabra", 82, 9, 5, "core"), ("sm_interrogation_chair", 127, 38, 5, "core")],
+        bits=[],
+        packs=[_p(38, 75, 127, "Scarlet Centurion", "Scarlet Sorcerer", "Scarlet Centurion"), _p(38, 36, 110, "Scarlet Champion", "Scarlet Monk", "Scarlet Wizard"), _p(39, 114, 110, "Scarlet Centurion", "Scarlet Abbot", "Scarlet Sorcerer"), _p(39, 58, 92, "Scarlet Champion", "Scarlet Wizard"), _p(39, 94, 92, "Scarlet Monk", "Scarlet Centurion"),
+               _p(40, 75, 54, "Scarlet Champion", "Scarlet Abbot", "Scarlet Monk"), _p(40, 60, 34, "Scarlet Sorcerer", "Scarlet Wizard"), _p(40, 120, 52, "Scarlet Centurion", "Scarlet Wizard"), _p(41, 90, 33, "Scarlet Champion", "Scarlet Champion", "Scarlet Abbot"), _p(41, 50, 17, "Scarlet Wizard", "Scarlet Sorcerer")]),
 }
-#: The Forlorn Cloister is a burial ground first: rows of graves either side of the walk to the mausoleum.
-WING[GRAVEYARD]["dressing"] += [(UF + "gravestone_cluster", x, y, 3, False)
-                                for y in (16, 21, 34, 39) for x in (20, 25, 31, 53, 59, 65)
-                                if (x, y) not in ((25, 21), (59, 34))]
-
-
-def _room_box(r):
-    x0, y0, x1, y1, _c = r
-    return x0, y0, x1 - x0 + 1, y1 - y0 + 1
+for _n, _q in PLANS.items():
+    _q.update(region="Eastern Tirisfal", baked=BAKED[_n])
+KIT = CaveKit("scarlet_monastery", PLANS)
+#: Mograine stands with Whitemane: one fight, one hoard
+PACK = {CATHEDRAL: {"High Inquisitor Whitemane": [(80, 17, "Scarlet Commander Mograine")]}}
+#: what the content builder and the QA ask of a wing
+WING = {n: dict(size=p["size"], door=p["door"], final=p["final"], pack=PACK.get(n, {}), bosses=[(*b, True) for b in p["bosses"]],
+                trash=[[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in p["packs"]]) for n, p in PLANS.items()}
 
 
 def build_wing(name):
-    spec = WING[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, {
-        GRAVEYARD: "The crypts under the Scarlet Monastery's burial ground, where the Crusade questions its "
-                   "prisoners and its dead won't stay down.",
-        LIBRARY: "The Crusade's archive: every book it has ever burned a copy of, and the kennels of the hounds it "
-                 "hunts heretics with.",
-        ARMORY: "The Crusade's training yard and armouries, and the hall it keeps for its champions.",
-        CATHEDRAL: "The Scarlet Cathedral: the courtyard, the nave, and the chancel where the Crusade's "
-                   "leaders keep court.",
-    }[name])
-    zone.is_cave = True
-    zone.region = "Eastern Tirisfal"
-    b = Builder(zone, wall_id="wall", floor_id="stone")
-    for r in spec["rooms"].values():
-        b.rect(r[0], r[1], r[2], r[3], chamfer=r[4])
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["corridors"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x, y) in spec["pillars"]:
-        b.pillars([x], [y], size=2, sprite="assets/tiles/scarlet_monastery/props/sm_stone_column.png", height=4)
-    for (path, x, y, h, solid) in spec["dressing"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "prop base not on the floor", path, x, y))
-        b.prop(path + ".png", x, y, h, solid=solid, fraction=0.4)
-
-    dx, dy = spec["door"]
-    zone.collision_layer[dy][dx] = None
-    zone.collision_layer[dy - 1][dx] = None
-    fixed = []
-    for (x, y, n, _req) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.boss_pack = dict(spec["pack"])
-    chests = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    zone.chest_spots = chests
-    b.verify((dx, dy - 2), list(fixed) + [(x, y, "chest") for (x, y) in chests])
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        zone.add_subzone(rname, *_room_box(r))
+    zone, b = KIT.build(name)
+    zone.boss_pack = dict(PACK.get(name, {}))
     return zone, b
+
+
+def generate_wing(name):
+    zone = KIT.generate(name)
+    zone.boss_pack = dict(PACK.get(name, {}))
+    return zone
 
 
 def build_grounds():
@@ -368,56 +235,8 @@ def build_grounds_baked():
     return build_grounds()
 
 
-def build_graveyard_baked():
-    return build_wing(GRAVEYARD)
-
-
-def build_library_baked():
-    return build_wing(LIBRARY)
-
-
-def build_armory_baked():
-    return build_wing(ARMORY)
-
-
-def build_cathedral_baked():
-    return build_wing(CATHEDRAL)
-
-
-def _snap(zone, spots, rad=6):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = None
-        for dy in range(-rad, rad + 1):
-            for dx in range(-rad, rad + 1):
-                nx, ny = x + dx, y + dy
-                if 0 <= nx < zone.width and 0 <= ny < zone.height and zone.is_walkable(nx, ny):
-                    d = dx * dx + dy * dy
-                    if best is None or d < best[0]:
-                        best = (d, nx, ny)
-        if best is None:
-            raise AssertionError(("trash with no walkable tile within reach", zone.name, m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
-
-
-def generate_wing(name):
-    zone, _b = build_wing(name)
-    # PACKS, not lone mobs (Kyle, 14 Nov: "in dungeons enemies are in packs of 4 to 5"): each list is one pull,
-    # filled to four or five beside itself.
-    from world.dungeon_packs import attach_packs
-    door = WING[name]["door"]
-    avoid = [door] + [tuple(b[:2]) for b in zone.boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in WING[name]["trash"]], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    return zone
+def build_grounds_baked():
+    return build_grounds()
 
 
 def generate_grounds():
@@ -428,9 +247,8 @@ def generate_grounds():
 
 
 if __name__ == "__main__":
-    for n in WING:
-        z, b = build_wing(n)
-        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| reachable",
-              len(b.reachable(tuple((WING[n]["door"][0], WING[n]["door"][1] - 2)))))
+    for n in WINGS:
+        z = generate_wing(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in KIT.E.SKIPPED if k[0] == n])
     z, b = build_grounds()
     print(GROUNDS, z.width, "x", z.height, "| reachable", len(b.reachable((GROUNDS_GATE[0], GROUNDS_GATE[1] - 2))))

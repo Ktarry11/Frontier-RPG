@@ -137,6 +137,13 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Exclusion Zone: The Wheel's Shadow | It's the wheel, whole, lying flat in black water, and you walk round it. A quarter of the rim's broken off and gone under |
 | The Exclusion Zone: The Reactor Hall | Three volunteers' packs are set down in a row at the edge of the Bubbler Pools, and nobody came back for them |
 | The Exclusion Zone: The Foot | It's a foot, toes and all, out in the middle of the melt |
+| Scarlet Monastery: Graveyard | There's an empty grave in the front row with the headstone already up |
+| Scarlet Monastery: Library | There's a pyre stacked and ready in the middle of the library, with the scrolls crated up round it |
+| Scarlet Monastery: Armory | Every training dummy in the yard's wearing the Crusade's own tabard |
+| Scarlet Monastery: Cathedral | There are two tombs either side of the altar, both empty and both already carved |
+| Stratholme | Everything on Market Row's burned but the Postmaster's, and his post's stacked and ready to go |
+| Stratholme: Service Entrance | There's a queue of meat wagons nose to tail down the whole of the Gauntlet |
+| Stratholme: Slaughter Square | The Baron keeps a stall for his horse, with fresh hay in it |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and

@@ -1,13 +1,10 @@
 """
-Bake Scholomance's two floors, and Stratholme's three. Hearthglen has its own (tools/bake_hearthglen.py).
+Bake Scholomance's two floors. Hearthglen and Stratholme have their own (tools/bake_hearthglen.py, tools/bake_stratholme.py).
 
-    PYTHONPATH=. python3 tools/bake_plaguelands_dungeons.py [upper lower live service slaughter town keep] [--preview DIR]
+    PYTHONPATH=. python3 tools/bake_plaguelands_dungeons.py [upper lower] [--preview DIR]
 
 The floors and walls are Kyle's Plaguelands dungeon ground sheet (assets/tiles/plaguelands/dungeon_ground, 16 Nov
-2026): Scholomance's flagstones, marble, crypt and ossuary stone and its own wall; Stratholme's market cobble, charred
-wood, ash and burned cobble, its Scourge street, ziggurat stone, grates and frost, and the slaughter yard; Hearthglen's
-cobble, gravel, barracks boards and kennel straw, and Mardenholde's flags. Each room takes the floor it is: a shop is
-charred boards, a ziggurat is ziggurat stone.
+2026): Scholomance's flagstones, marble, crypt and ossuary stone and its own wall.
 
 NO REPEATING MOTIFS (Kyle on the Monastery's first Cathedral: "having a repeating pattern like that looks weird"). The
 sheet's patterned floors (the mosaic, the diamond square, the chapel tiles, the throne carpet, the ritual circles, the
@@ -18,7 +15,6 @@ import sys
 from tools import bake_durotar_caves as BD
 from tools.bake_durotar_caves import M
 from tools import handbuilt_scholomance as SCH
-from tools import handbuilt_stratholme as STR
 
 _L = "durotar_caves/materials/"
 
@@ -67,7 +63,6 @@ def rooms(floor_spec, *names):
 _CFG = dict(ao=0.46, depth=0.90, lip=12, lip_col=(0.55, 0.50, 0.48), deep_dark=0.50, foam_col=(170, 165, 160),
             glows=[])
 SU, SL = SCH.FLOOR[SCH.UPPER], SCH.FLOOR[SCH.LOWER]
-LV, D1, D2 = STR.FLOOR[STR.LIVE], STR.FLOOR[STR.DEAD_1], STR.FLOOR[STR.DEAD_2]
 
 SPECS = {
     "upper": dict(
@@ -89,49 +84,16 @@ SPECS = {
                                "Hall of the Damned"),
                 "library": rooms(SL, "The Headmaster's Study"), "ossuary": rooms(SL, "The Coven")},
         walls={}, pools=[], cfg=_CFG),
-    "live": dict(
-        build="build_live_baked", seed=923, slug="strat_live", wall_tile="wall",
-        materials={"floor": M(_dg("strat_market")), "wood": M(_dg("strat_charred_wood")),
-                   "stone": M(_dg("mh_flag")), "ash": M(_dg("strat_ash")),
-                   "burned": M(_dg("strat_burned_cobble")), "wall": M(_dg("strat_wall"))},
-        floor_keys=["floor", "wood", "stone", "ash", "burned"], wall_keys=["wall"],
-        floors={"wood": rooms(LV, "The Baker's", "The Smithy", "The Apothecary", "The Postmaster's", "The Hoard"),
-                "stone": rooms(LV, "Hall of the Crimson Legion", "The Archives", "Hall of High Command"),
-                "ash": rooms(LV, "Crusaders' Square"), "burned": rooms(LV, "The Main Gate")},
-        walls={}, pools=[], cfg=_CFG),
-    "service": dict(
-        build="build_service_baked", seed=924, slug="strat_service", wall_tile="wall",
-        materials={"floor": M(_dg("strat_scourge_street")), "zig": M(_dg("strat_ziggurat")),
-                   "frost": M(_dg("strat_frost")), "grate": M(_dg("strat_grate")),
-                   "ash": M(_dg("strat_ash")), "wall": M(_dg("strat_wall"))},
-        floor_keys=["floor", "zig", "frost", "grate", "ash"], wall_keys=["wall"],
-        floors={"zig": rooms(D1, "Nerub'enkan's Ziggurat", "Anastari's Ziggurat"),
-                "frost": rooms(D1, "Maleki's Ziggurat"), "grate": rooms(D1, "The Portcullis"),
-                "ash": rooms(D1, "The Alonsus Chapel")},
-        walls={}, pools=[], cfg=_CFG),
-    "slaughter": dict(
-        build="build_slaughter_baked", seed=925, slug="strat_slaughter", wall_tile="wall",
-        materials={"floor": M(_dg("strat_slaughter")), "hall": M(_dg("mh_burned")),
-                   "grate": M(_dg("strat_grate")), "street": M(_dg("strat_scourge_street")),
-                   "wall": M(_dg("strat_wall"))},
-        floor_keys=["floor", "hall", "grate", "street"], wall_keys=["wall"],
-        floors={"hall": rooms(D2, "The Slaughterhouse"), "grate": rooms(D2, "The Portcullis Yard"),
-                "street": rooms(D2, "The West Houses", "The East Houses")},
-        walls={}, pools=[], cfg=_CFG),
-    # Hearthglen has been tools/bake_hearthglen.py since its rebuild (22 Dec 2026)
+    # Hearthglen and Stratholme have their own bakers since their rebuilds (22 Dec 2026)
 }
-FLOOR_OF = {"upper": SCH.UPPER, "lower": SCH.LOWER, "live": STR.LIVE, "service": STR.DEAD_1,
-            "slaughter": STR.DEAD_2}
-BAKED = {**SCH.BAKED, **STR.BAKED}
+FLOOR_OF = {"upper": SCH.UPPER, "lower": SCH.LOWER}
+BAKED = dict(SCH.BAKED)
 
 
 class _Shim:
     def __init__(self, build_name, baked):
         self.BAKED = baked
-        fns = {"build_upper_baked": SCH.build_upper_baked, "build_lower_baked": SCH.build_lower_baked,
-               "build_live_baked": lambda: STR.build_baked(STR.LIVE),
-               "build_service_baked": lambda: STR.build_baked(STR.DEAD_1),
-               "build_slaughter_baked": lambda: STR.build_baked(STR.DEAD_2)}
+        fns = {"build_upper_baked": SCH.build_upper_baked, "build_lower_baked": SCH.build_lower_baked}
         setattr(self, build_name, fns[build_name])
 
 
