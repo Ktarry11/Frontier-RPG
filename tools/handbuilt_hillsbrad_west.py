@@ -15,6 +15,11 @@ Same green brief as the east (see tools/build_hillsbrad_palette.py for the measu
 cover everywhere, the Ashenvale greens rather than the Silverpine olives, and the dry khaki only at the mountain foot.
 This half leans harder on `field` paint than the east, because this is the farm country.
 
+THE STEPS (redrawn 23 Dec 2026). They farm the hills here in steps, all the way up and all the way round: a wall, a flat bit,
+another wall, another flat bit. Half of them are barley. The other half are under a few inches of water, because the
+Integration sent them four thousand people from the Philippines who took one look at the hills and knew what to do with
+them, and on a still morning the whole valley's full of sky. The militia hate it. You can't charge anybody up it.
+
 Laid out on the REAL Classic Hillsbrad map, western half (north is up; the sea is the west AND south coast, Alterac's
 foothills the north rim):
     N     the pass down from Silverpine comes in at (40,5)
@@ -43,6 +48,7 @@ import numpy as np
 
 from tools import town_kit as K
 from tools import tirisfal_kit as T
+from tools.zone_shapes import Shape, Shapes, kit_zone
 from tools.tirisfal_kit import wob, lobe, water_body, rock_spurs
 
 KEY = "western_hillsbrad"
@@ -174,6 +180,22 @@ def fields(gx, gy):
 
 def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
+
+
+S = Shapes(W, H, 103)
+#: the hills that got stepped: (x, y, how wide, how tall, how high)
+_HILLS = [(100, 66, 30, 22, 1.00), (62, 106, 24, 20, 0.92), (124, 108, 24, 18, 0.86), (82, 34, 22, 15, 0.80), (28, 112, 14, 22, 0.70), (138, 56, 16, 20, 0.74), (52, 72, 15, 12, 0.62)]
+_yy, _xx = np.mgrid[0:S.h, 0:S.w].astype(np.float32)
+_gx, _gy = _xx / 4 - 24 + 3.4 * S.noise(1), _yy / 4 - 24 + 3.4 * S.noise(2)
+_HIGH = np.maximum.reduce([h * np.exp(-(((_gx - x) / rx) ** 2 + ((_gy - y) / ry) ** 2)) for (x, y, rx, ry, h) in _HILLS])
+STEPS = [Shape(S, _HIGH > lv) for lv in (0.20, 0.31, 0.42, 0.53, 0.64, 0.75, 0.86)]
+#: which steps are under water. It changes hill by hill, because every family's got its own idea about it.
+PADDY = S.many([(STEPS[k] - STEPS[k + 1]).grow(-0.7) for k in (1, 3, 5)]) - S.stroke(ROADS["trunk"][0], 8) - S.ell(33, 60, 12, 10)
+BARLEY = S.many([(STEPS[k] - STEPS[k + 1]).grow(-0.4) for k in (0, 2, 4)])
+RISERS = S.many([s - s.grow(-0.75) for s in STEPS])
+kit_zone(globals(), sunk=[(s, -0.75) for s in STEPS],
+         ground=[("paddy", ("feralas/ground/fe_reed_water.png", 1.25, 1.0), PADDY, 2.4, 0.5), ("barley", ("azshara/ground/az_grass_gold.png", 1.0, 0.85, (0.95, 1.05, 0.80)), BARLEY, 1.7, 0.8), ("riser", ("feralas/ground/fe_moss_stones.png", 1.05), RISERS, 3.2, 0.3)],
+         glows=[(PADDY, (200, 225, 240), 0.8, 0.16)])
 
 
 # ---- subzones (x, y, w, h) ---------------------------------------------------------------------------------------
