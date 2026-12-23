@@ -10,6 +10,11 @@ Laid out on the REAL Tirisfal map (Brill 60,55 is the pivot; 1 map unit = 2.6 ti
     N    AGAMAND MILLS (45,36) and, on the north rim, the AGAMAND FAMILY CRYPT (48,27)
     NE   GARREN'S HAUNT (58,38) at the zone edge; a bypass road north of Brill to Eastern Tirisfal
 
+THE EMPTY GRAVES (redrawn 23 Dec 2026). You come out of Deathknell and it's graves. They're dug in rows, in blocks, with paths
+between, all the way across the Glades to Brill, and every one of them's open and there's nobody in any of them. The
+soil's still heaped at the head end. The Forsaken didn't bring enough of their own dead to fill a tenth of it. Someone at
+Brill counted as far as eleven thousand and then found the one with her name on.
+
 AREA ARCHETYPE: COASTAL GLADE.  Deathknell is a cliff-ringed valley of separate lobes; this is one broad open dead meadow
 with the sea biting a bay out of the north-west and a thin tree-line rim elsewhere - long sight-lines, roads as the spine.
 
@@ -20,12 +25,14 @@ HARD CONTRACTS (world/portal_manager.py)
   portals  Deathknell(60,106)  Brill(113,84)  Eastern Tirisfal(116,62)
   NPC ids  referenced by data/quests/*.json; positions below are written back by tools/sync_tirisfal_npcs.py
 """
+import math
 import sys
 
 import numpy as np
 
 from tools import town_kit as K
 from tools import tirisfal_kit as T
+from tools.zone_shapes import Shape, Shapes, kit_zone
 from tools.tirisfal_kit import wob, lobe, superlobe, water_body, rock_spurs
 
 KEY = "western_tirisfal"
@@ -105,6 +112,28 @@ def fields(gx, gy):
 
 def tile_kind(gx, gy):
     return K.kind_from_fields(fields(gx, gy), np.shape(gx))
+
+
+S = Shapes(W, H, 121)
+_KEEP = S.many([S.stroke(p, w + 2.6) for p, w in ROADS.values()] + [S.ell(x, y, rx, ry, seed=2) for x, y, rx, ry in ((39, 103, 8, 7), (112, 86, 9, 8), (112, 62, 8, 5), (54, 64, 9, 7), (60, 108, 8, 6), (86, 118, 5, 4), (88, 18, 9, 8), (98, 92, 7, 5), (60, 56, 6, 5))])
+#: the blocks they're dug in: (x, y, columns, rows, how far off square)
+_BLOCKS = [(30, 74, 9, 6, 4), (54, 74, 9, 5, -3), (78, 74, 8, 5, 5), (62, 92, 9, 4, 2), (34, 88, 8, 3, -4), (82, 88, 7, 3, -2), (72, 42, 7, 5, -6), (66, 28, 6, 4, 3), (92, 28, 6, 4, 7), (108, 72, 3, 3, 0), (76, 122, 5, 4, -5), (96, 120, 6, 4, 4),
+           (40, 56, 5, 3, 8), (84, 54, 5, 4, -3), (110, 100, 3, 4, 2), (108, 114, 3, 5, -3), (62, 118, 4, 3, 6)]
+GRAVES, HEAPS, _DUG = [], [], []
+for _b, (_x, _y, _c, _r, _t) in enumerate(_BLOCKS):
+    _ca, _sa = math.cos(math.radians(_t)), math.sin(math.radians(_t))
+    for _k in range(_c * _r):
+        _u, _v = (_k % _c - (_c - 1) / 2) * 2.9, (_k // _c - (_r - 1) / 2) * 4.5
+        _q = lambda du, dv: (_x + (_u + du) * _ca - (_v + dv) * _sa, _y + (_u + du) * _sa + (_v + dv) * _ca)            # noqa: E731
+        _f = fields(np.array([_q(0, 0)[0]]), np.array([_q(0, 0)[1]]))
+        if _f["cliff"][0] > -1.6 or _f["shallow"][0] > -1.6 or any(_o != _b and math.hypot(_gx - _q(0, 0)[0], _gy - _q(0, 0)[1]) < 4.0 for _o, _gx, _gy in _DUG):
+            continue                                                      # never one into the next block
+        _DUG.append((_b, *_q(0, 0)))
+        GRAVES.append(S.poly([_q(-0.62, -1.25), _q(0.62, -1.25), _q(0.62, 1.25), _q(-0.62, 1.25)], 0.10, seed=_k % 7 + 1))
+        HEAPS.append(S.poly([_q(-0.95, -2.1), _q(0.95, -2.1), _q(0.9, -1.4), _q(-0.9, -1.4)], 0.25, seed=_k % 5 + 1))
+GRAVES, HEAPS = S.many(GRAVES) - _KEEP, S.many(HEAPS) - _KEEP
+kit_zone(globals(), sunk=[(GRAVES, 1.8), (HEAPS, -0.7)],
+         ground=[("turned", ("deadwind/ground/dw_grave_earth.png", 1.05), GRAVES.grow(1.4), 0.95, 1.6), ("heap", ("deadwind/ground/dw_grave_earth.png", 1.40, 0.9), HEAPS, 3.4, 0.3), ("grave", ("deadwind/ground/dw_root_soil.png", 0.36), GRAVES, 5.0, 0.2)])
 
 
 # ---- subzones (x, y, w, h[, display]) -------------------------------------------------------------
