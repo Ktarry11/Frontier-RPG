@@ -6036,10 +6036,10 @@ def _build_all_zones():
     from tools import handbuilt_deathknell_caves as ddkc
     from tools import handbuilt_scourge_cave as hscourge
     from tools.handbuilt_dungeons import (
-        generate_blackfathom_deeps,
         generate_sunken_grotto_of_the_deep,
-        generate_ragefire_chasm,
     )
+    from tools.handbuilt_blackfathom_deeps import generate_blackfathom_deeps
+    from tools.handbuilt_ragefire_chasm import generate_ragefire_chasm
     from tools.handbuilt_ashenvale_west import generate_ashenvale_west
     from tools.handbuilt_ashenvale_east import generate_ashenvale_east
     from tools.handbuilt_felwood_south import generate_felwood_south
@@ -6370,7 +6370,7 @@ def _build_all_zones():
         "Dun Garok": dgar.generate_dun_garok(),  # gauntlet-of-gates dwarf hold (tools/handbuilt_dun_garok.py)
         
         # ===== EXPANSION DUNGEONS =====
-        "Ragefire Chasm": generate_ragefire_chasm(),  # hand-built (tools/handbuilt_dungeons.py)
+        "Ragefire Chasm": generate_ragefire_chasm(),  # hand-built (tools/handbuilt_ragefire_chasm.py)
         "Plague Depths": dpd.generate_plague_depths(),  # hand-built ladder dungeon (tools/handbuilt_plague_depths.py)
         "Blackfathom Deeps": generate_blackfathom_deeps(),
         "Widow's Lair": dwl.generate_widows_lair(),  # hive cluster (tools/handbuilt_widows_lair.py)

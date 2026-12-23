@@ -1,193 +1,79 @@
 """
-Hand-built Widow's Lair (130x116): the spider hive under the Skittering Dark in Silverpine North.  A CAVE (random trash, pinned bosses).
+Hand-built WIDOW'S LAIR: the spider hive under the Skittering Dark in Silverpine North. Broodmother Silka 17, Weaver Skitter 18 and Matriarch
+Velaxis 19. Its trash is random.
 
-ARCHETYPE: THE HIVE CLUSTER.  A round Web Heart sits in the middle of the map and the rest of the warren buds off it like cells
-of a comb: two big lair-buds either side of the hub, two small larder-buds behind them, two nursery-buds at the back and the
-Matriarch's Spire at the top.  The short path is straight up the hub's north neck; the two side lairs are optional bosses, and the
-nurseries link them to the Spire the long way round, so every bud has a second way out.  (VoT's Den = a lake loop, Skull Rock = a
-single gorge; this is a many-lobed comb.)
+The hive with rooms budding off its middle, as it's always been: the Web Heart in the centre, Silka's and Skitter's lairs either side, the Larder,
+the Husk Pit and two nurseries behind them, and the Matriarch's Spire at the top, with more than one way to all of it. Rebuilt 22 Dec 2026 on
+tools/cave_kit.py.
 
-  Broodmother Silka    L17   west lair   (Silka's Egg Chamber)    reached from the hub's west neck
-  Weaver Skitter       L18   east lair   (Skitter's Lair)         reached from the hub's east neck
-  Matriarch Velaxis    L19   north spire (Matriarch's Spire)      the final boss; short path = hub -> north neck
-  chests: the Larder (W), the Husk Pit (E), the Spire
+What you remember: look at the map. It's a web, you're walking on the threads, and there's nothing under them.
 
-TRASH IS RANDOM (Kyle 2026-10-22: "hand-placed mobs only in full dungeons").  `zone.fixed_spawns = False`; bosses pinned.
-
-HARD CONTRACTS (world/portal_manager.py): portal (65,106) <-> Silverpine North (150,84); leaving a cave adds +3 to the
-destination, arrival into the cave is 2 tiles north of the registered tile.
+HARD CONTRACTS (world/portal_manager.py)
+  portal (65,106) <-> Silverpine North (150,84). A cave's way out adds three to where you land.
 """
-import os
+import math
 
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, DP, register_baked  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
-DEN = "assets/tiles/the_den/props/"
+NAME = "Widow's Lair"
+REGION = "Silverpine North"
 BAKED = "assets/tiles/widows_lair/baked"
-W, H = 130, 116
 PORTAL = (65, 106)
+SLUG = {NAME: "widows_lair"}
+DESC = {NAME: "The spider hive under the Skittering Dark. Most of it's a hole. They've spun a web across it thick enough to walk on, and that's the way in, "
+              "and they can feel you doing it."}
+EFFECTS = {}
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
 
-ROOMS = {
-    "mouth":   (65, 100, 15, 8, 0, 0.3, "The Silk Mouth"),
-    "hub":     (65, 68, 19, 15, 0, 1.1, "The Web Heart"),
-    "silka":   (28, 74, 16, 12, 12, 2.0, "Silka's Egg Chamber"),
-    "skitter": (102, 74, 16, 12, -12, 0.6, "Skitter's Lair"),
-    "larder":  (19, 47, 9, 7, 0, 1.4, "The Larder"),
-    "pit":     (111, 47, 9, 7, 0, 2.3, "The Husk Pit"),
-    "nurs_w":  (31, 24, 11, 8, 0, 0.9, "The West Nursery"),
-    "nurs_e":  (99, 24, 11, 8, 0, 1.8, "The East Nursery"),
-    "spire":   (65, 20, 24, 13, 0, 0.5, "Matriarch's Spire"),
+
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+def _line(x0, y0, x1, y1, w=2.0):
+    """A straight line on the floor, from one point to another."""
+    far = math.hypot(x1 - x0, y1 - y0)
+    dx, dy = (y1 - y0) / far * w / 2, -(x1 - x0) / far * w / 2
+    return poly((x0 + dx, y0 + dy), (x1 + dx, y1 + dy), (x1 - dx, y1 - dy), (x0 - dx, y0 - dy))
+
+
+_SILK = [("spider_nest", 4), ("web_tangle", 5), ("cocoon_victim", 5), ("spider_husk", 4), ("web_tent_peak", 5)]
+_RAYS = (90, 137, 183, 217, 248, 292, 323, 357, 43)
+_PT = lambda a, k: (65 + 48 * k * math.cos(math.radians(a)), 58 + 42 * k * math.sin(math.radians(a)))
+PLANS = {
+    NAME: dict(
+        seed=1171, size=(130, 116), start=(65, 101),
+        rooms={"_under_hole": room(lobes((65, 58, 56, 48)), "hole", **_quiet), **{f"_under_r{i}": room(_line(65, 58, *_PT(a, 1.0), 5.4), "web", **_quiet) for i, a in enumerate(_RAYS)}, **{f"_under_s{i}": room(_line(*_PT(a, .66), *_PT(b, .66), 5), "web", **_quiet) for i, (a, b) in enumerate(zip(_RAYS, _RAYS[1:] + _RAYS[:1]))},
+               "The Silk Mouth": room(lobes((65, 98, 19, 11)), "earth", edge=_SILK), "The Web Heart": room(lobes((65, 58, 14, 11)), "web", edge=[]), "Silka's Egg Chamber": room(lobes((20, 68, 17, 15)), "earth", edge=_SILK), "Skitter's Lair": room(lobes((110, 68, 17, 15)), "earth", edge=_SILK), "The Larder": room(lobes((16, 38, 13, 10)), "earth", edge=_SILK), "The Husk Pit": room(lobes((114, 38, 13, 10)), "earth", edge=_SILK), "The West Nursery": room(lobes((34, 18, 14, 10)), "earth", edge=_SILK), "The East Nursery": room(lobes((96, 18, 14, 10)), "earth", edge=_SILK), "Matriarch's Spire": room(lobes((65, 15, 20, 12)), "silk", edge=_SILK), "_c1": room(lobes((24, 98, 9, 7)), "earth", **_quiet), "_c2": room(lobes((106, 98, 9, 7)), "earth", **_quiet)},
+        links=[([(65, 98), (65, 106)], 8, "earth"), ([(65, 90), (65, 80)], 8, "web"), ([(65, 40), (65, 24)], 8, "web"), ([(48, 17), (38, 17)], 8, "earth"), ([(82, 17), (92, 17)], 8, "earth"), ([(18, 54), (17, 46)], 7, "earth"), ([(112, 54), (113, 46)], 7, "earth"), ([(20, 32), (28, 24)], 7, "earth"), ([(110, 32), (102, 24)], 7, "earth"), ([(22, 82), (24, 94)], 6, "earth"), ([(108, 82), (106, 94)], 6, "earth")],
+        solid_floors=("hole",), glows=[("web", (200, 210, 230), 1.4, .08), ("silk", (200, 180, 230), 2.0, .12)],
+        floors={"earth": ("deadwind/ground/dw_cave_floor", 1.35), "web": ("deadwind/ground/dw_web_floor", 1.55), "silk": ("deadwind/ground/dw_web_floor", 1.25), "hole": ("deadwind/ground/dw_black_rock", .14)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .84)}, cfg=dict(ao=0.44, lip_col=(0.56, 0.54, 0.60), deep_dark=0.38, foam_col=(60, 58, 70)),
+        bosses=[(20, 68, "Broodmother Silka"), (110, 68, "Weaver Skitter"), (65, 15, "Matriarch Velaxis")], final="Matriarch Velaxis",
+        dressing=[("web_curtain", 65, 5, 7, "core"), ("spider_nest", 52, 12, 5, "core"), ("spider_nest", 78, 12, 5, "core"), ("dw_egg_sacs", 14, 64, 5, "core"), ("dw_egg_sacs", 26, 62, 5, "core"), ("dw_web_mass", 112, 58, 7, "core"), *_ring("cocoon_victim", 5, 65, 58, 11, 9, (45, 135, 225, 315)), *[("web_bridge_a", x, y, 6, "wall") for x, y in ((46, 72), (84, 72), (44, 46), (86, 46))], *[("cocoon_victim", x, y, 6, "wall") for x, y in ((52, 78), (78, 80), (40, 60), (91, 60), (54, 34), (77, 34))]],
+        bits=[("bones_3", 1)]),
 }
-PATHS = {
-    "neck_mouth": ([(65, 96), (65, 90), (64, 83)], 6.0, 6.0),
-    "neck_w":     ([(48, 70), (42, 72), (38, 73)], 5.0, 5.0),
-    "neck_e":     ([(82, 70), (88, 72), (92, 73)], 5.0, 5.0),
-    "neck_n":     ([(65, 54), (61, 47), (68, 40), (65, 33)], 5.0, 5.0),
-    "w_up":       ([(24, 63), (21, 57), (19, 53)], 3.6, 3.6),
-    "e_up":       ([(106, 63), (109, 57), (111, 53)], 3.6, 3.6),
-    "w_nurs":     ([(19, 41), (23, 34), (29, 31)], 3.6, 3.6),
-    "e_nurs":     ([(111, 41), (107, 34), (101, 31)], 3.6, 3.6),
-    "w_spire":    ([(38, 24), (46, 22), (52, 21)], 3.6, 3.6),
-    "e_spire":    ([(92, 24), (84, 22), (78, 21)], 3.6, 3.6),
-}
-BOSSES = {}
-CHESTS = []
+
+CHESTS = [(24, 98), (106, 98), (75, 6), (20, 29), (16, 48)]
+PACKS = []        # its trash is random, from its table
+PLANS[NAME].update(region=REGION, slug=SLUG[NAME], baked=BAKED, desc=DESC[NAME], effects=EFFECTS, packs=PACKS, chests=CHESTS, fixed_spawns=False,
+                   door=PORTAL, size=(130, 116))
+KIT = CaveKit("widows_lair", PLANS)
+SKIPPED = KIT.E.SKIPPED
 
 
-def build_widows():
-    zone = Tilemap("Widow's Lair", W, H,
-                   "A hive of silk and broken ribs: spiders bud off one great web-heart, and a matriarch waits at the top.")
-    zone.is_cave = True
-    zone.region = "Silverpine North"
-    zone.fixed_spawns = False
-    L = CaveLayout(zone, (PORTAL[0], PORTAL[1] - 2))
-    b = L.b
-    for i, (key, (pts, w0, w1)) in enumerate(PATHS.items()):
-        tube(b, pts, w0, w1, ph=0.4 + i * 0.8)
-    for key, (cx, cy, rx, ry, rot, ph, _n) in ROOMS.items():
-        cavern(b, cx, cy, rx, ry, rot, ph)
-    # side lobes that make the hub and spire read as many-celled
-    for (cx, cy, rx, ry, rot, ph) in ((52, 78, 7, 6, 0, 0.2), (78, 78, 7, 6, 0, 1.0), (65, 56, 8, 5, 0, 2.2),
-                                      (46, 18, 8, 6, 0, 1.4), (84, 18, 8, 6, 0, 2.6), (65, 9, 11, 4, 0, 0.9)):
-        cavern(b, cx, cy, rx, ry, rot, ph)
-    px, py = PORTAL
-    zone.collision_layer[py][px] = None
-    zone.collision_layer[py - 1][px] = None
-    L.mark("portal", px, py)
-
-    bosses = [(28, 70, "Broodmother Silka"), (102, 70, "Weaver Skitter"), (65, 16, "Matriarch Velaxis")]
-    for (x, y, n) in bosses:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((n, x, y))
-        L.mark("boss_marker", x, y)
-    BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in bosses})
-    zone.boss_position = (65, 16)
-    zone.boss_positions = list(bosses)
-    chests = [(17, 47), (113, 47), (79, 13)]
-    for c in chests:
-        if not zone.is_walkable(*c):
-            raise AssertionError(("chest", c))
-        L.mark("chest", *c)
-    CHESTS[:] = chests
-
-    zone.add_subzone("Widow's Lair", 0, 0, W, H)
-    for key, (cx, cy, rx, ry, rot, ph, name) in ROOMS.items():
-        zone.add_subzone(name, int(cx - rx - 2), int(cy - ry - 2), int(2 * rx + 4), int(2 * ry + 4))
-    return zone, L
-
-
-def finish(zone, L):
-    targets = [PORTAL] + list(BOSSES.values()) + list(CHESTS)
-    return L.finish(targets)
-
-
-def dress(zone, L):
-    p = L.prop
-    R = ROOMS
-
-    def D(name, cx, by, h, **kw):
-        kw.setdefault("where", DEN)
-        return p(name, cx, by, h, **kw)
-    # ---- the Silk Mouth: a curtain across the throat, a few husks of the unlucky
-    mx, my = R["mouth"][:2]
-    p("web_curtain", 65, 93, 5, near_ok=True)
-    p("spider_husk", mx - 8, my + 2, 4)
-    p("web_tangle", mx + 9, my - 2, 3)
-    p("cocoon_victim", mx - 4, my - 4, 5, solid="core")
-    # ---- the Web Heart: a great web boulder at the centre, cocoons around it
-    hx, hy = R["hub"][:2]
-    p("den_web_boulder", hx, hy - 2, 7, solid="core", avoid=1)
-    p("den_web_cocoon", hx - 12, hy + 3, 5, solid="core")
-    p("den_web_cocoon", hx + 12, hy + 4, 5, solid="core")
-    p("cocoon_victim", hx - 7, hy - 9, 5, solid="core")
-    p("web_tangle", hx + 8, hy + 9, 3)
-    p("den_glow_mushrooms", hx - 15, hy - 3, 3)
-    # ---- Silka's Egg Chamber: eggs and shell, a nest mound under her
-    sx, sy = R["silka"][:2]
-    p("den_egg_cluster", sx - 9, sy - 4, 5, solid="core")
-    p("den_egg_cluster", sx + 9, sy + 3, 5, solid="core")
-    p("den_eggshell_pile", sx - 3, sy + 8, 3)
-    p("den_nest_mound", sx, sy - 1, 5, solid="core", avoid=1)
-    p("spider_husk", sx + 10, sy - 7, 4)
-    # ---- Skitter's Lair: the weaver's hanging larder
-    kx, ky = R["skitter"][:2]
-    p("den_web_wall", kx, ky - 9, 6, solid="core")
-    p("cocoon_victim", kx - 10, ky + 4, 5, solid="core")
-    p("cocoon_victim", kx + 8, ky - 5, 5, solid="core")
-    p("web_tangle", kx + 11, ky + 7, 3)
-    p("den_leg_bones", kx - 4, ky + 9, 3)
-    # ---- the larder / husk pit: one centrepiece each
-    p("skull_pile", R["larder"][0] + 2, R["larder"][1] + 3, 3, solid="core")
-    p("cocoon_victim", R["larder"][0] + 4, R["larder"][1] + 2, 4, solid="core")
-    p("den_chitin_husk", R["pit"][0] - 2, R["pit"][1] + 3, 3, solid="core")
-    p("spider_husk", R["pit"][0] + 4, R["pit"][1] - 3, 4)
-    # ---- nurseries: eggs only
-    for key in ("nurs_w", "nurs_e"):
-        nx, ny = R[key][:2]
-        p("den_egg_cluster", nx - 3, ny + 1, 5, solid="core")
-        p("den_eggshell_pile", nx + 4, ny + 3, 3)
-    # ---- Matriarch's Spire: her nest, a ring of cocoons
-    vx, vy = R["spire"][:2]
-    p("spider_nest", vx, vy - 8, 9, solid="core", avoid=1)
-    p("den_web_cocoon", vx - 15, vy + 3, 5, solid="core")
-    p("den_web_cocoon", vx + 15, vy + 3, 5, solid="core")
-    p("cocoon_victim", vx - 9, vy + 8, 5, solid="core")
-    p("skull_pile", vx + 11, vy + 8, 3)
-    p("web_curtain", 65, 35, 5, near_ok=True)
-    return zone, L
+def build(name=NAME):
+    return KIT.build(name)
 
 
 def generate_widows_lair():
-    zone, L = build_widows()
-    dress(zone, L)
-    finish(zone, L)
-    register_baked(zone, BAKED)
-    return zone
-
-
-def build_widows_baked():
-    zone, L = build_widows()
-    dress(zone, L)
-    finish(zone, L)
-    return zone, L
+    return KIT.generate(NAME)
 
 
 if __name__ == "__main__":
-    import sys
-    from PIL import Image
-    zone, L = build_widows_baked()
-    im = Image.new("RGB", (W, H), (30, 28, 34))
-    for y in range(H):
-        for x in range(W):
-            if zone.is_walkable(x, y):
-                im.putpixel((x, y), (120, 150, 110))
-    for (x, y) in BOSSES.values():
-        im.putpixel((x, y), (255, 60, 60))
-    for (x, y) in CHESTS:
-        im.putpixel((x, y), (255, 220, 60))
-    im.putpixel(PORTAL, (255, 0, 255))
-    out = sys.argv[1] if len(sys.argv) > 1 else "/tmp/widows_shape.png"
-    im.resize((W * 6, H * 6), Image.NEAREST).save(out)
-    print(out, "skipped", [s for s in L.skipped][:20])
+    z = generate_widows_lair()
+    print(NAME, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(getattr(z, "trash_spawns", None) or []), "| skipped", [k[1:] for k in SKIPPED])

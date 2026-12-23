@@ -1,311 +1,119 @@
 """
-Hand-built Broodspiral (240x240): the silithid hive that spirals down into the earth under the Southern Barrens.
+Hand-built THE BROODSPIRAL: the silithid hive under the Southern Barrens. Carapace Warden 19, the Broodkeeper 21, Larval Broodguard 22 and
+the Broodspiral Queen 24, with three rares in the side cells.
 
-ARCHETYPE: THE SPIRAL (Kyle: "keep the spiral look").  The original design is kept exactly - an Archimedean
-corridor r = 15 + 6.5*theta winding 2.2 turns inward from the entrance (152,220) to the Queen's Hollow at the
-centre (120,120), same boss stations, same room names, same hive/resin/larval/queen art - but drawn as living
-tunnel: breathing width, a wobbling centreline, organic rotated chambers instead of rectangles, and radial
-NURSERIES (dead-end side chambers in the rock between the arms) that hold the named rares and the chests.
+It was one long spiral corridor. Kyle, when it was first built: "keep the spiral look". Kyle, 22 Dec 2026: "I don't like tight spirals. Once in a
+while, fine. But always keep in mind [movement]." So the spiral's still there and you don't have to walk it: it's a line of resin in the floor,
+winding in to the Queen, and the hive round it is a comb of six-sided cells you can cross any way you like. Rebuilt 22 Dec 2026 on
+tools/cave_kit.py.
 
-  Carapace Warden     L19  outer ring   (1.5 turns out, west side)         Outer Ring
-  The Broodkeeper     L21  mid ring     (0.8 turns out, north side)        Brood Chamber
-  Larval Broodguard   L22  the screen   (0.35 turns out, south-west)      Larval Screen
-  Broodspiral Queen   L24  dead centre                                     Queen's Hollow
-  rares (pinned in nurseries): Mother Amberwing L20, Gnash the Hollow-Maw L22, Chitterlord Skrix L23
+What you remember: it's a honeycomb, and the honey's lit.
 
-TRASH IS HAND-PLACED (Kyle: multi-boss dungeons place their trash room by room; caves/keeps use random rolls).
-`TRASH` below becomes zone.trash_spawns (world/cave_spawns.py) - no respawns until you leave and re-enter, levels
-ramp with depth.  `fixed_spawns` stays True (a real dungeon).
-
-HARD CONTRACTS (world/portal_manager.py): portal (152,220) <-> Southern Barrens (225,220); arrival = 2 north.
-Prop rule (Kyle): less is more; props logical for the room; a few centrepieces.
+HARD CONTRACTS (world/portal_manager.py)
+  portal (152,220) <-> Southern Barrens (225,220); you arrive two north of it.
 """
 import math
 
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, DP, register_baked  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
-BP = "assets/tiles/broodspiral/props/"
+NAME = "The Broodspiral"
+REGION = "Southern Barrens"
 BAKED = "assets/tiles/broodspiral/baked"
-W = H = 240
-CX, CY = 120, 120
-A, B = 15.0, 6.5
-TURNS = 2.2
-TH_MAX = TURNS * 2 * math.pi
 PORTAL = (152, 220)
+SLUG = {NAME: "broodspiral"}
+DESC = {NAME: "The silithid hive under the south of the Barrens. It's built like a comb, six-sided cells one against the next, and a line of resin "
+              "as bright as honey winds in through all of them to the Queen."}
+EFFECTS = {}
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
 
 
-def sp(theta, wob=True):
-    """Spiral centreline point, with a slow radial wobble so the arms breathe."""
-    r = A + B * theta
-    off = (1.3 * math.sin(2.7 * theta + 0.4) + 0.7 * math.sin(6.1 * theta + 1.3)) if wob else 0.0
-    r += off
-    return (CX + r * math.cos(theta), CY + r * math.sin(theta))
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
 
 
-def rot_deg(theta):
-    return math.degrees(theta) + 90.0           # tangent direction
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
 
 
-def radial(theta, dist):
-    """Point `dist` tiles outward (+) / inward (-) of the arm at theta."""
-    x, y = sp(theta)
-    return (x + dist * math.cos(theta), y + dist * math.sin(theta))
+def _line(x0, y0, x1, y1, w=2.0):
+    """A straight line on the floor, from one point to another."""
+    far = math.hypot(x1 - x0, y1 - y0)
+    dx, dy = (y1 - y0) / far * w / 2, -(x1 - x0) / far * w / 2
+    return poly((x0 + dx, y0 + dy), (x1 + dx, y1 + dy), (x1 - dx, y1 - dy), (x0 - dx, y0 - dy))
 
 
-# ---- stations (theta, same radii as the original dungeon) ----------------------------------------------
-TH_WARDEN = 1.5 * 2 * math.pi
-TH_KEEPER = 0.8 * 2 * math.pi
-TH_GUARD = 0.35 * 2 * math.pi
+BM = "broodspiral/materials/"
+_R = 20.0
 
-# ---- nurseries: (key, theta on the arm, side +1 out/-1 in, distance, tangential r, radial r, phase, rot offset)
-NOOKS = {
-    "amberwing": dict(theta=11.2, side=-1, dist=20, rt=10, rr=6.5, ph=0.7, name="Amberwing's Nursery"),
-    "gnash":     dict(theta=7.1, side=-1, dist=20, rt=11, rr=7.0, ph=1.9, name="The Hollow-Maw Pit"),
-    "skrix":     dict(theta=3.4, side=+1, dist=20, rt=10, rr=6.5, ph=2.6, name="Skrix's Roost"),
-    "eggs":      dict(theta=12.9, side=-1, dist=20, rt=9, rr=6.0, ph=3.3, name="The Egg Chamber"),
+
+def _hex(cx, cy, r=_R):
+    return poly((cx - r, cy), (cx - r / 2, cy - r * .87), (cx + r / 2, cy - r * .87), (cx + r, cy), (cx + r / 2, cy + r * .87), (cx - r / 2, cy + r * .87))
+
+
+#: the comb: cell -> where it is, and what it is if it has a name
+_COMB = {"b": (125, 195), "c": (158, 176), "The Egg Chamber": (191, 195), "The Outer Ring": (92, 176), "d": (59, 157), "Skrix's Roost": (59, 119), "The Hollow-Maw Pit": (191, 157), "e": (125, 157), "f": (92, 138),
+         "The Larval Screen": (158, 138), "g": (92, 100), "The Brood Chamber": (92, 62), "Amberwing's Nursery": (125, 43), "h": (158, 62), "i": (158, 100), "The Queen's Hollow": (125, 119), "j": (59, 81), "k": (191, 81), "l": (125, 81), "m": (191, 119)}
+_WAYS = [("c", (158, 206)), ("b", (150, 206)), ("b", "The Outer Ring"), ("c", "The Egg Chamber"), ("c", "The Hollow-Maw Pit"), ("c", "e"), ("e", "The Outer Ring"), ("e", "f"), ("The Outer Ring", "d"), ("d", "Skrix's Roost"), ("Skrix's Roost", "g"), ("f", "g"), ("g", "The Brood Chamber"), ("The Brood Chamber", "Amberwing's Nursery"),
+         ("Amberwing's Nursery", "h"), ("h", "i"), ("i", "The Larval Screen"), ("The Hollow-Maw Pit", "The Larval Screen"), ("The Larval Screen", "The Queen's Hollow"), ("g", "The Queen's Hollow"), ("j", "g"), ("j", "The Brood Chamber"), ("h", "k"), ("k", "m"), ("m", "The Larval Screen"), ("l", "h"), ("l", "g"), ("l", "Amberwing's Nursery")]
+_at = lambda c: _COMB[c] if isinstance(c, str) else c
+_CELL = {"b": "hive", "c": "hive", "d": "hive", "e": "hive", "f": "resin", "g": "hive", "h": "hive", "i": "resin", "j": "larval", "k": "larval", "l": "resin", "m": "hive", "The Egg Chamber": "larval", "The Larval Screen": "larval", "Amberwing's Nursery": "larval", "The Queen's Hollow": "queen"}
+
+
+def _spiral():
+    """The resin line: from the Queen outward, only where there's a cell under it."""
+    pts = [(125 + (9 + 11.6 * a) * math.cos(a + 1.9), 119 + (9 + 11.0 * a) * math.sin(a + 1.9)) for a in (i * .13 for i in range(0, 78))]
+    inside = lambda p: any(math.hypot(p[0] - x, p[1] - y) < 18.6 for x, y in _COMB.values())
+    return [(a, b) for a, b in zip(pts, pts[1:]) if inside(a) and inside(b)]
+
+
+_HIVE = [("si_hive_chimney", 6), ("sf_chitin_spire", 5), ("sf_resin_growth", 4), ("sf_carapace_heap", 3)]
+_EGGS = [("sf_egg_cluster", 4), ("sf_hive_mound", 4), ("sf_egg_cluster", 5), ("sf_resin_growth", 4)]
+PLANS = {
+    NAME: dict(
+        seed=1191, size=(240, 240), start=(152, 215),
+        rooms={"_in": room(poly((140, 196), (172, 196), (184, 209), (174, 222), (138, 222), (128, 209)), "hive", **_quiet), **{(n if len(n) > 1 else "_" + n): room(_hex(*c, 23 if n == "The Queen's Hollow" else _R), _CELL.get(n, "hive"), edge=(_EGGS if _CELL.get(n) == "larval" else _HIVE)) for n, c in _COMB.items()},
+               **{f"_s{i}": room(_line(*a, *b, 3.2), "honey", **_quiet) for i, (a, b) in enumerate(_spiral())},
+               "_c1": room(_hex(224, 214, 9), "larval", **_quiet), "_c2": room(_hex(59, 195, 9), "larval", **_quiet), "_c3": room(_hex(26, 138, 9), "larval", **_quiet), "_c4": room(_hex(224, 62, 9), "larval", **_quiet)},
+        links=[*[([_at(a), _at(b)], 11, "hive") for a, b in _WAYS], ([(200, 200), (222, 213)], 6, "hive"), ([(82, 184), (61, 194)], 6, "hive"), ([(50, 148), (28, 138)], 6, "hive"), ([(200, 76), (222, 63)], 6, "hive")],
+        glows=[("honey", (255, 170, 50), 2.4, .34), ("queen", (255, 120, 40), 1.6, .10)],
+        floors={"hive": (BM + "hive_floor", .84), "resin": (BM + "resin_floor", .84), "larval": (BM + "larval_floor", .62), "queen": (BM + "resin_floor", .66), "honey": ("feralas/ground/fe_resin_crust", 1.15)}, walls={"wall": (BM + "chitin_wall", .50)}, cfg=dict(ao=0.40, lip_col=(0.80, 0.52, 0.26), deep_dark=0.40),
+        bosses=[(92, 176, "Carapace Warden"), (92, 62, "The Broodkeeper"), (158, 138, "Larval Broodguard"), (125, 117, "Broodspiral Queen"), (125, 43, "Mother Amberwing"), (196, 166, "Gnash the Hollow-Maw"), (59, 119, "Chitterlord Skrix")], final="Broodspiral Queen",
+        dressing=[*_ring("si_hive_crystal", 6, 125, 119, 17, 14, (30, 150, 210, 330)), ("si_hive_crystal_large", 125, 105, 9, "core"), ("sf_hive_mound", 125, 133, 6, "core"), ("sf_egg_cluster", 84, 52, 6, "core"), ("sf_egg_cluster", 101, 52, 6, "core"), ("sf_egg_cluster", 117, 34, 6, "core"), ("sf_egg_cluster", 133, 34, 6, "core"), *_ring("web_curtain", 5, 158, 138, 14, 12, (60, 120, 240, 300)), ("sf_tunnel_mouth", 191, 146, 6, "core"), ("den_leg_bones", 184, 164, 4, "core")],
+        bits=[("sf_carapace_heap", 2), ("bones_3", 1)]),
 }
 
-BOSSES = {}          # filled by build
-CHESTS = []
-TRASH = []           # filled by build (hand-placed packs)
+CHESTS = [(158, 176), (224, 214), (59, 195), (26, 138), (224, 62), (115, 27), (87, 46), (49, 103)]
+PACKS = [        # (level, [(x, y, who[, a level of their own])])
+        (19, [(71, 114, "Silithid Guardian"), (70, 114, "Silithid Guardian"), (71, 112, "Silithid Guardian"), (71, 116, "Silithid Stinger")]),
+        (20, [(79, 167, "Hive Drone", 19), (77, 167, "Resin Spitter"), (79, 169, "Hive Skulker")]),
+        (20, [(158, 121, "Brood Tender"), (156, 121, "Silithid Guardian"), (158, 122, "Silithid Stinger"), (160, 121, "Brood Tender")]),
+        (18, [(81, 67, "Hive Skulker"), (79, 67, "Hive Drone", 20), (81, 69, "Silithid Guardian"), (80, 65, "Silithid Stinger", 19)]),
+        (21, [(107, 56, "Hive Drone"), (107, 54, "Hive Skulker"), (109, 56, "Carapace Crusher"), (105, 54, "Silithid Guardian")]),
+        (21, [(94, 78, "Brood Tender"), (92, 78, "Silithid Guardian"), (94, 77, "Hive Drone"), (96, 78, "Carapace Crusher")]),
+        (21, [(86, 74, "Brood Tender"), (85, 74, "Hive Drone"), (86, 72, "Hive Skulker"), (86, 76, "Hive Skulker")]),
+        (21, [(76, 70, "Gorged Larva"), (76, 72, "Carapace Crusher"), (78, 70, "Hive Drone")]),
+        (22, [(58, 132, "Hive Skulker"), (58, 130, "Resin Spitter"), (58, 134, "Carapace Crusher"), (59, 132, "Carapace Crusher")]),
+        (22, [(172, 144, "Amber Sentinel"), (170, 144, "Brood Tender"), (172, 146, "Resin Spitter")]),
+        (22, [(144, 136, "Gorged Larva"), (142, 136, "Hive Weaver"), (144, 134, "Amber Sentinel", 23)]),
+        (23, [(113, 117, "Carapace Crusher"), (111, 117, "Hive Weaver"), (113, 119, "Amber Sentinel", 22)]),
+        (23, [(138, 119, "Amber Sentinel"), (137, 119, "Brood Tender"), (138, 117, "Gorged Larva"), (138, 121, "Silithid Guardian")]),
+        (23, [(119, 129, "Gorged Larva"), (118, 129, "Amber Sentinel"), (119, 127, "Hive Drone"), (119, 131, "Amber Sentinel")]),
+]
+PLANS[NAME].update(region=REGION, slug=SLUG[NAME], baked=BAKED, desc=DESC[NAME], effects=EFFECTS, packs=PACKS, chests=CHESTS, fixed_spawns=True,
+                   door=PORTAL, size=(240, 240))
+KIT = CaveKit("broodspiral", PLANS)
+SKIPPED = KIT.E.SKIPPED
 
 
-def _near_walkable(zone, x, y, rad=4):
-    best = None
-    for dy in range(-rad, rad + 1):
-        for dx in range(-rad, rad + 1):
-            if zone.is_walkable(int(x) + dx, int(y) + dy):
-                d = dx * dx + dy * dy
-                if best is None or d < best[0]:
-                    best = (d, int(x) + dx, int(y) + dy)
-    return None if best is None else (best[1], best[2])
-
-
-def build_broodspiral():
-    zone = Tilemap("The Broodspiral", W, H,
-                   "A silithid hive spiraling down into the earth south of the quilboar lands. "
-                   "Something ancient wakes at its center.")
-    zone.is_cave = True
-    zone.region = "Southern Barrens"
-    L = CaveLayout(zone, (PORTAL[0], PORTAL[1] - 2))
-    b = L.b
-
-    # ------------------------------------------------------------ the spiral tunnel
-    pts, th = [], TH_MAX
-    while th > 0.05:
-        pts.append(sp(th))
-        th -= 0.14
-    pts.append(sp(0.05))
-    pts = [(round(x, 1), round(y, 1)) for (x, y) in pts]
-    tube(b, pts, 5.6, 4.6, ph=0.6)
-
-    # entrance chamber: the hive mouth
-    cavern(b, 152, 215, 11, 7.5, -12, 0.4)
-
-    # ------------------------------------------------------------ boss chambers (organic, rotated along the arm)
-    wx, wy = sp(TH_WARDEN)
-    cavern(b, wx, wy, 15, 11.5, rot_deg(TH_WARDEN), 0.9)                  # Carapace Warden's hall
-    kx, ky = sp(TH_KEEPER)
-    cavern(b, kx, ky, 15.5, 12, rot_deg(TH_KEEPER), 1.6)                  # The Broodkeeper's brood chamber
-    gx, gy = sp(TH_GUARD)
-    cavern(b, gx, gy, 14, 10.5, rot_deg(TH_GUARD), 2.3)                   # the Larval Screen
-    cavern(b, CX, CY, 17.5, 16, 0, 0.5)                                   # the Queen's Hollow
-
-    # ------------------------------------------------------------ nurseries (radial side chambers)
-    nook_pos = {}
-    for key, n in NOOKS.items():
-        ax, ay = sp(n["theta"])
-        nx, ny = radial(n["theta"], n["side"] * n["dist"])
-        cavern(b, nx, ny, n["rt"], n["rr"], rot_deg(n["theta"]), n["ph"])
-        tube(b, [(ax, ay), ((ax + nx) / 2 + 0.8, (ay + ny) / 2 - 0.8), (nx, ny)], 3.6, 3.6, ph=n["ph"])
-        nook_pos[key] = (round(nx), round(ny))
-
-    # ------------------------------------------------------------ markers
-    px, py = PORTAL
-    zone.collision_layer[py][px] = None
-    zone.collision_layer[py - 1][px] = None
-    L.mark("portal", px, py)
-
-    bosses = [
-        (round(wx), round(wy) - 2, "Carapace Warden"),
-        (round(kx), round(ky) - 2, "The Broodkeeper"),
-        (round(gx), round(gy) - 2, "Larval Broodguard"),
-        (CX, CY - 3, "Broodspiral Queen"),
-        (nook_pos["amberwing"][0], nook_pos["amberwing"][1], "Mother Amberwing"),
-        (nook_pos["gnash"][0], nook_pos["gnash"][1], "Gnash the Hollow-Maw"),
-        (nook_pos["skrix"][0], nook_pos["skrix"][1], "Chitterlord Skrix"),
-    ]
-    fixed = []
-    for (x, y, n) in bosses:
-        p = _near_walkable(zone, x, y)
-        assert p, (n, x, y)
-        fixed.append((p[0], p[1], n))
-        L.mark("boss_marker", p[0], p[1])
-    BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = (fixed[0][0], fixed[0][1])
-    zone.boss_positions = list(fixed)
-
-    chests = []
-    for key, dx, dy in (("amberwing", 4, 2), ("gnash", -5, 3), ("skrix", 4, 2), ("eggs", 0, 1)):
-        x, y = nook_pos[key]
-        p = _near_walkable(zone, x + dx, y + dy)
-        assert p, key
-        chests.append(p)
-    p = _near_walkable(zone, CX + 10, CY + 8)
-    chests.append(p)
-    CHESTS[:] = chests
-    for c in chests:
-        L.mark("chest", *c)
-
-    # ------------------------------------------------------------ subzones (display names, original ones kept)
-    def sub(name, x, y, rx, ry):
-        zone.add_subzone(name, int(x - rx), int(y - ry), int(2 * rx), int(2 * ry))
-    sub("The Outer Ring", wx, wy, 16, 13)
-    sub("The Brood Chamber", kx, ky, 17, 14)
-    sub("The Larval Screen", gx, gy, 15, 12)
-    sub("The Queen's Hollow", CX, CY, 19, 17)
-    for key, n in NOOKS.items():
-        x, y = nook_pos[key]
-        sub(n["name"], x, y, n["rt"] + 2, n["rr"] + 2)
-
-    # ------------------------------------------------------------ props: eggs where eggs belong, a few centrepieces
-    P = L.prop
-    # outer ring: the Warden's hall is an egg-guard post
-    P("egg_sac_cluster", int(wx) - 5, int(wy) + 6, 5, where=BP)
-    P("carapace_pile", int(wx) + 6, int(wy) - 5, 4, where=BP)
-    P("den_chitin_husk", int(wx) - 9, int(wy) - 3, 3)
-    P("den_eggshell_pile", int(wx) + 3, int(wy) + 8, 2)
-    # mid ring: the Broodkeeper's brood chamber - resin pillars flank its dais
-    P("resin_pillar", int(kx) - 7, int(ky) - 5, 6, where=BP, solid="core")
-    P("resin_pillar", int(kx) + 7, int(ky) - 5, 6, where=BP, solid="core")
-    P("den_nest_mound", int(kx) - 5, int(ky) + 6, 4)
-    P("den_nest_mound", int(kx) + 6, int(ky) + 6, 4)
-    P("den_egg_cluster", int(kx), int(ky) + 8, 3)
-    # larval screen: husks and a carapace heap
-    P("carapace_pile", int(gx) - 6, int(gy) + 4, 4, where=BP)
-    P("den_chitin_husk", int(gx) + 6, int(gy) + 3, 3)
-    P("den_eggshell_pile", int(gx) + 1, int(gy) + 8, 2)
-    P("den_leg_bones", int(gx) - 2, int(gy) - 7, 2)
-    # queen's hollow: the throne and a ring of pillars
-    P("queens_throne", CX, CY - 8, 8, where=BP, solid="core", avoid=1)
-    for a in (35, 85, 145, 215, 275, 325):
-        P("resin_pillar", round(CX + 13 * math.cos(math.radians(a))), round(CY + 11 * math.sin(math.radians(a))) + 3, 6,
-          where=BP, solid="core")
-    P("den_nest_mound", CX - 4, CY + 11, 4)
-    P("den_nest_mound", CX + 9, CY + 5, 4)
-    P("den_egg_cluster", CX + 2, CY + 9, 3)
-    # nurseries
-    ax, ay = nook_pos["amberwing"]
-    P("egg_sac_cluster", ax - 3, ay + 3, 5, where=BP)
-    P("den_egg_cluster", ax + 6, ay - 2, 3)
-    P("den_web_cocoon", ax - 6, ay - 2, 3)
-    gx2, gy2 = nook_pos["gnash"]
-    P("den_burrow_hole", gx2 + 4, gy2 + 3, 3)
-    P("den_leg_bones", gx2 - 5, gy2 - 2, 2)
-    P("carapace_pile", gx2 - 6, gy2 + 4, 4, where=BP)
-    P("den_stalagmites", gx2 + 8, gy2 - 3, 3)
-    sx, sy = nook_pos["skrix"]
-    P("resin_pillar", sx - 5, sy - 3, 6, where=BP, solid="core")
-    P("den_web_boulder", sx + 6, sy + 3, 3)
-    P("den_glow_mushrooms", sx - 3, sy + 4, 2)
-    ex, ey = nook_pos["eggs"]
-    P("egg_sac_cluster", ex - 3, ey + 2, 5, where=BP)
-    P("den_egg_cluster", ex + 4, ey + 3, 3)
-    P("den_egg_cluster", ex - 6, ey - 1, 3)
-    P("den_eggshell_pile", ex + 2, ey - 3, 2)
-    # entrance: a few husks of the unlucky
-    P("den_dead_recruit", 146, 213, 3)
-    P("den_chitin_husk", 158, 211, 3)
-    P("den_torch", 143, 218, 4)
-    # sparse corridor dressing (logical: glow-mushrooms and husks on the arms)
-    for th_, k in ((12.4, 0), (10.9, 1), (9.0, 2), (7.7, 0), (6.4, 1), (4.7, 2), (3.7, 0), (2.9, 1), (1.4, 2), (0.9, 0)):
-        x, y = sp(th_)
-        name = ("den_glow_mushrooms", "den_chitin_husk", "den_leg_bones")[k]
-        P(name, round(x) + 2, round(y) + 2, 2 if name != "den_chitin_husk" else 3)
-
-    # ------------------------------------------------------------ HAND-PLACED TRASH (room by room, depth ramps level)
-    def pack(theta, members, lateral=1.4):
-        """Members stand side by side across the tunnel at `theta` (name, level)."""
-        x0, y0 = sp(theta, wob=True)
-        tx, ty = -math.sin(theta), math.cos(theta)          # tangent
-        nx_, ny_ = math.cos(theta), math.sin(theta)         # radial
-        for i, (name, lvl) in enumerate(members):
-            lat = (i - (len(members) - 1) / 2.0) * lateral * 1.7
-            along = (i % 2) * 1.6 - 0.8
-            p = _near_walkable(zone, x0 + nx_ * lat + tx * along, y0 + ny_ * lat + ty * along, rad=3)
-            if p is None:
-                raise AssertionError(f"pack at theta={theta}: no floor for {name}")
-            if any(max(abs(p[0] - q[0]), abs(p[1] - q[1])) < 2 for q in [(t[0], t[1]) for t in TRASH]):
-                p = _near_walkable(zone, p[0] + 2, p[1] + 2, rad=3) or p
-            TRASH.append((p[0], p[1], name, lvl))
-
-    def room_pack(cx_, cy_, members, spread=5.0, start=0.0):
-        n = len(members)
-        for i, (name, lvl) in enumerate(members):
-            a = start + 2 * math.pi * i / n
-            p = _near_walkable(zone, cx_ + spread * math.cos(a), cy_ + spread * math.sin(a), rad=3)
-            if p is None:
-                raise AssertionError(f"room pack at {cx_},{cy_}: no floor for {name}")
-            TRASH.append((p[0], p[1], name, lvl))
-
-    TRASH.clear()
-    G, D, K, Sk, St = "Silithid Guardian", "Hive Drone", "Brood Tender", "Hive Skulker", "Silithid Stinger"
-    Sp, Cr, Lv, Wv, Se = "Resin Spitter", "Carapace Crusher", "Gorged Larva", "Hive Weaver", "Amber Sentinel"
-    # ---- outer ring (18-19): drones and guardians, the hive's rank and file
-    pack(13.1, [(D, 18), (Sk, 18)])
-    pack(12.3, [(G, 18), (Sk, 18)])
-    pack(11.5, [(Sk, 19), (Sk, 19)])
-    pack(10.8, [(St, 19), (G, 19)])
-    pack(10.1, [(G, 19), (G, 19)])
-    room_pack(wx, wy, [(D, 19), (G, 19), (St, 19)], spread=8.0, start=0.3)             # the Warden's egg-guards
-    # ---- mid ring (20-21): spitters, skulkers and the first tenders
-    pack(8.8, [(Sk, 20), (Sp, 20)])
-    pack(8.1, [(St, 20), (K, 20)])
-    pack(7.5, [(K, 20), (G, 20), (G, 20)])
-    pack(6.7, [(Sp, 20), (K, 20), (D, 20)])
-    pack(6.1, [(Cr, 21), (G, 21)])
-    pack(5.6, [(Cr, 21), (G, 21)])
-    room_pack(kx, ky, [(K, 21), (K, 21), (D, 21), (D, 21)], spread=8.5, start=0.6)        # the Broodkeeper's attendants
-    # ---- the screen (22): larvae, weavers, sentinels
-    pack(4.5, [(Cr, 21), (Lv, 21)])
-    pack(3.9, [(Cr, 22), (Sp, 22)])
-    pack(3.4, [(Cr, 22), (Sk, 22)])
-    pack(2.95, [(Se, 22), (K, 22)])
-    room_pack(gx, gy, [(Lv, 22), (Wv, 22), (Sp, 22)], spread=7.5, start=0.9)              # larvae in their nursery
-    # ---- the last approach (23): queen's own guard
-    pack(1.7, [(Se, 22), (Se, 23)])
-    pack(1.2, [(Wv, 23), (Cr, 23)])
-    pack(0.7, [(Se, 23), (Lv, 23), (Lv, 23)])
-    room_pack(CX, CY, [(Se, 23), (Se, 23)], spread=11.0, start=2.4)                       # sentinels at the throne
-    # ---- nurseries
-    for key, members in (("amberwing", [(D, 20), (D, 20)]), ("gnash", [(Wv, 22), (Sp, 22)]),
-                         ("skrix", [(Wv, 23), (Wv, 23)]), ("eggs", [(D, 20), (D, 20), (K, 21)])):
-        x, y = nook_pos[key]
-        room_pack(x, y, members, spread=3.8, start=1.1)
-    zone.trash_spawns = list(TRASH)
-    return zone, L
-
-
-def finish(zone, L):
-    targets = [PORTAL] + [(x, y) for (x, y) in BOSSES.values()] + list(CHESTS)
-    return L.finish(targets)
+def build(name=NAME):
+    return KIT.build(name)
 
 
 def generate_the_broodspiral():
-    zone, L = build_broodspiral()
-    finish(zone, L)
-    register_baked(zone, BAKED)
-    return zone
+    return KIT.generate(NAME)
 
 
-BAKED_FMT = BAKED                      # bake_durotar_caves.bake_spec does C.BAKED.format(slug); no placeholder = fixed dir
-
-
-def build_broodspiral_baked():
-    """(zone, layout) with flood-fill QA done - what the baker paints from."""
-    zone, L = build_broodspiral()
-    finish(zone, L)
-    return zone, L
+if __name__ == "__main__":
+    z = generate_the_broodspiral()
+    print(NAME, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in SKIPPED])

@@ -1,169 +1,78 @@
 """
-Hand-built Shadowpine Altar (150x130): the curse-ritual caverns under Fenris Isle's western ridge.  A CAVE (random trash, pinned bosses).
+Hand-built SHADOWPINE ALTAR: the caverns of the curse under Fenris Isle's western ridge. Bonewarden Aldric 21, Curse Keeper Tael 22 and Alpha
+Fenris 24. Its trash is random.
 
-ARCHETYPE: THE SERPENTINE PROCESSION.  The way up is one long S: from the mouth in the south the processional goes WEST to the Bone Circle,
-doubles back EAST to the Moon Circle, then climbs NORTH-WEST to the Altar Ring at the top - and every circle can be skipped by one of two
-loop-roads (an east shore road from the mouth to the Moon Circle, a long west road from the Bone Circle to the Ring), so the three circles
-are a procession you may take whole or in part.  (Widow's Lair = a many-lobed comb, Ambermill = stacked towers, Shadowfang = stepped
-castle; this is a snaking pilgrim's road with a ring at the top.)
+THE PROCESSION, as it's always been: west from the mouth to the Bone Circle, back east to the Moon Circle, and north to the Altar Ring, with a road
+round either side for anyone who'd rather leave a circle out. Rebuilt 22 Dec 2026 on tools/cave_kit.py.
 
-  Bonewarden Aldric   L21  the Bone Circle  (west)     optional
-  Curse Keeper Tael   L22  the Moon Circle  (east)     optional
-  Alpha Fenris        L24  the Altar Ring   (north)    final boss; every route ends here
-  chests: the bone nook (W), the shore nook (E), the Ring's gallery
+What you remember: the moon gets bigger. There's one in the floor of every circle, and by the last one it's full.
 
-TRASH IS RANDOM (hand-placed mobs only in full dungeons).  `zone.fixed_spawns = False`; bosses pinned.
-
-HARD CONTRACTS (world/portal_manager.py): portal (75,115) <-> Fenris Isle (30,55); leaving a cave adds +3 to the destination, arrival into
-the cave is 2 tiles north of the registered tile.
+HARD CONTRACTS (world/portal_manager.py)
+  portal (75,115) <-> Fenris Isle (30,55). A cave's way out adds three to where you land.
 """
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, DP, register_baked  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube, disc
+import math
 
-CORR = "assets/tiles/ashenvale_corruption/props/"
-SKULL = "assets/tiles/skull_rock/props/"
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
+
+NAME = "Shadowpine Altar"
+REGION = "Fenris Isle"
 BAKED = "assets/tiles/shadowpine_altar/baked"
-W, H = 150, 130
 PORTAL = (75, 115)
+SLUG = {NAME: "shadowpine_altar"}
+DESC = {NAME: "The caverns under Fenris Isle where the curse was made. The road up goes through three circles with the moon laid out in white stone on the "
+              "floor of each, a sliver in the first, half of it in the second, and all of it where Fenris is."}
+EFFECTS = {}
+DS, CG, SK, UD, GV = "desolace/ground/ds_", "caelora/ground/cs_", "sky/ground/", "underdark/materials/ud_", "glittervein/_materials/"
+_quiet = dict(edge=[], bits=[])
 
-ROOMS = {                         # key: (cx, cy, rx, ry, rot, phase, name)
-    "mouth":  (75, 111, 11, 6, 0, 0.3, "The Altar Stair"),
-    "bone":   (36, 88, 17, 12, 0.2, 1.1, "The Bone Circle"),
-    "moon":   (112, 62, 18, 13, -0.2, 0.7, "The Moon Circle"),
-    "ring":   (75, 18, 28, 13, 0, 1.9, "The Altar Ring"),
+
+def _ring(prop, h, cx, cy, rx, ry, degs, how="core"):
+    return [(prop, round(cx + rx * math.cos(math.radians(d))), round(cy + ry * math.sin(math.radians(d))), h, how) for d in degs]
+
+
+def _rows(prop, h, xs, ys, how="core"):
+    return [(prop, x, y, h, how) for y in ys for x in xs]
+
+
+def _line(x0, y0, x1, y1, w=2.0):
+    """A straight line on the floor, from one point to another."""
+    far = math.hypot(x1 - x0, y1 - y0)
+    dx, dy = (y1 - y0) / far * w / 2, -(x1 - x0) / far * w / 2
+    return poly((x0 + dx, y0 + dy), (x1 + dx, y1 + dy), (x1 - dx, y1 - dy), (x0 - dx, y0 - dy))
+
+
+_BONE = [("dw_bone_heap", 4), ("rf_skull_spears", 4), ("den_leg_bones", 3), ("dw_many_ribs", 5)]
+_CURSE = [("ashx_nightmare_thorns", 5), ("dw_thornbush", 5), ("vot_dead_tree", 6), ("dw_crow_perch", 6)]
+PLANS = {
+    NAME: dict(
+        seed=1223, size=(150, 130), start=(75, 110),
+        rooms={"The Altar Stair": room(lobes((78, 106, 24, 12), (98, 102, 12, 9)), "earth", edge=_CURSE), "The Bone Circle": room(lobes((34, 84, 26, 18)), "earth", edge=_BONE), "The Moon Circle": room(lobes((112, 62, 27, 19)), "earth", edge=_CURSE), "The Altar Ring": room(lobes((74, 22, 40, 18), (48, 26, 16, 12), (100, 26, 16, 12)), "earth", edge=_CURSE),
+               "_m1": room(lobes((34, 84, 13, 10)), "moon", **_quiet), "_m1b": room(lobes((39, 82, 12, 9)), "earth", **_quiet), "_m2": room(lobes((112, 62, 13, 10)), "moon", **_quiet), "_m2b": room(rect(112, 51, 126, 73, 0), "earth", **_quiet), "_m3": room(lobes((74, 22, 15, 11)), "moon", **_quiet),
+               "_c1": room(lobes((14, 50, 9, 7)), "earth", **_quiet), "_c2": room(lobes((132, 104, 9, 7)), "earth", **_quiet), "_c3": room(lobes((136, 30, 9, 7)), "earth", **_quiet)},
+        links=[([(75, 110), (75, 115)], 9, "earth"), ([(60, 104), (46, 96)], 11, "earth"), ([(54, 78), (92, 66)], 11, "earth"), ([(100, 98), (110, 78)], 10, "earth"), ([(110, 46), (98, 34)], 11, "earth"), ([(28, 68), (30, 46), (44, 32)], 10, "earth"), ([(22, 70), (15, 54)], 6, "earth"), ([(108, 102), (128, 104)], 6, "earth"), ([(112, 26), (132, 29)], 6, "earth")],
+        glows=[("moon", (190, 210, 255), 4.0, .30)],
+        floors={"earth": ("plaguelands/ground/pl_scourge_cracked", .80), "moon": ("durotar_caves/materials/scholo_flag_dgsl", 1.75)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .90)}, cfg=dict(ao=0.44, lip_col=(0.52, 0.56, 0.70), deep_dark=0.40),
+        bosses=[(34, 82, "Bonewarden Aldric"), (112, 60, "Curse Keeper Tael"), (74, 20, "Alpha Fenris")], final="Alpha Fenris",
+        dressing=[*_ring("dw_gravestone", 5, 34, 84, 19, 14, (0, 60, 120, 180, 240, 300)), ("dw_bone_rock", 34, 72, 6, "core"), *_ring("vy_prayer_stone", 6, 112, 62, 20, 15, (0, 60, 120, 180, 240, 300)), ("dw_candle_shrine", 112, 48, 6, "core"), *_ring("worgen_gargoyle", 7, 74, 22, 24, 14, (20, 160, 200, 340)), ("ashx_demon_skull_altar", 74, 10, 8, "core"), *_ring("dw_iron_lamp", 6, 74, 22, 20, 14, (50, 130)), ("dw_iron_lamp", 66, 104, 6, "core"), ("dw_iron_lamp", 88, 108, 6, "core")],
+        bits=[("den_leg_bones", 1), ("bones_1", 1)]),
 }
-PATHS = {                         # name: (points, w0, w1)
-    "stair":     ([(75, 108), (71, 101), (60, 96), (50, 93)], 5.0, 4.4),
-    "first_turn": ([(38, 78), (46, 72), (66, 70), (90, 68), (98, 66)], 4.4, 4.4),
-    "second_turn": ([(114, 49), (108, 41), (92, 34), (82, 29)], 4.4, 4.6),
-    "east_shore": ([(81, 108), (98, 104), (116, 94), (124, 80), (122, 74)], 4.0, 4.0),
-    "west_road":  ([(24, 82), (18, 64), (24, 46), (40, 34), (58, 26), (66, 24)], 4.0, 4.2),
-}
-NOOKS = {                         # (cx, cy, rx, ry, rot, phase, name)
-    "bone_nook": (18, 56, 7, 6, 0, 0.5, "The Bone Nook"),
-    "shore_nook": (124, 98, 7, 6, 0, 1.4, "The Shore Nook"),
-    "gallery": (104, 20, 8, 6, 0, 2.3, "The Ring Gallery"),
-}
-BOSSES = {}
-CHESTS = []
+
+CHESTS = [(14, 50), (132, 104), (136, 30), (63, 6), (86, 6)]
+PACKS = []        # its trash is random, from its table
+PLANS[NAME].update(region=REGION, slug=SLUG[NAME], baked=BAKED, desc=DESC[NAME], effects=EFFECTS, packs=PACKS, chests=CHESTS, fixed_spawns=False,
+                   door=PORTAL, size=(150, 130))
+KIT = CaveKit("shadowpine_altar", PLANS)
+SKIPPED = KIT.E.SKIPPED
 
 
-def build_altar():
-    zone = Tilemap("Shadowpine Altar", W, H,
-                   "Moonlit ritual caverns: a snaking road of bone circles climbs to the altar where Fenris was cursed.")
-    zone.is_cave = True
-    zone.region = "Fenris Isle"
-    zone.fixed_spawns = False
-    L = CaveLayout(zone, (PORTAL[0], PORTAL[1] - 2))
-    b = L.b
-    for i, (key, (pts, w0, w1)) in enumerate(PATHS.items()):
-        tube(b, pts, w0, w1, ph=0.5 + i * 0.9)
-    for key, (cx, cy, rx, ry, rot, ph, _n) in ROOMS.items():
-        cavern(b, cx, cy, rx, ry, rot, ph)
-    for (cx, cy, rx, ry, rot, ph) in ((26, 98, 7, 5, 0, 0.4), (46, 82, 6, 5, 0, 1.3), (126, 70, 6, 5, 0, 2.0),
-                                      (98, 52, 7, 5, 0, 0.8), (50, 20, 7, 5, 0, 1.6), (102, 14, 7, 4, 0, 0.2)):
-        cavern(b, cx, cy, rx, ry, rot, ph)                      # lobes that make the circles read as caverns, not ovals
-    for key, (cx, cy, rx, ry, rot, ph, _n) in NOOKS.items():
-        cavern(b, cx, cy, rx, ry, rot, ph)
-    # the Altar Ring: four short stubs of standing stone around the great altar, the walkway left open
-    b.pillars((59, 91), (14, 22))
-    px, py = PORTAL
-    zone.collision_layer[py][px] = None
-    zone.collision_layer[py - 1][px] = None
-    L.mark("portal", px, py)
-
-    bosses = [(32, 86, "Bonewarden Aldric"), (112, 58, "Curse Keeper Tael"), (75, 12, "Alpha Fenris")]
-    for (x, y, n) in bosses:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((n, x, y))
-        L.mark("boss_marker", x, y)
-    BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in bosses})
-    zone.boss_position = (75, 12)
-    zone.boss_positions = list(bosses)
-    chests = [(18, 57), (124, 99), (104, 21)]
-    for c in chests:
-        if not zone.is_walkable(*c):
-            raise AssertionError(("chest", c))
-        L.mark("chest", *c)
-    CHESTS[:] = chests
-
-    zone.add_subzone("Shadowpine Altar", 0, 0, W, H)
-    for key, (cx, cy, rx, ry, rot, ph, name) in ROOMS.items():
-        zone.add_subzone(name, int(cx - rx - 2), int(cy - ry - 2), int(2 * rx + 4), int(2 * ry + 4))
-    return zone, L
-
-
-def finish(zone, L):
-    return L.finish([PORTAL] + list(BOSSES.values()) + list(CHESTS))
-
-
-def dress(zone, L):
-    p = L.prop
-    R = ROOMS
-    # ---- the Altar Stair: a bone-altar either side of the climb
-    mx, my = R["mouth"][:2]
-    p("bbc_candelabra", mx - 8, my - 2, 4, solid="core")
-    p("bbc_candelabra", mx + 8, my - 2, 4, solid="core")
-    p("skull_pile", mx + 6, my + 3, 3, solid="core")
-    # ---- the Bone Circle: a ritual circle at the centre, a bone heap, two sarcophagi against the rim
-    bx, by = R["bone"][:2]
-    p("ritual_circle", bx, by + 1, 9, near_ok=True)
-    p("bone_pile", bx - 11, by - 5, 4, where=SKULL, solid="core")
-    p("sarcophagus", bx + 11, by - 6, 3, solid="core")
-    p("sarcophagus", bx - 12, by + 6, 3, solid="core")
-    p("rf_skull_spears", bx + 12, by + 5, 4, solid="core")
-    # ---- the Moon Circle: the moonstone ring and its keepers' altars
-    qx, qy = R["moon"][:2]
-    p("ritual_circle", qx, qy + 1, 9, near_ok=True)
-    p("bbc_rune_pillar", qx - 12, qy - 5, 6, solid="core")
-    p("bbc_rune_pillar", qx + 12, qy - 5, 6, solid="core")
-    p("void_crystal_formation", qx + 13, qy + 6, 3, where=CORR, solid="core")
-    p("bbc_candelabra", qx - 11, qy + 6, 4, solid="core")
-    # ---- the Altar Ring: the great altar, candles at the compass points
-    rx_, ry_ = R["ring"][:2]
-    p("bbc_altar", rx_, ry_ + 3, 8, solid="core", avoid=2)
-    p("bbc_banner", rx_ - 18, ry_ - 1, 6, solid="core")
-    p("bbc_banner", rx_ + 18, ry_ - 1, 6, solid="core")
-    p("bbc_candelabra", rx_ - 12, ry_ + 8, 4, solid="core")
-    p("bbc_candelabra", rx_ + 12, ry_ + 8, 4, solid="core")
-    # ---- the nooks: one piece each
-    p("skull_pile", 17, 58, 3, solid="core")
-    p("bone_pile", 122, 100, 4, where=SKULL, solid="core")
-    p("bbc_candelabra", 102, 22, 4, solid="core")
-    return zone, L
+def build(name=NAME):
+    return KIT.build(name)
 
 
 def generate_shadowpine_altar():
-    zone, L = build_altar()
-    dress(zone, L)
-    finish(zone, L)
-    register_baked(zone, BAKED)
-    return zone
-
-
-def build_altar_baked():
-    zone, L = build_altar()
-    dress(zone, L)
-    finish(zone, L)
-    return zone, L
+    return KIT.generate(NAME)
 
 
 if __name__ == "__main__":
-    import sys
-    from PIL import Image
-    zone, L = build_altar_baked()
-    im = Image.new("RGB", (W, H), (30, 28, 34))
-    for y in range(H):
-        for x in range(W):
-            if zone.is_walkable(x, y):
-                im.putpixel((x, y), (120, 150, 110))
-    for (x, y) in BOSSES.values():
-        im.putpixel((x, y), (255, 60, 60))
-    for (x, y) in CHESTS:
-        im.putpixel((x, y), (255, 220, 60))
-    im.putpixel(PORTAL, (255, 0, 255))
-    out = sys.argv[1] if len(sys.argv) > 1 else "/tmp/altar_shape.png"
-    im.resize((W * 6, H * 6), Image.NEAREST).save(out)
-    print(out, "skipped", [s for s in L.skipped][:20])
+    z = generate_shadowpine_altar()
+    print(NAME, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(getattr(z, "trash_spawns", None) or []), "| skipped", [k[1:] for k in SKIPPED])
