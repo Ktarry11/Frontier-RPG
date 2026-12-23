@@ -36,6 +36,8 @@ COL_RIGHT_X = COL_MID_X + COL_W + 30     # 640
 #: stat list, which already runs the full height.
 PRESTIGE_LABEL_Y = 196
 PRESTIGE_Y = 222
+#: the can and can't equip lists, under the companion button
+CAN_EQUIP_Y = 372
 
 
 class CharacterSheetScreen(BaseScreen):
@@ -440,6 +442,8 @@ class CharacterSheetScreen(BaseScreen):
             screen, "See Gear for equipment & backpack",
             (right_x, gear_y + 24), font_size=16, color=(140, 140, 160))
 
+        self._render_can_equip(screen, player, right_x)
+
         if self.view_only:
             self._render_view_buttons(screen, player, right_x)
             mouse_pos = pygame.mouse.get_pos()
@@ -470,6 +474,28 @@ class CharacterSheetScreen(BaseScreen):
         mouse_pos = pygame.mouse.get_pos()
         self._draw_stat_tooltip(screen, player, mouse_pos)
 
+
+    def _render_can_equip(self, screen, player, x):
+        """What this class can wear and hold, and what it can't (23 Dec 2026, a player: "a listing somewhere in the character sheet that
+        lists what they can/can't equip"). Asked of entities/proficiency.py, the same rules the Gear screen turns things away by."""
+        from entities.proficiency import equip_lists
+        can, cannot, notes = equip_lists(player)
+        width, y = SCREEN_WIDTH - x - 24, CAN_EQUIP_Y
+        self._draw_divider(screen, x, y - 14, width)
+        for title, colour, groups in (("CAN EQUIP", (150, 215, 150), can), ("CAN'T EQUIP", (225, 140, 130), cannot)):
+            self.renderer.draw_text(screen, title, (x, y), color=COLOR_GOLD)
+            y += 26
+            for label, names in groups:
+                if not names:
+                    continue
+                for line in self.renderer.wrap_text(f"{label}: {', '.join(names)}", width, font_size=15):
+                    self.renderer.draw_text(screen, line, (x, y), font_size=15, color=colour)
+                    y += 19
+            y += 8
+        for note in notes:
+            for line in self.renderer.wrap_text(note, width, font_size=14):
+                self.renderer.draw_text(screen, line, (x, y), font_size=14, color=(150, 150, 170))
+                y += 17
 
     def _render_view_buttons(self, screen, player, right_x):
         """The look-only sheet's buttons: Gear, Compare and Close along the top in the usual places, and their party

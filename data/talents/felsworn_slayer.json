@@ -289,7 +289,7 @@
         "trigger": "on_weapon_swing",
         "chance": 8,
         "icd": 0,
-        "leech_pct": 20
+        "leech_pct": 0.2
       },
       "_source": "CoA: 'Reduces the Energy cost of Chaos Rush by -5 and casting Chaos Rush now heals you for 81 + 20% Stamina + 33% AP.' Both halves port in shape. CoA's Energy is our felfury (the single primary pool), so the cost reduction is real. The heal becomes a leech off any swing rather than a flat Stamina/AP-scaled number on one ability: leech_pct is one of only THREE proc payloads that READ the triggering hit's amount, which makes it the honest way to express 'heals based on your attack power' - and it is the right trigger for it, unlike on an avoidance trigger where the amount is always zero. Folded in CoA's Felguard second clause ('while Inner Demon is active you heal for 15% of all melee damage dealt'): CoA gates this on INNER DEMON BEING ACTIVE. Nothing reads whether another effect is live - the same gap that killed Hard Bargain, Pathfinder, Chaos Fusion and Permafrost on other classes - so the condition is dropped and the node priced for being unconditional. Five Slayer talents carry this gate; it is CoA's main conditional for the spec."
     },

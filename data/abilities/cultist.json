@@ -170,7 +170,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Blast an enemy with overwhelming void power.",
+      "description": "Deals Shadow damage.",
       "_source": "Confirmed screenshot: 30yd, 2s cast, 'Requires 20 Insanity', drains it, '27 Shadow damage.' The class's real Insanity spender/finisher.",
       "ranks": [
         {
@@ -495,7 +495,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Wrap yourself in twilight that enemies can't look away from. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [

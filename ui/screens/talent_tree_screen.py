@@ -682,6 +682,17 @@ class TalentTreeScreen:
             line += f"   Now: {fmt(per_rank * node.points_spent)}"
         return line
 
+    def _taught_ability(self, node):
+        """The skill this node teaches, at the rank this character would have it, or None for an ordinary talent."""
+        aid = (node.effects or {}).get("unlock_ability")
+        if not aid:
+            return None
+        from combat.abilities import get_class_abilities
+        ability = get_class_abilities(self.character.char_class).abilities.get(aid)
+        if ability is not None:
+            ability.refresh_rank_for_level(max(self.character.level, ability.ranks[0].get("level_req", 1)))
+        return ability
+
     def _draw_tooltip(self, surface, node, tree):
         """Draw a tooltip for the selected node."""
         TOOLTIP_BODY_W = 420
@@ -694,7 +705,15 @@ class TalentTreeScreen:
         # The description is the player-facing sentence and it is the ONLY place
         # the talent's numbers belong. Wrapped against the real font rather than
         # left as one line, same reason as every other tooltip in the game.
-        tooltip_lines.extend(self._wrap(node.description or "", TOOLTIP_BODY_W))
+        taught = self._taught_ability(node)
+        if taught is not None:
+            # THE SKILL ITSELF, with its cost, cooldown and numbers for this character (Kyle, 23 Dec 2026: "Also values. Like what % increase?").
+            # The authored line on these nodes was a mood ("a wound that will not close") or a stale copy of the skill's own text.
+            tooltip_lines.append(f"Teaches {taught.name}:")
+            for line in taught.get_tooltip_lines(self.character)[1:]:
+                tooltip_lines.extend(self._wrap(line, TOOLTIP_BODY_W))
+        else:
+            tooltip_lines.extend(self._wrap(node.description or "", TOOLTIP_BODY_W))
 
         # ...and then the arithmetic, computed, because the sentence above
         # cannot be trusted to say which number it is quoting. See
@@ -702,6 +721,9 @@ class TalentTreeScreen:
         rank_line = self._rank_value_line(node)
         if rank_line:
             tooltip_lines.append(rank_line)
+        from combat.proc_text import talent_lines
+        for line in talent_lines(node, self.character):
+            tooltip_lines.extend(self._wrap(line, TOOLTIP_BODY_W))
 
         # Add tier requirement info
         required = tree.tier_requirements.get(node.tier, 0)

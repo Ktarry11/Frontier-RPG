@@ -180,7 +180,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 10,
+          "level_req": 8,
           "cost": 30,
           "effect_value": 84,
           "heal_value": 40
@@ -316,7 +316,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 8,
+          "level_req": 4,
           "cost": 24,
           "effect_value": 75
         },
@@ -578,7 +578,7 @@
         "armor": -140,
         "magic_damage_taken_pct": 10.0
       },
-      "description": "Lay a hand on their armour and it ages a hundred years under your palm.",
+      "description": "Lowers an enemy's armor and makes it take more magic damage for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -718,7 +718,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 10,
+          "level_req": 2,
           "cost": 13,
           "effect_value": 13
         },
@@ -1796,7 +1796,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Claim every soul on the field as yours to collect. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [
@@ -1971,7 +1971,7 @@
       "stat_mods": {
         "damage_dealt_pct": 20
       },
-      "description": "Embrace the pain: your damage is increased by 20% for 3 turns.",
+      "description": "Increases your damage by 20% for 3 turns.",
       "target_type": "self",
       "ranks": [
         {
@@ -2121,7 +2121,7 @@
       "stat_mods": {
         "taunt": 1
       },
-      "description": "Marks the target as yours. It turns on you.",
+      "description": "Taunt. Forces an enemy to attack you.",
       "ranks": [
         {
           "rank": 1,

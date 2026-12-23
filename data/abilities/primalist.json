@@ -527,7 +527,7 @@
       "stat_mods": {
         "threat_generation_pct": 150
       },
-      "description": "Therazane favors you, greatly increasing your threat generated.",
+      "description": "Greatly increases the threat you cause for 2 turns.",
       "_source": "Confirmed screenshot: Lvl 14, '+150% threat generated.' Real tank cooldown.",
       "target_type": "self",
       "ranks": [
@@ -1861,7 +1861,7 @@
         "damage_taken_pct": -0.15,
         "haste": 20
       },
-      "description": "Take the shape of the earth itself: slower to fall, quicker to strike, and harder to bring down.",
+      "description": "Increases your damage and haste and lowers the damage you take for 3 turns.",
       "target_type": "self",
       "ranks": [
         {
@@ -1897,7 +1897,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Take the mountain's patience into your chest. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [
@@ -2275,7 +2275,7 @@
       "stat_mods": {
         "taunt": 1
       },
-      "description": "Plant your feet like a mountain and dare the target to move you.",
+      "description": "Taunt. Forces an enemy to attack you.",
       "ranks": [
         {
           "rank": 1,

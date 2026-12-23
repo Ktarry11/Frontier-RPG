@@ -146,7 +146,7 @@
         "trigger": "on_weapon_swing",
         "chance": 10,
         "icd": 0,
-        "leech_pct": 25
+        "leech_pct": 0.25
       },
       "_source": "CoA: 'Damage dealt by Ghostly Weapon now heals for 50% of the damage dealt.' PORTS ALMOST EXACTLY. leech_pct is one of only THREE proc payloads that read the triggering hit's amount, so '% of the damage dealt' is literally what it computes. The Ghostly-Weapon scoping goes (no per-ability proc trigger) and the rate drops from 50% to 25% at a 30% chance in exchange, since it now fires off any swing rather than only during a 4-turn window. Stacks with the Harvest passive's own 15% self-heal, which is CoA's design - this class sustains itself."
     },

@@ -995,6 +995,24 @@ class SkillsScreen(BaseScreen):
         # Ability.get_tooltip_lines() cast_screen.py/combat_screen.py use.
         if self.hovered_ability is not None:
             self._render_ability_tooltip(screen, self.hovered_ability, self.mouse_pos)
+        else:
+            self._render_passive_tooltip(screen, self.mouse_pos)
+
+    def _render_passive_tooltip(self, screen, pos):
+        """A passive's row has space for one line of it: hovering says the rest."""
+        hit = next((r for r in getattr(self, "_passive_rows", []) if pos and r[3].collidepoint(pos)), None)
+        if hit is None:
+            return
+        name, source, texts, rect = hit
+        lines = [ln for t in texts for ln in self.renderer.wrap_text(t, 340, font_size=15)]
+        box = pygame.Rect(rect.right + 10, rect.y, 364, 58 + 19 * len(lines))
+        box.bottom = min(box.bottom, screen.get_height() - 10)
+        pygame.draw.rect(screen, (18, 20, 28), box)
+        pygame.draw.rect(screen, (150, 140, 90), box, 1)
+        self.renderer.draw_text(screen, name, (box.x + 12, box.y + 8), color=(235, 215, 140))
+        self.renderer.draw_text(screen, f"Passive - {source}", (box.x + 12, box.y + 30), color=(130, 140, 120), font_size=13)
+        for i, ln in enumerate(lines):
+            self.renderer.draw_text(screen, ln, (box.x + 12, box.y + 50 + 19 * i), color=(210, 210, 220), font_size=15)
 
     def _render_ability_tooltip(self, screen, ability, pos):
         """Hover tooltip for an ability. ONE implementation, in ui/ability_tooltip.py -

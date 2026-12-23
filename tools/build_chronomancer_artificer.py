@@ -224,7 +224,7 @@ N.append(node(
     "Taking physical damage heals you for 10% of the damage dealt.",
     0, 4,
     proc={"trigger": "on_damage_taken", "chance": 100, "icd": 1,
-          "leech_pct": 10},
+          "leech_pct": 0.10},
     connect=["erode_armaments"],
     source="CoA: 'Taking Physical damage now heals you equal to 10% of the "
            "damage dealt. Can only occur once per sec.' PORTS ALMOST "

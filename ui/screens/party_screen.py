@@ -1236,7 +1236,7 @@ class PartyScreen(BaseScreen):
         `real_time_seconds` and ignores `duration` entirely, so printing its
         raw `duration` would be a meaningless number.
         """
-        from combat.status_effects import EffectType, is_displayable_buff
+        from combat.status_effects import EffectType, is_displayable_buff, lasts_until_logout
 
         x, y = panel.x + 16, top
         self.renderer.draw_text(screen, "ACTIVE BUFFS - WHOLE PARTY", (x, y),
@@ -1308,6 +1308,8 @@ class PartyScreen(BaseScreen):
                 secs = getattr(effect, "real_time_seconds", None)
                 if getattr(effect, "is_posture", False):
                     remaining = "active"
+                elif lasts_until_logout(secs):
+                    remaining = "until you log out"
                 elif secs is not None:
                     remaining = (f"{int(secs // 60)}m" if secs >= 60
                                  else f"{max(0, int(secs))}s")

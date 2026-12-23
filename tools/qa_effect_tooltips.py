@@ -99,7 +99,7 @@ def main():
         "debuff": ["Sunder Armor", "Debuff - cannot be dispelled", "-120 Armor", "5 turns left"],
         "stun": ["Hammer of Justice", "Stunned - cannot act", "2 turns left"],
         "hot": ["Renew", "Heal over time", "Heals 44 each turn", "5 turns left"],
-        "buff": ["Power Word: Fortitude", "Buff", "+20 Stamina", "min left"],
+        "buff": ["Power Word: Fortitude", "Buff", "+20 Stamina", "until you log out"],
         "shield": ["Power Word: Shield", "Absorbs the next 250 damage", "4 turns left"],
         "curse": ["Curse of Weakness", "Debuff - Curse", "-30 Attack Power", "4 turns left",
                   "From Mangy Wolf"],

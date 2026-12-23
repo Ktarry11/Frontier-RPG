@@ -96,7 +96,7 @@
         "trigger": "on_damage_taken",
         "chance": 33,
         "icd": 1,
-        "leech_pct": 10
+        "leech_pct": 0.1
       },
       "_source": "CoA: 'Taking Physical damage now heals you equal to 10% of the damage dealt. Can only occur once per sec.' PORTS ALMOST EXACTLY, and it is one of the few talents in this class that does. leech_pct is one of only THREE proc payloads that read the triggering hit's amount (the others being bonus_pct and smart heals), so '10% of the damage dealt' is literally what it computes. CoA's once-per-second becomes a 1-turn internal cooldown. The Physical-only filter is dropped: on_damage_taken gets no attacker and no ability_id from a monster, so there is nothing to test the school against - a limit that has bitten bonus_pct, cast_ability and ability_filter on this trigger too."
     },

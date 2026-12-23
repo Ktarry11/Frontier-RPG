@@ -66,6 +66,7 @@ _PLAIN_WORDS = {
 }
 
 from combat.stat_text import stat_text  # noqa: E402
+from combat.status_effects import lasts_until_logout  # noqa: E402
 
 _ICON_DIRS = [Path("assets/icons") / d for d in ("abilities", "talents", "consumables", "coa")]
 _icon_cache = {}
@@ -75,6 +76,8 @@ def remaining_text(effect):
     """'3 turns left', '12 min left', or '' for something that does not run out."""
     secs = getattr(effect, "real_time_seconds", None)
     if secs is not None:
+        if lasts_until_logout(secs):
+            return "Lasts until you log out"
         if secs >= 60:
             return f"{int(secs // 60)} min left"
         return f"{max(0, int(secs))} sec left"
@@ -89,6 +92,8 @@ def remaining_short(effect):
     absorb = getattr(effect, "absorb", 0) or 0
     secs = getattr(effect, "real_time_seconds", None)
     if secs is not None:
+        if lasts_until_logout(secs):
+            return ""
         return f"{int(secs // 60)}m" if secs >= 60 else f"{max(0, int(secs))}s"
     turns = int(getattr(effect, "duration", 0) or 0)
     if turns >= _PERMANENT_DURATION // 2:

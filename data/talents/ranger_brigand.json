@@ -319,7 +319,7 @@
         "trigger": "on_weapon_swing",
         "chance": 10,
         "icd": 0,
-        "leech_pct": 20
+        "leech_pct": 0.2
       },
       "_source": "CoA: 'Adds 10% to the damage dealt by Dirty Blades and causes its damage dealt to heal you equal to 50% of the value.' PORTS ALMOST EXACTLY. leech_pct is one of only three proc payloads that READ the triggering hit's amount, so '% of the damage dealt' is literally what it computes - and this is the right trigger for it, unlike Quick-Witted above where the amount is always zero. The Dirty-Blades scoping on the leech goes (no per-ability proc trigger) and 50% drops to 20% at a 30% chance in exchange, since it now fires off every swing rather than during one short window."
     },

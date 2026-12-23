@@ -570,7 +570,7 @@
       "effect_type": "buff",
       "duration": 3,
       "stat_mods": {},
-      "description": "For 3 turns your openers (Ambush, Cheap Shot, Garrote) come straight back off cooldown, so you can open again and again.",
+      "description": "For 3 turns, Ambush, Cheap Shot and Garrote have no cooldown.",
       "ranks": [
         {
           "rank": 1,
@@ -632,7 +632,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 10,
+          "level_req": 8,
           "cost": 25,
           "effect_value": 100
         }
@@ -703,7 +703,7 @@
       "stat_mods": {
         "hit_chance_spell": -70
       },
-      "description": "A sharp kick that disrupts the target, heavily reducing their spell hit chance for 1 turn.",
+      "description": "Interrupts an enemy and lowers its spell hit chance for 1 turn.",
       "ranks": [
         {
           "rank": 1,
@@ -1004,7 +1004,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A quick, cheap stab that deals bonus damage and is cheap to chain.",
+      "description": "Deals damage.",
       "ranks": [
         {
           "rank": 1,
@@ -1294,7 +1294,7 @@
       "stat_mods": {
         "agility": 3
       },
-      "description": "Tricks of the trade, passed round: increases your party's Agility for thirty minutes.",
+      "description": "Increases your party's Agility.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",
@@ -1347,7 +1347,7 @@
       "stat_mods": {
         "damage_dealt_pct": 15
       },
-      "description": "Enrage at the smell of blood: 15% more damage for 3 turns.",
+      "description": "Increases your damage by 15% for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1373,7 +1373,7 @@
         "damage_dealt_pct": -20
       },
       "hit_debuff": false,
-      "description": "A counterstrike that disarms the target's rhythm: it deals 20% less damage for 2 turns.",
+      "description": "Deals damage. The target deals 20% less damage for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1437,7 +1437,7 @@
           "dodge": 15
         }
       },
-      "description": "A strike that leaves you harder to hit: 15% more dodge for 2 turns.",
+      "description": "Deals damage and increases your dodge by 15% for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1502,7 +1502,7 @@
         "resource": "combo",
         "amount": 40
       },
-      "description": "Plan the kill: gain 2 combo points.",
+      "description": "Gives you 2 combo points.",
       "ranks": [
         {
           "rank": 1,
@@ -1531,7 +1531,7 @@
         "damage_dealt_pct": 20
       },
       "self_turn": true,
-      "description": "Step through the shadows: you act again at once, and your next strike deals 20% more.",
+      "description": "You act again at once, and your next strike deals 20% more damage.",
       "ranks": [
         {
           "rank": 1,

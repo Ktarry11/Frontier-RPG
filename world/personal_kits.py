@@ -336,7 +336,41 @@ def passive_entries_for(character):
             lines = [block["_text"]]       # a passive that is a mechanic, not a number (Orlando's opening)
         if lines:
             out.append((block.get("_name") or fallback, source, lines))
-    return out
+    return out + class_passives_for(character)
+
+
+def class_passives_for(character):
+    """[(name, "Class", [text])]: what a class has from the start that its talents talk about by name and nothing else on the page explains
+    (23 Dec 2026, a player: "One of the first talents talks about leviathans blood but there is no corresponding skill"). The words are in
+    data/class_passives.json; one with a "spec" shows once that spec has points in it."""
+    from entities.proficiency import active_spec
+    spec = active_spec(character)
+    return [(p["name"], "Class", [_filled(p["text"], character)]) for p in _class_passives().get(getattr(character, "char_class", None), [])
+            if not p.get("spec") or p["spec"] == spec]
+
+
+def _filled(text, character):
+    """The numbers in a passive's words come from the code that uses them, so the two can't drift apart (Kyle, 23 Dec: "Also values. Like what %
+    increase?"). {blood} is what this character is healed for each turn right now."""
+    from combat import tide as T
+    whole = {"blood": getattr(character, "leviathans_blood_health", 0), "armor": T.SWOLLEN_ARMOR_PCT, "armor_max": T.SWOLLEN_ARMOR_PCT * T.SWOLLEN_MAX_TURNS,
+             "regen": T.SWOLLEN_REGEN_CUT * 100, "regen_max": T.SWOLLEN_REGEN_CUT * T.SWOLLEN_MAX_TURNS * 100, "shell": T.BARNACLE_SHELL_PER * 100,
+             "barnacles": T.BARNACLES_MAX, "spring": T.FULL_SPRING_GROWTH, "currents": T.CURRENTS_TO_RISE, "push": T.PUSH,
+             "stacks": T.PRESSURE_MAX, "crush": T.CRUSH_SHARE * 100, "crush_max": T.CRUSH_SHARE * T.PRESSURE_MAX * 100, "sink": T.SINK,
+             "swell": T.SWELL_STEP * 100, "swell_max": T.SWELL_STEP * T.SWELL_MAX * 100, "waves": T.SWELL_MAX}
+    return text.format(**{k: f"{round(v):d}" for k, v in whole.items()})
+
+
+def _class_passives():
+    global _CLASS_PASSIVES
+    if _CLASS_PASSIVES is None:
+        import json
+        from pathlib import Path
+        _CLASS_PASSIVES = json.loads((Path(__file__).resolve().parent.parent / "data/class_passives.json").read_text(encoding="utf-8"))
+    return _CLASS_PASSIVES
+
+
+_CLASS_PASSIVES = None
 
 
 def passives_for(character):

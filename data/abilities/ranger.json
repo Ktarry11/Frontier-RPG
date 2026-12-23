@@ -231,7 +231,7 @@
       "stat_mods": {
         "haste": -30.0
       },
-      "description": "An arrow through the leg. They will still come, slower.",
+      "description": "Lowers an enemy's haste for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -257,7 +257,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 6,
+          "level_req": 4,
           "cost": 15,
           "effect_value": 40
         },
@@ -1001,7 +1001,7 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 4,
+          "level_req": 2,
           "cost": 0,
           "effect_value": 46
         },
@@ -1941,7 +1941,7 @@
       "stat_mods": {
         "agility": 3
       },
-      "description": "Marks your party with the Farstriders' sign: increases their Agility for thirty minutes.",
+      "description": "Increases your party's Agility.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",

@@ -1,0 +1,39 @@
+{
+ "_note": "What a class has from the start that its talents mention by name (world/personal_kits.class_passives_for). The numbers in {} are filled in from combat/tide.py. Say what it does and how much; never explain that a passive is a passive.",
+ "Tideweaver": [
+  {
+   "name": "Leviathan's Blood",
+   "text": "Your Spirit heals you for {blood} health at the start of each of your turns. Leviathan Form doubles it."
+  },
+  {
+   "name": "Sea-Swollen",
+   "spec": "tideweaver_leviathan",
+   "text": "While you hold the tide at its crest, your armor rises {armor}% each turn from the second, up to {armor_max}%. The health you regain each turn falls {regen}% each time, down to {regen_max}% less."
+  },
+  {
+   "name": "Barnacles",
+   "spec": "tideweaver_leviathan",
+   "text": "Each low tide spell you cast grows a barnacle on your hide, up to {barnacles}. Barnacle Skin spends them, and its shell is {shell}% stronger for each one."
+  },
+  {
+   "name": "Full Spring",
+   "spec": "tideweaver_wellspring",
+   "text": "While you hold the tide at its crest, every healing current you have running grows {spring}% stronger each turn. The tide rises on its own while {currents} allies have a current on them."
+  },
+  {
+   "name": "Pressure",
+   "spec": "tideweaver_abyss",
+   "text": "Your Abyss spells stack Pressure on an enemy, up to {stacks}, and push its next turn back by {push}%. Bosses are pushed half as far."
+  },
+  {
+   "name": "The Crush",
+   "spec": "tideweaver_abyss",
+   "text": "While you hold the tide at its crest, enemies under Pressure take {crush}% of your last Fathom Pressure hit for each stack every turn, up to {crush_max}%. Your own next turn is pushed back {sink}%."
+  },
+  {
+   "name": "Groundswell",
+   "spec": "tideweaver_tempest",
+   "text": "Each wave you cast in a row makes the next one hit {swell}% harder, up to {swell_max}% at {waves} waves. Passing a turn resets it."
+  }
+ ]
+}

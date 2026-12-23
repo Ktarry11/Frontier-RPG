@@ -1658,7 +1658,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Soar at a target, untouchable for the moment you are in the air, then land dealing Holy damage to every nearby enemy.",
+      "description": "Deals Holy damage to every enemy near the target.",
       "_source": "CoA handoff doc confirmed: 'Leaps at a target, immune to physical + spell during flight; lands for AoE Holy damage.' Real numbers not confirmed via a dedicated screenshot.",
       "target_type": "enemy_aoe",
       "ranks": [
@@ -2215,7 +2215,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Burn like a beacon in front of your allies. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [

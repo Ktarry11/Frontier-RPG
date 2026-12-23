@@ -301,7 +301,7 @@
       "effect_type": "hot",
       "duration": 5,
       "stat_mods": {},
-      "description": "Their body heals at the pace it would have taken a month to manage.",
+      "description": "Heals an ally each turn for 5 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -770,7 +770,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A shard of raw disorder. There is nothing in it to resist.",
+      "description": "Deals Arcane damage.",
       "ranks": [
         {
           "rank": 1,
@@ -1366,7 +1366,7 @@
         "healing_done_pct": 12,
         "damage_taken_pct": -0.1
       },
-      "description": "Slower, heavier, and it leaves something behind to take the next hit.",
+      "description": "Increases your healing and lowers the damage you take. Only one Aeon at a time.",
       "ranks": [
         {
           "rank": 1,
@@ -1984,7 +1984,7 @@
       "stat_mods": {
         "mp5": 4
       },
-      "description": "Lends your party moments from later: increases their mana per turn for thirty minutes.",
+      "description": "Increases your party's mana per turn.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",
@@ -2115,7 +2115,7 @@
       "resource_type": "mana",
       "cooldown": 4,
       "effect_type": "heal",
-      "description": "Heal an ally with a gift borrowed from another timeway.",
+      "description": "Heals an ally.",
       "target_type": "ally",
       "ranks": [
         {

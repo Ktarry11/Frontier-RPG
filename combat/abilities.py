@@ -882,7 +882,7 @@ class Ability:
         # in. Same is true for enemy debuffs, and for monster self-buffs
         # like Frenzy - those always default to "combat" (see below), since
         # a monster's cooldown has no business outliving the pull.
-        #   "raid"    -> real_time_seconds = BUFF_DURATION_SECONDS (30 min)
+        #   "raid"    -> real_time_seconds = BUFF_DURATION_SECONDS (until you log out)
         #   "combat"  -> real_time_seconds = None (turn-based via `duration`)
         # Defaults to "raid" for buffs (matches most player buffs authored
         # so far) and "combat" for debuffs (a weakening effect outlasting
@@ -1705,6 +1705,8 @@ class Ability:
             return ""
         if self.effect_type in ("buff", "debuff") and self.stat_mods and re.search(r"[+-]\d", desc):
             return ""
+        if self.effect_type in ("restore_resource", "revive"):       # the line above says it with the number
+            desc = re.sub(r"^(Restores [\w ]+ to you|Revives a fallen ally)\.\s*", "", desc)
         if self.effect_type == "buff" and self.buff_scope in ("raid", "party"):
             desc = re.sub(r"\s*for \d+ turns?", "", desc)
         return desc
@@ -1726,7 +1728,7 @@ class Ability:
 
     def _shape_is_obvious(self):
         """True when _shape_line would only repeat what the lines above already said."""
-        if self.is_aoe or self.is_stun or self.absorb or self.absorb_pct_max_health:
+        if self.is_aoe or self.is_stun or self.absorb or self.absorb_pct_max_health or self.effect_type in ("restore_resource", "revive"):
             return False
         if self.requires_form or self.requires_ranged_weapon or self.execute_threshold_pct:
             return False
@@ -1779,6 +1781,19 @@ class Ability:
             "totem_loadout": "Sets the totems of",
         }.get(self.effect_type)
         line = f"{verb} {who}" if verb else ""
+        # HOW MUCH (Kyle, 23 Dec 2026: "Also values. Like what % increase?"): "Restores resource to you" and "Revives one ally" said neither
+        if self.effect_type == "restore_resource":
+            pool = self.restore_resource_type or (getattr(caster, "resource_type", None) or "mana" if caster is not None else "mana")
+            share = self.mana_restore_pct * (1.0 + (self._talent(caster, f"ability_{self.ability_id}_potency") if caster is not None else 0.0))
+            word = str(pool).replace("_", " ").title()
+            whose = {"party": "each ally's", "ally": "one ally's"}.get(self.target_type, "your")
+            line = ""       # a small share is one the skill's own words explain (Surface, for each point of tide)
+            if share >= 5:
+                line = f"Restores {share:.0f}% of {whose} maximum {word}"
+                if whose == "your" and caster is not None and hasattr(caster, "get_resource_max"):
+                    line += f" ({int((caster.get_resource_max(pool) or 0) * share / 100.0)})"
+        elif self.effect_type == "revive" and self.effect_value:
+            line += f" with {self.effect_value:.0f}% health"
         if (self.effect_type in ("damage", "ranged_damage") and not self.effect_value):
             line += " with your weapon"
         if self.effect_type == "hot":
@@ -1790,10 +1805,9 @@ class Ability:
 
         extras = []
         if self.effect_type == "buff" and self.buff_scope == "raid":
-            # a long buff lasts thirty minutes and carries between fights (see buff_scope in __init__); its
-            # `duration` is never counted, so "lasts 5 turns" on Flametongue was simply wrong
-            from combat.status_effects import BUFF_DURATION_SECONDS
-            extras.append(f"lasts {BUFF_DURATION_SECONDS // 60} minutes")
+            # a long buff carries between fights and never runs down (see buff_scope in __init__); its `duration` is never
+            # counted, so "lasts 5 turns" on Flametongue was simply wrong
+            extras.append("lasts until you log out")
         elif self.duration and self.effect_type in ("buff", "debuff", "dot", "spell_dot", "hot"):
             # the talented length, the same one the cast and the estimate use (Kyle, 3 Dec 2026: Accelerated
             # Recovery said "over 5 turns" and "over 8 turns" in one tooltip)
@@ -2082,12 +2096,24 @@ class Ability:
         "on_parry": "on a parry", "on_avoid": "when you avoid an attack", "on_block": "on a block",
     }
 
-    def proc_summary(self, caster):
+    def proc_summary(self, caster, proc=None):
         """THE NUMBERS BEHIND A PROC (Kyle, 3 Dec 2026: "we should always have numbers on these skills"): its chance,
         what sets it off, and what it does, sized the way it fires (world curve at the caster's level)."""
-        proc = self._proc_with_imbue_potency(caster, self.active_proc)
+        # `proc` given: a talent's, which has no ability of its own (combat.proc_text.talent_lines, 23 Dec 2026)
+        proc = proc if proc is not None else self._proc_with_imbue_potency(caster, self.active_proc)
         if not isinstance(proc, dict):
             return ""
+
+        def power(heal=False):
+            from combat.status_effects import proc_power
+            return proc_power(caster, proc, heal=heal) if caster is not None else 0
+
+        def names(ids):
+            from combat.abilities import get_class_abilities
+            book = get_class_abilities(getattr(caster, "char_class", "")).abilities if caster is not None else {}
+            out = [book[i].name if i in book else str(i).split("_", 1)[-1].replace("_", " ").title() for i in ids]
+            out = list(dict.fromkeys(out))
+            return out[0] if len(out) == 1 else ", ".join(out[:-1]) + " and " + out[-1]
         try:
             from combat.world_curve import world_scale
             ws = world_scale(getattr(caster, "level", 1) if caster is not None else 1)
@@ -2095,20 +2121,46 @@ class Ability:
             ws = 1.0
         chance = proc.get("chance", 100)
         when = self._PROC_WHEN.get(proc.get("trigger"), "when it triggers")
+        only = proc.get("ability_filter")
+        if only and len(only) <= 4 and proc.get("trigger") in ("on_cast", "on_damage_cast", "on_heal_cast", "on_crit", "on_damage_or_heal_cast"):
+            when = {"on_crit": "on a critical strike with ", "on_damage_cast": "when you deal damage with ",
+                    "on_heal_cast": "when you heal with "}.get(proc["trigger"], "when you cast ") + names(only)
         head = (f"{int(chance)}% chance {when}" if chance < 100 else when[0].upper() + when[1:])
         if proc.get("crit_chance_mult"):
             head += f" (x{proc['crit_chance_mult']:g} on a crit)"
         bits = []
         if proc.get("damage_flat"):
             school = (proc.get("school") or "").capitalize()
-            bits.append(f"deals {int(round(proc['damage_flat'] * ws))} {school} damage".replace("  ", " "))
+            bits.append(f"deals {int(round(proc['damage_flat'] * ws)) + int(power())} {school} damage".replace("  ", " "))
+        if proc.get("heal_flat"):
+            bits.append(f"heals you for {int(round(proc['heal_flat'] * ws)) + int(proc.get('heal_bonus') or 0) + int(power(heal=True))}")
         if proc.get("bonus_pct"):
             bits.append(f"adds {int(round(proc['bonus_pct'] * 100))}% of the hit as extra damage")
         if proc.get("extra_attack"):
             bits.append("grants an extra attack")
         gr = proc.get("grant_resource")
         if isinstance(gr, dict) and gr.get("amount"):
-            bits.append(f"restores {gr['amount']} {str(gr.get('resource', '')).capitalize()}")
+            bits.append(f"restores {gr['amount']} {str(gr.get('resource', '')).replace('_', ' ').title()}")
+        if isinstance(gr, dict) and gr.get("pct_max"):
+            bits.append(f"restores {round(gr['pct_max'] * 100, 1):g}% of your maximum {str(gr.get('resource', '')).replace('_', ' ').title()}")
+        if proc.get("smart_heal_pct"):
+            bits.append(f"heals the most wounded ally for {int(round(proc['smart_heal_pct']))}% of the amount")
+        if proc.get("shield_pct"):
+            sp = proc["shield_pct"]
+            sp = sp if isinstance(sp, dict) else {"pct": sp}
+            bits.append(f"gives a shield for {int(round(sp.get('pct', 0) * 100))}% of the amount"
+                        + (f" for {sp['duration']} turns" if sp.get("duration") else ""))
+        rc = proc.get("reset_cooldown")
+        if rc:
+            ids = rc if isinstance(rc, list) else [rc] if isinstance(rc, str) else rc.get("abilities") or [rc.get("ability")]
+            turns = rc.get("turns") if isinstance(rc, dict) else None
+            ids = [i for i in ids if i]
+            if ids:
+                bits.append(f"takes {turns} turn{'s' if turns != 1 else ''} off the cooldown of {names(ids)}" if turns
+                            else f"resets the cooldown of {names(ids)}")
+        if proc.get("cast_ability"):
+            ca = proc["cast_ability"]
+            bits.append(f"casts {names(ca if isinstance(ca, list) else [ca])} for free")
         if proc.get("leech_pct"):
             lp = proc["leech_pct"]
             pct = lp.get("pct", 0) if isinstance(lp, dict) else lp
@@ -2147,6 +2199,12 @@ class Ability:
                 if (e.get("max_stacks") or 1) > 1:
                     txt += f", stacking up to {e['max_stacks']} times"
                 bits.append(txt)
+            elif e.get("absorb_pct_max_health") or e.get("absorb"):
+                much = (f"{round(e['absorb_pct_max_health'] * 100, 1):g}% of your maximum health" if e.get("absorb_pct_max_health")
+                        else f"{int(e['absorb'])} damage")
+                bits.append(f"{name}: absorbs {much}{tail}")
+            elif e.get("is_stun"):
+                bits.append(f"stuns the target{tail}")
             else:
                 bits.append(f"applies {name}{tail}")
         if not bits:
@@ -6408,13 +6466,15 @@ class Ability:
                 if not got:
                     return f"{caster.name} uses {self.name}, but nobody needed it."
                 return f"{caster.name} uses {self.name}: {', '.join(got)} restored."
-            resource_type = (self.restore_resource_type
-                             or getattr(caster, "resource_type", "mana"))
-            max_resource = caster.get_resource_max(resource_type)
+            # one cast on an ally fills THEIR pool (Body of Lightning said "restoring 15% of their maximum Mana" and filled the caster's)
+            who = target if self.target_type == "ally" and hasattr(target, "gain_resource") and target.is_alive() else caster
+            resource_type = (self.restore_resource_type or getattr(who, "resource_type", "mana"))
+            max_resource = who.get_resource_max(resource_type) or 0
             share = self.mana_restore_pct * (1.0 + self._talent(caster, f"ability_{self.ability_id}_potency"))
             restore_amt = int(max_resource * (share / 100.0))
-            restored = caster.gain_resource(resource_type, restore_amt)
-            return f"{caster.name} channels {self.name}, restoring {restored} {resource_type}!"
+            restored = who.gain_resource(resource_type, restore_amt)
+            return (f"{caster.name} channels {self.name}, restoring {restored} {str(resource_type).replace('_', ' ')}"
+                    + (f" to {who.name}!" if who is not caster else "!"))
 
         elif self.effect_type == "totem_loadout":
             # Call of the Elements/Ancestors/Spirits: casts every totem

@@ -284,11 +284,18 @@ class DispelType:
     ALL = (MAGIC, CURSE, POISON, DISEASE)
 
 
-#: How long a buff/debuff lasts in the real world, in seconds - 30 minutes,
-#: matching WoW's standard raid-buff duration (Fortitude, Might, Mark of the
-#: Wild, etc all last 30 min there). DoTs/HoTs are unaffected; they keep
-#: their turn-based duration since they only make sense inside a fight.
-BUFF_DURATION_SECONDS = 30 * 60
+#: A long buff (Fortitude, Might, Mark of the Wild) lasts UNTIL YOU LOG OUT (23 Dec 2026, a player: "being single player there isn't a
+#: reason to have 30min timers"). It's still a number, so everything that asks "is this one on a clock or counted in turns?" works as it
+#: did; tick_seconds never counts one of these down and ui/effect_tooltip.py says so in words. Saving doesn't keep them, so logging out is
+#: what ends them. Elixirs, food and flasks are used up when you take them and keep their own clocks (entities/consumable.py).
+#: DoTs/HoTs are unaffected; they keep their turn-based duration since they only make sense inside a fight.
+BUFF_DURATION_SECONDS = 10 ** 9
+
+
+def lasts_until_logout(seconds):
+    """True for a long buff's clock: one that never runs down."""
+    return isinstance(seconds, (int, float)) and seconds >= BUFF_DURATION_SECONDS / 2
+
 
 #: stun diminishing returns, in the holder's own turns (apply_status_effect): a boss is stun-immune this long after
 #: a stun ends its one turn; anyone else gets a second stun at half and is immune to a third within this window
@@ -2949,7 +2956,7 @@ class StatusEffectMixin:
     def tick_seconds(self, dt):
         """
         Advance BUFF/DEBUFF effects by dt real-world seconds. Call this
-        every frame, in combat AND in the overworld/menus, so a 30-minute
+        every frame, in combat AND in the overworld/menus, so a timed
         buff counts down at the same rate no matter what screen the player
         is on. Returns a list of log messages for anything that expired.
         """
@@ -2957,14 +2964,14 @@ class StatusEffectMixin:
         for effect in list(self._effects()):
             if effect.effect_type not in (EffectType.BUFF, EffectType.DEBUFF):
                 continue
-            if effect.real_time_seconds is None:
+            if effect.real_time_seconds is None or lasts_until_logout(effect.real_time_seconds):
                 continue
             effect.real_time_seconds -= dt
             if effect.is_expired():
                 self._discard_effect(effect)
                 messages.append(f"{effect.name} fades from {self.name}.")
                 # Same reasoning as the turn-based path above: a raid buff
-                # like Fortitude expiring after its real 30 minutes must
+                # with a clock running out must
                 # drop max HP (and anything else its stat_mods touched)
                 # back down immediately, or current HP can be left sitting
                 # above the new, lower max until something unrelated

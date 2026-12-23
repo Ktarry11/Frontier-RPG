@@ -338,7 +338,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "Plant yourself at your allies' side and heal your whole party. Everyone near you is steadier for it.",
+      "description": "Heals the whole party.",
       "ranks": [
         {
           "rank": 1,
@@ -478,7 +478,7 @@
       "effect_type": "spell_dot",
       "duration": 5,
       "stat_mods": {},
-      "description": "Drive your faith into the wound and leave it burning for 5 turns. Consumes three Oaths.",
+      "description": "Deals Holy damage each turn for 5 turns. Consumes 3 Oaths.",
       "ranks": [
         {
           "rank": 1,
@@ -600,7 +600,7 @@
       "stat_mods": {
         "hit_chance_spell": -70
       },
-      "description": "Forbid an enemy from sinning. For 2 turns their spells will not find their mark.",
+      "description": "Lowers an enemy's spell hit chance by 70% for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -679,7 +679,7 @@
       "effect_type": "hot",
       "duration": 3,
       "stat_mods": {},
-      "description": "Read the grace aloud. For 3 turns the light that follows you mends whoever is standing in it.",
+      "description": "Heals the whole party each turn for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -733,7 +733,7 @@
       "effect_type": "hot",
       "duration": 3,
       "stat_mods": {},
-      "description": "Stop fighting and meditate. Closes your wounds over 3 turns.",
+      "description": "Heals you each turn for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1022,7 +1022,7 @@
       "effect_type": "spell_dot",
       "duration": 3,
       "stat_mods": {},
-      "description": "Detonate. The light keeps going off for 3 turns and everything nearby stays inside it.",
+      "description": "Deals Holy damage to up to 5 enemies each turn for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1278,7 +1278,7 @@
       "stat_mods": {
         "healing_taken_pct": 30.0
       },
-      "description": "Put a wall of light around your allies. Healing reaches them better through it.",
+      "description": "The party receives 30% more healing for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1301,7 +1301,7 @@
       "effect_type": "buff",
       "duration": 3,
       "stat_mods": {},
-      "description": "Open the tome. For 3 turns a shield of light takes the hits instead of you.",
+      "description": "Shields you, absorbing damage for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1489,7 +1489,7 @@
       "effect_type": "dot",
       "duration": 3,
       "stat_mods": {},
-      "description": "Open up and keep turning for 3 turns. Consumes four Oaths, the whole bank.",
+      "description": "Deals Physical damage to up to 5 enemies each turn for 3 turns. Consumes 4 Oaths.",
       "ranks": [
         {
           "rank": 1,
@@ -1660,7 +1660,7 @@
       "stat_mods": {
         "damage_dealt_pct": 25.0
       },
-      "description": "Swear the strength oath. For a few turns Titanstrike needs no wounded enemy, and everything you do hits harder.",
+      "description": "Increases your damage by 25% for 3 turns. Titanstrike can be used at any health while it lasts.",
       "ranks": [
         {
           "rank": 1,
@@ -1710,7 +1710,7 @@
         "stamina": 3,
         "armor": 60
       },
-      "description": "Your party swears the oath with you: increases their Stamina and armor for thirty minutes.",
+      "description": "Increases your party's Stamina and armor.",
       "target_type": "party",
       "icon_id": null,
       "buff_scope": "raid",
@@ -1759,7 +1759,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Swear to stand between them and harm. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Tank stance. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
       "_source": "Tank posture (combat/tank_stance.py). Kyle, 27 Nov 2026: 'all tank classes should get a stance which reduces damage but improving threat'. Threat x3 and damage dealt -15%, the same trade for every tank class; persistent until cast again.",
       "target_type": "self",
       "ranks": [
@@ -1891,7 +1891,7 @@
       "resource_type": "combo",
       "cooldown": 8,
       "effect_type": "heal",
-      "description": "Heal an ally and steady them against harm.",
+      "description": "Heals an ally.",
       "target_type": "ally",
       "ranks": [
         {
@@ -1933,7 +1933,7 @@
       "stat_mods": {
         "taunt": 1
       },
-      "description": "Swears an oath against the target, and it answers by attacking you.",
+      "description": "Taunt. Forces an enemy to attack you.",
       "ranks": [
         {
           "rank": 1,
