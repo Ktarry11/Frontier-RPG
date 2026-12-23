@@ -14,6 +14,11 @@ Integration, and the naga came up with it.
 So the map runs from Central's autumn forest on the west into shell silt, wet marble and coral on the shore, with the
 open sea down the whole east side:
 
+THE CITY PLAN (redrawn 23 Dec 2026). Zin-Azshari was built in rings round the palace, with streets like spokes, and it
+didn't stop where the sea does now. From above you can see the lot. The rings go through the clear water in pale marble,
+the Drowned Court is one block of them that's come all the way up, and then they carry on inland: the red forest stands in
+city blocks, street after curving street of it, right to the west edge of the map.
+
     West road ............ west edge (4,130): from Central Azshara's east road (196,130)
     Stormwatch ........... the crossroads (92,112): a Horde lookout over the coast road
     The Bitter Reaches ... the north coast: storm surf, wrecks and naga
@@ -35,9 +40,11 @@ HARD CONTRACTS (world/portal_manager.py)
            of the Drowned Court (178,92), opened 18 Nov 2026: you arrive at (178,94), and the Palace's fast exit lands
            there too
 """
+import math
 import numpy as np
 
 from tools import ashenvale_engine as E
+from tools.zone_shapes import Shapes, ZoneSpec, dress_module, thin
 from tools.handbuilt_central_barrens import _gauss, _smooth
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
@@ -58,7 +65,6 @@ def forest_edge(gy):
     gy = np.asarray(gy, float)
     return FOREST_EDGE + 8.0 * np.sin(0.07 * gy + 0.5) + 4.0 * np.sin(0.19 * gy + 1.3) + 2.0 * np.sin(0.41 * gy)
 
-# ------------------------------------------------------------------ the plan
 ROADS = {
     # in from Central to Stormwatch
     "west":      ([(4, 130), (24, 128), (46, 124), (70, 118), (92, 112)], 3.4),
@@ -73,11 +79,14 @@ ROADS = {
     "temple":    ([(116, 112), (122, 134), (130, 152), (146, 164), (162, 170)], 2.8),
 }
 
+
 LAKES = {
     "tarn": [(40, 92, 7, 5, 0, 0.5)],
     "pools": [(128, 142, 4, 3, 0, 0.4), (132, 84, 3.5, 2.5, 0, 1.1), (110, 164, 8, 5, 20, 0.8)],   # tide pools, a lagoon
 }
 DEEP_SHRINK = {"tarn": 2.2, "pools": 1.8}
+
+
 
 
 def coast_x(gy):
@@ -99,18 +108,32 @@ def sea(gx, gy):
 #: the Drowned Court (the risen district) and the causeway out to it: land standing in the sea
 ISLETS = [(177, 110, 15, 22, 0, 0.9), (157, 110, 9, 3.2, 0, 0.0)]
 
-# ---- rock: a hill in the north-west woods, one in the south-west, and the Jagged Reef's rocks standing in the sea
-#: none: rock reads as a pit on this ground (and under the sea), so the Jagged Reef is coral and stone standing in the
-#: water (dress), and the forest's high ground is woods
+
+S = Shapes(W, H, 85)
+PALACE = (216, 110)                # where the middle of it all was
+_RINGS = [32, 45, 58, 72, 87, 103, 120, 138, 157, 177, 198]
+_SPOKES = [-82, -70, -58, -47, -36, -25, -13, 0, 13, 25, 36, 47, 58, 70, 82]
+STREETS = S.many([S.ring(*PALACE, r, 3.4, 0.25, seed=2 + i % 5) for i, r in enumerate(_RINGS)] +
+                 [S.stroke([(PALACE[0] - 24 * math.cos(math.radians(a)), PALACE[1] + 24 * math.sin(math.radians(a))), (PALACE[0] - 236 * math.cos(math.radians(a)), PALACE[1] + 236 * math.sin(math.radians(a)))],
+                           3.0, 0.25, smooth=False, seed=7 + i % 5) for i, a in enumerate(_SPOKES)])
+
+
+def _block(ring, spoke):
+    """One city block: between two rings and two spokes, a street's width in from each."""
+    r0, r1, a0, a1 = _RINGS[ring] + 3.4, _RINGS[ring + 1] - 3.4, _SPOKES[spoke], _SPOKES[spoke + 1]
+    g = lambda r: math.degrees(3.6 / r)                                                      # noqa: E731
+    arc = [(r1, a0 + g(r1) + (a1 - a0 - 2 * g(r1)) * k / 8) for k in range(9)] + [(r0, a1 - g(r0) - (a1 - a0 - 2 * g(r0)) * k / 8) for k in range(9)]
+    return S.poly([(PALACE[0] - r * math.cos(math.radians(a)), PALACE[1] + r * math.sin(math.radians(a))) for r, a in arc], 0.6, seed=3 + (ring * 5 + spoke) % 7)
+
+
+#: the blocks the forest's filled right up. The rest are open, with a tree or two.
+_FULL = [(i, j) for i in range(4, 10) for j in range(1, 13) if (i * 5 + j * 3 + i * j) % 7 in (0, 1, 2, 5)]
+GROWN = S.many([_block(i, j) for i, j in _FULL])
+DRY = S.poly([(-20, -20), (150, -20), (140, 60), (138, 200), (-20, 220)], 2, seed=9)
+
 MESAS = []
 RIDGES = []
-
-# ---- woods (impassable autumn forest), all in the west half: (cx, cy, rx, ry, rot, phase)
-WOODS = [
-    (24, 100, 10, 8, 0, 1.0), (30, 160, 10, 9, 0, 2.0), (60, 64, 10, 8, 0, 0.6), (76, 150, 9, 7, 0, 1.4),
-    (100, 142, 8, 7, 0, 0.9), (86, 40, 9, 7, 0, 2.4), (20, 60, 8, 8, 0, 1.7), (64, 92, 7, 6, 0, 0.3),
-    (40, 40, 11, 9, 0, 2.1), (60, 172, 9, 7, 0, 1.2),
-]
+WOODS = []
 BELTS = [
     ([(0, 195), (60, 197), (120, 195), (140, 193)], 6.0),                  # the south rim
     ([(0, 4), (60, 3), (100, 6)], 6.0),                                     # the north rim, west of the coast
@@ -123,6 +146,7 @@ CLEARINGS = [   # carved back out of the woods
 #: open ground the tree scatter leaves alone, on top of everything east of forest_edge()
 OPEN_GROUND = [(92, 112, 8, 6), (40, 92, 10, 7)]
 
+
 BLUEBELL_PATCHES = [(146, 96, 5, 4), (148, 128, 5, 4), (166, 158, 5, 4), (164, 44, 5, 4)]   # coral stone
 LUSH = 0.6
 GRADE = (1.26, 1.12)
@@ -130,41 +154,39 @@ PAVED_PATCHES = [(140, 110, 9, 13), (160, 168, 11, 7), (172, 34, 7, 5),      # w
                  (177, 110, 13, 20), (157, 110, 8, 2.5)]                       # ...all through the Drowned Court
 MOSAICS = [(143, 110, 3, 6), (162, 168, 5, 3), (178, 116, 5, 4), (178, 96, 3, 3)]   # the drowned mosaic floors
 
+
 GAPS = [
     ("ell", 4, 130, 8, 7), ("ell", 92, 112, 9, 7), ("ell", 172, 34, 8, 6), ("ell", 160, 168, 10, 7),
     ("ell", 178, 94, 5, 4),
 ]
 
 
-class _Spec(E.Spec):
-    """No woods in the water, and none on the shore: the forest thins out to the east and stops at forest_edge()."""
+
+
+class _Spec(ZoneSpec):
+    """No woods in the water, none on the shore and none in the streets: the forest stops at forest_edge()."""
 
     def woods_raw(self, gx, gy):
         out = super().woods_raw(gx, gy)
         sh, _dp = self.water_fields(gx, gy)
-        out = np.minimum(out, -(np.asarray(sh) + 2.5))
-        return out - 0.6 * np.clip(np.asarray(gx, float) - (forest_edge(gy) - 20), 0, None)
+        out = np.minimum(np.minimum(out, -(np.asarray(sh) + 2.5)), -(STREETS(gx, gy) + 0.8))
+        return out - 0.6 * np.clip(np.asarray(gx, float) - (forest_edge(gy) - 4), 0, None)
 
 
-SPEC = _Spec("East Azshara", W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, islets=ISLETS,
-             mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
-             rim={"west": 6}, gaps=GAPS, thicket=(0.74, 10.0, 1.1))
-
-#: Most of Azshara's quests are given in its two hubs (Kyle's ~70%); the open-world people come with the quest pass.
-#: Stormwatch's two (tools/build_sunreach_conclave.py writes them; docs/azshara_quest_plan.md)
-NPC_POSITIONS = {"az_stormwatch_captain": (88, 114), "az_stormwatch_ranger": (97, 113)}
+SPEC = _Spec("East Azshara", W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, sea=sea, islets=ISLETS, mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
+             rim={"west": 6}, gaps=GAPS, wood=GROWN)
 
 
-def fields(gx, gy):
-    return SPEC.fields(gx, gy)
+def _under(gx, gy):
+    """How far under the sea a street is: only the drowned ones."""
+    f = SPEC.fields(gx, gy)
+    return np.minimum(STREETS(gx, gy), f["shallow"] - 1.6)
 
 
-def tile_kind(gx, gy):
-    return SPEC.tile_kind(gx, gy)
-
-
-def road_dist(gx, gy, names=None):
-    return SPEC.road_dist(gx, gy, names)
+dress_module(globals(), SPEC, sunk=[(STREETS, 0.5)],
+             ground=[("street", ("azshara/ground/az_paving_leaves.png", 0.92, 0.9), STREETS & DRY, 1.7, 0.7), ("strand", ("azshara/ground/az_wet_marble.png", 0.95), STREETS - DRY, 1.7, 0.7)],
+             floor=[("drowned", ("azshara/ground/az_wet_marble.png", 0.66, 0.9, (0.62, 1.04, 1.18)), _under)],
+             glows=[(_under, (120, 220, 230), 2.5, 0.16)])
 
 
 def plaza_field(P, wp):
@@ -178,6 +200,24 @@ def satyr_field(P, wp):
     gx = P.gx
     toward = _smooth(-10.0, 16.0, gx - forest_edge(P.gy) + 6.0 * (P.noise(6.0, "silt", octaves=2) - 0.5))
     return toward * (0.7 + 0.3 * _smooth(0.3, 0.7, P.noise(2.5, "siltfine", octaves=2)))
+
+
+#: Most of Azshara's quests are given in its two hubs (Kyle's ~70%); the open-world people come with the quest pass.
+#: Stormwatch's two (tools/build_sunreach_conclave.py writes them; docs/azshara_quest_plan.md)
+
+NPC_POSITIONS = {"az_stormwatch_captain": (88, 114), "az_stormwatch_ranger": (97, 113)}
+
+
+def fields(gx, gy):
+    return SPEC.fields(gx, gy)
+
+
+def tile_kind(gx, gy):
+    return SPEC.tile_kind(gx, gy)
+
+
+def road_dist(gx, gy, names=None):
+    return SPEC.road_dist(gx, gy, names)
 
 
 CAVES = {}
@@ -220,6 +260,7 @@ def build_layout():
     L.free_mask[shore] = False
     for (cx, cy, rx, ry) in OPEN_GROUND:
         L.free_mask[((xs - cx) / rx) ** 2 + ((ys - cy) / ry) ** 2 < 1.0] = False
+    thin(L, STREETS.grow(1.2))
     E.scatter_trees(L, TREES, seed=5601, spacing=5.8, grove_keep=0.68)
     forest_mask = L.free_mask
     L.free_mask = (shore_mask & forest_mask) | (shore_mask & shore)
