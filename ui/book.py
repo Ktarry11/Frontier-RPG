@@ -98,11 +98,25 @@ class Book:
         self.leaf_r = pygame.Rect(inner.x + half, inner.y, inner.width - half, inner.height)
         self.left = pygame.Rect(inner.x + 24, inner.y + 14, half - 24 - self.GUTTER, inner.height - 28)
         self.right = pygame.Rect(inner.x + half + self.GUTTER, inner.y + 14, half - 24 - self.GUTTER, inner.height - 28)
-        self.drawn = art("book") is not None and art("book").get_size() == self.rect.size
+        self.drawn = art("book") is not None and art("book").get_width() == self.rect.width and self.rect.height >= 500
         if self.drawn:                                    # where the paper is on Kyle's painting of it
             x, y = self.rect.topleft
-            self.leaf_l, self.leaf_r = pygame.Rect(x + 40, y + 26, 514, 484), pygame.Rect(x + 554, y + 26, 512, 484)
-            self.left, self.right = pygame.Rect(x + 60, y + 40, 470, 462), pygame.Rect(x + 580, y + 40, 466, 462)
+            more = self.rect.height - art("book").get_height()        # a taller book has longer leaves (_tall)
+            self.leaf_l, self.leaf_r = pygame.Rect(x + 40, y + 26, 514, 484 + more), pygame.Rect(x + 554, y + 26, 512, 484 + more)
+            self.left, self.right = pygame.Rect(x + 60, y + 40, 470, 462 + more), pygame.Rect(x + 580, y + 40, 466, 462 + more)
+
+    def _tall(self, pic):
+        """The painting at this book's height: the corners as they are, and the plain middle of it drawn out."""
+        w, h = pic.get_size()
+        if h == self.rect.height:
+            return pic.copy()
+        keep = 130
+        out = pygame.Surface((w, self.rect.height), pygame.SRCALPHA)
+        out.blit(pic, (0, 0), (0, 0, w, keep))
+        out.blit(pic, (0, self.rect.height - keep), (0, h - keep, w, keep))
+        mid = pygame.transform.smoothscale(pic.subsurface((0, keep, w, h - 2 * keep)), (w, self.rect.height - 2 * keep))
+        out.blit(mid, (0, keep))
+        return out
 
     def _painted(self):
         key = ("book", tuple(self.rect), self.leather)
@@ -110,8 +124,8 @@ class Book:
             return _KEPT[key]
         w, h = self.rect.size
         if self.drawn:
-            s = art("book").copy()
-            cover = art("leather").copy()
+            s = self._tall(art("book"))
+            cover = self._tall(art("leather"))
             cover.fill((*(min(255, int(c * 1.32)) for c in self.leather), 255), special_flags=pygame.BLEND_RGBA_MULT)
             s.blit(cover, (0, 0))
             _KEPT[key] = s
@@ -234,3 +248,83 @@ def rule(screen, x1, x2, y, color=(120, 78, 40)):
     pygame.draw.polygon(screen, color, [(mid - 5, y), (mid, y - 4), (mid + 5, y), (mid, y + 4)])
     for x, s in ((x1 + 12, -1), (x2 - 12, 1)):
         pygame.draw.circle(screen, color, (x + 3 * s, y), 2)
+
+
+def pen(renderer, screen, text, pos, size=14, colour=INK, bold=False, right=False, wide=None, center=False):
+    """Words in ink. `wide` cuts them short with "..." when they don't fit. -> the rect they took."""
+    font = renderer.bold(size) if bold else renderer._get_font(None, size)
+    text = str(text)
+    if wide and font.size(text)[0] > wide:
+        while font.size(text + "...")[0] > wide and len(text) > 3:
+            text = text[:-1].rstrip(" ,.")
+        text += "..."
+    w, h = font.size(text)
+    x = pos[0] - w if right else (pos[0] - w // 2 if center else pos[0])
+    from ui.renderer import words
+    screen.blit(words(font, text, colour), (x, pos[1]))
+    return pygame.Rect(x, pos[1], w, h)
+
+
+class Leaves:
+    """What a screen kept in a book needs (the quest journal, professions, the Dungeon Atlas): ink, scrolling leaves, buttons.
+    A leaf that scrolls is measured as it's drawn: body(y) draws from y and returns where it ended."""
+
+    def _pen(self, screen, text, pos, **k):
+        return pen(self.renderer, screen, text, pos, **k)
+
+    def _para(self, screen, text, x, y, wide, size=14, colour=INK, step=None, bold=False):
+        """Wrapped ink, blank lines kept as gaps. -> the y under the last line."""
+        step = step or size + 5
+        for part in str(text or "").split("\n"):
+            for line in (self.renderer.wrap_text(part, wide, font_size=size) if part.strip() else [""]):
+                if line and y < 1200:
+                    pen(self.renderer, screen, line, (x, y), size=size, colour=colour, bold=bold)
+                y += step
+        return y
+
+    def _wash(self, screen, r, a=30, edge=False):
+        w = pygame.Surface(r.size, pygame.SRCALPHA)
+        pygame.draw.rect(w, (140, 84, 30, a), w.get_rect(), border_radius=5)
+        screen.blit(w, r)
+        if edge:
+            pygame.draw.rect(screen, (150, 98, 44), r, 1, border_radius=5)
+
+    def _ink_button(self, screen, r, text, colour=INK, on=True, size=14):
+        hot = on and r.collidepoint(pygame.mouse.get_pos())
+        w = pygame.Surface(r.size, pygame.SRCALPHA)
+        pygame.draw.rect(w, (*colour, 52 if hot else 24), w.get_rect(), border_radius=6)
+        pygame.draw.rect(w, (*colour, 210 if on else 80), w.get_rect(), 1, border_radius=6)
+        pygame.draw.rect(w, (*colour, 90 if on else 40), w.get_rect().inflate(-6, -6), 1, border_radius=4)
+        screen.blit(w, r)
+        pen(self.renderer, screen, text, (r.centerx, r.centery - size // 2 - 3), size=size, bold=True, center=True,
+            colour=colour if on else INK_FAINT, wide=r.width - 14)
+
+    def _leaf_scroll(self, screen, key, view, body):
+        """Draw body(y) inside `view`, scrolled by self.leaf_at[key]. Keeps how tall it was for the wheel and the bar."""
+        if not hasattr(self, "leaf_at"):
+            self.leaf_at, self.leaf_room, self.leaf_view = {}, {}, {}
+        at = max(0, min(self.leaf_at.get(key, 0), self.leaf_room.get(key, 0)))
+        was = screen.get_clip()
+        screen.set_clip(view)
+        end = body(view.y - at)
+        tall = end - (view.y - at)
+        room = max(0, tall - view.height)
+        screen.set_clip(was)
+        self.leaf_at[key], self.leaf_room[key], self.leaf_view[key] = min(at, room), room, pygame.Rect(view)
+        if room:
+            x = view.right + 6
+            pygame.draw.line(screen, (176, 148, 110), (x, view.y), (x, view.bottom - 1))
+            h = max(26, view.height * view.height // max(1, tall))
+            y = view.y + (view.height - h) * at // room
+            pygame.draw.rect(screen, (112, 72, 38), (x - 2, y, 5, h), border_radius=2)
+        return at
+
+    def _wheel_leaf(self, event):
+        """The wheel turns whichever leaf the pointer's over."""
+        dy = getattr(event, "precise_y", 0) or event.y
+        pos = pygame.mouse.get_pos()
+        for key, view in getattr(self, "leaf_view", {}).items():
+            if view.inflate(30, 20).collidepoint(pos):
+                self.leaf_at[key] = max(0, min(self.leaf_room.get(key, 0), self.leaf_at.get(key, 0) - int(dy * 48)))
+                return key
+        return None

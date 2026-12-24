@@ -13,6 +13,7 @@ import pygame
 from ui.renderer import Renderer
 from ui.screens.base_screen import BaseScreen
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD, COLOR_GREEN, COLOR_RED, COLOR_DARK_GRAY
+from ui import kit
 from ui import backdrops as _bd
 
 
@@ -87,7 +88,7 @@ class PetScreen(BaseScreen):
         pets = [p for p in (getattr(char, "all_pets", None) or []) if p is not None]
         if not pets:
             self.renderer.draw_text(screen, f"{char.name} has no pet out.", (40, y),
-                                    color=COLOR_DARK_GRAY, font_size=16)
+                                    color=kit.CREAM_DIM, font_size=16)
             return y + 24
         for p in pets:
             hp = f"  {int(p.current_health)}/{int(p.health)} health" if hasattr(p, "health") else ""
@@ -112,8 +113,7 @@ class PetScreen(BaseScreen):
             rect = pygame.Rect(40, y, SCREEN_WIDTH - 80, 52)
             name = getattr(a, "pet_name", None) or a.name
             out = any(p is not None and p.name == name for p in (getattr(char, "all_pets", None) or []))
-            pygame.draw.rect(screen, (60, 50, 20) if out else (28, 28, 36), rect)
-            pygame.draw.rect(screen, COLOR_GOLD if out else COLOR_WHITE, rect, 2 if out else 1)
+            kit.plate(screen, rect, (60, 50, 20) if out else (28, 28, 36), COLOR_GOLD if out else COLOR_WHITE, 2 if out else 1)
             self.renderer.draw_text(screen, name, (rect.x + 15, rect.y + 6), color=COLOR_WHITE, font_size=18)
             self.renderer.draw_text(screen, a.description or "", (rect.x + 15, rect.y + 30),
                                     color=(185, 185, 195), font_size=13)
@@ -138,10 +138,11 @@ class PetScreen(BaseScreen):
 
     def render(self, screen):
         _bd.fill(screen, "wilds", (15, 15, 20))
+        kit.panel(screen, pygame.Rect(8, 8, SCREEN_WIDTH - 16, SCREEN_HEIGHT - 16), "case", 0.5, clasp=False, sheer=60)
         char = self.character or getattr(self.state_manager, "player", None)
 
-        self.renderer.draw_text(screen, "Summon a Pet", (40, 30), size="large", color=COLOR_GOLD)
-        self.renderer.draw_text(screen, "ESC to go back", (40, 65), font_size=14, color=COLOR_DARK_GRAY)
+        kit.heading(self.renderer, screen, "Summon a Pet", (40, 28))
+        self.renderer.draw_text(screen, "ESC to go back", (40, 65), font_size=14, color=kit.CREAM_DIM)
 
         if char is None:
             self.renderer.draw_text(screen, "No character selected.", (40, 100), color=COLOR_RED)
@@ -183,8 +184,7 @@ class PetScreen(BaseScreen):
             else:
                 bg, border = (18, 18, 18), (50, 50, 50)
 
-            pygame.draw.rect(screen, bg, rect)
-            pygame.draw.rect(screen, border, rect, 2 if is_current else 1)
+            kit.plate(screen, rect, bg, border, 2 if is_current else 1)
 
             name_color = COLOR_WHITE if unlocked else (100, 100, 100)
             self.renderer.draw_text(screen, template["display_name"],
@@ -192,7 +192,7 @@ class PetScreen(BaseScreen):
 
             ability_names = ", ".join(a["name"] for a in template.get("abilities", []))
             self.renderer.draw_text(screen, ability_names,
-                                    (rect.x + 15, rect.y + 32), color=COLOR_DARK_GRAY, font_size=13)
+                                    (rect.x + 15, rect.y + 32), color=kit.CREAM_DIM, font_size=13)
 
             if not unlocked:
                 lvl = template.get("level_req", 1)

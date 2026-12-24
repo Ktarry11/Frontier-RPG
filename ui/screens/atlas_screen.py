@@ -16,6 +16,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.scrollbar import ScrollBar
+from ui import kit
 from ui import backdrops as _bd
 
 LEFT, TOP = 24, 96
@@ -145,7 +146,8 @@ class AtlasScreen(BaseScreen):
         from world import atlas
         rec = atlas.record()
         _bd.fill(screen, "menu_archive", (10, 10, 16))
-        self.renderer.draw_text(screen, "DUNGEON ATLAS", (LEFT, 18), size="large", color=COLOR_GOLD)
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=64)
+        kit.heading(self.renderer, screen, "Dungeon Atlas", (34, 14))
         vis = self._visible()
         cleared = sum(1 for d in vis if d["bosses"] and all(rec.has_fought(b) for b in d["bosses"]))
         self.renderer.draw_text(screen, f"Shared by every character on this install.  {len(vis)} places known, "
@@ -157,8 +159,7 @@ class AtlasScreen(BaseScreen):
         d = self._entry(self.run) if self.run else None
         self.boss_rects, self.tab_rects, self.back_rect, self.drop_rects = [], [], None, []
         page = pygame.Rect(PAGE_X, TOP, PAGE_W, SCREEN_HEIGHT - TOP - 20)
-        self.renderer.draw_rect(screen, page, PANEL)
-        self.renderer.draw_rect(screen, page, PANEL_EDGE, fill=False)
+        kit.plate(screen, page, PANEL, PANEL_EDGE)
         if d is None:
             return
         clip = screen.get_clip()
@@ -209,8 +210,7 @@ class AtlasScreen(BaseScreen):
                       max(0, len(vis) - per), per)
         for i, d in enumerate(vis[self.scroll:self.scroll + per]):
             r = pygame.Rect(LEFT, TOP + i * ROW_H, LIST_W - 14, ROW_H - 4)
-            self.renderer.draw_rect(screen, r, SELECTED if d["run"] == self.run else PANEL)
-            self.renderer.draw_rect(screen, r, PANEL_EDGE, fill=False)
+            kit.plate(screen, r, SELECTED if d["run"] == self.run else PANEL, PANEL_EDGE)
             lv = d["levels"]
             lvl = f"{lv[0]}" if lv[0] == lv[1] else f"{lv[0]}-{lv[1]}"
             name = self.renderer.truncate(atlas.display_name(d["run"]), LIST_W - 110)
@@ -259,8 +259,7 @@ class AtlasScreen(BaseScreen):
         for b in atlas.bosses_for(d, self.diff):
             met = rec.has_fought(b)                    # on either difficulty: the name is known
             r = pygame.Rect(x, y, w, 40)
-            self.renderer.draw_rect(screen, r, (26, 26, 36))
-            self.renderer.draw_rect(screen, r, PANEL_EDGE, fill=False)
+            kit.plate(screen, r, (26, 26, 36), PANEL_EDGE)
             self.renderer.draw_text(screen, b if met else "???", (r.x + 12, r.y + 9),
                                     color=COLOR_WHITE if met else DIM)
             if b in heroic_only:

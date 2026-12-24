@@ -1,82 +1,67 @@
 """
-QuestJournalScreen - the "L" tab. Lists active quests (with live
-objective progress, refreshed on open so gather/fetch counts reflect
-current bag contents - see QuestManager.refresh_gather_progress) and
-completed quests, grouped separately. Read-only: accepting/turning in
-quests only happens through QuestDialogScreen when talking to the actual
-giver NPC (see that module's docstring) - this screen is for reviewing
-what you're already carrying, not a menu for quest actions.
+QuestJournalScreen - the "L" tab: an open travel journal (ui/book.py), your quests down the left leaf by zone and the one you
+picked written out on the right, objectives, where to find things, rewards and all. Ribbons down the side turn it to the
+dailies, what you've finished, and what people think of you.
 
-It also carries the REPUTATION tab (Kyle, 2026-10-27: "one UI and one tab
-that contains all the factions. There will be a lot"). One tab, every
-faction, all on the same WoW-standard ladder - see
-world/faction_manager.py. It lives here rather than in its own screen
-because this screen already owns the tab bar, the scroll viewport and
-the scrollbar, and a reputation list that will grow to dozens of rows
-needs all three. Read-only, like the rest of the journal.
+Read-only: quests are taken and handed in by talking to people (QuestDialogScreen). Progress is refreshed as it's drawn, so
+gather and fetch counts are what's in your bags now (QuestManager.refresh_gather_progress).
+
+REPUTATION lives here too (Kyle, 27 Oct 2026: "one UI and one tab that contains all the factions. There will be a lot"):
+every faction down the left on the same ladder (world/faction_manager.py), and the one you picked on the right, under its
+own painting. INFORMATION ONLY: what a standing buys isn't listed.
+
+A BOOK since 24 Dec 2026 (Kyle: "polishing UI..mostly menu screens to be in line with how nice the spellbook is"). Before
+that the list and the quest were two pages of boxes with a Back button between them.
 """
 import pygame
 
-from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
+from config import SCREEN_WIDTH, SCREEN_HEIGHT
 from core.game_states import GameState
 from entities.coins import coins
-from ui.screens.base_screen import BaseScreen
-from world.quest import QuestStatus, ObjectiveType
 from ui import backdrops as _bd
+from ui import book as _book
+from ui.book import INK, INK_BLUE, INK_FAINT, INK_GREEN, INK_RED, INK_SOFT
+from ui.screens.base_screen import BaseScreen
+from world.quest import ObjectiveType, QuestStatus
+
+#: a quest's colour against your level (combat/difficulty.py), in inks that read on paper
+BAND_INK = {"grey": (112, 102, 88), "green": (44, 104, 44), "yellow": (128, 88, 0), "orange": (170, 78, 10), "red": (158, 28, 22)}
+#: and an item's quality
+RARITY_INK = {"poor": (118, 108, 96), "common": INK, "uncommon": (32, 108, 40), "rare": (24, 74, 160), "epic": (112, 38, 150),
+              "legendary": (178, 86, 0)}
+TABS = (("active", "Active"), ("dailies", "Dailies"), ("completed", "Completed"), ("reputation", "Reputation"))
 
 
-class QuestJournalScreen(BaseScreen):
-    #: Pixels scrolled per mouse-wheel notch. One notch (event.y == 1)
-    #: moves a bit less than one row_h, so a single scroll click feels
-    #: incremental rather than snapping a whole row at once.
-    SCROLL_STEP_PX = 48
+class QuestJournalScreen(BaseScreen, _book.Leaves):
+    BOOK = pygame.Rect(24, 12, 1106, 696)
+    LEATHER = (58, 78, 58)          # a traveller's green
+    ROW_H = 42
+    HEADER_H = 30
 
     def __init__(self, state_manager):
         super().__init__(state_manager)
-
-        self.selected_quest_id = None  # None = show the list; set = show that quest's detail panel
-        self.close_button = pygame.Rect(SCREEN_WIDTH - 140, 20, 110, 40)
-        self.back_button = pygame.Rect(20, 20, 110, 40)
-
-        self.active_tab = "active"  # "active" | "dailies" | "completed" | "reputation"
-        self.dailies_tab_button = None
-        self.active_tab_button = pygame.Rect(20, 70, 160, 36)
-        self.completed_tab_button = pygame.Rect(190, 70, 160, 36)
-        self.reputation_tab_button = pygame.Rect(360, 70, 160, 36)
-        #: Set when a faction row is clicked; mirrors selected_quest_id's list/detail split.
+        self.selected_quest_id = None       # the quest on the right leaf
         self.selected_faction_id = None
-        self.faction_row_rects = []     # rebuilt each render, index-aligned to the listed factions
-
-        self.quest_row_rects = []  # rebuilt each render, index-aligned to the currently listed quests
-
-        # Scroll state for the quest list. Kyle, 2026-09-09: "we need a
-        # scroll option for the quests as we get too many" - the list
-        # previously just drew every quest starting at y=130 with no
-        # bound check against SCREEN_HEIGHT, so with ~9+ quests in one
-        # tab (easily reached - 40+ quests are authored across the
-        # zones) later rows silently drew off the bottom of the screen:
-        # not clickable, not visible, and nothing on screen indicated
-        # more existed. scroll_offset is in PIXELS scrolled down from the
-        # top of the list; clamped in _render_list to
-        # [0, max(0, content_height - viewport_height)] every render, so
-        # it can never point past the real content even if the list
-        # shrinks out from under a stale offset (e.g. switching from a
-        # long Completed tab to a short Active tab).
-        self.scroll_offset = 0
-        self._list_viewport = pygame.Rect(0, 0, 0, 0)  # set each render, used by handle_event's wheel check
-        self._list_content_height = 0  # set each render, used to clamp scroll_offset
-        self._dragging_scrollbar = False
-        self._scroll_track = pygame.Rect(0, 0, 0, 0)  # set each render (scrollbar hit area)
-
-        # Abandon-quest button (detail view only, active quests only) with a
-        # two-step confirm so a stray click cannot wipe a quest's progress.
-        self.abandon_button = pygame.Rect(20, SCREEN_HEIGHT - 70, 200, 44)
-        self.abandon_yes_button = pygame.Rect(20, SCREEN_HEIGHT - 70, 200, 44)
-        self.abandon_no_button = pygame.Rect(230, SCREEN_HEIGHT - 70, 120, 44)
+        self.active_tab = "active"
+        self.leaf_at, self.leaf_room, self.leaf_view = {}, {}, {}
+        self._rows = []                     # (rect, "header" or "quest" or "faction", what)
+        self._section_buttons = []
+        self._tab_rects = []
+        self.close_button = pygame.Rect(self.BOOK.right + 10, self.BOOK.bottom - 58, 128, 40)
+        # Abandon takes two clicks, so a stray one can't wipe a quest's progress
+        self.abandon_button = pygame.Rect(0, 0, 0, 0)
+        self.abandon_yes_button = pygame.Rect(0, 0, 0, 0)
+        self.abandon_no_button = pygame.Rect(0, 0, 0, 0)
         self.abandon_confirm_pending = False
-        self.notice = ""
         #: CO-OP: share the quest with your group (coop/quests.py), beside Abandon, only while you're in a group
-        self.share_button = pygame.Rect(230, SCREEN_HEIGHT - 70, 180, 44)
+        self.share_button = pygame.Rect(0, 0, 0, 0)
+        self.notice = ""
+        self._book_drawn = None
+
+    def _book(self):
+        if self._book_drawn is None:
+            self._book_drawn = _book.Book(self.BOOK, self.LEATHER)
+        return self._book_drawn
 
     @property
     def quest_mgr(self):
@@ -110,175 +95,92 @@ class QuestJournalScreen(BaseScreen):
         if player:
             self.quest_mgr.refresh_gather_progress(player)
 
+    # ------------------------------------------------------------------ what's done with it
+    def _turn_to(self, tab):
+        if tab != self.active_tab:
+            self.active_tab = tab
+            self.selected_quest_id = self.selected_faction_id = None
+            self.abandon_confirm_pending = False
+            self.notice = ""
+            self.leaf_at.clear()
+
+    def _pick(self, kind, what):
+        if kind == "quest":
+            self.selected_quest_id = what
+        else:
+            self.selected_faction_id = what
+        self.abandon_confirm_pending = False
+        self.notice = ""                    # a line about another quest doesn't follow you into this one
+        self.leaf_at["right"] = 0
+
     def handle_event(self, event):
-        if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
-            # Same one-step-back-then-close feel as the back_button already
-            # gives with the mouse: from a quest's detail view, Esc steps
-            # back to the list first (cancelling a pending abandon first);
-            # from the list, Esc closes the journal entirely.
-            if self.abandon_confirm_pending:
-                self.abandon_confirm_pending = False
-            elif self.selected_quest_id is not None:
-                self.selected_quest_id = None
-            elif self.selected_faction_id is not None:
-                self.selected_faction_id = None
-            else:
-                self.state_manager.transition_to(GameState.OVERWORLD)
+        if event.type == pygame.KEYDOWN:
+            if event.key == pygame.K_ESCAPE:
+                if self.abandon_confirm_pending:
+                    self.abandon_confirm_pending = False
+                else:
+                    self.state_manager.transition_to(GameState.OVERWORLD)
+                return
+            step = {pygame.K_UP: -48, pygame.K_DOWN: 48, pygame.K_PAGEUP: -480, pygame.K_PAGEDOWN: 480, pygame.K_HOME: -10 ** 6,
+                    pygame.K_END: 10 ** 6}.get(event.key)
+            if step:
+                self.leaf_at["left"] = max(0, min(self.leaf_room.get("left", 0), self.leaf_at.get("left", 0) + step))
             return
-
-        if event.type == pygame.KEYDOWN and self.selected_quest_id is None \
-                and self.selected_faction_id is None:
-            # Keyboard scrolling: always works, even when a mouse wheel / trackpad
-            # does not deliver usable wheel events.
-            key_steps = {pygame.K_UP: -self.SCROLL_STEP_PX, pygame.K_DOWN: self.SCROLL_STEP_PX,
-                         pygame.K_PAGEUP: -8 * self.SCROLL_STEP_PX, pygame.K_PAGEDOWN: 8 * self.SCROLL_STEP_PX}
-            if event.key in key_steps:
-                self.scroll_offset += key_steps[event.key]
-                return
-            if event.key == pygame.K_HOME:
-                self.scroll_offset = 0
-                return
-            if event.key == pygame.K_END:
-                self.scroll_offset = 10 ** 6  # clamped to the true bottom on the next render
-                return
-
         if event.type == pygame.MOUSEWHEEL:
-            # Scrolls the quest LIST (the detail panel never needs it). Uses
-            # precise_y when present - precision touchpads report fractional
-            # deltas and an integer .y of 0 for most small swipes, which made
-            # scrolling look dead. No viewport hit-test on the mouse position:
-            # the list is the only scrollable thing on this screen, and the raw
-            # pygame.mouse.get_pos() is in window (not logical) coordinates when
-            # the window is scaled, so that test used to fail there.
-            if self.selected_quest_id is None:
-                delta = getattr(event, "precise_y", None)
-                if delta is None or delta == 0:
-                    delta = event.y
-                self.scroll_offset -= delta * self.SCROLL_STEP_PX
+            self._wheel_leaf(event)
             return
-
-        if event.type == pygame.MOUSEMOTION and self._dragging_scrollbar:
-            self._drag_scrollbar_to(event.pos[1])
+        if event.type != pygame.MOUSEBUTTONDOWN or event.button != 1:
             return
-        if event.type == pygame.MOUSEBUTTONUP:
-            self._dragging_scrollbar = False
-            return
-
-        if event.type != pygame.MOUSEBUTTONDOWN:
-            return
-        mouse_pos = event.pos
-
-        if self.close_button.collidepoint(mouse_pos):
+        pos = event.pos
+        if self.close_button.collidepoint(pos):
             self.state_manager.transition_to(GameState.OVERWORLD)
             return
-
-        if self.selected_faction_id is not None:
-            if self.back_button.collidepoint(mouse_pos):
-                self.selected_faction_id = None
-            return
-
-        # Guarded on the tab, not just on the rects: _render_list does not own faction_row_rects, so
-        # without this a stale rect left over from the Reputation tab would swallow a click on a quest
-        # row at the same coordinates after switching back.
-        for i, rect in enumerate(self.faction_row_rects if self.active_tab == "reputation" else ()):
-            if rect.collidepoint(mouse_pos) and self._list_viewport.collidepoint(mouse_pos):
-                from world.faction_manager import get_faction_manager
-                listed = get_faction_manager().all_factions()
-                if i < len(listed):
-                    self.selected_faction_id = listed[i].faction_id
+        for tab, rect in self._tab_rects:
+            if rect.collidepoint(pos):
+                self._turn_to(tab)
                 return
-
-        if self.selected_quest_id is not None:
-            if self.back_button.collidepoint(mouse_pos):
-                self.selected_quest_id = None
-                self.abandon_confirm_pending = False
-                return
-            quest = self.quest_mgr.quests.get(self.selected_quest_id)
-            can_abandon = quest is not None and quest.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN)
-            if not self.abandon_confirm_pending and self._can_share(quest) and \
-                    self.share_button.collidepoint(mouse_pos):
-                from coop.quests import get_shares
-                self.notice = get_shares().share(quest)
-                return
-            if can_abandon and not self.abandon_confirm_pending and self.abandon_button.collidepoint(mouse_pos):
-                self.abandon_confirm_pending = True
-            elif can_abandon and self.abandon_confirm_pending:
-                if self.abandon_yes_button.collidepoint(mouse_pos):
-                    title = quest.title
+        quest = self.quest_mgr.quests.get(self.selected_quest_id) if self.active_tab != "reputation" else None
+        if quest is not None and quest.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN):
+            if self.abandon_confirm_pending:
+                if self.abandon_yes_button.collidepoint(pos):
                     if self.quest_mgr.abandon_quest(self.selected_quest_id):
-                        self.notice = f'Abandoned "{title}".'
+                        self.notice = f'Abandoned "{quest.title}".'
                     self.abandon_confirm_pending = False
                     self.selected_quest_id = None
-                    self.scroll_offset = 0
-                elif self.abandon_no_button.collidepoint(mouse_pos):
+                    return
+                if self.abandon_no_button.collidepoint(pos):
                     self.abandon_confirm_pending = False
-            return
-
-        # Scrollbar: click the track to jump, drag the thumb to scroll.
-        if self._scroll_track.width and self._scroll_track.inflate(14, 0).collidepoint(mouse_pos):
-            self._dragging_scrollbar = True
-            self._drag_scrollbar_to(mouse_pos[1])
-            return
-
-        if self.active_tab_button.collidepoint(mouse_pos):
-            if self.active_tab != "active":
-                self.active_tab = "active"
-                self.scroll_offset = 0
-                self.selected_faction_id = None  # switching tabs starts scrolled to top, not carrying over a stale offset from the other tab's list length
-            return
-        if getattr(self, "dailies_tab_button", None) is not None and self.dailies_tab_button.collidepoint(mouse_pos):
-            if self.active_tab != "dailies":
-                self.active_tab = "dailies"
-                self.scroll_offset = 0
-                self.selected_faction_id = None
-            return
-        if self.completed_tab_button.collidepoint(mouse_pos):
-            if self.active_tab != "completed":
-                self.active_tab = "completed"
-                self.scroll_offset = 0
-                self.selected_faction_id = None
-            return
-        if self.reputation_tab_button.collidepoint(mouse_pos):
-            if self.active_tab != "reputation":
-                self.active_tab = "reputation"
-                self.scroll_offset = 0
-                self.selected_faction_id = None
-            return
-
-        for name, rect in getattr(self, "_section_buttons", []):
-            if rect.collidepoint(mouse_pos):
+                    return
+            else:
+                if self._can_share(quest) and self.share_button.collidepoint(pos):
+                    from coop.quests import get_shares
+                    self.notice = get_shares().share(quest)
+                    return
+                if self.abandon_button.collidepoint(pos):
+                    self.abandon_confirm_pending = True
+                    return
+        for name, rect in self._section_buttons:
+            if rect.collidepoint(pos):
                 for zone_label, _qs in self._sections():
                     self._toggle_section(zone_label, open_=(name == "expand"))
                 return
-
-        # Rows are (rect, kind, payload): a zone header toggles its section, a quest row opens the quest.
-        # Intersect against the viewport, not just the row's own rect - a row can be scrolled partially behind
-        # the tabs and still occupy real on-screen pixel coordinates there even though set_clip() kept it from
-        # being drawn.
-        for rect, kind, payload in getattr(self, "_rows", []):
-            if rect.collidepoint(mouse_pos) and self._list_viewport.collidepoint(mouse_pos):
+        view = self.leaf_view.get("left")
+        for rect, kind, what in self._rows:
+            if rect.collidepoint(pos) and (view is None or view.collidepoint(pos)):
                 if kind == "header":
-                    self._toggle_section(payload)
+                    self._toggle_section(what)
                 else:
-                    self.selected_quest_id = payload
-                    self.notice = ""        # a line about another quest doesn't follow you into this one
+                    self._pick(kind, what)
                 return
 
-    def _drag_scrollbar_to(self, mouse_y):
-        track = self._scroll_track
-        max_scroll = max(0, self._list_content_height - self._list_viewport.height)
-        if track.height <= 0 or max_scroll <= 0:
-            return
-        frac = (mouse_y - track.top) / track.height
-        self.scroll_offset = int(max(0.0, min(1.0, frac)) * max_scroll)
+    def update(self, dt):
+        pass
 
     # ---- ZONE SECTIONS (Kyle, 27 Nov 2026: "for quest log (current and completed) can we have almost like collapsible
     # sections based on zone. So if I leave ashenvale I can just collapse these but not drop them and have them
     # flooding my quest log?"). Quests are grouped under a header per zone; a header click opens or closes it. Your
     # current zone comes first, the rest in level order. On Active every zone starts open, on Completed only the
     # current one; anything you open or close is kept in the save (QuestManager.journal_sections).
-    HEADER_H = 36
-
     @staticmethod
     def _zone_label(zone):
         return (zone or "elsewhere").replace("_", " ").title()
@@ -333,538 +235,140 @@ class QuestJournalScreen(BaseScreen):
             return [q for q in self.quest_mgr.get_active_quests() if getattr(q, "callboard", None)]
         return [q for q in self.quest_mgr.get_completed_quests() if not getattr(q, "callboard", None)]
 
-    def update(self, dt):
-        pass
-
+    # ------------------------------------------------------------------ drawing
     def render(self, screen):
         self._refresh_progress()
-        _bd.fill(screen, "menu_desk", (10, 10, 15))
-
-        title = "REPUTATION" if self.active_tab == "reputation" else "QUEST JOURNAL"
-        if self.selected_faction_id is not None and self.active_tab == "reputation":
-            title = "FACTION"
-        self.renderer.draw_text(screen, title, (SCREEN_WIDTH // 2 - 110, 24),
-                                size="large", color=COLOR_GOLD)
-        self.renderer.draw_button(screen, self.close_button, "Close")
-
+        desk = _bd.picture("menu_desk")
+        if desk is not None:
+            screen.blit(desk, (0, 0))
+            dim = pygame.Surface(screen.get_size(), pygame.SRCALPHA)
+            dim.fill((8, 6, 6, 70))
+            screen.blit(dim, (0, 0))
+        else:
+            _bd.fill(screen, "menu_desk", (24, 20, 22))
+        book = self._book()
+        self._tab_rects = []
+        mouse = pygame.mouse.get_pos()
+        for i, (tab, label) in enumerate(TABS):
+            r = pygame.Rect(book.rect.right - 8, book.rect.y + 34 + i * 50, SCREEN_WIDTH - book.rect.right + 2, 40)
+            book.ribbon(screen, r, label, tab == self.active_tab, self.renderer.bold(14), r.collidepoint(mouse))
+            self._tab_rects.append((tab, r))
+        book.draw(screen)
+        self._rows, self._section_buttons = [], []
         if self.active_tab == "reputation":
+            self._render_reputation(screen)
             if self.selected_faction_id is not None:
                 self._render_faction_detail(screen)
             else:
-                self._render_reputation(screen)
-        elif self.selected_quest_id is not None:
-            self._render_detail(screen)
+                self._blank_leaf(screen, "Pick a name to read about them.")
         else:
             self._render_list(screen)
-            if self._list_content_height > self._list_viewport.height:
-                # Only shown when there's actually something to scroll -
-                # matches the scrollbar's own "hide when everything fits"
-                # rule in _render_scrollbar, so this hint and the visual
-                # scrollbar always agree about whether scrolling is
-                # relevant right now.
-                self.renderer.draw_text(screen, "Scroll for more (wheel, Up/Down, PgUp/PgDn, or drag the bar)",
-                                        (SCREEN_WIDTH - 540, SCREEN_HEIGHT - 34),
-                                        font_size=14, color=(130, 130, 140))
-            if self.notice and self.selected_quest_id is None:
-                self.renderer.draw_text(screen, self.notice, (20, SCREEN_HEIGHT - 34),
-                                        font_size=16, color=(240, 200, 140))
+            if self.quest_mgr.quests.get(self.selected_quest_id) is not None:
+                self._render_detail(screen)
+            else:
+                self._blank_leaf(screen, "Pick a quest to read about it.")
+        self.renderer.draw_button(screen, self.close_button, "Close")
+
+    def _blank_leaf(self, screen, words):
+        R = self._book().right
+        self._pen(screen, words, (R.centerx, R.y + 4), size=17, center=True)
+        _book.rule(screen, R.x + 90, R.right - 90, R.y + 36)
+        self._compass(screen, (R.centerx, R.y + 300), 104)
+        if self.notice:
+            self._pen(screen, self.notice, (R.centerx, R.y + 52), size=14, colour=INK_RED, center=True, wide=R.width - 20)
+
+    @staticmethod
+    def _compass(screen, at, r):
+        """A compass rose, inked faintly on an empty page."""
+        import math
+        s = pygame.Surface((2 * r + 20, 2 * r + 20), pygame.SRCALPHA)
+        c, ink = r + 10, (104, 66, 34, 96)
+        for k, w in ((1.0, 2), (.93, 1), (.42, 1)):
+            pygame.draw.circle(s, ink, (c, c), int(r * k), w)
+        for i in range(64):
+            a, long = math.tau * i / 64, .86 if i % 8 else .80
+            pygame.draw.line(s, ink, (c + math.cos(a) * r * long, c + math.sin(a) * r * long),
+                             (c + math.cos(a) * r * .92, c + math.sin(a) * r * .92))
+        for i, reach in [(i, .62) for i in range(1, 8, 2)] + [(i, .9) for i in range(0, 8, 2)]:
+            a = math.tau * i / 8 - math.pi / 2
+            tip = (c + math.cos(a) * r * reach, c + math.sin(a) * r * reach)
+            for side, fill in ((-1, (104, 66, 34, 70)), (1, (104, 66, 34, 150))):
+                b = a + side * math.pi / 8
+                pygame.draw.polygon(s, fill, [(c, c), tip, (c + math.cos(b) * r * .2, c + math.sin(b) * r * .2)])
+        screen.blit(s, (at[0] - c, at[1] - c))
+
+    def _head(self, screen, title, note=""):
+        L = self._book().left
+        self._pen(screen, title, (L.x, L.y - 2), size=22, bold=True, wide=L.width - 170)
+        if note:
+            self._pen(screen, note, (L.right - 6, L.y + 6), size=13, colour=INK_SOFT, right=True)
+        _book.rule(screen, L.x, L.right, L.y + 32)
 
     def _render_list(self, screen):
         from combat import difficulty
-        self._render_tabs(screen)
-
-        # One party average for the whole list - every row cons against the
-        # same number, and the same one the turn-in will pay at.
-        party_level = difficulty.party_average_level(
-            self.state_manager.get_party(),
-            fallback=getattr(self.state_manager.player, "level", 1))
-
-        #: The exact font the row's secondary text is drawn in, resolved once so
-        #: measurement and rendering cannot disagree (see the badge comment).
-        row_font = self.renderer._get_font(size="normal", font_size=16)
-
+        L = self._book().left
         quests = self._current_list()
-        self.quest_row_rects = []
-        self.faction_row_rects = []
-
+        done = self.active_tab == "completed"
+        self._head(screen, {"active": "Quest Journal", "dailies": "Today's Work"}.get(self.active_tab, "Finished"),
+                   f"{len(quests)} quest{'' if len(quests) == 1 else 's'}" if quests else "")
         if not quests:
             msg = ("No dailies taken. The callboards in every 55-60 town have today's." if self.active_tab == "dailies"
                    else "No active quests." if self.active_tab == "active" else "No completed quests yet.")
-            self.renderer.draw_text(screen, msg, (20, 140), color=(150, 150, 150))
-            self._list_viewport = pygame.Rect(0, 0, 0, 0)
-            self._list_content_height = 0
-            self._scroll_track = pygame.Rect(0, 0, 0, 0)
+            self._para(screen, msg, L.x + 4, L.y + 50, L.width - 20, colour=INK_FAINT)
+            self.leaf_view.pop("left", None)
             return
-
-        row_h = 64
-        list_top = 130
-        # Leave room for the bottom hint bar (drawn by the caller after
-        # this method returns) so the scrollable area's own clip rect
-        # doesn't paint over/under it.
-        list_bottom = SCREEN_HEIGHT - 50
-        viewport = pygame.Rect(20, list_top, SCREEN_WIDTH - 40, list_bottom - list_top)
-        self._list_viewport = viewport
-
+        # one party average for the whole list, the same one the turn-in pays at
+        party_level = difficulty.party_average_level(self.state_manager.get_party(),
+                                                     fallback=getattr(self.state_manager.player, "level", 1))
         sections = self._sections()
-        content_height = sum(self.HEADER_H + (len(qs) * row_h if self._section_open(z) else 0) + 6
-                             for z, qs in sections)
-        self._list_content_height = content_height
+        x = L.right
+        for name, label in (("expand", "Open all"), ("collapse", "Close all")):
+            t = self._pen(screen, label, (x - 6, L.bottom - 16), size=12, colour=INK_SOFT, right=True)
+            pygame.draw.line(screen, INK_FAINT, (t.x, t.bottom - 1), (t.right, t.bottom - 1))
+            self._section_buttons.append((name, t.inflate(10, 8)))
+            x = t.x - 10
+        view = pygame.Rect(L.x, L.y + 42, L.width - 12, L.height - 66)
+        mouse = pygame.mouse.get_pos()
+        here = self._here()
 
-        # Collapse all / Expand all, right of the tabs
-        self._section_buttons = []
-        bx = SCREEN_WIDTH - 20
-        for name, label in (("expand", "Expand all"), ("collapse", "Collapse all")):
-            w = self.renderer._get_font(None, 13).size(label)[0] + 18
-            r = pygame.Rect(bx - w, 84, w, 24)
-            bx = r.x - 8
-            hover = r.collidepoint(pygame.mouse.get_pos())
-            pygame.draw.rect(screen, (34, 42, 66) if hover else (22, 28, 46), r, border_radius=4)
-            pygame.draw.rect(screen, (92, 76, 40), r, 1, border_radius=4)
-            self.renderer.draw_text(screen, label, (r.centerx, r.y + 4), font_size=13, color=(214, 206, 190),
-                                    center=True)
-            self._section_buttons.append((name, r))
-
-        # Clamp AFTER computing content_height for the CURRENT list - this is the one place scroll_offset's
-        # valid range is enforced, so a stale offset from a longer list always gets pulled back in bounds.
-        max_scroll = max(0, content_height - viewport.height)
-        self.scroll_offset = max(0, min(self.scroll_offset, max_scroll))
-
-        screen.set_clip(viewport)
-        from ui.scrollbar import GUTTER
-        self._rows = []
-        y = list_top - self.scroll_offset
-        for zone_label, quests_in in sections:
-            is_open = self._section_open(zone_label)
-            head = pygame.Rect(20, y, SCREEN_WIDTH - 40 - GUTTER, self.HEADER_H - 4)
-            self._rows.append((head, "header", zone_label))
-            if head.bottom >= viewport.top and head.top <= viewport.bottom:
-                hover = head.collidepoint(pygame.mouse.get_pos())
-                self.renderer.draw_vgradient(screen, head, (34, 42, 68) if hover else (28, 35, 58), (16, 20, 36))
-                pygame.draw.line(screen, (150, 124, 62), (head.x, head.bottom - 1), (head.right, head.bottom - 1))
-                sign = "-" if is_open else "+"
-                self.renderer.draw_text_shadow(screen, sign, (head.x + 16, head.centery - 1), self.renderer.bold(18),
-                                               color=(214, 180, 96), center=True)
-                self.renderer.draw_text_shadow(screen, zone_label, (head.x + 32, head.y + 5), self.renderer.bold(16),
-                                               color=(236, 214, 158))
-                ready = sum(1 for q in quests_in if q.status == QuestStatus.READY_TO_TURN_IN) \
-                    if self.active_tab in ("active", "dailies") else 0
-                note = f"{len(quests_in)} quest{'s' if len(quests_in) != 1 else ''}"
-                if ready:
-                    note += f"  -  {ready} ready to turn in"
-                if zone_label == self._here():
-                    note = "you are here  -  " + note
-                nw = self.renderer._get_font(None, 14).size(note)[0]
-                self.renderer.draw_text(screen, note, (head.right - 12 - nw, head.y + 8), font_size=14,
-                                        color=(214, 180, 96) if ready else (136, 146, 168))
-            y += self.HEADER_H
-            if not is_open:
+        def body(y):
+            for label, inside in sections:
+                is_open = self._section_open(label)
+                head = pygame.Rect(L.x, y, view.width, self.HEADER_H - 4)
+                self._rows.append((head, "header", label))
+                if -40 < y - view.y < view.height + 40:
+                    self._wash(screen, head, 60 if head.collidepoint(mouse) else 34)
+                    self._pen(screen, "-" if is_open else "+", (head.x + 13, head.y + 3), size=15, bold=True, center=True)
+                    ready = 0 if done else sum(1 for q in inside if q.status == QuestStatus.READY_TO_TURN_IN)
+                    note = f"{ready} ready" if ready else str(len(inside))
+                    if label == here:
+                        note = "you are here,  " + note
+                    n = self._pen(screen, note, (head.right - 8, head.y + 5), size=12, colour=INK_RED if ready else INK_SOFT, right=True)
+                    self._pen(screen, label, (head.x + 26, head.y + 3), size=15, bold=True, wide=n.x - head.x - 36)
+                y += self.HEADER_H
+                if is_open:
+                    for q in inside:
+                        r = pygame.Rect(L.x + 14, y, view.width - 14, self.ROW_H - 2)
+                        self._rows.append((r, "quest", q.quest_id))
+                        if -50 < y - view.y < view.height + 50:
+                            picked = q.quest_id == self.selected_quest_id
+                            if picked or r.collidepoint(mouse):
+                                self._wash(screen, r, 64 if picked else 30, picked)
+                            band = difficulty.band_for(q.quest_level, party_level)
+                            lv = self._pen(screen, f"Lv {q.quest_level}", (r.right - 8, r.y + 4), size=12, colour=BAND_INK[band], right=True)
+                            self._pen(screen, q.title, (r.x + 8, r.y + 2), size=14, bold=True, colour=BAND_INK[band], wide=lv.x - r.x - 20)
+                            if done:
+                                self._pen(screen, "Finished", (r.x + 8, r.y + 21), size=12, colour=INK_FAINT)
+                            elif q.status == QuestStatus.READY_TO_TURN_IN:
+                                self._pen(screen, "Ready to hand in", (r.x + 8, r.y + 21), size=12, colour=INK_RED, bold=True)
+                            else:
+                                self._pen(screen, self._objective_summary(q), (r.x + 8, r.y + 21), size=12, colour=INK_SOFT, wide=r.width - 20)
+                        y += self.ROW_H
                 y += 6
-                continue
-            for quest in quests_in:
-                row_rect = pygame.Rect(36, y, SCREEN_WIDTH - 56 - GUTTER, row_h - 8)
-                self._rows.append((row_rect, "quest", quest.quest_id))
-                if row_rect.bottom >= viewport.top and row_rect.top <= viewport.bottom:
-                    pygame.draw.rect(screen, (20, 25, 42), row_rect, border_radius=3)
-                    pygame.draw.rect(screen, (52, 60, 84), row_rect, 1, border_radius=3)
+            return y
+        self._leaf_scroll(screen, "left", view, body)
 
-                    # Title takes the quest's con colour, as WoW's own log does; "Ready to turn in" wins.
-                    band = difficulty.band_for(quest.quest_level, party_level)
-                    title_color = difficulty.BAND_COLORS[band]
-                    if self.active_tab in ("active", "dailies") and quest.status == QuestStatus.READY_TO_TURN_IN:
-                        title_color = COLOR_GOLD
-                    self.renderer.draw_text(screen, quest.title, (row_rect.x + 12, row_rect.y + 8), color=title_color)
-
-                    # Difficulty badge, right-aligned, measured in the font it's drawn in.
-                    badge = f"Lv {quest.quest_level}  {difficulty.BAND_LABELS[band]}"
-                    badge_w = row_font.size(badge)[0]
-                    self.renderer.draw_text(screen, badge,
-                                            (row_rect.right - 12 - badge_w, row_rect.y + 10),
-                                            color=difficulty.BAND_COLORS[band], font_size=16)
-
-                    # Second line: the objective (the zone is the section header now)
-                    if self.active_tab in ("active", "dailies"):
-                        summary = self._objective_summary(quest)
-                        status_note = "  (ready to turn in)" if quest.status == QuestStatus.READY_TO_TURN_IN else ""
-                        line = self._fit_summary(summary, status_note, row_rect.width - 24, 16)
-                        self.renderer.draw_text(screen, line, (row_rect.x + 12, row_rect.y + 32),
-                                                color=(170, 176, 190), font_size=16)
-                    else:
-                        self.renderer.draw_text(screen, "Completed", (row_rect.x + 12, row_rect.y + 32),
-                                                color=(136, 146, 168), font_size=16)
-                y += row_h
-            y += 6
-
-        screen.set_clip(None)
-
-        self._render_scrollbar(screen, viewport, content_height)
-
-    def _render_tabs(self, screen):
-        """The serif tab strip (Renderer.draw_tabs), whose rects become the three tab buttons' hit areas."""
-        rects = dict(self.renderer.draw_tabs(screen, (("active", "Active"), ("dailies", "Dailies"),
-                                                      ("completed", "Completed"), ("reputation", "Reputation")),
-                                             self.active_tab, 20, 78, width=SCREEN_WIDTH - 40))
-        self.active_tab_button = rects["active"]
-        self.completed_tab_button = rects["completed"]
-        self.dailies_tab_button = rects["dailies"]
-        self.reputation_tab_button = rects["reputation"]
-
-    #: Standing colours, Hostile red through Exalted gold. Keyed by tier id so a faction that is only ever
-    #: Neutral still reads as deliberately neutral rather than as an unstyled default.
-    TIER_COLOURS = {
-        "hated": (180, 60, 60), "hostile": (190, 90, 70), "unfriendly": (190, 140, 80),
-        "neutral": (190, 190, 190), "friendly": (120, 200, 120), "honored": (110, 200, 170),
-        "revered": (120, 180, 240), "exalted": (235, 200, 110),
-    }
-
-    @staticmethod
-    def _ellipsise(text, limit):
-        """Cut on a word boundary with an ellipsis. A hard slice ends descriptions mid-word, which reads
-        as a rendering bug rather than as a summary."""
-        if len(text) <= limit:
-            return text
-        cut = text[:limit].rsplit(" ", 1)[0].rstrip(" ,.;:")
-        return (cut or text[:limit]) + "..."
-
-    def _render_reputation(self, screen):
-        """One tab, every faction, one shared ladder.
-
-        Deliberately a flat list rather than a list/detail split: a reputation entry is a name, a standing
-        and a bar, and there is no second screen's worth of anything to show. Reuses the quest list's
-        viewport, clipping and scrollbar unchanged, because this list is going to get long.
-        """
-        from world.faction_manager import get_faction_manager
-        self._render_tabs(screen)
-        self.quest_row_rects = []          # stop stale quest rows hit-testing on this tab
-        self._rows = []
-        self._section_buttons = []
-        self.faction_row_rects = []
-
-        factions = get_faction_manager().all_factions()
-        if not factions:
-            self.renderer.draw_text(screen, "You have not met anyone who keeps a record of you.",
-                                    (20, 140), color=(150, 150, 150))
-            self._list_viewport = pygame.Rect(0, 0, 0, 0)
-            self._list_content_height = 0
-            self._scroll_track = pygame.Rect(0, 0, 0, 0)
-            return
-
-        row_h = 76
-        list_top, list_bottom = 130, SCREEN_HEIGHT - 50
-        viewport = pygame.Rect(20, list_top, SCREEN_WIDTH - 40, list_bottom - list_top)
-        self._list_viewport = viewport
-        content_height = len(factions) * row_h
-        self._list_content_height = content_height
-        self.scroll_offset = max(0, min(self.scroll_offset, max(0, content_height - viewport.height)))
-
-        screen.set_clip(viewport)
-        y = list_top - self.scroll_offset
-        for f in factions:
-            from ui.scrollbar import GUTTER
-            row = pygame.Rect(20, y, SCREEN_WIDTH - 40 - GUTTER, row_h - 8)
-            # Recorded at its real position whether or not it is on screen, so the index stays aligned
-            # with all_factions() regardless of scroll - same contract as quest_row_rects.
-            self.faction_row_rects.append(row)
-            if row.bottom >= viewport.top and row.top <= viewport.bottom:
-                pygame.draw.rect(screen, (24, 24, 30), row)
-                pygame.draw.rect(screen, (70, 70, 80), row, 1)
-                tier = f.tier
-                colour = self.TIER_COLOURS.get(tier["id"], COLOR_WHITE)
-                if getattr(f, "secret", False):
-                    # "????": only where you stand, never how far or why (Kyle, 15 Nov 2026)
-                    self.renderer.draw_text(screen, f.name, (row.x + 12, row.y + 8), color=COLOR_WHITE)
-                    self.renderer.draw_text(screen, f"Current Status: {tier['name']}", (row.x + 12, row.y + 36),
-                                            color=colour, font_size=16)
-                    y += row_h
-                    continue
-                self.renderer.draw_text(screen, f.name, (row.x + 12, row.y + 8), color=COLOR_WHITE)
-                self.renderer.draw_text(screen, tier["name"], (row.x + 12, row.y + 36),
-                                        color=colour, font_size=16)
-
-                into, span = f.progress()
-                bar = pygame.Rect(row.x + 230, row.y + 36, SCREEN_WIDTH - 40 - 230 - 150, 16)
-                pygame.draw.rect(screen, (18, 18, 22), bar)
-                fill = int(bar.width * max(0.0, min(1.0, into / span)))
-                if fill:
-                    pygame.draw.rect(screen, colour, pygame.Rect(bar.x, bar.y, fill, bar.height))
-                pygame.draw.rect(screen, (90, 90, 100), bar, 1)
-
-                # At Exalted there is no next threshold, so show the standing itself rather than "x/y"
-                # against a span the player can no longer move through.
-                label = f"{f.standing}" if f.next_tier is None else f"{into} / {span}"
-                self.renderer.draw_text(screen, label, (bar.right + 14, row.y + 34),
-                                        color=(170, 170, 180), font_size=16)
-                if f.description:
-                    self.renderer.draw_text(screen, self._ellipsise(f.description, 96),
-                                            (row.x + 230, row.y + 10), color=(140, 140, 150), font_size=14)
-            y += row_h
-        screen.set_clip(None)
-        self._render_scrollbar(screen, viewport, content_height)
-
-    def _render_faction_detail(self, screen):
-        """One faction, in full: who they are, where they stand with you, and what that standing buys.
-
-        INFORMATION ONLY (Kyle, 2026-10-27). An earlier version listed what each tier unlocked. That is
-        gone on purpose: reputation rewards will eventually span gear, crafting recipes, recruits, quests
-        and whole zones unlocked, and a ladder that could only honestly show two potions and a companion
-        would teach the player the wrong shape for the system. The gates still exist and still work - see
-        data/factions/factions.json, rewards - they are simply not advertised here until there is a full
-        picture to advertise.
-
-        The body scrolls, because the lore runs past 720px on its own. The height is MEASURED first, by laying the same text out on a scratch surface, rather than drawn and
-        clamped a frame later - a scrollbar that is wrong on the first frame of every open is worse than
-        no scrollbar.
-        """
-        from world.faction_manager import get_faction_manager
-        f = get_faction_manager().get(self.selected_faction_id)
-        if f is None:
-            self.selected_faction_id = None
-            self.renderer.draw_button(screen, self.back_button, "Back")
-            return
-        painted = False
-        if not getattr(f, "secret", False):
-            painted = self._draw_faction_background(screen, self.selected_faction_id)
-        self.renderer.draw_button(screen, self.back_button, "Back")
-        text = self._shadowed_text if painted else self.renderer.draw_text
-        if painted:
-            # the painting is shaded where the text is, header included, and comes through at full strength below it
-            # (Kyle, 19 Nov 2026: "I like this style better....just need to ensure it's readable")
-            t0 = 206 if (f.leader or {}).get("acting_for") else 186
-            body_h = self._draw_faction_body(pygame.Surface((1, 1)), f, 0, SCREEN_WIDTH - 90) + 20
-            self._shade_text_region(screen, min(SCREEN_HEIGHT - 50, t0 - self.scroll_offset + body_h))
-
-        tier = f.tier
-        colour = self.TIER_COLOURS.get(tier["id"], COLOR_WHITE)
-        text(screen, f.name, (20, 76), color=COLOR_WHITE, size="large")
-        if f.home_name:
-            text(screen, f.home_name, (20, 112), color=(196, 196, 206), font_size=16)
-        # before Friendly the page is bare: who they are and where, nothing about their people or their story
-        # (Kyle, 11 Dec 2026: "To prevent a lvl 1 from seeing details about each faction without even meeting them")
-        led = (f.leader or {}) if self._knows_faction(f) else {}
-        if led.get("name"):
-            who = " ".join(x for x in (led.get("title"), led.get("name")) if x)
-            where = led.get("location")
-            text(screen, who, (20, 136), color=(232, 204, 150), font_size=18)
-            if where:
-                text(screen, where, (20, 158), color=(186, 186, 198), font_size=15)
-            # A faction can be led by somebody standing in for an absent leader. Rendered as its own line
-            # rather than buried in the lore, because "who actually runs this" and "whose chair it is" are
-            # different questions and the tauren are currently the whole reason the distinction exists.
-            act = led.get("acting_for") or {}
-            if act.get("name"):
-                for_who = " ".join(x for x in (act.get("title"), act.get("name")) if x)
-                note = act.get("status", "")
-                text(screen, f"acting for {for_who}" + (f" - {note}" if note else ""),
-                     (20, 178), color=(190, 168, 148), font_size=15)
-
-        if getattr(f, "secret", False):
-            # a secret faction's page is its name and where you stand: no bar, no numbers, no background
-            self.renderer.draw_text(screen, f"Current Status: {tier['name']}", (SCREEN_WIDTH - 420, 80),
-                                    color=colour)
-            # one cryptic line and nothing else (Kyle, 15 Nov 2026: "Give a cryptic ass description too")
-            if getattr(f, "description", ""):
-                self._draw_wrapped_text(screen, f.description, (20, 200), max_width=SCREEN_WIDTH - 90,
-                                        color=(150, 140, 165), line_height=24)
-            return
-        into, span = f.progress()
-        text(screen, tier["name"], (SCREEN_WIDTH - 420, 80), color=colour)
-        bar = pygame.Rect(SCREEN_WIDTH - 420, 108, 300, 16)
-        pygame.draw.rect(screen, (18, 18, 22), bar)
-        fill = int(bar.width * max(0.0, min(1.0, into / span)))
-        if fill:
-            pygame.draw.rect(screen, colour, pygame.Rect(bar.x, bar.y, fill, bar.height))
-        pygame.draw.rect(screen, (90, 90, 100), bar, 1)
-        label = f"{f.standing}" if f.next_tier is None else f"{into} / {span}"
-        text(screen, label, (bar.right + 12, 106), color=(206, 206, 216), font_size=16)
-
-        top = 206 if (f.leader or {}).get("acting_for") else 186
-        bottom = SCREEN_HEIGHT - 50
-        viewport = pygame.Rect(20, top, SCREEN_WIDTH - 40, bottom - top)
-        width = SCREEN_WIDTH - 90
-        self._list_viewport = viewport
-
-        scratch = pygame.Surface((1, 1))
-        content_height = self._draw_faction_body(scratch, f, 0, width) + 20
-        self._list_content_height = content_height
-        self.scroll_offset = max(0, min(self.scroll_offset, max(0, content_height - viewport.height)))
-
-        screen.set_clip(viewport)
-        self._draw_faction_body(screen, f, top - self.scroll_offset, width, shadow=painted)
-        screen.set_clip(None)
-        self._render_scrollbar(screen, viewport, content_height)
-
-    _faction_bg_cache = {}
-
-    def _draw_faction_background(self, screen, faction_id):
-        """The faction's own painting behind its page (Kyle, 19 Nov 2026: "like a 'background card' but on the
-        faction page, very opaque and unique for each one"; docs/faction_art_prompts.md). Drawn solid and cropped to
-        cover the page, with a dark band from the top and a darker one over the body so the text reads; the painting
-        stays strong in between. A faction with no painting yet keeps the plain page; the secret one never gets one."""
-        from pathlib import Path
-        key = (faction_id, SCREEN_WIDTH, SCREEN_HEIGHT)
-        surf = self._faction_bg_cache.get(key)
-        if surf is None and key not in self._faction_bg_cache:
-            path = Path(__file__).resolve().parent.parent.parent / "assets" / "ui" / "factions" / f"bg_{faction_id}.png"
-            surf = None
-            if path.exists():
-                try:
-                    img = pygame.image.load(str(path)).convert()
-                    top = 60
-                    area_w, area_h = SCREEN_WIDTH, SCREEN_HEIGHT - top
-                    scale = max(area_w / img.get_width(), area_h / img.get_height())
-                    img = pygame.transform.smoothscale(img, (int(img.get_width() * scale) + 1,
-                                                             int(img.get_height() * scale) + 1))
-                    ox, oy = (img.get_width() - area_w) // 2, (img.get_height() - area_h) // 3
-                    surf = pygame.Surface((area_w, area_h))
-                    surf.blit(img, (-ox, -oy))
-                    # a light, even dim; the text region gets its own shade each frame (_shade_text_region)
-                    shade = pygame.Surface((area_w, area_h), pygame.SRCALPHA)
-                    shade.fill((6, 6, 10, 40))
-                    surf.blit(shade, (0, 0))
-                except (pygame.error, OSError):
-                    surf = None
-            self._faction_bg_cache[key] = surf
-        if surf is None:
-            return False
-        screen.blit(surf, (0, 60))
-        return True
-
-    _text_shade_cache = {}
-
-    def _shade_text_region(self, screen, text_bottom):
-        """Darken the painting from the header down to just past the text, then fade it out over 140px, so the text
-        reads and the painting below it stays bright."""
-        text_bottom = max(200, int(text_bottom) + 16)
-        key = (text_bottom, SCREEN_WIDTH)
-        surf = self._text_shade_cache.get(key)
-        if surf is None:
-            fade = 140
-            h = min(SCREEN_HEIGHT - 60, text_bottom - 60 + fade)
-            surf = pygame.Surface((SCREEN_WIDTH, h), pygame.SRCALPHA)
-            for yy in range(h):
-                gy = 60 + yy
-                a = 150 if gy <= text_bottom else int(150 * max(0.0, 1 - (gy - text_bottom) / fade))
-                pygame.draw.line(surf, (6, 6, 10, a), (0, yy), (SCREEN_WIDTH, yy))
-            if len(self._text_shade_cache) > 64:
-                self._text_shade_cache.clear()
-            self._text_shade_cache[key] = surf
-        screen.blit(surf, (0, 60))
-
-    def _shadowed_text(self, screen, text, pos, color=COLOR_WHITE, **kw):
-        """draw_text with a dark outline all round and a soft drop shadow, for text over a painting."""
-        x, y = pos
-        dark = (0, 0, 0)
-        self.renderer.draw_text(screen, text, (x + 2, y + 3), color=dark, **kw)
-        for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1), (-1, -1), (1, -1), (-1, 1), (1, 1)):
-            self.renderer.draw_text(screen, text, (x + dx, y + dy), color=dark, **kw)
-        self.renderer.draw_text(screen, text, (x, y), color=color, **kw)
-
-    @staticmethod
-    def _knows_faction(f):
-        """Friendly or better: the player has met these people. Before that the page is bare."""
-        try:
-            return f.tier_index() >= f.tier_index("friendly")
-        except Exception:
-            return True
-
-    def _draw_faction_body(self, screen, f, y, width, shadow=False):
-        """Lay out the faction's background. Called twice per frame - once on a scratch surface to
-        measure, once on the real one to draw - so it must be free of side effects.
-
-        THREE OPENINGS (Kyle, 11 Dec 2026: "Unlocks at friendly, then revered, then Exalted. That way people who
-        don't even know the faction won't have a lot of detail"): before Friendly, only the one-line description;
-        at Friendly the leader's words and the background; then what they tell their trusted friends at Revered and
-        at Exalted."""
-        if not self._knows_faction(f):
-            if getattr(f, "description", ""):
-                y = self._draw_wrapped_text(screen, f.description, (20, y), max_width=width,
-                                            color=(226, 226, 232) if shadow else (185, 185, 190), line_height=22,
-                                            shadow=shadow)
-                y += 16
-            return self._draw_wrapped_text(screen, "You don't know these people yet. More opens at Friendly.",
-                                           (20, y), max_width=width,
-                                           color=(150, 150, 160) if shadow else (120, 120, 128), line_height=22,
-                                           shadow=shadow)
-        line = (f.leader or {}).get("line")
-        if line:
-            y = self._draw_wrapped_text(screen, f'"{line}"', (20, y), max_width=width,
-                                        color=(232, 212, 165) if shadow else (190, 175, 140), line_height=24,
-                                        shadow=shadow)
-            y += 18
-        if f.lore:
-            (self._shadowed_text if shadow else self.renderer.draw_text)(screen, "Background", (20, y),
-                                                                         color=COLOR_GOLD)
-            y += 30
-            for para in f.lore:
-                y = self._draw_wrapped_text(screen, para, (20, y), max_width=width,
-                                            color=(226, 226, 232) if shadow else (185, 185, 190), line_height=22,
-                                            shadow=shadow)
-                y += 12
-            y += 10
-        # what the faction tells its trusted friends: Revered, then Exalted. The next locked one says where it opens.
-        for tid, title, text in (("revered", "Revered", getattr(f, "lore_revered", "")),
-                                 ("exalted", "Exalted", getattr(f, "lore_exalted", ""))):
-            if not text:
-                continue
-            if f.tier_index() >= f.tier_index(tid):
-                (self._shadowed_text if shadow else self.renderer.draw_text)(screen, title, (20, y), color=COLOR_GOLD)
-                y += 30
-                for para in ([text] if isinstance(text, str) else list(text)):
-                    y = self._draw_wrapped_text(screen, para, (20, y), max_width=width,
-                                                color=(226, 226, 232) if shadow else (185, 185, 190), line_height=22,
-                                                shadow=shadow)
-                    y += 12
-                y += 10
-            else:
-                y = self._draw_wrapped_text(screen, f"More of their story opens at {title}.", (20, y),
-                                            max_width=width, color=(150, 150, 160) if shadow else (120, 120, 128),
-                                            line_height=22, shadow=shadow)
-                y += 12
-                break
-
-        return y
-
-    def _render_scrollbar(self, screen, viewport, content_height):
-        """Thin vertical track + thumb along the list's right edge - the
-        only on-screen signal that more quests exist below the fold, so
-        a long list doesn't just quietly end with no indication there's
-        more (which was effectively the old bug's experience even after
-        adding scroll input: technically scrollable, but nothing tells
-        the player that)."""
-        if content_height <= viewport.height:
-            self._scroll_track = pygame.Rect(0, 0, 0, 0)
-            return  # everything fits - no scrollbar needed, matches how a real scrollbar hides itself
-
-        from ui.scrollbar import ScrollBar, WIDTH
-        track = ScrollBar.track_for(viewport)
-        track_x = track.x
-        self._scroll_track = track
-        pygame.draw.rect(screen, (40, 40, 48), track, border_radius=4)
-
-        thumb_h = max(24, int(viewport.height * (viewport.height / content_height)))
-        max_scroll = content_height - viewport.height
-        scroll_frac = (self.scroll_offset / max_scroll) if max_scroll > 0 else 0
-        thumb_y = viewport.top + int((viewport.height - thumb_h) * scroll_frac)
-        thumb = pygame.Rect(track_x, thumb_y, WIDTH, thumb_h)
-        pygame.draw.rect(screen, (150, 140, 100), thumb, border_radius=4)
-
-    @staticmethod
-    def _fit_summary(summary, note, width, size):
-        """The row's one line of objectives, kept inside the row: whole objectives as far as they fit, then
-        "and N more" (a hunt with five kinds ran off the right of the screen)."""
-        from ui import theme
-        font = pygame.font.Font(theme.FONT_REGULAR, size)
-        if font.size(summary + note)[0] <= width:
-            return summary + note
-        parts = summary.split("  |  ")
-        for keep in range(len(parts) - 1, 0, -1):
-            line = "  |  ".join(parts[:keep]) + f"  |  and {len(parts) - keep} more" + note
-            if font.size(line)[0] <= width:
-                return line
-        line = parts[0]
-        while line and font.size(line + "..." + note)[0] > width:
-            line = line[:-1]
-        return line.rstrip() + "..." + note
-
+    # ------------------------------------------------------------------ one quest, written out
     def _objective_summary(self, quest):
         """One-line 'N/M target, N/M target' progress string for the list
         row - the detail panel breaks this out per-objective, this is
@@ -885,11 +389,6 @@ class QuestJournalScreen(BaseScreen):
             label = o.display_label()
             parts.append(f"{o.progress}/{o.count} {label}")
         return "  |  ".join(parts) if parts else "In progress"
-
-    #: Detail layout: objectives/story on the left, rewards (with the gear choices) on the right, so the gear you can
-    #: pick stays visible while you read the quest instead of only appearing on the accept/turn-in dialogs.
-    LEFT_W = 600
-    RIGHT_X = 660
 
     def _where_to_find(self, objective):
         """Quest helper: 'where do I find this' line for a kill/explore objective, or ''."""
@@ -939,80 +438,6 @@ class QuestJournalScreen(BaseScreen):
             return f"Go to: {spot} ({zone})" if spot else f"Go to: {zone}"
         return ""
 
-    def _render_detail(self, screen):
-        quest = self.quest_mgr.quests.get(self.selected_quest_id)
-        self.renderer.draw_button(screen, self.back_button, "Back")
-        if quest is None:
-            return
-
-        self.renderer.draw_text(screen, quest.title, (20, 130), color=COLOR_WHITE, size="large")
-        y = self._draw_wrapped_text(screen, quest.description, (20, 175), max_width=self.LEFT_W,
-                                    color=(180, 180, 180), line_height=22)
-
-        y += 14
-        self.renderer.draw_text(screen, "Objectives:", (20, y), color=COLOR_GOLD)
-        y += 30
-        for o in quest.objectives:
-            if o.objective_type == ObjectiveType.STORY:
-                continue
-            label = self._talk_label(quest, o) if o.objective_type == ObjectiveType.DIALOGUE else o.display_label()
-            done = o.is_complete()
-            color = (120, 220, 140) if done else COLOR_WHITE
-            check = "[X]" if done else "[ ]"
-            if o.objective_type == ObjectiveType.DIALOGUE:
-                # progress/count are meaningless here, real progress is topics_asked vs topics.
-                progress_text = f"{len(o.topics_asked)}/{len(o.topics)}"
-            else:
-                progress_text = f"{o.progress}/{o.count}"
-            self.renderer.draw_text(screen, f"{check} {label}: {progress_text}", (36, y), color=color)
-            y += 26
-            if not done:
-                where = self._where_to_find(o)
-                if where:
-                    y = self._draw_wrapped_text(screen, where, (56, y), max_width=self.LEFT_W - 40,
-                                                color=(120, 170, 230), line_height=20, font_size=15)
-                    y += 6
-
-        # The level range and the hand-in line sit in the footer beside the Abandon button, so a long quest's
-        # objectives never run underneath them (Kyle, 3 Dec 2026: "stuff running off UI").
-        level_text = f"Level range: {quest.level_min}"
-        if quest.level_max and quest.level_max != quest.level_min:
-            level_text += f" - {quest.level_max}"
-        elif quest.level_max:
-            level_text = f"Level {quest.level_min}"
-        fy = SCREEN_HEIGHT - 66
-        sharing = self._can_share(quest)
-        fx = 430 if sharing else 240                 # past the Share button while there's one
-        self.renderer.draw_text(screen, level_text, (fx, fy), color=(150, 150, 150), font_size=16)
-        if quest.status == QuestStatus.READY_TO_TURN_IN:
-            collector = ""
-            if getattr(quest, "callboard", None):
-                collector = "any callboard"
-            elif quest.collector_npc_id != quest.giver_npc_id:
-                from world.quest_locator import npc_place
-                collector = npc_place(quest.collector_npc_id)
-            line = (f"Ready to turn in. Hand it in at {collector}." if collector
-                    else "Ready to turn in. Return to the quest giver.")
-            if sharing:
-                line = self.renderer.truncate(line, self.LEFT_W + 20 - fx, font_size=16)
-            self.renderer.draw_text(screen, line, (fx, fy + 24), color=COLOR_GOLD, font_size=16)
-
-        self._render_rewards(screen, quest)
-
-        if quest.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN):
-            if self.abandon_confirm_pending:
-                self.renderer.draw_text(screen, "Abandon this quest? All progress will be lost.",
-                                        (20, SCREEN_HEIGHT - 105), color=(240, 140, 140))
-                self.renderer.draw_button(screen, self.abandon_yes_button, "Yes, abandon", color=(120, 40, 40))
-                self.renderer.draw_button(screen, self.abandon_no_button, "Keep it")
-            else:
-                self.renderer.draw_button(screen, self.abandon_button, "Abandon Quest", color=(110, 40, 40))
-                if sharing:
-                    self.renderer.draw_button(screen, self.share_button, "Share Quest")
-                    if self.notice:
-                        self.renderer.draw_text(screen, self.renderer.truncate(self.notice, self.LEFT_W, font_size=16),
-                                                (20, SCREEN_HEIGHT - 100), font_size=16, color=(240, 200, 140))
-
     @staticmethod
     def _can_share(quest):
         """True when the quest can go to your co-op group right now (coop/quests.py)."""
@@ -1021,78 +446,6 @@ class QuestJournalScreen(BaseScreen):
             return get_shares().can_share(quest)
         except Exception:                                       # noqa: BLE001
             return False
-
-    def _render_rewards(self, screen, quest):
-        """Right column: XP/gold, then the real gear choices (same fixed set the turn-in screen will offer)."""
-        x = self.RIGHT_X
-        y = 130
-        from combat.difficulty import party_average_level
-        player = self.state_manager.player
-        # Party average, matching what the turn-in will actually pay.
-        player_level = party_average_level(
-            self.state_manager.get_party(), fallback=player.level if player else 1)
-        self.renderer.draw_text(screen, "Rewards:", (x, y), color=COLOR_GOLD, size="large")
-        y += 36
-        bits = [f"{quest.get_scaled_exp_reward(player_level)} XP"] if quest.reward_exp else []
-        if quest.reward_gold:
-            bits.append(coins(quest.reward_gold))
-        marks = (getattr(quest, "callboard", None) or {}).get("marks")
-        if marks:
-            bits.append(f"{marks} Waymarks")
-        line = "     ".join(bits)
-        self.renderer.draw_text(screen, line, (x, y))
-        y += 34
-
-        if quest.gear_reward_gear_level is None and not quest.unique_item_defs:
-            return
-        choices = []
-        if player and quest.status != QuestStatus.COMPLETED:
-            try:
-                from entities.loot_generator import LootGenerator
-                choices = quest.get_gear_choices(LootGenerator(), player.char_class)
-            except Exception:
-                choices = []
-        if not choices:
-            self.renderer.draw_text(screen, "Choice of gear on completion", (x, y), color=(170, 170, 170))
-            return
-        self.renderer.draw_text(screen, "Choose one on turn-in:", (x, y), color=(170, 170, 170), font_size=16)
-        y += 26
-        gap = 10
-        card_w = (SCREEN_WIDTH - x - 20 - gap) // 2
-        card_h = 150
-        for i, choice in enumerate(choices[:6]):
-            rect = pygame.Rect(x + (i % 2) * (card_w + gap), y + (i // 2) * (card_h + gap), card_w, card_h)
-            if rect.bottom > SCREEN_HEIGHT - 10:
-                break
-            self._render_gear_card(screen, choice, rect)
-
-    def _render_gear_card(self, screen, choice, rect):
-        item = choice.item
-        pygame.draw.rect(screen, (26, 26, 32), rect)
-        pygame.draw.rect(screen, item.get_rarity_color(), rect, 2)
-        y = self._draw_wrapped_text(screen, item.name, (rect.x + 8, rect.y + 7), max_width=rect.width - 16,
-                                    color=item.get_rarity_color(), line_height=20)
-        # what kind of thing it is, the offer's own words: the label alone is often just the item's name again
-        from ui.screens.quest_dialog_screen import QuestDialogScreen
-        self.renderer.draw_text(screen, QuestDialogScreen._kind_line(choice), (rect.x + 8, y), color=(120, 120, 130),
-                                font_size=12)
-        y += 20
-        parts = []
-        if item.armor_value:
-            parts.append(f"Armor {item.armor_value}")
-        if getattr(item, "weapon_damage_max", None):
-            parts.append(f"Dmg {item.weapon_damage_min}-{item.weapon_damage_max}")
-        if parts:
-            self.renderer.draw_text(screen, "   ".join(parts), (rect.x + 8, y), font_size=15)
-            y += 20
-        stat_names = {"strength": "Str", "agility": "Agi", "intellect": "Int", "stamina": "Sta", "spirit": "Spi"}
-        stats = [f"+{v} {stat_names.get(k, k.replace('_', ' ').title())}" for k, v in item.primary_stats.items()]
-        for k, v in (getattr(item, "secondary_stats", None) or {}).items():
-            from entities.power_scale import item_stat_label
-            stats.append(f"+{v} {item_stat_label(k)}")
-        if stats:
-            self._draw_wrapped_text(screen, "  ".join(stats), (rect.x + 8, y), max_width=rect.width - 16,
-                                    line_height=19, font_size=15)
 
     @staticmethod
     def _talk_label(quest, o):
@@ -1107,37 +460,294 @@ class QuestJournalScreen(BaseScreen):
             who = ""
         return f"Talk to {who}" if who else "Talk it through"
 
-    def _draw_wrapped_text(self, screen, text, pos, max_width, color=COLOR_WHITE, line_height=24, font_size=None,
-                           shadow=False):
-        """Word-wrap text at pos; returns the y just below the last line (pos[1] if text is empty)."""
-        x, y = pos
-        if not text:
-            return y
-        font = self.renderer.font_normal
-        lines = []
-        # a line break in the text starts a new line, and a blank line is a paragraph gap: the font has no glyph for
-        # "\n" and drew two boxes mid-sentence (Kyle's screenshot of Beyond the Valley, 4 Dec 2026)
-        for para in text.split("\n"):
-            current = ""
-            for word in para.split(" "):
-                test = f"{current} {word}".strip()
-                width = font.size(test)[0]
-                if font_size:
-                    width = int(width * font_size / 20)
-                if width > max_width and current:
-                    lines.append(current)
-                    current = word
-                else:
-                    current = test
-            lines.append(current)
-        while lines and not lines[-1]:
-            lines.pop()
+    def _render_detail(self, screen):
+        quest = self.quest_mgr.quests.get(self.selected_quest_id)
+        if quest is None:
+            return
+        R = self._book().right
+        live = quest.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN)
+        lo, hi = quest.level_min, quest.level_max
+        self._pen(screen, quest.title, (R.x + 4, R.y - 2), size=21, bold=True, wide=R.width - 110)
+        self._pen(screen, f"Level {lo}" + (f" to {hi}" if hi and hi != lo else ""), (R.right - 4, R.y + 7), size=13, colour=INK_SOFT, right=True)
+        _book.rule(screen, R.x, R.right, R.y + 32)
+        foot = 50 if live else 0
+        view = pygame.Rect(R.x, R.y + 42, R.width - 12, R.height - 42 - foot)
 
-        draw = self._shadowed_text if shadow else self.renderer.draw_text
-        for line in lines:
-            if font_size:
-                draw(screen, line, (x, y), color=color, font_size=font_size)
-            else:
-                draw(screen, line, (x, y), color=color)
-            y += line_height
+        def body(y):
+            y = self._para(screen, quest.description, R.x + 4, y, view.width - 10, colour=INK_SOFT) + 8
+            if quest.status == QuestStatus.READY_TO_TURN_IN:
+                y = self._para(screen, self._hand_in(quest), R.x + 4, y, view.width - 10, colour=INK_RED, bold=True) + 8
+            todo = [o for o in quest.objectives if o.objective_type != ObjectiveType.STORY]
+            if todo:
+                self._pen(screen, "What to do", (R.x + 4, y), size=16, bold=True)
+                y += 26
+            for o in todo:
+                talk = o.objective_type == ObjectiveType.DIALOGUE
+                label = self._talk_label(quest, o) if talk else o.display_label()
+                # a talk's own progress is the topics asked; progress and count mean nothing there
+                count = f"{len(o.topics_asked)}/{len(o.topics)}" if talk else f"{o.progress}/{o.count}"
+                ticked = o.is_complete()
+                b = pygame.Rect(R.x + 6, y + 2, 14, 14)
+                tick = _book.art("box_ticked" if ticked else "box", (18, 18))
+                if tick is not None:
+                    screen.blit(tick, (b.x - 2, b.y - 2))
+                else:
+                    pygame.draw.rect(screen, INK, b, 1)
+                y = self._para(screen, f"{label}: {count}", R.x + 30, y, view.width - 40, colour=INK_GREEN if ticked else INK)
+                if not ticked:
+                    where = self._where_to_find(o)
+                    if where:
+                        y = self._para(screen, where, R.x + 30, y, view.width - 40, size=13, colour=INK_BLUE, step=17) + 3
+                y += 3
+            return self._render_rewards(screen, quest, y + 8, view.width)
+        self._leaf_scroll(screen, "right", view, body)
+        if not live:
+            return
+        y = R.bottom - 38
+        pygame.draw.line(screen, (170, 138, 98), (R.x + 4, y - 8), (R.right - 4, y - 8))
+        if self.abandon_confirm_pending:
+            self._pen(screen, "All its progress will be lost.", (R.x + 4, y + 8), size=14, colour=INK_RED, wide=R.width - 230)
+            self.abandon_yes_button = pygame.Rect(R.right - 216, y, 112, 34)
+            self.abandon_no_button = pygame.Rect(R.right - 96, y, 92, 34)
+            self._ink_button(screen, self.abandon_yes_button, "Abandon", INK_RED)
+            self._ink_button(screen, self.abandon_no_button, "Keep it")
+            return
+        self.abandon_button = pygame.Rect(R.right - 130, y, 126, 34)
+        self._ink_button(screen, self.abandon_button, "Abandon Quest", INK_RED, size=13)
+        room = R.width - 146
+        if self._can_share(quest):
+            self.share_button = pygame.Rect(R.right - 254, y, 116, 34)
+            self._ink_button(screen, self.share_button, "Share Quest", INK_BLUE, size=13)
+            room -= 124
+        if self.notice:
+            self._pen(screen, self.notice, (R.x + 4, y + 9), size=13, colour=INK_BLUE, wide=room)
+
+    @staticmethod
+    def _hand_in(quest):
+        if getattr(quest, "callboard", None):
+            return "Ready to turn in. Hand it in at any callboard."
+        if quest.collector_npc_id != quest.giver_npc_id:
+            from world.quest_locator import npc_place
+            place = npc_place(quest.collector_npc_id)
+            if place:
+                return f"Ready to turn in. Hand it in at {place}."
+        return "Ready to turn in. Return to the quest giver."
+
+    def _render_rewards(self, screen, quest, y, wide):
+        """XP and gold, then the real gear choices, the same fixed set that the turn-in will offer."""
+        from combat.difficulty import party_average_level
+        R = self._book().right
+        player = self.state_manager.player
+        level = party_average_level(self.state_manager.get_party(), fallback=player.level if player else 1)   # what it'll pay at
+        self._pen(screen, "What it pays", (R.x + 4, y), size=16, bold=True)
+        y += 26
+        bits = [f"{quest.get_scaled_exp_reward(level)} XP"] if quest.reward_exp else []
+        if quest.reward_gold:
+            bits.append(coins(quest.reward_gold))
+        marks = (getattr(quest, "callboard", None) or {}).get("marks")
+        if marks:
+            bits.append(f"{marks} Waymarks")
+        if bits:
+            self._pen(screen, "     ".join(bits), (R.x + 4, y), size=14)
+            y += 24
+        if quest.gear_reward_gear_level is None and not quest.unique_item_defs:
+            return y + 6
+        choices = []
+        if player and quest.status != QuestStatus.COMPLETED:
+            try:
+                from entities.loot_generator import LootGenerator
+                choices = quest.get_gear_choices(LootGenerator(), player.char_class)
+            except Exception:                                   # noqa: BLE001
+                choices = []
+        if not choices:
+            self._pen(screen, "And a choice of gear.", (R.x + 4, y), size=13, colour=INK_SOFT)
+            return y + 24
+        self._pen(screen, "And one of these:", (R.x + 4, y), size=13, colour=INK_SOFT)
+        y += 22
+        gap = 10
+        card_w = (wide - gap) // 2
+        for i in range(0, len(choices), 2):
+            pair = choices[i:i + 2]
+            tall = max(self._gear_card(None, c, pygame.Rect(0, 0, card_w, 0)) for c in pair)
+            for k, c in enumerate(pair):
+                self._gear_card(screen, c, pygame.Rect(R.x + k * (card_w + gap), y, card_w, tall))
+            y += tall + gap
         return y
+
+    def _gear_card(self, screen, choice, rect):
+        """A reward on a slip of paper. With no screen, just how tall it has to be."""
+        from entities.power_scale import item_stat_label
+        from ui.screens.quest_dialog_screen import QuestDialogScreen
+        item, x, wide = choice.item, rect.x + 8, rect.width - 16
+        ink = RARITY_INK.get(getattr(item, "rarity", "common"), INK)
+        names = {"strength": "Str", "agility": "Agi", "intellect": "Int", "stamina": "Sta", "spirit": "Spi"}
+        stats = [f"+{v} {names.get(k, k.replace('_', ' ').title())}" for k, v in item.primary_stats.items()]
+        stats += [f"+{v} {item_stat_label(k)}" for k, v in (getattr(item, "secondary_stats", None) or {}).items()]
+        hard = [f"Armor {item.armor_value}"] if item.armor_value else []
+        if getattr(item, "weapon_damage_max", None):
+            hard.append(f"Dmg {item.weapon_damage_min}-{item.weapon_damage_max}")
+        rows = [(t, 14, ink, True) for t in self.renderer.wrap_text(item.name, wide - 6, font_size=14)]
+        rows.append((QuestDialogScreen._kind_line(choice), 12, INK_FAINT, False))
+        rows += [("   ".join(hard), 13, INK, False)] if hard else []
+        rows += [(t, 13, INK, False) for t in self.renderer.wrap_text("  ".join(stats), wide, font_size=13)] if stats else []
+        if screen is not None:
+            slip = pygame.Surface(rect.size, pygame.SRCALPHA)
+            pygame.draw.rect(slip, (255, 248, 228, 96), slip.get_rect(), border_radius=4)
+            pygame.draw.rect(slip, (*ink, 170), slip.get_rect(), 1, border_radius=4)
+            screen.blit(slip, rect)
+        y = rect.y + 6
+        for text, size, colour, bold in rows:
+            if screen is not None:
+                self._pen(screen, text, (x, y), size=size, colour=colour, bold=bold, wide=wide)
+            y += size + 5
+        return y - rect.y + 6
+
+    # ------------------------------------------------------------------ what people think of you
+    #: a standing's ink, Hated red through Exalted gold
+    TIER_INK = {"hated": (150, 24, 20), "hostile": (160, 50, 26), "unfriendly": (158, 92, 24), "neutral": (96, 84, 70),
+                "friendly": (44, 104, 44), "honored": (20, 104, 84), "revered": (24, 74, 160), "exalted": (150, 98, 0)}
+
+    def _standing_bar(self, screen, r, f, ink):
+        into, span = f.progress()
+        pygame.draw.rect(screen, (196, 172, 132), r, border_radius=3)
+        fill = int(r.width * max(0.0, min(1.0, into / span)))
+        if fill:
+            pygame.draw.rect(screen, ink, (r.x, r.y, fill, r.height), border_radius=3)
+        pygame.draw.rect(screen, (110, 74, 40), r, 1, border_radius=3)
+        # at Exalted there's no next step, so it's the standing itself
+        return f"{f.standing}" if f.next_tier is None else f"{into} / {span}"
+
+    def _render_reputation(self, screen):
+        """Every faction, one ladder."""
+        from world.faction_manager import get_faction_manager
+        L = self._book().left
+        factions = get_faction_manager().all_factions()
+        self._head(screen, "Reputation", f"{len(factions)} known" if factions else "")
+        if not factions:
+            self._para(screen, "You have not met anyone who keeps a record of you.", L.x + 4, L.y + 50, L.width - 20, colour=INK_FAINT)
+            self.leaf_view.pop("left", None)
+            return
+        view = pygame.Rect(L.x, L.y + 42, L.width - 12, L.height - 44)
+        mouse = pygame.mouse.get_pos()
+
+        def body(y):
+            for f in factions:
+                r = pygame.Rect(L.x, y, view.width, 46)
+                self._rows.append((r, "faction", f.faction_id))
+                y += 50
+                if not -60 < r.y - view.y < view.height + 10:
+                    continue
+                picked = f.faction_id == self.selected_faction_id
+                self._wash(screen, r, 64 if picked else 40 if r.collidepoint(mouse) else 16, picked)
+                ink = self.TIER_INK.get(f.tier["id"], INK)
+                if getattr(f, "secret", False):
+                    # "????": only where you stand, never how far or why (Kyle, 15 Nov 2026)
+                    self._pen(screen, f.name, (r.x + 10, r.y + 4), size=15, bold=True)
+                    self.renderer.draw_text(screen, f"Current Status: {f.tier['name']}", (r.x + 10, r.y + 25), color=ink, font_size=13)
+                    continue
+                t = self._pen(screen, f.tier["name"], (r.right - 10, r.y + 5), size=13, bold=True, colour=ink, right=True)
+                self._pen(screen, f.name, (r.x + 10, r.y + 4), size=15, bold=True, wide=t.x - r.x - 24)
+                label = self._standing_bar(screen, pygame.Rect(r.x + 10, r.y + 28, r.width - 120, 9), f, ink)
+                self._pen(screen, label, (r.right - 10, r.y + 25), size=12, colour=INK_SOFT, right=True)
+            return y
+        self._leaf_scroll(screen, "left", view, body)
+
+    def _render_faction_detail(self, screen):
+        """One faction in full: its painting, who leads it, where you stand, and as much of its story as it's told you."""
+        from world.faction_manager import get_faction_manager
+        f = get_faction_manager().get(self.selected_faction_id)
+        if f is None:
+            self.selected_faction_id = None
+            return
+        R = self._book().right
+        ink = self.TIER_INK.get(f.tier["id"], INK)
+        t = self._pen(screen, "" if getattr(f, "secret", False) else f.tier["name"], (R.right - 4, R.y + 6), size=15, bold=True, colour=ink, right=True)
+        self._pen(screen, f.name, (R.x + 4, R.y - 2), size=21, bold=True, wide=t.x - R.x - 20)
+        _book.rule(screen, R.x, R.right, R.y + 32)
+        if getattr(f, "secret", False):
+            # a secret faction's page is its name and where you stand: no bar, no numbers, no background, and one cryptic
+            # line (Kyle, 15 Nov 2026: "Give a cryptic ass description too")
+            self.renderer.draw_text(screen, f"Current Status: {f.tier['name']}", (R.x + 4, R.y + 48), color=ink)
+            self._para(screen, getattr(f, "description", ""), R.x + 4, R.y + 84, R.width - 12, size=15, colour=INK_SOFT)
+            return
+        view = pygame.Rect(R.x, R.y + 42, R.width - 12, R.height - 44)
+
+        def body(y):
+            plate = self._plate(self.selected_faction_id, (view.width - 8, 190))
+            if plate is not None:
+                screen.blit(plate, (R.x + 4, y))
+                y += plate.get_height() + 10
+            label = self._standing_bar(screen, pygame.Rect(R.x + 4, y + 3, view.width - 124, 11), f, ink)
+            self._pen(screen, label, (R.x + view.width - 4, y), size=13, colour=INK_SOFT, right=True)
+            y += 26
+            return self._draw_faction_body(screen, f, y, view.width - 10)
+        self._leaf_scroll(screen, "right", view, body)
+
+    _plates = {}
+
+    def _plate(self, faction_id, size):
+        """The faction's own painting (Kyle, 19 Nov 2026: "very opaque and unique for each one"), pasted into the book."""
+        from pathlib import Path
+        key = (faction_id, size)
+        if key not in self._plates:
+            path = Path(__file__).resolve().parent.parent.parent / "assets" / "ui" / "factions" / f"bg_{faction_id}.png"
+            pic = None
+            try:
+                if path.exists():
+                    img = pygame.image.load(str(path)).convert()
+                    k = max(size[0] / img.get_width(), size[1] / img.get_height())
+                    img = pygame.transform.smoothscale(img, (int(img.get_width() * k) + 1, int(img.get_height() * k) + 1))
+                    pic = pygame.Surface(size)
+                    pic.blit(img, (-(img.get_width() - size[0]) // 2, -(img.get_height() - size[1]) // 3))
+                    pygame.draw.rect(pic, (84, 54, 28), pic.get_rect(), 2)
+                    pygame.draw.rect(pic, (214, 180, 112), pic.get_rect().inflate(-6, -6), 1)
+            except (pygame.error, OSError):
+                pic = None
+            self._plates[key] = pic
+        return self._plates[key]
+
+    @staticmethod
+    def _knows_faction(f):
+        """Friendly or better: the player has met these people. Before that the page is bare."""
+        try:
+            return f.tier_index() >= f.tier_index("friendly")
+        except Exception:
+            return True
+
+    def _draw_faction_body(self, screen, f, y, wide):
+        """The faction's story from y down. -> where it ended.
+
+        THREE OPENINGS (Kyle, 11 Dec 2026: "Unlocks at friendly, then revered, then Exalted. That way people who don't
+        even know the faction won't have a lot of detail"): before Friendly, only where they are and the one-line
+        description; at Friendly the leader and the background; then what they tell their trusted friends at Revered and at
+        Exalted."""
+        x = self._book().right.x + 4
+        if f.home_name:
+            y = self._para(screen, f.home_name, x, y, wide, size=13, colour=INK_SOFT)
+        if not self._knows_faction(f):
+            y = self._para(screen, getattr(f, "description", ""), x, y + 6, wide) + 10
+            return self._para(screen, "You don't know these people yet. More opens at Friendly.", x, y, wide, colour=INK_FAINT)
+        led = f.leader or {}
+        if led.get("name"):
+            y = self._para(screen, " ".join(t for t in (led.get("title"), led.get("name")) if t), x, y + 4, wide, size=15, bold=True)
+            if led.get("location"):
+                y = self._para(screen, led["location"], x, y, wide, size=13, colour=INK_SOFT)
+            # somebody standing in for an absent leader is a line of its own: who runs this and whose chair it is are
+            # different questions
+            act = led.get("acting_for") or {}
+            if act.get("name"):
+                who = " ".join(t for t in (act.get("title"), act.get("name")) if t)
+                y = self._para(screen, f"Acting for {who}" + (f", {act['status']}" if act.get("status") else "") + ".", x, y, wide, size=13,
+                               colour=INK_SOFT)
+        if led.get("line"):
+            y = self._para(screen, f'"{led["line"]}"', x, y + 8, wide, colour=(112, 62, 24)) + 6
+        for title, text in [("Background", f.lore)] + [(t, getattr(f, "lore_" + t.lower(), "")) for t in ("Revered", "Exalted")]:
+            if not text:
+                continue
+            if title != "Background" and f.tier_index() < f.tier_index(title.lower()):
+                return self._para(screen, f"More of their story opens at {title}.", x, y + 6, wide, colour=INK_FAINT) + 8
+            self._pen(screen, title, (x, y + 4), size=16, bold=True)
+            y += 30
+            for part in ([text] if isinstance(text, str) else list(text)):
+                y = self._para(screen, part, x, y, wide) + 8
+        return y + 8

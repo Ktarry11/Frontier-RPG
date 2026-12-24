@@ -15,60 +15,37 @@ redundancy called out directly in the mockup notes ("This is not needed!
 Since we have the Skills Tab!").
 """
 import pygame
-from config import SCREEN_WIDTH, SCREEN_HEIGHT, BUTTON_WIDTH, BUTTON_HEIGHT, BUTTON_PADDING
-from config import COLOR_WHITE, COLOR_DARK_GRAY, COLOR_GOLD, COLOR_LIGHT_GRAY, get_exp_needed_for_level, PRESTIGE_LEVEL
+from config import SCREEN_WIDTH, SCREEN_HEIGHT
+from config import COLOR_WHITE, COLOR_GOLD, get_exp_needed_for_level, PRESTIGE_LEVEL
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui import backdrops as _bd
-from ui import theme as _bd_theme
+from ui import book as _book
+from ui import kit
+from ui.book import INK, INK_FAINT, INK_GREEN, INK_RED, INK_SOFT
 
 
-#: THREE-COLUMN LAYOUT, defined once. __init__ places buttons against these
-#: and render() draws against these; when the two worked it out separately the
-#: prestige button ended up on top of the middle column.
-COL_W = 280
-COL_LEFT_X = 20
-COL_MID_X = COL_LEFT_X + COL_W + 30      # 330
-COL_RIGHT_X = COL_MID_X + COL_W + 30     # 640
-
-#: Prestige sits under the right column's identity block, with a gap. Not
-#: bottom-anchored: the sheet's bottom edge belongs to the middle column's
-#: stat list, which already runs the full height.
-PRESTIGE_LABEL_Y = 196
-PRESTIGE_Y = 222
-#: the can and can't equip lists, under the companion button
-CAN_EQUIP_Y = 372
+#: AN OPEN BOOK (24 Dec 2026, Kyle: "polishing UI..mostly menu screens to be in line with how nice the spellbook is"): who you
+#: are on the left leaf, how you fight on the right, in your class's leather, and ribbons to the other screens about you.
+BOOK = pygame.Rect(24, 12, 1106, 696)
+RIBBONS = pygame.Rect(BOOK.right - 8, BOOK.y + 34, SCREEN_WIDTH - BOOK.right + 2, 40)
 
 
-class CharacterSheetScreen(BaseScreen):
+class CharacterSheetScreen(BaseScreen, _book.Leaves):
     """Character sheet: stats, leveling, prestige. Equipment lives in
     InventoryScreen (GameState.INVENTORY) - see module docstring."""
 
     def __init__(self, state_manager):
         super().__init__(state_manager)
 
-        # Buttons
-        self.close_button = pygame.Rect(SCREEN_WIDTH - 120, 20, 100, 50)
-        self.skills_button = pygame.Rect(SCREEN_WIDTH - 240, 20, 110, 50)
-        self.talents_button = pygame.Rect(SCREEN_WIDTH - 370, 20, 110, 50)
-        self.gear_button = pygame.Rect(SCREEN_WIDTH - 500, 20, 110, 50)
+        ribbon = lambda i: RIBBONS.move(0, 50 * i)                              # noqa: E731
+        self.gear_button, self.talents_button, self.skills_button = ribbon(0), ribbon(1), ribbon(2)
         # TOTEMS for a Shaman, PETS for a class with pets (Kyle, 30 Nov 2026: "We should have a totem loadout screen
-        # and pet screen in our UI. I had literally no idea"; "At least in the character profile"). Both screens were
-        # reachable only by the overworld's G key, with nothing on screen to say so.
-        self.companion_button = pygame.Rect(COL_RIGHT_X, PRESTIGE_Y + 70, 200, 50)
-        # In the RIGHT column, not at screen centre.
-        #
-        # This was pygame.Rect(SCREEN_WIDTH // 2 - 100, SCREEN_HEIGHT - 80, ...),
-        # which is 540..740 on a 1280 screen - straight through the middle
-        # column (330..610), so the button and its label were drawn over
-        # "Hit (Off Hand)" and "Hit (Ranged)" while the whole right-hand side
-        # sat empty (Kyle's screenshot). Centre-of-screen is not a position in
-        # a three-column layout; it is whatever column happens to be there.
-        #
-        # The column maths now lives in COL_* at module scope so this and
-        # render() read the SAME numbers. They were computed independently
-        # before, which is how they disagreed.
-        self.prestige_button = pygame.Rect(COL_RIGHT_X, PRESTIGE_Y, 200, 50)
+        # and pet screen in our UI. I had literally no idea"; "At least in the character profile").
+        self.companion_button = ribbon(3)
+        self.close_button = pygame.Rect(SCREEN_WIDTH - 98, SCREEN_HEIGHT - 86, 58, 60)
+        self.prestige_button = pygame.Rect(0, 0, 0, 0)      # placed at the foot of the left leaf, once you're eligible
+        self._books = {}
 
         self.core_stat_rects = []      # (stat_name, rect), for the hover tooltip
         #: LOOK ONLY: a co-op friend's characters on this same sheet (ui/coop_view.py). Kyle, 19 Dec 2026: "same
@@ -161,363 +138,198 @@ class CharacterSheetScreen(BaseScreen):
                         zm.transition_to_zone(*fallback_for(here), via_portal=False)
                 return
 
+    # ------------------------------------------------------------------ drawing
+    def _row(self, screen, x, y, wide, name, value, ink=INK, tip=None, size=14):
+        """A name, a line of dots, and what it comes to."""
+        v = self._pen(screen, value, (x + wide, y), size=size, colour=ink, bold=True, right=True)
+        n = self._pen(screen, name, (x, y), size=size, colour=INK_SOFT, wide=max(20, v.x - x - 8))
+        for dot in range(n.right + 6, v.x - 5, 6):
+            screen.set_at((dot, y + size + 1), INK_FAINT)
+            screen.set_at((dot + 1, y + size + 1), INK_FAINT)
+        if tip:
+            r = pygame.Rect(x - 4, y - 2, wide + 8, size + 7)
+            self.core_stat_rects.append((tip, r))
+            if r.collidepoint(pygame.mouse.get_pos()):
+                self._wash(screen, r, 34)
+        return y + size + 6
+
+    def _title(self, screen, x, y, wide, text):
+        self._pen(screen, text, (x, y), size=16, bold=True)
+        pygame.draw.line(screen, (150, 112, 68), (x, y + 23), (x + wide, y + 23))
+        return y + 30
+
+    def _bar(self, screen, x, y, wide, name, now, most, ink):
+        self._pen(screen, name, (x, y), size=13, colour=INK_SOFT)
+        self._pen(screen, f"{int(now)} / {int(most)}", (x + wide, y), size=13, bold=True, right=True)
+        r = pygame.Rect(x, y + 18, wide, 11)
+        pygame.draw.rect(screen, (196, 172, 132), r, border_radius=4)
+        fill = int(r.width * max(0.0, min(1.0, now / most))) if most else 0
+        if fill:
+            pygame.draw.rect(screen, ink, (r.x, r.y, fill, r.height), border_radius=4)
+        pygame.draw.rect(screen, (110, 74, 40), r, 1, border_radius=4)
+        return y + 36
+
     def render(self, screen):
         """Draw character sheet."""
-        _bd.fill(screen, "menu_armoury", _bd_theme.SCREEN_BG)
+        from ui.screens.skills_screen import LEATHER
         player = self.state_manager.player
         stats = player.get_stat_sheet()
+        desk = _bd.picture("menu_armoury")
+        if desk is not None:
+            screen.blit(desk, (0, 0))
+            dim = pygame.Surface(screen.get_size(), pygame.SRCALPHA)
+            dim.fill((8, 6, 6, 80))
+            screen.blit(dim, (0, 0))
+        else:
+            screen.fill((24, 20, 22))
+        leather = LEATHER.get(player.char_class, (92, 44, 30))
+        book = self._books.get(leather) or self._books.setdefault(leather, _book.Book(BOOK, leather))
+        mouse, font = pygame.mouse.get_pos(), self.renderer.bold(14)
+        state = None if self.view_only else self._companion_state(player)
+        words = [(self.gear_button, "Gear")] + ([(self.skills_button, "Compare")] if self.view_only else
+                                                [(self.talents_button, "Talents"), (self.skills_button, "Skills")])
+        if state is not None:
+            words.append((self.companion_button, "Totems" if state == GameState.TOTEM else "Pets"))
+        for r, word in words:
+            book.ribbon(screen, r, word, False, font, r.collidepoint(mouse))
+        book.draw(screen)
+        self.core_stat_rects, self.prestige_button = [], pygame.Rect(0, 0, 0, 0)
+        self._who_leaf(screen, book.left, player, stats)
+        self._how_leaf(screen, book.right, player, stats)
+        if not kit.seal(screen, self.close_button):
+            self.renderer.draw_button(screen, self.close_button, "X")
+        self._draw_stat_tooltip(screen, player, mouse)
 
-        # Three-column layout: identity/core/defense (left), resistances/
-        # offense/procs (middle), portrait (right). Was one long left-hand
-        # stack that clipped off the bottom of a 720px-tall screen once
-        # RESISTANCES was added (Kyle's screenshot) - a real content-growth
-        # problem, not a one-off bug, so this splits into columns instead
-        # of just shaving pixels off row spacing.
-        col_w, left_x = COL_W, COL_LEFT_X
-        mid_x, right_x = COL_MID_X, COL_RIGHT_X
-
-        self._draw_panel_bg(screen, left_x, 20, col_w, SCREEN_HEIGHT - 40)
-        self._draw_panel_bg(screen, mid_x, 20, col_w, SCREEN_HEIGHT - 40)
-
-        # ===== LEFT COLUMN: identity, core stats, defense =====
-        y_pos = 36
-
-        self.renderer.draw_text(screen, "CHARACTER SHEET", (left_x, 20), size="large")
-        y_pos = 76
-
-        self.renderer.draw_text(screen, f"{stats['name']}", (left_x, y_pos))
-        y_pos += 30
-        self.renderer.draw_text(screen, f"Class: {stats['class']}", (left_x, y_pos))
-        y_pos += 25
-        self.renderer.draw_text(screen, f"Level: {stats['level']} (Prestige: {stats['prestige']})", (left_x, y_pos))
-        y_pos += 25
-
-        # Experience bar - label stacked above the bar rather than beside it
-        # (the old side-by-side layout assumed a wide single-column sheet;
-        # at the new 280px column width there's no room next to the bar
-        # without it overlapping the panel edge or the row above).
-        exp_needed = get_exp_needed_for_level(stats['level'])  # Single source of truth (config.py)
-        self.renderer.draw_text(screen, f"EXP: {stats['experience']}/{exp_needed}", (left_x, y_pos))
-        y_pos += 22
-        self.renderer.draw_health_bar(screen, (left_x, y_pos), stats['experience'], exp_needed, width=col_w)
-        y_pos += 40
-
-        # Core Stats
-        self.renderer.draw_text(screen, "CORE STATS", (left_x, y_pos), color=COLOR_GOLD)
-        y_pos += 30
-
-        # Rects are recorded each frame so hovering a core stat can show what
-        # that stat actually feeds into (see _draw_stat_tooltip).
-        self.core_stat_rects = []
-        for stat_name, value in stats['core_stats'].items():
-            base_value = stats['base_stats'][stat_name]
-            gear_bonus = value - base_value
-            if gear_bonus > 0:
-                self.renderer.draw_text(screen, f"{stat_name.capitalize()}: {int(value)} (+{int(gear_bonus)} gear)", (left_x, y_pos), color=(120, 220, 120))
-            else:
-                self.renderer.draw_text(screen, f"{stat_name.capitalize()}: {int(value)}", (left_x, y_pos))
-            self.core_stat_rects.append((stat_name, pygame.Rect(left_x, y_pos - 2, 260, 24)))
-            y_pos += 22
-
-        y_pos += 15
-
-        # Defense Stats
-        self.renderer.draw_text(screen, "DEFENSE", (left_x, y_pos), color=COLOR_GOLD)
-        y_pos += 28
-
-        def_stats = stats['defense']
-        # Hoisted: the left column's avoidance rows need it, and it used to be
-        # bound further down in the middle-column section.
-        derived = stats['derived_stats']
-        self.renderer.draw_text(screen, f"Health: {def_stats['health']}/{def_stats['health_max']}", (left_x, y_pos))
-        y_pos += 22
-        self.renderer.draw_health_bar(screen, (left_x, y_pos), def_stats['health'], def_stats['health_max'], width=200)
-        y_pos += 28
-
-        # Resource bar - driven by CLASS_RESOURCE_MAP (combat/abilities.py),
-        # same fix as combat_screen.py's resource bar. See that file for the
-        # full explanation of why the old hardcoded per-class checks broke
-        # once the roster expanded past the original 4 launch classes.
-        from combat.abilities import get_class_resource, ResourceType
-        resource = get_class_resource(player.char_class)
-
-        if resource == ResourceType.MANA:
-            self.renderer.draw_text(screen, f"Mana: {def_stats['mana']}/{def_stats['mana_max']}", (left_x, y_pos))
-            y_pos += 22
-            self.renderer.draw_health_bar(screen, (left_x, y_pos), def_stats['mana'], def_stats['mana_max'], width=200, height=15, bar_color=(50, 150, 220))
-            y_pos += 28
-        elif resource == ResourceType.RAGE:
-            self.renderer.draw_text(screen, f"Rage: {player.display_rage}/{round(player.max_rage)}", (left_x, y_pos))
-            y_pos += 22
-            self.renderer.draw_health_bar(screen, (left_x, y_pos), player.current_rage, player.max_rage, width=200, height=15, bar_color=(220, 50, 50))
-            y_pos += 28
-        elif resource == ResourceType.ENERGY:
-            self.renderer.draw_text(screen, f"Energy: {player.display_energy}/{round(player.max_energy)}", (left_x, y_pos))
-            y_pos += 22
-            self.renderer.draw_health_bar(screen, (left_x, y_pos), player.current_energy, player.max_energy, width=200, height=15, bar_color=(220, 220, 50))
-            y_pos += 28
-
-        # Show the actual mitigation these ratings buy, not just the raw
-        # number - armor has diminishing returns so the rating alone is
-        # meaningless without the percentage next to it.
-        self.renderer.draw_text(
-            screen,
-            f"Armor: {def_stats['armor']}  ({player.get_physical_reduction_percent():.1f}% phys)",
-            (left_x, y_pos))
-        y_pos += 22
-        self.renderer.draw_text(
-            screen,
-            f"Magic Resistance: {def_stats['magic_resistance']}  ({player.get_magic_reduction_percent():.1f}% magic)",
-            (left_x, y_pos))
-        y_pos += 22
-
-        # AVOIDANCE LIVES WITH DEFENSE, which is where a player looks for it.
-        # These three were the tail of the middle column, below PROCS, and on a
-        # 720px screen they ran past the panel: Dodge sat outside its own
-        # border, Block on the very last pixel row, and Parry was off-screen
-        # entirely (Kyle's screenshot). The left column's DEFENSE block had
-        # ~160px of empty space under it the whole time.
-        self.renderer.draw_text(screen, f"Dodge: {derived['dodge']}", (left_x, y_pos))
-        y_pos += 22
-        self.renderer.draw_text(screen, f"Block: {derived['block']}", (left_x, y_pos))
-        y_pos += 22
-        self.renderer.draw_text(screen, f"Parry: {derived['parry']}", (left_x, y_pos))
-        y_pos += 28
-
-        # MP5 AND HP5 (a friend of Kyle's, 22 Dec 2026: "I tried to find a stat for mp5 and hp5 but couldn't locate
-        # them"). They were on a recruit's sheet and not on this one. By the names people look for, with what they come
-        # to after Spirit and talents.
-        self.renderer.draw_text(screen, "REGENERATION", (left_x, y_pos), color=COLOR_GOLD)
-        y_pos += 24
-        if player.mana_per_turn() > 0:
-            self.renderer.draw_text(screen, f"MP5 (mana a turn): {round(player.mana_per_turn())}  "
-                                            f"({round(player.mana_per_turn(casting=True))} casting)", (left_x, y_pos))
-            self.core_stat_rects.append(("mana_per_turn", pygame.Rect(left_x, y_pos - 2, 260, 22)))
-            y_pos += 20
-        self.renderer.draw_text(screen, f"HP5 (health a turn): {round(player.hp5_total())}", (left_x, y_pos))
-        self.core_stat_rects.append(("hp5", pygame.Rect(left_x, y_pos - 2, 260, 22)))
-
-        # Real per-school resistances (Fire/Frost/Nature/Shadow/Arcane/
-        # Holy - see Character.get_resistance/get_resistance_percent).
-        # Always shows all 6 schools now, including zeroes (Kyle: "I still
-        # would like it to show if anything is there, even a box that says
-        # Shadow Resistance: 0") - reversed from the earlier nonzero-only
-        # filter, which was matching real WoW's clutter-avoidance
-        # convention but hid the section entirely for any character with
-        # no resistance sources yet, which reads as "broken" rather than
-        # "correctly empty" mid-development.
-        # ===== MIDDLE COLUMN: resistances, offense, procs =====
-        # Own column now (was the tail of the left stack) - a full 6-school
-        # RESISTANCES block plus OFFENSIVE plus PROCS never fit under
-        # CORE STATS + DEFENSE in one 720px-tall column, which is exactly
-        # what pushed OFFENSIVE off-screen in Kyle's screenshot.
-        mid_y = 36
-        self.renderer.draw_text(screen, "COMBAT STATS", (mid_x, mid_y), size="large", font_size=26)
-        mid_y += 46
-        self._draw_divider(screen, mid_x, mid_y, col_w)
-        mid_y += 14
-
-        from combat.status_effects import DamageSchool
-        school_labels = [
-            (DamageSchool.FIRE, "Fire Resistance"),
-            (DamageSchool.FROST, "Frost Resistance"),
-            (DamageSchool.NATURE, "Nature Resistance"),
-            (DamageSchool.SHADOW, "Shadow Resistance"),
-            (DamageSchool.ARCANE, "Arcane Resistance"),
-            (DamageSchool.HOLY, "Holy Resistance"),
-        ]
-        self.renderer.draw_text(screen, "RESISTANCES", (mid_x, mid_y), color=COLOR_GOLD)
-        mid_y += 26
-        for school, label in school_labels:
-            value = player.get_resistance(school)
-            pct = player.get_resistance_percent(school)
-            # A NEGATIVE RESISTANCE IS A VULNERABILITY, and it has to read
-            # as one. get_resistance_percent is signed now that resistance
-            # can go below zero (Kyle, 6 Nov: "we can also have negative
-            # resistances... on an ice elemental it can hit for 150"), so
-            # the plain "(-50.0%)" this used to print reads as though the
-            # player resists minus fifty percent rather than taking half
-            # again as much damage.
-            if pct < 0:
-                note = f"{value}  (VULNERABLE, +{-pct:.0f}% taken)"
-            else:
-                note = f"{value}  ({pct:.1f}%)"
-            self.renderer.draw_text(
-                screen, f"{label}: {note}",
-                (mid_x, mid_y), font_size=16)
-            mid_y += 21
-        mid_y += 10
-        self._draw_divider(screen, mid_x, mid_y, col_w)
-        mid_y += 20
-
-        # Offensive stats
-        self.renderer.draw_text(screen, "OFFENSIVE", (mid_x, mid_y), color=COLOR_GOLD)
-        mid_y += 28
-
-        self.renderer.draw_text(screen, f"Attack Power: {derived['attack_power']}", (mid_x, mid_y))
-        mid_y += 22
-        self.renderer.draw_text(screen, f"Spell Power: {derived['spell_power']}", (mid_x, mid_y))
-        mid_y += 22
-        self.renderer.draw_text(screen, f"Ranged Power: {derived['ranged_attack_power']}", (mid_x, mid_y))
-        mid_y += 22
-        self.renderer.draw_text(screen, f"Healing Power: {derived['healing_power']}", (mid_x, mid_y))
-        mid_y += 24
-        self._draw_divider(screen, mid_x, mid_y, col_w)
-        mid_y += 20
-
-        self.renderer.draw_text(screen, "PROCS & UTILITY", (mid_x, mid_y), color=COLOR_GOLD)
-        mid_y += 28
-        self.renderer.draw_text(screen, f"Crit (Phys): {derived['crit_physical']}", (mid_x, mid_y))
-        mid_y += 22
-        self.renderer.draw_text(screen, f"Crit (Spell): {derived['crit_spell']}", (mid_x, mid_y))
-        mid_y += 22
-        self.renderer.draw_text(screen, f"Haste: {derived['haste']}", (mid_x, mid_y))
-        mid_y += 23
-        # HIT, four ways. A dual-wielder, a caster and an archer face
-        # completely different miss chances off the same hit rating, so one
-        # number could not tell any of them what they needed - Kyle: "we
-        # need to show hit % for spells, mainhand and offhand too. WoW has
-        # this." Ranged joined them on 6 Nov: "if a hunter is using 2
-        # weapons and shoots a gun, the gun should be impacted by hit chance
-        # associated with the gun and not with the fact it has two weapons."
-        # The off-hand figure is the WHITE swing's, and it is the only
-        # attack in the game that pays the dual-wield penalty.
-        # 15 Nov 2026 (Kyle): two chase stats - Hit (weapons, abilities, ranged) and Spell Hit - each against its
-        # cap with any overcap shown, then every chance at your level and against a boss 3 levels up.
-        for label, key in (("Hit", "hit_rating"), ("Spell Hit", "spell_hit_rating"),
-                           ("Main Hand", "hit_main_hand"), ("Off Hand", "hit_off_hand"),
-                           ("Abilities", "hit_ability"), ("Spells", "hit_spell"), ("Ranged", "hit_ranged")):
-            self.renderer.draw_text(screen, f"{label}: {derived[key]}", (mid_x, mid_y), size="small")
-            mid_y += 18
-        # Shown next to Hit Rating deliberately - the two are the same kind
-        # of stat on the same kind of scale (30 against 27), one per role.
-        self.renderer.draw_text(
-            screen, f"Spell Penetration: {derived['spell_penetration']}",
-            (mid_x, mid_y), size="small")
-        mid_y += 19
-        self.renderer.draw_text(
-            screen, f"Armor Penetration: {derived['armor_penetration']}",
-            (mid_x, mid_y), size="small")
-        mid_y += 19
-        # EXPERTISE (Kyle, 1 Dec 2026: "theres no stat on the menu for expertise"): each point takes a percent off
-        # what a monster dodges and parries, the same sum combat uses (entities/monster.expertise_of)
-        from entities.monster import expertise_of
-        exp = expertise_of(player)
-        self.renderer.draw_text(
-            screen, f"Expertise: {exp:g} (-{exp:g}% enemy dodge and parry)", (mid_x, mid_y), size="small")
-        # Dodge / Block / Parry used to follow here and overflowed the panel;
-        # they are now in the left column's DEFENSE block. See the note there.
-
-        # ===== RIGHT COLUMN: identity =====
-        # There was an empty 220x260 frame here labelled "Portrait WIP"
-        # (Kyle: "remove WIP thing"). No portrait art exists, so the frame
-        # was a box reserving space for nothing while announcing to the
-        # player that the game was unfinished. Gone - the name and level now
-        # start at the top of the column where the frame used to begin.
-        shown = stats['name']
-        if player is self.state_manager.player and not self.view_only:
-            # a Collection title (world/collection.py) is the leader's alone
-            try:
+    def _who_leaf(self, screen, L, player, stats):
+        shown = stats["name"]
+        if not self.view_only:
+            try:                                                # a Collection title is the leader's alone
                 from world.travel_manager import get_travel_manager
                 from world.collection import titled_name
                 shown = titled_name(shown, get_travel_manager().active_title)
-            except Exception:
+            except Exception:                                   # noqa: BLE001
                 pass
-        self.renderer.draw_text(
-            screen, self.renderer.truncate(shown, SCREEN_WIDTH - right_x - 20, size="large"), (right_x, 40), size="large",
-            color=COLOR_GOLD)
-        self.renderer.draw_text(
-            screen, f"Level {stats['level']} {stats['class']}",
-            (right_x, 76), color=COLOR_LIGHT_GRAY)
-
-        # Quick equipped-item count + a nudge toward the Gear screen, so the
-        # sheet still shows *something* about gear without re-embedding the
-        # whole equipment grid InventoryScreen already owns.
-        equipped = sum(1 for slot in player.equipment.to_dict().values() if slot)
-        gear_y = 112
-        self.renderer.draw_text(
-            screen, f"Equipped items: {equipped}/17", (right_x, gear_y),
-            color=COLOR_LIGHT_GRAY)
-        self.renderer.draw_text(
-            screen, "See Gear for equipment & backpack",
-            (right_x, gear_y + 24), font_size=16, color=(140, 140, 160))
-
-        self._render_can_equip(screen, player, right_x)
-
+        size = next((n for n in (24, 21, 18, 16) if self.renderer.bold(n).size(shown)[0] <= L.width - 8), 14)
+        self._pen(screen, shown, (L.x, L.y - 3), size=size, bold=True, wide=L.width)
+        said = f"Level {stats['level']} {stats['class']}" + (f", prestige {stats['prestige']}" if stats["prestige"] else "")
+        _book.rule(screen, L.x, L.right, L.y + 32)
+        self._pen(screen, said, (L.x + 2, L.y + 40), size=15, colour=INK_SOFT)
+        worn = sum(1 for thing in player.equipment.to_dict().values() if thing)
+        self._pen(screen, f"{worn} of 17 pieces worn", (L.right - 2, L.y + 41), size=13, colour=INK_FAINT, right=True)
+        y = L.y + 68
+        if player.level < PRESTIGE_LEVEL:
+            y = self._bar(screen, L.x + 2, y, L.width - 4, "Experience", stats["experience"], get_exp_needed_for_level(stats["level"]), (122, 72, 150))
+        half = (L.width - 28) // 2
+        x2 = L.x + half + 28
+        d = stats["defense"]
+        self._bar(screen, L.x + 2, y, half, "Health", d["health"], d["health_max"], (64, 124, 52))
+        from combat.abilities import get_class_resource, ResourceType
+        kind = get_class_resource(player.char_class)
+        if kind == ResourceType.MANA:
+            self._bar(screen, x2, y, half, "Mana", d["mana"], d["mana_max"], (40, 84, 160))
+        elif kind == ResourceType.RAGE:
+            self._bar(screen, x2, y, half, "Rage", player.display_rage, round(player.max_rage), (164, 36, 30))
+        elif kind == ResourceType.ENERGY:
+            self._bar(screen, x2, y, half, "Energy", player.display_energy, round(player.max_energy), (176, 134, 20))
+        y += 48
+        # --- what you're made of, and what keeps you standing. Hovering a stat says what it feeds.
+        a = self._title(screen, L.x + 2, y, half, "Core stats")
+        for name, value in stats["core_stats"].items():
+            more = value - stats["base_stats"][name]
+            a = self._row(screen, L.x + 2, a, half, name.capitalize(), f"{int(value)}" + (f"  (+{int(more)} gear)" if more > 0 else ""),
+                          INK_GREEN if more > 0 else INK, tip=name)
+        b = self._title(screen, x2, y, half, "Defence")
+        derived = stats["derived_stats"]
+        for name, value in (("Armor", f"{d['armor']}"), ("  takes off weapon blows", f"{player.get_physical_reduction_percent():.1f}%"),
+                            ("Magic Resistance", f"{d['magic_resistance']}"), ("  takes off spells", f"{player.get_magic_reduction_percent():.1f}%"),
+                            ("Dodge", derived["dodge"]), ("Block", derived["block"]), ("Parry", derived["parry"])):
+            b = self._row(screen, x2, b, half, name, value)
+        # MP5 AND HP5, by the names people look for (a friend of Kyle's, 22 Dec 2026: "I tried to find a stat for mp5 and hp5
+        # but couldn't locate them")
+        a = self._title(screen, L.x + 2, a + 12, half, "Regeneration")
+        if player.mana_per_turn() > 0:
+            a = self._row(screen, L.x + 2, a, half, "MP5 (mana a turn)", f"{round(player.mana_per_turn())}", tip="mana_per_turn")
+            a = self._row(screen, L.x + 2, a, half, "  while casting", f"{round(player.mana_per_turn(casting=True))}", tip="mana_per_turn")
+        a = self._row(screen, L.x + 2, a, half, "HP5 (health a turn)", f"{round(player.hp5_total())}", tip="hp5")
+        y = max(a, b) + 10
         if self.view_only:
-            self._render_view_buttons(screen, player, right_x)
-            mouse_pos = pygame.mouse.get_pos()
-            self._draw_stat_tooltip(screen, player, mouse_pos)
-            return
+            self._their_party(screen, L, y)
+        else:
+            y = self._render_can_equip(screen, player, L.x + 2, y, L.width - 4, L.bottom - (52 if player.level >= PRESTIGE_LEVEL else 0))
+            if player.level >= PRESTIGE_LEVEL:
+                self.prestige_button = pygame.Rect(L.right - 170, L.bottom - 36, 168, 36)
+                self._pen(screen, "Gain +1 Prestige Level & talent point!", (L.x + 2, L.bottom - 28), size=13, colour=INK_SOFT)
+                self.renderer.draw_button(screen, self.prestige_button, "PRESTIGE!", color=(100, 150, 100))
 
-        # Prestige button - shown ONLY once eligible. The old "available at
-        # Level 100" line was both wrong (the cap is PRESTIGE_LEVEL, 60) and
-        # unwanted clutter on the sheet at every level below the cap.
-        if player.level >= PRESTIGE_LEVEL:
-            self.renderer.draw_text(
-                screen, "Gain +1 Prestige Level & talent point!",
-                (right_x, PRESTIGE_LABEL_Y), font_size=16, color=COLOR_LIGHT_GRAY)
-            self.renderer.draw_button(
-                screen, self.prestige_button, "PRESTIGE!", color=(100, 150, 100))
+    def _how_leaf(self, screen, R, player, stats):
+        from combat.status_effects import DamageSchool
+        from entities.monster import expertise_of
+        derived = stats["derived_stats"]
+        emblem = _book.art("class_" + str(player.char_class).lower().replace(" ", "_"))
+        if emblem is not None:
+            emblem.set_alpha(26)
+            screen.blit(emblem, emblem.get_rect(center=(R.centerx, R.centery + 60)))
+        self._pen(screen, "Combat", (R.x, R.y - 2), size=22, bold=True)
+        _book.rule(screen, R.x, R.right, R.y + 32)
+        half = (R.width - 28) // 2
+        x, x2, y = R.x + 2, R.x + half + 28, R.y + 46
+        a = self._title(screen, x, y, half, "Power")
+        for name, key in (("Attack Power", "attack_power"), ("Spell Power", "spell_power"), ("Ranged Power", "ranged_attack_power"),
+                          ("Healing Power", "healing_power"), ("Crit (Phys)", "crit_physical"), ("Crit (Spell)", "crit_spell"), ("Haste", "haste")):
+            a = self._row(screen, x, a, half, name, derived[key])
+        b = self._title(screen, x2, y, half, "Resistances")
+        for school, name in ((DamageSchool.FIRE, "Fire"), (DamageSchool.FROST, "Frost"), (DamageSchool.NATURE, "Nature"),
+                             (DamageSchool.SHADOW, "Shadow"), (DamageSchool.ARCANE, "Arcane"), (DamageSchool.HOLY, "Holy")):
+            value, pct = player.get_resistance(school), player.get_resistance_percent(school)
+            # below nothing it's a vulnerability, and it has to read as one (Kyle, 6 Nov)
+            b = self._row(screen, x2, b, half, name, f"{value}  (takes {-pct:.0f}% more)" if pct < 0 else f"{value}  ({pct:.1f}%)",
+                          INK_RED if pct < 0 else INK)
+        # HIT: Hit and Spell Hit against their caps, then every chance at your level and against a boss three levels up (Kyle,
+        # 15 Nov 2026). The off hand's is the white swing's, the only attack that pays for the second weapon.
+        y = self._title(screen, x, max(a, b) + 12, R.width - 4, "Landing a blow")
+        rows = (("Hit", derived["hit_rating"]), ("Spell Hit", derived["spell_hit_rating"]), ("Main Hand", derived["hit_main_hand"]),
+                ("Off Hand", derived["hit_off_hand"]), ("Abilities", derived["hit_ability"]), ("Spells", derived["hit_spell"]),
+                ("Ranged", derived["hit_ranged"]), ("Spell Penetration", derived["spell_penetration"]),
+                ("Armor Penetration", derived["armor_penetration"]),
+                # EXPERTISE (Kyle, 1 Dec 2026): each point takes a percent off what a monster dodges and parries, the sum combat uses
+                ("Expertise", f"{expertise_of(player):g} (-{expertise_of(player):g}% enemy dodge and parry)"))
+        for name, value in rows:
+            y = self._row(screen, x, y, R.width - 4, name, value)
 
-        # Top-right buttons
-        self.renderer.draw_button(screen, self.gear_button, "Gear")
-        _state = self._companion_state(player)
-        if _state is not None:
-            self.renderer.draw_button(screen, self.companion_button,
-                                      "Totem Loadout" if _state == GameState.TOTEM else "Pets")
-        self.renderer.draw_button(screen, self.skills_button, "Skills")
-        self.renderer.draw_button(screen, self.talents_button, "Talents")
-        self.renderer.draw_button(screen, self.close_button, "Close")
-
-        # Core stat hover tooltip - drawn last so it sits above everything.
-        mouse_pos = pygame.mouse.get_pos()
-        self._draw_stat_tooltip(screen, player, mouse_pos)
-
-
-    def _render_can_equip(self, screen, player, x):
+    def _render_can_equip(self, screen, player, x, y, wide, bottom):
         """What this class can wear and hold, and what it can't (23 Dec 2026, a player: "a listing somewhere in the character sheet that
         lists what they can/can't equip"). Asked of entities/proficiency.py, the same rules the Gear screen turns things away by."""
         from entities.proficiency import equip_lists
         can, cannot, notes = equip_lists(player)
-        width, y = SCREEN_WIDTH - x - 24, CAN_EQUIP_Y
-        self._draw_divider(screen, x, y - 14, width)
-        for title, colour, groups in (("CAN EQUIP", (150, 215, 150), can), ("CAN'T EQUIP", (225, 140, 130), cannot)):
-            self.renderer.draw_text(screen, title, (x, y), color=COLOR_GOLD)
-            y += 26
-            for label, names in groups:
-                if not names:
-                    continue
-                for line in self.renderer.wrap_text(f"{label}: {', '.join(names)}", width, font_size=15):
-                    self.renderer.draw_text(screen, line, (x, y), font_size=15, color=colour)
-                    y += 19
-            y += 8
-        for note in notes:
-            for line in self.renderer.wrap_text(note, width, font_size=14):
-                self.renderer.draw_text(screen, line, (x, y), font_size=14, color=(150, 150, 170))
-                y += 17
+        y = self._title(screen, x, y, wide, "What you can wear and hold")
+        lines = [(f"{label}: {', '.join(names)}", INK_GREEN) for label, names in can if names]
+        lines += [(f"Not {', '.join(names)}", INK_RED) for _label, names in cannot if names]
+        lines += [(note, INK_FAINT) for note in notes]
+        for size, step in ((13, 17), (12, 15), (11, 14)):
+            laid = [(t, ink) for text, ink in lines for t in self.renderer.wrap_text(text, wide, font_size=size)]
+            if y + step * len(laid) <= bottom:
+                break
+        for text, ink in laid:
+            if y + step > bottom + 4:
+                break
+            self._pen(screen, text, (x, y), size=size, colour=ink)
+            y += step
+        return y
 
-    def _render_view_buttons(self, screen, player, right_x):
-        """The look-only sheet's buttons: Gear, Compare and Close along the top in the usual places, and their party
-        down the right column, the one on show in gold."""
+    def _their_party(self, screen, L, y):
+        """The look-only sheet: a friend's whole party, a button each, the one on show marked."""
         sm = self.state_manager
-        self.renderer.draw_button(screen, self.gear_button, "Gear")
-        self.renderer.draw_button(screen, self.skills_button, "Compare")
-        self.renderer.draw_button(screen, self.close_button, "Close")
         members = list(getattr(sm.get_party(), "members", []) or [])
         self.member_rects = []
         if len(members) < 2:
             return
-        owner = members[0].name
-        self.renderer.draw_text(screen, f"{owner}'s party", (right_x, PRESTIGE_LABEL_Y), font_size=16,
-                                color=COLOR_LIGHT_GRAY)
-        y = PRESTIGE_Y
+        y = self._title(screen, L.x + 2, y, L.width - 4, f"{members[0].name}'s party")
         for m in members:
-            rect = pygame.Rect(right_x, y, 260, 44)
-            label = self.renderer.truncate(f"{m.name}, level {m.level}", rect.width - 24)
-            self.renderer.draw_button(screen, rect, label, text_color=COLOR_GOLD if m is player else None)
-            self.member_rects.append((rect, m))
-            y += 52
+            r = pygame.Rect(L.x + 2, y, L.width - 4, 30)
+            self._wash(screen, r, 70 if m is sm.player else 44 if r.collidepoint(pygame.mouse.get_pos()) else 20, m is sm.player)
+            self._pen(screen, f"{m.name}, level {m.level}", (r.x + 10, r.y + 5), size=15, bold=True, wide=r.width - 20)
+            self.member_rects.append((r, m))
+            y += 34
 
     @staticmethod
     def _companion_state(player):
@@ -531,18 +343,6 @@ class CharacterSheetScreen(BaseScreen):
         if PetScreen._pet_type_for_class(None, player.char_class) or PetScreen.own_summons(player):
             return GameState.PET     # a recruit's own animal counts too (Taras's Kashtan, Rhys's Tegan)
         return None
-
-    def _draw_panel_bg(self, screen, x, y, w, h):
-        """Subtle panel background + border so each column reads as a
-        distinct card instead of three blocks of text floating on the
-        same background - cheap visual polish, no new assets needed."""
-        rect = pygame.Rect(x - 12, y, w + 24, h)
-        self.renderer.draw_rect(screen, rect, (22, 22, 28))
-        self.renderer.draw_rect(screen, rect, (70, 70, 80), fill=False)
-
-    def _draw_divider(self, screen, x, y, w):
-        """Thin gold-tinted rule between sections within a column."""
-        pygame.draw.line(screen, (90, 75, 40), (x, y), (x + w, y), 1)
 
     def _draw_stat_tooltip(self, screen, player, mouse_pos):
         """Explain what a hovered core stat actually does for this character."""

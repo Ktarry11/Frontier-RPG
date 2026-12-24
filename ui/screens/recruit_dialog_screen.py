@@ -22,6 +22,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.recruit_portrait import get_recruit_portrait
+from ui import kit
 from ui import backdrops as _bd
 
 
@@ -407,8 +408,7 @@ class RecruitDialogScreen(BaseScreen):
         panel = pygame.Rect(SCREEN_WIDTH // 2 - 450, top - 14, 900, len(_E.ORDER) * row + 18)
         hero = getattr(self.state_manager, "player", None)
         level = int(getattr(hero, "level", 25) or 25)
-        pygame.draw.rect(screen, (14, 16, 26), panel, border_radius=6)
-        pygame.draw.rect(screen, (120, 100, 60), panel, 1, border_radius=6)
+        kit.plate(screen, panel, (14, 16, 26), (120, 100, 60), 1)
         for i, kind in enumerate(_E.ORDER):
             k = _E.KINDS[kind]
             rect = pygame.Rect(panel.x + 10, top + i * row, 300, 34)

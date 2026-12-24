@@ -8,6 +8,7 @@ renders, so without this there was no way to see the shape of a zone or
 where its exits were.
 """
 import pygame
+from ui import kit
 from config import SCREEN_WIDTH, SCREEN_HEIGHT
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
@@ -313,10 +314,7 @@ class MapScreen(BaseScreen):
 
     def _draw_world_button(self, screen):
         world = getattr(self, "world_mode", False)
-        pygame.draw.rect(screen, (40, 52, 70), self.world_button)
-        pygame.draw.rect(screen, (150, 180, 220), self.world_button, 2)
-        t = self.renderer.font_normal.render("Zone Map" if world else "World Map", True, (230, 238, 250))
-        screen.blit(t, t.get_rect(center=self.world_button.center))
+        self.renderer.draw_button(screen, self.world_button, "Zone Map" if world else "World Map")
 
     def render(self, screen):
         self._ping_area = None                  # set again by the zone map when it's the one on screen
@@ -324,10 +322,7 @@ class MapScreen(BaseScreen):
             screen.fill((14, 16, 24))
             self.renderer.draw_text(screen, "World Map", (30, 14), size="large", color=(220, 200, 120))
             self._world().render(screen, self._zone_manager())
-            pygame.draw.rect(screen, (70, 60, 40), self.close_button)
-            pygame.draw.rect(screen, (200, 180, 120), self.close_button, 2)
-            ct = self.renderer.font_normal.render("Close", True, (255, 240, 200))
-            screen.blit(ct, ct.get_rect(center=self.close_button.center))
+            self.renderer.draw_button(screen, self.close_button, "Close")
             self._draw_world_button(screen)
             self.renderer.draw_text(screen, "Tab: zone map   Left/Right: continent   Wheel: zoom   Drag: move   M or Esc: close",
                                     (30, SCREEN_HEIGHT - 18), size="small", color=(130, 130, 150))
@@ -415,7 +410,7 @@ class MapScreen(BaseScreen):
     def _render_browse(self, screen, here):
         """A neighbour's map: in colour if you've been there, in grey with no detail if you haven't."""
         from types import SimpleNamespace
-        screen.fill((18, 18, 26))
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False)
         name = self.browse
         b = self._baked_zone(name)
         if not b:
@@ -448,20 +443,13 @@ class MapScreen(BaseScreen):
             cache[key] = img
         rect = self._map_rect(SimpleNamespace(width=b["w"], height=b["h"]))
         screen.blit(pygame.transform.smoothscale(cache[key], rect.size), rect.topleft)
-        pygame.draw.rect(screen, (120, 110, 90) if seen else (90, 90, 100), rect, 2)
+        kit.gilt(screen, rect)
         self._draw_next(screen, name, rect)
 
-        pygame.draw.rect(screen, (70, 60, 40), self.close_button)
-        pygame.draw.rect(screen, (200, 180, 120), self.close_button, 2)
-        ct = self.renderer.font_normal.render("Close", True, (255, 240, 200))
-        screen.blit(ct, ct.get_rect(center=self.close_button.center))
+        self.renderer.draw_button(screen, self.close_button, "Close")
         self._back_button = pygame.Rect(SCREEN_WIDTH - 260, 70, 240, 34)
-        pygame.draw.rect(screen, (40, 52, 70), self._back_button)
-        pygame.draw.rect(screen, (150, 180, 220), self._back_button, 2)
-        bt = self.renderer.font_normal.render(f"Back to {here}" if here else "Back", True, (230, 238, 250))
-        if bt.get_width() > self._back_button.width - 12:
-            bt = self.renderer.font_normal.render("Back to your zone", True, (230, 238, 250))
-        screen.blit(bt, bt.get_rect(center=self._back_button.center))
+        words = f"Back to {here}" if here and self.renderer.font_bold.size(f"Back to {here}")[0] < 222 else "Back to your zone" if here else "Back"
+        self.renderer.draw_button(screen, self._back_button, words)
         footer = "Click an arrow: next zone   Backspace: back to your zone   M or ESC: close map"
         fw = self.renderer.font_normal.size(footer)[0]
         self.renderer.draw_text(screen, footer, (SCREEN_WIDTH // 2 - fw // 2, SCREEN_HEIGHT - 34),
@@ -469,7 +457,7 @@ class MapScreen(BaseScreen):
 
     def _render_zone(self, screen):
         self._seen = {"player"}           # every marker kind this map draws, for the legend
-        screen.fill((18, 18, 26))
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False)
         zm = self._zone_manager()
         if not zm or not zm.current_zone:
             self.renderer.draw_text(screen, "No map available", (40, 40),
@@ -490,10 +478,7 @@ class MapScreen(BaseScreen):
             self.renderer.draw_text(screen, sub, (30, 56), color=(170, 170, 190))
 
         # Close button
-        pygame.draw.rect(screen, (70, 60, 40), self.close_button)
-        pygame.draw.rect(screen, (200, 180, 120), self.close_button, 2)
-        ct = self.renderer.font_normal.render("Close", True, (255, 240, 200))
-        screen.blit(ct, ct.get_rect(center=self.close_button.center))
+        self.renderer.draw_button(screen, self.close_button, "Close")
 
         # Terrain (cached per zone)
         # keyed on the mask version too, so a secret found mid-zone redraws the truth
@@ -507,7 +492,7 @@ class MapScreen(BaseScreen):
         rect = self._map_rect(tilemap)
         _scale = pygame.transform.smoothscale if self._cached_surface.get_width() > tilemap.width else pygame.transform.scale
         screen.blit(_scale(self._cached_surface, (rect.width, rect.height)), (rect.x, rect.y))
-        pygame.draw.rect(screen, (120, 110, 90), rect, 2)
+        kit.gilt(screen, rect)
 
         # Subzone region outlines + labels. Every subzone gets a visible
         # name - previously any region under 60x20 screen px, or whose

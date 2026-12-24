@@ -16,7 +16,7 @@ class MenuScreen(BaseScreen):
         super().__init__(state_manager)
         
         # Button positions
-        button_y_start = SCREEN_HEIGHT // 2 - (BUTTON_HEIGHT * 1.5)
+        button_y_start = 400                                  # under the crest and its ribbon
         self.buttons = {
             "new_game": pygame.Rect(
                 SCREEN_WIDTH // 2 - BUTTON_WIDTH // 2,
@@ -310,15 +310,29 @@ class MenuScreen(BaseScreen):
         if layer is None:
             layer = self._title_layer = self._build_title()
         layer.set_alpha(max(0, min(255, int(alpha))))
-        screen.blit(layer, (SCREEN_WIDTH // 2 - layer.get_width() // 2, 112 - layer.get_height() // 2))
+        screen.blit(layer, (SCREEN_WIDTH // 2 - layer.get_width() // 2, 204 - layer.get_height() // 2))
 
     @staticmethod
     def _build_title():
         """MORE PRESENCE (Kyle, 11 Dec 2026: "a slightly bigger, heavier font or a soft glow would help it hold its
         own against that sky"). Lora Bold at twice the old size, a thin dark outline so it never sinks into a bright
         cloud, a drop shadow, and a soft warm glow behind it (a blurred copy, made by shrinking and growing it)."""
-        from ui import theme
+        from ui import kit, theme
         title = "FRONTIER RPG"
+        crest = kit.piece("banner", (500, 389))
+        if crest is not None:                               # Kyle's crest and ribbon (24 Dec 2026)
+            out = pygame.Surface((560, 430), pygame.SRCALPHA)
+            small = pygame.Surface((56, 43), pygame.SRCALPHA)
+            pygame.draw.ellipse(small, (0, 0, 0, 120), (6, 9, 44, 28))
+            out.blit(pygame.transform.smoothscale(small, (560, 430)), (0, 0))
+            out.blit(crest, (30, 20))
+            font = pygame.font.Font(theme.FONT_BOLD, 47)
+            face, ink = font.render(title, True, (255, 236, 196)), font.render(title, True, (8, 12, 34))
+            at = face.get_rect(center=(280, 20 + 215))
+            for dx, dy in ((-2, 0), (2, 0), (0, -2), (0, 2), (2, 3), (3, 4)):
+                out.blit(ink, at.move(dx, dy))
+            out.blit(face, at)
+            return out
         font = pygame.font.Font(theme.FONT_BOLD, 66)
         body = font.render(title, True, (255, 236, 200))
         ink = font.render(title, True, (28, 10, 4))

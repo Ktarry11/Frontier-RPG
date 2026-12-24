@@ -117,6 +117,12 @@ class Renderer:
         studs     - corner dots; turn them off for small or tightly packed
                     rects where four dots just read as noise.
         """
+        rect = pygame.Rect(rect)
+        if not inset and rect.width >= 260 and rect.height >= 180:
+            # a whole window: the painted navy and gold frame (ui/kit.py, 24 Dec 2026)
+            from ui import kit
+            if kit.panel(screen, rect.inflate(12, 12), "case", 0.42, shadow=True, clasp=False):
+                return
         top = theme.PANEL_INSET_TOP if inset else theme.PANEL_TOP
         bottom = theme.PANEL_INSET_BOTTOM if inset else theme.PANEL_BOTTOM
         self.draw_vgradient(screen, rect, top, bottom)
@@ -173,6 +179,10 @@ class Renderer:
 
         font = self._get_font(size, font_size)
         surface = words(font, text, color)
+        if size == "large" and font_size is None:                   # a heading lifts off whatever's behind it
+            under = words(font, text, (8, 8, 14))
+            spot = surface.get_rect(center=(x, y_pos + surface.get_height() // 2)).topleft if center else (x, y_pos)
+            screen.blit(under, (spot[0] + 1, spot[1] + 2))
         if center:
             screen.blit(surface, surface.get_rect(center=(x, y_pos + surface.get_height() // 2)))
         else:
@@ -265,7 +275,28 @@ class Renderer:
                 pygame.draw.rect(glow, (*theme.ACCENT, int(a * h)), glow.get_rect().inflate(-4 * i, -4 * i),
                                  border_radius=6)
             screen.blit(glow, (rect.x - 6, rect.y - 6))
+        if str(text) in ("Close", "Close (Esc)", "Close (J)", "Close (U)", "Close (T)") and rect.h >= 28:
+            # every window closes on the same red wax seal (24 Dec 2026); the whole of the button still answers a click
+            from ui import kit
+            side = min(rect.h + 6, 50)
+            if kit.seal(screen, pygame.Rect(rect.right - side, rect.centery - side // 2, side - 2, side)):
+                return
         body = rect.move(0, 1) if down else rect
+        # KYLE'S PAINTED BUTTONS (24 Dec 2026, ui/kit.py): blue enamel in a gold frame, red for careful, green for yes,
+        # grey for not now, lit under the mouse. The drawn one below is only for when the art isn't there.
+        from ui import kit
+        name = kit.button_for(color)
+        if min(rect.w, rect.h) >= 16 and kit.button(screen, body, name):
+            if name in ("btn", "btn_down") and h > 0.02:
+                kit.button(screen, body, "btn_hot", int(255 * h))
+            if down:
+                kit.button(screen, body, "btn_down", 170)
+            ink = text_color or ((168, 164, 158) if name == "btn_off" else (246, 236, 214))
+            font = self.font_bold if rect.h >= 24 else self._get_font(None, 12)
+            while font.size(str(text))[0] > rect.w - 10 and font is not self._font_cache.get(10):
+                font = self._get_font(None, 12) if font is self.font_bold else self._get_font(None, 10)
+            self.draw_text_shadow(screen, text, body.center, font, color=_mix(ink, (255, 252, 240), h * 0.5), center=True)
+            return
         top = _mix(theme.BTN_TOP, theme.BTN_TOP_HOVER, h)
         bottom = _mix(theme.BTN_BOTTOM, theme.BTN_BOTTOM_HOVER, h)
         if down:

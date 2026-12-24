@@ -63,7 +63,9 @@ class ScrollBar:
         y = self.track.y + int(span * max(0, min(scroll, self.max_scroll)) / self.max_scroll)
         self.thumb = pygame.Rect(self.track.x, y, self.track.width, h)
         hot = self.dragging or self.thumb.inflate(8, 0).collidepoint(pygame.mouse.get_pos())
-        pygame.draw.rect(screen, THUMB_HOT if hot else THUMB, self.thumb, border_radius=4)
+        from ui import kit
+        if not kit.thumb(screen, self.thumb, hot):
+            pygame.draw.rect(screen, THUMB_HOT if hot else THUMB, self.thumb, border_radius=4)
 
     def _scroll_at(self, thumb_top):
         span = self.track.height - self.thumb.height

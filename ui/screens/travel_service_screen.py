@@ -16,6 +16,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from world.travel_manager import get_travel_manager, format_copper
+from ui import kit
 from ui import backdrops as _bd
 
 ROW_H = 62
@@ -422,6 +423,7 @@ class TravelServiceScreen(BaseScreen):
     # ------------------------------------------------------------------ drawing
     def render(self, screen):
         _bd.fill(screen, "menu_camp", (10, 10, 15))
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=64)
         title = self.TITLES.get(self.kind, "Travel")
         _cont = get_travel_manager().continent_of(self._current_node()) if self.kind == "flight" else None
         if _cont == "eastern_kingdoms":
@@ -430,7 +432,7 @@ class TravelServiceScreen(BaseScreen):
             title = "Skiffmaster"
         elif _cont == "sea":
             title = "Current-Keeper"
-        self.renderer.draw_text(screen, getattr(self.npc, "name", title), (40, 24), size="large", color=COLOR_GOLD)
+        kit.heading(self.renderer, screen, getattr(self.npc, "name", title), (40, 22))
         self.renderer.draw_text(screen, title, (40, 62), color=GREY)
         self.renderer.draw_text(screen, f"Your gold: {format_copper(self._copper())}", (SCREEN_WIDTH - 340, 30),
                                 color=COLOR_GOLD)
@@ -515,8 +517,7 @@ class TravelServiceScreen(BaseScreen):
                                     (SCREEN_WIDTH - 420, 62), size="small", color=GREY)
         for row in rows[self.scroll:self.scroll + visible]:
             panel = pygame.Rect(LIST_X, y, LIST_W, ROW_H)
-            pygame.draw.rect(screen, (24, 24, 34), panel)
-            pygame.draw.rect(screen, (70, 70, 90), panel, 1)
+            kit.plate(screen, panel, (24, 24, 34), (70, 70, 90), 1)
             name_color = COLOR_WHITE if row["enabled"] or row["label"] in ("Owned",) else GREY
             self.renderer.draw_text(screen, row["name"], (panel.x + 14, panel.y + 8), color=name_color)
             self.renderer.draw_text(screen, row["sub"], (panel.x + 14, panel.y + 34), size="small", color=GREY)

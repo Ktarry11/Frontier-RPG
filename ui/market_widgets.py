@@ -7,7 +7,7 @@ Auctions tabs use them three different ways.
 import pygame
 
 from config import SCREEN_HEIGHT, SCREEN_WIDTH
-from ui import theme
+from ui import kit, theme
 
 ICON_DIR = "assets/ui/auction/icons"
 _ICONS = {}
@@ -119,8 +119,7 @@ class TextBox:
         return False
 
     def draw(self, renderer, screen, label=None):
-        pygame.draw.rect(screen, (12, 11, 15), self.rect)
-        pygame.draw.rect(screen, theme.FRAME_SELECTED if self.focus else theme.FRAME_INNER, self.rect, 1)
+        kit.field(screen, self.rect, self.focus)
         shown = self.text if self.text or self.focus else self.placeholder
         colour = theme.TEXT if self.text else theme.TEXT_DIM
         font = renderer._get_font("small")
@@ -203,12 +202,7 @@ class CheckBox:
         return False
 
     def draw(self, renderer, screen):
-        pygame.draw.rect(screen, (12, 11, 15), self.rect)
-        pygame.draw.rect(screen, theme.FRAME, self.rect, 1)
-        if self.checked:
-            r = self.rect.inflate(-6, -6)
-            pygame.draw.line(screen, theme.ACCENT, (r.x, r.centery), (r.centerx - 1, r.bottom), 2)
-            pygame.draw.line(screen, theme.ACCENT, (r.centerx - 1, r.bottom), (r.right, r.y), 2)
+        kit.tick(screen, self.rect, self.checked)
         renderer.draw_text(screen, self.label, (self.rect.right + 6, self.rect.y + 1), size="small",
                            color=theme.TEXT)
 
@@ -246,8 +240,7 @@ class Dropdown:
         return False
 
     def draw(self, renderer, screen):
-        pygame.draw.rect(screen, (12, 11, 15), self.rect)
-        pygame.draw.rect(screen, theme.FRAME, self.rect, 1)
+        kit.field(screen, self.rect, self.open)
         label, _v, col = self.options[self.index]
         renderer.draw_text(screen, label, (self.rect.x + 6, self.rect.y + 4), size="small", color=col or theme.TEXT)
         cx, cy = self.rect.right - 11, self.rect.centery
@@ -260,7 +253,7 @@ class Dropdown:
         for i, (label, _v, col) in enumerate(self.options):
             r = self._item_rect(i)
             hover = r.collidepoint(pygame.mouse.get_pos())
-            pygame.draw.rect(screen, (40, 37, 46) if hover else (18, 17, 22), r)
+            pygame.draw.rect(screen, (46, 56, 86) if hover else (14, 18, 33), r)
             pygame.draw.rect(screen, theme.FRAME_INNER, r, 1)
             renderer.draw_text(screen, label, (r.x + 6, r.y + 4), size="small", color=col or theme.TEXT)
 
@@ -413,8 +406,7 @@ def draw_tooltip(renderer, screen, lines, pos, width=300, extra=None):
     x = min(pos[0] + 16, SCREEN_WIDTH - width - 6)
     y = min(pos[1] + 12, SCREEN_HEIGHT - h - 6)
     box = pygame.Rect(x, y, width, h)
-    pygame.draw.rect(screen, (14, 13, 20), box)
-    pygame.draw.rect(screen, theme.FRAME, box, 1)
+    kit.tip(renderer, screen, box)
     for i, (text, col) in enumerate(wrapped):
         ty = y + 5 + 18 * i
         if str(text).startswith("__coins__"):

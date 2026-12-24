@@ -12,6 +12,7 @@ effect across multiple fights until the player explicitly toggles it off.
 import pygame
 from ui.screens.base_screen import BaseScreen
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD, COLOR_GREEN, COLOR_RED, COLOR_DARK_GRAY
+from ui import kit
 from ui import backdrops as _bd
 
 
@@ -43,12 +44,13 @@ class GuardianScreen(BaseScreen):
 
     def render(self, screen):
         _bd.fill(screen, "wilds", (15, 15, 20))
+        kit.panel(screen, pygame.Rect(8, 8, SCREEN_WIDTH - 16, SCREEN_HEIGHT - 16), "case", 0.5, clasp=False, sheer=60)
         char = self.character or getattr(self.state_manager, "player", None)
 
-        self.renderer.draw_text(screen, "Earthen Guardian", (40, 30), size="large", color=COLOR_GOLD)
+        kit.heading(self.renderer, screen, "Earthen Guardian", (40, 28))
         self.renderer.draw_text(
             screen, "Esc to go back. The stance stays on across fights until you change it.",
-            (40, 65), font_size=14, color=COLOR_DARK_GRAY)
+            (40, 65), font_size=14, color=kit.CREAM_DIM)
 
         if char is None:
             self.renderer.draw_text(screen, "No character selected.", (40, 100), color=COLOR_RED)
@@ -75,14 +77,13 @@ class GuardianScreen(BaseScreen):
         else:
             bg, border = (18, 18, 18), (50, 50, 50)
 
-        pygame.draw.rect(screen, bg, rect)
-        pygame.draw.rect(screen, border, rect, 2 if active else 1)
+        kit.plate(screen, rect, bg, border, 2 if active else 1)
 
         name_color = COLOR_WHITE if unlocked else (100, 100, 100)
         self.renderer.draw_text(screen, stance["name"], (rect.x + 15, rect.y + 10),
                                 color=name_color, font_size=18)
         self.renderer.draw_text(screen, stance["description"], (rect.x + 15, rect.y + 38),
-                                color=COLOR_DARK_GRAY, font_size=13)
+                                color=kit.CREAM_DIM, font_size=13)
 
         if not unlocked:
             self.renderer.draw_text(screen, f"Requires level {stance['level_req']}",
@@ -100,7 +101,7 @@ class GuardianScreen(BaseScreen):
 
         y += 100
         self.renderer.draw_text(screen, "Status: Active" if active else "Status: Inactive",
-                                (40, y), color=COLOR_GOLD if active else COLOR_DARK_GRAY, font_size=14)
+                                (40, y), color=COLOR_GOLD if active else kit.CREAM_DIM, font_size=14)
 
         if self._message:
             msg, color = self._message

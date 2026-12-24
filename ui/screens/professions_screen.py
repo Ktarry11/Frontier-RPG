@@ -38,6 +38,7 @@ from world.upgrade_manager import (get_kit_for_item, can_upgrade, upgrade_item, 
                                    MAX_UPGRADE_COUNT, UPGRADE_TAGS)
 from world.attachment_manager import (ATTACHMENTS, is_attachable, attachments_for_item,
                                       attach, attachment_label)
+from ui import kit
 from ui import backdrops as _bd
 from ui import theme as _bd_theme
 
@@ -493,6 +494,7 @@ class ProfessionsScreen(BaseScreen):
 
     def render(self, screen):
         _bd.fill(screen, _bd.TRADE_STATION.get(self.active_tab, "menu_workshop"), _bd_theme.SCREEN_BG)
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=64)
         subject = self._get_subject()
 
         player = self.state_manager.player
@@ -506,7 +508,7 @@ class ProfessionsScreen(BaseScreen):
             title = base_title
         else:
             title = f"{subject.name.upper()}'S {base_title}"
-        self.renderer.draw_text(screen, title, (20, 20), size="large", color=COLOR_GOLD)
+        kit.heading(self.renderer, screen, title, (34, 18))
 
         # ---- The trades, down the left, each with its skill ----
         self.tab_rects = {}
@@ -517,7 +519,7 @@ class ProfessionsScreen(BaseScreen):
             active = self.active_tab == key
             color = COLOR_GOLD if active else (150, 150, 155)
             hover = rect.collidepoint(pygame.mouse.get_pos())
-            self._soft(screen, rect, (62, 52, 30) if active else ((40, 40, 48) if hover else (20, 20, 26)),
+            self._soft(screen, rect, (52, 58, 84) if active else ((30, 38, 62) if hover else (10, 13, 24)),
                        alpha=235 if active else 170, border=COLOR_GOLD if active else None, radius=8)
             if active:
                 pygame.draw.rect(screen, COLOR_GOLD, (rect.x + 3, rect.y + 6, 3, rect.h - 12), border_radius=2)
@@ -591,8 +593,7 @@ class ProfessionsScreen(BaseScreen):
             tier = f"{tier}  {_spec.spec(_sid)['name']}"
         cur = min(current_skill, cap)
         done = cap > 0 and cur >= cap
-        pygame.draw.rect(screen, self.CARD_FILL, rect, border_radius=6)
-        pygame.draw.rect(screen, self.FILL_DONE if done else self.CARD_EDGE, rect, 1, border_radius=6)
+        kit.plate(screen, rect, self.CARD_FILL, self.FILL_DONE if done else self.CARD_EDGE, 1)
         self.renderer.draw_text(screen, label, (rect.x + 12, rect.y + 7), color=(232, 224, 206))
         name_w = self.renderer._get_font("normal", None).size(label)[0]
         self.renderer.draw_text(screen, tier, (rect.x + 20 + name_w, rect.y + 10), size="small",
@@ -696,12 +697,7 @@ class ProfessionsScreen(BaseScreen):
         screen.blit(surf, rect.topleft)
 
     def _pill(self, screen, rect, text, on, colour=None):
-        self._soft(screen, rect, (70, 58, 32) if on else (24, 24, 30), alpha=235 if on else 190,
-                   border=COLOR_GOLD if on else (58, 58, 66), radius=rect.h // 2)
-        font = self.renderer._get_font("small")
-        tw, th = font.size(text)
-        self.renderer.draw_text(screen, text, (rect.centerx - tw // 2, rect.centery - th // 2), size="small",
-                                color=colour or (COLOR_GOLD if on else (175, 175, 182)))
+        kit.leather(self.renderer, screen, rect, text, on, size=13)
 
     def _craft_recipes(self, profession):
         if profession in self.own_managers:
@@ -1125,8 +1121,7 @@ class ProfessionsScreen(BaseScreen):
             rect = pygame.Rect(PANEL_X, y, list_width, row_h - 8)
             selected = item is self.selected_upgrade_item
             border_color = COLOR_GOLD if selected else (100, 100, 100)
-            self.renderer.draw_rect(screen, rect, (30, 30, 35))
-            self.renderer.draw_rect(screen, rect, border_color, fill=False)
+            kit.plate(screen, rect, (30, 30, 35), border_color)
             self.renderer.draw_text(screen, item.name, (rect.x + 10, rect.y + 6), color=COLOR_WHITE)
             status = f"{item.rarity.title()}"
             if getattr(item, "is_crafted", False):
@@ -1199,8 +1194,7 @@ class ProfessionsScreen(BaseScreen):
         rect = pygame.Rect(panel_x, PANEL_Y + 32, 360, 64)
         can_apply = have_qty >= 1
         border_color = (140, 220, 160) if can_apply else (100, 100, 100)
-        self.renderer.draw_rect(screen, rect, (30, 30, 35))
-        self.renderer.draw_rect(screen, rect, border_color, fill=False)
+        kit.plate(screen, rect, (30, 30, 35), border_color)
         self.renderer.draw_text(screen, kit_name, (rect.x + 10, rect.y + 8), color=COLOR_WHITE)
         self.renderer.draw_text(
             screen,
@@ -1232,8 +1226,7 @@ class ProfessionsScreen(BaseScreen):
             have = player.get_material_quantity(aid)
             rect = pygame.Rect(panel_x, y, 360, 44)
             can = have >= 1
-            self.renderer.draw_rect(screen, rect, (30, 30, 35))
-            self.renderer.draw_rect(screen, rect, (140, 220, 160) if can else (100, 100, 100), fill=False)
+            kit.plate(screen, rect, (30, 30, 35), (140, 220, 160) if can else (100, 100, 100))
             self.renderer.draw_text(screen, spec["name"], (rect.x + 10, rect.y + 5),
                                     color=COLOR_WHITE if can else (130, 130, 130))
             self.renderer.draw_text(
@@ -1288,9 +1281,7 @@ class ProfessionsScreen(BaseScreen):
         y = PANEL_Y + 32
         for item in items[self.rework_scroll:self.rework_scroll + visible]:
             rect = pygame.Rect(PANEL_X, y, list_width, row_h - 8)
-            self.renderer.draw_rect(screen, rect, (30, 30, 35))
-            self.renderer.draw_rect(screen, rect, COLOR_GOLD if item is self.selected_rework_item else (100, 100, 100),
-                                    fill=False)
+            kit.plate(screen, rect, (30, 30, 35), COLOR_GOLD if item is self.selected_rework_item else (100, 100, 100))
             self.renderer.draw_text(screen, item.name, (rect.x + 10, rect.y + 6), color=COLOR_WHITE)
             state = ("learned" if RW.known(player, item)
                      else f"research {RW.progress(player, item)}/{RW.RESEARCH_COPIES}")
@@ -1324,11 +1315,11 @@ class ProfessionsScreen(BaseScreen):
             self.rework_action_rects.append(("research", None, b))
             self._draw_upgrade_message(screen)
             return
-        kit, k, cu = RW.cost(item)
+        kind, k, cu = RW.cost(item)
         from entities.coins import coins
         self.renderer.draw_text(screen, f"Reworks used {getattr(item, 'rework_count', 0)}/{RW.MAX_REWORKS}.  Each one: "
-                                f"{k} x {RW.kit_name(kit) if kit else 'no kit'} (have "
-                                f"{player.get_material_quantity(kit) if kit else 0}) and {coins(cu)}",
+                                f"{k} x {RW.kit_name(kind) if kind else 'no kit'} (have "
+                                f"{player.get_material_quantity(kind) if kind else 0}) and {coins(cu)}",
                                 (px, y), size="small", color=COLOR_LIGHT_GRAY)
         y += 26
         if getattr(item, "rework_count", 0) < RW.MAX_REWORKS:

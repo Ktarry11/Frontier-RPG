@@ -65,10 +65,8 @@ EXCLUSIVE = {
 #: screen key -> panel rects that buttons must stay out of. Only declared
 #: where a screen has a column layout worth protecting.
 def _sheet_panels():
-    from ui.screens.character_sheet_screen import COL_W, COL_LEFT_X, COL_MID_X
-    from config import SCREEN_HEIGHT
-    return [("left column", pygame.Rect(COL_LEFT_X, 20, COL_W, SCREEN_HEIGHT - 40)),
-            ("middle column", pygame.Rect(COL_MID_X, 20, COL_W, SCREEN_HEIGHT - 40))]
+    from ui.screens.character_sheet_screen import BOOK
+    return [("right leaf", pygame.Rect(BOOK.centerx, BOOK.y + 20, BOOK.width // 2 - 20, BOOK.height - 40))]
 
 
 PANELS = {"character_sheet": _sheet_panels}

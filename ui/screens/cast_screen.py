@@ -20,6 +20,7 @@ here instead of toggling the old panel).
 """
 import pygame
 from core.game_states import GameState
+from ui import kit
 from ui.screens.base_screen import BaseScreen
 from ui.renderer import Renderer
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD, COLOR_GREEN, COLOR_RED, COLOR_DARK_GRAY
@@ -385,7 +386,7 @@ class CastScreen(BaseScreen):
         title = "Cast"
         self.renderer.draw_text(
             screen, title, self._centered(title, SCREEN_WIDTH // 2, 30, size="large"),
-            color=(200, 200, 100), size="large")
+            color=kit.GILT, size="large")
 
         self._render_roster(screen)
         self._render_abilities(screen)
@@ -441,12 +442,9 @@ class CastScreen(BaseScreen):
         self._effect_hits = []
         self._card_hits = []
         _panel = pygame.Rect(self.ROSTER_X, self.ROSTER_Y, self.ROSTER_WIDTH, self.ROSTER_HEIGHT)
-        _shade = pygame.Surface(_panel.size, pygame.SRCALPHA)
-        _shade.fill((12, 13, 20, 170))
-        screen.blit(_shade, _panel.topleft)
-        pygame.draw.rect(screen, (120, 105, 70), _panel, 2)
+        kit.panel(screen, _panel.inflate(28, 28), "case", 0.42, clasp=False)
         self.renderer.draw_text(screen, "Party", (self.ROSTER_X + 10, self.HEADER_Y),
-                                color=(200, 200, 100), size="large")
+                                color=kit.GILT, size="large")
 
         party = self.state_manager.get_party()
         from combat.abilities import get_class_resource, ResourceType
@@ -456,8 +454,7 @@ class CastScreen(BaseScreen):
                                self.ROSTER_WIDTH - self.ROW_INSET * 2, self.ROSTER_ROW_HEIGHT - 6)
 
             is_selected = member is self.selected_caster
-            pygame.draw.rect(screen, (40, 60, 90) if is_selected else (32, 32, 40), rect)
-            pygame.draw.rect(screen, COLOR_GOLD if is_selected else (70, 70, 85), rect, 2 if is_selected else 1)
+            kit.plate(screen, rect, (40, 60, 90) if is_selected else (32, 32, 40), COLOR_GOLD if is_selected else (70, 70, 85), 2 if is_selected else 1)
 
             text_x = rect.x + 10
             if self.icon_ui_helper:
@@ -594,8 +591,7 @@ class CastScreen(BaseScreen):
             active = key == self.category
             fill = (70, 64, 40) if active else (34, 34, 44)
             edge = (200, 180, 100) if active else (70, 70, 85)
-            pygame.draw.rect(screen, fill, rect, border_radius=8)
-            pygame.draw.rect(screen, edge, rect, 1, border_radius=8)
+            kit.plate(screen, rect, fill, edge, 1)
             tcol = (235, 220, 150) if active else ((200, 200, 210) if n else (100, 100, 110))
             self.renderer.draw_text(screen, text, (rect.x + 12, rect.y + (rect.h - font.get_height()) // 2),
                                     font_size=16, color=tcol)
@@ -610,16 +606,13 @@ class CastScreen(BaseScreen):
         self._ability_rects = []
         self._ability_hover_rects = []
         _panel = pygame.Rect(self.ABILITY_X, self.ABILITY_Y, self.ABILITY_WIDTH, self.ABILITY_HEIGHT)
-        _shade = pygame.Surface(_panel.size, pygame.SRCALPHA)
-        _shade.fill((12, 13, 20, 170))
-        screen.blit(_shade, _panel.topleft)
-        pygame.draw.rect(screen, (120, 105, 70), _panel, 2)
+        kit.panel(screen, _panel.inflate(28, 28), "case", 0.42, clasp=False)
 
         actor = self.selected_caster
         if actor is None:
             self.renderer.draw_text(screen, "No party members available.",
                                     (self.ABILITY_X + 10, self.ABILITY_Y + 10),
-                                    font_size=16, color=COLOR_DARK_GRAY)
+                                    font_size=16, color=kit.CREAM_DIM)
             return
 
         everything = self._castable_abilities(actor)
@@ -633,7 +626,7 @@ class CastScreen(BaseScreen):
             hi = min(self.ability_scroll_offset + self.VISIBLE_ROWS, len(castable))
             header += f"  [{lo}-{hi}]"
         self.renderer.draw_text(screen, header, (self.ABILITY_X + 10, self.HEADER_Y),
-                                color=(200, 200, 100), size="large")
+                                color=kit.GILT, size="large")
 
         resource_label = self._resource_abbrev(actor)
         from combat.abilities import get_class_resource, ResourceType
@@ -676,7 +669,7 @@ class CastScreen(BaseScreen):
                 screen, "Buffs, heals and summons appear here as they are learned."
                         " Attacks are used in combat.",
                 (self.ABILITY_X + 16, self.ABILITY_Y + 48), font_size=15,
-                color=COLOR_DARK_GRAY)
+                color=kit.CREAM_DIM)
             return
 
         max_offset = max(0, len(castable) - self.VISIBLE_ROWS)
@@ -691,8 +684,7 @@ class CastScreen(BaseScreen):
 
             affordable = self._can_afford(actor, ability)
             color = COLOR_WHITE if affordable else COLOR_DARK_GRAY
-            pygame.draw.rect(screen, (32, 32, 40), rect)
-            pygame.draw.rect(screen, (70, 70, 85), rect, 1)
+            kit.plate(screen, rect, (32, 32, 40), (70, 70, 85), 1)
 
             icon_pad = 8
             if self.icon_ui_helper:
@@ -733,8 +725,7 @@ class CastScreen(BaseScreen):
         for i, member in enumerate(self.target_candidates):
             rect = pygame.Rect(overlay_x + 10, overlay_y + 44 + i * 44, overlay_w - 20, 38)
             is_hovered = member is self.hovered_target
-            pygame.draw.rect(screen, (28, 40, 28), rect)
-            pygame.draw.rect(screen, COLOR_GOLD if is_hovered else COLOR_GREEN, rect, 2 if is_hovered else 1)
+            kit.plate(screen, rect, (28, 40, 28), COLOR_GOLD if is_hovered else COLOR_GREEN, 2 if is_hovered else 1)
             color = COLOR_GOLD if is_hovered else COLOR_GREEN
             self.renderer.draw_text(screen, member.name, (rect.x + 10, rect.y + 8),
                                     font_size=16, color=color)

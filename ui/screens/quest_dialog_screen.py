@@ -28,6 +28,7 @@ from entities.coins import coins
 from ui.screens.base_screen import BaseScreen
 from world.quest import QuestStatus
 from world.travel_manager import get_travel_manager, services_for_npc
+from ui import kit
 from ui import backdrops as _bd
 
 
@@ -1033,12 +1034,10 @@ class QuestDialogScreen(BaseScreen):
                 continue
             rect = pygame.Rect(40, y, SCREEN_WIDTH - 420, 40)
             hovered = rect.collidepoint(pygame.mouse.get_pos())
-            pygame.draw.rect(screen, (30, 30, 38) if hovered else (20, 20, 26), rect)
-            pygame.draw.rect(screen, (90, 82, 60), rect, 1)
+            kit.plate(screen, rect, (30, 30, 38) if hovered else (20, 20, 26), (90, 82, 60), 1)
 
             if kind == "service":
-                pygame.draw.rect(screen, (64, 52, 26) if hovered else (44, 36, 20), rect)
-                pygame.draw.rect(screen, COLOR_GOLD, rect, 1)
+                kit.plate(screen, rect, (64, 52, 26) if hovered else (44, 36, 20), COLOR_GOLD, 1)
                 self.renderer.draw_text(screen, quest[0], (rect.x + 36, rect.y + 8), color=COLOR_GOLD)
                 self.menu_rects.append(rect)
                 y += ROW_H
@@ -1408,8 +1407,7 @@ class QuestDialogScreen(BaseScreen):
         for i, choice in enumerate(choices):
             item = choice.item
             rect = pygame.Rect(start_x + i * (card_w + gap), y, card_w, card_h)
-            pygame.draw.rect(screen, (26, 26, 32), rect)
-            pygame.draw.rect(screen, item.get_rarity_color(), rect, 2)
+            kit.plate(screen, rect, (26, 26, 32), item.get_rarity_color(), 2)
             self._draw_wrapped_text(screen, item.name, (rect.x + 6, rect.y + 8),
                                     max_width=card_w - 12, color=item.get_rarity_color(),
                                     line_height=16)
@@ -1557,8 +1555,7 @@ class QuestDialogScreen(BaseScreen):
                 continue
             choice = quest.gear_choices[i]
             item = choice.item
-            pygame.draw.rect(screen, (30, 30, 38), rect)
-            pygame.draw.rect(screen, item.get_rarity_color(), rect, 2)
+            kit.plate(screen, rect, (30, 30, 38), item.get_rarity_color(), 2)
             self._draw_wrapped_text(screen, item.name, (rect.x + 10, rect.y + 10),
                                     max_width=rect.width - 20, color=item.get_rarity_color())
             # armor_type_label ("Dagger (Agi)") is a mechanical tag, not a

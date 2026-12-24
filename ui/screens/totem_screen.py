@@ -11,6 +11,7 @@ mid-fight.
 import pygame
 from ui.screens.base_screen import BaseScreen
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD, COLOR_GREEN, COLOR_RED, COLOR_DARK_GRAY
+from ui import kit
 from ui import backdrops as _bd
 
 ELEMENT_LABELS = {"earth": "Earth", "fire": "Fire", "water": "Water", "air": "Air"}
@@ -61,9 +62,10 @@ class TotemScreen(BaseScreen):
 
     def render(self, screen):
         _bd.fill(screen, "class_elements", (15, 15, 20))
+        kit.panel(screen, pygame.Rect(8, 8, SCREEN_WIDTH - 16, SCREEN_HEIGHT - 16), "case", 0.5, clasp=False, sheer=60)
         char = self.character or getattr(self.state_manager, "player", None)
 
-        self.renderer.draw_text(screen, "Totem Loadout", (40, 30), size="large", color=COLOR_GOLD)
+        kit.heading(self.renderer, screen, "Totem Loadout", (40, 28))
         self.renderer.draw_text(screen, "Pick one totem for each element. In a fight, the totem bar on the right drops "
                                 "a slot's totem, and Call of the Ancestors drops them all at once. ESC to go back.",
                                 (40, 70), font_size=14, color=(185, 185, 195))
@@ -102,8 +104,7 @@ class TotemScreen(BaseScreen):
                 else:
                     bg, border = (28, 28, 36), COLOR_WHITE
 
-                pygame.draw.rect(screen, bg, rect)
-                pygame.draw.rect(screen, border, rect, 2 if is_selected else 1)
+                kit.plate(screen, rect, bg, border, 2 if is_selected else 1)
 
                 name_color = COLOR_WHITE if is_learned else (100, 100, 100)
                 tx = rect.x + 8

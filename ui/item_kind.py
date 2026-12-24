@@ -28,6 +28,8 @@ def item_kind(item):
             return f"{name} (Off Hand)"
         return f"{HANDS.get(hand, '')} {name}".strip()
     armor = getattr(item, "armor_type", None)
+    if armor == "bag":
+        return "Bag"
     if armor and armor not in ("accessory", "weapon"):
         return f"{str(armor).title()} {slot}".strip()
     return slot

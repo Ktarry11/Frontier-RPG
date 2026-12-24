@@ -56,6 +56,7 @@ from ui.renderer import Renderer
 from ui.screens.base_screen import BaseScreen
 from ui.screens.inventory_screen import GEAR_SUBTABS, gear_subtab
 from ui import backdrops as _bd
+from ui import kit
 
 # SORTING (Kyle, 14 Nov 2026: "Lets make sorting tabs for almost everything bro"). A bank tab is 48 fixed
 # cells, so a filter that HID items would slide every cell along and a click would land on the wrong one.
@@ -89,8 +90,10 @@ CELL = 56
 GAP = 5
 # 232, not 190: the tab strip is two rows now and the bank's own "Strongbox 0/48"
 # header sits at BANK_Y-30, which has to clear the second row's bottom edge (194).
-BANK_X, BANK_Y = 40, 232
-PLAYER_X, PLAYER_Y = 760, 232
+BANK_X, BANK_Y = 56, 232
+PLAYER_X, PLAYER_Y = 744, 232
+#: the vault's door and your satchel (Kyle's UI1, 24 Dec 2026)
+VAULT, SATCHEL = pygame.Rect(10, 66, 690, 646), pygame.Rect(706, 66, 566, 646)
 TAB_Y = 120
 # THE TAB STRIP BELONGS TO THE BANK SIDE ONLY. Kyle, 2026-10-31: "bank looks good, but there is
 # overlap with our inventory." Eight tabs (7 strongboxes + the guild bank) on ONE row at 128px
@@ -178,11 +181,11 @@ class BankScreen(BaseScreen):
         # the Collection's free tabs stand to the right of the strip, in the gap before the backpack, so the
         # strip keeps its two rows and the vault's header stays clear
         self.tab_rects += [pygame.Rect(BANK_X + TAB_COLS * (TAB_W + 6), TAB_Y + k * (TAB_H + TAB_ROW_GAP),
-                                       TAB_W + 30, TAB_H) for k in range(MAX_BONUS_TABS)]
-        self.close_rect = pygame.Rect(SCREEN_WIDTH - 150, 20, 120, 40)
+                                       TAB_W - 10, TAB_H) for k in range(MAX_BONUS_TABS)]
+        self.close_rect = pygame.Rect(SCREEN_WIDTH - 60, 10, 46, 48)
         self.deposit_all_rect = pygame.Rect(PLAYER_X, PLAYER_Y - 44, 190, 34)
         # Kyle, 16 Nov 2026: Tusk sells the Craftsman Codex (world/craftsman_codex.py), one more profession slot
-        self.codex_rect = pygame.Rect(PLAYER_X + 200, PLAYER_Y - 44, 300, 34)
+        self.codex_rect = pygame.Rect(PLAYER_X + 198, PLAYER_Y - 44, 286, 34)
         # the filter row sits under the bank grid; render measures each button to its label
         self.filter_y = BANK_Y + rows * (CELL + GAP) + 4
         self.sort_rect = pygame.Rect(BANK_X, self.filter_y, 60, 24)
@@ -334,7 +337,7 @@ class BankScreen(BaseScreen):
     def _icon(self, screen, item, rect):
         if not self.icon_ui_helper or not getattr(item, "icon_id", None):
             return False
-        size = min(rect.width, rect.height) - 6
+        size = min(rect.width, rect.height) - 12
         try:
             surf = self.icon_ui_helper.get_item_icon_surface(
                 {"name": item.name, "icon_id": item.icon_id,
@@ -348,17 +351,16 @@ class BankScreen(BaseScreen):
             pass
         return False
 
-    def _cell(self, screen, rect, item):
-        pygame.draw.rect(screen, (28, 28, 34), rect)
-        pygame.draw.rect(screen, (70, 70, 82), rect, 1)
+    def _cell(self, screen, rect, item, look="steel"):
+        kit.slot(screen, rect, look, item is not None and rect.collidepoint(pygame.mouse.get_pos()))
         if item is None:
             return
         colour = item.get_rarity_color() if hasattr(item, "get_rarity_color") else COLOR_WHITE
-        pygame.draw.rect(screen, colour, rect, 2)
         if not self._icon(screen, item, rect):
             # No art for this item - the first letters of its name beat an empty box.
             self.renderer.draw_text(screen, getattr(item, "name", "?")[:6],
-                                    (rect.x + 4, rect.centery - 8), color=colour, size="small")
+                                    (rect.x + 8, rect.centery - 8), color=colour, size="small")
+        kit.rarity_edge(screen, rect, colour)
         if not self._lit(item):
             shade = pygame.Surface(rect.size, pygame.SRCALPHA)
             shade.fill((10, 10, 14, 175))
@@ -372,22 +374,9 @@ class BankScreen(BaseScreen):
             k = gear_subtab(it)
             counts[k] = counts.get(k, 0) + 1
         counts["all"] = sum(counts.values())
-        font = self.renderer._get_font("small")
-        x = BANK_X
-        self.filter_rects = {}
-        for key, label in GEAR_SUBTABS:
-            n = counts.get(key, 0)
-            on = key == self.filter
-            text = f"{label} {n}" if n else label
-            r = pygame.Rect(x, self.filter_y, font.size(text)[0] + 14, 24)
-            colour = COLOR_GOLD if on else ((170, 170, 180) if n else (85, 85, 92))
-            pygame.draw.rect(screen, (45, 40, 30) if on else (28, 28, 34), r)
-            pygame.draw.rect(screen, colour if on else (70, 70, 80), r, 1)
-            self.renderer.draw_text(screen, text, (r.x + 7, r.y + 4), color=colour, size="small")
-            self.filter_rects[key] = r
-            x = r.right + FILTER_GAP
-        self.sort_rect = pygame.Rect(x + 6, self.filter_y, font.size("Sort")[0] + 24, 24)
-        self.renderer.draw_button(screen, self.sort_rect, "Sort", color=(60, 80, 60))
+        self.filter_rects = kit.subtabs(self.renderer, screen, GEAR_SUBTABS, counts, self.filter, BANK_X, self.filter_y)
+        self.sort_rect = pygame.Rect(max(r.right for r in self.filter_rects.values()) + 8, self.filter_y, 58, 26)
+        self.renderer.draw_button(screen, self.sort_rect, "Sort", color=(60, 100, 60))
 
     def render(self, screen):
         _bd.fill(screen, "menu_house" if self._cellar() is not None else "menu_shop", (16, 16, 20))
@@ -398,26 +387,29 @@ class BankScreen(BaseScreen):
             return
 
         name = getattr(self.banker, "name", None) or "MerchantTusk"
-        self.renderer.draw_text(screen, name, (40, 22), color=COLOR_GOLD, size="large")
+        kit.panel(screen, VAULT, "vault")
+        kit.panel(screen, SATCHEL, "satchel")
+        r = kit.heading(self.renderer, screen, name, (22, 20))
         greet = getattr(self.banker, "greeting", "")
         if greet:
-            self.renderer.draw_text(screen, f'"{greet}"', (40, 62), color=(170, 170, 180),
-                                    size="small")
+            self.renderer.draw_text(screen, self.renderer.truncate(f'"{greet}"', 660), (r.right + 24, 32), color=kit.CREAM_DIM)
         purse = party.get_currency_string() if party and hasattr(party, "get_currency_string") else ""
-        self.renderer.draw_text(screen, f"Party gold: {purse}", (SCREEN_WIDTH - 420, 62),
-                                color=COLOR_GOLD)
+        pic = kit.piece("purse", (24, 27))
+        if pic is not None:
+            screen.blit(pic, (PLAYER_X + 272, PLAYER_Y - 80))
+        self.renderer.draw_text_shadow(screen, purse, (PLAYER_X + 304, PLAYER_Y - 76), self.renderer.bold(16), color=kit.GILT)
 
         # --- tab strip
         real = self._real_bank()
         for i, r in enumerate(self.tab_rects):
             if self._cellar() is not None:
                 if i < real.tabs_owned:
-                    col = (70, 110, 70) if i == self.active_tab else COLOR_DARK_GRAY
+                    col = (70, 90, 130) if i == self.active_tab else COLOR_DARK_GRAY
                     self.renderer.draw_button(screen, r, real.tab_name(i), color=col)
                 continue
             if i == GUILD_RECT:
                 # Always there, never for sale - it is not the bank's to sell.
-                col = (70, 90, 130) if self.active_tab == GUILD_TAB else (40, 50, 72)
+                col = (70, 90, 130) if self.active_tab == GUILD_TAB else COLOR_DARK_GRAY
                 self.renderer.draw_button(screen, r, "Guild Bank", color=col)
                 continue
             if real is None:
@@ -426,11 +418,11 @@ class BankScreen(BaseScreen):
                 k = i - GUILD_RECT - 1
                 if k < getattr(real, "bonus_tabs", 0):
                     idx = real.tabs_owned + k
-                    col = (110, 80, 140) if idx == self.active_tab else (60, 44, 80)
+                    col = (70, 90, 130) if idx == self.active_tab else COLOR_DARK_GRAY
                     self.renderer.draw_button(screen, r, real.tab_name(idx), color=col)
                 continue
             if i < real.tabs_owned:
-                col = (70, 110, 70) if i == self.active_tab else COLOR_DARK_GRAY
+                col = (70, 90, 130) if i == self.active_tab else COLOR_DARK_GRAY
                 self.renderer.draw_button(screen, r, TAB_NAMES[i], color=col)
             elif i == real.tabs_owned:
                 price = real.next_tab_price()
@@ -438,8 +430,7 @@ class BankScreen(BaseScreen):
             else:
                 # Locked tabs beyond the next one are drawn flat and unlabelled on purpose: a row of
                 # padlocks with prices on them is a shop window, and this is a vault.
-                pygame.draw.rect(screen, (26, 26, 30), r)
-                pygame.draw.rect(screen, (46, 46, 52), r, 1)
+                kit.button(screen, r, "btn_off", 90)
 
         # --- the two grids
         shown = self._slots_shown()
@@ -450,7 +441,7 @@ class BankScreen(BaseScreen):
         else:
             used = sum(1 for s in bank.tabs[self.active_tab] if s is not None)
             header, sub = f"{bank.tab_name(self.active_tab)}  {used}/{SLOTS_PER_TAB}", None
-        self.renderer.draw_text(screen, header, (BANK_X, BANK_Y - 30), color=COLOR_GOLD)
+        self.renderer.draw_text_shadow(screen, header, (BANK_X, BANK_Y - 31), self.renderer.bold(16), color=kit.GILT)
         if sub:
             self.renderer.draw_text(screen, sub, (BANK_X + 210, BANK_Y - 27),
                                     color=(140, 160, 200), size="small")
@@ -460,17 +451,16 @@ class BankScreen(BaseScreen):
 
         cap = getattr(player, "inventory_capacity", 16)
         self.renderer.draw_text(screen, f"Backpack  {len(player.inventory)}/{cap}",
-                                (PLAYER_X, PLAYER_Y - 76), color=COLOR_GOLD)
-        self.renderer.draw_button(screen, self.deposit_all_rect, "Deposit everything",
-                                  color=COLOR_DARK_GRAY)
+                                (PLAYER_X, PLAYER_Y - 76), color=kit.CREAM, font_size=16)
+        self.renderer.draw_button(screen, self.deposit_all_rect, "Deposit everything")
         from world import craftsman_codex, profession_manager
         codex = craftsman_codex.price(player)
         if codex is None:
-            self.renderer.draw_button(screen, self.codex_rect, "Craftsman Codex: every trade has room",
-                                      color=(40, 40, 46))
+            self.renderer.draw_button(screen, self.codex_rect, "Codex: every trade has room",
+                                      color=(90, 90, 90))
         else:
             self.renderer.draw_button(screen, self.codex_rect,
-                                      f"Craftsman Codex  {gold_str(codex)}", color=(110, 90, 40))
+                                      f"Craftsman Codex  {gold_str(codex)}", )
             if self.codex_rect.collidepoint(pygame.mouse.get_pos()):
                 self.renderer.draw_text(screen, f"{craftsman_codex.BLURB} You have room for "
                                         f"{profession_manager.max_primary(player)}.",
@@ -479,12 +469,12 @@ class BankScreen(BaseScreen):
         for i, r in enumerate(self.player_rects):
             if i >= cap:
                 break
-            self._cell(screen, r, player.inventory[i] if i < len(player.inventory) else None)
+            self._cell(screen, r, player.inventory[i] if i < len(player.inventory) else None, "leather")
 
-        self.renderer.draw_button(screen, self.close_rect, "Close (Esc)", color=COLOR_DARK_GRAY)
+        if not kit.seal(screen, self.close_rect):
+            self.renderer.draw_button(screen, self.close_rect, "X")
         if self.message:
-            self.renderer.draw_text(screen, self.message, (40, SCREEN_HEIGHT - 40),
-                                    color=COLOR_GREEN)
+            self.renderer.draw_text_shadow(screen, self.message, (PLAYER_X, 640), self.renderer._get_font(None, 14), color=(170, 230, 150))
 
         self._tooltip(screen, bank, player)
 
