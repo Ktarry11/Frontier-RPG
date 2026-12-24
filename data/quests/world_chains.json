@@ -124,7 +124,7 @@
       "turn_in_text": "Dese are ours. Oh, dese are ours, every one, and I thought half of dem burned. Zalazane's carvers took dem out of da shrines when da hex came, and we never knew where dey went. Sold, for guns. Sit down, mon, please. I need to look at each one.",
       "next_quest_id": "wc_kolkar_masks",
       "reward_exp": 1000,
-      "reward_gold": 3625,
+      "reward_gold": 3700,
       "world_chain": "who_paid_the_kolkar"
     },
     {
@@ -151,7 +151,7 @@
       "turn_in_text": "Da other eleven go back to dere shrines tonight, and dere families will come to see dem. Dis one goes farther. Tal'rashi hasn't seen his grandmother's face since he was a boy, and he can't make da crossing himself.",
       "next_quest_id": "wc_kolkar_home",
       "reward_exp": 1000,
-      "reward_gold": 3625,
+      "reward_gold": 3700,
       "world_chain": "who_paid_the_kolkar"
     },
     {
@@ -175,7 +175,7 @@
       "turn_in_text": "Dat's my grandmother's face, mon, dat's her. I watched her paint dat brow when I was small enough to sit in her lap. I been tellin' myself for years I left dem all behind, and now she's come across da water to me instead. Sit wit' me a while, mon. I ain't got words yet, and I don't want to be alone wit' her the first time.",
       "next_quest_id": null,
       "reward_exp": 1500,
-      "reward_gold": 5437,
+      "reward_gold": 5550,
       "world_chain": "who_paid_the_kolkar",
       "grant_items": {
         "on_accept": [
@@ -275,8 +275,8 @@
       "accept_text": "Sit down, please. I need to say this to somebody who isn't a ledger, and you'll do very well.",
       "turn_in_text": "Ovid Thane, the caravan master at Tarren Mill, pays the porters at the top of the road. He'll have spoken to forty-one more than any of us ever did. I've written to him, and I'd like you to carry it. Forgive me, I'm not used to asking for people.",
       "next_quest_id": "wc_porter_letter",
-      "reward_exp": 2500,
-      "reward_gold": 10050,
+      "reward_exp": 2440,
+      "reward_gold": 9900,
       "world_chain": "porter_forty_one"
     },
     {
@@ -299,8 +299,8 @@
       "accept_text": "Up the Descent, out at the Naze, down the road to the Mill. Hand it to Ovid himself, please, not the gate. I've asked him a question I should have asked a year ago.",
       "turn_in_text": "Forty-one, the letter calls him? You mean Davie, Davie Rennie, from Glasgow, a postman before all this, and the only porter who ever asked after my wife. Is that really what they call him down there? Sit down, I've a few things to say about that.",
       "next_quest_id": "wc_porter_davie",
-      "reward_exp": 2500,
-      "reward_gold": 10050,
+      "reward_exp": 2440,
+      "reward_gold": 9900,
       "world_chain": "porter_forty_one",
       "grant_items": {
         "on_accept": [
@@ -405,18 +405,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 5
+            "agility": 10,
+            "intellect": 8
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "hit_rating": 5
+            "crit_chance_physical": 5,
+            "haste": 5
           },
           "armor_value": 141,
           "required_level": 37,
           "sell_price": 4920,
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_boots_04"
         },
         {
@@ -428,16 +429,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 15,
+            "strength": 6
           },
           "secondary_stats": {
-            "defense_rating": 10,
-            "dodge_rating": 7
+            "defense_rating": 12
           },
           "armor_value": 259,
           "required_level": 37,
           "sell_price": 6055,
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_inv_shoulder_03"
         },
         {
@@ -449,8 +450,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 5
+            "spirit": 6,
+            "intellect": 5
           },
           "secondary_stats": {
             "healing_power": 26
@@ -458,7 +459,7 @@
           "armor_value": 54,
           "required_level": 37,
           "sell_price": 6055,
-          "identity": "high_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_helmet_53"
         }
       ]
@@ -647,16 +648,15 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 4
+            "agility": 12
           },
           "secondary_stats": {
-            "attack_power": 15,
             "hit_rating": 5
           },
           "armor_value": 75,
           "required_level": 21,
           "sell_price": 2497,
-          "identity": "physical",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_pants_03"
         },
         {
@@ -794,8 +794,8 @@
           "radius": 8,
           "count": 1,
           "label": "Search the Grimtotem compound for the cords they've hung up",
-          "target_x": 113,
-          "target_y": 38
+          "target_x": 114,
+          "target_y": 39
         }
       ],
       "accept_text": "The compound is east of here, in the High Wilderness. They hang the cords on a pole by the fire, like scalps. Bring every one you can find.",
@@ -869,11 +869,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 5
+            "agility": 7,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 23
           },
           "armor_value": 113,
           "required_level": 48,
@@ -890,16 +890,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 8
           },
           "secondary_stats": {
-            "nature_spell_power": 30,
-            "haste": 9
+            "spell_power": 23,
+            "crit_chance_spell": 5
           },
           "armor_value": 181,
           "required_level": 48,
           "sell_price": 6377,
-          "identity": "storm",
+          "identity": "mail_caster",
           "icon_id": "gear_inv_bracer_11"
         }
       ]
@@ -1202,7 +1202,7 @@
           "count": 1,
           "label": "Search Darrowshire for Petro's camp",
           "target_x": 35,
-          "target_y": 123
+          "target_y": 124
         }
       ],
       "accept_text": "Twenty years nursing in Hamburg, and I never had a patient argue with me about physics at three in the morning. He made me promise not to tell Sergeant Reyes where he was going, and I kept it, which I've been sorry for ever since. Darrowshire's south of the lake road, past the ruined farms.",
@@ -1389,8 +1389,8 @@
       "accept_text": "The sap's still tacky, and it stains your fingers grey. Wrap it in something before it goes in your pack. Bennik works in the Carvers' Quarter of Timbermaw Hold, in Azshara.",
       "turn_in_text": "That's my paw on the base, that's my mark, I burned it in with a nail when I was young enough to think a carver needed a sign. I carved this for my brother Dellik, the winter he went north to the Winterfall. Where did you get it? Tell me slowly.",
       "next_quest_id": "wc_ash_dellik",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_last_face",
       "requires_quests": [
         "az_open_the_deep_gate",
@@ -1420,8 +1420,8 @@
       "accept_text": "Sit on the bench and mind the shavings. I've had a chisel in my hand since I was a cub, and I find I can't pick it up this morning. Ask me what you like about him.",
       "turn_in_text": "If anything in the world can tell me whether my brother's still my brother, it's moonwell water. The night elves in Moonglade say it shows a thing as it truly is. I'd go myself, but the Elders want the yard totem finished, and my hands aren't any use to anybody today.",
       "next_quest_id": "wc_ash_moonwell",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_last_face"
     },
     {
@@ -1444,8 +1444,8 @@
       "accept_text": "Hold it upright, the way you'd carry a sleeping cub. I've tied it with the family cord, so the Keeper will know it's sent with leave. Whatever the water says, I want to hear it from you and not from a letter.",
       "turn_in_text": "A Timbermaw carving with Winterfall sap in the cuts and a family cord round it. Set it on the stone by the water, gently, and don't touch it again until I say. Furbolgs don't often ask the well anything, and when they do it's because they're afraid of the answer.",
       "next_quest_id": "wc_ash_answer",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_last_face",
       "grant_items": {
         "on_accept": [
@@ -1970,15 +1970,15 @@
           "radius": 8,
           "count": 1,
           "label": "Take the thorium haft from the chief's tent",
-          "target_x": 169,
-          "target_y": 30
+          "target_x": 166,
+          "target_y": 34
         }
       ],
       "accept_text": "A dwarf's tent pole, yes, I've watched it through the glass a hundred times, and the ogres' chief scratches his back on it. In my grandfather's country a man who stole a neighbour's horse had to walk it home in front of everybody. I'd settle for the haft.",
       "turn_in_text": "That's the haft, with my father's coal on the foot, and an ogre's been using it to hold up his tent. Somebody is going to pay for that. Leave me to be angry for a minute, and then go and see the Thane, because she kept a list of everything they took off us at the gate.",
       "next_quest_id": "wc_coal_plate",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_coalfather"
     },
     {
@@ -2001,8 +2001,8 @@
       "accept_text": "I've told him the plate was stolen off a free smith at a slaver's gate, and that the Brotherhood remembers the names of the people who buy such things. Goblins listen to that kind of letter. If he wants paying, pay him in work and not in gold, because it'll mean more.",
       "turn_in_text": "A Brotherhood seal, which is never good news for a man in my trade. Yes, I've got the plate, it's in the back, the prettiest bit of Dark Iron rune-work that's ever come through my door. The Thane writes a very persuasive letter, I'll say that for her.",
       "next_quest_id": "wc_coal_debt",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_coalfather",
       "grant_items": {
         "on_accept": [
@@ -2039,8 +2039,8 @@
       "accept_text": "I'm not a monster, I'm a businessman, which I grant you looks similar from some angles. Ten of the squatters ought to teach the rest to rob somebody else's carts. Come back and the plate's yours, wrapped.",
       "turn_in_text": "Two carts came through yesterday without a scratch, and the drivers bought me a drink, which has never happened before. The plate's wrapped in velvet, because I'm not a savage. Take it straight back to the dwarf, and tell the Thane I behaved.",
       "next_quest_id": "wc_coal_home",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_coalfather"
     },
     {
@@ -2063,8 +2063,8 @@
       "accept_text": "The velvet's yours too, no charge, call it goodwill. The Brotherhood buys a lot of steel, and I'd like them to buy it from somebody who isn't on the Thane's list.",
       "turn_in_text": "All three on one anvil, for the first time since the gate. Look at the runes, look how he cut them, every line the same depth. I'm going to fire the forge tonight, and I don't want to be alone when I do it.",
       "next_quest_id": "wc_coal_whole",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_coalfather",
       "grant_items": {
         "on_accept": [
@@ -2262,8 +2262,8 @@
           "radius": 8,
           "count": 1,
           "label": "Read the chalk on the mileposts in Hearthglen Fields",
-          "target_x": 100,
-          "target_y": 33
+          "target_x": 99,
+          "target_y": 31
         },
         {
           "type": "explore",
@@ -2271,15 +2271,15 @@
           "radius": 8,
           "count": 1,
           "label": "Read the chalk on the timber at Northridge",
-          "target_x": 41,
-          "target_y": 59
+          "target_x": 40,
+          "target_y": 60
         }
       ],
       "accept_text": "Low down, on the side away from the road, in blue. If it's there, it's him. If it isn't, then I'm sorry, and at least you'll have killed some sentries.",
       "turn_in_text": "A circle and a seven on the third milepost, a moon with no light in it on the Northridge stack, and two wavy lines on the last beam. That's ironworker signs, that's what we chalked for the crane when the radio was down. He's saying new moon, and the river, and he's saying he's coming out.",
       "next_quest_id": "wc_l7_crew",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "local_seven"
     },
     {
@@ -2305,8 +2305,8 @@
       "accept_text": "Eat, he says, and he won't, so you sit there and make him. I've fed this whole quarter for a year and he's the worst of them.",
       "turn_in_text": "Declan's coming out on the new moon, if I've read the chalk right, by the Thondroril ford. Somebody has to clear that river before he gets to it. I can't go, the Order won't let its Flamekeeper wander off to the Hearthglen side for a friend. Liam at the Pale Watch knows that river better than anybody.",
       "next_quest_id": "wc_l7_river",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "local_seven"
     },
     {
@@ -2335,15 +2335,15 @@
           "radius": 8,
           "count": 1,
           "label": "Walk the Thondroril ford",
-          "target_x": 163,
-          "target_y": 73
+          "target_x": 165,
+          "target_y": 66
         }
       ],
       "accept_text": "The ford's below the hill, where the water goes brown and wide. The snapjaws lie in the shallows looking like rocks, so if a rock has a face, hit it.",
       "turn_in_text": "Banks are clear, and my hawks went down to the water this morning and came back with all their feathers. The new moon's in three nights. Beatriz at the inn has been keeping a lamp in the window for a man she's never met, so you'd better go and tell her.",
       "next_quest_id": "wc_l7_newmoon",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "local_seven"
     },
     {
@@ -2390,8 +2390,8 @@
       "accept_text": "I read it, I'm sorry, Rory asked me to check the spelling. It's mostly swearing and it's mostly spelled right. Steamwheedle Port's on the Tanaris coast, past the Gadgetzan ruins.",
       "turn_in_text": "Rory Callahan wrote me a letter? Rory Callahan can barely write a cheque. Give it here, give it here. Oh, he's crying in it, look, the ink's run in the middle. That big soft Corkman.",
       "next_quest_id": "wc_l7_tony",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "local_seven",
       "grant_items": {
         "on_accept": [
@@ -2427,8 +2427,8 @@
       "accept_text": "Pull up a bollard, they're very comfortable if you don't mind rust. I'm going to talk about Rory for a bit and then I'm going to talk about Marcus, and you're going to let me.",
       "turn_in_text": "Before I hand you anything for Marcus, there's a thing on my pier that needs doing. The Southsea come in under the lighthouse every slack tide and steal my rivets. I need those rivets, and I'm too old to fight pirates in the dark, and frankly too valuable.",
       "next_quest_id": "wc_l7_pier",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "local_seven"
     },
     {
@@ -2451,8 +2451,8 @@
       "accept_text": "They come in quiet and leave loud, so you'll hear them going. I'd rather you heard them coming. The pier's at the far end of the quay, under the light.",
       "turn_in_text": "That was beautiful, I watched the whole thing from the scaffold. The cannoneer that tried to fire my own rivets at you was pure poetry. Here, take something out of the yard stores, and then I'll give you what I've got for Marcus.",
       "next_quest_id": "wc_l7_packet",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "local_seven",
       "unique_item_defs": [
         {
@@ -2506,16 +2506,15 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 13
           },
           "secondary_stats": {
-            "spell_power": 24,
-            "crit_chance_spell": 10
+            "spell_power": 27
           },
           "armor_value": 65,
           "required_level": 56,
           "sell_price": 9580,
-          "identity": "caster_crit",
+          "identity": "caster",
           "icon_id": "gear_inv_belt_18"
         }
       ]
@@ -2829,7 +2828,7 @@
           "count": 1,
           "label": "Find Sully's statue at the First Statues",
           "target_x": 152,
-          "target_y": 107
+          "target_y": 106
         }
       ],
       "accept_text": "Don't stand still out there, and don't let it read you. Dr. Ayer says it looks at you like you're a line in a ledger, and then you are one.",
@@ -3030,8 +3029,8 @@
       "accept_text": "It's cold enough to ache, and you'd swear it got colder when you picked it up. The dead-letter desk is in the Royal Quarter, with the Dark Lady's clerks.",
       "turn_in_text": "Rowena Ash, Brill, and the bruise-coloured wax. Oh, not again. Sit down, please, and don't open it. I've got thirty of these in a box under my desk, and I've stopped opening them, because every one of them is from her husband, and her husband has been in the ground for nine years.",
       "next_quest_id": "wc_rts_desk",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "return_to_sender",
       "requires_quests": [
         "pln_the_weeper",
@@ -3061,8 +3060,8 @@
       "accept_text": "Shut the door, would you, and keep your voice down. The Dark Lady's clerks think I'm overworked. I'd like them to go on thinking it.",
       "turn_in_text": "There's a man in the Undercity who'll tell you what the paper's made of, if you ask her. Darius Okafor, the undertaker from Earth, a living man down here by choice. Take him the box. I'd like it off my floor, and I'd like somebody who isn't me to touch it.",
       "next_quest_id": "wc_rts_paper",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "return_to_sender"
     },
     {
@@ -3088,8 +3087,8 @@
       "accept_text": "Barnaby's sent his box over, has he? Put it on the slab, mind the drain. I'll tell you what I see, and then I'm going to wash my hands for a very long time.",
       "turn_in_text": "I've read one of them, I'm sorry, I couldn't not. It calls her Ro. My wife was the only person who ever called me D, and I'd know in a second if a stranger tried it. Take them to the widow in Brill. She ought to have them, whatever they are, and she ought to hear all of this from somebody who's alive.",
       "next_quest_id": "wc_rts_widow",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "return_to_sender"
     },
     {
@@ -3112,8 +3111,8 @@
       "accept_text": "Don't let her read them all at once, if you can help it. And watch her face at the word Ro. I'd like to know I'm right about that.",
       "turn_in_text": "Elias wrote to me. Elias wrote to me, thirty-one times, and some fool of a clerk kept them in a box. Give them here. Give them here. Oh, that's his hand, those are his sevens, he always crossed them like a Gilnean.",
       "next_quest_id": "wc_rts_ro",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "return_to_sender",
       "grant_items": {
         "on_accept": [
@@ -3491,8 +3490,8 @@
           "radius": 8,
           "count": 1,
           "label": "Stand on the buttes where an eagle would nest",
-          "target_x": 165,
-          "target_y": 145
+          "target_x": 169,
+          "target_y": 142
         },
         {
           "type": "kill",
@@ -3505,8 +3504,8 @@
       "accept_text": "Watch the south. They come up out of the Scar low, along the washes, and they only climb when they're close. By the time you see them, they've seen you.",
       "turn_in_text": "Three of them, in one afternoon, coming to see what you were. Kesh is right, I'm sorry to say. An eagle on those buttes would last a week. But I'll tell you something, as a geologist, that nobody else in Kargath would think of.",
       "next_quest_id": "wc_rel_sky",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_release"
     },
     {
@@ -3532,8 +3531,8 @@
       "accept_text": "Lena wrote to me, which was kind, she says you've got an eagle problem. The whales are calving this week, so talk to me while I count.",
       "turn_in_text": "Go and ask in the Aspen Wilderness, that's what they call it now. I've had two Earthborn from Colorado up here this year, and both of them cried when I said it. If anybody knows where the eagles are, it's whoever hunts that mountain.",
       "next_quest_id": "wc_rel_aspen",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_release"
     },
     {
@@ -3559,8 +3558,8 @@
       "accept_text": "The skiffs go down the World Tree and the zeppelins cross to Kalimdor. The Aspen Wilderness is the mountain north of Freewind Post, and Sani hunts the meadows below the rise.",
       "turn_in_text": "An eagle from the other side of the world, for an eagle who lost his mate. If my grandmother heard this story she'd say the mountain was waiting for it. But nothing's going on that rise until Old Clawback is dead.",
       "next_quest_id": "wc_rel_clawback",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_release"
     },
     {
@@ -3919,8 +3918,8 @@
       "accept_text": "Watch your own boots on the slope, the ground's hot. And if you see a gull with a thimble on his head, don't feed him, it only encourages him.",
       "turn_in_text": "Moll's right boot? I've had a murloc in my jetty for a month trying to sell me a boot. And a gull with a thimble on his head has been sitting on my mooring post all week, laughing at me. I didn't know gulls could laugh. What was in the hole?",
       "next_quest_id": "wc_tm_balloon",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_worst_map"
     },
     {
@@ -3953,8 +3952,8 @@
       "accept_text": "A balloon, she tied it to a balloon, that's the most goblin thing I've ever heard and I've met the Baron. Skiffmaster Jorun Kell at Keelstone will know the Listing Isle. Bring me back a hawk feather, I've got a bet on with Fen.",
       "turn_in_text": "That's the chest off the Listing Isle, it's been hanging there for three years with a goblin balloon on it and nobody would touch it, because the hawks. What's in it, then, buttons? It's a chest full of brass buttons, and a note.",
       "next_quest_id": "wc_tm_note",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_worst_map"
     },
     {
@@ -3977,8 +3976,8 @@
       "accept_text": "The gull got off my skiff at the bottom of the tree and flew south, towards the sea, very fast, like somebody who'd remembered an appointment. I'd hurry, if I were you.",
       "turn_in_text": "Back where you started. Back where you started! Do you know how many treasure hunters have read that note? None, because none of them got this far, and the gull knew the whole time. The odds just moved, and I don't like the way they moved.",
       "next_quest_id": "wc_tm_book",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_worst_map",
       "grant_items": {
         "on_accept": [
@@ -4190,8 +4189,8 @@
       "accept_text": "Shut the door, my tally's on the back of it, twenty-nine strokes. I want to draw thirty-one before I sleep properly again.",
       "turn_in_text": "Go and look at the observatory for me, would you, with fresh eyes. And then take whatever you find to the star-reader at Keelstone, because he watches the sky for a living and he'll know what they were watching.",
       "next_quest_id": "wc_31_walls",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_thirty_first",
       "requires_quests": [
         "ceq_old_goldmane",
@@ -4237,8 +4236,8 @@
       "accept_text": "The lions on the Broad Isle are old and they're bored, which is worse than hungry. Kaisa says take a light, the observatory's dark inside.",
       "turn_in_text": "I've copied their chart, both hands of it, his neat and hers hurried. Take it to Moonglade and ask for whoever keeps the dreams there, because if those two sat by that lake watching a wrong star, someone there will have dreamed about it.",
       "next_quest_id": "wc_31_moonglade",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_thirty_first"
     },
     {
@@ -4611,7 +4610,7 @@
           "radius": 8,
           "count": 1,
           "label": "Pan creek gold on the Braided Flats",
-          "target_x": 106,
+          "target_x": 105,
           "target_y": 97
         }
       ],
@@ -5468,8 +5467,8 @@
       "accept_text": "Tell Durgo to try a cabbage, because I've heard what the harbour office tried. Then bring me word she's safe, or don't, and I'll go on worrying.",
       "turn_in_text": "Stand under it once and you won't do it twice, I always say. With her up there, nobody'll stand under it at all. Get your cabbage ready.",
       "next_quest_id": "wc_gt_quay",
-      "reward_exp": 2500,
-      "reward_gold": 10050,
+      "reward_exp": 2440,
+      "reward_gold": 9900,
       "world_chain": "the_goat"
     },
     {
@@ -5645,16 +5644,16 @@
           "weapon_type": "staff",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 16,
-            "spirit": 13
+            "spirit": 22,
+            "intellect": 22
           },
           "secondary_stats": {
-            "healing_power": 72
+            "healing_power": 59
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 17296,
-          "identity": "high_healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_staff_13",
           "weapon_damage_min": 51,
           "weapon_damage_max": 70,
@@ -6041,16 +6040,15 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 17
           },
           "secondary_stats": {
-            "spell_power": 35,
-            "crit_chance_spell": 13
+            "spell_power": 40
           },
           "armor_value": 97,
           "required_level": 50,
           "sell_price": 20788,
-          "identity": "caster_crit",
+          "identity": "caster",
           "icon_id": "gear_inv_helmet_36",
           "flavor_text": "Brass spectacles and a felt cap with a pencil behind the ear. Innkeepers tell the wearer the truth, and then regret it."
         },
@@ -6063,16 +6061,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 20
+            "stamina": 19,
+            "strength": 8
           },
           "secondary_stats": {
-            "defense_rating": 12,
-            "dodge_rating": 9
+            "defense_rating": 16
           },
           "armor_value": 0,
           "required_level": 50,
           "sell_price": 15591,
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_inv_jewelry_ring_15",
           "flavor_text": "A plain copper ring that once held a ladle to its hook at the Last Water. It smells faintly of lizard, and faintly of goat."
         }
@@ -6161,8 +6159,8 @@
       "accept_text": "Keep that bill flat and dry, it's the only copy the council has. The Cartel keeps its own, and I'd like to know if the two agree.",
       "turn_in_text": "Start with the lighthouse, it's just at the end of the pier. Lamp-Tender Wick will say no, because he says no to everything, but he'll mean maybe.",
       "next_quest_id": "wc_eb_fog",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_eighths_bells",
       "grant_items": {
         "on_accept": [
@@ -6205,8 +6203,8 @@
       "accept_text": "Wick's at the end of the pier, under the lamp, and the cartel won't pay for a guard on his shore. Deal with the wreckers first, and he'll listen to anything.",
       "turn_in_text": "Take it down carefully, it's heavier than it looks, and so am I. Everlook's goblin cook has another of them, Cookie, and he's more stubborn than me. Tell him Wick sent you, and he'll laugh.",
       "next_quest_id": "wc_eb_kitchen",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_eighths_bells"
     },
     {
@@ -6652,8 +6650,8 @@
       "accept_text": "Take the skiff to the Estates, and pull up every one you find, roots and all. Don't let any of them get behind you, and don't let any of them get near a door.",
       "turn_in_text": "Andorhal, you say, an old granary in the dead lands below. If the seed came from there, something there's still sowing it. The Forsaken keep a garrison at the edge of those lands, the Bulwark. Their captain walks the fields to Andorhal.",
       "next_quest_id": "wc_sh_andorhal",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_scarecrow_harvest"
     },
     {
@@ -6672,7 +6670,7 @@
           "radius": 8,
           "count": 1,
           "label": "Look at Andorhal's granary from the edge of town",
-          "target_x": 56,
+          "target_x": 57,
           "target_y": 117
         },
         {
@@ -6688,8 +6686,8 @@
       "accept_text": "Look from the edge, and don't go in, and if you hear whistling, walk away backwards. I'll be at the Bulwark, waiting to hear.",
       "turn_in_text": "Then it's him, and it's time somebody burned that field and everything in it. I can't spare the men, because I haven't got the men. I can spare a torch.",
       "next_quest_id": "wc_sh_harvest",
-      "reward_exp": 4120,
-      "reward_gold": 16200,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
       "world_chain": "the_scarecrow_harvest"
     },
     {
@@ -6885,8 +6883,8 @@
       "accept_text": "Ten gold for an old dog that never hurt anybody, and they'd do it, too. Put a stop to it, and then find Scrip, he's always by the crane.",
       "turn_in_text": "Swabs, for a dog, honest, and you stopped them, and nobody's paying you. I'd carry your crates for nothing, if you had any crates. Go to Menethil, and find the old man on the pier.",
       "next_quest_id": "wc_bo_pier",
-      "reward_exp": 3160,
-      "reward_gold": 12600,
+      "reward_exp": 3100,
+      "reward_gold": 12000,
       "world_chain": "a_dog_called_bosun"
     },
     {
@@ -6912,7 +6910,7 @@
       "accept_text": "Pier's long, mind the loose board halfway. He's the old man at the very end, and he'll be glad of the company.",
       "turn_in_text": "Go on to Steamwheedle, sha, and find him for me, and for Bill and the boy. If he's gone off to die somewhere, I'd like somebody he knows to be there. Celeste knows the barge crews, she'll tell you which one.",
       "next_quest_id": "wc_bo_caravan",
-      "reward_exp": 3190,
+      "reward_exp": 3135,
       "reward_gold": 12300,
       "world_chain": "a_dog_called_bosun"
     },
@@ -7063,16 +7061,16 @@
           "weapon_type": "dagger",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 13,
-            "stamina": 7
+            "agility": 10
           },
           "secondary_stats": {
-            "attack_power": 33
+            "attack_power": 28,
+            "crit_chance_physical": 10
           },
           "armor_value": 0,
           "required_level": 44,
           "sell_price": 19277,
-          "identity": "agility",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_weapon_shortblade_15",
           "weapon_damage_min": 110,
           "weapon_damage_max": 149,
@@ -7105,7 +7103,7 @@
       "accept_text": "Sit on one of the chairs, if you like, but not that one, that one's Elena's. I'll tell you about them while I tune.",
       "turn_in_text": "A man in Ratchet who plays the viola, very late, on a Sunday. It can only be Toni. I've written to him, if you'll carry it, because the post from here goes through Undercity and it takes a month.",
       "next_quest_id": "wc_ec_letter",
-      "reward_exp": 1800,
+      "reward_exp": 1720,
       "reward_gold": 7200,
       "world_chain": "the_empty_chair"
     },
@@ -7138,8 +7136,8 @@
       "accept_text": "Don't let him make you late, he'll try, he can't help it. Give it to him and wait while he reads it, because he'll want to talk.",
       "turn_in_text": "Go to Astranaar for me, please, I'll only be late and miss her. Tell her it's Toni, and that I'm sorry I missed the coach. She'll know what that means.",
       "next_quest_id": "wc_ec_moonwell",
-      "reward_exp": 1900,
-      "reward_gold": 7500,
+      "reward_exp": 1720,
+      "reward_gold": 6100,
       "world_chain": "the_empty_chair",
       "grant_items": {
         "on_accept": [
@@ -7181,8 +7179,8 @@
       "accept_text": "Go now, she plays every night, and the satyrs come every night. I'll be at Pastor Lindo's service on Sunday, on time, I swear it, waiting for news.",
       "turn_in_text": "Toni, sorry he missed the coach, and Andrei with his four chairs. I knew they'd be alive, they're the kind who are. Elena's violin needs mending before it can play anything properly, and I know who should mend it.",
       "next_quest_id": "wc_ec_violin",
-      "reward_exp": 1960,
-      "reward_gold": 8100,
+      "reward_exp": 1880,
+      "reward_gold": 7800,
       "world_chain": "the_empty_chair"
     },
     {
@@ -7221,8 +7219,8 @@
       "accept_text": "Wrap it in my shawl, it gets cold at night by the lake. Don't let anybody glue it, whatever they say, he'll know what to do.",
       "turn_in_text": "I'll write to the old man in Brill, the cellist, and tell him it's mended, because I want him to know who did it. I made forty violins, and I remember every one. I'll remember this one too.",
       "next_quest_id": "wc_ec_fiddler",
-      "reward_exp": 2000,
-      "reward_gold": 8100,
+      "reward_exp": 1960,
+      "reward_gold": 7800,
       "world_chain": "the_empty_chair",
       "grant_items": {
         "on_accept": [
@@ -7339,16 +7337,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
+            "agility": 7,
             "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "hit_rating": 5
+            "attack_power": 17
           },
           "armor_value": 44,
           "required_level": 30,
           "sell_price": 5410,
-          "identity": "physical",
+          "identity": "agility",
           "icon_id": "gear_inv_misc_cape_13",
           "flavor_text": "A long black concert coat from the Cluj Quartet's tour wardrobe, worn every Sunday at dusk. Its pockets hold rosin and a folded set list."
         },
@@ -7361,8 +7359,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 4
+            "spirit": 5,
+            "intellect": 4
           },
           "secondary_stats": {
             "healing_power": 20
@@ -7370,7 +7368,7 @@
           "armor_value": 0,
           "required_level": 30,
           "sell_price": 5901,
-          "identity": "high_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_jewelry_ring_27",
           "flavor_text": "A thin silver ring found in the lining of Elena's violin case. Held near a string, it hums an A that's exactly in tune."
         }
@@ -7627,16 +7625,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 22
+            "stamina": 21,
+            "strength": 9
           },
           "secondary_stats": {
-            "defense_rating": 14,
-            "dodge_rating": 10
+            "defense_rating": 18
           },
           "armor_value": 381,
           "required_level": 50,
           "sell_price": 16890,
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_inv_boots_plate_06",
           "flavor_text": "Heavy plate boots from the survey's stores, each with a little clock face set in the heel. The hands go backwards until the wearer's needed."
         },
@@ -7649,16 +7647,15 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 13
           },
           "secondary_stats": {
-            "spell_power": 25,
-            "crit_chance_spell": 10
+            "spell_power": 28
           },
           "armor_value": 0,
           "required_level": 50,
           "sell_price": 15591,
-          "identity": "caster_crit",
+          "identity": "caster",
           "icon_id": "gear_inv_jewelry_ring_29",
           "flavor_text": "A silver ring with twelve tiny notches round the band, made by a watchmaker in La Chaux-de-Fonds for a granddaughter going away to Zurich."
         }
@@ -7766,8 +7763,8 @@
       "accept_text": "Pip asked me to say he'll be watching for a boat coming back, and I told him it might be a while. Mind the kite on the crossing, the sea wind's rough.",
       "turn_in_text": "There, done, orcish and trade tongue both, and I've drawn a boar at the bottom so she knows what we eat. It's full, all of it. It has to go up now.",
       "next_quest_id": "wc_kt_gardens",
-      "reward_exp": 1560,
-      "reward_gold": 5400,
+      "reward_exp": 1570,
+      "reward_gold": 5600,
       "world_chain": "the_kite",
       "grant_items": {
         "on_accept": [
@@ -7849,7 +7846,7 @@
       "accept_text": "She'll cry, I warn you, and so will half the meadow, and so might I. Give it to her yourself, you've carried it the whole way.",
       "turn_in_text": "Elder Tomas says you're to have something from the house, because I haven't got anything, and he says the Matriarch agreed. I've tied a ribbon on each one. They're blue, because that's the colour of my kite.",
       "next_quest_id": null,
-      "reward_exp": 2700,
+      "reward_exp": 2580,
       "reward_gold": 10800,
       "world_chain": "the_kite",
       "grant_items": {
@@ -7893,8 +7890,8 @@
           "weapon_type": "mace_1h",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 4
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
             "healing_power": 23
@@ -7902,7 +7899,7 @@
           "armor_value": 0,
           "required_level": 24,
           "sell_price": 6215,
-          "identity": "high_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_mace_05",
           "weapon_damage_min": 69,
           "weapon_damage_max": 94,
@@ -8030,8 +8027,8 @@
       "accept_text": "Don't let her near the boat's rigging, she'll eat it. Take her over to Ratchet and show the goblin what his fish looked like.",
       "turn_in_text": "Snap, she's called Snap now, and she's never going to let go of my boot. Take her home. Beastcaller Nira at Camp Taurajo knows the raptor grounds, and she'll know whether they'll have her back.",
       "next_quest_id": "wc_re_nira",
-      "reward_exp": 2500,
-      "reward_gold": 10050,
+      "reward_exp": 2440,
+      "reward_gold": 9900,
       "world_chain": "snap",
       "grant_items": {
         "on_accept": [
@@ -8173,16 +8170,15 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 5
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 19,
-            "crit_chance_spell": 7
+            "spell_power": 21
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 8302,
-          "identity": "caster_crit",
+          "identity": "caster",
           "icon_id": "gear_inv_jewelry_ring_31",
           "flavor_text": "A ring of gold and rust-red eggshell set in silver by a Taurajo jeweller, from the egg that hatched on the Gurubashi flats."
         }
@@ -8211,8 +8207,8 @@
       "accept_text": "Come into the hut, mind the relic, it's on the mantel. Don't touch the label, she'll know, she always knows.",
       "turn_in_text": "Wrap it in the League's flag, it's earned it. Take it to her, and listen to her, and then come back and tell me she's wrong.",
       "next_quest_id": "wc_dg_okafor",
-      "reward_exp": 3160,
-      "reward_gold": 12600,
+      "reward_exp": 3100,
+      "reward_gold": 12000,
       "world_chain": "the_tooth"
     },
     {
@@ -8244,8 +8240,8 @@
       "accept_text": "Carry it carefully, it's the most important carving in Azeroth, and I'll be here when you come back with my ale.",
       "turn_in_text": "The rest of the jaw's gone from my dig, you know, three more teeth and a piece of the maxilla, stolen in the night. Troggs, Priya says, and she's been tracking them. She'll tell you where they went.",
       "next_quest_id": "wc_dg_troggs",
-      "reward_exp": 3160,
-      "reward_gold": 12600,
+      "reward_exp": 3100,
+      "reward_gold": 12000,
       "world_chain": "the_tooth",
       "grant_items": {
         "on_accept": [
@@ -8291,7 +8287,7 @@
       "accept_text": "Hurley's going to hate this part, so don't tell him till it's done. The troggs are in his lowest gallery, and they bite.",
       "turn_in_text": "Three teeth and the maxilla, and they all go back to Adaeze, every piece. The tooth comes with us to the Catalogue Ground. If I'm right, the constructs will know it.",
       "next_quest_id": "wc_dg_catalogue",
-      "reward_exp": 3190,
+      "reward_exp": 3135,
       "reward_gold": 12300,
       "world_chain": "the_tooth"
     },
@@ -8407,16 +8403,16 @@
           "weapon_type": "mace_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 30
+            "strength": 30,
+            "stamina": 18
           },
           "secondary_stats": {
-            "attack_power": 81,
-            "haste": 25
+            "attack_power": 73
           },
           "armor_value": 0,
           "required_level": 44,
           "sell_price": 25364,
-          "identity": "strength_haste",
+          "identity": "strength",
           "icon_id": "gear_inv_hammer_03",
           "weapon_damage_min": 149,
           "weapon_damage_max": 202,
@@ -8433,16 +8429,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 12
+            "agility": 15,
+            "stamina": 8
           },
           "secondary_stats": {
-            "attack_power": 32,
-            "crit_chance_physical": 12
+            "attack_power": 39
           },
           "armor_value": 203,
           "required_level": 44,
           "sell_price": 20291,
-          "identity": "rogue_crit",
+          "identity": "agility",
           "icon_id": "gear_inv_chest_leather_09",
           "flavor_text": "A palaeontologist's canvas-and-leather field jacket with nineteen pockets, every one holding a brush, a label or a bone."
         },
@@ -8455,16 +8451,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 9,
-            "intellect": 9
+            "spirit": 7,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 28
           },
           "armor_value": 0,
           "required_level": 44,
           "sell_price": 12175,
-          "identity": "spirit_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_jewelry_ring_33",
           "flavor_text": "A stone ring from the troggs' filing stone, cut with a long number in the oldest runes in the world. Somebody, somewhere, knows exactly where it belongs."
         }
@@ -8587,8 +8583,8 @@
       "accept_text": "Midnight, the Decrepit Ferry landing, and wear my coat so he knows it's my fare. Don't get on the boat, whatever they say to you, don't put a foot on the deck.",
       "turn_in_text": "Bill will want to know, though he won't ask, so somebody had better tell him. Here, sit, have a cup, you were out there at midnight. Nobody goes down to that landing and comes back on their own feet.",
       "next_quest_id": "wc_fy_late",
-      "reward_exp": 1560,
-      "reward_gold": 5400,
+      "reward_exp": 1570,
+      "reward_gold": 5600,
       "world_chain": "the_last_crossing",
       "grant_items": {
         "on_accept": [
@@ -8838,8 +8834,8 @@
       "accept_text": "I'll keep the watch listening while you're in the barrow. Get the horn, and don't break it any more than it's broken, and take it across the sea.",
       "turn_in_text": "There, bound with sinew and carved round with hands, and it'll sound once more, truly, and then it'll rest with them. Take it back to your piper. Tell her the tauren kept the other half for her.",
       "next_quest_id": "wc_rw_relief",
-      "reward_exp": 3692,
-      "reward_gold": 14820,
+      "reward_exp": 3010,
+      "reward_gold": 11700,
       "world_chain": "relief_of_the_watch",
       "grant_items": {
         "on_accept": [
@@ -8887,8 +8883,8 @@
       "accept_text": "Carry it carefully, it'll sound once, and only once, truly. Sound it at dusk, when the watch forms, and give them the answer loud.",
       "turn_in_text": "The elves sent these up from the Bastion, and the tauren sent one too, and I've added a bit of my own tartan, because I'm sentimental. You stood for a king tonight, three thousand years late. They waited for you.",
       "next_quest_id": null,
-      "reward_exp": 4740,
-      "reward_gold": 18900,
+      "reward_exp": 4650,
+      "reward_gold": 18000,
       "world_chain": "relief_of_the_watch",
       "grant_items": {
         "on_accept": [
@@ -8910,16 +8906,16 @@
           "weapon_type": "sword_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12
+            "strength": 12,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 32,
-            "haste": 10
+            "attack_power": 30
           },
           "armor_value": 0,
           "required_level": 40,
           "sell_price": 16057,
-          "identity": "strength_haste",
+          "identity": "strength",
           "icon_id": "gear_inv_weapon_shortblade_23",
           "weapon_damage_min": 102,
           "weapon_damage_max": 138,
@@ -8958,18 +8954,1285 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 5
+            "intellect": 11
           },
           "secondary_stats": {
-            "spell_power": 21,
-            "spell_hit_rating": 8
+            "spell_power": 23
           },
           "armor_value": 0,
           "required_level": 40,
           "sell_price": 10142,
-          "identity": "precise_caster",
+          "identity": "caster",
           "icon_id": "gear_inv_jewelry_amulet_04",
           "flavor_text": "A tauren carving of linked hands in pale horn on a cord, cut from the binding of the watch-horn. Every promise made near it gets kept."
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_lc_three_years",
+      "title": "Hotah Can't Put It Down",
+      "giver_npc_id": "tj_tf_drummer",
+      "turn_in_npc_id": "tj_tf_drummer",
+      "zone": "camp_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Drummer Hotah has played every evening since Camp Taurajo was raised. He's played with a fever and with a broken thumb, and on the night his daughter was married he left the feast to do it. The children think it's for the dead, because that's what he tells them. This evening his hands are bleeding and he's asked you to sit down. There's a second reason that he plays, and he wants to tell somebody who's able to walk a very long way.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_call",
+            "that_night",
+            "why_you"
+          ],
+          "label": "Ask Hotah why he can't stop"
+        }
+      ],
+      "accept_text": "Sit on the other side of the drum, please, so I can see you while I play. I can talk and keep time. I've had the practice.",
+      "turn_in_text": "So that's what it is. I've told the children it's for the dead because it's easier, and it's not even a lie. Will you walk it for me? Go where the call went, and find out where it stopped.",
+      "next_quest_id": "wc_lc_stick",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_stick",
+      "title": "The Bearer's Horn",
+      "giver_npc_id": "tj_tf_drummer",
+      "turn_in_npc_id": "fwp_tf_spirit_drummer",
+      "zone": "camp_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Nobody on the road will talk to you about the call unless you're carrying the call-stick. It's a piece of kodo horn, and each drummer cuts a notch in it. The stick left Thunder Bluff on the last wagon out, and the wagon went over on the plain in the west of Mulgore. Hotah's known where that wagon lies for three years, and he hasn't been able to leave the drum to fetch it. Bring it out of there, and take it straight to Enapay at Freewind Post. He's the next one along.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_lc_beam",
+          "count": 1,
+          "label": "Get the call-stick out of the overturned caravan in Western Mulgore"
+        }
+      ],
+      "accept_text": "It's under the seat of the drum wagon, in a horn case. Tokala's apprentice was driving. I don't expect you'll find her, but if you do, she was called Sinopa and she was very quick.",
+      "turn_in_text": "I know that stick. I've got a drawing of it. Hold it still and let me look, because I never thought I'd be the one to cut it. Hotah's still playing, then? I hear him when the wind's in the north, and I answer, so he'll know.",
+      "next_quest_id": "wc_lc_freewind",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_freewind",
+      "title": "The First Notch",
+      "giver_npc_id": "fwp_tf_spirit_drummer",
+      "turn_in_npc_id": "mj_tf_drummer",
+      "zone": "freewind_post",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Enapay has cut Freewind's notch, and his was easy to hear about. The call came over the canyon at midnight, he played his turn into the wind, and he felt the drum at Camp Mojache pick it up through the soles of his feet. That's how they do it, he says, because the mesa's hollow. He's never met Achak. They've been neighbours on the road for nine years and they only know each other's hands. He'd like you to say hello, as well as asking about the call.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_lc_stick",
+          "count": 1,
+          "label": "Take the call-stick to Drummer Achak at Camp Mojache"
+        }
+      ],
+      "accept_text": "Tell Achak that he rushes the end of his second phrase. Then tell him I've come to like it, and I'd miss it if he fixed it.",
+      "turn_in_text": "He says I rush it? I've been leaving him room, because he's always late! Nine years I've been waiting on that man. Give me the stick. Oh, that's old. That's a good deal older than either of us.",
+      "next_quest_id": "wc_lc_mojache",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_lc_stick",
+            "name": "The Call-Stick",
+            "description": "A forearm's length of old kodo horn, smooth in the middle from hands. The bearer of the Long Call carries it, and every drummer on the road cuts one notch in it, so nobody can say they weren't asked.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_lc_mojache",
+      "title": "A Hole in the Drum",
+      "giver_npc_id": "mj_tf_drummer",
+      "turn_in_npc_id": "tf_rfg_huln",
+      "zone": "camp_mojache",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Mojache heard the call, and Achak played it on, and he's sure that somebody south of him took it up. He only heard the first half of the turn, and then there was a noise like a tree coming down. The next drummer was in Un'Goro Crater, in a cave with eight other people and one spear. His name was Huln Palehorn, and nobody's had a word from him since. Gordunni ogres have the high road out of Feralas, and you'll need them out of your way first.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gordunni Warlord",
+          "count": 8,
+          "zone": "high_wilderness",
+          "label": "Clear Gordunni warlords off the high road"
+        }
+      ],
+      "accept_text": "I've cut my notch. It isn't very straight, because my hand was shaking, and you can tell Enapay that as well. Go and see if Huln's alive. He owes me a drumstick.",
+      "turn_in_text": "Achak's still breathing? Well, I never. Mind your feet, the Refuge has got very smart and I haven't. I had the turn half played when a devilsaur put its foot through my drum. It looked as surprised as I was.",
+      "next_quest_id": "wc_lc_huln",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_huln",
+      "title": "Louder Than What It Came Off",
+      "giver_npc_id": "tf_rfg_huln",
+      "turn_in_npc_id": "tf_rfg_huln",
+      "zone": "marshals_refuge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Old Huln Palehorn never finished his turn of the call, and it's bothered him for three years. He did the next best thing. He ran up onto the rim of the crater with a cook pot and a ladle and beat the rest of it out on that, and he thinks that Silithus heard him, but he wouldn't swear to it. He won't cut the stick until he's played his turn properly. For that he wants a new skin on his drum, and he knows exactly whose.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ridge Devilsaur",
+          "count": 5,
+          "zone": "fire_plume_ridge",
+          "label": "Take belly-hide from the devilsaurs of Fire Plume Ridge"
+        }
+      ],
+      "accept_text": "The belly, not the back. The back's all scars. You'll want to be quick about it, since the other devilsaurs do notice.",
+      "turn_in_text": "Oh, that's lovely, that is. That's a beautiful bit of leather. Give me an hour with it and some pegs. I'll play them my whole turn, start to finish, and anything out there that doesn't like it can come and put its other foot through.",
+      "next_quest_id": "wc_lc_hold",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_hold",
+      "title": "One Beat Short",
+      "giver_npc_id": "tf_rfg_huln",
+      "turn_in_npc_id": "chd_transcriber",
+      "zone": "marshals_refuge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Huln's played his turn, all of it, and every dinosaur in the basin has gone quiet to listen. He's cut a very deep notch. The next drum is at Cenarion Hold in Silithus, where Elder Hanu Stillhorn has the watch. Huln has cut you a spare piece of the hide for him, because the salt wind's hard on a drum. When you ask for Hanu, though, the Hold will likely send you to Ngaio Tamihana first. She's the one who listens to the hive, and she's heard something odd coming out of it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_lc_hide",
+          "count": 1,
+          "label": "Bring the hide to Cenarion Hold and ask Ngaio Tamihana what she's heard"
+        }
+      ],
+      "accept_text": "Give Hanu my best. He'll pretend that he doesn't remember me, and that's how you'll know he does.",
+      "turn_in_text": "You've come about drums? Then sit down, because I've got a page here I can't make head or tail of. The hive's stopped talking, on the south face. It's been knocking instead, the same bit over and over, and it's one beat short every time.",
+      "next_quest_id": "wc_lc_wall",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_lc_hide",
+            "name": "A Roll of Devilsaur Belly-Hide",
+            "description": "It's as thick as a saddle and it's still warm. Huln says it's the only leather in the world that's louder than the thing it came off.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_lc_wall",
+      "title": "They've Been Practising",
+      "giver_npc_id": "chd_transcriber",
+      "turn_in_npc_id": "chd_transcriber",
+      "zone": "cenarion_hold",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Three years ago, Elder Hanu Stillhorn played his turn of the Long Call off the wall of the Hold, on a still night, over a desert that everybody thought was empty. Something out there was listening. It had never heard anybody say anything on purpose before. Ngaio Tamihana thinks that it's the first thing the hive ever tried to learn, before it had words, and it's been stuck on the last beat ever since. She'd like you to go down to the Practice Wall and hear it for yourself. They won't thank you for the visit.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_lc_wall",
+          "count": 1,
+          "label": "Listen to the Practice Wall, and get out again"
+        }
+      ],
+      "accept_text": "I taught English to new arrivals for twenty years. You'd be amazed what people will hang on to, just because it was the first thing anybody said to them.",
+      "turn_in_text": "They got it? Truly, the whole thing? I need to sit down. Hanu's cut your stick, and he went out on the wall straight after and he hasn't said a word. I think he's working out what it means that they answered him.",
+      "next_quest_id": "wc_lc_glade",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_glade",
+      "title": "Down Through the Water",
+      "giver_npc_id": "chd_transcriber",
+      "turn_in_npc_id": "mgl_tf_camp_drummer",
+      "zone": "cenarion_hold",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "No drum's loud enough to reach Moonglade from Silithus. The druids' way of doing it was to set the drum down beside the Hold's moonwell and let the water take it. Whatever's played at one well can be felt at the others, if there's somebody standing in the right place with bare hooves. Drummer Ahote stands in the right place every night. Ngaio has written the turn down for you, in case he asks, though she says that he won't need it. Find him in the tauren camp in Moonglade.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "moonglade",
+          "radius": 8,
+          "label": "Stand at the Great Moonwell and listen",
+          "target_x": 172,
+          "target_y": 74
+        }
+      ],
+      "accept_text": "Six stops, and it hadn't been dropped yet. Is it all right if I say I'm enjoying this? I transcribe a hive for a living. I don't get many good ones.",
+      "turn_in_text": "You felt it in your feet. Everybody does, and then they look down to see who's there. Yes, it came up through the well that night, and I played it. The night elves were furious, until they saw Hamuul's face, and then they went and lit the lanterns.",
+      "next_quest_id": "wc_lc_hold_bears",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_hold_bears",
+      "title": "It Takes All Afternoon",
+      "giver_npc_id": "mgl_tf_camp_drummer",
+      "turn_in_npc_id": "th_tf_basin_drummer",
+      "zone": "moonglade",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Ahote passed the call to the furbolgs through the tunnel, and he heard Oakthump take it up on the big drums in the Basin. After that it was the bears' to send over the sea. Nobody in Moonglade has ever asked them how they did it. Ahote thinks it's magic. The Winterfall and the ice giants hold the high glacier above the Hold, and the giants stamp, and Oakthump says it spoils everything he plays. Quieten the glacier down, and then ask him where the call went.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "High Glacier Giant",
+          "count": 5,
+          "zone": "winterspring_north",
+          "label": "Quieten the giants on the High Glacier"
+        },
+        {
+          "type": "kill",
+          "target": "Glacier Revenant",
+          "count": 4,
+          "zone": "winterspring_north",
+          "label": "Put down the revenants round them"
+        }
+      ],
+      "accept_text": "There's my notch, next to Hanu's. We trained together, and he cut his bigger than mine, so I've had to go a little deeper. Please don't tell Remulos I used the good knife.",
+      "turn_in_text": "It's quiet up there! I can hear my own drum. You want to know how the bears sent it over the sea? We gave it to a goblin. He had a zeppelin with a very loud engine, and we told him to run it slow, slow, quick, all the way to the jungle.",
+      "next_quest_id": "wc_lc_gromgol",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_gromgol",
+      "title": "The Goblin Kept Good Time",
+      "giver_npc_id": "th_tf_basin_drummer",
+      "turn_in_npc_id": "gg_tf_long_shaman",
+      "zone": "timbermaw_hold",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The zeppelin came in over Grom'gol with its engine thumping out the call, and it hit the tower, and the pilot kept the beat right through the crash. Oakthump's very proud of him. The one who took it up on the other side was Witch Doctor Kwazi, who was in the longhouse asking the spirits for some quiet at the time. Oakthump never got to thank him. He's got a jar of honey that he's been keeping for whoever came to ask, and he'd like it to get there with the lid on.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_lc_jar",
+          "count": 1,
+          "label": "Take the honey to Witch Doctor Kwazi at Grom'gol"
+        }
+      ],
+      "accept_text": "Two paws under the jar, please. My grandmother's bees made that, and she'll ask me if you were careful.",
+      "turn_in_text": "Honey, from de bears? Dat's a good people. Yah, I remember dat night, mon. De sky fall on de tower and it was fallin' in rhythm. So I pick up de drum. What else you gonna do?",
+      "next_quest_id": "wc_lc_thumper",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_lc_jar",
+            "name": "Oakthump's Honey",
+            "description": "A clay jar with a bear's paw pressed into the lid. The label says it's for the ape people's healer, with the compliments of the Basin, and somebody has already had one finger in it.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_lc_thumper",
+      "title": "The Ape Who Learned It Wrong",
+      "giver_npc_id": "gg_tf_long_shaman",
+      "turn_in_npc_id": "pw_tf_earth_fiddler",
+      "zone": "gromgol",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Kwazi played the call the troll way, about twice as fast as anybody else. The divers' boat out in the bay heard him and carried it to sea. So did somebody else. There's a silverback at Veilfall Basin as old as the camp, and ever since that night he's beaten the turn on his chest at sundown, and got it wrong. The other apes have gone mad with it. They come down on the camp every time that he starts. Deal with him, and then take the boat to Pearlwatch and ask for the fiddler.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Old Thumper",
+          "count": 1,
+          "zone": "central_stranglethorn",
+          "label": "Stop Old Thumper at Veilfall Basin"
+        }
+      ],
+      "accept_text": "I cut de stick wit' de little knife, look, it's a very small notch but it got style. Now go see 'bout de ape. He got no style at all.",
+      "turn_in_text": "You're the one carrying the stick? Would you look at that. I've been playing your tune for three years and nobody ever told me what it was.",
+      "next_quest_id": "wc_lc_reel",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_reel",
+      "title": "The Drummer's Reel",
+      "giver_npc_id": "pw_tf_earth_fiddler",
+      "turn_in_npc_id": "pw_tf_earth_fiddler",
+      "zone": "pearlwatch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Seamus Rourke was playing the last set on the Leeward Star when the diving boat came alongside with a troll in the bow, beating a drum as if the sea were on fire. Seamus did what any musician would. He joined in. By morning the ship had taken it down the whole west coast of the Eastern Kingdoms, with forty passengers stamping. It's been the last tune of the night in the Driftwood ever since. He's gone a bit pale. He'd like to know what he's been playing at weddings.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "what_it_is",
+            "who_heard",
+            "his_notch"
+          ],
+          "label": "Tell Seamus what the tune is, and hear where it went"
+        }
+      ],
+      "accept_text": "Go easy on me, I've a wedding on Saturday and they've asked for it by name. It's called the Drummer's Reel. That's what I've been calling it, so I wasn't far off, was I?",
+      "turn_in_text": "It's a good wren, that. I'll keep playing it, if it's all the same to them, only now I'll tell people what it's for before I start. The orc was in Arathi. Hammerfall, I'd say.",
+      "next_quest_id": "wc_lc_krug",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call",
+      "unique_item_defs": [
+        {
+          "name": "Drummer's Mantle",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 34,
+            "crit_chance_spell": 14
+          },
+          "armor_value": 93,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Drummer's Boots",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 26,
+            "hit_rating": 10
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "assassin",
+          "icon_id": "gear_inv_boots_plate_06"
+        },
+        {
+          "name": "Drummer's Vambraces",
+          "slot": "wrist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 10019,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_bracer_03"
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_lc_krug",
+      "title": "Three for Drill, Five for Battle",
+      "giver_npc_id": "hmf_tf_muster_drummer",
+      "turn_in_npc_id": "kg_tf_troll_drummer",
+      "zone": "hammerfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Drummer Krug only knows two rhythms. It's three beats for drill and five for battle, and he's never been asked for another. He was on the cliff that night because he couldn't sleep, and a ship went by playing something that was neither. He played it back until it was out of hearing. In the morning the whole garrison was standing in the yard in full kit, and nobody could tell the sergeant who'd called them out or what for. He's been in trouble about it ever since.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Barrow Shade",
+          "count": 8,
+          "zone": "arathi_east",
+          "label": "Clear the barrow shades off the cliff road for Krug's patrol"
+        }
+      ],
+      "accept_text": "Then it was real! Would you put that in writing, for Sergeant Blackstone? I cut the stick with my own axe. It went a bit deep. I ran it to the Kargath rider myself, all the way, tapping it on my leg so I wouldn't lose it.",
+      "turn_in_text": "Dat orc run up to da rider wit' his hand slappin' his leg, and da rider come here slappin' da saddle, and I say, what is wrong wit' everybody? Den I hear it. I beat it off dis ledge till da sun come up. Da steppe got it from me.",
+      "next_quest_id": "wc_lc_lights_hope",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_lights_hope",
+      "title": "The Last Drum on the Road",
+      "giver_npc_id": "kg_tf_troll_drummer",
+      "turn_in_npc_id": "lhc_tf_az_cg_wife",
+      "zone": "kargath",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Zan'jo's notch is the twelfth, and he knows whose the last one ought to be. The road ended at Light's Hope, with a tauren in the Argent Dawn by the name of Wohali Longstride. He was the one who had to write down every answer and carry it home to Thunder Bluff. The riders from the steppe took it to him, Zan'jo is certain of that much. So the call got the whole way round in three nights, and nobody dropped it. It's the answer that's missing. Ask at the well, where his horse used to drink.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Tyr's Hand Crusader",
+          "count": 8,
+          "zone": "eastern_plaguelands_east",
+          "label": "Fight through the Crusade on the Light's Hope road"
+        }
+      ],
+      "accept_text": "Everybody been waitin' three years for one fella, mon, and nobody knew who to be angry wit'. You go easy when you find him. I don't t'ink he be late on purpose.",
+      "turn_in_text": "Yes, I knew Wohali. He watered his horse here every morning, and he bowed to me as if I were a duchess. You'd better come and sit on the wall. I'm the one who found him.",
+      "next_quest_id": "wc_lc_cairn",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_cairn",
+      "title": "Two Days Down the Road",
+      "giver_npc_id": "lhc_tf_az_cg_wife",
+      "turn_in_npc_id": "tj_tf_drummer",
+      "zone": "lights_hope_chapel",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Moll Tolliver says that Wohali rode out four days after the call came in. He had the fever already, and the nurses told him that he'd be dead in a week, and he said that it was only nine days to Mulgore if you didn't stop. The outriders found him by Blackwood Lake, sitting against a rock with his hood over his eyes. They built him a cairn with his drum hoop on it. Nobody found the horse. It was carrying a saddlebag, and Moll's husband swears he's seen it on the lake road, after dark.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_lc_grave",
+          "count": 1,
+          "label": "Go to the drummer's cairn at Blackwood Lake and find what he was carrying"
+        }
+      ],
+      "accept_text": "I never knew what was in the bag. He only said that it was the best news he'd ever been trusted with, and he laughed, and then he had to hold on to the saddle for a while.",
+      "turn_in_text": "That's thirteen lines, so that's all of us. Look, this is Freewind, and that's Achak rushing it. This one's a reel! They all answered. Every one of them answered her that same week, and it's been lying by a lake. Do you know what it says? It's the same in every hand. It says we hear you, and we're still here.",
+      "next_quest_id": "wc_lc_answer",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_call"
+    },
+    {
+      "quest_id": "wc_lc_answer",
+      "title": "Somebody Has to Tell Her",
+      "giver_npc_id": "tj_tf_drummer",
+      "turn_in_npc_id": "tj_tf_drummer",
+      "zone": "camp_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Hotah has read the answer through four times. Then he put his ear to the ground, the way that he does each evening, and he went very still. There's a drum under all the others. He's always thought that it was his own heart. Scouts from Bloodhoof have seen her, up on the rim of the Long Drum at the foot of the bluffs, and they took her for one more of the dead. She's still asking. He's packed his drum, and tonight somebody else can play for the camp.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_lc_drum",
+          "count": 1,
+          "label": "Guard Hotah at the Long Drum while he plays Tokala the answer"
+        }
+      ],
+      "accept_text": "I'm not a fighter, and I'm slow with a drum on my back. But it has to be a drummer who gives it to her, and it has to be all of it, so I'll need about as long as it takes to boil a kettle.",
+      "turn_in_text": "She used to rap my knuckles with those sticks. I was sure she'd find something wrong with it. Did you see her, though? She was counting them. She got to thirteen and she smiled, and I've never in my life seen that woman smile at a drummer. Sit with me a while. There's no hurry. Listen to that. I can hear the crickets.",
+      "next_quest_id": null,
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "world_chain": "the_long_call",
+      "unique_item_defs": [
+        {
+          "name": "Tokala's Knuckle-Rapper",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 89,
+            "stamina": 45
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 45,
+            "attack_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 34680,
+          "flavor_text": "The beater of the Long Drum, as long as a tauren's arm. Three generations of apprentices flinch when it's picked up.",
+          "identity": "s_big",
+          "weapon_damage_min": 281,
+          "weapon_damage_max": 381,
+          "attack_speed": 3.6,
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to strike the Long Drum: up to 3 other enemies take 50% as much Nature damage. Can't happen again for 5 turns.",
+            "splash_damage": {
+              "pct": 0.5,
+              "school": "nature",
+              "max_targets": 3
+            }
+          },
+          "icon_id": "gear_epic_tokalas_knuckle_rapper"
+        },
+        {
+          "name": "The Thirteen Notches",
+          "slot": "trinket",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "attack_power": 42,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 34680,
+          "flavor_text": "A piece of kodo horn with thirteen marks down one side, in thirteen hands. One of them's a wren.",
+          "identity": "any_ap",
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 18,
+            "icd": 6,
+            "apply_effect": {
+              "effect_id": "wc_lc_in_time",
+              "name": "In Time",
+              "effect_type": "buff",
+              "duration": 4,
+              "stat_mods": {
+                "haste": 60,
+                "damage_dealt_pct": 5
+              },
+              "on_target": false
+            },
+            "describe": "Your critical strikes have an 18% chance to put you In Time: 60 Haste Rating and 5% more damage for 4 turns. Can't happen again for 6 turns."
+          },
+          "icon_id": "gear_epic_the_thirteen_notches"
+        },
+        {
+          "name": "Wohali's Road Hood",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 49,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "spell_power": 24,
+            "haste": 12,
+            "spell_hit_rating": 12
+          },
+          "armor_value": 171,
+          "required_level": 60,
+          "sell_price": 34680,
+          "flavor_text": "He had it over his eyes when they found him, like a man having a rest. It still keeps the sun off.",
+          "identity": "c_bighaste",
+          "icon_id": "gear_epic_wohalis_road_hood"
+        },
+        {
+          "name": "Answer of the Long Call",
+          "slot": "trinket",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 16,
+            "spirit": 16
+          },
+          "secondary_stats": {
+            "healing_power": 49
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 34680,
+          "flavor_text": "A strip of hide with one sentence on it, written thirteen times. It says we hear you, and we're still here.",
+          "identity": "any_heal",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 16,
+            "icd": 4,
+            "describe": "Your heals have a 16% chance to say it back: the ally is healed again over 4 turns, more with your healing power. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "wc_lc_still_here",
+              "name": "Still Here",
+              "effect_type": "hot",
+              "duration": 4,
+              "heal_total": 0,
+              "heal_power_coef": 1.8,
+              "on_healed": true,
+              "on_target": false
+            }
+          },
+          "icon_id": "gear_epic_answer_of_the_long_call"
+        },
+        {
+          "name": "Hoop of the Last Drummer",
+          "slot": "off_hand",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "stamina": 51
+          },
+          "secondary_stats": {
+            "defense_rating": 10
+          },
+          "armor_value": 1262,
+          "required_level": 60,
+          "sell_price": 34680,
+          "flavor_text": "The iron hoop off a cavalry drum, with a new skin on it. Huln picked the skin, and it's louder than what it came off.",
+          "identity": "t_health",
+          "block_value": 147,
+          "proc": {
+            "trigger": "on_block",
+            "chance": 16,
+            "icd": 5,
+            "describe": "When you block, a 16% chance to Hold Your Place: a ward absorbs 8% of your maximum health for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "wc_lc_hold_place",
+              "name": "Hold Your Place",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.08,
+              "on_target": false
+            }
+          },
+          "icon_id": "gear_epic_hoop_of_the_last_drummer"
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_mm_bridge",
+      "title": "One Bridge, Hardly Used",
+      "giver_npc_id": "mh_tf_dwarf_mason",
+      "turn_in_npc_id": "mh_tf_dwarf_mason",
+      "zone": "menethil_harbor",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Grenna Coalhand owns the Thandol Span. She bought it two springs ago from a nice old man in a purple ribbon, for three silver, and she's got the deed to prove it. She isn't a fool. She knew perfectly well that he couldn't sell it. It's just that nobody had looked after that bridge since the war, and it seemed to her that if it was hers then she'd better get up there with a bucket of mortar. This morning she got a letter about it, and it wasn't from him.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_sale",
+            "the_letter",
+            "the_mortar"
+          ],
+          "label": "Ask Grenna about her bridge"
+        }
+      ],
+      "accept_text": "Before you say it, everybody's already said it. My mother came down from Loch Modan specially.",
+      "turn_in_text": "There's a gang of them up on the Span this minute, measuring it. They've got a gate with them on a cart. I've a good mind to go up there myself, but I'm told that hitting a bailiff costs extra.",
+      "next_quest_id": "wc_mm_gate",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    {
+      "quest_id": "wc_mm_gate",
+      "title": "Nobody's Putting a Gate on It",
+      "giver_npc_id": "mh_tf_dwarf_mason",
+      "turn_in_npc_id": "mh_tf_dwarf_mason",
+      "zone": "menethil_harbor",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Bickersnatch and Daughter have sent their repossessors up into the Wetlands to take the Thandol Span away from a woman with a bucket. They're big for goblins, they're better armed than the garrison, and they get paid by the item. Clear them off the north road. While you're at it, go through their pockets for whatever's telling them where to go. Grenna's had an uncomfortable thought. The old man had a whole case of vellum with him, and she doesn't suppose that she was his only customer.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bickersnatch Repossessor",
+          "count": 8,
+          "zone": "wetlands_north",
+          "label": "Run the repossessors off the Wetlands road"
+        }
+      ],
+      "accept_text": "If they ask, you're a guest on my bridge. Guests of the owner can do what they like.",
+      "turn_in_text": "Look at this, it's a round. They've got a list as long as my arm, with a place beside each name, and I'm only the top of it. There's somebody in Booty Bay down here, and Everlook, and Moonglade. He sold somebody the moon!",
+      "next_quest_id": "wc_mm_name",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    {
+      "quest_id": "wc_mm_name",
+      "title": "A Name, Nearly New",
+      "giver_npc_id": "mh_tf_dwarf_mason",
+      "turn_in_npc_id": "bb_tf_ring_drunk",
+      "zone": "menethil_harbor",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There are ten buyers on the list, and Bickersnatch's people are working their way along it. Somebody ought to get there first and tell them. Grenna can't leave the harbour, because the keep's foundations are due, and besides, there's a bridge to sit on. The second name on the list isn't a name at all. It only says the old captain who sleeps on the fighting ring at Booty Bay. Take him her notice so that he knows what one looks like, and find out what he bought.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_mm_demand",
+          "count": 1,
+          "label": "Warn the captain on Booty Bay's fighting ring"
+        }
+      ],
+      "accept_text": "Find out if any of them have been robbed, too. I'd like to know if it's only me who thinks she came out ahead.",
+      "turn_in_text": "Shh, not so loud. They'll all want one. I had a ship and I lost her, and I lost what she was called along with her, and there's nothing so low as a captain who can't say the name of his ship. That old man sold me another for a silver. She's the Second Tuesday. Isn't that lovely?",
+      "next_quest_id": "wc_mm_wind",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_mm_demand",
+            "name": "A Notice of Repossession",
+            "description": "It's four pages long and it's printed in red. It says that the undersigned bridge is the property of Bickersnatch and Daughter, along with anybody who happens to be standing on it.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_mm_wind",
+      "title": "The Wind Between the Gate and the Tower",
+      "giver_npc_id": "bb_tf_ring_drunk",
+      "turn_in_npc_id": "ev_flightmaster",
+      "zone": "booty_bay",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The captain's been sober for a year, near enough. He says that you can't go round being drunk when you've got a ship's name to look after. He's hidden his deed in a place that he won't tell you about. He did keep one thing off the old man, a scrap of the ribbon that he ties them with. It's from Everlook, he's sure of it, because nobody else could charge that much for purple. Zeppelin Master Grubbs is on the list there. Show him the ribbon and see what he owns.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_mm_sash",
+          "count": 1,
+          "label": "Show the ribbon to Zeppelin Master Grubbs in Everlook"
+        }
+      ],
+      "accept_text": "When you talk about her, you say the Second Tuesday. You don't say your boat. It hurts her feelings.",
+      "turn_in_text": "Yeah, that's his ribbon. What about it? I own the wind, pal, from the west gate to the top of this tower, and I've got paper on it. You know what I used to do with a bad crosswind? I'd fly in it, 'cause it wasn't my problem. Now it's my name on it. I ain't crashed in fourteen months.",
+      "next_quest_id": "wc_mm_everlook",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_mm_sash",
+            "name": "A Scrap of Purple Ribbon",
+            "description": "Real silk, cut from a longer piece, with a blob of wax still on the end. Every one of the deeds is tied with the same ribbon.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_mm_everlook",
+      "title": "Rent on a Breeze",
+      "giver_npc_id": "ev_flightmaster",
+      "turn_in_npc_id": "mgl_tf_pier_fisher",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Bickersnatch's bailiffs came through Everlook yesterday and tried to charge the town for breathing. The guards threw them out, but they've set up in the snow on the east road and they're stopping sleds. Grubbs says it's costing him business, and it's his wind that they're standing in. Send them home. After that it's Moonglade, and he says to look for an old elf by the name of Kaelen, down on the pier. Kaelen's the one who bought the moon. Grubbs thinks he overpaid.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bickersnatch Repossessor",
+          "count": 6,
+          "zone": "winterspring_east",
+          "label": "Clear the repossessors off the Everlook road"
+        },
+        {
+          "type": "kill",
+          "target": "Bickersnatch Bailiff",
+          "count": 4,
+          "zone": "winterspring_east",
+          "label": "Send the bailiffs home"
+        }
+      ],
+      "accept_text": "I ain't soft about it. It's just a real good wind, and I'd like to keep it.",
+      "turn_in_text": "You've come about the moon, and I'd ask you to lower your voice, because it's asleep. I don't own the one in the sky. I'm not a lunatic. I own that one, there, in the water. It was two silver, and I've never been so happy.",
+      "next_quest_id": "wc_mm_moon",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    {
+      "quest_id": "wc_mm_moon",
+      "title": "The Moon in the Water",
+      "giver_npc_id": "mgl_tf_pier_fisher",
+      "turn_in_npc_id": "tf_rfg_pim",
+      "zone": "moonglade",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Kaelen watched the fish in this lake for four hundred years, and in all that time it didn't occur to him to pick up any of the rubbish. Then an old man sold him the moon's reflection. He's had a skiff out every morning since, with a net on a pole, because he can't abide a leaf on it. He wants to know whether everybody on the list is the same. The next buyer is a gnome at Marshal's Refuge, in Un'Goro, who rings the bell when the ground shakes. Bickersnatch's people are in the basin already.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bickersnatch Repossessor",
+          "count": 8,
+          "zone": "lakkari_basin",
+          "label": "Get the repossessors out of the Lakkari Basin"
+        }
+      ],
+      "accept_text": "If you find him, tell him that it was full last night. He'll want to know. He asked me to look after it, you see, and I'd like him to hear that I have.",
+      "turn_in_text": "I'm Pim, and I own the next earthquake! Not the last one, that was somebody else's. When it comes, it's mine. I used to be so frightened of them that I couldn't hold the rope. Now I'm out here with my sandwiches, waiting for it. I can't wait to see it!",
+      "next_quest_id": "wc_mm_quake",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    {
+      "quest_id": "wc_mm_quake",
+      "title": "Two Coppers of Shade",
+      "giver_npc_id": "tf_rfg_pim",
+      "turn_in_npc_id": "tf_chd_bramwick",
+      "zone": "marshals_refuge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pim Copperwhistle has drawn you a map with the next buyer on it, who's a bucket mender at Cenarion Hold. Pim's worried about him. Bickersnatch has a price list out, and shade in Silithus is at the top of it. The road over goes by the White Pans, and the pans are full of things that would like a bit of shade themselves. Clear a way across for the water carts. Then find Bramwick Tolley, and ask him whether he's still got it, and whether he'd let you stand in it for a minute.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Saltback Scorpid",
+          "count": 8,
+          "zone": "salt_road",
+          "label": "Clear the scorpids off the White Pans"
+        }
+      ],
+      "accept_text": "If the ground shakes while you're gone, I want it written down that I was here and that I liked it.",
+      "turn_in_text": "You can have a stand in it, and welcome. It's four foot by six, on the north side of the well, and it moves about a bit. Two coppers, he charged me. I put a bench in it. There's folk come in off those pans half dead, and they sit there, and I give them water. I was only ever going to stop a week.",
+      "next_quest_id": "wc_mm_shade",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    {
+      "quest_id": "wc_mm_shade",
+      "title": "As Far as You Can See",
+      "giver_npc_id": "tf_chd_bramwick",
+      "turn_in_npc_id": "rt_tf_tauren_traveler",
+      "zone": "cenarion_hold",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Bramwick Tolley came to Silithus to mend one bucket. He's worked out since then that the old man sold him a reason to stay, and got it down on paper before he could argue. The next one's in Ratchet. It's a tauren who walked all the way from Mulgore to look at the sea, and got to the end of the pier, and couldn't make himself go home. By the list, he bought it. Bickersnatch has a price on that one that Bramwick had to have read out to him twice. They've men on the Merchant Coast tonight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bickersnatch Repossessor",
+          "count": 6,
+          "zone": "northern_barrens",
+          "label": "Stop the repossessors on the road to Ratchet"
+        },
+        {
+          "type": "kill",
+          "target": "Bickersnatch Bailiff",
+          "count": 4,
+          "zone": "northern_barrens",
+          "label": "Stop the bailiffs with them"
+        }
+      ],
+      "accept_text": "I've had a letter from my sister, asking when I'm coming home. I've started the answer four times. I think I'll just send her the deed.",
+      "turn_in_text": "It's mine as far as I can see from this post. He was very exact about the post. I was ashamed, you understand, because I'd seen the biggest thing in the world and I had nobody to tell. He said that an owner has to show people round. So I do. Would you like to see it? It's very good today.",
+      "next_quest_id": "wc_mm_sea",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    {
+      "quest_id": "wc_mm_sea",
+      "title": "Passage Paid",
+      "giver_npc_id": "rt_tf_tauren_traveler",
+      "turn_in_npc_id": "pw_tf_earth_deckhand",
+      "zone": "ratchet",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Ohanzee Windwalker has shown the sea to four hundred and six people. He's got a tally on the post. The eighth buyer is out in the middle of it, at Pearlwatch, on a ship that ran up on a reef and won't ever come off again. Tommo Nguyen stands a watch on her deck every night, though nobody's told him to. Ohanzee would go himself, but he's never been out on it, and he says that a man should be careful of getting too familiar with his own property. The drowned crews off the wrecks are bad out there this week.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned Deck-Crewman",
+          "count": 8,
+          "zone": "outer_reef",
+          "label": "Put down the drowned crews around the reef"
+        }
+      ],
+      "accept_text": "Stand on this mark, and look along my arm. That's the line where it stops. He told me nobody's ever found the other side of that line, so I've got more than I paid for.",
+      "turn_in_text": "Yeah, that's me, I've got it in my bunk. It's a ticket. He sold me the Leeward Star's next voyage. I know she's not going anywhere, mate, she's got a palm tree growing through her. But somebody's got to stand watch till she sails, hey? And while I'm standing it, she's still a ship.",
+      "next_quest_id": "wc_mm_sky",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    {
+      "quest_id": "wc_mm_sky",
+      "title": "Where the House Was",
+      "giver_npc_id": "pw_tf_earth_deckhand",
+      "turn_in_npc_id": "au_tf_ring_mourner",
+      "zone": "pearlwatch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Tommo's bilge pump is a hundred years old and it's the only thing keeping the Leeward Star's lower deck dry. The serpents off the Spurs have had the intake twice this month. Do him that favour first. Then it's up to Aurelion. The ninth name on the list is Thessaly Wren, and what she bought is written down as one hundred and forty square feet of air, off the end of a broken street. Tommo read that line out loud, and then he stopped making jokes about it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Spur Serpent",
+          "count": 6,
+          "zone": "outer_reef",
+          "label": "Keep the serpents off the Leeward Star's intake"
+        }
+      ],
+      "accept_text": "Do us a favour and don't tell her about the palm tree thing. I reckon hers is the serious one.",
+      "turn_in_text": "My parents' house stood out there, on the Eighth Ring, before it fell. The council struck the address off the city roll. It was tidy of them. Then an old man from the ground walked up beside me with a sheet of vellum, and he said, Miss Wren, I believe this is yours, and I only need you to sign.",
+      "next_quest_id": "wc_mm_noise",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    {
+      "quest_id": "wc_mm_noise",
+      "title": "A Copper a Word",
+      "giver_npc_id": "au_tf_ring_mourner",
+      "turn_in_npc_id": "blw_tf_inn_regular",
+      "zone": "aurelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Thessaly Wren gets letters again. The city has to deliver to a registered address, so once a week a skiff goes out to the end of the broken street, stops at nothing, and rings a bell. She writes some of them herself. The last buyer is at the Bulwark, and she's afraid that you'll be too late for him. Bickersnatch has got to it already. They've set up a toll on the plague road, and they're charging the Forsaken to speak. Break it up, and then find an old man in the inn there, by the name of Barnabus.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_mm_rent",
+          "count": 1,
+          "label": "Break up the toll cart on the plague road"
+        }
+      ],
+      "accept_text": "I'd have given him everything I own, and he took one silver. He said that if it were free I'd never believe it.",
+      "turn_in_text": "You've a good loud voice, haven't you? Say something else. I can't taste the ale, and I can't feel the fire, but that racket in there's the finest thing in the world, and it's mine. I paid a copper for it. I tell them to keep it up. Some nights I've got them singing.",
+      "next_quest_id": "wc_mm_auction",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    {
+      "quest_id": "wc_mm_auction",
+      "title": "The Whole Collection",
+      "giver_npc_id": "blw_tf_inn_regular",
+      "turn_in_npc_id": "stw_yard_boss",
+      "zone": "bulwark",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The auction list from the cash box is for this week, in the desert outside Steamwheedle Port. Madam Bickersnatch means to sell the lot in one go, to somebody who'll put a fence round the moon. Old Barnabus didn't have much to say about that, but he said it very loudly. The deeds that she's already grabbed are in her strongbox, and she doesn't let it out of her sight. She'll be on the Caravan Road, with a big hat and her best bailiffs. Yard-Boss Grizzel Hack knows her, and she'd pay to watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Madam Bickersnatch",
+          "count": 1,
+          "zone": "northern_tanaris",
+          "label": "Take the strongbox off Madam Bickersnatch"
+        },
+        {
+          "type": "kill",
+          "target": "Bickersnatch Bailiff",
+          "count": 5,
+          "zone": "northern_tanaris",
+          "label": "Go through her best bailiffs"
+        }
+      ],
+      "accept_text": "I had a house, when I was alive. There was a man came with a paper, and it was all in order, and by the evening we were in the road. So I do like it when it goes the other way.",
+      "turn_in_text": "Is that her hat? Oh, I'm having that for the office. Let's see the box. That's ten deeds, and not one of them's a forgery. I know that stamp. It's from the deed office in Lordaeron City, and that burned down with everybody in it.",
+      "next_quest_id": "wc_mm_stamp",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    {
+      "quest_id": "wc_mm_stamp",
+      "title": "In Triplicate",
+      "giver_npc_id": "stw_yard_boss",
+      "turn_in_npc_id": "rt_tf_office_clerk",
+      "zone": "steamwheedle_port",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Grizzel Hack has been over the deeds with a glass, and the trouble is that Bickersnatch was right. The stamp's good. Anybody else who comes along with a lawyer can do the same thing all over again. There's one way to stop it, she says, and it's to make them so legal that nobody can touch them. It needs the stamp of a goblin port that's never lost a case. Take them to Clerk Ledgerwick in Ratchet, and don't let him tell you that it can't be done. He just likes to be asked twice.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_mm_deeds",
+          "count": 1,
+          "label": "Take the ten deeds to Clerk Ledgerwick in Ratchet"
+        }
+      ],
+      "accept_text": "I sold a man his own cart once. It was the best day of my life, and even I wouldn't have thought of the shade.",
+      "turn_in_text": "This can't be done. You can't register a moon. Under what, exactly, livestock? Oh, you've got ten of them. There's an earthquake. Does Gazlowe know about this? Well, he doesn't read what he signs. Sit there and don't touch anything. Give me the big stamp. I've waited thirty years for something like this.",
+      "next_quest_id": "wc_mm_quill",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_mm_deeds",
+            "name": "Ten Impossible Deeds",
+            "description": "A bridge, a name, a wind, a moon, an earthquake, some shade, a sea, a voyage, a square of sky and the noise of an inn, in a bundle tied with purple ribbon. All ten of them are stamped.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_mm_quill",
+      "title": "Two Doors Down",
+      "giver_npc_id": "rt_tf_office_clerk",
+      "turn_in_npc_id": "wc_quillfeather",
+      "zone": "ratchet",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Clerk Ledgerwick has stamped all ten, in triplicate, and he's kept a copy to look at when he's sad. He's also noticed something, because he's a clerk. The seller put his own address on every deed, in the small print, where the law says it has to go. Nobody read it. Nobody ever does. It's a back room on Keep Hill in Menethil Harbor, two doors down from Grenna Coalhand. You've been right round the world to find a man she could've hit with a trowel.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_mm_stamped",
+          "count": 1,
+          "label": "Take the deeds to the address in the small print, in Menethil Harbor"
+        }
+      ],
+      "accept_text": "It was in the small print the whole time! I'm going to have that carved over the door.",
+      "turn_in_text": "Ah, you've read the small print. In thirty-one years you're the first. You'd better come in and sit down, and mind the vellum. Are they all right, my people? Did he say if the moon was full?",
+      "next_quest_id": "wc_mm_road",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_man_who_sold_the_moon",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_mm_stamped",
+            "name": "Ten Perfectly Legal Deeds",
+            "description": "Every one of them has a second stamp now, with Gazlowe's name on it. Clerk Ledgerwick pressed so hard that it's come through on the back.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_mm_road",
+      "title": "One Copper, Please",
+      "giver_npc_id": "wc_quillfeather",
+      "turn_in_npc_id": "wc_quillfeather",
+      "zone": "menethil_harbor",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Ignatius Quillfeather was second stamp in the deed office of Lordaeron City. He's read your ten deeds twice, and he's had to take his spectacles off. He's eighty-three, and he's very tired, and he isn't at all sorry. He'd like to explain himself before you decide what to do about it. There's a sheet of clean vellum on the desk in front of him, with a bit of purple ribbon beside it. He keeps moving the ink pot so that you won't notice.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_office",
+            "the_first",
+            "the_last_sheet"
+          ],
+          "label": "Hear Ignatius Quillfeather out"
+        }
+      ],
+      "accept_text": "I won't run. I'm eighty-three and there's a flight of stairs. Please, take the good chair.",
+      "turn_in_text": "It'll be one copper, please. No, I must insist, or else it isn't legal. There we are. It's a pleasure doing business with you. Now, would you be very kind and knock at number four on your way past? Tell her that I've seen the north tower, and it's a credit to her.",
+      "next_quest_id": null,
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "world_chain": "the_man_who_sold_the_moon",
+      "unique_item_defs": [
+        {
+          "name": "Deed to the Road",
+          "slot": "trinket",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "spell_power": 39
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 34680,
+          "flavor_text": "Both sides of it, from wherever you're standing to wherever you're going. It cost a copper and it's stamped twice.",
+          "identity": "any_sp",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 6,
+            "apply_effect": {
+              "effect_id": "wc_mm_right_of_way",
+              "name": "Right of Way",
+              "effect_type": "buff",
+              "duration": 4,
+              "stat_mods": {
+                "spell_power": 60,
+                "haste": 50
+              },
+              "on_target": false
+            },
+            "describe": "Your damaging spells have a 14% chance to give you the Right of Way: 60 spell power and 50 Haste Rating for 4 turns. Can't happen again for 6 turns."
+          },
+          "icon_id": "gear_epic_deed_to_the_road"
+        },
+        {
+          "name": "Quillfeather's Purple Ribbon",
+          "slot": "neck",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11,
+            "spirit": 11
+          },
+          "secondary_stats": {
+            "healing_power": 42,
+            "mp5": 5
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 34680,
+          "flavor_text": "The last yard of it. He'd been saving it for something, and he said that you'd do.",
+          "identity": "any_healmp",
+          "icon_id": "gear_epic_quillfeathers_purple_ribbon"
+        },
+        {
+          "name": "Madam Bickersnatch's Final Notice",
+          "slot": "ranged",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "gun",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 36,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "armor_penetration_pct": 12,
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 34680,
+          "flavor_text": "It's got her price list engraved down the barrel. Nobody ever needed to be sent a second one.",
+          "identity": "a_pen",
+          "weapon_damage_min": 177,
+          "weapon_damage_max": 239,
+          "attack_speed": 2.7,
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 4,
+            "describe": "Your critical strikes have a 16% chance to charge Interest: Fire damage over 4 turns equal to 90% of your attack power. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "wc_mm_interest",
+              "name": "Interest",
+              "effect_type": "dot",
+              "duration": 4,
+              "potency": 0,
+              "damage_school": "fire",
+              "power_coef": 0.9,
+              "on_target": true,
+              "power": "attack"
+            }
+          },
+          "icon_id": "gear_epic_madam_bickersnatchs_final_notice"
+        },
+        {
+          "name": "The Second Stamp of Lordaeron",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 36,
+            "intellect": 24,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 12,
+            "spell_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 34680,
+          "flavor_text": "It took away four thousand houses and it gave back a moon. It's heavier than it looks.",
+          "identity": "p_big",
+          "weapon_damage_min": 208,
+          "weapon_damage_max": 282,
+          "attack_speed": 2.5,
+          "icon_id": "gear_epic_the_second_stamp_of_lordaeron"
+        },
+        {
+          "name": "Grenna's Bridge-Boots",
+          "slot": "feet",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "stamina": 46
+          },
+          "secondary_stats": {
+            "parry_rating": 15,
+            "dodge_rating": 15
+          },
+          "armor_value": 674,
+          "required_level": 60,
+          "sell_price": 34680,
+          "flavor_text": "Dwarf-made, with a hobnail for every stone in the Thandol Span. They've never slipped off it yet.",
+          "identity": "t_pardo",
+          "icon_id": "gear_epic_grennas_bridge_boots"
         }
       ]
     }
@@ -10766,6 +12029,62 @@
         "label": "Davie wants to stand you a dram.",
         "response": "The postman from Glasgow with the ankle, tell him he's on, and he's buying, and I'll be at Hammerfall by the weekend. We'll sit on his wall and argue about football. The dead didn't care for football, it's the one thing I couldn't teach them. I tried for a whole winter."
       }
+    },
+    "wc_lc_three_years": {
+      "the_call": {
+        "label": "What are you playing?",
+        "response": "It's one turn of the Long Call. When there was news that every one of our people had to hear, the great drum in Thunder Bluff struck it, and I took it up here. Freewind took it from me, and then Mojache, and on it went, camp to camp and over the sea, until it had gone all the way round the world. Eleven times it's been sent since there was a drum to send it on. My teacher's teacher heard the tenth."
+      },
+      "that_night": {
+        "label": "When was the last one?",
+        "response": "It was the night the city fell. Drum-Mother Tokala was seventy-eight, and she climbed up on the rim of the Long Drum when everybody else was running for the lifts. I was here, in a field with no camp in it yet, and I heard the first turn come over the hills. So I played mine, and I heard Freewind take it. Then I waited for the answer, and I'm still waiting."
+      },
+      "why_you": {
+        "label": "Why can't you stop?",
+        "response": "The last drummer on the road brings the answer home, and until it's home every one of us keeps our place. That's the rule. If I stop, and Tokala's listening, she'll think there's nobody left. It's been three years, and I know what that means, I'm not a calf. But I'd like to know how far it got before somebody dropped it."
+      }
+    },
+    "wc_lc_reel": {
+      "what_it_is": {
+        "label": "It's how a city said goodbye.",
+        "response": "Ah, lord, and I put a key change in it. I've had people proposing to each other over that tune. Though I'll say this, and I'm not only saying it to feel better. At home, half the reels we've got were somebody's bad news once, and the only reason we still have the news is that you could dance to it."
+      },
+      "who_heard": {
+        "label": "Who heard it from the ship?",
+        "response": "Everybody did, we'd every window open. We ran past Southshore about four in the morning, and there was a fella up on the cliffs of Arathi with a war drum, and he picked it up as clean as you like. He was a big orc by the sound of him. He played it dead straight, no ornaments at all. I remember thinking that he must have been fierce sad about something."
+      },
+      "his_notch": {
+        "label": "You're on the road. You get a notch.",
+        "response": "I'm not a drummer, now. I'm a fella with a fiddle who washed up on a reef. But if you're sure they wouldn't mind it, I'd be honoured, and I'll do it properly. There's a mark my father cut on every instrument he ever mended, a little wren. Give me the stick here to the light, and don't be talking to me while I do it."
+      }
+    },
+    "wc_mm_bridge": {
+      "the_sale": {
+        "label": "Who sold you a bridge?",
+        "response": "He never gave a name, and I never asked, because I didn't want to spoil it. He was a tall old fella with ink on his cuffs. He said that he'd noticed me looking at the Span the way some folk look at a baby. Then he took out a sheet of proper vellum and asked me how much I had on me."
+      },
+      "the_letter": {
+        "label": "And who's the letter from?",
+        "response": "It's from an outfit called Bickersnatch and Daughter, that buy up debts. They say they've had a lawyer look at my deed, and the stamp on it's real, so the sale's real too. They say that I owe nineteen years of back rates on a bridge. If I don't pay by Friday it goes to them, and they'll be putting a gate on it."
+      },
+      "the_mortar": {
+        "label": "You've been mending it?",
+        "response": "Every rest day for two years, me and my nephew, hanging off it on a rope. There isn't a loose stone in the whole north tower now. I had an army captain ride over it last month and he took his helmet off to it. You'll never convince me I was robbed, so please don't start."
+      }
+    },
+    "wc_mm_road": {
+      "the_office": {
+        "label": "What did you do in the deed office?",
+        "response": "I took people's homes away. It was all quite correct. A paper would come up from the counting house, and I'd stamp it, and by nightfall there'd be a family in the road. I did that for thirty-one years and I had a very neat desk. Then the city died, and I was out of it by chance, with the stamp in my coat pocket. I was the last lawful officer of a kingdom that wasn't there."
+      },
+      "the_first": {
+        "label": "Why did you start selling the moon?",
+        "response": "I saw a dwarf looking at a bridge. She loved it, and she'd never have laid a finger on it, because it wasn't hers. I thought, well, I know how to fix that. You see, I'd always believed a deed was a way of keeping people out. It turns out that it works just as well the other way. People will look after nearly anything, if somebody will only write down that they're allowed."
+      },
+      "the_last_sheet": {
+        "label": "What's that you're writing?",
+        "response": "It's my last sheet, so I'd like to get it right. I've been wondering what on earth one sells to somebody who goes everywhere and stops for everyone. You haven't got a house, I notice. So I've put down the road. It's all of it, both sides, from wherever you're standing to wherever you're going. It's yours, and I'm afraid you'll have to keep it up."
+      }
     }
   },
   "titles": [
@@ -10906,6 +12225,18 @@
       "format": "{name}, Who Relieved the Watch",
       "blurb": "Earned relieving Arathor's coast watch after three thousand years.",
       "quest": "wc_rw_relief"
+    },
+    {
+      "id": "title_wc_the_long_call",
+      "format": "{name}, Who Answered the Drum",
+      "blurb": "Earned walking the Long Call round the world and bringing its answer home.",
+      "quest": "wc_lc_answer"
+    },
+    {
+      "id": "title_wc_the_man_who_sold_the_moon",
+      "format": "{name}, Owner of the Road",
+      "blurb": "Earned chasing the man who sold the moon, and paying him a copper at the end of it.",
+      "quest": "wc_mm_road"
     }
   ]
 }

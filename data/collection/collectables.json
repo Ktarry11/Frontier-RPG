@@ -17611,6 +17611,7 @@
         "form_name": "Venture Co. Overseer",
         "sprite": "assets/creatures/goblin_overseer.png",
         "worn_by": [
+          "Bickersnatch Repossessor",
           "Gearjaw",
           "Venture Co. Overseer"
         ]
@@ -17631,6 +17632,7 @@
         "form_name": "Venture Co. Miner",
         "sprite": "assets/creatures/goblin_sapper_1.png",
         "worn_by": [
+          "Bickersnatch Bailiff",
           "Venture Co. Miner",
           "Venture Co. Oil Driller",
           "Venture Co. Tinkerer"
@@ -17815,6 +17817,7 @@
           "Kundaraz Stoneshaper",
           "Manor Reaper",
           "Mire Gorilla",
+          "Old Thumper",
           "Reaper-Lord Aldous",
           "Ridge Gorilla",
           "Stonecourt Gorilla",
@@ -34644,6 +34647,7 @@
         "sprite": "assets/creatures/st_venture_foreman.png",
         "worn_by": [
           "Gazzik Sparkvein",
+          "Madam Bickersnatch",
           "Venture Co. Cut Foreman",
           "Venture Co. Sap Tapper",
           "Venture Co. Shift Boss",
@@ -47881,6 +47885,38 @@
       "needs_art": false,
       "found_only": true,
       "source": "quest:wc_rw_relief"
+    },
+    {
+      "id": "title_wc_the_long_call",
+      "name": "Title: Who Answered the Drum",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Who Answered the Drum. Earned walking the Long Call round the world and bringing its answer home.",
+      "effect": {
+        "title": "{name}, Who Answered the Drum"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_long_call",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_lc_answer"
+    },
+    {
+      "id": "title_wc_the_man_who_sold_the_moon",
+      "name": "Title: Owner of the Road",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Owner of the Road. Earned chasing the man who sold the moon, and paying him a copper at the end of it.",
+      "effect": {
+        "title": "{name}, Owner of the Road"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_man_who_sold_the_moon",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_mm_road"
     },
     {
       "id": "stormhide_thunder_lizard",

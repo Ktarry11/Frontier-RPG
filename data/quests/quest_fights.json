@@ -537,1041 +537,6 @@
       "objective": "mq7_the_camp_holds",
       "where": "the siege camp at the foot"
     },
-    "wc_kolkar_landing": {
-      "zone": "Northern Barrens",
-      "at": [
-        232,
-        223
-      ],
-      "radius": 3,
-      "level": 15,
-      "scales": false,
-      "waves": [
-        [
-          "Southsea Brigand",
-          "Southsea Brigand"
-        ],
-        [
-          "Southsea Cannoneer",
-          "Southsea Brigand"
-        ],
-        [
-          "Kolkar Raider",
-          "Southsea Cannoneer",
-          "Southsea Brigand"
-        ]
-      ],
-      "intro": "A longboat grinds onto the sand of the Merchant Coast after dark, and Southsea hands start rolling crates up the beach by lantern light. Musket stocks stick out of the straw in the open ones. They see you a moment after you see them.",
-      "between": [
-        "The brigands fall back behind the crates and a cannoneer drags a swivel gun round to face the dunes. Somebody on the boat is shouting at them to hurry.",
-        "Hooves on the dunes: the Kolkar have come down to collect their guns, right on time, and they don't like what they find on the beach."
-      ],
-      "won": "The beach is quiet again, the longboat drifting off empty on the tide. Among the musket crates is a smaller one, packed in oilcloth, and inside it are Darkspear spirit masks, a dozen of them, wrapped one by one like something precious.",
-      "objective": "wc_kolkar_landing",
-      "where": "the Southsea landing on the Merchant Coast",
-      "chain": "who_paid_the_kolkar"
-    },
-    "wc_porter_hall": {
-      "zone": "Arathi Central",
-      "at": [
-        42,
-        43
-      ],
-      "radius": 3,
-      "level": 36,
-      "scales": false,
-      "waves": [
-        [
-          "Boulderfist Mauler",
-          "Boulderfist Mauler"
-        ],
-        [
-          "Boulderfist Shaman",
-          "Boulderfist Mauler"
-        ],
-        [
-          "Boulderfist Mauler",
-          "Boulderfist Shaman",
-          "Boulderfist Mauler"
-        ]
-      ],
-      "intro": "Davie's three crates are where he said they'd be, stacked in the lee of Boulderfist Hall, lids off. A shaman is holding a shard of Underdark crystal up to the light and grinning at it. The ogres round the crates turn as one when you come over the rise.",
-      "between": [
-        "The shaman barks something and the maulers spread out round the crates, as if they've learned exactly what the crystal is worth.",
-        "More of them come out of the hall, dragging clubs. One of them has a Codex shipping tag tied round its wrist like a bracelet."
-      ],
-      "won": "The ogres are down and the crates are still there, two of them full and the third half empty. Each one has the Codex's stencil on the side and a number in chalk underneath, in a postman's tidy hand.",
-      "objective": "wc_porter_hall",
-      "where": "the crates in the lee of Boulderfist Hall",
-      "chain": "porter_forty_one"
-    },
-    "wc_crown_tithe": {
-      "zone": "The Coffer Ring",
-      "at": [
-        108,
-        161
-      ],
-      "radius": 3,
-      "level": 20,
-      "scales": false,
-      "waves": [
-        [
-          "Tithe Yard Legionary",
-          "Cargo Lifter Construct"
-        ],
-        [
-          "Tithe Yard Legionary",
-          "Yard Gravity Binder"
-        ],
-        [
-          "Tithe Yard Inquisitor",
-          "Tithe Yard Legionary",
-          "Cargo Lifter Construct"
-        ]
-      ],
-      "intro": "A cart is being unloaded in the Tithe Yards as you come in, crystal still rough from the cut, and a brass tag swinging from its trace. The tally-master's desk is under an awning at the yard's end, the book open on it. The legionaries on the gate move to stop you.",
-      "between": [
-        "The constructs lumber round the stacked crates and a binder starts to pull at the ground under your feet. Somebody is shouting for the inquisitor.",
-        "The inquisitor comes out of the yard office with a hand already raised. Behind him the tally-master has grabbed the book and is looking for somewhere to hide it."
-      ],
-      "won": "The yard's quiet, the cart half unloaded and the tally-master gone over the back wall without his book. It's on the desk under the awning, open at today's date, and every line on the page carries the crown and the lance.",
-      "objective": "wc_crown_tithe",
-      "where": "the tally-master's desk in the Tithe Yards",
-      "chain": "crown_and_lance"
-    },
-    "wc_count_darrowshire": {
-      "zone": "Eastern Plaguelands East",
-      "at": [
-        35,
-        123
-      ],
-      "radius": 3,
-      "level": 60,
-      "scales": false,
-      "waves": [
-        [
-          "Darrowshire Ghoul",
-          "Darrowshire Ghoul"
-        ],
-        [
-          "Carrion Bat",
-          "Darrowshire Ghoul",
-          "Carrion Bat"
-        ],
-        [
-          "Plague-Rotted Bear",
-          "Darrowshire Ghoul",
-          "Darrowshire Ghoul"
-        ]
-      ],
-      "intro": "The cellar door under Darrowshire's old chapel hangs open, and a tarp is stretched across the stairs to keep the rain out. Somebody has lived down there, with a camp stove, a cot and a row of tins lined up by size. The ghouls in the street have smelled the same thing you have, and they're coming back for the rest of it.",
-      "between": [
-        "The ghouls drag at the tarp and the stove goes over with a clang. Bats come down out of the chapel roof to see what the noise is.",
-        "A plague-rotted bear shoulders in through the chapel door, too big for it, and two more ghouls come down the stairs behind it."
-      ],
-      "won": "The cellar's quiet again. There's no body on the cot and no bones under it. Tucked behind a loose stone by the stove is a notebook wrapped in oilcloth, every page ruled into columns of date, place and reading, and every reading a zero. The last page isn't a reading. It's a note in Ukrainian with careful English underneath, saying he's gone west to the Bulwark because the Forsaken burn their dead there and somebody ought to count the smoke.",
-      "objective": "wc_count_darrowshire",
-      "where": "the camp under Darrowshire's chapel",
-      "chain": "the_long_count"
-    },
-    "wc_ash_village": {
-      "zone": "Winterspring East",
-      "at": [
-        150,
-        41
-      ],
-      "radius": 3,
-      "level": 57,
-      "scales": false,
-      "waves": [
-        [
-          "Winterfall Runner",
-          "Winterfall Ravager"
-        ],
-        [
-          "Winterfall Mystic",
-          "Winterfall Ravager",
-          "Winterfall Runner"
-        ],
-        [
-          "Winterfall Rot-Tender",
-          "Winterfall Ravager",
-          "Winterfall Mystic"
-        ]
-      ],
-      "intro": "The Winterfall village sits low by the creek behind a fence of sharpened birch, and there's a pen at the back with a roof of hides. The fire in the middle is burning black, and the furbolgs round it are passing a pot of sap from hand to hand. They see you at the fence, and they don't wait to ask why you've come.",
-      "between": [
-        "The runners go down and a mystic starts shrieking at the fire, and more Winterfall come out of the huts with their eyes gone dark.",
-        "A rot-tender comes out of the pen at the back carrying a clay pot, and the last of the village closes round you."
-      ],
-      "won": "The village is quiet except for the creek. In the pen at the back, under the hide roof, a Timbermaw lies curled on his side in the straw, a long time dead, his fur grey with sap. He's holding a carving in both paws, a small bear's face, half finished, with a scar cut across its lip. Round the base, over and over, he's scratched the same Timbermaw sign, and the sign is his own name.",
-      "objective": "wc_ash_village",
-      "where": "the pen behind Winterfall Village",
-      "chain": "the_last_face"
-    },
-    "wc_post_hoard": {
-      "zone": "Tempest Shallows",
-      "at": [
-        183,
-        104
-      ],
-      "radius": 3,
-      "level": 57,
-      "scales": false,
-      "waves": [
-        [
-          "Wreckpicker Murloc",
-          "Wreckpicker Murloc"
-        ],
-        [
-          "Shallows Snapper",
-          "Wreckpicker Murloc",
-          "Wreckpicker Murloc"
-        ],
-        [
-          "Bargebreaker Crab",
-          "Wreckpicker Murloc",
-          "Shallows Snapper"
-        ]
-      ],
-      "intro": "The nest is built into the ribs of an old wreck in the surf, and it glitters with bottle glass, buckles and a ship's bell. There's a heap of brass canisters stacked up in the middle of it like eggs. The murlocs guarding it start burbling before you're halfway across the sand.",
-      "between": [
-        "The first of the wreckpickers go down in the shallows, and the snappers that feed off their leavings come up out of the water to see what's dead.",
-        "Something huge shifts under the wreck's hull, and a bargebreaker crab drags itself out of the surf with the last of the murlocs behind it."
-      ],
-      "won": "The nest is yours. Fourteen canisters are stacked in the middle of it, and most of them are still sealed. One has been opened and pecked at, and the letter inside is too wet to read except for its first line, which is the same as all the others.",
-      "objective": "wc_post_hoard",
-      "where": "the wreckpickers' nest on the Tempest Shallows",
-      "chain": "wrong_days"
-    },
-    "wc_l7_ford": {
-      "zone": "Western Plaguelands North",
-      "at": [
-        163,
-        73
-      ],
-      "radius": 3,
-      "level": 57,
-      "scales": false,
-      "waves": [
-        [
-          "Scarlet War Hound",
-          "Scarlet Sentry",
-          "Scarlet War Hound"
-        ],
-        [
-          "Hearthglen Inquisitor",
-          "Scarlet Crossbowman",
-          "Scarlet Sentry"
-        ],
-        [
-          "Hearthglen Inquisitor",
-          "Hearthglen Inquisitor",
-          "Scarlet War Hound"
-        ]
-      ],
-      "intro": "The ford is black water and moonless sky, exactly as the chalk said. You're early, and so, it turns out, are they: hounds on the far bank with their noses down, and lanterns hooded in the reeds. Somebody told the Crusade about the new moon.",
-      "between": [
-        "The hounds go down in the shallows and the lanterns open all at once. Inquisitors, and crossbows behind them, waiting for a big man who isn't you.",
-        "The last of them come splashing out of the reeds, and one of them is shouting a name over and over, and the name is Murphy."
-      ],
-      "won": "The ford is quiet. On the far bank, hung on a willow branch like a coat on a peg, is an ironworker's tool belt: a spud wrench, a bull pin, a stub of blue chalk. Big bootprints go down into the river and don't come out on this side. They don't come out anywhere you can see.",
-      "objective": "wc_l7_ford",
-      "where": "the Thondroril ford",
-      "chain": "local_seven"
-    },
-    "wc_l7_pier": {
-      "zone": "Steamwheedle Port",
-      "at": [
-        78,
-        75
-      ],
-      "radius": 3,
-      "level": 56,
-      "scales": false,
-      "waves": [
-        [
-          "Southsea Swabbie",
-          "Southsea Powdermonkey",
-          "Southsea Swabbie"
-        ],
-        [
-          "Southsea Rigger",
-          "Southsea Netcaster",
-          "Southsea Swabbie"
-        ],
-        [
-          "Southsea Cannoneer",
-          "Southsea Rigger",
-          "Southsea Brigand"
-        ]
-      ],
-      "intro": "The Southsea come in under the lighthouse pier at slack tide, in two rowboats, to steal Tony's rivets. They have clearly done this before. One of them is carrying a sack with RIVETS painted on it, which is either very honest or very stupid.",
-      "between": [
-        "The swabbies go in the water and the riggers come up the pilings like cats, with nets.",
-        "A cannoneer drags a swivel gun to the end of the pier and starts loading it with Tony's own rivets."
-      ],
-      "won": "The pier's clear, the rowboats are drifting off empty and the rivet sack is back on the quay. Up on the scaffold Tony Medeiros is applauding, slowly, with both hands over his head.",
-      "objective": "wc_l7_pier",
-      "where": "the lighthouse pier at Steamwheedle Port",
-      "chain": "local_seven"
-    },
-    "wc_l7_slipway": {
-      "zone": "The Ascendant Bastions",
-      "at": [
-        154,
-        182
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Yard Overseer",
-          "Slipway Repair-Drone",
-          "Slipway Repair-Drone"
-        ],
-        [
-          "Keel Construct",
-          "Yard Overseer"
-        ],
-        [
-          "Yard Overseer",
-          "Keel Construct",
-          "Slipway Repair-Drone"
-        ]
-      ],
-      "intro": "Marcus's hull is on the third slipway, under the lamps, and the repair-drones are already crawling over it looking for his work. An overseer walks behind them with a slate, ticking seams off. Every tick is a weak seam made good, and every good seam is a ship that flies.",
-      "between": [
-        "The drones fall off the hull in pieces and the overseer starts shouting for the keel constructs.",
-        "More drones come up the slipway, and a second overseer with a fresh slate."
-      ],
-      "won": "The slipway's quiet and the slates are in the water. On the third hull, along the keel, every one of Marcus's seams is still there, neat as stitching, and every one of them is wrong.",
-      "objective": "wc_l7_slipway",
-      "where": "the third slipway",
-      "chain": "local_seven"
-    },
-    "wc_rel_last_hunt": {
-      "zone": "The West Steppes",
-      "at": [
-        83,
-        62
-      ],
-      "radius": 3,
-      "level": 57,
-      "scales": false,
-      "waves": [
-        [
-          "Golden Edge Wolf",
-          "Golden Edge Wolf"
-        ],
-        [
-          "Grassland Kite",
-          "Golden Edge Wolf",
-          "Grassland Kite"
-        ],
-        [
-          "Golden Edge Wolf",
-          "Golden Edge Wolf",
-          "Golden Edge Wolf"
-        ]
-      ],
-      "intro": "Aigerim rides out onto the Golden Edge at first light with the eagle on her fist, and you ride beside her. She pulls the hood and the eagle goes up in three beats, higher than you'd believe, a speck, and then she stoops. A wolf breaks from the grass, and then the whole pack does.",
-      "between": [
-        "The eagle is on the first wolf before it's taken four strides, and the pack turns on you instead. Kites come in low over the grass for whatever's left.",
-        "The pack's old leader comes out of the long grass, grey to the muzzle, and he's brought every wolf he has."
-      ],
-      "won": "The Golden Edge is quiet, and the eagle comes down to Aigerim's fist out of an empty sky and sits there, breathing hard and very pleased with herself. Aigerim doesn't say anything for a long time. Then she says it was a good last hunt, and that her grandfather would have been jealous.",
-      "objective": "wc_rel_last_hunt",
-      "where": "the Golden Edge",
-      "chain": "the_release"
-    },
-    "wc_tm_squawks": {
-      "zone": "Booty Bay",
-      "at": [
-        41,
-        26
-      ],
-      "radius": 3,
-      "level": 57,
-      "scales": false,
-      "waves": [
-        [
-          "Stormcrest Gull",
-          "Stormcrest Gull"
-        ],
-        [
-          "Admiral Squawks",
-          "Stormcrest Gull"
-        ],
-        [
-          "Admiral Squawks",
-          "Stormcrest Gull",
-          "Stormcrest Gull"
-        ]
-      ],
-      "intro": "Admiral Squawks is standing on the harbour ring's highest piling with his chest out and a goblin's thimble on his head like a hat. When he sees you he screams the only word he knows, which is a very rude one, and the gulls of Booty Bay come down on you like a squall.",
-      "between": [
-        "The gulls scatter, and the Admiral drops off his piling and comes at you himself, beak first, still screaming the word.",
-        "He retreats to the piling, calls his whole crew down again and comes back in for one last pass, with his thimble crooked and his dignity intact."
-      ],
-      "won": "The Admiral gives up all at once, the way gulls do, and stands on a barrel looking at you as if none of this ever happened. Then he hops along the harbour rail to the Baron's balcony, taps the rail three times with his beak and looks back at you, waiting.",
-      "objective": "wc_tm_squawks",
-      "where": "the harbour ring at Booty Bay",
-      "chain": "the_worst_map"
-    },
-    "wc_wed_cake": {
-      "zone": "Winterspring South",
-      "at": [
-        103,
-        86
-      ],
-      "radius": 3,
-      "level": 59,
-      "scales": false,
-      "waves": [
-        [
-          "Icefall Yeti",
-          "Icefall Yeti"
-        ],
-        [
-          "Meltwater Elemental",
-          "Icefall Yeti",
-          "Icefall Yeti"
-        ],
-        [
-          "Old Meltmaw",
-          "Icefall Yeti"
-        ]
-      ],
-      "intro": "The yetis have the wedding cake, all four tiers of it, on a flat rock at the foot of the glacier, and they're sitting round it in a ring looking at it with enormous respect. One of them is wearing the little sugar groom on his head. They see you, and they all stand up at once.",
-      "between": [
-        "The first yetis go down in a spray of icing, and the meltwater rises off the glacier in a shape that's very protective of the cake.",
-        "Old Meltmaw comes out from under the icefall with the sugar bride in his fist and the top tier under his arm."
-      ],
-      "won": "The yetis are gone and so is the top tier, which Old Meltmaw ate on his way down, sugar bride and all. The other three tiers are intact, cold, and only slightly furry. Cookie is going to say it was always meant to be a three-tier cake.",
-      "objective": "wc_wed_cake",
-      "where": "the foot of the glacier",
-      "chain": "the_wedding"
-    },
-    "wc_dc_shore": {
-      "zone": "Talrendis Landing",
-      "at": [
-        65,
-        74
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Choir-Drowned",
-          "Choir-Drowned"
-        ],
-        [
-          "Drowned Hound",
-          "Choir-Drowned",
-          "Choir-Drowned"
-        ],
-        [
-          "Choir-Drowned",
-          "Choir-Drowned",
-          "Drowned Hound"
-        ]
-      ],
-      "intro": "The tide goes out further than it should, all at once, and the singing starts under the water, very sweet and very far off. Then the sea comes back, and it brings people with it. They walk up the Landing Shore in their sailors' clothes with their eyes open and their mouths moving, and they're singing the same hymn.",
-      "between": [
-        "The first of them fall in the shallows and keep singing with their faces in the water. More are walking up out of the surf, and one of them is wearing a goblin's harbour cap.",
-        "Something four-legged comes up out of the sea behind them, drowned and grinning, and the hymn gets louder."
-      ],
-      "won": "The shore is quiet and the tide is where it should be. The drowned lie on the sand with their mouths still open, and every one of them is facing out to sea, toward the drowned city.",
-      "objective": "wc_dc_shore",
-      "where": "the Landing Shore at Talrendis",
-      "chain": "the_drowned_choir"
-    },
-    "wc_dc_court": {
-      "zone": "East Azshara",
-      "at": [
-        176,
-        109
-      ],
-      "radius": 3,
-      "level": 59,
-      "scales": false,
-      "waves": [
-        [
-          "Court Tormented",
-          "Choir-Drowned",
-          "Choir-Drowned"
-        ],
-        [
-          "Choir-Drowned",
-          "Choir-Drowned",
-          "Court Tormented"
-        ],
-        [
-          "The Choirmaster",
-          "Choir-Drowned"
-        ]
-      ],
-      "intro": "The drowned court of Zin-Azshari is full of the choir, rank on rank of the sea's dead standing in their rotted finery and their sailors' oilskins side by side, singing. At the front, on the steps of the court, a Highborne choirmaster in a drowned silk robe beats time with a hand that has no skin left on it. As you walk in, the hymn changes, and you hear a name in it you know.",
-      "between": [
-        "The front ranks fall and the ones behind step forward into their places without missing a note. The choirmaster hasn't turned round.",
-        "The choirmaster lowers his hand, and the whole choir stops, at once, and turns to look at you. Then he does turn round."
-      ],
-      "won": "The choirmaster comes apart in a cloud of silt and silk, and the choir stops singing all at once, for the first time in three years. In the silence you can hear the sea, very ordinary, slapping on the court's steps. The drowned sit down where they stand, one by one, like tired people at the end of a long night.",
-      "objective": "wc_dc_court",
-      "where": "the drowned court of Zin-Azshari",
-      "chain": "the_drowned_choir"
-    },
-    "wc_gt_lift": {
-      "zone": "The Aspen Wilderness",
-      "at": [
-        106,
-        4
-      ],
-      "radius": 3,
-      "level": 31,
-      "scales": false,
-      "waves": [
-        [
-          "Redscrub Scavenger",
-          "Redscrub Scavenger"
-        ],
-        [
-          "Ashcrown Raven",
-          "Redscrub Scavenger",
-          "Ashcrown Raven"
-        ],
-        [
-          "Seam-Struck Kodo",
-          "Redscrub Scavenger"
-        ]
-      ],
-      "intro": "A white goat with one bent horn is standing on the very top of the Broken Lift's tower, on a beam about as wide as a hand, chewing. The scavengers of the lift yard have her cornered, or think they do. They're circling the tower's foot and yapping up at her, and she's looking down at them the way a duchess looks at a puddle.",
-      "between": [
-        "The first of the scavengers go down. The goat hasn't stopped chewing, and she's moved one foot to get a better view.",
-        "Something big comes stamping out of the seam toward the tower, and the goat finally looks interested."
-      ],
-      "won": "The lift yard is quiet. You look up for the goat, and the beam is empty, and a moment later a stone rattles down the cliff from somewhere much higher up. She's on the rim, against the sky, and then she isn't.",
-      "objective": "wc_gt_lift",
-      "where": "the Broken Lift in the Aspen Wilderness",
-      "chain": "the_goat"
-    },
-    "wc_gt_span": {
-      "zone": "Freewind Post",
-      "at": [
-        74,
-        83
-      ],
-      "radius": 3,
-      "level": 32,
-      "scales": false,
-      "waves": [
-        [
-          "Sheerwing Harpy",
-          "Sheerwing Harpy"
-        ],
-        [
-          "Thermal Vulture",
-          "Sheerwing Harpy",
-          "Thermal Vulture"
-        ],
-        [
-          "Sheerwing Rooktender",
-          "Sheerwing Harpy"
-        ]
-      ],
-      "intro": "The goat is in the very middle of the third span, where the bridge sags lowest over nothing at all, eating the handrope. The Sheerwing harpies have spotted her from the Needle's Eye, and they think she's dinner. They come down out of the sun shrieking, and the goat doesn't even look up.",
-      "between": [
-        "The first harpies fall away down the Needles. The goat has eaten another foot of handrope.",
-        "The vultures are circling lower, and the harpies have sent for their rooktender. The goat bleats once, at you, as if you're late."
-      ],
-      "won": "The sky's clear. The goat walks off the far end of the span as if nothing happened, and climbs straight up the side of the goblin cargo balloon tethered at the Landing, and the balloon casts off for the coast. Bridge-Keeper Oda is staring at the chewed handrope as if it's personally insulted her.",
-      "objective": "wc_gt_span",
-      "where": "the rope bridges over Freewind",
-      "chain": "the_goat"
-    },
-    "wc_gt_quay": {
-      "zone": "Booty Bay",
-      "at": [
-        85,
-        26
-      ],
-      "radius": 3,
-      "level": 35,
-      "scales": false,
-      "waves": [
-        [
-          "Spit Scavenger Crab",
-          "Spit Scavenger Crab"
-        ],
-        [
-          "Bloodsail Swab",
-          "Bloodsail Swab"
-        ],
-        [
-          "Bloodsail Swab",
-          "Spit Scavenger Crab",
-          "Bloodsail Swab"
-        ]
-      ],
-      "intro": "The goat has come down off the crane at last, for a cabbage, and the whole East Quay wants her. The crabs off the spit want the cabbage, and a crew of Bloodsail swabs has rowed in under the pilings, because a ship's goat brings luck and a goat that climbs rigging is worth a fortune. They come up the ladders with a net.",
-      "between": [
-        "The crabs scuttle back off the quay. The goat finishes the cabbage and starts on the net.",
-        "More swabs come over the edge with a bigger net. The goat backs up onto a stack of crates, and then onto a higher stack, with great dignity."
-      ],
-      "won": "The Bloodsail are back in their boat, rowing hard, and their net's in the harbour. The goat is on top of the tallest crate on the quay, the one with the Steamwheedle crystal seal on it, the one the crane is about to lift. Durgo shouts something in orcish, and the crane lifts anyway.",
-      "objective": "wc_gt_quay",
-      "where": "the East Quay of Booty Bay",
-      "chain": "the_goat"
-    },
-    "wc_gr_brawl": {
-      "zone": "Booty Bay",
-      "at": [
-        19,
-        36
-      ],
-      "radius": 3,
-      "level": 48,
-      "scales": false,
-      "waves": [
-        [
-          "Bloodsail Swab",
-          "Bloodsail Swab"
-        ],
-        [
-          "Bloodsail Cannoneer",
-          "Bloodsail Swab",
-          "Bloodsail Swab"
-        ],
-        [
-          "Bloodsail Bosun",
-          "Bloodsail Cannoneer"
-        ]
-      ],
-      "intro": "Gorza's review of the Booty Bay inn deck says, in full, stabbed twice, would stay again. You've barely sat down with your notebook when a Bloodsail swab reads it over your shoulder, decides he's one of the stabbings, and takes offence. The whole deck stands up. Somebody throws a chair, and the quay bookie starts taking bets.",
-      "between": [
-        "The first of them go over the rail into the harbour. The bookie shortens your odds.",
-        "The Bloodsail send for their bosun, who's been drinking since noon and is very angry about it. Somebody has started a song."
-      ],
-      "won": "The deck is quiet, apart from the dripping. The swabs are in the harbour, the bosun is under a table, and the barmaid has already started sweeping up the glass as if this happens every night, which it does. You write one word in the notebook, and the word is accurate.",
-      "objective": "wc_gr_brawl",
-      "where": "the inn deck at Booty Bay",
-      "chain": "gorzas_guide"
-    },
-    "wc_eb_ship": {
-      "zone": "Southern Stranglethorn",
-      "at": [
-        89,
-        149
-      ],
-      "radius": 3,
-      "level": 57,
-      "scales": false,
-      "waves": [
-        [
-          "Bloodsail Swab",
-          "Bloodsail Swab",
-          "Bloodsail Cannoneer"
-        ],
-        [
-          "Bloodsail Bosun",
-          "Bloodsail Swab",
-          "Bloodsail Cannoneer"
-        ],
-        [
-          "Captain Brisa Thornquist",
-          "Bloodsail Swab"
-        ]
-      ],
-      "intro": "The Bloodsail launch is beached in the shallows for careening, and hanging from a gallows-post on its stern is a bronze bell with a street's name cut into the lip, Lantern Row. The Bloodsail ring it before every raid on the Booty Bay road, so the merchants hear it coming and run. Captain Hesper Thornquist stole it off a cartel barge twenty years ago, and she's very fond of it. Her crew sees you coming before you're out of the trees.",
-      "between": [
-        "The first of the crew go down in the shallows. Somebody on the launch rings the bell, and more of them come running down the beach.",
-        "Captain Thornquist drops off the stern into the water with a cutlass in each hand. She doesn't look angry, she looks curious."
-      ],
-      "won": "Captain Thornquist is down, and her crew are swimming for the reef. The bell is still swinging on its post, ringing softly in the wind off the sea. Up close, under twenty years of tar, you can read the name of a street that isn't there any more.",
-      "objective": "wc_eb_ship",
-      "where": "the Bloodsail Shallows",
-      "chain": "the_eighths_bells"
-    },
-    "wc_sh_granary": {
-      "zone": "Western Plaguelands South",
-      "at": [
-        56,
-        117
-      ],
-      "radius": 3,
-      "level": 57,
-      "scales": false,
-      "waves": [
-        [
-          "Hollow Scarecrow",
-          "Hollow Scarecrow",
-          "Andorhal Skeleton"
-        ],
-        [
-          "Hollow Scarecrow",
-          "Hollow Scarecrow",
-          "Hollow Scarecrow"
-        ],
-        [
-          "The Harvestman",
-          "Hollow Scarecrow"
-        ]
-      ],
-      "intro": "Behind Andorhal's broken granary there's a field that shouldn't be there, green and tall in the middle of the ash, and it's full of scarecrows. There are hundreds, in rows, all facing the granary door, all dressed in somebody's clothes. As you step into the first row, every head in the field turns toward you at once, with a sound like wind in dry corn.",
-      "between": [
-        "The nearest of them fall apart into straw and old coats. Further back in the rows, more of them have started walking.",
-        "The granary door opens. Something very tall comes out with a scythe over its shoulder, and a sack of seed at its hip, and it's whistling."
-      ],
-      "won": "The Harvestman falls in a heap of straw and grain, and the whistling stops. All across the field, row by row, the scarecrows fall over, softly, like people sitting down. Somewhere very far away, in fields on three continents, you know that the same thing has just happened.",
-      "objective": "wc_sh_granary",
-      "where": "the field behind Andorhal's granary",
-      "chain": "the_scarecrow_harvest"
-    },
-    "wc_bo_bar": {
-      "zone": "The Saltgrave",
-      "at": [
-        49,
-        73
-      ],
-      "radius": 3,
-      "level": 43,
-      "scales": false,
-      "waves": [
-        [
-          "Saltgrave Crab",
-          "Saltgrave Crab"
-        ],
-        [
-          "Gravegull",
-          "Gravegull",
-          "Saltgrave Crab"
-        ],
-        [
-          "Saltgrave Crab",
-          "Gravegull",
-          "Saltgrave Crab"
-        ]
-      ],
-      "intro": "Out on the landing bar, with the tide coming in round him, a scruffy grey terrier with one ear is standing on a rock, barking his head off. The crabs of the Saltgrave have come up out of the shallows round his rock, and the gulls are circling. He's old, and he's tired, and he's clearly decided that if he's going to go, he's going to go loud. Then he sees you, and his tail goes.",
-      "between": [
-        "The first crabs go back into the surf. Bosun barks at them all the way down, very pleased with himself.",
-        "The gulls come in low, screaming, and Bosun ducks behind your boots, and keeps barking from there."
-      ],
-      "won": "The bar's clear, and the tide's up to your knees. Bosun picks his way down off his rock with great care, sniffs your boots, sneezes, and trots off toward the camp on the shore without looking back, as if he'd known you were coming all along.",
-      "objective": "wc_bo_bar",
-      "where": "the landing bar off Saltspur",
-      "chain": "a_dog_called_bosun"
-    },
-    "wc_ec_moonwell": {
-      "zone": "Ashenvale West",
-      "at": [
-        110,
-        88
-      ],
-      "radius": 3,
-      "level": 27,
-      "scales": false,
-      "waves": [
-        [
-          "Satyr Trickster",
-          "Satyr Trickster"
-        ],
-        [
-          "Satyr Soulstealer",
-          "Satyr Trickster",
-          "Satyr Ravager"
-        ],
-        [
-          "Satyr Ravager",
-          "Satyr Soulstealer"
-        ]
-      ],
-      "intro": "Hana Kovarova sits on a stone by the moonwell with her violin under her chin, playing something slow and very sad, and she doesn't stop when she sees you. Out of the dark under the trees come the satyrs, drawn by the music the way moths come to a lamp. They're dancing, horribly, and they're getting closer to her with every bar.",
-      "between": [
-        "The first of them fall, and Hana keeps playing, because she says if she stops they'll all come at once. Her bow hand is shaking.",
-        "More of them come out of the trees, bigger ones, with their eyes on the violin. Hana moves on to the next movement, faster."
-      ],
-      "won": "The last satyr runs back into the dark, and Hana plays the final chord and lets it ring over the water. Then she puts the violin down and sits with her head in her hands for a while. When she looks up, she asks who sent you, and when you tell her, she laughs and cries at once.",
-      "objective": "wc_ec_moonwell",
-      "where": "the moonwell in Ashenvale",
-      "chain": "the_empty_chair"
-    },
-    "wc_kt_orchard": {
-      "zone": "Western Hillsbrad",
-      "at": [
-        134,
-        115
-      ],
-      "radius": 3,
-      "level": 21,
-      "scales": false,
-      "waves": [
-        [
-          "Orchard Wasp",
-          "Orchard Wasp"
-        ],
-        [
-          "Giant Spider",
-          "Orchard Wasp",
-          "Orchard Wasp"
-        ],
-        [
-          "Orchard Wasp",
-          "Giant Spider",
-          "Orchard Wasp"
-        ]
-      ],
-      "intro": "Pip flew the kite off the hill above the orchard to show it really flies, and the wind took it and dropped it into the top of the oldest apple tree, right beside the wasps' nest. The wasps aren't pleased. Pip is standing at the bottom of the tree in tears, saying he's sorry, over and over, to the kite.",
-      "between": [
-        "The first of the wasps fall in the grass. The nest is humming like a kettle, and more are coming out.",
-        "Something with too many legs comes down the trunk toward the kite, interested in the ribbons."
-      ],
-      "won": "The orchard is quiet, apart from Pip, who has stopped crying and started cheering. You climb up and unhook the kite, and it's barely torn, just one more ribbon frayed. Pip says that one can be his, because he flew it highest.",
-      "objective": "wc_kt_orchard",
-      "where": "the Hillsbrad orchard",
-      "chain": "the_kite"
-    },
-    "wc_kt_gardens": {
-      "zone": "The Crownlands",
-      "at": [
-        26,
-        82
-      ],
-      "radius": 3,
-      "level": 23,
-      "scales": false,
-      "waves": [
-        [
-          "Runaway Topiary",
-          "Gilded Peafowl"
-        ],
-        [
-          "Menagerie Ape",
-          "Runaway Topiary"
-        ],
-        [
-          "Runaway Topiary",
-          "Menagerie Ape",
-          "Gilded Peafowl"
-        ]
-      ],
-      "intro": "The skiff comes in over the Crownlands, and the wind off the drop snatches the kite out of your hands and carries it into the Hanging Gardens. It comes down on a hedge clipped into the shape of a swan, which turns its head to look at it. All over the garden, the topiary is waking up, and the menagerie ape has seen the ribbons.",
-      "between": [
-        "The first hedge-beast goes down in a shower of clippings. The ape has the kite's tail in one fist.",
-        "The peafowl are screaming, the topiary swan is advancing, and the ape is trying to eat a ribbon."
-      ],
-      "won": "The gardens are still. The ape has dropped the kite and gone up a tree to sulk, and the swan hedge has gone back to being a hedge. The kite is muddy and every ribbon on its tail is full of writing, and Ardenhall's meadow is just across the bridge.",
-      "objective": "wc_kt_gardens",
-      "where": "the Hanging Gardens of the Crownlands",
-      "chain": "the_kite"
-    },
-    "wc_re_pits": {
-      "zone": "Central Stranglethorn",
-      "at": [
-        145,
-        103
-      ],
-      "radius": 3,
-      "level": 34,
-      "scales": false,
-      "waves": [
-        [
-          "Gurbashi Beast-Drover",
-          "Gurbashi Beast-Drover"
-        ],
-        [
-          "Gurbashi Gatekeeper",
-          "Bloodvine Raptor",
-          "Gurbashi Beast-Drover"
-        ],
-        [
-          "Gurbashi Gatekeeper",
-          "Gurbashi Gatekeeper"
-        ]
-      ],
-      "intro": "The egg cracks in your bag on the road past the Gurubashi flats, and a hatchling the length of your forearm climbs out, looks at you, and screams. The beast-drovers on the flats hear it. They know a Sunscale scream when they hear one, and that one's worth a purse in the arena pits, and they come running with nets and poles.",
-      "between": [
-        "The first drovers go down in the grass. The hatchling has climbed onto your shoulder and is screaming at them in a very small voice.",
-        "The arena's gatekeepers come out to see what the noise is about. The hatchling bites one on the ankle, very hard, and looks enormously pleased with herself."
-      ],
-      "won": "The flats are quiet. The hatchling climbs down off your shoulder, eats a drover's glove, and climbs back into your bag with her head sticking out. She's decided where she lives, and it's with you.",
-      "objective": "wc_re_pits",
-      "where": "the Gurubashi flats",
-      "chain": "snap"
-    },
-    "wc_re_nest": {
-      "zone": "Southern Barrens",
-      "at": [
-        222,
-        100
-      ],
-      "radius": 3,
-      "level": 36,
-      "scales": false,
-      "waves": [
-        [
-          "Sunscale Stalker",
-          "Sunscale Lashtail"
-        ],
-        [
-          "Sunscale Lashtail",
-          "Sunscale Stalker",
-          "Sunscale Lashtail"
-        ],
-        [
-          "Razorbeak the Nestbreaker"
-        ]
-      ],
-      "intro": "At the edge of the raptor grounds, Snap goes quiet in your bag for the first time since she hatched, and puts her head up, and sniffs. The Sunscale flock smell her, and they smell you, and they come out of the long grass to see which of you is the thief. Beastcaller Nira said this would happen. Hold your ground and don't run, and don't hurt the Nest-Mother.",
-      "between": [
-        "The flock's young males back off into the grass, hissing. Snap is answering them, very loudly, from your shoulder.",
-        "The flock scatters all at once, and the Nest-Mother crouches over her clutch. Something big is coming through the grass, the one that robs nests, and it's come for the eggs."
-      ],
-      "won": "Razorbeak the Nestbreaker is down. The Nest-Mother stands up from her clutch, walks over very slowly, and puts her nose against Snap's. Snap climbs down off your shoulder and goes and stands under her, between her feet. Then she turns round and screams at you once, and you think that's goodbye.",
-      "objective": "wc_re_nest",
-      "where": "the raptor grounds of the Southern Barrens",
-      "chain": "snap"
-    },
-    "wc_dg_catalogue": {
-      "zone": "Badlands South",
-      "at": [
-        151,
-        131
-      ],
-      "radius": 3,
-      "level": 43,
-      "scales": false,
-      "waves": [
-        [
-          "Cataloguing Construct",
-          "Petrified Husk"
-        ],
-        [
-          "Keeper's Stoneward",
-          "Cataloguing Construct"
-        ],
-        [
-          "Catalogue Keeper",
-          "Cataloguing Construct"
-        ]
-      ],
-      "intro": "Priya wanted to know if the runes on the tooth matched the marks on the Catalogue Ground's stones, so you've brought it to the edge of the ground to compare. The constructs notice. A cataloguing construct turns its great stone head toward the tooth, and its runes light up the same colour as the tooth's, and it says something in a voice like a quarry. It seems to think the tooth is overdue.",
-      "between": [
-        "The first construct falls apart into neat, labelled pieces. Another one is already walking over with a stone tablet, and it looks like a form.",
-        "The Catalogue Keeper itself rises from its plinth, holding out one enormous hand for the tooth. It has the patience of something that's been waiting since before the dwarves."
-      ],
-      "won": "The constructs are still, and the tooth's runes have gone dark again. Priya has written down every mark on every stone, very fast, and she's laughing. She says the runes on the tooth aren't a curse or a prayer. She thinks they're a shelf number.",
-      "objective": "wc_dg_catalogue",
-      "where": "the Catalogue Ground of the Badlands",
-      "chain": "the_tooth"
-    },
-    "wc_fy_landing": {
-      "zone": "Silverpine South",
-      "at": [
-        128,
-        39
-      ],
-      "radius": 3,
-      "level": 22,
-      "scales": false,
-      "waves": [
-        [
-          "Drowned Deckhand",
-          "Drowned Deckhand"
-        ],
-        [
-          "Carrion Bird",
-          "Drowned Deckhand",
-          "Carrion Bird"
-        ],
-        [
-          "Drowned Ferryman",
-          "Drowned Deckhand"
-        ]
-      ],
-      "intro": "At midnight a bell rings out on the lake where no bell is, and a ferry comes out of the mist, low in the water, with its lamps lit green. The drowned crew stand at the rail with their ropes ready, and on the deck behind them the passengers are waiting in rows, facing the shore. As the ferry bumps the landing, the crew step down onto the boards. They're looking at the ticket in your hand.",
-      "between": [
-        "The first of the crew fall back into the water without a splash. On the deck, the passengers haven't moved.",
-        "The ferryman steps down onto the landing, tall and dripping, with his hand out, palm up, for the fare. It's the same hand he's held out for twenty years."
-      ],
-      "won": "You put Bill's ticket into the ferryman's hand, and he punches it, very carefully, with a little brass punch from his coat. Then he nods, and steps back aboard. The ferry pulls away into the mist with its green lamps going out one by one, and settles, and goes down, the way it should have twenty years ago. On the landing there are three pairs of shoes, side by side, and they're dry.",
-      "objective": "wc_fy_landing",
-      "where": "the Decrepit Ferry landing",
-      "chain": "the_last_crossing"
-    },
-    "wc_rw_barrow": {
-      "zone": "Arathi East",
-      "at": [
-        35,
-        41
-      ],
-      "radius": 3,
-      "level": 38,
-      "scales": false,
-      "waves": [
-        [
-          "Barrow Shade",
-          "Barrow Shade"
-        ],
-        [
-          "Arathor Revenant",
-          "Tidecrawler",
-          "Barrow Shade"
-        ],
-        [
-          "Arathor Revenant",
-          "Arathor Revenant"
-        ]
-      ],
-      "intro": "The Drowned Barrow floods to the waist at high tide, and the horn hangs on a bronze hook over the captain's bier, where it's hung for three thousand years. As you reach for it, the barrow wakes. The dead of the watch come up out of the water in their green-bronze mail, and they don't speak, and they won't let the horn leave the barrow without a fight.",
-      "between": [
-        "The first shades sink back into the flood. Outside, very faintly, you can hear Morag piping on the cliff above, to keep the rest of them listening.",
-        "Two revenants in captain's mail come out from behind the bier, with their swords drawn. They stand between you and the horn the way they've stood on the cliffs, as if nothing could move them."
-      ],
-      "won": "The barrow is quiet, and the water's going out. You lift the horn down off its hook, and it's cracked along its whole length, and it sighs in your hands as the wind comes in through the barrow door. The dead you fought are lying in the water, and they're already getting up again. They'll be on the cliffs tonight, as they've been every night.",
-      "objective": "wc_rw_barrow",
-      "where": "the Drowned Barrow",
-      "chain": "relief_of_the_watch"
-    },
-    "wc_rw_relief": {
-      "zone": "Arathi East",
-      "at": [
-        184,
-        49
-      ],
-      "radius": 3,
-      "level": 40,
-      "scales": false,
-      "waves": [
-        [
-          "Barrow Shade",
-          "Barrow Shade",
-          "Arathor Revenant"
-        ],
-        [
-          "Arathor Revenant",
-          "Barrow Shade",
-          "Arathor Revenant"
-        ],
-        [
-          "Arathor Revenant",
-          "Arathor Revenant",
-          "Barrow Shade"
-        ]
-      ],
-      "intro": "At dusk the watch comes up out of the barrows along the whole coast and forms ranks at the Far Cairn, hundreds of them, in green-bronze mail, facing the sea. Morag tunes her pipes, and plays the lament, and the ranks go still. You lift the mended horn, and sound it, and say the words of the relief. Most of the ranks bow their heads. Some of them, the oldest, don't believe it, and draw their swords.",
-      "between": [
-        "The first who wouldn't believe it fall, and the ranks behind them haven't moved. Morag is still playing, with tears running into her collar.",
-        "You sound the horn again, and say the words again, louder. More of them lay their swords down on the grass, but the last few come on, slowly, as if they're tired of fighting too."
-      ],
-      "won": "The last of them lower their swords. Then, rank by rank, from the cliff edge back, the watch of Arathor kneels, and lays its weapons on the grass, and lies down, and is gone. Morag plays the last notes of the lament over an empty headland. For the first time in three thousand years, nobody is watching the coast, and it's all right.",
-      "objective": "wc_rw_relief",
-      "where": "the Far Cairn",
-      "chain": "relief_of_the_watch"
-    },
     "lev_grandmother_coil": {
       "zone": "The Kelp Halls",
       "at": [
@@ -7361,6 +6326,1216 @@
       "objective": "rq_mizan_black_water",
       "where": "the stilt shelter at the edge of Black Water",
       "recruit": "mizan_tideweaver"
+    },
+    "wc_kolkar_landing": {
+      "zone": "Northern Barrens",
+      "at": [
+        232,
+        223
+      ],
+      "radius": 3,
+      "level": 15,
+      "scales": false,
+      "waves": [
+        [
+          "Southsea Brigand",
+          "Southsea Brigand"
+        ],
+        [
+          "Southsea Cannoneer",
+          "Southsea Brigand"
+        ],
+        [
+          "Kolkar Raider",
+          "Southsea Cannoneer",
+          "Southsea Brigand"
+        ]
+      ],
+      "intro": "A longboat grinds onto the sand of the Merchant Coast after dark, and Southsea hands start rolling crates up the beach by lantern light. Musket stocks stick out of the straw in the open ones. They see you a moment after you see them.",
+      "between": [
+        "The brigands fall back behind the crates and a cannoneer drags a swivel gun round to face the dunes. Somebody on the boat is shouting at them to hurry.",
+        "Hooves on the dunes: the Kolkar have come down to collect their guns, right on time, and they don't like what they find on the beach."
+      ],
+      "won": "The beach is quiet again, the longboat drifting off empty on the tide. Among the musket crates is a smaller one, packed in oilcloth, and inside it are Darkspear spirit masks, a dozen of them, wrapped one by one like something precious.",
+      "objective": "wc_kolkar_landing",
+      "where": "the Southsea landing on the Merchant Coast",
+      "chain": "who_paid_the_kolkar"
+    },
+    "wc_porter_hall": {
+      "zone": "Arathi Central",
+      "at": [
+        42,
+        43
+      ],
+      "radius": 3,
+      "level": 36,
+      "scales": false,
+      "waves": [
+        [
+          "Boulderfist Mauler",
+          "Boulderfist Mauler"
+        ],
+        [
+          "Boulderfist Shaman",
+          "Boulderfist Mauler"
+        ],
+        [
+          "Boulderfist Mauler",
+          "Boulderfist Shaman",
+          "Boulderfist Mauler"
+        ]
+      ],
+      "intro": "Davie's three crates are where he said they'd be, stacked in the lee of Boulderfist Hall, lids off. A shaman is holding a shard of Underdark crystal up to the light and grinning at it. The ogres round the crates turn as one when you come over the rise.",
+      "between": [
+        "The shaman barks something and the maulers spread out round the crates, as if they've learned exactly what the crystal is worth.",
+        "More of them come out of the hall, dragging clubs. One of them has a Codex shipping tag tied round its wrist like a bracelet."
+      ],
+      "won": "The ogres are down and the crates are still there, two of them full and the third half empty. Each one has the Codex's stencil on the side and a number in chalk underneath, in a postman's tidy hand.",
+      "objective": "wc_porter_hall",
+      "where": "the crates in the lee of Boulderfist Hall",
+      "chain": "porter_forty_one"
+    },
+    "wc_crown_tithe": {
+      "zone": "The Coffer Ring",
+      "at": [
+        108,
+        161
+      ],
+      "radius": 3,
+      "level": 20,
+      "scales": false,
+      "waves": [
+        [
+          "Tithe Yard Legionary",
+          "Cargo Lifter Construct"
+        ],
+        [
+          "Tithe Yard Legionary",
+          "Yard Gravity Binder"
+        ],
+        [
+          "Tithe Yard Inquisitor",
+          "Tithe Yard Legionary",
+          "Cargo Lifter Construct"
+        ]
+      ],
+      "intro": "A cart is being unloaded in the Tithe Yards as you come in, crystal still rough from the cut, and a brass tag swinging from its trace. The tally-master's desk is under an awning at the yard's end, the book open on it. The legionaries on the gate move to stop you.",
+      "between": [
+        "The constructs lumber round the stacked crates and a binder starts to pull at the ground under your feet. Somebody is shouting for the inquisitor.",
+        "The inquisitor comes out of the yard office with a hand already raised. Behind him the tally-master has grabbed the book and is looking for somewhere to hide it."
+      ],
+      "won": "The yard's quiet, the cart half unloaded and the tally-master gone over the back wall without his book. It's on the desk under the awning, open at today's date, and every line on the page carries the crown and the lance.",
+      "objective": "wc_crown_tithe",
+      "where": "the tally-master's desk in the Tithe Yards",
+      "chain": "crown_and_lance"
+    },
+    "wc_count_darrowshire": {
+      "zone": "Eastern Plaguelands East",
+      "at": [
+        35,
+        124
+      ],
+      "radius": 3,
+      "level": 60,
+      "scales": false,
+      "waves": [
+        [
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul"
+        ],
+        [
+          "Carrion Bat",
+          "Darrowshire Ghoul",
+          "Carrion Bat"
+        ],
+        [
+          "Plague-Rotted Bear",
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul"
+        ]
+      ],
+      "intro": "The cellar door under Darrowshire's old chapel hangs open, and a tarp is stretched across the stairs to keep the rain out. Somebody has lived down there, with a camp stove, a cot and a row of tins lined up by size. The ghouls in the street have smelled the same thing you have, and they're coming back for the rest of it.",
+      "between": [
+        "The ghouls drag at the tarp and the stove goes over with a clang. Bats come down out of the chapel roof to see what the noise is.",
+        "A plague-rotted bear shoulders in through the chapel door, too big for it, and two more ghouls come down the stairs behind it."
+      ],
+      "won": "The cellar's quiet again. There's no body on the cot and no bones under it. Tucked behind a loose stone by the stove is a notebook wrapped in oilcloth, every page ruled into columns of date, place and reading, and every reading a zero. The last page isn't a reading. It's a note in Ukrainian with careful English underneath, saying he's gone west to the Bulwark because the Forsaken burn their dead there and somebody ought to count the smoke.",
+      "objective": "wc_count_darrowshire",
+      "where": "the camp under Darrowshire's chapel",
+      "chain": "the_long_count"
+    },
+    "wc_ash_village": {
+      "zone": "Winterspring East",
+      "at": [
+        151,
+        41
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Winterfall Runner",
+          "Winterfall Ravager"
+        ],
+        [
+          "Winterfall Mystic",
+          "Winterfall Ravager",
+          "Winterfall Runner"
+        ],
+        [
+          "Winterfall Rot-Tender",
+          "Winterfall Ravager",
+          "Winterfall Mystic"
+        ]
+      ],
+      "intro": "The Winterfall village sits low by the creek behind a fence of sharpened birch, and there's a pen at the back with a roof of hides. The fire in the middle is burning black, and the furbolgs round it are passing a pot of sap from hand to hand. They see you at the fence, and they don't wait to ask why you've come.",
+      "between": [
+        "The runners go down and a mystic starts shrieking at the fire, and more Winterfall come out of the huts with their eyes gone dark.",
+        "A rot-tender comes out of the pen at the back carrying a clay pot, and the last of the village closes round you."
+      ],
+      "won": "The village is quiet except for the creek. In the pen at the back, under the hide roof, a Timbermaw lies curled on his side in the straw, a long time dead, his fur grey with sap. He's holding a carving in both paws, a small bear's face, half finished, with a scar cut across its lip. Round the base, over and over, he's scratched the same Timbermaw sign, and the sign is his own name.",
+      "objective": "wc_ash_village",
+      "where": "the pen behind Winterfall Village",
+      "chain": "the_last_face"
+    },
+    "wc_post_hoard": {
+      "zone": "Tempest Shallows",
+      "at": [
+        183,
+        104
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Wreckpicker Murloc",
+          "Wreckpicker Murloc"
+        ],
+        [
+          "Shallows Snapper",
+          "Wreckpicker Murloc",
+          "Wreckpicker Murloc"
+        ],
+        [
+          "Bargebreaker Crab",
+          "Wreckpicker Murloc",
+          "Shallows Snapper"
+        ]
+      ],
+      "intro": "The nest is built into the ribs of an old wreck in the surf, and it glitters with bottle glass, buckles and a ship's bell. There's a heap of brass canisters stacked up in the middle of it like eggs. The murlocs guarding it start burbling before you're halfway across the sand.",
+      "between": [
+        "The first of the wreckpickers go down in the shallows, and the snappers that feed off their leavings come up out of the water to see what's dead.",
+        "Something huge shifts under the wreck's hull, and a bargebreaker crab drags itself out of the surf with the last of the murlocs behind it."
+      ],
+      "won": "The nest is yours. Fourteen canisters are stacked in the middle of it, and most of them are still sealed. One has been opened and pecked at, and the letter inside is too wet to read except for its first line, which is the same as all the others.",
+      "objective": "wc_post_hoard",
+      "where": "the wreckpickers' nest on the Tempest Shallows",
+      "chain": "wrong_days"
+    },
+    "wc_l7_ford": {
+      "zone": "Western Plaguelands North",
+      "at": [
+        165,
+        66
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Scarlet War Hound",
+          "Scarlet Sentry",
+          "Scarlet War Hound"
+        ],
+        [
+          "Hearthglen Inquisitor",
+          "Scarlet Crossbowman",
+          "Scarlet Sentry"
+        ],
+        [
+          "Hearthglen Inquisitor",
+          "Hearthglen Inquisitor",
+          "Scarlet War Hound"
+        ]
+      ],
+      "intro": "The ford is black water and moonless sky, exactly as the chalk said. You're early, and so, it turns out, are they: hounds on the far bank with their noses down, and lanterns hooded in the reeds. Somebody told the Crusade about the new moon.",
+      "between": [
+        "The hounds go down in the shallows and the lanterns open all at once. Inquisitors, and crossbows behind them, waiting for a big man who isn't you.",
+        "The last of them come splashing out of the reeds, and one of them is shouting a name over and over, and the name is Murphy."
+      ],
+      "won": "The ford is quiet. On the far bank, hung on a willow branch like a coat on a peg, is an ironworker's tool belt: a spud wrench, a bull pin, a stub of blue chalk. Big bootprints go down into the river and don't come out on this side. They don't come out anywhere you can see.",
+      "objective": "wc_l7_ford",
+      "where": "the Thondroril ford",
+      "chain": "local_seven"
+    },
+    "wc_l7_pier": {
+      "zone": "Steamwheedle Port",
+      "at": [
+        78,
+        75
+      ],
+      "radius": 3,
+      "level": 56,
+      "scales": false,
+      "waves": [
+        [
+          "Southsea Swabbie",
+          "Southsea Powdermonkey",
+          "Southsea Swabbie"
+        ],
+        [
+          "Southsea Rigger",
+          "Southsea Netcaster",
+          "Southsea Swabbie"
+        ],
+        [
+          "Southsea Cannoneer",
+          "Southsea Rigger",
+          "Southsea Brigand"
+        ]
+      ],
+      "intro": "The Southsea come in under the lighthouse pier at slack tide, in two rowboats, to steal Tony's rivets. They have clearly done this before. One of them is carrying a sack with RIVETS painted on it, which is either very honest or very stupid.",
+      "between": [
+        "The swabbies go in the water and the riggers come up the pilings like cats, with nets.",
+        "A cannoneer drags a swivel gun to the end of the pier and starts loading it with Tony's own rivets."
+      ],
+      "won": "The pier's clear, the rowboats are drifting off empty and the rivet sack is back on the quay. Up on the scaffold Tony Medeiros is applauding, slowly, with both hands over his head.",
+      "objective": "wc_l7_pier",
+      "where": "the lighthouse pier at Steamwheedle Port",
+      "chain": "local_seven"
+    },
+    "wc_l7_slipway": {
+      "zone": "The Ascendant Bastions",
+      "at": [
+        154,
+        182
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Yard Overseer",
+          "Slipway Repair-Drone",
+          "Slipway Repair-Drone"
+        ],
+        [
+          "Keel Construct",
+          "Yard Overseer"
+        ],
+        [
+          "Yard Overseer",
+          "Keel Construct",
+          "Slipway Repair-Drone"
+        ]
+      ],
+      "intro": "Marcus's hull is on the third slipway, under the lamps, and the repair-drones are already crawling over it looking for his work. An overseer walks behind them with a slate, ticking seams off. Every tick is a weak seam made good, and every good seam is a ship that flies.",
+      "between": [
+        "The drones fall off the hull in pieces and the overseer starts shouting for the keel constructs.",
+        "More drones come up the slipway, and a second overseer with a fresh slate."
+      ],
+      "won": "The slipway's quiet and the slates are in the water. On the third hull, along the keel, every one of Marcus's seams is still there, neat as stitching, and every one of them is wrong.",
+      "objective": "wc_l7_slipway",
+      "where": "the third slipway",
+      "chain": "local_seven"
+    },
+    "wc_rel_last_hunt": {
+      "zone": "The West Steppes",
+      "at": [
+        82,
+        60
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Golden Edge Wolf",
+          "Golden Edge Wolf"
+        ],
+        [
+          "Grassland Kite",
+          "Golden Edge Wolf",
+          "Grassland Kite"
+        ],
+        [
+          "Golden Edge Wolf",
+          "Golden Edge Wolf",
+          "Golden Edge Wolf"
+        ]
+      ],
+      "intro": "Aigerim rides out onto the Golden Edge at first light with the eagle on her fist, and you ride beside her. She pulls the hood and the eagle goes up in three beats, higher than you'd believe, a speck, and then she stoops. A wolf breaks from the grass, and then the whole pack does.",
+      "between": [
+        "The eagle is on the first wolf before it's taken four strides, and the pack turns on you instead. Kites come in low over the grass for whatever's left.",
+        "The pack's old leader comes out of the long grass, grey to the muzzle, and he's brought every wolf he has."
+      ],
+      "won": "The Golden Edge is quiet, and the eagle comes down to Aigerim's fist out of an empty sky and sits there, breathing hard and very pleased with herself. Aigerim doesn't say anything for a long time. Then she says it was a good last hunt, and that her grandfather would have been jealous.",
+      "objective": "wc_rel_last_hunt",
+      "where": "the Golden Edge",
+      "chain": "the_release"
+    },
+    "wc_tm_squawks": {
+      "zone": "Booty Bay",
+      "at": [
+        41,
+        26
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Stormcrest Gull",
+          "Stormcrest Gull"
+        ],
+        [
+          "Admiral Squawks",
+          "Stormcrest Gull"
+        ],
+        [
+          "Admiral Squawks",
+          "Stormcrest Gull",
+          "Stormcrest Gull"
+        ]
+      ],
+      "intro": "Admiral Squawks is standing on the harbour ring's highest piling with his chest out and a goblin's thimble on his head like a hat. When he sees you he screams the only word he knows, which is a very rude one, and the gulls of Booty Bay come down on you like a squall.",
+      "between": [
+        "The gulls scatter, and the Admiral drops off his piling and comes at you himself, beak first, still screaming the word.",
+        "He retreats to the piling, calls his whole crew down again and comes back in for one last pass, with his thimble crooked and his dignity intact."
+      ],
+      "won": "The Admiral gives up all at once, the way gulls do, and stands on a barrel looking at you as if none of this ever happened. Then he hops along the harbour rail to the Baron's balcony, taps the rail three times with his beak and looks back at you, waiting.",
+      "objective": "wc_tm_squawks",
+      "where": "the harbour ring at Booty Bay",
+      "chain": "the_worst_map"
+    },
+    "wc_wed_cake": {
+      "zone": "Winterspring South",
+      "at": [
+        104,
+        85
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Icefall Yeti",
+          "Icefall Yeti"
+        ],
+        [
+          "Meltwater Elemental",
+          "Icefall Yeti",
+          "Icefall Yeti"
+        ],
+        [
+          "Old Meltmaw",
+          "Icefall Yeti"
+        ]
+      ],
+      "intro": "The yetis have the wedding cake, all four tiers of it, on a flat rock at the foot of the glacier, and they're sitting round it in a ring looking at it with enormous respect. One of them is wearing the little sugar groom on his head. They see you, and they all stand up at once.",
+      "between": [
+        "The first yetis go down in a spray of icing, and the meltwater rises off the glacier in a shape that's very protective of the cake.",
+        "Old Meltmaw comes out from under the icefall with the sugar bride in his fist and the top tier under his arm."
+      ],
+      "won": "The yetis are gone and so is the top tier, which Old Meltmaw ate on his way down, sugar bride and all. The other three tiers are intact, cold, and only slightly furry. Cookie is going to say it was always meant to be a three-tier cake.",
+      "objective": "wc_wed_cake",
+      "where": "the foot of the glacier",
+      "chain": "the_wedding"
+    },
+    "wc_dc_shore": {
+      "zone": "Talrendis Landing",
+      "at": [
+        65,
+        74
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Choir-Drowned",
+          "Choir-Drowned"
+        ],
+        [
+          "Drowned Hound",
+          "Choir-Drowned",
+          "Choir-Drowned"
+        ],
+        [
+          "Choir-Drowned",
+          "Choir-Drowned",
+          "Drowned Hound"
+        ]
+      ],
+      "intro": "The tide goes out further than it should, all at once, and the singing starts under the water, very sweet and very far off. Then the sea comes back, and it brings people with it. They walk up the Landing Shore in their sailors' clothes with their eyes open and their mouths moving, and they're singing the same hymn.",
+      "between": [
+        "The first of them fall in the shallows and keep singing with their faces in the water. More are walking up out of the surf, and one of them is wearing a goblin's harbour cap.",
+        "Something four-legged comes up out of the sea behind them, drowned and grinning, and the hymn gets louder."
+      ],
+      "won": "The shore is quiet and the tide is where it should be. The drowned lie on the sand with their mouths still open, and every one of them is facing out to sea, toward the drowned city.",
+      "objective": "wc_dc_shore",
+      "where": "the Landing Shore at Talrendis",
+      "chain": "the_drowned_choir"
+    },
+    "wc_dc_court": {
+      "zone": "East Azshara",
+      "at": [
+        176,
+        109
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Court Tormented",
+          "Choir-Drowned",
+          "Choir-Drowned"
+        ],
+        [
+          "Choir-Drowned",
+          "Choir-Drowned",
+          "Court Tormented"
+        ],
+        [
+          "The Choirmaster",
+          "Choir-Drowned"
+        ]
+      ],
+      "intro": "The drowned court of Zin-Azshari is full of the choir, rank on rank of the sea's dead standing in their rotted finery and their sailors' oilskins side by side, singing. At the front, on the steps of the court, a Highborne choirmaster in a drowned silk robe beats time with a hand that has no skin left on it. As you walk in, the hymn changes, and you hear a name in it you know.",
+      "between": [
+        "The front ranks fall and the ones behind step forward into their places without missing a note. The choirmaster hasn't turned round.",
+        "The choirmaster lowers his hand, and the whole choir stops, at once, and turns to look at you. Then he does turn round."
+      ],
+      "won": "The choirmaster comes apart in a cloud of silt and silk, and the choir stops singing all at once, for the first time in three years. In the silence you can hear the sea, very ordinary, slapping on the court's steps. The drowned sit down where they stand, one by one, like tired people at the end of a long night.",
+      "objective": "wc_dc_court",
+      "where": "the drowned court of Zin-Azshari",
+      "chain": "the_drowned_choir"
+    },
+    "wc_gt_lift": {
+      "zone": "The Aspen Wilderness",
+      "at": [
+        106,
+        4
+      ],
+      "radius": 3,
+      "level": 31,
+      "scales": false,
+      "waves": [
+        [
+          "Redscrub Scavenger",
+          "Redscrub Scavenger"
+        ],
+        [
+          "Ashcrown Raven",
+          "Redscrub Scavenger",
+          "Ashcrown Raven"
+        ],
+        [
+          "Seam-Struck Kodo",
+          "Redscrub Scavenger"
+        ]
+      ],
+      "intro": "A white goat with one bent horn is standing on the very top of the Broken Lift's tower, on a beam about as wide as a hand, chewing. The scavengers of the lift yard have her cornered, or think they do. They're circling the tower's foot and yapping up at her, and she's looking down at them the way a duchess looks at a puddle.",
+      "between": [
+        "The first of the scavengers go down. The goat hasn't stopped chewing, and she's moved one foot to get a better view.",
+        "Something big comes stamping out of the seam toward the tower, and the goat finally looks interested."
+      ],
+      "won": "The lift yard is quiet. You look up for the goat, and the beam is empty, and a moment later a stone rattles down the cliff from somewhere much higher up. She's on the rim, against the sky, and then she isn't.",
+      "objective": "wc_gt_lift",
+      "where": "the Broken Lift in the Aspen Wilderness",
+      "chain": "the_goat"
+    },
+    "wc_gt_span": {
+      "zone": "Freewind Post",
+      "at": [
+        74,
+        83
+      ],
+      "radius": 3,
+      "level": 32,
+      "scales": false,
+      "waves": [
+        [
+          "Sheerwing Harpy",
+          "Sheerwing Harpy"
+        ],
+        [
+          "Thermal Vulture",
+          "Sheerwing Harpy",
+          "Thermal Vulture"
+        ],
+        [
+          "Sheerwing Rooktender",
+          "Sheerwing Harpy"
+        ]
+      ],
+      "intro": "The goat is in the very middle of the third span, where the bridge sags lowest over nothing at all, eating the handrope. The Sheerwing harpies have spotted her from the Needle's Eye, and they think she's dinner. They come down out of the sun shrieking, and the goat doesn't even look up.",
+      "between": [
+        "The first harpies fall away down the Needles. The goat has eaten another foot of handrope.",
+        "The vultures are circling lower, and the harpies have sent for their rooktender. The goat bleats once, at you, as if you're late."
+      ],
+      "won": "The sky's clear. The goat walks off the far end of the span as if nothing happened, and climbs straight up the side of the goblin cargo balloon tethered at the Landing, and the balloon casts off for the coast. Bridge-Keeper Oda is staring at the chewed handrope as if it's personally insulted her.",
+      "objective": "wc_gt_span",
+      "where": "the rope bridges over Freewind",
+      "chain": "the_goat"
+    },
+    "wc_gt_quay": {
+      "zone": "Booty Bay",
+      "at": [
+        85,
+        26
+      ],
+      "radius": 3,
+      "level": 35,
+      "scales": false,
+      "waves": [
+        [
+          "Spit Scavenger Crab",
+          "Spit Scavenger Crab"
+        ],
+        [
+          "Bloodsail Swab",
+          "Bloodsail Swab"
+        ],
+        [
+          "Bloodsail Swab",
+          "Spit Scavenger Crab",
+          "Bloodsail Swab"
+        ]
+      ],
+      "intro": "The goat has come down off the crane at last, for a cabbage, and the whole East Quay wants her. The crabs off the spit want the cabbage, and a crew of Bloodsail swabs has rowed in under the pilings, because a ship's goat brings luck and a goat that climbs rigging is worth a fortune. They come up the ladders with a net.",
+      "between": [
+        "The crabs scuttle back off the quay. The goat finishes the cabbage and starts on the net.",
+        "More swabs come over the edge with a bigger net. The goat backs up onto a stack of crates, and then onto a higher stack, with great dignity."
+      ],
+      "won": "The Bloodsail are back in their boat, rowing hard, and their net's in the harbour. The goat is on top of the tallest crate on the quay, the one with the Steamwheedle crystal seal on it, the one the crane is about to lift. Durgo shouts something in orcish, and the crane lifts anyway.",
+      "objective": "wc_gt_quay",
+      "where": "the East Quay of Booty Bay",
+      "chain": "the_goat"
+    },
+    "wc_gr_brawl": {
+      "zone": "Booty Bay",
+      "at": [
+        19,
+        36
+      ],
+      "radius": 3,
+      "level": 48,
+      "scales": false,
+      "waves": [
+        [
+          "Bloodsail Swab",
+          "Bloodsail Swab"
+        ],
+        [
+          "Bloodsail Cannoneer",
+          "Bloodsail Swab",
+          "Bloodsail Swab"
+        ],
+        [
+          "Bloodsail Bosun",
+          "Bloodsail Cannoneer"
+        ]
+      ],
+      "intro": "Gorza's review of the Booty Bay inn deck says, in full, stabbed twice, would stay again. You've barely sat down with your notebook when a Bloodsail swab reads it over your shoulder, decides he's one of the stabbings, and takes offence. The whole deck stands up. Somebody throws a chair, and the quay bookie starts taking bets.",
+      "between": [
+        "The first of them go over the rail into the harbour. The bookie shortens your odds.",
+        "The Bloodsail send for their bosun, who's been drinking since noon and is very angry about it. Somebody has started a song."
+      ],
+      "won": "The deck is quiet, apart from the dripping. The swabs are in the harbour, the bosun is under a table, and the barmaid has already started sweeping up the glass as if this happens every night, which it does. You write one word in the notebook, and the word is accurate.",
+      "objective": "wc_gr_brawl",
+      "where": "the inn deck at Booty Bay",
+      "chain": "gorzas_guide"
+    },
+    "wc_eb_ship": {
+      "zone": "Southern Stranglethorn",
+      "at": [
+        89,
+        149
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Bloodsail Swab",
+          "Bloodsail Swab",
+          "Bloodsail Cannoneer"
+        ],
+        [
+          "Bloodsail Bosun",
+          "Bloodsail Swab",
+          "Bloodsail Cannoneer"
+        ],
+        [
+          "Captain Brisa Thornquist",
+          "Bloodsail Swab"
+        ]
+      ],
+      "intro": "The Bloodsail launch is beached in the shallows for careening, and hanging from a gallows-post on its stern is a bronze bell with a street's name cut into the lip, Lantern Row. The Bloodsail ring it before every raid on the Booty Bay road, so the merchants hear it coming and run. Captain Hesper Thornquist stole it off a cartel barge twenty years ago, and she's very fond of it. Her crew sees you coming before you're out of the trees.",
+      "between": [
+        "The first of the crew go down in the shallows. Somebody on the launch rings the bell, and more of them come running down the beach.",
+        "Captain Thornquist drops off the stern into the water with a cutlass in each hand. She doesn't look angry, she looks curious."
+      ],
+      "won": "Captain Thornquist is down, and her crew are swimming for the reef. The bell is still swinging on its post, ringing softly in the wind off the sea. Up close, under twenty years of tar, you can read the name of a street that isn't there any more.",
+      "objective": "wc_eb_ship",
+      "where": "the Bloodsail Shallows",
+      "chain": "the_eighths_bells"
+    },
+    "wc_sh_granary": {
+      "zone": "Western Plaguelands South",
+      "at": [
+        57,
+        117
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Hollow Scarecrow",
+          "Hollow Scarecrow",
+          "Andorhal Skeleton"
+        ],
+        [
+          "Hollow Scarecrow",
+          "Hollow Scarecrow",
+          "Hollow Scarecrow"
+        ],
+        [
+          "The Harvestman",
+          "Hollow Scarecrow"
+        ]
+      ],
+      "intro": "Behind Andorhal's broken granary there's a field that shouldn't be there, green and tall in the middle of the ash, and it's full of scarecrows. There are hundreds, in rows, all facing the granary door, all dressed in somebody's clothes. As you step into the first row, every head in the field turns toward you at once, with a sound like wind in dry corn.",
+      "between": [
+        "The nearest of them fall apart into straw and old coats. Further back in the rows, more of them have started walking.",
+        "The granary door opens. Something very tall comes out with a scythe over its shoulder, and a sack of seed at its hip, and it's whistling."
+      ],
+      "won": "The Harvestman falls in a heap of straw and grain, and the whistling stops. All across the field, row by row, the scarecrows fall over, softly, like people sitting down. Somewhere very far away, in fields on three continents, you know that the same thing has just happened.",
+      "objective": "wc_sh_granary",
+      "where": "the field behind Andorhal's granary",
+      "chain": "the_scarecrow_harvest"
+    },
+    "wc_bo_bar": {
+      "zone": "The Saltgrave",
+      "at": [
+        49,
+        73
+      ],
+      "radius": 3,
+      "level": 43,
+      "scales": false,
+      "waves": [
+        [
+          "Saltgrave Crab",
+          "Saltgrave Crab"
+        ],
+        [
+          "Gravegull",
+          "Gravegull",
+          "Saltgrave Crab"
+        ],
+        [
+          "Saltgrave Crab",
+          "Gravegull",
+          "Saltgrave Crab"
+        ]
+      ],
+      "intro": "Out on the landing bar, with the tide coming in round him, a scruffy grey terrier with one ear is standing on a rock, barking his head off. The crabs of the Saltgrave have come up out of the shallows round his rock, and the gulls are circling. He's old, and he's tired, and he's clearly decided that if he's going to go, he's going to go loud. Then he sees you, and his tail goes.",
+      "between": [
+        "The first crabs go back into the surf. Bosun barks at them all the way down, very pleased with himself.",
+        "The gulls come in low, screaming, and Bosun ducks behind your boots, and keeps barking from there."
+      ],
+      "won": "The bar's clear, and the tide's up to your knees. Bosun picks his way down off his rock with great care, sniffs your boots, sneezes, and trots off toward the camp on the shore without looking back, as if he'd known you were coming all along.",
+      "objective": "wc_bo_bar",
+      "where": "the landing bar off Saltspur",
+      "chain": "a_dog_called_bosun"
+    },
+    "wc_ec_moonwell": {
+      "zone": "Ashenvale West",
+      "at": [
+        107,
+        90
+      ],
+      "radius": 3,
+      "level": 27,
+      "scales": false,
+      "waves": [
+        [
+          "Satyr Trickster",
+          "Satyr Trickster"
+        ],
+        [
+          "Satyr Soulstealer",
+          "Satyr Trickster",
+          "Satyr Ravager"
+        ],
+        [
+          "Satyr Ravager",
+          "Satyr Soulstealer"
+        ]
+      ],
+      "intro": "Hana Kovarova sits on a stone by the moonwell with her violin under her chin, playing something slow and very sad, and she doesn't stop when she sees you. Out of the dark under the trees come the satyrs, drawn by the music the way moths come to a lamp. They're dancing, horribly, and they're getting closer to her with every bar.",
+      "between": [
+        "The first of them fall, and Hana keeps playing, because she says if she stops they'll all come at once. Her bow hand is shaking.",
+        "More of them come out of the trees, bigger ones, with their eyes on the violin. Hana moves on to the next movement, faster."
+      ],
+      "won": "The last satyr runs back into the dark, and Hana plays the final chord and lets it ring over the water. Then she puts the violin down and sits with her head in her hands for a while. When she looks up, she asks who sent you, and when you tell her, she laughs and cries at once.",
+      "objective": "wc_ec_moonwell",
+      "where": "the moonwell in Ashenvale",
+      "chain": "the_empty_chair"
+    },
+    "wc_kt_orchard": {
+      "zone": "Western Hillsbrad",
+      "at": [
+        134,
+        115
+      ],
+      "radius": 3,
+      "level": 21,
+      "scales": false,
+      "waves": [
+        [
+          "Orchard Wasp",
+          "Orchard Wasp"
+        ],
+        [
+          "Giant Spider",
+          "Orchard Wasp",
+          "Orchard Wasp"
+        ],
+        [
+          "Orchard Wasp",
+          "Giant Spider",
+          "Orchard Wasp"
+        ]
+      ],
+      "intro": "Pip flew the kite off the hill above the orchard to show it really flies, and the wind took it and dropped it into the top of the oldest apple tree, right beside the wasps' nest. The wasps aren't pleased. Pip is standing at the bottom of the tree in tears, saying he's sorry, over and over, to the kite.",
+      "between": [
+        "The first of the wasps fall in the grass. The nest is humming like a kettle, and more are coming out.",
+        "Something with too many legs comes down the trunk toward the kite, interested in the ribbons."
+      ],
+      "won": "The orchard is quiet, apart from Pip, who has stopped crying and started cheering. You climb up and unhook the kite, and it's barely torn, just one more ribbon frayed. Pip says that one can be his, because he flew it highest.",
+      "objective": "wc_kt_orchard",
+      "where": "the Hillsbrad orchard",
+      "chain": "the_kite"
+    },
+    "wc_kt_gardens": {
+      "zone": "The Crownlands",
+      "at": [
+        26,
+        82
+      ],
+      "radius": 3,
+      "level": 23,
+      "scales": false,
+      "waves": [
+        [
+          "Runaway Topiary",
+          "Gilded Peafowl"
+        ],
+        [
+          "Menagerie Ape",
+          "Runaway Topiary"
+        ],
+        [
+          "Runaway Topiary",
+          "Menagerie Ape",
+          "Gilded Peafowl"
+        ]
+      ],
+      "intro": "The skiff comes in over the Crownlands, and the wind off the drop snatches the kite out of your hands and carries it into the Hanging Gardens. It comes down on a hedge clipped into the shape of a swan, which turns its head to look at it. All over the garden, the topiary is waking up, and the menagerie ape has seen the ribbons.",
+      "between": [
+        "The first hedge-beast goes down in a shower of clippings. The ape has the kite's tail in one fist.",
+        "The peafowl are screaming, the topiary swan is advancing, and the ape is trying to eat a ribbon."
+      ],
+      "won": "The gardens are still. The ape has dropped the kite and gone up a tree to sulk, and the swan hedge has gone back to being a hedge. The kite is muddy and every ribbon on its tail is full of writing, and Ardenhall's meadow is just across the bridge.",
+      "objective": "wc_kt_gardens",
+      "where": "the Hanging Gardens of the Crownlands",
+      "chain": "the_kite"
+    },
+    "wc_re_pits": {
+      "zone": "Central Stranglethorn",
+      "at": [
+        151,
+        101
+      ],
+      "radius": 3,
+      "level": 34,
+      "scales": false,
+      "waves": [
+        [
+          "Gurbashi Beast-Drover",
+          "Gurbashi Beast-Drover"
+        ],
+        [
+          "Gurbashi Gatekeeper",
+          "Bloodvine Raptor",
+          "Gurbashi Beast-Drover"
+        ],
+        [
+          "Gurbashi Gatekeeper",
+          "Gurbashi Gatekeeper"
+        ]
+      ],
+      "intro": "The egg cracks in your bag on the road past the Gurubashi flats, and a hatchling the length of your forearm climbs out, looks at you, and screams. The beast-drovers on the flats hear it. They know a Sunscale scream when they hear one, and that one's worth a purse in the arena pits, and they come running with nets and poles.",
+      "between": [
+        "The first drovers go down in the grass. The hatchling has climbed onto your shoulder and is screaming at them in a very small voice.",
+        "The arena's gatekeepers come out to see what the noise is about. The hatchling bites one on the ankle, very hard, and looks enormously pleased with herself."
+      ],
+      "won": "The flats are quiet. The hatchling climbs down off your shoulder, eats a drover's glove, and climbs back into your bag with her head sticking out. She's decided where she lives, and it's with you.",
+      "objective": "wc_re_pits",
+      "where": "the Gurubashi flats",
+      "chain": "snap"
+    },
+    "wc_re_nest": {
+      "zone": "Southern Barrens",
+      "at": [
+        222,
+        100
+      ],
+      "radius": 3,
+      "level": 36,
+      "scales": false,
+      "waves": [
+        [
+          "Sunscale Stalker",
+          "Sunscale Lashtail"
+        ],
+        [
+          "Sunscale Lashtail",
+          "Sunscale Stalker",
+          "Sunscale Lashtail"
+        ],
+        [
+          "Razorbeak the Nestbreaker"
+        ]
+      ],
+      "intro": "At the edge of the raptor grounds, Snap goes quiet in your bag for the first time since she hatched, and puts her head up, and sniffs. The Sunscale flock smell her, and they smell you, and they come out of the long grass to see which of you is the thief. Beastcaller Nira said this would happen. Hold your ground and don't run, and don't hurt the Nest-Mother.",
+      "between": [
+        "The flock's young males back off into the grass, hissing. Snap is answering them, very loudly, from your shoulder.",
+        "The flock scatters all at once, and the Nest-Mother crouches over her clutch. Something big is coming through the grass, the one that robs nests, and it's come for the eggs."
+      ],
+      "won": "Razorbeak the Nestbreaker is down. The Nest-Mother stands up from her clutch, walks over very slowly, and puts her nose against Snap's. Snap climbs down off your shoulder and goes and stands under her, between her feet. Then she turns round and screams at you once, and you think that's goodbye.",
+      "objective": "wc_re_nest",
+      "where": "the raptor grounds of the Southern Barrens",
+      "chain": "snap"
+    },
+    "wc_dg_catalogue": {
+      "zone": "Badlands South",
+      "at": [
+        151,
+        130
+      ],
+      "radius": 3,
+      "level": 43,
+      "scales": false,
+      "waves": [
+        [
+          "Cataloguing Construct",
+          "Petrified Husk"
+        ],
+        [
+          "Keeper's Stoneward",
+          "Cataloguing Construct"
+        ],
+        [
+          "Catalogue Keeper",
+          "Cataloguing Construct"
+        ]
+      ],
+      "intro": "Priya wanted to know if the runes on the tooth matched the marks on the Catalogue Ground's stones, so you've brought it to the edge of the ground to compare. The constructs notice. A cataloguing construct turns its great stone head toward the tooth, and its runes light up the same colour as the tooth's, and it says something in a voice like a quarry. It seems to think the tooth is overdue.",
+      "between": [
+        "The first construct falls apart into neat, labelled pieces. Another one is already walking over with a stone tablet, and it looks like a form.",
+        "The Catalogue Keeper itself rises from its plinth, holding out one enormous hand for the tooth. It has the patience of something that's been waiting since before the dwarves."
+      ],
+      "won": "The constructs are still, and the tooth's runes have gone dark again. Priya has written down every mark on every stone, very fast, and she's laughing. She says the runes on the tooth aren't a curse or a prayer. She thinks they're a shelf number.",
+      "objective": "wc_dg_catalogue",
+      "where": "the Catalogue Ground of the Badlands",
+      "chain": "the_tooth"
+    },
+    "wc_fy_landing": {
+      "zone": "Silverpine South",
+      "at": [
+        129,
+        39
+      ],
+      "radius": 3,
+      "level": 22,
+      "scales": false,
+      "waves": [
+        [
+          "Drowned Deckhand",
+          "Drowned Deckhand"
+        ],
+        [
+          "Carrion Bird",
+          "Drowned Deckhand",
+          "Carrion Bird"
+        ],
+        [
+          "Drowned Ferryman",
+          "Drowned Deckhand"
+        ]
+      ],
+      "intro": "At midnight a bell rings out on the lake where no bell is, and a ferry comes out of the mist, low in the water, with its lamps lit green. The drowned crew stand at the rail with their ropes ready, and on the deck behind them the passengers are waiting in rows, facing the shore. As the ferry bumps the landing, the crew step down onto the boards. They're looking at the ticket in your hand.",
+      "between": [
+        "The first of the crew fall back into the water without a splash. On the deck, the passengers haven't moved.",
+        "The ferryman steps down onto the landing, tall and dripping, with his hand out, palm up, for the fare. It's the same hand he's held out for twenty years."
+      ],
+      "won": "You put Bill's ticket into the ferryman's hand, and he punches it, very carefully, with a little brass punch from his coat. Then he nods, and steps back aboard. The ferry pulls away into the mist with its green lamps going out one by one, and settles, and goes down, the way it should have twenty years ago. On the landing there are three pairs of shoes, side by side, and they're dry.",
+      "objective": "wc_fy_landing",
+      "where": "the Decrepit Ferry landing",
+      "chain": "the_last_crossing"
+    },
+    "wc_rw_barrow": {
+      "zone": "Arathi East",
+      "at": [
+        35,
+        41
+      ],
+      "radius": 3,
+      "level": 38,
+      "scales": false,
+      "waves": [
+        [
+          "Barrow Shade",
+          "Barrow Shade"
+        ],
+        [
+          "Arathor Revenant",
+          "Tidecrawler",
+          "Barrow Shade"
+        ],
+        [
+          "Arathor Revenant",
+          "Arathor Revenant"
+        ]
+      ],
+      "intro": "The Drowned Barrow floods to the waist at high tide, and the horn hangs on a bronze hook over the captain's bier, where it's hung for three thousand years. As you reach for it, the barrow wakes. The dead of the watch come up out of the water in their green-bronze mail, and they don't speak, and they won't let the horn leave the barrow without a fight.",
+      "between": [
+        "The first shades sink back into the flood. Outside, very faintly, you can hear Morag piping on the cliff above, to keep the rest of them listening.",
+        "Two revenants in captain's mail come out from behind the bier, with their swords drawn. They stand between you and the horn the way they've stood on the cliffs, as if nothing could move them."
+      ],
+      "won": "The barrow is quiet, and the water's going out. You lift the horn down off its hook, and it's cracked along its whole length, and it sighs in your hands as the wind comes in through the barrow door. The dead you fought are lying in the water, and they're already getting up again. They'll be on the cliffs tonight, as they've been every night.",
+      "objective": "wc_rw_barrow",
+      "where": "the Drowned Barrow",
+      "chain": "relief_of_the_watch"
+    },
+    "wc_rw_relief": {
+      "zone": "Arathi East",
+      "at": [
+        184,
+        49
+      ],
+      "radius": 3,
+      "level": 40,
+      "scales": false,
+      "waves": [
+        [
+          "Barrow Shade",
+          "Barrow Shade",
+          "Arathor Revenant"
+        ],
+        [
+          "Arathor Revenant",
+          "Barrow Shade",
+          "Arathor Revenant"
+        ],
+        [
+          "Arathor Revenant",
+          "Arathor Revenant",
+          "Barrow Shade"
+        ]
+      ],
+      "intro": "At dusk the watch comes up out of the barrows along the whole coast and forms ranks at the Far Cairn, hundreds of them, in green-bronze mail, facing the sea. Morag tunes her pipes, and plays the lament, and the ranks go still. You lift the mended horn, and sound it, and say the words of the relief. Most of the ranks bow their heads. Some of them, the oldest, don't believe it, and draw their swords.",
+      "between": [
+        "The first who wouldn't believe it fall, and the ranks behind them haven't moved. Morag is still playing, with tears running into her collar.",
+        "You sound the horn again, and say the words again, louder. More of them lay their swords down on the grass, but the last few come on, slowly, as if they're tired of fighting too."
+      ],
+      "won": "The last of them lower their swords. Then, rank by rank, from the cliff edge back, the watch of Arathor kneels, and lays its weapons on the grass, and lies down, and is gone. Morag plays the last notes of the lament over an empty headland. For the first time in three thousand years, nobody is watching the coast, and it's all right.",
+      "objective": "wc_rw_relief",
+      "where": "the Far Cairn",
+      "chain": "relief_of_the_watch"
+    },
+    "wc_lc_beam": {
+      "zone": "Western Mulgore",
+      "at": [
+        132,
+        129
+      ],
+      "radius": 3,
+      "level": 60,
+      "scales": false,
+      "waves": [
+        [
+          "Hollowed Plainstrider",
+          "Seam Hound"
+        ],
+        [
+          "Penitent Brave",
+          "Seam Hound",
+          "Seam Hound"
+        ],
+        [
+          "Boneknit Kodo",
+          "Penitent Brave"
+        ]
+      ],
+      "intro": "The caravan went over here on its way out of the city, and nobody's been back for it. Bedding and cook pots have sunk half into the grass. One wagon was carrying drums, and you can see a horn case strapped under its seat, just where Hotah said. Something that used to be a plainstrider lifts its head out of the wreck and looks at you with too many eyes.",
+      "between": [
+        "The hounds come through the long grass without a sound. A brave walks behind them with his hands open, and he's crying while he does it.",
+        "The ground shakes. A kodo gets up out of the ditch in the wrong order, back legs first."
+      ],
+      "won": "The plain goes quiet again. The horn case comes free with one pull and the stick's inside it, wrapped in a child's blanket. There are eleven old notches down one side of it, one for each time the call's gone round the world. The other side is clean.",
+      "objective": "wc_lc_beam",
+      "where": "the overturned caravan on the plain",
+      "chain": "the_long_call"
+    },
+    "wc_lc_wall": {
+      "zone": "The Hivelands",
+      "at": [
+        96,
+        107
+      ],
+      "radius": 3,
+      "level": 60,
+      "scales": false,
+      "waves": [
+        [
+          "Hive Scuttler",
+          "Hive Longleg",
+          "Hive Scuttler"
+        ],
+        [
+          "Hive Shieldhead",
+          "Row Spitter"
+        ],
+        [
+          "Word-Carrier",
+          "Hive Shieldhead",
+          "Hive Wasp"
+        ]
+      ],
+      "intro": "The beat comes out of the wall in front of you. Hundreds of them are clinging to it, knocking their heads on the crystal together, and they're one beat short every time. They get to the end, they stop, and they start again. It's the saddest thing you've heard in this desert. Then one of them notices there's somebody new to ask.",
+      "between": [
+        "The knocking doesn't stop while you fight. The ones on the wall are still counting.",
+        "Something bigger pushes out between the crystals. It opens its mouth, and Hanu's drum comes out of it."
+      ],
+      "won": "The last one falls against the wall and its head hits the crystal once. The whole wall goes still. Then, very slowly, they start again from the beginning, and this time they get the last beat right. It's a turn of the Long Call, and it's exactly how Elder Hanu plays it.",
+      "objective": "wc_lc_wall",
+      "where": "the Practice Wall in the Hivelands",
+      "chain": "the_long_call"
+    },
+    "wc_lc_grave": {
+      "zone": "Eastern Plaguelands East",
+      "at": [
+        86,
+        55
+      ],
+      "radius": 3,
+      "level": 60,
+      "scales": false,
+      "waves": [
+        [
+          "Blackwood Drowned",
+          "Carrion Bat"
+        ],
+        [
+          "Blackwood Snapjaw",
+          "Blackwood Drowned",
+          "Blackwood Drowned"
+        ],
+        [
+          "Blighted Warhorse",
+          "Darrowshire Spirit",
+          "Blackwood Drowned"
+        ]
+      ],
+      "intro": "The cairn's where Moll said, on the west side of the lake, with a drum hoop set in the top of it like a wreath. It's been dug at. Wet prints go down from the stones to the water and they don't come back up. The surface of the lake is moving, though there's no wind.",
+      "between": [
+        "More of them walk up out of the shallows, and something with a shell comes with them.",
+        "Hooves on the road. It's a grey horse with an empty saddle, and it's a long time dead."
+      ],
+      "won": "The horse goes down last, and it's wearing a tauren saddle. There's a bag on it that's been strapped shut for three years. Inside is a roll of hide as long as you are, marked from end to end in beats, each line in a different hand. He never lost it. He'd got two days down the road.",
+      "objective": "wc_lc_grave",
+      "where": "the drummer's cairn at Blackwood Lake",
+      "chain": "the_long_call"
+    },
+    "wc_lc_drum": {
+      "zone": "The Fallen Bluff Approach",
+      "at": [
+        30,
+        125
+      ],
+      "radius": 3,
+      "level": 61,
+      "scales": false,
+      "waves": [
+        [
+          "Unrested Brave",
+          "Unrested Brave",
+          "Spirit-Rise Wailer"
+        ],
+        [
+          "Bluff-Fallen Brave",
+          "Seam Hound",
+          "Seam Hound"
+        ],
+        [
+          "Hunter-Rise Stalker",
+          "Bluff-Fallen Brave",
+          "Spirit-Rise Wailer"
+        ],
+        [
+          "Unrested Brave",
+          "Bluff-Fallen Brave",
+          "Bluff-Fallen Brave"
+        ]
+      ],
+      "intro": "The Long Drum came down the cliff when the lifts did, and it landed the right way up. It's bigger than a house. An old woman stands on the rim of it with a stick in each hand, and you can see the bluff straight through her. She's playing the first turn of the call. Hotah sets his own drum on the grass and unrolls the hide, and his hands aren't quite steady. He tells you to keep them off him until he gets to the end.",
+      "between": [
+        "Hotah plays Freewind's line, and Mojache's after it. The old woman's head turns. The dead on the path turn with her, and a lot of them start to run.",
+        "Grom'gol goes by, much too fast, and then a reel that never came off any tauren drum. She's stopped playing now. She's listening, with the sticks held up.",
+        "He's on the last line. It's the drummer's own from Light's Hope, and it has a brown stain across it, so Hotah plays it from memory."
+      ],
+      "won": "Hotah stops, and nothing moves on the path. The Drum-Mother looks along the hide, all thirteen lines of it, and her lips are moving as she counts. Then she bends down, slowly, because her knees were always bad, and she lays her sticks side by side on the skin of the Long Drum. The sound has been under everything in this valley for three years, and you only notice it now that it's stopped.",
+      "objective": "wc_lc_drum",
+      "where": "the Long Drum, below the bluff",
+      "chain": "the_long_call"
+    },
+    "wc_mm_rent": {
+      "zone": "Western Plaguelands South",
+      "at": [
+        12,
+        84
+      ],
+      "radius": 3,
+      "level": 60,
+      "scales": false,
+      "waves": [
+        [
+          "Bickersnatch Repossessor",
+          "Bickersnatch Bailiff"
+        ],
+        [
+          "Bickersnatch Bailiff",
+          "Bickersnatch Repossessor",
+          "Bickersnatch Repossessor"
+        ]
+      ],
+      "intro": "There's a cart across the road with a folding table on it and a cash box on the table. A sign says that the noise of the Bulwark is under new ownership, and it's a copper a word. A line of Forsaken is waiting to pay, and not one of them is saying anything. The goblin with the cash box looks up at you, and then he looks at your weapon, and he starts to add up what that'll cost.",
+      "between": [
+        "The cash box goes over and coppers run all across the road. Two more of them drop out of the back of the cart with a net."
+      ],
+      "won": "It's very quiet for a moment. Then somebody at the back of the line says a word that you wouldn't use in front of your mother, and somebody else laughs, and all at once everybody's talking. In the bottom of the cash box there's an auction list with today's date on it.",
+      "objective": "wc_mm_rent",
+      "where": "the toll cart on the plague road",
+      "chain": "the_man_who_sold_the_moon"
     }
   }
 }
