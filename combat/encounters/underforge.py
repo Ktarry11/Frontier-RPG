@@ -36,7 +36,7 @@ The raid's elites can't be stunned (combat/encounters/raid.RaidTrash). Lines say
 import random
 
 from combat.encounters import boss
-from combat.encounters.base import tank_of, warn, unwarn
+from combat.encounters.base import is_offensive, tank_of, warn, unwarn
 from combat.encounters.patterns import M, Patterned
 from combat.encounters.raid import RaidBoss, RaidTrash
 
@@ -64,6 +64,32 @@ class Skarnvald(ForgeBoss):
              M("row", "Thane's Sweep", phase=2, every=4, turns=2, power=0.5),
              M("hold", "Rune-Shield Bash", every=7, first=5, count=1, turns=1, power=0.1),
              M("soak", "The Gate Holds", phase=3, every=6, turns=2, power=1.5, school="nature")]
+    SHORT = {"name": "The Two Seals", "turns": 4, "guard": 0.8, "reward": 0.3, "open": "The Gate Is Open",
+             "job": "break the Steel Seal with weapons and the Spell Seal with spells"}
+    SEAL_HP, WRONG, SLAM = 0.045, 0.5, 0.35
+    NORMAL = {"seal_hp": SEAL_HP, "slam": SLAM}
+    ATLAS = (("The Two Seals", "At 66% and 33% health, for up to 4 turns, he does nothing and takes 80% less damage "
+                               "while two seals with {hp:seal_hp} health hold the gate. The Steel Seal takes 50% less "
+                               "damage from spells, and the Spell Seal takes 50% less from physical attacks. Break "
+                               "both and he takes 30% more damage for 2 turns. Each seal left at the end deals "
+                               "{dmg:slam} Nature damage to everyone."),)
+
+    def on_phase(self, phase):
+        self.start_short()
+
+    def short_start(self):
+        for name, stat in (("The Steel Seal", "magic_damage_taken_pct"), ("The Spell Seal", "physical_damage_taken_pct")):
+            for m in self.summon(name, 1, role="short", hp=self.SEAL_HP, damage=0.0, row="front"):
+                self.effect_on(m, "uf_seal", "Sealed", 99, kind="buff", stat_mods={stat: -self.WRONG})
+
+    def short_won(self):
+        self.say("Both seals are in pieces, and Skarnvald looks at the open gate as if he's never seen it before.")
+
+    def short_failed(self):
+        left = len(self.adds("short"))
+        self.clear_adds()
+        self.hit_all(self.SLAM * left, "nature", braced_halves=True)
+        self.say("The Two Seals hold, and the gate slams with everyone in front of it.")
 
 
 @boss("Skald-Chief Vey'thrar")
@@ -81,9 +107,49 @@ class SkaldChiefVeythrar(ForgeBoss):
              M("soak", "The Song Breaks Stone", every=7, turns=2, power=1.4, school="nature")]
     SINGERS, SINGER_HP, PER_SINGER = 3, 0.06, 12      # damage taken down 20% for each singer still standing
     CALL_EVERY = 8
+    SHORT = {"name": "Drown Him Out", "turns": 3, "guard": 0.8, "reward": 0.3, "open": "Lost the Tune",
+             "job": "hit the great drum, and every hit counts the same whoever lands it"}
+    BEATS, VERSE = 9, 0.6
+    NORMAL = {"per": PER_SINGER, "singer_hp": SINGER_HP, "beats": BEATS, "verse": VERSE}
+    ATLAS = (("The Bound Choir", "Three singers with {hp:singer_hp} health each. He takes {v:per}% less damage for each "
+                                 "one singing. Below 66% health he calls three more once the last of them is dead."),
+             ("Drown Him Out", "At 66% and 33% health, for up to 3 turns, he sings and does nothing else, and takes 80% "
+                               "less damage. Attacks from anyone on the great drum count as one beat each, whatever "
+                               "they hit for. Land {v:beats} beats and he takes 30% more damage for 2 turns. If the "
+                               "song ends first, everyone takes {dmg:verse} Nature damage."))
 
     def begin(self):
+        self.beats = 0
         self._call()
+
+    def on_phase(self, phase):
+        self.start_short()
+
+    def short_start(self):
+        self.beats = 0
+        for m in self.summon("The Great Drum", 1, role="short", hp=5.0, damage=0.0, row="front"):
+            self._count(m)
+
+    def _count(self, drum):
+        self.effect_on(drum, "uf_beats", f"{self.beats} of {self.BEATS} beats", 99, kind="buff")
+
+    def on_ability(self, actor, ability, target, ok):
+        super().on_ability(actor, ability, target, ok)
+        if self.short is not None and ok and getattr(target, "_enc_role", None) == "short" and is_offensive(ability):
+            self.beats += 1
+            self._count(target)
+
+    def short_done(self):
+        return self.beats >= self.BEATS
+
+    def short_won(self):
+        self.clear_adds_of("short")
+        self.say("The drum's louder than he is. Vey'thrar loses his place in a song he's sung for a thousand years.")
+
+    def short_failed(self):
+        self.clear_adds_of("short")
+        self.hit_all(self.VERSE, "nature", braced_halves=True)
+        self.say("Vey'thrar finishes the verse, and it goes through everyone in the hall.")
 
     def _call(self):
         self.summon("Bound Choir Singer", self.SINGERS, role="singer", hp=self.SINGER_HP, damage=0.6, row="back")
@@ -119,11 +185,37 @@ class FoundrySentinel(ForgeBoss):
     PHASE_LINES = ("Steam blows out of the Sentinel's shoulders, and its hammers glow white.",
                    "The Sentinel's core runs molten, and it works the floor faster than it was ever meant to.")
     MECHS = [M("blow", "Forge Hammer", every=4, at="tank", turns=2, power=0.95, answer="defensive cooldown"),
-             M("row", "Hammerfall", every=(3, 3), first=2, turns=1, power=0.45, school="fire"),
+             M("row", "Hammerfall", every=(3, 3), first=2, turns=1, power=0.3, school="fire"),
              M("stack", "Molten Spatter", every=4, first=3, at="other", cap=4, power=0.03, school="fire",
                dispel="magic"),
              M("ramp", "Overdriven", phase=3, per=8, cap=6),
              M("soak", "Both Hammers", every=7, turns=2, power=1.5)]
+    SHORT = {"name": "Both Doors Open", "turns": 3, "guard": -0.5, "reward": 0.0,
+             "job": "it takes 50% more damage, and every attack on it burns whoever made it"}
+    SCALD = 0.09
+    NORMAL = {"scald": SCALD}
+    ATLAS = (("Both Doors Open", "At 66% and 33% health, its furnace doors stand open for 3 turns. It does nothing and "
+                                 "takes 50% more damage. Every attack on it deals {dmg:scald} Fire damage to the "
+                                 "attacker."),)
+
+    def on_phase(self, phase):
+        self.start_short()
+
+    def short_done(self):
+        return False
+
+    def on_ability(self, actor, ability, target, ok):
+        super().on_ability(actor, ability, target, ok)
+        if self.short is not None and ok and target is self.boss and is_offensive(ability) and actor in self.allies():
+            self.hit(actor, self.set_damage(self.SCALD), "fire")
+
+    def hint(self, out):
+        super().hint(out)
+        if self.short is not None:                   # anyone nearly burned up leaves it alone
+            out.setdefault("hold_for", []).extend(a for a in self.allies() if a.current_health < a.health * 0.35)
+
+    def short_failed(self):
+        self.say("Both doors clang shut, and the Sentinel picks its hammers up again.")
 
 
 @boss("Calyx, the Living Crucible")
@@ -141,7 +233,58 @@ class Calyx(ForgeBoss):
                damage=0.6),
              M("timer", "Running White", phase=3, after=4, per=8, cap=6),
              M("soak", "The Pour", every=7, turns=2, power=1.5, school="fire")]
-    LAYERS, SHATTER = 5, 0.9
+    LAYERS, SHATTER, SHARDS = 4, 1.4, 0.7
+    SHORT = {"name": "Poured Into Shape", "turns": 4, "guard": 0.5, "reward": 0.3, "open": "Empty Mould",
+             "job": "heal the casts off everyone before they set"}
+    CAST, SETS = 0.08, 1.2
+    NORMAL = {"layers": LAYERS, "shatter": SHATTER, "shards": SHARDS, "cast": CAST, "sets": SETS}
+    ATLAS = (("Hardening", "Magic. Every 2 turns, whoever it's fighting gains a layer that slows them by 4%. At "
+                           "{v:layers} layers they take {dmg:shatter} Fire damage, everyone else takes {dmg:shards}, "
+                           "and the layers start again."),
+             ("Poured Into Shape", "At 66% and 33% health, for up to 4 turns, it does nothing and takes 50% less damage "
+                                   "while everyone is coated in a cast. Healing worth {pct:cast} of someone's health "
+                                   "breaks their cast. Break them all and it takes 30% more damage for 2 turns. Anyone "
+                                   "still coated at the end takes {dmg:sets} Fire damage."))
+
+    def on_phase(self, phase):
+        self.start_short()
+
+    def short_start(self):
+        for a in self.allies():
+            e = self.effect_on(a, "uf_cast", "Poured Into Shape", 99)
+            if e is not None:
+                e.heal_absorb = max(1, int(a.health * self.CAST))
+
+    def _coated(self):
+        out = []
+        for a in self.allies():
+            e = self.effect(a, "uf_cast")
+            if e is not None and getattr(e, "heal_absorb", 0) > 0:
+                out.append(a)
+            elif e is not None:
+                self._strip(a, "uf_cast")
+        return out
+
+    def short_done(self):
+        return not self._coated()
+
+    def short_won(self):
+        self.say("The last cast cracks and falls off, and there's nothing of Calyx left in the crucible to pour.")
+
+    def short_failed(self):
+        for a in self._coated():
+            self._strip(a, "uf_cast")
+            dealt = self.hit(a, self.set_damage(self.SETS), "fire")
+            self.say(f"The cast sets on {a.name}, and breaks with them inside it ({dealt}).")
+
+    def hint(self, out):
+        super().hint(out)
+        if self.short is not None:
+            out.setdefault("mend", []).extend(self._coated())
+        t = tank_of(self.engine)
+        e = self.effect(t, "uf_hardening") if t is not None else None
+        if e is not None and getattr(e, "_layers", 0) >= self.LAYERS - 1:
+            out["dispel"].append((t, "magic"))
 
     def sig(self):
         if not self.every(2, 1):                 # a layer every other turn
@@ -156,6 +299,7 @@ class Calyx(ForgeBoss):
             unwarn(self.engine, "uf_hardening")
             self.say(f"The crystal on {t.name} sets solid, and shatters.")
             self.hit(t, self.set_damage(self.SHATTER), "fire")
+            self.hit_all(self.SHARDS, "fire", braced_halves=True, pool=[c for c in self.allies() if c is not t])
             return True
         e = self.effect_on(t, "uf_hardening", f"Hardening x{n}", 8, stat_mods={"haste": -4 * n}, dispel="magic")
         if e is not None:
@@ -179,10 +323,18 @@ class CorvaneTheGrafted(ForgeBoss):
     MECHS = [M("blow", "Crystal Hammer", every=4, at="tank", turns=2, power=1.0, answer="defensive cooldown"),
              M("row", "Shards Off the Arm", every=5, turns=2, power=0.55),
              M("soak", "Hammer and Anvil", every=7, turns=2, power=1.4)]
-    SMITH_HP = 0.35
-    MEND_EVERY, MEND = 5, 0.06
+    PHASES = (0.66, 0.33)               # three of them at once is the trick: no short phase here
+    SMITH_HP = 0.3
+    MEND_EVERY, MEND = 4, 0.06
     SHELL_EVERY = 6
     SHARE = 25                      # damage up for the ones left, each time one of them dies
+    NORMAL = {"smith_hp": SMITH_HP, "mend_every": MEND_EVERY, "mend": MEND, "shell_every": SHELL_EVERY, "share": SHARE}
+    ATLAS = (("The Grafted", "Isselt and Brannoc fight beside him with {hp:smith_hp} health each. Each time one of the "
+                             "three dies, the others deal {v:share}% more damage."),
+             ("Isselt's Mend", "While Isselt lives, casts every {v:mend_every} turns. If it isn't interrupted, all "
+                               "three heal for {pct:mend} of their health."),
+             ("Brannoc's Shell", "While Brannoc lives, every {v:shell_every} turns Corvane takes 50% less damage for 2 "
+                                 "turns."))
 
     def begin(self):
         self.summon(ISSELT, 1, role="grafted", hp=self.SMITH_HP, damage=1.0, row="back")
@@ -244,7 +396,58 @@ class ForgemasterIlvane(ForgeBoss):
              M("spread", "Branded", every=4, power=0.035, school="fire", dispel="magic"),
              M("timer", "The Whole Forge", phase=3, after=4, per=8, cap=6),
              M("soak", "Forge-Fire", every=7, turns=2, power=1.5, school="fire")]
-    GOLEM, GOLEM_HP, CALL_EVERY = "Forge-Bound Golem", 0.08, 9
+    GOLEM, GOLEM_HP, CALL_EVERY = "Forge-Bound Golem", 0.05, 9
+    SHORT = {"name": "Three Blows", "turns": 6, "guard": 0.3, "reward": 0.3, "open": "Dropped the Hammer",
+             "job": "stop each blow with an interrupt or a stun"}
+    BLOW, BLOWS, NEED = 0.45, 3, 2
+    NORMAL = {"golem_hp": GOLEM_HP, "blow": BLOW, "blows": BLOWS, "need": NEED}
+    ATLAS = (("Reforge", "When a Forge-Bound Golem with {hp:golem_hp} health is broken, casts for 2 turns. If it isn't "
+                         "interrupted, the golem comes back at full health."),
+             ("Three Blows", "At 66% and 33% health, takes 30% less damage and raises her hammer {v:blows} times, one "
+                             "blow every 2 turns. Each blow that isn't interrupted deals {dmg:blow} Arcane damage to "
+                             "everyone. Stop {v:need} of them and she takes 30% more damage for 2 turns."))
+
+    def on_phase(self, phase):
+        self.start_short()
+
+    def short_start(self):
+        self.landed = 0
+        self.blows = 0
+        unwarn(self.engine, "uf_reforge")
+        self._raise()
+
+    def _raise(self):
+        self.blows += 1
+        self.gather("Three Blows", window=1, mech="uf_blow")
+
+    def short_done(self):
+        return False
+
+    def short_turn(self):
+        if self.gathered():
+            self.landed += 1
+            self.hit_all(self.BLOW, "arcane", braced_halves=True)
+            self.say("Ilvane's hammer comes down, and the floor jumps under everyone.")
+            self.short = max(self.short, 1)
+        if self.casting():
+            return
+        if self.blows < self.BLOWS:
+            self._raise()
+        elif self.landed <= self.BLOWS - self.NEED:
+            self._end_short(True)
+        else:
+            self.short = 1
+
+    def short_won(self):
+        self.say("Ilvane looks at her empty hand, and then at the hammer on the floor.")
+
+    def short_failed(self):
+        self.boss._windup = None
+        self.say("Ilvane nods at the anvil. \"Better,\" she says.")
+
+    def hint(self, out):
+        super().hint(out)
+        out["focus"] += self.adds("rebuilt")
 
     def begin(self):
         self.made = []
@@ -291,11 +494,47 @@ class Thrundvar(ForgeBoss):
                    "The crystal round Thrundvar's heart cracks wide open. It's overloading.")
     MECHS = [M("blow", "Storm Arm", every=4, at="tank", turns=2, power=1.0, school="nature",
                answer="defensive cooldown"),
-             M("drain", "The Hunger", every=5, first=3, power=0.45),
+             M("drain", "The Hunger", every=5, first=3, power=0.55),
              M("row", "Discharge", every=5, turns=2, power=0.5, school="nature"),
              M("timer", "Overload", phase=3, after=3, per=10, cap=8),
              M("soak", "It Eats the Light", every=7, turns=2, power=1.7, school="nature")]
-    CONDUIT_EVERY, CONDUIT_HP, FEED = 6, 0.05, 0.02
+    CONDUIT_EVERY, CONDUIT_HP, FEED = 7, 0.03, 0.01
+    SHORT = {"name": "The Hunger Opens", "turns": 3, "guard": 0.0, "reward": 0.3, "open": "Starving",
+             "job": "hurt it faster than it can feed"}
+    NEED, GULP, FED = 0.10, 0.18, 25
+    NORMAL = {"conduit_every": CONDUIT_EVERY, "conduit_hp": CONDUIT_HP, "feed": FEED, "need": NEED, "gulp": GULP,
+              "fed": FED}
+    ATLAS = (("Storm-Fed Conduit", "Below 66% health, calls 2 conduits with {hp:conduit_hp} health every "
+                                   "{v:conduit_every} turns. Each one alive heals it for {pct:feed} of its health every "
+                                   "turn."),
+             ("The Hunger Opens", "At 66% and 33% health, does nothing for 3 turns but feed, and everyone takes "
+                                  "{dmg:gulp} Nature damage each turn. Deal {hp:need} damage to it in that time and it "
+                                  "takes 30% more damage for 2 turns. If you don't, it deals {v:fed}% more damage for "
+                                  "the rest of the fight."),
+             ("One Last Pull", "The first time it falls to 5% health, heals for 6% and deals {dmg:0.35} Nature damage "
+                               "to everyone."))
+
+    def on_phase(self, phase):
+        self.start_short()
+
+    def short_start(self):
+        self.from_health = self.boss.current_health
+
+    def short_done(self):
+        return self.from_health - self.boss.current_health >= self.boss.max_health * self.NEED
+
+    def short_turn(self):
+        self.hit_all(self.GULP, "nature")
+        self.say("Thrundvar opens up, and the light goes out of everything near it.")
+
+    def short_won(self):
+        self.say("It can't feed fast enough. The storm in Thrundvar's heart gutters.")
+
+    def short_failed(self):
+        self.fed = getattr(self, "fed", 0) + 1
+        self.effect_on(self.boss, "uf_fed", f"Fed x{self.fed}", 999, kind="buff",
+                       stat_mods={"damage_dealt_pct": self.FED * self.fed})
+        self.say("Thrundvar closes over everything it's eaten, and it's bigger.")
     FLOOR = 0.05
 
     def begin(self):
@@ -312,13 +551,18 @@ class Thrundvar(ForgeBoss):
             self.held_once = True
             self.boss.heal(int(self.boss.max_health * 0.06))
             self.hit_all(0.35, "nature")
-            self.say("Thrundvar won't stop. It pulls the last of the storm into itself and lashes out at everything.")
+            self.say("One Last Pull: Thrundvar won't stop. It pulls the last of the storm into itself and lashes out at everything.")
             return True
         if self.phase >= 2 and self.every(self.CONDUIT_EVERY, 1):
             self.summon("Storm-Fed Conduit", 2, role="conduit", hp=self.CONDUIT_HP, damage=0.5, row="back")
             self.say("Two conduits drag themselves to Thrundvar and start to feed it.")
             return True
         return False
+
+    def hint(self, out):
+        super().hint(out)
+        if self.short is None:
+            out["focus"] += self.adds("conduit")
 
     def end(self, victory):
         unwarn(self.engine, "uf_conduits")
@@ -336,7 +580,8 @@ class KharadSealWarden(ForgeTrash):
 class LancerPrimeKaedris(ForgeBoss):
     """The copy of their greatest lancer copies the one in front of it: every few turns it takes the tank's own guard
     for itself, half the tank's armour, for three turns."""
-    ELITE = True
+    PHASES = ()
+    ATLAS = (("Mirrored Guard", "Every 5 turns, gains armor worth half the tank's own for 3 turns."),)
     MECHS = [M("blow", "Storm Lance", every=4, at="tank", turns=2, power=0.75, school="nature",
                answer="defensive cooldown"),
              M("row", "Sweep of the Lance", every=5, turns=2, power=0.35)]

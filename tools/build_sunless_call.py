@@ -44,7 +44,7 @@ YSANDRA, SHADOW = "High Tidecaller Ysandra", "Shadow of Tethys"
 BOSSES = [CHORUS, SSARATH, HAND, YSANDRA, SHADOW]
 LOW, HIGH, BROKEN = "Chorus Siren, the Low Voice", "Chorus Siren, the High Voice", "Chorus Siren, the Broken Voice"
 #: what only a fight calls in
-ADDS = (LOW, HIGH, BROKEN, "Spawn of the Shadow")
+ADDS = (LOW, HIGH, BROKEN, "Spawn of the Shadow", "Finger of the Deep", "Black Pearl", "The Cracked Crown")
 
 SILENCE = {"effect": "debuff", "duration": 1, "stat_mods": {"silenced": 1}}
 
@@ -170,6 +170,9 @@ ROWS = {
         buff("Black Pearl Shield", 5, absorb=1100, turns=3, school="shadow"),
         dmg("Shield Bash", 220, 4, rider=STUN),
     ], True, "floor"),
+    "Finger of the Deep": ("elemental_bruiser", [buff("Holds Tight", 99, {"armor": 0}, 1)], False, "add"),
+    "Black Pearl": ("elemental_bruiser", [buff("Hangs There", 99, {"armor": 0}, 1)], False, "add"),
+    "The Cracked Crown": ("elemental_bruiser", [buff("Sits Crooked", 99, {"armor": 0}, 1)], False, "add"),
     "Spawn of the Shadow": ("undead_warrior", [
         dmg("Cold Hand", 240, 0, "frost"),
         dot("Black Water Grip", 70, 3, "frost", 3),
@@ -192,7 +195,8 @@ SPRITE = {CHORUS: "sun_siren_low", SSARATH: "sun_ssarath", HAND: "sun_drowning_h
           "Spume Elemental": "sun_spume_elemental", "Deepwater Lurker": "sun_deepwater_lurker",
           "Glassfin Shoal": "sun_glassfin_shoal", "Sunless Angler": "sun_angler", "Crushed Wraith": "sun_crushed_wraith",
           "Wreck-Crab Matriarch": "sun_wreck_crab", "Sunless Acolyte": "sun_acolyte", "Pearl-Warden": "sun_pearl_warden",
-          "Spawn of the Shadow": "sun_spawn_of_shadow", "Hushed Drowner": "sun_hushed_drowner"}
+          "Spawn of the Shadow": "sun_spawn_of_shadow", "Hushed Drowner": "sun_hushed_drowner",
+          "Finger of the Deep": "sun_finger", "Black Pearl": "sun_black_pearl", "The Cracked Crown": "sun_cracked_crown"}
 
 #: the raid's maps (tools/handbuilt_sunless_call.py), and which creatures walk each
 MAPS = {"boat": "The Sunless Call", "rim": "The Sunless Call: The Rim",

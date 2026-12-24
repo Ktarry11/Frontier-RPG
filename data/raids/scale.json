@@ -2,24 +2,124 @@
  "_about": "Raid bosses' and leviathans' own scale: health, scripted hits, and ordinary attacks. Fitted by tools/fit_raids.py, read by combat/encounters/raid.py.",
  "bosses": {
   "Overseer Sannoreth": {
-   "health": 4.574,
-   "hits": 2.309,
-   "kit": 2.309
+   "health": 4.735,
+   "hits": 1.56,
+   "kit": 1.56
   },
   "The Counterpart": {
-   "health": 5.402,
-   "hits": 2.756,
-   "kit": 2.756
+   "health": 5.93,
+   "hits": 2.2,
+   "kit": 4.2
   },
   "The Hinge": {
-   "health": 3.169,
-   "hits": 3.049,
-   "kit": 3.049
+   "health": 2.899,
+   "hits": 2.2,
+   "kit": 3.974
   },
   "Doorwatch Colossus": {
-   "health": 1.118,
-   "hits": 4.539,
-   "kit": 4.539
+   "health": 3.31,
+   "hits": 2.2,
+   "kit": 3.497
+  },
+  "Skarnvald, the Gate-Thane": {
+   "health": 5.317,
+   "hits": 1.849,
+   "kit": 1.849
+  },
+  "The Chorus of Nine": {
+   "health": 5.501,
+   "hits": 1.855,
+   "kit": 1.855
+  },
+  "Skald-Chief Vey'thrar": {
+   "health": 3.739,
+   "hits": 2.2,
+   "kit": 4.214
+  },
+  "Tidewarden Ssarath": {
+   "health": 3.743,
+   "hits": 2.2,
+   "kit": 2.916
+  },
+  "The Foundry Sentinel": {
+   "health": 6.0,
+   "hits": 2.2,
+   "kit": 3.917
+  },
+  "The Drowning Hand": {
+   "health": 4.26,
+   "hits": 2.2,
+   "kit": 4.2
+  },
+  "Calyx, the Living Crucible": {
+   "health": 4.756,
+   "hits": 1.374,
+   "kit": 1.374
+  },
+  "High Tidecaller Ysandra": {
+   "health": 4.657,
+   "hits": 2.2,
+   "kit": 4.2
+  },
+  "Corvane the Grafted": {
+   "health": 2.551,
+   "hits": 2.122,
+   "kit": 2.122
+  },
+  "Shadow of Tethys": {
+   "health": 3.931,
+   "hits": 1.844,
+   "kit": 1.844
+  },
+  "Forgemaster Ilvane Ostra": {
+   "health": 5.784,
+   "hits": 2.2,
+   "kit": 3.918
+  },
+  "Thrundvar, the Engine That Hungers": {
+   "health": 5.793,
+   "hits": 2.2,
+   "kit": 4.2
+  },
+  "Lancer Prime Kaedris": {
+   "health": 2.96,
+   "hits": 2.2,
+   "kit": 4.2
+  },
+  "The Pale Shark": {
+   "health": 3.074,
+   "hits": 2.2,
+   "kit": 3.324
+  },
+  "The Lure": {
+   "health": 4.476,
+   "hits": 2.2,
+   "kit": 2.434
+  },
+  "Grandmother Coil": {
+   "health": 3.725,
+   "hits": 2.2,
+   "kit": 4.016
+  },
+  "The Bell Mother": {
+   "health": 3.492,
+   "hits": 2.2,
+   "kit": 4.2
+  },
+  "The Trench Ghost": {
+   "health": 7.123,
+   "hits": 2.2,
+   "kit": 2.3
+  },
+  "The Walking Hill": {
+   "health": 4.652,
+   "hits": 1.638,
+   "kit": 1.638
+  },
+  "The Boiling Fist": {
+   "health": 3.506,
+   "hits": 1.975,
+   "kit": 1.975
   }
  },
  "trash": {
@@ -27,6 +127,16 @@
    "health": 3.094,
    "damage": 2.715,
    "hits": 2.715
+  },
+  "underforge": {
+   "health": 2.692,
+   "damage": 1.826,
+   "hits": 1.826
+  },
+  "sunless_call": {
+   "health": 2.614,
+   "damage": 2.433,
+   "hits": 2.433
   }
  }
 }

@@ -348,6 +348,8 @@ def pattern_text(enc, m):
         who = enc.boss.name[0].lower() + enc.boss.name[1:] if enc.boss.name.startswith("The ") else enc.boss.name
         t.append(f"Each time it lands unanswered, {who} deals {n(p('punish'))}% more damage for the rest of the fight.")
     text = " ".join(t)
+    if sc == "Physical" and k in ("blow", "row", "soak", "drain") and getattr(enc, "RAID_BOSS", False):
+        text += " Ignores armor."
     if m.phase == 2 and enc.PHASES:
         text = f"From {n(enc.PHASES[0] * 100)}% health: " + text
     elif m.phase == 3 and len(enc.PHASES) > 1:
