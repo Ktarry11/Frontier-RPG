@@ -190,7 +190,7 @@ TRASH_EPICS = [
      "A crimson work rag, stiff with crystal dust. The crew tied them on each other's wounds.",
      {"trigger": "on_heal_cast", "chance": 12, "icd": 4,
       "apply_effect": {"effect_id": "gz_crew_rag", "name": "Patched Up", "effect_type": "hot", "duration": 3,
-                       "heal_total": 0, "heal_power_coef": 0.4, "on_healed": True, "on_target": False},
+                       "heal_total": 0, "heal_power_coef": 1.4, "on_healed": True, "on_target": False},
       "describe": "Your heals have a 12% chance to leave the ally Patched Up, healing them again over 3 turns, "
                   "growing with your healing power. Can't happen again for 4 turns."}),
 ]

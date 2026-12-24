@@ -58,7 +58,7 @@ def with_odds(text, proc):
         pct = f"{chance:g}%"
         new = re.sub(r"\ba chance\b", f"a {pct} chance", text, count=1)
         text = new if new != text else text.rstrip(".") + f" ({pct} chance)."
-    if isinstance(icd, (int, float)) and icd > 0 and not re.search(r"once every", text, re.I):
+    if isinstance(icd, (int, float)) and icd > 0 and not re.search(r"once every|happen again for", text, re.I):
         text = text.rstrip() + (" (Once every turn.)" if icd == 1 else f" (Once every {icd:g} turns.)")
     return text
 

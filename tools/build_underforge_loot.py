@@ -63,6 +63,8 @@ def dot(trigger, chance, icd, eid, name, turns, school, coef, text, **keys):
     p = {"trigger": trigger, "chance": chance, "icd": icd, "describe": text,
          "apply_effect": {"effect_id": eid, "name": name, "effect_type": "dot", "duration": turns, "potency": 0,
                           "damage_school": school, "power_coef": coef, "on_target": True}}
+    if trigger == "on_weapon_swing":
+        p["apply_effect"]["power"] = "attack"
     p.update(keys)
     return p
 
@@ -383,7 +385,7 @@ ILV_LOOT = [
     ("Mended Golem-Heart", "trinket", "accessory", None, "spi_healer", {},
      {"healing_power": 3, "mp5": 1}, "healer_hot",
      "The heart out of a golem she mended a hundred times. It still beats when someone near it is hurt.",
-     hot("on_heal_cast", 15, 3, "uf_golem_heart", "Mended", 4, 0.5,
+     hot("on_heal_cast", 15, 3, "uf_golem_heart", "Mended", 4, 1.8,
          "Your heals have a 15% chance to leave the ally Mended, healing them again over 4 turns, growing with your "
          "healing power. Can't happen again for 3 turns.")),
 ]

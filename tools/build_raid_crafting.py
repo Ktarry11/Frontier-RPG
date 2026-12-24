@@ -133,7 +133,7 @@ GEAR = [
      None),
     ("gz_surveyors_compass", GZ, "engineering", "Surveyor's Compass", "trinket", A, None, "healer", None,
      "Its needle points at whoever's hurt worst. It took the surveyors a long time to work out what it was for.",
-     hot("on_heal_cast", 15, 3, "gz_compass_mended", "Found", 4, 0.45,
+     hot("on_heal_cast", 15, 3, "gz_compass_mended", "Found", 4, 1.6,
          "Your heals have a 15% chance to leave the ally Found, healing them again over 4 turns, growing with your "
          "healing power. Can't happen again for 3 turns.")),
     ("gz_violet_glass_wand", GZ, "woodworking", "Violet-Glass Wand", "ranged", W, "wand", "death", None,
@@ -203,7 +203,7 @@ GEAR = [
      "Nahari, the Huntress Who Rises", "It's been broken twice and it's grown back stronger both times.", None),
     ("fb_strung_totem", FB, "woodworking", "The Strung Totem", "ranged", W, "totem", "tide_healer", "Oroken, the Strung Shaman",
      "It hangs from your belt on four little chains, and it's never still.",
-     hot("on_heal_cast", 15, 3, "fb_strung_totem", "Strung Up", 4, 0.5,
+     hot("on_heal_cast", 15, 3, "fb_strung_totem", "Strung Up", 4, 1.8,
          "Your heals have a 15% chance to leave the ally Strung Up, healing them again over 4 turns, growing with your healing "
          "power. Can't happen again for 3 turns.")),
     ("fb_foresight_goggles", FB, "engineering", "Foresight Goggles", "head", A, "leather", "nature", "The Vision-Drinker",
@@ -300,7 +300,7 @@ ENCHANTS = {
 
     "enchant_weapon_undertow_hymn": (SC, _ench(
         "Enchant Weapon: Undertow Hymn", "Undertow Hymn", "weapon", 325, {}, False,
-        hot("on_heal_cast", 12, 4, "ench_sc_undertow_hymn", "Undertow Hymn", 4, 0.4,
+        hot("on_heal_cast", 12, 4, "ench_sc_undertow_hymn", "Undertow Hymn", 4, 1.4,
             "Your heals have a 12% chance to sing the Undertow Hymn over the ally, healing them again over 4 turns, "
             "growing with your healing power. Can't happen again for 4 turns.")),
         {"pearl_dust": 14, "tide_essence": 4, PEARL: 3}),
