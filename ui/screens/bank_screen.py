@@ -434,6 +434,8 @@ class BankScreen(BaseScreen):
 
         # --- the two grids
         shown = self._slots_shown()
+        if self.active_tab != GUILD_TAB and self.active_tab >= len(bank.tabs):
+            self.active_tab = 0                 # another save was loaded, with fewer tabs bought (a monkey, 24 Dec 2026)
         if self.active_tab == GUILD_TAB:
             g = get_guild_bank()
             header, sub = (f"Guild Bank  {g.used}/{g.capacity}",
@@ -486,23 +488,15 @@ class BankScreen(BaseScreen):
             player.inventory[i] if i < len(player.inventory) else None)
         if item is None:
             return
-        rect = (self.bank_rects if side == "bank" else self.player_rects)[i]
-        lines = [getattr(item, "name", "?")]
-        if getattr(item, "item_level", None):
-            lines.append(f"Item level {item.item_level}")
-        if getattr(item, "required_level", None):
-            lines.append(f"Requires level {item.required_level}")
-        from world.rep_items import requirement_text as _rep_text
-        if _rep_text(item):
-            lines.append(_rep_text(item))
-        w = max(160, 9 * max(len(x) for x in lines))
-        box = pygame.Rect(min(rect.right + 8, SCREEN_WIDTH - w - 8), rect.y, w, 20 * len(lines) + 12)
-        pygame.draw.rect(screen, (20, 20, 26), box)
-        colour = item.get_rarity_color() if hasattr(item, "get_rarity_color") else COLOR_WHITE
-        pygame.draw.rect(screen, colour, box, 2)
-        for n, line in enumerate(lines):
-            self.renderer.draw_text(screen, line, (box.x + 8, box.y + 6 + n * 20),
-                                    color=colour if n == 0 else COLOR_WHITE, size="small")
+        # the same card as in the bags: a vault that only gave a name and a level hid what a piece does (24 Dec 2026)
+        cards = self.state_manager.states.get(GameState.INVENTORY)
+        pos = pygame.mouse.get_pos()
+        if getattr(item, "material_id", None):
+            cards._draw_material_tooltip(screen, item, pos)
+        elif getattr(item, "consumable_id", None):
+            cards._draw_consumable_tooltip(screen, item, pos, player)
+        else:
+            cards._draw_item_tooltip(screen, item, pos, show_sell_price=True)
 
     def update(self, dt):
         pass

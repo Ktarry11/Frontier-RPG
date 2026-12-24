@@ -163,6 +163,13 @@ def _duration(seconds):
     return f"{s} second" + ("s" if s != 1 else "")
 
 
+def card_tags(item):
+    """["Heroic"], ["Storied, Chapter 2"] or nothing: the green words under a card's name, on every screen that draws a card."""
+    from world import storied
+    mark, _next = storied.card_lines(item)
+    return [t for t, _k in mark] or (["Heroic"] if getattr(item, "heroic", False) else [])
+
+
 class InventoryScreen(BaseScreen):
     """Equipment + inventory management screen."""
 
@@ -1695,9 +1702,9 @@ class InventoryScreen(BaseScreen):
         from world import storied as _storied
         _mark, _next = _storied.card_lines(item)
         story_lines = {}
-        if _mark:
-            lines = [item.name, _mark[0][0], header]
-            story_lines[1] = (236, 240, 255)
+        # what kind of thing it is, bold and green under the name, as WoW's cards do (Kyle, 24 Dec 2026: "Make the heroic Tag or the storied tag bold and green")
+        tag_lines = card_tags(item)
+        lines[1:1] = tag_lines
         from ui.item_kind import item_kind
         kind = item_kind(item)                           # "Leather Chest", "Two-Hand Axe"
         if kind:
@@ -1898,7 +1905,9 @@ class InventoryScreen(BaseScreen):
                 color = (220, 70, 70) if kind == "blocked" else (220, 180, 70)
             else:
                 color = (168, 172, 190) if line == header else COLOR_WHITE
-            if i == 0:
+            if 0 < i <= len(tag_lines):
+                self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=(30, 255, 0))
+            elif i == 0:
                 self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=color)
             else:
                 self.renderer.draw_text(screen, line, (x + 10, ty), color=color)

@@ -265,3 +265,20 @@ RECRUIT_THANKS = [
     "Received with thanks. Whoever packed it used a lot of string.",
     "That's kind of you. I'll try not to get it covered in anything awful. No promises.",
 ]
+
+
+def post_left_behind(party, sender, item, blue=True):
+    """There was no room for it: to the mailbox if it's worth the stamp (epics, collectables, and blues unless told not to). True if it went."""
+    keep = str(getattr(item, "item_id", "")).startswith("collectable_") or getattr(item, "rarity", "") in ("epic", "legendary") \
+        or (blue and getattr(item, "rarity", "") == "rare")
+    if not keep or party is None:
+        return False
+    try:
+        from world.market.goods import pack
+        from world.market.market import market_of
+        party.mail.deliver(Letter(sender, "Left behind: " + item.name, copper=0, goods=[pack(item)],
+                                  body="Your bags were full, so this came by post.", kind="parcel", sent_at=market_of(party).clock))
+        return True
+    except Exception as exc:            # noqa: BLE001
+        print(f"WARNING: couldn't post {item.name}: {exc}")
+        return False

@@ -14,6 +14,14 @@ How this file works:
 
 ---
 
+
+## NEXT (Kyle, 24 Dec 2026)
+
+- Storied things that aren't gear: flasks with charges, bags, horns and other oddities ("don't limit yourself!").
+- The Storykeeper's reading house and map icon in the three capitals (prompts sent, art to come).
+- Mythic 1 at item level 73, with affixes, new abilities and new wings (`docs/levelling_and_mythic_brief.md`).
+- More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief).
+
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,
   dungeons, raids, loot, trading, and dropping out in the middle of a fight, with everything that's been built since.

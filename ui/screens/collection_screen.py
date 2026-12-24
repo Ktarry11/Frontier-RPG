@@ -114,14 +114,12 @@ class CollectionScreen(BaseScreen):
         if not r["have"]:
             return f"Chapter {r['chapter']}, from {r['zone']}. You let it go.", GOLD, [(f"Buy back {coins(r['price'])}", "storied_back")]
         ask = S.next_chapter(sm.player, r["item"])
-        here = f"Chapter {r['chapter']}, item level {r['item'].item_level}."
+        here = f"Chapter {r['chapter']} of {1 + len(S.CHAPTERS)}, item level {r['item'].item_level}."
         if ask is None:
             return f"{here} That's all of its story so far.", GREEN, []
-        if not ask["met"]:
-            return f"{here} Chapter {ask['chapter']} ({ask['item_level']}): {ask['needs'][0].lower() + ask['needs'][1:]}.", GREY, []
-        if ask["have"] < ask["cost"]:
-            return f"{here} Chapter {ask['chapter']} ({ask['item_level']}) takes {ask['cost']} Waymarks. You have {ask['have']}.", GOLD, []
-        return here, GREEN, [(f"Chapter {ask['chapter']}: {ask['cost']} Waymarks", "storied_write")]
+        if ask["met"] and ask["have"] >= ask["cost"]:
+            return f"{here} The Storykeeper can awaken Chapter {ask['chapter']}.", GOLD, []
+        return f"{here} Click to read its chapters.", GREY, []
 
     def _rows(self):
         from world import collection as C
@@ -260,8 +258,6 @@ class CollectionScreen(BaseScreen):
             if action == "storied_back":
                 item, words = S.buy_back(sm.player, sm.get_party(), sid, self._bank())
                 return self._say(item is not None, words)
-            held = S.still_have(sm.player, sm.get_party(), self._bank()).get(sid)
-            return self._say(*(S.write_chapter(sm.player, held) if held is not None else (False, "You don't have it with you.")))
         e = C.get_entry(cid)
         tm = self._travel()
         sm = self.state_manager
@@ -349,6 +345,10 @@ class CollectionScreen(BaseScreen):
 
     # ------------------------------------------------------------ input
     def handle_event(self, event):
+        if getattr(self, "book", None) is not None:               # a Storied thing's chapters, open over the page (ui/story_book.py)
+            if self.book.handle_event(event) == "close":
+                self.book, self._memo_key = None, None
+            return
         if event.type in (pygame.KEYDOWN, pygame.MOUSEBUTTONDOWN, pygame.MOUSEWHEEL):
             self._memo_key = None
         new = self.bar.handle_event(event, self.scroll)
@@ -395,6 +395,11 @@ class CollectionScreen(BaseScreen):
         for rect, cid, action in self.buttons:
             if rect.collidepoint(event.pos):
                 self._do(cid, action)
+                return
+        for rect, e in self.cards:
+            if e["kind"] == "storied" and rect.collidepoint(event.pos):
+                from ui.story_book import StoryBook
+                self.book = StoryBook(self.renderer, self.state_manager, pick=e["row"]["id"])
                 return
 
     # ------------------------------------------------------------ drawing
@@ -561,6 +566,9 @@ class CollectionScreen(BaseScreen):
             for i, text in enumerate(("Nothing here yet. Some things in the world are lying where somebody left them, and now and then one catches the light.",
                                       "Whatever you find is written down on this page. If you sell it or lose it, you can buy it back here for what it sold for.")):
                 self.renderer.draw_text(screen, text, (SCREEN_WIDTH // 2, top + 110 + 30 * i), color=GREY, center=True)
+        if getattr(self, "book", None) is not None:
+            self.book.render(screen)
+            return
         self._hover_text(screen)
 
         if self.message:

@@ -135,6 +135,14 @@ class OverworldScreen(BaseScreen):
     
     def handle_event(self, event):
         """Handle input."""
+        # WHAT YOU'VE FOUND, opened in front of you (ui/loot_window.py)
+        if getattr(self, "loot_window", None):
+            if self.loot_window.handle_event(event) == "close":
+                shut, self.loot_window = self.loot_window, None
+                shut.shut()
+                if shut.said:
+                    self._notify(shut.said, color=(140, 220, 160), duration=5.0)
+            return
         # THE UNMAPPED's gate and doors (ui/unmapped_panel.py) take the whole screen while they're up
         if getattr(self, "unmapped_panel", None):
             if self.unmapped_panel.handle_event(event) == "close":
@@ -1949,48 +1957,40 @@ class OverworldScreen(BaseScreen):
             pass
 
     def _take_storied(self, sid):
-        """Something that's been lying here with a story of its own. The scene first, then what it is, in its colour."""
+        """Something that's been lying here with a story of its own: the scene, what it is, and whether you'll have it."""
+        from ui.loot_window import LootWindow
         from world import storied
-        item, words = storied.pick_up(self.state_manager.player, sid)
-        if item is None:
-            self._notify(words, color=(230, 190, 150), duration=4.0)
-            return
-        self._notify(f"{words}  [{item.name}]", color=item.get_rarity_color(), duration=8.0)
+
+        def take(_item):
+            item, words = storied.pick_up(self.state_manager.player, sid)
+            return item is not None, words
+        self.loot_window = LootWindow(self.renderer, self.state_manager, "You've found something", storied.everything()[sid]["scene"],
+                                      [storied.make(sid, 1)], take, leave=True, sparkle=True)
 
     def _open_chest(self, chest_pos):
-        """Open a chest the player is standing on - roll loot (or empty,
-        a real outcome, see chest_manager.py), add it to the player's
-        own inventory (matches combat loot's per-character convention,
-        not a party-shared pickup), and toast the result. Mirrors
-        _gather_node's shape directly - one-shot consume, notify,
-        return."""
+        """Open the chest here: it's rolled once (or it's empty, a real outcome, see chest_manager.py), and what's in it is laid out in the loot window to take
+        (Kyle, 24 Dec 2026: "Should also do that with treasure chests"). A heroic chest can hold crafting materials, which go to the materials bag."""
         player = self.state_manager.player
         cm = self.zone_manager.chest_manager
         cm.last_bonus = None
         item = self.zone_manager.open_chest(chest_pos, player.level)
         bonus = getattr(cm, "last_bonus", None)          # a hidden cache's own pattern (world/recipe_finds.py)
         cm.last_bonus = None
-        also = ""
-        if bonus is not None:
-            also = f" and {bonus.name}" if player.add_to_inventory(bonus) else f" (no room for {bonus.name})"
-
-        if item is None:
+        found = [i for i in (item, bonus) if i is not None]
+        if not found:
             self._notify("The chest is empty.", (170, 170, 170))
             return
 
-        if getattr(item, "material_id", None):
-            # a heroic chest can hold crafting materials (world/heroic.py): they go to the materials bag
-            player.add_material(item)
-            qty = getattr(item, "quantity", 1) or 1
-            self._notify(f"Looted: {item.name}{' x%d' % qty if qty > 1 else ''}!", (140, 220, 160))
-            return
-
-        added = player.add_to_inventory(item)
-        if not added:
-            self._notify(f"Your bags are full, so you couldn't loot {item.name}{also}.", (240, 140, 140))
-            return
-
-        self._notify(f"Looted: {item.name}{also}!", (140, 220, 160))
+        def take(thing):
+            if getattr(thing, "material_id", None):
+                player.add_material(thing)
+                return True, ""
+            if player.add_to_inventory(thing):
+                return True, ""
+            return False, "Your bags are full."
+        from ui.loot_window import LootWindow
+        self.loot_window = LootWindow(self.renderer, self.state_manager, "A treasure chest", "The lid comes up with a creak, and here's what's inside.",
+                                      found, take, leave=False)
 
     def update(self, dt):
         """Update state."""
@@ -2009,6 +2009,10 @@ class OverworldScreen(BaseScreen):
         except Exception:                   # noqa: BLE001
             pass
         if getattr(self, "unmapped_panel", None):
+            return
+        if getattr(self, "loot_window", None):
+            for k in self.keys_pressed:             # the world waits, and a key held when it opened doesn't keep walking you
+                self.keys_pressed[k] = False
             return
         if getattr(self, "build_mode", None):
             self.build_mode.update(dt)
@@ -2710,6 +2714,9 @@ class OverworldScreen(BaseScreen):
             self.unmapped_panel.render(screen)
             return
         self._render_world(screen)
+        if getattr(self, "loot_window", None):
+            self.loot_window.render(screen)
+            return
         self._render_race_clock(screen)
         if getattr(self, "town_game", None):
             self.town_game.render(screen)

@@ -11,6 +11,10 @@ Secrets stay counts and names only here too.
 
 | What was wrong | What fixed it | Guard |
 |---|---|---|
+| Kyle: "We need a new npc that awakens stories", "click on an item and see the chapter upgrade path", "identical across zones. Like a MerchantTusk style" | The Storykeeper in Orgrimmar, the Undercity and Aurelion (80 Waymarks for the first awakening, 40 for each after, and several at once for the sum), a map icon for him, and the Story Book (`ui/story_book.py`) | `qa_storied` |
+| Kyle: "we need a screen that opens up a loot screen", "Should also do that with treasure chests" | `ui/loot_window.py` for Storied finds and chests; what doesn't fit goes by post; hovering loot on the victory screen shows its card | `monkey_ways.py --way magpie` |
+| Kyle: "Make the heroic Tag or the storied tag bold and green" | `card_tags` in `ui/screens/inventory_screen.py`, used by the bags, the auction house and the bank; heroic drops are marked as they fall | |
+| The bank's card gave a name and a level and nothing else | It's the same card as in the bags | `qa_bank` |
 | Kyle: "worldforged", then "Storied works", "Make 1000s if you want", "10-15% or so stronger than regulars" | 988 hand-written pieces in 501 places, each tied to where it lies, with five chapters, a small sparkle, and a Collection tab of the character's own that buys them back (`docs/storied_design.md`, `world/storied.py`) | `qa_storied` |
 | Recipes cost skill times 4 copper whatever they taught: a level 60 epic pattern was 13 silver (found by `tools/feel.py`) | `recipe_manager.shop_price` goes by quality too | `qa_craft_walk`, `qa_shops` |
 | Four cooked drinks sold for more than their parts cost, so money could be made at a vendor with no end | Their sell prices came down | `feel.py --part crafting` |

@@ -317,6 +317,8 @@ class Item:
         self.waymark_bound = False
         #: STORIED (world/storied.py): {"id", "chapter"} on a thing found lying in the world
         self.storied = None
+        #: from a heroic: the card says so (world/heroic.py heroic_def)
+        self.heroic = False
 
     def get_dps(self):
         """Damage per second for weapons. Returns 0 for non-weapons/shields.
@@ -446,6 +448,7 @@ class Item:
             "recipe_id": self.recipe_id,
             "storied": getattr(self, "storied", None),
             "waymark_bound": bool(getattr(self, "waymark_bound", False)),
+            **({"heroic": True} if getattr(self, "heroic", False) else {}),
             "recipe_profession": self.recipe_profession,
             "proc": self.proc,
             "use": self.use,
@@ -498,6 +501,7 @@ class Item:
         item.collection_id = data.get("collection_id")
         item.heirloom_id = data.get("heirloom_id")
         item.waymark_bound = bool(data.get("waymark_bound", False))
+        item.heroic = bool(data.get("heroic", False))
         item.storied = data.get("storied")
         item.rework_count = int(data.get("rework_count", 0) or 0)
         item.rework_log = list(data.get("rework_log") or [])

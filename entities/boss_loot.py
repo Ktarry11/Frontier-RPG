@@ -98,7 +98,7 @@ def _item_from_def(item_def):
         explicit=item_def.get("icon_id"))
 
     from world.jewelcrafting import socket_authored
-    return socket_authored(Item(
+    out = socket_authored(Item(
         item_id=item_id,
         name=item_def["name"],
         slot=item_def["slot"],
@@ -125,6 +125,8 @@ def _item_from_def(item_def):
         use=item_def.get("use"),
         set_id=item_def.get("set_id"),
     ))
+    out.heroic = bool(item_def.get("heroic"))
+    return out
 
 
 def has_fixed_boss_loot(boss_name):
