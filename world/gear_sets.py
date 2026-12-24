@@ -25,7 +25,9 @@ _PATH = Path(__file__).parent.parent / "data" / "items" / "gear_sets.json"
 _SETS = None
 _EXTRA = [Path(__file__).parent.parent / "data" / "items" / "heroic_rewards.json",
           # crafted sets, 3-4 pieces of one material, never for one class (tools/build_crafted_sets.py, 11 Dec 2026)
-          Path(__file__).parent.parent / "data" / "items" / "crafted_sets.json"]
+          Path(__file__).parent.parent / "data" / "items" / "crafted_sets.json",
+          # two or three pieces anybody can wear (Kyle, 23 Dec 2026: "smaller 2 or 3 piece set bonuses")
+          Path(__file__).parent.parent / "data" / "items" / "small_sets.json"]
 
 
 def all_sets():
