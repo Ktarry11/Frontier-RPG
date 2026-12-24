@@ -447,6 +447,7 @@ class CombatScreen(BaseScreen):
         # CO-OP: a pack a group mate pulled in another part of our dungeon run counts where it stood, so a quest tied
         # to that part gets its kills (coop/dungeon.py; "NEVER punish group questing")
         _pulled = self.state_manager.__dict__.pop("coop_fight_zone", None)
+        self._coop_pulled_zone = _pulled
         if _pulled:
             combat_zone_key = str(_pulled).lower().replace(" ", "_").replace("'", "")
         # CO-OP: grouped friends who answered the call fight in this party (coop/fight.py)
@@ -681,7 +682,7 @@ class CombatScreen(BaseScreen):
                         zm = self.state_manager._live_zone_manager()
                         if zm is not None and getattr(zm, "pending_spawn", None) is not None:
                             from world.raid import record_kill as _raid_kill
-                            for kind, item in _raid_kill(zm, zm.pending_spawn):
+                            for kind, item in _raid_kill(zm, zm.pending_spawn, zone=getattr(self, "_coop_pulled_zone", None)):
                                 if kind == "key" and item is not None:
                                     self.state_manager.player.add_to_inventory(item) \
                                         if hasattr(self.state_manager.player, "add_to_inventory") \

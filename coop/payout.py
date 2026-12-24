@@ -117,6 +117,25 @@ def settle(sm, guest, msg):
     party = sm.get_party()
     player = sm.player
     foes = _monsters(sm, msg.get("foes") or [])
+    # A RAID'S KILL is on our own week too (world/raid.py). Beaten already this week: we helped, and there's nothing more in it
+    spot = msg.get("raid") if isinstance(msg.get("raid"), dict) else None
+    if spot:
+        from world.raid import killed_this_week, raid_of_zone, record_key
+        zone, key = str(spot.get("zone") or ""), str(spot.get("key") or "")
+        rid = raid_of_zone(zone)
+        if rid is not None and key:
+            if key in killed_this_week(rid):
+                lines.append(("You've already beaten this one this week, so there's nothing more in it for you.", DIM))
+                from world.quest_manager import get_quest_manager
+                for m in foes:                               # a quest still counts it ("NEVER punish group questing")
+                    get_quest_manager().record_kill(m.name, msg.get("zone"), is_boss=bool(m.is_boss))
+                party.restore_after_combat()
+                sm.save_game()
+                return lines
+            for _kind, item in record_key(zone, key):
+                if item is not None and player.add_to_inventory(item):
+                    lines.append((f"{item.name} drops for you. Learn it from your bags and the raid opens for all your "
+                                  "characters.", GOOD))
     if not foes:
         lines.append(("No enemies here to be paid for.", DIM))
         return lines

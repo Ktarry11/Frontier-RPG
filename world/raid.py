@@ -128,9 +128,24 @@ def killed_this_week(raid_id, tm=None):
     return set(save(raid_id, tm)["killed"])
 
 
+def _group_run(raid_id):
+    """The group leader's run of this raid that we're following (coop/dungeon.py), or None."""
+    import sys
+    if "coop.dungeon" not in sys.modules:
+        return None
+    try:
+        t = sys.modules["coop.dungeon"].get_runs().theirs
+    except Exception:                       # noqa: BLE001
+        return None
+    return t if t and t.get("run") == (get(raid_id) or {}).get("name") else None
+
+
 def bosses_down(raid_id, tm=None):
-    """The raid's bosses killed this week, in the raid's order."""
+    """The raid's bosses killed this week, in the raid's order. In a group leader's raid it's their week."""
     r = get(raid_id) or {}
+    run = _group_run(raid_id) if tm is None else None
+    if run is not None:
+        return [b for b in (r.get("bosses") or []) if b in (run.get("down") or ())]
     down = {k.split("|")[-1] for k in killed_this_week(raid_id, tm) if k.startswith("boss|")}
     return [b for b in (r.get("bosses") or []) if b in down]
 
@@ -207,7 +222,7 @@ def refusal(zone_name, player=None, tm=None, from_zone=None):
     r = get(rid) or {}
     if player is not None and getattr(player, "level", LEVEL) < LEVEL:
         return f"{r.get('name', zone_name)} is a raid. You'll need to be level {LEVEL} to go in."
-    if unlocked(rid, tm):
+    if unlocked(rid, tm) or (tm is None and _group_run(rid) is not None):       # the leader's key lets the group in
         return None
     return r.get("sealed") or f"The way into {r.get('name', zone_name)} is sealed to you."
 
@@ -292,12 +307,17 @@ def use_key(item, tm=None):
 def on_enter(zm, tm=None):
     """Called when a map's spawns are laid out: in a raid, everything killed this week stays dead."""
     zone = getattr(zm.current_zone, "name", None) if zm is not None else None
+    return apply_save(zone, getattr(zm.cave_spawns, "spawns", []) or [], tm)
+
+
+def apply_save(zone, spawns, tm=None):
+    """Mark the spawns of a raid's map that this character's week says are dead. -> how many."""
     rid = raid_of_zone(zone)
     if rid is None:
         return 0
     dead = killed_this_week(rid, tm)
     gone = 0
-    for sp in list(getattr(zm.cave_spawns, "spawns", []) or []):
+    for sp in list(spawns):
         if not hasattr(sp, "raid_origin"):
             sp.raid_origin = (sp.x, sp.y)
         if spawn_key(zone, sp) in dead:
@@ -306,20 +326,26 @@ def on_enter(zm, tm=None):
     return gone
 
 
-def record_kill(zm, sp, tm=None):
-    """A raid fight won: what it was stays dead this week. A final boss's first kill gives the key. -> [lines]."""
-    zone = getattr(zm.current_zone, "name", None) if zm is not None else None
+def record_kill(zm, sp, tm=None, zone=None):
+    """A raid fight won: what it was stays dead this week. A final boss's first kill gives the key. -> [lines].
+    zone: the map it stood on, when that isn't the one we're on (a group mate's pull, coop/dungeon.py)."""
+    zone = zone or (getattr(zm.current_zone, "name", None) if zm is not None else None)
+    if raid_of_zone(zone) is None or sp is None:
+        return []
+    return record_key(zone, spawn_key(zone, sp), tm)
+
+
+def record_key(zone, key, tm=None):
+    """record_kill by the spawn's name in the save: a group mate's own game records a kill that way (coop/payout.py)."""
     rid = raid_of_zone(zone)
-    if rid is None or sp is None:
+    if rid is None:
         return []
     tm = _tm(tm)
     s = save(rid, tm)
-    key = spawn_key(zone, sp)
     if key not in s["killed"]:
         s["killed"].append(key)
     lines = []
-    r = get(rid) or {}
-    if getattr(sp, "is_boss", False) and sp.creature_name == final_boss(rid):
+    if key == f"boss|{final_boss(rid)}":
         tm.raid_first_kills = set(getattr(tm, "raid_first_kills", set()) or set()) | {rid}
         # the account's key, every kill until the account has learned it (learning it is what opens the raid for
         # the alts, so a key nobody has learned yet must never be withheld)

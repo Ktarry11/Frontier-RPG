@@ -127,6 +127,7 @@ class HostFight:
         self.log_sent = 0
         self.used = {}              # pid -> {(their slot, "hotbar"/"extra", index): how many}, potions and the like
         self.sync_cap = None        # the group leader's level: everyone above it fights at it (coop/levelsync.py)
+        self.saved = {}             # pid -> what they've already killed this week in the raid this is in (world/raid.py)
         self.loadouts = {}          # pid -> their Unmapped loadout, in a group run (coop/unmapped.py)
 
     # ------------------------------------------------------------------ gathering
@@ -422,6 +423,10 @@ class HostFight:
         fighters = {self.co.id: self.co._name or "You"}
         fighters.update({pid: self.called.get(pid, "Friend") for pid, got in self.chars.items()
                          if got and pid in self.co.peers})
+        spot = self.raid_spot(screen)
+        for pid in list(fighters):
+            if spot and spot["key"] in self.saved.get(pid, ()):
+                screen.message_log.append(f"{fighters.pop(pid)} has already beaten this one this week, so isn't rolling.")
         if len(fighters) < 2:
             for enemy, it in getattr(eng, "coop_overflow", None) or []:      # nobody left to roll against
                 eng.post_drop(enemy, it)
@@ -449,6 +454,20 @@ class HostFight:
                     get_rolls().round_robin(turned, fighters)
         except Exception as exc:                             # noqa: BLE001
             print(f"co-op rolls: {exc}")
+
+    def raid_spot(self, screen):
+        """In a raid: {"zone", "key"}, what this fight is called in a week's save (world/raid.spawn_key). Else None."""
+        try:
+            from world.raid import raid_of_zone, spawn_key
+            zm = screen.state_manager._live_zone_manager()
+            sp = getattr(zm, "pending_spawn", None)
+            zone = getattr(screen, "_coop_pulled_zone", None) or getattr(getattr(zm, "current_zone", None), "name", None)
+            if sp is None or raid_of_zone(zone) is None:
+                return None
+            return {"zone": zone, "key": spawn_key(zone, sp)}
+        except Exception as exc:                             # noqa: BLE001
+            print(f"co-op raid: {exc}")
+            return None
 
     def finish(self, screen):
         """The fight's over: each friend gets how it went for their characters and what died."""
@@ -498,6 +517,8 @@ class HostFight:
                    "side": side}
             if wake:
                 end["wake"] = wake
+            if result == "won" and self.raid_spot(screen):
+                end["raid"] = self.raid_spot(screen)
             self.co.send_to(pid, end)
 
 
@@ -628,6 +649,7 @@ class Fights:
         datas = [d for d in (msg.get("chars") or []) if isinstance(d, dict) and d.get("name")][:SLOTS]
         if datas:
             h.joined[peer.id] = datas
+            h.saved[peer.id] = {str(k) for k in (msg.get("saved") or [])[:400]}
             lo = msg.get("um_lo")
             if isinstance(lo, dict):
                 h.loadouts[peer.id] = {str(k): int(v) for k, v in lo.items() if isinstance(v, (int, float))}
@@ -678,6 +700,13 @@ class Fights:
         self.guest = GuestFight(fid, peer.id, peer.name, mine)
         self.co._system(f"You're fighting alongside {peer.name}.")
         join = {"t": "f_join", "fid": fid, "chars": datas}
+        try:
+            from world.raid import killed_this_week, raid_of_zone
+            rid = raid_of_zone(msg.get("zone"))
+            if rid is not None:
+                join["saved"] = sorted(killed_this_week(rid))    # beaten already this week: help, but no second share
+        except Exception as exc:                             # noqa: BLE001
+            print(f"co-op raid save: {exc}")
         try:
             from world.unmapped.run import current as _um_run
             _run = _um_run()
