@@ -1173,38 +1173,38 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Crush an enemy with the weight of the winds, dealing Nature damage now and more next turn.",
+      "description": "Deals Nature damage now, and 40% of it again next turn.",
       "_source": "Confirmed screenshot: Lightning-locked (despite the wind-sounding name), Requires Lvl 20, Depletes 50 Static, '207 Nature damage to them and then an additional time for 40% of the damage dealt after 1 sec.'",
       "ranks": [
         {
           "rank": 1,
           "level_req": 14,
           "cost": 50,
-          "effect_value": 180
+          "effect_value": 144
         },
         {
           "rank": 2,
           "level_req": 20,
           "cost": 50,
-          "effect_value": 207
+          "effect_value": 165
         },
         {
           "rank": 3,
           "level_req": 30,
           "cost": 50,
-          "effect_value": 255
+          "effect_value": 204
         },
         {
           "rank": 4,
           "level_req": 42,
           "cost": 50,
-          "effect_value": 313
+          "effect_value": 251
         },
         {
           "rank": 5,
           "level_req": 56,
           "cost": 50,
-          "effect_value": 380
+          "effect_value": 304
         }
       ],
       "icon_id": null,
@@ -1216,8 +1216,11 @@
       "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024).",
       "requires_talent": true,
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). The second blow lands now, and the first came down to pay for it."
+      ],
+      "applies_dot_pct": 0.4,
+      "applies_dot_turns": 1
     },
     {
       "ability_id": "stormbringer_stormflow",

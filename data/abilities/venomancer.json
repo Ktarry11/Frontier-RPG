@@ -252,7 +252,7 @@
       "stat_mods": {
         "taunt": 1
       },
-      "description": "Taunt an enemy to attack you. If the target isn't currently targeting you, triggers your active Venoms.",
+      "description": "Makes an enemy attack you for 1 turn.",
       "_source": "Confirmed screenshot: Lvl 12, 'Taunts an enemy target to attack you for 3 sec. If the target is tauntable and not currently targeting you, you trigger your current Venoms.' NOT YET IMPLEMENTED (found during the DPS niche audit, Oct 2026, while building Barbed Stinger below): the 'triggers your active Venoms' clause has no force_proc_group wired here, same unimplemented-flavor-text shape Barbed Stinger itself was in before this fix. Deliberately left alone rather than fixed here - Kyle asked specifically for Barbed Stinger (Fortitude's dedicated, guaranteed version of this exact idea), not a Vile Sting rework; flagging so this doesn't get mistaken for 'already handled' later.",
       "ranks": [
         {
@@ -266,7 +266,8 @@
       "buff_scope": "combat",
       "cast_speed": "instant",
       "_tuning": [
-        "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py)"
+        "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py)",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). It never set off your Venoms."
       ]
     },
     {
@@ -919,7 +920,7 @@
       "effect_type": "hot",
       "duration": 5,
       "stat_mods": {},
-      "description": "Spread a mist across the party, healing them over time then again shortly after.",
+      "description": "Heals your party each turn for 5 turns.",
       "_source": "Confirmed screenshot: Lvl 22, 'heal for 15 every 1 sec for 10 sec. After 1.6 sec, an additional 149.' Party-wide (up to 8 allies) - target_type party not currently supported cleanly for hot, modeled single-target for now. || Duration 10 -> 5 turns, 6 Nov 2026, from the measured dot/hot window. tools/sim_class_balance.py plus a boss-multiplier run put trash fights at 2-3 turns (p90 4-5) and boss fights at 5-6 (p90 8-10), and effect_value is the TOTAL across the duration (abilities.py:2695) - so at 10 turns this delivered only 35% of its value in normal play. Bucket: sustained - a maintained healer hot. PER-TICK IS HELD at the shipped value and the total scales with duration, so this is a repricing rather than a nerf: the effect is the same strength per turn and simply stops wasting turns the fight never reaches. See tools/qa_dot_durations.py, which now enforces the 2-6 window.",
       "target_type": "party",
       "ranks": [
@@ -966,7 +967,10 @@
         "venomancer_venom",
         "venomancer_vizier"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). There was no second heal."
+      ]
     },
     {
       "ability_id": "venomancer_shadras_balm",

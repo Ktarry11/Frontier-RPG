@@ -551,7 +551,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals Shadow damage, striking far harder against targets below 20% health.",
+      "description": "Deals Shadow damage, and 50% more to a target below 20% health.",
       "ranks": [
         {
           "rank": 1,
@@ -604,8 +604,13 @@
       "_tuning": [
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
-        "28 Nov 2026: its talent opens at level 9 but rank 1 was 32; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 32; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). The bonus is real now."
+      ],
+      "low_health_bonus": {
+        "below": 20,
+        "bonus": 50
+      }
     },
     {
       "ability_id": "warlock_dark_pact",
@@ -751,7 +756,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals massive Chaos damage that cannot be resisted.",
+      "description": "Deals Chaos damage. It can't miss.",
       "ranks": [
         {
           "rank": 1,
@@ -787,8 +792,10 @@
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py), sized 1.5x for 1.15x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
         "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
-        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). It can't miss now. Resistances still apply."
+      ],
+      "cannot_miss": true
     },
     {
       "ability_id": "warlock_shadowfury",

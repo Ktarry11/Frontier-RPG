@@ -1015,7 +1015,7 @@
         "physical_damage_taken_pct": -12,
         "stun_duration_reduction_pct": 0.3
       },
-      "description": "Physical damage taken -12%, Stun duration +30% for 4 turns.",
+      "description": "Physical damage taken -12% for 4 turns. Stuns on them last 30% less.",
       "ranks": [
         {
           "rank": 1,
@@ -1028,7 +1028,10 @@
       "_source": "CoA: 'Plant Standard of Valiance at the point or chokepoint (Stand Your Ground! reduces allies' physical damage taken while they stand in it, You Shall Not Fall! gives them stun and grip resistance)'.  UNIT FIXED: physical_damage_taken_pct in an ability's stat_mods is in PERCENT POINTS (Character.take_damage divides the physical_/magic_ variants by 100), so -0.12 meant -0.12% and did essentially nothing. The bare damage_taken_pct key sits four lines away in the same method and IS a fraction - the convention is per-key with no naming rule. Verified by applying the key and taking a 1000-damage hit: 0.04 gave 736 damage, 4.0 gave 766. Caught by the unit check added to tools/validate_class.py, which flags both directions. NOTE the sibling key is NOT affected: stun_duration_reduction_pct 0.3 is a fraction and is correct, as is the Stand Your Ground! TALENT node's own -0.03 - the same key read as a talent effect IS a fraction. || target_type self -> party, 5 Nov 2026. CoA's Stand Your Ground!: 'While standing in your Standard of Valiance, your allies' Physical damage taken is reduced by 10%.' The whole point of the standard is that allies benefit. Note physical_damage_taken_pct inside a status effect is divided by 100 and POSITIVE increases damage taken, so the -12 here is a 12% reduction for the party.",
       "target_type": "party",
       "buff_scope": "party",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "_tuning": [
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). It read as if stuns lasted longer."
+      ]
     },
     {
       "ability_id": "guardian_champions_presence",

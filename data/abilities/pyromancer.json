@@ -1389,7 +1389,7 @@
         "mp5": 40,
         "crit_chance_spell": 5
       },
-      "description": "Haste +15, Mp5 +40, Spell crit chance +5 for 3 turns.",
+      "description": "Haste +15, Spell crit chance +5 and 40 Mana each turn for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1424,7 +1424,8 @@
       "buff_scope": "combat",
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
-        "28 Nov 2026: its talent opens at level 29 but rank 1 was 46; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 46; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). It printed the game's own name for the stat."
       ],
       "specs": [
         "pyromancer_flameweaving"
