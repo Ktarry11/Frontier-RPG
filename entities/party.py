@@ -334,7 +334,9 @@ class Party:
         for member in list(extra) + list(self.members) + list(getattr(self, "bench", []) or []):
             if member is None or not member.is_alive():
                 continue
-            before = (member.current_health, getattr(member, "current_mana", 0))
+            from world.storied_uses import refill
+            filled = refill(member)                       # Storied flasks and horns get their charges back
+            before = (-1 if filled else member.current_health, getattr(member, "current_mana", 0))
             member.current_health = member.health
             if hasattr(member, "current_mana"):
                 member.current_mana = getattr(member, "mana", 0)

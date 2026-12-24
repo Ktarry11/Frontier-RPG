@@ -1122,6 +1122,8 @@ def _build_all_zones():
     # Furniture, same seam and for the same reason - see world/dungeon_dressing.py.
     from world.dungeon_dressing import apply_dressing
     apply_dressing(zones)
+    from world.reading_houses import put_up
+    put_up(zones)
 
     _mark_portal_tiles(zones)
     return zones

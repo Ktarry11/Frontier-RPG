@@ -159,6 +159,13 @@ def make(sid, chapter=1):
     if base is None:
         return None
     chapter = max(1, min(chapter, 1 + len(CHAPTERS)))
+    if base.get("use") or base.get("slots"):                # not gear: a flask, a horn, a bag (world/storied_uses.py)
+        from world import storied_uses as U
+        out = (U.bag if base.get("slots") else U.make)(sid, base, chapter, level_of(sid, chapter), rarity_of(sid, chapter))
+        out.storied = {"id": sid, "chapter": chapter}
+        if base.get("slots"):
+            out.waymark_bound = True
+        return out
     d = shape(base, level_of(sid, chapter), rarity_of(sid, chapter), base.get("required_level") if chapter == 1 else None)
     item = _item_from_def(d)
     item.item_id = "storied_" + sid
@@ -208,14 +215,19 @@ def lying(zone, player):
     return [(sid, everything()[sid]["x"], everything()[sid]["y"]) for sid in in_zone(zone) if sid not in mine]
 
 
+def _give(player, item):
+    """Into the bags, or in with the potions if it's a thing you use."""
+    if getattr(item, "consumable_id", None):
+        return player.add_consumable(item)
+    return len(player.inventory) < player.inventory_capacity and player.add_to_inventory(item)
+
+
 def pick_up(player, sid):
     d = everything().get(sid)
     if d is None or sid in found(player):
         return None, ""
-    if len(player.inventory) >= player.inventory_capacity:
-        return None, "Your bags are full, and you're not leaving this behind."
     item = make(sid, 1)
-    if not player.add_to_inventory(item):
+    if not _give(player, item):
         return None, "Your bags are full, and you're not leaving this behind."
     found(player)[sid] = 1
     return item, d.get("scene") or f"You pick up {item.name}."
@@ -234,6 +246,7 @@ def counts(player):
 def _places(player, party=None, bank=None):
     for m in list(getattr(party, "members", None) or [player]) + list(getattr(party, "bench", None) or []):
         yield from (m.inventory or [])
+        yield from (getattr(m, "consumables", None) or [])
         worn = getattr(m, "equipment", None)
         yield from (i for i in (worn.to_dict().values() if worn is not None else []) if i is not None)
     for tab in (getattr(bank, "tabs", None) or []):
@@ -270,7 +283,7 @@ def buy_back(player, party, sid, bank=None):
     item = make(sid, ch)
     if party.copper < item.sell_price:
         return None, "You can't afford it."
-    if len(player.inventory) >= player.inventory_capacity or not player.add_to_inventory(item):
+    if not _give(player, item):
         return None, "Your bags are full."
     party.remove_currency(int(item.sell_price))
     from entities.coins import coins

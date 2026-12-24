@@ -5019,7 +5019,7 @@ class Character(StatusEffectMixin):
         # meaningful immediately after loading an old save, before the
         # migration reads it.
         char.copper = data.get("copper", 0)
-        char.consumables = [Consumable.from_dict(c) for c in data.get("consumables", [])]
+        char.consumables = [c for c in (Consumable.from_dict(c) for c in data.get("consumables", [])) if c is not None]
         from entities.material import Material
         char.materials = [Material.from_dict(m) for m in data.get("materials", [])]
         # Crafting materials that used to drop as plain loot (Eclipse Scrap, before 21 Dec 2026) join the others here

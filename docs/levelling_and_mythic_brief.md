@@ -27,3 +27,15 @@ So the gap is dungeons below 50, and most of all below 20. Every new levelling z
 - A mix of affixes, changing with the market day like the heroics.
 - The card says Mythic in bold green, as Heroic does.
 - Storied chapters stay at 60, 66, 69 and 75 unless Kyle says otherwise.
+
+## Mythic currency
+
+Kyle, 24 Dec 2026: "we need a mythic currency similar to the heroic ones that let's people buy mythic gear". Working name FRONTIER CROWNS (Waymarks from callboards, Frontier Marks from heroics, Frontier Crowns from mythics). Mythic bosses drop them, and the Frontier Quartermasters get a Mythic shelf at item level 73, hand-made like the heroic one. Like the marks, what they buy is bound and never goes on the auction house.
+
+## Skull and frontier zones
+
+Kyle, 24 Dec 2026: "We can also revise our limitations of skull zones and frontier zones if you wish..so we can have a bit more". The old limit was a frontier zone in about one skull zone in ten. New levelling zones can have more of both, still truly hidden, still each unlike the last, and still never told to Kyle.
+
+## Recruits
+
+Kyle, 24 Dec 2026: "When we add new zones we can shift around some recruits. I don't think I want to go too much over 160." Move people into new zones first, and add new ones only while the total stays around 160.

@@ -5,13 +5,12 @@
 
 One man, one name, one picture (assets/npcs/leaders/storykeeper_org), bigger than anybody but MerchantTusk (Kyle: "Make him larger. Like not a normal NPC"),
 a line of his own in each city. Kyle knows who he is, and the game never says: he's only ever
-The Storykeeper, calm, exact and a little cold, and nothing he says may hint that he knows the player or what happened to the world. He stands a short walk from the bank, on open ground, clear of
-everybody else. He awakens the chapters of Storied things (ui/story_book.py; any npc_id that starts storykeeper_). One already placed stays while his spot is good.
+The Storykeeper, calm, exact and a little cold, and nothing he says may hint that he knows the player or what happened to the world. He stands by the door of
+his reading house (world/reading_houses.py).
 """
 import json
 import os
 import sys
-import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,7 +34,6 @@ def main():
     doc = json.loads(PATH.read_text(encoding="utf-8"))
     npcs = doc["npcs"]
     folk = npcs if isinstance(npcs, list) else list(npcs.values())
-    mine = {n["npc_id"]: n for n in folk if n["npc_id"].startswith("storykeeper_")}
     bankers = {n["npc_id"]: n for n in folk if n["npc_id"] in SAYS}
     from world.zone_keys import zone_key
     names = {zone_key(z): z for z in g.zm.zones}
@@ -43,28 +41,17 @@ def main():
     for bid, b in bankers.items():
         nid = "storykeeper_" + bid.rsplit("_", 1)[0]
         zone = names[zone_key(b["zone"])]
-        t, reach, things, busy = g.zone(zone)
+        from world.reading_houses import by_the_door
+        _t, reach, _things, _busy = g.zone(zone)
+        spot = by_the_door(zone)
         people = [(n["x"], n["y"]) for n in folk if zone_key(n["zone"]) == zone_key(b["zone"]) and n["npc_id"] != nid]
         people += [(v.x, v.y) for v in g.zm.vendor_manager.get_vendors_in_zone(zone)]
-        stands = [(x, y) for _n, x, y in things]
-
-        def room(p):
-            return min((max(abs(p[0] - a), abs(p[1] - c)) for a, c in people), default=99)
-
-        def fits(p):
-            x, y = p
-            open_round = all((x + dx, y + dy) in reach for dx in (-1, 0, 1) for dy in (-1, 0, 1))
-            return open_round and room(p) >= 4 and all(abs(x - a) > 1 or not -1 <= y - c <= 2 for a, c in stands)
-        was = mine.get(nid)
-        if was and (was["x"], was["y"]) in reach and room((was["x"], was["y"])) >= 2:
-            spot = (was["x"], was["y"])
-        else:
-            near = [p for p in reach if 5 <= max(abs(p[0] - b["x"]), abs(p[1] - b["y"])) <= 22 and fits(p)] or \
-                   [p for p in reach if 3 <= max(abs(p[0] - b["x"]), abs(p[1] - b["y"])) <= 30 and room(p) >= 3]
-            spot = min(near, key=lambda p: (abs(max(abs(p[0] - b["x"]), abs(p[1] - b["y"])) - 8), zlib.crc32(f"{nid}{p}".encode())))
+        near = min(max(abs(spot[0] - a), abs(spot[1] - c)) for a, c in people)
+        if spot not in reach or near < 2:
+            raise SystemExit(f"{zone}: he can't stand at {spot}, {near} from the nearest person")
         out.append({"npc_id": nid, "name": NAME, "zone": b["zone"], "x": spot[0], "y": spot[1], "greeting": SAYS[bid], "facing": "down",
                     "race": "human", "gender": "male", "appearance_variant": 0, "sprite_scale": 1.6, **({} if nid == ART else {"art_of": ART})})
-        print(f"{zone}: {spot}, {room(spot)} from the nearest person")
+        print(f"{zone}: {spot}, {near} from the nearest person")
     if dry:
         return
     if isinstance(npcs, list):

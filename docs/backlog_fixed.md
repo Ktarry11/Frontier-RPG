@@ -11,6 +11,10 @@ Secrets stay counts and names only here too.
 
 | What was wrong | What fixed it | Guard |
 |---|---|---|
+| Seven consumables wore the wrong picture: a skin of water and a spring flask were salmon fillets, honeyed mead a web, one mead a steak, the lantern a statue, and two repair kits a pink and a blue spider | Each has a picture of what it is, from art already in the game | |
+| Kyle: "they can be on use items... a storied potion that restores mana and HP but has 3 charges. Or a storied item that's a bag" | 65 flasks, horns, bombs, wards, bags and toys (`world/storied_uses.py`) | `qa_storied` |
+| Kyle: "Let's give him a building he stands next to as well. Also his own icon" | His reading house in the three capitals, and his book on the map | `qa_storied` |
+| Loading another save with fewer bank tabs while the bank was open on a later one crashed it (a monkey) | The bank goes back to the first tab | `monkey_ways.py --way hoarder` |
 | Kyle: "We need a new npc that awakens stories", "click on an item and see the chapter upgrade path", "identical across zones. Like a MerchantTusk style" | The Storykeeper in Orgrimmar, the Undercity and Aurelion (80 Waymarks for the first awakening, 40 for each after, and several at once for the sum), a map icon for him, and the Story Book (`ui/story_book.py`) | `qa_storied` |
 | Kyle: "we need a screen that opens up a loot screen", "Should also do that with treasure chests" | `ui/loot_window.py` for Storied finds and chests; what doesn't fit goes by post; hovering loot on the victory screen shows its card | `monkey_ways.py --way magpie` |
 | Kyle: "Make the heroic Tag or the storied tag bold and green" | `card_tags` in `ui/screens/inventory_screen.py`, used by the bags, the auction house and the bank; heroic drops are marked as they fall | |

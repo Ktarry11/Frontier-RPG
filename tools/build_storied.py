@@ -226,6 +226,52 @@ class Ground:
         return max(near_prop, key=score), how
 
 
+def things_you_use(ground, out, old, names, hows, only=None):
+    """The flasks, horns, bags and toys (tools/storied_rows/uses.rows, world/storied_uses.py): zone | place | props | name | icon | does | charges or slots |
+    g b p | card line | scene | a toy's lines, split by ~. An icon is bag:<file> or cons:<file>; none of them needs one of its own."""
+    from world.zone_levels import level_text
+    bad = []
+    for n, line in enumerate((ROOT / "tools/storied_rows/uses.rows").read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        c = [x.strip() for x in line.split("|")]
+        if len(c) not in (10, 11):
+            raise SystemExit(f"uses.rows:{n}: {len(c)} fields")
+        zone, place, props, name, icon, does, count, q, flavour, scene = c[:10]
+        sid, quality = slug(name), QUALITY[q]
+        names[sid] += 1
+        if only and zone != only:
+            if sid in old:
+                out[sid] = old[sid]
+            continue
+        folder, _, stem = icon.partition(":")
+        if not any((ROOT / "assets/icons" / d / f"{stem}.png").is_file() for d in (("bags",) if folder == "bag" else ("consumables", "quest_items", "vendor_trash"))):
+            bad.append(f"uses.rows:{n} {name}: no icon {stem}")
+        nums = [int(x) for x in re.findall(r"\d+", level_text(zone) or "")] or [60]
+        lo, hi = min(nums), max(nums)
+        level = 60 if lo >= 58 else max(2, min(58, round(lo + (hi - lo) * {"uncommon": .3, "rare": .5, "epic": .8}[quality]) + 1))
+        t, reach, _p, busy = ground.zone(zone)
+        taken = [(d["x"], d["y"]) for d in out.values() if d["zone"] == zone]
+        was = old.get(sid)
+        if was and was["zone"] == zone and was.get("asked") == [place, props, quality] and (was["x"], was["y"]) in reach and \
+                (was["x"], was["y"]) not in busy and (was["x"], was["y"]) not in taken:
+            spot, how = (was["x"], was["y"]), was.get("how", "kept")
+        else:
+            spot, how = ground.place(zone, place, props, quality, sid, taken)
+        hows[how] += 1
+        d = dict(name=name, slot="bag" if does == "bag" else "use", icon_id=stem, item_level=level, rarity=quality, flavor_text=flavour,
+                 sell_price=max(5, int(level * level * {"uncommon": 1.9, "rare": 3.2, "epic": 5.5}[quality])), does=[does.split("=")[0], name, None],
+                 zone=zone, place=place, x=spot[0], y=spot[1], scene=scene, asked=[place, props, quality], how=how)
+        if does == "bag":
+            d["slots"] = int(count)
+        else:
+            d.update(use=does, charges=int(count))
+            if len(c) == 11:
+                d["lines"] = [x.strip() for x in c[10].split("~")]
+        out[sid] = d
+    return bad
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true")
@@ -274,6 +320,7 @@ def main():
             taken.append(spot)
             d.update(zone=zone, place=place, x=spot[0], y=spot[1], scene=scene, asked=[place, props, quality], how=how)
             out[sid] = d
+    bad += things_you_use(ground, out, old, names, hows, a.only)
     bad += [f"{n} is written {k} times" for n, k in names.items() if k > 1]
     print(f"{len(out)} Storied things in {len({d['zone'] for d in out.values()})} zones; "
           f"{dict(collections.Counter(d['rarity'] for d in out.values()))}; placed by {dict(hows)}")

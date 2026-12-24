@@ -44,12 +44,15 @@ def findings(places=False):
         who = d["name"]
         if who in others:
             bad.append(f"{who}: something else has that name")
-        if not d.get("icon_id"):
+        if not (d.get("icon_id") or d.get("icon")):
             bad.append(f"{who}: no icon")
         for t in (who, d["flavor_text"], d["scene"], str(d["does"][1])):
             if NEVER.search(t):
                 bad.append(f"{who}: \"{NEVER.search(t).group(0)}\"")
         last = None
+        if d.get("use") or d.get("slots"):
+            bad += _used(S, sid, d)
+            continue
         for ch in range(1, 2 + len(S.CHAPTERS)):
             i = S.make(sid, ch)
             stats = {**(i.primary_stats or {}), **(i.secondary_stats or {})}
@@ -92,6 +95,54 @@ def findings(places=False):
     if places:
         bad += _walk(S)
     return bad, len(all_of), mid
+
+
+def _used(S, sid, d):
+    """A flask, a horn, a bag, a toy: whole at every chapter, no weaker than the one before, and it does what it says."""
+    from entities.character import Character
+    from entities.consumable import Consumable
+    from entities.item import Item
+    from world.market.goods import can_trade
+    from world.storied_uses import refill
+    bad, last = [], None
+    for ch in range(1, 2 + len(S.CHAPTERS)):
+        i = S.make(sid, ch)
+        size = i.bag_capacity if d.get("slots") else i.most
+        if S.RANK.index(i.rarity) < S.RANK.index(next((r for lv, r in S.LEAST if i.item_level >= lv), "common")):
+            bad.append(f"{d['name']} chapter {ch}: {i.rarity} at {i.item_level}")
+        if last is not None and size < last:
+            bad.append(f"{d['name']} chapter {ch}: smaller than the one before")
+        last = size
+    if can_trade(i)[0]:
+        bad.append(f"{d['name']}: can be sold or sent")
+    if d.get("slots"):
+        if i.bag_capacity > 20 or S.of(Item.from_dict(i.to_dict())) != S.of(i):
+            bad.append(f"{d['name']}: over 20 slots, or doesn't survive a save")
+        return bad
+    if re.search(r"\d\.\d|%%", i.says()) or len(i.says()) < 15:
+        bad.append(f"{d['name']} says {i.says()!r}")
+    p, friend = Character("Ada", "Priest", 60), Character("Bo", "Warrior", 60)
+    foe = Character("Foe", "Warrior", 60)
+    p.add_consumable(i)
+    for m in (p, friend):
+        m.current_health, m.current_mana = max(1, m.health // 4), 0
+    if "revive" in i.does:
+        friend.current_health = 0
+    log = []
+    if not i.use(p, log, enemies=[foe], party=[p, friend]) or not log:
+        bad.append(f"{d['name']}: nothing happens")
+    if not i.toy:
+        if i.charges != i.most - 1 or i not in p.consumables:
+            bad.append(f"{d['name']}: a charge didn't go, or it did and took the thing with it")
+        back = Consumable.from_dict(i.to_dict())
+        if S.of(back) != S.of(i) or back.charges != i.charges:
+            bad.append(f"{d['name']}: doesn't survive a save")
+        i.charges = 0
+        if i.can_use(p) or not refill(p) or i.charges != i.most:
+            bad.append(f"{d['name']}: works when it's empty, or an inn doesn't fill it")
+        if any(k in i.does for k in ("heal=", "party_heal")) and p.current_health <= p.health // 4:
+            bad.append(f"{d['name']}: healed nobody")
+    return bad
 
 
 def _uniques():
