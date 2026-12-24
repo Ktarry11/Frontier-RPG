@@ -56,7 +56,7 @@ PEOPLE = {
                       "They used to call this the Cleft, and it was the darkest place in the city. Then the roof came in. It's the best orchard in Kalimdor now. I like to think that it was only ever waiting for somebody to let the light in."),
     "cvo_roostwife": (GR, "Roostkeeper Jinsi", "troll", F, 23, "down",
                       "Dey think dat dey let me live here, and I think dat I let dem. Nobody ever ride one. My grandma say dat people used to, dey'd sit up on top and go anywhere. I look at dem teeth and I think, who was de first one to try?"),
-    "cvo_historian": (GR, "Historian Perrin Quillfeather", "gnome", M, 23, "right",
+    "cvo_historian": (GR, "Historian Perrin Inkwhistle", "gnome", M, 23, "right",
                       "I've walked for two years to see this room. They sat a Warchief in that chair! There were eleven of them, one after the other, and then there was one, and then there was nobody who wanted to. There wasn't any war. It just got to be a long way to come."),
     "cvo_poolkeeper": (GR, "Shaman Thoma", "orc", M, 38, "right",
                        "I sweep the leaves off, that's all it is. Somebody has to. The spirits talk to me now and then, and they aren't sad. They say that it's quite usual. They say that it was supposed to be louder than this."),
