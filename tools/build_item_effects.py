@@ -325,10 +325,13 @@ TABLE = {
     "Governor Weight": ("tank_use", "Held Level", None),
     "Sliver of the Other Moon": ("mana_crit", "Second Moonrise", None),
     # the Caverns of Time (23 Dec 2026)
-    "Patience of Small Things": ("tank_use", "All of Them at Once", None),
+    "Patience of Small Things": ("hp_proc", "All of Them at Once", None),
     "The Better Idea": ("sp_use", "Start Again", None),
-    "Smelling Salts": ("tank_use", "Sat Bolt Upright", None),
+    "Smelling Salts": ("hp_use", "Sat Bolt Upright", None),
     "Chip of the Ninth Stone": ("tank_use", "Set in the Road", None),
+    "Unused Holiday": ("sp_proc", "An Afternoon Off", None),
+    "Boomstick's One Last Shell": ("ap_crit", "One Last Shell", None),
+    "Eleven Minutes": ("ap_use", "Terribly Sorry", None),
     # Silithus (22 Dec 2026)
     "Tooth From the Third Row": ("ap_use", "Halfway Down", None),
     "Badge With No Name": ("tank_use", "Nobody Moves", None),

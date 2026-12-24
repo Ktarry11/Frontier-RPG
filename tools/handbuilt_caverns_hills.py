@@ -23,8 +23,8 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/caverns/baked_hills"
 NAME = "The Unfinished Hills"
 W, H = 200, 180
-DOORS = {(4, 150): ("The Unnamed Shore", (10, 150))}
-LATER_PORTALS = {(150, 176): "The Stopped Sea", (176, 14): "The Makers' Yard"}
+DOORS = {(4, 150): ("The Unnamed Shore", (10, 150)), (150, 176): ("The Stopped Sea", (150, 171))}
+LATER_PORTALS = {(176, 14): "The Makers' Yard"}
 START = (10, 150)
 _M = "moonglade/ground/"
 _CLAY = ("cold_lands/ground/cl_snow_wind.png", 0.74, 0.3, (1.06, 0.98, 0.86))

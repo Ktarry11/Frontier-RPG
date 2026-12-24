@@ -37639,10 +37639,10 @@
       "ability_kit": "foundry_taskmaster"
     },
     "Academy Cadet": {
-      "template": "humanoid_warrior",
+      "template": "demon_warrior",
       "level_range": [
-        44,
-        45
+        60,
+        60
       ],
       "is_boss": false,
       "ability_kit": "academy_cadet"
@@ -45873,6 +45873,502 @@
       ],
       "is_boss": true,
       "ability_kit": "the_man_with_the_list",
+      "boss_multiplier": 1.9
+    },
+    "Sea-Glass Swimmer": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sea_glass_swimmer"
+    },
+    "Foam-Shell Crab": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "foam_shell_crab"
+    },
+    "Clockwing Gull": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "clockwing_gull"
+    },
+    "Gust Left Over": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gust_left_over"
+    },
+    "Drowned Lamplighter": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "drowned_lamplighter"
+    },
+    "Boat Hermit": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "boat_hermit"
+    },
+    "Stopped Swordfish": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "stopped_swordfish"
+    },
+    "The Same Seagull": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_same_seagull",
+      "boss_multiplier": 1.9
+    },
+    "First Mate Corrigan": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "first_mate_corrigan",
+      "boss_multiplier": 1.9
+    },
+    "Whatever Was Under the Wave": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "whatever_was_under_the_wave",
+      "boss_multiplier": 1.9
+    },
+    "The Sunset's Own": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_sunsets_own",
+      "boss_multiplier": 1.9
+    },
+    "Street Constable, Second Class": {
+      "template": "demon_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "street_constable,_second_class"
+    },
+    "Toll Collector": {
+      "template": "demon_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "toll_collector"
+    },
+    "Broom Imp": {
+      "template": "demon_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "broom_imp"
+    },
+    "Old Kennel Hound": {
+      "template": "demon_hound",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "old_kennel_hound"
+    },
+    "Paving Infernal": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "paving_infernal"
+    },
+    "Chained Flame": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "chained_flame"
+    },
+    "Wine-Fed Alderman": {
+      "template": "demon_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "wine_fed_alderman"
+    },
+    "The Inspector of Hedges": {
+      "template": "demon_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_inspector_of_hedges",
+      "boss_multiplier": 1.9
+    },
+    "Employee of the Age": {
+      "template": "demon_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "employee_of_the_age",
+      "boss_multiplier": 1.9
+    },
+    "Somebody's Good Dog": {
+      "template": "demon_hound",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "somebodys_good_dog",
+      "boss_multiplier": 1.9
+    },
+    "The Last Bonfire": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_last_bonfire",
+      "boss_multiplier": 1.9
+    },
+    "Ivy Guard": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "ivy_guard"
+    },
+    "Moss-Back Wolf": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "moss_back_wolf"
+    },
+    "Rust Walker": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "rust_walker"
+    },
+    "Fern Kodo": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fern_kodo"
+    },
+    "Roost Wyvern": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "roost_wyvern"
+    },
+    "Strangler Bloom": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "strangler_bloom"
+    },
+    "Rust-Red Stalker": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "rust_red_stalker"
+    },
+    "Drill Sergeant Vorka": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "drill_sergeant_vorka",
+      "boss_multiplier": 1.9
+    },
+    "The Queen of the Roost": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_queen_of_the_roost",
+      "boss_multiplier": 1.9
+    },
+    "Boomstick": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "boomstick",
+      "boss_multiplier": 1.9
+    },
+    "Old Ironjaw": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "old_ironjaw",
+      "boss_multiplier": 1.9
+    },
+    "Drag Rat": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "drag_rat"
+    },
+    "Seepwater Ooze": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "seepwater_ooze"
+    },
+    "Blind Cave Lurker": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "blind_cave_lurker"
+    },
+    "Lamp Thief": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lamp_thief"
+    },
+    "Fevered Digger": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fevered_digger"
+    },
+    "Spore Creeper": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "spore_creeper"
+    },
+    "Old Two-Lamps": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "old_two_lamps",
+      "boss_multiplier": 1.9
+    },
+    "The Foreman Who Dug Down": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_foreman_who_dug_down",
+      "boss_multiplier": 1.9
+    },
+    "Grandfather Rat": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "grandfather_rat",
+      "boss_multiplier": 1.9
+    },
+    "Oxblood Courtier": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "oxblood_courtier"
+    },
+    "Lady-in-Waiting": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lady_in_waiting"
+    },
+    "Lacquered Guard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lacquered_guard"
+    },
+    "Silver-Fingered Steward": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "silver_fingered_steward"
+    },
+    "Collared Mosquito": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "collared_mosquito"
+    },
+    "Red Glass Hound": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "red_glass_hound"
+    },
+    "Rose Wall": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "rose_wall"
+    },
+    "The Man Who Was Late to Dinner": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_man_who_was_late_to_dinner",
+      "boss_multiplier": 1.9
+    },
+    "The Lady Who Wore the Same Red": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_lady_who_wore_the_same_red",
+      "boss_multiplier": 1.9
+    },
+    "The Portrait Painter": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_portrait_painter",
+      "boss_multiplier": 1.9
+    },
+    "Her Second-Best Hound": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "her_second_best_hound",
       "boss_multiplier": 1.9
     }
   }

@@ -26,8 +26,8 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/caverns/baked_moonroad"
 NAME = "The Moon Road"
 W, H = 220, 160
-DOORS = {(4, 96): ("The Lantern Provinces", (10, 96))}
-LATER_PORTALS = {(214, 104): "The Long Burning", (104, 20): "The Festival House"}
+DOORS = {(4, 96): ("The Lantern Provinces", (10, 96)), (214, 104): ("The Long Burning", (208, 104))}
+LATER_PORTALS = {(104, 20): "The Festival House"}
 START = (10, 96)
 _M, _D = "moonglade/ground/", "dire_maul/ground/"
 NIGHT = (0.90, 0.94, 1.14)

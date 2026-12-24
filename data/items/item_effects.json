@@ -2199,20 +2199,24 @@
       "kind": "mana_crit"
     },
     "Patience of Small Things": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 12,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 938,
-          "stamina": 40
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_all_of_them_at_once",
+          "name": "All of Them at Once",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 74
+          },
+          "on_target": false
         },
-        "name": "All of Them at Once",
-        "describe": "Use: gain 938 armour and 40 stamina for 3 turns. A free action, every 12 turns."
+        "describe": "Your heals have a chance to grant 74 healing power for 3 turns."
       },
       "slot": "trinket",
-      "kind": "tank_use"
+      "kind": "hp_proc"
     },
     "The Better Idea": {
       "use": {
@@ -2232,18 +2236,17 @@
     "Smelling Salts": {
       "use": {
         "is_instant": true,
-        "cooldown": 12,
+        "cooldown": 10,
         "effect_type": "buff",
         "duration": 3,
         "stat_mods": {
-          "armor": 938,
-          "stamina": 40
+          "healing_power": 121
         },
         "name": "Sat Bolt Upright",
-        "describe": "Use: gain 938 armour and 40 stamina for 3 turns. A free action, every 12 turns."
+        "describe": "Use: gain 121 healing power for 3 turns. A free action, every 10 turns."
       },
       "slot": "trinket",
-      "kind": "tank_use"
+      "kind": "hp_use"
     },
     "Chip of the Ninth Stone": {
       "use": {
@@ -2260,6 +2263,61 @@
       },
       "slot": "trinket",
       "kind": "tank_use"
+    },
+    "Unused Holiday": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_an_afternoon_off",
+          "name": "An Afternoon Off",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 54
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 54 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Boomstick's One Last Shell": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "item_one_last_shell",
+          "name": "One Last Shell",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 80
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to grant 80 attack power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_crit"
+    },
+    "Eleven Minutes": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 134
+        },
+        "name": "Terribly Sorry",
+        "describe": "Use: gain 134 attack power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_use"
     },
     "Tooth From the Third Row": {
       "use": {

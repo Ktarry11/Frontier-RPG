@@ -418,6 +418,8 @@ def _build_all_zones():
     from tools import handbuilt_caverns_lodge as dcl            # THE CAVERNS OF TIME (docs/caverns_of_time_brief.md, 23 Dec 2026)
     from tools import handbuilt_caverns_shore as dcs, handbuilt_caverns_hills as dch
     from tools import handbuilt_caverns_lantern as dcn, handbuilt_caverns_moonroad as dcm, handbuilt_caverns_quiet as dcq
+    from tools import handbuilt_caverns_stopped as dcst, handbuilt_caverns_burning as dcb, handbuilt_caverns_grown as dcg
+    from tools import handbuilt_caverns_under as dcu, handbuilt_caverns_redcourt as dcr
     from tools import handbuilt_silithus_east as dsie          # SILITHUS (docs/silithus_brief.md, 22 Dec 2026)
     from tools import handbuilt_cenarion_hold as dchd
     from tools import handbuilt_silithus_south as dsis
@@ -605,6 +607,11 @@ def _build_all_zones():
         "The Lantern Provinces": _map("The Lantern Provinces", lambda: dcn.generate()),          # the Night Before (60)
         "The Moon Road": _map("The Moon Road", lambda: dcm.generate()),
         "The Quiet Azeroth": _map("The Quiet Azeroth", lambda: dcq.generate_caverns_quiet()),    # the world without us (60)
+        "The Stopped Sea": _map("The Stopped Sea", lambda: dcst.generate()),                     # the last day there is (60)
+        "The Long Burning": _map("The Long Burning", lambda: dcb.generate()),                    # the night that went the other way (60)
+        "The Grown-Over City": _map("The Grown-Over City", lambda: dcg.generate()),              # Orgrimmar, two hundred years on (60)
+        "Under the Drag": _map("Under the Drag", lambda: dcu.generate()),                        # and the city under that (60)
+        "The Red Court": _map("The Red Court", lambda: dcr.generate()),                          # hers (60)
         "The Salt Road": _map("The Salt Road", lambda: dsie.generate_silithus_east()),          # Silithus's east, 55-57
         "Cenarion Hold": _map("Cenarion Hold", lambda: dchd.generate_cenarion_hold()),          # Silithus's hub, up on its rock
         "The Drowned Dunes": _map("The Drowned Dunes", lambda: dsis.generate_silithus_south()),     # the piece of the Sahara, 56-58

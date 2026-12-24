@@ -4534,6 +4534,12 @@
        "x": 4,
        "y": 150,
        "continent": "caverns"
+      },
+      {
+       "to": "The Stopped Sea",
+       "x": 150,
+       "y": 176,
+       "continent": "caverns"
       }
      ]
     },
@@ -4612,6 +4618,12 @@
        "x": 104,
        "y": 174,
        "continent": "caverns"
+      },
+      {
+       "to": "The Grown-Over City",
+       "x": 158,
+       "y": 6,
+       "continent": "caverns"
       }
      ]
     },
@@ -4652,6 +4664,138 @@
       {
        "to": "The Lantern Provinces",
        "x": 4,
+       "y": 96,
+       "continent": "caverns"
+      },
+      {
+       "to": "The Long Burning",
+       "x": 214,
+       "y": 104,
+       "continent": "caverns"
+      }
+     ]
+    },
+    "The Stopped Sea": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_stopped_sea.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Unfinished Hills",
+       "x": 4,
+       "y": 90,
+       "continent": "caverns"
+      },
+      {
+       "to": "The Red Court",
+       "x": 194,
+       "y": 72,
+       "continent": "caverns"
+      }
+     ]
+    },
+    "The Grown-Over City": {
+     "w": 200,
+     "h": 200,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_grown_over_city.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "Under the Drag",
+       "x": 34,
+       "y": 184,
+       "continent": "caverns"
+      },
+      {
+       "to": "The Quiet Azeroth",
+       "x": 100,
+       "y": 197,
+       "continent": "caverns"
+      }
+     ]
+    },
+    "The Long Burning": {
+     "w": 210,
+     "h": 180,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_long_burning.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Red Court",
+       "x": 4,
+       "y": 96,
+       "continent": "caverns"
+      },
+      {
+       "to": "The Moon Road",
+       "x": 206,
+       "y": 70,
+       "continent": "caverns"
+      }
+     ]
+    },
+    "Under the Drag": {
+     "w": 180,
+     "h": 150,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "under_the_drag.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Grown-Over City",
+       "x": 10,
+       "y": 126,
+       "continent": "caverns"
+      },
+      {
+       "to": "The Red Court",
+       "x": 168,
+       "y": 14,
+       "continent": "caverns"
+      }
+     ]
+    },
+    "The Red Court": {
+     "w": 210,
+     "h": 200,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_red_court.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Long Burning",
+       "x": 4,
+       "y": 104,
+       "continent": "caverns"
+      },
+      {
+       "to": "Under the Drag",
+       "x": 106,
+       "y": 194,
+       "continent": "caverns"
+      },
+      {
+       "to": "The Stopped Sea",
+       "x": 204,
        "y": 96,
        "continent": "caverns"
       }

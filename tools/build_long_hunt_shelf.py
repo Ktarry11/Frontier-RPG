@@ -91,7 +91,10 @@ FACTION = {
     "kill_rep": {"_comment": ["What's gone sick. 10 a kill, to the standing named."],
                  "creatures": {"Fevered Thrumble": [10, "revered"], "Fevered Clay": [10, "revered"], "Fever-Bright Guest": [10, "revered"],
                                "Fever-Bright Footman": [10, "revered"], "Recovered Patient": [10, "revered"], "Red-Thread Courier": [10, "revered"],
-                               "Fever-Struck Boar": [10, "honored"], "Fever-Struck Kodo": [10, "honored"], "Fever-Struck Prowler": [10, "honored"]}},
+                               "Fever-Struck Boar": [10, "honored"], "Fever-Struck Kodo": [10, "honored"], "Fever-Struck Prowler": [10, "honored"],
+                               "Wine-Fed Alderman": [10, "revered"], "Rust-Red Stalker": [10, "revered"], "Fevered Digger": [10, "revered"], "Oxblood Courtier": [10, "revered"],
+                               "Lady-in-Waiting": [10, "revered"], "Lacquered Guard": [10, "revered"], "Silver-Fingered Steward": [10, "revered"], "Collared Mosquito": [10, "revered"],
+                               "Red Glass Hound": [10, "revered"]}},
 }
 HONORED = {FID: [("lh_first_tooth", "Unn's First Tooth", "neck", "armor", None, "agility", 40,
                   "It isn't hers. It's off the first thing that she ever caught, and it nearly went the other way.")]}
@@ -160,6 +163,7 @@ def K(*pairs):
     return [{"type": "kill", "target": t, "count": n, "zone": zone_key(m), "label": f"{lab} in {m}"} for t, n, m, lab in pairs]
 
 
+SE, BU, GR, UN, CO = "The Stopped Sea", "The Long Burning", "The Grown-Over City", "Under the Drag", "The Red Court"
 SH, HI, LA, RO, QU = "The Unnamed Shore", "The Unfinished Hills", "The Lantern Provinces", "The Moon Road", "The Quiet Azeroth"
 #: Aravel's work: four of these on any one day (world/faction_dailies.py), 150 standing each
 DAILIES = [
@@ -203,6 +207,30 @@ DAILIES = [
      "My sergeant's girl is on that plaza by herself. I've no right to ask you, and I know that it won't change anything, because it never does. In the morning she'll be a name on a stone, and the stone'll be under the sea. But tonight she's on "
      "till dawn, and there's a gap in the light, and I'd like there to be somebody standing next to her. That's all that it is. Take the Cracklight ones off her hands for a while.",
      "She'll tell you that it's nothing. You just say that you were passing.", "Did she laugh? She's got her father's laugh. It goes off like a gate. Thank you, I'll sleep now, I think."),
+    ("lhd_one_more_minute", "glass", "One More Minute", SE, K(("Sea-Glass Swimmer", 6, SE, "Sea-Glass Swimmers"), ("Drowned Lamplighter", 4, SE, "Drowned Lamplighters")),
+     "Selwen's been walking up and down that beach since breakfast. She says there's a new one on the gold road, down by the end. She thinks that it was a fisherman. They come out to see it, and it's so pretty, and they mean to go home. I know something about that. Go down past the "
+     "hills, and see to the Swimmers and to the poor wet lads by the lighthouse. Keep your feet moving the whole time. I'll be counting the minutes up here for you, and I'll shout if you're late.",
+     "Don't sit down, not even to do up a boot.", "You weren't late. I'd got my hand on the rope, though. We've got a rope now, it was Hallaya's idea."),
+    ("lhd_short_on_the_quota", "legion", "Short on the Quota", BU, K(("Street Constable, Second Class", 6, BU, "Street Constables"), ("Toll Collector", 4, BU, "Toll Collectors")),
+     "Korrin's got it all written down. They've got a book, and in the book there's a number, and when they haven't reached the number they go into the Old Quarter and they get it there. So every time you knock one of them over on the road there's a door that doesn't get kicked in. I had to have it "
+     "explained to me twice. In my day, when demons came, you knew what they were for. Take ten of them off the road, and we'll see how they like filling in the form for that.",
+     "If they start to read you a regulation then hit them before the end of it.", "He says that there was a supper on somebody's step last night, with six chairs out. There were six of them! That's what we did today."),
+    ("lhd_the_watch_is_kept", "ghosts", "The Watch Is Kept", GR, K(("Ivy Guard", 6, GR, "Ivy Guards"), ("Rust Walker", 4, GR, "Rust Walkers")),
+     "I was a captain, and a captain walks the wall at night and has a word with everybody on it. There's nobody left to do that for those guards of theirs. They've stood there for two hundred years, and nobody's told them that they did it well. The Walkers are only machines, and I feel sorry for them as well. Go in by "
+     "the front gate. Relieve them, one at a time. If you can bear to, then tell them that it was a quiet night.",
+     "Square your shoulders when you do it. They'll notice if you slouch.", "It was a quiet night. That's what you said to them, isn't it? I used to love to be told that."),
+    ("lhd_keep_the_lamps_lit", "drag", "Keep the Lamps Lit", UN, K(("Lamp Thief", 6, UN, "Lamp Thieves"), ("Fevered Digger", 4, UN, "Fevered Diggers")),
+     "Rekka's asked me, and she never asks. She won't go down there herself, and she won't say why, but she's heard that there's trouble on Lamp Street, and she's been sharpening the same knife since the morning. It's the thieves on the Long Stair, and it's those lads who can't stop digging. See to both. When you come back, tell "
+     "me how the street looked, and say it loudly, so that anybody who might be standing behind that post can hear you.",
+     "Bring back a loaf if you can. I'm told that the bread's good, by somebody who wouldn't tell me how she knew.", "And it was all lit up, was it, all the way down? That's good to hear. I only ask for my own interest. There's no one behind that post."),
+    ("lhd_an_untidy_house", "court", "An Untidy House", CO, K(("Oxblood Courtier", 5, CO, "Oxblood Courtiers"), ("Lady-in-Waiting", 4, CO, "Ladies-in-Waiting"), ("Red Glass Hound", 4, CO, "Red Glass Hounds")),
+     "He's had an idea, and he's been laughing about it on his own for an hour. She can't bear a mess. So he'd like somebody to go down to the Court every day at about the same time and make one. That's all it is. He says that it needn't be a big one. A few of the courtiers on the floor, and some of the ladies, and a hound or two through a hedge. Then she'll have to have it "
+     "cleaned up, and it'll be nice again, and she'll know that you're coming back tomorrow.",
+     "Wipe your feet when you leave, not when you go in.", "He's written down the time. He's going to have us do it four minutes later tomorrow, so that she'll sit there and wait for it."),
+    ("lhd_off_the_washing", "court", "Off the Washing", CO, K(("Collared Mosquito", 8, CO, "Collared Mosquitoes"), ("Lacquered Guard", 4, CO, "Lacquered Guards")),
+     "Isolde sent us a tablecloth. It was wrapped in brown paper, and there wasn't a note with it. It's perfectly white. Hallaya's put it on the long table, and nobody's dared to eat off it. There's a woman down there who's managed to get one clean, after all this time, and I'd like her to manage it again. Clear those whining things away from her washing "
+     "line, and the guards that stand and watch her do it.",
+     "Don't touch the sheets, whatever happens. Don't even brush by them.", "I've moved the salt off it, and I've told Snib that if he puts his elbows on it then I'll have them off him."),
 ]
 
 

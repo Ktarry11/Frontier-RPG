@@ -105,6 +105,49 @@ FETCH_DROPS = {
 }
 
 
+#: this zone's own run of rewards. The shared cycle has seventeen threes in it, and with a hundred quests down here the same
+#: glove kept coming round: this one goes through every kind of thing in turn and doesn't repeat (tools/vary_clones.py)
+_BY = {"cloth": ("caster", "healer", "fire", "shadow", "arcane_crit", "spirit_healer", "frost", "haste_caster", "nature", "high_healer", "precise_caster", "holy", "void", "caster_crit"),
+       "leather": ("agility", "healer", "feral", "strength", "assassin", "bear", "mender", "rogue_crit"), "mail": ("hunter", "tide_healer", "storm", "wildheart", "hunter_crit", "mail_caster", "earthen", "hunter_precise"),
+       "plate": ("strength", "tank", "plate_healer", "strength_crit", "bulwark", "crusader", "strength_haste", "warden", "strength_hit", "crusader_crit")}
+_SLOTS = ("chest", "hands", "head", "feet", "shoulder", "waist", "legs", "wrist")
+_LOOSE = [(sl, "armor", None, i) for i in ("caster", "physical", "tank_any", "healer", "strength", "agility", "arcane", "shadow_sturdy") for sl in ("neck", "ring", "back")]
+_ARMS = [("main_hand", "weapon", t, i) for t, i in (
+    ("staff", "caster"), ("sword_1h", "strength"), ("dagger", "agility"), ("mace_1h", "healer"), ("axe_2h", "strength_crit"), ("polearm", "agility"), ("staff", "agility"), ("sword_2h", "strength"), ("staff", "healer"), ("axe_1h", "strength_haste"), ("mace_2h", "strength_hit"),
+    ("dagger", "caster_crit"), ("mace_1h", "strength"), ("sword_1h", "rogue_crit"), ("polearm", "strength"), ("staff", "shadow"), ("axe_1h", "hunter"))] + [
+    ("off_hand", "weapon", t, i) for t, i in (("shield", "shield_tank"), ("tome", "healer"), ("shield", "haste_caster"), ("tome", "caster"))] + [("ranged", "weapon", t, i) for t, i in (("bow", "hunter"), ("gun", "hunter_crit"), ("wand", "caster"), ("crossbow", "agility"), ("wand", "fire"), ("bow", "agility"))]
+
+
+def _run():
+    """[(three rewards)], each one of three different sorts, every slot and every kind of player in turn."""
+    pools = {t: [(sl, "armor", t, ids[(n + k) % len(ids)]) for k in range(len(ids)) for n, sl in enumerate(_SLOTS)] for t, ids in _BY.items()}
+    pools["loose"], pools["arms"] = list(_LOOSE), list(_ARMS)
+    order = [("arms", "leather", "cloth"), ("mail", "plate", "loose"), ("cloth", "mail", "leather"), ("plate", "arms", "cloth"), ("leather", "loose", "mail"), ("cloth", "plate", "mail"), ("leather", "plate", "cloth")]
+    at, seen = 0, dict.fromkeys(pools, 0)
+    while True:
+        three = []
+        for t in order[at % len(order)]:
+            three.append(pools[t][seen[t] % len(pools[t])])
+            seen[t] += 1
+        at += 1
+        yield three
+
+
+def _own_rewards(out):
+    import build_shattered_reaches_quests as B
+    run = _run()
+    for q in out:
+        if q["quest_id"] in OWN_REWARDS:
+            q["_rewards"] = OWN_REWARDS[q["quest_id"]]
+            continue
+        for _ in range(60):
+            r = next(run)
+            probe = dict(quest_id="probe", objectives=[{"type": "kill"}], level_min=60, level_max=60, _prefix=q["_prefix"], _rewards=r)
+            if not B.author_rewards(probe, set())[3]:
+                q["_rewards"] = r
+                break
+
+
 def Q(qid, title, giver, prefix, desc, objs, accept, done, zone, nxt=None, rewards=None, **engine):
     q = dict(quest_id=qid, title=title, giver_npc_id=giver, zone=zone, level_min=60, level_max=60, description=desc, objectives=objs,
              accept_text=accept, turn_in_text=done, next_quest_id=nxt, _prefix=prefix, _rewards=rewards or R(prefix, 60, 60))
@@ -638,8 +681,8 @@ def build():
         "She'll have felt that. She'll be sitting very straight, somewhere, and pretending that she hasn't.\n\nThe cracks go further down from here. There's worse underneath, and she's at the bottom of it, and I'm not going to send you there yet. You're not ready. That isn't a kindness, I just hate a short hunt. Go and get "
         "strong. I'll be thinking about you, and then I'll forget, and then you'll come in and I'll be so pleased.",
         LODGE, requires_quests=["cv_anything_red", "cv_her_handwriting", "cv_three_kinds_of_red"]))
-    for q in out:
-        q["_rewards"] = OWN_REWARDS.get(q["quest_id"], q["_rewards"])
+    out += LOWER.build(Q, k, explore, fetch, deliver, carry)
+    _own_rewards(out)
     return out
 
 
@@ -677,3 +720,11 @@ EPIC_FINALE = ("cv_her_name", [
     ("Last One Standing", "waist", "plate", "t_parry", "Everybody else in the room was on one knee."),
     ("A Short Hunt", "main_hand", "dagger", "a_crit", "He hates those, so he'd like you to have it."),
 ])
+
+
+# the ages underneath and the Red Court (tools/caverns_lower_quests.py)
+from tools import caverns_lower_quests as LOWER  # noqa: E402
+HUB_GIVERS |= LOWER.HUB_GIVERS
+for _c, _rows in LOWER.FETCH_DROPS.items():
+    FETCH_DROPS.setdefault(_c, []).extend(_rows)
+LOWER_FINALES, EPIC_FINALES = LOWER.FINALES, [EPIC_FINALE, LOWER.EPIC_FINALE]

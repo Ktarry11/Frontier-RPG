@@ -1009,10 +1009,16 @@ class PortalManager:
                 (75, 5): ("The Quiet Azeroth", 104, 169),         # the Third Door
             },
             "The Unnamed Shore": {(6, 148): ("The Long Lodge", 21, 21), (196, 18): ("The Unfinished Hills", 10, 150)},
-            "The Unfinished Hills": {(4, 150): ("The Unnamed Shore", 191, 19)},
+            "The Unfinished Hills": {(4, 150): ("The Unnamed Shore", 191, 19), (150, 176): ("The Stopped Sea", 10, 90)},
             "The Lantern Provinces": {(4, 96): ("The Long Lodge", 129, 21), (206, 70): ("The Moon Road", 10, 96)},
-            "The Moon Road": {(4, 96): ("The Lantern Provinces", 201, 70)},
-            "The Quiet Azeroth": {(104, 174): ("The Long Lodge", 75, 10)},
+            "The Moon Road": {(4, 96): ("The Lantern Provinces", 201, 70), (214, 104): ("The Long Burning", 201, 70)},
+            "The Quiet Azeroth": {(104, 174): ("The Long Lodge", 75, 10), (158, 6): ("The Grown-Over City", 100, 191)},
+            # the ages underneath, and where all three roads meet
+            "The Stopped Sea": {(4, 90): ("The Unfinished Hills", 150, 171), (194, 72): ("The Red Court", 198, 96)},
+            "The Long Burning": {(206, 70): ("The Moon Road", 208, 104), (4, 96): ("The Red Court", 10, 104)},
+            "The Grown-Over City": {(100, 197): ("The Quiet Azeroth", 158, 11), (34, 184): ("Under the Drag", 15, 122)},
+            "Under the Drag": {(10, 126): ("The Grown-Over City", 34, 179), (168, 14): ("The Red Court", 106, 188)},
+            "The Red Court": {(4, 104): ("The Long Burning", 10, 95), (106, 194): ("Under the Drag", 166, 20), (204, 96): ("The Stopped Sea", 188, 72)},
             # SILITHUS (docs/silithus_brief.md, tools/handbuilt_silithus_*.py)
             "The Salt Road": {
                 (197, 52): ("Fire Plume Ridge", 7, 128),    # east: arrive (7,128)
