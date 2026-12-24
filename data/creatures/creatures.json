@@ -47566,6 +47566,543 @@
       "ability_kit": "inspector_vauss,_still_falling",
       "boss_multiplier": 3.2,
       "mythic_only": true
+    },
+    "Dry-Dock Crab": {
+      "template": "beast_large",
+      "level_range": [
+        9,
+        11
+      ],
+      "is_boss": false,
+      "ability_kit": "dry_dock_crab"
+    },
+    "Bedwater Snapper": {
+      "template": "beast_large",
+      "level_range": [
+        9,
+        12
+      ],
+      "is_boss": false,
+      "ability_kit": "bedwater_snapper"
+    },
+    "Stranded Eel": {
+      "template": "beast_fast",
+      "level_range": [
+        9,
+        11
+      ],
+      "is_boss": false,
+      "ability_kit": "stranded_eel"
+    },
+    "Mud-Lark Leech": {
+      "template": "beast_fast",
+      "level_range": [
+        10,
+        12
+      ],
+      "is_boss": false,
+      "ability_kit": "mud_lark_leech"
+    },
+    "Runaway Puddle": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        10,
+        12
+      ],
+      "is_boss": false,
+      "ability_kit": "runaway_puddle"
+    },
+    "Reed Lurker": {
+      "template": "beast_fast",
+      "level_range": [
+        10,
+        12
+      ],
+      "is_boss": false,
+      "ability_kit": "reed_lurker"
+    },
+    "Razormane Dowser": {
+      "template": "humanoid_caster",
+      "level_range": [
+        12,
+        14
+      ],
+      "is_boss": false,
+      "ability_kit": "razormane_dowser"
+    },
+    "Razormane Bed-Runner": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        12,
+        14
+      ],
+      "is_boss": false,
+      "ability_kit": "razormane_bed_runner"
+    },
+    "Bedminer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        11,
+        14
+      ],
+      "is_boss": false,
+      "ability_kit": "bedminer"
+    },
+    "Works Guard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        12,
+        14
+      ],
+      "is_boss": false,
+      "ability_kit": "works_guard"
+    },
+    "The One That Got Away": {
+      "template": "beast_large",
+      "level_range": [
+        11,
+        11
+      ],
+      "is_boss": true,
+      "ability_kit": "the_one_that_got_away",
+      "boss_multiplier": 1.7
+    },
+    "Old Flat-Bottom": {
+      "template": "beast_large",
+      "level_range": [
+        11,
+        11
+      ],
+      "is_boss": true,
+      "ability_kit": "old_flat_bottom",
+      "boss_multiplier": 1.7
+    },
+    "Purser Glint, Still Collecting": {
+      "template": "undead_caster",
+      "level_range": [
+        12,
+        12
+      ],
+      "is_boss": true,
+      "ability_kit": "purser_glint,_still_collecting",
+      "boss_multiplier": 1.7
+    },
+    "Overseer Tinny Vox": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        14,
+        14
+      ],
+      "is_boss": true,
+      "ability_kit": "overseer_tinny_vox",
+      "boss_multiplier": 1.7
+    },
+    "Pump Hand": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        11,
+        14
+      ],
+      "is_boss": false,
+      "ability_kit": "pump_hand"
+    },
+    "Bottler's Bot": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        12,
+        14
+      ],
+      "is_boss": false,
+      "ability_kit": "bottlers_bot"
+    },
+    "Tank Drip": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        11,
+        14
+      ],
+      "is_boss": false,
+      "ability_kit": "tank_drip"
+    },
+    "Loose Bolt": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        13,
+        13
+      ],
+      "is_boss": false,
+      "ability_kit": "loose_bolt"
+    },
+    "Shift-Boss Nettie Clamp": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        11,
+        11
+      ],
+      "is_boss": true,
+      "ability_kit": "shift_boss_nettie_clamp",
+      "boss_multiplier": 2.4
+    },
+    "Number Four": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        12,
+        12
+      ],
+      "is_boss": true,
+      "ability_kit": "number_four",
+      "boss_multiplier": 2.4
+    },
+    "The Blockage": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        12,
+        12
+      ],
+      "is_boss": true,
+      "ability_kit": "the_blockage",
+      "boss_multiplier": 2.4
+    },
+    "Fizwick Drams, Who Tastes It": {
+      "template": "humanoid_caster",
+      "level_range": [
+        13,
+        13
+      ],
+      "is_boss": true,
+      "ability_kit": "fizwick_drams,_who_tastes_it",
+      "boss_multiplier": 2.4
+    },
+    "Chief Engineer Grix Fullbore": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        14,
+        14
+      ],
+      "is_boss": true,
+      "ability_kit": "chief_engineer_grix_fullbore",
+      "boss_multiplier": 2.7
+    },
+    "What's in the Tank": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        14,
+        14
+      ],
+      "is_boss": true,
+      "ability_kit": "whats_in_the_tank",
+      "boss_multiplier": 2.5,
+      "heroic_only": true
+    },
+    "Hoarding Crayfish": {
+      "template": "beast_large",
+      "level_range": [
+        10,
+        12
+      ],
+      "is_boss": false,
+      "ability_kit": "hoarding_crayfish"
+    },
+    "Blind Drop-Eel": {
+      "template": "beast_fast",
+      "level_range": [
+        10,
+        12
+      ],
+      "is_boss": false,
+      "ability_kit": "blind_drop_eel"
+    },
+    "Grandfather Whisker": {
+      "template": "beast_large",
+      "level_range": [
+        12,
+        12
+      ],
+      "is_boss": true,
+      "ability_kit": "grandfather_whisker",
+      "boss_multiplier": 2.3
+    },
+    "Queue Jumper": {
+      "template": "undead_warrior",
+      "level_range": [
+        12,
+        14
+      ],
+      "is_boss": false,
+      "ability_kit": "queue_jumper"
+    },
+    "Loose Page of the Guest List": {
+      "template": "undead_caster",
+      "level_range": [
+        12,
+        14
+      ],
+      "is_boss": false,
+      "ability_kit": "loose_page_of_the_guest_list"
+    },
+    "Restless Pauper": {
+      "template": "undead_warrior",
+      "level_range": [
+        12,
+        14
+      ],
+      "is_boss": false,
+      "ability_kit": "restless_pauper"
+    },
+    "Three to a Grave": {
+      "template": "undead_warrior",
+      "level_range": [
+        13,
+        15
+      ],
+      "is_boss": false,
+      "ability_kit": "three_to_a_grave"
+    },
+    "Weeping Statue": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        13,
+        15
+      ],
+      "is_boss": false,
+      "ability_kit": "weeping_statue"
+    },
+    "Salt-Tear Wisp": {
+      "template": "elemental_caster",
+      "level_range": [
+        12,
+        15
+      ],
+      "is_boss": false,
+      "ability_kit": "salt_tear_wisp"
+    },
+    "Hearse Horse": {
+      "template": "beast_large",
+      "level_range": [
+        13,
+        15
+      ],
+      "is_boss": false,
+      "ability_kit": "hearse_horse"
+    },
+    "Night Groom": {
+      "template": "undead_warrior",
+      "level_range": [
+        13,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "night_groom"
+    },
+    "Court Crow": {
+      "template": "beast_fast",
+      "level_range": [
+        13,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "court_crow"
+    },
+    "Mourning-Moth": {
+      "template": "beast_fast",
+      "level_range": [
+        13,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "mourning_moth"
+    },
+    "Funeral Tout": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        14,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "funeral_tout"
+    },
+    "Number One in the Queue": {
+      "template": "undead_caster",
+      "level_range": [
+        14,
+        14
+      ],
+      "is_boss": true,
+      "ability_kit": "number_one_in_the_queue",
+      "boss_multiplier": 1.7
+    },
+    "Old Never-Been-Ridden": {
+      "template": "beast_large",
+      "level_range": [
+        15,
+        15
+      ],
+      "is_boss": true,
+      "ability_kit": "old_never_been_ridden",
+      "boss_multiplier": 1.7
+    },
+    "Archduke of Crows": {
+      "template": "beast_fast",
+      "level_range": [
+        16,
+        16
+      ],
+      "is_boss": true,
+      "ability_kit": "archduke_of_crows",
+      "boss_multiplier": 1.7
+    },
+    "Aunt Drusilla, Who Was Left Nothing": {
+      "template": "undead_caster",
+      "level_range": [
+        14,
+        14
+      ],
+      "is_boss": true,
+      "ability_kit": "aunt_drusilla,_who_was_left_nothing",
+      "boss_multiplier": 1.7
+    },
+    "Pallbearer, Fourth Class": {
+      "template": "undead_warrior",
+      "level_range": [
+        14,
+        17
+      ],
+      "is_boss": false,
+      "ability_kit": "pallbearer,_fourth_class"
+    },
+    "Hired Mourner": {
+      "template": "undead_caster",
+      "level_range": [
+        14,
+        17
+      ],
+      "is_boss": false,
+      "ability_kit": "hired_mourner"
+    },
+    "Footman of the Late King": {
+      "template": "undead_warrior",
+      "level_range": [
+        14,
+        17
+      ],
+      "is_boss": false,
+      "ability_kit": "footman_of_the_late_king"
+    },
+    "Relative Nobody Invited": {
+      "template": "undead_warrior",
+      "level_range": [
+        14,
+        17
+      ],
+      "is_boss": false,
+      "ability_kit": "relative_nobody_invited"
+    },
+    "Cold Cut": {
+      "template": "undead_warrior",
+      "level_range": [
+        15,
+        15
+      ],
+      "is_boss": false,
+      "ability_kit": "cold_cut"
+    },
+    "Gentleman in the Front Row": {
+      "template": "undead_caster",
+      "level_range": [
+        17,
+        17
+      ],
+      "is_boss": false,
+      "ability_kit": "gentleman_in_the_front_row"
+    },
+    "The Herald of Nobody in Particular": {
+      "template": "undead_warrior",
+      "level_range": [
+        14,
+        14
+      ],
+      "is_boss": true,
+      "ability_kit": "the_herald_of_nobody_in_particular",
+      "boss_multiplier": 2.4
+    },
+    "Mother Suet, Who Does the Ham": {
+      "template": "undead_warrior",
+      "level_range": [
+        15,
+        15
+      ],
+      "is_boss": true,
+      "ability_kit": "mother_suet,_who_does_the_ham",
+      "boss_multiplier": 2.4
+    },
+    "Old Bell-Rope": {
+      "template": "undead_warrior",
+      "level_range": [
+        15,
+        15
+      ],
+      "is_boss": true,
+      "ability_kit": "old_bell_rope",
+      "boss_multiplier": 2.4
+    },
+    "The Weeping Committee": {
+      "template": "undead_caster",
+      "level_range": [
+        16,
+        16
+      ],
+      "is_boss": true,
+      "ability_kit": "the_weeping_committee",
+      "boss_multiplier": 2.4
+    },
+    "The Stand-In": {
+      "template": "undead_caster",
+      "level_range": [
+        17,
+        17
+      ],
+      "is_boss": true,
+      "ability_kit": "the_stand_in",
+      "boss_multiplier": 2.7
+    },
+    "The First Funeral": {
+      "template": "undead_warrior",
+      "level_range": [
+        17,
+        17
+      ],
+      "is_boss": true,
+      "ability_kit": "the_first_funeral",
+      "boss_multiplier": 2.5,
+      "heroic_only": true
+    },
+    "Tenant in Arrears": {
+      "template": "undead_warrior",
+      "level_range": [
+        13,
+        15
+      ],
+      "is_boss": false,
+      "ability_kit": "tenant_in_arrears"
+    },
+    "Bed-Bug of Unusual Size": {
+      "template": "beast_fast",
+      "level_range": [
+        13,
+        15
+      ],
+      "is_boss": false,
+      "ability_kit": "bed_bug_of_unusual_size"
+    },
+    "The Landlord of the Cheap Seats": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        15,
+        15
+      ],
+      "is_boss": true,
+      "ability_kit": "the_landlord_of_the_cheap_seats",
+      "boss_multiplier": 2.4
     }
   }
 }

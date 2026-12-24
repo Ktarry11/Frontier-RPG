@@ -2034,6 +2034,10 @@ class PortalManager:
         from world.mythic import links as _wings
         for (zone, x, y, to, tx, ty) in _wings():
             self._links.setdefault(zone, {})[(x, y)] = (to, tx, ty)
+        # THE HOMEBREW LEVELLING ZONES (world/homebrew_zones.py), and the holes that lead down to them
+        from world.homebrew_zones import links as _homebrew
+        for (zone, x, y, to, tx, ty) in _homebrew():
+            self._links.setdefault(zone, {})[(x, y)] = (to, tx, ty)
         # FAST EXITS past a hidden level's last boss, ONE WAY: nothing outside leads back in
         # (world/hidden_zones.fast_exits, Kyle: "a fast exit from the dungeon to outside in the open world").
         try:

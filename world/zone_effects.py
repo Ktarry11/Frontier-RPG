@@ -588,6 +588,25 @@ HIDDEN = {
 }
 ZONES.update(HIDDEN)
 
+#: the Underbed: you're under a river, and the light comes down through it (24 Dec 2026)
+UNDERBED = {
+    "shade": {"layer": "shade_cave_vignette", "strength": 0.18},
+    "weather": [{"layer": "uw_caustics_a", "strength": 0.34, "floor": 0.0, "tile": 9, "speed": (5, 3), "parallax": 1.0},
+                {"layer": "uw_caustics_b", "strength": 0.27, "floor": 0.0, "tile": 12.3, "speed": (-3, 4), "parallax": 1.0}],
+    "glows": {"strength": 0.9},
+}
+#: the Quiet Kingdom: it's always just after dusk, and somebody's lit the candles (24 Dec 2026)
+QUIET_KINGDOM = {
+    "weather": [{"layer": "atm_ground_fog", "strength": 0.26, "floor": 0.25, "tile": 18, "speed": (-4, 1), "parallax": 1.0},
+                {"layer": "atm_fireflies", "strength": 0.2, "floor": 0.1, "tile": 18, "speed": (1, -3)}],
+    "glows": {"strength": 0.95},
+    "light": {"layer": "light_moonlight", "strength": 0.2, "breathe": 0.1},
+}
+from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
+for _z in _HOMEBREW.values():
+    for _n in _z["open"]:
+        ZONES[_n] = globals()[_z["effects"]]
+
 KEYS = ("shade", "weather", "glows", "particles", "life", "events", "light")
 
 

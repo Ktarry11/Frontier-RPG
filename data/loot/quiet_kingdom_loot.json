@@ -1,0 +1,785 @@
+{
+  "_notes": "The Quiet Kingdom's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/quiet_kingdom_data.py.",
+  "Number One in the Queue": [
+    {
+      "name": "Ticket Number One",
+      "slot": "off_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 9,
+        "crit_chance_spell": 2
+      },
+      "stat_template": "int_caster",
+      "item_id": "qk_ticket_number_one"
+    },
+    {
+      "name": "Boots With the Best View",
+      "slot": "feet",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 3,
+        "dodge_rating": 2
+      },
+      "armor_type": "plate",
+      "armor_value": 92,
+      "stat_template": "str_physical",
+      "item_id": "qk_boots_with_the_best_view"
+    },
+    {
+      "name": "Three-Hundred-Year Cloak",
+      "slot": "back",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 17,
+      "stat_template": "int_caster",
+      "item_id": "qk_three_hundred_year_cloak"
+    },
+    {
+      "name": "Patience Worn Thin",
+      "slot": "ring",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "stat_template": "spi_healer",
+      "item_id": "qk_patience_worn_thin"
+    }
+  ],
+  "Old Never-Been-Ridden": [
+    {
+      "name": "Bridle She Bit Through",
+      "slot": "waist",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 65,
+      "stat_template": "agi_physical",
+      "item_id": "qk_bridle_she_bit_through"
+    },
+    {
+      "name": "Hoof-Struck Hammer",
+      "slot": "main_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 51,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "qk_hoof_struck_hammer"
+    },
+    {
+      "name": "Thrown Rider's Leggings",
+      "slot": "legs",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 59,
+      "stat_template": "agi_physical",
+      "item_id": "qk_thrown_riders_leggings"
+    },
+    {
+      "name": "Horse-Brass Pendant",
+      "slot": "neck",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 2
+      },
+      "stat_template": "str_physical",
+      "item_id": "qk_horse_brass_pendant"
+    }
+  ],
+  "Archduke of Crows": [
+    {
+      "name": "Crow-Feather Mantle",
+      "slot": "shoulder",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "stamina": 6,
+        "agility": 4
+      },
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 52,
+      "stat_template": "agi_physical",
+      "item_id": "qk_crow_feather_mantle",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Archducal Beak",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "qk_archducal_beak"
+    },
+    {
+      "name": "Shiny Thing He Was Fond Of",
+      "slot": "ring",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 7,
+        "crit_chance_spell": 2
+      },
+      "stat_template": "int_caster",
+      "item_id": "qk_shiny_thing_he_was_fond_of"
+    },
+    {
+      "name": "Hood of the Whole Court",
+      "slot": "head",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 26,
+      "stat_template": "int_caster",
+      "item_id": "qk_hood_of_the_whole_court"
+    }
+  ],
+  "Aunt Drusilla, Who Was Left Nothing": [
+    {
+      "name": "Drusilla's Handbag",
+      "slot": "off_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 16,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "qk_drusillas_handbag"
+    },
+    {
+      "name": "Hatpin Meant for Somebody",
+      "slot": "main_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 36,
+      "weapon_damage_max": 49,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "qk_hatpin_meant_for_somebody"
+    },
+    {
+      "name": "Mourning Gloves, Unpaid For",
+      "slot": "hands",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 19,
+      "stat_template": "spi_healer",
+      "item_id": "qk_mourning_gloves,_unpaid_for"
+    },
+    {
+      "name": "Brooch He Promised Her",
+      "slot": "neck",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "qk_brooch_he_promised_her"
+    }
+  ],
+  "The Herald of Nobody in Particular": [
+    {
+      "name": "Herald's Long Staff",
+      "slot": "two_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 19,
+      "weapon_damage_max": 26,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "qk_heralds_long_staff"
+    },
+    {
+      "name": "Tabard-Lined Hauberk",
+      "slot": "chest",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 89,
+      "stat_template": "agi_physical",
+      "item_id": "qk_tabard_lined_hauberk"
+    },
+    {
+      "name": "White Gloves of Announcing",
+      "slot": "hands",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 19,
+      "stat_template": "spi_healer",
+      "item_id": "qk_white_gloves_of_announcing"
+    },
+    {
+      "name": "Floor-Thumper's Greaves",
+      "slot": "feet",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 92,
+      "stat_template": "str_physical",
+      "item_id": "qk_floor_thumpers_greaves"
+    }
+  ],
+  "Mother Suet, Who Does the Ham": [
+    {
+      "name": "Suet's Carving Knife",
+      "slot": "main_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 6,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 51,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "qk_suets_carving_knife"
+    },
+    {
+      "name": "Ham-Bone Cudgel",
+      "slot": "two_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 51,
+      "weapon_damage_max": 69,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "qk_ham_bone_cudgel"
+    },
+    {
+      "name": "Apron That Stands Up by Itself",
+      "slot": "chest",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 141,
+      "stat_template": "str_physical",
+      "item_id": "qk_apron_that_stands_up_by_itself"
+    },
+    {
+      "name": "Napkin-Ring",
+      "slot": "ring",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 8,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "qk_napkin_ring"
+    }
+  ],
+  "Old Bell-Rope": [
+    {
+      "name": "Bell-Rope Belt",
+      "slot": "waist",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 40,
+      "stat_template": "agi_physical",
+      "item_id": "qk_bell_rope_belt"
+    },
+    {
+      "name": "Clapper of the Little Bell",
+      "slot": "main_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 51,
+      "attack_speed": 2.6,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "qk_clapper_of_the_little_bell"
+    },
+    {
+      "name": "Earplugs, Too Late",
+      "slot": "head",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 13,
+        "mp5": 1
+      },
+      "armor_type": "leather",
+      "armor_value": 49,
+      "stat_template": "spi_healer",
+      "item_id": "qk_earplugs,_too_late"
+    },
+    {
+      "name": "Ringer's Wraps",
+      "slot": "wrist",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 20,
+      "stat_template": "int_caster",
+      "item_id": "qk_ringers_wraps"
+    }
+  ],
+  "The Weeping Committee": [
+    {
+      "name": "Handkerchief of the Committee",
+      "slot": "back",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 19,
+      "stat_template": "spi_healer",
+      "item_id": "qk_handkerchief_of_the_committee"
+    },
+    {
+      "name": "Tear-Stained Wand",
+      "slot": "ranged",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 7,
+        "crit_chance_spell": 2
+      },
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 45,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "qk_tear_stained_wand"
+    },
+    {
+      "name": "Black-Edged Leggings",
+      "slot": "legs",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 31,
+      "stat_template": "int_caster",
+      "item_id": "qk_black_edged_leggings"
+    },
+    {
+      "name": "Shoulder to Cry On",
+      "slot": "shoulder",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "armor_type": "mail",
+      "armor_value": 84,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "qk_shoulder_to_cry_on",
+      "identity": "hunter",
+      "spread_role": "phys"
+    }
+  ],
+  "The Stand-In": [
+    {
+      "name": "Sword That Wasn't Wood",
+      "slot": "two_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "qk_sword_that_wasnt_wood"
+    },
+    {
+      "name": "Breastplate From the Dressing-Up Box",
+      "slot": "chest",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 157,
+      "stat_template": "str_int_hybrid",
+      "item_id": "qk_breastplate_from_the_dressing_up_box"
+    },
+    {
+      "name": "Prompter's Tome",
+      "slot": "off_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 10
+      },
+      "stat_template": "spi_healer",
+      "item_id": "qk_prompters_tome"
+    },
+    {
+      "name": "Bow for the Curtain Call",
+      "slot": "ranged",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 47,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "qk_bow_for_the_curtain_call"
+    }
+  ],
+  "The First Funeral": [
+    {
+      "name": "Shield Made of the Lid",
+      "slot": "off_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 204,
+      "block_value": 23,
+      "stat_template": "str_physical",
+      "item_id": "qk_shield_made_of_the_lid"
+    },
+    {
+      "name": "Spade That Did the Digging",
+      "slot": "two_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 16,
+        "agility": 16
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "qk_spade_that_did_the_digging"
+    },
+    {
+      "name": "Lilies That Won't Wilt",
+      "slot": "neck",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "qk_lilies_that_wont_wilt"
+    },
+    {
+      "name": "First Mourner's Robe",
+      "slot": "chest",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 32,
+      "stat_template": "int_caster",
+      "item_id": "qk_first_mourners_robe"
+    }
+  ],
+  "The Landlord of the Cheap Seats": [
+    {
+      "name": "Landlord's Crowbar",
+      "slot": "main_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 51,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "qk_landlords_crowbar"
+    },
+    {
+      "name": "Rent-Book Bracers",
+      "slot": "wrist",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 65,
+      "stat_template": "agi_physical",
+      "item_id": "qk_rent_book_bracers"
+    },
+    {
+      "name": "Nightshirt of the Top Bunk",
+      "slot": "chest",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 13,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 29,
+      "stat_template": "spi_healer",
+      "item_id": "qk_nightshirt_of_the_top_bunk"
+    },
+    {
+      "name": "Ring of a Hundred Keys",
+      "slot": "ring",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "strength": 4,
+        "agility": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "qk_ring_of_a_hundred_keys"
+    }
+  ]
+}

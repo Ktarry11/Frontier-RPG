@@ -846,6 +846,9 @@ ZONE_BACKGROUND.update({
     "The Hedgewild": "cb_hedgewild", "The Salar": "cb_salar"   # CB7, 29 Nov 2026,
 })
 
+from world.homebrew_zones import backgrounds as _homebrew  # noqa: E402  (the homebrew levelling zones)
+ZONE_BACKGROUND.update(_homebrew())
+
 
 def get_background_for_place(place_name, biome_id):
     """-> (folder, variant_or_None) for a named zone/cave, falling back to its biome.

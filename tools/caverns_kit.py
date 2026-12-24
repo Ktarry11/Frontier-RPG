@@ -42,7 +42,7 @@ _WHERE = {}
 def where(stem):
     """The folder a picture's in: the props, the ways in, then the buildings."""
     if not _WHERE:
-        for d in sorted((ROOT / T).glob("*/props")) + sorted((ROOT / T).glob("*/*/props")) + [ROOT / T / "cave_entrances", ROOT / T / "dungeon_props", ROOT / K.BLD]:
+        for d in sorted((ROOT / T).glob("*/props")) + sorted((ROOT / T).glob("*/*/props")) + [ROOT / T / "cave_entrances", ROOT / T / "dungeon_props", ROOT / "assets/props/interiors", ROOT / K.BLD]:
             for p in d.glob("*.png"):
                 _WHERE.setdefault(p.stem, str(d.relative_to(ROOT)) + "/")
     return _WHERE[stem]
@@ -60,7 +60,7 @@ def flat(L, rows):
 
 
 def build(M, desc, seed, trees, clutter, spacing=6.5, grove_keep=0.5):
-    return K.build(M, desc, seed, spacing=spacing, grove_keep=grove_keep, trees=trees, clutter=clutter, region=REGION)
+    return K.build(M, desc, seed, spacing=spacing, grove_keep=grove_keep, trees=trees, clutter=clutter, region=getattr(M, "REGION", REGION))
 
 
 def sheet(**over):

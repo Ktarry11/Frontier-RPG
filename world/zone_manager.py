@@ -200,6 +200,8 @@ class ZoneManager:
         apply_fast_exits({name: entry["tilemap"] for name, entry in self.zones.items()})
         from world.mythic import install_doors
         install_doors({name: entry["tilemap"] for name, entry in self.zones.items()})
+        from world.homebrew_zones import install_doors as homebrew_doors
+        homebrew_doors({name: entry["tilemap"] for name, entry in self.zones.items()})
 
         # Start player in the default start zone (world/start_zones.py). ZoneManager is built once per
         # process, before any character exists, so there is nothing to ask here - the real choice is

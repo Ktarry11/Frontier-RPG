@@ -549,6 +549,8 @@ ZONE_BIOME = {
     "Western Mulgore": "savanna",
     "The Fallen Bluff Approach": "savanna",
 }
+from world.homebrew_zones import biomes as _homebrew  # noqa: E402  (painted ground; the biome only names the fallback)
+ZONE_BIOME.update(_homebrew())
 
 # Dungeons key off a separate lookup since they're generated via
 # generate_cave(theme=...) rather than a fixed zone name - ZoneManager

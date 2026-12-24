@@ -1629,6 +1629,7 @@
         "worn_by": [
           "Bone Minion",
           "Dalson's Skeleton",
+          "Footman of the Late King",
           "Giantbone Hyena",
           "Kurgan Bone-Guard",
           "Marris Ossuary Guard",
@@ -3842,6 +3843,7 @@
         "sprite": "assets/creatures/az_shore_crab.png",
         "worn_by": [
           "Barnacled Shorecrab",
+          "Dry-Dock Crab",
           "Mere Mudclaw",
           "Reef Shorecrab",
           "Southridge Shorecrab",
@@ -4086,17 +4088,18 @@
     },
     {
       "id": "form_banshee",
-      "name": "Charm of the Isle Banshee",
+      "name": "Charm of the Hired Mourner",
       "kind": "form",
       "price": 200000,
       "rarity": "common",
-      "blurb": "Walk the map as an Isle Banshee.",
+      "blurb": "Walk the map as a Hired Mourner.",
       "effect": {
         "form_id": "form_banshee",
-        "form_name": "Isle Banshee",
+        "form_name": "Hired Mourner",
         "sprite": "assets/creatures/banshee.png",
         "worn_by": [
           "Haunt Banshee",
+          "Hired Mourner",
           "Isle Banshee",
           "Mother of the Haunt",
           "The Cider-Wife",
@@ -4106,7 +4109,7 @@
           "Wailing Banshee"
         ]
       },
-      "icon_id": "col_charm_spirit",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_banshee",
       "needs_art": false
     },
@@ -7694,6 +7697,7 @@
         "sprite": "assets/creatures/cs_hauling_golem.png",
         "worn_by": [
           "Block-Hauler",
+          "Bottler's Bot",
           "Crate-Hauler Construct",
           "Hauling Golem",
           "Runaway Log-Hauler"
@@ -7840,6 +7844,7 @@
           "Goldwing Moth",
           "Hoist-Lantern Moth",
           "Lantern Moth",
+          "Mourning-Moth",
           "Red Lamp-Moth"
         ]
       },
@@ -8761,21 +8766,22 @@
     },
     {
       "id": "form_cs_ring_spectre",
-      "name": "Charm of the Oathbound Echo",
+      "name": "Charm of the Loose Page of the Guest List",
       "kind": "form",
-      "price": 380000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as an Oathbound Echo.",
+      "price": 140000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Loose Page of the Guest List.",
       "effect": {
         "form_id": "form_cs_ring_spectre",
-        "form_name": "Oathbound Echo",
+        "form_name": "Loose Page of the Guest List",
         "sprite": "assets/creatures/cs_ring_spectre.png",
         "worn_by": [
+          "Loose Page of the Guest List",
           "Oathbound Echo",
           "Reeve Ancel, Who Stayed"
         ]
       },
-      "icon_id": "col_charm_spirit",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_cs_ring_spectre",
       "needs_art": false
     },
@@ -9775,6 +9781,7 @@
         "worn_by": [
           "Burn Line Wraith",
           "Lady Imelda Delacorte, Who Planted It",
+          "Salt-Tear Wisp",
           "Vapour Wraith"
         ]
       },
@@ -9932,7 +9939,8 @@
         "form_name": "Cistern Wisp",
         "sprite": "assets/creatures/cs_water_wisp.png",
         "worn_by": [
-          "Cistern Wisp"
+          "Cistern Wisp",
+          "Runaway Puddle"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -14234,6 +14242,7 @@
         "sprite": "assets/creatures/dm_noble_host.png",
         "worn_by": [
           "Fever-Bright Footman",
+          "The Herald of Nobody in Particular",
           "The Host at Supper",
           "Tray-Bearer"
         ]
@@ -14831,16 +14840,17 @@
     },
     {
       "id": "form_dw_cave_leech",
-      "name": "Charm of the Sickwater Leech",
+      "name": "Charm of the Mud-Lark Leech",
       "kind": "form",
-      "price": 2470000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Sickwater Leech.",
+      "price": 30000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Mud-Lark Leech.",
       "effect": {
         "form_id": "form_dw_cave_leech",
-        "form_name": "Sickwater Leech",
+        "form_name": "Mud-Lark Leech",
         "sprite": "assets/creatures/dw_cave_leech.png",
         "worn_by": [
+          "Mud-Lark Leech",
           "Seep Leech",
           "Sickwater Leech"
         ]
@@ -14999,6 +15009,7 @@
         "form_name": "Many-Eyed Crow",
         "sprite": "assets/creatures/dw_many_eyed_crow.png",
         "worn_by": [
+          "Court Crow",
           "Lava Field Raven",
           "Many-Eyed Crow"
         ]
@@ -15042,6 +15053,7 @@
           "Drain Horror",
           "Hollow Mudhorror",
           "Tarn Horror",
+          "The Blockage",
           "The Slurry"
         ]
       },
@@ -15102,6 +15114,7 @@
         "form_name": "The Crow King",
         "sprite": "assets/creatures/dw_rare_crow_king.png",
         "worn_by": [
+          "Archduke of Crows",
           "The Crow King"
         ]
       },
@@ -15281,6 +15294,7 @@
         "form_name": "Spectral Stablehand",
         "sprite": "assets/creatures/dw_spectral_stablehand.png",
         "worn_by": [
+          "Night Groom",
           "Spectral Stablehand"
         ]
       },
@@ -18645,7 +18659,8 @@
           "Dalson's Ghoul",
           "Feral Ghoul",
           "Ghoulmaster Krag",
-          "Rotting Ghoul"
+          "Rotting Ghoul",
+          "Three to a Grave"
         ]
       },
       "icon_id": "col_charm_undead",
@@ -18654,24 +18669,25 @@
     },
     {
       "id": "form_ghoul_gaunt",
-      "name": "Charm of the Caer Darrow Ghoul",
+      "name": "Charm of the Cold Cut",
       "kind": "form",
-      "price": 2640000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Caer Darrow Ghoul.",
+      "price": 140000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Cold Cut.",
       "effect": {
         "form_id": "form_ghoul_gaunt",
-        "form_name": "Caer Darrow Ghoul",
+        "form_name": "Cold Cut",
         "sprite": "assets/creatures/ghoul_gaunt.png",
         "worn_by": [
           "Caer Darrow Ghoul",
+          "Cold Cut",
           "Darrowshire Ghoul",
           "Fleshflayer Ghoul",
           "The Ashwretch Brood",
           "Withering Ghoul"
         ]
       },
-      "icon_id": "col_charm_undead",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_ghoul_gaunt",
       "needs_art": false
     },
@@ -18699,20 +18715,21 @@
     },
     {
       "id": "form_goblin_overseer",
-      "name": "Charm of the Venture Co. Overseer",
+      "name": "Charm of the Works Guard",
       "kind": "form",
       "price": 160000,
       "rarity": "common",
-      "blurb": "Walk the map as a Venture Co. Overseer.",
+      "blurb": "Walk the map as a Works Guard.",
       "effect": {
         "form_id": "form_goblin_overseer",
-        "form_name": "Venture Co. Overseer",
+        "form_name": "Works Guard",
         "sprite": "assets/creatures/goblin_overseer.png",
         "worn_by": [
           "Bickersnatch Repossessor",
           "Gearjaw",
           "Old Two-Lamps",
-          "Venture Co. Overseer"
+          "Venture Co. Overseer",
+          "Works Guard"
         ]
       },
       "icon_id": "col_charm_humanoid",
@@ -18756,6 +18773,7 @@
           "Dustwheel Boilerman",
           "Dustwheel Scrapper",
           "Dustwheel Wheelman",
+          "Fizwick Drams, Who Tastes It",
           "Powderkeg Nix",
           "Stormpike Sapper"
         ]
@@ -21036,7 +21054,8 @@
         "sprite": "assets/creatures/kelp_silt_eel.png",
         "worn_by": [
           "Moon-Hungry Eel",
-          "Silt Eel"
+          "Silt Eel",
+          "The One That Got Away"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -22472,17 +22491,18 @@
     },
     {
       "id": "form_md_blind_eel",
-      "name": "Charm of the Blind Cave Eel",
+      "name": "Charm of the Blind Drop-Eel",
       "kind": "form",
-      "price": 2760000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Blind Cave Eel.",
+      "price": 50000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Blind Drop-Eel.",
       "effect": {
         "form_id": "form_md_blind_eel",
-        "form_name": "Blind Cave Eel",
+        "form_name": "Blind Drop-Eel",
         "sprite": "assets/creatures/md_blind_eel.png",
         "worn_by": [
-          "Blind Cave Eel"
+          "Blind Cave Eel",
+          "Blind Drop-Eel"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -22548,16 +22568,17 @@
     },
     {
       "id": "form_md_boss_fish",
-      "name": "Charm of The Fish That Listened",
+      "name": "Charm of Grandfather Whisker",
       "kind": "form",
-      "price": 4360000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Fish That Listened, which most people only ever see at the end of a dungeon.",
+      "price": 1590000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Grandfather Whisker, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_md_boss_fish",
-        "form_name": "The Fish That Listened",
+        "form_name": "Grandfather Whisker",
         "sprite": "assets/creatures/md_boss_fish.png",
         "worn_by": [
+          "Grandfather Whisker",
           "The Fish That Listened"
         ]
       },
@@ -23065,17 +23086,18 @@
     },
     {
       "id": "form_md_moonwater",
-      "name": "Charm of the Wet Clay Hand",
+      "name": "Charm of the Tank Drip",
       "kind": "form",
-      "price": 2500000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Wet Clay Hand.",
+      "price": 120000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Tank Drip.",
       "effect": {
         "form_id": "form_md_moonwater",
-        "form_name": "Wet Clay Hand",
+        "form_name": "Tank Drip",
         "sprite": "assets/creatures/md_moonwater.png",
         "worn_by": [
           "Living Moonwater",
+          "Tank Drip",
           "Wet Clay Hand"
         ]
       },
@@ -23095,6 +23117,7 @@
         "form_name": "Pale Crayfish",
         "sprite": "assets/creatures/md_pale_crayfish.png",
         "worn_by": [
+          "Hoarding Crayfish",
           "Pale Crayfish"
         ]
       },
@@ -24289,20 +24312,21 @@
     },
     {
       "id": "form_ob_bonegnasher",
-      "name": "Charm of the Gnawer Bonegnasher",
+      "name": "Charm of the Bed-Bug of Unusual Size",
       "kind": "form",
-      "price": 2780000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Gnawer Bonegnasher.",
+      "price": 160000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Bed-Bug of Unusual Size.",
       "effect": {
         "form_id": "form_ob_bonegnasher",
-        "form_name": "Gnawer Bonegnasher",
+        "form_name": "Bed-Bug of Unusual Size",
         "sprite": "assets/creatures/ob_bonegnasher.png",
         "worn_by": [
+          "Bed-Bug of Unusual Size",
           "Gnawer Bonegnasher"
         ]
       },
-      "icon_id": "col_charm_undead",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_ob_bonegnasher",
       "needs_art": false
     },
@@ -25031,7 +25055,8 @@
         "form_name": "The Bone Colossus",
         "sprite": "assets/creatures/pl_boss_bone_colossus.png",
         "worn_by": [
-          "The Bone Colossus"
+          "The Bone Colossus",
+          "The First Funeral"
         ]
       },
       "icon_id": "col_charm_undead",
@@ -25293,6 +25318,7 @@
           "Darrowshire Spirit",
           "Ghostly Citizen",
           "Oilskin With Nobody In It",
+          "Purser Glint, Still Collecting",
           "The Dalson Ghost",
           "The Man With the List"
         ]
@@ -25626,18 +25652,19 @@
     },
     {
       "id": "form_pl_skeletal_warhorse",
-      "name": "Charm of the Barrow Horseman",
+      "name": "Charm of the Hearse Horse",
       "kind": "form",
-      "price": 2350000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Barrow Horseman.",
+      "price": 100000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Hearse Horse.",
       "effect": {
         "form_id": "form_pl_skeletal_warhorse",
-        "form_name": "Barrow Horseman",
+        "form_name": "Hearse Horse",
         "sprite": "assets/creatures/pl_skeletal_warhorse.png",
         "worn_by": [
           "Barrow Horseman",
-          "Blighted Warhorse"
+          "Blighted Warhorse",
+          "Hearse Horse"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -25729,24 +25756,23 @@
     },
     {
       "id": "form_ps_bog_eel",
-      "name": "Charm of the Raincatch Eel",
+      "name": "Charm of the Stranded Eel",
       "kind": "form",
-      "price": 1210000,
-      "rarity": "rare",
-      "blurb": "Walk the map as Raincatch Eel. Nobody sells this one.",
+      "price": 20000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Stranded Eel.",
       "effect": {
         "form_id": "form_ps_bog_eel",
-        "form_name": "Raincatch Eel",
+        "form_name": "Stranded Eel",
         "sprite": "assets/creatures/ps_bog_eel.png",
         "worn_by": [
-          "Raincatch Eel"
+          "Raincatch Eel",
+          "Stranded Eel"
         ]
       },
-      "icon_id": "col_charm_beast",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_ps_bog_eel",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_ps_bog_hulk",
@@ -25771,18 +25797,19 @@
     },
     {
       "id": "form_ps_bog_lurker",
-      "name": "Charm of the Black Water Lurker",
+      "name": "Charm of the Reed Lurker",
       "kind": "form",
-      "price": 1030000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Black Water Lurker.",
+      "price": 60000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Reed Lurker.",
       "effect": {
         "form_id": "form_ps_bog_lurker",
-        "form_name": "Black Water Lurker",
+        "form_name": "Reed Lurker",
         "sprite": "assets/creatures/ps_bog_lurker.png",
         "worn_by": [
           "Black Water Lurker",
           "Bogmaw Lurker",
+          "Reed Lurker",
           "The Slime-Glutted Lurker"
         ]
       },
@@ -26841,6 +26868,7 @@
           "Hagg Taurenbane",
           "Razorfen Handler",
           "Razorfen Spearhide",
+          "Razormane Bed-Runner",
           "Razormane Quilboar",
           "Razormane Stalker",
           "Sinkhole Quillboar",
@@ -26870,6 +26898,7 @@
           "Death's Head Cultist",
           "Kraal Thornspeaker",
           "Razorfen Geomancer",
+          "Razormane Dowser",
           "Razormane Geomancer",
           "Razormane Warcaller",
           "The Thorn-Mother",
@@ -29029,6 +29058,7 @@
         "form_name": "Pump Construct",
         "sprite": "assets/creatures/sb_pump_construct.png",
         "worn_by": [
+          "Number Four",
           "Pump Construct"
         ]
       },
@@ -29306,7 +29336,8 @@
         "form_name": "\"Crowbar\" Dunn",
         "sprite": "assets/creatures/sc_boss_crowbar_dunn.png",
         "worn_by": [
-          "\"Crowbar\" Dunn"
+          "\"Crowbar\" Dunn",
+          "The Landlord of the Cheap Seats"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -30434,16 +30465,17 @@
     },
     {
       "id": "form_scholo_boss_alchemist",
-      "name": "Charm of Vectus",
+      "name": "Charm of the Funeral Tout",
       "kind": "form",
-      "price": 5240000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Vectus, which most people only ever see at the end of a dungeon.",
+      "price": 170000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Funeral Tout.",
       "effect": {
         "form_id": "form_scholo_boss_alchemist",
-        "form_name": "Vectus",
+        "form_name": "Funeral Tout",
         "sprite": "assets/creatures/scholo_boss_alchemist.png",
         "worn_by": [
+          "Funeral Tout",
           "Vectus"
         ]
       },
@@ -30492,18 +30524,19 @@
     },
     {
       "id": "form_scholo_boss_gargoyle",
-      "name": "Charm of Kirtonos the Herald",
+      "name": "Charm of the Weeping Statue",
       "kind": "form",
-      "price": 6040000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Kirtonos the Herald, which most people only ever see at the end of a dungeon.",
+      "price": 200000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Weeping Statue.",
       "effect": {
         "form_id": "form_scholo_boss_gargoyle",
-        "form_name": "Kirtonos the Herald",
+        "form_name": "Weeping Statue",
         "sprite": "assets/creatures/scholo_boss_gargoyle.png",
         "worn_by": [
           "Kirtonos the Herald",
-          "Stonespine"
+          "Stonespine",
+          "Weeping Statue"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30512,21 +30545,22 @@
     },
     {
       "id": "form_scholo_boss_ghost_lady",
-      "name": "Charm of Lady Ermina Vael",
+      "name": "Charm of The Weeping Committee",
       "kind": "form",
-      "price": 2040000,
+      "price": 1860000,
       "rarity": "rare",
-      "blurb": "Walk the map as Lady Ermina Vael, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Weeping Committee, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_scholo_boss_ghost_lady",
-        "form_name": "Lady Ermina Vael",
+        "form_name": "The Weeping Committee",
         "sprite": "assets/creatures/scholo_boss_ghost_lady.png",
         "worn_by": [
           "Jandice Barov",
           "Lady Ermina Vael",
           "Lady Much Better",
           "Miss Ondine Fell, the Late Desk",
-          "The Lady Who Wore the Same Red"
+          "The Lady Who Wore the Same Red",
+          "The Weeping Committee"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30593,16 +30627,17 @@
     },
     {
       "id": "form_scholo_boss_noble_lady",
-      "name": "Charm of The Best Dancer",
+      "name": "Charm of Aunt Drusilla, Who Was Left Nothing",
       "kind": "form",
-      "price": 4270000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Best Dancer, which most people only ever see at the end of a dungeon.",
+      "price": 1600000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Aunt Drusilla, Who Was Left Nothing, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_scholo_boss_noble_lady",
-        "form_name": "The Best Dancer",
+        "form_name": "Aunt Drusilla, Who Was Left Nothing",
         "sprite": "assets/creatures/scholo_boss_noble_lady.png",
         "worn_by": [
+          "Aunt Drusilla, Who Was Left Nothing",
           "Lady Illucia Barov",
           "The Best Dancer"
         ]
@@ -33951,20 +33986,21 @@
     },
     {
       "id": "form_skeleton_warrior_2",
-      "name": "Charm of the Saltbone Revenant",
+      "name": "Charm of the Queue Jumper",
       "kind": "form",
-      "price": 2080000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Saltbone Revenant.",
+      "price": 230000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Queue Jumper.",
       "effect": {
         "form_id": "form_skeleton_warrior_2",
-        "form_name": "Saltbone Revenant",
+        "form_name": "Queue Jumper",
         "sprite": "assets/creatures/skeleton_warrior_2.png",
         "worn_by": [
           "Andorhal Skeleton",
           "Bonewarden Aldric",
           "Gnawbone the Foreman",
           "Ironspine",
+          "Queue Jumper",
           "Risen Guard",
           "Saltbone Revenant",
           "Scar Bone Construct",
@@ -33973,7 +34009,7 @@
           "Wandering Skeleton"
         ]
       },
-      "icon_id": "col_charm_undead",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_skeleton_warrior_2",
       "needs_art": false
     },
@@ -34165,6 +34201,7 @@
         "worn_by": [
           "Ambermill Ghost-Mage",
           "Captain's Ghost",
+          "Gentleman in the Front Row",
           "Haunting Phantasm",
           "Ossuary Shade",
           "Seepwater Shade",
@@ -35800,6 +35837,7 @@
         "worn_by": [
           "Gazzik Sparkvein",
           "Madam Bickersnatch",
+          "Overseer Tinny Vox",
           "Venture Co. Cut Foreman",
           "Venture Co. Sap Tapper",
           "Venture Co. Shift Boss",
@@ -35813,37 +35851,39 @@
     },
     {
       "id": "form_st_venture_logger",
-      "name": "Charm of the Venture Co. Salvager",
+      "name": "Charm of the Bedminer",
       "kind": "form",
-      "price": 540000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Venture Co. Salvager.",
+      "price": 220000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Bedminer.",
       "effect": {
         "form_id": "form_st_venture_logger",
-        "form_name": "Venture Co. Salvager",
+        "form_name": "Bedminer",
         "sprite": "assets/creatures/st_venture_logger.png",
         "worn_by": [
+          "Bedminer",
           "Venture Co. Hauler",
           "Venture Co. Salvager",
           "Venture Co. Shaft Miner"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_humanoid",
       "art": "col_form_st_venture_logger",
       "needs_art": false
     },
     {
       "id": "form_st_venture_rigger",
-      "name": "Charm of the Venture Co. Rigger",
+      "name": "Charm of the Pump Hand",
       "kind": "form",
-      "price": 360000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Venture Co. Rigger.",
+      "price": 130000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Pump Hand.",
       "effect": {
         "form_id": "form_st_venture_rigger",
-        "form_name": "Venture Co. Rigger",
+        "form_name": "Pump Hand",
         "sprite": "assets/creatures/st_venture_rigger.png",
         "worn_by": [
+          "Pump Hand",
           "Venture Co. Rigger",
           "Venture Co. Topper",
           "Venture Co. Trunk Rigger"
@@ -35865,6 +35905,7 @@
         "form_name": "Venture Co. Bucker",
         "sprite": "assets/creatures/st_venture_sawyer.png",
         "worn_by": [
+          "Shift-Boss Nettie Clamp",
           "Venture Co. Bucker",
           "Venture Co. Feller"
         ]
@@ -35885,6 +35926,7 @@
         "form_name": "Venture Co. Shredder",
         "sprite": "assets/creatures/st_venture_shredder.png",
         "worn_by": [
+          "Chief Engineer Grix Fullbore",
           "Driller Mozzik",
           "Saw-Boss Brakka",
           "Venture Co. Crown Shredder",
@@ -35983,17 +36025,18 @@
     },
     {
       "id": "form_strat_boss_baron",
-      "name": "Charm of Baron Rivendare",
+      "name": "Charm of The Stand-In",
       "kind": "form",
-      "price": 5950000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Baron Rivendare, which most people only ever see at the end of a dungeon.",
+      "price": 1780000,
+      "rarity": "rare",
+      "blurb": "Walk the map as The Stand-In, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_strat_boss_baron",
-        "form_name": "Baron Rivendare",
+        "form_name": "The Stand-In",
         "sprite": "assets/creatures/strat_boss_baron.png",
         "worn_by": [
-          "Baron Rivendare"
+          "Baron Rivendare",
+          "The Stand-In"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -36059,35 +36102,37 @@
     },
     {
       "id": "form_strat_boss_flesh_golem",
-      "name": "Charm of Ramstein the Gorger",
+      "name": "Charm of Mother Suet, Who Does the Ham",
       "kind": "form",
-      "price": 6690000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Ramstein the Gorger, which most people only ever see at the end of a dungeon.",
+      "price": 1810000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Mother Suet, Who Does the Ham, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_strat_boss_flesh_golem",
-        "form_name": "Ramstein the Gorger",
+        "form_name": "Mother Suet, Who Does the Ham",
         "sprite": "assets/creatures/strat_boss_flesh_golem.png",
         "worn_by": [
+          "Mother Suet, Who Does the Ham",
           "Ramstein the Gorger"
         ]
       },
-      "icon_id": "col_charm_beast",
+      "icon_id": "col_charm_bird",
       "art": "col_form_strat_boss_flesh_golem",
       "needs_art": false
     },
     {
       "id": "form_strat_boss_ghoul_runt",
-      "name": "Charm of Timmy the Cruel",
+      "name": "Charm of Old Bell-Rope",
       "kind": "form",
-      "price": 4900000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Timmy the Cruel, which most people only ever see at the end of a dungeon.",
+      "price": 1660000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Old Bell-Rope, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_strat_boss_ghoul_runt",
-        "form_name": "Timmy the Cruel",
+        "form_name": "Old Bell-Rope",
         "sprite": "assets/creatures/strat_boss_ghoul_runt.png",
         "worn_by": [
+          "Old Bell-Rope",
           "Timmy the Cruel"
         ]
       },
@@ -36165,7 +36210,8 @@
         "form_name": "Black-Branded Steed",
         "sprite": "assets/creatures/strat_deathcharger.png",
         "worn_by": [
-          "Black-Branded Steed"
+          "Black-Branded Steed",
+          "Old Never-Been-Ridden"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -36691,17 +36737,18 @@
     },
     {
       "id": "form_swamp_snapping_turtle",
-      "name": "Charm of the Alligator Snapper",
+      "name": "Charm of the Bedwater Snapper",
       "kind": "form",
-      "price": 900000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as an Alligator Snapper.",
+      "price": 50000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Bedwater Snapper.",
       "effect": {
         "form_id": "form_swamp_snapping_turtle",
-        "form_name": "Alligator Snapper",
+        "form_name": "Bedwater Snapper",
         "sprite": "assets/creatures/swamp_snapping_turtle.png",
         "worn_by": [
-          "Alligator Snapper"
+          "Alligator Snapper",
+          "Bedwater Snapper"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -38094,6 +38141,7 @@
           "Iris Snapjaw",
           "Mossback Snapper",
           "Old Darrowjaw",
+          "Old Flat-Bottom",
           "Old Mossback",
           "Old Thondroril",
           "Riverbank Snapper",
@@ -38818,6 +38866,7 @@
         "form_name": "The Steel Seal",
         "sprite": "assets/creatures/uf_steel_seal.png",
         "worn_by": [
+          "Loose Bolt",
           "The Steel Seal"
         ]
       },
@@ -39315,7 +39364,8 @@
           "Burning Tar Crawler",
           "Lakkari Tar Lurker",
           "Seep Lurker",
-          "The Swallowed"
+          "The Swallowed",
+          "What's in the Tank"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -41531,6 +41581,7 @@
           "Choir Wraith",
           "Frostwhisper Wraith",
           "Mere Wraith",
+          "Number One in the Queue",
           "Palimpsest Wraith",
           "The Unsunk Admiral",
           "Whispering Shade"
@@ -42377,6 +42428,7 @@
           "Mindless Undead",
           "Murk the Bloated",
           "Plague Zombie",
+          "Relative Nobody Invited",
           "Restless Grave-Dweller",
           "Wretched Zombie"
         ]
@@ -42435,6 +42487,7 @@
           "Mourning Wren",
           "Peat Shambler",
           "Reanimated Corpse",
+          "Restless Pauper",
           "Shadow Grave Wight",
           "The Salt Widow",
           "Zombie Bear"
@@ -42463,6 +42516,7 @@
           "Idol-Drowned Troll",
           "Mine Shambler",
           "Rotting Dead",
+          "Tenant in Arrears",
           "The Blackwood Drowner",
           "The Scriptor",
           "Unstable Corpse"
@@ -42486,6 +42540,7 @@
         "worn_by": [
           "Dead Digger",
           "Mangled Cadaver",
+          "Pallbearer, Fourth Class",
           "Riverbank Ghoul",
           "Saltbound Shambler",
           "Scourge Warrior",

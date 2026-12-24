@@ -7,6 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 24 Dec 2026 (the first two homebrew levelling zones)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kalimdor was thin on dungeons under level 15 | The Underbed (9-14): a river bed with the river still going by overhead, the town of Keel-Up, the Pumphouse, the Long Drop, 23 quests (`docs/underbed_brief.md`) | `tools/levelling_zone.py underbed` refuses bad data; qa_portals, qa_atlas, qa_storied |
+| The Eastern Kingdoms were thin on dungeons under level 18 | The Quiet Kingdom (12-16): a ghosts' queue, the wake at Kingswake, the King's Second Funeral, the Paupers' Vault, 22 quests (`docs/quiet_kingdom_brief.md`) | the same, `tools/levelling_zone.py quiet_kingdom` |
+| Every new zone needed its own copy of the builders | One builder (`tools/levelling_zone.py`) and one table that every other table reads (`world/homebrew_zones.py`) | the builder's own checks |
+
 ## 24 Dec 2026 (the Caverns of Time)
 
 | What was wrong | What fixed it | Guard |

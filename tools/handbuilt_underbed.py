@@ -23,6 +23,7 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 
 BAKED_DIR = "assets/tiles/underbed/baked"
 NAME = "The Underbed"
+REGION = "Kalimdor - Under the Southfury"
 W, H = 200, 156
 DOORS = {(196, 96): ("Durotar", (190, 96)), (4, 96): ("Central Barrens", (10, 96)), (30, 16): ("The Pumphouse", (30, 22)), (152, 136): ("The Long Drop", (152, 131))}
 CAVES = {(196, 96): ("ent_exit_salt_shaft", 7, 8), (4, 96): ("ent_exit_salt_shaft", 7, 8), (30, 16): ("ent_venture_mine", 10, 9), (152, 136): ("ent_sinkhole_stairs", 7, 6)}
@@ -76,7 +77,7 @@ TRODDEN = [(104, 46, 16, 7), (30, 34, 10, 7)]
 LIFT, TINT = (1.0, 1.16), (0.92, 1.02, 1.06)
 NPC_POSITIONS = {
     "ub_ferryman": (184, 100), "ub_innkeeper": (104, 40), "ub_shop": (92, 38), "ub_smith": (118, 44), "ub_fisher": (112, 50), "ub_captain": (98, 48), "ub_cook": (88, 46), "ub_teller": (122, 38),
-    "ub_mudlark": (110, 34), "ub_listener": (60, 106), "ub_deserter": (66, 40), "ub_scout": (20, 100), "ub_guard": (126, 58), "ub_boy": (96, 34), "ub_smuggler": (134, 100), "ub_naturalist": (156, 104),
+    "ub_mudlark": (110, 34), "ub_listener": (60, 106), "ub_deserter": (66, 40), "ub_scout": (20, 100), "ub_guard": (126, 58), "ub_bell": (96, 34), "ub_smuggler": (134, 100), "ub_naturalist": (156, 104),
 }
 SUBZONES = [
     ("The Near Bank", 176, 82, 24, 26, None), ("The Sandbars", 134, 92, 42, 46, None), ("The Narrows", 112, 60, 36, 32, None), ("Keel-Up", 78, 22, 52, 34, None), ("The Hanging Reeds", 64, 56, 34, 44, None),
