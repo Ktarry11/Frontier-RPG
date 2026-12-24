@@ -21,8 +21,15 @@ How this file works:
 - **The Caverns of Time**, the second level-60-only region (Kyle, 22 and 23 Dec 2026). Under Tanaris: a hub run by Oryon's hunters,
   three doors into different ages that each go deeper, five heroic dungeons at item level 69, seven bosses at 75, and crafting 300-325.
   Kyle's answers and the draft are in `docs/caverns_of_time_brief.md`. Nothing's built yet.
-- **Asked for on 23 Dec 2026**, in this order: a lag and frame rate test after all the redrawn maps; a spellbook that looks like a book,
-  with a way to see every rank of a spell; crafting fleshed out from 1 to 325. Moonglade's dungeons (below) go in between as night work.
+- **Asked for on 23 Dec 2026**, in this order:
+  1. Exalted gear at item level 76 for the Deepcallers and the Oaren, and a look at how long the climb takes ("It's a rep grind and it
+     should be rewarded").
+  2. Crafting fleshed out from 1 to 325.
+  3. Moonglade's dungeons (below), then the Caverns of Time.
+  4. "look over smoke tests, class balance, skills etc."
+  5. "a healthy mix of gear for each class, hand crafted", and "smaller 2 or 3 piece set bonuses".
+  6. "more massive multi-zone and multi-continant quests too! Like 10+ quest chains for one quest."
+  7. One batch of every art prompt that's needed, ready before he drives on 24 Dec.
 
 ## 2. Dungeons whose doors are already on the map
 - **Moonglade's three dungeons**: the Barrow Dens, the Dreaming Arch and the one under the lake. Their people and

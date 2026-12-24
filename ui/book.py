@@ -1,0 +1,200 @@
+"""An open book: leather boards, two parchment leaves, ribbon markers down the side. Painted here, no art file.
+
+Kyle, 23 Dec 2026: "I want skill spellbook to actually look like a spellbook." The spellbook (ui/screens/skills_screen.py)
+is the first thing kept in one. Everything's painted once a size and kept.
+
+    book = Book(pygame.Rect(24, 8, 1112, 548), leather=(92, 44, 30))
+    book.draw(screen)                      # boards, leaves, gutter
+    book.left, book.right                  # the two writing areas
+    book.ribbon(screen, rect, "Fire", active, renderer)
+    book.turn(screen, p, forward)          # a leaf on its way over, p 0..1
+"""
+import math
+import random
+
+import pygame
+
+INK = (52, 34, 22)
+INK_SOFT = (104, 78, 54)
+INK_FAINT = (150, 124, 94)
+INK_BLUE = (38, 62, 112)
+INK_RED = (140, 34, 26)
+INK_GREEN = (52, 92, 42)
+PAPER = (227, 208, 171)
+GILT = (196, 156, 78)
+GILT_LIGHT = (236, 206, 130)
+
+_KEPT = {}
+
+
+def _noise(size, cells, seed):
+    """Soft grey cloud: a few random dots, blown up."""
+    rnd = random.Random(seed)
+    small = pygame.Surface((max(2, cells), max(2, cells * size[1] // max(1, size[0]))))
+    for y in range(small.get_height()):
+        for x in range(small.get_width()):
+            v = rnd.randrange(256)
+            small.set_at((x, y), (v, v, v))
+    return pygame.transform.smoothscale(small, size)
+
+
+def _blend(base, noise, low, high):
+    """Multiply `noise` into `base`, its black landing on `low` and its white on `high` (0..255)."""
+    n = noise.copy()
+    span = high - low
+    n.fill((span, span, span), special_flags=pygame.BLEND_RGB_MULT)
+    n.fill((low, low, low), special_flags=pygame.BLEND_RGB_ADD)
+    base.blit(n, (0, 0), special_flags=pygame.BLEND_RGB_MULT)
+
+
+def paper(size, seed=1):
+    """A sheet of old parchment: mottled, a few stains, browner at the edges."""
+    key = ("paper", size, seed)
+    if key in _KEPT:
+        return _KEPT[key]
+    w, h = size
+    s = pygame.Surface(size)
+    s.fill(PAPER)
+    for cells, low in ((5, 232), (16, 238), (70, 240), (260, 244)):
+        _blend(s, _noise(size, cells, seed * 31 + cells), low, 255)
+    rnd = random.Random(seed * 7)
+    stain = pygame.Surface(size, pygame.SRCALPHA)
+    for _ in range(3):                                    # a cup stood here once
+        x, y, r = rnd.randrange(w), rnd.randrange(h), rnd.randrange(24, 60)
+        pygame.draw.circle(stain, (120, 84, 44, 13), (x, y), r)
+        pygame.draw.circle(stain, (110, 74, 36, 22), (x, y), r, 2)
+    for _ in range(70):                                   # foxing
+        pygame.draw.circle(stain, (126, 84, 40, rnd.randrange(18, 60)), (rnd.randrange(w), rnd.randrange(h)), rnd.choice((1, 1, 1, 2)))
+    s.blit(pygame.transform.smoothscale(pygame.transform.smoothscale(stain, (w // 2, h // 2)), size), (0, 0))
+    edge = pygame.Surface(size)                           # the edges have been handled
+    edge.fill((255, 255, 255))
+    for i in range(26):
+        k = 214 + int(41 * (i / 25) ** 0.6)
+        pygame.draw.rect(edge, (k, int(k * .985), int(k * .95)), (i, i, w - 2 * i, h - 2 * i), 1)
+    s.blit(edge, (0, 0), special_flags=pygame.BLEND_RGB_MULT)
+    _KEPT[key] = s
+    return s
+
+
+class Book:
+    BOARD, LIP, GUTTER = 19, 6, 34
+
+    def __init__(self, rect, leather=(92, 44, 30)):
+        self.rect, self.leather = pygame.Rect(rect), leather
+        inner = self.rect.inflate(-2 * self.BOARD, -2 * self.BOARD)
+        half = inner.width // 2
+        self.leaf_l = pygame.Rect(inner.x, inner.y, half, inner.height)
+        self.leaf_r = pygame.Rect(inner.x + half, inner.y, inner.width - half, inner.height)
+        self.left = pygame.Rect(inner.x + 24, inner.y + 14, half - 24 - self.GUTTER, inner.height - 28)
+        self.right = pygame.Rect(inner.x + half + self.GUTTER, inner.y + 14, half - 24 - self.GUTTER, inner.height - 28)
+
+    def _painted(self):
+        key = ("book", tuple(self.rect), self.leather)
+        if key in _KEPT:
+            return _KEPT[key]
+        w, h = self.rect.size
+        s = pygame.Surface((w, h), pygame.SRCALPHA)
+        # the boards
+        board = pygame.Surface((w, h))
+        board.fill(self.leather)
+        _blend(board, _noise((w, h), 160, 9), 176, 255)
+        _blend(board, _noise((w, h), 12, 4), 200, 255)
+        mask = pygame.Surface((w, h), pygame.SRCALPHA)
+        pygame.draw.rect(mask, (255, 255, 255, 255), mask.get_rect(), border_radius=14)
+        s.blit(board, (0, 0))
+        s.blit(mask, (0, 0), special_flags=pygame.BLEND_RGBA_MIN)
+        dark = tuple(int(c * .45) for c in self.leather)
+        pygame.draw.rect(s, dark, s.get_rect(), 2, border_radius=14)
+        pygame.draw.rect(s, GILT, s.get_rect().inflate(-8, -8), 1, border_radius=10)
+        # the stack of leaves under the open pair
+        ox, oy = self.rect.topleft
+        L, R = self.leaf_l.move(-ox, -oy), self.leaf_r.move(-ox, -oy)
+        for i in range(self.LIP, 0, -1):
+            c = tuple(int(v * (.62 + .05 * (self.LIP - i))) for v in PAPER)
+            pygame.draw.rect(s, c, (L.x - i, L.y + 2, L.w, L.h + i - 1), border_radius=3)
+            pygame.draw.rect(s, c, (R.x + i, R.y + 2, R.w, R.h + i - 1), border_radius=3)
+        s.blit(paper(L.size, 1), L)
+        s.blit(paper(R.size, 2), R)
+        # the leaves dip into the gutter
+        dip = 58
+        shade = pygame.Surface((dip, h), pygame.SRCALPHA)
+        for x in range(dip):
+            a = int(120 * (1 - x / dip) ** 2.1)
+            pygame.draw.line(shade, (58, 34, 14, a), (x, 0), (x, h))
+        clip = pygame.Rect(0, 0, dip, L.h)
+        s.blit(shade, (R.x, R.y), clip)
+        s.blit(pygame.transform.flip(shade, True, False), (L.right - dip, L.y), clip)
+        pygame.draw.line(s, (70, 42, 20), (R.x, R.y), (R.x, R.bottom - 1))
+        # a ruled border on each leaf, and brass at the corners of the boards
+        for leaf in (L, R):
+            r = leaf.inflate(-20, -16)
+            line = pygame.Surface(r.size, pygame.SRCALPHA)
+            pygame.draw.rect(line, (120, 78, 40, 70), line.get_rect(), 1)
+            s.blit(line, r)
+        for cx, cy, sx, sy in ((0, 0, 1, 1), (w, 0, -1, 1), (0, h, 1, -1), (w, h, -1, -1)):
+            pts = [(cx + sx * 3, cy + sy * 3), (cx + sx * 46, cy + sy * 3), (cx + sx * 32, cy + sy * 12), (cx + sx * 20, cy + sy * 20),
+                   (cx + sx * 12, cy + sy * 32), (cx + sx * 3, cy + sy * 46)]
+            pygame.draw.polygon(s, (142, 104, 44), pts)
+            pygame.draw.polygon(s, GILT_LIGHT, pts, 1)
+            pygame.draw.circle(s, GILT_LIGHT, (cx + sx * 14, cy + sy * 14), 4)
+            pygame.draw.circle(s, (120, 84, 34), (cx + sx * 14, cy + sy * 14), 4, 1)
+        s.blit(mask, (0, 0), special_flags=pygame.BLEND_RGBA_MIN)
+        _KEPT[key] = s
+        return s
+
+    def draw(self, screen):
+        shadow = _KEPT.get(("shadow", self.rect.size))
+        if shadow is None:
+            w, h = self.rect.size
+            small = pygame.Surface(((w + 60) // 6, (h + 60) // 6), pygame.SRCALPHA)
+            pygame.draw.rect(small, (0, 0, 0, 170), (5, 5, w // 6, h // 6), border_radius=4)
+            shadow = _KEPT[("shadow", self.rect.size)] = pygame.transform.smoothscale(small, (w + 60, h + 60))
+        screen.blit(shadow, (self.rect.x - 26, self.rect.y - 18))
+        screen.blit(self._painted(), self.rect)
+
+    def ribbon(self, screen, rect, text, active, font, hover=False):
+        """A marker sticking out of the side of the book. The open one's longer and bright."""
+        r = pygame.Rect(rect)
+        col = (150, 40, 34) if active else ((116, 62, 48) if hover else (88, 48, 40))
+        lit = tuple(min(255, c + 34) for c in col)
+        end = r.right if active else r.right - 12
+        pts = [(r.x, r.y), (end, r.y), (end - 9, r.centery), (end, r.bottom - 1), (r.x, r.bottom - 1)]
+        pygame.draw.polygon(screen, (0, 0, 0), [(x + 2, y + 3) for x, y in pts])
+        pygame.draw.polygon(screen, col, pts)
+        pygame.draw.line(screen, lit, (r.x, r.y + 2), (end - 3, r.y + 2))
+        pygame.draw.lines(screen, GILT if active else (140, 104, 66), False, pts[:5], 1)
+        word = text
+        while font.size(word)[0] > end - r.x - 32 and len(word) > 3:
+            word = word[:-2].rstrip() + "."
+        t = font.render(word, True, (255, 236, 196) if active else (222, 196, 160))
+        screen.blit(t, (r.x + 18, r.centery - t.get_height() // 2))
+
+    def turn(self, screen, p, forward=True):
+        """The leaf on its way across: p 0..1. forward turns right to left."""
+        if not 0 < p < 1:
+            return
+        a = p * math.pi if forward else (1 - p) * math.pi
+        k = math.cos(a)
+        leaf = self.leaf_r if k > 0 else self.leaf_l
+        w = max(2, int(leaf.width * abs(k)))
+        sheet = pygame.transform.scale(paper(leaf.size, 3), (w, leaf.height))
+        d = int(255 - 70 * (1 - abs(k)))
+        sheet.fill((d, d, d), special_flags=pygame.BLEND_RGB_MULT)
+        x = leaf.x if k > 0 else leaf.right - w
+        screen.blit(sheet, (x, leaf.y))
+        fall = pygame.Surface((26, leaf.height), pygame.SRCALPHA)
+        for i in range(26):
+            pygame.draw.line(fall, (40, 24, 10, int(70 * (1 - i / 26))), (i, 0), (i, leaf.height))
+        if k > 0:
+            screen.blit(fall, (x + w, leaf.y), pygame.Rect(0, 0, max(0, min(26, self.leaf_r.right - x - w)), leaf.height))
+        else:
+            screen.blit(pygame.transform.flip(fall, True, False), (x - 26, leaf.y))
+
+
+def rule(screen, x1, x2, y, color=(120, 78, 40)):
+    """A pen flourish: a line that thins at both ends, with a diamond in the middle."""
+    mid = (x1 + x2) // 2
+    pygame.draw.line(screen, color, (x1 + 12, y), (x2 - 12, y))
+    pygame.draw.polygon(screen, color, [(mid - 5, y), (mid, y - 4), (mid + 5, y), (mid, y + 4)])
+    for x, s in ((x1 + 12, -1), (x2 - 12, 1)):
+        pygame.draw.circle(screen, color, (x + 3 * s, y), 2)
