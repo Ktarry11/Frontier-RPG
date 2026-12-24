@@ -5455,7 +5455,8 @@
           "Bleached Reef Shark",
           "Isonade Pup",
           "Reef Shark",
-          "Stopped Swordfish"
+          "Stopped Swordfish",
+          "The Shark That Got Bigger"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -48129,6 +48130,22 @@
       "needs_art": false,
       "found_only": true,
       "source": "quest:wc_mm_road"
+    },
+    {
+      "id": "title_wc_the_lent_copper",
+      "name": "Title: Who Brought It Back",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Who Brought It Back. Earned carrying one copper home, through every hand that ever held it.",
+      "effect": {
+        "title": "{name}, Who Brought It Back"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_lent_copper",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_co_home"
     },
     {
       "id": "stormhide_thunder_lizard",

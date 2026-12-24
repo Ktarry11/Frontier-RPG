@@ -697,3 +697,6 @@ add_epic(CHAINS, T)
 from tools.world_chains_long import add_long  # noqa: E402
 
 add_long(CHAINS, T)
+from tools.world_chains_copper import add_copper  # noqa: E402
+
+add_copper(CHAINS, T)

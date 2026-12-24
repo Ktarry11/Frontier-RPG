@@ -22,8 +22,8 @@ How this file works:
   three doors into different ages that each go deeper, five heroic dungeons at item level 69, seven bosses at 75, and crafting 300-325.
   Kyle's answers and the draft are in `docs/caverns_of_time_brief.md`. The hub, ten maps, 115 quests, the seven bosses, the five dungeons, the
   crafting and the three towns are in (24 Dec). The callboard has 105 notices for it. **Still to come:** Kyle's art in place of the borrowed pictures.
-- **Asked for on 23 Dec 2026:** "look over smoke tests, class balance, skills etc." The skills' words and numbers are done; the healers' and
-  tanks' parity sims want running again now that party buffs reach the party and trinket haste is what the card says.
+- **Asked for on 23 Dec 2026:** "look over smoke tests, class balance, skills etc." Done on 23 and 24 Dec, and one thing's left to watch:
+  the Tideweaver healer reads about 30% high at level 40 only. Worth a look once Kyle has healed with one.
 
 ## 2. Dungeons whose doors are already on the map
 
@@ -66,7 +66,6 @@ How this file works:
 ## 7. Not re-checked since November (look before working on them)
 - **Screen backgrounds**: a faint per-zone underlay in the quest dialog, then the profession and Soul screens.
 - **Earth people in the older zones**: transplants with a purpose, more of them the higher the zone.
-- **New chains that connect zones and build to something.**
 - **The Crossing**: a visual pass on the Booty Bay to Ratchet boat.
 - **Fourth Peg** and **Glittervein**: Kyle to look at the old camp ground and the empty sand ring.
 - **Isle epics** sit in the global pool; fire resistance gear waits on the player-side resistance rescale.

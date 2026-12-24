@@ -3738,6 +3738,15 @@
         "starts_quest_id": "tmp_the_ships_log"
       },
       {
+        "item_id": "cb_ts_brass",
+        "name": "Wreck Brass Fitting",
+        "category": "quest",
+        "icon_id": "cb_brass_fitting",
+        "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
+        "chance": 0.75,
+        "callboard": true
+      },
+      {
         "item_id": "wc_sky_canister",
         "name": "A Canister From the Sky",
         "category": "quest",
@@ -3754,15 +3763,6 @@
         "chance": 0.05,
         "starts_quest": "wc_dc_logbook",
         "world_chain": "the_drowned_choir"
-      },
-      {
-        "item_id": "cb_ts_brass",
-        "name": "Wreck Brass Fitting",
-        "category": "quest",
-        "icon_id": "cb_brass_fitting",
-        "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
-        "chance": 0.75,
-        "callboard": true
       }
     ],
     "Gate-Squatter Brawler": [
@@ -5516,15 +5516,6 @@
         "sell_price": 25
       },
       {
-        "item_id": "wc_l7_orders",
-        "name": "Chalked Patrol Orders",
-        "category": "quest",
-        "description": "Scarlet patrol orders for the Andorhal road, folded small. On the back somebody has chalked a circle with a seven inside it and two lines crossed under it, pressed hard, like a signature.",
-        "chance": 0.07,
-        "starts_quest": "wc_l7_orders",
-        "world_chain": "local_seven"
-      },
-      {
         "item_id": "cb_ws_orders",
         "name": "Sealed Scarlet Orders",
         "category": "quest",
@@ -5532,6 +5523,15 @@
         "description": "A folded letter sealed in red wax, with a flame pressed into the seal and nothing written on the outside.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "wc_l7_orders",
+        "name": "Chalked Patrol Orders",
+        "category": "quest",
+        "description": "Scarlet patrol orders for the Andorhal road, folded small. On the back somebody has chalked a circle with a seven inside it and two lines crossed under it, pressed hard, like a signature.",
+        "chance": 0.07,
+        "starts_quest": "wc_l7_orders",
+        "world_chain": "local_seven"
       }
     ],
     "Scarlet Field Chaplain": [
@@ -5553,15 +5553,6 @@
         "sell_price": 25
       },
       {
-        "item_id": "wc_l7_orders",
-        "name": "Chalked Patrol Orders",
-        "category": "quest",
-        "description": "Scarlet patrol orders for the Andorhal road, folded small. On the back somebody has chalked a circle with a seven inside it and two lines crossed under it, pressed hard, like a signature.",
-        "chance": 0.05,
-        "starts_quest": "wc_l7_orders",
-        "world_chain": "local_seven"
-      },
-      {
         "item_id": "cb_ws_orders",
         "name": "Sealed Scarlet Orders",
         "category": "quest",
@@ -5569,6 +5560,15 @@
         "description": "A folded letter sealed in red wax, with a flame pressed into the seal and nothing written on the outside.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "wc_l7_orders",
+        "name": "Chalked Patrol Orders",
+        "category": "quest",
+        "description": "Scarlet patrol orders for the Andorhal road, folded small. On the back somebody has chalked a circle with a seven inside it and two lines crossed under it, pressed hard, like a signature.",
+        "chance": 0.05,
+        "starts_quest": "wc_l7_orders",
+        "world_chain": "local_seven"
       }
     ],
     "Scarlet Lumberjack": [
@@ -8374,15 +8374,6 @@
         "chance": 0.75
       },
       {
-        "item_id": "wc_ashpaw_totem",
-        "name": "A Totem in Timbermaw Style",
-        "category": "quest",
-        "description": "A hand-high totem of pale birch with a bear's face at the top and a paw mark burned into the base. The Winterfall have rubbed black sap into the cuts, but the carving underneath is careful and old.",
-        "chance": 0.08,
-        "starts_quest": "wc_ash_totem",
-        "world_chain": "the_last_face"
-      },
-      {
         "item_id": "cb_wsw_fetish",
         "name": "Winterfall Fetish",
         "category": "quest",
@@ -8390,6 +8381,15 @@
         "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "wc_ashpaw_totem",
+        "name": "A Totem in Timbermaw Style",
+        "category": "quest",
+        "description": "A hand-high totem of pale birch with a bear's face at the top and a paw mark burned into the base. The Winterfall have rubbed black sap into the cuts, but the carving underneath is careful and old.",
+        "chance": 0.08,
+        "starts_quest": "wc_ash_totem",
+        "world_chain": "the_last_face"
       }
     ],
     "Shardtooth Bear": [
@@ -9572,15 +9572,6 @@
     ],
     "Winterfall Ravager": [
       {
-        "item_id": "wc_ashpaw_totem",
-        "name": "A Totem in Timbermaw Style",
-        "category": "quest",
-        "description": "A hand-high totem of pale birch with a bear's face at the top and a paw mark burned into the base. The Winterfall have rubbed black sap into the cuts, but the carving underneath is careful and old.",
-        "chance": 0.05,
-        "starts_quest": "wc_ash_totem",
-        "world_chain": "the_last_face"
-      },
-      {
         "item_id": "cb_wsw_fetish",
         "name": "Winterfall Fetish",
         "category": "quest",
@@ -9588,6 +9579,15 @@
         "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "wc_ashpaw_totem",
+        "name": "A Totem in Timbermaw Style",
+        "category": "quest",
+        "description": "A hand-high totem of pale birch with a bear's face at the top and a paw mark burned into the base. The Winterfall have rubbed black sap into the cuts, but the carving underneath is careful and old.",
+        "chance": 0.05,
+        "starts_quest": "wc_ash_totem",
+        "world_chain": "the_last_face"
       }
     ],
     "Lus Wisp": [
@@ -12342,61 +12342,6 @@
         "chance": 0.75
       }
     ],
-    "Tunnel Overseer": [
-      {
-        "item_id": "wc_coal_hammerhead",
-        "name": "A Hammer-Head With a Maker's Mark",
-        "category": "quest",
-        "description": "The head of a heavy forging hammer in dark thorium, cracked through the haft-hole and scorched black. Somebody's stamped a maker's mark into the cheek, an anvil with a single coal.",
-        "chance": 0.06,
-        "starts_quest": "wc_coal_head",
-        "world_chain": "the_coalfather"
-      }
-    ],
-    "Windspire Harpy": [
-      {
-        "item_id": "wc_kt_kite",
-        "name": "A Kite With a Letter",
-        "category": "quest",
-        "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
-        "chance": 0.05,
-        "starts_quest": "wc_kt_kite",
-        "world_chain": "the_kite"
-      }
-    ],
-    "Rift Cliffhawk": [
-      {
-        "item_id": "wc_kt_kite",
-        "name": "A Kite With a Letter",
-        "category": "quest",
-        "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
-        "chance": 0.04,
-        "starts_quest": "wc_kt_kite",
-        "world_chain": "the_kite"
-      }
-    ],
-    "Gurbashi Gatekeeper": [
-      {
-        "item_id": "wc_re_egg",
-        "name": "A Warm Speckled Egg",
-        "category": "quest",
-        "description": "A raptor egg the size of a melon, gold with rust-red speckles, and warm. Something inside it shifts when you hold it to your ear, and then knocks, twice, quite firmly.",
-        "chance": 0.03,
-        "starts_quest": "wc_re_egg",
-        "world_chain": "snap"
-      }
-    ],
-    "Drowned Ferryman": [
-      {
-        "item_id": "wc_fy_ticket",
-        "name": "A Punched Ferry Ticket",
-        "category": "quest",
-        "description": "A ferry ticket of the old Fenris crossing, single fare, foot passenger, damp and soft as cloth. It's punched for tonight's midnight crossing. The name written on it in a neat clerk's hand is yours.",
-        "chance": 0.15,
-        "starts_quest": "wc_fy_ticket",
-        "world_chain": "the_last_crossing"
-      }
-    ],
     "Tidepool Clatter": [
       {
         "item_id": "cvq_first_crab_claw",
@@ -14445,6 +14390,61 @@
         "description": "A long red tooth that rings like a wine glass if you tap it. It goes on ringing for a bit too long.",
         "chance": 0.75,
         "callboard": true
+      }
+    ],
+    "Tunnel Overseer": [
+      {
+        "item_id": "wc_coal_hammerhead",
+        "name": "A Hammer-Head With a Maker's Mark",
+        "category": "quest",
+        "description": "The head of a heavy forging hammer in dark thorium, cracked through the haft-hole and scorched black. Somebody's stamped a maker's mark into the cheek, an anvil with a single coal.",
+        "chance": 0.06,
+        "starts_quest": "wc_coal_head",
+        "world_chain": "the_coalfather"
+      }
+    ],
+    "Windspire Harpy": [
+      {
+        "item_id": "wc_kt_kite",
+        "name": "A Kite With a Letter",
+        "category": "quest",
+        "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
+        "chance": 0.05,
+        "starts_quest": "wc_kt_kite",
+        "world_chain": "the_kite"
+      }
+    ],
+    "Rift Cliffhawk": [
+      {
+        "item_id": "wc_kt_kite",
+        "name": "A Kite With a Letter",
+        "category": "quest",
+        "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
+        "chance": 0.04,
+        "starts_quest": "wc_kt_kite",
+        "world_chain": "the_kite"
+      }
+    ],
+    "Gurbashi Gatekeeper": [
+      {
+        "item_id": "wc_re_egg",
+        "name": "A Warm Speckled Egg",
+        "category": "quest",
+        "description": "A raptor egg the size of a melon, gold with rust-red speckles, and warm. Something inside it shifts when you hold it to your ear, and then knocks, twice, quite firmly.",
+        "chance": 0.03,
+        "starts_quest": "wc_re_egg",
+        "world_chain": "snap"
+      }
+    ],
+    "Drowned Ferryman": [
+      {
+        "item_id": "wc_fy_ticket",
+        "name": "A Punched Ferry Ticket",
+        "category": "quest",
+        "description": "A ferry ticket of the old Fenris crossing, single fare, foot passenger, damp and soft as cloth. It's punched for tonight's midnight crossing. The name written on it in a neat clerk's hand is yours.",
+        "chance": 0.15,
+        "starts_quest": "wc_fy_ticket",
+        "world_chain": "the_last_crossing"
       }
     ]
   }

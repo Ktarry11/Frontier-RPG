@@ -45115,224 +45115,6 @@
       "ability_kit": "the_other_moon",
       "boss_multiplier": 2.8
     },
-    "The Cataloguer": {
-      "template": "elemental_caster",
-      "level_range": [
-        57,
-        57
-      ],
-      "is_boss": true,
-      "ability_kit": "catalogue_keeper",
-      "quest_only": true,
-      "world_chain": "local_seven",
-      "boss_multiplier": 1.8
-    },
-    "Grey Courier": {
-      "template": "undead_caster",
-      "level_range": [
-        57,
-        58
-      ],
-      "is_boss": false,
-      "ability_kit": "spectral_servant",
-      "quest_only": true,
-      "world_chain": "return_to_sender"
-    },
-    "The Postman": {
-      "template": "undead_caster",
-      "level_range": [
-        58,
-        58
-      ],
-      "is_boss": true,
-      "ability_kit": "archivist_nine",
-      "quest_only": true,
-      "world_chain": "return_to_sender",
-      "boss_multiplier": 2.0
-    },
-    "Scar Brood-Drake": {
-      "template": "beast_large",
-      "level_range": [
-        55,
-        56
-      ],
-      "is_boss": false,
-      "ability_kit": "scorch_drake",
-      "quest_only": true,
-      "world_chain": "the_release"
-    },
-    "Old Clawback": {
-      "template": "beast_fast",
-      "level_range": [
-        56,
-        56
-      ],
-      "is_boss": true,
-      "ability_kit": "ridge_cougar",
-      "quest_only": true,
-      "world_chain": "the_release",
-      "boss_multiplier": 1.8
-    },
-    "Admiral Squawks": {
-      "template": "beast_fast",
-      "level_range": [
-        57,
-        57
-      ],
-      "is_boss": true,
-      "ability_kit": "stormcrest_gull",
-      "quest_only": true,
-      "world_chain": "the_worst_map",
-      "boss_multiplier": 1.6
-    },
-    "Late Light": {
-      "template": "elemental_caster",
-      "level_range": [
-        58,
-        58
-      ],
-      "is_boss": false,
-      "ability_kit": "shard_wraith",
-      "quest_only": true,
-      "world_chain": "the_thirty_first"
-    },
-    "Choir-Drowned": {
-      "template": "undead_basic",
-      "level_range": [
-        57,
-        58
-      ],
-      "is_boss": false,
-      "ability_kit": "blackwood_drowned",
-      "quest_only": true,
-      "world_chain": "the_drowned_choir"
-    },
-    "The Choirmaster": {
-      "template": "undead_caster",
-      "level_range": [
-        59,
-        59
-      ],
-      "is_boss": true,
-      "ability_kit": "promenade_noble",
-      "quest_only": true,
-      "world_chain": "the_drowned_choir",
-      "boss_multiplier": 2.2
-    },
-    "Ledge Crag-Crow": {
-      "template": "beast_fast",
-      "level_range": [
-        34,
-        35
-      ],
-      "is_boss": false,
-      "ability_kit": "ashcrown_raven",
-      "quest_only": true,
-      "world_chain": "the_goat"
-    },
-    "Drownbell Wrecker": {
-      "template": "humanoid_warrior",
-      "level_range": [
-        56,
-        57
-      ],
-      "is_boss": false,
-      "ability_kit": "drownbell_deckhand",
-      "quest_only": true,
-      "world_chain": "the_eighths_bells"
-    },
-    "Captain Brisa Thornquist": {
-      "template": "humanoid_warrior",
-      "level_range": [
-        57,
-        57
-      ],
-      "is_boss": true,
-      "ability_kit": "captain_orlee_vantch",
-      "quest_only": true,
-      "world_chain": "the_eighths_bells",
-      "boss_multiplier": 2.0
-    },
-    "Hollow Scarecrow": {
-      "template": "elemental_bruiser",
-      "level_range": [
-        55,
-        56
-      ],
-      "is_boss": false,
-      "ability_kit": "blighted_scarecrow",
-      "quest_only": true,
-      "world_chain": "the_scarecrow_harvest"
-    },
-    "The Harvestman": {
-      "template": "undead_basic",
-      "level_range": [
-        57,
-        57
-      ],
-      "is_boss": true,
-      "ability_kit": "gaunt_scarecrow_king",
-      "quest_only": true,
-      "world_chain": "the_scarecrow_harvest",
-      "boss_multiplier": 2.3
-    },
-    "Old Grey Worg": {
-      "template": "beast_fast",
-      "level_range": [
-        27,
-        28
-      ],
-      "is_boss": false,
-      "ability_kit": "wolf",
-      "quest_only": true,
-      "world_chain": "the_empty_chair"
-    },
-    "Old Thumper": {
-      "template": "beast_large",
-      "level_range": [
-        60,
-        60
-      ],
-      "is_boss": true,
-      "ability_kit": "drumhide",
-      "quest_only": true,
-      "world_chain": "the_long_call",
-      "boss_multiplier": 1.9
-    },
-    "Bickersnatch Repossessor": {
-      "template": "humanoid_warrior",
-      "level_range": [
-        59,
-        60
-      ],
-      "is_boss": false,
-      "ability_kit": "press_yard_enforcer",
-      "quest_only": true,
-      "world_chain": "the_man_who_sold_the_moon"
-    },
-    "Bickersnatch Bailiff": {
-      "template": "humanoid_ranged",
-      "level_range": [
-        60,
-        60
-      ],
-      "is_boss": false,
-      "ability_kit": "venture_co_blaster",
-      "quest_only": true,
-      "world_chain": "the_man_who_sold_the_moon"
-    },
-    "Madam Bickersnatch": {
-      "template": "humanoid_caster",
-      "level_range": [
-        60,
-        60
-      ],
-      "is_boss": true,
-      "ability_kit": "foreman_dask_corrow",
-      "quest_only": true,
-      "world_chain": "the_man_who_sold_the_moon",
-      "boss_multiplier": 2.2
-    },
     "Thrumble": {
       "template": "beast_large",
       "level_range": [
@@ -47090,6 +46872,236 @@
       "is_boss": true,
       "ability_kit": "the_valedictorian",
       "boss_multiplier": 3.0
+    },
+    "The Cataloguer": {
+      "template": "elemental_caster",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "catalogue_keeper",
+      "quest_only": true,
+      "world_chain": "local_seven",
+      "boss_multiplier": 1.8
+    },
+    "Grey Courier": {
+      "template": "undead_caster",
+      "level_range": [
+        57,
+        58
+      ],
+      "is_boss": false,
+      "ability_kit": "spectral_servant",
+      "quest_only": true,
+      "world_chain": "return_to_sender"
+    },
+    "The Postman": {
+      "template": "undead_caster",
+      "level_range": [
+        58,
+        58
+      ],
+      "is_boss": true,
+      "ability_kit": "archivist_nine",
+      "quest_only": true,
+      "world_chain": "return_to_sender",
+      "boss_multiplier": 2.0
+    },
+    "Scar Brood-Drake": {
+      "template": "beast_large",
+      "level_range": [
+        55,
+        56
+      ],
+      "is_boss": false,
+      "ability_kit": "scorch_drake",
+      "quest_only": true,
+      "world_chain": "the_release"
+    },
+    "Old Clawback": {
+      "template": "beast_fast",
+      "level_range": [
+        56,
+        56
+      ],
+      "is_boss": true,
+      "ability_kit": "ridge_cougar",
+      "quest_only": true,
+      "world_chain": "the_release",
+      "boss_multiplier": 1.8
+    },
+    "Admiral Squawks": {
+      "template": "beast_fast",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "stormcrest_gull",
+      "quest_only": true,
+      "world_chain": "the_worst_map",
+      "boss_multiplier": 1.6
+    },
+    "Late Light": {
+      "template": "elemental_caster",
+      "level_range": [
+        58,
+        58
+      ],
+      "is_boss": false,
+      "ability_kit": "shard_wraith",
+      "quest_only": true,
+      "world_chain": "the_thirty_first"
+    },
+    "Choir-Drowned": {
+      "template": "undead_basic",
+      "level_range": [
+        57,
+        58
+      ],
+      "is_boss": false,
+      "ability_kit": "blackwood_drowned",
+      "quest_only": true,
+      "world_chain": "the_drowned_choir"
+    },
+    "The Choirmaster": {
+      "template": "undead_caster",
+      "level_range": [
+        59,
+        59
+      ],
+      "is_boss": true,
+      "ability_kit": "promenade_noble",
+      "quest_only": true,
+      "world_chain": "the_drowned_choir",
+      "boss_multiplier": 2.2
+    },
+    "Ledge Crag-Crow": {
+      "template": "beast_fast",
+      "level_range": [
+        34,
+        35
+      ],
+      "is_boss": false,
+      "ability_kit": "ashcrown_raven",
+      "quest_only": true,
+      "world_chain": "the_goat"
+    },
+    "Drownbell Wrecker": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        56,
+        57
+      ],
+      "is_boss": false,
+      "ability_kit": "drownbell_deckhand",
+      "quest_only": true,
+      "world_chain": "the_eighths_bells"
+    },
+    "Captain Brisa Thornquist": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "captain_orlee_vantch",
+      "quest_only": true,
+      "world_chain": "the_eighths_bells",
+      "boss_multiplier": 2.0
+    },
+    "Hollow Scarecrow": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        55,
+        56
+      ],
+      "is_boss": false,
+      "ability_kit": "blighted_scarecrow",
+      "quest_only": true,
+      "world_chain": "the_scarecrow_harvest"
+    },
+    "The Harvestman": {
+      "template": "undead_basic",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "gaunt_scarecrow_king",
+      "quest_only": true,
+      "world_chain": "the_scarecrow_harvest",
+      "boss_multiplier": 2.3
+    },
+    "Old Grey Worg": {
+      "template": "beast_fast",
+      "level_range": [
+        27,
+        28
+      ],
+      "is_boss": false,
+      "ability_kit": "wolf",
+      "quest_only": true,
+      "world_chain": "the_empty_chair"
+    },
+    "Old Thumper": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "drumhide",
+      "quest_only": true,
+      "world_chain": "the_long_call",
+      "boss_multiplier": 1.9
+    },
+    "Bickersnatch Repossessor": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        59,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "press_yard_enforcer",
+      "quest_only": true,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    "Bickersnatch Bailiff": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "venture_co_blaster",
+      "quest_only": true,
+      "world_chain": "the_man_who_sold_the_moon"
+    },
+    "Madam Bickersnatch": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "foreman_dask_corrow",
+      "quest_only": true,
+      "world_chain": "the_man_who_sold_the_moon",
+      "boss_multiplier": 2.2
+    },
+    "The Shark That Got Bigger": {
+      "template": "beast_large",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "reef_predator",
+      "quest_only": true,
+      "world_chain": "the_lent_copper",
+      "boss_multiplier": 1.8
     }
   }
 }
