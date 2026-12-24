@@ -842,3 +842,4 @@ from tools import callboard_zones_h  # noqa: E402,F401
 from tools import callboard_zones_i  # noqa: E402,F401
 from tools import callboard_zones_j  # noqa: E402,F401
 from tools import callboard_zones_k  # noqa: E402,F401  (Silithus, 22 Dec 2026)
+from tools import callboard_zones_l, callboard_zones_m  # noqa: E402,F401  (the Caverns of Time, 24 Dec 2026)

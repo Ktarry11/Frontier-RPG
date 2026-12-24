@@ -75,6 +75,9 @@ BOARD_TOWNS = {
     "Marshal's Refuge": "rfg_innkeeper",
     # Silithus's hub (22 Dec 2026)
     "Cenarion Hold": "chd_innkeeper",
+    # the Caverns of Time (24 Dec 2026): the Long Lodge and the three towns on the way down
+    "The Long Lodge": "cvl_innkeeper", "First Fire": "cft_innkeeper", "Lanternwake": "cln_innkeeper",
+    "The Last Open Shop": "cos_innkeeper",
 }
 #: each board's own look, by its people (the prompts: claude/callboard_art_prompts.md in the project). Until a board's picture
 #: is in assets/buildings/, it stands as the Talrendis notice board.
@@ -87,6 +90,7 @@ BOARD_ART = {
     "Pearlwatch": "goblin", "Bellmoor": "goblin", "Tidelight": "oaren", "Lastglow": "oaren",
     "Marshal's Refuge": "frontier",
     "Cenarion Hold": "druid",
+    "The Long Lodge": "warden", "First Fire": "furbolg", "Lanternwake": "druid", "The Last Open Shop": "orc",
 }
 BOARD_PROP = "assets/buildings/tl_notice_board.png"
 #: each board's own last line, so no two boards read the same
@@ -114,6 +118,10 @@ BOARD_LOCAL = {
     "Tidelight": "An Oaren has framed it in light-posts, so the notices glow faintly at night.",
     "Cenarion Hold": "The druids grew it out of a stump, and it puts out a new leaf every time somebody takes a notice down.",
     "Marshal's Refuge": "Something with a very large mouth has taken a bite out of one corner, and nobody's mended it.",
+    "The Long Lodge": "Half of these are dated next year, and one of them's thanking you for doing it so quickly.",
+    "First Fire": "It's a flat stone and some pegs, and somebody's drawn a small dog in every space that was left.",
+    "Lanternwake": "There's a paper lantern on each corner, and the notices are pinned between the invitations.",
+    "The Last Open Shop": "It used to be the sign over a barracks, and beans have been trained up both of its legs.",
     "Lastglow": "It stands by the Watchfire, and the notices are weighted with small pale stones.",
 }
 BOARD_GREETING = ("The callboard: notices pinned three deep, from every town that's still standing. Today's work is "
@@ -218,6 +226,14 @@ ITEM_ICONS = {
     # Un'Goro Crater (tools/callboard_zones_j.py)
     "cb_fp_clean_slag": "forge_slag", "cb_fp_ash_ribs": "ash_pouch", "cb_fp_wasp_wing": "phantom_lace",
     "cb_us_bright_moss": "living_seed", "cb_us_name_plate": "brass_fitting", "cb_us_fresh_resin": "resin_sac",
+    # the Caverns of Time (tools/callboard_zones_l.py, callboard_zones_m.py)
+    "cb_fm_smooth_clay": "resin_sac", "cb_fm_peach_dust": "vial_dust", "cb_fm_claw_bowl": "scale_red",
+    "cb_nb_moth_fringe": "silk_spool", "cb_nb_lamp_oil": "sealed_jar", "cb_nb_blue_offcut": "cut_crystal",
+    "cb_qa_crab_meat": "scale_pale", "cb_qa_safe_letter": "order_slips", "cb_qa_longtail_gland": "resin_sac",
+    "cb_ss_ticking_feather": "phantom_lace", "cb_ss_evening_chip": "vent_glass", "cb_ss_dry_wick": "ember_tin_dim",
+    "cb_lb_flame_wax": "mote_gold", "cb_lb_page_scrap": "cinder_script", "cb_lb_red_cork": "scarlet_letter",
+    "cb_oo_square_nails": "finger_bone", "cb_oo_red_tabard": "hide_russet", "cb_oo_good_blue": "living_seed",
+    "cb_rc_glass_thorn": "jadefire_horn", "cb_rc_dance_card": "order_slips", "cb_rc_glass_tooth": "scale_red",
     "cb_lt_cold_light": "wisp_jar", "cb_lt_slime_jar": "lead_jar_grey", "cb_lt_old_buckle": "gear",
 }
 
