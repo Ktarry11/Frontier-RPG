@@ -502,6 +502,10 @@ class InventoryScreen(BaseScreen):
             self.equip_error = f"{consumable.name} requires level {consumable.required_level}."
             self.equip_error_timer = 3.0
             return
+        if getattr(consumable, "storied", None) and consumable.charges <= 0 and not consumable.toy:
+            self.equip_error = f"{consumable.name} is empty. A rest at an inn fills it again."
+            self.equip_error_timer = 3.0
+            return
         if not consumable.can_use(subject):
             # The three reasons can_use says no, named rather than lumped into
             # "you can't use that" - each one tells the player a different thing
@@ -524,7 +528,7 @@ class InventoryScreen(BaseScreen):
 
         _party = getattr(self.state_manager.get_party(), "members", None) if hasattr(self.state_manager, "get_party") else None
         if consumable.use(subject, party=_party):
-            self.equip_error = f"Used {consumable.name}."
+            self.equip_error = getattr(consumable, "last_said", None) or f"Used {consumable.name}."
             # use() decrements the stack; an empty one leaves a dead slot in the
             # grid that still hovers and still accepts clicks, so it goes here.
             pool = self._consumable_source(subject).consumables
@@ -1258,6 +1262,32 @@ class InventoryScreen(BaseScreen):
                            rect.y + (rect.height - size) // 2))
         return True
 
+    def _draw_storied_use(self, screen, item, mouse_pos):
+        """A Storied flask, horn or toy: the same card a Storied piece of gear has, with its charges."""
+        r, white, grey = self.renderer, COLOR_WHITE, (168, 172, 190)
+        lines = [(item.name, item.get_rarity_color(), True)] + [(t, (30, 255, 0), True) for t in card_tags(item)]
+        lines.append((f"Item Level {item.item_level}  |  {item.rarity.capitalize()}", grey, False))
+        lines += [(t, (30, 255, 0), False) for t in r.wrap_text(item.says(), 290)]
+        if not item.toy:
+            lines.append((f"{item.charges} of {item.most} charges", white if item.charges else (220, 70, 70), False))
+            lines.append(("A rest at an inn fills it again.", grey, False))
+        if item.required_level > 1:
+            lines.append((f"Requires Level {item.required_level}", white, False))
+        lines += [(t, (255, 209, 0), False) for t in r.wrap_text(f'"{item.flavor_text}"', 290)]
+        from ui.coin_format import format_coins
+        lines.append((f"Sell Price: {format_coins(int(item.sell_price))}", COLOR_GOLD, False))
+        w = min(460, max(300, max((r.bold(15) if b else r.font_normal).size(t)[0] for t, _c, b in lines) + 22))
+        h = 20 * len(lines) + 16
+        rect = pygame.Rect(min(mouse_pos[0] + 16, SCREEN_WIDTH - w - 10), min(mouse_pos[1] + 16, SCREEN_HEIGHT - h - 10), w, h)
+        kit.card(screen, rect, item.get_rarity_color())
+        for i, (text, colour, bold) in enumerate(lines):
+            at = (rect.x + 10, rect.y + 8 + 20 * i)
+            if bold:
+                r.draw_text_shadow(screen, text, (at[0], at[1] - 1), r.bold(15), color=colour)
+            else:
+                r.draw_text(screen, text, at, color=colour)
+        self.last_tooltip_rect = rect
+
     def _draw_consumable_tooltip(self, screen, cons, mouse_pos, subject):
         """What it does, what it costs you, and why you can't use it right now.
 
@@ -1265,6 +1295,9 @@ class InventoryScreen(BaseScreen):
         itself ("+5 Stamina for 30 minutes"), and most items' own descriptions say the same thing again, so a
         sentence of the description that repeats the effect is left off and only what it adds is kept ("Guardian
         buff, only one at a time"). The level is said once too, in red when you're under it."""
+        if getattr(cons, "storied", None):
+            self._draw_storied_use(screen, cons, mouse_pos)
+            return
         import re
         BODY_W = 300
         lines = [cons.name]

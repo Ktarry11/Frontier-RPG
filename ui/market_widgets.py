@@ -291,7 +291,9 @@ def draw_icon(screen, icon_helper, icon, rect, rarity="common"):
             icon_id = getattr(icon, "icon_id", "") or ""
             mtype = getattr(icon, "material_type", "") or ""
             cid = getattr(icon, "consumable_id", "") or ""
-        if kind == "material" and icon_id:
+        if not isinstance(icon, (list, tuple)) and getattr(icon, "storied_icon", None):      # it borrows its picture from anywhere
+            surf = icon_helper.get_item_icon_surface({"name": icon.name, "icon_id": icon.storied_icon}, size=size) if icon_helper else None
+        elif kind == "material" and icon_id:
             from world.gathering_manager import MATERIAL_TYPE_FOLDERS
             from ui.sprite_loader import get_icon_sprite
             folder = MATERIAL_TYPE_FOLDERS.get(mtype, mtype)

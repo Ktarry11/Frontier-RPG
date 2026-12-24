@@ -1066,7 +1066,7 @@ class MapScreen(BaseScreen):
     #: drawn ones below stay as the fallback if a file's missing. Size is the diameter at scale 1.
     MEDALLION_SIZE = {"town": 22, "hearth": 26, "rep": 24, "player": 22, "portal": 16, "boat": 16, "chest": 16, "poi": 16,
                       "ore": 16, "herb": 16, "wood": 16, "fish": 16, "dungeon": 20, "leader": 24, "bank": 20,
-                      "raid": 24}
+                      "raid": 24, "story": 26}
 
     def _draw_turn_in_mark(self, screen, cx, cy, radius=9, glyph="?", color=None):
         """A gold "?" (ready to turn in) or "!" (a quest to take) on a dark disc with a gold ring: the overhead
@@ -1199,7 +1199,7 @@ class MapScreen(BaseScreen):
         """Small procedural map glyphs: flight '!' / inn house / horseshoe / hearth star. The painted medallion wins
         where there is one (the Frontier Mark keeps its own art and ring below)."""
         getattr(self, "_seen", set()).add(kind)
-        if kind not in ("frontier", "story") and self._medallion(screen, kind, cx, cy, scale):
+        if kind != "frontier" and self._medallion(screen, kind, cx, cy, scale):
             return
         dark = (20, 20, 20)
         if kind == "flight":
@@ -1276,14 +1276,6 @@ class MapScreen(BaseScreen):
                 pygame.draw.line(screen, REP_LIME, (px, cy - 3), (px, cy - 1), 1)
                 pygame.draw.polygon(screen, REP_LIME, [(px - 3, cy), (px + 3, cy), (px + 1, cy + 2), (px - 1, cy + 2)])
             pygame.draw.circle(screen, HEARTH_GOLD, (cx, cy - 5), 1)                     # the pin at the top
-        elif kind == "story":
-            # the same white sparkle the things they look after give off
-            from ui.sprite_loader import get_icon_sprite
-            art = get_icon_sprite("assets/effects/find_sparkle_3.png", max(14, int(20 * scale)))
-            pygame.draw.circle(screen, (18, 24, 44), (cx, cy), max(7, int(9 * scale)))
-            pygame.draw.circle(screen, (214, 172, 88), (cx, cy), max(7, int(9 * scale)), 1)
-            if art is not None:
-                screen.blit(art, art.get_rect(center=(cx, cy)))
         elif kind == "frontier":
             # the Frontier Mark itself, ringed in gold so it sits with the other glyphs
             from ui.sprite_loader import get_icon_sprite

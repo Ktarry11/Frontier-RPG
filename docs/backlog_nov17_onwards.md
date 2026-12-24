@@ -17,8 +17,6 @@ How this file works:
 
 ## NEXT (Kyle, 24 Dec 2026)
 
-- Storied things that aren't gear: flasks with charges, bags, horns and other oddities ("don't limit yourself!").
-- The Storykeeper's reading house and map icon in the three capitals (prompts sent, art to come).
 - Mythic 1 at item level 73, with affixes, new abilities and new wings (`docs/levelling_and_mythic_brief.md`).
 - More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief).
 

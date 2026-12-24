@@ -466,6 +466,9 @@ class Consumable:
     @staticmethod
     def from_dict(data):
         """Deserialize from save data."""
+        if data.get("storied_use"):                       # a Storied flask or horn (world/storied_uses.py)
+            from world.storied_uses import from_dict
+            return from_dict(data)
         c = Consumable(
             data["consumable_id"],
             data["name"],

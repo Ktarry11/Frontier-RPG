@@ -463,8 +463,8 @@
    ],
    "zone": "Arathi East",
    "place": "The Last Highland",
-   "x": 61,
-   "y": 89,
+   "x": 62,
+   "y": 87,
    "scene": "They're under a rock, a big one. There's a second rock on top of the first rock.",
    "asked": [
     "The Last Highland",
@@ -14146,8 +14146,8 @@
    ],
    "zone": "Scourge Cave",
    "place": "The Ribways",
-   "x": 46,
-   "y": 56,
+   "x": 43,
+   "y": 47,
    "scene": "You've been walking inside it for a while. A piece comes loose.",
    "asked": [
     "The Ribways",
@@ -20802,8 +20802,8 @@
    ],
    "zone": "The Cloudwreck",
    "place": "The Old Flagship",
-   "x": 76,
-   "y": 20,
+   "x": 34,
+   "y": 19,
    "scene": "It's on the wheel. The wheel's on nothing. She winks and says it suits you.",
    "asked": [
     "The Old Flagship",
@@ -24787,8 +24787,8 @@
    ],
    "zone": "The Flaming Cliffs",
    "place": "The Egg Ledges",
-   "x": 8,
-   "y": 86,
+   "x": 7,
+   "y": 85,
    "scene": "Her arms are still round the nest. She lets you have one bit of shell, to show people.",
    "asked": [
     "The Egg Ledges",
@@ -39504,7 +39504,7 @@
    "sell_price": 30,
    "flavor_text": "Rafa says it's for hay. Rafa says a lot of things.",
    "identity": "strength",
-   "icon_id": "gear_inv_spear_01",
+   "icon_id": "gear_inv_weapon_halberd_07",
    "weapon_damage_min": 16,
    "weapon_damage_max": 21,
    "attack_speed": 3.1,
@@ -39548,7 +39548,7 @@
    "sell_price": 30,
    "flavor_text": "It's a perfectly good gauge as long as nothing ever reaches ten.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_talisman_08",
+   "icon_id": "gear_inv_jewelry_talisman_12",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -39588,7 +39588,7 @@
    "sell_price": 115,
    "flavor_text": "Bede Hollin has had this hat for thirty years and won't hear a word about it.",
    "identity": "healer",
-   "icon_id": "gear_inv_helmet_02",
+   "icon_id": "gear_inv_helmet_37",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -39628,7 +39628,7 @@
    "sell_price": 115,
    "flavor_text": "\"I've only got the one,\" he told you, with a wink like a barn door.",
    "identity": "agility",
-   "icon_id": "gear_inv_sword_01",
+   "icon_id": "gear_inv_sword_25",
    "weapon_damage_min": 18,
    "weapon_damage_max": 25,
    "attack_speed": 2.6,
@@ -43861,6 +43861,1791 @@
     "rare"
    ],
    "how": "prop"
+  },
+  "first_day_rucksack": {
+   "name": "First Day Rucksack",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_10_green",
+   "item_level": 4,
+   "rarity": "uncommon",
+   "flavor_text": "It's far too big, and it's got your name in it in somebody else's handwriting.",
+   "sell_price": 30,
+   "does": [
+    "bag",
+    "First Day Rucksack",
+    null
+   ],
+   "zone": "Dawnrest",
+   "place": "The Newcomers' Camp",
+   "x": 19,
+   "y": 59,
+   "scene": "Somebody's packed it for you: a clean shirt, a heel of bread, and a note that says GOOD LUCK.",
+   "asked": [
+    "The Newcomers' Camp",
+    "bedroll~pavilion",
+    "uncommon"
+   ],
+   "how": "prop",
+   "slots": 8
+  },
+  "peons_lunch_sack": {
+   "name": "Peon's Lunch Sack",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_09_red",
+   "item_level": 3,
+   "rarity": "uncommon",
+   "flavor_text": "It smells of pig. It will always smell of pig.",
+   "sell_price": 17,
+   "does": [
+    "bag",
+    "Peon's Lunch Sack",
+    null
+   ],
+   "zone": "Valley of Trials",
+   "place": "Sagewood Grove",
+   "x": 69,
+   "y": 43,
+   "scene": "It's hanging on a branch, and it's empty, and there's a peon asleep under it looking very content.",
+   "asked": [
+    "Sagewood Grove",
+    "tree~cart~crate",
+    "uncommon"
+   ],
+   "how": "prop",
+   "slots": 8
+  },
+  "shroud_with_handles": {
+   "name": "Shroud With Handles",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_07_black",
+   "item_level": 3,
+   "rarity": "uncommon",
+   "flavor_text": "You weren't using it.",
+   "sell_price": 17,
+   "does": [
+    "bag",
+    "Shroud With Handles",
+    null
+   ],
+   "zone": "Deathknell",
+   "place": "Deathknell Graves",
+   "x": 47,
+   "y": 55,
+   "scene": "It's folded on the edge of an open grave. It's yours. The grave, that is. The bag's a bonus.",
+   "asked": [
+    "Deathknell Graves",
+    "grave~crypt",
+    "uncommon"
+   ],
+   "how": "prop",
+   "slots": 8
+  },
+  "cadets_kit_bag_folded_wrong": {
+   "name": "Cadet's Kit Bag, Folded Wrong",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_10_blue",
+   "item_level": 3,
+   "rarity": "uncommon",
+   "flavor_text": "There's a right way to fold it. There's a diagram. The diagram's folded wrong.",
+   "sell_price": 17,
+   "does": [
+    "bag",
+    "Cadet's Kit Bag, Folded Wrong",
+    null
+   ],
+   "zone": "Lumen Reach",
+   "place": "The Cadet Yard",
+   "x": 81,
+   "y": 25,
+   "scene": "It's at the bottom of a very neat pile, and the pile leans when you pull it out.",
+   "asked": [
+    "The Cadet Yard",
+    "rack~dummy~post",
+    "uncommon"
+   ],
+   "how": "prop",
+   "slots": 8
+  },
+  "seed_bag_with_a_false_bottom": {
+   "name": "Seed Bag With a False Bottom",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_09_green",
+   "item_level": 5,
+   "rarity": "rare",
+   "flavor_text": "There's another bag in the bottom of it. There's something in that one, but it won't say what.",
+   "sell_price": 80,
+   "does": [
+    "bag",
+    "Seed Bag With a False Bottom",
+    null
+   ],
+   "zone": "The White Expanse",
+   "place": "The Stillworks",
+   "x": 155,
+   "y": 94,
+   "scene": "It's hung up on a tap, and it's twice as deep on the inside as it ought to be.",
+   "asked": [
+    "The Stillworks",
+    "channel~stone~work",
+    "rare"
+   ],
+   "how": "place",
+   "slots": 8
+  },
+  "squirrels_other_cheek": {
+   "name": "Squirrel's Other Cheek",
+   "slot": "bag",
+   "icon_id": "traveler_satchel",
+   "item_level": 5,
+   "rarity": "rare",
+   "flavor_text": "He can fit eleven acorns in the first one.",
+   "sell_price": 80,
+   "does": [
+    "bag",
+    "Squirrel's Other Cheek",
+    null
+   ],
+   "zone": "Amberleaf Glade",
+   "place": "Leafwhisper Grove",
+   "x": 24,
+   "y": 90,
+   "scene": "It's made of something soft. You decide that you won't ask him.",
+   "asked": [
+    "Leafwhisper Grove",
+    "tree~grove",
+    "rare"
+   ],
+   "how": "prop",
+   "slots": 8
+  },
+  "pig_farmers_dinner_pail": {
+   "name": "Pig Farmer's Dinner Pail",
+   "slot": "use",
+   "icon_id": "meal_tough_jerky",
+   "item_level": 9,
+   "rarity": "uncommon",
+   "flavor_text": "There's always one more bit of bacon in the bottom.",
+   "sell_price": 153,
+   "does": [
+    "heal",
+    "Pig Farmer's Dinner Pail",
+    null
+   ],
+   "zone": "Durotar",
+   "place": "Rocktusk Farm",
+   "x": 47,
+   "y": 174,
+   "scene": "It's on the wall with a lid on, and nine pigs are watching it very sadly.",
+   "asked": [
+    "Rocktusk Farm",
+    "farm~house~store",
+    "uncommon"
+   ],
+   "how": "place",
+   "use": "heal=30",
+   "charges": 3
+  },
+  "hair_of_the_hound": {
+   "name": "Hair of the Hound",
+   "slot": "use",
+   "icon_id": "healing_potion_minor",
+   "item_level": 9,
+   "rarity": "rare",
+   "flavor_text": "The tavern keeper swears by it. He swears at it as well.",
+   "sell_price": 259,
+   "does": [
+    "heal",
+    "Hair of the Hound",
+    null
+   ],
+   "zone": "Brill",
+   "place": "Gallows' End Tavern",
+   "x": 35,
+   "y": 53,
+   "scene": "It's on the back step, corked, with a dog lying beside it.",
+   "asked": [
+    "Gallows' End Tavern",
+    "tavern~fountain~well",
+    "rare"
+   ],
+   "how": "place",
+   "use": "heal=18,mana=18",
+   "charges": 3
+  },
+  "drill_sergeants_smelling_salts": {
+   "name": "Drill Sergeant's Smelling Salts",
+   "slot": "use",
+   "icon_id": "vt_silver_snuff_box",
+   "item_level": 10,
+   "rarity": "rare",
+   "flavor_text": "ON YOUR FEET.",
+   "sell_price": 320,
+   "does": [
+    "free",
+    "Drill Sergeant's Smelling Salts",
+    null
+   ],
+   "zone": "Razor Hill",
+   "place": "The Well Square",
+   "x": 34,
+   "y": 34,
+   "scene": "One sniff, and you're standing to attention and you don't know why.",
+   "asked": [
+    "The Well Square",
+    "well~totem~pit",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "free=3",
+   "charges": 2
+  },
+  "granny_sollidens_barley_water": {
+   "name": "Granny Solliden's Barley Water",
+   "slot": "use",
+   "icon_id": "drink_waterskin",
+   "item_level": 7,
+   "rarity": "uncommon",
+   "flavor_text": "She made it for the hay men. There aren't any hay men now. The jug's still full.",
+   "sell_price": 93,
+   "does": [
+    "mana",
+    "Granny Solliden's Barley Water",
+    null
+   ],
+   "zone": "Western Tirisfal",
+   "place": "Solliden Farmstead",
+   "x": 49,
+   "y": 75,
+   "scene": "It's in the shade of the well with a cloth over the top.",
+   "asked": [
+    "Solliden Farmstead",
+    "farm~well~cart",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "mana=30",
+   "charges": 3
+  },
+  "smiths_quenching_bucket": {
+   "name": "Smith's Quenching Bucket",
+   "slot": "use",
+   "icon_id": "mana_potion_minor",
+   "item_level": 32,
+   "rarity": "rare",
+   "flavor_text": "It's put out every fire on Forge Row, including two of the smiths.",
+   "sell_price": 3276,
+   "does": [
+    "ward",
+    "Smith's Quenching Bucket",
+    null
+   ],
+   "zone": "Orgrimmar",
+   "place": "The Forge Row",
+   "x": 31,
+   "y": 89,
+   "scene": "It's by the door. Somebody's painted NOT FOR DRINKING on it, twice, and the second time is angrier.",
+   "asked": [
+    "The Forge Row",
+    "forge~anvil~house",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "ward=12",
+   "charges": 2
+  },
+  "caravan_drivers_saddlebag": {
+   "name": "Caravan Driver's Saddlebag",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_11",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "flavor_text": "It's been to Ratchet and back nine hundred times. It could find its own way.",
+   "sell_price": 427,
+   "does": [
+    "bag",
+    "Caravan Driver's Saddlebag",
+    null
+   ],
+   "zone": "Crossroads",
+   "place": "The Trading Post",
+   "x": 63,
+   "y": 30,
+   "scene": "It's on a rail, with a bit of a kodo's bite in the flap.",
+   "asked": [
+    "The Trading Post",
+    "market~store~guard",
+    "uncommon"
+   ],
+   "how": "prop",
+   "slots": 12
+  },
+  "horn_of_the_second_wind": {
+   "name": "Horn of the Second Wind",
+   "slot": "use",
+   "icon_id": "vt_horn_chunk",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "flavor_text": "The first wind's when you start running. This is for when you see what's behind you.",
+   "sell_price": 427,
+   "does": [
+    "energy",
+    "Horn of the Second Wind",
+    null
+   ],
+   "zone": "Central Barrens",
+   "place": "Southfury Banks",
+   "x": 262,
+   "y": 27,
+   "scene": "It's stuck in the river mud, and it gives a rude noise when you pull it out.",
+   "asked": [
+    "Southfury Banks",
+    "bridge~post~tower",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "energy=60",
+   "charges": 3
+  },
+  "war_drum_pocket_size": {
+   "name": "War Drum, Pocket Size",
+   "slot": "use",
+   "icon_id": "qi_strongbox",
+   "item_level": 18,
+   "rarity": "rare",
+   "flavor_text": "It's only little. So was he. He beat it till every one of them got home.",
+   "sell_price": 1036,
+   "does": [
+    "party_buff",
+    "War Drum, Pocket Size",
+    null
+   ],
+   "zone": "Northern Barrens",
+   "place": "Dry Hills",
+   "x": 58,
+   "y": 151,
+   "scene": "It's on a flat stone, and there's a drummer's worth of nothing beside it.",
+   "asked": [
+    "Dry Hills",
+    "cave~mine~drum",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "party_buff=haste",
+   "charges": 2
+  },
+  "goblin_life_insurance": {
+   "name": "Goblin Life Insurance",
+   "slot": "use",
+   "icon_id": "cb_scarlet_letter",
+   "item_level": 17,
+   "rarity": "rare",
+   "flavor_text": "In the event of your death, please bring the form.",
+   "sell_price": 924,
+   "does": [
+    "ward",
+    "Goblin Life Insurance",
+    null
+   ],
+   "zone": "Ratchet",
+   "place": "The Office Row",
+   "x": 5,
+   "y": 15,
+   "scene": "It's a sealed envelope. It says DO NOT OPEN UNTIL LATE.",
+   "asked": [
+    "The Office Row",
+    "crate~house~workshop",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "ward=20",
+   "charges": 2
+  },
+  "bottle_that_says_yes": {
+   "name": "Bottle That Says Yes",
+   "slot": "use",
+   "icon_id": "alch_x29_antivenom_15",
+   "item_level": 15,
+   "rarity": "rare",
+   "flavor_text": "\"Is it safe?\" you ask. YES, it says. \"Is it always safe?\" YES, it says.",
+   "sell_price": 720,
+   "does": [
+    "cure",
+    "Bottle That Says Yes",
+    null
+   ],
+   "zone": "The Sepulcher",
+   "place": "The Apothecary Steps",
+   "x": 36,
+   "y": 43,
+   "scene": "It's the last one on the shelf. The others all said NO.",
+   "asked": [
+    "The Apothecary Steps",
+    "cauldron~house~bottle",
+    "rare"
+   ],
+   "how": "place",
+   "use": "cure=poison+disease",
+   "charges": 3
+  },
+  "troggs_throwing_rock_loyal": {
+   "name": "Trogg's Throwing Rock, Loyal",
+   "slot": "use",
+   "icon_id": "bomb_rough",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "flavor_text": "It comes back. He's never worked out how. He's just very proud of it.",
+   "sell_price": 427,
+   "does": [
+    "bomb",
+    "Trogg's Throwing Rock, Loyal",
+    null
+   ],
+   "zone": "Ragefire Chasm",
+   "place": "The Ore Spur",
+   "x": 31,
+   "y": 177,
+   "scene": "It's sitting by itself in the middle of the tunnel, and when you walk on, it's there again.",
+   "asked": [
+    "The Ore Spur",
+    "cart~pit~fissure",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "bomb=fire",
+   "charges": 3
+  },
+  "wolfsbane_tea_steeped_too_long": {
+   "name": "Wolfsbane Tea, Steeped Too Long",
+   "slot": "use",
+   "icon_id": "drink_waterskin",
+   "item_level": 20,
+   "rarity": "rare",
+   "flavor_text": "It's for the fur. It gets rid of the fur. It gets rid of everybody's fur.",
+   "sell_price": 1280,
+   "does": [
+    "cure",
+    "Wolfsbane Tea, Steeped Too Long",
+    null
+   ],
+   "zone": "Bloodmoon Village",
+   "place": "The Altar Path",
+   "x": 21,
+   "y": 31,
+   "scene": "The kettle's still on the hook, and there are nine very bald cats.",
+   "asked": [
+    "The Altar Path",
+    "gate~fence~crate",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "cure=curse+bleed",
+   "charges": 3
+  },
+  "bone_whistle_of_the_keep": {
+   "name": "Bone Whistle of the Keep",
+   "slot": "use",
+   "icon_id": "cb_bone_charm",
+   "item_level": 22,
+   "rarity": "uncommon",
+   "flavor_text": "Every animal for miles knows that note. Most of them wish they didn't.",
+   "sell_price": 919,
+   "does": [
+    "lure",
+    "Bone Whistle of the Keep",
+    null
+   ],
+   "zone": "Shadowfang Keep",
+   "place": "The Gatehouse",
+   "x": 99,
+   "y": 174,
+   "scene": "It's on a nail by the gate at the height of a very tall man's hand.",
+   "asked": [
+    "The Gatehouse",
+    "gate~cart~banner",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "lure=50",
+   "charges": 2
+  },
+  "scarecrow_in_a_box": {
+   "name": "Scarecrow in a Box",
+   "slot": "use",
+   "icon_id": "kit_field_repair",
+   "item_level": 24,
+   "rarity": "rare",
+   "flavor_text": "You pull the string and stand well back, and they go for him instead.",
+   "sell_price": 1843,
+   "does": [
+    "ward",
+    "Scarecrow in a Box",
+    null
+   ],
+   "zone": "Southshore",
+   "place": "The Farm Lane",
+   "x": 24,
+   "y": 38,
+   "scene": "The lid's tied down. Something inside's rustling to be let out.",
+   "asked": [
+    "The Farm Lane",
+    "farm~barn~hay",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "ward=15,buff=dodge_rating",
+   "charges": 2
+  },
+  "millers_flour_bomb": {
+   "name": "Miller's Flour Bomb",
+   "slot": "use",
+   "icon_id": "bomb_rough",
+   "item_level": 25,
+   "rarity": "uncommon",
+   "flavor_text": "One bag, one match, and there used to be a second mill.",
+   "sell_price": 1187,
+   "does": [
+    "bomb",
+    "Miller's Flour Bomb",
+    null
+   ],
+   "zone": "Tarren Mill",
+   "place": "Mill Row",
+   "x": 31,
+   "y": 68,
+   "scene": "It's on the top shelf by itself, a long way from the lamp.",
+   "asked": [
+    "Mill Row",
+    "mill~barn~cart",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "bomb=physical",
+   "charges": 3
+  },
+  "lumberjacks_lunch_break": {
+   "name": "Lumberjack's Lunch Break",
+   "slot": "use",
+   "icon_id": "meal_tough_jerky",
+   "item_level": 28,
+   "rarity": "uncommon",
+   "flavor_text": "Nobody in the whole company's allowed to talk to him till it's finished.",
+   "sell_price": 1489,
+   "does": [
+    "heal",
+    "Lumberjack's Lunch Break",
+    null
+   ],
+   "zone": "Stonetalon East",
+   "place": "Windshear Crag",
+   "x": 167,
+   "y": 14,
+   "scene": "It's on a stump, laid out on a cloth, with a very sharp axe to keep it company.",
+   "asked": [
+    "Windshear Crag",
+    "warehouse~rig~post",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "heal=30,energy=40",
+   "charges": 3
+  },
+  "spirit_walkers_rattle": {
+   "name": "Spirit Walker's Rattle",
+   "slot": "use",
+   "icon_id": "cb_finger_bone",
+   "item_level": 29,
+   "rarity": "rare",
+   "flavor_text": "Shake it, and somebody's grandmother puts a hand on your shoulder.",
+   "sell_price": 2691,
+   "does": [
+    "party_heal",
+    "Spirit Walker's Rattle",
+    null
+   ],
+   "zone": "Sun Rock Retreat",
+   "place": "The Hearth Lodge",
+   "x": 19,
+   "y": 37,
+   "scene": "It's on the hearth, still going, very softly, though nobody's touched it for hours.",
+   "asked": [
+    "The Hearth Lodge",
+    "lodge~bonfire~cache",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "party_heal=15",
+   "charges": 2
+  },
+  "glowcap_tonic": {
+   "name": "Glowcap Tonic",
+   "slot": "use",
+   "icon_id": "mana_potion_minor",
+   "item_level": 27,
+   "rarity": "rare",
+   "flavor_text": "Your tongue'll glow for a week. It's handy for reading in bed.",
+   "sell_price": 2332,
+   "does": [
+    "mana",
+    "Glowcap Tonic",
+    null
+   ],
+   "zone": "Lanternhang",
+   "place": "The Collar",
+   "x": 68,
+   "y": 57,
+   "scene": "It's in a jar, and the jar's the only light on this whole branch.",
+   "asked": [
+    "The Collar",
+    "cage~root~arch",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "mana=25,buff=spell_power",
+   "charges": 3
+  },
+  "bag_thats_heavier_on_one_side": {
+   "name": "Bag That's Heavier on One Side",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_07_green",
+   "item_level": 26,
+   "rarity": "rare",
+   "flavor_text": "It's Bracewell-made. You'll be leaning by lunchtime.",
+   "sell_price": 2163,
+   "does": [
+    "bag",
+    "Bag That's Heavier on One Side",
+    null
+   ],
+   "zone": "Bracewell",
+   "place": "The Upper Terrace",
+   "x": 28,
+   "y": 23,
+   "scene": "It slides off the table towards you all by itself.",
+   "asked": [
+    "The Upper Terrace",
+    "house~stall~sign",
+    "rare"
+   ],
+   "how": "prop",
+   "slots": 14
+  },
+  "jar_of_wind_from_higher_up": {
+   "name": "Jar of Wind From Higher Up",
+   "slot": "use",
+   "icon_id": "cb_sealed_jar_pale",
+   "item_level": 33,
+   "rarity": "rare",
+   "flavor_text": "Don't open it indoors. Look what happened to indoors.",
+   "sell_price": 3484,
+   "does": [
+    "energy",
+    "Jar of Wind From Higher Up",
+    null
+   ],
+   "zone": "Freewind Post",
+   "place": "The Traders' Edge",
+   "x": 12,
+   "y": 129,
+   "scene": "It's tied down with four ropes, and one of them's just gone.",
+   "asked": [
+    "The Traders' Edge",
+    "lodge~tannery~hut",
+    "rare"
+   ],
+   "how": "place",
+   "use": "energy=70,buff=haste",
+   "charges": 3
+  },
+  "bottled_echo": {
+   "name": "Bottled Echo",
+   "slot": "use",
+   "icon_id": "hf_message_bottle",
+   "item_level": 33,
+   "rarity": "rare",
+   "flavor_text": "Somebody shouted into it from the edge, corked it, and has been waiting for the right moment ever since.",
+   "sell_price": 3484,
+   "does": [
+    "bomb",
+    "Bottled Echo",
+    null
+   ],
+   "zone": "Southern Thousand Needles",
+   "place": "The Anvil",
+   "x": 28,
+   "y": 115,
+   "scene": "It's humming. You put it to your ear, and you're deaf until Tuesday.",
+   "asked": [
+    "The Anvil",
+    "platform~scaffold~column",
+    "rare"
+   ],
+   "how": "place",
+   "use": "bomb=nature",
+   "charges": 3
+  },
+  "centaurs_nosebag": {
+   "name": "Centaur's Nosebag",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_08",
+   "item_level": 32,
+   "rarity": "uncommon",
+   "flavor_text": "It straps on behind the ears. You'll find a way.",
+   "sell_price": 1945,
+   "does": [
+    "bag",
+    "Centaur's Nosebag",
+    null
+   ],
+   "zone": "Desolace North",
+   "place": "Thunder Axe Ridge",
+   "x": 93,
+   "y": 26,
+   "scene": "It's hanging on a post. There's still some oats.",
+   "asked": [
+    "Thunder Axe Ridge",
+    "horn~basket~trough",
+    "uncommon"
+   ],
+   "how": "place",
+   "slots": 16
+  },
+  "loas_leftovers": {
+   "name": "Loa's Leftovers",
+   "slot": "use",
+   "icon_id": "meal_tough_jerky",
+   "item_level": 36,
+   "rarity": "rare",
+   "flavor_text": "You leave it out for the god, and in the morning there's half. It's rude not to finish it.",
+   "sell_price": 4147,
+   "does": [
+    "heal",
+    "Loa's Leftovers",
+    null
+   ],
+   "zone": "Shadowprey Village",
+   "place": "The Bluff",
+   "x": 67,
+   "y": 12,
+   "scene": "It's on a leaf at the top of the bluff with one enormous bite taken very neatly.",
+   "asked": [
+    "The Bluff",
+    "drum~fire~platform",
+    "rare"
+   ],
+   "how": "place",
+   "use": "heal=30,cure=disease",
+   "charges": 3
+  },
+  "troll_barbers_hot_towel": {
+   "name": "Troll Barber's Hot Towel",
+   "slot": "use",
+   "icon_id": "qi_papers",
+   "item_level": 32,
+   "rarity": "uncommon",
+   "flavor_text": "It's so hot that nothing else can get your attention.",
+   "sell_price": 1945,
+   "does": [
+    "heal",
+    "Troll Barber's Hot Towel",
+    null
+   ],
+   "zone": "Grom'gol",
+   "place": "The Forge Yard",
+   "x": 56,
+   "y": 21,
+   "scene": "It's steaming on a rack. A line of trolls with very straight tusks is waiting for it.",
+   "asked": [
+    "The Forge Yard",
+    "totem~post~drift",
+    "uncommon"
+   ],
+   "how": "place",
+   "use": "heal=15,free=3",
+   "charges": 3
+  },
+  "sergeants_rum_ration": {
+   "name": "Sergeant's Rum Ration",
+   "slot": "use",
+   "icon_id": "healing_potion_minor",
+   "item_level": 35,
+   "rarity": "rare",
+   "flavor_text": "It's a thimble a day. It's quite a big thimble.",
+   "sell_price": 3920,
+   "does": [
+    "heal",
+    "Sergeant's Rum Ration",
+    null
+   ],
+   "zone": "Menethil Harbor",
+   "place": "Keep Hill",
+   "x": 96,
+   "y": 17,
+   "scene": "It's locked in a cupboard marked CLEANING THINGS, and everybody knows.",
+   "asked": [
+    "Keep Hill",
+    "gate~house~smithy",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "heal=20,buff=attack_power",
+   "charges": 3
+  },
+  "lightning_in_a_bottle_actual": {
+   "name": "Lightning in a Bottle, Actual",
+   "slot": "use",
+   "icon_id": "bomb_rough",
+   "item_level": 31,
+   "rarity": "rare",
+   "flavor_text": "It took her nine years and eleven bottles, and one hat.",
+   "sell_price": 3075,
+   "does": [
+    "bomb",
+    "Lightning in a Bottle, Actual",
+    null
+   ],
+   "zone": "Rodhaven",
+   "place": "The Spillway",
+   "x": 80,
+   "y": 97,
+   "scene": "It's on a rubber mat, on a rubber table, in a room with no roof.",
+   "asked": [
+    "The Spillway",
+    "tower~house~gate",
+    "rare"
+   ],
+   "how": "place",
+   "use": "bomb=nature",
+   "charges": 3
+  },
+  "bandolier_with_room_for_one_more": {
+   "name": "Bandolier With Room for One More",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_12",
+   "item_level": 35,
+   "rarity": "uncommon",
+   "flavor_text": "There were twelve pouches. She sewed on a thirteenth for luck.",
+   "sell_price": 2327,
+   "does": [
+    "bag",
+    "Bandolier With Room for One More",
+    null
+   ],
+   "zone": "Hammerfall",
+   "place": "Hammerfall Market Row",
+   "x": 82,
+   "y": 55,
+   "scene": "It's hung on the back of a chair, and it jingles, but there's nothing in it.",
+   "asked": [
+    "Hammerfall Market Row",
+    "cart~store~forge",
+    "uncommon"
+   ],
+   "how": "prop",
+   "slots": 18
+  },
+  "racing_fuel_do_not_drink": {
+   "name": "Racing Fuel, Do Not Drink",
+   "slot": "use",
+   "icon_id": "mana_potion_minor",
+   "item_level": 39,
+   "rarity": "rare",
+   "flavor_text": "He drank it. He won. He's still going.",
+   "sell_price": 4867,
+   "does": [
+    "energy",
+    "Racing Fuel, Do Not Drink",
+    null
+   ],
+   "zone": "Saltwheel",
+   "place": "The Trade Row",
+   "x": 95,
+   "y": 37,
+   "scene": "It's got a skull on it. The skull's grinning.",
+   "asked": [
+    "The Trade Row",
+    "shop~house~gantry",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "energy=80,mana=20,buff=haste",
+   "charges": 3
+  },
+  "salt_lick_for_heroes": {
+   "name": "Salt Lick for Heroes",
+   "slot": "use",
+   "icon_id": "vt_brimstone",
+   "item_level": 37,
+   "rarity": "uncommon",
+   "flavor_text": "It stings like anything, and that's how you know.",
+   "sell_price": 2601,
+   "does": [
+    "cure",
+    "Salt Lick for Heroes",
+    null
+   ],
+   "zone": "The Shimmering Flats",
+   "place": "The Deep Pan",
+   "x": 159,
+   "y": 69,
+   "scene": "It's on a stick in the middle of nowhere at all, and it's been licked by something with a forked tongue.",
+   "asked": [
+    "The Deep Pan",
+    "drum~heap~crate",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "cure=poison+bleed",
+   "charges": 3
+  },
+  "pirates_bottomless_boot": {
+   "name": "Pirate's Bottomless Boot",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_15",
+   "item_level": 41,
+   "rarity": "rare",
+   "flavor_text": "He lost the leg, and he found a use for the other boot.",
+   "sell_price": 5379,
+   "does": [
+    "bag",
+    "Pirate's Bottomless Boot",
+    null
+   ],
+   "zone": "Booty Bay",
+   "place": "The Harbour Ring",
+   "x": 45,
+   "y": 28,
+   "scene": "You put your hand in, and then your arm, and then your shoulder, and you still can't feel the toe.",
+   "asked": [
+    "The Harbour Ring",
+    "shop~inn~tower",
+    "rare"
+   ],
+   "how": "prop",
+   "slots": 18
+  },
+  "dwarfs_emergency_beard": {
+   "name": "Dwarf's Emergency Beard",
+   "slot": "use",
+   "icon_id": "vt_feathers",
+   "item_level": 43,
+   "rarity": "rare",
+   "flavor_text": "There's no dignity without one. It turns out that there's no armour like it either.",
+   "sell_price": 5916,
+   "does": [
+    "ward",
+    "Dwarf's Emergency Beard",
+    null
+   ],
+   "zone": "Uldaman",
+   "place": "The Trogg Warrens",
+   "x": 35,
+   "y": 68,
+   "scene": "It's in a glass case. BREAK GLASS, it says, and somebody has, very carefully for a trogg.",
+   "asked": [
+    "The Trogg Warrens",
+    "pile~cook~tent",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "ward=18",
+   "charges": 2
+  },
+  "dark_iron_hip_flask": {
+   "name": "Dark Iron Hip Flask",
+   "slot": "use",
+   "icon_id": "healing_potion_minor",
+   "item_level": 49,
+   "rarity": "rare",
+   "flavor_text": "It's half ale and half lamp oil. It burns the same going both ways.",
+   "sell_price": 7683,
+   "does": [
+    "heal",
+    "Dark Iron Hip Flask",
+    null
+   ],
+   "zone": "Thorium Point",
+   "place": "The Market Ledge",
+   "x": 87,
+   "y": 40,
+   "scene": "It's wedged in a boot. You uncork it, and your eyebrows curl.",
+   "asked": [
+    "The Market Ledge",
+    "furnace~hall~pipe",
+    "rare"
+   ],
+   "how": "place",
+   "use": "heal=22,buff=strength",
+   "charges": 3
+  },
+  "hammock_you_can_wear": {
+   "name": "Hammock You Can Wear",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_13",
+   "item_level": 47,
+   "rarity": "rare",
+   "flavor_text": "It holds everything you own, and then you hang it up and get in with it.",
+   "sell_price": 7068,
+   "does": [
+    "bag",
+    "Hammock You Can Wear",
+    null
+   ],
+   "zone": "The Great Settlement",
+   "place": "The Market",
+   "x": 69,
+   "y": 70,
+   "scene": "It's strung between two stalls, and there's a melon asleep in it.",
+   "asked": [
+    "The Market",
+    "temple~inn~hall",
+    "rare"
+   ],
+   "how": "prop",
+   "slots": 18
+  },
+  "raptor_egg_timer": {
+   "name": "Raptor Egg Timer",
+   "slot": "use",
+   "icon_id": "qi_egg",
+   "item_level": 53,
+   "rarity": "rare",
+   "flavor_text": "When it stops ticking, you want to be a long way from the egg.",
+   "sell_price": 8988,
+   "does": [
+    "buff",
+    "Raptor Egg Timer",
+    null
+   ],
+   "zone": "Marshal's Refuge",
+   "place": "The Workings",
+   "x": 75,
+   "y": 47,
+   "scene": "It's in a nest made of somebody's hats.",
+   "asked": [
+    "The Workings",
+    "field~well~house",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "buff=haste,buff=agility",
+   "charges": 3
+  },
+  "tar_grenade": {
+   "name": "Tar Grenade",
+   "slot": "use",
+   "icon_id": "bomb_rough",
+   "item_level": 50,
+   "rarity": "uncommon",
+   "flavor_text": "It doesn't go off so much as go on.",
+   "sell_price": 4750,
+   "does": [
+    "bomb",
+    "Tar Grenade",
+    null
+   ],
+   "zone": "The Lakkari Basin",
+   "place": "The Marshlands",
+   "x": 70,
+   "y": 148,
+   "scene": "It's stuck to the shelf. It's stuck to the shelf forever. You take the shelf.",
+   "asked": [
+    "The Marshlands",
+    "tent~stake~camp",
+    "uncommon"
+   ],
+   "how": "place",
+   "use": "bomb=fire",
+   "charges": 3
+  },
+  "aetherian_travelling_case": {
+   "name": "Aetherian Travelling Case",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_16",
+   "item_level": 54,
+   "rarity": "rare",
+   "flavor_text": "It folds up to the size of a letter, and it unfolds to the size of an opinion.",
+   "sell_price": 9331,
+   "does": [
+    "bag",
+    "Aetherian Travelling Case",
+    null
+   ],
+   "zone": "Aurelion",
+   "place": "The Trainers' Ring",
+   "x": 51,
+   "y": 161,
+   "scene": "It's at the lost property desk, and it's asked for you by name.",
+   "asked": [
+    "The Trainers' Ring",
+    "academy~amphi~hall",
+    "rare"
+   ],
+   "how": "prop",
+   "slots": 20
+  },
+  "keelstone_paperweight": {
+   "name": "Keelstone Paperweight",
+   "slot": "use",
+   "icon_id": "qi_heart_stone",
+   "item_level": 53,
+   "rarity": "rare",
+   "flavor_text": "Nothing moves you. That's all it does. It's all it's ever needed to do.",
+   "sell_price": 8988,
+   "does": [
+    "ward",
+    "Keelstone Paperweight",
+    null
+   ],
+   "zone": "Keelstone",
+   "place": "The Wardens' Hall",
+   "x": 75,
+   "y": 59,
+   "scene": "You go to pick it up, and it picks you up.",
+   "asked": [
+    "The Wardens' Hall",
+    "bench~barrack~crate",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "ward=20,free=3",
+   "charges": 2
+  },
+  "goblin_hand_warmer": {
+   "name": "Goblin Hand Warmer",
+   "slot": "use",
+   "icon_id": "bomb_rough",
+   "item_level": 58,
+   "rarity": "rare",
+   "flavor_text": "It's perfectly safe if you don't squeeze it.",
+   "sell_price": 10764,
+   "does": [
+    "bomb",
+    "Goblin Hand Warmer",
+    null
+   ],
+   "zone": "Everlook",
+   "place": "The Works",
+   "x": 111,
+   "y": 103,
+   "scene": "It's in a mitten. The other mitten's in the wall.",
+   "asked": [
+    "The Works",
+    "tower~house~stall",
+    "rare"
+   ],
+   "how": "place",
+   "use": "bomb=fire,heal=10",
+   "charges": 3
+  },
+  "snow_globe_of_right_here": {
+   "name": "Snow Globe of Right Here",
+   "slot": "use",
+   "icon_id": "mana_potion_minor",
+   "item_level": 57,
+   "rarity": "rare",
+   "flavor_text": "You look in, and there's you, looking in. You wave. You wave back.",
+   "sell_price": 10396,
+   "does": [
+    "mana",
+    "Snow Globe of Right Here",
+    null
+   ],
+   "zone": "Winterspring West",
+   "place": "Starfall Village",
+   "x": 69,
+   "y": 32,
+   "scene": "It's half buried in a drift, and it's snowing in there as well.",
+   "asked": [
+    "Starfall Village",
+    "lodge~totem~step",
+    "rare"
+   ],
+   "how": "place",
+   "use": "mana=22,ward=10",
+   "charges": 3
+  },
+  "chaplains_travelling_font": {
+   "name": "Chaplain's Travelling Font",
+   "slot": "use",
+   "icon_id": "vt_tin_cup",
+   "item_level": 58,
+   "rarity": "rare",
+   "flavor_text": "He's blessed ale with it, and soup, and once a very surprised goat.",
+   "sell_price": 10764,
+   "does": [
+    "party_heal",
+    "Chaplain's Travelling Font",
+    null
+   ],
+   "zone": "Light's Hope Chapel",
+   "place": "The Command Row",
+   "x": 84,
+   "y": 37,
+   "scene": "It's a tin cup on a chain. The water in it's as still as glass.",
+   "asked": [
+    "The Command Row",
+    "tent~post~hospital",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "party_heal=15,party_mana=10",
+   "charges": 2
+  },
+  "water_skin_that_trusts_you": {
+   "name": "Water Skin That Trusts You",
+   "slot": "use",
+   "icon_id": "drink_waterskin",
+   "item_level": 58,
+   "rarity": "rare",
+   "flavor_text": "It's only empty if you think that it is.",
+   "sell_price": 10764,
+   "does": [
+    "heal",
+    "Water Skin That Trusts You",
+    null
+   ],
+   "zone": "Cenarion Hold",
+   "place": "The Well Court",
+   "x": 47,
+   "y": 61,
+   "scene": "It's hung on the well post, sloshing hopefully.",
+   "asked": [
+    "The Well Court",
+    "well~stall~house",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "heal=20,mana=20",
+   "charges": 3
+  },
+  "dreamers_bedroll_bag": {
+   "name": "Dreamer's Bedroll Bag",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_17",
+   "item_level": 58,
+   "rarity": "rare",
+   "flavor_text": "Everything you put in it comes out rested.",
+   "sell_price": 10764,
+   "does": [
+    "bag",
+    "Dreamer's Bedroll Bag",
+    null
+   ],
+   "zone": "Moonglade",
+   "place": "The Market Green",
+   "x": 180,
+   "y": 151,
+   "scene": "It's rolled up under a tree, and it's snoring.",
+   "asked": [
+    "The Market Green",
+    "roost~well~tent",
+    "rare"
+   ],
+   "how": "place",
+   "slots": 20
+  },
+  "fras_siabis_last_cigar": {
+   "name": "Fras Siabi's Last Cigar",
+   "slot": "use",
+   "icon_id": "vt_grave_silver_candlestick",
+   "item_level": 58,
+   "rarity": "rare",
+   "flavor_text": "It'll be the death of you. It was the death of him, and he's had nine since.",
+   "sell_price": 10764,
+   "does": [
+    "bomb",
+    "Fras Siabi's Last Cigar",
+    null
+   ],
+   "zone": "Stratholme",
+   "place": "Market Row",
+   "x": 111,
+   "y": 80,
+   "scene": "It's still lit. It's been lit since the gates shut.",
+   "asked": [
+    "Market Row",
+    "fountain~lamp~smithy",
+    "rare"
+   ],
+   "how": "place",
+   "use": "bomb=shadow",
+   "charges": 3
+  },
+  "ogre_tannins_big_sack": {
+   "name": "Ogre Tannin's Big Sack",
+   "slot": "bag",
+   "icon_id": "bag_inv_misc_bag_18",
+   "item_level": 60,
+   "rarity": "rare",
+   "flavor_text": "It held one whole ogre suit, and it was only supposed to hold it for an afternoon.",
+   "sell_price": 11520,
+   "does": [
+    "bag",
+    "Ogre Tannin's Big Sack",
+    null
+   ],
+   "zone": "Dire Maul: The Gordok Commons",
+   "place": "The Lower Yard",
+   "x": 70,
+   "y": 135,
+   "scene": "It's over a wall. There's a guard asleep on it, and he's drooling on the strap.",
+   "asked": [
+    "The Lower Yard",
+    "fountain~chest~column",
+    "rare"
+   ],
+   "how": "prop",
+   "slots": 20
+  },
+  "bubble_you_can_keep": {
+   "name": "Bubble You Can Keep",
+   "slot": "use",
+   "icon_id": "mana_potion_minor",
+   "item_level": 60,
+   "rarity": "rare",
+   "flavor_text": "It's one breath of the best air there's ever been. It was a morning in spring.",
+   "sell_price": 11520,
+   "does": [
+    "heal",
+    "Bubble You Can Keep",
+    null
+   ],
+   "zone": "Pearlwatch",
+   "place": "The Troll Quarter",
+   "x": 61,
+   "y": 92,
+   "scene": "It bobs along the ceiling of the hut until you hold out a hand.",
+   "asked": [
+    "The Troll Quarter",
+    "hut~basket~inn",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "heal=22,mana=22",
+   "charges": 3
+  },
+  "shell_that_holds_the_tide_back": {
+   "name": "Shell That Holds the Tide Back",
+   "slot": "use",
+   "icon_id": "vt_shell",
+   "item_level": 60,
+   "rarity": "rare",
+   "flavor_text": "It's a very small shell. It's a very large tide. They've an understanding.",
+   "sell_price": 11520,
+   "does": [
+    "ward",
+    "Shell That Holds the Tide Back",
+    null
+   ],
+   "zone": "Tidelight",
+   "place": "The Court of Light",
+   "x": 59,
+   "y": 27,
+   "scene": "You pick it up, and round your feet the water stands and waits.",
+   "asked": [
+    "The Court of Light",
+    "shell~bed~platform",
+    "rare"
+   ],
+   "how": "place",
+   "use": "ward=22",
+   "charges": 2
+  },
+  "drinking_horn_that_wont_go_down": {
+   "name": "Drinking Horn That Won't Go Down",
+   "slot": "use",
+   "icon_id": "healing_potion_minor",
+   "item_level": 60,
+   "rarity": "rare",
+   "flavor_text": "They bring it out for guests, and nobody's ever seen the bottom. One man got to Thursday.",
+   "sell_price": 11520,
+   "does": [
+    "heal",
+    "Drinking Horn That Won't Go Down",
+    null
+   ],
+   "zone": "The Long Lodge",
+   "place": "The Stair",
+   "x": 88,
+   "y": 121,
+   "scene": "It's in a ring on the wall, full to the brim, and it hasn't spilled a drop.",
+   "asked": [
+    "The Stair",
+    "table~rack~skull",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "heal=25,buff=stamina",
+   "charges": 3
+  },
+  "thralls_second_frostwolf_howl": {
+   "name": "Thrall's Second Frostwolf Howl",
+   "slot": "use",
+   "icon_id": "vt_jawbone_t3",
+   "item_level": 47,
+   "rarity": "epic",
+   "flavor_text": "The first one was for his father. He's kept this one for whoever needs it.",
+   "sell_price": 12149,
+   "does": [
+    "party_buff",
+    "Thrall's Second Frostwolf Howl",
+    null
+   ],
+   "zone": "Orgrimmar",
+   "place": "The Valley of Wisdom",
+   "x": 49,
+   "y": 36,
+   "scene": "It's carved from one tooth, and when you hold it, you can hear snow.",
+   "asked": [
+    "The Valley of Wisdom",
+    "totem~house~lodge",
+    "epic"
+   ],
+   "how": "prop",
+   "use": "party_buff=attack_power",
+   "charges": 2
+  },
+  "alchemists_unlabelled_jug": {
+   "name": "Alchemist's Unlabelled Jug",
+   "slot": "use",
+   "icon_id": "alch_x29_antivenom_15",
+   "item_level": 11,
+   "rarity": "rare",
+   "flavor_text": "There was a label. It dissolved.",
+   "sell_price": 387,
+   "does": [
+    "cure",
+    "Alchemist's Unlabelled Jug",
+    null
+   ],
+   "zone": "Undercity",
+   "place": "The Magic Quarter",
+   "x": 126,
+   "y": 71,
+   "scene": "It's bubbling quietly to itself behind three others that are bubbling at each other.",
+   "asked": [
+    "The Magic Quarter",
+    "house~crate~cauldron",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "cure=poison+disease+curse",
+   "charges": 3
+  },
+  "milk_you_leave_out_for_somebody": {
+   "name": "Milk You Leave Out for Somebody",
+   "slot": "use",
+   "icon_id": "drink_waterskin",
+   "item_level": 50,
+   "rarity": "epic",
+   "flavor_text": "You put it out at night. In the morning, the bowl's full of something else.",
+   "sell_price": 13750,
+   "does": [
+    "party_mana",
+    "Milk You Leave Out for Somebody",
+    null
+   ],
+   "zone": "The Hidden Folk's Field",
+   "place": "The Cat's Spring",
+   "x": 28,
+   "y": 79,
+   "scene": "The bowl's on its stone, and there are paw prints all round it, very big ones, all in the last five minutes.",
+   "asked": [
+    "The Cat's Spring",
+    "cairn~log~stone",
+    "epic"
+   ],
+   "how": "place",
+   "use": "party_mana=18",
+   "charges": 3
+  },
+  "breath_of_the_first_trees": {
+   "name": "Breath of the First Trees",
+   "slot": "use",
+   "icon_id": "mana_potion_minor",
+   "item_level": 34,
+   "rarity": "epic",
+   "flavor_text": "There was twice as much air in those days. You can feel your hair grow.",
+   "sell_price": 6358,
+   "does": [
+    "heal",
+    "Breath of the First Trees",
+    null
+   ],
+   "zone": "The Coal Forest",
+   "place": "The First Grove",
+   "x": 58,
+   "y": 8,
+   "scene": "It's sealed in a black glass bead. You crack it open under your nose, and you're nine feet tall.",
+   "asked": [
+    "The First Grove",
+    "log~burl",
+    "epic"
+   ],
+   "how": "prop",
+   "use": "heal=25,mana=25",
+   "charges": 3
+  },
+  "pocket_thunderhead": {
+   "name": "Pocket Thunderhead",
+   "slot": "use",
+   "icon_id": "bomb_rough",
+   "item_level": 32,
+   "rarity": "rare",
+   "flavor_text": "It's fine as long as it's had its nap.",
+   "sell_price": 3276,
+   "does": [
+    "bomb",
+    "Pocket Thunderhead",
+    null
+   ],
+   "zone": "Strikeglass Hollow",
+   "place": "The Blue Grove",
+   "x": 114,
+   "y": 25,
+   "scene": "It's a very small cloud, and it's raining on one very small patch of moss.",
+   "asked": [
+    "The Blue Grove",
+    "crystal~lens~rod",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "bomb=nature,buff=haste",
+   "charges": 3
+  },
+  "mystery_box": {
+   "name": "Mystery Box",
+   "slot": "use",
+   "icon_id": "sv_barnacled_lockbox",
+   "item_level": 9,
+   "rarity": "uncommon",
+   "flavor_text": "It's been shaken four thousand times, and nobody's opened it. That's the whole point.",
+   "sell_price": 153,
+   "does": [
+    "toy",
+    "Mystery Box",
+    null
+   ],
+   "zone": "Anchorhold",
+   "place": "The Salvage Shelf",
+   "x": 113,
+   "y": 47,
+   "scene": "It's on the shelf marked DON'T.",
+   "asked": [
+    "The Salvage Shelf",
+    "trunk~slab~keep",
+    "uncommon"
+   ],
+   "how": "place",
+   "use": "toy=Shake it and listen.",
+   "charges": 1,
+   "lines": [
+    "It goes clunk.",
+    "It goes ting.",
+    "Something in there says \"ow\".",
+    "It goes clunk, and then, a bit later, it goes clunk.",
+    "There's a tiny round of applause.",
+    "It's gone quiet. It's listening to you.",
+    "It sounds like a cat, but only the back half."
+   ]
+  },
+  "gate_guards_pet_rock": {
+   "name": "Gate Guard's Pet Rock",
+   "slot": "use",
+   "icon_id": "vt_living_stone_eye",
+   "item_level": 22,
+   "rarity": "uncommon",
+   "flavor_text": "His name's Gravel. He's a good listener.",
+   "sell_price": 919,
+   "does": [
+    "toy",
+    "Gate Guard's Pet Rock",
+    null
+   ],
+   "zone": "Orgrimmar",
+   "place": "The Gate Ward",
+   "x": 115,
+   "y": 177,
+   "scene": "He's sitting on the wall where he can see who's coming.",
+   "asked": [
+    "The Gate Ward",
+    "gate~tower~cart",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "toy=Ask it a question.",
+   "charges": 1,
+   "lines": [
+    "Gravel thinks about it.",
+    "Gravel would rather not say.",
+    "Gravel says yes. You can just tell.",
+    "Gravel says no. It's all in the eyes. He hasn't got eyes.",
+    "Gravel knows something. He's not telling.",
+    "Gravel's asleep."
+   ]
+  },
+  "parrot_who_knows_one_fact": {
+   "name": "Parrot Who Knows One Fact",
+   "slot": "use",
+   "icon_id": "qi_feather",
+   "item_level": 40,
+   "rarity": "uncommon",
+   "flavor_text": "He's right, too. You can check.",
+   "sell_price": 3040,
+   "does": [
+    "toy",
+    "Parrot Who Knows One Fact",
+    null
+   ],
+   "zone": "Booty Bay",
+   "place": "The Inn Deck",
+   "x": 20,
+   "y": 42,
+   "scene": "He's on the bar, and nobody'll sit next to him any more.",
+   "asked": [
+    "The Inn Deck",
+    "inn~pit~frond",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "toy=Ask the parrot.",
+   "charges": 1,
+   "lines": [
+    "\"MURLOCS CAN'T WHISTLE,\" says the parrot.",
+    "\"MURLOCS,\" says the parrot, \"CAN'T WHISTLE.\"",
+    "The parrot looks at you, then at the sea, then at you. \"WHISTLE,\" he says, \"MURLOCS CAN'T.\"",
+    "The parrot leans in close. \"It's the lips,\" he says, very quietly."
+   ]
+  },
+  "goblin_fortune_tellers_cards": {
+   "name": "Goblin Fortune Teller's Cards",
+   "slot": "use",
+   "icon_id": "qi_letter",
+   "item_level": 57,
+   "rarity": "uncommon",
+   "flavor_text": "There's no refund if it comes true.",
+   "sell_price": 6173,
+   "does": [
+    "toy",
+    "Goblin Fortune Teller's Cards",
+    null
+   ],
+   "zone": "Everlook",
+   "place": "Boomtown Square",
+   "x": 71,
+   "y": 48,
+   "scene": "There's a deck on the ground, and the top one's already face up, and it's you, bending down.",
+   "asked": [
+    "Boomtown Square",
+    "tower~stall~marker",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "toy=Turn one over.",
+   "charges": 1,
+   "lines": [
+    "THE FOOL. It's a very good likeness.",
+    "THE TOWER. It's on fire. It's always on fire.",
+    "THE LOVERS. One of them's a gnome. You don't ask.",
+    "DEATH. He's waving.",
+    "THE BILL. It's nine gold.",
+    "You turn it over. It says THE OTHER SIDE."
+   ]
+  },
+  "fossil_that_might_be_a_biscuit": {
+   "name": "Fossil That Might Be a Biscuit",
+   "slot": "use",
+   "icon_id": "hf_tin_fossil_tooth",
+   "item_level": 51,
+   "rarity": "uncommon",
+   "flavor_text": "The scholars have been arguing about it for two years. Hanno's eaten a corner.",
+   "sell_price": 4941,
+   "does": [
+    "toy",
+    "Fossil That Might Be a Biscuit",
+    null
+   ],
+   "zone": "Marshal's Refuge",
+   "place": "The Ledge",
+   "x": 43,
+   "y": 22,
+   "scene": "It's on a cushion in a case labelled ONE OR THE OTHER.",
+   "asked": [
+    "The Ledge",
+    "gate~house~well",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "toy=Have a nibble.",
+   "charges": 1,
+   "lines": [
+    "It's a fossil.",
+    "It's a biscuit.",
+    "It's a bit of both, actually.",
+    "You've lost a tooth. It's a fossil.",
+    "There's a raisin. It might be a trilobite."
+   ]
+  },
+  "candle_that_tells_bad_jokes": {
+   "name": "Candle That Tells Bad Jokes",
+   "slot": "use",
+   "icon_id": "vt_grave_silver_candlestick_t2",
+   "item_level": 57,
+   "rarity": "uncommon",
+   "flavor_text": "He's a wick little thing. That's one of his.",
+   "sell_price": 6173,
+   "does": [
+    "toy",
+    "Candle That Tells Bad Jokes",
+    null
+   ],
+   "zone": "Cinderwharf",
+   "place": "The Hold",
+   "x": 27,
+   "y": 27,
+   "scene": "It's flickering at you as if it's dying to say something.",
+   "asked": [
+    "The Hold",
+    "gate~tent~house",
+    "uncommon"
+   ],
+   "how": "prop",
+   "use": "toy=Hold it up to your ear.",
+   "charges": 1,
+   "lines": [
+    "\"I used to be a torch, but I burned out.\"",
+    "\"What do you call a dragon with no fire? Safe.\"",
+    "\"I'd tell you the one about the volcano, but it's a slow build.\"",
+    "\"I've got a match. Your face and a troll's backside. Sorry. It's the smoke.\"",
+    "\"Knock knock. No, don't blow. DON'T BLOW.\""
+   ]
+  },
+  "bear_hug_bottled": {
+   "name": "Bear Hug, Bottled",
+   "slot": "use",
+   "icon_id": "cb_sealed_jar",
+   "item_level": 58,
+   "rarity": "rare",
+   "flavor_text": "It's got arms, sort of. You'd better breathe out first.",
+   "sell_price": 10764,
+   "does": [
+    "party_heal",
+    "Bear Hug, Bottled",
+    null
+   ],
+   "zone": "Winterspring East",
+   "place": "Winterfall Village",
+   "x": 150,
+   "y": 35,
+   "scene": "You uncork it, and you're picked up, squeezed, patted on the back and put down.",
+   "asked": [
+    "Winterfall Village",
+    "hall~hearth~totem",
+    "rare"
+   ],
+   "how": "prop",
+   "use": "party_heal=18",
+   "charges": 2
   }
  }
 }
