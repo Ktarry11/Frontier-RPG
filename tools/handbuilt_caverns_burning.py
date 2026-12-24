@@ -33,12 +33,12 @@ START = (201, 70)
 _D, _P, _U, _S = "deadwind/ground/", "plaguelands/ground/", "underforge/ground/", "sky/ground/"
 EMBER = (1.10, 0.92, 0.82)
 SHEET = K.sheet(
-    forest_floor=(_P + "pl_ash_soil.png", 1.16, 0.9, EMBER), forest_grass=(_D + "dw_ash_floor.png", 1.02, 0.8, EMBER), fern_floor=(_D + "dw_cracked_earth.png", 0.98, 0.8, EMBER), root_earth=(_D + "dw_ash_floor.png", 0.96, 0.8, EMBER),
-    needle_mulch=(_P + "pl_ash_soil.png", 1.08, 0.9, EMBER), bluebell=(_D + "dw_glow_ash.png", 1.05, 0.9, (1, 1, 0.9)), road_centre=(_D + "dw_ash_floor.png", 1.2, 0.6, EMBER), road_edge=(_P + "pl_ash_soil.png", 1.2, 0.8, EMBER),
+    forest_floor=("caverns/ground/cv_g2_14.png", 0.66, 1.0, (1.08, 0.98, 0.93)), forest_grass=("caverns/ground/cv_g2_17.png", 0.95, 1.0, (1.07, 0.98, 0.94)), fern_floor=("caverns/ground/cv_g2_15.png", 1.20, 1.0, (1.08, 0.95, 0.95)), root_earth=(_D + "dw_ash_floor.png", 0.96, 0.8, EMBER),
+    needle_mulch=("caverns/ground/cv_g2_14.png", 0.61, 1.0, (1.08, 0.98, 0.93)), bluebell=(_D + "dw_glow_ash.png", 1.05, 0.9, (1, 1, 0.9)), road_centre=(_D + "dw_ash_floor.png", 1.2, 0.6, EMBER), road_edge=(_P + "pl_ash_soil.png", 1.2, 0.8, EMBER),
     elven_paving=(_P + "pl_scorched_stone.png", 1.0, 0.8, EMBER), mossy_cobble=(_P + "pl_scorched_stone.png", 1.0, 0.8, EMBER), plaza_stone=(_P + "pl_scorched_stone.png", 1.05, 0.7, EMBER),
     lake_shallow=(_D + "dw_toxic_water.png", 1.15, 1.0, (0.62, 1.2, 0.5)), lake_deep=(_D + "dw_toxic_water.png", 1.5, 1.1, (0.55, 1.3, 0.5)), moon_water=(_D + "dw_toxic_water.png", 1.3, 1.0, (0.6, 1.25, 0.5)),
-    stream_bed=(_D + "dw_cracked_earth.png", 0.8, 0.7, EMBER), beach=(_D + "dw_slag_crust.png", 0.8, 0.8, (0.9, 1.05, 0.8)), wet_sand=(_D + "dw_slag_crust.png", 0.7, 0.8, (0.9, 1.05, 0.8)),
-    rocky_ground=(_D + "dw_cracked_earth.png", 1.0, 0.8, EMBER), cliff_a=(_S + "ab_iron_plates.png", 1.7, 0.6, (1.02, 0.98, 0.94)), cliff_b=(_S + "ab_iron_plates.png", 1.6, 0.6, (1.02, 0.98, 0.94)), satyr_earth=(_D + "dw_ash_floor.png", 0.9, 0.7, EMBER))
+    stream_bed=(_D + "dw_cracked_earth.png", 0.8, 0.7, EMBER), beach=("caverns/ground/cv_g2_18.png", 1.25, 1.0, (1.01, 1.17, 0.78)), wet_sand=("caverns/ground/cv_g2_18.png", 1.09, 1.0, (1.01, 1.17, 0.78)),
+    rocky_ground=("caverns/ground/cv_g2_15.png", 1.22, 1.0, (1.08, 0.95, 0.95)), cliff_a=("caverns/ground/cv_g2_24.png", 1.70, 1.0, (1.00, 1.03, 0.97)), cliff_b=("caverns/ground/cv_g2_24.png", 1.64, 1.0, (1.00, 1.03, 0.97)), satyr_earth=(_D + "dw_ash_floor.png", 0.9, 0.7, EMBER))
 S = LN.S
 CX, CY = LN.CX, LN.CY
 #: the road that somebody ruled straight across the lot
@@ -82,28 +82,28 @@ CLUTTER = [(0.008, 14, "fw_fel_mushrooms", 3, K.T + "felwood/props/"), (0.012, 1
 
 def dress(L):
     # ---- the highway: a toll at each way on to the crossing, and a lamp every so often
-    K.put(L, [("fw_fel_brazier", x, y, 4) for (x, y) in ((144, 60), (157, 60), (144, 126), (157, 126), (172, 86), (172, 99), (136, 86), (136, 99), (30, 86), (30, 99), (144, 26), (157, 26), (190, 62), (190, 78))], nudge=3)
-    K.put(L, [("fw_fel_obelisk", 142, 82, 8), ("fw_fel_obelisk", 159, 104, 8), ("ashx_demon_gate", 166, 72, 10), ("tl_war_tent", 164, 84, 6)], nudge=4)
+    K.put(L, [("cv_burn_lamp", x, y, 6) for (x, y) in ((144, 60), (157, 60), (144, 126), (157, 126), (172, 86), (172, 99), (136, 86), (136, 99), (30, 86), (30, 99), (144, 26), (157, 26), (190, 62), (190, 78))], nudge=3)
+    K.put(L, [("fw_fel_obelisk", 142, 82, 8), ("fw_fel_obelisk", 159, 104, 8), ("cv_burn_toll_gate", 166, 72, 6), ("cv_burn_counter", 164, 84, 5)], nudge=4)
     # ---- the Parade Ground
-    K.put(L, [("fw_summoning_dais", 118, 78, 8), ("fw_fel_obelisk", 98, 80, 7), ("fw_fel_obelisk", 138, 80, 7), ("ashx_demon_skull_altar", 118, 108, 6)], nudge=4)
+    K.put(L, [("fw_summoning_dais", 118, 78, 8), ("fw_fel_obelisk", 98, 80, 7), ("fw_fel_obelisk", 138, 80, 7), ("cv_burn_statue", 118, 108, 9)], nudge=4)
     # ---- the Academy's three halls
-    K.put(L, [("orc_warlock_tower", 78, 24, 14), ("orc_shadow_den", 104, 26, 11), ("orc_warlock_tower", 128, 30, 13), ("fw_demon_portal", 112, 10, 8), ("fw_fel_crystals", 88, 12, 4), ("ab_war_table", 96, 34, 3), ("fw_infernal_crater", 68, 36, 6)], nudge=4)
+    K.put(L, [("orc_warlock_tower", 78, 24, 14), ("cv_demon_town_hall", 104, 26, 15), ("orc_warlock_tower", 128, 30, 13), ("fw_demon_portal", 112, 10, 8), ("fw_fel_crystals", 88, 12, 4), ("cv_burn_desks", 90, 38, 5), ("cv_burn_blackboard", 68, 38, 5)], nudge=4)
     # ---- the Old Quarter: it's what they were left, and they keep it nice
     K.put(L, [("cs_cottage_ruin", 24, 78, 8), ("cs_cottage_ruin", 44, 74, 8), ("cursed_village_hut", 36, 106, 7), ("cs_cottage_ruin", 18, 106, 8), ("dw_scrub_station", 32, 82, 3), ("stv_cookfire_orc", 28, 90, 3), ("dw_iron_lamp", 50, 86, 5), ("cs_cottage_ruin", 34, 68, 8), ("cursed_village_hut", 14, 82, 7),
               ("cs_cottage_ruin", 50, 108, 8), ("dw_iron_lamp", 24, 98, 5), ("orc_town_well", 38, 98, 4), ("ek_ruin_wall", 54, 64, 5), ("cb_board_wreck", 42, 86, 4), ("cs_collapsed_leanto", 12, 112, 6)], nudge=5)
     # ---- barracks along the highway's east side, and the tax office
-    K.put(L, [("orc_barracks_longhouse", 178, 108, 11), ("orc_stone_watch_tower", 164, 108, 10), ("orc_guard_post", 192, 84, 7), ("orc_storehouse", 182, 60, 9), ("orc_watch_tower", 160, 46, 10), ("orc_siege_workshop", 192, 40, 11),
-              ("ashx_demon_egg", 170, 36, 4), ("fw_demon_bones", 196, 100, 5), ("orc_stockade_section", 104, 158, 5), ("orc_stockade_section", 62, 156, 5), ("fw_fel_pool", 38, 136, 5)], nudge=6)
+    K.put(L, [("cv_demon_terrace", 180, 108, 12), ("cv_burn_sentry_box", 163, 106, 6), ("cv_burn_sentry_box", 192, 84, 6), ("cv_demon_terrace", 182, 60, 11), ("orc_watch_tower", 160, 46, 10), ("cv_demon_town_hall", 190, 40, 14),
+              ("cv_burn_coal_cart", 172, 44, 5), ("cv_burn_bench", 196, 98, 6), ("orc_stockade_section", 104, 158, 5), ("orc_stockade_section", 62, 156, 5), ("cv_burn_fountain", 38, 136, 7)], nudge=6)
     # ---- the Fields and the Glasshouse
-    K.put(L, [("tl_war_tent", 110, 164, 6), ("tl_war_tent", 76, 170, 6), ("ashx_demon_ribcage", 46, 164, 8), ("fw_demon_bones", 130, 152, 5), ("dm_glasshouse_w", 176, 136, 13), ("dw_quarantine_fence", 166, 150, 4), ("dw_quarantine_fence", 184, 150, 4), ("ek_ruin_wall", 196, 134, 6)], nudge=4)
-    K.put(L, [("ash_elune_statue", 74, 100, 7), ("sun_crushed_statue", 60, 34, 5), ("burned_house_ruin", 180, 26, 9), ("burned_house_ruin", 166, 20, 8), ("ashx_burned_treehouse", 24, 40, 11)], nudge=5)
+    K.put(L, [("tl_war_tent", 110, 164, 6), ("tl_war_tent", 76, 170, 6), ("ashx_demon_ribcage", 46, 164, 8), ("fw_demon_bones", 130, 152, 5), ("dm_glasshouse_w", 176, 136, 13), ("dw_quarantine_fence", 166, 150, 4), ("dw_quarantine_fence", 184, 150, 4), ("ek_ruin_wall", 196, 134, 6), ("cv_burn_seedling", 184, 144, 4)], nudge=4)
+    K.put(L, [("ash_elune_statue", 74, 100, 7), ("cv_burn_old_arms", 58, 36, 5), ("burned_house_ruin", 180, 26, 9), ("burned_house_ruin", 166, 20, 8), ("ashx_burned_treehouse", 24, 40, 11)], nudge=5)
 
 
 dress_module(globals(), SPEC, rock_h=2.4, sunk=[(DITCH, 1.6)],
              ground=[("drift", (_P + "pl_ash_soil.png", 1.75, 0.25, (1.0, 0.97, 0.95)), DRIFT, 2.4, 6.0), ("ditch", (_D + "dw_cracked_earth.png", 0.72, 0.7, EMBER), DITCH, 7.0, 0.8, True), ("scar", (_D + "dw_glow_ash.png", 1.1, 1.0, (0.9, 1.15, 0.7)), S.ell(80, 92, 40, 48, 0, 4, 236) - LAKE, 2.2, 6.0),
-                     ("parade", (_P + "pl_scorched_stone.png", 1.0, 0.7, EMBER), PARADE, 9.0, 0.6), ("square", (_U + "uf_forge_plates.png", 1.1, 0.7, (1, .95, .9)), SQUARES, 16.0, 0.15, True),
+                     ("parade", ("caverns/ground/cv_g2_19.png", 0.66, 1.0, (1.12, 0.97, 0.89)), PARADE, 9.0, 0.6), ("square", ("caverns/ground/cv_g2_16.png", 0.96, 1.0, (0.93, 1.03, 1.08)), SQUARES, 16.0, 0.15, True),
                      ("furrow", ("silverpine/materials/sp_farm_field.png", 0.72, 0.4, EMBER), DUG, 6.0, 0.4), ("lawn", ("dire_maul/ground/dm_lawn.png", 1.3, 1.1, (1, 1, 1)), GREEN, 20.0, 0.5, True),
-                     ("kerb", (_S + "ab_iron_plates.png", 0.8, 0.6, (1, .95, .9)), KERB, 16.0, 0.2, True), ("iron", (_S + "ab_iron_plates.png", 1.35, 0.6, (1.04, .97, .9)), HIGHWAY + CROSS, 18.0, 0.15, True),
+                     ("kerb", (_S + "ab_iron_plates.png", 0.8, 0.6, (1, .95, .9)), KERB, 16.0, 0.2, True), ("iron", ("caverns/ground/cv_g2_13.png", 1.39, 1.0, (1.02, 1.01, 0.97)), HIGHWAY + CROSS, 18.0, 0.15, True),
                      ("crack", (_D + "dw_toxic_water.png", 1.5, 1.1, (0.6, 1.3, 0.5)), SCAR, 30.0, 0.2, True)],
              glows=[(LAKE, (120, 255, 90), 9.0, 0.40), (SCAR, (120, 255, 90), 4.0, 0.45), (GREEN, (255, 240, 170), 5.0, 0.22)])
 K.install(globals(), SPEC, "The same gardens, a thousand years after the wrong side won. The lake's on fire, and there's a toll on the road.", 9351, TREES, CLUTTER, spacing=10, grove_keep=0.3)

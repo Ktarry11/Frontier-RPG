@@ -52,9 +52,9 @@ CHEST_SPOTS = []
 
 def dress(L):
     K.put(L, [("mg_elf_inn", 66, 56, 13)], nudge=2, road_ok=True)
-    K.put(L, [("mg_circle_hall", 66, 9, 13), ("mg_elf_house", 110, 44, 9), ("mg_elf_cottage", 106, 30, 8), ("mg_elf_house", 88, 14, 9), ("mg_elf_cottage", 44, 14, 8), ("mg_elf_house", 24, 30, 9), ("mg_elf_cottage", 18, 46, 8), ("mg_longhouse", 12, 70, 9),
-              ("mg_elf_cottage", 20, 84, 8), ("mg_elf_house", 34, 98, 9), ("mg_elf_cottage", 96, 98, 8), ("mg_elf_house", 112, 84, 9)], nudge=5)
-    K.put(L, [("mg_market_stall", 100, 30, 6), ("ash_market_stall", 32, 30, 6), ("mg_market_stall", 10, 54, 6), ("dm_harp", 73, 58, 3), ("dm_banquet_w", 80, 18, 4), ("dm_banquet_w", 52, 18, 4), ("ash_canoe_jetty", 48, 103, 6), ("wt_rowboat", 84, 104, 4), ("be_pavilion", 116, 72, 8)], nudge=5)
+    K.put(L, [("mg_circle_hall", 66, 9, 13), ("cv_canal_house", 110, 44, 11), ("cv_elf_farmhouse", 106, 30, 9), ("mg_elf_house", 88, 14, 9), ("mg_elf_cottage", 44, 14, 8), ("cv_canal_house", 24, 30, 11), ("cv_elf_farmhouse", 18, 46, 9), ("mg_longhouse", 12, 70, 9),
+              ("mg_elf_cottage", 20, 84, 8), ("mg_elf_house", 34, 98, 9), ("cv_elf_farmhouse", 96, 98, 9), ("cv_canal_house", 112, 84, 11)], nudge=5)
+    K.put(L, [("mg_market_stall", 100, 30, 6), ("ash_market_stall", 32, 30, 6), ("mg_market_stall", 10, 54, 6), ("dm_harp", 73, 58, 3), ("dm_banquet_w", 80, 18, 4), ("dm_banquet_w", 52, 18, 4), ("ash_canoe_jetty", 48, 103, 6), ("wt_rowboat", 84, 104, 4), ("cv_pavilion", 116, 72, 9)], nudge=5)
     lamps = [(108, 52), (108, 68), (100, 34), (92, 26), (78, 20), (54, 20), (40, 26), (32, 34), (24, 52), (24, 68), (32, 86), (42, 94), (90, 94), (100, 86), (60, 66), (72, 66), (60, 54), (56, 38), (76, 38), (56, 82), (76, 82), (44, 58), (88, 62)]
     K.put(L, [("ash_moon_lantern", x, y, 4) for x, y in lamps], nudge=2, road_ok=True)
     K.put(L, [("mg_lily_cluster", 48, 52, 3), ("mg_lily_cluster", 84, 69, 3), ("mg_lily_cluster", 46, 68, 3), ("mg_lily_cluster", 86, 53, 3)], solid=False, shore_ok=True)

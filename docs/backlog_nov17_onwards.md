@@ -15,13 +15,7 @@ How this file works:
 ---
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
-- **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
-  the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
-  come, waiting on art: its own five fight backdrops; the prompts are written (`docs/caverns_art_prompts.md`, sheets CG-C and CG-D).
-- **The Caverns of Time**, the second level-60-only region (Kyle, 22 and 23 Dec 2026). Under Tanaris: a hub run by Oryon's hunters,
-  three doors into different ages that each go deeper, five heroic dungeons at item level 69, seven bosses at 75, and crafting 300-325.
-  Kyle's answers and the draft are in `docs/caverns_of_time_brief.md`. The hub, ten maps, 115 quests, the seven bosses, the five dungeons, the
-  crafting and the three towns are in (24 Dec). The callboard has 105 notices for it. **Still to come:** Kyle's art in place of the borrowed pictures.
+- **Downranked spells on the action bar** (Kyle, 24 Dec 2026: "just like wow to help account for mana issues"), and art for the spellbook.
 - **Asked for on 23 Dec 2026:** "look over smoke tests, class balance, skills etc." Done on 23 and 24 Dec, and one thing's left to watch:
   the Tideweaver healer reads about 30% high at level 40 only. Worth a look once Kyle has healed with one.
 
@@ -47,17 +41,17 @@ How this file works:
   `claude/unmapped_build_plan.md`.
 
 ## 5. Tools
-- **The game is about 2.5 GB** (counted 21 Dec 2026), and about half of it is PNG art. Most of that could be saved as
-  lossless WebP, the way the baked ground already is, without changing a pixel. It touches every loader, so it's a job of
-  its own.
+- **The download is 3.3 GB** (measured 24 Dec 2026): 1.8 GB of baked ground, already compressed WebP, and 1.3 GB of PNG. Saving the PNGs as
+  lossless WebP saves next to nothing (2%), but at quality 92 they come to about 28% of the size, so about 1 GB less. It touches every
+  loader and it isn't pixel for pixel, so it needs a before-and-after look.
+- **GitHub's copy of the history is 9.2 GB**, and GitHub suggests staying under 10. Clearing the old pictures out of it means rewriting the
+  history, so it waits for Kyle's yes, and a full backup first.
 - **The baker darkens a whole map when any tile is sealed.** `tools/bake_ashenvale.py` still lifts the woods field
   to at least 0.4 everywhere once a map has a sealed tile (checked 21 Dec). The fix is one line, but it re-lights
   every zone baked with sealed tiles, so it needs a before-and-after look at each.
 
 ## 6. Found by the full QA sweep (24 Dec 2026: all 361 checks, one at a time)
 325 passed and 36 failed. What was fixed is on `docs/backlog_fixed.md`. Still open:
-- **Buildings that stand through each other** (`qa_building_overlap`): three pairs in Orgrimmar, one in Silverpine South (Pyrewood) and
-  two tents at Grom'gol.
 - **Silverpine: 69% of quests come from town**, one point under the floor (`qa_quest_hubs`).
 - **The "????" faction has no cloth piece for a spirit tank** (`qa_unnamed_faction`). Its seller isn't in the game yet.
 - **The Tideweaver healer gives its party no mana**, unlike every other healing class (`qa_long_party_buffs`). Kyle's

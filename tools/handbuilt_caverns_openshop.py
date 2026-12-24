@@ -48,15 +48,15 @@ CHEST_SPOTS = []
 
 def dress(L):
     K.put(L, [("fe_giant_tree", 58, 48, 22)], nudge=3, road_ok=True)
-    K.put(L, [("orc_house_large", 24, 44, 10), ("orc_townhouse", 20, 64, 9), ("orc_house_large", 40, 32, 9), ("orc_covered_market", 80, 64, 8), ("orc_townhouse", 78, 30, 9), ("orc_barracks_longhouse", 36, 62, 10), ("orc_wyvern_roost", 96, 34, 8), ("orc_smokehouse", 98, 66, 8)], nudge=5)
-    K.put(L, [("moj_forge", 28, 32, 4), ("pw_drying_net", 24, 58, 5), ("pw_drying_net", 34, 50, 5), ("orc_town_well", 70, 74, 4), ("wt_rowboat", 102, 54, 5), ("na_beam_stack", 98, 48, 3), ("goods_table", 76, 70, 4), ("gs_crates", 84, 74, 3), ("stv_troll_war_drum", 68, 34, 4),
-              ("stv_cookfire_orc", 48, 72, 3), ("dw_mess_table", 44, 74, 3), ("ud_broken_column", 44, 38, 5), ("ud_broken_column", 72, 38, 5), ("ud_broken_column", 44, 60, 5), ("ud_broken_column", 72, 60, 5), ("dm_bookcase", 48, 38, 4), ("stv_crate_stack", 52, 84, 3),
+    K.put(L, [("orc_house_large", 24, 44, 10), ("orc_townhouse", 20, 64, 9), ("cv_open_shop", 40, 32, 9), ("orc_covered_market", 80, 64, 8), ("orc_townhouse", 78, 30, 9), ("cv_ivy_great_hall", 34, 62, 13), ("orc_wyvern_roost", 96, 34, 8), ("orc_smokehouse", 98, 66, 8)], nudge=5)
+    K.put(L, [("cv_anvil_tree", 28, 32, 6), ("cv_washing", 24, 56, 5), ("cv_washing", 34, 50, 5), ("orc_town_well", 70, 74, 4), ("wt_rowboat", 102, 54, 5), ("na_beam_stack", 98, 48, 3), ("cv_shop_counter", 76, 70, 5), ("gs_crates", 84, 74, 3), ("cv_rain_drum", 68, 34, 5),
+              ("stv_cookfire_orc", 48, 72, 3), ("dw_mess_table", 44, 74, 3), ("ud_broken_column", 44, 38, 5), ("ud_broken_column", 72, 38, 5), ("ud_broken_column", 44, 60, 5), ("ud_broken_column", 72, 60, 5), ("dm_bookcase", 48, 38, 4), ("cv_flower_cauldron", 42, 70, 4),
               ("gs_lantern_post", 52, 78, 5), ("gs_lantern_post", 64, 78, 5), ("gs_lantern_post", 30, 42, 5), ("gs_lantern_post", 84, 42, 5), ("gs_lantern_post", 50, 26, 5), ("gs_lantern_post", 66, 26, 5), ("gs_lantern_post", 30, 72, 5), ("sk_fruit_tree", 88, 20, 7), ("sk_fruit_tree", 28, 20, 7)], nudge=5)
     K.flat(L, [("mg_garden_beds", 34 + 12 * i, 13, 4) for i in range(5)])
 
 
 dress_module(globals(), SPEC, rock_h=3.0,
-             ground=[("flags", (_P + "pl_mossy_flag.png", 0.95, 0.8, (1.04, 1.0, 0.9)), FLOOR, 4.0, 0.5, True), ("beds", ("moonglade/ground/mg_garden_loam.png", 0.9, 0.9), BEDS, 4.0, 0.8, True), ("roots", ("worldtree/ground/wt_root_bark.png", 0.9, 0.9), ROOTS, 9.0, 0.8, True)],
+             ground=[("flags", ("caverns/ground/cv_g2_26.png", 0.97, 1.0, (0.90, 1.09, 1.08)), FLOOR, 4.0, 0.5, True), ("beds", ("moonglade/ground/mg_garden_loam.png", 0.9, 0.9), BEDS, 4.0, 0.8, True), ("roots", ("worldtree/ground/wt_root_bark.png", 0.9, 0.9), ROOTS, 9.0, 0.8, True)],
              glows=[(S.ell(58, 72, 10, 5), (255, 200, 120), 9.0, 0.22), (S.ell(58, 48, 14, 10), (255, 240, 180), 10.0, 0.14)])
 K.install(globals(), SPEC, "There's a whole square back here, with washing out. An oak's come up through the old auction house, and somebody's hung a swing on it.", 9381, TREES, CLUTTER, spacing=7.0, grove_keep=0.4)
 _generate = generate                                    # noqa: F821  (install puts it here)

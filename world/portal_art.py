@@ -35,7 +35,7 @@ _ENTRANCE = re.compile(
     r"fe_hive_mound|st_lava_tube_mouth|"
     # the dungeons and lifts whose own fronts stand on their doors: the Meridian Athenaeum and the Undercroft, the
     # Coral Throne, the Drowned Lantern, Tin Tamat, Moonglade's three, and the World Tree's lifts
-    r"sk_lighthouse|orc_general_store|mg_barrow_door|mg_dreaming_arch|mg_island|ae_academy|cs_chained_gate|dc_throne_door|ab_lantern_door|sf_tunnel_mouth|gs_rope_lift|wt_great_lift|"
+    r"sk_lighthouse|orc_general_store|cv_open_shop|mg_barrow_door|mg_dreaming_arch|mg_island|ae_academy|cs_chained_gate|dc_throne_door|ab_lantern_door|sf_tunnel_mouth|gs_rope_lift|wt_great_lift|"
     # the deep gate in Timbermaw Hold's basin: the Rotroot Deeps
     r"tm_deep_gate)"
 )

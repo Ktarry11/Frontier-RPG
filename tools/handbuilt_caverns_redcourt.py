@@ -29,8 +29,8 @@ START = (106, 188)
 _D, _S, _A = "dire_maul/ground/", "sky/ground/", "azshara/ground/az_"
 WINE = (1.16, 0.82, 0.84)
 SHEET = K.sheet(
-    forest_floor=(_D + "dm_marble_w.png", 0.27, 0.7, WINE), forest_grass=(_D + "dm_marble_w.png", 0.30, 0.7, WINE), fern_floor=(_D + "dm_marble_w.png", 0.25, 0.7, WINE), root_earth=(_D + "dm_marble_w.png", 0.24, 0.7, WINE), needle_mulch=(_D + "dm_marble_w.png", 0.27, 0.7, WINE),
-    bluebell=(_A + "crimson_brush.png", 0.8, 0.9, (1.1, 0.7, 0.75)), road_centre=(_S + "ab_parade_flags.png", 0.56, 0.3, (1.12, 0.92, 0.90)), road_edge=(_S + "ab_parade_flags.png", 0.40, 0.3, (1.14, 0.88, 0.88)), plaza_stone=(_S + "ab_parade_flags.png", 0.56, 0.3, (1.12, 0.92, 0.90)),
+    forest_floor=("caverns/ground/cv_g2_32.png", 1.70, 1.0, (1.13, 0.95, 0.90)), forest_grass=("caverns/ground/cv_g2_32.png", 1.70, 1.0, (1.13, 0.95, 0.90)), fern_floor=("caverns/ground/cv_g2_32.png", 1.65, 1.0, (1.13, 0.95, 0.90)), root_earth=(_D + "dm_marble_w.png", 0.24, 0.7, WINE), needle_mulch=("caverns/ground/cv_g2_32.png", 1.70, 1.0, (1.13, 0.95, 0.90)),
+    bluebell=(_A + "crimson_brush.png", 0.8, 0.9, (1.1, 0.7, 0.75)), road_centre=("caverns/ground/cv_g2_31.png", 1.60, 1.0, (0.81, 1.27, 1.20)), road_edge=(_S + "ab_parade_flags.png", 0.40, 0.3, (1.14, 0.88, 0.88)), plaza_stone=("caverns/ground/cv_g2_31.png", 1.60, 1.0, (0.81, 1.27, 1.20)),
     rocky_ground=(_A + "crimson_brush.png", 1.0, 1.0, (1.1, 0.5, 0.56)), cliff_a=(_D + "dm_hedge.png", 0.62, 0.3, (1.5, 0.5, 0.56)), cliff_b=(_D + "dm_hedge.png", 0.56, 0.3, (1.5, 0.5, 0.56)),
     lake_shallow=("gallery_zero/ground/gz_black_water.png", 1.5, 0.3, (1.9, 0.30, 0.36)), lake_deep=("gallery_zero/ground/gz_black_water.png", 1.2, 0.3, (1.9, 0.26, 0.32)), stream_bed=(_D + "dm_marble_w.png", 0.3, 0.6, WINE),
     beach=(_S + "ab_gold_black_marble.png", 0.8, 0.8, (1.05, 0.95, 0.9)), wet_sand=(_S + "ab_gold_black_marble.png", 0.8, 0.8, (1.05, 0.95, 0.9)), satyr_earth=(_D + "dm_marble_w.png", 0.24, 0.6, WINE))
@@ -90,22 +90,25 @@ CLUTTER = []
 
 
 def dress(L):
-    K.put(L, [("cv_red_throne", 106, 68, 7), ("na_candle_ring", 106, 80, 4)], nudge=2, road_ok=True)
+    K.put(L, [("cv_court_throne", 106, 68, 8), ("na_candle_ring", 106, 80, 4)], nudge=2, road_ok=True)
     # ---- people who were asked to kneel, and did, down both sides of the street that comes up from the south
     K.put(L, [("cv_red_kneeler", x, y, 6) for x, y in ((84, 140), (100, 158), (116, 164), (84, 158), (118, 126), (86, 122))] + [("ek_angel_statue", x, y, 7) for x, y in ((92, 60), (120, 60), (126, 104), (84, 106))], nudge=5)
-    K.put(L, [("ud_statue_armless", 40, 96, 6), ("cv_red_statue", 44, 74, 6), ("ud_statue_armless", 56, 78, 6), ("cv_red_statue", 176, 84, 6), ("ud_statue_armless", 172, 112, 6), ("pl_knight_statue", 160, 128, 6)], nudge=5)
+    K.put(L, [("ud_statue_armless", 40, 96, 6), ("cv_court_bust", 44, 74, 5), ("ud_statue_armless", 56, 78, 6), ("cv_court_bust", 176, 84, 5), ("ud_statue_armless", 172, 112, 6), ("pl_knight_statue", 160, 128, 6)], nudge=5)
     # ---- roses, and candles that somebody keeps lit
     K.put(L, [("dh_crimson_shrub", *[round(v) for v in _pt(a, r)], 4) for a, r in ((-134, 80), (-128, 86), (-60, 66), (-54, 62), (34, 70), (40, 66), (92, 68), (150, 70), (156, 66), (176, 66), (-6, 66), (128, 92), (-100, 66), (-20, 104), (62, 104), (166, 96))], nudge=5)
-    K.put(L, [("dm_candelabrum", x, y, 4) for x, y in ((96, 78), (116, 78), (98, 102), (116, 104), (30, 104), (30, 116), (180, 90), (180, 108), (100, 180), (114, 178), (60, 46), (158, 54))], nudge=4)
+    K.put(L, [("dm_candelabrum", x, y, 4) for x, y in ((96, 78), (116, 78), (98, 102), (116, 104), (30, 104), (30, 116), (100, 180), (114, 178))], nudge=4)
     # ---- the pavilions, the lit house and the washing
-    K.put(L, [("be_pavilion", 40, 58, 10), ("be_pavilion", 52, 120, 9), ("be_pavilion", 166, 62, 10), ("be_pavilion", 140, 144, 9), ("cv_red_manor", 170, 26, 14), ("cv_red_manor", 28, 160, 13), ("cv_red_fountain", 150, 118, 6), ("pw_drying_net", 44, 150, 5), ("pw_drying_net", 58, 154, 5),
-              ("cv_red_throne", 190, 44, 5), ("cv_red_throne", 150, 22, 5), ("cv_red_door", 106, 26, 9), ("cv_red_mirror", 96, 24, 6), ("cv_red_mirror", 118, 24, 6)], nudge=6)
+    K.put(L, [("cv_court_dome", 40, 58, 13), ("cv_court_table", 52, 120, 7), ("cv_court_dome", 166, 62, 13), ("cv_court_carriage", 140, 144, 7), ("cv_court_palace", 170, 26, 18), ("cv_court_townhouse", 26, 160, 14), ("cv_court_townhouse", 38, 164, 13), ("cv_court_fountain", 150, 118, 8), ("pw_drying_net", 44, 150, 5), ("pw_drying_net", 58, 154, 5),
+              ("cv_court_cage", 190, 44, 6), ("cv_court_table", 150, 24, 6), ("cv_court_gates", 106, 26, 9), ("cv_court_window", 95, 24, 8), ("cv_court_window", 118, 24, 8)], nudge=6)
     K.put(L, [("cv_red_sapling", x, y, 7) for x, y in ((22, 40), (34, 30), (46, 22), (58, 14), (30, 50), (48, 40), (40, 12), (18, 22))], nudge=5)
+    # ---- what she's collected, set out down the Long Gallery and through the guests' gardens as if somebody might use it
+    K.put(L, [("cv_court_harp", 60, 46, 5), ("cv_court_mirror", 158, 54, 6), ("cv_court_desk", 180, 92, 4), ("cv_court_screen", 182, 108, 5), ("cv_court_decanter", 30, 98, 6), ("cv_court_vials", 30, 118, 4),
+              ("cv_court_obelisk", 92, 176, 8), ("cv_court_obelisk", 122, 176, 8), ("cv_court_banner", 90, 24, 6), ("cv_court_banner", 124, 24, 6), ("cv_court_roses", 28, 36, 5), ("cv_court_roses", 52, 30, 5), ("cv_court_roses", 160, 78, 5), ("cv_court_roses", 48, 104, 5)], nudge=6)
 
 
 dress_module(globals(), SPEC, rock_h=4.0,
-             ground=[("roses", (_A + "crimson_brush.png", 0.9, 1.0, (1.15, 0.6, 0.66)), ROSES, 4.0, 2.4), ("gilt", (_S + "ab_gold_black_marble.png", 1.0, 0.9, (1.05, 0.95, 0.9)), GILT, 16.0, 0.2, True), ("dais", (_S + "ab_gold_black_marble.png", 0.8, 0.9, (1.05, 0.9, 0.88)), DAIS, 16.0, 0.2, True),
-                     ("carpet", ("plaguelands/ground/pl_cathedral_runner.png", 0.9, 1.1, (1.2, 0.7, 0.7)), CARPET, 20.0, 0.15, True), ("kerb", (_S + "ab_gold_black_marble.png", 0.72, 0.7, (1.0, 0.92, 0.88)), RILLS.grow(0.7) - BRIDGE, 14.0, 0.15, True),
+             ground=[("roses", (_A + "crimson_brush.png", 0.9, 1.0, (1.15, 0.6, 0.66)), ROSES, 4.0, 2.4), ("gilt", (_S + "ab_gold_black_marble.png", 1.0, 0.9, (1.05, 0.95, 0.9)), GILT, 16.0, 0.2, True), ("dais", ("caverns/ground/cv_g2_34.png", 1.23, 1.0, (0.91, 1.12, 1.04)), DAIS, 16.0, 0.2, True),
+                     ("carpet", ("caverns/ground/cv_g2_33.png", 1.70, 1.0, (0.92, 1.54, 1.05)), CARPET, 20.0, 0.15, True), ("kerb", (_S + "ab_gold_black_marble.png", 0.72, 0.7, (1.0, 0.92, 0.88)), RILLS.grow(0.7) - BRIDGE, 14.0, 0.15, True),
                      ("inlay", (_S + "ab_gold_black_marble.png", 1.7, 0.9, (1.1, 0.92, 0.7)), INLAY - ROADSH, 12.0, 0.15, True), ("rill", ("gallery_zero/ground/gz_black_water.png", 1.7, 0.3, (2.0, 0.28, 0.34)), RILLS - BRIDGE, 24.0, 0.15, True)],
              floor=[("bloom", (_A + "crimson_brush.png", 0.82, 1.0, (1.12, 0.46, 0.54)), BLOOM)],
              glows=[(HEART, (255, 50, 70), 10.0, 0.30), (RILLS, (255, 40, 60), 2.0, 0.22), (PETALS, (255, 90, 110), 1.0, 0.06)])

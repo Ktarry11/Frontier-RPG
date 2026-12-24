@@ -337,7 +337,7 @@ def _dress(L):
     pair("orc_brazier", 102, 158, 7, 5)
     pair("war_banner", 104, 144, 8, 7)
     pair("orc_brazier", 105, 131, 8, 5)
-    b("orc_healer_house", 86, 183, 7, nudge=3)             # alchemist
+    b("orc_healer_house", 82, 181, 7, nudge=3)             # alchemist
     p("vot_crate_stack", 91, 158, 3)
     b("orc_tannery_hall", 78, 160, 8, nudge=3)             # leatherworker
     p("vot_hide_rack", 86, 158, 3)
@@ -348,7 +348,7 @@ def _dress(L):
     b("orc_storehouse", 121, 161, 6, nudge=3)              # supplies
     p("rf_supply_crates", 116, 164, 4)
     p("vot_broken_cart", 114, 178, 4)
-    b("orc_guard_post", 113, 185, 6, nudge=3)
+    b("orc_guard_post", 118, 182, 6, nudge=3)
     
 
     # ================================================================ THE NORTH GATE (the Azshara road)
@@ -474,7 +474,7 @@ def _dress(L):
     # ================================================================ THE MARKET, in the print of the hammer's head
     b("orc_bank", 78, 92, 9, nudge=2)
     b("orc_auction_hall", 124, 90, 9, nudge=2)
-    for (n, x, y, h) in [("bazaar_stall_row", 82, 78, 6), ("orc_market_stalls", 106, 74, 6), ("generic_tent_a", 117, 74, 6), ("trading_post", 131, 87, 5),
+    for (n, x, y, h) in [("bazaar_stall_row", 82, 78, 6), ("orc_market_stalls", 106, 74, 6), ("generic_tent_a", 117, 74, 6), ("trading_post", 135, 84, 5),
                          ("mixed_trading_post", 82, 102, 6), ("generic_tent_b", 76, 107, 6), ("orc_covered_market", 89, 108, 6), ("trading_post", 118, 98, 6),
                          ("generic_tent_a", 132, 105, 5), ("bazaar_stall_row", 95, 117, 6), ("orc_market_stalls", 113, 85, 5), ("mixed_trading_post", 119, 112, 6),
                          ("generic_tent_b", 89, 87, 5), ("orc_trading_post", 126, 107, 5)]:

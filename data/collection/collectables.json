@@ -2507,7 +2507,6 @@
         "sprite": "assets/creatures/ae_crystal_golem.png",
         "worn_by": [
           "Assembly Construct",
-          "Fevered Clay",
           "Orbit Warden",
           "The Anchor Heart",
           "The Black Lattice",
@@ -2901,7 +2900,6 @@
         "form_name": "Causeway Sentinel",
         "sprite": "assets/creatures/ae_sentinel.png",
         "worn_by": [
-          "Aelthas House Guard",
           "Causeway Sentinel",
           "Estate Sentinel",
           "Eye Sentinel",
@@ -3354,7 +3352,6 @@
           "Bone-Bound Guard",
           "Court Sentinel",
           "Fallen Watcher",
-          "Ivy Guard",
           "Moonguard Sentinel",
           "Shadowsong Sentinel",
           "Stall-Keeper's Shade",
@@ -3906,7 +3903,6 @@
           "Autumn Timber Wolf",
           "Glacial River Wolf",
           "Hoarfrost Wolf",
-          "Moss-Back Wolf",
           "Smoke-Grey Wolf",
           "Winterspring Snow Wolf"
         ]
@@ -5547,7 +5543,6 @@
         "worn_by": [
           "Bargebreaker Crab",
           "Blind Water Crab",
-          "Boat Hermit",
           "Old Greyshell",
           "Scald-Shell Crab",
           "Shadowprey Shore Crab",
@@ -5697,7 +5692,6 @@
           "Lakeshore Crocolisk",
           "Lower Wilds Crocolisk",
           "Murky Crocolisk",
-          "Old Ironjaw",
           "Old Snag-Jaw",
           "Snapjaw Crocolisk",
           "Watering Hole Crocolisk"
@@ -7419,8 +7413,7 @@
         "form_name": "Glow-Toad",
         "sprite": "assets/creatures/cs_glow_toad.png",
         "worn_by": [
-          "Glow-Toad",
-          "Thrumble"
+          "Glow-Toad"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -7697,8 +7690,7 @@
           "Block-Hauler",
           "Crate-Hauler Construct",
           "Hauling Golem",
-          "Runaway Log-Hauler",
-          "Rust Walker"
+          "Runaway Log-Hauler"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -8116,7 +8108,6 @@
         "form_name": "Mosshorn Elk",
         "sprite": "assets/creatures/cs_mosshorn_elk.png",
         "worn_by": [
-          "Mossback Wander",
           "Mosshorn Elk"
         ]
       },
@@ -8655,7 +8646,6 @@
         "form_name": "The Underside Mother",
         "sprite": "assets/creatures/cs_rare_underside_mother.png",
         "worn_by": [
-          "The Mother of Everything Small",
           "The Underside Mother"
         ]
       },
@@ -9115,7 +9105,6 @@
         "worn_by": [
           "Amber-Caught Wraith",
           "Felling Sap-Wraith",
-          "Fevered Thrumble",
           "Sap Wraith"
         ]
       },
@@ -9135,7 +9124,6 @@
         "form_name": "Sawblade Construct",
         "sprite": "assets/creatures/cs_sawblade_construct.png",
         "worn_by": [
-          "Chisel-Hand",
           "Pit Cutter Construct",
           "Sawblade Construct",
           "Sawblade Cutter",
@@ -9238,7 +9226,6 @@
         "form_name": "Seam Bat",
         "sprite": "assets/creatures/cs_shardlight_bat.png",
         "worn_by": [
-          "Collared Mosquito",
           "Loose Pair of Wings",
           "Seam Bat"
         ]
@@ -9534,7 +9521,6 @@
         "sprite": "assets/creatures/cs_stormcrest_gull.png",
         "worn_by": [
           "Breakwater Gull",
-          "Clockwing Gull",
           "Salt-Blown Gull",
           "Stormcrest Gull",
           "Timberyard Gull"
@@ -9957,7 +9943,6 @@
         "form_name": "Gust Sprite",
         "sprite": "assets/creatures/cs_wind_sprite.png",
         "worn_by": [
-          "Gust Left Over",
           "Gust Sprite"
         ]
       },
@@ -10286,6 +10271,995 @@
       },
       "icon_id": "col_charm_humanoid",
       "art": "col_form_cultist_robed_6",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_alderman",
+      "name": "Charm of the Wine-Fed Alderman",
+      "kind": "form",
+      "price": 3260000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Wine-Fed Alderman.",
+      "effect": {
+        "form_id": "form_cv_alderman",
+        "form_name": "Wine-Fed Alderman",
+        "sprite": "assets/creatures/cv_alderman.png",
+        "worn_by": [
+          "Wine-Fed Alderman"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_alderman",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_beaked_grazer",
+      "name": "Charm of the Thrumble",
+      "kind": "form",
+      "price": 2840000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Thrumble.",
+      "effect": {
+        "form_id": "form_cv_beaked_grazer",
+        "form_name": "Thrumble",
+        "sprite": "assets/creatures/cv_beaked_grazer.png",
+        "worn_by": [
+          "Thrumble"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_beaked_grazer",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_boat_hermit",
+      "name": "Charm of the Boat Hermit",
+      "kind": "form",
+      "price": 2520000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Boat Hermit.",
+      "effect": {
+        "form_id": "form_cv_boat_hermit",
+        "form_name": "Boat Hermit",
+        "sprite": "assets/creatures/cv_boat_hermit.png",
+        "worn_by": [
+          "Boat Hermit"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_boat_hermit",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_boss_champion",
+      "name": "Charm of Morrigan's Champion",
+      "kind": "form",
+      "price": 6220000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Morrigan's Champion, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_boss_champion",
+        "form_name": "Morrigan's Champion",
+        "sprite": "assets/creatures/cv_boss_champion.png",
+        "worn_by": [
+          "Morrigan's Champion"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_boss_champion",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_boss_farseer",
+      "name": "Charm of The Farseer Who Noticed",
+      "kind": "form",
+      "price": 3460000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Farseer Who Noticed, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_boss_farseer",
+        "form_name": "The Farseer Who Noticed",
+        "sprite": "assets/creatures/cv_boss_farseer.png",
+        "worn_by": [
+          "The Farseer Who Noticed"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_cv_boss_farseer",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_boss_first_animal",
+      "name": "Charm of The First Animal",
+      "kind": "form",
+      "price": 5290000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The First Animal, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_boss_first_animal",
+        "form_name": "The First Animal",
+        "sprite": "assets/creatures/cv_boss_first_animal.png",
+        "worn_by": [
+          "The First Animal"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_boss_first_animal",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_boss_governor",
+      "name": "Charm of The Governor of Kalimdor",
+      "kind": "form",
+      "price": 3350000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Governor of Kalimdor, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_boss_governor",
+        "form_name": "The Governor of Kalimdor",
+        "sprite": "assets/creatures/cv_boss_governor.png",
+        "worn_by": [
+          "The Governor of Kalimdor"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_boss_governor",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_boss_lanterns",
+      "name": "Charm of Lord Aelthas of the Lanterns",
+      "kind": "form",
+      "price": 5010000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Lord Aelthas of the Lanterns, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_boss_lanterns",
+        "form_name": "Lord Aelthas of the Lanterns",
+        "sprite": "assets/creatures/cv_boss_lanterns.png",
+        "worn_by": [
+          "Lord Aelthas of the Lanterns"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_boss_lanterns",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_boss_last_wave",
+      "name": "Charm of The Last Wave",
+      "kind": "form",
+      "price": 6610000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Last Wave, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_boss_last_wave",
+        "form_name": "The Last Wave",
+        "sprite": "assets/creatures/cv_boss_last_wave.png",
+        "worn_by": [
+          "The Last Wave"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_cv_boss_last_wave",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_boss_stuck_hour",
+      "name": "Charm of The Keeper of the Stuck Hour",
+      "kind": "form",
+      "price": 6150000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Keeper of the Stuck Hour, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_boss_stuck_hour",
+        "form_name": "The Keeper of the Stuck Hour",
+        "sprite": "assets/creatures/cv_boss_stuck_hour.png",
+        "worn_by": [
+          "The Keeper of the Stuck Hour"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_boss_stuck_hour",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_boss_warchief",
+      "name": "Charm of The Last Warchief",
+      "kind": "form",
+      "price": 3450000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Last Warchief, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_boss_warchief",
+        "form_name": "The Last Warchief",
+        "sprite": "assets/creatures/cv_boss_warchief.png",
+        "worn_by": [
+          "The Last Warchief"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_boss_warchief",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_broom_imp",
+      "name": "Charm of the Broom Imp",
+      "kind": "form",
+      "price": 3190000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Broom Imp.",
+      "effect": {
+        "form_id": "form_cv_broom_imp",
+        "form_name": "Broom Imp",
+        "sprite": "assets/creatures/cv_broom_imp.png",
+        "worn_by": [
+          "Broom Imp"
+        ]
+      },
+      "icon_id": "col_charm_demon",
+      "art": "col_form_cv_broom_imp",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_cadet",
+      "name": "Charm of the Final-Year Cadet",
+      "kind": "form",
+      "price": 2680000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Final-Year Cadet.",
+      "effect": {
+        "form_id": "form_cv_cadet",
+        "form_name": "Final-Year Cadet",
+        "sprite": "assets/creatures/cv_cadet.png",
+        "worn_by": [
+          "Cadet of the Ninth",
+          "Final-Year Cadet"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_cadet",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_chained_fire",
+      "name": "Charm of the Chained Flame",
+      "kind": "form",
+      "price": 2880000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Chained Flame.",
+      "effect": {
+        "form_id": "form_cv_chained_fire",
+        "form_name": "Chained Flame",
+        "sprite": "assets/creatures/cv_chained_fire.png",
+        "worn_by": [
+          "Chained Flame"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_cv_chained_fire",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_clay_beast",
+      "name": "Charm of the Fevered Clay",
+      "kind": "form",
+      "price": 2810000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fevered Clay.",
+      "effect": {
+        "form_id": "form_cv_clay_beast",
+        "form_name": "Fevered Clay",
+        "sprite": "assets/creatures/cv_clay_beast.png",
+        "worn_by": [
+          "Fevered Clay"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_clay_beast",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_clock_gull",
+      "name": "Charm of the Clockwing Gull",
+      "kind": "form",
+      "price": 3480000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Clockwing Gull.",
+      "effect": {
+        "form_id": "form_cv_clock_gull",
+        "form_name": "Clockwing Gull",
+        "sprite": "assets/creatures/cv_clock_gull.png",
+        "worn_by": [
+          "Clockwing Gull"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_clock_gull",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_constable",
+      "name": "Charm of the Street Constable, Second Class",
+      "kind": "form",
+      "price": 2640000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Street Constable, Second Class.",
+      "effect": {
+        "form_id": "form_cv_constable",
+        "form_name": "Street Constable, Second Class",
+        "sprite": "assets/creatures/cv_constable.png",
+        "worn_by": [
+          "Street Constable, Second Class"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_constable",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_court_lady",
+      "name": "Charm of the Lady-in-Waiting",
+      "kind": "form",
+      "price": 2960000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Lady-in-Waiting.",
+      "effect": {
+        "form_id": "form_cv_court_lady",
+        "form_name": "Lady-in-Waiting",
+        "sprite": "assets/creatures/cv_court_lady.png",
+        "worn_by": [
+          "Lady-in-Waiting"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_court_lady",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_courtier",
+      "name": "Charm of the Oxblood Courtier",
+      "kind": "form",
+      "price": 2670000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Oxblood Courtier.",
+      "effect": {
+        "form_id": "form_cv_courtier",
+        "form_name": "Oxblood Courtier",
+        "sprite": "assets/creatures/cv_courtier.png",
+        "worn_by": [
+          "Oxblood Courtier"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_courtier",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_demon_clerk",
+      "name": "Charm of Employee of the Age",
+      "kind": "form",
+      "price": 3180000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Employee of the Age, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_demon_clerk",
+        "form_name": "Employee of the Age",
+        "sprite": "assets/creatures/cv_demon_clerk.png",
+        "worn_by": [
+          "Employee of the Age"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_demon_clerk",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_drowned_keeper",
+      "name": "Charm of the Drowned Lamplighter",
+      "kind": "form",
+      "price": 3170000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Drowned Lamplighter.",
+      "effect": {
+        "form_id": "form_cv_drowned_keeper",
+        "form_name": "Drowned Lamplighter",
+        "sprite": "assets/creatures/cv_drowned_keeper.png",
+        "worn_by": [
+          "Drowned Lamplighter"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_cv_drowned_keeper",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_fern_kodo",
+      "name": "Charm of Old Ironjaw",
+      "kind": "form",
+      "price": 4320000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Ironjaw, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_fern_kodo",
+        "form_name": "Old Ironjaw",
+        "sprite": "assets/creatures/cv_fern_kodo.png",
+        "worn_by": [
+          "Old Ironjaw"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_fern_kodo",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_festival_cook",
+      "name": "Charm of The Cook Who Tasted Everything",
+      "kind": "form",
+      "price": 6260000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Cook Who Tasted Everything, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_festival_cook",
+        "form_name": "The Cook Who Tasted Everything",
+        "sprite": "assets/creatures/cv_festival_cook.png",
+        "worn_by": [
+          "The Cook Who Tasted Everything"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_festival_cook",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_fever_bird",
+      "name": "Charm of Bother",
+      "kind": "form",
+      "price": 5090000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Bother, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_fever_bird",
+        "form_name": "Bother",
+        "sprite": "assets/creatures/cv_fever_bird.png",
+        "worn_by": [
+          "Bother"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_fever_bird",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_fever_grazer",
+      "name": "Charm of the Fevered Thrumble",
+      "kind": "form",
+      "price": 2840000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fevered Thrumble.",
+      "effect": {
+        "form_id": "form_cv_fever_grazer",
+        "form_name": "Fevered Thrumble",
+        "sprite": "assets/creatures/cv_fever_grazer.png",
+        "worn_by": [
+          "Fevered Thrumble"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_fever_grazer",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_fever_noble",
+      "name": "Charm of the Fever-Bright Guest",
+      "kind": "form",
+      "price": 3360000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fever-Bright Guest.",
+      "effect": {
+        "form_id": "form_cv_fever_noble",
+        "form_name": "Fever-Bright Guest",
+        "sprite": "assets/creatures/cv_fever_noble.png",
+        "worn_by": [
+          "Fever-Bright Guest"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_fever_noble",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_fever_pack",
+      "name": "Charm of the Fever-Struck Prowler",
+      "kind": "form",
+      "price": 2330000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fever-Struck Prowler.",
+      "effect": {
+        "form_id": "form_cv_fever_pack",
+        "form_name": "Fever-Struck Prowler",
+        "sprite": "assets/creatures/cv_fever_pack.png",
+        "worn_by": [
+          "Fever-Struck Prowler"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_cv_fever_pack",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_foam_crab",
+      "name": "Charm of the Foam-Shell Crab",
+      "kind": "form",
+      "price": 2890000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Foam-Shell Crab.",
+      "effect": {
+        "form_id": "form_cv_foam_crab",
+        "form_name": "Foam-Shell Crab",
+        "sprite": "assets/creatures/cv_foam_crab.png",
+        "worn_by": [
+          "Foam-Shell Crab"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_cv_foam_crab",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_fox_reveller",
+      "name": "Charm of the Masked Guest",
+      "kind": "form",
+      "price": 3140000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Masked Guest.",
+      "effect": {
+        "form_id": "form_cv_fox_reveller",
+        "form_name": "Masked Guest",
+        "sprite": "assets/creatures/cv_fox_reveller.png",
+        "worn_by": [
+          "Masked Guest"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_fox_reveller",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_glass_man",
+      "name": "Charm of the Sea-Glass Swimmer",
+      "kind": "form",
+      "price": 3020000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Sea-Glass Swimmer.",
+      "effect": {
+        "form_id": "form_cv_glass_man",
+        "form_name": "Sea-Glass Swimmer",
+        "sprite": "assets/creatures/cv_glass_man.png",
+        "worn_by": [
+          "Sea-Glass Swimmer"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_cv_glass_man",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_ivy_guard",
+      "name": "Charm of the Ivy Guard",
+      "kind": "form",
+      "price": 3290000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Ivy Guard.",
+      "effect": {
+        "form_id": "form_cv_ivy_guard",
+        "form_name": "Ivy Guard",
+        "sprite": "assets/creatures/cv_ivy_guard.png",
+        "worn_by": [
+          "Ivy Guard"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_cv_ivy_guard",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_lacquer_guard",
+      "name": "Charm of the Lacquered Guard",
+      "kind": "form",
+      "price": 2320000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Lacquered Guard.",
+      "effect": {
+        "form_id": "form_cv_lacquer_guard",
+        "form_name": "Lacquered Guard",
+        "sprite": "assets/creatures/cv_lacquer_guard.png",
+        "worn_by": [
+          "Lacquered Guard"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_cv_lacquer_guard",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_lamplighter",
+      "name": "Charm of the Hall Monitor",
+      "kind": "form",
+      "price": 2810000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Hall Monitor.",
+      "effect": {
+        "form_id": "form_cv_lamplighter",
+        "form_name": "Hall Monitor",
+        "sprite": "assets/creatures/cv_lamplighter.png",
+        "worn_by": [
+          "Hall Monitor"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_lamplighter",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_last_wind",
+      "name": "Charm of the Gust Left Over",
+      "kind": "form",
+      "price": 2860000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Gust Left Over.",
+      "effect": {
+        "form_id": "form_cv_last_wind",
+        "form_name": "Gust Left Over",
+        "sprite": "assets/creatures/cv_last_wind.png",
+        "worn_by": [
+          "Gust Left Over"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_last_wind",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_leaf_stag",
+      "name": "Charm of the Mossback Wander",
+      "kind": "form",
+      "price": 2550000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Mossback Wander.",
+      "effect": {
+        "form_id": "form_cv_leaf_stag",
+        "form_name": "Mossback Wander",
+        "sprite": "assets/creatures/cv_leaf_stag.png",
+        "worn_by": [
+          "Mossback Wander"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_cv_leaf_stag",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_makers_helper",
+      "name": "Charm of the Chisel-Hand",
+      "kind": "form",
+      "price": 3270000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Chisel-Hand.",
+      "effect": {
+        "form_id": "form_cv_makers_helper",
+        "form_name": "Chisel-Hand",
+        "sprite": "assets/creatures/cv_makers_helper.png",
+        "worn_by": [
+          "Chisel-Hand"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_makers_helper",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_mosquito",
+      "name": "Charm of the Collared Mosquito",
+      "kind": "form",
+      "price": 2380000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Collared Mosquito.",
+      "effect": {
+        "form_id": "form_cv_mosquito",
+        "form_name": "Collared Mosquito",
+        "sprite": "assets/creatures/cv_mosquito.png",
+        "worn_by": [
+          "Collared Mosquito"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_mosquito",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_moss_wolf",
+      "name": "Charm of the Moss-Back Wolf",
+      "kind": "form",
+      "price": 3420000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Moss-Back Wolf.",
+      "effect": {
+        "form_id": "form_cv_moss_wolf",
+        "form_name": "Moss-Back Wolf",
+        "sprite": "assets/creatures/cv_moss_wolf.png",
+        "worn_by": [
+          "Moss-Back Wolf"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_cv_moss_wolf",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_moth_bear",
+      "name": "Charm of The Mother of Everything Small",
+      "kind": "form",
+      "price": 4470000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Mother of Everything Small, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_moth_bear",
+        "form_name": "The Mother of Everything Small",
+        "sprite": "assets/creatures/cv_moth_bear.png",
+        "worn_by": [
+          "The Mother of Everything Small"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_cv_moth_bear",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_old_felhound",
+      "name": "Charm of the Old Kennel Hound",
+      "kind": "form",
+      "price": 3450000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Old Kennel Hound.",
+      "effect": {
+        "form_id": "form_cv_old_felhound",
+        "form_name": "Old Kennel Hound",
+        "sprite": "assets/creatures/cv_old_felhound.png",
+        "worn_by": [
+          "Old Kennel Hound"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_old_felhound",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_owl_doctor",
+      "name": "Charm of Doctor Maerel, Quite Well, Thank You",
+      "kind": "form",
+      "price": 5300000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Doctor Maerel, Quite Well, Thank You, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_owl_doctor",
+        "form_name": "Doctor Maerel, Quite Well, Thank You",
+        "sprite": "assets/creatures/cv_owl_doctor.png",
+        "worn_by": [
+          "Doctor Maerel, Quite Well, Thank You"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_owl_doctor",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_palace_guard",
+      "name": "Charm of the Aelthas House Guard",
+      "kind": "form",
+      "price": 2660000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Aelthas House Guard.",
+      "effect": {
+        "form_id": "form_cv_palace_guard",
+        "form_name": "Aelthas House Guard",
+        "sprite": "assets/creatures/cv_palace_guard.png",
+        "worn_by": [
+          "Aelthas House Guard"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_cv_palace_guard",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_paving_infernal",
+      "name": "Charm of the Paving Infernal",
+      "kind": "form",
+      "price": 2890000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Paving Infernal.",
+      "effect": {
+        "form_id": "form_cv_paving_infernal",
+        "form_name": "Paving Infernal",
+        "sprite": "assets/creatures/cv_paving_infernal.png",
+        "worn_by": [
+          "Paving Infernal"
+        ]
+      },
+      "icon_id": "col_charm_demon",
+      "art": "col_form_cv_paving_infernal",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_red_hound",
+      "name": "Charm of the Red Glass Hound",
+      "kind": "form",
+      "price": 2500000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Red Glass Hound.",
+      "effect": {
+        "form_id": "form_cv_red_hound",
+        "form_name": "Red Glass Hound",
+        "sprite": "assets/creatures/cv_red_hound.png",
+        "worn_by": [
+          "Red Glass Hound"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_red_hound",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_roller",
+      "name": "Charm of One Toe Too Many",
+      "kind": "form",
+      "price": 5220000,
+      "rarity": "epic",
+      "blurb": "Walk the map as One Toe Too Many, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_roller",
+        "form_name": "One Toe Too Many",
+        "sprite": "assets/creatures/cv_roller.png",
+        "worn_by": [
+          "One Toe Too Many"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_roller",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_running_bird",
+      "name": "Charm of the Fernstalker",
+      "kind": "form",
+      "price": 3130000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fernstalker.",
+      "effect": {
+        "form_id": "form_cv_running_bird",
+        "form_name": "Fernstalker",
+        "sprite": "assets/creatures/cv_running_bird.png",
+        "worn_by": [
+          "Fernstalker"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_cv_running_bird",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_rust_walker",
+      "name": "Charm of the Rust Walker",
+      "kind": "form",
+      "price": 2520000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Rust Walker.",
+      "effect": {
+        "form_id": "form_cv_rust_walker",
+        "form_name": "Rust Walker",
+        "sprite": "assets/creatures/cv_rust_walker.png",
+        "worn_by": [
+          "Rust Walker"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_rust_walker",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_schoolmistress",
+      "name": "Charm of The Headmistress",
+      "kind": "form",
+      "price": 6810000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Headmistress, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cv_schoolmistress",
+        "form_name": "The Headmistress",
+        "sprite": "assets/creatures/cv_schoolmistress.png",
+        "worn_by": [
+          "The Headmistress"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_schoolmistress",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_six_cat",
+      "name": "Charm of the Fold Cat",
+      "kind": "form",
+      "price": 3340000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fold Cat.",
+      "effect": {
+        "form_id": "form_cv_six_cat",
+        "form_name": "Fold Cat",
+        "sprite": "assets/creatures/cv_six_cat.png",
+        "worn_by": [
+          "Fold Cat"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_cv_six_cat",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_steward",
+      "name": "Charm of the Silver-Fingered Steward",
+      "kind": "form",
+      "price": 3310000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Silver-Fingered Steward.",
+      "effect": {
+        "form_id": "form_cv_steward",
+        "form_name": "Silver-Fingered Steward",
+        "sprite": "assets/creatures/cv_steward.png",
+        "worn_by": [
+          "Silver-Fingered Steward"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_steward",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_tax_collector",
+      "name": "Charm of the Toll Collector",
+      "kind": "form",
+      "price": 3110000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Toll Collector.",
+      "effect": {
+        "form_id": "form_cv_tax_collector",
+        "form_name": "Toll Collector",
+        "sprite": "assets/creatures/cv_tax_collector.png",
+        "worn_by": [
+          "Toll Collector"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cv_tax_collector",
+      "needs_art": false
+    },
+    {
+      "id": "form_cv_tunnel_goblin",
+      "name": "Charm of the Lamp Thief",
+      "kind": "form",
+      "price": 2440000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Lamp Thief.",
+      "effect": {
+        "form_id": "form_cv_tunnel_goblin",
+        "form_name": "Lamp Thief",
+        "sprite": "assets/creatures/cv_tunnel_goblin.png",
+        "worn_by": [
+          "Lamp Thief"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_cv_tunnel_goblin",
       "needs_art": false
     },
     {
@@ -12495,8 +13469,7 @@
         "sprite": "assets/creatures/dm_boss_gordok.png",
         "worn_by": [
           "King Gordok",
-          "The Foreman Who Dug Down",
-          "The Last Warchief"
+          "The Foreman Who Dug Down"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12515,8 +13488,7 @@
         "form_name": "Hydrospawn",
         "sprite": "assets/creatures/dm_boss_hydrospawn.png",
         "worn_by": [
-          "Hydrospawn",
-          "The Last Wave"
+          "Hydrospawn"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12632,7 +13604,6 @@
         "form_name": "Magister Kalendris",
         "sprite": "assets/creatures/dm_boss_kalendris.png",
         "worn_by": [
-          "Doctor Maerel, Quite Well, Thank You",
           "Magister Kalendris"
         ]
       },
@@ -12729,8 +13700,7 @@
         "form_name": "Glasskeeper Naevrin",
         "sprite": "assets/creatures/dm_boss_naevrin.png",
         "worn_by": [
-          "Glasskeeper Naevrin",
-          "The Cook Who Tasted Everything"
+          "Glasskeeper Naevrin"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12865,7 +13835,6 @@
         "form_name": "Prince Tortheldrin",
         "sprite": "assets/creatures/dm_boss_tortheldrin.png",
         "worn_by": [
-          "Lord Aelthas of the Lanterns",
           "Prince Tortheldrin"
         ]
       },
@@ -12885,7 +13854,6 @@
         "form_name": "The Unspent Hour",
         "sprite": "assets/creatures/dm_boss_unspent_hour.png",
         "worn_by": [
-          "The Keeper of the Stuck Hour",
           "The Unspent Hour"
         ]
       },
@@ -13256,7 +14224,6 @@
         "sprite": "assets/creatures/dm_noble_host.png",
         "worn_by": [
           "Fever-Bright Footman",
-          "Silver-Fingered Steward",
           "The Host at Supper",
           "Tray-Bearer"
         ]
@@ -13267,18 +14234,16 @@
     },
     {
       "id": "form_dm_noble_lady",
-      "name": "Charm of the Masked Guest",
+      "name": "Charm of The Lady at Supper",
       "kind": "form",
       "price": 2760000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Masked Guest.",
+      "blurb": "Walk the map as a The Lady at Supper.",
       "effect": {
         "form_id": "form_dm_noble_lady",
-        "form_name": "Masked Guest",
+        "form_name": "The Lady at Supper",
         "sprite": "assets/creatures/dm_noble_lady.png",
         "worn_by": [
-          "Fever-Bright Guest",
-          "Masked Guest",
           "The Lady at Supper"
         ]
       },
@@ -13318,8 +14283,7 @@
         "sprite": "assets/creatures/dm_shaman.png",
         "worn_by": [
           "Dragonmaw Flamebinder",
-          "Pens Flamebinder",
-          "The Farseer Who Noticed"
+          "Pens Flamebinder"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -13511,9 +14475,7 @@
         "sprite": "assets/creatures/doomguard_1.png",
         "worn_by": [
           "Darkwhisper Doomguard",
-          "Doomguard Sentinel",
-          "Hall Monitor",
-          "Toll Collector"
+          "Doomguard Sentinel"
         ]
       },
       "icon_id": "col_charm_demon",
@@ -14346,7 +15308,6 @@
         "form_name": "Three-Age Wolf",
         "sprite": "assets/creatures/dw_three_age_wolf.png",
         "worn_by": [
-          "Red Glass Hound",
           "Three-Age Wolf"
         ]
       },
@@ -14708,7 +15669,6 @@
         "sprite": "assets/creatures/elemental_fire_2.png",
         "worn_by": [
           "Burning Grass Elemental",
-          "Chained Flame",
           "Cinderfang",
           "Cinderjaw Skitterling",
           "Detention Flame",
@@ -14801,7 +15761,6 @@
           "Meltwater Elemental",
           "Meltwater Spirit",
           "Rime Elemental",
-          "Sea-Glass Swimmer",
           "Spraywater Elemental",
           "Steam Wisp",
           "The Clockwork",
@@ -16490,7 +17449,6 @@
           "Felstalker",
           "Hollow Felhound",
           "Kennel Retriever",
-          "Old Kennel Hound",
           "Pack-Alpha Cinderhound",
           "Pit Lord Emissary",
           "Scorch Hound",
@@ -16813,7 +17771,6 @@
         "form_name": "Grimbark the Chained",
         "sprite": "assets/creatures/fw_boss_corrupted_ancient.png",
         "worn_by": [
-          "Employee of the Age",
           "Grimbark the Chained"
         ]
       },
@@ -16852,8 +17809,7 @@
         "form_name": "Doomlord Kazrak",
         "sprite": "assets/creatures/fw_boss_doom_lord.png",
         "worn_by": [
-          "Doomlord Kazrak",
-          "The Governor of Kalimdor"
+          "Doomlord Kazrak"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -16862,19 +17818,18 @@
     },
     {
       "id": "form_fw_boss_hold_warden",
-      "name": "Charm of the Wine-Fed Alderman",
+      "name": "Charm of Hold-Warden Gorvash",
       "kind": "form",
-      "price": 2960000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Wine-Fed Alderman.",
+      "price": 5320000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Hold-Warden Gorvash, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_fw_boss_hold_warden",
-        "form_name": "Wine-Fed Alderman",
+        "form_name": "Hold-Warden Gorvash",
         "sprite": "assets/creatures/fw_boss_hold_warden.png",
         "worn_by": [
           "Hold-Warden Gorvash",
-          "Sergeant Ruk, Who Takes the Register",
-          "Wine-Fed Alderman"
+          "Sergeant Ruk, Who Takes the Register"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -17232,8 +18187,7 @@
           "Felguard Sentry",
           "Jaedenar Felguard",
           "Ma'kesh the Unbound",
-          "Seal-Breaker Felguard",
-          "Street Constable, Second Class"
+          "Seal-Breaker Felguard"
         ]
       },
       "icon_id": "col_charm_demon",
@@ -17319,7 +18273,6 @@
           "Felbrand Infernal",
           "Gorge Infernal",
           "Jaedenar Infernal",
-          "Paving Infernal",
           "Pyrrhax the Fallen Star"
         ]
       },
@@ -17466,9 +18419,7 @@
         "form_name": "Coven Trickster",
         "sprite": "assets/creatures/fw_satyr_trickster.png",
         "worn_by": [
-          "Cadet of the Ninth",
           "Coven Trickster",
-          "Final-Year Cadet",
           "Haldarr Trickster",
           "Jadefire Trickster"
         ]
@@ -17767,7 +18718,6 @@
         "sprite": "assets/creatures/goblin_sapper_1.png",
         "worn_by": [
           "Bickersnatch Bailiff",
-          "Lamp Thief",
           "Venture Co. Miner",
           "Venture Co. Oil Driller",
           "Venture Co. Tinkerer"
@@ -19750,7 +20700,6 @@
         "form_name": "Dreadmist Imp",
         "sprite": "assets/creatures/imp_2.png",
         "worn_by": [
-          "Broom Imp",
           "Dread Imp",
           "Dreadmist Imp",
           "Fel Imp",
@@ -21954,8 +22903,7 @@
         "sprite": "assets/creatures/md_dreamt_stag.png",
         "worn_by": [
           "Clay Grazer",
-          "Dreamt Stag",
-          "The First Animal"
+          "Dreamt Stag"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -23776,7 +24724,6 @@
         "sprite": "assets/creatures/panther_1.png",
         "worn_by": [
           "Crag Stalker",
-          "Fever-Struck Prowler",
           "Greenpelt Panther",
           "Greywood Nightsaber",
           "Hillcrest Stalker",
@@ -24321,7 +25268,6 @@
         "sprite": "assets/creatures/pl_darrowshire_ghost.png",
         "worn_by": [
           "Darrowshire Spirit",
-          "Drowned Lamplighter",
           "Ghostly Citizen",
           "Oilskin With Nobody In It",
           "The Dalson Ghost",
@@ -24346,7 +25292,6 @@
         "worn_by": [
           "Gate Death Knight",
           "Gatekeeper Vorthas",
-          "Lacquered Guard",
           "Marduk Blackpool"
         ]
       },
@@ -27943,8 +28888,7 @@
         "form_name": "Charged Boar",
         "sprite": "assets/creatures/sb_charged_boar.png",
         "worn_by": [
-          "Charged Boar",
-          "One Toe Too Many"
+          "Charged Boar"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -29592,8 +30536,7 @@
         "form_name": "Instructor Malicia",
         "sprite": "assets/creatures/scholo_boss_instructor.png",
         "worn_by": [
-          "Instructor Malicia",
-          "The Headmistress"
+          "Instructor Malicia"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -29621,18 +30564,17 @@
     },
     {
       "id": "form_scholo_boss_noble_lady",
-      "name": "Charm of the Lady-in-Waiting",
+      "name": "Charm of The Best Dancer",
       "kind": "form",
-      "price": 2570000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Lady-in-Waiting.",
+      "price": 4270000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Best Dancer, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_scholo_boss_noble_lady",
-        "form_name": "Lady-in-Waiting",
+        "form_name": "The Best Dancer",
         "sprite": "assets/creatures/scholo_boss_noble_lady.png",
         "worn_by": [
           "Lady Illucia Barov",
-          "Lady-in-Waiting",
           "The Best Dancer"
         ]
       },
@@ -29642,20 +30584,19 @@
     },
     {
       "id": "form_scholo_boss_noble_lord",
-      "name": "Charm of the Oxblood Courtier",
+      "name": "Charm of Founder Casimir Ardenne",
       "kind": "form",
-      "price": 2440000,
+      "price": 1610000,
       "rarity": "rare",
-      "blurb": "Walk the map as an Oxblood Courtier.",
+      "blurb": "Walk the map as Founder Casimir Ardenne, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_scholo_boss_noble_lord",
-        "form_name": "Oxblood Courtier",
+        "form_name": "Founder Casimir Ardenne",
         "sprite": "assets/creatures/scholo_boss_noble_lord.png",
         "worn_by": [
           "Founder Casimir Ardenne",
           "Lord Alexei Barov",
-          "Lord Verrin, Who Feels Marvellous",
-          "Oxblood Courtier"
+          "Lord Verrin, Who Feels Marvellous"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30807,7 +31748,6 @@
         "worn_by": [
           "Brine Crawler",
           "Brine Spur Crab",
-          "Foam-Shell Crab",
           "Shell-Picker Crab",
           "Sinkhole Crab",
           "Spur Crab"
@@ -32755,7 +33695,6 @@
         "form_name": "Skymane Lion",
         "sprite": "assets/creatures/sk_sky_lion.png",
         "worn_by": [
-          "Fold Cat",
           "Old Goldmane",
           "Skymane Lion"
         ]
@@ -35021,8 +35960,7 @@
         "form_name": "Baron Rivendare",
         "sprite": "assets/creatures/strat_boss_baron.png",
         "worn_by": [
-          "Baron Rivendare",
-          "Morrigan's Champion"
+          "Baron Rivendare"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -38061,7 +38999,6 @@
         "sprite": "assets/creatures/ug_dakotaraptor.png",
         "worn_by": [
           "Dakotaraptor",
-          "Fernstalker",
           "Two Sisters' Mother"
         ]
       },
@@ -39666,7 +40603,6 @@
         "form_name": "Runaway War-Bird",
         "sprite": "assets/creatures/vy_war_bird.png",
         "worn_by": [
-          "Bother",
           "Brood War-Bird",
           "Camp War-Bird",
           "Runaway War-Bird",

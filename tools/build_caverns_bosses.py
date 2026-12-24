@@ -28,13 +28,13 @@ PAGE = "The Seven Under the Lodge"
 OUT, QUESTS = ROOT / "data/loot/caverns_boss_loot.json", ROOT / "data/quests/caverns_bosses.json"
 #: boss -> (picture until sheets CX1 and CX2 are cut, template, school, its attacks: a swing and two more)
 CREATURES = {
-    ANIMAL: ("md_dreamt_stag", "beast_large", "nature", ["Heavy Paw", "Doesn't Know Its Own Strength", "Frightened"]),
-    WAVE: ("dm_boss_hydrospawn", "elemental_bruiser", "frost", ["Slap of Cold Water", "Ship's Bell", "Dragged Along the Bottom"]),
-    AELTHAS: ("dm_boss_tortheldrin", "humanoid_caster", "shadow", ["Silver Cane", "Charmed, I'm Sure", "Another Glass"]),
-    GOVERNOR: ("fw_boss_doom_lord", "humanoid_warrior", "fire", ["Leaned On You", "Old Fire", "Point of Order"]),
-    FARSEER: ("dm_shaman", "humanoid_caster", "nature", ["Rapped With a Staff", "Thunder in a Small Room", "Shaken by the Collar"]),
-    WARCHIEF: ("dm_boss_gordok", "undead_warrior", "physical", ["Rusted Edge", "Mailed Fist", "Thrown Shield"]),
-    CHAMPION: ("strat_boss_baron", "humanoid_warrior", "shadow", ["Perfect Form", "Forgive Me", "Stepped Through You"]),
+    ANIMAL: ("cv_boss_first_animal", "beast_large", "nature", ["Heavy Paw", "Doesn't Know Its Own Strength", "Frightened"]),
+    WAVE: ("cv_boss_last_wave", "elemental_bruiser", "frost", ["Slap of Cold Water", "Ship's Bell", "Dragged Along the Bottom"]),
+    AELTHAS: ("cv_boss_lanterns", "humanoid_caster", "shadow", ["Silver Cane", "Charmed, I'm Sure", "Another Glass"]),
+    GOVERNOR: ("cv_boss_governor", "humanoid_warrior", "fire", ["Leaned On You", "Old Fire", "Point of Order"]),
+    FARSEER: ("cv_boss_farseer", "humanoid_caster", "nature", ["Rapped With a Staff", "Thunder in a Small Room", "Shaken by the Collar"]),
+    WARCHIEF: ("cv_boss_warchief", "undead_warrior", "physical", ["Rusted Edge", "Mailed Fist", "Thrown Shield"]),
+    CHAMPION: ("cv_boss_champion", "humanoid_warrior", "shadow", ["Perfect Form", "Forgive Me", "Stepped Through You"]),
 }
 SHORE, SEA, LANTERN, BURN, QUIET, GROWN, COURT = ("The Unnamed Shore", "The Stopped Sea", "The Lantern Provinces", "The Long Burning", "The Quiet Azeroth",
                                                   "The Grown-Over City", "The Red Court")

@@ -11,6 +11,9 @@ Secrets stay counts and names only here too.
 
 | What was wrong | What fixed it | Guard |
 |---|---|---|
+| The Caverns of Time was built with borrowed pictures | Kyle's 18 sheets of 24 Dec 2026 are in: 48 creatures and the seven bosses, 26 people, 90 props, 16 buildings, 72 grounds, 27 icons and 12 backdrops, five of them Dire Maul's own, and Moonglade's bosses have their own faces. Twelve maps and three dungeon floors painted again with it (`tools/slice_caverns_sheets.py`, `tools/install_caverns_art.py`) | `qa_creature_sprites`, `qa_portals`, `qa_authored_pieces_appear` |
+| Three pairs of buildings stood through each other in Orgrimmar, one in Pyrewood and two tents at Grom'gol | Moved | `qa_building_overlap` |
+| The red carpet in two dungeons had a grey line across it at every repeat | New velvet, with no seam | looked at in the game |
 | **The full sweep of 24 Dec 2026: all 361 checks, one at a time; 36 failed.** Kyle: "look over smoke tests, class balance, skills etc." | What they'd found is in the rows below, and what's left is on the open list | - |
 | Over a thousand townsfolk had the wrong body: night elves, dwarves, gnomes and goblins shared one list of looks between men and women, a look past the end of the list was always the last one, and one face could turn up eight times in a town | Everybody wears a look that's theirs, and no more than two in a place match while others go spare (`world/faces.py`) | `qa_npc_appearance` |
 | Thirty-nine trinkets from the last week's zones were plain stats (Kyle: "exciting trinkets that have effects rather than just stat sticks") | Each has an effect, on new shapes too: burns, splashes, wards, haste, a heal that lingers. All 39 were set off one by one (`tools/build_item_effects.py`) | `qa_trinket_procs` reads the effects table now |

@@ -35,9 +35,9 @@ _A, _S, _M = "azshara/ground/az_", "sky/ground/", "moonglade/ground/"
 DUSK = (1.12, 0.97, 0.90)
 SEA_ = ("azshara/ground/az_sea_deep.png", 1.45, 0.85, (1.06, 0.92, 1.12))
 SHEET = K.sheet(
-    forest_floor=SEA_, forest_grass=(_A + "sea_deep.png", 1.6, 0.8, (1.12, 0.94, 1.08)), fern_floor=(_A + "sea_deep.png", 1.35, 0.85, (1.0, 0.92, 1.14)), root_earth=SEA_, needle_mulch=(_A + "sea_deep.png", 1.5, 0.8, (1.08, 0.94, 1.1)),
+    forest_floor=("caverns/ground/cv_g1_13.png", 1.08, 1.0, (0.64, 1.02, 1.18)), forest_grass=("caverns/ground/cv_g1_13.png", 1.18, 1.0, (0.70, 1.02, 1.15)), fern_floor=("caverns/ground/cv_g1_13.png", 1.00, 1.0, (0.62, 1.01, 1.19)), root_earth=("caverns/ground/cv_g1_13.png", 1.08, 1.0, (0.64, 1.02, 1.18)), needle_mulch=("caverns/ground/cv_g1_13.png", 1.11, 1.0, (0.69, 1.02, 1.16)),
     bluebell=(_A + "sea_shallow.png", 0.95, 0.7, DUSK), road_centre=(_A + "sea_deep.png", 1.85, 0.8, (1.06, 0.95, 1.08)), road_edge=(_A + "sea_deep.png", 1.6, 0.85, (1.06, 0.92, 1.12)), plaza_stone=(_A + "wet_sand.png", 1.0, 0.8, DUSK),
-    rocky_ground=(_A + "sea_shallow.png", 0.8, 0.9, (0.9, 1.0, 1.04)), cliff_a=(_A + "sea_shallow.png", 0.86, 1.0, (0.8, 1.02, 1.06)), cliff_b=(_A + "sea_shallow.png", 0.8, 1.0, (0.8, 1.02, 1.06)),
+    rocky_ground=(_A + "sea_shallow.png", 0.8, 0.9, (0.9, 1.0, 1.04)), cliff_a=("caverns/ground/cv_g1_16.png", 1.69, 1.0, (1.05, 1.03, 0.95)), cliff_b=("caverns/ground/cv_g1_16.png", 1.57, 1.0, (1.05, 1.03, 0.95)),
     lake_shallow=(_A + "sea_deep.png", 0.8, 0.9, (0.9, 0.86, 1.2)), lake_deep=("gallery_zero/ground/gz_black_water.png", 0.9, 0.9, (0.9, 0.9, 1.1)), beach=(_A + "storm_surf.png", 1.4, 0.3, (1.1, 1.0, 0.98)), wet_sand=(_A + "sea_shallow.png", 0.95, 0.75, DUSK),
     lake_mud=(_A + "sea_shallow.png", 0.9, 0.75, DUSK), moon_rim=(_A + "storm_surf.png", 1.3, 0.3, (1.1, 1.0, 0.98)), stream_bed=(_A + "sea_shallow.png", 0.9, 0.75, DUSK),
     satyr_earth=(_A + "shell_beach.png", 1.02, 0.9, DUSK))
@@ -96,23 +96,23 @@ CLUTTER = [(0.010, 14, "stv_shells", 2, K.STV)]
 
 
 def dress(L):
-    K.put(L, [("stv_wreck_bow", 26, 24, 7), ("wt_rowboat", 28, 128, 4), ("stv_anchor", 18, 134, 4), ("pw_drying_net", 14, 104, 4), ("dw_canvas_tent", 8, 78, 6), ("stv_cookfire_orc", 16, 80, 3)])
+    K.put(L, [("stv_wreck_bow", 26, 24, 7), ("cv_rowboat", 28, 128, 4), ("stv_anchor", 18, 134, 4), ("cv_washing", 14, 104, 5), ("cv_beach_hut", 9, 78, 7), ("cv_amber_fire", 16, 80, 4), ("cv_picnic", 22, 86, 3), ("cv_kite", 20, 96, 6), ("cv_signpost", 30, 92, 4), ("cv_stopped_clock", 20, 60, 5), ("cv_driftwood", 14, 60, 4), ("cv_wind_tree", 20, 114, 9), ("cv_beach_hut", 10, 92, 7)])
     # ---- the ship, halfway up its wave, and what was floating round it
     K.put(L, [("shipwreck_full", 86, 38, 13)], solid="core", road_ok=True)
-    K.put(L, [("stv_buoy", 70, 66, 4), ("stv_buoy", 128, 92, 4), ("stv_cargo_net", 100, 60, 3), ("pw_lepa_boat", 134, 80, 5), ("fm_small_boat", 80, 92, 4), ("stv_rowboat", 146, 60, 4), ("gob_houseboat", 60, 132, 8)], nudge=5)
+    K.put(L, [("stv_buoy", 70, 66, 4), ("stv_buoy", 128, 92, 4), ("stv_cargo_net", 100, 60, 3), ("pw_lepa_boat", 134, 80, 5), ("cv_boat_on_swell", 80, 92, 6), ("cv_boat_on_swell", 146, 60, 6), ("gob_houseboat", 60, 132, 8), ("cv_whale", 120, 72, 11), ("cv_wave_great", 62, 84, 10), ("cv_wave_great", 150, 104, 10), ("cv_wave_small", 96, 76, 6), ("cv_wave_small", 140, 122, 6), ("cv_splash", 112, 104, 5), ("cv_splash", 72, 112, 5)], nudge=5)
     # ---- the Round: what the wind's picked up and carried about
-    K.put(L, [("stv_ships_bell", 100, 134, 4), ("wm_broken_winch", 118, 146, 4), ("stv_broken_mast", 84, 146, 7)], nudge=4)
+    K.put(L, [("stv_ships_bell", 100, 134, 4), ("cv_gulls", 118, 144, 6), ("stv_broken_mast", 84, 146, 7)], nudge=4)
     # ---- the Light
-    K.put(L, [("stv_dock_crane", 160, 146, 6), ("az_wreck_prow", 186, 156, 7)], nudge=3)
+    K.put(L, [("cv_tide_rocks", 160, 148, 5), ("az_wreck_prow", 186, 156, 7)], nudge=3)
     K.flat(L, [("stv_shells", 22, 64, 2), ("stv_shells", 26, 90, 2), ("stv_fish_bones", 20, 150, 2), ("stv_turtle_shell", 24, 38, 3), ("stv_shells", 168, 152, 2)])
 
 
 dress_module(globals(), SPEC, rock_h=4.4, sunk=[(PRINTS, 1.8), (TROUGH, 2.0)],
-             ground=[("shelf", (_A + "sea_shallow.png", 0.98, 0.75, DUSK), SHORE.grow(13), 2.4, 7.0), ("wetsand", (_A + "wet_sand.png", 1.02, 0.9, DUSK), WET, 5.0, 2.0), ("sand", (_A + "shell_beach.png", 1.06, 0.9, DUSK), SHORE, 7.0, 1.4),
-                     ("grass", ("aspen/materials/asp_grass_dry.png", 0.98, 0.9, (1.18, 0.94, 0.84)), GRASS, 6.0, 2.0), ("print", (_A + "wet_sand.png", 0.84, 0.8, DUSK), PRINTS, 9.0, 0.8),
-                     ("reef", (_A + "tidepool_rock.png", 1.0, 0.8, DUSK), REEF, 9.0, 1.0),
+             ground=[("shelf", ("caverns/ground/cv_g1_14.png", 1.05, 1.0, (0.99, 1.02, 0.99)), SHORE.grow(13), 2.4, 7.0), ("wetsand", ("caverns/ground/cv_g1_17.png", 0.71, 1.0, (1.01, 1.00, 0.99)), WET, 5.0, 2.0), ("sand", (_A + "shell_beach.png", 1.06, 0.9, DUSK), SHORE, 7.0, 1.4),
+                     ("grass", ("caverns/ground/cv_g1_22.png", 1.53, 1.0, (1.18, 0.91, 0.81)), GRASS, 6.0, 2.0), ("print", (_A + "wet_sand.png", 0.84, 0.8, DUSK), PRINTS, 9.0, 0.8),
+                     ("reef", ("caverns/ground/cv_g1_19.png", 1.17, 1.0, (1.10, 0.99, 0.91)), REEF, 9.0, 1.0),
                      ("gold", (_A + "sea_shallow.png", 1.25, 0.12, (1.5, 1.06, 0.52)), GOLD, 5.0, 5.0, True), ("sun", (_S + "sk_cloud_gold.png", 1.06, 0.9, (1.16, 0.92, 0.6)), SUN, 26.0, 7.0, True),
-                     ("foam", (_A + "storm_surf.png", 1.5, 0.3, (1.10, 0.98, 0.96)), FOAM, 6.0, 2.0, True), ("round", (_A + "sea_shallow.png", 1.05, 0.7, (1.06, 0.96, 1.0)), ROUND, 5.0, 2.6, True), ("streak", (_A + "storm_surf.png", 1.7, 0.2, (1.1, 0.98, 0.95)), STREAK, 7.0, 0.8, True)],
-             floor=[("crest", (_A + "storm_surf.png", 1.9, 0.15, (1.12, 1.0, 0.96)), CREST)],
+                     ("foam", ("caverns/ground/cv_g1_15.png", 1.20, 1.0, (1.08, 0.97, 0.96)), FOAM, 6.0, 2.0, True), ("round", (_A + "sea_shallow.png", 1.05, 0.7, (1.06, 0.96, 1.0)), ROUND, 5.0, 2.6, True), ("streak", (_A + "storm_surf.png", 1.7, 0.2, (1.1, 0.98, 0.95)), STREAK, 7.0, 0.8, True)],
+             floor=[("crest", ("caverns/ground/cv_g1_15.png", 1.41, 1.0, (1.08, 0.97, 0.96)), CREST)],
              glows=[(SUN, (255, 190, 90), 26.0, 0.24), (GOLD, (255, 196, 110), 8.0, 0.22), (COMBS, (120, 240, 220), 1.5, 0.22), (S.ell(212, 72, 16, 22), (255, 236, 190), 14.0, 0.45)])
 K.install(globals(), SPEC, "The sun's stopped at the edge of the sea, and so has everything else. You can walk out on the water, between the waves.", 9341, TREES, CLUTTER, spacing=9, grove_keep=0.0)

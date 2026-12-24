@@ -73,10 +73,10 @@ AMBIENT = {
     "cvl_reader": ("Archivist Pell Quickly", "gnome", F, 17, "down",
                    "You got a letter from yourself, didn't you? Everybody gets one in the end, and I collect them. Yours has better spelling than most, and you've drawn a little face at the end."),
     # ---- the First Fire, the Silver Camp
-    "cvl_flint": ("Unn", "human", F, 33, "right",
+    "cvl_flint": ("Unn", "human", M, 33, "right",
                   "I am Unn. He asked me to hunt, and I said yes, and when I looked back at my cave there were trees growing in it. I was not sad. I had not liked the cave."),
     "pt_cvl_hide": ("Skinner Brosk", "orc", M, 23, "down",
-                    "I teach skinning and leatherworking. Unn does it with a stone and she's faster than I am. I've asked her how. She says that I think about it."),
+                    "I teach skinning and leatherworking. Unn does it with a stone and he's faster than I am. I've asked him how. He says that I think about it."),
     "pt_cvl_herbs": ("Gatherer Istas", "tauren", F, 16, "right",
                      "I teach herbalism and alchemy. Down the First Door there's a flower that hasn't got a name yet, and I've been told that I can choose. I've been walking up and down for a week."),
     "cvl_silver": ("Shan'do Aravel Nightrunner", "night_elf", M, 15, "right",
