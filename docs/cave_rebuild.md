@@ -153,6 +153,10 @@ the Searing Gorge, Winterspring and Desolace.
 | The Sunless Call: The Descent | You walk down through two wrecks stuck in the wall, and the bottom of it's an open hand, and you fight the thing in the palm |
 | The Sunless Call: The Floor | It's a crown from above, with five points, and there's a statue of their god in the points and they've smashed the ones they got wrong |
 | The Sunless Call: The Hush | Every lamp down the causeway's out, and there's one still lit, right at the back, behind him |
+| The Underforge of the First House | The seal was a shield. Somebody laid it over the hole, and you can walk out on what's left of it with nothing underneath |
+| The Underforge: The Thanes' Watch | It's a hammer from above, and the tables are laid for the whole watch, and there's nobody left to sit down but the one on the gate |
+| The Underforge: The Foundry | It's an anvil, and there's a row of frames down the line for the same lancer, and he's stood at the end of it, finished |
+| The Underforge: The Storm Heart | There's a chair pulled up to the Engine and a book open next to it. Somebody used to come and sit with it |
 | Maraudon, the mouth and all three wings | Were round caves on thin tunnels, three times over. The Wicked Grotto is now the satyrs' court with a wedding laid out in the pens where every guest is a thorn bush; Foulspore is a lake of poison you cross on mushroom caps; Earth Song Falls is one great cavern round a lake under three falls, with the only flowers in Maraudon where Theradras keeps Zaetar. Packs stand clear of the bosses. Two grounds made from the game's own art (`tools/draw_foulspore_ground.py`) |
 | The Thunderwell | One live wire is set into the floor from the cages at the door, through every hall, to the storm in the well. Coils in vats, the rail, the Kharad's stone round the pit |
 | The Oubliette, both floors | The gaol is built round the drop, with cages hung over it and every cell looking at it. Below, you come out under the same hole, on a hill of everything that was thrown in |
