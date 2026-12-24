@@ -72,13 +72,25 @@ def findings():
         if want - have:
             bad.append(f"atlas: {d['run']}'s rule text is missing ({sorted(want - have)}): run "
                        f"tools/build_atlas_abilities.py")
-    for d in atlas.catalogue():
+    for d in atlas.book():
         if d.get("hidden"):
             continue
         if d["run"] not in (L.get("dungeons") or {}):
             bad.append(f"atlas: {d['run']} has no story in lore.json's dungeons")
         bad += [f"atlas: {b} ({d['run']}) has no lore in lore.json's bosses" for b in d["bosses"]
                 if b not in (L.get("bosses") or {})]
+
+    # 1d. the raids and the leviathans have a page each, with every boss's fight on it, and nothing that reads the
+    # catalogue as "every dungeon" sees them (24 Dec 2026)
+    if any(d.get("kind") == "raid" for d in cat):
+        bad.append("atlas: a raid is in catalogue(), so the callboards and the speedruns think it's a dungeon")
+    for d in atlas.raid_runs():
+        for b in d["bosses"]:
+            n = len((atlas.ability_text().get(b) or {}).get("normal") or [])
+            if n < 5:
+                bad.append(f"atlas: {b} ({d['run']}) has {n} abilities written up: run tools/build_atlas_abilities.py")
+            if atlas.page_of_boss(b) != d["run"] or not atlas.possible_drops(b, "normal"):
+                bad.append(f"atlas: {b} ({d['run']}) has no page or no drops")
 
     # 2 and 3. hidden stays hidden; the record learns
     real = atlas.PATH

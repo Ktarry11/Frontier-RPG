@@ -428,12 +428,15 @@ def main():
         cm, gen = CreatureManager(), LootGenerator()
     cre = _j.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
     book = {"_rules": {}}
-    bosses = [(d["run"], b) for d in atlas.catalogue() for b in d["bosses"]]
+    bosses = [(d["run"], b) for d in atlas.book() for b in d["bosses"]]
+    raids = {b for d in atlas.raid_runs() for b in d["bosses"]}
     bad = []
     for run, boss in bosses:
         lv = (cre.get(boss) or {}).get("level_range") or [60, 60]
         entry = {}
         for diff, level, heroic in (("normal", lv[-1], False), ("heroic", 60, True)):
+            if heroic and boss in raids:              # a raid has the one difficulty
+                continue
             try:
                 eng, foe = setup(cm, gen, boss, level, heroic)
                 abil, rules = describe(eng, foe)

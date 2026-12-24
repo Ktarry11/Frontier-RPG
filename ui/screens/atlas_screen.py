@@ -51,7 +51,7 @@ class AtlasScreen(BaseScreen):
 
     def _entry(self, run):
         from world import atlas
-        return next((d for d in atlas.catalogue() if d["run"] == run), None)
+        return next((d for d in atlas.book() if d["run"] == run), None)
 
     def _location(self, d):
         from world import atlas
@@ -74,6 +74,8 @@ class AtlasScreen(BaseScreen):
     def _diffs(self, d):
         """The difficulties a run has: a heroic-only dungeon (world/heroic.HEROIC_ONLY) has no Normal."""
         from world.heroic import HEROIC_ONLY
+        if d.get("kind") == "raid":
+            return ("normal",)
         return ("heroic",) if any(p in HEROIC_ONLY for p in d.get("parts") or [d["run"]]) else ("normal", "heroic")
 
     def _tabs(self, screen, x, y, diffs):
@@ -84,11 +86,15 @@ class AtlasScreen(BaseScreen):
         tx = x
         for diff in diffs:
             r = pygame.Rect(tx, y, 130, 36)
-            self.renderer.draw_button(screen, r, diff.capitalize(),
+            self.renderer.draw_button(screen, r, self._diff_name(diff, diffs),
                                       color=(70, 90, 130) if self.diff == diff else (36, 40, 56))
             self.tab_rects.append((r, diff))
             tx += 138
         return y + 50
+
+    @staticmethod
+    def _diff_name(diff, diffs):
+        return "Raid" if tuple(diffs) == ("normal",) else diff.capitalize()
 
     # ------------------------------------------------------------ input
     def handle_event(self, event):
@@ -142,7 +148,7 @@ class AtlasScreen(BaseScreen):
         self.renderer.draw_text(screen, "DUNGEON ATLAS", (LEFT, 18), size="large", color=COLOR_GOLD)
         vis = self._visible()
         cleared = sum(1 for d in vis if d["bosses"] and all(rec.has_fought(b) for b in d["bosses"]))
-        self.renderer.draw_text(screen, f"Shared by every character on this install.  {len(vis)} dungeons known, "
+        self.renderer.draw_text(screen, f"Shared by every character on this install.  {len(vis)} places known, "
                                         f"{cleared} fully explored.", (LEFT, 62), color=GREY)
         self.renderer.draw_button(screen, self.close_rect, "Close (J)")
         if self.run is None and vis:
@@ -211,7 +217,8 @@ class AtlasScreen(BaseScreen):
             self.renderer.draw_text(screen, name, (r.x + 10, r.y + 3), color=COLOR_WHITE)
             self.renderer.draw_text(screen, self.renderer.truncate(self._location(d), LIST_W - 110, size="small"),
                                     (r.x + 10, r.y + 23), size="small", color=GREY)
-            self.renderer.draw_text(screen, f"Lv {lvl}", (r.right - 74, r.y + 12), color=GOLD)
+            self.renderer.draw_text(screen, "Raid" if d.get("kind") == "raid" else f"Lv {lvl}",
+                                    (r.right - 74, r.y + 12), color=GOLD)
             self.rows.append((r, d["run"]))
 
     def _wrap(self, screen, text, x, y, width, color=COLOR_WHITE, size="normal", gap=22):
@@ -245,7 +252,7 @@ class AtlasScreen(BaseScreen):
                 y += 6
         have, total = self._drops_found(d, rec, self.diff)
         y += 6
-        self.renderer.draw_text(screen, f"{self.diff.capitalize()} bosses   ({have} of {total} drops found)", (x, y),
+        self.renderer.draw_text(screen, f"{self._diff_name(self.diff, self._diffs(d))} bosses   ({have} of {total} drops found)", (x, y),
                                 color=GOLD)
         y += 30
         heroic_only = atlas.heroic_only()
@@ -286,7 +293,7 @@ class AtlasScreen(BaseScreen):
         self.renderer.draw_text(screen, "Abilities", (x, y), color=GOLD)
         y += 28
         if not rec.has_fought(self.boss, self.diff):
-            y = self._wrap(screen, f"Not yet fought on {self.diff}.", x + 14, y, w - 14, color=DIM)
+            y = self._wrap(screen, "Not yet fought." if d.get("kind") == "raid" else f"Not yet fought on {self.diff}.", x + 14, y, w - 14, color=DIM)
         for name in [n for n in texts if n in seen]:
             self.renderer.draw_text(screen, name, (x + 14, y), color=COLOR_WHITE)
             y += 23
