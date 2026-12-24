@@ -2030,6 +2030,10 @@ class PortalManager:
                 self._links.setdefault(to, {})[(tx, ty)] = (zone, x, y)
         except Exception:
             pass
+        # THE MYTHIC WINGS' DOORS (world/mythic.py): shut on every other run (world/zone_gates.door_refusal)
+        from world.mythic import links as _wings
+        for (zone, x, y, to, tx, ty) in _wings():
+            self._links.setdefault(zone, {})[(x, y)] = (to, tx, ty)
         # FAST EXITS past a hidden level's last boss, ONE WAY: nothing outside leads back in
         # (world/hidden_zones.fast_exits, Kyle: "a fast exit from the dungeon to outside in the open world").
         try:

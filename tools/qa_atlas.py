@@ -45,6 +45,7 @@ def findings():
             if b in where:
                 bad.append(f"atlas: {b} is in two runs ({where[b]}, {d['run']})")
             where[b] = d["run"]
+        where.update({b: d["run"] for b in d.get("mythic", [])})       # the wing that only opens on a mythic run (world/mythic.py)
         if not d["hidden"] and not d["parent"]:
             bad.append(f"atlas: {d['run']} has no parent zone")
         if not d["levels"] or not d["levels"][0]:

@@ -635,10 +635,13 @@ class MapScreen(BaseScreen):
         for v in (getattr(zm, "vendor_manager", None) and zm.vendor_manager.get_vendors_in_zone(tilemap.name) or []):
             if getattr(v, "hidden", False):
                 unmarked.add((v.x, v.y))
+        from world.mythic import door_refusal as _wing_shut
         for y in range(tilemap.height):
             row = tilemap.interaction_layer[y]
             for x in range(tilemap.width):
                 kind = row[x]
+                if kind == "portal" and _wing_shut(tilemap.name, x, y):
+                    continue                    # a mythic wing's door, on any other run (world/mythic.py)
                 if kind in poi_colors and (x, y) not in unmarked:
                     px, py = self._tile_to_screen(tilemap, rect, x, y)
                     medal = POI_MEDALLION.get(kind, "")

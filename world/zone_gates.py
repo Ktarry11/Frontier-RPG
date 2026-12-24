@@ -195,6 +195,13 @@ PORTAL_NEEDS_QUEST = {
 
 def door_refusal(zone_name, x, y):
     """The message for a story-gated portal tile that hasn't opened yet, or None."""
+    try:                                     # the way into a mythic wing (world/mythic.py), shut on any other run
+        from world.mythic import door_refusal as _wing
+        r = _wing(zone_name, x, y)
+        if r:
+            return r
+    except Exception:                       # noqa: BLE001
+        pass
     # a RAID's door that waits on a boss this week (world/raid.door_refusal: the Sunless Call's boat sails on once
     # the Chorus is dead)
     try:

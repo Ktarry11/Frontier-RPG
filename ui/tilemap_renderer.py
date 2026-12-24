@@ -17,8 +17,9 @@ from boss_icons import get_boss_icon_path
 from world.tiles import WATER_BASE_TILES
 
 def _secret_door(zone_name, x, y):
+    from world.mythic import door_run
     from world.secrets import get_secrets
-    return get_secrets().is_door(zone_name, x, y)
+    return get_secrets().is_door(zone_name, x, y) or door_run(zone_name, x, y) is not None      # a mythic wing's glows only when it's open
 
 
 
@@ -27,6 +28,9 @@ def _landmark_key(lm):
     2026, the one exception to "no quest-driven world changes"), e.g. Hakan's war totem cleansed. A landmark carries
     {"after_quest": quest_id, "after_sprite": path}. A landmark that changes more than once carries "later":
     [[quest_id, path], ...] too, checked last first (Act 6: Velanthe's door, lit, then burning with Bael'dun's heart)."""
+    if lm.get("mythic"):                      # a mythic wing's door: shut, or open on a mythic run (world/mythic.py)
+        from world.mythic import active
+        return lm["open_sprite"] if active() else lm["sprite_key"]
     for q, spr in reversed(lm.get("later") or ()):
         try:
             from world.quest import QuestStatus
@@ -1262,8 +1266,9 @@ class TilemapRenderer:
         glow = self._portal_glow()
         from world.secrets import get_secrets as _gs
         _sec = _gs()
-        _door_hidden = lambda x, y: (_sec.is_door(tilemap.name, x, y)  # noqa: E731
-                                     and not _sec.shows(tilemap.name, x, y, player_pos))
+        from world.mythic import door_refusal as _wing_shut
+        _door_hidden = lambda x, y: ((_sec.is_door(tilemap.name, x, y)  # noqa: E731
+                                      and not _sec.shows(tilemap.name, x, y, player_pos)) or _wing_shut(tilemap.name, x, y))
         for y in range(tile_top, tile_bottom):
             row = tilemap.interaction_layer[y]
             for x in range(tile_left, tile_right):

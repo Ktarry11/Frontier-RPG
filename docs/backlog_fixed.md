@@ -11,6 +11,11 @@ Secrets stay counts and names only here too.
 
 | What was wrong | What fixed it | Guard |
 |---|---|---|
+| Kyle: "Mythic 1 are ilvl 73... a mix of affixes, new abilities, obviously some numbers etc....but new dungeon wings", "we need a mythic currency" | Mythic 1 in eight dungeons (`docs/mythic_design.md`): eight sealed wings with sixteen bosses, a new ability on all 67 old ones, three affixes a market day, Frontier Crowns and a shelf of 339 pieces, a Mythic page in the Atlas, 24 Storied finds and 11 achievements | `qa_mythic` |
+| The Caverns of Time's 35 dungeon bosses dropped one piece a kill, not the two they're written for | Two, as at sea (`entities/boss_loot.py`) | |
+| A herb or an ore that had come up on the same spot as a Storied thing took the key, for good if you hadn't got its trade (the magpie monkey) | What's lying there comes first | `monkey_ways.py --way magpie` |
+| On a heroic run the top of the map still gave the dungeon's own level | It says Heroic, or Mythic and the day's affixes | looked at in the game |
+| The heroic's side chests gave pieces that didn't say Heroic | They do | |
 | Seven consumables wore the wrong picture: a skin of water and a spring flask were salmon fillets, honeyed mead a web, one mead a steak, the lantern a statue, and two repair kits a pink and a blue spider | Each has a picture of what it is, from art already in the game | |
 | Kyle: "they can be on use items... a storied potion that restores mana and HP but has 3 charges. Or a storied item that's a bag" | 65 flasks, horns, bombs, wards, bags and toys (`world/storied_uses.py`) | `qa_storied` |
 | Kyle: "Let's give him a building he stands next to as well. Also his own icon" | His reading house in the three capitals, and his book on the map | `qa_storied` |

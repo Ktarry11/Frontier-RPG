@@ -218,6 +218,9 @@ class Runs:
     def _mode_now(self, zone):
         try:
             from world import heroic, timewalking
+            from world import mythic
+            if mythic.active(zone):
+                return "mythic"
             if heroic.active(zone):
                 return "heroic"
             if timewalking.active(zone):

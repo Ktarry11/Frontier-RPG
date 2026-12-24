@@ -238,7 +238,7 @@ def on_boss_killed(boss, heroic=False):
         key = f"raid|{a['id']}"
     else:
         from world.atlas import bosses_for, catalogue
-        diff = "heroic" if heroic else "normal"
+        diff = "mythic" if heroic == "mythic" else "heroic" if heroic else "normal"
         d = next((d for d in catalogue() if d["run"] == a["id"]), None)
         need = bosses_for(d, diff)
         try:

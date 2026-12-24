@@ -34,7 +34,12 @@ PATH = ROOT / "data" / "saves" / "account_atlas.json"
 ABILITIES = ROOT / "data" / "atlas" / "abilities.json"
 LORE = ROOT / "data" / "atlas" / "lore.json"
 
-DIFFS = ("normal", "heroic")
+DIFFS = ("normal", "heroic", "mythic")
+
+
+def _d(heroic):
+    """The page a thing's written on: False, True or "mythic" -> normal, heroic or mythic."""
+    return "mythic" if heroic == "mythic" else "heroic" if heroic else "normal"
 
 
 # ====================================================================== THE RECORD
@@ -65,7 +70,7 @@ class AtlasRecord:
         return True
 
     def note_fought(self, boss, heroic=False):
-        diff = "heroic" if heroic else "normal"
+        diff = _d(heroic)
         if diff in self.fought.get(boss, {}):
             return False
         self.fought.setdefault(boss, {})[diff] = int(time.time())
@@ -73,10 +78,10 @@ class AtlasRecord:
         return True
 
     def note_ability(self, boss, name, heroic=False):
-        return self._add(self.abilities, boss, "heroic" if heroic else "normal", name)
+        return self._add(self.abilities, boss, _d(heroic), name)
 
     def note_drop(self, boss, item_name, heroic=False):
-        return self._add(self.drops, boss, "heroic" if heroic else "normal", item_name)
+        return self._add(self.drops, boss, _d(heroic), item_name)
 
     def note_rule(self, run, name):
         lst = self.rules.setdefault(run, [])
@@ -106,7 +111,7 @@ class AtlasRecord:
 
     # ------------------------------------------------------------------ the file
     def note_killed(self, boss, heroic=False, flawless=False, solo=False):
-        diff = "heroic" if heroic else "normal"
+        diff = _d(heroic)
         new = False
         if diff not in self.killed.get(boss, {}):
             self.killed.setdefault(boss, {})[diff] = int(time.time())
@@ -209,6 +214,7 @@ def build_catalogue():
     from world.zone_classification import DUNGEONS, is_dungeon
     from world.hidden_zones import registry, parent as hidden_parent
     from world.zone_levels import band
+    from world.mythic import WING_ZONES
     hidden = {z for z in registry() if is_dungeon(z)}
     zones = list(DUNGEONS) + sorted(hidden)
     zone_set = set(zones)
@@ -254,13 +260,16 @@ def build_catalogue():
                     ordered.append(p)
                     walk.append(p)
         ordered += [p for p in parts if p not in ordered]
-        bosses = []
+        bosses, mythic = [], []
         for p in ordered:
+            if p in WING_ZONES:                 # the wing that's only there on a mythic run (world/mythic.py)
+                mythic += [b for b in enc_bosses.get(p, []) if (cre.get(b) or {}).get("is_boss")]
+                continue
             names = (registry().get(p) or {}).get("bosses") if p in hidden else None
             for b in (names or enc_bosses.get(p, [])):
                 if b not in bosses and (cre.get(b) or {}).get("is_boss"):
                     bosses.append(b)
-        lv = [band(p) for p in ordered if band(p)]
+        lv = [band(p) for p in ordered if band(p) and p not in WING_ZONES]
         if lv:
             levels = (min(x[0] for x in lv), max(x[1] for x in lv))
         else:
@@ -276,7 +285,7 @@ def build_catalogue():
             outside = sorted(s for s in sources.get(r, ()) if s not in zone_set)
             parent = outside[0] if outside else None
         out.append({"run": r, "parts": ordered, "parent": parent, "levels": list(levels), "bosses": bosses,
-                    "hidden": is_hidden})
+                    "hidden": is_hidden, **({"mythic": mythic} if mythic else {})})
     out.sort(key=lambda d: (d["levels"][0], d["levels"][1], d["run"]))
     return out
 
@@ -336,7 +345,7 @@ def _run_index():
         for d in cat:
             for p in d["parts"]:
                 zones.setdefault(p, d["run"])
-            for b in d["bosses"]:
+            for b in d["bosses"] + d.get("mythic", []):
                 bosses.setdefault(b, d["run"])
         _RUN_OF = (cat, zones, bosses)
     return _RUN_OF
@@ -394,7 +403,7 @@ def possible_drops(boss, diff):
                         names.append(tok["name"])
     except Exception:
         pass
-    if diff == "heroic":
+    if diff in ("heroic", "mythic"):
         try:
             from world.heroic import rewards
             from world.vendor_stock import make_unique
@@ -417,6 +426,8 @@ def drop_info(boss, diff):
         r = rar.get(name, "epic")             # the rest are named epics, tokens and heroic-only pieces
         if diff == "heroic" and r in ("common", "uncommon"):
             r = "rare"
+        if diff == "mythic":
+            r = "epic"
         out[name] = r
     return out
 
@@ -430,12 +441,15 @@ def drop_item(boss, diff, name):
         from world.heroic import item_level_for
         for d in _load_boss_loot_tables().get(boss, []):
             if d.get("name") == name:
+                if diff == "mythic":
+                    from world.mythic import mythic_def
+                    return _item_from_def(mythic_def(d))
                 return _item_from_def(_rebuild(d, item_level_for(run_of_boss(boss)) if diff == "heroic" else None))
         from entities.epic_drops import _pool, _item
         for d in _pool().get("dungeon", []):
             if d.get("boss") == boss and d.get("name") == name:
                 return _item(d)
-        if diff == "heroic":
+        if diff in ("heroic", "mythic"):
             from world.heroic import rewards
             from world.vendor_stock import make_unique
             iid = (rewards().get("heroic_only") or {}).get(boss)
@@ -480,6 +494,8 @@ def heroic_only():
 def bosses_for(run, diff):
     """A run's bosses on this difficulty: a normal run's leave out the heroic-only ones."""
     bosses = list((run or {}).get("bosses") or [])
+    if diff == "mythic":                       # everybody, and the two in the wing
+        return bosses + list((run or {}).get("mythic") or [])
     return bosses if diff == "heroic" else [b for b in bosses if b not in heroic_only()]
 
 
@@ -518,7 +534,9 @@ def reset_caches():
 
 # ====================================================================== HOOKS (called by the engine; never raise)
 def _heroic(engine):
-    """A heroic run: the engine's flag, or any boss in the fight spawned heroic."""
+    """A heroic run: the engine's flag, or any boss in the fight spawned heroic. "mythic" on a mythic one."""
+    if getattr(engine, "mythic", False):
+        return "mythic"
     return bool(getattr(engine, "heroic", False)) or any(
         getattr(e, "_heroic", False) for e in getattr(engine, "enemies", []) or [] if getattr(e, "is_boss", False))
 

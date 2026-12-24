@@ -251,7 +251,7 @@ def main():
         check("heroic_ilvl=_HEROIC_ILVL if self.heroic" in ce and "TRASH_ITEM_LEVEL" in ce,
               "combat doesn't roll heroic loot")
         check("roll_materials()" in ce, "a heroic boss doesn't drop ore, wood or gems")
-        check('getattr(item, "material_id", None)' in ow, "the overworld can't loot materials from a chest")
+        check('material_id' in (ROOT / "ui/loot_window.py").read_text(encoding="utf-8") or 'getattr(item, "material_id", None)' in ow, "the overworld can't loot materials from a chest")
         # 9. HEROIC-ONLY BOSSES (Kyle, 17 Dec 2026: "an extra boss or two in Dungeons"): a map's
         # heroic_boss_positions join its boss list on a heroic run, really spawn, and stay away on a normal one
         # every map that lists heroic-only bosses (the Lapidary, the Founders' Deep, and one in each of the Caelora

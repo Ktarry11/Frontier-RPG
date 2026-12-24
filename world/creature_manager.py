@@ -498,6 +498,10 @@ class CreatureManager:
         if creature_def.get("kit_level"):
             rescale_kit(monster, creature_def["kit_level"])
         monster._heroic = is_heroic          # elite on top of its own row (world/difficulty.factor)
+        if is_heroic:
+            from world import mythic
+            if mythic.active():
+                monster._mythic = tuple(mythic.running())       # the run's affixes: what world/mythic.factor reads
         # a timewalking run keeps the dungeon's own level, with a bump (world/timewalking.MONSTER_BUMP)
         try:
             from world import timewalking as _tw

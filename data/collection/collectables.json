@@ -2418,6 +2418,7 @@
         "sprite": "assets/creatures/ae_broken_construct.png",
         "worn_by": [
           "Broken Construct",
+          "Dropped Construct",
           "Scrap-Walker"
         ]
       },
@@ -2835,6 +2836,7 @@
         "form_name": "Slip Repair Drone",
         "sprite": "assets/creatures/ae_repair_drone.png",
         "worn_by": [
+          "Drone, Wrong Way Up",
           "Garden Repair-Drone",
           "Measuring Drone",
           "Repair Swarm",
@@ -3327,6 +3329,7 @@
           "Highborne Echo",
           "Highborne Spellbinder",
           "Magus Valethion",
+          "Reader at the Back of the Queue",
           "Rider-Captain Aelthir",
           "The Bound Magister",
           "Withered Magister"
@@ -5544,6 +5547,7 @@
           "Bargebreaker Crab",
           "Blind Water Crab",
           "Old Greyshell",
+          "Puddle Crab",
           "Scald-Shell Crab",
           "Shadowprey Shore Crab",
           "Spit Scavenger Crab"
@@ -5942,6 +5946,7 @@
           "Athenaeum Guardian",
           "Attendant Zero",
           "Nursery Attendant",
+          "Shushing Sentinel",
           "The Forwarding Clerk"
         ]
       },
@@ -6179,7 +6184,8 @@
         "form_name": "Loose Bookswarm",
         "sprite": "assets/creatures/cs_bookswarm.png",
         "worn_by": [
-          "Loose Bookswarm"
+          "Loose Bookswarm",
+          "Unreturned Volumes"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -7720,24 +7726,23 @@
     },
     {
       "id": "form_cs_hollow_shade",
-      "name": "Charm of the Lost Guest",
+      "name": "Charm of the Small Lie",
       "kind": "form",
-      "price": 380000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as Lost Guest. Nobody sells this one.",
+      "price": 2700000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Small Lie.",
       "effect": {
         "form_id": "form_cs_hollow_shade",
-        "form_name": "Lost Guest",
+        "form_name": "Small Lie",
         "sprite": "assets/creatures/cs_hollow_shade.png",
         "worn_by": [
-          "Lost Guest"
+          "Lost Guest",
+          "Small Lie"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_cs_hollow_shade",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_cs_honeywing_wasp",
@@ -7873,7 +7878,8 @@
         "form_name": "Athenaeum Lens Warden",
         "sprite": "assets/creatures/cs_lens_warden.png",
         "worn_by": [
-          "Athenaeum Lens Warden"
+          "Athenaeum Lens Warden",
+          "Lamp That Looks Inward"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -8204,6 +8210,7 @@
         "form_name": "Waking Page Golem",
         "sprite": "assets/creatures/cs_page_golem.png",
         "worn_by": [
+          "Fine Collector",
           "Waking Page Golem",
           "What Nobody Came Back For"
         ]
@@ -8944,6 +8951,7 @@
         "sprite": "assets/creatures/cs_ruin_shade.png",
         "worn_by": [
           "First Kraal Shade",
+          "Large Lie",
           "Ruin Shade"
         ]
       },
@@ -11008,6 +11016,7 @@
         "form_name": "The Mother of Everything Small",
         "sprite": "assets/creatures/cv_moth_bear.png",
         "worn_by": [
+          "The Escapee, Back for Its Blanket",
           "The Mother of Everything Small"
         ]
       },
@@ -13488,7 +13497,8 @@
         "form_name": "Hydrospawn",
         "sprite": "assets/creatures/dm_boss_hydrospawn.png",
         "worn_by": [
-          "Hydrospawn"
+          "Hydrospawn",
+          "The Last of the Tide"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -15251,6 +15261,7 @@
         "sprite": "assets/creatures/dw_spectral_servant.png",
         "worn_by": [
           "Grey Courier",
+          "Shade With the Good Bottle",
           "Spectral Servant"
         ]
       },
@@ -15698,6 +15709,7 @@
         "form_name": "Cinder Elemental",
         "sprite": "assets/creatures/elemental_fire_3.png",
         "worn_by": [
+          "Bathwater Cinder",
           "Cinder Elemental",
           "Cinderslope Flame Spirit",
           "Fire Run Scorcher",
@@ -15758,6 +15770,7 @@
           "Geyser Spirit",
           "Glacier-Born Elemental",
           "Golakka Bather",
+          "Leftover Water",
           "Meltwater Elemental",
           "Meltwater Spirit",
           "Rime Elemental",
@@ -16993,7 +17006,8 @@
         "sprite": "assets/creatures/fe_naga_guardian.png",
         "worn_by": [
           "Hatecrest Coral Guardian",
-          "Ravenwind Guardian"
+          "Ravenwind Guardian",
+          "Stranded Naga"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -19773,7 +19787,8 @@
         "form_name": "The Firstborn Ember",
         "sprite": "assets/creatures/hb_firstborn_ember.png",
         "worn_by": [
-          "The Firstborn Ember"
+          "The Firstborn Ember",
+          "What Was Asleep on the Bottom"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -20580,24 +20595,23 @@
     },
     {
       "id": "form_hz_mar_boss_stonefed",
-      "name": "Charm of The Stonefed",
+      "name": "Charm of Old Scald, Who Kept It Warm",
       "kind": "form",
-      "price": 5090000,
+      "price": 5370000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Stonefed. Nobody sells this one.",
+      "blurb": "Walk the map as Old Scald, Who Kept It Warm, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_hz_mar_boss_stonefed",
-        "form_name": "The Stonefed",
+        "form_name": "Old Scald, Who Kept It Warm",
         "sprite": "assets/creatures/hz_mar_boss_stonefed.png",
         "worn_by": [
+          "Old Scald, Who Kept It Warm",
           "The Stonefed"
         ]
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_hz_mar_boss_stonefed",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_hz_mar_boss_weeping_stone",
@@ -21244,6 +21258,7 @@
         "sprite": "assets/creatures/kh_sentinel_construct.png",
         "worn_by": [
           "Kharad Sentinel",
+          "Sentinel Facing In",
           "The Anvil-Thane",
           "The Rusted Steward",
           "Vault Warder"
@@ -21291,6 +21306,7 @@
         "worn_by": [
           "Earthen Custodian",
           "Forge Guardian",
+          "Keeper of the Spare Key",
           "The Bellows-Warden"
         ]
       },
@@ -21348,6 +21364,7 @@
         "form_name": "Waking Guardian",
         "sprite": "assets/creatures/kh_waking_guardian.png",
         "worn_by": [
+          "The Warden of an Empty Room",
           "Waking Forge-Guardian",
           "Waking Guardian"
         ]
@@ -22693,6 +22710,7 @@
         "form_name": "The Moon's Dream of Itself",
         "sprite": "assets/creatures/md_boss_moondream.png",
         "worn_by": [
+          "The Dream With Nobody In It",
           "The Moon's Dream of Itself"
         ]
       },
@@ -22903,7 +22921,8 @@
         "sprite": "assets/creatures/md_dreamt_stag.png",
         "worn_by": [
           "Clay Grazer",
-          "Dreamt Stag"
+          "Dreamt Stag",
+          "Stag Full of Meaning"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -22960,7 +22979,8 @@
         "form_name": "Drowned Sentinel",
         "sprite": "assets/creatures/md_drowned_sentinel.png",
         "worn_by": [
-          "Drowned Sentinel"
+          "Drowned Sentinel",
+          "Sentinel Who Didn't Notice"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -23151,6 +23171,7 @@
         "form_name": "Sleepwalking Wakened",
         "sprite": "assets/creatures/md_sleepwalker_b.png",
         "worn_by": [
+          "Sleepwalker, Late for Work",
           "Sleepwalking Wakened"
         ]
       },
@@ -23600,7 +23621,8 @@
         "sprite": "assets/creatures/na_choir_lantern_bearer.png",
         "worn_by": [
           "Choir Lantern-Bearer",
-          "Drowned Seer"
+          "Drowned Seer",
+          "Penitent With a Lamp"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -23717,7 +23739,8 @@
         "form_name": "Iron Confessor",
         "sprite": "assets/creatures/na_iron_confessor.png",
         "worn_by": [
-          "Iron Confessor"
+          "Iron Confessor",
+          "The Father Who Heard It All"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -27864,7 +27887,8 @@
         "form_name": "Hollowmother",
         "sprite": "assets/creatures/rl_hollowmother.png",
         "worn_by": [
-          "Hollowmother"
+          "Hollowmother",
+          "The Thirteenth Guest"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -28985,7 +29009,8 @@
         "form_name": "Ore-Hauler Construct",
         "sprite": "assets/creatures/sb_hauler_construct.png",
         "worn_by": [
-          "Ore-Hauler Construct"
+          "Ore-Hauler Construct",
+          "The Hauler That Let Go"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -29460,7 +29485,8 @@
         "form_name": "Fallen Anchor-Stone",
         "sprite": "assets/creatures/sc_fallen_anchor_stone.png",
         "worn_by": [
-          "Fallen Anchor-Stone"
+          "Fallen Anchor-Stone",
+          "Falling Stock"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -30398,7 +30424,8 @@
         "worn_by": [
           "Scarlet Chaplain",
           "Scarlet Preacher",
-          "Scarlet Zealot"
+          "Scarlet Zealot",
+          "The Father's Clerk"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30498,6 +30525,7 @@
           "Jandice Barov",
           "Lady Ermina Vael",
           "Lady Much Better",
+          "Miss Ondine Fell, the Late Desk",
           "The Lady Who Wore the Same Red"
         ]
       },
@@ -30555,7 +30583,8 @@
         "form_name": "Lorekeeper Polkelt",
         "sprite": "assets/creatures/scholo_boss_librarian.png",
         "worn_by": [
-          "Lorekeeper Polkelt"
+          "Lorekeeper Polkelt",
+          "The Longest Overdue"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -32627,6 +32656,7 @@
         "form_name": "Slag Crawler",
         "sprite": "assets/creatures/sg_slag_crawler.png",
         "worn_by": [
+          "Crust-Walker",
           "Glasshide Crawler",
           "Slag Crawler",
           "Slagmaw"
@@ -33200,7 +33230,9 @@
         "form_name": "Cloudfleece Ram",
         "sprite": "assets/creatures/sk_cloud_sheep.png",
         "worn_by": [
-          "Cloudfleece Ram"
+          "Cloudfleece Ram",
+          "Sheep, Already Counted",
+          "The Thousandth Sheep"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -33719,6 +33751,7 @@
           "Gilded Moth",
           "Glasswing Moth",
           "Greyfall Moth",
+          "Pillow Moth",
           "Star Moth"
         ]
       },
@@ -36112,7 +36145,8 @@
         "form_name": "Magistrate Barthilas",
         "sprite": "assets/creatures/strat_boss_magistrate.png",
         "worn_by": [
-          "Magistrate Barthilas"
+          "Magistrate Barthilas",
+          "The Cellarman, Who Only Sniffs"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -36283,7 +36317,8 @@
         "form_name": "Deepwater Lurker",
         "sprite": "assets/creatures/sun_deepwater_lurker.png",
         "worn_by": [
-          "Deepwater Lurker"
+          "Deepwater Lurker",
+          "The One Holding Its Breath"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -37925,7 +37960,8 @@
           "Stonevault Brute",
           "Stonevault Oracle",
           "Stonevault Trogg",
-          "Trogg Skullcrusher"
+          "Trogg Skullcrusher",
+          "Trogg With a Bucket"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -38120,7 +38156,8 @@
         "form_name": "Chief Artificer Maren Coyle",
         "sprite": "assets/creatures/tw_boss_coyle.png",
         "worn_by": [
-          "Chief Artificer Maren Coyle"
+          "Chief Artificer Maren Coyle",
+          "Inspector Vauss, Still Falling"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -39211,6 +39248,7 @@
           "Drone Forty",
           "Garden Sorting Drone",
           "Hall Drone",
+          "Headcount Drone",
           "Pylon Sorting Drone"
         ]
       },
@@ -39962,6 +40000,7 @@
         "form_name": "The Tomb-Choir",
         "sprite": "assets/creatures/vh_boss_tomb_choir.png",
         "worn_by": [
+          "Everything You Ever Said in There",
           "The Tomb-Choir"
         ]
       },
@@ -41312,7 +41351,8 @@
           "Plagued Hound",
           "Ragged Scavenger",
           "Sandfang",
-          "Skyfang the Plunderer"
+          "Skyfang the Plunderer",
+          "Worg From Under the Table"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -41361,6 +41401,7 @@
         "sprite": "assets/creatures/worgen_1.png",
         "worn_by": [
           "Bonewrought Worgen",
+          "Dinner Guest, Seated",
           "Gilnean Wall-Warden",
           "Moonhowl Worgen",
           "Rougarou-Bitten Trapper",
@@ -41781,6 +41822,7 @@
         "form_name": "Scuttling Gear-Drone",
         "sprite": "assets/creatures/wt_gear_drone.png",
         "worn_by": [
+          "Loose Gear",
           "Scuttling Gear-Drone",
           "Wreck Drone"
         ]
@@ -42029,6 +42071,7 @@
           "Goldensap Ooze",
           "Sap-Blight Ooze",
           "Sapwell Ooze",
+          "Spilled Vintage",
           "The Amber Glut"
         ]
       },

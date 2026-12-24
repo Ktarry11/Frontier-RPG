@@ -167,7 +167,7 @@ def card_tags(item):
     """["Heroic"], ["Storied, Chapter 2"] or nothing: the green words under a card's name, on every screen that draws a card."""
     from world import storied
     mark, _next = storied.card_lines(item)
-    return [t for t, _k in mark] or (["Heroic"] if getattr(item, "heroic", False) else [])
+    return [t for t, _k in mark] or ([{"mythic": "Mythic"}.get(item.heroic, "Heroic")] if getattr(item, "heroic", False) else [])
 
 
 class InventoryScreen(BaseScreen):

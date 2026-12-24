@@ -78,6 +78,7 @@ def _load():
     from combat.encounters import ungoro_deeps  # noqa: F401  (Un'Goro: the Hall of Sorting, the Plume's Throat, three caves)
     from combat.encounters import old_caves  # noqa: F401  (the rebuilt caves, 22 Dec 2026 on)
     from combat.encounters import hollow_below  # noqa: F401  (under the Bone Fields, 60, heroic only, three layers)
+    from combat.encounters import mythic_wings  # noqa: F401  (the eight wings that only open on a mythic run)
 
 
 def scripted(name):
@@ -127,8 +128,12 @@ def attach(engine):
     # THE UNMAPPED's affixes (combat/encounters/unmapped.py): first, so it sees every monster turn before a boss
     # script takes one
     from combat.encounters.unmapped import UnmappedRule, in_unmapped
-    if in_unmapped(engine) and engine.enemies:
+    if (in_unmapped(engine) or getattr(engine, "mythic", False)) and engine.enemies:
         scripts.insert(0, UnmappedRule(engine, engine.enemies[0]))
+    # A MYTHIC BOSS's new ability (combat/encounters/mythic_twists.py), after its own script
+    if getattr(engine, "mythic", False):
+        from combat.encounters.mythic_twists import twist_for
+        scripts += [t for t in (twist_for(engine, e) for e in list(engine.enemies) if getattr(e, "is_boss", False)) if t is not None]
     engine._encounters = scripts
     for s in scripts:
         s.claim_kit()

@@ -124,6 +124,14 @@ def all_achievements():
             _a(out, f"heroic_{_slug(r['run'])}", "Dungeons", f"Heroic: {r['run']}",
                f"Beat every boss in {r['run']} on heroic.", "epic", len(bosses_for(r, "heroic")),
                ("dungeon", r["run"], "heroic"))
+    from world.mythic import SEASON
+    wings = [r for r in runs if r.get("mythic")]
+    for r in wings:
+        _a(out, f"mythic_{_slug(r['run'])}", "Dungeons", f"Mythic: {r['run']}", f"Beat every boss in {r['run']} on mythic, the wing's two as well.", "legendary",
+           len(bosses_for(r, "mythic")), ("dungeon", r["run"], "mythic"))
+    for n, title in ((1, None), (4, None), (len(wings), "the Mythic")):
+        _a(out, f"mythics_{n if n < len(wings) else 'all'}", "Dungeons", f"{SEASON}: {n} of {len(wings)}",
+           f"Clear {'every dungeon' if n == len(wings) else 'one dungeon' if n == 1 else f'{n} different dungeons'} in {SEASON}.", "epic" if n < len(wings) else "legendary", n, ("mythics",), title)
     for n, title in ((5, None), (15, "the Delver"), (30, "the Unbroken")):
         _a(out, f"dungeons_{n}", "Dungeons", f"{n} Dungeons Cleared", f"Clear {n} different dungeons.",
            "rare", n, ("dungeons",), title)
@@ -838,6 +846,8 @@ def progress(a, player=None, party=None):
         if k == "raid_mounts":
             from world.collection import learned
             return sum(1 for x in RAID_MOUNT_IDS if learned(x))
+        if k == "mythics":
+            return sum(1 for a in all_achievements() if a["measure"][0] == "dungeon" and a["measure"][2] == "mythic" and done(a["id"]))
         if k == "dungeons":
             return sum(1 for aid in _ids_with("dungeon_") if done(aid))
         if k == "bond":

@@ -1,0 +1,55 @@
+# Mythic 1
+
+Kyle, 24 Dec 2026: "Mythic 1 are ilvl 73. For Dungeons a mix of affixes, new abilities, obviously some numbers etc....but new dungeon wings....so...a door opens, a rockslide clears, a hole opens up", and
+"we need a mythic currency similar to the heroic ones that let's people buy mythic gear".
+
+## What it is
+A mythic run is a heroic run with more on top, so everything that asks `world/heroic.active()` is right without knowing about it. `world/mythic.py` holds the rest.
+
+| | Heroic | Mythic 1 |
+|---|---|---|
+| Where | every dungeon | eight: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry |
+| Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
+| How often | once a market day | once a market day, counted apart from the heroic |
+| Bosses drop | item level 66 to 69, blue | item level 73, all epic, and the card says **Mythic** in bold green |
+| Trash and side chests | 63 | 70 |
+| Money | 5 Frontier Marks a boss | 5 Frontier Crowns a boss, and the Marks |
+| Bosses | their heroic fight | the same with one new ability each, and two more in the wing |
+| Affixes | none | three, the same on every mythic until the next market day |
+
+A mythic kill counts as a heroic one for quests, achievements and Storied chapters.
+
+## The wings
+Each opens off the old map by a door that's there on every run and shut on all but this one. Each is drawn as the shape of what it is (`tools/handbuilt_mythic_wings.py`).
+
+| Dungeon | What opens | The wing | Its two bosses |
+|---|---|---|---|
+| Ragefire Chasm | a rockslide's been pushed out from the other side | The Drained Lake, a lake of fire that's been let out like a bath | Old Scald, Who Kept It Warm; What Was Asleep on the Bottom |
+| Wailing Caverns | the roots let go | The Waking Side, an open eye where everybody's having the day that they dreamt | The Thousandth Sheep; The Dream With Nobody In It |
+| Shadowfang Keep | the cellar door | The Howling Cellar, a bottle on its side with a table laid for thirteen | The Cellarman, Who Only Sniffs; The Thirteenth Guest |
+| Blackfathom Deeps | the water goes out of a stair | The Dry Side, five aisles that meet at a well | The Last of the Tide; The One Holding Its Breath |
+| The Meridian Athenaeum | a bookcase swings | Late Returns, an open book | Miss Ondine Fell, the Late Desk; The Longest Overdue |
+| The Scarlet Cathedral | the little door behind the altar | The Confessional, a keyhole | The Father Who Heard It All; Everything You Ever Said in There |
+| Uldaman | a Titan door with no handle | The Empty Cell, a ring of guards round nobody | The Warden of an Empty Room; The Escapee, Back for Its Blanket |
+| The Gravity Foundry | a hatch in the ceiling | The Upside Floor, everything that's ever been dropped | The Hauler That Let Go; Inspector Vauss, Still Falling |
+
+## Affixes
+One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The
+dungeon door, the Atlas and the top of the map all say which ones are on.
+
+## New abilities
+`combat/encounters/mythic_twists.py`: one a boss, 67 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
+
+## The shelf
+The Frontier Quartermasters have a third line, Mythic, that takes Frontier Crowns: every drop of every mythic boss, as it drops. A chest's 50 Crowns, a ring's 30, a trinket's 60, a two-hander's 100. A full
+run pays 40 to 70. What's bought is bound, and Crowns can't be sold.
+
+## Numbers
+`data/balance/monster_difficulty.json` "mythic" is on top of heroic. `tools/sim_mythic.py` fits each boss to a careful party in item level 69 with buffs and consumables, under a different day's affixes each fight: about
+seven in ten for an ordinary boss, a bit over half for a wing's last.
+
+## Adding a dungeon
+1. A wing in `tools/handbuilt_mythic_wings.py` (the door in `OUTSIDE` needs three tiles of wall above it), and its people in `tools/mythic_wings_data.py`.
+2. A row in `world/mythic.WINGS` and the map's name in `world/zone_classification.DUNGEONS`.
+3. Scripts for the two bosses, and a twist for every old one.
+4. `tools/build_mythic.py`, then `tools/spread_boss_loot.py --write` and `tools/vary_clones.py --write`, bake, `tools/sim_mythic.py --wings` and `--old`, `tools/build_atlas_abilities.py`, three Storied rows, `tools/bake_zone_maps.py`, `tools/qa_mythic.py`.

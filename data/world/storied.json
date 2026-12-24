@@ -1722,6 +1722,143 @@
    ],
    "how": "prop"
   },
+  "fish_who_thinks_its_a_sword": {
+   "name": "Fish Who Thinks It's a Sword",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "sword_1h",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 41
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's been practising while the water was out. It's got quite good.",
+   "identity": "agility",
+   "icon_id": "gear_inv_sword_01",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 2.3,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "crit:strike",
+    "Swish",
+    "frost"
+   ],
+   "zone": "Blackfathom Deeps: The Dry Side",
+   "place": "The Arcade",
+   "x": 118,
+   "y": 21,
+   "scene": "You go to throw it back, and it goes stiff, and it points at the enemy.",
+   "asked": [
+    "The Arcade",
+    "anchor~barrel~cannon",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "last_bucket_of_the_old_sea": {
+   "name": "Last Bucket of the Old Sea",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 10,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "healing_power": 48
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's a very small whale in it. She's fine. She's thinking.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_5",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:mana",
+    "Mind, It's Full",
+    null
+   ],
+   "zone": "Blackfathom Deeps: The Dry Side",
+   "place": "The Hinge",
+   "x": 97,
+   "y": 74,
+   "scene": "It doesn't spill, whichever way you tip it. You try all of them.",
+   "asked": [
+    "The Hinge",
+    "column~statue~pillar",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "snorkel_of_the_priestess": {
+   "name": "Snorkel of the Priestess",
+   "slot": "head",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 26,
+    "agility": 18
+   },
+   "secondary_stats": {
+    "dodge_rating": 14
+   },
+   "armor_value": 215,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "She went down to have a word with it. She took this, and she didn't come back up, and she's still talking.",
+   "identity": "bear",
+   "icon_id": "gear_epic_head_leather_1",
+   "mix": {
+    "stamina": 0.5,
+    "agility": 0.32,
+    "dodge_rating": 0.18
+   },
+   "does": [
+    "hp_proc",
+    "Up Here for Thinking",
+    null
+   ],
+   "zone": "Blackfathom Deeps: The Dry Side",
+   "place": "The Well Court",
+   "x": 45,
+   "y": 108,
+   "scene": "It's on the edge of the well. It bubbles at you, crossly, until you've put it on.",
+   "asked": [
+    "The Well Court",
+    "clam~coral~statue",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "door_knocker_that_says_go_home": {
    "name": "Door Knocker That Says Go Home",
    "slot": "off_hand",
@@ -2681,7 +2818,7 @@
    ],
    "zone": "Burning Blade Coven",
    "place": "The Ritual Library",
-   "x": 86,
+   "x": 92,
    "y": 60,
    "scene": "It's been folded into a little boat and floated in a cold cup of tea.",
    "asked": [
@@ -3075,7 +3212,7 @@
    "sell_price": 486,
    "flavor_text": "He's been round it eleven times and he's sure there's another bite in it.",
    "identity": "agility",
-   "icon_id": "gear_inv_sword_01",
+   "icon_id": "gear_inv_sword_25",
    "weapon_damage_min": 26,
    "weapon_damage_max": 35,
    "attack_speed": 2.3,
@@ -4016,15 +4153,15 @@
    ],
    "zone": "Deathknell",
    "place": "The Weeping Pond",
-   "x": 17,
-   "y": 67,
+   "x": 32,
+   "y": 65,
    "scene": "It's hung on a reed to dry, and it's been there long enough to grow a snail.",
    "asked": [
     "The Weeping Pond",
     "pond~willow~grave",
     "uncommon"
    ],
-   "how": "prop"
+   "how": "place"
   },
   "kodo_that_walked_here_to_die_and_didnt": {
    "name": "Kodo That Walked Here to Die and Didn't",
@@ -5511,7 +5648,7 @@
    "sell_price": 259,
    "flavor_text": "It was somebody's sword right up until lunch.",
    "identity": "strength",
-   "icon_id": "gear_inv_sword_25",
+   "icon_id": "gear_inv_sword_45",
    "weapon_damage_min": 23,
    "weapon_damage_max": 31,
    "attack_speed": 2.6,
@@ -7475,7 +7612,7 @@
    "sell_price": 3920,
    "flavor_text": "You'll be pleased to hear that the best one's still on.",
    "identity": "strength",
-   "icon_id": "gear_inv_sword_45",
+   "icon_id": "gear_inv_sword_43",
    "weapon_damage_min": 87,
    "weapon_damage_max": 118,
    "attack_speed": 3.5,
@@ -9734,7 +9871,7 @@
    "sell_price": 10396,
    "flavor_text": "It's been handed in on nine worlds. It just doesn't like being left.",
    "identity": "bear",
-   "icon_id": "gear_inv_sword_22",
+   "icon_id": "gear_inv_sword_07",
    "weapon_damage_min": 99,
    "weapon_damage_max": 135,
    "attack_speed": 2.2,
@@ -9954,7 +10091,7 @@
    "sell_price": 30,
    "flavor_text": "Hesper Kade has said \"again\" to this sword four hundred times.",
    "identity": "agility",
-   "icon_id": "gear_inv_sword_07",
+   "icon_id": "gear_inv_sword_39",
    "weapon_damage_min": 11,
    "weapon_damage_max": 16,
    "attack_speed": 2.2,
@@ -11471,7 +11608,7 @@
    "sell_price": 2069,
    "flavor_text": "By the time you've cut the path, it's grown back behind you.",
    "identity": "agility",
-   "icon_id": "gear_inv_sword_39",
+   "icon_id": "gear_inv_sword_01",
    "weapon_damage_min": 47,
    "weapon_damage_max": 63,
    "attack_speed": 2.4,
@@ -12158,6 +12295,139 @@
    ],
    "how": "place"
   },
+  "troggs_swimming_certificate": {
+   "name": "Trogg's Swimming Certificate",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 15,
+    "agility": 10
+   },
+   "secondary_stats": {
+    "dodge_rating": 8
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "He was the only one who ever passed. It was a lake of lava.",
+   "identity": "bear",
+   "icon_id": "gear_inv_jewelry_necklace_08",
+   "mix": {
+    "stamina": 0.5,
+    "agility": 0.32,
+    "dodge_rating": 0.18
+   },
+   "does": [
+    "dodge:mend",
+    "Ten Whole Strokes",
+    null
+   ],
+   "zone": "Ragefire Chasm: The Drained Lake",
+   "place": "The Old Shore",
+   "x": 51,
+   "y": 110,
+   "scene": "It's a flat stone on a string with a wavy line scratched on it. One corner's melted.",
+   "asked": [
+    "The Old Shore",
+    "tent~crate~rack",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "plug_on_a_chain": {
+   "name": "Plug on a Chain",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "mace_2h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 21,
+    "stamina": 12
+   },
+   "secondary_stats": {
+    "attack_power": 54
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "Somebody was told not to touch it.",
+   "identity": "strength",
+   "icon_id": "gear_epic_mace_2h_1",
+   "weapon_damage_min": 182,
+   "weapon_damage_max": 247,
+   "attack_speed": 3.7,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.34
+   },
+   "does": [
+    "swing:strike",
+    "Down It All Goes",
+    "fire"
+   ],
+   "zone": "Ragefire Chasm: The Drained Lake",
+   "place": "The Lake Bed",
+   "x": 89,
+   "y": 52,
+   "scene": "It's as big as a cartwheel, and the chain's still hot. You give it a swing. It gurgles.",
+   "asked": [
+    "The Lake Bed",
+    "cart~fissure~pillar",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "kettle_old_scald_never_got_to_drink": {
+   "name": "Kettle Old Scald Never Got to Drink",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 47
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "He made it before the plug went. It'd just got to the right temperature.",
+   "identity": "healer",
+   "icon_id": "gear_epic_trinket_2",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "hp_use",
+    "Milk and Two Rocks",
+    null
+   ],
+   "zone": "Ragefire Chasm: The Drained Lake",
+   "place": "The Overflow",
+   "x": 12,
+   "y": 22,
+   "scene": "You lift the lid. It's still too hot. It's been too hot for nine thousand years.",
+   "asked": [
+    "The Overflow",
+    "vent~stalagmite~pool",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "fishmonger_gribbles_loudest_fish": {
    "name": "Fishmonger Gribble's Loudest Fish",
    "slot": "main_hand",
@@ -12579,7 +12849,7 @@
    "sell_price": 4380,
    "flavor_text": "He's blown it only once. You can still see where the village was.",
    "identity": "strength",
-   "icon_id": "gear_inv_jewelry_necklace_05",
+   "icon_id": "gear_inv_jewelry_necklace_10",
    "mix": {
     "strength": 0.42,
     "stamina": 0.24,
@@ -13252,7 +13522,7 @@
    "sell_price": 2743,
    "flavor_text": "He crossed the line first. The car was second.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_necklace_10",
+   "icon_id": "gear_inv_jewelry_amulet_05",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -13648,7 +13918,7 @@
    "sell_price": 3484,
    "flavor_text": "The stone had one name on it. This has the one his mother used.",
    "identity": "strength",
-   "icon_id": "gear_inv_jewelry_necklace_10",
+   "icon_id": "gear_inv_jewelry_necklace_05",
    "mix": {
     "strength": 0.36,
     "intellect": 0.2,
@@ -13800,6 +14070,143 @@
    "asked": [
     "Gallery of Treasures",
     "pyre~harp~chair",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "cushion_from_the_listening_side": {
+   "name": "Cushion From the Listening Side",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 60,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's got two dents in it, and thirty years of other people's Thursdays.",
+   "identity": "healer",
+   "icon_id": "gear_inv_misc_cape_04",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "Comfortable, Are We",
+    null
+   ],
+   "zone": "Scarlet Monastery: The Confessional",
+   "place": "The Booths",
+   "x": 87,
+   "y": 142,
+   "scene": "You pick it up, and it sighs.",
+   "asked": [
+    "The Booths",
+    "wardrobe~bench~candelabra",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "sin_you_can_keep_in_a_pocket": {
+   "name": "Sin You Can Keep in a Pocket",
+   "slot": "ring",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_int_hybrid",
+   "primary_stats": {
+    "strength": 15,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 39
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It was somebody's favourite. They came back every week to tell it again.",
+   "identity": "strength",
+   "icon_id": "gear_epic_ring_of_the_long_breath",
+   "mix": {
+    "strength": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.167,
+    "attack_power": 0.2,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "kill:stat",
+    "It Was Only a Small One",
+    "attack_power"
+   ],
+   "zone": "Scarlet Monastery: The Confessional",
+   "place": "The Listening Hole",
+   "x": 46,
+   "y": 106,
+   "scene": "It's warm, and it's round, and it giggles.",
+   "asked": [
+    "The Listening Hole",
+    "statue~wardrobe~candelabra",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "plunger_of_the_lord": {
+   "name": "Plunger of the Lord",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "agi_int_hybrid",
+   "primary_stats": {
+    "agility": 25,
+    "intellect": 21
+   },
+   "secondary_stats": {
+    "attack_power": 74
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's a man who comes about the pipe. He's never spoken of it, and he's never had to confess anything either.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_staff_21",
+   "weapon_damage_min": 57,
+   "weapon_damage_max": 77,
+   "attack_speed": 3.3,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.36,
+    "intellect": 0.2,
+    "stamina": 0.18,
+    "attack_power": 0.26
+   },
+   "does": [
+    "swing:slow",
+    "Unblocks the Soul",
+    null
+   ],
+   "zone": "Scarlet Monastery: The Confessional",
+   "place": "The Round of It",
+   "x": 94,
+   "y": 17,
+   "scene": "It's propped against the pipe with a little card. The card says, 'Every second Tuesday.'",
+   "asked": [
+    "The Round of It",
+    "sewer~column~candelabra",
     "rare"
    ],
    "how": "prop"
@@ -14428,6 +14835,137 @@
    ],
    "how": "prop"
   },
+  "bottle_marked_mother": {
+   "name": "Bottle Marked 'Mother'",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_int_hybrid",
+   "primary_stats": {
+    "agility": 13,
+    "intellect": 11
+   },
+   "secondary_stats": {
+    "attack_power": 39
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "He never uncorked this one. There's no dust on it at all.",
+   "identity": "hunter",
+   "icon_id": "gear_epic_trinket_4",
+   "mix": {
+    "agility": 0.36,
+    "intellect": 0.2,
+    "stamina": 0.18,
+    "attack_power": 0.26
+   },
+   "does": [
+    "sp_use",
+    "Don't",
+    null
+   ],
+   "zone": "Shadowfang Keep: The Howling Cellar",
+   "place": "The Neck",
+   "x": 43,
+   "y": 78,
+   "scene": "You turn it to the light. It isn't howling. It's humming something.",
+   "asked": [
+    "The Neck",
+    "keg~barrel~tap",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "place_card_chewed": {
+   "name": "Place Card, Chewed",
+   "slot": "ring",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 12,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It says who's to sit there. Nobody can read it, and nobody's going to ask her.",
+   "identity": "agility",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "swing:drain",
+    "Yours, I Think",
+    null
+   ],
+   "zone": "Shadowfang Keep: The Howling Cellar",
+   "place": "The Bottle",
+   "x": 129,
+   "y": 34,
+   "scene": "It's folded into a ring, and it's damp.",
+   "asked": [
+    "The Bottle",
+    "gargoyle~candelabra~table",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "cloak_from_the_bottom_of_the_barrel": {
+   "name": "Cloak From the Bottom of the Barrel",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 15,
+    "agility": 10
+   },
+   "secondary_stats": {
+    "dodge_rating": 8
+   },
+   "armor_value": 60,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's been in there for eleven years, and it's come up beautifully.",
+   "identity": "bear",
+   "icon_id": "gear_inv_misc_cape_06",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "hit:ward",
+    "A Bit Corked",
+    null
+   ],
+   "zone": "Shadowfang Keep: The Howling Cellar",
+   "place": "The Dregs",
+   "x": 146,
+   "y": 49,
+   "scene": "You reach in up to the shoulder. Something hands it to you.",
+   "asked": [
+    "The Dregs",
+    "coffin~barrel~web",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "altar_cloth_one_careful_owner": {
    "name": "Altar Cloth, One Careful Owner",
    "slot": "legs",
@@ -14580,7 +15118,7 @@
    "sell_price": 2327,
    "flavor_text": "It's a swordfish. It's taken the name seriously.",
    "identity": "strength",
-   "icon_id": "gear_inv_sword_01",
+   "icon_id": "gear_inv_sword_25",
    "weapon_damage_min": 49,
    "weapon_damage_max": 67,
    "attack_speed": 2.6,
@@ -14669,7 +15207,7 @@
    "sell_price": 427,
    "flavor_text": "It's what the farm's named after. It's also all the farm ever made.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_26",
+   "icon_id": "gear_inv_jewelry_ring_04",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -14758,7 +15296,7 @@
    "sell_price": 1280,
    "flavor_text": "It shows a white light to bring you in, and a green one for the other passengers.",
    "identity": "caster",
-   "icon_id": "gear_inv_staff_21",
+   "icon_id": "gear_inv_staff_07",
    "weapon_damage_min": 22,
    "weapon_damage_max": 30,
    "attack_speed": 3.2,
@@ -14844,7 +15382,7 @@
    "sell_price": 190,
    "flavor_text": "Inside, in much smaller letters, it says \"Mister Bitey\".",
    "identity": "strength",
-   "icon_id": "gear_inv_jewelry_necklace_05",
+   "icon_id": "gear_inv_jewelry_necklace_09",
    "mix": {
     "strength": 0.42,
     "stamina": 0.24,
@@ -15069,7 +15607,7 @@
    "sell_price": 9331,
    "flavor_text": "The Bear's had three legs for an age, and everybody's been too kind to say so.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_15",
+   "icon_id": "gear_inv_jewelry_ring_23",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -15155,7 +15693,7 @@
    "sell_price": 919,
    "flavor_text": "Every entry says SOON.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_5",
+   "icon_id": "gear_inv_tome_3",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -15471,7 +16009,7 @@
    "sell_price": 1094,
    "flavor_text": "He's tried to spend it nine times. It's always back by morning.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_amulet_05",
+   "icon_id": "gear_inv_jewelry_necklace_08",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -16150,7 +16688,7 @@
    "sell_price": 10764,
    "flavor_text": "He rang it till his arm dropped off, and then he rang it with the other one.",
    "identity": "strength",
-   "icon_id": "gear_inv_jewelry_necklace_08",
+   "icon_id": "gear_inv_jewelry_necklace_09",
    "mix": {
     "strength": 0.36,
     "intellect": 0.2,
@@ -16378,7 +16916,7 @@
    "sell_price": 3484,
    "flavor_text": "It was coming straight down, and then it saw something better.",
    "identity": "strength",
-   "icon_id": "gear_inv_sword_25",
+   "icon_id": "gear_inv_sword_45",
    "weapon_damage_min": 61,
    "weapon_damage_max": 83,
    "attack_speed": 2.5,
@@ -16601,7 +17139,7 @@
    "sell_price": 1489,
    "flavor_text": "It holds the heat, and it holds on to the endings.",
    "identity": "healer",
-   "icon_id": "gear_inv_misc_cape_04",
+   "icon_id": "gear_inv_misc_cape_21",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -17355,7 +17893,7 @@
    "sell_price": 6771,
    "flavor_text": "It's a drawing tool. She sharpened it because people kept borrowing it.",
    "identity": "agility",
-   "icon_id": "gear_inv_sword_45",
+   "icon_id": "gear_inv_sword_23",
    "weapon_damage_min": 82,
    "weapon_damage_max": 111,
    "attack_speed": 2.3,
@@ -17457,8 +17995,8 @@
    ],
    "zone": "The Amber Run",
    "place": "The Drip Hall",
-   "x": 51,
-   "y": 41,
+   "x": 54,
+   "y": 39,
    "scene": "It's in a perfect yellow bead, and it's still got lunch in it.",
    "asked": [
     "The Drip Hall",
@@ -18199,7 +18737,7 @@
    "sell_price": 2880,
    "flavor_text": "Somebody carved a heart in this tree. Somebody else came back later and carved YES.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_necklace_07",
+   "icon_id": "gear_inv_jewelry_amulet_05",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -18296,8 +18834,8 @@
    ],
    "zone": "The Bakunawa's Cradle",
    "place": "The Moon-Pool",
-   "x": 46,
-   "y": 61,
+   "x": 43,
+   "y": 60,
    "scene": "Lolo Teodoro bangs a pot, and she lets go of it, slowly, right into your hands.",
    "asked": [
     "The Moon-Pool",
@@ -18416,7 +18954,7 @@
    "sell_price": 6771,
    "flavor_text": "It's one crumb a day per sailor. They all pay it.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_ring_23",
+   "icon_id": "gear_inv_jewelry_ring_02",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -18554,7 +19092,7 @@
    "sell_price": 5379,
    "flavor_text": "She's stone, and it's stone too. It floated all the way to the floor.",
    "identity": "strength",
-   "icon_id": "gear_inv_misc_cape_21",
+   "icon_id": "gear_inv_misc_cape_06",
    "mix": {
     "strength": 0.36,
     "intellect": 0.2,
@@ -19232,7 +19770,7 @@
    "sell_price": 4377,
    "flavor_text": "It's a white flag on one side and a skull on the other. It depends how it's going.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_amulet_05",
+   "icon_id": "gear_inv_jewelry_necklace_10",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -19989,7 +20527,7 @@
    "sell_price": 7068,
    "flavor_text": "It doesn't fly. It does hover a little when it's been insulted.",
    "identity": "agility",
-   "icon_id": "gear_inv_misc_cape_06",
+   "icon_id": "gear_inv_misc_cape_12",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -20302,7 +20840,7 @@
    "sell_price": 8652,
    "flavor_text": "They made him to lift stones. Nobody was ready.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_necklace_10",
+   "icon_id": "gear_inv_jewelry_necklace_05",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -20345,7 +20883,7 @@
    "sell_price": 2880,
    "flavor_text": "It holds up a city, and it'd like a thank you.",
    "identity": "tank",
-   "icon_id": "gear_inv_jewelry_necklace_10",
+   "icon_id": "gear_inv_jewelry_necklace_05",
    "mix": {
     "stamina": 0.5,
     "strength": 0.28,
@@ -20488,8 +21026,8 @@
    ],
    "zone": "The Challenger Deep",
    "place": "The Snailfish Shoals",
-   "x": 80,
-   "y": 21,
+   "x": 82,
+   "y": 22,
    "scene": "He loops round your neck like a scarf. He's never met anybody warm before.",
    "asked": [
     "The Snailfish Shoals",
@@ -20609,7 +21147,7 @@
    "sell_price": 8988,
    "flavor_text": "It took eleven hundred years to learn one note, and it comes in late.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_necklace_05",
+   "icon_id": "gear_inv_jewelry_necklace_09",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -21149,7 +21687,7 @@
    "sell_price": 760,
    "flavor_text": "The way in is ten right turns. This is how you leave.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_02",
+   "icon_id": "gear_inv_jewelry_ring_26",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -21418,7 +21956,7 @@
    "sell_price": 1843,
    "flavor_text": "He says that a hedge can smell fear.",
    "identity": "agility",
-   "icon_id": "gear_inv_sword_07",
+   "icon_id": "gear_inv_sword_42",
    "weapon_damage_min": 47,
    "weapon_damage_max": 64,
    "attack_speed": 2.3,
@@ -21643,7 +22181,7 @@
    "sell_price": 5120,
    "flavor_text": "He's a very low sort of count.",
    "identity": "bear",
-   "icon_id": "gear_inv_misc_cape_12",
+   "icon_id": "gear_inv_misc_cape_16",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -22158,7 +22696,7 @@
    "sell_price": 10764,
    "flavor_text": "The roofs are at your feet. There's smoke coming out of that one.",
    "identity": "caster",
-   "icon_id": "gear_inv_staff_10",
+   "icon_id": "gear_inv_staff_02",
    "weapon_damage_min": 55,
    "weapon_damage_max": 75,
    "attack_speed": 3.3,
@@ -22361,8 +22899,8 @@
    ],
    "zone": "The Drowned Idols",
    "place": "The Last God's Isle",
-   "x": 56,
-   "y": 33,
+   "x": 59,
+   "y": 36,
    "scene": "There's one biscuit in it, and it's fresh.",
    "asked": [
     "The Last God's Isle",
@@ -22805,7 +23343,7 @@
    "sell_price": 11520,
    "flavor_text": "There was one lungful left between six handmaids. They're all still sharing it.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_amulet_05",
+   "icon_id": "gear_inv_jewelry_necklace_08",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -23401,8 +23939,8 @@
    ],
    "zone": "The Eight Lakes",
    "place": "The Eighth Lake",
-   "x": 80,
-   "y": 64,
+   "x": 79,
+   "y": 63,
    "scene": "You fill your cupped hands, and that's all of it. It's still a mile across.",
    "asked": [
     "The Eighth Lake",
@@ -23431,7 +23969,7 @@
    "sell_price": 11520,
    "flavor_text": "She's never lost. He's lost sometimes. She comes and finds him.",
    "identity": "hunter",
-   "icon_id": "gear_inv_jewelry_necklace_08",
+   "icon_id": "gear_inv_jewelry_amulet_05",
    "mix": {
     "agility": 0.36,
     "intellect": 0.2,
@@ -23618,7 +24156,7 @@
    "sell_price": 3484,
    "flavor_text": "It's the thin one. It was a hard winter, and everybody shared.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_ring_15",
+   "icon_id": "gear_inv_jewelry_ring_26",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -24054,7 +24592,7 @@
    "sell_price": 10764,
    "flavor_text": "It goes click, and then it goes clickclickclick, and then you go.",
    "identity": "hunter",
-   "icon_id": "gear_inv_jewelry_necklace_08",
+   "icon_id": "gear_inv_jewelry_amulet_05",
    "mix": {
     "agility": 0.36,
     "intellect": 0.2,
@@ -24592,7 +25130,7 @@
    "sell_price": 11520,
    "flavor_text": "Everybody at the table's got one. It's a very friendly game.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_26",
+   "icon_id": "gear_inv_jewelry_ring_31",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -24787,8 +25325,8 @@
    ],
    "zone": "The Flaming Cliffs",
    "place": "The Egg Ledges",
-   "x": 7,
-   "y": 85,
+   "x": 13,
+   "y": 81,
    "scene": "Her arms are still round the nest. She lets you have one bit of shell, to show people.",
    "asked": [
     "The Egg Ledges",
@@ -24817,7 +25355,7 @@
    "sell_price": 10764,
    "flavor_text": "They're only a bit flat.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_amulet_05",
+   "icon_id": "gear_inv_jewelry_necklace_10",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -25094,7 +25632,7 @@
    ],
    "zone": "The Forgotten Coast",
    "place": "Ruins of Isildien",
-   "x": 121,
+   "x": 123,
    "y": 55,
    "scene": "It's been bent out to fit a much bigger head. There's a flower tucked in it.",
    "asked": [
@@ -25483,7 +26021,7 @@
    "sell_price": 8323,
    "flavor_text": "It's got OUT on one side and IN on the other.",
    "identity": "strength",
-   "icon_id": "gear_inv_sword_30",
+   "icon_id": "gear_inv_sword_39",
    "weapon_damage_min": 121,
    "weapon_damage_max": 164,
    "attack_speed": 3.6,
@@ -25850,8 +26388,8 @@
    ],
    "zone": "The Glow Plains",
    "place": "The Trench Mouth",
-   "x": 85,
-   "y": 123,
+   "x": 131,
+   "y": 124,
    "scene": "It's a stopwatch. It's on nine hours. She waves from the edge without turning round.",
    "asked": [
     "The Trench Mouth",
@@ -25980,8 +26518,8 @@
    ],
    "zone": "The Gorge Rim",
    "place": "The Glacier Tongue",
-   "x": 40,
-   "y": 6,
+   "x": 42,
+   "y": 18,
    "scene": "It's a scarf. It was tied round him to pull with. They got him off in the spring.",
    "asked": [
     "The Glacier Tongue",
@@ -26267,6 +26805,140 @@
     "The Great Slip",
     "warship~cradle~lift",
     "rare"
+   ],
+   "how": "prop"
+  },
+  "spanner_everybody_looked_for": {
+   "name": "Spanner Everybody Looked For",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 41
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "Two men stopped speaking over this. It'd fallen up.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 2.6,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.34
+   },
+   "does": [
+    "swing:strike",
+    "Who Had It Last",
+    "physical"
+   ],
+   "zone": "The Gravity Foundry: The Upside Floor",
+   "place": "Dropped Stock",
+   "x": 41,
+   "y": 91,
+   "scene": "It's lying on the ceiling with four hundred others. This one's got a name scratched on it, and then another name, and then a rude one.",
+   "asked": [
+    "Dropped Stock",
+    "crucible~furnace~bench~conveyor",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "haulers_last_good_rivet": {
+   "name": "Hauler's Last Good Rivet",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 17,
+    "strength": 7
+   },
+   "secondary_stats": {
+    "defense_rating": 13
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It was the only one that did.",
+   "identity": "tank",
+   "icon_id": "gear_inv_jewelry_talisman_12",
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "hit:stat",
+    "It'll Hold",
+    "armor"
+   ],
+   "zone": "The Gravity Foundry: The Upside Floor",
+   "place": "The Big Plate",
+   "x": 40,
+   "y": 21,
+   "scene": "It's stuck in the floor. You pull, and the whole plate creaks, and you say sorry to it.",
+   "asked": [
+    "The Big Plate",
+    "crane~coil~ribs",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "inspector_vausss_left_shoe": {
+   "name": "Inspector Vauss's Left Shoe",
+   "slot": "feet",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 17,
+    "stamina": 10
+   },
+   "secondary_stats": {
+    "attack_power": 44
+   },
+   "armor_value": 176,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "He's asked for it back every time that he's gone past.",
+   "identity": "agility",
+   "icon_id": "gear_epic_feet_leather_1",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "dodge:stat",
+    "Size Nine, Still Going",
+    "haste"
+   ],
+   "zone": "The Gravity Foundry: The Upside Floor",
+   "place": "The Last Landing",
+   "x": 134,
+   "y": 33,
+   "scene": "You wait two minutes. It comes by at head height, and you catch it, and a long way off somebody says, \"Oh, thank goodness.\"",
+   "asked": [
+    "The Last Landing",
+    "pillar~construct~crane",
+    "epic"
    ],
    "how": "prop"
   },
@@ -26566,7 +27238,7 @@
    "sell_price": 540,
    "flavor_text": "It rang thirteen, once, and then it hit the roof.",
    "identity": "strength",
-   "icon_id": "gear_inv_mace_11",
+   "icon_id": "gear_inv_mace_16",
    "weapon_damage_min": 29,
    "weapon_damage_max": 40,
    "attack_speed": 2.8,
@@ -26765,7 +27437,7 @@
    "zone": "The Hedgewild",
    "place": "The Folly",
    "x": 59,
-   "y": 45,
+   "y": 44,
    "scene": "They're lying at the feet of a leafy bear that's missing exactly one ear.",
    "asked": [
     "The Folly",
@@ -26794,7 +27466,7 @@
    "sell_price": 2000,
    "flavor_text": "She waves at you from the next walk over, and there isn't a next walk over.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_necklace_10",
+   "icon_id": "gear_inv_jewelry_necklace_05",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -26880,7 +27552,7 @@
    "sell_price": 8000,
    "flavor_text": "You say thank you out loud, to a rock, and you mean it. That's all they ever wanted.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_talisman_12",
+   "icon_id": "gear_inv_jewelry_talisman_08",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -26966,7 +27638,7 @@
    "sell_price": 7068,
    "flavor_text": "Scout Longstride can call a hawk down with one, or a husband.",
    "identity": "hunter",
-   "icon_id": "gear_inv_jewelry_necklace_05",
+   "icon_id": "gear_inv_jewelry_necklace_10",
    "mix": {
     "agility": 0.36,
     "intellect": 0.2,
@@ -27137,7 +27809,7 @@
    "sell_price": 11520,
    "flavor_text": "Everybody else is learning to conquer. Somebody left a ball of wool down here.",
    "identity": "healer",
-   "icon_id": "gear_inv_misc_cape_09",
+   "icon_id": "gear_inv_misc_cape_20",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -27495,7 +28167,7 @@
    "sell_price": 11520,
    "flavor_text": "It was left here for whoever came, by whoever was here first.",
    "identity": "hunter",
-   "icon_id": "gear_inv_jewelry_talisman_08",
+   "icon_id": "gear_inv_jewelry_talisman_01",
    "mix": {
     "agility": 0.36,
     "intellect": 0.2,
@@ -27581,7 +28253,7 @@
    "sell_price": 3351,
    "flavor_text": "She'd been in there since before there were trolls. She was not happy.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_16",
+   "icon_id": "gear_inv_jewelry_ring_23",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -27670,7 +28342,7 @@
    "sell_price": 11520,
    "flavor_text": "\"Bridge, are you there? Bridge?\" It's been ever so patient.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_amulet_05",
+   "icon_id": "gear_inv_jewelry_necklace_08",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -27713,7 +28385,7 @@
    "sell_price": 11520,
    "flavor_text": "It stops an engine from running away with itself. You could do with one.",
    "identity": "strength",
-   "icon_id": "gear_inv_jewelry_talisman_01",
+   "icon_id": "gear_inv_jewelry_talisman_09",
    "mix": {
     "strength": 0.42,
     "stamina": 0.24,
@@ -27889,7 +28561,7 @@
    "sell_price": 5916,
    "flavor_text": "It's from her first. He's forty feet long now, and he doesn't write.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_talisman_09",
+   "icon_id": "gear_inv_jewelry_talisman_12",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -27932,7 +28604,7 @@
    "sell_price": 3193,
    "flavor_text": "The wind took everything else. It held on.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_necklace_08",
+   "icon_id": "gear_inv_jewelry_necklace_10",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -28018,7 +28690,7 @@
    "sell_price": 3040,
    "flavor_text": "\"AAAAAAAAH\" said the mountain.",
    "identity": "healer",
-   "icon_id": "gear_inv_staff_02",
+   "icon_id": "gear_inv_staff_28",
    "weapon_damage_min": 30,
    "weapon_damage_max": 41,
    "attack_speed": 3.2,
@@ -28415,7 +29087,7 @@
    "sell_price": 10035,
    "flavor_text": "There's nothing after the step.",
    "identity": "tank",
-   "icon_id": "gear_inv_misc_cape_12",
+   "icon_id": "gear_inv_misc_cape_04",
    "mix": {
     "stamina": 0.5,
     "strength": 0.28,
@@ -28458,7 +29130,7 @@
    "sell_price": 10035,
    "flavor_text": "It keeps a city the right way up. It's very good in an argument.",
    "identity": "strength",
-   "icon_id": "gear_inv_sword_39",
+   "icon_id": "gear_inv_sword_06",
    "weapon_damage_min": 98,
    "weapon_damage_max": 132,
    "attack_speed": 2.8,
@@ -28554,7 +29226,7 @@
    "sell_price": 11520,
    "flavor_text": "It grows two feet a day. You'll want to keep moving.",
    "identity": "bear",
-   "icon_id": "gear_inv_misc_cape_20",
+   "icon_id": "gear_inv_misc_cape_19",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -28913,7 +29585,7 @@
    "sell_price": 11520,
    "flavor_text": "She knows. She knows. It's the principle.",
    "identity": "caster",
-   "icon_id": "gear_inv_sword_06",
+   "icon_id": "gear_inv_sword_01",
    "weapon_damage_min": 104,
    "weapon_damage_max": 141,
    "attack_speed": 2.3,
@@ -28930,8 +29602,8 @@
    ],
    "zone": "The Lantern Trench",
    "place": "The Ghost's Hollow",
-   "x": 37,
-   "y": 56,
+   "x": 35,
+   "y": 55,
    "scene": "She opens it. It's a jellyfish. She doesn't mind.",
    "asked": [
     "The Ghost's Hollow",
@@ -29099,7 +29771,7 @@
    "sell_price": 924,
    "flavor_text": "It was the biggest one they'd ever found. Now it's the two biggest halves.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_23",
+   "icon_id": "gear_inv_jewelry_ring_26",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -29186,7 +29858,7 @@
    "sell_price": 7683,
    "flavor_text": "It's been weighed with a thumb on the scale. The thumb's included.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_talisman_09",
+   "icon_id": "gear_inv_jewelry_talisman_12",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -29323,7 +29995,7 @@
    "sell_price": 11520,
    "flavor_text": "She counts out your change, and then she puts something extra in. Every time. There's hardly anything left on the shelf.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_talisman_12",
+   "icon_id": "gear_inv_jewelry_talisman_08",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -29410,7 +30082,7 @@
    "sell_price": 1280,
    "flavor_text": "She opened the book, and it yawned.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_necklace_10",
+   "icon_id": "gear_inv_jewelry_amulet_05",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -29453,7 +30125,7 @@
    "sell_price": 2163,
    "flavor_text": "One tap for no. There isn't a tap for yes.",
    "identity": "strength",
-   "icon_id": "gear_inv_mace_16",
+   "icon_id": "gear_inv_mace_11",
    "weapon_damage_min": 50,
    "weapon_damage_max": 68,
    "attack_speed": 2.8,
@@ -29543,7 +30215,7 @@
    "sell_price": 3276,
    "flavor_text": "The rest of the choir went home. She's still going.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_amulet_05",
+   "icon_id": "gear_inv_jewelry_necklace_10",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -30071,7 +30743,7 @@
    "sell_price": 3847,
    "flavor_text": "It counts the ones you've climbed. It doesn't tell you how many there are.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_talisman_08",
+   "icon_id": "gear_inv_jewelry_talisman_12",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -30160,7 +30832,7 @@
    "sell_price": 627,
    "flavor_text": "It fell up. She had to get a ladder and put it back.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_talisman_05",
+   "icon_id": "gear_inv_jewelry_talisman_01",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -30245,7 +30917,7 @@
    "sell_price": 11520,
    "flavor_text": "They'd done the horse, the spider and the table. It was a long day.",
    "identity": "bear",
-   "icon_id": "gear_inv_mace_11",
+   "icon_id": "gear_inv_mace_07",
    "weapon_damage_min": 104,
    "weapon_damage_max": 141,
    "attack_speed": 2.7,
@@ -30338,7 +31010,7 @@
    "sell_price": 10764,
    "flavor_text": "He'd got it written, witnessed and carved. They raised him anyway. He's livid.",
    "identity": "tank",
-   "icon_id": "gear_inv_jewelry_necklace_10",
+   "icon_id": "gear_inv_jewelry_necklace_07",
    "mix": {
     "stamina": 0.5,
     "strength": 0.28,
@@ -30515,7 +31187,7 @@
    "sell_price": 760,
    "flavor_text": "Forty years of notes about the dark, and all of them wrong.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_talisman_01",
+   "icon_id": "gear_inv_jewelry_talisman_09",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -30535,6 +31207,138 @@
     "The Observatory Dome",
     "telescope~orrery",
     "uncommon"
+   ],
+   "how": "prop"
+  },
+  "excuse_nobodyd_thought_of": {
+   "name": "Excuse Nobody'd Thought Of",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 17
+   },
+   "secondary_stats": {
+    "spell_power": 39
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "Miss Fell framed it. She fined him as well.",
+   "identity": "caster",
+   "icon_id": "gear_epic_trinket_2",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.5
+   },
+   "does": [
+    "spell:mark",
+    "The Dog Was the Book",
+    null
+   ],
+   "zone": "The Meridian Athenaeum: Late Returns",
+   "place": "The Left-Hand Page",
+   "x": 10,
+   "y": 15,
+   "scene": "It's in a frame on the wall. You read it, and you have to go and sit down for a bit.",
+   "asked": [
+    "The Left-Hand Page",
+    "shelf~bookcase~lectern",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "miss_fells_good_pencil": {
+   "name": "Miss Fell's Good Pencil",
+   "slot": "ranged",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 13
+   },
+   "secondary_stats": {
+    "spell_power": 30
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "You can borrow it. You can't take it away.",
+   "identity": "caster",
+   "icon_id": "gear_inv_wand_05",
+   "weapon_damage_min": 88,
+   "weapon_damage_max": 120,
+   "attack_speed": 1.7,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:strike",
+    "Underlined",
+    "arcane"
+   ],
+   "zone": "The Meridian Athenaeum: Late Returns",
+   "place": "The Fold",
+   "x": 73,
+   "y": 45,
+   "scene": "It's on a bit of string. You cut the string. Every head in the queue turns round.",
+   "asked": [
+    "The Fold",
+    "clock~candelabrum~desk",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "card_with_one_name_on_it_forty_times": {
+   "name": "Card With One Name on It Forty Times",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 51
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "He came in every fortnight for six hundred years to have it stamped.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_1",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:share",
+    "Renewed",
+    null
+   ],
+   "zone": "The Meridian Athenaeum: Late Returns",
+   "place": "The Right-Hand Page",
+   "x": 145,
+   "y": 15,
+   "scene": "It's a library card. It's as long as your arm.",
+   "asked": [
+    "The Right-Hand Page",
+    "book~shelf~bookcase",
+    "rare"
    ],
    "how": "prop"
   },
@@ -30600,7 +31404,7 @@
    "sell_price": 1843,
    "flavor_text": "It got forty out of a hundred and one very surprised look.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_talisman_09",
+   "icon_id": "gear_inv_jewelry_talisman_13",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -30780,7 +31584,7 @@
    "sell_price": 11520,
    "flavor_text": "She sleeps, she has a bath, and she sits on this bench and doesn't look at anything.",
    "identity": "agility",
-   "icon_id": "gear_inv_misc_cape_04",
+   "icon_id": "gear_inv_misc_cape_21",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -30879,8 +31683,8 @@
    ],
    "zone": "The Moonless Glade",
    "place": "The Twisted Hollow",
-   "x": 88,
-   "y": 34,
+   "x": 90,
+   "y": 33,
    "scene": "They're worn right through on one side, and they start off without you.",
    "asked": [
     "The Twisted Hollow",
@@ -30952,7 +31756,7 @@
    "sell_price": 4750,
    "flavor_text": "He'd found the biggest spring in the desert. He was looking for silver.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_talisman_07",
+   "icon_id": "gear_inv_jewelry_talisman_12",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -31038,7 +31842,7 @@
    "sell_price": 11520,
    "flavor_text": "They couldn't work out what it was, so they put it on the top shelf and wrote that it was dead.",
    "identity": "strength",
-   "icon_id": "gear_inv_jewelry_talisman_13",
+   "icon_id": "gear_inv_jewelry_talisman_12",
    "mix": {
     "strength": 0.36,
     "intellect": 0.2,
@@ -31534,7 +32338,7 @@
    "sell_price": 10035,
    "flavor_text": "One turn a day, or the stars stop. She had flu in the autumn, and nobody's asked about October.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_ring_19",
+   "icon_id": "gear_inv_jewelry_ring_02",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -31577,7 +32381,7 @@
    "sell_price": 2691,
    "flavor_text": "It rattles when you say WALK.",
    "identity": "hunter",
-   "icon_id": "gear_inv_jewelry_talisman_12",
+   "icon_id": "gear_inv_jewelry_talisman_08",
    "mix": {
     "agility": 0.36,
     "intellect": 0.2,
@@ -31620,7 +32424,7 @@
    "sell_price": 2691,
    "flavor_text": "It was put down here for the quiet. Everybody else's quiet.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_1",
+   "icon_id": "gear_inv_tome_7",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -31842,7 +32646,7 @@
    "sell_price": 11520,
    "flavor_text": "It's to warn the fish.",
    "identity": "strength",
-   "icon_id": "gear_inv_jewelry_necklace_09",
+   "icon_id": "gear_inv_jewelry_necklace_05",
    "mix": {
     "strength": 0.42,
     "stamina": 0.24,
@@ -31885,7 +32689,7 @@
    "sell_price": 11520,
    "flavor_text": "He's told it nine thousand times. The anemone still laughs. That's love.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_ring_02",
+   "icon_id": "gear_inv_jewelry_ring_21",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -31971,7 +32775,7 @@
    "sell_price": 3484,
    "flavor_text": "It works. Stop at one.",
    "identity": "healer",
-   "icon_id": "gear_inv_misc_cape_22",
+   "icon_id": "gear_inv_misc_cape_06",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -32100,7 +32904,7 @@
    "sell_price": 10396,
    "flavor_text": "She's made eleven today, and she's drunk none.",
    "identity": "tank",
-   "icon_id": "gear_inv_jewelry_talisman_08",
+   "icon_id": "gear_inv_jewelry_talisman_07",
    "mix": {
     "stamina": 0.5,
     "strength": 0.28,
@@ -32233,7 +33037,7 @@
    "sell_price": 7068,
    "flavor_text": "You had it a second ago.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_necklace_05",
+   "icon_id": "gear_inv_jewelry_necklace_09",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -32276,7 +33080,7 @@
    "sell_price": 11520,
    "flavor_text": "He'd never done one before. He'd heard that they were round.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_27",
+   "icon_id": "gear_inv_jewelry_ring_26",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -32451,7 +33255,7 @@
    "sell_price": 11520,
    "flavor_text": "It's nine thousand pages, and nine thousand of them are the same question.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_7",
+   "icon_id": "gear_inv_tome_2",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -32678,7 +33482,7 @@
    "sell_price": 5916,
    "flavor_text": "\"Slew forty men before breakfast.\" There's jam on the page.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_2",
+   "icon_id": "gear_inv_tome_8",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -32726,7 +33530,7 @@
    "sell_price": 3351,
    "flavor_text": "He's told the others that they can go.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_talisman_08",
+   "icon_id": "gear_inv_jewelry_talisman_01",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -32944,7 +33748,7 @@
    "sell_price": 11520,
    "flavor_text": "He loses one a day, and he's got another one behind it. He's never flossed in his life.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_amulet_04",
+   "icon_id": "gear_inv_jewelry_necklace_08",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -32987,7 +33791,7 @@
    "sell_price": 2327,
    "flavor_text": "There was a war down here, and you never heard about it.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_26",
+   "icon_id": "gear_inv_jewelry_ring_23",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -33077,7 +33881,7 @@
    "sell_price": 3075,
    "flavor_text": "Everything that falls off the world lands in it sooner or later. She sorts it by how loudly it's screaming.",
    "identity": "bear",
-   "icon_id": "gear_inv_misc_cape_21",
+   "icon_id": "gear_inv_misc_cape_12",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -33162,7 +33966,7 @@
    "sell_price": 10764,
    "flavor_text": "Everybody else went down, into the dark and the rot. This one had a look and turned round.",
    "identity": "strength",
-   "icon_id": "gear_inv_sword_01",
+   "icon_id": "gear_inv_sword_46",
    "weapon_damage_min": 101,
    "weapon_damage_max": 137,
    "attack_speed": 2.4,
@@ -33344,7 +34148,7 @@
    "sell_price": 10396,
    "flavor_text": "It isn't a cushion. It's the last one who sat.",
    "identity": "caster",
-   "icon_id": "gear_inv_misc_cape_06",
+   "icon_id": "gear_inv_misc_cape_22",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -33516,7 +34320,7 @@
    "sell_price": 4867,
    "flavor_text": "This week's is PASSWORD.",
    "identity": "bear",
-   "icon_id": "gear_inv_misc_cape_12",
+   "icon_id": "gear_inv_misc_cape_06",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -33558,7 +34362,7 @@
    "sell_price": 10764,
    "flavor_text": "The first's bitter as life, and the second's sweet as love. You don't leave before the third.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_talisman_01",
+   "icon_id": "gear_inv_jewelry_talisman_08",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -33691,7 +34495,7 @@
    "sell_price": 4620,
    "flavor_text": "He was only going to have a taste. That was in March.",
    "identity": "strength",
-   "icon_id": "gear_inv_mace_11",
+   "icon_id": "gear_inv_mace_08",
    "weapon_damage_min": 69,
    "weapon_damage_max": 94,
    "attack_speed": 2.5,
@@ -33751,8 +34555,8 @@
    ],
    "zone": "The Saltgrave",
    "place": "The King's Barrow",
-   "x": 51,
-   "y": 23,
+   "x": 53,
+   "y": 21,
    "scene": "They're on his face. You leave him two silver, and he looks pleased.",
    "asked": [
     "The King's Barrow",
@@ -33871,7 +34675,7 @@
    "sell_price": 11520,
    "flavor_text": "He thinks that's what they're shouting. He's so touched.",
    "identity": "strength",
-   "icon_id": "gear_inv_tome_8",
+   "icon_id": "gear_inv_tome_4",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -34048,7 +34852,7 @@
    "sell_price": 549,
    "flavor_text": "The cart it came off is still going somewhere.",
    "identity": "tank_weapon",
-   "icon_id": "gear_inv_mace_08",
+   "icon_id": "gear_inv_mace_05",
    "weapon_damage_min": 27,
    "weapon_damage_max": 37,
    "attack_speed": 2.5,
@@ -34182,7 +34986,7 @@
    "sell_price": 427,
    "flavor_text": "He dug himself up. He got a very fair price.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_necklace_08",
+   "icon_id": "gear_inv_jewelry_amulet_04",
    "mix": {
     "stamina": 0.68,
     "agility": 0.32
@@ -34788,7 +35592,7 @@
    "sell_price": 3920,
    "flavor_text": "It's set. You'd rather not read what it's set for.",
    "identity": "tank",
-   "icon_id": "gear_inv_jewelry_talisman_07",
+   "icon_id": "gear_inv_jewelry_talisman_09",
    "mix": {
     "stamina": 0.5,
     "strength": 0.28,
@@ -34918,7 +35722,7 @@
    "sell_price": 486,
    "flavor_text": "It takes ten years off. The other mirrors aren't speaking to it.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_4",
+   "icon_id": "gear_inv_tome_1",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -34964,7 +35768,7 @@
    "sell_price": 1155,
    "flavor_text": "Under NAME somebody has written NINE. Under INTERESTS somebody has written OUT.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_talisman_02",
+   "icon_id": "gear_inv_jewelry_talisman_12",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -35050,7 +35854,7 @@
    "sell_price": 11520,
    "flavor_text": "ITEM ONE: SHOULD WE. ITEM TWO: WE HAVE.",
    "identity": "strength",
-   "icon_id": "gear_inv_tome_3",
+   "icon_id": "gear_inv_tome_5",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -35098,7 +35902,7 @@
    "sell_price": 11520,
    "flavor_text": "They breathe in at dawn and out at dusk, all together, and the city doesn't fall.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_necklace_08",
+   "icon_id": "gear_inv_jewelry_necklace_10",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -35239,8 +36043,8 @@
    ],
    "zone": "The Splitlight",
    "place": "The Gold Ray",
-   "x": 9,
-   "y": 42,
+   "x": 15,
+   "y": 23,
    "scene": "It's exactly where the light touches the ground, and there's a very small, very annoyed man looking for it.",
    "asked": [
     "The Gold Ray",
@@ -35312,7 +36116,7 @@
    "sell_price": 2691,
    "flavor_text": "Eleven thousand moths know the tune, and they all come in on time.",
    "identity": "healer",
-   "icon_id": "gear_inv_tome_1",
+   "icon_id": "gear_inv_tome_7",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -35543,7 +36347,7 @@
    "sell_price": 11520,
    "flavor_text": "It's been one inch from his beak for a hundred years.",
    "identity": "bear",
-   "icon_id": "gear_inv_mace_11",
+   "icon_id": "gear_inv_mace_12",
    "weapon_damage_min": 104,
    "weapon_damage_max": 141,
    "attack_speed": 2.5,
@@ -35589,7 +36393,7 @@
    "sell_price": 8988,
    "flavor_text": "Earth, wind, water, storm, and a very clean patch in the dust.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_talisman_12",
+   "icon_id": "gear_inv_jewelry_talisman_08",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -35875,8 +36679,8 @@
    ],
    "zone": "The Stormroost",
    "place": "The Thunderhead",
-   "x": 49,
-   "y": 12,
+   "x": 51,
+   "y": 10,
    "scene": "It's nailed to a perch at the top, with a feather through it as long as your arm.",
    "asked": [
     "The Thunderhead",
@@ -36090,7 +36894,7 @@
    "sell_price": 3513,
    "flavor_text": "\"Not the big one. Not the big one. Not the big one.\"",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_talisman_08",
+   "icon_id": "gear_inv_jewelry_talisman_05",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -36133,7 +36937,7 @@
    "sell_price": 5644,
    "flavor_text": "It's thirty words on how sorry they are and a sword.",
    "identity": "strength",
-   "icon_id": "gear_inv_sword_46",
+   "icon_id": "gear_inv_sword_25",
    "weapon_damage_min": 76,
    "weapon_damage_max": 102,
    "attack_speed": 2.6,
@@ -36623,7 +37427,7 @@
    "sell_price": 8323,
    "flavor_text": "Old Ranjo waters the dark corners with it.",
    "identity": "healer",
-   "icon_id": "gear_inv_tome_7",
+   "icon_id": "gear_inv_tome_6",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -36956,8 +37760,8 @@
    ],
    "zone": "The Tanglewood Shoals",
    "place": "The West Tangle",
-   "x": 27,
-   "y": 58,
+   "x": 29,
+   "y": 60,
    "scene": "It's a claw. He's got a bigger one. He's just moved house.",
    "asked": [
     "The West Tangle",
@@ -37201,7 +38005,7 @@
    "sell_price": 8988,
    "flavor_text": "She was wrong once, and it was a very quick once.",
    "identity": "bear",
-   "icon_id": "gear_inv_misc_cape_22",
+   "icon_id": "gear_inv_misc_cape_21",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -37290,7 +38094,7 @@
    "sell_price": 4147,
    "flavor_text": "He's still in there somewhere. He's the ledge.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_necklace_10",
+   "icon_id": "gear_inv_jewelry_necklace_09",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -37640,7 +38444,7 @@
    "sell_price": 1385,
    "flavor_text": "The bubble's in the middle if you stand like this.",
    "identity": "caster",
-   "icon_id": "gear_inv_staff_28",
+   "icon_id": "gear_inv_staff_goldfeathered_01",
    "weapon_damage_min": 21,
    "weapon_damage_max": 29,
    "attack_speed": 3.0,
@@ -37909,7 +38713,7 @@
    "sell_price": 3193,
    "flavor_text": "There was only enough for one of them, so he and the horse took turns.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_talisman_13",
+   "icon_id": "gear_inv_jewelry_talisman_01",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -37996,7 +38800,7 @@
    "sell_price": 11520,
    "flavor_text": "Everybody's pushed. For three thousand years, everybody's pushed.",
    "identity": "strength",
-   "icon_id": "gear_inv_mace_12",
+   "icon_id": "gear_inv_mace_16",
    "weapon_damage_min": 104,
    "weapon_damage_max": 141,
    "attack_speed": 2.6,
@@ -38129,7 +38933,7 @@
    "sell_price": 11520,
    "flavor_text": "She could forge a storm. She couldn't do sponge.",
    "identity": "caster",
-   "icon_id": "gear_inv_mace_16",
+   "icon_id": "gear_inv_mace_11",
    "weapon_damage_min": 104,
    "weapon_damage_max": 141,
    "attack_speed": 2.5,
@@ -38176,7 +38980,7 @@
    "sell_price": 11520,
    "flavor_text": "They'd sat through the battle, the feast and the horse.",
    "identity": "strength",
-   "icon_id": "gear_inv_tome_6",
+   "icon_id": "gear_inv_tome_2",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -38398,7 +39202,7 @@
    "sell_price": 11520,
    "flavor_text": "It hasn't got any water yet. It's just walking through the moves.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_talisman_01",
+   "icon_id": "gear_inv_jewelry_talisman_05",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -38621,7 +39425,7 @@
    "sell_price": 5916,
    "flavor_text": "It's very good. You're in it. You did well.",
    "identity": "healer",
-   "icon_id": "gear_inv_tome_2",
+   "icon_id": "gear_inv_tome_4",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -38711,7 +39515,7 @@
    "sell_price": 8000,
    "flavor_text": "It's got six sleeves, and he's using all of them.",
    "identity": "bear",
-   "icon_id": "gear_inv_misc_cape_11",
+   "icon_id": "gear_inv_misc_cape_04",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -38754,7 +39558,7 @@
    "sell_price": 11520,
    "flavor_text": "He votes. It's a secret ballot. He counts them, and he's always so surprised.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_talisman_01",
+   "icon_id": "gear_inv_jewelry_talisman_07",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -38853,8 +39657,8 @@
    ],
    "zone": "The Veyrward March",
    "place": "The Fallen Bastion",
-   "x": 147,
-   "y": 160,
+   "x": 130,
+   "y": 157,
    "scene": "It's sticking out of a wall at the height of a slow recruit.",
    "asked": [
     "The Fallen Bastion",
@@ -39287,7 +40091,7 @@
    "sell_price": 204,
    "flavor_text": "It has a sign on it. The sign is mostly exclamation marks.",
    "identity": "tank",
-   "icon_id": "gear_inv_jewelry_talisman_07",
+   "icon_id": "gear_inv_jewelry_talisman_01",
    "mix": {
     "stamina": 0.72,
     "strength": 0.28
@@ -39416,7 +40220,7 @@
    "sell_price": 11520,
    "flavor_text": "She came down on a Sunday. By the next Sunday, there were nine thousand living in her. She'd have liked that.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_talisman_02",
+   "icon_id": "gear_inv_jewelry_talisman_12",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -39548,7 +40352,7 @@
    "sell_price": 30,
    "flavor_text": "It's a perfectly good gauge as long as nothing ever reaches ten.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_talisman_12",
+   "icon_id": "gear_inv_jewelry_talisman_08",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -39628,7 +40432,7 @@
    "sell_price": 115,
    "flavor_text": "\"I've only got the one,\" he told you, with a wink like a barn door.",
    "identity": "agility",
-   "icon_id": "gear_inv_sword_25",
+   "icon_id": "gear_inv_sword_45",
    "weapon_damage_min": 18,
    "weapon_damage_max": 25,
    "attack_speed": 2.6,
@@ -39717,7 +40521,7 @@
    "sell_price": 11520,
    "flavor_text": "Somebody fished here once. It rained for a year.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_necklace_10",
+   "icon_id": "gear_inv_jewelry_necklace_05",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -39731,7 +40535,7 @@
    "zone": "The White Reef",
    "place": "The Abaia's Pool",
    "x": 42,
-   "y": 33,
+   "y": 32,
    "scene": "It's a small one, about the size of a sheep. It follows you home.",
    "asked": [
     "The Abaia's Pool",
@@ -39759,7 +40563,7 @@
    "sell_price": 10764,
    "flavor_text": "It's really very good. It's such a shame about the rest of it.",
    "identity": "caster",
-   "icon_id": "gear_inv_misc_cape_04",
+   "icon_id": "gear_inv_misc_cape_21",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -39846,7 +40650,7 @@
    "sell_price": 11520,
    "flavor_text": "She's melting on purpose. It's how you get a spring.",
    "identity": "healer",
-   "icon_id": "gear_inv_staff_goldfeathered_01",
+   "icon_id": "gear_inv_staff_32",
    "weapon_damage_min": 57,
    "weapon_damage_max": 77,
    "attack_speed": 3.2,
@@ -39939,7 +40743,7 @@
    "sell_price": 1411,
    "flavor_text": "It's already picked out where it'd like to stand, and you're in the way.",
    "identity": "tank",
-   "icon_id": "gear_inv_jewelry_talisman_08",
+   "icon_id": "gear_inv_jewelry_talisman_07",
    "mix": {
     "stamina": 0.5,
     "strength": 0.28,
@@ -39982,7 +40786,7 @@
    "sell_price": 10035,
    "flavor_text": "The something blue's her.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_necklace_05",
+   "icon_id": "gear_inv_jewelry_amulet_05",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -40128,7 +40932,7 @@
    "zone": "The Zukk'ash Hive",
    "place": "The Deep Mother's Chamber",
    "x": 61,
-   "y": 59,
+   "y": 57,
    "scene": "It's bent into a ring round something that used to be a finger.",
    "asked": [
     "The Deep Mother's Chamber",
@@ -40156,7 +40960,7 @@
    "sell_price": 3699,
    "flavor_text": "\"Green. Greenish. A cheeky brown.\"",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_5",
+   "icon_id": "gear_inv_tome_3",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -40203,7 +41007,7 @@
    "sell_price": 2069,
    "flavor_text": "It came down tails, so he went right.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_talisman_07",
+   "icon_id": "gear_inv_jewelry_talisman_01",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -40247,7 +41051,7 @@
    "sell_price": 8652,
    "flavor_text": "It's been through three recruits and a mountain.",
    "identity": "strength",
-   "icon_id": "gear_inv_sword_45",
+   "icon_id": "gear_inv_sword_14",
    "weapon_damage_min": 91,
    "weapon_damage_max": 124,
    "attack_speed": 2.6,
@@ -40335,7 +41139,7 @@
    "sell_price": 4867,
    "flavor_text": "There's only one chapter. The rest is testimonials.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_4",
+   "icon_id": "gear_inv_tome_6",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -40516,7 +41320,7 @@
    "sell_price": 11520,
    "flavor_text": "You pull it up to your chin, and there's a summer afternoon in it.",
    "identity": "healer",
-   "icon_id": "gear_inv_misc_cape_17",
+   "icon_id": "gear_inv_misc_cape_06",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -40739,7 +41543,7 @@
    "sell_price": 10035,
    "flavor_text": "He lay down against the rock in the autumn, and in the spring they were in Winterspring.",
    "identity": "strength",
-   "icon_id": "gear_inv_jewelry_talisman_01",
+   "icon_id": "gear_inv_jewelry_talisman_09",
    "mix": {
     "strength": 0.42,
     "stamina": 0.24,
@@ -41123,6 +41927,145 @@
    ],
    "how": "prop"
   },
+  "visitors_badge_expired": {
+   "name": "Visitor's Badge, Expired",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 12,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "You're the first visitor in eleven thousand years, and they'd got a badge ready.",
+   "identity": "agility",
+   "icon_id": "gear_inv_jewelry_necklace_08",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "hit:stat",
+    "Please Look Surprised",
+    "haste"
+   ],
+   "zone": "Uldaman: The Empty Cell",
+   "place": "The Way In",
+   "x": 69,
+   "y": 152,
+   "scene": "It's in a dish by the door. It says VISITOR, and somebody's drawn a little hopeful face on it.",
+   "asked": [
+    "The Way In",
+    "statue~pillar",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "logbook_that_says_present": {
+   "name": "Logbook That Says 'Present'",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 27,
+    "strength": 10
+   },
+   "secondary_stats": {
+    "block_value": 24
+   },
+   "armor_value": 792,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "There are four million pages, and the handwriting only wobbles once.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_3",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 92,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:strike",
+    "Present, Present, Present",
+    "arcane"
+   ],
+   "zone": "Uldaman: The Empty Cell",
+   "place": "The Warden's Box",
+   "x": 67,
+   "y": 10,
+   "scene": "It's the size of a door. You find the page where it wobbles. It says, 'Presnt.'",
+   "asked": [
+    "The Warden's Box",
+    "table~chair~shelves~brazier",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "spoon_it_dug_out_with": {
+   "name": "Spoon It Dug Out With",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 18,
+    "stamina": 10
+   },
+   "secondary_stats": {
+    "attack_power": 46
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It took nine hundred spoons. This was the one that got through.",
+   "identity": "agility",
+   "icon_id": "gear_epic_dagger_3",
+   "weapon_damage_min": 135,
+   "weapon_damage_max": 183,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "swing:sunder",
+    "Every Night for an Age",
+    null
+   ],
+   "zone": "Uldaman: The Empty Cell",
+   "place": "The Cell",
+   "x": 56,
+   "y": 86,
+   "scene": "It's hidden inside the mattress, where the guards would've found it if any of them had ever come in.",
+   "asked": [
+    "The Cell",
+    "cot~stool~washstand~pylon",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "index_card_for_you": {
    "name": "Index Card for You",
    "slot": "trinket",
@@ -41448,7 +42391,7 @@
    "sell_price": 190,
    "flavor_text": "You lie down for the whole flight. It's lovely.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_talisman_05",
+   "icon_id": "gear_inv_jewelry_talisman_07",
    "mix": {
     "stamina": 0.68,
     "agility": 0.32
@@ -41531,7 +42474,7 @@
    "sell_price": 115,
    "flavor_text": "He's never needed it to walk. It's for people who interrupt.",
    "identity": "caster",
-   "icon_id": "gear_inv_staff_32",
+   "icon_id": "gear_inv_staff_21",
    "weapon_damage_min": 10,
    "weapon_damage_max": 13,
    "attack_speed": 3.0,
@@ -41617,7 +42560,7 @@
    "sell_price": 4620,
    "flavor_text": "It's got very high standards.",
    "identity": "healer",
-   "icon_id": "gear_inv_tome_6",
+   "icon_id": "gear_inv_tome_2",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -42044,6 +42987,138 @@
    ],
    "how": "prop"
   },
+  "other_slipper": {
+   "name": "Other Slipper",
+   "slot": "feet",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 15
+   },
+   "secondary_stats": {
+    "spell_power": 34
+   },
+   "armor_value": 68,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "You've been looking for this one since you were about nine.",
+   "identity": "caster",
+   "icon_id": "gear_inv_boots_plate_06",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.5
+   },
+   "does": [
+    "spell:stat",
+    "It Was Here All Along",
+    "haste"
+   ],
+   "zone": "Wailing Caverns: The Waking Side",
+   "place": "The Meadow",
+   "x": 63,
+   "y": 57,
+   "scene": "It's under a bed that isn't yours, and it's warm, and it fits.",
+   "asked": [
+    "The Meadow",
+    "bed~mushroom~tree",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "happy_cry_in_a_thimble": {
+   "name": "Happy Cry in a Thimble",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "Somebody dreamt that they got to say goodbye properly.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_08",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:linger",
+    "It's Only the Wind",
+    null
+   ],
+   "zone": "Wailing Caverns: The Waking Side",
+   "place": "The Tear",
+   "x": 137,
+   "y": 48,
+   "scene": "You hold it up. There's a kitchen in it, very small, with the light on.",
+   "asked": [
+    "The Tear",
+    "crystal~boulder~lily",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "alarm_you_slept_through": {
+   "name": "Alarm You Slept Through",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 30
+   },
+   "secondary_stats": {
+    "hit_rating": 12,
+    "defense_rating": 14
+   },
+   "armor_value": 179,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's been going off since the Sundering. Everybody's got used to it.",
+   "identity": "tank_weapon",
+   "icon_id": "gear_epic_mace_1h_3",
+   "weapon_damage_min": 135,
+   "weapon_damage_max": 183,
+   "attack_speed": 2.6,
+   "block_value": 0,
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "parry:stat",
+    "Five More Minutes",
+    "armor"
+   ],
+   "zone": "Wailing Caverns: The Waking Side",
+   "place": "The Brow",
+   "x": 43,
+   "y": 14,
+   "scene": "You find it by the noise. When you pick it up it stops, and a hundred people roll over.",
+   "asked": [
+    "The Brow",
+    "blossom~moonstone~owl",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "loose_merlon": {
    "name": "Loose Merlon",
    "slot": "off_hand",
@@ -42158,7 +43233,7 @@
    "sell_price": 5747,
    "flavor_text": "It's in four parts. The tenor's a warlock.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_2",
+   "icon_id": "gear_inv_tome_8",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -42251,7 +43326,7 @@
    "sell_price": 1094,
    "flavor_text": "It's been right about every disaster and wrong about every turnip.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_8",
+   "icon_id": "gear_inv_tome_4",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -42784,7 +43859,7 @@
    "sell_price": 320,
    "flavor_text": "It's very sweet and very long, and it's addressed to somebody else's husband.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_necklace_08",
+   "icon_id": "gear_inv_jewelry_necklace_07",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -43011,7 +44086,7 @@
    "sell_price": 685,
    "flavor_text": "It's very soft and a bit sticky, and it was a trap.",
    "identity": "bear",
-   "icon_id": "gear_inv_misc_cape_21",
+   "icon_id": "gear_inv_misc_cape_12",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -43487,7 +44562,7 @@
    "sell_price": 10764,
    "flavor_text": "She only comes out when it's frozen right through. She's got wonderful balance and no feet.",
    "identity": "agility",
-   "icon_id": "gear_inv_boots_plate_06",
+   "icon_id": "gear_inv_boots_plate_09",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -43530,7 +44605,7 @@
    "sell_price": 5379,
    "flavor_text": "It's been stamped by eleven harbourmasters. His mother's been dead for years.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_necklace_05",
+   "icon_id": "gear_inv_jewelry_amulet_05",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -43703,7 +44778,7 @@
    "sell_price": 460,
    "flavor_text": "There's a sign up there now. There wasn't when it was needed.",
    "identity": "agility",
-   "icon_id": "gear_inv_misc_cape_06",
+   "icon_id": "gear_inv_misc_cape_11",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -44033,8 +45108,8 @@
    ],
    "zone": "Durotar",
    "place": "Rocktusk Farm",
-   "x": 47,
-   "y": 174,
+   "x": 38,
+   "y": 179,
    "scene": "It's on the wall with a lid on, and nine pigs are watching it very sadly.",
    "asked": [
     "Rocktusk Farm",

@@ -47111,6 +47111,461 @@
       "quest_only": true,
       "world_chain": "the_lent_copper",
       "boss_multiplier": 1.8
+    },
+    "Crust-Walker": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "crust_walker"
+    },
+    "Bathwater Cinder": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "bathwater_cinder"
+    },
+    "Trogg With a Bucket": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "trogg_with_a_bucket"
+    },
+    "Old Scald, Who Kept It Warm": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "old_scald,_who_kept_it_warm",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "What Was Asleep on the Bottom": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "what_was_asleep_on_the_bottom",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "Sleepwalker, Late for Work": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sleepwalker,_late_for_work"
+    },
+    "Stag Full of Meaning": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "stag_full_of_meaning"
+    },
+    "Pillow Moth": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "pillow_moth"
+    },
+    "Sheep, Already Counted": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sheep,_already_counted"
+    },
+    "The Thousandth Sheep": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_thousandth_sheep",
+      "boss_multiplier": 2.5,
+      "mythic_only": true
+    },
+    "The Dream With Nobody In It": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_dream_with_nobody_in_it",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "Dinner Guest, Seated": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "dinner_guest,_seated"
+    },
+    "Worg From Under the Table": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "worg_from_under_the_table"
+    },
+    "Shade With the Good Bottle": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "shade_with_the_good_bottle"
+    },
+    "Spilled Vintage": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "spilled_vintage"
+    },
+    "The Cellarman, Who Only Sniffs": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_cellarman,_who_only_sniffs",
+      "boss_multiplier": 2.4,
+      "mythic_only": true
+    },
+    "The Thirteenth Guest": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_thirteenth_guest",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
+    },
+    "Stranded Naga": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "stranded_naga"
+    },
+    "Sentinel Who Didn't Notice": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sentinel_who_didnt_notice"
+    },
+    "Puddle Crab": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "puddle_crab"
+    },
+    "Leftover Water": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "leftover_water"
+    },
+    "The Last of the Tide": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_last_of_the_tide",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "The One Holding Its Breath": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_one_holding_its_breath",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "Unreturned Volumes": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "unreturned_volumes"
+    },
+    "Fine Collector": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fine_collector"
+    },
+    "Reader at the Back of the Queue": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "reader_at_the_back_of_the_queue"
+    },
+    "Shushing Sentinel": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "shushing_sentinel"
+    },
+    "Miss Ondine Fell, the Late Desk": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "miss_ondine_fell,_the_late_desk",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "The Longest Overdue": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_longest_overdue",
+      "boss_multiplier": 2.6,
+      "mythic_only": true
+    },
+    "Penitent With a Lamp": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "penitent_with_a_lamp"
+    },
+    "Small Lie": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "small_lie"
+    },
+    "Large Lie": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "large_lie"
+    },
+    "The Father's Clerk": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "the_fathers_clerk"
+    },
+    "The Father Who Heard It All": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_father_who_heard_it_all",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "Everything You Ever Said in There": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "everything_you_ever_said_in_there",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
+    },
+    "Sentinel Facing In": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sentinel_facing_in"
+    },
+    "Keeper of the Spare Key": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "keeper_of_the_spare_key"
+    },
+    "Lamp That Looks Inward": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lamp_that_looks_inward"
+    },
+    "Headcount Drone": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "headcount_drone"
+    },
+    "The Warden of an Empty Room": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_warden_of_an_empty_room",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "The Escapee, Back for Its Blanket": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_escapee,_back_for_its_blanket",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
+    },
+    "Drone, Wrong Way Up": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "drone,_wrong_way_up"
+    },
+    "Dropped Construct": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "dropped_construct"
+    },
+    "Falling Stock": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "falling_stock"
+    },
+    "Loose Gear": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "loose_gear"
+    },
+    "The Hauler That Let Go": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_hauler_that_let_go",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "Inspector Vauss, Still Falling": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "inspector_vauss,_still_falling",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
     }
   }
 }

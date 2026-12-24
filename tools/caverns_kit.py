@@ -42,7 +42,7 @@ _WHERE = {}
 def where(stem):
     """The folder a picture's in: the props, the ways in, then the buildings."""
     if not _WHERE:
-        for d in sorted((ROOT / T).glob("*/props")) + sorted((ROOT / T).glob("*/*/props")) + [ROOT / T / "cave_entrances", ROOT / K.BLD]:
+        for d in sorted((ROOT / T).glob("*/props")) + sorted((ROOT / T).glob("*/*/props")) + [ROOT / T / "cave_entrances", ROOT / T / "dungeon_props", ROOT / K.BLD]:
             for p in d.glob("*.png"):
                 _WHERE.setdefault(p.stem, str(d.relative_to(ROOT)) + "/")
     return _WHERE[stem]

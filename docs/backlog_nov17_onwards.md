@@ -17,7 +17,7 @@ How this file works:
 
 ## NEXT (Kyle, 24 Dec 2026)
 
-- Mythic 1 at item level 73, with affixes, new abilities and new wings (`docs/levelling_and_mythic_brief.md`).
+- More mythic dungeons, about eight to a batch: Kyle, 24 Dec 2026, "Alternate as you see fit bro. Eventually everything will be done". The first eight are built (`docs/mythic_design.md`), so it's a batch of these and then a levelling zone or two, turn about.
 - More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief).
 
 ## 1. Next builds (Kyle, 21 Dec 2026)

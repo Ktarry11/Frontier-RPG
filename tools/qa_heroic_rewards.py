@@ -53,7 +53,10 @@ SAME_RUN = {"The Raider's Hold": "The Bloodsail Raider", "The Galleon's Hold": "
 def chains():
     from world.zone_classification import DUNGEONS
     out = {}
+    from world.mythic import WING_ZONES
     for d in DUNGEONS:
+        if d in WING_ZONES:             # only there on a mythic run
+            continue
         if d in SAME_RUN:
             key = SAME_RUN[d]
         elif d.startswith(("Scarlet Monastery", "Maraudon:", "Dire Maul:")) or d == "Stratholme":     # wings: each its own run

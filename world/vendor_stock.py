@@ -88,6 +88,11 @@ def resolve_vendor_item(item_id, consumable_manager=None, gathering_manager=None
         boss, _, name = item_id[len("heroicdrop:"):].partition("|")
         from world.atlas import drop_item
         return drop_item(boss, "heroic", name)
+    if isinstance(item_id, str) and item_id.startswith("mythicdrop:"):
+        # the same on a mythic run, for Frontier Crowns (tools/build_mythic.py)
+        boss, _, name = item_id[len("mythicdrop:"):].partition("|")
+        from world.atlas import drop_item
+        return drop_item(boss, "mythic", name)
     # A SET TOKEN (the Crafters' Guild shelf, tools/build_crafters_guild.py): token:<t0_token_... or t1_token_...>,
     # the same thing a boss drops (world/set_tokens.roll), redeemed at an Artifact Keeper
     if isinstance(item_id, str) and item_id.startswith("token:"):

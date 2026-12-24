@@ -96,7 +96,8 @@ def main():
                 if (lm["anchor_x"] <= x < lm["anchor_x"] + lm["width_tiles"]
                         and lm["anchor_y"] <= y < lm["anchor_y"] + lm["height_tiles"]):
                     covered = True
-                    if not is_entrance_art(lm["sprite_key"]) and not _secret_door(zone, x, y):
+                    # a mythic wing's door has what shuts it stood on it, and the entrance art on the run that opens it (world/mythic.py)
+                    if not is_entrance_art(lm.get("open_sprite") or lm["sprite_key"]) and not _secret_door(zone, x, y):
                         bad.append(f"{zone}: the exit at ({x},{y}) is under "
                                    f"{os.path.basename(lm['sprite_key'])}, which is not entrance art")
             framed += 1 if covered else 0

@@ -417,5 +417,16 @@
     ],
     "_why": "Kyle, 14 Dec 2026: \"Difficulty should slowly ramp, I know right now 9 to 10 or 19 to 20 (these jumps are sudden and not a slow ramp).\" The two rows this replaces met at a cliff: low_level (16 Nov: 'any enemies below lvl 10 should deal 20% less damage and have 15% less HP') ended at 9, and level_band (26 Nov: 'the 10-25 band can be boosted 1.75x hp and 1.75x damage') started at full strength at 10, so a creature's health went from x1.02 to x2.10 in one level. Both ends stay where Kyle put them; between level 7 and 15 it climbs about a tenth a level instead, and it still eases back to x1 between 25 and 28. Read straight between the points, flat past either end; every creature, on top of its own row (world/difficulty.factor)."
   },
-  "_stamina_23dec": "Kyle, 23 Dec 2026: stamina on every piece from item level 60, like WoW (entities/item.stamina_floor). Everyone but the tank has several times the health at 60, so heroic and normal level-60 dungeons hit harder to stay as hard as they were: heroic bosses 4.6 -> 6.4, heroic trash 5.0 -> 6.0, the normal ramp's top 2.7 -> 3.7 (bosses) and 3.6 -> 4.6 (trash). Measured with tools/sim_endgame.py: a careful item level 66 party wins about 78% of heroics (85% before, his target about 75%), a careless fresh 60 wins 79% of normals (78% before)."
+  "_stamina_23dec": "Kyle, 23 Dec 2026: stamina on every piece from item level 60, like WoW (entities/item.stamina_floor). Everyone but the tank has several times the health at 60, so heroic and normal level-60 dungeons hit harder to stay as hard as they were: heroic bosses 4.6 -> 6.4, heroic trash 5.0 -> 6.0, the normal ramp's top 2.7 -> 3.7 (bosses) and 3.6 -> 4.6 (trash). Measured with tools/sim_endgame.py: a careful item level 66 party wins about 78% of heroics (85% before, his target about 75%), a careless fresh 60 wins 79% of normals (78% before).",
+  "mythic": {
+    "_why": "Kyle, 24 Dec 2026: Mythic 1 is item level 73 (world/mythic.py). On top of the heroic row, for a party in heroic gear at 69 to 73; Tyrannical or Fortified is on top of this. Fitted with tools/sim_mythic.py.",
+    "boss": {
+      "health": 1.3,
+      "damage": 1.15
+    },
+    "trash": {
+      "health": 1.35,
+      "damage": 1.1
+    }
+  }
 }

@@ -972,6 +972,9 @@ def _build_all_zones():
     from tools import handbuilt_black_ordu as dordu           # the Burning Steppes' home-brew dungeon, 55-58, two floors
     for _floor in dordu.FLOORS:
         zones[_floor] = _map(_floor, lambda: dordu.generate_floor(_floor))
+    from tools import handbuilt_mythic_wings as dmyth       # the eight wings that only open on a mythic run (world/mythic.py)
+    for _floor in dmyth.FLOORS:
+        zones[_floor] = _map(_floor, lambda: dmyth.generate_floor(_floor))
     from tools import handbuilt_caverns_deeps as dcvd        # the Caverns of Time's five dungeons, heroic only, item level 69 (24 Dec 2026)
     for _floor in dcvd.FLOORS:
         zones[_floor] = _map(_floor, lambda: dcvd.generate_floor(_floor))
