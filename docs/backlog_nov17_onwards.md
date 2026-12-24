@@ -16,8 +16,9 @@ How this file works:
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **The Fallen Bluff raid**, Thunder Bluff. Mulgore and its seven acts are built; the raid itself isn't. Its 14
-  bosses are drawn and sliced (`assets/creatures/_src/mulgore/`, `fb_`). **The design is written and waiting on Kyle**
-  (`docs/fallen_bluff_raid_design.md`, 23 Dec 2026, four questions at the end); nothing is built until he's read it. It's the last of the four tier 1 raids: Gallery Zero, the Sunless Call and the
+  bosses are drawn and sliced (`assets/creatures/_src/mulgore/`, `fb_`). **The design is settled**
+  (`docs/fallen_bluff_raid_design.md`; Kyle answered its four questions on 23 Dec 2026). Building starts with the Landing and
+  the Hunter Rise. It's the last of the four tier 1 raids: Gallery Zero, the Sunless Call and the
   Underforge of the First House are in `data/raids/raids.json`.
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to

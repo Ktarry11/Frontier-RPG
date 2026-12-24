@@ -2,8 +2,8 @@
 
 Kyle, 23 Dec 2026: "then we need 100/10 peak raid design bro! No half ass boring shit".
 
-**Status: a design for Kyle to read. Nothing here is built.** Mulgore is the place he said to talk through first ("Do
-not just assume, we will talk....especially with this"), so building starts when he's happy with it.
+**Status: Kyle answered the four questions on 23 Dec 2026 (at the end), and Cairne's fight is rewritten to match.** Building
+starts at the Landing and goes in the order at the end. Cairne is last.
 
 **Second version, the same day.** The first one built whole fights out of a trick. Kyle: "Some of the fallen bluff
 abilities feel a bit off. Like the healing killing, or healing to damage etc. A small section, sure. But not a whole
@@ -17,6 +17,10 @@ ability has its numbers, under **What everything does**. The other three raids a
 
 ## What's already settled (Kyle's calls, not up for redesign)
 
+- The rise you leave until last is Darkened: harder, with more loot ("yes, order can matter").
+- Cairne "mutates in 4 stages, he lost his mind". He never comes back to himself and he never helps you.
+- Cairne "should be a challenge for a few weeks".
+- The new names are fine: Skorrag, Nahari, Oroken, Vorghast, Ixaveth.
 - Fourteen bosses for a party of five: Hunter Rise 3, Spirit Rise 3, Elder Rise 3, Central 5. Cairne is last, and only
   once the other thirteen are dead.
 - Weekly lockout, wipes keep progress, trash between bosses with its own drops.
@@ -357,42 +361,53 @@ the way they did for the other three raids.
 # THE BLACK SUN
 
 ## 14. Cairne Bloodhoof, Unmade *(the token: head)*
-*He held on for three years.*
+*The chieftain's still up there. There's nobody in him any more.*
 
-The longest fight in the game, in four parts. Each one plays like a boss of its own.
+The longest fight in the game. He mutates three times in front of you, so there are four of him to beat, and each one's
+drawn. He's lost his mind, and it doesn't come back. He talks the whole way through, to people who aren't in the room. He
+settles arguments that finished years ago. Now and then he answers something you said, and that's worse, because he
+thinks it's funny.
 
-**Cairne, Chained.** He's fighting you because he can't stop, and he hates it. The old chieftain's own moves: the
-runespear, War Stomp, a cleave across the front. They're the heaviest honest hits in the raid. **He calls them out before
-they land.** "Get your shield up, brave." It's the warning bar, in his voice.
+**Each time he changes** he stops for one turn, everybody takes 6,000, and everything he'd put on you comes off. Nothing
+hurts him while it's happening. Then the next one gets up.
 
-**At three quarters: Splitting.** A second set of arms and a second voice. Double strikes, shadow on everyone, and the
-first of the light going. Twice in this part both voices call out the next blow and they disagree. One's him. He's the
-one who calls you *brave*. Listen to the right one, brace the right person, and carry on.
+**1. Chained (all of it to 75%).** Chains on his arms, the black sun over his head, and the old runespear. His body
+remembers how to fight even if he doesn't, so this is the chieftain's own fight, clean and very heavy. Learn it here,
+because every stage after it still has the spear in it.
 
-**At half: Two of Him.** They come apart, and **Cairne is on your side.** He stands in your front row and hits the thing
-wearing his body harder than any of you can. Your healer has one more to look after. If he's still standing at the end
-of it you go into the last part stronger. If he falls, it's harder. He walks back into it himself, because that's the
-only way to finish this.
+**2. Splitting (75% to 50%).** More arms come out of him, and they don't agree with each other. Everything he does, he
+does to two people. The extra hands grab. *The phase, Tug of War:* two arms get hold of the same person and pull.
 
-**At a quarter: Unmade.** The eclipse opens in his chest. The light goes a little more each turn and there's no waiting
-it out. Everything you've got. Three times, the rises answer it: one turn of the wheel, one hand out of the dark, one
-note of the song.
+**3. Two of Him (50% to 25%).** A second head, and it wants different things. One head fights the tank. The other picks
+whoever's hurt it most and won't be talked out of it. They argue out loud about which of you to eat. *The phase, The
+Argument:* they both start a spell at once, and you can only be sure of stopping one.
 
-**The last of it.** With almost nothing left he gets hold of the sun and stops it, for one round. Nothing in the fight
-moves but you. All five of you get a turn, and he says one word.
+**4. Unmade (25% to the end).** He comes apart into a heap of arms and faces with the eclipse open in his chest. There's no
+phase in this one and nothing to work out. The light goes a bit more every turn. He throws the rises back at you, and it's
+everything you've got.
 
-Then it's quiet. You take what you came for, and you walk back to the stair, and behind you he gets up.
+**The last of it (5%).** The sun in his chest shuts, and he pulls everyone in toward it. You've got two turns.
 
-**What everything does.** Health about 1,000,000 over four parts.
+Then it's quiet. You take what you came for and walk back to the stair, and behind you he gets up, and he's laughing.
 
-| Ability | What it does | What you do about it |
-|---|---|---|
-| Runespear | Every 4 turns, 21,000 to the tank. He calls it out 2 turns ahead | A defensive |
-| War Stomp | Every 6 turns, 9,000 to everyone and a 1-turn stun on anyone who isn't braced | Brace |
-| Two Voices (75%) | Twice, both voices name who's hit next. 14,000 to the real one | Brace the one he calls brave |
-| Two of Him (50%) | He fights beside you with 60,000 health. The other one hits him for 6,000 a turn | If he lives, you all deal 15% more damage in the last part |
-| Unmade (25%) | The light: 600 to everyone every turn, and 300 more each turn | Finish it |
-| The last of it (3%) | He stops the sun. One free turn each | Take it |
+**What everything does.** Health about 1,100,000: 275,000 a stage. What one stage starts, the next one keeps, except the phases.
+
+| Stage | Ability | What it does | What you do about it |
+|---|---|---|---|
+| 1 | Runespear | Every 4 turns, 21,000 to the tank, warned 2 turns ahead | A defensive |
+| 1 | War Stomp | Every 6 turns, 9,000 to everyone, and a 1-turn stun on anyone who isn't braced | Brace |
+| 1 | Loose Chain | Every 5 turns, 8,500 to a row, warned | Brace |
+| 2 | Second Hand | Runespear also hits somebody in the back row for 9,000 | Shield them |
+| 2 | Grabbing Hands | Every 6 turns, hold 1 person for 1,200 a turn. 16,000 health | Kill the hand, or dispel it |
+| 2 | **Tug of War** | At 62%, 3 turns. Two arms with 20,000 health each pull one person for 3,000 a turn | Break either arm: 30% more damage taken for 2 turns. Break neither: 12,000 to them |
+| 3 | The Other Head | Hits whoever's done the most damage for 4,000 every turn. It moves every 4 turns | A shield, a heal, or a taunt, which turns it for 2 turns |
+| 3 | **The Argument** | At 37%, both heads cast for 2 turns. One does 10,000 to everyone. The other heals him 5% | Interrupt one and race the other: 25,000 damage breaks it. Stop both: 30% more damage taken for 2 turns |
+| 4 | The Light Goes | 700 to everyone every turn, and 250 more each turn after | Finish him |
+| 4 | What's Left of the Rises | Every 4 turns, one of: 8,000 to a row, a hand on somebody, or 900 a turn on two people | Brace, kill it, dispel it |
+| 4 | The Last of It | At 5%, a 2-turn countdown. 20,000 to everyone, halved if braced | Kill him before it lands |
+
+**How hard.** A careful party in item level 72 gear beats him about one try in eight, and in full 75 about one in two. The
+raid drops 39 items a week before him, so that's a few weeks of coming back. A party still in 69 gear won't see stage 4.
 
 ---
 
@@ -407,11 +422,11 @@ raids too.
 | **A turn spent on the room**: push the wheel, smash the rack | Ancestor-Engine, Butcher |
 | **One choice in the middle of a fight** | Neyani |
 | **What's coming, drawn on screen**: whose mouth is next, where the wheel stops, how far along the song is | Choir, Engine, Totem |
-| **A boss who fights for you** | Cairne |
+| **A boss who changes shape**: new look, new moves, the old ones kept | Cairne |
 
-The practice party in the sims has to learn every phase, or the numbers mean nothing. Targets are the other raids': a
-step above them. A careful party at item level 69 can beat the Lift-Warden and not much else, the rises want 72, the High
-Rise and Cairne want 75, and a party that ignores its phases loses.
+The practice party in the sims has to learn every phase, or the numbers mean nothing. Targets are a
+step above the other raids'. A careful party at item level 69 can beat the Lift-Warden and not much else, the rises want 72, the High
+Rise wants 75, Cairne takes a few weeks of that, and a party that ignores its phases loses.
 
 **Art:** the bosses are done. It needs ground and props for the rises, about a dozen kinds of trash, and a painted
 backdrop for each map. We have a lot of Mulgore already, so the ask would be small.
@@ -420,10 +435,12 @@ backdrop for each map. We have a lot of Mulgore already, so the ask would be sma
 Spirit, Elder, the High Rise, and Cairne on his own at the end with all the time he needs. Loot (168 boss items and 14
 trash epics) is written rise by rise as they go in.
 
-# For Kyle to decide
+# What Kyle decided (23 Dec 2026)
 
-1. **The Darkened rise** (whatever you leave until last is harder and drops more): in or out?
-2. **Neyani's choice and Cairne fighting beside you.** These are the two big story swings. Too much, or exactly it?
-3. **Names.** Skorrag, Nahari, Oroken, Vorghast and Ixaveth are new. The rest keep the names on your sheets.
-4. **Difficulty.** Is Cairne something your group beats in the first few weeks, or something you're still wiping on in
-   the second month?
+1. The Darkened rise is in: "yes, order can matter".
+2. "cairne mutates in 4 stages, he lost his mind". He doesn't fight beside you.
+3. "names are fine".
+4. "cairne should be a challenge for a few weeks".
+
+He didn't say anything about Neyani's choice (you pick who she gives back), so it stays unless he does. It's built with
+the Elder Rise.

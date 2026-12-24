@@ -32,8 +32,8 @@ LORE = {
                          "up the way you'd pick up a shell, to look at them, and it doesn't know that they need to breathe.",
     "High Tidecaller Ysandra": "She wrote the last verse of the rite herself. The old court only ever called and waited. Ysandra gave their god four arms, a tail and a "
                                "crown to fill, because she couldn't imagine one who looked like anybody else.",
-    "Shadow of Tethys": "He was a man. That's what the naga got wrong. They called a name out of the dark and tried to pour it into a statue, and what stood up in the "
-                        "end was somebody called Tethys, very tired, with a broken crown on. He never asked to be anyone's god.",
+    "Shadow of Tethys": "The naga called a name up out of the dark and tried to pour it into a statue. It wouldn't go. What stood up is only a shadow of him, and "
+                        "he's already pulling off the arms they gave him. He isn't grateful to be woken, he isn't kind, and he's had a look at who did it.",
     # ------------------------------------------------------------------ the Underforge
     "The Underforge of the First House": "Every house in Aurelion says it's one of the oldest, and there's one name they've all agreed not to bring up. The First House "
                                          "was the greatest of them. It built a forge under the Crown, and in the forge it built a weapon out of living storm. The Kharad "
