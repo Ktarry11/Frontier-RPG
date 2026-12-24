@@ -67,6 +67,10 @@ OUT_OF = [
     (r"^Dire Maul", ["ent_exit_stone_stairs"]),
     (r"^The Barrow Dens$|^The Empty Glade$", ["ent_exit_fern_cavern"]),   # Moonglade (23 Dec 2026)
     (r"^The Drowned Moon(: The Full)?$", ["ent_exit_stone_stairs"]),
+    (r"^The Hour That Stuck", ["ent_exit_ship_hatch"]),                 # the Caverns of Time (24 Dec 2026)
+    (r"^The Makers' Yard$", ["ent_exit_slot_canyon"]),
+    (r"^The Festival House$|^The Ninth Generation$", ["ent_exit_keep_gate"]),
+    (r"^The Old Drag", ["ent_exit_stone_stairs"]),
     (r"^Tin Tamat$", ["ent_exit_stone_stairs"]),                        # Silithus (22 Dec 2026)
     (r"^The Hive's Throat(: The Hundred Mouths)?$", ["ent_exit_slot_canyon"]),
     (r"^The Hall of Sorting$", ["ent_exit_dwarven_vault"]),              # Un'Goro (21 Dec 2026)

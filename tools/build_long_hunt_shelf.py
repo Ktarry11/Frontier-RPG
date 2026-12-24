@@ -87,7 +87,7 @@ FACTION = {
     ],
     "quest_rep": {"_comment": "Every quest in the Caverns (tools/build_caverns_quests.py); dailies by capstone.", "default": 250, "boss": 500, "capstones": {},
                   "zones": []},
-    "dungeon_rep": {"_comment": "The Caverns' five, when they're built (docs/caverns_of_time_brief.md).", "per_boss": 75, "dungeons": []},
+    "dungeon_rep": {"_comment": "The Caverns' five (tools/build_caverns_deeps.py).", "per_boss": 75, "dungeons": ["The Makers' Yard", "The Hour That Stuck", "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Festival House", "The Ninth Generation", "The Old Drag", "The Old Drag: The First Camp"]},
     "kill_rep": {"_comment": ["What's gone sick. 10 a kill, to the standing named."],
                  "creatures": {"Fevered Thrumble": [10, "revered"], "Fevered Clay": [10, "revered"], "Fever-Bright Guest": [10, "revered"],
                                "Fever-Bright Footman": [10, "revered"], "Recovered Patient": [10, "revered"], "Red-Thread Courier": [10, "revered"],

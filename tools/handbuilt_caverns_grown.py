@@ -87,7 +87,7 @@ def dress(L):
     K.put(L, old, nudge=5)
     K.put(L, [("wt_vine_curtain", 120, 178, 5), ("fe_vine_tangle", 84, 153, 5), ("fe_vine_tangle", 124, 142, 5), ("wt_vine_curtain", 34, 97, 5), ("fe_vine_tangle", 60, 144, 5), ("wt_vine_curtain", 28, 26, 5), ("fe_vine_tangle", 180, 94, 5), ("fe_vine_tangle", 86, 18, 5)], solid=False, nudge=0)
     # ---- the Last Open Shop: the one that's been looked after
-    K.put(L, [("orc_general_store", 44, 145, 11), ("orc_market_stalls", 54, 156, 7), ("orc_town_well", 36, 152, 4), ("stv_cookfire_orc", 44, 156, 3), ("lp_street_lamp", 50, 150, 5), ("lp_street_lamp", 36, 146, 5), ("mg_garden_beds", 28, 160, 5), ("wt_rowboat", 90, 126, 4)], nudge=4)
+    K.put(L, [("orc_general_store", 44, 145, 11), ("orc_market_stalls", 54, 156, 7), ("orc_town_well", 36, 152, 4), ("stv_cookfire_orc", 44, 156, 3), ("gs_lantern_post", 50, 150, 5), ("gs_lantern_post", 36, 146, 5), ("mg_garden_beds", 28, 160, 5), ("wt_rowboat", 90, 126, 4)], nudge=4)
     # ---- the Hall of Nobody
     K.put(L, [("uc_throne", 160, 34, 7), ("stv_war_banner", 152, 36, 5), ("stv_war_banner", 168, 36, 5), ("ud_broken_column", 150, 48, 5), ("ud_broken_column", 170, 48, 5), ("ud_broken_column", 156, 54, 4), ("orc_brazier", 164, 40, 3)], nudge=4)
     K.put(L, [("wt_root_arch", 108, 160, 8), ("cs_root_arch", 60, 116, 7), ("wt_root_arch", 140, 66, 8), ("sk_fruit_tree", 158, 94, 7), ("sk_fruit_tree", 170, 104, 7), ("sk_fruit_tree", 182, 106, 7), ("sk_fruit_tree", 164, 88, 7), ("mg_moonwell", 48, 40, 5)], nudge=5)

@@ -24035,6 +24035,630 @@
       "sell_price": 5000,
       "vendor_price": 600000,
       "icon_id": "enchant_scroll_gloves_sp_greater"
+    },
+    "ore_upsand": {
+      "name": "Upsand Ore",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 340,
+      "stack_limit": 20,
+      "icon_id": "cv_upsand",
+      "description": "Grey rock with gold grains in it. If you leave it on a table the grains float up and stick to the ceiling.",
+      "sea": true
+    },
+    "bar_upsand": {
+      "name": "Upsand Bar",
+      "material_type": "bar",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 680,
+      "stack_limit": 20,
+      "icon_id": "cv_upsand",
+      "description": "Pale gold, and it weighs a bit less every time you pick it up.",
+      "sea": true
+    },
+    "ore_treaty_iron": {
+      "name": "Treaty Iron Ore",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 380,
+      "stack_limit": 20,
+      "icon_id": "cv_treaty_iron",
+      "description": "Black iron with a green heart. Every lump of it's been stamped by an inspector.",
+      "sea": true
+    },
+    "bar_treaty_iron": {
+      "name": "Treaty Iron Bar",
+      "material_type": "bar",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 760,
+      "stack_limit": 20,
+      "icon_id": "cv_treaty_iron",
+      "description": "There's a thin green line right through it, and it's perfectly straight. They'd have sent it back otherwise.",
+      "sea": true
+    },
+    "ore_oxblood": {
+      "name": "Oxblood Ore",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        320,
+        340,
+        355,
+        370
+      ],
+      "sell_price": 420,
+      "stack_limit": 20,
+      "icon_id": "cv_oxblood",
+      "description": "Glassy, and a very dark red. It's warm on the side that faces the dais.",
+      "sea": true
+    },
+    "bar_oxblood": {
+      "name": "Oxblood Bar",
+      "material_type": "bar",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        320,
+        340,
+        355,
+        370
+      ],
+      "sell_price": 840,
+      "stack_limit": 20,
+      "icon_id": "cv_oxblood",
+      "description": "It's already polished when it comes out of the mould.",
+      "sea": true
+    },
+    "ore_seaglass": {
+      "name": "Evening Sea-Glass",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 520,
+      "stack_limit": 20,
+      "icon_id": "cv_seaglass",
+      "description": "A piece of the last sea, with the light still in it. Jewelcrafters fight over the yellow ones.",
+      "sea": true
+    },
+    "herb_first_fern": {
+      "name": "First Fern",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 310,
+      "stack_limit": 20,
+      "icon_id": "cv_first_fern",
+      "description": "There's a drop of dew on the end of it, and it's the first one.",
+      "sea": true
+    },
+    "herb_lantern_violet": {
+      "name": "Lantern Violet",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 330,
+      "stack_limit": 20,
+      "icon_id": "cv_lantern_violet",
+      "description": "They only grew along the canals of the old empire. It lights up when you breathe on it.",
+      "sea": true
+    },
+    "herb_rustflower": {
+      "name": "Rustflower",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 420,
+      "stack_limit": 20,
+      "icon_id": "cv_rustflower",
+      "description": "A small white flower that only grows out of old iron. Nobody planted any of them.",
+      "sea": true
+    },
+    "herb_stopped_clock": {
+      "name": "Stopped Dandelion",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 440,
+      "stack_limit": 20,
+      "icon_id": "cv_stopped_dandelion",
+      "description": "Somebody was just about to blow on it.",
+      "sea": true
+    },
+    "herb_blackleaf_rose": {
+      "name": "Blackleaf Rose",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        320,
+        340,
+        355,
+        370
+      ],
+      "sell_price": 520,
+      "stack_limit": 20,
+      "icon_id": "cv_blackleaf_rose",
+      "description": "It smells wonderful. Wear gloves, and count your fingers.",
+      "sea": true
+    },
+    "wood_first_ash": {
+      "name": "First Ash Log",
+      "material_type": "wood",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 300,
+      "stack_limit": 20,
+      "icon_id": "cv_first_ash",
+      "description": "You've cut it down and there are still leaves coming.",
+      "sea": true
+    },
+    "plank_first_ash": {
+      "name": "First Ash Plank",
+      "material_type": "plank",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 600,
+      "stack_limit": 20,
+      "icon_id": "cv_first_ash",
+      "description": "Pale, straight, and it's got one green leaf on it. If you pull the leaf off there's another by morning.",
+      "sea": true
+    },
+    "wood_everdrift": {
+      "name": "Everdrift Branch",
+      "material_type": "wood",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 360,
+      "stack_limit": 20,
+      "icon_id": "cv_everdrift",
+      "description": "Driftwood that was in the water for as long as there was any water.",
+      "sea": true
+    },
+    "plank_everdrift": {
+      "name": "Everdrift Board",
+      "material_type": "plank",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 720,
+      "stack_limit": 20,
+      "icon_id": "cv_everdrift",
+      "description": "Silver-grey, light as a biscuit, and so old that it's stopped getting any older.",
+      "sea": true
+    },
+    "leather_dapple_hide": {
+      "name": "Dapplehide",
+      "material_type": "leather",
+      "profession": "leatherworking",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 330,
+      "stack_limit": 20,
+      "icon_id": "cv_dapple_hide",
+      "description": "A spotted hide with fine gold hairs. The spots haven't quite made up their minds.",
+      "sea": true
+    },
+    "leather_dapple": {
+      "name": "Dapple Leather",
+      "material_type": "leather",
+      "profession": "leatherworking",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 660,
+      "stack_limit": 20,
+      "icon_id": "cv_dapple_leather",
+      "description": "Cured soft. It keeps the shape of the last thing that leaned on it.",
+      "sea": true
+    },
+    "leather_moss_hide": {
+      "name": "Greenback Hide",
+      "material_type": "leather",
+      "profession": "leatherworking",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 380,
+      "stack_limit": 20,
+      "icon_id": "cv_moss_hide",
+      "description": "It's as thick as a mattress and it's still growing.",
+      "sea": true
+    },
+    "leather_moss": {
+      "name": "Greenback Leather",
+      "material_type": "leather",
+      "profession": "leatherworking",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 760,
+      "stack_limit": 20,
+      "icon_id": "cv_moss_leather",
+      "description": "Stiff, heavy, and it doesn't mind the rain at all.",
+      "sea": true
+    },
+    "cloth_evening_silk": {
+      "name": "Evening Silk",
+      "material_type": "cloth",
+      "profession": "tailoring",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 360,
+      "stack_limit": 20,
+      "icon_id": "cv_evening_silk",
+      "description": "Blue thread with small lights in it. Everybody who's been in here too long has some of it on them.",
+      "sea": true
+    },
+    "bolt_evening_silk": {
+      "name": "Bolt of Evening Silk",
+      "material_type": "bolt",
+      "profession": "tailoring",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 1080,
+      "stack_limit": 20,
+      "icon_id": "cv_evening_silk_bolt",
+      "description": "Midnight blue. The lights move if you watch for long enough, and they're the right stars.",
+      "sea": true
+    },
+    "bolt_oxblood_velvet": {
+      "name": "Bolt of Oxblood Velvet",
+      "material_type": "bolt",
+      "profession": "tailoring",
+      "tier": "endgame",
+      "skill_range": [
+        320,
+        340,
+        355,
+        370
+      ],
+      "sell_price": 2200,
+      "stack_limit": 20,
+      "icon_id": "cv_oxblood_velvet_bolt",
+      "description": "Evening silk that's been in the vat with the roses. It never looks the same red twice.",
+      "sea": true
+    },
+    "gem_wave_amber": {
+      "name": "Wave Amber",
+      "material_type": "gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 1100,
+      "stack_limit": 20,
+      "icon_id": "cv_wave_amber",
+      "description": "A drop of sea-glass, cut and polished. There's a wave inside, about to break.",
+      "sea": true
+    },
+    "gem_eclipse_moonstone": {
+      "name": "Ninth-Night Moonstone",
+      "material_type": "gem",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 1400,
+      "stack_limit": 20,
+      "icon_id": "cv_eclipse_moonstone",
+      "description": "Round and white with a bite out of it. The bite's in a different place depending on the hour. Now and then there's one in the upsand.",
+      "sea": true
+    },
+    "gem_court_garnet": {
+      "name": "Garnet of the Last Drop",
+      "material_type": "gem",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        320,
+        340,
+        355,
+        370
+      ],
+      "sell_price": 2600,
+      "stack_limit": 20,
+      "icon_id": "cv_court_garnet",
+      "description": "It's the shape of a drop and the colour of one. Found in oxblood ore, and not often.",
+      "sea": true
+    },
+    "fish_unfinished_carp": {
+      "name": "Unfinished Carp",
+      "material_type": "fish",
+      "profession": "fishing",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 90,
+      "stack_limit": 20,
+      "icon_id": "cv_unfinished_carp",
+      "description": "One side of it's a fish. The other side's going to be.",
+      "sea": true
+    },
+    "fish_sunset_smelt": {
+      "name": "Sunset Smelt",
+      "material_type": "fish",
+      "profession": "fishing",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 130,
+      "stack_limit": 20,
+      "icon_id": "cv_sunset_smelt",
+      "description": "You can see straight through it, and there's a very small evening in there.",
+      "sea": true
+    },
+    "fish_stair_loach": {
+      "name": "Blind Stairfish",
+      "material_type": "fish",
+      "profession": "fishing",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 140,
+      "stack_limit": 20,
+      "icon_id": "cv_stair_fish",
+      "description": "Pale, soft and perfectly happy. It's never seen the light and it isn't missing anything.",
+      "sea": true
+    },
+    "minute_dust": {
+      "name": "Minute Dust",
+      "material_type": "enchant_mat",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 400,
+      "stack_limit": 20,
+      "icon_id": "cv_minute_dust",
+      "description": "Ground up out of sea-glass. A pinch of it lasts for exactly a minute, and then you've still got it.",
+      "sea": true
+    },
+    "upward_sand": {
+      "name": "Vial of Upward Sand",
+      "material_type": "enchant_mat",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "skill_range": [
+        320,
+        340,
+        355,
+        370
+      ],
+      "sell_price": 900,
+      "stack_limit": 20,
+      "icon_id": "cv_upward_sand",
+      "description": "It's got a cork at both ends, because nobody could agree on which one was the top.",
+      "sea": true
+    },
+    "part_brass_escapement": {
+      "name": "Brass Escapement",
+      "material_type": "part",
+      "profession": "engineering",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 700,
+      "stack_limit": 20,
+      "icon_id": "cv_brass_gear",
+      "description": "The bit of a clock that says 'not yet'.",
+      "sea": true
+    },
+    "enchant_boots_good_time": {
+      "name": "Enchant Boots: Making Good Time",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_boots_swift_greater",
+      "description": "A scroll holding an enchantment for boots. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_bracer_wound_up": {
+      "name": "Enchant Bracer: Wound Up",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_bracer_agi_greater",
+      "description": "A scroll holding an enchantment for bracers. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_gloves_steady_tick": {
+      "name": "Enchant Gloves: Steady Tick",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_gloves_agi_greater",
+      "description": "A scroll holding an enchantment for gloves. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_chest_borrowed_year": {
+      "name": "Enchant Chest: Borrowed Year",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_chest_devotion_greater",
+      "description": "A scroll holding an enchantment for chests. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_cloak_hour_to_spare": {
+      "name": "Enchant Cloak: An Hour to Spare",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_cloak_agi_greater",
+      "description": "A scroll holding an enchantment for cloaks. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_ring_second_hand": {
+      "name": "Enchant Ring: Second Hand",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_gloves_agi_greater",
+      "description": "A scroll holding an enchantment for rings. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_weapon_same_again": {
+      "name": "Enchant Weapon: Same Again",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_weapon_agi_greater",
+      "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_weapon_a_minute_ago": {
+      "name": "Enchant Weapon: A Minute Ago",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_weapon_agi_greater",
+      "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant button in your bags."
     }
   }
 }

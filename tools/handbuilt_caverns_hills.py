@@ -23,8 +23,9 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/caverns/baked_hills"
 NAME = "The Unfinished Hills"
 W, H = 200, 180
-DOORS = {(4, 150): ("The Unnamed Shore", (10, 150)), (150, 176): ("The Stopped Sea", (150, 171))}
-LATER_PORTALS = {(176, 14): "The Makers' Yard"}
+DOORS = {(4, 150): ("The Unnamed Shore", (10, 150)), (150, 176): ("The Stopped Sea", (150, 171)), (176, 14): ("The Makers' Yard", (176, 19))}
+#: a dungeon's front stands on its door (tools/handbuilt_caverns_deeps.py)
+CAVES = {(176, 14): ('ent_dwarven_vault', 10, 9)}
 START = (10, 150)
 _M = "moonglade/ground/"
 _CLAY = ("cold_lands/ground/cl_snow_wind.png", 0.74, 0.3, (1.06, 0.98, 0.86))

@@ -151,12 +151,18 @@ SEA_TIERS = {
     "kelp": ("The Sunlit Canopy", "The Kelp Halls", "The Holdfasts"),
     "coral": ("The Reef Wall", "The Coral Gardens", "The Brine Marches"),
     "abyss": ("The Glow Plains", "The Lantern Trench"),
+    # the Caverns of Time (tools/build_caverns_crafting.py): the first ages, the ages underneath, and hers
+    "first_ages": ("The Unnamed Shore", "The Unfinished Hills", "The Lantern Provinces", "The Moon Road", "The Quiet Azeroth", "The Makers' Yard", "The Festival House"),
+    "under_ages": ("The Stopped Sea", "The Long Burning", "The Grown-Over City", "Under the Drag", "The Red Court", "The Hour That Stuck", "The Hour That Stuck: Half Past",
+                   "The Hour That Stuck: One Minute To", "The Ninth Generation", "The Old Drag", "The Old Drag: The First Camp"),
 }
 SEA_POOLS = {
     "shallows": {"cloth": {"cloth_sea_silk": 1}, "leather": {"leather_reefshark_hide": 3, "leather_stingray_hide": 1}},
     "kelp": {"cloth": {"cloth_sea_silk": 1}, "leather": {"leather_reefshark_hide": 3, "leather_stingray_hide": 1}},
     "coral": {"cloth": {"cloth_sea_silk": 1}, "leather": {"leather_reefshark_hide": 1, "leather_stingray_hide": 3}},
     "abyss": {"cloth": {"cloth_sea_silk": 1}, "leather": {"leather_reefshark_hide": 1, "leather_stingray_hide": 3}},
+    "first_ages": {"cloth": {"cloth_evening_silk": 1}, "leather": {"leather_dapple_hide": 4, "leather_moss_hide": 1}},
+    "under_ages": {"cloth": {"cloth_evening_silk": 1}, "leather": {"leather_dapple_hide": 1, "leather_moss_hide": 3}},
 }
 
 

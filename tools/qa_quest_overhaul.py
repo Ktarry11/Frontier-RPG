@@ -71,6 +71,13 @@ def main():
     early += [f"sea factions: {x}" for x in _in_own_process("qa_sea_factions")]
     # the leviathans, raid level, and the sea's extra rares (tools/qa_leviathans.py)
     early += [f"leviathans: {x}" for x in _in_own_process("qa_leviathans")]
+    # the Caverns of Time's seven, the same way (tools/qa_caverns_bosses.py)
+    early += [f"caverns bosses: {x}" for x in _in_own_process("qa_caverns_bosses")]
+    # a body type nobody's written crashes the fight as it starts (24 Dec 2026: eight demons in the Long Burning)
+    from entities.monster import get_templates as _gt
+    _have = set(_gt())
+    with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data/creatures/creatures.json"), encoding="utf-8") as _f:
+        early += [f"{n}: there's no body type called {d['template']}" for n, d in json.load(_f)["creatures"].items() if d.get("template") and d["template"] not in _have]
     # Shops sell at the level of the zone they stand in (tools/qa_vendor_stock.py; tools/fix_vendor_levels.py fixes it)
     early += [f"vendor stock: {x}" for x in _in_own_process("qa_vendor_stock")]
     world = A.World()

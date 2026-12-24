@@ -241,6 +241,8 @@ def write():
     out = {"_about": "The sea's creature materials (tools/build_sea_materials.py). Read beside mob_materials.json by "
                      "entities/mob_materials.py; kept apart because tools/build_mob_materials.py rewrites that file.",
            "materials": {mid: {"name": MATERIALS[mid][0], **d} for mid, d in SEA_DROPS.items()}}
+    # the Caverns of Time keep theirs in here too (tools/build_caverns_crafting.py)
+    out["materials"].update({k: v for k, v in load("data/creatures/sea_mob_materials.json")["materials"].items() if k not in SEA_DROPS})
     save("data/creatures/sea_mob_materials.json", out)
 
 

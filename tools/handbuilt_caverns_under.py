@@ -24,8 +24,7 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/caverns/baked_under"
 NAME = "Under the Drag"
 W, H = 180, 150
-DOORS = {(10, 126): ("The Grown-Over City", (15, 122)), (168, 14): ("The Red Court", (166, 20))}
-LATER_PORTALS = {(86, 134): "The Old Drag"}
+DOORS = {(10, 126): ("The Grown-Over City", (15, 122)), (168, 14): ("The Red Court", (166, 20)), (86, 134): ("The Old Drag", (86, 128))}
 START = (15, 122)
 _F, _O, _P, _C = "feralas/ground/", "orgrimmar_city/materials/", "plaguelands/ground/", "caelora/ground/"
 WARM = (1.12, 0.96, 0.82)
@@ -68,7 +67,7 @@ SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=[], lakes={}, deep_shrink={}, mesas=[]
                 rock=ROCK, water=BROOK + CISTERN, water_deep=6.0)
 CLEARINGS = [(74, 40, 14, 9), (22, 54, 11, 8), (16, 121, 6, 5)]
 LIFT, TINT = (0.94, 1.12), (1.06, 0.97, 0.88)
-CAVES = {(10, 126): ("ent_exit_stone_stairs", 6, 6)}
+CAVES = {(10, 126): ("ent_exit_stone_stairs", 6, 6), (86, 134): ("ent_door_stairs_down", 6, 5)}      # the second is the Old Drag (tools/handbuilt_caverns_deeps.py)
 NPC_POSITIONS = {"cvu_mayor": (74, 38), "cvu_baker": (24, 52), "cvu_gardener": (88, 78), "cvu_lamplighter": (96, 42), "cvu_seamstress": (58, 50), "cvu_mushroomer": (130, 90), "cvu_stairkeeper": (84, 120), "cvu_doorwatcher": (164, 26), "cvu_oldest": (50, 54)}
 SUBZONES = [
     ("The Way Down", 0, 104, 36, 40, None), ("The Slit", 36, 28, 118, 84, None), ("Lamp Street", 30, 14, 108, 54, None), ("The Moot", 58, 26, 34, 26, None), ("The Warm End", 2, 36, 36, 32, None), ("The Mushroom Rooms", 98, 78, 80, 62, None),
@@ -84,7 +83,7 @@ def dress(L):
     K.put(L, [
         # ---- Lamp Street and the Moot
         ("orc_market_stalls", 66, 44, 6), ("orc_town_well", 78, 42, 4), ("orc_totem_court", 74, 33, 7), ("stv_barrel_stack_orc", 56, 52, 3), ("moj_totem_pair", 88, 38, 5), ("orc_trading_post", 98, 22, 7), ("orc_house_small", 56, 34, 6), ("orc_crafter_house", 124, 34, 7),
-        ("lp_street_lamp", 44, 60, 5), ("lp_street_lamp", 62, 46, 5), ("lp_street_lamp", 86, 34, 5), ("lp_street_lamp", 106, 34, 5), ("lp_street_lamp", 122, 24, 5), ("lp_street_lamp", 32, 84, 5), ("lp_street_lamp", 74, 106, 5), ("lp_street_lamp", 160, 28, 5),
+        ("gs_lantern_post", 44, 60, 5), ("gs_lantern_post", 62, 46, 5), ("gs_lantern_post", 86, 34, 5), ("gs_lantern_post", 106, 34, 5), ("gs_lantern_post", 122, 24, 5), ("gs_lantern_post", 32, 84, 5), ("gs_lantern_post", 74, 106, 5), ("gs_lantern_post", 160, 28, 5),
         # ---- the Warm End
         ("orc_smokehouse", 28, 46, 7), ("orc_war_forge", 20, 46, 7), ("stv_cookfire_orc", 26, 58, 3),
         # ---- the Slit: what they grow, and what they grow it round

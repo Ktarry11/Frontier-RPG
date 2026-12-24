@@ -26,8 +26,9 @@ from tools.zone_shapes import ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/caverns/baked_burning"
 NAME = "The Long Burning"
 W, H = LN.W, LN.H
-DOORS = {(206, 70): ("The Moon Road", (201, 70)), (4, 96): ("The Red Court", (10, 95))}
-LATER_PORTALS = {(142, 10): "The Ninth Generation"}
+DOORS = {(206, 70): ("The Moon Road", (201, 70)), (4, 96): ("The Red Court", (10, 95)), (142, 10): ("The Ninth Generation", (142, 15))}
+#: a dungeon's front stands on its door (tools/handbuilt_caverns_deeps.py)
+CAVES = {(142, 10): ('fw_jaedenar_gatehouse', 12, 11)}
 START = (201, 70)
 _D, _P, _U, _S = "deadwind/ground/", "plaguelands/ground/", "underforge/ground/", "sky/ground/"
 EMBER = (1.10, 0.92, 0.82)
@@ -88,8 +89,8 @@ def dress(L):
     # ---- the Academy's three halls
     K.put(L, [("orc_warlock_tower", 78, 24, 14), ("orc_shadow_den", 104, 26, 11), ("orc_warlock_tower", 128, 30, 13), ("fw_demon_portal", 112, 10, 8), ("fw_fel_crystals", 88, 12, 4), ("ab_war_table", 96, 34, 3), ("fw_infernal_crater", 68, 36, 6)], nudge=4)
     # ---- the Old Quarter: it's what they were left, and they keep it nice
-    K.put(L, [("cs_cottage_ruin", 24, 78, 8), ("cs_cottage_ruin", 44, 74, 8), ("cursed_village_hut", 36, 106, 7), ("cs_cottage_ruin", 18, 106, 8), ("dw_scrub_station", 32, 82, 3), ("stv_cookfire_orc", 28, 90, 3), ("lp_street_lamp", 50, 86, 5), ("cs_cottage_ruin", 34, 68, 8), ("cursed_village_hut", 14, 82, 7),
-              ("cs_cottage_ruin", 50, 108, 8), ("lp_street_lamp", 24, 98, 5), ("orc_town_well", 38, 98, 4), ("ek_ruin_wall", 54, 64, 5), ("cb_board_wreck", 42, 86, 4), ("cs_collapsed_leanto", 12, 112, 6)], nudge=5)
+    K.put(L, [("cs_cottage_ruin", 24, 78, 8), ("cs_cottage_ruin", 44, 74, 8), ("cursed_village_hut", 36, 106, 7), ("cs_cottage_ruin", 18, 106, 8), ("dw_scrub_station", 32, 82, 3), ("stv_cookfire_orc", 28, 90, 3), ("dw_iron_lamp", 50, 86, 5), ("cs_cottage_ruin", 34, 68, 8), ("cursed_village_hut", 14, 82, 7),
+              ("cs_cottage_ruin", 50, 108, 8), ("dw_iron_lamp", 24, 98, 5), ("orc_town_well", 38, 98, 4), ("ek_ruin_wall", 54, 64, 5), ("cb_board_wreck", 42, 86, 4), ("cs_collapsed_leanto", 12, 112, 6)], nudge=5)
     # ---- barracks along the highway's east side, and the tax office
     K.put(L, [("orc_barracks_longhouse", 178, 108, 11), ("orc_stone_watch_tower", 164, 108, 10), ("orc_guard_post", 192, 84, 7), ("orc_storehouse", 182, 60, 9), ("orc_watch_tower", 160, 46, 10), ("orc_siege_workshop", 192, 40, 11),
               ("ashx_demon_egg", 170, 36, 4), ("fw_demon_bones", 196, 100, 5), ("orc_stockade_section", 104, 158, 5), ("orc_stockade_section", 62, 156, 5), ("fw_fel_pool", 38, 136, 5)], nudge=6)

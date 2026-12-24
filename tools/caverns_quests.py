@@ -682,6 +682,7 @@ def build():
         "strong. I'll be thinking about you, and then I'll forget, and then you'll come in and I'll be so pleased.",
         LODGE, requires_quests=["cv_anything_red", "cv_her_handwriting", "cv_three_kinds_of_red"]))
     out += LOWER.build(Q, k, explore, fetch, deliver, carry)
+    out += DEEPS.build(Q)
     _own_rewards(out)
     return out
 
@@ -727,4 +728,7 @@ from tools import caverns_lower_quests as LOWER  # noqa: E402
 HUB_GIVERS |= LOWER.HUB_GIVERS
 for _c, _rows in LOWER.FETCH_DROPS.items():
     FETCH_DROPS.setdefault(_c, []).extend(_rows)
-LOWER_FINALES, EPIC_FINALES = LOWER.FINALES, [EPIC_FINALE, LOWER.EPIC_FINALE]
+# and the five dungeons' (tools/caverns_deeps_quests.py)
+from tools import caverns_deeps_quests as DEEPS  # noqa: E402
+CALLED = DEEPS.CALLED
+LOWER_FINALES, EPIC_FINALES = LOWER.FINALES, [EPIC_FINALE, LOWER.EPIC_FINALE, DEEPS.EPIC_FINALE]

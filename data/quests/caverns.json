@@ -10664,6 +10664,1251 @@
       ],
       "gear_reward_gear_level": 69,
       "gear_reward_rarity": "epic"
+    },
+    {
+      "quest_id": "cv_left_on_the_wheel",
+      "title": "Left On the Wheel",
+      "giver_npc_id": "cvh_mason",
+      "zone": "unfinished_hills",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I went in! I know that I shouldn't have, but the door was open, and I'm only flesh. They've got a yard in there, with a bench for every sort of job, and a wheel. Bless me, that wheel! It's still going. They went home and nobody turned it off. I put my hand out to stop it, the way that you would, and it had my glove, and then it had a good look at me. There's a lot of half-made things stood about in there, and it's making more, and every one of them comes out a bit angrier. You can't leave a wheel running with nobody at it. It's the first thing you're taught.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Wheel",
+          "count": 1,
+          "zone": "the_makers'_yard"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Kiln, Still Hot",
+          "count": 1,
+          "zone": "the_makers'_yard"
+        }
+      ],
+      "accept_text": "And if you'd see to the kiln, while you're in there. That's the second thing you're taught.",
+      "turn_in_text": "Has it stopped? You can hear that it's stopped, can't you? It's as though the hill had put something down.\n\nThey'll be cross when they get back. I'll leave a note. I'll say that it was me, I'm old, what can they do? I got my glove back, look. It's got six fingers now. It's lovely work.",
+      "next_quest_id": "cv_the_first_attempt",
+      "requires_quests": [
+        "cv_the_only_mistake"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Levelstone's Blade",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19036,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_45",
+          "weapon_damage_min": 116,
+          "weapon_damage_max": 157,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Levelstone's Jerkin",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 14
+          },
+          "secondary_stats": {
+            "attack_power": 38,
+            "crit_chance_physical": 14
+          },
+          "armor_value": 221,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Levelstone's Leggings",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 33,
+            "spell_hit_rating": 9
+          },
+          "armor_value": 110,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cv_the_first_attempt",
+      "title": "Nobody Told It Either",
+      "giver_npc_id": "cvh_lost_maker",
+      "zone": "unfinished_hills",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "THERE IS ONE THAT I DO NOT DUST. It is at the end of the thumb, on the shelf by itself. It is their first attempt. They made it before all of the others, and it was meant to be somebody. Then they said, 'That is not it,' and they put it on the shelf, and they made you. It was listening. It has been learning how to be you ever since. It copies everything that comes in. It takes them apart so that it can see. I HAVE TOLD IT THAT THEY WILL COME BACK AND FINISH IT. I do not know that. I said it because it was sad. I should not have said it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The First Attempt",
+          "count": 1,
+          "zone": "the_makers'_yard"
+        }
+      ],
+      "accept_text": "IT'LL DO WHAT YOU DO. If you are gentle at the end, then it will know how.",
+      "turn_in_text": "IS IT QUIET? I will put a cloth over it. It ought to have had a cloth.\n\nI HAVE BEEN THINKING. They did not tell me when they would be back. They did not tell it, either. I think that they may not be very good at telling. You have come back twice now. You always say when you are going. I LIKE THAT ABOUT YOU.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cv_left_on_the_wheel"
+      ],
+      "reward_exp": 7503,
+      "reward_gold": 33930,
+      "unique_item_defs": [
+        {
+          "name": "Dust Sheet",
+          "slot": "back",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 21,
+            "spirit": 21
+          },
+          "secondary_stats": {
+            "healing_power": 21,
+            "haste": 10
+          },
+          "armor_value": 102,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It was the only clean one. It ought to have had a cloth.",
+          "identity": "w_haste"
+        },
+        {
+          "name": "Six-Fingered Gauntlets",
+          "slot": "hands",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 30,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 10,
+            "hit_rating": 10
+          },
+          "armor_value": 552,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "You'll find a use for the other one.",
+          "identity": "s_crithit"
+        },
+        {
+          "name": "Bench-End Bulwark",
+          "slot": "off_hand",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "stamina": 32,
+            "strength": 11
+          },
+          "secondary_stats": {
+            "defense_rating": 11,
+            "block_value": 11
+          },
+          "armor_value": 1033,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It's a corner of the bench where the very first of them was made.",
+          "identity": "t_defblock",
+          "block_value": 120
+        },
+        {
+          "name": "Thumbprint Pendant",
+          "slot": "neck",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 35,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "haste": 24
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "The print's as wide as your palm, and it's got a scar across it.",
+          "identity": "a_haste"
+        }
+      ],
+      "gear_reward_gear_level": 69,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cv_the_new_lad",
+      "title": "The New Lad",
+      "giver_npc_id": "cvt_timekeeper",
+      "zone": "stopped_sea",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I got in! I put my shoulder to it, and the door came open, and there's a kettle on. There's a lad in there called Wren, and it's his first night. He's got a new coat on. He said, 'You can't come up,' and I said, 'I'm the relief,' and he said, 'Nobody's told me about that,' and he hit me with a mop. So I went out, and I had a think, and I went back in. He said, 'You can't come up.' He'd never seen me before in his life. I went up by the back stair and I met him again, on the next floor, and he was wet through and he was crying. He can't get to the end of his shift. Somebody's got to send that boy home.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Wren Adley, Who's Only Just Started",
+          "count": 1,
+          "zone": "the_hour_that_stuck"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Wren Adley, Half an Hour Later",
+          "count": 1,
+          "zone": "the_hour_that_stuck:_half_past"
+        }
+      ],
+      "accept_text": "He's not a bad lad. You'll have to put him down twice, and I'd be sorry about that, if I were you, both times.",
+      "turn_in_text": "He came out of there past me with his coat over his arm! He said, 'Are you the relief?' I said that I was. He said, 'It's a long shift, isn't it?' and he went off down the beach.\n\nHe'll be back in there tonight. I know that. But he got to go off home, down the beach, with his coat over his arm. I don't think that he ever had before.",
+      "next_quest_id": "cv_one_minute_past",
+      "requires_quests": [
+        "cv_the_queen_of_cups"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Vane's Cuffs",
+          "slot": "wrist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 14,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 19,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 10019,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Vane's Gauntlets",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 245,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "hunter",
+          "icon_id": "gear_inv_gauntlets_24"
+        },
+        {
+          "name": "Vane's Grips",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 19,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 10
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_32"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cv_one_minute_past",
+      "title": "One Minute Past",
+      "giver_npc_id": "cvt_timekeeper",
+      "zone": "stopped_sea",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I had a talk with him through the lamp room door. I said, 'You've done your watch. It's my turn.' He was quiet for such a while. Then he said, 'There's somebody still out there. I can't put it down while there's somebody out.' So I had a look, and there's such a lot of them, all down that gold road. They aren't coming in. He's been keeping the whole evening from being over, by himself, with his two hands, so that they'd have a light to come home by. It's the finest thing that I ever heard of, and it's got to stop. It's hurting him, and the lamp's gone into him. Somebody's got to go up and take it off him, and he won't give it to an old man.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Keeper of the Stuck Hour",
+          "count": 1,
+          "zone": "the_hour_that_stuck:_one_minute_to"
+        }
+      ],
+      "accept_text": "Tell him that I'll keep it lit. Tell him that he's got my word, one keeper to another.",
+      "turn_in_text": "It went one past. I heard it. I was stood here with my box, and I heard the bell go, and it was the best sound.\n\nHe'll have picked it up again by tomorrow. You don't stop being a man like that. But I went up while he was asleep, and I trimmed the wick, and I sat with it for a bit. I kept it lit. I'd said that I would.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cv_the_new_lad"
+      ],
+      "reward_exp": 7503,
+      "reward_gold": 33930,
+      "unique_item_defs": [
+        {
+          "name": "Relief Keeper's Lantern",
+          "slot": "off_hand",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 15,
+            "spirit": 22
+          },
+          "secondary_stats": {
+            "healing_power": 15,
+            "mp5": 7
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "He'd said that he would keep it lit.",
+          "identity": "w_mp5"
+        },
+        {
+          "name": "Coat Over the Arm",
+          "slot": "chest",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 58,
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "armor_penetration_pct": 24,
+            "haste": 19
+          },
+          "armor_value": 332,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It's still got the pins in the hem from the shop.",
+          "identity": "a_penhaste"
+        },
+        {
+          "name": "Bell Rope, Pulled Once",
+          "slot": "waist",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 31,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "healing_power": 20,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 368,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It took a thousand years for anybody to pull it.",
+          "identity": "m_crit"
+        },
+        {
+          "name": "Harbour-Light Greatsword",
+          "slot": "main_hand",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 57,
+            "intellect": 57,
+            "stamina": 28
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 28,
+            "spell_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "You can see it from a long way out.",
+          "identity": "p_crit",
+          "weapon_damage_min": 230,
+          "weapon_damage_max": 311,
+          "attack_speed": 3.4
+        }
+      ],
+      "gear_reward_gear_level": 69,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cv_a_doctor_in_the_house",
+      "title": "A Doctor in the House",
+      "giver_npc_id": "cvm_nurse",
+      "zone": "moon_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "They've got a doctor up at the big house, and it's Maerel. I trained with him, and he had beautiful hands. He wrote to me at noon to say that it was only the heat. He wrote at two to say that it was only the heat, and that he'd never felt so well. Then this one came, and it's very neat, and it only says 'come to the party'. The cook's got it as well. I can tell you that because he sent my patients some soup. I poured it on the ground, and the grass came up red. There's a houseful in there, and those two are giving it to all of them, one with a spoon and the other with a needle.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Doctor Maerel, Quite Well, Thank You",
+          "count": 1,
+          "zone": "the_festival_house"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Cook Who Tasted Everything",
+          "count": 1,
+          "zone": "the_festival_house"
+        }
+      ],
+      "accept_text": "Don't shake hands with anybody. Don't eat, and if someone tells you that you look well then I want you to leave the room.",
+      "turn_in_text": "He'd kept my letters? All of them?\n\nHe had such beautiful hands. He wouldn't take his gloves off for you, I don't suppose. I'll tell you what was under them, one day, when I'm not on duty. Now you wash yours, and then wash them again, and I'll pour.",
+      "next_quest_id": "cv_who_brought_it",
+      "requires_quests": [
+        "cv_theyre_getting_better"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Greymantle's Cap",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 45
+          },
+          "armor_value": 187,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_21"
+        },
+        {
+          "name": "Greymantle's Cloak",
+          "slot": "back",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "dodge_rating": 12
+          },
+          "armor_value": 68,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_06"
+        },
+        {
+          "name": "Greymantle's Coif",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 29
+          },
+          "secondary_stats": {
+            "healing_power": 25,
+            "haste": 10
+          },
+          "armor_value": 299,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_57"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cv_who_brought_it",
+      "title": "Who Brought It",
+      "giver_npc_id": "cvm_nurse",
+      "zone": "moon_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You trace it back. That's what you do with a fever, you ask who had it first, and who they'd been to see. I've done it. I've got forty names on this sheet with lines drawn between, and they all go up the one staircase. There's a guest in the red bedroom. Nobody's got a name for her. Everybody says that she came with somebody else. They say what lovely colour she's got. She shook hands with a lady on the road, on her way here, and she's been shaking hands with people ever since. It wasn't her fault. I want that written down. But she's never going to stop, and there are lamps being lit in every village from here to the sea.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Guest Who Brought It",
+          "count": 1,
+          "zone": "the_festival_house"
+        }
+      ],
+      "accept_text": "She'll be charming. That's the worst of it, she really is.",
+      "turn_in_text": "Then I can draw a line under it. I haven't got a ruler, I'll do it by hand.\n\nIt didn't stop anything, did it? We both know what's coming tomorrow, and it isn't a fever. But I'm a nurse. There's always something coming tomorrow. You do the ward that's in front of you.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cv_a_doctor_in_the_house"
+      ],
+      "reward_exp": 7503,
+      "reward_gold": 33930,
+      "unique_item_defs": [
+        {
+          "name": "Forty Names, Ruled Off",
+          "slot": "off_hand",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 38,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "spell_power": 25,
+            "haste": 13
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "She did the last line by hand.",
+          "identity": "c_haste"
+        },
+        {
+          "name": "Washed Hands",
+          "slot": "hands",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 30,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "spell_power": 20,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 115,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "They smell of soap, and of nothing else at all.",
+          "identity": "c_crit"
+        },
+        {
+          "name": "Quarantine Rope",
+          "slot": "waist",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 20,
+            "intellect": 20,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 10,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 230,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "Stay on that side of it.",
+          "identity": "h_crit"
+        },
+        {
+          "name": "Ring He Wouldn't Take Off",
+          "slot": "ring",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 27,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "armor_penetration_pct": 11,
+            "hit_rating": 9
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It was under the glove.",
+          "identity": "s_penhit"
+        }
+      ],
+      "gear_reward_gear_level": 69,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cv_dead_languages",
+      "title": "Dead Languages",
+      "giver_npc_id": "cvb_teacher",
+      "zone": "long_burning",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I did my training at the academy. I had Professor Nix, for languages. She was one of the ones who did the killing, a thousand years ago, and she kept all of their words. She'd write one up on the board in the morning. She'd say it, and she'd say what it meant, and then she'd rub it out. She did 'lake'. She did 'lantern'. I think that she's sorry, you know. I don't think she knows that she is. They've made her Head of Department, and now she's stopped rubbing them out. She's saying them at people, and it kills them. The Headmistress knows, and she's put it in the exam. Somebody's got to close the book.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Professor Nix, Dead Languages",
+          "count": 1,
+          "zone": "the_ninth_generation"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Headmistress",
+          "count": 1,
+          "zone": "the_ninth_generation"
+        }
+      ],
+      "accept_text": "If she says something to you, and it's beautiful, then listen to it. And after that I'd duck.",
+      "turn_in_text": "What did she say, at the very end? Can you do the sounds?\n\nThat's 'thank you'. It's how the lake people said it. It hasn't been said out loud in this country for nine hundred years, and she's gone and spent it on you. I'm going to put it on the board tomorrow. I shan't rub it out.",
+      "next_quest_id": "cv_second_place",
+      "requires_quests": [
+        "cv_the_page_that_isnt_printed"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Sathrelle's Boots",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "feral",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Sathrelle's Sabatons",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_09"
+        },
+        {
+          "name": "Sathrelle's Hood",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "holy_spell_power": 48
+          },
+          "armor_value": 93,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "holy",
+          "icon_id": "gear_inv_helmet_46"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cv_second_place",
+      "title": "Second Place",
+      "giver_npc_id": "cvb_student",
+      "zone": "long_burning",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I told you that I'm top of the class. It isn't true. I've been second for six years. The Valedictorian's never got one wrong, not one, and she isn't even proud of it. She told me once that she finds it restful. She's reading out the last paper on Friday. It's called 'What Remains'. It's a list, she let me see it, and it's got everybody in the Old Quarter on it, house by house, and there's a tick by each of them. It isn't a paper, it's an order. Grandfather's on page two. I sat next to her at breakfast, and she passed me the salt. I don't know how to fight her. I only know how to come second.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Valedictorian",
+          "count": 1,
+          "zone": "the_ninth_generation"
+        }
+      ],
+      "accept_text": "She'll have worked out everything that you could do. So do it anyway, and do it badly. She's never had to mark anything like that.",
+      "turn_in_text": "So that makes me first, doesn't it?\n\nThey've asked me to give the speech. There'll be two hundred people in that hall. I'm going to stand up and I'm going to say, 'It wasn't always like this. There was a lake.' It's only a short speech. I've been practising it on the floor, like Mistress does. I'm so frightened, and I can't stop smiling. Is that what it was like before?",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cv_dead_languages",
+        "cv_what_was_it_like"
+      ],
+      "reward_exp": 7503,
+      "reward_gold": 33930,
+      "unique_item_defs": [
+        {
+          "name": "Second Prize",
+          "slot": "neck",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 30,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "crit_chance_spell": 10,
+            "haste": 10
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It's silver. She'd six of them in a drawer.",
+          "identity": "c_crithaste"
+        },
+        {
+          "name": "Speech in the Margin",
+          "slot": "main_hand",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 87,
+            "stamina": 22
+          },
+          "secondary_stats": {
+            "spell_power": 65,
+            "crit_chance_spell": 22
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It's cut into the wood, very small, all the way up.",
+          "identity": "c_big",
+          "weapon_damage_min": 93,
+          "weapon_damage_max": 126,
+          "attack_speed": 2.9
+        },
+        {
+          "name": "Cadet's Good Boots",
+          "slot": "feet",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 27,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 18
+          },
+          "armor_value": 368,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "She'd polished them for the platform.",
+          "identity": "a_crit"
+        },
+        {
+          "name": "Breastplate of the Old Quarter",
+          "slot": "chest",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "stamina": 48,
+            "strength": 32
+          },
+          "secondary_stats": {
+            "parry_rating": 32
+          },
+          "armor_value": 798,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "There's a tick next to every name, and she's scratched them all out.",
+          "identity": "t_parry"
+        }
+      ],
+      "gear_reward_gear_level": 69,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cv_two_flights_down",
+      "title": "Two Flights Down",
+      "giver_npc_id": "cvu_stairkeeper",
+      "zone": "under_the_drag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'll tell you why it's quiet on my stair. They're all stood at the bottom, listening. There's a street down there! It's the old Drag. The river had it, and the rock went over the top, and I'd have said that it was empty. Only at night I can hear someone sweeping. Then I hear somebody calling out numbers, and it goes up, and it goes up, and then there's a bang. I sat here with my cushion over my head. I'm no coward. It's only that I've been keeping people from going down for forty years, and it's just come to me that I might've been keeping something from coming up.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Street-Sweeper",
+          "count": 1,
+          "zone": "the_old_drag"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Auctioneer, Going Twice",
+          "count": 1,
+          "zone": "the_old_drag"
+        }
+      ],
+      "accept_text": "There's a bank as well. I'd leave the bank be. It's got something in one of the boxes, and it knocks.",
+      "turn_in_text": "He'd still got his broom? That's Old Hakk, that is. He's in the story, he's the one who wouldn't leave. My nan used to say, 'Tidy up, or you'll end up like Hakk,' and I always thought that I wouldn't have minded.\n\nI went down after you, five steps. It's the furthest that I've ever been. It's very clean.",
+      "next_quest_id": "cv_what_it_sat_on",
+      "requires_quests": [
+        "cv_the_top_step"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Grathnok's Spaulders",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 16,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 299,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_shoulder_08"
+        },
+        {
+          "name": "Grathnok's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 26,
+            "strength": 10
+          },
+          "secondary_stats": {
+            "defense_rating": 21
+          },
+          "armor_value": 449,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "tank",
+          "icon_id": "gear_inv_shoulder_14"
+        },
+        {
+          "name": "Grathnok's Pendant",
+          "slot": "neck",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "defense_rating": 13,
+            "dodge_rating": 9
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cv_what_it_sat_on",
+      "title": "What It's Standing On",
+      "giver_npc_id": "cvu_oldest",
+      "zone": "under_the_drag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My bowls have been walking. I put them on the shelf at night, and they're at the other end by the morning. The baker says it's the diggers, but I know a thing breathing when I feel it. There's a story that's older than the street. They'd walked for a year, and they'd got a man dying, and they came to a red valley that hadn't been there the summer before. It was warm to lie on. So they stopped. They built a city on it, and it never moved, not once, not for all of the forges and the feet. I think that it liked the noise. It's been so quiet up there since. It's going to turn over, and there are four hundred of us in here.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The First One They Buried",
+          "count": 1,
+          "zone": "the_old_drag:_the_first_camp"
+        },
+        {
+          "type": "kill_boss",
+          "target": "What the City Sat On",
+          "count": 1,
+          "zone": "the_old_drag:_the_first_camp"
+        }
+      ],
+      "accept_text": "You'll go by the first grave on the way. If he wants somebody to sit with him then you'll have to be firm, but say that Halka was asking after him.",
+      "turn_in_text": "The bowls have stopped. Look at that. Not a rattle.\n\nIt isn't dead, is it? No, I didn't think so. You can't kill a valley. It's only gone back off. I'll tell you what we're going to do, we're going to have some music down here. I've told Loko. We'll have the drums out every seventh night, and we'll stamp. It only wants to know that there's somebody home.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cv_two_flights_down",
+        "cv_her_bowl"
+      ],
+      "reward_exp": 7503,
+      "reward_gold": 33930,
+      "unique_item_defs": [
+        {
+          "name": "Halka's Loudest Drumstick",
+          "slot": "main_hand",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 37,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "hit_rating": 12,
+            "attack_power": 25
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "Every seventh night, and stamp.",
+          "identity": "s_hit",
+          "weapon_damage_min": 170,
+          "weapon_damage_max": 230,
+          "attack_speed": 2.5
+        },
+        {
+          "name": "Red Valley Shoulders",
+          "slot": "shoulder",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 33,
+            "stamina": 33
+          },
+          "secondary_stats": {
+            "dodge_rating": 11
+          },
+          "armor_value": 281,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "They're warm, and now and then they move.",
+          "identity": "bear"
+        },
+        {
+          "name": "Hakk's Clean Doorstep",
+          "slot": "feet",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 21,
+            "spirit": 21
+          },
+          "secondary_stats": {
+            "healing_power": 21,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 115,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "You can't leave a footprint in them, whatever you do.",
+          "identity": "w_crit"
+        },
+        {
+          "name": "Year-Walker's Axe",
+          "slot": "main_hand",
+          "item_level": 69,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 48,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "haste": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It cut every pole for the first tent.",
+          "identity": "a_haste",
+          "weapon_damage_min": 170,
+          "weapon_damage_max": 230,
+          "attack_speed": 2.8
+        }
+      ],
+      "gear_reward_gear_level": 69,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cv_five_doors_slammed",
+      "title": "Five Doors, Slammed",
+      "giver_npc_id": "cvl_oryon",
+      "zone": "long_lodge",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Do you know, I heard you? I was in the middle of telling somebody a story, and I heard a door go, and then another one. I counted five. I said, 'That's mine, that's my one,' and nobody had the least idea what I meant. You put a wheel out. You sent a man home from his work. You let something go back to sleep that's older than all of the things that you've got names for, and you were nice about it. I've been hunting for a very long time, and I don't often stop to look at what I've been standing on. Come over here, I want to give you something, and I want to see your face.",
+      "objectives": [
+        {
+          "type": "story"
+        }
+      ],
+      "accept_text": "Shut your eyes. I'll know if you're peeking, I always know, it's a terrible habit of mine.",
+      "turn_in_text": "Hallaya cried when I told her about the lighthouse. She'll tell you that it was the sand.\n\nHold your hands out. No, both of them. I've had that since before there was anybody to show it to. I might want it back one day. I'll forget, though. I forget nearly everything, it's very restful. I don't seem to have forgotten you yet. I've noticed that, and I don't care for it at all.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cv_the_first_attempt",
+        "cv_one_minute_past",
+        "cv_who_brought_it",
+        "cv_second_place",
+        "cv_what_it_sat_on"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "What He'd Been Standing On",
+          "slot": "feet",
+          "item_level": 69,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 46,
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "haste": 12,
+            "armor_penetration_pct": 12
+          },
+          "armor_value": 715,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It's a bit of the ground from before the ground.",
+          "identity": "s_bighaste",
+          "icon_id": "gear_epic_what_hed_been_standing_on"
+        },
+        {
+          "name": "Older Than Showing Off",
+          "slot": "ring",
+          "item_level": 69,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 35,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "spell_power": 26,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It's the plainest thing you've ever seen, and nobody can stop looking at it.",
+          "identity": "c_big",
+          "icon_id": "gear_epic_older_than_showing_off"
+        },
+        {
+          "name": "The One He Hasn't Forgotten",
+          "slot": "back",
+          "item_level": 69,
+          "rarity": "epic",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 17,
+            "spirit": 17
+          },
+          "secondary_stats": {
+            "healing_power": 46,
+            "mp5": 3
+          },
+          "armor_value": 132,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "It's got your name inside the collar. He's crossed it out and then he's written it in again.",
+          "identity": "any_heal",
+          "icon_id": "gear_epic_the_one_he_hasnt_forgotten"
+        },
+        {
+          "name": "Doorstop",
+          "slot": "off_hand",
+          "item_level": 69,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "stamina": 28,
+            "strength": 9
+          },
+          "secondary_stats": {
+            "block_value": 19,
+            "block_rating": 9
+          },
+          "armor_value": 1338,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "Five doors, and it's held every one of them.",
+          "identity": "t_block",
+          "block_value": 156,
+          "icon_id": "gear_epic_doorstop"
+        },
+        {
+          "name": "Not Lent, Given",
+          "slot": "main_hand",
+          "item_level": 69,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 104,
+            "stamina": 52
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 26,
+            "attack_power": 52
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35190,
+          "flavor_text": "He said that he might want it back. He's never wanted anything back.",
+          "identity": "a_big",
+          "weapon_damage_min": 297,
+          "weapon_damage_max": 402,
+          "attack_speed": 3.2,
+          "icon_id": "gear_epic_not_lent_given"
+        }
+      ],
+      "gear_reward_gear_level": 69,
+      "gear_reward_rarity": "epic"
     }
   ]
 }

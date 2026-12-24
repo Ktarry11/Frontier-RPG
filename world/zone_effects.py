@@ -294,7 +294,7 @@ FIRST_MORNING = {   # the First Morning: too bright, with something always drift
 }
 LAST_DAY = {        # the Stopped Sea: the sun going down and not getting there, and nothing in the air moving at all
     "glows": {"strength": 0.9},
-    "light": {"layer": "light_sun_bloom", "strength": 0.42, "breathe": 0.0},
+    "light": {"layer": "light_sun_bloom", "strength": 0.24, "breathe": 0.0},
 }
 RED_COURT = {       # the Red Court: dim, still, and a petal coming down every so often
     "shade": {"layer": "shade_cave_vignette", "strength": 0.2},

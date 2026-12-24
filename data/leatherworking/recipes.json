@@ -31327,6 +31327,300 @@
       ],
       "source": "vendor",
       "faction": "the_long_hunt"
+    },
+    "cvc_dapple_boots": {
+      "name": "Dapple Boots",
+      "inputs": {
+        "leather_dapple": 10,
+        "bar_upsand": 2
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "agility",
+        "flavor": "The spots are in a different place every morning, so nobody can follow you for long.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Dapple Boots",
+          "slot": "feet",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "The spots are in a different place every morning, so nobody can follow you for long.",
+          "identity": "agility",
+          "icon_id": "gear_inv_boots_08"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "cvc_dapple_wraps": {
+      "name": "Dapple Handwraps",
+      "inputs": {
+        "leather_dapple": 10,
+        "bar_upsand": 2
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "healer",
+        "flavor": "They're soft enough to hold somebody's hand in.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Dapple Handwraps",
+          "slot": "hands",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 46
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "They're soft enough to hold somebody's hand in.",
+          "identity": "healer",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "cvc_greenback_coat": {
+      "name": "Greenback Coat",
+      "inputs": {
+        "leather_moss": 12,
+        "bar_treaty_iron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "Water it once a week.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Greenback Coat",
+          "slot": "chest",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 36,
+            "agility": 25
+          },
+          "secondary_stats": {
+            "dodge_rating": 19
+          },
+          "armor_value": 296,
+          "required_level": 60,
+          "sell_price": 23582,
+          "flavor_text": "Water it once a week.",
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_02"
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "cvc_greenback_leggings": {
+      "name": "Greenback Mail Leggings",
+      "inputs": {
+        "leather_moss": 12,
+        "bar_treaty_iron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "hunter",
+        "flavor": "There's a snail on the left knee. He was there first.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Greenback Mail Leggings",
+          "slot": "legs",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 20,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "attack_power": 60
+          },
+          "armor_value": 473,
+          "required_level": 60,
+          "sell_price": 23582,
+          "flavor_text": "There's a snail on the left knee. He was there first.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_pants_06"
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "cvc_courtier_hauberk": {
+      "name": "Mail of the Long Spoon",
+      "inputs": {
+        "leather_moss": 14,
+        "gem_court_garnet": 1,
+        "upward_sand": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "spi_healer",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "You'd want something between you and the hosts.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Mail of the Long Spoon",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "healing_power": 71,
+            "mp5": 4
+          },
+          "armor_value": 502,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "You'd want something between you and the hosts.",
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_chest_chain_10"
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "cvc_cure_dapple": {
+      "name": "Cure Dapplehide",
+      "inputs": {
+        "leather_dapple_hide": 2
+      },
+      "skill_required": 302,
+      "output": {
+        "kind": "material",
+        "material_id": "leather_dapple"
+      },
+      "skill_range": [
+        302,
+        307,
+        312,
+        317
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "cvc_cure_moss": {
+      "name": "Cure Greenback Hide",
+      "inputs": {
+        "leather_moss_hide": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "material",
+        "material_id": "leather_moss"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
     }
   }
 }

@@ -54,6 +54,8 @@ def _load():
     from combat.encounters import uldaman  # noqa: F401  (Uldaman, the Badlands' dungeon, 40-45)
     from combat.encounters import black_ordu  # noqa: F401  (the Black Ordu, the Steppes' home brew, 55-58)
     from combat.encounters import sea_dungeons  # noqa: F401  (the sea's five, heroic only, item level 69)
+    from combat.encounters import caverns_bosses  # noqa: F401  (the Caverns of Time's seven, item level 75)
+    from combat.encounters import caverns_deeps  # noqa: F401  (the Caverns' five heroic-only dungeons)
     from combat.encounters import leviathans  # noqa: F401  (the sea's four leviathans, raid level, item level 75)
     from combat.encounters import unmapped_originals  # noqa: F401  (the Unmapped's twenty originals)
     from combat.encounters import gallery_zero  # noqa: F401  (Gallery Zero, the Underdark raid)

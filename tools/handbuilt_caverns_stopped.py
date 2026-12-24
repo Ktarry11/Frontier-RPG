@@ -27,8 +27,9 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/caverns/baked_stopped"
 NAME = "The Stopped Sea"
 W, H = 200, 180
-DOORS = {(4, 90): ("The Unfinished Hills", (10, 90)), (194, 72): ("The Red Court", (188, 72))}
-LATER_PORTALS = {(176, 140): "The Hour That Stuck"}
+DOORS = {(4, 90): ("The Unfinished Hills", (10, 90)), (194, 72): ("The Red Court", (188, 72)), (176, 146): ("The Hour That Stuck", (176, 151))}
+#: a dungeon's front stands on its door (tools/handbuilt_caverns_deeps.py)
+CAVES = {(176, 146): ('sk_lighthouse', 13, 15)}
 START = (10, 90)
 _A, _S, _M = "azshara/ground/az_", "sky/ground/", "moonglade/ground/"
 DUSK = (1.12, 0.97, 0.90)
@@ -102,7 +103,7 @@ def dress(L):
     # ---- the Round: what the wind's picked up and carried about
     K.put(L, [("stv_ships_bell", 100, 134, 4), ("wm_broken_winch", 118, 146, 4), ("stv_broken_mast", 84, 146, 7)], nudge=4)
     # ---- the Light
-    K.put(L, [("sk_lighthouse", 176, 146, 15), ("stv_dock_crane", 160, 146, 6), ("az_wreck_prow", 186, 156, 7)], nudge=3)
+    K.put(L, [("stv_dock_crane", 160, 146, 6), ("az_wreck_prow", 186, 156, 7)], nudge=3)
     K.flat(L, [("stv_shells", 22, 64, 2), ("stv_shells", 26, 90, 2), ("stv_fish_bones", 20, 150, 2), ("stv_turtle_shell", 24, 38, 3), ("stv_shells", 168, 152, 2)])
 
 
@@ -113,5 +114,5 @@ dress_module(globals(), SPEC, rock_h=4.4, sunk=[(PRINTS, 1.8), (TROUGH, 2.0)],
                      ("gold", (_A + "sea_shallow.png", 1.25, 0.12, (1.5, 1.06, 0.52)), GOLD, 5.0, 5.0, True), ("sun", (_S + "sk_cloud_gold.png", 1.06, 0.9, (1.16, 0.92, 0.6)), SUN, 26.0, 7.0, True),
                      ("foam", (_A + "storm_surf.png", 1.5, 0.3, (1.10, 0.98, 0.96)), FOAM, 6.0, 2.0, True), ("round", (_A + "sea_shallow.png", 1.05, 0.7, (1.06, 0.96, 1.0)), ROUND, 5.0, 2.6, True), ("streak", (_A + "storm_surf.png", 1.7, 0.2, (1.1, 0.98, 0.95)), STREAK, 7.0, 0.8, True)],
              floor=[("crest", (_A + "storm_surf.png", 1.9, 0.15, (1.12, 1.0, 0.96)), CREST)],
-             glows=[(SUN, (255, 190, 90), 30.0, 0.42), (GOLD, (255, 196, 110), 8.0, 0.22), (COMBS, (120, 240, 220), 1.5, 0.22), (S.ell(212, 72, 16, 22), (255, 236, 190), 16.0, 0.6)])
+             glows=[(SUN, (255, 190, 90), 26.0, 0.24), (GOLD, (255, 196, 110), 8.0, 0.22), (COMBS, (120, 240, 220), 1.5, 0.22), (S.ell(212, 72, 16, 22), (255, 236, 190), 14.0, 0.45)])
 K.install(globals(), SPEC, "The sun's stopped at the edge of the sea, and so has everything else. You can walk out on the water, between the waves.", 9341, TREES, CLUTTER, spacing=9, grove_keep=0.0)

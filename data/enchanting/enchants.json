@@ -9449,8 +9449,8 @@
       "level": 54,
       "skill": 278,
       "stats": {
-        "stamina": 7,
-        "agility": 5
+        "stamina": 4,
+        "agility": 3
       },
       "hybrid": true
     },
@@ -9464,8 +9464,8 @@
       "level": 58,
       "skill": 292,
       "stats": {
-        "spell_power": 12,
-        "stamina": 5
+        "spell_power": 7,
+        "stamina": 3
       },
       "hybrid": true
     },
@@ -9933,6 +9933,133 @@
         "caster",
         "int_melee"
       ]
+    },
+    "enchant_boots_good_time": {
+      "name": "Enchant Boots: Making Good Time",
+      "title": "Making Good Time",
+      "group": "boots",
+      "family": "cvc_good_time",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 308,
+      "stats": {
+        "haste_rating": 5,
+        "stamina": 2
+      },
+      "hybrid": true
+    },
+    "enchant_bracer_wound_up": {
+      "name": "Enchant Bracer: Wound Up",
+      "title": "Wound Up",
+      "group": "bracer",
+      "family": "cvc_wound_up",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 312,
+      "stats": {
+        "attack_power": 10,
+        "crit_rating": 3
+      },
+      "hybrid": true
+    },
+    "enchant_gloves_steady_tick": {
+      "name": "Enchant Gloves: Steady Tick",
+      "title": "Steady Tick",
+      "group": "gloves",
+      "family": "cvc_steady_tick",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 314,
+      "stats": {
+        "haste_rating": 5,
+        "hit_rating": 3
+      },
+      "hybrid": true
+    },
+    "enchant_chest_borrowed_year": {
+      "name": "Enchant Chest: Borrowed Year",
+      "title": "Borrowed Year",
+      "group": "chest",
+      "family": "cvc_borrowed_year",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 318,
+      "stats": {
+        "stamina": 11
+      },
+      "hybrid": true
+    },
+    "enchant_cloak_hour_to_spare": {
+      "name": "Enchant Cloak: An Hour to Spare",
+      "title": "An Hour to Spare",
+      "group": "cloak",
+      "family": "cvc_hour_to_spare",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 316,
+      "stats": {
+        "dodge_rating": 3,
+        "stamina": 3
+      },
+      "hybrid": true
+    },
+    "enchant_ring_second_hand": {
+      "name": "Enchant Ring: Second Hand",
+      "title": "Second Hand",
+      "group": "ring",
+      "family": "cvc_second_hand",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 320,
+      "stats": {
+        "spell_power": 5,
+        "haste_rating": 2
+      },
+      "hybrid": true
+    },
+    "enchant_weapon_same_again": {
+      "name": "Enchant Weapon: Same Again",
+      "title": "Same Again",
+      "group": "weapon",
+      "family": "cvc_same_again",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 6,
+        "icd": 5,
+        "extra_attack": true,
+        "describe": "6% chance on each attack to do it again at once. Can't happen again for 5 turns."
+      }
+    },
+    "enchant_weapon_a_minute_ago": {
+      "name": "Enchant Weapon: A Minute Ago",
+      "title": "A Minute Ago",
+      "group": "weapon",
+      "family": "cvc_a_minute_ago",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 5,
+        "smart_heal_pct": 25,
+        "describe": "10% chance on each heal to put somebody back how they were a minute ago: your most wounded ally is healed for 25% as much. Can't happen again for 5 turns."
+      }
     }
   },
   "disenchant": [

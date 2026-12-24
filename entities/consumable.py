@@ -64,6 +64,12 @@ def potion_description(c):
     return " ".join(flavour + [f"Restores {amount:,} {bar}."])
 
 
+def well_fed_seconds(consumable_id):
+    """How long a meal's buff lasts: half an hour, or what the meal itself says ("buff_duration": the Caverns of Time's last an hour)."""
+    from entities.consumable_manager import get_consumable_manager
+    return (get_consumable_manager().consumables_db.get(consumable_id) or {}).get("buff_duration") or WELL_FED_SECONDS
+
+
 class Consumable:
     """A consumable item (potion, elixir, food buff) with quantity tracking."""
     
@@ -249,9 +255,10 @@ class Consumable:
             # "Also food should give buffs!").
             if self.stat_bonuses and self.buff_category in ("food", "drink"):
                 # a cooked drink carries its own buff in its own slot, so it stacks with a meal's
-                character.apply_consumable_buff(self.buff_category, self, seconds=WELL_FED_SECONDS)
+                fed = well_fed_seconds(self.consumable_id)
+                character.apply_consumable_buff(self.buff_category, self, seconds=fed)
                 word = "Well fed" if self.buff_category == "food" else "Refreshed"
-                log_msg += f" {word}: {bonus_text(self.stat_bonuses)} for 30 minutes."
+                log_msg += f" {word}: {bonus_text(self.stat_bonuses)} for {'1 hour' if fed >= 3600 else '30 minutes'}."
             if len(diners) > 1:
                 log_msg += f" The whole party shares it ({len(diners)})."
 

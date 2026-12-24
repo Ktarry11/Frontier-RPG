@@ -217,7 +217,7 @@ def audit(quests, drop_rows):
                     bad.append(f"{qid}: sends you to {oz}, which this pass can't check")
                 elif o["target"] not in Z[oz][1]:
                     bad.append(f"{qid}: {o['target']} doesn't spawn in {oz}")
-                if o["target"].lower() not in text.lower():      # "the Plume" mid-sentence names The Plume
+                if getattr(SQ, "CALLED", {}).get(o["target"], o["target"]).lower() not in text.lower():      # "the Plume" mid-sentence names The Plume
                     bad.append(f"{qid}: never names {o['target']}")
                 if oz in CAVES and q["giver_npc_id"] not in SQ.HUB_GIVERS:
                     bad.append(f"{qid}: a cave or dungeon quest that isn't given in a hub")

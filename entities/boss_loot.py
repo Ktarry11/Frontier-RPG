@@ -179,6 +179,13 @@ try:
     MULTI_DROP.update({b: 3 for b in _LEV if not b.startswith("_")})
 except (OSError, ValueError):
     pass
+# THE CAVERNS OF TIME'S SEVEN (tools/build_caverns_bosses.py, 24 Dec 2026): the same, three of eleven at 75
+try:
+    _CVB = _json.loads((_Path(__file__).resolve().parent.parent / "data/loot/caverns_boss_loot.json")
+                       .read_text(encoding="utf-8"))
+    MULTI_DROP.update({b: 3 for b in _CVB if not b.startswith("_")})
+except (OSError, ValueError):
+    pass
 
 #: Bosses whose loot IS another boss's loot. The Admiral and the
 #: Fleet-Captain are one encounter standing in one cabin, so they share one
