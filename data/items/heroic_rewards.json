@@ -7354,19 +7354,19 @@
       "rarity": "rare",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 20,
-        "intellect": 18
+        "agility": 19,
+        "stamina": 10
       },
       "secondary_stats": {
-        "attack_power": 39
+        "attack_power": 48
       },
       "armor_value": 236,
       "required_level": 60,
       "sell_price": 18279,
       "flavor_text": "From the front it's a hood. From behind, anybody walking after you will swear that the moon's come out.",
-      "identity": "wildheart",
+      "identity": "agility",
       "icon_id": "gear_epic_hx_reserve_leather_helm",
       "heroic_only": "The Other Moon",
       "bound": true
@@ -7383,13 +7383,14 @@
         "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 45
+        "healing_power": 36,
+        "crit_chance_spell": 9
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 13709,
       "flavor_text": "Zeinabou asked for the chain back, and then she put it in your hands. She said that he'd have wanted it to go to somebody who'd wear it out.",
-      "identity": "tide_healer",
+      "identity": "mender",
       "icon_id": "gear_epic_hx_reserve_neck_2",
       "heroic_only": "The Mayor of Tin Tamat",
       "bound": true
@@ -7403,17 +7404,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 20
+        "strength": 15
       },
       "secondary_stats": {
-        "attack_power": 52,
-        "haste": 16
+        "attack_power": 38,
+        "crit_chance_physical": 15
       },
       "armor_value": 567,
       "required_level": 60,
       "sell_price": 18279,
       "flavor_text": "Black shell with no hum in it at all. You could hear a grain of sand land on them.",
-      "identity": "strength_haste",
+      "identity": "strength_crit",
       "icon_id": "gear_epic_shoulder_plate_1",
       "heroic_only": "The Throat",
       "bound": true
@@ -10363,7 +10364,7 @@
       "sell_price": 26088,
       "flavor_text": "A ring of black glass the vents squeezed out of nothing. It's warm all the way through.",
       "identity": "bulwark",
-      "icon_id": "gear_epic_ring_3",
+      "icon_id": "gear_epic_ring_of_the_kept_place",
       "heroic_only": "Kettleheart, the Vent's Core",
       "bound": true
     },

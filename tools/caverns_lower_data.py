@@ -26,7 +26,7 @@ ROSTER = {
     "Toll Collector": _m("humanoid_warrior", "doomguard_1", "bruiser", "fire", ["Exact Change", "Late Fee", "Repossessed"], BURN),
     "Broom Imp": _m("demon_caster", "imp_2", "caster", "fire", ["Hot Ashes", "Swept Up", "Missed a Bit"], BURN),
     "Old Kennel Hound": _m("demon_hound", "felhound_3", "beast", "shadow", ["Grey Muzzle", "Bad Tempered", "Won't Let Go of the Sleeve"], BURN),
-    "Academy Cadet": _m("humanoid_warrior", "fw_satyr_trickster", "warrior", "shadow", ["Practice Sword", "By the Book", "Extra Credit"], BURN),
+    "Cadet of the Ninth": _m("humanoid_warrior", "fw_satyr_trickster", "warrior", "shadow", ["Practice Sword", "By the Book", "Extra Credit"], BURN),
     "Paving Infernal": _m("elemental_bruiser", "fw_infernal", "bruiser", "fire", ["Loose Slab", "Resurfaced", "Closed for Repairs"], BURN),
     "Chained Flame": _m("elemental_bruiser", "elemental_fire_2", "caster", "fire", ["Spat Cinder", "End of the Chain", "Never Been Outside"], BURN),
     "Wine-Fed Alderman": _m("humanoid_warrior", "fw_boss_hold_warden", "bruiser", "shadow", ["Points of Order", "Red Vintage", "Motion Carried"], BURN),
@@ -83,7 +83,7 @@ TABLES = {
     BURN: {"open_zone": _t(("Broom Imp", 4), ("Paving Infernal", 3), ("Chained Flame", 3)), "subzones": {
         "The Outer Gate": {"Street Constable, Second Class": 4, "Toll Collector": 3}, "The Crossing": {"Toll Collector": 4, "Street Constable, Second Class": 4, "Employee of the Age": 0},
         "The Parade Ground": {"Street Constable, Second Class": 4, "Old Kennel Hound": 4, "Somebody's Good Dog": 0}, "The Burning Moon": {"Chained Flame": 5, "Broom Imp": 3, "The Last Bonfire": 0},
-        "The Academy": {"Academy Cadet": 6, "Wine-Fed Alderman": 2}, "The Fields": {"Old Kennel Hound": 4, "Chained Flame": 3, "Paving Infernal": 2}, "The Glasshouse": None, "The Old Quarter": None,
+        "The Academy": {"Cadet of the Ninth": 6, "Wine-Fed Alderman": 2}, "The Fields": {"Old Kennel Hound": 4, "Chained Flame": 3, "Paving Infernal": 2}, "The Glasshouse": None, "The Old Quarter": None,
         "The Iron Hedge": {"Paving Infernal": 4, "Wine-Fed Alderman": 3, "The Inspector of Hedges": 0}}},
     GROWN: {"open_zone": _t(("Moss-Back Wolf", 4), ("Strangler Bloom", 3), ("Ivy Guard", 3)), "subzones": {
         "The Gate That Fell In": {"Ivy Guard": 5, "Rust Walker": 3}, "The Avenue": {"Ivy Guard": 4, "Moss-Back Wolf": 3, "Rust Walker": 2, "Boomstick": 0}, "The Drowned Market": {"Strangler Bloom": 4, "Moss-Back Wolf": 3, "Old Ironjaw": 0},

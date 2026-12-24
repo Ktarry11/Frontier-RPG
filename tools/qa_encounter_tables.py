@@ -70,6 +70,10 @@ def main():
 
     caves = [z for z in zones if getattr(z, "is_cave", False)]
     checked = 0
+    # a raid's fights are placed and drawn from data/raids/raids.json (tools/qa_raid.py), never from an encounter table
+    raids = json.loads((ROOT / "data/raids/raids.json").read_text(encoding="utf-8")).get("raids", {})
+    raid_maps = {m for r in (raids.values() if isinstance(raids, dict) else raids) for m in [r.get("name"), *(r.get("maps") or [])]}
+    caves = [z for z in caves if z.name not in raid_maps and z.name.split(":")[0] not in raid_maps]
     for z in caves:
         region = getattr(z, "region", None)
         if not region:

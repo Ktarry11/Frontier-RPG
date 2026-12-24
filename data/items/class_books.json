@@ -1848,7 +1848,8 @@
      "runemaster_frost_blade",
      "runemaster_fire_blade",
      "runemaster_primordial_blast",
-     "runemaster_runic_obliteration"
+     "runemaster_runic_obliteration",
+     "runemaster_elemental_burst"
     ],
     "apply_effect": {
      "effect_id": "item_skipped_to_the_end",
@@ -1860,7 +1861,7 @@
      },
      "on_target": false
     },
-    "describe": "Runeblade, Frost Blade, Fire Blade, Primordial Blast and Runic Obliteration have a chance to grant 56 spell power for 3 turns."
+    "describe": "Runeblade, Frost Blade, Fire Blade, Primordial Blast, Runic Obliteration and Elemental Burst have a chance to grant 56 spell power for 3 turns."
    },
    "bound": true,
    "never_drops": true,
@@ -2121,10 +2122,11 @@
      "stormbringer_volt",
      "stormbringer_gale",
      "stormbringer_drown",
-     "stormbringer_megawatt_missile"
+     "stormbringer_megawatt_missile",
+     "stormbringer_updraft"
     ],
     "damage_flat": 175,
-    "describe": "Shock, Electrocute, Volt, Gale, Drown and Megawatt Missile have a chance to deal 175 extra nature damage.",
+    "describe": "Shock, Electrocute, Volt, Gale, Drown, Megawatt Missile and Updraft have a chance to deal 175 extra nature damage.",
     "school": "nature",
     "power": "spell"
    },

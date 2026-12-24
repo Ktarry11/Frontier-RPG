@@ -23,44 +23,40 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 os.chdir(ROOT)
+sys.path.insert(0, str(ROOT))
 
 
 def main():
-    avail = {}
-    for race in sorted(os.listdir("assets/npcs")):
-        d = ROOT / "assets/npcs" / race
-        if not d.is_dir():
-            continue
-        ns = {int(m.group(1)) for n in os.listdir(d)
-              if (m := re.fullmatch(rf"{race}_(\d+)", n))}
-        if ns:
-            avail[race] = ns
-
-    rows = []
-    for path, key in (("data/npcs/vendors.json", "vendors"),
-                      ("data/npcs/ambient_npcs.json", "npcs")):
+    """What each of them will actually wear (world/faces.py): on disk, theirs to wear, and shared out."""
+    import collections
+    from world import faces, race_registry as R
+    from world.zone_keys import zone_key
+    bad, seen, n, swapped = [], collections.defaultdict(collections.Counter), 0, 0
+    for path, key, idk in (("data/npcs/vendors.json", "vendors", "vendor_id"), ("data/npcs/ambient_npcs.json", "npcs", "npc_id")):
         for r in json.loads((ROOT / path).read_text(encoding="utf-8"))[key]:
-            race, var = r.get("race"), r.get("appearance_variant", 0)
-            if race in avail and var and var not in avail[race]:
-                rows.append((race, var, r.get("name"), r.get("zone")))
-
-    if not rows:
-        print("every NPC appearance variant has art on disk")
-        return 0
-
-    by = defaultdict(list)
-    for (race, var, name, zone) in rows:
-        by[race].append((var, name, zone))
-    print(f"{len(rows)} NPC(s) point at appearance art that does not exist:\n")
-    for race in sorted(by):
-        top = max(avail[race])
-        want = sorted({v for (v, _n, _z) in by[race]})
-        print(f"  {race:11} art goes to {race}_{top:<3} | {len(by[race]):2} NPCs ask for {want}")
-        for (var, name, zone) in sorted(by[race]):
-            print(f"      {name or '?':34} {race}_{var}  ({zone})")
-    print(f"\nEach race needs art up to its highest requested variant, or those NPCs need "
-          f"renumbering into the range that exists.")
-    return 1
+            race, gender = R.race_key(r.get("race") or R.get_zone_default_race(r.get("zone"))), r.get("gender", "male")
+            if r.get("prop") or r.get("invisible"):
+                continue
+            n += 1
+            look = faces.look_of(r[idk], r.get("appearance_variant", 0) or 0)
+            swapped += look != (r.get("appearance_variant", 0) or 0)
+            fits = faces.looks(race, gender)
+            base = R.sprite_base_path(race, gender, look)
+            if look not in fits:
+                bad.append(f"{r.get('name')} ({r.get('zone')}): look {look} isn't a {race} {gender}'s")
+            if not base or not (ROOT / base / "down.png").exists():
+                bad.append(f"{r.get('name')} ({r.get('zone')}): no picture at {base}")
+            if not r.get("trains_class"):
+                seen[(zone_key(str(r.get("zone", ""))), race, gender)][look] += 1
+    for (zone, race, gender), c in seen.items():
+        fits = faces.looks(race, gender)
+        look, most = c.most_common(1)[0]
+        if most > faces.PAIR and min(c[i] for i in fits) < most - 1:
+            bad.append(f"{zone}: {most} {race} {gender}s wear look {look} while others go spare")
+    for b in bad[:40]:
+        print("  -", b)
+    print(f"{n} people, {swapped} given a look that fits; " + (f"FAILED ({len(bad)})" if bad else "looks OK"))
+    return 1 if bad else 0
 
 
 if __name__ == "__main__":

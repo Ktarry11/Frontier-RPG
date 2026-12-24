@@ -57,7 +57,7 @@ def main():
                     bad.append(f"{name}: tile {(x, y)} is still blocked by a prop that is gone")
                     break
         print(f"  {name:22s} {len(was):4d} -> {len(now):4d}")
-    if len(before) < 8:
+    if len(before) < 4:            # the rest were redrawn from nothing on 22 and 23 Dec 2026, and have the props they want
         bad.append(f"only {len(before)} of the listed maps exist")
     if bad:
         for b in bad[:20]:

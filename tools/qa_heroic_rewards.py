@@ -63,7 +63,8 @@ def chains():
         else:
             key = d.split(":")[0]
         out.setdefault(key, []).append(d)
-    return out
+    # the front door's map first, then its floors in the order they're listed;
+    return {k: sorted(v, key=lambda d: d != k) for k, v in out.items()}
 
 
 def main():
@@ -188,7 +189,9 @@ def main():
         pos = last_boss(last, CR)
         name = next((b[2] for b in (getattr(last, "boss_positions", None) or []) if tuple(b[:2]) == pos), None)
         finals[key] = name
-        check(name in only, f"{key}: its last boss {name} has no heroic-only item")
+        # a dungeon that only runs on heroic has all its loot at that level already, so it can go without
+        from world.heroic import heroic_only
+        check(name in only or heroic_only(key), f"{key}: its last boss {name} has no heroic-only item")
     extra = set(only) - set(finals.values())
     check(not extra, f"heroic-only items for bosses that aren't a dungeon's last: {sorted(extra)}")
     sys.path.insert(0, str(ROOT / "tools"))

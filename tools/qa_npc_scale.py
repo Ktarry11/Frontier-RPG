@@ -45,7 +45,8 @@ def main():
                         sized += 1
                         centaur = scale == 1.3 and node.get("npc_id") in CENTAUR
                         giant = scale == 1.55 and (ROOT / "assets/npcs/leaders" / str(node.get("npc_id"))).is_dir()
-                        if not node.get("is_banker") and not giant and not centaur:
+                        one_off = node.get("npc_id") in ("cvb_clerk", "cvh_lost_maker")     # a small imp of a clerk, and a maker
+                        if not node.get("is_banker") and not giant and not centaur and not one_off:
                             bad.append(f"{node['name']} ({node.get('zone')}): sprite_scale {scale} "
                                        f"and not a banker")
                 stack.extend(node.values())

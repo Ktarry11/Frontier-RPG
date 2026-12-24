@@ -160120,23 +160120,23 @@
     ],
     "academy_cadet": [
       {
-        "name": "Practice Sword",
+        "name": "Drill-Sword",
         "kind": "damage",
-        "amount": 230,
+        "amount": 194,
         "cooldown": 0,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "physical"
       },
       {
-        "name": "By the Book",
+        "name": "Close Ranks",
         "kind": "damage",
-        "amount": 197,
+        "amount": 166,
         "cooldown": 3,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "physical"
       },
       {
-        "name": "Extra Credit",
+        "name": "Dazed",
         "kind": "buff",
         "amount": 0,
         "cooldown": 6,
@@ -160144,7 +160144,7 @@
         "school": "physical",
         "duration": 3,
         "stat_mods": {
-          "armor": 120
+          "armor": 540
         },
         "self_only": true
       }
@@ -185189,6 +185189,15 @@
         "mana_cost": 0,
         "school": "holy",
         "is_aoe": true
+      },
+      {
+        "name": "Judgement",
+        "kind": "damage",
+        "amount": 972,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "holy",
+        "boss_rework": "turns_pass"
       }
     ],
     "selwyn_duskmantle": [
@@ -185219,15 +185228,29 @@
       },
       {
         "name": "Ten Thousand Years of Tired",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 459,
         "cooldown": 6,
         "mana_cost": 0,
         "school": "arcane",
-        "duration": 2,
-        "stat_mods": {
-          "intellect": -120
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 2,
+          "stat_mods": {
+            "intellect": -120
+          }
+        },
+        "boss_rework": "turns_pass"
+      },
+      {
+        "name": "Arcane Storm",
+        "kind": "damage",
+        "amount": 513,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true,
+        "boss_rework": "turns_pass"
       }
     ],
     "the_door": [
@@ -185475,6 +185498,15 @@
         "stat_mods": {
           "attack_power": 112
         }
+      },
+      {
+        "name": "Venom Burst",
+        "kind": "damage",
+        "amount": 972,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "turns_pass"
       }
     ],
     "keeper_remulos,_asleep": [
@@ -185705,15 +185737,28 @@
       },
       {
         "name": "Heard Your Heart",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 459,
         "cooldown": 6,
         "mana_cost": 0,
         "school": "shadow",
-        "duration": 2,
-        "stat_mods": {
-          "attack_power": -120
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 2,
+          "stat_mods": {
+            "attack_power": -120
+          }
+        },
+        "boss_rework": "turns_pass"
+      },
+      {
+        "name": "Brutal Cleave",
+        "kind": "damage",
+        "amount": 972,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "turns_pass"
       }
     ],
     "the_tide_engine": [
@@ -194129,6 +194174,37 @@
         "stat_mods": {
           "attack_power": 160
         }
+      }
+    ],
+    "cadet_of_the_ninth": [
+      {
+        "name": "Practice Sword",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "By the Book",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Extra Credit",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
       }
     ]
   }

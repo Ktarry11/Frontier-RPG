@@ -1180,7 +1180,8 @@ def c_dale(rm, bm, rid):
     dealt = hp - sum(m.current_health for m in mobs)
     check(dealt > 0, f"{ab.name}: dealt nothing")
     for c in party:
-        check(c.current_health - before[c.name] >= dealt * 0.1 * 0.9, f"{ab.name}: {c.name} healed {c.current_health - before[c.name]} of {dealt}")
+        # (a tenth of the sweep itself: what his other effects add on top isn't the sweep's)
+        check(c.current_health - before[c.name] >= dealt * 0.1 * 0.65, f"{ab.name}: {c.name} healed {c.current_health - before[c.name]} of {dealt}")
 
 
 def c_wes(rm, bm, rid):

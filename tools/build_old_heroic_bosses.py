@@ -54,7 +54,7 @@ ROSTER = {
     "Ambrose Vell, the Writ-Forger": ("humanoid_caster", 34, "hb_writ_forger", "syndicate_rogue_1", "arcane",
                                       "Inked Quill", "Sealing Wax Burn", "Stromgarde Keep", (147, 70), None),
     "Pyre-Abbess Margarethe Strand": ("humanoid_caster", 42, "hb_pyre_abbess", "sc_chaplain", "fire", "Censer Swing",
-                                      "Brand of Purity", "Scarlet Monastery: Cathedral", (100, 73),
+                                      "Brand of Purity", "Scarlet Monastery: Cathedral", (100, 69),
                                       ("Zealots, Seize Them", "Scarlet Monk", 3)),
     "The Appendix": ("elemental_caster", 40, "hb_appendix", "elemental_air_1", "nature", "Spore Footnote",
                      "Cross-Reference", "The Deep Bloom", (99, 31), ("Further Reading", "Spore Scribe", 3)),

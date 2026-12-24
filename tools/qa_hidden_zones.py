@@ -94,7 +94,8 @@ def main():
         if zm.portal_manager.get_destination(parent, x, y) is None or \
                 zm.portal_manager.get_destination(zname, tx, ty) is None:
             bad.append("a secret door is not linked both ways")
-        if not ptm.is_walkable(x, y) or not ptm.is_walkable(x, y - 2):
+        back = zm.portal_manager.get_destination(zname, tx, ty) or (parent, x, y - 2)
+        if not ptm.is_walkable(x, y) or not ptm.is_walkable(back[1], back[2]) or (back[1], back[2]) == (x, y):
             bad.append("a secret door, or where you come back out of it, is not walkable")
         if not tm.is_walkable(tx, ty) or not tm.is_walkable(tx, ty - 2):
             bad.append("a hidden zone's way in, or where you arrive, is not walkable")

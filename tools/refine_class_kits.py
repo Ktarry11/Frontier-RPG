@@ -583,7 +583,8 @@ def refine(cls, spec, dry):
     if len(keep) != len(doc["abilities"]):
         todo.append(f"{cls}: remove {len(doc['abilities']) - len(keep)} abilities")
     for a in keep:
-        new = spec["REWORD"].get(a["ability_id"]) or strip_realtime(a.get("description", ""))
+        new = strip_realtime(a.get("description", ""))       # REWORD went in in November, and every line of it has been
+        # rewritten since (docs/skill_text_standard.md), so it's kept for the record and never put back
         if new != a.get("description", ""):
             todo.append(f"{cls}: reword {a['name']}")
             a["description"] = new

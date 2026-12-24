@@ -85,7 +85,10 @@ def check_rule_and_validity(trinkets):
     triggers = {v for k, v in vars(ProcTrigger).items() if k.isupper() and isinstance(v, str)}
     reads = engine_reads()
     with_proc = 0
+    table = json.loads((ROOT / "data/items/item_effects.json").read_text(encoding="utf-8"))["effects"]
     for f, d in trinkets:
+        # most hand-crafted ones take theirs from the table (tools/build_item_effects.py)
+        d = {**(table.get(d["name"]) or {}), **{k: v for k, v in d.items() if v}}
         proc = d.get("proc")
         # an on-use counts as doing something (Item.use: the Warhorn, the Phial)
         if (d.get("required_level") or 0) >= 50 and not proc and not d.get("use"):

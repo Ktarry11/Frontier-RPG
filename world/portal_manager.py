@@ -2045,6 +2045,23 @@ class PortalManager:
             for (x, y), (dest_zone, dest_x, dest_y) in portals.items():
                 self._lookup[(zone, x, y)] = (dest_zone, *self._offset_spawn((dest_x, dest_y)))
 
+        # Out of a hidden place you come back into the secret's own hollow, and it isn't always two tiles tall above its door:
+        # four of them put you in the rock (24 Dec 2026). Stand on the hollow's own ground, off the door.
+        try:
+            from world.secrets import get_secrets
+            for s in get_secrets().secrets:
+                d = s.get("door")
+                ground = {tuple(p) for p in list(s.get("area") or []) + list(s.get("passage") or [])}
+                if not d or not ground or (d["x"], d["y"] - 2) in ground:
+                    continue
+                here = (d["x"], d["y"])
+                off = [p for p in ground if max(abs(p[0] - here[0]), abs(p[1] - here[1])) >= 1]
+                best = min(off, key=lambda p: (abs(abs(p[0] - here[0]) + abs(p[1] - here[1]) - 2), abs(p[0] - here[0]), p[1]))
+                if (d["to"], d["tx"], d["ty"]) in self._lookup:
+                    self._lookup[(d["to"], d["tx"], d["ty"])] = (s["zone"], *best)
+        except Exception as exc:                            # noqa: BLE001 - a door must open whatever happens here
+            print(f"[Portals] hollows: {exc}")
+
     def _offset_spawn(self, pos):
         """Spawn just north of destination portal so player doesn't re-trigger it."""
         return (pos[0], max(0, pos[1] - 2))

@@ -64,7 +64,9 @@ def main():
         fails.append(f"{rid} names {hits}: {t!r}")
 
     print("\n== nobody implies a shared past")
-    shared = [(ln.recruit_id, ln.text) for ln in lines if SHARED_PAST.search(ln.text)]
+    # "you always set out a cup" is a grandmother's rule and "you put your lamp out sometimes" is a miner's: anybody's "you"
+    general = ("My grandmother used to say that you always", "Eighty metres down, you put your lamp out")
+    shared = [(ln.recruit_id, ln.text) for ln in lines if SHARED_PAST.search(ln.text) and not ln.text.startswith(general)]
     print(f"  {len(shared)} offending lines")
     for rid, t in shared:
         fails.append(f"{rid} implies a shared history: {t[:70]!r}")

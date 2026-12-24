@@ -68,7 +68,7 @@ def unfit(pools, levels, skill, kind, zone_key):
     out = []
     for zone, pool in pools.items():
         lv = levels.get(zone_key(zone))
-        if not lv or pool.get("sea"):
+        if not lv or pool.get("sea") or pool.get("caverns"):         # the two places past 60, at 300-325
             continue
         s_lo, s_hi = window(*lv)
         for mat in pool.get("table", {}):

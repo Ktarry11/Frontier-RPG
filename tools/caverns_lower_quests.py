@@ -26,7 +26,7 @@ FETCH_DROPS = {
     "Clockwing Gull": [("cvq_missing_card", "A Playing Card", "It's the queen of cups, with a peck out of the corner. There's a thumbprint on the back in ship's tar.")],
     "Sea-Glass Swimmer": [("cvq_bit_of_evening", "Bit of the Evening", "A chip of sea-glass with the sunset stuck in it. It throws a yellow light on your hand that you can't quite name.")],
     "Toll Collector": [("cvq_official_stamp", "Official Stamp", "A lump of lead with a handle on it. It prints the word 'PENDING'. There doesn't seem to be another one.")],
-    "Academy Cadet": [("cvq_school_book", "The Glorious Victory", "A school history, volume nine. It's all dates. Somebody's drawn a small fish in the margin of page four.")],
+    "Cadet of the Ninth": [("cvq_school_book", "The Glorious Victory", "A school history, volume nine. It's all dates. Somebody's drawn a small fish in the margin of page four.")],
     "Wine-Fed Alderman": [("cvq_red_seal", "Seal on a Red Ribbon", "A fat wax seal, the kind that you'd hang off a treaty. The ribbon's silk, and it's tied in a bow.")],
     "Rust Walker": [("cvq_good_nails", "Handful of Good Nails", "They're square ones, hand cut, and the rust hasn't got through to the middle.")],
     "Ivy Guard": [("cvq_guard_badge", "Guard's Badge", "An iron badge with the city's mark on it. The name on the back's been worn off by somebody's thumb."),
@@ -167,8 +167,8 @@ def build(Q, k, explore, fetch, deliver, carry):
         BURN))
     A(Q("cv_the_page_that_isnt_printed", "The Page That Isn't Printed", SATHRELLE, "Chalk-Dust",
         "This is volume nine, and it's three hundred pages, and there isn't a word in it that's untrue. That's the clever part. It's only that there's something left out, and they've left it out so neatly that you'd never think to ask. I've got the words. My teacher gave them to me, and hers gave them to her, and that's forty one teachers. I can't write it down on a clean page, they count the paper. But if I'd got some of the "
-        "books that the cadets carry, I could write it in the margins, very small, and put them back. The Academy Cadets won't miss one or two. They don't read them, they only learn them.",
-        [k("Academy Cadet", 6, BURN), C.fetch("cvq_school_book", 6)],
+        "books that the cadets carry, I could write it in the margins, very small, and put them back. It's the ninth generation of them up there, and a Cadet of the Ninth won't miss a book or two. They don't read them, they only learn them.",
+        [k("Cadet of the Ninth", 6, BURN), C.fetch("cvq_school_book", 6)],
         "Take the ones with drawings in. Those are the children that I'm writing it for.",
         "Somebody's drawn a fish! Now, how did she know what one looked like?\n\nIt's quite short, you know, the page. I'll say it to you. 'It wasn't always like this. There was a lake. People made lanterns. Somebody will ask you, and when they do, you tell them.' That's all that there is. It's been said forty one times. That's "
         "forty two.",

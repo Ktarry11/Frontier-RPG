@@ -71,7 +71,9 @@ def main():
                     continue
                 aid = o["ability"].ability_id
                 prev = pos_history.get(aid)
-                if prev is not None and i > prev + 2:
+                # (a handful of new ones can go in ahead of it, as long as it's still near the top: Kyle, 23 Dec 2026, "All
+                # classes should get about 4-5 skills before lvl 10")
+                if prev is not None and i > prev + 2 and i > 5:
                     moved.append((cls, aid, lv, prev, i))
                 pos_history[aid] = i
 

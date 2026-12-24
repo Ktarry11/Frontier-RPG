@@ -270,7 +270,7 @@ def main():
     from world.zone_keys import zone_key
     nd = M.load("data/gathering/node_pools.json")
     for zone, (table, fish) in POOLS.items():
-        nd["zones"].setdefault(zone_key(zone), {"slots": 24, "active_percent": 0.42}).update(table=dict(table), fishing={"slots": 6, "active_percent": 0.5, "table": dict(fish)})
+        nd["zones"].setdefault(zone_key(zone), {"slots": 24, "active_percent": 0.42}).update(caverns=True, table=dict(table), fishing={"slots": 6, "active_percent": 0.5, "table": dict(fish)})
     M.save("data/gathering/node_pools.json", nd)
     # ---- the recipes, by the sea's writer, and then the pieces that build
     bad = []
