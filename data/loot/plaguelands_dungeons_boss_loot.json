@@ -108,7 +108,8 @@
       },
       "secondary_stats": {},
       "stat_template": "agi_int_hybrid",
-      "item_id": "pld_barov_family_signet"
+      "item_id": "pld_barov_family_signet",
+      "set_id": "ds_sc_barov"
     }
   ],
   "Rattlegore": [
@@ -627,7 +628,8 @@
         "crit_chance_spell": 9
       },
       "stat_template": "int_caster",
-      "item_id": "pld_lady_illucias_fan"
+      "item_id": "pld_lady_illucias_fan",
+      "set_id": "ds_sc_barov"
     },
     {
       "name": "Alexei's Signet Dagger",
@@ -679,7 +681,8 @@
       "armor_type": "cloth",
       "armor_value": 81,
       "stat_template": "int_caster",
-      "item_id": "pld_barov_velvet_gloves"
+      "item_id": "pld_barov_velvet_gloves",
+      "set_id": "ds_sc_barov"
     },
     {
       "name": "Heir's Riding Boots",
@@ -1227,7 +1230,8 @@
       "armor_type": "plate",
       "armor_value": 530,
       "stat_template": "spi_healer",
-      "item_id": "pld_hall_of_high_command_greaves"
+      "item_id": "pld_hall_of_high_command_greaves",
+      "set_id": "ds_hg_protect"
     }
   ],
   "Magistrate Barthilas": [
@@ -1698,7 +1702,8 @@
       "armor_type": "plate",
       "armor_value": 346,
       "stat_template": "spi_healer",
-      "item_id": "pld_tarsens_gate_warden_bracers"
+      "item_id": "pld_tarsens_gate_warden_bracers",
+      "set_id": "ds_hg_protect"
     }
   ],
   "Huntsman Radley": [
@@ -1740,7 +1745,8 @@
       "stat_template": "agi_physical",
       "item_id": "pld_kennel_masters_jerkin",
       "identity": "bear",
-      "spread_role": "tank"
+      "spread_role": "tank",
+      "set_id": "ds_hg_hounds"
     },
     {
       "name": "Houndstooth Gloves",
@@ -1820,7 +1826,8 @@
       "armor_type": "leather",
       "armor_value": 144,
       "stat_template": "str_physical",
-      "item_id": "pld_bloodied_orderlys_gloves"
+      "item_id": "pld_bloodied_orderlys_gloves",
+      "set_id": "ds_hg_hounds"
     }
   ],
   "High Clerist Hendrick": [
@@ -1941,7 +1948,8 @@
       "stat_template": "spi_healer",
       "item_id": "pld_protectors_crimson_cloak",
       "identity": "healer",
-      "spread_role": "heal"
+      "spread_role": "heal",
+      "set_id": "ds_hg_protect"
     }
   ],
   "Scarlet Commander Marjhan": [
@@ -2243,7 +2251,8 @@
       "stat_template": "agi_physical",
       "item_id": "pld_grand_crusaders_shoulderguards",
       "identity": "bear",
-      "spread_role": "tank"
+      "spread_role": "tank",
+      "set_id": "ds_hg_hounds"
     }
   ]
 }

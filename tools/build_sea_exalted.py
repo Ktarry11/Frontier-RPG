@@ -85,7 +85,7 @@ NEW = {
             "Ray skin, grown and not cut. The ray's fine. It visits.", N)),
         ("oax_little_light", N, 340, ("Little Light", "trinket", "accessory", "c_crit",
             "It followed you out of the Lantern Grove and it won't go back. The Oaren think that's very funny.",
-            dot("on_damage_cast", 16, 4, "oax_followed", "Followed", 4, "arcane", 0.24,
+            dot("on_damage_cast", 16, 4, "oax_followed", "Followed", 4, "arcane", 2.0,
                 "Your damaging spells have a 16% chance to send the Little Light after the enemy for 4 turns of Arcane damage. Can't happen again for "
                 "4 turns."))),
     ],
@@ -93,7 +93,7 @@ NEW = {
 SETS = {
     "dc_long_line": {"name": "The Long Line", "pieces": {"neck": "Nenek's Long Line", "ring1": "Boatman's Knot", "back": "Leeward Star Storm-Cloak"},
                      "bonuses": {"2": {"stats": {AP: 48}},
-                                 "3": {"proc": pct("on_crit", 16, 5, "dc_hauled_in", "Hauled In", 3, {"haste": 8, "damage_dealt_pct": 4},
+                                 "3": {"proc": pct("on_crit", 16, 5, "dc_hauled_in", "Hauled In", 3, {"haste": 80, "damage_dealt_pct": 4},
                                                    "Your critical strikes have a 16% chance to haul you in: 8% more haste and 4% more damage for 3 turns. "
                                                    "Can't happen again for 5 turns.")}}},
     "dc_bell_watch": {"name": "The Bell Watch", "pieces": {"neck": "Bellkeeper's Chain", "ring1": "Ring of the Wall-Bell"},
@@ -109,7 +109,7 @@ SETS = {
                                                       splash_damage={"pct": 0.4, "school": "arcane", "max_targets": 2})}}},
     "oa_slow_tide": {"name": "The Slow Tide", "pieces": {"neck": "Lightwell Drop", "ring1": "Ring of the Long Breath", "back": "Shawl of the Guest Mat"},
                      "bonuses": {"2": {"stats": {HP: 60}},
-                                 "3": {"proc": hot("on_heal_cast", 18, 4, "oa_tide_in", "The Tide Coming In", 4, 0.5,
+                                 "3": {"proc": hot("on_heal_cast", 18, 4, "oa_tide_in", "The Tide Coming In", 4, 1.8,
                                                    "Your heals have an 18% chance to bring the tide in, healing the ally again over 4 turns. Can't happen "
                                                    "again for 4 turns.")}}},
 }

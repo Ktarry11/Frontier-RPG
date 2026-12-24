@@ -1425,7 +1425,7 @@
           "effect_type": "hot",
           "duration": 4,
           "heal_total": 0,
-          "heal_power_coef": 0.55,
+          "heal_power_coef": 2.0,
           "on_healed": true,
           "on_target": false
         }
@@ -2244,7 +2244,7 @@
           "effect_type": "hot",
           "duration": 3,
           "heal_total": 0,
-          "heal_power_coef": 0.45,
+          "heal_power_coef": 1.6,
           "on_healed": true,
           "on_target": false
         }
@@ -3711,7 +3711,7 @@
           "duration": 4,
           "potency": 0,
           "damage_school": "shadow",
-          "power_coef": 0.35,
+          "power_coef": 2.4,
           "on_target": true
         }
       }
@@ -3977,7 +3977,8 @@
           "duration": 4,
           "potency": 0,
           "damage_school": "fire",
-          "power_coef": 0.3,
+          "power_coef": 0.9,
+          "power": "attack",
           "on_target": true
         }
       }

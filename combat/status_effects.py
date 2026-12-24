@@ -2783,10 +2783,11 @@ class StatusEffectMixin:
                             hp = 0
                         total = (apply_spec.get("heal_total") or 0) * _ws + hp * (apply_spec.get("heal_power_coef") or 0)
                         spec_kwargs["potency"] = max(1, int(total / max(1, apply_spec.get("duration") or 1)))
-                    elif apply_spec.get("effect_type") in ("dot", "hot") and apply_spec.get("potency"):
+                    elif apply_spec.get("effect_type") in ("dot", "hot") \
+                            and (apply_spec.get("potency") or apply_spec.get("power_coef")):
                         # A PROC'S DoT OR HoT TICK IS ON THE WORLD CURVE TOO, like damage_flat and heal_flat above
                         # (3 Dec 2026: Fire Engraving's Firebrand ticked for its level-1 17 a stack at 60)
-                        spec_kwargs["potency"] = max(1, int(round(apply_spec["potency"] * _ws)))
+                        spec_kwargs["potency"] = max(1, int(round((apply_spec.get("potency") or 0) * _ws)))
                         # a worn DoT takes the wearer's power too, spread over its turns (proc_power, 4 Dec 2026)
                         if apply_spec.get("effect_type") == "dot" and _effect_is_worn(effect) \
                                 and apply_spec.get("power_coef"):
@@ -2824,6 +2825,11 @@ class StatusEffectMixin:
                     pct = apply_spec.get("absorb_pct_max_health")
                     if pct and hasattr(recipient, "health"):
                         spec_kwargs["absorb"] = max(1, int(recipient.health * pct))
+                    # WORN PROCS ARE WRITTEN IN RATING, LIKE THE GEAR (23 Dec 2026): "60 Haste Rating" is 6%, and the sheet
+                    # reads a buff in percent, so a trinket's 60 was landing as 60%
+                    if spec_kwargs.get("stat_mods") and _effect_is_worn(effect):
+                        from entities.power_scale import ratings_to_percent
+                        spec_kwargs["stat_mods"] = ratings_to_percent(spec_kwargs["stat_mods"])
                     new_effect = StatusEffect(**spec_kwargs)
                     recipient.apply_status_effect(new_effect)
                     messages.append(f"{effect.name} triggers {new_effect.name} on {recipient.name}!")
