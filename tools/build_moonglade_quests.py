@@ -54,8 +54,10 @@ MAPS = {
     SQ.NF: ("tools.handbuilt_felwood_north", "START", ("North Felwood",)),
     SQ.JD: (None, None, ("North Felwood", "Jaedenar")),
     SQ.RD: (None, None, ("Timbermaw Hold", "The Rotroot Deeps")),
+    SQ.DENS: (None, None, ("Moonglade", "The Barrow Dens")), SQ.GLADE: (None, None, ("Moonglade", "The Empty Glade")),
+    SQ.MOON: (None, None, ("Moonglade", "The Drowned Moon")), SQ.FULL: (None, None, ("Moonglade", "The Drowned Moon: The Full")),
 }
-CAVES = {SQ.JD, SQ.RD}
+CAVES = {SQ.JD, SQ.RD, SQ.DENS, SQ.GLADE, SQ.MOON, SQ.FULL}
 
 XP = lambda lvl: 80 * lvl - 360        # noqa: E731  (the scale every pass uses: 4040 at 55, 4440 at 60)
 GOLD = lambda lvl: 300 * lvl - 600     # noqa: E731
@@ -207,7 +209,7 @@ def audit(quests, drop_rows):
                     bad.append(f"{qid}: sends you to {oz}, which this pass can't check")
                 elif o["target"] not in Z[oz][1]:
                     bad.append(f"{qid}: {o['target']} doesn't spawn in {oz}")
-                if o["target"] not in text:
+                if o["target"].lower() not in text.lower():
                     bad.append(f"{qid}: never names {o['target']}")
                 if oz in CAVES and q["giver_npc_id"] not in SQ.HUB_GIVERS:
                     bad.append(f"{qid}: a cave or dungeon quest that isn't given in a hub")

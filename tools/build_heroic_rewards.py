@@ -704,6 +704,15 @@ HEROIC_ONLY = {
                                                "armor", "cloth", "caster", "The blue is the exact colour of the "
                                                "sky over Eldre'Thalas at the moment it stopped.",
                                                "gear_epic_chest_cloth_1"),
+    # Moonglade's three dungeons (23 Dec 2026)
+    "The Door": ("hb_threshold_stompers", "Threshold Stompers", "feet", "armor", "plate", "strength_haste",
+                 "They were nailed to the bottom of the Door, side by side, facing out.", "gear_epic_hx_reserve_plate_feet"),
+    "The Moon's Dream of Itself": ("hb_mantle_of_the_second_silver", "Mantle of the Second Silver", "shoulder", "armor", "cloth", "caster",
+                                   "It catches the light even when there isn't any. Lethiel says that her grandmother had a song about it.",
+                                   "gear_epic_hx_reserve_cloth_shoulder"),
+    "The Other Moon": ("hb_hood_of_the_drowned_moon", "Hood of the Drowned Moon", "head", "armor", "leather", "wildheart",
+                       "From the front it's a hood. From behind, anybody walking after you will swear that the moon's come out.",
+                       "gear_epic_hx_reserve_leather_helm"),
     # Silithus's two dungeons (22 Dec 2026)
     "The Mayor of Tin Tamat": ("hb_kassoums_silver_chain", "Kassoum's Silver Chain", "neck", "armor", None, "tide_healer",
                                "Zeinabou asked for the chain back, and then she put it in your hands. She said that he'd "

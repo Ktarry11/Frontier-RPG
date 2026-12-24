@@ -5,8 +5,8 @@ road (docs/moonglade_brief.md).
 Kyle, 18 Nov 2026: "moonglade can be quite a decent size but is still a town and hub. there will be an inn and a
 flight path. no monsters", "We do need the giant water in the middle that can have something later too", and "Get
 that mystical druid look for moonglade, we should have the lush tiles, trees, and brillian beautiful water!" Three
-dungeons come later (a corrupted druid one in the Barrow Dens, an Emerald Dream one through the Dreaming Arch, and one
-under the lake); their doors are on the map from the start and lead nowhere yet.
+dungeons (the Barrow Dens, the Empty Glade through the Dreaming Arch, and the Drowned Moon under the lake) are
+tools/handbuilt_moonglade_deeps.py, and their doors stand on this map.
 
 ORIENTATION FOLLOWS THE OVERWORLD. Moonglade is north-west of the Timbermaw Tunnel and Felwood, with Winterspring to
 the east: you come up the Moonglade passage and in at the south-east, and the pass to Winterspring leaves from the
@@ -29,7 +29,7 @@ assets/buildings), the ground his Moonglade ground sheet (tools/bake_ashenvale.p
 HARD CONTRACTS (world/portal_manager.py)
   portal   (156,169) <-> the Timbermaw Tunnel's Moonglade passage (12,34): you arrive at (156,165) coming in and
            (12,36) going out
-  later    THE DOORS: the Barrow Dens (DOORS["barrows"]), the Dreaming Arch (DOORS["arch"]), the island (DOORS["island"])
+  THE DOORS: the Barrow Dens (DOORS["barrows"]), the Dreaming Arch (DOORS["arch"]), the island (DOORS["island"])
   NPC ids  mg_*, ct_moonglade, pt_mg_*: written by tools/build_moonglade.py from NPC_POSITIONS
 """
 import math
@@ -47,11 +47,12 @@ REGION = "Kalimdor - Moonglade"
 W, H = 200, 170
 BAKED_DIR = "assets/tiles/moonglade/baked"
 SHEET = "moonglade"
-PORTALS = {(156, 169): "Timbermaw Tunnel", (190, 40): "Winterspring West"}
-ARRIVALS = [(156, 165), (187, 40)]
+PORTALS = {(156, 169): "Timbermaw Tunnel", (190, 40): "Winterspring West", (30, 149): "The Barrow Dens", (100, 19): "The Empty Glade",
+           (100, 93): "The Drowned Moon"}
+ARRIVALS = [(156, 165), (187, 40), (30, 154), (100, 25), (100, 97)]
 START = (156, 158)
-#: the three dungeons' doors (later): where each one's portal will stand
-DOORS = {"barrows": (30, 150), "arch": (100, 21), "island": (100, 90)}
+#: the three dungeons' doors, open since 23 Dec 2026 (tools/handbuilt_moonglade_deeps.py)
+DOORS = {"barrows": (30, 149), "arch": (100, 19), "island": (100, 93)}
 
 LAKE = (100, 86)
 
@@ -102,7 +103,8 @@ CLEARINGS = [
 GAPS = []
 #: knuckles of mountain rock: the cliff behind the falls, and the barrow hill over the dens' door
 ROCKS = [(124, 50, 7, 4), (24, 140, 8, 5), (194, 32, 6, 8)]
-DECKS = [(134, 152, 86, 90)]                # the pier, out over the shallows
+DECKS = [(134, 152, 86, 90),                # the pier, out over the shallows
+         (97, 137, 96, 99), (134, 137, 90, 96), (98, 102, 92, 96)]       # and the boardwalk the Circle built on from it, to the island (23 Dec 2026)
 DECK_MAT = "pl_elf"
 #: the pier's planks are the sheet's own silver-grey boardwalk (tools/bake_ashenvale_towns.py EXTRA_TILES)
 EXTRA_TILES = {"av_elf_planks": "assets/tiles/moonglade/ground/mg_boardwalk.png"}
@@ -155,7 +157,7 @@ CHESTS = []
 def dress(L):
     A, B, F, V = L.p, L.b, L.f, L.v
     # ---------------------------------------------------------------- the lake: the island, the falls, the edges
-    V("mg_island", 100, 94, 13)
+    B("mg_island", 100, 94, 13, solid=False, allow_overlap=True)
     V("mg_falls", 124, 60, 14)
     for (x, y, h) in [(60, 104, 3), (66, 114, 3), (84, 116, 3), (136, 104, 3), (128, 112, 3), (70, 72, 3)]:
         V("mg_lily_cluster", x, y, h)
@@ -205,7 +207,7 @@ def dress(L):
     A("mg_moon_lilies", 54, 44, 3)
     A("mg_cup_boulder", 26, 36, 4)
     # ---------------------------------------------------------------- THE DREAMING ARCH
-    B("mg_dreaming_arch", 100, 20, 12)
+    B("mg_dreaming_arch", 100, 20, 12, solid=False, road_ok=True)
     A("mg_dream_motes", 92, 22, 3)
     A("mg_dream_motes", 108, 20, 3)
     A("mg_gold_flowers", 94, 26, 3)
@@ -228,8 +230,8 @@ def dress(L):
     A("mg_rain_barrel", 30, 124, 4)
     A("mg_bench_shelter", 44, 100, 4)
     # ---------------------------------------------------------------- THE BARROW DENS
-    # the door's own art carries the living thorn ward that shuts it
-    B("mg_barrow_door", 30, 150, 12, allow_overlap=True)
+    # the living thorn ward's been drawn back off the door since the sleepers got up
+    B("mg_barrow_door", 30, 150, 12, solid=False, allow_overlap=True)
     A("mg_warden_post", 44, 142, 6)
     A("mg_moonstone", 14, 148, 5)
     # ---------------------------------------------------------------- the Winterspring pass, open (4 Dec 2026): the

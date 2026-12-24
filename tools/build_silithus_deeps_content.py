@@ -28,6 +28,9 @@ from tools.build_tempest_openworld import enrage, stun  # noqa: E402
 from tools.build_white_expanse_content import build_loot  # noqa: E402
 
 LOOT = ROOT / "data/loot/silithus_boss_loot.json"
+PREFIX = "sid_"
+NOTES = "Boss loot for Silithus's two dungeons (58-60). ONE item per kill from the boss's four; item_level = boss level + 3. " \
+        "Hand-authored in tools/build_silithus_deeps_content.py."
 LEVELS = ROOT / "data/zones/zone_levels.json"
 TA, TH, MO = UD.TOWN, UD.THROAT, UD.MOUTHS
 ALL = UD.FLOORS
@@ -308,7 +311,7 @@ def check(loot):
     import re
     others = set()
     for p in glob.glob(str(ROOT / "data/**/*.json"), recursive=True):
-        if not p.endswith("silithus_boss_loot.json"):
+        if not p.endswith(LOOT.name):
             others.update(re.findall(r'"name": "([^"]+)"', Path(p).read_text(encoding="utf-8", errors="ignore")))
     clash = sorted(set(names) & others)
     if clash:
@@ -334,7 +337,7 @@ def main():
     import importlib
     import creature_sprites
     importlib.reload(creature_sprites)
-    loot, rows = build_loot(POOLS, ROSTER, 3, "sid_")
+    loot, rows = build_loot(POOLS, ROSTER, 3, PREFIX)
     bad = check(loot) + loot_audit(rows)
     if "--dry" in sys.argv or bad:
         print("\n".join(bad) if bad else f"dry run clean: {len(ROSTER)} creatures")
@@ -365,8 +368,7 @@ def main():
     GCC._write(LEVELS, lv, raw)
     from tools.atlas_lore import write_lore
     write_lore(LORE_TEXT)
-    out = {"_notes": ("Boss loot for Silithus's two dungeons (58-60). ONE item per kill from the boss's four; "
-                      "item_level = boss level + 3. Hand-authored in tools/build_silithus_deeps_content.py.")}
+    out = {"_notes": NOTES}
     out.update(loot)
     LOOT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     import subprocess

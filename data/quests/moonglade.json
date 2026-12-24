@@ -42,11 +42,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "intellect": 9,
-            "agility": 9
+            "agility": 12,
+            "intellect": 10
           },
           "secondary_stats": {
-            "attack_power": 29
+            "attack_power": 20,
+            "crit_chance_physical": 6
           },
           "armor_value": 224,
           "required_level": 55,
@@ -63,16 +64,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8,
-            "stamina": 8
+            "intellect": 16
           },
           "secondary_stats": {
-            "spell_power": 18
+            "crit_chance_spell": 6,
+            "haste": 6
           },
           "armor_value": 48,
           "required_level": 55,
           "sell_price": 5933,
-          "identity": "sturdy_caster",
+          "identity": "caster",
           "icon_id": "gear_inv_belt_15"
         },
         {
@@ -84,16 +85,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 13,
+            "strength": 4
           },
           "secondary_stats": {
-            "dodge_rating": 7,
-            "defense_rating": 9
+            "defense_rating": 9,
+            "dodge_rating": 5
           },
           "armor_value": 233,
           "required_level": 55,
           "sell_price": 7012,
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_inv_boots_06"
         }
       ],
@@ -150,11 +152,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
+            "agility": 7,
             "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 21
           },
           "armor_value": 97,
           "required_level": 55,
@@ -171,10 +173,10 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 31
+            "healing_power": 32
           },
           "armor_value": 190,
           "required_level": 55,
@@ -191,17 +193,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 6
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 14,
-            "crit_chance_spell": 6
+            "spell_power": 18
           },
           "armor_value": 0,
           "required_level": 55,
           "sell_price": 6473,
-          "identity": "battlemage",
-          "icon_id": "gear_inv_jewelry_necklace_07"
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_10"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -251,17 +252,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 4
+            "stamina": 15
           },
           "secondary_stats": {
-            "attack_power": 19
+            "defense_rating": 8,
+            "parry_rating": 5
           },
           "armor_value": 43,
           "required_level": 55,
           "sell_price": 5933,
-          "identity": "agility",
-          "icon_id": "gear_inv_misc_cape_10"
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_13"
         },
         {
           "name": "Morning Cuffs",
@@ -272,16 +273,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "spirit": 7,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 18,
+            "crit_chance_spell": 5
           },
           "armor_value": 48,
           "required_level": 55,
           "sell_price": 5394,
-          "identity": "high_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_bracer_16"
         },
         {
@@ -293,16 +295,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12
+            "strength": 12,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 30,
-            "haste": 10
+            "attack_power": 28
           },
           "armor_value": 337,
           "required_level": 55,
           "sell_price": 10788,
-          "identity": "strength_haste",
+          "identity": "strength",
           "icon_id": "gear_inv_pants_06"
         }
       ],
@@ -360,16 +362,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 7,
-            "intellect": 7
+            "spirit": 5,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 17
+            "healing_power": 22
           },
           "armor_value": 0,
           "required_level": 56,
           "sell_price": 6718,
-          "identity": "spirit_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_jewelry_ring_04"
         },
         {
@@ -382,16 +384,15 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 7,
-            "intellect": 3
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "crit_chance_physical": 5
+            "attack_power": 19
           },
           "armor_value": 158,
           "required_level": 56,
           "sell_price": 7277,
-          "identity": "crusader_crit",
+          "identity": "earthen",
           "icon_id": "gear_inv_gauntlets_17"
         }
       ],
@@ -443,20 +444,20 @@
           "weapon_type": "staff",
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 18
+            "intellect": 33
           },
           "secondary_stats": {
-            "spell_power": 42,
-            "crit_chance_spell": 18
+            "spell_power": 41,
+            "crit_chance_spell": 12
           },
           "armor_value": 0,
           "required_level": 56,
           "sell_price": 13995,
-          "identity": "battlemage",
-          "icon_id": "gear_inv_staff_30",
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_02",
           "weapon_damage_min": 41,
           "weapon_damage_max": 56,
-          "attack_speed": 3.4,
+          "attack_speed": 3.3,
           "block_value": 0
         },
         {
@@ -468,16 +469,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 7
+            "strength": 14,
+            "stamina": 8
           },
           "secondary_stats": {
-            "attack_power": 27,
-            "crit_chance_physical": 9
+            "attack_power": 20,
+            "crit_chance_physical": 6
           },
           "armor_value": 143,
           "required_level": 56,
           "sell_price": 11196,
-          "identity": "strength_crit",
+          "identity": "strength",
           "icon_id": "gear_inv_chest_leather_02"
         },
         {
@@ -489,16 +491,15 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 5
+            "intellect": 10
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 22
           },
           "armor_value": 237,
           "required_level": 56,
           "sell_price": 6158,
-          "identity": "high_healer",
+          "identity": "plate_healer",
           "icon_id": "gear_inv_belt_05"
         }
       ],
@@ -538,16 +539,15 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 12
           },
           "secondary_stats": {
-            "spell_power": 23,
-            "spell_hit_rating": 9
+            "spell_power": 26
           },
           "armor_value": 61,
           "required_level": 57,
           "sell_price": 9290,
-          "identity": "precise_caster",
+          "identity": "caster",
           "icon_id": "gear_inv_shoulder_20"
         },
         {
@@ -626,15 +626,16 @@
           "weapon_type": "shield",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 22
+            "spell_power": 21,
+            "haste": 6
           },
           "armor_value": 271,
           "required_level": 57,
           "sell_price": 9290,
-          "identity": "caster",
+          "identity": "haste_caster",
           "icon_id": "gear_inv_shield_08",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -648,18 +649,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 7
+            "agility": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "crit_chance_physical": 7
+            "attack_power": 21
           },
           "armor_value": 161,
           "required_level": 57,
           "sell_price": 7548,
-          "identity": "hunter_crit",
+          "identity": "hunter",
           "icon_id": "gear_inv_boots_plate_06"
         },
         {
@@ -671,16 +672,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 8,
-            "intellect": 6
+            "spirit": 11,
+            "intellect": 11
           },
           "secondary_stats": {
-            "healing_power": 36
+            "healing_power": 29
           },
           "armor_value": 72,
           "required_level": 57,
           "sell_price": 11613,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_shirt_yellow_01"
         }
       ],
@@ -736,11 +737,12 @@
           "weapon_type": "shield",
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 12,
-            "strength": 4
+            "stamina": 13,
+            "strength": 5
           },
           "secondary_stats": {
-            "block_value": 8
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_value": 452,
           "required_level": 57,
@@ -765,7 +767,8 @@
             "agility": 10
           },
           "secondary_stats": {
-            "dodge_rating": 12
+            "defense_rating": 14,
+            "dodge_rating": 8
           },
           "armor_value": 145,
           "required_level": 57,
@@ -782,10 +785,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 10
           },
           "secondary_stats": {
-            "arcane_spell_power": 28
+            "spell_power": 22
           },
           "armor_value": 50,
           "required_level": 57,
@@ -828,20 +831,20 @@
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 17
+            "strength": 31,
+            "stamina": 26
           },
           "secondary_stats": {
-            "attack_power": 47,
-            "crit_chance_physical": 17
+            "attack_power": 30
           },
           "armor_value": 0,
           "required_level": 57,
           "sell_price": 14516,
-          "identity": "strength_crit",
+          "identity": "strength",
           "icon_id": "gear_inv_weapon_halberd_03",
           "weapon_damage_min": 104,
           "weapon_damage_max": 141,
-          "attack_speed": 3.6,
+          "attack_speed": 3.5,
           "block_value": 0
         },
         {
@@ -853,8 +856,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 5
+            "spirit": 7,
+            "intellect": 6
           },
           "secondary_stats": {
             "healing_power": 30
@@ -862,7 +865,7 @@
           "armor_value": 61,
           "required_level": 57,
           "sell_price": 9290,
-          "identity": "high_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_helmet_56"
         },
         {
@@ -875,10 +878,10 @@
           "stat_template": "agi_physical",
           "primary_stats": {
             "agility": 7,
-            "stamina": 7
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 21
           },
           "armor_value": 100,
           "required_level": 57,
@@ -923,11 +926,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 20
           },
           "secondary_stats": {
-            "nature_spell_power": 42,
-            "haste": 9
+            "spell_power": 25,
+            "haste": 6
           },
           "armor_value": 232,
           "required_level": 57,
@@ -944,16 +947,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 15
           },
           "secondary_stats": {
-            "spell_power": 17,
-            "spell_hit_rating": 6
+            "crit_chance_spell": 6,
+            "haste": 5
           },
           "armor_value": 44,
           "required_level": 57,
           "sell_price": 6387,
-          "identity": "precise_caster",
+          "identity": "caster",
           "icon_id": "gear_inv_misc_cape_19"
         },
         {
@@ -965,11 +968,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 12,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 18,
+            "crit_chance_physical": 5
           },
           "armor_value": 295,
           "required_level": 57,
@@ -1026,11 +1030,11 @@
           "weapon_type": "staff",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 17,
-            "stamina": 11
+            "agility": 31,
+            "stamina": 26
           },
           "secondary_stats": {
-            "attack_power": 62
+            "attack_power": 31
           },
           "armor_value": 0,
           "required_level": 58,
@@ -1039,7 +1043,7 @@
           "icon_id": "gear_inv_staff_17",
           "weapon_damage_min": 43,
           "weapon_damage_max": 58,
-          "attack_speed": 3.6,
+          "attack_speed": 3.4,
           "block_value": 0
         },
         {
@@ -1051,16 +1055,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7
+            "agility": 8,
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "crit_chance_physical": 7
+            "attack_power": 21
           },
           "armor_value": 102,
           "required_level": 58,
           "sell_price": 6620,
-          "identity": "rogue_crit",
+          "identity": "agility",
           "icon_id": "gear_inv_belt_01"
         },
         {
@@ -1072,16 +1076,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8
+            "strength": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 20,
-            "haste": 6
+            "attack_power": 19
           },
           "armor_value": 0,
           "required_level": 58,
           "sell_price": 7222,
-          "identity": "strength_haste",
+          "identity": "strength",
           "icon_id": "gear_inv_jewelry_ring_24"
         }
       ],
@@ -1119,16 +1123,15 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 9,
             "intellect": 8
           },
           "secondary_stats": {
-            "healing_power": 35
+            "healing_power": 40
           },
           "armor_value": 355,
           "required_level": 58,
           "sell_price": 12037,
-          "identity": "healer",
+          "identity": "plate_healer",
           "icon_id": "gear_inv_chest_plate02"
         },
         {
@@ -1140,17 +1143,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 7
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 17,
-            "crit_chance_spell": 8
+            "spell_power": 23
           },
           "armor_value": 51,
           "required_level": 58,
           "sell_price": 7824,
-          "identity": "battlemage",
-          "icon_id": "gear_inv_boots_plate_08"
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_07"
         },
         {
           "name": "Dreamfoil Wristguards",
@@ -1161,11 +1163,11 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "intellect": 7,
-            "agility": 7
+            "agility": 9,
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 18
           },
           "armor_value": 164,
           "required_level": 58,
@@ -1206,18 +1208,18 @@
           "rarity": "uncommon",
           "armor_type": null,
           "weapon_type": "bow",
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 6
+            "agility": 7,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "hit_rating": 6
+            "attack_power": 19
           },
           "armor_value": 0,
           "required_level": 58,
           "sell_price": 9630,
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_weapon_bow_02",
           "weapon_damage_min": 66,
           "weapon_damage_max": 90,
@@ -1313,16 +1315,16 @@
           "weapon_type": "dagger",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9
+            "agility": 10,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 25,
-            "hit_rating": 7
+            "attack_power": 26
           },
           "armor_value": 0,
           "required_level": 58,
           "sell_price": 11435,
-          "identity": "assassin",
+          "identity": "agility",
           "icon_id": "gear_inv_weapon_shortblade_13",
           "weapon_damage_min": 78,
           "weapon_damage_max": 106,
@@ -1338,8 +1340,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 7,
-            "spirit": 5
+            "spirit": 7,
+            "intellect": 6
           },
           "secondary_stats": {
             "healing_power": 30
@@ -1347,7 +1349,7 @@
           "armor_value": 125,
           "required_level": 58,
           "sell_price": 9630,
-          "identity": "high_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_shoulder_12"
         },
         {
@@ -1359,8 +1361,8 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 4
+            "strength": 8,
+            "stamina": 5
           },
           "secondary_stats": {
             "attack_power": 21
@@ -1413,15 +1415,16 @@
           "stat_template": "spi_healer",
           "primary_stats": {
             "spirit": 8,
-            "intellect": 8
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 21,
+            "crit_chance_spell": 5
           },
           "armor_value": 0,
           "required_level": 56,
           "sell_price": 6718,
-          "identity": "spirit_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_tome_4",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -1437,17 +1440,18 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 12,
-            "strength": 5
+            "stamina": 13,
+            "strength": 4
           },
           "secondary_stats": {
-            "defense_rating": 13
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_value": 237,
           "required_level": 56,
           "sell_price": 7277,
           "identity": "tank",
-          "icon_id": "gear_inv_gauntlets_16"
+          "icon_id": "gear_inv_gauntlets_03"
         },
         {
           "name": "Wardens' Girdle",
@@ -1468,7 +1472,7 @@
           "required_level": 56,
           "sell_price": 6158,
           "identity": "hunter",
-          "icon_id": "gear_inv_belt_25"
+          "icon_id": "gear_inv_belt_27"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -1508,8 +1512,8 @@
           "weapon_type": "mace_1h",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 9,
-            "spirit": 7
+            "spirit": 9,
+            "intellect": 7
           },
           "secondary_stats": {
             "healing_power": 39
@@ -1517,11 +1521,11 @@
           "armor_value": 0,
           "required_level": 57,
           "sell_price": 17153,
-          "identity": "high_healer",
-          "icon_id": "gear_inv_mace_14",
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_07",
           "weapon_damage_min": 103,
           "weapon_damage_max": 139,
-          "attack_speed": 2.5,
+          "attack_speed": 2.8,
           "block_value": 0
         },
         {
@@ -1533,11 +1537,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 17,
+            "agility": 16,
             "intellect": 13
           },
           "secondary_stats": {
-            "attack_power": 32
+            "attack_power": 27,
+            "crit_chance_physical": 8
           },
           "armor_value": 193,
           "required_level": 57,
@@ -1554,16 +1559,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9
+            "strength": 10,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "hit_rating": 6
+            "attack_power": 23
           },
           "armor_value": 0,
           "required_level": 57,
           "sell_price": 10833,
-          "identity": "strength_hit",
+          "identity": "strength",
           "icon_id": "gear_inv_jewelry_amulet_05"
         }
       ],
@@ -1601,16 +1606,16 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 23
+            "strength": 40,
+            "stamina": 33
           },
           "secondary_stats": {
-            "attack_power": 62,
-            "hit_rating": 23
+            "attack_power": 41
           },
           "armor_value": 0,
           "required_level": 57,
           "sell_price": 22569,
-          "identity": "strength_hit",
+          "identity": "strength",
           "icon_id": "gear_inv_sword_41",
           "weapon_damage_min": 139,
           "weapon_damage_max": 188,
@@ -1626,17 +1631,18 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
+            "agility": 13,
             "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 28,
-            "hit_rating": 7
+            "attack_power": 18,
+            "crit_chance_physical": 6
           },
           "armor_value": 134,
           "required_level": 57,
           "sell_price": 9028,
-          "identity": "physical",
-          "icon_id": "gear_inv_bracer_18"
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_13"
         },
         {
           "name": "Rotbreaker's Hood",
@@ -1647,16 +1653,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 19
           },
           "secondary_stats": {
-            "spell_power": 29,
-            "crit_chance_spell": 12
+            "spell_power": 25,
+            "crit_chance_spell": 7
           },
           "armor_value": 81,
           "required_level": 57,
           "sell_price": 14444,
-          "identity": "caster_crit",
+          "identity": "caster",
           "icon_id": "gear_inv_helmet_17"
         }
       ],
@@ -1691,18 +1697,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 11
+            "agility": 10,
+            "intellect": 8
           },
           "secondary_stats": {
-            "attack_power": 24,
-            "hit_rating": 9
+            "attack_power": 29
           },
           "armor_value": 228,
           "required_level": 56,
           "sell_price": 11196,
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_chest_chain_11"
         },
         {
@@ -1714,16 +1720,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 8
+            "intellect": 17
           },
           "secondary_stats": {
-            "spell_power": 15,
-            "crit_chance_spell": 8
+            "crit_chance_spell": 6,
+            "haste": 6
           },
           "armor_value": 49,
           "required_level": 56,
           "sell_price": 6158,
-          "identity": "battlemage",
+          "identity": "caster",
           "icon_id": "gear_inv_belt_32"
         },
         {
@@ -1735,17 +1741,18 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 15,
-            "strength": 5
+            "stamina": 13,
+            "strength": 4
           },
           "secondary_stats": {
-            "defense_rating": 9
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_value": 237,
           "required_level": 56,
           "sell_price": 7277,
           "identity": "tank",
-          "icon_id": "gear_inv_boots_01"
+          "icon_id": "gear_inv_boots_06"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -1782,16 +1789,16 @@
           "stat_template": "agi_physical",
           "primary_stats": {
             "agility": 8,
-            "stamina": 4
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 21
           },
           "armor_value": 102,
           "required_level": 58,
           "sell_price": 7824,
           "identity": "agility",
-          "icon_id": "gear_inv_gauntlets_28"
+          "icon_id": "gear_inv_gauntlets_08"
         },
         {
           "name": "Dreamwalker's Spaulders",
@@ -1802,16 +1809,15 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 7,
-            "spirit": 7
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 29
+            "healing_power": 34
           },
           "armor_value": 200,
           "required_level": 58,
           "sell_price": 9630,
-          "identity": "high_healer",
+          "identity": "tide_healer",
           "icon_id": "gear_inv_shoulder_29"
         },
         {
@@ -1823,16 +1829,15 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 17,
-            "spell_hit_rating": 7
+            "spell_power": 20
           },
           "armor_value": 0,
           "required_level": 58,
           "sell_price": 7222,
-          "identity": "precise_caster",
+          "identity": "caster",
           "icon_id": "gear_inv_jewelry_necklace_07"
         }
       ],
@@ -1869,17 +1874,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
             "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 18
+            "attack_power": 19,
+            "hit_rating": 5
           },
           "armor_value": 44,
           "required_level": 57,
           "sell_price": 6387,
-          "identity": "agility",
-          "icon_id": "gear_inv_misc_cape_03"
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_17"
         },
         {
           "name": "Hornbreaker's Cuffs",
@@ -1890,17 +1895,18 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 5
+            "spirit": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 25
+            "healing_power": 18,
+            "crit_chance_spell": 5
           },
           "armor_value": 50,
           "required_level": 57,
           "sell_price": 5806,
           "identity": "healer",
-          "icon_id": "gear_inv_bracer_15"
+          "icon_id": "gear_inv_bracer_10"
         },
         {
           "name": "Hornbreaker's Legplates",
@@ -1911,17 +1917,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9
+            "strength": 12,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 27,
-            "hit_rating": 9
+            "attack_power": 30
           },
           "armor_value": 349,
           "required_level": 57,
           "sell_price": 11613,
-          "identity": "strength_hit",
-          "icon_id": "gear_inv_pants_04"
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_05"
         }
       ],
       "gear_reward_gear_level": 58,
@@ -1960,11 +1966,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 14,
-            "agility": 10
+            "stamina": 13,
+            "agility": 9
           },
           "secondary_stats": {
-            "dodge_rating": 9
+            "defense_rating": 11,
+            "dodge_rating": 7
           },
           "armor_value": 121,
           "required_level": 56,
@@ -1981,17 +1988,18 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 4
+            "spirit": 8,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 22
+            "healing_power": 12,
+            "crit_chance_spell": 5
           },
           "armor_value": 0,
           "required_level": 56,
           "sell_price": 6718,
-          "identity": "high_healer",
-          "icon_id": "gear_inv_jewelry_ring_07"
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_21"
         },
         {
           "name": "Plainsborn Gauntlets",
@@ -2002,18 +2010,18 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 8,
-            "intellect": 3
+            "strength": 9,
+            "intellect": 9
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "crit_chance_physical": 5
+            "attack_power": 15,
+            "haste": 5
           },
           "armor_value": 158,
           "required_level": 56,
           "sell_price": 7277,
-          "identity": "crusader_crit",
-          "icon_id": "gear_inv_gauntlets_11"
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_06"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -2063,20 +2071,19 @@
           "weapon_type": "staff",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 20
+            "intellect": 24
           },
           "secondary_stats": {
-            "spell_power": 59,
-            "haste": 16
+            "spell_power": 56
           },
           "armor_value": 0,
           "required_level": 57,
           "sell_price": 14516,
-          "identity": "haste_caster",
-          "icon_id": "gear_inv_staff_11",
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_02",
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
-          "attack_speed": 3.3,
+          "attack_speed": 3.4,
           "block_value": 0
         },
         {
@@ -2088,16 +2095,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 11
+            "strength": 12,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 33,
-            "haste": 9
+            "attack_power": 30
           },
           "armor_value": 145,
           "required_level": 57,
           "sell_price": 11613,
-          "identity": "strength_haste",
+          "identity": "strength",
           "icon_id": "gear_inv_chest_leather_02"
         },
         {
@@ -2109,16 +2116,15 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 6,
             "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 24
+            "healing_power": 27
           },
           "armor_value": 241,
           "required_level": 57,
           "sell_price": 6387,
-          "identity": "healer",
+          "identity": "plate_healer",
           "icon_id": "gear_inv_belt_16"
         }
       ],
@@ -2167,16 +2173,15 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 20
+            "intellect": 12
           },
           "secondary_stats": {
-            "defense_rating": 11,
-            "dodge_rating": 6
+            "spell_power": 27
           },
           "armor_value": 62,
           "required_level": 58,
           "sell_price": 9630,
-          "identity": "battlemage",
+          "identity": "caster",
           "icon_id": "gear_inv_shoulder_06"
         },
         {
@@ -2188,16 +2193,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10
+            "agility": 15,
+            "stamina": 8
           },
           "secondary_stats": {
-            "attack_power": 25,
-            "crit_chance_physical": 10
+            "attack_power": 21,
+            "crit_chance_physical": 6
           },
           "armor_value": 148,
           "required_level": 58,
           "sell_price": 12037,
-          "identity": "rogue_crit",
+          "identity": "agility",
           "icon_id": "gear_inv_pants_10"
         },
         {
@@ -2209,16 +2215,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 16
+            "stamina": 14,
+            "strength": 6
           },
           "secondary_stats": {
-            "defense_rating": 9,
-            "dodge_rating": 5
+            "defense_rating": 11
           },
           "armor_value": 246,
           "required_level": 58,
           "sell_price": 6018,
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_inv_bracer_13"
         }
       ],
@@ -2258,16 +2264,16 @@
           "weapon_type": "shield",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 15,
-            "crit_chance_spell": 9
+            "spell_power": 21,
+            "haste": 6
           },
           "armor_value": 276,
           "required_level": 58,
           "sell_price": 9630,
-          "identity": "caster_crit",
+          "identity": "haste_caster",
           "icon_id": "gear_inv_shield_11",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -2281,18 +2287,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 7
+            "agility": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "hit_rating": 7
+            "attack_power": 22
           },
           "armor_value": 164,
           "required_level": 58,
           "sell_price": 7824,
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_boots_plate_09"
         },
         {
@@ -2304,16 +2310,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 9,
-            "intellect": 6
+            "spirit": 11,
+            "intellect": 11
           },
           "secondary_stats": {
-            "healing_power": 37
+            "healing_power": 30
           },
           "armor_value": 74,
           "required_level": 58,
           "sell_price": 12037,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_chest_cloth_09"
         }
       ],
@@ -2353,11 +2359,12 @@
           "weapon_type": "shield",
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 12,
-            "strength": 4
+            "stamina": 13,
+            "strength": 5
           },
           "secondary_stats": {
-            "block_value": 8
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_value": 460,
           "required_level": 58,
@@ -2378,17 +2385,18 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 19,
-            "agility": 11
+            "stamina": 16,
+            "agility": 10
           },
           "secondary_stats": {
-            "dodge_rating": 10
+            "defense_rating": 14,
+            "dodge_rating": 9
           },
           "armor_value": 148,
           "required_level": 58,
           "sell_price": 12037,
           "identity": "bear",
-          "icon_id": "gear_inv_pants_13"
+          "icon_id": "gear_inv_pants_07"
         },
         {
           "name": "Overflow Gloves",
@@ -2399,10 +2407,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 11
           },
           "secondary_stats": {
-            "arcane_spell_power": 30
+            "spell_power": 22
           },
           "armor_value": 51,
           "required_level": 58,
@@ -2460,7 +2468,7 @@
           "icon_id": "gear_inv_weapon_halberd_03",
           "weapon_damage_min": 106,
           "weapon_damage_max": 143,
-          "attack_speed": 3.0,
+          "attack_speed": 3.5,
           "block_value": 0
         },
         {
@@ -2472,11 +2480,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "spirit": 9,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 33
+            "healing_power": 23,
+            "crit_chance_spell": 6
           },
           "armor_value": 62,
           "required_level": 58,
@@ -2493,11 +2502,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6,
-            "stamina": 6
+            "agility": 10,
+            "stamina": 8
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 16,
+            "haste": 5
           },
           "armor_value": 102,
           "required_level": 58,
@@ -2542,11 +2552,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 18
           },
           "secondary_stats": {
-            "nature_spell_power": 42,
-            "haste": 8
+            "spell_power": 22,
+            "crit_chance_spell": 6
           },
           "armor_value": 232,
           "required_level": 57,
@@ -2563,17 +2573,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 7
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 13,
-            "crit_chance_spell": 7
+            "spell_power": 19
           },
           "armor_value": 44,
           "required_level": 57,
           "sell_price": 6387,
-          "identity": "battlemage",
-          "icon_id": "gear_inv_misc_cape_07"
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_11"
         },
         {
           "name": "Lakeside Pauldrons",
@@ -2584,11 +2593,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 5
+            "strength": 10,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 28
+            "attack_power": 25
           },
           "armor_value": 295,
           "required_level": 57,
@@ -2642,20 +2651,20 @@
           "weapon_type": "staff",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 14
+            "agility": 31,
+            "stamina": 26
           },
           "secondary_stats": {
-            "attack_power": 57,
-            "hit_rating": 14
+            "attack_power": 30
           },
           "armor_value": 0,
           "required_level": 57,
           "sell_price": 14516,
-          "identity": "physical",
+          "identity": "agility",
           "icon_id": "gear_inv_staff_17",
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
-          "attack_speed": 3.6,
+          "attack_speed": 3.5,
           "block_value": 0
         },
         {
@@ -2667,17 +2676,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8
+            "agility": 8,
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "hit_rating": 6
+            "attack_power": 20
           },
           "armor_value": 100,
           "required_level": 57,
           "sell_price": 6387,
-          "identity": "assassin",
-          "icon_id": "gear_inv_belt_25"
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_14"
         },
         {
           "name": "Innkeeper's Band",
@@ -2688,16 +2697,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5
+            "strength": 10,
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 17,
+            "crit_chance_physical": 5,
             "hit_rating": 5
           },
           "armor_value": 0,
           "required_level": 57,
           "sell_price": 6968,
-          "identity": "strength_hit",
+          "identity": "strength",
           "icon_id": "gear_inv_jewelry_ring_21"
         }
       ],
@@ -2746,16 +2756,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 8,
-            "intellect": 6
+            "intellect": 17
           },
           "secondary_stats": {
-            "healing_power": 35
+            "healing_power": 24,
+            "crit_chance_spell": 6
           },
           "armor_value": 343,
           "required_level": 56,
           "sell_price": 11196,
-          "identity": "healer",
+          "identity": "plate_healer",
           "icon_id": "gear_inv_chest_plate15"
         },
         {
@@ -2787,11 +2797,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 8,
+            "agility": 10,
             "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 16,
+            "haste": 5
           },
           "armor_value": 158,
           "required_level": 56,
@@ -2856,7 +2867,7 @@
           "icon_id": "gear_inv_weapon_bow_11",
           "weapon_damage_min": 69,
           "weapon_damage_max": 93,
-          "attack_speed": 2.5,
+          "attack_speed": 2.7,
           "block_value": 0
         },
         {
@@ -2904,6 +2915,1223 @@
       ],
       "gear_reward_gear_level": 61,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "mg_out_of_bed",
+      "title": "Out of Bed",
+      "giver_npc_id": "mg_barrow_warden",
+      "zone": "moonglade",
+      "level_min": 58,
+      "level_max": 60,
+      "description": "Four hundred years I've stood outside that door, and last month I found out that I'd been guarding the wrong side of it. They're all up. They're walking about in there with their eyes shut. The one on the inside is Warden Thornwake, and he's my oldest friend. He's dragging his own bed round the ward by the leg and swinging it at anybody who gets near. Take some people you trust down the Barrow Dens. He's a heavy sleeper, so you'll have to hit him.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Warden Thornwake",
+          "count": 1,
+          "zone": "the_barrow_dens"
+        }
+      ],
+      "accept_text": "Wake him up for me. If he swings that bed at you, get your guard up. He's always been stronger than he thinks.",
+      "turn_in_text": "He walked out of there on his own two feet, and he asked me what day it was. I had to tell him what year it was as well.\n\nHe says he was dreaming about a door. He says that he was carrying something for it.",
+      "next_quest_id": null,
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Woken Warden's Knife",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 40
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 19036,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_18",
+          "weapon_damage_min": 116,
+          "weapon_damage_max": 157,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Woken Warden's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 45
+          },
+          "armor_value": 187,
+          "required_level": 58,
+          "sell_price": 16030,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Woken Warden's Sabatons",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 367,
+          "required_level": 58,
+          "sell_price": 13024,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_nineteen_in_the_book",
+      "title": "Nineteen in the Book",
+      "giver_npc_id": "mg_innkeeper",
+      "zone": "moonglade",
+      "level_min": 58,
+      "level_max": 60,
+      "description": "Do you remember my guest book, with the same dream in it nineteen times? Well, I've had nineteen rooms go empty. They left their shoes. The warden tells me there's a crowd of people in the Barrow Dens who walk in step and turn over all together, and I counted my shoes, and I sat down for a while. They call them the Nineteen. Go in with your friends and break that crowd up. I'd like my guests back, please, and I'd like them one at a time.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Nineteen",
+          "count": 1,
+          "zone": "the_barrow_dens"
+        }
+      ],
+      "accept_text": "Keep going until they let go of each other. I've kept breakfast warm, and I'll go on keeping it warm.",
+      "turn_in_text": "They came up the road in ones and twos, and none of them would look at the others. I gave them all eggs.\n\nThe lady from room six asked me for the book. She's crossed her page out, and she's written underneath it that it wasn't her dream.",
+      "next_quest_id": null,
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Bookkeeper's Tome",
+          "slot": "off_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 12022,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_2",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Bookkeeper's Handguards",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 22,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 17
+          },
+          "armor_value": 367,
+          "required_level": 58,
+          "sell_price": 13024,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_02"
+        },
+        {
+          "name": "Bookkeeper's Girdle",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 245,
+          "required_level": 58,
+          "sell_price": 11021,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_14"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_nobody_hired_her",
+      "title": "Nobody Hired Her",
+      "giver_npc_id": "mg_infirmary",
+      "zone": "moonglade",
+      "level_min": 58,
+      "level_max": 60,
+      "description": "I sit with the ones who never woke, so I know who works on that ward, and there's a woman on it who doesn't. She comes round with a candle at about three. She tucks them in. I followed her once, and she hasn't got a face. I worked nights for eleven years in Lagos, and every ward I was ever on had a story about her. I didn't think that I'd have to hand over to her. She's in the Barrow Dens, and she's giving them something so they'll stay under. I want the Night Nurse off my ward.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Night Nurse",
+          "count": 1,
+          "zone": "the_barrow_dens"
+        }
+      ],
+      "accept_text": "Don't drink anything she gives you, and don't lie down. She's kind, and that's the trouble with her.",
+      "turn_in_text": "I went in this morning and the beds that are left had been made with hospital corners. That's her way of handing over.\n\nTwo of mine have opened their eyes. It's only two. I've been waiting three years for two.",
+      "next_quest_id": null,
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Night Shift Mace",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 38,
+            "haste": 9
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 19036,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 116,
+          "weapon_damage_max": 157,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Night Shift Jerkin",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 18,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "attack_power": 30,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 221,
+          "required_level": 58,
+          "sell_price": 20037,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Night Shift Pendant",
+          "slot": "neck",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 12022,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_it_opens_from_underneath",
+      "title": "It Opens From Underneath",
+      "giver_npc_id": "mg_barrow_warden",
+      "zone": "moonglade",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "I listened at that door for four hundred years, and it turns out that they've built another one. It's at the back of the Barrow Dens, and it's made of their beds, every one of them, pegged and jointed by old Hollin in his sleep. It isn't in front of anything. There's light coming through it all the same. The doctor wrote down what they kept saying, that it opens from underneath, and I've worked out that they didn't mean the hill. Get through to the end of it and take the Door down before whatever it's for comes up.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Door",
+          "count": 1,
+          "zone": "the_barrow_dens"
+        }
+      ],
+      "accept_text": "Take a full party and pull that thing to bits. If something says \"come in\", don't, and don't answer it either.",
+      "turn_in_text": "It's a heap of cots again. I've had the wardens carrying them back all morning, and I don't believe we'll ever get the sheets to match.\n\nYou saw the light, though. I'd know that light. I've stood under it every night of my life, and I've only ever seen it come from above.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mg_who_are_they_talking_to"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Threshold Greatsword",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 45,
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "attack_power": 47
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 25047,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_21",
+          "weapon_damage_min": 157,
+          "weapon_damage_max": 212,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Threshold Bracers",
+          "slot": "wrist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 19,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 9,
+            "haste": 8
+          },
+          "armor_value": 153,
+          "required_level": 59,
+          "sell_price": 10019,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Threshold Hood",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 31
+          },
+          "secondary_stats": {
+            "crit_chance_spell": 11,
+            "haste": 11
+          },
+          "armor_value": 93,
+          "required_level": 59,
+          "sell_price": 16030,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_14"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_somebody_to_stop",
+      "title": "Somebody to Stop",
+      "giver_npc_id": "mg_arch_watcher",
+      "zone": "moonglade",
+      "level_min": 58,
+      "level_max": 60,
+      "description": "The arch opened. I was sitting right here, and I'd just poured the tea. You can see through it now, and it's here, it's this glade, only it's the wrong way round and there isn't a soul in it. The green flight left a warden in there to keep people out. Her name's Ysolde, and she's one of ours, or she was. She's had nobody to stop for four thousand years, and I'm afraid that she's going to be very glad to see you. Go through the arch into the Empty Glade and wake Ysolde, Warden of Nobody, before she stops you for good.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Ysolde, Warden of Nobody",
+          "count": 1,
+          "zone": "the_empty_glade"
+        }
+      ],
+      "accept_text": "Step through with your right foot first, so you'll come down on your left. Watch her hounds. They'll go for whoever's mending the rest of you.",
+      "turn_in_text": "She came through the arch and stood here blinking, and then she asked me for my name and my business. I told her, and she cried.\n\nShe's gone home to sleep properly. She said that you were the best intruder she'd ever had.",
+      "next_quest_id": null,
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Dreamwatcher's Hauberk",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 353,
+          "required_level": 58,
+          "sell_price": 20037,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_04"
+        },
+        {
+          "name": "Dreamwatcher's Sash",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 32
+          },
+          "armor_value": 76,
+          "required_level": 58,
+          "sell_price": 11021,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Dreamwatcher's Sabatons",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 22,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 17
+          },
+          "armor_value": 367,
+          "required_level": 58,
+          "sell_price": 13024,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_been_at_my_trowels",
+      "title": "It's Been at My Trowels",
+      "giver_npc_id": "mg_gardener",
+      "zone": "moonglade",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "I dug those beds outside the longhouse with my own hands, and I know every worm in them. Lethiel let me look through her arch, and there's my garden on the other side, and it's better than mine. I was so cross. Then I saw that nobody was looking after it, and it had grown itself some hands, and it was using my trowels. A garden that doesn't know it's got a gardener will do anything. Go into the Empty Glade and put a stop to Nobody's Garden. Bring back the good trowel if you see it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Nobody's Garden",
+          "count": 1,
+          "zone": "the_empty_glade"
+        }
+      ],
+      "accept_text": "Hold off hitting it when it folds itself up. Everything in that bed's got thorns on it, and I should know, because I planted them.",
+      "turn_in_text": "This is my trowel, all right. It's cleaner than I've ever had it.\n\nI went out and told my own beds good morning, out loud, by name. I'm not taking any chances.",
+      "next_quest_id": null,
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Allotment Grips",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 153,
+          "required_level": 59,
+          "sell_price": 13024,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_20"
+        },
+        {
+          "name": "Allotment Spaulders",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 48
+          },
+          "armor_value": 299,
+          "required_level": 59,
+          "sell_price": 16030,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Allotment Pendant",
+          "slot": "neck",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 12022,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_the_one_who_got_home",
+      "title": "The One Who Got Home",
+      "giver_npc_id": "mg_dreamer",
+      "zone": "moonglade",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "I quit, you know. I stopped trying to sleep my way back to Buffalo, and I finished that carving. But I looked through the arch, and there's a porch in there, and I'm on it. He's got the boys. He's got my dumb robe on. Some dream I had two years ago got up and kept going without me, and it made it. I watched him make them pancakes for an hour. He's not real, and they're not either, and I can't leave them in there with nobody to tell them. I can't do it myself. Would you go into the Empty Glade and wake the Man Who Went Back to Sleep?",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Man Who Went Back to Sleep",
+          "count": 1,
+          "zone": "the_empty_glade"
+        }
+      ],
+      "accept_text": "He'll ask you to stay for breakfast. He'll mean it, too. I always burned the first one.",
+      "turn_in_text": "Did he say anything? No, don't tell me. Tell me later.\n\nI woke up this morning and I'd had the same old dream, the porch and the boys, and it was only a dream. I could've kissed it. Dreams are supposed to quit when you get up.",
+      "next_quest_id": null,
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Buffalo Cloak",
+          "slot": "back",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "defense_rating": 16
+          },
+          "armor_value": 68,
+          "required_level": 59,
+          "sell_price": 11021,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_13"
+        },
+        {
+          "name": "Buffalo Cuffs",
+          "slot": "wrist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 16,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 24,
+            "haste": 10
+          },
+          "armor_value": 76,
+          "required_level": 59,
+          "sell_price": 10019,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Buffalo Legplates",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 25,
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 530,
+          "required_level": 59,
+          "sell_price": 20037,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_14"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_how_to_wake_a_keeper",
+      "title": "How to Wake a Keeper",
+      "giver_npc_id": "mg_sandvik",
+      "zone": "moonglade",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "He told you to come to me if he wasn't back by morning, and he did come back, so we all went about our business. It took me a day and a half to notice. He answers when he's spoken to, and he's perfectly charming about it, and his pupils don't move. Keeper Remulos has been standing at his shrine giving people advice in his sleep. The rest of him's still through the arch. In my old job we'd never wake a sleepwalker, but we hadn't got any with hooves. Go into the Empty Glade, find Keeper Remulos, Asleep, and bring him round.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Keeper Remulos, Asleep",
+          "count": 1,
+          "zone": "the_empty_glade"
+        }
+      ],
+      "accept_text": "Interrupt him when he starts to mutter, and stand clear of his front legs. You won't hurt him. I'm nearly sure that you won't hurt him.",
+      "turn_in_text": "He looked straight at me ten minutes ago, and he said \"Doctor, have I been rude to anybody?\" So that's him back.\n\nI've written it all down. In Trondheim I'd have had a paper out of this, and here I'll have a very embarrassed demigod, and I think I've got the better of it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mg_what_is_waking"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Trondheim Cap",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 20,
+            "agility": 14
+          },
+          "secondary_stats": {
+            "defense_rating": 14,
+            "hit_rating": 9
+          },
+          "armor_value": 187,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_38"
+        },
+        {
+          "name": "Trondheim Band",
+          "slot": "ring",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 27,
+            "haste": 6
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_04"
+        },
+        {
+          "name": "Trondheim Gauntlets",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 13,
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "haste": 7
+          },
+          "armor_value": 245,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_10"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_the_summer_they_all_came_down",
+      "title": "The Summer They All Came Down",
+      "giver_npc_id": "mg_arch_watcher",
+      "zone": "moonglade",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a song that my grandmother wouldn't finish. It's about a summer when everybody went down to the water at night, and the moon in the lake was brighter than the one in the sky. She'd get to the end of the third verse and she'd say it was bedtime. I think I know what's behind my arch now. It's lying at the north end of the Empty Glade, going over that summer again and again, and everybody who's asleep for ten miles is in it. You've got to wake the Moon's Dream of Itself, or none of them will ever get out.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Moon's Dream of Itself",
+          "count": 1,
+          "zone": "the_empty_glade"
+        }
+      ],
+      "accept_text": "It'll ask you to look at it. Look at your friends instead, and don't let it start the dream over.",
+      "turn_in_text": "The stones have gone cold. I put my hands flat on them, and they're only stones.\n\nThat was the dream, and it's finished. So now there's something under the lake that's lying awake. I'd tell the Keeper, if I were you, now that he's in a state to be told.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mg_warm_stones"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Silver Summer Staff",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 68
+          },
+          "secondary_stats": {
+            "crit_chance_spell": 25,
+            "haste": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25047,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_02",
+          "weapon_damage_min": 64,
+          "weapon_damage_max": 86,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Silver Summer Jerkin",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 23,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 11,
+            "hit_rating": 11
+          },
+          "armor_value": 221,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Silver Summer Waistguard",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "healing_power": 20,
+            "haste": 9
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_it_knows_my_step",
+      "title": "It Knows My Step",
+      "giver_npc_id": "pt_mg_fish",
+      "zone": "moonglade",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Circle's run a boardwalk out to the island, and there's a stair in the pool, and it's dry. I went down as far as I dared. It opens on an old lock, with black water in it, and I took one step and something in the water took one step too. It's a fish. It's been down there in the dark so long that it's gone all to ears, and it's listened to me and my mother and her mother talking on that shore all our lives. It said my name. Go down into the Drowned Moon with your friends and catch me the Fish That Listened, because I can't sit on my own pier any more.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Fish That Listened",
+          "count": 1,
+          "zone": "the_drowned_moon"
+        }
+      ],
+      "accept_text": "Don't call out to each other down there. It'll know what you're about to do, and it'll do it first.",
+      "turn_in_text": "It's quiet on the pier. I sat there all evening, and I didn't say a word, and then I sang for a bit.\n\nThe others have stopped turning toward the island, by the way. They're facing every which way, like fish ought to.",
+      "next_quest_id": null,
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Deepwater Mantle",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "spell_power": 39
+          },
+          "armor_value": 93,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Deepwater Breeches",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 221,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Deepwater Vambraces",
+          "slot": "wrist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 22,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 17
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 10019,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_two_moons_pulling",
+      "title": "Two Moons Pulling",
+      "giver_npc_id": "mg_moonwell_keeper",
+      "zone": "moonglade",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I told you that the great moonwell runs over in the dark, and I've been keeping a tally since. It's keeping time with something. The moon in the sky pulls on the water, as she always has, and there's a second pull now from underneath, and something in between them that's supposed to hold the two of them level. It's running fast. If it goes, the whole lake will come up through my well, and it'll go down Nighthaven's street on its way. You'll find the Tide Engine in the big hall at the top of the Drowned Moon. Stop it before it shakes itself loose.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Tide Engine",
+          "count": 1,
+          "zone": "the_drowned_moon"
+        }
+      ],
+      "accept_text": "When its plates close up, let it alone until they open. You can't win an argument with a tide.",
+      "turn_in_text": "The well dropped a hand's width while I was standing beside it, and it's as still as glass.\n\nThere's nothing holding the other one down now, of course. I did think about that. I'd sooner have it come up while you're here than after you've gone.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mg_the_well_runs_over"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Tidewatch Shield",
+          "slot": "off_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "spell_power": 23,
+            "spell_hit_rating": 6
+          },
+          "armor_value": 412,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_11",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 48
+        },
+        {
+          "name": "Tidewatch Greaves",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "hit_rating": 7
+          },
+          "armor_value": 245,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Tidewatch Robe",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 20,
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "healing_power": 34,
+            "haste": 14
+          },
+          "armor_value": 110,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_16"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_the_key_in_her_hand",
+      "title": "The Key in Her Hand",
+      "giver_npc_id": "mg_remulos",
+      "zone": "moonglade",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'm awake, and I'm told that I've been very wise in my sleep, so I'll try to keep it up. I know what's down there now. I knew Ilsaveth, who was high priestess when I was young. She preached that there was one moon and no other, and one spring she went down to the lake and didn't come back, and nobody would tell me why. She's still on the stair, in the hall that's shaped like a crescent. She's holding the key. Go down into the Drowned Moon and give High Priestess Ilsaveth some rest, and then we'll see to what she locked.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "High Priestess Ilsaveth",
+          "count": 1,
+          "zone": "the_drowned_moon"
+        }
+      ],
+      "accept_text": "She'll try to lock one of you in with it. Whoever's mending you must get them out again. She was a good woman, and she was very frightened.",
+      "turn_in_text": "You've got the key. I'd forgotten how small it was.\n\nShe could've walked out at any time in ten thousand years. She stayed to be certain, and she still wasn't. I'll sing for her tonight, at the shrine, and you're welcome to come.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mg_how_to_wake_a_keeper"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Keeper's Own Shield",
+          "slot": "off_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 21,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 12,
+            "parry_rating": 9
+          },
+          "armor_value": 687,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_01",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 80
+        },
+        {
+          "name": "Keeper's Own Breeches",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 29,
+            "agility": 18
+          },
+          "secondary_stats": {
+            "defense_rating": 17,
+            "parry_rating": 11
+          },
+          "armor_value": 221,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Keeper's Own Gloves",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 39
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "mg_there_were_two_of_us",
+      "title": "There Were Two of Us",
+      "giver_npc_id": "mg_remulos",
+      "zone": "moonglade",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Long ago the elves loved the moon in the water so well that it began to believe them. It got up. They were afraid of what they'd made, so they caught it, and they drowned it, and they locked it in under the lake and never spoke of it again. The sleepers' door, the dream behind the arch and the water running over are all one creature trying to get somebody to look at it. It's awake, and most of its chains have gone, and if it rises there'll be two moons and one sky. Go down to the bottom of the Drowned Moon with everybody you've got, and put the Other Moon back to sleep.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Other Moon",
+          "count": 1,
+          "zone": "the_drowned_moon:_the_full"
+        }
+      ],
+      "accept_text": "Don't hate it. Get it down all the same. When it's full there'll be nowhere left to stand, so be quick at the end.",
+      "turn_in_text": "It's gone back to sleep. I went to the shore and looked, and there was the moon in the water, going to pieces when the wind blew, exactly as it should.\n\nWe won't lock it in this time. I've asked everybody in the glade to go down to the lake, now and then, of an evening, and look at it. Nobody ever tried that.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mg_the_key_in_her_hand",
+        "mg_it_opens_from_underneath",
+        "mg_the_summer_they_all_came_down"
+      ],
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Second Moon Spear",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 45,
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "attack_power": 47
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25047,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_02",
+          "weapon_damage_min": 157,
+          "weapon_damage_max": 212,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Second Moon Hood",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 45
+          },
+          "armor_value": 93,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_06"
+        },
+        {
+          "name": "Second Moon Grips",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_09"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
     }
   ]
 }

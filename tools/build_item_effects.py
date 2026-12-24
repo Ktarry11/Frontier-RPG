@@ -312,6 +312,18 @@ TABLE = {
     "Ilthalas's Pocket Orrery": ("sp_use", "Aligned Stars", None),
     "The Stopped Clock, Restarted": ("sp_use", "Catching Up", None),
     "Idol of the Last Shape": ("relic_buff", "Every Shape at Once", ("DRUID_CAT", "attack_power")),
+    # Moonglade's three dungeons (23 Dec 2026)
+    "Carpenter's Thumb-Guard": ("ap_use", "Measured Twice", None),
+    "Dose at Bedtime": ("mana_heal", "One Spoonful", None),
+    "Idol of the Long Lie-In": ("relic_buff", "Five More Minutes", ("DRUID_NUKES", "spell_power")),
+    "Seed Nobody Planted": ("hp_proc", "Up Overnight", None),
+    "Totem of the Upside-Down Lake": ("relic_splash", "Falls Both Ways", ("TOTEM_HEAL",)),
+    "Alarm That Didn't Go Off": ("agi_use", "Overslept", None),
+    "Moon in a Hand Mirror": ("sp_use", "Look at Me", None),
+    "Libram of the Lock": ("relic_dmg", "Turned Twice", ("LIB_STRIKE",)),
+    "Lens Ground From the Moon": ("sp_proc", "Burning Glass", None),
+    "Governor Weight": ("tank_use", "Held Level", None),
+    "Sliver of the Other Moon": ("mana_crit", "Second Moonrise", None),
     # Silithus (22 Dec 2026)
     "Tooth From the Third Row": ("ap_use", "Halfway Down", None),
     "Badge With No Name": ("tank_use", "Nobody Moves", None),

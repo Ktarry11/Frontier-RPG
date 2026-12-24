@@ -1557,7 +1557,15 @@ class PortalManager:
                 # The druids' valley (tools/handbuilt_moonglade.py, 18 Nov 2026): one way in, up from the tunnel.
                 (156, 169): ("Timbermaw Tunnel", 12, 38),           # arrive (12,36), at the top of the passage
                 (190, 40): ("Winterspring West", 5, 40),            # the pass, open since 4 Dec 2026: arrive (5,40)
+                (30, 149): ("The Barrow Dens", 100, 178),           # the three dungeons (23 Dec 2026)
+                (100, 19): ("The Empty Glade", 100, 176),           # through the Dreaming Arch
+                (100, 93): ("The Drowned Moon", 34, 168),           # down the island's stair
             },
+            "The Barrow Dens": {(100, 185): ("Moonglade", 30, 154)},
+            "The Empty Glade": {(100, 183): ("Moonglade", 100, 25)},
+            "The Drowned Moon": {(34, 175): ("Moonglade", 100, 97),
+                                 (186, 150): ("The Drowned Moon: The Full", 92, 176)},       # down again
+            "The Drowned Moon: The Full": {(92, 183): ("The Drowned Moon", 186, 143)},
             "Southshore": {
                 # Its own map since 17 Nov 2026 (tools/handbuilt_southshore.py); the gate on the trunk road.
                 (48, 1): ("Western Hillsbrad", 94, 125),            # arrive (94,123), on the road clear of the gatehouse

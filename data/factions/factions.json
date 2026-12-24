@@ -3638,6 +3638,25 @@
         "capstones": {},
         "zones": [],
         "also": [
+          "wq_the_quiet_shore",
+          "wq_wards_that_still_work",
+          "wq_what_the_dead_want",
+          "wq_archmage_vaelthas",
+          "wq_a_highborne_locket",
+          "wq_wisps_in_the_nests",
+          "wq_old_moonfeather",
+          "wq_growing_too_fast",
+          "wq_the_border_sentries",
+          "ugx_not_on_the_list",
+          "ugx_where_the_dirt_goes",
+          "six_the_pass_is_open",
+          "six_dont_say_it_back",
+          "six_eleven_plants",
+          "six_something_older",
+          "six_the_last_fire",
+          "six_under_arrest",
+          "six_shut",
+          "six_ten_thousand_words",
           "mg_the_way_up",
           "mg_welcome_to_nighthaven",
           "mg_a_lantern_for_the_longhouse",
@@ -3657,25 +3676,15 @@
           "mg_the_same_dream",
           "mg_seedlings_for_the_sanctuary",
           "mg_what_is_waking",
-          "wq_the_quiet_shore",
-          "wq_wards_that_still_work",
-          "wq_what_the_dead_want",
-          "wq_archmage_vaelthas",
-          "wq_a_highborne_locket",
-          "wq_wisps_in_the_nests",
-          "wq_old_moonfeather",
-          "wq_growing_too_fast",
-          "wq_the_border_sentries",
-          "ugx_not_on_the_list",
-          "ugx_where_the_dirt_goes",
-          "six_the_pass_is_open",
-          "six_dont_say_it_back",
-          "six_eleven_plants",
-          "six_something_older",
-          "six_the_last_fire",
-          "six_under_arrest",
-          "six_shut",
-          "six_ten_thousand_words"
+          "mg_out_of_bed",
+          "mg_nineteen_in_the_book",
+          "mg_it_opens_from_underneath",
+          "mg_somebody_to_stop",
+          "mg_the_summer_they_all_came_down",
+          "mg_it_knows_my_step",
+          "mg_two_moons_pulling",
+          "mg_the_key_in_her_hand",
+          "mg_there_were_two_of_us"
         ]
       },
       "rewards": {
@@ -3733,7 +3742,16 @@
         "Dr. Ingrid Sandvik, who studied sleep in Trondheim for twenty years, has been recording what the Wakened dream with the Circle's help, and her transcripts frighten Remulos more than anything in the Barrow Dens. The transplants dream of their own world in perfect detail, streets and kitchens and faces, and the details don't fade the way memories do. They grow sharper with every night that passes. Somewhere in the Dream, something is keeping Earth exactly as it was.",
         "Danny Kowalczyk, who left a wife and two boys in Buffalo, tries every night to fall asleep the right way and wake up back there. Ingrid tells him it doesn't work like that. The Circle has never told him that a few of the Barrow sleepers have described a city beside a great lake, with snow on its streets, in more detail than any of them could possibly know.",
         "What's waking in Moonglade may be the Dream itself, learning to dream differently, or it may be whatever pushed. Remulos doesn't know whether it's a danger or a gift. He has asked the people the Circle trusts most to stand with the Wakened while he finds out, and to keep Danny away from the Barrow Dens."
-      ]
+      ],
+      "dungeon_rep": {
+        "_comment": "The Barrow Dens and the Drowned Moon.",
+        "per_boss": 75,
+        "dungeons": [
+          "The Barrow Dens",
+          "The Drowned Moon",
+          "The Drowned Moon: The Full"
+        ]
+      }
     },
     "the_wakened": {
       "name": "The Wakened",
@@ -3761,17 +3779,6 @@
         "capstones": {},
         "zones": [],
         "also": [
-          "mg_the_first_morning",
-          "mg_the_last_thing_you_remember",
-          "mg_a_carving_for_danny",
-          "mg_the_man_who_wants_to_sleep",
-          "mg_waking_badly",
-          "mg_the_night_watch",
-          "mg_something_to_grow",
-          "mg_what_the_sleepers_say",
-          "mg_a_doctor_and_a_keeper",
-          "mg_the_ones_who_dont_wake",
-          "mg_iron_from_nothing",
           "mq_nobody_sleeps",
           "mq2_paths_in_the_dark",
           "mq2_the_lookout",
@@ -3787,7 +3794,22 @@
           "mq6_kill_gazzik",
           "mq6_the_matriarch",
           "mq7_the_last_fire",
-          "mq7_eyes_on_the_foot"
+          "mq7_eyes_on_the_foot",
+          "mg_the_first_morning",
+          "mg_the_last_thing_you_remember",
+          "mg_a_carving_for_danny",
+          "mg_the_man_who_wants_to_sleep",
+          "mg_waking_badly",
+          "mg_the_night_watch",
+          "mg_something_to_grow",
+          "mg_what_the_sleepers_say",
+          "mg_a_doctor_and_a_keeper",
+          "mg_the_ones_who_dont_wake",
+          "mg_iron_from_nothing",
+          "mg_nobody_hired_her",
+          "mg_been_at_my_trowels",
+          "mg_the_one_who_got_home",
+          "mg_how_to_wake_a_keeper"
         ]
       },
       "rewards": {
@@ -3845,7 +3867,14 @@
         "Her register has shown her what. The Wakened who dream true don't dream the future out of nowhere. They dream what the sleepers have already seen, a few nights after the sleepers see it, as though the sleepers were scouting the Dream ahead of everyone and the dreamers were catching the echo. The door in the hill is the place the sleepers keep going back to.",
         "Ingrid believes the sleepers are trying to tell the rest of them something, and that the door is part of the message. The Circle's wardens say the sleepers have begun speaking in the same rhythm. Ingrid has recorded it, and inside the rhythm, very faintly, there are words in English, Norwegian, Mandarin and Yoruba, saying the same thing in each.",
         "She has told the Wakened's closest friends what the words are, and asked them not to repeat it, even to the Circle, until she's certain. It's a set of directions. It describes the way to a door in a hill, and in every language it ends with an instruction not to open it yet."
-      ]
+      ],
+      "dungeon_rep": {
+        "_comment": "The Empty Glade.",
+        "per_boss": 75,
+        "dungeons": [
+          "The Empty Glade"
+        ]
+      }
     },
     "feathermoon_sentinels": {
       "name": "The Feathermoon Sentinels",

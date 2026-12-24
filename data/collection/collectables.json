@@ -21336,6 +21336,728 @@
       "needs_art": false
     },
     {
+      "id": "form_md_bedside_shade",
+      "name": "Charm of the Bedside Shade",
+      "kind": "form",
+      "price": 2800000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Bedside Shade.",
+      "effect": {
+        "form_id": "form_md_bedside_shade",
+        "form_name": "Bedside Shade",
+        "sprite": "assets/creatures/md_bedside_shade.png",
+        "worn_by": [
+          "Bedside Shade"
+        ]
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_md_bedside_shade",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_blind_eel",
+      "name": "Charm of the Blind Cave Eel",
+      "kind": "form",
+      "price": 2760000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Blind Cave Eel.",
+      "effect": {
+        "form_id": "form_md_blind_eel",
+        "form_name": "Blind Cave Eel",
+        "sprite": "assets/creatures/md_blind_eel.png",
+        "worn_by": [
+          "Blind Cave Eel"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_blind_eel",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_bristle",
+      "name": "Charm of Mother Bristle",
+      "kind": "form",
+      "price": 6640000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Mother Bristle, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_bristle",
+        "form_name": "Mother Bristle",
+        "sprite": "assets/creatures/md_boss_bristle.png",
+        "worn_by": [
+          "Mother Bristle"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_md_boss_bristle",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_door",
+      "name": "Charm of The Door",
+      "kind": "form",
+      "price": 6750000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Door, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_door",
+        "form_name": "The Door",
+        "sprite": "assets/creatures/md_boss_door.png",
+        "worn_by": [
+          "The Door"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_door",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_duskmantle",
+      "name": "Charm of Selwyn Duskmantle",
+      "kind": "form",
+      "price": 4750000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Selwyn Duskmantle, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_duskmantle",
+        "form_name": "Selwyn Duskmantle",
+        "sprite": "assets/creatures/md_boss_duskmantle.png",
+        "worn_by": [
+          "Selwyn Duskmantle"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_duskmantle",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_fish",
+      "name": "Charm of The Fish That Listened",
+      "kind": "form",
+      "price": 4360000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Fish That Listened, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_fish",
+        "form_name": "The Fish That Listened",
+        "sprite": "assets/creatures/md_boss_fish.png",
+        "worn_by": [
+          "The Fish That Listened"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_fish",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_garden",
+      "name": "Charm of Nobody's Garden",
+      "kind": "form",
+      "price": 3680000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Nobody's Garden, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_garden",
+        "form_name": "Nobody's Garden",
+        "sprite": "assets/creatures/md_boss_garden.png",
+        "worn_by": [
+          "Nobody's Garden"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_garden",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_guest",
+      "name": "Charm of The Moon's Guest",
+      "kind": "form",
+      "price": 5850000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Moon's Guest, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_guest",
+        "form_name": "The Moon's Guest",
+        "sprite": "assets/creatures/md_boss_guest.png",
+        "worn_by": [
+          "The Moon's Guest"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_guest",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_hollin",
+      "name": "Charm of Old Hollin",
+      "kind": "form",
+      "price": 4890000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Hollin, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_hollin",
+        "form_name": "Old Hollin",
+        "sprite": "assets/creatures/md_boss_hollin.png",
+        "worn_by": [
+          "Old Hollin"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_hollin",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_ilsaveth",
+      "name": "Charm of High Priestess Ilsaveth",
+      "kind": "form",
+      "price": 6940000,
+      "rarity": "epic",
+      "blurb": "Walk the map as High Priestess Ilsaveth, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_ilsaveth",
+        "form_name": "High Priestess Ilsaveth",
+        "sprite": "assets/creatures/md_boss_ilsaveth.png",
+        "worn_by": [
+          "High Priestess Ilsaveth"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_md_boss_ilsaveth",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_lake",
+      "name": "Charm of The Lake, Overhead",
+      "kind": "form",
+      "price": 4510000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Lake, Overhead, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_lake",
+        "form_name": "The Lake, Overhead",
+        "sprite": "assets/creatures/md_boss_lake.png",
+        "worn_by": [
+          "The Lake, Overhead"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_lake",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_long_way",
+      "name": "Charm of The Long Way Round",
+      "kind": "form",
+      "price": 5840000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Long Way Round, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_long_way",
+        "form_name": "The Long Way Round",
+        "sprite": "assets/creatures/md_boss_long_way.png",
+        "worn_by": [
+          "The Long Way Round"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_long_way",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_mirror",
+      "name": "Charm of The Mirror-Wright",
+      "kind": "form",
+      "price": 5990000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Mirror-Wright, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_mirror",
+        "form_name": "The Mirror-Wright",
+        "sprite": "assets/creatures/md_boss_mirror.png",
+        "worn_by": [
+          "The Mirror-Wright"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_mirror",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_moondream",
+      "name": "Charm of The Moon's Dream of Itself",
+      "kind": "form",
+      "price": 4230000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Moon's Dream of Itself, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_moondream",
+        "form_name": "The Moon's Dream of Itself",
+        "sprite": "assets/creatures/md_boss_moondream.png",
+        "worn_by": [
+          "The Moon's Dream of Itself"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_md_boss_moondream",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_nineteen",
+      "name": "Charm of The Nineteen",
+      "kind": "form",
+      "price": 4940000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Nineteen, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_nineteen",
+        "form_name": "The Nineteen",
+        "sprite": "assets/creatures/md_boss_nineteen.png",
+        "worn_by": [
+          "The Nineteen"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_nineteen",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_nurse",
+      "name": "Charm of The Night Nurse",
+      "kind": "form",
+      "price": 6020000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Night Nurse, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_nurse",
+        "form_name": "The Night Nurse",
+        "sprite": "assets/creatures/md_boss_nurse.png",
+        "worn_by": [
+          "The Night Nurse"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_nurse",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_other_moon",
+      "name": "Charm of The Other Moon",
+      "kind": "form",
+      "price": 6690000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Other Moon, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_other_moon",
+        "form_name": "The Other Moon",
+        "sprite": "assets/creatures/md_boss_other_moon.png",
+        "worn_by": [
+          "The Other Moon"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_other_moon",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_remulos",
+      "name": "Charm of Keeper Remulos, Asleep",
+      "kind": "form",
+      "price": 6880000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Keeper Remulos, Asleep, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_remulos",
+        "form_name": "Keeper Remulos, Asleep",
+        "sprite": "assets/creatures/md_boss_remulos.png",
+        "worn_by": [
+          "Keeper Remulos, Asleep"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_remulos",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_stair_keeper",
+      "name": "Charm of The Stair-Keeper",
+      "kind": "form",
+      "price": 4230000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Stair-Keeper, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_stair_keeper",
+        "form_name": "The Stair-Keeper",
+        "sprite": "assets/creatures/md_boss_stair_keeper.png",
+        "worn_by": [
+          "The Stair-Keeper"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_stair_keeper",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_thornwake",
+      "name": "Charm of Warden Thornwake",
+      "kind": "form",
+      "price": 6820000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Warden Thornwake, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_thornwake",
+        "form_name": "Warden Thornwake",
+        "sprite": "assets/creatures/md_boss_thornwake.png",
+        "worn_by": [
+          "Warden Thornwake"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_md_boss_thornwake",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_tide_engine",
+      "name": "Charm of The Tide Engine",
+      "kind": "form",
+      "price": 7360000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Tide Engine, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_tide_engine",
+        "form_name": "The Tide Engine",
+        "sprite": "assets/creatures/md_boss_tide_engine.png",
+        "worn_by": [
+          "The Tide Engine"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_md_boss_tide_engine",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_went_back",
+      "name": "Charm of The Man Who Went Back to Sleep",
+      "kind": "form",
+      "price": 4910000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Man Who Went Back to Sleep, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_went_back",
+        "form_name": "The Man Who Went Back to Sleep",
+        "sprite": "assets/creatures/md_boss_went_back.png",
+        "worn_by": [
+          "The Man Who Went Back to Sleep"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_went_back",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_boss_ysolde",
+      "name": "Charm of Ysolde, Warden of Nobody",
+      "kind": "form",
+      "price": 4920000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Ysolde, Warden of Nobody, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_md_boss_ysolde",
+        "form_name": "Ysolde, Warden of Nobody",
+        "sprite": "assets/creatures/md_boss_ysolde.png",
+        "worn_by": [
+          "Ysolde, Warden of Nobody"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_boss_ysolde",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_dream_hound",
+      "name": "Charm of the Green Dream Hound",
+      "kind": "form",
+      "price": 2470000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Green Dream Hound.",
+      "effect": {
+        "form_id": "form_md_dream_hound",
+        "form_name": "Green Dream Hound",
+        "sprite": "assets/creatures/md_dream_hound.png",
+        "worn_by": [
+          "Green Dream Hound"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_dream_hound",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_dreamt_stag",
+      "name": "Charm of the Dreamt Stag",
+      "kind": "form",
+      "price": 2730000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Dreamt Stag.",
+      "effect": {
+        "form_id": "form_md_dreamt_stag",
+        "form_name": "Dreamt Stag",
+        "sprite": "assets/creatures/md_dreamt_stag.png",
+        "worn_by": [
+          "Dreamt Stag"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_md_dreamt_stag",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_dreamt_treant",
+      "name": "Charm of the Dreamt Treant",
+      "kind": "form",
+      "price": 2530000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Dreamt Treant.",
+      "effect": {
+        "form_id": "form_md_dreamt_treant",
+        "form_name": "Dreamt Treant",
+        "sprite": "assets/creatures/md_dreamt_treant.png",
+        "worn_by": [
+          "Dreamt Treant"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_md_dreamt_treant",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_drowned_novice",
+      "name": "Charm of the Drowned Novice",
+      "kind": "form",
+      "price": 3260000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Drowned Novice.",
+      "effect": {
+        "form_id": "form_md_drowned_novice",
+        "form_name": "Drowned Novice",
+        "sprite": "assets/creatures/md_drowned_novice.png",
+        "worn_by": [
+          "Drowned Novice"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_md_drowned_novice",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_drowned_sentinel",
+      "name": "Charm of the Drowned Sentinel",
+      "kind": "form",
+      "price": 3470000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Drowned Sentinel.",
+      "effect": {
+        "form_id": "form_md_drowned_sentinel",
+        "form_name": "Drowned Sentinel",
+        "sprite": "assets/creatures/md_drowned_sentinel.png",
+        "worn_by": [
+          "Drowned Sentinel"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_md_drowned_sentinel",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_drowsing_drake",
+      "name": "Charm of the Drowsing Drake",
+      "kind": "form",
+      "price": 2460000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Drowsing Drake.",
+      "effect": {
+        "form_id": "form_md_drowsing_drake",
+        "form_name": "Drowsing Drake",
+        "sprite": "assets/creatures/md_drowsing_drake.png",
+        "worn_by": [
+          "Drowsing Drake"
+        ]
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_md_drowsing_drake",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_empty_robe",
+      "name": "Charm of the Empty Robe",
+      "kind": "form",
+      "price": 3110000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Empty Robe.",
+      "effect": {
+        "form_id": "form_md_empty_robe",
+        "form_name": "Empty Robe",
+        "sprite": "assets/creatures/md_empty_robe.png",
+        "worn_by": [
+          "Empty Robe"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_empty_robe",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_lock_warden",
+      "name": "Charm of the Lock Warden",
+      "kind": "form",
+      "price": 2950000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Lock Warden.",
+      "effect": {
+        "form_id": "form_md_lock_warden",
+        "form_name": "Lock Warden",
+        "sprite": "assets/creatures/md_lock_warden.png",
+        "worn_by": [
+          "Lock Warden"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_lock_warden",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_low_bear",
+      "name": "Charm of the Low Bear",
+      "kind": "form",
+      "price": 3470000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Low Bear.",
+      "effect": {
+        "form_id": "form_md_low_bear",
+        "form_name": "Low Bear",
+        "sprite": "assets/creatures/md_low_bear.png",
+        "worn_by": [
+          "Low Bear"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_md_low_bear",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_moonwater",
+      "name": "Charm of the Living Moonwater",
+      "kind": "form",
+      "price": 2500000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Living Moonwater.",
+      "effect": {
+        "form_id": "form_md_moonwater",
+        "form_name": "Living Moonwater",
+        "sprite": "assets/creatures/md_moonwater.png",
+        "worn_by": [
+          "Living Moonwater"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_md_moonwater",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_pale_crayfish",
+      "name": "Charm of the Pale Crayfish",
+      "kind": "form",
+      "price": 2650000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Pale Crayfish.",
+      "effect": {
+        "form_id": "form_md_pale_crayfish",
+        "form_name": "Pale Crayfish",
+        "sprite": "assets/creatures/md_pale_crayfish.png",
+        "worn_by": [
+          "Pale Crayfish"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_pale_crayfish",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_pillow_root",
+      "name": "Charm of the Pillow Root",
+      "kind": "form",
+      "price": 2870000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Pillow Root.",
+      "effect": {
+        "form_id": "form_md_pillow_root",
+        "form_name": "Pillow Root",
+        "sprite": "assets/creatures/md_pillow_root.png",
+        "worn_by": [
+          "Pillow Root"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_md_pillow_root",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_pollen_thought",
+      "name": "Charm of the Drifting Thought",
+      "kind": "form",
+      "price": 3310000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Drifting Thought.",
+      "effect": {
+        "form_id": "form_md_pollen_thought",
+        "form_name": "Drifting Thought",
+        "sprite": "assets/creatures/md_pollen_thought.png",
+        "worn_by": [
+          "Drifting Thought"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_pollen_thought",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_sleepwalker",
+      "name": "Charm of the Barefoot Druid",
+      "kind": "form",
+      "price": 2840000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Barefoot Druid.",
+      "effect": {
+        "form_id": "form_md_sleepwalker",
+        "form_name": "Barefoot Druid",
+        "sprite": "assets/creatures/md_sleepwalker.png",
+        "worn_by": [
+          "Barefoot Druid"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_sleepwalker",
+      "needs_art": false
+    },
+    {
+      "id": "form_md_sleepwalker_b",
+      "name": "Charm of the Sleepwalking Wakened",
+      "kind": "form",
+      "price": 2290000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Sleepwalking Wakened.",
+      "effect": {
+        "form_id": "form_md_sleepwalker_b",
+        "form_name": "Sleepwalking Wakened",
+        "sprite": "assets/creatures/md_sleepwalker_b.png",
+        "worn_by": [
+          "Sleepwalking Wakened"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_md_sleepwalker_b",
+      "needs_art": false
+    },
+    {
       "id": "form_mountain_giant_granite",
       "name": "Charm of the Frostmaul Giant",
       "kind": "form",

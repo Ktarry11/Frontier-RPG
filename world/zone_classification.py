@@ -131,6 +131,9 @@ DUNGEONS = [
     "Maraudon: The Wicked Grotto", "Maraudon: Foulspore Cavern", "Maraudon: Earth Song Falls",   # Desolace South's,
     "Dire Maul: The Warpwood Quarter", "Dire Maul: The Capital Gardens", "Dire Maul: The Gordok Commons",
     "Dire Maul: The Evening Before",         # the High Wilderness's, 58-60, four runs off one mouth (21 Dec 2026)
+    "The Barrow Dens", "The Empty Glade",    # Moonglade's, 58-60 (23 Dec 2026)
+    "The Drowned Moon: The Full",            # its third's lower floor
+    "The Drowned Moon",                      # under Lake Elune'ara, 60 only
     "Tin Tamat",                             # under the Drowned Dunes, the buried town, 58-60 (22 Dec 2026)
     "The Hive's Throat: The Hundred Mouths",   # its lower floor
     "The Hive's Throat",                     # under the Hivelands, 60 only (22 Dec 2026)

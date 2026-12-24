@@ -34,8 +34,8 @@ _ENTRANCE = re.compile(
     # Un'Goro: the hive's hole down into the Understory, and the lava tube's mouth
     r"fe_hive_mound|st_lava_tube_mouth|"
     # the dungeons and lifts whose own fronts stand on their doors: the Meridian Athenaeum and the Undercroft, the
-    # Coral Throne, the Drowned Lantern, Tin Tamat, and the World Tree's lifts
-    r"ae_academy|cs_chained_gate|dc_throne_door|ab_lantern_door|sf_tunnel_mouth|gs_rope_lift|wt_great_lift|"
+    # Coral Throne, the Drowned Lantern, Tin Tamat, Moonglade's three, and the World Tree's lifts
+    r"mg_barrow_door|mg_dreaming_arch|mg_island|ae_academy|cs_chained_gate|dc_throne_door|ab_lantern_door|sf_tunnel_mouth|gs_rope_lift|wt_great_lift|"
     # the deep gate in Timbermaw Hold's basin: the Rotroot Deeps
     r"tm_deep_gate)"
 )

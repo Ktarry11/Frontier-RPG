@@ -20,6 +20,9 @@
     "Prince Tortheldrin": "hb_pylonglass_girdle",
     "King Gordok": "hb_breastplate_of_the_challenger",
     "Prince Tortheldrin, the Evening Before": "hb_evening_dyed_vestments",
+    "The Door": "hb_threshold_stompers",
+    "The Moon's Dream of Itself": "hb_mantle_of_the_second_silver",
+    "The Other Moon": "hb_hood_of_the_drowned_moon",
     "The Mayor of Tin Tamat": "hb_kassoums_silver_chain",
     "The Throat": "hb_voiceless_plate",
     "The Arbiter of Kinds": "hb_seal_of_an_unsorted_kind",
@@ -7295,6 +7298,77 @@
       "identity": "caster",
       "icon_id": "gear_epic_chest_cloth_1",
       "heroic_only": "Prince Tortheldrin, the Evening Before",
+      "bound": true
+    },
+    "hb_threshold_stompers": {
+      "name": "Threshold Stompers",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 16
+      },
+      "secondary_stats": {
+        "attack_power": 43,
+        "haste": 13
+      },
+      "armor_value": 464,
+      "required_level": 60,
+      "sell_price": 14852,
+      "flavor_text": "They were nailed to the bottom of the Door, side by side, facing out.",
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_hx_reserve_plate_feet",
+      "heroic_only": "The Door",
+      "bound": true
+    },
+    "hb_mantle_of_the_second_silver": {
+      "name": "Mantle of the Second Silver",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "spell_power": 50
+      },
+      "armor_value": 118,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "It catches the light even when there isn't any. Lethiel says that her grandmother had a song about it.",
+      "identity": "caster",
+      "icon_id": "gear_epic_hx_reserve_cloth_shoulder",
+      "heroic_only": "The Moon's Dream of Itself",
+      "bound": true
+    },
+    "hb_hood_of_the_drowned_moon": {
+      "name": "Hood of the Drowned Moon",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 20,
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "attack_power": 39
+      },
+      "armor_value": 236,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "From the front it's a hood. From behind, anybody walking after you will swear that the moon's come out.",
+      "identity": "wildheart",
+      "icon_id": "gear_epic_hx_reserve_leather_helm",
+      "heroic_only": "The Other Moon",
       "bound": true
     },
     "hb_kassoums_silver_chain": {

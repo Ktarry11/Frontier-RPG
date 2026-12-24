@@ -178,11 +178,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 7,
-            "intellect": 6
+            "spirit": 9,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 30
+            "healing_power": 23,
+            "crit_chance_spell": 6
           },
           "armor_value": 125,
           "required_level": 57,
@@ -658,11 +659,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 5
+            "agility": 10,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 21
+            "attack_power": 14,
+            "hit_rating": 5
           },
           "armor_value": 102,
           "required_level": 57,
@@ -2803,11 +2805,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 11,
-            "intellect": 11
+            "spirit": 9,
+            "intellect": 9
           },
           "secondary_stats": {
-            "healing_power": 30
+            "healing_power": 28,
+            "crit_chance_spell": 7
           },
           "armor_value": 74,
           "required_level": 58,
@@ -3252,10 +3255,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 17
           },
           "secondary_stats": {
-            "spell_power": 23
+            "crit_chance_spell": 7,
+            "haste": 6
           },
           "armor_value": 51,
           "required_level": 57,
@@ -3321,11 +3325,12 @@
           "weapon_type": "bow",
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 7,
-            "intellect": 5
+            "agility": 9,
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 15,
+            "haste": 5
           },
           "armor_value": 0,
           "required_level": 57,
