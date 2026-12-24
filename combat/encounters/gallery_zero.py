@@ -145,12 +145,12 @@ class TheCounterpart(GalleryBoss):
     OPEN = "The Counterpart turns its blank face toward you, and you see yourselves in it."
     PHASE_LINES = ("The Counterpart splits down its middle, and both halves stand up.",
                    "The Counterpart splits again. Every facet of it shows a different one of you.")
-    MECHS = [M("blow", "Facet Edge", every=4, at="tank", turns=2, power=0.85, school="arcane",
+    MECHS = [M("blow", "Facet Edge", every=4, at="tank", turns=2, power=1.3, school="arcane",
                answer="defensive cooldown"),
-             M("spread", "Refraction", every=4, power=0.04, school="arcane", dispel="magic"),
-             M("cast", "Symmetry", every=5, first=5, effect="aoe", power=0.55, school="arcane", window=2),
-             M("timer", "Every Face at Once", phase=3, after=4, per=8, cap=6),
-             M("soak", "All of You at Once", every=7, turns=2, power=1.5, school="arcane")]
+             M("spread", "Refraction", every=4, power=0.08, school="arcane", dispel="magic"),
+             M("cast", "Symmetry", every=5, first=5, effect="aoe", power=0.75, school="arcane", window=2),
+             M("timer", "Every Face at Once", phase=2, after=4, per=8, cap=6),
+             M("soak", "All of You at Once", every=6, turns=2, power=2.4, school="arcane")]
     SHORT = {"name": "Two Halves", "turns": 5, "guard": 0.9, "reward": 0.3, "open": "Missing a Piece",
              "job": "bring both halves down within 2 turns of each other"}
     HALF_HP, HALF_GRACE, HALF_MEND, HALF_BURST = 0.05, 2, 0.04, 0.6
@@ -176,7 +176,7 @@ class TheCounterpart(GalleryBoss):
     def short_start(self):
         self.alone = 0
         for side in ("Left", "Right"):
-            for m in self.summon("Grown Copy", 1, role="half", hp=self.HALF_HP, damage=0.8, row="front"):
+            for m in self.summon("Grown Copy", 1, role="half", hp=self.HALF_HP, damage=1.6, row="front"):
                 m.name = f"{side} Half"
 
     def short_done(self):
@@ -191,7 +191,7 @@ class TheCounterpart(GalleryBoss):
         if self.alone >= self.HALF_GRACE:
             self.alone = 0
             other = "Right" if up[0].name.startswith("Left") else "Left"
-            for m in self.summon("Grown Copy", 1, role="half", hp=self.HALF_HP, damage=0.8, row="front"):
+            for m in self.summon("Grown Copy", 1, role="half", hp=self.HALF_HP, damage=1.6, row="front"):
                 m.name = f"{other} Half"
                 m.current_health = m.max_health // 2
             self.say(f"Two Halves: the {up[0].name} reaches into the dust and pulls the other one back up.")
@@ -233,7 +233,7 @@ class TheCounterpart(GalleryBoss):
             pool = self.allies()
             if pool:
                 who = random.choice(pool)
-                made = self.summon("Grown Copy", 1, role="copy", hp=self.COPY_HP, damage=0.8, row="front")
+                made = self.summon("Grown Copy", 1, role="copy", hp=self.COPY_HP, damage=1.6, row="front")
                 if made:
                     made[0].name = f"Copy of {who.name}"
                     self.copies.append((made[0], who.name, 0))

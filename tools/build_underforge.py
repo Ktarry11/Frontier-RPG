@@ -48,7 +48,7 @@ THRUNDVAR = "Thrundvar, the Engine That Hungers"
 BOSSES = [SKARNVALD, VEYTHRAR, SENTINEL, CALYX, CORVANE, ILVANE, THRUNDVAR]
 ISSELT, BRANNOC, KAEDRIS = "Isselt the Grafted", "Brannoc the Grafted", "Lancer Prime Kaedris"
 #: what only a fight calls in (the Grafted come in with Corvane; the conduits with the Engine)
-ADDS = (ISSELT, BRANNOC, "Storm-Fed Conduit")
+ADDS = (ISSELT, BRANNOC, "Storm-Fed Conduit", "The Steel Seal", "The Spell Seal", "The Great Drum")
 #: the optional boss: a real boss (he drops his own pool, entities/boss_loot), off the way to the Storm Heart
 OPTIONAL = (KAEDRIS,)
 
@@ -174,6 +174,9 @@ ROWS = {
         dmg("Charge of the First House", 230, 5, "nature", rider=STUN),
         buff("Formation", 6, {"armor": 500}, 2),
     ], True, "heart"),
+    "The Steel Seal": ("elemental_bruiser", [buff("Holds the Gate", 99, {"armor": 0}, 1)], False, "add"),
+    "The Spell Seal": ("elemental_bruiser", [buff("Holds the Gate", 99, {"armor": 0}, 1)], False, "add"),
+    "The Great Drum": ("elemental_bruiser", [buff("Still Ringing", 99, {"armor": 0}, 1)], False, "add"),
     "Storm-Fed Conduit": ("elemental_bruiser", [
         dmg("Arc", 200, 0, "nature"),
         dmg("Overspill", 120, 4, "nature", is_aoe=True),
@@ -202,7 +205,8 @@ SPRITE = {SKARNVALD: "uf_skarnvald", VEYTHRAR: "uf_veythrar", SENTINEL: "uf_foun
           "Forge Slag Crawler": "uf_slag_crawler", "Crystal-Grafted Apprentice": "uf_grafted_apprentice",
           "Molten Shard": "uf_molten_shard", "Ghost of the First House": "uf_first_house_ghost",
           "First House Lancer": "uf_first_house_lancer", "Storm-Fed Conduit": "uf_conduit",
-          "Living Lightning": "uf_living_lightning", "Hunger-Wrought": "uf_hunger_wrought"}
+          "Living Lightning": "uf_living_lightning", "Hunger-Wrought": "uf_hunger_wrought",
+          "The Steel Seal": "uf_steel_seal", "The Spell Seal": "uf_spell_seal", "The Great Drum": "uf_great_drum"}
 
 #: the raid's maps (tools/handbuilt_underforge.py), and which creatures walk each
 MAPS = {"breach": "The Underforge of the First House", "watch": "The Underforge: The Thanes' Watch",

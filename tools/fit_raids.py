@@ -28,11 +28,14 @@ os.chdir(ROOT)
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 OUT = ROOT / "data/raids/scale.json"
-ACTIONS = 16
+ACTIONS = 17
 #: where a boss stands in its raid (first ... last) -> the share of fights a careful item level 69 party should win
 WIN_FIRST, WIN_LAST = 0.75, 0.35
 #: a raid's gatekeeper, half a boss: shorter, and most parties get past it
 MINI = {"Doorwatch Colossus": (9, 0.9), "Lancer Prime Kaedris": (12, 0.75)}
+#: a scripted hit is never scaled past this: at more, one missed interrupt is the whole party on the floor. A boss that
+#: needs to be harder than that is made harder with its ordinary attacks, which a tank and a healer can answer
+HITS_CAP = 2.2
 TRASH_ACTIONS, TRASH_WIN = 5, 0.95
 UF, SC = "The Underforge of the First House", "The Sunless Call"
 RAIDS = {
@@ -102,6 +105,11 @@ def save(name, row, kind="bosses"):
     data = load()                         # read again: another raid's fit may be running beside this one
     data.setdefault(kind, {})[name] = {k: round(v, 3) for k, v in row.items()}
     OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def split(x):
+    """One damage dial -> (scripted hits, ordinary attacks)."""
+    return min(x, HITS_CAP), x
 
 
 def curve(seen, want):
@@ -176,7 +184,7 @@ def fit(rig, zone, names, want, fights):
     R.scale("x", "health")
     row = dict(R._SCALE.get(name) or {"health": 4.0, "hits": 1.0, "kit": 1.0})
     R._SCALE[name] = row
-    lo, hi = 0.2, 6.0
+    lo, hi = 0.6, 4.4          # past that a swing that isn't physical takes half a tank at once
     # 1. health: with its damage low enough that the party lives to finish
     keep = row["hits"], row["kit"]
     row["hits"], row["kit"] = min(1.0, keep[0]) * 0.6, min(1.0, keep[1]) * 0.6
@@ -187,7 +195,7 @@ def fit(rig, zone, names, want, fights):
     seen = []
     for _step in range(6):
         x = (lo * hi) ** 0.5
-        row["hits"] = row["kit"] = x
+        row["hits"], row["kit"] = split(x)
         w, d, acts = rig.many(zone, names, 69, fights, start=10)
         seen.append((x, w))
         print(f"   {name}: health x{row['health']:.2f} damage x{x:.2f}: wins {w:.0%}, {d:.1f} dead, {acts:.0f} actions", flush=True)
@@ -196,7 +204,7 @@ def fit(rig, zone, names, want, fights):
             hi = max(hi, x * 1.05)
         else:
             hi = x
-    row["hits"] = row["kit"] = curve(seen, want)
+    row["hits"], row["kit"] = split(min(4.2, curve(seen, want)))
     return row
 
 
@@ -206,13 +214,14 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--fights", type=int, default=8)
     ap.add_argument("--trash", action="store_true", help="only the raid's ordinary creatures")
+    ap.add_argument("--bosses", action="store_true", help="only its bosses")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--report", action="store_true")
     a = ap.parse_args()
     rig = Rig()
     for raid in a.raid.split(","):
         zone, bosses = RAIDS[raid]
-        if a.trash or not (a.only or a.report or raid == "leviathans"):
+        if a.trash or not (a.only or a.report or a.bosses or raid == "leviathans"):
             row = fit_trash(rig, raid, zone, max(2, a.fights // 3))
             if not a.dry_run:
                 save(raid, row, "trash")
