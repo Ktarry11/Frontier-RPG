@@ -282,6 +282,9 @@ class TalentTreeScreen:
             self._close()
             return
 
+        if self.character is None:               # opened with nobody chosen: only Back does anything
+            return
+
         if self.reset_button.collidepoint(mouse_x, mouse_y):
             self._reset_all_talents()
             return

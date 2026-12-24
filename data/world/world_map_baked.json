@@ -523,6 +523,12 @@
        "continent": "kalimdor"
       },
       {
+       "to": "The Underbed",
+       "x": 25,
+       "y": 67,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Valley of Trials",
        "x": 28,
        "y": 150,
@@ -781,6 +787,12 @@
        "to": "Northern Barrens",
        "x": 150,
        "y": 4,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Underbed",
+       "x": 262,
+       "y": 46,
        "continent": "kalimdor"
       },
       {
@@ -1799,6 +1811,43 @@
       }
      ]
     },
+    "The Underbed": {
+     "w": 200,
+     "h": 156,
+     "levels": [
+      9,
+      14
+     ],
+     "thumb": "the_underbed.png",
+     "ways": [
+      {
+       "to": "The Pumphouse",
+       "x": 30,
+       "y": 16,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Long Drop",
+       "x": 152,
+       "y": 136,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Central Barrens",
+       "x": 4,
+       "y": 96,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Durotar",
+       "x": 196,
+       "y": 96,
+       "continent": "kalimdor"
+      }
+     ]
+    },
     "The Black Strand": {
      "w": 150,
      "h": 120,
@@ -1952,6 +2001,12 @@
        "to": "Scarlet Monastery Grounds",
        "x": 70,
        "y": 29,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Quiet Kingdom",
+       "x": 72,
+       "y": 13,
        "continent": "eastern_kingdoms"
       },
       {
@@ -2220,6 +2275,12 @@
       }
      ],
      "next": [
+      {
+       "to": "The Quiet Kingdom",
+       "x": 78,
+       "y": 44,
+       "continent": "eastern_kingdoms"
+      },
       {
        "to": "Eastern Tirisfal",
        "x": 80,
@@ -3445,6 +3506,43 @@
        "y": 2,
        "continent": "eastern_kingdoms",
        "via": "Flame Crest"
+      }
+     ]
+    },
+    "The Quiet Kingdom": {
+     "w": 208,
+     "h": 164,
+     "levels": [
+      12,
+      16
+     ],
+     "thumb": "the_quiet_kingdom.png",
+     "ways": [
+      {
+       "to": "The Paupers' Vault",
+       "x": 28,
+       "y": 48,
+       "kind": "cave"
+      },
+      {
+       "to": "The King's Second Funeral",
+       "x": 104,
+       "y": 14,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Silverpine North",
+       "x": 4,
+       "y": 112,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Eastern Tirisfal",
+       "x": 204,
+       "y": 112,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -5887,6 +5985,18 @@
    "y": 198,
    "continent": "caelora"
   },
+  "The Paupers' Vault": {
+   "zone": "The Quiet Kingdom",
+   "x": 28,
+   "y": 48,
+   "continent": "eastern_kingdoms"
+  },
+  "The King's Second Funeral": {
+   "zone": "The Quiet Kingdom",
+   "x": 104,
+   "y": 14,
+   "continent": "eastern_kingdoms"
+  },
   "Eclipsed Taurajo": {
    "zone": "The Quillboar Ground",
    "x": 216,
@@ -6084,6 +6194,18 @@
    "x": 196,
    "y": 176,
    "continent": "caelora"
+  },
+  "The Pumphouse": {
+   "zone": "The Underbed",
+   "x": 30,
+   "y": 16,
+   "continent": "kalimdor"
+  },
+  "The Long Drop": {
+   "zone": "The Underbed",
+   "x": 152,
+   "y": 136,
+   "continent": "kalimdor"
   },
   "The Makers' Yard": {
    "zone": "The Unfinished Hills",
@@ -6311,6 +6433,18 @@
    "zone": "Winterspring West",
    "x": 130,
    "y": 152,
+   "continent": "kalimdor"
+  },
+  "Ragefire Chasm: The Drained Lake": {
+   "zone": "Orgrimmar",
+   "x": 34,
+   "y": 184,
+   "continent": "kalimdor"
+  },
+  "Wailing Caverns: The Waking Side": {
+   "zone": "Central Barrens",
+   "x": 75,
+   "y": 223,
    "continent": "kalimdor"
   },
   "The Bloodhoof Approach": {
@@ -6577,6 +6711,12 @@
    "y": 200,
    "continent": "caelora"
   },
+  "The Meridian Athenaeum: Late Returns": {
+   "zone": "The Lenswold",
+   "x": 100,
+   "y": 200,
+   "continent": "caelora"
+  },
   "The Hour That Stuck: Half Past": {
    "zone": "The Stopped Sea",
    "x": 176,
@@ -6617,6 +6757,18 @@
    "zone": "Stonetalon West",
    "x": 96,
    "y": 70,
+   "continent": "kalimdor"
+  },
+  "Scarlet Monastery: The Confessional": {
+   "zone": "Scarlet Monastery Grounds",
+   "x": 50,
+   "y": 13,
+   "continent": "eastern_kingdoms"
+  },
+  "Blackfathom Deeps: The Dry Side": {
+   "zone": "Ashenvale West",
+   "x": 30,
+   "y": 20,
    "continent": "kalimdor"
   },
   "Mazthoril: The Deep Lair": {
@@ -6679,6 +6831,12 @@
    "y": 124,
    "continent": "caelora"
   },
+  "The Gravity Foundry: The Upside Floor": {
+   "zone": "The Ascendant Bastions",
+   "x": 160,
+   "y": 124,
+   "continent": "caelora"
+  },
   "The Ascendant Spire: The Command Spire": {
    "zone": "The Ascendant Bastions",
    "x": 160,
@@ -6727,6 +6885,12 @@
    "y": 16,
    "continent": "eastern_kingdoms"
   },
+  "Uldaman: The Empty Cell": {
+   "zone": "Badlands North",
+   "x": 46,
+   "y": 16,
+   "continent": "eastern_kingdoms"
+  },
   "The Sunless Call: The Rim": {
    "zone": "The Ashen Reach",
    "x": 78,
@@ -6755,6 +6919,12 @@
    "zone": "The Crystalline Underdark",
    "x": 72,
    "y": 80,
+   "continent": "eastern_kingdoms"
+  },
+  "Shadowfang Keep: The Howling Cellar": {
+   "zone": "Silverpine South",
+   "x": 48,
+   "y": 144,
    "continent": "eastern_kingdoms"
   },
   "Scholomance: Lower Halls": {

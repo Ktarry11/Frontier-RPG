@@ -1,0 +1,2152 @@
+{
+  "quests": [
+    {
+      "quest_id": "ub_mind_the_step",
+      "title": "Mind the Step",
+      "giver_npc_id": "razorhill_elder_orc",
+      "zone": "underbed",
+      "level_min": 9,
+      "level_max": 11,
+      "description": "There used to be a ferry on the Southfury, and I've got a cousin on it. It went out one morning, the morning that everything came apart, and it never got to the other side. Well, last week I had a letter from her. She says that she's very well, and that she's under the river. She doesn't mean that she's drowned. She means that there's an under. There's a stair down to it now, over by the west cliffs, and I'm ninety and I've got bad knees. Would you take her these socks?",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ubq_socks",
+          "count": 1,
+          "label": "Take Ulaka's socks down the stair in the west of Durotar, to Captain Mogra in the Underbed"
+        }
+      ],
+      "accept_text": "Tell her that I've done the heels double, because she's hard on a heel.",
+      "turn_in_text": "Oh, she's sent the socks! Look, she's done the heels double. You tell her that I'm wearing them, and I'm not, I'm saving them.\n\nSo you're aboard now, and you're welcome. Don't mind the furniture. Everything that was on the floor's on the ceiling, and we've agreed not to talk about the soup.",
+      "next_quest_id": "ub_the_ferry_is_late",
+      "turn_in_npc_id": "ub_captain",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ubq_socks",
+            "name": "Ulaka's Socks",
+            "description": "Thick grey wool socks. The heels have been done double.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Riverside Staff",
+          "slot": "main_hand",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 531,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_02",
+          "weapon_damage_min": 11,
+          "weapon_damage_max": 16,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Riverside Jerkin",
+          "slot": "chest",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 30,
+          "required_level": 9,
+          "sell_price": 425,
+          "identity": "agility",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Riverside Robe",
+          "slot": "chest",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 15,
+          "required_level": 9,
+          "sell_price": 425,
+          "identity": "caster",
+          "icon_id": "gear_inv_chest_cloth_19"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_message_for_the_bottom",
+      "title": "A Message for the Bottom",
+      "giver_npc_id": "crossroads_runner",
+      "zone": "underbed",
+      "level_min": 10,
+      "level_max": 12,
+      "description": "I've run letters to some odd places, but this one's got me beat. It says, 'Captain Halfkeel, the Second Wind, Bottom of the Southfury.' I thought it was a joke, and then a tauren called Teyra walked in with mud up to her knees and told me how to get there. There's a hole in the east of the Barrens, short of the bridge, and it goes a long way down. I'm not paid enough for down. I'll give you what I'd have got for it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ubq_fare_letter",
+          "count": 1,
+          "label": "Take the letter down the hole in the east of the Barrens, to Captain Mogra in the Underbed"
+        }
+      ],
+      "accept_text": "If there's really a boat down there then I want to hear about it, and if there isn't, I don't.",
+      "turn_in_text": "It's from the ferry company. They'd like to know why we're late.\n\nI'll write back. I'll say that we've had some weather.",
+      "next_quest_id": "ub_the_ferry_is_late",
+      "turn_in_npc_id": "ub_captain",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ubq_fare_letter",
+            "name": "Letter to the Second Wind",
+            "description": "The envelope says 'Bottom of the Southfury'. Somebody's crossed that out, and somebody else has written it back in.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Runner's Hauberk",
+          "slot": "chest",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 52,
+          "required_level": 10,
+          "sell_price": 502,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_03"
+        },
+        {
+          "name": "Runner's Breastplate",
+          "slot": "chest",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 78,
+          "required_level": 10,
+          "sell_price": 502,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_plate11"
+        },
+        {
+          "name": "Runner's Pendant",
+          "slot": "neck",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "armor_value": 0,
+          "required_level": 10,
+          "sell_price": 301,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_the_ferry_is_late",
+      "title": "The Ferry's Late",
+      "giver_npc_id": "ub_captain",
+      "zone": "underbed",
+      "level_min": 9,
+      "level_max": 11,
+      "description": "I've got forty passengers and I had forty-three. When she went over, the stern came off, and it's lying out on the sandbars to the south with three people's luggage in it. I'd go myself, but a captain doesn't leave her ship, and I'm not starting now because it's dry. Go and have a look at it for me. And while you're there, thin out those Dry-Dock Crabs, because they've started on the woodwork.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "underbed",
+          "target_x": 146,
+          "target_y": 122,
+          "radius": 7,
+          "label": "Find the ferry's stern on the Sandbars"
+        },
+        {
+          "type": "kill",
+          "target": "Dry-Dock Crab",
+          "count": 6,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "Follow the river. I know, but you'll see what I mean. It's all still there, it's only the wet that's gone.",
+      "turn_in_text": "There was nobody in it? Then they got out, and if they got out then they walked, and that's good news.\n\nI'll put them down as late. I'm not putting them down as anything else.",
+      "next_quest_id": "ub_low_water",
+      "requires_quests": [
+        "ub_mind_the_step",
+        "ub_message_for_the_bottom"
+      ],
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Second Wind Cap",
+          "slot": "head",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 25,
+          "required_level": 9,
+          "sell_price": 340,
+          "identity": "feral",
+          "icon_id": "gear_inv_helmet_14"
+        },
+        {
+          "name": "Second Wind Band",
+          "slot": "ring",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 4
+          },
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 255,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Second Wind Coif",
+          "slot": "head",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 8
+          },
+          "armor_value": 40,
+          "required_level": 9,
+          "sell_price": 340,
+          "identity": "storm",
+          "icon_id": "gear_inv_helmet_22"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_low_water",
+      "title": "Low Water",
+      "giver_npc_id": "ub_captain",
+      "zone": "underbed",
+      "level_min": 10,
+      "level_max": 12,
+      "description": "Look up for me, and do it properly. When we first came down here you couldn't see the sun through that. Now I can tell you what time it is. The river's getting thinner, and it isn't the season, because I've had thirty of its seasons. There's an old tauren down at the Drip called Ahote, and all that he does is count. Go and ask him how much we've lost.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "underbed",
+          "target_x": 58,
+          "target_y": 108,
+          "radius": 6,
+          "label": "Go down to the Drip and speak to Rain-Listener Ahote"
+        }
+      ],
+      "accept_text": "He's a bit slow to answer. He'll be in the middle of a number.",
+      "turn_in_text": "Six thousand, one hundred and nine. Oh, did the captain send you? Tell her a third. A third of the whole river since the spring.\n\nIt isn't drying up. Rivers get slower when they dry up. This is going faster, it's in a hurry to get somewhere, and it's going that way.",
+      "next_quest_id": "ub_the_wrong_way",
+      "turn_in_npc_id": "ub_listener",
+      "requires_quests": [
+        "ub_the_ferry_is_late"
+      ],
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Tidewatcher's Boots",
+          "slot": "feet",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 1
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 22,
+          "required_level": 10,
+          "sell_price": 327,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Tidewatcher's Sabatons",
+          "slot": "feet",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 1
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 54,
+          "required_level": 10,
+          "sell_price": 327,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_boots_07"
+        },
+        {
+          "name": "Tidewatcher's Mantle",
+          "slot": "shoulder",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 8
+          },
+          "armor_value": 13,
+          "required_level": 10,
+          "sell_price": 402,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_shoulder_29"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_the_wrong_way",
+      "title": "The Wrong Way",
+      "giver_npc_id": "ub_listener",
+      "zone": "underbed",
+      "level_min": 11,
+      "level_max": 13,
+      "description": "Water's a simple thing. It wants to go down, and it'll take any road that does. So when I see the river overhead bending to the north, uphill, I know that somebody's asked it to. There's an old oxbow up there past the ferry. The river gave it up a hundred years ago. I can hear it from here when the wind drops, and it goes thump, and thump, and thump. Walk up there and see what's making that noise. If there's a Bedminer or two about, then see what they do when they see you, and don't stand still for it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "underbed",
+          "target_x": 42,
+          "target_y": 36,
+          "radius": 6,
+          "label": "Find what's thumping in the old oxbow, north-west of Keel-Up"
+        },
+        {
+          "type": "kill",
+          "target": "Bedminer",
+          "count": 5,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "I'd come with you, but then I'd lose my place.",
+      "turn_in_text": "So it's pumps, and there are nine of them. Of course there are. There's a river going by, and it's free, and somebody couldn't stand it.\n\nThis is the Venture Company. I've met them on the plains. They don't hate anybody, and that's what makes it so hard to talk to them.",
+      "next_quest_id": "ub_two_lunches",
+      "requires_quests": [
+        "ub_low_water"
+      ],
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Rain-Listener's Leggings",
+          "slot": "legs",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "frost_spell_power": 9
+          },
+          "armor_value": 17,
+          "required_level": 11,
+          "sell_price": 587,
+          "identity": "frost",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Rain-Listener's Girdle",
+          "slot": "waist",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 38,
+          "required_level": 11,
+          "sell_price": 323,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_belt_12"
+        },
+        {
+          "name": "Rain-Listener's Belt",
+          "slot": "waist",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 24,
+          "required_level": 11,
+          "sell_price": 323,
+          "identity": "bear",
+          "icon_id": "gear_inv_belt_30"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_two_lunches",
+      "title": "Two Lunches",
+      "giver_npc_id": "ub_listener",
+      "zone": "underbed",
+      "level_min": 11,
+      "level_max": 13,
+      "description": "There's a goblin sitting on a rock, up on the way to those pumps, and he's been there since yesterday. I took him some soup. He told me that he doesn't work there any more, and then he put his hard hat back on. I think that he wants somebody to ask him a question. You've got a kinder face than I have.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ubq_soup",
+          "count": 1,
+          "label": "Take a second bowl of soup to Rigger Sprock, on the path to the Pumps"
+        }
+      ],
+      "accept_text": "Give him the soup first. Then say nothing, and wait. That's how I get everything I know.",
+      "turn_in_text": "Is that the fish one? It's always the fish one. Thanks.\n\nAll right, listen. I put those pumps in. I thought it was for a town. I thought somebody was thirsty! They're putting it in bottles, and they've got a fella who does the labels.",
+      "next_quest_id": "ub_righty_tighty",
+      "turn_in_npc_id": "ub_deserter",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ubq_soup",
+            "name": "Second Bowl of Soup",
+            "description": "It's fish. There's a lid on it, and the lid's a hat.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "ub_the_wrong_way"
+      ],
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Oxbow Waistguard",
+          "slot": "waist",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 58,
+          "required_level": 11,
+          "sell_price": 323,
+          "identity": "crusader",
+          "icon_id": "gear_inv_belt_10"
+        },
+        {
+          "name": "Oxbow Mace",
+          "slot": "main_hand",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 11,
+          "sell_price": 558,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_16",
+          "weapon_damage_min": 24,
+          "weapon_damage_max": 32,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Oxbow Cuffs",
+          "slot": "wrist",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 12,
+          "required_level": 11,
+          "sell_price": 293,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_righty_tighty",
+      "title": "Righty Tighty",
+      "giver_npc_id": "ub_deserter",
+      "zone": "underbed",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "You can't just smash a pump. I mean, you can, and then it takes your head off. You've got to shut the valves first, and every hand on that crew's got a key for his own valve and nobody else's, and there's a Works Guard on every door, because old Grix doesn't trust any of us. So go into the Pumphouse and get the keys off the Pump Hands. Once we've got a pocketful, there's nothing to stop anybody going in and having a word with him.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ubq_valve_key",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Works Guard",
+          "count": 5,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "It's the big door with the picks over it. If anybody asks, you're from head office. They're all scared of head office.",
+      "turn_in_text": "That's one, two, three... and that's mine! I'd know it anywhere, I scratched that on it.\n\nIt was meant as a joke. Nobody down there ever laughed at it, and I should have left that day.",
+      "next_quest_id": "ub_turn_it_off",
+      "requires_quests": [
+        "ub_two_lunches"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Valve-Turner's Greataxe",
+          "slot": "main_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 848,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_axe_02",
+          "weapon_damage_min": 34,
+          "weapon_damage_max": 46,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Valve-Turner's Jerkin",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 37,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "healer",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Valve-Turner's Hood",
+          "slot": "head",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 8
+          },
+          "armor_value": 15,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "shadow",
+          "icon_id": "gear_inv_helmet_14"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_turn_it_off",
+      "title": "Turn It Off (Elite)",
+      "giver_npc_id": "ub_captain",
+      "zone": "underbed",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I've been a ferrywoman since I was twelve years old, and I never owned one cup of that river, because you can't. You go across it, and you say thank you, and you leave it for the next one. Sprock's got the valves. What's left is Number Four, which won't stop because nobody's ever told it how, and then Chief Engineer Grix Fullbore, who could stop it tomorrow and won't. Take some friends. Go through the Pumphouse from one end to the other, and turn it off.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Number Four",
+          "count": 1,
+          "zone": "pumphouse"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Chief Engineer Grix Fullbore",
+          "count": 1,
+          "zone": "pumphouse"
+        }
+      ],
+      "accept_text": "He'll tell you that it's only water. When he does, I want you to think about whoever lives downstream.",
+      "turn_in_text": "Do you hear that? I don't either. There's no thump.\n\nIda's going to ring the bell tonight, and everybody's going to come out and look up. It won't come back all at once. But it's got so little to do, a river, and it's got such a long time to do it in. This was the company's, and I think that they owe you a fare.",
+      "next_quest_id": "ub_forty_three",
+      "elite": true,
+      "requires_quests": [
+        "ub_righty_tighty"
+      ],
+      "reward_exp": 1290,
+      "reward_gold": 4650,
+      "unique_item_defs": [
+        {
+          "name": "Southfury Slippers",
+          "slot": "feet",
+          "item_level": 16,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 7
+          },
+          "armor_value": 18,
+          "required_level": 12,
+          "sell_price": 758,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Southfury Gauntlets",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 11
+          },
+          "armor_value": 58,
+          "required_level": 12,
+          "sell_price": 758,
+          "identity": "storm",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Southfury Grips",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 36,
+          "required_level": 12,
+          "sell_price": 758,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_06"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ub_forty_three",
+      "title": "Forty-Three",
+      "giver_npc_id": "ub_captain",
+      "zone": "underbed",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I've had a word from Plainswalker Teyra, out on the Far Bank. Three people walked past her on the day that we came down. They had suitcases. She pointed them up the hole to the Barrens, and she never thought to mention it, because she says that nobody asked. So that's forty, and that's three. Would you go over there and get it out of her in writing? I've got a log to fill in.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "underbed",
+          "target_x": 18,
+          "target_y": 98,
+          "radius": 6,
+          "label": "Ask Plainswalker Teyra about the three passengers, on the Far Bank"
+        }
+      ],
+      "accept_text": "I want their names, if she's got them. If she hasn't, then I'll have what they were wearing.",
+      "turn_in_text": "A man with a birdcage, a tall lady in green, and a boy who wouldn't stop asking when we'd get there. That's what I told them. I said, 'It's up there,' and they went up.\n\nHere, I've written it down. You can tell your captain that everybody she was carrying got to the other side. It's only that some of them are taking the long way.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ub_scout",
+      "requires_quests": [
+        "ub_turn_it_off"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Passenger's Handguards",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 1
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 62,
+          "required_level": 12,
+          "sell_price": 441,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_gauntlets_32"
+        },
+        {
+          "name": "Passenger's Spear",
+          "slot": "main_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 848,
+          "identity": "agility",
+          "icon_id": "gear_inv_spear_08",
+          "weapon_damage_min": 34,
+          "weapon_damage_max": 46,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Passenger's Mantle",
+          "slot": "shoulder",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 15,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shoulder_10"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_still_wet",
+      "title": "Still Wet",
+      "giver_npc_id": "item:ubq_bottle",
+      "zone": "underbed",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "It's a bottle of the Southfury with a label on it, and there's a small fish in the bottom that's looking at you. The fish would like to go home. The Rain-Listener at the Drip would know how you put a piece of river back.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ubq_bottle",
+          "count": 1,
+          "label": "Take the bottle to Rain-Listener Ahote, at the Drip"
+        }
+      ],
+      "accept_text": "The fish is still looking at you, and it's stopped blinking, if it ever did.",
+      "turn_in_text": "Give it here, and mind the fish. Now, you take the cork out, you hold it up as high as you can, and you wait for it to remember which way it goes.\n\nDid you see that? It fell up! Four silver, they wanted. I'd have paid forty to see that again.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ub_listener",
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Bottled Staff",
+          "slot": "main_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 848,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_30",
+          "weapon_damage_min": 13,
+          "weapon_damage_max": 18,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Bottled Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 31,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "bear",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Bottled Cuffs",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "nature",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_different_shape",
+      "title": "A Different Shape",
+      "giver_npc_id": "ub_cook",
+      "zone": "underbed",
+      "level_min": 9,
+      "level_max": 11,
+      "description": "I had a menu. I had nine things on it, and there was a pudding. Now it's whatever falls out of the roof. But I was talking to old Tazjin, and he says that there are eels stuck out on the bars that came down with us and never got back up. I could do them in vinegar! I could do them in a pie, and it wouldn't taste of anything we've had since the spring.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ubq_eel",
+          "count": 6
+        }
+      ],
+      "accept_text": "Hold them behind the head, and don't let them talk you out of it.",
+      "turn_in_text": "Look at them! They're practically a different animal.\n\nPie on Sunday, then. Don't tell the passengers, I'd like to see their faces. Mister Pike's going to think that we've arrived.",
+      "next_quest_id": null,
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Galley Spaulders",
+          "slot": "shoulder",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 40,
+          "required_level": 9,
+          "sell_price": 340,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Galley Pauldrons",
+          "slot": "shoulder",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 61,
+          "required_level": 9,
+          "sell_price": 340,
+          "identity": "crusader",
+          "icon_id": "gear_inv_shoulder_23"
+        },
+        {
+          "name": "Galley Pendant",
+          "slot": "neck",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 255,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_eating_the_ferry",
+      "title": "They're Eating the Ferry",
+      "giver_npc_id": "ub_smith",
+      "zone": "underbed",
+      "level_min": 9,
+      "level_max": 11,
+      "description": "I count the rivets every night. It's how I get to sleep. There were four thousand and twelve in this hull when I signed on, and last night there were three thousand, nine hundred and sixty. It's those crabs. They come in when it's dark and they twist them out, and I think that they do it for the taste. She's stood up to being dropped off a river. I'm not going to have her eaten.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ubq_rivet",
+          "count": 6
+        }
+      ],
+      "accept_text": "They're big ones, and they've got her initials on. You'll know them.",
+      "turn_in_text": "That's half of a side! Good, I'll have these back in by supper.\n\nI've been thinking that I should paint the rest with something that crabs don't like. I tried mustard. Now I've got crabs that like mustard.",
+      "next_quest_id": null,
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Rivet-Holder's Robe",
+          "slot": "chest",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "fire_spell_power": 9
+          },
+          "armor_value": 15,
+          "required_level": 9,
+          "sell_price": 425,
+          "identity": "fire",
+          "icon_id": "gear_inv_shirt_red_01"
+        },
+        {
+          "name": "Rivet-Holder's Girdle",
+          "slot": "waist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 4
+          },
+          "armor_value": 33,
+          "required_level": 9,
+          "sell_price": 234,
+          "identity": "earthen",
+          "icon_id": "gear_inv_belt_05"
+        },
+        {
+          "name": "Rivet-Holder's Belt",
+          "slot": "waist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 20,
+          "required_level": 9,
+          "sell_price": 234,
+          "identity": "mender",
+          "icon_id": "gear_inv_belt_22"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_nine_hundred_spoons",
+      "title": "Nine Hundred Spoons",
+      "giver_npc_id": "ub_mudlark",
+      "zone": "underbed",
+      "level_min": 10,
+      "level_max": 12,
+      "description": "All right, so people drop spoons, and I pick up spoons, and that's been fine for everybody. Then the leeches got into it. I don't know why. I think they like the shine! You find one that rattles, and you've found a leech with a canteen of cutlery in it. I'm so close to a full set of the ones with the rose on. I need the little ones, for eggs.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ubq_spoon",
+          "count": 6
+        }
+      ],
+      "accept_text": "Give them a shake first. If it rattles, that's a good one.",
+      "turn_in_text": "It's the rose! That's the rose, that's another rose, and that one's a fork, but I'll have it.\n\nThey belonged to somebody, you know. I think about her. She had a boat, and a picnic, and a husband who said, 'I'll do it, sit down, I've got it.'",
+      "next_quest_id": "ub_things_you_dropped",
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Mudlark's Waistguard",
+          "slot": "waist",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 1
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 54,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_belt_03"
+        },
+        {
+          "name": "Mudlark's Greatsword",
+          "slot": "main_hand",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 10,
+          "sell_price": 628,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_46",
+          "weapon_damage_min": 30,
+          "weapon_damage_max": 41,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Mudlark's Gloves",
+          "slot": "hands",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 7
+          },
+          "armor_value": 11,
+          "required_level": 10,
+          "sell_price": 327,
+          "identity": "shadow",
+          "icon_id": "gear_inv_gauntlets_03"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_things_you_dropped",
+      "title": "Things You Dropped",
+      "giver_npc_id": "ub_mudlark",
+      "zone": "long_drop",
+      "level_min": 10,
+      "level_max": 12,
+      "description": "There's a hole past the sandbars. It's called the Long Drop, and everything that's too good to stop on the way ends up at the bottom of it. I've been down there once. There's rocking chairs! There's a globe! But the crayfish have got their claws round all of it, and they've sorted it into piles, and they don't like it one bit if you mix up the piles. Get me what you can.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ubq_lost",
+          "count": 7
+        }
+      ],
+      "accept_text": "If you see a wooden leg, it's the left one that I'm after.",
+      "turn_in_text": "Oh, that's lovely. That's somebody's best thimble. That's a real knife, that is, and there's a name on it.\n\nI'm going to put a table out by the steps, with all the names facing up. You'd be surprised who walks past.",
+      "next_quest_id": "ub_the_ring",
+      "requires_quests": [
+        "ub_nine_hundred_spoons"
+      ],
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Lost and Found Breeches",
+          "slot": "legs",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 32,
+          "required_level": 10,
+          "sell_price": 502,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Lost and Found Band",
+          "slot": "ring",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 10,
+          "sell_price": 301,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_ring_32"
+        },
+        {
+          "name": "Lost and Found Legguards",
+          "slot": "legs",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 52,
+          "required_level": 10,
+          "sell_price": 502,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_the_ring",
+      "title": "The Ring",
+      "giver_npc_id": "ub_teller",
+      "zone": "long_drop",
+      "level_min": 11,
+      "level_max": 13,
+      "description": "Can I ask you something, and would you keep your voice down? I dropped my wedding ring. It wasn't when the ferry went over. It was before, on the first day out, and I was showing somebody how loose it was. I haven't told her. I've had my hand in my pocket since the spring. Ezzie says that it'll have gone down the Long Drop, and that there's a great old fish at the bottom called Grandfather Whisker, and that he eats the shiny ones first.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Grandfather Whisker",
+          "count": 1,
+          "zone": "long_drop"
+        }
+      ],
+      "accept_text": "If you can't find it, then you never heard about it, and I've got a very cold hand.",
+      "turn_in_text": "You've got it, that's the one! It says 'To Dunstan from Marjorie' on the inside. It smells dreadful, doesn't it?\n\nIt turns out that she's known the whole time. She just told me. She said, 'Dunstan, you've been eating your soup with your left hand since April.' Then she laughed until she had to sit down. I think we might get off this boat after all.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "ub_nine_hundred_spoons",
+        "ub_things_you_dropped"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3705,
+      "unique_item_defs": [
+        {
+          "name": "Honeymooner's Hood",
+          "slot": "head",
+          "item_level": 15,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 6,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 20,
+          "required_level": 11,
+          "sell_price": 814,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_helmet_55"
+        },
+        {
+          "name": "Honeymooner's Legplates",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "parry_rating": 8
+          },
+          "armor_value": 118,
+          "required_level": 11,
+          "sell_price": 1018,
+          "identity": "warden",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Honeymooner's Wristguards",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 54,
+          "required_level": 11,
+          "sell_price": 509,
+          "identity": "hunter",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ub_fishing_up",
+      "title": "Fishing Up",
+      "giver_npc_id": "ub_fisher",
+      "zone": "underbed",
+      "level_min": 10,
+      "level_max": 12,
+      "description": "I got a problem wit' me line. It go up fine. But when it come down it come down on de reeds, and dey grab it, and I spend all day up a ladder pickin' knots. Now, dem reeds is hollow, and dey grow down from de river like straws. You bring me some good ones and I can run de line right t'rough de middle! De lurkers sleep in dere, so you be quick, or you be loud.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ubq_reed",
+          "count": 6
+        }
+      ],
+      "accept_text": "Don't you put one in your mouth and suck. I did dat. I had a fish in me nose for a week.",
+      "turn_in_text": "Now you see? De line goes in here, and it comes out up dere, and it don't touch nothin'.\n\nSit down, mon. Throw one up wit' me. De trick is you don't look at de water. You look at de fella next to you, and you tell him a story, and de fish get curious.",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Angler's Bracers",
+          "slot": "wrist",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 1
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 22,
+          "required_level": 10,
+          "sell_price": 251,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Angler's Vambraces",
+          "slot": "wrist",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 1
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 54,
+          "required_level": 10,
+          "sell_price": 251,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Angler's Slippers",
+          "slot": "feet",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 4
+          },
+          "armor_value": 11,
+          "required_level": 10,
+          "sell_price": 327,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_boots_09"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_the_big_slow_one",
+      "title": "The Big Slow One",
+      "giver_npc_id": "ub_bell",
+      "zone": "underbed",
+      "level_min": 10,
+      "level_max": 12,
+      "description": "I know everything that goes over. There's the barge on Tuesdays, and the crocolisk with one eye, and a shoal of something silver that always turns left. I keep them in a book. The trouble is the snappers. They've taken to sitting under my bell, all in a heap, because it's warm there from the lamps, and I can't get to the rope. I've asked them nicely. They're Bedwater Snappers, and they don't do anything quickly except the one thing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bedwater Snapper",
+          "count": 7,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "Mind your toes. That's the one thing.",
+      "turn_in_text": "I heard you from up here, and I've written it down. 'A quarter past four, something large and cross, going east.'\n\nCome and stand by me for a minute, it's nearly time for the barge. Oh, there she goes! You can see the man on the back of her, look, and he's having his tea, and he's got no idea.",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Bell-Ringer's Staff",
+          "slot": "main_hand",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 10,
+          "sell_price": 628,
+          "identity": "healer",
+          "icon_id": "gear_inv_staff_01",
+          "weapon_damage_min": 12,
+          "weapon_damage_max": 17,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Bell-Ringer's Jerkin",
+          "slot": "chest",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 32,
+          "required_level": 10,
+          "sell_price": 502,
+          "identity": "feral",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Bell-Ringer's Mantle",
+          "slot": "shoulder",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "frost_spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 10,
+          "sell_price": 402,
+          "identity": "frost",
+          "icon_id": "gear_inv_shoulder_21"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_the_top_bunk",
+      "title": "The Top Bunk",
+      "giver_npc_id": "ub_innkeeper",
+      "zone": "underbed",
+      "level_min": 10,
+      "level_max": 12,
+      "description": "I've got a guest who won't pay, and it's a Runaway Puddle. It came in under the door last night, and it got into bed. I went to turn down the covers and it slapped me. They're bits of the river that fell off, that's all, and they've got nowhere to be, so I do feel sorry for them. But I've had to put out nine buckets, and one of the buckets was a guest. They come up from the Drip. Would you go and thin them out, before it's a flood?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Runaway Puddle",
+          "count": 6,
+          "zone": "underbed"
+        },
+        {
+          "type": "fetch",
+          "target": "ubq_river_drop",
+          "count": 3
+        }
+      ],
+      "accept_text": "Bring me a few of the drops, if they'll keep. I'd like to see if they'll go back up.",
+      "turn_in_text": "Let me see... I'm going to put them on the windowsill. There, do you see how they all roll to the top of the glass? They know where home is.\n\nI'll take them out to the Drip on my day off, and I'll hold them up.",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Hammock Hauberk",
+          "slot": "chest",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 10
+          },
+          "armor_value": 52,
+          "required_level": 10,
+          "sell_price": 502,
+          "identity": "storm",
+          "icon_id": "gear_inv_chest_chain_05"
+        },
+        {
+          "name": "Hammock Breastplate",
+          "slot": "chest",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 78,
+          "required_level": 10,
+          "sell_price": 502,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate07"
+        },
+        {
+          "name": "Hammock Cloak",
+          "slot": "back",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 10,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_misc_cape_06"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_private_property",
+      "title": "Private Property",
+      "giver_npc_id": "ub_guard",
+      "zone": "underbed",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I can see their works from up on the keel. They've got a fence now, and there's a Works Guard every ten feet along it, and they shoot at anybody who comes for water. They shot at Tazjin! He's sixty, and he had a bucket. I've been told to guard the bilge, and I'm going to go on guarding the bilge, because I gave my word. But nobody's told you to guard anything.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Works Guard",
+          "count": 7,
+          "zone": "underbed"
+        },
+        {
+          "type": "fetch",
+          "target": "ubq_shift_card",
+          "count": 5
+        }
+      ],
+      "accept_text": "Bring back their cards as well. I want to know who I'm angry with.",
+      "turn_in_text": "A hundred and six shifts in a row. This one's got two hundred. There isn't a day off on any of these.\n\nI don't think that I'm angry with who I thought I was. Put those by the lamp, would you? I'll read them properly.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Bilge-Guard's Sash",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 12,
+          "sell_price": 373,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_belt_03"
+        },
+        {
+          "name": "Bilge-Guard's Gauntlets",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 4
+          },
+          "armor_value": 41,
+          "required_level": 12,
+          "sell_price": 441,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_gauntlets_22"
+        },
+        {
+          "name": "Bilge-Guard's Grips",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 26,
+          "required_level": 12,
+          "sell_price": 441,
+          "identity": "strength",
+          "icon_id": "gear_inv_gauntlets_07"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_finders",
+      "title": "Finders",
+      "giver_npc_id": "ub_shop",
+      "zone": "underbed",
+      "level_min": 10,
+      "level_max": 12,
+      "description": "Here's how it works. I sell what falls, and business is slow, because what's falling is mostly puddle. But there's a wreck on the bars that I've never been round the back of, and there's a pool under the falls that nobody's put a net through, and I can't leave the shop, because Ezzie's my only customer and she's also my only thief. Go and look at them for me. You don't have to carry anything. I just want to know if it's worth getting my boots dirty.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "underbed",
+          "target_x": 150,
+          "target_y": 124,
+          "radius": 5,
+          "label": "Look round the back of the wreck on the Sandbars"
+        },
+        {
+          "type": "explore",
+          "target": "underbed",
+          "target_x": 62,
+          "target_y": 114,
+          "radius": 5,
+          "label": "Look at the pool under the Drip"
+        }
+      ],
+      "accept_text": "Count anything that's got a handle. If it's got a handle then I can sell it.",
+      "turn_in_text": "Two boats, an anchor, a ship's wheel, and a very big stone with nothing the matter with it. I can work with that!\n\nI'll put the anchor in the window. Somebody's going to want an anchor. They'll walk by, and they'll say, 'You know what I've never had?'",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Salvager's Boots",
+          "slot": "feet",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 22,
+          "required_level": 10,
+          "sell_price": 327,
+          "identity": "bear",
+          "icon_id": "gear_inv_boots_plate_09"
+        },
+        {
+          "name": "Salvager's Sabatons",
+          "slot": "feet",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 4
+          },
+          "armor_value": 54,
+          "required_level": 10,
+          "sell_price": 327,
+          "identity": "crusader",
+          "icon_id": "gear_inv_boots_09"
+        },
+        {
+          "name": "Salvager's Robe",
+          "slot": "chest",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 8
+          },
+          "armor_value": 16,
+          "required_level": 10,
+          "sell_price": 502,
+          "identity": "shadow",
+          "icon_id": "gear_inv_chest_cloth_24"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_do_they_mind",
+      "title": "Do They Mind?",
+      "giver_npc_id": "ub_naturalist",
+      "zone": "underbed",
+      "level_min": 9,
+      "level_max": 11,
+      "description": "I've been following one snapper since the Tuesday before last. He's walked from that bank to this bank eleven times, and he looks up every time that he gets to the middle. I think he's checking! It's the most beautiful thing that I've ever seen, and it keeps getting interrupted by crabs. They hang on to his back legs. I've got nothing against crabs, but it's ruining my notes. Would you clear me some room? Dry-Dock Crabs and Stranded Eels, please, and leave my turtle alone. He's the one that isn't in a hurry.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dry-Dock Crab",
+          "count": 5,
+          "zone": "underbed"
+        },
+        {
+          "type": "kill",
+          "target": "Stranded Eel",
+          "count": 5,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "His name's Gerald. I know that you're not supposed to, but I did.",
+      "turn_in_text": "He's stopped walking! He's in the middle, he's looking up, and nobody's holding on to him.\n\nI'm going to write, 'He doesn't mind. He only likes to know that it's still there.' I think I might come down here on purpose from now on.",
+      "next_quest_id": null,
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Naturalist's Waistguard",
+          "slot": "waist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 50,
+          "required_level": 9,
+          "sell_price": 234,
+          "identity": "warden",
+          "icon_id": "gear_inv_belt_03"
+        },
+        {
+          "name": "Naturalist's Knife",
+          "slot": "main_hand",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "int_caster",
+          "primary_stats": {},
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 403,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_weapon_shortblade_21",
+          "weapon_damage_min": 21,
+          "weapon_damage_max": 29,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Naturalist's Slippers",
+          "slot": "feet",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "frost_spell_power": 6
+          },
+          "armor_value": 10,
+          "required_level": 9,
+          "sell_price": 276,
+          "identity": "frost",
+          "icon_id": "gear_inv_boots_07"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_no_boxes",
+      "title": "No Boxes",
+      "giver_npc_id": "ub_smuggler",
+      "zone": "underbed",
+      "level_min": 10,
+      "level_max": 12,
+      "description": "I dropped four boxes off the Southfury bridge last spring, and I had a very good reason, and he had a crossbow. I've worked out where they'd have come down. It's the Narrows, on the way up to that ferry. It's all Mud-Lark Leeches down there, and I'm no good with a leech. I'm good with doors. You go and see if there's anything left, and get those things off it, and you and me have never met.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "underbed",
+          "target_x": 128,
+          "target_y": 74,
+          "radius": 6,
+          "label": "Look for four boxes in the Narrows"
+        },
+        {
+          "type": "kill",
+          "target": "Mud-Lark Leech",
+          "count": 6,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "If anybody asks what was in them, then it's hats, and you didn't hear it from me.",
+      "turn_in_text": "Nothing left but the lids? That's a pity. It was hats, though. It really was! Ladies' hats, from Theramore, with a little veil. There's a tax.\n\nSo somewhere down here there's a leech in a hat. That's cheered me up, that has. Here, for your trouble.",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Contraband Breeches",
+          "slot": "legs",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 32,
+          "required_level": 10,
+          "sell_price": 502,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Contraband Cloak",
+          "slot": "back",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 10,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "healer",
+          "icon_id": "gear_inv_misc_cape_21"
+        },
+        {
+          "name": "Contraband Legguards",
+          "slot": "legs",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 52,
+          "required_level": 10,
+          "sell_price": 502,
+          "identity": "hunter",
+          "icon_id": "gear_inv_pants_02"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_forked_sticks",
+      "title": "Forked Sticks",
+      "giver_npc_id": "ub_scout",
+      "zone": "underbed",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "The Razormane's wells have gone dry, and you know why, even if they don't. So they've sent their dowsers down here with forked sticks, and the sticks all point straight up, and they think that the sticks are broken, and it's making them angry. I'd talk to them if they'd let me. There's a Razormane Bed-Runner with every one of them, though, and those don't talk. I need them back up that hole before they get as far as the ferry. Bring me some of the sticks, too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ubq_stick",
+          "count": 5
+        },
+        {
+          "type": "kill",
+          "target": "Razormane Bed-Runner",
+          "count": 6,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "Don't lay into the dowsers if they'll let you by. They won't, but I'd like you to have thought about it.",
+      "turn_in_text": "Look at that. Every one of them's pointing at the river. There's nothing wrong with these at all.\n\nI'm going to leave them at the top, stuck in the ground, all in a row. Somebody over there's got to be clever enough to look up.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Dowser's Mantle",
+          "slot": "shoulder",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 15,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shoulder_21"
+        },
+        {
+          "name": "Dowser's Legplates",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 90,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Dowser's Wristguards",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 1
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 41,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

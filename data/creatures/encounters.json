@@ -15806,6 +15806,224 @@
           }
         }
       }
+    },
+    "The Underbed": {
+      "name": "The Underbed",
+      "open_zone": {
+        "name": "The Underbed",
+        "creatures": {
+          "Dry-Dock Crab": 4,
+          "Bedwater Snapper": 3,
+          "Stranded Eel": 3
+        }
+      },
+      "subzones": {
+        "The Near Bank": {
+          "name": "The Near Bank",
+          "creatures": {
+            "Dry-Dock Crab": 5,
+            "Stranded Eel": 3
+          }
+        },
+        "The Sandbars": {
+          "name": "The Sandbars",
+          "creatures": {
+            "Dry-Dock Crab": 4,
+            "Bedwater Snapper": 4,
+            "Stranded Eel": 3,
+            "Old Flat-Bottom": 0
+          }
+        },
+        "The Narrows": {
+          "name": "The Narrows",
+          "creatures": {
+            "Mud-Lark Leech": 4,
+            "Bedwater Snapper": 3,
+            "Purser Glint, Still Collecting": 0
+          }
+        },
+        "Keel-Up": {
+          "name": "Keel-Up",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Hanging Reeds": {
+          "name": "The Hanging Reeds",
+          "creatures": {
+            "Reed Lurker": 5,
+            "Mud-Lark Leech": 3
+          }
+        },
+        "The Drip": {
+          "name": "The Drip",
+          "creatures": {
+            "Runaway Puddle": 5,
+            "Reed Lurker": 3,
+            "The One That Got Away": 0
+          }
+        },
+        "The Far Bank": {
+          "name": "The Far Bank",
+          "creatures": {
+            "Razormane Dowser": 4,
+            "Razormane Bed-Runner": 4
+          }
+        },
+        "The Pumps": {
+          "name": "The Pumps",
+          "creatures": {
+            "Bedminer": 5,
+            "Works Guard": 4,
+            "Overseer Tinny Vox": 0
+          }
+        },
+        "The Oxbow": {
+          "name": "The Oxbow",
+          "creatures": {
+            "Bedminer": 4,
+            "Runaway Puddle": 3
+          }
+        }
+      },
+      "caves": {
+        "The Pumphouse": {
+          "name": "The Pumphouse",
+          "creatures": {
+            "Bedminer": 4,
+            "Bottler's Bot": 4,
+            "Pump Hand": 4,
+            "Tank Drip": 4,
+            "Works Guard": 4,
+            "Chief Engineer Grix Fullbore": 0,
+            "Fizwick Drams, Who Tastes It": 0,
+            "Loose Bolt": 0,
+            "Number Four": 0,
+            "Shift-Boss Nettie Clamp": 0,
+            "The Blockage": 0,
+            "What's in the Tank": 0
+          }
+        },
+        "The Long Drop": {
+          "name": "The Long Drop",
+          "creatures": {
+            "Blind Drop-Eel": 4,
+            "Hoarding Crayfish": 4,
+            "Grandfather Whisker": 0
+          }
+        }
+      }
+    },
+    "The Quiet Kingdom": {
+      "name": "The Quiet Kingdom",
+      "open_zone": {
+        "name": "The Quiet Kingdom",
+        "creatures": {
+          "Queue Jumper": 4,
+          "Loose Page of the Guest List": 3,
+          "Salt-Tear Wisp": 2
+        }
+      },
+      "subzones": {
+        "The Back of the Queue": {
+          "name": "The Back of the Queue",
+          "creatures": {
+            "Queue Jumper": 5,
+            "Loose Page of the Guest List": 3
+          }
+        },
+        "The Front of the Queue": {
+          "name": "The Front of the Queue",
+          "creatures": {
+            "Funeral Tout": 5,
+            "Queue Jumper": 3,
+            "Number One in the Queue": 0
+          }
+        },
+        "Kingswake": {
+          "name": "Kingswake",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Long Wait": {
+          "name": "The Long Wait",
+          "creatures": {
+            "Queue Jumper": 4,
+            "Loose Page of the Guest List": 4,
+            "Aunt Drusilla, Who Was Left Nothing": 0
+          }
+        },
+        "The Short Wait": {
+          "name": "The Short Wait",
+          "creatures": {
+            "Funeral Tout": 3,
+            "Queue Jumper": 4
+          }
+        },
+        "The Cheap Seats": {
+          "name": "The Cheap Seats",
+          "creatures": {
+            "Restless Pauper": 5,
+            "Three to a Grave": 3
+          }
+        },
+        "The Weeping Garden": {
+          "name": "The Weeping Garden",
+          "creatures": {
+            "Weeping Statue": 4,
+            "Salt-Tear Wisp": 4
+          }
+        },
+        "The King's Door": {
+          "name": "The King's Door",
+          "creatures": {
+            "Funeral Tout": 5,
+            "Loose Page of the Guest List": 3
+          }
+        },
+        "The Last Stables": {
+          "name": "The Last Stables",
+          "creatures": {
+            "Hearse Horse": 4,
+            "Night Groom": 4,
+            "Old Never-Been-Ridden": 0
+          }
+        },
+        "The Crow Court": {
+          "name": "The Crow Court",
+          "creatures": {
+            "Court Crow": 5,
+            "Mourning-Moth": 4,
+            "Archduke of Crows": 0
+          }
+        }
+      },
+      "caves": {
+        "The King's Second Funeral": {
+          "name": "The King's Second Funeral",
+          "creatures": {
+            "Cold Cut": 4,
+            "Footman of the Late King": 4,
+            "Hired Mourner": 4,
+            "Pallbearer, Fourth Class": 4,
+            "Relative Nobody Invited": 4,
+            "Gentleman in the Front Row": 0,
+            "Mother Suet, Who Does the Ham": 0,
+            "Old Bell-Rope": 0,
+            "The First Funeral": 0,
+            "The Herald of Nobody in Particular": 0,
+            "The Stand-In": 0,
+            "The Weeping Committee": 0
+          }
+        },
+        "The Paupers' Vault": {
+          "name": "The Paupers' Vault",
+          "creatures": {
+            "Bed-Bug of Unusual Size": 4,
+            "Tenant in Arrears": 4,
+            "The Landlord of the Cheap Seats": 0
+          }
+        }
+      }
     }
   }
 }

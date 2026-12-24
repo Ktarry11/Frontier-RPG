@@ -149,6 +149,8 @@ DUNGEONS = [
     "The Hollow Below: The Forgotten Sanctuary",   # under the Bone Fields, 60, heroic only (20 Dec 2026)
                                      # three wings off one mouth, counted separately like Scarlet Monastery (20 Dec 2026)
 ]
+from world.homebrew_zones import dungeons as _homebrew  # noqa: E402  (the homebrew levelling zones' dungeons, 24 Dec 2026)
+DUNGEONS += sorted(_homebrew())
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode
 # Mine it stays off this list and keeps its ore.
 

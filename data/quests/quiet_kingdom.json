@@ -1,0 +1,2071 @@
+{
+  "quests": [
+    {
+      "quest_id": "qk_there_is_a_queue",
+      "title": "There's a Queue",
+      "giver_npc_id": "brill_gravedigger",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I've buried most of the people round here, and some of them more than once, and I know when there's one missing. Last month there were eleven missing. I followed the footprints. They go down to the lake shore in the east, and there's a lychgate standing there with nothing on either side of it, and they go in at the gate and they don't come out. They weren't dragged. They were walking one behind the other, and somebody had stopped to wipe his feet. Would you go through and see what they're all after?",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "qkq_hollis_list",
+          "count": 1,
+          "label": "Take Hollis's list of missing dead through the lychgate in the north of Eastern Tirisfal, to Usher Pinnock"
+        }
+      ],
+      "accept_text": "If you find Mister Tully, tell him that he's left his hat.",
+      "turn_in_text": "Eleven from Brill? Let me see. Yes, they're here, they're in the four thousands. They've got a very nice spot by a wall.\n\nThey're not lost, you know. They're waiting to see the king. I'd ask you to join the end like everybody else, but I can see that you're breathing.",
+      "next_quest_id": "qk_the_other_end",
+      "turn_in_npc_id": "qk_front",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "qkq_hollis_list",
+            "name": "Hollis's List",
+            "description": "It's eleven names in pencil. One of them says 'and his hat'.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Gravedigger's Robe",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "fire_spell_power": 10
+          },
+          "armor_value": 18,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "fire",
+          "icon_id": "gear_inv_shirt_05"
+        },
+        {
+          "name": "Gravedigger's Girdle",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 41,
+          "required_level": 12,
+          "sell_price": 373,
+          "identity": "earthen",
+          "icon_id": "gear_inv_belt_35"
+        },
+        {
+          "name": "Gravedigger's Belt",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 1
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 26,
+          "required_level": 12,
+          "sell_price": 373,
+          "identity": "mender",
+          "icon_id": "gear_inv_belt_35"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_a_king_we_missed",
+      "title": "A King We Missed",
+      "giver_npc_id": "sepulcher_gravestone_reader",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I read gravestones, and I've read every one between here and the sea. Two nights ago I turned over a doorstep. It'd been face down, and people had been wiping their boots on the back of it. It says, 'Osmund, King for Nine Days, Who Meant Well.' I've never heard of him, and I've heard of everybody. There's a lychgate up in the woods to the north that wasn't there in the summer, and there's candlelight on the other side of it. I think that there's a king we missed. I'm too old to go and say sorry to him, so would you take this rubbing?",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "qkq_rubbing",
+          "count": 1,
+          "label": "Take the rubbing through the lychgate in the north of Silverpine, to Queue-Warden Hesper Lisle"
+        }
+      ],
+      "accept_text": "Don't fold it. It's the only proof we've got that he meant well.",
+      "turn_in_text": "'Who Meant Well.' Would you look at that! That's him, that's Osmund the Brief.\n\nDo you see all of them? They came for him. Every soul who was ever alive in his nine days has come to see him, and he's behind that door, and the queue hasn't moved since I died.",
+      "next_quest_id": "qk_the_other_end",
+      "turn_in_npc_id": "qk_warden",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "qkq_rubbing",
+            "name": "Rubbing of a Gravestone",
+            "description": "It's charcoal on paper: 'Osmund, King for Nine Days, Who Meant Well.'",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Stone-Reader's Breeches",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 37,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Stone-Reader's Band",
+          "slot": "ring",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 407,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_ring_19"
+        },
+        {
+          "name": "Stone-Reader's Legguards",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 60,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_pants_02"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_the_other_end",
+      "title": "The Other End",
+      "giver_npc_id": "qk_warden",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I keep this end, and Usher Pinnock keeps the other, and we've never met. We send notes. It takes about a week, because everybody has to pass it along and they all like to read it. His last one said, 'Something's wrong at the front.' That's all, and somebody had drawn a cat on it. You've got legs. Walk the length of it for me, would you, and keep the jumpers off as you go. A Queue Jumper won't listen to me. I've got a rope, and I've got a very firm voice, and I've been dead for a hundred and sixty years.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "quiet_kingdom",
+          "target_x": 186,
+          "target_y": 113,
+          "radius": 6,
+          "label": "Walk the queue to the other end, and find Usher Pinnock"
+        },
+        {
+          "type": "kill",
+          "target": "Queue Jumper",
+          "count": 6,
+          "zone": "quiet_kingdom"
+        }
+      ],
+      "accept_text": "Say 'excuse me'. They're dead, they're not deaf.",
+      "turn_in_text": "Hesper sent you? What's she like? No, don't tell me, I'd rather wonder.\n\nI'll tell you what's wrong. I've stood at this door for three hundred years, and I've seen the king, and he's got a different nose from the one on the coins.",
+      "next_quest_id": "qk_a_different_nose",
+      "turn_in_npc_id": "qk_front",
+      "requires_quests": [
+        "qk_there_is_a_queue",
+        "qk_a_king_we_missed"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Queue-Warden's Hood",
+          "slot": "head",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 10
+          },
+          "armor_value": 15,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_helmet_15"
+        },
+        {
+          "name": "Queue-Warden's Legplates",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 90,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "warden",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Queue-Warden's Wristguards",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 41,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "hunter",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_a_different_nose",
+      "title": "A Different Nose",
+      "giver_npc_id": "qk_front",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I'm not a clever man, but I know a nose. So I started to write down what else was wrong. The mourners get paid. The crown's paper. And there's a sort of person going up and down the queue now, a Funeral Tout, and he'll sell you a better place, and a wreath, and a go on the bell. Who pays for that? Who's it paid to? Go up the avenue to the King's Door and see who's about. If you can lay your hands on the guest list, that's the thing. The real one's got everybody on it who was ever invited, and it blew away in the wind.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Funeral Tout",
+          "count": 6,
+          "zone": "quiet_kingdom"
+        },
+        {
+          "type": "fetch",
+          "target": "qkq_page",
+          "count": 5
+        }
+      ],
+      "accept_text": "The pages have been loose for so long that they've got a bit wild. Hold on to them with both hands.",
+      "turn_in_text": "These are the ones. Look at that lovely writing.\n\nAnd look here. It's the first name on the first page. 'His Majesty, Osmund.' There's no tick. He never came! We've had a funeral for three hundred years, and the king never turned up to it.",
+      "next_quest_id": "qk_after_you",
+      "requires_quests": [
+        "qk_the_other_end"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Usher's Staff",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 971,
+          "identity": "healer",
+          "icon_id": "gear_inv_staff_21",
+          "weapon_damage_min": 14,
+          "weapon_damage_max": 19,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Usher's Jerkin",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 40,
+          "required_level": 13,
+          "sell_price": 777,
+          "identity": "feral",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Usher's Mantle",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "frost_spell_power": 9
+          },
+          "armor_value": 16,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "frost",
+          "icon_id": "gear_inv_shoulder_28"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_after_you",
+      "title": "After You",
+      "giver_npc_id": "qk_front",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "If he isn't in there, then he's out here. I've been thinking about it. What would you do, if you woke up dead, and there was a great long line of people, and nobody could tell you what it was for? You'd join it. If you were the sort of man who meant well, then you'd go right to the back and you'd let people in front of you. There's somebody in the Long Wait who's been in the same spot for as long as I've had the job. Go and have a look at his nose.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "quiet_kingdom",
+          "target_x": 62,
+          "target_y": 125,
+          "radius": 5,
+          "label": "Find the man in the Long Wait who keeps on letting people go in front of him"
+        }
+      ],
+      "accept_text": "Here's a coin. Hold it up next to him, and don't make it obvious.",
+      "turn_in_text": "Is that me? They've made it look very straight. It was always a bit to the left.\n\nOh, now I see. Is it all of these people? But I was only there for nine days. I signed two things, and one of them was about geese. What on earth do they want to see me for?",
+      "next_quest_id": "qk_what_they_came_for",
+      "turn_in_npc_id": "qk_king",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "qkq_coin",
+            "name": "Coin With a Nose on It",
+            "description": "It's worn nearly smooth, except for the nose.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "qk_a_different_nose"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Patient Hauberk",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 12
+          },
+          "armor_value": 64,
+          "required_level": 13,
+          "sell_price": 777,
+          "identity": "storm",
+          "icon_id": "gear_inv_chest_chain_10"
+        },
+        {
+          "name": "Patient Breastplate",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 96,
+          "required_level": 13,
+          "sell_price": 777,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate08"
+        },
+        {
+          "name": "Patient Cloak",
+          "slot": "back",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 12,
+          "required_level": 13,
+          "sell_price": 427,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_misc_cape_21"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_what_they_came_for",
+      "title": "What They Came For",
+      "giver_npc_id": "qk_king",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "Please don't tell anybody. They've waited so long, and I'm not much to look at. But I should like to know what they came to say, before it's time to go up there. Would you ask some of them for me? You needn't bother the ones who are resting. There's an old gravedigger in the Cheap Seats who'd know what the poor people wanted, because nobody else ever asked them. And there's a lady called Amity, who's good with sad people. I'd go myself, but I'd lose my place.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "quiet_kingdom",
+          "target_x": 32,
+          "target_y": 70,
+          "radius": 5,
+          "label": "Ask Gravedigger Nell what the paupers came for"
+        },
+        {
+          "type": "explore",
+          "target": "quiet_kingdom",
+          "target_x": 64,
+          "target_y": 56,
+          "radius": 5,
+          "label": "Ask Sister Amity what the sad ones came for"
+        }
+      ],
+      "accept_text": "If it's about the geese, then I'm very sorry about the geese.",
+      "turn_in_text": "What did they say?\n\n'He let us off the hearth tax.' I did do that! It was the other thing I signed. I'd forgotten about that, and it was only for the one winter. They were warm for one winter, and they came all of this way to say so.\n\nThen I'd better go up. I can't have them thanking the wrong man.",
+      "next_quest_id": "qk_the_understudy",
+      "requires_quests": [
+        "qk_after_you"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Osmund's Sash",
+          "slot": "waist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 427,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_belt_28"
+        },
+        {
+          "name": "Osmund's Gauntlets",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 44,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_gauntlets_02"
+        },
+        {
+          "name": "Osmund's Grips",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 27,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "strength",
+          "icon_id": "gear_inv_gauntlets_23"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_the_understudy",
+      "title": "The Stand-In (Elite)",
+      "giver_npc_id": "qk_king",
+      "zone": "quiet_kingdom",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "I've got nothing to give you, I'm afraid. It all went to a cousin. But there's an actor sitting on my chair in there, and a committee crying over somebody they never met, and I think it's got to stop now, for everyone's sake and for his. I don't believe that he's a bad man. I think he was given a part, and nobody came to tell him that the play was over. Go through the King's Second Funeral, with some friends. Send the Weeping Committee home, and tell The Stand-In that he can take his bow.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Weeping Committee",
+          "count": 1,
+          "zone": "kings_second_funeral"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Stand-In",
+          "count": 1,
+          "zone": "kings_second_funeral"
+        }
+      ],
+      "accept_text": "Be kind about it, if he'll let you. He's been doing me for three hundred years, and I only managed nine days.",
+      "turn_in_text": "So it's quiet in there? It's properly quiet? Then I'll go up.\n\nNo, I'm not going in. I've thought about it, and I'm going to start here, with this gentleman, and I'm going to say hello, and then I'll do the lady behind him. I'll go down the whole line. It'll take me years. Isn't that wonderful?",
+      "next_quest_id": "qk_on_the_saturday",
+      "elite": true,
+      "requires_quests": [
+        "qk_what_they_came_for"
+      ],
+      "reward_exp": 1470,
+      "reward_gold": 5400,
+      "unique_item_defs": [
+        {
+          "name": "Nine-Day Cap",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7,
+            "hit_rating": 5
+          },
+          "armor_value": 49,
+          "required_level": 14,
+          "sell_price": 1194,
+          "identity": "assassin",
+          "icon_id": "gear_inv_helmet_33"
+        },
+        {
+          "name": "Nine-Day Pendant",
+          "slot": "neck",
+          "item_level": 18,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 895,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        },
+        {
+          "name": "Nine-Day Coif",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 6,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 79,
+          "required_level": 14,
+          "sell_price": 1194,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_helmet_15"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "qk_on_the_saturday",
+      "title": "On the Saturday",
+      "giver_npc_id": "qk_king",
+      "zone": "quiet_kingdom",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "There's one thing more, and I'm a bit shy about it. I was going to be married, on the Saturday. Her name was Maude. She had a laugh like a gate. I've looked for her all down this line, as far as I could see without leaving it, and she isn't here, so I expect that she had a long life with somebody else, and I hope that she did. But if you should ever hear of her, would you give her this? I'd been keeping it in my shoe.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "qkq_ring",
+          "count": 1,
+          "label": "Give the king's ring to Lady Maude, who's in Kingswake"
+        }
+      ],
+      "accept_text": "She'll have been an old lady when she died. She'll have had stories.",
+      "turn_in_text": "You mean that he's here? He's been in the queue?\n\nI've been sitting thirty yards from him for three hundred years, because I didn't like to push in, and he's been standing there because he didn't like to push in. Oh, that's us! That's us all over. Help me up. No, I can run. You watch me.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "qk_widow",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "qkq_ring",
+            "name": "Ring Out of a King's Shoe",
+            "description": "It's a thin gold ring, and it's bent to the shape of a foot.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "qk_the_understudy"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Betrothed Boots",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 29,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "bear",
+          "icon_id": "gear_inv_boots_plate_05"
+        },
+        {
+          "name": "Betrothed Sabatons",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 70,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "crusader",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Betrothed Robe",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 11
+          },
+          "armor_value": 21,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "shadow",
+          "icon_id": "gear_inv_chest_cloth_46"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_second_hand",
+      "title": "One Funeral, Second Hand",
+      "giver_npc_id": "item:qkq_invoice",
+      "zone": "quiet_kingdom",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "It's an invoice for a funeral. It's got mourners on it by the hour, and a ham, and three hundred years of late fees, and it's addressed to the king. Nobody's paid it, and somebody's still adding to it. Verger Silas Thorne stands at the King's Door, and he said that something had gone wrong with the arrangements.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "qkq_invoice",
+          "count": 1,
+          "label": "Show the invoice to Verger Silas Thorne, by the King's Door"
+        }
+      ],
+      "accept_text": "The sum at the bottom's got a great many noughts on it, and it doesn't look as if anyone's checked it.",
+      "turn_in_text": "It's all the one ham! They've charged him for the same ham every day for three hundred years!\n\nI've been standing here telling people to hush, and I was hushing them for this. I'm going to go and sit down. I've not sat down since I was a boy.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "qk_verger",
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Invoiced Spaulders",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 57,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "earthen",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Invoiced Pauldrons",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 86,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Invoiced Band",
+          "slot": "ring",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 1
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_28"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_the_first_to_leave",
+      "title": "The First to Leave",
+      "giver_npc_id": "qk_innkeeper",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I'd like to go to bed. I'd like it more than anything in the world. But the wake goes on until the first guest goes home, and nobody will, because then they'd be the one who went first. I've had an idea, though. If I ran out of mugs then they'd have to stop. The trouble's those crows. They steal the mugs, and then they feel bad, and they bring them back! I need the birds to stop being so honest. Go up to the Crow Court and thin out the Court Crows a bit.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Court Crow",
+          "count": 7,
+          "zone": "quiet_kingdom"
+        },
+        {
+          "type": "fetch",
+          "target": "qkq_button",
+          "count": 3
+        }
+      ],
+      "accept_text": "If one of them gives you a button then keep it. It means that you've won.",
+      "turn_in_text": "You've got three buttons! You've done better than the last magistrate we had.\n\nI've got eleven mugs left, I've counted them, and there's forty of them out there, so it won't be long, and then I'm going to lie down, and I'm going to do it with my boots on.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Wake-Keeper's Waistguard",
+          "slot": "waist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "strength": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 66,
+          "required_level": 13,
+          "sell_price": 427,
+          "identity": "warden",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Wake-Keeper's Knife",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 738,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_weapon_shortblade_05",
+          "weapon_damage_min": 26,
+          "weapon_damage_max": 35,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Wake-Keeper's Slippers",
+          "slot": "feet",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "frost_spell_power": 8
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "frost",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_what_was_he_like",
+      "title": "What Was He Like?",
+      "giver_npc_id": "qk_toast",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I've got the start. 'Friends, we're here to remember a king.' It's strong, isn't it? And then I've got to say something about him, and I've had nothing for forty years. There must be somebody who knew him. They're all out there in the queue, but they've been robbed of their tickets by those Queue Jumpers, and they won't talk about anything else. Get them their tickets back. Then I'll go down the line and I'll ask them what he was like.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "qkq_ticket",
+          "count": 7
+        }
+      ],
+      "accept_text": "Give them back in the right order, or there'll be words.",
+      "turn_in_text": "I've asked nineteen of them! Do you know what they said? He gave up his seat for a lady with a pig.\n\nThat's it, that's the speech. 'Friends, we're here to remember a king, and he gave up his seat for a lady with a pig.' I'm going to need a bigger mug.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Toastmaster's Mantle",
+          "slot": "shoulder",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 15,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Toastmaster's Legplates",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 90,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Toastmaster's Wristguards",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 1
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 41,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_bracer_01"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_a_bit_of_crust",
+      "title": "A Bit of Crust",
+      "giver_npc_id": "qk_cook",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "It wants salt. I've baked for this wake every day for thirty years, and I'll tell you a trade secret. It isn't the filling, it's the salt. There's no sea for miles, but there's a garden up there where they've been crying since before my grandad was born, and you'll never taste anything like it. It's clean, you know. It's just sad. Fetch me some of those tears off the Salt-Tear Wisps, and I'll do you a pie that'll break your heart.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "qkq_tear",
+          "count": 6
+        }
+      ],
+      "accept_text": "Try not to think about it, and don't tell the lady by the window.",
+      "turn_in_text": "There, look at the size of that one. She must have really liked him.\n\nA pinch, and no more than a pinch, or they all start telling you about their mothers. Here you are, and there's a hot one in the bag for the road.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Pieman's Mace",
+          "slot": "main_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 645,
+          "identity": "strength",
+          "icon_id": "gear_inv_mace_05",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 34,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Pieman's Jerkin",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 37,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Pieman's Leggings",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 18,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_a_good_handle",
+      "title": "A Good Handle",
+      "giver_npc_id": "qk_smith",
+      "zone": "kings_second_funeral",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "Those are my handles that they're using in there, and they're dropping them! I can hear it from here. I made those for the first funeral, or my great-great-grandad did, and they were good for one trip up a hill with six men. They've been up and down it every day since. Those bearers are all Fourth Class, too. They only had to pass a test that they'd got two hands, and I've met one who hadn't. Go into the funeral and get my handles back off every Pallbearer, Fourth Class that you see.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "qkq_handle",
+          "count": 6
+        }
+      ],
+      "accept_text": "If there's anybody on the other end, then ask them to put it down gently.",
+      "turn_in_text": "Would you look at that? It's gone flat all down the one side.\n\nI can beat that out. I'll put them by for somebody who'll only want them the once. That's all that I've ever asked of anybody.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Coffin-Maker's Hauberk",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 68,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_chain_04"
+        },
+        {
+          "name": "Coffin-Maker's Breastplate",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 102,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_chest_plate04"
+        },
+        {
+          "name": "Coffin-Maker's Pendant",
+          "slot": "neck",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_her_best_black",
+      "title": "Her Best Black",
+      "giver_npc_id": "qk_widow",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I've worn the same black dress since that Thursday. It was a good one, and I don't complain, but I've sat in it for three hundred years and there's more air than dress. If I should ever have to stand up and be looked at, I'd like to be decent. There's a kind of moth up in the Crow Court that eats mourning clothes, and nothing else. A Mourning-Moth's silk is all that ever went into it. It's the blackest black there is, and I'd like enough for the sleeves.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "qkq_black_silk",
+          "count": 6
+        }
+      ],
+      "accept_text": "I'm not expecting anybody. It's only in case.",
+      "turn_in_text": "Oh, that's black. You could lose a cat in that.\n\nIt's silly, at my age. But I was to wear white, on the Saturday, and I never got to wear anything for anybody after that. I'll do the sleeves tonight, and I'll sit where the light's good.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Lady's Gloves",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_gauntlets_01"
+        },
+        {
+          "name": "Lady's Helm",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 81,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "crusader",
+          "icon_id": "gear_inv_helmet_40"
+        },
+        {
+          "name": "Lady's Greaves",
+          "slot": "feet",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 44,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "earthen",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_something_faster",
+      "title": "Something Faster",
+      "giver_npc_id": "qk_piper",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "Have you ever heard a sad tune played by a man who's bored of it? I've got half a mind to write another. The horses used to dance, did you know that? They had black plumes on, and they'd all nod in time, going up the hill, and that's where the tune comes from. It's the plumes! If I had a few of them I could nail them to a stick, and set it going, and I'd have something to keep time with. There'd be some life in it then. Groom Ley won't let me near the Hearse Horses. He says that I upset them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "qkq_plume",
+          "count": 6
+        }
+      ],
+      "accept_text": "Go round the front of them. The back's where all the opinions are.",
+      "turn_in_text": "Look, it nods! One, two, three, one, two, three. It's a waltz! It was a waltz all along, and we've been playing it like a wet Tuesday.\n\nLachlan Moss, you daft old man, you've had them crying at a waltz.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Piper's Spear",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 971,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_10",
+          "weapon_damage_min": 35,
+          "weapon_damage_max": 48,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Piper's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 33,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Piper's Slippers",
+          "slot": "feet",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_things_they_would_buy",
+      "title": "Things They'd Buy",
+      "giver_npc_id": "qk_shop",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I've got four thousand customers, and not one of them can pick anything up. It's a challenge. So I thought to myself, what does a ghost want? They want to look at something nice. I'm going to do tours! I'll walk them round, nine at a time, and they'll be back before they've lost their place. I only need somebody to go and see if it's safe. Have a look at the ponds in the Weeping Garden, and then go and look at the big horses, and tell me what you'd pay.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "quiet_kingdom",
+          "target_x": 64,
+          "target_y": 44,
+          "radius": 5,
+          "label": "Look over the ponds in the Weeping Garden"
+        },
+        {
+          "type": "explore",
+          "target": "quiet_kingdom",
+          "target_x": 144,
+          "target_y": 52,
+          "radius": 5,
+          "label": "Look over the Last Stables"
+        }
+      ],
+      "accept_text": "Tell me if there's anywhere to sit. They can't sit, but they like to be offered.",
+      "turn_in_text": "Three ponds, forty horses, and only a few of them bit you? That's a day out, that is.\n\nI'll charge them a memory each. I've got a shelf ready. I had one yesterday, from a lady who only stopped to look at the cheese. It was a beach. I've been in it twice.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Shopkeeper's Mantle",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 9
+          },
+          "armor_value": 16,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "nature",
+          "icon_id": "gear_inv_shoulder_21"
+        },
+        {
+          "name": "Shopkeeper's Girdle",
+          "slot": "waist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 44,
+          "required_level": 13,
+          "sell_price": 427,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_03"
+        },
+        {
+          "name": "Shopkeeper's Belt",
+          "slot": "waist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 27,
+          "required_level": 13,
+          "sell_price": 427,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_32"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_pegs",
+      "title": "Pegs",
+      "giver_npc_id": "qk_digger",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "When I put somebody in the ground who couldn't pay for a stone, I'd cut them a peg, and I'd cut a notch in it that was only theirs. That's Joan's, with the two nicks. Then they all woke up, and the first thing they did was pull up their pegs and wave them about, and I can't blame them. But now the Restless Paupers are walking round with each other's, and nobody knows who they are any more, and it's making them ever so cross. Fetch the pegs back for me. I'll know them all. I'll put them right.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "qkq_peg",
+          "count": 7
+        }
+      ],
+      "accept_text": "They weren't bad people, any of them. They were only short.",
+      "turn_in_text": "That's Joan, and that's old Pritchard, and those are the twins. This one was only visiting, bless him, I never did find out who.\n\nI'll go round tonight when they've settled, and I'll say all of the names out loud. It works better than you'd think. It works on most people.",
+      "next_quest_id": "qk_rents_due",
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Grave-Peg Leggings",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 3,
+            "spell_hit_rating": 5
+          },
+          "armor_value": 18,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Grave-Peg Legplates",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 90,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Grave-Peg Wristguards",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 8
+          },
+          "armor_value": 41,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_rents_due",
+      "title": "Rent's Due",
+      "giver_npc_id": "qk_digger",
+      "zone": "paupers_vault",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I dug that vault, and I never charged a penny for it. Now there's a man in there with a crowbar and a ledger, and he isn't even dead! He's telling them that it's so much a night for the bottom bunk, and more for the top, and extra if you've got feet. They're handing over their buttons, because they think that it's still like that. They think it's always going to be like that. Go down the Paupers' Vault. Get back what he's taken off every Tenant in Arrears, and then go up to his office and have a word with The Landlord of the Cheap Seats.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "qkq_rent",
+          "count": 5
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Landlord of the Cheap Seats",
+          "count": 1,
+          "zone": "paupers_vault"
+        }
+      ],
+      "accept_text": "Have as many words as you like. I'd use a shovel.",
+      "turn_in_text": "Two buttons and a tooth. He took a tooth off somebody.\n\nI'll take it all back down there, and I'll tell them that the rent's paid up. They'll want to know how long for. I'm going to say 'for good', and I'm going to stop there until they believe me.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "qk_pegs"
+      ],
+      "reward_exp": 1196,
+      "reward_gold": 4355,
+      "unique_item_defs": [
+        {
+          "name": "Rent-Strike Bracers",
+          "slot": "wrist",
+          "item_level": 17,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 38,
+          "required_level": 13,
+          "sell_price": 662,
+          "identity": "feral",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Rent-Strike Vambraces",
+          "slot": "wrist",
+          "item_level": 17,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 92,
+          "required_level": 13,
+          "sell_price": 662,
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Rent-Strike Cuffs",
+          "slot": "wrist",
+          "item_level": 17,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "holy_spell_power": 10
+          },
+          "armor_value": 19,
+          "required_level": 13,
+          "sell_price": 662,
+          "identity": "holy",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "qk_caught_it",
+      "title": "The Stone Ones Have Caught It",
+      "giver_npc_id": "qk_mourner",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I used to come here for the quiet. It's a lovely garden, and I'd sit by the little pond, and there'd be nine stone ladies looking sad, and I'd eat my sandwich. Then one of them started, and it set off the ponds, and there's a Salt-Tear Wisp behind every bush. I thought it was rain. Now they've all got it, and they've come down off their plinths, and they'll follow you about and lean on you. It's a Weeping Statue, dear, and it weighs two tons. They don't mean you any harm at all, and they've broken Mister Ley's foot. Would you put some of them back to rest?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Weeping Statue",
+          "count": 6,
+          "zone": "quiet_kingdom"
+        },
+        {
+          "type": "kill",
+          "target": "Salt-Tear Wisp",
+          "count": 4,
+          "zone": "quiet_kingdom"
+        }
+      ],
+      "accept_text": "Don't say anything kind to them. I did that, and that's how it started.",
+      "turn_in_text": "Thank you, dear. Listen, you can hear the water now.\n\nIt isn't grief, you know, with those hired ladies. I've sat with people who were grieving, and it's much quieter than that. Mostly they want to know if they've left the stove on.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Rook-Sister's Hatchet",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 738,
+          "identity": "hunter",
+          "icon_id": "gear_inv_axe_05",
+          "weapon_damage_min": 26,
+          "weapon_damage_max": 35,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Rook-Sister's Jerkin",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 4,
+            "hit_rating": 5
+          },
+          "armor_value": 40,
+          "required_level": 13,
+          "sell_price": 777,
+          "identity": "assassin",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Rook-Sister's Robe",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 20,
+          "required_level": 13,
+          "sell_price": 777,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_19"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_brushing_down",
+      "title": "Brushing Down",
+      "giver_npc_id": "qk_groom",
+      "zone": "quiet_kingdom",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "I've got the brush, I've got the oats, and I've got forty horses who'd give me their hooves as sweet as you like. What I haven't got is a way past the lads. They were my grandfather's grooms, and he told them that nobody was to touch those horses until he got back, and then he went and died in Brill. So a Night Groom sees me coming and out comes the pitchfork. I'm his grandson! I've got his ears! And now and then there's a Hearse Horse that's got a taste for it as well. Clear me a way in, and I'll do the rest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Night Groom",
+          "count": 6,
+          "zone": "quiet_kingdom"
+        },
+        {
+          "type": "kill",
+          "target": "Hearse Horse",
+          "count": 4,
+          "zone": "quiet_kingdom"
+        }
+      ],
+      "accept_text": "Leave the big red one in the end stall. That one's never been ridden, and there's a reason.",
+      "turn_in_text": "That's the way in, then. There's my girl, and who's got burrs in her ribs?\n\nI told them, you know, the last two lads. I said, 'He's not coming back, but he sent me.' They gave me a proper salute, and then they went out like candles.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Stablemaster's Gloves",
+          "slot": "hands",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "frost_spell_power": 8
+          },
+          "armor_value": 14,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "frost",
+          "icon_id": "gear_inv_gauntlets_01"
+        },
+        {
+          "name": "Stablemaster's Gauntlets",
+          "slot": "hands",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 47,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Stablemaster's Grips",
+          "slot": "hands",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 29,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "bear",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_holding_a_place",
+      "title": "Holding a Place",
+      "giver_npc_id": "qk_place",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I've got a gentleman who went off to stretch his legs in eleven-something, and he asked me to hold his place, and he hasn't come back. I don't like it. I've never lost one. He said that he was only going up to the Crow Court to see about a button, and he'd be twenty minutes. Would you go and look for him? He's tall, and he's see-through, and he's got a dog.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "quiet_kingdom",
+          "target_x": 180,
+          "target_y": 60,
+          "radius": 5,
+          "label": "Look for a tall gentleman with a dog, in the Crow Court"
+        }
+      ],
+      "accept_text": "If he's not coming back then I need to know, because there's a lady behind him who's been very good about the gap.",
+      "turn_in_text": "He's the what? They've made him the magistrate?\n\nWell, good for him. I'll let the gap close up, then. Do you hear that, my love? You can move up one! Oh, look at her face. Look at it going all the way down the line!",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Placeholder's Handguards",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 62,
+          "required_level": 12,
+          "sell_price": 441,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_13"
+        },
+        {
+          "name": "Placeholder's Shield",
+          "slot": "off_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 117,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_01",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 13
+        },
+        {
+          "name": "Placeholder's Hood",
+          "slot": "head",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 15,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_helmet_07"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_near_it",
+      "title": "Only Near It",
+      "giver_npc_id": "qk_pusher",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "Can I be honest with you? I'm not dead. I know that I ought to be, but I had nothing on, and I saw a queue. You don't leave a queue once you've put a year into it, do you? Only now there's these pages blowing about off the guest list, and they go down the line looking for anybody who isn't written on them, and they've got me twice. It's like being slapped by a bill. Get rid of a few for me, would you? Any Loose Page of the Guest List will do. I only want to see what's at the front.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Loose Page of the Guest List",
+          "count": 7,
+          "zone": "quiet_kingdom"
+        }
+      ],
+      "accept_text": "If anybody asks, I'm with my aunt.",
+      "turn_in_text": "That's a lot better. I haven't been able to stand up straight since Tuesday.\n\nI've been thinking about what I'll say to him, when I get in there. I was going to ask for some money. But everybody else in this line's got something nice to say, so I think I'll just tell him that I had a very good time waiting.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Queue-Dodger's Tome",
+          "slot": "off_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 407,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_1",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Queue-Dodger's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 31,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "agility",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Queue-Dodger's Sash",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {},
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 12,
+          "sell_price": 373,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_04"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

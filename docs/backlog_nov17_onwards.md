@@ -18,7 +18,7 @@ How this file works:
 ## NEXT (Kyle, 24 Dec 2026)
 
 - More mythic dungeons, about eight to a batch: Kyle, 24 Dec 2026, "Alternate as you see fit bro. Eventually everything will be done". The first eight are built (`docs/mythic_design.md`), so it's a batch of these and then a levelling zone or two, turn about.
-- More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief).
+- More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Built so far: the Underbed (9-14, Kalimdor) and the Quiet Kingdom (12-16, Eastern Kingdoms). Caelora is next, and nobody from the recruits has moved into the new ones yet.
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,

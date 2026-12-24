@@ -1,0 +1,784 @@
+{
+  "_notes": "The Underbed's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/underbed_data.py.",
+  "The One That Got Away": [
+    {
+      "name": "Bent Fishhook",
+      "slot": "main_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 5,
+        "agility": 5
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 31,
+      "weapon_damage_max": 42,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "ub_bent_fishhook"
+    },
+    {
+      "name": "Eelskin Leggings",
+      "slot": "legs",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 45,
+      "stat_template": "agi_physical",
+      "item_id": "ub_eelskin_leggings"
+    },
+    {
+      "name": "Waders of the Patient Angler",
+      "slot": "feet",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 6,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 15,
+      "stat_template": "spi_healer",
+      "item_id": "ub_waders_of_the_patient_angler"
+    },
+    {
+      "name": "Ring Out of an Eel",
+      "slot": "ring",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 4
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "ub_ring_out_of_an_eel"
+    }
+  ],
+  "Old Flat-Bottom": [
+    {
+      "name": "Moss-Backed Shield",
+      "slot": "off_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 6
+      },
+      "armor_value": 142,
+      "block_value": 16,
+      "stat_template": "str_physical",
+      "item_id": "ub_moss_backed_shield"
+    },
+    {
+      "name": "Snapper-Beak Cudgel",
+      "slot": "main_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "weapon_damage_min": 31,
+      "weapon_damage_max": 42,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "ub_snapper_beak_cudgel"
+    },
+    {
+      "name": "Barnacled Girdle",
+      "slot": "waist",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 50,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ub_barnacled_girdle"
+    },
+    {
+      "name": "Slow and Steady",
+      "slot": "neck",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 5,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ub_slow_and_steady"
+    }
+  ],
+  "Purser Glint, Still Collecting": [
+    {
+      "name": "Glint's Ticket Punch",
+      "slot": "main_hand",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 44,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "ub_glints_ticket_punch"
+    },
+    {
+      "name": "Drowned Purser's Coat",
+      "slot": "chest",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 24,
+      "stat_template": "int_caster",
+      "item_id": "ub_drowned_pursers_coat"
+    },
+    {
+      "name": "Cash-Box Key",
+      "slot": "neck",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "ub_cash_box_key"
+    },
+    {
+      "name": "Ferryman's Cuffs",
+      "slot": "wrist",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 17,
+      "stat_template": "spi_healer",
+      "item_id": "ub_ferrymans_cuffs"
+    }
+  ],
+  "Overseer Tinny Vox": [
+    {
+      "name": "Tinny's Megaphone",
+      "slot": "off_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 9,
+        "crit_chance_spell": 2
+      },
+      "stat_template": "int_caster",
+      "item_id": "ub_tinnys_megaphone"
+    },
+    {
+      "name": "Quota-Beater",
+      "slot": "two_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "weapon_damage_min": 48,
+      "weapon_damage_max": 66,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ub_quota_beater"
+    },
+    {
+      "name": "Steel-Capped Boots",
+      "slot": "feet",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 3,
+        "dodge_rating": 2
+      },
+      "armor_type": "plate",
+      "armor_value": 92,
+      "stat_template": "str_physical",
+      "item_id": "ub_steel_capped_boots"
+    },
+    {
+      "name": "Overseer's Good Gloves",
+      "slot": "hands",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 61,
+      "stat_template": "agi_physical",
+      "item_id": "ub_overseers_good_gloves"
+    }
+  ],
+  "Shift-Boss Nettie Clamp": [
+    {
+      "name": "Nettie's Short Saw",
+      "slot": "main_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "weapon_damage_min": 31,
+      "weapon_damage_max": 42,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "ub_netties_short_saw"
+    },
+    {
+      "name": "Clocking-In Gloves",
+      "slot": "hands",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 15,
+      "stat_template": "int_caster",
+      "item_id": "ub_clocking_in_gloves"
+    },
+    {
+      "name": "Triple-Shift Jerkin",
+      "slot": "chest",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 45,
+      "stat_template": "agi_physical",
+      "item_id": "ub_triple_shift_jerkin"
+    },
+    {
+      "name": "Whistle on a String",
+      "slot": "neck",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "defense_rating": 2,
+        "dodge_rating": 2
+      },
+      "stat_template": "str_physical",
+      "item_id": "ub_whistle_on_a_string"
+    }
+  ],
+  "Number Four": [
+    {
+      "name": "Number Four's Crank",
+      "slot": "two_hand",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 60,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ub_number_fours_crank"
+    },
+    {
+      "name": "Pressure-Plate Leggings",
+      "slot": "legs",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 4,
+        "dodge_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 118,
+      "stat_template": "str_physical",
+      "item_id": "ub_pressure_plate_leggings"
+    },
+    {
+      "name": "Gasket Bracers",
+      "slot": "wrist",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 54,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ub_gasket_bracers"
+    },
+    {
+      "name": "Valve-Wheel Band",
+      "slot": "ring",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 6,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ub_valve_wheel_band"
+    }
+  ],
+  "The Blockage": [
+    {
+      "name": "Plunger of Last Resort",
+      "slot": "two_hand",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 22,
+        "mp5": 2
+      },
+      "weapon_damage_min": 18,
+      "weapon_damage_max": 24,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "ub_plunger_of_last_resort"
+    },
+    {
+      "name": "Boots That Were in There",
+      "slot": "feet",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "strength": 4,
+        "agility": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 34,
+      "stat_template": "agi_physical",
+      "item_id": "ub_boots_that_were_in_there"
+    },
+    {
+      "name": "Unidentified Cowl",
+      "slot": "head",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 20,
+      "stat_template": "int_caster",
+      "item_id": "ub_unidentified_cowl"
+    },
+    {
+      "name": "Somebody's Good Buckle",
+      "slot": "waist",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "strength": 3,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "defense_rating": 2
+      },
+      "armor_type": "plate",
+      "armor_value": 81,
+      "stat_template": "str_physical",
+      "item_id": "ub_somebodys_good_buckle"
+    }
+  ],
+  "Fizwick Drams, Who Tastes It": [
+    {
+      "name": "Corkscrew Wand",
+      "slot": "ranged",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 2
+      },
+      "secondary_stats": {
+        "spell_power": 6,
+        "crit_chance_spell": 2
+      },
+      "weapon_damage_min": 29,
+      "weapon_damage_max": 39,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "ub_corkscrew_wand"
+    },
+    {
+      "name": "Taster's Apron",
+      "slot": "chest",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 26,
+      "stat_template": "spi_healer",
+      "item_id": "ub_tasters_apron"
+    },
+    {
+      "name": "Bottle-Glass Shoulders",
+      "slot": "shoulder",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 71,
+      "stat_template": "agi_physical",
+      "item_id": "ub_bottle_glass_shoulders"
+    },
+    {
+      "name": "Fizwick's Second-Best Flask",
+      "slot": "off_hand",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 15,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ub_fizwicks_second_best_flask"
+    }
+  ],
+  "Chief Engineer Grix Fullbore": [
+    {
+      "name": "Fullbore Rifle",
+      "slot": "ranged",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "weapon_type": "gun",
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 5
+      },
+      "weapon_damage_min": 30,
+      "weapon_damage_max": 41,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "ub_fullbore_rifle"
+    },
+    {
+      "name": "Grix's Riveting Hammer",
+      "slot": "main_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "weapon_damage_min": 36,
+      "weapon_damage_max": 49,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "ub_grixs_riveting_hammer"
+    },
+    {
+      "name": "Shredder-Plate Breastplate",
+      "slot": "chest",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 133,
+      "stat_template": "str_physical",
+      "item_id": "ub_shredder_plate_breastplate"
+    },
+    {
+      "name": "Chief Engineer's Goggles",
+      "slot": "head",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 47,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ub_chief_engineers_goggles"
+    }
+  ],
+  "What's in the Tank": [
+    {
+      "name": "Arm Out of the Tank",
+      "slot": "two_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 15,
+        "crit_chance_spell": 4
+      },
+      "weapon_damage_min": 19,
+      "weapon_damage_max": 26,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "ub_arm_out_of_the_tank"
+    },
+    {
+      "name": "Tank-Black Cloak",
+      "slot": "back",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "strength": 4,
+        "agility": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 17,
+      "stat_template": "agi_physical",
+      "item_id": "ub_tank_black_cloak"
+    },
+    {
+      "name": "Drowned Rigger's Hauberk",
+      "slot": "chest",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 89,
+      "stat_template": "agi_physical",
+      "item_id": "ub_drowned_riggers_hauberk"
+    },
+    {
+      "name": "Lid-Iron Pauldrons",
+      "slot": "shoulder",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 113,
+      "stat_template": "str_physical",
+      "item_id": "ub_lid_iron_pauldrons"
+    }
+  ],
+  "Grandfather Whisker": [
+    {
+      "name": "Whisker as Long as You Are",
+      "slot": "two_hand",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 60,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "ub_whisker_as_long_as_you_are"
+    },
+    {
+      "name": "Swallowed Wedding Ring",
+      "slot": "ring",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ub_swallowed_wedding_ring"
+    },
+    {
+      "name": "Pond-King's Mantle",
+      "slot": "shoulder",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 20,
+      "stat_template": "int_caster",
+      "item_id": "ub_pond_kings_mantle"
+    },
+    {
+      "name": "Hundred-Hook Hauberk",
+      "slot": "chest",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 78,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ub_hundred_hook_hauberk"
+    }
+  ]
+}

@@ -644,6 +644,11 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    # the homebrew levelling zones' dungeons (world/homebrew_zones.py, 24 Dec 2026)
+    "Chief Engineer Grix Fullbore": ("hb_fullbores_pressure_gauge", "Fullbore's Pressure Gauge", "neck", "armor", None, "vanguard",
+                                     "The needle's been in the red for so long that it's forgotten there's anywhere else to be.", "gear_epic_fullbores_pressure_gauge"),
+    "The Stand-In": ("hb_paper_crown_of_the_stand_in", "Paper Crown of the Stand-In", "head", "armor", "cloth", "haste_caster",
+                       "It's paper, and it's painted gold. From the back of the hall you'd never have known.", "gear_epic_paper_crown_of_the_stand_in"),
     # the ten dungeons whose last boss had no piece (20 Dec 2026), each on its own HX1 icon (tools/slice_heroic_only_hx1.py)
     "The Marrowmaw": ("hb_marrow_gnawed_bracers", "Marrow-Gnawed Bracers", "wrist", "armor", "mail", "hunter",
                       "The Marrowmaw chewed on these for a while and gave up. The tooth marks go right through the "

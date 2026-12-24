@@ -3,6 +3,8 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "Chief Engineer Grix Fullbore": "hb_fullbores_pressure_gauge",
+    "The Stand-In": "hb_paper_crown_of_the_stand_in",
     "The Marrowmaw": "hb_marrow_gnawed_bracers",
     "Hrimthal, the Bound Winter": "hb_bindings_of_the_bound_winter",
     "The Thunderwell's Heart": "hb_thunderwell_mantle",
@@ -6883,6 +6885,55 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "hb_fullbores_pressure_gauge": {
+      "name": "Fullbore's Pressure Gauge",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "attack_power": 31,
+        "hit_rating": 6
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "The needle's been in the red for so long that it's forgotten there's anywhere else to be.",
+      "identity": "vanguard",
+      "icon_id": "gear_epic_fullbores_pressure_gauge",
+      "heroic_only": "Chief Engineer Grix Fullbore",
+      "bound": true
+    },
+    "hb_paper_crown_of_the_stand_in": {
+      "name": "Paper Crown of the Stand-In",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "spell_power": 49,
+        "haste": 14
+      },
+      "armor_value": 118,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "It's paper, and it's painted gold. From the back of the hall you'd never have known.",
+      "identity": "haste_caster",
+      "icon_id": "gear_epic_paper_crown_of_the_stand_in",
+      "heroic_only": "The Stand-In",
+      "bound": true
     },
     "hb_marrow_gnawed_bracers": {
       "name": "Marrow-Gnawed Bracers",

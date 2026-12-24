@@ -165,6 +165,8 @@ class Monkey:
         cls = self.rng.choice(self.classes)
         self.trail.append(f"hero {cls} {lv}")
         self.sm.player = Character(name="Monkey", char_class=cls, level=lv)
+        from world.personal_kits import grant              # the racials the character screen gives, so a load doesn't look like it added them
+        grant(self.sm.player)
         try:
             self.sm.player.enable_training(grandfather=self.rng.random() < 0.7)
         except Exception:                                    # noqa: BLE001
@@ -377,7 +379,7 @@ class Monkey:
             "bags": sorted(str(getattr(i, "name", i)) for i in p.inventory),
             "materials": sorted((m.name, m.quantity) for m in p.materials),
             "consumables": sorted((c.name, c.quantity) for c in p.consumables),
-            "effects": sorted(str(getattr(e, "name", e)) for e in getattr(p, "active_effects", None) or []),
+            # no "effects": a skill's buff lasts until you log out, on purpose (Kyle, 23 Dec 2026)
             "talents": str(getattr(p, "talents_learned", None) or getattr(p, "talent_points_spent", None)),
             "max health": p.health, "abilities": sorted(getattr(a, "name", str(a)) for a in getattr(p.ability_book, "abilities", {}).values())
             if isinstance(getattr(getattr(p, "ability_book", None), "abilities", None), dict) else None,
