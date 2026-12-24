@@ -10,6 +10,11 @@ abilities feel a bit off. Like the healing killing, or healing to damage etc. A 
 fight etc. Gimmicks are fun in small phases. Like a phase where we must do x or y, not a whole fight like that." Every
 boss below is now a proper fight first, with its trick kept to a short phase.
 
+**Third version, that evening.** Kyle: "But what do these abilities do ... But damage? Heal? ... Needs more....something
+concrete", and "Keep in mind this is scaled for peak T1 raiding. The players should have ilvl 69-75 gear." So every
+ability has its numbers, under **What everything does**. The other three raids and the leviathans have been remade first
+(`docs/raid_standard.md`), and this one's set as a step above them.
+
 ## What's already settled (Kyle's calls, not up for redesign)
 
 - Fourteen bosses for a party of five: Hunter Rise 3, Spirit Rise 3, Elder Rise 3, Central 5. Cairne is last, and only
@@ -59,6 +64,10 @@ for choosing.
 
 ---
 
+**How to read the numbers.** At item level 75 a tank has about 27,000 health and everybody else about 12,000 to 14,000. Bracing
+halves a warned hit. Every boss also swings at the tank every turn. They're starting points: the sims set the real ones,
+the way they did for the other three raids.
+
 # THE LANDING
 
 ## 1. The Lift-Warden
@@ -70,6 +79,16 @@ for choosing.
 - **The phase: Going Up** (at two thirds and at one third, three turns each). It scoops two of you into the cage. Up
   there you break the chain before it reaches the top. The other three hold the kodo. Then everyone's back down.
 - **The end.** The cage is torn loose and swings over the whole party every third turn.
+
+**What everything does.** Health about 480,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Gore | Every 4 turns, 17,000 to the tank, warned 2 turns ahead | A defensive or a shield halves it |
+| Stampede | Every 5 turns, 9,000 to the front row, warned | Brace |
+| Cage Hooks | Every 4 turns, a bleed on somebody in the back row: 900 a turn, stacks to 4 | Cleanse it |
+| Swinging Cage | Below 33%, every 3 turns, 28,000 split across everyone | Every defensive used makes it smaller |
+| **Going Up** | At 66% and 33%, 3 turns. Two of you break a chain with 24,000 health | Win: 30% more damage taken for 2 turns. Lose: 10,000 to the two in the cage |
 
 ---
 
@@ -85,6 +104,16 @@ for choosing.
 - **The end.** The head you hit most is dead. The other two share its turns, so the last quarter is quicker, and it's a
   little different depending on which one you took.
 
+**What everything does.** Health about 520,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Wolf | Every 5 turns, 8,000 to whoever has the least health, double under half health | Keep everyone up |
+| Kodo | Every 5 turns, 9,000 to the front row, warned | Brace |
+| Lion | Every 4 turns, 5,000 to one person in the back row and a bleed for 900 a turn | Cleanse it |
+| Blood Frenzy | 5% more damage every 3 turns, up to 40% | Finish it |
+| **The Kill** | At 50%, 3 turns. Holds one person and does 4,000 a turn to them | Do 26,000 to the head that has them |
+
 ## 3. Skorrag the Tanner
 *A thin demon in a coat of other people's hides.*
 
@@ -94,6 +123,15 @@ for choosing.
   harder to hurt while he does. Tear it off him. He goes for whoever had the last shield or guard on them, so a sharp
   group can choose who.
 - **The end.** He stops being careful. The knives come out in both hands and the wounds stack twice as fast.
+
+**What everything does.** Health about 460,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Flensing Knife | Every 2 turns, 5% of the tank's armor off, up to 8 times. At 8 he hits for 20,000 | Somebody else shields or guards the tank |
+| Tanning Acid | Every 5 turns, 8,500 to a row, warned | Brace |
+| Hide Hook | Every 6 turns, on the healer: 1,000 a turn and 40% less haste | Dispel it |
+| **Measured For It** | At 66% and 33%, 3 turns. He takes 80% less damage inside a hide with 32,000 health | Win: 30% more damage taken for 2 turns. Lose: whoever's hide it is loses a fifth of their health for the fight |
 
 ## 4. Nahari, the Huntress Who Rises *(the token: legs)*
 *She's been killed a hundred times and she's sick of it.*
@@ -106,6 +144,16 @@ for choosing.
 - **The phase: Remembers You** (each time she gets up, three turns). She hunts whoever landed the killing blow, and
   only them. Keep that person alive and she loses the scent. So it's worth thinking about who finishes her.
 - **The end.** The third time she stays down, and she thanks whoever did it.
+
+**What everything does.** Health about 420,000, then 40% of it twice.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Aimed Shot | Every 3 turns, 9,500 to one person, warned | Brace |
+| Snare | Every 6 turns, holds somebody for 1 turn | Dispel it |
+| Two Hounds | 30,000 health each, 3,000 a turn to whoever they're on | Taunt them |
+| Hunter's Mark | One person takes 25% more damage. It moves every 4 turns | Shield whoever has it |
+| **Remembers You** | 3 turns after she gets up, 6,000 a turn to whoever killed her | Keep them alive and she takes 30% more damage for 2 turns |
 
 ---
 
@@ -122,6 +170,16 @@ for choosing.
   window with the healer invited: one big heal thrown at the boss, or two, and then it's back to normal.
 - **The end.** The last two totems wake together.
 
+**What everything does.** Health about 500,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Chain Lightning | Every 4 turns, 8,500 to one person, then half to the next in the row, then half again | Brace |
+| Healing Rain | Every 6 turns, a 2-turn cast. Heals him 5% | Interrupt it |
+| Earth Shock | Every 4 turns, 16,000 to the tank, warned | A defensive |
+| Four totems | One wakes every 6 turns, 25,000 health. Fire: 900 a turn to everyone. Water: 30% less haste. Earth: he hits 25% harder. Air: he acts faster | Kill it |
+| **The World Turned Over** | At 50%, 2 turns. Healing done to him hits him for double. Nothing else changes | A bonus. There's no price for skipping it |
+
 ## 6. The Vision-Drinker
 *It drank the Pools of Vision, and it hasn't stopped seeing.*
 
@@ -133,6 +191,15 @@ for choosing.
   feeds a blast on the party. One turn of thinking, and you're back to playing.
 - **The end.** Every eye opens at once and the Gaze comes every other turn.
 
+**What everything does.** Health about 560,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Gaze | Every 5 turns, 8,000 to a row and a 1-turn stun, warned | Bracing stops the stun |
+| Loose Eyes | Two every 6 turns, 14,000 health, 2,000 a turn each | Pop them |
+| Long Drink | Every 5 turns, takes 15% of somebody's mana, or their strength | Dispel it |
+| **It's Already Seen This** | At 66% and 33%, 1 round. It names a move for each of you | Each one who does something else: 8% more damage taken for 3 turns. Each one who doesn't: 2,500 to everyone |
+
 ## 7. The Mourning Mother *(the token: feet)*
 *She's crying. She has a great many arms, and she only wants to hold you.*
 
@@ -143,6 +210,16 @@ for choosing.
   your own, built so any class can beat it, healers and tanks included. Win and she's hurt by it. The four outside keep
   going a man down.
 - **The end.** She stops weeping, and every hand comes out at once.
+
+**What everything does.** Health about 580,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Weeping | Every turn, 700 to everyone, and 70 more each turn | Coming Here resets it |
+| Great Arms | Every 4 turns, 18,000 to the tank, warned | A defensive |
+| Hands | Every 6 turns, hold 2 people. 13,000 health each | Kill the hand |
+| The Kept | Two dead every 8 turns, 25,000 health | Kill them |
+| **Come Here** | At 66% and 33%, 3 turns. One person alone against one enemy worth three of their own best hits | Win: 6% of her health gone and Weeping starts again. Lose: 9,000 to them |
 
 ---
 
@@ -158,6 +235,16 @@ for choosing.
   one note before the fourth and it falls apart. If the fourth sounds, it hits like a wall.
 - **The end.** One of the four remembers himself. For the last quarter he's mending you and not them.
 
+**What everything does.** Health about 150,000 each.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Moonfire | Every 3 turns, 5,000 to one person and 800 a turn for 4 turns | Dispel it |
+| Roots | Every 5 turns, a 2-turn cast. Holds 2 people for 2 turns | Interrupt it first |
+| Mending | Every 4 turns, a 2-turn cast. Heals all four for 5% | Interrupt it second |
+| Claws | Every 4 turns, 15,000 to the tank, warned | A defensive |
+| **The Old Song** | At 66% and 33%, 4 turns, one note a turn | Interrupt any one of the four. If the last one sounds, 11,000 to everyone |
+
 ## 9. The Ancestor-Engine
 *A wheel with the tauren dead bound to its spokes.*
 
@@ -169,12 +256,20 @@ for choosing.
   whole party its breath back.
 - **The end.** A spoke snaps, and it hits harder and wilder.
 
+**What everything does.** Health about 600,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Crush | Every 4 turns, 19,000 to the tank, warned | A defensive |
+| Loose Chains | Every 5 turns, 8,500 to the back row, warned | Brace |
+| Bound Ancestor | One every 6 turns, 28,000 health | Kill it in 3 turns or the Engine hits 10% harder for good |
+| **The Wheel** | At 66% and 33%, 3 turns. It stops on 1 of 5 spokes. Any attack on the wheel moves it one | Three do 7,000 to everyone, one does 12,000, one heals everyone for 40% |
+
 ## 10. Neyani Gloomwalker, the Unbloomed
 *Roots, bone and a tauren girl.*
 
 - **The fight.** A druid's fight, sad and dangerous. Roots spread across a row and have to be burned back. Thorns grow in
-  the tank and burst if they're left. Buds open on her and heal her unless they're cut. She lashes out whenever the
-  healing on your side gets big.
+  the tank and burst if they're left. Buds open on her and heal her unless they're cut.
 - **The phase: Choose** (once, at half). She lifts two of you off the ground and asks which one you want back. You pick,
   by name, on the screen. The other is held in the roots for three turns while the rest of you tear them free. It
   happens one time, and people will remember it.
@@ -182,6 +277,15 @@ for choosing.
 - She never says why she does this, and neither does anyone else. A player who reaches Exalted with the Unbroken Horn
   finds out, and then remembers this fight. **Nothing in the raid says more than that**, because the Horn's story is
   held behind its reputation.
+
+**What everything does.** Health about 560,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Creeping Roots | Every 5 turns, 8,500 to a row, warned, and holds one of them | Dispel it |
+| Thorns | Every 3 turns, a stack on the tank. At 4 they burst for 18,000 and 5,000 to the front row | Dispel them |
+| Buds | Two every 6 turns, 15,000 health. Each heals her 1.5% a turn | Cut them |
+| **Choose** | Once, at 50%, 3 turns. The one you didn't pick takes 2,500 a turn behind 30,000 health of roots | Tear them free and she takes 30% more damage for 2 turns |
 
 ---
 
@@ -194,9 +298,18 @@ for choosing.
   the risen in. They take turns, and you can see whose turn is next, so it's about saving the right answer for the right
   mouth. Its arms grab at the front row all the while.
 - **The phase: Say It Again** (twice, three turns each). The mouths go quiet and listen, and then they shout back the
-  last things you did. So for those three turns you use small things, or shields, or you hold your best hit. Then you
-  let go with everything.
+  damage you did. For three turns it stores all of it, and on the fourth it hits the party with a quarter of what it
+  stored, split five ways. Hold back, heal up and put shields on, and the hit's small and it takes 30% more damage for
+  three turns after.
 - **The end.** Two mouths scream at a time.
+
+**What everything does.** Health about 620,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Fear, Silence, Pain and the Call | One mouth a turn, in an order you can see. Holds 1 person; silences casters for 1 turn; 5,000 to everyone; calls 2 dead with 20,000 health | Dispel, interrupt, brace, kill |
+| Grabbing Arms | Every 5 turns, 9,000 to the front row, warned | Brace |
+| **Say It Again** | At 66% and 33%, 3 turns, then the hit. If the party does its usual 90,000, that's 22,500, or 4,500 each. Save your cooldowns for it and it can double | Hold back: 30% more damage taken for 3 turns |
 
 ## 12. Vorghast, the Butcher of the Bluff
 *An apron, a cleaver the size of a door, and a rack on his back.*
@@ -209,6 +322,15 @@ for choosing.
   returned. If he eats it, he heals, and it comes back after the fight.
 - **The end.** He puts the cleaver down and uses his hands.
 
+**What everything does.** Health about 680,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Cleave | Every 4 turns, 20,000 to the tank, warned, and 8,000 to the rest of the front row | A defensive stops the 8,000 |
+| Meat-Hook | Every 5 turns, pulls somebody into the front row for 2 turns, 6,000 and a bleed for 1,000 a turn | Cleanse it |
+| Losing His Temper | 6% more damage every 4 turns, no limit | Be quick |
+| **The Rack** | At 66% and 33%, 3 turns. Takes a quarter of somebody's health and hangs it on a rack with 38,000 health | Smash it and they get it back. If he eats it he heals 6% |
+
 ## 13. Ixaveth, Mother of Hooks
 *She never raises her voice.*
 
@@ -218,6 +340,17 @@ for choosing.
 - **The phase: The Chain** (twice, three turns each). She runs a chain through two pairs of you. While it's on, what
   hurts one hurts the other. Break it, or get both of them through it alive.
 - **The end.** She takes a chain in each hand and pulls, and the whole party moves with it every other turn.
+
+**What everything does.** Health about 640,000.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Hooks | Every 3 turns, 1,000 a turn to one person, up to 3 people at once | Dispel them |
+| Change Places | Every 6 turns, swaps one person from each row for 2 turns | Shield whoever's in front |
+| Slow Knife | Every 6 turns, 26,000 to the tank, warned 3 turns ahead | A defensive, or somebody else's shield |
+| Eyes On You | Every 5 turns, 9,000 to whoever's done the most damage since the last one, warned | Brace |
+| Handmaids | Two every 8 turns, 22,000 health. Each heals her 2% a turn | Kill them |
+| **The Chain** | At 66% and 33%, 3 turns. Two pairs share 40% of what either one takes. Each chain has 18,000 health | Break both and she takes 30% more damage for 2 turns |
 
 ---
 
@@ -250,6 +383,17 @@ moves but you. All five of you get a turn, and he says one word.
 
 Then it's quiet. You take what you came for, and you walk back to the stair, and behind you he gets up.
 
+**What everything does.** Health about 1,000,000 over four parts.
+
+| Ability | What it does | What you do about it |
+|---|---|---|
+| Runespear | Every 4 turns, 21,000 to the tank. He calls it out 2 turns ahead | A defensive |
+| War Stomp | Every 6 turns, 9,000 to everyone and a 1-turn stun on anyone who isn't braced | Brace |
+| Two Voices (75%) | Twice, both voices name who's hit next. 14,000 to the real one | Brace the one he calls brave |
+| Two of Him (50%) | He fights beside you with 60,000 health. The other one hits him for 6,000 a turn | If he lives, you all deal 15% more damage in the last part |
+| Unmade (25%) | The light: 600 to everyone every turn, and 300 more each turn | Finish it |
+| The last of it (3%) | He stops the sun. One free turn each | Take it |
+
 ---
 
 # What it needs built
@@ -266,8 +410,8 @@ raids too.
 | **A boss who fights for you** | Cairne |
 
 The practice party in the sims has to learn every phase, or the numbers mean nothing. Targets are the other raids': a
-heroic-geared party that plays it properly beats the first bosses, the High Rise wants some raid gear, and a party that
-ignores its phases loses.
+step above them. A careful party at item level 69 can beat the Lift-Warden and not much else, the rises want 72, the High
+Rise and Cairne want 75, and a party that ignores its phases loses.
 
 **Art:** the bosses are done. It needs ground and props for the rises, about a dozen kinds of trash, and a painted
 backdrop for each map. We have a lot of Mulgore already, so the ask would be small.
