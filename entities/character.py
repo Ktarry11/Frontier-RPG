@@ -3002,8 +3002,10 @@ class Character(StatusEffectMixin):
         # 14 Nov 2026: "we don't need every single ability"). An old save can still have one
         # slotted; it is not in the book any more, so it goes too.
         retired = _retired_ability_ids()
+        from combat.lower_rank import base_id
         for slots in (self.hotbar, getattr(self, "extra_slots", None) or []):
             for i, aid in enumerate(slots):
+                aid = base_id(aid)                      # a lower rank goes when its spell does
                 # ...but only if it really is gone. Fourteen ids the refine cut came back in the CoA ports (28 Nov,
                 # Foul Invocation, Divine Fury, Elder Magi Rune...), and a stale entry here was clearing them off
                 # the hotbar of anyone who slotted them.
@@ -3055,7 +3057,7 @@ class Character(StatusEffectMixin):
         # from the data on load) wasn't in it, and every level-up put a second copy on the main bar.
         for aid in list(self.hotbar) + list(getattr(self, "extra_slots", None) or []):
             if isinstance(aid, str):
-                self.hotbar_autofilled_ids.add(aid)
+                self.hotbar_autofilled_ids.add(aid.split("@")[0])       # rank 3 of it on the bar is it on the bar
         for ability in self.get_learned_abilities():
             if ability.ability_id in self.hotbar_autofilled_ids:
                 continue
@@ -5420,7 +5422,7 @@ class Character(StatusEffectMixin):
         """The player put this ability somewhere: _autofill_hotbar never places it again, even after it's taken off."""
         if not hasattr(self, "hotbar_autofilled_ids"):
             self.hotbar_autofilled_ids = set()
-        self.hotbar_autofilled_ids.add(ability_id)
+        self.hotbar_autofilled_ids.add(ability_id.split("@")[0] if isinstance(ability_id, str) else ability_id)
     
     def unslot_ability(self, hotbar_slot):
         """Remove ability from hotbar slot."""

@@ -25,6 +25,7 @@ from entities.consumable import Consumable
 from config import SCREEN_WIDTH, SCREEN_HEIGHT
 from ui import backdrops as _bd
 from ui import book as _book
+from combat.lower_rank import LowerRank, slot_id, split
 from ui.book import INK, INK_SOFT, INK_FAINT, INK_BLUE, INK_RED, INK_GREEN
 
 #: the boards' leather, by class: the colour the class already wears
@@ -35,6 +36,15 @@ LEATHER = {"Mage": (44, 58, 104), "Warlock": (66, 40, 92), "Priest": (118, 104, 
            "Tideweaver": (20, 78, 92), "Venomancer": (48, 84, 34), "Reaper": (42, 40, 52), "Chronomancer": (98, 84, 48),
            "Primalist": (74, 62, 34), "Barbarian": (100, 54, 32), "Witch Doctor": (78, 48, 84), "Felsworn": (58, 88, 28),
            "Knight of Xoroth": (108, 30, 18), "Templar": (112, 92, 58), "Ranger": (52, 74, 44), "Guardian": (72, 76, 88)}
+
+
+def draw_rank_badge(screen, font, rank, rect):
+    """R3 in the corner of a slot that's held at a lower rank, here and in a fight."""
+    t, sh = font.render(f"R{rank}", True, (190, 232, 255)), font.render(f"R{rank}", True, (0, 0, 0))
+    x, y = rect.x + 4, rect.bottom - t.get_height() - 2
+    for dx, dy in ((1, 1), (-1, 1), (1, -1), (-1, -1)):
+        screen.blit(sh, (x + dx, y + dy))
+    screen.blit(t, (x, y))
 
 
 class SkillsScreen(BaseScreen):
@@ -386,6 +396,9 @@ class SkillsScreen(BaseScreen):
         for i, r in self._rank_rects:
             if r.collidepoint(pos):
                 self.shown_rank = i
+                have = self.selected_ability
+                if have is not None and not self._is_later(player, have) and i <= have.current_rank_index:
+                    self._drag = (slot_id(have, i), pos)            # a lower rank goes on a bar like anything else
                 return
         for kind, what, rank, r in self._item_rects:
             if r.collidepoint(pos):
@@ -393,7 +406,7 @@ class SkillsScreen(BaseScreen):
                     return
                 self.selected_ability, self.shown_rank, self._rank_top = what, rank, 0
                 if kind != "later":
-                    self._drag = (what, pos)
+                    self._drag = (slot_id(what, rank) if kind == "spell" else what, pos)
                 return
         for bar, i, r in self._slots(player):
             if r.collidepoint(pos):
@@ -402,7 +415,7 @@ class SkillsScreen(BaseScreen):
                     self._put(player, bar, i, None)
                     self.selected_ability = None
                 elif have is not None and not self._is_later(player, have):
-                    self._put(player, bar, i, have)
+                    self._put(player, bar, i, have if isinstance(have, Consumable) else slot_id(have, self.shown_rank))
                     self.selected_ability = self.shown_rank = None
                 elif bar[i] is not None:
                     self._drag = (bar[i], pos, bar, i)          # picked up off the bar: let go somewhere, or it's cleared
@@ -597,9 +610,10 @@ class SkillsScreen(BaseScreen):
         out, was = [], ability.current_rank_index
         try:
             for i in range(len(ability.ranks)):
-                ability.current_rank_index = i
+                ability.current_rank_index = i if i > was else was
+                it = LowerRank(ability, i + 1) if i < was else ability       # what it'd be on your bar, price and all
                 try:
-                    lines = [str(t) for t in ability.get_tooltip_lines(player) if t]
+                    lines = [str(t) for t in it.get_tooltip_lines(player) if t]
                 except Exception:                           # noqa: BLE001
                     lines = [ability.name, getattr(ability, "description", "") or ""]
                 if lines and lines[0].strip().lower().startswith(ability.name.strip().lower()):
@@ -655,7 +669,7 @@ class SkillsScreen(BaseScreen):
         if later:
             head += "  -  a talent teaches it" if getattr(what, "requires_talent", False) else "  -  not learned yet"
         elif n != known:
-            head += "  -  not learned yet" if n > known else "  -  you've gone past this one"
+            head += "  -  not learned yet" if n > known else "  -  drag it to a bar to keep it at this rank"
         self._words(screen, head, (tx, R.y + 30), 14, INK_RED if n > known else INK_SOFT, wide=R.right - tx)
         facts = [t for t in lines if t.lower().startswith("cost") or "turn cooldown" in t.lower()][:1]
         if facts:
@@ -700,7 +714,8 @@ class SkillsScreen(BaseScreen):
             ink = INK if k <= known else INK_FAINT
             self._words(screen, str(k + 1), (r.x + 16, r.y + 2), 14, ink, bold=k == known, center=True)
             self._words(screen, f"Level {ranks and what.ranks[k].get('level_req', 1)}", (r.x + 34, r.y + 2), 13, ink)
-            said = "you cast this" if k == known else "known" if k < known else \
+            cost = next((t.split("|")[0].split(":", 1)[1].strip() for t in ranks[k] if t.lower().startswith("cost:")), "")
+            said = (f"{cost}, yours now" if cost else "yours now") if k == known else (cost or "known") if k < known else \
                 (format_coins(rank_cost(what, k + 1)) if pays and rank_cost(what, k + 1) else "")
             s = self._words(screen, said, (r.right - 8, r.y + 3), 12, INK_GREEN if k == known else ink, right=True)
             self._words(screen, change[k], (r.x + 98, r.y + 2), 13, ink, wide=s.x - r.x - 108)
@@ -728,6 +743,9 @@ class SkillsScreen(BaseScreen):
                 pic = self._icon(it, self.SLOT) if it is not None else None
                 if pic is not None:
                     screen.blit(pic, r)
+                rank = getattr(it, "lower_rank", None)
+                if rank:
+                    draw_rank_badge(screen, small, rank, r)
                 if isinstance(what, Consumable):
                     q = small.render(f"x{what.quantity}", True, (255, 240, 190))
                     screen.blit(q, (r.right - q.get_width() - 3, r.bottom - q.get_height() - 1))
@@ -741,9 +759,10 @@ class SkillsScreen(BaseScreen):
         x = self.EXTRA_X + 4 * self.PITCH + 30
         have = self.selected_ability
         if have is not None and not self._is_later(player, have):
-            tips = (f"{have.name} is in your hand.", "Click the slot you want it in.", "ESC closes the book.")
+            low = split(slot_id(have, self.shown_rank))[1] if not isinstance(have, Consumable) else None
+            tips = (f"{have.name}{f', rank {low},' if low else ''} is in your hand.", "Click the slot you want it in.", "ESC closes the book.")
         else:
-            tips = ("Drag a spell onto a bar to put it there.", "Drag one bar slot to another to swap them.",
+            tips = ("Drag a spell, or any rank of it, onto a bar.", "Drag one bar slot to another to swap them.",
                     "Click or right-click a slot to empty it.", "ESC closes the book.")
         for i, t in enumerate(tips):
             self._words(screen, t, (x, self.BAR_Y + 14 + i * 26), 15, (226, 206, 168) if i == 0 else (176, 158, 132), wide=SCREEN_WIDTH - x - 40)

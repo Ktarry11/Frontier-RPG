@@ -15,7 +15,7 @@ How this file works:
 ---
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
-- **Downranked spells on the action bar** (Kyle, 24 Dec 2026: "just like wow to help account for mana issues"), and art for the spellbook.
+- **Art for the spellbook** (sheets SB1 to SB4, prompts sent to Kyle 24 Dec 2026): the book, the desk, the tabs and a drawing for each class.
 - **Asked for on 23 Dec 2026:** "look over smoke tests, class balance, skills etc." Done on 23 and 24 Dec, and one thing's left to watch:
   the Tideweaver healer reads about 30% high at level 40 only. Worth a look once Kyle has healed with one.
 

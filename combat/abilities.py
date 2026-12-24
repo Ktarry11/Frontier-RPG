@@ -6626,8 +6626,18 @@ class AbilityBook:
         self.abilities[ability.ability_id] = ability
     
     def get_ability(self, ability_id):
-        """Get ability by ID."""
-        return self.abilities.get(ability_id)
+        """Get ability by ID. "id@3" is its rank 3, for a bar slot that holds a lower rank (combat/lower_rank.py)."""
+        found = self.abilities.get(ability_id)
+        if found is None and isinstance(ability_id, str) and "@" in ability_id:
+            from combat.lower_rank import LowerRank, split
+            aid, rank = split(ability_id)
+            whole = self.abilities.get(aid) if rank else None
+            if whole is not None and rank <= len(whole.ranks):
+                kept = self.__dict__.setdefault("_lower", {})
+                found = kept.get(ability_id)
+                if found is None or found._whole is not whole:
+                    found = kept[ability_id] = LowerRank(whole, rank)
+        return found
     
     def get_all_abilities(self):
         """Get all abilities."""

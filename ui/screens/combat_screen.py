@@ -555,7 +555,7 @@ class CombatScreen(BaseScreen):
                     self._hand_picker = None
                     from ui.hand_picker import cast_on_hand
                     cast_on_hand(picker.ability, answer,
-                                 lambda: self._execute_ability(picker.actor, picker.ability.ability_id, picker.actor))
+                                 lambda: self._execute_ability(picker.actor, getattr(picker.ability, "bar_id", picker.ability.ability_id), picker.actor))
                 elif answer == "cancel":
                     self._hand_picker = None
             return
@@ -976,7 +976,7 @@ class CombatScreen(BaseScreen):
             elif ab is not None:
                 valid = [eng._coop_objs[n] for n in g.pick.get("valid") or [] if n in eng._coop_objs]
                 if valid:
-                    self.targeting_mode = (ab.ability_id, 0, ab, actor)
+                    self.targeting_mode = (getattr(ab, "bar_id", ab.ability_id), 0, ab, actor)
                     self.targeting_valid_targets = valid
                     self.targeting_hovered = valid[0]
         if g.end is not None and eng.is_active:
@@ -1801,8 +1801,11 @@ class CombatScreen(BaseScreen):
             small = "Stance" if getattr(player, "current_stance", None) else "Form"
         elif not ready and ability.is_form_ready(player) and ability.is_ranged_weapon_ready(player):
             shade = (30, 50, 150, 120)          # can't pay for it: WoW's blue
-        return self._draw_icon_slot(screen, rect, surf, ready=ready, shade=shade, big=big, small=small,
-                                    hotkey=hotkey)
+        self._draw_icon_slot(screen, rect, surf, ready=ready, shade=shade, big=big, small=small, hotkey=hotkey)
+        if getattr(ability, "lower_rank", None):
+            from ui.screens.skills_screen import draw_rank_badge
+            draw_rank_badge(screen, self.renderer.bold(12), ability.lower_rank, rect)
+        return True
 
     def _draw_slot_label(self, screen, rect, name, sub=None, sub_color=None, hotkey=None):
         placed = self._fit_slot_label(rect, name, sub, hotkey)
