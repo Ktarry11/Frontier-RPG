@@ -68,12 +68,8 @@ def draw_unit_frame(renderer, screen, char, x, y, width, big=False, highlight=Fa
     rect = pygame.Rect(x, y, width, height)
 
     # body: the theme's inset gradient, with a keyline; the hero's frame and a selected one are gold-edged
-    body = pygame.Surface(rect.size)
-    for row in range(height):
-        t = row / max(1, height - 1)
-        col = tuple(int(theme.PANEL_TOP[i] + (theme.PANEL_BOTTOM[i] - theme.PANEL_TOP[i]) * t) for i in range(3))
-        pygame.draw.line(body, col, (0, row), (width, row))
-    screen.blit(body, rect.topleft)
+    from ui.renderer import gradient
+    screen.blit(gradient(width, height, theme.PANEL_TOP, theme.PANEL_BOTTOM), rect.topleft)
     edge = theme.FRAME_SELECTED if highlight else (theme.FRAME if big else theme.FRAME_INNER)
     pygame.draw.rect(screen, edge, rect, 1, border_radius=4)
 

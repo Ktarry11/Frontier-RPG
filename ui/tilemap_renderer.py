@@ -60,6 +60,11 @@ def _recruit_pos(recruit):
         pass
     return recruit.x, recruit.y
 
+#: layer tiles that never draw anything themselves (render_tilemap's loop says why, one by one), and the rock its chunks paint
+_MARKERS = {"landmark", "npc", "chest", "boss_marker", "gathering_node", "water", "tropical_water", "tropical_shallow", "deep_water",
+            "shallow_water", "link"}
+_ROCK = {"cliff", "wall", "rock"}
+
 class TilemapRenderer:
     """Renders tilemaps as textured (or flat-color fallback) grids with camera viewport."""
 
@@ -277,18 +282,36 @@ class TilemapRenderer:
                 # the visible range - affordable for a single pond or
                 # mountain range, would need revisiting for a much
                 # bigger clipped feature later.
+                #
+                # A RUN OF THEM AT ONCE (23 Dec 2026): neighbours in a row go down as one blit, and rows alike go down as one
+                # block, so a cave's rock is a few dozen blits and not eight hundred.
                 cw_tiles, ch_tiles = chunk["width_tiles"], chunk["height_tiles"]
-                for ty in range(max(cy0, tile_top), min(cy0 + ch_tiles, tile_bottom)):
-                    for tx in range(max(cx0, tile_left), min(cx0 + cw_tiles, tile_right)):
-                        if tilemap.get_tile(tx, ty, clip_layer) not in clip_tiles:
-                            continue
-                        tscreen_x, tscreen_y = camera.world_to_screen(tx, ty, self.tile_size)
-                        tscreen_x += viewport_rect.x
-                        tscreen_y += viewport_rect.y
-                        src_x = (tx - cx0) * self.tile_size
-                        src_y = (ty - cy0) * self.tile_size
-                        screen.blit(sprite, (tscreen_x, tscreen_y),
-                                    area=pygame.Rect(src_x, src_y, self.tile_size, self.tile_size))
+                size = self.tile_size
+                rows = tilemap.base_layer if clip_layer == "base" else tilemap.collision_layer
+                x_from, x_to = max(cx0, tile_left), min(cx0 + cw_tiles, tile_right)
+                y_to = min(cy0 + ch_tiles, tile_bottom)
+                open_runs, open_from = (), 0
+                for ty in range(max(cy0, tile_top), y_to + 1):
+                    runs = []
+                    if ty < y_to:
+                        row, start = rows[ty], None
+                        for tx in range(x_from, x_to):
+                            if row[tx] in clip_tiles:
+                                if start is None:
+                                    start = tx
+                            elif start is not None:
+                                runs.append((start, tx))
+                                start = None
+                        if start is not None:
+                            runs.append((start, x_to))
+                    if runs == open_runs:
+                        continue
+                    for a, b in open_runs:
+                        sx, sy = camera.world_to_screen(a, open_from, size)
+                        screen.blit(sprite, (sx + viewport_rect.x, sy + viewport_rect.y),
+                                    area=pygame.Rect((a - cx0) * size, (open_from - cy0) * size,
+                                                     (b - a) * size, (ty - open_from) * size))
+                    open_runs, open_from = runs, ty
             else:
                 screen.blit(sprite, (screen_x, screen_y))
 
@@ -873,9 +896,32 @@ class TilemapRenderer:
             self._draw_unmapped_ground(screen, camera, viewport_rect, tilemap,
                                        tile_left, tile_top, tile_right, tile_bottom)
 
+        # MOST TILES HAVE NOTHING OF THEIR OWN TO DRAW (23 Dec 2026): their ground was painted by its chunk above, and what's on
+        # them is a marker or rock its own chunk painted. Those are passed over here without the work below.
+        _rows = (tilemap.base_layer, tilemap.visual_layer, tilemap.collision_layer, tilemap.interaction_layer)
+        _painted = {}
+
+        def _has_art(chunk):
+            """Whether this chunk's picture is really there. Asked once a chunk a frame."""
+            if chunk is None:
+                return False
+            hit = _painted.get(id(chunk))
+            if hit is None:
+                hit = _painted[id(chunk)] = get_landmark_sprite(
+                    chunk["sprite_key"], chunk["width_tiles"] * self.tile_size, chunk["height_tiles"] * self.tile_size) is not None
+            return hit
+
         # Render only visible tiles
         for y in range(tile_top, tile_bottom):
+            _b, _v, _c, _i = (r[y] for r in _rows)
             for x in range(tile_left, tile_right):
+                _t = _c[x]
+                if (not _i[x] or _i[x] in _MARKERS) and (not _v[x] or _v[x] in _MARKERS) and (
+                        not _t or _t in _MARKERS or (_t in _ROCK and (
+                            (_sky and _t == "cliff") or _has_art(tilemap.get_obstacle_chunk_at(x, y))))) and \
+                        _has_art(tilemap.get_water_chunk_at(x, y) if _b[x] in WATER_BASE_TILES
+                                 else tilemap.get_ground_chunk_at(x, y)):
+                    continue
                 # Same priority order as before (interaction > collision >
                 # base) - just resolving to a textured sprite where one is
                 # mapped, falling back to the flat color otherwise.

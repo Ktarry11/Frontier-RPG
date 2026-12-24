@@ -11,6 +11,7 @@ Secrets stay counts and names only here too.
 
 | What was wrong | What fixed it | Guard |
 |---|---|---|
+| Kyle: "we need to test lag and fps". Nobody had measured the game since the maps were redrawn | `tools/frame_test.py` walks about on every map and times it. The ground went down a tile at a time, every button's shading was drawn a line at a time, words were set in type every frame, and 142 recruits were asked where they were 60 times a second. A frame takes half as long now, and 94 still pictures compared before and after are the same to the pixel | `tools/frame_test.py` |
 | Mulgore's raid had fourteen drawn bosses and no raid | The Fallen Bluff: six maps, fourteen bosses with a phase each, nineteen kinds of trash with something to say, 183 items, its own crafting, and a rise that's Darkened if you leave it until last | `tools/qa_raid.py`, `tools/qa_raid_loot.py`, `tools/fit_raids.py --report` |
 | Bosses were drawn under their health bar in whatever room was left, about 45 pixels in a raid fight | In a boss fight the log keeps to the left, and the boss stands beside it as tall as the screen allows, with its adds in front | `ui/screens/combat_screen.py` (`_draw_big_foes`) |
 | A fourth or fifth enemy's card ran under the turn order | The cards stop where the turn order starts | the same file (`_draw_enemy_strip`) |
