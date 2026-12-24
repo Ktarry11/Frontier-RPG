@@ -1,6 +1,6 @@
 # The Caverns of Time: the second big level-60 zone
 
-**Status (24 Dec 2026): Kyle's answers are in, and the hub and all ten maps are built (`tools/build_caverns_all.py`) with their people, creatures, 104 quests, the Long Hunt faction, dailies and hidden places. The three towns, the seven bosses, the five dungeons and the crafting aren't, and the pictures are borrowed until Kyle's sheets come.**
+**Status (24 Dec 2026): built, all but the towns. The hub and ten maps, 115 quests, the Long Hunt, the hidden places, the seven bosses (`tools/build_caverns_bosses.py`), the five dungeons (`tools/build_caverns_deeps.py`) and the crafting (`tools/build_caverns_crafting.py`) are in; `tools/build_caverns_all.py` rebuilds the lot in order. The three towns aren't, and the pictures are borrowed until Kyle's sheets come.**
 
 ## Decided by Kyle (23 Dec 2026)
 - **Where:** the Caverns of Time, under Tanaris. All level 60.

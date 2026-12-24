@@ -12115,6 +12115,237 @@
       ],
       "source": "drop",
       "tool": "jewelers_kit"
+    },
+    "cvc_moonstone_ring": {
+      "name": "Ninth-Night Ring",
+      "inputs": {
+        "bar_upsand": 3,
+        "gem_eclipse_moonstone": 3
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "caster_crit",
+        "flavor": "The bite in the stone's in the right place for the hour. You could tell the time by it, if you knew what year it was.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Ninth-Night Ring",
+          "slot": "ring",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 32,
+            "crit_chance_spell": 12
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13709,
+          "flavor_text": "The bite in the stone's in the right place for the hour. You could tell the time by it, if you knew what year it was.",
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_jewelry_ring_27",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 30,
+            "icd": 0,
+            "describe": "Your damaging spells have a 30% chance to make it Later and Later: 8 Spell Power for 8 turns, stacking up to 6 times.",
+            "apply_effect": {
+              "effect_id": "cvc_moonrise",
+              "name": "Later and Later",
+              "effect_type": "buff",
+              "duration": 8,
+              "potency": 0,
+              "stat_mods": {
+                "spell_power": 8
+              },
+              "on_target": false,
+              "max_stacks": 6
+            }
+          }
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "trainer",
+      "sea": true,
+      "tool": "jewelers_kit"
+    },
+    "cvc_amber_choker": {
+      "name": "Wave Amber Choker",
+      "inputs": {
+        "bar_treaty_iron": 3,
+        "gem_wave_amber": 3
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength",
+        "flavor": "The wave in it's about to break. It's been about to break since before you were born.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Wave Amber Choker",
+          "slot": "neck",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 14149,
+          "flavor_text": "The wave in it's about to break. It's been about to break since before you were born.",
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_07",
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 25,
+            "icd": 0,
+            "describe": "Your attacks have a 25% chance to bring the wave on: 0.7% critical strike for 8 turns, stacking up to 6 times.",
+            "apply_effect": {
+              "effect_id": "cvc_about_to_break",
+              "name": "About to Break",
+              "effect_type": "buff",
+              "duration": 8,
+              "potency": 0,
+              "stat_mods": {
+                "crit_rating": 7
+              },
+              "on_target": false,
+              "max_stacks": 6
+            }
+          }
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true,
+      "tool": "jewelers_kit"
+    },
+    "cvc_garnet_signet": {
+      "name": "Last Drop Signet",
+      "inputs": {
+        "bar_oxblood": 3,
+        "gem_court_garnet": 2,
+        "upward_sand": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "spi_healer",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "healer",
+        "flavor": "She doesn't waste any. This one got away.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Last Drop Signet",
+          "slot": "ring",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 46
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 14596,
+          "flavor_text": "She doesn't waste any. This one got away.",
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_26",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 30,
+            "icd": 0,
+            "describe": "Your heals have a 30% chance to waste nothing: 14 Healing Power for 8 turns, stacking up to 6 times.",
+            "apply_effect": {
+              "effect_id": "cvc_not_wasted",
+              "name": "None of It Wasted",
+              "effect_type": "buff",
+              "duration": 8,
+              "potency": 0,
+              "stat_mods": {
+                "healing_power": 14
+              },
+              "on_target": false,
+              "max_stacks": 6
+            }
+          }
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true,
+      "tool": "jewelers_kit"
+    },
+    "cvc_cut_wave_amber": {
+      "name": "Wave Amber",
+      "inputs": {
+        "ore_seaglass": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "material",
+        "material_id": "gem_wave_amber"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true,
+      "tool": "jewelers_kit"
     }
   }
 }

@@ -1,0 +1,3551 @@
+{
+  "_notes": "Boss loot for the Caverns of Time's five heroic-only dungeons: two of a boss's four a kill, item level 69 (tools/build_caverns_deeps.py).",
+  "The Offcut": [
+    {
+      "name": "Spare Elbow-Guards",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "defense_rating": 21,
+        "dodge_rating": 14
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_bracer_09",
+      "item_id": "sdg_spare_elbow_guards"
+    },
+    {
+      "name": "Bag of Bits",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 16,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 47
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "feral",
+      "icon_id": "gear_inv_belt_06",
+      "item_id": "sdg_bag_of_bits",
+      "set_id": "ds_cv_scraps"
+    },
+    {
+      "name": "Somebody Else's Knuckles",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 57
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "agility",
+      "icon_id": "gear_inv_weapon_shortblade_03",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "item_id": "sdg_somebody_elses_knuckles"
+    },
+    {
+      "name": "Offcut Mantle",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "spell_power": 51,
+        "crit_chance_spell": 20
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "caster_crit",
+      "icon_id": "gear_inv_shoulder_28",
+      "item_id": "sdg_offcut_mantle"
+    }
+  ],
+  "Legs, Assorted": [
+    {
+      "name": "Leggings for One of Its Legs",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 21
+      },
+      "secondary_stats": {
+        "attack_power": 54,
+        "crit_chance_physical": 21
+      },
+      "armor_value": 532,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "hunter_crit",
+      "icon_id": "gear_inv_pants_07",
+      "item_id": "sdg_leggings_for_one_of_its_legs"
+    },
+    {
+      "name": "Left Boot of Eleven",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 31,
+        "strength": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "tank",
+      "icon_id": "gear_inv_boots_plate_01",
+      "item_id": "sdg_left_boot_of_eleven",
+      "spread_role": "tank",
+      "set_id": "ds_cv_rejects"
+    },
+    {
+      "name": "Shinbone Walking Staff",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 50,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 86,
+        "crit_chance_physical": 26
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "wildheart",
+      "icon_id": "gear_inv_staff_15",
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 3.1,
+      "block_value": 0,
+      "item_id": "sdg_shinbone_walking_staff"
+    },
+    {
+      "name": "Garter of the Fourth Leg",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "healer",
+      "icon_id": "gear_inv_belt_35",
+      "item_id": "sdg_garter_of_the_fourth_leg"
+    }
+  ],
+  "The Horse That Was Meant to Be a Fish": [
+    {
+      "name": "Mane With Scales In It",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 17
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 17
+      },
+      "armor_value": 281,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_helmet_25",
+      "item_id": "sdg_mane_with_scales_in_it",
+      "set_id": "ds_cv_scraps"
+    },
+    {
+      "name": "Pond-Water Wand",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "frost_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "frost",
+      "icon_id": "gear_inv_wand_03",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "item_id": "sdg_pond_water_wand"
+    },
+    {
+      "name": "Gilled Gorget",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 10
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_jewelry_necklace_10",
+      "item_id": "sdg_gilled_gorget"
+    },
+    {
+      "name": "Hoof-Finned Treads",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "spell_power": 47,
+        "crit_chance_spell": 9
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "mail_caster",
+      "icon_id": "gear_inv_boots_plate_01",
+      "item_id": "sdg_hoof_finned_treads"
+    }
+  ],
+  "The Colour That Got Out": [
+    {
+      "name": "Robe With Every Colour Down It",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "spell_power": 59,
+        "spell_hit_rating": 24
+      },
+      "armor_value": 166,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "precise_caster",
+      "icon_id": "gear_inv_shirt_guildtabard_01",
+      "item_id": "sdg_robe_with_every_colour_down_it"
+    },
+    {
+      "name": "Paint-Stiff Grips",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "healer",
+      "icon_id": "gear_inv_gauntlets_04",
+      "item_id": "sdg_paint_stiff_grips"
+    },
+    {
+      "name": "Ring of a Blue Nobody's Named",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "defense_rating": 18,
+        "dodge_rating": 12
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_jewelry_ring_28",
+      "item_id": "sdg_ring_of_a_blue_nobodys_named",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Pigment Pestle",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 17
+      },
+      "secondary_stats": {
+        "healing_power": 49,
+        "mp5": 4
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "high_healer",
+      "icon_id": "gear_inv_mace_08",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "item_id": "sdg_pigment_pestle"
+    }
+  ],
+  "The Kiln, Still Hot": [
+    {
+      "name": "Kiln-Door Shield",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 35,
+        "strength": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 17,
+        "parry_rating": 11
+      },
+      "armor_value": 1033,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "shield_tank",
+      "icon_id": "gear_inv_shield_02",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 120,
+      "item_id": "sdg_kiln_door_shield"
+    },
+    {
+      "name": "Fire-Glazed Hauberk",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "healing_power": 73,
+        "mp5": 4
+      },
+      "armor_value": 532,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_chest_chain_07",
+      "item_id": "sdg_fire_glazed_hauberk"
+    },
+    {
+      "name": "Stoker's Long Poker",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 40
+      },
+      "secondary_stats": {
+        "attack_power": 110,
+        "hit_rating": 40
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "strength_hit",
+      "icon_id": "gear_inv_spear_01",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.5,
+      "block_value": 0,
+      "item_id": "sdg_stokers_long_poker"
+    },
+    {
+      "name": "Oven-Cloth Handwraps",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "fire_spell_power": 60
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "fire",
+      "icon_id": "gear_inv_gauntlets_30",
+      "item_id": "sdg_oven_cloth_handwraps"
+    }
+  ],
+  "The Wheel": [
+    {
+      "name": "Thrown-Clay Breastplate",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 24,
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "attack_power": 61
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "crusader",
+      "icon_id": "gear_inv_chest_plate12",
+      "item_id": "sdg_thrown_clay_breastplate",
+      "set_id": "ds_cv_rejects"
+    },
+    {
+      "name": "Rim of the Great Wheel",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "healing_power": 37,
+        "mp5": 3
+      },
+      "armor_value": 620,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "plate_healer",
+      "icon_id": "gear_inv_shield_19",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 72,
+      "item_id": "sdg_rim_of_the_great_wheel"
+    },
+    {
+      "name": "Slip-Coated Leggings",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 40,
+        "agility": 28
+      },
+      "secondary_stats": {
+        "defense_rating": 19,
+        "hit_rating": 13
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "bear",
+      "icon_id": "gear_inv_pants_09",
+      "item_id": "sdg_slip_coated_leggings"
+    },
+    {
+      "name": "Potter's Wire",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 16,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "agility",
+      "icon_id": "gear_inv_jewelry_necklace_08",
+      "item_id": "sdg_potters_wire"
+    }
+  ],
+  "The First Attempt": [
+    {
+      "name": "Hands It Practised On",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 38,
+        "strength": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 30
+      },
+      "armor_value": 715,
+      "required_level": 60,
+      "sell_price": 28262,
+      "identity": "tank",
+      "icon_id": "gear_epic_hands_plate_1",
+      "item_id": "sdg_hands_it_practised_on",
+      "spread_role": "tank",
+      "set_id": "ds_cv_rejects"
+    },
+    {
+      "name": "The First Try at a Face",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 37
+      },
+      "secondary_stats": {
+        "spell_power": 69
+      },
+      "armor_value": 182,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "spirit_caster",
+      "icon_id": "gear_epic_head_cloth_1",
+      "item_id": "sdg_the_first_try_at_a_face"
+    },
+    {
+      "name": "Thumb-Smoothed Cuirass",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 27
+      },
+      "secondary_stats": {
+        "attack_power": 70,
+        "hit_rating": 27
+      },
+      "armor_value": 430,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "assassin",
+      "icon_id": "gear_epic_chest_leather_1",
+      "item_id": "sdg_thumb_smoothed_cuirass",
+      "set_id": "ds_cv_scraps"
+    },
+    {
+      "name": "Maker's Mallet",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 63
+      },
+      "secondary_stats": {
+        "attack_power": 170,
+        "haste": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 54349,
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_mace_2h_2",
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 3.5,
+      "block_value": 0,
+      "item_id": "sdg_makers_mallet"
+    },
+    {
+      "name": "Leftover Clay",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 22,
+        "intellect": 22,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 11,
+        "crit_chance_spell": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 35190,
+      "flavor_text": "You keep finding that you've made something out of it.",
+      "identity": "h_crit",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "cvd_leftover_clay",
+          "name": "One You Made Earlier",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "attack_power": 180,
+            "haste": 50
+          },
+          "on_target": false
+        },
+        "describe": "Your attacks have a 12% chance to press the clay into shape: 180 Attack Power and 5% more haste for 4 turns. Can't happen again for 5 turns."
+      },
+      "icon_id": "gear_epic_leftover_clay"
+    }
+  ],
+  "The Kettle, Just Boiling": [
+    {
+      "name": "Lid of the Kettle",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 35,
+        "strength": 13
+      },
+      "secondary_stats": {
+        "dodge_rating": 13,
+        "parry_rating": 11
+      },
+      "armor_value": 1033,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "shield_tank",
+      "icon_id": "gear_inv_shield_02",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 120,
+      "item_id": "sdg_lid_of_the_kettle"
+    },
+    {
+      "name": "Steam-Pressed Cowl",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "spell_power": 35,
+        "haste": 9
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "fire",
+      "icon_id": "gear_inv_helmet_02",
+      "item_id": "sdg_steam_pressed_cowl",
+      "set_id": "ds_cv_supper"
+    },
+    {
+      "name": "Kettle-Holder Mitts",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 59
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_gauntlets_30",
+      "item_id": "sdg_kettle_holder_mitts"
+    },
+    {
+      "name": "Spout-Iron Dagger",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 51,
+        "crit_chance_spell": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "caster_crit",
+      "icon_id": "gear_inv_weapon_shortblade_05",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "item_id": "sdg_spout_iron_dagger"
+    }
+  ],
+  "Wren Adley, Who's Only Just Started": [
+    {
+      "name": "Wren's First-Night Oilskin",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "defense_rating": 18,
+        "dodge_rating": 12
+      },
+      "armor_value": 102,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_misc_cape_19",
+      "item_id": "sdg_wrens_first_night_oilskin",
+      "spread_role": "tank",
+      "set_id": "ds_cv_wren"
+    },
+    {
+      "name": "New Boots, Too Big",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 13,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "healer",
+      "icon_id": "gear_inv_boots_08",
+      "item_id": "sdg_new_boots,_too_big",
+      "spread_role": "heal",
+      "set_id": "ds_cv_wren"
+    },
+    {
+      "name": "Assistant Keeper's Belt",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 15
+      },
+      "secondary_stats": {
+        "attack_power": 40,
+        "hit_rating": 15
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "strength_hit",
+      "icon_id": "gear_inv_belt_22",
+      "item_id": "sdg_assistant_keepers_belt"
+    },
+    {
+      "name": "Mop Without a Head",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 87,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "dodge_rating": 31
+      },
+      "armor_value": 117,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "bear_weapon",
+      "icon_id": "gear_inv_staff_28",
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "item_id": "sdg_mop_without_a_head"
+    }
+  ],
+  "The Boat Coming In": [
+    {
+      "name": "Figurehead's Collar",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 11,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "healer",
+      "icon_id": "gear_inv_jewelry_necklace_10",
+      "item_id": "sdg_figureheads_collar"
+    },
+    {
+      "name": "Keel-Iron Legplates",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 44
+      },
+      "secondary_stats": {
+        "defense_rating": 30,
+        "dodge_rating": 21
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_pants_10",
+      "item_id": "sdg_keel_iron_legplates"
+    },
+    {
+      "name": "Rowlock Gauntlets",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 15
+      },
+      "secondary_stats": {
+        "attack_power": 40,
+        "hit_rating": 15
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_gauntlets_08",
+      "item_id": "sdg_rowlock_gauntlets"
+    },
+    {
+      "name": "Splintered Bowsprit",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 39
+      },
+      "secondary_stats": {
+        "attack_power": 107,
+        "crit_chance_physical": 39
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "hunter_crit",
+      "icon_id": "gear_inv_spear_01",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "item_id": "sdg_splintered_bowsprit"
+    }
+  ],
+  "Wren Adley, Half an Hour Later": [
+    {
+      "name": "Wren's Soaked Oilskin",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 22
+      },
+      "secondary_stats": {
+        "spell_power": 41
+      },
+      "armor_value": 102,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "spirit_caster",
+      "icon_id": "gear_inv_misc_cape_15",
+      "item_id": "sdg_wrens_soaked_oilskin"
+    },
+    {
+      "name": "Sash Wrung Out Twice",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 60
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "shadow",
+      "icon_id": "gear_inv_belt_18",
+      "item_id": "sdg_sash_wrung_out_twice",
+      "set_id": "ds_cv_supper"
+    },
+    {
+      "name": "The Same Lamp, Lower",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 14,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "healing_power": 61
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "healer",
+      "icon_id": "gear_inv_tome_8",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_the_same_lamp,_lower"
+    },
+    {
+      "name": "Boathook of the Second Time",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 17
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_axe_02",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "item_id": "sdg_boathook_of_the_second_time"
+    }
+  ],
+  "The Gull, the Window, the Glass": [
+    {
+      "name": "Window-Lead Vest",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 41,
+        "agility": 27
+      },
+      "secondary_stats": {
+        "defense_rating": 19,
+        "hit_rating": 13
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "bear",
+      "icon_id": "gear_inv_chest_leather_06",
+      "item_id": "sdg_window_lead_vest",
+      "spread_role": "tank",
+      "set_id": "ds_cv_wren"
+    },
+    {
+      "name": "Broken Pane",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 57
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "agility",
+      "icon_id": "gear_inv_sword_01",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.2,
+      "block_value": 0,
+      "item_id": "sdg_broken_pane"
+    },
+    {
+      "name": "White-Feather Shoulders",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "crit_chance_spell": 11
+      },
+      "armor_value": 450,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "mail_caster",
+      "icon_id": "gear_inv_shoulder_31",
+      "item_id": "sdg_white_feather_shoulders"
+    },
+    {
+      "name": "Glass-Flecked Cuffs",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 41,
+        "spell_hit_rating": 16
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "precise_caster",
+      "icon_id": "gear_inv_bracer_14",
+      "item_id": "sdg_glass_flecked_cuffs",
+      "set_id": "ds_cv_supper"
+    }
+  ],
+  "The Last Stroke": [
+    {
+      "name": "Bell-Bronze Helm",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 20,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 46,
+        "crit_chance_physical": 14
+      },
+      "armor_value": 675,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "crusader_crit",
+      "icon_id": "gear_inv_helmet_49",
+      "item_id": "sdg_bell_bronze_helm"
+    },
+    {
+      "name": "Bell-Rope Cinch",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "healer",
+      "icon_id": "gear_inv_belt_01",
+      "item_id": "sdg_bell_rope_cinch"
+    },
+    {
+      "name": "Ring That's Still Ringing",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 17
+      },
+      "secondary_stats": {
+        "attack_power": 44,
+        "haste": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "strength_haste",
+      "icon_id": "gear_inv_jewelry_ring_26",
+      "item_id": "sdg_ring_thats_still_ringing"
+    },
+    {
+      "name": "Clapper of the Last Bell",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 44
+      },
+      "secondary_stats": {
+        "defense_rating": 18,
+        "hit_rating": 12
+      },
+      "armor_value": 233,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "tank_weapon",
+      "icon_id": "gear_inv_mace_08",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "item_id": "sdg_clapper_of_the_last_bell"
+    }
+  ],
+  "The Keeper of the Stuck Hour": [
+    {
+      "name": "Lamp-Glass Crown",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "spell_power": 79,
+        "haste": 22
+      },
+      "armor_value": 182,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "haste_caster",
+      "icon_id": "gear_epic_head_cloth_1",
+      "item_id": "sdg_lamp_glass_crown"
+    },
+    {
+      "name": "Keeper's Long Watch",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "healing_power": 64,
+        "mp5": 4
+      },
+      "armor_value": 715,
+      "required_level": 60,
+      "sell_price": 21740,
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_wrist_plate_1",
+      "item_id": "sdg_keepers_long_watch"
+    },
+    {
+      "name": "The Minute Hand Itself",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 50
+      },
+      "secondary_stats": {
+        "attack_power": 135,
+        "hit_rating": 50
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 54349,
+      "identity": "strength_hit",
+      "icon_id": "gear_epic_sword_2h_1",
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "item_id": "sdg_the_minute_hand_itself"
+    },
+    {
+      "name": "Oilskin of One Minute To",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 65
+      },
+      "secondary_stats": {
+        "attack_power": 38,
+        "crit_chance_physical": 12
+      },
+      "armor_value": 688,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_chest_mail_1",
+      "item_id": "sdg_oilskin_of_one_minute_to"
+    },
+    {
+      "name": "A Minute, Unused",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 27,
+        "spirit": 27
+      },
+      "secondary_stats": {
+        "healing_power": 27,
+        "haste": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 35190,
+      "flavor_text": "It's in a little glass. You can hear it.",
+      "identity": "w_haste",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 16,
+        "icd": 5,
+        "describe": "Your heals have a 16% chance to give the ally a Spare Minute, healing them again over 5 turns. Can't happen again for 5 turns.",
+        "apply_effect": {
+          "effect_id": "cvd_spare_minute",
+          "name": "A Spare Minute",
+          "effect_type": "hot",
+          "duration": 5,
+          "heal_total": 0,
+          "heal_power_coef": 1.7,
+          "on_healed": true,
+          "on_target": false
+        }
+      },
+      "icon_id": "gear_epic_a_minute_unused"
+    }
+  ],
+  "The Doorman, Who Looked at Your Tongue": [
+    {
+      "name": "The Doorman's Long Spoon",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 18
+      },
+      "secondary_stats": {
+        "attack_power": 49,
+        "hit_rating": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "strength_hit",
+      "icon_id": "gear_inv_mace_16",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "item_id": "sdg_the_doormans_long_spoon"
+    },
+    {
+      "name": "White Gloves, Unmarked",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "high_healer",
+      "icon_id": "gear_inv_gauntlets_20",
+      "item_id": "sdg_white_gloves,_unmarked",
+      "set_id": "ds_cv_nurse"
+    },
+    {
+      "name": "Doorkeeper's Buttoned Coat",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 44
+      },
+      "secondary_stats": {
+        "defense_rating": 30,
+        "dodge_rating": 21
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_chest_plate12",
+      "item_id": "sdg_doorkeepers_buttoned_coat"
+    },
+    {
+      "name": "Cloakroom Ticket Ninety",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 35,
+        "hit_rating": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "assassin",
+      "icon_id": "gear_inv_jewelry_necklace_07",
+      "item_id": "sdg_cloakroom_ticket_ninety"
+    }
+  ],
+  "The Cook Who Tasted Everything": [
+    {
+      "name": "Cook's Second-Best Cleaver",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 57
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "agility",
+      "icon_id": "gear_inv_axe_21",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "item_id": "sdg_cooks_second_best_cleaver"
+    },
+    {
+      "name": "Apron With a Taste of Everything",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 59
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_belt_33",
+      "item_id": "sdg_apron_with_a_taste_of_everything",
+      "set_id": "ds_cv_hood"
+    },
+    {
+      "name": "Oven-Hot Bracers",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 29,
+        "agility": 19
+      },
+      "secondary_stats": {
+        "dodge_rating": 14
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "bear",
+      "icon_id": "gear_inv_bracer_01",
+      "item_id": "sdg_oven_hot_bracers"
+    },
+    {
+      "name": "Tasting Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 11,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "healer",
+      "icon_id": "gear_inv_jewelry_ring_22",
+      "item_id": "sdg_tasting_ring",
+      "set_id": "ds_cv_nurse"
+    }
+  ],
+  "The Lady With All the Red Cards": [
+    {
+      "name": "Sleeve With a Card In It",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 51,
+        "crit_chance_spell": 17
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "arcane_crit",
+      "icon_id": "gear_inv_bracer_16",
+      "item_id": "sdg_sleeve_with_a_card_in_it",
+      "set_id": "ds_cv_cards"
+    },
+    {
+      "name": "Queen, Face Down",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "spell_power": 38,
+        "crit_chance_spell": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "precise_caster",
+      "icon_id": "gear_inv_tome_8",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_queen,_face_down"
+    },
+    {
+      "name": "Card-Sharp's Slippers",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "attack_power": 39,
+        "crit_chance_physical": 14
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_boots_06",
+      "item_id": "sdg_card_sharps_slippers"
+    },
+    {
+      "name": "Winner's Signet",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 10
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_jewelry_ring_23",
+      "item_id": "sdg_winners_signet",
+      "spread_role": "tank",
+      "set_id": "ds_cv_cards"
+    }
+  ],
+  "Doctor Maerel, Quite Well, Thank You": [
+    {
+      "name": "Doctor's Black Bag",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 66
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "shadow",
+      "icon_id": "gear_inv_tome_3",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_doctors_black_bag"
+    },
+    {
+      "name": "Maerel's Sharpest Lancet",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "attack_power": 47,
+        "crit_chance_physical": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_throwingknife_01",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "item_id": "sdg_maerels_sharpest_lancet"
+    },
+    {
+      "name": "Bedside Coat",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 18,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 79
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "healer",
+      "icon_id": "gear_inv_chest_leather_02",
+      "item_id": "sdg_bedside_coat"
+    },
+    {
+      "name": "Beaked Physician's Hood",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "crit_chance_spell": 11
+      },
+      "armor_value": 450,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "mail_caster",
+      "icon_id": "gear_inv_helmet_19",
+      "item_id": "sdg_beaked_physicians_hood",
+      "set_id": "ds_cv_hood"
+    }
+  ],
+  "The Rose That Was Fed": [
+    {
+      "name": "Rose-Stem Longbow",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "bow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 35,
+        "hit_rating": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_weapon_bow_07",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "item_id": "sdg_rose_stem_longbow"
+    },
+    {
+      "name": "Greenhouse Greaves",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 21
+      },
+      "secondary_stats": {
+        "attack_power": 54,
+        "crit_chance_physical": 21
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_pants_06",
+      "item_id": "sdg_greenhouse_greaves"
+    },
+    {
+      "name": "Petal-Lined Shoulders",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 30
+      },
+      "secondary_stats": {
+        "spell_power": 55
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "spirit_caster",
+      "icon_id": "gear_inv_shoulder_13",
+      "item_id": "sdg_petal_lined_shoulders"
+    },
+    {
+      "name": "Thornhide Handguards",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 24,
+        "agility": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 21,
+        "dodge_rating": 13
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "bear",
+      "icon_id": "gear_inv_gauntlets_32",
+      "item_id": "sdg_thornhide_handguards"
+    }
+  ],
+  "The Ninth Dance": [
+    {
+      "name": "Dancing Slippers of the Ninth",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "spell_power": 52,
+        "haste": 14
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "haste_caster",
+      "icon_id": "gear_inv_boots_plate_04",
+      "item_id": "sdg_dancing_slippers_of_the_ninth",
+      "set_id": "ds_cv_cards"
+    },
+    {
+      "name": "Dress Sword With a Red Tassel",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 22
+      },
+      "secondary_stats": {
+        "attack_power": 62,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "strength_haste",
+      "icon_id": "gear_inv_sword_25",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.3,
+      "block_value": 0,
+      "item_id": "sdg_dress_sword_with_a_red_tassel"
+    },
+    {
+      "name": "Masked Fox's Mantle",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 36,
+        "agility": 24
+      },
+      "secondary_stats": {
+        "dodge_rating": 18
+      },
+      "armor_value": 281,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "bear",
+      "icon_id": "gear_inv_shoulder_06",
+      "item_id": "sdg_masked_foxs_mantle",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Partner's Mail Sash",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "attack_power": 39,
+        "crit_chance_physical": 14
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "hunter_crit",
+      "icon_id": "gear_inv_belt_16",
+      "item_id": "sdg_partners_mail_sash"
+    }
+  ],
+  "The Guest Who Brought It": [
+    {
+      "name": "Gown of the Loveliest Guest",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 106
+      },
+      "armor_value": 215,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "shadow",
+      "icon_id": "gear_epic_chest_cloth_1",
+      "item_id": "sdg_gown_of_the_loveliest_guest"
+    },
+    {
+      "name": "The Mask She Took Off",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 23,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "attack_power": 71
+      },
+      "armor_value": 364,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "feral",
+      "icon_id": "gear_epic_head_leather_1",
+      "item_id": "sdg_the_mask_she_took_off"
+    },
+    {
+      "name": "Fever-Bright Pauldrons",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 24,
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "attack_power": 66
+      },
+      "armor_value": 874,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "crusader",
+      "icon_id": "gear_epic_shoulder_plate_1",
+      "item_id": "sdg_fever_bright_pauldrons"
+    },
+    {
+      "name": "Fan of the First Guest",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 83
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41305,
+      "identity": "high_healer",
+      "icon_id": "gear_epic_dagger_3",
+      "weapon_damage_min": 220,
+      "weapon_damage_max": 298,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "item_id": "sdg_fan_of_the_first_guest"
+    },
+    {
+      "name": "Glass She Drank From",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 38,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 13,
+        "haste": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 35190,
+      "flavor_text": "There's still a red mark on the rim.",
+      "identity": "c_crithaste",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 13,
+        "icd": 5,
+        "describe": "Your damaging spells have a 13% chance to be catching: up to 2 other enemies take 40% as much Shadow damage. Can't happen again for 5 turns.",
+        "splash_damage": {
+          "pct": 0.4,
+          "school": "shadow",
+          "max_targets": 2
+        }
+      },
+      "icon_id": "gear_epic_glass_she_drank_from"
+    }
+  ],
+  "Sergeant Ruk, Who Takes the Register": [
+    {
+      "name": "The Register, Rolled Up",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 67
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "healer",
+      "icon_id": "gear_inv_mace_08",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "item_id": "sdg_the_register,_rolled_up",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Parade-Ground Sabatons",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "defense_rating": 21,
+        "dodge_rating": 14
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_boots_plate_02",
+      "item_id": "sdg_parade_ground_sabatons",
+      "set_id": "ds_cv_detention"
+    },
+    {
+      "name": "Whistle of Sergeant Ruk",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 17
+      },
+      "secondary_stats": {
+        "attack_power": 44,
+        "haste": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "strength_haste",
+      "icon_id": "gear_inv_jewelry_necklace_10",
+      "item_id": "sdg_whistle_of_sergeant_ruk"
+    },
+    {
+      "name": "Drill-Yard Chain Coif",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "attack_power": 49,
+        "hit_rating": 18
+      },
+      "armor_value": 450,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_helmet_53",
+      "item_id": "sdg_drill_yard_chain_coif",
+      "set_id": "ds_cv_fetch"
+    }
+  ],
+  "Mistress Vhal, School Dinners": [
+    {
+      "name": "Ladle of Second Helpings",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 67
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "healer",
+      "icon_id": "gear_inv_mace_11",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "item_id": "sdg_ladle_of_second_helpings"
+    },
+    {
+      "name": "Gravy-Proof Apron",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 16,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 41,
+        "mp5": 3
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "healer",
+      "icon_id": "gear_inv_belt_35",
+      "item_id": "sdg_gravy_proof_apron"
+    },
+    {
+      "name": "Oven Gloves, Scorched",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 31,
+        "strength": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "tank",
+      "icon_id": "gear_inv_gauntlets_26",
+      "item_id": "sdg_oven_gloves,_scorched",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Kitchen-Hand's Clogs",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 19,
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "attack_power": 39
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "wildheart",
+      "icon_id": "gear_inv_boots_09",
+      "item_id": "sdg_kitchen_hands_clogs"
+    }
+  ],
+  "The Skeleton From the Biology Cupboard": [
+    {
+      "name": "Labelled Ribcage",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 32,
+        "strength": 11
+      },
+      "secondary_stats": {
+        "block_value": 29
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "shield_tank",
+      "icon_id": "gear_inv_chest_plate01",
+      "item_id": "sdg_labelled_ribcage",
+      "set_id": "ds_cv_detention"
+    },
+    {
+      "name": "Hook From the Cupboard",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "attack_power": 47,
+        "crit_chance_physical": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_weapon_shortblade_03",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "item_id": "sdg_hook_from_the_cupboard"
+    },
+    {
+      "name": "Wired-Together Bracers",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "attack_power": 39,
+        "crit_chance_physical": 14
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "hunter_crit",
+      "icon_id": "gear_inv_bracer_12",
+      "item_id": "sdg_wired_together_bracers",
+      "set_id": "ds_cv_fetch"
+    },
+    {
+      "name": "Bone Number Two Hundred and Six",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "shadow",
+      "icon_id": "gear_inv_jewelry_ring_22",
+      "item_id": "sdg_bone_number_two_hundred_and_six"
+    }
+  ],
+  "Mister Gort, Games": [
+    {
+      "name": "Goalpost",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 49,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "attack_power": 127
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "bruiser",
+      "icon_id": "gear_inv_hammer_18",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "item_id": "sdg_goalpost"
+    },
+    {
+      "name": "Second-Hand Kit Leggings",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 42,
+        "agility": 28
+      },
+      "secondary_stats": {
+        "dodge_rating": 21
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "bear",
+      "icon_id": "gear_inv_pants_12",
+      "item_id": "sdg_second_hand_kit_leggings",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Muddy Team Sash",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 52,
+        "mp5": 3
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "plate_healer",
+      "icon_id": "gear_inv_belt_18",
+      "item_id": "sdg_muddy_team_sash",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Houndmaster's Long Whistle",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "gun",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 34,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "hunter_crit",
+      "icon_id": "gear_inv_weapon_rifle_05",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "item_id": "sdg_houndmasters_long_whistle"
+    }
+  ],
+  "Professor Nix, Dead Languages": [
+    {
+      "name": "Dictionary of a Dead Tongue",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 14,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "healing_power": 60
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "healer",
+      "icon_id": "gear_inv_tome_4",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_dictionary_of_a_dead_tongue",
+      "spread_role": "heal",
+      "set_id": "ds_cv_reading"
+    },
+    {
+      "name": "Gown With Ink on the Hem",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 85
+      },
+      "armor_value": 166,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "shadow",
+      "icon_id": "gear_inv_pants_01",
+      "item_id": "sdg_gown_with_ink_on_the_hem",
+      "set_id": "ds_cv_reading"
+    },
+    {
+      "name": "Red-Ink Quill",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 37,
+        "spell_hit_rating": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "precise_caster",
+      "icon_id": "gear_inv_wand_03",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "item_id": "sdg_red_ink_quill"
+    },
+    {
+      "name": "Marker's Mail Mitts",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 16,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "attack_power": 47
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "hunter",
+      "icon_id": "gear_inv_gauntlets_02",
+      "item_id": "sdg_markers_mail_mitts",
+      "spread_role": "phys"
+    }
+  ],
+  "The Headmistress": [
+    {
+      "name": "The Headmistress's Cane",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "spell_power": 113,
+        "spell_hit_rating": 45
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "precise_caster",
+      "icon_id": "gear_inv_staff_07",
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "item_id": "sdg_the_headmistresss_cane"
+    },
+    {
+      "name": "Black Boots, Polished",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 15
+      },
+      "secondary_stats": {
+        "attack_power": 40,
+        "hit_rating": 15
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "assassin",
+      "icon_id": "gear_inv_boots_05",
+      "item_id": "sdg_black_boots,_polished"
+    },
+    {
+      "name": "Steel-Boned Corset",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 41,
+        "agility": 28
+      },
+      "secondary_stats": {
+        "dodge_rating": 21
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "bear",
+      "icon_id": "gear_inv_chest_leather_06",
+      "item_id": "sdg_steel_boned_corset"
+    },
+    {
+      "name": "Study-Door Key",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "high_healer",
+      "icon_id": "gear_inv_jewelry_necklace_10",
+      "item_id": "sdg_study_door_key"
+    }
+  ],
+  "The Valedictorian": [
+    {
+      "name": "Graduation Robes of the Ninth",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "fire_spell_power": 106
+      },
+      "armor_value": 215,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "fire",
+      "icon_id": "gear_epic_chest_cloth_1",
+      "item_id": "sdg_graduation_robes_of_the_ninth",
+      "set_id": "ds_cv_reading"
+    },
+    {
+      "name": "Perfect Attendance Medal",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "defense_rating": 23,
+        "dodge_rating": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "identity": "tank_any",
+      "icon_id": "gear_epic_neck_3",
+      "item_id": "sdg_perfect_attendance_medal",
+      "set_id": "ds_cv_detention"
+    },
+    {
+      "name": "Prize Sword, Never Used",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 22
+      },
+      "secondary_stats": {
+        "attack_power": 60,
+        "hit_rating": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41305,
+      "identity": "strength_hit",
+      "icon_id": "gear_epic_sword_1h_1",
+      "weapon_damage_min": 220,
+      "weapon_damage_max": 298,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "item_id": "sdg_prize_sword,_never_used"
+    },
+    {
+      "name": "Mortarboard With a Steel Rim",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "healing_power": 79,
+        "mp5": 4
+      },
+      "armor_value": 874,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_head_plate_1",
+      "item_id": "sdg_mortarboard_with_a_steel_rim"
+    },
+    {
+      "name": "First Prize",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 33,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 11,
+        "hit_rating": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 35190,
+      "flavor_text": "It's a small brass cup, and it's got her name on it nine times.",
+      "identity": "s_crithit",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 16,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "cvd_first_prize",
+          "name": "First Prize",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 250
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a 16% chance to win First Prize: 250 Attack Power for 3 turns. Can't happen again for 4 turns."
+      },
+      "icon_id": "gear_epic_first_prize"
+    }
+  ],
+  "The Street-Sweeper": [
+    {
+      "name": "Broom of the Long Street",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 53,
+        "intellect": 46
+      },
+      "secondary_stats": {
+        "attack_power": 107
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "wildheart",
+      "icon_id": "gear_inv_staff_02",
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "item_id": "sdg_broom_of_the_long_street"
+    },
+    {
+      "name": "Gutter-Grate Bracers",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 14
+      },
+      "secondary_stats": {
+        "attack_power": 39,
+        "crit_chance_physical": 14
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_bracer_12",
+      "item_id": "sdg_gutter_grate_bracers"
+    },
+    {
+      "name": "Leaf-Drift Hood",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 67
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "healer",
+      "icon_id": "gear_inv_helmet_61",
+      "item_id": "sdg_leaf_drift_hood",
+      "set_id": "ds_cv_grave"
+    },
+    {
+      "name": "Sweeper's Leather Apron",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 29,
+        "agility": 19
+      },
+      "secondary_stats": {
+        "dodge_rating": 14
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "bear",
+      "icon_id": "gear_inv_belt_04",
+      "item_id": "sdg_sweepers_leather_apron"
+    }
+  ],
+  "The Auctioneer, Going Twice": [
+    {
+      "name": "Gavel of the Last Sale",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "spell_power": 51,
+        "crit_chance_spell": 20
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "caster_crit",
+      "icon_id": "gear_inv_mace_08",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "item_id": "sdg_gavel_of_the_last_sale"
+    },
+    {
+      "name": "Lot Forty, Unsold",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 59
+      },
+      "armor_value": 620,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "plate_healer",
+      "icon_id": "gear_inv_shield_08",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 72,
+      "item_id": "sdg_lot_forty,_unsold"
+    },
+    {
+      "name": "Bidder's Raised Hand",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "attack_power": 39,
+        "crit_chance_physical": 14
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_gauntlets_03",
+      "item_id": "sdg_bidders_raised_hand",
+      "set_id": "ds_cv_street"
+    },
+    {
+      "name": "Unclaimed Mail Mantle",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "healing_power": 63,
+        "mp5": 4
+      },
+      "armor_value": 450,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_shoulder_31",
+      "item_id": "sdg_unclaimed_mail_mantle"
+    }
+  ],
+  "Whatever's in Box Eleven": [
+    {
+      "name": "Key to Box Eleven",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 28
+      },
+      "secondary_stats": {
+        "defense_rating": 19,
+        "dodge_rating": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_jewelry_necklace_09",
+      "item_id": "sdg_key_to_box_eleven",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Moth-Eaten Strongroom Cloak",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 13
+      },
+      "secondary_stats": {
+        "attack_power": 35,
+        "hit_rating": 13
+      },
+      "armor_value": 102,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "strength_hit",
+      "icon_id": "gear_inv_misc_cape_06",
+      "item_id": "sdg_moth_eaten_strongroom_cloak"
+    },
+    {
+      "name": "Vault-Hinge Legplates",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 24,
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "attack_power": 61
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "crusader",
+      "icon_id": "gear_inv_pants_11",
+      "item_id": "sdg_vault_hinge_legplates",
+      "set_id": "ds_cv_arena"
+    },
+    {
+      "name": "Wraps That Were in the Dark",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "spell_power": 45
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "spirit_caster",
+      "icon_id": "gear_inv_bracer_16",
+      "item_id": "sdg_wraps_that_were_in_the_dark",
+      "set_id": "ds_cv_grave"
+    }
+  ],
+  "The Champion Nobody Told": [
+    {
+      "name": "Applause",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 39
+      },
+      "secondary_stats": {
+        "attack_power": 107,
+        "crit_chance_physical": 39
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_sword_01",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "item_id": "sdg_applause"
+    },
+    {
+      "name": "Sand-Scoured Spaulders",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 37
+      },
+      "secondary_stats": {
+        "defense_rating": 26,
+        "dodge_rating": 18
+      },
+      "armor_value": 675,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_shoulder_12",
+      "item_id": "sdg_sand_scoured_spaulders",
+      "set_id": "ds_cv_arena"
+    },
+    {
+      "name": "Laurel of the Empty Stands",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 68
+      },
+      "armor_value": 281,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "healer",
+      "icon_id": "gear_inv_helmet_17",
+      "item_id": "sdg_laurel_of_the_empty_stands",
+      "spread_role": "heal",
+      "set_id": "ds_cv_street"
+    },
+    {
+      "name": "Arena Netter's Hauberk",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "hit_rating": 22
+      },
+      "armor_value": 532,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_chest_chain_10",
+      "item_id": "sdg_arena_netters_hauberk"
+    }
+  ],
+  "The First Smith": [
+    {
+      "name": "The First Axe Made Here",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 50
+      },
+      "secondary_stats": {
+        "attack_power": 138,
+        "haste": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "strength_haste",
+      "icon_id": "gear_inv_axe_10",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "item_id": "sdg_the_first_axe_made_here"
+    },
+    {
+      "name": "Coal-Black Smith's Gloves",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "defense_rating": 21,
+        "dodge_rating": 14
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_gauntlets_09",
+      "item_id": "sdg_coal_black_smiths_gloves",
+      "set_id": "ds_cv_arena"
+    },
+    {
+      "name": "Bellows-Hide Boots",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "healer",
+      "icon_id": "gear_inv_boots_08",
+      "item_id": "sdg_bellows_hide_boots"
+    },
+    {
+      "name": "Cinder-Caught Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "fire_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "fire",
+      "icon_id": "gear_inv_jewelry_ring_26",
+      "item_id": "sdg_cinder_caught_ring"
+    }
+  ],
+  "The First One They Buried": [
+    {
+      "name": "Shroud of the First",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 11,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 49
+      },
+      "armor_value": 102,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "healer",
+      "icon_id": "gear_inv_misc_cape_02",
+      "item_id": "sdg_shroud_of_the_first",
+      "set_id": "ds_cv_grave"
+    },
+    {
+      "name": "Cairn-Stone Cudgel",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 39
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "defense_rating": 19
+      },
+      "armor_value": 233,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "tank_weapon",
+      "icon_id": "gear_inv_mace_16",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "item_id": "sdg_cairn_stone_cudgel"
+    },
+    {
+      "name": "Grave-Goods Girdle",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "spell_power": 34,
+        "crit_chance_spell": 10
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "mail_caster",
+      "icon_id": "gear_inv_belt_22",
+      "item_id": "sdg_grave_goods_girdle"
+    },
+    {
+      "name": "Cold-Ground Slippers",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "frost_spell_power": 60
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "frost",
+      "icon_id": "gear_inv_boots_plate_06",
+      "item_id": "sdg_cold_ground_slippers"
+    }
+  ],
+  "What the City Sat On": [
+    {
+      "name": "Scale of What Was Under It",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 28,
+        "strength": 10
+      },
+      "secondary_stats": {
+        "block_value": 25
+      },
+      "armor_value": 1338,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_shield_2",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 156,
+      "item_id": "sdg_scale_of_what_was_under_it"
+    },
+    {
+      "name": "Hide Older Than the Street",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 28,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "attack_power": 83
+      },
+      "armor_value": 430,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "feral",
+      "icon_id": "gear_epic_legs_leather_1",
+      "item_id": "sdg_hide_older_than_the_street",
+      "set_id": "ds_cv_street"
+    },
+    {
+      "name": "Bedrock Warhelm",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 28
+      },
+      "secondary_stats": {
+        "attack_power": 76,
+        "haste": 23
+      },
+      "armor_value": 874,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_head_plate_1",
+      "item_id": "sdg_bedrock_warhelm"
+    },
+    {
+      "name": "Dust of Two Hundred Years",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "spell_power": 79,
+        "haste": 22
+      },
+      "armor_value": 182,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "haste_caster",
+      "icon_id": "gear_epic_shoulder_cloth_1",
+      "item_id": "sdg_dust_of_two_hundred_years"
+    },
+    {
+      "name": "One of Its Smaller Teeth",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 35190,
+      "flavor_text": "It took two of you to carry it out, and it's smaller now.",
+      "identity": "t_health",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "cvd_bedrock",
+          "name": "Bedrock",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "armor_pct": 12
+          },
+          "on_target": false
+        },
+        "describe": "When you're struck you have a 12% chance to stand on Bedrock: 12% more armour for 4 turns. Can't happen again for 5 turns."
+      },
+      "icon_id": "gear_epic_one_of_its_smaller_teeth"
+    }
+  ]
+}

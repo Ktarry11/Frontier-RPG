@@ -98,6 +98,9 @@ DUNGEONS = [
     "The Meridian Athenaeum", "The Meridian Athenaeum: The Sealed Wing",   # the Lenswold's, 18-23, nine bosses
     "Uldaman", "Uldaman: The Hall of Records",                       # the Badlands', 40-45 (tools/build_uldaman_content.py)
     "The Black Ordu", "The Black Ordu: The Kiln Below",              # the Steppes' home brew, 55-58 (tools/build_black_ordu_content.py)
+    # the Caverns of Time's five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
+    "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Hour That Stuck", "The Makers' Yard",
+    "The Festival House", "The Ninth Generation", "The Old Drag: The First Camp", "The Old Drag",
     # the sea's five, heroic only at item level 69 (tools/build_sea_dungeons.py, world/heroic.HEROIC_ONLY; 10 Dec 2026)
     "The Drowned Fleet", "The Tide-Spire", "The Coral Throne", "The Black Chimneys", "The Drowned Lantern",
     "The Exclusion Zone", "The Exclusion Zone: The Reactor Hall", "The Exclusion Zone: The Foot",   # Deadwind's,

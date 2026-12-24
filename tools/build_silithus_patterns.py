@@ -137,7 +137,7 @@ OTHER = [
 #: taught ones among the consumables and gear carry no found_on. The enchantments:
 ENCHANT_ID, SCROLL_ICON = "enchant_gloves_steady_word", "enchant_scroll_gloves_steady_word"
 ENCHANT = {"name": "Enchant Gloves: Steady Word", "title": "Steady Word", "group": "gloves", "family": "si_steady_word", "tier": 5,
-           "rank": 1, "level": 58, "skill": 292, "stats": {"spell_power": 12, "stamina": 5}, "hybrid": True}
+           "rank": 1, "level": 58, "skill": 292, "stats": {"spell_power": 7, "stamina": 3}, "hybrid": True}
 ENCHANT_IN = {"illusion_dust": 6, "greater_eternal_essence": 2, AMBER: 4}
 ENCHANT_FROM = "Eight O'Clock"
 
@@ -228,7 +228,7 @@ def main():
     SR._book(docs, "enchanting")[rid] = {
         "name": ENCHANT["name"], "inputs": ENCHANT_IN, "skill_required": ENCHANT["skill"],
         "output": {"kind": "material", "material_id": ENCHANT_ID}, "skill_range": [292, 295, 298, 300], "source": "drop",
-        "found_on": ENCHANT_FROM, "tool": ["runed_truesilver_rod"]}
+        "found_on": ENCHANT_FROM, "tool": ["runed_arcanite_rod"]}
     finds[ENCHANT_FROM] = rid
     drops = SR.load("data/creatures/quest_drops.json")
     for names, mid, chance in DROPS:

@@ -83,10 +83,10 @@ ROSTER = {
     "Eclipse Shade": _m("undead_caster", "cs_mirror_shade", "caster", "shadow", ["A Bit Darker", "Thirteenth Night", "Counted Out"], ROAD),
     "Garden Saber": _m("beast_fast", "saber_cat", "beast", "physical", ["Raking Claw", "Over the Wall", "Bleeding Badly"], ROAD),
     "Cracklight Imp": _m("demon_caster", "imp_1", "caster", "fire", ["Green Spit", "Catch", "Still Burning"], ROAD),
-    "Cracklight Scout": _m("demon_warrior", "fw_felguard", "warrior", "physical", ["Notched Axe", "First One In", "Got Through"], ROAD),
+    "Cracklight Scout": _m("humanoid_warrior", "fw_felguard", "warrior", "physical", ["Notched Axe", "First One In", "Got Through"], ROAD),
     "Recovered Patient": _m("humanoid_warrior", "dm_noble_general", "warrior", "shadow", ["Stronger Than She Looks", "Out of Bed", "Thank You, Nurse"], ROAD),
     "Red-Thread Courier": _m("humanoid_rogue", "az_ghost_noble", "beast", "shadow", ["Pinprick", "Quick Delivery", "Tied On Tight"], ROAD),
-    "First Through the Gap": _m("demon_warrior", "az_doomguard_sentinel", "rare", "fire", ["Early", "Wings in a Small Room", "Marked for the Rest of Them", "He Was Told to Wait"], ROAD, 1.9),
+    "First Through the Gap": _m("humanoid_warrior", "az_doomguard_sentinel", "rare", "fire", ["Early", "Wings in a Small Room", "Marked for the Rest of Them", "He Was Told to Wait"], ROAD, 1.9),
     "Lady Much Better": _m("humanoid_rogue", "scholo_boss_ghost_lady", "rare", "shadow", ["A Little Colour in Her Cheeks", "Up and About", "Do Sit Down", "The Nurse Doesn't Go In Any More"], ROAD, 1.9),
     "The Ninth Stone": _m("elemental_bruiser", "cs_cracked_rune_golem", "rare", "nature", ["Black Marble", "Cracked Right Across", "Green Light", "It Was Only Ever Meant to Be Walked On"], ROAD, 1.9),
     "Captain of the Wrong Side": _m("humanoid_warrior", "nightelf_sentinel", "rare", "physical", ["Moonglaive", "Open the Gate", "Nobody Will Remember", "She's Been Promised a Year"], ROAD, 1.9),
@@ -260,7 +260,8 @@ def check(rare_loot):
 
 def main():
     SI.SPRITE_HEAD, SI.SPRITE_FOOT = SPRITE_HEAD, SPRITE_FOOT
-    SI.write_sprite_rules(ROSTER)
+    from tools.build_caverns_bosses import CREATURES as BOSSES     # the seven raid-like bosses' pictures too
+    SI.write_sprite_rules({**ROSTER, **{b: (None,) * 4 + (r[0],) for b, r in BOSSES.items()}})
     D.ROSTER = ROSTER
     rare_loot, rows = D._make_pool(RARE_POOLS, lambda n: RARE_ILVL, "cvr_")
     for v in rare_loot.values():

@@ -96,7 +96,7 @@ def dress(L):
     K.put(L, [("ud_statue_armless", 40, 96, 6), ("cv_red_statue", 44, 74, 6), ("ud_statue_armless", 56, 78, 6), ("cv_red_statue", 176, 84, 6), ("ud_statue_armless", 172, 112, 6), ("pl_knight_statue", 160, 128, 6)], nudge=5)
     # ---- roses, and candles that somebody keeps lit
     K.put(L, [("dh_crimson_shrub", *[round(v) for v in _pt(a, r)], 4) for a, r in ((-134, 80), (-128, 86), (-60, 66), (-54, 62), (34, 70), (40, 66), (92, 68), (150, 70), (156, 66), (176, 66), (-6, 66), (128, 92), (-100, 66), (-20, 104), (62, 104), (166, 96))], nudge=5)
-    K.put(L, [("tm_candle_stand", x, y, 4) for x, y in ((96, 78), (116, 78), (98, 102), (116, 104), (30, 104), (30, 116), (180, 90), (180, 108), (100, 180), (114, 178), (60, 46), (158, 54))], nudge=4)
+    K.put(L, [("dm_candelabrum", x, y, 4) for x, y in ((96, 78), (116, 78), (98, 102), (116, 104), (30, 104), (30, 116), (180, 90), (180, 108), (100, 180), (114, 178), (60, 46), (158, 54))], nudge=4)
     # ---- the pavilions, the lit house and the washing
     K.put(L, [("be_pavilion", 40, 58, 10), ("be_pavilion", 52, 120, 9), ("be_pavilion", 166, 62, 10), ("be_pavilion", 140, 144, 9), ("cv_red_manor", 170, 26, 14), ("cv_red_manor", 28, 160, 13), ("cv_red_fountain", 150, 118, 6), ("pw_drying_net", 44, 150, 5), ("pw_drying_net", 58, 154, 5),
               ("cv_red_throne", 190, 44, 5), ("cv_red_throne", 150, 22, 5), ("cv_red_door", 106, 26, 9), ("cv_red_mirror", 96, 24, 6), ("cv_red_mirror", 118, 24, 6)], nudge=6)

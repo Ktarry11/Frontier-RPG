@@ -1,0 +1,236 @@
+{
+  "_about": "The Caverns of Time's seven weekly fights (tools/build_caverns_bosses.py).",
+  "quests": [
+    {
+      "quest_id": "cvw_put_it_to_bed",
+      "title": "Put It to Bed",
+      "giver_npc_id": "cvs_elder",
+      "turn_in_npc_id": "cvs_elder",
+      "zone": "unnamed_shore",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Deoh's told you about the feet. I've known what made them for a long time, and I'd hoped that nobody would ask me. It was the first one. It came up out of the sea before there was a word for sea, and it's been trying things on ever since, and it's never hurt anybody. He won't hunt it. I asked him why, and he looked at me as if I'd hit him. She tied a ribbon on it. It's sick, and it's so big, and it doesn't understand. I can't ask you to kill it, because it doesn't stay dead. It wakes up again every few days, and it's burning. I'm only asking you to wear it out, so that it can sleep.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "cvf_the_first_animal",
+          "count": 1,
+          "label": "Face The First Animal at the last of the great prints"
+        }
+      ],
+      "accept_text": "It'll try to run when it gets frightened. Don't let it. Get in front of it, all of you, and stand there.",
+      "turn_in_text": "I could feel it, through the ground. It turned round three times, didn't it? It always does that.\n\nSit with me for a bit. It'll wake up again, and it'll be bad again, and I'll have to ask you again. But it's asleep now. I don't think that anything that big has ever been tucked in before.",
+      "requires_quests": [
+        "cv_what_it_ran_from"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvs_elder",
+        "kind": "age",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "cvw_in_by_supper",
+      "title": "In by Supper",
+      "giver_npc_id": "cvt_captain",
+      "turn_in_npc_id": "cvt_captain",
+      "zone": "stopped_sea",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'll tell you what we're stuck on. That's the front of it, that is, the bit that we're sat on. It goes right back. It's the last wave that there ever was, and it was on its way in when everything stopped, and it didn't stop. It only got slow. I've been watching it. It leans over a little more every day, and I've got forty men on this ship, and a boy. It isn't wicked, it only wants to come in. If somebody were to go and break it, over there at the foot, then it'd go out from under us a bit easier. It'll come back. The sea does. Do it once a week, say, and I'll keep her head up.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "cvf_the_last_wave",
+          "count": 1,
+          "label": "Face The Last Wave at the foot of the Great One"
+        }
+      ],
+      "accept_text": "It comes in threes when it's angry, a small one and then a bigger one. You take the small one first. Any sailor would tell you that.",
+      "turn_in_text": "She's come down a foot. She has, I put a mark on the rail. We're nearer level than we've been in I don't know how long.\n\nI went below and told the lads. I said, 'We'll be in by supper.' The bosun looked up, and he said, 'You said that before, Captain.' Nobody's ever said that to me. I believe they're starting to wake up.",
+      "requires_quests": [
+        "cv_the_queen_of_cups"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvt_captain",
+        "kind": "age",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "cvw_last_orders",
+      "title": "Last Orders",
+      "giver_npc_id": "cvn_steward",
+      "turn_in_npc_id": "cvn_steward",
+      "zone": "lantern_provinces",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You've been to see the nurse, so you know. So do I, now. I went upstairs this evening with his hot water, and he was writing out place cards. There were four hundred of them. He was doing one for me. He's been a good master, and I held his hand in the spring when he was so ill, and I'd have given him a year of mine, I'd have been glad to. He didn't ask me. That's what I can't get over. She told him that he needn't ask. I've left the garden door on the latch. It'll be the night before again tomorrow, and he'll be at the top of the stairs in his good coat. I know that. I'd still like it to stop, even if it's only for tonight.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "cvf_lord_aelthas",
+          "count": 1,
+          "label": "Face Lord Aelthas of the Lanterns at the big house on the Terraces"
+        }
+      ],
+      "accept_text": "If you find that there's a glass in your hand, don't move it. Don't do anything, till somebody's taken it off you.",
+      "turn_in_text": "It's gone quiet up there. He asked for the window open, did he? He'd want to see the lake.\n\nThey're coming down the drive, look, all of them. They're holding on to each other. They'll have the most terrible heads in the morning. I'm going to go up and shut his eyes, and I'll fold the coat. Thank you. I'd better start on the glasses.",
+      "requires_quests": [
+        "cv_a_tray_of_glasses"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvn_steward",
+        "kind": "age",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "cvw_the_other_gentleman",
+      "title": "The Other Gentleman",
+      "giver_npc_id": "cvb_clerk",
+      "turn_in_npc_id": "cvb_clerk",
+      "zone": "long_burning",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Right, well, it's come back approved. I'm as surprised as you are. I put in a request, that's all, it was years ago. Under 'nature of business' I wrote 'to give him something to do'. He was at the front of it, you know, on the night. He was the first one through the gap! My mum's got a picture. And then there wasn't anybody left to fight, and somebody had to do the drains. He falls asleep in the meetings. He cries at the parades. You're down as 'the other gentleman'. He had an appointment to be fought by somebody nine hundred years ago, and they never came. Would you go and keep it? He's got a slot every week.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "cvf_the_governor",
+          "count": 1,
+          "label": "Face The Governor of Kalimdor at the dais on the Parade Ground"
+        }
+      ],
+      "accept_text": "Do what the order says when he reads it out. No magic, or no weapons, whichever it is. He's very strict about it, and it makes him so happy.",
+      "turn_in_text": "He sent me a memo! He's never sent me a memo. It says, 'Same time next week.' He's underlined it twice, and there's a drawing of you, and you've got a very big sword.\n\nThere's a bounce in the whole building. Somebody whistled in the corridor! I've had to look up whether that's allowed, and there isn't a rule, there's just never been any. I'll put you down for the same slot.",
+      "requires_quests": [
+        "cv_a_very_good_year"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvb_clerk",
+        "kind": "age",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "cvw_he_noticed_first",
+      "title": "He Noticed First",
+      "giver_npc_id": "cvq_farseer",
+      "turn_in_npc_id": "cvq_farseer",
+      "zone": "quiet_azeroth",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I had a teacher. I don't talk about him. He noticed two years before I did, and he told me, and I said, 'You need more sleep, old father.' I said that to him! He could hear all of you. I only got the shape of it, but he got the voices, and they weren't there, and he heard them not being there, all day and all night. He's down on the gold road. He's trying to make the noise by himself. He thinks if it's loud enough then somebody'll come in and see what the matter is. Go and be somebody. He'll forget it again in a week, but there'll have been a week.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "cvf_the_farseer",
+          "count": 1,
+          "label": "Face The Farseer Who Noticed at the gold road, under Thunder Ridge"
+        }
+      ],
+      "accept_text": "He'll put a chair out for each of you. Break your own, and only your own. He's got to see that every one of you came.",
+      "turn_in_text": "Did he laugh? He's got a laugh like a bucket going down a well. I used to do things wrong on purpose, just so that he would.\n\nI went and sat with him, after. He didn't know me. He said, 'There were some people here! You just missed them. They were so loud.' I said, 'I know, old father. I heard them as well.' It's the first time that I ever told him so.",
+      "requires_quests": [
+        "cv_everyone_ive_drawn"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvq_farseer",
+        "kind": "age",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "cvw_nobody_chose_him",
+      "title": "Nobody Chose Him",
+      "giver_npc_id": "cvo_historian",
+      "turn_in_npc_id": "cvo_historian",
+      "zone": "grown-over_city",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I owe you an apology, because I got it wrong. I'd got eleven names, and nobody after. Then I went back up on my own to measure the door, and there was somebody in the chair. He's the tenth. He'd died in it, it's in the record, and they gave him a very good funeral. I think that when she put the key under the mat, and there was nobody, he couldn't stand it. So he got up again. He's been holding court for a hundred and fifty years, with nobody in the room, and he's so angry, and I can't make him hear that it's all right. Somebody's got to answer him. He was a warrior. I don't suppose that he'll listen to a footnote.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "cvf_the_last_warchief",
+          "count": 1,
+          "label": "Face The Last Warchief at the chair in the Hall of Nobody"
+        }
+      ],
+      "accept_text": "He'll point at one of you, and after that it's just the two of you. The rest of you, keep that one on their feet.",
+      "turn_in_text": "He adjourned it! He said so? Say it again, exactly, I want to get it down. 'Court is adjourned.' Oh, that's so much better than what I had.\n\nHe'll be back up again by the end of the week. He's stubborn, it's in the record. But I went and sat in the hall for an hour, and there was a bird in there. I've put it in. I've put, 'And then there was a bird.'",
+      "requires_quests": [
+        "cv_eleven_warchiefs"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvo_historian",
+        "kind": "age",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "cvw_let_him_stop",
+      "title": "Let Him Stop",
+      "giver_npc_id": "cvr_minister",
+      "turn_in_npc_id": "cvr_minister",
+      "zone": "red_court",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I was his minister for thirty years, and I taught him to read. He was a grave little boy. He'd give his pudding to the dog, and then he'd worry that the cat hadn't had any. When he signed that paper he thought, 'It'll be me that pays, and that's fair.' It was all of us, and he had to watch, and now she makes him do it with his own hands. He thinks that if he does it for long enough then there'll come a day when it's paid. There isn't a day. I've read the clause. He'll be stood up there again next week with his strings on. But every time that somebody puts him down, there's a moment when he thinks that it's finished. I'd like him to have as many of those as he can.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "cvf_morrigans_champion",
+          "count": 1,
+          "label": "Face Morrigan's Champion at the dais, at the Heart of the Red Court"
+        }
+      ],
+      "accept_text": "When the bill comes, somebody's got to step up and take it. If nobody does then you'll all pay, and I ought to know.",
+      "turn_in_text": "He said, 'Is that all of it?' Yes, that's just what he'd say.\n\nDid you see her? She came out for it? Then I'm sorry. I'm so sorry. I ought to have told you what it'd cost you. She'll have looked at you to see what you're worth, and she never forgets a price. You should go home and lock the door. It doesn't help, but you should do it all the same.",
+      "requires_quests": [
+        "cv_worth_turning_round_for"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvr_minister",
+        "kind": "age",
+        "weekly": true
+      }
+    }
+  ]
+}

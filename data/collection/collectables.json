@@ -2900,6 +2900,7 @@
         "form_name": "Causeway Sentinel",
         "sprite": "assets/creatures/ae_sentinel.png",
         "worn_by": [
+          "Aelthas House Guard",
           "Causeway Sentinel",
           "Estate Sentinel",
           "Eye Sentinel",
@@ -3355,6 +3356,7 @@
           "Ivy Guard",
           "Moonguard Sentinel",
           "Shadowsong Sentinel",
+          "Stall-Keeper's Shade",
           "Unarrived Watchman",
           "Unresting Guardian"
         ]
@@ -6467,7 +6469,8 @@
         "form_name": "The Meridian Engine",
         "sprite": "assets/creatures/cs_boss_meridian_engine.png",
         "worn_by": [
-          "The Meridian Engine"
+          "The Meridian Engine",
+          "The Wheel"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -6486,7 +6489,8 @@
         "form_name": "Old Galewing",
         "sprite": "assets/creatures/cs_boss_old_galewing.png",
         "worn_by": [
-          "Old Galewing"
+          "Old Galewing",
+          "The Gull, the Window, the Glass"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -6564,6 +6568,7 @@
         "form_name": "Specimen Nine",
         "sprite": "assets/creatures/cs_boss_specimen_nine.png",
         "worn_by": [
+          "Legs, Assorted",
           "Specimen Nine"
         ]
       },
@@ -6583,6 +6588,7 @@
         "form_name": "The Masterwork",
         "sprite": "assets/creatures/cs_boss_the_masterwork.png",
         "worn_by": [
+          "The First Attempt",
           "The Masterwork"
         ]
       },
@@ -7834,7 +7840,8 @@
           "Garden Moth",
           "Goldwing Moth",
           "Hoist-Lantern Moth",
-          "Lantern Moth"
+          "Lantern Moth",
+          "Red Lamp-Moth"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -7989,6 +7996,7 @@
         "worn_by": [
           "Crown Survey Construct",
           "Measuring Construct",
+          "Minute Hand",
           "Wrong Number of Legs"
         ]
       },
@@ -7998,21 +8006,23 @@
     },
     {
       "id": "form_cs_mirror_shade",
-      "name": "Charm of the Eclipse Shade",
+      "name": "Charm of the Lamp-Smoke",
       "kind": "form",
       "price": 2840000,
       "rarity": "rare",
-      "blurb": "Walk the map as an Eclipse Shade.",
+      "blurb": "Walk the map as a Lamp-Smoke.",
       "effect": {
         "form_id": "form_cs_mirror_shade",
-        "form_name": "Eclipse Shade",
+        "form_name": "Lamp-Smoke",
         "sprite": "assets/creatures/cs_mirror_shade.png",
         "worn_by": [
           "Eclipse Shade",
-          "Mirror-Walker"
+          "Lamp-Smoke",
+          "Mirror-Walker",
+          "Old Campfire Smoke"
         ]
       },
-      "icon_id": "col_charm_spirit",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_cs_mirror_shade",
       "needs_art": false
     },
@@ -9227,6 +9237,7 @@
         "sprite": "assets/creatures/cs_shardlight_bat.png",
         "worn_by": [
           "Collared Mosquito",
+          "Loose Pair of Wings",
           "Seam Bat"
         ]
       },
@@ -9522,6 +9533,7 @@
         "worn_by": [
           "Breakwater Gull",
           "Clockwing Gull",
+          "Salt-Blown Gull",
           "Stormcrest Gull",
           "Timberyard Gull"
         ]
@@ -9642,6 +9654,7 @@
         "form_name": "Rose Wall",
         "sprite": "assets/creatures/cs_thorn_bramble.png",
         "worn_by": [
+          "Conservatory Thorn",
           "Maze Bramble",
           "Rose Wall"
         ]
@@ -11704,7 +11717,8 @@
         "form_name": "The Keeper Who Stayed",
         "sprite": "assets/creatures/dg_keeper_who_stayed.png",
         "worn_by": [
-          "The Keeper Who Stayed"
+          "The Keeper Who Stayed",
+          "Wren Adley, Who's Only Just Started"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11761,7 +11775,8 @@
         "form_name": "The Last Lamplighter",
         "sprite": "assets/creatures/dg_lamplighter.png",
         "worn_by": [
-          "The Last Lamplighter"
+          "The Last Lamplighter",
+          "Wren Adley, Half an Hour Later"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11781,6 +11796,7 @@
         "sprite": "assets/creatures/dg_long_chain.png",
         "worn_by": [
           "Linkworm",
+          "The Last Stroke",
           "The Long Chain"
         ]
       },
@@ -11878,7 +11894,8 @@
         "worn_by": [
           "Foundry Scald",
           "Scald Sprite",
-          "Slag Sprite"
+          "Slag Sprite",
+          "The Kettle, Just Boiling"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11935,7 +11952,8 @@
         "form_name": "Smoulderheart",
         "sprite": "assets/creatures/dg_smoulderheart.png",
         "worn_by": [
-          "Smoulderheart"
+          "Smoulderheart",
+          "The Kiln, Still Hot"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11992,6 +12010,7 @@
         "form_name": "The Tallyman",
         "sprite": "assets/creatures/dg_the_tallyman.png",
         "worn_by": [
+          "The Street-Sweeper",
           "The Tallyman"
         ]
       },
@@ -12068,6 +12087,7 @@
         "form_name": "The Weeping Figurehead",
         "sprite": "assets/creatures/dg_weeping_figurehead.png",
         "worn_by": [
+          "The Boat Coming In",
           "The Weeping Figurehead"
         ]
       },
@@ -12473,7 +12493,8 @@
         "sprite": "assets/creatures/dm_boss_gordok.png",
         "worn_by": [
           "King Gordok",
-          "The Foreman Who Dug Down"
+          "The Foreman Who Dug Down",
+          "The Last Warchief"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12492,7 +12513,8 @@
         "form_name": "Hydrospawn",
         "sprite": "assets/creatures/dm_boss_hydrospawn.png",
         "worn_by": [
-          "Hydrospawn"
+          "Hydrospawn",
+          "The Last Wave"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12511,7 +12533,8 @@
         "form_name": "Illyanna Ravenoak",
         "sprite": "assets/creatures/dm_boss_illyanna.png",
         "worn_by": [
-          "Illyanna Ravenoak"
+          "Illyanna Ravenoak",
+          "The Guest Who Brought It"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -12587,7 +12610,8 @@
         "form_name": "Isalien",
         "sprite": "assets/creatures/dm_boss_isalien.png",
         "worn_by": [
-          "Isalien"
+          "Isalien",
+          "The Lady With All the Red Cards"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12606,6 +12630,7 @@
         "form_name": "Magister Kalendris",
         "sprite": "assets/creatures/dm_boss_kalendris.png",
         "worn_by": [
+          "Doctor Maerel, Quite Well, Thank You",
           "Magister Kalendris"
         ]
       },
@@ -12702,7 +12727,8 @@
         "form_name": "Glasskeeper Naevrin",
         "sprite": "assets/creatures/dm_boss_naevrin.png",
         "worn_by": [
-          "Glasskeeper Naevrin"
+          "Glasskeeper Naevrin",
+          "The Cook Who Tasted Everything"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12749,17 +12775,18 @@
     },
     {
       "id": "form_dm_boss_saelhir",
-      "name": "Charm of Majordomo Saelhir",
+      "name": "Charm of The Ninth Dance",
       "kind": "form",
       "price": 3720000,
       "rarity": "epic",
-      "blurb": "Walk the map as Majordomo Saelhir, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Ninth Dance, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_dm_boss_saelhir",
-        "form_name": "Majordomo Saelhir",
+        "form_name": "The Ninth Dance",
         "sprite": "assets/creatures/dm_boss_saelhir.png",
         "worn_by": [
-          "Majordomo Saelhir"
+          "Majordomo Saelhir",
+          "The Ninth Dance"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12816,7 +12843,8 @@
         "form_name": "Captain Thalendir",
         "sprite": "assets/creatures/dm_boss_thalendir.png",
         "worn_by": [
-          "Captain Thalendir"
+          "Captain Thalendir",
+          "The Doorman, Who Looked at Your Tongue"
         ]
       },
       "icon_id": "col_charm_humanoid",
@@ -12835,6 +12863,7 @@
         "form_name": "Prince Tortheldrin",
         "sprite": "assets/creatures/dm_boss_tortheldrin.png",
         "worn_by": [
+          "Lord Aelthas of the Lanterns",
           "Prince Tortheldrin"
         ]
       },
@@ -12854,6 +12883,7 @@
         "form_name": "The Unspent Hour",
         "sprite": "assets/creatures/dm_boss_unspent_hour.png",
         "worn_by": [
+          "The Keeper of the Stuck Hour",
           "The Unspent Hour"
         ]
       },
@@ -13144,7 +13174,8 @@
         "worn_by": [
           "Dragonmaw Grunt",
           "Dragonmaw Scout",
-          "Fevered Digger"
+          "Fevered Digger",
+          "Rust-Eaten Grunt"
         ]
       },
       "icon_id": "col_charm_dragonkin",
@@ -13212,38 +13243,40 @@
     },
     {
       "id": "form_dm_noble_host",
-      "name": "Charm of the Fever-Bright Footman",
+      "name": "Charm of the Tray-Bearer",
       "kind": "form",
       "price": 2340000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Fever-Bright Footman.",
+      "blurb": "Walk the map as a Tray-Bearer.",
       "effect": {
         "form_id": "form_dm_noble_host",
-        "form_name": "Fever-Bright Footman",
+        "form_name": "Tray-Bearer",
         "sprite": "assets/creatures/dm_noble_host.png",
         "worn_by": [
           "Fever-Bright Footman",
           "Silver-Fingered Steward",
-          "The Host at Supper"
+          "The Host at Supper",
+          "Tray-Bearer"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_beast",
       "art": "col_form_dm_noble_host",
       "needs_art": false
     },
     {
       "id": "form_dm_noble_lady",
-      "name": "Charm of the Fever-Bright Guest",
+      "name": "Charm of the Masked Guest",
       "kind": "form",
       "price": 2760000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Fever-Bright Guest.",
+      "blurb": "Walk the map as a Masked Guest.",
       "effect": {
         "form_id": "form_dm_noble_lady",
-        "form_name": "Fever-Bright Guest",
+        "form_name": "Masked Guest",
         "sprite": "assets/creatures/dm_noble_lady.png",
         "worn_by": [
           "Fever-Bright Guest",
+          "Masked Guest",
           "The Lady at Supper"
         ]
       },
@@ -13283,7 +13316,8 @@
         "sprite": "assets/creatures/dm_shaman.png",
         "worn_by": [
           "Dragonmaw Flamebinder",
-          "Pens Flamebinder"
+          "Pens Flamebinder",
+          "The Farseer Who Noticed"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -13476,6 +13510,7 @@
         "worn_by": [
           "Darkwhisper Doomguard",
           "Doomguard Sentinel",
+          "Hall Monitor",
           "Toll Collector"
         ]
       },
@@ -13872,7 +13907,9 @@
         "sprite": "assets/creatures/dw_dancing_ghost.png",
         "worn_by": [
           "Ballroom Phantom",
-          "Unarrived Traveller"
+          "Somebody's Footsteps",
+          "Unarrived Traveller",
+          "Waltzing Pair"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -14672,6 +14709,7 @@
           "Chained Flame",
           "Cinderfang",
           "Cinderjaw Skitterling",
+          "Detention Flame",
           "Flame Elemental",
           "Flame Oracle Ysmel",
           "Living Slag",
@@ -14768,7 +14806,8 @@
           "The Glacier's Hymn",
           "The Scalding Spring",
           "Thrass, the Geyser Spirit",
-          "Water Elemental"
+          "Water Elemental",
+          "Water on the Stairs"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -16448,6 +16487,7 @@
           "Fel Pup",
           "Felstalker",
           "Hollow Felhound",
+          "Kennel Retriever",
           "Old Kennel Hound",
           "Pack-Alpha Cinderhound",
           "Pit Lord Emissary",
@@ -16592,6 +16632,7 @@
         "form_name": "Thornblight",
         "sprite": "assets/creatures/fr_boss_thornblight.png",
         "worn_by": [
+          "The Rose That Was Fed",
           "Thornblight"
         ]
       },
@@ -16809,7 +16850,8 @@
         "form_name": "Doomlord Kazrak",
         "sprite": "assets/creatures/fw_boss_doom_lord.png",
         "worn_by": [
-          "Doomlord Kazrak"
+          "Doomlord Kazrak",
+          "The Governor of Kalimdor"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -16829,6 +16871,7 @@
         "sprite": "assets/creatures/fw_boss_hold_warden.png",
         "worn_by": [
           "Hold-Warden Gorvash",
+          "Sergeant Ruk, Who Takes the Register",
           "Wine-Fed Alderman"
         ]
       },
@@ -16867,7 +16910,8 @@
         "form_name": "The Duskwhisper Sisters",
         "sprite": "assets/creatures/fw_boss_twin_warlocks.png",
         "worn_by": [
-          "The Duskwhisper Sisters"
+          "The Duskwhisper Sisters",
+          "The Valedictorian"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -16963,7 +17007,8 @@
         "form_name": "Shadow Council Warlock",
         "sprite": "assets/creatures/fw_council_warlock.png",
         "worn_by": [
-          "Shadow Council Warlock"
+          "Shadow Council Warlock",
+          "Supply Teacher"
         ]
       },
       "icon_id": "col_charm_humanoid",
@@ -17421,6 +17466,7 @@
         "worn_by": [
           "Academy Cadet",
           "Coven Trickster",
+          "Final-Year Cadet",
           "Haldarr Trickster",
           "Jadefire Trickster"
         ]
@@ -17441,6 +17487,8 @@
         "form_name": "Seepage Ooze",
         "sprite": "assets/creatures/fw_toxic_ooze.png",
         "worn_by": [
+          "Gutter Ooze",
+          "Runaway Glaze",
           "Seepage Ooze",
           "Seepwater Ooze",
           "The Bloodvenom Rot"
@@ -17540,6 +17588,7 @@
         "form_name": "The Stopped Man",
         "sprite": "assets/creatures/fz_boss_stopped_man.png",
         "worn_by": [
+          "The Auctioneer, Going Twice",
           "The Stopped Man"
         ]
       },
@@ -17795,7 +17844,9 @@
           "Iron Golem",
           "Keeper's Stone Sentry",
           "Larch-Root Savdag",
+          "Pinch-Pot Beast",
           "Rimeguard Sentinel",
+          "Root of the Rock",
           "Rough Cut",
           "Saltspite Elemental",
           "The Caldera",
@@ -18522,7 +18573,8 @@
         "form_name": "The Chained Abomination",
         "sprite": "assets/creatures/hb_boss_chained_abomination.png",
         "worn_by": [
-          "The Chained Abomination"
+          "The Chained Abomination",
+          "Whatever's in Box Eleven"
         ]
       },
       "icon_id": "col_charm_undead",
@@ -19672,6 +19724,7 @@
         "worn_by": [
           "Arcane-Bound Imp",
           "Blade-Bound Imp",
+          "Chalk Imp",
           "Cinder Imp",
           "Cracklight Imp",
           "Darkwhisper Imp",
@@ -20751,7 +20804,8 @@
         "form_name": "Landslide",
         "sprite": "assets/creatures/mar_boss_landslide.png",
         "worn_by": [
-          "Landslide"
+          "Landslide",
+          "What the City Sat On"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -20865,7 +20919,8 @@
         "form_name": "Rotgrip",
         "sprite": "assets/creatures/mar_boss_rotgrip.png",
         "worn_by": [
-          "Rotgrip"
+          "Rotgrip",
+          "The Horse That Was Meant to Be a Fish"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -20884,6 +20939,7 @@
         "form_name": "The Sludge Tyrant",
         "sprite": "assets/creatures/mar_boss_sludge_tyrant.png",
         "worn_by": [
+          "The Colour That Got Out",
           "The Sludge Tyrant"
         ]
       },
@@ -21896,7 +21952,8 @@
         "sprite": "assets/creatures/md_dreamt_stag.png",
         "worn_by": [
           "Clay Grazer",
-          "Dreamt Stag"
+          "Dreamt Stag",
+          "The First Animal"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -22038,20 +22095,21 @@
     },
     {
       "id": "form_md_moonwater",
-      "name": "Charm of the Living Moonwater",
+      "name": "Charm of the Wet Clay Hand",
       "kind": "form",
       "price": 2500000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Living Moonwater.",
+      "blurb": "Walk the map as a Wet Clay Hand.",
       "effect": {
         "form_id": "form_md_moonwater",
-        "form_name": "Living Moonwater",
+        "form_name": "Wet Clay Hand",
         "sprite": "assets/creatures/md_moonwater.png",
         "worn_by": [
-          "Living Moonwater"
+          "Living Moonwater",
+          "Wet Clay Hand"
         ]
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_md_moonwater",
       "needs_art": false
     },
@@ -22263,6 +22321,7 @@
         "form_name": "Warden-Captain Orrin Vale, Broodbound",
         "sprite": "assets/creatures/ms_boss_orrin_vale.png",
         "worn_by": [
+          "The First One They Buried",
           "Warden-Captain Orrin Vale, Broodbound"
         ]
       },
@@ -24262,6 +24321,7 @@
           "Darrowshire Spirit",
           "Drowned Lamplighter",
           "Ghostly Citizen",
+          "Oilskin With Nobody In It",
           "The Dalson Ghost",
           "The Man With the List"
         ]
@@ -24554,22 +24614,23 @@
     },
     {
       "id": "form_pl_silver_hand_ghost",
-      "name": "Charm of the Unarrived Builder",
+      "name": "Charm of the First-Camp Shade",
       "kind": "form",
       "price": 3400000,
       "rarity": "rare",
-      "blurb": "Walk the map as an Unarrived Builder.",
+      "blurb": "Walk the map as a First-Camp Shade.",
       "effect": {
         "form_id": "form_pl_silver_hand_ghost",
-        "form_name": "Unarrived Builder",
+        "form_name": "First-Camp Shade",
         "sprite": "assets/creatures/pl_silver_hand_ghost.png",
         "worn_by": [
+          "First-Camp Shade",
           "Hearthsinger Forresten",
           "The Bound Herald",
           "Unarrived Builder"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_spirit",
       "art": "col_form_pl_silver_hand_ghost",
       "needs_art": false
     },
@@ -25985,6 +26046,7 @@
           "Plagued Rat",
           "Queen Thistlewing",
           "Sand Skitterling",
+          "Shutter Rat",
           "Sinkhole Burrower",
           "Slime-Fed Rat",
           "Tunnel Rat",
@@ -29428,7 +29490,8 @@
         "form_name": "Rattlegore",
         "sprite": "assets/creatures/scholo_boss_bone_construct.png",
         "worn_by": [
-          "Rattlegore"
+          "Rattlegore",
+          "The Skeleton From the Biology Cupboard"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -29527,7 +29590,8 @@
         "form_name": "Instructor Malicia",
         "sprite": "assets/creatures/scholo_boss_instructor.png",
         "worn_by": [
-          "Instructor Malicia"
+          "Instructor Malicia",
+          "The Headmistress"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -33029,7 +33093,8 @@
         "form_name": "Herod",
         "sprite": "assets/creatures/sm_boss_champion.png",
         "worn_by": [
-          "Herod"
+          "Herod",
+          "The Champion Nobody Told"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -34954,7 +35019,8 @@
         "form_name": "Baron Rivendare",
         "sprite": "assets/creatures/strat_boss_baron.png",
         "worn_by": [
-          "Baron Rivendare"
+          "Baron Rivendare",
+          "Morrigan's Champion"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -35777,7 +35843,8 @@
         "form_name": "Felweaver Ishkara",
         "sprite": "assets/creatures/taf_boss_ishkara.png",
         "worn_by": [
-          "Felweaver Ishkara"
+          "Felweaver Ishkara",
+          "Mistress Vhal, School Dinners"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -35796,6 +35863,7 @@
         "form_name": "Warlord Kazhrok",
         "sprite": "assets/creatures/taf_boss_kazhrok.png",
         "worn_by": [
+          "The First Smith",
           "Warlord Kazhrok"
         ]
       },
@@ -35815,7 +35883,8 @@
         "form_name": "Archivist Sael'thera",
         "sprite": "assets/creatures/taf_boss_saelthera.png",
         "worn_by": [
-          "Archivist Sael'thera"
+          "Archivist Sael'thera",
+          "Professor Nix, Dead Languages"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -35872,7 +35941,8 @@
         "form_name": "Gate-Burner Urzog",
         "sprite": "assets/creatures/taf_boss_urzog.png",
         "worn_by": [
-          "Gate-Burner Urzog"
+          "Gate-Burner Urzog",
+          "Mister Gort, Games"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -37911,7 +37981,8 @@
         "form_name": "The Discard",
         "sprite": "assets/creatures/ug_boss_discard.png",
         "worn_by": [
-          "The Discard"
+          "The Discard",
+          "The Offcut"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -41206,6 +41277,7 @@
         "form_name": "Cloudtop Wyvern",
         "sprite": "assets/creatures/wt_wyvern.png",
         "worn_by": [
+          "Cave-Blind Wyvern",
           "Cloudtop Wyvern",
           "Roost Wyvern",
           "Stormcrest",

@@ -118,7 +118,7 @@ def main():
         eff = p.get("apply_effect") or {}
         check("%" in p["describe"] and "turn" in p["describe"]
               and (p.get("shield_pct") or p.get("splash_damage") or p.get("extra_attack") or p.get("leech_pct")
-                   or eff.get("heal_power_coef")),
+                   or eff.get("heal_power_coef") or any(k.endswith("_pct") for k in eff.get("stat_mods") or {})),
               f"{e['name']}: a raid proc must grow with gear and give its chance and cooldown")
 
     # 2

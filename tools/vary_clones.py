@@ -136,6 +136,10 @@ def close(a, b):
     return set(a) == set(b) and all(abs(a[k] - b[k]) <= max(1, .15 * max(a[k], b[k])) for k in a)
 
 
+#: the newest loot gives way: what's already in the game (and in somebody's bags) keeps its stats
+NEWEST = ("caverns_deeps_boss_loot.json", "caverns_boss_loot.json")
+
+
 def groups(files):
     g = defaultdict(list)
     for p, (_t, _d, items) in files.items():
@@ -153,8 +157,9 @@ def fix(files):
             base, st = sig(i)
             taken[base].add(st)
     changed, stuck = 0, []
+    new = {i["name"] for p, (_t, _d, items) in files.items() if p.name in NEWEST for i in items}
     for key, items in sorted(groups(files).items(), key=lambda kv: str(kv[0])):
-        names = sorted({i["name"] for i in items})
+        names = sorted({i["name"] for i in items}, key=lambda x: (x in new, x))
         for n, name in enumerate(names[1:]):
             same = [i for i in items if i["name"] == name]
             mixes = MIXES[_role(same[0])]

@@ -8225,7 +8225,7 @@
       "source": "drop",
       "found_on": "The One That Listens",
       "tool": [
-        "runed_truesilver_rod"
+        "runed_arcanite_rod"
       ]
     },
     "sip_enchant_gloves_steady_word": {
@@ -8249,7 +8249,7 @@
       "source": "drop",
       "found_on": "Eight O'Clock",
       "tool": [
-        "runed_truesilver_rod"
+        "runed_arcanite_rod"
       ]
     },
     "raid_enchant_weapon_corona": {
@@ -8371,6 +8371,216 @@
       ],
       "source": "drop",
       "raid": "fallen_bluff"
+    },
+    "cvc_grind_minute_dust": {
+      "name": "Grind Sea-Glass",
+      "inputs": {
+        "ore_seaglass": 2
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "material",
+        "material_id": "minute_dust",
+        "count": 2
+      },
+      "skill_range": [
+        305,
+        310,
+        315,
+        320
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_boots_good_time": {
+      "name": "Enchant Boots: Making Good Time",
+      "inputs": {
+        "minute_dust": 8,
+        "gem_eclipse_moonstone": 1
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_boots_good_time"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_bracer_wound_up": {
+      "name": "Enchant Bracer: Wound Up",
+      "inputs": {
+        "minute_dust": 8,
+        "part_brass_escapement": 1
+      },
+      "skill_required": 312,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_bracer_wound_up"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        312,
+        317,
+        322,
+        327
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_gloves_steady_tick": {
+      "name": "Enchant Gloves: Steady Tick",
+      "inputs": {
+        "minute_dust": 10,
+        "part_brass_escapement": 1
+      },
+      "skill_required": 314,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_steady_tick"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        314,
+        319,
+        324,
+        329
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_chest_borrowed_year": {
+      "name": "Enchant Chest: Borrowed Year",
+      "inputs": {
+        "minute_dust": 12,
+        "gem_court_garnet": 1
+      },
+      "skill_required": 318,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_borrowed_year"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        318,
+        323,
+        328,
+        333
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Ninth Dance"
+    },
+    "sea_enchant_cloak_hour_to_spare": {
+      "name": "Enchant Cloak: An Hour to Spare",
+      "inputs": {
+        "minute_dust": 10,
+        "upward_sand": 1
+      },
+      "skill_required": 316,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_cloak_hour_to_spare"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        316,
+        321,
+        326,
+        331
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_ring_second_hand": {
+      "name": "Enchant Ring: Second Hand",
+      "inputs": {
+        "minute_dust": 10,
+        "gem_wave_amber": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_second_hand"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Last Stroke"
+    },
+    "sea_enchant_weapon_same_again": {
+      "name": "Enchant Weapon: Same Again",
+      "inputs": {
+        "minute_dust": 14,
+        "upward_sand": 4,
+        "gem_court_garnet": 1
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_same_again"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Keeper of the Stuck Hour"
+    },
+    "sea_enchant_weapon_a_minute_ago": {
+      "name": "Enchant Weapon: A Minute Ago",
+      "inputs": {
+        "minute_dust": 14,
+        "upward_sand": 4,
+        "gem_eclipse_moonstone": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_a_minute_ago"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Guest Who Brought It"
     }
   }
 }

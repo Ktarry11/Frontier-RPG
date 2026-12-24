@@ -37639,7 +37639,7 @@
       "ability_kit": "foundry_taskmaster"
     },
     "Academy Cadet": {
-      "template": "demon_warrior",
+      "template": "humanoid_warrior",
       "level_range": [
         60,
         60
@@ -45697,7 +45697,7 @@
       "ability_kit": "cracklight_imp"
     },
     "Cracklight Scout": {
-      "template": "demon_warrior",
+      "template": "humanoid_warrior",
       "level_range": [
         60,
         60
@@ -45724,7 +45724,7 @@
       "ability_kit": "red_thread_courier"
     },
     "First Through the Gap": {
-      "template": "demon_warrior",
+      "template": "humanoid_warrior",
       "level_range": [
         60,
         60
@@ -45979,7 +45979,7 @@
       "boss_multiplier": 1.9
     },
     "Street Constable, Second Class": {
-      "template": "demon_warrior",
+      "template": "humanoid_warrior",
       "level_range": [
         60,
         60
@@ -45988,7 +45988,7 @@
       "ability_kit": "street_constable,_second_class"
     },
     "Toll Collector": {
-      "template": "demon_warrior",
+      "template": "humanoid_warrior",
       "level_range": [
         60,
         60
@@ -46033,7 +46033,7 @@
       "ability_kit": "chained_flame"
     },
     "Wine-Fed Alderman": {
-      "template": "demon_warrior",
+      "template": "humanoid_warrior",
       "level_range": [
         60,
         60
@@ -46042,7 +46042,7 @@
       "ability_kit": "wine_fed_alderman"
     },
     "The Inspector of Hedges": {
-      "template": "demon_warrior",
+      "template": "humanoid_warrior",
       "level_range": [
         60,
         60
@@ -46370,6 +46370,726 @@
       "is_boss": true,
       "ability_kit": "her_second_best_hound",
       "boss_multiplier": 1.9
+    },
+    "The First Animal": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_first_animal",
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "raid_page": "The Seven Under the Lodge"
+    },
+    "The Last Wave": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_last_wave",
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "raid_page": "The Seven Under the Lodge"
+    },
+    "Lord Aelthas of the Lanterns": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "lord_aelthas_of_the_lanterns",
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "raid_page": "The Seven Under the Lodge"
+    },
+    "The Governor of Kalimdor": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_governor_of_kalimdor",
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "raid_page": "The Seven Under the Lodge"
+    },
+    "The Farseer Who Noticed": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_farseer_who_noticed",
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "raid_page": "The Seven Under the Lodge"
+    },
+    "The Last Warchief": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_last_warchief",
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "raid_page": "The Seven Under the Lodge"
+    },
+    "Morrigan's Champion": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "morrigans_champion",
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "raid_page": "The Seven Under the Lodge"
+    },
+    "Pinch-Pot Beast": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "pinch_pot_beast"
+    },
+    "Wet Clay Hand": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "wet_clay_hand"
+    },
+    "Eyeless Try": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "eyeless_try"
+    },
+    "Loose Pair of Wings": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "loose_pair_of_wings"
+    },
+    "Runaway Glaze": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "runaway_glaze"
+    },
+    "The Offcut": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_offcut",
+      "boss_multiplier": 2.6
+    },
+    "Legs, Assorted": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "legs,_assorted",
+      "boss_multiplier": 2.6
+    },
+    "The Horse That Was Meant to Be a Fish": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_horse_that_was_meant_to_be_a_fish",
+      "boss_multiplier": 2.6
+    },
+    "The Colour That Got Out": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_colour_that_got_out",
+      "boss_multiplier": 2.6
+    },
+    "The Kiln, Still Hot": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_kiln,_still_hot",
+      "boss_multiplier": 2.6
+    },
+    "The Wheel": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_wheel",
+      "boss_multiplier": 2.6
+    },
+    "The First Attempt": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_first_attempt",
+      "boss_multiplier": 3.0
+    },
+    "Lamp-Smoke": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lamp_smoke"
+    },
+    "Oilskin With Nobody In It": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "oilskin_with_nobody_in_it"
+    },
+    "Minute Hand": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "minute_hand"
+    },
+    "Somebody's Footsteps": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "somebodys_footsteps"
+    },
+    "The Kettle, Just Boiling": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_kettle,_just_boiling",
+      "boss_multiplier": 2.6
+    },
+    "Wren Adley, Who's Only Just Started": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "wren_adley,_whos_only_just_started",
+      "boss_multiplier": 2.6
+    },
+    "Salt-Blown Gull": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "salt_blown_gull"
+    },
+    "Water on the Stairs": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "water_on_the_stairs"
+    },
+    "The Boat Coming In": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_boat_coming_in",
+      "boss_multiplier": 2.6
+    },
+    "Wren Adley, Half an Hour Later": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "wren_adley,_half_an_hour_later",
+      "boss_multiplier": 2.6
+    },
+    "The Gull, the Window, the Glass": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_gull,_the_window,_the_glass",
+      "boss_multiplier": 2.6
+    },
+    "The Last Stroke": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_last_stroke",
+      "boss_multiplier": 2.6
+    },
+    "The Keeper of the Stuck Hour": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_keeper_of_the_stuck_hour",
+      "boss_multiplier": 3.0
+    },
+    "Masked Guest": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "masked_guest"
+    },
+    "Tray-Bearer": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tray_bearer"
+    },
+    "Waltzing Pair": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "waltzing_pair"
+    },
+    "Conservatory Thorn": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "conservatory_thorn"
+    },
+    "Red Lamp-Moth": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "red_lamp_moth"
+    },
+    "Aelthas House Guard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "aelthas_house_guard"
+    },
+    "The Doorman, Who Looked at Your Tongue": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_doorman,_who_looked_at_your_tongue",
+      "boss_multiplier": 2.6
+    },
+    "The Cook Who Tasted Everything": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_cook_who_tasted_everything",
+      "boss_multiplier": 2.6
+    },
+    "The Lady With All the Red Cards": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_lady_with_all_the_red_cards",
+      "boss_multiplier": 2.6
+    },
+    "Doctor Maerel, Quite Well, Thank You": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "doctor_maerel,_quite_well,_thank_you",
+      "boss_multiplier": 2.6
+    },
+    "The Rose That Was Fed": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_rose_that_was_fed",
+      "boss_multiplier": 2.6
+    },
+    "The Ninth Dance": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_ninth_dance",
+      "boss_multiplier": 2.6
+    },
+    "The Guest Who Brought It": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_guest_who_brought_it",
+      "boss_multiplier": 3.0
+    },
+    "Final-Year Cadet": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "final_year_cadet"
+    },
+    "Hall Monitor": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hall_monitor"
+    },
+    "Chalk Imp": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "chalk_imp"
+    },
+    "Detention Flame": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "detention_flame"
+    },
+    "Kennel Retriever": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "kennel_retriever"
+    },
+    "Supply Teacher": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "supply_teacher"
+    },
+    "Sergeant Ruk, Who Takes the Register": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "sergeant_ruk,_who_takes_the_register",
+      "boss_multiplier": 2.6
+    },
+    "Mistress Vhal, School Dinners": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "mistress_vhal,_school_dinners",
+      "boss_multiplier": 2.6
+    },
+    "The Skeleton From the Biology Cupboard": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_skeleton_from_the_biology_cupboard",
+      "boss_multiplier": 2.6
+    },
+    "Mister Gort, Games": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "mister_gort,_games",
+      "boss_multiplier": 2.6
+    },
+    "Professor Nix, Dead Languages": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "professor_nix,_dead_languages",
+      "boss_multiplier": 2.6
+    },
+    "The Headmistress": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_headmistress",
+      "boss_multiplier": 2.6
+    },
+    "Shutter Rat": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "shutter_rat"
+    },
+    "Stall-Keeper's Shade": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "stall_keepers_shade"
+    },
+    "Rust-Eaten Grunt": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "rust_eaten_grunt"
+    },
+    "Gutter Ooze": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gutter_ooze"
+    },
+    "The Street-Sweeper": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_street_sweeper",
+      "boss_multiplier": 2.6
+    },
+    "The Auctioneer, Going Twice": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_auctioneer,_going_twice",
+      "boss_multiplier": 2.6
+    },
+    "Whatever's in Box Eleven": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "whatevers_in_box_eleven",
+      "boss_multiplier": 2.6
+    },
+    "The Champion Nobody Told": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_champion_nobody_told",
+      "boss_multiplier": 2.6
+    },
+    "First-Camp Shade": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "first_camp_shade"
+    },
+    "Root of the Rock": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "root_of_the_rock"
+    },
+    "Cave-Blind Wyvern": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "cave_blind_wyvern"
+    },
+    "Old Campfire Smoke": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "old_campfire_smoke"
+    },
+    "The First Smith": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_first_smith",
+      "boss_multiplier": 2.6
+    },
+    "The First One They Buried": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_first_one_they_buried",
+      "boss_multiplier": 2.6
+    },
+    "What the City Sat On": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "what_the_city_sat_on",
+      "boss_multiplier": 3.0
+    },
+    "The Valedictorian": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_valedictorian",
+      "boss_multiplier": 3.0
     }
   }
 }

@@ -36,7 +36,9 @@ B.MAPS = {
     SQ.LOWER.GROWN: ("tools.handbuilt_caverns_grown", "START", ("The Grown-Over City",)), SQ.LOWER.UNDER: ("tools.handbuilt_caverns_under", "START", ("Under the Drag",)),
     SQ.LOWER.COURT: ("tools.handbuilt_caverns_redcourt", "START", ("The Red Court",)),
 }
-B.CAVES = set()
+from tools import handbuilt_caverns_deeps as DEEP  # noqa: E402
+B.MAPS.update({f.lower().replace(" ", "_"): (None, None, (DEEP.REGION[f], f)) for f in DEEP.FLOORS})        # the five dungeons
+B.CAVES = set()                # whoever sends you into one is standing in its age, near its door
 B.HUB_SHARE = 0.35        # the ages are places you go and stand in, so the people out in them give more than half
 FINALE_ILVL, LOWER_ILVL, EPIC_ILVL = 66, 67, 69
 HUES = (0.09, 0.98, 0.62, 0.78, 0.36)
@@ -59,7 +61,8 @@ def finales():
     ta, tw = GZ._templates()
     n = 0
     for qid, rows, ilvl, rarity in [(q, r, FINALE_ILVL, "rare") for q, r in SQ.FINALES.items()] + [
-            (q, r, LOWER_ILVL, "rare") for q, r in SQ.LOWER_FINALES.items()] + [(*e, EPIC_ILVL, "epic") for e in SQ.EPIC_FINALES]:
+            (q, r, LOWER_ILVL, "rare") for q, r in SQ.LOWER_FINALES.items()] + [
+            (q, r, EPIC_ILVL, "rare") for q, r in SQ.DEEPS.FINALES.items()] + [(*e, EPIC_ILVL, "epic") for e in SQ.EPIC_FINALES]:
         items = []
         for i, row in enumerate(rows):
             it = _make((*row, None), ta, tw, ilvl)

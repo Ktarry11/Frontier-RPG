@@ -31593,6 +31593,307 @@
       ],
       "source": "vendor",
       "faction": "the_long_hunt"
+    },
+    "cvc_upsand_girdle": {
+      "name": "Upsand Girdle",
+      "inputs": {
+        "bar_upsand": 10,
+        "gem_eclipse_moonstone": 1
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "str_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "It holds itself up.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Upsand Girdle",
+          "slot": "waist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 26,
+            "strength": 11
+          },
+          "secondary_stats": {
+            "defense_rating": 20
+          },
+          "armor_value": 464,
+          "required_level": 60,
+          "sell_price": 12567,
+          "flavor_text": "It holds itself up.",
+          "identity": "tank",
+          "icon_id": "gear_inv_belt_22"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "cvc_treaty_greaves": {
+      "name": "Treaty Iron Greaves",
+      "inputs": {
+        "bar_treaty_iron": 12,
+        "gem_wave_amber": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "str_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_haste",
+        "flavor": "Inspected, stamped, and cleared for use on public roads.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Treaty Iron Greaves",
+          "slot": "feet",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17
+          },
+          "secondary_stats": {
+            "attack_power": 44,
+            "haste": 14
+          },
+          "armor_value": 491,
+          "required_level": 60,
+          "sell_price": 15328,
+          "flavor_text": "Inspected, stamped, and cleared for use on public roads.",
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "cvc_treaty_halberd": {
+      "name": "Counter-Signed Halberd",
+      "inputs": {
+        "bar_treaty_iron": 12,
+        "gem_wave_amber": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_hit",
+        "flavor": "It needed three signatures. The smith did all of them.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "polearm",
+        "item": {
+          "name": "Counter-Signed Halberd",
+          "slot": "main_hand",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 36
+          },
+          "secondary_stats": {
+            "attack_power": 96,
+            "hit_rating": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 29477,
+          "flavor_text": "It needed three signatures. The smith did all of them.",
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_spear_01",
+          "weapon_damage_min": 206,
+          "weapon_damage_max": 278,
+          "attack_speed": 3.4,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "cvc_oxblood_breastplate": {
+      "name": "Oxblood Breastplate",
+      "inputs": {
+        "bar_oxblood": 14,
+        "gem_court_garnet": 1,
+        "upward_sand": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "str_int_hybrid",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "crusader",
+        "flavor": "It came out of the mould already polished, and it won't take a dent.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Oxblood Breastplate",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 22,
+            "intellect": 22
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 753,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "It came out of the mould already polished, and it won't take a dent.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_chest_plate08",
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 25,
+            "icd": 0,
+            "describe": "When you're struck you have a 25% chance to harden: 2% more armour for 8 turns, stacking up to 5 times.",
+            "apply_effect": {
+              "effect_id": "cvc_no_dents",
+              "name": "Won't Take a Dent",
+              "effect_type": "buff",
+              "duration": 8,
+              "potency": 0,
+              "stat_mods": {
+                "armor_pct": 2
+              },
+              "on_target": false,
+              "max_stacks": 5
+            }
+          }
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "cvc_oxblood_warblade": {
+      "name": "Oxblood Warblade",
+      "inputs": {
+        "bar_oxblood": 14,
+        "gem_court_garnet": 1,
+        "upward_sand": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "It's never been cleaned. It's never needed to be.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "sword_1h",
+        "item": {
+          "name": "Oxblood Warblade",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17
+          },
+          "secondary_stats": {
+            "attack_power": 44,
+            "crit_chance_physical": 17
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 23111,
+          "flavor_text": "It's never been cleaned. It's never needed to be.",
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_sword_28",
+          "weapon_damage_min": 161,
+          "weapon_damage_max": 218,
+          "attack_speed": 2.3,
+          "block_value": 0,
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 30,
+            "icd": 0,
+            "describe": "Your attacks have a 30% chance to add to the Running Total: 24 Attack Power for 8 turns, stacking up to 6 times.",
+            "apply_effect": {
+              "effect_id": "cvc_running_total",
+              "name": "Running Total",
+              "effect_type": "buff",
+              "duration": 8,
+              "potency": 0,
+              "stat_mods": {
+                "attack_power": 24
+              },
+              "on_target": false,
+              "max_stacks": 6
+            }
+          }
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
     }
   }
 }

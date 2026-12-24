@@ -125,6 +125,70 @@
         }
       }
     },
+    "lh_late_camp": {
+      "name": "The Late Camp",
+      "pieces": {
+        "neck": "Choker From the Wrong Year",
+        "ring1": "Ring of the Bent Nail",
+        "back": "Cloak of Two Hundred Winters"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "crit_chance_physical": 12
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 15,
+            "icd": 4,
+            "describe": "Your weapon strikes have a 15% chance to land again tomorrow: 4 turns of Physical damage. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "lh_borrowed_day",
+              "name": "Borrowed From Tomorrow",
+              "effect_type": "dot",
+              "duration": 4,
+              "potency": 0,
+              "damage_school": "physical",
+              "power_coef": 2.0,
+              "on_target": true,
+              "power": "attack"
+            }
+          }
+        }
+      }
+    },
+    "lh_silver_camp": {
+      "name": "The Silver Camp",
+      "pieces": {
+        "neck": "Lanternmaker's Locket",
+        "ring1": "Ring of the Kept Place"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 40
+          },
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 14,
+            "icd": 6,
+            "apply_effect": {
+              "effect_id": "lh_one_more_evening",
+              "name": "One More Evening",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "haste": 100
+              },
+              "on_target": false
+            },
+            "describe": "Your heals have a 14% chance to give you one more evening: 10% more haste for 3 turns. Can't happen again for 6 turns."
+          }
+        }
+      }
+    },
     "ds_wc_slumber": {
       "name": "Naralex's Slumber",
       "pieces": {
@@ -2013,66 +2077,403 @@
         }
       }
     },
-    "lh_late_camp": {
-      "name": "The Late Camp",
+    "ds_cv_rejects": {
+      "name": "The Reject Shelf",
       "pieces": {
-        "neck": "Choker From the Wrong Year",
-        "ring1": "Ring of the Bent Nail",
-        "back": "Cloak of Two Hundred Winters"
+        "chest": "Thrown-Clay Breastplate",
+        "hands": "Hands It Practised On",
+        "feet": "Left Boot of Eleven"
       },
       "bonuses": {
         "2": {
           "stats": {
-            "crit_chance_physical": 12
+            "strength": 21
           }
         },
         "3": {
           "proc": {
-            "trigger": "on_weapon_swing",
-            "chance": 15,
-            "icd": 4,
-            "describe": "Your weapon strikes have a 15% chance to land again tomorrow: 4 turns of Physical damage. Can't happen again for 4 turns.",
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to give you 6% more damage for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
-              "effect_id": "lh_borrowed_day",
-              "name": "Borrowed From Tomorrow",
-              "effect_type": "dot",
-              "duration": 4,
-              "potency": 0,
-              "damage_school": "physical",
-              "power_coef": 2.0,
-              "on_target": true,
-              "power": "attack"
+              "effect_id": "set_nearly_right",
+              "name": "Nearly Right",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_dealt_pct": 6
+              },
+              "on_target": false
             }
           }
         }
       }
     },
-    "lh_silver_camp": {
-      "name": "The Silver Camp",
+    "ds_cv_scraps": {
+      "name": "Swept Into the Corner",
       "pieces": {
-        "neck": "Lanternmaker's Locket",
-        "ring1": "Ring of the Kept Place"
+        "head": "Mane With Scales In It",
+        "waist": "Bag of Bits",
+        "chest": "Thumb-Smoothed Cuirass"
       },
       "bonuses": {
         "2": {
           "stats": {
-            "healing_power": 40
-          },
+            "agility": 21
+          }
+        },
+        "3": {
           "proc": {
-            "trigger": "on_heal_cast",
+            "trigger": "on_crit",
             "chance": 14,
-            "icd": 6,
+            "icd": 4,
+            "describe": "Your critical strikes have a 14% chance to strike again at once with a free attack. Can't happen again for 4 turns.",
+            "extra_attack": true
+          }
+        }
+      }
+    },
+    "ds_cv_wren": {
+      "name": "Wren's First Night",
+      "pieces": {
+        "back": "Wren's First-Night Oilskin",
+        "feet": "New Boots, Too Big",
+        "chest": "Window-Lead Vest"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 42
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to give you 7% more haste for 3 turns. Can't happen again for 5 turns.",
             "apply_effect": {
-              "effect_id": "lh_one_more_evening",
-              "name": "One More Evening",
+              "effect_id": "set_round_again",
+              "name": "Round Again",
               "effect_type": "buff",
               "duration": 3,
               "stat_mods": {
-                "haste": 100
+                "haste": 70
               },
               "on_target": false
-            },
-            "describe": "Your heals have a 14% chance to give you one more evening: 10% more haste for 3 turns. Can't happen again for 6 turns."
+            }
+          }
+        }
+      }
+    },
+    "ds_cv_supper": {
+      "name": "Supper's on the Table",
+      "pieces": {
+        "head": "Steam-Pressed Cowl",
+        "waist": "Sash Wrung Out Twice",
+        "wrist": "Glass-Flecked Cuffs"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 33
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your damaging spells have a 14% chance to deal Fire damage equal to 90% of your spell power over 3 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_just_boiling",
+              "name": "Just Boiling",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 0,
+              "damage_school": "fire",
+              "power": "spell",
+              "power_coef": 0.9,
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "ds_cv_cards": {
+      "name": "All the Red Cards",
+      "pieces": {
+        "wrist": "Sleeve With a Card In It",
+        "feet": "Dancing Slippers of the Ninth",
+        "ring1": "Winner's Signet"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "crit_chance_spell": 19
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 5,
+            "describe": "Your damaging spells have a 14% chance to make the enemy take 5% more damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_marked_card",
+              "name": "Marked Card",
+              "effect_type": "debuff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_taken_pct": 0.05
+              },
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "ds_cv_nurse": {
+      "name": "Clean Hands",
+      "pieces": {
+        "hands": "White Gloves, Unmarked",
+        "ring1": "Tasting Ring"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 52
+          },
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 18,
+            "icd": 4,
+            "describe": "Your heals have an 18% chance to heal the ally again for 200% of your healing power over 4 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_a_little_of_this",
+              "name": "A Little of This",
+              "effect_type": "hot",
+              "duration": 4,
+              "heal_total": 0,
+              "heal_power_coef": 2.0,
+              "on_healed": true,
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "ds_cv_hood": {
+      "name": "The Doctor's Rounds",
+      "pieces": {
+        "head": "Beaked Physician's Hood",
+        "waist": "Apron With a Taste of Everything"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "mp5": 7
+          },
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 16,
+            "icd": 4,
+            "describe": "Your heals have a 16% chance to heal up to 2 other allies for 30% as much. Can't happen again for 4 turns.",
+            "splash_heal": {
+              "pct": 0.3,
+              "max_targets": 2
+            }
+          }
+        }
+      }
+    },
+    "ds_cv_detention": {
+      "name": "Detention",
+      "pieces": {
+        "feet": "Parade-Ground Sabatons",
+        "chest": "Labelled Ribcage",
+        "neck": "Perfect Attendance Medal"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 17
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 14,
+            "icd": 5,
+            "describe": "When you're struck you have a 14% chance to make the enemy deal 9% less damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_very_disappointed_in_you",
+              "name": "Very Disappointed In You",
+              "effect_type": "debuff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_dealt_pct": -9
+              },
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "ds_cv_reading": {
+      "name": "Extra Reading",
+      "pieces": {
+        "chest": "Graduation Robes of the Ninth",
+        "legs": "Gown With Ink on the Hem",
+        "off_hand": "Dictionary of a Dead Tongue"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 33
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your damaging spells have a 14% chance to strike up to 2 other enemies for 45% as much Shadow damage. Can't happen again for 4 turns.",
+            "splash_damage": {
+              "pct": 0.45,
+              "school": "shadow",
+              "max_targets": 2
+            }
+          }
+        }
+      }
+    },
+    "ds_cv_fetch": {
+      "name": "Fetched Back",
+      "pieces": {
+        "head": "Drill-Yard Chain Coif",
+        "wrist": "Wired-Together Bracers"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "crit_chance_physical": 19
+          },
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 14,
+            "icd": 5,
+            "describe": "Your critical strikes have a 14% chance to give you 5% more damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_good_dog",
+              "name": "Good Dog",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_dealt_pct": 5
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "ds_cv_arena": {
+      "name": "The Empty Stands",
+      "pieces": {
+        "shoulder": "Sand-Scoured Spaulders",
+        "legs": "Vault-Hinge Legplates",
+        "hands": "Coal-Black Smith's Gloves"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "defense_rating": 21
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 12,
+            "icd": 6,
+            "describe": "When you're struck you have a 12% chance to absorb damage equal to 8% of your maximum health for 3 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "set_one_for_the_back_row",
+              "name": "One for the Back Row",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.08,
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "ds_cv_street": {
+      "name": "Everybody's Gone Home",
+      "pieces": {
+        "head": "Laurel of the Empty Stands",
+        "legs": "Hide Older Than the Street",
+        "hands": "Bidder's Raised Hand"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "agility": 21
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to give you 5% more haste and 4% more damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_going_twice",
+              "name": "Going Twice",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "haste": 50,
+                "damage_dealt_pct": 4
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "ds_cv_grave": {
+      "name": "Come and Sit Down",
+      "pieces": {
+        "back": "Shroud of the First",
+        "head": "Leaf-Drift Hood",
+        "wrist": "Wraps That Were in the Dark"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spirit": 22
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 14,
+            "icd": 5,
+            "describe": "Your heals have a 14% chance to shield the ally, absorbing 7% of their maximum health for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_kept_company",
+              "name": "Kept Company",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.07,
+              "on_healed": true,
+              "on_target": false
+            }
           }
         }
       }

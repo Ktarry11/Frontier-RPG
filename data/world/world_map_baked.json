@@ -4527,7 +4527,14 @@
       60
      ],
      "thumb": "the_unfinished_hills.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Makers' Yard",
+       "x": 176,
+       "y": 14,
+       "kind": "dungeon"
+      }
+     ],
      "next": [
       {
        "to": "The Unnamed Shore",
@@ -4659,7 +4666,14 @@
       60
      ],
      "thumb": "the_moon_road.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Festival House",
+       "x": 104,
+       "y": 20,
+       "kind": "dungeon"
+      }
+     ],
      "next": [
       {
        "to": "The Lantern Provinces",
@@ -4683,7 +4697,14 @@
       60
      ],
      "thumb": "the_stopped_sea.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Hour That Stuck",
+       "x": 176,
+       "y": 146,
+       "kind": "dungeon"
+      }
+     ],
      "next": [
       {
        "to": "The Unfinished Hills",
@@ -4731,7 +4752,14 @@
       60
      ],
      "thumb": "the_long_burning.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Ninth Generation",
+       "x": 142,
+       "y": 10,
+       "kind": "dungeon"
+      }
+     ],
      "next": [
       {
        "to": "The Red Court",
@@ -4755,7 +4783,14 @@
       60
      ],
      "thumb": "under_the_drag.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Old Drag",
+       "x": 86,
+       "y": 134,
+       "kind": "dungeon"
+      }
+     ],
      "next": [
       {
        "to": "The Grown-Over City",
@@ -5765,6 +5800,12 @@
    "y": 200,
    "continent": "caelora"
   },
+  "The Ninth Generation": {
+   "zone": "The Long Burning",
+   "x": 142,
+   "y": 10,
+   "continent": "caverns"
+  },
   "The Knothollow": {
    "zone": "The Lower Boughs",
    "x": 62,
@@ -5794,6 +5835,12 @@
    "x": 44,
    "y": 42,
    "continent": "eastern_kingdoms"
+  },
+  "The Festival House": {
+   "zone": "The Moon Road",
+   "x": 104,
+   "y": 20,
+   "continent": "caverns"
   },
   "The Old Workings": {
    "zone": "The North Shardcut",
@@ -5933,6 +5980,12 @@
    "y": 196,
    "continent": "caelora"
   },
+  "The Hour That Stuck": {
+   "zone": "The Stopped Sea",
+   "x": 176,
+   "y": 146,
+   "continent": "caverns"
+  },
   "The Flooded Adit": {
    "zone": "The Stormbelt",
    "x": 36,
@@ -5998,6 +6051,12 @@
    "x": 196,
    "y": 176,
    "continent": "caelora"
+  },
+  "The Makers' Yard": {
+   "zone": "The Unfinished Hills",
+   "x": 176,
+   "y": 14,
+   "continent": "caverns"
   },
   "The Stormsplit": {
    "zone": "The Upper Boughs",
@@ -6076,6 +6135,12 @@
    "x": 112,
    "y": 52,
    "continent": "caelora"
+  },
+  "The Old Drag": {
+   "zone": "Under the Drag",
+   "x": 86,
+   "y": 134,
+   "continent": "caverns"
   },
   "The Den": {
    "zone": "Valley of Trials",
@@ -6472,6 +6537,24 @@
    "x": 100,
    "y": 200,
    "continent": "caelora"
+  },
+  "The Hour That Stuck: Half Past": {
+   "zone": "The Stopped Sea",
+   "x": 176,
+   "y": 146,
+   "continent": "caverns"
+  },
+  "The Hour That Stuck: One Minute To": {
+   "zone": "The Stopped Sea",
+   "x": 176,
+   "y": 146,
+   "continent": "caverns"
+  },
+  "The Old Drag: The First Camp": {
+   "zone": "Under the Drag",
+   "x": 86,
+   "y": 134,
+   "continent": "caverns"
   },
   "The Hive's Throat: The Hundred Mouths": {
    "zone": "The Hivelands",

@@ -336,6 +336,21 @@
       "vendor_price": 9875,
       "sell_price": 900,
       "buff_category": null
+    },
+    {
+      "consumable_id": "cvc_potion_minute_ago",
+      "name": "Potion of a Minute Ago",
+      "consumable_type": "health_potion",
+      "description": "It puts you back how you were. You'll still remember being hit.",
+      "effect_value": 1850,
+      "effect_duration": 0,
+      "level_multiplier": 2.2,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9875,
+      "sell_price": 800,
+      "buff_category": null
     }
   ],
   "mana_potions": [
@@ -674,6 +689,21 @@
       "stack_limit": 20,
       "vendor_price": 9875,
       "sell_price": 900,
+      "buff_category": null
+    },
+    {
+      "consumable_id": "cvc_potion_rested",
+      "name": "Potion of Having Slept",
+      "consumable_type": "mana_potion",
+      "description": "Eight hours, in a small bottle. You'll want your breakfast.",
+      "effect_value": 1850,
+      "effect_duration": 0,
+      "level_multiplier": 2.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9875,
+      "sell_price": 800,
       "buff_category": null
     }
   ],
@@ -4836,6 +4866,81 @@
       "buff_category": "guardian",
       "stat_bonuses": {
         "stamina": 30
+      }
+    },
+    {
+      "consumable_id": "cvc_elixir_haste",
+      "name": "Elixir of the Early Start",
+      "consumable_type": "elixir",
+      "description": "+60 Haste Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 240,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "haste_rating": 60
+      }
+    },
+    {
+      "consumable_id": "cvc_elixir_oxblood",
+      "name": "Oxblood Elixir",
+      "consumable_type": "elixir",
+      "description": "+45 Attack Power and +20 Critical Strike Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 240,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "attack_power": 45,
+        "crit_rating": 20
+      }
+    },
+    {
+      "consumable_id": "cvc_flask_upward_sand",
+      "name": "Flask of Upward Sand",
+      "consumable_type": "elixir",
+      "description": "+80 Haste Rating and +20 Stamina for 1 hour. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 3600,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 2200,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "haste_rating": 80,
+        "stamina": 20
+      }
+    },
+    {
+      "consumable_id": "cvc_flask_borrowed_year",
+      "name": "Flask of the Borrowed Year",
+      "consumable_type": "elixir",
+      "description": "+45 Stamina and +240 Armor for 1 hour. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 3600,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 2200,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 45,
+        "armor": 240
       }
     }
   ],
@@ -10956,6 +11061,66 @@
         "stamina": 30
       },
       "party": true
+    },
+    {
+      "consumable_id": "cvc_meal_fern_stew",
+      "name": "First Fern Stew",
+      "consumable_type": "meal",
+      "description": "It's the first stew that there ever was, and Hearth-Mother Aiyana's never changed it. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Stamina, +18 Spirit) for 1 hour.",
+      "effect_value": 2200,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "stamina": 22,
+        "spirit": 18
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "cvc_meal_yesterdays_loaf",
+      "name": "Yesterday's Loaf",
+      "consumable_type": "meal",
+      "description": "It comes out of the oven a day old, and it's still warm. The steam goes down. Restores health over 30 seconds while you rest, and leaves you well fed (+21 Strength, +21 Agility) for 1 hour.",
+      "effect_value": 2200,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 21,
+        "agility": 21
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "cvc_meal_sunset_smelt",
+      "name": "Smelt at Sunset",
+      "consumable_type": "meal",
+      "description": "Fry them quick, or it gets dark. Restores health over 30 seconds while you rest, and leaves you well fed (+32 Spell Power, +10 Intellect) for 1 hour.",
+      "effect_value": 2200,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "spell_power": 32,
+        "intellect": 10
+      },
+      "buff_duration": 3600
     }
   ],
   "lures": [
@@ -12874,6 +13039,26 @@
         "attack_power": 20,
         "spell_power": 12
       }
+    },
+    {
+      "consumable_id": "cvc_drink_violet_cordial",
+      "name": "Lantern Violet Cordial",
+      "consumable_type": "drink",
+      "description": "It's still lit when you drink it. Restores mana over 36 seconds while you rest, and leaves you refreshed (+15 Intellect, +4 Mana per turn) for 1 hour. A drink's buff stacks with a meal's.",
+      "effect_value": 2400,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 120,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "intellect": 15,
+        "mp5": 4
+      },
+      "buff_duration": 3600
     }
   ],
   "curios": [

@@ -88,6 +88,23 @@ LORE = {
     "Cairne Bloodhoof, Unmade": "The army came to bring the chieftain home, and here he is. He's on his feet, and he's chatting away. He thinks that it's the spring, and he "
                                 "thinks that you're somebody else. There isn't anything left in him to bring back down. He'll be up there again next week, and he'll tell you "
                                 "the same story.",
+    # ------------------------------------------------------------------ the Caverns of Time's seven (tools/build_caverns_bosses.py)
+    "The Seven Under the Lodge": "There's one in every age. Each of them met one of two people, a long time ago, and hasn't been right since. The hunters at the Long Lodge know where all seven are, and "
+                                 "they walk round. If you put one down then it'll be a week before it's up again, and there's always somebody who'll be glad of the week.",
+    "The First Animal": "Nobody'd worked out what an animal was yet, so it had a go at all of them. It's been a bear and a whale and something like a horse. Oryon's hunted everything that ever lived, and he's never "
+                        "gone near this one. It's got a fever, and it doesn't know what a fever is.",
+    "The Last Wave": "Everything stopped on the last day except for one wave, which was a long way out and hadn't finished. It's been coming in ever since, very slowly, and it's got a good many ships in it by now. It only "
+                     "wants to get to the beach.",
+    "Lord Aelthas of the Lanterns": "He was dying in the spring, and he had so much on. He asked a lady in a red coat for one more year. She said that of course he could have it, and would he send her the names. He's given a party "
+                                    "every night since, and he's never told anybody what the lanterns are.",
+    "The Governor of Kalimdor": "He was the first one through the gap, on the night that the demons won. There's a painting. After that there was a continent to run, and nobody else wanted to do it. He'd give the whole "
+                                "of Kalimdor for one more good fight, and he's put it in writing.",
+    "The Farseer Who Noticed": "He was listening to the wind one day when he heard that somebody wasn't in it. Then he heard another one who wasn't. He's counted thousands of them. He puts chairs out. He shouts, so that "
+                               "there'll be a bit of noise about the place.",
+    "The Last Warchief": "There were eleven, and he was the tenth. He died in the chair, and they gave him a very good funeral. Then the eleventh put the key under the mat and went home. He couldn't stand to think of it empty, so he "
+                         "got up and let himself in.",
+    "Morrigan's Champion": "He was a king, and his people were losing a war. A lady offered him the whole of it for a price, and he read the paper twice and he thought that the price was him. They won. He's been paying it off ever "
+                           "since, for everyone, and he can feel each one of the strings.",
     # ------------------------------------------------------------------ the leviathans
     "The Seven Leviathans": "There are seven things in the sea that are too big for a boat's crew and too old to stay dead. Kill one and it's back within the week, and "
                             "nobody's worked out how. The people who live down there have stopped asking. They pay by the week.",

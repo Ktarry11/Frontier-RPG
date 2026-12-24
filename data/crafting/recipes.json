@@ -598,6 +598,30 @@
             "material_id": "plank_black_coral"
           },
           "source": "trainer"
+        },
+        "plank_first_ash": {
+          "name": "First Ash Plank",
+          "inputs": {
+            "wood_first_ash": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "material",
+            "material_id": "plank_first_ash"
+          },
+          "source": "trainer"
+        },
+        "plank_everdrift": {
+          "name": "Everdrift Board",
+          "inputs": {
+            "wood_everdrift": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "material",
+            "material_id": "plank_everdrift"
+          },
+          "source": "trainer"
         }
       },
       "_staging_note": "staged_post_60 marks a recipe whose input material is authored, has art, and is deliberately NOT gatherable yet. Kyle, 2026-10-31: 'the last 20-25 items in leather, cloth, ore, wood are all POST-60 game... try to keep it 15 or less gatherables up until lvl 60.' Woodcutting's ladder is 40 woods; the first 15 are live (skill 0-170) and the remaining 25 go live when 60+ zones exist to hold them. validate_content skips these rather than reporting them as broken, because 'not built yet' and 'broken' look identical to a checker that only asks whether the input can be obtained today."
@@ -6017,6 +6041,133 @@
           ],
           "source": "drop",
           "raid": "fallen_bluff"
+        },
+        "cvc_brew_minute_ago": {
+          "name": "Potion of a Minute Ago",
+          "inputs": {
+            "herb_first_fern": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "cvc_potion_minute_ago"
+          },
+          "skill_range": [
+            305,
+            310,
+            315,
+            320
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_brew_rested": {
+          "name": "Potion of Having Slept",
+          "inputs": {
+            "herb_stopped_clock": 1,
+            "herb_lantern_violet": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "cvc_potion_rested"
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_brew_early_start": {
+          "name": "Elixir of the Early Start",
+          "inputs": {
+            "herb_lantern_violet": 2,
+            "herb_first_fern": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 312,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "cvc_elixir_haste"
+          },
+          "skill_range": [
+            312,
+            317,
+            322,
+            327
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_brew_oxblood": {
+          "name": "Oxblood Elixir",
+          "inputs": {
+            "herb_blackleaf_rose": 2,
+            "herb_rustflower": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "cvc_elixir_oxblood"
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_brew_flask_sand": {
+          "name": "Flask of Upward Sand",
+          "inputs": {
+            "herb_stopped_clock": 4,
+            "herb_blackleaf_rose": 2,
+            "upward_sand": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "cvc_flask_upward_sand"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_brew_flask_year": {
+          "name": "Flask of the Borrowed Year",
+          "inputs": {
+            "herb_rustflower": 4,
+            "herb_blackleaf_rose": 2,
+            "upward_sand": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "cvc_flask_borrowed_year"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
         }
       }
     },
@@ -23725,6 +23876,249 @@
           ],
           "source": "vendor",
           "faction": "the_long_hunt"
+        },
+        "cvc_bolt_evening_silk": {
+          "name": "Bolt of Evening Silk",
+          "skill_required": 305,
+          "skill_range": [
+            305,
+            320,
+            330,
+            340
+          ],
+          "source": "trainer",
+          "inputs": {
+            "cloth_evening_silk": 3
+          },
+          "output": {
+            "kind": "material",
+            "material_id": "bolt_evening_silk"
+          }
+        },
+        "cvc_evening_slippers": {
+          "name": "Evening Slippers",
+          "inputs": {
+            "bolt_evening_silk": 8,
+            "gem_eclipse_moonstone": 1
+          },
+          "skill_required": 308,
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "Very quiet, and very comfortable, and they're made for staying out late in.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Evening Slippers",
+              "slot": "feet",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 10,
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "healing_power": 46
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 14852,
+              "flavor_text": "Very quiet, and very comfortable, and they're made for staying out late in.",
+              "identity": "healer",
+              "icon_id": "gear_inv_boots_plate_04"
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_evening_hood": {
+          "name": "Hood of the Right Stars",
+          "inputs": {
+            "bolt_evening_silk": 12,
+            "gem_wave_amber": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "arcane_crit",
+            "flavor": "Lie on your back with it over your face and you can find north.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Hood of the Right Stars",
+              "slot": "head",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 12
+              },
+              "secondary_stats": {
+                "arcane_spell_power": 54,
+                "crit_chance_spell": 18
+              },
+              "armor_value": 125,
+              "required_level": 60,
+              "sell_price": 18865,
+              "flavor_text": "Lie on your back with it over your face and you can find north.",
+              "identity": "arcane_crit",
+              "icon_id": "gear_inv_helmet_53"
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_velvet_robe": {
+          "name": "Oxblood Velvet Robe",
+          "inputs": {
+            "bolt_oxblood_velvet": 8,
+            "gem_court_garnet": 1,
+            "upward_sand": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "shadow",
+            "flavor": "She'd say that it was nearly right.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Oxblood Velvet Robe",
+              "slot": "chest",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 30
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 80
+              },
+              "armor_value": 156,
+              "required_level": 60,
+              "sell_price": 24327,
+              "flavor_text": "She'd say that it was nearly right.",
+              "identity": "shadow",
+              "icon_id": "gear_inv_shirt_red_01"
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_velvet_gloves": {
+          "name": "Oxblood Velvet Gloves",
+          "inputs": {
+            "bolt_oxblood_velvet": 8,
+            "gem_court_garnet": 1,
+            "upward_sand": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "haste_caster",
+            "flavor": "For handling things that you'd rather nobody asked about.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Oxblood Velvet Gloves",
+              "slot": "hands",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 16
+              },
+              "secondary_stats": {
+                "spell_power": 50,
+                "haste": 13
+              },
+              "armor_value": 108,
+              "required_level": 60,
+              "sell_price": 15813,
+              "flavor_text": "For handling things that you'd rather nobody asked about.",
+              "identity": "haste_caster",
+              "icon_id": "gear_inv_gauntlets_19"
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_velvet_bolt": {
+          "name": "Bolt of Oxblood Velvet",
+          "inputs": {
+            "bolt_evening_silk": 2,
+            "herb_blackleaf_rose": 2
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "material",
+            "material_id": "bolt_oxblood_velvet"
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "trainer",
+          "sea": true
         }
       }
     },
@@ -42759,6 +43153,226 @@
             278
           ],
           "source": "trainer"
+        },
+        "cvc_first_ash_staff": {
+          "name": "First Ash Staff",
+          "inputs": {
+            "plank_first_ash": 10,
+            "bar_upsand": 2
+          },
+          "skill_required": 308,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "healer",
+            "flavor": "Stick it in the ground overnight and you'll need a saw to get it back.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "First Ash Staff",
+              "slot": "main_hand",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 28,
+                "intellect": 22
+              },
+              "secondary_stats": {
+                "healing_power": 127
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 28561,
+              "flavor_text": "Stick it in the ground overnight and you'll need a saw to get it back.",
+              "identity": "healer",
+              "icon_id": "gear_inv_staff_04",
+              "weapon_damage_min": 79,
+              "weapon_damage_max": 107,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_first_ash_bow": {
+          "name": "First Ash Longbow",
+          "inputs": {
+            "plank_first_ash": 10,
+            "bar_upsand": 2
+          },
+          "skill_required": 308,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "hunter_crit",
+            "flavor": "The string's nothing special. The bow's never been bent before by anybody.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "bow",
+            "item": {
+              "name": "First Ash Longbow",
+              "slot": "ranged",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 11
+              },
+              "secondary_stats": {
+                "attack_power": 29,
+                "crit_chance_physical": 11
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "The string's nothing special. The bow's never been bent before by anybody.",
+              "identity": "hunter_crit",
+              "icon_id": "gear_inv_weapon_bow_01",
+              "weapon_damage_min": 122,
+              "weapon_damage_max": 166,
+              "attack_speed": 2.7,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_everdrift_crossbow": {
+          "name": "Everdrift Crossbow",
+          "inputs": {
+            "plank_everdrift": 12,
+            "gem_wave_amber": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "hunter",
+            "flavor": "It doesn't kick, because it stopped moving a long time ago.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "crossbow",
+            "item": {
+              "name": "Everdrift Crossbow",
+              "slot": "ranged",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "crossbow",
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 12,
+                "intellect": 11
+              },
+              "secondary_stats": {
+                "attack_power": 37
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 18865,
+              "flavor_text": "It doesn't kick, because it stopped moving a long time ago.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_weapon_crossbow_01",
+              "weapon_damage_min": 129,
+              "weapon_damage_max": 175,
+              "attack_speed": 2.6,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_everdrift_staff": {
+          "name": "Everdrift Quarterstaff",
+          "inputs": {
+            "plank_everdrift": 12,
+            "gem_wave_amber": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "agi_physical",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "agility",
+            "flavor": "Worn smooth all the way along by hands that weren't there.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Everdrift Quarterstaff",
+              "slot": "main_hand",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 44,
+                "stamina": 25
+              },
+              "secondary_stats": {
+                "attack_power": 113
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 29477,
+              "flavor_text": "Worn smooth all the way along by hands that weren't there.",
+              "identity": "agility",
+              "icon_id": "gear_inv_staff_31",
+              "weapon_damage_min": 83,
+              "weapon_damage_max": 113,
+              "attack_speed": 3.3,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
         }
       }
     },
@@ -53635,6 +54249,133 @@
             309
           ],
           "source": "trainer"
+        },
+        "cvc_escapement_goggles": {
+          "name": "Escapement Goggles",
+          "inputs": {
+            "bar_treaty_iron": 6,
+            "part_brass_escapement": 3
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "agi_physical",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "sylvanite",
+            "identity": "rogue_crit",
+            "flavor": "One lens is a moment ahead of the other. You get used to it, or you're sick.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "leather",
+            "item": {
+              "name": "Escapement Goggles",
+              "slot": "head",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": "leather",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 16
+              },
+              "secondary_stats": {
+                "attack_power": 41,
+                "crit_chance_physical": 16
+              },
+              "armor_value": 250,
+              "required_level": 60,
+              "sell_price": 18865,
+              "flavor_text": "One lens is a moment ahead of the other. You get used to it, or you're sick.",
+              "identity": "rogue_crit",
+              "icon_id": "gear_inv_helmet_25"
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_minute_repeater": {
+          "name": "The Minute Repeater",
+          "inputs": {
+            "bar_oxblood": 8,
+            "part_brass_escapement": 4,
+            "gem_wave_amber": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "sylvanite",
+            "identity": "hunter_precise",
+            "flavor": "It goes off, and then a minute later it goes off.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "gun",
+            "item": {
+              "name": "The Minute Repeater",
+              "slot": "ranged",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 12
+              },
+              "secondary_stats": {
+                "attack_power": 33,
+                "hit_rating": 12
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 19462,
+              "flavor_text": "It goes off, and then a minute later it goes off.",
+              "identity": "hunter_precise",
+              "icon_id": "gear_inv_weapon_rifle_05",
+              "weapon_damage_min": 137,
+              "weapon_damage_max": 185,
+              "attack_speed": 2.7,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_escapement": {
+          "name": "Brass Escapement",
+          "inputs": {
+            "bar_upsand": 3,
+            "ore_seaglass": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "material",
+            "material_id": "part_brass_escapement"
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
         }
       }
     },
@@ -58375,6 +59116,91 @@
           ],
           "source": "drop",
           "raid": "fallen_bluff"
+        },
+        "cvc_cook_cordial": {
+          "name": "Lantern Violet Cordial",
+          "inputs": {
+            "herb_lantern_violet": 2,
+            "cook_water": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "cvc_drink_violet_cordial",
+            "count": 2
+          },
+          "skill_range": [
+            305,
+            310,
+            315,
+            320
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_cook_fern_stew": {
+          "name": "First Fern Stew",
+          "inputs": {
+            "fish_unfinished_carp": 2,
+            "herb_first_fern": 1,
+            "salt": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "cvc_meal_fern_stew",
+            "count": 2
+          },
+          "skill_range": [
+            305,
+            310,
+            315,
+            320
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_cook_loaf": {
+          "name": "Yesterday's Loaf",
+          "inputs": {
+            "fish_stair_loach": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "cvc_meal_yesterdays_loaf",
+            "count": 2
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "cvc_cook_smelt": {
+          "name": "Smelt at Sunset",
+          "inputs": {
+            "fish_sunset_smelt": 2,
+            "salt": 1
+          },
+          "skill_required": 318,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "cvc_meal_sunset_smelt",
+            "count": 2
+          },
+          "skill_range": [
+            318,
+            323,
+            328,
+            333
+          ],
+          "source": "trainer",
+          "sea": true
         }
       }
     }

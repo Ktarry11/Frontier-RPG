@@ -6712,7 +6712,14 @@
           "lhd_the_watch_is_kept": 150,
           "lhd_keep_the_lamps_lit": 150,
           "lhd_an_untidy_house": 150,
-          "lhd_off_the_washing": 150
+          "lhd_off_the_washing": 150,
+          "cvw_put_it_to_bed": 250,
+          "cvw_in_by_supper": 250,
+          "cvw_last_orders": 250,
+          "cvw_the_other_gentleman": 250,
+          "cvw_he_noticed_first": 250,
+          "cvw_nobody_chose_him": 250,
+          "cvw_let_him_stop": 250
         },
         "zones": [],
         "also": [
@@ -6819,13 +6826,33 @@
           "cv_four_thousand_and_nine",
           "cv_his_coat",
           "cv_she_didnt_look_round",
-          "cv_worth_turning_round_for"
+          "cv_worth_turning_round_for",
+          "cv_left_on_the_wheel",
+          "cv_the_first_attempt",
+          "cv_the_new_lad",
+          "cv_one_minute_past",
+          "cv_a_doctor_in_the_house",
+          "cv_who_brought_it",
+          "cv_dead_languages",
+          "cv_second_place",
+          "cv_two_flights_down",
+          "cv_what_it_sat_on",
+          "cv_five_doors_slammed"
         ]
       },
       "dungeon_rep": {
-        "_comment": "The Caverns' five, when they're built (docs/caverns_of_time_brief.md).",
+        "_comment": "The Caverns' five (tools/build_caverns_deeps.py).",
         "per_boss": 75,
-        "dungeons": []
+        "dungeons": [
+          "The Makers' Yard",
+          "The Hour That Stuck",
+          "The Hour That Stuck: Half Past",
+          "The Hour That Stuck: One Minute To",
+          "The Festival House",
+          "The Ninth Generation",
+          "The Old Drag",
+          "The Old Drag: The First Camp"
+        ]
       },
       "kill_rep": {
         "_comment": [
