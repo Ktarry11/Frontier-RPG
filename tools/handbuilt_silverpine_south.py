@@ -325,7 +325,7 @@ def dress(L):
     L.cave(138, 90, "ent_runed_waygate", 7, 6)                    # the waygate over the portal
     p(RU + "ruin_stone_ring.png", 128, 92, 4, solid=False)
     # ---- Pyrewood Village: burnt, Gilnean-style cottages and a ruined hall
-    b("forsaken_house_medium", 78, 90, 9, nudge=2)
+    b("forsaken_house_medium", 88, 86, 8, nudge=2)
     b("forsaken_house_small", 96, 90, 8, nudge=2)
     b("forsaken_house_medium", 100, 106, 9, nudge=2)
     p(HF + "burned_house_ruin.png", 74, 104, 7)

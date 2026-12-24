@@ -36,9 +36,9 @@ SHEET = K.sheet(
     road_centre=(_M + "mg_pebbles.png", 1.2, 0.8, (1.06, 1.0, 0.92)), road_edge=(_M + "mg_garden_loam.png", 1.3, 0.8, (1.08, 1.0, 0.9)),
     lake_shallow=(_M + "mg_shallows_stone.png", 1.0, 1.0, (0.96, 1.05, 1.0)), lake_deep=(_M + "mg_lake_mid.png", 0.86, 0.9, (0.9, 1.06, 1.0)),
     stream_bed=_M + "mg_river_stones.png", beach=(_M + "mg_pebbles.png", 1.2, 0.8, (1.0, 1.0, 1.0)), wet_sand=(_M + "mg_pebbles.png", 1.0, 0.8, (1.0, 1.0, 1.0)),
-    rocky_ground=("feralas/ground/fe_granite.png", 1.3, 0.5, (1.0, 1.0, 1.02)),
-    cliff_a=("feralas/ground/fe_granite_cliff.png", 1.7, 0.45, (1.0, 1.0, 1.03)), cliff_b=("feralas/ground/fe_granite_cliff.png", 1.55, 0.45, (1.0, 1.0, 1.03)),
-    satyr_earth=("gallery_zero/ground/gz_cut_stone.png", 1.3, 0.4, (1.0, 1.0, 1.0)))
+    rocky_ground=("caverns/ground/cv_g1_33.png", 1.08, 1.0, (0.99, 1.00, 1.01)),
+    cliff_a=("caverns/ground/cv_g1_32.png", 1.07, 1.0, (1.02, 1.02, 0.95)), cliff_b=("caverns/ground/cv_g1_32.png", 0.98, 1.0, (1.02, 1.02, 0.95)),
+    satyr_earth=("caverns/ground/cv_g1_33.png", 0.85, 1.0, (0.97, 0.99, 1.04)))
 ROADS = {
     "in": ([(2, 150), (20, 148), (36, 138), (48, 122)], 2.4),
     "river": ([(48, 122), (62, 110), (80, 104), (96, 108)], 2.4),
@@ -93,7 +93,7 @@ SUBZONES = [
 ]
 NO_TREES = [(10, 150, 9, 7), (176, 32, 12, 12), (160, 140, 40, 40), (180, 90, 24, 44), (130, 60, 36, 50), (134, 150, 34, 34), (112, 100, 16, 30)]
 CHEST_SPOTS = [(16, 100), (60, 66), (30, 168), (88, 156), (114, 32), (140, 90), (190, 120), (186, 160), (148, 54), (120, 168)]
-TREES = {"big": [(K.FE + "fe_tree_fern.png", 11), (K.FE + "fe_bigleaf_maple.png", 12), (K.ASH + "ash_giant_ash_tree.png", 13)],
+TREES = {"big": [(K.CV + "cv_giant_fern.png", 9), (K.FE + "fe_bigleaf_maple.png", 12), (K.ASH + "ash_giant_ash_tree.png", 13)],
          "mid": [(K.FE + "fe_tree_fern.png", 8), (K.MG + "mg_sapling.png", 6), (K.FE + "fe_flower_shrub.png", 4)],
          "small": [(K.FE + "fe_bigleaf_bush.png", 4), (K.FE + "fe_swordferns.png", 3)], "woods": [(K.FE + "fe_bigleaf_maple.png", 12)]}
 CLUTTER = [(0.010, 26, "fe_swordferns", 3, K.FE), (0.018, 18, "fe_highland_flowers", 3, K.FE), (0.026, 20, "sk_boulder", 3, K.SK), (0.031, 12, "fe_moss_boulder", 4, K.FE)]
@@ -101,19 +101,19 @@ CLUTTER = [(0.010, 26, "fe_swordferns", 3, K.FE), (0.018, 18, "fe_highland_flowe
 
 def dress(L):
     # ---- the End of the River: a level, a stack of stone, and a stool somebody means to come back to
-    K.put(L, [("sk_dais", 100, 90, 4), ("na_beam_stack", 104, 106, 4), ("sk_obelisk", 88, 108, 6), ("sk_mosaic_fragment", 110, 112, 3)])
+    K.put(L, [("sk_dais", 100, 90, 4), ("cv_river_coil", 104, 106, 5), ("cv_plumb_frame", 88, 108, 7), ("cv_clay_shelf", 110, 112, 5)])
     # ---- the Blocks: columns lying about in the order they'll be wanted
-    K.put(L, [("sk_giant_stair", 116, 52, 8), ("sk_giant_gear", 136, 74, 6), ("sk_dormant_golem", 112, 86, 6), ("sk_rock_pillar", 150, 50, 7), ("sk_rock_pillar", 158, 52, 7),
-              ("sk_rock_pillar", 166, 52, 7), ("sk_giant_head", 92, 54, 8), ("sk_crystal_gold", 128, 92, 4)])
+    K.put(L, [("cv_spare_peak", 116, 52, 9), ("cv_great_hammer", 136, 74, 5), ("cv_spare_boulders", 112, 86, 5), ("sk_rock_pillar", 150, 50, 7), ("sk_rock_pillar", 158, 52, 7),
+              ("sk_rock_pillar", 166, 52, 7), ("cv_half_bear", 92, 54, 9), ("sk_crystal_gold", 128, 92, 4)])
     # ---- the Yard's gate, and what's leaning on the wall beside it
-    K.put(L, [("sk_giant_sword", 168, 30, 9), ("sk_giant_head", 184, 50, 9), ("sk_ancient_arch", 176, 24, 12), ("sk_engine_pylon", 164, 40, 6), ("ab_crane", 156, 38, 8)])
+    K.put(L, [("cv_great_chisel", 168, 30, 10), ("sk_giant_head", 184, 50, 9), ("sk_ancient_arch", 176, 24, 12), ("sk_engine_pylon", 164, 40, 6), ("ab_crane", 156, 38, 8)])
     # ---- the Plumb Line, and one tree they'd tried out to see how it looked
-    K.put(L, [("sk_sky_chain", 160, 136, 11), ("sk_dais", 160, 139, 5), ("ash_giant_ash_tree", 184, 148, 12), ("sk_rune_plate", 172, 160, 3), ("sk_rune_plate", 150, 150, 3)])
+    K.put(L, [("sk_sky_chain", 160, 136, 11), ("sk_dais", 160, 139, 5), ("ash_giant_ash_tree", 184, 148, 12), ("cv_clay_animals", 172, 160, 4), ("sk_rune_plate", 150, 150, 3)])
 
 
 dress_module(globals(), SPEC, rock_h=3.0, sunk=[(BED, 1.6)],
-             ground=[("cut", ("gallery_zero/ground/gz_cut_stone.png", 1.36, 0.2, (1.05, 1.01, 0.95)), CUT, 3.0, 3.0, True),
-                     ("clay", _CLAY, CLAY, 5.0, 4.0, True), ("bed", (_M + "mg_river_stones.png", 1.2, 0.6), BED, 7.0, 0.8, True),
+             ground=[("cut", ("caverns/ground/cv_g1_31.png", 0.89, 1.0, (1.00, 1.00, 1.00)), CUT, 3.0, 3.0, True),
+                     ("clay", _CLAY, CLAY, 5.0, 4.0, True), ("bed", ("caverns/ground/cv_g1_36.png", 0.78, 1.0, (0.99, 1.02, 0.99)), BED, 7.0, 0.8, True),
                      ("line", ("shimmering_flats/materials/tan_sand_gold.png", 0.86, 1.15), LINES, 9.0, 0.1, True)],
              glows=[(LINES, (255, 214, 120), 1.2, 0.22)])
 K.install(globals(), SPEC, "Half the hills are done. The river stops at a cut edge, and past it there's nothing but clay with gold lines drawn on it.", 9311,

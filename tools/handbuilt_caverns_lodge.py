@@ -38,11 +38,11 @@ ARRIVALS = [a for _d, a in DOORS.values()]
 START = (75, 121)
 _G = "gallery_zero/ground/"
 SHEET = K.sheet(
-    forest_floor=(_G + "gz_dust_stone.png", 1.0, 0.8, (1.16, 1.0, 0.82)), forest_grass=("shimmering_flats/materials/tan_sand_gold.png", 0.78, 0.7, (1.0, 0.96, 0.9)),
+    forest_floor=("caverns/ground/cv_g1_04.png", 0.57, 1.0, (1.08, 0.99, 0.92)), forest_grass=("shimmering_flats/materials/tan_sand_gold.png", 0.78, 0.7, (1.0, 0.96, 0.9)),
     fern_floor=(_G + "gz_dust_stone.png", 1.06, 0.8, (1.16, 1.0, 0.82)), root_earth=("shimmering_flats/materials/tan_wadi_gravel.png", 0.72, 0.6, (1.04, 0.98, 0.92)),
     needle_mulch=(_G + "gz_dust_stone.png", 0.92, 0.8, (1.16, 1.0, 0.82)), bluebell=("shimmering_flats/materials/tan_sand_gold.png", 0.8, 0.7, (1.0, 0.96, 0.9)),
-    road_centre=("shimmering_flats/materials/tan_sand_pebble.png", 0.86, 0.55, (1.04, 0.98, 0.92)), road_edge=(_G + "gz_dust_stone.png", 1.05, 0.8, (1.16, 1.0, 0.82)),
-    elven_paving="shimmering_flats/materials/tan_flagstone_buried.png", mossy_cobble="shimmering_flats/materials/tan_flagstone_buried.png",
+    road_centre=("caverns/ground/cv_g1_03.png", 0.84, 1.0, (0.97, 0.99, 1.07)), road_edge=(_G + "gz_dust_stone.png", 1.05, 0.8, (1.16, 1.0, 0.82)),
+    elven_paving=("caverns/ground/cv_g1_06.png", 1.36, 1.0, (1.01, 1.02, 0.95)), mossy_cobble=("caverns/ground/cv_g1_06.png", 1.36, 1.0, (1.01, 1.02, 0.95)),
     plaza_stone="shimmering_flats/materials/tan_paving_carved.png", rocky_ground=("shimmering_flats/materials/tan_wadi_gravel.png", 0.7, 0.6, (1.04, 0.98, 0.92)),
     satyr_earth=("shimmering_flats/materials/tan_sand_pebble.png", 0.82, 0.6, (1.04, 0.98, 0.92)),
     cliff_a=("deadwind/ground/dw_rock_wall.png", 1.25, 1.0, (1.12, 1.0, 0.86)), cliff_b=("deadwind/ground/dw_rock_wall.png", 1.1, 1.0, (1.12, 1.0, 0.86)),
@@ -102,7 +102,7 @@ NPC_POSITIONS = {
     # ---- the doors
     "cvl_door_first": (28, 22), "cvl_door_second": (122, 22), "cvl_door_third": (78, 17), "cvl_reader": (66, 116),
 }
-CAVES = {(16, 18): ("ent_druid_grove_cave", 12, 10), (134, 18): ("ent_moonlit_arch", 11, 10), (75, 5): ("ent_gate_kodo_tusks", 11, 8)}
+CAVES = {(16, 18): ("ent_cv_crack_gold", 9, 11), (134, 18): ("ent_cv_crack_violet", 9, 11), (75, 5): ("ent_cv_crack_red", 9, 10)}
 SUBZONES = [
     ("The Stair", 52, 104, 46, 26, None), ("The Long Hall", 58, 30, 34, 74, None), ("The First Fire", 8, 40, 48, 32, None),
     ("The Silver Camp", 8, 74, 48, 34, None), ("The Late Camp", 94, 40, 48, 32, None), ("The Quiet Troll's", 94, 74, 48, 34, None),
@@ -132,10 +132,10 @@ def dress(L):
     # ---- the hall: posts down each side, tables between them, and what's been brought back on the walls
     posts = [(x, y) for y in range(38, 100, 9) for x in (61, 89)]
     K.put(L, [("ash_orc_trophy_pole" if i % 3 == 0 else "stv_trophy_pole", x, y, 6) for i, (x, y) in enumerate(posts)], nudge=2)
-    K.put(L, [("na_spiral_firepit", 75, y, 4) for y in (44, 60, 76, 90)], nudge=1, road_ok=True)
-    K.put(L, [("dm_banquet_w", 67, 68, 4), ("dm_banquet_w", 84, 56, 4), ("ab_banquet_table", 66, 84, 4), ("dm_banquet_w", 84, 84, 4),
-              ("mu_kodo_ribcage", 58, 74, 6), ("mu_kodo_ribcage", 93, 50, 6), ("kodo_skull", 57, 44, 5, "br"), ("fe_elk_skull", 94, 78, 4),
-              ("ash_signal_horn", 84, 37, 5), ("stv_hide_rack", 66, 38, 5)], nudge=4)
+    K.put(L, [("cv_firepit", 75, y, 5) for y in (44, 60, 76, 90)], nudge=1, road_ok=True)
+    K.put(L, [("cv_feast_table", 67, 68, 5), ("cv_feast_table", 84, 56, 5), ("ab_banquet_table", 66, 84, 4), ("cv_feast_table", 84, 84, 5),
+              ("mu_kodo_ribcage", 58, 74, 6), ("mu_kodo_ribcage", 93, 50, 6), ("cv_beast_skull", 57, 44, 6), ("fe_elk_skull", 94, 78, 4),
+              ("cv_antler_chair", 82, 34, 5), ("cv_weapon_rack", 92, 64, 5), ("cv_sand_fountain", 66, 53, 5), ("cv_sand_fountain", 84, 72, 5), ("cv_hide_map", 66, 38, 5)], nudge=4)
     # ---- the First Fire: skins and bone
     K.put(L, [("br_tauren_tipi", 22, 50, 8), ("br_tauren_tipi", 34, 45, 8), ("mu_split_tent", 44, 50, 6), ("stv_cookfire_orc", 32, 57, 4),
               ("stv_hide_rack", 18, 60, 5), ("mu_qb_hide_rack", 44, 64, 5), ("stv_bone_arch", 50, 58, 7), ("mu_bone_heap_tree", 14, 54, 6),
@@ -150,12 +150,12 @@ def dress(L):
     K.put(L, [("stv_troll_hut", 124, 84, 9), ("stv_troll_war_drum", 114, 94, 5), ("stv_troll_fetish_rack", 130, 94, 5), ("stv_troll_cookfire", 118, 98, 4),
               ("stv_troll_charms", 108, 88, 4), ("stv_troll_skull_pile", 134, 86, 4), ("stv_troll_totem", 104, 82, 6)])
     # ---- the foot of the Stair: the inn, the trade and the board
-    K.put(L, [("fe_cabin", 90, 100, 10), ("bank_tauren", 56, 101, 9, "b"), ("mg_market_stall", 40, 108, 6, "b"), ("gg_forge", 111, 108, 7, "b"),
-              ("mg_stable_pen", 88, 120, 7, "b"), ("sk_giant_stair", 81, 127, 8), ("cb_board_field", 66, 108, 4, "b"), ("wt_cook_shelter", 98, 102, 6), ("na_beam_stack", 42, 114, 4),
-              ("stv_crate_stack", 62, 117, 4), ("dm_stopped_clock", 68, 121, 5)])
+    K.put(L, [("cv_long_lodge", 90, 100, 12), ("bank_tauren", 56, 101, 9, "b"), ("mg_market_stall", 40, 108, 6, "b"), ("gg_forge", 111, 108, 7, "b"),
+              ("cv_stable", 88, 120, 9), ("sk_giant_stair", 81, 127, 8), ("cb_board_field", 66, 108, 4, "b"), ("cv_bunkhouse", 102, 100, 9), ("cv_saddle_pile", 96, 118, 4),
+              ("stv_crate_stack", 62, 117, 4), ("cv_hourglass", 68, 121, 5)])
     # ---- the doors
     K.put(L, [("mg_glow_mushroom_ring", 34, 28, 4), ("fe_tree_fern", 14, 26, 7), ("fe_tree_fern", 28, 12, 6), ("fe_bigleaf_bush", 38, 20, 4)])
-    K.put(L, [("br_dead_tree_vulture", 69, 12, 6), ("br_termite_mound", 84, 10, 4), ("barrens_cactus", 66, 22, 4, "br")])
+    K.put(L, [("br_termite_mound", 84, 10, 4), ("barrens_cactus", 66, 22, 4, "br")])
     K.put(L, [("dm_lamp_w", 124, 28, 5), ("mg_violet_tree", 134, 25, 8), ("mg_violet_tree", 122, 12, 7), ("dm_planter_w", 114, 30, 4)])
     K.flat(L, [("stv_troll_baskets", 124, 98, 3), ("mg_star_flowers", 130, 27, 3), ("mg_star_flowers", 118, 18, 3), ("sk_clover_patch", 22, 27, 3),
                ("fe_swordferns", 40, 29, 3), ("br_golden_grass_tuft", 83, 21, 3), ("br_golden_grass_tuft", 69, 16, 3)])
@@ -163,15 +163,15 @@ def dress(L):
 
 dress_module(globals(), SPEC, rock_h=3.4,
              sunk=[(HEARTHS, 0.8), (HALL, -0.5)],
-             ground=[("boards", ("dire_maul/ground/dm_ogre_planks.png", 0.86, 0.9, (1.06, 0.94, 0.84)), HALL, 6.0, 0.5, True),
-                     ("furs", ("dire_maul/ground/dm_ogre_hides.png", 0.95, 0.9, (1.12, 0.98, 0.86)), FURS, 3.0, 2.0),
+             ground=[("boards", ("caverns/ground/cv_g1_01.png", 0.92, 1.0, (1.07, 0.98, 0.90)), HALL, 6.0, 0.5, True),
+                     ("furs", ("caverns/ground/cv_g1_05.png", 0.94, 1.0, (1.09, 0.98, 0.88)), FURS, 3.0, 2.0),
                      ("lawn", ("moonglade/ground/mg_silver_meadow.png", 1.0), LAWN, 3.0, 2.0),
                      ("iron", ("underforge/ground/uf_engine_plates.png", 1.0), IRON, 3.0, 0.4),
                      ("mud", ("stranglethorn/materials/stv_jungle_b.png", 0.95), MUD, 3.0, 2.0),
-                     ("moss", ("moonglade/ground/mg_clover.png", 1.2, 1.15), MOSS, 3.4, 3.4, True),
+                     ("moss", ("caverns/ground/cv_g1_25.png", 1.05, 1.0, (0.84, 1.05, 1.40)), MOSS, 3.4, 3.4, True),
                      ("red", ("durotar/06_sun_bleached_red_clay.png", 1.1), RED, 3.4, 3.0, True),
                      ("dusk", ("moonglade/ground/mg_silver_meadow.png", 0.9, 1.0, (0.92, 0.92, 1.16)), DUSK, 3.4, 3.2, True)],
-             floor=[("sand", ("shimmering_flats/materials/tan_dune_ripple.png", 1.12, 1.1, (1.08, 1.0, 0.86)), SAND + HEARTHS)],
+             floor=[("sand", ("caverns/ground/cv_g1_07.png", 1.07, 1.0, (1.05, 1.03, 0.78)), SAND + HEARTHS)],
              glows=[(SAND, (255, 176, 64), 2.6, 0.26), (HEARTHS, (255, 210, 120), 5.0, 0.42), (MOSS, (190, 255, 150), 3.0, 0.10), (RED, (255, 226, 190), 4.0, 0.16),
                     (DUSK, (160, 170, 255), 3.0, 0.14)])
 

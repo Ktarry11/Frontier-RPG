@@ -30,13 +30,13 @@ DOORS = {(6, 148): ("The Long Lodge", (12, 148)), (196, 18): ("The Unfinished Hi
 START = (12, 148)
 _M = "moonglade/ground/"
 SHEET = K.sheet(
-    forest_floor=(_M + "mg_clover.png", 1.22, 1.12, (1.04, 1.04, 0.86)), forest_grass=(_M + "mg_grass.png", 1.24, 1.1, (1.06, 1.04, 0.84)),
-    fern_floor=(_M + "mg_moss.png", 1.35, 1.1, (1.06, 1.04, 0.84)), root_earth=(_M + "mg_moss.png", 1.3, 1.1, (1.06, 1.04, 0.84)),
-    needle_mulch=(_M + "mg_grass.png", 1.3, 1.05, (1.06, 1.04, 0.84)), bluebell=(_M + "mg_wildflowers.png", 1.2, 1.15, (1.06, 1.0, 1.0)),
+    forest_floor=("caverns/ground/cv_g1_25.png", 1.08, 0.8, (0.85, 1.05, 1.32)), forest_grass=(_M + "mg_grass.png", 1.24, 1.1, (1.06, 1.04, 0.84)),
+    fern_floor=("caverns/ground/cv_g1_30.png", 1.12, 0.8, (0.92, 1.10, 0.91)), root_earth=(_M + "mg_moss.png", 1.3, 1.1, (1.06, 1.04, 0.84)),
+    needle_mulch=("caverns/ground/cv_g1_26.png", 1.12, 0.8, (0.97, 1.04, 0.94)), bluebell=(_M + "mg_wildflowers.png", 1.2, 1.15, (1.06, 1.0, 1.0)),
     road_centre=(_M + "mg_garden_loam.png", 1.25, 0.9, (1.1, 1.0, 0.86)), road_edge=(_M + "mg_garden_loam.png", 1.1, 0.9, (1.06, 1.0, 0.88)),
-    lake_shallow=(_M + "mg_shallows_stone.png", 1.02, 1.1, (0.96, 1.06, 1.0)), lake_deep=(_M + "mg_lake_mid.png", 0.86, 0.95, (0.9, 1.08, 1.0)),
-    stream_bed="moonglade/ground/mg_river_stones.png", beach=("shimmering_flats/materials/tan_sand_gold.png", 0.94, 0.6, (1.04, 0.98, 0.96)),
-    wet_sand=("shimmering_flats/materials/tan_sand_gold.png", 0.84, 0.55, (1.02, 0.98, 0.98)), rocky_ground="moonglade/ground/mg_river_stones.png",
+    lake_shallow=("caverns/ground/cv_g1_29.png", 0.72, 1.0, (1.02, 0.98, 1.01)), lake_deep=(_M + "mg_lake_mid.png", 0.86, 0.95, (0.9, 1.08, 1.0)),
+    stream_bed="moonglade/ground/mg_river_stones.png", beach=("shimmering_flats/materials/tan_sand_gold.png", 0.94, 0.58, (1.05, 0.98, 0.95)),
+    wet_sand=("shimmering_flats/materials/tan_sand_gold.png", 0.94, 0.58, (1.05, 0.98, 0.95)), rocky_ground="moonglade/ground/mg_river_stones.png",
     cliff_a=("feralas/ground/fe_moss_stones.png", 1.05, 1.1, (0.98, 1.06, 0.9)), cliff_b=("feralas/ground/fe_moss_stones.png", 0.95, 1.1, (0.98, 1.06, 0.9)),
     satyr_earth=(_M + "mg_garden_loam.png", 1.2, 0.9, (1.08, 1.0, 0.88)))
 ROADS = {
@@ -98,23 +98,23 @@ SUBZONES = [
 ]
 NO_TREES = [(12, 148, 9, 7), (30, 94, 13, 10), (190, 20, 9, 8), (170, 96, 12, 9)]
 CHEST_SPOTS = [(20, 40), (60, 60), (84, 70), (142, 74), (182, 104), (120, 146), (48, 146), (176, 60), (100, 20), (64, 168)]
-TREES = {"big": [(K.FE + "fe_tree_fern.png", 13), (K.WT + "wt_ferns.png", 7), (K.STV + "stv_tree_fern.png", 13), (K.FE + "fe_vine_giant.png", 14)],
-         "mid": [(K.FE + "fe_tree_fern.png", 10), (K.WT + "wt_palm.png", 8), (K.STV + "stv_elephant_ear.png", 6)],
+TREES = {"big": [(K.FE + "fe_tree_fern.png", 13), (K.WT + "wt_ferns.png", 7), (K.CV + "cv_giant_fern.png", 11), (K.CV + "cv_four_leaf_tree.png", 13), (K.FE + "fe_vine_giant.png", 14)],
+         "mid": [(K.FE + "fe_tree_fern.png", 10), (K.CV + "cv_giant_toadstools.png", 7), (K.CV + "cv_giant_dandelion.png", 8), (K.WT + "wt_palm.png", 8), (K.STV + "stv_elephant_ear.png", 6)],
          "small": [(K.FE + "fe_bigleaf_bush.png", 5), (K.FE + "fe_swordferns.png", 4), (K.STV + "stv_bromeliad.png", 3)],
          "woods": [(K.STV + "stv_tree_fern.png", 14)]}
-CLUTTER = [(0.018, 40, "fe_swordferns", 4, K.FE), (0.030, 26, "wt_ferns", 4, K.WT), (0.040, 22, "fe_dream_flowers", 3, K.FE), (0.048, 14, "mg_glow_mushroom_ring", 3, K.MG),
+CLUTTER = [(0.018, 40, "fe_swordferns", 4, K.FE), (0.030, 26, "wt_ferns", 4, K.WT), (0.034, 10, "cv_giant_flower", 5, K.CV), (0.037, 8, "cv_seed_pod", 5, K.CV), (0.040, 22, "fe_dream_flowers", 3, K.FE), (0.048, 14, "mg_glow_mushroom_ring", 3, K.MG),
            (0.054, 12, "fe_moss_boulder", 4, K.FE), (0.058, 8, "fe_nurse_log", 4, K.FE)]
 
 
 def dress(L):
     # ---- First Fire's ring: skins, a fire that's never been out, and the first stones anybody stood up
-    K.put(L, [("br_tauren_tipi", 22, 86, 8), ("br_tauren_tipi", 38, 86, 8), ("mu_split_tent", 20, 100, 6), ("stv_cookfire_orc", 30, 92, 4), ("stv_hide_rack", 42, 98, 5),
+    K.put(L, [("cv_leaf_shelter", 22, 86, 8), ("cv_leaf_shelter", 39, 86, 7), ("mu_split_tent", 20, 100, 6), ("stv_cookfire_orc", 30, 92, 4), ("stv_hide_rack", 42, 98, 5),
               ("wt_stone_cairn", 34, 102, 4), ("stv_tusk_arch", 40, 110, 8)])
     # ---- the Warm Shallows
-    K.put(L, [("az_giant_clam", 58, 158, 4), ("az_coral_arch", 96, 163, 7), ("az_coral_cluster", 74, 163, 4), ("stv_sea_fans", 118, 163, 4), ("stv_turtle_shell", 142, 163, 4),
+    K.put(L, [("az_giant_clam", 58, 158, 4), ("az_coral_arch", 96, 163, 7), ("az_coral_cluster", 74, 163, 4), ("stv_sea_fans", 118, 163, 4), 
               ("az_giant_clam", 170, 146, 4), ("stv_driftwood", 86, 152, 3), ("stv_shells", 132, 146, 2)], solid=False, shore_ok=True)
     # ---- the Nursery: nests, out in the open, with nobody minding them
-    K.put(L, [("stv_raptor_nest", 160, 100, 4), ("wt_wyvern_nest", 176, 90, 5), ("fe_hippogryph_nest", 182, 100, 5), ("mu_qb_egg_nest", 168, 106, 4), ("stv_raptor_nest", 154, 92, 4)])
+    K.put(L, [("cv_first_egg", 160, 100, 6), ("wt_wyvern_nest", 176, 90, 5), ("fe_hippogryph_nest", 182, 100, 5), ("cv_warm_stone", 168, 106, 4), ("stv_raptor_nest", 154, 92, 4)])
     # ---- the Hill Road: one block of cut stone, all by itself
     K.put(L, [("sk_crystal_slab", 180, 28, 5), ("sk_dais", 186, 12, 4)])
 
@@ -122,7 +122,7 @@ def dress(L):
 dress_module(globals(), SPEC, rock_h=2.4, sunk=[(PRINTS, 1.4)],
              ground=[("rim", ("shimmering_flats/materials/tan_sand_gold.png", 0.94, 0.58, (1.05, 0.98, 0.95)), RIMS, 3.4, 2.2),
                      ("strand", ("shimmering_flats/materials/tan_sand_gold.png", 0.94, 0.58, (1.05, 0.98, 0.95)), SEA.grow(6.0), 3.4, 3.4),
-                     ("bars", ("shimmering_flats/materials/tan_sand_gold.png", 0.98, 0.5, (1.05, 0.98, 0.95)), BARS.grow(1.0), 9.0, 1.0),
+                     ("bars", ("shimmering_flats/materials/tan_sand_gold.png", 0.94, 0.58, (1.05, 0.98, 0.95)), BARS.grow(1.0), 9.0, 1.0),
                      ("flowers", (_M + "mg_wildflowers.png", 1.25, 1.2, (1.08, 1.0, 1.0)), FLOWERS, 2.6, 5.0)],
              glows=[(PRINTS, (180, 255, 230), 3.0, 0.10), (SEA, (190, 255, 240), 5.0, 0.06)])
 K.install(globals(), SPEC, "The world's about a day old, and it's too bright to look at. Nothing here's ever been afraid of anything.", 9301,

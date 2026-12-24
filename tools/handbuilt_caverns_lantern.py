@@ -32,13 +32,13 @@ START = (10, 96)
 _M, _D = "moonglade/ground/", "dire_maul/ground/"
 NIGHT = (0.90, 0.94, 1.14)
 SHEET = K.sheet(
-    forest_floor=(_D + "dm_lawn.png", 1.0, 0.62, NIGHT), forest_grass=(_M + "mg_silver_meadow.png", 1.05, 0.9, (0.94, 0.96, 1.1)), fern_floor=(_M + "mg_grass.png", 0.98, 0.62, NIGHT),
-    root_earth=(_M + "mg_grass_long.png", 0.98, 0.62, NIGHT), needle_mulch=(_D + "dm_lawn.png", 0.94, 0.6, NIGHT), bluebell=(_M + "mg_petal_carpet.png", 1.05, 0.95, (1.0, 0.96, 1.06)),
-    road_centre=(_D + "dm_path_w.png", 0.98, 0.7, (0.96, 0.97, 1.08)), road_edge=(_D + "dm_soil_w.png", 1.0, 0.7, NIGHT), elven_paving=(_D + "dm_marble_w.png", 0.94, 0.7, (0.96, 0.97, 1.08)),
-    mossy_cobble=(_M + "mg_moon_flags.png", 1.1, 0.7, (0.96, 0.97, 1.08)), plaza_stone=(_D + "dm_marble_w.png", 0.94, 0.7, (0.96, 0.97, 1.08)),
-    lake_shallow=(_D + "dm_pond_w.png", 0.98, 0.75, (0.86, 0.94, 1.2)), lake_deep=(_M + "mg_lake_mid.png", 0.66, 0.85, (0.9, 0.94, 1.14)), moon_water=(_M + "mg_lake_mid.png", 0.7, 0.85, (0.9, 0.94, 1.14)),
-    stream_bed=_M + "mg_shallows_stone.png", beach=(_D + "dm_marble_w.png", 0.9, 0.6, (0.96, 0.97, 1.08)), wet_sand=(_D + "dm_marble_w.png", 0.8, 0.6, (0.96, 0.97, 1.08)),
-    rocky_ground=(_M + "mg_pale_stone.png", 1.0, 0.7, NIGHT), cliff_a=(_D + "dm_hedge.png", 0.98, 0.62, NIGHT), cliff_b=(_D + "dm_hedge.png", 0.9, 0.62, NIGHT),
+    forest_floor=("caverns/ground/cv_g2_01.png", 0.80, 1.0, (1.02, 0.99, 0.99)), forest_grass=(_M + "mg_silver_meadow.png", 1.05, 0.9, (0.94, 0.96, 1.1)), fern_floor=(_M + "mg_grass.png", 0.98, 0.62, NIGHT),
+    root_earth=(_M + "mg_grass_long.png", 0.98, 0.62, NIGHT), needle_mulch=("caverns/ground/cv_g2_01.png", 0.75, 1.0, (1.02, 0.99, 1.00)), bluebell=(_M + "mg_petal_carpet.png", 1.05, 0.95, (1.0, 0.96, 1.06)),
+    road_centre=("caverns/ground/cv_g2_02.png", 0.94, 1.0, (0.99, 0.99, 1.02)), road_edge=(_D + "dm_soil_w.png", 1.0, 0.7, NIGHT), elven_paving=("caverns/ground/cv_g2_03.png", 0.90, 1.0, (1.00, 0.98, 1.01)),
+    mossy_cobble=(_M + "mg_moon_flags.png", 1.1, 0.7, (0.96, 0.97, 1.08)), plaza_stone=("caverns/ground/cv_g2_03.png", 0.90, 1.0, (1.00, 0.98, 1.01)),
+    lake_shallow=("caverns/ground/cv_g2_05.png", 1.61, 1.0, (1.02, 1.03, 0.97)), lake_deep=(_M + "mg_lake_mid.png", 0.66, 0.85, (0.9, 0.94, 1.14)), moon_water=(_M + "mg_lake_mid.png", 0.7, 0.85, (0.9, 0.94, 1.14)),
+    stream_bed=_M + "mg_shallows_stone.png", beach=("caverns/ground/cv_g2_03.png", 0.87, 1.0, (1.00, 0.98, 1.02)), wet_sand=(_D + "dm_marble_w.png", 0.8, 0.6, (0.96, 0.97, 1.08)),
+    rocky_ground=(_M + "mg_pale_stone.png", 1.0, 0.7, NIGHT), cliff_a=("caverns/ground/cv_g2_12.png", 1.17, 1.0, (1.07, 0.97, 0.97)), cliff_b=("caverns/ground/cv_g2_12.png", 1.07, 1.0, (1.07, 0.97, 0.97)),
     satyr_earth=(_D + "dm_soil_w.png", 1.0, 0.7, NIGHT))
 CX, CY = 104, 92
 S = Shapes(W, H, 171)
@@ -106,14 +106,14 @@ CLUTTER = [(0.010, 22, "mg_star_flowers", 3, K.MG), (0.018, 22, "mg_moon_lilies"
 def dress(L):
     # ---- the Festival Green
     K.put(L, [("dm_banquet_w", 108, 84, 4), ("dm_banquet_w", 118, 80, 4), ("dm_banquet_w", 128, 86, 4), ("dm_banquet_w", 104, 98, 4), ("dm_harp", 120, 100, 5), ("dm_fountain_w", 114, 91, 6),
-              ("mg_market_stall", 134, 96, 6), ("mg_market_stall", 130, 104, 6), ("ash_market_stall", 112, 106, 5), ("be_pavilion", 126, 76, 9), ("be_pavilion", 100, 76, 9)], nudge=4)
+              ("mg_market_stall", 134, 96, 6), ("mg_market_stall", 130, 104, 6), ("ash_market_stall", 112, 106, 5), ("cv_pavilion", 126, 76, 10), ("cv_pavilion", 100, 76, 10)], nudge=4)
     # ---- a lamp at both ends of every bridge
     K.put(L, [("ash_moon_lantern", x, y, 4) for (x, y) in LAMPS], nudge=3)
     # ---- the Isle, the Terraces and an old man with a ring of silver
-    K.put(L, [("ash_elune_statue", 74, 94, 7), ("dm_orrery", 100, 12, 7), ("ae_sun_dial", 86, 10, 4), ("mg_elf_house", 76, 32, 9), ("mg_elf_cottage", 110, 14, 8), ("mg_elf_inn", 170, 26, 11),
+    K.put(L, [("ash_elune_statue", 74, 94, 7), ("dm_orrery", 100, 12, 7), ("ae_sun_dial", 86, 10, 4), ("cv_elf_mansion", 76, 32, 12), ("cv_elf_farmhouse", 110, 14, 9), ("cv_elf_mansion", 170, 26, 12),
               ("sk_blossom_tree", 142, 16, 8), ("sk_blossom_tree", 150, 24, 8), ("sk_blossom_tree", 138, 24, 8), ("sk_blossom_tree", 156, 16, 8)])
     # ---- the Night Farms
-    K.put(L, [("mg_longhouse", 78, 160, 9), ("ash_hay_pile", 72, 166, 4), ("ash_hay_pile", 90, 158, 4), ("cs_windmill", 146, 164, 12), ("mg_elf_cottage", 20, 164, 8), ("mg_garden_beds", 22, 120, 5)])
+    K.put(L, [("cv_elf_farmhouse", 78, 160, 10), ("ash_hay_pile", 72, 166, 4), ("ash_hay_pile", 90, 158, 4), ("cs_windmill", 146, 164, 12), ("cv_elf_farmhouse", 20, 164, 9), ("mg_garden_beds", 22, 120, 5)])
     # ---- the Glasshouses, the Rose Walk, the Outer Gate
     K.put(L, [("dm_glasshouse_w", 172, 134, 10), ("dm_glasshouse_w", 184, 146, 10), ("dm_glasshouse_w", 166, 152, 9), ("dm_bench_w", 180, 104, 3), ("dm_column_w", 178, 94, 6), ("dm_column_w", 166, 94, 6),
               ("mg_elven_pillar", 198, 62, 7), ("mg_elven_pillar", 198, 78, 7), ("ash_sentinel_tent", 188, 78, 7), ("ash_sentinel_banner", 190, 60, 5)])
@@ -121,9 +121,9 @@ def dress(L):
 
 
 dress_module(globals(), SPEC, rock_h=1.6,
-             ground=[("coping", (_D + "dm_marble_w.png", 1.0, 0.6, (0.96, 0.97, 1.08)), WATER.grow(1.1), 6.0, 0.2),
-                     ("green", (_D + "dm_lawn.png", 1.16, 0.74, (0.96, 0.98, 1.06)), GREEN, 3.0, 2.0), ("furrow", ("silverpine/materials/sp_farm_field.png", 0.98, 0.7, NIGHT), FURROWS, 5.0, 0.3),
-                     ("petal", (_M + "mg_petal_carpet.png", 1.08, 1.0, (1.0, 0.96, 1.06)), PETALS, 2.6, 6.0)],
+             ground=[("coping", ("caverns/ground/cv_g2_03.png", 0.96, 1.0, (1.00, 0.98, 1.02)), WATER.grow(1.1), 6.0, 0.2),
+                     ("green", ("caverns/ground/cv_g2_01.png", 0.98, 1.0, (0.98, 1.09, 0.88)), GREEN, 3.0, 2.0), ("furrow", ("caverns/ground/cv_g2_04.png", 0.85, 1.0, (0.97, 0.96, 1.09)), FURROWS, 5.0, 0.3),
+                     ("petal", ("caverns/ground/cv_g2_06.png", 0.89, 1.0, (0.95, 0.88, 1.23)), PETALS, 2.6, 6.0)],
              glows=[(MOON, (170, 200, 255), 5.0, 0.16), (GREEN, (255, 200, 120), 9.0, 0.12), (LIT, (255, 208, 130), 7.0, 0.34)])
 K.install(globals(), SPEC, "A garden the size of a country, with a lake in it dug like a crescent moon. There's a festival tonight, and everybody's making plans.", 9321,
           TREES, CLUTTER, spacing=7.4, grove_keep=0.5)

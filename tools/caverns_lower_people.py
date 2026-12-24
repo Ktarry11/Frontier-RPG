@@ -96,7 +96,7 @@ PEOPLE = {
                   "I came for the victory ball, and I haven't been able to find my coat. You can't just leave, you know, not without saying goodbye to the hostess. I've been trying to catch her eye. No, I haven't. I've been trying not to."),
 }
 #: the ones who aren't drawn as people: npc -> (one of our creatures, how much bigger than a person)
-FIGURES = {"cvb_clerk": ("imp_1.png", 0.95)}
+FIGURES = {}
 #: the Last Open Shop: he's a shopkeeper, so he's in vendors.json
 SHOP = {
     "vendor_id": "cvo_shopkeeper", "name": "Old Gorrum", "zone": "grown-over_city", "x": GR.NPC_POSITIONS["cvo_shopkeeper"][0], "y": GR.NPC_POSITIONS["cvo_shopkeeper"][1],

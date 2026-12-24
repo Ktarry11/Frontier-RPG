@@ -33,9 +33,9 @@ START = (10, 96)
 _M, _D = "moonglade/ground/", "dire_maul/ground/"
 NIGHT = (0.90, 0.94, 1.14)
 SHEET = K.sheet(
-    forest_floor=(_D + "dm_lawn.png", 1.0, 0.55, NIGHT), forest_grass=(_M + "mg_silver_meadow.png", 1.05, 0.9, (0.94, 0.96, 1.1)), fern_floor=(_M + "mg_silver_meadow.png", 0.96, 0.9, (0.94, 0.96, 1.1)),
-    root_earth=(_M + "mg_grass_long.png", 0.94, 0.55, NIGHT), needle_mulch=(_D + "dm_lawn.png", 0.94, 0.55, NIGHT), bluebell=(_M + "mg_petal_carpet.png", 1.05, 0.95, (1.0, 0.96, 1.06)),
-    road_centre=(_D + "dm_path_w.png", 0.98, 0.6, (0.96, 0.97, 1.08)), road_edge=(_D + "dm_path_w.png", 0.86, 0.6, (0.96, 0.97, 1.08)), plaza_stone=(_D + "dm_marble_w.png", 0.94, 0.6, (0.96, 0.97, 1.08)),
+    forest_floor=("caverns/ground/cv_g2_01.png", 0.80, 1.0, (1.02, 0.98, 1.02)), forest_grass=(_M + "mg_silver_meadow.png", 1.05, 0.9, (0.94, 0.96, 1.1)), fern_floor=(_M + "mg_silver_meadow.png", 0.96, 0.9, (0.94, 0.96, 1.1)),
+    root_earth=(_M + "mg_grass_long.png", 0.94, 0.55, NIGHT), needle_mulch=("caverns/ground/cv_g2_01.png", 0.75, 1.0, (1.02, 0.98, 1.02)), bluebell=(_M + "mg_petal_carpet.png", 1.05, 0.95, (1.0, 0.96, 1.06)),
+    road_centre=("caverns/ground/cv_g2_07.png", 0.88, 1.0, (1.01, 0.99, 1.00)), road_edge=("caverns/ground/cv_g2_02.png", 0.82, 1.0, (0.99, 0.99, 1.03)), plaza_stone=("caverns/ground/cv_g2_07.png", 1.03, 1.0, (1.00, 0.98, 1.02)),
     rocky_ground=(_M + "mg_pale_stone.png", 1.0, 0.7, NIGHT), cliff_a=(_D + "dm_wall_w.png", 0.8, 0.45, (0.94, 0.95, 1.08)), cliff_b=(_D + "dm_wall_w.png", 0.75, 0.45, (0.94, 0.95, 1.08)),
     lake_shallow=(_D + "dm_pond_w.png", 0.98, 0.75, (0.86, 0.94, 1.2)), lake_deep=(_M + "mg_lake_mid.png", 0.66, 0.85, (0.9, 0.94, 1.14)), satyr_earth=(_D + "dm_soil_w.png", 1.05, 0.6, NIGHT))
 S = Shapes(W, H, 181)
@@ -109,7 +109,7 @@ def dress(L):
     # ---- something on each plaza that has room for it
     K.put(L, [("mg_moonwell", 119, 82, 7), ("ash_elune_statue", 119, 71, 8), ("dm_column_w", 107, 75, 7), ("dm_column_w", 131, 75, 7), ("dm_column_w", 107, 98, 7), ("dm_column_w", 131, 98, 7)], nudge=3, road_ok=True)
     # ---- the Villas
-    K.put(L, [("mg_elf_house", 36, 34, 10), ("mg_druid_treehouse", 58, 28, 12), ("mg_elf_inn", 74, 24, 11), ("mg_circle_hall", 104, 14, 14), ("mg_elf_house", 138, 24, 10), ("mg_elf_cottage", 128, 40, 8),
+    K.put(L, [("cv_elf_mansion", 36, 34, 12), ("mg_druid_treehouse", 58, 28, 12), ("cv_elf_mansion", 74, 24, 12), ("mg_circle_hall", 104, 14, 14), ("cv_elf_mansion", 138, 24, 12), ("cv_elf_farmhouse", 128, 40, 9),
               ("dm_fountain_w", 92, 34, 6), ("dm_bench_w", 40, 44, 3), ("dm_harp", 80, 34, 4), ("mg_elf_cottage", 154, 28, 8), ("dm_planter_w", 96, 22, 4), ("dm_planter_w", 112, 22, 4)])
     # ---- the Moon Guard's Camp: rows, because they're the kind of army that has rows
     K.put(L, [("ash_sentinel_tent", x, y, 7) for y in (124, 138) for x in (102, 112, 132, 142, 152)] + [("ash_sentinel_weapon_rack", 122, 138, 4), ("ash_glaive_thrower", 160, 132, 6), ("ash_glaive_thrower", 160, 142, 6),

@@ -48,11 +48,11 @@ CHEST_SPOTS = []
 
 
 def dress(L):
-    K.put(L, [("stv_cookfire_orc", 60, 49, 6)], nudge=2, road_ok=True)
-    K.put(L, [("br_tauren_tipi", 38, 68, 11), ("br_tauren_tipi", 82, 68, 10), ("br_tauren_tipi", 30, 44, 9), ("br_tauren_tipi", 44, 30, 9), ("br_tauren_tipi", 76, 30, 9), ("br_tauren_tipi", 94, 36, 9), ("mu_split_tent", 26, 62, 7), ("mu_split_tent", 70, 86, 7),
+    K.put(L, [("cv_firepit", 60, 49, 6)], nudge=2, road_ok=True)
+    K.put(L, [("cv_leaf_shelter", 38, 68, 10), ("cv_leaf_shelter", 82, 68, 10), ("cv_leaf_shelter", 30, 44, 9), ("br_tauren_tipi", 44, 30, 9), ("br_tauren_tipi", 76, 30, 9), ("cv_leaf_shelter", 94, 36, 9), ("mu_split_tent", 26, 62, 7), ("mu_split_tent", 70, 86, 7),
               ("mu_split_tent", 46, 86, 7), ("mu_split_tent", 96, 66, 7)], nudge=4)
-    K.put(L, [("stv_hide_rack", 30, 72, 5), ("stv_hide_rack", 88, 80, 5), ("wt_stone_cairn", 92, 48, 4), ("moj_forge", 86, 40, 5), ("stv_tusk_arch", 60, 90, 9), ("mu_kodo_ribcage", 104, 72, 6), ("stv_troll_baskets", 78, 80, 3), ("ash_log_pile", 34, 82, 3),
-              ("stv_cookfire_orc", 46, 76, 3), ("goods_table", 76, 76, 4), ("stv_shells", 18, 70, 2), ("wt_rowboat", 22, 78, 4), ("stv_hide_rack", 24, 52, 5)], nudge=5)
+    K.put(L, [("stv_hide_rack", 30, 72, 5), ("stv_hide_rack", 88, 80, 5), ("wt_stone_cairn", 92, 48, 4), ("moj_forge", 86, 40, 5), ("stv_tusk_arch", 60, 90, 9), ("cv_giant_fern", 104, 72, 8), ("stv_troll_baskets", 78, 80, 3), ("ash_log_pile", 34, 82, 3),
+              ("stv_cookfire_orc", 46, 76, 3), ("cv_clay_shelf", 76, 76, 4), ("stv_shells", 18, 70, 2), ("wt_rowboat", 22, 78, 4), ("stv_hide_rack", 24, 52, 5)], nudge=5)
     K.put(L, [("az_giant_clam", 10, 58, 4), ("stv_turtle_shell", 12, 82, 4), ("stv_driftwood", 16, 44, 3)], solid=False, shore_ok=True)
     K.flat(L, [("mg_garden_beds", 42, 17, 4), ("mg_garden_beds", 55, 17, 4), ("mg_garden_beds", 68, 17, 4), ("mg_garden_beds", 81, 17, 4)])
 

@@ -82,7 +82,7 @@ CLUTTER = [(0.012, 12, "br_tumbleweed_bones", 2, K.BR)]
 def dress(L):
     K.put(L, [
         # ---- Lamp Street and the Moot
-        ("orc_market_stalls", 66, 44, 6), ("orc_town_well", 78, 42, 4), ("orc_totem_court", 74, 33, 7), ("stv_barrel_stack_orc", 56, 52, 3), ("moj_totem_pair", 88, 38, 5), ("orc_trading_post", 98, 22, 7), ("orc_house_small", 56, 34, 6), ("orc_crafter_house", 124, 34, 7),
+        ("cv_shop_counter", 66, 44, 6), ("orc_town_well", 78, 42, 4), ("orc_totem_court", 74, 33, 7), ("stv_barrel_stack_orc", 56, 52, 3), ("moj_totem_pair", 88, 38, 5), ("orc_trading_post", 98, 22, 7), ("orc_house_small", 56, 34, 6), ("orc_crafter_house", 124, 34, 7),
         ("gs_lantern_post", 44, 60, 5), ("gs_lantern_post", 62, 46, 5), ("gs_lantern_post", 86, 34, 5), ("gs_lantern_post", 106, 34, 5), ("gs_lantern_post", 122, 24, 5), ("gs_lantern_post", 32, 84, 5), ("gs_lantern_post", 74, 106, 5), ("gs_lantern_post", 160, 28, 5),
         # ---- the Warm End
         ("orc_smokehouse", 28, 46, 7), ("orc_war_forge", 20, 46, 7), ("stv_cookfire_orc", 26, 58, 3),

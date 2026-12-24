@@ -269,6 +269,9 @@ MADE = {
     C / "md_pale_crayfish.png": lambda: cr("cs_pool_crayfish", (240, 240, 250), .7, 1.1, .2),
 }
 
+from install_caverns_art import MD  # noqa: E402  (Kyle's sheet MD1, 24 Dec 2026: these are drawn now, so they're never made again)
+MADE = {p: m for p, m in MADE.items() if p.stem not in MD}
+
 if __name__ == "__main__":
     n = 0
     for path, make in MADE.items():
