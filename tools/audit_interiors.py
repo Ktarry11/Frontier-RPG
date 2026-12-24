@@ -107,7 +107,7 @@ def main():
     cols = ["score", "kind", "name", "size", "floor", "props", "kinds", "per_1000", "bare", "narrow", "widest", "loops",
             "painted", "subzones", "bosses", "scripted", "builder"]
     if "--csv" in sys.argv:
-        with open(sys.argv[sys.argv.index("--csv") + 1], "w", newline="") as f:
+        with open(sys.argv[sys.argv.index("--csv") + 1], "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, cols)
             w.writeheader()
             w.writerows(rows)

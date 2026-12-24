@@ -532,7 +532,7 @@ _RULES = [
     (r"^Toll\ Collector$", "doomguard_1"),
     (r"^Broom\ Imp$", "imp_2"),
     (r"^Old\ Kennel\ Hound$", "felhound_3"),
-    (r"^Academy\ Cadet$", "fw_satyr_trickster"),
+    (r"^Cadet\ of\ the\ Ninth$", "fw_satyr_trickster"),
     (r"^Paving\ Infernal$", "fw_infernal"),
     (r"^Chained\ Flame$", "elemental_fire_2"),
     (r"^Wine\-Fed\ Alderman$", "fw_boss_hold_warden"),

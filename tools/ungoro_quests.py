@@ -54,11 +54,11 @@ FETCH_DROPS = {
     "Dakotaraptor": [("ugq_raptor_feather", "Dakotaraptor Feather", "A barred feather as long as your forearm, brown and white "
                       "like a hawk's, and still warm.")],
     "Young Tyrant": [("ugq_rooted_tooth", "Tooth With the Root On", "A tooth the length of a banana with its whole root still "
-                      "attached. There's fresh blood on it, and some of that's yours.", 0.5)],
+                      "attached. There's fresh blood on it, and some of that's yours.", 0.75)],
     "Living Slag": [("ugq_slag_heart", "Slag Heart", "A fist of metal that's been melted and cooled more times than anyone's "
                      "counted. It rings when you tap it.")],
     "Ridge Devilsaur": [("ugq_whole_hide", "Unspoiled Devilsaur Hide", "A sheet of black hide thick enough to stand up on its "
-                         "own, without a single hole in it.", 0.6)],
+                         "own, without a single hole in it.", 0.75)],
     "Basin Sorting Drone": [("ugq_drone_lens", "Drone Lens", "A blue glass eye out of a sorting drone. If you hold it up to "
                              "your own, everything you look at has a little mark over it.")],
 }

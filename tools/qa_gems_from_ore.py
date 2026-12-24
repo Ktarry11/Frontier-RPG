@@ -57,7 +57,9 @@ def main():
             for _r in _b.values():
                 if (_r.get("output") or {}).get("material_id") in gems and not any(i in gems for i in _r.get("inputs", {})):
                     cut.add(_r["output"]["material_id"])
-    SEA_NO_STONE = {"ore_abalone", "ore_brinesilver", "ore_deepfire", "ore_deepglass", "ore_red_coral", "ore_reefiron"}
+    SEA_NO_STONE = {"ore_abalone", "ore_brinesilver", "ore_deepfire", "ore_deepglass", "ore_red_coral", "ore_reefiron",
+                    # and two of the Caverns of Time's, one of them glass and one of them melted-down treaties
+                    "ore_seaglass", "ore_treaty_iron"}
     CLAM = {"ore_giant_clam"}
     names = [g["name"] for g in gems.values()]
     check(len(set(names)) == len(names), "two gems share a name")

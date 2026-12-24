@@ -169,6 +169,43 @@ def effect(kind, il, m, nm, arg=None):
         a, s = n(14), n(0.6)
         return U(12, effect_type="buff", duration=3, stat_mods={"armor": a, "stamina": s}, name=nm,
                  describe=f"Use: gain {a} armour and {s} stamina for 3 turns. A free action, every 12 turns.")
+    # ---- 24 Dec 2026: the shapes the raids use, sized for a dungeon
+    dot_on = lambda school, coef, who=None: {"effect_id": eid, "name": nm, "effect_type": "dot", "duration": 4, "potency": 0,  # noqa: E731
+                                             "damage_school": school, "power_coef": coef, "on_target": True,
+                                             **({"power": who} if who else {})}
+    if kind == "sp_dot":
+        return {"proc": P("on_damage_cast", 12, 5, apply_effect=dot_on(arg, 0.9),
+                          describe=f"Your damaging spells have a chance to leave {nm}: {arg.capitalize()} damage over 4 turns equal to 90% of "
+                                   f"your spell power.")}
+    if kind == "ap_dot":
+        return {"proc": P("on_crit", 16, 4, apply_effect=dot_on(arg, 0.6, "attack"),
+                          describe=f"Your critical strikes have a chance to leave {nm}: {arg.capitalize()} damage over 4 turns equal to 60% of "
+                                   f"your attack power.")}
+    if kind == "sp_splash":
+        return {"proc": P("on_damage_cast", 12, 5, splash_damage={"pct": 0.35, "school": arg, "max_targets": 3},
+                          describe=f"Your damaging spells have a chance to splash: up to 3 other enemies take 35% as much {arg.capitalize()} damage.")}
+    if kind == "ap_splash":
+        return {"proc": P("on_crit", 14, 5, splash_damage={"pct": 0.35, "school": arg, "max_targets": 3},
+                          describe=f"Your critical strikes have a chance to splash: up to 3 other enemies take 35% as much {arg.capitalize()} damage.")}
+    if kind in ("sp_haste", "ap_haste", "heal_haste"):
+        v = n(0.8)
+        trig, who = {"sp_haste": ("on_damage_cast", "Your damaging spells have"), "ap_haste": ("on_crit", "Your critical strikes have"),
+                     "heal_haste": ("on_heal_cast", "Your heals have")}[kind]
+        return {"proc": P(trig, 12, 6, apply_effect=buff(eid, nm, {"haste": v}),
+                          describe=f"{who} a chance to grant {v} Haste Rating for 3 turns.")}
+    if kind == "heal_hot":
+        return {"proc": P("on_heal_cast", 14, 5, apply_effect={"effect_id": eid, "name": nm, "effect_type": "hot", "duration": 4,
+                                                                "heal_total": 0, "heal_power_coef": 1.2, "on_healed": True, "on_target": False},
+                          describe=f"Your heals have a chance to leave {nm} on the ally: healing over 4 turns equal to 120% of your healing power.")}
+    if kind in ("ward_hit", "ward_block"):
+        trig, ch, when = ("on_damage_taken", 10, "When you're hit") if kind == "ward_hit" else ("on_block", 18, "When you block")
+        return {"proc": P(trig, ch, 5, apply_effect={"effect_id": eid, "name": nm, "effect_type": "buff", "duration": 3, "stat_mods": {},
+                                                      "absorb_pct_max_health": 0.06, "on_target": False},
+                          describe=f"{when}, you have a chance to gain a ward that absorbs 6% of your maximum health for 3 turns.")}
+    if kind == "dodge_hit":
+        v = n(0.9)
+        return {"proc": P("on_damage_taken", 10, 6, apply_effect=buff(eid, nm, {"dodge_rating": v}),
+                          describe=f"When you're hit, you have a chance to gain {v} Dodge Rating for 3 turns.")}
     # ---- relics: they answer to the class's own spells
     ids, words = GROUPS[arg[0]], SPELLS[arg[0]]
     if kind == "relic_buff":
@@ -372,6 +409,51 @@ TABLE = {
     "Voidwood Libram": ("relic_buff", "Voidwood Zeal", ("LIB_STRIKE", "attack_power")),
     "Voidwood Totem": ("relic_buff", "Voidwood Storm", ("TOTEM_NUKE", "spell_power")),
     "Totem of the Four Spires": ("relic_splash", "Four Spires", ("TOTEM_HEAL",)),
+    # 24 Dec 2026: thirty-nine from the last week's zones that came in as stat sticks (tools/qa_trinket_procs.py)
+    # Dire Maul
+    "Pane of the Whole Glasshouse": ("sp_splash", "Whole Glasshouse", "arcane"),
+    "Seed of the Warpwood": ("heal_hot", "Warproot", None),
+    "Ferra's Harness-Buckle": ("ap_use", "Pull", None),
+    "Eyestalk of Immol'thar": ("sp_dot", "Immol'thar's Stare", "shadow"),
+    "Palace Doorknob": ("ward_hit", "Door Shut", None),
+    "Kreeg's Mug": ("ap_haste", "One for the Road", None),
+    "Captain's Lucky Shrunken Head": ("ap_dot", "Unlucky", "shadow"),
+    "Gate-Lamp Lens": ("splash", "Gate-Lamp", None),
+    "Ilthalas's Pocket Orrery": ("sp_haste", "Orbit", None),
+    # Un'Goro
+    "Tooth of King Mosh": ("ap_dot", "King's Bite", "physical"),
+    "Eye of the Duchess": ("sp_haste", "Cold Stare", None),
+    "Lock of the Forty-First Cell": ("ward_hit", "Locked In", None),
+    "Scale-Pan of the Arbiter": ("mana_cast", "Fair Measure", None),
+    "Blazerunner's Heel": ("ap_dot", "Hot Footprint", "fire"),
+    "Ember of the Open Roof": ("sp_dot", "Open Roof", "fire"),
+    "Pylon Regulator": ("sp_haste", "All Four Lit", None),
+    # Silithus
+    "Tooth From the Third Row": ("ap_crit", "Third Row", None),
+    "Badge With No Name": ("ward_block", "Unnamed Watch", None),
+    "The Merchant's Thumb": ("ap_haste", "Thumb on the Scale", None),
+    "Face It Was Practising": ("sp_proc", "Nearly a Face", None),
+    "Heart of Amber": ("mana_cast", "Amber Pulse", None),
+    "The Throat's First Word": ("ap_splash", "First Word", "nature"),
+    "Hello Box": ("sp_splash", "Hello", "nature"),
+    # Moonglade's deeps
+    "Carpenter's Thumb-Guard": ("swing_dmg", "Mind Your Thumb", None),
+    "Dose at Bedtime": ("heal_hot", "Two Spoonfuls", None),
+    "Seed Nobody Planted": ("mana_heal", "Came Up Anyway", None),
+    "Alarm That Didn't Go Off": ("agi_use", "Slept In", None),
+    "Moon in a Hand Mirror": ("sp_use", "Mirror Moon", None),
+    "Lens Ground From the Moon": ("sp_splash", "Moonbeam", "arcane"),
+    "Governor Weight": ("dodge_hit", "Balance", None),
+    "Sliver of the Other Moon": ("sp_dot", "Other Moonlight", "arcane"),
+    # the Caverns of Time, whose theme's a turn given back
+    "Patience of Small Things": ("heal_hot", "Patience", None),
+    "The Better Idea": ("sp_haste", "Better Idea", None),
+    "Smelling Salts": ("heal_haste", "Wide Awake", None),
+    "Chip of the Ninth Stone": ("ward_hit", "Ninth Stone", None),
+    "Unused Holiday": ("mana_use", "Day Off", None),
+    "Boomstick's One Last Shell": ("ap_splash", "One Last Shell", "fire"),
+    "Eleven Minutes": ("ap_haste", "Making Up Time", None),
+    "The Stopped Clock, Restarted": ("sp_haste", "Catching Up", None),
 }
 
 SKIP_FILES = ("secret_uniques", "unnamed_rewards", "hidden")

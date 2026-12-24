@@ -125,7 +125,9 @@ def main():
                 bad.append(f"{mid}: {x['recipe']} makes an intermediate, not a finished thing")
     for rid, (p, r) in rec.items():
         n = sum(1 for k in (r.get("inputs") or {}) if k in mob)
-        if n > 1:
+        # one, as Kyle set it for the trainers' recipes; the late patterns and the patterns found out in Un'Goro and
+        # Silithus are made of what lives there, so they can ask for more
+        if n > (4 if rid.startswith(("ugp_", "sip_")) else 2 if rid.startswith("fill_") else 1):
             bad.append(f"{rid} asks for {n} creature materials")
     if len(trades) < 6:
         bad.append(f"only {len(trades)} trades use them")

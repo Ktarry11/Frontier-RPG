@@ -10743,22 +10743,6 @@
         "category": "quest",
         "description": "A few pages of notes in a careful young hand: landing troops on a broad branch, holding a bridge of living wood, burning a canopy from above.",
         "chance": 0.75
-      },
-      {
-        "item_id": "cvq_school_book",
-        "name": "The Glorious Victory",
-        "category": "quest",
-        "description": "A school history, volume nine. It's all dates. Somebody's drawn a small fish in the margin of page four.",
-        "chance": 0.75
-      },
-      {
-        "item_id": "cb_lb_page_scrap",
-        "name": "Singed Scrap of Page",
-        "category": "quest",
-        "icon_id": "cb_cinder_script",
-        "description": "Most of a sentence, brown at the edges. There's a word on it that nobody here's used in a thousand years.",
-        "chance": 0.75,
-        "callboard": true
       }
     ],
     "Academy Storm-Caller": [
@@ -11707,7 +11691,7 @@
         "name": "Unspoiled Devilsaur Hide",
         "category": "quest",
         "description": "A sheet of black hide thick enough to stand up on its own, without a single hole in it.",
-        "chance": 0.6
+        "chance": 0.75
       },
       {
         "item_id": "ug_devilsaur_hide",
@@ -11726,7 +11710,7 @@
         "name": "Tooth With the Root On",
         "category": "quest",
         "description": "A tooth the length of a banana with its whole root still attached. There's fresh blood on it, and some of that's yours.",
-        "chance": 0.5
+        "chance": 0.75
       },
       {
         "item_id": "ug_devilsaur_hide",
@@ -12869,6 +12853,24 @@
         "category": "quest",
         "description": "A little brass tag with a number on it. They've all got the same number.",
         "chance": 0.75
+      }
+    ],
+    "Cadet of the Ninth": [
+      {
+        "item_id": "cvq_school_book",
+        "name": "The Glorious Victory",
+        "category": "quest",
+        "description": "A school history, volume nine. It's all dates. Somebody's drawn a small fish in the margin of page four.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_lb_page_scrap",
+        "name": "Singed Scrap of Page",
+        "category": "quest",
+        "icon_id": "cb_cinder_script",
+        "description": "Most of a sentence, brown at the edges. There's a word on it that nobody here's used in a thousand years.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Haldarr Felsworn": [

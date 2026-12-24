@@ -40,7 +40,8 @@ class AmbientNPC:
         from world.race_registry import get_zone_default_race
         self.race = data.get("race") or get_zone_default_race(self.zone)
         self.gender = data.get("gender", "male")
-        self.appearance_variant = data.get("appearance_variant", 0)
+        from world.faces import look_of                  # one that fits, and not the third of its kind in town
+        self.appearance_variant = look_of(data.get("npc_id"), data.get("appearance_variant", 0))
         self.facing = data.get("facing", "down")
         # Class trainer (data/training/trainers.json lists the same ids): every town defines a trainer for ALL 18 classes on one
         # shared tile, but only the one for the player's own class is shown - see AmbientNPCManager.set_viewer_class.

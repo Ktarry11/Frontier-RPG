@@ -57,7 +57,8 @@ def _exalted_at(fm, rows):
 #: Factions the 250 cap (21 Nov 2026) left short of Friendly on quests alone, and waiting on real quests rather than a
 #: higher rate. The Wakened have 11 quests at 250, which is 2,750 of the 3,000 Friendly needs; they get two or three
 #: more written with the quest fill (task list), and then come off this list.
-SHORT_OF_QUESTS = {"the_wakened"}
+#: The Unjoined have six quests on purpose: the rest of the way is the hive's own two dungeons and their kills.
+SHORT_OF_QUESTS = {"the_wakened", "the_unjoined"}
 
 
 def main():

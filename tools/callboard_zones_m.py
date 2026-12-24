@@ -174,7 +174,7 @@ ZONES["the_long_burning"] = dict(name=BURN, sets=[
               "I've got four hunters in there under borrowed names, and I'd like to get them out by tonight. Signed, Marksman Korrin Vael, the "
               "Outer Gate.",
               [("Street Constable, Second Class", 5, "Street Constables, Second Class", BURN), ("Toll Collector", 4, "Toll Collectors at the Crossing", BURN),
-               ("Academy Cadet", 3, "Academy Cadets", BURN), ("Broom Imp", 2, "Broom Imps who saw you", BURN)],
+               ("Cadet of the Ninth", 3, "Cadets of the Ninth", BURN), ("Broom Imp", 2, "Broom Imps who saw you", BURN)],
               "Hold up a piece of paper as you walk. It can be this one.",
               "All four are out, and one of them's been promoted. She's very embarrassed about it. Marks are under the board."),
         gather("candle_ends", "Anything That Burns Gold",
@@ -217,16 +217,16 @@ ZONES["the_long_burning"] = dict(name=BURN, sets=[
               "and the imps carry the plates. I'm only a clerk, and I don't want to be asked to stay for the pudding. Signed, a clerk, the "
               "Crossing.",
               [("Wine-Fed Alderman", 4, "Wine-Fed Aldermen", BURN), ("Toll Collector", 3, "Toll Collectors", BURN),
-               ("Academy Cadet", 4, "Academy Cadets", BURN), ("Broom Imp", 4, "Broom Imps", BURN)],
+               ("Cadet of the Ninth", 4, "Cadets of the Ninth", BURN), ("Broom Imp", 4, "Broom Imps", BURN)],
               "If one of them offers you a glass, say that it's your birthday, and you've had yours already.",
               "It's gone very quiet at that table. I've sent the bill to the Governor. Marks are under the board, in an envelope with somebody else's name on it."),
         gather("old_words", "Scraps, If You Find Any",
                "Pencil, so small that you'd think it was dirt: they burn the pages, but it's the cadets who carry them down to be burned, and they "
                "aren't careful. Bits get stuck in their belts. I've got eleven words so far that aren't in the dictionary. I don't know what "
                "you do with a picnic, but I like how it looks. I'd like some more. Signed, somebody at the Academy.",
-               "cb_lb_page_scrap", 7, "Singed Scraps of Page from Academy Cadets and Constables", "Singed Scrap of Page",
+               "cb_lb_page_scrap", 7, "Singed Scraps of Page from Cadets of the Ninth and Constables", "Singed Scrap of Page",
                "Most of a sentence, brown at the edges. There's a word on it that nobody here's used in a thousand years.",
-               ["Academy Cadet", "Street Constable, Second Class"],
+               ["Cadet of the Ninth", "Street Constable, Second Class"],
                "Put them inside your sock. They check everywhere else.",
                "This one says 'snowball', and is that an animal? Don't tell me, I'd like to guess for a bit. Marks are under the board, inside a sock."),
         run("straight_line", "Is It Straight From There?",

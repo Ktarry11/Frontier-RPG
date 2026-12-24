@@ -1798,36 +1798,37 @@
     "Pane of the Whole Glasshouse": {
       "proc": {
         "trigger": "on_damage_cast",
-        "chance": 10,
+        "chance": 12,
         "icd": 5,
-        "apply_effect": {
-          "effect_id": "item_unbroken_light",
-          "name": "Unbroken Light",
-          "effect_type": "buff",
-          "duration": 3,
-          "stat_mods": {
-            "spell_power": 50
-          },
-          "on_target": false
+        "splash_damage": {
+          "pct": 0.35,
+          "school": "arcane",
+          "max_targets": 3
         },
-        "describe": "Your damaging spells have a chance to grant 50 spell power for 3 turns."
+        "describe": "Your damaging spells have a chance to splash: up to 3 other enemies take 35% as much Arcane damage."
       },
       "slot": "trinket",
-      "kind": "sp_proc"
+      "kind": "sp_splash"
     },
     "Seed of the Warpwood": {
       "proc": {
         "trigger": "on_heal_cast",
-        "chance": 12,
+        "chance": 14,
         "icd": 5,
-        "splash_heal": {
-          "pct": 0.2,
-          "max_targets": 3
+        "apply_effect": {
+          "effect_id": "item_warproot",
+          "name": "Warproot",
+          "effect_type": "hot",
+          "duration": 4,
+          "heal_total": 0,
+          "heal_power_coef": 1.2,
+          "on_healed": true,
+          "on_target": false
         },
-        "describe": "Your heals have a chance to also heal up to three other allies for a fifth as much."
+        "describe": "Your heals have a chance to leave Warproot on the ally: healing over 4 turns equal to 120% of your healing power."
       },
       "slot": "trinket",
-      "kind": "splash"
+      "kind": "heal_hot"
     },
     "Wildshaper's Knotted Totem": {
       "proc": {
@@ -1858,122 +1859,147 @@
         "effect_type": "buff",
         "duration": 3,
         "stat_mods": {
-          "strength": 56
+          "attack_power": 124
         },
-        "name": "Bear and Huntress",
-        "describe": "Use: gain 56 strength for 3 turns. A free action, every 10 turns."
-      },
-      "slot": "trinket",
-      "kind": "str_use"
-    },
-    "Eyestalk of Immol'thar": {
-      "proc": {
-        "trigger": "on_crit",
-        "chance": 50,
-        "icd": 3,
-        "grant_resource": {
-          "resource": "mana",
-          "pct_max": 0.03
-        },
-        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
-      },
-      "slot": "trinket",
-      "kind": "mana_crit"
-    },
-    "Palace Doorknob": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 12,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 854,
-          "stamina": 37
-        },
-        "name": "Shut the Door",
-        "describe": "Use: gain 854 armour and 37 stamina for 3 turns. A free action, every 12 turns."
-      },
-      "slot": "trinket",
-      "kind": "tank_use"
-    },
-    "Kreeg's Mug": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": 122
-        },
-        "name": "One for the Road",
-        "describe": "Use: gain 122 attack power for 3 turns. A free action, every 10 turns."
+        "name": "Pull",
+        "describe": "Use: gain 124 attack power for 3 turns. A free action, every 10 turns."
       },
       "slot": "trinket",
       "kind": "ap_use"
     },
-    "Captain's Lucky Shrunken Head": {
+    "Eyestalk of Immol'thar": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_immol_thar_s_stare",
+          "name": "Immol'thar's Stare",
+          "effect_type": "dot",
+          "duration": 4,
+          "potency": 0,
+          "damage_school": "shadow",
+          "power_coef": 0.9,
+          "on_target": true
+        },
+        "describe": "Your damaging spells have a chance to leave Immol'thar's Stare: Shadow damage over 4 turns equal to 90% of your spell power."
+      },
+      "slot": "trinket",
+      "kind": "sp_dot"
+    },
+    "Palace Doorknob": {
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_door_shut",
+          "name": "Door Shut",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb_pct_max_health": 0.06,
+          "on_target": false
+        },
+        "describe": "When you're hit, you have a chance to gain a ward that absorbs 6% of your maximum health for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "ward_hit"
+    },
+    "Kreeg's Mug": {
       "proc": {
         "trigger": "on_crit",
-        "chance": 20,
-        "icd": 4,
+        "chance": 12,
+        "icd": 6,
         "apply_effect": {
-          "effect_id": "item_lucky_head",
-          "name": "Lucky Head",
+          "effect_id": "item_one_for_the_road",
+          "name": "One for the Road",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "attack_power": 76
+            "haste": 49
           },
           "on_target": false
         },
-        "describe": "Your critical strikes have a chance to grant 76 attack power for 3 turns."
+        "describe": "Your critical strikes have a chance to grant 49 Haste Rating for 3 turns."
       },
       "slot": "trinket",
-      "kind": "ap_crit"
+      "kind": "ap_haste"
+    },
+    "Captain's Lucky Shrunken Head": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 16,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "item_unlucky",
+          "name": "Unlucky",
+          "effect_type": "dot",
+          "duration": 4,
+          "potency": 0,
+          "damage_school": "shadow",
+          "power_coef": 0.6,
+          "on_target": true,
+          "power": "attack"
+        },
+        "describe": "Your critical strikes have a chance to leave Unlucky: Shadow damage over 4 turns equal to 60% of your attack power."
+      },
+      "slot": "trinket",
+      "kind": "ap_dot"
     },
     "Gate-Lamp Lens": {
       "proc": {
         "trigger": "on_heal_cast",
-        "chance": 15,
-        "icd": 3,
-        "grant_resource": {
-          "resource": "mana",
-          "pct_max": 0.04
+        "chance": 12,
+        "icd": 5,
+        "splash_heal": {
+          "pct": 0.2,
+          "max_targets": 3
         },
-        "describe": "Your heals have a chance to give back 4% of your mana."
+        "describe": "Your heals have a chance to also heal up to three other allies for a fifth as much."
       },
       "slot": "trinket",
-      "kind": "mana_heal"
+      "kind": "splash"
     },
     "Ilthalas's Pocket Orrery": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "spell_power": 88
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "item_orbit",
+          "name": "Orbit",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 50
+          },
+          "on_target": false
         },
-        "name": "Aligned Stars",
-        "describe": "Use: gain 88 spell power for 3 turns. A free action, every 10 turns."
+        "describe": "Your damaging spells have a chance to grant 50 Haste Rating for 3 turns."
       },
       "slot": "trinket",
-      "kind": "sp_use"
+      "kind": "sp_haste"
     },
     "The Stopped Clock, Restarted": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "spell_power": 111
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "item_catching_up",
+          "name": "Catching Up",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 63
+          },
+          "on_target": false
         },
-        "name": "Catching Up",
-        "describe": "Use: gain 111 spell power for 3 turns. A free action, every 10 turns."
+        "describe": "Your damaging spells have a chance to grant 63 Haste Rating for 3 turns."
       },
       "slot": "trinket",
-      "kind": "sp_use"
+      "kind": "sp_haste"
     },
     "Idol of the Last Shape": {
       "proc": {
@@ -2003,33 +2029,35 @@
       "kind": "relic_buff"
     },
     "Carpenter's Thumb-Guard": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": 126
-        },
-        "name": "Measured Twice",
-        "describe": "Use: gain 126 attack power for 3 turns. A free action, every 10 turns."
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 3,
+        "damage_flat": 126,
+        "describe": "Your weapon strikes have a chance to deal 126 extra damage."
       },
       "slot": "trinket",
-      "kind": "ap_use"
+      "kind": "swing_dmg"
     },
     "Dose at Bedtime": {
       "proc": {
         "trigger": "on_heal_cast",
-        "chance": 15,
-        "icd": 3,
-        "grant_resource": {
-          "resource": "mana",
-          "pct_max": 0.04
+        "chance": 14,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_two_spoonfuls",
+          "name": "Two Spoonfuls",
+          "effect_type": "hot",
+          "duration": 4,
+          "heal_total": 0,
+          "heal_power_coef": 1.2,
+          "on_healed": true,
+          "on_target": false
         },
-        "describe": "Your heals have a chance to give back 4% of your mana."
+        "describe": "Your heals have a chance to leave Two Spoonfuls on the ally: healing over 4 turns equal to 120% of your healing power."
       },
       "slot": "trinket",
-      "kind": "mana_heal"
+      "kind": "heal_hot"
     },
     "Idol of the Long Lie-In": {
       "proc": {
@@ -2058,22 +2086,16 @@
     "Seed Nobody Planted": {
       "proc": {
         "trigger": "on_heal_cast",
-        "chance": 10,
-        "icd": 5,
-        "apply_effect": {
-          "effect_id": "item_up_overnight",
-          "name": "Up Overnight",
-          "effect_type": "buff",
-          "duration": 3,
-          "stat_mods": {
-            "healing_power": 69
-          },
-          "on_target": false
+        "chance": 15,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.04
         },
-        "describe": "Your heals have a chance to grant 69 healing power for 3 turns."
+        "describe": "Your heals have a chance to give back 4% of your mana."
       },
       "slot": "trinket",
-      "kind": "hp_proc"
+      "kind": "mana_heal"
     },
     "Totem of the Upside-Down Lake": {
       "proc": {
@@ -2107,7 +2129,7 @@
         "stat_mods": {
           "agility": 57
         },
-        "name": "Overslept",
+        "name": "Slept In",
         "describe": "Use: gain 57 agility for 3 turns. A free action, every 10 turns."
       },
       "slot": "trinket",
@@ -2122,7 +2144,7 @@
         "stat_mods": {
           "spell_power": 88
         },
-        "name": "Look at Me",
+        "name": "Mirror Moon",
         "describe": "Use: gain 88 spell power for 3 turns. A free action, every 10 turns."
       },
       "slot": "trinket",
@@ -2151,219 +2173,251 @@
     "Lens Ground From the Moon": {
       "proc": {
         "trigger": "on_damage_cast",
-        "chance": 10,
+        "chance": 12,
         "icd": 5,
+        "splash_damage": {
+          "pct": 0.35,
+          "school": "arcane",
+          "max_targets": 3
+        },
+        "describe": "Your damaging spells have a chance to splash: up to 3 other enemies take 35% as much Arcane damage."
+      },
+      "slot": "trinket",
+      "kind": "sp_splash"
+    },
+    "Governor Weight": {
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 10,
+        "icd": 6,
         "apply_effect": {
-          "effect_id": "item_burning_glass",
-          "name": "Burning Glass",
+          "effect_id": "item_balance",
+          "name": "Balance",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "spell_power": 50
+            "dodge_rating": 57
           },
           "on_target": false
         },
-        "describe": "Your damaging spells have a chance to grant 50 spell power for 3 turns."
+        "describe": "When you're hit, you have a chance to gain 57 Dodge Rating for 3 turns."
       },
       "slot": "trinket",
-      "kind": "sp_proc"
-    },
-    "Governor Weight": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 12,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 882,
-          "stamina": 38
-        },
-        "name": "Held Level",
-        "describe": "Use: gain 882 armour and 38 stamina for 3 turns. A free action, every 12 turns."
-      },
-      "slot": "trinket",
-      "kind": "tank_use"
+      "kind": "dodge_hit"
     },
     "Sliver of the Other Moon": {
       "proc": {
-        "trigger": "on_crit",
-        "chance": 50,
-        "icd": 3,
-        "grant_resource": {
-          "resource": "mana",
-          "pct_max": 0.03
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_other_moonlight",
+          "name": "Other Moonlight",
+          "effect_type": "dot",
+          "duration": 4,
+          "potency": 0,
+          "damage_school": "arcane",
+          "power_coef": 0.9,
+          "on_target": true
         },
-        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+        "describe": "Your damaging spells have a chance to leave Other Moonlight: Arcane damage over 4 turns equal to 90% of your spell power."
       },
       "slot": "trinket",
-      "kind": "mana_crit"
+      "kind": "sp_dot"
     },
     "Patience of Small Things": {
       "proc": {
         "trigger": "on_heal_cast",
-        "chance": 10,
+        "chance": 14,
         "icd": 5,
         "apply_effect": {
-          "effect_id": "item_all_of_them_at_once",
-          "name": "All of Them at Once",
+          "effect_id": "item_patience",
+          "name": "Patience",
+          "effect_type": "hot",
+          "duration": 4,
+          "heal_total": 0,
+          "heal_power_coef": 1.2,
+          "on_healed": true,
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to leave Patience on the ally: healing over 4 turns equal to 120% of your healing power."
+      },
+      "slot": "trinket",
+      "kind": "heal_hot"
+    },
+    "The Better Idea": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "item_better_idea",
+          "name": "Better Idea",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "healing_power": 74
+            "haste": 54
           },
           "on_target": false
         },
-        "describe": "Your heals have a chance to grant 74 healing power for 3 turns."
+        "describe": "Your damaging spells have a chance to grant 54 Haste Rating for 3 turns."
       },
       "slot": "trinket",
-      "kind": "hp_proc"
-    },
-    "The Better Idea": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "spell_power": 94
-        },
-        "name": "Start Again",
-        "describe": "Use: gain 94 spell power for 3 turns. A free action, every 10 turns."
-      },
-      "slot": "trinket",
-      "kind": "sp_use"
+      "kind": "sp_haste"
     },
     "Smelling Salts": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "healing_power": 121
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "item_wide_awake",
+          "name": "Wide Awake",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 54
+          },
+          "on_target": false
         },
-        "name": "Sat Bolt Upright",
-        "describe": "Use: gain 121 healing power for 3 turns. A free action, every 10 turns."
+        "describe": "Your heals have a chance to grant 54 Haste Rating for 3 turns."
       },
       "slot": "trinket",
-      "kind": "hp_use"
+      "kind": "heal_haste"
     },
     "Chip of the Ninth Stone": {
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_ninth_stone",
+          "name": "Ninth Stone",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb_pct_max_health": 0.06,
+          "on_target": false
+        },
+        "describe": "When you're hit, you have a chance to gain a ward that absorbs 6% of your maximum health for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "ward_hit"
+    },
+    "Unused Holiday": {
       "use": {
         "is_instant": true,
         "cooldown": 12,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 938,
-          "stamina": 40
-        },
-        "name": "Set in the Road",
-        "describe": "Use: gain 938 armour and 40 stamina for 3 turns. A free action, every 12 turns."
+        "effect_type": "restore_resource",
+        "restore_resource_type": "mana",
+        "name": "Day Off",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 0,
+            "effect_value": 0,
+            "mana_restore_pct": 12
+          }
+        ],
+        "describe": "Use: restore 12% of your mana. A free action, every 12 turns."
       },
       "slot": "trinket",
-      "kind": "tank_use"
+      "kind": "mana_use"
     },
-    "Unused Holiday": {
+    "Boomstick's One Last Shell": {
       "proc": {
-        "trigger": "on_damage_cast",
-        "chance": 10,
+        "trigger": "on_crit",
+        "chance": 14,
         "icd": 5,
+        "splash_damage": {
+          "pct": 0.35,
+          "school": "fire",
+          "max_targets": 3
+        },
+        "describe": "Your critical strikes have a chance to splash: up to 3 other enemies take 35% as much Fire damage."
+      },
+      "slot": "trinket",
+      "kind": "ap_splash"
+    },
+    "Eleven Minutes": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 12,
+        "icd": 6,
         "apply_effect": {
-          "effect_id": "item_an_afternoon_off",
-          "name": "An Afternoon Off",
+          "effect_id": "item_making_up_time",
+          "name": "Making Up Time",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "spell_power": 54
+            "haste": 54
           },
           "on_target": false
         },
-        "describe": "Your damaging spells have a chance to grant 54 spell power for 3 turns."
+        "describe": "Your critical strikes have a chance to grant 54 Haste Rating for 3 turns."
       },
       "slot": "trinket",
-      "kind": "sp_proc"
+      "kind": "ap_haste"
     },
-    "Boomstick's One Last Shell": {
+    "Tooth From the Third Row": {
       "proc": {
         "trigger": "on_crit",
         "chance": 20,
         "icd": 4,
         "apply_effect": {
-          "effect_id": "item_one_last_shell",
-          "name": "One Last Shell",
+          "effect_id": "item_third_row",
+          "name": "Third Row",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "attack_power": 80
+            "attack_power": 76
           },
           "on_target": false
         },
-        "describe": "Your critical strikes have a chance to grant 80 attack power for 3 turns."
+        "describe": "Your critical strikes have a chance to grant 76 attack power for 3 turns."
       },
       "slot": "trinket",
       "kind": "ap_crit"
     },
-    "Eleven Minutes": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": 134
-        },
-        "name": "Terribly Sorry",
-        "describe": "Use: gain 134 attack power for 3 turns. A free action, every 10 turns."
-      },
-      "slot": "trinket",
-      "kind": "ap_use"
-    },
-    "Tooth From the Third Row": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": 126
-        },
-        "name": "Halfway Down",
-        "describe": "Use: gain 126 attack power for 3 turns. A free action, every 10 turns."
-      },
-      "slot": "trinket",
-      "kind": "ap_use"
-    },
     "Badge With No Name": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 12,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 882,
-          "stamina": 38
+      "proc": {
+        "trigger": "on_block",
+        "chance": 18,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_unnamed_watch",
+          "name": "Unnamed Watch",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb_pct_max_health": 0.06,
+          "on_target": false
         },
-        "name": "Nobody Moves",
-        "describe": "Use: gain 882 armour and 38 stamina for 3 turns. A free action, every 12 turns."
+        "describe": "When you block, you have a chance to gain a ward that absorbs 6% of your maximum health for 3 turns."
       },
       "slot": "trinket",
-      "kind": "tank_use"
+      "kind": "ward_block"
     },
     "The Merchant's Thumb": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "agility": 56
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 12,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "item_thumb_on_the_scale",
+          "name": "Thumb on the Scale",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 50
+          },
+          "on_target": false
         },
-        "name": "Pressed on the Scale",
-        "describe": "Use: gain 56 agility for 3 turns. A free action, every 10 turns."
+        "describe": "Your critical strikes have a chance to grant 50 Haste Rating for 3 turns."
       },
       "slot": "trinket",
-      "kind": "agi_use"
+      "kind": "ap_haste"
     },
     "Face It Was Practising": {
       "proc": {
@@ -2371,8 +2425,8 @@
         "chance": 10,
         "icd": 5,
         "apply_effect": {
-          "effect_id": "item_nearly_you",
-          "name": "Nearly You",
+          "effect_id": "item_nearly_a_face",
+          "name": "Nearly a Face",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
@@ -2387,32 +2441,32 @@
     },
     "Heart of Amber": {
       "proc": {
-        "trigger": "on_crit",
-        "chance": 50,
-        "icd": 3,
+        "trigger": "on_cast",
+        "chance": 8,
+        "icd": 4,
         "grant_resource": {
           "resource": "mana",
-          "pct_max": 0.03
+          "pct_max": 0.04
         },
-        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+        "describe": "Your spells have a chance to give back 4% of your mana."
       },
       "slot": "trinket",
-      "kind": "mana_crit"
+      "kind": "mana_cast"
     },
     "The Throat's First Word": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": 126
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 14,
+        "icd": 5,
+        "splash_damage": {
+          "pct": 0.35,
+          "school": "nature",
+          "max_targets": 3
         },
-        "name": "Hello",
-        "describe": "Use: gain 126 attack power for 3 turns. A free action, every 10 turns."
+        "describe": "Your critical strikes have a chance to splash: up to 3 other enemies take 35% as much Nature damage."
       },
       "slot": "trinket",
-      "kind": "ap_use"
+      "kind": "ap_splash"
     },
     "Speech-Giver's Totem": {
       "proc": {
@@ -2468,64 +2522,73 @@
       "kind": "relic_buff"
     },
     "Hello Box": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "spell_power": 87
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 5,
+        "splash_damage": {
+          "pct": 0.35,
+          "school": "nature",
+          "max_targets": 3
         },
-        "name": "Says It Again",
-        "describe": "Use: gain 87 spell power for 3 turns. A free action, every 10 turns."
+        "describe": "Your damaging spells have a chance to splash: up to 3 other enemies take 35% as much Nature damage."
       },
       "slot": "trinket",
-      "kind": "sp_use"
+      "kind": "sp_splash"
     },
     "Lock of the Forty-First Cell": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 12,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 812,
-          "stamina": 35
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_locked_in",
+          "name": "Locked In",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb_pct_max_health": 0.06,
+          "on_target": false
         },
-        "name": "Locked In",
-        "describe": "Use: gain 812 armour and 35 stamina for 3 turns. A free action, every 12 turns."
+        "describe": "When you're hit, you have a chance to gain a ward that absorbs 6% of your maximum health for 3 turns."
       },
       "slot": "trinket",
-      "kind": "tank_use"
+      "kind": "ward_hit"
     },
     "Scale-Pan of the Arbiter": {
       "proc": {
-        "trigger": "on_crit",
-        "chance": 50,
-        "icd": 3,
+        "trigger": "on_cast",
+        "chance": 8,
+        "icd": 4,
         "grant_resource": {
           "resource": "mana",
-          "pct_max": 0.03
+          "pct_max": 0.04
         },
-        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+        "describe": "Your spells have a chance to give back 4% of your mana."
       },
       "slot": "trinket",
-      "kind": "mana_crit"
+      "kind": "mana_cast"
     },
     "Blazerunner's Heel": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "agility": 50
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 16,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "item_hot_footprint",
+          "name": "Hot Footprint",
+          "effect_type": "dot",
+          "duration": 4,
+          "potency": 0,
+          "damage_school": "fire",
+          "power_coef": 0.6,
+          "on_target": true,
+          "power": "attack"
         },
-        "name": "One More Lap",
-        "describe": "Use: gain 50 agility for 3 turns. A free action, every 10 turns."
+        "describe": "Your critical strikes have a chance to leave Hot Footprint: Fire damage over 4 turns equal to 60% of your attack power."
       },
       "slot": "trinket",
-      "kind": "agi_use"
+      "kind": "ap_dot"
     },
     "Lap-Marker Totem": {
       "proc": {
@@ -2583,72 +2646,83 @@
     "Ember of the Open Roof": {
       "proc": {
         "trigger": "on_damage_cast",
-        "chance": 10,
+        "chance": 12,
         "icd": 5,
         "apply_effect": {
-          "effect_id": "item_up_and_out",
-          "name": "Up and Out",
-          "effect_type": "buff",
-          "duration": 3,
-          "stat_mods": {
-            "spell_power": 46
-          },
-          "on_target": false
+          "effect_id": "item_open_roof",
+          "name": "Open Roof",
+          "effect_type": "dot",
+          "duration": 4,
+          "potency": 0,
+          "damage_school": "fire",
+          "power_coef": 0.9,
+          "on_target": true
         },
-        "describe": "Your damaging spells have a chance to grant 46 spell power for 3 turns."
+        "describe": "Your damaging spells have a chance to leave Open Roof: Fire damage over 4 turns equal to 90% of your spell power."
       },
       "slot": "trinket",
-      "kind": "sp_proc"
+      "kind": "sp_dot"
     },
     "Tooth of King Mosh": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": 120
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 16,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "item_king_s_bite",
+          "name": "King's Bite",
+          "effect_type": "dot",
+          "duration": 4,
+          "potency": 0,
+          "damage_school": "physical",
+          "power_coef": 0.6,
+          "on_target": true,
+          "power": "attack"
         },
-        "name": "Bigger Than You",
-        "describe": "Use: gain 120 attack power for 3 turns. A free action, every 10 turns."
+        "describe": "Your critical strikes have a chance to leave King's Bite: Physical damage over 4 turns equal to 60% of your attack power."
       },
       "slot": "trinket",
-      "kind": "ap_use"
+      "kind": "ap_dot"
     },
     "Eye of the Duchess": {
       "proc": {
         "trigger": "on_damage_cast",
-        "chance": 10,
-        "icd": 5,
+        "chance": 12,
+        "icd": 6,
         "apply_effect": {
-          "effect_id": "item_she_s_seen_you",
-          "name": "She's Seen You",
+          "effect_id": "item_cold_stare",
+          "name": "Cold Stare",
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "spell_power": 48
+            "haste": 48
           },
           "on_target": false
         },
-        "describe": "Your damaging spells have a chance to grant 48 spell power for 3 turns."
+        "describe": "Your damaging spells have a chance to grant 48 Haste Rating for 3 turns."
       },
       "slot": "trinket",
-      "kind": "sp_proc"
+      "kind": "sp_haste"
     },
     "Pylon Regulator": {
-      "use": {
-        "is_instant": true,
-        "cooldown": 10,
-        "effect_type": "buff",
-        "duration": 3,
-        "stat_mods": {
-          "spell_power": 80
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "item_all_four_lit",
+          "name": "All Four Lit",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 46
+          },
+          "on_target": false
         },
-        "name": "All Four Lit",
-        "describe": "Use: gain 80 spell power for 3 turns. A free action, every 10 turns."
+        "describe": "Your damaging spells have a chance to grant 46 Haste Rating for 3 turns."
       },
       "slot": "trinket",
-      "kind": "sp_use"
+      "kind": "sp_haste"
     },
     "Libram of the Last Column": {
       "proc": {

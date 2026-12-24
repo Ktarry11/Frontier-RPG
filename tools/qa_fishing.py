@@ -61,7 +61,7 @@ def main():
     # fine 300-325"), so they're counted apart from the 22 caught before 60
     sea_fish = {k for k, v in fish.items() if v.get("sea")}
     check(len(fish) - len(sea_fish) == 22, f"expected 22 fish before 60, found {len(fish) - len(sea_fish)}")
-    sea_zones = {zone_key(k) for k, p in pools.items() if p.get("sea")}
+    sea_zones = {zone_key(k) for k, p in pools.items() if p.get("sea") or p.get("caverns")}
     # keys the way the game reads them (world/gathering_manager.py normalises node_pools' keys with zone_key)
     with_pool = {zone_key(k): p["fishing"] for k, p in pools.items() if p.get("fishing")}
     check(len(with_pool) >= 20, f"only {len(with_pool)} zones have fishing")

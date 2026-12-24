@@ -35,12 +35,12 @@ EARLIER = {
 def write():
     for cls, moves in EARLIER.items():
         path = ROOT / "data/abilities" / f"{cls}.json"
-        raw = path.read_text()
+        raw = path.read_text(encoding="utf-8")
         data = json.loads(raw)
         for a in data["abilities"]:
             if a["name"] in moves and not a.get("requires_talent"):
                 a["ranks"][0]["level_req"] = moves[a["name"]]
-        path.write_text(json.dumps(data, indent=2, ensure_ascii="\\u" in raw) + ("\n" if raw.endswith("\n") else ""))
+        path.write_text(json.dumps(data, indent=2, ensure_ascii="\\u" in raw) + ("\n" if raw.endswith("\n") else ""), encoding="utf-8")
 
 
 def main():
@@ -50,7 +50,7 @@ def main():
     for path in sorted((ROOT / "data/abilities").glob("*.json")):
         if path.stem in ("_universal", "asher_unique"):
             continue
-        got = sorted((min(r["level_req"] for r in a["ranks"]), a["name"]) for a in json.loads(path.read_text())["abilities"]
+        got = sorted((min(r["level_req"] for r in a["ranks"]), a["name"]) for a in json.loads(path.read_text(encoding="utf-8"))["abilities"]
                      if a["name"] not in PLAIN and not a.get("requires_talent"))
         early = [g for g in got if g[0] < 10]
         levels = sorted({lv for lv, _ in early} | {10})

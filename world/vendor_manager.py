@@ -89,7 +89,8 @@ class VendorNPC:
         from world.race_registry import get_zone_default_race
         self.race = race or get_zone_default_race(zone)
         self.gender = gender
-        self.appearance_variant = appearance_variant
+        from world.faces import look_of
+        self.appearance_variant = look_of(vendor_id, appearance_variant)
         self.facing = facing
 
         # Flavor line shown when the player talks to this vendor, same

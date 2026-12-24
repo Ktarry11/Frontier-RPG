@@ -6543,8 +6543,8 @@
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/silithus_quests.py).",
-        "default": 350,
-        "boss": 500,
+        "default": 250,
+        "boss": 250,
         "capstones": {},
         "zones": [],
         "also": [
@@ -6695,7 +6695,7 @@
       "quest_rep": {
         "_comment": "Every quest in the Caverns (tools/build_caverns_quests.py); dailies by capstone.",
         "default": 250,
-        "boss": 500,
+        "boss": 250,
         "capstones": {
           "lhd_running_hot": 150,
           "lhd_red_in_the_clay": 150,

@@ -54,8 +54,10 @@ How this file works:
   to at least 0.4 everywhere once a map has a sealed tile (checked 21 Dec). The fix is one line, but it re-lights
   every zone baked with sealed tiles, so it needs a before-and-after look at each.
 
-## 6. Found by the full QA sweep (21 Dec 2026: all 344 tools, one at a time)
-305 passed, 36 failed and 3 ran out of memory. What was fixed is on `docs/backlog_fixed.md`. Still open:
+## 6. Found by the full QA sweep (24 Dec 2026: all 361 checks, one at a time)
+325 passed and 36 failed. What was fixed is on `docs/backlog_fixed.md`. Still open:
+- **Buildings that stand through each other** (`qa_building_overlap`): three pairs in Orgrimmar, one in Silverpine South (Pyrewood) and
+  two tents at Grom'gol.
 - **Silverpine: 69% of quests come from town**, one point under the floor (`qa_quest_hubs`).
 - **The "????" faction has no cloth piece for a spirit tank** (`qa_unnamed_faction`). Its seller isn't in the game yet.
 - **The Tideweaver healer gives its party no mana**, unlike every other healing class (`qa_long_party_buffs`). Kyle's

@@ -100,7 +100,7 @@ def main():
     NEW = (EVL, TPB, NB)
     # shelves of a different shape, each held to its own check: the sea's two (tools/qa_sea_factions.py) and the
     # Unbroken Horn (tools/qa_unbroken_horn.py)
-    OWN_CHECK = {"deepcallers", "oaren", "unbroken_horn"}
+    OWN_CHECK = {"deepcallers", "oaren", "unbroken_horn", "the_long_hunt"}
     QMS = {**B.QM, **PR.QM, TM.FID: TM.QM_ID, SC.FID: SC.QM, LQ.FID: LQ.QM, **MGF.QM, **FMS.QM, **HBT.QM, **AET.QM, **UNJ.QM, **UNC.QM, **{m.FID: m.QM for m in NEW}}
     REVERED = {**B.REVERED, **PR.REVERED, TM.FID: TM.REVERED, SC.FID: SC.REVERED, LQ.FID: LQ.REVERED,
                **MGF.REVERED, **FMS.REVERED, **HBT.REVERED, **AET.REVERED, **UNJ.REVERED, **UNC.REVERED,

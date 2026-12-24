@@ -710,14 +710,14 @@ HEROIC_ONLY = {
     "The Moon's Dream of Itself": ("hb_mantle_of_the_second_silver", "Mantle of the Second Silver", "shoulder", "armor", "cloth", "caster",
                                    "It catches the light even when there isn't any. Lethiel says that her grandmother had a song about it.",
                                    "gear_epic_hx_reserve_cloth_shoulder"),
-    "The Other Moon": ("hb_hood_of_the_drowned_moon", "Hood of the Drowned Moon", "head", "armor", "leather", "wildheart",
+    "The Other Moon": ("hb_hood_of_the_drowned_moon", "Hood of the Drowned Moon", "head", "armor", "leather", "agility",
                        "From the front it's a hood. From behind, anybody walking after you will swear that the moon's come out.",
                        "gear_epic_hx_reserve_leather_helm"),
     # Silithus's two dungeons (22 Dec 2026)
-    "The Mayor of Tin Tamat": ("hb_kassoums_silver_chain", "Kassoum's Silver Chain", "neck", "armor", None, "tide_healer",
+    "The Mayor of Tin Tamat": ("hb_kassoums_silver_chain", "Kassoum's Silver Chain", "neck", "armor", None, "mender",
                                "Zeinabou asked for the chain back, and then she put it in your hands. She said that he'd "
                                "have wanted it to go to somebody who'd wear it out.", "gear_epic_hx_reserve_neck_2"),
-    "The Throat": ("hb_voiceless_plate", "Voiceless Pauldrons", "shoulder", "armor", "plate", "strength_haste",
+    "The Throat": ("hb_voiceless_plate", "Voiceless Pauldrons", "shoulder", "armor", "plate", "strength_crit",
                    "Black shell with no hum in it at all. You could hear a grain of sand land on them.",
                    "gear_epic_shoulder_plate_1"),
     # Un'Goro's two dungeons (21 Dec 2026)
@@ -1039,7 +1039,7 @@ def loot_spread(rows):
 
 #: capital -> (vendor id, name, race, gender, variant, facing, x, y, greeting)
 QUARTERMASTERS = {
-    "orgrimmar": ("fq_orgrimmar", "Frontier Quartermaster Gruka Ashmane", "orc", "female", 6, "down", 89, 87,
+    "orgrimmar": ("fq_orgrimmar", "Frontier Quartermaster Gruka Ashmane", "orc", "female", 6, "down", 93, 82,
                   "Every capital pays for proof that a dungeon's master fell on a heroic run, and the proof is a "
                   "Frontier Mark. Bring me enough of them and you can have anything on this shelf."),
     "undercity": ("fq_undercity", "Frontier Quartermaster Lorran Wicke", "forsaken", "male", 3, "down", 78, 74,

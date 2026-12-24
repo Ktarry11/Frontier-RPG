@@ -239,7 +239,7 @@ def check(rare_loot):
         if not CS.sprite_path(r[4]).exists() and not CS.VARIANTS.get(r[4]):
             bad.append(f"{name}'s sprite {r[4]} is not on disk")
         prev = existing.get(name)
-        if prev and prev.get("ability_kit") != kit_slug(name):
+        if prev and (prev.get("ability_kit") != kit_slug(name) or prev.get("level_range") != [r[1], r[2]]):
             bad.append(f"{name} is already a different creature in creatures.json")
         if CS.sprite_for(name, r[0]) != r[4]:
             bad.append(f"creature_sprites.py draws {name} as {CS.sprite_for(name, r[0])}, not {r[4]}")

@@ -86,7 +86,7 @@ FACTION = {
         "three days, all of them at once, and then one at a time, which they've found works better. They'd like you to have a camel. "
         "They'd also like you to know that you're the only one who's you.",
     ],
-    "quest_rep": {"_comment": "Per quest, paid by giver (tools/silithus_quests.py).", "default": 350, "boss": 500, "capstones": {},
+    "quest_rep": {"_comment": "Per quest, paid by giver (tools/silithus_quests.py).", "default": 250, "boss": 250, "capstones": {},
                   "zones": []},
     "dungeon_rep": {"_comment": "Tin Tamat and the Hive's Throat.", "per_boss": 75, "dungeons": ["Tin Tamat", "The Hive's Throat",
                                                                                                 "The Hive's Throat: The Hundred Mouths"]},

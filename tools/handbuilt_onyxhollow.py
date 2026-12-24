@@ -183,7 +183,7 @@ def dress(zone, L):
     # the hall's forecourt
     P("di_dwarf_statue", 44, 34, 5, solid="base", fraction=0.4, **D)
     P("di_dwarf_statue", 56, 34, 5, solid="base", fraction=0.4, **D)
-    P("di_rune_obelisk", 26, 32, 4, solid="base", fraction=0.3, **D)
+    P("di_rune_obelisk", 21, 32, 4, solid="base", fraction=0.3, **D)
     P("di_rune_obelisk", 74, 32, 4, solid="base", fraction=0.3, **D)
     # the smithy's yard: the working anvil, and what feeds it
     P("di_forge_anvil", FORGE[0], FORGE[1] - 1, 4, solid="base", fraction=0.4, near_ok=True, **D)

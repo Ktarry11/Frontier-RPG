@@ -85,7 +85,7 @@ FACTION = {
         "you'd got stew on the corner. On the back there's a line in somebody else's writing, very large and very untidy. It says: 'Is this the one "
         "who snores?' Pell says that it's the nearest he's ever come to remembering anybody.",
     ],
-    "quest_rep": {"_comment": "Every quest in the Caverns (tools/build_caverns_quests.py); dailies by capstone.", "default": 250, "boss": 500, "capstones": {},
+    "quest_rep": {"_comment": "Every quest in the Caverns (tools/build_caverns_quests.py); dailies by capstone.", "default": 250, "boss": 250, "capstones": {},
                   "zones": []},
     "dungeon_rep": {"_comment": "The Caverns' five (tools/build_caverns_deeps.py).", "per_boss": 75, "dungeons": ["The Makers' Yard", "The Hour That Stuck", "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Festival House", "The Ninth Generation", "The Old Drag", "The Old Drag: The First Camp"]},
     "kill_rep": {"_comment": ["What's gone sick. 10 a kill, to the standing named."],
