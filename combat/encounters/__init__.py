@@ -78,9 +78,12 @@ def _load():
     from combat.encounters import ungoro_deeps  # noqa: F401  (Un'Goro: the Hall of Sorting, the Plume's Throat, three caves)
     from combat.encounters import old_caves  # noqa: F401  (the rebuilt caves, 22 Dec 2026 on)
     from combat.encounters import hollow_below  # noqa: F401  (under the Bone Fields, 60, heroic only, three layers)
+    from combat.encounters import open_cage  # noqa: F401  (the Clutch and the Clapper)
     from combat.encounters import quiet_kingdom  # noqa: F401  (the King's Second Funeral and the Paupers' Vault)
+    from combat.encounters import undelivered  # noqa: F401  (the Dead Letter Office and the Inkwell)
     from combat.encounters import underbed  # noqa: F401  (the Pumphouse and the Long Drop)
     from combat.encounters import mythic_wings  # noqa: F401  (the eight wings that only open on a mythic run)
+    from combat.encounters import mythic_wings_2  # noqa: F401  (and the second eight)
 
 
 def scripted(name):

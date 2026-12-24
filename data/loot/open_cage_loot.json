@@ -1,0 +1,787 @@
+{
+  "_notes": "The Open Cage's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/open_cage_data.py.",
+  "Marmalade, Who's Been Watching": [
+    {
+      "name": "Collar With No Name on It",
+      "slot": "neck",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "spirit": 2,
+        "intellect": 2
+      },
+      "secondary_stats": {
+        "healing_power": 10
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oc_collar_with_no_name_on_it",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Whisker, Sharpened",
+      "slot": "main_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 57,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "oc_whisker,_sharpened"
+    },
+    {
+      "name": "Marmalade's Second-Best Fur",
+      "slot": "back",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 21,
+      "stat_template": "str_physical",
+      "item_id": "oc_marmalades_second_best_fur"
+    },
+    {
+      "name": "Greaves She Sharpened Her Claws On",
+      "slot": "legs",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 165,
+      "stat_template": "str_physical",
+      "item_id": "oc_greaves_she_sharpened_her_claws_on"
+    }
+  ],
+  "Grandmother Mite": [
+    {
+      "name": "Shell of a Purple Mite",
+      "slot": "off_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 193,
+      "block_value": 22,
+      "stat_template": "str_physical",
+      "item_id": "oc_shell_of_a_purple_mite"
+    },
+    {
+      "name": "Itching Mitts",
+      "slot": "hands",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 69,
+      "stat_template": "agi_physical",
+      "item_id": "oc_itching_mitts"
+    },
+    {
+      "name": "Mite-Silk Slippers",
+      "slot": "feet",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 8,
+        "crit_chance_spell": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 21,
+      "stat_template": "int_caster",
+      "item_id": "oc_mite_silk_slippers"
+    },
+    {
+      "name": "Swollen Garnet",
+      "slot": "ring",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oc_swollen_garnet"
+    }
+  ],
+  "The Budgie Who Stayed": [
+    {
+      "name": "Budgie's Own Bell",
+      "slot": "off_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 11
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oc_budgies_own_bell"
+    },
+    {
+      "name": "Little Mirror on a Chain",
+      "slot": "neck",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 4
+      },
+      "stat_template": "int_caster",
+      "item_id": "oc_little_mirror_on_a_chain"
+    },
+    {
+      "name": "Bright Blue Hood",
+      "slot": "head",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 55,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "oc_bright_blue_hood"
+    },
+    {
+      "name": "Bow of the Pretty Boy",
+      "slot": "ranged",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 47,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "oc_bow_of_the_pretty_boy"
+    }
+  ],
+  "The Other You": [
+    {
+      "name": "Your Other Gloves",
+      "slot": "hands",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 22,
+      "stat_template": "spi_healer",
+      "item_id": "oc_your_other_gloves",
+      "identity": "high_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Back-to-Front Breastplate",
+      "slot": "chest",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 157,
+      "stat_template": "str_int_hybrid",
+      "item_id": "oc_back_to_front_breastplate"
+    },
+    {
+      "name": "Wand of the Wrong Hand",
+      "slot": "ranged",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 7,
+        "crit_chance_spell": 2
+      },
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 47,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "oc_wand_of_the_wrong_hand"
+    },
+    {
+      "name": "Ring You Thought You'd Lost",
+      "slot": "ring",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "stat_template": "str_physical",
+      "item_id": "oc_ring_you_thought_youd_lost"
+    }
+  ],
+  "The Weaver, Who Never Finishes": [
+    {
+      "name": "Unfinished Waistcoat",
+      "slot": "chest",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 59,
+      "stat_template": "agi_physical",
+      "item_id": "oc_unfinished_waistcoat"
+    },
+    {
+      "name": "Weaver's Long Needle",
+      "slot": "main_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 7
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 51,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "oc_weavers_long_needle"
+    },
+    {
+      "name": "Sash With One End",
+      "slot": "waist",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 20,
+      "stat_template": "spi_healer",
+      "item_id": "oc_sash_with_one_end"
+    },
+    {
+      "name": "Twig-Bound Spaulders",
+      "slot": "shoulder",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 79,
+      "stat_template": "agi_physical",
+      "item_id": "oc_twig_bound_spaulders"
+    }
+  ],
+  "Auntie Magpie": [
+    {
+      "name": "Auntie's Everyday Pearls",
+      "slot": "neck",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oc_aunties_everyday_pearls"
+    },
+    {
+      "name": "Somebody's Signet",
+      "slot": "ring",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "strength": 5,
+        "agility": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "oc_somebodys_signet"
+    },
+    {
+      "name": "Silver Fish-Slice",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "oc_silver_fish_slice"
+    },
+    {
+      "name": "Buckle Collection",
+      "slot": "waist",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 4,
+        "dodge_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 103,
+      "stat_template": "str_physical",
+      "item_id": "oc_buckle_collection"
+    }
+  ],
+  "Somebody Else's Egg": [
+    {
+      "name": "Half a Shell",
+      "slot": "off_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 193,
+      "block_value": 22,
+      "stat_template": "str_physical",
+      "item_id": "oc_half_a_shell"
+    },
+    {
+      "name": "Rolling-Pin of Unusual Weight",
+      "slot": "two_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 53,
+      "weapon_damage_max": 72,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "oc_rolling_pin_of_unusual_weight"
+    },
+    {
+      "name": "Eggshell Epaulets",
+      "slot": "shoulder",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 26,
+      "stat_template": "int_caster",
+      "item_id": "oc_eggshell_epaulets"
+    },
+    {
+      "name": "Tumbled Boots",
+      "slot": "feet",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 43,
+      "stat_template": "agi_physical",
+      "item_id": "oc_tumbled_boots"
+    }
+  ],
+  "What Was Going to Be a Bird": [
+    {
+      "name": "Wrap That Hasn't Set",
+      "slot": "wrist",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 11,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 22,
+      "stat_template": "spi_healer",
+      "item_id": "oc_wrap_that_hasnt_set"
+    },
+    {
+      "name": "Golden Ladle",
+      "slot": "main_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 2
+      },
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "weapon_damage_min": 41,
+      "weapon_damage_max": 55,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "oc_golden_ladle",
+      "identity": "strength",
+      "spread_role": "phys"
+    },
+    {
+      "name": "Yolk-Stained Leggings",
+      "slot": "legs",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 105,
+      "stat_template": "str_int_hybrid",
+      "item_id": "oc_yolk_stained_leggings"
+    },
+    {
+      "name": "Robe That Was Nearly Wings",
+      "slot": "chest",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 32,
+      "stat_template": "int_caster",
+      "item_id": "oc_robe_that_was_nearly_wings"
+    }
+  ],
+  "The Cuckoo, Who's Been Fed": [
+    {
+      "name": "Beak-Hafted Greataxe",
+      "slot": "two_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "weapon_damage_min": 57,
+      "weapon_damage_max": 77,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "oc_beak_hafted_greataxe"
+    },
+    {
+      "name": "Staff for Knocking on Eggs",
+      "slot": "two_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 16,
+        "spirit": 16
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 23,
+      "weapon_damage_max": 31,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "oc_staff_for_knocking_on_eggs"
+    },
+    {
+      "name": "Cuckoo-Down Mantle",
+      "slot": "shoulder",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 14,
+        "mp5": 1
+      },
+      "armor_type": "leather",
+      "armor_value": 58,
+      "stat_template": "spi_healer",
+      "item_id": "oc_cuckoo_down_mantle"
+    },
+    {
+      "name": "Hauberk Fed on Everybody's Dinner",
+      "slot": "chest",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "armor_type": "mail",
+      "armor_value": 110,
+      "stat_template": "agi_physical",
+      "item_id": "oc_hauberk_fed_on_everybodys_dinner"
+    }
+  ],
+  "The One That Jumped": [
+    {
+      "name": "First Feather It Ever Grew",
+      "slot": "off_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 11,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "oc_first_feather_it_ever_grew"
+    },
+    {
+      "name": "Talons for Landing On",
+      "slot": "feet",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "strength": 6,
+        "agility": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 47,
+      "stat_template": "agi_physical",
+      "item_id": "oc_talons_for_landing_on"
+    },
+    {
+      "name": "Glaive of the Long Way Down",
+      "slot": "two_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 19
+      },
+      "weapon_damage_min": 57,
+      "weapon_damage_max": 77,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "oc_glaive_of_the_long_way_down"
+    },
+    {
+      "name": "Helm for Going Headfirst",
+      "slot": "head",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 139,
+      "stat_template": "str_physical",
+      "item_id": "oc_helm_for_going_headfirst"
+    }
+  ],
+  "The Clapper": [
+    {
+      "name": "Jonas's Other Hammer",
+      "slot": "two_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "oc_jonass_other_hammer"
+    },
+    {
+      "name": "Mitts That Slid All the Way Down",
+      "slot": "hands",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 45,
+      "stat_template": "agi_physical",
+      "item_id": "oc_mitts_that_slid_all_the_way_down"
+    },
+    {
+      "name": "Little Handbell",
+      "slot": "off_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 19,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oc_little_handbell"
+    },
+    {
+      "name": "Bronze-Green Bracers",
+      "slot": "wrist",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 72,
+      "stat_template": "str_int_hybrid",
+      "item_id": "oc_bronze_green_bracers"
+    }
+  ]
+}

@@ -65,7 +65,7 @@ def main():
 
     def art_on(tm, tiles):
         for lm in tm.landmarks:
-            if is_entrance_art(lm["sprite_key"]) and any(
+            if (is_entrance_art(lm["sprite_key"]) or lm.get("mythic") or lm.get("homebrew")) and any(
                     lm["anchor_x"] - 1 <= x <= lm["anchor_x"] + lm["width_tiles"]
                     and lm["anchor_y"] - 1 <= y <= lm["anchor_y"] + lm["height_tiles"] for x, y in tiles):
                 return lm

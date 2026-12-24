@@ -76,7 +76,7 @@ BLUEBELL_PATCHES = [(134, 82, 8, 9), (92, 60, 8, 6)]
 TRODDEN = [(104, 46, 16, 7), (30, 34, 10, 7)]
 LIFT, TINT = (1.0, 1.16), (0.92, 1.02, 1.06)
 NPC_POSITIONS = {
-    "ub_ferryman": (184, 100), "ub_innkeeper": (104, 40), "ub_shop": (92, 38), "ub_smith": (118, 44), "ub_fisher": (112, 50), "ub_captain": (98, 48), "ub_cook": (88, 46), "ub_teller": (122, 38),
+    "ub_ferryman": (184, 100), "ub_innkeeper": (104, 40), "ub_shop": (92, 38), "ub_smith": (118, 44), "ub_fisher": (112, 50), "ub_captain": (98, 48), "ub_cook": (88, 46), "ub_teller": (121, 48),
     "ub_mudlark": (110, 34), "ub_listener": (60, 106), "ub_deserter": (66, 40), "ub_scout": (20, 100), "ub_guard": (126, 58), "ub_bell": (96, 34), "ub_smuggler": (134, 100), "ub_naturalist": (156, 104),
 }
 SUBZONES = [

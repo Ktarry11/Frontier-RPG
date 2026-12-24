@@ -18,11 +18,44 @@ already exists - texturing a tile is additive, never a hard requirement.
 import os
 import pygame
 
+
+class _Shelf(dict):
+    """A picture cache that doesn't grow for ever. Nothing was ever let go, so a long session that walked through 140 maps was holding over a gigabyte of
+    pictures (two of the monkeys ran out of memory, 24 Dec 2026). Past its limit the oldest quarter goes, and anything that's still wanted loads again.
+    Reading it is a plain dict's, so it costs a frame nothing; only pictures count, and only pictures are ever let go."""
+
+    def __init__(self, megabytes):
+        super().__init__()
+        self.limit, self.held = megabytes * 2 ** 20, 0
+
+    @staticmethod
+    def _size(v):
+        return v.get_width() * v.get_height() * v.get_bytesize() if isinstance(v, pygame.Surface) else 0
+
+    def __setitem__(self, k, v):
+        self.held += self._size(v) - self._size(self.get(k))
+        super().__setitem__(k, v)
+        if self.held > self.limit:
+            for old in list(self):
+                if self.held <= self.limit * 0.75:
+                    break
+                if old != k and self._size(self.get(old)):
+                    del self[old]
+
+    def __delitem__(self, k):
+        self.held -= self._size(self.get(k))
+        super().__delitem__(k)
+
+    def clear(self):
+        self.held = 0
+        super().clear()
+
+
 # sheet path -> loaded pygame.Surface (raw, unscaled, convert_alpha'd)
-_sheet_cache = {}
+_sheet_cache = _Shelf(400)            # the biggest open maps' painted ground is most of 370 MB on its own, so never less than that
 
 # (sheet path, rect tuple, output tile_size) -> final scaled Surface
-_sprite_cache = {}
+_sprite_cache = _Shelf(450)
 
 
 def _load_sheet(path):

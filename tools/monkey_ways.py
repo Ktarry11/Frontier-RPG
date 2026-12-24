@@ -229,7 +229,7 @@ class Player(Monkey):
                 qm.grant_gear_choice(q, self.rng.randrange(len(choices)), p)
             except Exception:                                    # noqa: BLE001
                 self.caught(f"reward of {qid}")
-        if p.level == lv and p.experience == xp and party.copper == money and not choices and lv < 60:
+        if p.level == lv and p.experience == xp and party.copper == money and not choices and lv < 60 and not getattr(q, "repeatable", False):
             self.note("feels off", f"nothing for doing {qid}", q.title)
 
     # ---------------------------------------------------------------- seeing the world

@@ -178,7 +178,7 @@ def main():
         if region and bands.get(key(region)):
             src, b = region, bands[key(region)]
         else:
-            src, b = z, bands.get(z)
+            src, b = z, bands.get(z) or bands.get("the_" + z)       # the game's own key drops the "The"
         if b is None:
             fails.append(f"{v['vendor_id']}: zone '{z}' has no level band and no TOWN_REGION entry - "
                          f"add one, or its tier can never be checked")

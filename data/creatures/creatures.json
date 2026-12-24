@@ -48103,6 +48103,926 @@
       "is_boss": true,
       "ability_kit": "the_landlord_of_the_cheap_seats",
       "boss_multiplier": 2.4
+    },
+    "Whisper With Tusks": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "whisper_with_tusks"
+    },
+    "Quilboar at Prayer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "quilboar_at_prayer"
+    },
+    "Ear-Mite": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "ear_mite"
+    },
+    "Old Wax, Who Blocks the Way": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "old_wax,_who_blocks_the_way",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "What the Boar God Heard": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "what_the_boar_god_heard",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
+    },
+    "Voice From the Cheap Seats": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "voice_from_the_cheap_seats"
+    },
+    "Pit Hound, Retired Undefeated": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "pit_hound,_retired_undefeated"
+    },
+    "Man With a Hot Tip": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "man_with_a_hot_tip"
+    },
+    "The Bookmaker, Taking All Bets": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_bookmaker,_taking_all_bets",
+      "boss_multiplier": 2.6,
+      "mythic_only": true
+    },
+    "The Undefeated": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_undefeated",
+      "boss_multiplier": 3.0,
+      "mythic_only": true
+    },
+    "Little Cloud, Up Past Its Bedtime": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "little_cloud,_up_past_its_bedtime"
+    },
+    "Night Nurse, Third Shift": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "night_nurse,_third_shift"
+    },
+    "Tantrum": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tantrum"
+    },
+    "Matron Volta, Who Raises Them": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "matron_volta,_who_raises_them",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "The Runt of the Storm": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_runt_of_the_storm",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
+    },
+    "Whetted Shade": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "whetted_shade"
+    },
+    "Orc Who Tried to Lift It": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "orc_who_tried_to_lift_it"
+    },
+    "Spark Off the Edge": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "spark_off_the_edge"
+    },
+    "The Stone That Does the Edge": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_stone_that_does_the_edge",
+      "boss_multiplier": 3.0,
+      "mythic_only": true
+    },
+    "The Axe That Was Here First": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_axe_that_was_here_first",
+      "boss_multiplier": 3.0,
+      "mythic_only": true
+    },
+    "Substitute's Substitute": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "substitutes_substitute"
+    },
+    "Homework, Unmarked": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "homework,_unmarked"
+    },
+    "Chair With Opinions": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "chair_with_opinions"
+    },
+    "The Supply Teacher": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_supply_teacher",
+      "boss_multiplier": 2.6,
+      "mythic_only": true
+    },
+    "The Inspector of Schools": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_inspector_of_schools",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "Annotation": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "annotation"
+    },
+    "Scale Figure": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "scale_figure"
+    },
+    "Rubbed-Out Wall": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "rubbed_out_wall"
+    },
+    "The Draughtsman's First Mistake": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_draughtsmans_first_mistake",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "The Ring Nobody Built": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_ring_nobody_built",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
+    },
+    "Mourner You've Never Met": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "mourner_youve_never_met"
+    },
+    "Wreath in the Shape of You": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "wreath_in_the_shape_of_you"
+    },
+    "Sexton With a Tape Measure": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sexton_with_a_tape_measure"
+    },
+    "The Undertaker, Measuring You": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_undertaker,_measuring_you",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "Your Own Good Self": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "your_own_good_self",
+      "boss_multiplier": 3.0,
+      "mythic_only": true
+    },
+    "Search Party": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "search_party"
+    },
+    "Overflow": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "overflow"
+    },
+    "Something in the Dark With a Lamp": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "something_in_the_dark_with_a_lamp"
+    },
+    "The Last Man Sent to Look": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_last_man_sent_to_look",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "Nine, Up to the Brim": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "nine,_up_to_the_brim",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
+    },
+    "Husk Weevil": {
+      "template": "beast_fast",
+      "level_range": [
+        14,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "husk_weevil"
+    },
+    "Sparrow the Size of a Pony": {
+      "template": "beast_fast",
+      "level_range": [
+        14,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "sparrow_the_size_of_a_pony"
+    },
+    "Moult-Wisp": {
+      "template": "elemental_caster",
+      "level_range": [
+        14,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "moult_wisp"
+    },
+    "Red Mite, Full": {
+      "template": "beast_fast",
+      "level_range": [
+        14,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "red_mite,_full"
+    },
+    "Water-Dish Newt": {
+      "template": "beast_large",
+      "level_range": [
+        14,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "water_dish_newt"
+    },
+    "Cat That Got In": {
+      "template": "beast_large",
+      "level_range": [
+        16,
+        18
+      ],
+      "is_boss": false,
+      "ability_kit": "cat_that_got_in"
+    },
+    "Nest-Robber": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        15,
+        17
+      ],
+      "is_boss": false,
+      "ability_kit": "nest_robber"
+    },
+    "Bird in the Mirror": {
+      "template": "elemental_caster",
+      "level_range": [
+        15,
+        17
+      ],
+      "is_boss": false,
+      "ability_kit": "bird_in_the_mirror"
+    },
+    "Bell-Gull": {
+      "template": "beast_fast",
+      "level_range": [
+        15,
+        17
+      ],
+      "is_boss": false,
+      "ability_kit": "bell_gull"
+    },
+    "Draught Under the Door": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        14,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "draught_under_the_door"
+    },
+    "Marmalade, Who's Been Watching": {
+      "template": "beast_large",
+      "level_range": [
+        18,
+        18
+      ],
+      "is_boss": true,
+      "ability_kit": "marmalade,_whos_been_watching",
+      "boss_multiplier": 1.7
+    },
+    "Grandmother Mite": {
+      "template": "beast_fast",
+      "level_range": [
+        16,
+        16
+      ],
+      "is_boss": true,
+      "ability_kit": "grandmother_mite",
+      "boss_multiplier": 1.7
+    },
+    "The Budgie Who Stayed": {
+      "template": "beast_fast",
+      "level_range": [
+        17,
+        17
+      ],
+      "is_boss": true,
+      "ability_kit": "the_budgie_who_stayed",
+      "boss_multiplier": 1.7
+    },
+    "The Other You": {
+      "template": "undead_caster",
+      "level_range": [
+        17,
+        17
+      ],
+      "is_boss": true,
+      "ability_kit": "the_other_you",
+      "boss_multiplier": 1.7
+    },
+    "Fledgling With a Big Mouth": {
+      "template": "beast_fast",
+      "level_range": [
+        15,
+        18
+      ],
+      "is_boss": false,
+      "ability_kit": "fledgling_with_a_big_mouth"
+    },
+    "Nest-Weaver": {
+      "template": "beast_fast",
+      "level_range": [
+        15,
+        18
+      ],
+      "is_boss": false,
+      "ability_kit": "nest_weaver"
+    },
+    "Egg-Tipper": {
+      "template": "beast_fast",
+      "level_range": [
+        15,
+        18
+      ],
+      "is_boss": false,
+      "ability_kit": "egg_tipper"
+    },
+    "Dribble of Yolk": {
+      "template": "elemental_caster",
+      "level_range": [
+        16,
+        18
+      ],
+      "is_boss": false,
+      "ability_kit": "dribble_of_yolk"
+    },
+    "Magpie on Commission": {
+      "template": "beast_fast",
+      "level_range": [
+        15,
+        18
+      ],
+      "is_boss": false,
+      "ability_kit": "magpie_on_commission"
+    },
+    "The Weaver, Who Never Finishes": {
+      "template": "beast_fast",
+      "level_range": [
+        15,
+        15
+      ],
+      "is_boss": true,
+      "ability_kit": "the_weaver,_who_never_finishes",
+      "boss_multiplier": 2.4
+    },
+    "Auntie Magpie": {
+      "template": "beast_fast",
+      "level_range": [
+        16,
+        16
+      ],
+      "is_boss": true,
+      "ability_kit": "auntie_magpie",
+      "boss_multiplier": 2.4
+    },
+    "Somebody Else's Egg": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        16,
+        16
+      ],
+      "is_boss": true,
+      "ability_kit": "somebody_elses_egg",
+      "boss_multiplier": 2.4
+    },
+    "What Was Going to Be a Bird": {
+      "template": "elemental_caster",
+      "level_range": [
+        17,
+        17
+      ],
+      "is_boss": true,
+      "ability_kit": "what_was_going_to_be_a_bird",
+      "boss_multiplier": 2.4
+    },
+    "The Cuckoo, Who's Been Fed": {
+      "template": "beast_large",
+      "level_range": [
+        18,
+        18
+      ],
+      "is_boss": true,
+      "ability_kit": "the_cuckoo,_whos_been_fed",
+      "boss_multiplier": 2.7
+    },
+    "The One That Jumped": {
+      "template": "beast_fast",
+      "level_range": [
+        18,
+        18
+      ],
+      "is_boss": true,
+      "ability_kit": "the_one_that_jumped",
+      "boss_multiplier": 2.5,
+      "heroic_only": true
+    },
+    "Leftover Note": {
+      "template": "elemental_caster",
+      "level_range": [
+        14,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "leftover_note"
+    },
+    "Bell-Moth": {
+      "template": "beast_fast",
+      "level_range": [
+        14,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "bell_moth"
+    },
+    "The Clapper": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        17,
+        17
+      ],
+      "is_boss": true,
+      "ability_kit": "the_clapper",
+      "boss_multiplier": 2.4
+    },
+    "Loose Leaf": {
+      "template": "elemental_caster",
+      "level_range": [
+        24,
+        26
+      ],
+      "is_boss": false,
+      "ability_kit": "loose_leaf"
+    },
+    "Postman's Dog": {
+      "template": "beast_large",
+      "level_range": [
+        24,
+        27
+      ],
+      "is_boss": false,
+      "ability_kit": "postmans_dog"
+    },
+    "Gum-Stuck Spider": {
+      "template": "beast_fast",
+      "level_range": [
+        24,
+        26
+      ],
+      "is_boss": false,
+      "ability_kit": "gum_stuck_spider"
+    },
+    "Stamp-Moth": {
+      "template": "beast_fast",
+      "level_range": [
+        24,
+        26
+      ],
+      "is_boss": false,
+      "ability_kit": "stamp_moth"
+    },
+    "Small-Print Imp": {
+      "template": "elemental_caster",
+      "level_range": [
+        25,
+        27
+      ],
+      "is_boss": false,
+      "ability_kit": "small_print_imp"
+    },
+    "Something He Crossed Out": {
+      "template": "elemental_caster",
+      "level_range": [
+        25,
+        28
+      ],
+      "is_boss": false,
+      "ability_kit": "something_he_crossed_out"
+    },
+    "Runny Blot": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        25,
+        28
+      ],
+      "is_boss": false,
+      "ability_kit": "runny_blot"
+    },
+    "Junk Mailer": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        26,
+        28
+      ],
+      "is_boss": false,
+      "ability_kit": "junk_mailer"
+    },
+    "Parcel That Bites": {
+      "template": "beast_large",
+      "level_range": [
+        26,
+        29
+      ],
+      "is_boss": false,
+      "ability_kit": "parcel_that_bites"
+    },
+    "Wrong Address": {
+      "template": "undead_caster",
+      "level_range": [
+        26,
+        29
+      ],
+      "is_boss": false,
+      "ability_kit": "wrong_address"
+    },
+    "Rex, Who's Had Nine Postmen": {
+      "template": "beast_large",
+      "level_range": [
+        27,
+        27
+      ],
+      "is_boss": true,
+      "ability_kit": "rex,_whos_had_nine_postmen",
+      "boss_multiplier": 1.7
+    },
+    "The Smudge": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        28,
+        28
+      ],
+      "is_boss": true,
+      "ability_kit": "the_smudge",
+      "boss_multiplier": 1.7
+    },
+    "First Edition": {
+      "template": "elemental_caster",
+      "level_range": [
+        26,
+        26
+      ],
+      "is_boss": true,
+      "ability_kit": "first_edition",
+      "boss_multiplier": 1.7
+    },
+    "Aunt Lavinia, Who Only Writes for Money": {
+      "template": "undead_caster",
+      "level_range": [
+        29,
+        29
+      ],
+      "is_boss": true,
+      "ability_kit": "aunt_lavinia,_who_only_writes_for_money",
+      "boss_multiplier": 1.7
+    },
+    "Sorting Clerk, Night Shift": {
+      "template": "undead_caster",
+      "level_range": [
+        26,
+        29
+      ],
+      "is_boss": false,
+      "ability_kit": "sorting_clerk,_night_shift"
+    },
+    "Second-Class Porter": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        26,
+        29
+      ],
+      "is_boss": false,
+      "ability_kit": "second_class_porter"
+    },
+    "Paper Cut": {
+      "template": "elemental_caster",
+      "level_range": [
+        27,
+        29
+      ],
+      "is_boss": false,
+      "ability_kit": "paper_cut"
+    },
+    "Red-Ink Man": {
+      "template": "humanoid_caster",
+      "level_range": [
+        27,
+        29
+      ],
+      "is_boss": false,
+      "ability_kit": "red_ink_man"
+    },
+    "Flock of Final Reminders": {
+      "template": "beast_fast",
+      "level_range": [
+        27,
+        29
+      ],
+      "is_boss": false,
+      "ability_kit": "flock_of_final_reminders"
+    },
+    "Something for You to Sign For": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        27,
+        27
+      ],
+      "is_boss": true,
+      "ability_kit": "something_for_you_to_sign_for",
+      "boss_multiplier": 2.4
+    },
+    "The Franking Machine": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        27,
+        27
+      ],
+      "is_boss": true,
+      "ability_kit": "the_franking_machine",
+      "boss_multiplier": 2.4
+    },
+    "A Strongly Worded Letter": {
+      "template": "elemental_caster",
+      "level_range": [
+        28,
+        28
+      ],
+      "is_boss": true,
+      "ability_kit": "a_strongly_worded_letter",
+      "boss_multiplier": 2.4
+    },
+    "The Poison Pen": {
+      "template": "elemental_caster",
+      "level_range": [
+        29,
+        29
+      ],
+      "is_boss": true,
+      "ability_kit": "the_poison_pen",
+      "boss_multiplier": 2.4
+    },
+    "The Postmaster General": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        30,
+        30
+      ],
+      "is_boss": true,
+      "ability_kit": "the_postmaster_general",
+      "boss_multiplier": 2.7
+    },
+    "The Chain Letter": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        30,
+        30
+      ],
+      "is_boss": true,
+      "ability_kit": "the_chain_letter",
+      "boss_multiplier": 2.5,
+      "heroic_only": true
+    },
+    "Bottled Ink": {
+      "template": "elemental_caster",
+      "level_range": [
+        25,
+        27
+      ],
+      "is_boss": false,
+      "ability_kit": "bottled_ink"
+    },
+    "Pen-Chewer": {
+      "template": "beast_fast",
+      "level_range": [
+        25,
+        27
+      ],
+      "is_boss": false,
+      "ability_kit": "pen_chewer"
+    },
+    "The Last Drop": {
+      "template": "elemental_caster",
+      "level_range": [
+        28,
+        28
+      ],
+      "is_boss": true,
+      "ability_kit": "the_last_drop",
+      "boss_multiplier": 2.4
     }
   }
 }

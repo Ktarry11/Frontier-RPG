@@ -73,6 +73,11 @@ def check(S, D, DD, ros, kits, loot, rows):
     existing = json.loads(S.CREATURES.read_text(encoding="utf-8"))["creatures"]
     from entities.monster import get_templates
     known = set(get_templates())
+    # somebody else's creature of the same name, wherever it stands (two of the second eight would have been written over old bosses, 24 Dec 2026)
+    enc = json.loads(S.ENCOUNTERS.read_text(encoding="utf-8"))["zones"]
+    theirs = {n for z in enc.values() for f, c in (z.get("caves") or {}).items() if f not in D.FLOORS for n in c.get("creatures", {})}
+    theirs |= {n for z in enc.values() for s in [z.get("open_zone") or {}, *(z.get("subzones") or {}).values()] for n in s.get("creatures", {})}
+    bad += [f"{n} is somebody already" for n in ros if n in theirs]
     for n, r in ros.items():
         if n in existing and existing[n].get("ability_kit") != S.kit_slug(n):
             bad.append(f"{n} already exists elsewhere")

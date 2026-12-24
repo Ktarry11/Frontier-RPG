@@ -602,6 +602,18 @@ QUIET_KINGDOM = {
     "glows": {"strength": 0.95},
     "light": {"layer": "light_moonlight", "strength": 0.2, "breathe": 0.1},
 }
+#: the Open Cage: it's always a bright morning, and there's fluff about (24 Dec 2026)
+OPEN_CAGE = {
+    "shade": {"layer": "shade_cloud_shadows", "strength": 0.14, "tile": 20, "drift": (2.0, 0.8)},
+    "weather": [{"layer": "atm_fireflies", "strength": 0.14, "floor": 0.05, "tile": 18, "speed": (2, 1)}],
+    "glows": {"strength": 0.5},
+}
+#: the Undelivered: a pale afternoon, with a wind along the ground (24 Dec 2026)
+UNDELIVERED = {
+    "shade": {"layer": "shade_cloud_shadows", "strength": 0.16, "tile": 18, "drift": (4.0, 1.0)},
+    "weather": [{"layer": "atm_ground_fog", "strength": 0.12, "floor": 0.05, "tile": 18, "speed": (9, 1), "parallax": 1.0}],
+    "glows": {"strength": 0.7},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:

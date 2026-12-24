@@ -12955,24 +12955,6 @@
         "chance": 0.75
       }
     ],
-    "Reed Lurker": [
-      {
-        "item_id": "ubq_reed",
-        "name": "Upside-Down Reed",
-        "category": "quest",
-        "description": "It grows down out of the roof with its roots in the river. If you turn it over then the water runs back up it.",
-        "chance": 0.75
-      }
-    ],
-    "Runaway Puddle": [
-      {
-        "item_id": "ubq_river_drop",
-        "name": "Drop That Won't Dry",
-        "category": "quest",
-        "description": "A single fat drop of the Southfury. It rolls round your palm, and it always ends up on the side that's nearest the roof.",
-        "chance": 0.75
-      }
-    ],
     "Razormane Dowser": [
       {
         "item_id": "ubq_stick",
@@ -12988,15 +12970,6 @@
         "name": "Clocking-In Card",
         "category": "quest",
         "description": "It's got a name on it, and a hundred and six shifts in a row, and no gaps.",
-        "chance": 0.75
-      }
-    ],
-    "Pump Hand": [
-      {
-        "item_id": "ubq_valve_key",
-        "name": "Valve Key",
-        "category": "quest",
-        "description": "A brass key with a square end. There's a number stamped on it, and somebody's scratched 'righty tighty' on the other side.",
         "chance": 0.75
       }
     ],
@@ -13019,57 +12992,12 @@
         "starts_quest_id": "ub_still_wet"
       }
     ],
-    "Queue Jumper": [
-      {
-        "item_id": "qkq_ticket",
-        "name": "Somebody Else's Ticket",
-        "category": "quest",
-        "description": "A bit of card with a number on it. It's been snatched, and there's a thumb still holding on to the corner.",
-        "chance": 0.75
-      }
-    ],
-    "Loose Page of the Guest List": [
-      {
-        "item_id": "qkq_page",
-        "name": "Page of the Guest List",
-        "category": "quest",
-        "description": "It's all names, in a lovely hand, and there's a little tick by every one of them who came.",
-        "chance": 0.75
-      }
-    ],
     "Restless Pauper": [
       {
         "item_id": "qkq_peg",
         "name": "Wooden Grave Peg",
         "category": "quest",
         "description": "It's a peg with a notch in it. Nell cut a different notch for everybody.",
-        "chance": 0.75
-      }
-    ],
-    "Salt-Tear Wisp": [
-      {
-        "item_id": "qkq_tear",
-        "name": "Tear, Slightly Used",
-        "category": "quest",
-        "description": "It's round, and cold, and it was cried by a professional.",
-        "chance": 0.75
-      }
-    ],
-    "Hearse Horse": [
-      {
-        "item_id": "qkq_plume",
-        "name": "Black Plume",
-        "category": "quest",
-        "description": "It's a black ostrich feather off the top of a horse. It nods when you walk.",
-        "chance": 0.75
-      }
-    ],
-    "Court Crow": [
-      {
-        "item_id": "qkq_button",
-        "name": "Button Awarded by a Crow",
-        "category": "quest",
-        "description": "It's brass. It was given as evidence, and then it was stolen, and then it was given as evidence again.",
         "chance": 0.75
       }
     ],
@@ -13091,15 +13019,6 @@
         "chance": 0.75
       }
     ],
-    "Tenant in Arrears": [
-      {
-        "item_id": "qkq_rent",
-        "name": "Rent Money",
-        "category": "quest",
-        "description": "It's two buttons, a tooth and a farthing, wrapped up in a bit of blanket.",
-        "chance": 0.75
-      }
-    ],
     "Funeral Tout": [
       {
         "item_id": "qkq_invoice",
@@ -13108,6 +13027,80 @@
         "description": "It's for one funeral, second hand. It's made out to 'His Majesty', and it's got three hundred years of late fees on it.",
         "chance": 0.25,
         "starts_quest_id": "qk_second_hand"
+      }
+    ],
+    "Husk Weevil": [
+      {
+        "item_id": "ocq_whole_kernel",
+        "name": "Kernel With No Hole in It",
+        "category": "quest",
+        "description": "The weevil hadn't got round to it yet.",
+        "chance": 0.75
+      }
+    ],
+    "Moult-Wisp": [
+      {
+        "item_id": "ocq_down",
+        "name": "Handful of Her Down",
+        "category": "quest",
+        "description": "You can't feel it. You have to look to see if you're still holding it.",
+        "chance": 0.75
+      }
+    ],
+    "Magpie on Commission": [
+      {
+        "item_id": "ocq_spoon",
+        "name": "Husk Christening Spoon",
+        "category": "quest",
+        "description": "It's got a little sunflower on the end, and somebody's initials.",
+        "chance": 0.75
+      }
+    ],
+    "Nest-Robber": [
+      {
+        "item_id": "ocq_ring_tag",
+        "name": "Tag Off Somebody's Leg",
+        "category": "quest",
+        "description": "It's a brass ring, and it's big enough to wear as a belt. There's writing round the inside of it.",
+        "chance": 0.25,
+        "starts_quest_id": "oc_if_found"
+      }
+    ],
+    "Loose Leaf": [
+      {
+        "item_id": "unq_blank",
+        "name": "Blank Sheet",
+        "category": "quest",
+        "description": "There's nothing on it. It's been waiting for somebody to think of something.",
+        "chance": 0.75
+      }
+    ],
+    "Sorting Clerk, Night Shift": [
+      {
+        "item_id": "unq_blue_letter",
+        "name": "Small Blue Envelope",
+        "category": "quest",
+        "description": "It's addressed to 'Arthur, on the Bench'. It's been opened, and it's been stuck back down again very carefully.",
+        "chance": 0.75
+      }
+    ],
+    "Stamp-Moth": [
+      {
+        "item_id": "unq_penny_red",
+        "name": "Penny Red, Unlicked",
+        "category": "quest",
+        "description": "It's got a very small king on it, and he looks surprised.",
+        "chance": 0.75
+      }
+    ],
+    "Wrong Address": [
+      {
+        "item_id": "unq_chain",
+        "name": "Letter That Says to Send It On",
+        "category": "quest",
+        "description": "It says that a man called Desmond threw this away, and his cow fell over. It's been copied out seven times in seven different hands.",
+        "chance": 0.25,
+        "starts_quest_id": "un_break_the_chain"
       }
     ],
     "Haldarr Felsworn": [

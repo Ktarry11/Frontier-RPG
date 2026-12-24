@@ -107,6 +107,8 @@ class QuestManager:
                 alt_targets=o.get("alt_targets"),
                 topics=o.get("topics"),
                 label=o.get("label"),
+                spots=o.get("spots"),
+                wrong=o.get("wrong"),
             )
             for o in q_def["objectives"]
         ]
@@ -782,6 +784,13 @@ class QuestManager:
                 continue
             advanced = False
             for objective in quest.objectives:
+                if objective.objective_type == ObjectiveType.STEPS:
+                    if not objective.is_complete() and same_zone(objective.zone, zone):
+                        said = objective.step_at(x, y)
+                        if said:
+                            self.__dict__.setdefault("step_lines", []).append(said)     # ui/screens/overworld_screen.py says it
+                        advanced = advanced or objective.is_complete()
+                    continue
                 if objective.objective_type != ObjectiveType.EXPLORE:
                     continue
                 if objective.target_x is None or not same_zone(objective.target, zone):

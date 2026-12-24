@@ -1694,6 +1694,8 @@ class QuestDialogScreen(BaseScreen):
                 _label = field(obj, "label")
                 out.append(_label.rstrip(".") + "." if _label else
                            (f"Win the fight at {where}." if where else "Win the fight."))
+            elif kind == "steps":
+                out.append((field(obj, "label") or "Do what you were asked to").rstrip(".") + ".")
             elif kind == "explore":
                 where = field(obj, "zone") or name
                 # Zones are stored as ids ("northern_tanaris"); title-case

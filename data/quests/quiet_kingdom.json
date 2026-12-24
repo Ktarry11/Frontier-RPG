@@ -200,15 +200,21 @@
       "zone": "quiet_kingdom",
       "level_min": 12,
       "level_max": 14,
-      "description": "I keep this end, and Usher Pinnock keeps the other, and we've never met. We send notes. It takes about a week, because everybody has to pass it along and they all like to read it. His last one said, 'Something's wrong at the front.' That's all, and somebody had drawn a cat on it. You've got legs. Walk the length of it for me, would you, and keep the jumpers off as you go. A Queue Jumper won't listen to me. I've got a rope, and I've got a very firm voice, and I've been dead for a hundred and sixty years.",
+      "description": "I keep this end, and Usher Pinnock keeps the other, and we've never met. We send notes. It takes about a week, because everybody has to pass it along and they all like to read it. His last one said, 'Something's wrong at the front.' That's all, and somebody had drawn a cat on it. You've got legs. Walk the length of it for me, would you? There's been some shoving, about halfway to the village. I've got a rope, and I've got a very firm voice, and a Queue Jumper doesn't listen to either of them. If you see a Queue Jumper on your way, then put him out of the line. He won't mind, once it's done. It's the not knowing that makes them shove.",
       "objectives": [
+        {
+          "type": "fight",
+          "target": "qk_a_shove",
+          "count": 1,
+          "label": "See to the shoving in the Long Wait, between the Back of the Queue and Kingswake"
+        },
         {
           "type": "explore",
           "target": "quiet_kingdom",
           "target_x": 186,
           "target_y": 113,
           "radius": 6,
-          "label": "Walk the queue to the other end, and find Usher Pinnock"
+          "label": "Walk on to the other end, and find Usher Pinnock"
         },
         {
           "type": "kill",
@@ -299,22 +305,17 @@
       "zone": "quiet_kingdom",
       "level_min": 13,
       "level_max": 15,
-      "description": "I'm not a clever man, but I know a nose. So I started to write down what else was wrong. The mourners get paid. The crown's paper. And there's a sort of person going up and down the queue now, a Funeral Tout, and he'll sell you a better place, and a wreath, and a go on the bell. Who pays for that? Who's it paid to? Go up the avenue to the King's Door and see who's about. If you can lay your hands on the guest list, that's the thing. The real one's got everybody on it who was ever invited, and it blew away in the wind.",
+      "description": "I'm not a clever man, but I know a nose. I've been collecting coins off the ground here for years, and I've got four with a king on them, and they've all got different noses. One of them's him. One's his cousin, who had the throne after him, and one's the actor, because the funeral company's been minting its own. I don't know who the fourth fellow is. Osmund only had the nine days. They'd have had to make his in a hurry. Have a look at them for me, and tell me which one's the real king.",
       "objectives": [
         {
-          "type": "kill",
-          "target": "Funeral Tout",
-          "count": 6,
-          "zone": "quiet_kingdom"
-        },
-        {
-          "type": "fetch",
-          "target": "qkq_page",
-          "count": 5
+          "type": "dialogue",
+          "topics": [
+            "the_right_coin"
+          ]
         }
       ],
-      "accept_text": "The pages have been loose for so long that they've got a bit wild. Hold on to them with both hands.",
-      "turn_in_text": "These are the ones. Look at that lovely writing.\n\nAnd look here. It's the first name on the first page. 'His Majesty, Osmund.' There's no tick. He never came! We've had a funeral for three hundred years, and the king never turned up to it.",
+      "accept_text": "Mind the edges, one of them's sharp.",
+      "turn_in_text": "So that's what he looked like. It goes a bit to the left, doesn't it? He's got a kind sort of face.\n\nThen the man on that throne's nobody at all. We've had a funeral for three hundred years, and the king's never turned up to it. So where is he?",
       "next_quest_id": "qk_after_you",
       "requires_quests": [
         "qk_the_other_end"
@@ -499,7 +500,7 @@
       "zone": "quiet_kingdom",
       "level_min": 13,
       "level_max": 15,
-      "description": "Please don't tell anybody. They've waited so long, and I'm not much to look at. But I should like to know what they came to say, before it's time to go up there. Would you ask some of them for me? You needn't bother the ones who are resting. There's an old gravedigger in the Cheap Seats who'd know what the poor people wanted, because nobody else ever asked them. And there's a lady called Amity, who's good with sad people. I'd go myself, but I'd lose my place.",
+      "description": "Please don't tell anybody. They've waited so long, and I'm not much to look at. But I should like to know what they came to say, before it's time to go up there. Would you ask some of them for me? You needn't bother the ones who are resting. There's an old gravedigger in the Cheap Seats who'd know what the poor people wanted, because nobody else ever asked them. And there's a lady called Amity, who's good with sad people. I'd go myself, but I'd lose my place. I should warn you that some of the poor souls up in the Cheap Seats have got tangled together. If you meet Three to a Grave, then I'd be so grateful if you'd help them come apart.",
       "objectives": [
         {
           "type": "explore",
@@ -516,6 +517,12 @@
           "target_y": 56,
           "radius": 5,
           "label": "Ask Sister Amity what the sad ones came for"
+        },
+        {
+          "type": "kill",
+          "target": "Three to a Grave",
+          "count": 3,
+          "zone": "quiet_kingdom"
         }
       ],
       "accept_text": "If it's about the geese, then I'm very sorry about the geese.",
@@ -887,22 +894,17 @@
       "zone": "quiet_kingdom",
       "level_min": 13,
       "level_max": 15,
-      "description": "I'd like to go to bed. I'd like it more than anything in the world. But the wake goes on until the first guest goes home, and nobody will, because then they'd be the one who went first. I've had an idea, though. If I ran out of mugs then they'd have to stop. The trouble's those crows. They steal the mugs, and then they feel bad, and they bring them back! I need the birds to stop being so honest. Go up to the Crow Court and thin out the Court Crows a bit.",
+      "description": "I'd like to go to bed. I'd like it more than anything in the world. But the wake goes on until the first guest goes home, and nobody will, because then they'd be the one who went first. It needs somebody to say that it's over, somebody with authority. The crows have got a magistrate, up in the Crow Court. If he ruled on it then they'd all have to go! Go up there and put it to him. I should warn you that they always hear the other side as well, and that the other side's got beaks.",
       "objectives": [
         {
-          "type": "kill",
-          "target": "Court Crow",
-          "count": 7,
-          "zone": "quiet_kingdom"
-        },
-        {
-          "type": "fetch",
-          "target": "qkq_button",
-          "count": 3
+          "type": "fight",
+          "target": "qk_the_crow_court",
+          "count": 1,
+          "label": "Put Dorrity's case to the Crow Court, and argue it"
         }
       ],
-      "accept_text": "If one of them gives you a button then keep it. It means that you've won.",
-      "turn_in_text": "You've got three buttons! You've done better than the last magistrate we had.\n\nI've got eleven mugs left, I've counted them, and there's forty of them out there, so it won't be long, and then I'm going to lie down, and I'm going to do it with my boots on.",
+      "accept_text": "Speak up, and don't wear anything shiny.",
+      "turn_in_text": "He ruled for us? What did he say? 'One more song, and then coats.' Oh, that's fair. That's very fair.\n\nI'll give Lachlan the nod. Do you know, now that I can, I think that I'll stop up for it? Just the one song. I'd like to see who goes first.",
       "next_quest_id": null,
       "reward_exp": 920,
       "reward_gold": 3350,
@@ -981,16 +983,17 @@
       "zone": "quiet_kingdom",
       "level_min": 12,
       "level_max": 14,
-      "description": "I've got the start. 'Friends, we're here to remember a king.' It's strong, isn't it? And then I've got to say something about him, and I've had nothing for forty years. There must be somebody who knew him. They're all out there in the queue, but they've been robbed of their tickets by those Queue Jumpers, and they won't talk about anything else. Get them their tickets back. Then I'll go down the line and I'll ask them what he was like.",
+      "description": "I've got the start. 'Friends, we're here to remember a king.' It's strong, isn't it? And then I've got to say something about him, and I've had nothing for forty years. So I went down the queue yesterday, and I asked them, and I wrote it all down on the backs of my hands. Now I've got four stories, and they can't all be about the same man. He only had nine days, and he never left the kingdom. Somebody's thinking of a different king. Will you listen to them, and tell me which one I can use?",
       "objectives": [
         {
-          "type": "fetch",
-          "target": "qkq_ticket",
-          "count": 7
+          "type": "dialogue",
+          "topics": [
+            "the_pig"
+          ]
         }
       ],
-      "accept_text": "Give them back in the right order, or there'll be words.",
-      "turn_in_text": "I've asked nineteen of them! Do you know what they said? He gave up his seat for a lady with a pig.\n\nThat's it, that's the speech. 'Friends, we're here to remember a king, and he gave up his seat for a lady with a pig.' I'm going to need a bigger mug.",
+      "accept_text": "I'd wash my hands, but then I'd be back where I started.",
+      "turn_in_text": "That's it, that's the speech. 'Friends, we're here to remember a king, and he gave up his seat for a lady with a pig.'\n\nI'm going to need a bigger mug. Be quiet, everybody! I've got it! I've finally got it!",
       "next_quest_id": null,
       "reward_exp": 860,
       "reward_gold": 3100,
@@ -1066,16 +1069,36 @@
       "zone": "quiet_kingdom",
       "level_min": 12,
       "level_max": 14,
-      "description": "It wants salt. I've baked for this wake every day for thirty years, and I'll tell you a trade secret. It isn't the filling, it's the salt. There's no sea for miles, but there's a garden up there where they've been crying since before my grandad was born, and you'll never taste anything like it. It's clean, you know. It's just sad. Fetch me some of those tears off the Salt-Tear Wisps, and I'll do you a pie that'll break your heart.",
+      "description": "It wants salt. I've baked for this wake every day for thirty years, and I'll tell you a trade secret. It isn't the filling, it's the salt. There's no sea for miles, but there's a garden up there where they've been crying since before my grandad was born. There are three ponds, and they're not the same. One's sorry for somebody, one's sorry for itself, and one's only got something in its eye. Dip your finger in, and go round them. You start with the one that's at the top, then the one on the left, and you'll know when you've got the right one.",
       "objectives": [
         {
-          "type": "fetch",
-          "target": "qkq_tear",
-          "count": 6
+          "type": "steps",
+          "zone": "quiet_kingdom",
+          "label": "Taste the three ponds in the Weeping Garden, the top one first, then the left, then the right",
+          "spots": [
+            {
+              "x": 64,
+              "y": 40,
+              "text": "It's very salty, and it tastes of lilies. You think of somebody that you haven't written to.",
+              "r": 3
+            },
+            {
+              "x": 58,
+              "y": 51,
+              "text": "This one's bitter. It wants you to ask it what's the matter.",
+              "r": 3
+            },
+            {
+              "x": 71,
+              "y": 51,
+              "text": "It's clean and it's sharp, and it isn't sad at all. That's the one. You fill the jar.",
+              "r": 3
+            }
+          ]
         }
       ],
       "accept_text": "Try not to think about it, and don't tell the lady by the window.",
-      "turn_in_text": "There, look at the size of that one. She must have really liked him.\n\nA pinch, and no more than a pinch, or they all start telling you about their mothers. Here you are, and there's a hot one in the bag for the road.",
+      "turn_in_text": "It's the one that had something in its eye! It always is. You can't season a pie with grief, it goes right through the pastry.\n\nA pinch, and no more than a pinch. Here you are, and there's a hot one in the bag for the road.",
       "next_quest_id": null,
       "reward_exp": 860,
       "reward_gold": 3100,
@@ -1158,12 +1181,12 @@
       "zone": "kings_second_funeral",
       "level_min": 14,
       "level_max": 16,
-      "description": "Those are my handles that they're using in there, and they're dropping them! I can hear it from here. I made those for the first funeral, or my great-great-grandad did, and they were good for one trip up a hill with six men. They've been up and down it every day since. Those bearers are all Fourth Class, too. They only had to pass a test that they'd got two hands, and I've met one who hadn't. Go into the funeral and get my handles back off every Pallbearer, Fourth Class that you see.",
+      "description": "Those are my handles that they're using in there, and they're dropping them! I can hear it from here. My great-great-grandad made those for the first funeral, and they were good for one trip up a hill with six men. They've been up and down it every day since. Those bearers are all Fourth Class, too. They only had to pass a test that they'd got two hands, and I've met one who hadn't. There were four on the king's own coffin. Go in and get them off whichever Pallbearer, Fourth Class has got them.",
       "objectives": [
         {
           "type": "fetch",
           "target": "qkq_handle",
-          "count": 6
+          "count": 4
         }
       ],
       "accept_text": "If there's anybody on the other end, then ask them to put it down gently.",
@@ -1249,7 +1272,7 @@
         {
           "type": "fetch",
           "target": "qkq_black_silk",
-          "count": 6
+          "count": 4
         }
       ],
       "accept_text": "I'm not expecting anybody. It's only in case.",
@@ -1332,16 +1355,17 @@
       "zone": "quiet_kingdom",
       "level_min": 13,
       "level_max": 15,
-      "description": "Have you ever heard a sad tune played by a man who's bored of it? I've got half a mind to write another. The horses used to dance, did you know that? They had black plumes on, and they'd all nod in time, going up the hill, and that's where the tune comes from. It's the plumes! If I had a few of them I could nail them to a stick, and set it going, and I'd have something to keep time with. There'd be some life in it then. Groom Ley won't let me near the Hearse Horses. He says that I upset them.",
+      "description": "Have you ever heard a sad tune played by a man who's bored of it? I only know the one. My grandad taught it to me, and he'd got it off the grooms, and they'd got it off the horses, because the horses used to nod to it, going up the hill with the king. I'm sure that I've got it wrong. It's meant to be a slow march, and it won't march! I play it, and my foot goes and does something else. Will you listen to it, if I hum it? You tell me what my foot knows that I don't.",
       "objectives": [
         {
-          "type": "fetch",
-          "target": "qkq_plume",
-          "count": 6
+          "type": "dialogue",
+          "topics": [
+            "a_waltz"
+          ]
         }
       ],
-      "accept_text": "Go round the front of them. The back's where all the opinions are.",
-      "turn_in_text": "Look, it nods! One, two, three, one, two, three. It's a waltz! It was a waltz all along, and we've been playing it like a wet Tuesday.\n\nLachlan Moss, you daft old man, you've had them crying at a waltz.",
+      "accept_text": "It goes, 'dum, da-da, dum, da-da.' You can join in if you like.",
+      "turn_in_text": "It's a waltz! It was a waltz all along, and we've been playing it like a wet Tuesday.\n\nLachlan Moss, you daft old man, you've had them crying at a waltz. Get up, all of you! Get up, and take hold of somebody!",
       "next_quest_id": null,
       "reward_exp": 920,
       "reward_gold": 3350,
@@ -1422,7 +1446,7 @@
       "zone": "quiet_kingdom",
       "level_min": 13,
       "level_max": 15,
-      "description": "I've got four thousand customers, and not one of them can pick anything up. It's a challenge. So I thought to myself, what does a ghost want? They want to look at something nice. I'm going to do tours! I'll walk them round, nine at a time, and they'll be back before they've lost their place. I only need somebody to go and see if it's safe. Have a look at the ponds in the Weeping Garden, and then go and look at the big horses, and tell me what you'd pay.",
+      "description": "I've got four thousand customers, and not one of them can pick anything up. It's a challenge. So I thought to myself, what does a ghost want? They want to look at something nice. I'm going to do tours! I'll walk them round, nine at a time, and they'll be back before they've lost their place. I only need somebody to go and see if it's safe. Have a look at the ponds in the Weeping Garden, and then go and look at the big horses, and tell me what you'd pay. And you might move on a few of the Salt-Tear Wisps, because nobody's going to pay to be cried on.",
       "objectives": [
         {
           "type": "explore",
@@ -1439,6 +1463,12 @@
           "target_y": 52,
           "radius": 5,
           "label": "Look over the Last Stables"
+        },
+        {
+          "type": "kill",
+          "target": "Salt-Tear Wisp",
+          "count": 4,
+          "zone": "quiet_kingdom"
         }
       ],
       "accept_text": "Tell me if there's anywhere to sit. They can't sit, but they like to be offered.",
@@ -1520,16 +1550,22 @@
       "zone": "quiet_kingdom",
       "level_min": 12,
       "level_max": 14,
-      "description": "When I put somebody in the ground who couldn't pay for a stone, I'd cut them a peg, and I'd cut a notch in it that was only theirs. That's Joan's, with the two nicks. Then they all woke up, and the first thing they did was pull up their pegs and wave them about, and I can't blame them. But now the Restless Paupers are walking round with each other's, and nobody knows who they are any more, and it's making them ever so cross. Fetch the pegs back for me. I'll know them all. I'll put them right.",
+      "description": "When I put somebody in the ground who couldn't pay for a stone, I'd cut them a peg, and I'd cut a notch in it that was only theirs. Then they all woke up, and the first thing they did was pull up their pegs and wave them about, and I can't blame them. But now they've all got each other's, and nobody knows who they are any more, and it's making them ever so cross. Get me three off the Restless Paupers. Then you'll have to help me sort out whose is whose, because the damp's got at my book.",
       "objectives": [
         {
           "type": "fetch",
           "target": "qkq_peg",
-          "count": 7
+          "count": 3
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "joan_two"
+          ]
         }
       ],
       "accept_text": "They weren't bad people, any of them. They were only short.",
-      "turn_in_text": "That's Joan, and that's old Pritchard, and those are the twins. This one was only visiting, bless him, I never did find out who.\n\nI'll go round tonight when they've settled, and I'll say all of the names out loud. It works better than you'd think. It works on most people.",
+      "turn_in_text": "That's right, that's all of them. That's Joan, and that's Pritchard, and that's the fellow who was only visiting.\n\nI'll go round tonight when they've settled, and I'll say all of the names out loud. It works better than you'd think. It works on most people.",
       "next_quest_id": "qk_rents_due",
       "reward_exp": 860,
       "reward_gold": 3100,
@@ -1607,22 +1643,23 @@
       "zone": "paupers_vault",
       "level_min": 13,
       "level_max": 15,
-      "description": "I dug that vault, and I never charged a penny for it. Now there's a man in there with a crowbar and a ledger, and he isn't even dead! He's telling them that it's so much a night for the bottom bunk, and more for the top, and extra if you've got feet. They're handing over their buttons, because they think that it's still like that. They think it's always going to be like that. Go down the Paupers' Vault. Get back what he's taken off every Tenant in Arrears, and then go up to his office and have a word with The Landlord of the Cheap Seats.",
+      "description": "I dug that vault, and I never charged a penny for it. Now there's a man in there with a crowbar and a ledger, and he isn't even dead! He's telling them that it's so much a night for the bottom bunk, and more for the top, and extra if you've got feet. They're handing over their buttons, because they think that it's still like that. They think it's always going to be like that. Go down the Paupers' Vault, all the way up to his office, and have a word with The Landlord of the Cheap Seats. He's got the worst of them working for him, too, for a better bunk. There's a Tenant in Arrears behind every curtain, and they'll have a slat in their hand. Let some of them rest, on your way up.",
       "objectives": [
-        {
-          "type": "fetch",
-          "target": "qkq_rent",
-          "count": 5
-        },
         {
           "type": "kill_boss",
           "target": "The Landlord of the Cheap Seats",
           "count": 1,
           "zone": "paupers_vault"
+        },
+        {
+          "type": "kill",
+          "target": "Tenant in Arrears",
+          "count": 5,
+          "zone": "paupers_vault"
         }
       ],
       "accept_text": "Have as many words as you like. I'd use a shovel.",
-      "turn_in_text": "Two buttons and a tooth. He took a tooth off somebody.\n\nI'll take it all back down there, and I'll tell them that the rent's paid up. They'll want to know how long for. I'm going to say 'for good', and I'm going to stop there until they believe me.",
+      "turn_in_text": "He'd got a jar of teeth? He took their teeth off them?\n\nI'll take it all back down there, and I'll tell them that the rent's paid up. They'll want to know how long for. I'm going to say 'for good', and I'm going to stop there until they believe me.",
       "next_quest_id": null,
       "requires_quests": [
         "qk_pegs"
@@ -1703,23 +1740,17 @@
       "zone": "quiet_kingdom",
       "level_min": 13,
       "level_max": 15,
-      "description": "I used to come here for the quiet. It's a lovely garden, and I'd sit by the little pond, and there'd be nine stone ladies looking sad, and I'd eat my sandwich. Then one of them started, and it set off the ponds, and there's a Salt-Tear Wisp behind every bush. I thought it was rain. Now they've all got it, and they've come down off their plinths, and they'll follow you about and lean on you. It's a Weeping Statue, dear, and it weighs two tons. They don't mean you any harm at all, and they've broken Mister Ley's foot. Would you put some of them back to rest?",
+      "description": "I used to come here for the quiet. It's a lovely garden, and I'd sit by the little pond, and there'd be nine stone ladies looking sad, and I'd eat my sandwich. Then one of them started. Now they've all got it, and they'll follow you about and lean on you, and each of them weighs two tons. People keep trying to cheer them up. It makes them worse! There's one just behind you now, dear, don't look round. I think that there's a right thing to do, and I don't think that it's a clever one. What would you do?",
       "objectives": [
         {
-          "type": "kill",
-          "target": "Weeping Statue",
-          "count": 6,
-          "zone": "quiet_kingdom"
-        },
-        {
-          "type": "kill",
-          "target": "Salt-Tear Wisp",
-          "count": 4,
-          "zone": "quiet_kingdom"
+          "type": "dialogue",
+          "topics": [
+            "sit_with_her"
+          ]
         }
       ],
-      "accept_text": "Don't say anything kind to them. I did that, and that's how it started.",
-      "turn_in_text": "Thank you, dear. Listen, you can hear the water now.\n\nIt isn't grief, you know, with those hired ladies. I've sat with people who were grieving, and it's much quieter than that. Mostly they want to know if they've left the stove on.",
+      "accept_text": "She won't bite, she hasn't got the teeth.",
+      "turn_in_text": "There, she's stopped. You can hear the water now.\n\nIt's not a thing that you fix, is it? I've sat with a great many people, and I don't think that I've ever said anything worth hearing. Mostly they want to know if they've left the stove on. I'm going to go and tell the others that they needn't be funny any more.",
       "next_quest_id": null,
       "reward_exp": 920,
       "reward_gold": 3350,
@@ -1802,19 +1833,13 @@
       "zone": "quiet_kingdom",
       "level_min": 14,
       "level_max": 16,
-      "description": "I've got the brush, I've got the oats, and I've got forty horses who'd give me their hooves as sweet as you like. What I haven't got is a way past the lads. They were my grandfather's grooms, and he told them that nobody was to touch those horses until he got back, and then he went and died in Brill. So a Night Groom sees me coming and out comes the pitchfork. I'm his grandson! I've got his ears! And now and then there's a Hearse Horse that's got a taste for it as well. Clear me a way in, and I'll do the rest.",
+      "description": "I've got the brush, I've got the oats, and I've got forty horses who'd give me their hooves as sweet as you like. What I haven't got is a way past the lads. They were my grandfather's grooms, and he told them that nobody was to touch those horses until he got back, and then he went and died in Brill. So a Night Groom sees me coming and out comes the pitchfork. I'm his grandson! I've got his ears! Go up to the big stall and knock, and keep them busy. I'll slip in behind you with the brush.",
       "objectives": [
         {
-          "type": "kill",
-          "target": "Night Groom",
-          "count": 6,
-          "zone": "quiet_kingdom"
-        },
-        {
-          "type": "kill",
-          "target": "Hearse Horse",
-          "count": 4,
-          "zone": "quiet_kingdom"
+          "type": "fight",
+          "target": "qk_the_stable_door",
+          "count": 1,
+          "label": "Knock at the big stall in the Last Stables, and keep the grooms busy"
         }
       ],
       "accept_text": "Leave the big red one in the end stall. That one's never been ridden, and there's a reason.",
@@ -1893,7 +1918,7 @@
       "zone": "quiet_kingdom",
       "level_min": 12,
       "level_max": 14,
-      "description": "I've got a gentleman who went off to stretch his legs in eleven-something, and he asked me to hold his place, and he hasn't come back. I don't like it. I've never lost one. He said that he was only going up to the Crow Court to see about a button, and he'd be twenty minutes. Would you go and look for him? He's tall, and he's see-through, and he's got a dog.",
+      "description": "I've got a gentleman who went off to stretch his legs in eleven-something, and he asked me to hold his place, and he hasn't come back. I don't like it. I've never lost one. He said that he was only going up to the Crow Court to see about a button, and he'd be twenty minutes. Would you go and look for him? He's tall, and he's see-through, and he's got a dog. The Court Crows will have a go at you for walking in without a button. You'd better show some of them the way out first.",
       "objectives": [
         {
           "type": "explore",
@@ -1902,6 +1927,12 @@
           "target_y": 60,
           "radius": 5,
           "label": "Look for a tall gentleman with a dog, in the Crow Court"
+        },
+        {
+          "type": "kill",
+          "target": "Court Crow",
+          "count": 5,
+          "zone": "quiet_kingdom"
         }
       ],
       "accept_text": "If he's not coming back then I need to know, because there's a lady behind him who's been very good about the gap.",
@@ -1984,17 +2015,17 @@
       "zone": "quiet_kingdom",
       "level_min": 12,
       "level_max": 14,
-      "description": "Can I be honest with you? I'm not dead. I know that I ought to be, but I had nothing on, and I saw a queue. You don't leave a queue once you've put a year into it, do you? Only now there's these pages blowing about off the guest list, and they go down the line looking for anybody who isn't written on them, and they've got me twice. It's like being slapped by a bill. Get rid of a few for me, would you? Any Loose Page of the Guest List will do. I only want to see what's at the front.",
+      "description": "Can I be honest with you? I'm not dead. I know that I ought to be, but I had nothing on, and I saw a queue. You don't leave a queue once you've put a year into it, do you? Only now there's these pages blowing about off the guest list, and they go down the line looking for anybody who isn't written on them, and there's a lot of them coming this way. Just stand here with me, would you? If there's two of us who aren't on the list, then it might get confused.",
       "objectives": [
         {
-          "type": "kill",
-          "target": "Loose Page of the Guest List",
-          "count": 7,
-          "zone": "quiet_kingdom"
+          "type": "fight",
+          "target": "qk_not_on_the_list",
+          "count": 1,
+          "label": "Stand with Barnaby in the Short Wait until the guest list's been round"
         }
       ],
       "accept_text": "If anybody asks, I'm with my aunt.",
-      "turn_in_text": "That's a lot better. I haven't been able to stand up straight since Tuesday.\n\nI've been thinking about what I'll say to him, when I get in there. I was going to ask for some money. But everybody else in this line's got something nice to say, so I think I'll just tell him that I had a very good time waiting.",
+      "turn_in_text": "That's better out than in. I've had a page round my neck since Tuesday.\n\nThey'll be back, though. It's no good, is it? Either I tell them all that I'm alive, or I've got to look a good bit deader than this. I don't know which. What do you think? You've got an honest face, and I've never known what to do with one.",
       "next_quest_id": null,
       "reward_exp": 860,
       "reward_gold": 3100,
@@ -2061,6 +2092,923 @@
           "required_level": 12,
           "sell_price": 373,
           "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_04"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_tell_them",
+      "title": "Tell Them",
+      "giver_npc_id": "qk_pusher",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 15,
+      "description": "You think that I should own up. I was afraid of that. There's a lady three behind me who's told me all about her sister, and I made up a sister so that I'd have something to say back. I've grown very fond of my sister. But you're right, and I'd sooner that you did it. Go and tell the Warden, back at the other end. She'll have to pass it up the line. By the time it's got to here I'll have thought of what to do with my face.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "qkq_confession",
+          "count": 1,
+          "label": "Take Barnaby's confession to Queue-Warden Hesper Lisle, at the Back of the Queue"
+        }
+      ],
+      "accept_text": "Tell her that I'm sorry about the sister.",
+      "turn_in_text": "'I'm alive, and I'm sorry, and her name was going to be Winifred.' Well, there it is. I'll pass it along.\n\nDo you know what they'll say? They'll say, 'We know, dear.' He eats sandwiches. He's got a cough. They've been keeping his place for him all this time, and nobody liked to mention it.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "qk_warden",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "qkq_confession",
+            "name": "Barnaby's Confession",
+            "description": "It's on the back of a pie wrapper. He's crossed out 'dead' four times.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "qk_near_it"
+      ],
+      "excludes_quests": [
+        "qk_a_bit_deader"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Living Spaulders",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 54,
+          "required_level": 12,
+          "sell_price": 622,
+          "identity": "hunter",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Living Pauldrons",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 81,
+          "required_level": 12,
+          "sell_price": 622,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Living Pendant",
+          "slot": "neck",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 466,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_a_bit_deader",
+      "title": "A Bit Deader",
+      "giver_npc_id": "qk_pusher",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 15,
+      "description": "You think that I should keep it up! Oh, I like you. All right, then I've got to do it properly. I want to look as if I've been in a cupboard since the old king's day. There's a fellow in the village who works with the dead all day long, the coffin-smith, and he'll have the powder. They put it on so the family don't get a shock. Ask him for a pot of it. And see if he's got anything for the cough, because it does give the game away. And bring me some Bruiseweed, would you? You rub it on, and it gives you lovely grey rings round the eyes.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "qkq_note_for_powder",
+          "count": 1,
+          "label": "Take Barnaby's note to Coffin-Smith Aldous Hinge, in Kingswake"
+        },
+        {
+          "type": "gather",
+          "target": "herb_bruiseweed",
+          "count": 3
+        }
+      ],
+      "accept_text": "Don't tell him who it's for. Tell him that it's for my aunt.",
+      "turn_in_text": "It's for Barnaby, is it? He told you that it's for his aunt. Aye, he's got a lot of aunts.\n\nHere's the powder, and I've put a twist of humbugs in for the cough. You can tell him that I've had his measurements on the shelf since last winter, and there's no hurry. There's no hurry at all. He's having the time of his life in there.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "qk_smith",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "qkq_note_for_powder",
+            "name": "Note for the Coffin-Smith",
+            "description": "It says, 'One pot of the pale stuff, please, for my aunt, who is tall.'",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "qk_near_it"
+      ],
+      "excludes_quests": [
+        "qk_tell_them"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Powdered Breeches",
+          "slot": "legs",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 40,
+          "required_level": 12,
+          "sell_price": 777,
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Powdered Band",
+          "slot": "ring",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 466,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_ring_08"
+        },
+        {
+          "name": "Powdered Legguards",
+          "slot": "legs",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 12
+          },
+          "armor_value": 64,
+          "required_level": 12,
+          "sell_price": 777,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_about_the_geese",
+      "title": "About the Geese",
+      "giver_npc_id": "qk_king",
+      "zone": "brill",
+      "level_min": 13,
+      "level_max": 16,
+      "description": "I told you that I signed two things. One was the hearth tax, and that was a good one. The other one was about geese, and I've had it on my mind for three hundred years. Somebody put it in front of me on the Tuesday, and I didn't read it properly, and I banished them. I banished all of the geese! There was a farm at Brill that had nothing else. I've written them a pardon. It's got my seal on it, or it's got my thumb. Would you take it to whoever's got that farm now?",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "qkq_goose_pardon",
+          "count": 1,
+          "label": "Take the royal pardon for geese out to Old Farmer Nettles, in Brill"
+        }
+      ],
+      "accept_text": "If there's a goose there, would you read it out to them? I'd like them to hear it.",
+      "turn_in_text": "'By order of the King, all geese may come home.' My old dad told me about this. He'd had it off his dad. We were a goose farm, he used to say, and then one Tuesday we weren't.\n\nI've kept the pond clear. I never knew why. You don't, do you? You just keep it clear. I'm going to go and stand by it with the gate open, and I'll read it out a bit louder.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "brill_farmer",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "qkq_goose_pardon",
+            "name": "Royal Pardon for Geese",
+            "description": "'All geese may come home.' It's signed Osmund R., and there's a thumbprint.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "qk_what_they_came_for"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Goose-Pardon Robe",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "frost_spell_power": 11
+          },
+          "armor_value": 21,
+          "required_level": 13,
+          "sell_price": 882,
+          "identity": "frost",
+          "icon_id": "gear_inv_chest_cloth_19"
+        },
+        {
+          "name": "Goose-Pardon Legplates",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 102,
+          "required_level": 13,
+          "sell_price": 882,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Goose-Pardon Wristguards",
+          "slot": "wrist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 47,
+          "required_level": 13,
+          "sell_price": 441,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_off_the_list",
+      "title": "Off the List",
+      "giver_npc_id": "qk_warden",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I had a proper list, once. It was one long sheet, and it had everybody on it, and I'd walk down the line with it in the evening and read it out. Then we had that wind. It came to bits, and the bits have gone round the bend. They fly at people and tell them that they're not on here, and it's a dreadful thing to say to somebody who's waited for three hundred years. I can't have it. If you see a Loose Page of the Guest List, then catch it, and put a stop to it. I'll write it all out again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Loose Page of the Guest List",
+          "count": 6,
+          "zone": "quiet_kingdom"
+        }
+      ],
+      "accept_text": "Watch your fingers. They've got a very good edge on them.",
+      "turn_in_text": "Give those here, and I'll flatten them out. That's all the Tullys, and that's the whole of the 'H's.\n\nI'm going to do it in pencil this time, and I'm going to leave a gap at the bottom. You never know who else might turn up.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Warden's Bracers",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 26,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Warden's Vambraces",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 62,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Warden's Gloves",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 12,
+          "sell_price": 441,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_gauntlets_09"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_no_touting",
+      "title": "No Touting",
+      "giver_npc_id": "qk_front",
+      "zone": "quiet_kingdom",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "They're selling places! There's a fellow up by the door in a very shiny hat, and he'll do you an 'express mourner' for a gold ring. He'll do you a 'platinum'. I followed it up. You give him your ring, and he walks you round the hill, and he puts you back in at the end. They're all alive, too, every one of them, and they work for the company. I've blown my whistle at them, and they bought it off me. Clear the Funeral Touts off this road, please, and I don't mind how.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Funeral Tout",
+          "count": 8,
+          "zone": "quiet_kingdom"
+        }
+      ],
+      "accept_text": "Don't let them get as far as 'have you considered'. It's all over after that.",
+      "turn_in_text": "Nobody's trying to sell me anything! You can hear the wind.\n\nI found my whistle. It had a price on it. I've given back all of the rings that I could, and there's a lady up there who's got hers on and won't stop showing it to people. She'd forgotten that she was married.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Doorman's Tome",
+          "slot": "off_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "caster",
+          "icon_id": "gear_inv_tome_1",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Doorman's Jerkin",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 42,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Doorman's Hood",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 10
+          },
+          "armor_value": 18,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "nature",
+          "icon_id": "gear_inv_helmet_44"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_something_for_the_horses",
+      "title": "Something for the Horses",
+      "giver_npc_id": "qk_groom",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "They can't eat. I know that they can't eat, there's nothing for it to go into. It drops straight out of the bottom. But they still like to be given it. You hold your hand out flat, and there's this cold nose, and they lift it up ever so gently. My grandfather used to bring them Earthroot, with the dirt still on. I'd like to do it properly, the once, for all of them. There's some that grows along the banks here. Five good roots would do it, if I cut them small.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_earthroot",
+          "count": 5
+        }
+      ],
+      "accept_text": "Leave the dirt on. They'll think that you're fussing, otherwise.",
+      "turn_in_text": "There you are, my lovely girl. She's got it, look. She's going round and round with it.\n\nIt's gone on the floor, and she's looking at me as if I've got another one. Well, I have. I cut them small.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Nosebag Hauberk",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 64,
+          "required_level": 13,
+          "sell_price": 777,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_chest_chain_17"
+        },
+        {
+          "name": "Nosebag Breastplate",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 96,
+          "required_level": 13,
+          "sell_price": 777,
+          "identity": "crusader",
+          "icon_id": "gear_inv_chest_plate01"
+        },
+        {
+          "name": "Nosebag Cloak",
+          "slot": "back",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 6
+          },
+          "armor_value": 12,
+          "required_level": 13,
+          "sell_price": 427,
+          "identity": "arcane",
+          "icon_id": "gear_inv_misc_cape_13"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_moths_in_evidence",
+      "title": "Moths in Evidence",
+      "giver_npc_id": "qk_crowman",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "They can't hold court. It's the robes. They've each got a little black robe, for when they sit, and they hang them up in the big tree at night, and the moths have been in. The magistrate got up to speak on Thursday, and the whole of the back fell off it, and nobody could look at anybody. They've asked me to see to it, and I'm not good with moths, because I flap. Would you see off some Mourning-Moths? They come out from under the dead trees when it's getting dark, and it's always getting dark.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Mourning-Moth",
+          "count": 6,
+          "zone": "quiet_kingdom"
+        }
+      ],
+      "accept_text": "If a crow asks you who sent you, say 'the clerk', and bow.",
+      "turn_in_text": "They've been told. There was a vote about it. I think that you've been made an officer of something, and here's your button.\n\nIt's off your own coat. I'd not mention that. They do feel that it's the thought that counts.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Clerk of the Court Cap",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 33,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_helmet_45"
+        },
+        {
+          "name": "Clerk of the Court Pendant",
+          "slot": "neck",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 466,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        },
+        {
+          "name": "Clerk of the Court Coif",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 54,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_helmet_06"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_back_to_bed",
+      "title": "Back to Bed",
+      "giver_npc_id": "qk_digger",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I tucked them all in myself, you know, one at a time. I'd say, 'There you are, that's you done.' And they were good as gold, for years. It's the noise that's got them up. There's the bagpipes, and there's the touts, and then somebody up at the top shouted that there was a free buffet. They've been wandering about in their sheets ever since, and they've got themselves into such a state. They want somebody firm. You put a Restless Pauper down gently, and he'll stay down, and he'll thank you for it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Restless Pauper",
+          "count": 7,
+          "zone": "quiet_kingdom"
+        }
+      ],
+      "accept_text": "Say, 'There you are, that's you done.' You've got to say it, or it doesn't take.",
+      "turn_in_text": "It's gone nice and quiet up there. I went round after you, and I did the corners.\n\nThere was one still sat up. He said that he wasn't tired. So I sat with him, and I told him what the weather was doing, and he was off before I'd got to Wednesday.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Sexton's Sash",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "holy_spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 12,
+          "sell_price": 373,
+          "identity": "holy",
+          "icon_id": "gear_inv_belt_35"
+        },
+        {
+          "name": "Sexton's Helm",
+          "slot": "head",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 76,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "warden",
+          "icon_id": "gear_inv_helmet_43"
+        },
+        {
+          "name": "Sexton's Greaves",
+          "slot": "feet",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 41,
+          "required_level": 12,
+          "sell_price": 441,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_09"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_flowers_for_everybody",
+      "title": "Flowers for Everybody",
+      "giver_npc_id": "qk_mourner",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "They had flowers for the king. They had a cartload! There were lilies as big as your head. And there's not been one flower for anybody else in that whole long line, and some of them came with their best hats on. I thought I'd do a few posies. It needn't be much. There's Mageroyal that comes up purple on the banks here, and it doesn't mind the shade, and it keeps. Would you pick me five, with nice long stems? I'll tie them up with a bit of my veil. I've got plenty of veil.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_mageroyal",
+          "count": 5
+        }
+      ],
+      "accept_text": "Pick the ones that are nearly open. It's nice for them to have something to watch.",
+      "turn_in_text": "Oh, they're lovely. You've got an eye.\n\nI gave the first one to a big man in a butcher's apron, and he held it as if it'd go off. He asked me what it was for. I said, 'It's for you.' He's still standing there, looking at it. I don't think that he's noticed the queue's moved.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Posy-Tied Spaulders",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 54,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_24"
+        },
+        {
+          "name": "Posy-Tied Pauldrons",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 81,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Posy-Tied Band",
+          "slot": "ring",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 466,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_ring_23"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "qk_tin_will_do",
+      "title": "Tin Will Do",
+      "giver_npc_id": "qk_smith",
+      "zone": "quiet_kingdom",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "It's brass for a lord, and it's silver for a king, and it's rope if you've no money. I never liked that. You're all the same weight. I'd like to do a tin one. It's cheap and it's bright, and you could put a wee pattern on it, and I'd give them away to the folk who come in and ask me how much, and then look at the floor. I've got the mould cut already. There's Tin Ore in the hills all round the crown. A good armful of it would start me off.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "ore_tin",
+          "count": 5
+        }
+      ],
+      "accept_text": "Try the bank behind the stables. It's all been kicked loose.",
+      "turn_in_text": "That's grand stuff. See, it takes a shine as well as anything.\n\nI've done a leaf on it. I've put it in the window with no price on, and there's a woman been past three times. I think that I'll go out there and ask her in.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Handle-Fitter's Robe",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 18,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_chest_cloth_28"
+        },
+        {
+          "name": "Handle-Fitter's Girdle",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 8
+          },
+          "armor_value": 41,
+          "required_level": 12,
+          "sell_price": 373,
+          "identity": "storm",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Handle-Fitter's Belt",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 26,
+          "required_level": 12,
+          "sell_price": 373,
+          "identity": "feral",
           "icon_id": "gear_inv_belt_04"
         }
       ],
