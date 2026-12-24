@@ -225,6 +225,8 @@ def register_baked(zone):
 def generate_sea_glow_plains():
     L = build_layout()
     register_baked(L.zone)
+    from tools.leviathan_lairs import dress
+    dress(L.zone)                                       # the leviathan's lair
     UW.apply(L.zone, "abyss")
     return L.zone
 
