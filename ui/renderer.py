@@ -26,6 +26,38 @@ def _mix(a, b, t):
     t = max(0.0, min(1.0, t))
     return tuple(int(x + (y - x) * t) for x, y in zip(a[:3], b[:3]))
 
+# DRAWN ONCE, THEN KEPT (Kyle, 23 Dec 2026: "with all the new changes we need to test lag and fps"). Seventeen buttons and
+# five party frames were shading their gradients a line at a time and setting their words in type again on every frame.
+_GRADIENTS, _WORDS = {}, {}
+
+
+def gradient(width, height, top, bottom):
+    """A top-to-bottom shade, as a picture. Don't draw on it: it's shared."""
+    key = (width, height, tuple(top[:3]), tuple(bottom[:3]))
+    surf = _GRADIENTS.get(key)
+    if surf is None:
+        if len(_GRADIENTS) > 500:
+            _GRADIENTS.clear()
+        surf = pygame.Surface((width, height))
+        h = max(1, height - 1)
+        for i in range(height):
+            t = i / h
+            pygame.draw.line(surf, tuple(int(top[c] + (bottom[c] - top[c]) * t) for c in range(3)), (0, i), (width - 1, i))
+        _GRADIENTS[key] = surf
+    return surf
+
+
+def words(font, text, color):
+    """`text` in type. The same words in the same face and colour are the same picture. Don't draw on it: it's shared."""
+    key = (id(font), str(text), tuple(color))
+    hit = _WORDS.get(key)
+    if hit is None or hit[0] is not font:
+        if len(_WORDS) > 1500:
+            _WORDS.clear()
+        hit = _WORDS[key] = (font, font.render(str(text), True, color))
+    return hit[1]
+
+
 class Renderer:
     """Shared UI drawing. Styled by ui/theme.py (Frontier Dark).
 
@@ -64,15 +96,8 @@ class Renderer:
     def draw_vgradient(self, screen, rect, top, bottom):
         """Vertical gradient fill. The single biggest visual difference
         between this theme and the flat fills it replaces."""
-        h = max(1, rect.height - 1)
-        for i in range(rect.height):
-            t = i / h
-            pygame.draw.line(
-                screen,
-                (int(top[0] + (bottom[0] - top[0]) * t),
-                 int(top[1] + (bottom[1] - top[1]) * t),
-                 int(top[2] + (bottom[2] - top[2]) * t)),
-                (rect.x, rect.y + i), (rect.right - 1, rect.y + i))
+        if rect.width > 0 and rect.height > 0:
+            screen.blit(gradient(rect.width, rect.height, top, bottom), rect.topleft)
 
     def draw_panel(self, screen, rect, selected=False, inset=False,
                    disabled=False, studs=True):
@@ -147,7 +172,7 @@ class Renderer:
             x, y_pos = pos
 
         font = self._get_font(size, font_size)
-        surface = font.render(str(text), True, color)
+        surface = words(font, text, color)
         if center:
             screen.blit(surface, surface.get_rect(center=(x, y_pos + surface.get_height() // 2)))
         else:
@@ -250,7 +275,7 @@ class Renderer:
         pygame.draw.line(screen, theme.FRAME_INNER,
                          (body.x + 3, body.y + 2), (body.right - 4, body.y + 2))
 
-        text_surface = self.font_normal.render(text, True, _mix(text_color or theme.TEXT, (255, 248, 230), h * 0.5))
+        text_surface = words(self.font_normal, text, _mix(text_color or theme.TEXT, (255, 248, 230), h * 0.5))
         text_rect = text_surface.get_rect(center=body.center)
         screen.blit(text_surface, text_rect)
 
@@ -302,8 +327,8 @@ class Renderer:
 
     def draw_text_shadow(self, screen, text, pos, font, color=COLOR_WHITE, center=False):
         """Text with a one-pixel dark shadow, for anything drawn over a bar or art."""
-        shadow = font.render(str(text), True, (8, 8, 10))
-        face = font.render(str(text), True, color)
+        shadow = words(font, text, (8, 8, 10))
+        face = words(font, text, color)
         r = face.get_rect(center=pos) if center else face.get_rect(topleft=pos)
         screen.blit(shadow, r.move(1, 1))
         screen.blit(face, r)
@@ -334,10 +359,7 @@ class Renderer:
             fill = pygame.Surface((fill_w, height), pygame.SRCALPHA)
             top = tuple(min(255, int(c * 1.18 + 18)) for c in fill_color[:3])
             bottom = tuple(int(c * 0.62) for c in fill_color[:3])
-            for row in range(height):
-                t = row / max(1, height - 1)
-                col = tuple(int(top[i] + (bottom[i] - top[i]) * t) for i in range(3))
-                pygame.draw.line(fill, col, (0, row), (fill_w - 1, row))
+            fill.blit(gradient(fill_w, height, top, bottom), (0, 0))
             if height >= 6:
                 pygame.draw.line(fill, (*[min(255, c + 60) for c in top], 120), (1, 1), (max(1, fill_w - 2), 1))
             mask = pygame.Surface((fill_w, height), pygame.SRCALPHA)

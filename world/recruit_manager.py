@@ -653,6 +653,13 @@ class RecruitManager:
         just unrecruitable but genuinely invisible/absent, same as if he
         weren't placed there at all)."""
         key = self._zone_key(zone)
+        # The screen asks this every frame, and the answer takes all 142 recruits to work out: it's worked out again five
+        # times a second, and straight away when anybody's hired or sent home.
+        import time
+        stamp = (key, int(time.perf_counter() * 5), len(self.recruited_ids), len(self.dismissed_characters))
+        kept = self.__dict__.get("_in_zone")
+        if kept is not None and kept[0] == stamp:
+            return list(kept[1])
         found = []
         from world.bond_manager import get_bond_manager
         bonds = get_bond_manager()
@@ -669,6 +676,7 @@ class RecruitManager:
             location = self.current_location(recruit)
             if location and self._zone_key(location[0]) == key:
                 found.append(recruit)
+        self._in_zone = (stamp, tuple(found))
         return found
 
     def get_recruit_at_location(self, zone, x, y):
