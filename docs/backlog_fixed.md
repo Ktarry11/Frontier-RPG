@@ -11,6 +11,7 @@ Secrets stay counts and names only here too.
 
 | What was wrong | What fixed it | Guard |
 |---|---|---|
+| The callboard had nothing for the Caverns of Time | 105 notices written by the people who live there, fifteen for each of its seven ages, and a board in the Long Lodge and each of its three towns (`tools/callboard_zones_l.py`, `callboard_zones_m.py`) | `qa_callboard`, `tools/build_callboard.py --check` |
 | The Caverns' three towns on the way down | First Fire, Lanternwake (called Lanternmere for an hour, which was too close to an older place's name) and the Last Open Shop: three maps, 36 people, an inn, shops and a mailbox in each (`tools/build_caverns_towns.py`) | `qa_portals`, `qa_service_npcs_in_towns`, `qa_npcs_clear_of_props` |
 | Two maps whose names differ only by a leading "The" share their people, their shops and their nodes | The new town was renamed | `qa_portals` refuses two maps with the same key |
 | Three of the Caverns' doors had no building round them: a lighthouse, a gatehouse and a shop front were looked for in the wrong folder | A building can be a way in now | `qa_portals` refuses a map prop with no picture on disk |

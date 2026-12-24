@@ -3738,15 +3738,6 @@
         "starts_quest_id": "tmp_the_ships_log"
       },
       {
-        "item_id": "cb_ts_brass",
-        "name": "Wreck Brass Fitting",
-        "category": "quest",
-        "icon_id": "cb_brass_fitting",
-        "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "wc_sky_canister",
         "name": "A Canister From the Sky",
         "category": "quest",
@@ -3763,6 +3754,15 @@
         "chance": 0.05,
         "starts_quest": "wc_dc_logbook",
         "world_chain": "the_drowned_choir"
+      },
+      {
+        "item_id": "cb_ts_brass",
+        "name": "Wreck Brass Fitting",
+        "category": "quest",
+        "icon_id": "cb_brass_fitting",
+        "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Gate-Squatter Brawler": [
@@ -5516,15 +5516,6 @@
         "sell_price": 25
       },
       {
-        "item_id": "cb_ws_orders",
-        "name": "Sealed Scarlet Orders",
-        "category": "quest",
-        "icon_id": "cb_scarlet_letter",
-        "description": "A folded letter sealed in red wax, with a flame pressed into the seal and nothing written on the outside.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "wc_l7_orders",
         "name": "Chalked Patrol Orders",
         "category": "quest",
@@ -5532,6 +5523,15 @@
         "chance": 0.07,
         "starts_quest": "wc_l7_orders",
         "world_chain": "local_seven"
+      },
+      {
+        "item_id": "cb_ws_orders",
+        "name": "Sealed Scarlet Orders",
+        "category": "quest",
+        "icon_id": "cb_scarlet_letter",
+        "description": "A folded letter sealed in red wax, with a flame pressed into the seal and nothing written on the outside.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Scarlet Field Chaplain": [
@@ -5553,15 +5553,6 @@
         "sell_price": 25
       },
       {
-        "item_id": "cb_ws_orders",
-        "name": "Sealed Scarlet Orders",
-        "category": "quest",
-        "icon_id": "cb_scarlet_letter",
-        "description": "A folded letter sealed in red wax, with a flame pressed into the seal and nothing written on the outside.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "wc_l7_orders",
         "name": "Chalked Patrol Orders",
         "category": "quest",
@@ -5569,6 +5560,15 @@
         "chance": 0.05,
         "starts_quest": "wc_l7_orders",
         "world_chain": "local_seven"
+      },
+      {
+        "item_id": "cb_ws_orders",
+        "name": "Sealed Scarlet Orders",
+        "category": "quest",
+        "icon_id": "cb_scarlet_letter",
+        "description": "A folded letter sealed in red wax, with a flame pressed into the seal and nothing written on the outside.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Scarlet Lumberjack": [
@@ -8374,15 +8374,6 @@
         "chance": 0.75
       },
       {
-        "item_id": "cb_wsw_fetish",
-        "name": "Winterfall Fetish",
-        "category": "quest",
-        "icon_id": "cb_bone_charm",
-        "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "wc_ashpaw_totem",
         "name": "A Totem in Timbermaw Style",
         "category": "quest",
@@ -8390,6 +8381,15 @@
         "chance": 0.08,
         "starts_quest": "wc_ash_totem",
         "world_chain": "the_last_face"
+      },
+      {
+        "item_id": "cb_wsw_fetish",
+        "name": "Winterfall Fetish",
+        "category": "quest",
+        "icon_id": "cb_bone_charm",
+        "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Shardtooth Bear": [
@@ -9572,15 +9572,6 @@
     ],
     "Winterfall Ravager": [
       {
-        "item_id": "cb_wsw_fetish",
-        "name": "Winterfall Fetish",
-        "category": "quest",
-        "icon_id": "cb_bone_charm",
-        "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "wc_ashpaw_totem",
         "name": "A Totem in Timbermaw Style",
         "category": "quest",
@@ -9588,6 +9579,15 @@
         "chance": 0.05,
         "starts_quest": "wc_ash_totem",
         "world_chain": "the_last_face"
+      },
+      {
+        "item_id": "cb_wsw_fetish",
+        "name": "Winterfall Fetish",
+        "category": "quest",
+        "icon_id": "cb_bone_charm",
+        "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Lus Wisp": [
@@ -10750,6 +10750,15 @@
         "category": "quest",
         "description": "A school history, volume nine. It's all dates. Somebody's drawn a small fish in the margin of page four.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_lb_page_scrap",
+        "name": "Singed Scrap of Page",
+        "category": "quest",
+        "icon_id": "cb_cinder_script",
+        "description": "Most of a sentence, brown at the edges. There's a word on it that nobody here's used in a thousand years.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Academy Storm-Caller": [
@@ -12333,6 +12342,590 @@
         "chance": 0.75
       }
     ],
+    "Tunnel Overseer": [
+      {
+        "item_id": "wc_coal_hammerhead",
+        "name": "A Hammer-Head With a Maker's Mark",
+        "category": "quest",
+        "description": "The head of a heavy forging hammer in dark thorium, cracked through the haft-hole and scorched black. Somebody's stamped a maker's mark into the cheek, an anvil with a single coal.",
+        "chance": 0.06,
+        "starts_quest": "wc_coal_head",
+        "world_chain": "the_coalfather"
+      }
+    ],
+    "Windspire Harpy": [
+      {
+        "item_id": "wc_kt_kite",
+        "name": "A Kite With a Letter",
+        "category": "quest",
+        "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
+        "chance": 0.05,
+        "starts_quest": "wc_kt_kite",
+        "world_chain": "the_kite"
+      }
+    ],
+    "Rift Cliffhawk": [
+      {
+        "item_id": "wc_kt_kite",
+        "name": "A Kite With a Letter",
+        "category": "quest",
+        "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
+        "chance": 0.04,
+        "starts_quest": "wc_kt_kite",
+        "world_chain": "the_kite"
+      }
+    ],
+    "Gurbashi Gatekeeper": [
+      {
+        "item_id": "wc_re_egg",
+        "name": "A Warm Speckled Egg",
+        "category": "quest",
+        "description": "A raptor egg the size of a melon, gold with rust-red speckles, and warm. Something inside it shifts when you hold it to your ear, and then knocks, twice, quite firmly.",
+        "chance": 0.03,
+        "starts_quest": "wc_re_egg",
+        "world_chain": "snap"
+      }
+    ],
+    "Drowned Ferryman": [
+      {
+        "item_id": "wc_fy_ticket",
+        "name": "A Punched Ferry Ticket",
+        "category": "quest",
+        "description": "A ferry ticket of the old Fenris crossing, single fare, foot passenger, damp and soft as cloth. It's punched for tonight's midnight crossing. The name written on it in a neat clerk's hand is yours.",
+        "chance": 0.15,
+        "starts_quest": "wc_fy_ticket",
+        "world_chain": "the_last_crossing"
+      }
+    ],
+    "Tidepool Clatter": [
+      {
+        "item_id": "cvq_first_crab_claw",
+        "name": "Enormous Crab Claw",
+        "category": "quest",
+        "description": "It's as long as your arm, and it's got meat all the way down to the tip. It pinched you after you'd cut it off, which you didn't think that they could do.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_fm_claw_bowl",
+        "name": "Hollow Claw",
+        "category": "quest",
+        "icon_id": "cb_scale_red",
+        "description": "A claw as big as a soup bowl, and very nearly the same shape.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Wadewing": [
+      {
+        "item_id": "cvq_wade_feather",
+        "name": "Wadewing Feather",
+        "category": "quest",
+        "description": "A long blue feather with a white bar on it. The bar's in a different place on every one, as if nobody's settled on it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_fm_peach_dust",
+        "name": "Peach-Coloured Dust",
+        "category": "quest",
+        "icon_id": "cb_vial_dust",
+        "description": "A pinch of dust that glows a little, like a lamp with a cloth over it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Fernstalker": [
+      {
+        "item_id": "cvq_new_claw",
+        "name": "Brand New Claw",
+        "category": "quest",
+        "description": "A hooked black claw without a scratch on it. It's never been used for anything until this week.",
+        "chance": 0.75
+      }
+    ],
+    "Fevered Thrumble": [
+      {
+        "item_id": "cvq_red_thread_shore",
+        "name": "Scrap of Red Thread",
+        "category": "quest",
+        "description": "A short piece of red silk thread, tied in a neat bow. There isn't any silk here. There isn't anybody to have made it.",
+        "chance": 0.75
+      }
+    ],
+    "Mossback Wander": [
+      {
+        "item_id": "cvq_back_berries",
+        "name": "Back-Berries",
+        "category": "quest",
+        "description": "A handful of soft gold berries that grow in the moss on a Mossback's shoulders. They taste like a peach that's trying hard.",
+        "chance": 0.75
+      }
+    ],
+    "Rough Cut": [
+      {
+        "item_id": "cvq_makers_chip",
+        "name": "Clean Chip of Stone",
+        "category": "quest",
+        "description": "A chip as big as a dinner plate, cut off in one stroke. You can see your face in the side of it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_fm_smooth_clay",
+        "name": "Smooth Clay",
+        "category": "quest",
+        "icon_id": "cb_resin_sac",
+        "description": "A cool grey lump that takes the shape of your hand and then keeps it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Block-Hauler": [
+      {
+        "item_id": "cvq_haul_rope",
+        "name": "Length of Hauling Rope",
+        "category": "quest",
+        "description": "It's plaited out of something grey that isn't plant and isn't metal. It doesn't fray, and it hums a bit when it's pulled tight.",
+        "chance": 0.75
+      }
+    ],
+    "Plumb Wisp": [
+      {
+        "item_id": "cvq_true_bob",
+        "name": "A True Weight",
+        "category": "quest",
+        "description": "A little bronze weight on a hair. It doesn't swing. It hangs straight down no matter which way up you hold it.",
+        "chance": 0.75
+      }
+    ],
+    "Fevered Clay": [
+      {
+        "item_id": "cvq_red_clay",
+        "name": "Lump of Red Clay",
+        "category": "quest",
+        "description": "It's soft, and it's warm, and there's a red streak through the middle that moves when you're not looking straight at it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_fm_smooth_clay",
+        "name": "Smooth Clay",
+        "category": "quest",
+        "icon_id": "cb_resin_sac",
+        "description": "A cool grey lump that takes the shape of your hand and then keeps it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Lamp-Drunk Moth": [
+      {
+        "item_id": "cvq_moth_silk",
+        "name": "Lamp-Moth Silk",
+        "category": "quest",
+        "description": "A twist of pale silk that glows for a minute after you've breathed on it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_nb_moth_fringe",
+        "name": "Moth Fringe",
+        "category": "quest",
+        "icon_id": "cb_silk_spool",
+        "description": "A soft white tassel that catches light at the first touch of a flame, and burns for hours.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Canal Serpent": [
+      {
+        "item_id": "cvq_eel_oil",
+        "name": "Flask of Serpent Oil",
+        "category": "quest",
+        "description": "It's clear and it doesn't smell of anything, and it burns blue. The boatmen won't use any other kind.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_nb_lamp_oil",
+        "name": "Clear Lamp Oil",
+        "category": "quest",
+        "icon_id": "cb_sealed_jar",
+        "description": "A bulb of pale oil that hasn't any smell at all, which is what makes it so dear.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Garden Engine": [
+      {
+        "item_id": "cvq_blue_pane",
+        "name": "Small Blue Pane",
+        "category": "quest",
+        "description": "A piece of blue glass out of a garden engine's eye. It's a blue that you haven't got a name for.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_nb_blue_offcut",
+        "name": "Blue Glass Offcut",
+        "category": "quest",
+        "icon_id": "cb_cut_crystal",
+        "description": "A sliver of blue glass with one good edge. Hold it up, and the whole festival's under water.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Fever-Bright Guest": [
+      {
+        "item_id": "cvq_wine_glass",
+        "name": "Glass With a Red Rim",
+        "category": "quest",
+        "description": "A tall thin glass. There's a red line round the inside where the wine was, and it won't wash off.",
+        "chance": 0.75
+      }
+    ],
+    "Fever-Bright Footman": [
+      {
+        "item_id": "cvq_wine_glass",
+        "name": "Glass With a Red Rim",
+        "category": "quest",
+        "description": "A tall thin glass. There's a red line round the inside where the wine was, and it won't wash off.",
+        "chance": 0.75
+      }
+    ],
+    "Eclipse Shade": [
+      {
+        "item_id": "cvq_moon_chip",
+        "name": "Chip of Black Marble",
+        "category": "quest",
+        "description": "It came off the ninth stone. Hold it up and there's a green light in it, a long way down, like a lamp at the bottom of a well.",
+        "chance": 0.75
+      }
+    ],
+    "Red-Thread Courier": [
+      {
+        "item_id": "cvq_courier_note",
+        "name": "A Note Tied in Red",
+        "category": "quest",
+        "description": "A little folded card, tied with red thread. It says: 'Of course you may have another year. Do send me the names.' There isn't a signature.",
+        "chance": 0.75
+      }
+    ],
+    "Cracklight Scout": [
+      {
+        "item_id": "cvq_fel_tally",
+        "name": "Scout's Tally Stick",
+        "category": "quest",
+        "description": "A stick with notches cut into it. They're in groups of a hundred, and it's a very long stick.",
+        "chance": 0.75
+      }
+    ],
+    "Road Sentinel": [
+      {
+        "item_id": "cvq_moonglass",
+        "name": "Moon-Glass Edge",
+        "category": "quest",
+        "description": "A strip of clear glass with an edge on it that'd shave a peach. It's off a sentinel's blade.",
+        "chance": 0.75
+      }
+    ],
+    "Unarrived Traveller": [
+      {
+        "item_id": "cvq_unsent_letter",
+        "name": "Letter to Nobody",
+        "category": "quest",
+        "description": "It's got a stamp on it, and a street, and the name of a town, and none of those are places. The envelope's never been opened.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_qa_safe_letter",
+        "name": "Unposted Letter",
+        "category": "quest",
+        "icon_id": "cb_order_slips",
+        "description": "One sheet, folded in three. It says that they got here safely and that the weather's lovely.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Unarrived Builder": [
+      {
+        "item_id": "cvq_house_plan",
+        "name": "Plan of a House",
+        "category": "quest",
+        "description": "A pencil drawing of a small house with a blue door. Somebody's written 'kitchen gets the morning sun' in the corner.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_qa_safe_letter",
+        "name": "Unposted Letter",
+        "category": "quest",
+        "icon_id": "cb_order_slips",
+        "description": "One sheet, folded in three. It says that they got here safely and that the weather's lovely.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Fever-Struck Boar": [
+      {
+        "item_id": "cvq_quiet_bacon",
+        "name": "Good Side of Boar",
+        "category": "quest",
+        "description": "The fever hadn't got into this end of it. It's a very ordinary piece of pork, and it smells of home.",
+        "chance": 0.75
+      }
+    ],
+    "Quiet Coast Crawler": [
+      {
+        "item_id": "cvq_quiet_shell",
+        "name": "Plain Grey Shell",
+        "category": "quest",
+        "description": "It's a crab shell. There's nothing the matter with it at all.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_qa_crab_meat",
+        "name": "Sweet White Crabmeat",
+        "category": "quest",
+        "icon_id": "cb_scale_pale",
+        "description": "A good handful of crab, wrapped in a leaf. It'd be wasted on anybody who's in a hurry.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Fever-Struck Kodo": [
+      {
+        "item_id": "cvq_red_thread_quiet",
+        "name": "Knot of Red Thread",
+        "category": "quest",
+        "description": "It was tied round a kodo's horn, in a bow, the way that you'd do up a present.",
+        "chance": 0.75
+      }
+    ],
+    "Thunder Ridge Longtail": [
+      {
+        "item_id": "cvq_storm_tooth",
+        "name": "Buzzing Tooth",
+        "category": "quest",
+        "description": "A flat grey tooth that makes your fingers go numb. The smith says it'll do for a hinge pin, and he says that about everything.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_qa_longtail_gland",
+        "name": "Pungent Gland",
+        "category": "quest",
+        "icon_id": "cb_resin_sac",
+        "description": "It smells of supper, wet dog, somebody's birthday and the sea, all at the same time.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Foam-Shell Crab": [
+      {
+        "item_id": "cvq_odd_shoe",
+        "name": "One Shoe",
+        "category": "quest",
+        "description": "It's a good shoe, for the left foot. It hasn't been in the water long. It's been in the water forever, but it hasn't been long.",
+        "chance": 0.75
+      }
+    ],
+    "Clockwing Gull": [
+      {
+        "item_id": "cvq_missing_card",
+        "name": "A Playing Card",
+        "category": "quest",
+        "description": "It's the queen of cups, with a peck out of the corner. There's a thumbprint on the back in ship's tar.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_ss_ticking_feather",
+        "name": "Ticking Feather",
+        "category": "quest",
+        "icon_id": "cb_phantom_lace",
+        "description": "A steel feather that ticks if you hold it to your ear. It's always the same second.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Sea-Glass Swimmer": [
+      {
+        "item_id": "cvq_bit_of_evening",
+        "name": "Bit of the Evening",
+        "category": "quest",
+        "description": "A chip of sea-glass with the sunset stuck in it. It throws a yellow light on your hand that you can't quite name.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_ss_evening_chip",
+        "name": "Evening-Coloured Glass",
+        "category": "quest",
+        "icon_id": "cb_vent_glass",
+        "description": "A smooth chip of sea glass. It's warm on the one side, as if the sun had only just gone off it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Toll Collector": [
+      {
+        "item_id": "cvq_official_stamp",
+        "name": "Official Stamp",
+        "category": "quest",
+        "description": "A lump of lead with a handle on it. It prints the word 'PENDING'. There doesn't seem to be another one.",
+        "chance": 0.75
+      }
+    ],
+    "Wine-Fed Alderman": [
+      {
+        "item_id": "cvq_red_seal",
+        "name": "Seal on a Red Ribbon",
+        "category": "quest",
+        "description": "A fat wax seal, the kind that you'd hang off a treaty. The ribbon's silk, and it's tied in a bow.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_lb_red_cork",
+        "name": "Red-Sealed Cork",
+        "category": "quest",
+        "icon_id": "cb_scarlet_letter",
+        "description": "A cork with a blob of dark red wax on the end. It smells of roses, and then of something that isn't roses.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Rust Walker": [
+      {
+        "item_id": "cvq_good_nails",
+        "name": "Handful of Good Nails",
+        "category": "quest",
+        "description": "They're square ones, hand cut, and the rust hasn't got through to the middle.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_oo_square_nails",
+        "name": "Square-Cut Nail",
+        "category": "quest",
+        "icon_id": "cb_finger_bone",
+        "description": "It's two hundred years old and it's as straight as the day it was made.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ivy Guard": [
+      {
+        "item_id": "cvq_guard_badge",
+        "name": "Guard's Badge",
+        "category": "quest",
+        "description": "An iron badge with the city's mark on it. The name on the back's been worn off by somebody's thumb.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cvq_war_banner",
+        "name": "Old War Banner",
+        "category": "quest",
+        "description": "It's red wool, as thick as a blanket, and it's as good as the day that it was wove.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_oo_red_tabard",
+        "name": "Scrap of Red Tabard",
+        "category": "quest",
+        "icon_id": "cb_hide_russet",
+        "description": "A hand's width of good red wool, with a bit of ivy growing through the weave.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Roost Wyvern": [
+      {
+        "item_id": "cvq_saddle_buckle",
+        "name": "Saddle Buckle",
+        "category": "quest",
+        "description": "It was caught in the fur between its shoulders. It's very old. It's on a strap that somebody once let out by one hole.",
+        "chance": 0.75
+      }
+    ],
+    "Rust-Red Stalker": [
+      {
+        "item_id": "cvq_red_collar",
+        "name": "Red Silk Collar",
+        "category": "quest",
+        "description": "It's a ribbon, tied round a neck, in a bow. The cat had grown since, and nobody had come back to loosen it.",
+        "chance": 0.75
+      }
+    ],
+    "Lamp Thief": [
+      {
+        "item_id": "cvq_street_lamp",
+        "name": "Lamp Off the Street",
+        "category": "quest",
+        "description": "A tin lamp with a number painted on the bottom. It's still warm.",
+        "chance": 0.75
+      }
+    ],
+    "Spore Creeper": [
+      {
+        "item_id": "cvq_blue_cap",
+        "name": "The Eating Sort",
+        "category": "quest",
+        "description": "A blue mushroom. You're nearly certain.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_oo_good_blue",
+        "name": "Good Blue Cap",
+        "category": "quest",
+        "icon_id": "cb_living_seed",
+        "description": "A fat blue mushroom that smells of butter before it's been anywhere near any.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Fevered Digger": [
+      {
+        "item_id": "cvq_digger_thread",
+        "name": "Thread From a Pick",
+        "category": "quest",
+        "description": "Red silk, wound round and round a pick handle where the blisters would go.",
+        "chance": 0.75
+      }
+    ],
+    "Rose Wall": [
+      {
+        "item_id": "cvq_name_tag",
+        "name": "Copper Tree-Label",
+        "category": "quest",
+        "description": "A small copper label on a wire, with a family's name stamped into it and a number after. The number's how many.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_rc_glass_thorn",
+        "name": "Long Red Thorn",
+        "category": "quest",
+        "icon_id": "cb_jadefire_horn",
+        "description": "It's as long as a finger, and you can see through it. It leans a little toward your hand.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Oxblood Courtier": [
+      {
+        "item_id": "cvq_contract_page",
+        "name": "Page of the Terms",
+        "category": "quest",
+        "description": "Thick cream paper, and very small writing. The ink's gone brown, and it was never ink.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "cb_rc_dance_card",
+        "name": "Old Dance Card",
+        "category": "quest",
+        "icon_id": "cb_order_slips",
+        "description": "It's a little folded card with a pencil on a thread. All of the names have been crossed out but one.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Silver-Fingered Steward": [
+      {
+        "item_id": "cvq_cloak_ticket",
+        "name": "Cloakroom Ticket",
+        "category": "quest",
+        "description": "A little brass tag with a number on it. They've all got the same number.",
+        "chance": 0.75
+      }
+    ],
     "Haldarr Felsworn": [
       {
         "item_id": "cb_wa_brand",
@@ -13755,417 +14348,103 @@
         "callboard": true
       }
     ],
-    "Tunnel Overseer": [
+    "Clay Grazer": [
       {
-        "item_id": "wc_coal_hammerhead",
-        "name": "A Hammer-Head With a Maker's Mark",
+        "item_id": "cb_fm_smooth_clay",
+        "name": "Smooth Clay",
         "category": "quest",
-        "description": "The head of a heavy forging hammer in dark thorium, cracked through the haft-hole and scorched black. Somebody's stamped a maker's mark into the cheek, an anvil with a single coal.",
-        "chance": 0.06,
-        "starts_quest": "wc_coal_head",
-        "world_chain": "the_coalfather"
+        "icon_id": "cb_resin_sac",
+        "description": "A cool grey lump that takes the shape of your hand and then keeps it.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Windspire Harpy": [
+    "Fever-Lit Moth": [
       {
-        "item_id": "wc_kt_kite",
-        "name": "A Kite With a Letter",
+        "item_id": "cb_fm_peach_dust",
+        "name": "Peach-Coloured Dust",
         "category": "quest",
-        "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
-        "chance": 0.05,
-        "starts_quest": "wc_kt_kite",
-        "world_chain": "the_kite"
+        "icon_id": "cb_vial_dust",
+        "description": "A pinch of dust that glows a little, like a lamp with a cloth over it.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Rift Cliffhawk": [
+    "Clipped Warden": [
       {
-        "item_id": "wc_kt_kite",
-        "name": "A Kite With a Letter",
+        "item_id": "cb_nb_blue_offcut",
+        "name": "Blue Glass Offcut",
         "category": "quest",
-        "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
-        "chance": 0.04,
-        "starts_quest": "wc_kt_kite",
-        "world_chain": "the_kite"
+        "icon_id": "cb_cut_crystal",
+        "description": "A sliver of blue glass with one good edge. Hold it up, and the whole festival's under water.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Gurbashi Gatekeeper": [
+    "Unarrived Watchman": [
       {
-        "item_id": "wc_re_egg",
-        "name": "A Warm Speckled Egg",
+        "item_id": "cb_qa_safe_letter",
+        "name": "Unposted Letter",
         "category": "quest",
-        "description": "A raptor egg the size of a melon, gold with rust-red speckles, and warm. Something inside it shifts when you hold it to your ear, and then knocks, twice, quite firmly.",
-        "chance": 0.03,
-        "starts_quest": "wc_re_egg",
-        "world_chain": "snap"
+        "icon_id": "cb_order_slips",
+        "description": "One sheet, folded in three. It says that they got here safely and that the weather's lovely.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Drowned Ferryman": [
+    "Drowned Lamplighter": [
       {
-        "item_id": "wc_fy_ticket",
-        "name": "A Punched Ferry Ticket",
+        "item_id": "cb_ss_dry_wick",
+        "name": "Tin of Dry Wick",
         "category": "quest",
-        "description": "A ferry ticket of the old Fenris crossing, single fare, foot passenger, damp and soft as cloth. It's punched for tonight's midnight crossing. The name written on it in a neat clerk's hand is yours.",
-        "chance": 0.15,
-        "starts_quest": "wc_fy_ticket",
-        "world_chain": "the_last_crossing"
+        "icon_id": "cb_ember_tin_dim",
+        "description": "A flat tin, sealed with tallow. Everything else on him was wet through, and this is bone dry.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Tidepool Clatter": [
+    "Chained Flame": [
       {
-        "item_id": "cvq_first_crab_claw",
-        "name": "Enormous Crab Claw",
+        "item_id": "cb_lb_flame_wax",
+        "name": "Flame Wax",
         "category": "quest",
-        "description": "It's as long as your arm, and it's got meat all the way down to the tip. It pinched you after you'd cut it off, which you didn't think that they could do.",
-        "chance": 0.75
+        "icon_id": "cb_mote_gold",
+        "description": "A lump of green wax that's warm all the way through. There's a thread of gold right down in the middle.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Wadewing": [
+    "Street Constable, Second Class": [
       {
-        "item_id": "cvq_wade_feather",
-        "name": "Wadewing Feather",
+        "item_id": "cb_lb_page_scrap",
+        "name": "Singed Scrap of Page",
         "category": "quest",
-        "description": "A long blue feather with a white bar on it. The bar's in a different place on every one, as if nobody's settled on it.",
-        "chance": 0.75
+        "icon_id": "cb_cinder_script",
+        "description": "Most of a sentence, brown at the edges. There's a word on it that nobody here's used in a thousand years.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Fernstalker": [
+    "Lady-in-Waiting": [
       {
-        "item_id": "cvq_new_claw",
-        "name": "Brand New Claw",
+        "item_id": "cb_rc_dance_card",
+        "name": "Old Dance Card",
         "category": "quest",
-        "description": "A hooked black claw without a scratch on it. It's never been used for anything until this week.",
-        "chance": 0.75
+        "icon_id": "cb_order_slips",
+        "description": "It's a little folded card with a pencil on a thread. All of the names have been crossed out but one.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Fevered Thrumble": [
+    "Red Glass Hound": [
       {
-        "item_id": "cvq_red_thread_shore",
-        "name": "Scrap of Red Thread",
+        "item_id": "cb_rc_glass_tooth",
+        "name": "Red Glass Tooth",
         "category": "quest",
-        "description": "A short piece of red silk thread, tied in a neat bow. There isn't any silk here. There isn't anybody to have made it.",
-        "chance": 0.75
-      }
-    ],
-    "Mossback Wander": [
-      {
-        "item_id": "cvq_back_berries",
-        "name": "Back-Berries",
-        "category": "quest",
-        "description": "A handful of soft gold berries that grow in the moss on a Mossback's shoulders. They taste like a peach that's trying hard.",
-        "chance": 0.75
-      }
-    ],
-    "Rough Cut": [
-      {
-        "item_id": "cvq_makers_chip",
-        "name": "Clean Chip of Stone",
-        "category": "quest",
-        "description": "A chip as big as a dinner plate, cut off in one stroke. You can see your face in the side of it.",
-        "chance": 0.75
-      }
-    ],
-    "Block-Hauler": [
-      {
-        "item_id": "cvq_haul_rope",
-        "name": "Length of Hauling Rope",
-        "category": "quest",
-        "description": "It's plaited out of something grey that isn't plant and isn't metal. It doesn't fray, and it hums a bit when it's pulled tight.",
-        "chance": 0.75
-      }
-    ],
-    "Plumb Wisp": [
-      {
-        "item_id": "cvq_true_bob",
-        "name": "A True Weight",
-        "category": "quest",
-        "description": "A little bronze weight on a hair. It doesn't swing. It hangs straight down no matter which way up you hold it.",
-        "chance": 0.75
-      }
-    ],
-    "Fevered Clay": [
-      {
-        "item_id": "cvq_red_clay",
-        "name": "Lump of Red Clay",
-        "category": "quest",
-        "description": "It's soft, and it's warm, and there's a red streak through the middle that moves when you're not looking straight at it.",
-        "chance": 0.75
-      }
-    ],
-    "Lamp-Drunk Moth": [
-      {
-        "item_id": "cvq_moth_silk",
-        "name": "Lamp-Moth Silk",
-        "category": "quest",
-        "description": "A twist of pale silk that glows for a minute after you've breathed on it.",
-        "chance": 0.75
-      }
-    ],
-    "Canal Serpent": [
-      {
-        "item_id": "cvq_eel_oil",
-        "name": "Flask of Serpent Oil",
-        "category": "quest",
-        "description": "It's clear and it doesn't smell of anything, and it burns blue. The boatmen won't use any other kind.",
-        "chance": 0.75
-      }
-    ],
-    "Garden Engine": [
-      {
-        "item_id": "cvq_blue_pane",
-        "name": "Small Blue Pane",
-        "category": "quest",
-        "description": "A piece of blue glass out of a garden engine's eye. It's a blue that you haven't got a name for.",
-        "chance": 0.75
-      }
-    ],
-    "Fever-Bright Guest": [
-      {
-        "item_id": "cvq_wine_glass",
-        "name": "Glass With a Red Rim",
-        "category": "quest",
-        "description": "A tall thin glass. There's a red line round the inside where the wine was, and it won't wash off.",
-        "chance": 0.75
-      }
-    ],
-    "Fever-Bright Footman": [
-      {
-        "item_id": "cvq_wine_glass",
-        "name": "Glass With a Red Rim",
-        "category": "quest",
-        "description": "A tall thin glass. There's a red line round the inside where the wine was, and it won't wash off.",
-        "chance": 0.75
-      }
-    ],
-    "Eclipse Shade": [
-      {
-        "item_id": "cvq_moon_chip",
-        "name": "Chip of Black Marble",
-        "category": "quest",
-        "description": "It came off the ninth stone. Hold it up and there's a green light in it, a long way down, like a lamp at the bottom of a well.",
-        "chance": 0.75
-      }
-    ],
-    "Red-Thread Courier": [
-      {
-        "item_id": "cvq_courier_note",
-        "name": "A Note Tied in Red",
-        "category": "quest",
-        "description": "A little folded card, tied with red thread. It says: 'Of course you may have another year. Do send me the names.' There isn't a signature.",
-        "chance": 0.75
-      }
-    ],
-    "Cracklight Scout": [
-      {
-        "item_id": "cvq_fel_tally",
-        "name": "Scout's Tally Stick",
-        "category": "quest",
-        "description": "A stick with notches cut into it. They're in groups of a hundred, and it's a very long stick.",
-        "chance": 0.75
-      }
-    ],
-    "Road Sentinel": [
-      {
-        "item_id": "cvq_moonglass",
-        "name": "Moon-Glass Edge",
-        "category": "quest",
-        "description": "A strip of clear glass with an edge on it that'd shave a peach. It's off a sentinel's blade.",
-        "chance": 0.75
-      }
-    ],
-    "Unarrived Traveller": [
-      {
-        "item_id": "cvq_unsent_letter",
-        "name": "Letter to Nobody",
-        "category": "quest",
-        "description": "It's got a stamp on it, and a street, and the name of a town, and none of those are places. The envelope's never been opened.",
-        "chance": 0.75
-      }
-    ],
-    "Unarrived Builder": [
-      {
-        "item_id": "cvq_house_plan",
-        "name": "Plan of a House",
-        "category": "quest",
-        "description": "A pencil drawing of a small house with a blue door. Somebody's written 'kitchen gets the morning sun' in the corner.",
-        "chance": 0.75
-      }
-    ],
-    "Fever-Struck Boar": [
-      {
-        "item_id": "cvq_quiet_bacon",
-        "name": "Good Side of Boar",
-        "category": "quest",
-        "description": "The fever hadn't got into this end of it. It's a very ordinary piece of pork, and it smells of home.",
-        "chance": 0.75
-      }
-    ],
-    "Quiet Coast Crawler": [
-      {
-        "item_id": "cvq_quiet_shell",
-        "name": "Plain Grey Shell",
-        "category": "quest",
-        "description": "It's a crab shell. There's nothing the matter with it at all.",
-        "chance": 0.75
-      }
-    ],
-    "Fever-Struck Kodo": [
-      {
-        "item_id": "cvq_red_thread_quiet",
-        "name": "Knot of Red Thread",
-        "category": "quest",
-        "description": "It was tied round a kodo's horn, in a bow, the way that you'd do up a present.",
-        "chance": 0.75
-      }
-    ],
-    "Thunder Ridge Longtail": [
-      {
-        "item_id": "cvq_storm_tooth",
-        "name": "Buzzing Tooth",
-        "category": "quest",
-        "description": "A flat grey tooth that makes your fingers go numb. The smith says it'll do for a hinge pin, and he says that about everything.",
-        "chance": 0.75
-      }
-    ],
-    "Foam-Shell Crab": [
-      {
-        "item_id": "cvq_odd_shoe",
-        "name": "One Shoe",
-        "category": "quest",
-        "description": "It's a good shoe, for the left foot. It hasn't been in the water long. It's been in the water forever, but it hasn't been long.",
-        "chance": 0.75
-      }
-    ],
-    "Clockwing Gull": [
-      {
-        "item_id": "cvq_missing_card",
-        "name": "A Playing Card",
-        "category": "quest",
-        "description": "It's the queen of cups, with a peck out of the corner. There's a thumbprint on the back in ship's tar.",
-        "chance": 0.75
-      }
-    ],
-    "Sea-Glass Swimmer": [
-      {
-        "item_id": "cvq_bit_of_evening",
-        "name": "Bit of the Evening",
-        "category": "quest",
-        "description": "A chip of sea-glass with the sunset stuck in it. It throws a yellow light on your hand that you can't quite name.",
-        "chance": 0.75
-      }
-    ],
-    "Toll Collector": [
-      {
-        "item_id": "cvq_official_stamp",
-        "name": "Official Stamp",
-        "category": "quest",
-        "description": "A lump of lead with a handle on it. It prints the word 'PENDING'. There doesn't seem to be another one.",
-        "chance": 0.75
-      }
-    ],
-    "Wine-Fed Alderman": [
-      {
-        "item_id": "cvq_red_seal",
-        "name": "Seal on a Red Ribbon",
-        "category": "quest",
-        "description": "A fat wax seal, the kind that you'd hang off a treaty. The ribbon's silk, and it's tied in a bow.",
-        "chance": 0.75
-      }
-    ],
-    "Rust Walker": [
-      {
-        "item_id": "cvq_good_nails",
-        "name": "Handful of Good Nails",
-        "category": "quest",
-        "description": "They're square ones, hand cut, and the rust hasn't got through to the middle.",
-        "chance": 0.75
-      }
-    ],
-    "Ivy Guard": [
-      {
-        "item_id": "cvq_guard_badge",
-        "name": "Guard's Badge",
-        "category": "quest",
-        "description": "An iron badge with the city's mark on it. The name on the back's been worn off by somebody's thumb.",
-        "chance": 0.75
-      },
-      {
-        "item_id": "cvq_war_banner",
-        "name": "Old War Banner",
-        "category": "quest",
-        "description": "It's red wool, as thick as a blanket, and it's as good as the day that it was wove.",
-        "chance": 0.75
-      }
-    ],
-    "Roost Wyvern": [
-      {
-        "item_id": "cvq_saddle_buckle",
-        "name": "Saddle Buckle",
-        "category": "quest",
-        "description": "It was caught in the fur between its shoulders. It's very old. It's on a strap that somebody once let out by one hole.",
-        "chance": 0.75
-      }
-    ],
-    "Rust-Red Stalker": [
-      {
-        "item_id": "cvq_red_collar",
-        "name": "Red Silk Collar",
-        "category": "quest",
-        "description": "It's a ribbon, tied round a neck, in a bow. The cat had grown since, and nobody had come back to loosen it.",
-        "chance": 0.75
-      }
-    ],
-    "Lamp Thief": [
-      {
-        "item_id": "cvq_street_lamp",
-        "name": "Lamp Off the Street",
-        "category": "quest",
-        "description": "A tin lamp with a number painted on the bottom. It's still warm.",
-        "chance": 0.75
-      }
-    ],
-    "Spore Creeper": [
-      {
-        "item_id": "cvq_blue_cap",
-        "name": "The Eating Sort",
-        "category": "quest",
-        "description": "A blue mushroom. You're nearly certain.",
-        "chance": 0.75
-      }
-    ],
-    "Fevered Digger": [
-      {
-        "item_id": "cvq_digger_thread",
-        "name": "Thread From a Pick",
-        "category": "quest",
-        "description": "Red silk, wound round and round a pick handle where the blisters would go.",
-        "chance": 0.75
-      }
-    ],
-    "Rose Wall": [
-      {
-        "item_id": "cvq_name_tag",
-        "name": "Copper Tree-Label",
-        "category": "quest",
-        "description": "A small copper label on a wire, with a family's name stamped into it and a number after. The number's how many.",
-        "chance": 0.75
-      }
-    ],
-    "Oxblood Courtier": [
-      {
-        "item_id": "cvq_contract_page",
-        "name": "Page of the Terms",
-        "category": "quest",
-        "description": "Thick cream paper, and very small writing. The ink's gone brown, and it was never ink.",
-        "chance": 0.75
-      }
-    ],
-    "Silver-Fingered Steward": [
-      {
-        "item_id": "cvq_cloak_ticket",
-        "name": "Cloakroom Ticket",
-        "category": "quest",
-        "description": "A little brass tag with a number on it. They've all got the same number.",
-        "chance": 0.75
+        "icon_id": "cb_scale_red",
+        "description": "A long red tooth that rings like a wine glass if you tap it. It goes on ringing for a bit too long.",
+        "chance": 0.75,
+        "callboard": true
       }
     ]
   }
