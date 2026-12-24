@@ -293,3 +293,17 @@ def not_learned_text(recipe: dict, profession: str | None = None) -> str:
         trade = profession.replace("_", " ").title()
         return f"You haven't learned that recipe. Buy it from {'an' if trade[0] in 'AEIOU' else 'a'} {trade} trainer."
     return f"You haven't learned that recipe. It is {where}."
+
+
+#: what a quality multiplies a recipe's shop price by
+SHOP_QUALITY = {"common": 1.0, "uncommon": 1.5, "rare": 3.0, "epic": 10.0, "legendary": 25.0}
+
+
+def shop_price(item):
+    """What a shop asks for a recipe: its trade's skill, then its quality. They were all skill times four coppers, so an epic pattern for a
+    level 60 raider's trousers cost 13 silver, the same as a white one (tools/feel.py, 24 Dec 2026)."""
+    _prof, r = get_recipe_info(getattr(item, "recipe_id", None))
+    skill = int((r or {}).get("skill_required") or 0)
+    if skill < 50:
+        return 0                                            # a beginner's page keeps its few coppers
+    return int(100 * (skill / 25) ** 2.3 * SHOP_QUALITY.get(getattr(item, "rarity", "common"), 1.0))

@@ -48,7 +48,7 @@ WOOD_WEAPONS = {"staff", "bow", "crossbow", "wand", "polearm", "tome", "idol", "
 
 def trade_for(item):
     """The trade that reworks this piece, or None."""
-    if item is None or getattr(item, "is_crafted", False):
+    if item is None or getattr(item, "is_crafted", False) or getattr(item, "storied", None):   # a Storied thing grows by its chapters
         return None
     wt = getattr(item, "weapon_type", None)
     if wt:

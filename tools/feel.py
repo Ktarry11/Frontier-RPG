@@ -77,7 +77,9 @@ def shelves():
     pygame.init()
     pygame.display.set_mode((1280, 720))
     from entities.character import Character
-    sm = StubSM(Character(name="Kyle", char_class="Warrior", level=60)) if StubSM.__init__.__code__.co_argcount > 1 else StubSM()
+    from entities.party import Party
+    hero = Character(name="Kyle", char_class="Warrior", level=60)
+    sm = StubSM(hero, Party(hero))
     out = []
     for v in get_vendor_manager().vendors.values():
         try:

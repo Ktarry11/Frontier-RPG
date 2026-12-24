@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""The Storied: every piece can be found, is worth finding, grows through every chapter, and comes back when it's sold (world/storied.py).
+
+    PYTHONPATH=.:tools python3 tools/qa_storied.py [--places]
+
+--places also loads every zone and walks to each piece (slow, about four minutes); tools/build_storied.py does that whenever it writes them.
+Never prints where one lies.
+"""
+import collections
+import os
+import re
+import statistics
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
+os.chdir(ROOT)
+os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
+os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
+
+#: about how much of a fight an effect that gives a stat is up for, by what sets it off
+UP = dict(swing=.28, crit=.17, spell=.24, heal=.25, hit=.3, block=.25, dodge=.3, parry=.25, cast=.25)
+#: words the game never says, and the writing leans on
+NEVER = re.compile(r"—|–|\bpolite|never once|primordial|theodoric|\baggro\b|\bdps\b|\bproc\b", re.I)
+
+
+def findings(places=False):
+    from entities.character import Character
+    from entities.item import Item
+    from world import storied as S
+    from world.jewelcrafting import stat_costs
+    from world.market.goods import can_trade
+    bad, worth, costs = [], [], {"spell_hit_rating": 1.0, **stat_costs()}
+    all_of = S.everything()
+    names = collections.Counter(d["name"] for d in all_of.values())
+    bad += [f"{n}: {k} of them" for n, k in names.items() if k > 1]
+    others = {d.get("name") for d in _uniques()}
+    says = collections.Counter(d["flavor_text"] for d in all_of.values()) + collections.Counter(d["scene"] for d in all_of.values())
+    bad += [f"said twice: {t}" for t, k in says.items() if k > 1]
+    spots = collections.Counter((d["zone"], d["x"], d["y"]) for d in all_of.values())
+    bad += [f"two in one spot in {z}" for (z, _x, _y), k in spots.items() if k > 1]
+    for sid, d in all_of.items():
+        who = d["name"]
+        if who in others:
+            bad.append(f"{who}: something else has that name")
+        if not d.get("icon_id"):
+            bad.append(f"{who}: no icon")
+        for t in (who, d["flavor_text"], d["scene"], str(d["does"][1])):
+            if NEVER.search(t):
+                bad.append(f"{who}: \"{NEVER.search(t).group(0)}\"")
+        last = None
+        for ch in range(1, 2 + len(S.CHAPTERS)):
+            i = S.make(sid, ch)
+            stats = {**(i.primary_stats or {}), **(i.secondary_stats or {})}
+            if not stats or any(float(v) != int(v) or v < 1 for v in stats.values()):
+                bad.append(f"{who} chapter {ch}: stats {stats}")
+            tells = (i.proc or i.use or {}).get("describe", "")
+            if len(tells) < 20 or re.search(r"\d\.\d", tells):
+                bad.append(f"{who} chapter {ch}: it says {tells!r}")
+            if S.RANK.index(i.rarity) < S.RANK.index(next((r for lv, r in S.LEAST if i.item_level >= lv), "common")):
+                bad.append(f"{who} chapter {ch}: {i.rarity} at {i.item_level}")
+            if last and (i.item_level < last.item_level or sum(stats.values()) < sum({**last.primary_stats, **last.secondary_stats}.values())):
+                bad.append(f"{who} chapter {ch}: weaker than the one before")
+            last = i
+            kind = d["does"][0]
+            if kind.endswith(":stat") and d["slot"] != "trinket" and kind.split(":")[0] in UP:
+                gives = i.proc["apply_effect"]["stat_mods"]
+                got = sum(v * costs[k] for k, v in gives.items() if k in costs) * UP[kind.split(":")[0]]
+                if got:
+                    worth.append(got / sum(v * costs.get(k, 0) for k, v in stats.items()))
+        back = Item.from_dict(last.to_dict())
+        if S.of(back) != S.of(last) or back.primary_stats != last.primary_stats:
+            bad.append(f"{who}: doesn't survive a save")
+        if can_trade(last)[0]:
+            bad.append(f"{who}: can be sold on the auction house or sent")
+    # Kyle, 24 Dec 2026: "10-15% or so stronger than regulars. Nothing too crazy"
+    mid = statistics.median(worth) if worth else 0
+    if not .09 <= mid <= .16:
+        bad.append(f"what they do is worth {mid:.0%} on top of an ordinary piece, not 10 to 15%")
+    bad += _a_life(S, Character)
+    if places:
+        bad += _walk(S)
+    return bad, len(all_of), mid
+
+
+def _uniques():
+    try:
+        from entities.boss_loot import all_defs
+        return list(all_defs())
+    except Exception:                                           # noqa: BLE001
+        import json
+        out = []
+        for f in (ROOT / "data").rglob("*.json"):
+            if "loot" in f.name and f.stat().st_size < 9_000_000:
+                try:
+                    todo = [json.loads(f.read_text(encoding="utf-8"))]
+                except ValueError:
+                    continue
+                while todo:
+                    x = todo.pop()
+                    if isinstance(x, dict):
+                        if "name" in x and "item_level" in x:
+                            out.append(x)
+                        todo += x.values()
+                    elif isinstance(x, list):
+                        todo += x
+        return out
+
+
+def _a_life(S, Character):
+    """One found, sold, bought back, and taken through every chapter."""
+    from entities.party import Party
+    from world.enchanting import can_disenchant
+    from world.gathering_manager import get_gathering_node_manager
+    from world.rework import trade_for
+    bad = []
+    p = Character("Ada", "Warrior")
+    party = Party(p)
+    sid = next(iter(S.everything()))
+    item, words = S.pick_up(p, sid)
+    if item is None or not words:
+        return ["it can't be picked up"]
+    d = S.everything()[sid]
+    if S.at(d["zone"], d["x"], d["y"], p) == sid or S.pick_up(p, sid)[0] is not None:
+        bad.append("one can be found twice")
+    if can_disenchant(p, item)[0] or trade_for(item):
+        bad.append("one can be broken down or reworked, and bought back after")
+    p.inventory.remove(item)
+    party.copper = item.sell_price - 1
+    if S.buy_back(p, party, sid)[0] is not None:
+        bad.append("one can be bought back for less than it sold for")
+    party.copper = item.sell_price
+    again, _w = S.buy_back(p, party, sid)
+    if again is None or party.copper != 0:
+        bad.append("one can't be bought back for what it sold for")
+        return bad
+    if S.buy_back(p, party, sid)[0] is not None:
+        bad.append("a second one can be bought while the first is in the bags")
+    marks = get_gathering_node_manager().make_material_instance(S.WAYMARK)
+    marks.quantity = sum(c[3] for c in S.CHAPTERS)
+    p.add_material(marks)
+    p.level = 59
+    if S.write_chapter(p, again)[0]:
+        bad.append("chapter 2 before level 60")
+    p.level = 60
+    for il, deed, _words, _cost in S.CHAPTERS:
+        if deed:
+            if S.write_chapter(p, again)[0]:
+                bad.append(f"item level {il} without its clear")
+            S.did(p, deed)
+        ok, why = S.write_chapter(p, again)
+        if not ok or again.item_level != il:
+            bad.append(f"item level {il}: {why}")
+    if p.get_material_quantity(S.WAYMARK):
+        bad.append("the chapters don't cost what they say")
+    q = Character.from_dict(p.to_dict())
+    if q.storied != p.storied or q.storied_deeds != p.storied_deeds:
+        bad.append("what's been found isn't saved on the character")
+    return bad
+
+
+def _walk(S):
+    from build_storied import Ground
+    g, bad = Ground(), []
+    for zone in sorted({d["zone"] for d in S.everything().values()}):
+        _t, reach, _p, busy = g.zone(zone)
+        for d in S.everything().values():
+            if d["zone"] == zone and ((d["x"], d["y"]) not in reach or (d["x"], d["y"]) in busy):
+                bad.append(f"{d['name']}: nobody can get to it in {zone}, or something else answers there")
+    return bad
+
+
+if __name__ == "__main__":
+    b, n, mid = findings("--places" in sys.argv)
+    for x in b:
+        print("FAIL", x)
+    print(f"storied: {n} pieces, worth {mid:.0%} more than an ordinary one in the middle; {len(b)} problems")
+    sys.exit(1 if b else 0)

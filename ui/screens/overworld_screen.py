@@ -499,6 +499,11 @@ class OverworldScreen(BaseScreen):
                 sawmill = None if (vendor or recruit or ambient_npc or gathering_node or forge) else self.zone_manager.get_sawmill_at_location()
                 chest = None if (vendor or recruit or ambient_npc or gathering_node or forge or sawmill) else self.zone_manager.get_chest_at_location()
 
+                # something lying here (world/storied.py), when nobody and nothing else answers
+                from world import storied as _storied
+                _zm = self.zone_manager
+                lying = None if (vendor or recruit or ambient_npc or gathering_node or forge or sawmill or chest) or not _zm.current_zone \
+                    else _storied.at(_zm.current_zone.name, _zm.player_x, _zm.player_y, self.state_manager.player)
                 from world.town.visit import refusal as _visit_refusal
                 _refused = _visit_refusal(ambient_npc)      # in a friend's town: their house, mail, gate, board
                 if _refused:
@@ -533,6 +538,8 @@ class OverworldScreen(BaseScreen):
                         self._start_cast(gathering_node)
                     else:
                         self._gather_node(gathering_node)
+                elif lying:
+                    self._take_storied(lying)
                 elif chest:
                     # Also instant, same reasoning as gathering nodes -
                     # no cast bar, no confirm dialog, walk up and press
@@ -1940,6 +1947,15 @@ class OverworldScreen(BaseScreen):
             player.gain_experience(xp)
         except Exception:
             pass
+
+    def _take_storied(self, sid):
+        """Something that's been lying here with a story of its own. The scene first, then what it is, in its colour."""
+        from world import storied
+        item, words = storied.pick_up(self.state_manager.player, sid)
+        if item is None:
+            self._notify(words, color=(230, 190, 150), duration=4.0)
+            return
+        self._notify(f"{words}  [{item.name}]", color=item.get_rarity_color(), duration=8.0)
 
     def _open_chest(self, chest_pos):
         """Open a chest the player is standing on - roll loot (or empty,

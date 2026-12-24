@@ -304,9 +304,14 @@ def _band_levels():
     for mod in ("cloth_drops", "skinning_drops", "meat_drops"):
         try:
             m = __import__(f"entities.{mod}", fromlist=["BANDS"])
-            for lo, hi, table in m.BANDS:
+            # what really drops on the way to 60 (the frontier's own leathers and cloths come much sooner than BANDS says, 24 Dec
+            # 2026: dredged leather was priced as a level 53 thing, and it's skinned at 35), and BANDS for what's only at the top
+            early = getattr(m, "PRE_60_BANDS", None) or []
+            known = {mid for _lo, _hi, table in early for mid in table}
+            for lo, hi, table in list(early) + [(a, b, {k: v for k, v in t.items() if k not in known}) for a, b, t in m.BANDS]:
                 for mid in table:
-                    lv.setdefault(mid, []).append((lo + min(hi, 60)) / 2)
+                    # a thing that drops across a wide band is wanted when it starts to drop, not in the middle
+                    lv.setdefault(mid, []).append(min(lo + 8, (lo + min(hi, 60)) / 2))
         except Exception:
             pass
     for mid, d in (_load("data/creatures/mob_materials.json").get("materials") or {}).items():
