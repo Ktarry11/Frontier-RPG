@@ -21,8 +21,8 @@ How this file works:
   Underforge of the First House are in `data/raids/raids.json`.
 - **The tier 1 raids and the seven leviathans, reworked before the Fallen Bluff** (Kyle, 23 Dec 2026: "before fallen bluffs
   we look at the other T1 raids + leviathans....scale these and work these....then based on that fallen bluffs is a step
-  up", and "We can rework these raids and raid zones properly"), for players in item level 69-75. The fights are done (`docs/raid_standard.md`). Still to come: the three raids'
-  maps, rebuilt the way this week's dungeons were, Gallery Zero first; then the leviathans' lairs; then the raids in the
+  up", and "We can rework these raids and raid zones properly"), for players in item level 69-75. The fights are done (`docs/raid_standard.md`). Gallery Zero's map is rebuilt too (the inside of a
+  giant lock). Still to come: the Sunless Call's five maps and the Underforge's four; then the leviathans' lairs; then the raids in the
   Dungeon Atlas, which only lists dungeons today.
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to

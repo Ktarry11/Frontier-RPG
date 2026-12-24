@@ -1790,12 +1790,12 @@ class PortalManager:
             },
             "Kael's Bastion": {
                 (48, 86): ("The Crystalline Underdark", 72, 84),    # arrive (72,82), on the forecourt
-                (82, 69): ("Gallery Zero", 75, 6),                  # down Dig Site Zero's shaft (world/raid.py seals it)
+                (82, 69): ("Gallery Zero", 90, 6),                  # down Dig Site Zero's shaft (world/raid.py seals it)
             },
             # Gallery Zero, the Underdark raid (tools/handbuilt_gallery_zero.py): the stair up, and the fast way out
             "Gallery Zero": {
-                (75, 2): ("Kael's Bastion", 82, 72),                # back up the shaft: arrive (82,70)
-                (122, 178): ("Kael's Bastion", 82, 72),             # the fast way out past the Hinge
+                (90, 0): ("Kael's Bastion", 82, 72),                # back up the shaft: arrive (82,70)
+                (136, 222): ("Kael's Bastion", 82, 72),             # the fast way out past the Hinge
             },
             "Hammerfall": {
                 # The one hole in the stockade rim - see handbuilt_hammerfall.cliff_field,
