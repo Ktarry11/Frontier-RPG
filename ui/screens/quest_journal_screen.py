@@ -432,6 +432,8 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
             from world.quest_fights import fights as _fights
             f = _fights().get(str(objective.target), {})
             return f"Go to: {f.get('where')} ({f.get('zone')})" if f.get("where") else ""
+        if objective.objective_type == ObjectiveType.STEPS:
+            return f"In {str(objective.zone).replace('_', ' ').title()}. The quest says where, and in what order."
         if objective.objective_type == ObjectiveType.EXPLORE and objective.target:
             zone = str(objective.target).replace('_', ' ').title()
             spot = getattr(objective, "label", None)

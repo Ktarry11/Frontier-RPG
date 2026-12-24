@@ -410,7 +410,10 @@ def place_portals(L, portals, arrivals, caves=None):
     for (px, py) in arrivals:
         z.collision_layer[py][px] = None
     for (px, py), (spr, w, h) in (caves or {}).items():
-        L.cave(px, py, spr, w, h)
+        if "/" in spr:                                   # a way in that's a picture of something else, by its path under assets/tiles
+            z.add_landmark(f"assets/tiles/{spr}.png", px - w // 2, py - h + 1, w, h, mouth_offset=(w // 2, h - 1))
+        else:
+            L.cave(px, py, spr, w, h)
 
 
 def register_subzones(L, subzones):

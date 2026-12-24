@@ -7638,6 +7638,413 @@
       "where": "the cairn on the North Shelf",
       "chain": "the_lent_copper"
     },
+    "ub_the_stern": {
+      "zone": "The Underbed",
+      "at": [
+        146,
+        122
+      ],
+      "radius": 5,
+      "level": 10,
+      "waves": [
+        [
+          "Dry-Dock Crab",
+          "Dry-Dock Crab"
+        ],
+        [
+          "Dry-Dock Crab",
+          "Bedwater Snapper"
+        ]
+      ],
+      "where": "the ferry's stern on the Sandbars",
+      "intro": "You put your head inside the stern. Two crabs stop chewing, and they look at you with a rivet each.",
+      "between": [
+        "The rest of the luggage gets up. It was sitting on a snapper."
+      ],
+      "won": "It's quiet in the stern. There are three suitcases here with the names scratched off, and all three of them are empty.",
+      "objective": "ub_the_stern"
+    },
+    "ub_first_shift": {
+      "zone": "The Underbed",
+      "at": [
+        42,
+        36
+      ],
+      "radius": 5,
+      "level": 12,
+      "waves": [
+        [
+          "Bedminer",
+          "Bedminer"
+        ],
+        [
+          "Works Guard",
+          "Bedminer"
+        ]
+      ],
+      "where": "the old oxbow, north-west of Keel-Up",
+      "intro": "There are nine pumps, and pipes going up into the river. Somebody shouts, \"You're not on the rota!\" and blows a whistle.",
+      "between": [
+        "The second shift's come early. They don't look pleased about it."
+      ],
+      "won": "The whistle rolls away down the bank. Behind you the pumps go on, thump, and thump, and thump.",
+      "objective": "ub_first_shift"
+    },
+    "ub_top_bunk": {
+      "zone": "The Underbed",
+      "at": [
+        104,
+        43
+      ],
+      "radius": 4,
+      "level": 11,
+      "waves": [
+        [
+          "Runaway Puddle",
+          "Runaway Puddle"
+        ],
+        [
+          "Runaway Puddle",
+          "Runaway Puddle"
+        ]
+      ],
+      "where": "the hull of the Second Wind, in Keel-Up",
+      "intro": "You thump on the hull. There's a slosh, and a porthole opens, and somebody throws themselves out of it.",
+      "between": [
+        "Two more come out of the window after them. One of them's got a pillow."
+      ],
+      "won": "They run off down the shingle, and they're giggling. It's all gone quiet upstairs, apart from the lady in number six.",
+      "objective": "ub_top_bunk"
+    },
+    "ub_leech_in_a_hat": {
+      "zone": "The Underbed",
+      "at": [
+        128,
+        74
+      ],
+      "radius": 5,
+      "level": 11,
+      "waves": [
+        [
+          "Mud-Lark Leech",
+          "Mud-Lark Leech"
+        ],
+        [
+          "Mud-Lark Leech",
+          "Reed Lurker"
+        ]
+      ],
+      "where": "the Narrows, between Keel-Up and the Sandbars",
+      "intro": "There's a box lid, and there's another one. Then the hat turns round, and it's got a leech in it.",
+      "between": [
+        "Something bigger comes out of the reeds. It isn't wearing anything, and it looks as if it minds."
+      ],
+      "won": "The one with the veil goes off down the river bed, very slowly, with its nose in the air. You haven't got the heart.",
+      "objective": "ub_leech_in_a_hat"
+    },
+    "qk_a_shove": {
+      "zone": "The Quiet Kingdom",
+      "at": [
+        52,
+        125
+      ],
+      "radius": 5,
+      "level": 13,
+      "waves": [
+        [
+          "Queue Jumper",
+          "Queue Jumper"
+        ],
+        [
+          "Queue Jumper",
+          "Queue Jumper"
+        ]
+      ],
+      "where": "the Long Wait, west of Kingswake",
+      "intro": "There's a knot of people in the road, and they're all elbows. \"I'm only asking a question!\" shouts one, and he comes straight at you.",
+      "between": [
+        "His brother was holding his place for him, and now he's not."
+      ],
+      "won": "Everybody shuffles up. A lady with a fan gives you a nod, and that's as good as a cheer, round here.",
+      "objective": "qk_a_shove"
+    },
+    "qk_the_crow_court": {
+      "zone": "The Quiet Kingdom",
+      "at": [
+        180,
+        60
+      ],
+      "radius": 5,
+      "level": 14,
+      "waves": [
+        [
+          "Court Crow",
+          "Court Crow"
+        ],
+        [
+          "Court Crow",
+          "Mourning-Moth",
+          "Court Crow"
+        ]
+      ],
+      "where": "the Crow Court",
+      "intro": "You put the case. There's a dreadful silence, and then counsel for the other side goes for your eyes.",
+      "between": [
+        "Somebody objects, or it might only be 'caw'. They've called a witness."
+      ],
+      "won": "A tall gentleman with a dog bangs on a chest for order. \"One more song,\" he says, \"and then coats.\" The whole court rises, straight up into the trees.",
+      "objective": "qk_the_crow_court"
+    },
+    "qk_the_stable_door": {
+      "zone": "The Quiet Kingdom",
+      "at": [
+        144,
+        58
+      ],
+      "radius": 5,
+      "level": 15,
+      "waves": [
+        [
+          "Night Groom",
+          "Night Groom"
+        ],
+        [
+          "Hearse Horse",
+          "Night Groom"
+        ]
+      ],
+      "where": "the big stall in the Last Stables",
+      "intro": "You knock on the door. \"He said nobody!\" shouts a voice, and the top half of the door flies open.",
+      "between": [
+        "Somebody's left the bolt off, and one of the horses has decided to join in."
+      ],
+      "won": "It goes quiet, and then there's another sound. It's a brush, going down a very long neck.",
+      "objective": "qk_the_stable_door"
+    },
+    "qk_not_on_the_list": {
+      "zone": "The Quiet Kingdom",
+      "at": [
+        138,
+        128
+      ],
+      "radius": 4,
+      "level": 13,
+      "waves": [
+        [
+          "Loose Page of the Guest List",
+          "Loose Page of the Guest List"
+        ],
+        [
+          "Loose Page of the Guest List",
+          "Loose Page of the Guest List"
+        ]
+      ],
+      "where": "the Short Wait, next to Barnaby Crake",
+      "intro": "Two pages come flapping up the road, reading everybody's face. They stop at Barnaby. They look at you.",
+      "between": [
+        "Here come A to F. They'd like to know how you're spelling that."
+      ],
+      "won": "The last page blows off down the road and wraps itself round a lamp. Barnaby lets his breath out, and he remembers too late that he isn't supposed to have any.",
+      "objective": "qk_not_on_the_list"
+    },
+    "oc_the_deep_end": {
+      "zone": "The Open Cage",
+      "at": [
+        172,
+        124
+      ],
+      "radius": 5,
+      "level": 15,
+      "waves": [
+        [
+          "Water-Dish Newt",
+          "Water-Dish Newt"
+        ],
+        [
+          "Water-Dish Newt",
+          "Bell-Gull",
+          "Water-Dish Newt"
+        ]
+      ],
+      "where": "the edge of the Water Dish",
+      "intro": "You ring the little handbell and you shout, \"That's your time up, so everybody out!\" Two long green heads come up, and they look very put out.",
+      "between": [
+        "The rest of the swimming club would like a word about the timetable."
+      ],
+      "won": "It goes quiet. There's a duck on the far side, and it looks at you, and it gets out as well.",
+      "objective": "oc_the_deep_end"
+    },
+    "oc_dinner_guard": {
+      "zone": "The Open Cage",
+      "at": [
+        60,
+        118
+      ],
+      "radius": 5,
+      "level": 15,
+      "waves": [
+        [
+          "Sparrow the Size of a Pony",
+          "Sparrow the Size of a Pony"
+        ],
+        [
+          "Sparrow the Size of a Pony",
+          "Husk Weevil",
+          "Sparrow the Size of a Pony"
+        ]
+      ],
+      "where": "the west half of the Perch",
+      "intro": "You put the basket down for a moment. That's all it takes. There's a thump behind you, and another thump, and something says 'Cheep' in a very deep voice.",
+      "between": [
+        "You've got a loaf in each hand. Here come the ones who heard about it from the others."
+      ],
+      "won": "There's a lot of fluff about. You've still got three hundred and ninety-one loaves, and that'll have to do.",
+      "objective": "oc_dinner_guard"
+    },
+    "oc_something_on_the_perch": {
+      "zone": "The Open Cage",
+      "at": [
+        134,
+        118
+      ],
+      "radius": 5,
+      "level": 17,
+      "waves": [
+        [
+          "Cat That Got In"
+        ],
+        [
+          "Cat That Got In",
+          "Cat That Got In"
+        ]
+      ],
+      "where": "the east half of the Perch",
+      "intro": "Rufus holds up the lamp. There are two green lights at the end of the perch, and they're a yard apart, and then they blink.",
+      "between": [
+        "That was the quiet one."
+      ],
+      "won": "The last one washes a paw, as if it was going anyway. Rufus hasn't breathed for some time.",
+      "objective": "oc_something_on_the_perch"
+    },
+    "oc_warm_side": {
+      "zone": "The Open Cage",
+      "at": [
+        118,
+        186
+      ],
+      "radius": 5,
+      "level": 17,
+      "waves": [
+        [
+          "Draught Under the Door",
+          "Draught Under the Door"
+        ],
+        [
+          "Nest-Robber",
+          "Nest-Robber"
+        ],
+        [
+          "Draught Under the Door",
+          "Nest-Robber",
+          "Draught Under the Door"
+        ]
+      ],
+      "where": "Mother Hesper's yard, in the south of Husk",
+      "intro": "The lamps all lean over at once. Something cold has got in under the door, and it goes straight for the egg.",
+      "between": [
+        "You can hear wings. Word's got round that there's an egg out, and nobody sitting on it.",
+        "They've stopped taking turns."
+      ],
+      "won": "The lamps stand up straight again. You put both hands on the shell. It's warm, and there's a knock from the inside, and then a long think, and then another one.",
+      "objective": "oc_warm_side"
+    },
+    "un_always_a_dog": {
+      "zone": "The Undelivered",
+      "at": [
+        176,
+        106
+      ],
+      "radius": 5,
+      "level": 26,
+      "waves": [
+        [
+          "Postman's Dog",
+          "Postman's Dog"
+        ],
+        [
+          "Postman's Dog",
+          "Postman's Dog",
+          "Postman's Dog"
+        ]
+      ],
+      "where": "the crates in Return to Sender",
+      "intro": "Kit puts one foot over the line. There's a growl, and it comes from behind the crates, and then there's another one, and it comes from behind you.",
+      "between": [
+        "\"There's always one more,\" says Kit. \"It's in the training.\""
+      ],
+      "won": "The last one rolls over. Kit looks at it for a while, and then he bends down and scratches its stomach. \"Oh,\" he says. \"Is that all it was?\"",
+      "objective": "un_always_a_dog"
+    },
+    "un_final_reminder": {
+      "zone": "The Undelivered",
+      "at": [
+        22,
+        88
+      ],
+      "radius": 5,
+      "level": 26,
+      "waves": [
+        [
+          "Small-Print Imp",
+          "Small-Print Imp"
+        ],
+        [
+          "Junk Mailer",
+          "Small-Print Imp",
+          "Junk Mailer"
+        ]
+      ],
+      "where": "the west toll-gate",
+      "intro": "\"We've come about the toll,\" says a small red person with a very long piece of paper. \"It seems that you've been undercharging. Since the beginning.\"",
+      "between": [
+        "\"There's also the matter of interest,\" says somebody taller, and he puts his foot in the gate."
+      ],
+      "won": "The long piece of paper's still going, all by itself, off down the road. Jessamy treads on the end of it.",
+      "objective": "un_final_reminder"
+    },
+    "un_he_is_reading": {
+      "zone": "The Undelivered",
+      "at": [
+        190,
+        48
+      ],
+      "radius": 5,
+      "level": 27,
+      "waves": [
+        [
+          "Junk Mailer",
+          "Junk Mailer"
+        ],
+        [
+          "Junk Mailer",
+          "Stamp-Moth",
+          "Junk Mailer"
+        ],
+        [
+          "Junk Mailer",
+          "Junk Mailer",
+          "Junk Mailer"
+        ]
+      ],
+      "where": "the bottom of the Stamp",
+      "intro": "They come up the steps with their arms full. \"Is the householder in?\" says the one at the front, and he's already got a foot past you.",
+      "between": [
+        "\"Perhaps we could interest you in a carpet,\" says the next lot.",
+        "\"This is a courtesy call,\" say the last three, and there's nothing courteous about it."
+      ],
+      "won": "There are leaflets all the way down the steps. Albert's still standing in front of the door, and nobody's ever helped him with it before.",
+      "objective": "un_he_is_reading"
+    },
     "cb_wa_point_raid": {
       "zone": "West Azshara",
       "at": [

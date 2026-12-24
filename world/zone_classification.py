@@ -101,6 +101,8 @@ DUNGEONS = [
     # the wings that only open on a mythic run (tools/handbuilt_mythic_wings.py, world/mythic.py, 24 Dec 2026)
     "Ragefire Chasm: The Drained Lake", "Wailing Caverns: The Waking Side", "Shadowfang Keep: The Howling Cellar", "Blackfathom Deeps: The Dry Side",
     "The Meridian Athenaeum: Late Returns", "Scarlet Monastery: The Confessional", "Uldaman: The Empty Cell", "The Gravity Foundry: The Upside Floor",
+    "Razorfen Kraul: The Listening Ear", "Durnholde Keep: The Betting Floor", "The Thunderwell: The Storm Nursery", "Thunder Axe Fortress: The Axe",
+    "Scholomance: The Staff Room", "The Eighth Ring: The Ninth Ring", "The King's Second Funeral: The Third Funeral", "The Pumphouse: Tank Nine",
     # the Caverns of Time's five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
     "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Hour That Stuck", "The Makers' Yard",
     "The Festival House", "The Ninth Generation", "The Old Drag: The First Camp", "The Old Drag",

@@ -14,6 +14,6 @@ King Osmund the Brief reigned for nine days and nobody remembers him, except for
 | Dungeon | The King's Second Funeral, 14-17, a coffin seen from above: the Herald of Nobody in Particular, Mother Suet, Old Bell-Rope, the Weeping Committee, the Stand-In; on heroic, the First Funeral |
 | Cave | The Paupers' Vault, 13-15: the Landlord of the Cheap Seats |
 | Rares | 4 |
-| Quests | 22, from Brill and the Sepulcher in |
+| Quests | 32, from Brill and the Sepulcher in. Riddles, four scripted fights, something done in the right order, and a choice. Half of them have something to kill or gather in them, and half don't. |
 | Storied items | 15 |
 | Hidden caches | 4 |

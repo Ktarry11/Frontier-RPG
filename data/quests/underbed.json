@@ -208,21 +208,13 @@
       "zone": "underbed",
       "level_min": 9,
       "level_max": 11,
-      "description": "I've got forty passengers and I had forty-three. When she went over, the stern came off, and it's lying out on the sandbars to the south with three people's luggage in it. I'd go myself, but a captain doesn't leave her ship, and I'm not starting now because it's dry. Go and have a look at it for me. And while you're there, thin out those Dry-Dock Crabs, because they've started on the woodwork.",
+      "description": "I've got forty passengers and I had forty-three. When she went over, the stern came off, and it's lying out on the sandbars to the south with three people's luggage in it. I'd go myself, but a captain doesn't leave her ship, and I'm not starting now because it's dry. Go and have a look at it for me. I ought to say that there's something eating it. You can hear it from here at night, and it sounds like somebody having toast.",
       "objectives": [
         {
-          "type": "explore",
-          "target": "underbed",
-          "target_x": 146,
-          "target_y": 122,
-          "radius": 7,
-          "label": "Find the ferry's stern on the Sandbars"
-        },
-        {
-          "type": "kill",
-          "target": "Dry-Dock Crab",
-          "count": 6,
-          "zone": "underbed"
+          "type": "fight",
+          "target": "ub_the_stern",
+          "count": 1,
+          "label": "Look inside the ferry's stern on the Sandbars, and see off whatever's eating it"
         }
       ],
       "accept_text": "Follow the river. I know, but you'll see what I mean. It's all still there, it's only the wet that's gone.",
@@ -307,19 +299,17 @@
       "zone": "underbed",
       "level_min": 10,
       "level_max": 12,
-      "description": "Look up for me, and do it properly. When we first came down here you couldn't see the sun through that. Now I can tell you what time it is. The river's getting thinner, and it isn't the season, because I've had thirty of its seasons. There's an old tauren down at the Drip called Ahote, and all that he does is count. Go and ask him how much we've lost.",
+      "description": "Look up for me, and do it properly. When we first came down here you couldn't see the sun through that. Now I can tell you what time it is. The river's getting thinner, and it isn't the season, because I've had thirty of its seasons. There's an old tauren down at the Drip called Ahote, and all that he does is count. Go and ask him how much we've lost. If you make him lose his place, then you'll have to help him find it again. He does it with pebbles.",
       "objectives": [
         {
-          "type": "explore",
-          "target": "underbed",
-          "target_x": 58,
-          "target_y": 108,
-          "radius": 6,
-          "label": "Go down to the Drip and speak to Rain-Listener Ahote"
+          "type": "dialogue",
+          "topics": [
+            "the_count"
+          ]
         }
       ],
       "accept_text": "He's a bit slow to answer. He'll be in the middle of a number.",
-      "turn_in_text": "Six thousand, one hundred and nine. Oh, did the captain send you? Tell her a third. A third of the whole river since the spring.\n\nIt isn't drying up. Rivers get slower when they dry up. This is going faster, it's in a hurry to get somewhere, and it's going that way.",
+      "turn_in_text": "Then it's down by a third. A third of the whole river, since the spring.\n\nIt isn't drying up. Rivers get slower when they dry up. This is going faster, it's in a hurry to get somewhere, and it's going that way.",
       "next_quest_id": "ub_the_wrong_way",
       "turn_in_npc_id": "ub_listener",
       "requires_quests": [
@@ -399,20 +389,18 @@
       "zone": "underbed",
       "level_min": 11,
       "level_max": 13,
-      "description": "Water's a simple thing. It wants to go down, and it'll take any road that does. So when I see the river overhead bending to the north, uphill, I know that somebody's asked it to. There's an old oxbow up there past the ferry. The river gave it up a hundred years ago. I can hear it from here when the wind drops, and it goes thump, and thump, and thump. Walk up there and see what's making that noise. If there's a Bedminer or two about, then see what they do when they see you, and don't stand still for it.",
+      "description": "Water's a simple thing. It wants to go down, and it'll take any road that does. So when I see the river overhead bending to the north, uphill, I know that somebody's asked it to. There's an old oxbow up there past the ferry. The river gave it up a hundred years ago. I can hear it from here when the wind drops, and it goes thump, and thump, and thump. Walk up there and see what's making that noise. If somebody blows a whistle at you, then you've found it. You'll meet Runaway Puddles on the way, and they'll be upset. They've come from up there. Let a few of them go, the only way that they can.",
       "objectives": [
         {
-          "type": "explore",
-          "target": "underbed",
-          "target_x": 42,
-          "target_y": 36,
-          "radius": 6,
+          "type": "fight",
+          "target": "ub_first_shift",
+          "count": 1,
           "label": "Find what's thumping in the old oxbow, north-west of Keel-Up"
         },
         {
           "type": "kill",
-          "target": "Bedminer",
-          "count": 5,
+          "target": "Runaway Puddle",
+          "count": 4,
           "zone": "underbed"
         }
       ],
@@ -495,17 +483,28 @@
       "zone": "underbed",
       "level_min": 11,
       "level_max": 13,
-      "description": "There's a goblin sitting on a rock, up on the way to those pumps, and he's been there since yesterday. I took him some soup. He told me that he doesn't work there any more, and then he put his hard hat back on. I think that he wants somebody to ask him a question. You've got a kinder face than I have.",
+      "description": "There's a goblin sitting on a rock, up on the way to those pumps, and he's been there since yesterday. I took him some soup. He told me that he doesn't work there any more, and then he put his hard hat back on. I think that there's something he'd like to say. You've got a kinder face than I have, so take him a second bowl. Give him the soup first. Then don't ask him anything. That's how I get everything I know. I'll need some Earthroot for the pot first, because the last of it went into yesterday's.",
       "objectives": [
         {
           "type": "deliver",
           "target": "ubq_soup",
           "count": 1,
           "label": "Take a second bowl of soup to Rigger Sprock, on the path to the Pumps"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "say_nothing"
+          ]
+        },
+        {
+          "type": "gather",
+          "target": "herb_earthroot",
+          "count": 3
         }
       ],
-      "accept_text": "Give him the soup first. Then say nothing, and wait. That's how I get everything I know.",
-      "turn_in_text": "Is that the fish one? It's always the fish one. Thanks.\n\nAll right, listen. I put those pumps in. I thought it was for a town. I thought somebody was thirsty! They're putting it in bottles, and they've got a fella who does the labels.",
+      "accept_text": "It'll feel like a long time. It's never as long as you think.",
+      "turn_in_text": "All right, listen. I put those pumps in. I thought it was for a town. I thought somebody was thirsty! They're putting it in bottles, and they've got a fella who does the labels.\n\nIs there any more of that? It's always the fish one. It's good, though.",
       "next_quest_id": "ub_righty_tighty",
       "turn_in_npc_id": "ub_deserter",
       "grant_items": {
@@ -601,22 +600,49 @@
       "zone": "underbed",
       "level_min": 12,
       "level_max": 14,
-      "description": "You can't just smash a pump. I mean, you can, and then it takes your head off. You've got to shut the valves first, and every hand on that crew's got a key for his own valve and nobody else's, and there's a Works Guard on every door, because old Grix doesn't trust any of us. So go into the Pumphouse and get the keys off the Pump Hands. Once we've got a pocketful, there's nothing to stop anybody going in and having a word with him.",
+      "description": "You can't just smash a pump. I mean, you can, and then it takes your head off. There are four big valves out there in the works, and you've got to shut them in the right order, or the pressure's got nowhere to go and it comes out of the first one again. I had a rhyme for it. 'Start at the crane, and it won't cause you pain. The pipes come next, where the four of them meet. Then the well with the hat on, by the old goblin's seat. And last is the still, where the hooch used to be, and if you've done it right you'll be home for your tea.' There's no goblin's seat now. I was sitting on it. You'll want to knock a few Works Guards on the head before you start. They don't like it when things go quiet.",
       "objectives": [
         {
-          "type": "fetch",
-          "target": "ubq_valve_key",
-          "count": 6
+          "type": "steps",
+          "zone": "underbed",
+          "label": "Shut the four valves at the Pumps, in the order of Sprock's rhyme",
+          "spots": [
+            {
+              "x": 44,
+              "y": 37,
+              "text": "The wheel by the crane turns, and it stops with a clunk.",
+              "r": 3
+            },
+            {
+              "x": 40,
+              "y": 27,
+              "text": "All four pipes shudder, and then they go quiet.",
+              "r": 3
+            },
+            {
+              "x": 22,
+              "y": 33,
+              "text": "The well coughs up its steam and dies away. There's one to go.",
+              "r": 3
+            },
+            {
+              "x": 22,
+              "y": 54,
+              "text": "The still gives one long sigh. Number four's shut, and nothing's blown up.",
+              "r": 3
+            }
+          ],
+          "wrong": "That wasn't the one. There's a bang, and every wheel you've shut spins back open. You'll have to start again at the crane."
         },
         {
           "type": "kill",
           "target": "Works Guard",
-          "count": 5,
+          "count": 4,
           "zone": "underbed"
         }
       ],
-      "accept_text": "It's the big door with the picks over it. If anybody asks, you're from head office. They're all scared of head office.",
-      "turn_in_text": "That's one, two, three... and that's mine! I'd know it anywhere, I scratched that on it.\n\nIt was meant as a joke. Nobody down there ever laughed at it, and I should have left that day.",
+      "accept_text": "If anybody asks, you're from head office. They're all scared of head office.",
+      "turn_in_text": "You did it! I heard them go, one, two, three, four, and nobody's head came off.\n\nThat rhyme was meant as a joke. I used to sing it on nights. Nobody down there ever laughed at it, and I should have left that day.",
       "next_quest_id": "ub_turn_it_off",
       "requires_quests": [
         "ub_two_lunches"
@@ -797,20 +823,26 @@
       "zone": "underbed",
       "level_min": 12,
       "level_max": 14,
-      "description": "I've had a word from Plainswalker Teyra, out on the Far Bank. Three people walked past her on the day that we came down. They had suitcases. She pointed them up the hole to the Barrens, and she never thought to mention it, because she says that nobody asked. So that's forty, and that's three. Would you go over there and get it out of her in writing? I've got a log to fill in.",
+      "description": "I've had a word from Plainswalker Teyra, out on the Far Bank. Three people walked past her on the day that we came down. They had suitcases. She pointed them up the hole to the Barrens, and she never thought to mention it, because she says that nobody asked. So that's forty, and that's three. Would you go over there and get it out of her? I've got a log to fill in, and I'd like their names in it. The path goes through the Hanging Reeds, and there are Reed Lurkers in there. Thin them out while you're passing, because I've got people who want to walk that way too.",
       "objectives": [
         {
-          "type": "explore",
-          "target": "underbed",
-          "target_x": 18,
-          "target_y": 98,
-          "radius": 6,
-          "label": "Ask Plainswalker Teyra about the three passengers, on the Far Bank"
+          "type": "dialogue",
+          "topics": [
+            "the_birdcage",
+            "the_green_lady",
+            "the_question"
+          ]
+        },
+        {
+          "type": "kill",
+          "target": "Reed Lurker",
+          "count": 4,
+          "zone": "underbed"
         }
       ],
       "accept_text": "I want their names, if she's got them. If she hasn't, then I'll have what they were wearing.",
-      "turn_in_text": "A man with a birdcage, a tall lady in green, and a boy who wouldn't stop asking when we'd get there. That's what I told them. I said, 'It's up there,' and they went up.\n\nHere, I've written it down. You can tell your captain that everybody she was carrying got to the other side. It's only that some of them are taking the long way.",
-      "next_quest_id": null,
+      "turn_in_text": "A man with a birdcage, a tall lady in green, and a young fellow who wouldn't stop asking when we'd get there. That's all three. They all went up, and they didn't go together.\n\nIf your captain wants more than that then somebody'll have to go after them. I'd start with the birdcage. You don't forget a birdcage.",
+      "next_quest_id": "ub_the_man_with_the_birdcage",
       "turn_in_npc_id": "ub_scout",
       "requires_quests": [
         "ub_turn_it_off"
@@ -1070,16 +1102,47 @@
       "zone": "underbed",
       "level_min": 9,
       "level_max": 11,
-      "description": "I count the rivets every night. It's how I get to sleep. There were four thousand and twelve in this hull when I signed on, and last night there were three thousand, nine hundred and sixty. It's those crabs. They come in when it's dark and they twist them out, and I think that they do it for the taste. She's stood up to being dropped off a river. I'm not going to have her eaten.",
+      "description": "I count the rivets every night. It's how I get to sleep. There were four thousand and twelve in this hull when I signed on, and last night there were three thousand, nine hundred and sixty. It's the crabs. I put a dab of red paint on every rivet on the port side, and this morning there was a trail of it going out of town. I want to know where they're taking them! Start at the lamp where the path goes down, and follow the red until it stops.",
       "objectives": [
+        {
+          "type": "steps",
+          "zone": "underbed",
+          "label": "Follow the red paint from the east side of Keel-Up",
+          "spots": [
+            {
+              "x": 126,
+              "y": 58,
+              "text": "There's a dab of red paint on a stone, and another one further on.",
+              "r": 3
+            },
+            {
+              "x": 131,
+              "y": 82,
+              "text": "There's more red here. Something's been dragged through here, sideways.",
+              "r": 3
+            },
+            {
+              "x": 138,
+              "y": 108,
+              "text": "The paint goes round a rowboat, twice. They were lost.",
+              "r": 3
+            },
+            {
+              "x": 168,
+              "y": 114,
+              "text": "You've found it. It's a heap of rivets as high as your knee, and they've been sorted by size.",
+              "r": 3
+            }
+          ]
+        },
         {
           "type": "fetch",
           "target": "ubq_rivet",
-          "count": 6
+          "count": 2
         }
       ],
-      "accept_text": "They're big ones, and they've got her initials on. You'll know them.",
-      "turn_in_text": "That's half of a side! Good, I'll have these back in by supper.\n\nI've been thinking that I should paint the rest with something that crabs don't like. I tried mustard. Now I've got crabs that like mustard.",
+      "accept_text": "I need two of the big ones back tonight, whatever you find, because she's started to groan.",
+      "turn_in_text": "They'd sorted them by size? Well, that's better than my last apprentice.\n\nI'll tell you what I think. I think that they're building something. I'm not going to stop them. I'll leave a bucket of the bent ones out by the lamp, and we'll see what we get.",
       "next_quest_id": null,
       "reward_exp": 680,
       "reward_gold": 2350,
@@ -1154,17 +1217,17 @@
       "zone": "underbed",
       "level_min": 10,
       "level_max": 12,
-      "description": "All right, so people drop spoons, and I pick up spoons, and that's been fine for everybody. Then the leeches got into it. I don't know why. I think they like the shine! You find one that rattles, and you've found a leech with a canteen of cutlery in it. I'm so close to a full set of the ones with the rose on. I need the little ones, for eggs.",
+      "description": "All right, so people drop spoons, and I pick up spoons, and that's been fine for everybody. Then the leeches got into it. I don't know why. I think they like the shine! You find one that rattles, and you've found a leech with a canteen of cutlery in it. I'm so close to a full set of the ones with the rose on. I've got eleven. There's one missing, and it's going to be in the very last leech that you look in, because it always is.",
       "objectives": [
         {
           "type": "fetch",
           "target": "ubq_spoon",
-          "count": 6
+          "count": 1
         }
       ],
       "accept_text": "Give them a shake first. If it rattles, that's a good one.",
-      "turn_in_text": "It's the rose! That's the rose, that's another rose, and that one's a fork, but I'll have it.\n\nThey belonged to somebody, you know. I think about her. She had a boat, and a picnic, and a husband who said, 'I'll do it, sit down, I've got it.'",
-      "next_quest_id": "ub_things_you_dropped",
+      "turn_in_text": "It's the rose! That's all twelve! Hang on, there's a name on the back of this one. It says, 'Marta and Edwin, Farthing Farm.'\n\nThey belonged to somebody. I mean, I knew that they did. But she had a name, and she had a farm, and she had a husband who said, 'You sit down, I'll do the washing up.' Oh, I can't keep these.",
+      "next_quest_id": "ub_marta_and_edwin",
       "reward_exp": 740,
       "reward_gold": 2600,
       "unique_item_defs": [
@@ -1244,20 +1307,25 @@
       "zone": "long_drop",
       "level_min": 10,
       "level_max": 12,
-      "description": "There's a hole past the sandbars. It's called the Long Drop, and everything that's too good to stop on the way ends up at the bottom of it. I've been down there once. There's rocking chairs! There's a globe! But the crayfish have got their claws round all of it, and they've sorted it into piles, and they don't like it one bit if you mix up the piles. Get me what you can.",
+      "description": "There's a hole past the sandbars. It's called the Long Drop, and everything that's too good to stop on the way ends up at the bottom of it. There's rocking chairs down there! There's a globe! And there's a book, and that's what I want. It's the purser's book. He wrote down everything that anybody ever lost off that ferry, and who lost it, and if I had that then I could do it properly. I could give it all back. It'll be down in the bend, with the good stuff. Have a look round while you're there, and tell me what else they've got.",
       "objectives": [
+        {
+          "type": "explore",
+          "target": "long_drop",
+          "target_x": 52,
+          "target_y": 104,
+          "radius": 7,
+          "label": "Find the heap of lost things in the Long Drop"
+        },
         {
           "type": "fetch",
           "target": "ubq_lost",
-          "count": 7
+          "count": 1
         }
       ],
-      "accept_text": "If you see a wooden leg, it's the left one that I'm after.",
-      "turn_in_text": "Oh, that's lovely. That's somebody's best thimble. That's a real knife, that is, and there's a name on it.\n\nI'm going to put a table out by the steps, with all the names facing up. You'd be surprised who walks past.",
+      "accept_text": "Something down there's got its claws round that book. They like the pictures.",
+      "turn_in_text": "This is it! Look, it goes back forty years. 'One umbrella, Mister Osk. One tooth, Missus Osk.'\n\nI'm going to put a table out by the steps, with all the names facing up. You'd be surprised who walks past.",
       "next_quest_id": "ub_the_ring",
-      "requires_quests": [
-        "ub_nine_hundred_spoons"
-      ],
       "reward_exp": 740,
       "reward_gold": 2600,
       "unique_item_defs": [
@@ -1423,16 +1491,16 @@
       "zone": "underbed",
       "level_min": 10,
       "level_max": 12,
-      "description": "I got a problem wit' me line. It go up fine. But when it come down it come down on de reeds, and dey grab it, and I spend all day up a ladder pickin' knots. Now, dem reeds is hollow, and dey grow down from de river like straws. You bring me some good ones and I can run de line right t'rough de middle! De lurkers sleep in dere, so you be quick, or you be loud.",
+      "description": "Everybody tell you dat you fish down. What's down dere, eh? It's rocks, dat's what! You come and stand by me, and I show you. You find a bit of water in dis place where de light come through, and you t'row your line, and you wait, and you don't look up, because dey don't like it if you look up. You catch me t'ree mud snapper like dat, and den you know somet'ing dat nobody up dere knows. If you never held a rod before den I teach you. It cost you not'ing but your pride.",
       "objectives": [
         {
-          "type": "fetch",
-          "target": "ubq_reed",
-          "count": 6
+          "type": "gather",
+          "target": "fish_longjaw_mud_snapper",
+          "count": 3
         }
       ],
-      "accept_text": "Don't you put one in your mouth and suck. I did dat. I had a fish in me nose for a week.",
-      "turn_in_text": "Now you see? De line goes in here, and it comes out up dere, and it don't touch nothin'.\n\nSit down, mon. Throw one up wit' me. De trick is you don't look at de water. You look at de fella next to you, and you tell him a story, and de fish get curious.",
+      "accept_text": "When you feel de tug, step to de left. De fish is comin' down, and he bring de weather wit' him.",
+      "turn_in_text": "You got scales in your hair! Now you a proper fisherman.\n\nSit down, mon. Throw one up wit' me. De trick is you don't look at de water. You look at de fella next to you, and you tell him a story, and de fish get curious.",
       "next_quest_id": null,
       "reward_exp": 740,
       "reward_gold": 2600,
@@ -1509,17 +1577,18 @@
       "zone": "underbed",
       "level_min": 10,
       "level_max": 12,
-      "description": "I know everything that goes over. There's the barge on Tuesdays, and the crocolisk with one eye, and a shoal of something silver that always turns left. I keep them in a book. The trouble is the snappers. They've taken to sitting under my bell, all in a heap, because it's warm there from the lamps, and I can't get to the rope. I've asked them nicely. They're Bedwater Snappers, and they don't do anything quickly except the one thing.",
+      "description": "I know everything that goes over. There's the barge on Tuesdays, and the crocolisk with one eye, and a shoal of something silver that always turns left. I keep them in a book, and I ring the bell for the big ones. But my eyes aren't what they were, and there's something going over right now, and I don't like to ring for the wrong thing. Everybody comes out and looks up, you see, and then they look at me. You've got young eyes. Come and stand here, and tell me what it is.",
       "objectives": [
         {
-          "type": "kill",
-          "target": "Bedwater Snapper",
-          "count": 7,
-          "zone": "underbed"
+          "type": "dialogue",
+          "topics": [
+            "the_shadow",
+            "how_many_rings"
+          ]
         }
       ],
-      "accept_text": "Mind your toes. That's the one thing.",
-      "turn_in_text": "I heard you from up here, and I've written it down. 'A quarter past four, something large and cross, going east.'\n\nCome and stand by me for a minute, it's nearly time for the barge. Oh, there she goes! You can see the man on the back of her, look, and he's having his tea, and he's got no idea.",
+      "accept_text": "Take your time. It's in no hurry, whatever it is.",
+      "turn_in_text": "The barge, on a Thursday! Well, I never. He'll have been held up at the locks.\n\nThere she goes. You can see the man on the back of her, look, and he's having his tea, and he's got no idea. I'll put you in the book. 'Spotted by a friend.' It's got a nice ring to it, that has, and so have I.",
       "next_quest_id": null,
       "reward_exp": 740,
       "reward_gold": 2600,
@@ -1601,22 +1670,17 @@
       "zone": "underbed",
       "level_min": 10,
       "level_max": 12,
-      "description": "I've got a guest who won't pay, and it's a Runaway Puddle. It came in under the door last night, and it got into bed. I went to turn down the covers and it slapped me. They're bits of the river that fell off, that's all, and they've got nowhere to be, so I do feel sorry for them. But I've had to put out nine buckets, and one of the buckets was a guest. They come up from the Drip. Would you go and thin them out, before it's a flood?",
+      "description": "I've got a guest who won't pay, and it's a puddle. It came in under the door last night, and it got into the top bunk, and it's asked its friends. I went to turn down the covers and one of them slapped me. They're bits of the river that fell off, that's all, and they've got nowhere to be, so I do feel sorry for them. But I've had to put out nine buckets, and one of the buckets was a guest. Go and stand by the hull there and give the side a good thump. They'll come out. They won't be happy about it.",
       "objectives": [
         {
-          "type": "kill",
-          "target": "Runaway Puddle",
-          "count": 6,
-          "zone": "underbed"
-        },
-        {
-          "type": "fetch",
-          "target": "ubq_river_drop",
-          "count": 3
+          "type": "fight",
+          "target": "ub_top_bunk",
+          "count": 1,
+          "label": "Thump on the hull of the Second Wind, and deal with whoever comes out of the top bunk"
         }
       ],
-      "accept_text": "Bring me a few of the drops, if they'll keep. I'd like to see if they'll go back up.",
-      "turn_in_text": "Let me see... I'm going to put them on the windowsill. There, do you see how they all roll to the top of the glass? They know where home is.\n\nI'll take them out to the Drip on my day off, and I'll hold them up.",
+      "accept_text": "Mind the lady in number six. She's a heavy sleeper, and she's also a Runaway Puddle's idea of a pillow.",
+      "turn_in_text": "They've gone, and they've left the bed drier than I've ever had it. How have they done that?\n\nThere's one that stayed. It's in a jug on the windowsill, and it's as good as gold. When you walk past it all leans over to look at you. I've called it Neville.",
       "next_quest_id": null,
       "reward_exp": 740,
       "reward_gold": 2600,
@@ -1690,22 +1754,16 @@
       "zone": "underbed",
       "level_min": 12,
       "level_max": 14,
-      "description": "I can see their works from up on the keel. They've got a fence now, and there's a Works Guard every ten feet along it, and they shoot at anybody who comes for water. They shot at Tazjin! He's sixty, and he had a bucket. I've been told to guard the bilge, and I'm going to go on guarding the bilge, because I gave my word. But nobody's told you to guard anything.",
+      "description": "I can see their works from up on the keel. They've got a fence now, and there's a Works Guard every ten feet along it, and they shoot at anybody who comes for water. They shot at Tazjin! He's sixty, and he had a bucket. I've been told to guard the bilge, and I'm going to go on guarding the bilge, because I gave my word. But I'd like to know who I'm angry with. They've all got a clocking-in card with a name on it. Bring me a few of those off the Bedminers.",
       "objectives": [
-        {
-          "type": "kill",
-          "target": "Works Guard",
-          "count": 7,
-          "zone": "underbed"
-        },
         {
           "type": "fetch",
           "target": "ubq_shift_card",
-          "count": 5
+          "count": 4
         }
       ],
-      "accept_text": "Bring back their cards as well. I want to know who I'm angry with.",
-      "turn_in_text": "A hundred and six shifts in a row. This one's got two hundred. There isn't a day off on any of these.\n\nI don't think that I'm angry with who I thought I was. Put those by the lamp, would you? I'll read them properly.",
+      "accept_text": "I'm going to read every one of them out loud, and I'm going to shout.",
+      "turn_in_text": "This one's called Grettle Pock, and she's done a hundred and six shifts in a row. Dinnis Shale's done two hundred. There isn't a day off on any of these.\n\nI don't think that I'm angry with who I thought I was. I don't know what to do with them now. The captain would want them for her log, as evidence. But Sprock says that if you stamp a card twice then it's a day's holiday. I'll leave it up to you, and I'll go back to the bilge.",
       "next_quest_id": null,
       "reward_exp": 860,
       "reward_gold": 3100,
@@ -1782,7 +1840,7 @@
       "zone": "underbed",
       "level_min": 10,
       "level_max": 12,
-      "description": "Here's how it works. I sell what falls, and business is slow, because what's falling is mostly puddle. But there's a wreck on the bars that I've never been round the back of, and there's a pool under the falls that nobody's put a net through, and I can't leave the shop, because Ezzie's my only customer and she's also my only thief. Go and look at them for me. You don't have to carry anything. I just want to know if it's worth getting my boots dirty.",
+      "description": "Here's how it works. I sell what falls, and business is slow, because what's falling is mostly puddle. But there's a wreck on the bars that I've never been round the back of, and there's a pool under the falls that nobody's put a net through, and I can't leave the shop, because Ezzie's my only customer and she's also my only thief. Go and look at them for me. You don't have to carry anything. I just want to know if it's worth getting my boots dirty. There's always a Bedwater Snapper or two sat on anything that's any good, so you'd better clear those off before you look.",
       "objectives": [
         {
           "type": "explore",
@@ -1799,6 +1857,12 @@
           "target_y": 114,
           "radius": 5,
           "label": "Look at the pool under the Drip"
+        },
+        {
+          "type": "kill",
+          "target": "Bedwater Snapper",
+          "count": 4,
+          "zone": "underbed"
         }
       ],
       "accept_text": "Count anything that's got a handle. If it's got a handle then I can sell it.",
@@ -1878,23 +1942,42 @@
       "zone": "underbed",
       "level_min": 9,
       "level_max": 11,
-      "description": "I've been following one snapper since the Tuesday before last. He's walked from that bank to this bank eleven times, and he looks up every time that he gets to the middle. I think he's checking! It's the most beautiful thing that I've ever seen, and it keeps getting interrupted by crabs. They hang on to his back legs. I've got nothing against crabs, but it's ruining my notes. Would you clear me some room? Dry-Dock Crabs and Stranded Eels, please, and leave my turtle alone. He's the one that isn't in a hurry.",
+      "description": "I've been following one snapper since the Tuesday before last. His name's Gerald. He's walked from that bank to this bank eleven times, and he looks up every time that he gets to the middle. I think he's checking! It's the most beautiful thing that I've ever seen. But I've got to stop and write it down, and by the time I've blown on the ink he's gone, and I've never found out where he finishes. Would you follow him for me? He's just setting off. He goes round the south side of the big rock, he has a rest by the wreck, and after that I don't know.",
       "objectives": [
         {
-          "type": "kill",
-          "target": "Dry-Dock Crab",
-          "count": 5,
-          "zone": "underbed"
-        },
-        {
-          "type": "kill",
-          "target": "Stranded Eel",
-          "count": 5,
-          "zone": "underbed"
+          "type": "steps",
+          "zone": "underbed",
+          "label": "Follow Gerald the turtle across the Sandbars, starting south of Pim",
+          "spots": [
+            {
+              "x": 156,
+              "y": 114,
+              "text": "Gerald sets off. He's got all day, and so have you.",
+              "r": 3
+            },
+            {
+              "x": 150,
+              "y": 126,
+              "text": "He stops by the wreck, and he gets his breath back.",
+              "r": 3
+            },
+            {
+              "x": 140,
+              "y": 116,
+              "text": "He's in the middle. He looks up, for a long time, and so do you. There's a fish.",
+              "r": 3
+            },
+            {
+              "x": 131,
+              "y": 98,
+              "text": "He walks into a little hollow in the bank, and he turns round three times. There are eggs in it.",
+              "r": 3
+            }
+          ]
         }
       ],
-      "accept_text": "His name's Gerald. I know that you're not supposed to, but I did.",
-      "turn_in_text": "He's stopped walking! He's in the middle, he's looking up, and nobody's holding on to him.\n\nI'm going to write, 'He doesn't mind. He only likes to know that it's still there.' I think I might come down here on purpose from now on.",
+      "accept_text": "Don't get ahead of him. He's very sensitive about it.",
+      "turn_in_text": "He's got eggs? Then he's not a he at all! Gerald's a girl!\n\nShe wasn't checking for herself, all those times. She's been going out to see if there's still a river for them to grow up in. I'm going to have to sit down. I've got to change the name on every page.",
       "next_quest_id": null,
       "reward_exp": 680,
       "reward_gold": 2350,
@@ -1970,25 +2053,23 @@
       "zone": "underbed",
       "level_min": 10,
       "level_max": 12,
-      "description": "I dropped four boxes off the Southfury bridge last spring, and I had a very good reason, and he had a crossbow. I've worked out where they'd have come down. It's the Narrows, on the way up to that ferry. It's all Mud-Lark Leeches down there, and I'm no good with a leech. I'm good with doors. You go and see if there's anything left, and get those things off it, and you and me have never met.",
+      "description": "I dropped four boxes off the Southfury bridge last spring, and I had a very good reason, and he had a crossbow. I've worked out where they'd have come down. It's the Narrows, on the way up to that ferry. I went to look for them, and I came straight back, because something was wearing one. It's all leeches down there, and I'm no good with a leech. I'm good with doors. You go and see if there's anything left, and you and me have never met. And if you see to a few of the Mud-Lark Leeches while you're in there, then I might be able to go back for my hat.",
       "objectives": [
         {
-          "type": "explore",
-          "target": "underbed",
-          "target_x": 128,
-          "target_y": 74,
-          "radius": 6,
-          "label": "Look for four boxes in the Narrows"
+          "type": "fight",
+          "target": "ub_leech_in_a_hat",
+          "count": 1,
+          "label": "Look for four boxes in the Narrows, and mind who's wearing what's in them"
         },
         {
           "type": "kill",
           "target": "Mud-Lark Leech",
-          "count": 6,
+          "count": 5,
           "zone": "underbed"
         }
       ],
       "accept_text": "If anybody asks what was in them, then it's hats, and you didn't hear it from me.",
-      "turn_in_text": "Nothing left but the lids? That's a pity. It was hats, though. It really was! Ladies' hats, from Theramore, with a little veil. There's a tax.\n\nSo somewhere down here there's a leech in a hat. That's cheered me up, that has. Here, for your trouble.",
+      "turn_in_text": "Nothing left but the lids, and the one with the veil's got a leech in it? It was hats, though. It really was! Ladies' hats, from Theramore. There's a tax.\n\nDid it suit her? I bet that it did. That was the best one. Well, I'm not going to ask for it back, not if she's happy.",
       "next_quest_id": null,
       "reward_exp": 740,
       "reward_gold": 2600,
@@ -2064,22 +2145,41 @@
       "zone": "underbed",
       "level_min": 12,
       "level_max": 14,
-      "description": "The Razormane's wells have gone dry, and you know why, even if they don't. So they've sent their dowsers down here with forked sticks, and the sticks all point straight up, and they think that the sticks are broken, and it's making them angry. I'd talk to them if they'd let me. There's a Razormane Bed-Runner with every one of them, though, and those don't talk. I need them back up that hole before they get as far as the ferry. Bring me some of the sticks, too.",
+      "description": "The Razormane's wells have gone dry, and you know why, even if they don't. So they've sent their dowsers down here with forked sticks, and the sticks all point straight up, and they think that the sticks are broken, and it's making them angry. I'd talk to them if they'd let me. I've thought of another way to tell them. Get me three of the sticks. Then push them into the ground, one after another, from the pool at the Drip back to the bottom of that ladder, and leave them all pointing. Somebody over there's got to be clever enough to follow them.",
       "objectives": [
         {
           "type": "fetch",
           "target": "ubq_stick",
-          "count": 5
+          "count": 3
         },
         {
-          "type": "kill",
-          "target": "Razormane Bed-Runner",
-          "count": 6,
-          "zone": "underbed"
+          "type": "steps",
+          "zone": "underbed",
+          "label": "Plant the sticks from the Drip back to the ladder on the Far Bank",
+          "spots": [
+            {
+              "x": 44,
+              "y": 112,
+              "text": "You push the first stick into the mud by the pool. It swings round, and it points up at the river.",
+              "r": 3
+            },
+            {
+              "x": 28,
+              "y": 106,
+              "text": "The second one goes in, and it points the same way.",
+              "r": 3
+            },
+            {
+              "x": 11,
+              "y": 98,
+              "text": "The third one's at the foot of the ladder, where nobody could miss it. It's pointing up so hard that it hums.",
+              "r": 3
+            }
+          ]
         }
       ],
-      "accept_text": "Don't lay into the dowsers if they'll let you by. They won't, but I'd like you to have thought about it.",
-      "turn_in_text": "Look at that. Every one of them's pointing at the river. There's nothing wrong with these at all.\n\nI'm going to leave them at the top, stuck in the ground, all in a row. Somebody over there's got to be clever enough to look up.",
+      "accept_text": "Go round the dowsers if they'll let you by. They won't, but I'd like you to have thought about it.",
+      "turn_in_text": "There's an old one out there now, standing next to the first stick. She's looked at it, and she's looked up, and she's sat down.\n\nI think that she's laughing! I've never heard a quilboar laugh. She's calling the others over. Come away, and don't stare. It's theirs now.",
       "next_quest_id": null,
       "reward_exp": 860,
       "reward_gold": 3100,
@@ -2143,6 +2243,1263 @@
           "sell_price": 339,
           "identity": "tide_healer",
           "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_the_man_with_the_birdcage",
+      "title": "The Man With the Birdcage",
+      "giver_npc_id": "ub_scout",
+      "zone": "crossroads",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "The one with the birdcage was limping, so he won't have got far. There's only one place in the Barrens where you can sit down and have your foot looked at, and that's the Crossroads. Take him this. It's his ticket stub. It fell out of his pocket on the way up, and I've been using it to keep my page. If he wants to know who's asking, you can tell him that there's a captain who can't close her book until he's in it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ubq_stub",
+          "count": 1,
+          "label": "Take the ticket stub to a man with a birdcage, at the Crossroads in the Barrens"
+        }
+      ],
+      "accept_text": "It's up the hole and west across the grass. You'll see the watchtowers before you see anything else.",
+      "turn_in_text": "That's my ticket! It says 'single', look. I'd always meant to come back, but it was fourpence dearer.\n\nShe wants to know if I got there? Nobody's ever wanted to know that. You tell her that I did, and that it's very dry.",
+      "next_quest_id": "ub_the_bird_heard",
+      "turn_in_npc_id": "ub_birdcage",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ubq_stub",
+            "name": "Ticket Stub",
+            "description": "It's for the Second Wind, one way. Somebody's used it as a bookmark.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "ub_forty_three"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Trailworn Mace",
+          "slot": "main_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 645,
+          "identity": "strength",
+          "icon_id": "gear_inv_mace_05",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 34,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Trailworn Jerkin",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 37,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Trailworn Leggings",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 18,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_pants_14"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_the_bird_heard",
+      "title": "What the Bird Heard",
+      "giver_npc_id": "ub_birdcage",
+      "zone": "orgrimmar",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I don't know where the young fellow went, but she does. This is Philippa. She came up out of that hole on my shoulder, with him walking next to us and talking the whole way, and she remembers every word that she's ever heard. The trouble is that she only says it when she likes, and she never tells you who said it. She's been doing him all morning. Have a listen, and see if you can work out where he was off to. Then take him one of her feathers, and tell him she misses him. She doesn't, but he'd like to hear it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_bird_city"
+          ]
+        }
+      ],
+      "accept_text": "Don't put your finger in there. That's how I got the limp.",
+      "turn_in_text": "Philippa sent me a feather? Did she say anything? Does she say anything about me? Is he still limping? Did it hurt? How did you get here? Is it far?\n\nI'm sorry, I ask a lot of questions. Do you mind that I ask a lot of questions?",
+      "next_quest_id": "ub_when_will_we_get_there",
+      "turn_in_npc_id": "ub_asker",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ubq_feather",
+            "name": "One of Philippa's Feathers",
+            "description": "It's bright yellow. She watched you take it, and she'll remember.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "ub_the_man_with_the_birdcage"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Birdcage Handguards",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 62,
+          "required_level": 12,
+          "sell_price": 441,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Birdcage Blade",
+          "slot": "main_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 645,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_sword_10",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 34,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Birdcage Robe",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 4,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 18,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_chest_cloth_11"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_when_will_we_get_there",
+      "title": "When Will We Get There?",
+      "giver_npc_id": "ub_asker",
+      "zone": "orgrimmar",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "Can I ask you something? It's only that nobody ever answers me, not properly. They say 'soon', or they say 'ask your mother', and I'm twenty-six. I asked the captain when we'd get there and then the whole river fell down, and I've been wondering ever since whether that was me. So if you'd answer me three things, only three, and tell me the truth, then I'll tell you where the lady in green went. I know, because I asked her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "was_it_me",
+            "are_we_there",
+            "what_now"
+          ]
+        }
+      ],
+      "accept_text": "You can think about it first. I don't mind waiting, if I know what I'm waiting for.",
+      "turn_in_text": "That's the first time that anybody's answered all of them.\n\nShe took the tower ship north, over the sea. She said that she was off to see a king, and she'd need to join the queue. She gave me this glove to hold while she found her purse, and then it was time to go, and she went. She'll have one cold hand. Would you take it to her?",
+      "next_quest_id": "ub_one_cold_hand",
+      "requires_quests": [
+        "ub_the_bird_heard"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Question-Asker's Gloves",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_gauntlets_22"
+        },
+        {
+          "name": "Question-Asker's Helm",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 81,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "crusader",
+          "icon_id": "gear_inv_helmet_26"
+        },
+        {
+          "name": "Question-Asker's Greaves",
+          "slot": "feet",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 44,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "earthen",
+          "icon_id": "gear_inv_boots_plate_04"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_one_cold_hand",
+      "title": "One Cold Hand",
+      "giver_npc_id": "ub_asker",
+      "zone": "quiet_kingdom",
+      "level_min": 13,
+      "level_max": 16,
+      "description": "It's a long way, isn't it? You go out of the city to the zeppelin tower, and you get the ship over the sea to Undercity. Then you want a gate in the north of Tirisfal with nothing on either side of it. That's what she told me, and I asked her to say it twice. She said that on the other side there's a road with a queue on it, and that nobody'd let her in front, because fair's fair. Her name's Perpetua. She had a very straight back, and she didn't once look at the sea.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ubq_glove",
+          "count": 1,
+          "label": "Take the green glove over the sea to Perpetua Vale, by the queue in the Quiet Kingdom"
+        }
+      ],
+      "accept_text": "Ask her if the king's nice. I'd like to know if the king's nice.",
+      "turn_in_text": "You've got my glove! I've had this hand in my sleeve since the spring.\n\nI came on that ferry to say thank you to somebody. My grandmother's grandmother was warm for one winter, and it was his doing, and we've passed it down ever since: 'If you're ever over that way, go and thank the king.' I've been standing here for a fortnight. I don't mind at all. I've never been in such good company.",
+      "next_quest_id": "ub_the_fare",
+      "turn_in_npc_id": "ub_green_lady",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ubq_glove",
+            "name": "Green Glove",
+            "description": "It's for the left hand. It smells of lavender and river.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "ub_when_will_we_get_there"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Green-Gloved Spear",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 1103,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_02",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Green-Gloved Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 36,
+          "required_level": 13,
+          "sell_price": 706,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_shoulder_24"
+        },
+        {
+          "name": "Green-Gloved Slippers",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 14,
+          "required_level": 13,
+          "sell_price": 574,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_boots_plate_09"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_the_fare",
+      "title": "The Fare",
+      "giver_npc_id": "ub_green_lady",
+      "zone": "underbed",
+      "level_min": 13,
+      "level_max": 16,
+      "description": "There's one thing that's been on my conscience. I never paid. There was such a crush at the gangplank, and I thought that I'd do it on the other side, and then there wasn't another side. It's four coppers. I've carried it over a sea, and I've been afraid that I'd spend it by mistake. Would you take it back to her? Tell her that all three of us got where we were going. Tell her that it was a very good crossing, up until the end.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ubq_fare",
+          "count": 1,
+          "label": "Take Perpetua's four coppers back to Captain Mogra, in the Underbed"
+        }
+      ],
+      "accept_text": "She'll say that it doesn't matter. You're to make her take it.",
+      "turn_in_text": "Forty-one, forty-two, forty-three.\n\nThat's the log closed. Do you know, I've not shut this book since the morning that it happened? I thought it'd feel like the end of something. It only feels like we've docked. I'm going to have these four coppers framed. You've earned the crew's share, and I'll hear no argument.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ub_captain",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ubq_fare",
+            "name": "Four Coppers",
+            "description": "They're wrapped up in a clean handkerchief, with a note that says 'fare'.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "ub_one_cold_hand"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Paid-Up Spaulders",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 57,
+          "required_level": 13,
+          "sell_price": 706,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_shoulder_07"
+        },
+        {
+          "name": "Paid-Up Pauldrons",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 86,
+          "required_level": 13,
+          "sell_price": 706,
+          "identity": "warden",
+          "icon_id": "gear_inv_shoulder_10"
+        },
+        {
+          "name": "Paid-Up Cloak",
+          "slot": "back",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 485,
+          "identity": "strength",
+          "icon_id": "gear_inv_misc_cape_06"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_marta_and_edwin",
+      "title": "Marta and Edwin",
+      "giver_npc_id": "ub_mudlark",
+      "zone": "silverpine_north",
+      "level_min": 11,
+      "level_max": 14,
+      "description": "I asked round, and I found out where it is. Farthing Farm's over the sea, in Silverpine, up in the north of it. They must have come out here on their honeymoon. You'd bring your best spoons, wouldn't you? And then you'd lean over to see a fish. I've wrapped them up, all twelve, and I've given them a polish. I've never given anything back before. I feel a bit sick. Will you take them, before I change my mind?",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ubq_rose_spoons",
+          "count": 1,
+          "label": "Take the twelve rose spoons over the sea to Widow Marta, at Farthing Farm in the north of Silverpine"
+        }
+      ],
+      "accept_text": "Go to Undercity on the tower ship, and it's south from there. If she's died, then try her anyway. It doesn't seem to stop people, over there.",
+      "turn_in_text": "He dropped them. He was showing off, he'd put one on the end of his nose, and the whole case went over the side. I didn't speak to him until supper.\n\nHe walks past my window every night, you know. He never knocks. I always thought that he'd forgotten why he was coming. I'll put these on the sill, in a row, where he can see them. He'll know what they are. I think he might knock.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "sp_farthing_widow",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ubq_rose_spoons",
+            "name": "Twelve Rose Spoons",
+            "description": "They're silver, with a rose on every handle. They've been polished by somebody who doesn't usually.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "ub_nine_hundred_spoons"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Farthing Farm Mantle",
+          "slot": "shoulder",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 8
+          },
+          "armor_value": 15,
+          "required_level": 11,
+          "sell_price": 543,
+          "identity": "nature",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Farthing Farm Girdle",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 41,
+          "required_level": 11,
+          "sell_price": 373,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_08"
+        },
+        {
+          "name": "Farthing Farm Belt",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 26,
+          "required_level": 11,
+          "sell_price": 373,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_10"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_for_the_captains_log",
+      "title": "For the Captain's Log",
+      "giver_npc_id": "ub_guard",
+      "zone": "underbed",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "So it's the captain, then. I think that's right. She's going to write to the company, and she's going to put in every name and every shift, and she's going to ask them what they think they're doing. She writes a good letter. She once wrote to a bridge, and they moved it. If you take her the cards then she can copy them out. The Bedminers won't get them back, though, and they don't get paid for a day if they've lost their card.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ubq_cards_log",
+          "count": 1,
+          "label": "Give the clocking-in cards to Captain Mogra, as evidence"
+        }
+      ],
+      "accept_text": "You can still change your mind, up until you've handed them over.",
+      "turn_in_text": "Two hundred shifts. I had a mate who did two hundred, and he walked off the end of a pier in his sleep.\n\nI'll write it tonight. I always start with 'Dear Sirs', and after that I let them have it. This'll go all the way to the top, and somebody up there's going to have to read out these names.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ub_captain",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ubq_cards_log",
+            "name": "Clocking-In Cards",
+            "description": "Four cards, four names, and not one day off between them.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "ub_private_property"
+      ],
+      "excludes_quests": [
+        "ub_a_days_holiday"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Evidence Leggings",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 3,
+            "spell_hit_rating": 5
+          },
+          "armor_value": 18,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Evidence Legplates",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 90,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Evidence Wristguards",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 8
+          },
+          "armor_value": 41,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_a_days_holiday",
+      "title": "A Day's Holiday",
+      "giver_npc_id": "ub_guard",
+      "zone": "underbed",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "So it's Sprock, then. I hoped that you'd say that. He's still got his stamp. He says that if a card's been stamped twice on the same day then the machine gives you the next day off, because it was built by the lowest bidder. Nobody's ever dared to try it. Take him the cards, and he'll do them all. The captain won't have anything to put in her letter, but there'll be four people down there tomorrow who wake up and don't have to get up.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ubq_cards_day",
+          "count": 1,
+          "label": "Give the clocking-in cards to Rigger Sprock, and have them stamped twice"
+        }
+      ],
+      "accept_text": "You can still change your mind, up until you've handed them over.",
+      "turn_in_text": "Oh, that's a lovely sound, that stamp! It goes 'thunk'. This one's for Grettle. She's got a sister in Ratchet, and she's not seen her in a year.\n\nI'll slip them back in the rack tonight. Do you know what they'll think? They'll think that it's a mistake, and they'll run! They won't stop running until they can see the sky.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ub_deserter",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ubq_cards_day",
+            "name": "Clocking-In Cards",
+            "description": "Four cards, four names, and not one day off between them, yet.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "ub_private_property"
+      ],
+      "excludes_quests": [
+        "ub_for_the_captains_log"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Double-Stamped Bracers",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 26,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "feral",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Double-Stamped Vambraces",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 62,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Double-Stamped Cuffs",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "holy_spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 12,
+          "sell_price": 339,
+          "identity": "holy",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_wet_feet",
+      "title": "Wet Feet",
+      "giver_npc_id": "ub_ferryman",
+      "zone": "underbed",
+      "level_min": 9,
+      "level_max": 11,
+      "description": "I see dem all come down dat stair, and de first t'ing dey do is take off dere boots to get de sand out. Den dey put a foot down, and dere's a crab on it. It happen every time! I tell dem to keep dere boots on, and nobody ever listen to a troll wit' no shoes. So I t'ink we do somet'ing about de crabs. You go round de bank by de stair, and you see off some of dem Dry-Dock Crabs. De big ones, if you got a choice.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dry-Dock Crab",
+          "count": 6,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "Keep your boots on, mon. I'm tellin' you now, so you can't say I didn't.",
+      "turn_in_text": "Now I can hear myself t'ink. I walked all de way down to de lamp just now, and I still got ten toes.\n\nA lady come down while you were gone. She took her boots off, and she stood dere, and she said, 'Oh, isn't it lovely?' I nearly cried.",
+      "next_quest_id": null,
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Ferryhand's Gloves",
+          "slot": "hands",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "frost_spell_power": 6
+          },
+          "armor_value": 10,
+          "required_level": 9,
+          "sell_price": 276,
+          "identity": "frost",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Ferryhand's Gauntlets",
+          "slot": "hands",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "armor_value": 33,
+          "required_level": 9,
+          "sell_price": 276,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Ferryhand's Grips",
+          "slot": "hands",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 3,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 20,
+          "required_level": 9,
+          "sell_price": 276,
+          "identity": "bear",
+          "icon_id": "gear_inv_gauntlets_07"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_no_vacancies",
+      "title": "No Vacancies",
+      "giver_npc_id": "ub_innkeeper",
+      "zone": "underbed",
+      "level_min": 10,
+      "level_max": 12,
+      "description": "We got them out of the top bunk, and now they're queuing. I've got puddles all the way down to the Drip, and every one of them wants a room. I put up a sign. They can't read, and one of them soaked it off. I don't like to do it, but there's no room at all, and they'll have the hull down if they keep on leaning on it. Would you go and move on some of the Runaway Puddles? They don't feel it. They just stop being a crowd, and go back to being a floor.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Runaway Puddle",
+          "count": 6,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "I'd leave your good cloak here. I'll hang it by the stove.",
+      "turn_in_text": "That's a dry doorstep. I haven't seen that step since the summer.\n\nI put a saucer out for the last little one. I know I shouldn't. It's no trouble, and it doesn't snore.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "ub_the_top_bunk"
+      ],
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Bucket-Bearer's Handguards",
+          "slot": "hands",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 4
+          },
+          "armor_value": 54,
+          "required_level": 10,
+          "sell_price": 327,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_10"
+        },
+        {
+          "name": "Bucket-Bearer's Shield",
+          "slot": "off_hand",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 101,
+          "required_level": 10,
+          "sell_price": 402,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_20",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 11
+        },
+        {
+          "name": "Bucket-Bearer's Hood",
+          "slot": "head",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 10,
+          "sell_price": 402,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_helmet_65"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_a_good_view",
+      "title": "A Very Good View",
+      "giver_npc_id": "ub_guard",
+      "zone": "underbed",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "I can see the whole works from up here. I've been watching them through a bit of pipe. There's a shift goes in, and there's a shift comes out, and it's bigger every day. They've started to walk this way with a tape measure! They got as far as the washing line yesterday, and they wrote something down. I'm one orc, with one axe, and I'm not allowed to leave the bilge. You go and make that shift a bit smaller. Any Bedminer that you find up there will do.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bedminer",
+          "count": 8,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "I'll be counting them from up here. I've got a stick of chalk.",
+      "turn_in_text": "I counted eight. I'd have cheered, but it echoes in here.\n\nThey've put the tape measure away. There's one lad up there who's just sat on a barrel, looking at his hands. I hope that he goes home.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Lookout's Tome",
+          "slot": "off_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 407,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Lookout's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 31,
+          "required_level": 12,
+          "sell_price": 543,
+          "identity": "agility",
+          "icon_id": "gear_inv_shoulder_10"
+        },
+        {
+          "name": "Lookout's Sash",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {},
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 12,
+          "sell_price": 373,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_04"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_patch_and_mend",
+      "title": "Patch and Mend",
+      "giver_npc_id": "ub_smith",
+      "zone": "underbed",
+      "level_min": 9,
+      "level_max": 12,
+      "description": "She's got eleven holes in her, and I've been stopping them up with whatever's about. There's one that's a hat. It's a very good hat, but it isn't a repair. What I want's copper. I can beat it out thin and lay it over, and it'll go green and look like it was always there. There's Copper Ore in the banks, all along the bed, where the river washed it out for us and then went off without it. Six good lumps would see to the worst of them.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "ore_copper",
+          "count": 6
+        }
+      ],
+      "accept_text": "If you can't get it out yourself, I don't mind if you buy it. She isn't proud.",
+      "turn_in_text": "Look at the colour of that! She'll be the only ferry on the Southfury with a copper bottom. She'll be the only one with it on top, as well.\n\nYou can give the hat back to Mister Pike. Don't tell him where it's been.",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Patched Leggings",
+          "slot": "legs",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "holy_spell_power": 8
+          },
+          "armor_value": 16,
+          "required_level": 9,
+          "sell_price": 502,
+          "identity": "holy",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Patched Girdle",
+          "slot": "waist",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 1
+          },
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 36,
+          "required_level": 9,
+          "sell_price": 276,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_belt_04"
+        },
+        {
+          "name": "Patched Belt",
+          "slot": "waist",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 1
+          },
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 22,
+          "required_level": 9,
+          "sell_price": 276,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_10"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ub_bed_runners",
+      "title": "Uphill, Downhill",
+      "giver_npc_id": "ub_scout",
+      "zone": "underbed",
+      "level_min": 12,
+      "level_max": 14,
+      "description": "The ones with the sticks only want water, and I can talk to them. It's the ones who come down behind them that I don't like. They've got no sticks, and they've got hooks on their blades, and they run. They've found out that there's a town down here with one guard. I've been moving the marker stones about at night so that they go round in circles, but they've started to notice. Turn some of those Razormane Bed-Runners back, before they work out which way's which.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Razormane Bed-Runner",
+          "count": 7,
+          "zone": "underbed"
+        }
+      ],
+      "accept_text": "Stay off the soft ground on the left, because that's one of the stones that I moved.",
+      "turn_in_text": "They've gone back up. I heard them shouting at each other about whose fault it was.\n\nI'll put the stones back where they were. Well, I'll put most of them back. There's one that I've always thought looked better by the pool.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Trail-Holder's Breeches",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 37,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Trail-Holder's Band",
+          "slot": "ring",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 407,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_ring_19"
+        },
+        {
+          "name": "Trail-Holder's Legguards",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 11
+          },
+          "armor_value": 60,
+          "required_level": 12,
+          "sell_price": 678,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_06"
         }
       ],
       "gear_reward_gear_level": 15,

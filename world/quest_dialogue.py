@@ -281,6 +281,20 @@ for _mod_name in _ZONE_TOPIC_MODULES:
 del _mod_name
 
 
+def _homebrew():
+    """The homebrew zones' talks are data (data/quests/homebrew_topics.json, written by tools/levelling_zone.py)."""
+    import json
+    from pathlib import Path
+    try:
+        p = Path(__file__).resolve().parent.parent / "data/quests/homebrew_topics.json"
+        QUEST_TOPICS.update(json.loads(p.read_text(encoding="utf-8")).get("topics") or {})
+    except (OSError, ValueError):
+        pass
+
+
+_homebrew()
+
+
 def get_topic(quest_id, topic_id):
     """The {"label", "response"} dict for one topic, or None if this
     quest/topic_id combination has no authored content - callers should

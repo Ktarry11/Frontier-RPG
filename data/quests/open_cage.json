@@ -1,0 +1,3463 @@
+{
+  "quests": [
+    {
+      "quest_id": "oc_a_gold_line",
+      "title": "A Gold Line in the Sky",
+      "giver_npc_id": "lw_tf_skiff_watcher",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "Look along my arm. There, under that cloud, do you see it? It's a gold line. I've been watching the sky from this landing for thirty years, and I had it down as a trick of the light. Then last week the cloud went behind it. There's another line next to it, and they bend, and they meet at the top. I've drawn it, and I've turned the drawing round, and I still think that it's what I think it is. Somebody's thrown a rope bridge across to it, from the old sanctuary in the west of the Canopy. Take my drawing over, would you? Ask whoever's there if I ought to stop drinking the mead.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ocq_drawing",
+          "count": 1,
+          "label": "Take Elowen's drawing over the rope bridge in the west of the Gilded Canopy, to Mayor Ondry Petch in Husk"
+        }
+      ],
+      "accept_text": "Don't lean on anything until you know what it is.",
+      "turn_in_text": "Oh, that's very good! She's got the swing in, and everything. Yes, it's a birdcage. We don't mention it much, it upsets the visitors.\n\nWelcome to Husk! You've come at a wonderful time. It's nearly dinner. It isn't ours, I'm afraid.",
+      "next_quest_id": "oc_dinner_time",
+      "turn_in_npc_id": "oc_mayor",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ocq_drawing",
+            "name": "Elowen's Drawing",
+            "description": "It's four gold lines that meet at a hook. She's written 'NO' in the corner, and underlined it.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Sky-Watcher's Hauberk",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 13
+          },
+          "armor_value": 68,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "storm",
+          "icon_id": "gear_inv_chest_chain_15"
+        },
+        {
+          "name": "Sky-Watcher's Breastplate",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 102,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate13"
+        },
+        {
+          "name": "Sky-Watcher's Cloak",
+          "slot": "back",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 13,
+          "required_level": 14,
+          "sell_price": 485,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_misc_cape_22"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_overdue_window",
+      "title": "What's Outside Window Nine",
+      "giver_npc_id": "lz_platform_reader",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "They've moved my desk away from window nine. I didn't ask them to. I'd only said that I could see an eye in it. Not now, it was years ago, when I was a junior. I looked up from my book and there was an eye, and it filled the whole window, and it looked at my sandwich. I've never got over it. There's a marble gate on the landing terrace that goes across to something, and they keep the key in the lost property. Would you go and ask if anybody's missing a bird?",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ocq_window_report",
+          "count": 1,
+          "label": "Take Selka's report through the gate on the Lenswold's landing terrace, down to Mayor Ondry Petch in Husk"
+        }
+      ],
+      "accept_text": "I gave it the sandwich, by the way. I didn't see what else I could do.",
+      "turn_in_text": "'An eye the size of a window, brown, and very kind.' But that's Her, that's her to the life! Somebody's seen her since she left!\n\nI'm going to have this framed. Sit down, sit down. I'd offer you something to eat, but you've come at dinnertime.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "oc_mayor",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ocq_window_report",
+            "name": "Report on Window Nine",
+            "description": "It's stamped 'NOT A LIBRARY MATTER' in red, twice.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Reader's Sash",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 14,
+          "required_level": 14,
+          "sell_price": 485,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Reader's Gauntlets",
+          "slot": "hands",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 47,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Reader's Grips",
+          "slot": "hands",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 29,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "strength",
+          "icon_id": "gear_inv_gauntlets_12"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_dinner_time",
+      "title": "Dinner Time",
+      "giver_npc_id": "oc_mayor",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "She had a nest up on the swing. Eleven years ago we heard something crying, and we climbed up, and there was a chick in it, all on its own, with its mouth open! She'd left us her baby to look after. I've never been so proud. It has four hundred loaves a day, and it's a bit more every week, and we all go without here and there. Would you take today's up to Lettice? It's along the Perch, and up the chain in the middle. The sparrows always have a go, so you'd better keep an eye on the basket.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "oc_dinner_guard",
+          "count": 1,
+          "label": "Carry the loaves along the Perch, and don't let the sparrows have them"
+        },
+        {
+          "type": "deliver",
+          "target": "ocq_loaves",
+          "count": 1,
+          "label": "Take the chick's dinner up to Feeder Lettice Marl, on the Swing"
+        }
+      ],
+      "accept_text": "If it looks at you, look down. It can tell if you're hungry.",
+      "turn_in_text": "Three hundred and ninety-one? Oh dear, it's going to know. It always does.\n\nStand behind me, then. Here it comes. Oh, look at that, all gone. It didn't even shut its beak. It's grown again, hasn't it? I'm sure that it couldn't reach that rope last week.",
+      "next_quest_id": "oc_from_the_inside",
+      "turn_in_npc_id": "oc_feeder",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ocq_loaves",
+            "name": "The Chick's Dinner",
+            "description": "It's four hundred loaves of seed bread. Your back hurts.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "oc_a_gold_line"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Loaf-Bearer's Cap",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 36,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "assassin",
+          "icon_id": "gear_inv_helmet_23"
+        },
+        {
+          "name": "Loaf-Bearer's Pendant",
+          "slot": "neck",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 1
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        },
+        {
+          "name": "Loaf-Bearer's Coif",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 57,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_helmet_10"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_from_the_inside",
+      "title": "From the Inside",
+      "giver_npc_id": "oc_feeder",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "Can I ask you something? I've got nobody to ask. She laid six eggs. Old Nan saw them. There's the big one behind me that the chick's made its house in, and that never hatched, so that's one. The other five are all in bits. I've swept up here every day for eleven years, and it's always bothered me, and I never could say why. You've been about. You've seen a hen's nest, I expect. Go and look at the shells for me, down on the west side of the tray, and up here, and then tell me what's wrong with it. You'd better shift a few of the Nest-Robbers first, because you'll not get a proper look with them pulling at your sleeves.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "open_cage",
+          "target_x": 70,
+          "target_y": 188,
+          "radius": 5,
+          "label": "Look at the broken shells down on the tray, south of the Feather"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "from_outside"
+          ]
+        },
+        {
+          "type": "kill",
+          "target": "Nest-Robber",
+          "count": 4,
+          "zone": "open_cage"
+        }
+      ],
+      "accept_text": "I'm not clever. I only sweep.",
+      "turn_in_text": "I've carried that thing its dinner every day for eleven years. I gave it my coats. I sang to it.\n\nDon't tell Ondry, not yet. It'd break his heart, and he'd want proof. We'd have to know what it is. It drops feathers. I've got one here that I was keeping, because I thought that it was sweet.",
+      "next_quest_id": "oc_not_the_same_bird",
+      "requires_quests": [
+        "oc_dinner_time"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Feeder's Boots",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 29,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "bear",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Feeder's Sabatons",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 70,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "crusader",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Feeder's Robe",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 11
+          },
+          "armor_value": 21,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "shadow",
+          "icon_id": "gear_inv_shirt_06"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_not_the_same_bird",
+      "title": "Not the Same Bird",
+      "giver_npc_id": "oc_feeder",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 17,
+      "description": "Matthias has got one of hers, down on the tray. It's forty paces long. You could take him this one and lay it next to it. A chick's feathers aren't the same as its mother's, I know that much, so he might not be able to say for certain. But he's a scholar, and he's looked at nothing else for six months. If there's anything of her in it then he'll see it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ocq_brown_feather",
+          "count": 1,
+          "label": "Take the chick's feather to Scrivener Matthias Oad, by the Feather on the tray"
+        }
+      ],
+      "accept_text": "I'll go on feeding it. It'd only get suspicious.",
+      "turn_in_text": "Hold it up to the light. No, the other way. Hers go gold, do you see? It goes right down into the quill. This one only goes brown.\n\nI don't know what it's off. It isn't in any of my books. But I'm a scrivener, I only know what they write like. You want somebody who knows feathers for money.",
+      "next_quest_id": "oc_feathers_for_money",
+      "turn_in_npc_id": "oc_quill",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ocq_brown_feather",
+            "name": "Speckled Brown Feather",
+            "description": "It's as long as you are, and it smells of bread.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "oc_from_the_inside"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Feather-Matcher's Maul",
+          "slot": "main_hand",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 9,
+            "hit_rating": 9
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 1244,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_hammer_04",
+          "weapon_damage_min": 39,
+          "weapon_damage_max": 52,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Feather-Matcher's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 38,
+          "required_level": 14,
+          "sell_price": 796,
+          "identity": "mender",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Feather-Matcher's Gloves",
+          "slot": "hands",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 10
+          },
+          "armor_value": 15,
+          "required_level": 14,
+          "sell_price": 647,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_gauntlets_20"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_feathers_for_money",
+      "title": "Feathers for Money",
+      "giver_npc_id": "oc_quill",
+      "zone": "orgrimmar",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "There's a hat shop. I've had a letter from her, trying to buy this one by the yard. She's a goblin, she's called Zizzi Quill, and she's in Orgrimmar, down on the ground, by the Valley of Strength. She says that she's never been wrong about a feather, and that she's been wrong about four husbands. Take her the brown one. Take her a bit of gold down as well, off the edge, so that she's got the two of them side by side.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ocq_two_feathers",
+          "count": 1,
+          "label": "Take both of the feathers to Zizzi Quill, who sells hats in Orgrimmar"
+        }
+      ],
+      "accept_text": "Don't let her have the gold one for nothing. She'll cry, but don't you mind it, it isn't real.",
+      "turn_in_text": "Oh, that's nice. That's very nice. That's gold all the way through, and it's only a bit of fluff off her tummy? How big is this lady? No, don't tell me, I'll want to put a price on it.\n\nAnd that's a cuckoo. The brown one? It's a cuckoo, honey. I've never seen it that size, but I'd know it anywhere. Somebody's been had.",
+      "next_quest_id": "oc_somebody_elses_nest",
+      "turn_in_npc_id": "oc_far_plume_dealer",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ocq_two_feathers",
+            "name": "Two Feathers in Brown Paper",
+            "description": "One's gold, and the other one's brown. The paper keeps on trying to float away.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "oc_not_the_same_bird"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Milliner's Spaulders",
+          "slot": "shoulder",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 61,
+          "required_level": 15,
+          "sell_price": 796,
+          "identity": "earthen",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Milliner's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 91,
+          "required_level": 15,
+          "sell_price": 796,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Milliner's Band",
+          "slot": "ring",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 597,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_32"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_somebody_elses_nest",
+      "title": "Somebody Else's Nest",
+      "giver_npc_id": "oc_far_plume_dealer",
+      "zone": "camp_taurajo",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "You don't know about cuckoos? It's the best racket in the world. They lay one egg in somebody else's nest, and it hatches first, and it shoves all of the others over the side. Then it opens its mouth. That's all it does! And you'd feed it, too, because you can't look at a mouth like that and not put something in it. I was married to one. If you want it out, then you want the real mother. There's an old tauren lady in Camp Taurajo who bought a hat off me, and she told me about a bird so big that it rained when she went over. I gave her ten per cent off. I thought that she was just old.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ocq_ribbon",
+          "count": 1,
+          "label": "Take the ribbon to Grandmother Weshi, in Camp Taurajo in the Barrens"
+        }
+      ],
+      "accept_text": "The ribbon's for nothing. Tell her that I'm sorry, and don't tell anybody else.",
+      "turn_in_text": "I told that goblin, and she patted my hand.\n\nI was very small. It hadn't rained for two years. A shadow came over the grass, and it took as long to go by as it takes to eat an apple. Then the wind came down off her, and after the wind there was the rain. My mother said, 'That one's got no home, and she's looking for the door.'",
+      "next_quest_id": "oc_the_right_note",
+      "turn_in_npc_id": "tj_tf_grandmother",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ocq_ribbon",
+            "name": "Yellow Hat Ribbon",
+            "description": "It's silk, and it hasn't got a price on it. That's how you can tell it's an apology.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "oc_feathers_for_money"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Hat-Seller's Hood",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 19,
+          "required_level": 15,
+          "sell_price": 796,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_helmet_55"
+        },
+        {
+          "name": "Hat-Seller's Girdle",
+          "slot": "waist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 50,
+          "required_level": 15,
+          "sell_price": 547,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Hat-Seller's Belt",
+          "slot": "waist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 31,
+          "required_level": 15,
+          "sell_price": 547,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_belt_22"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_the_right_note",
+      "title": "The Right Note",
+      "giver_npc_id": "tj_tf_grandmother",
+      "zone": "open_cage",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "She comes over every few years, and she always goes around twice. My mother's brother used to beat on a big old bronze pot, to say thank you for the rain, and once she turned her head. So he did it again. He said that it wasn't how loud it was, it was the note. She knew it from somewhere. I've got the pot. I've kept beans in it for sixty years. If you've got a bell where you come from, then I think I know what she thought that it was. Take it up there to your bell-ringer, and mind the beans.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ocq_bean_pot",
+          "count": 1,
+          "label": "Take Weshi's bronze pot up to Bellman Jonas Clew, by the Bell in the Open Cage"
+        }
+      ],
+      "accept_text": "When she comes, look up. I didn't, the first time. I was looking at the shadow.",
+      "turn_in_text": "It's a pot of beans? Give it a tap for me.\n\nThat's it, that's my bell! That's the exact note! She's been going round and round down there because somebody hit a pot, and I've been stood next to the real one for nineteen years, and I never rang it. I was waiting for her to come first!",
+      "next_quest_id": "oc_the_clapper",
+      "turn_in_npc_id": "oc_ringer",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ocq_bean_pot",
+            "name": "Bronze Pot, Full of Beans",
+            "description": "It hums for quite a long time if you knock it.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "oc_somebody_elses_nest"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Rain-Caller's Waistguard",
+          "slot": "waist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 75,
+          "required_level": 15,
+          "sell_price": 547,
+          "identity": "warden",
+          "icon_id": "gear_inv_belt_20"
+        },
+        {
+          "name": "Rain-Caller's Knife",
+          "slot": "main_hand",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 945,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_weapon_shortblade_09",
+          "weapon_damage_min": 28,
+          "weapon_damage_max": 39,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Rain-Caller's Slippers",
+          "slot": "feet",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "frost_spell_power": 9
+          },
+          "armor_value": 15,
+          "required_level": 15,
+          "sell_price": 647,
+          "identity": "frost",
+          "icon_id": "gear_inv_boots_05"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_the_clapper",
+      "title": "Won't Let It Ring",
+      "giver_npc_id": "oc_ringer",
+      "zone": "inside_the_bell",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "I've just given it a good pull. Did you hear that? No, and nor did I. It went 'thup'. I put my ear on the side, and there's something up there that's holding on to it from the inside, and it's breathing. It's got to be the clapper. It's hung there in the dark all these years with nobody to ring it, and it's gone peculiar. Go up inside the Bell, right to the top of the rope, and make The Clapper let go. And see to some Bell-Moths on the way up. They've been at the rope, and I'd like there to be some left for you to come down on.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Clapper",
+          "count": 1,
+          "zone": "inside_the_bell"
+        },
+        {
+          "type": "kill",
+          "target": "Bell-Moth",
+          "count": 5,
+          "zone": "inside_the_bell"
+        }
+      ],
+      "accept_text": "Put something in your ears. I've got wax. It's only been used the once.",
+      "turn_in_text": "Listen to that. It's still going round. You can feel it in your feet.\n\nWe can't ring it yet, though, can we? If she comes home now then she'll find that great thing sat in her nest with five of her eggs on its conscience. I'd not want to be stood near it. I'd not want her to see. You'd better go and tell Ondry, and then you'd better do something about it.",
+      "next_quest_id": "oc_the_cuckoo",
+      "requires_quests": [
+        "oc_the_right_note"
+      ],
+      "reward_exp": 1352,
+      "reward_gold": 5005,
+      "unique_item_defs": [
+        {
+          "name": "Bellman's Breeches",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 62,
+          "required_level": 15,
+          "sell_price": 1672,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Bellman's Cloak",
+          "slot": "back",
+          "item_level": 19,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 19,
+          "required_level": 15,
+          "sell_price": 920,
+          "identity": "healer",
+          "icon_id": "gear_inv_misc_cape_13"
+        },
+        {
+          "name": "Bellman's Legguards",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 99,
+          "required_level": 15,
+          "sell_price": 1672,
+          "identity": "hunter",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "oc_the_cuckoo",
+      "title": "The Cuckoo (Elite)",
+      "giver_npc_id": "oc_mayor",
+      "zone": "open_cage",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "You needn't say it, Lettice came down and told me. I didn't believe her, and then I went up there without a basket, for the first time in eleven years, and I saw how it looked at me. My wife's name was Annis. She gave up her dinners for it, the winter before last. She said that it was only a baby. I'd like you to go into The Clutch, with as many friends as you can find, and I'd like you to put The Cuckoo, Who's Been Fed out of that nest. There's something else in there, by the yolk, and we've always called it What Was Going to Be a Bird. Be quick with that one, and don't be rough.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "What Was Going to Be a Bird",
+          "count": 1,
+          "zone": "clutch"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Cuckoo, Who's Been Fed",
+          "count": 1,
+          "zone": "clutch"
+        }
+      ],
+      "accept_text": "It'll open its mouth at you. You've got to remember that you don't owe it anything.",
+      "turn_in_text": "You mean that it's gone, and it isn't coming back?\n\nThere's four hundred loaves on that table, and it's dinnertime. I don't know what to do with my hands. Bettony, get the benches out, get all of them out! We're having our dinner!",
+      "next_quest_id": "oc_one_it_couldnt_lift",
+      "elite": true,
+      "requires_quests": [
+        "oc_the_clapper"
+      ],
+      "reward_exp": 1650,
+      "reward_gold": 6150,
+      "unique_item_defs": [
+        {
+          "name": "Husk-Defender's Mantle",
+          "slot": "shoulder",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 27,
+          "required_level": 16,
+          "sell_price": 1490,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_18"
+        },
+        {
+          "name": "Husk-Defender's Legplates",
+          "slot": "legs",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "hit_rating": 5
+          },
+          "armor_value": 157,
+          "required_level": 16,
+          "sell_price": 1862,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Husk-Defender's Wristguards",
+          "slot": "wrist",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 72,
+          "required_level": 16,
+          "sell_price": 931,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "oc_one_it_couldnt_lift",
+      "title": "The One That It Couldn't Lift",
+      "giver_npc_id": "oc_feeder",
+      "zone": "open_cage",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "I went up to sweep, out of habit. I moved the straw at the back, where the cuckoo used to sit, and it was sitting on something. Nan was wrong! She laid seven! There's one more, and it's little, it's only as big as a cart. I think it was the last one, and it was so far down in the straw that the brute never knew that it was there. It's been keeping it warm for eleven years by accident. I've got it as far as the ropes. Hesper knows about eggs. Go with it, and don't let anything near it until she's got it settled.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "oc_warm_side",
+          "count": 1,
+          "label": "Guard the last egg in Mother Hesper's yard, in Husk"
+        }
+      ],
+      "accept_text": "Talk to it, if you think of anything to say. I've told it about my coats.",
+      "turn_in_text": "Did you feel that? That's a foot, that is. That's a good strong foot.\n\nI've got four hundred quilts coming, and I've got half of the village asking if they can sit with it, and I've had to make a list. It'll come when it's ready. They always do. I think that it's only waiting for somebody that it knows.",
+      "next_quest_id": "oc_ring_it",
+      "turn_in_npc_id": "oc_nurse",
+      "requires_quests": [
+        "oc_the_cuckoo"
+      ],
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Egg-Bearer's Bracers",
+          "slot": "wrist",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 33,
+          "required_level": 16,
+          "sell_price": 557,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Egg-Bearer's Vambraces",
+          "slot": "wrist",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 79,
+          "required_level": 16,
+          "sell_price": 557,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_bracer_06"
+        },
+        {
+          "name": "Egg-Bearer's Sash",
+          "slot": "waist",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 8
+          },
+          "armor_value": 16,
+          "required_level": 16,
+          "sell_price": 613,
+          "identity": "nature",
+          "icon_id": "gear_inv_belt_32"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_ring_it",
+      "title": "Ring It",
+      "giver_npc_id": "oc_nurse",
+      "zone": "open_cage",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "Go and tell Jonas that it's time. No, better than that, you do it. He'll only cry. There's a way to do it, and it's in the job. You ring the little ship's bell first, on the right, and that's to say that there's somebody at home. You ring the temple bell on the left, and that's to say that they're well. Then you stand in the middle, under the big one, and you ring that, and you ring it as if you meant it.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "open_cage",
+          "label": "Ring the ship's bell on the right of the Bell, then the temple bell on the left, and then the big one in the middle",
+          "spots": [
+            {
+              "x": 162,
+              "y": 87,
+              "text": "It goes 'ting'. It's only a small sound, and it goes a long way. Somewhere underneath you a cloud moves over a bit.",
+              "r": 3
+            },
+            {
+              "x": 143,
+              "y": 87,
+              "text": "It goes 'bong', and there's some honey in it. All along the Perch, the sparrows have stopped what they were doing.",
+              "r": 3
+            },
+            {
+              "x": 152,
+              "y": 80,
+              "text": "You put your whole back into it. The note goes out through the bars, and it goes down past the clouds, and it doesn't come back.\n\nThen all the lamps go out, one after another, from the east. It isn't dark. It's a shadow.",
+              "r": 3
+            }
+          ],
+          "wrong": "That's not the order. Jonas winces, and he waits for it to stop, and he nods at you to start again."
+        }
+      ],
+      "accept_text": "I'll have the door of the yard open. Off you go.",
+      "turn_in_text": "We all saw it. She went round twice, and then she put one eye to the bars, and she looked at us, and she looked at the egg. Nobody said a word. Then it knocked, and she knocked back.\n\nShe didn't come in. She's still up there, if you look, right up in the sun. I think that she'll wait as long as it takes. I'd leave that door just how it is, if it was up to me. It isn't, though, and there's going to be an argument.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "oc_one_it_couldnt_lift"
+      ],
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Homecoming Mace",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 1059,
+          "identity": "strength",
+          "icon_id": "gear_inv_mace_07",
+          "weapon_damage_min": 30,
+          "weapon_damage_max": 40,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Homecoming Jerkin",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 47,
+          "required_level": 16,
+          "sell_price": 1115,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Homecoming Leggings",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 23,
+          "required_level": 16,
+          "sell_price": 1115,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_leave_it_open",
+      "title": "Leave It Open",
+      "giver_npc_id": "oc_door",
+      "zone": "open_cage",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "Ondry's sent up a bolt. It's a lovely bolt. He says that if she comes in to sit on that egg, then we could shut it after her, and she'd never have to go off looking for a home again, and it'd rain on the seed twice a week. I can see it. I can see that he means it kindly. But I've stood next to this door for a long time, and I don't think that she was ever lost. I think she got out. You've done more for her than any of us have. If you think I'm right, then throw it off the edge for me, and go and tell him why.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ocq_bolt",
+          "count": 1,
+          "label": "Go down to Mayor Ondry Petch, and tell him that the door stays open"
+        }
+      ],
+      "accept_text": "I'd do it myself, but I've got to live with him.",
+      "turn_in_text": "You threw it off? All the way down?\n\nHe's right, isn't he? I wanted it so much that I'd have done the very same thing as whoever hung this up. I'd have loved her, and I'd have shut the door. No, leave it. Leave it wide, and tell Hob to oil it, so it doesn't bang.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "oc_mayor",
+      "requires_quests": [
+        "oc_ring_it"
+      ],
+      "excludes_quests": [
+        "oc_a_bolt_on_the_inside"
+      ],
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ocq_bolt",
+            "name": "Handle Off a Bolt",
+            "description": "It's all that you kept. The rest of it's still falling.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Doorkeeper's Hauberk",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 76,
+          "required_level": 16,
+          "sell_price": 1115,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_chain_11"
+        },
+        {
+          "name": "Doorkeeper's Breastplate",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 5,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 114,
+          "required_level": 16,
+          "sell_price": 1115,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_chest_plate12"
+        },
+        {
+          "name": "Doorkeeper's Pendant",
+          "slot": "neck",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 669,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_a_bolt_on_the_inside",
+      "title": "A Bolt on the Inside",
+      "giver_npc_id": "oc_door",
+      "zone": "open_cage",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "Or there's this. Orla had a look at the bolt, and she had a look at me, and she said, 'Which side does it go on?' I'd never thought. He's only sent the one bolt. If we put it on the outside, then it's a cage. If it's on the inside, down low where a chick could reach it, then it's a front door. There's cats about, and there's worse than cats. She might like to be able to lock up at night. If you think that's right, then take it to Orla and tell her to turn it round.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ocq_bolt_turned",
+          "count": 1,
+          "label": "Take the bolt to Hinge-Smith Orla Fenn, in Husk, and have it made for the inside"
+        }
+      ],
+      "accept_text": "Tell her that it'll want a big handle. Beaks aren't good with small ones.",
+      "turn_in_text": "On the inside. Aye, I thought you'd say so.\n\nI'll put the handle low, and I'll make it so it can't stick. I've done a good few locks in my time, and they were all to keep somebody in, or to keep somebody out. I've not made one before that only did as it was told.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "oc_smith",
+      "requires_quests": [
+        "oc_ring_it"
+      ],
+      "excludes_quests": [
+        "oc_leave_it_open"
+      ],
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ocq_bolt_turned",
+            "name": "Mayor Petch's Bolt",
+            "description": "It's as long as a boat, and it's been polished.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Bolt-Fitter's Cuffs",
+          "slot": "wrist",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 16,
+          "required_level": 16,
+          "sell_price": 557,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Bolt-Fitter's Gauntlets",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 52,
+          "required_level": 16,
+          "sell_price": 724,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_gauntlets_32"
+        },
+        {
+          "name": "Bolt-Fitter's Grips",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 33,
+          "required_level": 16,
+          "sell_price": 724,
+          "identity": "assassin",
+          "icon_id": "gear_inv_gauntlets_32"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_if_found",
+      "title": "If Found",
+      "giver_npc_id": "item:ocq_ring_tag",
+      "zone": "open_cage",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "It's a brass ring, for a bird's leg, and there's writing round the inside. Most of it's been worn away. What's left says, 'IF FOUND, PLEASE RET', and after that there's only scratches. Steeplejack Corin Vey works up at the Hook. He's been closer than anybody to whoever hung this up.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ocq_ring_tag",
+          "count": 1,
+          "label": "Show the ring to Steeplejack Corin Vey, up at the Hook"
+        }
+      ],
+      "accept_text": "It's got a bit of straw stuck in it.",
+      "turn_in_text": "It says 'please return', so somebody'd want her back.\n\nI'll tell you what I saw, then, and you can keep it to yourself. The hook's got a thumbprint on it. It's in the metal, where somebody pressed it shut while it was still soft. I lay down in it, to see. My feet didn't reach the other end. And it's clean. There's no dust in it at all.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "oc_hook",
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Leg-Ring Cap",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 38,
+          "required_level": 15,
+          "sell_price": 796,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_06"
+        },
+        {
+          "name": "Leg-Ring Band",
+          "slot": "ring",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 597,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        },
+        {
+          "name": "Leg-Ring Coif",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 61,
+          "required_level": 15,
+          "sell_price": 796,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_helmet_57"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_no_holes",
+      "title": "No Holes in It",
+      "giver_npc_id": "oc_innkeeper",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "I make porridge for sixty out of what's left when the chick's been seen to. I'm not complaining. But the weevils have been in the seed, and they go in one side of a kernel and out the other, and then all you've got is a very small bowl. I can't make a loaf out of holes! There'll be some good ones left. The weevils pick out the best and they keep them for last, and I'd do the same. See if you can get me four that they hadn't started, off the Husk Weevils up by the Seed Dish.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ocq_whole_kernel",
+          "count": 4
+        }
+      ],
+      "accept_text": "Knock on it first, and if it knocks back then it isn't for the pot.",
+      "turn_in_text": "Four whole ones! Do you know what that is? It's a cake.\n\nI'm not going to tell anybody. I'm going to make it, and I'm going to put it on the table, and I'm going to stand there and watch their faces. You'll stop for that, won't you?",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Porridge Gloves",
+          "slot": "hands",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 14,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Porridge Helm",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 86,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "crusader",
+          "icon_id": "gear_inv_helmet_53"
+        },
+        {
+          "name": "Porridge Greaves",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 47,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "earthen",
+          "icon_id": "gear_inv_boots_08"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_time_please",
+      "title": "Time, Please",
+      "giver_npc_id": "oc_bather",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "There are rules. It's ladies from six until eight, and then it's families, and then anybody who likes. I drew it up myself, and I hung it on a post. I've got nothing at all against newts. I know several. But there's a whole gang of them in the deep end, and they stay in all day, and last Tuesday one of them ate the post. Somebody's got to ring the bell and tell them that their time's up, and I've only got the one good leg to be going on with.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "oc_the_deep_end",
+          "count": 1,
+          "label": "Ring the handbell at the Water Dish, and tell the newts that their time's up"
+        }
+      ],
+      "accept_text": "You'll have to be firm. They can tell if you're not a member.",
+      "turn_in_text": "Is it empty? Is all of that for me?\n\nThen I shall have the deep end. Turn round, please. I'm eighty-one, and I've been waiting to do a proper dive since I was sixty.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Swimmer's Spear",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 1103,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_02",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Swimmer's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 36,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Swimmer's Slippers",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 14,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_the_squeak",
+      "title": "The Squeak",
+      "giver_npc_id": "oc_smith",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "D'you hear that? It's that door. It swings a bit in the wind, and there's three hinges on it, and they've not had a drop of oil since it was hung. I can't sleep. Nobody can sleep, they've just stopped saying so. Now, there's an order to it, and folk always get it wrong. You start at the bottom one, because that's got the weight on it. Then it's the top, and then the middle. If you start at the top then it'll all drop an inch, and you'll be wearing it. And you'll want to clear out a Draught Under the Door or two, or they'll blow the oil straight back at you.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "open_cage",
+          "label": "Oil the door's hinges at the Open Door, starting with the bottom one by the bar, then the top one, then the middle",
+          "spots": [
+            {
+              "x": 186,
+              "y": 149,
+              "text": "That's the bottom one. The oil goes in, and the whole door gives a sort of sigh.",
+              "r": 2
+            },
+            {
+              "x": 192,
+              "y": 143,
+              "text": "That's the top one. Something that's been tight for a very long time isn't tight any more.",
+              "r": 2
+            },
+            {
+              "x": 195,
+              "y": 148,
+              "text": "That's the middle. You give the door a push, with one finger, and half a mile of gold swings round without a sound.",
+              "r": 2
+            }
+          ],
+          "wrong": "There's a groan from over your head, and the whole door drops by an inch. You'd better start again."
+        },
+        {
+          "type": "kill",
+          "target": "Draught Under the Door",
+          "count": 4,
+          "zone": "open_cage"
+        }
+      ],
+      "accept_text": "It's a big can. It's got to be.",
+      "turn_in_text": "Do you hear that? There's nothing to hear!\n\nI'm away to my bed. If anybody wants a horse shod then they can sing to it until morning. That's the loveliest nothing that I ever heard.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Hinge-Oiler's Spaulders",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 57,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Hinge-Oiler's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 86,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "warden",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Hinge-Oiler's Cloak",
+          "slot": "back",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 13,
+          "required_level": 14,
+          "sell_price": 485,
+          "identity": "strength",
+          "icon_id": "gear_inv_misc_cape_18"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_her_down",
+      "title": "Four Hundred and One",
+      "giver_npc_id": "oc_tailor",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "I've made four hundred quilts, and there's four hundred of us, so I thought that I'd finished. Then I counted again. I've never done one for myself. It's always the way, isn't it? The trouble is that I've used up the down, and what's left has got up and it's blowing about. The Moult-Wisps are made of it, and there's a lot of them round that big feather. If you got me three good handfuls then I'd have enough for a small man who sleeps curled up.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ocq_down",
+          "count": 3
+        }
+      ],
+      "accept_text": "Hold your breath when you put it in the bag, or you'll be there all night.",
+      "turn_in_text": "Oh, that's lovely. That's her winter coat, that is.\n\nIt's funny, I've been cold since I was a boy, and I never thought to mention it. I'll put a bit of blue on the edge. There, you see? I've already changed my mind. It's going to be for the egg, isn't it?",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Quilted Mantle",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 10
+          },
+          "armor_value": 18,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "nature",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Quilted Girdle",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 47,
+          "required_level": 14,
+          "sell_price": 485,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_04"
+        },
+        {
+          "name": "Quilted Belt",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 29,
+          "required_level": 14,
+          "sell_price": 485,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_12"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_how_big",
+      "title": "How Big Was She?",
+      "giver_npc_id": "oc_kid",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "Nobody believes me. They've made her smaller, over the years. She was as big as the inn, and then she was as big as a barn, and I heard the Mayor say 'as big as a good-sized cow'! You can measure her. She always sat in the same place, and she held on, and there's marks in the wood. There's one foot on the left of the middle, where that crow's perch is, and there's one on the right. Stand in the one, then walk to the other, and then go back and stand in between them and look up. Then come and tell me about cows. You'll have to shoo off a few of the sparrows, mind. There's always a Sparrow the Size of a Pony sat right where you want to stand.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "open_cage",
+          "label": "Find the marks of her left foot on the Perch, west of the middle, then her right foot, east of it, and then stand between them",
+          "spots": [
+            {
+              "x": 88,
+              "y": 118,
+              "text": "You're standing in a scratch. It's as deep as your knee, and there are three more next to it. That's one foot.",
+              "r": 3
+            },
+            {
+              "x": 120,
+              "y": 118,
+              "text": "It took you thirty-two paces to get here, and here's the other foot.",
+              "r": 3
+            },
+            {
+              "x": 104,
+              "y": 117,
+              "text": "You stand in the middle, and you look up, and you think about how high she'd go. You keep on thinking. After a while you have to sit down.",
+              "r": 3
+            }
+          ]
+        },
+        {
+          "type": "kill",
+          "target": "Sparrow the Size of a Pony",
+          "count": 4,
+          "zone": "open_cage"
+        }
+      ],
+      "accept_text": "Count out loud, because I'd like to hear it.",
+      "turn_in_text": "Thirty-two paces between her feet! I told them. I told them, and I was seven, and I was in a seed.\n\nShe wasn't frightening, you know. That's what I always want to say, and I never get that far. She'd got up very quietly so as not to wake us.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Claw-Mark Breeches",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 42,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Claw-Mark Pendant",
+          "slot": "neck",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        },
+        {
+          "name": "Claw-Mark Legguards",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 68,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_pants_02"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_tolliver_net",
+      "title": "A Bigger Net",
+      "giver_npc_id": "oc_shop",
+      "zone": "open_cage",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "Let me run something by you, as a businessman. There's a cage. There's a cage that big, and it's got a mirror, and a bell, and there's a dish with fresh water in it. Who's filling it? I've been here for two years, and I've never seen it go down, and I've never seen it filled. Somebody's still looking after the place! I want to know when they come, because I want to be out. Go and have a look at the water, and then go up and have a look at the hook, and tell me if there's anything that wasn't there yesterday. And do something about the Bell-Gulls while you're up there. One of them had my lunch, and then it came back for the bag.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "open_cage",
+          "target_x": 181,
+          "target_y": 124,
+          "radius": 5,
+          "label": "Look at the Water Dish"
+        },
+        {
+          "type": "explore",
+          "target": "open_cage",
+          "target_x": 104,
+          "target_y": 20,
+          "radius": 6,
+          "label": "Look at the Hook"
+        },
+        {
+          "type": "kill",
+          "target": "Bell-Gull",
+          "count": 5,
+          "zone": "open_cage"
+        }
+      ],
+      "accept_text": "If there's a hand, don't shake it.",
+      "turn_in_text": "It's full up to the same line, and the hook's been wiped? It's been wiped?\n\nI'm not panicking. I'm having a sale. I'm having a very quick sale, and then I'm going to live in a nice hole somewhere. You can have first look at the nets.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Speculator's Leggings",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 6,
+            "spell_hit_rating": 5
+          },
+          "armor_value": 22,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Speculator's Legplates",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 108,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Speculator's Wristguards",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 10
+          },
+          "armor_value": 50,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_the_other_bird",
+      "title": "The Other Bird",
+      "giver_npc_id": "oc_mirror",
+      "zone": "open_cage",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "I only wanted to clean it. I had my bucket, and I went to do the left-hand corner, and there was a bird in it looking at me. There's always a bird in it, it's a mirror. But I'm not a bird. It's been in there since she left, I think, and it's got nobody to be. It won't let me near the glass, and it copies everything I do, only it does it a bit harder, and I've got a black eye from waving. How do you win an argument with that? I've tried most things. You think about it, and then tell me what you'd do.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "turn_round"
+          ]
+        }
+      ],
+      "accept_text": "Don't lunge at it. You'll have to trust me on that.",
+      "turn_in_text": "There's only me in it!\n\nIt just wanted somebody to stop first. I ought to have known that, I've got a sister. I'll do the corners now. Oh dear, is that what I look like? I've got porridge on my chin. You might've said.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Glazier's Bracers",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 31,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "feral",
+          "icon_id": "gear_inv_bracer_06"
+        },
+        {
+          "name": "Glazier's Vambraces",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 75,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Glazier's Cuffs",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "holy_spell_power": 9
+          },
+          "armor_value": 15,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "holy",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_what_do_you_call_it",
+      "title": "What Do You Call It?",
+      "giver_npc_id": "oc_hill",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "I've got a legend to fill in. That's the little box with the names in. I've got 'Tray', and 'Dish, Seed', and 'Dish, Water', and then I've got this. It's white, and it's as long as a street, and you can put your thumb in it. Nobody in Husk knows what it is. They've been cutting blocks out of it to whitewash the houses with, and it's never crossed their minds to ask. It's got marks all down the one side, and I keep on thinking that they ought to tell me something. You look like a person who'd notice things. What is it?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "cuttlebone"
+          ]
+        }
+      ],
+      "accept_text": "Take your time. I've got until Friday.",
+      "turn_in_text": "'Cuttlebone, one, extensive.' There, that's gone in.\n\nWhoever hung this place up didn't only want to look at her, did they? They'd thought about her beak. I don't know if that makes it better. I'll put it in a note at the bottom.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Surveyor's Hatchet",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 838,
+          "identity": "hunter",
+          "icon_id": "gear_inv_axe_09",
+          "weapon_damage_min": 27,
+          "weapon_damage_max": 37,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Surveyor's Jerkin",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 4,
+            "hit_rating": 5
+          },
+          "armor_value": 42,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "assassin",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Surveyor's Robe",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 21,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_46"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_the_last_word",
+      "title": "The Last Word",
+      "giver_npc_id": "oc_quill",
+      "zone": "open_cage",
+      "level_min": 15,
+      "level_max": 18,
+      "description": "I've got the nib. I've got forty paces of pen, and I've got a barrel of ink, and I've got the whole floor to write on. She'd be able to read it from up there! And I've been standing here for a week, because I don't know what to say. It wants to be short. I've only got the ink for a line. What would you put, if you'd lived in somebody's house for all this time, and you'd never met them, and you thought that they might look down? I'm a bit short of ink, too, now that I think of it. You can boil it up from Bruiseweed, and there's some that grows in the straw.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "door_open"
+          ]
+        },
+        {
+          "type": "gather",
+          "target": "herb_bruiseweed",
+          "count": 4
+        }
+      ],
+      "accept_text": "Take your time, I've certainly taken mine.",
+      "turn_in_text": "That's got it down. It's a bit wobbly on the 'S', because I had to run.\n\nI don't know if she can read. I don't suppose that it matters. Somebody ought to write it down, so that it's been said, and I had the pen.",
+      "next_quest_id": null,
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Scrivener's Hauberk",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 5,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 76,
+          "required_level": 15,
+          "sell_price": 1115,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_10"
+        },
+        {
+          "name": "Scrivener's Breastplate",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "block_value": 4,
+            "defense_rating": 5
+          },
+          "armor_value": 114,
+          "required_level": 15,
+          "sell_price": 1115,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_chest_plate13"
+        },
+        {
+          "name": "Scrivener's Band",
+          "slot": "ring",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 669,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_ring_21"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_something_on_the_perch",
+      "title": "Something on the Perch",
+      "giver_npc_id": "oc_perch",
+      "zone": "open_cage",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "It's a birdcage, and it's been left open. So what's the first thing that you'd expect to get in? I said so at the meeting. I said, 'It'll be a cat,' and they all laughed. Well, it's cats. They come along here at night, one paw in front of the other, and they don't make a sound. There's a ginger one that just sits and watches. I've got a lamp, and I've got a bell round my neck, and I put that on myself. Will you walk down to the east end with me tonight? I'd like to be the one who laughs.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "oc_something_on_the_perch",
+          "count": 1,
+          "label": "Walk the east half of the Perch with Rufus's lamp"
+        }
+      ],
+      "accept_text": "If you see two lights, don't wave.",
+      "turn_in_text": "Three of them, and we saw them off! I shouted 'Shoo'. Did you hear me? I shouted it twice.\n\nThe ginger one didn't move, did she? She only yawned. I think I'll do the west end for a bit.",
+      "next_quest_id": null,
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Lamp-Carrier's Gloves",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "frost_spell_power": 8
+          },
+          "armor_value": 16,
+          "required_level": 16,
+          "sell_price": 724,
+          "identity": "frost",
+          "icon_id": "gear_inv_gauntlets_26"
+        },
+        {
+          "name": "Lamp-Carrier's Gauntlets",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 52,
+          "required_level": 16,
+          "sell_price": 724,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Lamp-Carrier's Grips",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 33,
+          "required_level": 16,
+          "sell_price": 724,
+          "identity": "bear",
+          "icon_id": "gear_inv_gauntlets_32"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_christening_spoons",
+      "title": "Christening Spoons",
+      "giver_npc_id": "oc_innkeeper",
+      "zone": "clutch",
+      "level_min": 15,
+      "level_max": 18,
+      "description": "When there's a baby born in Husk we have a spoon made for it, with a sunflower on. It's the one nice thing that anybody owns. They started going missing about when the chick came, and we all thought that it was each other. There were two families who stopped speaking! Then I was up there last week with the bread, and I saw something shine, right inside the egg. It's magpies that have got them. There's a whole firm in there with an old auntie running it. Three of those spoons are the Pells' and the Loams'. Get them off any Magpie on Commission, and I might get them all to sit at one table.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ocq_spoon",
+          "count": 3
+        }
+      ],
+      "accept_text": "You'd better count your buttons on the way out.",
+      "turn_in_text": "That one's got a G and an L on it, so it's Garrick's! He's fifty-eight, and he's not had a spoon since he was forty-seven.\n\nI'm going to lay the big table. I'm going to put these out, and I'm not going to say anything at all. They can look at them until somebody says sorry.",
+      "next_quest_id": null,
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Christening Cap",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 40,
+          "required_level": 15,
+          "sell_price": 892,
+          "identity": "mender",
+          "icon_id": "gear_inv_helmet_63"
+        },
+        {
+          "name": "Christening Cloak",
+          "slot": "back",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 14,
+          "required_level": 15,
+          "sell_price": 613,
+          "identity": "agility",
+          "icon_id": "gear_inv_misc_cape_15"
+        },
+        {
+          "name": "Christening Coif",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 64,
+          "required_level": 15,
+          "sell_price": 892,
+          "identity": "earthen",
+          "icon_id": "gear_inv_helmet_50"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_nobodys_egg",
+      "title": "Nobody's Egg",
+      "giver_npc_id": "oc_nurse",
+      "zone": "clutch",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "I get asked about eggs, and I had a good look at the ones in that nest, back when it was new. There's one that I couldn't place. It isn't hers, and I don't think it's the cuckoo's. It's as round as a ball, and it's grey, and it rocks. I put my ear on it, and it was saying a word. I'm not going to tell you what the word was. It's been rolling round that side room for eleven years now, and it's flattened two of my nieces' husbands. I don't want it hatched, dear. Go in and see to Somebody Else's Egg before it does it by itself. There are Egg-Tippers in there as well, who learned it off the cuckoo. They've got nothing left to push, so they push each other. I'd see to a few of those.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Somebody Else's Egg",
+          "count": 1,
+          "zone": "clutch"
+        },
+        {
+          "type": "kill",
+          "target": "Egg-Tipper",
+          "count": 5,
+          "zone": "clutch"
+        }
+      ],
+      "accept_text": "If it starts to crack, sing. I don't know why it helps.",
+      "turn_in_text": "It was solid? All the way through?\n\nThen I don't know what laid it, and I don't know what it thought it was. I'll put a bit of it on my windowsill. If it ever says that word again then I'm moving.",
+      "next_quest_id": null,
+      "reward_exp": 1430,
+      "reward_gold": 5330,
+      "unique_item_defs": [
+        {
+          "name": "Hen-Wife's Slippers",
+          "slot": "feet",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "nature_spell_power": 12
+          },
+          "armor_value": 22,
+          "required_level": 16,
+          "sell_price": 1210,
+          "identity": "nature",
+          "icon_id": "gear_inv_boots_07"
+        },
+        {
+          "name": "Hen-Wife's Helm",
+          "slot": "head",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 133,
+          "required_level": 16,
+          "sell_price": 1490,
+          "identity": "strength",
+          "icon_id": "gear_inv_helmet_04"
+        },
+        {
+          "name": "Hen-Wife's Greaves",
+          "slot": "feet",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 72,
+          "required_level": 16,
+          "sell_price": 1210,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "oc_sweepings",
+      "title": "Sweepings",
+      "giver_npc_id": "oc_seed",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "I'm down to the sweepings. I used to have a system. There was the big seed on the north side, and the small on the south, and the stripy ones in the middle for best. Now it's all one heap, and Bettony wants stripy for the wedding on Saturday. They roll, see, they're a different shape. They always end up in the same three places. It'll be the haystack, and then it'll be under the big pods, and then down by the crates. You go round them in that order, because if you do the crates first then you'll kick it all back up to the haystack.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "open_cage",
+          "label": "Sweep up the stripy seed in the Seed Dish, by the haystack first, then by the east pod, then by the crates",
+          "spots": [
+            {
+              "x": 24,
+              "y": 114,
+              "text": "There's a drift of stripy ones against the side of the haystack. You fill one pocket.",
+              "r": 3
+            },
+            {
+              "x": 38,
+              "y": 121,
+              "text": "They've rolled in under the pod. You have to lie on your front to get them.",
+              "r": 3
+            },
+            {
+              "x": 28,
+              "y": 128,
+              "text": "There's a good double handful down by the crates, and a sparrow the size of a pony, and it's asleep. You go round it.",
+              "r": 3
+            }
+          ],
+          "wrong": "You've kicked the whole lot back up to the haystack. Garrick puts his hand over his eyes."
+        }
+      ],
+      "accept_text": "Take the soft brush, because the hard one's a devil for making them jump.",
+      "turn_in_text": "That's a wedding's worth! There, that's the last of the good ones, and I can't think of a better use.\n\nIt's Bettony's wedding. Did she not say? It's to me. I thought that I'd better see to the seed myself.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Seed-Warden's Tome",
+          "slot": "off_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Seed-Warden's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 36,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "agility",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Seed-Warden's Sash",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 14,
+          "required_level": 14,
+          "sell_price": 485,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_28"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_weevil_season",
+      "title": "Weevil Season",
+      "giver_npc_id": "oc_seed",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "I leave a line of chalk round the seed at night. In the morning there's chalk on their feet, and it goes in one side of the heap, and it comes out of the other. They're having a party in there. They don't even eat most of it! They bore a hole in it, and they sit in the hole, and then they get bored and go and make another one. I've counted, and at this rate we'll be out of seed by the spring and very well off for weevils. Get in there and see to the Husk Weevils for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Husk Weevil",
+          "count": 8,
+          "zone": "open_cage"
+        }
+      ],
+      "accept_text": "Bang on the heap first. They like to know that somebody's coming, and they come out to look.",
+      "turn_in_text": "I put my ear on it just now, and there wasn't a sound. It's just seed! It's sitting there, being seed!\n\nI'm going to put the chalk down again tonight. I'll sleep better if I've got something to look at in the morning, even if it's nothing.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Sweeper's Spaulders",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 57,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "hunter",
+          "icon_id": "gear_inv_shoulder_15"
+        },
+        {
+          "name": "Sweeper's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 86,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Sweeper's Pendant",
+          "slot": "neck",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_shoo",
+      "title": "Shoo",
+      "giver_npc_id": "oc_perch",
+      "zone": "open_cage",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "The Mayor had another meeting. I said 'cats', and this time they wrote it down. They've given me a budget. It's a ball of wool. I've thought about it, and what I think is that cats don't mind being shouted at, but they do mind being looked at by somebody who's bigger than they are, and I'm not. You've got a sword, or whatever that is, and you've got a way of standing. Would you go along the Perch, and up round the Hook, and see off every Cat That Got In that you come across?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cat That Got In",
+          "count": 5,
+          "zone": "open_cage"
+        }
+      ],
+      "accept_text": "Take the wool. I don't know what you'd do with it, but I had to sign for it.",
+      "turn_in_text": "That's five fewer. I've put it in the book, under 'Cats, gone'.\n\nThe ginger one came and sat next to me while I was writing it. She put one paw on the page. I didn't write anything else until she'd left.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "oc_something_on_the_perch"
+      ],
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Cat-Chaser's Leggings",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "holy_spell_power": 13
+          },
+          "armor_value": 23,
+          "required_level": 16,
+          "sell_price": 1115,
+          "identity": "holy",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Cat-Chaser's Girdle",
+          "slot": "waist",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 52,
+          "required_level": 16,
+          "sell_price": 613,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_belt_01"
+        },
+        {
+          "name": "Cat-Chaser's Belt",
+          "slot": "waist",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 33,
+          "required_level": 16,
+          "sell_price": 613,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_04"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_something_for_the_duck",
+      "title": "Something for the Duck",
+      "giver_npc_id": "oc_bather",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "There's a duck. I don't know how it got here, and I don't believe that it does. It's very well brought up, and it waits its turn, and it gets out when I ring the bell. But it's thin, poor thing, and it won't take bread. I think it wants a fish. There are some Loch Frenzies down at the deep end that came in with the water, and they're quick, and it's a slow duck. Do you fish at all? Three would set it up nicely.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "fish_loch_frenzy",
+          "count": 3
+        }
+      ],
+      "accept_text": "I'll hold your boots. Sit on the marble, and mind the moss.",
+      "turn_in_text": "It's had all three, and it's gone to sleep with its head on the wrong way round.\n\nI've called it Admiral. It looked at me when I said it. I've had four husbands who never did that.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Bather's Breeches",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 42,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Bather's Band",
+          "slot": "ring",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        },
+        {
+          "name": "Bather's Legguards",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 13
+          },
+          "armor_value": 68,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_bitten",
+      "title": "Bitten",
+      "giver_npc_id": "oc_tailor",
+      "zone": "open_cage",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "Don't sit on that one. I've had to take back nine quilts this week, and it's the same every time. They get into bed, and it's lovely, and then they start to itch, and it's mites. They came in with her feathers, and they've been living on what's left, and they're big enough to have opinions. A hungry one's no trouble. It's when you meet a Red Mite, Full, that you want to worry. They go round, and they go shiny, and they lie in wait. Have a go at the ones by the big feather, before I run out of people who'll speak to me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Red Mite, Full",
+          "count": 7,
+          "zone": "open_cage"
+        }
+      ],
+      "accept_text": "Tuck your trousers into your socks. It looks daft, and I don't care.",
+      "turn_in_text": "I slept right through! I didn't scratch once, and I dreamt about a field.\n\nI've beaten all of the quilts, and I've put lavender in, and I've been round to everybody and said that I'm sorry. Old Nan said that she'd liked the company.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Bitten Robe",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "frost_spell_power": 11
+          },
+          "armor_value": 21,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "frost",
+          "icon_id": "gear_inv_shirt_guildtabard_01"
+        },
+        {
+          "name": "Bitten Legplates",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 102,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Bitten Wristguards",
+          "slot": "wrist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 47,
+          "required_level": 14,
+          "sell_price": 441,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_seven_years",
+      "title": "Seven Years Each",
+      "giver_npc_id": "oc_mirror",
+      "zone": "open_cage",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "When a bit of glass falls out of a mirror, it takes whatever was in it at the time. I never knew that! It wasn't in the training. So there's some very old bits lying about up here, and there's a bird in every one of them, and they've stood up. They're only reflections. They haven't got anybody to be a reflection of, and it's made them spiteful. I've tried talking, and they say it back to me in a horrid voice. Will you put a stop to a Bird in the Mirror wherever you see one? They go out like a lamp.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bird in the Mirror",
+          "count": 5,
+          "zone": "open_cage"
+        }
+      ],
+      "accept_text": "I'm told that it's seven years' bad luck for each. I'll split it with you.",
+      "turn_in_text": "I've swept up, and it's all just glass. I looked in every piece, and there was only me, and I looked tired.\n\nI don't feel a bit unlucky. I found a silver button this morning. I think that it was theirs, all the bad luck, and they didn't know who to give it to.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Mirror-Cleaner's Bracers",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 31,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Mirror-Cleaner's Vambraces",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 3,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 75,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_12"
+        },
+        {
+          "name": "Mirror-Cleaner's Gloves",
+          "slot": "hands",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 15,
+          "required_level": 15,
+          "sell_price": 647,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_gauntlets_12"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_something_to_hold",
+      "title": "Something to Hold On To",
+      "giver_npc_id": "oc_hook",
+      "zone": "open_cage",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "It's the last forty feet that does it. You come up over the curve, and there's nothing to get hold of, and you've got to walk along the top of a gold bar in the wind with your arms out like a fool. I've been putting in rungs. I've done nineteen, and they're good ones, and I've run out of tin. You can't knock a nail into this stuff, it only sings at you. But you can solder to it, if you ask nicely. There's Tin Ore to be had out of the grit in the tray, and I'd need six pieces to get to the top.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "ore_tin",
+          "count": 6
+        }
+      ],
+      "accept_text": "I'd get it myself, but it's a long way down, and then I'd be down there.",
+      "turn_in_text": "That'll do it. That's a rung for each hand and one for my nerves.\n\nGo on up, when I've finished, and have a look. You needn't look at the hook. You can turn round, and look at the whole of it, all lit up, with people walking about in it the size of seeds. I think that's what it was for.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Steeplejack's Tome",
+          "slot": "off_hand",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 597,
+          "identity": "caster",
+          "icon_id": "gear_inv_tome_7",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Steeplejack's Jerkin",
+          "slot": "chest",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 45,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Steeplejack's Hood",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 10
+          },
+          "armor_value": 19,
+          "required_level": 15,
+          "sell_price": 796,
+          "identity": "nature",
+          "icon_id": "gear_inv_helmet_07"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_hands_off",
+      "title": "Hands Off",
+      "giver_npc_id": "oc_nurse",
+      "zone": "open_cage",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "They came round to the back door. There were two of them, and they'd got shawls on, and they asked me if I'd any eggs that I wasn't using. I know a harpy when I see one, dear, it's the feet. They've been up on that swing for years, going through the nest for anything that's left. They take the shells and they make them into cups. I won't have it! There's somebody's mother who sat on those. Go up to the Swing, and teach some of those Nest-Robbers to keep their hands in their pockets.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Nest-Robber",
+          "count": 6,
+          "zone": "open_cage"
+        }
+      ],
+      "accept_text": "If you see any cups, bring them back. They're not to drink out of them.",
+      "turn_in_text": "Did you give them what for? I heard some squawking, and I had to have a sit-down, I was laughing so much.\n\nI've put a bolt on the back door. I've put a broom by it as well. The bolt's for them, and the broom's for me, in case I'm in the mood.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Hen-Wife's Hauberk",
+          "slot": "chest",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 72,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_chest_chain_06"
+        },
+        {
+          "name": "Hen-Wife's Breastplate",
+          "slot": "chest",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 108,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "crusader",
+          "icon_id": "gear_inv_chest_plate02"
+        },
+        {
+          "name": "Hen-Wife's Cloak",
+          "slot": "back",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 8
+          },
+          "armor_value": 13,
+          "required_level": 15,
+          "sell_price": 547,
+          "identity": "arcane",
+          "icon_id": "gear_inv_misc_cape_09"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oc_leftover_notes",
+      "title": "Leftover Notes",
+      "giver_npc_id": "oc_ringer",
+      "zone": "inside_the_bell",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "When you ring a bell, it's got to go somewhere. Mostly it goes out. But there's always a bit that doesn't, and it goes round and round on the inside, looking for the way. It's been a good few hundred years, and there's a lot of them in there now, and they've gone flat. That's why my teeth hurt. If you ever want it to sound right again, then somebody's got to go up there and let them out, and there's only one way I know to do that. Go in, and burst every Leftover Note that you can find.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Leftover Note",
+          "count": 6,
+          "zone": "inside_the_bell"
+        }
+      ],
+      "accept_text": "They'll get stuck in your head. Think about a different song, and hold on to it.",
+      "turn_in_text": "Would you say something? Say anything you like! Do you hear that? There's no hum on it!\n\nI've had that note in my head for nineteen years, and I'd thought it was me. It's so quiet. I'm not sure that I like it. No, I do. I like it.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Tuner's Cap",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 36,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_helmet_22"
+        },
+        {
+          "name": "Tuner's Pendant",
+          "slot": "neck",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        },
+        {
+          "name": "Tuner's Coif",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 57,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_helmet_50"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

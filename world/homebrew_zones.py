@@ -21,6 +21,16 @@ ZONES = {
         doors=[("Silverpine North", (78, 44), (78, 47), "cave_entrances/ent_gate_lychgate", (7, 7), "The Quiet Kingdom", (10, 111)),
                ("Eastern Tirisfal", (72, 13), (72, 16), "cave_entrances/ent_gate_lychgate", (7, 7), "The Quiet Kingdom", (198, 111))],
         biome="mythical_forest", backgrounds={"The Quiet Kingdom": "aridens_watch", "The King's Second Funeral": "cb_undercroft", "The Paupers' Vault": "dw_depths"}, effects="QUIET_KINGDOM"),
+    "The Open Cage": dict(
+        open={"The Open Cage": "handbuilt_home_open_cage"}, deeps="handbuilt_home_open_cage_deeps", dungeon=("The Clutch",),
+        doors=[("The Gilded Canopy", (30, 78), (30, 81), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Open Cage", (196, 147)),
+               ("The Lenswold", (126, 12), (126, 15), "cave_entrances/ent_gate_ae_marble_arch", (7, 7), "The Open Cage", (104, 16))],
+        biome="mythical_forest", backgrounds={"The Open Cage": "sky", "The Clutch": "bs_egg_cave", "Inside the Bell": "cb_bonded_stores"}, effects="OPEN_CAGE"),
+    "The Undelivered": dict(
+        open={"The Undelivered": "handbuilt_home_undelivered"}, deeps="handbuilt_home_undelivered_deeps", dungeon=("The Dead Letter Office",),
+        doors=[("Eastern Hillsbrad", (70, 86), (70, 89), "cave_entrances/ent_gate_tollgate", (7, 7), "The Undelivered", (10, 85)),
+               ("Arathi West", (100, 48), (100, 51), "cave_entrances/ent_gate_tollgate", (7, 7), "The Undelivered", (214, 93))],
+        biome="mythical_forest", backgrounds={"The Undelivered": "cb_orrery_gardens", "The Dead Letter Office": "cb_athenaeum_sealed_wing", "The Inkwell": "dw_depths"}, effects="UNDELIVERED"),
 }
 
 

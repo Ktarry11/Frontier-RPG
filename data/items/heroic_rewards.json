@@ -5,6 +5,8 @@
   "heroic_only": {
     "Chief Engineer Grix Fullbore": "hb_fullbores_pressure_gauge",
     "The Stand-In": "hb_paper_crown_of_the_stand_in",
+    "The Cuckoo, Who's Been Fed": "hb_wing_it_grew_on_the_way_down",
+    "The Postmaster General": "hb_hat_with_nobody_in_it",
     "The Marrowmaw": "hb_marrow_gnawed_bracers",
     "Hrimthal, the Bound Winter": "hb_bindings_of_the_bound_winter",
     "The Thunderwell's Heart": "hb_thunderwell_mantle",
@@ -6933,6 +6935,55 @@
       "identity": "haste_caster",
       "icon_id": "gear_epic_paper_crown_of_the_stand_in",
       "heroic_only": "The Stand-In",
+      "bound": true
+    },
+    "hb_wing_it_grew_on_the_way_down": {
+      "name": "Wing It Grew on the Way Down",
+      "slot": "back",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "attack_power": 31,
+        "hit_rating": 6
+      },
+      "armor_value": 85,
+      "required_level": 60,
+      "sell_price": 12567,
+      "flavor_text": "It had about four seconds, and it made very good use of them.",
+      "identity": "vanguard",
+      "icon_id": "gear_epic_cloak_of_the_one_that_jumped",
+      "heroic_only": "The Cuckoo, Who's Been Fed",
+      "bound": true
+    },
+    "hb_hat_with_nobody_in_it": {
+      "name": "Hat With Nobody in It",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 13,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 56
+      },
+      "armor_value": 236,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "It's very well looked after. It nods, sometimes, when you're not wearing it.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hat_with_nobody_in_it",
+      "heroic_only": "The Postmaster General",
       "bound": true
     },
     "hb_marrow_gnawed_bracers": {

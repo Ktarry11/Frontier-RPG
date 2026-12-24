@@ -1,0 +1,794 @@
+{
+  "_notes": "The Undelivered's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/undelivered_data.py.",
+  "Rex, Who's Had Nine Postmen": [
+    {
+      "name": "Postman's Trousers, Most of Them",
+      "slot": "legs",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "agility": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 98,
+      "stat_template": "agi_physical",
+      "item_id": "un_postmans_trousers,_most_of_them"
+    },
+    {
+      "name": "Rex's Good Collar",
+      "slot": "neck",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "stat_template": "str_physical",
+      "item_id": "un_rexs_good_collar"
+    },
+    {
+      "name": "Ninth Postman's Whistle",
+      "slot": "off_hand",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 28,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "un_ninth_postmans_whistle"
+    },
+    {
+      "name": "Gate That He Came Through",
+      "slot": "off_hand",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 14
+      },
+      "armor_value": 306,
+      "block_value": 35,
+      "stat_template": "str_physical",
+      "item_id": "un_gate_that_he_came_through"
+    }
+  ],
+  "The Smudge": [
+    {
+      "name": "Hood With No Edges",
+      "slot": "head",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 43,
+      "stat_template": "int_caster",
+      "item_id": "un_hood_with_no_edges"
+    },
+    {
+      "name": "Thumb-Sized Buckler",
+      "slot": "off_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 14
+      },
+      "armor_value": 316,
+      "block_value": 36,
+      "stat_template": "str_physical",
+      "item_id": "un_thumb_sized_buckler"
+    },
+    {
+      "name": "Blurred Blade",
+      "slot": "main_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 58,
+      "weapon_damage_max": 79,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "un_blurred_blade"
+    },
+    {
+      "name": "Ring You Can't Quite Make Out",
+      "slot": "ring",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "un_ring_you_cant_quite_make_out"
+    }
+  ],
+  "First Edition": [
+    {
+      "name": "Dust Jacket",
+      "slot": "back",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 29,
+      "stat_template": "str_physical",
+      "item_id": "un_dust_jacket",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Slipcase Girdle",
+      "slot": "waist",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 32,
+      "stat_template": "spi_healer",
+      "item_id": "un_slipcase_girdle"
+    },
+    {
+      "name": "Paperknife, Unused",
+      "slot": "main_hand",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "un_paperknife,_unused"
+    },
+    {
+      "name": "Author's Own Copy",
+      "slot": "off_hand",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "tome",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 17,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "un_authors_own_copy"
+    }
+  ],
+  "Aunt Lavinia, Who Only Writes for Money": [
+    {
+      "name": "Lavinia's Paste Diamonds",
+      "slot": "neck",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "un_lavinias_paste_diamonds"
+    },
+    {
+      "name": "Cane That She Doesn't Need",
+      "slot": "two_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "stamina": 20,
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "healing_power": 23
+      },
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 44,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "un_cane_that_she_doesnt_need"
+    },
+    {
+      "name": "Bed-Jacket of Slight Illness",
+      "slot": "chest",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "cloth",
+      "armor_value": 52,
+      "stat_template": "spi_healer",
+      "item_id": "un_bed_jacket_of_slight_illness"
+    },
+    {
+      "name": "Ring She Said Was Yours",
+      "slot": "ring",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "stat_template": "str_physical",
+      "item_id": "un_ring_she_said_was_yours"
+    }
+  ],
+  "Something for You to Sign For": [
+    {
+      "name": "Porter's Lifting Belt",
+      "slot": "waist",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 15,
+        "mp5": 1
+      },
+      "armor_type": "plate",
+      "armor_value": 163,
+      "stat_template": "spi_healer",
+      "item_id": "un_porters_lifting_belt",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Crowbar for the Lid",
+      "slot": "main_hand",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "weapon_damage_min": 56,
+      "weapon_damage_max": 77,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "un_crowbar_for_the_lid"
+    },
+    {
+      "name": "Bubble-Lined Mitts",
+      "slot": "hands",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 163,
+      "stat_template": "str_physical",
+      "item_id": "un_bubble_lined_mitts"
+    },
+    {
+      "name": "Boots You Dropped It On",
+      "slot": "feet",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "armor_type": "mail",
+      "armor_value": 109,
+      "stat_template": "agi_physical",
+      "item_id": "un_boots_you_dropped_it_on"
+    }
+  ],
+  "The Franking Machine": [
+    {
+      "name": "Hand-Stamp of the Second Class",
+      "slot": "two_hand",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "defense_rating": 14
+      },
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 103,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "un_hand_stamp_of_the_second_class"
+    },
+    {
+      "name": "Ink-Pad Pauldrons",
+      "slot": "shoulder",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 133,
+      "stat_template": "str_int_hybrid",
+      "item_id": "un_ink_pad_pauldrons"
+    },
+    {
+      "name": "Clerk's Eyeshade",
+      "slot": "head",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 83,
+      "stat_template": "agi_physical",
+      "item_id": "un_clerks_eyeshade"
+    },
+    {
+      "name": "Franked Bracers",
+      "slot": "wrist",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 163,
+      "stat_template": "str_physical",
+      "item_id": "un_franked_bracers"
+    }
+  ],
+  "A Strongly Worded Letter": [
+    {
+      "name": "Capital Letter",
+      "slot": "two_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 24,
+        "agility": 24
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 106,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "un_capital_letter"
+    },
+    {
+      "name": "Robe of the Third Paragraph",
+      "slot": "chest",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 50,
+      "stat_template": "spi_healer",
+      "item_id": "un_robe_of_the_third_paragraph",
+      "identity": "high_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Cuffs of the Undersigned",
+      "slot": "wrist",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 35,
+      "stat_template": "int_caster",
+      "item_id": "un_cuffs_of_the_undersigned"
+    },
+    {
+      "name": "Exclamation Mark",
+      "slot": "ranged",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "weapon_damage_min": 49,
+      "weapon_damage_max": 67,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "un_exclamation_mark"
+    }
+  ],
+  "The Poison Pen": [
+    {
+      "name": "Unsigned Nib",
+      "slot": "main_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 60,
+      "weapon_damage_max": 81,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "un_unsigned_nib"
+    },
+    {
+      "name": "Gloves for Writing It In",
+      "slot": "hands",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 72,
+      "stat_template": "agi_physical",
+      "item_id": "un_gloves_for_writing_it_in"
+    },
+    {
+      "name": "Green Ink Wand",
+      "slot": "ranged",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "weapon_damage_min": 51,
+      "weapon_damage_max": 69,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "un_green_ink_wand"
+    },
+    {
+      "name": "Lace Curtain Cloak",
+      "slot": "back",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 32,
+      "stat_template": "spi_healer",
+      "item_id": "un_lace_curtain_cloak"
+    }
+  ],
+  "The Postmaster General": [
+    {
+      "name": "Postmaster's Brass-Buttoned Coat",
+      "slot": "chest",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 259,
+      "stat_template": "str_int_hybrid",
+      "item_id": "un_postmasters_brass_buttoned_coat"
+    },
+    {
+      "name": "Satchel Strap of the Long Round",
+      "slot": "waist",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "armor_type": "mail",
+      "armor_value": 119,
+      "stat_template": "agi_physical",
+      "item_id": "un_satchel_strap_of_the_long_round"
+    },
+    {
+      "name": "Staff for Difficult Gates",
+      "slot": "two_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 45,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "un_staff_for_difficult_gates"
+    },
+    {
+      "name": "Trousers With a Crease In",
+      "slot": "legs",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 25,
+        "mp5": 2
+      },
+      "armor_type": "leather",
+      "armor_value": 108,
+      "stat_template": "spi_healer",
+      "item_id": "un_trousers_with_a_crease_in"
+    }
+  ],
+  "The Chain Letter": [
+    {
+      "name": "Seventh Link",
+      "slot": "ring",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 4
+      },
+      "stat_template": "str_physical",
+      "item_id": "un_seventh_link"
+    },
+    {
+      "name": "Gladys's Lucky Cudgel",
+      "slot": "main_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "un_gladyss_lucky_cudgel"
+    },
+    {
+      "name": "Greaves of Passing It On",
+      "slot": "feet",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 179,
+      "stat_template": "str_physical",
+      "item_id": "un_greaves_of_passing_it_on"
+    },
+    {
+      "name": "Hauberk of Forwarded Messages",
+      "slot": "chest",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "armor_type": "mail",
+      "armor_value": 173,
+      "stat_template": "agi_physical",
+      "item_id": "un_hauberk_of_forwarded_messages"
+    }
+  ],
+  "The Last Drop": [
+    {
+      "name": "Stopper From the Inkwell",
+      "slot": "off_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "stat_template": "int_caster",
+      "item_id": "un_stopper_from_the_inkwell"
+    },
+    {
+      "name": "Blue-Black Slippers",
+      "slot": "feet",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 35,
+      "stat_template": "spi_healer",
+      "item_id": "un_blue_black_slippers"
+    },
+    {
+      "name": "Polearm With a Nib On",
+      "slot": "two_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 24,
+        "agility": 24
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 106,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "un_polearm_with_a_nib_on"
+    },
+    {
+      "name": "Ink-Dipped Shoulderpads",
+      "slot": "shoulder",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 86,
+      "stat_template": "agi_physical",
+      "item_id": "un_ink_dipped_shoulderpads"
+    }
+  ]
+}

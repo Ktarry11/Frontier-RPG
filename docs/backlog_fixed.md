@@ -7,12 +7,24 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 24 Dec 2026 (better quests, and eight more mythic wings)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kyle: "not everything is kill 6 x. Gather 6 x", and quests should send you to other zones | Both new zones' quests reworked: riddles, scripted fights, doing things in the right order (a new kind of objective, `steps`), choices, and a chain across two continents. The rules are in `docs/place_standard.md` Then Kyle asked for a mixture, "50% kill/gather", so 28 kill and gather quests went in and 26 others got one on the way: every new zone's at half | `tools/levelling_zone.py` refuses a zone outside 45% to 55% |
+| Caelora had no dungeon between 12 and 18 | The Open Cage (14-18): a birdcage half a mile high, the village of Husk, the Clutch, the Bell, 36 quests (`docs/open_cage_brief.md`) | `tools/levelling_zone.py open_cage` |
+| The Eastern Kingdoms had one or two places to be between 24 and 29 | The Undelivered (24-29): the back of an envelope, where every letter goes that never got there, the town of Postmark, the Dead Letter Office, the Inkwell, 36 quests that take you to four other towns (`docs/undelivered_brief.md`) | `tools/levelling_zone.py undelivered` |
+| A door with its own picture (a mythic wing's, a homebrew zone's) got a second one drawn over it | The framing pass leaves those alone (`world/exit_frames.py`) | qa_exits_framed |
+| Only eight dungeons had a mythic | Eight more: Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse. Sixteen bosses, 60 new abilities on the old ones (`docs/mythic_design.md`) | qa_mythic; `tools/build_mythic.py` refuses a name that's somebody else's |
+| Pictures were kept for ever, so a long session took over 2 GB | The two picture stores in `ui/sprite_loader.py` have a limit, and let go of what hasn't been drawn for longest | measured over 140 maps |
+| Reset on the talent screen crashed with nobody selected | It does nothing then | found by a monkey |
+
 ## 24 Dec 2026 (the first two homebrew levelling zones)
 
 | What was wrong | What fixed it | Guard |
 |---|---|---|
-| Kalimdor was thin on dungeons under level 15 | The Underbed (9-14): a river bed with the river still going by overhead, the town of Keel-Up, the Pumphouse, the Long Drop, 23 quests (`docs/underbed_brief.md`) | `tools/levelling_zone.py underbed` refuses bad data; qa_portals, qa_atlas, qa_storied |
-| The Eastern Kingdoms were thin on dungeons under level 18 | The Quiet Kingdom (12-16): a ghosts' queue, the wake at Kingswake, the King's Second Funeral, the Paupers' Vault, 22 quests (`docs/quiet_kingdom_brief.md`) | the same, `tools/levelling_zone.py quiet_kingdom` |
+| Kalimdor was thin on dungeons under level 15 | The Underbed (9-14): a river bed with the river still going by overhead, the town of Keel-Up, the Pumphouse, the Long Drop, 36 quests (`docs/underbed_brief.md`) | `tools/levelling_zone.py underbed` refuses bad data; qa_portals, qa_atlas, qa_storied |
+| The Eastern Kingdoms were thin on dungeons under level 18 | The Quiet Kingdom (12-16): a ghosts' queue, the wake at Kingswake, the King's Second Funeral, the Paupers' Vault, 32 quests (`docs/quiet_kingdom_brief.md`) | the same, `tools/levelling_zone.py quiet_kingdom` |
 | Every new zone needed its own copy of the builders | One builder (`tools/levelling_zone.py`) and one table that every other table reads (`world/homebrew_zones.py`) | the builder's own checks |
 
 ## 24 Dec 2026 (the Caverns of Time)

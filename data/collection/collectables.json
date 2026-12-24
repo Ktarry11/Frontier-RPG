@@ -1554,6 +1554,7 @@
         "form_name": "Ooze",
         "sprite": "assets/creatures/ooze_acid_1.png",
         "worn_by": [
+          "Dribble of Yolk",
           "Marsh Ooze",
           "Seep Ooze",
           "Thelgen Ooze"
@@ -1578,6 +1579,7 @@
           "Bone Fields Vulture",
           "Bone-Picker Vulture",
           "Carrion Vulture",
+          "Fledgling With a Big Mouth",
           "Plaguewing Vulture",
           "Stead Crow",
           "Wash Vulture",
@@ -2467,6 +2469,7 @@
           "Flagship Hound",
           "Gearhound",
           "Intake Hound",
+          "Pit Hound, Retired Undefeated",
           "The Foreman's Dog"
         ]
       },
@@ -3244,7 +3247,8 @@
         "form_name": "Cliff Hippogryph",
         "sprite": "assets/creatures/az_cliff_hippogryph.png",
         "worn_by": [
-          "Cliff Hippogryph"
+          "Cliff Hippogryph",
+          "The Cuckoo, Who's Been Fed"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -3332,6 +3336,7 @@
           "Magus Valethion",
           "Reader at the Back of the Queue",
           "Rider-Captain Aelthir",
+          "Sorting Clerk, Night Shift",
           "The Bound Magister",
           "Withered Magister"
         ]
@@ -5701,6 +5706,7 @@
           "Murky Crocolisk",
           "Old Snag-Jaw",
           "Snapjaw Crocolisk",
+          "Water-Dish Newt",
           "Watering Hole Crocolisk"
         ]
       },
@@ -6187,7 +6193,9 @@
         "form_name": "Loose Bookswarm",
         "sprite": "assets/creatures/cs_bookswarm.png",
         "worn_by": [
+          "Homework, Unmarked",
           "Loose Bookswarm",
+          "Loose Leaf",
           "Unreturned Volumes"
         ]
       },
@@ -6340,7 +6348,8 @@
         "form_name": "Dean Aurelian Vey",
         "sprite": "assets/creatures/cs_boss_dean_vey.png",
         "worn_by": [
-          "Dean Aurelian Vey"
+          "Dean Aurelian Vey",
+          "The Supply Teacher"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -6359,7 +6368,8 @@
         "form_name": "The Downward Lens",
         "sprite": "assets/creatures/cs_boss_downward_lens.png",
         "worn_by": [
-          "The Downward Lens"
+          "The Downward Lens",
+          "The Ring Nobody Built"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -6397,7 +6407,8 @@
         "form_name": "Rear Admiral Corvina Sallow",
         "sprite": "assets/creatures/cs_boss_gilded_commander.png",
         "worn_by": [
-          "Rear Admiral Corvina Sallow"
+          "Rear Admiral Corvina Sallow",
+          "The Undefeated"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -6416,7 +6427,8 @@
         "form_name": "Depot-Marshal Hadria Vence",
         "sprite": "assets/creatures/cs_boss_hadria_vence.png",
         "worn_by": [
-          "Depot-Marshal Hadria Vence"
+          "Depot-Marshal Hadria Vence",
+          "Matron Volta, Who Raises Them"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -6474,6 +6486,7 @@
         "form_name": "The Meridian Engine",
         "sprite": "assets/creatures/cs_boss_meridian_engine.png",
         "worn_by": [
+          "The Draughtsman's First Mistake",
           "The Meridian Engine",
           "The Wheel"
         ]
@@ -7022,7 +7035,9 @@
         "form_name": "Crated Specimen",
         "sprite": "assets/creatures/cs_crated_specimen.png",
         "worn_by": [
-          "Crated Specimen"
+          "Chair With Opinions",
+          "Crated Specimen",
+          "Parcel That Bites"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -7166,7 +7181,8 @@
         "sprite": "assets/creatures/cs_drop_shade.png",
         "worn_by": [
           "Drop Shade",
-          "Founder's Shade"
+          "Founder's Shade",
+          "Something in the Dark With a Lamp"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -7700,7 +7716,8 @@
           "Bottler's Bot",
           "Crate-Hauler Construct",
           "Hauling Golem",
-          "Runaway Log-Hauler"
+          "Runaway Log-Hauler",
+          "Second-Class Porter"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -7730,17 +7747,18 @@
     },
     {
       "id": "form_cs_hollow_shade",
-      "name": "Charm of the Small Lie",
+      "name": "Charm of the Runny Blot",
       "kind": "form",
-      "price": 2700000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Small Lie.",
+      "price": 380000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Runny Blot.",
       "effect": {
         "form_id": "form_cs_hollow_shade",
-        "form_name": "Small Lie",
+        "form_name": "Runny Blot",
         "sprite": "assets/creatures/cs_hollow_shade.png",
         "worn_by": [
           "Lost Guest",
+          "Runny Blot",
           "Small Lie"
         ]
       },
@@ -7780,7 +7798,8 @@
         "form_name": "Athenaeum Ink Thrall",
         "sprite": "assets/creatures/cs_ink_thrall.png",
         "worn_by": [
-          "Athenaeum Ink Thrall"
+          "Athenaeum Ink Thrall",
+          "Something He Crossed Out"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -7789,24 +7808,23 @@
     },
     {
       "id": "form_cs_inkwyrm",
-      "name": "Charm of the Old Ink",
+      "name": "Charm of The Poison Pen",
       "kind": "form",
-      "price": 250000,
-      "rarity": "common",
-      "blurb": "Walk the map as Old Ink. Nobody sells this one.",
+      "price": 590000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a The Poison Pen.",
       "effect": {
         "form_id": "form_cs_inkwyrm",
-        "form_name": "Old Ink",
+        "form_name": "The Poison Pen",
         "sprite": "assets/creatures/cs_inkwyrm.png",
         "worn_by": [
-          "Old Ink"
+          "Old Ink",
+          "The Poison Pen"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_cs_inkwyrm",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_cs_ivy_lurker",
@@ -8002,6 +8020,7 @@
           "Crown Survey Construct",
           "Measuring Construct",
           "Minute Hand",
+          "Scale Figure",
           "Wrong Number of Legs"
         ]
       },
@@ -8196,7 +8215,8 @@
         "form_name": "Overgrown Topiary",
         "sprite": "assets/creatures/cs_overgrown_topiary.png",
         "worn_by": [
-          "Overgrown Topiary"
+          "Overgrown Topiary",
+          "Wreath in the Shape of You"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -8215,6 +8235,7 @@
         "form_name": "Waking Page Golem",
         "sprite": "assets/creatures/cs_page_golem.png",
         "worn_by": [
+          "A Strongly Worded Letter",
           "Fine Collector",
           "Waking Page Golem",
           "What Nobody Came Back For"
@@ -8776,6 +8797,7 @@
         "form_name": "Loose Page of the Guest List",
         "sprite": "assets/creatures/cs_ring_spectre.png",
         "worn_by": [
+          "Annotation",
           "Loose Page of the Guest List",
           "Oathbound Echo",
           "Reeve Ancel, Who Stayed"
@@ -8958,7 +8980,9 @@
         "worn_by": [
           "First Kraal Shade",
           "Large Lie",
-          "Ruin Shade"
+          "Ruin Shade",
+          "The Smudge",
+          "Whetted Shade"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -9395,7 +9419,8 @@
         "form_name": "Squall Wraith",
         "sprite": "assets/creatures/cs_squall_wraith.png",
         "worn_by": [
-          "Squall Wraith"
+          "Squall Wraith",
+          "Tantrum"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -9436,6 +9461,7 @@
         "form_name": "Starchart Spectre",
         "sprite": "assets/creatures/cs_starchart_spectre.png",
         "worn_by": [
+          "Paper Cut",
           "Starchart Spectre"
         ]
       },
@@ -9781,6 +9807,7 @@
         "worn_by": [
           "Burn Line Wraith",
           "Lady Imelda Delacorte, Who Planted It",
+          "Little Cloud, Up Past Its Bedtime",
           "Salt-Tear Wisp",
           "Vapour Wraith"
         ]
@@ -9940,6 +9967,7 @@
         "sprite": "assets/creatures/cs_water_wisp.png",
         "worn_by": [
           "Cistern Wisp",
+          "Overflow",
           "Runaway Puddle"
         ]
       },
@@ -10078,6 +10106,7 @@
         "form_name": "Wrack Roc",
         "sprite": "assets/creatures/cs_wrack_roc.png",
         "worn_by": [
+          "Magpie on Commission",
           "Wrack Roc"
         ]
       },
@@ -10653,17 +10682,18 @@
     },
     {
       "id": "form_cv_demon_clerk",
-      "name": "Charm of Employee of the Age",
+      "name": "Charm of the Red-Ink Man",
       "kind": "form",
-      "price": 3180000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Employee of the Age, which most people only ever see at the end of a dungeon.",
+      "price": 260000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Red-Ink Man.",
       "effect": {
         "form_id": "form_cv_demon_clerk",
-        "form_name": "Employee of the Age",
+        "form_name": "Red-Ink Man",
         "sprite": "assets/creatures/cv_demon_clerk.png",
         "worn_by": [
-          "Employee of the Age"
+          "Employee of the Age",
+          "Red-Ink Man"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11053,17 +11083,18 @@
     },
     {
       "id": "form_cv_owl_doctor",
-      "name": "Charm of Doctor Maerel, Quite Well, Thank You",
+      "name": "Charm of The Weaver, Who Never Finishes",
       "kind": "form",
-      "price": 5300000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Doctor Maerel, Quite Well, Thank You, which most people only ever see at the end of a dungeon.",
+      "price": 1690000,
+      "rarity": "rare",
+      "blurb": "Walk the map as The Weaver, Who Never Finishes, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_cv_owl_doctor",
-        "form_name": "Doctor Maerel, Quite Well, Thank You",
+        "form_name": "The Weaver, Who Never Finishes",
         "sprite": "assets/creatures/cv_owl_doctor.png",
         "worn_by": [
-          "Doctor Maerel, Quite Well, Thank You"
+          "Doctor Maerel, Quite Well, Thank You",
+          "The Weaver, Who Never Finishes"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11177,6 +11208,7 @@
         "form_name": "Rust Walker",
         "sprite": "assets/creatures/cv_rust_walker.png",
         "worn_by": [
+          "Loose Bolt",
           "Rust Walker"
         ]
       },
@@ -14222,7 +14254,8 @@
         "worn_by": [
           "First Mate Corrigan",
           "Recovered Patient",
-          "The General at Supper"
+          "The General at Supper",
+          "The Postmaster General"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -14734,6 +14767,7 @@
         "sprite": "assets/creatures/dw_book_flock.png",
         "worn_by": [
           "Book Flock",
+          "Flock of Final Reminders",
           "Library Book, Overdue",
           "Swarming Pages"
         ]
@@ -15009,6 +15043,7 @@
         "form_name": "Many-Eyed Crow",
         "sprite": "assets/creatures/dw_many_eyed_crow.png",
         "worn_by": [
+          "Auntie Magpie",
           "Court Crow",
           "Lava Field Raven",
           "Many-Eyed Crow"
@@ -15295,6 +15330,7 @@
         "sprite": "assets/creatures/dw_spectral_stablehand.png",
         "worn_by": [
           "Night Groom",
+          "Sexton With a Tape Measure",
           "Spectral Stablehand"
         ]
       },
@@ -15575,6 +15611,7 @@
           "Deep Seep",
           "Dust Devil",
           "Lake Naiad",
+          "Moult-Wisp",
           "Mycelial Binder",
           "The Thirst",
           "The Unfinished",
@@ -15730,6 +15767,7 @@
           "Kiln-Walker",
           "Scorch Flamewalker",
           "Scoria Fire Elemental",
+          "Spark Off the Edge",
           "The Ash-Flow",
           "The Sunset's Own",
           "Volchan"
@@ -16950,19 +16988,20 @@
     },
     {
       "id": "form_fe_longtooth_wolf",
-      "name": "Charm of the Longtooth Runner",
+      "name": "Charm of the Postman's Dog",
       "kind": "form",
-      "price": 1970000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Longtooth Runner.",
+      "price": 520000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Postman's Dog.",
       "effect": {
         "form_id": "form_fe_longtooth_wolf",
-        "form_name": "Longtooth Runner",
+        "form_name": "Postman's Dog",
         "sprite": "assets/creatures/fe_longtooth_wolf.png",
         "worn_by": [
           "Longtooth Runner",
           "Moraine Wolf",
-          "Muskeg Wolf"
+          "Muskeg Wolf",
+          "Postman's Dog"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -18727,6 +18766,7 @@
         "worn_by": [
           "Bickersnatch Repossessor",
           "Gearjaw",
+          "Junk Mailer",
           "Old Two-Lamps",
           "Venture Co. Overseer",
           "Works Guard"
@@ -18833,6 +18873,7 @@
           "Root of the Rock",
           "Rough Cut",
           "Saltspite Elemental",
+          "Somebody Else's Egg",
           "The Caldera",
           "The Siphon",
           "Tidal Elemental"
@@ -19318,6 +19359,7 @@
         "worn_by": [
           "Coastal Harpy",
           "Hollow Talon",
+          "Nest-Robber",
           "Sheerwing Harpy",
           "Stormcrag Harpy",
           "Windcaller Skreeva",
@@ -19405,6 +19447,7 @@
         "form_name": "The Appendix",
         "sprite": "assets/creatures/hb_appendix.png",
         "worn_by": [
+          "First Edition",
           "The Appendix"
         ]
       },
@@ -20713,6 +20756,7 @@
           "Cracklight Imp",
           "Darkwhisper Imp",
           "Pusillin's Cousin",
+          "Small-Print Imp",
           "Vile Familiar"
         ]
       },
@@ -21792,6 +21836,7 @@
         "sprite": "assets/creatures/mar_boss_landslide.png",
         "worn_by": [
           "Landslide",
+          "Old Wax, Who Blocks the Way",
           "What the City Sat On"
         ]
       },
@@ -22345,6 +22390,7 @@
         "form_name": "Rot Beetle",
         "sprite": "assets/creatures/mar_rot_beetle.png",
         "worn_by": [
+          "Red Mite, Full",
           "Rot Beetle"
         ]
       },
@@ -22674,6 +22720,7 @@
         "form_name": "The Lake, Overhead",
         "sprite": "assets/creatures/md_boss_lake.png",
         "worn_by": [
+          "Nine, Up to the Brim",
           "The Lake, Overhead"
         ]
       },
@@ -22712,7 +22759,8 @@
         "form_name": "The Mirror-Wright",
         "sprite": "assets/creatures/md_boss_mirror.png",
         "worn_by": [
-          "The Mirror-Wright"
+          "The Mirror-Wright",
+          "Your Own Good Self"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -22760,16 +22808,17 @@
     },
     {
       "id": "form_md_boss_nurse",
-      "name": "Charm of The Night Nurse",
+      "name": "Charm of the Night Nurse, Third Shift",
       "kind": "form",
-      "price": 6020000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Night Nurse, which most people only ever see at the end of a dungeon.",
+      "price": 3070000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Night Nurse, Third Shift.",
       "effect": {
         "form_id": "form_md_boss_nurse",
-        "form_name": "The Night Nurse",
+        "form_name": "Night Nurse, Third Shift",
         "sprite": "assets/creatures/md_boss_nurse.png",
         "worn_by": [
+          "Night Nurse, Third Shift",
           "The Night Nurse"
         ]
       },
@@ -23258,7 +23307,8 @@
         "form_name": "The Grindstone",
         "sprite": "assets/creatures/ms_boss_grindstone.png",
         "worn_by": [
-          "The Grindstone"
+          "The Grindstone",
+          "The Stone That Does the Edge"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -24303,7 +24353,8 @@
         "form_name": "Bone-Sow Brood",
         "sprite": "assets/creatures/ob_bone_sow_brood.png",
         "worn_by": [
-          "Bone-Sow Brood"
+          "Bone-Sow Brood",
+          "Ear-Mite"
         ]
       },
       "icon_id": "col_charm_undead",
@@ -24846,6 +24897,7 @@
           "Blackpelt Panther",
           "Canopy Jaguar",
           "Canopy Panther",
+          "Cat That Got In",
           "Durotar Prowler",
           "Frostward Prowler",
           "Mangrove Stiltstalker"
@@ -25622,6 +25674,7 @@
         "worn_by": [
           "First-Camp Shade",
           "Hearthsinger Forresten",
+          "Orc Who Tried to Lift It",
           "The Bound Herald",
           "Unarrived Builder"
         ]
@@ -25862,46 +25915,44 @@
     },
     {
       "id": "form_ps_boss_cave_lion",
-      "name": "Charm of Kaibab, the Last Lion",
+      "name": "Charm of Marmalade, Who's Been Watching",
       "kind": "form",
-      "price": 4250000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Kaibab, the Last Lion. Nobody sells this one.",
+      "price": 1670000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Marmalade, Who's Been Watching, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_ps_boss_cave_lion",
-        "form_name": "Kaibab, the Last Lion",
+        "form_name": "Marmalade, Who's Been Watching",
         "sprite": "assets/creatures/ps_boss_cave_lion.png",
         "worn_by": [
           "Kaibab, the Last Lion",
+          "Marmalade, Who's Been Watching",
           "The Lion of the Painted Cave"
         ]
       },
-      "icon_id": "col_charm_beast",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_ps_boss_cave_lion",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_ps_boss_lamplighter",
-      "name": "Charm of The Lamplighter",
+      "name": "Charm of The Undertaker, Measuring You",
       "kind": "form",
-      "price": 7260000,
+      "price": 7410000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Lamplighter. Nobody sells this one.",
+      "blurb": "Walk the map as The Undertaker, Measuring You, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_ps_boss_lamplighter",
-        "form_name": "The Lamplighter",
+        "form_name": "The Undertaker, Measuring You",
         "sprite": "assets/creatures/ps_boss_lamplighter.png",
         "worn_by": [
-          "The Lamplighter"
+          "The Lamplighter",
+          "The Undertaker, Measuring You"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_ps_boss_lamplighter",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_ps_boss_magister",
@@ -26319,21 +26370,22 @@
     },
     {
       "id": "form_qg_boss_hesk_thornmaw",
-      "name": "Charm of Hesk Thornmaw, Risen",
+      "name": "Charm of What the Boar God Heard",
       "kind": "form",
       "price": 5610000,
       "rarity": "epic",
-      "blurb": "Walk the map as Hesk Thornmaw, Risen, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as What the Boar God Heard, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_qg_boss_hesk_thornmaw",
-        "form_name": "Hesk Thornmaw, Risen",
+        "form_name": "What the Boar God Heard",
         "sprite": "assets/creatures/qg_boss_hesk_thornmaw.png",
         "worn_by": [
           "Chieftain Hesk Thornmaw",
-          "Hesk Thornmaw, Risen"
+          "Hesk Thornmaw, Risen",
+          "What the Boar God Heard"
         ]
       },
-      "icon_id": "col_charm_undead",
+      "icon_id": "col_charm_beast",
       "art": "col_form_qg_boss_hesk_thornmaw",
       "needs_art": false
     },
@@ -26844,6 +26896,7 @@
         "worn_by": [
           "Bristleback Briarweaver",
           "Quilboar Highrunner",
+          "Quilboar at Prayer",
           "Razorfen Totemic",
           "Razormane Veteran"
         ]
@@ -27075,6 +27128,7 @@
           "Hulk Rat",
           "Marsh Skimmer",
           "Old Mudfather",
+          "Pen-Chewer",
           "Storm Petrel Swarm",
           "The Pick-Mother",
           "Trench Rat"
@@ -27134,7 +27188,8 @@
         "form_name": "Old Linkjaw",
         "sprite": "assets/creatures/rd_boss_linkjaw.png",
         "worn_by": [
-          "Old Linkjaw"
+          "Old Linkjaw",
+          "The Chain Letter"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -27267,7 +27322,8 @@
         "form_name": "Hollow Echo",
         "sprite": "assets/creatures/rd_hollow_echo.png",
         "worn_by": [
-          "Hollow Echo"
+          "Hollow Echo",
+          "The Other You"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -27821,6 +27877,7 @@
         "form_name": "The Gilded Golem",
         "sprite": "assets/creatures/rl_gilded_golem.png",
         "worn_by": [
+          "Something for You to Sign For",
           "The Gilded Golem"
         ]
       },
@@ -29517,7 +29574,8 @@
         "sprite": "assets/creatures/sc_fallen_anchor_stone.png",
         "worn_by": [
           "Fallen Anchor-Stone",
-          "Falling Stock"
+          "Falling Stock",
+          "Rubbed-Out Wall"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -29842,7 +29900,8 @@
         "form_name": "Haulbreaker Sefton Marrow",
         "sprite": "assets/creatures/sc_rare_sefton_marrow.png",
         "worn_by": [
-          "Haulbreaker Sefton Marrow"
+          "Haulbreaker Sefton Marrow",
+          "The Bookmaker, Taking All Bets"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -29918,7 +29977,8 @@
         "form_name": "Abandoned Saw Construct",
         "sprite": "assets/creatures/sc_saw_construct.png",
         "worn_by": [
-          "Abandoned Saw Construct"
+          "Abandoned Saw Construct",
+          "The Franking Machine"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -30476,6 +30536,7 @@
         "sprite": "assets/creatures/scholo_boss_alchemist.png",
         "worn_by": [
           "Funeral Tout",
+          "Man With a Hot Tip",
           "Vectus"
         ]
       },
@@ -30545,20 +30606,21 @@
     },
     {
       "id": "form_scholo_boss_ghost_lady",
-      "name": "Charm of The Weeping Committee",
+      "name": "Charm of the Mourner You've Never Met",
       "kind": "form",
-      "price": 1860000,
+      "price": 3370000,
       "rarity": "rare",
-      "blurb": "Walk the map as The Weeping Committee, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as a Mourner You've Never Met.",
       "effect": {
         "form_id": "form_scholo_boss_ghost_lady",
-        "form_name": "The Weeping Committee",
+        "form_name": "Mourner You've Never Met",
         "sprite": "assets/creatures/scholo_boss_ghost_lady.png",
         "worn_by": [
           "Jandice Barov",
           "Lady Ermina Vael",
           "Lady Much Better",
           "Miss Ondine Fell, the Late Desk",
+          "Mourner You've Never Met",
           "The Lady Who Wore the Same Red",
           "The Weeping Committee"
         ]
@@ -30638,6 +30700,7 @@
         "sprite": "assets/creatures/scholo_boss_noble_lady.png",
         "worn_by": [
           "Aunt Drusilla, Who Was Left Nothing",
+          "Aunt Lavinia, Who Only Writes for Money",
           "Lady Illucia Barov",
           "The Best Dancer"
         ]
@@ -30681,7 +30744,9 @@
         "worn_by": [
           "Lorebound Shade",
           "Spectral Tutor",
-          "The Welcoming Party"
+          "Substitute's Substitute",
+          "The Welcoming Party",
+          "Wrong Address"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -30989,6 +31054,7 @@
         "form_name": "The Wind in the Crack",
         "sprite": "assets/creatures/sdb_boss_wind.png",
         "worn_by": [
+          "The Runt of the Storm",
           "The Wind in the Crack"
         ]
       },
@@ -31122,7 +31188,8 @@
         "form_name": "Kennel Hound",
         "sprite": "assets/creatures/sdb_kennel_hound.png",
         "worn_by": [
-          "Kennel Hound"
+          "Kennel Hound",
+          "Rex, Who's Had Nine Postmen"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -31179,6 +31246,7 @@
         "form_name": "Wind Shrike",
         "sprite": "assets/creatures/sdb_wind_shrike.png",
         "worn_by": [
+          "Bell-Gull",
           "Wind Shrike"
         ]
       },
@@ -31733,6 +31801,7 @@
         "form_name": "The Unbowed Sentinel",
         "sprite": "assets/creatures/sea_rare_the_unbowed_sentinel.png",
         "worn_by": [
+          "The Axe That Was Here First",
           "The Unbowed Sentinel"
         ]
       },
@@ -31875,6 +31944,7 @@
         "sprite": "assets/creatures/sea_wreck_lurker.png",
         "worn_by": [
           "Hold Lurker",
+          "The Last Man Sent to Look",
           "Wreck Lurker"
         ]
       },
@@ -33787,6 +33857,7 @@
           "Glasswing Moth",
           "Greyfall Moth",
           "Pillow Moth",
+          "Stamp-Moth",
           "Star Moth"
         ]
       },
@@ -33896,7 +33967,8 @@
           "Old Thunderhead",
           "Rod Forest Thunderbird",
           "Roost Thunderbird",
-          "Stormbank Thunderbird"
+          "Stormbank Thunderbird",
+          "The One That Jumped"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -34206,7 +34278,8 @@
           "Ossuary Shade",
           "Seepwater Shade",
           "Spectral Citizen",
-          "The Thorn-Mother's Echo"
+          "The Thorn-Mother's Echo",
+          "Voice From the Cheap Seats"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -34276,6 +34349,7 @@
           "Deep Spider",
           "Glass Weaver",
           "Goliath Birdeater",
+          "Gum-Stuck Spider",
           "Hive Weaver",
           "Leafweaver Spider",
           "Longleg the Stalker",
@@ -35319,6 +35393,7 @@
         "sprite": "assets/creatures/st_beetle_mother.png",
         "worn_by": [
           "Gnawheart",
+          "Grandmother Mite",
           "Heartrot Drone",
           "The Thousand-Leg"
         ]
@@ -35489,24 +35564,25 @@
     },
     {
       "id": "form_st_canopy_owl",
-      "name": "Charm of the Mistwood Owl",
+      "name": "Charm of the Nest-Weaver",
       "kind": "form",
-      "price": 260000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Mistwood Owl.",
+      "price": 90000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Nest-Weaver.",
       "effect": {
         "form_id": "form_st_canopy_owl",
-        "form_name": "Mistwood Owl",
+        "form_name": "Nest-Weaver",
         "sprite": "assets/creatures/st_canopy_owl.png",
         "worn_by": [
           "Crown Owl",
           "Mistfeather Owl",
           "Mistwood Owl",
+          "Nest-Weaver",
           "Old Moonfeather",
           "Owl Wing Great Owl"
         ]
       },
-      "icon_id": "col_charm_bird",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_st_canopy_owl",
       "needs_art": false
     },
@@ -35747,7 +35823,8 @@
         "sprite": "assets/creatures/st_sap_ooze.png",
         "worn_by": [
           "Living Sap",
-          "Sap Ooze"
+          "Sap Ooze",
+          "What Was Going to Be a Bird"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -35960,21 +36037,22 @@
     },
     {
       "id": "form_st_windshear_witch",
-      "name": "Charm of the Windshear Wind Witch",
+      "name": "Charm of the Bird in the Mirror",
       "kind": "form",
-      "price": 460000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Windshear Wind Witch.",
+      "price": 180000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Bird in the Mirror.",
       "effect": {
         "form_id": "form_st_windshear_witch",
-        "form_name": "Windshear Wind Witch",
+        "form_name": "Bird in the Mirror",
         "sprite": "assets/creatures/st_windshear_witch.png",
         "worn_by": [
+          "Bird in the Mirror",
           "Hollow Windcaller",
           "Windshear Wind Witch"
         ]
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_bird",
       "art": "col_form_st_windshear_witch",
       "needs_art": false
     },
@@ -36171,7 +36249,8 @@
         "form_name": "Maleki the Pallid",
         "sprite": "assets/creatures/strat_boss_lich.png",
         "worn_by": [
-          "Maleki the Pallid"
+          "Maleki the Pallid",
+          "The Inspector of Schools"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -36497,7 +36576,8 @@
         "form_name": "Shadow of Tethys",
         "sprite": "assets/creatures/sun_shadow_of_tethys.png",
         "worn_by": [
-          "Shadow of Tethys"
+          "Shadow of Tethys",
+          "The Last Drop"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -36574,6 +36654,7 @@
         "form_name": "Spawn of the Shadow",
         "sprite": "assets/creatures/sun_spawn_of_shadow.png",
         "worn_by": [
+          "Bottled Ink",
           "Spawn of the Shadow"
         ]
       },
@@ -37443,7 +37524,8 @@
         "form_name": "Grain Weevil",
         "sprite": "assets/creatures/tf_grain_weevil.png",
         "worn_by": [
-          "Grain Weevil"
+          "Grain Weevil",
+          "Husk Weevil"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -38866,7 +38948,6 @@
         "form_name": "The Steel Seal",
         "sprite": "assets/creatures/uf_steel_seal.png",
         "worn_by": [
-          "Loose Bolt",
           "The Steel Seal"
         ]
       },
@@ -39819,6 +39900,7 @@
         "form_name": "The Tolling Bell",
         "sprite": "assets/creatures/um_tolling_bell.png",
         "worn_by": [
+          "The Clapper",
           "The Tolling Bell"
         ]
       },
@@ -40350,6 +40432,7 @@
           "Pink Cliff Condor",
           "Salt Vulture",
           "Scorched Vulture",
+          "Sparrow the Size of a Pony",
           "Stonepeck Vulture",
           "Sunbaked Vulture",
           "Yard Vulture"
@@ -40361,18 +40444,19 @@
     },
     {
       "id": "form_vulture_3",
-      "name": "Charm of the Rim Carrion Bird",
+      "name": "Charm of the Egg-Tipper",
       "kind": "form",
-      "price": 300000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Rim Carrion Bird.",
+      "price": 100000,
+      "rarity": "common",
+      "blurb": "Walk the map as an Egg-Tipper.",
       "effect": {
         "form_id": "form_vulture_3",
-        "form_name": "Rim Carrion Bird",
+        "form_name": "Egg-Tipper",
         "sprite": "assets/creatures/vulture_3.png",
         "worn_by": [
           "Altiplano Condor",
           "Badlands Vulture",
+          "Egg-Tipper",
           "Ledge Crag-Crow",
           "Long Grey Vulture",
           "Rim Carrion Bird",
@@ -40380,7 +40464,7 @@
           "Zaricotl"
         ]
       },
-      "icon_id": "col_charm_bird",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_vulture_3",
       "needs_art": false
     },
@@ -41175,6 +41259,7 @@
           "Ember Wisp",
           "Gloomwisp",
           "Hyjal Border Wisp",
+          "Leftover Note",
           "Mirror Wisp",
           "Nightmare Wisp",
           "Restless Wisp",
@@ -41535,7 +41620,8 @@
           "Lost Sky-Sailor",
           "Mycelial Husk",
           "Restless Lodge Ranger",
-          "Wall Wraith"
+          "Wall Wraith",
+          "Whisper With Tusks"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -41884,16 +41970,17 @@
     },
     {
       "id": "form_wt_gust_elemental",
-      "name": "Charm of the Trapped Gust",
+      "name": "Charm of the Draught Under the Door",
       "kind": "form",
-      "price": 1870000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Trapped Gust.",
+      "price": 190000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Draught Under the Door.",
       "effect": {
         "form_id": "form_wt_gust_elemental",
-        "form_name": "Trapped Gust",
+        "form_name": "Draught Under the Door",
         "sprite": "assets/creatures/wt_gust_elemental.png",
         "worn_by": [
+          "Draught Under the Door",
           "Galebound Gust",
           "The Lightning-Eater",
           "Trapped Gust"
@@ -41936,6 +42023,7 @@
         "form_name": "Leafwing Moth",
         "sprite": "assets/creatures/wt_leafwing_moth.png",
         "worn_by": [
+          "Bell-Moth",
           "Gale Moth",
           "Glimmerwing Moth",
           "Lamp-Drunk Moth",
@@ -42269,6 +42357,7 @@
         "worn_by": [
           "Old Thunderbeak",
           "Slip Storm-Hawk",
+          "The Budgie Who Stayed",
           "Thunderhawk"
         ]
       },
@@ -42569,6 +42658,7 @@
           "Faol's Restless",
           "Orchard Shambler",
           "Ossric the Unburied",
+          "Search Party",
           "Skeletal Sentry",
           "Spore-Walker",
           "The Bloated One",

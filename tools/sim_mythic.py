@@ -61,7 +61,7 @@ def as_mythic():
 
 def main():
     ap = argparse.ArgumentParser()
-    for k in ("--wings", "--old", "--trash", "--report"):
+    for k in ("--wings", "--old", "--trash", "--report", "--new"):          # --new: only the ones with no row yet
         ap.add_argument(k, action="store_true")
     ap.add_argument("--part", default="0/1")
     ap.add_argument("--only")
@@ -102,6 +102,9 @@ def main():
         rows = [(MY.WINGS[r["run"]]["zone"], b, b == r["mythic"][-1]) for r in runs for b in r["mythic"]]
     else:
         rows = [(r["run"], b, False) for r in runs for b in r["bosses"]]
+    if a.new:
+        done = load(WINGS if a.wings else OLD)["bosses"]
+        rows = [r for r in rows if r[1] not in done]
     for zone, b, last in rows[i::n]:
         if a.only and a.only.lower() not in b.lower():
             continue

@@ -2448,6 +2448,12 @@
        "continent": "eastern_kingdoms"
       },
       {
+       "to": "The Undelivered",
+       "x": 70,
+       "y": 86,
+       "continent": "eastern_kingdoms"
+      },
+      {
        "to": "Arathi West",
        "x": 136,
        "y": 148,
@@ -2482,6 +2488,12 @@
        "to": "Eastern Hillsbrad",
        "x": 4,
        "y": 118,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Undelivered",
+       "x": 100,
+       "y": 48,
        "continent": "eastern_kingdoms"
       },
       {
@@ -3581,6 +3593,43 @@
       }
      ],
      "next": []
+    },
+    "The Undelivered": {
+     "w": 224,
+     "h": 168,
+     "levels": [
+      24,
+      29
+     ],
+     "thumb": "the_undelivered.png",
+     "ways": [
+      {
+       "to": "The Inkwell",
+       "x": 30,
+       "y": 128,
+       "kind": "cave"
+      },
+      {
+       "to": "The Dead Letter Office",
+       "x": 190,
+       "y": 28,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Eastern Hillsbrad",
+       "x": 4,
+       "y": 84,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Arathi West",
+       "x": 220,
+       "y": 92,
+       "continent": "eastern_kingdoms"
+      }
+     ]
     }
    }
   },
@@ -3740,6 +3789,12 @@
      ],
      "next": [
       {
+       "to": "The Open Cage",
+       "x": 30,
+       "y": 78,
+       "continent": "caelora"
+      },
+      {
        "to": "The Shattered Reaches",
        "x": 108,
        "y": 2,
@@ -3842,6 +3897,12 @@
        "to": "The Gilded Canopy",
        "x": 100,
        "y": 2,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Open Cage",
+       "x": 126,
+       "y": 12,
        "continent": "caelora"
       },
       {
@@ -4609,6 +4670,43 @@
        "to": "The Celestial Expanse",
        "x": 225,
        "y": 96,
+       "continent": "caelora"
+      }
+     ]
+    },
+    "The Open Cage": {
+     "w": 208,
+     "h": 200,
+     "levels": [
+      14,
+      18
+     ],
+     "thumb": "the_open_cage.png",
+     "ways": [
+      {
+       "to": "The Clutch",
+       "x": 104,
+       "y": 68,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Inside the Bell",
+       "x": 152,
+       "y": 68,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Lenswold",
+       "x": 104,
+       "y": 10,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Gilded Canopy",
+       "x": 199,
+       "y": 141,
        "continent": "caelora"
       }
      ]
@@ -5985,6 +6083,18 @@
    "y": 198,
    "continent": "caelora"
   },
+  "The Clutch": {
+   "zone": "The Open Cage",
+   "x": 104,
+   "y": 68,
+   "continent": "caelora"
+  },
+  "Inside the Bell": {
+   "zone": "The Open Cage",
+   "x": 152,
+   "y": 68,
+   "continent": "caelora"
+  },
   "The Paupers' Vault": {
    "zone": "The Quiet Kingdom",
    "x": 28,
@@ -6194,6 +6304,18 @@
    "x": 196,
    "y": 176,
    "continent": "caelora"
+  },
+  "The Inkwell": {
+   "zone": "The Undelivered",
+   "x": 30,
+   "y": 128,
+   "continent": "eastern_kingdoms"
+  },
+  "The Dead Letter Office": {
+   "zone": "The Undelivered",
+   "x": 190,
+   "y": 28,
+   "continent": "eastern_kingdoms"
   },
   "The Pumphouse": {
    "zone": "The Underbed",
@@ -6519,6 +6641,12 @@
    "y": 80,
    "continent": "kalimdor"
   },
+  "Razorfen Kraul: The Listening Ear": {
+   "zone": "Southern Barrens",
+   "x": 55,
+   "y": 175,
+   "continent": "kalimdor"
+  },
   "Pearlwatch": {
    "zone": "Southern Stranglethorn",
    "x": 36,
@@ -6753,6 +6881,12 @@
    "y": 58,
    "continent": "kalimdor"
   },
+  "Thunder Axe Fortress: The Axe": {
+   "zone": "Desolace North",
+   "x": 100,
+   "y": 22,
+   "continent": "kalimdor"
+  },
   "The Eldest's Crown": {
    "zone": "Stonetalon West",
    "x": 96,
@@ -6817,6 +6951,18 @@
    "zone": "Aurelion",
    "x": 115,
    "y": 62,
+   "continent": "caelora"
+  },
+  "The Eighth Ring: The Ninth Ring": {
+   "zone": "Aurelion",
+   "x": 35,
+   "y": 38,
+   "continent": "caelora"
+  },
+  "The Thunderwell: The Storm Nursery": {
+   "zone": "The Stormbelt",
+   "x": 100,
+   "y": 82,
    "continent": "caelora"
   },
   "The Wellspring": {
@@ -6915,6 +7061,12 @@
    "y": 8,
    "continent": "eastern_kingdoms"
   },
+  "Durnholde Keep: The Betting Floor": {
+   "zone": "Eastern Hillsbrad",
+   "x": 109,
+   "y": 74,
+   "continent": "eastern_kingdoms"
+  },
   "Gallery Zero": {
    "zone": "The Crystalline Underdark",
    "x": 72,
@@ -6928,6 +7080,12 @@
    "continent": "eastern_kingdoms"
   },
   "Scholomance: Lower Halls": {
+   "zone": "Western Plaguelands South",
+   "x": 156,
+   "y": 128,
+   "continent": "eastern_kingdoms"
+  },
+  "Scholomance: The Staff Room": {
    "zone": "Western Plaguelands South",
    "x": 156,
    "y": 128,
@@ -6950,6 +7108,18 @@
    "x": 10,
    "y": 112,
    "continent": "eastern_kingdoms"
+  },
+  "The King's Second Funeral: The Third Funeral": {
+   "zone": "The Quiet Kingdom",
+   "x": 104,
+   "y": 14,
+   "continent": "eastern_kingdoms"
+  },
+  "The Pumphouse: Tank Nine": {
+   "zone": "The Underbed",
+   "x": 30,
+   "y": 16,
+   "continent": "kalimdor"
   }
  }
 }

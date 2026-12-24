@@ -8,7 +8,7 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 
 | | Heroic | Mythic 1 |
 |---|---|---|
-| Where | every dungeon | eight: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry |
+| Where | every dungeon | sixteen: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse |
 | Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
 | How often | once a market day | once a market day, counted apart from the heroic |
 | Bosses drop | item level 66 to 69, blue | item level 73, all epic, and the card says **Mythic** in bold green |
@@ -32,13 +32,21 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Scarlet Cathedral | the little door behind the altar | The Confessional, a keyhole | The Father Who Heard It All; Everything You Ever Said in There |
 | Uldaman | a Titan door with no handle | The Empty Cell, a ring of guards round nobody | The Warden of an Empty Room; The Escapee, Back for Its Blanket |
 | The Gravity Foundry | a hatch in the ceiling | The Upside Floor, everything that's ever been dropped | The Hauler That Let Go; Inspector Vauss, Still Falling |
+| Razorfen Kraul | the thorns pull back | The Listening Ear | Old Wax, Who Blocks the Way; What the Boar God Heard |
+| Durnholde Keep | a way under the fighting pit | The Betting Floor, terraces round a ring that's still in use | The Bookmaker, Taking All Bets; The Undefeated |
+| The Thunderwell | up, to where the weather's kept while it's small | The Storm Nursery | Matron Volta, Who Raises Them; The Runt of the Storm |
+| Thunder Axe Fortress | the ground under the name | The Axe, haft and head | The Stone That Does the Edge; The Axe That Was Here First |
+| Scholomance | the door that says no pupils | The Staff Room, an apple | The Supply Teacher; The Inspector of Schools |
+| The Eighth Ring | the drawing of the next one | The Ninth Ring, not built yet | The Draughtsman's First Mistake; The Ring Nobody Built |
+| The King's Second Funeral | an open grave with no name on | The Third Funeral, an hourglass, and it's yours | The Undertaker, Measuring You; Your Own Good Self |
+| The Pumphouse | the hatch on the tank that nobody opens | Tank Nine | The Last Man Sent to Look; Nine, Up to the Brim |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The
 dungeon door, the Atlas and the top of the map all say which ones are on.
 
 ## New abilities
-`combat/encounters/mythic_twists.py`: one a boss, 67 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
+`combat/encounters/mythic_twists.py`: one a boss, 127 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
 
 ## The shelf
 The Frontier Quartermasters have a third line, Mythic, that takes Frontier Crowns: every drop of every mythic boss, as it drops. A chest's 50 Crowns, a ring's 30, a trinket's 60, a two-hander's 100. A full
@@ -49,6 +57,8 @@ run pays 40 to 70. What's bought is bound, and Crowns can't be sold.
 seven in ten for an ordinary boss, a bit over half for a wing's last.
 
 ## Adding a dungeon
+The first boss stands in the only way through (`tools/qa_mythic.py` checks that you can't walk round it). A boss whose ordinary blows aren't physical goes through every tank's armour, so give the last one of a wing
+physical blows and keep the magic for its mechanics.
 1. A wing in `tools/handbuilt_mythic_wings.py` (the door in `OUTSIDE` needs three tiles of wall above it), and its people in `tools/mythic_wings_data.py`.
 2. A row in `world/mythic.WINGS` and the map's name in `world/zone_classification.DUNGEONS`.
 3. Scripts for the two bosses, and a twist for every old one.

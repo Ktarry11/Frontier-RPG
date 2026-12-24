@@ -2149,6 +2149,10 @@ class OverworldScreen(BaseScreen):
                 self._slide_from = _step_from
                 self._slide_elapsed = 0.0
                 self._slide_dur = self.movement_cooldown
+                from world.quest_manager import get_quest_manager as _qm
+                _said = _qm().__dict__.pop("step_lines", None)
+                if _said:                          # something a quest had you do at a spot (ObjectiveType.STEPS)
+                    self._notify(_said[-1], (240, 214, 150), duration=6.0)
                 found = getattr(self.zone_manager, "last_secret_found", None)
                 if found:
                     self.zone_manager.last_secret_found = None

@@ -10,7 +10,7 @@ queue. He joined it to find out what it was for, and he didn't like to push in.
 from tools import handbuilt_home_quiet_kingdom as QK
 from tools.build_durotar_quests import fetch, kill
 from tools.levelling_zone import Q
-from tools.shattered_reaches_quests import boss, carry, deliver, explore as _explore
+from tools.shattered_reaches_quests import gather, boss, carry, deliver, explore as _explore
 
 KEY, PREFIX = "quiet_kingdom", "qk"
 LAND, FUNERAL, VAULT = "The Quiet Kingdom", "The King's Second Funeral", "The Paupers' Vault"
@@ -148,21 +148,15 @@ TOWN = dict(
 
 INN, SHOP, SMITH, TOAST, WARDEN, KING, PLACE, PUSHER, USHER, AMITY, GROOM, CROW, NELL, VERGER, JEM, MAUDE, PIPER = (
     "qk_innkeeper", "qk_shop", "qk_smith", "qk_toast", "qk_warden", "qk_king", "qk_place", "qk_pusher", "qk_front", "qk_mourner", "qk_groom", "qk_crowman", "qk_digger", "qk_verger", "qk_cook", "qk_widow", "qk_piper")
-HUB_GIVERS = {INN, SHOP, SMITH, TOAST, JEM, MAUDE, PIPER, "brill_gravedigger", "sepulcher_gravestone_reader"}
+HUB_GIVERS = {WARDEN, USHER, INN, SHOP, SMITH, TOAST, JEM, MAUDE, PIPER, "brill_gravedigger", "sepulcher_gravestone_reader"}
 FACTIONS = {}
 DEFAULT_FACTION = "the_forsaken"
 STARTER_DROPS = {"Funeral Tout": [("qkq_invoice", "Unpaid Invoice", "It's for one funeral, second hand. It's made out to 'His Majesty', and it's got three hundred years of late fees on it.", 0.25)]}
 STARTER_IDS = {"qkq_invoice": "qk_second_hand"}
 FETCH_DROPS = {
-    "Queue Jumper": [("qkq_ticket", "Somebody Else's Ticket", "A bit of card with a number on it. It's been snatched, and there's a thumb still holding on to the corner.")],
-    "Loose Page of the Guest List": [("qkq_page", "Page of the Guest List", "It's all names, in a lovely hand, and there's a little tick by every one of them who came.")],
     "Restless Pauper": [("qkq_peg", "Wooden Grave Peg", "It's a peg with a notch in it. Nell cut a different notch for everybody.")],
-    "Salt-Tear Wisp": [("qkq_tear", "Tear, Slightly Used", "It's round, and cold, and it was cried by a professional.")],
-    "Hearse Horse": [("qkq_plume", "Black Plume", "It's a black ostrich feather off the top of a horse. It nods when you walk.")],
-    "Court Crow": [("qkq_button", "Button Awarded by a Crow", "It's brass. It was given as evidence, and then it was stolen, and then it was given as evidence again.")],
     "Mourning-Moth": [("qkq_black_silk", "Moth-Black Silk", "It's the blackest thing that you've ever seen. It looks like a hole in your hand.")],
     "Pallbearer, Fourth Class": [("qkq_handle", "Coffin Handle", "It's been dropped so many times that it's gone flat on one side.")],
-    "Tenant in Arrears": [("qkq_rent", "Rent Money", "It's two buttons, a tooth and a farthing, wrapped up in a bit of blanket.")],
 }
 CALLED = {}
 
@@ -175,6 +169,66 @@ def ex(x, y, label, radius=5, zone=U):
     return _explore(x, y, label, zone=zone, radius=radius)
 
 
+#EXTRA-START
+FIGHTS = {
+    "qk_a_shove": dict(zone=LAND, at=[52, 125], radius=5, level=13, waves=[["Queue Jumper", "Queue Jumper"], ["Queue Jumper", "Queue Jumper"]], where="the Long Wait, west of Kingswake",
+                       intro="There's a knot of people in the road, and they're all elbows. \"I'm only asking a question!\" shouts one, and he comes straight at you.", between=["His brother was holding his place for him, and now he's not."],
+                       won="Everybody shuffles up. A lady with a fan gives you a nod, and that's as good as a cheer, round here."),
+    "qk_the_crow_court": dict(zone=LAND, at=[180, 60], radius=5, level=14, waves=[["Court Crow", "Court Crow"], ["Court Crow", "Mourning-Moth", "Court Crow"]], where="the Crow Court",
+                              intro="You put the case. There's a dreadful silence, and then counsel for the other side goes for your eyes.", between=["Somebody objects, or it might only be 'caw'. They've called a witness."],
+                              won="A tall gentleman with a dog bangs on a chest for order. \"One more song,\" he says, \"and then coats.\" The whole court rises, straight up into the trees."),
+    "qk_the_stable_door": dict(zone=LAND, at=[144, 58], radius=5, level=15, waves=[["Night Groom", "Night Groom"], ["Hearse Horse", "Night Groom"]], where="the big stall in the Last Stables",
+                               intro="You knock on the door. \"He said nobody!\" shouts a voice, and the top half of the door flies open.", between=["Somebody's left the bolt off, and one of the horses has decided to join in."],
+                               won="It goes quiet, and then there's another sound. It's a brush, going down a very long neck."),
+    "qk_not_on_the_list": dict(zone=LAND, at=[138, 128], radius=4, level=13, waves=[["Loose Page of the Guest List", "Loose Page of the Guest List"], ["Loose Page of the Guest List", "Loose Page of the Guest List"]], where="the Short Wait, next to Barnaby Crake",
+                               intro="Two pages come flapping up the road, reading everybody's face. They stop at Barnaby. They look at you.", between=["Here come A to F. They'd like to know how you're spelling that."],
+                               won="The last page blows off down the road and wraps itself round a lamp. Barnaby lets his breath out, and he remembers too late that he isn't supposed to have any."),
+}
+#: (label, answer). The ids an objective names are the right ones; the rest are there to be wrong
+TOPICS = {
+    "qk_a_different_nose": {
+        "coin_gold": ("The big gold one, with the crown and the straight nose.", "It's lovely, isn't it? Look at the edge on that. It'd take you a year to cut that die, though, and he only had till the Friday."),
+        "coin_paper": ("The shiny one. The gold's coming off, and there's lead underneath.", "I got that one off a tout. He gave it to me last week. It's still a bit sticky."),
+        "coin_beard": ("The worn one, with a long beard and 'YEAR OF OUR REIGN 31' round it.", "Thirty-one years? He'd have liked that. He'd have liked to see thirty-one."),
+        "the_right_coin": ("The rough one. It's crooked, it's only stamped on the one side, and the nose goes to the left.", "They never got round to the back of it! They'd have had nine days, start to finish, and somebody was in tears when they cut it.\n\nIt's him. That's my king. I had that one in my shoe, because I thought that it was a button."),
+    },
+    "qk_what_was_he_like": {
+        "the_war": ("The one about how he won the war.", "'He rode out in the spring, and he came back in the autumn with a scar.' That's half a year, that is. That'll be his cousin. He never shut up about it."),
+        "the_sea": ("The one about how he laughed at the sea.", "He never left the kingdom, and there's no sea in it. She said that he had wet feet, too. I think that she's got him mixed up with a fisherman."),
+        "the_children": ("The one about how he taught all nine of his children to whistle.", "He wasn't even married! He was going to be, on the Saturday. No, that's somebody's dad. It's a nice one, though. I might keep it for him."),
+        "the_pig": ("The one about how he gave up his seat for a lady with a pig.", "It was in the great hall, on his second day. She'd walked in from the hills to complain about something, and there wasn't a chair. So he got off the throne, and she sat down on it, and the pig sat on her, and he stood there and listened.\n\nIt'd fit, wouldn't it? You'd only need the one day for that."),
+    },
+    "qk_something_faster": {
+        "a_march": ("\"It's a march. Left, right, left, right.\"", "That's what I've always said! But I run out of feet. There's always one beat left over, and it's stood there looking at me."),
+        "a_jig": ("\"It's a jig.\"", "At a funeral? They'd have had his grandad's pipes off him. No, it's slower than that. It's sort of round."),
+        "a_waltz": ("\"Count it. One, two, three. One, two, three. It's a waltz.\"", "One, two, three. One, two...\n\nHe's stopped humming, and his foot hasn't. \"Oh, you're joking,\" says Lachlan. \"He was getting married on the Saturday. It's not the funeral tune at all, is it? The horses were practising for the wedding.\""),
+    },
+    "qk_pegs": {
+        "the_clues": ("\"What does the book say?\"", "It's all run, but I can read this much. 'Joan's got more nicks than her neighbour, on account of her being particular. The visitor's got none, because I didn't know him to nick him. Pritchard's next to Joan.' There's a peg with no nicks, there's a peg with one, and there's a peg with two."),
+        "joan_none": ("\"Joan's is the one with no nicks.\"", "Joan? She'd have had something to say about that. No, that's the lad who was only visiting. It's sad, isn't it, a plain one."),
+        "joan_one": ("\"Joan's is the one with one nick.\"", "Then who's got two? It'd have to be Pritchard, and it says she's got more than him. She'd have made sure of it."),
+        "joan_two": ("\"Joan's is the one with two nicks. Pritchard's got one, and the visitor's is the plain one.\"", "That's Joan! Two nicks, and one of them's deeper, because she told me to do it again.\n\nI'm going to cut something on the plain one. I don't know his name, but he's been here for a good long time now. I think I'll put a little house."),
+    },
+    "qk_caught_it": {
+        "tell_a_joke": ("Tell her a joke.", "You tell her the one about the ogre and the bucket. She looks at you, and a tear the size of an apple rolls down her nose and lands on your foot."),
+        "its_not_so_bad": ("Tell her that it's not so bad.", "She thinks about it. You can see her thinking about it. Then she cries so hard that a bit of her elbow comes off."),
+        "whats_wrong": ("Ask her what's the matter.", "She opens her mouth, and there's nothing in there but stone. She doesn't know. That's what's so awful about it. She's got both hands over her face now."),
+        "sit_with_her": ("Sit down next to her, and look at the water.", "You sit. She's very heavy, and the bench creaks. After a while she leans on you, but only a little, as if she's being careful.\n\nThe water goes round. Somebody's sandwich is on the grass, and there's a sparrow having a look at it. At some point you notice that it's stopped dripping."),
+    },
+}
+
+
+def stand(fight_id, label):
+    return {"type": "fight", "target": fight_id, "count": 1, "label": label}
+
+
+def ask(*topics):
+    return {"type": "dialogue", "topics": list(topics)}
+
+
+def steps(rows, label, zone=U, wrong=None, r=3):
+    return {"type": "steps", "zone": zone, "label": label, "spots": [dict(x=x, y=y, text=t, r=r) for x, y, t in rows], **({"wrong": wrong} if wrong else {})}
+#EXTRA-END
 QUESTS = [
     # ================================================================ the ways in
     Q("qk_there_is_a_queue", "There's a Queue", "brill_gravedigger", "Gravedigger's", 12, 14,
@@ -193,18 +247,18 @@ QUESTS = [
       U, turn_in_npc_id=WARDEN, grant_items=carry("qkq_rubbing", "Rubbing of a Gravestone", "It's charcoal on paper: 'Osmund, King for Nine Days, Who Meant Well.'"), nxt="qk_the_other_end"),
     # ================================================================ the king's chain
     Q("qk_the_other_end", "The Other End", WARDEN, "Queue-Warden's", 12, 14,
-      "I keep this end, and Usher Pinnock keeps the other, and we've never met. We send notes. It takes about a week, because everybody has to pass it along and they all like to read it. His last one said, 'Something's wrong at the front.' That's all, and somebody had drawn a cat on it. You've got legs. Walk the length of it for me, would you, and keep the jumpers off as you go. A Queue Jumper won't listen to me. I've got a rope, and I've got a "
-      "very firm voice, and I've been dead for a hundred and sixty years.",
-      [ex(186, 113, "Walk the queue to the other end, and find Usher Pinnock", 6), k("Queue Jumper", 6)],
+      "I keep this end, and Usher Pinnock keeps the other, and we've never met. We send notes. It takes about a week, because everybody has to pass it along and they all like to read it. His last one said, 'Something's wrong at the front.' That's all, and somebody had drawn a cat on it. You've got legs. Walk the length of it for me, would you? There's been some shoving, about halfway to the village. I've got a rope, and I've got a very firm voice, "
+      "and a Queue Jumper doesn't listen to either of them.",
+      [stand("qk_a_shove", "See to the shoving in the Long Wait, between the Back of the Queue and Kingswake"), ex(186, 113, "Walk on to the other end, and find Usher Pinnock", 6)],
       "Say 'excuse me'. They're dead, they're not deaf.",
       "Hesper sent you? What's she like? No, don't tell me, I'd rather wonder.\n\nI'll tell you what's wrong. I've stood at this door for three hundred years, and I've seen the king, and he's got a different nose from the one on the coins.",
       U, turn_in_npc_id=USHER, nxt="qk_a_different_nose"),
     Q("qk_a_different_nose", "A Different Nose", USHER, "Usher's", 13, 15,
-      "I'm not a clever man, but I know a nose. So I started to write down what else was wrong. The mourners get paid. The crown's paper. And there's a sort of person going up and down the queue now, a Funeral Tout, and he'll sell you a better place, and a wreath, and a go on the bell. Who pays for that? Who's it paid to? Go up the avenue to the King's Door and see who's about. "
-      "If you can lay your hands on the guest list, that's the thing. The real one's got everybody on it who was ever invited, and it blew away in the wind.",
-      [k("Funeral Tout", 6), fetch("qkq_page", 5)],
-      "The pages have been loose for so long that they've got a bit wild. Hold on to them with both hands.",
-      "These are the ones. Look at that lovely writing.\n\nAnd look here. It's the first name on the first page. 'His Majesty, Osmund.' There's no tick. He never came! We've had a funeral for three hundred years, and the king never turned up to it.",
+      "I'm not a clever man, but I know a nose. I've been collecting coins off the ground here for years, and I've got four with a king on them, and they've all got different noses. One of them's him. One's his cousin, who had the throne after him, and one's the actor, because the funeral company's been minting its own. I don't know who the fourth fellow is. Osmund only had the nine days. They'd have had to make his in a hurry. "
+      "Have a look at them for me, and tell me which one's the real king.",
+      [ask("the_right_coin")],
+      "Mind the edges, one of them's sharp.",
+      "So that's what he looked like. It goes a bit to the left, doesn't it? He's got a kind sort of face.\n\nThen the man on that throne's nobody at all. We've had a funeral for three hundred years, and the king's never turned up to it. So where is he?",
       U, nxt="qk_after_you"),
     Q("qk_after_you", "After You", USHER, "Patient", 13, 15,
       "If he isn't in there, then he's out here. I've been thinking about it. What would you do, if you woke up dead, and there was a great long line of people, and nobody could tell you what it was for? You'd join it. If you were the sort of man who meant well, then you'd go right to the back and you'd let people in front of you. There's somebody in the Long Wait who's been in the same spot for as long as I've had the job. Go and have a look at his nose.",
@@ -239,40 +293,45 @@ QUESTS = [
       U, turn_in_npc_id=VERGER),
     # ================================================================ Kingswake
     Q("qk_the_first_to_leave", "The First to Leave", INN, "Wake-Keeper's", 13, 15,
-      "I'd like to go to bed. I'd like it more than anything in the world. But the wake goes on until the first guest goes home, and nobody will, because then they'd be the one who went first. I've had an idea, though. If I ran out of mugs then they'd have to stop. The trouble's those crows. They steal the mugs, and then they feel bad, and they bring them back! I need the birds to stop being so honest. Go up to the Crow Court and thin out the Court Crows a bit.",
-      [k("Court Crow", 7), fetch("qkq_button", 3)],
-      "If one of them gives you a button then keep it. It means that you've won.",
-      "You've got three buttons! You've done better than the last magistrate we had.\n\nI've got eleven mugs left, I've counted them, and there's forty of them out there, so it won't be long, and then I'm going to lie down, and I'm going to do it with my boots on.",
+      "I'd like to go to bed. I'd like it more than anything in the world. But the wake goes on until the first guest goes home, and nobody will, because then they'd be the one who went first. It needs somebody to say that it's over, somebody with authority. The crows have got a magistrate, up in the Crow Court. If he ruled on it then they'd all have to go! Go up there and put it to him. I should warn you that they always hear the other side as well, "
+      "and that the other side's got beaks.",
+      [stand("qk_the_crow_court", "Put Dorrity's case to the Crow Court, and argue it")],
+      "Speak up, and don't wear anything shiny.",
+      "He ruled for us? What did he say? 'One more song, and then coats.' Oh, that's fair. That's very fair.\n\nI'll give Lachlan the nod. Do you know, now that I can, I think that I'll stop up for it? Just the one song. I'd like to see who goes first.",
       U),
     Q("qk_what_was_he_like", "What Was He Like?", TOAST, "Toastmaster's", 12, 14,
-      "I've got the start. 'Friends, we're here to remember a king.' It's strong, isn't it? And then I've got to say something about him, and I've had nothing for forty years. There must be somebody who knew him. They're all out there in the queue, but they've been robbed of their tickets by those Queue Jumpers, and they won't talk about anything else. Get them their tickets back. Then I'll go down the line and I'll ask them what he was like.",
-      [fetch("qkq_ticket", 7)],
-      "Give them back in the right order, or there'll be words.",
-      "I've asked nineteen of them! Do you know what they said? He gave up his seat for a lady with a pig.\n\nThat's it, that's the speech. 'Friends, we're here to remember a king, and he gave up his seat for a lady with a pig.' I'm going to need a bigger mug.",
+      "I've got the start. 'Friends, we're here to remember a king.' It's strong, isn't it? And then I've got to say something about him, and I've had nothing for forty years. So I went down the queue yesterday, and I asked them, and I wrote it all down on the backs of my hands. Now I've got four stories, and they can't all be about the same man. He only had nine days, and he never left the kingdom. "
+      "Somebody's thinking of a different king. Will you listen to them, and tell me which one I can use?",
+      [ask("the_pig")],
+      "I'd wash my hands, but then I'd be back where I started.",
+      "That's it, that's the speech. 'Friends, we're here to remember a king, and he gave up his seat for a lady with a pig.'\n\nI'm going to need a bigger mug. Be quiet, everybody! I've got it! I've finally got it!",
       U),
     Q("qk_a_bit_of_crust", "A Bit of Crust", JEM, "Pieman's", 12, 14,
-      "It wants salt. I've baked for this wake every day for thirty years, and I'll tell you a trade secret. It isn't the filling, it's the salt. There's no sea for miles, but there's a garden up there where they've been crying since before my grandad was born, and you'll never taste anything like it. It's clean, you know. It's just sad. Fetch me some of those tears off the Salt-Tear Wisps, and I'll do you a pie that'll break your heart.",
-      [fetch("qkq_tear", 6)],
+      "It wants salt. I've baked for this wake every day for thirty years, and I'll tell you a trade secret. It isn't the filling, it's the salt. There's no sea for miles, but there's a garden up there where they've been crying since before my grandad was born. There are three ponds, and they're not the same. One's sorry for somebody, one's sorry for itself, and one's only got something in its eye. Dip your finger in, and go round them. You start with the one that's at the top, "
+      "then the one on the left, and you'll know when you've got the right one.",
+      [steps([(64, 40, "It's very salty, and it tastes of lilies. You think of somebody that you haven't written to."), (58, 51, "This one's bitter. It wants you to ask it what's the matter."), (71, 51, "It's clean and it's sharp, and it isn't sad at all. That's the one. You fill the jar.")],
+             "Taste the three ponds in the Weeping Garden, the top one first, then the left, then the right")],
       "Try not to think about it, and don't tell the lady by the window.",
-      "There, look at the size of that one. She must have really liked him.\n\nA pinch, and no more than a pinch, or they all start telling you about their mothers. Here you are, and there's a hot one in the bag for the road.",
+      "It's the one that had something in its eye! It always is. You can't season a pie with grief, it goes right through the pastry.\n\nA pinch, and no more than a pinch. Here you are, and there's a hot one in the bag for the road.",
       U),
     Q("qk_a_good_handle", "A Good Handle", SMITH, "Coffin-Maker's", 14, 16,
-      "Those are my handles that they're using in there, and they're dropping them! I can hear it from here. I made those for the first funeral, or my great-great-grandad did, and they were good for one trip up a hill with six men. They've been up and down it every day since. Those bearers are all Fourth Class, too. They only had to pass a test that they'd got two hands, and I've met one who hadn't. Go into the funeral and get my handles back off every Pallbearer, Fourth Class that you see.",
-      [fetch("qkq_handle", 6)],
+      "Those are my handles that they're using in there, and they're dropping them! I can hear it from here. My great-great-grandad made those for the first funeral, and they were good for one trip up a hill with six men. They've been up and down it every day since. Those bearers are all Fourth Class, too. They only had to pass a test that they'd got two hands, and I've met one who hadn't. There were four on the king's own coffin. Go in and get them off whichever Pallbearer, Fourth Class has got them.",
+      [fetch("qkq_handle", 4)],
       "If there's anybody on the other end, then ask them to put it down gently.",
       "Would you look at that? It's gone flat all down the one side.\n\nI can beat that out. I'll put them by for somebody who'll only want them the once. That's all that I've ever asked of anybody.",
       F_),
     Q("qk_her_best_black", "Her Best Black", MAUDE, "Lady's", 13, 15,
       "I've worn the same black dress since that Thursday. It was a good one, and I don't complain, but I've sat in it for three hundred years and there's more air than dress. If I should ever have to stand up and be looked at, I'd like to be decent. There's a kind of moth up in the Crow Court that eats mourning clothes, and nothing else. A Mourning-Moth's silk is all that ever went into it. It's the blackest black there is, and I'd like enough for the sleeves.",
-      [fetch("qkq_black_silk", 6)],
+      [fetch("qkq_black_silk", 4)],
       "I'm not expecting anybody. It's only in case.",
       "Oh, that's black. You could lose a cat in that.\n\nIt's silly, at my age. But I was to wear white, on the Saturday, and I never got to wear anything for anybody after that. I'll do the sleeves tonight, and I'll sit where the light's good.",
       U),
     Q("qk_something_faster", "Something Faster", PIPER, "Piper's", 13, 15,
-      "Have you ever heard a sad tune played by a man who's bored of it? I've got half a mind to write another. The horses used to dance, did you know that? They had black plumes on, and they'd all nod in time, going up the hill, and that's where the tune comes from. It's the plumes! If I had a few of them I could nail them to a stick, and set it going, and I'd have something to keep time with. There'd be some life in it then. Groom Ley won't let me near the Hearse Horses. He says that I upset them.",
-      [fetch("qkq_plume", 6)],
-      "Go round the front of them. The back's where all the opinions are.",
-      "Look, it nods! One, two, three, one, two, three. It's a waltz! It was a waltz all along, and we've been playing it like a wet Tuesday.\n\nLachlan Moss, you daft old man, you've had them crying at a waltz.",
+      "Have you ever heard a sad tune played by a man who's bored of it? I only know the one. My grandad taught it to me, and he'd got it off the grooms, and they'd got it off the horses, because the horses used to nod to it, going up the hill with the king. I'm sure that I've got it wrong. It's meant to be a slow march, and it won't march! I play it, and my foot goes and does something else. Will you listen to it, if I hum it? "
+      "You tell me what my foot knows that I don't.",
+      [ask("a_waltz")],
+      "It goes, 'dum, da-da, dum, da-da.' You can join in if you like.",
+      "It's a waltz! It was a waltz all along, and we've been playing it like a wet Tuesday.\n\nLachlan Moss, you daft old man, you've had them crying at a waltz. Get up, all of you! Get up, and take hold of somebody!",
       U),
     Q("qk_things_they_would_buy", "Things They'd Buy", SHOP, "Shopkeeper's", 13, 15,
       "I've got four thousand customers, and not one of them can pick anything up. It's a challenge. So I thought to myself, what does a ghost want? They want to look at something nice. I'm going to do tours! I'll walk them round, nine at a time, and they'll be back before they've lost their place. I only need somebody to go and see if it's safe. Have a look at the ponds in the Weeping Garden, and then go and look at the big horses, and tell me what you'd pay.",
@@ -282,26 +341,28 @@ QUESTS = [
       U),
     # ================================================================ out in the points of the crown
     Q("qk_pegs", "Pegs", NELL, "Grave-Peg", 12, 14,
-      "When I put somebody in the ground who couldn't pay for a stone, I'd cut them a peg, and I'd cut a notch in it that was only theirs. That's Joan's, with the two nicks. Then they all woke up, and the first thing they did was pull up their pegs and wave them about, and I can't blame them. But now the Restless Paupers are walking round with each other's, and nobody knows who they are any more, and it's making them ever so cross. Fetch the pegs back for me. I'll know them all. I'll put them right.",
-      [fetch("qkq_peg", 7)],
+      "When I put somebody in the ground who couldn't pay for a stone, I'd cut them a peg, and I'd cut a notch in it that was only theirs. Then they all woke up, and the first thing they did was pull up their pegs and wave them about, and I can't blame them. But now they've all got each other's, and nobody knows who they are any more, and it's making them ever so cross. Get me three off the Restless Paupers. Then you'll have to help me sort out whose is whose, because the damp's got at my book.",
+      [fetch("qkq_peg", 3), ask("joan_two")],
       "They weren't bad people, any of them. They were only short.",
-      "That's Joan, and that's old Pritchard, and those are the twins. This one was only visiting, bless him, I never did find out who.\n\nI'll go round tonight when they've settled, and I'll say all of the names out loud. It works better than you'd think. It works on most people.",
+      "That's right, that's all of them. That's Joan, and that's Pritchard, and that's the fellow who was only visiting.\n\nI'll go round tonight when they've settled, and I'll say all of the names out loud. It works better than you'd think. It works on most people.",
       U, nxt="qk_rents_due"),
     Q("qk_rents_due", "Rent's Due", NELL, "Rent-Strike", 13, 15,
-      "I dug that vault, and I never charged a penny for it. Now there's a man in there with a crowbar and a ledger, and he isn't even dead! He's telling them that it's so much a night for the bottom bunk, and more for the top, and extra if you've got feet. They're handing over their buttons, because they think that it's still like that. They think it's always going to be like that. Go down the Paupers' Vault. Get back what he's taken off every Tenant in Arrears, and then go up to his office and have a word with The Landlord of the Cheap Seats.",
-      [fetch("qkq_rent", 5), boss("The Landlord of the Cheap Seats", V_)],
+      "I dug that vault, and I never charged a penny for it. Now there's a man in there with a crowbar and a ledger, and he isn't even dead! He's telling them that it's so much a night for the bottom bunk, and more for the top, and extra if you've got feet. They're handing over their buttons, because they think that it's still like that. They think it's always going to be like that. Go down the Paupers' Vault, all the way up to his office, and have a word with The Landlord of the Cheap Seats.",
+      [boss("The Landlord of the Cheap Seats", V_)],
       "Have as many words as you like. I'd use a shovel.",
-      "Two buttons and a tooth. He took a tooth off somebody.\n\nI'll take it all back down there, and I'll tell them that the rent's paid up. They'll want to know how long for. I'm going to say 'for good', and I'm going to stop there until they believe me.",
+      "He'd got a jar of teeth? He took their teeth off them?\n\nI'll take it all back down there, and I'll tell them that the rent's paid up. They'll want to know how long for. I'm going to say 'for good', and I'm going to stop there until they believe me.",
       V_),
     Q("qk_caught_it", "The Stone Ones Have Caught It", AMITY, "Rook-Sister's", 13, 15,
-      "I used to come here for the quiet. It's a lovely garden, and I'd sit by the little pond, and there'd be nine stone ladies looking sad, and I'd eat my sandwich. Then one of them started, and it set off the ponds, and there's a Salt-Tear Wisp behind every bush. I thought it was rain. Now they've all got it, and they've come down off their plinths, and they'll follow you about and lean on you. It's a Weeping Statue, dear, and it weighs two tons. They don't mean you any harm at all, and they've broken Mister Ley's foot. Would you put some of them back to rest?",
-      [k("Weeping Statue", 6), k("Salt-Tear Wisp", 4)],
-      "Don't say anything kind to them. I did that, and that's how it started.",
-      "Thank you, dear. Listen, you can hear the water now.\n\nIt isn't grief, you know, with those hired ladies. I've sat with people who were grieving, and it's much quieter than that. Mostly they want to know if they've left the stove on.",
+      "I used to come here for the quiet. It's a lovely garden, and I'd sit by the little pond, and there'd be nine stone ladies looking sad, and I'd eat my sandwich. Then one of them started. Now they've all got it, and they'll follow you about and lean on you, and each of them weighs two tons. People keep trying to cheer them up. It makes them worse! There's one just behind you now, dear, don't look round. "
+      "I think that there's a right thing to do, and I don't think that it's a clever one. What would you do?",
+      [ask("sit_with_her")],
+      "She won't bite, she hasn't got the teeth.",
+      "There, she's stopped. You can hear the water now.\n\nIt's not a thing that you fix, is it? I've sat with a great many people, and I don't think that I've ever said anything worth hearing. Mostly they want to know if they've left the stove on. I'm going to go and tell the others that they needn't be funny any more.",
       U),
     Q("qk_brushing_down", "Brushing Down", GROOM, "Stablemaster's", 14, 16,
-      "I've got the brush, I've got the oats, and I've got forty horses who'd give me their hooves as sweet as you like. What I haven't got is a way past the lads. They were my grandfather's grooms, and he told them that nobody was to touch those horses until he got back, and then he went and died in Brill. So a Night Groom sees me coming and out comes the pitchfork. I'm his grandson! I've got his ears! And now and then there's a Hearse Horse that's got a taste for it as well. Clear me a way in, and I'll do the rest.",
-      [k("Night Groom", 6), k("Hearse Horse", 4)],
+      "I've got the brush, I've got the oats, and I've got forty horses who'd give me their hooves as sweet as you like. What I haven't got is a way past the lads. They were my grandfather's grooms, and he told them that nobody was to touch those horses until he got back, and then he went and died in Brill. So a Night Groom sees me coming and out comes the pitchfork. I'm his grandson! I've got his ears! Go up to the big stall and knock, and keep them busy. "
+      "I'll slip in behind you with the brush.",
+      [stand("qk_the_stable_door", "Knock at the big stall in the Last Stables, and keep the grooms busy")],
       "Leave the big red one in the end stall. That one's never been ridden, and there's a reason.",
       "That's the way in, then. There's my girl, and who's got burrs in her ribs?\n\nI told them, you know, the last two lads. I said, 'He's not coming back, but he sent me.' They gave me a proper salute, and then they went out like candles.",
       U),
@@ -312,12 +373,97 @@ QUESTS = [
       "He's the what? They've made him the magistrate?\n\nWell, good for him. I'll let the gap close up, then. Do you hear that, my love? You can move up one! Oh, look at her face. Look at it going all the way down the line!",
       U),
     Q("qk_near_it", "Only Near It", PUSHER, "Queue-Dodger's", 12, 14,
-      "Can I be honest with you? I'm not dead. I know that I ought to be, but I had nothing on, and I saw a queue. You don't leave a queue once you've put a year into it, do you? Only now there's these pages blowing about off the guest list, and they go down the line looking for anybody who isn't written on them, and they've got me twice. It's like being slapped by a bill. Get rid of a few for me, would you? Any Loose Page of the Guest List will do. I only want to see what's at the front.",
-      [k("Loose Page of the Guest List", 7)],
+      "Can I be honest with you? I'm not dead. I know that I ought to be, but I had nothing on, and I saw a queue. You don't leave a queue once you've put a year into it, do you? Only now there's these pages blowing about off the guest list, and they go down the line looking for anybody who isn't written on them, and there's a lot of them coming this way. Just stand here with me, would you? If there's two of us who aren't on the list, then it might get confused.",
+      [stand("qk_not_on_the_list", "Stand with Barnaby in the Short Wait until the guest list's been round")],
       "If anybody asks, I'm with my aunt.",
-      "That's a lot better. I haven't been able to stand up straight since Tuesday.\n\nI've been thinking about what I'll say to him, when I get in there. I was going to ask for some money. But everybody else in this line's got something nice to say, so I think I'll just tell him that I had a very good time waiting.",
+      "That's better out than in. I've had a page round my neck since Tuesday.\n\nThey'll be back, though. It's no good, is it? Either I tell them all that I'm alive, or I've got to look a good bit deader than this. I don't know which. What do you think? You've got an honest face, and I've never known what to do with one.",
+      U),
+    Q("qk_tell_them", "Tell Them", PUSHER, "Living", 12, 15,
+      "You think that I should own up. I was afraid of that. There's a lady three behind me who's told me all about her sister, and I made up a sister so that I'd have something to say back. I've grown very fond of my sister. But you're right, and I'd sooner that you did it. Go and tell the Warden, back at the other end. She'll have to pass it up the line. By the time it's got to here I'll have thought of what to do with my face.",
+      [deliver("qkq_confession", "Take Barnaby's confession to Queue-Warden Hesper Lisle, at the Back of the Queue")],
+      "Tell her that I'm sorry about the sister.",
+      "'I'm alive, and I'm sorry, and her name was going to be Winifred.' Well, there it is. I'll pass it along.\n\nDo you know what they'll say? They'll say, 'We know, dear.' He eats sandwiches. He's got a cough. They've been keeping his place for him all this time, and nobody liked to mention it.",
+      U, turn_in_npc_id=WARDEN, grant_items=carry("qkq_confession", "Barnaby's Confession", "It's on the back of a pie wrapper. He's crossed out 'dead' four times."), requires_quests=["qk_near_it"], excludes_quests=["qk_a_bit_deader"]),
+    Q("qk_a_bit_deader", "A Bit Deader", PUSHER, "Powdered", 12, 15,
+      "You think that I should keep it up! Oh, I like you. All right, then I've got to do it properly. I want to look as if I've been in a cupboard since the old king's day. There's a fellow in the village who works with the dead all day long, the coffin-smith, and he'll have the powder. They put it on so the family don't get a shock. Ask him for a pot of it. And see if he's got anything for the cough, because it does give the game away.",
+      [deliver("qkq_note_for_powder", "Take Barnaby's note to Coffin-Smith Aldous Hinge, in Kingswake")],
+      "Don't tell him who it's for. Tell him that it's for my aunt.",
+      "It's for Barnaby, is it? He told you that it's for his aunt. Aye, he's got a lot of aunts.\n\nHere's the powder, and I've put a twist of humbugs in for the cough. You can tell him that I've had his measurements on the shelf since last winter, and there's no hurry. There's no hurry at all. He's having the time of his life in there.",
+      U, turn_in_npc_id=SMITH, grant_items=carry("qkq_note_for_powder", "Note for the Coffin-Smith", "It says, 'One pot of the pale stuff, please, for my aunt, who is tall.'"), requires_quests=["qk_near_it"], excludes_quests=["qk_tell_them"]),
+    Q("qk_about_the_geese", "About the Geese", KING, "Goose-Pardon", 13, 16,
+      "I told you that I signed two things. One was the hearth tax, and that was a good one. The other one was about geese, and I've had it on my mind for three hundred years. Somebody put it in front of me on the Tuesday, and I didn't read it properly, and I banished them. I banished all of the geese! There was a farm at Brill that had nothing else. I've written them a pardon. It's got my seal on it, or it's got my thumb. "
+      "Would you take it to whoever's got that farm now?",
+      [deliver("qkq_goose_pardon", "Take the royal pardon for geese out to Old Farmer Nettles, in Brill")],
+      "If there's a goose there, would you read it out to them? I'd like them to hear it.",
+      "'By order of the King, all geese may come home.' My old dad told me about this. He'd had it off his dad. We were a goose farm, he used to say, and then one Tuesday we weren't.\n\nI've kept the pond clear. I never knew why. You don't, do you? You just keep it clear. I'm going to go and stand by it with the gate open, and I'll read it out a bit louder.",
+      "brill", turn_in_npc_id="brill_farmer", grant_items=carry("qkq_goose_pardon", "Royal Pardon for Geese", "'All geese may come home.' It's signed Osmund R., and there's a thumbprint."), requires_quests=["qk_what_they_came_for"]),
+]
+def also(qid, objs, words):
+    """The other half of a quest that somebody's already written: something to kill or pick on the way."""
+    q = next(q for q in QUESTS if q["quest_id"] == qid)
+    q["description"] += " " + words
+    q["objectives"] = q["objectives"] + objs
+
+
+# ================================================================ half of the quests are kill or gather, and half of them aren't (Kyle, 24 Dec 2026)
+also("qk_the_other_end", [kill("Queue Jumper", 6, zone=U)], "If you see a Queue Jumper on your way, then put him out of the line. He won't mind, once it's done. It's the not knowing that makes them shove.")
+also("qk_what_they_came_for", [kill("Three to a Grave", 3, zone=U)], "I should warn you that some of the poor souls up in the Cheap Seats have got tangled together. If you meet Three to a Grave, then I'd be so grateful if you'd help them come apart.")
+also("qk_things_they_would_buy", [kill("Salt-Tear Wisp", 4, zone=U)], "And you might move on a few of the Salt-Tear Wisps, because nobody's going to pay to be cried on.")
+also("qk_holding_a_place", [kill("Court Crow", 5, zone=U)], "The Court Crows will have a go at you for walking in without a button. You'd better show some of them the way out first.")
+also("qk_rents_due", [kill("Tenant in Arrears", 5, zone=V_)], "He's got the worst of them working for him, too, for a better bunk. There's a Tenant in Arrears behind every curtain, and they'll have a slat in their hand. Let some of them rest, on your way up.")
+also("qk_a_bit_deader", [gather("herb_bruiseweed", 3)], "And bring me some Bruiseweed, would you? You rub it on, and it gives you lovely grey rings round the eyes.")
+QUESTS += [
+    Q("qk_off_the_list", "Off the List", WARDEN, "Warden's", 12, 14,
+      "I had a proper list, once. It was one long sheet, and it had everybody on it, and I'd walk down the line with it in the evening and read it out. Then we had that wind. It came to bits, and the bits have gone round the bend. They fly at people and tell them that they're not on here, and it's a dreadful thing to say to somebody who's waited for three hundred years. I can't have it. "
+      "If you see a Loose Page of the Guest List, then catch it, and put a stop to it. I'll write it all out again.",
+      [kill("Loose Page of the Guest List", 6, zone=U)],
+      "Watch your fingers. They've got a very good edge on them.",
+      "Give those here, and I'll flatten them out. That's all the Tullys, and that's the whole of the 'H's.\n\nI'm going to do it in pencil this time, and I'm going to leave a gap at the bottom. You never know who else might turn up.",
+      U),
+    Q("qk_no_touting", "No Touting", USHER, "Doorman's", 14, 16,
+      "They're selling places! There's a fellow up by the door in a very shiny hat, and he'll do you an 'express mourner' for a gold ring. He'll do you a 'platinum'. I followed it up. You give him your ring, and he walks you round the hill, and he puts you back in at the end. They're all alive, too, every one of them, and they work for the company. "
+      "I've blown my whistle at them, and they bought it off me. Clear the Funeral Touts off this road, please, and I don't mind how.",
+      [kill("Funeral Tout", 8, zone=U)],
+      "Don't let them get as far as 'have you considered'. It's all over after that.",
+      "Nobody's trying to sell me anything! You can hear the wind.\n\nI found my whistle. It had a price on it. I've given back all of the rings that I could, and there's a lady up there who's got hers on and won't stop showing it to people. She'd forgotten that she was married.",
+      U),
+    Q("qk_something_for_the_horses", "Something for the Horses", GROOM, "Nosebag", 13, 15,
+      "They can't eat. I know that they can't eat, there's nothing for it to go into. It drops straight out of the bottom. But they still like to be given it. You hold your hand out flat, and there's this cold nose, and they lift it up ever so gently. My grandfather used to bring them Earthroot, with the dirt still on. I'd like to do it properly, the once, for all of them. "
+      "There's some that grows along the banks here. Five good roots would do it, if I cut them small.",
+      [gather("herb_earthroot", 5)],
+      "Leave the dirt on. They'll think that you're fussing, otherwise.",
+      "There you are, my lovely girl. She's got it, look. She's going round and round with it.\n\nIt's gone on the floor, and she's looking at me as if I've got another one. Well, I have. I cut them small.",
+      U),
+    Q("qk_moths_in_evidence", "Moths in Evidence", CROW, "Clerk of the Court", 13, 15,
+      "They can't hold court. It's the robes. They've each got a little black robe, for when they sit, and they hang them up in the big tree at night, and the moths have been in. The magistrate got up to speak on Thursday, and the whole of the back fell off it, and nobody could look at anybody. They've asked me to see to it, and I'm not good with moths, because I flap. "
+      "Would you see off some Mourning-Moths? They come out from under the dead trees when it's getting dark, and it's always getting dark.",
+      [kill("Mourning-Moth", 6, zone=U)],
+      "If a crow asks you who sent you, say 'the clerk', and bow.",
+      "They've been told. There was a vote about it. I think that you've been made an officer of something, and here's your button.\n\nIt's off your own coat. I'd not mention that. They do feel that it's the thought that counts.",
+      U),
+    Q("qk_back_to_bed", "Back to Bed", NELL, "Sexton's", 12, 14,
+      "I tucked them all in myself, you know, one at a time. I'd say, 'There you are, that's you done.' And they were good as gold, for years. It's the noise that's got them up. There's the bagpipes, and there's the touts, and then somebody up at the top shouted that there was a free buffet. They've been wandering about in their sheets ever since, and they've got themselves into such a state. "
+      "They want somebody firm. You put a Restless Pauper down gently, and he'll stay down, and he'll thank you for it.",
+      [kill("Restless Pauper", 7, zone=U)],
+      "Say, 'There you are, that's you done.' You've got to say it, or it doesn't take.",
+      "It's gone nice and quiet up there. I went round after you, and I did the corners.\n\nThere was one still sat up. He said that he wasn't tired. So I sat with him, and I told him what the weather was doing, and he was off before I'd got to Wednesday.",
+      U),
+    Q("qk_flowers_for_everybody", "Flowers for Everybody", AMITY, "Posy-Tied", 13, 15,
+      "They had flowers for the king. They had a cartload! There were lilies as big as your head. And there's not been one flower for anybody else in that whole long line, and some of them came with their best hats on. I thought I'd do a few posies. It needn't be much. There's Mageroyal that comes up purple on the banks here, and it doesn't mind the shade, and it keeps. "
+      "Would you pick me five, with nice long stems? I'll tie them up with a bit of my veil. I've got plenty of veil.",
+      [gather("herb_mageroyal", 5)],
+      "Pick the ones that are nearly open. It's nice for them to have something to watch.",
+      "Oh, they're lovely. You've got an eye.\n\nI gave the first one to a big man in a butcher's apron, and he held it as if it'd go off. He asked me what it was for. I said, 'It's for you.' He's still standing there, looking at it. I don't think that he's noticed the queue's moved.",
+      U),
+    Q("qk_tin_will_do", "Tin Will Do", SMITH, "Handle-Fitter's", 12, 14,
+      "It's brass for a lord, and it's silver for a king, and it's rope if you've no money. I never liked that. You're all the same weight. I'd like to do a tin one. It's cheap and it's bright, and you could put a wee pattern on it, and I'd give them away to the folk who come in and ask me how much, and then look at the floor. I've got the mould cut already. There's Tin Ore in the hills all round the crown. "
+      "A good armful of it would start me off.",
+      [gather("ore_tin", 5)],
+      "Try the bank behind the stables. It's all been kicked loose.",
+      "That's grand stuff. See, it takes a shine as well as anything.\n\nI've done a leaf on it. I've put it in the window with no price on, and there's a woman been past three times. I think that I'll go out there and ask her in.",
       U),
 ]
+
 CACHES = {LAND: (4, 15)}
 FOUND = {
     "glade": ["Somebody was buried with their valuables, and then somebody else thought better of it.", "It's a quiet little plot that isn't on anybody's plan.", "There's a jar of fresh flowers here, and there's nobody about."],

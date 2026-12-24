@@ -14,7 +14,7 @@ When the Integration came, the Southfury fell through its own bed. The bed lande
 | Dungeon | The Pumphouse, 11-14: Nettie Clamp, Number Four, the Blockage, Fizwick Drams, Chief Engineer Grix Fullbore; on heroic, What's in the Tank |
 | Cave | The Long Drop, 10-12: Grandfather Whisker, and everything anybody ever dropped in the river |
 | Rares | 4 |
-| Quests | 23, from Razor Hill and the Crossroads down |
+| Quests | 36, from Razor Hill and the Crossroads down. Riddles, four scripted fights, four things done in the right order, a choice, and a chain that goes to the Crossroads, Orgrimmar, the Quiet Kingdom and home again. Half of them have something to kill or gather in them, and half don't. |
 | Storied items | 18 |
 | Hidden caches | 4 |
 

@@ -602,7 +602,11 @@ def frame_exits(zones, portal_manager, cave_names):
     by_src = {}
     from world.secrets import get_secrets
     secrets = get_secrets()
+    from world import homebrew_zones, mythic
+    dressed = set(mythic.doors()) | {(d[0], *d[1]) for z in homebrew_zones.ZONES.values() for d in z["doors"]}
     for (src, x, y), dest in portal_manager._lookup.items():
+        if (src, x, y) in dressed:
+            continue        # a mythic wing's door and a homebrew zone's bring their own picture (their install_doors), and that's put on last
         if secrets.is_door(src, x, y):
             continue        # a secret door is a room in the wall: no frame, nothing that says "way out"
         by_src.setdefault(src, {}).setdefault(dest[0], []).append((x, y))

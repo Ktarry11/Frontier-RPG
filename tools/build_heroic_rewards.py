@@ -649,6 +649,10 @@ HEROIC_ONLY = {
                                      "The needle's been in the red for so long that it's forgotten there's anywhere else to be.", "gear_epic_fullbores_pressure_gauge"),
     "The Stand-In": ("hb_paper_crown_of_the_stand_in", "Paper Crown of the Stand-In", "head", "armor", "cloth", "haste_caster",
                        "It's paper, and it's painted gold. From the back of the hall you'd never have known.", "gear_epic_paper_crown_of_the_stand_in"),
+    "The Cuckoo, Who's Been Fed": ("hb_wing_it_grew_on_the_way_down", "Wing It Grew on the Way Down", "back", "armor", "cloth", "vanguard",
+                                   "It had about four seconds, and it made very good use of them.", "gear_epic_cloak_of_the_one_that_jumped"),
+    "The Postmaster General": ("hb_hat_with_nobody_in_it", "Hat With Nobody in It", "head", "armor", "leather", "healer",
+                               "It's very well looked after. It nods, sometimes, when you're not wearing it.", "gear_epic_hat_with_nobody_in_it"),
     # the ten dungeons whose last boss had no piece (20 Dec 2026), each on its own HX1 icon (tools/slice_heroic_only_hx1.py)
     "The Marrowmaw": ("hb_marrow_gnawed_bracers", "Marrow-Gnawed Bracers", "wrist", "armor", "mail", "hunter",
                       "The Marrowmaw chewed on these for a while and gave up. The tooth marks go right through the "

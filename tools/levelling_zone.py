@@ -159,8 +159,8 @@ def content(D):
     out_file.write_text(json.dumps({"_notes": f"{D.PARENT}'s rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/{D.KEY}_data.py.", **loot},
                                    indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     env = {**os.environ, "PYTHONPATH": str(ROOT)}
-    for s in ("whole_number_gear.py", "curve_pass.py"):
-        subprocess.run([sys.executable, str(ROOT / "tools" / s)], check=True, stdout=subprocess.DEVNULL, env=env, cwd=ROOT)
+    for s in (["whole_number_gear.py"], ["spread_boss_loot.py", "--write"], ["curve_pass.py"]):
+        subprocess.run([sys.executable, str(ROOT / "tools" / s[0]), *s[1:]], check=True, stdout=subprocess.DEVNULL, env=env, cwd=ROOT)
     print(f"{len(D.ROSTER)} creatures ({len(bossy)} rares and bosses), {len(rows)} items")
     return []
 
@@ -183,8 +183,33 @@ def people(D):
     BS.people(bad)
     if bad:
         return bad
-    print("people: %d created, %d moved" % BS.write_people())
+    made, moved = BS.write_people()
+    path = ROOT / "data/npcs/vendors.json"                      # write_people only stocks a new shop's shelves: the data module has the say here every time
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    for v in doc["vendors"]:
+        if v["vendor_id"] in T["vendors"]:
+            v["sells"] = list(T["vendors"][v["vendor_id"]][7])
+    BS.save("data/npcs/vendors.json", doc)
+    n = elsewhere(D)
+    print(f"people: {made} created, {moved} moved, {n} standing in other places")
     return []
+
+
+def elsewhere(D):
+    """The zone's people who stand on somebody else's map, so its quests can send you there (D.ELSEWHERE)."""
+    p = ROOT / "data/npcs/ambient_npcs.json"
+    doc = json.loads(p.read_text(encoding="utf-8"))
+    by = {r["npc_id"]: r for r in doc["npcs"]}
+    names = {r["name"]: r["npc_id"] for r in doc["npcs"]}
+    for nid, (zone, (x, y), (name, race, gender, var, facing, greet)) in getattr(D, "ELSEWHERE", {}).items():
+        assert names.get(name, nid) == nid, f"{name} is already somebody"
+        rec = dict(npc_id=nid, name=name, zone=zone, x=x, y=y, greeting=greet, gender=gender, race=race, appearance_variant=var, facing=facing)
+        if nid in by:
+            by[nid].update(rec)
+        else:
+            doc["npcs"].append(rec)
+    p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return len(getattr(D, "ELSEWHERE", {}))
 
 
 def Q(qid, title, giver, prefix, lo, hi, desc, objs, accept, done, zone, nxt=None, **engine):
@@ -217,7 +242,61 @@ class _Quests:
         return out
 
 
+def _talk_and_fights(D):
+    """What's wrong with the zone's talks, scripted fights and steps; if nothing is, they're written (data/quests/homebrew_topics.json, quest_fights.json)."""
+    from tools import ashenvale_engine as E
+    from tools.build_tempest_quests import voice_problems
+    bad, reach = [], {}
+    topics, fights = getattr(D, "TOPICS", {}), getattr(D, "FIGHTS", {})
+    for z, m in D.OPEN.items():
+        mod = importlib.import_module("tools." + m)
+        reach[zone_key(z)] = E.reachable_report(mod.build_layout(), mod.START)[2]
+    known = json.loads(CREATURES.read_text(encoding="utf-8"))["creatures"]
+    used = set()
+    for q in D.QUESTS:
+        for o in q["objectives"]:
+            if o["type"] == "dialogue":
+                have = topics.get(q["quest_id"], {})
+                bad += [f"{q['quest_id']}: nobody wrote the answer {t}" for t in o["topics"] if t not in have]
+            if o["type"] == "fight":
+                used.add(o["target"])
+                if o["target"] not in fights:
+                    bad.append(f"{q['quest_id']}: there's no fight called {o['target']}")
+            if o["type"] == "steps":
+                bad += [f"{q['quest_id']}: you can't stand at {s['x']}, {s['y']}" for s in o["spots"] if o["zone"] in reach and (s["x"], s["y"]) not in reach[o["zone"]]]
+                bad += [f"{q['quest_id']}: {p}" for s in o["spots"] for p in voice_problems(s["text"])]
+    for fid, f in fights.items():
+        if tuple(f["at"]) not in reach.get(zone_key(f["zone"]), {tuple(f["at"])}):
+            bad.append(f"{fid}: you can't stand at {f['at']}")
+        bad += [f"{fid}: {n} isn't anybody" for w in f["waves"] for n in w if n not in known]
+        if len(f["between"]) != len(f["waves"]) - 1:
+            bad.append(f"{fid}: {len(f['waves'])} waves want {len(f['waves']) - 1} lines between them")
+        bad += [f"{fid}: {p}" for t in (f["intro"], f["won"], *f["between"]) for p in voice_problems(t)]
+    bad += [f"{f} is a fight that no quest asks for" for f in set(fights) - used]
+    fetching = [q["quest_id"] for q in D.QUESTS if any(o["type"] in ("kill", "fetch", "gather") for o in q["objectives"])]
+    if not 0.45 <= len(fetching) / len(D.QUESTS) <= 0.55:
+        bad.append(f"{len(fetching)} of {len(D.QUESTS)} quests have something to kill or gather, and it's to be about half (docs/place_standard.md, Kyle, 24 Dec 2026: \"50% kill/gather\")")
+    if bad:
+        return bad
+    p = ROOT / "data/quests/homebrew_topics.json"
+    doc = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"_about": "What people say in the homebrew zones' talks (tools/levelling_zone.py). The ids an objective names are the right answers.", "topics": {}}
+    mine = D.PREFIX + "_"
+    doc["topics"] = {k: v for k, v in doc["topics"].items() if not k.startswith(mine)}
+    doc["topics"].update({q: {t: {"label": a, "response": b} for t, (a, b) in ts.items()} for q, ts in topics.items()})
+    p.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    p = ROOT / "data/quests/quest_fights.json"
+    raw = p.read_text(encoding="utf-8")
+    doc = json.loads(raw)
+    doc["fights"] = {k: v for k, v in doc["fights"].items() if not k.startswith(mine)}
+    doc["fights"].update({k: dict(v, objective=k) for k, v in fights.items()})
+    _dump(p, doc, raw)
+    return []
+
+
 def quests(D):
+    bad = _talk_and_fights(D)
+    if bad:
+        return bad
     import build_shattered_reaches_quests as B
     B.SQ, B.OUT = _Quests(D), ROOT / f"data/quests/{D.KEY}.json"
     B.FACTION_BY_GIVER, B.DEFAULT_FACTION = dict(D.FACTIONS), D.DEFAULT_FACTION
@@ -228,6 +307,10 @@ def quests(D):
     if D.DEEPS:
         B.MAPS.update({zone_key(f): (None, None, (D.PARENT, f)) for f in importlib.import_module("tools." + D.DEEPS).FLOORS})
     B.MAPS.update(D.QUEST_MAPS)
+    raw = B.DROPS.read_text(encoding="utf-8")               # what this zone's creatures used to carry for quests that have changed since
+    dd = json.loads(raw)
+    dd["drops"] = {c: kept for c, rows in dd["drops"].items() for kept in [[r for r in rows if not r["item_id"].startswith(D.PREFIX + "q_")]] if kept}
+    B.DROPS.write_text(json.dumps(dd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     audit = B.spec_audit
     B.spec_audit = lambda items: ([], *audit(items)[1:])        # one small zone can't dress every spec twice; the band's other zones do the rest
     rc = B.main()

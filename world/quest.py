@@ -36,6 +36,7 @@ class ObjectiveType(Enum):
     KILL_BOSS = "kill_boss"  # kill a specific named boss (is_boss=True enemy)
     GATHER = "gather"        # hold N of a QuestItem/material in inventory (doesn't consume - see FETCH)
     FETCH = "fetch"          # same as gather, but consumed on turn-in (hand the items over)
+    STEPS = "steps"          # things to do at several spots in order: turn the valves, follow the turtle (QuestObjective.spots)
     EXPLORE = "explore"      # step into a named zone/subzone at least once
     STORY = "story"          # no objective condition - completes immediately on accept,
                               # or is completed externally by a scripted event/cutscene trigger
@@ -58,7 +59,13 @@ class QuestObjective:
 
     def __init__(self, objective_type, target=None, count=1, zone=None,
                  target_x=None, target_y=None, radius=6, alt_targets=None,
-                 topics=None, label=None):
+                 topics=None, label=None, spots=None, wrong=None):
+        #: STEPS-only (24 Dec 2026, Kyle: "Ensure quests have quality and not everything is kill 6 x. Gather 6 x"). [{"x", "y", "text", "r"}] in the order
+        #: they have to be done in, each with what happens when you do it; `wrong` is what happens when you go to one out of turn, and it's back to
+        #: the beginning. With no `wrong`, the order's only the order and nothing's lost.
+        self.spots, self.wrong, self._at_spot = list(spots or []), wrong, None
+        if self.spots:
+            count = len(self.spots)
         self.objective_type = objective_type
         #: Optional authored display name for the target (FETCH/GATHER/DELIVER item names, CRAFT recipe names) -
         #: otherwise display_label() derives one from the id.
@@ -161,6 +168,23 @@ class QuestObjective:
         if topic_id not in self.topics_asked:
             self.topics_asked.append(topic_id)
         return True
+
+    def step_at(self, x, y):
+        """Standing at (x, y): what's said if that did something, or None. Each spot counts once for each time you walk up to it."""
+        on = next((i for i, s in enumerate(self.spots) if (x - s["x"]) ** 2 + (y - s["y"]) ** 2 <= float(s.get("r", 2)) ** 2), None)
+        if on is None or on == self._at_spot:
+            self._at_spot = on
+            return None
+        self._at_spot = on
+        if on == self.progress:
+            self.progress += 1
+            return self.spots[on].get("text") or None
+        if self.wrong and self.progress and on > self.progress:
+            self.progress = 0
+            return self.wrong
+        if self.wrong and not self.progress:
+            return self.wrong
+        return None
 
     def matches_target(self, monster_name):
         """True if a kill of this monster should count toward this

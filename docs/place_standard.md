@@ -81,3 +81,19 @@ it's what's already there made to mean something. It isn't more quests, more peo
   one in ten has a tell a sharp eye can catch, in some zones and not in others. Plenty of odd-looking places have nothing in them, or the trick's learned.
   Nobody tells Kyle which is which.
 - **The order** comes from an audit like the one for interiors, worst first.
+
+## Not too tacky (Kyle, 24 Dec 2026: "Also don't make the zones *TOO* tacky.")
+
+- **A place first, a picture second.** It's a real landscape, with trees and grass and weather that you'd believe, and the drawing is something that you work out from the map. If the drawing's the first thing that you see at eye level, then it's too loud.
+- **One strange thing to a zone.** Everything else in it is ordinary, and takes that one thing seriously.
+- **Quiet colours.** Nothing at full brightness over a big area: no pure red, no blazing gold, no ink-blue stripes. Lay it darker and duller than the texture was drawn.
+- **People aren't there to be funny.** They've got jobs and troubles, and some of them happen to be funny about it. No jokes about droppings and the like. About one creature name in three can be a wink, and the rest are what you'd call the thing if it lived there.
+
+## Quests (Kyle, 24 Dec 2026: "Ensure quests have quality and not everything is kill 6 x. Gather 6 x")
+
+- **About half of a zone's quests have something to kill or gather in them, and about half don't** (Kyle, later the same day: "We still need some kill and gather bro. A mixture!", "50% kill/gather"). `tools/levelling_zone.py` refuses a zone that's outside 45% to 55%. A boss doesn't count towards it.
+- **A kill or gather quest still needs a reason that somebody'd say out loud**, a creature or a plant that belongs to the place, and an ending that's about the person and not the number. Killing something on the way to somewhere else counts, and it's often the best kind.
+- **What to use for the other half**, all of it built: a question with one right answer and three wrong ones that are worth reading (`dialogue`, with `TOPICS`); a fight that somebody's caused, with an entrance and a last line (`fight`, with `FIGHTS`); things to do at several places in the right order, that undo themselves if you get it wrong (`steps`); a choice between two people, where taking one shuts the other (`excludes_quests`); something to carry; something to catch, make or cook; a boss.
+- **The clue's in what they say.** A puzzle can always be worked out from the giver's own words, and it never costs you anything to be wrong.
+- **Send people away.** Every new zone has at least one chain that leaves it, for a neighbour, a city, or another continent, with something in your hands ("Like do a quest chain in the Barrens and then get sent to silverpine with an object"). It ought to end back where it started.
+- The words are `docs/quest_writing_standard.md`'s.
