@@ -694,3 +694,6 @@ add_endgame(CHAINS, T)
 from tools.world_chains_epic import add_epic  # noqa: E402
 
 add_epic(CHAINS, T)
+from tools.world_chains_long import add_long  # noqa: E402
+
+add_long(CHAINS, T)

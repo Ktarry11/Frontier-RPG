@@ -11,6 +11,7 @@ Secrets stay counts and names only here too.
 
 | What was wrong | What fixed it | Guard |
 |---|---|---|
+| Massive quest chains across zones and continents (Kyle: "Like 10+ quest chains for one quest") | Two for level 60. The Long Call is sixteen quests through fourteen zones, drum to drum round the world, and starts with Drummer Hotah at Camp Taurajo. The Man Who Sold the Moon is fifteen quests through thirteen, and starts with Grenna Coalhand at Menethil Harbor. Each ends in a title and one of five item level 68 epics made for it (`tools/world_chains_long.py`) | `tools/qa_world_chains.py` plays both end to end |
 | Small sets (Kyle: "smaller 2 or 3 piece set bonuses", "a healthy mix of gear for each class") | 61 of them, 178 pieces, picked by hand out of what 29 dungeons already drop, Wailing Caverns to sixty: every armour type and every role the whole way up. No new item was needed (`tools/build_dungeon_sets.py`) | `tools/qa_small_sets.py` wears each one; every bonus was set off in a real fight |
 | Haste, crit and dodge from trinkets, relics and enchants landed at ten times what the card said: "60 Haste Rating" gave 60% haste | A worn proc's ratings are turned into percent like the gear's own | Fired and read back: 60 is 6% |
 | Three raid pieces left a burn or a mend that did 1 damage a turn, because it had only a share of your power and the engine skipped it | They work, and every share-of-power proc was sized to be worth wearing | Fired in a fight |

@@ -89,6 +89,8 @@ def own_icon(d, uid, hue, pull=0.5, prefix="gear_epic_", start=None):
     pool = [p for p in sorted((ROOT / "assets/icons/gear").glob("*.png")) if any(re.match(w + r"(_|\d|\.)", p.name) for w in want)]
     if start:                                   # the caller knows which picture it wants
         pool = [ROOT / f"assets/icons/gear/{start}.png"]
+        if not pool[0].exists():                # a letter, a scroll: it lives with the quest or the book pictures
+            pool = sorted((ROOT / "assets/icons").rglob(f"{start}.png"))[:1]
     fresh = [p for p in pool if p.name not in _DRAWN] or pool
     if fresh:
         src = fresh[zlib.crc32(uid.encode()) % len(fresh)]

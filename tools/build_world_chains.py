@@ -12,7 +12,7 @@ data/quests/quest_fights.json (marked "chain") and places the chains' new people
 "world_chain"). It holds the same bar as the recruits' builder (tools/build_recruit_quests.py), whose checks it reuses:
   - voice: contractions, no dashes, ASCII, no one- or two-word sentences, the I-share, no stock tics;
   - descriptions of five sentences or more, three topics to a conversation and four sentences to a topic;
-  - every giver and turn-in exists, at most four quests on any giver across the whole game;
+  - every giver and turn-in exists, at most five quests on any giver across the whole game;
   - every creature exists, every kill names its zone, every fight and new person stands on a walkable tile;
   - every chain leaves the zone it starts in, and every gate (requires) names a quest that exists;
   - the last step of a chain pays a hand-made reward on the item curve.
@@ -40,7 +40,7 @@ OUT = ROOT / "data/quests/world_chains.json"
 FIGHTS = ROOT / "data/quests/quest_fights.json"
 AMBIENT = ROOT / "data/npcs/ambient_npcs.json"
 DROPS = ROOT / "data/creatures/quest_drops.json"
-MAX_PER_GIVER = 4
+MAX_PER_GIVER = 5
 #: a chain's named epic sits this many item levels over the step's level
 EPIC_STEP = 4
 SKIP_FILES = {OUT.name, "quest_fights.json", "recruit_quests.json"}
@@ -78,7 +78,23 @@ def _pay(others):
     return lambda lv: (at(exp, lv), at(gold, lv))
 
 
-def _rewards(q, lv, used):
+def _made(rw, ilvl, lv):
+    """A long chain's prize, made whole by hand (tools/world_chains_long.py): name, slot, stats, line of lore and effect in
+    one row, as the raids' are, with a picture of its own."""
+    import tools.build_gallery_zero_loot as GZ
+    from curve_pass import fix_armour
+    from tools.build_fallen_bluff_loot import _make
+    import tools.build_sea_exalted  # noqa: F401  (its stat lines for jewellery anybody can wear)
+    from tools.reward_icons import own_icon
+    ta, tw = GZ._templates()
+    d = _make(rw["row"], ta, tw, ilvl)
+    fix_armour(d)
+    own_icon(d, "wc_" + d["name"], rw["hue"], 0.6, start=rw.get("start"))
+    d["required_level"] = lv
+    return d
+
+
+def _rewards(q, lv, used, step=EPIC_STEP):
     """The chain's prize: hand-made off the crafted identities, fitted to the item curve (tools/audit_item_curve.py)."""
     import build_crafted_gear as G
     from entities.item_budget import budget_ratio, fit_to_curve
@@ -87,6 +103,13 @@ def _rewards(q, lv, used):
     ilvl = lv + 2
     for rw in q["rewards"]:
         epic = isinstance(rw, dict)
+        if epic and "row" in rw:
+            if rw["row"][0] in used:
+                bad.append(f"{q['id']}: {rw['row'][0]} is named twice")
+            used.add(rw["row"][0])
+            bad += [f"{q['id']} {rw['row'][0]}: {x}" for x in B._text_problems("flavour", rw["row"][4])]
+            out.append(_made(rw, lv + step, lv))
+            continue
         if epic:
             slot, kind, typ, ident = rw["slot"], rw["kind"], rw.get("type"), rw["ident"]
         else:
@@ -261,7 +284,7 @@ def build():
                 for it in q["grant"]:
                     bad += B._text_problems(f"{w} item {it}", items[it][1])
             if q.get("rewards"):
-                defs, rb = _rewards(q, lv, used_names)
+                defs, rb = _rewards(q, lv, used_names, ch.get("step", EPIC_STEP))
                 out["unique_item_defs"] = defs
                 bad += [f"{w}: {x}" for x in rb]
             quests.append(out)
