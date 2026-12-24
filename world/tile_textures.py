@@ -419,6 +419,7 @@ ZONE_BIOME = {
     "Fire Plume Ridge": "mythical_forest",
     "The Long Lodge": "desert", "The Unnamed Shore": "tropical", "The Unfinished Hills": "mythical_forest",
     "The Lantern Provinces": "mythical_forest", "The Moon Road": "mythical_forest", "The Quiet Azeroth": "savanna",
+    "The Stopped Sea": "tropical", "The Long Burning": "desert", "The Grown-Over City": "mythical_forest", "Under the Drag": "desert", "The Red Court": "mythical_forest",
     "The Salt Road": "desert",
     "Cenarion Hold": "desert",
     "The Drowned Dunes": "desert",

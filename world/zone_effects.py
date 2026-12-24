@@ -292,6 +292,15 @@ FIRST_MORNING = {   # the First Morning: too bright, with something always drift
     "glows": {"strength": 0.7},
     "light": {"layer": "light_sun_bloom", "strength": 0.3, "breathe": 0.12},
 }
+LAST_DAY = {        # the Stopped Sea: the sun going down and not getting there, and nothing in the air moving at all
+    "glows": {"strength": 0.9},
+    "light": {"layer": "light_sun_bloom", "strength": 0.42, "breathe": 0.0},
+}
+RED_COURT = {       # the Red Court: dim, still, and a petal coming down every so often
+    "shade": {"layer": "shade_cave_vignette", "strength": 0.2},
+    "weather": [{"layer": "atm_fireflies", "strength": 0.16, "floor": 0.1, "tile": 18, "speed": (2, 9)}],
+    "glows": {"strength": 1.0},
+}
 UNDERCITY = {       # under the ruins: a dark vault lit green by the canals and the cauldrons
     "shade": {"layer": "shade_cave_vignette", "strength": 0.3},
     "glows": {"strength": 0.8},
@@ -300,7 +309,8 @@ UNDERCITY = {       # under the ruins: a dark vault lit green by the canals and 
 
 for _p, _maps, _towns in (
     (LONG_LODGE, ("The Long Lodge",), ()), (FIRST_MORNING, ("The Unnamed Shore", "The Unfinished Hills"), ()),
-    (MOONGLADE, ("The Lantern Provinces", "The Moon Road"), ()),
+    (MOONGLADE, ("The Lantern Provinces", "The Moon Road"), ()), (LAST_DAY, ("The Stopped Sea",), ()), (RED_COURT, ("The Red Court",), ()),
+    (LONG_LODGE, ("Under the Drag",), ()), (FIRST_MORNING, ("The Grown-Over City",), ()),
     (DESERT, ("Valley of Trials", "Durotar", "Southern Thousand Needles", "Badlands North",
              "Badlands South"),
      ("Razor Hill", "Orgrimmar", "Ratchet", "Freewind Post", "Zeppelin Tower", "Kargath")),

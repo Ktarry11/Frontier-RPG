@@ -192,6 +192,10 @@ OUTSIDE = {
 }
 #: the Kharad are always giants (Kyle): npc -> (picture, how much bigger than a person)
 GIANTS = {"cvh_lost_maker": ("kh_mason.png", 2.1)}
+# the ages underneath and the Red Court (tools/caverns_lower_people.py)
+from tools import caverns_lower_people as LP  # noqa: E402
+OUTSIDE.update(LP.PEOPLE)
+GIANTS.update(LP.FIGURES)
 SPEAKS_IN_CAPITALS = {"cvh_lost_maker"}         # the Kharad's voice (as tools/ everywhere): THE OTHERS WILL BE BACK
 STILTED = {"cvl_flint"}                         # Unn doesn't use contractions: nobody had thought of them
 
@@ -204,8 +208,8 @@ def main():
     bad = []
     BS.people(bad)
     bad = [b for b in bad if not any(k in b for k in STILTED)]
-    for mod in (CS, CH, CN, CM, CQ):
-        want, have = set(mod.NPC_POSITIONS), {k for k, v in OUTSIDE.items() if v[0] is mod}
+    for mod in (CS, CH, CN, CM, CQ, *LP.MODULES):
+        want, have = set(mod.NPC_POSITIONS) - {LP.SHOP["vendor_id"]}, {k for k, v in OUTSIDE.items() if v[0] is mod}
         if want != have:
             bad.append(f"{mod.NAME}: roster and layout disagree: {sorted(want ^ have)}")
     for k, v in OUTSIDE.items():
@@ -238,6 +242,14 @@ def main():
             ad["npcs"].append(rec)
             made += 1
     BS.save("data/npcs/ambient_npcs.json", ad)
+    vd = BS.load("data/npcs/vendors.json")
+    old = next((v for v in vd["vendors"] if v["vendor_id"] == LP.SHOP["vendor_id"]), None)
+    if old is None:
+        vd["vendors"].append(dict(LP.SHOP))
+        made += 1
+    else:
+        old.update({k: v for k, v in LP.SHOP.items() if k != "sells"})
+    BS.save("data/npcs/vendors.json", vd)
     print(f"the Caverns: {made} created, {moved} moved ({len(ids)} people and a mailbox)")
     return 0
 

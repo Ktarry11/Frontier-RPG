@@ -2169,7 +2169,8 @@
           "Chimney Gulper",
           "Guardian-Spawn",
           "Gulper Eel",
-          "Ribcage Gulper"
+          "Ribcage Gulper",
+          "Whatever Was Under the Wave"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -2426,17 +2427,16 @@
     },
     {
       "id": "form_ae_city_guard",
-      "name": "Charm of the Academy Cadet",
+      "name": "Charm of the Spire Warden",
       "kind": "form",
-      "price": 1910000,
+      "price": 3120000,
       "rarity": "rare",
-      "blurb": "Walk the map as an Academy Cadet.",
+      "blurb": "Walk the map as a Spire Warden.",
       "effect": {
         "form_id": "form_ae_city_guard",
-        "form_name": "Academy Cadet",
+        "form_name": "Spire Warden",
         "sprite": "assets/creatures/ae_city_guard.png",
         "worn_by": [
-          "Academy Cadet",
           "Ascendant Honour Guard",
           "Spire Warden",
           "Warden-Captain Oris Hale"
@@ -3352,6 +3352,7 @@
           "Bone-Bound Guard",
           "Court Sentinel",
           "Fallen Watcher",
+          "Ivy Guard",
           "Moonguard Sentinel",
           "Shadowsong Sentinel",
           "Unarrived Watchman",
@@ -3902,6 +3903,7 @@
           "Autumn Timber Wolf",
           "Glacial River Wolf",
           "Hoarfrost Wolf",
+          "Moss-Back Wolf",
           "Smoke-Grey Wolf",
           "Winterspring Snow Wolf"
         ]
@@ -4518,7 +4520,8 @@
         "worn_by": [
           "Magister Hawren",
           "Magister Quillfire",
-          "Magister Yvaine"
+          "Magister Yvaine",
+          "The Portrait Painter"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -5449,7 +5452,8 @@
         "worn_by": [
           "Bleached Reef Shark",
           "Isonade Pup",
-          "Reef Shark"
+          "Reef Shark",
+          "Stopped Swordfish"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -5539,6 +5543,7 @@
         "worn_by": [
           "Bargebreaker Crab",
           "Blind Water Crab",
+          "Boat Hermit",
           "Old Greyshell",
           "Scald-Shell Crab",
           "Shadowprey Shore Crab",
@@ -5688,6 +5693,7 @@
           "Lakeshore Crocolisk",
           "Lower Wilds Crocolisk",
           "Murky Crocolisk",
+          "Old Ironjaw",
           "Old Snag-Jaw",
           "Snapjaw Crocolisk",
           "Watering Hole Crocolisk"
@@ -6135,6 +6141,7 @@
         "sprite": "assets/creatures/cs_bloated_toad.png",
         "worn_by": [
           "Lesser Thrumble",
+          "Spore Creeper",
           "Surge-Bloated Toad"
         ]
       },
@@ -7682,7 +7689,8 @@
           "Block-Hauler",
           "Crate-Hauler Construct",
           "Hauling Golem",
-          "Runaway Log-Hauler"
+          "Runaway Log-Hauler",
+          "Rust Walker"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -8953,6 +8961,7 @@
         "form_name": "Waking Rune Golem",
         "sprite": "assets/creatures/cs_rune_golem.png",
         "worn_by": [
+          "Boomstick",
           "Waking Rune Golem"
         ]
       },
@@ -9217,6 +9226,7 @@
         "form_name": "Seam Bat",
         "sprite": "assets/creatures/cs_shardlight_bat.png",
         "worn_by": [
+          "Collared Mosquito",
           "Seam Bat"
         ]
       },
@@ -9511,6 +9521,7 @@
         "sprite": "assets/creatures/cs_stormcrest_gull.png",
         "worn_by": [
           "Breakwater Gull",
+          "Clockwing Gull",
           "Stormcrest Gull",
           "Timberyard Gull"
         ]
@@ -9621,24 +9632,23 @@
     },
     {
       "id": "form_cs_thorn_bramble",
-      "name": "Charm of the Maze Bramble",
+      "name": "Charm of the Rose Wall",
       "kind": "form",
-      "price": 420000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as Maze Bramble. Nobody sells this one.",
+      "price": 2850000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Rose Wall.",
       "effect": {
         "form_id": "form_cs_thorn_bramble",
-        "form_name": "Maze Bramble",
+        "form_name": "Rose Wall",
         "sprite": "assets/creatures/cs_thorn_bramble.png",
         "worn_by": [
-          "Maze Bramble"
+          "Maze Bramble",
+          "Rose Wall"
         ]
       },
-      "icon_id": "col_charm_beast",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_cs_thorn_bramble",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_cs_thornback_hedgehog",
@@ -9932,6 +9942,7 @@
         "form_name": "Gust Sprite",
         "sprite": "assets/creatures/cs_wind_sprite.png",
         "worn_by": [
+          "Gust Left Over",
           "Gust Sprite"
         ]
       },
@@ -12461,7 +12472,8 @@
         "form_name": "King Gordok",
         "sprite": "assets/creatures/dm_boss_gordok.png",
         "worn_by": [
-          "King Gordok"
+          "King Gordok",
+          "The Foreman Who Dug Down"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12613,6 +12625,7 @@
         "form_name": "Stomper Kreeg",
         "sprite": "assets/creatures/dm_boss_kreeg.png",
         "worn_by": [
+          "Drill Sergeant Vorka",
           "Stomper Kreeg"
         ]
       },
@@ -13014,6 +13027,7 @@
         "form_name": "Ghost of the Herd",
         "sprite": "assets/creatures/dm_ghost_kodo.png",
         "worn_by": [
+          "Fern Kodo",
           "Ghost of the Herd"
         ]
       },
@@ -13129,7 +13143,8 @@
         "sprite": "assets/creatures/dm_grunt.png",
         "worn_by": [
           "Dragonmaw Grunt",
-          "Dragonmaw Scout"
+          "Dragonmaw Scout",
+          "Fevered Digger"
         ]
       },
       "icon_id": "col_charm_dragonkin",
@@ -13186,6 +13201,7 @@
         "form_name": "Recovered Patient",
         "sprite": "assets/creatures/dm_noble_general.png",
         "worn_by": [
+          "First Mate Corrigan",
           "Recovered Patient",
           "The General at Supper"
         ]
@@ -13207,6 +13223,7 @@
         "sprite": "assets/creatures/dm_noble_host.png",
         "worn_by": [
           "Fever-Bright Footman",
+          "Silver-Fingered Steward",
           "The Host at Supper"
         ]
       },
@@ -13458,7 +13475,8 @@
         "sprite": "assets/creatures/doomguard_1.png",
         "worn_by": [
           "Darkwhisper Doomguard",
-          "Doomguard Sentinel"
+          "Doomguard Sentinel",
+          "Toll Collector"
         ]
       },
       "icon_id": "col_charm_demon",
@@ -14289,6 +14307,7 @@
         "form_name": "Three-Age Wolf",
         "sprite": "assets/creatures/dw_three_age_wolf.png",
         "worn_by": [
+          "Red Glass Hound",
           "Three-Age Wolf"
         ]
       },
@@ -14308,6 +14327,7 @@
         "form_name": "Tumour Wolf",
         "sprite": "assets/creatures/dw_tumour_wolf.png",
         "worn_by": [
+          "Her Second-Best Hound",
           "Tumour Wolf"
         ]
       },
@@ -14649,6 +14669,7 @@
         "sprite": "assets/creatures/elemental_fire_2.png",
         "worn_by": [
           "Burning Grass Elemental",
+          "Chained Flame",
           "Cinderfang",
           "Cinderjaw Skitterling",
           "Flame Elemental",
@@ -14684,6 +14705,7 @@
           "Scorch Flamewalker",
           "Scoria Fire Elemental",
           "The Ash-Flow",
+          "The Sunset's Own",
           "Volchan"
         ]
       },
@@ -14713,7 +14735,8 @@
           "Rising Inferno",
           "Slagborn Elemental",
           "Smokeveil",
-          "Smoldar"
+          "Smoldar",
+          "The Last Bonfire"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -14738,6 +14761,7 @@
           "Meltwater Elemental",
           "Meltwater Spirit",
           "Rime Elemental",
+          "Sea-Glass Swimmer",
           "Spraywater Elemental",
           "Steam Wisp",
           "The Clockwork",
@@ -16424,6 +16448,7 @@
           "Fel Pup",
           "Felstalker",
           "Hollow Felhound",
+          "Old Kennel Hound",
           "Pack-Alpha Cinderhound",
           "Pit Lord Emissary",
           "Scorch Hound",
@@ -16745,6 +16770,7 @@
         "form_name": "Grimbark the Chained",
         "sprite": "assets/creatures/fw_boss_corrupted_ancient.png",
         "worn_by": [
+          "Employee of the Age",
           "Grimbark the Chained"
         ]
       },
@@ -16792,17 +16818,18 @@
     },
     {
       "id": "form_fw_boss_hold_warden",
-      "name": "Charm of Hold-Warden Gorvash",
+      "name": "Charm of the Wine-Fed Alderman",
       "kind": "form",
-      "price": 5320000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Hold-Warden Gorvash, which most people only ever see at the end of a dungeon.",
+      "price": 2960000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Wine-Fed Alderman.",
       "effect": {
         "form_id": "form_fw_boss_hold_warden",
-        "form_name": "Hold-Warden Gorvash",
+        "form_name": "Wine-Fed Alderman",
         "sprite": "assets/creatures/fw_boss_hold_warden.png",
         "worn_by": [
-          "Hold-Warden Gorvash"
+          "Hold-Warden Gorvash",
+          "Wine-Fed Alderman"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -17072,6 +17099,7 @@
         "worn_by": [
           "Hask'zar the Scarred",
           "Jaedenar Doomguard",
+          "The Inspector of Hedges",
           "Vathrax the Gatebreaker"
         ]
       },
@@ -17157,7 +17185,8 @@
           "Felguard Sentry",
           "Jaedenar Felguard",
           "Ma'kesh the Unbound",
-          "Seal-Breaker Felguard"
+          "Seal-Breaker Felguard",
+          "Street Constable, Second Class"
         ]
       },
       "icon_id": "col_charm_demon",
@@ -17243,6 +17272,7 @@
           "Felbrand Infernal",
           "Gorge Infernal",
           "Jaedenar Infernal",
+          "Paving Infernal",
           "Pyrrhax the Fallen Star"
         ]
       },
@@ -17389,6 +17419,7 @@
         "form_name": "Coven Trickster",
         "sprite": "assets/creatures/fw_satyr_trickster.png",
         "worn_by": [
+          "Academy Cadet",
           "Coven Trickster",
           "Haldarr Trickster",
           "Jadefire Trickster"
@@ -17411,6 +17442,7 @@
         "sprite": "assets/creatures/fw_toxic_ooze.png",
         "worn_by": [
           "Seepage Ooze",
+          "Seepwater Ooze",
           "The Bloodvenom Rot"
         ]
       },
@@ -17663,6 +17695,7 @@
         "worn_by": [
           "Bickersnatch Repossessor",
           "Gearjaw",
+          "Old Two-Lamps",
           "Venture Co. Overseer"
         ]
       },
@@ -17683,6 +17716,7 @@
         "sprite": "assets/creatures/goblin_sapper_1.png",
         "worn_by": [
           "Bickersnatch Bailiff",
+          "Lamp Thief",
           "Venture Co. Miner",
           "Venture Co. Oil Driller",
           "Venture Co. Tinkerer"
@@ -19661,6 +19695,7 @@
         "form_name": "Dreadmist Imp",
         "sprite": "assets/creatures/imp_2.png",
         "worn_by": [
+          "Broom Imp",
           "Dread Imp",
           "Dreadmist Imp",
           "Fel Imp",
@@ -23136,7 +23171,8 @@
           "Lord Godfrey's Remnant",
           "Lord Nightmare",
           "Lord Pythas",
-          "Lord Serpentis"
+          "Lord Serpentis",
+          "The Man Who Was Late to Dinner"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -23684,6 +23720,7 @@
           "Greywood Nightsaber",
           "Hillcrest Stalker",
           "Nightpelt Panther",
+          "Rust-Red Stalker",
           "Sunscale Stalker",
           "The Old Jaguar",
           "Venom Stalker"
@@ -24223,6 +24260,7 @@
         "sprite": "assets/creatures/pl_darrowshire_ghost.png",
         "worn_by": [
           "Darrowshire Spirit",
+          "Drowned Lamplighter",
           "Ghostly Citizen",
           "The Dalson Ghost",
           "The Man With the List"
@@ -24246,6 +24284,7 @@
         "worn_by": [
           "Gate Death Knight",
           "Gatekeeper Vorthas",
+          "Lacquered Guard",
           "Marduk Blackpool"
         ]
       },
@@ -25940,6 +25979,7 @@
         "worn_by": [
           "Bilge Rat",
           "Crypt Rat Swarm",
+          "Drag Rat",
           "Grave Rat",
           "Grotto Rat",
           "Plagued Rat",
@@ -25970,6 +26010,7 @@
           "Bilge Rat Swarm",
           "Cave Skitterer",
           "Gorged Larva",
+          "Grandfather Rat",
           "Hulk Rat",
           "Marsh Skimmer",
           "Old Mudfather",
@@ -29447,7 +29488,8 @@
         "worn_by": [
           "Jandice Barov",
           "Lady Ermina Vael",
-          "Lady Much Better"
+          "Lady Much Better",
+          "The Lady Who Wore the Same Red"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -29513,17 +29555,18 @@
     },
     {
       "id": "form_scholo_boss_noble_lady",
-      "name": "Charm of The Best Dancer",
+      "name": "Charm of the Lady-in-Waiting",
       "kind": "form",
-      "price": 4270000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Best Dancer, which most people only ever see at the end of a dungeon.",
+      "price": 2570000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Lady-in-Waiting.",
       "effect": {
         "form_id": "form_scholo_boss_noble_lady",
-        "form_name": "The Best Dancer",
+        "form_name": "Lady-in-Waiting",
         "sprite": "assets/creatures/scholo_boss_noble_lady.png",
         "worn_by": [
           "Lady Illucia Barov",
+          "Lady-in-Waiting",
           "The Best Dancer"
         ]
       },
@@ -29533,19 +29576,20 @@
     },
     {
       "id": "form_scholo_boss_noble_lord",
-      "name": "Charm of Founder Casimir Ardenne",
+      "name": "Charm of the Oxblood Courtier",
       "kind": "form",
-      "price": 1610000,
+      "price": 2440000,
       "rarity": "rare",
-      "blurb": "Walk the map as Founder Casimir Ardenne, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as an Oxblood Courtier.",
       "effect": {
         "form_id": "form_scholo_boss_noble_lord",
-        "form_name": "Founder Casimir Ardenne",
+        "form_name": "Oxblood Courtier",
         "sprite": "assets/creatures/scholo_boss_noble_lord.png",
         "worn_by": [
           "Founder Casimir Ardenne",
           "Lord Alexei Barov",
-          "Lord Verrin, Who Feels Marvellous"
+          "Lord Verrin, Who Feels Marvellous",
+          "Oxblood Courtier"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30697,6 +30741,7 @@
         "worn_by": [
           "Brine Crawler",
           "Brine Spur Crab",
+          "Foam-Shell Crab",
           "Shell-Picker Crab",
           "Sinkhole Crab",
           "Spur Crab"
@@ -35941,7 +35986,8 @@
         "form_name": "Kennel Felhound",
         "sprite": "assets/creatures/taf_kennel_felhound.png",
         "worn_by": [
-          "Kennel Felhound"
+          "Kennel Felhound",
+          "Somebody's Good Dog"
         ]
       },
       "icon_id": "col_charm_demon",
@@ -37826,6 +37872,7 @@
           "Bloodpetal Lasher",
           "Bloodpetal Snapper",
           "Lamplit Bloodpetal",
+          "Strangler Bloom",
           "The Vinemother"
         ]
       },
@@ -39429,7 +39476,8 @@
         "sprite": "assets/creatures/vy_storm_hawk.png",
         "worn_by": [
           "Bastion Stoop-Hawk",
-          "Spire Storm-Hawk"
+          "Spire Storm-Hawk",
+          "The Same Seagull"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -40478,6 +40526,7 @@
         "sprite": "assets/creatures/wt_bark_lizard.png",
         "worn_by": [
           "Bark Lizard",
+          "Blind Cave Lurker",
           "Mossback Skink",
           "Terrace Skink",
           "Windscour Skink"
@@ -41158,6 +41207,7 @@
         "sprite": "assets/creatures/wt_wyvern.png",
         "worn_by": [
           "Cloudtop Wyvern",
+          "Roost Wyvern",
           "Stormcrest",
           "Stormstruck Wyvern"
         ]
@@ -41178,7 +41228,8 @@
         "form_name": "Old Charwing",
         "sprite": "assets/creatures/wt_wyvern_matriarch.png",
         "worn_by": [
-          "Old Charwing"
+          "Old Charwing",
+          "The Queen of the Roost"
         ]
       },
       "icon_id": "col_charm_wolf",

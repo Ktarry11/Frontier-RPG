@@ -364,6 +364,7 @@ ZONE_BACKGROUND = {
     # --- the Caverns of Time (docs/caverns_of_time_brief.md): the game's own until sheets CG-A to CG-C are cut
     "The Long Lodge": "dark_dungeon", "The Unnamed Shore": "jungle", "The Unfinished Hills": "mountain",
     "The Lantern Provinces": "fantasy_forest", "The Moon Road": "mg_empty_glade", "The Quiet Azeroth": "savanna",
+    "The Stopped Sea": "coast", "The Long Burning": "fw_demon_wastes", "The Grown-Over City": "jungle", "Under the Drag": "cave_warm", "The Red Court": "scarlet_cathedral",
     "Cenarion Hold": "desert",
     "The White Pans": "salt_flat",
     "The Listening Posts": "hive",

@@ -32,10 +32,13 @@ B.MAPS = {
     SQ.SHORE: ("tools.handbuilt_caverns_shore", "START", ("The Unnamed Shore",)), SQ.HILLS: ("tools.handbuilt_caverns_hills", "START", ("The Unfinished Hills",)),
     SQ.LANTERN: ("tools.handbuilt_caverns_lantern", "START", ("The Lantern Provinces",)), SQ.ROAD: ("tools.handbuilt_caverns_moonroad", "START", ("The Moon Road",)),
     SQ.QUIET: ("tools.handbuilt_caverns_quiet", "START", ("The Quiet Azeroth",)),
+    SQ.LOWER.SEA: ("tools.handbuilt_caverns_stopped", "START", ("The Stopped Sea",)), SQ.LOWER.BURN: ("tools.handbuilt_caverns_burning", "START", ("The Long Burning",)),
+    SQ.LOWER.GROWN: ("tools.handbuilt_caverns_grown", "START", ("The Grown-Over City",)), SQ.LOWER.UNDER: ("tools.handbuilt_caverns_under", "START", ("Under the Drag",)),
+    SQ.LOWER.COURT: ("tools.handbuilt_caverns_redcourt", "START", ("The Red Court",)),
 }
 B.CAVES = set()
-B.HUB_SHARE = 0.4         # the ages are places you go and stand in, so the people out in them give more than half
-FINALE_ILVL, EPIC_ILVL = 66, 69
+B.HUB_SHARE = 0.35        # the ages are places you go and stand in, so the people out in them give more than half
+FINALE_ILVL, LOWER_ILVL, EPIC_ILVL = 66, 67, 69
 HUES = (0.09, 0.98, 0.62, 0.78, 0.36)
 
 _voice = B.voice_problems
@@ -55,7 +58,8 @@ def finales():
     by = {q["quest_id"]: q for q in d["quests"]}
     ta, tw = GZ._templates()
     n = 0
-    for qid, rows, ilvl, rarity in [(q, r, FINALE_ILVL, "rare") for q, r in SQ.FINALES.items()] + [(*SQ.EPIC_FINALE, EPIC_ILVL, "epic")]:
+    for qid, rows, ilvl, rarity in [(q, r, FINALE_ILVL, "rare") for q, r in SQ.FINALES.items()] + [
+            (q, r, LOWER_ILVL, "rare") for q, r in SQ.LOWER_FINALES.items()] + [(*e, EPIC_ILVL, "epic") for e in SQ.EPIC_FINALES]:
         items = []
         for i, row in enumerate(rows):
             it = _make((*row, None), ta, tw, ilvl)

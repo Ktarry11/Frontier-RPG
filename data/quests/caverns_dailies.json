@@ -331,6 +331,229 @@
         "giver": "cvl_silver",
         "kind": "wild"
       }
+    },
+    {
+      "quest_id": "lhd_one_more_minute",
+      "title": "One More Minute",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "stopped_sea",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Selwen's been walking up and down that beach since breakfast. She says there's a new one on the gold road, down by the end. She thinks that it was a fisherman. They come out to see it, and it's so pretty, and they mean to go home. I know something about that. Go down past the hills, and see to the Swimmers and to the poor wet lads by the lighthouse. Keep your feet moving the whole time. I'll be counting the minutes up here for you, and I'll shout if you're late.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sea-Glass Swimmer",
+          "count": 6,
+          "zone": "stopped_sea",
+          "label": "Sea-Glass Swimmers in The Stopped Sea"
+        },
+        {
+          "type": "kill",
+          "target": "Drowned Lamplighter",
+          "count": 4,
+          "zone": "stopped_sea",
+          "label": "Drowned Lamplighters in The Stopped Sea"
+        }
+      ],
+      "accept_text": "Don't sit down, not even to do up a boot.",
+      "turn_in_text": "You weren't late. I'd got my hand on the rope, though. We've got a rope now, it was Hallaya's idea.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "glass"
+      }
+    },
+    {
+      "quest_id": "lhd_short_on_the_quota",
+      "title": "Short on the Quota",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "long_burning",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Korrin's got it all written down. They've got a book, and in the book there's a number, and when they haven't reached the number they go into the Old Quarter and they get it there. So every time you knock one of them over on the road there's a door that doesn't get kicked in. I had to have it explained to me twice. In my day, when demons came, you knew what they were for. Take ten of them off the road, and we'll see how they like filling in the form for that.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Street Constable, Second Class",
+          "count": 6,
+          "zone": "long_burning",
+          "label": "Street Constables in The Long Burning"
+        },
+        {
+          "type": "kill",
+          "target": "Toll Collector",
+          "count": 4,
+          "zone": "long_burning",
+          "label": "Toll Collectors in The Long Burning"
+        }
+      ],
+      "accept_text": "If they start to read you a regulation then hit them before the end of it.",
+      "turn_in_text": "He says that there was a supper on somebody's step last night, with six chairs out. There were six of them! That's what we did today.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "legion"
+      }
+    },
+    {
+      "quest_id": "lhd_the_watch_is_kept",
+      "title": "The Watch Is Kept",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "grown-over_city",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I was a captain, and a captain walks the wall at night and has a word with everybody on it. There's nobody left to do that for those guards of theirs. They've stood there for two hundred years, and nobody's told them that they did it well. The Walkers are only machines, and I feel sorry for them as well. Go in by the front gate. Relieve them, one at a time. If you can bear to, then tell them that it was a quiet night.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ivy Guard",
+          "count": 6,
+          "zone": "grown-over_city",
+          "label": "Ivy Guards in The Grown-Over City"
+        },
+        {
+          "type": "kill",
+          "target": "Rust Walker",
+          "count": 4,
+          "zone": "grown-over_city",
+          "label": "Rust Walkers in The Grown-Over City"
+        }
+      ],
+      "accept_text": "Square your shoulders when you do it. They'll notice if you slouch.",
+      "turn_in_text": "It was a quiet night. That's what you said to them, isn't it? I used to love to be told that.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "ghosts"
+      }
+    },
+    {
+      "quest_id": "lhd_keep_the_lamps_lit",
+      "title": "Keep the Lamps Lit",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "under_the_drag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Rekka's asked me, and she never asks. She won't go down there herself, and she won't say why, but she's heard that there's trouble on Lamp Street, and she's been sharpening the same knife since the morning. It's the thieves on the Long Stair, and it's those lads who can't stop digging. See to both. When you come back, tell me how the street looked, and say it loudly, so that anybody who might be standing behind that post can hear you.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lamp Thief",
+          "count": 6,
+          "zone": "under_the_drag",
+          "label": "Lamp Thieves in Under the Drag"
+        },
+        {
+          "type": "kill",
+          "target": "Fevered Digger",
+          "count": 4,
+          "zone": "under_the_drag",
+          "label": "Fevered Diggers in Under the Drag"
+        }
+      ],
+      "accept_text": "Bring back a loaf if you can. I'm told that the bread's good, by somebody who wouldn't tell me how she knew.",
+      "turn_in_text": "And it was all lit up, was it, all the way down? That's good to hear. I only ask for my own interest. There's no one behind that post.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "drag"
+      }
+    },
+    {
+      "quest_id": "lhd_an_untidy_house",
+      "title": "An Untidy House",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "red_court",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "He's had an idea, and he's been laughing about it on his own for an hour. She can't bear a mess. So he'd like somebody to go down to the Court every day at about the same time and make one. That's all it is. He says that it needn't be a big one. A few of the courtiers on the floor, and some of the ladies, and a hound or two through a hedge. Then she'll have to have it cleaned up, and it'll be nice again, and she'll know that you're coming back tomorrow.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Oxblood Courtier",
+          "count": 5,
+          "zone": "red_court",
+          "label": "Oxblood Courtiers in The Red Court"
+        },
+        {
+          "type": "kill",
+          "target": "Lady-in-Waiting",
+          "count": 4,
+          "zone": "red_court",
+          "label": "Ladies-in-Waiting in The Red Court"
+        },
+        {
+          "type": "kill",
+          "target": "Red Glass Hound",
+          "count": 4,
+          "zone": "red_court",
+          "label": "Red Glass Hounds in The Red Court"
+        }
+      ],
+      "accept_text": "Wipe your feet when you leave, not when you go in.",
+      "turn_in_text": "He's written down the time. He's going to have us do it four minutes later tomorrow, so that she'll sit there and wait for it.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "court"
+      }
+    },
+    {
+      "quest_id": "lhd_off_the_washing",
+      "title": "Off the Washing",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "red_court",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Isolde sent us a tablecloth. It was wrapped in brown paper, and there wasn't a note with it. It's perfectly white. Hallaya's put it on the long table, and nobody's dared to eat off it. There's a woman down there who's managed to get one clean, after all this time, and I'd like her to manage it again. Clear those whining things away from her washing line, and the guards that stand and watch her do it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Collared Mosquito",
+          "count": 8,
+          "zone": "red_court",
+          "label": "Collared Mosquitoes in The Red Court"
+        },
+        {
+          "type": "kill",
+          "target": "Lacquered Guard",
+          "count": 4,
+          "zone": "red_court",
+          "label": "Lacquered Guards in The Red Court"
+        }
+      ],
+      "accept_text": "Don't touch the sheets, whatever happens. Don't even brush by them.",
+      "turn_in_text": "I've moved the salt off it, and I've told Snib that if he puts his elbows on it then I'll have them off him.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "court"
+      }
     }
   ]
 }

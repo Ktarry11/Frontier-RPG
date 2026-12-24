@@ -29,10 +29,10 @@ BAKED_DIR = "assets/tiles/caverns/baked_quiet"
 NAME = "The Quiet Azeroth"
 W, H = 210, 180
 
-DOORS = {(104, 174): ("The Long Lodge", (104, 169))}
+DOORS = {(104, 174): ("The Long Lodge", (104, 169)), (158, 6): ("The Grown-Over City", (158, 11))}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items()}
 ARRIVALS = [a for _d, a in DOORS.values()]
-LATER_PORTALS = {(158, 6): "Old Orgrimmar"}
+LATER_PORTALS = {}
 START = (104, 169)
 _B = "barrens/grass/"
 SHEET = K.sheet(
