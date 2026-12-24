@@ -127,6 +127,7 @@ def all_achievements():
     for n, title in ((5, None), (15, "the Delver"), (30, "the Unbroken")):
         _a(out, f"dungeons_{n}", "Dungeons", f"{n} Dungeons Cleared", f"Clear {n} different dungeons.",
            "rare", n, ("dungeons",), title)
+    _raid_achievements(out)
     # BONDS
     for n, title in ((1, None), (5, None), (10, None), (25, "the Well Liked"), (50, None), (100, "the Beloved")):
         _a(out, f"friends_{n}", "Companions", f"{n} {'Friend' if n == 1 else 'Friends'}",
@@ -581,6 +582,50 @@ def _unmapped(out):
                 "Hunter of Originals" if n == every else None)
 
 
+#: the mounts only a raid's bosses carry (tools/build_collection.py RAID_MOUNTS, the ones that don't need a heroic run)
+RAID_MOUNT_IDS = ("unhinged", "shade_of_the_hush", "caged_thunder", "eclipse_kodo", "least_coil", "red_glass_destrier",
+                  "wolf_that_fell_upward")
+
+
+def _raid_achievements(out):
+    """RAIDS (24 Dec 2026): each raid, the leviathans and the Seven Under the Lodge cleared, and cleared with nobody
+    down; a few for one boss; and the mounts only they carry. A raid boss counts once, whichever week it was."""
+    from world.atlas import raid_runs
+    try:
+        runs = [r for r in raid_runs() if r["bosses"]]
+    except Exception:          # noqa: BLE001
+        runs = []
+    for r in runs:
+        slug, name, nb = _slug(r["run"]), r["run"], len(r["bosses"])
+        the = name[0].lower() + name[1:] if name.startswith("The ") else name
+        who = f"all of {the}" if "seven" in slug else f"all {nb} bosses of {the}"
+        _a(out, f"raid_clear_{slug}", "Raids", f"Cleared: {name}",
+           f"Beat {who}. It doesn't have to be in one week.", "epic", nb, ("raid", name))
+        _a(out, f"raid_flawless_{slug}", "Raids", f"Everyone Came Home: {name}",
+           f"Beat {who} with nobody in your party down when each one falls.", "legendary", nb,
+           ("raid_flawless", name))
+    if runs:
+        _a(out, "raid_count_1", "Raids", "Bigger Than a Dungeon", "Clear any raid.", "epic", 1, ("raids_cleared",), "the Raider")
+        _a(out, "raid_count_all", "Raids", "Nothing Left Standing", f"Clear all {len(runs)} raids.", "legendary", len(runs),
+           ("raids_cleared",), "the Last One Standing")
+    for aid, name, blurb, boss, title in (
+            ("raid_boss_cairne", "Rest Now, Old Bull", "Beat Cairne Bloodhoof on the Fallen Bluff.",
+             "Cairne Bloodhoof, Unmade", "Who Climbed the Bluff"),
+            ("raid_boss_champion", "She Expected More", "Beat Morrigan's Champion.", "Morrigan's Champion",
+             "Morrigan's Disappointment"),
+            ("raid_boss_thrundvar", "Full at Last", "Beat Thrundvar in the Underforge of the First House.",
+             "Thrundvar, the Engine That Hungers", None),
+            ("raid_boss_tethys", "Only a Shadow", "Beat the Shadow of Tethys in the Sunless Call.", "Shadow of Tethys",
+             None),
+            ("raid_boss_hinge", "Left the Door Open", "Beat the Hinge in Gallery Zero.", "The Hinge", None)):
+        _a(out, aid, "Raids", name, blurb, "epic" if title is None else "legendary", 1, ("raid_boss", boss), title)
+    n = len(RAID_MOUNT_IDS)
+    _a(out, "raid_mounts_1", "Raids", "It Followed Me Home", "Learn a mount that only a raid boss carries.", "epic", 1,
+       ("raid_mounts",))
+    _a(out, "raid_mounts_all", "Raids", "The Strangest Stable", f"Learn all {n} mounts that only raid bosses carry.",
+       "legendary", n, ("raid_mounts",), "the Stablemaster of Terrible Things")
+
+
 def _challenges(out, runs):
     """CHALLENGES (Kyle: "challenges / harder achievements are good too"): feats you have to go out of your way for.
     Flawless means nobody in the party is down when the boss falls; alone means nobody but you."""
@@ -779,6 +824,20 @@ def progress(a, player=None, party=None):
             run = next((r for r in catalogue() if r["run"] == m[1]), None)
             rec = record()
             return sum(1 for b in bosses_for(run, m[2]) if rec.has_killed(b, m[2]))
+        if k in ("raid", "raid_flawless"):
+            from world.atlas import raid_runs, record
+            run = next((r for r in raid_runs() if r["run"] == m[1]), None)
+            rec = record()
+            has = rec.has_killed if k == "raid" else rec.has_flawless
+            return sum(1 for b in (run or {}).get("bosses", []) if has(b, "normal") or has(b, "heroic"))
+        if k == "raids_cleared":
+            return sum(1 for aid in _ids_with("raid_clear_") if done(aid))
+        if k == "raid_boss":
+            from world.atlas import record
+            return 1 if record().has_killed(m[1], "normal") or record().has_killed(m[1], "heroic") else 0
+        if k == "raid_mounts":
+            from world.collection import learned
+            return sum(1 for x in RAID_MOUNT_IDS if learned(x))
         if k == "dungeons":
             return sum(1 for aid in _ids_with("dungeon_") if done(aid))
         if k == "bond":
@@ -1031,6 +1090,8 @@ def earned_line(a):
 #: the picture on a card with no set piece to show, by what it measures (the town's interior art)
 ART = {"zone": "ip_map_table", "stories": "ip_book_stall", "level": "ip_armour_display", "prof": "ip_anvil",
        "prof_count": "ip_engineer_bench", "dungeon": "ip_dragon_skull", "dungeons": "ip_weapon_mount",
+       "raid": "ip_dragon_skull", "raid_flawless": "ip_shield_wall", "raids_cleared": "ip_weapon_mount",
+       "raid_boss": "ip_weapon_rack", "raid_mounts": "ip_saddle_stand",
        "bond": "ip_tea_table", "exalted": "ip_tapestry", "col": "ip_trophy_cabinet", "town_rank": "ip_globe",
        "settlers": "ip_bed_double", "buildings": "ip_carpenter_bench", "raids": "ip_weapon_rack",
        "seasons": "ip_crystal_lamp", "game": "ip_lute_stand", "games_all": "ip_trophy_cabinet",
@@ -1080,7 +1141,7 @@ def art_of(a):
 
 
 # ---------------------------------------------------------------------- for the Collection's tab
-CATS = ["Zones", "Quest Chains", "Dungeons", "Callboards", "Challenges", "Exploring", "Secrets", "Character", "Professions", "Companions", "Factions",
+CATS = ["Zones", "Quest Chains", "Dungeons", "Raids", "Callboards", "Challenges", "Exploring", "Secrets", "Character", "Professions", "Companions", "Factions",
         "Mounts", "Collection", "Your Town", "The Unmapped"]
 
 

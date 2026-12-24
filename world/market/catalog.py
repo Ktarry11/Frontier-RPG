@@ -256,7 +256,45 @@ def _raw_sources():
                 ok.add(row[k])
     if "nexus_crystal" in materials():
         ok.add("nexus_crystal")
+    ok.update(_crafting_drops())
     return ok
+
+
+#: dropped materials that are a stall's money, not goods (the Mulgore barter stalls)
+BARTER = {"eclipse_scrap"}
+
+
+@lru_cache(maxsize=1)
+def _crafting_drops():
+    """The materials particular creatures carry (data/creatures/quest_drops.json) that a recipe asks for: Silithus's
+    amber and glass, Un'Goro's crystals and tar, Dire Maul's gilt. The ones only a quartermaster wants (scourgestones,
+    headdress feathers) aren't goods, nor is anything only a hidden creature drops (24 Dec 2026)."""
+    try:
+        from world.hidden_zones import creature_kinds
+        hidden = set(creature_kinds())
+    except Exception:
+        hidden = set()
+    used = {i for _p, _rid, r in recipes() for i in (r.get("inputs") or {})}
+    out = set()
+    for creature, rows in (_load("data/creatures/quest_drops.json").get("drops") or {}).items():
+        if creature in hidden:
+            continue
+        for row in rows:
+            mid = row.get("item_id")
+            if row.get("category") == "material" and mid in used and mid not in BARTER:
+                out.add(mid)
+    return out
+
+
+#: loot from this item level up is earned (raids, leviathans, the great bosses outside, the level 60 dungeons)
+EARNED_LEVEL = 69
+
+
+@lru_cache(maxsize=1)
+def _raid_creatures():
+    d = _load("data/creatures/creatures.json")
+    return {n for n, c in (d.get("creatures") or d).items()
+            if isinstance(c, dict) and (c.get("raid") or c.get("raid_boss") or c.get("raid_page"))}
 
 
 @lru_cache(maxsize=1)
@@ -779,12 +817,13 @@ def _add_gear(out):
             add(it, "epic_" + bucket, 0.02, 0.06)
     # dungeon and rare loot, from open-world bosses and rares only
     from entities.boss_loot import _item_from_def
+    raiders = _raid_creatures()
     for path in sorted((ROOT / "data/loot").glob("*.json")):
         if path.name in ("epic_drops.json",) or "hidden" in path.name:
             continue
         doc = _load(f"data/loot/{path.name}")
         for boss, rows in doc.items():
-            if boss.startswith("_") or boss in hidden_creatures or not isinstance(rows, list):
+            if boss.startswith("_") or boss in hidden_creatures or boss in raiders or not isinstance(rows, list):
                 continue
             for row in rows:
                 if not isinstance(row, dict):
@@ -793,6 +832,9 @@ def _add_gear(out):
                 try:
                     it = _item_from_def(row)
                 except Exception:
+                    continue
+                # Kyle: "we dont want AH as just a free way to instantly gear up with no effort"
+                if int(getattr(it, "item_level", 0) or 0) >= EARNED_LEVEL:
                     continue
                 it.item_id = "boss_" + _slug(boss) + "_" + _slug(row.get("name", "x"))
                 add(it, "dungeon", 0.025, 0.08 if it.rarity == "epic" else 0.15)

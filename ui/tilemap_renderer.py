@@ -1354,13 +1354,13 @@ class TilemapRenderer:
             if sprite is not None and mount_art is not None:
                 # Mounted: the mount stands on the tile (bottom-centre), the rider is drawn over its saddle with the
                 # legs hidden (cut at the seat) so they read as sitting rather than standing on the animal.
-                mount, seat = mount_art
+                mount, seat, across = mount_art
                 mx = screen_x + (self.tile_size - mount.get_width()) // 2
                 my = screen_y + self.tile_size - mount.get_height() + self.tile_size // 6 - self._ride_bob()
                 screen.blit(mount, (mx, my))
                 seat_y = my + mount.get_height() - int(mount.get_height() * seat)
                 vis_h = max(1, int(sprite.get_height() * 0.74))
-                sx = screen_x + (self.tile_size - sprite.get_width()) // 2
+                sx = mx + int(mount.get_width() * across) - sprite.get_width() // 2
                 screen.blit(sprite, (sx, seat_y - vis_h), pygame.Rect(0, 0, sprite.get_width(), vis_h))
             elif sprite is not None:
                 # Anchor at the tile's bottom-center, not top-left - real

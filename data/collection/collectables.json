@@ -49388,6 +49388,235 @@
       "source": "boss:Kaelthrasa the Unchained"
     },
     {
+      "id": "unhinged",
+      "name": "Reins of the Unhinged",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "The Hinge lost a few of its own when it came apart, and they've folded themselves into a horse.",
+      "effect": {
+        "mount_id": "unhinged",
+        "mount_name": "Unhinged",
+        "tier": 1,
+        "drops_from": [
+          "The Hinge"
+        ],
+        "drop_chance": 0.05,
+        "dungeon_boss": true,
+        "where": "The Hinge drops it in Gallery Zero, now and then."
+      },
+      "icon_id": "col_reins_unhinged",
+      "art": "col_unhinged",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:The Hinge"
+    },
+    {
+      "id": "shade_of_the_hush",
+      "name": "Reins of the Shade of the Hush",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "It followed the shadow up out of the dark, and it's decided that it would rather follow you.",
+      "effect": {
+        "mount_id": "shade_of_the_hush",
+        "mount_name": "Shade of the Hush",
+        "tier": 1,
+        "drops_from": [
+          "Shadow of Tethys"
+        ],
+        "drop_chance": 0.05,
+        "dungeon_boss": true,
+        "where": "The Shadow of Tethys drops it in the Sunless Call, now and then."
+      },
+      "icon_id": "col_reins_shade_of_the_hush",
+      "art": "col_shade_of_the_hush",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:Shadow of Tethys"
+    },
+    {
+      "id": "caged_thunder",
+      "name": "Reins of the Caged Thunder",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "The First House built a big cage for the storm, and then a small one for whatever fell off it.",
+      "effect": {
+        "mount_id": "caged_thunder",
+        "mount_name": "Caged Thunder",
+        "tier": 1,
+        "drops_from": [
+          "Thrundvar, the Engine That Hungers"
+        ],
+        "drop_chance": 0.05,
+        "dungeon_boss": true,
+        "where": "Thrundvar drops it in the Underforge of the First House, now and then."
+      },
+      "icon_id": "col_reins_caged_thunder",
+      "art": "col_caged_thunder",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:Thrundvar, the Engine That Hungers"
+    },
+    {
+      "id": "eclipse_kodo",
+      "name": "Reins of the Kodo Under the Black Sun",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "The last of the Bluff's own herd. The light between its horns doesn't warm anything.",
+      "effect": {
+        "mount_id": "eclipse_kodo",
+        "mount_name": "Kodo Under the Black Sun",
+        "tier": 1,
+        "drops_from": [
+          "Cairne Bloodhoof, Unmade"
+        ],
+        "drop_chance": 0.05,
+        "dungeon_boss": true,
+        "where": "Cairne Bloodhoof drops it on the Fallen Bluff, now and then."
+      },
+      "icon_id": "col_reins_eclipse_kodo",
+      "art": "col_eclipse_kodo",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:Cairne Bloodhoof, Unmade"
+    },
+    {
+      "id": "least_coil",
+      "name": "Reins of the Least Coil",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Grandmother Coil's youngest by about nine hundred years. It bites, and it's sorry afterwards.",
+      "effect": {
+        "mount_id": "least_coil",
+        "mount_name": "Least Coil",
+        "tier": 1,
+        "drops_from": [
+          "Grandmother Coil",
+          "The Pale Shark",
+          "The Lure",
+          "The Trench Ghost",
+          "The Walking Hill",
+          "The Bell Mother",
+          "The Boiling Fist"
+        ],
+        "drop_chance": 0.02,
+        "dungeon_boss": true,
+        "where": "Any of the seven leviathans might be carrying it."
+      },
+      "icon_id": "col_reins_least_coil",
+      "art": "col_least_coil",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:Grandmother Coil"
+    },
+    {
+      "id": "red_glass_destrier",
+      "name": "Reins of the Red Glass Destrier",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "The Champion's own horse, from before he signed. It still turns its head when it hears a trumpet.",
+      "effect": {
+        "mount_id": "red_glass_destrier",
+        "mount_name": "Red Glass Destrier",
+        "tier": 1,
+        "drops_from": [
+          "Morrigan's Champion"
+        ],
+        "drop_chance": 0.05,
+        "dungeon_boss": true,
+        "where": "Morrigan's Champion drops it, now and then."
+      },
+      "icon_id": "col_reins_red_glass_destrier",
+      "art": "col_red_glass_destrier",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:Morrigan's Champion"
+    },
+    {
+      "id": "wolf_that_fell_upward",
+      "name": "Reins of the Wolf That Fell Upward",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "It's made of the sand that runs upward in the Caverns, and it runs the same way when you let it.",
+      "effect": {
+        "mount_id": "wolf_that_fell_upward",
+        "mount_name": "Wolf That Fell Upward",
+        "tier": 1,
+        "drops_from": [
+          "The First Animal",
+          "The Last Wave",
+          "Lord Aelthas of the Lanterns",
+          "The Governor of Kalimdor",
+          "The Farseer Who Noticed",
+          "The Last Warchief"
+        ],
+        "drop_chance": 0.02,
+        "dungeon_boss": true,
+        "where": "Any of the Seven Under the Lodge might be carrying it, apart from Morrigan's Champion."
+      },
+      "icon_id": "col_reins_wolf_that_fell_upward",
+      "art": "col_wolf_that_fell_upward",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:The First Animal"
+    },
+    {
+      "id": "festival_fox",
+      "name": "Reins of the Festival Fox",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "It waited outside the Festival House for a master who went in to dance. The lanterns are still lit.",
+      "effect": {
+        "mount_id": "festival_fox",
+        "mount_name": "Festival Fox",
+        "tier": 1,
+        "drops_from": [
+          "The Guest Who Brought It"
+        ],
+        "drop_chance": 0.02,
+        "dungeon_boss": true,
+        "where": "The Guest Who Brought It drops it in the Festival House on heroic, now and then.",
+        "heroic_only": true
+      },
+      "icon_id": "col_reins_festival_fox",
+      "art": "col_festival_fox",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:The Guest Who Brought It"
+    },
+    {
+      "id": "moon_drowned_moth",
+      "name": "Reins of the Moon-Drowned Moth",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "It flew at the only light that it could see, and the light was at the bottom of the sea.",
+      "effect": {
+        "mount_id": "moon_drowned_moth",
+        "mount_name": "Moon-Drowned Moth",
+        "tier": 1,
+        "drops_from": [
+          "The Other Moon"
+        ],
+        "drop_chance": 0.02,
+        "dungeon_boss": true,
+        "where": "The Other Moon drops it in the Drowned Moon on heroic, now and then.",
+        "heroic_only": true
+      },
+      "icon_id": "col_reins_moon_drowned_moth",
+      "art": "col_moon_drowned_moth",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:The Other Moon"
+    },
+    {
       "id": "frontier_twinskull",
       "name": "Reins of the Frontier Twinskull",
       "kind": "mount",
@@ -49970,7 +50199,7 @@
         "tier": 1,
         "exalted_mount_of": "the_unjoined"
       },
-      "icon_id": "col_reins_golden_dromedary",
+      "icon_id": "col_reins_unjoined_own_camel",
       "art": "col_unjoined_own_camel",
       "needs_art": false,
       "found_only": true,
@@ -49994,6 +50223,25 @@
       "needs_art": false,
       "found_only": true,
       "source": "exalted:the_long_hunt"
+    },
+    {
+      "id": "freewater_oryx",
+      "name": "Reins of the Freewater Oryx",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A pale desert oryx with two water skins behind the saddle and four clans' colours in its mane. It answers to none of them. Sold at Exalted with The Unclaimed.",
+      "effect": {
+        "mount_id": "freewater_oryx",
+        "mount_name": "Freewater Oryx",
+        "tier": 1,
+        "exalted_mount_of": "the_unclaimed"
+      },
+      "icon_id": "col_reins_freewater_oryx",
+      "art": "col_freewater_oryx",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_unclaimed"
     },
     {
       "id": "aetherian_lumen_stag",

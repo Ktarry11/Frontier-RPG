@@ -125,14 +125,20 @@ def make_item(cid):
 
 
 # ------------------------------------------------------------------ found in the world
-def rare_drop(creature_name, rng=None):
+def rare_drop(creature_name, rng=None, heroic=False):
     """The Collection id a kill of this open-world rare drops, or None (sheets H9 and H10, 19 Nov 2026: each wild
-    mount drops, rarely, from one rare that fits it; tools/build_collection.py WILD_MOUNTS)."""
+    mount drops, rarely, from one rare that fits it; tools/build_collection.py WILD_MOUNTS). A raid's mount can come off
+    several bosses, and some only come off a boss on heroic (RAID_MOUNTS, 24 Dec 2026)."""
     import random
     roll = (rng or random).random
     for e in entries():
         eff = e.get("effect") or {}
-        if eff.get("drops_from") == creature_name and roll() < float(eff.get("drop_chance", 0.0)):
+        src = eff.get("drops_from")
+        if not src or (creature_name not in src if isinstance(src, list) else src != creature_name):
+            continue
+        if eff.get("heroic_only") and not heroic:
+            continue
+        if roll() < float(eff.get("drop_chance", 0.0)):
             return e["id"]
     return None
 
@@ -784,6 +790,8 @@ def how_to_get(e):
     if src.startswith("quest:"):
         t = _quest_title(src[6:])
         return f"The reward for {t}." if t else "The reward for a quest."
+    if eff.get("where"):
+        return eff["where"]
     if src.startswith("boss:"):
         return f"{src[5:]} drops it, now and then."
     if src.startswith("rare:"):

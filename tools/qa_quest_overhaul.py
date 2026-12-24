@@ -287,7 +287,8 @@ def main():
     bad += [f"worn words: {x}" for x in worn_findings()]
     # Five skills before level 10, talents that say their numbers, and skill text that explains (Kyle, 23 Dec 2026)
     for _t in ("qa_early_skills", "qa_talent_numbers", "plain_skill_words", "qa_map_cache",
-               "qa_stamina_60", "qa_spellbook", "qa_lower_ranks", "qa_small_sets", "qa_text_numbers"):
+               "qa_stamina_60", "qa_spellbook", "qa_lower_ranks", "qa_small_sets", "qa_text_numbers",
+               "qa_integration", "qa_collection_mounts"):
         _r = _sp.run([sys.executable, f"tools/{_t}.py"], capture_output=True, text=True)
         if _r.returncode:
             bad.append(f"{_t}: " + "; ".join(x.strip() for x in _r.stdout.splitlines() if "FAIL" in x)[:400])

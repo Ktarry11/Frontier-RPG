@@ -87,6 +87,23 @@ def main():
     else:
         print("\n    ok (control) - silent when the player can carry the drop")
 
+    # a boss's better drops go to the mailbox instead (24 Dec 2026): some bosses can only be fought once a week
+    from entities.party import Party
+    from world.collection import make_item
+    from world.mail import Mailbox
+    ce = kill(BOSSES[0], fill_bag=True)
+    ce.party = Party(ce.player) if ce.party is None else ce.party
+    ce.party.mail = Mailbox()
+    ce.loot_missed, ce.loot_posted = [], []
+    boss = next(e for e in ce.enemies if getattr(e, "is_boss", False))
+    mount = make_item("unhinged")
+    ce._no_room(boss, mount)
+    got = [g["data"].get("name") for x in ce.party.mail.letters for g in x.goods]
+    print(f"\n  a mount with the bags full: posted {ce.loot_posted}, the mailbox holds {got}")
+    if ce.loot_posted != [mount.name] or got != [mount.name]:
+        ok = False
+        print("    FAIL - a raid's mount was lost to a full bag")
+
     print("\nPASS" if ok else "\nFAIL")
     return 0 if ok else 1
 
