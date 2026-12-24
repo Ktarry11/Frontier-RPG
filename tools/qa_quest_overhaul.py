@@ -180,6 +180,12 @@ def main():
         for _z in list(_c.get("zones", {})) + list(_c.get("below") or {}):
             if _z not in _baked.get(_cid, {}).get("zones", {}):
                 bad.append(f"world map: {_z} is placed on {_cid} but not baked (run tools/bake_world_maps.py)")
+    # Every zone's picture on the map screen is of the zone as it is now (tools/bake_zone_maps.py repaints what's changed)
+    import subprocess as _sp
+    _zm = _sp.run([sys.executable, "tools/bake_zone_maps.py", "--check"], capture_output=True, text=True, cwd=str(ROOT))
+    bad += [ln.strip(" -") for ln in _zm.stdout.splitlines() if ln.startswith("  - ")]
+    if _zm.returncode and "FAILED" not in _zm.stdout:
+        bad.append("tools/bake_zone_maps.py --check fell over: " + _zm.stderr[-200:])
     # The zone map's arrows next door never lead into a hidden zone, onto secret ground or at the Crossing
     # (tools/qa_map_next_door.py; Kyle, 2 Dec 2026: "click out of VoT to the east and it shows durotar")
     _hidden = set(_json.loads(Path(ROOT, "data/world/hidden_zones.json").read_text(encoding="utf-8"))["zones"])

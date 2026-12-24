@@ -164,7 +164,8 @@ class WorldMapView:
     def _thumb(self, file):
         if file not in self._thumbs:
             try:
-                self._thumbs[file] = pygame.image.load(str(ART / "thumbs" / file)).convert()
+                from ui.zone_map_art import small                # the zone itself, painted small
+                self._thumbs[file] = small(Path(file).stem)
             except Exception:
                 self._thumbs[file] = None
         return self._thumbs[file]
@@ -185,7 +186,7 @@ class WorldMapView:
                                                                                        max(1, small.get_height() // 3))),
                                                 canvas.size)
             land = pygame.Surface(canvas.size, pygame.SRCALPHA)
-            colour = (226, 232, 240) if cid == "caelora" else (74, 66, 50)
+            colour = {"caelora": (226, 232, 240), "caverns": (120, 92, 48)}.get(cid, (74, 66, 50))
             land.fill(colour + (0,))
             alpha = pygame.surfarray.pixels_alpha(land)
             alpha[:] = pygame.surfarray.pixels_alpha(soft)
@@ -205,7 +206,7 @@ class WorldMapView:
         visited = self.visited()
         art = self._art_for(cid)
 
-        sea = (96, 128, 168) if cid == "caelora" else (24, 40, 62)
+        sea = {"caelora": (96, 128, 168), "caverns": (26, 20, 34)}.get(cid, (24, 40, 62))
         area = self._area()
         screen.set_clip(area)
         pygame.draw.rect(screen, sea, area)
@@ -247,7 +248,10 @@ class WorldMapView:
                 pygame.draw.circle(screen, col, (px, py), rad)
                 pygame.draw.circle(screen, (20, 16, 10), (px, py), rad, 1)
                 icons.append((pygame.Rect(px - 6, py - 6, 12, 12), w))
-        for name, r, b, under in rects:
+        # names never print over each other: the biggest zones speak first, one that hasn't room moves up or down a line, and
+        # one that still hasn't waits until you zoom in or point at it
+        self._named = []
+        for name, r, b, under in sorted(rects, key=lambda q: -q[1].w * q[1].h):
             if name in visited:
                 self._label(screen, name, r, under)
 
@@ -262,14 +266,18 @@ class WorldMapView:
         if area.collidepoint(pygame.mouse.get_pos()):
             self._draw_hover(screen, rects, icons, visited)
 
+    def _known(self, cid):
+        """Nobody's told that the Caverns are there until they've been down."""
+        return cid != "caverns" or bool(self.visited() & set(self.places[cid].get("zones") or {}))
+
     def _draw_tabs(self, screen, cid):
         self.tabs = {}
         x = 30
         for c in ORDER:
             if c not in self.places:
                 continue
-            if c == "caverns" and not (self.visited() & set(self.places[c].get("zones") or {})):
-                continue                          # nobody's told that it's there until they've been down
+            if not self._known(c):
+                continue
             title = self.places[c].get("title", c)
             w = self.renderer.font_normal.size(title)[0] + 28
             r = pygame.Rect(x, 52, w, 32)
@@ -284,12 +292,22 @@ class WorldMapView:
     def _label(self, screen, name, r, under):
         font = self.renderer.font_small
         lines = [name] + ([f"Below {under}"] if under else [])
-        y = r.centery - 8 * len(lines)
+        wide = max(font.size(ln)[0] for ln in lines)
+        box = pygame.Rect(0, 0, wide + 4, 16 * len(lines))
+        for shift in (0, -14, 14, -26, 26):
+            box.center = (r.centerx, r.centery + shift)
+            if box.collidelist(self._named) < 0:
+                break
+        else:
+            return
+        self._named.append(box.copy())
+        y = box.y
         for line in lines:
             t = font.render(line, True, INK)
-            sh = font.render(line, True, (0, 0, 0))
+            sh = font.render(line, True, (12, 10, 8))
             x = r.centerx - t.get_width() // 2
-            screen.blit(sh, (x + 1, y + 1))
+            for ox, oy in ((1, 1), (-1, 0), (1, 0), (0, -1), (0, 1)):
+                screen.blit(sh, (x + ox, y + oy))
             screen.blit(t, (x, y))
             y += 16
 
@@ -369,7 +387,7 @@ class WorldMapView:
         return False
 
     def cycle(self, step=1):
-        avail = [c for c in ORDER if c in self.places]
+        avail = [c for c in ORDER if c in self.places and self._known(c)]
         if not avail:
             return
         i = avail.index(self.continent) if self.continent in avail else 0

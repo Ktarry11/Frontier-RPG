@@ -135,6 +135,11 @@ class MapScreen(BaseScreen):
             pic = self._unmapped_picture(tilemap)
             if pic is not None:
                 return pic
+        else:
+            from ui.zone_map_art import picture             # the zone painted small, where it's been baked
+            pic = picture(tilemap)
+            if pic is not None:
+                return pic
         surf = pygame.Surface((tilemap.width, tilemap.height))
         # THE MAP LIES (world/secrets.py). A hidden path and the ground behind it are drawn as
         # whatever they pretend to be until the player has stood on them.
@@ -428,7 +433,10 @@ class MapScreen(BaseScreen):
         key = (name, seen)
         if key not in cache:
             try:
-                img = pygame.image.load("assets/ui/world_map/thumbs/" + b["thumb"]).convert()
+                from ui.zone_map_art import small
+                img = small(b["thumb"].rsplit(".", 1)[0], by=1)
+                if img is None:
+                    raise KeyError(name)
             except (pygame.error, FileNotFoundError, KeyError):
                 img = pygame.Surface((b["w"], b["h"]))
                 img.fill(self.UNKNOWN)
@@ -439,7 +447,7 @@ class MapScreen(BaseScreen):
                 img.blit(shade, (0, 0))
             cache[key] = img
         rect = self._map_rect(SimpleNamespace(width=b["w"], height=b["h"]))
-        screen.blit(pygame.transform.scale(cache[key], rect.size), rect.topleft)
+        screen.blit(pygame.transform.smoothscale(cache[key], rect.size), rect.topleft)
         pygame.draw.rect(screen, (120, 110, 90) if seen else (90, 90, 100), rect, 2)
         self._draw_next(screen, name, rect)
 
@@ -497,7 +505,7 @@ class MapScreen(BaseScreen):
             self._cached_zone = key
 
         rect = self._map_rect(tilemap)
-        _scale = pygame.transform.smoothscale if getattr(tilemap, "is_unmapped", False) else pygame.transform.scale
+        _scale = pygame.transform.smoothscale if self._cached_surface.get_width() > tilemap.width else pygame.transform.scale
         screen.blit(_scale(self._cached_surface, (rect.width, rect.height)), (rect.x, rect.y))
         pygame.draw.rect(screen, (120, 110, 90), rect, 2)
 
@@ -551,18 +559,38 @@ class MapScreen(BaseScreen):
                 spans = nxt
             return spans
 
+        # On a painted map the names carry a dark edge so they read over grass, sand or snow alike, and the regions' lines
+        # are only a hint, so the picture isn't cut up into boxes.
+        painted = self._cached_surface.get_width() > tilemap.width and not getattr(tilemap, "is_unmapped", False)
         outline = (170, 160, 110)
+        lines = pygame.Surface(screen.get_size(), pygame.SRCALPHA) if painted else screen
+        if painted:
+            outline = (255, 240, 190, 60)
+        sizes = (18, 16, 14, 13) if painted else (16, 14, 12, 10)
+
+        def _name(text, size):
+            font = self.renderer._get_font(font_size=size)
+            if not painted:
+                return font.render(text, True, (200, 190, 140))
+            face, edge = font.render(text, True, (255, 240, 200)), font.render(text, True, (18, 14, 10))
+            out = pygame.Surface((face.get_width() + 4, face.get_height() + 4), pygame.SRCALPHA)
+            for ox, oy in ((0, 1), (1, 0), (4, 3), (3, 4), (0, 3), (3, 0), (1, 4), (4, 1), (2, 0), (2, 4), (0, 2), (4, 2)):
+                out.blit(edge, (ox, oy))
+            out.blit(face, (2, 2))
+            return out
+
+        names = []           # drawn after the lines, so no line runs through one
         placed = []          # label rects already drawn, so no two names print over each other
         for name, regions in groups.items():
             for r in regions:
-                pygame.draw.line(screen, outline, (r.left, r.top), (r.right, r.top))
-                pygame.draw.line(screen, outline, (r.left, r.bottom), (r.right, r.bottom))
+                pygame.draw.line(lines, outline, (r.left, r.top), (r.right, r.top))
+                pygame.draw.line(lines, outline, (r.left, r.bottom), (r.right, r.bottom))
                 # side edges: skip the stretch shared with a same-name neighbour (the chain's internal seams)
                 for edge_x, other_edge in ((r.left, "right"), (r.right, "left")):
                     covered = [(o.top, o.bottom) for o in regions
                                if o is not r and abs(getattr(o, other_edge) - edge_x) <= 1]
                     for lo, hi in _free_spans(r.top, r.bottom, covered):
-                        pygame.draw.line(screen, outline, (edge_x, lo), (edge_x, hi))
+                        pygame.draw.line(lines, outline, (edge_x, lo), (edge_x, hi))
 
             # label once: on the link that holds the group's horizontal centre (single-rect groups: itself)
             cx = (min(r.left for r in regions) + max(r.right for r in regions)) // 2
@@ -570,9 +598,8 @@ class MapScreen(BaseScreen):
             max_label_width = max(1, (max(r.right for r in regions) - min(r.left for r in regions)) - 8
                                   if len(regions) > 1 else region.width - 8)
             label = None
-            for font_size in (16, 14, 12, 10):
-                candidate = self.renderer._get_font(font_size=font_size).render(
-                    name, True, (200, 190, 140))
+            for font_size in sizes:
+                candidate = _name(name, font_size)
                 if candidate.get_width() <= max_label_width:
                     label = candidate
                     break
@@ -581,12 +608,11 @@ class MapScreen(BaseScreen):
                 # region is too narrow to ever hold this name inline, so
                 # place it just above instead of shrinking further into
                 # illegibility.
-                label = self.renderer._get_font(font_size=10).render(
-                    name, True, (200, 190, 140))
+                label = _name(name, sizes[-1])
                 lrect = label.get_rect(midbottom=(region.centerx, region.y - 2))
                 lrect = clear_label_rect(lrect, placed, rect)
                 placed.append(lrect)
-                screen.blit(label, lrect)
+                names.append((label, lrect))
                 continue
 
             # (sum of code points, not hash(): hash() of a string changes every run)
@@ -602,6 +628,10 @@ class MapScreen(BaseScreen):
                                            label_y + label.get_height() // 2))
             lrect = clear_label_rect(lrect, placed, rect)
             placed.append(lrect)
+            names.append((label, lrect))
+        if painted:
+            screen.blit(lines, (0, 0))
+        for label, lrect in names:
             screen.blit(label, lrect)
 
         # Points of interest from the interaction layer

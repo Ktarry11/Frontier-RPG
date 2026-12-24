@@ -95,6 +95,9 @@ def main():
                     q.append(n)
         return False
 
+    ids = [s["id"] for s in S.secrets]                      # two with one name, and finding either marks both as found
+    bad += [f"two secrets are both called {i}" for i in sorted(set(ids)) if ids.count(i) > 1]
+
     mains = {}
     kinds = {}
     vendors = zm.vendor_manager.vendors

@@ -5,8 +5,8 @@
 
 From data/world/world_maps.json (the placements Kyle signed off, 2 Dec 2026: "these look fine. EK we keep empty for
 now") this writes:
-  assets/ui/world_map/thumbs/<slug>.png   each placed zone's own map at one pixel a tile, the zone map's colours,
-                                          with the map's lies (world/secrets) left in, so a secret stays secret
+  assets/ui/zone_maps/<slug>.webp         every zone's picture that's out of date (tools/bake_zone_maps.py), with the
+                                          map's lies (world/secrets) left in, so a secret stays secret
   data/world/world_map_baked.json         every placed zone's size and levels, and its ways in: towns, dungeons,
                                           caves, and crossings to another continent, at their tile; plus, for every
                                           town, cave and dungeon, which placed zone it opens off (the "you are here"
@@ -29,7 +29,6 @@ sys.path.insert(0, str(ROOT))
 
 PLACES = ROOT / "data/world/world_maps.json"
 BAKED = ROOT / "data/world/world_map_baked.json"
-THUMBS = ROOT / "assets/ui/world_map/thumbs"
 
 
 def slug(name):
@@ -42,15 +41,12 @@ def main():
     from world.portal_manager import PortalManager
     from world.zone_manager import ZoneManager
     from world.zone_classification import is_dungeon
-    from ui.screens.map_screen import MapScreen
     with contextlib.redirect_stdout(io.StringIO()):
         zm = ZoneManager()
     pm = PortalManager()
     hidden = set(json.loads((ROOT / "data/world/hidden_zones.json").read_text(encoding="utf-8"))["zones"])
     levels = json.loads((ROOT / "data/zones/zone_levels.json").read_text(encoding="utf-8"))["zones"]
     doc = json.loads(PLACES.read_text(encoding="utf-8"))
-    THUMBS.mkdir(parents=True, exist_ok=True)
-    painter = MapScreen.__new__(MapScreen)
 
     maps = {}
 
@@ -89,8 +85,6 @@ def main():
         zones = {}
         for name in list(c["zones"]) + list((c.get("below") or {})):
             tm = tm_of(name)
-            surf = painter._build_terrain_surface(tm)
-            pygame.image.save(surf, str(THUMBS / f"{slug(name)}.png"))
             lo, hi = levels.get(name, [1, 1])
             zones[name] = {"w": tm.width, "h": tm.height, "levels": [lo, hi], "thumb": f"{slug(name)}.png",
                            "ways": []}
@@ -172,7 +166,8 @@ def main():
     n = sum(len(c["zones"]) for c in out["continents"].values())
     w = sum(len(z["ways"]) for c in out["continents"].values() for z in c["zones"].values())
     print(f"{n} zones baked with {w} ways in; {len(out['opens_off'])} towns, caves and dungeons placed")
-    return 0
+    from tools import bake_zone_maps
+    return bake_zone_maps.main()
 
 
 if __name__ == "__main__":
