@@ -1,58 +1,45 @@
 """
-Hand-built THE SUNLESS CALL, the Tempest raid: four maps (tools/build_sunless_call.py, claude/raid_tier1_design.md).
+Hand-built THE SUNLESS CALL, the Tempest raid: a boat and four maps (tools/build_sunless_call.py, claude/raid_tier1_design.md).
 
 Kyle, 13 Dec 2026: "First a boat, you fight off the chorus of nine as they try to sink the boat. then we arrive at the
 edge of the whirlpool and clear trash then the boss....then we go under and fight trash, boss, trash, boss,
-trash...incomplete god being summoned." And on the art: the boat reuses a ship deck already in the game, the edge uses
-the sea's and Tempest Isle's props with the naga's new ritual pieces, and the deep uses the underwater zone's art with
-the naga's temple and the Shadow's own props (sheet SCP1).
+trash...incomplete god being summoned."
 
-  THE BOAT (the way in)
-    the Return Voyage's raider deck, the same hull and the same painting, hired out of Cinderwharf for the crossing.
-    The Chorus of Nine rise round her. The bow ladder down to the rim only opens once the Chorus is dead
-    (raids.json "doors"): until then the boat is still out on the water.
-  THE RIM (rebuilt 13 Dec 2026, below)
-    a true crescent of walkway round the west side of the vortex, the drop always inside it. The landing at the south
-    end, the naga camps jutting out from the arc, the Offering Stones on a pier out over the drop, and Tidewarden
-    Ssarath on the Lip, a tongue of reef over the edge at the north end, where the way down goes over.
-  THE DESCENT (under the water, the coral's light)
-    one ledge spiralling down the inside wall round the open middle, wreckage and drowned things on the ledges that
-    bulge off it, and the Drowning Hand at the bottom of the vortex in the middle, where the way on goes down.
-  THE FLOOR (under the water, the naga's: lit by their own fires)
-    a causeway over the seabed into the naga's cross-shaped temple, High Tidecaller Ysandra at the altar where its
-    arms cross, and their round summoning chamber round a ring of glowing water, with the way down to him past it.
-  THE HUSH (under the water, his: nothing alive and nothing lit)
-    Kyle, 13 Dec 2026: "One thing I'd strongly preserve is the change in atmosphere between the naga summoning chamber
-    and Tethys's domain." So his is a map of its own, with a look of its own (world/underwater_effects "sunless"): no
-    fish, no bubbles, the motes sinking, the only light a cold one round his black stone. The naga's work lies broken
-    at the door, and past it there's nothing of theirs at all. Hushed Drowners and Crushed Wraiths, no naga. Shadow of
-    Tethys stands in the Hush at the bottom, and the fast way out is past him.
+REBUILT 23 Dec 2026 (Kyle: "We can rework these raids and raid zones properly"), on the kit the rebuilt dungeons use. The
+boat's the one map left alone. What you'd tell a friend about each of the rest:
 
-HARD CONTRACTS (world/portal_manager.py)
+  THE BOAT       the Return Voyage's raider deck, hired out of Cinderwharf for the crossing. The Chorus of Nine rise
+                 round her, and the bow ladder only opens once they're dead (raids.json "doors").
+  THE RIM        a crescent of reef in the open sea with the whirlpool inside it. There are five boats still going round in
+                 it, one behind the other, and each one's lower down than the last.
+  THE DESCENT    down the inside wall, back and forth, across two ships that have stuck in it one below the other: one
+                 went down last week, and one a hundred years ago. The bottom of it is a hand, open, and you fight the Drowning Hand in the palm.
+  THE FLOOR      the naga's temple, and from above it's a crown with five points. There's a statue of their god in the
+                 points, and they've smashed the ones they got wrong, because not one of them has ever seen him.
+  THE HUSH       Kyle, 13 Dec 2026: "One thing I'd strongly preserve is the change in atmosphere between the naga
+                 summoning chamber and Tethys's domain." Nothing alive and nothing lit (world/underwater_effects
+                 "sunless"). Every lamp down the causeway's out. There's one still going, right at the back, behind him.
+
+HARD CONTRACTS (world/portal_manager.py, data/raids/raids.json "doors")
   the Ashen Reach's north jetty <-> the boat's stern (94, 35)
-  the boat's bow ladder (18, 35) <-> the Rim's landing (85, 131), arrive (85, 124)
-  the Rim's Lip (84, 2) <-> the Descent's top (14, 0), arrive (14, 7)
-  the bottom of the Descent (75, 84) <-> the Floor's arrival (80, 0), arrive (80, 3) or back at (75, 80)
-  the Floor's far end (80, 131) <-> the Hush's arrival (75, 0)
-  the Hush's way out past the Shadow (75, 131) -> the Ashen Reach's north jetty
+  the boat's bow ladder (18, 35) <-> the Rim's landing (96, 151), arrive (96, 145)
+  the Rim's Lip (96, 0) <-> the Descent's top (20, 0), arrive (20, 6)
+  the bottom of the Descent (76, 199) <-> the Floor's arrival (85, 0), arrive (85, 6) or back at (76, 193)
+  the Floor's far end (85, 175) <-> the Hush's arrival (76, 0), arrive (76, 6) or back at (85, 169)
+  the Hush's way out past the Shadow (76, 171) -> the Ashen Reach's north jetty
+THE BUILDING is tools/cave_kit.py.
 """
-from collections import deque
+import math
 
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 BOAT, RIM = "The Sunless Call", "The Sunless Call: The Rim"
 DESCENT, FLOOR_ = "The Sunless Call: The Descent", "The Sunless Call: The Floor"
 HUSH = "The Sunless Call: The Hush"
 FLOORS = (BOAT, RIM, DESCENT, FLOOR_, HUSH)
 REGION = "The Ashen Reach"
-
-SP = "assets/tiles/sea/props/"
-SC = "assets/tiles/sunless_call/props/"
 SHIP = "assets/tiles/ship_props/"
-
-BAKED = {RIM: "assets/tiles/sunless_call/baked_rim", DESCENT: "assets/tiles/sunless_call/baked_descent",
-         FLOOR_: "assets/tiles/sunless_call/baked_floor", HUSH: "assets/tiles/sunless_call/baked_hush"}
+SC, SEA = "assets/tiles/sunless_call/baked_", "sea/ground/"
 DESC = {
     BOAT: "A hired boat out of Cinderwharf, on its way to the vortex off the north tip of Tempest Isle. The sea round "
           "her is singing.",
@@ -72,396 +59,239 @@ TIER = {DESCENT: "coral", FLOOR_: "temple", HUSH: "sunless"}
 BOAT_IN, BOAT_BOW = (94, 35), (18, 35)
 CHORUS_AT = (56, 35)
 
+
 # ------------------------------------------------------------------------------------------------- the rest
-# REBUILT 13 Dec 2026 (Kyle: raids "shouldn't look identical to Dungeons", then "go back to rebuild the look of ...
-# Sunless Call"). Each map is drawn from what the place is, no two alike:
-#   THE RIM      a true crescent of walkway round the vortex, the drop always inside it; the camps jut out from it, the
-#                Offering Stones run out on a pier over the drop, and the Lip is a tongue of reef over the edge
-#   THE DESCENT  one ledge spiralling down the inside wall round the open middle, ledges bulging off it, to the bottom
-#                of the vortex in the middle, where the Hand waits and the way down goes on
-#   THE FLOOR    a causeway over the seabed into the naga's cross-shaped temple, the altar at the crossing, then the
-#                round summoning chamber round its ring of glowing water
-#   THE HUSH     a throat narrowing from the naga's broken door, a straight causeway with nothing either side of it,
-#                then one great round empty floor ringed with his black columns
-import math as _m
-
-from tools.handbuilt_underforge import _cells_of, _room_shape, _open, _reach as _reach_uf
+def _at(cx, cy, deg, r):
+    a = math.radians(deg)
+    return int(round(cx + r * math.sin(a))), int(round(cy - r * math.cos(a)))
 
 
-def _spiral(cx, cy, a0, a1, r0, r1, step=6):
-    """Points along a spiral from angle a0 to a1 (degrees, clockwise on screen) and radius r0 to r1."""
-    n = max(2, int(abs(a1 - a0) / step))
-    out = []
+#: the whirlpool's middle, and the reef round its west side (degrees clockwise from the top)
+VX, VY = 104, 78
+V = lambda deg, r: _at(VX, VY, deg, r)
+
+
+def _crescent(d0, d1, r0, r1, n=30):
+    """The reef: thick in the middle and thinning to its two tips."""
+    out, inn = [], []
     for i in range(n + 1):
         t = i / n
-        a = _m.radians(a0 + (a1 - a0) * t)
-        r = r0 + (r1 - r0) * t
-        out.append((int(round(cx + r * _m.cos(a))), int(round(cy + r * _m.sin(a)))))
-    return out
+        fat = 0.55 + 0.45 * math.sin(math.pi * t)
+        d = d0 + (d1 - d0) * t
+        out.append(V(d, r0 + (r1 - r0) * fat))
+        inn.append(V(d, r0))
+    return poly(*out, *reversed(inn))
 
 
-def _on_spiral(deg):
-    """Where the Descent's ledge is at an angle (degrees from the spiral's start)."""
-    a0, a1, r0, r1 = -135, 405, 62, 16
-    t = (deg - a0) / (a1 - a0)
-    r = r0 + (r1 - r0) * t
-    return int(round(75 + r * _m.cos(_m.radians(deg)))), int(round(70 + r * _m.sin(_m.radians(deg))))
+def _arm(d0, turn=150, r0=44, r1=7, fat=2.6, n=26):
+    """One arm of the whirlpool: a ribbon of white water winding in."""
+    a, b = [], []
+    for i in range(n + 1):
+        t = i / n
+        d, rr, w = d0 + turn * t, r0 + (r1 - r0) * t, fat * math.sin(math.pi * min(1, .12 + t * .88)) + .5
+        a.append(V(d, rr + w))
+        b.append(V(d, rr - w))
+    return poly(*a, *reversed(b))
 
 
-SPIRAL = _spiral(75, 70, -135, 405, 62, 16)
-DESCENT_OUT = (75, 84)          # the way on down, at the bottom of the vortex (portal_manager, raids.json "doors")
-WRECK_AT, DROWNED_AT, LAST_AT = _on_spiral(0), _on_spiral(180), _on_spiral(270)
-HUSH_RING = [(int(75 + 21 * _m.cos(a)) - 1, int(96 + 19 * _m.sin(a)) - 1)
-             for a in [i * _m.pi / 4 + _m.pi / 8 for i in range(8)]]
+_BOATS = [("grotto_ship_bow", 30, 40, 9), ("stv_boat_wreck", 95, 33, 7), ("pw_lepa_boat", 165, 27, 6), ("stv_rowboat", 240, 20, 5),
+          ("stv_wreck_hull", 325, 13, 5)]
 
-SPEC = {
-    RIM: dict(
-        size=(170, 132), start=(85, 124),
-        rooms={
-            "The Landing": ("oval", 85, 122, 13, 7),
-            "The Wreck Shelf": ("oval", 36, 104, 12, 8),
-            "The Drum Camp": ("oval", 26, 66, 11, 10),
-            "The Pylon Ring": ("oval", 38, 26, 10, 9),
-            "The Offering Stones": ("oval", 72, 59, 5, 4),
-            "The Lip": ("rect", 74, 4, 104, 20, 3),
-        },
-        extra=[("ring", 88, 66, 54, 44)],
-        walls=[("rect", 97, 23, 169, 110, 0)],          # the east wall of the vortex: no walkway that side
-        void=[("oval", 88, 66, 43, 43)],                # the vortex itself
-        bridges=[("path", [(45, 47), (68, 57)], 4),     # the pier out to the Offering Stones
-                 ("oval", 72, 59, 5, 4),                # and the stones themselves, over the drop
-                 ("path", [(88, 20), (88, 31)], 6)],    # the Lip's tongue over the edge
-        pillars=[],
-        passes=[([(85, 126), (85, 131)], 3), ([(84, 2), (84, 6)], 3)],
-        cells=[("oval", 9, 104, 5, 4), ("oval", 14, 14, 5, 4), ("oval", 126, 10, 5, 4)],
-        cell_links=[([(26, 104), (12, 104)], 2), ([(30, 22), (17, 15)], 2), ([(103, 12), (122, 10)], 2)],
-        bosses=[(88, 28, "Tidewarden Ssarath")],
-        final="Tidewarden Ssarath",
-        doors=[(85, 131), (84, 2)],
-    ),
-    DESCENT: dict(
-        size=(150, 150), start=(14, 8),
-        rooms={
-            "The First Ledge": ("oval", 31, 27, 9, 7),
-            "The Wreck Ledge": ("oval", WRECK_AT[0] + 4, WRECK_AT[1], 8, 7),
-            "The Drowned Ledge": ("oval", DROWNED_AT[0] - 4, DROWNED_AT[1], 8, 7),
-            "The Last Ledge": ("oval", LAST_AT[0], LAST_AT[1] - 4, 8, 6),
-            "The Bottom of the Wall": ("oval", 75, 72, 13, 12),
-        },
-        extra=[("path", SPIRAL, 8)],
-        walls=[],
-        void=[("oval", 75, 70, 68, 66)],                # the open middle: everything not ledge is the drop
-        bridges=[],
-        pillars=[],
-        passes=[([(14, 0), (14, 8), (26, 22)], 4)],
-        cells=[("oval", 75, 140, 5, 4), ("oval", 9, 92, 5, 4), ("oval", 141, 52, 5, 4)],
-        cell_links=[([_on_spiral(90), (75, 137)], 2), ([(36, 72), (12, 90)], 2),
-                    ([_on_spiral(-45), (138, 52)], 2)],
-        bosses=[(75, 70, "The Drowning Hand")],
-        final="The Drowning Hand",
-        doors=[(14, 0), DESCENT_OUT],
-    ),
-    FLOOR_: dict(
-        size=(160, 132), start=(80, 6),
-        rooms={
-            "The Seabed": ("oval", 80, 22, 34, 13),
-            "The Temple of the Wrong God": ("rect", 68, 40, 92, 86, 2),
-            "The Summoning Chamber": ("oval", 80, 106, 21, 18),
-        },
-        extra=[("rect", 44, 53, 116, 67, 3),           # the temple's transept
-               ("oval", 80, 40, 12, 6)],               # its porch
-        walls=[],
-        void=[("ring", 80, 106, 11, 6)],               # the summoning ring's glowing water
-        bridges=[("path", [(80, 93), (80, 120)], 3)],
-        pillars=[(70, 44), (88, 44), (70, 78), (88, 78), (48, 55), (110, 55), (48, 64), (110, 64)],
-        passes=[([(80, 0), (80, 42)], 5), ([(80, 86), (80, 90)], 5), ([(80, 122), (80, 131)], 3)],
-        cells=[("oval", 15, 22, 5, 4), ("oval", 146, 60, 5, 4)],
-        cell_links=[([(48, 24), (19, 22)], 2), ([(116, 60), (142, 60)], 2)],
-        bosses=[(80, 62, "High Tidecaller Ysandra")],
-        final="High Tidecaller Ysandra",
-        doors=[(80, 0), (80, 131)],
-    ),
-    HUSH: dict(
-        size=(150, 132), start=(75, 6),
-        rooms={
-            "The Black Water": ("trap", 50, 100, 4, 68, 82, 30),
-            "Where the Light Stops": ("rect", 40, 31, 110, 64, 0),
-            "The Hush": ("oval", 75, 96, 31, 28),
-        },
-        extra=[],
-        walls=[],
-        void=[("rect", 40, 31, 110, 64, 0)],           # nothing either side of the causeway
-        bridges=[("path", [(75, 29), (75, 67)], 7)],
-        pillars=HUSH_RING,
-        passes=[([(75, 0), (75, 6)], 3), ([(75, 124), (75, 131)], 3)],
-        cells=[("oval", 10, 96, 5, 4)],
-        cell_links=[([(45, 96), (14, 96)], 2)],
-        bosses=[(75, 94, "Shadow of Tethys")],
-        final="Shadow of Tethys",
-        doors=[(75, 0), (75, 131)],
-    ),
-}
-
-S_ = lambda n: SC + n + ".png"
-P_ = lambda n: SP + n + ".png"
-H_ = lambda n: SHIP + n + ".png"
-#: the dressing, placed by hand: (prop, x, base_y, height, on_pillar)
-DRESS = {
-    RIM: [
-        # the landing: the boat's own wreckage and the naga's first standard
-        (P_("sea_barnacle_rock"), 77, 124, 4, 0), (P_("pw_lepa_boat"), 95, 124, 3, 0),
-        (S_("sun_war_standard"), 92, 117, 5, 0),
-        # the Wreck Shelf: a ship's cargo dragged up out of the vortex
-        (H_("bs_crate_stack"), 40, 102, 3, 0), (H_("bs_sail_bundle"), 30, 108, 2, 0),
-        (P_("kf_fallen_stalk"), 44, 108, 3, 0), (P_("sea_kelp_clump"), 28, 100, 3, 0),
-        # the Drum Camp
-        (S_("sun_tide_drum"), 22, 62, 3, 0), (S_("sun_tide_drum"), 30, 72, 3, 0),
-        (S_("sun_shell_brazier"), 20, 72, 4, 0), (P_("kf_naga_war_tent"), 28, 60, 5, 0),
-        # the Pylon Ring: four pylons standing round the summoning pearl
-        (S_("sun_summoning_pylon"), 32, 22, 5, 0), (S_("sun_summoning_pylon"), 44, 22, 5, 0),
-        (S_("sun_summoning_pylon"), 34, 32, 5, 0), (S_("sun_summoning_pylon"), 43, 32, 5, 0),
-        (S_("sun_pearl_totem"), 38, 28, 4, 0),
+P_RIM = dict(
+    region=REGION, slug="sunless_rim", baked=SC + "rim", seed=811, size=(180, 152), door=(96, 151), start=(96, 145), more_doors=[(96, 0)],
+    desc=DESC[RIM],
+    rooms={
+        "_under_sea": room(rect(0, 0, 179, 151), "sea", "wall", []),
+        "_under_v1": room(lobes((VX, VY, 47, 45)), "vortex1", "wall", []),
+        "_under_v2": room(lobes((VX - 2, VY + 2, 36, 34)), "vortex2", "wall", []),
+        "_under_v3": room(lobes((VX - 1, VY + 3, 24, 22)), "vortex3", "wall", []),
+        "_under_v4": room(lobes((VX, VY + 3, 11, 10)), "vortex4", "wall", []),
+        **{f"_under_a{i}": room(_arm(i * 72 + 20), "foam", "wall", []) for i in range(5)},
+        **{f"_under_s{i}": room(lobes((x, y, rx, ry)), "sea2", "wall", []) for i, (x, y, rx, ry) in enumerate(((160, 30, 26, 12), (150, 126, 34, 14), (12, 20, 16, 12), (20, 142, 26, 8), (168, 80, 14, 22)))},
+        "The Landing": room(lobes((96, 137, 21, 9), (84, 132, 14, 8)), "sand", "wall", []),
+        "_reef": room(_crescent(186, 356, 45, 66), "reef", "wall", []),
+        "The Wreck Shelf": room(lobes((40, 118, 18, 11), (28, 124, 12, 8), (50, 112, 11, 7)), "sand", "wall", []),
+        "The Drum Camp": room(lobes((28, 76, 16, 11), (22, 86, 14, 9), (36, 88, 11, 7)), "pave", "wall", []),
+        "The Pylon Ring": room(lobes((44, 30, 15, 10), (52, 38, 13, 8), (36, 40, 10, 6)), "pave", "wall", []),
+        "The Offering Stones": room(lobes((84, 72, 9, 7)), "pave", "wall", []),
+        "The Lip": room(lobes((96, 14, 21, 9), (82, 17, 11, 7), (112, 11, 11, 6)), "pave", "wall", []),
+        "_tongue": room(lobes((102, 39, 11, 9)), "pave", "wall", []),
+        "_mid": room(lobes((V(228, 54)[0], V(228, 54)[1], 9, 6), (V(300, 55)[0], V(300, 55)[1], 8, 7), (V(335, 53)[0], V(335, 53)[1], 9, 4)), "sand", "wall", []),
+    },
+    links=[([(56, 80), (84, 73)], 7, "pave"), ([(98, 20), (102, 36)], 11, "pave"), ([(84, 132), V(196, 53)], 10, "reef"),
+           ([(48, 114), V(236, 54)], 10, "reef"), ([(36, 78), (54, 78)], 10, "reef"), ([(54, 36), V(312, 55)], 10, "reef"),
+           ([V(350, 53), (92, 18)], 10, "reef"), ([(96, 10), (96, 0)], 7, "pave")],
+    floors={"sea": ("sky/ground/sk_lake_deep", .46), "sea2": ("sky/ground/sk_lake_deep", .38), "foam": ("azshara/ground/az_arcane_water", .62), "vortex1": ("sky/ground/sk_lake_deep", .34), "vortex2": ("moonglade/ground/mg_lake_deepest", .95),
+            "vortex3": ("moonglade/ground/mg_lake_deepest", .55), "vortex4": ("moonglade/ground/mg_lake_deepest", .18),
+            "reef": (SEA + "sea_coral_rubble", .80), "sand": (SEA + "sea_lagoon_sand", .82), "pave": (SEA + "dc_old_paving", .92)},
+    walls={"wall": (SEA + "sea_reef_rock", .62)},
+    solid_floors=("sea", "sea2", "foam", "vortex1", "vortex2", "vortex3", "vortex4"),
+    bosses=[(102, 38, "Tidewarden Ssarath")], final="Tidewarden Ssarath", chests=[(30, 124), (16, 70), (36, 26)],
+    packs=[(60, [(40, 116, "Dragged-Down Deckhand"), (34, 114, "Dragged-Down Deckhand"), (38, 121, "Dragged-Down Deckhand"), (46, 116, "Tide Hound")]),
+           (60, [(27, 80, "Sunless Myrmidon"), (23, 82, "Sunless Myrmidon"), (32, 84, "Sunless Wavecaller"), (28, 86, "Tide Hound")]),
+           (60, [(*V(286, 55), "Breakwater Golem"), (*V(292, 52), "Spume Elemental"), (*V(292, 58), "Spume Elemental")]),
+           (60, [(47, 34, "Sunless Myrmidon"), (43, 37, "Sunless Myrmidon"), (52, 36, "Sunless Wavecaller"), (48, 40, "Tide Hound")])],
+    edge=[], bits=[],
+    dressing=[(n, *V(d, r), h, "wall") for n, d, r, h in _BOATS] + [
+        # the landing, and what the boat before yours left on it
+        ("sea_barnacle_rock", 82, 128, 4, "core"), ("stv_wreck_bow", 110, 136, 6, "core"), ("sun_war_standard", 88, 141, 6, "core"), ("sun_war_standard", 104, 141, 6, "core"),
+        # the Wreck Shelf: they've been landing the cargo and sorting it
+        ("bs_crate_stack", 28, 116, 4, "core"), ("bs_crate_stack", 34, 109, 4, "core"), ("bs_barrel_cluster", 44, 109, 3, "core"), ("bs_sail_bundle", 50, 124, 3, "core"),
+        ("az_wreck_prow", 30, 129, 8, "core"), ("bs_sea_chest", 42, 127, 2, "core"),
+        # the Drum Camp, drums toward the water
+        ("sun_tide_drum", 36, 70, 5, "core"), ("sun_tide_drum", 38, 90, 5, "core"), ("kf_naga_war_tent", 18, 72, 7, "core"), ("kf_naga_war_tent", 18, 88, 7, "core"),
+        ("sun_shell_brazier", 27, 74, 5, "core"), ("sun_shell_brazier", 27, 91, 5, "core"),
+        # the Pylon Ring
+        *[("sun_summoning_pylon", x, y, 6, "core") for x, y in ((36, 28), (56, 28), (36, 41), (57, 41))], ("sun_pearl_totem", 46, 30, 6, "core"),
         # the Offering Stones, out over the drop
-        (S_("sun_offering_cage"), 72, 58, 4, 0), (S_("sun_chained_offering"), 62, 55, 3, 0),
+        ("sun_offering_cage", 80, 69, 5, "core"), ("sun_offering_cage", 88, 69, 5, "core"), ("sun_chained_offering", 86, 77, 4, "core"),
         # the Lip
-        (S_("sun_chorus_dais"), 88, 10, 3, 0), (S_("sun_shell_brazier"), 78, 14, 4, 0),
-        (S_("sun_shell_brazier"), 98, 14, 4, 0), (S_("sun_war_standard"), 102, 19, 5, 0),
-        (S_("sun_war_standard"), 75, 19, 5, 0),
-    ],
-    DESCENT: [
-        (P_("sea_barnacle_rock"), 27, 24, 4, 0), (P_("sea_sea_fan"), 36, 30, 3, 0),
-        (H_("bs_cannon_deck"), WRECK_AT[0] + 6, WRECK_AT[1] - 2, 3, 0),
-        (H_("bs_barrel_cluster"), WRECK_AT[0] + 6, WRECK_AT[1] + 5, 2, 0),
-        (P_("ab_bones_helmet"), DROWNED_AT[0] - 6, DROWNED_AT[1] - 2, 2, 0),
-        (P_("ab_figurehead"), DROWNED_AT[0] - 6, DROWNED_AT[1] + 5, 3, 0),
-        (P_("dc_black_coral_tree"), LAST_AT[0] - 5, LAST_AT[1] - 5, 4, 0),
-        (P_("ab_glass_sponge"), LAST_AT[0] + 5, LAST_AT[1] - 5, 3, 0),
-        (P_("dc_coral_overhang"), 66, 66, 4, 0), (P_("dc_coral_overhang"), 84, 66, 4, 0),
-        (P_("ab_dead_veil"), 68, 80, 3, 0), (P_("ab_dead_veil"), 83, 80, 3, 0),
-    ],
-    FLOOR_: [
-        # the seabed: the naga's way in
-        (P_("dc_pillar_coral"), 60, 18, 4, 0), (P_("dc_shell_bed"), 100, 20, 2, 0),
-        (S_("sun_temple_column_fallen"), 64, 30, 3, 0), (P_("kf_naga_shrine"), 98, 30, 4, 0),
-        # the temple: their wrong god down both arms of the cross, the altar at the crossing
-        (S_("sun_wrong_idol"), 52, 62, 5, 0), (S_("sun_wrong_idol"), 108, 62, 5, 0),
-        (S_("sun_altar"), 80, 57, 3, 0), (S_("sun_crown_mould"), 73, 60, 4, 0), (S_("sun_reliquary"), 87, 60, 4, 0),
-        (S_("sun_scale_banner"), 72, 50, 4, 0), (S_("sun_scale_banner"), 88, 50, 4, 0),
-        (S_("sun_scale_banner"), 72, 72, 4, 0), (S_("sun_scale_banner"), 88, 72, 4, 0),
-        # the summoning chamber, round its ring
-        (S_("sun_wrong_idol"), 80, 107, 4, 0), (S_("sun_reliquary"), 64, 98, 4, 0),
-        (S_("sun_crown_mould"), 96, 98, 4, 0), (S_("sun_scale_banner"), 65, 114, 4, 0),
-        (S_("sun_scale_banner"), 95, 114, 4, 0),
-    ] + [(S_("sun_temple_column"), x + 1, y + 1, 4, 1)
-         for (x, y) in [(70, 44), (88, 44), (70, 78), (88, 78), (48, 55), (110, 55), (48, 64), (110, 64)]],
-    HUSH: [
+        ("sun_chorus_dais", 96, 13, 5, False), ("sun_shell_brazier", 82, 13, 5, "core"), ("sun_shell_brazier", 110, 13, 5, "core"),
+        ("sun_war_standard", 86, 20, 6, "core"), ("sun_war_standard", 107, 21, 6, "core"),
+        ("sun_scale_banner", 93, 36, 5, "core"), ("sun_scale_banner", 111, 36, 5, "core"),
+        ("sea_table_coral", *V(210, 58), 4, "core"), ("sea_sea_fan", *V(254, 61), 4, "core"), ("sea_barnacle_rock", *V(268, 50), 4, "core"),
+        ("sea_table_coral", *V(276, 61), 4, "core"), ("sea_tube_sponges", *V(322, 58), 4, "core"), ("sea_barnacle_rock", *V(343, 56), 4, "core")])
+
+
+def _hull(x0, x1, y, h, bow):
+    """A ship lying on her side across the wall: a blunt stern one end, a point the other."""
+    m = y + h / 2
+    a, b = (x0, x1) if bow == "e" else (x1, x0)
+    k = 1 if bow == "e" else -1
+    return poly(*[(int(a), int(y + 3)), (int(a + 6 * k), int(y)), (int(b - 26 * k), int(y)), (int(b - 9 * k), int(y + h * .24)), (int(b), int(m)),
+                  (int(b - 9 * k), int(y + h * .76)), (int(b - 26 * k), int(y + h)), (int(a + 6 * k), int(y + h)), (int(a), int(y + h - 3))])
+
+
+#: the palm, and where each finger goes to
+PALM = (76, 148)
+_TIPS = ((26, 150), (42, 180), (76, 186), (106, 181), (124, 166))
+P_DESCENT = dict(
+    region=REGION, slug="sunless_descent", baked=SC + "descent", seed=823, size=(152, 200), door=(20, 0), start=(20, 6), more_doors=[(76, 199)],
+    desc=DESC[DESCENT],
+    rooms={
+        "_under_drop": room(rect(0, 0, 151, 199), "drop", "wall", []),
+        "_under_eye": room(lobes((76, 60, 60, 52)), "drop2", "wall", []),
+        "The First Ledge": room(lobes((24, 18, 19, 12), (52, 21, 18, 9), (84, 18, 20, 8), (118, 20, 20, 11)), "coral", "wall", []),
+        "_hull_w": room(_hull(11, 137, 38, 25, "w"), "strake", "wall", []),
+        "The Wreck Ledge": room(_hull(14, 134, 40, 21, "w"), "deck", "wall", []),
+        "_hull_e": room(_hull(13, 141, 72, 25, "e"), "strake", "wall", []),
+        "The Drowned Ledge": room(_hull(16, 138, 74, 21, "e"), "deck_old", "wall", []),
+        "The Last Ledge": room(lobes((104, 114, 24, 9), (76, 118, 18, 11)), "coral", "wall", []),
+        "The Bottom of the Wall": room(lobes((PALM[0], PALM[1], 28, 18), (70, 140, 24, 14)), "silt", "wall", []),
+        "_f0": room(lobes((*_TIPS[0], 9, 7)), "silt", "wall", []), "_f1": room(lobes((*_TIPS[1], 9, 8)), "silt", "wall", []),
+        "_f2": room(lobes((*_TIPS[2], 9, 9)), "silt", "wall", []), "_f3": room(lobes((*_TIPS[3], 9, 8)), "silt", "wall", []),
+        "_f4": room(lobes((*_TIPS[4], 9, 8)), "silt", "wall", []),
+    },
+    links=[([(124, 24), (120, 48)], 9, "coral"), ([(30, 54), (32, 80)], 9, "coral"), ([(122, 88), (118, 110)], 9, "coral"), ([(76, 122), (76, 136)], 13, "coral"),
+           ([(54, 146), _TIPS[0]], 10, "silt"), ([(60, 158), _TIPS[1]], 10, "silt"), ([(76, 160), _TIPS[2]], 11, "silt"), ([(92, 158), _TIPS[3]], 10, "silt"),
+           ([(98, 150), _TIPS[4]], 10, "silt"), ([(76, 186), (76, 199)], 7, "silt")],
+    floors={"drop": ("sky/ground/sk_lake_deep", .20), "drop2": ("moonglade/ground/mg_lake_deepest", .36), "coral": (SEA + "dc_coral_rubble", .92),
+            "deck": ("silverpine/materials/sp_wood_planks", .74), "deck_old": ("tirisfal/materials/tf_rotten_planks", .80), "strake": ("tirisfal/materials/tf_rotten_planks", .34), "silt": (SEA + "ab_whisper_silt", .95)},
+    walls={"wall": (SEA + "dc_ledge_rock", .5)}, solid_floors=("drop", "drop2"),
+    bosses=[(76, 146, "The Drowning Hand")], final="The Drowning Hand", chests=[(118, 14), (18, 85), _TIPS[0], _TIPS[4]],
+    packs=[(60, [(78, 18, "Deepwater Lurker"), (74, 20, "Glassfin Shoal"), (82, 21, "Sunless Angler")]),
+           (60, [(76, 51, "Wreck-Crab Matriarch"), (71, 47, "Crushed Wraith"), (71, 55, "Crushed Wraith")]),
+           (60, [(78, 84, "Sunless Angler"), (82, 81, "Sunless Angler"), (82, 88, "Glassfin Shoal"), (75, 86, "Crushed Wraith")]),
+           (60, [(96, 114, "Deepwater Lurker"), (92, 116, "Glassfin Shoal"), (100, 117, "Sunless Angler")])],
+    edge=[], bits=[],
+    dressing=[
+        ("sea_barnacle_rock", 12, 16, 4, "core"), ("dc_pillar_coral", 40, 16, 5, "core"), ("dc_staghorn_thicket", 58, 27, 4, "core"), ("dc_coral_overhang", 98, 15, 5, "core"),
+        ("dc_giant_clam", 126, 14, 4, "core"), ("sea_sea_fan", 130, 27, 4, "core"),
+        # the first ship: she went down last week, and she's still got everything on her
+        ("bs_cannon_deck", 96, 44, 4, "core"), ("bs_cannon_deck", 78, 44, 4, "core"), ("bs_cannon_deck", 60, 44, 4, "core"), ("bs_crate_stack", 126, 57, 4, "core"),
+        ("bs_barrel_cluster", 108, 58, 3, "core"), ("bs_ships_bell", 130, 47, 5, "core"), ("bs_cargo_net", 50, 58, 4, "core"), ("bs_lamp_post", 88, 60, 6, "core"), ("bs_lamp_post", 42, 46, 6, "core"),
+        # the second: a hundred years, and only what the coral's kept
+        ("sea_table_coral", 28, 92, 4, "core"), ("ab_bones_helmet", 48, 79, 3, "core"), ("bs_gunport_cannon", 62, 79, 4, "core"), ("dc_brain_coral_ring", 98, 91, 4, "core"),
+        ("ab_figurehead", 132, 86, 5, "core"), ("dc_black_coral_tree", 60, 93, 5, "core"), ("bs_mess_table", 90, 79, 3, "core"), ("dc_oaren_lightpost", 40, 92, 5, "core"),
+        ("dc_oaren_lightpost", 108, 80, 5, "core"),
+        # the last ledge, and the palm
+        ("dc_black_coral_tree", 120, 112, 5, "core"), ("ab_glass_sponge", 64, 116, 4, "core"), ("dc_coral_overhang", 90, 126, 4, "core"),
+        ("ab_dead_veil", 56, 134, 4, "core"), ("ab_dead_veil", 96, 142, 4, "core"), ("az_wreck_prow", 58, 154, 7, "core"),
+        ("ab_deep_clam", 34, 183, 4, "core"), ("ab_glow_fan", 112, 185, 4, "core"), ("ab_sea_pen", 85, 188, 4, "core"), ("ab_glow_fan", 20, 147, 4, "core"), ("ab_deep_clam", 130, 163, 4, "core")])
+
+#: the crown: the band, and five points up off it, the middle one the tallest
+_BAND = (20, 76, 150, 104)
+_POINTS = ((33, 44), (59, 38), (85, 30), (111, 38), (137, 44))
+_point = lambda x, y, w=15: poly((x - w, 80), (x - 4, y), (x + 4, y), (x + w, 80))
+P_FLOOR = dict(
+    region=REGION, slug="sunless_floor", baked=SC + "floor", seed=839, size=(170, 176), door=(85, 0), start=(85, 6), more_doors=[(85, 175)],
+    desc=DESC[FLOOR_],
+    rooms={
+        "The Seabed": room(lobes((85, 16, 38, 12), (46, 20, 22, 10), (124, 20, 22, 10)), "silt", "wall_reef", []),
+        "The Temple of the Wrong God": room(rect(*_BAND, 3), "dark", "wall_temple", []),
+        **{f"_p{i}": room(_point(x, y), "gold" if i == 2 else "pave", "wall_temple", []) for i, (x, y) in enumerate(_POINTS)},
+        "_carpet": room(rect(28, 86, 142, 94), "gold", "wall_temple", []),
+        "_under_chamber": room(lobes((85, 138, 33, 25)), "pave", "wall_temple", []),
+        "_under_ring": room(lobes((85, 138, 21, 15)), "glow", "wall_temple", []),
+        "_stone": room(lobes((85, 138, 10, 7)), "gold", "wall_temple", []),
+        "_drop_w": room(lobes((36, 124, 10, 9)), "pave", "wall_temple", []), "_drop_e": room(lobes((134, 124, 10, 9)), "pave", "wall_temple", []),
+    },
+    links=[([(85, 24), (85, 40)], 9, "gold"), ([(85, 100), (85, 118)], 12, "gold"), ([(85, 126), (85, 150)], 6, "gold"), ([(85, 158), (85, 175)], 8, "silt"),
+           ([(36, 100), (36, 120)], 8, "pave"), ([(134, 100), (134, 120)], 8, "pave")],
+    floors={"silt": (SEA + "dc_court_silt", .86), "pave": (SEA + "dc_old_paving", .62), "dark": (SEA + "ab_oaren_paving", .74), "gold": (SEA + "dc_causeway", 1.05), "glow": ("azshara/ground/az_arcane_water", .78)},
+    walls={"wall": (SEA + "dc_black_coral", .6), "wall_reef": (SEA + "ab_glow_coral_rock", .62), "wall_temple": (SEA + "dc_black_coral", .66)},
+    solid_floors=("glow",), glows=[("glow", (70, 200, 235), 3.4, .42)], areas={"The Summoning Chamber": (52, 113, 118, 163)},
+    bosses=[(85, 90, "High Tidecaller Ysandra")], final="High Tidecaller Ysandra", chests=[(30, 20), (36, 126), (134, 126)],
+    packs=[(60, [(85, 20, "Sunless Acolyte"), (80, 18, "Pearl-Warden"), (90, 18, "Sunless Myrmidon")]),
+           (60, [(85, 56, "Pearl-Warden"), (81, 60, "Sunless Myrmidon"), (89, 60, "Sunless Myrmidon"), (85, 63, "Pearl-Warden")]),
+           (60, [(85, 154, "Sunless Acolyte"), (78, 156, "Pearl-Warden"), (92, 156, "Sunless Myrmidon")])],
+    edge=[], bits=[],
+    dressing=[
+        ("dc_pillar_coral", 60, 12, 5, "core"), ("dc_pillar_coral", 112, 12, 5, "core"), ("dc_shell_bed", 38, 26, 3, "core"), ("sun_temple_column_fallen", 128, 27, 4, "core"),
+        ("sun_dead_lantern", 74, 25, 5, "core"), ("sun_shell_brazier", 77, 34, 5, "core"), ("sun_shell_brazier", 93, 34, 5, "core"), ("kf_naga_shrine", 134, 18, 5, "core"),
+        # a go at him in every point. They've broken the ones they weren't happy with
+        ("sun_wrong_idol", 33, 56, 8, "core"), ("sun_wrong_idol_broken", 59, 51, 8, "core"), ("sun_wrong_idol_broken", 111, 51, 8, "core"), ("sun_wrong_idol", 137, 56, 8, "core"),
+        ("sun_crushed_statue", 28, 71, 4, "core"), ("sun_crushed_statue", 116, 68, 4, "core"), ("sun_crown_mould", 64, 68, 4, "core"), ("sun_crown_mould", 131, 71, 4, "core"),
+        # the band: columns between the points, the altar in the middle of it
+        *[("sun_temple_column", x, y, 7, "core") for x in (46, 72, 98, 124) for y in (84, 100)], ("sun_altar", 85, 82, 5, "core"),
+        ("sun_scale_banner", 27, 84, 5, "core"), ("sun_scale_banner", 143, 84, 5, "core"), ("sun_shell_brazier", 27, 99, 5, "core"), ("sun_shell_brazier", 143, 99, 5, "core"),
+        ("sun_reliquary", 58, 100, 5, "core"), ("sun_reliquary", 112, 100, 5, "core"),
+        # the summoning chamber
+        ("sun_summoning_circle", 85, 141, 5, False), *[("sun_summoning_pylon", x, y, 6, "core") for x, y in ((62, 126), (108, 126), (58, 142), (112, 142), (68, 156), (102, 156))],
+        ("sun_scale_banner", 74, 120, 5, "core"), ("sun_scale_banner", 96, 120, 5, "core"), ("sun_reliquary", 32, 121, 4, "core"), ("sun_reliquary", 138, 121, 4, "core")])
+
+_LAMPS = [("sun_dead_lantern", x, y, 6, "core") for y in (40, 51, 62, 73, 84) for x in (70, 82)]
+_COLS = [("sun_black_column", int(76 + 37 * math.sin(math.radians(d))), int(126 - 30 * math.cos(math.radians(d))), 8, "core")
+         for d in (32, 62, 98, 134, 226, 262, 298, 328)]
+P_HUSH = dict(
+    region=REGION, slug="sunless_hush", baked=SC + "hush", seed=853, size=(152, 172), door=(76, 0), start=(76, 6), more_doors=[(76, 171)],
+    desc=DESC[HUSH],
+    rooms={
+        "_under_nothing": room(lobes((76, 64, 58, 30), (40, 58, 26, 20), (112, 66, 27, 22)), "nothing", "wall", []),
+        "The Black Water": room(poly((52, 5), (100, 5), (86, 36), (66, 36)), "silt", "wall", []),
+        "Where the Light Stops": room(rect(68, 32, 84, 96), "stone", "wall", []),
+        "The Hush": room(lobes((76, 126, 45, 37)), "stone", "wall", []),
+    },
+    links=[([(116, 128), (134, 128)], 7, "stone"), ([(76, 158), (76, 171)], 7, "stone")],
+    floors={"nothing": ("moonglade/ground/mg_lake_deepest", .10), "silt": (SEA + "ab_whisper_silt", .70), "stone": (SEA + "ab_trench_rock", .46)},
+    walls={"wall": (SEA + "ab_trench_rock", .30)}, solid_floors=("nothing",),
+    bosses=[(76, 124, "Shadow of Tethys")], final="Shadow of Tethys", chests=[(134, 128)],
+    packs=[(60, [(76, 24, "Hushed Drowner"), (71, 21, "Hushed Drowner"), (81, 21, "Hushed Drowner"), (76, 28, "Hushed Drowner")]),
+           (60, [(76, 66, "Hushed Drowner"), (74, 70, "Crushed Wraith"), (79, 70, "Crushed Wraith")])],
+    edge=[], bits=[],
+    dressing=_LAMPS + _COLS + [
         # the naga's work, broken at the door
-        (S_("sun_wrong_idol_broken"), 62, 9, 4, 0), (S_("sun_crushed_statue"), 88, 9, 3, 0),
-        (S_("sun_temple_column_fallen"), 75, 18, 3, 0),
-        # the causeway: one dead lantern, and his bell at the end
-        (S_("sun_dead_lantern"), 72, 40, 4, 0), (S_("sun_silenced_bell"), 77, 62, 4, 0),
-        # the Hush: his stone and nothing else
-        (S_("sun_summoning_circle"), 75, 100, 3, 1), (S_("sun_shell_husk"), 58, 112, 4, 0),
-        (S_("sun_vault_stone"), 92, 112, 4, 0), (S_("sun_black_pool"), 62, 98, 2, 0),
-        (S_("sun_black_pool"), 88, 98, 2, 0),
-    ] + [(S_("sun_black_column"), x + 1, y + 1, 5, 1) for (x, y) in HUSH_RING],
-}
+        ("sun_wrong_idol_broken", 60, 14, 6, "core"), ("sun_crushed_statue", 92, 13, 5, "core"), ("sun_temple_column_fallen", 67, 26, 4, "core"), ("sun_silenced_bell", 87, 24, 6, "core"),
+        # and the one lamp, right at the back, behind him
+        ("pw_float_lantern", 76, 152, 5, "core"), ("sun_shell_husk", 46, 136, 6, "core"), ("sun_vault_stone", 106, 138, 6, "core"),
+        ("sun_black_pool", 56, 116, 4, False), ("sun_black_pool", 97, 116, 4, False)])
 
-#: the packs, as the sims fought them (tools/sim_sunless_call.FIGHTS), authored and not padded
-PACKS = {
-    RIM: [
-        [(36, 104, "Dragged-Down Deckhand"), (30, 102, "Dragged-Down Deckhand"), (34, 108, "Dragged-Down Deckhand"),
-         (42, 104, "Tide Hound")],
-        [(26, 66, "Sunless Myrmidon"), (22, 67, "Sunless Myrmidon"), (32, 68, "Sunless Wavecaller"),
-         (26, 70, "Tide Hound")],
-        [(38, 27, "Breakwater Golem"), (35, 29, "Spume Elemental"), (41, 25, "Spume Elemental")],
-        [(60, 28, "Sunless Myrmidon"), (56, 32, "Sunless Myrmidon"), (64, 25, "Sunless Wavecaller"),
-         (58, 24, "Tide Hound")],
-    ],
-    DESCENT: [
-        [(36, 26, "Deepwater Lurker"), (30, 28, "Glassfin Shoal"), (34, 30, "Sunless Angler")],
-        [(WRECK_AT[0] + 3, WRECK_AT[1], "Wreck-Crab Matriarch"), (WRECK_AT[0], WRECK_AT[1] - 3, "Crushed Wraith"),
-         (WRECK_AT[0], WRECK_AT[1] + 3, "Crushed Wraith")],
-        [(DROWNED_AT[0] - 3, DROWNED_AT[1], "Sunless Angler"), (DROWNED_AT[0], DROWNED_AT[1] - 3, "Sunless Angler"),
-         (DROWNED_AT[0], DROWNED_AT[1] + 3, "Glassfin Shoal"), (DROWNED_AT[0] - 5, DROWNED_AT[1] + 2, "Crushed Wraith")],
-        [(LAST_AT[0], LAST_AT[1] - 3, "Deepwater Lurker"), (LAST_AT[0] - 3, LAST_AT[1] - 1, "Glassfin Shoal"),
-         (LAST_AT[0] + 3, LAST_AT[1] - 1, "Sunless Angler")],
-    ],
-    FLOOR_: [
-        [(80, 24, "Sunless Acolyte"), (74, 22, "Pearl-Warden"), (86, 22, "Sunless Myrmidon")],
-        [(54, 58, "Pearl-Warden"), (58, 62, "Sunless Myrmidon"), (54, 62, "Sunless Myrmidon"), (58, 58, "Pearl-Warden")],
-        [(80, 92, "Sunless Acolyte"), (74, 96, "Pearl-Warden"), (86, 96, "Sunless Myrmidon")],
-    ],
-    HUSH: [
-        [(75, 20, "Hushed Drowner"), (69, 16, "Hushed Drowner"), (81, 16, "Hushed Drowner"), (75, 24, "Hushed Drowner")],
-        [(75, 50, "Hushed Drowner"), (73, 54, "Crushed Wraith"), (77, 54, "Crushed Wraith")],
-    ],
-}
-
-
-def _reach(zone, start):
-    return _reach_uf(zone, start)
+PLANS = {RIM: P_RIM, DESCENT: P_DESCENT, FLOOR_: P_FLOOR, HUSH: P_HUSH}
+KIT = CaveKit("sunless_call", PLANS)
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES, KIT.CHESTS, KIT.ROOM_NAMES
+#: the packs as the sims fight them (tools/fit_raids.py)
+PACKS = {n: [spots for _lvl, spots in p["packs"]] for n, p in PLANS.items()}
+build, generate = KIT.build, KIT.generate
 
 
 def build_floor(name):
-    from tools.dungeon_builder import _aspect
-    spec = SPEC[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in list(spec["rooms"].values()) + spec["extra"] + spec["cells"]:
-        for x, y in _cells_of(_room_shape(r)):
-            _open(zone, x, y)
-    for pts, w in spec["passes"] + spec["cell_links"]:
-        for x, y in _cells_of(("path", pts, w)):
-            _open(zone, x, y)
-    for sh in spec["walls"]:
-        for x, y in _cells_of(sh):
-            if 0 <= x < W and 0 <= y < H:
-                zone.collision_layer[y][x] = "rock"
-    for sh in spec["void"]:
-        for x, y in _cells_of(sh):
-            if 1 <= x < W - 1 and 1 <= y < H - 1:
-                # the whole shape is the drop or the water, rock or not: unwalkable by itself, painted as what fills it
-                zone.collision_layer[y][x] = None
-                zone.set_tile(x, y, "lava", "base")
-    # the ledges and rooms stand on the drop, not in it: carved back after it
-    if name == DESCENT:
-        for r in list(spec["rooms"].values()) + spec["extra"] + spec["cells"]:
-            for x, y in _cells_of(_room_shape(r)):
-                _open(zone, x, y)
-        for pts, w in spec["cell_links"]:
-            for x, y in _cells_of(("path", pts, w)):
-                _open(zone, x, y)
-    for sh in spec["bridges"]:
-        for x, y in _cells_of(sh):
-            _open(zone, x, y)
-    for (x, y) in spec["pillars"]:
-        b.pillar(x, y, 2)
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-                if zone.get_tile(dx, yy, "base") == "lava":
-                    zone.set_tile(dx, yy, "stone", "base")
-    seen = _reach(zone, spec["start"])
-    for y in range(H):
-        for x in range(W):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-    chests = [((c[1] + c[3]) // 2, (c[2] + c[4]) // 2) if c[0] == "rect" else (c[1], c[2]) for c in spec["cells"]]
-    keep = {(x, y) for (x, y, _n) in spec["bosses"]} | set(spec["doors"]) | set(chests)
-    taken = set()
-    for (path, x, by, h, on_pillar) in DRESS[name]:
-        wt = max(1, round(h * _aspect(path)))
-        ax, ay = x - wt // 2, by - h + 1
-        foot = {(xx, yy) for xx in range(ax, ax + wt) for yy in range(ay, by + 1)}
-        if foot & taken:
-            raise AssertionError((name, "props overlap", path, x, by))
-        if not on_pillar:
-            bad = [t for t in {(xx, by) for xx in range(ax, ax + wt)} if t not in seen]
-            if bad:
-                raise AssertionError((name, "prop not standing on floor", path, x, by, bad))
-            if foot & keep:
-                raise AssertionError((name, "prop on a boss, chest or door", path, x, by))
-        taken |= foot
-        b.prop(path, x, by, h, solid=(False if on_pillar else "core"), fraction=0.34)
-    after = _reach(zone, spec["start"])
-    lost = [t for t in seen if zone.is_walkable(*t) and t not in after]
-    if lost:
-        raise AssertionError((name, "props cut off floor", lost[:5]))
-    for (x, y, n) in spec["bosses"]:
-        if (x, y) not in after:
-            raise AssertionError((name, "boss out of reach", n, x, y))
-    missing = [p for p in chests + list(spec["doors"]) if p not in after]
-    if missing:
-        raise AssertionError((name, "unreachable", missing))
-    zone.boss_positions = list(spec["bosses"])
-    zone.boss_position = next(f for f in spec["bosses"] if f[2] == spec["final"])[:2]
-    zone.chest_spots = chests
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        cells = list(_cells_of(_room_shape(r)))
-        xs, ys = [c[0] for c in cells], [c[1] for c in cells]
-        zone.add_subzone(rname, max(0, min(xs)), max(0, min(ys)), max(xs) - max(0, min(xs)) + 1,
-                         max(ys) - max(0, min(ys)) + 1)
-    return zone, b
-
-
-def preview(name, path, scale=4):
-    from PIL import Image, ImageDraw
-    zone, _b = build_floor(name)
-    W, H = zone.width, zone.height
-    im = Image.new("RGB", (W * scale, H * scale), (22, 22, 28))
-    d = ImageDraw.Draw(im)
-    for y in range(H):
-        for x in range(W):
-            if zone.get_tile(x, y, "base") == "lava":
-                c = (30, 50, 90)
-            elif zone.is_walkable(x, y):
-                c = (196, 190, 172)
-            else:
-                continue
-            d.rectangle([x * scale, y * scale, (x + 1) * scale - 1, (y + 1) * scale - 1], fill=c)
-    for lm in zone.landmarks:
-        spr = Image.open(lm["sprite_key"]).convert("RGBA").resize((lm["width_tiles"] * scale,
-                                                                   lm["height_tiles"] * scale))
-        im.paste(spr, (lm["anchor_x"] * scale, lm["anchor_y"] * scale), spr)
-    for pack in PACKS[name]:
-        for (x, y, _m2) in pack:
-            d.ellipse([x * scale - 3, y * scale - 3, x * scale + 3, y * scale + 3], fill=(230, 140, 30))
-    for (x, y, _n) in zone.boss_positions:
-        d.ellipse([x * scale - 8, y * scale - 8, x * scale + 8, y * scale + 8], fill=(210, 30, 40),
-                  outline=(255, 255, 255), width=2)
-    for (x, y) in zone.chest_spots:
-        d.rectangle([x * scale - 4, y * scale - 4, x * scale + 4, y * scale + 4], fill=(240, 200, 40))
-    for (x, y) in SPEC[name]["doors"]:
-        d.rectangle([x * scale - 6, y * scale - 6, x * scale + 6, y * scale + 6], fill=(60, 200, 90))
-    im.save(path)
-    return path
-
-
-def _baked(name):
-    def f():
-        return build_floor(name)[0], None
-    return f
-
-
-build_rim_baked, build_descent_baked, build_floor_baked = _baked(RIM), _baked(DESCENT), _baked(FLOOR_)
-build_hush_baked = _baked(HUSH)
-
-
-def _snap(zone, pack, rad=6):
-    out = []
-    for (x, y, m) in pack:
-        if not zone.is_walkable(x, y) or (x, y) in {(o[0], o[1]) for o in out}:
-            best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1)
-                        for dx in range(-rad, rad + 1)
-                        if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)
-                        and (x + dx, y + dy) not in {(o[0], o[1]) for o in out}), default=None)
-            if best is None:
-                raise AssertionError(("trash with no floor within reach", zone.name, m, x, y))
-            x, y = best[1], best[2]
-        out.append((x, y, m, 60))
-    return out
+    return KIT.build(name)
 
 
 def generate_floor(name):
     if name == BOAT:
         return generate_boat()
-    zone, _b = build_floor(name)
-    packs = [_snap(zone, p) for p in PACKS[name]]
-    zone.trash_packs = packs
-    zone.trash_spawns = [m for p in packs for m in p]
-    from tools.handbuilt_vot_caves import register_baked
-    import os
-    if os.path.isdir(BAKED[name]):
-        register_baked(zone, BAKED[name])
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
+    zone = KIT.generate(name)
     if name in TIER:
         from world import underwater_effects as UW
         UW.apply(zone, TIER[name])
@@ -503,10 +333,3 @@ def generate_boat():
     from tools.handbuilt_vot_caves import register_baked
     register_baked(zone, R.BAKED.format("raider_deck"))
     return zone
-
-
-if __name__ == "__main__":
-    for n in (RIM, DESCENT, FLOOR_, HUSH):
-        z, _b = build_floor(n)
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions))

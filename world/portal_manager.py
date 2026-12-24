@@ -1712,23 +1712,23 @@ class PortalManager:
             # naga's floor and his Hush. Each way on opens once that map's boss is down (raids.json "doors").
             "The Sunless Call": {
                 (94, 35): ("The Ashen Reach", 78, 11),             # back off the boat onto the jetty
-                (18, 35): ("The Sunless Call: The Rim", 85, 124),  # over the bow, onto the landing
+                (18, 35): ("The Sunless Call: The Rim", 96, 145),  # over the bow, onto the landing
             },
             "The Sunless Call: The Rim": {
-                (85, 131): ("The Sunless Call", 20, 35),           # back aboard
-                (84, 2): ("The Sunless Call: The Descent", 14, 7), # over the Lip, into the vortex
+                (96, 151): ("The Sunless Call", 20, 35),           # back aboard
+                (96, 0): ("The Sunless Call: The Descent", 20, 6), # over the Lip, into the vortex
             },
             "The Sunless Call: The Descent": {
-                (14, 0): ("The Sunless Call: The Rim", 84, 6),
-                (75, 84): ("The Sunless Call: The Floor", 80, 3),     # down out of the bottom of the vortex
+                (20, 0): ("The Sunless Call: The Rim", 96, 6),
+                (76, 199): ("The Sunless Call: The Floor", 85, 6),     # down out of the bottom of the vortex
             },
             "The Sunless Call: The Floor": {
-                (80, 0): ("The Sunless Call: The Descent", 75, 80),
-                (80, 131): ("The Sunless Call: The Hush", 75, 3),
+                (85, 0): ("The Sunless Call: The Descent", 76, 193),
+                (85, 175): ("The Sunless Call: The Hush", 76, 6),
             },
             "The Sunless Call: The Hush": {
-                (75, 0): ("The Sunless Call: The Floor", 80, 127),
-                (75, 131): ("The Ashen Reach", 78, 11),            # the fast way out, past him
+                (76, 0): ("The Sunless Call: The Floor", 85, 169),
+                (76, 171): ("The Ashen Reach", 78, 11),            # the fast way out, past him
             },
 
             "The Emberdeep": {
