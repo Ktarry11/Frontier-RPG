@@ -13,6 +13,10 @@ a part first sends the layout their game laid out, which becomes the run's. Afte
 the whole run, so a pack killed stays dead in everyone's game, and walking back into a part doesn't bring it back.
 The leader's game sends the run whenever the layout changes and every few seconds besides.
 
+A RAID is one run too, every map of it (24 Dec 2026). It goes by the leader's week: what they've killed stays dead, their
+doors are open, and their key lets the group in. What the group kills there is on everybody's own week afterwards, and a
+friend who has already beaten a boss this week can help with it again but gets nothing more from it (coop/fight.py).
+
 A FOLLOWER (anyone else in the group) walking through the door of the leader's dungeon goes in the way the leader
 did: heroic if it's a heroic run (taking the day's heroic lockout, as solo), timewalking if it's that, normal
 otherwise. Inside, their game shows the run's packs instead of laying out its own. Walking into a pack asks the
@@ -39,6 +43,10 @@ def run_of(zone):
     if not zone:
         return None
     try:
+        from world.raid import raid_of_zone, get
+        rid = raid_of_zone(zone)                             # a RAID is one run, whichever of its maps you're on
+        if rid is not None:
+            return get(rid).get("name") or rid
         from world.zone_classification import is_dungeon
         if not is_dungeon(zone):
             return None
@@ -48,9 +56,19 @@ def run_of(zone):
         return None
 
 
+def raid_id_of(run):
+    """The raid a run is, or None."""
+    from world.raid import raids
+    return next((rid for rid, r in raids().items() if r.get("name") == run), None)
+
+
 def pack_of(sp):
-    return {"m": [[int(x), int(y), str(n), int(lv) if lv is not None else None] for (x, y, n, lv) in sp.members],
-            "n": sp.creature_name, "l": sp.level, "b": bool(sp.is_boss), "d": bool(sp.defeated)}
+    d = {"m": [[int(x), int(y), str(n), int(lv) if lv is not None else None] for (x, y, n, lv) in sp.members],
+         "n": sp.creature_name, "l": sp.level, "b": bool(sp.is_boss), "d": bool(sp.defeated)}
+    at = getattr(sp, "raid_origin", None)
+    if at:
+        d["o"] = [int(at[0]), int(at[1])]                    # what a raid's weekly save knows it by (world/raid.spawn_key)
+    return d
 
 
 def point_of(d):
@@ -61,6 +79,8 @@ def point_of(d):
     sp = SpawnPoint(members[0][0], members[0][1], str(d.get("n") or members[0][2]), is_boss=bool(d.get("b")),
                     level=d.get("l"), members=members)
     sp.defeated = bool(d.get("d"))
+    if isinstance(d.get("o"), list) and len(d["o"]) == 2:
+        sp.raid_origin = (int(d["o"][0]), int(d["o"][1]))
     return sp
 
 
@@ -72,7 +92,9 @@ def outside_door(zm, run):
     """(zone, x, y) just outside the door into `run` in this world, or None."""
     try:
         from world.atlas import build_catalogue
-        parts = next((r.get("parts") or [run] for r in build_catalogue() if r.get("run") == run), [run])
+        from world.raid import raids
+        parts = next((r["maps"] for r in raids().values() if r.get("name") == run), None) or \
+            next((r.get("parts") or [run] for r in build_catalogue() if r.get("run") == run), [run])
     except Exception:                                        # noqa: BLE001
         parts = [run]
     inside = set(parts)
@@ -210,6 +232,10 @@ class Runs:
             return
         parts = {z: [pack_of(sp) for sp in pts] for z, pts in self.points.items()}
         msg = {"t": "d_run", "run": self.run, "mode": self.mode, "parts": parts}
+        rid = raid_id_of(self.run)
+        if rid is not None:                                  # the raid's doors and its Darkened wing go by our week
+            from world.raid import bosses_down
+            msg["down"] = bosses_down(rid)
         for p in self.groups.mates():
             self.co.send_to(p.id, msg)
         self._sent_sig = {z: _sig(pts) for z, pts in self.points.items()}
@@ -227,6 +253,11 @@ class Runs:
         if self.run is None or run_of(zone) != self.run or zone in self.points:
             return
         pts = [p for p in (point_of(d) for d in (msg.get("packs") or [])[:200] if isinstance(d, dict)) if p]
+        if raid_id_of(self.run) is not None:
+            from world.raid import apply_save
+            for sp in pts:
+                sp.defeated = False                          # theirs had their own week's dead in it: it's our week that counts
+            apply_save(zone, pts)
         self.points[zone] = pts
         self.send()
 
@@ -281,7 +312,8 @@ class Runs:
         parts = msg.get("parts") if isinstance(msg.get("parts"), dict) else {}
         first = self.theirs is None or self.theirs.get("run") != run
         self.theirs = {"run": run, "mode": str(msg.get("mode") or "normal"), "parts": parts,
-                       "leader": peer.id, "name": peer.name}
+                       "leader": peer.id, "name": peer.name,
+                       "down": [str(b) for b in (msg.get("down") or [])][:40]}
         if self.waiting_since is not None:
             self.waiting_since = None
             self._say(f"{peer.name} is back. The run carries on.")
