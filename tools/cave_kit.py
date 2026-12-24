@@ -93,7 +93,7 @@ SHINES = {
     "green": ("dw_egg_sacs", "dw_fume_vent", "dw_ooze_cauldron", "dw_glow_crater", "dw_seep_pool", "dw_slag_crystals", "pl_cauldron_live", "bbc_fel_brazier", "bbc_fel_bonfire", "bbc_fel_pylon", "scholo_alchemy_table", "pl_plague_mushrooms",
               "vot_fel_crystals", "fr_fel_mushrooms", "fw_fel_brazier", "fw_fel_crystals", "fw_fel_obelisk", "fw_demon_portal", "fw_shard_cage", "fw_summoning_dais"),
     "violet": ("gz_bronze_brazier", "gz_crystal_crewman", "gz_lattice_obelisk", "gz_floor_seam", "gz_offering_basin", "gz_hinge_pin", "gz_mirror_monolith", "ud_crystal_violet", "ab_glow_anemones", "ab_vent_cluster", "kf_naga_shrine", "fz_rune_stone", "dw_glass_spire", "dw_air_tear", "dw_stopped_fire", "scholo_ritual_stone", "pl_necro_obelisk", "ps_scourge_obelisk", "rf_void_crystals", "fr_ritual_circle", "ritual_circle"),
-    "red": ("ab_crucible", "ab_casting_mould", "ab_slag_heap", "ab_black_smoker", "ab_vent_rock", "ab_ore_vent", "ritual_brazier", "rf_lava_stalagmite", "lava_spikes", "dw_ember_ash", "rf_lava_pool", "rf_lava_fissure", "bbc_lava_pool", "fz_slag_pool", "rf_summoning_circle", "rf_cult_circle"),
+    "red": ("na_dark_brazier", "ab_crucible", "ab_casting_mould", "ab_slag_heap", "ab_black_smoker", "ab_vent_rock", "ab_ore_vent", "ritual_brazier", "rf_lava_stalagmite", "lava_spikes", "dw_ember_ash", "rf_lava_pool", "rf_lava_fissure", "bbc_lava_pool", "fz_slag_pool", "rf_summoning_circle", "rf_cult_circle"),
 }
 SHINE = {prop: k for k, props in SHINES.items() for prop in props}
 

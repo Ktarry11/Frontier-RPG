@@ -237,7 +237,7 @@ def build():
         "with me a while, because there's something I'd like to give you.",
         [dialogue("the_lifts", "the_fourth_attempt", "the_horn")],
         "Sit on the counterweight, if you like. It's the only thing out here that's never moved.",
-        "Take it, it's yours. When the way up opens, you'll blow it at the foot of the lifts, and the Horn will "
+        "Take it, it's yours. Blow it at the foot of the lifts and the way up opens, and the Horn will "
         "follow you up.\n\nThat's all I'll say today. The rest of it's for when we're standing at the top.",
         requires_quests=["mq7_thralls_watch", "mq7_the_camp_holds", "mq7_names_at_the_well"]))
     return out

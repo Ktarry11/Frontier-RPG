@@ -43961,6 +43961,968 @@
         "health": 1.0,
         "damage": 1.0
       }
+    },
+    "The Lift-Warden": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_the_lift_warden",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "landing",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Risen Bluff-Guard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_risen_bluff_guard",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "landing",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Chain-Fed Hound": {
+      "template": "demon_hound",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_chain_fed_hound",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "landing",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Lift-Winder": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_lift_winder",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "landing",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "The Hungering Pack": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_the_hungering_pack",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Skorrag the Tanner": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_skorrag_the_tanner",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Nahari, the Huntress Who Rises": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_nahari__the_huntress_who_rises",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Trophy Stalker": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_trophy_stalker",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Risen Huntsman": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_risen_huntsman",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Tanner's Flayer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_tanner_s_flayer",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Hide-Laden Kodo": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_hide_laden_kodo",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "The Wolf's Head": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_the_wolf_s_head",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Kodo's Head": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_the_kodo_s_head",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Lion's Head": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_the_lion_s_head",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Lift Chain": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_the_lift_chain",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "landing",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Stolen Hide": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_stolen_hide",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "A Shape in the Trees": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_a_shape_in_the_trees",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Nahari's Hound": {
+      "template": "demon_hound",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_nahari_s_hound",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Oroken, the Strung Shaman": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_oroken__the_strung_shaman",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Vision-Drinker": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_the_vision_drinker",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Mourning Mother": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_the_mourning_mother",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Drowned Seer": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_drowned_seer",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Strung Wailer": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_strung_wailer",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Pool Crawler": {
+      "template": "demon_hound",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_pool_crawler",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Mourner-in-Chains": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_mourner_in_chains",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "The Choir of Elders": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_the_choir_of_elders",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "elder",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Ancestor-Engine": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_the_ancestor_engine",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "elder",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Neyani Gloomwalker, the Unbloomed": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_neyani_gloomwalker__the_unbloomed",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "elder",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Rootbound Elder": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_rootbound_elder",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "elder",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Grasping Root": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_grasping_root",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "elder",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Wheel-Hand": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_wheel_hand",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "elder",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Heartwood Hulk": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_heartwood_hulk",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "elder",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "The Totem of Mouths": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_the_totem_of_mouths",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "high",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Vorghast, the Butcher of the Bluff": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_vorghast__the_butcher_of_the_bluff",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "high",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Ixaveth, Mother of Hooks": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_ixaveth__mother_of_hooks",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "high",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Butcher's Boy": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_butcher_s_boy",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Hook Novice": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_hook_novice",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Rack Brute": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_rack_brute",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "high",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Cairne Bloodhoof, Unmade": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "fb_cairne_bloodhoof__unmade",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "sun",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Totem of Cinders": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_totem_of_cinders",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Totem of Drowning": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_totem_of_drowning",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Totem of Grinding": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_totem_of_grinding",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Totem of Howling": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_totem_of_howling",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Reaching Hand": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_reaching_hand",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The One She Held Longest": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_the_one_she_held_longest",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Wheel Itself": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_the_wheel_itself",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "elder",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Bud on the Branch": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_bud_on_the_branch",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "elder",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "A Chain Between Two": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_a_chain_between_two",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Grabbing Hand": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_grabbing_hand",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "sun",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "One of His Arms": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_one_of_his_arms",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "sun",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Other Head": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_the_other_head",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "sun",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Loose Eye": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_loose_eye",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "One of the Kept": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_one_of_the_kept",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "spirit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Bound Ancestor": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_bound_ancestor",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "elder",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Risen by the Call": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_risen_by_the_call",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Handmaid of Hooks": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_handmaid_of_hooks",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Hide With Nobody In It": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_hide_with_nobody_in_it",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "hunter",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Chieftain's Guard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fb_chieftain_s_guard",
+      "raid": "fallen_bluff",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
     }
   }
 }

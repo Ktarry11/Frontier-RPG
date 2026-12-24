@@ -58,6 +58,7 @@ def _load():
     from combat.encounters import unmapped_originals  # noqa: F401  (the Unmapped's twenty originals)
     from combat.encounters import gallery_zero  # noqa: F401  (Gallery Zero, the Underdark raid)
     from combat.encounters import sunless_call  # noqa: F401  (the Sunless Call, the Tempest raid)
+    from combat.encounters import fallen_bluff  # noqa: F401  (the Fallen Bluff, the largest T1 raid)
     from combat.encounters import underforge  # noqa: F401  (the Underforge of the First House, the Celestial raid)
     from combat.encounters import lapidary  # noqa: F401  (the Lapidary, the Shardcut's dungeon, 13-16)
     from combat.encounters import founders_deep  # noqa: F401  (the Founders' Deep, the Crownlands' dungeon, 21-25)
@@ -105,6 +106,8 @@ def attach(engine):
     if os.environ.get("FRONTIER_ENCOUNTERS", "").lower() == "off":
         engine._encounters = []
         return
+    for a in list(getattr(engine, "allies", None) or []):
+        a._enc_place = None                 # nobody's still in the last fight's cage
     _load()
     from combat.encounters.athenaeum import clear_lessons_outside
     clear_lessons_outside(engine)
@@ -141,14 +144,23 @@ def monster_turn(engine, monster):
     return False
 
 
+def not_over(engine):
+    """Everything on the other side is down. True if a script has it get up again."""
+    return any([s.not_over() for s in _scripts(engine)])
+
+
 def on_ability(engine, actor, ability, target, ok):
     for s in _scripts(engine):
         s.on_ability(actor, ability, target, ok)
 
 
 def after_turn(engine, actor):
-    for s in _scripts(engine):
-        s.after_turn(actor)
+    eye, engine._eye = getattr(engine, "_eye", None), None        # a script sees the whole fight, wherever the actor is
+    try:
+        for s in _scripts(engine):
+            s.after_turn(actor)
+    finally:
+        engine._eye = eye
 
 
 def end(engine, victory):

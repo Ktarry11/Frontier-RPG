@@ -48,9 +48,9 @@ import build_sea_patterns as SP  # noqa: E402
 A, W = "armor", "weapon"
 EPIC = 72
 SKILL = 325            # the tier one cap (Kyle, 14 Dec 2026)
-UF, GZ, SC = "underforge", "gallery_zero", "sunless_call"
-INGOT, GLASS, PEARL = "storm_forged_ingot", "zero_glass", "stormtide_pearl"
-MAT = {UF: INGOT, GZ: GLASS, SC: PEARL}
+UF, GZ, SC, FB = "underforge", "gallery_zero", "sunless_call", "fallen_bluff"
+INGOT, GLASS, PEARL, EMBER = "storm_forged_ingot", "zero_glass", "stormtide_pearl", "eclipse_ember"
+MAT = {UF: INGOT, GZ: GLASS, SC: PEARL, FB: EMBER}
 
 #: the two newer raid materials, crafting reagents from now on (their loot files already drop them)
 REAGENTS = {
@@ -62,6 +62,9 @@ REAGENTS = {
             "stack_limit": 20, "sell_price": 1200, "icon_id": "stormtide_pearl", "source": "raid",
             "description": "A pearl from the vortex, grey as a storm cloud. Hold it up and there's lightning moving "
                            "inside it."},
+    EMBER: {"name": "Eclipse Ember", "material_type": "mob_reagent", "profession": "trade_goods", "tier": "endgame",
+            "stack_limit": 20, "sell_price": 1600, "icon_id": "eclipse_ember", "source": "raid",
+            "description": "A coal that burns black, with a thin gold edge. It was the sun's, and it wants to go back."},
 }
 
 # ------------------------------------------------------------------------------------------------------------ procs
@@ -188,12 +191,47 @@ GEAR = [
      buff("on_weapon_swing", 15, 4, "sc_idol_swell", "The Swell", 3, {"damage_dealt_pct": 8},
           "Your attacks have a 15% chance to catch the Swell: 8% more damage for 3 turns. Can't happen again for 4 "
           "turns.")),
+
+    # ---- the Fallen Bluff: one a boss, fourteen in all, over the six trades (23 Dec 2026)
+    ("fb_lift_gang_harness", FB, "leatherworking", "Lift-Gang Harness", "chest", A, "leather", "agility", "The Lift-Warden",
+     "It's got a ring on the back for the rope, and you'll want to keep the ring.", None),
+    ("fb_three_headed_torc", FB, "jewelcrafting", "Three-Headed Torc", "neck", A, None, "feral", "The Hungering Pack",
+     "A wolf, a lion and a kodo, and each of them has got hold of the next one's ear.", None),
+    ("fb_tanners_masterpiece", FB, "tailoring", "The Tanner's Masterpiece", "chest", A, "cloth", "shadow", "Skorrag the Tanner",
+     "It's cloth. Everybody asks, so it's written on the label.", None),
+    ("fb_nahari_recurve", FB, "woodworking", "Recurve of the Risen Huntress", "ranged", W, "bow", "hunter_crit",
+     "Nahari, the Huntress Who Rises", "It's been broken twice and it's grown back stronger both times.", None),
+    ("fb_strung_totem", FB, "woodworking", "The Strung Totem", "ranged", W, "totem", "tide_healer", "Oroken, the Strung Shaman",
+     "It hangs from your belt on four little chains, and it's never still.",
+     hot("on_heal_cast", 15, 3, "fb_strung_totem", "Strung Up", 4, 0.5,
+         "Your heals have a 15% chance to leave the ally Strung Up, healing them again over 4 turns, growing with your healing "
+         "power. Can't happen again for 3 turns.")),
+    ("fb_foresight_goggles", FB, "engineering", "Foresight Goggles", "head", A, "leather", "nature", "The Vision-Drinker",
+     "They show you the next second of everything. It's mostly people blinking.", None),
+    ("fb_mothers_embrace", FB, "leatherworking", "The Mother's Embrace", "chest", A, "mail", "mail_caster", "The Mourning Mother",
+     "It does up at the back, by itself, and it gives you a squeeze.", None),
+    ("fb_choir_robe", FB, "tailoring", "Robe for One Voice", "chest", A, "cloth", "high_healer", "The Choir of Elders",
+     "The same cut as theirs with three of the necks left out.", None),
+    ("fb_little_wheel", FB, "engineering", "The Little Wheel", "trinket", A, None, "strength", "The Ancestor-Engine",
+     "It goes round when you hit things. There's nobody on this one, and it was checked.",
+     proc("on_weapon_swing", 14, 4, "Your attacks have a 14% chance to bring the Little Wheel round: a free attack at once. Can't "
+          "happen again for 4 turns.", extra_attack=True)),
+    ("fb_first_flower_ring", FB, "jewelcrafting", "Ring of the First Flower", "ring", A, None, "high_healer",
+     "Neyani Gloomwalker, the Unbloomed", "The stone's cut like a bud, and there's a line of light down the middle where it's started to open.", None),
+    ("fb_gag_of_iron", FB, "blacksmithing", "The Iron Gag", "head", A, "plate", "tank", "The Totem of Mouths",
+     "It's a very good helm, and whoever's in it can't be heard complaining.", None),
+    ("fb_butchers_block", FB, "blacksmithing", "The Butcher's Block", "off_hand", W, "shield", "shield_tank",
+     "Vorghast, the Butcher of the Bluff", "It's had a lot of practice being hit with something sharp.", None),
+    ("fb_matrons_hooks", FB, "blacksmithing", "The Matron's Good Hooks", "main_hand", W, "fist_weapon", "rogue_crit",
+     "Ixaveth, Mother of Hooks", "They're sold as a set and she'd be cross if you lost one.", None),
+    ("fb_runespear_haft", FB, "blacksmithing", "Runespear, Reforged", "main_hand", W, "polearm", "strength_crit",
+     "Cairne Bloodhoof, Unmade", "It's made to his grandfather's pattern, for whoever has to go up there next.", None),
 ]
 
 #: a trade's inputs for one raid's piece, before the slot's share (tools/build_sea_patterns.SHARE)
 def gear_inputs(trade, raid):
     m = MAT[raid]
-    extra = {UF: {}, GZ: {"gem_deepglass_lens": 2}, SC: {"gem_lagoon_pearl": 2}}[raid]
+    extra = {UF: {}, GZ: {"gem_deepglass_lens": 2}, SC: {"gem_lagoon_pearl": 2}, FB: {"gem_glacier_sapphire": 4}}[raid]
     base = {
         "blacksmithing": {"bar_sylvanite": 14, m: 6, "gem_glacier_sapphire": 2},
         "tailoring": {"bolt_chronoweave": 12, m: 4, "gem_glacier_sapphire": 2},
@@ -282,10 +320,34 @@ ENCHANTS = {
         "Enchant Gloves: Pearl-Diver's Touch", "Pearl-Diver's Touch", "gloves", 322,
         {"spell_power": 10, "spell_hit_rating": 5}),
         {"pearl_dust": 12, "tide_essence": 3, PEARL: 2}),
+
+    "enchant_weapon_corona": (FB, _ench(
+        "Enchant Weapon: Corona", "Corona", "weapon", 325, {}, False,
+        buff("on_crit", 18, 1, "ench_fb_corona", "Corona", 4, {"damage_dealt_pct": 2},
+             "Your critical strikes have an 18% chance to light the Corona: 2% more damage for 4 turns, stacking up to 3 times. Can't "
+             "happen again for 1 turn.")),
+        {"umbral_dust": 16, "eclipse_essence": 5, EMBER: 3}),
+    "enchant_shield_last_post": (FB, _ench(
+        "Enchant Shield: Last Post", "Last Post", "shield", 324, {"stamina": 5}, True,
+        buff("on_block", 25, 1, "ench_fb_last_post", "Last Post", 4, {"armor_pct": 4},
+             "When you block, a 25% chance to hold the Last Post: 4% more armour for 4 turns, stacking up to 3 times. Can't happen "
+             "again for 1 turn.")),
+        {"umbral_dust": 14, "eclipse_shard": 3, EMBER: 3}),
+    "enchant_chest_eleventh_name": (FB, _ench(
+        "Enchant Chest: The Last Name", "The Last Name", "chest", 323, {"stamina": 14, "strength": 6, "agility": 6}),
+        {"umbral_dust": 12, "eclipse_shard": 2, EMBER: 2}),
+    "enchant_boots_long_stair": (FB, _ench(
+        "Enchant Boots: The Long Stair", "The Long Stair", "boots", 322, {"stamina": 12, "haste_rating": 6}),
+        {"umbral_dust": 12, "eclipse_essence": 3, EMBER: 2}),
+    "enchant_ring_black_sun": (FB, _ench(
+        "Enchant Ring: Black Sun", "Black Sun", "ring", 322, {"attack_power": 12, "hit_rating": 4}),
+        {"umbral_dust": 10, "eclipse_essence": 3, EMBER: 2}),
 }
+for _k in ("enchant_weapon_corona", "enchant_shield_last_post"):
+    ENCHANTS[_k][1]["proc"]["apply_effect"]["max_stacks"] = 3
 
 #: a group with no scroll art of its own borrows the one for its stat, as the existing ones do
-SCROLL = {"enchant_ring_lattice": "enchant_scroll_weapon_sp_greater",
+SCROLL = {"enchant_ring_black_sun": "enchant_scroll_weapon_sp_greater", "enchant_ring_lattice": "enchant_scroll_weapon_sp_greater",
           "enchant_off_hand_zero_sight": "enchant_scroll_bracer_int_greater"}
 
 # ----------------------------------------------------------------------------------------------------- consumables
@@ -417,11 +479,24 @@ CONSUMABLES = [
     _r(GZ, "cooked_drinks", _drink("raid_drink_zero_glass_tea", "Zero-Glass Tea", {"spell_power": 28, "mp5": 6},
                                    "Steeped over a shard of the glass, so it never quite cools."),
        "cooking", 3, 322, {"herb_nightcap": 1, GLASS: 1, "cook_water": 2}),
+    _r(FB, "elixirs", _elixir("raid_elixir_bluff_guard", "Bluff-Guard's Bitter", "guardian", {"stamina": 40, "defense_rating": 14},
+                              "The guards had a tot of it at the change of every watch. They haven't changed the watch in a while."),
+       "alchemy", 1, 322, {"herb_bloodthistle": 2, "herb_nightcap": 2, EMBER: 1, **VIAL}),
+    _r(FB, "elixirs", _elixir("raid_elixir_black_sun", "Black Sun Cordial", "battle", {"spell_power": 40, "healing_power": 40, "intellect": 10},
+                              "It's black until you hold it to the light, and then there's a gold ring round it."),
+       "alchemy", 1, 323, {"herb_voidpetal": 1, "herb_bloodthistle": 2, EMBER: 1, **VIAL}),
+    _r(FB, "cooked_meals", _meal("raid_meal_chieftains_table", "The Chieftain's Table",
+                                 {"strength": 20, "agility": 20, "intellect": 20, "spirit": 20, "stamina": 30},
+                                 "Kodo flank, prairie roots and a place set at the end for whoever comes in late.", hp=2900), "cooking", 5, 325,
+       {"meat_warped_kodo_flank": 6, "herb_wraithbloom": 2, EMBER: 1, "cook_spice": 2}),
+    _r(FB, "cooked_drinks", _drink("raid_drink_long_watch", "Long-Watch Coffee", {"stamina": 16, "attack_power": 20, "spell_power": 12},
+                                   "Boiled twice in a helmet, the way they had it at the siege camp."),
+       "cooking", 3, 322, {"herb_nightcap": 1, EMBER: 1, "cook_water": 2}),
     _r(SC, "cooked_drinks", _drink("raid_drink_deep_eye_grog", "Deep-Eye Grog", {"spirit": 22, "mp5": 8},
                                    "Dark rum cut with kelp water. The sailors swear it lets you see in the dark."),
        "cooking", 3, 322, {"herb_kelpheart": 1, PEARL: 1, "cook_water": 2}),
 ]
-FEASTS = {"raid_feast_forge_hall"}
+FEASTS = {"raid_feast_forge_hall", "raid_meal_chieftains_table"}
 
 # ------------------------------------------------------------------------------------------------------------ runes
 #: (raid, family, rank four's effects, its procs, its text). Kyle, 14 Dec 2026: "Increase the penalty. Let's have
@@ -429,9 +504,9 @@ FEASTS = {"raid_feast_forge_hall"}
 #: 'do I want this?' Or 'does THIS suit my build'". So rank four isn't a straight upgrade: the upside about doubles over
 #: rank three's, and so does the cost.
 RAID_RANK = 4
-RUNE_PREFIX = {UF: "First House", GZ: "Zero-Glass", SC: "Stormtide"}
+RUNE_PREFIX = {FB: "Black Sun", UF: "First House", GZ: "Zero-Glass", SC: "Stormtide"}
 #: each raid's glyph colour over the family's own art (tools/slice_rune_sheets.tint)
-RUNE_TINT = {UF: (175, 225, 255), GZ: (205, 140, 255), SC: (90, 225, 210)}
+RUNE_TINT = {FB: (255, 170, 90), UF: (175, 225, 255), GZ: (205, 140, 255), SC: (90, 225, 210)}
 RUNES = [
     (UF, "thunder", {"crit_damage_pct": -0.2},
      [{"trigger": "on_crit", "chance": 100, "icd": 1, "describe": "Your critical hits call down lightning for 190 "
@@ -461,8 +536,15 @@ RUNES = [
      "Dodging or parrying strikes back for 260. But you take 10% more magic damage."),
     (SC, "triage", {"low_health_healing_pct": 0.45, "healing_done": -0.12}, [],
      "Your heals are 45% stronger on allies under 35% health. But your heals are 12% weaker all the time."),
+    (FB, "execution", {"low_health_damage_pct": 0.3, "all_damage": -0.08}, [],
+     "30% more damage to targets under 35% health. But you deal 8% less damage all the time."),
+    (FB, "devourer", {"all_damage": -0.08},
+     [{"trigger": "on_damage_cast", "chance": 100, "icd": 0, "describe": "12% of the damage you deal heals you.", "leech_pct": 0.12}],
+     "12% of your damage heals you. But you deal 8% less damage."),
+    (FB, "pack", {"pet_damage": 0.3, "all_damage": -0.08}, [],
+     "Your pets and summons do 30% more damage. But you deal 8% less yourself."),
 ]
-RUNE_INPUTS = {UF: {"rune_ink_illusion": 2, "greater_eternal_essence": 5, "nexus_crystal": 1, INGOT: 2},
+RUNE_INPUTS = {FB: {"rune_ink_illusion": 2, "greater_eternal_essence": 5, "nexus_crystal": 1, EMBER: 2}, UF: {"rune_ink_illusion": 2, "greater_eternal_essence": 5, "nexus_crystal": 1, INGOT: 2},
                GZ: {"rune_ink_illusion": 2, "greater_eternal_essence": 5, "nexus_crystal": 1, GLASS: 2},
                SC: {"rune_ink_illusion": 2, "greater_eternal_essence": 5, "nexus_crystal": 1, PEARL: 2}}
 RUNE_ICONS = ROOT / "assets/gathering_nodes/runes"
@@ -477,7 +559,7 @@ def build(bad, waiting):
     import build_crafted_gear as C
     from crafted_icon_palette import Picker
     C.PICKER = Picker()
-    docs, pools, named = {}, {UF: [], GZ: [], SC: []}, {}
+    docs, pools, named = {}, {UF: [], GZ: [], SC: [], FB: []}, {}
     picks = SR.load("data/items/crafted_icons.json")
     mats_doc = SR.load("data/gathering/materials.json")
     mats_doc["materials"].update({k: dict(v) for k, v in REAGENTS.items()})
@@ -498,6 +580,8 @@ def build(bad, waiting):
         rec = SR._book(docs, trade)[rid]
         rec.pop("sea", None)
         rec.update(source="drop", raid=raid)
+        if trade == "jewelcrafting":
+            rec["tool"] = "jewelers_kit"
         if pr:
             rec["output"]["item"]["proc"] = pr
         if boss:
@@ -568,7 +652,11 @@ def build(bad, waiting):
         if cid in FEASTS:
             rec["party"] = True
             rec["description"] = rec["description"].rstrip() + NOTE
-        cd[cat][:] = [x for x in cd[cat] if x.get("consumable_id") != cid] + [rec]
+        at = next((i for i, x in enumerate(cd[cat]) if x.get("consumable_id") == cid), None)
+        if at is None:
+            cd[cat].append(rec)
+        else:
+            cd[cat][at] = rec
         SR._book(docs, trade)[rid] = {"name": rec["name"], "inputs": dict(inputs), "skill_required": skill,
                                       "output": {"kind": "consumable", "consumable_id": cid,
                                                  **({"count": n} if n > 1 else {})},

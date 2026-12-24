@@ -9910,6 +9910,114 @@
         297
       ],
       "source": "trainer"
+    },
+    "fb_three_headed_torc": {
+      "name": "Three-Headed Torc",
+      "inputs": {
+        "bar_sylvanite": 4,
+        "gem_glacier_sapphire": 3,
+        "eclipse_ember": 4
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "feral",
+        "flavor": "A wolf, a lion and a kodo, and each of them has got hold of the next one's ear.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Three-Headed Torc",
+          "slot": "neck",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 20,
+            "stamina": 17
+          },
+          "secondary_stats": {
+            "attack_power": 61
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28527,
+          "flavor_text": "A wolf, a lion and a kodo, and each of them has got hold of the next one's ear.",
+          "identity": "feral",
+          "icon_id": "gear_epic_neck_2"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "found_on": "The Hungering Pack",
+      "raid": "fallen_bluff",
+      "tool": "jewelers_kit"
+    },
+    "fb_first_flower_ring": {
+      "name": "Ring of the First Flower",
+      "inputs": {
+        "bar_sylvanite": 4,
+        "gem_glacier_sapphire": 3,
+        "eclipse_ember": 4
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "spi_healer",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "high_healer",
+        "flavor": "The stone's cut like a bud, and there's a line of light down the middle where it's started to open.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Ring of the First Flower",
+          "slot": "ring",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 17,
+            "spirit": 13
+          },
+          "secondary_stats": {
+            "healing_power": 72
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28527,
+          "flavor_text": "The stone's cut like a bud, and there's a line of light down the middle where it's started to open.",
+          "identity": "high_healer",
+          "icon_id": "gear_epic_ring_2"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "found_on": "Neyani Gloomwalker, the Unbloomed",
+      "raid": "fallen_bluff",
+      "tool": "jewelers_kit"
     }
   }
 }

@@ -121,6 +121,8 @@ def apply(eng, snap):
             o.turn_meter = float(st["tm"] or 0)
         if st.get("row"):
             o.row = st["row"]
+        o._enc_place = e.get("place")
+        o._looks_like = e.get("looks")
         effects = []
         for d in st.get("eff") or []:
             try:
@@ -135,6 +137,9 @@ def apply(eng, snap):
                 ab.current_cooldown = int(cd.get(aid, 0) or 0)
     eng.pets = pets
     eng.combatants = list(eng.allies) + pets + list(eng.enemies)
+    eng.encounter_warnings = {k: dict(w, target=objs.get(w.get("target")))
+                              for k, w in (snap.get("warns") or {}).items()}
+    eng.encounter_track = snap.get("track")
     cur = snap.get("cur")
     eng.current_actor = objs.get(cur) if cur is not None else None
     tables = {}

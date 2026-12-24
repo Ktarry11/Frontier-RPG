@@ -250,7 +250,25 @@ class PortalManager:
             # THE FALLEN BLUFF APPROACH (Mulgore Act 7, tools/handbuilt_mulgore_north.py)
             "The Fallen Bluff Approach": {
                 (90, 197): ("The Bloodhoof Approach", 80, 6),
+                (90, 43): ("The Fallen Bluff", 70, 124),             # the lift pad: blow the horn (world/raid.py)
             },
+            # THE FALLEN BLUFF (tools/handbuilt_fallen_bluff.py): the Landing's the hub. Three rises off it in any order once
+            # the Lift-Warden's dead, then the stair, and the Black Sun off the top of that (raids.json "doors").
+            "The Fallen Bluff": {
+                (70, 129): ("The Fallen Bluff Approach", 90, 46),
+                (0, 64): ("The Fallen Bluff: The Hunter Rise", 90, 190),
+                (139, 64): ("The Fallen Bluff: The Spirit Rise", 85, 6),
+                (139, 112): ("The Fallen Bluff: The Elder Rise", 90, 193),
+                (70, 0): ("The Fallen Bluff: The High Rise", 80, 203),
+            },
+            "The Fallen Bluff: The Hunter Rise": {(90, 195): ("The Fallen Bluff", 6, 64)},
+            "The Fallen Bluff: The Spirit Rise": {(85, 0): ("The Fallen Bluff", 133, 64)},
+            "The Fallen Bluff: The Elder Rise": {(90, 199): ("The Fallen Bluff", 133, 112)},
+            "The Fallen Bluff: The High Rise": {
+                (80, 209): ("The Fallen Bluff", 70, 6),
+                (80, 0): ("The Fallen Bluff: The Black Sun", 70, 133),
+            },
+            "The Fallen Bluff: The Black Sun": {(70, 139): ("The Fallen Bluff: The High Rise", 80, 6)},
             # WESTERN MULGORE (Mulgore Act 6, tools/handbuilt_mulgore_west.py) and the Venture Co. Mine under it
             "Western Mulgore": {
                 (196, 92): ("The Bloodhoof Approach", 6, 86),

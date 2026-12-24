@@ -3736,6 +3736,8 @@ FAMILY_FALLBACK = {
 #: tools/qa_creature_sprites.py counts it as parked rather than as dead weight. Give one a rule
 #: the moment a creature earns it.
 SPARE = {
+    **{k: "Silithus: townsfolk and friendly hive people, drawn by the towns and not by a creature."
+       for k in ("si_camel", "si_listener", "si_unjoined_guard", "si_unjoined_small", "si_unjoined_speaker", "si_unjoined_worker")},
     # Vorgrun Hall's trash and bosses (claude/stonefallen_art_prompts.md, sheet SF1, 15 Dec 2026): sliced with the
     # Stonefallen's; they come off this list when the dungeon's builder names them.
     # Azshara's open-world creatures (docs/azshara_brief.md): sliced and installed with the caves, given to
@@ -3812,10 +3814,6 @@ for _sid in ("dw_twice_ogre", "dw_echo"):
 # THE SKY (Kyle's sheets SK12 to SK14, 19 Nov 2026): the Sunward Crown wears the first of it
 # (tools/build_sunward_crown_content.py). The rest waits for the Celestial Expanse, Aurelion, the Anchorfields, the
 # Ascendant Bastions, the Firmament and the Veyr and Kharad continents, and comes off this list as each is built.
-# THE FALLEN BLUFF (Mulgore's raid, sheets A, B and Cairne's two): parked until the raid's creatures are written
-for _sid in (SHEETS["fallen_bluff_a"] + SHEETS["fallen_bluff_b"] + SHEETS["fallen_bluff_cairne"]
-             + SHEETS["fallen_bluff_cairne_unmade"]):
-    SPARE.setdefault(_sid, "the Fallen Bluff raid's art, parked until the raid is built")
 for _sid in SHEETS["sky_aetherians"] + SHEETS["sky_veyr_kharad"] + SHEETS["sky_beasts"]:
     SPARE.setdefault(_sid, "a sky figure, parked until the sky zone it's for is built")
 # THE CAELORA START ROUTE (Kyle's sheets CS10 and CS11, 28 Nov 2026): the White Expanse wears its share

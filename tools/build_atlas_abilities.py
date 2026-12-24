@@ -222,7 +222,7 @@ def kit_text(foe, ab):
 
 
 # ====================================================================== pattern mechanics (combat/encounters/patterns.py)
-AT = {"tank": "the tank", "other": "a party member other than the tank", "lowest": "the most wounded party member",
+AT = {"busiest": "whoever has done the most damage since the last time", "tank": "the tank", "other": "a party member other than the tank", "lowest": "the most wounded party member",
       "healer": "the healer", "back": "a party member in the back row"}
 
 
@@ -249,7 +249,7 @@ def pattern_text(enc, m):
         c = p("count", 1)
         who = AT.get(m.kw.get("at", "healer")) if c <= 1 else f"{c} party members"
         t.append(f"{tag(m.kw.get('dispel', 'curse'))}Slows {who}: Haste reduced by {n(p('power', 40))} for "
-                 f"{turns(p('turns', 4))}.")
+                 f"{turns(p('turns', 4))}." + (f" Deals {n(sd(p('dot')))} {sc} damage to them each turn." if p("dot", 0) else ""))
     elif k == "doom":
         t.append(f"{tag(m.kw.get('dispel', 'magic'))}Dooms {AT.get(m.kw.get('at', 'other'))}. After "
                  f"{turns(p('turns', 3))} it deals {n(sd(p('power', 0.8)))} {sc} damage to them, and "
@@ -265,8 +265,13 @@ def pattern_text(enc, m):
                  f"filled within {turns(p('turns', 4))}, {n(p('burst', 0.6) * 100)}% of what's left strikes the whole "
                  f"party as {sc} damage.")
     elif k == "row":
-        t.append(f"Marks one row and strikes it {turns(p('turns', 2))} later, dealing {n(sd(p('power')))} {sc} damage "
+        which = f"the {m.kw['row']} row" if m.kw.get("row") else "one row"
+        t.append(f"Marks {which} and strikes it {turns(p('turns', 2))} later, dealing {n(sd(p('power')))} {sc} damage "
                  f"to each party member in it.")
+        if p("stun", 0):
+            t.append("Anyone in it who isn't braced or shielded is stunned for 1 turn.")
+        if p("roots", 0):
+            t.append(f"One person in it who isn't braced or shielded is held for {turns(p('roots'))} (Magic).")
     elif k == "soak":
         t.append(f"After {turns(p('turns', 2))}, deals {n(sd(p('power')))} {sc} damage shared evenly across the party.")
     elif k == "steal":
@@ -350,7 +355,10 @@ def pattern_text(enc, m):
     text = " ".join(t)
     if sc == "Physical" and k in ("blow", "row", "soak", "drain") and getattr(enc, "RAID_BOSS", False):
         text += " Ignores armor."
-    if m.phase == 2 and enc.PHASES:
+    said = getattr(enc, "PHASE_SAYS", {}).get(m.phase)      # a boss whose phases aren't health lines says when for itself
+    if said:
+        text = f"{said}: " + text
+    elif m.phase == 2 and enc.PHASES:
         text = f"From {n(enc.PHASES[0] * 100)}% health: " + text
     elif m.phase == 3 and len(enc.PHASES) > 1:
         text = f"From {n(enc.PHASES[1] * 100)}% health: " + text

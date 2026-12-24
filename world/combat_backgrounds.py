@@ -53,7 +53,9 @@ FLAT_FOLDERS = ("dark_dungeon", "fire_dungeon", "ice_dungeon", "desert", "savann
                 "ds_burning_road", "ds_thunder_axe", "ds_kodo_graveyard", "ds_superbloom", "ds_shadowprey",
                 "ds_sunken_coven", "ds_maraudon", "ds_earth_song_falls",
                 "fe_giant_forest", "fe_fog_groves", "bd_slot_canyons", "wl_marsh", "az_autumn_forest",
-                "aw_aspen_wilderness", "fw_demon_wastes", "tn_gadgetzan_ruins")
+                "aw_aspen_wilderness", "fw_demon_wastes", "tn_gadgetzan_ruins",
+                # Mulgore under the eclipse, and the Fallen Bluff (Kyle's art, in the folder unused until 23 Dec 2026)
+                "mulgore", "fallen_bluff", "fallen_bluff_sun")
 
 # Nearest-match: every ZONE_BIOME / CAVE_BIOME tag in world/tile_textures.py
 # routed to whichever of the 7 available packs reads closest. Chosen by eye
@@ -319,13 +321,19 @@ ZONE_BACKGROUND = {
     "The Twin Colossals": "fe_giant_forest",
     "Camp Mojache": "fe_giant_forest",               # the tauren camp in the forest clearing
     "Eclipsed Taurajo": "st_mulgore_rim",         # the town wall's defence; stand-in until Mulgore has its own
-    "The Quillboar Ground": "st_mulgore_rim",     # stand-in until Mulgore has its own
-    "Narache": "st_mulgore_rim",
-    "The Bloodhoof Approach": "st_mulgore_rim",
+    "The Quillboar Ground": "mulgore",
+    "Narache": "mulgore",
+    "The Bloodhoof Approach": "mulgore",
     "The Survivors' Cave": "cave_warm",
-    "Western Mulgore": "st_mulgore_rim",
+    "Western Mulgore": "mulgore",
     "The Venture Co. Mine": "cave_warm",
-    "The Fallen Bluff Approach": "st_mulgore_rim",
+    "The Fallen Bluff Approach": "fallen_bluff",     # the rises, over everything
+    "The Fallen Bluff": "fallen_bluff",
+    "The Fallen Bluff: The Hunter Rise": "fallen_bluff",
+    "The Fallen Bluff: The Spirit Rise": "fallen_bluff",
+    "The Fallen Bluff: The Elder Rise": "fallen_bluff",
+    "The Fallen Bluff: The High Rise": "fallen_bluff",
+    "The Fallen Bluff: The Black Sun": "fallen_bluff_sun",
     "Feathermoon Stronghold": "coast",            # the Sentinels' island
     "The Zukk'ash Hive": "hive",                  # the silithid dig
     "Timbermaw Hold": "mountain",                 # the Timbermaw's caldera

@@ -93,13 +93,18 @@ def main():
 
     # ---- 3 & 5. every creature resolves, every sprite is reachable
     reached = Counter()
+    raid_cut = {v for v in json.loads((ROOT / "data/raids/raid_sprites.json").read_text(encoding="utf-8")).values()
+                if isinstance(v, str)}
     for n, c in cre.items():
         f = CS.sprite_file(n, c.get("template"))
+        if f not in CS.ALL_SPRITES and f in raid_cut and (ROOT / f"assets/creatures/{f}.png").exists():
+            continue                # a thing a raid fight puts up (a totem, a chain), cut from a prop and not a sheet
         if f not in CS.ALL_SPRITES:
             bad.append(f"{n!r} resolves to {f!r}, which no sheet draws")
         reached[f] += 1
     # SPARE art is parked on purpose, not dead - see creature_sprites.SPARE.
-    dead = sorted(CS.ALL_SPRITES - set(reached) - set(getattr(CS, "SPARE", {})))
+    # a raid boss's other shapes are drawn by the fight (engine _looks_like), so nobody's name picks them
+    dead = sorted(CS.ALL_SPRITES - set(reached) - raid_cut - set(getattr(CS, "SPARE", {})))
     if dead:
         bad.append(f"{len(dead)} sprite(s) no creature can ever select: {dead[:12]}"
                    f"{' ...' if len(dead) > 12 else ''}")

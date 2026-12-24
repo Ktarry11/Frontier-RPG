@@ -22848,6 +22848,230 @@
       ],
       "source": "vendor",
       "faction": "the_unjoined"
+    },
+    "fb_gag_of_iron": {
+      "name": "The Iron Gag",
+      "inputs": {
+        "bar_sylvanite": 12,
+        "eclipse_ember": 5,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "str_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "It's a very good helm, and whoever's in it can't be heard complaining.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "The Iron Gag",
+          "slot": "head",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 56,
+            "strength": 22
+          },
+          "secondary_stats": {
+            "defense_rating": 44
+          },
+          "armor_value": 1041,
+          "required_level": 60,
+          "sell_price": 38036,
+          "flavor_text": "It's a very good helm, and whoever's in it can't be heard complaining.",
+          "identity": "tank",
+          "icon_id": "gear_epic_head_plate_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "found_on": "The Totem of Mouths",
+      "raid": "fallen_bluff"
+    },
+    "fb_butchers_block": {
+      "name": "The Butcher's Block",
+      "inputs": {
+        "bar_sylvanite": 11,
+        "eclipse_ember": 5,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "weapon",
+        "slot": "off_hand",
+        "stat_template": "str_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "shield_tank",
+        "flavor": "It's had a lot of practice being hit with something sharp.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "shield",
+        "item": {
+          "name": "The Butcher's Block",
+          "slot": "off_hand",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 32,
+            "strength": 12
+          },
+          "secondary_stats": {
+            "block_value": 30
+          },
+          "armor_value": 1593,
+          "required_level": 60,
+          "sell_price": 38036,
+          "flavor_text": "It's had a lot of practice being hit with something sharp.",
+          "identity": "shield_tank",
+          "icon_id": "gear_epic_shield_2",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 185
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "found_on": "Vorghast, the Butcher of the Bluff",
+      "raid": "fallen_bluff"
+    },
+    "fb_matrons_hooks": {
+      "name": "The Matron's Good Hooks",
+      "inputs": {
+        "bar_sylvanite": 14,
+        "eclipse_ember": 6,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "rogue_crit",
+        "flavor": "They're sold as a set and she'd be cross if you lost one.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "fist_weapon",
+        "item": {
+          "name": "The Matron's Good Hooks",
+          "slot": "main_hand",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "fist_weapon",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 26
+          },
+          "secondary_stats": {
+            "attack_power": 68,
+            "crit_chance_physical": 26
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 45167,
+          "flavor_text": "They're sold as a set and she'd be cross if you lost one.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_epic_fist_weapon_2",
+          "weapon_damage_min": 260,
+          "weapon_damage_max": 352,
+          "attack_speed": 2.0,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "found_on": "Ixaveth, Mother of Hooks",
+      "raid": "fallen_bluff"
+    },
+    "fb_runespear_haft": {
+      "name": "Runespear, Reforged",
+      "inputs": {
+        "bar_sylvanite": 14,
+        "eclipse_ember": 6,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "It's made to his grandfather's pattern, for whoever has to go up there next.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "polearm",
+        "item": {
+          "name": "Runespear, Reforged",
+          "slot": "main_hand",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 58
+          },
+          "secondary_stats": {
+            "attack_power": 155,
+            "crit_chance_physical": 58
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 59431,
+          "flavor_text": "It's made to his grandfather's pattern, for whoever has to go up there next.",
+          "identity": "strength_crit",
+          "icon_id": "gear_epic_polearm_1",
+          "weapon_damage_min": 351,
+          "weapon_damage_max": 475,
+          "attack_speed": 3.2,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "found_on": "Cairne Bloodhoof, Unmade",
+      "raid": "fallen_bluff"
     }
   }
 }

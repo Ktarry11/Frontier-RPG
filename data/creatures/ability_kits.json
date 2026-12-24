@@ -183396,6 +183396,1102 @@
           "armor": 0
         }
       }
+    ],
+    "fb_the_lift_warden": [
+      {
+        "name": "Trample",
+        "kind": "damage",
+        "amount": 430,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tail of Chains",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_risen_bluff_guard": [
+      {
+        "name": "Broken Runespear",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shield Shove",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "War Cry Gone Wrong",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": -60
+        },
+        "is_aoe": true
+      }
+    ],
+    "fb_chain_fed_hound": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hooked Bite",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Snap at the Heels",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_lift_winder": [
+      {
+        "name": "Crank Handle",
+        "kind": "damage",
+        "amount": 340,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hook and Haul",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Wound Tight",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "fb_the_hungering_pack": [
+      {
+        "name": "Three Sets of Teeth",
+        "kind": "damage",
+        "amount": 420,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Knock Down",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_skorrag_the_tanner": [
+      {
+        "name": "Trimming Cut",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pull the Thread",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_nahari__the_huntress_who_rises": [
+      {
+        "name": "Hunting Knife",
+        "kind": "damage",
+        "amount": 400,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Low Shot",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_trophy_stalker": [
+      {
+        "name": "Skinned Claw",
+        "kind": "damage",
+        "amount": 310,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Open Him Up",
+        "kind": "dot",
+        "amount": 65,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Leap From the Post",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_risen_huntsman": [
+      {
+        "name": "Dead Man's Arrow",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Arrow Down the Row",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Hobbling Shot",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "haste": -20
+        }
+      }
+    ],
+    "fb_tanner_s_flayer": [
+      {
+        "name": "Scraping Knife",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tanning Salts",
+        "kind": "damage",
+        "amount": 95,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      }
+    ],
+    "fb_hide_laden_kodo": [
+      {
+        "name": "Horned Head",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stomp",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      }
+    ],
+    "fb_the_wolf_s_head": [
+      {
+        "name": "Worry",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_the_kodo_s_head": [
+      {
+        "name": "Worry",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_the_lion_s_head": [
+      {
+        "name": "Worry",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_the_lift_chain": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_stolen_hide": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_a_shape_in_the_trees": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_nahari_s_hound": [
+      {
+        "name": "Dead Jaws",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Won't Let Go",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "fb_oroken__the_strung_shaman": [
+      {
+        "name": "Loose Spark",
+        "kind": "damage",
+        "amount": 380,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Swinging Kick",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_the_vision_drinker": [
+      {
+        "name": "Wet Teeth",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Look Away",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      }
+    ],
+    "fb_the_mourning_mother": [
+      {
+        "name": "Cuff",
+        "kind": "damage",
+        "amount": 400,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pat on the Head",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_drowned_seer": [
+      {
+        "name": "Cold Vision",
+        "kind": "damage",
+        "amount": 175,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Last Breath",
+        "kind": "dot",
+        "amount": 65,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Told You So",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "hit_rating": -40
+        }
+      }
+    ],
+    "fb_strung_wailer": [
+      {
+        "name": "Wail",
+        "kind": "damage",
+        "amount": 165,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Wail Together",
+        "kind": "damage",
+        "amount": 80,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Hum It Better",
+        "kind": "heal",
+        "amount": 420,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "fb_pool_crawler": [
+      {
+        "name": "Mud Bite",
+        "kind": "damage",
+        "amount": 310,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Out of the Silt",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Pool Rot",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      }
+    ],
+    "fb_mourner_in_chains": [
+      {
+        "name": "Chain Swing",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Long Swing",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Grief",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "fb_the_choir_of_elders": [
+      {
+        "name": "Wrath, Badly",
+        "kind": "damage",
+        "amount": 640,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Swat",
+        "kind": "damage",
+        "amount": 420,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_the_ancestor_engine": [
+      {
+        "name": "Turn Over",
+        "kind": "damage",
+        "amount": 640,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Grind Down",
+        "kind": "damage",
+        "amount": 400,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_neyani_gloomwalker__the_unbloomed": [
+      {
+        "name": "Bone Branch",
+        "kind": "damage",
+        "amount": 400,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Root Through",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "fb_rootbound_elder": [
+      {
+        "name": "Splinter",
+        "kind": "damage",
+        "amount": 175,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Root Him",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "stat_mods": {
+          "haste": -25
+        },
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Sap",
+        "kind": "heal",
+        "amount": 420,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "fb_grasping_root": [
+      {
+        "name": "Drag Under",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Whip Round",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Bark Under the Skin",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      }
+    ],
+    "fb_wheel_hand": [
+      {
+        "name": "Spanner",
+        "kind": "damage",
+        "amount": 340,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Put Your Back Into It",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Overtime",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "fb_heartwood_hulk": [
+      {
+        "name": "Trunk",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Timber",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Ring by Ring",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 1100,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "fb_the_totem_of_mouths": [
+      {
+        "name": "Bite Down",
+        "kind": "damage",
+        "amount": 400,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "All Talking",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      }
+    ],
+    "fb_vorghast__the_butcher_of_the_bluff": [
+      {
+        "name": "Chop",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Off the Bone",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_ixaveth__mother_of_hooks": [
+      {
+        "name": "Needle",
+        "kind": "damage",
+        "amount": 390,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tidy",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "fb_butcher_s_boy": [
+      {
+        "name": "Little Cleaver",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Practice Cut",
+        "kind": "dot",
+        "amount": 65,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Ask Him Nicely",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_hook_novice": [
+      {
+        "name": "Thrown Hook",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Count to Ten",
+        "kind": "damage",
+        "amount": 85,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Mend the Hem",
+        "kind": "heal",
+        "amount": 420,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "fb_rack_brute": [
+      {
+        "name": "Rack and All",
+        "kind": "damage",
+        "amount": 370,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Falls On You",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      }
+    ],
+    "fb_cairne_bloodhoof__unmade": [
+      {
+        "name": "Swing for Somebody Else",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Whose Hoof Is This",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_totem_of_cinders": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_totem_of_drowning": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_totem_of_grinding": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_totem_of_howling": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_reaching_hand": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_the_one_she_held_longest": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_the_wheel_itself": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_bud_on_the_branch": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_a_chain_between_two": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_grabbing_hand": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_one_of_his_arms": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_the_other_head": [
+      {
+        "name": "Creak",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_loose_eye": [
+      {
+        "name": "Stare",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      }
+    ],
+    "fb_one_of_the_kept": [
+      {
+        "name": "Don't Leave",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hold Still",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_bound_ancestor": [
+      {
+        "name": "Sorry",
+        "kind": "damage",
+        "amount": 290,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Can't Stop It",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_risen_by_the_call": [
+      {
+        "name": "Broken Runespear",
+        "kind": "damage",
+        "amount": 290,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_handmaid_of_hooks": [
+      {
+        "name": "Stitch",
+        "kind": "damage",
+        "amount": 140,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "fb_hide_with_nobody_in_it": [
+      {
+        "name": "Empty Sleeve",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Fold Over",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "fb_chieftain_s_guard": [
+      {
+        "name": "Halberd Without a Head",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drive Them Back",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "For the Chieftain",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
     ]
   }
 }

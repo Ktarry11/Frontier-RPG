@@ -460,6 +460,7 @@ class CombatScreen(BaseScreen):
                 print(f"co-op fight: couldn't add the group: {exc}")
         self.combat_engine = CombatEngine(player, enemy, party=party,
                                           enemies=enemies, zone=combat_zone_key)  # loot_dropped resets to None here
+        self.combat_engine.asks_player = True       # there's a player here to answer a boss's question (_render_choice)
         if _h is not None and _h.engine is None:
             _h.engine = self.combat_engine
             self._coop_fights().screen = self
@@ -534,6 +535,11 @@ class CombatScreen(BaseScreen):
         if self.__dict__.get("_coop_rframes") is not None and self._coop_rframes.handle_event(event):
             return
         
+        # A boss asking the party to choose somebody (combat/encounters/base.ask): it owns the input until it's answered
+        if self._encounter_choice() is not None:
+            self._choice_event(event)
+            return
+
         # The weapon question, while it's open, owns the input.
         if self._hand_picker is not None:
             picker = self._hand_picker
@@ -1238,7 +1244,7 @@ class CombatScreen(BaseScreen):
             self.message_log.append("Curse of Empty Pockets: you can't use potions, food or drink on this run.")
             return False
         if getattr(consumable, "consumable_type", None) == "explosive":
-            enemies = engine.living_enemies() if engine is not None else []
+            enemies = engine.enemies_in_reach(actor) if engine is not None else []
             ok = consumable.use(actor, self.message_log, enemies=enemies)
             if ok and engine is not None and engine.current_actor is actor:
                 engine._end_turn(actor)
@@ -1320,7 +1326,7 @@ class CombatScreen(BaseScreen):
 
         if target_type == "all_enemies":
             # Nothing to aim: it lands on every enemy standing.
-            targets = self.combat_engine.living_enemies()
+            targets = self.combat_engine.enemies_in_reach(actor)
             if not targets:
                 return "fail", "No valid targets!"
             return "cast", targets
@@ -1351,7 +1357,7 @@ class CombatScreen(BaseScreen):
             # front rank until it is dead, a spell may pick either - and the
             # selectable enemies are everyone standing in one of them.
             from combat import rows as rowrules
-            living = self.combat_engine.living_enemies()
+            living = self.combat_engine.enemies_in_reach(actor)
             if not living:
                 return "fail", "No valid targets!"
             allowed = rowrules.targetable_rows(actor, ability, living)
@@ -1370,9 +1376,10 @@ class CombatScreen(BaseScreen):
             if not valid:
                 return "fail", "Nobody has fallen."
         elif target_type == "ally":
-            valid = self.combat_engine.living_allies()
+            valid = self.combat_engine.living_allies() + [
+                e for e in self.combat_engine.enemies_in_reach(actor) if getattr(e, "_heal_hurts", 0)]
         else:  # "enemy"
-            valid = self.combat_engine.living_enemies()
+            valid = self.combat_engine.enemies_in_reach(actor)
             # ROWS APPLY TO THE PLAYER TOO. Kyle's spec: "melee in front,
             # ranged in back. Melee cant target ranged/back row until ALL
             # front is wiped out. Ranged and casters can target anyone."
@@ -1519,6 +1526,8 @@ class CombatScreen(BaseScreen):
         # whether the killing blow was a player action or a monster
         # action - reported live as "quest items land in inventory but
         # no drop notification shows".
+        if self._encounter_choice() is not None:
+            return                                   # the fight waits for the answer
         log_before_update = len(self.combat_engine.combat_log)
         self.combat_engine.update(dt)
         new_update_lines = self.combat_engine.combat_log[log_before_update:]
@@ -1856,7 +1865,7 @@ class CombatScreen(BaseScreen):
             if getattr(e, "absorb", 0):
                 return e.absorb
             # an encounter state that lasts until something changes it (Hardened Shell, Heavy Gravity): no timer
-            if str(getattr(e, "effect_id", "")).startswith("enc_") and e.duration >= 99:
+            if e.duration >= 99:
                 return ""
             return e.duration
         effects = [(e.name, _turns(e), e.effect_type, e) for e in live]
@@ -1943,11 +1952,13 @@ class CombatScreen(BaseScreen):
         enemies = e_front + e_back
         e_gap = 30 if e_front and e_back else 0
         card_gap = 20 if len(enemies) <= 4 else 14
-        card_w = min(260, (SCREEN_WIDTH - 40 - (len(enemies) - 1) * card_gap - e_gap) // len(enemies))
+        edge = SCREEN_WIDTH - 30 - self.TIMELINE_W        # the turn order's column is past here
+        card_w = min(260, (edge - 20 - (len(enemies) - 1) * card_gap - e_gap) // len(enemies))
         total_w = len(enemies) * card_w + (len(enemies) - 1) * card_gap + e_gap
-        start_x = max(20, (SCREEN_WIDTH - total_w) // 2)
+        start_x = max(20, min((SCREEN_WIDTH - total_w) // 2, edge - total_w))
         y = 8          # was 20 - "shift the enemy stuff up" (Kyle, 2026-10-31)
         max_bottom = y  # tracks the lowest pixel any card actually reaches
+        big = self._big_foes()
 
         for i, foe in enumerate(enemies):
             x = start_x + i * (card_w + card_gap) + (e_gap if foe in e_back else 0)
@@ -2054,8 +2065,9 @@ class CombatScreen(BaseScreen):
             # fell through to DEFAULT and drew as a human bandit IN COMBAT ONLY, while the same
             # creature drew correctly on the dungeon floor two seconds earlier. qa_creature_sprites
             # now asserts the attribute exists so renaming it breaks a check instead of the art.
-            art = get_creature_sprite(foe.name, getattr(foe, "monster_type", None),
-                                      self.ENEMY_ART_TILE, bool(getattr(foe, "is_boss", False)))
+            art = None if big else \
+                get_creature_sprite(getattr(foe, "_looks_like", None) or foe.name, getattr(foe, "monster_type", None),
+                                    self.ENEMY_ART_TILE, bool(getattr(foe, "is_boss", False)))
             if art is not None:
                 # THE ART MUST NOT COST THE COMBAT LOG ITS SPACE. Everything below this strip is
                 # positioned off the bottom pixel it reports, and the log is a fixed-height block
@@ -2547,17 +2559,163 @@ class CombatScreen(BaseScreen):
             return "   |   ".join(w.get("text", "") + (f" ({w['turns']})" if w.get("turns") is not None else "")
                                   for w in ws)
         text = line(live)
-        avail = SCREEN_WIDTH - 80 - self.TIMELINE_W
+        avail = self._log_right() - 40
         while font.size(text)[0] > avail and len(live) > 1:
             live = live[:-1]
             text = line(live)
         surf = font.render(text, True, (240, 185, 90))
         x = 40 + (avail - surf.get_width()) // 2
+        if self.combat_background:                       # readable over a bright sky
+            back = pygame.Surface((surf.get_width() + 16, surf.get_height() + 4), pygame.SRCALPHA)
+            back.fill((6, 6, 10, 170))
+            screen.blit(back, (x - 8, top + 2))
         screen.blit(surf, (x, top + 4))
         return top + 4 + surf.get_height() + 2
 
+    # ------------------------------------------------------------------ a boss gets the right half of the screen
+    # A boss used to be drawn under its own card in whatever height the log left over, which with warnings and pets up
+    # was about 45 pixels. In a boss fight the log keeps to the left now and the boss stands beside it.
+    BOSS_ART_X = 620
+
+    def _big_foes(self):
+        """The bosses that get drawn big: everyone standing who's a boss, up to three (more than that is a crowd). On the
+        result screen, the ones that were."""
+        foes = [e for e in self.combat_engine.enemies if getattr(e, "is_boss", False)]
+        foes = [e for e in foes if e.is_alive()] or foes
+        return foes if len(foes) <= 3 else []
+
+    def _log_right(self):
+        """Where the log and the warnings over it stop: the turn order's column, or the boss."""
+        return self.BOSS_ART_X - 24 if self._big_foes() else SCREEN_WIDTH - 40 - self.TIMELINE_W
+
+    def _draw_big_foes(self, screen, top):
+        """The bosses as tall as there's room for, and whoever's with them standing in front, smaller."""
+        bosses = self._big_foes()
+        rest = [e for e in self.combat_engine.enemies if e not in bosses and e.is_alive()]
+        right = SCREEN_WIDTH - 40 - self.TIMELINE_W
+        floor = self._party_strip_top() - 12
+        high = floor - top - 8
+        if high < 40:
+            return
+        wide = right - self.BOSS_ART_X
+        side = min(wide * 2 // 5, 95 * len(rest)) if rest else 0
+        slot = (wide - side) // len(bosses)
+        spots = [(e, slot, high, self.BOSS_ART_X + slot * i + slot // 2) for i, e in enumerate(bosses)]
+        if rest:
+            each = side // len(rest)
+            spots += [(e, each, min(high, 96), right - side + each * i + each // 2) for i, e in enumerate(rest)]
+        for foe, w, h, x in spots:
+            art = self._sized_art(foe, w - 8, h)
+            if art is None:
+                continue
+            at = art.get_rect(midbottom=(x, floor))
+            screen.blit(art, at)
+            if foe.is_alive():
+                self._enemy_card_rects.append((at, foe))
+
+    def _sized_art(self, foe, wide, high):
+        """A foe's picture fitted into wide x high, drained of colour if it's dead. Kept, since smoothscale isn't cheap."""
+        look, alive = getattr(foe, "_looks_like", None) or foe.name, foe.is_alive()
+        kind = getattr(foe, "monster_type", None)
+        cache = self.__dict__.setdefault("_big_art", {})
+        key = (look, kind, wide, high, alive)
+        if key not in cache:
+            art = get_creature_sprite(look, kind, 96, True)
+            if art is not None:
+                k = min(high / art.get_height(), wide / art.get_width())
+                art = pygame.transform.smoothscale(art, (max(1, round(art.get_width() * k)), max(1, round(art.get_height() * k))))
+                if not alive:
+                    art.fill((125, 125, 135, 255), special_flags=pygame.BLEND_RGBA_MULT)
+            if len(cache) > 24:
+                cache.clear()
+            cache[key] = art
+        return cache[key]
+
+    def _draw_encounter_track(self, screen, top):
+        """What's coming, in order (combat/encounters/base.track): a small row of names, the one that's up lit."""
+        t = getattr(self.combat_engine, "encounter_track", None)
+        if not t or not t.get("steps"):
+            return top
+        font = self.renderer._get_font(None, 13)
+        cells = [font.render(str(s), True, (250, 236, 200) if i == t["at"] else
+                             ((225, 120, 100) if i in t["bad"] else (170, 162, 140))) for i, s in enumerate(t["steps"])]
+        title = font.render(t["title"], True, (240, 185, 90))
+        w = title.get_width() + 14 + sum(c.get_width() + 18 for c in cells)
+        x = 40 + max(0, (self._log_right() - 40 - w) // 2)
+        y = top + 4
+        screen.blit(title, (x, y + 2))
+        x += title.get_width() + 14
+        for i, c in enumerate(cells):
+            box = pygame.Rect(x, y, c.get_width() + 12, c.get_height() + 4)
+            back = pygame.Surface(box.size, pygame.SRCALPHA)
+            back.fill((90, 60, 20, 210) if i == t["at"] else (18, 16, 22, 170))
+            screen.blit(back, box)
+            pygame.draw.rect(screen, (230, 180, 80) if i == t["at"] else (84, 78, 70), box, 1)
+            screen.blit(c, (x + 6, y + 2))
+            x = box.right + 6
+        return y + cells[0].get_height() + 8
+
+    # ------------------------------------------------------------------ a boss makes the party choose somebody
+    def _encounter_choice(self):
+        return getattr(self.combat_engine, "encounter_choice", None) if self.combat_engine is not None else None
+
+    def _choice_layout(self):
+        c = self._encounter_choice()
+        n = len(c["options"])
+        cw, ch, gap = 150, 150, 14
+        w = max(520, n * cw + (n - 1) * gap + 48)
+        box = pygame.Rect((SCREEN_WIDTH - w) // 2, (SCREEN_HEIGHT - 280) // 2, w, 280)
+        x = box.centerx - (n * cw + (n - 1) * gap) // 2
+        return box, [pygame.Rect(x + i * (cw + gap), box.y + 106, cw, ch) for i in range(n)]
+
+    def _choice_event(self, event):
+        if event.type == pygame.MOUSEMOTION:
+            self.mouse_pos = event.pos
+            return
+        c = self._encounter_choice()
+        pick = None
+        if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+            pick = next((i for i, r in enumerate(self._choice_layout()[1]) if r.collidepoint(event.pos)), None)
+        elif event.type == pygame.KEYDOWN and pygame.K_1 <= event.key < pygame.K_1 + len(c["options"]):
+            pick = event.key - pygame.K_1
+        if pick is None:
+            return
+        self.combat_engine.encounter_choice = None
+        before = len(self.combat_engine.combat_log)
+        c["then"](c["options"][pick])
+        self.message_log.extend(self.combat_engine.combat_log[before:])
+
+    def _render_choice(self, screen):
+        c = self._encounter_choice()
+        if c is None:
+            return
+        shade = pygame.Surface(screen.get_size(), pygame.SRCALPHA)
+        shade.fill((10, 0, 0, 165))
+        screen.blit(shade, (0, 0))
+        box, cards = self._choice_layout()
+        pygame.draw.rect(screen, (26, 14, 16), box, border_radius=6)
+        pygame.draw.rect(screen, (190, 60, 50), box, 2, border_radius=6)
+        for text, size, colour, y in ((c["title"], 22, (255, 205, 150), 18), (c["text"], 14, (215, 200, 185), 56)):
+            s = self.renderer._get_font(None, size).render(text, True, colour)
+            screen.blit(s, (box.centerx - s.get_width() // 2, box.y + y))
+        mouse = getattr(self, "mouse_pos", None)
+        for i, (who, r) in enumerate(zip(c["options"], cards)):
+            hot = mouse is not None and r.collidepoint(mouse)
+            pygame.draw.rect(screen, (70, 26, 24) if hot else (40, 24, 28), r, border_radius=5)
+            pygame.draw.rect(screen, (240, 110, 80) if hot else (120, 80, 76), r, 2, border_radius=5)
+            self.renderer.draw_class_portrait(screen, (r.centerx, r.y + 48), 34, self._timeline_face(who, 68),
+                                              border_color=(200, 90, 70), border_width=2)
+            for text, size, y in ((who.name, 15, 92), (f"{who.current_health:,} / {who.health:,}", 12, 114),
+                                  (f"Press {i + 1}", 12, 130)):
+                s = self.renderer._get_font(None, size).render(text, True, (235, 225, 210) if y == 92 else (175, 165, 155))
+                screen.blit(s, (r.centerx - s.get_width() // 2, r.y + y))
+
     def render(self, screen):
         """Draw combat screen with redesigned layout."""
+        self._render_fight(screen)
+        self._render_choice(screen)
+
+    def _render_fight(self, screen):
         self._effect_hits = []
         self._card_hits = []
         if not self.combat_engine or (self._coop_guest() is not None and self._coop_mirror() is None):
@@ -2595,7 +2753,10 @@ class CombatScreen(BaseScreen):
         # (name plate + bar above each foe, left to right).
         enemy_strip_bottom = self._draw_enemy_strip(screen)
         # ===== ENCOUNTER WARNINGS (combat/encounters): what's coming, at whom, and in how many turns =====
+        if self._big_foes():
+            self._draw_big_foes(screen, enemy_strip_bottom)
         enemy_strip_bottom = self._draw_encounter_warnings(screen, enemy_strip_bottom)
+        enemy_strip_bottom = self._draw_encounter_track(screen, enemy_strip_bottom)
 
         # ===== CENTER: COMBAT LOG =====
         # Use the actual available width between the two side panels instead
@@ -2604,6 +2765,8 @@ class CombatScreen(BaseScreen):
         log_left_edge = 40
         # the turn timeline takes a column down the right (docs/turn_timeline_design.md)
         log_right_edge = SCREEN_WIDTH - 40 - self.TIMELINE_W
+        if self._big_foes():
+            log_right_edge = self._log_right()
         log_width = log_right_edge - log_left_edge
         center_x = log_left_edge
         # The log used to start at a hardcoded y=190, sized for an enemy
@@ -3196,7 +3359,7 @@ class CombatScreen(BaseScreen):
         from ui.recruit_portrait import get_recruit_face
         img = None
         if getattr(who, "is_monster", False) or not hasattr(who, "ability_book"):
-            img = get_creature_sprite(who.name, getattr(who, "monster_type", None), size,
+            img = get_creature_sprite(getattr(who, "_looks_like", None) or who.name, getattr(who, "monster_type", None), size,
                                       bool(getattr(who, "is_boss", False)))
         else:
             img = get_recruit_face(getattr(who, "recruit_id", None), size)

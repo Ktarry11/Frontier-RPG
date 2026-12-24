@@ -203,7 +203,9 @@ try:
     # boss three of its own.
     for _r in (_RAIDS.get("raids") or {}).values():
         _bs = list(_r.get("bosses") or [])
-        MULTI_DROP.update({b: (2 if b == _bs[-1] else 3) for b in _bs})
+        # a raid with several tokens (the Fallen Bluff) names who carries them
+        _tok = _r.get("token_bosses") or _bs[-1:]
+        MULTI_DROP.update({b: (2 if b in _tok else 3) for b in _bs})
 except (OSError, ValueError):
     pass
 
@@ -253,7 +255,9 @@ def get_fixed_boss_loot_all(boss_name, heroic_ilvl=None):
     pool = _load_boss_loot_tables().get(boss_name)
     if not pool:
         return []
-    count = min(MULTI_DROP.get(boss_name) or _hidden_multi_drop().get(boss_name, 1), len(pool))
+    count = MULTI_DROP.get(boss_name) or _hidden_multi_drop().get(boss_name, 1)
+    from world.raid import darkened
+    count = min(count + (1 if darkened(boss_name) else 0), len(pool))       # the Fallen Bluff's last rise drops one more
     # A HIDDEN-ZONE BOSS'S EPIC IS A CHANCE, NOT A GIVEN. Kyle, 14 Nov 2026: "Boss can have epic drop
     # anywhere between 5% to 8% for now." The usual drops come from the rest of the pool; then the
     # epic is rolled for on its own and, if it hits, takes one of their places.

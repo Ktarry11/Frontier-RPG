@@ -1476,6 +1476,11 @@ class Monster(StatusEffectMixin):
             self._note_proc(ph["text"])
 
     def heal(self, amount):
+        # Oroken's world turned over (combat/encounters/fallen_bluff.py): for two turns, healing him hurts him
+        hurts = getattr(self, "_heal_hurts", 0)
+        if hurts:
+            self.current_health = max(0, self.current_health - int(amount * hurts))
+            return
         # healing_taken_pct, same as Character.heal - recipient-side, percent
         # POINTS, negative being the anti-heal that almost every real use of
         # it is. Four talent procs apply one to their target and none of them

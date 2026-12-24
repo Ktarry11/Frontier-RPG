@@ -8251,6 +8251,126 @@
       "tool": [
         "runed_truesilver_rod"
       ]
+    },
+    "raid_enchant_weapon_corona": {
+      "name": "Enchant Weapon: Corona",
+      "inputs": {
+        "umbral_dust": 16,
+        "eclipse_essence": 5,
+        "eclipse_ember": 3
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_corona"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "fallen_bluff"
+    },
+    "raid_enchant_shield_last_post": {
+      "name": "Enchant Shield: Last Post",
+      "inputs": {
+        "umbral_dust": 14,
+        "eclipse_shard": 3,
+        "eclipse_ember": 3
+      },
+      "skill_required": 324,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_last_post"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        324,
+        329,
+        334,
+        339
+      ],
+      "source": "drop",
+      "raid": "fallen_bluff"
+    },
+    "raid_enchant_chest_eleventh_name": {
+      "name": "Enchant Chest: The Last Name",
+      "inputs": {
+        "umbral_dust": 12,
+        "eclipse_shard": 2,
+        "eclipse_ember": 2
+      },
+      "skill_required": 323,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_eleventh_name"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "drop",
+      "raid": "fallen_bluff"
+    },
+    "raid_enchant_boots_long_stair": {
+      "name": "Enchant Boots: The Long Stair",
+      "inputs": {
+        "umbral_dust": 12,
+        "eclipse_essence": 3,
+        "eclipse_ember": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_boots_long_stair"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "raid": "fallen_bluff"
+    },
+    "raid_enchant_ring_black_sun": {
+      "name": "Enchant Ring: Black Sun",
+      "inputs": {
+        "umbral_dust": 10,
+        "eclipse_essence": 3,
+        "eclipse_ember": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_black_sun"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "raid": "fallen_bluff"
     }
   }
 }

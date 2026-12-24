@@ -37,8 +37,24 @@ MINI = {"Doorwatch Colossus": (9, 0.9), "Lancer Prime Kaedris": (12, 0.75)}
 #: needs to be harder than that is made harder with its ordinary attacks, which a tank and a healer can answer
 HITS_CAP = 2.2
 TRASH_ACTIONS, TRASH_WIN = 5, 0.95
+#: THE FALLEN BLUFF IS A STEP ABOVE (docs/fallen_bluff_raid_design.md): a careful party in 69s gets past the Lift-Warden and not much
+#: else, the rises want 72, the High Rise wants 75, and Cairne wins half his fights with a party in full 75s. {boss: (the item level
+#: it's fitted at, the share that party wins, actions a member, the most its scripted hits are scaled)}
+_RISE, _HIGH = (72, 0.6, 18, 2.6), (75, 0.6, 18, 3.0)
+GOALS = {"The Lift-Warden": (69, 0.65, 17, 2.4), "Nahari, the Huntress Who Rises": (72, 0.5, 20, 2.6), "The Mourning Mother": (72, 0.5, 20, 2.6),
+         "Neyani Gloomwalker, the Unbloomed": (72, 0.5, 20, 2.6), "Ixaveth, Mother of Hooks": (75, 0.55, 20, 3.0),
+         "Cairne Bloodhoof, Unmade": (75, 0.5, 28, 3.0),
+         **{n: _RISE for n in ("The Hungering Pack", "Skorrag the Tanner", "Oroken, the Strung Shaman", "The Vision-Drinker", "The Choir of Elders",
+                               "The Ancestor-Engine")},
+         **{n: _HIGH for n in ("The Totem of Mouths", "Vorghast, the Butcher of the Bluff")}}
 UF, SC = "The Underforge of the First House", "The Sunless Call"
 RAIDS = {
+    "fallen_bluff": ("The Fallen Bluff", [["The Lift-Warden"], ["The Hungering Pack"], ["Skorrag the Tanner"],
+                                          ["Nahari, the Huntress Who Rises"], ["Oroken, the Strung Shaman"], ["The Vision-Drinker"],
+                                          ["The Mourning Mother"], ["The Choir of Elders"], ["The Ancestor-Engine"],
+                                          ["Neyani Gloomwalker, the Unbloomed"], ["The Totem of Mouths"],
+                                          ["Vorghast, the Butcher of the Bluff"], ["Ixaveth, Mother of Hooks"],
+                                          ["Cairne Bloodhoof, Unmade"]]),
     "gallery_zero": ("Gallery Zero", [["Doorwatch Colossus"], ["Overseer Sannoreth"], ["The Counterpart"], ["The Hinge"]]),
     "sunless_call": (SC, [["The Chorus of Nine"], ["Tidewarden Ssarath"], ["The Drowning Hand"], ["High Tidecaller Ysandra"],
                           ["Shadow of Tethys"]]),
@@ -107,9 +123,9 @@ def save(name, row, kind="bosses"):
     OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def split(x):
+def split(x, top=HITS_CAP):
     """One damage dial -> (scripted hits, ordinary attacks)."""
-    return min(x, HITS_CAP), x
+    return min(x, top), x
 
 
 def curve(seen, want):
@@ -181,6 +197,7 @@ def fit(rig, zone, names, want, fights):
     from combat.encounters import raid as R
     name = names[0]
     goal, want = MINI.get(name, (ACTIONS, want))
+    cap, want, goal, top = GOALS.get(name, (69, want, goal, HITS_CAP))
     R.scale("x", "health")
     row = dict(R._SCALE.get(name) or {"health": 4.0, "hits": 1.0, "kit": 1.0})
     R._SCALE[name] = row
@@ -189,14 +206,14 @@ def fit(rig, zone, names, want, fights):
     keep = row["hits"], row["kit"]
     row["hits"], row["kit"] = min(1.0, keep[0]) * 0.6, min(1.0, keep[1]) * 0.6
     for _ in range(3):
-        _w, _d, acts = rig.many(zone, names, 69, 3)
+        _w, _d, acts = rig.many(zone, names, cap, 3)
         row["health"] = max(0.5, min(20.0, row["health"] * min(2.5, max(0.4, goal / max(1.0, acts)))))
     # 2. damage: bracket it, then read the answer off a curve through every point (one lucky batch of fights doesn't pick)
     seen = []
     for _step in range(6):
         x = (lo * hi) ** 0.5
-        row["hits"], row["kit"] = split(x)
-        w, d, acts = rig.many(zone, names, 69, fights, start=10)
+        row["hits"], row["kit"] = split(x, top)
+        w, d, acts = rig.many(zone, names, cap, fights, start=10)
         seen.append((x, w))
         print(f"   {name}: health x{row['health']:.2f} damage x{x:.2f}: wins {w:.0%}, {d:.1f} dead, {acts:.0f} actions", flush=True)
         if w > want:
@@ -204,7 +221,7 @@ def fit(rig, zone, names, want, fights):
             hi = max(hi, x * 1.05)
         else:
             hi = x
-    row["hits"], row["kit"] = split(min(4.2, curve(seen, want)))
+    row["hits"], row["kit"] = split(min(4.4, curve(seen, want)), top)
     return row
 
 
@@ -212,6 +229,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--raid", default=",".join(RAIDS))
     ap.add_argument("--only")
+    ap.add_argument("--start", type=int, default=0, help="the boss to begin at, counted from 0 (a fit that was stopped)")
+    ap.add_argument("--stop", type=int, default=0, help="the boss to stop before")
     ap.add_argument("--fights", type=int, default=8)
     ap.add_argument("--trash", action="store_true", help="only the raid's ordinary creatures")
     ap.add_argument("--bosses", action="store_true", help="only its bosses")
@@ -230,6 +249,8 @@ def main():
                 continue
         bosses = [b for b in bosses if a.report or b[0] not in MINI] + [b for b in bosses if b[0] in MINI and not a.report]
         for i, names in enumerate(bosses):
+            if i < a.start or (a.stop and i >= a.stop):
+                continue
             if a.only and a.only.lower() not in names[0].lower():
                 continue
             if a.report:

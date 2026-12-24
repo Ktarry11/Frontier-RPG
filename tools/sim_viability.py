@@ -603,13 +603,30 @@ def fight(chars, roles, enemies):
                 from tools.sim_class_balance import mana_move
                 acted = mana_move(actor, engine, tools_of[id(actor)])
             if not acted:
-                foes = engine.living_enemies() if hasattr(engine, "living_enemies") else \
+                foes = engine.enemies_in_reach(actor) if hasattr(engine, "enemies_in_reach") else \
                     [e for e in enemies if e.is_alive()]
                 foes = sorted(foes, key=lambda e: not getattr(e, "is_boss", False))
                 hint = getattr(actor, "_sim_hint", None) if POLICY == "smart" else None
                 if hint:
                     focus = [f for f in hint.get("focus", []) if f in foes]
                     foes = focus + [f for f in foes if f not in focus]
+                    # the Fallen Bluff's jobs: one that's this person's own, things to keep off, a move not to repeat, a
+                    # boss that heals hurt
+                    mine = (hint.get("mine") or {}).get(actor)
+                    foes = [f for f in foes if f not in hint.get("leave", []) or f is mine] or foes
+                    if mine is not None and mine in foes:
+                        foes = [mine] + [f for f in foes if f is not mine]
+                    seen = (hint.get("not") or {}).get(actor)
+                    if seen:
+                        attacks = [a for a in attacks if a.ability_id != seen] or attacks
+                        heals = [h for h in heals if h.ability_id != seen]
+                    if hint.get("mend_foe") is not None and healer and hurt.current_health > hurt.health * 0.55:
+                        for h in heals:
+                            if engine.execute_ability(actor, h.ability_id, hint["mend_foe"])[0]:
+                                acted = True
+                                break
+                        if acted:
+                            continue
                     if hint.get("dot") is not None and hint["dot"] in foes:
                         # Everliving (Verdan): a damage-over-time must stay on it, so dots go first
                         attacks = sorted(attacks, key=lambda a: a.effect_type not in ("dot", "spell_dot"))
@@ -640,6 +657,13 @@ def fight(chars, roles, enemies):
                         # the Mother Vein's firedamp: no fire while the gas is up
                         from combat.encounters.batch3_north import is_fire as _is_fire
                         attacks = [a for a in attacks if not _is_fire(a)]
+                if not foes and engine.is_active and any(e.is_alive() for e in engine.enemies):
+                    for h in heals:                          # nothing in reach: patch somebody up, or wait
+                        if engine.execute_ability(actor, h.ability_id, hurt)[0]:
+                            break
+                    else:
+                        engine.execute_defend(actor)
+                    continue
                 if not foes:
                     break
                 live = {getattr(fx, "effect_id", None) for fx in foes[0]._effects()} if hasattr(foes[0], "_effects") else set()

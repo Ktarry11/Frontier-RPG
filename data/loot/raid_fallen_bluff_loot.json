@@ -1,0 +1,4400 @@
+{
+  "_notes": "The Fallen Bluff (tools/build_fallen_bluff_loot.py). Three a boss from its own twelve, or two and a T1 token from Nahari, the Mourning Mother and Cairne; one more each on the rise left until last. Cairne's are item level 78.",
+  "The Lift-Warden": [
+    {
+      "name": "Lift-Winder's Waistchain",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "hit_rating": 18,
+        "attack_power": 36
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Eleven links of the great chain. It used to hold up half a city, and it'll hold up your trousers.",
+      "identity": "s_hit"
+    },
+    {
+      "name": "Cagebar Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 59,
+        "strength": 39
+      },
+      "secondary_stats": {
+        "parry_rating": 39
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Two bars out of the cage, bent round. There are toothmarks on the inside.",
+      "identity": "t_parry"
+    },
+    {
+      "name": "Hands Through the Bars",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 31
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Gloves made to reach a long way. Nobody's sure how many of the fingers are yours.",
+      "identity": "a_crit"
+    },
+    {
+      "name": "Platform-Runner's Belt",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 69,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "haste": 46
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The lift boys ran messages between the bluffs. The last message is still tucked in here, and it says to stop the lift.",
+      "identity": "a_haste"
+    },
+    {
+      "name": "Wristwraps of the Long Drop",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 60,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "haste": 20
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Mulgore's a very long way down. Whoever wore these spent the time casting.",
+      "identity": "c_haste"
+    },
+    {
+      "name": "Kodo-Calmer's Mitts",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 25,
+        "mp5": 12
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She had a way with kodo, and she was still trying when it turned round.",
+      "identity": "m_mp5"
+    },
+    {
+      "name": "Cloak of the Last Passenger",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 52,
+        "strength": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 35
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The fare's still pinned to the collar. Nobody ever came round to collect it.",
+      "identity": "t_def"
+    },
+    {
+      "name": "Kodo-Bell Collar",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 21,
+        "spirit": 31
+      },
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 10
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It rang so the kodo wouldn't tread on anybody. You can hear it before you see what's wearing it.",
+      "identity": "w_mp5"
+    },
+    {
+      "name": "Counterweight",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 117,
+        "stamina": 78
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 78
+      },
+      "armor_value": 214,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's what the lift weighed, near enough, on the end of a pole.",
+      "identity": "s_crit",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.6
+    },
+    {
+      "name": "Lift-Spike",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 58,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It pinned the platform to the cliff. It's been pulled out, and you're standing on the platform.",
+      "identity": "a_crit",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 1.8
+    },
+    {
+      "name": "Cage Lantern",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 42,
+        "spirit": 42
+      },
+      "secondary_stats": {
+        "spell_power": 63
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It hung in the cage so the passengers could see each other. They asked for it to be put out.",
+      "identity": "c_spirit"
+    },
+    {
+      "name": "Brake-Lever of the Great Lift",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 68
+      },
+      "secondary_stats": {
+        "defense_rating": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Pull it and everything stops for a moment. It should've been pulled years ago.",
+      "identity": "t_health",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 14,
+        "icd": 5,
+        "describe": "When you're struck, a 14% chance to pull the Brake: a ward absorbs 60% as much as the blow you just took, for 3 turns. Can't happen again for 5 turns.",
+        "shield_pct": {
+          "pct": 0.6,
+          "name": "The Brake",
+          "duration": 3
+        }
+      }
+    }
+  ],
+  "The Hungering Pack": [
+    {
+      "name": "Girdle of Three Appetites",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 35,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 17,
+        "dodge_rating": 17
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Wolf, lion and kodo, plaited together. It creaks when you're near food.",
+      "identity": "bear_def"
+    },
+    {
+      "name": "Lionmane Shoulders",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 42,
+        "stamina": 64
+      },
+      "secondary_stats": {
+        "defense_rating": 21,
+        "dodge_rating": 21
+      },
+      "armor_value": 516,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The mane still stands up when something's behind you.",
+      "identity": "bear_def"
+    },
+    {
+      "name": "Hoofprint Greaves",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "spirit": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "mp5": 18
+      },
+      "armor_value": 1465,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "There's a hoofprint in the middle of each one, from the inside.",
+      "identity": "m_mp5"
+    },
+    {
+      "name": "Marrow-Sucker's Wraps",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 42,
+        "spirit": 42
+      },
+      "secondary_stats": {
+        "healing_power": 42,
+        "haste": 21
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It broke bones for what was in them. A clever healer can put it back.",
+      "identity": "w_haste"
+    },
+    {
+      "name": "Howl-Stitched Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 60,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "haste": 20
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Sewn with wolf gut. On a windy night they howl, and something always answers.",
+      "identity": "c_haste"
+    },
+    {
+      "name": "Pelt of the One Who Was Weakest",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "haste": 18
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The Pack always knew which one to go for. So will you.",
+      "identity": "c_haste"
+    },
+    {
+      "name": "Necklace of Mixed Teeth",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 38,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Three kinds of tooth, and one that isn't from an animal.",
+      "identity": "s_crit"
+    },
+    {
+      "name": "Ring of the Wolf's Share",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 15,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The wolf always ate first. The other two let it, and look where that got them.",
+      "identity": "h_crit"
+    },
+    {
+      "name": "Jaw of the Kodo's Head",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 72,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "haste": 24,
+        "crit_chance_physical": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It still chews if you set it down.",
+      "identity": "s_hastecrit",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.8
+    },
+    {
+      "name": "Plainstalker's Reach",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 148,
+        "stamina": 74
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 37,
+        "attack_power": 74
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The haft is a lion's thigh. The point's something it didn't manage to swallow.",
+      "identity": "a_big",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.2
+    },
+    {
+      "name": "Idol of the Second Helping",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "idol",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "attack_power": 59
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A little carved wolf with its mouth open. You'll find it's facing a different way each morning.",
+      "identity": "a_ap",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 14,
+        "icd": 3,
+        "describe": "Your attacks have a 14% chance to take a Second Helping, healing you for 35% of the damage they deal. Can't happen again for 3 turns.",
+        "leech_pct": 0.35
+      }
+    },
+    {
+      "name": "The Pack's Bad Tooth",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 42,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 28
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It hurt so much the whole Pack fought harder to forget about it.",
+      "identity": "a_crit",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 1,
+        "apply_effect": {
+          "effect_id": "fb_bad_tooth",
+          "name": "Blood Frenzy",
+          "effect_type": "buff",
+          "duration": 5,
+          "stat_mods": {
+            "damage_dealt_pct": 2
+          },
+          "on_target": false,
+          "max_stacks": 4
+        },
+        "describe": "Your critical strikes have a 20% chance to start a Blood Frenzy: 2% more damage for 5 turns, stacking up to 4 times. Can't happen again for 1 turn."
+      }
+    }
+  ],
+  "Skorrag the Tanner": [
+    {
+      "name": "Skorrag's Apron Strings",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 57,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "fire_spell_power": 19,
+        "shadow_spell_power": 19,
+        "crit_chance_spell": 19
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "In three years he never got anything on the apron.",
+      "identity": "c_fishadow"
+    },
+    {
+      "name": "Seamless Handwraps",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 61,
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "healing_power": 40,
+        "haste": 20
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You can't find the join, and it's better if you stop looking for it.",
+      "identity": "m_haste"
+    },
+    {
+      "name": "Left Sleeve of the Coat",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 71,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 24,
+        "haste": 24
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The coat's got eleven people in it. This one was left-handed.",
+      "identity": "a_penhaste"
+    },
+    {
+      "name": "Coat of the Eleven",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 59,
+        "intellect": 59,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "attack_power": 29,
+        "spell_power": 29
+      },
+      "armor_value": 610,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's warm, it fits perfectly, and it was finished before you got here.",
+      "identity": "h_both"
+    },
+    {
+      "name": "Tanner's Pit-Boots",
+      "slot": "feet",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He stood in the pits for hours at a time. Nothing gets through these, and you can't get the smell out.",
+      "identity": "m_crit"
+    },
+    {
+      "name": "Thick-Skinned Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 58,
+        "strength": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 39
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Whoever this was, he had a hard job with them.",
+      "identity": "t_def"
+    },
+    {
+      "name": "Lining",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 33,
+        "spirit": 33
+      },
+      "secondary_stats": {
+        "healing_power": 33,
+        "crit_chance_spell": 17
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "There was a list, and this was on it.",
+      "identity": "w_crit"
+    },
+    {
+      "name": "Skorrag's Measuring Cord",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 18,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A knot for every person he ever measured. The newest one's your height.",
+      "identity": "c_crithaste"
+    },
+    {
+      "name": "Thimble-Ring",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 18,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It stopped the needle going into him. It never stopped it going into anybody else.",
+      "identity": "a_crithaste"
+    },
+    {
+      "name": "Flensing Knife",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 74,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 25,
+        "attack_power": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He sharpened it every night, and hummed while he did it.",
+      "identity": "a_pen",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 1.8
+    },
+    {
+      "name": "Fleshing Beam",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 129,
+        "stamina": 129
+      },
+      "secondary_stats": {
+        "dodge_rating": 43
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Hides were thrown over it to be scraped. It's taken a lot of weight, and it hasn't bent.",
+      "identity": "bear",
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
+      "attack_speed": 2.9
+    },
+    {
+      "name": "Second-Best Hide",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 62
+      },
+      "secondary_stats": {
+        "parry_rating": 21,
+        "dodge_rating": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He was saving the best one.",
+      "identity": "t_pardo",
+      "proc": {
+        "trigger": "on_avoid",
+        "chance": 25,
+        "icd": 1,
+        "apply_effect": {
+          "effect_id": "fb_second_hide",
+          "name": "Second Skin",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "armor_pct": 5
+          },
+          "on_target": false,
+          "max_stacks": 3
+        },
+        "describe": "When you dodge or parry, a 25% chance to grow a Second Skin: 5% more armour for 4 turns, stacking up to 3 times. Can't happen again for 1 turn."
+      }
+    }
+  ],
+  "Nahari, the Huntress Who Rises": [
+    {
+      "name": "Quiver-Strap of the Hundredth Death",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 18,
+        "hit_rating": 18
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She cut a notch in it each time. She stopped at a hundred because there wasn't any strap left.",
+      "identity": "a_crithit"
+    },
+    {
+      "name": "Glass-Eyed Monnion",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 54,
+        "intellect": 54,
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "haste": 54
+      },
+      "armor_value": 826,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "One of her trophies, worn on the shoulder. It keeps watch behind you.",
+      "identity": "h_haste"
+    },
+    {
+      "name": "Fletcher's Fingerwraps",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Wound with sinew at the first two fingers, where the string sat.",
+      "identity": "c_crit"
+    },
+    {
+      "name": "Bracers of the Held Breath",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 35,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 17,
+        "dodge_rating": 17
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She'd hold her breath for the shot. At the end she didn't need to start again after.",
+      "identity": "bear_def"
+    },
+    {
+      "name": "Vambraces of a Good Death",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 45,
+        "intellect": 23,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "haste": 23,
+        "spell_power": 45
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "What she was after, the whole time.",
+      "identity": "p_haste"
+    },
+    {
+      "name": "Hound-Keeper's Cinch",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Two leads are still tied to it, and there's still something pulling.",
+      "identity": "m_crit"
+    },
+    {
+      "name": "Cloak of the Third Time",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 52,
+        "strength": 35
+      },
+      "secondary_stats": {
+        "parry_rating": 35
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Two holes have been mended. The third one hasn't.",
+      "identity": "t_parry"
+    },
+    {
+      "name": "The Killing Blow",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 16,
+        "hit_rating": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She gave it to whoever did it properly.",
+      "identity": "s_penhit"
+    },
+    {
+      "name": "Nahari's Long Regret",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "bow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 48,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 12,
+        "attack_power": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She strung it with her own hair, and she's got it back every time she's died.",
+      "identity": "a_big",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.9
+    },
+    {
+      "name": "Skinning Knife of the Huntress",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 85,
+        "stamina": 28
+      },
+      "secondary_stats": {
+        "haste": 56
+      },
+      "armor_value": 428,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's for after. She was always very quick about it.",
+      "identity": "a_haste",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.7
+    },
+    {
+      "name": "Shaft of the One That Missed",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 20,
+        "spirit": 61
+      },
+      "secondary_stats": {
+        "healing_power": 61
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She only ever missed once, and she kept the arrow. It's been very good at not hurting people.",
+      "identity": "w_pure"
+    },
+    {
+      "name": "Hunter's Mark of Nahari",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "attack_power": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A dab of red clay in a horn. Put it on whoever's next.",
+      "identity": "a_hit",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 16,
+        "icd": 4,
+        "describe": "Your critical strikes have a 16% chance to be followed by a second arrow, blade or claw: a free attack at once. Can't happen again for 4 turns.",
+        "extra_attack": true
+      }
+    }
+  ],
+  "Oroken, the Strung Shaman": [
+    {
+      "name": "Oroken's Wrist-Chains",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 61,
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "healing_power": 40,
+        "haste": 20
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He's not using them any more, and he asked if you'd take them.",
+      "identity": "m_haste"
+    },
+    {
+      "name": "Stormstrung Epaulets",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 74,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 25,
+        "attack_power": 49
+      },
+      "armor_value": 826,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A chain ran through each shoulder. They've left the rings in.",
+      "identity": "a_pen"
+    },
+    {
+      "name": "Cinder-Totem Cord",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 57,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "nature_spell_power": 19,
+        "fire_spell_power": 19,
+        "crit_chance_spell": 19
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Singed at one end where the first of the totems woke up.",
+      "identity": "c_nafi"
+    },
+    {
+      "name": "Girdle of the Grinding Totem",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 60,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 20,
+        "crit_chance_physical": 20
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's a stone belt. It doesn't bend, so you'll have to.",
+      "identity": "s_pen"
+    },
+    {
+      "name": "Sandals That Never Touched the Ground",
+      "slot": "feet",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 23,
+        "spirit": 35
+      },
+      "secondary_stats": {
+        "healing_power": 23,
+        "mp5": 12
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He hung there for three years, and the soles are like new.",
+      "identity": "w_mp5"
+    },
+    {
+      "name": "Upside-Down Legwraps",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 93,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "nature_spell_power": 31,
+        "arcane_spell_power": 31,
+        "haste": 31
+      },
+      "armor_value": 610,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You put them on the wrong way round and they fit.",
+      "identity": "c_naarc"
+    },
+    {
+      "name": "Mantle of the Dry Rain",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "healing_power": 32,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He called for rain every day he was up there. It only ever fell on him.",
+      "identity": "m_crit"
+    },
+    {
+      "name": "Fetish of Four Voices",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Fire, water, earth and air, and they've not agreed on anything since.",
+      "identity": "c_crit"
+    },
+    {
+      "name": "Band of the Slack Chain",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 40,
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "haste": 20,
+        "spell_power": 40
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "One link that came loose. He spent a year looking at it.",
+      "identity": "p_haste"
+    },
+    {
+      "name": "Spirit-Drummer's Mallet",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 46,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 31,
+        "mp5": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The drum's gone. Hit anything you like with it and you'll hear the drum.",
+      "identity": "m_mp5",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.5
+    },
+    {
+      "name": "Totem of the World Turned Over",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "totem",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Up is down, and it hurts the other way round as well.",
+      "identity": "c_haste",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 4,
+        "describe": "Your damaging spells have a 12% chance to Turn Over, striking up to 2 other enemies for 50% as much as nature damage. Can't happen again for 4 turns.",
+        "splash_damage": {
+          "pct": 0.5,
+          "school": "nature",
+          "max_targets": 2
+        }
+      }
+    },
+    {
+      "name": "Oroken's Last Good Rain",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "spirit": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A gourd with an inch of rain in it. It was real rain, from before.",
+      "identity": "m_haste",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 14,
+        "icd": 3,
+        "describe": "Your heals have a 14% chance to leave Good Rain on the ally, healing them again over 4 turns, growing with your healing power. Can't happen again for 3 turns.",
+        "apply_effect": {
+          "effect_id": "fb_good_rain",
+          "name": "Good Rain",
+          "effect_type": "hot",
+          "duration": 4,
+          "heal_total": 0,
+          "heal_power_coef": 0.55,
+          "on_healed": true,
+          "on_target": false
+        }
+      }
+    }
+  ],
+  "The Vision-Drinker": [
+    {
+      "name": "Lidless Cowl",
+      "slot": "head",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 65,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "spell_power": 44,
+        "spell_hit_rating": 22
+      },
+      "armor_value": 258,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You can still blink. It can't.",
+      "identity": "c_hit"
+    },
+    {
+      "name": "Pool-Bottom Treads",
+      "slot": "feet",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "hit_rating": 18,
+        "attack_power": 36
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Nobody walked on the bottom of the pools until there wasn't any water in them.",
+      "identity": "a_hit"
+    },
+    {
+      "name": "Gauntlets of the Foregone",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 59,
+        "strength": 39
+      },
+      "secondary_stats": {
+        "parry_rating": 39
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "They're already where the blow's going to land.",
+      "identity": "t_parry"
+    },
+    {
+      "name": "Third-Eye Sash",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {
+        "spell_power": 57
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The buckle looks at whoever you're talking to.",
+      "identity": "c_spirit"
+    },
+    {
+      "name": "Bindings of What You Were Going to Do",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 61,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 20,
+        "healing_power": 20,
+        "holy_spell_power": 20
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "They tighten just before you make a mistake.",
+      "identity": "m_holy"
+    },
+    {
+      "name": "Weeping-Silver Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 57,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 19,
+        "frost_spell_power": 19,
+        "spell_hit_rating": 19
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The silver came off the pools. It runs if you leave it alone too long.",
+      "identity": "c_shfr"
+    },
+    {
+      "name": "Cloak of the Blind Spot",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 62,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "haste": 41
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's the only thing in the room it hadn't seen.",
+      "identity": "a_haste"
+    },
+    {
+      "name": "One of Its Eyes",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 16,
+        "hit_rating": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "On a cord, looking outward. Don't turn it round.",
+      "identity": "a_crithit"
+    },
+    {
+      "name": "Ring of the Second Look",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "healing_power": 32,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You missed something. Look again.",
+      "identity": "m_crit"
+    },
+    {
+      "name": "Gazepiercer",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "crossbow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 18,
+        "attack_power": 36
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The sight's an eye. You don't have to do the aiming.",
+      "identity": "a_pen",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.7
+    },
+    {
+      "name": "Staff of Seen Things",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 164,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "spell_power": 82,
+        "haste": 41,
+        "spell_hit_rating": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It was the last thing left standing in the last of the pools, and it knows how this goes.",
+      "identity": "c_bighaste",
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
+      "attack_speed": 2.9
+    },
+    {
+      "name": "Phial of the Last Vision",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A mouthful of the pools. Whoever drinks it sees one thing, and it's always the same thing.",
+      "identity": "c_haste",
+      "proc": {
+        "trigger": "on_damage_or_heal_cast",
+        "chance": 13,
+        "icd": 4,
+        "describe": "Your damaging and healing spells have a 13% chance to See It Coming, returning 5% of your mana. Can't happen again for 4 turns.",
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.05
+        }
+      }
+    }
+  ],
+  "The Mourning Mother": [
+    {
+      "name": "Sleeves of a Great Many Arms",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 81,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 61,
+        "crit_chance_spell": 20
+      },
+      "armor_value": 305,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Most of them are sewn shut. One wasn't, and now it is.",
+      "identity": "c_big"
+    },
+    {
+      "name": "Tear-Track Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 61,
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "healing_power": 40,
+        "haste": 20
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "There's a groove worn down the middle where it all ran.",
+      "identity": "m_haste"
+    },
+    {
+      "name": "Hand-Me-Down Gloves",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 59,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 20,
+        "haste": 20
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "They've been held a lot.",
+      "identity": "a_crithaste"
+    },
+    {
+      "name": "Pallbearer's Mantle",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 62,
+        "strength": 41
+      },
+      "secondary_stats": {
+        "hit_rating": 21,
+        "defense_rating": 21
+      },
+      "armor_value": 1240,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Worn smooth on the left side, where the weight goes.",
+      "identity": "t_hit"
+    },
+    {
+      "name": "Cradle-Rope Cincture",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It rocked something, once. You catch yourself swaying.",
+      "identity": "m_crit"
+    },
+    {
+      "name": "The Kept Wristband",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "haste": 44
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It won't go past your knuckles, and then it does.",
+      "identity": "h_haste"
+    },
+    {
+      "name": "Shroud With Room for Two",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {
+        "healing_power": 38,
+        "haste": 13
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You'd swear it's lighter on one side.",
+      "identity": "w_big"
+    },
+    {
+      "name": "Locket With No Picture",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 68
+      },
+      "secondary_stats": {
+        "defense_rating": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She showed it to everybody. Nobody had the heart to say.",
+      "identity": "t_health"
+    },
+    {
+      "name": "Band of the Held Hand",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 21,
+        "spirit": 31
+      },
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 10
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Warm on one side, where somebody else's finger would be.",
+      "identity": "w_mp5"
+    },
+    {
+      "name": "Grief, Carried",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 58,
+        "strength": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 39
+      },
+      "armor_value": 1898,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's a door. She had it in her arms and she wouldn't put it down.",
+      "identity": "t_def",
+      "block_value": 221
+    },
+    {
+      "name": "Lullaby",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 52,
+        "spirit": 52
+      },
+      "secondary_stats": {
+        "healing_power": 52,
+        "haste": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She hit people with it very gently, over and over, until they slept.",
+      "identity": "w_big",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.5
+    },
+    {
+      "name": "The Last One She Let Go",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 33,
+        "spirit": 33
+      },
+      "secondary_stats": {
+        "healing_power": 33,
+        "crit_chance_spell": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A small carved kodo with an ear chewed off.",
+      "identity": "w_crit",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 14,
+        "icd": 4,
+        "describe": "Your heals have a 14% chance to reach out and Hold On to up to 2 other allies for 35% as much. Can't happen again for 4 turns.",
+        "splash_heal": {
+          "pct": 0.35,
+          "max_targets": 2
+        }
+      }
+    }
+  ],
+  "The Choir of Elders": [
+    {
+      "name": "Quarter of a Robe",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 78,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "healing_power": 52,
+        "crit_chance_spell": 26
+      },
+      "armor_value": 610,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It was cut for four. You've got the sleeve, the hood and somebody else's hem.",
+      "identity": "m_crit"
+    },
+    {
+      "name": "Hummed Handwraps",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 35,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 17,
+        "dodge_rating": 17
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Whatever the tune is, it isn't finished.",
+      "identity": "bear_def"
+    },
+    {
+      "name": "Moonfire-Scorched Mantle",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 75,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 25,
+        "haste": 25
+      },
+      "armor_value": 258,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "One shoulder's burnt, where one of them wouldn't look what he was doing.",
+      "identity": "c_crithaste"
+    },
+    {
+      "name": "Belt of the Tenor",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 60,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "haste": 20
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He came in late, every time.",
+      "identity": "c_haste"
+    },
+    {
+      "name": "Root-Tapped Boots",
+      "slot": "feet",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 69,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "haste": 46
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "They keep time without you.",
+      "identity": "s_haste"
+    },
+    {
+      "name": "Bracers of the Elder Who Remembered",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {
+        "healing_power": 38,
+        "crit_chance_spell": 19
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He wrote his own name on the inside, so he'd have it.",
+      "identity": "w_crit"
+    },
+    {
+      "name": "Barkskin Drape",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 42,
+        "stamina": 42
+      },
+      "secondary_stats": {
+        "dodge_rating": 14
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Bark, worn soft. It hardens when you're frightened.",
+      "identity": "bear"
+    },
+    {
+      "name": "Pitch Pipe of the First Voice",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "spirit": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It gives one note, and the other three argue with it.",
+      "identity": "m_haste"
+    },
+    {
+      "name": "Ring of Four Knots",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "One each. The third's come undone.",
+      "identity": "c_crit"
+    },
+    {
+      "name": "Claw of the Bass",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 58,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He'd rather have been a bear, and in the end they let him.",
+      "identity": "a_crit",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.0
+    },
+    {
+      "name": "Idol of the Old Song",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "idol",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "spirit": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Hold it to your ear. That's the fourth note, and it's all right on its own.",
+      "identity": "m_haste",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 4,
+        "describe": "Your heals have a 15% chance to leave a note of the Old Song on the ally, healing them again over 3 turns, growing with your healing power. Can't happen again for 4 turns.",
+        "apply_effect": {
+          "effect_id": "fb_old_song",
+          "name": "Old Song",
+          "effect_type": "hot",
+          "duration": 3,
+          "heal_total": 0,
+          "heal_power_coef": 0.45,
+          "on_healed": true,
+          "on_target": false
+        }
+      }
+    },
+    {
+      "name": "The Fourth Note",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You broke it before it sounded, and this is what was left.",
+      "identity": "c_crit",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "fb_fourth_note",
+          "name": "The Fourth Note",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "damage_dealt_pct": 7
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a 12% chance to sound the Fourth Note: 7% more damage for 3 turns. Can't happen again for 6 turns."
+      }
+    }
+  ],
+  "The Ancestor-Engine": [
+    {
+      "name": "Wheelwright's Heavy Belt",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 59,
+        "strength": 39
+      },
+      "secondary_stats": {
+        "parry_rating": 39
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The tools are still in it. He never got to take the belt off.",
+      "identity": "t_parry"
+    },
+    {
+      "name": "Spoke-Bound Vambraces",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 43,
+        "stamina": 28
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 28
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You'll find your arms want to go round.",
+      "identity": "s_crit"
+    },
+    {
+      "name": "Greasewrap Gloves",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 71,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 24,
+        "haste": 24
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Black to the elbow, and they never slip.",
+      "identity": "a_penhaste"
+    },
+    {
+      "name": "Axle-Turner's Pauldrons",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 46,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 31,
+        "mp5": 15
+      },
+      "armor_value": 826,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It took eight to turn it, before it learned to turn itself.",
+      "identity": "m_mp5"
+    },
+    {
+      "name": "Trousers of the Night Shift",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 88,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "spell_penetration": 29
+      },
+      "armor_value": 305,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The wheel only spoke at night. Somebody had to sit with it.",
+      "identity": "c_pen"
+    },
+    {
+      "name": "Hauberk of the Loose Chains",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 78,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "spell_power": 52,
+        "crit_chance_spell": 26
+      },
+      "armor_value": 977,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Every link's off the Engine. When you stop moving, it goes on for a bit.",
+      "identity": "c_crit"
+    },
+    {
+      "name": "Cloak of the Bound",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "attack_power": 32
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "There are handprints all over it, from people being let down gently.",
+      "identity": "s_hit"
+    },
+    {
+      "name": "Freed Ancestor's Beads",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 16,
+        "spirit": 49
+      },
+      "secondary_stats": {
+        "healing_power": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She pressed them into your hand on the way past.",
+      "identity": "w_pure"
+    },
+    {
+      "name": "Hub Ring",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 52,
+        "strength": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 35
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Everything goes round it, and it doesn't move.",
+      "identity": "t_def"
+    },
+    {
+      "name": "Broken Spoke",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 179,
+        "stamina": 89
+      },
+      "secondary_stats": {
+        "haste": 45,
+        "armor_penetration_pct": 45
+      },
+      "armor_value": 214,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's where the wheel cracked. It comes round faster than you'd think.",
+      "identity": "s_bighaste",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.6
+    },
+    {
+      "name": "Libram of the Turning Dead",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "libram",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 38,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A page for each of them. You read one out and somewhere the wheel stops.",
+      "identity": "s_crit",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 4,
+        "describe": "Your critical strikes have a 15% chance to bring the Wheel round, striking up to 2 other enemies for 40% as much. Can't happen again for 4 turns.",
+        "splash_damage": {
+          "pct": 0.4,
+          "school": "physical",
+          "max_targets": 2
+        }
+      }
+    },
+    {
+      "name": "The Spoke Called Breath",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 62,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "haste": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's the only one of the five that isn't scorched.",
+      "identity": "s_haste",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "fb_breath_spoke",
+          "name": "Breath",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "damage_dealt_pct": 5
+          },
+          "on_target": false,
+          "absorb_pct_max_health": 0.06
+        },
+        "describe": "Your critical strikes have a 15% chance to land on Breath: 5% more damage and a ward that absorbs 6% of your health for 3 turns. Can't happen again for 6 turns."
+      }
+    }
+  ],
+  "Neyani Gloomwalker, the Unbloomed": [
+    {
+      "name": "Unopened Bud Circlet",
+      "slot": "head",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 66,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "spell_power": 44,
+        "crit_chance_spell": 22
+      },
+      "armor_value": 516,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's a flower. It's thinking about it.",
+      "identity": "c_crit"
+    },
+    {
+      "name": "Rootwoven Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 41,
+        "intellect": 41,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "spell_power": 20
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It takes water at night, so keep it off the floor.",
+      "identity": "h_both"
+    },
+    {
+      "name": "Thornguard Gauntlets",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 40,
+        "strength": 13
+      },
+      "secondary_stats": {
+        "block_value": 27,
+        "block_rating": 13
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The thorns point outward, now.",
+      "identity": "t_block"
+    },
+    {
+      "name": "Gloomwalker Treads",
+      "slot": "feet",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 48,
+        "stamina": 32
+      },
+      "secondary_stats": {
+        "dodge_rating": 16,
+        "crit_chance_physical": 16
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Tauren boots, a young woman's, resoled twice by somebody who took care over it.",
+      "identity": "bear_crit"
+    },
+    {
+      "name": "Nineteen-Ring Legguards",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 88,
+        "spirit": 29
+      },
+      "secondary_stats": {
+        "healing_power": 58,
+        "haste": 29
+      },
+      "armor_value": 977,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Count the rings and you'll get to nineteen.",
+      "identity": "m_haste"
+    },
+    {
+      "name": "Petal-Sewn Sleeves",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 25,
+        "mp5": 12
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The petals are real. They came off when you cut her free, and they haven't gone brown.",
+      "identity": "m_mp5"
+    },
+    {
+      "name": "Cloak of the Winter Garden",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 57,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "nature_spell_power": 19,
+        "arcane_spell_power": 19,
+        "haste": 19
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Everything on it's planted, and nothing's come up.",
+      "identity": "c_naarc"
+    },
+    {
+      "name": "Aspirant's Pendant",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "healing_power": 32,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Given to druids on their first day.",
+      "identity": "m_crit"
+    },
+    {
+      "name": "Ring of the Branch She Held",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "attack_power": 59
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Her hand was still closed round it.",
+      "identity": "a_ap"
+    },
+    {
+      "name": "Bloom",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 122,
+        "intellect": 81,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 41,
+        "spell_power": 81
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It grew like this. Nobody made it, and you can't find where it's meant to be held.",
+      "identity": "p_big",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.4
+    },
+    {
+      "name": "Staff of the Unbloomed",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 166,
+        "spirit": 55
+      },
+      "secondary_stats": {
+        "healing_power": 111,
+        "haste": 55
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It put out one leaf when you picked it up.",
+      "identity": "m_haste",
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
+      "attack_speed": 2.9
+    },
+    {
+      "name": "Pressed Flower",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "healing_power": 32,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Somebody pressed it in a book a long time ago, and carried it up here.",
+      "identity": "m_crit",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 13,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "fb_pressed_flower",
+          "name": "In Bloom",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_done_pct": 9
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a 13% chance to come Into Bloom: 9% more healing for 3 turns. Can't happen again for 6 turns."
+      }
+    }
+  ],
+  "The Totem of Mouths": [
+    {
+      "name": "Mouthpiece Helm",
+      "slot": "head",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 69,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "spell_power": 51,
+        "crit_chance_spell": 17
+      },
+      "armor_value": 826,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It opens when you do. Sometimes it goes first.",
+      "identity": "c_big"
+    },
+    {
+      "name": "Belt of Bitten Tongues",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 18,
+        "hit_rating": 18
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's the only thing off the totem that keeps quiet.",
+      "identity": "s_crithit"
+    },
+    {
+      "name": "Muffling Mitts",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 42,
+        "spirit": 42
+      },
+      "secondary_stats": {
+        "healing_power": 42,
+        "haste": 21
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "For putting over your ears, or somebody else's mouth.",
+      "identity": "w_haste"
+    },
+    {
+      "name": "Facepaint Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 59,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "haste": 20,
+        "crit_chance_physical": 20
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The paint's still wet, and it's been wet for three years.",
+      "identity": "s_hastecrit"
+    },
+    {
+      "name": "Splinter-Carved Spaulders",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 51,
+        "intellect": 51,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 25,
+        "fire_spell_power": 25
+      },
+      "armor_value": 1240,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "One face on each. They don't like each other.",
+      "identity": "p_shadow"
+    },
+    {
+      "name": "Leggings of the Lowest Face",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "spirit": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "mp5": 18
+      },
+      "armor_value": 610,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He was at the bottom, with all the others stood on his head. He never complained.",
+      "identity": "m_mp5"
+    },
+    {
+      "name": "Cloak of the Call",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 16,
+        "hit_rating": 16
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Somebody shouts your name whenever you turn your back.",
+      "identity": "a_crithit"
+    },
+    {
+      "name": "Choker of the Third Mouth",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "spell_penetration": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's only pain, and it goes where you point it.",
+      "identity": "c_pen"
+    },
+    {
+      "name": "Ring of the Kept Secret",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The totem told somebody once. It took everybody else about a minute.",
+      "identity": "c_haste"
+    },
+    {
+      "name": "Shout",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 117,
+        "stamina": 78
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 78
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The blade's a jaw. You'll want to say something as you swing it, and it'll say it for you.",
+      "identity": "s_crit",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.5
+    },
+    {
+      "name": "Totem of One Quiet Face",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "totem",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 62,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "haste": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The one face that never screamed. It bites, though.",
+      "identity": "a_haste",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 13,
+        "icd": 4,
+        "describe": "Your attacks have a 13% chance to be followed by a Bite: a free attack at once. Can't happen again for 4 turns.",
+        "extra_attack": true
+      }
+    },
+    {
+      "name": "Say It Again",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "attack_power": 59
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A splinter with half a mouth on it. It remembers the last thing you did, and it liked it.",
+      "identity": "s_ap",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 5,
+        "describe": "Your critical strikes have a 15% chance to be Said Again, striking up to 3 other enemies for 35% as much. Can't happen again for 5 turns.",
+        "splash_damage": {
+          "pct": 0.35,
+          "school": "physical",
+          "max_targets": 3
+        }
+      }
+    }
+  ],
+  "Vorghast, the Butcher of the Bluff": [
+    {
+      "name": "Vorghast's Good Apron",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 84,
+        "strength": 28
+      },
+      "secondary_stats": {
+        "defense_rating": 56
+      },
+      "armor_value": 1465,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "For customers.",
+      "identity": "t_def"
+    },
+    {
+      "name": "Knuckle-End Gauntlets",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 45,
+        "intellect": 23,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "haste": 23,
+        "spell_power": 45
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Somebody was saving these for soup.",
+      "identity": "p_haste"
+    },
+    {
+      "name": "Rack-Hung Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 69,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "haste": 46
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's still got the label on, and the label's got a name on it.",
+      "identity": "s_haste"
+    },
+    {
+      "name": "Butcher's Boy's Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 31
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He was so proud of them.",
+      "identity": "a_crit"
+    },
+    {
+      "name": "Gristle-Laced Boots",
+      "slot": "feet",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 57,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "nature_spell_power": 19,
+        "fire_spell_power": 19,
+        "crit_chance_spell": 19
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Chewy.",
+      "identity": "c_nafi"
+    },
+    {
+      "name": "Bone-Broth Wraps",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "They've been boiled for a day and a half. It does people good.",
+      "identity": "m_crit"
+    },
+    {
+      "name": "Bloodstained Bunting",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 16,
+        "spirit": 49
+      },
+      "secondary_stats": {
+        "healing_power": 49
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He hung it over the counter to make the place more cheerful.",
+      "identity": "w_pure"
+    },
+    {
+      "name": "Prime Cut",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "attack_power": 59
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's dried, it's salted, and it's on a string.",
+      "identity": "a_ap"
+    },
+    {
+      "name": "Ring Off the Scales",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 68
+      },
+      "secondary_stats": {
+        "defense_rating": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He always had a thumb on them.",
+      "identity": "t_health"
+    },
+    {
+      "name": "Vorghast's Cleaver",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 152,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "hit_rating": 38,
+        "attack_power": 114
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's the size of a door, and it's opened a lot of people.",
+      "identity": "s_bighit",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.5
+    },
+    {
+      "name": "Boning Knife",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 72,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "haste": 24,
+        "crit_chance_physical": 24
+      },
+      "armor_value": 428,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The small one, for detail.",
+      "identity": "s_hastecrit",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.7
+    },
+    {
+      "name": "Kyle's Cut",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 38,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The label says it's reserved.",
+      "identity": "s_crit",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 15,
+        "icd": 3,
+        "describe": "Your attacks have a 15% chance to take a Cut, healing you for 35% of the damage they deal. Can't happen again for 3 turns.",
+        "leech_pct": 0.35
+      }
+    }
+  ],
+  "Ixaveth, Mother of Hooks": [
+    {
+      "name": "Ixaveth's Fitted Bodice",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 87,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "haste": 29
+      },
+      "armor_value": 977,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Forty-one hooks up the back. She did them up herself.",
+      "identity": "c_haste"
+    },
+    {
+      "name": "Needle-Case Belt",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 57,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 19,
+        "frost_spell_power": 19,
+        "spell_hit_rating": 19
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "They're in order of size. Put them back in order of size.",
+      "identity": "c_shfr"
+    },
+    {
+      "name": "Gloves for Delicate Work",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 34,
+        "intellect": 34,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 17,
+        "crit_chance_spell": 17
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She took them off when she was angry. She had them on the whole time.",
+      "identity": "h_crit"
+    },
+    {
+      "name": "Hem-Weighted Leggings",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 88,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "spell_power": 29,
+        "healing_power": 29,
+        "holy_spell_power": 29
+      },
+      "armor_value": 1465,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "There's a hook in the hem every inch, to make them hang properly.",
+      "identity": "m_holy"
+    },
+    {
+      "name": "Handmaid's Cuffs",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 18,
+        "spirit": 55
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "They were made to be taken off at the end of the day. There wasn't one.",
+      "identity": "w_pure"
+    },
+    {
+      "name": "Collar of Close Attention",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 72,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 24,
+        "haste": 24
+      },
+      "armor_value": 516,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It holds your chin up for you.",
+      "identity": "a_crithaste"
+    },
+    {
+      "name": "Train of the Mother of Hooks",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 18,
+        "haste": 18
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It took two people to carry it, and it kept both of them.",
+      "identity": "c_crithaste"
+    },
+    {
+      "name": "Hook and Eye",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 18,
+        "attack_power": 36
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It fastens at the back. It's very hard to undo by yourself.",
+      "identity": "a_pen"
+    },
+    {
+      "name": "Ring of the Pair",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 62
+      },
+      "secondary_stats": {
+        "parry_rating": 21,
+        "dodge_rating": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "There's another one just like it, and you'll feel it when somebody hits them.",
+      "identity": "t_pardo"
+    },
+    {
+      "name": "The Slow Knife",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 69,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "spell_power": 51,
+        "crit_chance_spell": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You see it coming the whole way.",
+      "identity": "c_big",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 1.8
+    },
+    {
+      "name": "Hooked Chain",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "thrown",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "attack_power": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She'd send it out across the room for people, and they'd come.",
+      "identity": "a_hit",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 1.9
+    },
+    {
+      "name": "Thread, Unbroken",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "spell_penetration": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She sewed the whole hall with it, and there's just as much left on the reel.",
+      "identity": "c_pen",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 14,
+        "icd": 3,
+        "describe": "Your damaging spells have a 14% chance to leave the enemy Stitched, taking shadow damage over 4 turns that grows with your spell power. Can't happen again for 3 turns.",
+        "apply_effect": {
+          "effect_id": "fb_thread",
+          "name": "Stitched",
+          "effect_type": "dot",
+          "duration": 4,
+          "potency": 0,
+          "damage_school": "shadow",
+          "power_coef": 0.35,
+          "on_target": true
+        }
+      }
+    }
+  ],
+  "Cairne Bloodhoof, Unmade": [
+    {
+      "name": "The Chieftain's Other Arm",
+      "slot": "shoulder",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 73,
+        "strength": 49
+      },
+      "secondary_stats": {
+        "hit_rating": 24,
+        "defense_rating": 24
+      },
+      "armor_value": 1477,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "He's got plenty more.",
+      "identity": "t_hit"
+    },
+    {
+      "name": "Bloodhoof Warbelt",
+      "slot": "waist",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 71,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 24,
+        "crit_chance_physical": 24
+      },
+      "armor_value": 1208,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "Every chieftain of the Bloodhoof is burned into the leather. The last name's been burned in eleven times.",
+      "identity": "s_pen"
+    },
+    {
+      "name": "Sun-Eaten Robe",
+      "slot": "chest",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 97,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "spell_power": 72,
+        "crit_chance_spell": 24
+      },
+      "armor_value": 363,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "There's a hole in the chest of it, exactly round, and you can't see your shirt through it.",
+      "identity": "c_big"
+    },
+    {
+      "name": "Gloves of the Settled Argument",
+      "slot": "hands",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 72,
+        "spirit": 24
+      },
+      "secondary_stats": {
+        "healing_power": 48,
+        "haste": 24
+      },
+      "armor_value": 805,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "It was settled in the spring. He said so.",
+      "identity": "m_haste"
+    },
+    {
+      "name": "Stompers of the High Rise",
+      "slot": "feet",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 56,
+        "stamina": 56
+      },
+      "secondary_stats": {
+        "dodge_rating": 19
+      },
+      "armor_value": 503,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "The whole rock jumps.",
+      "identity": "bear"
+    },
+    {
+      "name": "Mantle of the Black Sun",
+      "slot": "back",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 45,
+        "spirit": 45
+      },
+      "secondary_stats": {
+        "healing_power": 45,
+        "haste": 22
+      },
+      "armor_value": 223,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "It doesn't throw a shadow. It's the other way about.",
+      "identity": "w_haste"
+    },
+    {
+      "name": "The Second Head's Opinion",
+      "slot": "neck",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 47,
+        "intellect": 31,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 16,
+        "spell_power": 31
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "It disagrees with you, and it's usually right.",
+      "identity": "p_big"
+    },
+    {
+      "name": "Signet of Thunder Bluff",
+      "slot": "ring",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 56,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 19,
+        "hit_rating": 19
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "It sealed every treaty the tauren ever signed. He was using it to stir his tea.",
+      "identity": "a_crithit"
+    },
+    {
+      "name": "Runespear of Cairne Bloodhoof",
+      "slot": "main_hand",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 176,
+        "stamina": 88
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 44,
+        "attack_power": 88
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "It was his grandfather's. It's the one thing up there that hasn't changed.",
+      "identity": "a_big",
+      "weapon_damage_min": 491,
+      "weapon_damage_max": 665,
+      "attack_speed": 3.2
+    },
+    {
+      "name": "The Bloodhoof's Bulwark",
+      "slot": "off_hand",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 48,
+        "strength": 16
+      },
+      "secondary_stats": {
+        "block_value": 32,
+        "block_rating": 16
+      },
+      "armor_value": 2260,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "He held the gate of Orgrimmar with it, when he was a guest there. Someone ought to carry it home.",
+      "identity": "t_block",
+      "block_value": 263
+    },
+    {
+      "name": "Corona",
+      "slot": "main_hand",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 62,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 41
+      },
+      "armor_value": 428,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "A splinter off the edge of the eclipse. Keep it pointed away from anybody you like.",
+      "identity": "s_crit",
+      "weapon_damage_min": 364,
+      "weapon_damage_max": 492,
+      "attack_speed": 2.7,
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 14,
+        "icd": 3,
+        "describe": "Your attacks have a 14% chance to set the enemy alight with the Corona, dealing fire damage over 4 turns that grows with your power. Can't happen again for 3 turns.",
+        "apply_effect": {
+          "effect_id": "fb_corona",
+          "name": "Corona",
+          "effect_type": "dot",
+          "duration": 4,
+          "potency": 0,
+          "damage_school": "fire",
+          "power_coef": 0.3,
+          "on_target": true
+        }
+      }
+    },
+    {
+      "name": "What Was Left of Him",
+      "slot": "trinket",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 45,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 30
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "It's an old reed pipe, with tobacco in it, and it's still warm.",
+      "identity": "s_crit",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 14,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "fb_left_of_him",
+          "name": "The Old Chieftain",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "damage_dealt_pct": 6,
+            "armor_pct": 6
+          },
+          "on_target": false,
+          "absorb_pct_max_health": 0.06
+        },
+        "describe": "When you're struck, a 14% chance the Old Chieftain stands with you: 6% more damage, 6% more armour and a ward that absorbs 6% of your health for 3 turns. Can't happen again for 6 turns."
+      }
+    },
+    {
+      "name": "The Sun in His Chest",
+      "slot": "trinket",
+      "item_level": 78,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 64,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "spell_power": 42,
+        "haste": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 39780,
+      "flavor_text": "It's about the size of an egg, and there's nothing in it. You can hear it, though.",
+      "identity": "c_haste",
+      "proc": {
+        "trigger": "on_damage_or_heal_cast",
+        "chance": 11,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "fb_sun_chest",
+          "name": "Total Eclipse",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "damage_dealt_pct": 6,
+            "healing_done_pct": 6
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging and healing spells have an 11% chance to bring on a Total Eclipse: 6% more damage and healing for 3 turns. Can't happen again for 6 turns."
+      }
+    }
+  ],
+  "_trash_epics": [
+    {
+      "name": "Bluff-Guard's Password",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "attack_power": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's written on the back. It was his daughter's name.",
+      "identity": "s_hit"
+    },
+    {
+      "name": "Hide Nobody Was In",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 31,
+        "stamina": 46
+      },
+      "secondary_stats": {
+        "defense_rating": 15,
+        "dodge_rating": 15
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It got up on its own. It took four of you to talk it into lying down.",
+      "identity": "bear_def"
+    },
+    {
+      "name": "Seer's Apology",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "spell_hit_rating": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It always felt bad about being right.",
+      "identity": "c_hit",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.1
+    },
+    {
+      "name": "Wheel-Hand's Spanner",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 62,
+        "strength": 41
+      },
+      "secondary_stats": {
+        "hit_rating": 21,
+        "defense_rating": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It fits everything on the Engine, and most people's heads.",
+      "identity": "t_hit",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.5
+    },
+    {
+      "name": "Little Cleaver",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 52,
+        "stamina": 35
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 35
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "For beginners.",
+      "identity": "s_crit",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.8
+    },
+    {
+      "name": "Novice's Counting Beads",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 16,
+        "spirit": 49
+      },
+      "secondary_stats": {
+        "healing_power": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She got to ninety-nine.",
+      "identity": "w_pure"
+    },
+    {
+      "name": "Huntsman's Calling Horn",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 42,
+        "spirit": 14
+      },
+      "secondary_stats": {
+        "healing_power": 28,
+        "mp5": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He'd blow it once, and everybody would look at the same person.",
+      "identity": "m_mp5"
+    },
+    {
+      "name": "Post-Hung Pelt",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "attack_power": 18,
+        "spell_power": 18
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It blinked, so it was coming with you.",
+      "identity": "h_both"
+    },
+    {
+      "name": "Chain for Two Hounds",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 59,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 20,
+        "haste": 20
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's better with one.",
+      "identity": "a_crithaste"
+    },
+    {
+      "name": "Mourner's Kneeling-Straps",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 84,
+        "strength": 28
+      },
+      "secondary_stats": {
+        "defense_rating": 56
+      },
+      "armor_value": 1465,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Worn through at the knees, both of them.",
+      "identity": "t_def"
+    },
+    {
+      "name": "Wailer's String",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "spell_hit_rating": 18
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Tie one end to somebody you trust.",
+      "identity": "c_hit"
+    },
+    {
+      "name": "Lesson-Rod of the Elder Rise",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 103,
+        "spirit": 103
+      },
+      "secondary_stats": {
+        "spell_power": 155
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "He'd tap the board with it, and there wasn't a board any more.",
+      "identity": "c_spirit",
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
+      "attack_speed": 2.9
+    },
+    {
+      "name": "Winder's Crank",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 65,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "hit_rating": 22,
+        "attack_power": 43
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It isn't attached to anything, so keep turning it.",
+      "identity": "a_hit",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.0
+    },
+    {
+      "name": "Label Off the Rack",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 42,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 28
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It's blank. He'd left it for you to fill in.",
+      "identity": "a_crit",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 14,
+        "icd": 5,
+        "describe": "Your critical strikes have a 14% chance to be Written In: a free attack at once. Can't happen again for 5 turns.",
+        "extra_attack": true
+      }
+    }
+  ],
+  "_material": {
+    "item_id": "eclipse_ember",
+    "name": "Eclipse Ember",
+    "rarity": "rare",
+    "sell_price": 1600,
+    "icon_id": "eclipse_ember",
+    "description": "A coal that burns black, with a thin gold edge. It was the sun's, and it wants to go back."
+  }
+}

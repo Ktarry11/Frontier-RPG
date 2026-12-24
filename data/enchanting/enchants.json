@@ -9644,6 +9644,117 @@
         "agi_melee",
         "agi_ranged"
       ]
+    },
+    "enchant_weapon_corona": {
+      "name": "Enchant Weapon: Corona",
+      "title": "Corona",
+      "group": "weapon",
+      "family": "raid_corona",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 325,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 18,
+        "icd": 1,
+        "describe": "Your critical strikes have an 18% chance to light the Corona: 2% more damage for 4 turns, stacking up to 3 times. Can't happen again for 1 turn.",
+        "apply_effect": {
+          "effect_id": "ench_fb_corona",
+          "name": "Corona",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "damage_dealt_pct": 2
+          },
+          "on_target": false,
+          "max_stacks": 3
+        }
+      },
+      "raid": "fallen_bluff"
+    },
+    "enchant_shield_last_post": {
+      "name": "Enchant Shield: Last Post",
+      "title": "Last Post",
+      "group": "shield",
+      "family": "raid_last_post",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 324,
+      "stats": {
+        "stamina": 5
+      },
+      "hybrid": true,
+      "proc": {
+        "trigger": "on_block",
+        "chance": 25,
+        "icd": 1,
+        "describe": "When you block, a 25% chance to hold the Last Post: 4% more armour for 4 turns, stacking up to 3 times. Can't happen again for 1 turn.",
+        "apply_effect": {
+          "effect_id": "ench_fb_last_post",
+          "name": "Last Post",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "armor_pct": 4
+          },
+          "on_target": false,
+          "max_stacks": 3
+        }
+      },
+      "raid": "fallen_bluff"
+    },
+    "enchant_chest_eleventh_name": {
+      "name": "Enchant Chest: The Last Name",
+      "title": "The Last Name",
+      "group": "chest",
+      "family": "raid_the_last_name",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 323,
+      "stats": {
+        "stamina": 14,
+        "strength": 6,
+        "agility": 6
+      },
+      "hybrid": true,
+      "raid": "fallen_bluff"
+    },
+    "enchant_boots_long_stair": {
+      "name": "Enchant Boots: The Long Stair",
+      "title": "The Long Stair",
+      "group": "boots",
+      "family": "raid_the_long_stair",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {
+        "stamina": 12,
+        "haste_rating": 6
+      },
+      "hybrid": true,
+      "raid": "fallen_bluff"
+    },
+    "enchant_ring_black_sun": {
+      "name": "Enchant Ring: Black Sun",
+      "title": "Black Sun",
+      "group": "ring",
+      "family": "raid_black_sun",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {
+        "attack_power": 12,
+        "hit_rating": 4
+      },
+      "hybrid": true,
+      "raid": "fallen_bluff"
     }
   },
   "disenchant": [

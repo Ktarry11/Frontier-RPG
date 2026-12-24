@@ -22078,6 +22078,112 @@
       ],
       "source": "vendor",
       "faction": "the_unjoined"
+    },
+    "fb_lift_gang_harness": {
+      "name": "Lift-Gang Harness",
+      "inputs": {
+        "leather_chimera": 8,
+        "leather_leviathan_scale": 6,
+        "eclipse_ember": 5
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "agility",
+        "flavor": "It's got a ring on the back for the rope, and you'll want to keep the ring.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Lift-Gang Harness",
+          "slot": "chest",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 39,
+            "stamina": 22
+          },
+          "secondary_stats": {
+            "attack_power": 99
+          },
+          "armor_value": 512,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "It's got a ring on the back for the rope, and you'll want to keep the ring.",
+          "identity": "agility",
+          "icon_id": "gear_epic_chest_leather_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "found_on": "The Lift-Warden",
+      "raid": "fallen_bluff"
+    },
+    "fb_mothers_embrace": {
+      "name": "The Mother's Embrace",
+      "inputs": {
+        "leather_chimera": 8,
+        "leather_leviathan_scale": 6,
+        "eclipse_ember": 5
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "int_caster",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "mail_caster",
+        "flavor": "It does up at the back, by itself, and it gives you a squeeze.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "The Mother's Embrace",
+          "slot": "chest",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 36
+          },
+          "secondary_stats": {
+            "spell_power": 102,
+            "crit_chance_spell": 18
+          },
+          "armor_value": 820,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "It does up at the back, by itself, and it gives you a squeeze.",
+          "identity": "mail_caster",
+          "icon_id": "gear_epic_chest_mail_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "found_on": "The Mourning Mother",
+      "raid": "fallen_bluff"
     }
   }
 }
