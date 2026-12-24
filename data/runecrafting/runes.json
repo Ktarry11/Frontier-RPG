@@ -3801,6 +3801,58 @@
         }
       ],
       "text": "Every ability you use has a 12% chance to take a turn off all your cooldowns. But you crit 3% less often."
+    },
+    "rune_execution_4": {
+      "name": "Black Sun Rune of Execution",
+      "family": "execution",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "low_health_damage_pct": 0.3,
+        "all_damage": -0.08
+      },
+      "procs": [],
+      "text": "30% more damage to targets under 35% health. But you deal 8% less damage all the time.",
+      "raid": "fallen_bluff"
+    },
+    "rune_devourer_4": {
+      "name": "Black Sun Rune of the Devourer",
+      "family": "devourer",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "all_damage": -0.08
+      },
+      "procs": [
+        {
+          "trigger": "on_damage_cast",
+          "chance": 100,
+          "icd": 0,
+          "describe": "12% of the damage you deal heals you.",
+          "leech_pct": 0.12
+        }
+      ],
+      "text": "12% of your damage heals you. But you deal 8% less damage.",
+      "raid": "fallen_bluff"
+    },
+    "rune_pack_4": {
+      "name": "Black Sun Rune of the Pack",
+      "family": "pack",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "pet_damage": 0.3,
+        "all_damage": -0.08
+      },
+      "procs": [],
+      "text": "Your pets and summons do 30% more damage. But you deal 8% less yourself.",
+      "raid": "fallen_bluff"
     }
   }
 }

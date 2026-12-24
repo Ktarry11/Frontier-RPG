@@ -370,6 +370,19 @@ SEA_PAIRS = {
 PAIRS = {
     # the Aetherian skyship berth on the Undercity's zeppelin tower: a gangway, not Aurelion's ceremonial gate
     ("Undercity Zeppelin Tower", "Aurelion"): "ent_dock_ae_gangway",
+    # the Fallen Bluff (tools/handbuilt_fallen_bluff.py): rope bridges off the Landing, tauren totems at the stair
+    ("The Fallen Bluff Approach", "The Fallen Bluff"): "ent_gate_mulgore_eclipse",
+    ("The Fallen Bluff", "The Fallen Bluff Approach"): "ent_gate_kodo_tusks",
+    ("The Fallen Bluff", "The Fallen Bluff: The Hunter Rise"): "ent_gate_rope_bridge",
+    ("The Fallen Bluff", "The Fallen Bluff: The Spirit Rise"): "ent_gate_rope_bridge",
+    ("The Fallen Bluff", "The Fallen Bluff: The Elder Rise"): "ent_gate_rope_bridge",
+    ("The Fallen Bluff: The Hunter Rise", "The Fallen Bluff"): "ent_gate_rope_bridge",
+    ("The Fallen Bluff: The Spirit Rise", "The Fallen Bluff"): "ent_gate_rope_bridge",
+    ("The Fallen Bluff: The Elder Rise", "The Fallen Bluff"): "ent_gate_rope_bridge",
+    ("The Fallen Bluff", "The Fallen Bluff: The High Rise"): "ent_town_tauren_totems",
+    ("The Fallen Bluff: The High Rise", "The Fallen Bluff"): "ent_town_tauren_totems",
+    ("The Fallen Bluff: The High Rise", "The Fallen Bluff: The Black Sun"): "ent_gate_mulgore_eclipse",
+    ("The Fallen Bluff: The Black Sun", "The Fallen Bluff: The High Rise"): "ent_gate_kodo_tusks",
     # the Underforge (tools/handbuilt_underforge.py): Kharad stone on the way in and up to the Watch, the sky smiths'
     # foundry doors east, their vault door south, and the stair back up to the seal
     ("The Sunward Crown", "The Underforge of the First House"): "ent_door_kharad_vault",

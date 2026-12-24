@@ -5973,6 +5973,50 @@
           ],
           "source": "drop",
           "found_on": "The Thing in the Well"
+        },
+        "raid_brew_elixir_bluff_guard": {
+          "name": "Bluff-Guard's Bitter",
+          "inputs": {
+            "herb_bloodthistle": 2,
+            "herb_nightcap": 2,
+            "eclipse_ember": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_elixir_bluff_guard"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "fallen_bluff"
+        },
+        "raid_brew_elixir_black_sun": {
+          "name": "Black Sun Cordial",
+          "inputs": {
+            "herb_voidpetal": 1,
+            "herb_bloodthistle": 2,
+            "eclipse_ember": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 323,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_elixir_black_sun"
+          },
+          "skill_range": [
+            323,
+            328,
+            333,
+            338
+          ],
+          "source": "drop",
+          "raid": "fallen_bluff"
         }
       }
     },
@@ -21099,6 +21143,111 @@
           ],
           "source": "vendor",
           "faction": "the_unjoined"
+        },
+        "fb_tanners_masterpiece": {
+          "name": "The Tanner's Masterpiece",
+          "inputs": {
+            "bolt_chronoweave": 12,
+            "eclipse_ember": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "shadow",
+            "flavor": "It's cloth. Everybody asks, so it's written on the label.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "The Tanner's Masterpiece",
+              "slot": "chest",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 47
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 126
+              },
+              "armor_value": 256,
+              "required_level": 60,
+              "sell_price": 47544,
+              "flavor_text": "It's cloth. Everybody asks, so it's written on the label.",
+              "identity": "shadow",
+              "icon_id": "gear_epic_chest_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "found_on": "Skorrag the Tanner",
+          "raid": "fallen_bluff"
+        },
+        "fb_choir_robe": {
+          "name": "Robe for One Voice",
+          "inputs": {
+            "bolt_chronoweave": 12,
+            "eclipse_ember": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "spi_healer",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "high_healer",
+            "flavor": "The same cut as theirs with three of the necks left out.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Robe for One Voice",
+              "slot": "chest",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 26,
+                "spirit": 21
+              },
+              "secondary_stats": {
+                "healing_power": 118
+              },
+              "armor_value": 256,
+              "required_level": 60,
+              "sell_price": 47544,
+              "flavor_text": "The same cut as theirs with three of the necks left out.",
+              "identity": "high_healer",
+              "icon_id": "gear_epic_chest_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "found_on": "The Choir of Elders",
+          "raid": "fallen_bluff"
         }
       }
     },
@@ -38121,6 +38270,135 @@
           ],
           "source": "drop",
           "found_on": "The Loud One"
+        },
+        "fb_nahari_recurve": {
+          "name": "Recurve of the Risen Huntress",
+          "inputs": {
+            "plank_stormoak": 11,
+            "eclipse_ember": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "hunter_crit",
+            "flavor": "It's been broken twice and it's grown back stronger both times.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "bow",
+            "item": {
+              "name": "Recurve of the Risen Huntress",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 19
+              },
+              "secondary_stats": {
+                "attack_power": 51,
+                "crit_chance_physical": 19
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "It's been broken twice and it's grown back stronger both times.",
+              "identity": "hunter_crit",
+              "icon_id": "gear_epic_bow_2",
+              "weapon_damage_min": 221,
+              "weapon_damage_max": 299,
+              "attack_speed": 2.6,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "found_on": "Nahari, the Huntress Who Rises",
+          "raid": "fallen_bluff"
+        },
+        "fb_strung_totem": {
+          "name": "The Strung Totem",
+          "inputs": {
+            "plank_stormoak": 11,
+            "eclipse_ember": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "spi_healer",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "tide_healer",
+            "flavor": "It hangs from your belt on four little chains, and it's never still.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "totem",
+            "item": {
+              "name": "The Strung Totem",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "totem",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 16
+              },
+              "secondary_stats": {
+                "healing_power": 79
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "It hangs from your belt on four little chains, and it's never still.",
+              "identity": "tide_healer",
+              "icon_id": "gear_inv_wand_09",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 15,
+                "icd": 3,
+                "describe": "Your heals have a 15% chance to leave the ally Strung Up, healing them again over 4 turns, growing with your healing power. Can't happen again for 3 turns.",
+                "apply_effect": {
+                  "effect_id": "fb_strung_totem",
+                  "name": "Strung Up",
+                  "effect_type": "hot",
+                  "duration": 4,
+                  "heal_total": 0,
+                  "heal_power_coef": 0.5,
+                  "on_healed": true,
+                  "on_target": false
+                }
+              }
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "found_on": "Oroken, the Strung Shaman",
+          "raid": "fallen_bluff"
         }
       }
     },
@@ -48047,6 +48325,120 @@
           ],
           "source": "drop",
           "found_on": "Second Word"
+        },
+        "fb_foresight_goggles": {
+          "name": "Foresight Goggles",
+          "inputs": {
+            "bar_sylvanite": 7,
+            "part_pressure_valve": 3,
+            "eclipse_ember": 5,
+            "gem_glacier_sapphire": 3
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "nature",
+            "flavor": "They show you the next second of everything. It's mostly people blinking.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "leather",
+            "item": {
+              "name": "Foresight Goggles",
+              "slot": "head",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "leather",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "spirit": 39
+              },
+              "secondary_stats": {
+                "nature_spell_power": 107
+              },
+              "armor_value": 433,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "They show you the next second of everything. It's mostly people blinking.",
+              "identity": "nature",
+              "icon_id": "gear_epic_head_leather_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "found_on": "The Vision-Drinker",
+          "raid": "fallen_bluff"
+        },
+        "fb_little_wheel": {
+          "name": "The Little Wheel",
+          "inputs": {
+            "bar_sylvanite": 7,
+            "part_pressure_valve": 4,
+            "eclipse_ember": 5,
+            "gem_glacier_sapphire": 4
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_physical",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "strength",
+            "flavor": "It goes round when you hit things. There's nobody on this one, and it was checked.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": null,
+            "item": {
+              "name": "The Little Wheel",
+              "slot": "trinket",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "strength": 23,
+                "stamina": 13
+              },
+              "secondary_stats": {
+                "attack_power": 62
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 33281,
+              "flavor_text": "It goes round when you hit things. There's nobody on this one, and it was checked.",
+              "identity": "strength",
+              "icon_id": "gear_epic_trinket_1",
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 14,
+                "icd": 4,
+                "describe": "Your attacks have a 14% chance to bring the Little Wheel round: a free attack at once. Can't happen again for 4 turns.",
+                "extra_attack": true
+              }
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "found_on": "The Ancestor-Engine",
+          "raid": "fallen_bluff"
         }
       }
     },
@@ -52742,6 +53134,51 @@
           ],
           "source": "drop",
           "found_on": "Row-Keeper Ixith"
+        },
+        "raid_cook_meal_chieftains_table": {
+          "name": "The Chieftain's Table",
+          "inputs": {
+            "meat_warped_kodo_flank": 6,
+            "herb_wraithbloom": 2,
+            "eclipse_ember": 1,
+            "cook_spice": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_meal_chieftains_table",
+            "count": 5
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "fallen_bluff"
+        },
+        "raid_cook_drink_long_watch": {
+          "name": "Long-Watch Coffee",
+          "inputs": {
+            "herb_nightcap": 1,
+            "eclipse_ember": 1,
+            "cook_water": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_drink_long_watch",
+            "count": 3
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "fallen_bluff"
         }
       }
     }

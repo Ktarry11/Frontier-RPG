@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""The Atlas's stories for the three raids and the seven leviathans. Idempotent.
+"""The Atlas's stories for the four raids and the seven leviathans. Idempotent.
 
     PYTHONPATH=. python3 tools/build_raid_atlas_lore.py
 
-What's in here comes from the raids' own quests and fights and adds nothing to them. The Fallen Bluff isn't in it.
+What's in here comes from the raids' own quests and fights and adds nothing to them. Neyani's says no more than her fight does: the
+rest of it is held behind the Unbroken Horn's Revered and Exalted.
 """
 import sys
 from pathlib import Path
@@ -54,6 +55,39 @@ LORE = {
                                 "because it's a waste of good metal otherwise. Every plan down here's in her handwriting, and so are the ones for the Engine.",
     "Thrundvar, the Engine That Hungers": "This is the thing that they were sealed in for. It's a storm in a cage, and it eats whatever has the most left to give. Somebody "
                                           "used to come and sit with it. The chair's still there, and there's a book open beside it.",
+    # ------------------------------------------------------------------ the Fallen Bluff
+    "The Fallen Bluff": "Thunder Bluff came down in the Integration, and something has put it back up. Whoever did it had only had the place described to them. The "
+                        "lifts are there, and the bridges, and the tents are in a ring round the totem, and none of the tents has a door that you'd want to use. The sun's "
+                        "stopped right over the top of it. Everything that dies up there gets up again, so it can't be finished. It can be thinned out.",
+    "The Lift-Warden": "The lift needed something to pull it, and a kodo had died nearby. They let the cage into its back so that it wouldn't have to be hitched. The people "
+                       "in the cage were waiting to go down. They'll grab at anybody now, and it's hard to say whether they want help or company.",
+    "The Hungering Pack": "Some wolves, a kodo and a plains lion all went for the same kill on the night that the sun stopped. None of them would let go. There's only one of "
+                          "them now, and it has three heads, and they've still not agreed on whose it was.",
+    "Skorrag the Tanner": "He makes things out of hide, and he's particular about where he gets it. There are eleven people in his coat so far. He'll tell you that you've got "
+                          "good shoulders, and he means it kindly.",
+    "Nahari, the Huntress Who Rises": "She was the best hunter on the rise, and she's been killed a hundred times since. She keeps a trophy of everybody who managed it. "
+                                      "What she'd like is for one of them to do it well enough that she doesn't have to get up.",
+    "Oroken, the Strung Shaman": "He asked the elements for help, and they came, and they weren't the ones that he knew. They've got him hung up between four totems so "
+                                 "that he can't put a foot on the ground. He's been asking them to let him down for three years.",
+    "The Vision-Drinker": "The Pools of Vision used to show people a little of what was coming. This drank all three of them. It's seen everything that's going to happen, "
+                          "including you, and it's found that it doesn't enjoy being surprised.",
+    "The Mourning Mother": "She lost somebody, and she went out looking. She picked up everyone she found on the way, in case. She's got a great many of them under the cloak, "
+                           "and she can't tell any more which one she was looking for.",
+    "The Choir of Elders": "Four druids sat down under the tree to sing the rise back to sleep. The tree grew through them while they were at it. They've been on the same "
+                           "song ever since, and one of them's fairly sure that it isn't the right one.",
+    "The Ancestor-Engine": "The tauren ask their ancestors for strength, and the demons thought that was a waste of a good supply. So they built a wheel and tied the "
+                           "ancestors to it. It pulls the whole rise up out of the ground, a little more every night.",
+    "Neyani Gloomwalker, the Unbloomed": "She came up here to be a druid. The dead tree's got her now, right at the top of it, in a bud that's never opened. She doesn't say how "
+                                         "she came to be there, and if anybody down in Bloodhoof knows then they aren't telling.",
+    "The Totem of Mouths": "The great totem stood in the middle of the city, and every face on it was somebody's grandfather. It came down with the rest. They've put it back a "
+                           "piece at a time, in no order at all, and now that the faces have got mouths that open they've got a lot to say to each other.",
+    "Vorghast, the Butcher of the Bluff": "Somebody has to feed everything that lives up here, and Vorghast's proud of his counter. He keeps the great lodge as clean as you "
+                                          "could expect. Everything on the rack has a label with a name on it, because he thinks that people like to know what they're getting.",
+    "Ixaveth, Mother of Hooks": "All of the hooks in Mulgore came from her in the end, the Orchard's and Narache's too. She's never lost her temper. She finds people very "
+                                "untidy, and she's been hanging them up where she can see them.",
+    "Cairne Bloodhoof, Unmade": "The army came to bring the chieftain home, and here he is. He's on his feet, and he's chatting away. He thinks that it's the spring, and he "
+                                "thinks that you're somebody else. There isn't anything left in him to bring back down. He'll be up there again next week, and he'll tell you "
+                                "the same story.",
     # ------------------------------------------------------------------ the leviathans
     "The Seven Leviathans": "There are seven things in the sea that are too big for a boat's crew and too old to stay dead. Kill one and it's back within the week, and "
                             "nobody's worked out how. The people who live down there have stopped asking. They pay by the week.",

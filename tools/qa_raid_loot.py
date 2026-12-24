@@ -113,10 +113,10 @@ def check(path):
                    for d in boss_items):
             bad.append(f"{path.name}: nothing for the {arm} {tpl} specs ({wanted_stats(tpl)[0]})")
     tok = json.loads((ROOT / "data/items/set_tokens.json").read_text(encoding="utf-8"))["bosses"]
-    last = _last_boss(path)
+    last = _token_bosses(path)
     for boss in bosses:
         spec = tok.get(boss) or {}
-        if boss == last:
+        if boss in last:
             if spec.get("tier") != "T1" or len(spec.get("slots") or []) != 1 or not spec.get("guaranteed"):
                 bad.append(f"{path.name}: {boss}, the last boss, should carry one guaranteed T1 token slot")
         elif spec:
@@ -124,13 +124,13 @@ def check(path):
     return bad
 
 
-def _last_boss(path):
-    """The raid's last boss, from data/raids/raids.json, for this loot file."""
+def _token_bosses(path):
+    """Who carries this raid's T1 tokens: its last boss, or the ones raids.json names (the Fallen Bluff has three)."""
     raids = json.loads((ROOT / "data/raids/raids.json").read_text(encoding="utf-8"))["raids"]
     for r in raids.values():
         if Path(r.get("loot", "")).name == path.name and r.get("bosses"):
-            return r["bosses"][-1]
-    return None
+            return r.get("token_bosses") or r["bosses"][-1:]
+    return []
 
 
 def findings():
@@ -145,17 +145,17 @@ def findings():
     tok = json.loads((ROOT / "data/items/set_tokens.json").read_text(encoding="utf-8"))["bosses"]
     for path in files:
         doc = json.loads(path.read_text(encoding="utf-8"))
-        last = _last_boss(path)
+        last = _token_bosses(path)
         for boss in (k for k, v in doc.items() if isinstance(v, list) and not k.startswith("_")):
             for seed in range(6):
                 got = set_tokens.roll(boss, random.Random(seed))
-                if boss == last and (len(got) != 1 or not got[0]["item_id"].startswith("t1_token_")):
+                if boss in last and (len(got) != 1 or not got[0]["item_id"].startswith("t1_token_")):
                     bad.append(f"{boss} rolled {got and got[0]['item_id']}, not a T1 token")
                     break
-                if boss != last and got:
+                if boss not in last and got:
                     bad.append(f"{boss} dropped {got[0]['item_id']}, and only the raid's last boss should")
                     break
-            if boss == last:
+            if boss in last:
                 for sl in (tok.get(boss) or {}).get("slots") or []:
                     if sl in slots_seen:
                         bad.append(f"{boss} and {slots_seen[sl]} both carry the T1 {sl} token")

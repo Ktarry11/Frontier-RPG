@@ -230,6 +230,36 @@ def door_refusal(zone_name, x, y, tm=None):
     return door.get("sealed") or "That way isn't open yet."
 
 
+# ---------------------------------------------------------------------- the Darkened wing
+#: the sims' switch: a set of boss names to treat as Darkened, or None to ask the save
+FORCE_DARK = None
+
+
+def wing_of(boss):
+    """(raid id, wing) for a boss that belongs to one of a raid's "wings" (raids.json: {wing: [bosses]}), or None."""
+    for rid, r in raids().items():
+        for wing, names in (r.get("wings") or {}).items():
+            if boss in names:
+                return rid, wing
+    return None
+
+
+def darkened(boss, tm=None):
+    """THE WING LEFT UNTIL LAST (Kyle, 23 Dec 2026: "yes, order can matter"): once every other wing's bosses are down this
+    week, the last wing's are Darkened. They hit harder, use their phase once more and drop one more item each."""
+    if FORCE_DARK is not None:
+        return boss in FORCE_DARK
+    got = wing_of(boss)
+    if got is None:
+        return False
+    rid, wing = got
+    try:
+        down = set(bosses_down(rid, tm))
+    except Exception:                       # noqa: BLE001
+        return False
+    return all(b in down for w, names in raids()[rid]["wings"].items() if w != wing for b in names)
+
+
 KEY_PREFIX = "raid_key_"
 
 

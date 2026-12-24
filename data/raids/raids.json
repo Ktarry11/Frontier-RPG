@@ -102,6 +102,99 @@
           "sealed": "The way out runs past the Engine's cradle, and the Engine is still in it."
         }
       }
+    },
+    "fallen_bluff": {
+      "name": "The Fallen Bluff",
+      "maps": [
+        "The Fallen Bluff",
+        "The Fallen Bluff: The Hunter Rise",
+        "The Fallen Bluff: The Spirit Rise",
+        "The Fallen Bluff: The Elder Rise",
+        "The Fallen Bluff: The High Rise",
+        "The Fallen Bluff: The Black Sun"
+      ],
+      "bosses": [
+        "The Lift-Warden",
+        "The Hungering Pack",
+        "Skorrag the Tanner",
+        "Nahari, the Huntress Who Rises",
+        "Oroken, the Strung Shaman",
+        "The Vision-Drinker",
+        "The Mourning Mother",
+        "The Choir of Elders",
+        "The Ancestor-Engine",
+        "Neyani Gloomwalker, the Unbloomed",
+        "The Totem of Mouths",
+        "Vorghast, the Butcher of the Bluff",
+        "Ixaveth, Mother of Hooks",
+        "Cairne Bloodhoof, Unmade"
+      ],
+      "wings": {
+        "hunter": [
+          "The Hungering Pack",
+          "Skorrag the Tanner",
+          "Nahari, the Huntress Who Rises"
+        ],
+        "spirit": [
+          "Oroken, the Strung Shaman",
+          "The Vision-Drinker",
+          "The Mourning Mother"
+        ],
+        "elder": [
+          "The Choir of Elders",
+          "The Ancestor-Engine",
+          "Neyani Gloomwalker, the Unbloomed"
+        ]
+      },
+      "token_bosses": [
+        "Nahari, the Huntress Who Rises",
+        "The Mourning Mother",
+        "Cairne Bloodhoof, Unmade"
+      ],
+      "unlock_quest": "mq7_the_horn",
+      "sealed": "The lift pad's dead under your feet. Nothing on the bluffs will move for you until the horn's been blown here, and you haven't got it.",
+      "key_name": "The Fifth Horn",
+      "key_text": "A war horn that's been up the bluffs and come down again. Blow it at the foot of the lifts and the way up opens, whoever you are.",
+      "key_icon": "raid_key_fallen_bluff",
+      "loot": "data/loot/raid_fallen_bluff_loot.json",
+      "trash_epic_chance": 0.01,
+      "material_chance": 0.15,
+      "doors": {
+        "The Fallen Bluff|0,64": {
+          "after": "The Lift-Warden",
+          "sealed": "The bridge is wound up tight against the far side, and the Lift-Warden's got the winch. You won't cross while it's still on its feet."
+        },
+        "The Fallen Bluff|139,64": {
+          "after": "The Lift-Warden",
+          "sealed": "The bridge is wound up tight against the far side, and the Lift-Warden's got the winch. You won't cross while it's still on its feet."
+        },
+        "The Fallen Bluff|139,112": {
+          "after": "The Lift-Warden",
+          "sealed": "The bridge is wound up tight against the far side, and the Lift-Warden's got the winch. You won't cross while it's still on its feet."
+        },
+        "The Fallen Bluff|70,0": {
+          "after": [
+            "The Hungering Pack",
+            "Skorrag the Tanner",
+            "Nahari, the Huntress Who Rises",
+            "Oroken, the Strung Shaman",
+            "The Vision-Drinker",
+            "The Mourning Mother",
+            "The Choir of Elders",
+            "The Ancestor-Engine",
+            "Neyani Gloomwalker, the Unbloomed"
+          ],
+          "sealed": "The stair to the High Rise is there, and then it isn't. It won't hold still until all three rises are quiet."
+        },
+        "The Fallen Bluff: The High Rise|80,0": {
+          "after": [
+            "The Totem of Mouths",
+            "Vorghast, the Butcher of the Bluff",
+            "Ixaveth, Mother of Hooks"
+          ],
+          "sealed": "The last stair goes up into the sun. Ixaveth's hooks are still across it."
+        }
+      }
     }
   }
 }

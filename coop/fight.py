@@ -260,6 +260,10 @@ class HostFight:
                             "tpl": getattr(c, "monster_type", None), "boss": bool(getattr(c, "is_boss", False)),
                             "res": _res_of(c) if side == "ally" else None, "fx": _fx_of(c)}
                 entry["st"] = _state_of(c, side)
+                if getattr(c, "_enc_place", None):
+                    entry["place"] = c._enc_place
+                if getattr(c, "_looks_like", None):
+                    entry["looks"] = c._looks_like
                 if side == "pet":
                     owner = getattr(c, "owner", None)
                     entry["owner_n"] = self.num(owner) if owner is not None else None
@@ -270,7 +274,13 @@ class HostFight:
                   for e, tab in (getattr(eng, "threat_tables", None) or {}).items()}
         aggro = {str(self.num(e)): self.num(a) for e, a in (getattr(eng, "_aggro", None) or {}).items()
                  if a is not None}
-        return {"t": "f_snap", "fid": self.fid, "who": out, "cur": self.num(cur) if cur is not None else None,
+        # what's coming, so a friend sees the same warnings the host does (23 Dec 2026)
+        warns = {k: {"text": w.get("text", ""), "turns": w.get("turns"), "quiet": bool(w.get("quiet")),
+                     "target": self.num(w["target"]) if w.get("target") is not None else None}
+                 for k, w in (getattr(eng, "encounter_warnings", None) or {}).items()}
+        track = getattr(eng, "encounter_track", None)
+        track = dict(track, bad=sorted(track["bad"])) if track else None
+        return {"t": "f_snap", "fid": self.fid, "warns": warns, "track": track, "who": out, "cur": self.num(cur) if cur is not None else None,
                 "turn": self.turn, "log": [str(x)[:200] for x in message_log[-80:]], "threat": threat,
                 "aggro": aggro, "active": bool(eng.is_active)}
 

@@ -208,14 +208,31 @@ class CombatEngine:
         # A party member taken out of the fight by an encounter (swallowed, filed away, pinned to the ceiling,
         # combat/encounters/base.remove) can't be targeted, healed or hit until they're back.
         from combat.encounters.base import is_removed
-        return [a for a in self.allies + self.pets if a.is_alive() and not is_removed(a)]
+        out = [a for a in self.allies + self.pets if a.is_alive() and not is_removed(a)]
+        # TWO PLACES AT ONCE (23 Dec 2026, the Fallen Bluff's cage and cloak): on an enemy's turn it only sees who's
+        # where it is. Heals still reach everybody, so an ally's turn isn't narrowed.
+        eye = getattr(self, "_eye", None)
+        if eye is not None and not self.is_ally(eye):
+            where = getattr(eye, "_enc_place", None)
+            out = [a for a in out if getattr(a, "_enc_place", None) == where]
+        return out
 
     def alive_allies(self):
         """Every living ally, removed or not: what decides a wipe."""
         return [a for a in self.allies + self.pets if a.is_alive()]
 
     def living_enemies(self):
-        return [e for e in self.enemies if e.is_alive()]
+        out = [e for e in self.enemies if e.is_alive()]
+        eye = getattr(self, "_eye", None)
+        if eye is not None and self.is_ally(eye):
+            where = getattr(eye, "_enc_place", None)
+            out = [e for e in out if getattr(e, "_enc_place", None) == where]
+        return out
+
+    def enemies_in_reach(self, actor):
+        """The living enemies this one can get at: the ones in the same place (combat/encounters/base.put)."""
+        where = getattr(actor, "_enc_place", None)
+        return [e for e in self.enemies if e.is_alive() and getattr(e, "_enc_place", None) == where]
 
     def summon_enemies(self, summoner, monsters, head_start=0.0):
         """Bring reinforcements into a fight already in progress.
@@ -685,6 +702,10 @@ class CombatEngine:
         if target is not None and not isinstance(target, (list, tuple)) and self.is_ally(target) \
                 and is_removed(target) and target is not actor:
             return False, f"{target.name} is out of reach."
+        if target is not None and not isinstance(target, (list, tuple)) and self.is_ally(actor) \
+                and not self.is_ally(target) \
+                and getattr(target, "_enc_place", None) != getattr(actor, "_enc_place", None):
+            return False, f"{actor.name} can't get at {target.name} from here."
         if isinstance(target, (list, tuple)):
             target = [t for t in target if not (self.is_ally(t) and is_removed(t))] or target
         # CURSE OF THE BROKEN OATH (the Unmapped): recruits can't use their own personal abilities
@@ -699,7 +720,11 @@ class CombatEngine:
                 return False, f"{target.name} is phased out. Single-target attacks can't hit it until its next turn."
         from combat import tide as _tide
         _tide_before = _tide.snapshot_enemies(self) if _tide.is_tideweaver(actor) else None
-        result = self._execute_ability_core(actor, ability_id, target)
+        self._eye = actor if self.__dict__.get("_places") else None
+        try:
+            result = self._execute_ability_core(actor, ability_id, target)
+        finally:
+            self._eye = None
         if result and result[0] and _tide.is_tideweaver(actor):
             try:
                 book = getattr(actor, "ability_book", None)
@@ -1171,9 +1196,11 @@ class CombatEngine:
         enemy = self.current_actor
         from combat import tide as _tide
         snap = _tide.snapshot(self.party.members if self.party else [])
+        self._eye = enemy if self.__dict__.get("_places") else None
         try:
             self._execute_monster_action_core()
         finally:
+            self._eye = None
             try:
                 _tide.after_enemy_action(self, enemy, snap)
             except Exception as _e:                                # noqa: BLE001
@@ -1248,6 +1275,17 @@ class CombatEngine:
         self._end_turn(enemy)
 
     def execute_pet_action(self):
+        """The current pet's turn (_execute_pet_action_core). A pet is wherever its owner is."""
+        pet = self.current_actor
+        if self.__dict__.get("_places") and pet is not None:
+            pet._enc_place = getattr(getattr(pet, "owner", None), "_enc_place", None)
+            self._eye = pet
+        try:
+            self._execute_pet_action_core()
+        finally:
+            self._eye = None
+
+    def _execute_pet_action_core(self):
         """Execute the current pet's turn using Pet.choose_action - real
         autonomous pet AI (Kyle, 2026-09-06: "SHOULD have pets"), same
         overall shape as execute_monster_action but a pet always attacks
@@ -1523,7 +1561,11 @@ class CombatEngine:
     def _check_combat_end(self):
         """Check for victory (all enemies down) or defeat (party wiped)."""
         self._note_downs()
-        if not self.living_enemies():
+        if not any(e.is_alive() for e in self.enemies):
+            # A BOSS THAT GETS UP AGAIN (Nahari, 23 Dec 2026): its script can say the fight isn't over
+            from combat import encounters as _enc
+            if _enc.not_over(self):
+                return
             self._resolve_victory()
         elif not self.alive_allies():
             self.is_active = False
@@ -1584,7 +1626,8 @@ class CombatEngine:
         # or an enemy debuff still stuck on someone two encounters later).
         self.party.restore_after_combat()
 
-        defeated = ", ".join(e.name for e in self.enemies)
+        # what a boss put up for a moment (a chain, a stolen hide) isn't somebody the party beat
+        defeated = ", ".join(e.name for e in self.enemies if getattr(e, "_enc_role", None) != "short")
         self.combat_log.append(f"Victory! The party defeated {defeated}!")
         # LIVING RUNES (world/runes.record_kills): every rune on a soul counts the kills, trivial ones aside
         try:
@@ -2075,10 +2118,12 @@ class CombatEngine:
             if getattr(enemy, "_unmapped", None) is not None:
                 _um_levels[id(enemy)] = enemy.level
                 enemy.level = min(int(enemy.level), int(getattr(self.player, "level", enemy.level) or enemy.level))
+        #: a chain, a stolen hide, a drum: a fight put it up, and there's nothing on it to find
+        real = [e for e in self.enemies if getattr(e, "_enc_role", None) != "short"]
         total_copper = 0
         trash_count = 0
         trash_value = 0
-        for enemy in self.enemies:
+        for enemy in real:
             drop = roll_drops(enemy)
             if id(enemy) in _um_levels:
                 drop = dict(drop, items=[])
@@ -2098,7 +2143,7 @@ class CombatEngine:
             from entities.cloth_drops import roll_cloth
             from world.gathering_manager import get_gathering_node_manager
             gm = get_gathering_node_manager()
-            for enemy in self.enemies:
+            for enemy in real:
                 for material_id, qty in roll_cloth(enemy):
                     mat = gm.make_material_instance(material_id)
                     if mat is None:
@@ -2120,7 +2165,7 @@ class CombatEngine:
             from entities.meat_drops import roll_meat
             from world.gathering_manager import get_gathering_node_manager
             gm_meat = get_gathering_node_manager()
-            for enemy in self.enemies:
+            for enemy in real:
                 for material_id, qty in roll_meat(enemy):
                     mat = gm_meat.make_material_instance(material_id)
                     if mat is None:
@@ -2143,7 +2188,7 @@ class CombatEngine:
             from entities.mob_materials import roll_mob_materials
             from world.gathering_manager import get_gathering_node_manager
             gm_mob = get_gathering_node_manager()
-            for enemy in self.enemies:
+            for enemy in real:
                 for material_id, qty in roll_mob_materials(enemy):
                     mat = gm_mob.make_material_instance(material_id)
                     if mat is None:
@@ -2161,7 +2206,7 @@ class CombatEngine:
             from world.gathering_manager import get_gathering_node_manager, TIER_SKILL_CAPS
             gm = get_gathering_node_manager()
             from entities.skinning_drops import skill_to_skin, SKINNABLE, classify as _skin_class
-            for enemy in self.enemies:
+            for enemy in real:
                 _need = skill_to_skin(getattr(enemy, "level", 1))
                 if (self.player.knows_profession("skinning") and _skin_class(getattr(enemy, "name", ""))[0] in SKINNABLE
                         and self.player.profession_skills.get("skinning", 0) < _need):

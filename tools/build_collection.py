@@ -844,8 +844,8 @@ add("keepsake_grennas_badge", "Grenna's Badge", "keepsake", 0, "epic",
 ITEMS[-1].update(found_only=True, source="quest:mq7_thralls_watch", art="col_keepsake_grennas_badge")
 add("keepsake_unbroken_horn", "The Unbroken Horn", "keepsake", 0, "epic",
     "A tauren war-horn of carved bone banded in iron, carried up the lifts on the fourth attempt and carried back down, "
-    "and never blown. Torvah Gloomwalker gave it to you at the foot of the bluffs. When the way up opens, you'll blow "
-    "it, and the Horn will follow.",
+    "and never blown. Torvah Gloomwalker gave it to you at the foot of the bluffs. Blow it on the lift pad and the "
+    "way up opens.",
     {"from": "Torvah Gloomwalker, at the siege camp"}, "col_keepsake_unbroken_horn")
 ITEMS[-1].update(found_only=True, source="quest:mq7_the_horn", art="col_keepsake_unbroken_horn")
 

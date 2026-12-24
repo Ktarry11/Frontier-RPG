@@ -15,15 +15,14 @@ How this file works:
 ---
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
-- **The Fallen Bluff raid**, Thunder Bluff. Mulgore and its seven acts are built; the raid itself isn't. Its 14
-  bosses are drawn and sliced (`assets/creatures/_src/mulgore/`, `fb_`). **The design is settled**
-  (`docs/fallen_bluff_raid_design.md`; Kyle answered its four questions on 23 Dec 2026). Building starts with the Landing and
-  the Hunter Rise. It's the last of the four tier 1 raids: Gallery Zero, the Sunless Call and the
-  Underforge of the First House are in `data/raids/raids.json`.
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
   come, waiting on art: its own five fight backdrops; the prompts are written (`docs/dire_maul_background_prompts.md`).
-- **A new level-60-only region, after Silithus** (Kyle, 22 Dec 2026: "After silithis we can have you build a new 60 only zone. Similar to the water. So it'll have ilvl 69 Dungeons and also ilvl 75 raid bosses. This will be similar to how the underwater is"). Heroic-only dungeons at item level 69 and raid bosses at 75, the way the sea does it. Where it is and what it's about hasn't been settled. Its dungeons get more than one floor where it suits them (Kyle, the same day: "Don't forget Dungeons can be multiple levels / floors too").
+- **The Caverns of Time**, the second level-60-only region (Kyle, 22 and 23 Dec 2026). Under Tanaris: a hub run by Oryon's hunters,
+  three doors into different ages that each go deeper, five heroic dungeons at item level 69, seven bosses at 75, and crafting 300-325.
+  Kyle's answers and the draft are in `docs/caverns_of_time_brief.md`. Nothing's built yet.
+- **Asked for on 23 Dec 2026**, in this order: a lag and frame rate test after all the redrawn maps; a spellbook that looks like a book,
+  with a way to see every rank of a spell; crafting fleshed out from 1 to 325. Moonglade's dungeons (below) go in between as night work.
 
 ## 2. Dungeons whose doors are already on the map
 - **Moonglade's three dungeons**: the Barrow Dens, the Dreaming Arch and the one under the lake. Their people and

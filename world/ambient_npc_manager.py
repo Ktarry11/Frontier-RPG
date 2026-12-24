@@ -30,7 +30,8 @@ class AmbientNPC:
         self.zone = data["zone"]
         self.x = data["x"]
         self.y = data["y"]
-        self.greeting = data.get("greeting", "")
+        self._greeting = data.get("greeting", "")
+        self._after_raid = data.get("greeting_after_raid") or {}     # {raid id: what they say once you've cleared it}
 
         # Appearance - defaults to the zone's default race the same way
         # VendorNPC does, so a plain {"npc_id":..., "name":..., "zone":...,
@@ -91,6 +92,25 @@ class AmbientNPC:
         #: Someone who leaves with the story (Mulgore's Act 3: Joel is gone from the survivors' cave once you take him):
         #: out of the world as soon as ANY quest listed here is completed.
         self.gone_after = list(data.get("gone_after") or [])
+
+    @property
+    def greeting(self):
+        """What they say when you talk to them. Some say something else once you've killed a raid's last boss (the siege
+        camp under the Fallen Bluff: the camp reacts the first time, and the dead go on getting up)."""
+        if self._after_raid:
+            try:
+                from world.travel_manager import get_travel_manager
+                done = getattr(get_travel_manager(), "raid_first_kills", None) or ()
+                for rid, line in self._after_raid.items():
+                    if rid in done:
+                        return line
+            except Exception:                       # noqa: BLE001
+                pass
+        return self._greeting
+
+    @greeting.setter
+    def greeting(self, line):
+        self._greeting = line
 
 
 class AmbientNPCManager:

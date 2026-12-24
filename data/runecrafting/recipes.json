@@ -4781,6 +4781,75 @@
       ],
       "source": "drop",
       "found_on": "Captain Thalendir"
+    },
+    "rc_rune_execution_4": {
+      "name": "Black Sun Rune of Execution",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "eclipse_ember": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_execution_4"
+      },
+      "count": 1,
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "fallen_bluff"
+    },
+    "rc_rune_devourer_4": {
+      "name": "Black Sun Rune of the Devourer",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "eclipse_ember": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_devourer_4"
+      },
+      "count": 1,
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "fallen_bluff"
+    },
+    "rc_rune_pack_4": {
+      "name": "Black Sun Rune of the Pack",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "eclipse_ember": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_pack_4"
+      },
+      "count": 1,
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "fallen_bluff"
     }
   }
 }

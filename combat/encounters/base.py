@@ -150,6 +150,36 @@ class Encounter:
     def tick(self, actor):
         """After every turn, anyone's."""
 
+    def not_over(self):
+        """Every enemy is down. Put the boss back on its feet and return True if the fight goes on."""
+        return False
+
+    # ---------------------------------------------------------------- two places at once
+    def put(self, who, place):
+        """Put somebody (either side) in another place for a while: they can only hit, and be hit by, what's in there with
+        them. Heals and shields still reach. place=None brings them back."""
+        who._enc_place = place
+        self.engine._places = any(getattr(c, "_enc_place", None) for c in self.engine.combatants)
+
+    # ---------------------------------------------------------------- one choice in the middle of a fight
+    def ask(self, title, text, pool, then, best=None):
+        """Have the player pick one of `pool`. The combat screen puts the names up and the fight waits; with no screen
+        (the sims) it's `best`, or anyone."""
+        import random
+        pool = [p for p in pool if p.is_alive()]
+        if not pool:
+            return
+        if not getattr(self.engine, "asks_player", False):
+            then(best if best in pool else random.choice(pool))
+            return
+        self.engine.encounter_choice = {"title": title, "text": text, "options": pool, "then": then}
+
+    # ---------------------------------------------------------------- what's coming, in order
+    def track(self, title=None, steps=(), at=0, bad=()):
+        """A row of marks under the enemies: `steps` in order, the one at `at` lit, the ones in `bad` red. No title
+        takes it down."""
+        self.engine.encounter_track = {"title": title, "steps": list(steps), "at": at, "bad": set(bad)} if title else None
+
     def end(self, victory):
         pass
 

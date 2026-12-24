@@ -283,8 +283,15 @@ class Patterned(Encounter):
             pool = [a for a in self.allies() if _row(a) == due["row"]]
             if any(not braced(a) for a in pool):
                 self._missed(m)                 # punish=: anyone in the row left unbraced
+            loose = [a for a in pool if not braced(a)]
             self.hit_all(self.p(m, "power"), m.kw.get("school", "physical"), braced_halves=True, pool=pool)
             self.say(f"{m.name} hits the {due['row']} row!")
+            if self.p(m, "stun", 0):                    # stun=: anyone it catches off guard loses a turn
+                for a in loose:
+                    self.effect_on(a, f"enc_{m.key}_stun", m.name, 1, is_stun=True)
+            if self.p(m, "roots", 0) and loose:         # roots=: it keeps hold of one of them
+                a = random.choice(loose)
+                self.effect_on(a, f"enc_{m.key}_hold", m.name, self.p(m, "roots"), is_stun=True, dispel="magic")
         return True
 
     def _begin(self, m):
@@ -301,7 +308,7 @@ class Patterned(Encounter):
         if k == "row":
             if self.telegraphed(m.key):
                 return False
-            row = random.choice(["front", "back"])
+            row = m.kw.get("row") or random.choice(["front", "back"])
             self.telegraph(m.key, None, self.p(m, "turns", 2), f"{m.name} on the {row} row: brace")
             self.__dict__["_tele"][m.key]["row"] = row
             return False
@@ -420,7 +427,9 @@ class Patterned(Encounter):
             d = m.kw.get("dispel", "curse")
             for t in pool:
                 self.effect_on(t, f"enc_{m.key}", m.name, self.p(m, "turns", 4),
-                               stat_mods={"haste": -self.p(m, "power", 40)}, dispel=d)
+                               stat_mods={"haste": -self.p(m, "power", 40)}, dispel=d,
+                               **({"kind": "dot", "potency": self.set_damage(self.p(m, "dot")),
+                                   "school": m.kw.get("school", "physical")} if self.p(m, "dot", 0) else {}))
             names = " and ".join(t.name for t in pool)
             warn(self.engine, m.key, f"{m.name} on {names}: they fall behind until it's removed ({d})", None,
                  pool[0])
@@ -711,6 +720,8 @@ class Patterned(Encounter):
                 s = self.telegraphed(m.key)
                 if s and s.get("row"):
                     out["defend"] += [a for a in self.allies() if _row(a) == s["row"]]
+            if m.kind == "row" and m.kw.get("roots"):
+                out["dispel"] += [(a, "magic") for a in self.allies() if self.effect(a, f"enc_{m.key}_hold")]
             elif m.kind in ("stack", "hold") and (m.kind == "hold" or m.kw.get("dispel") or m.kw.get("cure")):
                 d = "magic" if m.kind == "hold" else (m.kw.get("dispel") or m.kw.get("cure"))
                 for a in self.allies():

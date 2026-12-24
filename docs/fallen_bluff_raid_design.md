@@ -2,8 +2,10 @@
 
 Kyle, 23 Dec 2026: "then we need 100/10 peak raid design bro! No half ass boring shit".
 
-**Status: Kyle answered the four questions on 23 Dec 2026 (at the end), and Cairne's fight is rewritten to match.** Building
-starts at the Landing and goes in the order at the end. Cairne is last.
+**Status: built (23 Dec 2026).** Six maps, fourteen bosses, nineteen kinds of trash, 183 items and its crafting. The fights are
+`combat/encounters/fallen_bluff.py`, the maps `tools/handbuilt_fallen_bluff.py`, the creatures `tools/build_fallen_bluff.py`, the loot
+`tools/build_fallen_bluff_loot.py`, and the fitted numbers `data/raids/scale.json`. Exact numbers are in the game's own Atlas, which is
+written from the code; the tables here are what each fight was aimed at.
 
 **Second version, the same day.** The first one built whole fights out of a trick. Kyle: "Some of the fallen bluff
 abilities feel a bit off. Like the healing killing, or healing to damage etc. A small section, sure. But not a whole
@@ -29,6 +31,23 @@ ability has its numbers, under **What everything does**. The other three raids a
 - The horn Torvah gives you opens it. The dead keep rising, so it's never over.
 - The mesas are gone. You fight on bluffs the demons raised in their place.
 - All fourteen bosses are already drawn (`assets/creatures/fb_*`), Cairne in four forms.
+
+## The feeling
+
+Kyle, 23 Dec 2026: "So you know this raid is the eclipse from berserk, right?" So: dread that gets worse the higher you
+climb. The sun's bigger on every map and the ground's more wrong underfoot, until the Black Sun, where there's nothing else
+in the sky. Nobody's coming to help, and the one you came to save is the worst thing up there. The feeling only: every
+name, creature and place is ours (tauren, hooks, totems, Cairne), and nothing's copied from Berserk.
+
+Kyle, the same evening, on the maps: "Try to have the bluffs somewhat recognized, just slightly." and "Rebuilt but very very very
+wrong." So the tents, totems and bridges of Thunder Bluff are there, in the right sort of places, put back by something that had only
+heard about them.
+
+## The trash
+
+Kyle: "Don't forget trash, trash should have character too. Not generic trash". Every kind has a line when the fight starts, something it
+says or does when one of its own goes down, and one trick of its own. A Wheel-Hand's on overtime. A Butcher's Boy is trying to impress
+somebody. A careful party clears a pack in about 5 actions each, nine times in ten.
 
 ## The bar
 
@@ -91,7 +110,7 @@ the way they did for the other three raids.
 | Gore | Every 4 turns, 17,000 to the tank, warned 2 turns ahead | A defensive or a shield halves it |
 | Stampede | Every 5 turns, 9,000 to the front row, warned | Brace |
 | Cage Hooks | Every 4 turns, a bleed on somebody in the back row: 900 a turn, stacks to 4 | Cleanse it |
-| Swinging Cage | Below 33%, every 3 turns, 28,000 split across everyone | Every defensive used makes it smaller |
+| Swinging Cage | Below 66%, every 5 turns, 28,000 split across everyone | Every defensive used makes it smaller |
 | **Going Up** | At 66% and 33%, 3 turns. Two of you break a chain with 24,000 health | Win: 30% more damage taken for 2 turns. Lose: 10,000 to the two in the cage |
 
 ---
@@ -124,8 +143,8 @@ the way they did for the other three raids.
 - **The fight.** Fast and nasty. Flensing Knife stacks a wound on the tank that takes armour off with every cut, so
   somebody has to help. He throws tanning acid down a row, and hangs a hook on the healer that has to come off.
 - **The phase: Measured For It** (twice, three turns each). He takes one person's hide and wears it, and he's much
-  harder to hurt while he does. Tear it off him. He goes for whoever had the last shield or guard on them, so a sharp
-  group can choose who.
+  harder to hurt while he does. It takes four different people pulling at it to get it off him. He goes for
+  whoever had the last shield or guard on them, so a sharp group can choose who.
 - **The end.** He stops being careful. The knives come out in both hands and the wounds stack twice as fast.
 
 **What everything does.** Health about 460,000.
@@ -135,7 +154,7 @@ the way they did for the other three raids.
 | Flensing Knife | Every 2 turns, 5% of the tank's armor off, up to 8 times. At 8 he hits for 20,000 | Somebody else shields or guards the tank |
 | Tanning Acid | Every 5 turns, 8,500 to a row, warned | Brace |
 | Hide Hook | Every 6 turns, on the healer: 1,000 a turn and 40% less haste | Dispel it |
-| **Measured For It** | At 66% and 33%, 3 turns. He takes 80% less damage inside a hide with 32,000 health | Win: 30% more damage taken for 2 turns. Lose: whoever's hide it is loses a fifth of their health for the fight |
+| **Measured For It** | At 66% and 33%, 3 turns. He takes 80% less damage inside the hide until 4 different people have attacked it | Win: 30% more damage taken for 2 turns. Lose: whoever's hide it is loses a fifth of their health for the fight |
 
 ## 4. Nahari, the Huntress Who Rises *(the token: legs)*
 *She's been killed a hundred times and she's sick of it.*
@@ -143,10 +162,13 @@ the way they did for the other three raids.
 - **The fight.** A duel with a hunter. Aimed shots, warned, at one person at a time. Snares that hold somebody for a turn
   unless they're freed. Two hounds that have to be picked up by the tank before they reach the healer. She marks one of
   you, and everything she does hurts them more until the mark moves.
-- **She gets up.** Twice in the fight she dies. Two turns later she's back at part health with something new: first the
-  hounds, then the knife.
-- **The phase: Remembers You** (each time she gets up, three turns). She hunts whoever landed the killing blow, and
-  only them. Keep that person alive and she loses the scent. So it's worth thinking about who finishes her.
+- **She gets up.** Twice in the fight she dies. One turn later she's back at part health with something new: first the
+  hounds, then the knife. And she remembers who killed her: whoever landed the killing blow does less damage for the rest
+  of the fight, so it's worth letting the tank or the healer finish her.
+- **The phase: Three in the Trees** (each time she gets up, three turns). She's gone, and there are three shapes up on the
+  trophy posts. Two are trophies and one's alive, and you can tell which if you look. Shoot the wrong one and she shoots
+  you. *(This replaced "she hunts whoever killed her", because Kyle gave that job to Neyani, and no two bosses in a raid
+  ask for the same thing.)*
 - **The end.** The third time she stays down, and she thanks whoever did it.
 
 **What everything does.** Health about 420,000, then 40% of it twice.
@@ -157,7 +179,8 @@ the way they did for the other three raids.
 | Snare | Every 6 turns, holds somebody for 1 turn | Dispel it |
 | Two Hounds | 30,000 health each, 3,000 a turn to whoever they're on | Taunt them |
 | Hunter's Mark | One person takes 25% more damage. It moves every 4 turns | Shield whoever has it |
-| **Remembers You** | 3 turns after she gets up, 6,000 a turn to whoever killed her | Keep them alive and she takes 30% more damage for 2 turns |
+| She Remembers | Whoever lands the killing blow does 30% less damage for the rest of the fight | Let the tank or healer finish her |
+| **Three in the Trees** | 3 turns after she gets up. Three shapes, one alive. 3 attacks on the right one bring her down | Attack a trophy: 8,000 to you. Find her: 30% more damage taken for 2 turns. Don't: 8,000 to everyone |
 
 ---
 
@@ -235,19 +258,19 @@ the way they did for the other three raids.
 - **The fight.** Four heads and four kinds of trouble: one throws moonfire, one roots people, one mends the rest, one
   claws the tank. It's about interrupts and what's worth one. Letting the mender through is slow death. Letting the
   roots through is a quick one.
-- **The phase: The Old Song** (at two thirds and one third, four turns). They sing together, one note a turn. Break any
-  one note before the fourth and it falls apart. If the fourth sounds, it hits like a wall.
+- **The phase: The Old Song** (at two thirds and one third, four turns). They sing together, one note a turn. Every
+  note hurts everybody a little. Stop two of them before the fourth and it falls apart, so the interrupts have to be saved up. If the fourth sounds, it hits like a wall.
 - **The end.** One of the four remembers himself. For the last quarter he's mending you and not them.
 
 **What everything does.** Health about 150,000 each.
 
 | Ability | What it does | What you do about it |
 |---|---|---|
-| Moonfire | Every 3 turns, 5,000 to one person and 800 a turn for 4 turns | Dispel it |
+| Moonfire | Every 3 turns, 5,000 to two people and 800 a turn for 4 turns | Dispel it |
 | Roots | Every 5 turns, a 2-turn cast. Holds 2 people for 2 turns | Interrupt it first |
 | Mending | Every 4 turns, a 2-turn cast. Heals all four for 5% | Interrupt it second |
 | Claws | Every 4 turns, 15,000 to the tank, warned | A defensive |
-| **The Old Song** | At 66% and 33%, 4 turns, one note a turn | Interrupt any one of the four. If the last one sounds, 11,000 to everyone |
+| **The Old Song** | At 66% and 33%, 4 turns, one note a turn, about 2,000 to everyone a note | Interrupt two of the four. If the last one sounds, 11,000 to everyone |
 
 ## 9. The Ancestor-Engine
 *A wheel with the tauren dead bound to its spokes.*
@@ -265,8 +288,9 @@ the way they did for the other three raids.
 | Ability | What it does | What you do about it |
 |---|---|---|
 | Crush | Every 4 turns, 19,000 to the tank, warned | A defensive |
-| Loose Chains | Every 5 turns, 8,500 to the back row, warned | Brace |
-| Bound Ancestor | One every 6 turns, 28,000 health | Kill it in 3 turns or the Engine hits 10% harder for good |
+| Loose Chains | Every 5 turns, 12,000 to the back row, warned | Brace |
+| Round Again | Every 3 turns, 4,700 to everyone | Heal through it |
+| Bound Ancestor | One every 6 turns, 15,000 health | Kill it in 3 turns or the Engine hits 15% harder for good |
 | **The Wheel** | At 66% and 33%, 3 turns. It stops on 1 of 5 spokes. Any attack on the wheel moves it one | Three do 7,000 to everyone, one does 12,000, one heals everyone for 40% |
 
 ## 10. Neyani Gloomwalker, the Unbloomed
@@ -274,9 +298,9 @@ the way they did for the other three raids.
 
 - **The fight.** A druid's fight, sad and dangerous. Roots spread across a row and have to be burned back. Thorns grow in
   the tank and burst if they're left. Buds open on her and heal her unless they're cut.
-- **The phase: Choose** (once, at half). She lifts two of you off the ground and asks which one you want back. You pick,
-  by name, on the screen. The other is held in the roots for three turns while the rest of you tear them free. It
-  happens one time, and people will remember it.
+- **The phase: Choose** (once, at half, three turns). She makes you pick who she's going to kill, by name, on the
+  screen. The tank isn't on the list. She marks them, leaves the tank and goes after them, and nothing turns her off it.
+  Keep them alive for three turns and she stops, worn out. Lose them and she's stronger for the rest of the fight.
 - **The end.** She blooms, briefly, and it's the hardest she hits all fight.
 - She never says why she does this, and neither does anyone else. A player who reaches Exalted with the Unbroken Horn
   finds out, and then remembers this fight. **Nothing in the raid says more than that**, because the Horn's story is
@@ -289,7 +313,7 @@ the way they did for the other three raids.
 | Creeping Roots | Every 5 turns, 8,500 to a row, warned, and holds one of them | Dispel it |
 | Thorns | Every 3 turns, a stack on the tank. At 4 they burst for 18,000 and 5,000 to the front row | Dispel them |
 | Buds | Two every 6 turns, 15,000 health. Each heals her 1.5% a turn | Cut them |
-| **Choose** | Once, at 50%, 3 turns. The one you didn't pick takes 2,500 a turn behind 30,000 health of roots | Tear them free and she takes 30% more damage for 2 turns |
+| **Choose** | Once, at 50%, 3 turns. You pick who she marks, and it can't be the tank. 6,000 a turn to them, and she can't be taunted | Heal, shield and guard them. They live: she takes 30% more damage for 2 turns. They die: she deals 40% more damage until the end |
 
 ---
 
@@ -321,9 +345,9 @@ the way they did for the other three raids.
 - **The fight.** The raid's straight-up brawl, with no clever part. Cleave through the front row. A meat-hook that drags
   somebody out of the back. Bleeds that never quite stop. He gets angrier the longer you take. Gear, cooldowns and
   nerve.
-- **The phase: The Rack** (twice, three turns each). He cuts a piece off somebody, hangs it up with their name on it, and
-  they're missing some of their health until they get it back. *Kyle's Cut.* Smash the rack before he eats it and it's
-  returned. If he eats it, he heals, and it comes back after the fight.
+- **The phase: Next, Please** (twice, three turns each). He writes three names under himself and carves one a turn, in that order.
+  Cover each person before their turn comes. Anyone he catches bare loses a piece, and it goes on his rack with their name on
+  it. *Kyle's Cut.* They get it back after the fight.
 - **The end.** He puts the cleaver down and uses his hands.
 
 **What everything does.** Health about 680,000.
@@ -333,7 +357,7 @@ the way they did for the other three raids.
 | Cleave | Every 4 turns, 20,000 to the tank, warned, and 8,000 to the rest of the front row | A defensive stops the 8,000 |
 | Meat-Hook | Every 5 turns, pulls somebody into the front row for 2 turns, 6,000 and a bleed for 1,000 a turn | Cleanse it |
 | Losing His Temper | 6% more damage every 4 turns, no limit | Be quick |
-| **The Rack** | At 66% and 33%, 3 turns. Takes a quarter of somebody's health and hangs it on a rack with 38,000 health | Smash it and they get it back. If he eats it he heals 6% |
+| **Next, Please** | At 66% and 33%, 3 turns, 14,500 to one named person a turn. Anyone not covered loses 15% of their health for the fight | Cover all three: 30% more damage taken for 3 turns |
 
 ## 13. Ixaveth, Mother of Hooks
 *She never raises her voice.*
@@ -342,7 +366,7 @@ the way they did for the other three raids.
   somebody in the front row with somebody in the back. A slow, warned execution on the tank, and a lash for whoever did
   the most since she last looked. Her handmaids mend her and have to die first.
 - **The phase: The Chain** (twice, three turns each). She runs a chain through two pairs of you. While it's on, what
-  hurts one hurts the other. Break it, or get both of them through it alive.
+  hurts one hurts the other. A chain only breaks once both of the people on it have hit it.
 - **The end.** She takes a chain in each hand and pulls, and the whole party moves with it every other turn.
 
 **What everything does.** Health about 640,000.
@@ -354,7 +378,7 @@ the way they did for the other three raids.
 | Slow Knife | Every 6 turns, 26,000 to the tank, warned 3 turns ahead | A defensive, or somebody else's shield |
 | Eyes On You | Every 5 turns, 9,000 to whoever's done the most damage since the last one, warned | Brace |
 | Handmaids | Two every 8 turns, 22,000 health. Each heals her 2% a turn | Kill them |
-| **The Chain** | At 66% and 33%, 3 turns. Two pairs share 40% of what either one takes. Each chain has 18,000 health | Break both and she takes 30% more damage for 2 turns |
+| **The Chain** | At 66% and 33%, 3 turns. Two pairs share 40% of what either one takes. Anyone still chained at the end takes 11,000 | Break both and she takes 30% more damage for 2 turns |
 
 ---
 
@@ -428,12 +452,26 @@ The practice party in the sims has to learn every phase, or the numbers mean not
 step above the other raids'. A careful party at item level 69 can beat the Lift-Warden and not much else, the rises want 72, the High
 Rise wants 75, Cairne takes a few weeks of that, and a party that ignores its phases loses.
 
-**Art:** the bosses are done. It needs ground and props for the rises, about a dozen kinds of trash, and a painted
-backdrop for each map. We have a lot of Mulgore already, so the ask would be small.
+## How the fitted fights came out
 
-**Order:** the five pieces first, tested on their own. Then the Landing and the Hunter Rise, playable end to end. Then
-Spirit, Elder, the High Rise, and Cairne on his own at the end with all the time he needs. Loot (168 boss items and 14
-trash epics) is written rise by rise as they go in.
+Careful wins out of a hundred, by the party's item level. A party that ignores the phases loses to everything past the Lift-Warden.
+
+| Boss | 69 | 72 | 75 |
+|---|---|---|---|
+| The Lift-Warden | 75 | 100 | 100 |
+| The Hungering Pack | 12 | 88 | 100 |
+| Skorrag | 12 | 38 | 88 |
+| Nahari | 0 | 38 | 100 |
+| Oroken | 50 | 75 | 100 |
+| The Vision-Drinker | 12 | 25 | 75 |
+| The Mourning Mother | 12 | 50 | 88 |
+| The Choir of Elders | 12 | 50 | 100 |
+| The Ancestor-Engine | 75 | 50 | 100 |
+| Neyani | 50 | 50 | 100 |
+| The Totem of Mouths | 0 | 0 | 75 |
+| Vorghast | 0 | 25 | 75 |
+| Ixaveth | 0 | 0 | 75 |
+| Cairne | 0 | 0 | 62 |
 
 # What Kyle decided (23 Dec 2026)
 
@@ -442,5 +480,6 @@ trash epics) is written rise by rise as they go in.
 3. "names are fine".
 4. "cairne should be a challenge for a few weeks".
 
-He didn't say anything about Neyani's choice (you pick who she gives back), so it stays unless he does. It's built with
-the Elder Rise.
+5. Neyani's choice (his rewrite): "Let's make it so she makes YOU pick who she's marking and going after to kill.. then you
+   need to keep them alive or she gets a buff. CANT be the tank. So if you keep them alive she stops after a few turns, if
+   not she goes ham on you."

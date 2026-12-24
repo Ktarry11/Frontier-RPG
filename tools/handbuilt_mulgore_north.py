@@ -11,7 +11,7 @@ Bloodhoof's north bridge on the south edge and the road runs north to the cliffs
                                only, past his own camp from the fourth attempt (32,96). Dressing only: nothing is said.
     The Foot ................. the north (90,52): the ground under the bluffs, where the siege camp goes up in two
                                stages (siege camp landmarks swap from rubble to tents, then towers), the broken lifts
-                               at the cliff's base. The lift pad is the raid's door, sealed until the raid exists.
+                               at the cliff's base. The lift pad is the raid's door.
     The Rises ................ the top of the map, NEVER WALKABLE (Kyle, 6 Dec 2026: "The rises are part of the raid
                                though. Keep it in mind"): four great mesas carved into the land, standing high over a
                                cliff wall. Terrain, never a prop (Kyle's gorge rule).
@@ -28,7 +28,7 @@ whatever goes there later.
 
 REUSE FIRST: Mulgore's ground and scatter, the war camp's kit (MW1); Kyle's AP1 for the lifts and the old camp.
 
-HARD CONTRACT (world/portal_manager.py): (90,197) <-> the Bloodhoof Approach (80,2)
+HARD CONTRACT (world/portal_manager.py): (90,197) <-> the Bloodhoof Approach (80,2); (90,43) <-> the Fallen Bluff (70,129)
 """
 import math
 import os
@@ -46,8 +46,9 @@ BLD = "assets/buildings/"
 MU = "assets/tiles/mulgore/props/"
 
 SOUTH_DOOR = (90, 197)
-PORTALS = {SOUTH_DOOR: "The Bloodhoof Approach"}
-ARRIVALS = [(90, 193)]
+RAID_DOOR = (90, 43)               # the lift pad, down from the lifts: the Fallen Bluff (world/raid.py)
+PORTALS = {SOUTH_DOOR: "The Bloodhoof Approach", RAID_DOOR: "The Fallen Bluff"}
+ARRIVALS = [(90, 193), (90, 46)]
 START = (90, 191)
 
 FOOT = (90, 54)
@@ -309,7 +310,7 @@ def chests(L):
 def dress(L):
     N = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=MU, **kw)                     # noqa: E731
 
-    # ---- the broken lifts at the cliff's base: the pad is the raid's door, sealed until the raid exists
+    # ---- the broken lifts at the cliff's base: the pad is the raid's door
     N("ft_lift_pad_sealed", LIFTS[0], LIFTS[1], 6, solid="core", nudge=1)
     N("ft_fallen_lift", LIFTS[0] - 14, LIFTS[1] + 1, 5, solid="core", nudge=2)
     N("ft_counterweight", LIFTS[0] + 13, LIFTS[1] + 2, 4, solid="core", nudge=2)

@@ -35985,6 +35985,502 @@
    }
   ]
  },
+ "The Lift-Warden": {
+  "normal": [
+   {
+    "name": "Trample",
+    "text": "Deals 21,773 Physical damage to one party member."
+   },
+   {
+    "name": "Tail of Chains",
+    "text": "Deals 36,432 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Gore",
+    "text": "Marks the tank and strikes 2 turns later for 21,014 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Stampede",
+    "text": "Marks the front row and strikes it 2 turns later, dealing 11,767 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Cage Hooks",
+    "text": "Magic. Stacks on a party member in the back row: deals 840 Physical damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Swinging Cage",
+    "text": "From 66% health: After 2 turns, deals 36,986 Physical damage shared evenly across the party. Ignores armor."
+   },
+   {
+    "name": "Going Up",
+    "text": "At 66% and 33% health, for up to 3 turns, 2 people are thrown into the cage. They can only reach the Lift Chain, which has 19,937 health, and everyone else can only reach the Lift-Warden, which takes 40% less damage. Heals and shields reach everybody. Break the chain and it takes 30% more damage for 2 turns. If the chain holds, both people in the cage take 10,087 damage."
+   }
+  ]
+ },
+ "The Hungering Pack": {
+  "normal": [
+   {
+    "name": "Three Sets of Teeth",
+    "text": "Deals 13,280 Physical damage to one party member."
+   },
+   {
+    "name": "Knock Down",
+    "text": "Deals 22,761 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Kodo Trample",
+    "text": "Marks the front row and strikes it 2 turns later, dealing 7,673 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Wolf's Pick",
+    "text": "Every 5 turns, 5,581 damage to whoever has the least health, or 11,163 if they're below half."
+   },
+   {
+    "name": "Lion's Pounce",
+    "text": "Every 4 turns, 4,185 damage to 1 person in the back row, and a bleed for 697 damage a turn for 4 turns."
+   },
+   {
+    "name": "Blood Frenzy",
+    "text": "Every 3 turns it deals 5% more damage, up to 40%."
+   },
+   {
+    "name": "The Kill",
+    "text": "At 50% health, for up to 3 turns, one head pins 1 person and deals 3,069 damage to them a turn. The head has 30,001 health. Kill it and it stays dead: its attack is gone, and the Pack takes 30% more damage for 2 turns. If it's still feeding at the end, the Pack heals 6% of its health."
+   }
+  ]
+ },
+ "Skorrag the Tanner": {
+  "normal": [
+   {
+    "name": "Trimming Cut",
+    "text": "Deals 19,120 Physical damage to one party member."
+   },
+   {
+    "name": "Pull the Thread",
+    "text": "Deals 34,987 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Flensing Knife",
+    "text": "Each use adds a stack to the tank: 5% more damage taken per stack. At 6 stacks it strikes the tank for 20,033 Physical damage, 30% of which carries to the rest of the front row. At 5 stacks, a shield or defensive cast on the tank by someone else removes them all."
+   },
+   {
+    "name": "Tanning Acid",
+    "text": "Marks one row and strikes it 2 turns later, dealing 9,105 Nature damage to each party member in it."
+   },
+   {
+    "name": "Hide Hook",
+    "text": "Magic. Slows the healer: Haste reduced by 40 for 5 turns. Deals 910 Physical damage to them each turn."
+   },
+   {
+    "name": "Measured For It",
+    "text": "At 66% and 33% health, for up to 3 turns, he takes the hide off whoever was last given a shield or a guard and wears it, and takes 80% less damage. Once 4 different people have attacked the Stolen Hide it comes off, and he takes 30% more damage for 2 turns. If he keeps it, its owner loses 20% of their maximum health for the rest of the fight. Below 33% health, Flensing Knife lands every turn."
+   }
+  ]
+ },
+ "Nahari, the Huntress Who Rises": {
+  "normal": [
+   {
+    "name": "Hunting Knife",
+    "text": "Deals 14,833 Physical damage to one party member."
+   },
+   {
+    "name": "Low Shot",
+    "text": "Deals 28,909 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Aimed Shot",
+    "text": "Marks a party member other than the tank and strikes 2 turns later for 8,570 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Snare",
+    "text": "Magic. Stuns 1 party member for 1 turn."
+   },
+   {
+    "name": "Skinning Knife",
+    "text": "After she gets up the second time: Marks the tank and strikes 2 turns later for 14,805 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Hunter's Mark",
+    "text": "1 person takes 25% more damage. It moves to somebody else every 4 turns."
+   },
+   {
+    "name": "Gets Up Again",
+    "text": "The first 2 times she dies, she gets up 1 turn later with 40% of her health. The first time she brings 2 hounds with 18,832 health each, and they go for the healer. The second time she draws her Skinning Knife."
+   },
+   {
+    "name": "She Remembers",
+    "text": "Whoever lands the killing blow deals 30% less damage for the rest of the fight."
+   },
+   {
+    "name": "Three in the Trees",
+    "text": "Each time she gets up, she hides for up to 3 turns as 1 of 3 shapes. 2 are trophies and 1 is alive, and what's written under each one tells you which. Attack a trophy and she deals 7,791 damage to the attacker. Land 3 attacks on the live one and she takes 30% more damage for 2 turns. If you don't find her, everyone takes 7,791 damage."
+   }
+  ]
+ },
+ "Oroken, the Strung Shaman": {
+  "normal": [
+   {
+    "name": "Loose Spark",
+    "text": "Deals 1,328 Nature damage to one party member."
+   },
+   {
+    "name": "Swinging Kick",
+    "text": "Deals 2,514 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Earth Shock",
+    "text": "Marks the tank and strikes 2 turns later for 12,557 Nature damage."
+   },
+   {
+    "name": "Chain Lightning",
+    "text": "Marks a party member other than the tank and strikes 2 turns later for 6,975 Nature damage. Others in that row take 3,487 Nature damage."
+   },
+   {
+    "name": "Healing Rain",
+    "text": "Casts for 5 turns, then heals Oroken, the Strung Shaman for 20,969."
+   },
+   {
+    "name": "The Four Totems",
+    "text": "Every 6 turns another totem wakes, with 20,969 health. Cinders deals 627 Fire damage to everyone each turn. Drowning slows everyone by 30%. Grinding makes him deal 25% more damage. Howling gives him a second attack each turn. Killing a totem ends it. Below 25% health they wake 2 at a time."
+   },
+   {
+    "name": "The World Turned Over",
+    "text": "At 50% health, for 2 turns, healing him damages him for double the amount. Everything else works as usual. Party members can target him with heals."
+   }
+  ]
+ },
+ "The Vision-Drinker": {
+  "normal": [
+   {
+    "name": "Wet Teeth",
+    "text": "Deals 29,333 Physical damage to one party member."
+   },
+   {
+    "name": "Look Away",
+    "text": "Deals 6,572 Arcane damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Gaze",
+    "text": "Marks one row and strikes it 2 turns later, dealing 8,195 Arcane damage to each party member in it. Anyone in it who isn't braced or shielded is stunned for 1 turn."
+   },
+   {
+    "name": "Swallow",
+    "text": "Marks the tank and strikes 2 turns later for 14,570 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Loose Eyes",
+    "text": "Every 6 turns 2 eyes with 13,772 health drop off it and attack on their own."
+   },
+   {
+    "name": "Long Drink",
+    "text": "Magic. Every 5 turns, 1 person deals 30% less damage and healing until it's dispelled, and loses 15% of their mana."
+   },
+   {
+    "name": "It's Already Seen This",
+    "text": "At 66% and 33% health it writes the last move each person used over their head. Everyone who uses a different move on their next turn makes it take 8% more damage for 3 turns. Everyone who repeats theirs makes it deal 2,366 Arcane damage to the whole party. Below 33% health it Gazes every 3 turns."
+   }
+  ]
+ },
+ "The Mourning Mother": {
+  "normal": [
+   {
+    "name": "Cuff",
+    "text": "Deals 15,259 Physical damage to one party member."
+   },
+   {
+    "name": "Pat on the Head",
+    "text": "Deals 29,741 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Great Arms",
+    "text": "Marks the tank and strikes 2 turns later for 15,231 Physical damage. Ignores armor."
+   },
+   {
+    "name": "All Her Arms",
+    "text": "Marks one row and strikes it 2 turns later, dealing 6,413 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Weeping",
+    "text": "Every turn everyone takes 480 Shadow damage, and 64 more each turn. Below 20% health it deals double."
+   },
+   {
+    "name": "Reaching Hands",
+    "text": "Every 6 turns, 2 people are held for up to 3 turns by hands with 10,860 health each. Kill the hand or dispel the hold (Magic)."
+   },
+   {
+    "name": "The Kept",
+    "text": "Every 8 turns, 2 of the dead she's kept come out of the cloak with 19,392 health each."
+   },
+   {
+    "name": "Come Here",
+    "text": "At 66% and 33% health, for up to 3 turns, 1 person is inside her cloak with one of the dead, which deals 3,206 damage to them a turn. Heals still reach them. If they land 2 attacks on it, she loses 6% of her health and Weeping starts again. If not, they take 8,016 damage."
+   }
+  ]
+ },
+ "The Choir of Elders": {
+  "normal": [
+   {
+    "name": "Wrath, Badly",
+    "text": "Deals 1,574 Nature damage to one party member."
+   },
+   {
+    "name": "Swat",
+    "text": "Deals 3,099 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Claws",
+    "text": "Marks the tank and strikes 2 turns later for 18,199 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Roots",
+    "text": "Casts for 5 turns, then puts 2 party members to sleep for 2 turns."
+   },
+   {
+    "name": "Mending",
+    "text": "Casts for 5 turns, then heals The Choir of Elders for 32,541."
+   },
+   {
+    "name": "Moonfire",
+    "text": "Magic. Every 3 turns, 5,623 Arcane damage to 2 people and 909 a turn for 4 turns."
+   },
+   {
+    "name": "The Old Song",
+    "text": "At 66% and 33% health the four of them sing 1 note a turn and take 50% less damage. Each note deals 1,984 Nature damage to everyone. Interrupt 2 notes and they take 30% more damage for 2 turns. If the fourth note sounds first, everyone takes 12,407 Nature damage."
+   },
+   {
+    "name": "One Remembers",
+    "text": "Below 25% health, one of them heals the party member with the least health for 12% of it each turn."
+   }
+  ]
+ },
+ "The Ancestor-Engine": {
+  "normal": [
+   {
+    "name": "Turn Over",
+    "text": "Deals 21,700 Physical damage to one party member."
+   },
+   {
+    "name": "Grind Down",
+    "text": "Deals 40,700 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Crush",
+    "text": "Marks the tank and strikes 2 turns later for 21,855 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Loose Chains",
+    "text": "Marks the back row and strikes it 2 turns later, dealing 12,747 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Bound Ancestor",
+    "text": "Every 6 turns an ancestor with 15,284 health comes off the wheel. Kill it within 3 of the Engine's turns or the wheel takes it back, and the Engine deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Wheel",
+    "text": "At 66% and 33% health the wheel stops being the Engine's for 3 turns. It shows the spoke it's on, and each attack on it moves it 1 spoke. After 3 turns, Bone, Hoof and Horn deal 9,105 damage to everyone, Black Sun deals 15,480, and Breath heals everyone for 40% of their health."
+   },
+   {
+    "name": "Round Again",
+    "text": "Every 3 turns the wheel comes round and deals 4,734 damage to everyone."
+   },
+   {
+    "name": "A Broken Spoke",
+    "text": "Below 20% health it deals 20% more damage."
+   }
+  ]
+ },
+ "Neyani Gloomwalker, the Unbloomed": {
+  "normal": [
+   {
+    "name": "Bone Branch",
+    "text": "Deals 18,606 Physical damage to one party member."
+   },
+   {
+    "name": "Root Through",
+    "text": "Deals 10,015 Nature damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Creeping Roots",
+    "text": "Marks one row and strikes it 2 turns later, dealing 8,195 Nature damage to each party member in it. One person in it who isn't braced or shielded is held for 2 turns (Magic)."
+   },
+   {
+    "name": "Thorns",
+    "text": "Magic. Every 2 turns the tank gains a stack. At 4 stacks they burst for 18,213 Nature damage to the tank and 5,098 to the rest of the front row."
+   },
+   {
+    "name": "Buds",
+    "text": "Every 6 turns, 2 buds with 14,211 health each open on her. Each one heals her for 1.5% of her health a turn."
+   },
+   {
+    "name": "Choose",
+    "text": "Once, at 50% health, she makes you pick who she marks, and it can't be the tank. For 3 turns she leaves the tank and deals 6,008 damage a turn to that person, and she can't be taunted. If they live, she takes 30% more damage for 2 turns. If they die, she deals 40% more damage for the rest of the fight."
+   },
+   {
+    "name": "In Bloom",
+    "text": "Below 20% health, everyone takes 1,092 Nature damage every turn."
+   }
+  ]
+ },
+ "The Totem of Mouths": {
+  "normal": [
+   {
+    "name": "Bite Down",
+    "text": "Deals 21,873 Physical damage to one party member."
+   },
+   {
+    "name": "All Talking",
+    "text": "Deals 4,921 Shadow damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Grabbing Arms",
+    "text": "Marks the front row and strikes it 2 turns later, dealing 10,506 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Lean In",
+    "text": "Marks the tank and strikes 2 turns later for 17,862 Physical damage. Ignores armor."
+   },
+   {
+    "name": "The Four Mouths",
+    "text": "Every 2 turns the next mouth screams, and the order's shown under the totem. Fear holds 1 person for 1 turn (Magic). Silence stops spells for 1 turn. Pain deals 5,883 Shadow damage to everyone. The Call brings 2 of the risen with 20,629 health each. Below 25% health 2 mouths scream at a time."
+   },
+   {
+    "name": "Say It Again",
+    "text": "At 66% and 33% health the mouths go quiet for 3 turns and store the damage you do. Then it deals up to 14,709 Shadow damage to everyone, more the more you did. Do less than 18,050 damage in those turns and it takes 30% more damage for 3 turns."
+   }
+  ]
+ },
+ "Vorghast, the Butcher of the Bluff": {
+  "normal": [
+   {
+    "name": "Chop",
+    "text": "Deals 18,586 Physical damage to one party member."
+   },
+   {
+    "name": "Off the Bone",
+    "text": "Deals 32,947 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Cleave",
+    "text": "Marks the tank and strikes 2 turns later for 20,505 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Ignores armor."
+   },
+   {
+    "name": "Meat-Hook",
+    "text": "Every 5 turns, 6,247 damage to 1 person in the back row. They're dragged into the front row for 2 turns and bleed for 975 damage a turn for 4 turns (Magic)."
+   },
+   {
+    "name": "Losing His Temper",
+    "text": "Every 4 turns he deals 6% more damage. There's no limit."
+   },
+   {
+    "name": "Next, Please",
+    "text": "At 66% and 33% health he takes 50% less damage for 3 turns and carves 1 person a turn for 14,645 damage, in the order written under him. A shield or a defensive halves it. Anyone who takes it without one loses 15% of their maximum health for the rest of the fight, and it goes on his rack with their name on it. Cover all 3 and he takes 30% more damage for 3 turns."
+   },
+   {
+    "name": "Bare Hands",
+    "text": "Below 20% health he attacks twice a turn."
+   }
+  ]
+ },
+ "Ixaveth, Mother of Hooks": {
+  "normal": [
+   {
+    "name": "Needle",
+    "text": "Deals 17,760 Physical damage to one party member."
+   },
+   {
+    "name": "Tidy",
+    "text": "Deals 9,577 Shadow damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Slow Knife",
+    "text": "Marks the tank and strikes 3 turns later for 25,190 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Eyes On You",
+    "text": "Marks whoever has done the most damage since the last time and strikes 2 turns later for 9,329 Shadow damage."
+   },
+   {
+    "name": "Hooks",
+    "text": "Magic. Every 3 turns, 932 damage a turn to 1 person until it's dispelled. Up to 3 people at once."
+   },
+   {
+    "name": "Change Places",
+    "text": "Every 6 turns she swaps 1 person from the front row with 1 from the back row for 2 turns."
+   },
+   {
+    "name": "Handmaids",
+    "text": "Every 8 turns 2 handmaids come with 36,885 health each, and each heals her for 2% of her health a turn."
+   },
+   {
+    "name": "The Chain",
+    "text": "At 66% and 33% health, for up to 3 turns, 2 pairs of people are chained together. When one of a pair takes damage the other takes 40% of it. A chain breaks once both of the people on it have attacked it. Break both and she takes 30% more damage for 2 turns. Everyone still chained at the end takes 11,196 damage."
+   },
+   {
+    "name": "Both Hands",
+    "text": "Below 20% health she pulls every chain in the room, dealing 2,237 damage to everyone each turn."
+   }
+  ]
+ },
+ "Cairne Bloodhoof, Unmade": {
+  "normal": [
+   {
+    "name": "Swing for Somebody Else",
+    "text": "Deals 11,173 Physical damage to one party member."
+   },
+   {
+    "name": "Whose Hoof Is This",
+    "text": "Deals 19,806 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Runespear",
+    "text": "Marks the tank and strikes 2 turns later for 12,326 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Loose Chain",
+    "text": "Marks one row and strikes it 2 turns later, dealing 4,930 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Unmade",
+    "text": "At 75%, 50% and 25% health he changes. Everyone takes 3,873 Shadow damage, everything he's put on the party comes off, and he takes 90% less damage until his next turn. He keeps his attacks from the stages before."
+   },
+   {
+    "name": "War Stomp",
+    "text": "Every 6 turns, 5,869 damage to everyone. Anyone who isn't braced or shielded is stunned for 1 turn."
+   },
+   {
+    "name": "Second Hand",
+    "text": "From 75% health, each Runespear also hits 1 person in the back row for 5,869 damage. They're marked 2 turns ahead."
+   },
+   {
+    "name": "Grabbing Hands",
+    "text": "From 75% health, every 6 turns a hand with 16,254 health holds 1 person for up to 3 turns and deals 703 damage to them a turn. Kill it or dispel the hold (Magic)."
+   },
+   {
+    "name": "Tug of War",
+    "text": "At 62% health, for up to 3 turns, 2 arms with 20,318 health each pull 1 person apart for 1,994 damage a turn. Break either arm and he takes 30% more damage for 2 turns. If neither breaks, that person takes 7,630 damage."
+   },
+   {
+    "name": "The Other Head",
+    "text": "From 50% health, every turn it deals 2,348 Shadow damage to whoever's done the most damage lately. It picks again every 4 turns. A taunt turns it on the tank for 2 turns."
+   },
+   {
+    "name": "The Argument",
+    "text": "At 37% health both heads cast at once. Interrupt Cairne's spell, or it deals 6,455 Shadow damage to everyone. Deal 24,382 damage to the other head, or it heals him for 5% of his health. Stop both and he takes 30% more damage for 2 turns."
+   },
+   {
+    "name": "The Light Goes",
+    "text": "From 25% health, everyone takes 410 Shadow damage every turn, and 152 more each turn after."
+   },
+   {
+    "name": "What's Left of the Rises",
+    "text": "From 25% health, every 4 turns he does one of 3 things: a warned hit on a row, a Grabbing Hand, or 586 damage a turn for 4 turns to 2 people (Magic)."
+   },
+   {
+    "name": "The Last of It",
+    "text": "At 5% health he pulls everyone in. After 2 turns everyone takes 12,913 Shadow damage, halved for anyone braced or shielded."
+   }
+  ]
+ },
  "Grandmother Coil": {
   "normal": [
    {

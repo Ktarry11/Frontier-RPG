@@ -4780,6 +4780,45 @@
       "stat_bonuses": {
         "stamina": 24
       }
+    },
+    {
+      "consumable_id": "raid_elixir_bluff_guard",
+      "name": "Bluff-Guard's Bitter",
+      "consumable_type": "elixir",
+      "description": "The guards had a tot of it at the change of every watch. They haven't changed the watch in a while. +40 Stamina and +14 Defense Rating for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 40,
+        "defense_rating": 14
+      }
+    },
+    {
+      "consumable_id": "raid_elixir_black_sun",
+      "name": "Black Sun Cordial",
+      "consumable_type": "elixir",
+      "description": "It's black until you hold it to the light, and then there's a gold ring round it. +40 Spell Power and +40 Healing Power and +10 Intellect for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "spell_power": 40,
+        "healing_power": 40,
+        "intellect": 10
+      }
     }
   ],
   "food": [
@@ -10876,6 +10915,29 @@
         "agility": 16,
         "stamina": 12
       }
+    },
+    {
+      "consumable_id": "raid_meal_chieftains_table",
+      "name": "The Chieftain's Table",
+      "consumable_type": "meal",
+      "description": "Kodo flank, prairie roots and a place set at the end for whoever comes in late. Restores health over 30 seconds while you rest, and leaves you well fed (+20 Strength and +20 Agility and +20 Intellect and +20 Spirit and +30 Stamina) for 30 minutes. Shared with the whole party.",
+      "effect_value": 2900,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 160,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 20,
+        "agility": 20,
+        "intellect": 20,
+        "spirit": 20,
+        "stamina": 30
+      },
+      "party": true
     }
   ],
   "lures": [
@@ -12773,6 +12835,26 @@
       "stat_bonuses": {
         "spirit": 22,
         "mp5": 8
+      }
+    },
+    {
+      "consumable_id": "raid_drink_long_watch",
+      "name": "Long-Watch Coffee",
+      "consumable_type": "drink",
+      "description": "Boiled twice in a helmet, the way they had it at the siege camp. Restores mana over 36 seconds while you rest, and leaves you refreshed (+16 Stamina and +20 Attack Power and +12 Spell Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2800,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 140,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "stamina": 16,
+        "attack_power": 20,
+        "spell_power": 12
       }
     }
   ],

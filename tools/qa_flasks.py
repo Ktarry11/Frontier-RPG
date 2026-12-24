@@ -81,7 +81,7 @@ def findings():
     sys.path.insert(0, str(ROOT / "tools"))
     import build_raid_crafting as RC
     from world.recipe_finds import raid_pool
-    pools = {r: set(raid_pool(r)) for r in ("underforge", "gallery_zero", "sunless_call")}
+    pools = {r: set(raid_pool(r)) for r in ("underforge", "gallery_zero", "sunless_call", "fallen_bluff")}
     for (raid, _cat, rec, rid, *_x) in RC.CONSUMABLES:
         cid = rec["consumable_id"]
         if _consumable(cid) is None:

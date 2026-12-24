@@ -351,6 +351,9 @@ ZONES["The Bloodhoof Approach"] = ECLIPSE
 ZONES["Western Mulgore"] = ECLIPSE
 ZONES["The Venture Co. Mine"] = ECLIPSE
 ZONES["The Fallen Bluff Approach"] = ECLIPSE
+for _bluff in ("The Fallen Bluff", "The Fallen Bluff: The Hunter Rise", "The Fallen Bluff: The Spirit Rise", "The Fallen Bluff: The Elder Rise",
+               "The Fallen Bluff: The High Rise", "The Fallen Bluff: The Black Sun"):
+    ZONES[_bluff] = ECLIPSE
 ZONES["Undercity"] = UNDERCITY
 
 # ---------------------------------------------------------------------------------------------- caves and dungeons

@@ -22,6 +22,11 @@ DEST = ROOT / "assets/icons/consumables"
 
 #: consumable_id -> (base icon, hue turn in degrees, saturation x, brightness x)
 TINTS = {
+    # the Fallen Bluff's four (tools/build_raid_crafting.py, 23 Dec 2026)
+    "raid_elixir_bluff_guard": ("assets/icons/consumables/raid_elixir_gate_thane.png", 160, 1.1, 0.75),
+    "raid_elixir_black_sun": ("assets/icons/consumables/raid_elixir_lattice_sight.png", 110, 1.2, 0.55),
+    "raid_meal_chieftains_table": ("assets/icons/consumables/raid_feast_forge_hall.png", -20, 1.15, 0.85),
+    "raid_drink_long_watch": ("assets/icons/consumables/raid_drink_thunderhall_mead.png", -12, 0.7, 0.55),
     "liq_seep_washed_bandage": ("assets/icons/materials/inv_fabric_linen_01.png", 0, 0.55, 1.08),
     "cc_moonwell_draught": ("assets/icons/consumables/mana_potion_major.png", -25, 0.7, 1.12),
     "liq_iodine_tincture": ("assets/icons/consumables/elixir_stamina_lesser.png", -45, 1.0, 0.4),
