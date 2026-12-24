@@ -448,7 +448,7 @@ class Item:
             "recipe_id": self.recipe_id,
             "storied": getattr(self, "storied", None),
             "waymark_bound": bool(getattr(self, "waymark_bound", False)),
-            **({"heroic": True} if getattr(self, "heroic", False) else {}),
+            **({"heroic": self.heroic} if getattr(self, "heroic", False) else {}),       # True, or "mythic"
             "recipe_profession": self.recipe_profession,
             "proc": self.proc,
             "use": self.use,
@@ -501,7 +501,7 @@ class Item:
         item.collection_id = data.get("collection_id")
         item.heirloom_id = data.get("heirloom_id")
         item.waymark_bound = bool(data.get("waymark_bound", False))
-        item.heroic = bool(data.get("heroic", False))
+        item.heroic = data.get("heroic") or False
         item.storied = data.get("storied")
         item.rework_count = int(data.get("rework_count", 0) or 0)
         item.rework_log = list(data.get("rework_log") or [])

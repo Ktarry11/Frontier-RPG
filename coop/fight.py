@@ -527,7 +527,7 @@ RARITY_ORDER = ("poor", "common", "uncommon", "rare", "epic", "legendary")
 #: what a depth of the Unmapped dressed an enemy with, which its kill payout reads (world/unmapped/run.loot): sent with
 #: the dead so each group mate's own game pays the same kill the same way (coop/payout._monsters)
 UNMAPPED_MARKS = ("_unmapped", "unmapped_elite", "_unmapped_mimic", "_unmapped_pays", "_unmapped_echo", "_warp",
-                  "_nemesis", "_warp_copy", "_unmapped_event")
+                  "_nemesis", "_warp_copy", "_unmapped_event", "_mythic")
 
 
 def _rarity(good):

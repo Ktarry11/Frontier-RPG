@@ -77,7 +77,9 @@ class AtlasScreen(BaseScreen):
         from world.heroic import HEROIC_ONLY
         if d.get("kind") == "raid":
             return ("normal",)
-        return ("heroic",) if any(p in HEROIC_ONLY for p in d.get("parts") or [d["run"]]) else ("normal", "heroic")
+        if any(p in HEROIC_ONLY for p in d.get("parts") or [d["run"]]):
+            return ("heroic",)
+        return ("normal", "heroic") + (("mythic",) if d.get("mythic") else ())
 
     def _tabs(self, screen, x, y, diffs):
         """Normal / Heroic. Kyle, 17 Dec 2026: "for atlas we likely need a basic and heroic tab for each dungeon as
@@ -240,6 +242,8 @@ class AtlasScreen(BaseScreen):
         y = self._wrap(screen, story or "Its story hasn't been written into the Atlas yet.", x, y, w,
                        color=COLOR_WHITE if story else DIM) + 10
         y = self._tabs(screen, x, y, self._diffs(d))
+        if self.diff == "mythic":
+            y = self._mythic_page(screen, d, x, y, w)
         rules = rec.rules.get(d["run"]) or []
         if rules:
             text = atlas.ability_text().get("_rules", {}).get(d["run"], {})
@@ -262,7 +266,9 @@ class AtlasScreen(BaseScreen):
             kit.plate(screen, r, (26, 26, 36), PANEL_EDGE)
             self.renderer.draw_text(screen, b if met else "???", (r.x + 12, r.y + 9),
                                     color=COLOR_WHITE if met else DIM)
-            if b in heroic_only:
+            if b in (d.get("mythic") or ()):
+                self.renderer.draw_text(screen, "Mythic only", (r.right - 290, r.y + 11), size="small", color=GREEN)
+            elif b in heroic_only:
                 self.renderer.draw_text(screen, "Heroic only", (r.right - 290, r.y + 11), size="small", color=GOLD)
             if rec.has_fought(b, self.diff):
                 self.renderer.draw_text(screen, "Defeated", (r.right - 120, r.y + 11), size="small", color=GREEN)
@@ -270,6 +276,24 @@ class AtlasScreen(BaseScreen):
                 self.boss_rects.append((r, b))
             y += 46
         return y
+
+    def _mythic_page(self, screen, d, x, y, w):
+        """What a mythic run is here: the wing that opens, and the three affixes until the next market day (world/mythic.py)."""
+        from world import atlas, heroic, mythic
+        wing = mythic.WINGS[d["run"]]["zone"]
+        self.renderer.draw_text(screen, wing.split(": ", 1)[-1], (x, y), color=GREEN)
+        y += 24
+        y = self._wrap(screen, (atlas.lore().get("dungeons") or {}).get(wing, ""), x + 14, y, w - 14, color=GREY, size="small", gap=19) + 8
+        clock = heroic.market_clock(self.state_manager.get_party())
+        no = mythic.why_not(d["run"], clock)
+        if no:
+            y = self._wrap(screen, no, x + 14, y, w - 14, color=GOLD, size="small", gap=19) + 8
+        self.renderer.draw_text(screen, "Until the next market day", (x, y), color=GOLD)
+        y += 24
+        for a in mythic.todays(clock):
+            name, text = mythic.words_of(a)
+            y = self._wrap(screen, f"{name}. {text}", x + 14, y, w - 14, color=GREY, size="small", gap=19) + 3
+        return y + 8
 
     def _boss_page(self, screen, d, rec, page, y):
         from world import atlas
@@ -284,7 +308,8 @@ class AtlasScreen(BaseScreen):
         y = self._wrap(screen, story or "Their story hasn't been written into the Atlas yet.", x, y, w,
                        color=COLOR_WHITE if story else DIM) + 12
         # Normal / Heroic (a heroic-only boss has only the one)
-        y = self._tabs(screen, x, y, ("heroic",) if self.boss in atlas.heroic_only() else self._diffs(d))
+        y = self._tabs(screen, x, y, ("mythic",) if self.boss in (d.get("mythic") or ()) else tuple(x for x in self._diffs(d) if x != "normal")
+                       if self.boss in atlas.heroic_only() else self._diffs(d))
         # abilities
         texts = {e["name"]: e["text"] for e in (atlas.ability_text().get(self.boss) or {}).get(self.diff, [])}
         seen = rec.seen_abilities(self.boss, self.diff)

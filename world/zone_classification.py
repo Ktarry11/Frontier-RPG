@@ -98,6 +98,9 @@ DUNGEONS = [
     "The Meridian Athenaeum", "The Meridian Athenaeum: The Sealed Wing",   # the Lenswold's, 18-23, nine bosses
     "Uldaman", "Uldaman: The Hall of Records",                       # the Badlands', 40-45 (tools/build_uldaman_content.py)
     "The Black Ordu", "The Black Ordu: The Kiln Below",              # the Steppes' home brew, 55-58 (tools/build_black_ordu_content.py)
+    # the wings that only open on a mythic run (tools/handbuilt_mythic_wings.py, world/mythic.py, 24 Dec 2026)
+    "Ragefire Chasm: The Drained Lake", "Wailing Caverns: The Waking Side", "Shadowfang Keep: The Howling Cellar", "Blackfathom Deeps: The Dry Side",
+    "The Meridian Athenaeum: Late Returns", "Scarlet Monastery: The Confessional", "Uldaman: The Empty Cell", "The Gravity Foundry: The Upside Floor",
     # the Caverns of Time's five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
     "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Hour That Stuck", "The Makers' Yard",
     "The Festival House", "The Ninth Generation", "The Old Drag: The First Camp", "The Old Drag",

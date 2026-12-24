@@ -159,7 +159,7 @@ def fix(files):
     changed, stuck = 0, []
     new = {i["name"] for p, (_t, _d, items) in files.items() if p.name in NEWEST for i in items}
     for key, items in sorted(groups(files).items(), key=lambda kv: str(kv[0])):
-        names = sorted({i["name"] for i in items}, key=lambda x: (x in new, x))
+        names = sorted({i["name"] for i in items}, key=lambda x: (x in (new or ()), x))
         for n, name in enumerate(names[1:]):
             same = [i for i in items if i["name"] == name]
             mixes = MIXES[_role(same[0])]

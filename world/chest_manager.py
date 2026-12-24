@@ -252,9 +252,14 @@ class ChestManager:
                         return mat
                 lv = (heroic.item_level_for(tilemap.name) if is_boss_chest
                       else heroic.trash_item_level_for(tilemap.name))
+                from world import mythic
+                if mythic.active(tilemap.name):
+                    lv = mythic.ITEM_LEVEL if is_boss_chest else mythic.TRASH_ITEM_LEVEL
                 item = self._roll_chest(loot_gen, lv, lv, is_boss_chest)
                 if item is not None and (getattr(item, "required_level", 0) or 0) > heroic.WORN_AT:
                     item.required_level = heroic.WORN_AT
+                if item is not None and hasattr(item, "heroic"):
+                    item.heroic = "mythic" if mythic.active(tilemap.name) else True
                 return item
             return self._roll_chest(loot_gen, effective_level, player_level, is_boss_chest)
 

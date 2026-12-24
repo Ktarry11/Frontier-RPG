@@ -375,7 +375,14 @@ def setup(cm, gen, boss, level, heroic):
         chars = [V.make(s, r, level, "fresh", gen) for r, s in PARTY]
     for i, c in enumerate(chars):
         c.name = f"{c.name}#{i}"
-    foe = E.spawn(cm, boss, level, heroic)
+    from world import mythic
+    was = mythic.active
+    foe = E.spawn(cm, boss, level, bool(heroic))
+    if heroic == "mythic":                              # its numbers and its new ability, with no affix on top (they change every market day)
+        from world.difficulty import apply_health
+        foe._mythic = ()
+        apply_health(foe)
+        mythic.active = lambda *a, **k: True
     party = Party(chars[0])
     for c in chars[1:]:
         party.members.append(c)
@@ -387,6 +394,7 @@ def setup(cm, gen, boss, level, heroic):
             eng = CombatEngine(chars[0], foe, party=party, enemies=[foe])
     finally:
         atlas.on_boss_fight = real
+        mythic.active = was
     return eng, foe
 
 
@@ -400,6 +408,9 @@ def describe(eng, foe):
             continue
         from combat.encounters.base import BossRule
         from combat.encounters import RULES
+        from combat.encounters.unmapped import UnmappedRule
+        if isinstance(s, UnmappedRule):               # the affixes: they're the day's, not the boss's
+            continue
         # a dungeon's rule, however it's written (the Lapidary's, the Founders' Deep's, the Broodspiral's and the
         # Gravity Foundry's are plain Encounters, and were filed as their first boss's abilities until 17 Dec 2026)
         if isinstance(s, BossRule) or type(s) in set(RULES.values()):
@@ -436,14 +447,18 @@ def main():
         cm, gen = CreatureManager(), LootGenerator()
     cre = _j.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
     book = {"_rules": {}}
-    bosses = [(d["run"], b) for d in atlas.book() for b in d["bosses"]]
+    bosses = [(d["run"], b) for d in atlas.book() for b in d["bosses"] + d.get("mythic", [])]
+    mythic = {b for d in atlas.catalogue() if d.get("mythic") for b in d["bosses"] + d["mythic"]}
+    wings = {b for d in atlas.catalogue() for b in d.get("mythic", [])}
     raids = {b for d in atlas.raid_runs() for b in d["bosses"]}
     bad = []
     for run, boss in bosses:
         lv = (cre.get(boss) or {}).get("level_range") or [60, 60]
         entry = {}
-        for diff, level, heroic in (("normal", lv[-1], False), ("heroic", 60, True)):
+        for diff, level, heroic in (("normal", lv[-1], False), ("heroic", 60, True), ("mythic", 60, "mythic")):
             if heroic and boss in raids:              # a raid has the one difficulty
+                continue
+            if (diff == "mythic" and boss not in mythic) or (diff != "mythic" and boss in wings):
                 continue
             try:
                 eng, foe = setup(cm, gen, boss, level, heroic)

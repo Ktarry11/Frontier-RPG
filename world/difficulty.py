@@ -282,6 +282,10 @@ def factor(monster, what):
         hk = (table().get("heroic_hidden") or {}).get(kind_of(monster))
         if hk:
             f *= float(hk.get(what, 1.0))
+        # MYTHIC (world/mythic.py): stronger again, and stronger still under Tyrannical or Fortified
+        if getattr(monster, "_mythic", None) is not None:
+            from world.mythic import factor as _mythic
+            f *= _mythic(monster, what)
     # THE 10-25 BAND (Kyle, 26 Nov 2026: "the 10-25 band can be boosted 1.75x hp and 1.75x damage. Party of 5 stomps
     # it"): every creature in it, on top of its row, easing back to 1x between to_level and fade_to.
     # THE CURVE BY LEVEL (Kyle, 14 Dec 2026: "Difficulty should slowly ramp"): the gentle first levels and the 10-25 band

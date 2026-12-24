@@ -276,7 +276,9 @@ class OverworldScreen(BaseScreen):
                     self._enter_dungeon("normal")
                 elif event.key in (pygame.K_h, pygame.K_2):
                     self._enter_dungeon("heroic")
-                elif event.key in (pygame.K_t, pygame.K_3) and self._timewalk_offered():
+                elif event.key in (pygame.K_m, pygame.K_3) and any(p == "mythic" for _r, p in self.heroic_door_rects):
+                    self._enter_dungeon("mythic")
+                elif event.key in (pygame.K_t, pygame.K_4) and self._timewalk_offered():
                     self._enter_dungeon("timewalk")
             return
 
@@ -507,15 +509,18 @@ class OverworldScreen(BaseScreen):
                 sawmill = None if (vendor or recruit or ambient_npc or gathering_node or forge) else self.zone_manager.get_sawmill_at_location()
                 chest = None if (vendor or recruit or ambient_npc or gathering_node or forge or sawmill) else self.zone_manager.get_chest_at_location()
 
-                # something lying here (world/storied.py), when nobody and nothing else answers
+                # something lying here (world/storied.py), when nobody's stood here to talk to. It comes before a herb or an ore: they move about, and
+                # one that had come up on the same spot took the key, for good if you hadn't got its trade (the magpie monkey, 24 Dec 2026)
                 from world import storied as _storied
                 _zm = self.zone_manager
-                lying = None if (vendor or recruit or ambient_npc or gathering_node or forge or sawmill or chest) or not _zm.current_zone \
+                lying = None if (vendor or recruit or ambient_npc) or not _zm.current_zone \
                     else _storied.at(_zm.current_zone.name, _zm.player_x, _zm.player_y, self.state_manager.player)
                 from world.town.visit import refusal as _visit_refusal
                 _refused = _visit_refusal(ambient_npc)      # in a friend's town: their house, mail, gate, board
                 if _refused:
                     self._notify(_refused, (225, 205, 150), duration=4.0)
+                elif lying:
+                    self._take_storied(lying)
                 elif sawmill:
                     professions_screen = self.state_manager.states.get(GameState.PROFESSIONS)
                     if professions_screen is not None:
@@ -546,8 +551,6 @@ class OverworldScreen(BaseScreen):
                         self._start_cast(gathering_node)
                     else:
                         self._gather_node(gathering_node)
-                elif lying:
-                    self._take_storied(lying)
                 elif chest:
                     # Also instant, same reasoning as gathering nodes -
                     # no cast bar, no confirm dialog, walk up and press
@@ -2653,6 +2656,13 @@ class OverworldScreen(BaseScreen):
                 self._notify(msg, (240, 140, 140))
                 return True
             timewalking.leave(party, tm)
+        elif mode == "mythic":
+            from world import mythic
+            ok, msg = mythic.start(run, heroic.market_clock(party), tm)
+            if not ok:
+                self._notify(msg, (240, 140, 140))
+                return True
+            timewalking.leave(party, tm)
         elif mode == "timewalk":
             heroic.leave(tm)
             ok, msg = timewalking.start(dest[0], timewalking.market_clock(party), party, tm)
@@ -2662,7 +2672,7 @@ class OverworldScreen(BaseScreen):
         else:
             heroic.leave(tm)
             timewalking.leave(party, tm)
-        how = {"heroic": "heroic ", "timewalk": "timewalking "}.get(mode, "")
+        how = {"heroic": "heroic ", "mythic": "mythic ", "timewalk": "timewalking "}.get(mode, "")
         self._notify(f"You join {leader}'s {how}run of {run}.", (150, 210, 255), duration=4.0)
         self.zone_manager.transition_to_zone(dest[0], dest[1], dest[2])
         return True
@@ -2823,6 +2833,12 @@ class OverworldScreen(BaseScreen):
         # Centred on the MAP, not the screen (it sat 220px right of the map's middle), on a soft dark band inside
         # the map's top edge rather than over its frame (Kyle, 27 Nov 2026, UI pass).
         _banner = zone_levels.banner(zone.name)
+        # on a heroic or a mythic run the place is level 60 whatever its own level is, so it says which run you're on (24 Dec 2026)
+        from world import heroic as _heroic_now, mythic as _mythic_now
+        _affixes = []
+        if _heroic_now.active(zone.name):
+            _affixes = _mythic_now.running()
+            _banner = f"~ {zone.name} - {'Mythic' if _affixes else 'Heroic'} ~"
         _bf = self.renderer._get_font("large", None)
         _bw = _bf.size(_banner)[0]
         _cx = VIEWPORT_X + VIEWPORT_WIDTH // 2
@@ -2833,6 +2849,14 @@ class OverworldScreen(BaseScreen):
         screen.blit(_band, (_cx - _band.get_width() // 2, VIEWPORT_Y + 4))
         self.renderer.draw_text_shadow(screen, _banner, (_cx, VIEWPORT_Y + 8 + _bf.get_height() // 2), _bf,
                                        color=(232, 206, 140), center=True)
+        if _affixes:
+            _al, _af = _mythic_now.names_of(_affixes).replace(", ", "   "), self.renderer._get_font("small", None)
+            _aw = _af.size(_al)[0]
+            _strip = pygame.Surface((_aw + 28, _af.get_height() + 6), pygame.SRCALPHA)
+            _strip.fill((8, 12, 26, 150))
+            _ay = VIEWPORT_Y + 4 + _band.get_height()
+            screen.blit(_strip, (_cx - _strip.get_width() // 2, _ay))
+            self.renderer.draw_text_shadow(screen, _al, (_cx, _ay + _strip.get_height() // 2), _af, color=(130, 224, 140), center=True)
         # A HIDDEN ZONE WEARS A SKULL beside its name (world/hidden_zones.py). Kyle, 14 Nov:
         # "These new zones will still have the level range but maybe a skull next to them."
         # A FRONTIER ZONE (a hidden zone inside a hidden zone) wears two on each side.
@@ -2969,6 +2993,13 @@ class OverworldScreen(BaseScreen):
             if not ok:
                 return
             timewalking.leave(party, tm)
+        elif pick == "mythic":
+            from world import mythic
+            ok, msg = mythic.start(dest[0], heroic.market_clock(party), tm)
+            self._notify(msg, (120, 230, 120) if ok else (240, 140, 140), duration=6.0)
+            if not ok:
+                return
+            timewalking.leave(party, tm)
         elif pick == "timewalk":
             heroic.leave(tm)
             ok, msg = timewalking.start(dest[0], timewalking.market_clock(party), party, tm)
@@ -2996,45 +3027,63 @@ class OverworldScreen(BaseScreen):
         return get_travel_manager()
 
     def _render_heroic_door(self, screen):
-        """Normal or Heroic, at a dungeon's door. Heroic says whether it's open today."""
-        from world import heroic
+        """The ways into a dungeon, one to a row: Normal, Heroic, Mythic where there is one (world/mythic.py), and Timewalking on its days.
+        Each says what it is, or why it's shut today."""
+        from ui import kit
+        from world import heroic, mythic, timewalking
         zone = self.heroic_door[0]
+        clock = heroic.market_clock(self.state_manager.get_party())
+        tm = self._travel_manager()
+        rows = [("normal", "Normal (N)", "The dungeon at its own level.", True)]
+        shut = heroic.locked_today(zone, clock, tm)
+        rows.append(("heroic", "Heroic (H)", "You've run its heroic today. It opens again at the next market day." if shut else
+                     f"Everything is level 60 and elite. Bosses drop item level {heroic.item_level_for(zone)}. Once a day.", not shut))
+        affixes = []
+        if mythic.has_mythic(zone):
+            no = mythic.why_not(zone, clock, tm)
+            affixes = mythic.todays(clock)
+            rows.append(("mythic", "Mythic (M)", no or f"Stronger than heroic, with a wing and two bosses that aren't there otherwise. Bosses drop "
+                         f"item level {mythic.ITEM_LEVEL} and {mythic.CROWNS_PER_BOSS} Frontier Crowns. Once a day.", not no))
+        if self._timewalk_offered():
+            tshut = timewalking.locked_today(zone, clock, tm)
+            rows.append(("timewalk", "Timewalking (T)", "You've run it today. It opens again at the next market day." if tshut else
+                         f"You're level {timewalking.level_of(zone)} for the run, gear and all. Once a day.", not tshut))
+        w, tx = 780, 220
+        lines = [self.renderer.wrap_text(r[2], w - tx - 28, size="small") for r in rows]
+        heights = [max(52, 12 + 20 * len(ls)) for ls in lines]
+        notes = [(n, self.renderer.wrap_text(t, w - tx - 28, size="small")) for n, t in map(mythic.words_of, affixes)]
+        nh = (34 + sum(max(1, len(ls)) * 19 + 5 for _n, ls in notes)) if notes else 0
         overlay = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
         overlay.fill((0, 0, 0, 170))
         screen.blit(overlay, (0, 0))
-        box = pygame.Rect(0, 0, 560, 290)
+        box = pygame.Rect(0, 0, w, 78 + sum(heights) + 10 * len(rows) + nh + 62)
         box.center = (SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)
-        self.renderer.draw_rect(screen, box, (25, 25, 30))
-        self.renderer.draw_rect(screen, box, (200, 150, 70), fill=False)
-        self.renderer.draw_text(screen, zone, (box.x + 24, box.y + 16), color=(240, 210, 150), size="large")
-        locked = heroic.locked_today(zone, heroic.market_clock(self.state_manager.get_party()),
-                                     self._travel_manager())
-        line = ("You've run its heroic today. It opens again at the next market day." if locked else
-                f"Heroic: everything is level 60 and elite, and drops item level {heroic.item_level_for(zone)}. "
-                f"Once a day.")
-        self.renderer.draw_text(screen, line, (box.x + 24, box.y + 64), color=(210, 210, 210))
+        kit.panel(screen, box, "case", .42, clasp=False)
+        self.renderer.draw_text(screen, zone, (box.x + 26, box.y + 20), color=(240, 210, 150), size="large")
         self.heroic_door_rects = []
-        normal = pygame.Rect(box.x + 24, box.y + 120, 240, 44)
-        hero = pygame.Rect(box.right - 264, box.y + 120, 240, 44)
-        self.renderer.draw_button(screen, normal, "Normal (N)", color=(45, 60, 80))
-        self.renderer.draw_button(screen, hero, "Heroic (H)", color=(60, 50, 50) if locked else (110, 60, 30))
-        self.heroic_door_rects.append((normal, "normal"))
-        if not locked:
-            self.heroic_door_rects.append((hero, "heroic"))
-        if self._timewalk_offered():
-            # TIMEWALKING (world/timewalking.py): a third way in, on the days this dungeon is on the board
-            from world import timewalking
-            tw_locked = timewalking.locked_today(zone, timewalking.market_clock(self.state_manager.get_party()),
-                                                 self._travel_manager())
-            tw = pygame.Rect(0, 0, 240, 36)
-            tw.midtop = (box.centerx, box.y + 172)
-            self.renderer.draw_button(screen, tw, "Timewalking (T)", color=(50, 50, 60) if tw_locked else (40, 80, 120))
-            self.renderer.draw_text(screen, f"Timewalking: you're level {timewalking.level_of(zone)} for the run, gear "
-                                    f"and all. Once a day.", (box.x + 24, box.y + 90), color=(170, 200, 230))
-            if not tw_locked:
-                self.heroic_door_rects.append((tw, "timewalk"))
-        stay = pygame.Rect(0, 0, 140, 36)
-        stay.midbottom = (box.centerx, box.bottom - 14)
+        colors = {"normal": (45, 60, 80), "heroic": (110, 60, 30), "mythic": (34, 92, 52), "timewalk": (40, 80, 120)}
+        y = box.y + 72
+        for (pick, label, _t, on), ls, h in zip(rows, lines, heights):
+            r = pygame.Rect(box.x + 24, y + (h - 44) // 2, 176, 44)
+            self.renderer.draw_button(screen, r, label, color=colors[pick] if on else (46, 46, 54))
+            if on:
+                self.heroic_door_rects.append((r, pick))
+            ty = y + (h - 20 * len(ls)) // 2
+            for ln in ls:
+                self.renderer.draw_text(screen, ln, (box.x + tx, ty), size="small", color=(215, 215, 220) if on else (150, 150, 158))
+                ty += 20
+            y += h + 10
+        if notes:
+            self.renderer.draw_text(screen, "On every mythic until the next market day", (box.x + 26, y + 4), size="small", color=(200, 170, 100))
+            y += 30
+            for name, ls in notes:
+                self.renderer.draw_text(screen, name, (box.x + 26, y), size="small", color=(130, 220, 140))
+                for ln in ls:
+                    self.renderer.draw_text(screen, ln, (box.x + tx, y), size="small", color=(190, 190, 198))
+                    y += 19
+                y += 5
+        stay = pygame.Rect(0, 0, 150, 38)
+        stay.midbottom = (box.centerx, box.bottom - 16)
         self.renderer.draw_button(screen, stay, "Stay out (Esc)")
         self.heroic_door_rects.append((stay, None))
 

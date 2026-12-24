@@ -65,6 +65,11 @@ class CombatEngine:
             self.heroic = bool(_heroic_active(zone))
         except Exception:
             self.heroic = False
+        try:                                  # and a mythic one on top of it (world/mythic.py)
+            from world.mythic import active as _mythic_active
+            self.mythic = bool(_mythic_active(zone))          # it never says yes unless the run is a heroic one too
+        except Exception:                     # noqa: BLE001
+            self.mythic = False
         # a timewalking run (world/timewalking.py): everybody fights at the dungeon's level, even a recruit who joined
         # at the door or a game loaded mid-run, and every boss pays Waymarks
         try:
@@ -1833,6 +1838,8 @@ class CombatEngine:
                 # 66 in a dungeon, 68 in a skull zone or hidden level, 69 in a frontier zone (world/heroic.item_level_for)
                 from world.heroic import item_level_for as _hilvl
                 _HEROIC_ILVL = _hilvl(self.zone)
+                if getattr(self, "mythic", False):
+                    from world.mythic import ITEM_LEVEL as _HEROIC_ILVL
                 drops = get_fixed_boss_loot_all(enemy.name, heroic_ilvl=_HEROIC_ILVL if self.heroic else None)
                 if not drops and not shares_hoard(enemy.name):
                     drops = [self.loot_generator.generate_boss_loot(
@@ -1844,6 +1851,8 @@ class CombatEngine:
                 # heroic trash drops above a normal level-60 dungeon's gear (world/heroic.TRASH_ITEM_LEVEL)
                 from world.heroic import trash_item_level_for as _htlvl
                 _HT = _htlvl(self.zone)
+                if getattr(self, "mythic", False):
+                    from world.mythic import TRASH_ITEM_LEVEL as _HT
                 drops = [self.loot_generator.generate_loot_for_creature(
                     creature_level=_HT, char_class=self.player.char_class, player_level=_HT)]
             else:
@@ -1903,6 +1912,13 @@ class CombatEngine:
                         self.player.add_material(mark)
                         self.loot_gained.append(mark)
                         self.combat_log.append(f"{enemy.name} dropped: {mark.name} x{mark.quantity}.")
+                    if getattr(self, "mythic", False):              # Frontier Crowns, the mythic shelf's money (world/mythic.py)
+                        from world.mythic import crowns
+                        crown = crowns()
+                        if crown is not None:
+                            self.player.add_material(crown)
+                            self.loot_gained.append(crown)
+                            self.combat_log.append(f"{enemy.name} dropped: {crown.name} x{crown.quantity}.")
                     only = roll_heroic_only(enemy.name)
                     if only is not None:
                         drops.append(only)
@@ -1924,7 +1940,7 @@ class CombatEngine:
             if self.heroic:
                 for d in drops:                                  # the card's green "Heroic" (Kyle, 24 Dec 2026)
                     if d is not None and getattr(d, "is_gear", False) and not getattr(d, "bag_capacity", 0):
-                        d.heroic = True
+                        d.heroic = "mythic" if getattr(self, "mythic", False) else True
             if getattr(self, "timewalk", False) and getattr(enemy, "is_boss", False):
                 try:
                     from world.timewalking import boss_marks
@@ -2117,6 +2133,8 @@ class CombatEngine:
                             flawless = flawless and bool(whole.get("up"))
                             solo = solo and int(whole.get("n") or 2) <= 1
                         _atlas.record().note_killed(enemy.name, diff == "heroic", flawless, solo)
+                        if getattr(self, "mythic", False):          # a mythic kill counts as a heroic one, and as itself
+                            _atlas.record().note_killed(enemy.name, "mythic", flawless, solo)
                         try:                       # and the clears that write the next chapter of a Storied thing
                             from world import storied as _storied
                             _storied.note_boss(self.player, enemy.name, diff == "heroic")
@@ -2124,13 +2142,13 @@ class CombatEngine:
                             pass
                         try:                       # the end of a speed run (world/speedruns.py)
                             from world import speedruns as _speed
-                            line = _speed.on_boss_killed(enemy.name, diff == "heroic")
+                            line = _speed.on_boss_killed(enemy.name, "mythic" if getattr(self, "mythic", False) else diff == "heroic")
                             if line:
                                 self.combat_log.append(line)
                         except Exception as exc:   # noqa: BLE001
                             print(f"speed runs: {exc}")
                     owner = _atlas.hoard_of(enemy.name) or enemy.name     # a shared hoard counts on its owner's page
-                    for n in _atlas.possible_drops(owner, diff):
+                    for n in _atlas.possible_drops(owner, "mythic" if getattr(self, "mythic", False) else diff):
                         if n in dropped:
                             _atlas.on_drop(self, owner, n)
         except Exception:                                          # noqa: BLE001

@@ -125,7 +125,7 @@ def _item_from_def(item_def):
         use=item_def.get("use"),
         set_id=item_def.get("set_id"),
     ))
-    out.heroic = bool(item_def.get("heroic"))
+    out.heroic = item_def.get("heroic") or False          # True, or "mythic" (world/mythic.py)
     return out
 
 
@@ -173,6 +173,13 @@ try:
     MULTI_DROP.update({b: 2 for b in _SEA if not b.startswith("_")})
 except (OSError, ValueError):
     pass
+# THE CAVERNS' FIVE AND THE MYTHIC WINGS (tools/build_caverns_deeps.py, tools/build_mythic.py): two of four as well
+for _f in ("caverns_deeps_boss_loot.json", "mythic_wings_boss_loot.json"):
+    try:
+        _MORE = _json.loads((_Path(__file__).resolve().parent.parent / "data/loot" / _f).read_text(encoding="utf-8"))
+        MULTI_DROP.update({b: 2 for b in _MORE if not b.startswith("_") and b not in MULTI_DROP})
+    except (OSError, ValueError):
+        pass
 # THE LEVIATHANS, raid level (tools/build_leviathan_raids.py; Kyle, 11 Dec 2026: "Make leviathan raid level perhaps"):
 # three of their eleven a kill (Kyle, 11 Dec: "about 3 items at once from a pool of maybe 10-12"), epic at 75.
 try:
@@ -285,5 +292,8 @@ def _heroic(item_def, heroic_ilvl):
     """In a heroic (world/heroic.py) a boss drops the same item, rebuilt at the heroic level."""
     if not heroic_ilvl:
         return item_def
+    from world.mythic import ITEM_LEVEL as _MYTHIC, mythic_def
+    if heroic_ilvl == _MYTHIC:
+        return mythic_def(item_def)
     from world.heroic import heroic_def
     return heroic_def(item_def, heroic_ilvl)

@@ -98,6 +98,8 @@ def affixes_for(engine):
         return list(FORCE)
     if getattr(engine, "unmapped_affixes", None) is not None:
         return list(engine.unmapped_affixes)
+    if getattr(engine, "mythic", False):              # a mythic run's three (world/mythic.py)
+        return list(next((e._mythic for e in getattr(engine, "enemies", []) or [] if getattr(e, "_mythic", None)), ()))
     from world.unmapped.run import current
     run = current()
     return list(run.affixes) if run is not None else []

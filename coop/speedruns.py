@@ -7,7 +7,7 @@ or not, shows on the Leaderboard's Speed runs view with their last known times.
 import re
 
 #: a key as world/speedruns writes them
-KEY = re.compile(r"^(dungeon\|[^|]{1,60}\|(normal|heroic|timewalking)|raid\|[a-z0-9_]{1,40}|"
+KEY = re.compile(r"^(dungeon\|[^|]{1,60}\|(normal|heroic|mythic|timewalking)|raid\|[a-z0-9_]{1,40}|"
                  r"unmapped\|(five|25|50|100)\|(levelling|60))$")
 MAX_KEYS = 300
 MAX_SECONDS = 7 * 24 * 3600

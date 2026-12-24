@@ -146,6 +146,11 @@ class Player(Monkey):
         p.profession_skills = {k: 325 for k in pm.professions()}
         p.known_professions = type(p.known_professions)(pm.professions())
         p.known_recipes = set(getattr(p, "known_recipes", None) or ()) | {rid}
+        if r.get("specialisation"):                     # a specialist's recipe is made by the specialist
+            from world import specialisations as SP
+            p.profession_specs = {**(getattr(p, "profession_specs", None) or {}), prof: r["specialisation"]}
+            if SP.of(p, prof) != r["specialisation"]:
+                self.note("wrong", f"can't be a {r['specialisation']}", rid)
         for m, q in r["inputs"].items():
             i = gm.make_material_instance(m)
             if i is None:

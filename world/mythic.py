@@ -1,0 +1,262 @@
+"""MYTHIC (docs/mythic_design.md): the step above heroic. Kyle, 24 Dec 2026: "Mythic 1 are ilvl 73. For Dungeons a mix of affixes, new
+abilities, obviously some numbers etc....but new dungeon wings....so...a door opens, a rockslide clears, a hole opens up", and "we need a
+mythic currency similar to the heroic ones that let's people buy mythic gear".
+
+A mythic run IS a heroic run with more on top, so everything that asks world/heroic.active() is right without knowing about it: level 60,
+elite, the heroic-only bosses, the last boss's own drop. On top of that a mythic has:
+  * stronger creatures (data/balance/monster_difficulty.json "mythic", world/difficulty.factor)
+  * three affixes, the same three everywhere until the next market day (affixes_of; the Unmapped's own rule runs them)
+  * one new ability on every boss (combat/encounters/mythic_twists.py)
+  * a wing that isn't open on any other difficulty, with two bosses of its own (WINGS; tools/handbuilt_mythic_wings.py)
+  * item level 73, all of it epic, and five Frontier Crowns a boss (tools/build_mythic.py has their shelf)
+It opens for a dungeon once the account has beaten that dungeon's last boss on heroic, and it's once a market day, apart from the heroic.
+"""
+import random
+
+ITEM_LEVEL, TRASH_ITEM_LEVEL = 73, 70
+CROWNS_PER_BOSS = 5
+CROWN = "frontier_crown"
+SEASON = "Mythic 1"
+
+#: run -> its wing: the map, the door to it (map, x, y), where you stand on each side, what shuts it and what's said
+WINGS = {
+    "Ragefire Chasm": dict(zone="Ragefire Chasm: The Drained Lake", art=("dungeon_props/bbc_rubble", "cave_entrances/ent_volcanic_fissure"), how="rockslide",
+                           shut="The passage is full of fallen rock. It's warm, and there's air coming through the gaps.",
+                           opened="The rockslide's gone. Somebody pushed it out from the other side."),
+    "Wailing Caverns": dict(zone="Wailing Caverns: The Waking Side", art=("dungeon_props/fr_root_wall", "cave_entrances/ent_root_cave"), how="hole",
+                            shut="There's a skin of roots over the floor here. It gives a little when you stand on it, and it sounds hollow.",
+                            opened="The roots have let go, and there's a hole. It's morning down there."),
+    "Shadowfang Keep": dict(zone="Shadowfang Keep: The Howling Cellar", art=("dungeon_props/gothic_gate", "cave_entrances/ent_door_stairs_down"), how="door",
+                            shut="The cellar door's locked. Behind it, something stops what it was doing and listens.",
+                            opened="The cellar door's open, and somebody's lit the candles on the way down."),
+    "Blackfathom Deeps": dict(zone="Blackfathom Deeps: The Dry Side", art=("dungeon_props/vz_flooded_stair", "cave_entrances/ent_door_stairs_down_b"), how="hole",
+                              shut="There's a stair under the water here. You can see about nine steps of it.",
+                              opened="The water's gone out of the stair. You can see all the way down."),
+    "The Meridian Athenaeum": dict(zone="The Meridian Athenaeum: Late Returns", art=("dire_maul/props/dm_bookcase", "cave_entrances/ent_door_ae_stair_down"), how="door",
+                                   shut="This bookcase is on hinges. It doesn't move. There's a small brass slot in it, marked Returns.",
+                                   opened="The bookcase has swung open. A card on it says, 'The Late Desk is now being staffed.'"),
+    "Scarlet Monastery: Cathedral": dict(zone="Scarlet Monastery: The Confessional", art=("dungeon_props/gothic_gate", "cave_entrances/ent_door_stairs_down"), how="door",
+                                         shut="There's a narrow door behind the altar. It's been painted over the same red as the wall, more than once.",
+                                         opened="The paint's cracked all the way round the little door, and it's standing open."),
+    "Uldaman": dict(zone="Uldaman: The Empty Cell", art=("sky/props/ab_vault_door", "cave_entrances/ent_door_kharad_vault"), how="door",
+                    shut="It's a Titan door with no handle on this side. On most doors you'd call that a mistake.",
+                    opened="The door with no handle is open. All the lights inside are pointing inwards."),
+    "The Gravity Foundry": dict(zone="The Gravity Foundry: The Upside Floor", art=("undercity/props/uc_floor_grate", "cave_entrances/ent_door_engine_hatch"), how="hole",
+                                shut="There's a hatch in the ceiling with a sign on it. It says, 'Mind Your Head, Then Your Feet.'",
+                                opened="The hatch in the ceiling's open, and your hair's standing up."),
+}
+WING_ZONES = {w["zone"]: run for run, w in WINGS.items()}
+
+
+def doors():
+    """{(map, x, y): run} of the wings' doors, and where each leads (tools/handbuilt_mythic_wings.py holds the spots)."""
+    global _DOORS
+    if _DOORS is None:
+        from tools.handbuilt_mythic_wings import OUTSIDE
+        _DOORS = {(m, x, y): run for run, (m, (x, y), _back) in OUTSIDE.items()}
+    return _DOORS
+
+
+_DOORS = None
+
+
+def _tm(tm=None):
+    if tm is not None:
+        return tm
+    from world.travel_manager import get_travel_manager
+    return get_travel_manager()
+
+
+def has_mythic(run):
+    return run in WINGS
+
+
+def final_boss(run):
+    """The boss whose heroic kill opens a dungeon's mythic: the one who carries its heroic-only item (data/items/heroic_rewards.json)."""
+    from world import atlas
+    from world.heroic import rewards
+    d = next((r for r in atlas.catalogue() if r["run"] == run), None)
+    names = atlas.bosses_for(d, "normal") if d else []
+    only = rewards().get("heroic_only") or {}
+    return next((b for b in names if b in only), names[-1] if names else None)
+
+
+def unlocked(run):
+    from world import atlas
+    b = final_boss(run)
+    return bool(b) and atlas.record().has_killed(b, "heroic")
+
+
+def locked_today(run, clock, tm=None):
+    from world.heroic import day_of
+    return (getattr(_tm(tm), "mythic_locks", None) or {}).get(run) == day_of(clock)
+
+
+def why_not(run, clock, tm=None):
+    """Why a mythic run can't start now, in the words the door shows, or None."""
+    if not has_mythic(run):
+        return "There's no mythic here."
+    if not unlocked(run):
+        return f"Mythic opens here once you've beaten {final_boss(run)} on heroic."
+    if locked_today(run, clock, tm):
+        return "You've run its mythic today. It opens again at the next market day."
+    return None
+
+
+def start(run, clock, tm=None):
+    """Begin a mythic run. -> (ok, message)."""
+    from world.heroic import day_of
+    tm = _tm(tm)
+    no = why_not(run, clock, tm)
+    if no:
+        return False, no
+    if getattr(tm, "mythic_locks", None) is None:
+        tm.mythic_locks = {}
+    tm.mythic_locks[run] = day_of(clock)
+    tm.heroic_run = tm.mythic_run = run
+    tm.mythic_affixes = affixes_of(day_of(clock))
+    return True, f"Mythic {run}: {names_of(tm.mythic_affixes)}. {WINGS[run]['opened']}"
+
+
+def active(zone_name=None):
+    """True on a mythic run, standing where it counts."""
+    try:
+        tm = _tm()
+    except Exception:                                   # noqa: BLE001
+        return False
+    run = getattr(tm, "mythic_run", None)
+    if not run or run != getattr(tm, "heroic_run", None):
+        return False
+    from world.heroic import active as _heroic
+    return _heroic(zone_name)
+
+
+# ------------------------------------------------------------------------------------------- the affixes
+#: three a day: one from each list, all of them the Unmapped's own (world/unmapped/affixes.py), so there's one set of words to learn.
+#: Hollow Chests and Mulgore Dark belong to the Unmapped and stay there.
+POOLS = (("fortified", "tyrannical", "overgrowth", "predators_instinct", "desperate_measures"),
+         ("bursting", "sanguine_rot", "sea_pressure", "mimicry", "last_laugh", "reprisal", "blood_price"),
+         ("parasites", "collector", "gravebound", "soulbound", "witness", "dread"))
+
+
+def affixes_of(day):
+    """The three affixes of a market day: the same for everybody, and never a pair that repeats each other."""
+    from world.unmapped.affixes import CLASHES
+    rng = random.Random(f"mythic {int(day)}")
+    for _ in range(40):
+        pick = [rng.choice(p) for p in POOLS]
+        if not any(frozenset((a, b)) in CLASHES for a in pick for b in pick if a != b):
+            return pick
+    return [p[0] for p in POOLS]
+
+
+def todays(clock):
+    from world.heroic import day_of
+    return affixes_of(day_of(clock))
+
+
+def running():
+    """The affixes of the run you're on, or []."""
+    if not active():
+        return []
+    return list(getattr(_tm(), "mythic_affixes", None) or [])
+
+
+def names_of(affixes):
+    from world.unmapped.affixes import AFFIXES
+    return ", ".join(AFFIXES[a][0] for a in affixes if a in AFFIXES)
+
+
+def words_of(affix):
+    """(name, what it does)."""
+    from world.unmapped.affixes import AFFIXES
+    n, _tier, text = AFFIXES[affix][:3]
+    return n, text
+
+
+_NORM = None
+
+
+def norm(name):
+    """An ordinary boss's own damage dial on mythic (data/balance/mythic_bosses.json, tools/sim_mythic.py --old), so no one of them is a wall."""
+    global _NORM
+    if _NORM is None:
+        import json
+        from pathlib import Path
+        try:
+            _NORM = json.loads((Path(__file__).resolve().parent.parent / "data/balance/mythic_bosses.json").read_text(encoding="utf-8"))["bosses"]
+        except (OSError, ValueError):
+            _NORM = {}
+    return float(_NORM.get(name, 1.0))
+
+
+def factor(monster, what):
+    """What a mythic run multiplies one creature by, on top of its heroic numbers (world/difficulty.factor)."""
+    from world.difficulty import table
+    row = table().get("mythic") or {}
+    boss = bool(getattr(monster, "is_boss", False))
+    f = float((row.get("boss" if boss else "trash") or {}).get(what, 1.0))
+    if boss and what == "damage":
+        f *= norm(getattr(monster, "name", None))
+    today = getattr(monster, "_mythic", None) or ()
+    if ("tyrannical" if boss else "fortified") in today:
+        f *= 1.30 if what == "health" else 1.15
+    return f
+
+
+# ------------------------------------------------------------------------------------------- the doors
+def install_doors(zones):
+    """{name: tilemap}: every wing's door on its old map, with the picture of what shuts it (ui/tilemap_renderer swaps it for the open one on a
+    mythic run, and only then does the door glow). Runs on every launch, after the maps are ready."""
+    for (m, x, y), run in doors().items():
+        tm = zones.get(m)
+        if tm is None or any(lm.get("mythic") for lm in tm.landmarks):
+            continue
+        tm.set_tile(x, y, "portal", "interaction")
+        tm.collision_layer[y][x] = None
+        shut, opened = (f"assets/tiles/{p}.png" for p in WINGS[run]["art"])
+        tm.landmarks.append({"sprite_key": shut, "open_sprite": opened, "mythic": run, "anchor_x": x - 2, "anchor_y": max(0, y - 4),
+                             "width_tiles": 5, "height_tiles": min(5, y + 1), "rotation": 0})
+
+
+def links():
+    """[(zone, x, y, to, tx, ty)] both ways, for world/portal_manager.py."""
+    from tools.handbuilt_mythic_wings import DOOR, OUTSIDE, START
+    out = []
+    for run, (m, door, back) in OUTSIDE.items():
+        w = WINGS[run]["zone"]
+        out += [(m, *door, w, *START[w]), (w, *DOOR[w], m, *back)]
+    return out
+
+
+def door_run(zone_name, x, y):
+    return doors().get((zone_name, x, y))
+
+
+def door_refusal(zone_name, x, y):
+    """The words at a wing's door when it isn't open, or None (an open one, or no wing's door)."""
+    run = door_run(zone_name, x, y)
+    if run is None or active(zone_name):
+        return None
+    return WINGS[run]["shut"]
+
+
+# ------------------------------------------------------------------------------------------- what it pays
+def crowns(count=CROWNS_PER_BOSS):
+    from world.gathering_manager import get_gathering_node_manager
+    mat = get_gathering_node_manager().make_material_instance(CROWN)
+    if mat is not None:
+        mat.quantity = count
+    return mat
+
+
+def mythic_def(item_def, item_level=ITEM_LEVEL):
+    """A mythic boss's drop: the same piece at 73, and always epic."""
+    import copy
+    from world.heroic import heroic_def
+    d = copy.deepcopy(item_def)
+    d.pop("heroic", None)
+    d["rarity"] = "epic"
+    out = heroic_def(d, item_level)
+    out["heroic"] = "mythic"
+    return out

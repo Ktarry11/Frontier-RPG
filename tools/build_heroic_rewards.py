@@ -1172,6 +1172,8 @@ def main():
     subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT,
                    env={**__import__("os").environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)
     lines = Counter(d.get("frontier_line") or "heroic_only" for d in items.values())
+    subprocess.run([sys.executable, str(ROOT / "tools/build_mythic.py"), "--shelf"], check=True, cwd=ROOT,
+                   env={**__import__("os").environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)      # the Mythic line rides on these records
     print(f"{len(items)} items: {lines['frontier']} Frontier epics ({FRONTIER_ILVL}), "
           f"{lines['heroic_only']} heroic-only; {len(QUARTERMASTERS)} quartermasters")
     return 0

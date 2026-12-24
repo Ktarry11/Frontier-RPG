@@ -490,7 +490,7 @@ class CoopPanel:
         from world.raid import raids
         runs = [d["run"] for d in catalogue()]
         rids = list(raids())
-        diffs = ("normal", "heroic", "timewalking")
+        diffs = ("normal", "heroic", "mythic", "timewalking")
         um = ("five", "25", "50", "100")
 
         def rank(k):

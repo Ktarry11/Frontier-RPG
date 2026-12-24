@@ -517,7 +517,10 @@ class VendorScreen(BaseScreen):
 
     def _barter(self):
         """{"currency": id, "name": ..., "prices": {sells id: n}, "default": n}, or None for gold."""
-        return getattr(getattr(self, "vendor", None), "barter", None)
+        b = getattr(getattr(self, "vendor", None), "barter", None)
+        # a line of the shelf can want money of its own: the Frontier Quartermasters' Mythic line takes Crowns (tools/build_mythic.py)
+        own = ((b or {}).get("by_line") or {}).get(getattr(self, "line", None))
+        return {**b, **own} if own else b
 
     def _fmt(self, amount):
         """A buy price as the vendor wants it: coins, or so many of whatever they barter for."""

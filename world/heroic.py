@@ -179,6 +179,8 @@ def start(run, clock, tm=None):
     if locked_today(run, clock, tm):
         return False, f"You've already run heroic {run} today. It opens again at the next market day."
     tm.heroic_locks[run] = day_of(clock)
+    if not hidden_place(run):
+        tm.mythic_run = None
     if hidden_place(run):
         # a dungeon's heroic run you found this place from waits for you to step back into it
         outer = tm.heroic_run if tm.heroic_run and not hidden_place(tm.heroic_run) else getattr(tm, "heroic_outer", None)
@@ -203,6 +205,7 @@ def leave(tm=None):
     tm = tm or _tm()
     tm.heroic_run = None
     tm.heroic_outer = None
+    tm.mythic_run = None
 
 
 def enter_hidden_normally(tm=None):
