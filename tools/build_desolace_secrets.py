@@ -42,6 +42,8 @@ FOUND = {
     "island": ["There's solid ground out here."],
 }
 HINT_RADIUS = 7
+#: maps so open that every hollow they have is worth taking, by something or not
+ANYWHERE = set()
 
 
 def _road_ends(mod):
@@ -85,13 +87,15 @@ def build():
     for zone, (modname, want, level) in MAPS.items():
         mod = importlib.import_module(modname)
         with contextlib.redirect_stdout(io.StringIO()):
-            gen = next(getattr(mod, f) for f in dir(mod) if f.startswith("generate_"))
+            gen = next((getattr(mod, f) for f in dir(mod) if f.startswith("generate_")), None) or mod.generate
             tm = gen()
         cands = [c for c in candidates(tm) if c["kind"] in ("glade", "behind")]
         hinted = sorted((c for c in cands if _hinted(tm, mod, c)), key=lambda c: -c["depth"])
         if len(hinted) < want:          # a wider look before giving up: still by something, just a little further
             hinted += sorted((c for c in cands if c not in hinted and _hinted(tm, mod, c, 11)),
                              key=lambda c: -c["depth"])
+        if len(hinted) < want and zone in ANYWHERE:
+            hinted += sorted((c for c in cands if c not in hinted), key=lambda c: -c["depth"])
         if len(hinted) < want:
             bad.append(f"{zone}: only {len(hinted)} readable spots for {want} caches")
         npcs = set(getattr(mod, "NPC_POSITIONS", {}).values())

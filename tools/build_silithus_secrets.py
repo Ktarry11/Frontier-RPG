@@ -80,8 +80,9 @@ def ways_in(doc, mine):
     return out, None
 
 
-def eggs(secrets):
-    """One hidden seller on each map, standing in a cache's own room."""
+def eggs(secrets, alone=False):
+    """One hidden seller on each map, standing in a cache's own room. Where no room's big enough for two and `alone` is
+    set, the map's last spot is the seller's and holds no cache."""
     from world.zone_keys import zone_key
     path = ROOT / "data/npcs/vendors.json"
     vd = json.loads(path.read_text(encoding="utf-8"))
@@ -89,10 +90,15 @@ def eggs(secrets):
     n = 0
     for zone, (vid, egg) in EGGS.items():
         room = max((s for s in secrets if s["zone"] == zone and s.get("cache") and len(s["area"]) >= 3),
-                   key=lambda s: (len(s["area"]), s["id"]))
-        spot = (room["cache"]["x"], room["cache"]["y"])
-        x, y = max((tuple(t[:2]) for t in room["area"] if tuple(t[:2]) != spot),
-                   key=lambda t: (min(3, abs(t[0] - spot[0]) + abs(t[1] - spot[1])), t))
+                   key=lambda s: (len(s["area"]), s["id"]), default=None)
+        if room is None and alone:
+            room = [s for s in secrets if s["zone"] == zone and s.get("cache")][-1]
+            x, y = room["cache"]["x"], room["cache"]["y"]
+            room["cache"] = None
+        else:
+            spot = (room["cache"]["x"], room["cache"]["y"])
+            x, y = max((tuple(t[:2]) for t in room["area"] if tuple(t[:2]) != spot),
+                       key=lambda t: (min(3, abs(t[0] - spot[0]) + abs(t[1] - spot[1])), t))
         room["vendor"] = vid
         rec = by.get(vid)
         if rec is None:
