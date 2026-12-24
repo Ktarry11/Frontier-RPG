@@ -1262,26 +1262,26 @@ class PortalManager:
                 (100, 164): ("The Cloudbreak", 32, 18),             # back down through the mural: arrive (32,16)
                 (295, 130): ("Lenswatch", 7, 48),                   # over the gangway: arrive (7,46) on the Landing
                 (36, 121): ("Spearhold", 40, 58),                   # into the war camp: arrive (40,56) on the way in
-                (178, 63): ("The Underforge of the First House", 60, 4),  # down the crack in the Sunken Seal (world/raid.py)
+                (178, 63): ("The Underforge of the First House", 75, 6),  # down the crack in the Sunken Seal (world/raid.py)
             },
 
             # The Underforge of the First House, the Celestial raid (tools/handbuilt_underforge.py): the Breach is the
             # hub, the Watch and the Foundry are its wings, and the Storm Heart opens once both are done (raids.json).
             "The Underforge of the First House": {
-                (60, 1): ("The Sunward Crown", 178, 65),                 # back up the seal stair
-                (1, 50): ("The Underforge: The Thanes' Watch", 97, 150),  # west, up the Kharad stair
-                (118, 50): ("The Underforge: The Foundry", 3, 60),        # east, along the glass road
-                (60, 98): ("The Underforge: The Storm Heart", 70, 4),     # south, through the First House's door
+                (75, 0): ("The Sunward Crown", 178, 65),                 # back up the seal stair
+                (0, 70): ("The Underforge: The Thanes' Watch", 135, 166),  # west, up the Kharad stair
+                (149, 70): ("The Underforge: The Foundry", 5, 44),        # east, along the glass road
+                (75, 139): ("The Underforge: The Storm Heart", 80, 6),     # south, through the First House's door
             },
             "The Underforge: The Thanes' Watch": {
-                (99, 150): ("The Underforge of the First House", 3, 50),
+                (141, 166): ("The Underforge of the First House", 5, 70),
             },
             "The Underforge: The Foundry": {
-                (1, 60): ("The Underforge of the First House", 116, 50),
+                (0, 44): ("The Underforge of the First House", 144, 70),
             },
             "The Underforge: The Storm Heart": {
-                (70, 1): ("The Underforge of the First House", 60, 95),
-                (70, 169): ("The Sunward Crown", 178, 65),                # the fast way out, past the Engine
+                (80, 0): ("The Underforge of the First House", 75, 135),
+                (80, 209): ("The Sunward Crown", 178, 65),                # the fast way out, past the Engine
             },
             "Spearhold": {
                 (40, 61): ("The Sunward Crown", 38, 128),           # back out of the camp: arrive (38,126) on the road
