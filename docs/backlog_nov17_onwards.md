@@ -22,7 +22,6 @@ How this file works:
   three doors into different ages that each go deeper, five heroic dungeons at item level 69, seven bosses at 75, and crafting 300-325.
   Kyle's answers and the draft are in `docs/caverns_of_time_brief.md`. Nothing's built yet.
 - **Asked for on 23 Dec 2026**, in this order:
-  2. Crafting fleshed out from 1 to 325.
   3. Moonglade's dungeons (below), then the Caverns of Time.
   4. "look over smoke tests, class balance, skills etc."
   5. "a healthy mix of gear for each class, hand crafted", and "smaller 2 or 3 piece set bonuses".

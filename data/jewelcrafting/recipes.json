@@ -9705,7 +9705,8 @@
         337
       ],
       "source": "drop",
-      "found_on": "Chamberlain Ilveran"
+      "found_on": "Chamberlain Ilveran",
+      "tool": "jewelers_kit"
     },
     "ugp_four_crystal_pendant": {
       "name": "Four-Crystal Pendant",
@@ -9758,7 +9759,8 @@
         295
       ],
       "source": "drop",
-      "found_on": "Curator Threnn"
+      "found_on": "Curator Threnn",
+      "tool": "jewelers_kit"
     },
     "ugp_fly_in_tar_ring": {
       "name": "Fly-in-Tar Ring",
@@ -9808,7 +9810,8 @@
         276,
         281
       ],
-      "source": "trainer"
+      "source": "trainer",
+      "tool": "jewelers_kit"
     },
     "sip_silver_cross_of_here": {
       "name": "Silver Cross of Here",
@@ -9859,7 +9862,8 @@
         311
       ],
       "source": "drop",
-      "found_on": "The Lodger"
+      "found_on": "The Lodger",
+      "tool": "jewelers_kit"
     },
     "sip_ring_of_clear_sand": {
       "name": "Ring of Clear Sand",
@@ -9909,7 +9913,8 @@
         292,
         297
       ],
-      "source": "trainer"
+      "source": "trainer",
+      "tool": "jewelers_kit"
     },
     "fb_three_headed_torc": {
       "name": "Three-Headed Torc",
@@ -10017,6 +10022,2098 @@
       "source": "drop",
       "found_on": "Neyani Gloomwalker, the Unbloomed",
       "raid": "fallen_bluff",
+      "tool": "jewelers_kit"
+    },
+    "fill_string_of_boar_tusks": {
+      "name": "String of Boar Tusks",
+      "inputs": {
+        "setting_necklace_copper": 1,
+        "bar_copper": 1,
+        "gem_azurite": 1
+      },
+      "skill_required": 38,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 11,
+        "rarity": "uncommon",
+        "identity": "hunter",
+        "flavor": "The first thing most hunters make, and most of them still have it.",
+        "fixed_item_level": true,
+        "required_level": 9,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "String of Boar Tusks",
+          "slot": "neck",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 212,
+          "flavor_text": "The first thing most hunters make, and most of them still have it.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      },
+      "skill_range": [
+        38,
+        50,
+        62,
+        74
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_braided_hair_ring": {
+      "name": "Braided Hair Ring",
+      "inputs": {
+        "setting_ring_copper": 1,
+        "bar_copper": 1,
+        "gem_bloodstone": 1
+      },
+      "skill_required": 17,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 6,
+        "rarity": "uncommon",
+        "identity": "hunter",
+        "flavor": "Horsehair and a drop of glue. It fits everybody badly.",
+        "fixed_item_level": true,
+        "required_level": 4,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Braided Hair Ring",
+          "slot": "ring",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 4,
+          "sell_price": 59,
+          "flavor_text": "Horsehair and a drop of glue. It fits everybody badly.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      },
+      "skill_range": [
+        17,
+        29,
+        41,
+        53
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_copper_claw_pendant": {
+      "name": "Copper Claw Pendant",
+      "inputs": {
+        "setting_necklace_copper": 1,
+        "bar_copper": 1,
+        "gem_bloodstone": 1
+      },
+      "skill_required": 17,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_physical",
+        "item_level": 6,
+        "rarity": "uncommon",
+        "identity": "agility",
+        "flavor": "Cut from an offcut and filed until it stopped catching on things.",
+        "fixed_item_level": true,
+        "required_level": 4,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Copper Claw Pendant",
+          "slot": "neck",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 4,
+          "sell_price": 59,
+          "flavor_text": "Cut from an offcut and filed until it stopped catching on things.",
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      },
+      "skill_range": [
+        17,
+        29,
+        41,
+        53
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_scouts_copper_band": {
+      "name": "Scout's Copper Band",
+      "inputs": {
+        "setting_ring_copper": 1,
+        "bar_copper": 1,
+        "gem_azurite": 1
+      },
+      "skill_required": 34,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_physical",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "identity": "agility",
+        "flavor": "There's a notch in it for every road out of the Crossroads.",
+        "fixed_item_level": true,
+        "required_level": 8,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Scout's Copper Band",
+          "slot": "ring",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 8,
+          "sell_price": 174,
+          "flavor_text": "There's a notch in it for every road out of the Crossroads.",
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_ring_21"
+        }
+      },
+      "skill_range": [
+        34,
+        46,
+        58,
+        70
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_malachite_teardrop": {
+      "name": "Malachite Teardrop",
+      "inputs": {
+        "setting_necklace_copper": 1,
+        "bar_copper": 1,
+        "gem_tigerseye": 1
+      },
+      "skill_required": 25,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 8,
+        "rarity": "uncommon",
+        "identity": "starter_caster",
+        "flavor": "A green stone on a bit of wire. You have to start somewhere.",
+        "fixed_item_level": true,
+        "required_level": 6,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Malachite Teardrop",
+          "slot": "neck",
+          "item_level": 8,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 6,
+          "sell_price": 109,
+          "flavor_text": "A green stone on a bit of wire. You have to start somewhere.",
+          "identity": "starter_caster",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      },
+      "skill_range": [
+        25,
+        37,
+        49,
+        61
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_apprentices_focus_ring": {
+      "name": "Apprentice's Focus Ring",
+      "inputs": {
+        "setting_ring_copper": 1,
+        "bar_copper": 1,
+        "gem_bloodstone": 1
+      },
+      "skill_required": 17,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "int_caster",
+        "item_level": 6,
+        "rarity": "uncommon",
+        "identity": "starter_caster",
+        "flavor": "It doesn't do much, but it reminds you to concentrate.",
+        "fixed_item_level": true,
+        "required_level": 4,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Apprentice's Focus Ring",
+          "slot": "ring",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 4,
+          "sell_price": 59,
+          "flavor_text": "It doesn't do much, but it reminds you to concentrate.",
+          "identity": "starter_caster",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        }
+      },
+      "skill_range": [
+        17,
+        29,
+        41,
+        53
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_menders_bead_string": {
+      "name": "Mender's Bead String",
+      "inputs": {
+        "setting_necklace_copper": 1,
+        "bar_copper": 1,
+        "gem_azurite": 1
+      },
+      "skill_required": 34,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "spi_healer",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "identity": "spirit_healer",
+        "flavor": "One bead for every bandage, so you know when you're running out.",
+        "fixed_item_level": true,
+        "required_level": 8,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Mender's Bead String",
+          "slot": "neck",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 8,
+          "sell_price": 174,
+          "flavor_text": "One bead for every bandage, so you know when you're running out.",
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      },
+      "skill_range": [
+        34,
+        46,
+        58,
+        70
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_silverleaf_loop": {
+      "name": "Silverleaf Loop",
+      "inputs": {
+        "setting_ring_copper": 1,
+        "bar_copper": 1,
+        "gem_azurite": 1
+      },
+      "skill_required": 38,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "spi_healer",
+        "item_level": 11,
+        "rarity": "uncommon",
+        "identity": "spirit_healer",
+        "flavor": "It goes green on your finger, and that's how you know it's real.",
+        "fixed_item_level": true,
+        "required_level": 9,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Silverleaf Loop",
+          "slot": "ring",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 212,
+          "flavor_text": "It goes green on your finger, and that's how you know it's real.",
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      },
+      "skill_range": [
+        38,
+        50,
+        62,
+        74
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_warm_river_stone": {
+      "name": "Warm River Stone",
+      "inputs": {
+        "setting_ring_copper": 1,
+        "bar_copper": 1,
+        "gem_bloodstone": 1
+      },
+      "skill_required": 25,
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "stat_template": "spi_healer",
+        "item_level": 8,
+        "rarity": "uncommon",
+        "identity": "spirit_healer",
+        "flavor": "Keep it in your pocket and it stays warm. Nobody knows why.",
+        "fixed_item_level": true,
+        "required_level": 6,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Warm River Stone",
+          "slot": "trinket",
+          "item_level": 8,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 6,
+          "sell_price": 127,
+          "flavor_text": "Keep it in your pocket and it stays warm. Nobody knows why.",
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_jewelry_talisman_05",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 12,
+            "icd": 4,
+            "grant_resource": {
+              "resource": "mana",
+              "amount": 9
+            },
+            "describe": "Your heals have a 12% chance to restore 9 Mana. Can't happen again for 4 turns."
+          }
+        }
+      },
+      "skill_range": [
+        25,
+        37,
+        49,
+        61
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_hammered_copper_sun": {
+      "name": "Hammered Copper Sun",
+      "inputs": {
+        "setting_necklace_copper": 1,
+        "bar_copper": 1,
+        "gem_tigerseye": 1
+      },
+      "skill_required": 25,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_int_hybrid",
+        "item_level": 8,
+        "rarity": "uncommon",
+        "identity": "crusader",
+        "flavor": "A little lopsided, like the smith who made it.",
+        "fixed_item_level": true,
+        "required_level": 6,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Hammered Copper Sun",
+          "slot": "neck",
+          "item_level": 8,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 6,
+          "sell_price": 109,
+          "flavor_text": "A little lopsided, like the smith who made it.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      },
+      "skill_range": [
+        25,
+        37,
+        49,
+        61
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_oathwire_ring": {
+      "name": "Oathwire Ring",
+      "inputs": {
+        "setting_ring_copper": 1,
+        "bar_copper": 1,
+        "gem_azurite": 1
+      },
+      "skill_required": 38,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_int_hybrid",
+        "item_level": 11,
+        "rarity": "uncommon",
+        "identity": "crusader",
+        "flavor": "Two wires twisted together. Pull one and the other gets tighter.",
+        "fixed_item_level": true,
+        "required_level": 9,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Oathwire Ring",
+          "slot": "ring",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 212,
+          "flavor_text": "Two wires twisted together. Pull one and the other gets tighter.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_ring_23"
+        }
+      },
+      "skill_range": [
+        38,
+        50,
+        62,
+        74
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_owl_pellet_charm": {
+      "name": "Owl-Pellet Charm",
+      "inputs": {
+        "setting_necklace_copper": 1,
+        "bar_copper": 1,
+        "gem_azurite": 1
+      },
+      "skill_required": 59,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 16,
+        "rarity": "uncommon",
+        "identity": "hunter",
+        "flavor": "You don't want to know what it's made of, and now you do.",
+        "fixed_item_level": true,
+        "required_level": 14,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Owl-Pellet Charm",
+          "slot": "neck",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 466,
+          "flavor_text": "You don't want to know what it's made of, and now you do.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      },
+      "skill_range": [
+        59,
+        71,
+        83,
+        95
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_bronze_snare_ring": {
+      "name": "Bronze Snare Ring",
+      "inputs": {
+        "setting_ring_silver": 1,
+        "bar_bronze": 1,
+        "gem_garnet": 1
+      },
+      "skill_required": 76,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 20,
+        "rarity": "uncommon",
+        "identity": "hunter",
+        "flavor": "It opens up into a very small trap.",
+        "fixed_item_level": true,
+        "required_level": 18,
+        "armor_type": null,
+        "material_tier": "silver",
+        "item": {
+          "name": "Bronze Snare Ring",
+          "slot": "ring",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 18,
+          "sell_price": 745,
+          "flavor_text": "It opens up into a very small trap.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      },
+      "skill_range": [
+        76,
+        88,
+        100,
+        112
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_lynx_tooth_choker": {
+      "name": "Lynx-Tooth Choker",
+      "inputs": {
+        "setting_necklace_silver": 1,
+        "bar_silver": 1,
+        "gem_garnet": 1
+      },
+      "skill_required": 80,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_physical",
+        "item_level": 21,
+        "rarity": "uncommon",
+        "identity": "agility",
+        "flavor": "The lynx is all right. They shed them.",
+        "fixed_item_level": true,
+        "required_level": 19,
+        "armor_type": null,
+        "material_tier": "silver",
+        "item": {
+          "name": "Lynx-Tooth Choker",
+          "slot": "neck",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 19,
+          "sell_price": 825,
+          "flavor_text": "The lynx is all right. They shed them.",
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      },
+      "skill_range": [
+        80,
+        92,
+        104,
+        116
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_bronze_vow_pendant": {
+      "name": "Bronze Vow Pendant",
+      "inputs": {
+        "setting_necklace_silver": 1,
+        "bar_bronze": 1,
+        "gem_garnet": 1
+      },
+      "skill_required": 67,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_int_hybrid",
+        "item_level": 18,
+        "rarity": "uncommon",
+        "identity": "crusader",
+        "flavor": "The vow's written inside where only you can read it.",
+        "fixed_item_level": true,
+        "required_level": 16,
+        "armor_type": null,
+        "material_tier": "silver",
+        "item": {
+          "name": "Bronze Vow Pendant",
+          "slot": "neck",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 597,
+          "flavor_text": "The vow's written inside where only you can read it.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      },
+      "skill_range": [
+        67,
+        79,
+        91,
+        103
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_signet_of_a_small_order": {
+      "name": "Signet of a Small Order",
+      "inputs": {
+        "setting_ring_silver": 1,
+        "bar_silver": 1,
+        "gem_garnet": 1
+      },
+      "skill_required": 80,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_int_hybrid",
+        "item_level": 21,
+        "rarity": "uncommon",
+        "identity": "crusader",
+        "flavor": "There were six of them. They did their best.",
+        "fixed_item_level": true,
+        "required_level": 19,
+        "armor_type": null,
+        "material_tier": "silver",
+        "item": {
+          "name": "Signet of a Small Order",
+          "slot": "ring",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 0,
+          "required_level": 19,
+          "sell_price": 825,
+          "flavor_text": "There were six of them. They did their best.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_ring_28"
+        }
+      },
+      "skill_range": [
+        80,
+        92,
+        104,
+        116
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_bronze_gorget_plate": {
+      "name": "Bronze Gorget Plate",
+      "inputs": {
+        "setting_necklace_copper": 1,
+        "bar_bronze": 1,
+        "gem_azurite": 1
+      },
+      "skill_required": 50,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_physical",
+        "item_level": 14,
+        "rarity": "uncommon",
+        "identity": "tank_any",
+        "flavor": "It's half a necklace and half a very good idea.",
+        "fixed_item_level": true,
+        "required_level": 12,
+        "armor_type": null,
+        "material_tier": "copper",
+        "item": {
+          "name": "Bronze Gorget Plate",
+          "slot": "neck",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 352,
+          "flavor_text": "It's half a necklace and half a very good idea.",
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      },
+      "skill_range": [
+        50,
+        62,
+        74,
+        86
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_knuckle_duster_band": {
+      "name": "Knuckle-Duster Band",
+      "inputs": {
+        "setting_ring_silver": 1,
+        "bar_silver": 1,
+        "gem_garnet": 1
+      },
+      "skill_required": 80,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_physical",
+        "item_level": 21,
+        "rarity": "uncommon",
+        "identity": "strength",
+        "flavor": "It counts as jewellery if you say it does.",
+        "fixed_item_level": true,
+        "required_level": 19,
+        "armor_type": null,
+        "material_tier": "silver",
+        "item": {
+          "name": "Knuckle-Duster Band",
+          "slot": "ring",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 19,
+          "sell_price": 825,
+          "flavor_text": "It counts as jewellery if you say it does.",
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      },
+      "skill_range": [
+        80,
+        92,
+        104,
+        116
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_wind_serpent_feather_torc": {
+      "name": "Wind Serpent Feather Torc",
+      "inputs": {
+        "setting_necklace_gold": 1,
+        "bar_gold": 1,
+        "gem_carnelian": 1,
+        "mob_sequoia_amber": 1
+      },
+      "skill_required": 131,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 28,
+        "rarity": "rare",
+        "identity": "hunter",
+        "flavor": "They're iridescent, and they rustle when something's about to go wrong.",
+        "fixed_item_level": true,
+        "required_level": 26,
+        "armor_type": null,
+        "material_tier": "gold",
+        "item": {
+          "name": "Wind Serpent Feather Torc",
+          "slot": "neck",
+          "item_level": 28,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 2265,
+          "flavor_text": "They're iridescent, and they rustle when something's about to go wrong.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      },
+      "skill_range": [
+        131,
+        143,
+        155,
+        167
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_silver_falconers_ring": {
+      "name": "Silver Falconer's Ring",
+      "inputs": {
+        "setting_ring_silver": 1,
+        "bar_silver": 1,
+        "gem_lesser_moonstone": 1,
+        "mob_satyr_horn": 1
+      },
+      "skill_required": 111,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 24,
+        "rarity": "uncommon",
+        "identity": "hunter",
+        "flavor": "There's a tiny jess on it, for a very tiny falcon.",
+        "fixed_item_level": true,
+        "required_level": 22,
+        "armor_type": null,
+        "material_tier": "silver",
+        "item": {
+          "name": "Silver Falconer's Ring",
+          "slot": "ring",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 22,
+          "sell_price": 1092,
+          "flavor_text": "There's a tiny jess on it, for a very tiny falcon.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_ring_22"
+        }
+      },
+      "skill_range": [
+        111,
+        123,
+        135,
+        147
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_silver_garrotte_necklace": {
+      "name": "Silver Garrotte Necklace",
+      "inputs": {
+        "setting_necklace_gold": 1,
+        "bar_silver": 1,
+        "gem_carnelian": 1,
+        "mob_sequoia_amber": 1
+      },
+      "skill_required": 146,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_physical",
+        "item_level": 31,
+        "rarity": "rare",
+        "identity": "rogue_crit",
+        "flavor": "It comes off faster than it goes on.",
+        "fixed_item_level": true,
+        "required_level": 29,
+        "armor_type": null,
+        "material_tier": "gold",
+        "item": {
+          "name": "Silver Garrotte Necklace",
+          "slot": "neck",
+          "item_level": 31,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 10,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 29,
+          "sell_price": 2804,
+          "flavor_text": "It comes off faster than it goes on.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      },
+      "skill_range": [
+        146,
+        158,
+        170,
+        182
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_silver_penitents_chain": {
+      "name": "Silver Penitent's Chain",
+      "inputs": {
+        "setting_necklace_gold": 1,
+        "bar_silver": 1,
+        "gem_carnelian": 1,
+        "mob_sequoia_amber": 1
+      },
+      "skill_required": 131,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_int_hybrid",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "identity": "crusader",
+        "flavor": "One link comes off for every debt that's paid.",
+        "fixed_item_level": true,
+        "required_level": 26,
+        "armor_type": null,
+        "material_tier": "gold",
+        "item": {
+          "name": "Silver Penitent's Chain",
+          "slot": "neck",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 1510,
+          "flavor_text": "One link comes off for every debt that's paid.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      },
+      "skill_range": [
+        131,
+        143,
+        155,
+        167
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_ring_of_the_second_oath": {
+      "name": "Ring of the Second Oath",
+      "inputs": {
+        "setting_ring_silver": 1,
+        "bar_silver": 1,
+        "gem_lesser_moonstone": 1,
+        "mob_satyr_horn": 1
+      },
+      "skill_required": 131,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_int_hybrid",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "identity": "crusader",
+        "flavor": "You only need one if you broke the first.",
+        "fixed_item_level": true,
+        "required_level": 26,
+        "armor_type": null,
+        "material_tier": "silver",
+        "item": {
+          "name": "Ring of the Second Oath",
+          "slot": "ring",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 1510,
+          "flavor_text": "You only need one if you broke the first.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_ring_32"
+        }
+      },
+      "skill_range": [
+        131,
+        143,
+        155,
+        167
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_gold_wolfsong_pendant": {
+      "name": "Gold Wolfsong Pendant",
+      "inputs": {
+        "setting_necklace_gold": 1,
+        "bar_gold": 1,
+        "gem_rime_opal": 1,
+        "mob_saltpan_crystal": 1
+      },
+      "skill_required": 197,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 41,
+        "rarity": "rare",
+        "identity": "wildheart",
+        "flavor": "It hums a note you can't hear, and every dog for a mile can.",
+        "fixed_item_level": true,
+        "required_level": 39,
+        "armor_type": null,
+        "material_tier": "gold",
+        "item": {
+          "name": "Gold Wolfsong Pendant",
+          "slot": "neck",
+          "item_level": 41,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 39,
+          "sell_price": 5044,
+          "flavor_text": "It hums a note you can't hear, and every dog for a mile can.",
+          "identity": "wildheart",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      },
+      "skill_range": [
+        197,
+        209,
+        221,
+        233
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_golden_snare_band": {
+      "name": "Golden Snare Band",
+      "inputs": {
+        "setting_ring_gold": 1,
+        "bar_gold": 1,
+        "gem_rime_opal": 1,
+        "mob_witherbark_hex_bead": 1
+      },
+      "skill_required": 182,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "identity": "hunter",
+        "flavor": "It tightens when something's behind you.",
+        "fixed_item_level": true,
+        "required_level": 36,
+        "armor_type": null,
+        "material_tier": "gold",
+        "item": {
+          "name": "Golden Snare Band",
+          "slot": "ring",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 4300,
+          "flavor_text": "It tightens when something's behind you.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_ring_33"
+        }
+      },
+      "skill_range": [
+        182,
+        194,
+        206,
+        218
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_gold_bowstring_choker": {
+      "name": "Gold Bowstring Choker",
+      "inputs": {
+        "setting_necklace_gold": 1,
+        "bar_gold": 1,
+        "gem_rime_opal": 1,
+        "mob_saltpan_crystal": 1
+      },
+      "skill_required": 192,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_physical",
+        "item_level": 40,
+        "rarity": "rare",
+        "identity": "marksman",
+        "flavor": "It's strung with a real one, and it's in tune.",
+        "fixed_item_level": true,
+        "required_level": 38,
+        "armor_type": null,
+        "material_tier": "gold",
+        "item": {
+          "name": "Gold Bowstring Choker",
+          "slot": "neck",
+          "item_level": 40,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "haste": 6
+          },
+          "armor_value": 0,
+          "required_level": 38,
+          "sell_price": 4790,
+          "flavor_text": "It's strung with a real one, and it's in tune.",
+          "identity": "marksman",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      },
+      "skill_range": [
+        192,
+        204,
+        216,
+        228
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_cracked_mana_agate": {
+      "name": "Cracked Mana Agate",
+      "inputs": {
+        "setting_necklace_gold": 1,
+        "bar_gold": 1,
+        "gem_carnelian": 1,
+        "mob_sequoia_amber": 1
+      },
+      "skill_required": 162,
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "stat_template": "int_caster",
+        "item_level": 34,
+        "rarity": "rare",
+        "identity": "caster_crit",
+        "flavor": "It leaks. Stand where you want it to leak.",
+        "fixed_item_level": true,
+        "required_level": 32,
+        "armor_type": null,
+        "material_tier": "gold",
+        "item": {
+          "name": "Cracked Mana Agate",
+          "slot": "trinket",
+          "item_level": 34,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 12,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 3972,
+          "flavor_text": "It leaks. Stand where you want it to leak.",
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_jewelry_talisman_12",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 4,
+            "damage_flat": 74,
+            "school": "arcane",
+            "describe": "Your damaging spells have a 10% chance to strike for 74 Arcane damage. Can't happen again for 4 turns."
+          }
+        }
+      },
+      "skill_range": [
+        162,
+        174,
+        186,
+        198
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_golden_sunburst_collar": {
+      "name": "Golden Sunburst Collar",
+      "inputs": {
+        "setting_necklace_gold": 1,
+        "bar_gold": 1,
+        "gem_rime_opal": 1,
+        "mob_saltpan_crystal": 1
+      },
+      "skill_required": 182,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "identity": "crusader",
+        "flavor": "It throws a circle of light under your chin that hides how tired you are.",
+        "fixed_item_level": true,
+        "required_level": 36,
+        "armor_type": null,
+        "material_tier": "gold",
+        "item": {
+          "name": "Golden Sunburst Collar",
+          "slot": "neck",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 4300,
+          "flavor_text": "It throws a circle of light under your chin that hides how tired you are.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      },
+      "skill_range": [
+        182,
+        194,
+        206,
+        218
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_mountain_sworn_ring": {
+      "name": "Mountain-Sworn Ring",
+      "inputs": {
+        "setting_ring_gold": 1,
+        "bar_gold": 1,
+        "gem_rime_opal": 1,
+        "mob_witherbark_hex_bead": 1
+      },
+      "skill_required": 182,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "identity": "earthen",
+        "flavor": "It's a thin band of gold round a very stubborn bit of granite.",
+        "fixed_item_level": true,
+        "required_level": 36,
+        "armor_type": null,
+        "material_tier": "gold",
+        "item": {
+          "name": "Mountain-Sworn Ring",
+          "slot": "ring",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 4300,
+          "flavor_text": "It's a thin band of gold round a very stubborn bit of granite.",
+          "identity": "earthen",
+          "icon_id": "gear_inv_jewelry_ring_23"
+        }
+      },
+      "skill_range": [
+        182,
+        194,
+        206,
+        218
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_mithril_eagle_eye_torc": {
+      "name": "Mithril Eagle-Eye Torc",
+      "inputs": {
+        "setting_necklace_truesilver": 1,
+        "bar_mithril": 1,
+        "gem_truesilver_zircon": 1,
+        "mob_hatecrest_coral": 1
+      },
+      "skill_required": 247,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 51,
+        "rarity": "rare",
+        "identity": "hunter",
+        "flavor": "There's a lens in the middle, if you know how to hold your head.",
+        "fixed_item_level": true,
+        "required_level": 49,
+        "armor_type": null,
+        "material_tier": "truesilver",
+        "item": {
+          "name": "Mithril Eagle-Eye Torc",
+          "slot": "neck",
+          "item_level": 51,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 7978,
+          "flavor_text": "There's a lens in the middle, if you know how to hold your head.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      },
+      "skill_range": [
+        247,
+        259,
+        271,
+        283
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_thorium_set_hawks_eye": {
+      "name": "Thorium-Set Hawk's Eye",
+      "inputs": {
+        "ug_jungle_tar": 4,
+        "bar_thorium": 2
+      },
+      "skill_required": 247,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 51,
+        "rarity": "rare",
+        "identity": "hunter",
+        "flavor": "The stone's got a slit in it that narrows in the sun.",
+        "fixed_item_level": true,
+        "required_level": 49,
+        "armor_type": null,
+        "material_tier": "thorium",
+        "item": {
+          "name": "Thorium-Set Hawk's Eye",
+          "slot": "ring",
+          "item_level": 51,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 7978,
+          "flavor_text": "The stone's got a slit in it that narrows in the sun.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_ring_22"
+        }
+      },
+      "skill_range": [
+        247,
+        259,
+        271,
+        283
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_mithril_trigger_guard_pendant": {
+      "name": "Mithril Trigger-Guard Pendant",
+      "inputs": {
+        "setting_necklace_mithril": 1,
+        "bar_mithril": 1,
+        "gem_aquamarine": 1,
+        "mob_saltscale_pearl": 1
+      },
+      "skill_required": 232,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_physical",
+        "item_level": 48,
+        "rarity": "rare",
+        "identity": "sharpshooter",
+        "flavor": "It came off a rifle that never missed, or that's what he told the smith.",
+        "fixed_item_level": true,
+        "required_level": 46,
+        "armor_type": null,
+        "material_tier": "mithril",
+        "item": {
+          "name": "Mithril Trigger-Guard Pendant",
+          "slot": "neck",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 5,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 46,
+          "sell_price": 7024,
+          "flavor_text": "It came off a rifle that never missed, or that's what he told the smith.",
+          "identity": "sharpshooter",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      },
+      "skill_range": [
+        232,
+        244,
+        256,
+        268
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_mithril_reckoning_chain": {
+      "name": "Mithril Reckoning Chain",
+      "inputs": {
+        "setting_necklace_mithril": 1,
+        "bar_mithril": 1,
+        "gem_aquamarine": 1,
+        "mob_saltscale_pearl": 1
+      },
+      "skill_required": 212,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_int_hybrid",
+        "item_level": 44,
+        "rarity": "rare",
+        "identity": "crusader_crit",
+        "flavor": "It gets heavier the longer you put things off.",
+        "fixed_item_level": true,
+        "required_level": 42,
+        "armor_type": null,
+        "material_tier": "mithril",
+        "item": {
+          "name": "Mithril Reckoning Chain",
+          "slot": "neck",
+          "item_level": 44,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 6,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 5851,
+          "flavor_text": "It gets heavier the longer you put things off.",
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      },
+      "skill_range": [
+        212,
+        224,
+        236,
+        248
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_ring_of_shared_burdens": {
+      "name": "Ring of Shared Burdens",
+      "inputs": {
+        "setting_ring_truesilver": 1,
+        "bar_truesilver": 1,
+        "gem_black_diamond": 1,
+        "mob_hatecrest_coral": 1
+      },
+      "skill_required": 247,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_int_hybrid",
+        "item_level": 51,
+        "rarity": "rare",
+        "identity": "crusader",
+        "flavor": "It's half of a pair, and you'll feel it when the other one's in trouble.",
+        "fixed_item_level": true,
+        "required_level": 49,
+        "armor_type": null,
+        "material_tier": "truesilver",
+        "item": {
+          "name": "Ring of Shared Burdens",
+          "slot": "ring",
+          "item_level": 51,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 7978,
+          "flavor_text": "It's half of a pair, and you'll feel it when the other one's in trouble.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_ring_28"
+        }
+      },
+      "skill_range": [
+        247,
+        259,
+        271,
+        283
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_shard_of_a_holy_window": {
+      "name": "Shard of a Holy Window",
+      "inputs": {
+        "setting_necklace_truesilver": 1,
+        "bar_truesilver": 1,
+        "gem_black_diamond": 2,
+        "mob_resonant_seam_crystal": 1
+      },
+      "skill_required": 242,
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "stat_template": "str_int_hybrid",
+        "item_level": 50,
+        "rarity": "rare",
+        "identity": "crusader",
+        "flavor": "It's blue, so it was probably the sky.",
+        "fixed_item_level": true,
+        "required_level": 48,
+        "armor_type": null,
+        "material_tier": "truesilver",
+        "item": {
+          "name": "Shard of a Holy Window",
+          "slot": "trinket",
+          "item_level": 50,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 8928,
+          "flavor_text": "It's blue, so it was probably the sky.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_talisman_13",
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 10,
+            "icd": 5,
+            "apply_effect": {
+              "effect_id": "fill_shard_of_a_holy_window",
+              "name": "Shard of a Holy Window",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "on_target": false,
+              "absorb_pct_max_health": 0.05
+            },
+            "describe": "When you're struck you have a 10% chance to absorb 5% of your maximum health for 3 turns. Can't happen again for 5 turns."
+          }
+        }
+      },
+      "skill_range": [
+        242,
+        254,
+        266,
+        278
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_thorium_fang_and_feather": {
+      "name": "Thorium Fang-and-Feather",
+      "inputs": {
+        "setting_necklace_thorium": 1,
+        "bar_thorium": 1,
+        "gem_azure_diamond": 1
+      },
+      "skill_required": 283,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 58,
+        "rarity": "rare",
+        "identity": "wildheart",
+        "flavor": "The wolf and the hawk don't get on, but they both like you.",
+        "fixed_item_level": true,
+        "required_level": 56,
+        "armor_type": null,
+        "material_tier": "thorium",
+        "item": {
+          "name": "Thorium Fang-and-Feather",
+          "slot": "neck",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 10451,
+          "flavor_text": "The wolf and the hawk don't get on, but they both like you.",
+          "identity": "wildheart",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      },
+      "skill_range": [
+        283,
+        295,
+        307,
+        319
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_band_of_the_patient_stalker": {
+      "name": "Band of the Patient Stalker",
+      "inputs": {
+        "si_desert_glass": 4,
+        "bar_thorium": 2
+      },
+      "skill_required": 283,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 58,
+        "rarity": "rare",
+        "identity": "hunter",
+        "flavor": "It doesn't shine. That took a jeweller a week.",
+        "fixed_item_level": true,
+        "required_level": 56,
+        "armor_type": null,
+        "material_tier": "thorium",
+        "item": {
+          "name": "Band of the Patient Stalker",
+          "slot": "ring",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 10451,
+          "flavor_text": "It doesn't shine. That took a jeweller a week.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      },
+      "skill_range": [
+        283,
+        295,
+        307,
+        319
+      ],
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "fill_thorium_vow_keepers_torc": {
+      "name": "Thorium Vow-Keeper's Torc",
+      "inputs": {
+        "setting_necklace_thorium": 1,
+        "bar_thorium": 1,
+        "gem_heartsblood_garnet": 2,
+        "mob_kurgan_grave_gold": 1
+      },
+      "skill_required": 263,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_int_hybrid",
+        "item_level": 54,
+        "rarity": "rare",
+        "identity": "crusader",
+        "flavor": "It doesn't come off. That's the vow.",
+        "fixed_item_level": true,
+        "required_level": 52,
+        "armor_type": null,
+        "material_tier": "thorium",
+        "item": {
+          "name": "Thorium Vow-Keeper's Torc",
+          "slot": "neck",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 8995,
+          "flavor_text": "It doesn't come off. That's the vow.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      },
+      "skill_range": [
+        263,
+        275,
+        287,
+        299
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_ring_of_the_raised_hammer": {
+      "name": "Ring of the Raised Hammer",
+      "inputs": {
+        "si_desert_glass": 4,
+        "bar_thorium": 2
+      },
+      "skill_required": 283,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_int_hybrid",
+        "item_level": 58,
+        "rarity": "rare",
+        "identity": "crusader_crit",
+        "flavor": "It's cold until you've made up your mind.",
+        "fixed_item_level": true,
+        "required_level": 56,
+        "armor_type": null,
+        "material_tier": "thorium",
+        "item": {
+          "name": "Ring of the Raised Hammer",
+          "slot": "ring",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 9,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 10451,
+          "flavor_text": "It's cold until you've made up your mind.",
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_jewelry_ring_23"
+        }
+      },
+      "skill_range": [
+        283,
+        295,
+        307,
+        319
+      ],
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "fill_ember_of_the_first_lantern": {
+      "name": "Ember of the First Lantern",
+      "inputs": {
+        "gem_blue_sapphire": 3,
+        "gem_large_opal": 1,
+        "bar_thorium": 3
+      },
+      "skill_required": 283,
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "stat_template": "str_int_hybrid",
+        "item_level": 58,
+        "rarity": "rare",
+        "identity": "crusader_crit",
+        "flavor": "It's the bit that was left when the lantern broke, and it's still trying to light the room.",
+        "fixed_item_level": true,
+        "required_level": 56,
+        "armor_type": null,
+        "material_tier": "thorium",
+        "item": {
+          "name": "Ember of the First Lantern",
+          "slot": "trinket",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 9,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 12193,
+          "flavor_text": "It's the bit that was left when the lantern broke, and it's still trying to light the room.",
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_jewelry_talisman_01",
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 12,
+            "icd": 3,
+            "damage_flat": 129,
+            "school": "holy",
+            "power": "attack",
+            "describe": "Your attacks have a 12% chance to strike for 129 Holy damage. Can't happen again for 3 turns."
+          }
+        }
+      },
+      "skill_range": [
+        283,
+        295,
+        307,
+        319
+      ],
+      "source": "drop",
       "tool": "jewelers_kit"
     }
   }

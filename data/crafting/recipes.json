@@ -21248,6 +21248,2380 @@
           "source": "drop",
           "found_on": "The Choir of Elders",
           "raid": "fallen_bluff"
+        },
+        "fill_patchwork_trail_cape": {
+          "name": "Patchwork Trail Cape",
+          "inputs": {
+            "bolt_wool": 2,
+            "thread_coarse": 1
+          },
+          "skill_required": 45,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 11,
+            "rarity": "uncommon",
+            "identity": "hunter",
+            "flavor": "Four old cloaks that weren't any good on their own.",
+            "fixed_item_level": true,
+            "required_level": 9,
+            "armor_type": "cloth",
+            "material_tier": "wool",
+            "item": {
+              "name": "Patchwork Trail Cape",
+              "slot": "back",
+              "item_level": 11,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 3
+              },
+              "secondary_stats": {},
+              "armor_value": 8,
+              "required_level": 9,
+              "sell_price": 195,
+              "flavor_text": "Four old cloaks that weren't any good on their own.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_misc_cape_11"
+            }
+          },
+          "skill_range": [
+            45,
+            57,
+            69,
+            81
+          ],
+          "source": "drop"
+        },
+        "fill_razormane_cape": {
+          "name": "Razormane Cape",
+          "inputs": {
+            "bolt_cotton": 2,
+            "thread_coarse": 1
+          },
+          "skill_required": 20,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "agi_physical",
+            "item_level": 6,
+            "rarity": "uncommon",
+            "identity": "agility",
+            "flavor": "It'll turn a thorn, and it smells like the last owner.",
+            "fixed_item_level": true,
+            "required_level": 4,
+            "armor_type": "cloth",
+            "material_tier": "cotton",
+            "item": {
+              "name": "Razormane Cape",
+              "slot": "back",
+              "item_level": 6,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 2
+              },
+              "secondary_stats": {},
+              "armor_value": 4,
+              "required_level": 4,
+              "sell_price": 54,
+              "flavor_text": "It'll turn a thorn, and it smells like the last owner.",
+              "identity": "agility",
+              "icon_id": "gear_inv_misc_cape_16"
+            }
+          },
+          "skill_range": [
+            20,
+            32,
+            44,
+            56
+          ],
+          "source": "trainer"
+        },
+        "fill_pilgrims_road_cloak": {
+          "name": "Pilgrim's Road Cloak",
+          "inputs": {
+            "bolt_wool": 2,
+            "thread_coarse": 1
+          },
+          "skill_required": 40,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_int_hybrid",
+            "item_level": 10,
+            "rarity": "uncommon",
+            "identity": "crusader",
+            "flavor": "Heavy enough to sleep under, and most pilgrims do.",
+            "fixed_item_level": true,
+            "required_level": 8,
+            "armor_type": "cloth",
+            "material_tier": "wool",
+            "item": {
+              "name": "Pilgrim's Road Cloak",
+              "slot": "back",
+              "item_level": 10,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 3
+              },
+              "secondary_stats": {},
+              "armor_value": 7,
+              "required_level": 8,
+              "sell_price": 159,
+              "flavor_text": "Heavy enough to sleep under, and most pilgrims do.",
+              "identity": "crusader",
+              "icon_id": "gear_inv_misc_cape_06"
+            }
+          },
+          "skill_range": [
+            40,
+            52,
+            64,
+            76
+          ],
+          "source": "trainer"
+        },
+        "fill_drovers_hide_cloak": {
+          "name": "Drover's Hide Cloak",
+          "inputs": {
+            "bolt_cotton": 4,
+            "thread_coarse": 1
+          },
+          "skill_required": 30,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_physical",
+            "item_level": 8,
+            "rarity": "uncommon",
+            "identity": "tank_any",
+            "flavor": "Kodo drovers wear them in dust storms. The dust loses.",
+            "fixed_item_level": true,
+            "required_level": 6,
+            "armor_type": "cloth",
+            "material_tier": "cotton",
+            "item": {
+              "name": "Drover's Hide Cloak",
+              "slot": "back",
+              "item_level": 8,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "stamina": 3
+              },
+              "secondary_stats": {},
+              "armor_value": 6,
+              "required_level": 6,
+              "sell_price": 100,
+              "flavor_text": "Kodo drovers wear them in dust storms. The dust loses.",
+              "identity": "tank_any",
+              "icon_id": "gear_inv_misc_cape_06"
+            }
+          },
+          "skill_range": [
+            30,
+            42,
+            54,
+            66
+          ],
+          "source": "trainer"
+        },
+        "fill_linen_scholars_mantle": {
+          "name": "Linen Scholar's Mantle",
+          "inputs": {
+            "bolt_linen": 3,
+            "thread_coarse": 1
+          },
+          "skill_required": 45,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "int_caster",
+            "item_level": 11,
+            "rarity": "uncommon",
+            "identity": "starter_caster",
+            "flavor": "It has a pocket for chalk and a pocket for lunch.",
+            "fixed_item_level": true,
+            "required_level": 9,
+            "armor_type": "cloth",
+            "material_tier": "linen",
+            "item": {
+              "name": "Linen Scholar's Mantle",
+              "slot": "shoulder",
+              "item_level": 11,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 4,
+                "stamina": 2
+              },
+              "secondary_stats": {},
+              "armor_value": 11,
+              "required_level": 9,
+              "sell_price": 283,
+              "flavor_text": "It has a pocket for chalk and a pocket for lunch.",
+              "identity": "starter_caster",
+              "icon_id": "gear_inv_shoulder_28"
+            }
+          },
+          "skill_range": [
+            45,
+            57,
+            69,
+            81
+          ],
+          "source": "drop"
+        },
+        "fill_ink_stained_leggings": {
+          "name": "Ink-Stained Leggings",
+          "inputs": {
+            "bolt_cotton": 3,
+            "thread_coarse": 1
+          },
+          "skill_required": 30,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "int_caster",
+            "item_level": 8,
+            "rarity": "uncommon",
+            "identity": "starter_caster",
+            "flavor": "They were white once. They were white for a whole morning.",
+            "fixed_item_level": true,
+            "required_level": 6,
+            "armor_type": "cloth",
+            "material_tier": "cotton",
+            "item": {
+              "name": "Ink-Stained Leggings",
+              "slot": "legs",
+              "item_level": 8,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 3,
+                "stamina": 2
+              },
+              "secondary_stats": {},
+              "armor_value": 10,
+              "required_level": 6,
+              "sell_price": 181,
+              "flavor_text": "They were white once. They were white for a whole morning.",
+              "identity": "starter_caster",
+              "icon_id": "gear_inv_pants_01"
+            }
+          },
+          "skill_range": [
+            30,
+            42,
+            54,
+            66
+          ],
+          "source": "trainer"
+        },
+        "fill_linen_nurses_capelet": {
+          "name": "Linen Nurse's Capelet",
+          "inputs": {
+            "bolt_linen": 3,
+            "thread_coarse": 1
+          },
+          "skill_required": 40,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "spi_healer",
+            "item_level": 10,
+            "rarity": "uncommon",
+            "identity": "spirit_healer",
+            "flavor": "Boiled so often that it's gone soft.",
+            "fixed_item_level": true,
+            "required_level": 8,
+            "armor_type": "cloth",
+            "material_tier": "linen",
+            "item": {
+              "name": "Linen Nurse's Capelet",
+              "slot": "shoulder",
+              "item_level": 10,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 4,
+                "intellect": 2
+              },
+              "secondary_stats": {},
+              "armor_value": 10,
+              "required_level": 8,
+              "sell_price": 232,
+              "flavor_text": "Boiled so often that it's gone soft.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_inv_shoulder_13"
+            }
+          },
+          "skill_range": [
+            40,
+            52,
+            64,
+            76
+          ],
+          "source": "trainer"
+        },
+        "fill_rolled_linen_cuffs": {
+          "name": "Rolled Linen Cuffs",
+          "inputs": {
+            "bolt_linen": 3,
+            "thread_coarse": 1
+          },
+          "skill_required": 45,
+          "output": {
+            "kind": "armor",
+            "slot": "wrist",
+            "stat_template": "spi_healer",
+            "item_level": 11,
+            "rarity": "uncommon",
+            "identity": "spirit_healer",
+            "flavor": "They unroll into bandages, if it comes to that.",
+            "fixed_item_level": true,
+            "required_level": 9,
+            "armor_type": "cloth",
+            "material_tier": "linen",
+            "item": {
+              "name": "Rolled Linen Cuffs",
+              "slot": "wrist",
+              "item_level": 11,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 3,
+                "intellect": 2
+              },
+              "secondary_stats": {},
+              "armor_value": 9,
+              "required_level": 9,
+              "sell_price": 177,
+              "flavor_text": "They unroll into bandages, if it comes to that.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_inv_bracer_08"
+            }
+          },
+          "skill_range": [
+            45,
+            57,
+            69,
+            81
+          ],
+          "source": "trainer"
+        },
+        "fill_herb_pouch_sash": {
+          "name": "Herb-Pouch Sash",
+          "inputs": {
+            "bolt_cotton": 4,
+            "thread_coarse": 1
+          },
+          "skill_required": 30,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "spi_healer",
+            "item_level": 8,
+            "rarity": "uncommon",
+            "identity": "spirit_healer",
+            "flavor": "Six pouches, and four of them still smell of peacebloom.",
+            "fixed_item_level": true,
+            "required_level": 6,
+            "armor_type": "cloth",
+            "material_tier": "cotton",
+            "item": {
+              "name": "Herb-Pouch Sash",
+              "slot": "waist",
+              "item_level": 8,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 3
+              },
+              "secondary_stats": {},
+              "armor_value": 6,
+              "required_level": 6,
+              "sell_price": 100,
+              "flavor_text": "Six pouches, and four of them still smell of peacebloom.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_inv_belt_35"
+            }
+          },
+          "skill_range": [
+            30,
+            42,
+            54,
+            66
+          ],
+          "source": "trainer"
+        },
+        "fill_ashenvale_leaf_cloak": {
+          "name": "Ashenvale Leaf Cloak",
+          "inputs": {
+            "bolt_hempen": 3,
+            "thread_coarse": 1
+          },
+          "skill_required": 71,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 16,
+            "rarity": "uncommon",
+            "identity": "hunter",
+            "flavor": "The leaves don't fall off until autumn, and then they all do.",
+            "fixed_item_level": true,
+            "required_level": 14,
+            "armor_type": "cloth",
+            "material_tier": "hempen",
+            "item": {
+              "name": "Ashenvale Leaf Cloak",
+              "slot": "back",
+              "item_level": 16,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 2,
+                "intellect": 2
+              },
+              "secondary_stats": {
+                "attack_power": 5
+              },
+              "armor_value": 12,
+              "required_level": 14,
+              "sell_price": 427,
+              "flavor_text": "The leaves don't fall off until autumn, and then they all do.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_misc_cape_11"
+            }
+          },
+          "skill_range": [
+            71,
+            83,
+            95,
+            107
+          ],
+          "source": "trainer"
+        },
+        "fill_alleycat_cloak": {
+          "name": "Alleycat Cloak",
+          "inputs": {
+            "bolt_hempen": 2,
+            "thread_coarse": 1
+          },
+          "skill_required": 61,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "agi_physical",
+            "item_level": 14,
+            "rarity": "uncommon",
+            "identity": "assassin",
+            "flavor": "It's grey on one side and greyer on the other.",
+            "fixed_item_level": true,
+            "required_level": 12,
+            "armor_type": "cloth",
+            "material_tier": "hempen",
+            "item": {
+              "name": "Alleycat Cloak",
+              "slot": "back",
+              "item_level": 14,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {},
+              "secondary_stats": {
+                "attack_power": 6
+              },
+              "armor_value": 10,
+              "required_level": 12,
+              "sell_price": 323,
+              "flavor_text": "It's grey on one side and greyer on the other.",
+              "identity": "assassin",
+              "icon_id": "gear_inv_misc_cape_20"
+            }
+          },
+          "skill_range": [
+            61,
+            73,
+            85,
+            97
+          ],
+          "source": "trainer"
+        },
+        "fill_hospice_blanket_cloak": {
+          "name": "Hospice Blanket Cloak",
+          "inputs": {
+            "bolt_hempen": 2,
+            "thread_coarse": 1
+          },
+          "skill_required": 61,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "spi_healer",
+            "item_level": 14,
+            "rarity": "uncommon",
+            "identity": "spirit_healer",
+            "flavor": "It's been wrapped round a lot of people, and most of them got up again.",
+            "fixed_item_level": true,
+            "required_level": 12,
+            "armor_type": "cloth",
+            "material_tier": "hempen",
+            "item": {
+              "name": "Hospice Blanket Cloak",
+              "slot": "back",
+              "item_level": 14,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 2,
+                "intellect": 2
+              },
+              "secondary_stats": {
+                "healing_power": 4
+              },
+              "armor_value": 10,
+              "required_level": 12,
+              "sell_price": 323,
+              "flavor_text": "It's been wrapped round a lot of people, and most of them got up again.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_inv_misc_cape_13"
+            }
+          },
+          "skill_range": [
+            61,
+            73,
+            85,
+            97
+          ],
+          "source": "drop"
+        },
+        "fill_banner_cloth_drape": {
+          "name": "Banner-Cloth Drape",
+          "inputs": {
+            "bolt_hempen": 4,
+            "thread_coarse": 1
+          },
+          "skill_required": 81,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_int_hybrid",
+            "item_level": 18,
+            "rarity": "uncommon",
+            "identity": "crusader",
+            "flavor": "You can still see half of somebody's lion.",
+            "fixed_item_level": true,
+            "required_level": 16,
+            "armor_type": "cloth",
+            "material_tier": "hempen",
+            "item": {
+              "name": "Banner-Cloth Drape",
+              "slot": "back",
+              "item_level": 18,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 2,
+                "intellect": 2
+              },
+              "secondary_stats": {
+                "attack_power": 6
+              },
+              "armor_value": 13,
+              "required_level": 16,
+              "sell_price": 547,
+              "flavor_text": "You can still see half of somebody's lion.",
+              "identity": "crusader",
+              "icon_id": "gear_inv_misc_cape_09"
+            }
+          },
+          "skill_range": [
+            81,
+            93,
+            105,
+            117
+          ],
+          "source": "drop"
+        },
+        "fill_warg_riders_mantle": {
+          "name": "Warg-Rider's Mantle",
+          "inputs": {
+            "bolt_silk": 4,
+            "thread_coarse": 1
+          },
+          "skill_required": 96,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_physical",
+            "item_level": 21,
+            "rarity": "uncommon",
+            "identity": "strength",
+            "flavor": "Cut short so it doesn't get in the warg's eyes.",
+            "fixed_item_level": true,
+            "required_level": 19,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Warg-Rider's Mantle",
+              "slot": "back",
+              "item_level": 21,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {},
+              "secondary_stats": {
+                "attack_power": 9
+              },
+              "armor_value": 16,
+              "required_level": 19,
+              "sell_price": 756,
+              "flavor_text": "Cut short so it doesn't get in the warg's eyes.",
+              "identity": "strength",
+              "icon_id": "gear_inv_misc_cape_06"
+            }
+          },
+          "skill_range": [
+            96,
+            108,
+            120,
+            132
+          ],
+          "source": "trainer"
+        },
+        "fill_woollen_vigil_mantle": {
+          "name": "Woollen Vigil Mantle",
+          "inputs": {
+            "bolt_hempen": 2,
+            "bolt_wool": 2,
+            "thread_coarse": 1
+          },
+          "skill_required": 91,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "spi_healer",
+            "item_level": 20,
+            "rarity": "uncommon",
+            "identity": "healer",
+            "flavor": "For sitting up with people through the cold part of the night.",
+            "fixed_item_level": true,
+            "required_level": 18,
+            "armor_type": "cloth",
+            "material_tier": "hempen",
+            "item": {
+              "name": "Woollen Vigil Mantle",
+              "slot": "shoulder",
+              "item_level": 20,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {},
+              "secondary_stats": {
+                "healing_power": 13
+              },
+              "armor_value": 21,
+              "required_level": 18,
+              "sell_price": 993,
+              "flavor_text": "For sitting up with people through the cold part of the night.",
+              "identity": "healer",
+              "icon_id": "gear_inv_shoulder_18"
+            }
+          },
+          "skill_range": [
+            91,
+            103,
+            115,
+            127
+          ],
+          "source": "drop"
+        },
+        "fill_well_scrubbed_cuffs": {
+          "name": "Well-Scrubbed Cuffs",
+          "inputs": {
+            "bolt_silk": 4,
+            "thread_coarse": 1
+          },
+          "skill_required": 96,
+          "output": {
+            "kind": "armor",
+            "slot": "wrist",
+            "stat_template": "spi_healer",
+            "item_level": 21,
+            "rarity": "uncommon",
+            "identity": "spirit_healer",
+            "flavor": "Clean hands and clean cuffs, and half the work's done.",
+            "fixed_item_level": true,
+            "required_level": 19,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Well-Scrubbed Cuffs",
+              "slot": "wrist",
+              "item_level": 21,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 3,
+                "intellect": 3
+              },
+              "secondary_stats": {
+                "healing_power": 7
+              },
+              "armor_value": 18,
+              "required_level": 19,
+              "sell_price": 688,
+              "flavor_text": "Clean hands and clean cuffs, and half the work's done.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_inv_bracer_16"
+            }
+          },
+          "skill_range": [
+            96,
+            108,
+            120,
+            132
+          ],
+          "source": "trainer"
+        },
+        "fill_kneeling_trousers": {
+          "name": "Kneeling Trousers",
+          "inputs": {
+            "bolt_silk": 4,
+            "thread_coarse": 1
+          },
+          "skill_required": 96,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "spi_healer",
+            "item_level": 21,
+            "rarity": "uncommon",
+            "identity": "healer",
+            "flavor": "They've got two extra layers at the knee, and you'll be glad of both.",
+            "fixed_item_level": true,
+            "required_level": 19,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Kneeling Trousers",
+              "slot": "legs",
+              "item_level": 21,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 3
+              },
+              "secondary_stats": {
+                "healing_power": 14
+              },
+              "armor_value": 26,
+              "required_level": 19,
+              "sell_price": 1375,
+              "flavor_text": "They've got two extra layers at the knee, and you'll be glad of both.",
+              "identity": "healer",
+              "icon_id": "gear_inv_pants_01"
+            }
+          },
+          "skill_range": [
+            96,
+            108,
+            120,
+            132
+          ],
+          "source": "drop"
+        },
+        "fill_thousand_needles_windcloak": {
+          "name": "Thousand Needles Windcloak",
+          "inputs": {
+            "bolt_silk": 3,
+            "thread_fine": 1
+          },
+          "skill_required": 121,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 26,
+            "rarity": "rare",
+            "identity": "wildheart",
+            "flavor": "It's cut to fill up with wind, so mind the edges.",
+            "fixed_item_level": true,
+            "required_level": 24,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Thousand Needles Windcloak",
+              "slot": "back",
+              "item_level": 26,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 5,
+                "intellect": 4
+              },
+              "secondary_stats": {
+                "attack_power": 9
+              },
+              "armor_value": 26,
+              "required_level": 24,
+              "sell_price": 1777,
+              "flavor_text": "It's cut to fill up with wind, so mind the edges.",
+              "identity": "wildheart",
+              "icon_id": "gear_inv_misc_cape_16"
+            }
+          },
+          "skill_range": [
+            121,
+            133,
+            145,
+            157
+          ],
+          "source": "trainer"
+        },
+        "fill_moonwell_water_bearers_cloak": {
+          "name": "Moonwell Water-Bearer's Cloak",
+          "inputs": {
+            "bolt_wool": 7,
+            "thread_fine": 1,
+            "mob_windshear_quill": 1
+          },
+          "skill_required": 141,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "spi_healer",
+            "item_level": 30,
+            "rarity": "uncommon",
+            "identity": "healer",
+            "flavor": "It's always damp along the hem, and it's always clean.",
+            "fixed_item_level": true,
+            "required_level": 28,
+            "armor_type": "cloth",
+            "material_tier": "wool",
+            "item": {
+              "name": "Moonwell Water-Bearer's Cloak",
+              "slot": "back",
+              "item_level": 30,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {},
+              "secondary_stats": {
+                "healing_power": 14
+              },
+              "armor_value": 23,
+              "required_level": 28,
+              "sell_price": 1600,
+              "flavor_text": "It's always damp along the hem, and it's always clean.",
+              "identity": "healer",
+              "icon_id": "gear_inv_misc_cape_19"
+            }
+          },
+          "skill_range": [
+            141,
+            153,
+            165,
+            177
+          ],
+          "source": "trainer"
+        },
+        "fill_cloak_of_the_long_procession": {
+          "name": "Cloak of the Long Procession",
+          "inputs": {
+            "bolt_silk": 3,
+            "thread_fine": 1
+          },
+          "skill_required": 121,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_int_hybrid",
+            "item_level": 26,
+            "rarity": "uncommon",
+            "identity": "crusader",
+            "flavor": "It's been walked from one end of the Barrens to the other, behind a coffin.",
+            "fixed_item_level": true,
+            "required_level": 24,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Cloak of the Long Procession",
+              "slot": "back",
+              "item_level": 26,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 3,
+                "intellect": 3
+              },
+              "secondary_stats": {
+                "attack_power": 8
+              },
+              "armor_value": 20,
+              "required_level": 24,
+              "sell_price": 1184,
+              "flavor_text": "It's been walked from one end of the Barrens to the other, behind a coffin.",
+              "identity": "crusader",
+              "icon_id": "gear_inv_misc_cape_20"
+            }
+          },
+          "skill_range": [
+            121,
+            133,
+            145,
+            157
+          ],
+          "source": "trainer"
+        },
+        "fill_wall_hangers_drape": {
+          "name": "Wall-Hanger's Drape",
+          "inputs": {
+            "bolt_wool": 7,
+            "thread_fine": 1,
+            "mob_windshear_quill": 1
+          },
+          "skill_required": 141,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_physical",
+            "item_level": 30,
+            "rarity": "rare",
+            "identity": "tank_any",
+            "flavor": "It was a rug. It took a spear for somebody once, so he wears it now.",
+            "fixed_item_level": true,
+            "required_level": 28,
+            "armor_type": "cloth",
+            "material_tier": "wool",
+            "item": {
+              "name": "Wall-Hanger's Drape",
+              "slot": "back",
+              "item_level": 30,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "stamina": 7
+              },
+              "secondary_stats": {
+                "defense_rating": 6,
+                "dodge_rating": 5
+              },
+              "armor_value": 30,
+              "required_level": 28,
+              "sell_price": 2400,
+              "flavor_text": "It was a rug. It took a spear for somebody once, so he wears it now.",
+              "identity": "tank_any",
+              "icon_id": "gear_inv_misc_cape_21"
+            }
+          },
+          "skill_range": [
+            141,
+            153,
+            165,
+            177
+          ],
+          "source": "trainer"
+        },
+        "fill_silkweft_casting_gloves": {
+          "name": "Silkweft Casting Gloves",
+          "inputs": {
+            "bolt_silk": 2,
+            "thread_fine": 1
+          },
+          "skill_required": 111,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "int_caster",
+            "item_level": 24,
+            "rarity": "uncommon",
+            "identity": "caster",
+            "flavor": "The fingertips are bare, because you need to feel the heat.",
+            "fixed_item_level": true,
+            "required_level": 22,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Silkweft Casting Gloves",
+              "slot": "hands",
+              "item_level": 24,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 4
+              },
+              "secondary_stats": {
+                "spell_power": 9
+              },
+              "armor_value": 20,
+              "required_level": 22,
+              "sell_price": 1183,
+              "flavor_text": "The fingertips are bare, because you need to feel the heat.",
+              "identity": "caster",
+              "icon_id": "gear_inv_gauntlets_22"
+            }
+          },
+          "skill_range": [
+            111,
+            123,
+            135,
+            147
+          ],
+          "source": "trainer"
+        },
+        "fill_silkweft_trousers": {
+          "name": "Silkweft Trousers",
+          "inputs": {
+            "bolt_silk": 3,
+            "thread_fine": 1
+          },
+          "skill_required": 131,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "int_caster",
+            "item_level": 28,
+            "rarity": "uncommon",
+            "identity": "caster",
+            "flavor": "They swish. Practise walking until it sounds like you mean it.",
+            "fixed_item_level": true,
+            "required_level": 26,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Silkweft Trousers",
+              "slot": "legs",
+              "item_level": 28,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 7
+              },
+              "secondary_stats": {
+                "spell_power": 15
+              },
+              "armor_value": 35,
+              "required_level": 26,
+              "sell_price": 2516,
+              "flavor_text": "They swish. Practise walking until it sounds like you mean it.",
+              "identity": "caster",
+              "icon_id": "gear_inv_pants_01"
+            }
+          },
+          "skill_range": [
+            131,
+            143,
+            155,
+            167
+          ],
+          "source": "trainer"
+        },
+        "fill_silk_mourners_veil": {
+          "name": "Silk Mourner's Veil",
+          "inputs": {
+            "bolt_silk": 2,
+            "thread_fine": 1
+          },
+          "skill_required": 111,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "spi_healer",
+            "item_level": 24,
+            "rarity": "uncommon",
+            "identity": "healer",
+            "flavor": "You can see everybody through it, and nobody can see you cry.",
+            "fixed_item_level": true,
+            "required_level": 22,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Silk Mourner's Veil",
+              "slot": "head",
+              "item_level": 24,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 3
+              },
+              "secondary_stats": {
+                "healing_power": 13
+              },
+              "armor_value": 25,
+              "required_level": 22,
+              "sell_price": 1456,
+              "flavor_text": "You can see everybody through it, and nobody can see you cry.",
+              "identity": "healer",
+              "icon_id": "gear_inv_helmet_02"
+            }
+          },
+          "skill_range": [
+            111,
+            123,
+            135,
+            147
+          ],
+          "source": "drop"
+        },
+        "fill_silk_pulse_cuffs": {
+          "name": "Silk Pulse Cuffs",
+          "inputs": {
+            "bolt_silk": 3,
+            "thread_fine": 1
+          },
+          "skill_required": 131,
+          "output": {
+            "kind": "armor",
+            "slot": "wrist",
+            "stat_template": "spi_healer",
+            "item_level": 28,
+            "rarity": "uncommon",
+            "identity": "high_healer",
+            "flavor": "They're thin at the wrist so you can feel your own heart, and count by it.",
+            "fixed_item_level": true,
+            "required_level": 26,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Silk Pulse Cuffs",
+              "slot": "wrist",
+              "item_level": 28,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {},
+              "secondary_stats": {
+                "healing_power": 14
+              },
+              "armor_value": 24,
+              "required_level": 26,
+              "sell_price": 1258,
+              "flavor_text": "They're thin at the wrist so you can feel your own heart, and count by it.",
+              "identity": "high_healer",
+              "icon_id": "gear_inv_bracer_05"
+            }
+          },
+          "skill_range": [
+            131,
+            143,
+            155,
+            167
+          ],
+          "source": "trainer"
+        },
+        "fill_midwifes_silk_sash": {
+          "name": "Midwife's Silk Sash",
+          "inputs": {
+            "bolt_silk": 3,
+            "thread_fine": 1
+          },
+          "skill_required": 141,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "spi_healer",
+            "item_level": 30,
+            "rarity": "rare",
+            "identity": "healer",
+            "flavor": "It's been tied and untied in a hurry about two hundred times.",
+            "fixed_item_level": true,
+            "required_level": 28,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Midwife's Silk Sash",
+              "slot": "waist",
+              "item_level": 30,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 4,
+                "intellect": 3
+              },
+              "secondary_stats": {
+                "healing_power": 16
+              },
+              "armor_value": 34,
+              "required_level": 28,
+              "sell_price": 2400,
+              "flavor_text": "It's been tied and untied in a hurry about two hundred times.",
+              "identity": "healer",
+              "icon_id": "gear_inv_belt_21"
+            }
+          },
+          "skill_range": [
+            141,
+            153,
+            165,
+            177
+          ],
+          "source": "drop"
+        },
+        "fill_silk_vigil_skirts": {
+          "name": "Silk Vigil Skirts",
+          "inputs": {
+            "bolt_silk": 3,
+            "thread_fine": 1
+          },
+          "skill_required": 131,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "spi_healer",
+            "item_level": 28,
+            "rarity": "rare",
+            "identity": "healer",
+            "flavor": "They're full enough to hide a cat, and one of them does.",
+            "fixed_item_level": true,
+            "required_level": 26,
+            "armor_type": "cloth",
+            "material_tier": "silk",
+            "item": {
+              "name": "Silk Vigil Skirts",
+              "slot": "legs",
+              "item_level": 28,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 5,
+                "intellect": 4
+              },
+              "secondary_stats": {
+                "healing_power": 22
+              },
+              "armor_value": 45,
+              "required_level": 26,
+              "sell_price": 3774,
+              "flavor_text": "They're full enough to hide a cat, and one of them does.",
+              "identity": "healer",
+              "icon_id": "gear_inv_pants_10"
+            }
+          },
+          "skill_range": [
+            131,
+            143,
+            155,
+            167
+          ],
+          "source": "trainer"
+        },
+        "fill_ward_round_slippers": {
+          "name": "Ward-Round Slippers",
+          "inputs": {
+            "bolt_wool": 7,
+            "thread_fine": 1,
+            "mob_windshear_quill": 1
+          },
+          "skill_required": 141,
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "stat_template": "spi_healer",
+            "item_level": 30,
+            "rarity": "uncommon",
+            "identity": "healer",
+            "flavor": "They know the way in the dark.",
+            "fixed_item_level": true,
+            "required_level": 28,
+            "armor_type": "cloth",
+            "material_tier": "wool",
+            "item": {
+              "name": "Ward-Round Slippers",
+              "slot": "feet",
+              "item_level": 30,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 3
+              },
+              "secondary_stats": {
+                "healing_power": 14
+              },
+              "armor_value": 26,
+              "required_level": 28,
+              "sell_price": 1891,
+              "flavor_text": "They know the way in the dark.",
+              "identity": "healer",
+              "icon_id": "gear_inv_boots_plate_04"
+            }
+          },
+          "skill_range": [
+            141,
+            153,
+            165,
+            177
+          ],
+          "source": "drop"
+        },
+        "fill_feralas_rain_cape": {
+          "name": "Feralas Rain-Cape",
+          "inputs": {
+            "bolt_wool": 8,
+            "thread_fine": 1
+          },
+          "skill_required": 162,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 34,
+            "rarity": "rare",
+            "identity": "hunter",
+            "flavor": "It's oiled on both sides, because it rains from both sides.",
+            "fixed_item_level": true,
+            "required_level": 32,
+            "armor_type": "cloth",
+            "material_tier": "wool",
+            "item": {
+              "name": "Feralas Rain-Cape",
+              "slot": "back",
+              "item_level": 34,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 5,
+                "intellect": 4
+              },
+              "secondary_stats": {
+                "attack_power": 13
+              },
+              "armor_value": 34,
+              "required_level": 32,
+              "sell_price": 3121,
+              "flavor_text": "It's oiled on both sides, because it rains from both sides.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_misc_cape_06"
+            }
+          },
+          "skill_range": [
+            162,
+            174,
+            186,
+            198
+          ],
+          "source": "drop"
+        },
+        "fill_mendicants_gold_thread_cloak": {
+          "name": "Mendicant's Gold-Thread Cloak",
+          "inputs": {
+            "bar_gold": 9,
+            "thread_fine": 1
+          },
+          "skill_required": 192,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "spi_healer",
+            "item_level": 40,
+            "rarity": "rare",
+            "identity": "healer",
+            "flavor": "The gold's only in the mending, and it's been mended a lot.",
+            "fixed_item_level": true,
+            "required_level": 38,
+            "armor_type": "cloth",
+            "material_tier": "gossamer",
+            "item": {
+              "name": "Mendicant's Gold-Thread Cloak",
+              "slot": "back",
+              "item_level": 40,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 5,
+                "intellect": 3
+              },
+              "secondary_stats": {
+                "healing_power": 19
+              },
+              "armor_value": 40,
+              "required_level": 38,
+              "sell_price": 4390,
+              "flavor_text": "The gold's only in the mending, and it's been mended a lot.",
+              "identity": "healer",
+              "icon_id": "gear_inv_misc_cape_09"
+            }
+          },
+          "skill_range": [
+            192,
+            204,
+            216,
+            228
+          ],
+          "source": "trainer"
+        },
+        "fill_drape_of_the_forgiven": {
+          "name": "Drape of the Forgiven",
+          "inputs": {
+            "bolt_wool": 8,
+            "thread_fine": 1
+          },
+          "skill_required": 162,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_int_hybrid",
+            "item_level": 34,
+            "rarity": "rare",
+            "identity": "crusader_crit",
+            "flavor": "It's plain on the outside. The names are on the lining.",
+            "fixed_item_level": true,
+            "required_level": 32,
+            "armor_type": "cloth",
+            "material_tier": "wool",
+            "item": {
+              "name": "Drape of the Forgiven",
+              "slot": "back",
+              "item_level": 34,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 5,
+                "intellect": 3
+              },
+              "secondary_stats": {
+                "attack_power": 9,
+                "crit_chance_physical": 5
+              },
+              "armor_value": 34,
+              "required_level": 32,
+              "sell_price": 3121,
+              "flavor_text": "It's plain on the outside. The names are on the lining.",
+              "identity": "crusader_crit",
+              "icon_id": "gear_inv_misc_cape_11"
+            }
+          },
+          "skill_range": [
+            162,
+            174,
+            186,
+            198
+          ],
+          "source": "trainer"
+        },
+        "fill_red_banner_mantle": {
+          "name": "Red Banner Mantle",
+          "inputs": {
+            "bolt_wool": 8,
+            "thread_fine": 1
+          },
+          "skill_required": 162,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_physical",
+            "item_level": 34,
+            "rarity": "rare",
+            "identity": "strength_crit",
+            "flavor": "It was carried at the front of three charges and it came back from all of them.",
+            "fixed_item_level": true,
+            "required_level": 32,
+            "armor_type": "cloth",
+            "material_tier": "wool",
+            "item": {
+              "name": "Red Banner Mantle",
+              "slot": "back",
+              "item_level": 34,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "strength": 5
+              },
+              "secondary_stats": {
+                "attack_power": 10,
+                "crit_chance_physical": 5
+              },
+              "armor_value": 34,
+              "required_level": 32,
+              "sell_price": 3121,
+              "flavor_text": "It was carried at the front of three charges and it came back from all of them.",
+              "identity": "strength_crit",
+              "icon_id": "gear_inv_misc_cape_11"
+            }
+          },
+          "skill_range": [
+            162,
+            174,
+            186,
+            198
+          ],
+          "source": "drop"
+        },
+        "fill_mageweave_comforter": {
+          "name": "Mageweave Comforter",
+          "inputs": {
+            "bolt_mageweave": 5,
+            "thread_fine": 1
+          },
+          "skill_required": 192,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "spi_healer",
+            "item_level": 40,
+            "rarity": "rare",
+            "identity": "healer",
+            "flavor": "It's exactly as heavy as an arm round your shoulders.",
+            "fixed_item_level": true,
+            "required_level": 38,
+            "armor_type": "cloth",
+            "material_tier": "emberweave",
+            "item": {
+              "name": "Mageweave Comforter",
+              "slot": "shoulder",
+              "item_level": 40,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 6,
+                "intellect": 5
+              },
+              "secondary_stats": {
+                "healing_power": 26
+              },
+              "armor_value": 55,
+              "required_level": 38,
+              "sell_price": 6386,
+              "flavor_text": "It's exactly as heavy as an arm round your shoulders.",
+              "identity": "healer",
+              "icon_id": "gear_inv_shoulder_09"
+            }
+          },
+          "skill_range": [
+            192,
+            204,
+            216,
+            228
+          ],
+          "source": "trainer"
+        },
+        "fill_mageweave_sash_of_patience": {
+          "name": "Mageweave Sash of Patience",
+          "inputs": {
+            "bolt_mageweave": 8,
+            "thread_fine": 1
+          },
+          "skill_required": 162,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "spi_healer",
+            "item_level": 34,
+            "rarity": "rare",
+            "identity": "high_healer",
+            "flavor": "It takes a long time to tie, and that's what it's for.",
+            "fixed_item_level": true,
+            "required_level": 32,
+            "armor_type": "cloth",
+            "material_tier": "wool",
+            "item": {
+              "name": "Mageweave Sash of Patience",
+              "slot": "waist",
+              "item_level": 34,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 4,
+                "spirit": 3
+              },
+              "secondary_stats": {
+                "healing_power": 19
+              },
+              "armor_value": 38,
+              "required_level": 32,
+              "sell_price": 3121,
+              "flavor_text": "It takes a long time to tie, and that's what it's for.",
+              "identity": "high_healer",
+              "icon_id": "gear_inv_belt_16"
+            }
+          },
+          "skill_range": [
+            162,
+            174,
+            186,
+            198
+          ],
+          "source": "trainer"
+        },
+        "fill_mageweave_almoners_skirts": {
+          "name": "Mageweave Almoner's Skirts",
+          "inputs": {
+            "bolt_mageweave": 7,
+            "thread_fine": 1,
+            "mob_barrow_dust": 1
+          },
+          "skill_required": 172,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "spi_healer",
+            "item_level": 36,
+            "rarity": "rare",
+            "identity": "healer",
+            "flavor": "They're warm, they're quiet and they're full of peppermints.",
+            "fixed_item_level": true,
+            "required_level": 34,
+            "armor_type": "cloth",
+            "material_tier": "frostweave",
+            "item": {
+              "name": "Mageweave Almoner's Skirts",
+              "slot": "legs",
+              "item_level": 36,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 6,
+                "intellect": 5
+              },
+              "secondary_stats": {
+                "healing_power": 28
+              },
+              "armor_value": 59,
+              "required_level": 34,
+              "sell_price": 6398,
+              "flavor_text": "They're warm, they're quiet and they're full of peppermints.",
+              "identity": "healer",
+              "icon_id": "gear_inv_pants_01"
+            }
+          },
+          "skill_range": [
+            172,
+            184,
+            196,
+            208
+          ],
+          "source": "drop"
+        },
+        "fill_cloak_of_the_falling_hawk": {
+          "name": "Cloak of the Falling Hawk",
+          "inputs": {
+            "bolt_bloodsilk": 4,
+            "thread_silken": 1,
+            "mob_gorilla_mane": 1
+          },
+          "skill_required": 247,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 51,
+            "rarity": "rare",
+            "identity": "wildheart",
+            "flavor": "It snaps open when you jump. It won't save you, but it looks tremendous.",
+            "fixed_item_level": true,
+            "required_level": 49,
+            "armor_type": "cloth",
+            "material_tier": "bloodsilk",
+            "item": {
+              "name": "Cloak of the Falling Hawk",
+              "slot": "back",
+              "item_level": 51,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 9,
+                "intellect": 8
+              },
+              "secondary_stats": {
+                "attack_power": 17
+              },
+              "armor_value": 51,
+              "required_level": 49,
+              "sell_price": 7313,
+              "flavor_text": "It snaps open when you jump. It won't save you, but it looks tremendous.",
+              "identity": "wildheart",
+              "icon_id": "gear_inv_misc_cape_16"
+            }
+          },
+          "skill_range": [
+            247,
+            259,
+            271,
+            283
+          ],
+          "source": "trainer"
+        },
+        "fill_shroud_of_the_last_sermon": {
+          "name": "Shroud of the Last Sermon",
+          "inputs": {
+            "bolt_bloodsilk": 4,
+            "thread_silken": 1,
+            "mob_gorilla_mane": 1
+          },
+          "skill_required": 247,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_int_hybrid",
+            "item_level": 51,
+            "rarity": "rare",
+            "identity": "crusader",
+            "flavor": "He didn't finish it. You can, if you like.",
+            "fixed_item_level": true,
+            "required_level": 49,
+            "armor_type": "cloth",
+            "material_tier": "bloodsilk",
+            "item": {
+              "name": "Shroud of the Last Sermon",
+              "slot": "back",
+              "item_level": 51,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 8,
+                "intellect": 8
+              },
+              "secondary_stats": {
+                "attack_power": 18
+              },
+              "armor_value": 51,
+              "required_level": 49,
+              "sell_price": 7313,
+              "flavor_text": "He didn't finish it. You can, if you like.",
+              "identity": "crusader",
+              "icon_id": "gear_inv_misc_cape_02"
+            }
+          },
+          "skill_range": [
+            247,
+            259,
+            271,
+            283
+          ],
+          "source": "drop"
+        },
+        "fill_siegebreakers_hide": {
+          "name": "Siegebreaker's Hide",
+          "inputs": {
+            "bolt_bloodsilk": 7,
+            "thread_silken": 1
+          },
+          "skill_required": 242,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_physical",
+            "item_level": 50,
+            "rarity": "rare",
+            "identity": "tank_any",
+            "flavor": "It's from something that was hard to kill, and it's still trying.",
+            "fixed_item_level": true,
+            "required_level": 48,
+            "armor_type": "cloth",
+            "material_tier": "bloodsilk",
+            "item": {
+              "name": "Siegebreaker's Hide",
+              "slot": "back",
+              "item_level": 50,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "stamina": 14
+              },
+              "secondary_stats": {
+                "defense_rating": 9,
+                "dodge_rating": 6
+              },
+              "armor_value": 50,
+              "required_level": 48,
+              "sell_price": 7015,
+              "flavor_text": "It's from something that was hard to kill, and it's still trying.",
+              "identity": "tank_any",
+              "icon_id": "gear_inv_misc_cape_22"
+            }
+          },
+          "skill_range": [
+            242,
+            254,
+            266,
+            278
+          ],
+          "source": "drop"
+        },
+        "fill_runecloth_starchart_cuffs": {
+          "name": "Runecloth Starchart Cuffs",
+          "inputs": {
+            "bolt_runecloth": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 247,
+          "output": {
+            "kind": "armor",
+            "slot": "wrist",
+            "stat_template": "int_caster",
+            "item_level": 51,
+            "rarity": "rare",
+            "identity": "caster_crit",
+            "flavor": "Tonight's sky is on the left one, and tomorrow's is on the right.",
+            "fixed_item_level": true,
+            "required_level": 49,
+            "armor_type": "cloth",
+            "material_tier": "bloodsilk",
+            "item": {
+              "name": "Runecloth Starchart Cuffs",
+              "slot": "wrist",
+              "item_level": 51,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 5
+              },
+              "secondary_stats": {
+                "spell_power": 21,
+                "crit_chance_spell": 9
+              },
+              "armor_value": 57,
+              "required_level": 49,
+              "sell_price": 6648,
+              "flavor_text": "Tonight's sky is on the left one, and tomorrow's is on the right.",
+              "identity": "caster_crit",
+              "icon_id": "gear_inv_bracer_16"
+            }
+          },
+          "skill_range": [
+            247,
+            259,
+            271,
+            283
+          ],
+          "source": "trainer"
+        },
+        "fill_runecloth_halo_band": {
+          "name": "Runecloth Halo-Band",
+          "inputs": {
+            "bolt_runecloth": 6,
+            "thread_silken": 1,
+            "mob_thunderhawk_quill": 1
+          },
+          "skill_required": 222,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "spi_healer",
+            "item_level": 46,
+            "rarity": "rare",
+            "identity": "healer",
+            "flavor": "It glows a bit when you're thinking about somebody else.",
+            "fixed_item_level": true,
+            "required_level": 44,
+            "armor_type": "cloth",
+            "material_tier": "shadowsilk",
+            "item": {
+              "name": "Runecloth Halo-Band",
+              "slot": "head",
+              "item_level": 46,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 7,
+                "intellect": 5
+              },
+              "secondary_stats": {
+                "healing_power": 31
+              },
+              "armor_value": 63,
+              "required_level": 44,
+              "sell_price": 8564,
+              "flavor_text": "It glows a bit when you're thinking about somebody else.",
+              "identity": "healer",
+              "icon_id": "gear_inv_helmet_19"
+            }
+          },
+          "skill_range": [
+            222,
+            234,
+            246,
+            258
+          ],
+          "source": "drop"
+        },
+        "fill_runecloth_dove_mantle": {
+          "name": "Runecloth Dove Mantle",
+          "inputs": {
+            "bolt_runecloth": 5,
+            "thread_silken": 1,
+            "mob_veinlight_mote": 1
+          },
+          "skill_required": 222,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "spi_healer",
+            "item_level": 46,
+            "rarity": "rare",
+            "identity": "high_healer",
+            "flavor": "The feathers are sewn so they lift when you raise your hands.",
+            "fixed_item_level": true,
+            "required_level": 44,
+            "armor_type": "cloth",
+            "material_tier": "shadowsilk",
+            "item": {
+              "name": "Runecloth Dove Mantle",
+              "slot": "shoulder",
+              "item_level": 46,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 7,
+                "spirit": 5
+              },
+              "secondary_stats": {
+                "healing_power": 31
+              },
+              "armor_value": 63,
+              "required_level": 44,
+              "sell_price": 8564,
+              "flavor_text": "The feathers are sewn so they lift when you raise your hands.",
+              "identity": "high_healer",
+              "icon_id": "gear_inv_shoulder_18"
+            }
+          },
+          "skill_range": [
+            222,
+            234,
+            246,
+            258
+          ],
+          "source": "drop"
+        },
+        "fill_runecloth_gentle_hands": {
+          "name": "Runecloth Gentle Hands",
+          "inputs": {
+            "bolt_runecloth": 10,
+            "thread_silken": 1,
+            "mob_silkwood_thread": 1
+          },
+          "skill_required": 212,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "spi_healer",
+            "item_level": 44,
+            "rarity": "rare",
+            "identity": "healer",
+            "flavor": "They're softer than yours are, by now.",
+            "fixed_item_level": true,
+            "required_level": 42,
+            "armor_type": "cloth",
+            "material_tier": "thistledown",
+            "item": {
+              "name": "Runecloth Gentle Hands",
+              "slot": "hands",
+              "item_level": 44,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 5,
+                "intellect": 5
+              },
+              "secondary_stats": {
+                "healing_power": 23
+              },
+              "armor_value": 49,
+              "required_level": 42,
+              "sell_price": 6338,
+              "flavor_text": "They're softer than yours are, by now.",
+              "identity": "healer",
+              "icon_id": "gear_inv_gauntlets_32"
+            }
+          },
+          "skill_range": [
+            212,
+            224,
+            236,
+            248
+          ],
+          "source": "drop"
+        },
+        "fill_runecloth_prayer_knot_sash": {
+          "name": "Runecloth Prayer-Knot Sash",
+          "inputs": {
+            "bolt_runecloth": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 247,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "spi_healer",
+            "item_level": 51,
+            "rarity": "rare",
+            "identity": "spirit_healer",
+            "flavor": "There's a knot for everybody who asked, and it's getting long.",
+            "fixed_item_level": true,
+            "required_level": 49,
+            "armor_type": "cloth",
+            "material_tier": "starweave",
+            "item": {
+              "name": "Runecloth Prayer-Knot Sash",
+              "slot": "waist",
+              "item_level": 51,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 9,
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "healing_power": 21
+              },
+              "armor_value": 57,
+              "required_level": 49,
+              "sell_price": 7313,
+              "flavor_text": "There's a knot for everybody who asked, and it's getting long.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_inv_belt_33"
+            }
+          },
+          "skill_range": [
+            247,
+            259,
+            271,
+            283
+          ],
+          "source": "trainer"
+        },
+        "fill_cloak_of_a_hundred_territories": {
+          "name": "Cloak of a Hundred Territories",
+          "inputs": {
+            "bolt_imperial_silk": 4,
+            "thread_silken": 1,
+            "mob_hookwright_seamwire": 1
+          },
+          "skill_required": 288,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 59,
+            "rarity": "rare",
+            "identity": "hunter",
+            "flavor": "Something from every hunting ground's been stitched along the hem.",
+            "fixed_item_level": true,
+            "required_level": 57,
+            "armor_type": "cloth",
+            "material_tier": "imperial_silk",
+            "item": {
+              "name": "Cloak of a Hundred Territories",
+              "slot": "back",
+              "item_level": 59,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 8,
+                "intellect": 6
+              },
+              "secondary_stats": {
+                "attack_power": 24
+              },
+              "armor_value": 59,
+              "required_level": 57,
+              "sell_price": 9930,
+              "flavor_text": "Something from every hunting ground's been stitched along the hem.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_misc_cape_19"
+            }
+          },
+          "skill_range": [
+            288,
+            300,
+            312,
+            324
+          ],
+          "source": "trainer"
+        },
+        "fill_cloak_of_the_third_shadow": {
+          "name": "Cloak of the Third Shadow",
+          "inputs": {
+            "bolt_felcloth": 8,
+            "thread_silken": 1,
+            "mob_gorilla_mane": 1
+          },
+          "skill_required": 263,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "agi_physical",
+            "item_level": 54,
+            "rarity": "rare",
+            "identity": "rogue_crit",
+            "flavor": "You've got the one, and it's got the other two.",
+            "fixed_item_level": true,
+            "required_level": 52,
+            "armor_type": "cloth",
+            "material_tier": "felcloth",
+            "item": {
+              "name": "Cloak of the Third Shadow",
+              "slot": "back",
+              "item_level": 54,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 7
+              },
+              "secondary_stats": {
+                "attack_power": 18,
+                "crit_chance_physical": 7
+              },
+              "armor_value": 54,
+              "required_level": 52,
+              "sell_price": 8245,
+              "flavor_text": "You've got the one, and it's got the other two.",
+              "identity": "rogue_crit",
+              "icon_id": "gear_inv_misc_cape_12"
+            }
+          },
+          "skill_range": [
+            263,
+            275,
+            287,
+            299
+          ],
+          "source": "trainer"
+        },
+        "fill_conquerors_torn_standard": {
+          "name": "Conqueror's Torn Standard",
+          "inputs": {
+            "bolt_imperial_silk": 4,
+            "thread_silken": 1,
+            "mob_hookwright_seamwire": 1
+          },
+          "skill_required": 288,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_physical",
+            "item_level": 59,
+            "rarity": "rare",
+            "identity": "warblade",
+            "flavor": "It isn't his. That's why he wears it.",
+            "fixed_item_level": true,
+            "required_level": 57,
+            "armor_type": "cloth",
+            "material_tier": "imperial_silk",
+            "item": {
+              "name": "Conqueror's Torn Standard",
+              "slot": "back",
+              "item_level": 59,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "strength": 6
+              },
+              "secondary_stats": {
+                "attack_power": 20,
+                "crit_chance_physical": 6,
+                "hit_rating": 5
+              },
+              "armor_value": 59,
+              "required_level": 57,
+              "sell_price": 9930,
+              "flavor_text": "It isn't his. That's why he wears it.",
+              "identity": "warblade",
+              "icon_id": "gear_inv_misc_cape_04"
+            }
+          },
+          "skill_range": [
+            288,
+            300,
+            312,
+            324
+          ],
+          "source": "trainer"
+        },
+        "fill_mantle_of_the_unasked_prayer": {
+          "name": "Mantle of the Unasked Prayer",
+          "inputs": {
+            "si_smoke_wing": 8,
+            "bolt_soulcloth": 5,
+            "thread_silken": 2
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "str_int_hybrid",
+            "item_level": 66,
+            "rarity": "rare",
+            "identity": "crusader_crit",
+            "flavor": "Somebody said one for you once, and never told you.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "material_tier": "soulcloth",
+            "item": {
+              "name": "Mantle of the Unasked Prayer",
+              "slot": "back",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 12,
+                "intellect": 6
+              },
+              "secondary_stats": {
+                "attack_power": 30,
+                "crit_chance_physical": 8
+              },
+              "armor_value": 85,
+              "required_level": 60,
+              "sell_price": 12567,
+              "flavor_text": "Somebody said one for you once, and never told you.",
+              "identity": "crusader_crit",
+              "icon_id": "gear_inv_misc_cape_21"
+            }
+          },
+          "skill_range": [
+            305,
+            317,
+            329,
+            341
+          ],
+          "source": "trainer"
+        },
+        "fill_slippers_of_the_long_night_ward": {
+          "name": "Slippers of the Long Night Ward",
+          "inputs": {
+            "bolt_imperial_silk": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "identity": "high_healer",
+            "flavor": "They've walked a thousand miles, and all of it was one corridor.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "material_tier": "imperial_silk",
+            "item": {
+              "name": "Slippers of the Long Night Ward",
+              "slot": "feet",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 10,
+                "spirit": 9
+              },
+              "secondary_stats": {
+                "healing_power": 46
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 14852,
+              "flavor_text": "They've walked a thousand miles, and all of it was one corridor.",
+              "identity": "high_healer",
+              "icon_id": "gear_inv_boots_05"
+            }
+          },
+          "skill_range": [
+            305,
+            317,
+            329,
+            341
+          ],
+          "source": "drop"
         }
       }
     },
@@ -38399,6 +40773,1889 @@
           "source": "drop",
           "found_on": "Oroken, the Strung Shaman",
           "raid": "fallen_bluff"
+        },
+        "fill_crackling_quillstone": {
+          "name": "Crackling Quillstone",
+          "inputs": {
+            "component_string": 1,
+            "plank_ashwood": 3,
+            "glue": 1,
+            "stick_green": 1
+          },
+          "skill_required": 45,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 11,
+            "rarity": "uncommon",
+            "identity": "hunter",
+            "flavor": "Pulled out of a quilboar totem. It still spits when it's annoyed.",
+            "fixed_item_level": true,
+            "required_level": 9,
+            "armor_type": null,
+            "material_tier": "ashwood",
+            "item": {
+              "name": "Crackling Quillstone",
+              "slot": "trinket",
+              "item_level": 11,
+              "rarity": "uncommon",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 3
+              },
+              "secondary_stats": {},
+              "armor_value": 0,
+              "required_level": 9,
+              "sell_price": 248,
+              "flavor_text": "Pulled out of a quilboar totem. It still spits when it's annoyed.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_jewelry_talisman_07",
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 12,
+                "icd": 3,
+                "damage_flat": 21,
+                "school": "nature",
+                "power": "attack",
+                "describe": "Your attacks have a 12% chance to strike for 21 Nature damage. Can't happen again for 3 turns."
+              }
+            }
+          },
+          "skill_range": [
+            45,
+            57,
+            69,
+            81
+          ],
+          "source": "drop"
+        },
+        "fill_bottled_birdsong": {
+          "name": "Bottled Birdsong",
+          "inputs": {
+            "plank_ironbark": 8,
+            "stick_seasoned": 1,
+            "glue": 1
+          },
+          "skill_required": 96,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 21,
+            "rarity": "uncommon",
+            "identity": "hunter",
+            "flavor": "Take the cork out for a moment, and put it back before it's all gone.",
+            "fixed_item_level": true,
+            "required_level": 19,
+            "armor_type": null,
+            "material_tier": "ironbark",
+            "item": {
+              "name": "Bottled Birdsong",
+              "slot": "trinket",
+              "item_level": 21,
+              "rarity": "uncommon",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {},
+              "secondary_stats": {
+                "attack_power": 9
+              },
+              "armor_value": 0,
+              "required_level": 19,
+              "sell_price": 963,
+              "flavor_text": "Take the cork out for a moment, and put it back before it's all gone.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_jewelry_talisman_12",
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 12,
+                "icd": 4,
+                "grant_resource": {
+                  "resource": "mana",
+                  "amount": 28
+                },
+                "describe": "Your attacks have a 12% chance to restore 28 Mana. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            96,
+            108,
+            120,
+            132
+          ],
+          "source": "drop"
+        },
+        "fill_pressed_mageroyal_locket": {
+          "name": "Pressed Mageroyal Locket",
+          "inputs": {
+            "plank_ironbark": 8,
+            "stick_seasoned": 1,
+            "glue": 1
+          },
+          "skill_required": 96,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "spi_healer",
+            "item_level": 21,
+            "rarity": "uncommon",
+            "identity": "healer",
+            "flavor": "Open it and breathe in, and try not to sneeze.",
+            "fixed_item_level": true,
+            "required_level": 19,
+            "armor_type": null,
+            "material_tier": "ironbark",
+            "item": {
+              "name": "Pressed Mageroyal Locket",
+              "slot": "trinket",
+              "item_level": 21,
+              "rarity": "uncommon",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {},
+              "secondary_stats": {
+                "healing_power": 10
+              },
+              "armor_value": 0,
+              "required_level": 19,
+              "sell_price": 963,
+              "flavor_text": "Open it and breathe in, and try not to sneeze.",
+              "identity": "healer",
+              "icon_id": "gear_inv_jewelry_talisman_05",
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 12,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "fill_pressed_mageroyal_locket",
+                  "name": "Pressed Mageroyal Locket",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "healing_power": 17
+                  },
+                  "on_target": false
+                },
+                "describe": "Your heals have a 12% chance to raise your Healing Power by 17 for 3 turns. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            96,
+            108,
+            120,
+            132
+          ],
+          "source": "drop"
+        },
+        "fill_splinter_of_a_broken_hammer": {
+          "name": "Splinter of a Broken Hammer",
+          "inputs": {
+            "plank_oakheart": 3,
+            "fiber_supple": 2,
+            "herb_kingsblood": 1,
+            "glue": 1
+          },
+          "skill_required": 61,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_int_hybrid",
+            "item_level": 14,
+            "rarity": "uncommon",
+            "identity": "crusader",
+            "flavor": "It still wants to hit things.",
+            "fixed_item_level": true,
+            "required_level": 12,
+            "armor_type": null,
+            "material_tier": "ironbark",
+            "item": {
+              "name": "Splinter of a Broken Hammer",
+              "slot": "trinket",
+              "item_level": 14,
+              "rarity": "uncommon",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 2,
+                "intellect": 2
+              },
+              "secondary_stats": {
+                "attack_power": 4
+              },
+              "armor_value": 0,
+              "required_level": 12,
+              "sell_price": 411,
+              "flavor_text": "It still wants to hit things.",
+              "identity": "crusader",
+              "icon_id": "gear_inv_jewelry_talisman_12",
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 12,
+                "icd": 3,
+                "damage_flat": 28,
+                "school": "holy",
+                "power": "attack",
+                "describe": "Your attacks have a 12% chance to strike for 28 Holy damage. Can't happen again for 3 turns."
+              }
+            }
+          },
+          "skill_range": [
+            61,
+            73,
+            85,
+            97
+          ],
+          "source": "trainer"
+        },
+        "fill_thunderhawk_pinion": {
+          "name": "Thunderhawk Pinion",
+          "inputs": {
+            "plank_ironbark": 8,
+            "stick_hardened": 1,
+            "glue": 1
+          },
+          "skill_required": 121,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 26,
+            "rarity": "uncommon",
+            "identity": "hunter",
+            "flavor": "Point it at somebody and the sky takes an interest.",
+            "fixed_item_level": true,
+            "required_level": 24,
+            "armor_type": null,
+            "material_tier": "ironbark",
+            "item": {
+              "name": "Thunderhawk Pinion",
+              "slot": "trinket",
+              "item_level": 26,
+              "rarity": "uncommon",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 3,
+                "intellect": 3
+              },
+              "secondary_stats": {
+                "attack_power": 8
+              },
+              "armor_value": 0,
+              "required_level": 24,
+              "sell_price": 1508,
+              "flavor_text": "Point it at somebody and the sky takes an interest.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_jewelry_talisman_08",
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 12,
+                "icd": 3,
+                "damage_flat": 55,
+                "school": "nature",
+                "power": "attack",
+                "describe": "Your attacks have a 12% chance to strike for 55 Nature damage. Can't happen again for 3 turns."
+              }
+            }
+          },
+          "skill_range": [
+            121,
+            133,
+            145,
+            157
+          ],
+          "source": "trainer"
+        },
+        "fill_everburning_votive": {
+          "name": "Everburning Votive",
+          "inputs": {
+            "plank_redbark": 3,
+            "pages_fine": 3,
+            "resin": 1
+          },
+          "skill_required": 182,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "spi_healer",
+            "item_level": 38,
+            "rarity": "rare",
+            "identity": "healer",
+            "flavor": "It's been lit for somebody since before you were born.",
+            "fixed_item_level": true,
+            "required_level": 36,
+            "armor_type": null,
+            "material_tier": "redbark",
+            "item": {
+              "name": "Everburning Votive",
+              "slot": "trinket",
+              "item_level": 38,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 4,
+                "intellect": 3
+              },
+              "secondary_stats": {
+                "healing_power": 19
+              },
+              "armor_value": 0,
+              "required_level": 36,
+              "sell_price": 5017,
+              "flavor_text": "It's been lit for somebody since before you were born.",
+              "identity": "healer",
+              "icon_id": "gear_inv_jewelry_talisman_08",
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 12,
+                "icd": 4,
+                "grant_resource": {
+                  "resource": "mana",
+                  "amount": 54
+                },
+                "describe": "Your heals have a 12% chance to restore 54 Mana. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            182,
+            194,
+            206,
+            218
+          ],
+          "source": "drop"
+        },
+        "fill_judges_gavel_head": {
+          "name": "Judge's Gavel Head",
+          "inputs": {
+            "plank_thornveil": 3,
+            "fiber_tough": 1,
+            "resin": 1
+          },
+          "skill_required": 192,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_int_hybrid",
+            "item_level": 40,
+            "rarity": "rare",
+            "identity": "crusader",
+            "flavor": "It makes the same noise it always did, and people still go quiet.",
+            "fixed_item_level": true,
+            "required_level": 38,
+            "armor_type": null,
+            "material_tier": "thornveil",
+            "item": {
+              "name": "Judge's Gavel Head",
+              "slot": "trinket",
+              "item_level": 40,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 6,
+                "intellect": 6
+              },
+              "secondary_stats": {
+                "attack_power": 15
+              },
+              "armor_value": 0,
+              "required_level": 38,
+              "sell_price": 5588,
+              "flavor_text": "It makes the same noise it always did, and people still go quiet.",
+              "identity": "crusader",
+              "icon_id": "gear_inv_jewelry_talisman_01",
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 12,
+                "icd": 3,
+                "damage_flat": 87,
+                "school": "holy",
+                "power": "attack",
+                "describe": "Your attacks have a 12% chance to strike for 87 Holy damage. Can't happen again for 3 turns."
+              }
+            }
+          },
+          "skill_range": [
+            192,
+            204,
+            216,
+            228
+          ],
+          "source": "trainer"
+        },
+        "fill_unwilted_rose_of_darrowshire": {
+          "name": "Unwilted Rose of Darrowshire",
+          "inputs": {
+            "plank_stormoak": 3,
+            "fiber_warded": 1,
+            "resin": 1
+          },
+          "skill_required": 288,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "spi_healer",
+            "item_level": 59,
+            "rarity": "rare",
+            "identity": "healer",
+            "flavor": "It was left on a grave there, and it hasn't noticed.",
+            "fixed_item_level": true,
+            "required_level": 57,
+            "armor_type": null,
+            "material_tier": "stormoak",
+            "item": {
+              "name": "Unwilted Rose of Darrowshire",
+              "slot": "trinket",
+              "item_level": 59,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 6,
+                "intellect": 5
+              },
+              "secondary_stats": {
+                "healing_power": 29
+              },
+              "armor_value": 0,
+              "required_level": 57,
+              "sell_price": 12639,
+              "flavor_text": "It was left on a grave there, and it hasn't noticed.",
+              "identity": "healer",
+              "icon_id": "gear_inv_jewelry_talisman_12",
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 12,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "fill_unwilted_rose_of_darrowshire",
+                  "name": "Unwilted Rose of Darrowshire",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "healing_power": 51
+                  },
+                  "on_target": false
+                },
+                "describe": "Your heals have a 12% chance to raise your Healing Power by 51 for 3 turns. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            288,
+            300,
+            312,
+            324
+          ],
+          "source": "trainer"
+        },
+        "fill_idol_of_the_first_sprout": {
+          "name": "Idol of the First Sprout",
+          "inputs": {
+            "component_string": 1,
+            "plank_ashwood": 3,
+            "glue": 1,
+            "stick_green": 1
+          },
+          "skill_required": 45,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "int_caster",
+            "item_level": 11,
+            "rarity": "uncommon",
+            "identity": "starter_caster",
+            "flavor": "It's a carved bean with a face on it. It did its best.",
+            "fixed_item_level": true,
+            "required_level": 9,
+            "weapon_type": "idol",
+            "material_tier": "ashwood",
+            "item": {
+              "name": "Idol of the First Sprout",
+              "slot": "ranged",
+              "item_level": 11,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "idol",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 3
+              },
+              "secondary_stats": {},
+              "armor_value": 0,
+              "required_level": 9,
+              "sell_price": 283,
+              "flavor_text": "It's a carved bean with a face on it. It did its best.",
+              "identity": "starter_caster",
+              "icon_id": "gear_craft_idol_of_the_first_sprout",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 10,
+                "icd": 4,
+                "damage_flat": 21,
+                "school": "arcane",
+                "describe": "Your damaging spells have a 10% chance to strike for 21 Arcane damage. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            45,
+            57,
+            69,
+            81
+          ],
+          "source": "trainer"
+        },
+        "fill_little_mud_totem": {
+          "name": "Little Mud Totem",
+          "inputs": {
+            "component_string": 1,
+            "plank_ashwood": 3,
+            "glue": 1,
+            "stick_green": 1
+          },
+          "skill_required": 45,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "spi_healer",
+            "item_level": 11,
+            "rarity": "uncommon",
+            "identity": "healer",
+            "flavor": "A child made it, and the water spirits think that it's wonderful.",
+            "fixed_item_level": true,
+            "required_level": 9,
+            "weapon_type": "totem",
+            "material_tier": "ashwood",
+            "item": {
+              "name": "Little Mud Totem",
+              "slot": "ranged",
+              "item_level": 11,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "totem",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 3
+              },
+              "secondary_stats": {},
+              "armor_value": 0,
+              "required_level": 9,
+              "sell_price": 283,
+              "flavor_text": "A child made it, and the water spirits think that it's wonderful.",
+              "identity": "healer",
+              "icon_id": "gear_craft_little_mud_totem",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 12,
+                "icd": 4,
+                "grant_resource": {
+                  "resource": "mana",
+                  "amount": 14
+                },
+                "describe": "Your heals have a 12% chance to restore 14 Mana. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            45,
+            57,
+            69,
+            81
+          ],
+          "source": "trainer"
+        },
+        "fill_copper_clasped_primer": {
+          "name": "Copper-Clasped Primer",
+          "inputs": {
+            "plank_ashwood": 3,
+            "fiber_coarse": 2,
+            "bar_copper": 2,
+            "glue": 1,
+            "stick_green": 1
+          },
+          "skill_required": 20,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "str_int_hybrid",
+            "item_level": 6,
+            "rarity": "uncommon",
+            "identity": "crusader",
+            "flavor": "It's the easy prayers, with pictures.",
+            "fixed_item_level": true,
+            "required_level": 4,
+            "weapon_type": "libram",
+            "material_tier": "ashwood",
+            "item": {
+              "name": "Copper-Clasped Primer",
+              "slot": "ranged",
+              "item_level": 6,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "libram",
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 2
+              },
+              "secondary_stats": {},
+              "armor_value": 0,
+              "required_level": 4,
+              "sell_price": 79,
+              "flavor_text": "It's the easy prayers, with pictures.",
+              "identity": "crusader",
+              "icon_id": "gear_craft_copper_clasped_primer",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_copper_clasped_primer",
+                  "name": "Copper-Clasped Primer",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {},
+                  "on_target": false,
+                  "absorb_pct_max_health": 0.05
+                },
+                "describe": "When you're struck you have a 10% chance to absorb 5% of your maximum health for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            20,
+            32,
+            44,
+            56
+          ],
+          "source": "trainer"
+        },
+        "fill_idol_of_the_broody_hen": {
+          "name": "Idol of the Broody Hen",
+          "inputs": {
+            "component_string": 2,
+            "plank_ashwood": 5,
+            "glue": 1,
+            "stick_seasoned": 1
+          },
+          "skill_required": 81,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "spi_healer",
+            "item_level": 18,
+            "rarity": "uncommon",
+            "identity": "healer",
+            "flavor": "She'll sit on anything until it feels better.",
+            "fixed_item_level": true,
+            "required_level": 16,
+            "weapon_type": "idol",
+            "material_tier": "ashwood",
+            "item": {
+              "name": "Idol of the Broody Hen",
+              "slot": "ranged",
+              "item_level": 18,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "idol",
+              "stat_template": "spi_healer",
+              "primary_stats": {},
+              "secondary_stats": {
+                "healing_power": 8
+              },
+              "armor_value": 0,
+              "required_level": 16,
+              "sell_price": 796,
+              "flavor_text": "She'll sit on anything until it feels better.",
+              "identity": "healer",
+              "icon_id": "gear_craft_idol_of_the_broody_hen",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 12,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "fill_idol_of_the_broody_hen",
+                  "name": "Idol of the Broody Hen",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "healing_power": 14
+                  },
+                  "on_target": false
+                },
+                "describe": "Your heals have a 12% chance to raise your Healing Power by 14 for 3 turns. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            81,
+            93,
+            105,
+            117
+          ],
+          "source": "trainer"
+        },
+        "fill_idol_of_the_grumpy_cub": {
+          "name": "Idol of the Grumpy Cub",
+          "inputs": {
+            "component_string": 2,
+            "plank_ashwood": 5,
+            "glue": 1,
+            "stick_seasoned": 1
+          },
+          "skill_required": 91,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 20,
+            "rarity": "uncommon",
+            "identity": "bear",
+            "flavor": "It'll be a bear one day, and it's already in the mood.",
+            "fixed_item_level": true,
+            "required_level": 18,
+            "weapon_type": "idol",
+            "material_tier": "ashwood",
+            "item": {
+              "name": "Idol of the Grumpy Cub",
+              "slot": "ranged",
+              "item_level": 20,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "idol",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "stamina": 6
+              },
+              "secondary_stats": {},
+              "armor_value": 0,
+              "required_level": 18,
+              "sell_price": 993,
+              "flavor_text": "It'll be a bear one day, and it's already in the mood.",
+              "identity": "bear",
+              "icon_id": "gear_craft_idol_of_the_grumpy_cub",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_idol_of_the_grumpy_cub",
+                  "name": "Idol of the Grumpy Cub",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {},
+                  "on_target": false,
+                  "absorb_pct_max_health": 0.06
+                },
+                "describe": "When you're struck you have a 10% chance to absorb 6% of your maximum health for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            91,
+            103,
+            115,
+            127
+          ],
+          "source": "drop"
+        },
+        "fill_forked_stick_totem": {
+          "name": "Forked Stick Totem",
+          "inputs": {
+            "component_string": 2,
+            "plank_ashwood": 5,
+            "glue": 1,
+            "stick_seasoned": 1
+          },
+          "skill_required": 91,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "int_caster",
+            "item_level": 20,
+            "rarity": "uncommon",
+            "identity": "nature",
+            "flavor": "Lightning's hit it so often that it's learned to hit back.",
+            "fixed_item_level": true,
+            "required_level": 18,
+            "weapon_type": "totem",
+            "material_tier": "ashwood",
+            "item": {
+              "name": "Forked Stick Totem",
+              "slot": "ranged",
+              "item_level": 20,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "totem",
+              "stat_template": "int_caster",
+              "primary_stats": {},
+              "secondary_stats": {
+                "nature_spell_power": 11
+              },
+              "armor_value": 0,
+              "required_level": 18,
+              "sell_price": 993,
+              "flavor_text": "Lightning's hit it so often that it's learned to hit back.",
+              "identity": "nature",
+              "icon_id": "gear_craft_forked_stick_totem",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 10,
+                "icd": 4,
+                "damage_flat": 41,
+                "school": "nature",
+                "describe": "Your damaging spells have a 10% chance to strike for 41 Nature damage. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            91,
+            103,
+            115,
+            127
+          ],
+          "source": "trainer"
+        },
+        "fill_rattle_gourd_totem": {
+          "name": "Rattle-Gourd Totem",
+          "inputs": {
+            "plank_ashwood": 3,
+            "glue": 1,
+            "stick_seasoned": 1
+          },
+          "skill_required": 61,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 14,
+            "rarity": "uncommon",
+            "identity": "agility",
+            "flavor": "Shake it and your feet start moving.",
+            "fixed_item_level": true,
+            "required_level": 12,
+            "weapon_type": "totem",
+            "material_tier": "ashwood",
+            "item": {
+              "name": "Rattle-Gourd Totem",
+              "slot": "ranged",
+              "item_level": 14,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "totem",
+              "stat_template": "agi_physical",
+              "primary_stats": {},
+              "secondary_stats": {
+                "attack_power": 6
+              },
+              "armor_value": 0,
+              "required_level": 12,
+              "sell_price": 470,
+              "flavor_text": "Shake it and your feet start moving.",
+              "identity": "agility",
+              "icon_id": "gear_craft_rattle_gourd_totem",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_crit",
+                "chance": 15,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "fill_rattle_gourd_totem",
+                  "name": "Rattle-Gourd Totem",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "attack_power": 13
+                  },
+                  "on_target": false
+                },
+                "describe": "Your critical strikes have a 15% chance to raise your Attack Power by 13 for 3 turns. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            61,
+            73,
+            85,
+            97
+          ],
+          "source": "trainer"
+        },
+        "fill_sickbed_psalter": {
+          "name": "Sickbed Psalter",
+          "inputs": {
+            "component_string": 2,
+            "plank_ashwood": 5,
+            "glue": 1,
+            "stick_seasoned": 1
+          },
+          "skill_required": 81,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "spi_healer",
+            "item_level": 18,
+            "rarity": "uncommon",
+            "identity": "healer",
+            "flavor": "The spine's broken at the page for long nights.",
+            "fixed_item_level": true,
+            "required_level": 16,
+            "weapon_type": "libram",
+            "material_tier": "ashwood",
+            "item": {
+              "name": "Sickbed Psalter",
+              "slot": "ranged",
+              "item_level": 18,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "libram",
+              "stat_template": "spi_healer",
+              "primary_stats": {},
+              "secondary_stats": {
+                "healing_power": 8
+              },
+              "armor_value": 0,
+              "required_level": 16,
+              "sell_price": 796,
+              "flavor_text": "The spine's broken at the page for long nights.",
+              "identity": "healer",
+              "icon_id": "gear_craft_sickbed_psalter",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 12,
+                "icd": 4,
+                "grant_resource": {
+                  "resource": "mana",
+                  "amount": 24
+                },
+                "describe": "Your heals have a 12% chance to restore 24 Mana. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            81,
+            93,
+            105,
+            117
+          ],
+          "source": "drop"
+        },
+        "fill_doorkeepers_prayer_book": {
+          "name": "Doorkeeper's Prayer Book",
+          "inputs": {
+            "plank_ashwood": 3,
+            "glue": 1,
+            "stick_seasoned": 1
+          },
+          "skill_required": 71,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "str_physical",
+            "item_level": 16,
+            "rarity": "uncommon",
+            "identity": "tank",
+            "flavor": "It stopped an arrow once, at the third psalm.",
+            "fixed_item_level": true,
+            "required_level": 14,
+            "weapon_type": "libram",
+            "material_tier": "ashwood",
+            "item": {
+              "name": "Doorkeeper's Prayer Book",
+              "slot": "ranged",
+              "item_level": 16,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "libram",
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "stamina": 5
+              },
+              "secondary_stats": {},
+              "armor_value": 0,
+              "required_level": 14,
+              "sell_price": 622,
+              "flavor_text": "It stopped an arrow once, at the third psalm.",
+              "identity": "tank",
+              "icon_id": "gear_craft_doorkeepers_prayer_book",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_doorkeeper_s_prayer_book",
+                  "name": "Doorkeeper's Prayer Book",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {},
+                  "on_target": false,
+                  "absorb_pct_max_health": 0.06
+                },
+                "describe": "When you're struck you have a 10% chance to absorb 6% of your maximum health for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            71,
+            83,
+            95,
+            107
+          ],
+          "source": "drop"
+        },
+        "fill_idol_of_the_watching_owl": {
+          "name": "Idol of the Watching Owl",
+          "inputs": {
+            "component_string": 2,
+            "plank_ironbark": 6,
+            "glue": 1,
+            "stick_hardened": 1,
+            "mob_elkhorn_antler": 1
+          },
+          "skill_required": 141,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "int_caster",
+            "item_level": 30,
+            "rarity": "rare",
+            "identity": "caster",
+            "flavor": "It's always looking at you, even from the shelf.",
+            "fixed_item_level": true,
+            "required_level": 28,
+            "weapon_type": "idol",
+            "material_tier": "ironbark",
+            "item": {
+              "name": "Idol of the Watching Owl",
+              "slot": "ranged",
+              "item_level": 30,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "idol",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 5
+              },
+              "secondary_stats": {
+                "spell_power": 13
+              },
+              "armor_value": 0,
+              "required_level": 28,
+              "sell_price": 3490,
+              "flavor_text": "It's always looking at you, even from the shelf.",
+              "identity": "caster",
+              "icon_id": "gear_craft_idol_of_the_watching_owl",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_idol_of_the_watching_owl",
+                  "name": "Idol of the Watching Owl",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "spell_power": 20
+                  },
+                  "on_target": false
+                },
+                "describe": "Your damaging spells have a 10% chance to raise your Spell Power by 20 for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            141,
+            153,
+            165,
+            177
+          ],
+          "source": "drop"
+        },
+        "fill_idol_of_the_hungry_lynx": {
+          "name": "Idol of the Hungry Lynx",
+          "inputs": {
+            "plank_ironbark": 3,
+            "glue": 1,
+            "stick_hardened": 1
+          },
+          "skill_required": 131,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 28,
+            "rarity": "uncommon",
+            "identity": "agility",
+            "flavor": "It gets heavier when you're near something slow.",
+            "fixed_item_level": true,
+            "required_level": 26,
+            "weapon_type": "idol",
+            "material_tier": "ironbark",
+            "item": {
+              "name": "Idol of the Hungry Lynx",
+              "slot": "ranged",
+              "item_level": 28,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "idol",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 3
+              },
+              "secondary_stats": {
+                "attack_power": 10
+              },
+              "armor_value": 0,
+              "required_level": 26,
+              "sell_price": 2013,
+              "flavor_text": "It gets heavier when you're near something slow.",
+              "identity": "agility",
+              "icon_id": "gear_craft_idol_of_the_hungry_lynx",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_crit",
+                "chance": 15,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "fill_idol_of_the_hungry_lynx",
+                  "name": "Idol of the Hungry Lynx",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "attack_power": 29
+                  },
+                  "on_target": false
+                },
+                "describe": "Your critical strikes have a 15% chance to raise your Attack Power by 29 for 3 turns. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            131,
+            143,
+            155,
+            167
+          ],
+          "source": "drop"
+        },
+        "fill_totem_of_the_kind_rain": {
+          "name": "Totem of the Kind Rain",
+          "inputs": {
+            "plank_frostpine": 4,
+            "fiber_tough": 2,
+            "bar_steel": 2,
+            "glue": 1,
+            "stick_seasoned": 1,
+            "mob_living_bark": 1
+          },
+          "skill_required": 111,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "spi_healer",
+            "item_level": 24,
+            "rarity": "rare",
+            "identity": "healer",
+            "flavor": "Stand it up and somebody nearby stops hurting.",
+            "fixed_item_level": true,
+            "required_level": 22,
+            "weapon_type": "totem",
+            "material_tier": "ironbark",
+            "item": {
+              "name": "Totem of the Kind Rain",
+              "slot": "ranged",
+              "item_level": 24,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "totem",
+              "stat_template": "spi_healer",
+              "primary_stats": {},
+              "secondary_stats": {
+                "healing_power": 14
+              },
+              "armor_value": 0,
+              "required_level": 22,
+              "sell_price": 2185,
+              "flavor_text": "Stand it up and somebody nearby stops hurting.",
+              "identity": "healer",
+              "icon_id": "gear_craft_totem_of_the_kind_rain",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 12,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "fill_totem_of_the_kind_rain",
+                  "name": "Totem of the Kind Rain",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "healing_power": 20
+                  },
+                  "on_target": false
+                },
+                "describe": "Your heals have a 12% chance to raise your Healing Power by 20 for 3 turns. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            111,
+            123,
+            135,
+            147
+          ],
+          "source": "trainer"
+        },
+        "fill_totem_of_the_stamping_bull": {
+          "name": "Totem of the Stamping Bull",
+          "inputs": {
+            "component_string": 2,
+            "plank_ironbark": 4,
+            "glue": 1,
+            "stick_hardened": 1,
+            "mob_living_bark": 1
+          },
+          "skill_required": 121,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "str_int_hybrid",
+            "item_level": 26,
+            "rarity": "rare",
+            "identity": "crusader",
+            "flavor": "It's got a dent in the bottom from doing its job.",
+            "fixed_item_level": true,
+            "required_level": 24,
+            "weapon_type": "totem",
+            "material_tier": "ironbark",
+            "item": {
+              "name": "Totem of the Stamping Bull",
+              "slot": "ranged",
+              "item_level": 26,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "totem",
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 4,
+                "intellect": 4
+              },
+              "secondary_stats": {
+                "attack_power": 10
+              },
+              "armor_value": 0,
+              "required_level": 24,
+              "sell_price": 2584,
+              "flavor_text": "It's got a dent in the bottom from doing its job.",
+              "identity": "crusader",
+              "icon_id": "gear_craft_totem_of_the_stamping_bull",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 12,
+                "icd": 3,
+                "damage_flat": 55,
+                "school": "holy",
+                "power": "attack",
+                "describe": "Your attacks have a 12% chance to strike for 55 Holy damage. Can't happen again for 3 turns."
+              }
+            }
+          },
+          "skill_range": [
+            121,
+            133,
+            145,
+            157
+          ],
+          "source": "trainer"
+        },
+        "fill_libram_of_small_mercies": {
+          "name": "Libram of Small Mercies",
+          "inputs": {
+            "plank_ironbark": 3,
+            "glue": 1,
+            "stick_hardened": 1
+          },
+          "skill_required": 131,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "spi_healer",
+            "item_level": 28,
+            "rarity": "rare",
+            "identity": "plate_healer",
+            "flavor": "It's a list, and people keep adding to it.",
+            "fixed_item_level": true,
+            "required_level": 26,
+            "weapon_type": "libram",
+            "material_tier": "ironbark",
+            "item": {
+              "name": "Libram of Small Mercies",
+              "slot": "ranged",
+              "item_level": 28,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "libram",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 3
+              },
+              "secondary_stats": {
+                "healing_power": 15
+              },
+              "armor_value": 0,
+              "required_level": 26,
+              "sell_price": 3020,
+              "flavor_text": "It's a list, and people keep adding to it.",
+              "identity": "plate_healer",
+              "icon_id": "gear_craft_libram_of_small_mercies",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 12,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "fill_libram_of_small_mercies",
+                  "name": "Libram of Small Mercies",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "healing_power": 23
+                  },
+                  "on_target": false
+                },
+                "describe": "Your heals have a 12% chance to raise your Healing Power by 23 for 3 turns. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            131,
+            143,
+            155,
+            167
+          ],
+          "source": "trainer"
+        },
+        "fill_libram_of_the_raised_voice": {
+          "name": "Libram of the Raised Voice",
+          "inputs": {
+            "plank_ironbark": 3,
+            "glue": 1,
+            "stick_hardened": 1
+          },
+          "skill_required": 146,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "str_int_hybrid",
+            "item_level": 31,
+            "rarity": "uncommon",
+            "identity": "crusader_crit",
+            "flavor": "It's all in capital letters.",
+            "fixed_item_level": true,
+            "required_level": 29,
+            "weapon_type": "libram",
+            "material_tier": "ironbark",
+            "item": {
+              "name": "Libram of the Raised Voice",
+              "slot": "ranged",
+              "item_level": 31,
+              "rarity": "uncommon",
+              "armor_type": null,
+              "weapon_type": "libram",
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 3
+              },
+              "secondary_stats": {
+                "attack_power": 12
+              },
+              "armor_value": 0,
+              "required_level": 29,
+              "sell_price": 2493,
+              "flavor_text": "It's all in capital letters.",
+              "identity": "crusader_crit",
+              "icon_id": "gear_craft_libram_of_the_raised_voice",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 12,
+                "icd": 3,
+                "damage_flat": 67,
+                "school": "holy",
+                "power": "attack",
+                "describe": "Your attacks have a 12% chance to strike for 67 Holy damage. Can't happen again for 3 turns."
+              }
+            }
+          },
+          "skill_range": [
+            146,
+            158,
+            170,
+            182
+          ],
+          "source": "drop"
+        },
+        "fill_idol_of_the_lightning_struck_oak": {
+          "name": "Idol of the Lightning-Struck Oak",
+          "inputs": {
+            "plank_moonpetal": 5,
+            "resin": 1,
+            "stick_lacquered": 1
+          },
+          "skill_required": 242,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "int_caster",
+            "item_level": 50,
+            "rarity": "rare",
+            "identity": "nature",
+            "flavor": "It's still standing, and it's still angry.",
+            "fixed_item_level": true,
+            "required_level": 48,
+            "weapon_type": "idol",
+            "material_tier": "moonpetal",
+            "item": {
+              "name": "Idol of the Lightning-Struck Oak",
+              "slot": "ranged",
+              "item_level": 50,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "idol",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "spirit": 9
+              },
+              "secondary_stats": {
+                "nature_spell_power": 27
+              },
+              "armor_value": 0,
+              "required_level": 48,
+              "sell_price": 10203,
+              "flavor_text": "It's still standing, and it's still angry.",
+              "identity": "nature",
+              "icon_id": "gear_craft_idol_of_the_lightning_struck_oak",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 10,
+                "icd": 4,
+                "damage_flat": 110,
+                "school": "arcane",
+                "describe": "Your damaging spells have a 10% chance to strike for 110 Arcane damage. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            242,
+            254,
+            266,
+            278
+          ],
+          "source": "trainer"
+        },
+        "fill_idol_of_the_old_bear_mother": {
+          "name": "Idol of the Old Bear Mother",
+          "inputs": {
+            "plank_moonpetal": 4,
+            "fiber_braided": 1,
+            "resin": 1
+          },
+          "skill_required": 247,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 51,
+            "rarity": "rare",
+            "identity": "bear",
+            "flavor": "She's asleep. You'd really better hope so.",
+            "fixed_item_level": true,
+            "required_level": 49,
+            "weapon_type": "idol",
+            "material_tier": "moonpetal",
+            "item": {
+              "name": "Idol of the Old Bear Mother",
+              "slot": "ranged",
+              "item_level": 51,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "idol",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "stamina": 11,
+                "agility": 9
+              },
+              "secondary_stats": {
+                "dodge_rating": 8
+              },
+              "armor_value": 0,
+              "required_level": 49,
+              "sell_price": 10637,
+              "flavor_text": "She's asleep. You'd really better hope so.",
+              "identity": "bear",
+              "icon_id": "gear_craft_idol_of_the_old_bear_mother",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_idol_of_the_old_bear_mother",
+                  "name": "Idol of the Old Bear Mother",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {},
+                  "on_target": false,
+                  "absorb_pct_max_health": 0.06
+                },
+                "describe": "When you're struck you have a 10% chance to absorb 6% of your maximum health for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            247,
+            259,
+            271,
+            283
+          ],
+          "source": "drop"
+        },
+        "fill_totem_of_the_slow_river": {
+          "name": "Totem of the Slow River",
+          "inputs": {
+            "plank_bloodwood": 5,
+            "resin": 1,
+            "stick_lacquered": 1
+          },
+          "skill_required": 212,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "spi_healer",
+            "item_level": 44,
+            "rarity": "rare",
+            "identity": "tide_healer",
+            "flavor": "It's never in a hurry, and it always gets there.",
+            "fixed_item_level": true,
+            "required_level": 42,
+            "weapon_type": "totem",
+            "material_tier": "bloodwood",
+            "item": {
+              "name": "Totem of the Slow River",
+              "slot": "ranged",
+              "item_level": 44,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "totem",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 5
+              },
+              "secondary_stats": {
+                "healing_power": 23
+              },
+              "armor_value": 0,
+              "required_level": 42,
+              "sell_price": 7801,
+              "flavor_text": "It's never in a hurry, and it always gets there.",
+              "identity": "tide_healer",
+              "icon_id": "gear_craft_totem_of_the_slow_river",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 12,
+                "icd": 4,
+                "grant_resource": {
+                  "resource": "mana",
+                  "amount": 63
+                },
+                "describe": "Your heals have a 12% chance to restore 63 Mana. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            212,
+            224,
+            236,
+            248
+          ],
+          "source": "trainer"
+        },
+        "fill_totem_of_the_loud_sky": {
+          "name": "Totem of the Loud Sky",
+          "inputs": {
+            "plank_felbark": 7,
+            "resin": 1,
+            "stick_lacquered": 1
+          },
+          "skill_required": 232,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "int_caster",
+            "item_level": 48,
+            "rarity": "rare",
+            "identity": "caster",
+            "flavor": "It's best to stand a little to one side.",
+            "fixed_item_level": true,
+            "required_level": 46,
+            "weapon_type": "totem",
+            "material_tier": "felbark",
+            "item": {
+              "name": "Totem of the Loud Sky",
+              "slot": "ranged",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "totem",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "spell_power": 21
+              },
+              "armor_value": 0,
+              "required_level": 46,
+              "sell_price": 9365,
+              "flavor_text": "It's best to stand a little to one side.",
+              "identity": "caster",
+              "icon_id": "gear_craft_totem_of_the_loud_sky",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 10,
+                "icd": 4,
+                "damage_flat": 106,
+                "school": "nature",
+                "describe": "Your damaging spells have a 10% chance to strike for 106 Nature damage. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            232,
+            244,
+            256,
+            268
+          ],
+          "source": "trainer"
+        },
+        "fill_libram_of_the_last_warning": {
+          "name": "Libram of the Last Warning",
+          "inputs": {
+            "plank_felbark": 7,
+            "resin": 1,
+            "stick_lacquered": 1
+          },
+          "skill_required": 232,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "str_int_hybrid",
+            "item_level": 48,
+            "rarity": "rare",
+            "identity": "crusader_crit",
+            "flavor": "There's one page, and it's short.",
+            "fixed_item_level": true,
+            "required_level": 46,
+            "weapon_type": "libram",
+            "material_tier": "felbark",
+            "item": {
+              "name": "Libram of the Last Warning",
+              "slot": "ranged",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "libram",
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 6,
+                "intellect": 4
+              },
+              "secondary_stats": {
+                "attack_power": 13,
+                "crit_chance_physical": 6
+              },
+              "armor_value": 0,
+              "required_level": 46,
+              "sell_price": 9365,
+              "flavor_text": "There's one page, and it's short.",
+              "identity": "crusader_crit",
+              "icon_id": "gear_craft_libram_of_the_last_warning",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 12,
+                "icd": 3,
+                "damage_flat": 106,
+                "school": "holy",
+                "power": "attack",
+                "describe": "Your attacks have a 12% chance to strike for 106 Holy damage. Can't happen again for 3 turns."
+              }
+            }
+          },
+          "skill_range": [
+            232,
+            244,
+            256,
+            268
+          ],
+          "source": "drop"
+        },
+        "fill_libram_of_the_held_bridge": {
+          "name": "Libram of the Held Bridge",
+          "inputs": {
+            "plank_moonpetal": 5,
+            "resin": 1,
+            "stick_lacquered": 1
+          },
+          "skill_required": 242,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "str_physical",
+            "item_level": 50,
+            "rarity": "rare",
+            "identity": "tank",
+            "flavor": "It's a true story, and it's mostly about standing still.",
+            "fixed_item_level": true,
+            "required_level": 48,
+            "weapon_type": "libram",
+            "material_tier": "moonpetal",
+            "item": {
+              "name": "Libram of the Held Bridge",
+              "slot": "ranged",
+              "item_level": 50,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "libram",
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "stamina": 13,
+                "strength": 6
+              },
+              "secondary_stats": {
+                "defense_rating": 10
+              },
+              "armor_value": 0,
+              "required_level": 48,
+              "sell_price": 10203,
+              "flavor_text": "It's a true story, and it's mostly about standing still.",
+              "identity": "tank",
+              "icon_id": "gear_craft_libram_of_the_held_bridge",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_libram_of_the_held_bridge",
+                  "name": "Libram of the Held Bridge",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {},
+                  "on_target": false,
+                  "absorb_pct_max_health": 0.06
+                },
+                "describe": "When you're struck you have a 10% chance to absorb 6% of your maximum health for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            242,
+            254,
+            266,
+            278
+          ],
+          "source": "trainer"
         }
       }
     },
@@ -48439,6 +52696,842 @@
           "source": "drop",
           "found_on": "The Ancestor-Engine",
           "raid": "fallen_bluff"
+        },
+        "fill_jar_of_trapped_static": {
+          "name": "Jar of Trapped Static",
+          "inputs": {
+            "bar_copper": 2,
+            "part_glass_lens": 2
+          },
+          "skill_required": 40,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "int_caster",
+            "item_level": 10,
+            "rarity": "uncommon",
+            "identity": "starter_caster",
+            "flavor": "Somebody caught it with two spoons and a lot of patience.",
+            "fixed_item_level": true,
+            "required_level": 8,
+            "armor_type": null,
+            "material_tier": "copper",
+            "item": {
+              "name": "Jar of Trapped Static",
+              "slot": "trinket",
+              "item_level": 10,
+              "rarity": "uncommon",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 3
+              },
+              "secondary_stats": {},
+              "armor_value": 0,
+              "required_level": 8,
+              "sell_price": 203,
+              "flavor_text": "Somebody caught it with two spoons and a lot of patience.",
+              "identity": "starter_caster",
+              "icon_id": "gear_inv_jewelry_talisman_05",
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 10,
+                "icd": 4,
+                "damage_flat": 18,
+                "school": "arcane",
+                "describe": "Your damaging spells have a 10% chance to strike for 18 Arcane damage. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            40,
+            52,
+            64,
+            76
+          ],
+          "source": "trainer"
+        },
+        "fill_dented_prayer_bell": {
+          "name": "Dented Prayer Bell",
+          "inputs": {
+            "bar_copper": 3,
+            "part_copper_modulator": 1,
+            "crystal_quartz": 2
+          },
+          "skill_required": 30,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_int_hybrid",
+            "item_level": 8,
+            "rarity": "uncommon",
+            "identity": "crusader",
+            "flavor": "It rings flat, and it works anyway.",
+            "fixed_item_level": true,
+            "required_level": 6,
+            "armor_type": null,
+            "material_tier": "copper",
+            "item": {
+              "name": "Dented Prayer Bell",
+              "slot": "trinket",
+              "item_level": 8,
+              "rarity": "uncommon",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 3
+              },
+              "secondary_stats": {},
+              "armor_value": 0,
+              "required_level": 6,
+              "sell_price": 127,
+              "flavor_text": "It rings flat, and it works anyway.",
+              "identity": "crusader",
+              "icon_id": "gear_inv_jewelry_talisman_09",
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_dented_prayer_bell",
+                  "name": "Dented Prayer Bell",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {},
+                  "on_target": false,
+                  "absorb_pct_max_health": 0.05
+                },
+                "describe": "When you're struck you have a 10% chance to absorb 5% of your maximum health for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            30,
+            42,
+            54,
+            66
+          ],
+          "source": "trainer"
+        },
+        "fill_lucky_horseshoe_nail": {
+          "name": "Lucky Horseshoe Nail",
+          "inputs": {
+            "bar_copper": 2,
+            "part_glass_lens": 2
+          },
+          "skill_required": 40,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_physical",
+            "item_level": 10,
+            "rarity": "uncommon",
+            "identity": "strength",
+            "flavor": "It's bent, because the last fight was closer than it looked.",
+            "fixed_item_level": true,
+            "required_level": 8,
+            "armor_type": null,
+            "material_tier": "copper",
+            "item": {
+              "name": "Lucky Horseshoe Nail",
+              "slot": "trinket",
+              "item_level": 10,
+              "rarity": "uncommon",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "strength": 3
+              },
+              "secondary_stats": {},
+              "armor_value": 0,
+              "required_level": 8,
+              "sell_price": 203,
+              "flavor_text": "It's bent, because the last fight was closer than it looked.",
+              "identity": "strength",
+              "icon_id": "gear_inv_jewelry_talisman_13",
+              "proc": {
+                "trigger": "on_crit",
+                "chance": 15,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "fill_lucky_horseshoe_nail",
+                  "name": "Lucky Horseshoe Nail",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "attack_power": 9
+                  },
+                  "on_target": false
+                },
+                "describe": "Your critical strikes have a 15% chance to raise your Attack Power by 9 for 3 turns. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            40,
+            52,
+            64,
+            76
+          ],
+          "source": "trainer"
+        },
+        "fill_cracked_spyglass": {
+          "name": "Cracked Spyglass",
+          "inputs": {
+            "bar_bronze": 3,
+            "part_gear_assembly": 1,
+            "crystal_azure": 2
+          },
+          "skill_required": 61,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "agi_physical",
+            "item_level": 14,
+            "rarity": "uncommon",
+            "identity": "agility",
+            "flavor": "Everything's double, so aim between them.",
+            "fixed_item_level": true,
+            "required_level": 12,
+            "armor_type": null,
+            "material_tier": "bronze",
+            "item": {
+              "name": "Cracked Spyglass",
+              "slot": "trinket",
+              "item_level": 14,
+              "rarity": "uncommon",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {},
+              "secondary_stats": {
+                "attack_power": 6
+              },
+              "armor_value": 0,
+              "required_level": 12,
+              "sell_price": 411,
+              "flavor_text": "Everything's double, so aim between them.",
+              "identity": "agility",
+              "icon_id": "gear_inv_jewelry_talisman_02",
+              "proc": {
+                "trigger": "on_crit",
+                "chance": 15,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_cracked_spyglass",
+                  "name": "Cracked Spyglass",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "damage_dealt_pct": 5
+                  },
+                  "on_target": false
+                },
+                "describe": "Your critical strikes have a 15% chance to raise your damage by 5% for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            61,
+            73,
+            85,
+            97
+          ],
+          "source": "trainer"
+        },
+        "fill_humming_tuning_fork": {
+          "name": "Humming Tuning Fork",
+          "inputs": {
+            "bar_steel": 4,
+            "part_gear_assembly": 1,
+            "crystal_voidglass": 2,
+            "part_resonant_core": 1,
+            "part_void_regulator": 1,
+            "mob_dragonmaw_chain_link": 1
+          },
+          "skill_required": 141,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "int_caster",
+            "item_level": 30,
+            "rarity": "rare",
+            "identity": "caster",
+            "flavor": "Hit it on something hard, and your next few spells come out in key.",
+            "fixed_item_level": true,
+            "required_level": 28,
+            "armor_type": null,
+            "material_tier": "steel",
+            "item": {
+              "name": "Humming Tuning Fork",
+              "slot": "trinket",
+              "item_level": 30,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 6
+              },
+              "secondary_stats": {
+                "spell_power": 13
+              },
+              "armor_value": 0,
+              "required_level": 28,
+              "sell_price": 3054,
+              "flavor_text": "Hit it on something hard, and your next few spells come out in key.",
+              "identity": "caster",
+              "icon_id": "gear_inv_jewelry_talisman_12",
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_humming_tuning_fork",
+                  "name": "Humming Tuning Fork",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "spell_power": 20
+                  },
+                  "on_target": false
+                },
+                "describe": "Your damaging spells have a 10% chance to raise your Spell Power by 20 for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            141,
+            153,
+            165,
+            177
+          ],
+          "source": "trainer"
+        },
+        "fill_chapel_bell_clapper": {
+          "name": "Chapel Bell Clapper",
+          "inputs": {
+            "bar_iron": 4,
+            "part_sight_glass": 2,
+            "part_bronze_framework": 1
+          },
+          "skill_required": 111,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_int_hybrid",
+            "item_level": 24,
+            "rarity": "rare",
+            "identity": "crusader",
+            "flavor": "The bell's gone. This remembers what it was for.",
+            "fixed_item_level": true,
+            "required_level": 22,
+            "armor_type": null,
+            "material_tier": "iron",
+            "item": {
+              "name": "Chapel Bell Clapper",
+              "slot": "trinket",
+              "item_level": 24,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 3,
+                "intellect": 3
+              },
+              "secondary_stats": {
+                "attack_power": 10
+              },
+              "armor_value": 0,
+              "required_level": 22,
+              "sell_price": 1911,
+              "flavor_text": "The bell's gone. This remembers what it was for.",
+              "identity": "crusader",
+              "icon_id": "gear_inv_jewelry_talisman_02",
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_chapel_bell_clapper",
+                  "name": "Chapel Bell Clapper",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {},
+                  "on_target": false,
+                  "absorb_pct_max_health": 0.05
+                },
+                "describe": "When you're struck you have a 10% chance to absorb 5% of your maximum health for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            111,
+            123,
+            135,
+            147
+          ],
+          "source": "trainer"
+        },
+        "fill_pathfinders_lodestone": {
+          "name": "Pathfinder's Lodestone",
+          "inputs": {
+            "bar_gold": 4,
+            "bar_steel": 2
+          },
+          "skill_required": 162,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 34,
+            "rarity": "rare",
+            "identity": "hunter",
+            "flavor": "It doesn't point north. It points at whatever you've lost.",
+            "fixed_item_level": true,
+            "required_level": 32,
+            "armor_type": null,
+            "material_tier": "gold",
+            "item": {
+              "name": "Pathfinder's Lodestone",
+              "slot": "trinket",
+              "item_level": 34,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 5,
+                "intellect": 4
+              },
+              "secondary_stats": {
+                "attack_power": 13
+              },
+              "armor_value": 0,
+              "required_level": 32,
+              "sell_price": 3972,
+              "flavor_text": "It doesn't point north. It points at whatever you've lost.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_jewelry_talisman_07",
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 12,
+                "icd": 4,
+                "grant_resource": {
+                  "resource": "mana",
+                  "amount": 48
+                },
+                "describe": "Your attacks have a 12% chance to restore 48 Mana. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            162,
+            174,
+            186,
+            198
+          ],
+          "source": "drop"
+        },
+        "fill_stubborn_mules_shoe": {
+          "name": "Stubborn Mule's Shoe",
+          "inputs": {
+            "bar_mithril": 6,
+            "part_steel_barrel": 1,
+            "part_wooden_stock": 1
+          },
+          "skill_required": 192,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_physical",
+            "item_level": 40,
+            "rarity": "rare",
+            "identity": "tank_any",
+            "flavor": "You can't make it move, and it can teach you how.",
+            "fixed_item_level": true,
+            "required_level": 38,
+            "armor_type": null,
+            "material_tier": "mithril",
+            "item": {
+              "name": "Stubborn Mule's Shoe",
+              "slot": "trinket",
+              "item_level": 40,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "stamina": 11
+              },
+              "secondary_stats": {
+                "defense_rating": 7,
+                "dodge_rating": 5
+              },
+              "armor_value": 0,
+              "required_level": 38,
+              "sell_price": 5588,
+              "flavor_text": "You can't make it move, and it can teach you how.",
+              "identity": "tank_any",
+              "icon_id": "gear_inv_jewelry_talisman_09",
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_stubborn_mule_s_shoe",
+                  "name": "Stubborn Mule's Shoe",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {},
+                  "on_target": false,
+                  "absorb_pct_max_health": 0.06
+                },
+                "describe": "When you're struck you have a 10% chance to absorb 6% of your maximum health for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            192,
+            204,
+            216,
+            228
+          ],
+          "source": "trainer"
+        },
+        "fill_smugglers_loaded_dice": {
+          "name": "Smuggler's Loaded Dice",
+          "inputs": {
+            "crystal_voidglass": 2,
+            "bar_mithril": 2,
+            "part_precision_sight": 1,
+            "mob_dark_iron_rivet": 1
+          },
+          "skill_required": 212,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "agi_physical",
+            "item_level": 44,
+            "rarity": "rare",
+            "identity": "rogue_crit",
+            "flavor": "They always come up sixes. Use them once and leave town.",
+            "fixed_item_level": true,
+            "required_level": 42,
+            "armor_type": null,
+            "material_tier": "voidglass",
+            "item": {
+              "name": "Smuggler's Loaded Dice",
+              "slot": "trinket",
+              "item_level": 44,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 5
+              },
+              "secondary_stats": {
+                "attack_power": 16,
+                "crit_chance_physical": 5
+              },
+              "armor_value": 0,
+              "required_level": 42,
+              "sell_price": 6826,
+              "flavor_text": "They always come up sixes. Use them once and leave town.",
+              "identity": "rogue_crit",
+              "icon_id": "gear_inv_jewelry_talisman_13",
+              "proc": {
+                "trigger": "on_crit",
+                "chance": 15,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "fill_smuggler_s_loaded_dice",
+                  "name": "Smuggler's Loaded Dice",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "attack_power": 46
+                  },
+                  "on_target": false
+                },
+                "describe": "Your critical strikes have a 15% chance to raise your Attack Power by 46 for 3 turns. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            212,
+            224,
+            236,
+            248
+          ],
+          "source": "trainer"
+        },
+        "fill_blood_rusted_spearhead": {
+          "name": "Blood-Rusted Spearhead",
+          "inputs": {
+            "crystal_voidglass": 2,
+            "bar_mithril": 2,
+            "part_precision_sight": 1,
+            "mob_dark_iron_rivet": 1
+          },
+          "skill_required": 212,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_physical",
+            "item_level": 44,
+            "rarity": "rare",
+            "identity": "strength_crit",
+            "flavor": "It broke off in somebody who won.",
+            "fixed_item_level": true,
+            "required_level": 42,
+            "armor_type": null,
+            "material_tier": "voidglass",
+            "item": {
+              "name": "Blood-Rusted Spearhead",
+              "slot": "trinket",
+              "item_level": 44,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "strength": 5
+              },
+              "secondary_stats": {
+                "attack_power": 16,
+                "crit_chance_physical": 5
+              },
+              "armor_value": 0,
+              "required_level": 42,
+              "sell_price": 6826,
+              "flavor_text": "It broke off in somebody who won.",
+              "identity": "strength_crit",
+              "icon_id": "gear_inv_jewelry_talisman_09",
+              "proc": {
+                "trigger": "on_crit",
+                "chance": 15,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "fill_blood_rusted_spearhead",
+                  "name": "Blood-Rusted Spearhead",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "attack_power": 46
+                  },
+                  "on_target": false
+                },
+                "describe": "Your critical strikes have a 15% chance to raise your Attack Power by 46 for 3 turns. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            212,
+            224,
+            236,
+            248
+          ],
+          "source": "drop"
+        },
+        "fill_heart_of_a_small_storm": {
+          "name": "Heart of a Small Storm",
+          "inputs": {
+            "bar_arcanite": 3,
+            "crystal_arcane": 1,
+            "part_resonant_core": 1,
+            "mob_scoria_heart": 1
+          },
+          "skill_required": 288,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 59,
+            "rarity": "rare",
+            "identity": "hunter",
+            "flavor": "It's in a jar, it's furious, and it's yours.",
+            "fixed_item_level": true,
+            "required_level": 57,
+            "armor_type": null,
+            "material_tier": "arcanite",
+            "item": {
+              "name": "Heart of a Small Storm",
+              "slot": "trinket",
+              "item_level": 59,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 8,
+                "intellect": 6
+              },
+              "secondary_stats": {
+                "attack_power": 24
+              },
+              "armor_value": 0,
+              "required_level": 57,
+              "sell_price": 12639,
+              "flavor_text": "It's in a jar, it's furious, and it's yours.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_jewelry_talisman_09",
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 12,
+                "icd": 3,
+                "damage_flat": 131,
+                "school": "nature",
+                "power": "attack",
+                "describe": "Your attacks have a 12% chance to strike for 131 Nature damage. Can't happen again for 3 turns."
+              }
+            }
+          },
+          "skill_range": [
+            288,
+            300,
+            312,
+            324
+          ],
+          "source": "drop"
+        },
+        "fill_clockwork_bloodhound_nose": {
+          "name": "Clockwork Bloodhound Nose",
+          "inputs": {
+            "bar_thorium": 3,
+            "part_void_regulator": 2
+          },
+          "skill_required": 263,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "agi_physical",
+            "item_level": 54,
+            "rarity": "rare",
+            "identity": "assassin",
+            "flavor": "Wind it up, hold it out and follow it.",
+            "fixed_item_level": true,
+            "required_level": 52,
+            "armor_type": null,
+            "material_tier": "thorium",
+            "item": {
+              "name": "Clockwork Bloodhound Nose",
+              "slot": "trinket",
+              "item_level": 54,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 7
+              },
+              "secondary_stats": {
+                "attack_power": 19,
+                "hit_rating": 7
+              },
+              "armor_value": 0,
+              "required_level": 52,
+              "sell_price": 10494,
+              "flavor_text": "Wind it up, hold it out and follow it.",
+              "identity": "assassin",
+              "icon_id": "gear_inv_jewelry_talisman_09",
+              "proc": {
+                "trigger": "on_crit",
+                "chance": 15,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_clockwork_bloodhound_nose",
+                  "name": "Clockwork Bloodhound Nose",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "damage_dealt_pct": 5
+                  },
+                  "on_target": false
+                },
+                "describe": "Your critical strikes have a 15% chance to raise your damage by 5% for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            263,
+            275,
+            287,
+            299
+          ],
+          "source": "trainer"
+        },
+        "fill_unbroken_shield_boss": {
+          "name": "Unbroken Shield-Boss",
+          "inputs": {
+            "bar_thorium": 6,
+            "ug_jungle_tar": 6,
+            "part_precision_sight": 1,
+            "part_wooden_stock": 1
+          },
+          "skill_required": 273,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_physical",
+            "item_level": 56,
+            "rarity": "rare",
+            "identity": "tank_any",
+            "flavor": "There's no shield left. This is what's holding.",
+            "fixed_item_level": true,
+            "required_level": 54,
+            "armor_type": null,
+            "material_tier": "thorium",
+            "item": {
+              "name": "Unbroken Shield-Boss",
+              "slot": "trinket",
+              "item_level": 56,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "stamina": 16
+              },
+              "secondary_stats": {
+                "defense_rating": 10,
+                "dodge_rating": 7
+              },
+              "armor_value": 0,
+              "required_level": 54,
+              "sell_price": 11327,
+              "flavor_text": "There's no shield left. This is what's holding.",
+              "identity": "tank_any",
+              "icon_id": "gear_inv_jewelry_talisman_05",
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 10,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "fill_unbroken_shield_boss",
+                  "name": "Unbroken Shield-Boss",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {},
+                  "on_target": false,
+                  "absorb_pct_max_health": 0.06
+                },
+                "describe": "When you're struck you have a 10% chance to absorb 6% of your maximum health for 3 turns. Can't happen again for 5 turns."
+              }
+            }
+          },
+          "skill_range": [
+            273,
+            285,
+            297,
+            309
+          ],
+          "source": "trainer"
         }
       }
     },
