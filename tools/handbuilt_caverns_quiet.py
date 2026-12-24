@@ -103,7 +103,7 @@ NPC_POSITIONS = {
     "cvq_door_hunter": (109, 165),
     "cvq_grunt": (152, 62), "cvq_innkeeper": (168, 60), "cvq_smith": (154, 74), "cvq_cook": (166, 74),            # Razor Hill
     "cvq_gate_guard": (152, 14),
-    "cvq_thork": (48, 54), "cvq_drover": (34, 66), "cvq_sergra": (38, 52),                                       # the Crossroads
+    "cvq_thork": (48, 54), "cvq_drover": (34, 73), "cvq_sergra": (38, 52),                                       # the Crossroads
     "cvq_trainer": (168, 130), "cvq_young": (174, 138),                                                         # the Valley
     "cvq_farseer": (56, 128),                                                                                   # the Outlines
     "cvq_fisher": (36, 32),

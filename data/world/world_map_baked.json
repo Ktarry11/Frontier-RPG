@@ -4558,7 +4558,14 @@
       60
      ],
      "thumb": "the_unnamed_shore.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "First Fire",
+       "x": 9,
+       "y": 94,
+       "kind": "town"
+      }
+     ],
      "next": [
       {
        "to": "The Long Lodge",
@@ -4642,7 +4649,14 @@
       60
      ],
      "thumb": "the_lantern_provinces.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "Lanternwake",
+       "x": 13,
+       "y": 40,
+       "kind": "town"
+      }
+     ],
      "next": [
       {
        "to": "The Long Lodge",
@@ -4728,7 +4742,14 @@
       60
      ],
      "thumb": "the_grown_over_city.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Last Open Shop",
+       "x": 44,
+       "y": 146,
+       "kind": "town"
+      }
+     ],
      "next": [
       {
        "to": "Under the Drag",
@@ -5746,6 +5767,12 @@
    "y": 18,
    "continent": "eastern_kingdoms"
   },
+  "The Last Open Shop": {
+   "zone": "The Grown-Over City",
+   "x": 44,
+   "y": 146,
+   "continent": "caverns"
+  },
   "Camp Mojache": {
    "zone": "The High Wilderness",
    "x": 160,
@@ -5775,6 +5802,12 @@
    "x": 188,
    "y": 82,
    "continent": "kalimdor"
+  },
+  "Lanternwake": {
+   "zone": "The Lantern Provinces",
+   "x": 13,
+   "y": 40,
+   "continent": "caverns"
   },
   "The Specimen Vaults": {
    "zone": "The Lenswold",
@@ -6056,6 +6089,12 @@
    "zone": "The Unfinished Hills",
    "x": 176,
    "y": 14,
+   "continent": "caverns"
+  },
+  "First Fire": {
+   "zone": "The Unnamed Shore",
+   "x": 9,
+   "y": 94,
    "continent": "caverns"
   },
   "The Stormsplit": {

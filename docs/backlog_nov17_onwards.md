@@ -20,8 +20,8 @@ How this file works:
   come, waiting on art: its own five fight backdrops; the prompts are written (`docs/caverns_art_prompts.md`, sheets CG-C and CG-D).
 - **The Caverns of Time**, the second level-60-only region (Kyle, 22 and 23 Dec 2026). Under Tanaris: a hub run by Oryon's hunters,
   three doors into different ages that each go deeper, five heroic dungeons at item level 69, seven bosses at 75, and crafting 300-325.
-  Kyle's answers and the draft are in `docs/caverns_of_time_brief.md`. The hub, ten maps, 115 quests, the seven bosses, the five dungeons and the
-  crafting are in (24 Dec). **Still to come:** the three towns, notices for the callboard, and Kyle's art in place of the borrowed pictures.
+  Kyle's answers and the draft are in `docs/caverns_of_time_brief.md`. The hub, ten maps, 115 quests, the seven bosses, the five dungeons, the
+  crafting and the three towns are in (24 Dec). **Still to come:** notices for the callboard, and Kyle's art in place of the borrowed pictures.
 - **Asked for on 23 Dec 2026:** "look over smoke tests, class balance, skills etc." The skills' words and numbers are done; the healers' and
   tanks' parity sims want running again now that party buffs reach the party and trinket haste is what the card says.
 

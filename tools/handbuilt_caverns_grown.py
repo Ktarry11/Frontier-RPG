@@ -28,7 +28,7 @@ from tools.zone_shapes import ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/caverns/baked_grown"
 NAME = "The Grown-Over City"
 W, H = 200, 200
-DOORS = {(100, 197): ("The Quiet Azeroth", (100, 191)), (34, 184): ("Under the Drag", (34, 179))}
+DOORS = {(100, 197): ("The Quiet Azeroth", (100, 191)), (34, 184): ("Under the Drag", (34, 179)), (44, 146): ("The Last Open Shop", (44, 150))}
 START = (100, 191)
 _F, _O, _P, _S = "feralas/ground/", "orgrimmar_city/materials/", "plaguelands/ground/", "sky/ground/"
 GREEN = (1.0, 1.02, 0.88)
@@ -65,7 +65,7 @@ SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=[], lakes={}, deep_shrink={}, mesas=[]
                 rock=ROCK, water=WATER, water_deep=1.8)
 CLEARINGS = [(44, 150, 14, 10), (102, 97, 12, 8), (160, 44, 12, 8), (100, 188, 8, 6)]
 LIFT, TINT = (1.03, 1.2), (1.0, 1.0, 0.95)
-CAVES = {(34, 184): ("ent_door_stairs_down", 6, 5)}
+CAVES = {(44, 146): ("orc_general_store", 11, 11), (34, 184): ("ent_door_stairs_down", 6, 5)}
 NPC_POSITIONS = {"cvo_shopkeeper": (46, 152), "cvo_granddaughter": (40, 158), "cvo_ferry": (92, 122), "cvo_door_hunter": (108, 188), "cvo_beekeeper": (160, 104), "cvo_roostwife": (96, 40), "cvo_historian": (152, 52), "cvo_poolkeeper": (60, 46)}
 SUBZONES = [
     ("The Gate That Fell In", 66, 168, 70, 32, None), ("The Avenue", 72, 118, 58, 50, None), ("The Drowned Market", 64, 64, 76, 54, None), ("The Low Homes", 16, 122, 56, 70, None), ("The Cold Forges", 8, 78, 54, 40, None),
@@ -87,7 +87,7 @@ def dress(L):
     K.put(L, old, nudge=5)
     K.put(L, [("wt_vine_curtain", 120, 178, 5), ("fe_vine_tangle", 84, 153, 5), ("fe_vine_tangle", 124, 142, 5), ("wt_vine_curtain", 34, 97, 5), ("fe_vine_tangle", 60, 144, 5), ("wt_vine_curtain", 28, 26, 5), ("fe_vine_tangle", 180, 94, 5), ("fe_vine_tangle", 86, 18, 5)], solid=False, nudge=0)
     # ---- the Last Open Shop: the one that's been looked after
-    K.put(L, [("orc_general_store", 44, 145, 11), ("orc_market_stalls", 54, 156, 7), ("orc_town_well", 36, 152, 4), ("stv_cookfire_orc", 44, 156, 3), ("gs_lantern_post", 50, 150, 5), ("gs_lantern_post", 36, 146, 5), ("mg_garden_beds", 28, 160, 5), ("wt_rowboat", 90, 126, 4)], nudge=4)
+    K.put(L, [("orc_market_stalls", 54, 156, 7), ("orc_town_well", 36, 152, 4), ("stv_cookfire_orc", 44, 156, 3), ("gs_lantern_post", 50, 150, 5), ("gs_lantern_post", 36, 146, 5), ("mg_garden_beds", 28, 160, 5), ("wt_rowboat", 90, 126, 4)], nudge=4)
     # ---- the Hall of Nobody
     K.put(L, [("uc_throne", 160, 34, 7), ("stv_war_banner", 152, 36, 5), ("stv_war_banner", 168, 36, 5), ("ud_broken_column", 150, 48, 5), ("ud_broken_column", 170, 48, 5), ("ud_broken_column", 156, 54, 4), ("orc_brazier", 164, 40, 3)], nudge=4)
     K.put(L, [("wt_root_arch", 108, 160, 8), ("cs_root_arch", 60, 116, 7), ("wt_root_arch", 140, 66, 8), ("sk_fruit_tree", 158, 94, 7), ("sk_fruit_tree", 170, 104, 7), ("sk_fruit_tree", 182, 106, 7), ("sk_fruit_tree", 164, 88, 7), ("mg_moonwell", 48, 40, 5)], nudge=5)

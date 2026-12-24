@@ -29,7 +29,8 @@ CLUSTER_RADIUS = 12
 #: stands alone on purpose. The Current-Keeper of the Shallows waits at the foot of the Anchor Line, under Pearlwatch's
 #: diving platform: the sea's currents never reach the surface (claude/underwater_zone_brief.md), and the Pearl Lagoon
 #: has no town below the waves, so the first current starts where the dive lands.
-ALONE_BY_DESIGN = {"cur_anchor_line"}
+#: Lydros keeps the one quiet room in Dire Maul, and Hakka drills the three recruits a year the Quiet Azeroth sends her.
+ALONE_BY_DESIGN = {"cur_anchor_line", "dmq_lydros", "cvq_trainer"}
 CLUSTER_SIZE = 4         # counting itself
 
 

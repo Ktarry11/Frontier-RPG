@@ -33,7 +33,7 @@ ZONE_MIN_LEVEL = {
     'The White Reef': 60,
     # the Caverns of Time (docs/caverns_of_time_brief.md)
     "The Long Lodge": 60, "The Unnamed Shore": 60, "The Unfinished Hills": 60, "The Lantern Provinces": 60, "The Moon Road": 60, "The Quiet Azeroth": 60,
-    "The Stopped Sea": 60, "The Long Burning": 60, "The Grown-Over City": 60, "Under the Drag": 60, "The Red Court": 60,
+    "First Fire": 60, "Lanternwake": 60, "The Last Open Shop": 60, "The Stopped Sea": 60, "The Long Burning": 60, "The Grown-Over City": 60, "Under the Drag": 60, "The Red Court": 60,
     "The Makers' Yard": 60, "The Hour That Stuck": 60, "The Hour That Stuck: Half Past": 60, "The Hour That Stuck: One Minute To": 60, "The Festival House": 60,
     "The Ninth Generation": 60, "The Old Drag": 60, "The Old Drag: The First Camp": 60,
     "The Drowned Moon": 60, "The Drowned Moon: The Full": 60,      # Moonglade's third dungeon (23 Dec 2026)
@@ -78,6 +78,7 @@ ZONE_FALLBACK = {
     "The Long Lodge": ("The Abyssal Sands", 26, 143),
     "The Makers' Yard": ("The Abyssal Sands", 26, 143), "The Hour That Stuck": ("The Abyssal Sands", 26, 143), "The Hour That Stuck: Half Past": ("The Abyssal Sands", 26, 143), "The Hour That Stuck: One Minute To": ("The Abyssal Sands", 26, 143),
     "The Festival House": ("The Abyssal Sands", 26, 143), "The Ninth Generation": ("The Abyssal Sands", 26, 143), "The Old Drag": ("The Abyssal Sands", 26, 143), "The Old Drag: The First Camp": ("The Abyssal Sands", 26, 143),
+    "First Fire": ("The Abyssal Sands", 26, 143), "Lanternwake": ("The Abyssal Sands", 26, 143), "The Last Open Shop": ("The Abyssal Sands", 26, 143),
     "The Unnamed Shore": ("The Abyssal Sands", 26, 143),
     "The Unfinished Hills": ("The Abyssal Sands", 26, 143),
     "The Lantern Provinces": ("The Abyssal Sands", 26, 143),

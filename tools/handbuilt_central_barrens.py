@@ -507,7 +507,11 @@ class Layout:
         return sum(bool(self.prop(name, x, base_y, height, **kw)) for x in xs)
 
     def cave(self, cx, cy, sprite, w=6, h=4):
-        self.z.add_landmark(f"{ENT}{sprite}.png", cx - w // 2, cy - h + 1, w, h, mouth_offset=(w // 2, h - 1))
+        # a building can be a way in too (a lighthouse, a shop's own front): those live with the buildings
+        path = f"{ENT}{sprite}.png"
+        if not os.path.exists(path) and os.path.exists(f"assets/buildings/{sprite}.png"):
+            path = f"assets/buildings/{sprite}.png"
+        self.z.add_landmark(path, cx - w // 2, cy - h + 1, w, h, mouth_offset=(w // 2, h - 1))
 
     def chest(self, x, y):
         z = self.z

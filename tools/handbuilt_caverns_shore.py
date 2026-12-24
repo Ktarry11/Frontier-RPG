@@ -26,7 +26,7 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/caverns/baked_shore"
 NAME = "The Unnamed Shore"
 W, H = 200, 180
-DOORS = {(6, 148): ("The Long Lodge", (12, 148)), (196, 18): ("The Unfinished Hills", (191, 19))}
+DOORS = {(6, 148): ("The Long Lodge", (12, 148)), (196, 18): ("The Unfinished Hills", (191, 19)), (9, 94): ("First Fire", (14, 94))}
 START = (12, 148)
 _M = "moonglade/ground/"
 SHEET = K.sheet(
@@ -42,6 +42,7 @@ SHEET = K.sheet(
 ROADS = {
     "in": ([(4, 148), (22, 146), (40, 138), (62, 132)], 2.4),
     "fire": ([(40, 138), (34, 118), (30, 96)], 2.2),
+    "town": ([(30, 96), (18, 94), (8, 94)], 2.0),
     "west": ([(30, 96), (46, 84), (66, 78), (92, 84)], 2.0),
     "prints": ([(62, 132), (78, 116), (92, 100), (92, 84), (108, 66), (128, 56), (140, 40)], 2.4),
     "hill": ([(140, 40), (158, 46), (176, 36), (186, 22), (198, 18)], 2.4),
@@ -79,7 +80,7 @@ LEAF = S.many([S.ell(x, y, r, r * 0.8, 30 * i, 4, 70 + i) for i, (x, y, r) in en
 FLOWERS = S.many([S.ell(170, 98, 17, 12, 0, 4, 80), S.ell(146, 88, 8, 6, 0, 3, 81)])
 
 SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=[], lakes={}, deep_shrink={}, mesas=[], ridges=[], woods=[], belts=[], clearings=[], rim={},
-                rock_rim={"north": 5, "west": 4}, gaps=[("ell", 5, 148, 9, 8), ("ell", 196, 18, 9, 9), ("ell", 30, 94, 12, 10)], fords=[], thicket=None,
+                rock_rim={"north": 5, "west": 4}, gaps=[("ell", 5, 148, 9, 8), ("ell", 196, 18, 9, 9), ("ell", 30, 94, 12, 10), ("ell", 10, 94, 8, 6)], fords=[], thicket=None,
                 rock=ROCK, water=(SEA - BARS) + PRINTS, water_deep=3.4)
 CLEARINGS = [(12, 148, 10, 8), (30, 94, 14, 11), (170, 96, 18, 13), (188, 20, 10, 9)]
 BLUEBELL_PATCHES = [(170, 98, 14, 10), (54, 118, 9, 6), (118, 30, 10, 6)]
@@ -89,7 +90,7 @@ NPC_POSITIONS = {
     "cvs_door_hunter": (16, 143), "cvs_elder": (28, 88), "cvs_namer": (36, 92), "cvs_cook": (24, 96), "cvs_wader": (68, 138),
     "cvs_nursemaid": (164, 90), "cvs_tracker": (134, 46),
 }
-CAVES = {(196, 18): ("ent_gate_standing_stones", 11, 9)}
+CAVES = {(9, 94): ("ent_gate_kodo_tusks", 8, 7), (196, 18): ("ent_gate_standing_stones", 11, 9)}
 SUBZONES = [
     ("The Unnamed Door", 0, 134, 40, 26, None), ("The Ring of First Fire", 14, 78, 34, 30, None), ("The Warm Shallows", 40, 142, 150, 36, None),
     ("The Tall Ferns", 8, 14, 60, 56, None), ("The First Print", 90, 114, 36, 30, None), ("The Prints", 84, 26, 94, 74, None),

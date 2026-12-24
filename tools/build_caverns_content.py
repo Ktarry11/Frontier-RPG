@@ -30,7 +30,7 @@ RARE_LOOT = ROOT / "data/loot/caverns_rare_loot.json"
 LEVELS = ROOT / "data/zones/zone_levels.json"
 SHORE, HILLS, LANTERN, ROAD, QUIET = "The Unnamed Shore", "The Unfinished Hills", "The Lantern Provinces", "The Moon Road", "The Quiet Azeroth"
 ZONES = (SHORE, HILLS, LANTERN, ROAD, QUIET)
-ZONE_LEVELS = {z: [60, 60] for z in ZONES + ("The Long Lodge",)}
+ZONE_LEVELS = {z: [60, 60] for z in ZONES + ("The Long Lodge", "First Fire", "Lanternwake", "The Last Open Shop")}
 RARE_ILVL = 67
 
 
