@@ -28,14 +28,17 @@ PATH = ROOT / "data/world/storied.json"
 
 #: the word on the card and on the page
 WORD = "Storied"
+#: the Far Shores: the sea and the Caverns of Time together, the two places past the map (Kyle, 24 Dec 2026: "a better name... More us")
 WAYMARK = "callboard_mark"
+#: Kyle, 24 Dec 2026: "an upgrade from chapter 1 to chapter 3 is 120. But chapter 2 to 3 is 40", "Ch1 to ch5 is 200, but ch4 to ch5 is 40": the first
+#: awakening is 80 and each after it 40, and several can be woken at once for the sum.
 #: chapter 2 and on: (item level, the clear it needs, what that is in words, Waymarks). Kyle: "Eventually we will go past 5. As T2, T3", so a new
 #: tier is a new row, and everything already found can take it.
 CHAPTERS = [
-    (60, None, "Reach level 60", 40),
-    (66, "heroic", "Clear a heroic dungeon", 80),
-    (69, "far", "Clear a heroic dungeon in the sea or the Caverns of Time", 120),
-    (75, "raid", "Clear a raid", 200),
+    (60, None, "Reach level 60", 80),
+    (66, "heroic", "Clear a heroic dungeon", 40),
+    (69, "far", "Clear a heroic on the Far Shores, in the sea or in time", 40),
+    (75, "raid", "Clear a raid", 40),
 ]
 #: Kyle: "minimum ilvl 66 is blue, min ilvl 69 is purple"
 LEAST = ((69, "epic"), (66, "rare"))
@@ -171,16 +174,13 @@ def of(item):
 
 
 def card_lines(item):
-    """[(text, kind)] for the card: what it is, under its name, and what the next chapter asks, at the foot."""
+    """[(text, kind)] for the card: what it is, under its name, and anything for its foot."""
     got = of(item)
     if got is None:
         return [], []
     sid, ch = got
-    head = [(f"{WORD}, Chapter {ch}", "storied")]
-    if ch - 1 >= len(CHAPTERS):
-        return head, []
-    il, _deed, words, cost = CHAPTERS[ch - 1]
-    return head, [(f"Chapter {ch + 1}: item level {il}. {words}, then {cost} Waymarks in your Collection.", "next")]
+    head = [(f"{WORD}, Chapter {ch} of {1 + len(CHAPTERS)}", "storied")]
+    return head, []          # the way on is in the Story Book (ui/story_book.py), and a Storykeeper's work, not small print on a card
 
 
 # ------------------------------------------------------------------------------------------------ finding them
@@ -311,29 +311,45 @@ def note_boss(player, boss, heroic):
             did(player, "far")
 
 
-def next_chapter(player, item):
-    """{chapter, item_level, rarity, needs, met, cost, have} or None when there's no more of it written."""
+def chapter_to(player, item, to):
+    """What waking everything up to chapter `to` asks for: {chapter, item_level, rarity, needs, met, cost, have}, or None if it isn't ahead."""
     got = of(item)
-    if got is None or got[1] - 1 >= len(CHAPTERS):
+    if got is None or not got[1] < to <= 1 + len(CHAPTERS):
         return None
     sid, ch = got
-    il, deed, words, cost = CHAPTERS[ch - 1]
-    met = player.level >= 60 and (deed is None or deed in deeds(player))
-    return dict(chapter=ch + 1, item_level=il, rarity=rarity_of(sid, ch + 1), needs=words, met=met, cost=cost,
-                have=player.get_material_quantity(WAYMARK))
+    steps = CHAPTERS[ch - 1:to - 1]
+    short = next((words for _il, deed, words, _c in steps if player.level < 60 or (deed is not None and deed not in deeds(player))), None)
+    return dict(chapter=to, item_level=steps[-1][0], rarity=rarity_of(sid, to), needs=short or steps[-1][2], met=short is None,
+                cost=sum(c for *_x, c in steps), have=player.get_material_quantity(WAYMARK))
 
 
-def write_chapter(player, item):
-    """The next chapter, on the item itself, wherever it is. Its enchantment and its gems stay in it. -> (ok, words)"""
-    ask = next_chapter(player, item)
+def next_chapter(player, item):
+    """The same, for the one after the one it's on. None when there's no more of it written."""
+    got = of(item)
+    return chapter_to(player, item, got[1] + 1) if got else None
+
+
+def furthest(player, item):
+    """The last chapter this character has earned the right to, whatever it costs."""
+    got = of(item)
+    to = got[1] if got else 0
+    while got and (chapter_to(player, item, to + 1) or {}).get("met"):
+        to += 1
+    return to
+
+
+def write_chapter(player, item, to=None):
+    """Wakes the next chapter, or everything up to `to`, on the item itself, wherever it is. Its enchantment and its gems stay in it. -> (ok, words)"""
+    got = of(item)
+    ask = chapter_to(player, item, to or (got[1] + 1 if got else 0))
     if ask is None:
         return False, "There's no more of its story yet."
     if not ask["met"]:
         return False, f"{ask['needs']} first."
     if ask["have"] < ask["cost"]:
         return False, f"That takes {ask['cost']} Waymarks, and you have {ask['have']}."
-    sid, ch = of(item)
-    new = make(sid, ch + 1)
+    sid, ch = got[0], ask["chapter"]
+    new = make(sid, ch)
     player.consume_material(WAYMARK, ask["cost"])
     keep = {"enchant_id", "sockets", "attachment"}
     old = {k: copy.deepcopy(getattr(item, k, None)) for k in keep}
@@ -341,5 +357,5 @@ def write_chapter(player, item):
     for i, s in enumerate(old["sockets"] or []):
         if i < len(item.sockets or []) and isinstance(s, dict) and s.get("gem"):
             item.sockets[i] = s
-    found(player)[sid] = max(found(player).get(sid, 1), ch + 1)
-    return True, f"{item.name} is on Chapter {ch + 1}: item level {item.item_level}."
+    found(player)[sid] = max(found(player).get(sid, 1), ch)
+    return True, f"Chapter {ch} is awake. {item.name} is item level {item.item_level}."

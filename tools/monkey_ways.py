@@ -325,6 +325,96 @@ class Player(Monkey):
             self.frame()
         self.sm.current_state = self.GS.OVERWORLD
 
+    # ---------------------------------------------------------------- finding the Storied (world/storied.py)
+    def start_magpie(self):
+        from world import storied as S
+        self.rounds(sorted(S.everything(), key=lambda s: S.everything()[s]["zone"]))
+        self.hero(friends=1)
+
+    def do_magpie(self):
+        """Stands beside one, presses space, wears it, swings it, takes it through its chapters, sells it and buys it back."""
+        from world import storied as S
+        from world.gathering_manager import get_gathering_node_manager
+        sid = self.job()
+        d = S.everything()[sid]
+        self.trail.append(f"find {d['name']}")
+        lv = max(1, min(60, d["item_level"]))
+        for cls in self.rng.sample(list(self.classes), len(self.classes)):
+            p = self.hero(cls, level=lv)
+            try_on = S.make(sid, 1)
+            p.inventory.append(try_on)
+            ok = p.equip_item(try_on)
+            if ok if not isinstance(ok, tuple) else ok[0]:
+                break
+        else:
+            self.note("wrong", f"nobody can wear {d['name']}", f"{d['slot']} {d.get('weapon_type')} {d.get('armor_type')}")
+            return
+        p = self.hero(cls, level=lv)
+        self.zm.transition_to_zone(d["zone"], d["x"], d["y"], via_portal=False)
+        self.sm.current_state = self.GS.OVERWORLD
+        self.frame()
+        if self.sm.current_state != self.GS.OVERWORLD:
+            self.sm.current_state = self.GS.OVERWORLD
+        self.key(pygame.K_SPACE, " ")
+        self.frame()
+        if getattr(self.sm.states[self.GS.OVERWORLD], "loot_window", None) is not None:
+            self.key(pygame.K_SPACE, " ")
+            self.frame()
+        item = next((i for i in p.inventory if S.of(i)), None)
+        if item is None:
+            self.note("wrong", f"space doesn't pick it up: {d['name']}", f"{self.sm.current_state.value} {len(p.inventory)} bags {p.inventory_capacity}")
+            return
+        p.equip_item(item)
+        if self.done % 6 == 0:
+            self.fight_with(p, lv)
+        p.level = 60
+        marks = get_gathering_node_manager().make_material_instance(S.WAYMARK)
+        marks.quantity = 440
+        p.add_material(marks)
+        for _il, deed, _w, _c in S.CHAPTERS:
+            if deed:
+                S.did(p, deed)
+            ok, why = S.write_chapter(p, item)
+            if not ok:
+                self.note("wrong", f"chapter of {d['name']}", why)
+        p.recalculate_stats() if hasattr(p, "recalculate_stats") else None
+        p.equipment.unequip(item.slot) if hasattr(p.equipment, "unequip") else None
+        self.sm.transition_to(self.GS.INVENTORY)
+        self.frame()
+        self.sm.states[self.GS.INVENTORY]._draw_item_tooltip(self.sm.states[self.GS.INVENTORY].renderer.screen if hasattr(
+            self.sm.states[self.GS.INVENTORY].renderer, "screen") else pygame.display.get_surface(), item, (300, 40))
+        from ui.story_book import StoryBook
+        book = StoryBook(self.sm.states[self.GS.OVERWORLD].renderer, self.sm, pick=sid, keeper=p)
+        book.render(pygame.display.get_surface())
+        scr = self.sm.states[self.GS.COLLECTION]
+        scr.tab = "storied"
+        self.sm.transition_to(self.GS.COLLECTION)
+        self.frame()
+        self.sm.current_state = self.GS.OVERWORLD
+
+    def fight_with(self, p, lv):
+        from sim_class_balance import plan
+        names = [n for n in self.creatures if (self.cm.creatures[n].get("level_range") or [0])[0] == max(1, lv - 1) and not self.cm.creatures[n].get("is_boss")]
+        foe = self.cm.spawn_creature(self.rng.choice(names or self.creatures))
+        if not foe:
+            return
+        self.sm.current_enemy, self.sm.current_enemies = foe, [foe]
+        self.sm.transition_to(self.GS.COMBAT)
+        self.frame()
+        mine = plan(p)
+        for _ in range(150):
+            self.sm.update(.1)
+            eng = self.sm.states[self.GS.COMBAT].combat_engine
+            if self.sm.current_state != self.GS.COMBAT or eng is None or not eng.is_active or not eng.living_enemies():
+                break
+            if eng.current_actor is p:
+                things = [s for group in (mine[2], mine[1], mine[0], mine[3]) for s in group]
+                self.rng.shuffle(things)
+                if not any(eng.execute_ability(p, s.ability_id, eng.living_enemies()[0])[0] for s in things[:4]):
+                    eng.execute_defend(p)
+        self.frame()
+        self.sm.current_state = self.GS.OVERWORLD
+
     # ---------------------------------------------------------------- classes
     def start_student(self):
         self.rounds([(c, lv) for lv in (60, 40, 20, 10) for c in self.classes])

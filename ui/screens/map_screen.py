@@ -41,7 +41,7 @@ AUCTION_ROSE = (240, 125, 160)
 #: in lime and gold and a size larger than the other glyphs.
 REP_LIME = (175, 240, 85)
 #: The order glyphs are drawn in: later ones sit on top. Mailboxes stand beside the inn, so they go under it.
-MARKER_ORDER = ("mail", "auction", "bank", "shop", "rep", "frontier", "forge", "sawmill", "prof", "class", "inn",
+MARKER_ORDER = ("mail", "auction", "bank", "shop", "rep", "frontier", "story", "forge", "sawmill", "prof", "class", "inn",
                 "ride", "flight", "leader")
 #: A point of interest's painted medallion (the npc dot stays a dot: towns are full of them)
 POI_MEDALLION = {"portal": "portal", "boat": "boat", "chest": "chest", "quest_marker": "poi"}
@@ -756,7 +756,7 @@ class MapScreen(BaseScreen):
             service_npcs += list(vendor_mgr.get_vendors_in_zone(tilemap.name))
         markers = {"inn": set(), "ride": set(), "flight": set(), "class": set(), "prof": set(),
                    "forge": set(), "sawmill": set(), "shop": set(), "rep": set(), "mail": set(), "auction": set(),
-                   "frontier": set(), "bank": set(), "leader": set()}
+                   "frontier": set(), "story": set(), "bank": set(), "leader": set()}
         # FACTION LEADERS wear the crown and banner, BANKERS the strongbox (sheet MI1's last three, wired 22 Nov
         # 2026). A leader is whoever data/factions/factions.json names; the secret faction names nobody.
         leaders = self._leader_ids()
@@ -777,7 +777,7 @@ class MapScreen(BaseScreen):
             svcs = services_for_npc(npc)
             for svc in svcs:
                 kind = {"inn": "inn", "riding": "ride", "mounts": "ride", "flight": "flight",
-                        "train_class": "class", "train_prof": "prof", "auction": "auction"}.get(svc)
+                        "train_class": "class", "train_prof": "prof", "auction": "auction", "stories": "story"}.get(svc)
                 if kind:
                     markers[kind].add((npc.x, npc.y))
             # PLAIN SHOPS. Kyle: "I can't find vendors in towns without clicking
@@ -927,7 +927,7 @@ class MapScreen(BaseScreen):
             ("Services", [(k, "glyph", None, t) for k, t in (
                 ("flight", "Flight master"), ("inn", "Innkeeper (bind hearth)"), ("hearth", "Your hearth is bound here"),
                 ("ride", "Riding trainer / mounts"), ("shop", "Vendor (buy / sell)"), ("class", "Class trainer"),
-                ("rep", "Reputation quartermaster"), ("frontier", "Frontier Quartermaster"), ("mail", "Mailbox"),
+                ("rep", "Reputation quartermaster"), ("frontier", "Frontier Quartermaster"), ("story", "Storykeeper"), ("mail", "Mailbox"),
                 ("auction", "Auction house"), ("bank", "Bank"), ("leader", "Faction leader"))]),
             ("Crafting and gathering", [(k, "glyph", None, t) for k, t in (
                 ("prof", "Profession trainers"), ("forge", "Forge (ore to bars)"),
@@ -1199,7 +1199,7 @@ class MapScreen(BaseScreen):
         """Small procedural map glyphs: flight '!' / inn house / horseshoe / hearth star. The painted medallion wins
         where there is one (the Frontier Mark keeps its own art and ring below)."""
         getattr(self, "_seen", set()).add(kind)
-        if kind != "frontier" and self._medallion(screen, kind, cx, cy, scale):
+        if kind not in ("frontier", "story") and self._medallion(screen, kind, cx, cy, scale):
             return
         dark = (20, 20, 20)
         if kind == "flight":
@@ -1276,6 +1276,14 @@ class MapScreen(BaseScreen):
                 pygame.draw.line(screen, REP_LIME, (px, cy - 3), (px, cy - 1), 1)
                 pygame.draw.polygon(screen, REP_LIME, [(px - 3, cy), (px + 3, cy), (px + 1, cy + 2), (px - 1, cy + 2)])
             pygame.draw.circle(screen, HEARTH_GOLD, (cx, cy - 5), 1)                     # the pin at the top
+        elif kind == "story":
+            # the same white sparkle the things they look after give off
+            from ui.sprite_loader import get_icon_sprite
+            art = get_icon_sprite("assets/effects/find_sparkle_3.png", max(14, int(20 * scale)))
+            pygame.draw.circle(screen, (18, 24, 44), (cx, cy), max(7, int(9 * scale)))
+            pygame.draw.circle(screen, (214, 172, 88), (cx, cy), max(7, int(9 * scale)), 1)
+            if art is not None:
+                screen.blit(art, art.get_rect(center=(cx, cy)))
         elif kind == "frontier":
             # the Frontier Mark itself, ringed in gold so it sits with the other glyphs
             from ui.sprite_loader import get_icon_sprite

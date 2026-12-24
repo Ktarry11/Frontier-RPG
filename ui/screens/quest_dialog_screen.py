@@ -754,7 +754,7 @@ class QuestDialogScreen(BaseScreen):
     SERVICE_LABELS = {"revive": "Revive the Fallen", "rest": "Rest at the Inn", "inn": "Bind Hearthstone", "flight": "Fly", "riding": "Train Riding", "mounts": "Buy Mounts",
                       "train_class": "Train Skills", "train_prof": "Train Profession",
                       "set_exchange": "Exchange Set Gear", "book_exchange": "Rebind a Class Book", "jeweller": "Remove Gems",
-                      "auction": "Browse Auctions", "inn2": "Bind Second Home"}
+                      "auction": "Browse Auctions", "inn2": "Bind Second Home", "stories": "Awaken a Story"}
 
     def _offered(self):
         """The services on offer right now. An innkeeper also raises the dead - but only shows
@@ -879,6 +879,10 @@ class QuestDialogScreen(BaseScreen):
             npc_id = getattr(self.npc, "npc_id", None) or getattr(self.npc, "vendor_id", None)
             sm.transition_to(GameState.AUCTION, current_auctioneer=self.npc,
                              current_market=AUCTIONEER_MARKET.get(npc_id, "horde"))
+        elif action == "stories":
+            from ui.story_book import StoryBook
+            sm.transition_to(GameState.OVERWORLD)
+            sm.states[GameState.OVERWORLD].loot_window = StoryBook(self.renderer, sm, keeper=self.npc)
         elif action == "jeweller":
             screen = sm.states.get(GameState.SOCKETING)
             screen.start("remove", return_state=GameState.OVERWORLD)

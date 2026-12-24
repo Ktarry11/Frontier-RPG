@@ -1626,23 +1626,12 @@ class CombatEngine:
     def post_drop(self, enemy, item):
         """To the mailbox if it's worth the stamp, else left behind (see _no_room)."""
         name = item.name
-        keep = str(getattr(item, "item_id", "")).startswith("collectable_") or getattr(item, "rarity", "") in ("epic", "legendary") \
-            or (getattr(enemy, "is_boss", False) and getattr(item, "rarity", "") == "rare")
-        if keep and self.party is not None:
-            try:
-                from world.mail import Letter
-                from world.market.goods import pack
-                from world.market.market import market_of
-                market = market_of(self.party)
-                self.party.mail.deliver(Letter(enemy.name, "Left behind: " + name, copper=0, goods=[pack(item)],
-                                               body="Your bags were full, so this came by post.", kind="parcel",
-                                               sent_at=market.clock))
-                self.combat_log.append(f"{enemy.name} dropped {name}. Your bags are full, so it's in your mailbox.")
-                self.loot_missed.insert(0, name)
-                self.loot_posted.append(name)
-                return
-            except Exception as exc:            # noqa: BLE001
-                print(f"WARNING: couldn't post {name}: {exc}")
+        from world.mail import post_left_behind
+        if post_left_behind(self.party, enemy.name, item, blue=getattr(enemy, "is_boss", False)):
+            self.combat_log.append(f"{enemy.name} dropped {name}. Your bags are full, so it's in your mailbox.")
+            self.loot_missed.insert(0, name)
+            self.loot_posted.append(name)
+            return
         self.combat_log.append(f"{enemy.name} dropped {name}, but your bags are full!")
         self.loot_missed.insert(0, name)
 
@@ -1932,6 +1921,10 @@ class CombatEngine:
                                 self.combat_log.append(f"The Gordok gave you: {more.name} x{more.quantity}.")
                 except Exception as exc:  # a bonus; never let it break victory
                     print(f"WARNING: heroic mark or heroic-only drop failed: {exc}")
+            if self.heroic:
+                for d in drops:                                  # the card's green "Heroic" (Kyle, 24 Dec 2026)
+                    if d is not None and getattr(d, "is_gear", False) and not getattr(d, "bag_capacity", 0):
+                        d.heroic = True
             if getattr(self, "timewalk", False) and getattr(enemy, "is_boss", False):
                 try:
                     from world.timewalking import boss_marks

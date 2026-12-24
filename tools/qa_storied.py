@@ -79,6 +79,16 @@ def findings(places=False):
     if not .09 <= mid <= .16:
         bad.append(f"what they do is worth {mid:.0%} on top of an ordinary piece, not 10 to 15%")
     bad += _a_life(S, Character)
+    # Kyle: "Make the storykeeper identical across zones. Like a MerchantTusk style"
+    from world.ambient_npc_manager import get_ambient_npc_manager
+    from world.travel_manager import services_for_npc
+    from world.zone_keys import zone_key
+    folk = get_ambient_npc_manager().npcs.values()
+    keepers = {zone_key(n.zone): n for n in folk if n.npc_id.startswith("storykeeper_")}
+    if set(keepers) != {"orgrimmar", "undercity", "aurelion"}:      # Kyle: "he will only ever be in capital cities... Never small towns"
+        bad.append(f"the Storykeeper is in {sorted(keepers)}, not the three capitals")
+    bad += [f"the Storykeeper in {n.zone} isn't the same man" for n in keepers.values()
+            if n.name != "The Storykeeper" or (n.art_of or n.npc_id) != "storykeeper_org" or "stories" not in services_for_npc(n)]
     if places:
         bad += _walk(S)
     return bad, len(all_of), mid
@@ -154,6 +164,11 @@ def _a_life(S, Character):
             bad.append(f"item level {il}: {why}")
     if p.get_material_quantity(S.WAYMARK):
         bad.append("the chapters don't cost what they say")
+    # Kyle: "chapter 1 to chapter 3 is 120. But chapter 2 to 3 is 40", "Ch1 to ch5 is 200, but ch4 to ch5 is 40"
+    for a, b, cost in ((1, 3, 120), (2, 3, 40), (1, 5, 200), (4, 5, 40)):
+        ask = S.chapter_to(p, S.make(sid, a), b)
+        if ask["cost"] != cost:
+            bad.append(f"chapter {a} to {b} costs {ask['cost']}, not {cost}")
     q = Character.from_dict(p.to_dict())
     if q.storied != p.storied or q.storied_deeds != p.storied_deeds:
         bad.append("what's been found isn't saved on the character")

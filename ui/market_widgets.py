@@ -334,6 +334,8 @@ def good_lines(good, subject=None):
                 out.append((f"__coins__{sell * G.quantity(good)}", theme.TEXT_DIM))
             return out
         from ui.item_kind import item_kind
+        from ui.screens.inventory_screen import card_tags
+        out.extend((f"__bold__{tag}", (30, 255, 0)) for tag in card_tags(obj))
         if getattr(obj, "bag_capacity", 0):
             out.append((f"{obj.bag_capacity} Slot Bag", theme.TEXT))
         else:
@@ -417,5 +419,8 @@ def draw_tooltip(renderer, screen, lines, pos, width=300, extra=None):
             renderer.draw_text(screen, label, (x + 8, ty), size="small", color=col)
             draw_coins(renderer, screen, int(n), (x + width - 8, ty), right=True)
         else:
-            renderer.draw_text(screen, text, (x + 8, ty), size="small", color=col)
+            if str(text).startswith("__bold__"):
+                renderer.draw_text_shadow(screen, text[8:], (x + 8, ty - 1), renderer.bold(14), color=col)
+            else:
+                renderer.draw_text(screen, text, (x + 8, ty), size="small", color=col)
     return box

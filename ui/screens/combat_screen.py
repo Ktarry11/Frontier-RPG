@@ -3183,6 +3183,7 @@ class CombatScreen(BaseScreen):
             self.renderer.draw_text(screen, "Loot:" if len(loots) == 1 else f"Loot ({len(loots)}):",
                                     (box.x + 12, box.y + 10), color=(180, 180, 180))
             cols = [loots[:per_col], loots[per_col:]] if two_cols else [loots]
+            hovered = None                                    # a drop's own card while the mouse is on its name
             for ci, col in enumerate(cols):
                 cx = box.x + 12 + ci * (col_w + 12)
                 ly = box.y + 36
@@ -3191,6 +3192,8 @@ class CombatScreen(BaseScreen):
                     name = it.name + (f" x{qty}" if qty > 1 and not getattr(it, "is_gear", False) else "")
                     line = self.renderer.wrap_text(name, col_w)[0] if name else ""
                     self.renderer.draw_text(screen, line, (cx, ly), color=it.get_rarity_color())
+                    if pygame.Rect(cx - 4, ly - 2, col_w, ROW).collidepoint(pygame.mouse.get_pos()):
+                        hovered = it
                     ly += ROW
                 if len(col) > shown_rows:
                     self.renderer.draw_text(screen, f"+{len(col) - shown_rows} more (see log)", (cx, ly),
@@ -3241,6 +3244,9 @@ class CombatScreen(BaseScreen):
         # read the fight back: puts the panel away and shows the log, which scrolls
         self._result_log_button = pygame.Rect(panel.right - 168, panel.bottom - 42, 150, 30)
         self.renderer.draw_button(screen, self._result_log_button, "Combat log (L)")
+        if loots and hovered is not None:
+            from ui.loot_window import show_card
+            show_card(self.state_manager, screen, hovered, pygame.mouse.get_pos())
 
     def _death_note(self):
         """One line for the result screen about who is down and what it cost, or ''."""

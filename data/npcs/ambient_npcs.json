@@ -47409,6 +47409,47 @@
       "facing": "down",
       "is_callboard": true,
       "callboard": true
+    },
+    {
+      "npc_id": "storykeeper_uc",
+      "name": "The Storykeeper",
+      "zone": "Undercity",
+      "x": 70,
+      "y": 83,
+      "greeting": "It's quiet down here. People leave a man alone with a book. If you've found something with a story in it, put it where I can see it.",
+      "facing": "down",
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 0,
+      "sprite_scale": 1.6,
+      "art_of": "storykeeper_org"
+    },
+    {
+      "npc_id": "storykeeper_org",
+      "name": "The Storykeeper",
+      "zone": "orgrimmar",
+      "x": 87,
+      "y": 98,
+      "greeting": "You're carrying something that isn't finished. Most things here aren't. Show me, and I'll read you the next part.",
+      "facing": "down",
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 0,
+      "sprite_scale": 1.6
+    },
+    {
+      "npc_id": "storykeeper_au",
+      "name": "The Storykeeper",
+      "zone": "aurelion",
+      "x": 158,
+      "y": 218,
+      "greeting": "They have eleven libraries here, and I've read them. You may have something that I haven't. Show me.",
+      "facing": "down",
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 0,
+      "sprite_scale": 1.6,
+      "art_of": "storykeeper_org"
     }
   ]
 }
