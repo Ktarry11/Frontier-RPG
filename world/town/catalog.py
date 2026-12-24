@@ -163,6 +163,8 @@ for _fid in FB1:
 BANNERS["the_unclaimed"] = "assets/buildings/fb_the_unclaimed.png"
 # the Unjoined (22 Dec 2026): the same plain banner in the caravan's indigo
 BANNERS["the_unjoined"] = "assets/buildings/fb_the_unjoined.png"
+# the Long Hunt (23 Dec 2026): the same, in the lodge's firelight
+BANNERS["the_long_hunt"] = "assets/buildings/fb_the_long_hunt.png"
 BANNER_HEIGHT = 3.2
 
 

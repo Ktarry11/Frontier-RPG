@@ -22,7 +22,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT
 
 ROOT = Path(__file__).resolve().parent.parent
 ART = ROOT / "assets/ui/world_map"
-ORDER = ("kalimdor", "eastern_kingdoms", "caelora")
+ORDER = ("kalimdor", "eastern_kingdoms", "caelora", "caverns")
 
 GOLD = (236, 200, 110)
 INK = (240, 232, 210)
@@ -268,6 +268,8 @@ class WorldMapView:
         for c in ORDER:
             if c not in self.places:
                 continue
+            if c == "caverns" and not (self.visited() & set(self.places[c].get("zones") or {})):
+                continue                          # nobody's told that it's there until they've been down
             title = self.places[c].get("title", c)
             w = self.renderer.font_normal.size(title)[0] + 28
             r = pygame.Rect(x, 52, w, 32)

@@ -361,6 +361,9 @@ ZONE_BACKGROUND = {
     "Tin Tamat": "tn_gadgetzan_ruins",
     "The Hive's Throat": "hive",
     "The Hive's Throat: The Hundred Mouths": "hive",
+    # --- the Caverns of Time (docs/caverns_of_time_brief.md): the game's own until sheets CG-A to CG-C are cut
+    "The Long Lodge": "dark_dungeon", "The Unnamed Shore": "jungle", "The Unfinished Hills": "mountain",
+    "The Lantern Provinces": "fantasy_forest", "The Moon Road": "mg_empty_glade", "The Quiet Azeroth": "savanna",
     "Cenarion Hold": "desert",
     "The White Pans": "salt_flat",
     "The Listening Posts": "hive",

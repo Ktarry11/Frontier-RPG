@@ -280,6 +280,18 @@ MOONGLADE = {       # Moonglade: always twilight, fireflies, moonlight, and a sh
                {"layer": "sky_falling_star", "every": (60, 120), "dur": 2.2, "strength": 0.5}],
     "light": {"layer": "light_moonlight", "strength": 0.26, "breathe": 0.12},
 }
+LONG_LODGE = {      # the Caverns of Time's hub: a dark cavern lit by its own sand, and the bright grains go up, not down
+    "shade": {"layer": "shade_cave_vignette", "strength": 0.24},
+    "weather": [{"layer": "atm_fireflies", "strength": 0.5, "floor": 0.3, "tile": 14, "speed": (1, -26)}],
+    "glows": {"strength": 0.9},
+    "light": {"layer": "light_golden_canopy", "strength": 0.14, "breathe": 0.18},
+}
+FIRST_MORNING = {   # the First Morning: too bright, with something always drifting up out of the moss
+    "shade": {"layer": "shade_cloud_shadows", "strength": 0.08, "tile": 16, "drift": (2.0, 0.8)},
+    "weather": [{"layer": "atm_fireflies", "strength": 0.22, "floor": 0.2, "tile": 16, "speed": (3, -5)}],
+    "glows": {"strength": 0.7},
+    "light": {"layer": "light_sun_bloom", "strength": 0.3, "breathe": 0.12},
+}
 UNDERCITY = {       # under the ruins: a dark vault lit green by the canals and the cauldrons
     "shade": {"layer": "shade_cave_vignette", "strength": 0.3},
     "glows": {"strength": 0.8},
@@ -287,10 +299,12 @@ UNDERCITY = {       # under the ruins: a dark vault lit green by the canals and 
 }
 
 for _p, _maps, _towns in (
+    (LONG_LODGE, ("The Long Lodge",), ()), (FIRST_MORNING, ("The Unnamed Shore", "The Unfinished Hills"), ()),
+    (MOONGLADE, ("The Lantern Provinces", "The Moon Road"), ()),
     (DESERT, ("Valley of Trials", "Durotar", "Southern Thousand Needles", "Badlands North",
              "Badlands South"),
      ("Razor Hill", "Orgrimmar", "Ratchet", "Freewind Post", "Zeppelin Tower", "Kargath")),
-    (SAVANNA, ("Northern Barrens", "Central Barrens", "Southern Barrens"), ("Crossroads", "Camp Taurajo")),
+    (SAVANNA, ("The Quiet Azeroth", "Northern Barrens", "Central Barrens", "Southern Barrens"), ("Crossroads", "Camp Taurajo")),
     (DUNES, ("The Salt Road", "The Drowned Dunes", "The Hivelands", "Northern Tanaris", "The Abyssal Sands", "The Black Strand", "Glittervein", "The Shimmering Flats"),
      ("Steamwheedle Port", "Fourth Peg", "Onyxhollow", "Saltwheel")),
     (ASPEN, ("The Aspen Wilderness",), ()),

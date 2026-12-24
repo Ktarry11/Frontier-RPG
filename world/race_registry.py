@@ -500,6 +500,9 @@ ZONE_POPULATION_MIX = {
     "cenarion_hold": [("night_elf", 35), ("tauren", 25), ("human", 25), ("orc", 10), ("dwarf", 5)],
     "the_salt_road": [("human", 60), ("tauren", 20), ("night_elf", 20)],
     "the_drowned_dunes": [("human", 80), ("goblin", 20)],
+    "the_long_lodge": [("tauren", 15), ("night_elf", 20), ("orc", 15), ("troll", 15), ("human", 20), ("dwarf", 10), ("blood_elf", 5)],
+    "the_unnamed_shore": [("tauren", 40), ("troll", 30), ("human", 30)], "the_unfinished_hills": [("dwarf", 50), ("human", 50)],
+    "the_lantern_provinces": [("night_elf", 100)], "the_moon_road": [("night_elf", 100)], "the_quiet_azeroth": [("orc", 60), ("troll", 20), ("tauren", 20)],
     "the_hivelands": [("night_elf", 40), ("human", 40), ("orc", 20)],
     "the_twin_colossals": [("night_elf", 70), ("tauren", 30)],
     # the salvage crews out at Eldarath and the Font, and the odd Timbermaw scout

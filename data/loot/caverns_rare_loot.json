@@ -1,0 +1,1487 @@
+{
+  "_notes": "The Caverns of Time's open-world rares (60). ONE item per kill from the rare's four; item level 67. Hand-authored in tools/build_caverns_content.py.",
+  "Kevin": [
+    {
+      "name": "Kevin's Best Tooth",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 34
+      },
+      "secondary_stats": {
+        "attack_power": 30,
+        "crit_chance_physical": 9
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_kevins_best_tooth"
+    },
+    {
+      "name": "Kevin-Bitten Bracers",
+      "slot": "wrist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 25,
+        "spirit": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 23
+      },
+      "armor_type": "plate",
+      "armor_value": 491,
+      "stat_template": "str_physical",
+      "item_id": "cvr_kevin_bitten_bracers"
+    },
+    {
+      "name": "Kevin-Proof Leggings",
+      "slot": "legs",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 40,
+        "agility": 32
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 296,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_kevin_proof_leggings"
+    },
+    {
+      "name": "Kevin's Own Feather",
+      "slot": "neck",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 10,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 43
+      },
+      "stat_template": "spi_healer",
+      "item_id": "cvr_kevins_own_feather",
+      "identity": "healer",
+      "spread_role": "heal"
+    }
+  ],
+  "Bother": [
+    {
+      "name": "Bother-Down Mantle",
+      "slot": "shoulder",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "holy_spell_power": 33,
+        "healing_power": 27
+      },
+      "armor_type": "cloth",
+      "armor_value": 125,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_bother_down_mantle"
+    },
+    {
+      "name": "Stolen Hat of Bother",
+      "slot": "head",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 27
+      },
+      "secondary_stats": {
+        "attack_power": 31,
+        "crit_chance_physical": 13
+      },
+      "armor_type": "mail",
+      "armor_value": 400,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_stolen_hat_of_bother"
+    },
+    {
+      "name": "The Bother Egg",
+      "slot": "off_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 16,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 27
+      },
+      "stat_template": "spi_healer",
+      "item_id": "cvr_the_bother_egg"
+    },
+    {
+      "name": "Ring Out of the Nest",
+      "slot": "ring",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "defense_rating": 17,
+        "dodge_rating": 11
+      },
+      "stat_template": "str_physical",
+      "item_id": "cvr_ring_out_of_the_nest",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    }
+  ],
+  "One Toe Too Many": [
+    {
+      "name": "The Sixth Toe",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 14,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "healing_power": 60
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_the_sixth_toe",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Wide-Fitting Boots",
+      "slot": "feet",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 16,
+        "strength": 13
+      },
+      "secondary_stats": {
+        "block_value": 15
+      },
+      "armor_type": "plate",
+      "armor_value": 491,
+      "stat_template": "str_physical",
+      "item_id": "cvr_wide_fitting_boots"
+    },
+    {
+      "name": "Muddy Print Belt",
+      "slot": "waist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 23,
+        "spirit": 19
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "armor_type": "mail",
+      "armor_value": 327,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_muddy_print_belt"
+    },
+    {
+      "name": "Hoof-Bone Signet",
+      "slot": "ring",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "stat_template": "str_physical",
+      "item_id": "cvr_hoof_bone_signet"
+    }
+  ],
+  "The Mother of Everything Small": [
+    {
+      "name": "Nest-Lined Robe",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 32
+      },
+      "secondary_stats": {
+        "healing_power": 42,
+        "crit_chance_spell": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 148,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_nest_lined_robe"
+    },
+    {
+      "name": "Patience of Small Things",
+      "slot": "trinket",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 46,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "cvr_patience_of_small_things"
+    },
+    {
+      "name": "Brooding Gloves",
+      "slot": "hands",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 27,
+        "agility": 18
+      },
+      "secondary_stats": {
+        "dodge_rating": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 204,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_brooding_gloves",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Shell-Fragment Hauberk",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "nature_spell_power": 71,
+        "haste": 25
+      },
+      "armor_type": "mail",
+      "armor_value": 473,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "cvr_shell_fragment_hauberk"
+    }
+  ],
+  "Second Draft": [
+    {
+      "name": "Corrected Greatsword",
+      "slot": "two_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 65
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 81,
+        "crit_chance_physical": 49
+      },
+      "weapon_damage_min": 206,
+      "weapon_damage_max": 278,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "cvr_corrected_greatsword"
+    },
+    {
+      "name": "Second-Draft Cowl",
+      "slot": "head",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "spell_power": 34,
+        "mp5": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 125,
+      "stat_template": "int_caster",
+      "item_id": "cvr_second_draft_cowl"
+    },
+    {
+      "name": "Rubbed-Out Girdle",
+      "slot": "waist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 491,
+      "stat_template": "str_physical",
+      "item_id": "cvr_rubbed_out_girdle"
+    },
+    {
+      "name": "The Better Idea",
+      "slot": "trinket",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "haste": 16,
+        "spell_hit_rating": 19
+      },
+      "stat_template": "int_caster",
+      "item_id": "cvr_the_better_idea"
+    }
+  ],
+  "Wrong Number of Legs": [
+    {
+      "name": "Extra Leggings",
+      "slot": "legs",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 473,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_extra_leggings"
+    },
+    {
+      "name": "Fifth-Leg Polearm",
+      "slot": "two_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 54,
+        "stamina": 33
+      },
+      "secondary_stats": {
+        "attack_power": 95
+      },
+      "weapon_damage_min": 206,
+      "weapon_damage_max": 278,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "cvr_fifth_leg_polearm"
+    },
+    {
+      "name": "Tangle-Foot Slippers",
+      "slot": "feet",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 33,
+        "arcane_spell_power": 33
+      },
+      "armor_type": "cloth",
+      "armor_value": 102,
+      "stat_template": "int_caster",
+      "item_id": "cvr_tangle_foot_slippers"
+    },
+    {
+      "name": "Spare Kneecap",
+      "slot": "neck",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "block_rating": 11,
+        "block_value": 11
+      },
+      "stat_template": "str_physical",
+      "item_id": "cvr_spare_kneecap"
+    }
+  ],
+  "The Foreman's Dog": [
+    {
+      "name": "Iron Dog Collar",
+      "slot": "neck",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 11
+      },
+      "stat_template": "str_physical",
+      "item_id": "cvr_iron_dog_collar",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Fetched Chisel",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 35
+      },
+      "secondary_stats": {
+        "hit_rating": 11,
+        "crit_chance_physical": 11
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_fetched_chisel"
+    },
+    {
+      "name": "Kennel-Bronze Pauldrons",
+      "slot": "shoulder",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "healing_power": 56,
+        "mp5": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 601,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_kennel_bronze_pauldrons",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Whistled-For Cloak",
+      "slot": "back",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 27
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 11,
+        "armor_penetration_pct": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 91,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_whistled_for_cloak"
+    }
+  ],
+  "Off by an Inch": [
+    {
+      "name": "Crooked Wand",
+      "slot": "ranged",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {},
+      "secondary_stats": {
+        "shadow_spell_power": 38,
+        "fire_spell_power": 38,
+        "haste": 15
+      },
+      "weapon_damage_min": 129,
+      "weapon_damage_max": 175,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "cvr_crooked_wand"
+    },
+    {
+      "name": "Inch-Short Sleeves",
+      "slot": "wrist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 41
+      },
+      "armor_type": "cloth",
+      "armor_value": 102,
+      "stat_template": "int_caster",
+      "item_id": "cvr_inch_short_sleeves"
+    },
+    {
+      "name": "Band of the Near Miss",
+      "slot": "ring",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 19
+      },
+      "secondary_stats": {
+        "attack_power": 23,
+        "crit_chance_physical": 10
+      },
+      "stat_template": "agi_physical",
+      "item_id": "cvr_band_of_the_near_miss"
+    },
+    {
+      "name": "Left-Leaning Shield",
+      "slot": "off_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 31
+      },
+      "armor_value": 920,
+      "block_value": 107,
+      "stat_template": "str_physical",
+      "item_id": "cvr_left_leaning_shield",
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 10
+      }
+    }
+  ],
+  "The Best Dancer": [
+    {
+      "name": "Slippers of the Ninth Day",
+      "slot": "feet",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "healing_power": 33,
+        "haste": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 102,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_slippers_of_the_ninth_day"
+    },
+    {
+      "name": "Dancing Knife",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 30
+      },
+      "secondary_stats": {
+        "haste": 19,
+        "hit_rating": 23
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_dancing_knife"
+    },
+    {
+      "name": "Last-Dance Gloves",
+      "slot": "hands",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 33,
+        "arcane_spell_power": 33
+      },
+      "armor_type": "cloth",
+      "armor_value": 102,
+      "stat_template": "int_caster",
+      "item_id": "cvr_last_dance_gloves"
+    },
+    {
+      "name": "Ribbon-Bound Bracers",
+      "slot": "wrist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 28
+      },
+      "secondary_stats": {
+        "nature_spell_power": 20,
+        "hit_rating": 11
+      },
+      "armor_type": "leather",
+      "armor_value": 204,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_ribbon_bound_bracers"
+    }
+  ],
+  "Old Snips": [
+    {
+      "name": "Snips's Good Shears",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 28
+      },
+      "secondary_stats": {
+        "attack_power": 31,
+        "hit_rating": 13
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "cvr_snipss_good_shears"
+    },
+    {
+      "name": "Hedge-Heart Staff",
+      "slot": "two_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 59
+      },
+      "secondary_stats": {
+        "healing_power": 56,
+        "spell_power": 42,
+        "mp5": 10
+      },
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 113,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_hedge_heart_staff"
+    },
+    {
+      "name": "Clipped-Leaf Shoulders",
+      "slot": "shoulder",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 34,
+        "agility": 27
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 250,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_clipped_leaf_shoulders"
+    },
+    {
+      "name": "Nest Out of Old Snips",
+      "slot": "off_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 16,
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "healing_power": 27
+      },
+      "stat_template": "spi_healer",
+      "item_id": "cvr_nest_out_of_old_snips"
+    }
+  ],
+  "The Lake's Own": [
+    {
+      "name": "Moon-Swallower's Scale",
+      "slot": "back",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "haste": 15
+      },
+      "armor_type": "cloth",
+      "armor_value": 91,
+      "stat_template": "int_caster",
+      "item_id": "cvr_moon_swallowers_scale"
+    },
+    {
+      "name": "Deep-End Greaves",
+      "slot": "feet",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 29,
+        "strength": 21
+      },
+      "secondary_stats": {
+        "parry_rating": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 491,
+      "stat_template": "str_physical",
+      "item_id": "cvr_deep_end_greaves"
+    },
+    {
+      "name": "Lake-Eel Belt",
+      "slot": "waist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "holy_spell_power": 27,
+        "healing_power": 22
+      },
+      "armor_type": "mail",
+      "armor_value": 327,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_lake_eel_belt"
+    },
+    {
+      "name": "Pearl the Queen Dropped",
+      "slot": "ring",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "haste": 15
+      },
+      "stat_template": "int_caster",
+      "item_id": "cvr_pearl_the_queen_dropped"
+    }
+  ],
+  "Lord Verrin, Who Feels Marvellous": [
+    {
+      "name": "Verrin's Walking Stick, Thrown Away",
+      "slot": "two_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 54,
+        "stamina": 33
+      },
+      "secondary_stats": {
+        "attack_power": 95
+      },
+      "weapon_damage_min": 206,
+      "weapon_damage_max": 278,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "cvr_verrins_walking_stick,_thrown_away"
+    },
+    {
+      "name": "Unbuttoned Dress Coat",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 28,
+        "stamina": 37
+      },
+      "secondary_stats": {
+        "defense_rating": 22
+      },
+      "armor_type": "plate",
+      "armor_value": 710,
+      "stat_template": "str_physical",
+      "item_id": "cvr_unbuttoned_dress_coat"
+    },
+    {
+      "name": "Verrin's Medicine Glass",
+      "slot": "off_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "shadow_spell_power": 28,
+        "fire_spell_power": 28,
+        "haste": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "cvr_verrins_medicine_glass"
+    },
+    {
+      "name": "Loosened Signet",
+      "slot": "ring",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 23,
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 13
+      },
+      "stat_template": "str_physical",
+      "item_id": "cvr_loosened_signet"
+    }
+  ],
+  "First Through the Gap": [
+    {
+      "name": "Too-Early Axe",
+      "slot": "two_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 74
+      },
+      "secondary_stats": {
+        "haste": 41,
+        "crit_chance_physical": 41
+      },
+      "weapon_damage_min": 206,
+      "weapon_damage_max": 278,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "cvr_too_early_axe"
+    },
+    {
+      "name": "Gap-Scorched Leggings",
+      "slot": "legs",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 35
+      },
+      "secondary_stats": {
+        "fire_spell_power": 43,
+        "crit_chance_spell": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 148,
+      "stat_template": "int_caster",
+      "item_id": "cvr_gap_scorched_leggings"
+    },
+    {
+      "name": "Doorway Helm",
+      "slot": "head",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 20,
+        "strength": 16
+      },
+      "secondary_stats": {
+        "block_value": 18
+      },
+      "armor_type": "plate",
+      "armor_value": 601,
+      "stat_template": "str_physical",
+      "item_id": "cvr_doorway_helm"
+    },
+    {
+      "name": "Green-Lit Pendant",
+      "slot": "neck",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "fire_spell_power": 27,
+        "crit_chance_spell": 10
+      },
+      "stat_template": "int_caster",
+      "item_id": "cvr_green_lit_pendant"
+    }
+  ],
+  "Lady Much Better": [
+    {
+      "name": "Bed-Jacket of Lady Much Better",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "spell_power": 62
+      },
+      "armor_type": "cloth",
+      "armor_value": 148,
+      "stat_template": "int_caster",
+      "item_id": "cvr_bed_jacket_of_lady_much_better",
+      "identity": "caster",
+      "spread_role": "cast"
+    },
+    {
+      "name": "Smelling Salts",
+      "slot": "trinket",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "healing_power": 29,
+        "haste": 8
+      },
+      "stat_template": "spi_healer",
+      "item_id": "cvr_smelling_salts"
+    },
+    {
+      "name": "Get-Well Gloves",
+      "slot": "hands",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 51,
+        "mp5": 4
+      },
+      "armor_type": "mail",
+      "armor_value": 327,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_get_well_gloves"
+    },
+    {
+      "name": "Turned-Down Coverlet",
+      "slot": "back",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 91,
+      "stat_template": "str_physical",
+      "item_id": "cvr_turned_down_coverlet",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    }
+  ],
+  "The Ninth Stone": [
+    {
+      "name": "Black Marble Maul",
+      "slot": "two_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "stamina": 69,
+        "spirit": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 61
+      },
+      "weapon_damage_min": 206,
+      "weapon_damage_max": 278,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "cvr_black_marble_maul"
+    },
+    {
+      "name": "Cracked-Plaza Legplates",
+      "slot": "legs",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "healing_power": 67,
+        "mp5": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 710,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_cracked_plaza_legplates",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Chip of the Ninth Stone",
+      "slot": "trinket",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 25,
+        "strength": 19
+      },
+      "secondary_stats": {
+        "parry_rating": 15
+      },
+      "stat_template": "str_physical",
+      "item_id": "cvr_chip_of_the_ninth_stone"
+    },
+    {
+      "name": "Moonstep Boots",
+      "slot": "feet",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 28
+      },
+      "secondary_stats": {
+        "attack_power": 25,
+        "crit_chance_physical": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 204,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_moonstep_boots"
+    }
+  ],
+  "Captain of the Wrong Side": [
+    {
+      "name": "Turncoat Glaive",
+      "slot": "two_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 70,
+        "intellect": 70
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 206,
+      "weapon_damage_max": 278,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_turncoat_glaive"
+    },
+    {
+      "name": "Unpicked Moon Guard Tunic",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 36,
+        "agility": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 17,
+        "hit_rating": 12
+      },
+      "armor_type": "leather",
+      "armor_value": 296,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_unpicked_moon_guard_tunic",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Gate-Key Bow",
+      "slot": "ranged",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 19
+      },
+      "secondary_stats": {
+        "attack_power": 23,
+        "crit_chance_physical": 10
+      },
+      "weapon_damage_min": 129,
+      "weapon_damage_max": 175,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_gate_key_bow"
+    },
+    {
+      "name": "Promise of a Year",
+      "slot": "neck",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 10,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 42
+      },
+      "stat_template": "spi_healer",
+      "item_id": "cvr_promise_of_a_year",
+      "identity": "healer",
+      "spread_role": "heal"
+    }
+  ],
+  "The Welcoming Party": [
+    {
+      "name": "Plate They Kept Warm",
+      "slot": "off_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 34
+      },
+      "armor_value": 920,
+      "block_value": 107,
+      "stat_template": "str_physical",
+      "item_id": "cvr_plate_they_kept_warm",
+      "secondary_stats": {
+        "defense_rating": 18,
+        "parry_rating": 11
+      }
+    },
+    {
+      "name": "Guest-Room Slippers",
+      "slot": "feet",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 27,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 102,
+      "stat_template": "int_caster",
+      "item_id": "cvr_guest_room_slippers"
+    },
+    {
+      "name": "Lamp Left On",
+      "slot": "off_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 33
+      },
+      "stat_template": "int_caster",
+      "item_id": "cvr_lamp_left_on"
+    },
+    {
+      "name": "Embroidered With Your Name",
+      "slot": "back",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 19,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "cloth",
+      "armor_value": 91,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_embroidered_with_your_name"
+    }
+  ],
+  "Somebody's Dog": [
+    {
+      "name": "Chewed Leather Belt",
+      "slot": "waist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 25,
+        "agility": 17
+      },
+      "secondary_stats": {
+        "dodge_rating": 13
+      },
+      "armor_type": "leather",
+      "armor_value": 204,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_chewed_leather_belt",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Collar With No Address",
+      "slot": "neck",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 20,
+        "spirit": 17
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "stat_template": "agi_physical",
+      "item_id": "cvr_collar_with_no_address"
+    },
+    {
+      "name": "Fetching Stick",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "healing_power": 31,
+        "spell_power": 23,
+        "mp5": 5
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_fetching_stick"
+    },
+    {
+      "name": "Doormat Shoulders",
+      "slot": "shoulder",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 400,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_doormat_shoulders"
+    }
+  ],
+  "Old Unhunted": [
+    {
+      "name": "Forty-Year Tusk",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 27,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "defense_rating": 12
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "cvr_forty_year_tusk"
+    },
+    {
+      "name": "Unscratched Hide Leggings",
+      "slot": "legs",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 32
+      },
+      "secondary_stats": {
+        "healing_power": 42,
+        "crit_chance_spell": 16
+      },
+      "armor_type": "leather",
+      "armor_value": 296,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_unscratched_hide_leggings"
+    },
+    {
+      "name": "Bristle-Backed Hood",
+      "slot": "head",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 34,
+        "agility": 27
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 250,
+      "stat_template": "agi_physical",
+      "item_id": "cvr_bristle_backed_hood"
+    },
+    {
+      "name": "Fence-Breaker Gauntlets",
+      "slot": "hands",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 22,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "attack_power": 26
+      },
+      "armor_type": "plate",
+      "armor_value": 491,
+      "stat_template": "str_physical",
+      "item_id": "cvr_fence_breaker_gauntlets"
+    }
+  ],
+  "The Man With the List": [
+    {
+      "name": "The List",
+      "slot": "off_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "shadow_spell_power": 41,
+        "arcane_spell_power": 41
+      },
+      "stat_template": "int_caster",
+      "item_id": "cvr_the_list"
+    },
+    {
+      "name": "Clerk's Long Coat",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 16,
+        "spirit": 13
+      },
+      "secondary_stats": {
+        "healing_power": 71
+      },
+      "armor_type": "cloth",
+      "armor_value": 148,
+      "stat_template": "spi_healer",
+      "item_id": "cvr_clerks_long_coat",
+      "identity": "high_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Crossing-Out Pen",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "spell_power": 46,
+        "mp5": 5
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "cvr_crossing_out_pen"
+    },
+    {
+      "name": "Spectacles of the Man With the List",
+      "slot": "head",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "attack_power": 49,
+        "haste": 18
+      },
+      "armor_type": "mail",
+      "armor_value": 400,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "cvr_spectacles_of_the_man_with_the_list"
+    }
+  ]
+}

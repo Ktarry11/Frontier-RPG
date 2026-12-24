@@ -324,6 +324,11 @@ TABLE = {
     "Lens Ground From the Moon": ("sp_proc", "Burning Glass", None),
     "Governor Weight": ("tank_use", "Held Level", None),
     "Sliver of the Other Moon": ("mana_crit", "Second Moonrise", None),
+    # the Caverns of Time (23 Dec 2026)
+    "Patience of Small Things": ("tank_use", "All of Them at Once", None),
+    "The Better Idea": ("sp_use", "Start Again", None),
+    "Smelling Salts": ("tank_use", "Sat Bolt Upright", None),
+    "Chip of the Ninth Stone": ("tank_use", "Set in the Road", None),
     # Silithus (22 Dec 2026)
     "Tooth From the Third Row": ("ap_use", "Halfway Down", None),
     "Badge With No Name": ("tank_use", "Nobody Moves", None),

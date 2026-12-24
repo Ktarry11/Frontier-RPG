@@ -65,8 +65,9 @@ PORTALS = {(60, 2): "Northern Tanaris", (176, 96): "Glittervein",
            # FOURTH PEG is a town of its own now (tools/handbuilt_fourth_peg.py; Kyle, 16 Nov 2026: "Lets make
            # Fourth Peg an ACTUAL town"). Its gate stands where the camp was, on the northeast flat.
            (140, 22): "Fourth Peg",
+           (26, 138): "The Long Lodge",               # the Stair down to the Caverns of Time (23 Dec 2026)
            (46, 157): "The Lakkari Basin"}      # down into Un'Goro Crater (21 Dec 2026)
-ARRIVALS = [(60, 8), (170, 96), (46, 153), (140, 24)]
+ARRIVALS = [(60, 8), (170, 96), (46, 153), (140, 24), (26, 143)]
 START = (60, 8)
 
 #: THE PITS. (name, cx, cy, rx, ry, rim) - rim is how far the raised lip extends past the hole.
@@ -397,6 +398,11 @@ def _landmarks(L):
     put(EK, "ek_farm_cart", 147, 27, 4)
     put(SN, "sn_anchor_post", 144, 30, 3)
     put(UD, "ud_survey_tripod", 133, 31, 4)
+
+    # ---- THE STAIR. An old stair in the sand that nobody ever remembered seeing, with two posts beside it.
+    L.z.add_landmark("assets/tiles/cave_entrances/ent_sinkhole_stairs.png", 21, 130, 10, 9, solid=False)
+    put("assets/tiles/stranglethorn/props/", "stv_trophy_pole", 18, 141, 6)
+    put("assets/tiles/stranglethorn/props/", "stv_trophy_pole", 34, 141, 6)
 
     # ---- THE SIX WAYS DOWN. At the head of each ramp, off to one side of it.
     turns = dict(DESCENTS)

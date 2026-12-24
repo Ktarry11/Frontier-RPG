@@ -6660,6 +6660,219 @@
         "They keep the fortieth stone on a flat rock in the middle of the ring. It's the plainest of the lot. Every one of them has walked past it and thought that it ought to be a better one, and has gone off to look, and has come back and left it as it was. It's the one that it would've picked.",
         "They asked Hamadou what people do when somebody does a great deal for them. He told them about presents. They talked it over for three days, all of them at once, and then one at a time, which they've found works better. They'd like you to have a camel. They'd also like you to know that you're the only one who's you."
       ]
+    },
+    "the_long_hunt": {
+      "name": "The Long Hunt",
+      "description": "Hunters out of every age there's been, and one or two that there haven't, who live in the lodge under Tanaris and hunt for the man at the end of the hall.",
+      "home_zone": "long_lodge",
+      "home_name": "The Long Lodge, under Tanaris",
+      "leader": {
+        "title": "The Hunter",
+        "name": "Oryon",
+        "npc_id": "cvl_oryon",
+        "location": "The head of the Long Hall, the Long Lodge",
+        "line": "They'll tell you that I lead them. I don't, I just go somewhere and then I look round, and there they all are. It's very sweet."
+      },
+      "_lore_note": "Kyle, 23 Dec 2026: the hub belongs to 'Oryon's hunters', and so does the rep.",
+      "lore": [
+        "There's a hall under the desert as big as a cathedral, and the fire in the middle of it has never gone out. The hunters who live there come from every year that there's been. Unn walked out of a cave. Aravel left his supper. Rekka won't be born until everybody you know has been dead for a long time, and she's asked them not to look at her like that.",
+        "They were all asked. It goes the same way every time. You're out after something, on your own, and it's getting dark, and there's a man leaning on a tree who says that you're holding your bow wrong. You argue with him. Then he asks you whether you'd like to come and hunt something difficult. Nobody's ever said no, and nobody's sure whether they could have.",
+        "The Hunt has one rule about killing. It takes what's sick and it leaves what's well. The rule about everything else is that you wipe your feet, put something in the stew, and don't tell the people on the other side of the Second Door what day it is.",
+        "What they're hunting now is a who. She goes through the ages the way that other people go through a garden, and picks things. Whatever she's touched runs hot, and doesn't sleep, and gets stronger until it breaks. She ties a red ribbon on the ones that she likes."
+      ],
+      "lore_revered": [
+        "Everybody kneels the first time. You don't decide to. Your knees do it, and you're down there with your nose near his boots, and you hear him sigh. Drusha says that it wears off in about a year. Zan'dibu says that it doesn't wear off, you just learn to do it standing up.",
+        "He forgets names, and he's not ashamed of it. He calls Brosk 'the green one' and he calls Old Bertolt 'Soup'. But he's hung up something in that hall for every one of them who didn't come back. There's a bow, and a child's sling, and a boot. Hallaya dusts them. She asked him about the boot once, and he told her about its owner for the whole night, down to what he used to whistle. He couldn't remember what he'd been called.",
+        "Aravel Nightrunner has gone back through the Second Door eleven times to look at his own empty chair. The pie's still warm. The rest of his company are laughing at something, and he's worked out from where they're looking that it's him, and that he'd just gone out of the door.",
+        "They tried to tell them once. It was nearly all of the lodge, and they went up and down the lake for a whole evening and knocked on every door. People thanked them and gave them cake. When the hunters came back the next day it was the night before, and nobody had heard a word. That's when Ishaal took on the door. She says that somebody ought to be the one who asks you not to."
+      ],
+      "lore_exalted": [
+        "Oryon does get angry. It's happened twice since there's been a lodge. The fire went down to nothing, all by itself, and the stuffed heads on the walls turned to face the other way. Then he said, 'Well, that's enough of that,' and asked what was for dinner. Nobody's ever found out what it was about.",
+        "There's one place on the wall with a hook in it, and there's nothing on the hook. It's at the end, by his chair, and it's a good spot, it gets the light. Hallaya thinks it's for the red coat. Unn, who's known him longest, says that he put it up on the first day, and that it isn't for the coat.",
+        "He isn't trying to save anybody, and he'll tell you so. The ages that she's been through are finished, and you can't put a finished thing right. But Tracker Ruvo sat up one night and went through the ledger, and he's noticed something. In all of that time, in every age there's a door to, the Hunt hasn't been sent anywhere until it was already too late, and somebody has to be working that out.",
+        "Your own letter's in the ledger. Pell showed it to you. You'd written it at the table by the fire, with a hole in your sleeve, and you'd got stew on the corner. On the back there's a line in somebody else's writing, very large and very untidy. It says: 'Is this the one who snores?' Pell says that it's the nearest he's ever come to remembering anybody."
+      ],
+      "quest_rep": {
+        "_comment": "Every quest in the Caverns (tools/build_caverns_quests.py); dailies by capstone.",
+        "default": 250,
+        "boss": 500,
+        "capstones": {
+          "lhd_running_hot": 150,
+          "lhd_red_in_the_clay": 150,
+          "lhd_off_the_dance_floor": 150,
+          "lhd_over_the_rope": 150,
+          "lhd_the_post_is_late": 150,
+          "lhd_the_running_herd": 150,
+          "lhd_lay_them_down": 150,
+          "lhd_first_things_first": 150,
+          "lhd_tools_down": 150,
+          "lhd_not_fireworks": 150
+        },
+        "zones": [],
+        "also": [
+          "cv_in_your_own_hand",
+          "cv_a_look_at_you",
+          "cv_three_doors",
+          "cv_whats_gone_sick",
+          "cv_the_stew",
+          "cv_letters_to_nobody",
+          "cv_a_trap_for_nothing",
+          "cv_the_low_drag",
+          "cv_silk_for_midnight",
+          "cv_captains_supper",
+          "cv_somebody_lit_a_fire",
+          "cv_the_fever_in_the_ferns",
+          "cv_anything_red",
+          "cv_that_ones_called_kevin",
+          "cv_no_name_for_it",
+          "cv_it_looked_in_the_pot",
+          "cv_the_big_claw",
+          "cv_until_they_need_to_know",
+          "cv_it_was_walking",
+          "cv_what_it_ran_from",
+          "cv_mind_the_edge",
+          "cv_theyve_left_it_out",
+          "cv_the_hands_are_still_going",
+          "cv_ewans_sheep",
+          "cv_dead_true",
+          "cv_the_only_mistake",
+          "cv_they_are_warm",
+          "cv_half_a_ram",
+          "cv_the_blue_dress",
+          "cv_a_lantern_for_everybody",
+          "cv_flour_in_places",
+          "cv_the_cat",
+          "cv_four_panes",
+          "cv_the_field_next_door",
+          "cv_the_fourth_letter",
+          "cv_ask_me_nothing",
+          "cv_never_better",
+          "cv_a_tray_of_glasses",
+          "cv_a_month_in_one_night",
+          "cv_the_ninth_stone_cracked",
+          "cv_eleven_thousand_glaives",
+          "cv_stand_here_with_me",
+          "cv_theyre_getting_better",
+          "cv_follow_the_thread",
+          "cv_her_handwriting",
+          "cv_the_dreadful_noise",
+          "cv_nobody_came",
+          "cv_go_and_say_hello",
+          "cv_the_short_list",
+          "cv_the_big_table",
+          "cv_good_hinges",
+          "cv_fruit_with_boar",
+          "cv_nine_silver",
+          "cv_four_days_to_the_bluff",
+          "cv_somebody_outside",
+          "cv_youre_too_loud",
+          "cv_everyone_ive_drawn",
+          "cv_three_kinds_of_red",
+          "cv_what_the_drillmaster_ordered",
+          "cv_her_name"
+        ]
+      },
+      "dungeon_rep": {
+        "_comment": "The Caverns' five, when they're built (docs/caverns_of_time_brief.md).",
+        "per_boss": 75,
+        "dungeons": []
+      },
+      "kill_rep": {
+        "_comment": [
+          "What's gone sick. 10 a kill, to the standing named."
+        ],
+        "creatures": {
+          "Fevered Thrumble": [
+            10,
+            "revered"
+          ],
+          "Fevered Clay": [
+            10,
+            "revered"
+          ],
+          "Fever-Bright Guest": [
+            10,
+            "revered"
+          ],
+          "Fever-Bright Footman": [
+            10,
+            "revered"
+          ],
+          "Recovered Patient": [
+            10,
+            "revered"
+          ],
+          "Red-Thread Courier": [
+            10,
+            "revered"
+          ],
+          "Fever-Struck Boar": [
+            10,
+            "honored"
+          ],
+          "Fever-Struck Kodo": [
+            10,
+            "honored"
+          ],
+          "Fever-Struck Prowler": [
+            10,
+            "honored"
+          ]
+        }
+      },
+      "rewards": {
+        "vendor_stock": {
+          "cvl_quartermaster": {
+            "friendly": [
+              "unique:tabard_the_long_hunt",
+              "lh_ladle_of_the_stew"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:lh_first_tooth",
+              "rep_lh_brosks_skinning_grips"
+            ],
+            "revered": [
+              "unique:lh_hall_wardens_plate",
+              "unique:lh_festival_cloak_robe",
+              "unique:lh_stag_followers_boots",
+              "unique:lh_low_drag_goggles",
+              "unique:lh_wolf_line_belt",
+              "unique:lh_ring_of_the_dropped_cup",
+              "rep_lh_sash_of_the_late_camp",
+              "inscription_the_long_hunt_trackers_patience",
+              "inscription_the_long_hunt_lodge_fire",
+              "legwrap_the_long_hunt_doorwarden",
+              "legwrap_the_long_hunt_second_look"
+            ],
+            "exalted": [
+              "unique:lh_ruvos_last_breath",
+              "unique:lh_lamp_for_the_way_home",
+              "unique:lh_zandibus_secret",
+              "unique:lhx_wrong_year_choker",
+              "unique:lhx_ring_of_the_bent_nail",
+              "unique:lhx_two_hundred_winters",
+              "unique:lhx_supper_ring",
+              "unique:lhx_moon_cake_locket",
+              "unique:lhx_horned_door",
+              "unique:lhx_first_spear",
+              "unique:lhx_seven_centuries_hauberk",
+              "unique:lhx_dropped_hourglass",
+              "rep_lh_doorwardens_greaves",
+              "rep_lh_mantle_of_no_particular_year",
+              "inscription_the_long_hunt_trackers_patience_greater",
+              "inscription_the_long_hunt_lodge_fire_greater",
+              "legwrap_the_long_hunt_doorwarden_greater",
+              "legwrap_the_long_hunt_second_look_greater"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "TBC-style shelf (tools/build_long_hunt_shelf.py, 23 Dec 2026): friendly a ladle of the stew, honored a neck piece and a pattern, revered six blues and a pattern, exalted twelve epics at 76 and two recipes."
+        ],
+        "quests": {}
+      }
     }
   }
 }

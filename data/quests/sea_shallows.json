@@ -2732,11 +2732,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 11,
-            "intellect": 9
+            "agility": 16,
+            "intellect": 13
           },
           "secondary_stats": {
-            "attack_power": 31
+            "attack_power": 17,
+            "crit_chance_physical": 5
           },
           "armor_value": 244,
           "required_level": 60,
@@ -2753,10 +2754,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 19
           },
           "secondary_stats": {
-            "spell_power": 23
+            "spell_power": 9,
+            "haste": 6
           },
           "armor_value": 52,
           "required_level": 60,
@@ -2773,11 +2775,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 14,
-            "strength": 6
+            "stamina": 16,
+            "strength": 7
           },
           "secondary_stats": {
-            "defense_rating": 12
+            "dodge_rating": 6,
+            "parry_rating": 5
           },
           "armor_value": 254,
           "required_level": 60,

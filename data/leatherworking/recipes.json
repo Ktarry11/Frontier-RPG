@@ -31276,6 +31276,57 @@
         268
       ],
       "source": "drop"
+    },
+    "rep_lh_brosks_skinning_grips": {
+      "name": "Skinner's Good Grips",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "agility",
+        "flavor": "Brosk's own cut. Unn thinks that they're cheating.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Skinner's Good Grips",
+          "slot": "hands",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "Brosk's own cut. Unn thinks that they're cheating.",
+          "identity": "agility",
+          "icon_id": "gear_lh_brosks_skinning_grips"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "vendor",
+      "faction": "the_long_hunt"
     }
   }
 }

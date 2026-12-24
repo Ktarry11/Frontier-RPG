@@ -31,6 +31,8 @@ ZONE_MIN_LEVEL = {
     "Tidelight": 60,
     "Lastglow": 60,
     'The White Reef': 60,
+    # the Caverns of Time (docs/caverns_of_time_brief.md)
+    "The Long Lodge": 60, "The Unnamed Shore": 60, "The Unfinished Hills": 60, "The Lantern Provinces": 60, "The Moon Road": 60, "The Quiet Azeroth": 60,
     "The Drowned Moon": 60, "The Drowned Moon: The Full": 60,      # Moonglade's third dungeon (23 Dec 2026)
     "The Hive's Throat: The Hundred Mouths": 60,
     "The Hive's Throat": 60,                               # Silithus's second dungeon (Kyle, 22 Dec 2026: "one is 60 only")
@@ -70,6 +72,12 @@ ZONE_FALLBACK = {
     "Tidelight": ("Booty Bay", 97, 36),
     "Lastglow": ("Booty Bay", 97, 36),
     'The White Reef': ("Booty Bay", 97, 36),
+    "The Long Lodge": ("The Abyssal Sands", 26, 143),
+    "The Unnamed Shore": ("The Abyssal Sands", 26, 143),
+    "The Unfinished Hills": ("The Abyssal Sands", 26, 143),
+    "The Lantern Provinces": ("The Abyssal Sands", 26, 143),
+    "The Moon Road": ("The Abyssal Sands", 26, 143),
+    "The Quiet Azeroth": ("The Abyssal Sands", 26, 143),
     "The Hive's Throat": ("The Hivelands", 48, 71),
     "The Drowned Moon": ("Moonglade", 100, 97), "The Drowned Moon: The Full": ("Moonglade", 100, 97),
     "The Hive's Throat: The Hundred Mouths": ("The Hivelands", 48, 71),
@@ -134,6 +142,10 @@ PORTAL_NEEDS_QUEST = {
                                         "before anyone goes west."),
     # THE EASTERN SEA (claude/underwater_zone_brief.md). A third field, "taken", opens the door as soon as the quest is
     # in your log rather than when it's done: the salvage boat sails for anyone the letter at level 60 has sent.
+    # THE CAVERNS OF TIME (Kyle, 23 Dec 2026: the way in is "A letter from yourself")
+    ("The Abyssal Sands", 26, 138): ("cv_in_your_own_hand",
+                                     "There's an old stair here with sand running down it. You look again and the sand's "
+                                     "running up. You're quite sure that you're not supposed to be here yet.", "taken"),
     ("Booty Bay", 100, 36): ("pw_a_berth_east",
                              "The salvage boat's goblin looks you up and down. \"Charter only, pal. If Grindla wanted "
                              "you out east, she'd have written.\"", "taken"),

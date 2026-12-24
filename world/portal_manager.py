@@ -551,6 +551,7 @@ class PortalManager:
                 (60, 2): ("Northern Tanaris", 60, 108),
                 (176, 96): ("Glittervein", 6, 96),
                 (46, 157): ("The Lakkari Basin", 184, 19),   # the south gate: down into Un'Goro
+                (26, 138): ("The Long Lodge", 75, 121),      # the Stair down to the Caverns of Time
                 (140, 22): ("Fourth Peg", 48, 69),      # the town's south gate (tools/handbuilt_fourth_peg.py)
                 # SIX SINKHOLES, ONE UNDERGROUND. Kyle, 13 Nov 2026: "another underground layer
                 # entered by each sinkhole that links up underground." Each pit's centre goes down
@@ -1000,6 +1001,18 @@ class PortalManager:
                 (130, 150): ("The Understory", 150, 126),   # down the hive's hole
                 (3, 128): ("The Salt Road", 193, 52),       # west through the pass to Silithus
             },
+            # THE CAVERNS OF TIME (docs/caverns_of_time_brief.md, tools/handbuilt_caverns_*.py)
+            "The Long Lodge": {
+                (75, 126): ("The Abyssal Sands", 26, 143),        # up the Stair
+                (16, 18): ("The Unnamed Shore", 12, 148),         # the First Door
+                (134, 18): ("The Lantern Provinces", 10, 96),     # the Second Door
+                (75, 5): ("The Quiet Azeroth", 104, 169),         # the Third Door
+            },
+            "The Unnamed Shore": {(6, 148): ("The Long Lodge", 21, 21), (196, 18): ("The Unfinished Hills", 10, 150)},
+            "The Unfinished Hills": {(4, 150): ("The Unnamed Shore", 191, 19)},
+            "The Lantern Provinces": {(4, 96): ("The Long Lodge", 129, 21), (206, 70): ("The Moon Road", 10, 96)},
+            "The Moon Road": {(4, 96): ("The Lantern Provinces", 201, 70)},
+            "The Quiet Azeroth": {(104, 174): ("The Long Lodge", 75, 10)},
             # SILITHUS (docs/silithus_brief.md, tools/handbuilt_silithus_*.py)
             "The Salt Road": {
                 (197, 52): ("Fire Plume Ridge", 7, 128),    # east: arrive (7,128)

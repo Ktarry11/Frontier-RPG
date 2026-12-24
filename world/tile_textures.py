@@ -417,6 +417,8 @@ ZONE_BIOME = {
     "The Understory": "mythical_forest",
     "Marshal's Refuge": "mythical_forest",
     "Fire Plume Ridge": "mythical_forest",
+    "The Long Lodge": "desert", "The Unnamed Shore": "tropical", "The Unfinished Hills": "mythical_forest",
+    "The Lantern Provinces": "mythical_forest", "The Moon Road": "mythical_forest", "The Quiet Azeroth": "savanna",
     "The Salt Road": "desert",
     "Cenarion Hold": "desert",
     "The Drowned Dunes": "desert",

@@ -857,6 +857,16 @@
         20
       ],
       "continent": "kalimdor"
+    },
+    "long_lodge": {
+      "name": "The Long Lodge",
+      "zone": "The Long Lodge",
+      "master": "cvl_flightmaster",
+      "pos": [
+        26,
+        141
+      ],
+      "continent": "kalimdor"
     }
   },
   "flight_cost": {
@@ -1401,6 +1411,12 @@
       "inn"
     ],
     "chd_flightmaster": [
+      "flight"
+    ],
+    "cvl_innkeeper": [
+      "inn"
+    ],
+    "cvl_flightmaster": [
       "flight"
     ]
   }

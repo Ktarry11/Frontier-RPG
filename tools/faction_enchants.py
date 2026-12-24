@@ -234,6 +234,12 @@ DESIGNS = {
         ("legs", "the Kept Stone", ("healer",), "hp1 spi2 haste1", "mp5"),
         ("legs", "the Long Run", ("agi_melee", "agi_ranged"), "agi2 ap1 sta1", "crit"),
     ]),
+    "the_long_hunt": ("Burnt in at the lodge fire, in a hand from no year that you know.", [
+        ("shoulder", "the Tracker's Patience", ("agi_melee", "agi_ranged"), "ap1 agi1 hit1 crit1", "haste"),
+        ("shoulder", "the Lodge Fire", ("healer",), "hp2 int2 mp5 1", "spi"),
+        ("legs", "the Doorwarden", ("str_tank",), "sta2 def1 block1", "str"),
+        ("legs", "the Second Look", ("caster", "int_melee"), "sp2 int1 scrit1", "haste"),
+    ]),
     "the_unclaimed": ("Stitched at Freewater, with no clan's mark anywhere on it.", [
         ("shoulder", "the Deserter's Ride", ("agi_melee", "agi_ranged"), "ap1 agi2 haste1", "crit"),
         ("shoulder", "the Water Carrier", ("healer",), "hp2 int1 mp5 2", "sta"),

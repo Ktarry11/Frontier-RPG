@@ -1,0 +1,336 @@
+{
+  "quests": [
+    {
+      "quest_id": "lhd_running_hot",
+      "title": "Running Hot",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "unnamed_shore",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The First Door's open, and there's more of them running than there was yesterday. The poor fat things go round and round in the great prints until they fall over. Aiyana's been out with water, and they won't stop to drink it. She asked me for somebody with a steady hand. I'd go myself, but I'm on the doors tonight. See to the Fevered Thrumbles, and be back in time to eat.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fevered Thrumble",
+          "count": 8,
+          "zone": "unnamed_shore",
+          "label": "Fevered Thrumbles in The Unnamed Shore"
+        }
+      ],
+      "accept_text": "It's kinder than leaving them, so don't stop halfway.",
+      "turn_in_text": "Aiyana's sent word that it's gone quiet out there. She'll have the fire up. That's one good thing done today, and it isn't even supper.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "fever"
+      }
+    },
+    {
+      "quest_id": "lhd_red_in_the_clay",
+      "title": "Red in the Clay",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "unfinished_hills",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The giant with the duster's been down to the door again. He had to lie on his side to get his face to it. He says there's more red in the clay, and he says that it wasn't him, and he said it four times. Somebody needs to go up there and take the Fevered Clay off his hands. If he offers you a look at what's in his pocket, then you're to say how nice it is.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fevered Clay",
+          "count": 8,
+          "zone": "unfinished_hills",
+          "label": "Fevered Clay in The Unfinished Hills"
+        }
+      ],
+      "accept_text": "It sticks to your boots, so do it before you go anywhere near the hall.",
+      "turn_in_text": "He's very pleased. He's knocked over two trees to tell us so. I'm told that it's had kittens, whatever he's got in there.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "fever"
+      }
+    },
+    {
+      "quest_id": "lhd_off_the_dance_floor",
+      "title": "Off the Dance Floor",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "lantern_provinces",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I went to a good many parties at that house. The wine was always bad, and people always went home. Nobody's going home from this one. They've come down through the outer gate again, and they're dancing in the road, and Captain Moonward's looking the other way as hard as she can. Take the Guests off the floor, and the Footmen with them. I knew some of those families.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fever-Bright Guest",
+          "count": 6,
+          "zone": "lantern_provinces",
+          "label": "Fever-Bright Guests in The Lantern Provinces"
+        },
+        {
+          "type": "kill",
+          "target": "Fever-Bright Footman",
+          "count": 4,
+          "zone": "lantern_provinces",
+          "label": "Fever-Bright Footmen in The Lantern Provinces"
+        }
+      ],
+      "accept_text": "Don't dance with any of them, however well they ask.",
+      "turn_in_text": "Thank you. I looked down the list of who was there, once, to see if I'd got any cousins on it. I'd got nine. I'd sooner it was us who did it.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "fever"
+      }
+    },
+    {
+      "quest_id": "lhd_over_the_rope",
+      "title": "Over the Rope",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "moon_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Healer Greymantle's rope's down again. She puts it back up every time, and she ties it with a surgeon's knot, and they walk straight through it and thank her. There's no malice in them at all, and that's what I can't stand. I had a company of men once, and I'd have followed that woman anywhere. Go and hold the line for her. See to the Recovered Patients before they get in among the villas.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Recovered Patient",
+          "count": 8,
+          "zone": "moon_road",
+          "label": "Recovered Patients in The Moon Road"
+        }
+      ],
+      "accept_text": "Leave the rope alone, she'll want to do that bit herself.",
+      "turn_in_text": "She's had an hour's sleep. She'll say that she hasn't. Vane saw her with her head down on a box of bandages, and put a coat over her.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "fever"
+      }
+    },
+    {
+      "quest_id": "lhd_the_post_is_late",
+      "title": "The Post Is Late",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "moon_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Vane's having the time of her life. She's worked out where they change over, and she's worked out that they don't look up. Six of tonight's cards haven't got where they were going, and there's a lady somewhere who must be wondering why. I'd like it to be twelve. Go up the Moon Road and make the Red-Thread Couriers late. It's a petty sort of war, and I find that I don't mind that at all.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Red-Thread Courier",
+          "count": 6,
+          "zone": "moon_road",
+          "label": "Red-Thread Couriers in The Moon Road"
+        }
+      ],
+      "accept_text": "Vane'll be up a tree somewhere. Wave to her, or she'll think that you're one of them.",
+      "turn_in_text": "That's a dozen people who didn't get asked for a list of names tonight. It won't last. It's still the night before. But I like to think of her tapping her foot.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "thread"
+      }
+    },
+    {
+      "quest_id": "lhd_the_running_herd",
+      "title": "The Running Herd",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "quiet_azeroth",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Voss came in for his tea, and he says the ground's shaking again out past the Crossroads. It's the sick kodo, and they've got boars running with them, and a boar and a kodo don't keep company. There's an old drover out there with a herd that he's fond of. He's four days from home, and I'd like him to get there. I'd like somebody down here to get home. Go and turn the Fever-Struck ones before they reach him.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fever-Struck Kodo",
+          "count": 5,
+          "zone": "quiet_azeroth",
+          "label": "Fever-Struck Kodo in The Quiet Azeroth"
+        },
+        {
+          "type": "kill",
+          "target": "Fever-Struck Boar",
+          "count": 6,
+          "zone": "quiet_azeroth",
+          "label": "Fever-Struck Boars in The Quiet Azeroth"
+        }
+      ],
+      "accept_text": "Don't stand in the road to do it. I'd have thought that was obvious, but I've had to carry people back.",
+      "turn_in_text": "He'll be sat down for his supper about now, with all of them round him. He'll never know. I've decided that I like it better when they don't.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "fever"
+      }
+    },
+    {
+      "quest_id": "lhd_lay_them_down",
+      "title": "Lay Them Down",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "quiet_azeroth",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "They aren't sick, the Unarrived. I don't want you to think that. They're only lost, and they get more lost the longer they walk about. The old farseer's asked for somebody to come. He draws round the Travellers when he can catch one, so that they've got somewhere to be. The Watchmen he wants gone. They've got red ribbon on their lamps, and I needn't tell you what I think of that. Go and lay them down for him.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Unarrived Traveller",
+          "count": 6,
+          "zone": "quiet_azeroth",
+          "label": "Unarrived Travellers in The Quiet Azeroth"
+        },
+        {
+          "type": "kill",
+          "target": "Unarrived Watchman",
+          "count": 4,
+          "zone": "quiet_azeroth",
+          "label": "Unarrived Watchmen in The Quiet Azeroth"
+        }
+      ],
+      "accept_text": "Speak kindly to the Travellers, and don't bother with the rest.",
+      "turn_in_text": "Ragath says that it's a good sort of quiet tonight. I didn't know that he had sorts. Thank you, that'll let him sleep.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "unarrived"
+      }
+    },
+    {
+      "quest_id": "lhd_first_things_first",
+      "title": "It's Learned Something",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "unnamed_shore",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "One of them's worked out how to hunt in a pair. Think about that! It was the very first time that anybody had ever thought of it, and it went and thought of it next to a nursery. I was a hunter for eight hundred years, and I can't be angry with it. I can still ask you to do something about it, though. Thin out the Fernstalkers, and the crabs too, because Oda says that they've started taking turns.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fernstalker",
+          "count": 6,
+          "zone": "unnamed_shore",
+          "label": "Fernstalkers in The Unnamed Shore"
+        },
+        {
+          "type": "kill",
+          "target": "Tidepool Clatter",
+          "count": 4,
+          "zone": "unnamed_shore",
+          "label": "Tidepool Clatters in The Unnamed Shore"
+        }
+      ],
+      "accept_text": "They'll come at you from two sides, and they'll be so proud of themselves.",
+      "turn_in_text": "Halle says that there's one of the little ones that's learned to hide behind her skirt. So that's two people who've learned something today.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "wild"
+      }
+    },
+    {
+      "quest_id": "lhd_tools_down",
+      "title": "Tools Down",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "unfinished_hills",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Kaya's lost another tent. It was round when she went to bed, and she woke up inside a cube. The Chisel-Hands don't mean anything by it, they only want something to do, and I've known a good many soldiers like that. Go through the First Door and up, and put some of them down for the day, and some of the Rough Cuts that follow them about. She'd do it on her own, but she's still laughing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Chisel-Hand",
+          "count": 6,
+          "zone": "unfinished_hills",
+          "label": "Chisel-Hands in The Unfinished Hills"
+        },
+        {
+          "type": "kill",
+          "target": "Rough Cut",
+          "count": 5,
+          "zone": "unfinished_hills",
+          "label": "Rough Cuts in The Unfinished Hills"
+        }
+      ],
+      "accept_text": "If you feel a tap on the shoulder then duck, don't turn round.",
+      "turn_in_text": "She's kept the cube. She says that it's the best tent she's ever had, there isn't a draught in it anywhere.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "wild"
+      }
+    },
+    {
+      "quest_id": "lhd_not_fireworks",
+      "title": "They Aren't Fireworks",
+      "giver_npc_id": "cvl_silver",
+      "turn_in_npc_id": "cvl_silver",
+      "zone": "moon_road",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My sergeant's girl is on that plaza by herself. I've no right to ask you, and I know that it won't change anything, because it never does. In the morning she'll be a name on a stone, and the stone'll be under the sea. But tonight she's on till dawn, and there's a gap in the light, and I'd like there to be somebody standing next to her. That's all that it is. Take the Cracklight ones off her hands for a while.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cracklight Scout",
+          "count": 6,
+          "zone": "moon_road",
+          "label": "Cracklight Scouts in The Moon Road"
+        },
+        {
+          "type": "kill",
+          "target": "Cracklight Imp",
+          "count": 6,
+          "zone": "moon_road",
+          "label": "Cracklight Imps in The Moon Road"
+        }
+      ],
+      "accept_text": "She'll tell you that it's nothing. You just say that you were passing.",
+      "turn_in_text": "Did she laugh? She's got her father's laugh. It goes off like a gate. Thank you, I'll sleep now, I think.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "the_long_hunt",
+        "giver": "cvl_silver",
+        "kind": "wild"
+      }
+    }
+  ]
+}

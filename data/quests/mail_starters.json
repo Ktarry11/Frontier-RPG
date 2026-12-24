@@ -119,6 +119,23 @@
         "icon": "qi_letter"
       },
       "delay_hours": 0
+    },
+    {
+      "id": "caverns_letter",
+      "quest_id": "cv_in_your_own_hand",
+      "trigger": {
+        "level": 60
+      },
+      "sender": "You",
+      "subject": "Read this one before you do anything else",
+      "body": "I know. I didn't believe it either, and I remember sitting where you're sitting and reading this twice. It's your handwriting. Look at the way you do your sevens.\n\nGo to Tanaris, and then go under it. There's a stair in the Abyssal Sands that wasn't there last week, and it goes down a very long way. At the bottom there's a big hall with a fire in it, and a tauren called Hallaya who'll ask you to wipe your feet. Do what she says. There's a man there as well, and you'll like him. Everybody does. Don't let that make your mind up for you.\n\nI can't tell you the rest, because I'm looking at the letter that I got, and it stops here too. Eat something before you go down.\n\nP.S. It's dated next year because it's next year. You'll see.",
+      "item": {
+        "id": "cvq_own_letter",
+        "name": "A Letter From Yourself",
+        "description": "It's your handwriting, on paper that you don't own yet. The date at the top is a year from now, and you've drawn a little face at the bottom.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 0
     }
   ]
 }
