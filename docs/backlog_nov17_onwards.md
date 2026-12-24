@@ -17,7 +17,7 @@ How this file works:
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
-  come, waiting on art: its own five fight backdrops; the prompts are written (`docs/dire_maul_background_prompts.md`).
+  come, waiting on art: its own five fight backdrops; the prompts are written (`docs/caverns_art_prompts.md`, sheets CG-C and CG-D).
 - **The Caverns of Time**, the second level-60-only region (Kyle, 22 and 23 Dec 2026). Under Tanaris: a hub run by Oryon's hunters,
   three doors into different ages that each go deeper, five heroic dungeons at item level 69, seven bosses at 75, and crafting 300-325.
   Kyle's answers and the draft are in `docs/caverns_of_time_brief.md`. Nothing's built yet.
