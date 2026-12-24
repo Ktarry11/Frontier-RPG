@@ -21,7 +21,8 @@ LORE = ROOT / "data/atlas/lore.json"
 
 def _is_dungeon(name):
     from world.zone_classification import DUNGEONS
-    return name in DUNGEONS
+    from world import atlas
+    return name in DUNGEONS or any(name == d["run"] for d in atlas.raid_runs())
 
 
 def _place(data):

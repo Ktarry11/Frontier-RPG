@@ -281,6 +281,37 @@ def build_catalogue():
     return out
 
 
+#: the leviathans' page: seven bosses in seven maps, with nothing to walk into
+LEVIATHANS = "The Seven Leviathans"
+_RAIDS = None
+
+
+def raid_runs():
+    """The raids and the leviathans, in the shape of a run (24 Dec 2026). They're kept out of catalogue(), which the
+    callboards, the speedrun boards, timewalking, the achievements and the heroic rewards all read as "every dungeon"."""
+    global _RAIDS
+    if _RAIDS is None:
+        from world import raid
+        links = _links()
+        _RAIDS = []
+        for r in raid._load().values():
+            maps = list(r["maps"])
+            outside = sorted(src for src, table in links.items() if src not in maps
+                             and any(dest[0] == maps[0] for dest in table.values()))
+            _RAIDS.append({"run": r["name"], "parts": maps, "parent": outside[0] if outside else None, "levels": [60, 60],
+                           "bosses": list(r["bosses"]), "hidden": False, "kind": "raid"})
+        cre = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
+        lev = [n for n, d in cre.items() if d.get("raid_boss") and d.get("is_boss") and not d.get("raid")]
+        _RAIDS.append({"run": LEVIATHANS, "parts": [LEVIATHANS], "parent": "Under the sea", "levels": [60, 60],
+                       "bosses": lev, "hidden": False, "kind": "raid"})
+    return _RAIDS
+
+
+def book():
+    """Every page of the Atlas: the dungeons by level, then the raids."""
+    return catalogue() + raid_runs()
+
+
 def catalogue():
     global _CAT
     if _CAT is None:
@@ -315,10 +346,15 @@ def run_of_boss(boss):
     return _run_index()[2].get(boss)
 
 
+def page_of_boss(boss):
+    """The page of the Atlas a boss is on, raids and leviathans included."""
+    return run_of_boss(boss) or next((d["run"] for d in raid_runs() if boss in d["bosses"]), None)
+
+
 def visible(rec=None):
     """The list as this account sees it: every visible dungeon, and a hidden one only once discovered."""
     rec = rec or record()
-    return [d for d in catalogue() if not d["hidden"] or d["run"] in rec.discovered
+    return [d for d in book() if not d["hidden"] or d["run"] in rec.discovered
             or any(p in rec.discovered for p in d["parts"])]
 
 
@@ -471,7 +507,8 @@ def lore():
 
 
 def reset_caches():
-    global _CAT, _ABIL, _LORE, _HEROIC_ONLY
+    global _CAT, _ABIL, _LORE, _HEROIC_ONLY, _RAIDS
+    _RAIDS = None
     _CAT = _ABIL = _LORE = _HEROIC_ONLY = None
 
 
@@ -485,7 +522,7 @@ def on_boss_fight(engine):
     try:
         rec = record()
         for e in getattr(engine, "enemies", []) or []:
-            if getattr(e, "is_boss", False) and not getattr(e, "is_summoned", False) and run_of_boss(e.name):
+            if getattr(e, "is_boss", False) and not getattr(e, "is_summoned", False) and page_of_boss(e.name):
                 rec.note_fought(e.name, _heroic(engine))
     except Exception as exc:
         print(f"WARNING: atlas fight hook: {exc}")
@@ -493,7 +530,7 @@ def on_boss_fight(engine):
 
 def on_ability(engine, caster, ability_name):
     try:
-        if getattr(caster, "is_boss", False) and not getattr(caster, "is_summoned", False) and run_of_boss(caster.name):
+        if getattr(caster, "is_boss", False) and not getattr(caster, "is_summoned", False) and page_of_boss(caster.name):
             record().note_ability(caster.name, ability_name, _heroic(engine))
     except Exception as exc:
         print(f"WARNING: atlas ability hook: {exc}")
@@ -502,7 +539,7 @@ def on_ability(engine, caster, ability_name):
 def on_mechanic(engine, boss, name):
     """A script's mechanic fired (combat/encounters): the boss it belongs to and the mechanic's name."""
     try:
-        if boss is not None and run_of_boss(getattr(boss, "name", "")):
+        if boss is not None and page_of_boss(getattr(boss, "name", "")):
             record().note_ability(boss.name, name, _heroic(engine))
     except Exception as exc:
         print(f"WARNING: atlas mechanic hook: {exc}")
@@ -524,7 +561,7 @@ def on_drop(engine, boss, item_name):
     """boss: the boss's name, or the boss."""
     try:
         name = boss if isinstance(boss, str) else getattr(boss, "name", "")
-        if run_of_boss(name):
+        if page_of_boss(name):
             record().note_drop(name, item_name, _heroic(engine))
     except Exception as exc:
         print(f"WARNING: atlas drop hook: {exc}")

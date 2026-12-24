@@ -22,8 +22,7 @@ How this file works:
 - **The tier 1 raids and the seven leviathans, reworked before the Fallen Bluff** (Kyle, 23 Dec 2026: "before fallen bluffs
   we look at the other T1 raids + leviathans....scale these and work these....then based on that fallen bluffs is a step
   up", and "We can rework these raids and raid zones properly"), for players in item level 69-75. The fights and all three raids' maps
-  are done (`docs/raid_standard.md`). Still to come: a look at the leviathans' lairs, and the raids in the Dungeon Atlas,
-  which only lists dungeons today (every raid fight already has its Atlas text written).
+  are done (`docs/raid_standard.md`). Still to come: a look at the leviathans' lairs.
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
   come, waiting on art: its own five fight backdrops; the prompts are written (`docs/dire_maul_background_prompts.md`).

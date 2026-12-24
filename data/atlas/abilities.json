@@ -35380,5 +35380,921 @@
     "text": "After 2 turns, deals 7,592 Frost damage shared evenly across the party."
    }
   ]
+ },
+ "Overseer Sannoreth": {
+  "normal": [
+   {
+    "name": "Pick to the Chest",
+    "text": "Marks the tank and strikes 2 turns later for 9,834 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Crystal Creep",
+    "text": "Magic. Stacks on a party member other than the tank: deals 382 Arcane damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Wall Collapse",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,463 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "The Wall Takes Her",
+    "text": "From 33% health: Damage dealt increases by 6% every turn, up to 36%."
+   },
+   {
+    "name": "The Seam Gives Way",
+    "text": "After 2 turns, deals 17,484 Arcane damage shared evenly across the party."
+   },
+   {
+    "name": "Sealed in Crystal",
+    "text": "Every 6 turns, grows a block of crystal round a party member who isn't the tank. They can't act. It has 8,633 health. If it isn't broken in 3 turns, it deals 10,927 Arcane damage to them."
+   },
+   {
+    "name": "Back to Work",
+    "text": "At 66% and 33% health, for 3 turns, she does nothing and takes 80% less damage while 4 Hollowed Diggers with 7,194 health each work on the roof. Each digger alive at the end deals 2,185 damage to everyone. If they all die in time, she takes 30% more damage for 2 turns."
+   }
+  ]
+ },
+ "The Counterpart": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 2,800 Arcane damage to one party member."
+   },
+   {
+    "name": "Mirrored Glare",
+    "text": "Magic. Reduces attack power by 70 and spell power by 70 for one party member for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Facet Edge",
+    "text": "Marks the tank and strikes 2 turns later for 20,033 Arcane damage."
+   },
+   {
+    "name": "Refraction",
+    "text": "Magic. Deals 1,232 Arcane damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Symmetry",
+    "text": "Casts for 2 turns, then deals 11,556 Arcane damage to every party member."
+   },
+   {
+    "name": "Every Face at Once",
+    "text": "From 66% health: After 4 turns, damage dealt increases by 8% every turn, up to 6 times."
+   },
+   {
+    "name": "All of You at Once",
+    "text": "After 2 turns, deals 36,986 Arcane damage shared evenly across the party."
+   },
+   {
+    "name": "Grown Copy",
+    "text": "Every 7 turns, grows a crystal copy of a party member with 16,567 health. After 2 turns it hardens each turn, dealing 25% more damage and taking 10% less, up to 5 times."
+   },
+   {
+    "name": "Two Halves",
+    "text": "At 66% and 33% health, for up to 5 turns, it does nothing and takes 90% less damage while its two halves fight you with 18,408 health each. If one half has been dead for 2 turns, the other brings it back at half health. If both die, it takes 30% more damage for 2 turns. If time runs out, each half left heals it for 4% of its health and everyone takes 9,246 Arcane damage."
+   }
+  ]
+ },
+ "The Hinge": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 26,493 Physical damage to one party member."
+   },
+   {
+    "name": "Bronze Brace",
+    "text": "Increases armour by 600 for 2 turns. Cooldown: 7 turns."
+   },
+   {
+    "name": "Bronze Knuckle",
+    "text": "Marks the tank and strikes 2 turns later for 15,411 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Door-Slab Sweep",
+    "text": "Marks one row and strikes it 2 turns later, dealing 7,704 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Held at the Threshold",
+    "text": "Magic. Stuns 1 party member for 1 turn. Deals 2,310 Physical damage to that row."
+   },
+   {
+    "name": "The Mosaics Wake",
+    "text": "From 66% health: Summons 2 Mosaic Sentinels."
+   },
+   {
+    "name": "The Door Lets Go",
+    "text": "From 33% health: Summons 2 Door-Kepts."
+   },
+   {
+    "name": "The Door Swings",
+    "text": "After 2 turns, deals 24,657 Physical damage shared evenly across the party. Ignores armor."
+   },
+   {
+    "name": "The Door Breathes",
+    "text": "Every 3 turns, everyone takes 1,848 Arcane damage. Each breath deals 25% more than the first did."
+   },
+   {
+    "name": "Shut the Door",
+    "text": "At 66% and 33% health, for 3 turns, it does nothing and takes 80% less damage while the door stands open with 24,921 health. Everyone takes 2,156 Arcane damage each turn it's open. Shut it and The Door Breathes starts again from its first breath, and the Hinge takes 30% more damage for 2 turns. If time runs out, everyone takes 10,786 Arcane damage and The Door Breathes gains 2 breaths."
+   }
+  ]
+ },
+ "The Chorus of Nine": {
+  "normal": [
+   {
+    "name": "The First Note",
+    "text": "Deals 1,236 Nature damage to one party member."
+   },
+   {
+    "name": "Undertone",
+    "text": "Heals an ally for 1,371. Cooldown: 6 turns."
+   },
+   {
+    "name": "Song of the Deep",
+    "text": "Casts for 2 turns, then deals 3,637 Nature damage to every party member."
+   },
+   {
+    "name": "Drowned Hearing",
+    "text": "Magic. Stacks on a party member other than the tank: deals 389 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Wave Over the Rail",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,846 Frost damage to each party member in it."
+   },
+   {
+    "name": "The Sea Comes Aboard",
+    "text": "After 2 turns, deals 18,191 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "The Hull",
+    "text": "Starts at 100%. Each round it loses 0.4% for the Chorus and for every singer alive, and 0.8% more for every Broken Voice. At 0% the boat sinks and everyone dies. The eight singers have 12,538 health each."
+   },
+   {
+    "name": "The Ninth Note",
+    "text": "At 66% and 33% health, holds one note for 3 turns inside a shield that absorbs 17,553 damage. Break it and the Chorus takes 30% more damage for 2 turns. If the note ends first, everyone takes 7,796 Nature damage and the hull loses 15%."
+   }
+  ]
+ },
+ "Tidewarden Ssarath": {
+  "normal": [
+   {
+    "name": "Barbed Trident",
+    "text": "Marks the tank and strikes 2 turns later for 14,638 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Breaker",
+    "text": "Marks one row and strikes it 2 turns later, dealing 7,704 Frost damage to each party member in it."
+   },
+   {
+    "name": "Barb Wound",
+    "text": "Bleed. Stacks on the tank: deals 539 Physical damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Turtle-Shell Guard",
+    "text": "Reduces damage taken by 50% for 2 turns."
+   },
+   {
+    "name": "Nowhere Left to Go",
+    "text": "From 33% health: After 4 turns, damage dealt increases by 8% every turn, up to 6 times."
+   },
+   {
+    "name": "Rogue Wave",
+    "text": "After 2 turns, deals 24,657 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "Lieutenants of the Rim",
+    "text": "At 66% and 33% health, for up to 4 turns, he does nothing and takes 90% less damage while two Sunless Myrmidons with 12,512 health fight in front of him. Each one alive heals him for 2% of his health every turn. If both die, he takes 30% more damage for 2 turns. If time runs out, they keep fighting beside him."
+   }
+  ]
+ },
+ "The Drowning Hand": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 2,800 Frost damage to one party member."
+   },
+   {
+    "name": "Saltwater Lungs",
+    "text": "Deals 2,100 Frost damage to one party member every turn for 4 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Open Hand",
+    "text": "Marks the tank and strikes 2 turns later for 14,638 Frost damage."
+   },
+   {
+    "name": "Held Under",
+    "text": "Magic. Stuns 1 party member for 1 turn. Deals 1,848 Frost damage to that row."
+   },
+   {
+    "name": "Churn",
+    "text": "Marks one row and strikes it 2 turns later, dealing 7,704 Frost damage to each party member in it."
+   },
+   {
+    "name": "Faster Current",
+    "text": "From 33% health: Damage dealt increases by 8% every turn, up to 48%."
+   },
+   {
+    "name": "The Undertow Takes Everything",
+    "text": "After 2 turns, deals 24,657 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "The Pull",
+    "text": "Magic. Every 4 turns, drags a party member from the back row to the front for 3 turns and deals 693 Frost damage to them each turn. Dispelling it lets them go."
+   },
+   {
+    "name": "The Fist Closes",
+    "text": "At 66% and 33% health, for up to 3 turns, it does nothing and takes 80% less damage while it holds 2 party members, who can't act. Each is held by a finger with 16,479 health. Killing the finger frees them, and so does healing them for 50% of their health. Free both and it takes 30% more damage for 2 turns. Anyone still held at the end takes 12,328 Frost damage."
+   }
+  ]
+ },
+ "High Tidecaller Ysandra": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 2,799 Shadow damage to one party member."
+   },
+   {
+    "name": "Tidecaller's Mending",
+    "text": "Heals an ally for 1,763. Cooldown: 6 turns."
+   },
+   {
+    "name": "Black Water Bolt",
+    "text": "Marks the tank and strikes 2 turns later for 13,868 Shadow damage."
+   },
+   {
+    "name": "Drowned Hymn",
+    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+   },
+   {
+    "name": "Ink in the Veins",
+    "text": "Magic. Deals 616 Shadow damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "The Acolytes Sing",
+    "text": "From 66% health: Summons 2 Sunless Acolytes."
+   },
+   {
+    "name": "The Water Rises",
+    "text": "From 33% health: After 4 turns, damage dealt increases by 8% every turn, up to 6 times."
+   },
+   {
+    "name": "Tide of Black Water",
+    "text": "After 2 turns, deals 23,115 Shadow damage shared evenly across the party."
+   },
+   {
+    "name": "Call From Below",
+    "text": "Every 5 turns, casts for 2 turns. If it isn't interrupted, she heals for 4% of her health and a Spawn of the Shadow with 10,189 health joins the fight."
+   },
+   {
+    "name": "Three Black Pearls",
+    "text": "At 66% and 33% health, for up to 5 turns, she does nothing and takes 90% less damage while three pearls with 11,463 health hang round her. One is lit at a time, and it changes every 2 turns. Dark pearls take 90% less damage. Everyone takes 1,848 Shadow damage each turn. Break all three and she takes 30% more damage for 2 turns. If time runs out, each pearl left deals 4,622 Shadow damage to everyone."
+   }
+  ]
+ },
+ "Shadow of Tethys": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 1,229 Frost damage to one party member."
+   },
+   {
+    "name": "Unheard",
+    "text": "Magic. Weakens for one party member for 1 turn. Cooldown: 5 turns."
+   },
+   {
+    "name": "Sunless Cold",
+    "text": "Magic. Deals 360 Frost damage to one party member every turn for 4 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "A Man's Hand",
+    "text": "Marks the tank and strikes 2 turns later for 12,917 Frost damage."
+   },
+   {
+    "name": "Sunless Silence",
+    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+   },
+   {
+    "name": "Sealed Away",
+    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Shadow of Tethys takes 9,317 damage. Deals 387 Frost damage to them every turn while held."
+   },
+   {
+    "name": "The Deep Presses",
+    "text": "Marks one row and strikes it 2 turns later, dealing 6,457 Frost damage to each party member in it."
+   },
+   {
+    "name": "All the Weight of the Sea",
+    "text": "After 2 turns, deals 21,958 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "The Weight",
+    "text": "Everyone takes 129 Frost damage every turn, and 129 more each turn after that."
+   },
+   {
+    "name": "Less of Their God, More of Him",
+    "text": "Deals 10% more damage below 66% health, and 25% more below 33%."
+   },
+   {
+    "name": "The Crown Slips",
+    "text": "At 66% and 33% health, he kneels for 3 turns, does nothing and takes 40% more damage. The crown beside him has 34,165 health. Break it in time and The Weight starts again from nothing. Leave it and The Weight keeps growing."
+   }
+  ]
+ },
+ "Skarnvald, the Gate-Thane": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 12,326 Physical damage to one party member."
+   },
+   {
+    "name": "Thunder in the Stone",
+    "text": "Deals 2,773 Nature damage to every party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Gate-Hammer",
+    "text": "Marks the tank and strikes 2 turns later for 12,303 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Rune-Shield",
+    "text": "For 2 turns, every offensive spell cast at Skarnvald, the Gate-Thane deals 1,941 Arcane damage back to its caster."
+   },
+   {
+    "name": "Thane's Sweep",
+    "text": "From 66% health: Marks one row and strikes it 2 turns later, dealing 6,475 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Rune-Shield Bash",
+    "text": "Magic. Stuns 1 party member for 1 turn. Deals 1,294 Physical damage to that row."
+   },
+   {
+    "name": "The Gate Holds",
+    "text": "From 33% health: After 2 turns, deals 19,427 Nature damage shared evenly across the party."
+   },
+   {
+    "name": "The Two Seals",
+    "text": "At 66% and 33% health, for up to 4 turns, he does nothing and takes 80% less damage while two seals with 14,542 health hold the gate. The Steel Seal takes 50% less damage from spells, and the Spell Seal takes 50% less from physical attacks. Break both and he takes 30% more damage for 2 turns. Each seal left at the end deals 4,531 Nature damage to everyone."
+   }
+  ]
+ },
+ "Skald-Chief Vey'thrar": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 2,809 Nature damage to one party member."
+   },
+   {
+    "name": "Shackled Note",
+    "text": "Magic. Reduces spell power by 70 and attack power by 70 for one party member for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Storm-Verse",
+    "text": "Marks the tank and strikes 2 turns later for 13,098 Nature damage."
+   },
+   {
+    "name": "Storm-Song",
+    "text": "Magic. Deals 539 Nature damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Crescendo",
+    "text": "From 33% health: Casts for 2 turns, then deals 4,622 Nature damage to every party member."
+   },
+   {
+    "name": "The Song Breaks Stone",
+    "text": "After 2 turns, deals 21,575 Nature damage shared evenly across the party."
+   },
+   {
+    "name": "The Bound Choir",
+    "text": "Three singers with 10,226 health each. He takes 12% less damage for each one singing. Below 66% health he calls three more once the last of them is dead."
+   },
+   {
+    "name": "Drown Him Out",
+    "text": "At 66% and 33% health, for up to 3 turns, he sings and does nothing else, and takes 80% less damage. Attacks from anyone on the great drum count as one beat each, whatever they hit for. Land 9 beats and he takes 30% more damage for 2 turns. If the song ends first, everyone takes 9,246 Nature damage."
+   }
+  ]
+ },
+ "The Foundry Sentinel": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 26,113 Physical damage to one party member."
+   },
+   {
+    "name": "Vent Steam",
+    "text": "Increases armour by 600 for 2 turns. Cooldown: 7 turns."
+   },
+   {
+    "name": "Forge Hammer",
+    "text": "Marks the tank and strikes 2 turns later for 14,638 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Hammerfall",
+    "text": "Marks one row and strikes it 1 turn later, dealing 4,622 Fire damage to each party member in it."
+   },
+   {
+    "name": "Molten Spatter",
+    "text": "Magic. Stacks on a party member other than the tank: deals 462 Fire damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Overdriven",
+    "text": "From 33% health: Damage dealt increases by 8% every turn, up to 48%."
+   },
+   {
+    "name": "Both Hammers",
+    "text": "After 2 turns, deals 23,115 Physical damage shared evenly across the party. Ignores armor."
+   },
+   {
+    "name": "Both Doors Open",
+    "text": "At 66% and 33% health, its furnace doors stand open for 3 turns. It does nothing and takes 50% more damage. Every attack on it deals 1,386 Fire damage to the attacker."
+   }
+  ]
+ },
+ "Calyx, the Living Crucible": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 915 Fire damage to one party member."
+   },
+   {
+    "name": "Pour",
+    "text": "Deals 741 Fire damage to every party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Crystal Claw",
+    "text": "Marks the tank and strikes 2 turns later for 8,661 Fire damage."
+   },
+   {
+    "name": "White Heat",
+    "text": "Magic. Deals 336 Fire damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Shards Break Off",
+    "text": "From 66% health: Summons 2 Molten Shards."
+   },
+   {
+    "name": "Running White",
+    "text": "From 33% health: After 4 turns, damage dealt increases by 8% every turn, up to 6 times."
+   },
+   {
+    "name": "The Pour",
+    "text": "After 2 turns, deals 14,436 Fire damage shared evenly across the party."
+   },
+   {
+    "name": "Hardening",
+    "text": "Magic. Every 2 turns, whoever it's fighting gains a layer that slows them by 4%. At 4 layers they take 13,474 Fire damage, everyone else takes 6,736, and the layers start again."
+   },
+   {
+    "name": "Poured Into Shape",
+    "text": "At 66% and 33% health, for up to 4 turns, it does nothing and takes 50% less damage while everyone is coated in a cast. Healing worth 8% of someone's health breaks their cast. Break them all and it takes 30% more damage for 2 turns. Anyone still coated at the end takes 11,549 Fire damage."
+   }
+  ]
+ },
+ "Corvane the Grafted": {
+  "normal": [
+   {
+    "name": "Crystal Hammer",
+    "text": "Marks the tank and strikes 2 turns later for 14,864 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Shards Off the Arm",
+    "text": "Marks one row and strikes it 2 turns later, dealing 8,173 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Hammer and Anvil",
+    "text": "After 2 turns, deals 20,810 Physical damage shared evenly across the party. Ignores armor."
+   },
+   {
+    "name": "The Grafted",
+    "text": "Isselt and Brannoc fight beside him with 41,862 health each. Each time one of the three dies, the others deal 25% more damage."
+   },
+   {
+    "name": "Isselt's Mend",
+    "text": "While Isselt lives, casts every 4 turns. If it isn't interrupted, all three heal for 6% of their health."
+   },
+   {
+    "name": "Brannoc's Shell",
+    "text": "While Brannoc lives, every 6 turns Corvane takes 50% less damage for 2 turns."
+   }
+  ]
+ },
+ "Lancer Prime Kaedris": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 2,800 Nature damage to one party member."
+   },
+   {
+    "name": "Lancer's Charge",
+    "text": "Deals 5,602 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 5 turns."
+   },
+   {
+    "name": "Prime Guard",
+    "text": "Absorbs 1,400 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Storm Lance",
+    "text": "Marks the tank and strikes 2 turns later for 11,556 Nature damage."
+   },
+   {
+    "name": "Sweep of the Lance",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,392 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Mirrored Guard",
+    "text": "Every 5 turns, gains armor worth half the tank's own for 3 turns."
+   }
+  ]
+ },
+ "Forgemaster Ilvane Ostra": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 2,612 Arcane damage to one party member."
+   },
+   {
+    "name": "Plans Drawn",
+    "text": "Magic. Increases physical damage taken by 15% for one party member for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Ghost Hammer",
+    "text": "Marks the tank and strikes 2 turns later for 13,868 Arcane damage."
+   },
+   {
+    "name": "Branded",
+    "text": "Magic. Deals 539 Fire damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "The Whole Forge",
+    "text": "From 33% health: After 4 turns, damage dealt increases by 8% every turn, up to 6 times."
+   },
+   {
+    "name": "Forge-Fire",
+    "text": "After 2 turns, deals 23,115 Fire damage shared evenly across the party."
+   },
+   {
+    "name": "Reforge",
+    "text": "When a Forge-Bound Golem with 22,410 health is broken, casts for 2 turns. If it isn't interrupted, the golem comes back at full health."
+   },
+   {
+    "name": "Three Blows",
+    "text": "At 66% and 33% health, takes 30% less damage and raises her hammer 3 times, one blow every 2 turns. Each blow that isn't interrupted deals 6,934 Arcane damage to everyone. Stop 2 of them and she takes 30% more damage for 2 turns."
+   }
+  ]
+ },
+ "Thrundvar, the Engine That Hungers": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 2,799 Nature damage to one party member."
+   },
+   {
+    "name": "Static",
+    "text": "Deals 1,307 Nature damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Struck",
+    "text": "Deals 4,850 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Storm Arm",
+    "text": "Marks the tank and strikes 2 turns later for 15,411 Nature damage."
+   },
+   {
+    "name": "The Hunger",
+    "text": "Deals 8,474 Physical damage to the most wounded party member and heals Thrundvar, the Engine That Hungers for the damage dealt. Ignores armor."
+   },
+   {
+    "name": "Discharge",
+    "text": "Marks one row and strikes it 2 turns later, dealing 7,704 Nature damage to each party member in it."
+   },
+   {
+    "name": "Overload",
+    "text": "From 33% health: After 3 turns, damage dealt increases by 10% every turn, up to 8 times."
+   },
+   {
+    "name": "It Eats the Light",
+    "text": "After 2 turns, deals 26,197 Nature damage shared evenly across the party."
+   },
+   {
+    "name": "Storm-Fed Conduit",
+    "text": "Below 66% health, calls 2 conduits with 16,185 health every 7 turns. Each one alive heals it for 1% of its health every turn."
+   },
+   {
+    "name": "The Hunger Opens",
+    "text": "At 66% and 33% health, does nothing for 3 turns but feed, and everyone takes 2,772 Nature damage each turn. Deal 53,950 damage to it in that time and it takes 30% more damage for 2 turns. If you don't, it deals 25% more damage for the rest of the fight."
+   },
+   {
+    "name": "One Last Pull",
+    "text": "The first time it falls to 5% health, heals for 6% and deals 5,392 Nature damage to everyone."
+   }
+  ]
+ },
+ "Grandmother Coil": {
+  "normal": [
+   {
+    "name": "The Coil Closes",
+    "text": "Deals 2,677 Nature damage to one party member."
+   },
+   {
+    "name": "The Coil Closes, Again",
+    "text": "Deals 13,640 Nature damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Thrash of the Ages",
+    "text": "Marks the tank and strikes 2 turns later for 13,868 Nature damage."
+   },
+   {
+    "name": "Swallowed Whole",
+    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Grandmother Coil takes 14,751 damage. Deals 924 Nature damage to them every turn while held."
+   },
+   {
+    "name": "Venom of Ages",
+    "text": "Poison. Deals 693 Nature damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Grandmother's Patience",
+    "text": "From 33% health: Damage dealt increases by 7% every turn, up to 42%."
+   },
+   {
+    "name": "The Kelp Goes Still",
+    "text": "After 2 turns, deals 24,657 Nature damage shared evenly across the party."
+   },
+   {
+    "name": "Her Brood Comes Home",
+    "text": "At 66% and 33% health, for 3 turns, she does nothing and takes 80% less damage while 4 Coilspawn with 13,767 health swim to her. Each one that reaches her heals her for 3% of her health. If none do, she takes 30% more damage for 2 turns."
+   }
+  ]
+ },
+ "The Pale Shark": {
+  "normal": [
+   {
+    "name": "Out of the Pale",
+    "text": "Deals 2,216 Frost damage to one party member."
+   },
+   {
+    "name": "The Length of a Ship",
+    "text": "Deals 3,182 Frost damage to every party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Swallowed by the Blue",
+    "text": "Deals 5,635 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 5 turns."
+   },
+   {
+    "name": "Out of the Pale, Again",
+    "text": "Deals 11,290 Frost damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Never a Sound",
+    "text": "Absorbs 434 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Pale Jaws",
+    "text": "Marks the tank and strikes 2 turns later for 13,868 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Tail Sweep",
+    "text": "Marks one row and strikes it 2 turns later, dealing 7,704 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Blood in the Water",
+    "text": "Bleed. Deals 693 Physical damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "No Sound at All",
+    "text": "From 33% health: After 4 turns, damage dealt increases by 7% every turn, up to 5 times."
+   },
+   {
+    "name": "Out of the Blue",
+    "text": "After 2 turns, deals 23,115 Physical damage shared evenly across the party. Ignores armor."
+   },
+   {
+    "name": "The Weakest One",
+    "text": "Every 5 turns, bites the most wounded party member for 6,934 damage. The bite deals double to anyone below 50% health."
+   },
+   {
+    "name": "She Can Smell It",
+    "text": "At 66% and 33% health, she's gone for 3 turns and takes 90% less damage. When she comes back, everyone below 75% health takes 11,556 damage. If nobody is, she takes 30% more damage for 2 turns."
+   }
+  ]
+ },
+ "The Lure": {
+  "normal": [
+   {
+    "name": "The Lure's Light",
+    "text": "Deals 1,622 Arcane damage to one party member."
+   },
+   {
+    "name": "Jaws Out of the Dark",
+    "text": "Deals 2,330 Arcane damage to every party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Drawn In",
+    "text": "Deals 4,126 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 5 turns."
+   },
+   {
+    "name": "The Lure's Light, Again",
+    "text": "Deals 8,267 Arcane damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Never a Sound",
+    "text": "Absorbs 434 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "The Mouth Closes",
+    "text": "Marks the tank and strikes 1 turn later for 13,098 Physical damage. The target takes 25% more damage for 3 turns. Ignores armor."
+   },
+   {
+    "name": "A Light Like Theirs",
+    "text": "Casts for 2 turns, then deals 6,934 Arcane damage to every party member."
+   },
+   {
+    "name": "The Lure Turns",
+    "text": "For 2 turns, every offensive spell cast at The Lure deals 1,848 Arcane damage back to its caster."
+   },
+   {
+    "name": "Feeding in the Dark",
+    "text": "From 33% health: Deals 6,164 Arcane damage to the most wounded party member and heals The Lure for the damage dealt."
+   },
+   {
+    "name": "The Plains Go Dark",
+    "text": "After 2 turns, deals 24,657 Arcane damage shared evenly across the party."
+   },
+   {
+    "name": "Which Light",
+    "text": "At 66% and 33% health, for up to 3 turns, it does nothing and takes 90% less damage while four lights come on. The real one is marked Something Behind It and has 41,358 health. Put it out and the Lure takes 40% more damage for 2 turns. The other three have 8,862 health, and each one put out deals 4,622 Arcane damage to everyone. If time runs out, everyone takes 12,328 Arcane damage."
+   }
+  ]
+ },
+ "The Trench Ghost": {
+  "normal": [
+   {
+    "name": "Out of the Trench",
+    "text": "Deals 1,533 Frost damage to one party member."
+   },
+   {
+    "name": "Pale Coils",
+    "text": "Deals 2,202 Frost damage to every party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Taken Down",
+    "text": "Deals 3,899 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 5 turns."
+   },
+   {
+    "name": "Out of the Trench, Again",
+    "text": "Deals 7,812 Frost damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Never a Sound",
+    "text": "Absorbs 434 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Bone-White Jaw",
+    "text": "Marks the tank and strikes 2 turns later for 13,868 Frost damage."
+   },
+   {
+    "name": "The Cold Under Everything",
+    "text": "Magic. Deals 770 Shadow damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Torn-Sail Fins",
+    "text": "Marks one row and strikes it 2 turns later, dealing 7,704 Frost damage to each party member in it."
+   },
+   {
+    "name": "Taken From the Ledge",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 12,328 Frost damage to them, and 40% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "The Trench Remembers",
+    "text": "From 33% health: Damage dealt increases by 7% every turn, up to 42%."
+   },
+   {
+    "name": "Passing Over",
+    "text": "After 2 turns, deals 24,657 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "The Lights Go Out",
+    "text": "At 66% and 33% health, for 2 turns, it does nothing and takes 90% less damage. Any attack deals 5,392 Frost damage to whoever made it. Healing and defensive abilities are safe. If the party makes 2 attacks or fewer, it takes 40% more damage for 2 turns."
+   }
+  ]
+ },
+ "The Walking Hill": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 10,919 Physical damage to one party member."
+   },
+   {
+    "name": "Pulled Under the Silt",
+    "text": "Deals 5,880 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 5 turns."
+   },
+   {
+    "name": "The Shell Comes Down",
+    "text": "Marks the tank and strikes 2 turns later for 10,899 Physical damage. Ignores armor."
+   },
+   {
+    "name": "Pinned Under a Flipper",
+    "text": "Magic. Stuns 1 party member for 1 turn. Deals 1,719 Physical damage to that row."
+   },
+   {
+    "name": "Flipper Sweep",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,736 Physical damage to each party member in it. Ignores armor."
+   },
+   {
+    "name": "Silt in the Lungs",
+    "text": "Magic. Stacks on a party member other than the tank: deals 401 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "The Forest on Its Back",
+    "text": "From 66% health: Summons 2 Holdfast Crawlers."
+   },
+   {
+    "name": "A Hundred Years Awake",
+    "text": "From 33% health: Damage dealt increases by 7% every turn, up to 42%."
+   },
+   {
+    "name": "The Floor Tilts",
+    "text": "After 2 turns, deals 18,358 Nature damage shared evenly across the party."
+   },
+   {
+    "name": "Turn It Over",
+    "text": "At 66% and 33% health, shuts itself in its shell for 3 turns, which absorbs 69,082 damage. It does nothing but rock, dealing 2,063 Nature damage to everyone each turn. Break the shell and it takes 50% more damage for 2 turns. If you don't, it heals for 5% of its health."
+   }
+  ]
+ },
+ "The Bell Mother": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 2,799 Holy damage to one party member."
+   },
+   {
+    "name": "Tangled in Threads",
+    "text": "Deals 7,121 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 5 turns."
+   },
+   {
+    "name": "Bell-Weight",
+    "text": "Marks the tank and strikes 2 turns later for 13,098 Holy damage."
+   },
+   {
+    "name": "Stinging Threads",
+    "text": "Poison. Deals 693 Nature damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "The Bell Rings",
+    "text": "Casts for 2 turns, then silences every spellcaster in the party for 1 turn."
+   },
+   {
+    "name": "Light Drawn Upward",
+    "text": "From 33% health: Deals 6,164 Holy damage to the most wounded party member and heals The Bell Mother for the damage dealt."
+   },
+   {
+    "name": "Toll",
+    "text": "After 2 turns, deals 24,657 Holy damage shared evenly across the party."
+   },
+   {
+    "name": "Every Thread at Once",
+    "text": "At 66% and 33% health, for up to 4 turns, she does nothing and takes 90% less damage while 5 threads with 10,140 health hang down. Every turn, each thread deals 3,082 Holy damage to a different party member and heals her for as much. Cut them all and she takes 30% more damage for 2 turns."
+   }
+  ]
+ },
+ "The Boiling Fist": {
+  "normal": [
+   {
+    "name": "Attack",
+    "text": "Deals 13,166 Physical damage to one party member."
+   },
+   {
+    "name": "Speared and Dragged",
+    "text": "Deals 33,485 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 5 turns."
+   },
+   {
+    "name": "Faster Than Sight",
+    "text": "Increases attack power by 54 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "The Fist",
+    "text": "Marks the tank and strikes 1 turn later for 13,141 Physical damage. The target takes 25% more damage for 3 turns. Ignores armor."
+   },
+   {
+    "name": "Scalded",
+    "text": "Magic. Stacks on the tank: deals 622 Fire damage every turn per stack, up to 5 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Cavitation",
+    "text": "Marks one row and strikes it 2 turns later, dealing 7,607 Fire damage to each party member in it."
+   },
+   {
+    "name": "The Keepers Come",
+    "text": "From 66% health: Summons 2 Brine Court Eelmasters."
+   },
+   {
+    "name": "The Water Boils",
+    "text": "From 33% health: After 3 turns, damage dealt increases by 6% every turn, up to 6 times."
+   },
+   {
+    "name": "Shell-Crack Shockwave",
+    "text": "After 2 turns, deals 23,518 Fire damage shared evenly across the party."
+   },
+   {
+    "name": "The Long Wind-Up",
+    "text": "At 66% and 33% health, winds up for 3 turns and takes 40% less damage. Then it punches everyone for 15,217 Fire damage. Every attack that lands on it, whoever makes it, takes 8% off the punch. Take off all of it and it takes 30% more damage for 2 turns."
+   }
+  ]
  }
 }

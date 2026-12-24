@@ -108,7 +108,7 @@ WEEKLIES = {
         "fewer friends than a war party. I'll pay for a war party, because leviathan scale sells for more than pearls up "
         "top. She heals up and comes back every week, so I'll pay every week too. Go down to the Serpent's Coil and put "
         "Grandmother Coil in the ground.",
-        "Take flasks, take food, and take a healer who doesn't panic. I'm not paying for funerals, I'm paying for scale.",
+        "Take flasks, take food, and take a healer who doesn't panic. If her young come swimming home, don't let one of them reach her, because she closes right up when they do.",
         "You did it, and the porters are carrying again without being bribed. Same time next week, friend? She'll be "
         "back, and so will my money."),
     "lev_wk_the_pale_shark": (
@@ -118,7 +118,7 @@ WEEKLIES = {
         "learned that she doesn't stay dead, because the old Deepcallers killed her once and she came back the next "
         "season. Fine, then we'll kill her every week. Take a proper crew down to the Shark's Run and kill the Pale "
         "Shark.",
-        "When she drags somebody out into the blue, hit her hard and fast. That's the only thing that makes her let go.",
+        "She goes off into the blue in the middle of a fight, and she isn't leaving. Get everyone patched up before she's back, because she comes for whoever's still bleeding.",
         "The bell's quiet tonight, and I like it quiet. I'll ring it once for you, which is a thing I never do for "
         "anybody alive."),
     "lev_wk_the_lure": (
@@ -127,7 +127,7 @@ WEEKLIES = {
         "as bright as it'll go. It's taken eleven of my people since the winter, and it took them because they thought "
         "it was one of us calling. It grows the light back every week, the way a weed grows back. Bring every friend "
         "you trust and kill the Lure out on the Glowfields, before somebody else swims toward it.",
-        "When its light breaks into little lights, they're the ones it's sending to fetch you. Put them out first.",
+        "When its light goes out, four more come on. Only one of them has something behind it. Put that one out, and leave the rest alone, because they burst.",
         "The plains are dark the right way again. I'll go out tonight with my light dimmed, and nothing will be "
         "pretending to be me."),
     "lev_wk_the_trench_ghost": (
@@ -136,7 +136,7 @@ WEEKLIES = {
         "it comes up the ledges every week, it takes whoever's on them, and our scouts have stopped going past the "
         "Hollow. I won't send them into the trench while it's there. Gather a war party, go down to the Ghost's Hollow "
         "and kill the Trench Ghost.",
-        "Listen for the whisper getting louder. When it does, the Ghost goes for whoever is keeping you all alive.",
+        "When the motes go dark, stop fighting. It can't see you, but it hears every blow. Stand still for a breath or two and it'll drift right past.",
         "The scouts went past the Hollow this morning, and every one of them came back. That's the best thing I've "
         "heard all week."),
     "lev_wk_the_walking_hill": (
@@ -146,7 +146,7 @@ WEEKLIES = {
         "the crawlers chew the old ones loose. I can't get them off it while it's alive, and I can't kill it with a "
         "hammer. So I'm hiring a war party every week, for as long as it keeps growing them. Go out to the Silt Fields "
         "and kill the Walking Hill.",
-        "It pulls into its shell when it's hurt. Hit the crawlers on its back while it hides, and it'll come out angry.",
+        "It shuts itself up in its shell when it's hurt. Don't wait for it to come out. Break the shell while it's in there and the whole thing goes over on its back.",
         "Look at the thickness on that. I'll have plates for every mat in Bellmoor by spring. Same time next week, and "
         "bring the same crew, because that one knew what it was doing."),
     "lev_wk_the_bell_mother": (
@@ -156,7 +156,7 @@ WEEKLIES = {
         "a new bell every week and rings it louder. The young singers can't work, and the pearl-takers have nothing to "
         "take. I've never asked anyone to kill anything before. Please gather a war party, go to the Spawning Terraces "
         "and quiet the Bell Mother.",
-        "When she rings, her threads drift loose and look for something to hold. Cut them before they find you.",
+        "When she lets all of her threads down at once, cut them, every one. Each thread drinks from somebody, and what it drinks goes back up to her.",
         "The clams opened this morning, every one of them, and I sang until my light hurt. Thank you. She'll ring "
         "again by next week, and I'm sorry to ask, but I will."),
     "lev_wk_the_boiling_fist": (
@@ -166,7 +166,7 @@ WEEKLIES = {
         "captain says it can't be chained by us and can't be killed by a few. Then bring more than a few. The "
         "Eelmasters heal it in the pens after every fight, so I'll pay every week it comes back. Go down to the "
         "Spawning Pens and kill the Boiling Fist.",
-        "Its strike boils the water round you. Get out of the steam before the second one comes.",
+        "When it folds that arm back, keep hitting it, all of you, however small the hit. Every blow takes something off the punch.",
         "The pens went quiet, and the Court's guards stood at the Pickets without their beast behind them. They looked "
         "smaller. I'll be there next week with the coin, and I'll be watching from the wall."),
 }
