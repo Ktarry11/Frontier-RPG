@@ -1008,17 +1008,21 @@ class PortalManager:
                 (134, 18): ("The Lantern Provinces", 10, 96),     # the Second Door
                 (75, 5): ("The Quiet Azeroth", 104, 169),         # the Third Door
             },
-            "The Unnamed Shore": {(6, 148): ("The Long Lodge", 21, 21), (196, 18): ("The Unfinished Hills", 10, 150)},
+            "The Unnamed Shore": {(6, 148): ("The Long Lodge", 21, 21), (196, 18): ("The Unfinished Hills", 10, 150), (9, 94): ("First Fire", 115, 54)},
             "The Unfinished Hills": {(4, 150): ("The Unnamed Shore", 191, 19), (150, 176): ("The Stopped Sea", 10, 90), (176, 14): ("The Makers' Yard", 110, 191)},
-            "The Lantern Provinces": {(4, 96): ("The Long Lodge", 129, 21), (206, 70): ("The Moon Road", 10, 96)},
+            "The Lantern Provinces": {(13, 40): ("Lanternwake", 123, 60), (4, 96): ("The Long Lodge", 129, 21), (206, 70): ("The Moon Road", 10, 96)},
             "The Moon Road": {(4, 96): ("The Lantern Provinces", 201, 70), (104, 20): ("The Festival House", 108, 181), (214, 104): ("The Long Burning", 201, 70)},
             "The Quiet Azeroth": {(104, 174): ("The Long Lodge", 75, 10), (158, 6): ("The Grown-Over City", 100, 191)},
             # the ages underneath, and where all three roads meet
             "The Stopped Sea": {(4, 90): ("The Unfinished Hills", 150, 171), (194, 72): ("The Red Court", 198, 96), (176, 146): ("The Hour That Stuck", 86, 163)},
             "The Long Burning": {(142, 10): ("The Ninth Generation", 105, 187), (206, 70): ("The Moon Road", 208, 104), (4, 96): ("The Red Court", 10, 104)},
-            "The Grown-Over City": {(100, 197): ("The Quiet Azeroth", 158, 11), (34, 184): ("Under the Drag", 15, 122)},
+            "The Grown-Over City": {(44, 146): ("The Last Open Shop", 58, 95), (100, 197): ("The Quiet Azeroth", 158, 11), (34, 184): ("Under the Drag", 15, 122)},
             "Under the Drag": {(86, 134): ("The Old Drag", 100, 181), (10, 126): ("The Grown-Over City", 34, 179), (168, 14): ("The Red Court", 106, 188)},
             "The Red Court": {(4, 104): ("The Long Burning", 10, 95), (106, 194): ("Under the Drag", 166, 20), (204, 96): ("The Stopped Sea", 188, 72)},
+            # and a town behind each
+            "First Fire": {(120, 54): ("The Unnamed Shore", 14, 94)},
+            "Lanternwake": {(128, 60): ("The Lantern Provinces", 18, 40)},
+            "The Last Open Shop": {(58, 100): ("The Grown-Over City", 44, 150)},
             # the ages' five dungeons (tools/handbuilt_caverns_deeps.py), heroic only: a door, and a short way out past the last boss
             "The Makers' Yard": {(110, 199): ("The Unfinished Hills", 176, 19), (218, 112): ("The Unfinished Hills", 176, 19)},
             "The Hour That Stuck": {(86, 171): ("The Stopped Sea", 176, 151), (86, 8): ("The Hour That Stuck: Half Past", 86, 11)},

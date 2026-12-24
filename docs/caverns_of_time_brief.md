@@ -1,6 +1,6 @@
 # The Caverns of Time: the second big level-60 zone
 
-**Status (24 Dec 2026): built, all but the towns. The hub and ten maps, 115 quests, the Long Hunt, the hidden places, the seven bosses (`tools/build_caverns_bosses.py`), the five dungeons (`tools/build_caverns_deeps.py`) and the crafting (`tools/build_caverns_crafting.py`) are in; `tools/build_caverns_all.py` rebuilds the lot in order. The three towns aren't, and the pictures are borrowed until Kyle's sheets come.**
+**Status (24 Dec 2026): built. The hub and ten maps, 115 quests, the Long Hunt, the hidden places, the seven bosses (`tools/build_caverns_bosses.py`), the five dungeons (`tools/build_caverns_deeps.py`) and the crafting (`tools/build_caverns_crafting.py`) and the three towns (`tools/build_caverns_towns.py`) are in; `tools/build_caverns_all.py` rebuilds the lot in order. The pictures are borrowed until Kyle's sheets come.**
 
 ## Decided by Kyle (23 Dec 2026)
 - **Where:** the Caverns of Time, under Tanaris. All level 60.
@@ -86,7 +86,7 @@ when he's from because it upsets people. **Faction: the Long Hunt.** Inn, shops,
    and very clean.
 
 ### Towns on the way down
-Each is its own map with an inn: **First Fire** (the First Morning, Oryon's oldest camp), **Lanternmere** (the Night Before, a town in the
+Each is its own map with an inn: **First Fire** (the First Morning, Oryon's oldest camp), **Lanternwake** (the Night Before, a town in the
 middle of its festival), and **the Last Open Shop** (Old Orgrimmar, the old orc's shop and the people round it).
 
 ## Five dungeons (heroic only, item level 69, seven or more bosses each)

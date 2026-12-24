@@ -420,6 +420,7 @@ def _build_all_zones():
     from tools import handbuilt_caverns_lantern as dcn, handbuilt_caverns_moonroad as dcm, handbuilt_caverns_quiet as dcq
     from tools import handbuilt_caverns_stopped as dcst, handbuilt_caverns_burning as dcb, handbuilt_caverns_grown as dcg
     from tools import handbuilt_caverns_under as dcu, handbuilt_caverns_redcourt as dcr
+    from tools import handbuilt_caverns_firstfire as dcff, handbuilt_caverns_lanternwake as dclm, handbuilt_caverns_openshop as dcos       # its three towns
     from tools import handbuilt_silithus_east as dsie          # SILITHUS (docs/silithus_brief.md, 22 Dec 2026)
     from tools import handbuilt_cenarion_hold as dchd
     from tools import handbuilt_silithus_south as dsis
@@ -602,6 +603,9 @@ def _build_all_zones():
         "The Understory": _map("The Understory", lambda: dugu.generate_ungoro_understory()),     # the cavern under all of it, 53-55
         "Fire Plume Ridge": _map("Fire Plume Ridge", lambda: dugf.generate_ungoro_ridge()),        # the volcano and the hive, 52-54
         "The Long Lodge": _map("The Long Lodge", lambda: dcl.generate_caverns_lodge()),          # the Caverns' hub, under Tanaris (60)
+        "First Fire": _map("First Fire", lambda: dcff.generate()),                               # the towns: the First Morning's,
+        "Lanternwake": _map("Lanternwake", lambda: dclm.generate()),                             # the Night Before's
+        "The Last Open Shop": _map("The Last Open Shop", lambda: dcos.generate()),               # and Old Orgrimmar's
         "The Unnamed Shore": _map("The Unnamed Shore", lambda: dcs.generate()),                  # the First Morning (60)
         "The Unfinished Hills": _map("The Unfinished Hills", lambda: dch.generate()),
         "The Lantern Provinces": _map("The Lantern Provinces", lambda: dcn.generate()),          # the Night Before (60)

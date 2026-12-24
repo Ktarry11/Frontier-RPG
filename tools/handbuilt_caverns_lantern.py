@@ -27,7 +27,7 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/caverns/baked_lantern"
 NAME = "The Lantern Provinces"
 W, H = 210, 180
-DOORS = {(4, 96): ("The Long Lodge", (10, 96)), (206, 70): ("The Moon Road", (201, 70))}
+DOORS = {(4, 96): ("The Long Lodge", (10, 96)), (206, 70): ("The Moon Road", (201, 70)), (13, 40): ("Lanternwake", (18, 40))}
 START = (10, 96)
 _M, _D = "moonglade/ground/", "dire_maul/ground/"
 NIGHT = (0.90, 0.94, 1.14)
@@ -63,7 +63,7 @@ ROADS = {
     "rings": ([(46, 96), (48, 118), (62, 138), (86, 150), (118, 150), (144, 136), (156, 112), (156, 70)], 2.4),
     "east": ([(112, 92), (136, 86), (156, 70), (180, 68), (208, 70)], 3.0),
     "terrace": ([(96, 28), (96, 12)], 2.0), "orchard": ([(148, 46), (166, 32), (178, 18)], 2.0), "glass": ([(144, 136), (160, 142), (176, 140)], 2.0),
-    "farm": ([(86, 150), (84, 168)], 2.0), "farm2": ([(84, 164), (110, 168), (136, 162), (144, 136)], 1.8), "west": ([(46, 74), (26, 62), (22, 40)], 1.8),
+    "farm": ([(86, 150), (84, 168)], 2.0), "farm2": ([(84, 164), (110, 168), (136, 162), (144, 136)], 1.8), "west": ([(46, 74), (26, 62), (22, 44), (13, 40)], 1.8),
 }
 #: clipped hedge, in the shapes a gardener likes
 HEDGE = S.many([S.poly([(16, 10), (52, 10), (52, 12.4), (18.4, 12.4), (18.4, 34), (16, 34)], 0), S.poly([(24, 18), (44, 18), (44, 20.4), (26.4, 20.4), (26.4, 32), (24, 32)], 0),
@@ -89,7 +89,7 @@ NPC_POSITIONS = {
     "cvn_door_hunter": (14, 91), "cvn_hostess": (118, 88), "cvn_boatman": (54, 100), "cvn_baker": (126, 96), "cvn_astronomer": (92, 14), "cvn_farmer": (90, 164),
     "cvn_glazier": (168, 138), "cvn_captain": (192, 66), "cvn_grandmother": (110, 100), "cvn_steward": (160, 30),
 }
-CAVES = {(4, 96): ("ent_moonlit_arch", 10, 9)}
+CAVES = {(13, 40): ("ent_town_highelf_gate", 9, 8), (4, 96): ("ent_moonlit_arch", 10, 9)}
 SUBZONES = [
     ("The Moonlit Door", 0, 84, 24, 26, None), ("The Festival Green", 92, 68, 52, 48, None), ("The Moon", 58, 50, 60, 86, None), ("The Terraces", 60, 2, 100, 42, None),
     ("The Night Farms", 28, 142, 118, 36, None), ("The Glasshouses", 152, 126, 50, 40, None), ("The West Gardens", 4, 4, 54, 76, None), ("The Outer Gate", 170, 50, 38, 40, None),

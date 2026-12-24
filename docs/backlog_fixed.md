@@ -7,10 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
-## 24 Dec 2026 (the Caverns of Time, all but the towns)
+## 24 Dec 2026 (the Caverns of Time)
 
 | What was wrong | What fixed it | Guard |
 |---|---|---|
+| The Caverns' three towns on the way down | First Fire, Lanternwake (called Lanternmere for an hour, which was too close to an older place's name) and the Last Open Shop: three maps, 36 people, an inn, shops and a mailbox in each (`tools/build_caverns_towns.py`) | `qa_portals`, `qa_service_npcs_in_towns`, `qa_npcs_clear_of_props` |
+| Two maps whose names differ only by a leading "The" share their people, their shops and their nodes | The new town was renamed | `qa_portals` refuses two maps with the same key |
+| Three of the Caverns' doors had no building round them: a lighthouse, a gatehouse and a shop front were looked for in the wrong folder | A building can be a way in now | `qa_portals` refuses a map prop with no picture on disk |
+| Pink specks round the great tree's leaves and roots | Cleaned off both trees | looked at in the game |
 | The Caverns of Time's seven raid-like bosses (Kyle: "raid-like ilvl 75 bosses", "Morrigan champion can be the hardest boss") | One an age, each a weekly for the Long Hunt with its own reason to go: `combat/encounters/caverns_bosses.py`, 77 epics at 75 made by hand, three a kill, fitted to raid gear. A careful party in 69s wins one fight in two to three in four, and only a party in 75s has a chance at the Champion. When he falls she walks out, and takes back every drop | `tools/qa_caverns_bosses.py` |
 | The Caverns of Time's five heroic dungeons (Kyle: "Ilvl 69 Dungeons") | The Makers' Yard, the Hour That Stuck (three floors), the Festival House, the Ninth Generation and the Old Drag (two floors): 35 bosses, 145 pieces at 69 with 13 small sets among them, 31 kinds of trash, 11 quests. Each boss fitted by `tools/fit_caverns_deeps.py` | `tools/build_caverns_deeps.py`'s own checks, `qa_portals`, `qa_heroic` |
 | Crafting 300-325 in the Caverns (Kyle: "It'll contain crafting 300-325") | `tools/build_caverns_crafting.py`: 32 materials, 23 pieces of gear, 8 enchantments, 10 brews and meals. Its theme's time, so five pieces build up the longer a fight goes on and the food lasts an hour | `qa_materials`, `qa_enchanting`, `qa_jewelcrafting`, `qa_recipe_sources` |

@@ -363,7 +363,7 @@ ZONE_BACKGROUND = {
     "The Hive's Throat: The Hundred Mouths": "hive",
     # --- the Caverns of Time (docs/caverns_of_time_brief.md): the game's own until sheets CG-A to CG-C are cut
     "The Long Lodge": "dark_dungeon", "The Unnamed Shore": "jungle", "The Unfinished Hills": "mountain",
-    "The Makers' Yard": "mountain", "The Hour That Stuck": "cb_athenaeum_sealed_wing", "The Hour That Stuck: Half Past": "cb_athenaeum_sealed_wing",
+    "First Fire": "jungle", "Lanternwake": "mg_empty_glade", "The Last Open Shop": "jungle", "The Makers' Yard": "mountain", "The Hour That Stuck": "cb_athenaeum_sealed_wing", "The Hour That Stuck: Half Past": "cb_athenaeum_sealed_wing",
     "The Hour That Stuck: One Minute To": "coast", "The Festival House": "cb_orrery_gardens", "The Ninth Generation": "fw_demon_wastes",
     "The Old Drag": "cave_warm", "The Old Drag: The First Camp": "cave_warm",
     "The Lantern Provinces": "fantasy_forest", "The Moon Road": "mg_empty_glade", "The Quiet Azeroth": "savanna",

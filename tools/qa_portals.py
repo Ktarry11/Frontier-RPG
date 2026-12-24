@@ -105,6 +105,24 @@ def main():
         print(f"FAIL only {exits} exit tiles found - the rig is not seeing the maps")
         return 1
 
+    # NPCs, shops and portals find a map by its key, and the key drops a leading "The": two maps that differ only by
+    # that would share their people (24 Dec 2026, a new Caverns town and an older place).
+    from world.zone_keys import zone_key
+    keys = {}
+    for name in zm.zones:
+        keys.setdefault(zone_key(name), []).append(name)
+    bad += [f"these maps share the key {k}: {v}" for k, v in keys.items() if len(v) > 1]
+
+    # A landmark whose picture isn't on disk draws nothing at all, and the map still builds: three Caverns doors stood
+    # bare on 24 Dec 2026 because their fronts were looked for in the wrong folder.
+    gone = {}
+    for name, zone in zm.zones.items():
+        for lm in getattr(zone, "landmarks", None) or []:
+            key = str(lm["sprite_key"])
+            if key.startswith("assets/") and not (ROOT / key).exists():
+                gone.setdefault(key, name)
+    bad += [f"{name}: its landmark {key} has no picture on disk" for key, name in gone.items()]
+
     # The renderer draws the marker after the art. Render one framed exit and one bare one.
     import pygame
     pygame.init()

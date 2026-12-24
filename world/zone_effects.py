@@ -310,7 +310,7 @@ UNDERCITY = {       # under the ruins: a dark vault lit green by the canals and 
 for _p, _maps, _towns in (
     (LONG_LODGE, ("The Long Lodge",), ()), (FIRST_MORNING, ("The Unnamed Shore", "The Unfinished Hills"), ()),
     (MOONGLADE, ("The Lantern Provinces", "The Moon Road"), ()), (LAST_DAY, ("The Stopped Sea",), ()), (RED_COURT, ("The Red Court",), ()),
-    (LONG_LODGE, ("Under the Drag",), ()), (FIRST_MORNING, ("The Grown-Over City",), ()),
+    (LONG_LODGE, ("Under the Drag",), ()), (FIRST_MORNING, ("The Grown-Over City",), ()), (FIRST_MORNING, ("First Fire", "The Last Open Shop"), ()), (MOONGLADE, ("Lanternwake",), ()),
     (DESERT, ("Valley of Trials", "Durotar", "Southern Thousand Needles", "Badlands North",
              "Badlands South"),
      ("Razor Hill", "Orgrimmar", "Ratchet", "Freewind Post", "Zeppelin Tower", "Kargath")),
