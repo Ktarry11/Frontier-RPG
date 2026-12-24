@@ -231,6 +231,9 @@ class BanterManager:
     #: the giants' lines with no map of their own were written for Un'Goro's two animals (tools/ungoro_banter.py)
     BEAST_MAPS = {"The Lakkari Basin", "The Terror Run", "Fire Plume Ridge"}
 
+    #: maps where somebody in the party always speaks, and somebody always answers
+    ALWAYS_SPEAK = {"The Quiet Azeroth"}
+
     def _elsewhere(self, line, zone):
         """A line that belongs to another map. A giant's line with no map belongs to Un'Goro's."""
         if not zone:
@@ -285,7 +288,9 @@ class BanterManager:
             return None
         if not force and self.since_last_beat < BEAT_COOLDOWN:
             return None
-        if not force and random.random() > TRIGGER_CHANCE.get(trigger, 0.5):
+        # the Quiet Azeroth: every recruit has something to say there, and somebody always says it (Kyle, 23 Dec 2026)
+        always = trigger == "zone_arrive" and zone in self.ALWAYS_SPEAK
+        if not force and not always and random.random() > TRIGGER_CHANCE.get(trigger, 0.5):
             # Stay quiet AND keep the cooldown running, so a skipped moment does not bank up into a
             # burst of three remarks the moment the dice finally land.
             return None
@@ -328,12 +333,14 @@ class BanterManager:
                                       exclude=(first.recruit_id,), topic=first.topic)
                 if same:
                     second = self._pick_speaker(self._unheard(same))
-            if second is None and random.random() < REPLY_CHANCE:
+            if second is None and (always or random.random() < REPLY_CHANCE):
                 replies = self._eligible(trigger, answer_ids, "reply", zone,
                                          exclude=(first.recruit_id,))
                 # An untopiced opener should not be answered by a line written to follow a specific
                 # subject - that is how you get a reply about Cairo after a remark about the weather.
                 replies = [r for r in replies if r.topic is None]
+                # an answer written for this very place comes before one that would do anywhere
+                replies = [r for r in replies if r.zone and r.text not in self.recent_lines] or replies
                 if replies:
                     second = self._pick_speaker(self._unheard(replies))
             if second is not None:

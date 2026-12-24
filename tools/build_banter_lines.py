@@ -375,6 +375,14 @@ def main():
     for rid, blocks in SILITHUS.items():
         for trigger, entries in blocks.items():
             LINES.setdefault(rid, {}).setdefault(trigger, []).extend(entries)
+    # the Quiet Azeroth's, one coming in and one in answer, for every recruit there is (tools/quiet_banter.py)
+    from tools.quiet_banter import LINES as QUIET
+    wrong = [f"{rid}: {p}" for rid, b in QUIET.items() for es in b.values() for e in es for p in voice_problems(e["text"])]
+    if wrong:
+        raise SystemExit("Quiet Azeroth banter:\n  " + "\n  ".join(wrong))
+    for rid, blocks in QUIET.items():
+        for trigger, entries in blocks.items():
+            LINES.setdefault(rid, {}).setdefault(trigger, []).extend(entries)
     names = {r["recruit_id"]: r["name"].split()[0]
              for r in json.loads((ROOT / "data/npcs/recruits.json").read_text(encoding="utf-8"))["recruits"]}
     unknown = set(LINES) - set(names)
