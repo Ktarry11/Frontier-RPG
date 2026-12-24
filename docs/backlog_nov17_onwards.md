@@ -15,7 +15,10 @@ How this file works:
 ---
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
-- **Art for the spellbook** (sheets SB1 to SB4, prompts sent to Kyle 24 Dec 2026): the book, the desk, the tabs and a drawing for each class.
+- **Asked for on 24 Dec 2026** (Kyle: "ensuring that everything being built is seamlessly integrated, like crafting, drops, even sprite drops,
+  auction house updates, collection tab updates", "with new factions we need new tabbards and new mounts. We should have raid only mounts"):
+  an audit of every zone, dungeon and raid for all of that; a tabard and a mount for every faction without; mounts that only raids drop; then
+  "the whole multi-player aspected", tested with a host and friends in separate games.
 - **Asked for on 23 Dec 2026:** "look over smoke tests, class balance, skills etc." Done on 23 and 24 Dec, and one thing's left to watch:
   the Tideweaver healer reads about 30% high at level 40 only. Worth a look once Kyle has healed with one.
 
@@ -41,11 +44,8 @@ How this file works:
   `claude/unmapped_build_plan.md`.
 
 ## 5. Tools
-- **The download is 3.3 GB** (measured 24 Dec 2026): 1.8 GB of baked ground, already compressed WebP, and 1.3 GB of PNG. Saving the PNGs as
-  lossless WebP saves next to nothing (2%), but at quality 92 they come to about 28% of the size, so about 1 GB less. It touches every
-  loader and it isn't pixel for pixel, so it needs a before-and-after look.
 - **GitHub's copy of the history is 9.2 GB**, and GitHub suggests staying under 10. Clearing the old pictures out of it means rewriting the
-  history, so it waits for Kyle's yes, and a full backup first.
+  history, so there's a full backup first. Kyle said yes on 24 Dec 2026: "Only clear whats no longer needed."
 - **The baker darkens a whole map when any tile is sealed.** `tools/bake_ashenvale.py` still lifts the woods field
   to at least 0.4 everywhere once a map has a sealed tile (checked 21 Dec). The fix is one line, but it re-lights
   every zone baked with sealed tiles, so it needs a before-and-after look at each.

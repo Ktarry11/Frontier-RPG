@@ -35,7 +35,7 @@ LEATHER = {"Mage": (44, 58, 104), "Warlock": (66, 40, 92), "Priest": (118, 104, 
            "Tinker": (92, 68, 40), "Runemaster": (54, 52, 98), "Stormbringer": (34, 66, 104), "Bloodmage": (104, 20, 26),
            "Tideweaver": (20, 78, 92), "Venomancer": (48, 84, 34), "Reaper": (42, 40, 52), "Chronomancer": (98, 84, 48),
            "Primalist": (74, 62, 34), "Barbarian": (100, 54, 32), "Witch Doctor": (78, 48, 84), "Felsworn": (58, 88, 28),
-           "Knight of Xoroth": (108, 30, 18), "Templar": (112, 92, 58), "Ranger": (52, 74, 44), "Guardian": (72, 76, 88)}
+           "Knight of Xoroth": (108, 30, 18), "Templar": (112, 92, 58), "Witch Hunter": (58, 34, 34), "Ranger": (52, 74, 44), "Guardian": (72, 76, 88)}
 
 
 def draw_rank_badge(screen, font, rank, rect):
@@ -52,7 +52,7 @@ class SkillsScreen(BaseScreen):
 
     BOOK = pygame.Rect(18, 8, 1106, 546)
     COLS, ROWS = 2, 7
-    CELL_H, ICON = 57, 42
+    CELL_H, ICON = 56, 42
     SLOT, PITCH = 44, 48
     BAR_X, BAR_Y = 92, 566
     EXTRA_X = 636
@@ -477,18 +477,27 @@ class SkillsScreen(BaseScreen):
             return None
 
     def _framed_icon(self, screen, what, rect, faded=False):
-        pygame.draw.rect(screen, (58, 36, 20), rect.inflate(6, 6), border_radius=5)
-        pygame.draw.rect(screen, (150, 112, 58), rect.inflate(6, 6), 1, border_radius=5)
+        side = round(rect.width * 1.24)
+        frame = _book.art("frame_later" if faded else "frame_open" if what is self.selected_ability else "frame", (side, side))
+        if frame is None:
+            pygame.draw.rect(screen, (58, 36, 20), rect.inflate(6, 6), border_radius=5)
+            pygame.draw.rect(screen, (150, 112, 58), rect.inflate(6, 6), 1, border_radius=5)
         pic = self._icon(what, rect.width)
         if pic is not None:
             if faded:
                 pic = pygame.transform.grayscale(pic) if hasattr(pygame.transform, "grayscale") else pic.copy()
                 pic.set_alpha(120)
             screen.blit(pic, rect)
+        if frame is not None:
+            screen.blit(frame, (rect.centerx - side // 2, rect.centery - side // 2))
 
     def render(self, screen):
         player = self._get_subject()
-        _bd.fill(screen, "menu_desk", (24, 20, 22))
+        desk = _bd.picture("spell_desk")
+        if desk is not None:
+            screen.blit(desk, (0, 0))
+        else:
+            _bd.fill(screen, "menu_desk", (24, 20, 22))
         book = self._book(player)
         groups, order = self._build_tabs(player)
         if self.active_tab not in groups:
@@ -581,9 +590,13 @@ class SkillsScreen(BaseScreen):
         x = L.x + 2
         for key, label in (("every_rank", "Every rank"), ("unlearned", "Not learned yet")):
             b = pygame.Rect(x, y, 15, 15)
-            pygame.draw.rect(screen, (246, 232, 202), b)
-            pygame.draw.rect(screen, INK, b, 1)
-            if getattr(self, key):
+            tick = _book.art("box_ticked" if getattr(self, key) else "box", (19, 19))
+            if tick is not None:
+                screen.blit(tick, (b.x - 2, b.y - 2))
+            else:
+                pygame.draw.rect(screen, (246, 232, 202), b)
+                pygame.draw.rect(screen, INK, b, 1)
+            if tick is None and getattr(self, key):
                 pygame.draw.lines(screen, INK_RED, False, [(b.x + 3, b.y + 7), (b.x + 6, b.y + 11), (b.x + 12, b.y + 2)], 3)
             t = self._words(screen, label, (b.right + 6, y - 2), 13, INK)
             self._boxes[key] = pygame.Rect(b.x - 3, b.y - 4, t.right - b.x + 6, 23)
@@ -595,7 +608,12 @@ class SkillsScreen(BaseScreen):
                 a = pygame.Rect(ax, y - 3, 18, 20)
                 pts = [(a.x, a.centery), (a.right, a.y), (a.right, a.bottom)] if step < 0 else \
                     [(a.right, a.centery), (a.x, a.y), (a.x, a.bottom)]
-                pygame.draw.polygon(screen, INK_RED if on else (190, 166, 130), pts)
+                pic = _book.art("turn_back" if step < 0 else "turn_on", (24, 23))
+                if pic is not None:
+                    pic.set_alpha(255 if on else 70)
+                    screen.blit(pic, pic.get_rect(center=a.center))
+                else:
+                    pygame.draw.polygon(screen, INK_RED if on else (190, 166, 130), pts)
                 if on:
                     self._arrows[step] = a.inflate(12, 10)
 
@@ -637,16 +655,25 @@ class SkillsScreen(BaseScreen):
                 return col
         return [""] * len(all_lines)
 
+    def _emblem(self, screen, R, player, alone):
+        """The class's own drawing, inked on the page: plain to see on an empty one, and only just there under writing."""
+        pic = _book.art("class_" + str(getattr(player, "char_class", "")).lower().replace(" ", "_"))
+        if pic is None:
+            return
+        pic.set_alpha(120 if alone else 26)
+        screen.blit(pic, pic.get_rect(center=(R.centerx, R.y + (300 if alone else 220))))
+
     def _right_leaf(self, screen, book, player):
         R = book.right
         self._rank_rects = []
         what = self.selected_ability
+        self._emblem(screen, R, player, what is None)
         if what is None:
-            self._words(screen, "Pick a spell to read about it.", (R.centerx, R.y + 150), 17, INK_SOFT, center=True)
+            self._words(screen, "Pick a spell to read about it.", (R.centerx, R.y + 4), 17, INK, center=True)
             for i, t in enumerate(("Drag one onto a bar, or click it and then a slot.", "Right-click a slot to empty it.",
                                    "The wheel turns the page.")):
-                self._words(screen, t, (R.centerx, R.y + 190 + i * 24), 14, INK_FAINT, center=True)
-            _book.rule(screen, R.x + 90, R.right - 90, R.y + 178)
+                self._words(screen, t, (R.centerx, R.y + 48 + i * 22), 14, INK_SOFT, center=True)
+            _book.rule(screen, R.x + 90, R.right - 90, R.y + 36)
             return
         big = pygame.Rect(R.x + 4, R.y + 4, 60, 60)
         self._framed_icon(screen, what, big, self._is_later(player, what))
@@ -726,7 +753,7 @@ class SkillsScreen(BaseScreen):
     def _bars(self, screen, player):
         panel = pygame.Rect(18, self.BAR_Y - 8, SCREEN_WIDTH - 36, SCREEN_HEIGHT - self.BAR_Y + 2)
         back = pygame.Surface(panel.size, pygame.SRCALPHA)
-        pygame.draw.rect(back, (18, 13, 12, 214), back.get_rect(), border_radius=8)
+        pygame.draw.rect(back, (18, 13, 12, 150), back.get_rect(), border_radius=8)
         pygame.draw.rect(back, (134, 100, 54, 255), back.get_rect(), 1, border_radius=8)
         screen.blit(back, panel)
         font = self.renderer.bold(13)
@@ -737,7 +764,12 @@ class SkillsScreen(BaseScreen):
         small = self.renderer.bold(11)
         for bar, i, r in self._slots(player):
             what = bar[i]
-            pygame.draw.rect(screen, (34, 26, 24), r, border_radius=4)
+            hot = r.collidepoint(self.mouse_pos)
+            well = _book.art("slot_lit" if hot else "slot", (self.SLOT + 2, self.SLOT + 2))
+            if well is None:
+                pygame.draw.rect(screen, (34, 26, 24), r, border_radius=4)
+            else:
+                screen.blit(well, (r.x - 1, r.y - 1))
             if what:
                 it = player.ability_book.get_ability(what) if isinstance(what, str) else what
                 pic = self._icon(it, self.SLOT) if it is not None else None
@@ -749,8 +781,8 @@ class SkillsScreen(BaseScreen):
                 if isinstance(what, Consumable):
                     q = small.render(f"x{what.quantity}", True, (255, 240, 190))
                     screen.blit(q, (r.right - q.get_width() - 3, r.bottom - q.get_height() - 1))
-            hot = r.collidepoint(self.mouse_pos)
-            pygame.draw.rect(screen, (240, 206, 130) if hot else (122, 92, 54), r, 2 if hot else 1, border_radius=4)
+            if well is None or what:
+                pygame.draw.rect(screen, (240, 206, 130) if hot else (122, 92, 54), r, 2 if hot else 1, border_radius=4)
             if bar is player.hotbar:
                 k = small.render(str((i % 10 + 1) % 10), True, (255, 244, 214))
                 sh = small.render(str((i % 10 + 1) % 10), True, (0, 0, 0))

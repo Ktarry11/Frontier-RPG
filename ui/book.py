@@ -10,6 +10,7 @@ is the first thing kept in one. Everything's painted once a size and kept.
     book.turn(screen, p, forward)          # a leaf on its way over, p 0..1
 """
 import math
+import os
 import random
 
 import pygame
@@ -76,6 +77,16 @@ def paper(size, seed=1):
     return s
 
 
+def art(name, size=None):
+    """One of Kyle's spellbook pieces (24 Dec 2026, assets/ui/spellbook), scaled once and kept; None when it isn't on disk."""
+    k = ("art", name, size)
+    if k not in _KEPT:
+        path = os.path.join("assets", "ui", "spellbook", name + ".png")
+        s = pygame.image.load(path).convert_alpha() if os.path.exists(path) else None
+        _KEPT[k] = pygame.transform.smoothscale(s, size) if s is not None and size else s
+    return _KEPT[k]
+
+
 class Book:
     BOARD, LIP, GUTTER = 19, 6, 34
 
@@ -87,12 +98,24 @@ class Book:
         self.leaf_r = pygame.Rect(inner.x + half, inner.y, inner.width - half, inner.height)
         self.left = pygame.Rect(inner.x + 24, inner.y + 14, half - 24 - self.GUTTER, inner.height - 28)
         self.right = pygame.Rect(inner.x + half + self.GUTTER, inner.y + 14, half - 24 - self.GUTTER, inner.height - 28)
+        self.drawn = art("book") is not None and art("book").get_size() == self.rect.size
+        if self.drawn:                                    # where the paper is on Kyle's painting of it
+            x, y = self.rect.topleft
+            self.leaf_l, self.leaf_r = pygame.Rect(x + 40, y + 26, 514, 484), pygame.Rect(x + 554, y + 26, 512, 484)
+            self.left, self.right = pygame.Rect(x + 60, y + 40, 470, 462), pygame.Rect(x + 580, y + 40, 466, 462)
 
     def _painted(self):
         key = ("book", tuple(self.rect), self.leather)
         if key in _KEPT:
             return _KEPT[key]
         w, h = self.rect.size
+        if self.drawn:
+            s = art("book").copy()
+            cover = art("leather").copy()
+            cover.fill((*(min(255, int(c * 1.32)) for c in self.leather), 255), special_flags=pygame.BLEND_RGBA_MULT)
+            s.blit(cover, (0, 0))
+            _KEPT[key] = s
+            return s
         s = pygame.Surface((w, h), pygame.SRCALPHA)
         # the boards
         board = pygame.Surface((w, h))
@@ -155,6 +178,16 @@ class Book:
     def ribbon(self, screen, rect, text, active, font, hover=False):
         """A marker sticking out of the side of the book. The open one's longer and bright."""
         r = pygame.Rect(rect)
+        pic = art("tab_open" if active else "tab_hover" if hover else "tab", (r.w if active else r.w - 12, r.h)) if self.drawn else None
+        if pic is not None:
+            screen.blit(pic, r)
+            word = text
+            while font.size(word)[0] > pic.get_width() - 44 and len(word) > 3:
+                word = word[:-2].rstrip() + "."
+            for dx, dy, c in ((1, 1, (30, 8, 6)), (0, 0, (255, 238, 200) if active else (232, 206, 172))):
+                t = font.render(word, True, c)
+                screen.blit(t, (r.x + 26 + dx, r.centery - t.get_height() // 2 + dy))
+            return
         col = (150, 40, 34) if active else ((116, 62, 48) if hover else (88, 48, 40))
         lit = tuple(min(255, c + 34) for c in col)
         end = r.right if active else r.right - 12
@@ -177,7 +210,10 @@ class Book:
         k = math.cos(a)
         leaf = self.leaf_r if k > 0 else self.leaf_l
         w = max(2, int(leaf.width * abs(k)))
-        sheet = pygame.transform.scale(paper(leaf.size, 3), (w, leaf.height))
+        page = self._painted().subsurface(self.leaf_r.move(-self.rect.x, -self.rect.y)) if self.drawn else paper(leaf.size, 3)
+        if self.drawn and k <= 0:
+            page = pygame.transform.flip(page, True, False)
+        sheet = pygame.transform.scale(page, (w, leaf.height))
         d = int(255 - 70 * (1 - abs(k)))
         sheet.fill((d, d, d), special_flags=pygame.BLEND_RGB_MULT)
         x = leaf.x if k > 0 else leaf.right - w
