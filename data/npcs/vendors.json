@@ -57765,6 +57765,133 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "cvl_innkeeper",
+      "name": "Innkeeper Odalind Marsh",
+      "zone": "long_lodge",
+      "x": 84,
+      "y": 98,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 41,
+      "facing": "down",
+      "greeting": "I had an inn on the road to Stratholme, and it's still there, on some nights, if I go up the right stair. Breakfast's whenever you wake up. I've stopped asking people what day they think it is, because they get upset.",
+      "sells": [
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "high_table_feast",
+        "cook_flour",
+        "cook_honey",
+        "cook_spice",
+        "cook_mushroom",
+        "cook_cheese",
+        "cook_ale",
+        "cook_fruit",
+        "cook_roots",
+        "cook_water"
+      ]
+    },
+    {
+      "vendor_id": "cvl_flightmaster",
+      "name": "Wyvern Keeper Drusha",
+      "zone": "long_lodge",
+      "x": 86,
+      "y": 115,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "orc",
+      "gender": "female",
+      "appearance_variant": 14,
+      "facing": "down",
+      "greeting": "It's a straight climb up a dark hole, and then there's sun in your face. They love it. Hold on with your knees, and don't look down, because down's not always where you left it.",
+      "sells": [
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "healing_potion_sovereign",
+        "mana_potion_sovereign"
+      ]
+    },
+    {
+      "vendor_id": "cvl_general",
+      "name": "Snib Tripwire",
+      "zone": "long_lodge",
+      "x": 42,
+      "y": 111,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "male",
+      "appearance_variant": 18,
+      "facing": "down",
+      "greeting": "I came down here to trap something nobody had ever trapped. So far I've got my own foot, twice. Buy something, would you? The wire isn't cheap.",
+      "sells": [
+        "parchment",
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
+        "beast_lure",
+        "barbed_arrows",
+        "barbed_bolts",
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "verdant_reagent_case"
+      ]
+    },
+    {
+      "vendor_id": "cvl_smith",
+      "name": "Smith Halgrim Underbough",
+      "zone": "long_lodge",
+      "x": 104,
+      "y": 108,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": true,
+      "race": "dwarf",
+      "gender": "male",
+      "appearance_variant": 21,
+      "facing": "down",
+      "greeting": "I've got a lad brings me metal from the first day of the world, and a lass who brings me metal from the last. The new stuff's soft and the old stuff crumbles, and I'll tell you what, they both ring the same.",
+      "sells": [
+        "whetstone",
+        "flux_medium",
+        "coal"
+      ]
+    },
+    {
+      "vendor_id": "cvl_quartermaster",
+      "name": "Falconer Sevrian Dusk",
+      "zone": "long_lodge",
+      "x": 68,
+      "y": 52,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": true,
+      "race": "blood_elf",
+      "gender": "male",
+      "appearance_variant": 19,
+      "facing": "right",
+      "greeting": "The Long Hunt doesn't pay in coin. You bring us what's gone sick, and we find you something that belonged to somebody better than both of us. That's the arrangement, and it's older than money. If you haven't earned it, though, I'll take money.",
+      "sells": [
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
+        "starleaf_arrows",
+        "starleaf_bolts"
+      ]
     }
   ]
 }

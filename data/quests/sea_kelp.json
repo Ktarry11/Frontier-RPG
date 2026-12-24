@@ -1511,11 +1511,12 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 24,
-            "stamina": 13
+            "strength": 35,
+            "stamina": 19
           },
           "secondary_stats": {
-            "attack_power": 59
+            "attack_power": 32,
+            "crit_chance_physical": 9
           },
           "armor_value": 0,
           "required_level": 60,
@@ -1536,11 +1537,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 5
+            "agility": 17,
+            "stamina": 10
           },
           "secondary_stats": {
-            "attack_power": 22
+            "haste": 10
           },
           "armor_value": 105,
           "required_level": 60,
@@ -1557,10 +1558,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 24
           },
           "secondary_stats": {
-            "spell_power": 28
+            "crit_chance_spell": 6,
+            "haste": 5
           },
           "armor_value": 64,
           "required_level": 60,

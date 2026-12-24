@@ -2198,6 +2198,69 @@
       "slot": "trinket",
       "kind": "mana_crit"
     },
+    "Patience of Small Things": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 938,
+          "stamina": 40
+        },
+        "name": "All of Them at Once",
+        "describe": "Use: gain 938 armour and 40 stamina for 3 turns. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "tank_use"
+    },
+    "The Better Idea": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 94
+        },
+        "name": "Start Again",
+        "describe": "Use: gain 94 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Smelling Salts": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 938,
+          "stamina": 40
+        },
+        "name": "Sat Bolt Upright",
+        "describe": "Use: gain 938 armour and 40 stamina for 3 turns. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "tank_use"
+    },
+    "Chip of the Ninth Stone": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 938,
+          "stamina": 40
+        },
+        "name": "Set in the Road",
+        "describe": "Use: gain 938 armour and 40 stamina for 3 turns. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "tank_use"
+    },
     "Tooth From the Third Row": {
       "use": {
         "is_instant": true,

@@ -415,6 +415,9 @@ def _build_all_zones():
     from tools import handbuilt_marshals_refuge as dmrf
     from tools import handbuilt_ungoro_understory as dugu
     from tools import handbuilt_ungoro_ridge as dugf
+    from tools import handbuilt_caverns_lodge as dcl            # THE CAVERNS OF TIME (docs/caverns_of_time_brief.md, 23 Dec 2026)
+    from tools import handbuilt_caverns_shore as dcs, handbuilt_caverns_hills as dch
+    from tools import handbuilt_caverns_lantern as dcn, handbuilt_caverns_moonroad as dcm, handbuilt_caverns_quiet as dcq
     from tools import handbuilt_silithus_east as dsie          # SILITHUS (docs/silithus_brief.md, 22 Dec 2026)
     from tools import handbuilt_cenarion_hold as dchd
     from tools import handbuilt_silithus_south as dsis
@@ -596,6 +599,12 @@ def _build_all_zones():
         "The Terror Run": _map("The Terror Run", lambda: dugr.generate_ungoro_run()),            # its west, with Montana in it, 50-52
         "The Understory": _map("The Understory", lambda: dugu.generate_ungoro_understory()),     # the cavern under all of it, 53-55
         "Fire Plume Ridge": _map("Fire Plume Ridge", lambda: dugf.generate_ungoro_ridge()),        # the volcano and the hive, 52-54
+        "The Long Lodge": _map("The Long Lodge", lambda: dcl.generate_caverns_lodge()),          # the Caverns' hub, under Tanaris (60)
+        "The Unnamed Shore": _map("The Unnamed Shore", lambda: dcs.generate()),                  # the First Morning (60)
+        "The Unfinished Hills": _map("The Unfinished Hills", lambda: dch.generate()),
+        "The Lantern Provinces": _map("The Lantern Provinces", lambda: dcn.generate()),          # the Night Before (60)
+        "The Moon Road": _map("The Moon Road", lambda: dcm.generate()),
+        "The Quiet Azeroth": _map("The Quiet Azeroth", lambda: dcq.generate_caverns_quiet()),    # the world without us (60)
         "The Salt Road": _map("The Salt Road", lambda: dsie.generate_silithus_east()),          # Silithus's east, 55-57
         "Cenarion Hold": _map("Cenarion Hold", lambda: dchd.generate_cenarion_hold()),          # Silithus's hub, up on its rock
         "The Drowned Dunes": _map("The Drowned Dunes", lambda: dsis.generate_silithus_south()),     # the piece of the Sahara, 56-58

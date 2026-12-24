@@ -30,6 +30,7 @@ os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 TILE_PX = 32
 
 ZONES = {
+    **{p.stem.replace("handbuilt_", ""): f"tools.{p.stem}" for p in sorted((ROOT / "tools").glob("handbuilt_caverns_*.py"))},
     "eclipsed_taurajo": "tools.handbuilt_eclipsed_taurajo",
     "winterspring_west": "tools.handbuilt_winterspring_west",
     "winterspring_east": "tools.handbuilt_winterspring_east",

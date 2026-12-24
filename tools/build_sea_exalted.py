@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""What the Deepcallers and the Oaren sell you at Exalted: twelve epics each at item level 76. Idempotent.
+"""What the Deepcallers, the Oaren and the Long Hunt sell you at Exalted: twelve epics each at item level 76. Idempotent.
 
     PYTHONPATH=. python3 tools/build_sea_exalted.py
 
@@ -89,6 +89,30 @@ NEW = {
                 "Your damaging spells have a 16% chance to send the Little Light after the enemy for 4 turns of Arcane damage. Can't happen again for "
                 "4 turns."))),
     ],
+    # the Caverns of Time (23 Dec 2026): everything here belonged to a hunter out of some year or other
+    "the_long_hunt": [
+        ("lhx_wrong_year_choker", "lh_late_camp", 260, ("Choker From the Wrong Year", "neck", "accessory", "any_apcrit",
+            "Rekka traded it for a spoon. She says that everybody'll be wearing them.", N)),
+        ("lhx_ring_of_the_bent_nail", "lh_late_camp", 260, ("Ring of the Bent Nail", "ring", "accessory", "any_ap",
+            "It came off the last door in Orgrimmar. There wasn't any other metal to be had that winter.", N)),
+        ("lhx_two_hundred_winters", "lh_late_camp", 270, ("Cloak of Two Hundred Winters", "back", "cloth", "any_aphaste",
+            "It's been mended so often that none of it's the cloak.", N)),
+        ("lhx_supper_ring", "lh_silver_camp", 260, ("Ring of the Kept Place", "ring", "accessory", "any_healhaste",
+            "Somebody at the captain's table put it on his empty plate, so that nobody'd take his seat.", N)),
+        ("lhx_moon_cake_locket", "lh_silver_camp", 260, ("Lanternmaker's Locket", "neck", "accessory", "any_healmp",
+            "There's a scrap of lamp silk in it, and it still lights up when you breathe on it.", N)),
+        ("lhx_horned_door", N, 330, ("The Door That Wouldn't", "off_hand", "shield", "t_parry",
+            "It's a real door. Something was on the other side of it for eleven days, and it isn't now.", N)),
+        ("lhx_first_spear", N, 350, ("The Second Spear Ever Made", "main_hand", "polearm", "a_big",
+            "Unn's kept the first one. She says that this one's better, because she'd had some practice.", N)),
+        ("lhx_seven_centuries_hauberk", N, 340, ("Hauberk of Seven Centuries", "chest", "mail", "h_both",
+            "Every row of links was made by a different smith, and not one of them ever met.", N)),
+        ("lhx_dropped_hourglass", N, 340, ("An Hourglass, Dropped", "trinket", "accessory", "c_haste",
+            "There's a crack in it, and the sand goes up the outside.",
+            proc("on_damage_cast", 12, 6, "Your damaging spells have a 12% chance to crack the glass: 14% more haste for 3 turns. Can't happen again for 6 turns.",
+                 apply_effect={"effect_id": "lhx_cracked_glass", "name": "Cracked Glass", "effect_type": "buff", "duration": 3, "stat_mods": {"haste": 140},
+                               "on_target": False}))),
+    ],
 }
 SETS = {
     "dc_long_line": {"name": "The Long Line", "pieces": {"neck": "Nenek's Long Line", "ring1": "Boatman's Knot", "back": "Leeward Star Storm-Cloak"},
@@ -112,13 +136,24 @@ SETS = {
                                  "3": {"proc": hot("on_heal_cast", 18, 4, "oa_tide_in", "The Tide Coming In", 4, 1.8,
                                                    "Your heals have an 18% chance to bring the tide in, healing the ally again over 4 turns. Can't happen "
                                                    "again for 4 turns.")}}},
+    "lh_late_camp": {"name": "The Late Camp", "pieces": {"neck": "Choker From the Wrong Year", "ring1": "Ring of the Bent Nail", "back": "Cloak of Two Hundred Winters"},
+                     "bonuses": {"2": {"stats": {CP: 12}},
+                                 "3": {"proc": dot("on_weapon_swing", 15, 4, "lh_borrowed_day", "Borrowed From Tomorrow", 4, "physical", 2.0,
+                                                   "Your weapon strikes have a 15% chance to land again tomorrow: 4 turns of Physical damage. Can't happen "
+                                                   "again for 4 turns.")}}},
+    "lh_silver_camp": {"name": "The Silver Camp", "pieces": {"neck": "Lanternmaker's Locket", "ring1": "Ring of the Kept Place"},
+                       "bonuses": {"2": {"stats": {HP: 40},
+                                         "proc": pct("on_heal_cast", 14, 6, "lh_one_more_evening", "One More Evening", 3, {"haste": 100},
+                                                     "Your heals have a 14% chance to give you one more evening: 10% more haste for 3 turns. Can't happen again "
+                                                     "for 6 turns.")}}},
 }
-SEA = {"deepcallers": (0.55, 0.85), "oaren": (0.47, 0.7)}          # the hue each faction's things lean to, and how far
+SEA = {"deepcallers": (0.55, 0.85), "oaren": (0.47, 0.7), "the_long_hunt": (0.08, 0.5)}          # the hue each faction's things lean to, and how far
 
 
 def _paint(uid, d, faction):
     hue, pull = SEA[faction]
-    start = {"dcx_spare_breath": "gear_inv_jewelry_talisman_02", "oax_little_light": "gear_inv_jewelry_talisman_08"}.get(uid)
+    start = {"dcx_spare_breath": "gear_inv_jewelry_talisman_02", "oax_little_light": "gear_inv_jewelry_talisman_08",
+             "lhx_dropped_hourglass": "gear_inv_jewelry_talisman_05"}.get(uid)
     own_icon(d, uid, hue, 0.0 if uid == "oax_little_light" else pull, start=start)          # the little light stays gold
 
 

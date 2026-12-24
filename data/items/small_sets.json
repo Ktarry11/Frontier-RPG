@@ -2012,6 +2012,70 @@
           }
         }
       }
+    },
+    "lh_late_camp": {
+      "name": "The Late Camp",
+      "pieces": {
+        "neck": "Choker From the Wrong Year",
+        "ring1": "Ring of the Bent Nail",
+        "back": "Cloak of Two Hundred Winters"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "crit_chance_physical": 12
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 15,
+            "icd": 4,
+            "describe": "Your weapon strikes have a 15% chance to land again tomorrow: 4 turns of Physical damage. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "lh_borrowed_day",
+              "name": "Borrowed From Tomorrow",
+              "effect_type": "dot",
+              "duration": 4,
+              "potency": 0,
+              "damage_school": "physical",
+              "power_coef": 2.0,
+              "on_target": true,
+              "power": "attack"
+            }
+          }
+        }
+      }
+    },
+    "lh_silver_camp": {
+      "name": "The Silver Camp",
+      "pieces": {
+        "neck": "Lanternmaker's Locket",
+        "ring1": "Ring of the Kept Place"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 40
+          },
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 14,
+            "icd": 6,
+            "apply_effect": {
+              "effect_id": "lh_one_more_evening",
+              "name": "One More Evening",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "haste": 100
+              },
+              "on_target": false
+            },
+            "describe": "Your heals have a 14% chance to give you one more evening: 10% more haste for 3 turns. Can't happen again for 6 turns."
+          }
+        }
+      }
     }
   }
 }

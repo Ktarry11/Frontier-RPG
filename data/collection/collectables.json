@@ -2463,7 +2463,8 @@
           "Crypt Hound",
           "Flagship Hound",
           "Gearhound",
-          "Intake Hound"
+          "Intake Hound",
+          "The Foreman's Dog"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -2505,6 +2506,7 @@
         "sprite": "assets/creatures/ae_crystal_golem.png",
         "worn_by": [
           "Assembly Construct",
+          "Fevered Clay",
           "Orbit Warden",
           "The Anchor Heart",
           "The Black Lattice",
@@ -2906,6 +2908,7 @@
           "Proving Construct",
           "Proving Frame",
           "Quarter Sentinel",
+          "Road Sentinel",
           "The Last Watchman"
         ]
       },
@@ -3133,6 +3136,7 @@
           "Arcane Sentry",
           "Eldara Arcane Guardian",
           "Eldarath Construct",
+          "Garden Engine",
           "Kel'Theril Ward-Construct"
         ]
       },
@@ -3257,6 +3261,7 @@
         "sprite": "assets/creatures/az_doomguard_sentinel.png",
         "worn_by": [
           "Coven Doomguard",
+          "First Through the Gap",
           "Forlorn Doomguard",
           "Gatekeeper Azgaroth"
         ]
@@ -3349,6 +3354,7 @@
           "Fallen Watcher",
           "Moonguard Sentinel",
           "Shadowsong Sentinel",
+          "Unarrived Watchman",
           "Unresting Guardian"
         ]
       },
@@ -3393,6 +3399,7 @@
         "sprite": "assets/creatures/az_ghost_hound.png",
         "worn_by": [
           "Drowned Hound",
+          "Somebody's Dog",
           "Vault Hound"
         ]
       },
@@ -3416,6 +3423,7 @@
           "Kel'Theril Apparition",
           "Promenade Noble",
           "Ravencrest Shade",
+          "Red-Thread Courier",
           "The Choirmaster",
           "The Conductor",
           "The Thrice-Drowned"
@@ -3805,10 +3813,12 @@
         "form_name": "Southridge Hatchling",
         "sprite": "assets/creatures/az_serpent_hatchling.png",
         "worn_by": [
+          "Canal Serpent",
           "Hetaera's Brood",
           "Hydra Spawn",
           "Reef Hydra Hatchling",
-          "Southridge Hatchling"
+          "Southridge Hatchling",
+          "The Lake's Own"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -4125,7 +4135,8 @@
           "Rubble Basilisk",
           "Saltglass Basilisk",
           "Sunbleached Basilisk",
-          "Terrace Basilisk"
+          "Terrace Basilisk",
+          "Thunder Ridge Longtail"
         ]
       },
       "icon_id": "col_charm_serpent",
@@ -4781,6 +4792,7 @@
         "sprite": "assets/creatures/boar_2.png",
         "worn_by": [
           "Benchwater Dambuilder",
+          "Fever-Struck Boar",
           "Matron Sowbelly",
           "Mawgrin the Gaunt"
         ]
@@ -4833,6 +4845,7 @@
           "Blightfed Hog",
           "Kraul Bristleboar",
           "Mottled Boar",
+          "Old Unhunted",
           "Tusk-Mother Gorra"
         ]
       },
@@ -5499,6 +5512,7 @@
           "Hollow Crab",
           "Isle Coconut Crab",
           "Old Ironshell",
+          "Quiet Coast Crawler",
           "Saltcrust Crab",
           "Saltgrave Crab",
           "Scourcoast Crab",
@@ -6120,6 +6134,7 @@
         "form_name": "Surge-Bloated Toad",
         "sprite": "assets/creatures/cs_bloated_toad.png",
         "worn_by": [
+          "Lesser Thrumble",
           "Surge-Bloated Toad"
         ]
       },
@@ -6969,7 +6984,8 @@
         "form_name": "Cracked Rune Golem",
         "sprite": "assets/creatures/cs_cracked_rune_golem.png",
         "worn_by": [
-          "Cracked Rune Golem"
+          "Cracked Rune Golem",
+          "The Ninth Stone"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -7111,7 +7127,8 @@
         "form_name": "Downward Wisp",
         "sprite": "assets/creatures/cs_downward_wisp.png",
         "worn_by": [
-          "Downward Wisp"
+          "Downward Wisp",
+          "Plumb Wisp"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -7387,7 +7404,8 @@
         "form_name": "Glow-Toad",
         "sprite": "assets/creatures/cs_glow_toad.png",
         "worn_by": [
-          "Glow-Toad"
+          "Glow-Toad",
+          "Thrumble"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -7631,6 +7649,25 @@
       "needs_art": false
     },
     {
+      "id": "form_cs_grove_treant",
+      "name": "Charm of Old Snips",
+      "kind": "form",
+      "price": 3120000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Snips, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cs_grove_treant",
+        "form_name": "Old Snips",
+        "sprite": "assets/creatures/cs_grove_treant.png",
+        "worn_by": [
+          "Old Snips"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_grove_treant",
+      "needs_art": false
+    },
+    {
       "id": "form_cs_hauling_golem",
       "name": "Charm of the Hauling Golem",
       "kind": "form",
@@ -7642,6 +7679,7 @@
         "form_name": "Hauling Golem",
         "sprite": "assets/creatures/cs_hauling_golem.png",
         "worn_by": [
+          "Block-Hauler",
           "Crate-Hauler Construct",
           "Hauling Golem",
           "Runaway Log-Hauler"
@@ -7784,6 +7822,7 @@
         "form_name": "Lantern Moth",
         "sprite": "assets/creatures/cs_lantern_moth.png",
         "worn_by": [
+          "Fever-Lit Moth",
           "Garden Moth",
           "Goldwing Moth",
           "Hoist-Lantern Moth",
@@ -7941,7 +7980,8 @@
         "sprite": "assets/creatures/cs_measuring_construct.png",
         "worn_by": [
           "Crown Survey Construct",
-          "Measuring Construct"
+          "Measuring Construct",
+          "Wrong Number of Legs"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -7950,24 +7990,23 @@
     },
     {
       "id": "form_cs_mirror_shade",
-      "name": "Charm of the Mirror-Walker",
+      "name": "Charm of the Eclipse Shade",
       "kind": "form",
-      "price": 420000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as Mirror-Walker. Nobody sells this one.",
+      "price": 2840000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Eclipse Shade.",
       "effect": {
         "form_id": "form_cs_mirror_shade",
-        "form_name": "Mirror-Walker",
+        "form_name": "Eclipse Shade",
         "sprite": "assets/creatures/cs_mirror_shade.png",
         "worn_by": [
+          "Eclipse Shade",
           "Mirror-Walker"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_spirit",
       "art": "col_form_cs_mirror_shade",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_cs_mist_lurker",
@@ -8057,6 +8096,7 @@
         "form_name": "Mosshorn Elk",
         "sprite": "assets/creatures/cs_mosshorn_elk.png",
         "worn_by": [
+          "Mossback Wander",
           "Mosshorn Elk"
         ]
       },
@@ -8173,6 +8213,7 @@
         "form_name": "Plumb-Line Wisp",
         "sprite": "assets/creatures/cs_plumb_line_wisp.png",
         "worn_by": [
+          "Off by an Inch",
           "Plumb-Line Wisp"
         ]
       },
@@ -8594,6 +8635,7 @@
         "form_name": "The Underside Mother",
         "sprite": "assets/creatures/cs_rare_underside_mother.png",
         "worn_by": [
+          "The Mother of Everything Small",
           "The Underside Mother"
         ]
       },
@@ -9052,6 +9094,7 @@
         "worn_by": [
           "Amber-Caught Wraith",
           "Felling Sap-Wraith",
+          "Fevered Thrumble",
           "Sap Wraith"
         ]
       },
@@ -9071,6 +9114,7 @@
         "form_name": "Sawblade Construct",
         "sprite": "assets/creatures/cs_sawblade_construct.png",
         "worn_by": [
+          "Chisel-Hand",
           "Pit Cutter Construct",
           "Sawblade Construct",
           "Sawblade Cutter",
@@ -9650,6 +9694,7 @@
         "form_name": "Topiary Sentinel",
         "sprite": "assets/creatures/cs_topiary_sentinel.png",
         "worn_by": [
+          "Clipped Warden",
           "Topiary Sentinel"
         ]
       },
@@ -13131,16 +13176,17 @@
     },
     {
       "id": "form_dm_noble_general",
-      "name": "Charm of The General at Supper",
+      "name": "Charm of the Recovered Patient",
       "kind": "form",
       "price": 2910000,
       "rarity": "rare",
-      "blurb": "Walk the map as a The General at Supper.",
+      "blurb": "Walk the map as a Recovered Patient.",
       "effect": {
         "form_id": "form_dm_noble_general",
-        "form_name": "The General at Supper",
+        "form_name": "Recovered Patient",
         "sprite": "assets/creatures/dm_noble_general.png",
         "worn_by": [
+          "Recovered Patient",
           "The General at Supper"
         ]
       },
@@ -13150,16 +13196,17 @@
     },
     {
       "id": "form_dm_noble_host",
-      "name": "Charm of The Host at Supper",
+      "name": "Charm of the Fever-Bright Footman",
       "kind": "form",
-      "price": 3490000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Host at Supper, which most people only ever see at the end of a dungeon.",
+      "price": 2340000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fever-Bright Footman.",
       "effect": {
         "form_id": "form_dm_noble_host",
-        "form_name": "The Host at Supper",
+        "form_name": "Fever-Bright Footman",
         "sprite": "assets/creatures/dm_noble_host.png",
         "worn_by": [
+          "Fever-Bright Footman",
           "The Host at Supper"
         ]
       },
@@ -13169,16 +13216,17 @@
     },
     {
       "id": "form_dm_noble_lady",
-      "name": "Charm of The Lady at Supper",
+      "name": "Charm of the Fever-Bright Guest",
       "kind": "form",
       "price": 2760000,
       "rarity": "rare",
-      "blurb": "Walk the map as a The Lady at Supper.",
+      "blurb": "Walk the map as a Fever-Bright Guest.",
       "effect": {
         "form_id": "form_dm_noble_lady",
-        "form_name": "The Lady at Supper",
+        "form_name": "Fever-Bright Guest",
         "sprite": "assets/creatures/dm_noble_lady.png",
         "worn_by": [
+          "Fever-Bright Guest",
           "The Lady at Supper"
         ]
       },
@@ -13805,7 +13853,8 @@
         "form_name": "Ballroom Phantom",
         "sprite": "assets/creatures/dw_dancing_ghost.png",
         "worn_by": [
-          "Ballroom Phantom"
+          "Ballroom Phantom",
+          "Unarrived Traveller"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -17102,6 +17151,7 @@
         "sprite": "assets/creatures/fw_felguard.png",
         "worn_by": [
           "Coven Felguard",
+          "Cracklight Scout",
           "Darkwhisper Felguard",
           "Felbrand Felguard",
           "Felguard Sentry",
@@ -17712,6 +17762,7 @@
           "Keeper's Stone Sentry",
           "Larch-Root Savdag",
           "Rimeguard Sentinel",
+          "Rough Cut",
           "Saltspite Elemental",
           "The Caldera",
           "The Siphon",
@@ -19588,6 +19639,7 @@
           "Arcane-Bound Imp",
           "Blade-Bound Imp",
           "Cinder Imp",
+          "Cracklight Imp",
           "Darkwhisper Imp",
           "Pusillin's Cousin",
           "Vile Familiar"
@@ -19810,7 +19862,8 @@
         "sprite": "assets/creatures/kelp_kelp_crab.png",
         "worn_by": [
           "Comb Crab",
-          "Kelp Crab"
+          "Kelp Crab",
+          "Tidepool Clatter"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -20277,6 +20330,7 @@
         "sprite": "assets/creatures/kodo_1.png",
         "worn_by": [
           "Barrens Kodo",
+          "Fever-Struck Kodo",
           "Saltpan Kodo",
           "The Last Kodo",
           "Trail Kodo"
@@ -21806,6 +21860,7 @@
         "form_name": "Dreamt Stag",
         "sprite": "assets/creatures/md_dreamt_stag.png",
         "worn_by": [
+          "Clay Grazer",
           "Dreamt Stag"
         ]
       },
@@ -23047,6 +23102,7 @@
         "form_name": "Sentinel Archer",
         "sprite": "assets/creatures/nightelf_sentinel.png",
         "worn_by": [
+          "Captain of the Wrong Side",
           "Sentinel Archer",
           "Sentinel Picket",
           "Sentinel Scout",
@@ -23623,6 +23679,7 @@
         "sprite": "assets/creatures/panther_1.png",
         "worn_by": [
           "Crag Stalker",
+          "Fever-Struck Prowler",
           "Greenpelt Panther",
           "Greywood Nightsaber",
           "Hillcrest Stalker",
@@ -24167,7 +24224,8 @@
         "worn_by": [
           "Darrowshire Spirit",
           "Ghostly Citizen",
-          "The Dalson Ghost"
+          "The Dalson Ghost",
+          "The Man With the List"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -24457,18 +24515,19 @@
     },
     {
       "id": "form_pl_silver_hand_ghost",
-      "name": "Charm of The Bound Herald",
+      "name": "Charm of the Unarrived Builder",
       "kind": "form",
-      "price": 2010000,
+      "price": 3400000,
       "rarity": "rare",
-      "blurb": "Walk the map as The Bound Herald, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as an Unarrived Builder.",
       "effect": {
         "form_id": "form_pl_silver_hand_ghost",
-        "form_name": "The Bound Herald",
+        "form_name": "Unarrived Builder",
         "sprite": "assets/creatures/pl_silver_hand_ghost.png",
         "worn_by": [
           "Hearthsinger Forresten",
-          "The Bound Herald"
+          "The Bound Herald",
+          "Unarrived Builder"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -25836,6 +25895,7 @@
           "Bloodvine Raptor",
           "Dunecrest Raptor",
           "Greenbelt Raptor",
+          "Kevin",
           "Ravasaur Hunter",
           "Sulphur Raptor"
         ]
@@ -27372,9 +27432,11 @@
           "Downslope Lynx",
           "Frostsaber Prowler",
           "Frostsaber Stalker",
+          "Garden Saber",
           "Goldwood Lynx",
           "Pale Queen Ishaara",
           "Rift Sabertooth",
+          "Rosewalk Saber",
           "Saberfang the Elder",
           "Shirra, First of the Sabers",
           "Spectral Frostsaber",
@@ -27776,7 +27838,8 @@
         "form_name": "Charged Boar",
         "sprite": "assets/creatures/sb_charged_boar.png",
         "worn_by": [
-          "Charged Boar"
+          "Charged Boar",
+          "One Toe Too Many"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -29383,7 +29446,8 @@
         "sprite": "assets/creatures/scholo_boss_ghost_lady.png",
         "worn_by": [
           "Jandice Barov",
-          "Lady Ermina Vael"
+          "Lady Ermina Vael",
+          "Lady Much Better"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -29449,17 +29513,18 @@
     },
     {
       "id": "form_scholo_boss_noble_lady",
-      "name": "Charm of Lady Illucia Barov",
+      "name": "Charm of The Best Dancer",
       "kind": "form",
       "price": 4270000,
       "rarity": "epic",
-      "blurb": "Walk the map as Lady Illucia Barov, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Best Dancer, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_scholo_boss_noble_lady",
-        "form_name": "Lady Illucia Barov",
+        "form_name": "The Best Dancer",
         "sprite": "assets/creatures/scholo_boss_noble_lady.png",
         "worn_by": [
-          "Lady Illucia Barov"
+          "Lady Illucia Barov",
+          "The Best Dancer"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -29479,7 +29544,8 @@
         "sprite": "assets/creatures/scholo_boss_noble_lord.png",
         "worn_by": [
           "Founder Casimir Ardenne",
-          "Lord Alexei Barov"
+          "Lord Alexei Barov",
+          "Lord Verrin, Who Feels Marvellous"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -29499,7 +29565,8 @@
         "sprite": "assets/creatures/scholo_ghost_servant.png",
         "worn_by": [
           "Lorebound Shade",
-          "Spectral Tutor"
+          "Spectral Tutor",
+          "The Welcoming Party"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -32577,6 +32644,7 @@
         "form_name": "Skymane Lion",
         "sprite": "assets/creatures/sk_sky_lion.png",
         "worn_by": [
+          "Fold Cat",
           "Old Goldmane",
           "Skymane Lion"
         ]
@@ -36717,6 +36785,7 @@
           "Gallery Keeper",
           "Pebblecount",
           "Record Keeper",
+          "Second Draft",
           "Stone Assessor",
           "The Cataloguer",
           "Titan Stone Keeper",
@@ -37872,6 +37941,7 @@
         "sprite": "assets/creatures/ug_dakotaraptor.png",
         "worn_by": [
           "Dakotaraptor",
+          "Fernstalker",
           "Two Sisters' Mother"
         ]
       },
@@ -39319,7 +39389,8 @@
           "Ironbeak",
           "Nest Raptor",
           "Raptor War-Bird",
-          "Roost Raptor"
+          "Roost Raptor",
+          "Wadewing"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -39474,6 +39545,7 @@
         "form_name": "Runaway War-Bird",
         "sprite": "assets/creatures/vy_war_bird.png",
         "worn_by": [
+          "Bother",
           "Brood War-Bird",
           "Camp War-Bird",
           "Runaway War-Bird",
@@ -40715,6 +40787,7 @@
         "worn_by": [
           "Gale Moth",
           "Glimmerwing Moth",
+          "Lamp-Drunk Moth",
           "Leafwing Moth",
           "Lichenwing Moth"
         ]
@@ -47519,6 +47592,22 @@
       "source": "exalted:the_unjoined"
     },
     {
+      "id": "title_exalted_the_long_hunt",
+      "name": "Title: of the Long Hunt",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You of the Long Hunt. Earned at Exalted with The Long Hunt.",
+      "effect": {
+        "title": "{name} of the Long Hunt"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_exalted_the_long_hunt",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_long_hunt"
+    },
+    {
       "id": "title_wc_the_long_count",
       "name": "Title: of the Long Count",
       "kind": "title",
@@ -48809,6 +48898,25 @@
       "needs_art": false,
       "found_only": true,
       "source": "exalted:the_unjoined"
+    },
+    {
+      "id": "long_hunt_smoke_stag",
+      "name": "Reins of the Stag the Colour of Smoke",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "Aravel Nightrunner followed it out of his own supper ten thousand years ago. It's stopped running, and it's standing by the door. Sold at Exalted with The Long Hunt.",
+      "effect": {
+        "mount_id": "long_hunt_smoke_stag",
+        "mount_name": "Stag the Colour of Smoke",
+        "tier": 1,
+        "exalted_mount_of": "the_long_hunt"
+      },
+      "icon_id": "col_reins_long_hunt_smoke_stag",
+      "art": "col_long_hunt_smoke_stag",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_long_hunt"
     },
     {
       "id": "aetherian_lumen_stag",

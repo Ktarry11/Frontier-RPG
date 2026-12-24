@@ -23622,6 +23622,109 @@
             341
           ],
           "source": "drop"
+        },
+        "rep_lh_mantle_of_no_particular_year": {
+          "name": "Mantle of No Particular Year",
+          "inputs": {
+            "bolt_chronoweave": 7,
+            "bolt_dreamsilk": 3,
+            "thread_silken": 1,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "caster",
+            "flavor": "It's in fashion about once every four hundred years.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Mantle of No Particular Year",
+              "slot": "shoulder",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 31
+              },
+              "secondary_stats": {
+                "spell_power": 70
+              },
+              "armor_value": 171,
+              "required_level": 60,
+              "sell_price": 33733,
+              "flavor_text": "It's in fashion about once every four hundred years.",
+              "identity": "caster",
+              "icon_id": "gear_lh_mantle_of_no_particular_year"
+            }
+          },
+          "skill_range": [
+            323,
+            328,
+            333,
+            338
+          ],
+          "source": "vendor",
+          "faction": "the_long_hunt"
+        },
+        "rep_lh_sash_of_the_late_camp": {
+          "name": "Sash of the Late Camp",
+          "inputs": {
+            "bolt_dreamsilk": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "healer",
+            "flavor": "There's a pocket in it that hasn't been invented yet.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Sash of the Late Camp",
+              "slot": "waist",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 10,
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "healing_power": 46
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 12567,
+              "flavor_text": "There's a pocket in it that hasn't been invented yet.",
+              "identity": "healer",
+              "icon_id": "gear_lh_sash_of_the_late_camp"
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "vendor",
+          "faction": "the_long_hunt"
         }
       }
     },

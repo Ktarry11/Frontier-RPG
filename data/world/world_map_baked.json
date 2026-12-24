@@ -1227,6 +1227,12 @@
      ],
      "next": [
       {
+       "to": "The Long Lodge",
+       "x": 26,
+       "y": 138,
+       "continent": "caverns"
+      },
+      {
        "to": "The Lakkari Basin",
        "x": 46,
        "y": 157,
@@ -4506,6 +4512,148 @@
        "x": 225,
        "y": 96,
        "continent": "caelora"
+      }
+     ]
+    }
+   }
+  },
+  "caverns": {
+   "zones": {
+    "The Unfinished Hills": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_unfinished_hills.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Unnamed Shore",
+       "x": 4,
+       "y": 150,
+       "continent": "caverns"
+      }
+     ]
+    },
+    "The Unnamed Shore": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_unnamed_shore.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Long Lodge",
+       "x": 6,
+       "y": 148,
+       "continent": "caverns"
+      },
+      {
+       "to": "The Unfinished Hills",
+       "x": 196,
+       "y": 18,
+       "continent": "caverns"
+      }
+     ]
+    },
+    "The Long Lodge": {
+     "w": 150,
+     "h": 130,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_long_lodge.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Unnamed Shore",
+       "x": 16,
+       "y": 18,
+       "continent": "caverns"
+      },
+      {
+       "to": "The Quiet Azeroth",
+       "x": 75,
+       "y": 5,
+       "continent": "caverns"
+      },
+      {
+       "to": "The Abyssal Sands",
+       "x": 75,
+       "y": 126,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Lantern Provinces",
+       "x": 134,
+       "y": 18,
+       "continent": "caverns"
+      }
+     ]
+    },
+    "The Quiet Azeroth": {
+     "w": 210,
+     "h": 180,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_quiet_azeroth.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Long Lodge",
+       "x": 104,
+       "y": 174,
+       "continent": "caverns"
+      }
+     ]
+    },
+    "The Lantern Provinces": {
+     "w": 210,
+     "h": 180,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_lantern_provinces.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Long Lodge",
+       "x": 4,
+       "y": 96,
+       "continent": "caverns"
+      },
+      {
+       "to": "The Moon Road",
+       "x": 206,
+       "y": 70,
+       "continent": "caverns"
+      }
+     ]
+    },
+    "The Moon Road": {
+     "w": 220,
+     "h": 160,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_moon_road.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Lantern Provinces",
+       "x": 4,
+       "y": 96,
+       "continent": "caverns"
       }
      ]
     }
