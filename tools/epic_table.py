@@ -698,6 +698,9 @@ FINAL_BOSSES = {
     "Prince Tortheldrin": ("Dire Maul: The Capital Gardens", 0.05),
     "King Gordok": ("Dire Maul: The Gordok Commons", 0.05),
     "Prince Tortheldrin, the Evening Before": ("Dire Maul: The Evening Before", 0.05),
+    "The Door": ("The Barrow Dens", 0.05),             # Moonglade's three (23 Dec 2026)
+    "The Moon's Dream of Itself": ("The Empty Glade", 0.05),
+    "The Other Moon": ("The Drowned Moon: The Full", 0.05),
     "The Mayor of Tin Tamat": ("Tin Tamat", 0.05),     # Silithus (22 Dec 2026)
     "The Throat": ("The Hive's Throat: The Hundred Mouths", 0.05),
     "The Arbiter of Kinds": ("The Hall of Sorting", 0.05),     # Un'Goro (21 Dec 2026)
@@ -895,6 +898,25 @@ DUNGEON = [
     ("Breastplate of the Anchor-Bearer", "chest", "armor", "plate", 63, "str_physical",
      "Worn by the Ascendancy's anchor crews, who carried the cutting gear down three floors under the palace and "
      "never meant to carry it back up.", "gear_wow_chest_plate05", "Hierarch Cassius Morvaine"),
+    # ---- Moonglade's three (60, 23 Dec 2026)
+    ("Headboard of the First Sleeper", "off_hand", "weapon", "shield", 63, "str_physical",
+     "Hollin carved it for the first druid who ever lay down in the Dens. There's a knot in the wood where a head's been resting for ten thousand years.",
+     "gear_epic_hx_reserve_shield", "The Door"),
+    ("Eiderdown of the Long Night", "back", "armor", None, 63, "spi_healer",
+     "Three hundred sleepers had a corner of this. It's still warm.",
+     "gear_epic_hx_reserve_cloak_1", "The Door"),
+    ("Robe of the Silver Summer", "chest", "armor", "cloth", 63, "int_caster",
+     "Cut from the light on the water, the year that everybody came down to look.",
+     "gear_epic_hx_reserve_robe", "The Moon's Dream of Itself"),
+    ("Longbow Nobody Drew", "ranged", "weapon", "bow", 63, "agi_physical",
+     "It was hanging on a wall in the other Nighthaven with the string still on. There's a groove in the grip, and it fits your hand.",
+     "gear_epic_hx_reserve_bow", "The Moon's Dream of Itself"),
+    ("Chainbreaker of the Second Moon", "two_hand", "weapon", "polearm", 63, "str_physical",
+     "The last link held for ten thousand years. This is what went through it.",
+     "gear_epic_hx_reserve_polearm", "The Other Moon"),
+    ("Cuffs of the Moon in the Water", "wrist", "armor", "cloth", 63, "spi_healer",
+     "If you hold your hands still over a lake, there's a moment when you can't tell which pair is yours.",
+     "gear_epic_hx_reserve_cloth_wrist", "The Other Moon"),
     # ---- Tin Tamat (the Mayor, 60)
     ("Key to the Town", "main_hand", "weapon", "mace_1h", 63, "spi_healer",
      "It's two feet long and made of silver, and it doesn't open anything. Kassoum gave it to everybody he liked.",

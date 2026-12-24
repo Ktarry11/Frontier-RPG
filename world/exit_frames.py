@@ -65,6 +65,8 @@ OUT_OF = [
     (r"^Dire Maul: The Gordok Commons$", ["ent_exit_ogre_hall"]),         # Dire Maul (21 Dec 2026)
     (r"^Dire Maul: The Warpwood Quarter$", ["ent_exit_root_hollow"]),
     (r"^Dire Maul", ["ent_exit_stone_stairs"]),
+    (r"^The Barrow Dens$|^The Empty Glade$", ["ent_exit_fern_cavern"]),   # Moonglade (23 Dec 2026)
+    (r"^The Drowned Moon(: The Full)?$", ["ent_exit_stone_stairs"]),
     (r"^Tin Tamat$", ["ent_exit_stone_stairs"]),                        # Silithus (22 Dec 2026)
     (r"^The Hive's Throat(: The Hundred Mouths)?$", ["ent_exit_slot_canyon"]),
     (r"^The Hall of Sorting$", ["ent_exit_dwarven_vault"]),              # Un'Goro (21 Dec 2026)

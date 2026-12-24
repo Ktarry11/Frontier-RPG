@@ -444,10 +444,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 13
           },
           "secondary_stats": {
-            "spell_power": 19
+            "spell_power": 9,
+            "spell_hit_rating": 5
           },
           "armor_value": 44,
           "required_level": 56,
@@ -1784,11 +1785,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 7,
-            "intellect": 6
+            "agility": 10,
+            "intellect": 8
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 16,
+            "haste": 5
           },
           "armor_value": 164,
           "required_level": 57,
@@ -3292,10 +3294,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 18
+            "intellect": 22
           },
           "secondary_stats": {
-            "spell_power": 39
+            "spell_power": 28,
+            "crit_chance_spell": 8
           },
           "armor_value": 93,
           "required_level": 60,
@@ -3312,11 +3315,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 17,
-            "stamina": 10
+            "agility": 21,
+            "stamina": 12
           },
           "secondary_stats": {
-            "attack_power": 45
+            "attack_power": 30,
+            "crit_chance_physical": 9
           },
           "armor_value": 221,
           "required_level": 60,
@@ -3333,11 +3337,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 22,
-            "strength": 8
+            "stamina": 19,
+            "strength": 7
           },
           "secondary_stats": {
-            "defense_rating": 17
+            "defense_rating": 14,
+            "dodge_rating": 8
           },
           "armor_value": 367,
           "required_level": 60,

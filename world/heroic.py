@@ -40,7 +40,8 @@ HEROIC_ONLY = {"The Drowned Fleet": 69, "The Tide-Spire": 69, "The Coral Throne"
                "The Hollow Below: The Ancient Burial Grounds": 69, "The Hollow Below: The Hidden Depths": 69, "The Hollow Below: The Forgotten Sanctuary": 69}
 #: ordinary dungeons (a Normal and a Heroic) whose heroic pays more than ITEM_LEVEL. Kyle, 22 Dec 2026, on Silithus:
 #: "Heroic Ilvl 69 to match water zone"
-HEROIC_PAYS = {"Tin Tamat": 69, "The Hive's Throat": 69, "The Hive's Throat: The Hundred Mouths": 69}
+HEROIC_PAYS = {"The Barrow Dens": 69, "The Empty Glade": 69, "The Drowned Moon": 69, "The Drowned Moon: The Full": 69,       # Moonglade's three
+               "Tin Tamat": 69, "The Hive's Throat": 69, "The Hive's Throat: The Hundred Mouths": 69}
 #: a market day is 24 market hours (world/market/market.py's clock)
 DAY_HOURS = 24.0
 

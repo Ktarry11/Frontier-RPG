@@ -29,6 +29,7 @@ from tools.build_durotar_quests import kill, fetch  # noqa: F401
 MG = "moonglade"
 NF, JD, RD = "north_felwood", "jaedenar", "the_rotroot_deeps"
 TT = "timbermaw_tunnel"
+DENS, GLADE, MOON, FULL = "the_barrow_dens", "the_empty_glade", "the_drowned_moon", "the_drowned_moon:_the_full"   # 23 Dec 2026
 
 # ---- the people: the Cenarion Circle
 RABINE, HAMUUL, REMULOS, BUNTHEN = "mg_rabine", "mg_hamuul", "mg_remulos", "mg_bunthen"
@@ -489,4 +490,109 @@ def build():
         "waking at once, as if they'd heard the same bell. When they open their eyes, Moonglade will need you.",
         requires_quests=["mg_warm_stones", "mg_the_well_runs_over", "mg_who_are_they_talking_to",
                          "mg_what_the_sleepers_say"]))
+    # ================================================================================= THE THREE DUNGEONS (23 Dec 2026)
+    A(Q("mg_out_of_bed", "Out of Bed", TAERENAS, 58, 60, "Woken Warden's",
+        "Four hundred years I've stood outside that door, and last month I found out that I'd been guarding the wrong side of it. They're all up. "
+        "They're walking about in there with their eyes shut. The one on the inside is Warden Thornwake, and he's my oldest friend. He's dragging his own bed "
+        "round the ward by the leg and swinging it at anybody who gets near. Take some people you trust down the Barrow Dens. He's a heavy sleeper, so you'll have to hit him.",
+        [boss("Warden Thornwake", DENS)],
+        "Wake him up for me. If he swings that bed at you, get your guard up. He's always been stronger than he thinks.",
+        "He walked out of there on his own two feet, and he asked me what day it was. I had to tell him what year it was as well.\n\nHe says he was dreaming about a door. He says "
+        "that he was carrying something for it."))
+    A(Q("mg_nineteen_in_the_book", "Nineteen in the Book", TALOWYN, 58, 60, "Bookkeeper's",
+        "Do you remember my guest book, with the same dream in it nineteen times? Well, I've had nineteen rooms go empty. They left their shoes. The warden tells me there's a "
+        "crowd of people in the Barrow Dens who walk in step and turn over all together, and I counted my shoes, and I sat down for a while. They call them the Nineteen. "
+        "Go in with your friends and break that crowd up. I'd like my guests back, please, and I'd like them one at a time.",
+        [boss("The Nineteen", DENS)],
+        "Keep going until they let go of each other. I've kept breakfast warm, and I'll go on keeping it warm.",
+        "They came up the road in ones and twos, and none of them would look at the others. I gave them all eggs.\n\nThe lady from room six asked me for the book. She's crossed her page out, and "
+        "she's written underneath it that it wasn't her dream."))
+    A(Q("mg_nobody_hired_her", "Nobody Hired Her", ADAEZE, 58, 60, "Night Shift",
+        "I sit with the ones who never woke, so I know who works on that ward, and there's a woman on it who doesn't. She comes round with a candle at about three. She tucks them in. "
+        "I followed her once, and she hasn't got a face. I worked nights for eleven years in Lagos, and every ward I was ever on had a story about her. I didn't think that I'd have to "
+        "hand over to her. She's in the Barrow Dens, and she's giving them something so they'll stay under. I want the Night Nurse off my ward.",
+        [boss("The Night Nurse", DENS)],
+        "Don't drink anything she gives you, and don't lie down. She's kind, and that's the trouble with her.",
+        "I went in this morning and the beds that are left had been made with hospital corners. That's her way of handing over.\n\nTwo of mine have opened their eyes. It's only two. I've been waiting "
+        "three years for two."))
+    A(Q("mg_it_opens_from_underneath", "It Opens From Underneath", TAERENAS, 59, 60, "Threshold",
+        "I listened at that door for four hundred years, and it turns out that they've built another one. It's at the back of the Barrow Dens, and it's made of their beds, every "
+        "one of them, pegged and jointed by old Hollin in his sleep. It isn't in front of anything. There's light coming through it all the same. The doctor wrote down what they kept saying, that it opens "
+        "from underneath, and I've worked out that they didn't mean the hill. Get through to the end of it and take the Door down before whatever it's for comes up.",
+        [boss("The Door", DENS)],
+        "Take a full party and pull that thing to bits. If something says \"come in\", don't, and don't answer it either.",
+        "It's a heap of cots again. I've had the wardens carrying them back all morning, and I don't believe we'll ever get the sheets to match.\n\nYou saw the light, though. I'd know that light. I've stood under "
+        "it every night of my life, and I've only ever seen it come from above.", requires_quests=["mg_who_are_they_talking_to"]))
+    A(Q("mg_somebody_to_stop", "Somebody to Stop", LETHIEL, 58, 60, "Dreamwatcher's",
+        "The arch opened. I was sitting right here, and I'd just poured the tea. You can see through it now, and it's here, it's this glade, only it's the wrong way round and there "
+        "isn't a soul in it. The green flight left a warden in there to keep people out. Her name's Ysolde, and she's one of ours, or she was. She's had nobody to stop for four thousand years, and I'm "
+        "afraid that she's going to be very glad to see you. Go through the arch into the Empty Glade and wake Ysolde, Warden of Nobody, before she stops you for good.",
+        [boss("Ysolde, Warden of Nobody", GLADE)],
+        "Step through with your right foot first, so you'll come down on your left. Watch her hounds. They'll go for whoever's mending the rest of you.",
+        "She came through the arch and stood here blinking, and then she asked me for my name and my business. I told her, and she cried.\n\nShe's gone home to sleep properly. She said that you were the "
+        "best intruder she'd ever had."))
+    A(Q("mg_been_at_my_trowels", "It's Been at My Trowels", MEILIN, 59, 60, "Allotment",
+        "I dug those beds outside the longhouse with my own hands, and I know every worm in them. Lethiel let me look through her arch, and there's my garden on the other side, and it's better than mine. "
+        "I was so cross. Then I saw that nobody was looking after it, and it had grown itself some hands, and it was using my trowels. A garden that doesn't know it's got a gardener will do anything. "
+        "Go into the Empty Glade and put a stop to Nobody's Garden. Bring back the good trowel if you see it.",
+        [boss("Nobody's Garden", GLADE)],
+        "Hold off hitting it when it folds itself up. Everything in that bed's got thorns on it, and I should know, because I planted them.",
+        "This is my trowel, all right. It's cleaner than I've ever had it.\n\nI went out and told my own beds good morning, out loud, by name. I'm not taking any chances."))
+    A(Q("mg_the_one_who_got_home", "The One Who Got Home", DANNY, 59, 60, "Buffalo",
+        "I quit, you know. I stopped trying to sleep my way back to Buffalo, and I finished that carving. But I looked through the arch, and there's a porch in there, and I'm on it. He's got the boys. "
+        "He's got my dumb robe on. Some dream I had two years ago got up and kept going without me, and it made it. I watched him make them pancakes for an hour. He's not real, and they're not either, and I can't "
+        "leave them in there with nobody to tell them. I can't do it myself. Would you go into the Empty Glade and wake the Man Who Went Back to Sleep?",
+        [boss("The Man Who Went Back to Sleep", GLADE)],
+        "He'll ask you to stay for breakfast. He'll mean it, too. I always burned the first one.",
+        "Did he say anything? No, don't tell me. Tell me later.\n\nI woke up this morning and I'd had the same old dream, the porch and the boys, and it was only a dream. I could've kissed it. Dreams are supposed "
+        "to quit when you get up."))
+    A(Q("mg_how_to_wake_a_keeper", "How to Wake a Keeper", SANDVIK, 60, 60, "Trondheim",
+        "He told you to come to me if he wasn't back by morning, and he did come back, so we all went about our business. It took me a day and a half to notice. He answers when he's spoken to, and he's "
+        "perfectly charming about it, and his pupils don't move. Keeper Remulos has been standing at his shrine giving people advice in his sleep. The rest of him's still through the arch. In my old job we'd "
+        "never wake a sleepwalker, but we hadn't got any with hooves. Go into the Empty Glade, find Keeper Remulos, Asleep, and bring him round.",
+        [boss("Keeper Remulos, Asleep", GLADE)],
+        "Interrupt him when he starts to mutter, and stand clear of his front legs. You won't hurt him. I'm nearly sure that you won't hurt him.",
+        "He looked straight at me ten minutes ago, and he said \"Doctor, have I been rude to anybody?\" So that's him back.\n\nI've written it all down. In Trondheim I'd have had a paper out of this, and here I'll have "
+        "a very embarrassed demigod, and I think I've got the better of it.", requires_quests=["mg_what_is_waking"]))
+    A(Q("mg_the_summer_they_all_came_down", "The Summer They All Came Down", LETHIEL, 60, 60, "Silver Summer",
+        "There's a song that my grandmother wouldn't finish. It's about a summer when everybody went down to the water at night, and the moon in the lake was brighter than the one in the sky. She'd get "
+        "to the end of the third verse and she'd say it was bedtime. I think I know what's behind my arch now. It's lying at the north end of the Empty Glade, going over that summer again and again, and "
+        "everybody who's asleep for ten miles is in it. You've got to wake the Moon's Dream of Itself, or none of them will ever get out.",
+        [boss("The Moon's Dream of Itself", GLADE)],
+        "It'll ask you to look at it. Look at your friends instead, and don't let it start the dream over.",
+        "The stones have gone cold. I put my hands flat on them, and they're only stones.\n\nThat was the dream, and it's finished. So now there's something under the lake that's lying awake. I'd tell the Keeper, "
+        "if I were you, now that he's in a state to be told.", requires_quests=["mg_warm_stones"]))
+    A(Q("mg_it_knows_my_step", "It Knows My Step", ILYSSA, 60, 60, "Deepwater",
+        "The Circle's run a boardwalk out to the island, and there's a stair in the pool, and it's dry. I went down as far as I dared. It opens on an old lock, with black water in it, and I took one step and "
+        "something in the water took one step too. It's a fish. It's been down there in the dark so long that it's gone all to ears, and it's listened to me and my mother and her mother talking on that shore all our "
+        "lives. It said my name. Go down into the Drowned Moon with your friends and catch me the Fish That Listened, because I can't sit on my own pier any more.",
+        [boss("The Fish That Listened", MOON)],
+        "Don't call out to each other down there. It'll know what you're about to do, and it'll do it first.",
+        "It's quiet on the pier. I sat there all evening, and I didn't say a word, and then I sang for a bit.\n\nThe others have stopped turning toward the island, by the way. They're facing every which way, like "
+        "fish ought to."))
+    A(Q("mg_two_moons_pulling", "Two Moons Pulling", AEDRIS, 60, 60, "Tidewatch",
+        "I told you that the great moonwell runs over in the dark, and I've been keeping a tally since. It's keeping time with something. The moon in the sky pulls on the water, as she always has, and there's a "
+        "second pull now from underneath, and something in between them that's supposed to hold the two of them level. It's running fast. If it goes, the whole lake will come up through my well, and it'll go down "
+        "Nighthaven's street on its way. You'll find the Tide Engine in the big hall at the top of the Drowned Moon. Stop it before it shakes itself loose.",
+        [boss("The Tide Engine", MOON)],
+        "When its plates close up, let it alone until they open. You can't win an argument with a tide.",
+        "The well dropped a hand's width while I was standing beside it, and it's as still as glass.\n\nThere's nothing holding the other one down now, of course. I did think about that. I'd sooner have it come up while you're "
+        "here than after you've gone.", requires_quests=["mg_the_well_runs_over"]))
+    A(Q("mg_the_key_in_her_hand", "The Key in Her Hand", REMULOS, 60, 60, "Keeper's Own",
+        "I'm awake, and I'm told that I've been very wise in my sleep, so I'll try to keep it up. I know what's down there now. I knew Ilsaveth, who was high priestess when I was young. She preached that there was one moon and "
+        "no other, and one spring she went down to the lake and didn't come back, and nobody would tell me why. She's still on the stair, in the hall that's shaped like a crescent. She's "
+        "holding the key. Go down into the Drowned Moon and give High Priestess Ilsaveth some rest, and then we'll see to what she locked.",
+        [boss("High Priestess Ilsaveth", MOON)],
+        "She'll try to lock one of you in with it. Whoever's mending you must get them out again. She was a good woman, and she was very frightened.",
+        "You've got the key. I'd forgotten how small it was.\n\nShe could've walked out at any time in ten thousand years. She stayed to be certain, and she still wasn't. I'll sing for her tonight, at the shrine, and "
+        "you're welcome to come.", requires_quests=["mg_how_to_wake_a_keeper"]))
+    A(Q("mg_there_were_two_of_us", "There Were Two of Us", REMULOS, 60, 60, "Second Moon",
+        "Long ago the elves loved the moon in the water so well that it began to believe them. It got up. They were afraid of what they'd made, so they caught it, and they drowned it, and they locked it in under the lake "
+        "and never spoke of it again. The sleepers' door, the dream behind the arch and the water running over are all one creature trying to get somebody to look at it. It's awake, and most of its chains have "
+        "gone, and if it rises there'll be two moons and one sky. Go down to the bottom of the Drowned Moon with everybody you've got, and put the Other Moon back to sleep.",
+        [boss("The Other Moon", FULL)],
+        "Don't hate it. Get it down all the same. When it's full there'll be nowhere left to stand, so be quick at the end.",
+        "It's gone back to sleep. I went to the shore and looked, and there was the moon in the water, going to pieces when the wind blew, exactly as it should.\n\nWe won't lock it in this time. I've asked everybody in the glade to go down to "
+        "the lake, now and then, of an evening, and look at it. Nobody ever tried that.",
+        requires_quests=["mg_the_key_in_her_hand", "mg_it_opens_from_underneath", "mg_the_summer_they_all_came_down"]))
     return out

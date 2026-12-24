@@ -500,11 +500,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 23
+        "intellect": 28
       },
       "secondary_stats": {
-        "nature_spell_power": 57,
-        "haste": 19
+        "spell_power": 35,
+        "crit_chance_spell": 10
       },
       "armor_type": "mail",
       "armor_value": 375,
@@ -539,11 +539,11 @@
       "required_level": 60,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 24
+        "agility": 27
       },
       "secondary_stats": {
-        "armor_penetration_pct": 47,
-        "attack_power": 35
+        "attack_power": 24,
+        "crit_chance_physical": 7
       },
       "weapon_damage_min": 122,
       "weapon_damage_max": 166,
@@ -815,11 +815,11 @@
       "required_level": 60,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 11
+        "agility": 20
       },
       "secondary_stats": {
-        "attack_power": 21,
-        "crit_chance_physical": 9
+        "attack_power": 18,
+        "crit_chance_physical": 5
       },
       "weapon_damage_min": 104,
       "weapon_damage_max": 141,
@@ -834,11 +834,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 27,
-        "stamina": 21
+        "strength": 19,
+        "stamina": 15
       },
       "secondary_stats": {
-        "haste": 17
+        "attack_power": 30,
+        "haste": 10
       },
       "armor_type": "plate",
       "armor_value": 476,
@@ -1031,11 +1032,11 @@
       "required_level": 60,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "stamina": 25
+        "stamina": 22
       },
       "secondary_stats": {
-        "healing_power": 34,
-        "haste": 11
+        "healing_power": 33,
+        "crit_chance_spell": 8
       },
       "weapon_damage_min": 122,
       "weapon_damage_max": 166,

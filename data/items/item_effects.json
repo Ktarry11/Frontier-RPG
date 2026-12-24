@@ -2002,6 +2002,202 @@
       "slot": "ranged",
       "kind": "relic_buff"
     },
+    "Carpenter's Thumb-Guard": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 126
+        },
+        "name": "Measured Twice",
+        "describe": "Use: gain 126 attack power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_use"
+    },
+    "Dose at Bedtime": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.04
+        },
+        "describe": "Your heals have a chance to give back 4% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_heal"
+    },
+    "Idol of the Long Lie-In": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_wrath",
+          "druid_starfire"
+        ],
+        "apply_effect": {
+          "effect_id": "item_five_more_minutes",
+          "name": "Five More Minutes",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 44
+          },
+          "on_target": false
+        },
+        "describe": "Wrath and Starfire have a chance to grant 44 spell power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Seed Nobody Planted": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_up_overnight",
+          "name": "Up Overnight",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 69
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to grant 69 healing power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "hp_proc"
+    },
+    "Totem of the Upside-Down Lake": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_healing_wave",
+          "shaman_lesser_healing_wave",
+          "shaman_chain_heal",
+          "shaman_riptide",
+          "primalist_hand_of_the_earthmother",
+          "primalist_primal_pulse",
+          "primalist_grove_tender"
+        ],
+        "splash_heal": {
+          "pct": 0.25,
+          "max_targets": 3
+        },
+        "describe": "Healing Wave, Lesser Healing Wave, Chain Heal, Riptide, Hand of the Earthmother, Primal Pulse and Grove Tender have a chance to also heal up to three other allies for a quarter as much."
+      },
+      "slot": "ranged",
+      "kind": "relic_splash"
+    },
+    "Alarm That Didn't Go Off": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "agility": 57
+        },
+        "name": "Overslept",
+        "describe": "Use: gain 57 agility for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "agi_use"
+    },
+    "Moon in a Hand Mirror": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 88
+        },
+        "name": "Look at Me",
+        "describe": "Use: gain 88 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Libram of the Lock": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "paladin_crusader_strike",
+          "paladin_divine_storm",
+          "sun_cleric_justice",
+          "sun_cleric_gavel_of_light",
+          "templar_righteous_lunge",
+          "templar_vindication",
+          "templar_sacred_swing"
+        ],
+        "damage_flat": 139,
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to deal 139 extra damage."
+      },
+      "slot": "ranged",
+      "kind": "relic_dmg"
+    },
+    "Lens Ground From the Moon": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_burning_glass",
+          "name": "Burning Glass",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 50
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 50 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Governor Weight": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 882,
+          "stamina": 38
+        },
+        "name": "Held Level",
+        "describe": "Use: gain 882 armour and 38 stamina for 3 turns. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "tank_use"
+    },
+    "Sliver of the Other Moon": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 50,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_crit"
+    },
     "Tooth From the Third Row": {
       "use": {
         "is_instant": true,

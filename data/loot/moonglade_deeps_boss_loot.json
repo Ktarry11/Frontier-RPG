@@ -1,0 +1,1557 @@
+{
+  "_notes": "Boss loot for Moonglade's three dungeons (58-60). ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_moonglade_deeps_content.py.",
+  "Warden Thornwake": [
+    {
+      "name": "Thornwake's Bedpost",
+      "slot": "two_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 56
+      },
+      "secondary_stats": {
+        "haste": 30,
+        "crit_chance_physical": 30
+      },
+      "weapon_damage_min": 145,
+      "weapon_damage_max": 196,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "mdd_thornwakes_bedpost"
+    },
+    {
+      "name": "Moss-Shouldered Spaulders",
+      "slot": "shoulder",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 27,
+        "agility": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 187,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_moss_shouldered_spaulders"
+    },
+    {
+      "name": "Four Hundred Year Vigil Ring",
+      "slot": "ring",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 7
+      },
+      "stat_template": "str_physical",
+      "item_id": "mdd_four_hundred_year_vigil_ring"
+    },
+    {
+      "name": "Sleepwalker's Slippers",
+      "slot": "feet",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 76,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_sleepwalkers_slippers"
+    }
+  ],
+  "Mother Bristle": [
+    {
+      "name": "Bristle's Winter Pelt",
+      "slot": "back",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "stat_template": "str_physical",
+      "item_id": "mdd_bristles_winter_pelt",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Turf-Covered Hauberk",
+      "slot": "chest",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 49,
+        "mp5": 3
+      },
+      "armor_type": "mail",
+      "armor_value": 353,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_turf_covered_hauberk",
+      "identity": "tide_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Claw Mother Bristle Broke",
+      "slot": "main_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 22
+      },
+      "secondary_stats": {
+        "haste": 14,
+        "hit_rating": 17
+      },
+      "weapon_damage_min": 107,
+      "weapon_damage_max": 145,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_claw_mother_bristle_broke"
+    },
+    {
+      "name": "Honey-Stuck Girdle",
+      "slot": "waist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 22,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "haste": 13
+      },
+      "armor_type": "plate",
+      "armor_value": 367,
+      "stat_template": "str_physical",
+      "item_id": "mdd_honey_stuck_girdle"
+    }
+  ],
+  "The Nineteen": [
+    {
+      "name": "Blanket Shared by Nineteen",
+      "slot": "back",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 24,
+        "crit_chance_spell": 9
+      },
+      "stat_template": "spi_healer",
+      "item_id": "mdd_blanket_shared_by_nineteen"
+    },
+    {
+      "name": "Somebody Else's Boots",
+      "slot": "feet",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_somebody_elses_boots"
+    },
+    {
+      "name": "Nineteenth Bed-Tag",
+      "slot": "neck",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "mdd_nineteenth_bed_tag"
+    },
+    {
+      "name": "Elbow-Room Vambraces",
+      "slot": "wrist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 367,
+      "stat_template": "str_physical",
+      "item_id": "mdd_elbow_room_vambraces"
+    }
+  ],
+  "Old Hollin": [
+    {
+      "name": "Hollin's Sleeping Mallet",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "healing_power": 34,
+        "haste": 11
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_hollins_sleeping_mallet"
+    },
+    {
+      "name": "Sawdust Apron",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "attack_power": 24,
+        "haste": 9
+      },
+      "armor_type": "mail",
+      "armor_value": 259,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "mdd_sawdust_apron"
+    },
+    {
+      "name": "Bed-Slat Longbow",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 11
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 9
+      },
+      "weapon_damage_min": 104,
+      "weapon_damage_max": 141,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_bed_slat_longbow"
+    },
+    {
+      "name": "Carpenter's Thumb-Guard",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 6
+      },
+      "stat_template": "str_physical",
+      "item_id": "mdd_carpenters_thumb_guard"
+    }
+  ],
+  "The Night Nurse": [
+    {
+      "name": "Night Ward Lamp",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "spell_power": 40
+      },
+      "stat_template": "int_caster",
+      "item_id": "mdd_night_ward_lamp",
+      "identity": "caster",
+      "spread_role": "cast"
+    },
+    {
+      "name": "Folded Sheet Cowl",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "holy_spell_power": 31,
+        "healing_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_folded_sheet_cowl"
+    },
+    {
+      "name": "Quiet-Shoes",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 21
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 12,
+        "armor_penetration_pct": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 162,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_quiet_shoes"
+    },
+    {
+      "name": "Dose at Bedtime",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 18,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "stat_template": "spi_healer",
+      "item_id": "mdd_dose_at_bedtime"
+    }
+  ],
+  "Selwyn Duskmantle": [
+    {
+      "name": "Duskmantle's Unread Page",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "spell_power": 29,
+        "spell_hit_rating": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "mdd_duskmantles_unread_page"
+    },
+    {
+      "name": "Moth-Bitten Mantle",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 19
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 31
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "int_caster",
+      "item_id": "mdd_moth_bitten_mantle"
+    },
+    {
+      "name": "Idol of the Long Lie-In",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "idol",
+      "primary_stats": {
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "nature_spell_power": 22,
+        "frost_spell_power": 22
+      },
+      "stat_template": "int_caster",
+      "item_id": "mdd_idol_of_the_long_lie_in"
+    },
+    {
+      "name": "Archdruid's Dream-Leathers",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 54,
+        "mp5": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 234,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_archdruids_dream_leathers"
+    }
+  ],
+  "The Door": [
+    {
+      "name": "Hinge of the Bed Door",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 27
+      },
+      "armor_value": 728,
+      "block_value": 85,
+      "stat_template": "str_physical",
+      "item_id": "mdd_hinge_of_the_bed_door",
+      "secondary_stats": {
+        "dodge_rating": 11
+      }
+    },
+    {
+      "name": "Moonlight Through the Gap",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "spell_power": 44,
+        "haste": 16
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "mdd_moonlight_through_the_gap"
+    },
+    {
+      "name": "Lintel-Beam Breastplate",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 23,
+        "intellect": 23,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 562,
+      "stat_template": "str_int_hybrid",
+      "item_id": "mdd_lintel_beam_breastplate"
+    },
+    {
+      "name": "Threshold Leggings",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 29
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 15,
+        "spell_power": 22
+      },
+      "armor_type": "cloth",
+      "armor_value": 117,
+      "stat_template": "int_caster",
+      "item_id": "mdd_threshold_leggings"
+    }
+  ],
+  "The Long Way Round": [
+    {
+      "name": "Signpost to Nowhere",
+      "slot": "two_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "attack_power": 64
+      },
+      "weapon_damage_min": 145,
+      "weapon_damage_max": 196,
+      "attack_speed": 3.3,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "mdd_signpost_to_nowhere"
+    },
+    {
+      "name": "Boots That Know a Short Cut",
+      "slot": "feet",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 22
+      },
+      "secondary_stats": {
+        "haste": 9,
+        "attack_power": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_boots_that_know_a_short_cut"
+    },
+    {
+      "name": "Milestone Band",
+      "slot": "ring",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 6
+      },
+      "stat_template": "str_physical",
+      "item_id": "mdd_milestone_band"
+    },
+    {
+      "name": "Footpath Legwraps",
+      "slot": "legs",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "haste": 14,
+        "crit_chance_spell": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 110,
+      "stat_template": "int_caster",
+      "item_id": "mdd_footpath_legwraps"
+    }
+  ],
+  "Ysolde, Warden of Nobody": [
+    {
+      "name": "Ysolde's Lily Shield",
+      "slot": "off_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 26
+      },
+      "armor_value": 687,
+      "block_value": 80,
+      "stat_template": "str_physical",
+      "item_id": "mdd_ysoldes_lily_shield",
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 6
+      }
+    },
+    {
+      "name": "Ysolde's Drowsy Halberd",
+      "slot": "two_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 49
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 60,
+        "crit_chance_physical": 36
+      },
+      "weapon_damage_min": 145,
+      "weapon_damage_max": 196,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "mdd_ysoldes_drowsy_halberd"
+    },
+    {
+      "name": "Green Scale Coif",
+      "slot": "head",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "healing_power": 42,
+        "mp5": 2
+      },
+      "armor_type": "mail",
+      "armor_value": 299,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_green_scale_coif",
+      "identity": "tide_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Warden of Nobody's Bracers",
+      "slot": "wrist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 22,
+        "strength": 16
+      },
+      "secondary_stats": {
+        "parry_rating": 13
+      },
+      "armor_type": "plate",
+      "armor_value": 367,
+      "stat_template": "str_physical",
+      "item_id": "mdd_warden_of_nobodys_bracers"
+    }
+  ],
+  "Nobody's Garden": [
+    {
+      "name": "Trowel of the Empty Bed",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 27
+      },
+      "secondary_stats": {
+        "nature_spell_power": 20,
+        "hit_rating": 11
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_trowel_of_the_empty_bed"
+    },
+    {
+      "name": "Gardening Gloves, One Size Too Big",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 20,
+        "agility": 13
+      },
+      "secondary_stats": {
+        "dodge_rating": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 162,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_gardening_gloves,_one_size_too_big",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Seed Nobody Planted",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 24
+      },
+      "stat_template": "spi_healer",
+      "item_id": "mdd_seed_nobody_planted"
+    },
+    {
+      "name": "Trellis Shoulderguards",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 26,
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "haste": 21
+      },
+      "armor_type": "mail",
+      "armor_value": 317,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "mdd_trellis_shoulderguards"
+    }
+  ],
+  "The Lake, Overhead": [
+    {
+      "name": "Drop That Fell Up",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 19
+      },
+      "secondary_stats": {
+        "nature_spell_power": 17,
+        "frost_spell_power": 17
+      },
+      "stat_template": "int_caster",
+      "item_id": "mdd_drop_that_fell_up"
+    },
+    {
+      "name": "Lakebed Greaves",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 17,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 389,
+      "stat_template": "str_int_hybrid",
+      "item_id": "mdd_lakebed_greaves"
+    },
+    {
+      "name": "Reed-Woven Sash",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 23
+      },
+      "secondary_stats": {
+        "healing_power": 24,
+        "haste": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_reed_woven_sash"
+    },
+    {
+      "name": "Totem of the Upside-Down Lake",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "totem",
+      "primary_stats": {
+        "spirit": 16,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "stat_template": "spi_healer",
+      "item_id": "mdd_totem_of_the_upside_down_lake"
+    }
+  ],
+  "The Man Who Went Back to Sleep": [
+    {
+      "name": "Plaid Robe With Warm Pockets",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "healing_power": 30
+      },
+      "armor_type": "cloth",
+      "armor_value": 117,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_plaid_robe_with_warm_pockets"
+    },
+    {
+      "name": "Porch-Step Mace",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 20,
+        "agility": 16
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 13
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "mdd_porch_step_mace"
+    },
+    {
+      "name": "Alarm That Didn't Go Off",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "haste": 13
+      },
+      "stat_template": "agi_physical",
+      "item_id": "mdd_alarm_that_didnt_go_off"
+    },
+    {
+      "name": "Buffalo Wool Cloak",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "block_rating": 9,
+        "block_value": 9
+      },
+      "stat_template": "str_physical",
+      "item_id": "mdd_buffalo_wool_cloak"
+    }
+  ],
+  "Keeper Remulos, Asleep": [
+    {
+      "name": "Antler Shed in the Grove",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 13
+      },
+      "secondary_stats": {
+        "healing_power": 34,
+        "crit_chance_spell": 13
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_antler_shed_in_the_grove"
+    },
+    {
+      "name": "Mantle of the Sleeping Son",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "attack_power": 25
+      },
+      "armor_type": "leather",
+      "armor_value": 198,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_mantle_of_the_sleeping_son"
+    },
+    {
+      "name": "Grove-Keeper's Signet",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "mdd_grove_keepers_signet"
+    },
+    {
+      "name": "Fern-Lined Handguards",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 17,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 10
+      },
+      "armor_type": "mail",
+      "armor_value": 259,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "mdd_fern_lined_handguards"
+    }
+  ],
+  "The Moon's Dream of Itself": [
+    {
+      "name": "Moon in a Hand Mirror",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "mp5": 2
+      },
+      "stat_template": "int_caster",
+      "item_id": "mdd_moon_in_a_hand_mirror"
+    },
+    {
+      "name": "Robe of Being Looked At",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 54
+      },
+      "armor_type": "cloth",
+      "armor_value": 117,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_robe_of_being_looked_at",
+      "identity": "high_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Staff of the Second Silver",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "spell_power": 97,
+        "haste": 36
+      },
+      "weapon_damage_min": 67,
+      "weapon_damage_max": 91,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "mdd_staff_of_the_second_silver"
+    },
+    {
+      "name": "Pillow-Moon Legplates",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 37
+      },
+      "secondary_stats": {
+        "haste": 12,
+        "crit_chance_physical": 12
+      },
+      "armor_type": "plate",
+      "armor_value": 562,
+      "stat_template": "str_physical",
+      "item_id": "mdd_pillow_moon_legplates"
+    }
+  ],
+  "The Stair-Keeper": [
+    {
+      "name": "Stair-Keeper's Kneeplates",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 45
+      },
+      "secondary_stats": {
+        "parry_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 562,
+      "stat_template": "str_physical",
+      "item_id": "mdd_stair_keepers_kneeplates"
+    },
+    {
+      "name": "Bottom Step",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 43,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "attack_power": 75
+      },
+      "weapon_damage_min": 165,
+      "weapon_damage_max": 224,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "mdd_bottom_step"
+    },
+    {
+      "name": "Water-Worn Cord",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 14,
+        "spirit": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_water_worn_cord"
+    },
+    {
+      "name": "Ring Worn Smooth by a Thumb",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 11
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 9
+      },
+      "stat_template": "agi_physical",
+      "item_id": "mdd_ring_worn_smooth_by_a_thumb"
+    }
+  ],
+  "High Priestess Ilsaveth": [
+    {
+      "name": "Ilsaveth's Silver Key",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "holy_spell_power": 31,
+        "healing_power": 25
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_ilsaveths_silver_key"
+    },
+    {
+      "name": "Wet Velvet Hood",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 13,
+        "spell_hit_rating": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 99,
+      "stat_template": "int_caster",
+      "item_id": "mdd_wet_velvet_hood"
+    },
+    {
+      "name": "Libram of the Lock",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "libram",
+      "primary_stats": {
+        "strength": 14,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 11
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "mdd_libram_of_the_lock"
+    },
+    {
+      "name": "Vestment She Drowned In",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "healing_power": 45,
+        "haste": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 117,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_vestment_she_drowned_in"
+    }
+  ],
+  "The Mirror-Wright": [
+    {
+      "name": "Glasscutter's Left Hand",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 24
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 13,
+        "armor_penetration_pct": 15
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_glasscutters_left_hand"
+    },
+    {
+      "name": "Cuffs Full of Slivers",
+      "slot": "wrist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "spell_penetration": 26,
+        "spell_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "int_caster",
+      "item_id": "mdd_cuffs_full_of_slivers"
+    },
+    {
+      "name": "Lens Ground From the Moon",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "mdd_lens_ground_from_the_moon"
+    },
+    {
+      "name": "Backwards Breastplate",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 31,
+        "strength": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "armor_type": "plate",
+      "armor_value": 562,
+      "stat_template": "str_physical",
+      "item_id": "mdd_backwards_breastplate",
+      "identity": "tank",
+      "spread_role": "tank"
+    }
+  ],
+  "The Fish That Listened": [
+    {
+      "name": "Ear of the Listening Fish",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 13,
+        "dodge_rating": 9
+      },
+      "stat_template": "str_physical",
+      "item_id": "mdd_ear_of_the_listening_fish",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Pale-Scale Legguards",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 51,
+        "mp5": 3
+      },
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "spi_healer",
+      "item_id": "mdd_pale_scale_legguards",
+      "identity": "tide_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Fin-Spine Skinner",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 24
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 47,
+        "attack_power": 35
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_fin_spine_skinner"
+    },
+    {
+      "name": "Slipwater Gloves",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 23,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "haste": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 162,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_slipwater_gloves"
+    }
+  ],
+  "The Tide Engine": [
+    {
+      "name": "Tide Engine Flywheel",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 32
+      },
+      "armor_value": 728,
+      "block_value": 85,
+      "stat_template": "str_physical",
+      "item_id": "mdd_tide_engine_flywheel",
+      "secondary_stats": {
+        "parry_rating": 13
+      }
+    },
+    {
+      "name": "Governor Weight",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "dodge_rating": 12,
+        "parry_rating": 10
+      },
+      "stat_template": "str_physical",
+      "item_id": "mdd_governor_weight"
+    },
+    {
+      "name": "Bearing-Grease Grips",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 12
+      },
+      "secondary_stats": {
+        "attack_power": 24,
+        "hit_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 389,
+      "stat_template": "str_physical",
+      "item_id": "mdd_bearing_grease_grips"
+    },
+    {
+      "name": "High-Water Hauberk",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "nature_spell_power": 57,
+        "haste": 19
+      },
+      "armor_type": "mail",
+      "armor_value": 375,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "mdd_high_water_hauberk"
+    }
+  ],
+  "The Moon's Guest": [
+    {
+      "name": "Crown It Found Down There",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 27,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "haste": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 476,
+      "stat_template": "str_physical",
+      "item_id": "mdd_crown_it_found_down_there"
+    },
+    {
+      "name": "Second Arm of the Guest",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 23
+      },
+      "secondary_stats": {
+        "haste": 15,
+        "attack_power": 35
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_second_arm_of_the_guest"
+    },
+    {
+      "name": "Borrowed Elven Pearls",
+      "slot": "neck",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 18,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "stat_template": "spi_healer",
+      "item_id": "mdd_borrowed_elven_pearls"
+    },
+    {
+      "name": "Ink-Dark Wraps",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 25,
+        "spell_hit_rating": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 81,
+      "stat_template": "int_caster",
+      "item_id": "mdd_ink_dark_wraps"
+    }
+  ],
+  "The Other Moon": [
+    {
+      "name": "Sliver of the Other Moon",
+      "slot": "trinket",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 14,
+        "spirit": 14
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 22
+      },
+      "stat_template": "int_caster",
+      "item_id": "mdd_sliver_of_the_other_moon"
+    },
+    {
+      "name": "Chain-Link of the Drowned Moon",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 17
+      },
+      "secondary_stats": {
+        "hit_rating": 13,
+        "crit_chance_physical": 13
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "mdd_chain_link_of_the_drowned_moon"
+    },
+    {
+      "name": "Moonfall Treads",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 21,
+        "agility": 14
+      },
+      "secondary_stats": {
+        "dodge_rating": 8
+      },
+      "armor_type": "leather",
+      "armor_value": 162,
+      "stat_template": "agi_physical",
+      "item_id": "mdd_moonfall_treads"
+    },
+    {
+      "name": "Pauldrons of the Second Tide",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 27,
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "haste": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 476,
+      "stat_template": "str_int_hybrid",
+      "item_id": "mdd_pauldrons_of_the_second_tide"
+    }
+  ]
+}

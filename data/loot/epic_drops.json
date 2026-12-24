@@ -169,6 +169,18 @@
       "dungeon": "Dire Maul: The Evening Before",
       "chance": 0.05
     },
+    "The Door": {
+      "dungeon": "The Barrow Dens",
+      "chance": 0.05
+    },
+    "The Moon's Dream of Itself": {
+      "dungeon": "The Empty Glade",
+      "chance": 0.05
+    },
+    "The Other Moon": {
+      "dungeon": "The Drowned Moon: The Full",
+      "chance": 0.05
+    },
     "The Mayor of Tin Tamat": {
       "dungeon": "Tin Tamat",
       "chance": 0.05
@@ -16924,6 +16936,330 @@
       "heirloom_id": null,
       "power_scale": 3,
       "boss": "Hierarch Cassius Morvaine"
+    },
+    {
+      "item_id": "epic_headboard_of_the_first_sleeper",
+      "name": "Headboard of the First Sleeper",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": null,
+      "primary_stats": {
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "parry_rating": 10
+      },
+      "armor_value": 943,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 110,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_hx_reserve_shield",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "Hollin carved it for the first druid who ever lay down in the Dens. There's a knot in the wood where a head's been resting for ten thousand years.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "stamina": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Door"
+    },
+    {
+      "item_id": "epic_eiderdown_of_the_long_night",
+      "name": "Eiderdown of the Long Night",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 26
+      },
+      "secondary_stats": {},
+      "armor_value": 93,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_hx_reserve_cloak_1",
+      "required_level": 60,
+      "sell_price": 19755,
+      "flavor_text": "Three hundred sleepers had a corner of this. It's still warm.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "spirit": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Door"
+    },
+    {
+      "item_id": "epic_robe_of_the_silver_summer",
+      "name": "Robe of the Silver Summer",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 39,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_value": 151,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_hx_reserve_robe",
+      "required_level": 60,
+      "sell_price": 35918,
+      "flavor_text": "Cut from the light on the water, the year that everybody came down to look.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "intellect": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Moon's Dream of Itself"
+    },
+    {
+      "item_id": "epic_longbow_nobody_drew",
+      "name": "Longbow Nobody Drew",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "bow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "haste": 12,
+        "hit_rating": 14
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 135,
+      "weapon_damage_max": 182,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_hx_reserve_bow",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "It was hanging on a wall in the other Nighthaven with the string still on. There's a groove in the grip, and it fits your hand.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [],
+      "socket_bonus": {},
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Moon's Dream of Itself"
+    },
+    {
+      "item_id": "epic_chainbreaker_of_the_second_moon",
+      "name": "Chainbreaker of the Second Moon",
+      "slot": "two_hand",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 42,
+        "strength": 31
+      },
+      "secondary_stats": {
+        "block_value": 36
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 214,
+      "weapon_damage_max": 290,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_hx_reserve_polearm",
+      "required_level": 60,
+      "sell_price": 44898,
+      "flavor_text": "The last link held for ten thousand years. This is what went through it.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "strength": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Other Moon"
+    },
+    {
+      "item_id": "epic_cuffs_of_the_moon_in_the_water",
+      "name": "Cuffs of the Moon in the Water",
+      "slot": "wrist",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "stamina": 22,
+        "spirit": 22
+      },
+      "secondary_stats": {},
+      "armor_value": 105,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_hx_reserve_cloth_wrist",
+      "required_level": 60,
+      "sell_price": 17959,
+      "flavor_text": "If you hold your hands still over a lake, there's a moment when you can't tell which pair is yours.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "spirit": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Other Moon"
     },
     {
       "item_id": "epic_key_to_the_town",

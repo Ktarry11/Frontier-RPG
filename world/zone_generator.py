@@ -917,6 +917,9 @@ def _build_all_zones():
     from tools import handbuilt_maraudon as dmara               # Desolace South's dungeon: the mouth and three wings, 44-52
     for _floor in dmara.FLOORS:
         zones[_floor] = _map(_floor, lambda: dmara.generate_floor(_floor))
+    from tools import handbuilt_moonglade_deeps as dmgd         # Moonglade's three dungeons, 58-60 and 60 only (23 Dec 2026)
+    for _floor in dmgd.FLOORS:
+        zones[_floor] = _map(_floor, lambda: dmgd.generate_floor(_floor))
     from tools import handbuilt_silithus_deeps as dsid          # Silithus's two dungeons, 58-60 and 60 only (22 Dec 2026)
     for _floor in dsid.FLOORS:
         zones[_floor] = _map(_floor, lambda: dsid.generate_floor(_floor))
