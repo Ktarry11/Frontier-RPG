@@ -81,9 +81,11 @@ def build():
     doc = json.loads(PATH.read_text(encoding="utf-8"))
     used = [int(s["id"][6:]) for s in doc["secrets"] if s["id"].startswith("cache_") and s["id"][6:].isdigit()
             and not s.get(TAG)]
-    n = max(used + [0])
     mine = sorted((s for s in doc["secrets"] if s.get(TAG)), key=lambda s: s["id"])
-    reuse = [s["id"] for s in mine]          # keep old ids stable so saves that found them still match
+    others = {s["id"] for s in doc["secrets"] if not s.get(TAG)}
+    # keep old ids stable so saves that found them still match, and never hand one out twice
+    reuse = sorted({s["id"] for s in mine if s["id"].startswith("cache_")} - others)
+    n = max(used + [int(i[6:]) for i in reuse if i[6:].isdigit()] + [0])
     for zone, (modname, want, level) in MAPS.items():
         mod = importlib.import_module(modname)
         with contextlib.redirect_stdout(io.StringIO()):

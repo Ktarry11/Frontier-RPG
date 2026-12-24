@@ -46,7 +46,7 @@ def main():
                 continue
             r = pygame.Rect(int(x * s), int(y * s), max(2, int(b["w"] * s)), max(2, int(b["h"] * s)))
             try:
-                t = pygame.image.load(str(ROOT / "assets/ui/world_map/thumbs" / b["thumb"]))
+                t = pygame.image.load(str(ROOT / "assets/ui/zone_maps" / (Path(b["thumb"]).stem + ".webp")))
                 surf.blit(pygame.transform.smoothscale(t, r.size), r.topleft)
             except Exception:
                 pygame.draw.rect(surf, (90, 90, 90), r)
