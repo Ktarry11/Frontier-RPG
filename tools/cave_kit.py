@@ -80,7 +80,7 @@ LIGHTS = {"pale": (PALE, 2.4, .30), "warm": (WARM, 2.2, .34), "blue": (BLUE, 2.2
           "red": (RED, 2.2, .34)}
 SHINES = {
     "pale": ("dc_bleached_cluster", "pw_float_lantern", "dm_lamp_w", "vz_water_mirror"),
-    "warm": ("dw_iron_lamp", "dm_candelabrum", "dh_lamp_post", "dh_street_lamp", "dh_camp_hearth", "dh_memorial_stone", "dh_lightwell_lit", "cs_camp_kettle", "wt_root_offerings", "wt_sap_blister", "wt_sap_drip", "ab_furnace", "ff_camp_fire", "wt_cook_shelter", "wt_skull_bonfire",
+    "warm": ("gz_dig_lamp", "dw_iron_lamp", "dm_candelabrum", "dh_lamp_post", "dh_street_lamp", "dh_camp_hearth", "dh_memorial_stone", "dh_lightwell_lit", "cs_camp_kettle", "wt_root_offerings", "wt_sap_blister", "wt_sap_drip", "ab_furnace", "ff_camp_fire", "wt_cook_shelter", "wt_skull_bonfire",
              "sk_stone_lantern", "campfire_ring", "fe_ogre_bonfire", "dw_iron_lamp", "sn_campfire", "den_torch", "sm_candelabra", "candelabra", "ql_lantern_post", "dg_chandelier", "dg_wall_torch", "ps_stone_hearth",
              "ps_elven_lamp_post", "rf_brazier", "vot_fire_pit", "bbc_candelabra", "sm_altar", "den_campfire_ashes", "si_tea_fire",
              "strat_ziggurat_brazier", "di_brazier", "kh_brazier", "na_barrel_brazier", "gs_brazier", "ip_brazier", "orc_brazier", "di_blast_furnace", "di_smeltery", "di_forge_anvil", "kh_forge", "kh_ancestor_shrine"),
@@ -92,7 +92,7 @@ SHINES = {
              "glow_coral_cluster", "ps_crystal_wardstone", "fr_crystal_vein", "fm_silver_brazier", "ud_arcane_brazier", "mz_frozen_eggs", "ud_crystal_float", "kh_lantern", "ashx_spirit_brazier", "dm_pylon_live", "vz_ancient_well"),
     "green": ("dw_egg_sacs", "dw_fume_vent", "dw_ooze_cauldron", "dw_glow_crater", "dw_seep_pool", "dw_slag_crystals", "pl_cauldron_live", "bbc_fel_brazier", "bbc_fel_bonfire", "bbc_fel_pylon", "scholo_alchemy_table", "pl_plague_mushrooms",
               "vot_fel_crystals", "fr_fel_mushrooms", "fw_fel_brazier", "fw_fel_crystals", "fw_fel_obelisk", "fw_demon_portal", "fw_shard_cage", "fw_summoning_dais"),
-    "violet": ("ab_glow_anemones", "ab_vent_cluster", "kf_naga_shrine", "fz_rune_stone", "dw_glass_spire", "dw_air_tear", "dw_stopped_fire", "scholo_ritual_stone", "pl_necro_obelisk", "ps_scourge_obelisk", "rf_void_crystals", "fr_ritual_circle", "ritual_circle"),
+    "violet": ("gz_bronze_brazier", "gz_crystal_crewman", "gz_lattice_obelisk", "gz_floor_seam", "gz_offering_basin", "gz_hinge_pin", "gz_mirror_monolith", "ud_crystal_violet", "ab_glow_anemones", "ab_vent_cluster", "kf_naga_shrine", "fz_rune_stone", "dw_glass_spire", "dw_air_tear", "dw_stopped_fire", "scholo_ritual_stone", "pl_necro_obelisk", "ps_scourge_obelisk", "rf_void_crystals", "fr_ritual_circle", "ritual_circle"),
     "red": ("ab_crucible", "ab_casting_mould", "ab_slag_heap", "ab_black_smoker", "ab_vent_rock", "ab_ore_vent", "ritual_brazier", "rf_lava_stalagmite", "lava_spikes", "dw_ember_ash", "rf_lava_pool", "rf_lava_fissure", "bbc_lava_pool", "fz_slag_pool", "rf_summoning_circle", "rf_cult_circle"),
 }
 SHINE = {prop: k for k, props in SHINES.items() for prop in props}

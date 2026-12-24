@@ -148,6 +148,7 @@ the Searing Gorge, Winterspring and Desolace.
 | Drywhisker Deeps | There's a ring of candles round one bigger candle, and the kobolds bow to it |
 | The Survivors' Cave | There are five of them, and a lot more chairs than that round the fire |
 | The Venture Co. Mine | The iron door at the end's barred from this side, and somebody's put a chair in front of it |
+| **RAIDS** Gallery Zero | The whole last shift is stood on the stair in a line, grown into the crystal, queueing for a door. And the door's stood by itself in the middle of the floor, and you can walk all the way round it |
 | Maraudon, the mouth and all three wings | Were round caves on thin tunnels, three times over. The Wicked Grotto is now the satyrs' court with a wedding laid out in the pens where every guest is a thorn bush; Foulspore is a lake of poison you cross on mushroom caps; Earth Song Falls is one great cavern round a lake under three falls, with the only flowers in Maraudon where Theradras keeps Zaetar. Packs stand clear of the bosses. Two grounds made from the game's own art (`tools/draw_foulspore_ground.py`) |
 | The Thunderwell | One live wire is set into the floor from the cages at the door, through every hall, to the storm in the well. Coils in vats, the rail, the Kharad's stone round the pit |
 | The Oubliette, both floors | The gaol is built round the drop, with cages hung over it and every cell looking at it. Below, you come out under the same hole, on a hill of everything that was thrown in |

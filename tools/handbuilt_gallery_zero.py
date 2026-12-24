@@ -1,340 +1,213 @@
 """
-Hand-built Gallery Zero (150x192), the Underdark raid under Kael's Bastion (claude/raid_tier1_design.md).
+Hand-built Gallery Zero (180x246), the Underdark raid under Kael's Bastion (claude/raid_tier1_design.md).
 
 The Crimson Codex dug under their own town for three years looking for where the Underdark came from. Dig Site Zero
 went deeper than any of the others, and one shift it broke through the floor into a room somebody had built. The crew
 didn't come back up. The Codex sealed the shaft with a ward they call the Breach Seal and wrote the place off.
 
-REBUILT 13 Dec 2026 (Kyle: "All raids should always be built with EXCELLENT care....even compared to open world or
-Dungeons bro. Raids are capstone for rpgs. They shouldn't look identical to Dungeons", then "go back to rebuild the
-look of Gallery Zero"). It was blobs of cave in the open Underdark's own ground. Now every act is built space, each
-with its own character, read from the top down the way the dig went:
+REBUILT 23 Dec 2026 (Kyle: "We can rework these raids and raid zones properly", and before it "All raids should always be
+built with EXCELLENT care....They shouldn't look identical to Dungeons"), on the kit the rebuilt dungeons use.
 
-  THE DIG (the Codex's own works: timber, rope and measuring)
-    the Shaft Foot, a timbered landing round the open shaft, which keeps going down into the dark
-    the Lower Workings (west), a zigzag drift with dead-end adits cut off it, the way miners follow a seam
-    the Survey Cut (east), a dead-straight survey tunnel with side bays at even intervals, the way surveyors measure
-    the Cave-In, the one ragged room on the map, where the floor gave way: Overseer Sannoreth over her crew
-  THE BREACH
-    a jagged crack in the rock that opens into a perfectly square hole cut in stone: the first thing down here that
-    somebody built. Its floor is broken through, and the Doorwatch Colossus still stands at the edge
-  THE HALLS (whoever built this, they built it first, and they built it straight)
-    the Mosaic Hall, long, pillared, with a rounded apse at each end
-    the Lattice Gallery (west), a square hall in a grid of obelisks
-    the Keeper's Antechamber (east), eight-sided
-    the Mirror Hall, a round hall round a ring of still black water, and the Counterpart on the island in the middle
-  THE THRESHOLD
-    the Long Stair, narrowing as it goes down; the Kept Rooms, cells off both sides of a straight way; the Inner
-    Door's apse, and the Hinge holding it shut. What's behind it stays shut.
+THE LOCK. The dig broke in through the top of it, and nobody who's been down has seen the whole of it from above: the halls
+are the inside of one enormous lock. The Mosaic Hall, the Lattice Gallery and the Keeper's Antechamber are its ward, bent
+round in a ring. The Mirror Hall is the round of the keyhole and the Long Stair is the slot of it, widening as it goes
+down, and it comes out at the Inner Door.
 
-Trash is authored pack by pack, as the sims fought it (tools/sim_gallery_zero.py), and isn't padded.
+What you'd tell a friend: the whole of the last shift is stood on the Long Stair in a line, grown into the crystal, and
+every one of them's facing the door. They were queueing to go in. And the door's stood by itself in the middle of the floor:
+you can walk all the way round it, and there's nothing behind it.
+
+  THE DIG        ragged, timbered and lit with the Codex's own lamps: the Shaft Foot, the Lower Workings west of it, the
+                 dead straight Survey Cut east of it, and the Cave-In below, where Overseer Sannoreth is
+  THE BREACH     a square hole somebody cut, with the Doorwatch Colossus still stood in it
+  THE HALLS      the ring, both ways round, with a back door off each arm into the Mirror Hall. The Counterpart is on its
+                 island. The two arms run on past their doors to a room each
+  THE THRESHOLD  the Long Stair, the Kept Rooms off both sides of it, and the Hinge at the Inner Door
+
+Trash is authored pack by pack and isn't padded: the raid's packs are its set pieces.
 
 HARD CONTRACTS (world/portal_manager.py)
-  the Shaft Foot's stair (75, 2) <-> Kael's Bastion, the dig scaffold in Gallery One (82, 69); arrive (75, 6)
-  the fast way out past the Hinge (122, 178) -> Kael's Bastion
+  the Shaft Foot's stair (90, 0) <-> Kael's Bastion, the dig scaffold in Gallery One (82, 69); arrive (90, 6)
+  the fast way out past the Hinge (136, 222) -> Kael's Bastion
+THE BUILDING is tools/cave_kit.py.
 """
 import math
 
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder, _aspect
-from tools.handbuilt_underforge import _cells_of, _room_shape, _open, _reach
-
-UD = "assets/tiles/underdark/props/"
-GZ = "assets/tiles/gallery_zero/props/"     # the raid's own (Kyle's sheet GZP1)
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 NAME = "Gallery Zero"
 FLOORS = (NAME,)
 REGION = "The Crystalline Underdark"           # its parent, as the Hollow Geode and the Deep Bloom have
 BAKED = "assets/tiles/underdark/baked_gallery_zero"
-DESC = ("Dig Site Zero, under Kael's Bastion: the Codex's last dig, and the ancient halls it broke into. Every step down "
-        "is older than the one before it.")
+STAIR_UP, START, FAST_EXIT = (90, 0), (90, 6), (136, 222)
+GZ, UD = "gallery_zero/ground/gz_", "underdark/materials/ud_"
 
-STAIR_UP = (75, 2)
-FAST_EXIT = (122, 178)
-START = (75, 6)
+#: the lock: its middle, and the ring's inner and outer edge
+CX, CY, R0, R1 = 90, 138, 51, 65
 
-G = lambda n: GZ + "gz_" + n + ".png"
-D = lambda n: UD + "ud_" + n + ".png"
 
-#: the Lattice Gallery's obelisks and the Mosaic Hall's pillars, on their own 2x2 stone
-MOSAIC_PILLARS = [(x, y) for x in (44, 58, 90, 104) for y in (100, 107)]
-LATTICE = [(x, y) for x in (19, 27, 35) for y in (121, 128, 135)]
-#: the Mirror Hall's monoliths, a ring round the water
-MIRROR_RING = [(int(75 + 13 * math.cos(a)) - 1, int(130 + 11 * math.sin(a)) - 1)
-               for a in [i * math.pi / 4 + math.pi / 8 for i in range(8)]]
+def at(deg, r):
+    """A spot on the ring: degrees clockwise from the top."""
+    a = math.radians(deg)
+    return int(round(CX + r * math.sin(a))), int(round(CY - r * math.cos(a)))
 
-SPEC = dict(
-    size=(150, 192),
+
+def arc(d0, d1, r0=R0, r1=R1, step=6):
+    ds = [d0 + (d1 - d0) * i / max(1, round(abs(d1 - d0) / step)) for i in range(max(1, round(abs(d1 - d0) / step)) + 1)]
+    return poly(*[at(d, r1) for d in ds], *[at(d, r0) for d in reversed(ds)])
+
+
+def box(d0, d1, r0=R0, r1=R1):
+    pts = [at(d0 + (d1 - d0) * i / 12, r) for i in range(13) for r in (r0, r1)]
+    xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+#: the last shift, in their queue down the west side of the Long Stair, and the ones who'd got as far as the door
+_QUEUE = [("gz_crystal_crewman", x, y, 5, "core") for x, y in ((80, 168), (79, 174), (78, 180), (77, 186), (76, 192), (75, 198),
+                                                                (76, 205))]
+_PILLARS = [("gz_mosaic_pillar_broken" if d in (-22, 38) else "gz_mosaic_pillar", *at(d, r), 5, "core")
+            for d in (-52, -37, -22, 22, 38, 52) for r in (R0 + 3, R1 - 2)]
+_LATTICE = [("gz_lattice_obelisk", *at(d, r), 5, "core") for d in (-70, -82, -100, -112) for r in (R0 + 3, R1 - 3)]
+_KEEPERS = [("gz_guardian_statue", *at(d, R1 - 2), 6, "core") for d in (70, 82, 100, 112)] + \
+           [("gz_bronze_brazier", *at(d, R0 + 3), 4, "core") for d in (70, 82, 100, 112)]
+_RING = [("gz_mirror_monolith", int(CX + 26 * math.sin(math.radians(d))), int(116 - 22 * math.cos(math.radians(d))), 5, "core")
+         for d in (35, 62, 118, 142, 218, 242, 298, 325)]
+
+PLAN = dict(
+    region=REGION, slug="gallery_zero", baked=BAKED, seed=671, size=(180, 246), door=STAIR_UP, start=START,
+    more_doors=[FAST_EXIT],
+    desc="Dig Site Zero, under Kael's Bastion: the Codex's last dig, and the ancient halls it broke into. Every step down "
+         "is older than the one before it.",
     rooms={
         # ---------------------------------------------------------------- the Dig
-        "The Shaft Foot": ("rect", 60, 4, 90, 22, 2),
-        "The Lower Workings": ("path", [(62, 20), (46, 24), (32, 21), (22, 30), (36, 38), (24, 47), (36, 55)], 5),
-        "The Survey Cut": ("rect", 92, 30, 134, 36, 0),
-        "The Cave-In": ("oval", 75, 62, 21, 10),
+        "The Shaft Foot": room(lobes((90, 14, 21, 11)), "boards", "wall_dig", []),
+        "The Lower Workings": room(lobes((46, 14, 13, 9), (20, 24, 13, 10), (40, 42, 14, 10), (17, 56, 12, 9)), "mud", "wall_dig", []),
+        "The Survey Cut": room(rect(120, 22, 174, 33), "boards", "wall_dig", []),
+        "_bays": room(rect(126, 10, 136, 21), "gravel", "wall_dig", []),
+        "_bays2": room(rect(156, 10, 166, 21), "gravel", "wall_dig", []),
+        "_bays3": room(rect(141, 34, 151, 45), "gravel", "wall_dig", []),
+        "The Cave-In": room(lobes((90, 45, 25, 12), (70, 50, 13, 9), (112, 41, 13, 8)), "crystal", "wall_vein", []),
+        "_slump": room(lobes((84, 50, 9, 5), (71, 47, 8, 6), (109, 39, 9, 5)), "mud", "wall_vein", []),
+        "_bared": room(lobes((98, 42, 9, 4), (66, 53, 7, 3), (112, 45, 6, 3)), "gravel", "wall_vein", []),
         # ---------------------------------------------------------------- the Breach
-        "The Breach": ("rect", 63, 82, 87, 96, 0),
-        # ---------------------------------------------------------------- the Halls
-        "The Mosaic Hall": ("rect", 30, 98, 120, 110, 0),
-        "The Lattice Gallery": ("rect", 14, 116, 42, 140, 1),
-        "The Keeper's Antechamber": ("rect", 106, 116, 134, 140, 8),
-        "The Mirror Hall": ("oval", 75, 130, 17, 14),
-        # ---------------------------------------------------------------- the Threshold
-        "The Long Stair": ("trap", 56, 94, 146, 68, 82, 156),
-        "The Kept Rooms": ("rect", 68, 156, 82, 170, 0),
-        "The Inner Door": ("oval", 75, 180, 22, 9),
+        "The Breach": room(rect(76, 61, 104, 76), "cut", "wall_cut", []),
+        # ---------------------------------------------------------------- the Halls: the lock's ward
+        "The Mosaic Hall": room(arc(-62, 62), "mosaic", "wall_cut", []),
+        "_worn": room(lobes((*at(-46, 58), 9, 5), (*at(-14, 58), 8, 5), (*at(27, 59), 10, 5), (*at(56, 58), 6, 6)), "worn", "wall_cut", []),
+        "_dust": room(lobes((*at(-44, 60), 4, 3), (*at(29, 60), 5, 3)), "dust", "wall_cut", []),
+        "The Lattice Gallery": room(arc(-116, -62), "lattice", "wall_latt", []),
+        "The Keeper's Antechamber": room(arc(62, 116), "bronze", "wall_cut", []),
+        "_west_end": room(lobes((*at(-121, 61), 11, 10)), "lattice", "wall_latt", []),
+        "_east_end": room(lobes((*at(121, 61), 11, 10)), "bronze", "wall_cut", []),
+        # the round of the keyhole, the water in it and the island in the water
+        "_under_mirror": room(lobes((CX, 116, 31, 26)), "mirror", "wall_latt", []),
+        "_under_water": room(lobes((CX, 116, 20, 16)), "water", "wall_latt", []),
+        "_isle": room(lobes((CX, 116, 11, 9)), "mirror", "wall_latt", []),
+        # ---------------------------------------------------------------- the Threshold: the slot of it
+        "The Long Stair": room(poly((80, 138), (101, 138), (112, 208), (69, 208)), "seam", "wall_seam", []),
+        "The Kept Rooms": room(rect(56, 164, 68, 176), "kept", "wall_seam", []),
+        "_kept2": room(rect(54, 184, 67, 196), "kept", "wall_seam", []),
+        "_kept3": room(rect(112, 164, 124, 176), "kept", "wall_seam", []),
+        "_kept4": room(rect(113, 184, 126, 196), "kept", "wall_seam", []),
+        "The Inner Door": room(lobes((90, 223, 41, 21)), "seam", "wall_seam", []),
+        "_sill": room(lobes((90, 227, 25, 13)), "glyph", "wall_seam", []),
     },
-    extra=[
-        # the adits off the drift, dead ends a miner gave up on
-        ("rect", 14, 18, 31, 23, 1), ("rect", 44, 24, 50, 36, 1), ("rect", 14, 44, 24, 50, 1),
-        # the Survey Cut's measured bays, north and south
-        ("rect", 98, 24, 104, 29, 0), ("rect", 114, 24, 120, 29, 0), ("rect", 106, 37, 112, 42, 0),
-        ("rect", 122, 37, 128, 42, 0),
-        # the Cave-In's fallen edges
-        ("oval", 57, 66, 8, 6), ("oval", 93, 57, 8, 6), ("oval", 70, 70, 7, 4),
-        # the Mosaic Hall's apses
-        ("oval", 30, 104, 8, 6), ("oval", 120, 104, 8, 6),
-        # the Inner Door's apse runs to the door
-        ("rect", 60, 180, 90, 188, 0),
-        # the Kept Rooms' cells
-        ("rect", 58, 157, 68, 161, 0), ("rect", 58, 165, 68, 169, 0), ("rect", 82, 157, 92, 161, 0),
-        ("rect", 82, 165, 92, 169, 0),
+    links=[([(74, 14), (56, 14)], 8, "mud"), ([(38, 17), (26, 22)], 8, "mud"), ([(24, 30), (36, 38)], 8, "mud"),
+           ([(32, 46), (22, 54)], 8, "mud"), ([(52, 44), (68, 48)], 9, "mud"),
+           ([(106, 16), (122, 26)], 9, "boards"), ([(164, 32), (164, 46), (120, 44)], 8, "gravel"),
+           ([(90, 24), (90, 36)], 9, "boards"),
+           ([(90, 54), (88, 58), (92, 62), (90, 66)], 9, "breach"),
+           ([(90, 74), (90, 82)], 13, "cut"),
+           ([(90, 86), (90, 94)], 11, "mosaic"),
+           ([(90, 92), (90, 140)], 7, "gold"),
+           ([at(-90, 53), (60, 124)], 8, "mirror"), ([at(90, 53), (120, 124)], 8, "mirror"),
+           ([(62, 171), (82, 171)], 7, "kept"), ([(60, 191), (80, 191)], 7, "kept"),
+           ([(98, 171), (118, 171)], 7, "kept"), ([(100, 191), (120, 191)], 7, "kept"),
+           ([(90, 200), (90, 216)], 24, "seam"), ([(122, 222), FAST_EXIT], 6, "seam")],
+    floors={"boards": (GZ + "dig_boards", .80), "mud": (GZ + "dig_mud", .92), "gravel": (GZ + "dig_gravel", .84),
+            "crystal": (GZ + "crystal_rubble", .84), "breach": (GZ + "breach_edge", .88), "cut": (GZ + "cut_stone", .95),
+            "mosaic": (GZ + "mosaic", 1.0), "worn": (GZ + "mosaic_worn", 1.0), "dust": (GZ + "dust_stone", .9), "gold": (GZ + "mosaic_gold", 1.0), "lattice": (GZ + "lattice_floor", .92),
+            "bronze": (GZ + "bronze_inlay", 1.05), "mirror": (GZ + "mirror_stone", 1.1), "water": (GZ + "black_water", 1.0),
+            "seam": (GZ + "seam_stone", .92), "kept": (GZ + "kept_floor", .95), "glyph": (GZ + "threshold_glyph", 1.1)},
+    walls={"wall": (GZ + "dig_rock", .62), "wall_dig": (GZ + "shored_rock", .62), "wall_vein": (GZ + "crystal_vein_rock", .62),
+           "wall_cut": (GZ + "cut_wall", .72), "wall_latt": (GZ + "lattice_wall", .70), "wall_seam": (GZ + "seam_wall", .72)},
+    solid_floors=("water",), solid_pools=True, pools=[(90, 12, 6, 4, 0)],
+    water=(GZ + "breach_edge", .5, GZ + "black_water", .5),
+    glows=[("water", (150, 90, 255), 3.0, .40)],
+    bosses=[(90, 46, "Overseer Sannoreth"), (90, 116, "The Counterpart"), (90, 233, "The Hinge")], final="The Hinge",
+    chests=[(14, 58), at(-124, 62), at(124, 62), (56, 194)],
+    areas={"The Mosaic Hall": box(-62, 62), "The Mirror Hall": (59, 90, 121, 142), "The Kept Rooms": (54, 164, 126, 196)},
+    packs=[
+        # the Dig
+        (60, [(46, 13, "Hollowed Digger"), (43, 16, "Hollowed Digger"), (49, 16, "Survey-Golem")]),
+        (60, [(19, 24, "Shaft Crawler"), (16, 27, "Shaft Crawler"), (22, 28, "Shaft Crawler")]),
+        (60, [(40, 42, "Foreman Remnant"), (36, 45, "Hollowed Digger"), (44, 45, "Hollowed Digger")]),
+        (60, [(140, 27, "Survey-Golem"), (144, 29, "Hollowed Digger"), (136, 29, "Hollowed Digger")]),
+        (60, [(164, 36, "Shaft Crawler"), (161, 38, "Shaft Crawler"), (165, 41, "Survey-Golem")]),
+        # the Breach: the Colossus alone
+        (60, [(90, 70, "Doorwatch Colossus")]),
+        # the Halls
+        (60, [(*at(-30, 58), "Mosaic Sentinel"), (*at(-34, 60), "Mosaic Sentinel"), (*at(-32, 55), "Glass Flutter")]),
+        (60, [(*at(30, 58), "Mosaic Sentinel"), (*at(34, 60), "Mosaic Sentinel")]),
+        (60, [(*at(-78, 58), "Lattice Warden"), (*at(-74, 60), "Echo Shard"), (*at(-74, 55), "Echo Shard")]),
+        (60, [(*at(-108, 58), "Lattice Warden"), (*at(-104, 60), "Echo Shard"), (*at(-104, 55), "Glass Flutter")]),
+        (60, [(*at(100, 58), "Antechamber Keeper"), (*at(96, 60), "Glass Flutter"), (*at(96, 55), "Glass Flutter"),
+              (*at(104, 60), "Echo Shard")]),
+        # the Threshold
+        (60, [(90, 158, "Breach Hound"), (95, 159, "Breach Hound"), (87, 161, "Door-Kept"), (93, 162, "Door-Kept")]),
+        (60, [(118, 172, "Unfinished Thing"), (114, 173, "Door-Kept"), (120, 174, "Breach Hound")]),
+        (60, [(93, 194, "Unfinished Thing"), (90, 197, "Door-Kept"), (96, 197, "Door-Kept")]),
     ],
-    void=[("rect", 70, 9, 80, 15, 0),                 # the shaft, still going down
-          ("rect", 70, 89, 80, 93, 0),                # the Breach's broken floor
-          ("ring", 75, 130, 9, 5),                    # the Mirror Hall's still water
-          ("oval", 76, 65, 4, 2)],                    # the cave-in's sump
-    bridges=[("path", [(75, 121), (75, 139)], 3)],    # across the water to the island and on
-    pillars=MOSAIC_PILLARS + LATTICE + MIRROR_RING + [(64, 60), (86, 64)],
-    passes=[([(75, 0), (75, 6)], 3),                                  # the stair
-            ([(88, 20), (96, 28), (96, 31)], 4),                      # the Survey Cut
-            ([(36, 55), (52, 62)], 4), ([(132, 36), (132, 50), (100, 58)], 4),   # down to the Cave-In
-            ([(75, 70), (73, 75), (77, 79), (75, 84)], 4),            # the crack down into the Breach
-            ([(75, 96), (75, 100)], 5),                               # out of it into the Halls
-            ([(28, 110), (28, 118)], 3), ([(120, 110), (120, 118)], 3),          # the wings
-            ([(75, 110), (75, 118)], 4),                              # the Mirror Hall
-            ([(42, 129), (59, 130)], 2), ([(106, 129), (91, 130)], 2),           # the wings' back doors
-            ([(75, 143), (75, 147)], 6),                              # down the Long Stair
-            ([(75, 170), (75, 174)], 6),                              # to the Inner Door
-            ([(96, 180), (122, 178)], 3)],                            # the fast way out
-    cells=[("oval", 8, 47, 5, 4), ("rect", 136, 96, 145, 104, 2), ("oval", 130, 160, 5, 4)],
-    cell_links=[([(14, 47), (8, 47)], 2), ([(127, 104), (136, 100)], 2), ([(92, 163), (126, 160)], 2)],
-    bosses=[(75, 58, "Overseer Sannoreth"), (75, 130, "The Counterpart"), (75, 176, "The Hinge")],
-    final="The Hinge",
-    doors=[STAIR_UP, FAST_EXIT],
-)
+    edge=[], bits=[],
+    dressing=_QUEUE + _PILLARS + _LATTICE + _KEEPERS + _RING + [
+        # the Shaft Foot: the headframe over the hole, and everything they'd need for one more shift
+        ("gz_shaft_winch", 101, 13, 7, "core"), ("gz_dig_lamp", 78, 9, 5, "core"), ("gz_dig_lamp", 104, 20, 5, "core"),
+        ("gz_buckets_rope", 78, 20, 4, "core"), ("gz_tool_rack", 96, 22, 4, "core"), ("ud_dig_scaffold", 80, 24, 6, "core"),
+        # the Lower Workings: they followed the seam and it kept going down
+        ("gz_pit_props", 40, 9, 4, "core"), ("gz_dig_lamp", 53, 19, 5, "core"), ("gz_ore_cart", 40, 20, 4, "core"),
+        ("gz_dig_lamp", 11, 22, 5, "core"), ("gz_cave_in_rubble", 27, 17, 4, "core"), ("gz_ore_cart", 14, 31, 4, "core"),
+        ("gz_pit_props", 47, 36, 4, "core"), ("gz_dig_lamp", 33, 38, 5, "core"), ("gz_tool_rack", 48, 49, 4, "core"),
+        ("gz_dig_lamp", 24, 60, 5, "core"), ("gz_pit_props", 9, 53, 4, "core"), ("gz_buckets_rope", 21, 51, 4, "core"),
+        # the Survey Cut: a tripod in every bay, the same distance apart to the inch
+        ("ud_survey_tripod", 131, 15, 5, "core"), ("ud_survey_tripod", 161, 15, 5, "core"), ("ud_survey_tripod", 146, 42, 5, "core"),
+        ("ud_specimen_rack", 128, 20, 4, "core"), ("ud_specimen_rack", 158, 20, 4, "core"),
+        *[("gz_dig_lamp", x, 26, 5, "core") for x in (124, 139, 154, 169)],
+        # the Cave-In: what came down on them
+        ("gz_cave_in_rubble", 70, 42, 5, "core"), ("gz_cave_in_rubble", 112, 48, 5, "core"), ("gz_pit_props", 78, 38, 4, "core"),
+        ("ud_crystal_violet", 104, 36, 4, "core"), ("ud_crystal_violet", 63, 53, 4, "core"), ("gz_dig_lamp", 118, 37, 5, "core"),
+        ("ud_crystal_violet", 104, 54, 4, "core"), ("gz_ore_cart", 77, 56, 4, "core"),
+        # the Breach: the first stone anyone built
+        ("gz_guardian_statue", 79, 67, 6, "core"), ("gz_guardian_statue", 101, 67, 6, "core"), ("gz_fallen_lintel", 81, 74, 3, "core"),
+        ("gz_broken_floor", 99, 74, 4, "core"),
+        # the Mosaic Hall
+        ("gz_bronze_brazier", 82, 84, 5, "core"), ("gz_bronze_brazier", 98, 84, 5, "core"),
+        ("gz_mosaic_fragment", *at(-45, R0 + 4), 5, "core"), ("gz_mosaic_fragment", *at(45, R0 + 4), 5, "core"),
+        ("gz_bronze_urn", *at(-58, R1 - 3), 4, "core"), ("gz_bronze_urn", *at(58, R1 - 3), 4, "core"),
+        # the two ends of the ring
+        ("ud_lattice_growth", *at(-128, 63), 5, "core"), ("gz_floor_seam", *at(-119, 60), 4, False),
+        ("gz_offering_basin", *at(90, 60), 5, "core"), ("gz_bronze_urn", *at(128, 64), 4, "core"), ("gz_bronze_urn", *at(116, 53), 4, "core"),
+        # the Long Stair, and the Kept Rooms with whoever was here before the crew
+        ("gz_bronze_brazier", 101, 150, 5, "core"), ("gz_bronze_brazier", 80, 150, 5, "core"), ("gz_bronze_brazier", 108, 204, 5, "core"),
+        ("gz_floor_seam", 92, 180, 5, False), ("gz_floor_seam", 96, 240, 5, False),
+        *[("gz_kept_slab", x, y, 5, "core") for x, y in ((58, 168), (62, 168), (66, 168), (57, 188), (61, 188), (114, 168), (118, 168), (122, 168),
+                                                        (115, 188), (119, 188), (123, 188))],
+        # the Inner Door, shut, stood by itself in the middle of the floor: you can walk all the way round it
+        ("gz_inner_door", 90, 225, 17, "core"), ("gz_hinge_pin", 77, 225, 9, "core"), ("gz_hinge_pin", 103, 225, 9, "core"),
+        ("gz_bronze_brazier", 70, 236, 6, "core"), ("gz_bronze_brazier", 110, 236, 6, "core"),
+        ("gz_kept_slab", 64, 214, 5, "core"), ("gz_kept_slab", 116, 214, 5, "core"),
+    ])
 
-#: the dressing, placed by hand: (prop, x, base_y, height, on_pillar)
-DRESS = [
-    # the Shaft Foot: the headframe over the stair up, and the landing round the shaft
-    (G("shaft_winch"), 75, 5, 5, 1), (D("dig_scaffold"), 63, 12, 6, 0), (D("dig_scaffold"), 87, 12, 6, 0),
-    (G("buckets_rope"), 68, 20, 3, 0), (G("ore_cart"), 83, 20, 3, 0), (G("dig_lamp"), 66, 7, 4, 0),
-    (G("dig_lamp"), 84, 7, 4, 0),
-    # the Lower Workings: props holding up the drift, carts left where the seam ran out
-    (G("pit_props"), 46, 26, 3, 0), (G("pit_props"), 26, 32, 3, 0), (G("ore_cart"), 18, 23, 3, 0),
-    (G("dig_lamp"), 47, 36, 4, 0), (G("tool_rack"), 17, 49, 3, 0), (G("pit_props"), 33, 51, 3, 0),
-    # the Survey Cut: tripods and racks in its bays, every one the same distance apart
-    (D("survey_tripod"), 101, 28, 4, 0), (D("survey_tripod"), 117, 28, 4, 0), (G("tool_rack"), 109, 41, 3, 0),
-    (D("specimen_rack"), 125, 41, 4, 0), (G("dig_lamp"), 94, 35, 4, 0), (G("dig_lamp"), 132, 35, 4, 0),
-    # the Cave-In: the crew, still in the crystal, and what fell on them
-    (G("crystal_crewman"), 61, 59, 4, 0), (G("crystal_crewman"), 89, 59, 4, 0), (G("crystal_crewman"), 55, 69, 4, 0),
-    (D("crystal_violet"), 67, 68, 3, 0), (D("crystal_violet"), 92, 61, 3, 0), (G("cave_in_rubble"), 96, 57, 3, 0),
-    (G("cave_in_rubble"), 52, 64, 3, 0),
-    # the Breach: the hole they broke through, and the first stone anyone built
-    (G("fallen_lintel"), 67, 86, 2, 0), (G("broken_floor"), 83, 95, 3, 0), (G("guardian_statue"), 65, 95, 5, 0),
-    (G("guardian_statue"), 85, 88, 5, 0),
-    # the Mosaic Hall: braziers down the middle, the guardians in the apses
-    (G("guardian_statue"), 25, 106, 5, 0), (G("guardian_statue"), 125, 106, 5, 0),
-    (G("bronze_brazier"), 67, 103, 4, 0), (G("bronze_brazier"), 83, 103, 4, 0),
-    (G("mosaic_fragment"), 51, 109, 4, 0), (G("bronze_urn"), 98, 109, 3, 0), (G("bronze_urn"), 36, 101, 3, 0),
-    # the Lattice Gallery and the Keeper's Antechamber
-    (D("lattice_growth"), 16, 118, 4, 0), (D("lattice_growth"), 40, 139, 4, 0),
-    (G("offering_basin"), 120, 128, 3, 0), (G("bronze_brazier"), 112, 122, 4, 0),
-    (G("bronze_brazier"), 128, 122, 4, 0), (G("bronze_urn"), 112, 137, 3, 0), (G("bronze_urn"), 128, 137, 3, 0),
-    # the Long Stair and the Kept Rooms
-    (G("bronze_brazier"), 62, 150, 4, 0), (G("bronze_brazier"), 88, 150, 4, 0),
-    (G("kept_slab"), 62, 160, 4, 0), (G("kept_slab"), 62, 168, 4, 0), (G("kept_slab"), 88, 160, 4, 0),
-    (G("kept_slab"), 88, 168, 4, 0), (G("floor_seam"), 75, 165, 2, 0),
-    # the Inner Door, shut behind the Hinge
-    (G("inner_door"), 75, 188, 6, 1), (G("hinge_pin"), 63, 184, 5, 0), (G("hinge_pin"), 87, 184, 5, 0),
-    (G("floor_seam"), 68, 178, 2, 0),
-] + [(G("mosaic_pillar_broken" if i in (2, 5) else "mosaic_pillar"), x + 1, y + 1, 4, 1)
-     for i, (x, y) in enumerate(MOSAIC_PILLARS)] \
-  + [(G("lattice_obelisk"), x + 1, y + 1, 4, 1) for (x, y) in LATTICE] \
-  + [(G("mirror_monolith"), x + 1, y + 1, 4, 1) for (x, y) in MIRROR_RING]
-
-#: the packs, as the sims fought them (tools/sim_gallery_zero.FIGHTS), level 60 throughout
-PACKS = [
-    # the Dig
-    [(64, 18, "Hollowed Digger"), (86, 18, "Hollowed Digger"), (75, 20, "Survey-Golem")],
-    [(36, 38, "Foreman Remnant"), (32, 40, "Hollowed Digger"), (40, 40, "Hollowed Digger")],     # the cave-in
-    [(26, 30, "Shaft Crawler"), (22, 32, "Shaft Crawler"), (28, 28, "Shaft Crawler")],
-    [(104, 33, "Survey-Golem"), (110, 32, "Hollowed Digger"), (108, 34, "Hollowed Digger")],
-    [(126, 33, "Shaft Crawler"), (130, 32, "Shaft Crawler"), (128, 35, "Survey-Golem")],
-    # the Breach: the Colossus alone
-    [(75, 86, "Doorwatch Colossus")],
-    # the Halls
-    [(50, 104, "Lattice Warden"), (52, 102, "Echo Shard"), (52, 106, "Echo Shard")],
-    [(98, 104, "Mosaic Sentinel"), (102, 104, "Mosaic Sentinel"), (100, 101, "Glass Flutter")],
-    [(23, 124, "Lattice Warden"), (31, 125, "Echo Shard"), (31, 132, "Glass Flutter")],
-    [(120, 124, "Antechamber Keeper"), (116, 128, "Glass Flutter"), (124, 132, "Glass Flutter"),
-     (120, 133, "Echo Shard")],
-    [(68, 118, "Mosaic Sentinel"), (82, 118, "Mosaic Sentinel")],
-    # the Threshold
-    [(66, 150, "Breach Hound"), (70, 152, "Breach Hound"), (64, 152, "Door-Kept"), (68, 148, "Door-Kept")],
-    [(84, 150, "Unfinished Thing"), (80, 152, "Door-Kept"), (86, 152, "Breach Hound")],
-    [(75, 164, "Unfinished Thing"), (72, 160, "Door-Kept"), (78, 160, "Door-Kept")],
-]
+KIT = CaveKit("gallery_zero", {NAME: PLAN})
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES, KIT.CHESTS, KIT.ROOM_NAMES
+#: the packs as the sims fight them (tools/fit_raids.py)
+PACKS = [spots for _lvl, spots in PLAN["packs"]]
+build, generate = KIT.build, KIT.generate
 
 
 def build_floor(name=NAME):
-    W, H = SPEC["size"]
-    zone = Tilemap(NAME, W, H, DESC)
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in list(SPEC["rooms"].values()) + SPEC["extra"] + SPEC["cells"]:
-        for x, y in _cells_of(_room_shape(r)):
-            _open(zone, x, y)
-    for pts, w in SPEC["passes"] + SPEC["cell_links"]:
-        for x, y in _cells_of(("path", pts, w)):
-            _open(zone, x, y)
-    for sh in SPEC["void"]:
-        for x, y in _cells_of(sh):
-            if 1 <= x < W - 1 and 1 <= y < H - 1 and zone.collision_layer[y][x] is None:
-                zone.set_tile(x, y, "lava", "base")      # unwalkable by itself; painted as the drop or the water
-    for sh in SPEC["bridges"]:
-        for x, y in _cells_of(sh):
-            _open(zone, x, y)
-    for (x, y) in SPEC["pillars"]:
-        b.pillar(x, y, 2)
-    for (dx, dy) in SPEC["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-    seen = _reach(zone, START)
-    for y in range(H):
-        for x in range(W):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-    chests = [((c[1] + c[3]) // 2, (c[2] + c[4]) // 2) if c[0] == "rect" else (c[1], c[2]) for c in SPEC["cells"]]
-    keep = {(x, y) for (x, y, _n) in SPEC["bosses"]} | set(SPEC["doors"]) | set(chests)
-    taken = set()
-    for (path, x, by, h, on_pillar) in DRESS:
-        wt = max(1, round(h * _aspect(path)))
-        ax, ay = x - wt // 2, by - h + 1
-        foot = {(xx, yy) for xx in range(ax, ax + wt) for yy in range(ay, by + 1)}
-        if foot & taken:
-            raise AssertionError((NAME, "props overlap", path, x, by))
-        if not on_pillar:
-            bad = [t for t in {(xx, by) for xx in range(ax, ax + wt)} if t not in seen]
-            if bad:
-                raise AssertionError((NAME, "prop not standing on floor", path, x, by, bad))
-            if foot & keep:
-                raise AssertionError((NAME, "prop on a boss, chest or door", path, x, by))
-        taken |= foot
-        b.prop(path, x, by, h, solid=(False if on_pillar else "core"), fraction=0.34)
-    after = _reach(zone, START)
-    lost = [t for t in seen if zone.is_walkable(*t) and t not in after]
-    if lost:
-        raise AssertionError((NAME, "props cut off floor", lost[:5]))
-    for (x, y, n) in SPEC["bosses"]:
-        if (x, y) not in after:
-            raise AssertionError((NAME, "boss out of reach", n, x, y))
-    missing = [p for p in chests + list(SPEC["doors"]) if p not in after]
-    if missing:
-        raise AssertionError((NAME, "unreachable", missing))
-    zone.boss_positions = list(SPEC["bosses"])
-    zone.boss_position = next(f for f in SPEC["bosses"] if f[2] == SPEC["final"])[:2]
-    zone.chest_spots = chests
-    zone.add_subzone(NAME, 0, 0, W, H)
-    for rname, r in SPEC["rooms"].items():
-        cells = list(_cells_of(_room_shape(r)))
-        xs, ys = [c[0] for c in cells], [c[1] for c in cells]
-        zone.add_subzone(rname, max(0, min(xs)), max(0, min(ys)), max(xs) - max(0, min(xs)) + 1,
-                         max(ys) - max(0, min(ys)) + 1)
-    return zone, b
-
-
-def build_baked():
-    return build_floor()[0], None
-
-
-def _snap(zone, pack, rad=6):
-    out, used = [], set()
-    for (x, y, m) in pack:
-        if not zone.is_walkable(x, y) or (x, y) in used:
-            best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1)
-                        for dx in range(-rad, rad + 1)
-                        if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)
-                        and (x + dx, y + dy) not in used), default=None)
-            if best is None:
-                raise AssertionError(("trash with no floor within reach", NAME, m, x, y))
-            x, y = best[1], best[2]
-        used.add((x, y))
-        out.append((x, y, m, 60))
-    return out
+    return KIT.build(name)
 
 
 def generate_floor(name=NAME):
-    import os
-    zone, _b = build_floor()
-    # authored, not padded (the module's note): the raid's packs are its set pieces
-    packs = [_snap(zone, p) for p in PACKS]
-    zone.trash_packs = packs
-    zone.trash_spawns = [m for p in packs for m in p]
-    from tools.handbuilt_vot_caves import register_baked
-    if os.path.isdir(BAKED):
-        register_baked(zone, BAKED)
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    return zone
-
-
-def preview(path, scale=5):
-    """The layout as a picture: floor, the drop and the water, the bosses, the packs, the doors, the chests."""
-    from PIL import Image, ImageDraw, ImageFont
-    zone, _b = build_floor()
-    W, H = zone.width, zone.height
-    im = Image.new("RGB", (W * scale, H * scale), (22, 22, 28))
-    d = ImageDraw.Draw(im)
-    for y in range(H):
-        for x in range(W):
-            if zone.get_tile(x, y, "base") == "lava":
-                c = (60, 30, 90)
-            elif zone.is_walkable(x, y):
-                c = (196, 190, 172)
-            else:
-                continue
-            d.rectangle([x * scale, y * scale, (x + 1) * scale - 1, (y + 1) * scale - 1], fill=c)
-    for lm in zone.landmarks:
-        spr = Image.open(lm["sprite_key"]).convert("RGBA").resize((lm["width_tiles"] * scale,
-                                                                   lm["height_tiles"] * scale))
-        im.paste(spr, (lm["anchor_x"] * scale, lm["anchor_y"] * scale), spr)
-    try:
-        font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 13)
-    except OSError:
-        font = ImageFont.load_default()
-    for pack in PACKS:
-        for (x, y, _m) in pack:
-            d.ellipse([x * scale - 4, y * scale - 4, x * scale + 4, y * scale + 4], fill=(230, 140, 30))
-    for (x, y, n) in zone.boss_positions:
-        d.ellipse([x * scale - 9, y * scale - 9, x * scale + 9, y * scale + 9], fill=(210, 30, 40),
-                  outline=(255, 255, 255), width=2)
-        d.text((x * scale + 12, y * scale - 8), n, fill=(255, 235, 235), font=font)
-    for (x, y) in zone.chest_spots:
-        d.rectangle([x * scale - 5, y * scale - 5, x * scale + 5, y * scale + 5], fill=(240, 200, 40))
-    for (x, y) in SPEC["doors"]:
-        d.rectangle([x * scale - 7, y * scale - 7, x * scale + 7, y * scale + 7], fill=(60, 200, 90))
-    for rname, r in SPEC["rooms"].items():
-        cells = list(_cells_of(_room_shape(r)))
-        cx = sum(c[0] for c in cells) // len(cells)
-        cy = sum(c[1] for c in cells) // len(cells)
-        d.text((cx * scale - len(rname) * 3, cy * scale + 14), rname, fill=(120, 200, 255), font=font)
-    im.save(path)
-    return path
-
-
-if __name__ == "__main__":
-    import sys
-    print(preview(sys.argv[1] if len(sys.argv) > 1 else "/tmp/gallery_zero.png"))
+    return KIT.generate(name)
