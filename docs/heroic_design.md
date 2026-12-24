@@ -27,6 +27,7 @@ dungeon and badges for a vendor.
 | **Heroics of the skull zones and hidden levels** | **68** (built 4 Dec 2026) |
 | **Heroics of the frontier zones** | **69** (built 4 Dec 2026) |
 | Exalted rep (a few slots per armour type; 250-350g) | 68 |
+| Exalted with the sea (the Deepcallers, the Oaren) and the Long Hunt, 260-350g | 76 |
 | T1, the Fallen Bluff | 68 (full sets) |
 | Cairne Unmade | 71 |
 

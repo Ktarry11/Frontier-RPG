@@ -584,6 +584,9 @@ def build(bad, waiting):
             rec["tool"] = "jewelers_kit"
         if pr:
             rec["output"]["item"]["proc"] = pr
+        if raid == FB:                                  # the eclipse's red, and a picture nothing else has
+            from tools.reward_icons import own_icon
+            picks["icons"][name] = own_icon(rec["output"]["item"], rid, 0.99, 0.6, prefix="gear_epic_crafted_")
         if boss:
             named[boss] = rid
         else:

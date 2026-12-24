@@ -254,8 +254,9 @@ def _weapon(wtype, table):
     """Damage and speed for a weapon type at 75: a 75 of the same type if there is one, else the loot generator's."""
     if wtype in table:
         d = table[wtype]
+        # its armour only comes along on a shield: a tank's sword in the table was handing 428 armour to every sword after it
         return {k: d[k] for k in ("weapon_damage_min", "weapon_damage_max", "attack_speed", "block_value",
-                                  "armor_value") if d.get(k)}
+                                  "armor_value") if d.get(k) and (k != "armor_value" or wtype == "shield")}
     from entities.loot_generator import LootGenerator
     lg = LootGenerator()
     for cls in ("Warrior", "Hunter", "Rogue", "Paladin", "Shaman", "Druid", "Priest", "Mage"):
@@ -266,7 +267,7 @@ def _weapon(wtype, table):
                        "attack_speed": it.attack_speed}
                 if it.block_value:
                     out["block_value"] = it.block_value
-                if it.armor_value:
+                if it.armor_value and wtype == "shield":
                     out["armor_value"] = it.armor_value
                 return {k: v for k, v in out.items() if v}
     return {}

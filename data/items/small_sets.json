@@ -1,0 +1,129 @@
+{
+  "_doc": "Sets of two or three pieces anybody can wear. Each builder writes its own (tools/build_sea_exalted.py).",
+  "sets": {
+    "dc_long_line": {
+      "name": "The Long Line",
+      "pieces": {
+        "neck": "Nenek's Long Line",
+        "ring1": "Boatman's Knot",
+        "back": "Leeward Star Storm-Cloak"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 48
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "apply_effect": {
+              "effect_id": "dc_hauled_in",
+              "name": "Hauled In",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "haste": 8,
+                "damage_dealt_pct": 4
+              },
+              "on_target": false
+            },
+            "describe": "Your critical strikes have a 16% chance to haul you in: 8% more haste and 4% more damage for 3 turns. Can't happen again for 5 turns."
+          }
+        }
+      }
+    },
+    "dc_bell_watch": {
+      "name": "The Bell Watch",
+      "pieces": {
+        "neck": "Bellkeeper's Chain",
+        "ring1": "Ring of the Wall-Bell"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 20
+          },
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 12,
+            "icd": 6,
+            "describe": "When you're struck you have a 12% chance to ring the bell: it absorbs 7% of your maximum health for 3 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "dc_bell_rung",
+              "name": "The Bell Rung",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.07,
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "oa_first_words": {
+      "name": "First Words",
+      "pieces": {
+        "neck": "The Word for Morning",
+        "ring1": "The Word for Home",
+        "back": "The Word for Welcome"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 38
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your damaging spells have a 14% chance to be answered: a light strikes up to 2 other enemies for 40% as much Arcane damage. Can't happen again for 4 turns.",
+            "splash_damage": {
+              "pct": 0.4,
+              "school": "arcane",
+              "max_targets": 2
+            }
+          }
+        }
+      }
+    },
+    "oa_slow_tide": {
+      "name": "The Slow Tide",
+      "pieces": {
+        "neck": "Lightwell Drop",
+        "ring1": "Ring of the Long Breath",
+        "back": "Shawl of the Guest Mat"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 60
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 18,
+            "icd": 4,
+            "describe": "Your heals have an 18% chance to bring the tide in, healing the ally again over 4 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "oa_tide_in",
+              "name": "The Tide Coming In",
+              "effect_type": "hot",
+              "duration": 4,
+              "heal_total": 0,
+              "heal_power_coef": 0.5,
+              "on_healed": true,
+              "on_target": false
+            }
+          }
+        }
+      }
+    }
+  }
+}
