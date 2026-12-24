@@ -750,7 +750,7 @@
       "stat_mods": {
         "crit_chance_spell": 20
       },
-      "description": "Increases your spell critical strike chance.",
+      "description": "Increases your spell critical strike chance by 20% for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -778,7 +778,8 @@
       "buff_scope": "combat",
       "_design_note": "Not learned from level alone - granted by the Combustion talent in the Fire tree. Real WOTLK stacks crit chance per Fire hit until 3 crits land - simplified here to a flat Spell Crit buff for a few turns.",
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 24 but rank 1 was 40; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 40; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). The number wasn't in the words."
       ]
     },
     {

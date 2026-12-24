@@ -2879,7 +2879,8 @@ class Ability:
         # Only a consume reports stacks for the cooldown payload; a read-only
         # scale must not also refund cooldown off stacks it did not spend.
         self._last_stacks_consumed = counted if destructive else 0
-        return counted * self.damage_per_stack_pct
+        from combat.class_riders import star_worth
+        return counted * self.damage_per_stack_pct * star_worth(self, caster)
 
     def _damage_multiplier(self, caster, school, recipient=None):
         """Combined talent multiplier for this ability in a given school.
@@ -3805,6 +3806,10 @@ class Ability:
     #: proper. I'm seeing a lot of placeholders.")
     consumes_dot = None                # {"ids": [...], "pct"}: eats one of these DoTs on the target for pct of what was left (Conflagrate)
     refresh_dot = None                 # {"ids": [...], "burst_pct"}: renews one of these DoTs and deals burst_pct of its total now (Chimera Shot)
+    #: A CLASS'S OWN MARKS (combat/class_riders.py, 23 Dec 2026): the Starcaller's Scattered Stars, left and spent
+    leaves_stack = None                # {"id", "name", "max", "turns", "mods"} on every enemy hit
+    mana_per_stack = 0.0               # share of the caster's Mana back for each mark spent
+    mana_per_enemy = 0.0               # share of the caster's Mana back for each enemy hit
     #: Caster and target trade rows for the rest of the fight (Dan Okafor, "Shift Change").
     swaps_rows = False
     #: A dispel that deals what was LEFT of the effect it removed to whoever put it there
@@ -4139,6 +4144,9 @@ class Ability:
                     eff.riposte_uses, eff.riposte_pct = int(spec["riposte_uses"]), 0.0
                 m.apply_status_effect(eff)
         message = self._classic_talent_riders(caster, party, message, single, target)
+        if self.leaves_stack or self.mana_per_stack or self.mana_per_enemy or self.consumes_target_stacks_of:
+            from combat import class_riders
+            message = class_riders.after_cast(self, caster, party, target, message)
         # EVERY HIT HEALS THE PARTY (Wave 4, Bruno's flurry): a share of all this cast dealt.
         if self.heals_party_pct_of_damage:
             dealt = sum(ev[1] for ev in (getattr(self, "_last_threat_events", None) or [])
@@ -6925,7 +6933,7 @@ def _ability_from_data(entry):
         ability.party_rider = dict(entry["party_rider"])
     if entry.get("repeat_hits"):
         ability.repeat_hits = int(entry["repeat_hits"])
-    for key in ("heals_party_pct_of_damage", "dot_heals_party_pct"):
+    for key in ("heals_party_pct_of_damage", "dot_heals_party_pct", "mana_per_stack", "mana_per_enemy"):
         if entry.get(key):
             setattr(ability, key, float(entry[key]))
     if entry.get("pet_lifespan"):
@@ -6937,7 +6945,7 @@ def _ability_from_data(entry):
     if entry.get("requires_fallen_enemy"):
         ability.requires_fallen_enemy = True
     for key in ("enemy_mods", "cleanses", "target_mods", "riposte", "self_buff", "creature_bonus", "consumes_dot",
-                "refresh_dot"):
+                "refresh_dot", "leaves_stack"):
         if isinstance(entry.get(key), dict):
             setattr(ability, key, dict(entry[key]))
     for key in ("always_crits", "grants_turn", "health_buys_mana", "swaps_rows", "returns_dispelled_damage", "party_pets", "self_turn"):

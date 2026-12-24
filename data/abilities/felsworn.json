@@ -372,7 +372,7 @@
         "crit_chance_spell": 8.0,
         "haste": 10.0
       },
-      "description": "Attack Power Pct +15%, Physical crit chance +8, Spell crit chance +8, Haste +10 for 3 turns.",
+      "description": "Attack Power +15%, critical strike chance +8 and Haste +10 for 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -385,7 +385,10 @@
       "_source": "CoA: 'the Inner Demon window, the kit's periodic power state' - the Demon Form every spec builds riders onto. NOT effect_type shapeshift: combat/forms.py has no Felsworn form and FORMS is keyed by class, and shifting zeroes the current resource pool by design, which would empty the Felfury bar on entering the damage window. A plain self-buff instead. Free to cast so the window is never gated behind the resource it is meant to spend. || buff_scope set to 'combat', 6 Nov 2026. It was never stated, so it inherited the engine's 'raid' default (abilities.py:644), which sets real_time_seconds to 30 real MINUTES and makes tick_status_effects skip the effect - so THE `duration` FIELD WAS NEVER READ and this short cooldown was live for every fight in the next half hour. On this class that is not cosmetic: Demonic Will is -30% physical damage taken on a 10-turn cooldown and was permanently on, and Illidan's Guile states 1 turn on an 18-turn cooldown. These are Icy Veins / Evasion-family cooldowns, which is what 'combat' scope is for. Scoped to Felsworn deliberately because its Tyrant tree is being rebuilt around these buffs; 45 across 11 other classes still have the shape (tools/qa_buff_scope.py) and Kyle has parked that sweep.",
       "target_type": "self",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "_tuning": [
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). It printed the game's own name for the stat."
+      ]
     },
     {
       "ability_id": "felsworn_hateforged_barrier",

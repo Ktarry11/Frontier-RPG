@@ -1959,7 +1959,7 @@
       "stat_mods": {
         "hit_chance_spell": -60
       },
-      "description": "Applies to the target: Hit Chance Spell -60 for 2 turns.",
+      "description": "Lowers an enemy's spell hit chance by 60% for 2 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1972,7 +1972,10 @@
       "_source": "CoA: 'Place an Unstable Chronoglass at target location that will redirect the next 3 offensive enemy spell casts onto itself.' Redirection needs a placed object that can be targeted, and the pet system's templates all carry their own display_name, so summoning one would put 'Sentry Turret' on screen. Implemented instead as the outcome - the enemy's spells stop landing - the same way mage_counterspell stands in for a real interrupt.",
       "target_type": "enemy",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "_tuning": [
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). It printed the game's own name for the stat."
+      ]
     },
     {
       "ability_id": "chronomancer_borrowed_moments",

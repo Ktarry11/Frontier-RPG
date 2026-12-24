@@ -55,7 +55,7 @@ WORDS = {
         "Shieldgore": "Deals Fire damage. Double threat while you're tanking.", "Seeking Flame": "Deals Fire damage.",
         "Hellfire Ward": "Increases your party's Fire Resistance.", "Aura of Dread": "Tank stance." + TANK, "Dread Challenge": TAUNT},
     "mage": {
-        "Combustion": "Increases your spell critical strike chance.",
+        "Combustion": "Increases your spell critical strike chance by 20% for 3 turns.",
         "Cold Snap": "Resets the cooldowns of all your abilities.",
         "Mana Shield": "Shields you, absorbing damage."},
     "necromancer": {"Lichfrost": "Deals Frost damage.", "Grave Wisdom": "Increases your party's Intellect."},

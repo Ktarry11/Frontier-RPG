@@ -999,7 +999,7 @@
       "stat_mods": {
         "crit_chance_spell": 15
       },
-      "description": "Increases spell critical strike chance and empowers Glyphic Ruin and Primordial Blast damage.",
+      "description": "Increases your spell critical strike chance by 15% for 2 turns.",
       "_source": "CoA handoff doc confirmed: 'Boosts spell crit chance; boosts Glyphic Ruin/Primordial Blast damage while active.' Real numbers not confirmed via a dedicated screenshot.",
       "target_type": "self",
       "ranks": [
@@ -1016,7 +1016,10 @@
       "specs": [
         "runemaster_glyphic"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). It never touched the other two spells."
+      ]
     },
     {
       "ability_id": "runemaster_glyphic_overload",
@@ -1140,7 +1143,7 @@
       "effect_type": "spell_dot",
       "duration": 2,
       "stat_mods": {},
-      "description": "Brand an enemy with both weapons, marking them. Your next Runeblade on the marked enemy triggers a Runic Explosion.",
+      "description": "Brands an enemy, dealing damage each turn for 2 turns.",
       "_source": "Confirmed screenshot: Engravement-locked, Lvl 18, 4 Mana, melee range, instant, 12s CD, '23 Fire damage with each weapon, and marking the enemy for 8 sec... Your next Runeblade on the enemy causes a Runic Explosion, dealing an additional 167 Spellfire Damage to nearby enemies.' Mark-and-detonate mechanic not fully modeled - implemented as a straightforward DoT for now.",
       "ranks": [
         {
@@ -1186,7 +1189,8 @@
       "_tuning": [
         "15 Nov 2026, class pass: every rank x1.77 - its total was 0.39x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py",
-        "3 Dec 2026, Kyle: 'Runemaster is a builder with nukes being spenders (think of stormbringer)'; 'Rune abilities are no mana'. Spender: 1 rune(s), no mana."
+        "3 Dec 2026, Kyle: 'Runemaster is a builder with nukes being spenders (think of stormbringer)'; 'Rune abilities are no mana'. Spender: 1 rune(s), no mana.",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). There was no explosion."
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1204,9 +1208,9 @@
       "stat_mods": {
         "haste": 8
       },
-      "description": "Grant the party a melee and ranged haste aura, and reduce stun duration on yourself. Does not stack with similar effects.",
+      "description": "Haste +8 for your party. Doesn't stack with the same kind of buff.",
       "_source": "CoA handoff doc: 'Party/raid melee/ranged haste buff (no stacking with similar); reduces stun duration on you.' Real numbers not confirmed via a dedicated screenshot.",
-      "target_type": "self",
+      "target_type": "party",
       "ranks": [
         {
           "rank": 1,
@@ -1229,7 +1233,8 @@
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 24 but rank 1 was 34; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 34; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). It never shortened a stun."
       ]
     },
     {
@@ -1288,7 +1293,7 @@
         "haste": 15.0,
         "crit_chance_spell": 8.0
       },
-      "description": "Greatly increases Weapon Engraving trigger chance for a duration.",
+      "description": "Spell Power +90, Haste +15 and Spell crit chance +8 for 2 turns.",
       "_source": "CoA handoff doc confirmed as Engravement's burst capstone: 'Boosts Weapon Engraving trigger chance, for a duration.' Real numbers not confirmed via a dedicated screenshot.",
       "target_type": "self",
       "ranks": [
@@ -1321,7 +1326,8 @@
       "buff_scope": "combat",
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
-        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). It never touched Weapon Engravings."
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1962,7 +1968,7 @@
       "stat_mods": {
         "haste": 5
       },
-      "description": "Increases your damage per nearby enemy, up to a cap, and increases haste while active.",
+      "description": "Haste +5.",
       "_source": "CoA handoff doc: 'Boosts damage per nearby enemy (up to 100%); boosts melee/spell haste while active.' Real numbers not confirmed via a dedicated screenshot; damage-per-enemy scaling not dynamically modeled.",
       "target_type": "self",
       "ranks": [
@@ -1992,7 +1998,8 @@
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 29 but rank 1 was 45; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 45; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). It never counted enemies."
       ]
     },
     {
@@ -2005,9 +2012,9 @@
       "stat_mods": {
         "damage_dealt_pct": 5
       },
-      "description": "Grants the party a damage buff. Your critical strikes increase the target's chance to be critically struck. Does not stack with similar effects.",
+      "description": "Damage dealt +5% for your party. Doesn't stack with the same kind of buff.",
       "_source": "CoA handoff doc: 'Party/raid damage buff (no stacking with similar); crits boost target's crit-taken chance.' Real numbers not confirmed via a dedicated screenshot.",
-      "target_type": "self",
+      "target_type": "party",
       "ranks": [
         {
           "rank": 1,
@@ -2036,7 +2043,8 @@
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "23 Dec 2026: the words said this did something the spell never did (tools/qa_text_numbers.py's pass over every class). The crits did nothing."
       ]
     },
     {
