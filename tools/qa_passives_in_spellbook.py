@@ -71,9 +71,8 @@ def main():
         scr.render(surf)
         rows = list(getattr(scr, "_passive_rows", []))
         if len(c.ability_book.get_all_abilities()) and len(rows) < len(entries):
-            # only acceptable if the list ran out of room
-            room = scr.ABILITY_LIST_HEIGHT // scr.SLOT_HEIGHT
-            check(len(scr._visible_abilities(c)) + len(rows) >= room - 1,
+            # only acceptable if the page is full, and the rest are on the next leaf
+            check(len(scr._item_rects) == scr.per_page and scr._pages(c) > 1,
                   f"{c.name}: {len(entries)} passives, {len(rows)} drawn, and the list was not full")
         for name, source, lines, rect in rows:
             seen_passives += 1
@@ -99,11 +98,11 @@ def main():
             scr.active_tab = "core"
             scr.selected_ability = None
             scr.render(surf)
-            y = scr.ABILITY_LIST_Y + (len(scr._visible_abilities(c)) + len(rows)) * scr.SLOT_HEIGHT + scr.SLOT_HEIGHT // 2
-            if y < scr.ABILITY_LIST_Y + scr.ABILITY_LIST_HEIGHT:
+            hit = next((r for k, what, _rank, r in scr._item_rects if what is food), None)
+            if hit is not None:
                 real_pos = pygame.mouse.get_pos
-                pygame.mouse.get_pos = lambda: (scr.ABILITY_LIST_X + 60, y)     # the screen asks the mouse, not the event
-                scr.handle_event(pygame.event.Event(pygame.MOUSEBUTTONDOWN, pos=(scr.ABILITY_LIST_X + 60, y), button=1))
+                pygame.mouse.get_pos = lambda: hit.center                     # the screen asks the mouse, not the event
+                scr.handle_event(pygame.event.Event(pygame.MOUSEBUTTONDOWN, pos=hit.center, button=1))
                 pygame.mouse.get_pos = real_pos
                 check(scr.selected_ability is food, f"{c.name}: clicking the food under the passives selected {getattr(scr.selected_ability, 'name', None)}")
             c.consumables = []

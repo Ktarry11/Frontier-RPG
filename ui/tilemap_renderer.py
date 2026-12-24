@@ -207,9 +207,11 @@ class TilemapRenderer:
         cy = sprite_top_y - 12
         pygame.draw.circle(screen, (20, 20, 20), (cx, cy), 9)
         pygame.draw.circle(screen, color, (cx, cy), 9, 2)
-        from ui import theme
-        font = pygame.font.Font(theme.FONT_REGULAR, 14)
-        text_surf = font.render(glyph, True, color)
+        kept = self.__dict__.setdefault("_marks", {})
+        text_surf = kept.get((glyph, color))
+        if text_surf is None:
+            from ui import theme
+            text_surf = kept[(glyph, color)] = pygame.font.Font(theme.FONT_REGULAR, 14).render(glyph, True, color)
         text_rect = text_surf.get_rect(center=(cx, cy))
         screen.blit(text_surf, text_rect)
 
@@ -2456,17 +2458,19 @@ class TilemapRenderer:
         me = tuple(player_pos) if player_pos else None
         if not hide and me is None:
             return
-        for lm in getattr(tilemap, "landmarks", []):
-            if lm.get("rotation"):
-                continue
+        # the few things on a map that can hide somebody, picked out once and not from a thousand trees a frame
+        marks = getattr(tilemap, "landmarks", [])
+        kept = getattr(tilemap, "_can_hide", None)
+        if kept is None or kept[0] != (id(marks), len(marks)):
+            kept = tilemap._can_hide = ((id(marks), len(marks)), [
+                lm for lm in marks if not lm.get("rotation") and (NC.is_building(lm) or lm.get("occluder"))])
+        for lm in kept[1]:
             ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
             inside = lambda p: ax <= p[0] < ax + w and ay <= p[1] < ay + h - 1  # noqa: E731
             hides = [p for p in hide if inside(p)]
             mine = me is not None and inside(me)
             if not hides and not mine:
                 continue
-            if not (NC.is_building(lm) or lm.get("occluder")):
-                continue        # an "occluder" is anything else that hides a secret (a great tree)
             if mine and NC.covered(lm, *me) < 0.5:
                 mine = False
             if not hides and not mine:

@@ -1,15 +1,22 @@
 """
-Skills screen - browse and slot abilities to hotbar.
-UPDATED WITH ICON SYSTEM INTEGRATION
+The spellbook: an open book (ui/book.py) with the bars under it.
 
-Has a **subject** - the character whose ability list/hotbar is shown -
-same pattern as InventoryScreen.set_subject()/TalentTreeScreen.character:
-defaults to the player, but PartyScreen's "Skills" button can point it at
-a companion. Every companion Character already has its own independent
-ability_book and hotbar (see entities/character.py __init__), so unlike
-InventoryScreen there's no shared-bag complication here - a companion's
-loadout is entirely their own, nothing routes back through the player.
+Kyle, 23 Dec 2026: "I want skill spellbook to actually look like a spellbook. Also option to see all spell ranks."
+
+The left leaf is the page of spells, two columns of seven, with a ribbon down the side for each kind (All, Core, Class and
+a ribbon a talent tree). The right leaf is the spell you've picked: what it does, and every rank of it, the ones you know in
+ink and the ones to come in faded ink with the level and what a trainer asks. Two boxes at the foot of the left leaf:
+
+    Every rank          each rank you know is an entry of its own, the way the old spellbooks had it
+    Not learned yet     the spells you haven't got to, faded, with the level they come at
+
+A spell goes on a bar by dragging it there, or by picking it and then the slot. A right-click empties a slot.
+
+It has a **subject**, the character whose book it is: the player, or a companion the Party screen pointed it at
+(set_subject). Every character has their own ability_book, hotbar and consumables, so nothing routes back to the player.
 """
+import time
+
 import pygame
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
@@ -17,127 +24,72 @@ from ui.renderer import Renderer
 from entities.consumable import Consumable
 from config import SCREEN_WIDTH, SCREEN_HEIGHT
 from ui import backdrops as _bd
+from ui import book as _book
+from ui.book import INK, INK_SOFT, INK_FAINT, INK_BLUE, INK_RED, INK_GREEN
+
+#: the boards' leather, by class: the colour the class already wears
+LEATHER = {"Mage": (44, 58, 104), "Warlock": (66, 40, 92), "Priest": (118, 104, 84), "Paladin": (132, 88, 44), "Druid": (62, 78, 36),
+           "Shaman": (30, 74, 92), "Hunter": (70, 72, 34), "Rogue": (54, 46, 40), "Warrior": (104, 44, 28), "Necromancer": (40, 62, 46),
+           "Pyromancer": (122, 44, 20), "Cultist": (74, 28, 66), "Starcaller": (36, 42, 96), "Sun Cleric": (142, 96, 34),
+           "Tinker": (92, 68, 40), "Runemaster": (54, 52, 98), "Stormbringer": (34, 66, 104), "Bloodmage": (104, 20, 26),
+           "Tideweaver": (20, 78, 92), "Venomancer": (48, 84, 34), "Reaper": (42, 40, 52), "Chronomancer": (98, 84, 48),
+           "Primalist": (74, 62, 34), "Barbarian": (100, 54, 32), "Witch Doctor": (78, 48, 84), "Felsworn": (58, 88, 28),
+           "Knight of Xoroth": (108, 30, 18), "Templar": (112, 92, 58), "Ranger": (52, 74, 44), "Guardian": (72, 76, 88)}
 
 
 class SkillsScreen(BaseScreen):
-    """Screen for managing abilities and consumables in hotbar."""
-    
+    """The spellbook, and the bars it fills."""
+
+    BOOK = pygame.Rect(18, 8, 1106, 546)
+    COLS, ROWS = 2, 7
+    CELL_H, ICON = 57, 42
+    SLOT, PITCH = 44, 48
+    BAR_X, BAR_Y = 92, 566
+    EXTRA_X = 636
+    TURN = 0.22
+
     def __init__(self, state_manager, icon_ui_helper=None):
         super().__init__(state_manager)
-        # BaseScreen stores this as self.state_manager. This class referenced
-        # self.game_state_manager throughout, which never existed - opening
-        # the Skills tab raised AttributeError on the first render. Aliased
-        # rather than renamed everywhere so both spellings keep working.
         self.game_state_manager = state_manager
         self.renderer = Renderer()
-        
-        # Icon system integration
         self.icon_ui_helper = icon_ui_helper
-        
-        # UI state
-        self.selected_ability = None
-        self.selected_slot = None
-        self.scroll_offset = 0
-
-        # Real hover-tooltip state (same shared Ability.get_tooltip_lines
-        # backend cast_screen.py/combat_screen.py use). Consumables don't
-        # have get_tooltip_lines, so hover only tracks real Abilities.
-        self.hovered_ability = None
-        self.mouse_pos = (0, 0)
-
-        # Whose abilities/hotbar we're editing, and where ESC/close returns
-        # to. Set via set_subject(); reset to the player whenever opened
-        # from the overworld or CharacterSheetScreen so you never land on a
-        # companion's hotbar by accident.
         self.subject = None
         self.return_state = GameState.CHARACTER_SHEET
-
-        # Real spellbook tabs (Kyle's ask: replace the flat list with real
-        # Core + per-tree tabs, matching real WoW's General/Fire/Frost/
-        # Arcane split). "core" is always the first tab (baseline
-        # abilities, no requires_talent flag); one additional tab per
-        # talent tree the subject actually has, built from the real
-        # ability<->tree link talent data already carries (each tree
-        # node's "unlock_ability" key - see _build_tabs). active_tab is a
-        # tree_id string, or the literal "core".
-        # Opens on All, not Core. Core is two entries for most characters;
-        # opening a spellbook onto its emptiest page is the clunkiness.
-        self.active_tab = "all"
-        self._tab_rects = []
-        
-        # Layout
-        # LAYOUT, retuned 7 Nov 2026. Kyle: "our skill tab needs a massive
-        # overhaul", and on what was worst about it: "Wasted space / poor
-        # layout", "Its clunky and poor layout".
-        #
-        # The screen was two panels with a hole in it. The ability list was
-        # 500px tall to show as few as two rows, the hotbar panel claimed 560
-        # but its content stopped at ~440, and the bottom third of the screen
-        # held nothing at all. Meanwhile NOTHING anywhere told you what an
-        # ability does - no cost, no cooldown, no description - so the
-        # spellbook could not answer the one question a spellbook is for.
-        #
-        # Now: a taller, narrower list down the left; a tightened hotbar block
-        # top right; and the reclaimed space underneath it given to a detail
-        # panel for whatever is selected.
-        #: Explicit vertical bands down the left, because the old layout
-        #: placed the tab row and the header at ABILITY_LIST_Y - 60 and - 25
-        #: and nothing checked that a LARGE font at -25 clears the first row.
-        #: It did not: "Available (26)" was drawn through "Attack".
-        self.TAB_ROW_Y = 20          # 20..48
-        self.LIST_HEADER_Y = 56      # 56..78
-        self.ABILITY_LIST_X = 20
-        self.ABILITY_LIST_Y = 88     # first row top, clear of the header
-        self.ABILITY_LIST_WIDTH = 380
-        self.ABILITY_LIST_HEIGHT = 552   # ends at 640, above the instructions
-
-        self.HOTBAR_PANEL_X = 420
-        self.HOTBAR_PANEL_Y = 80
-        self.HOTBAR_PANEL_WIDTH = 840
-        self.HOTBAR_PANEL_HEIGHT = 400
-
-        #: The reclaimed dead space. Shows the selected ability in full.
-        self.DETAIL_PANEL_X = 420
-        self.DETAIL_PANEL_Y = 496
-        self.DETAIL_PANEL_WIDTH = 840
-        self.DETAIL_PANEL_HEIGHT = 144
-        
-        self.SLOT_HEIGHT = 50  # Taller to show icons
-        self.VISIBLE_ABILITIES = 11
-        self.ABILITY_ICON_SIZE = 36
-        self.HOTBAR_ICON_SIZE = 56
+        self.mouse_pos = (0, 0)
+        self.active_tab = "all"             # opens on everything: Core is two entries for most people
+        self.page = 0
+        self.every_rank = False             # each rank you know as an entry of its own
+        self.unlearned = False              # the spells still to come
+        self.selected_ability = None
+        self.shown_rank = None              # the rank the right leaf is open at, None for the one you cast
+        self.hovered_ability = None
+        self._tab_rects, self._item_rects, self._passive_rows, self._rank_rects = [], [], [], []
+        self._boxes, self._arrows = {}, {}
+        self._title_rect = None
+        self._drag = None                   # (ability id or Consumable, where the button went down)
+        self._turning = None                # (started, forward)
+        self._rank_top = 0
+        self._facts = {}
+        self._books = {}
 
     def set_subject(self, character, return_state=None):
-        """Point the screen at a character (party screen uses this)."""
+        """Point the book at a character (the Party screen uses this)."""
         self.subject = character
-        self.selected_ability = None
-        self.selected_slot = None
-        self.scroll_offset = 0
-        # Opens on All, not Core. Core is two entries for most characters;
-        # opening a spellbook onto its emptiest page is the clunkiness.
-        self.active_tab = "all"
+        self.selected_ability = self.shown_rank = self._drag = None
+        self.active_tab, self.page = "all", 0
         if return_state is not None:
             self.return_state = return_state
 
-    def _place_title(self, screen, title, is_player, name, tabs_right):
-        """Draw the screen title clear of the tab row. Returns its rect (None if nothing
-        fits, which the QA treats as a failure rather than a pass)."""
-        panel_right = self.HOTBAR_PANEL_X + self.HOTBAR_PANEL_WIDTH
-        floor_x = tabs_right + 24
-        candidates = ((title, "large", self.renderer.font_large),
-                      (title, "normal", self.renderer.font_normal),
-                      ("Skills" if is_player else name, "normal", self.renderer.font_normal))
-        for text, size, font in candidates:
-            w, h = font.size(text)
-            x = self.HOTBAR_PANEL_X + self.HOTBAR_PANEL_WIDTH // 2 - w // 2
-            if x < floor_x:
-                x = panel_right - w
-            if x < floor_x:
-                continue
-            y = 22 if size == "large" else 26
-            self.renderer.draw_text(screen, text, (x, y), color=(200, 200, 100), size=size)
-            return pygame.Rect(x, y, w, h)
-        return None
+    @property
+    def scroll_offset(self):
+        return self.page
+
+    @scroll_offset.setter
+    def scroll_offset(self, value):
+        self.page = max(0, int(value))
+
+    #: The class's own shared spells, no one spec's. The same word tools/rebuild_spellbook_tabs.py writes.
+    CLASS_TAB = "class"
 
     def _get_subject(self):
         """The character whose abilities/hotbar are being edited - the
@@ -284,95 +236,89 @@ class SkillsScreen(BaseScreen):
         return groups, tab_order
 
     def _visible_abilities(self, player):
-        """Real tab-filtered ability list for the active tab - the single
-        source both render() and handle_event()'s click logic read, so
-        clicking a row always slots the ability actually shown there, not
-        a stale unfiltered index (see _build_tabs' docstring for why a
-        flat list can't be used any more now that every real spell has a
-        real tree home)."""
+        """The abilities under the open ribbon."""
         groups, _ = self._build_tabs(player)
         return groups.get(self.active_tab, [])
 
-    def _centered(self, text, center_x, y, size="normal"):
-        """Approximate horizontal centring.
+    # ------------------------------------------------------------------ what's on the pages
+    def _to_come(self, player, order):
+        """The spells of this ribbon the character hasn't got yet, soonest first."""
+        have = {id(a) for a in self._learned_abilities(player)}
+        unlock = {}
+        for tree_id, tree in getattr(player, "talent_trees", {}).items():
+            for node in tree.nodes.values():
+                aid = node.effects.get("unlock_ability") if node.effects else None
+                if aid:
+                    unlock[aid] = tree_id
+        out = []
+        for a in player.ability_book.get_all_abilities():
+            if id(a) in have or not getattr(a, "spec_ok", True) or not a.ranks:
+                continue
+            if self.active_tab == "all" or self._resolve_ability_tab(player, a, unlock) == self.active_tab:
+                out.append(a)
+        return sorted(out, key=lambda a: (bool(getattr(a, "requires_talent", False)), a.ranks[0].get("level_req", 1), a.name))
 
-        Renderer.draw_text() takes a top-left position and has no center
-        flag, but this screen was written as though it did (it passed
-        center=True and a font_size kwarg, neither of which exist). Rather
-        than change the shared Renderer API used by every other screen, this
-        measures the string with the right font and returns a shifted
-        top-left position.
-        """
-        font = (self.renderer.font_large if size == "large"
-                else self.renderer.font_normal)
-        return (center_x - font.size(text)[0] // 2, y)
+    def _entries(self, player):
+        """Everything under the open ribbon, in order: ("spell", ability, rank or None), ("passive", (name, source, lines),
+        None), ("item", consumable, None), ("later", ability, None)."""
+        out = []
+        for a in self._visible_abilities(player):
+            if self.every_rank and len(a.ranks) > 1:
+                out += [("spell", a, i) for i in range(a.current_rank_index + 1)]
+            else:
+                out.append(("spell", a, None))
+        if self.active_tab == "core":
+            # what they always have from who they are, and what's in their own pockets: Core and nowhere else
+            from world.personal_kits import passive_entries_for
+            out += [("passive", e, None) for e in passive_entries_for(player)]
+            out += [("item", c, None) for c in player.consumables]
+        if self.unlearned:
+            out += [("later", a, None) for a in self._to_come(player, None)]
+        return out
 
-    def _close(self):
-        """Return where we came from, and always release the subject -
-        same reasoning as InventoryScreen._close(): otherwise opening
-        Skills from the overworld could still be pointed at whatever
-        companion PartyScreen last sent it to."""
-        destination = self.return_state or GameState.CHARACTER_SHEET
-        self.subject = None
-        self.return_state = GameState.CHARACTER_SHEET
-        self.game_state_manager.transition_to(destination)
+    @property
+    def per_page(self):
+        return self.COLS * self.ROWS
 
-    #: Hotbar grid geometry, in one place. These used to be open-coded at
-    #: three call sites and two of them disagreed: render() drew slots at
-    #: PANEL_Y + 50 + row*85 while both hit-tests looked for them at
-    #: PANEL_Y + 60 + row*85. Every slot therefore had a 10px dead strip
-    #: along its top and a 10px phantom strip under it, which reads as
-    #: "the hotbar sometimes ignores me" rather than as an off-by-ten.
-    #:
-    #: ROW_PITCH is 90, not 85, because a 64px slot at an 85px pitch
-    #: leaves 21px between rows and the "Row 2 (Press Shift+1-0):" label
-    #: needs ~18 of them - it was being drawn at PANEL_Y + 110, four
-    #: pixels INSIDE row 1's slots, which is the text overlap.
-    #: Tab key for a class's shared, non-spec abilities. Mirrors CoA's
-    #: own Class tree (classTab 87). Kept in sync with
-    #: tools/rebuild_spellbook_tabs.py's CLASS_TAB, which writes this
-    #: string into data/spellbook_tabs_coa.json.
-    CLASS_TAB = "class"
+    def _pages(self, player):
+        return max(1, -(-len(self._entries(player)) // self.per_page))
 
-    SLOT_PX = 56
-    COL_PITCH = 62
-    #: Tightened from 95. At 95 the two hotbar rows and the extra-slots block
-    #: spanned 440px to hold 256px of slots, which is most of where the wasted
-    #: space came from.
-    ROW_PITCH = 78                   # 3 Dec 2026: three keybound rows now (Ctrl+1-0)
-    ROW0_TOP = 46          # first slot row, relative to HOTBAR_PANEL_Y
-    LABEL_GAP = 18         # label sits this far above its row of slots
-    EXTRA_GAP = 26         # between the keybound grid and the extra slots
+    def _cell(self, i):
+        left = self._book(None).left
+        col, row = divmod(i, self.ROWS)
+        w = left.width // self.COLS
+        return pygame.Rect(left.x + col * w, left.y + 42 + row * self.CELL_H, w - 8, self.CELL_H - 6)
 
+    def _book(self, player):
+        leather = LEATHER.get(getattr(player, "char_class", None), (92, 44, 30)) if player is not None else (92, 44, 30)
+        if leather not in self._books:
+            self._books[leather] = _book.Book(self.BOOK, leather)
+        return self._books[leather]
+
+    def _go(self, page, player):
+        page = max(0, min(self._pages(player) - 1, page))
+        if page != self.page:
+            self._turning = (time.perf_counter(), page > self.page)
+            self.page = page
+
+    # ------------------------------------------------------------------ the bars
     def _hotbar_slot_rect(self, index):
-        """Rect for hotbar slot `index` (0-19). The single source of truth
-        for both drawing and hit-testing - see the note above."""
+        """Slot 0-29. The one place that says where a slot is, for drawing and for the mouse."""
         row, col = divmod(index, 10)
-        return pygame.Rect(
-            self.HOTBAR_PANEL_X + 20 + col * self.COL_PITCH,
-            self.HOTBAR_PANEL_Y + self.ROW0_TOP + row * self.ROW_PITCH,
-            self.SLOT_PX, self.SLOT_PX)
-
-    def _hotbar_label_y(self, row):
-        """Baseline for a row's keybind caption, clear of the slots above."""
-        return (self.HOTBAR_PANEL_Y + self.ROW0_TOP
-                + row * self.ROW_PITCH - self.LABEL_GAP)
+        return pygame.Rect(self.BAR_X + col * self.PITCH + (8 if col > 4 else 0), self.BAR_Y + row * self.PITCH, self.SLOT, self.SLOT)
 
     def _extra_slot_rects(self):
-        """Rects for the 8 click-only extra ability slots, laid out as 2
-        rows x 4 cols below the real 20-slot hotbar grid - same panel,
-        same slot size, just a visually separated block since these have
-        no keybind (see Character.extra_slots)."""
-        rects = []
-        base_y = (self.HOTBAR_PANEL_Y + self.ROW0_TOP
-                  + 3 * self.ROW_PITCH + self.EXTRA_GAP)
-        for i in range(8):
-            # one row of eight under the three keybound rows (3 Dec 2026), the same eight combat shows
-            row, col = 0, i
-            slot_x = self.HOTBAR_PANEL_X + 20 + col * self.COL_PITCH
-            slot_y = base_y + row * self.ROW_PITCH
-            rects.append(pygame.Rect(slot_x, slot_y, self.SLOT_PX, self.SLOT_PX))
-        return rects
+        """The eight click-only slots (Character.extra_slots), the same eight a fight shows."""
+        return [pygame.Rect(self.EXTRA_X + (i % 4) * self.PITCH, self.BAR_Y + 24 + (i // 4) * self.PITCH, self.SLOT, self.SLOT)
+                for i in range(8)]
+
+    def _slots(self, player):
+        """(the list it's in, its place there, where it's drawn) for every slot."""
+        for i in range(min(30, len(player.hotbar))):
+            yield player.hotbar, i, self._hotbar_slot_rect(i)
+        for i, r in enumerate(self._extra_slot_rects()):
+            if i < len(player.extra_slots):
+                yield player.extra_slots, i, r
 
     @staticmethod
     def _remember(player, aid):
@@ -381,625 +327,429 @@ class SkillsScreen(BaseScreen):
         if isinstance(aid, str) and hasattr(player, "_remember_slotted"):
             player._remember_slotted(aid)
 
+    def _put(self, player, bar, i, what):
+        self._remember(player, bar[i])
+        bar[i] = what if what is None or isinstance(what, Consumable) else getattr(what, "ability_id", what)
+        self._remember(player, bar[i])
+
+    # ------------------------------------------------------------------ input
+    def _close(self):
+        """Back where we came from, and always let go of the subject: opening the book from the overworld must never show
+        whichever companion the Party screen last pointed it at."""
+        destination = self.return_state or GameState.CHARACTER_SHEET
+        self.subject = None
+        self.return_state = GameState.CHARACTER_SHEET
+        self.game_state_manager.transition_to(destination)
+
     def handle_event(self, event):
-        """Handle input."""
+        player = self._get_subject()
         if event.type == pygame.KEYDOWN:
             if event.key == pygame.K_ESCAPE:
                 self._close()
-                return
-        
+            elif event.key in (pygame.K_RIGHT, pygame.K_PAGEDOWN):
+                self._go(self.page + 1, player)
+            elif event.key in (pygame.K_LEFT, pygame.K_PAGEUP):
+                self._go(self.page - 1, player)
         elif event.type == pygame.MOUSEWHEEL:
-            # scroll_offset existed but nothing ever modified it, so with kits
-            # now 8-9 abilities long the list could exceed VISIBLE_ABILITIES
-            # with no way to reach the rest. Clamped so you can't scroll past
-            # the end or above the start. Uses the real tab-filtered count,
-            # not the whole class's kit, since scrolling only ever moves
-            # through what's actually visible under the active tab.
-            player = self._get_subject()
-            max_offset = max(0, len(self._visible_abilities(player)) - self.VISIBLE_ABILITIES)
-            self.scroll_offset = max(0, min(max_offset, self.scroll_offset - event.y))
-            return
-
+            if self._book(player).leaf_r.collidepoint(self.mouse_pos):
+                self._rank_top = max(0, self._rank_top - event.y)
+            else:
+                self._go(self.page - event.y, player)
         elif event.type == pygame.MOUSEMOTION:
-            mouse_x, mouse_y = event.pos
             self.mouse_pos = event.pos
             self.hovered_ability = None
-            player = self._get_subject()
+            for bar, i, r in self._slots(player):
+                if r.collidepoint(event.pos) and isinstance(bar[i], str):
+                    self.hovered_ability = player.ability_book.get_ability(bar[i])
+        elif event.type == pygame.MOUSEBUTTONDOWN and event.button in (1, 3):
+            self._press(player, pygame.mouse.get_pos(), event.button == 3)
+        elif event.type == pygame.MOUSEBUTTONUP and event.button == 1:
+            self._let_go(player, pygame.mouse.get_pos())
 
-            # Check the ability list rows first - real tab-filtered list,
-            # not the whole kit (see _visible_abilities' docstring).
-            visible_abilities = self._visible_abilities(player)[
-                self.scroll_offset:self.scroll_offset + self.VISIBLE_ABILITIES]
-            for i, ability in enumerate(visible_abilities):
-                slot_y = self.ABILITY_LIST_Y + i * self.SLOT_HEIGHT
-                slot_rect = pygame.Rect(self.ABILITY_LIST_X, slot_y, self.ABILITY_LIST_WIDTH, self.SLOT_HEIGHT)
-                if slot_rect.collidepoint(mouse_x, mouse_y):
-                    self.hovered_ability = ability
-                    return
-
-            # Then the hotbar slots - real Ability lookup by id, skipping
-            # Consumable entries (no get_tooltip_lines to show).
-            for i in range(min(30, len(player.hotbar))):
-                slot_rect = self._hotbar_slot_rect(i)
-                if slot_rect.collidepoint(mouse_x, mouse_y):
-                    content = player.hotbar[i]
-                    if content and not isinstance(content, Consumable):
-                        self.hovered_ability = player.ability_book.get_ability(content)
-                    return
-
-            # Then the extra (click-only) slots, same tooltip treatment.
-            for i, slot_rect in enumerate(self._extra_slot_rects()):
-                if slot_rect.collidepoint(mouse_x, mouse_y):
-                    content = player.extra_slots[i] if i < len(player.extra_slots) else None
-                    if content and not isinstance(content, Consumable):
-                        self.hovered_ability = player.ability_book.get_ability(content)
-                    return
-            return
-
-        elif event.type == pygame.MOUSEBUTTONDOWN:
-            # Only left (1) and right (3) clicks act.  pygame also reports the scroll wheel as buttons
-            # 4/5; those used to fall through and wipe whichever hotbar slot the cursor was resting on.
-            if event.button not in (1, 3):
+    def _press(self, player, pos, right):
+        for key, r in self._tab_rects:
+            if r.collidepoint(pos):
+                if key != self.active_tab:
+                    self._turning = (time.perf_counter(), True)
+                self.active_tab, self.page = key, 0
+                self.selected_ability = self.shown_rank = None
                 return
-            mouse_x, mouse_y = pygame.mouse.get_pos()
-            player = self._get_subject()
-            right_click = event.button == 3
-
-            # Click a tab - switches active_tab and resets scroll, since a
-            # scroll position from a longer tab's list could otherwise land
-            # you scrolled past the end of a shorter one.
-            for tab_key, rect in self._tab_rects:
-                if rect.collidepoint(mouse_x, mouse_y):
-                    self.active_tab = tab_key
-                    self.scroll_offset = 0
+        for key, r in self._boxes.items():
+            if r.collidepoint(pos):
+                setattr(self, key, not getattr(self, key))
+                self.page = 0
+                return
+        for step, r in self._arrows.items():
+            if r.collidepoint(pos):
+                self._go(self.page + step, player)
+                return
+        for i, r in self._rank_rects:
+            if r.collidepoint(pos):
+                self.shown_rank = i
+                return
+        for kind, what, rank, r in self._item_rects:
+            if r.collidepoint(pos):
+                if kind == "passive":
+                    return
+                self.selected_ability, self.shown_rank, self._rank_top = what, rank, 0
+                if kind != "later":
+                    self._drag = (what, pos)
+                return
+        for bar, i, r in self._slots(player):
+            if r.collidepoint(pos):
+                have = self.selected_ability
+                if right:
+                    self._put(player, bar, i, None)
                     self.selected_ability = None
-                    return
+                elif have is not None and not self._is_later(player, have):
+                    self._put(player, bar, i, have)
+                    self.selected_ability = self.shown_rank = None
+                elif bar[i] is not None:
+                    self._drag = (bar[i], pos, bar, i)          # picked up off the bar: let go somewhere, or it's cleared
+                return
 
-            # Click ability in list - real tab-filtered list, not the
-            # whole kit (see _visible_abilities' docstring).
-            for i, ability in enumerate(self._visible_abilities(player)[self.scroll_offset:self.scroll_offset + self.VISIBLE_ABILITIES]):
-                slot_y = self.ABILITY_LIST_Y + i * self.SLOT_HEIGHT
-                slot_rect = pygame.Rect(self.ABILITY_LIST_X, slot_y, self.ABILITY_LIST_WIDTH, self.SLOT_HEIGHT)
-                if slot_rect.collidepoint(mouse_x, mouse_y):
-                    self.selected_ability = ability
-                    self.selected_slot = None
-                    return
-            
-            # Click consumable in list. Consumables are per-character now
-            # (each Character has always had their own self.consumables -
-            # this screen just needed to stop hardcoding it to the real
-            # player's list). A companion's own potions/food show and slot
-            # here, same as their abilities. Consumables only appear under
-            # the Core tab (they're not spec content any real spell tab
-            # should repeat) - see the matching render-side rule in
-            # render().
-            if self.active_tab == "core":
-                # Passives sit between the abilities and the consumables on this tab (see render),
-                # so the consumables start that many rows further down.
-                from world.personal_kits import passive_entries_for
-                consumables_start_y = self.ABILITY_LIST_Y + (
-                    len(self._visible_abilities(player)) + len(passive_entries_for(player))) * self.SLOT_HEIGHT
-                for i, consumable in enumerate(player.consumables):
-                    slot_y = consumables_start_y + i * self.SLOT_HEIGHT
-                    if slot_y > self.ABILITY_LIST_Y + self.ABILITY_LIST_HEIGHT - self.SLOT_HEIGHT:
-                        break
-                    slot_rect = pygame.Rect(self.ABILITY_LIST_X, slot_y, self.ABILITY_LIST_WIDTH, self.SLOT_HEIGHT)
-                    if slot_rect.collidepoint(mouse_x, mouse_y):
-                        self.selected_ability = consumable
-                        self.selected_slot = None
-                        return
-            
-            # Click hotbar slot
-            for i in range(min(30, len(player.hotbar))):
-                slot_rect = self._hotbar_slot_rect(i)
-                
-                if slot_rect.collidepoint(mouse_x, mouse_y):
-                    self._remember(player, player.hotbar[i])
-                    if right_click:
-                        player.hotbar[i] = None       # right-click always clears
-                        self.selected_ability = None
-                    elif self.selected_ability:
-                        # Slot the ability/consumable
-                        if isinstance(self.selected_ability, Consumable):
-                            player.hotbar[i] = self.selected_ability
-                        else:
-                            player.hotbar[i] = self.selected_ability.ability_id
-                            self._remember(player, player.hotbar[i])
-                        self.selected_ability = None
-                    else:
-                        # Clear the slot
-                        player.hotbar[i] = None
-                    return
-
-            # Click extra (click-only) slot - same assign/clear flow as the
-            # real hotbar, writes to player.extra_slots instead.
-            for i, slot_rect in enumerate(self._extra_slot_rects()):
-                if slot_rect.collidepoint(mouse_x, mouse_y):
-                    self._remember(player, player.extra_slots[i])
-                    if right_click:
-                        player.extra_slots[i] = None
-                        self.selected_ability = None
-                    elif self.selected_ability:
-                        if isinstance(self.selected_ability, Consumable):
-                            player.extra_slots[i] = self.selected_ability
-                        else:
-                            player.extra_slots[i] = self.selected_ability.ability_id
-                            self._remember(player, player.extra_slots[i])
-                        self.selected_ability = None
-                    else:
-                        player.extra_slots[i] = None
-                    return
-    
-    def _draw_detail_panel(self, screen, player):
-        """Full detail for the selected ability, in the panel under the hotbar."""
-        x, y = self.DETAIL_PANEL_X, self.DETAIL_PANEL_Y
-        w, h = self.DETAIL_PANEL_WIDTH, self.DETAIL_PANEL_HEIGHT
-        pygame.draw.rect(screen, (28, 28, 38), (x, y, w, h))
-        pygame.draw.rect(screen, (70, 70, 85), (x, y, w, h), 1)
-
-        ability = self.selected_ability
-        if ability is None or isinstance(ability, str):
-            self.renderer.draw_text(
-                screen, "Select an ability to see what it does",
-                (x + 16, y + 14), font_size=15, color=(110, 110, 125))
+    def _let_go(self, player, pos):
+        drag, self._drag = self._drag, None
+        if drag is None:
             return
+        moved = abs(pos[0] - drag[1][0]) + abs(pos[1] - drag[1][1]) > 8
+        for bar, i, r in self._slots(player):
+            if r.collidepoint(pos):
+                if len(drag) == 4:
+                    if (bar, i) != (drag[2], drag[3]) and moved:
+                        there = bar[i]
+                        self._put(player, bar, i, drag[0])
+                        self._put(player, drag[2], drag[3], there)          # they change places
+                    elif not moved:
+                        self._put(player, bar, i, None)                     # a plain click empties it, as it always has
+                elif moved:
+                    self._put(player, bar, i, drag[0])
+                    self.selected_ability = self.shown_rank = None
+                return
+        if len(drag) == 4 and moved:
+            self._put(player, drag[2], drag[3], None)
 
-        # icon, if the helper and the art are both there
-        text_x = x + 16
-        if self.icon_ui_helper:
-            try:
-                surf = self.icon_ui_helper.get_ability_icon_surface(
-                    {"ability_id": ability.ability_id, "name": ability.name,
-                     "icon_id": getattr(ability, "icon_id", None),
-                     "effect_type": getattr(ability, "effect_type", "damage")},
-                    size=56)
-                if surf:
-                    screen.blit(surf, (x + 14, y + 14))
-                    text_x = x + 84
-            except Exception:
-                pass
-
-        # Rank goes in the heading, not on a line of its own - the tooltip's
-        # first line is "Name (Rank N)" and printing both reads as a stutter.
-        rank = ""
-        try:
-            cr = ability.current_rank
-            if isinstance(cr, dict) and cr.get("rank"):
-                rank = f"  Rank {cr['rank']}"
-        except Exception:
-            pass
-        self.renderer.draw_text(screen, ability.name + rank, (text_x, y + 12),
-                                color=(235, 225, 170), size="large")
-
-        # One line of hard numbers, from the shared tooltip source.
-        try:
-            lines = [str(l) for l in ability.get_tooltip_lines(player) if l]
-        except Exception:
-            lines = [getattr(ability, "description", "") or ""]
-
-        # The name is usually line 0 of the tooltip and is already drawn above.
-        if lines and lines[0].strip().lower().startswith(ability.name.strip().lower()):
-            lines = lines[1:]
-
-        row_y = y + 46
-        for line in lines:
-            if row_y > y + h - 18:
-                break
-            colour = (190, 190, 205)
-            low = line.lower()
-            if "cost" in low or "cooldown" in low or "range" in low or "cast" in low:
-                colour = (150, 185, 235)
-            for chunk in self._wrap(line, w - (text_x - x) - 24):
-                if row_y > y + h - 18:
-                    break
-                self.renderer.draw_text(screen, chunk, (text_x, row_y),
-                                        font_size=15, color=colour)
-                row_y += 19
-
-    def _wrap(self, text, px_width):
-        """Break a line to fit px_width, by word. The descriptions are real
-        prose and the panel is not wide enough to assume one line."""
-        words = str(text).split()
-        if not words:
-            return [""]
-        out, line = [], words[0]
-        for word in words[1:]:
-            trial = f"{line} {word}"
-            try:
-                fits = self.renderer.font_normal.size(trial)[0] <= px_width
-            except Exception:
-                fits = len(trial) < 70
-            if fits:
-                line = trial
-            else:
-                out.append(line)
-                line = word
-        out.append(line)
-        return out
+    def _is_later(self, player, what):
+        return not isinstance(what, Consumable) and not getattr(what, "is_learned", True)
 
     def update(self, dt):
-        """Update logic."""
         pass
-    
+
+    # ------------------------------------------------------------------ drawing
+    def _words(self, screen, text, pos, size=14, colour=INK, bold=False, right=False, wide=None, center=False):
+        font = self.renderer.bold(size) if bold else self.renderer._get_font(None, size)
+        text = str(text)
+        if wide:
+            whole = text
+            while font.size(text)[0] > wide and len(text) > 3:
+                text = text[:-1]
+            if text != whole:
+                text = text.rstrip(" ,.") + "..."
+                while font.size(text)[0] > wide and len(text) > 6:
+                    text = text[:-4].rstrip(" ,.") + "..."
+        w, h = font.size(text)
+        x = pos[0] - w if right else (pos[0] - w // 2 if center else pos[0])
+        from ui.renderer import words
+        screen.blit(words(font, text, colour), (x, pos[1]))
+        return pygame.Rect(x, pos[1], w, h)
+
+    def _icon(self, what, size):
+        if not self.icon_ui_helper:
+            return None
+        try:
+            if isinstance(what, Consumable):
+                return self.icon_ui_helper.get_item_icon_surface({"name": what.name, "icon_id": getattr(what, "icon_id", None)}, size=size)
+            return self.icon_ui_helper.get_ability_icon_surface(what, size=size)
+        except Exception:                                   # noqa: BLE001 - a missing picture never closes the book
+            return None
+
+    def _framed_icon(self, screen, what, rect, faded=False):
+        pygame.draw.rect(screen, (58, 36, 20), rect.inflate(6, 6), border_radius=5)
+        pygame.draw.rect(screen, (150, 112, 58), rect.inflate(6, 6), 1, border_radius=5)
+        pic = self._icon(what, rect.width)
+        if pic is not None:
+            if faded:
+                pic = pygame.transform.grayscale(pic) if hasattr(pygame.transform, "grayscale") else pic.copy()
+                pic.set_alpha(120)
+            screen.blit(pic, rect)
+
     def render(self, screen):
-        """Render skills screen."""
-        _bd.fill(screen, "menu_armoury", (20, 20, 30))
         player = self._get_subject()
-        groups, tab_order = self._build_tabs(player)
-        abilities = groups.get(self.active_tab, [])
-        real_player = self.game_state_manager.player
-
-        # Real spellbook tabs (Kyle's ask: every real spell belongs to its
-        # real school/tree, never a generic bucket - see spellbook_tree_map.
-        # py and _build_tabs' docstring). Drawn above the ability list,
-        # left-aligned to it so the tab row reads as owning that panel.
-        self._tab_rects = []
-        tab_x = self.ABILITY_LIST_X
-        tab_y = self.TAB_ROW_Y
-        for tab_key, label in tab_order:
-            tab_w = max(70, self.renderer.font_normal.size(label)[0] + 24)
-            rect = pygame.Rect(tab_x, tab_y, tab_w, 28)
-            is_active = tab_key == self.active_tab
-            color = (70, 90, 130) if is_active else (40, 40, 50)
-            text_color = (255, 230, 150) if is_active else (170, 170, 180)
-            pygame.draw.rect(screen, color, rect)
-            pygame.draw.rect(screen, (100, 100, 115), rect, 1)
-            self.renderer.draw_text(screen, label,
-                                    (rect.x + 12, rect.y + 6),
-                                    font_size=14, color=text_color)
-            self._tab_rects.append((tab_key, rect))
-            tab_x += tab_w + 4
-        tabs_right = tab_x - 4 if self._tab_rects else self.ABILITY_LIST_X
-
-
-        # THE TITLE IS PLACED AFTER THE TABS, around them. It used to be centred over the right
-        # panel at a fixed spot, which cleared the tab row for a class with two trees and ran
-        # straight through it for one with four: "Inquisition" sat on top of "Bashir Khalidi's
-        # Skills & Abilities" (Kyle, 10 Nov). The tab row's real right edge is known by now, so
-        # the title takes whatever is left: centred if it clears, else pushed to the right
-        # edge, else a smaller font, else shortened - measured each time, never assumed.
-        title = "Skills & Abilities" if player is real_player \
-            else f"{player.name}'s Skills & Abilities"
-        self._title_rect = self._place_title(screen, title, player is real_player,
-                                             player.name, tabs_right)
-
-        # Left panel: available abilities & consumables
-        pygame.draw.rect(screen, (50, 50, 60),
-                         (self.ABILITY_LIST_X, self.ABILITY_LIST_Y,
-                          self.ABILITY_LIST_WIDTH, self.ABILITY_LIST_HEIGHT), 2)
-
-        # Show the scroll position so it is obvious when the list continues
-        # past the visible window. Consumables only ever appear under Core
-        # (see the render-side gate below and its click-handling twin), so
-        # the header's total only includes them there too.
-        consumable_count = len(player.consumables) if self.active_tab == "core" else 0
-        total = len(abilities) + consumable_count
-        header = f"Available ({total})"
-        if len(abilities) > self.VISIBLE_ABILITIES:
-            header += f"  [{self.scroll_offset + 1}-" \
-                      f"{min(self.scroll_offset + self.VISIBLE_ABILITIES, len(abilities))}]"
-        self.renderer.draw_text(
-            screen, header,
-            (self.ABILITY_LIST_X + 10, self.LIST_HEADER_Y),
-            color=(200, 200, 100))
-
-        visible = abilities[self.scroll_offset:self.scroll_offset + self.VISIBLE_ABILITIES]
-        row = 0
-        for ability in visible:
-            slot_y = self.ABILITY_LIST_Y + row * self.SLOT_HEIGHT
-            slot_rect = pygame.Rect(self.ABILITY_LIST_X, slot_y,
-                                    self.ABILITY_LIST_WIDTH, self.SLOT_HEIGHT)
-            
-            # Highlight selected ability
-            if self.selected_ability == ability:
-                pygame.draw.rect(screen, (100, 150, 255), slot_rect, 2)
+        _bd.fill(screen, "menu_desk", (24, 20, 22))
+        book = self._book(player)
+        groups, order = self._build_tabs(player)
+        if self.active_tab not in groups:
+            self.active_tab, self.page = "all", 0
+        self._ribbons(screen, book, order)
+        book.draw(screen)
+        self._left_leaf(screen, book, player, dict(order))
+        self._right_leaf(screen, book, player)
+        if self._turning:
+            p = (time.perf_counter() - self._turning[0]) / self.TURN
+            if p >= 1:
+                self._turning = None
             else:
-                pygame.draw.rect(screen, (50, 50, 60), slot_rect, 1)
-
-            # Draw ability icon if icon system is available
-            icon_x = self.ABILITY_LIST_X + 6
-            icon_y = slot_y + 7
-            
-            if self.icon_ui_helper:
-                try:
-                    # Build ability data dict for icon lookup
-                    ability_data = {
-                        "ability_id": ability.ability_id,
-                        "name": ability.name,
-                        "icon_id": getattr(ability, "icon_id", None),
-                        "effect_type": getattr(ability, "effect_type", "damage")
-                    }
-                    icon_surface = self.icon_ui_helper.get_ability_icon_surface(
-                        ability_data, 
-                        size=self.ABILITY_ICON_SIZE
-                    )
-                    if icon_surface:
-                        screen.blit(icon_surface, (icon_x, icon_y))
-                except Exception as e:
-                    # Silently fail - game keeps running
-                    pass
-            
-            # Draw ability name and rank info
-            text_x = icon_x + self.ABILITY_ICON_SIZE + 12
-            text_y = slot_y + 8
-            
-            self.renderer.draw_text(
-                screen, f"{ability.name}",
-                (text_x, text_y),
-                color=(200, 200, 200))
-
-            # Rank readout - useful now that abilities have up to 5 ranks.
-            rank_label = f"Rank {ability.current_rank['rank']}/{ability.max_rank_number}"
-            self.renderer.draw_text(
-                screen, rank_label,
-                (text_x, text_y + 18),
-                color=(140, 140, 160))
-            
-            row += 1
-
-        # PASSIVES, under Core, after the abilities. Kyle, 10 Nov: "show passives under Core."
-        # Always-on things the character has from who they are (a recruit's own trait, a race's
-        # heritage). Not clickable and not draggable - there is nothing to cast - so they are
-        # drawn dimmer, tagged "Passive", and take no part in selection.
-        self._passive_rows = []
-        if self.active_tab == "core":
-            from world.personal_kits import passive_entries_for
-            for name, source, lines in passive_entries_for(player):
-                slot_y = self.ABILITY_LIST_Y + row * self.SLOT_HEIGHT
-                if slot_y > self.ABILITY_LIST_Y + self.ABILITY_LIST_HEIGHT - self.SLOT_HEIGHT:
-                    break
-                slot_rect = pygame.Rect(self.ABILITY_LIST_X, slot_y,
-                                        self.ABILITY_LIST_WIDTH, self.SLOT_HEIGHT)
-                pygame.draw.rect(screen, (26, 30, 38), slot_rect)
-                pygame.draw.rect(screen, (70, 80, 60), slot_rect, 1)
-                self.renderer.draw_text(screen, name, (self.ABILITY_LIST_X + 10, slot_y + 5),
-                                        color=(215, 200, 140))
-                tag = f"Passive - {source}"
-                tw = self.renderer.font_normal.size(tag)[0]
-                self.renderer.draw_text(screen, tag, (slot_rect.right - tw - 10, slot_y + 5),
-                                        color=(120, 130, 110))
-                detail = ",  ".join(lines)
-                font = self.renderer._get_font(font_size=13)
-                while font.size(detail)[0] > self.ABILITY_LIST_WIDTH - 20 and len(detail) > 8:
-                    detail = detail[:-4].rstrip(" ,") + "..."
-                self.renderer.draw_text(screen, detail, (self.ABILITY_LIST_X + 10, slot_y + 25),
-                                        color=(170, 175, 185), font_size=13)
-                self._passive_rows.append((name, source, lines, slot_rect))
-                row += 1
-
-        # List consumables below the abilities. Per-character now - the
-        # subject's own consumables, same as their abilities/hotbar.
-        # Only shown under Core (not real spec content - repeating them
-        # under every school tab would be redundant/confusing, see the
-        # matching click-handling gate in handle_event()).
-        consumables_start_row = row
-        for consumable in (player.consumables if self.active_tab == "core" else []):
-            slot_y = self.ABILITY_LIST_Y + row * self.SLOT_HEIGHT
-            if slot_y > self.ABILITY_LIST_Y + self.ABILITY_LIST_HEIGHT - self.SLOT_HEIGHT:
-                break
-            slot_rect = pygame.Rect(self.ABILITY_LIST_X, slot_y,
-                                    self.ABILITY_LIST_WIDTH, self.SLOT_HEIGHT)
-            
-            # Highlight selected consumable
-            if self.selected_ability == consumable:
-                pygame.draw.rect(screen, (100, 150, 255), slot_rect, 2)
-            else:
-                pygame.draw.rect(screen, (50, 50, 60), slot_rect, 1)
-            
-            # Draw consumable icon if icon system is available
-            icon_x = self.ABILITY_LIST_X + 6
-            icon_y = slot_y + 7
-            
-            if self.icon_ui_helper:
-                try:
-                    consumable_data = {
-                        "name": consumable.name,
-                        "icon_id": getattr(consumable, "icon_id", None),
-                    }
-                    icon_surface = self.icon_ui_helper.get_item_icon_surface(
-                        consumable_data,
-                        size=self.ABILITY_ICON_SIZE
-                    )
-                    if icon_surface:
-                        screen.blit(icon_surface, (icon_x, icon_y))
-                except Exception as e:
-                    # Silently fail - game keeps running
-                    pass
-            
-            # Draw consumable name
-            text_x = icon_x + self.ABILITY_ICON_SIZE + 12
-            text_y = slot_y + 12
-            
-            self.renderer.draw_text(
-                screen, f"{consumable.name} x{consumable.quantity}",
-                (text_x, text_y),
-                color=(200, 200, 200))
-            
-            row += 1
-
-        # Right panel: hotbar grid
-        pygame.draw.rect(screen, (50, 50, 60),
-                         (self.HOTBAR_PANEL_X, self.HOTBAR_PANEL_Y,
-                          self.HOTBAR_PANEL_WIDTH, self.HOTBAR_PANEL_HEIGHT), 2)
-        self.renderer.draw_text(
-            screen, "Hotbar  -  keys 1-0, Shift+1-0, Ctrl+1-0",
-            (self.HOTBAR_PANEL_X + 10, self.HOTBAR_PANEL_Y - 24),
-            color=(200, 200, 100))
-        self.renderer.draw_text(
-            screen, "Row 1 (Press 1-0):",
-            (self.HOTBAR_PANEL_X + 20, self._hotbar_label_y(0)),
-            color=(150, 150, 150))
-        self.renderer.draw_text(
-            screen, "Row 2 (Press Shift+1-0):",
-            (self.HOTBAR_PANEL_X + 20, self._hotbar_label_y(1)),
-            color=(150, 150, 150))
-        self.renderer.draw_text(
-            screen, "Row 3 (Press Ctrl+1-0):",
-            (self.HOTBAR_PANEL_X + 20, self._hotbar_label_y(2)),
-            color=(150, 150, 150))
-
-        # Render hotbar slots with icons
-        for i in range(min(30, len(player.hotbar))):
-            slot_rect = self._hotbar_slot_rect(i)
-            slot_x, slot_y = slot_rect.x, slot_rect.y
-
-            hotbar_content = player.hotbar[i]
-            
-            if hotbar_content:
-                if isinstance(hotbar_content, Consumable):
-                    btn_color = (40, 60, 40)
-                    label = hotbar_content.name
-                    qty = f"x{hotbar_content.quantity}"
-                    
-                    # Draw consumable
-                    pygame.draw.rect(screen, btn_color, slot_rect)
-                    pygame.draw.rect(screen, (150, 200, 150), slot_rect, 2)
-                    
-                    # Draw icon if available
-                    if self.icon_ui_helper:
-                        try:
-                            consumable_data = {
-                                "name": hotbar_content.name,
-                                "icon_id": getattr(hotbar_content, "icon_id", None),
-                            }
-                            icon_surface = self.icon_ui_helper.get_item_icon_surface(
-                                consumable_data,
-                                size=self.HOTBAR_ICON_SIZE
-                            )
-                            if icon_surface:
-                                screen.blit(icon_surface, (slot_x, slot_y))
-                        except Exception:
-                            pass
-                    
-                    # Draw quantity
-                    self.renderer.draw_text(screen, qty, (slot_x + 5, slot_y + 48),
-                                            color=(200, 200, 100))
-                else:
-                    btn_color = (60, 40, 80)
-                    ability = player.ability_book.get_ability(hotbar_content)
-                    label = ability.name if ability else "?"
-                    qty = ""
-                    
-                    # Draw ability
-                    pygame.draw.rect(screen, btn_color, slot_rect)
-                    pygame.draw.rect(screen, (200, 150, 200), slot_rect, 2)
-                    
-                    # Draw icon if available
-                    if self.icon_ui_helper and ability:
-                        try:
-                            ability_data = {
-                                "ability_id": ability.ability_id,
-                                "name": ability.name,
-                                "icon_id": getattr(ability, "icon_id", None),
-                                "effect_type": getattr(ability, "effect_type", "damage")
-                            }
-                            icon_surface = self.icon_ui_helper.get_ability_icon_surface(
-                                ability_data,
-                                size=self.HOTBAR_ICON_SIZE
-                            )
-                            if icon_surface:
-                                screen.blit(icon_surface, (slot_x, slot_y))
-                        except Exception:
-                            pass
-            else:
-                pygame.draw.rect(screen, (40, 40, 50), slot_rect)
-                pygame.draw.rect(screen, (80, 80, 100), slot_rect, 1)
-
-            # Slot number (1-0). Derived from the index rather than a loop
-            # variable so it cannot drift from _hotbar_slot_rect's own
-            # divmod - the whole point of routing geometry through one place.
-            col = i % 10
-            slot_num = (col + 1) if col < 9 else 0
-            self.renderer.draw_text(screen, str(slot_num), (slot_x + 50, slot_y + 50),
-                                    color=(100, 150, 200))
-
-        # Extra (click-only) slots - same visuals as the main grid, no
-        # keybind number since these are mouse-only (see Character.extra_slots
-        # / combat_screen.py's matching render block).
-        extra_rects = self._extra_slot_rects()
-        self.renderer.draw_text(
-            screen, "Extra Slots (click only, no keybind):",
-            (self.HOTBAR_PANEL_X + 20, extra_rects[0].y - 30),
-            color=(150, 150, 150))
-
-        for i, slot_rect in enumerate(extra_rects):
-            slot_x, slot_y = slot_rect.x, slot_rect.y
-            extra_content = player.extra_slots[i] if i < len(player.extra_slots) else None
-
-            if extra_content:
-                if isinstance(extra_content, Consumable):
-                    pygame.draw.rect(screen, (40, 60, 40), slot_rect)
-                    pygame.draw.rect(screen, (150, 200, 150), slot_rect, 2)
-                    if self.icon_ui_helper:
-                        try:
-                            consumable_data = {
-                                "name": extra_content.name,
-                                "icon_id": getattr(extra_content, "icon_id", None),
-                            }
-                            icon_surface = self.icon_ui_helper.get_item_icon_surface(
-                                consumable_data, size=self.HOTBAR_ICON_SIZE)
-                            if icon_surface:
-                                screen.blit(icon_surface, (slot_x, slot_y))
-                        except Exception:
-                            pass
-                    self.renderer.draw_text(screen, f"x{extra_content.quantity}",
-                                            (slot_x + 5, slot_y + 48), color=(200, 200, 100))
-                else:
-                    ability = player.ability_book.get_ability(extra_content)
-                    pygame.draw.rect(screen, (60, 40, 80), slot_rect)
-                    pygame.draw.rect(screen, (200, 150, 200), slot_rect, 2)
-                    if self.icon_ui_helper and ability:
-                        try:
-                            ability_data = {
-                                "ability_id": ability.ability_id,
-                                "name": ability.name,
-                                "icon_id": getattr(ability, "icon_id", None),
-                                "effect_type": getattr(ability, "effect_type", "damage")
-                            }
-                            icon_surface = self.icon_ui_helper.get_ability_icon_surface(
-                                ability_data, size=self.HOTBAR_ICON_SIZE)
-                            if icon_surface:
-                                screen.blit(icon_surface, (slot_x, slot_y))
-                        except Exception:
-                            pass
-            else:
-                # Slightly different border tint than an empty hotbar slot,
-                # matching combat_screen.py's convention for "this slot has
-                # no keybind fallback".
-                pygame.draw.rect(screen, (40, 40, 50), slot_rect)
-                pygame.draw.rect(screen, (90, 80, 60), slot_rect, 1)
-
-        # ---- Detail panel: what the selected ability actually does.
-        #
-        # The screen had a hover tooltip and nothing else, so the moment the
-        # mouse moved the information was gone and there was no way to compare
-        # two abilities or read a long description. This pins the SELECTED one
-        # in the space the old layout wasted.
-        #
-        # It reuses Ability.get_tooltip_lines() - the same source cast_screen
-        # and combat_screen read - rather than formatting costs and cooldowns
-        # a second time here. A second copy would drift, and the talented-cost
-        # rule that method implements is exactly the sort of thing that would
-        # drift silently.
-        self._draw_detail_panel(screen, player)
-
-        # Instructions
-        line1 = "Click ability/consumable on left, then a hotbar or extra slot to assign. Click a slot again to clear."
-        line2 = "Mouse wheel: scroll list  |  ESC: return"
-        self.renderer.draw_text(screen, line1, self._centered(line1, 640, 660),
-                                color=(150, 150, 150))
-        self.renderer.draw_text(screen, line2, self._centered(line2, 640, 685),
-                                color=(150, 150, 150))
-
-        # Real hover tooltip - per Kyle's ask, same shared
-        # Ability.get_tooltip_lines() cast_screen.py/combat_screen.py use.
-        if self.hovered_ability is not None:
+                book.turn(screen, max(0.01, p), self._turning[1])
+        self._bars(screen, player)
+        if self._drag and abs(self.mouse_pos[0] - self._drag[1][0]) + abs(self.mouse_pos[1] - self._drag[1][1]) > 8:
+            what = self._drag[0]
+            what = player.ability_book.get_ability(what) if isinstance(what, str) else what
+            pic = self._icon(what, self.SLOT)
+            if pic is not None:
+                screen.blit(pic, (self.mouse_pos[0] - self.SLOT // 2, self.mouse_pos[1] - self.SLOT // 2))
+        elif self.hovered_ability is not None:
             self._render_ability_tooltip(screen, self.hovered_ability, self.mouse_pos)
         else:
             self._render_passive_tooltip(screen, self.mouse_pos)
 
+    def _ribbons(self, screen, book, order):
+        self._tab_rects = []
+        font = self.renderer.bold(15)
+        high = min(46, (book.rect.height - 60) // max(1, len(order)))
+        for i, (key, label) in enumerate(order):
+            r = pygame.Rect(book.rect.right - 8, book.rect.y + 30 + i * high, SCREEN_WIDTH - book.rect.right + 2, high - 8)
+            book.ribbon(screen, r, label, key == self.active_tab, font, r.collidepoint(self.mouse_pos))
+            self._tab_rects.append((key, r))
+
+    def _left_leaf(self, screen, book, player, labels):
+        L = book.left
+        mine = player is self.game_state_manager.player
+        word = labels.get(self.active_tab, "All")
+        title = {"all": "Spellbook" if mine else f"{player.name}'s Spellbook", "core": "Core",
+                 self.CLASS_TAB: "Class"}.get(self.active_tab, word)
+        self._title_rect = self._words(screen, title, (L.x, L.y - 2), 22, INK, bold=True, wide=L.width - 150)
+        entries = self._entries(player)
+        pages = max(1, -(-len(entries) // self.per_page))
+        self.page = max(0, min(self.page, pages - 1))
+        self._words(screen, f"{player.char_class}, level {player.level}", (L.right - 6, L.y + 6), 13, INK_SOFT, right=True)
+        _book.rule(screen, L.x, L.right, L.y + 32)
+        self._item_rects, self._passive_rows = [], []
+        for n, (kind, what, rank) in enumerate(entries[self.page * self.per_page:(self.page + 1) * self.per_page]):
+            r = self._cell(n)
+            self._item_rects.append((kind, what, rank, r))
+            picked = kind != "passive" and what is self.selected_ability and rank == (self.shown_rank if self.every_rank else rank)
+            hot = r.collidepoint(self.mouse_pos)
+            if picked or hot:
+                wash = pygame.Surface(r.size, pygame.SRCALPHA)
+                pygame.draw.rect(wash, (140, 84, 30, 64 if picked else 30), wash.get_rect(), border_radius=6)
+                screen.blit(wash, r)
+                if picked:
+                    pygame.draw.rect(screen, (150, 98, 44), r, 1, border_radius=6)
+            if kind == "passive":
+                name, source, lines = what
+                self._passive_rows.append((name, source, lines, r))
+                self.renderer.draw_text(screen, name, (r.x + 8, r.y + 3), color=INK_GREEN, font_size=14)
+                self.renderer.draw_text(screen, f"Passive - {source}", (r.x + 8, r.y + 20), color=INK_FAINT, font_size=11)
+                detail, font = ",  ".join(lines), self.renderer._get_font(None, 12)
+                while font.size(detail)[0] > r.width - 14 and len(detail) > 8:
+                    detail = detail[:-4].rstrip(" ,") + "..."
+                self.renderer.draw_text(screen, detail, (r.x + 8, r.y + 34), color=INK_SOFT, font_size=12)
+                continue
+            box = pygame.Rect(r.x + 6, r.y + (r.height - self.ICON) // 2, self.ICON, self.ICON)
+            self._framed_icon(screen, what, box, kind == "later")
+            x, wide = box.right + 12, r.right - box.right - 14
+            if kind == "item":
+                self._words(screen, what.name, (x, r.y + 7), 14, INK, bold=True, wide=wide)
+                self._words(screen, f"You have {what.quantity}", (x, r.y + 27), 12, INK_SOFT)
+                continue
+            self._words(screen, what.name, (x, r.y + 7), 14, INK_FAINT if kind == "later" else INK, bold=True, wide=wide)
+            if kind == "later":
+                under = "Talent" if getattr(what, "requires_talent", False) else f"Level {what.ranks[0].get('level_req', 1)}"
+            elif rank is not None:
+                under = f"Rank {rank + 1}" + ("  (the one you cast)" if rank == what.current_rank_index else "")
+            else:
+                under = f"Rank {what.rank_number} of {what.max_rank_number}" if len(what.ranks) > 1 else "One rank"
+            self._words(screen, under, (x, r.y + 27), 12, INK_FAINT if kind == "later" else INK_SOFT, wide=wide)
+        if not entries:
+            self._words(screen, "Nothing on this page yet.", (L.centerx, L.centery - 20), 15, INK_FAINT, center=True)
+        # the foot of the page: the two boxes, and the way to the next leaf
+        y = L.bottom - 22
+        self._boxes = {}
+        x = L.x + 2
+        for key, label in (("every_rank", "Every rank"), ("unlearned", "Not learned yet")):
+            b = pygame.Rect(x, y, 15, 15)
+            pygame.draw.rect(screen, (246, 232, 202), b)
+            pygame.draw.rect(screen, INK, b, 1)
+            if getattr(self, key):
+                pygame.draw.lines(screen, INK_RED, False, [(b.x + 3, b.y + 7), (b.x + 6, b.y + 11), (b.x + 12, b.y + 2)], 3)
+            t = self._words(screen, label, (b.right + 6, y - 2), 13, INK)
+            self._boxes[key] = pygame.Rect(b.x - 3, b.y - 4, t.right - b.x + 6, 23)
+            x = t.right + 18
+        self._arrows = {}
+        if pages > 1:
+            t = self._words(screen, f"{self.page + 1} of {pages}", (L.right - 62, y - 1), 13, INK_SOFT, center=True)
+            for step, ax, on in ((-1, t.x - 26, self.page > 0), (1, t.right + 10, self.page < pages - 1)):
+                a = pygame.Rect(ax, y - 3, 18, 20)
+                pts = [(a.x, a.centery), (a.right, a.y), (a.right, a.bottom)] if step < 0 else \
+                    [(a.right, a.centery), (a.x, a.y), (a.x, a.bottom)]
+                pygame.draw.polygon(screen, INK_RED if on else (190, 166, 130), pts)
+                if on:
+                    self._arrows[step] = a.inflate(12, 10)
+
+    # ------------------------------------------------------------------ the right leaf: one spell, all of it
+    def _rank_lines(self, ability, player):
+        """Every rank's tooltip, in order. Read by standing the ability at each rank for a moment, so it's the game's own words
+        and numbers and nothing written twice."""
+        key = (id(ability), player.level, id(player), ability.current_rank_index, len(ability.ranks))
+        kept = self._facts.get(key)
+        if kept is not None and time.perf_counter() - kept[0] < 4:
+            return kept[1]
+        out, was = [], ability.current_rank_index
+        try:
+            for i in range(len(ability.ranks)):
+                ability.current_rank_index = i
+                try:
+                    lines = [str(t) for t in ability.get_tooltip_lines(player) if t]
+                except Exception:                           # noqa: BLE001
+                    lines = [ability.name, getattr(ability, "description", "") or ""]
+                if lines and lines[0].strip().lower().startswith(ability.name.strip().lower()):
+                    lines = lines[1:]
+                out.append(lines)
+        finally:
+            ability.current_rank_index = was
+        if len(self._facts) > 40:
+            self._facts.clear()
+        self._facts[key] = (time.perf_counter(), out)
+        return out
+
+    @staticmethod
+    def _what_changes(all_lines):
+        """The line that's different from one rank to the next (its damage, its healing), one a rank."""
+        if len(all_lines) < 2:
+            return [""] * len(all_lines)
+        for n in range(max(len(t) for t in all_lines)):
+            col = [t[n] if n < len(t) else "" for t in all_lines]
+            if len(set(col)) > 1 and not any("cost" in c.lower()[:6] for c in col):
+                return col
+        return [""] * len(all_lines)
+
+    def _right_leaf(self, screen, book, player):
+        R = book.right
+        self._rank_rects = []
+        what = self.selected_ability
+        if what is None:
+            self._words(screen, "Pick a spell to read about it.", (R.centerx, R.y + 150), 17, INK_SOFT, center=True)
+            for i, t in enumerate(("Drag one onto a bar, or click it and then a slot.", "Right-click a slot to empty it.",
+                                   "The wheel turns the page.")):
+                self._words(screen, t, (R.centerx, R.y + 190 + i * 24), 14, INK_FAINT, center=True)
+            _book.rule(screen, R.x + 90, R.right - 90, R.y + 178)
+            return
+        big = pygame.Rect(R.x + 4, R.y + 4, 60, 60)
+        self._framed_icon(screen, what, big, self._is_later(player, what))
+        tx = big.right + 16
+        self._words(screen, what.name, (tx, R.y), 22, INK, bold=True, wide=R.right - tx)
+        if isinstance(what, Consumable):
+            self._words(screen, f"You have {what.quantity}", (tx, R.y + 32), 14, INK_SOFT)
+            y = R.y + 82
+            _book.rule(screen, R.x, R.right, y - 6)
+            for line in self.renderer.wrap_text(getattr(what, "description", "") or "", R.width - 8, font_size=15):
+                self._words(screen, line, (R.x + 4, y + 4), 15, INK)
+                y += 20
+            return
+        ranks = self._rank_lines(what, player)
+        later = self._is_later(player, what)
+        n = what.current_rank_index if self.shown_rank is None else min(self.shown_rank, len(ranks) - 1)
+        lines = ranks[n]
+        known = -1 if later else what.current_rank_index
+        head = f"Rank {n + 1} of {len(ranks)}" if len(ranks) > 1 else "One rank"
+        if later:
+            head += "  -  a talent teaches it" if getattr(what, "requires_talent", False) else "  -  not learned yet"
+        elif n != known:
+            head += "  -  not learned yet" if n > known else "  -  you've gone past this one"
+        self._words(screen, head, (tx, R.y + 30), 14, INK_RED if n > known else INK_SOFT, wide=R.right - tx)
+        facts = [t for t in lines if t.lower().startswith("cost") or "turn cooldown" in t.lower()][:1]
+        if facts:
+            self._words(screen, facts[0].replace("  |  ", "   "), (tx, R.y + 49), 13, INK_BLUE, wide=R.right - tx)
+        y = R.y + 82
+        _book.rule(screen, R.x, R.right, y - 6)
+        room = R.bottom - (min(len(ranks), 5) * 22 + 46 if len(ranks) > 1 else 0)
+        size, step = 15, 19
+        body = [t for t in lines if t not in facts]
+        wrapped = [(w, k) for k, t in enumerate(body) for w in self.renderer.wrap_text(t, R.width - 8, font_size=size)]
+        if y + 6 + len(wrapped) * step > room:
+            size, step = 13, 16
+            wrapped = [(w, k) for k, t in enumerate(body) for w in self.renderer.wrap_text(t, R.width - 8, font_size=size)]
+        for w, k in wrapped:
+            if y + step > room:
+                self._words(screen, "...", (R.x + 4, y), size, INK_SOFT)
+                break
+            self._words(screen, w, (R.x + 4, y + 4), size, INK)
+            y += step
+        if len(ranks) > 1:
+            self._ranks(screen, R, player, what, ranks, n, known, min(y + 16, room))
+
+    def _ranks(self, screen, R, player, what, ranks, shown, known, top):
+        from world.training_manager import rank_cost
+        from ui.coin_format import format_coins
+        rows = max(1, min(len(ranks), (R.bottom - top - 26) // 22))         # as many as the writing above leaves room for
+        top = R.bottom - (rows * 22 + 26)
+        self._words(screen, "Every rank", (R.x + 4, top), 15, INK, bold=True)
+        pygame.draw.line(screen, (120, 78, 40), (R.x + 4, top + 21), (R.right - 4, top + 21))
+        self._rank_top = max(0, min(self._rank_top, len(ranks) - rows))
+        if self.shown_rank is None and known >= rows and self._rank_top == 0:
+            self._rank_top = min(len(ranks) - rows, known - rows + 2)
+        change = self._what_changes(ranks)
+        pays = getattr(player, "training_enabled", False) and getattr(what, "trainable", False)
+        for k in range(self._rank_top, min(len(ranks), self._rank_top + rows)):
+            r = pygame.Rect(R.x, top + 25 + (k - self._rank_top) * 22, R.width, 21)
+            self._rank_rects.append((k, r))
+            if k == shown or r.collidepoint(self.mouse_pos):
+                wash = pygame.Surface(r.size, pygame.SRCALPHA)
+                wash.fill((140, 84, 30, 56 if k == shown else 26))
+                screen.blit(wash, r)
+            ink = INK if k <= known else INK_FAINT
+            self._words(screen, str(k + 1), (r.x + 16, r.y + 2), 14, ink, bold=k == known, center=True)
+            self._words(screen, f"Level {ranks and what.ranks[k].get('level_req', 1)}", (r.x + 34, r.y + 2), 13, ink)
+            said = "you cast this" if k == known else "known" if k < known else \
+                (format_coins(rank_cost(what, k + 1)) if pays and rank_cost(what, k + 1) else "")
+            s = self._words(screen, said, (r.right - 8, r.y + 3), 12, INK_GREEN if k == known else ink, right=True)
+            self._words(screen, change[k], (r.x + 98, r.y + 2), 13, ink, wide=s.x - r.x - 108)
+        if len(ranks) > rows:
+            self._words(screen, "scroll for more", (R.right - 8, top + 3), 11, INK_FAINT, right=True)
+
+    # ------------------------------------------------------------------ the bars under the book
+    def _bars(self, screen, player):
+        panel = pygame.Rect(18, self.BAR_Y - 8, SCREEN_WIDTH - 36, SCREEN_HEIGHT - self.BAR_Y + 2)
+        back = pygame.Surface(panel.size, pygame.SRCALPHA)
+        pygame.draw.rect(back, (18, 13, 12, 214), back.get_rect(), border_radius=8)
+        pygame.draw.rect(back, (134, 100, 54, 255), back.get_rect(), 1, border_radius=8)
+        screen.blit(back, panel)
+        font = self.renderer.bold(13)
+        for row, word in enumerate(("1 - 0", "Shift", "Ctrl")):
+            t = font.render(word, True, (222, 190, 130))
+            screen.blit(t, (self.BAR_X - 12 - t.get_width(), self.BAR_Y + row * self.PITCH + 14))
+        self._words(screen, "Click only", (self.EXTRA_X, self.BAR_Y), 13, (222, 190, 130), bold=True)
+        small = self.renderer.bold(11)
+        for bar, i, r in self._slots(player):
+            what = bar[i]
+            pygame.draw.rect(screen, (34, 26, 24), r, border_radius=4)
+            if what:
+                it = player.ability_book.get_ability(what) if isinstance(what, str) else what
+                pic = self._icon(it, self.SLOT) if it is not None else None
+                if pic is not None:
+                    screen.blit(pic, r)
+                if isinstance(what, Consumable):
+                    q = small.render(f"x{what.quantity}", True, (255, 240, 190))
+                    screen.blit(q, (r.right - q.get_width() - 3, r.bottom - q.get_height() - 1))
+            hot = r.collidepoint(self.mouse_pos)
+            pygame.draw.rect(screen, (240, 206, 130) if hot else (122, 92, 54), r, 2 if hot else 1, border_radius=4)
+            if bar is player.hotbar:
+                k = small.render(str((i % 10 + 1) % 10), True, (255, 244, 214))
+                sh = small.render(str((i % 10 + 1) % 10), True, (0, 0, 0))
+                screen.blit(sh, (r.x + 4, r.y + 1))
+                screen.blit(k, (r.x + 3, r.y))
+        x = self.EXTRA_X + 4 * self.PITCH + 30
+        have = self.selected_ability
+        if have is not None and not self._is_later(player, have):
+            tips = (f"{have.name} is in your hand.", "Click the slot you want it in.", "ESC closes the book.")
+        else:
+            tips = ("Drag a spell onto a bar to put it there.", "Drag one bar slot to another to swap them.",
+                    "Click or right-click a slot to empty it.", "ESC closes the book.")
+        for i, t in enumerate(tips):
+            self._words(screen, t, (x, self.BAR_Y + 14 + i * 26), 15, (226, 206, 168) if i == 0 else (176, 158, 132), wide=SCREEN_WIDTH - x - 40)
+
     def _render_passive_tooltip(self, screen, pos):
-        """A passive's row has space for one line of it: hovering says the rest."""
+        """A passive's place on the page has space for one line of it: hovering says the rest."""
         hit = next((r for r in getattr(self, "_passive_rows", []) if pos and r[3].collidepoint(pos)), None)
         if hit is None:
             return
@@ -1015,9 +765,7 @@ class SkillsScreen(BaseScreen):
             self.renderer.draw_text(screen, ln, (box.x + 12, box.y + 50 + 19 * i), color=(210, 210, 220), font_size=15)
 
     def _render_ability_tooltip(self, screen, ability, pos):
-        """Hover tooltip for an ability. ONE implementation, in ui/ability_tooltip.py -
-        this used to be a 40-line copy of the same box drawn in two other screens.
-        """
+        """Hover tooltip for what's on a bar. ONE implementation, in ui/ability_tooltip.py."""
         from ui.ability_tooltip import draw_ability_tooltip
         # whoever's spellbook this is, so the estimate is off THEIR gear (a recruit's, not the hero's)
         draw_ability_tooltip(self.renderer, screen, ability, pos, self._get_subject())

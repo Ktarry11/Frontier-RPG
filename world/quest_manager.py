@@ -770,7 +770,14 @@ class QuestManager:
         most quests have no active position-gated objective at all - the
         zone/target_x checks below short-circuit before any real
         distance math runs."""
-        for quest in self.quests.values():
+        # the quests you're on, picked out again only when one's taken, finished or dropped: this runs on every step, and
+        # there are thousands in the game
+        from world.quest import Quest as _Q
+        kept = self.__dict__.get("_on_now")
+        if kept is None or kept[0] != (_Q.STATUS_VERSION, len(self.quests)):
+            kept = self._on_now = ((_Q.STATUS_VERSION, len(self.quests)),
+                                   [q for q in self.quests.values() if q.status == QuestStatus.ACTIVE])
+        for quest in kept[1]:
             if quest.status != QuestStatus.ACTIVE:
                 continue
             advanced = False
