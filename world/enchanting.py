@@ -231,6 +231,9 @@ def can_disenchant(character, item):
     """-> (ok, reason)."""
     if item is None:
         return False, ""
+    if getattr(item, "storied", None):
+        # it can be bought back from the Collection for what it sold for, so breaking it down would be free materials for ever
+        return False, "It has a story, and it isn't over. It can't be disenchanted."
     if not character.knows_profession("enchanting"):
         return False, "You need to learn Enchanting first."
     if getattr(item, "rarity", "") not in DISENCHANTABLE:

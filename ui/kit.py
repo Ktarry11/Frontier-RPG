@@ -412,3 +412,21 @@ def gilt(screen, rect):
         pygame.draw.circle(screen, (96, 66, 24), (x, y), 8)
         pygame.draw.circle(screen, (232, 194, 108), (x, y), 6)
         pygame.draw.circle(screen, (255, 236, 176), (x - 2, y - 2), 2)
+
+
+def card(screen, rect, colour):
+    """An item's card: deep navy, a fine gold line round it, and its quality inside that."""
+    rect = pygame.Rect(rect)
+
+    def make():
+        out = pygame.Surface(rect.size, pygame.SRCALPHA)
+        for y in range(rect.h):
+            k = y / max(1, rect.h)
+            pygame.draw.line(out, (int(20 - 9 * k), int(26 - 12 * k), int(46 - 20 * k), 246), (0, y), (rect.w, y))
+        mask = pygame.Surface(rect.size, pygame.SRCALPHA)
+        pygame.draw.rect(mask, (255, 255, 255, 255), mask.get_rect(), border_radius=6)
+        out.blit(mask, (0, 0), special_flags=pygame.BLEND_RGBA_MIN)
+        pygame.draw.rect(out, (176, 138, 74), out.get_rect(), 1, border_radius=6)
+        pygame.draw.rect(out, colour, out.get_rect().inflate(-4, -4), 1, border_radius=5)
+        return out
+    screen.blit(_keep(("card", rect.size, tuple(colour)[:3]), make), rect)

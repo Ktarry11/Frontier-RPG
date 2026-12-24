@@ -2124,6 +2124,11 @@ class CombatEngine:
                             flawless = flawless and bool(whole.get("up"))
                             solo = solo and int(whole.get("n") or 2) <= 1
                         _atlas.record().note_killed(enemy.name, diff == "heroic", flawless, solo)
+                        try:                       # and the clears that write the next chapter of a Storied thing
+                            from world import storied as _storied
+                            _storied.note_boss(self.player, enemy.name, diff == "heroic")
+                        except Exception:                               # noqa: BLE001
+                            pass
                         try:                       # the end of a speed run (world/speedruns.py)
                             from world import speedruns as _speed
                             line = _speed.on_boss_killed(enemy.name, diff == "heroic")

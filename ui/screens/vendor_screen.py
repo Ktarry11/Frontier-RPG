@@ -380,6 +380,8 @@ class VendorScreen(BaseScreen):
             kit.leather(self.renderer, screen, rect, text, active)
 
     def _record_sale(self, item, qty=1):
+        if getattr(item, "storied", None):
+            return                                          # it's on their Storied pages, to buy back whenever they like
         """Put what was just sold on the buyback list. Gear goes on as itself; a stack goes on as a
         copy, and selling more of the same thing grows that copy rather than adding a row."""
         import copy
@@ -542,6 +544,9 @@ class VendorScreen(BaseScreen):
         if not price:
             # None (a recipe scroll) or 0: six planks and a feast were on sale for nothing.
             price = max(1, int((getattr(item, "sell_price", 0) or 0) * 4))
+            if getattr(item, "recipe_id", None):
+                from world.recipe_manager import shop_price
+                price = max(price, shop_price(item))
         # reputation with the town's faction (world/faction_manager.rep_price); barter above is not gold and stays
         price = int(price * (getattr(self.vendor, "price_mult", 1.0) or 1.0))   # Rizzik's markup
         # the day's drift, and the last one dearer (world/shops.py)

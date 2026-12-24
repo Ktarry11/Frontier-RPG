@@ -1691,6 +1691,13 @@ class InventoryScreen(BaseScreen):
         if tag:
             header += f"  |  {tag}"
         lines = [item.name, header]
+        # STORIED, under its name, and what its next chapter asks at the foot (world/storied.py)
+        from world import storied as _storied
+        _mark, _next = _storied.card_lines(item)
+        story_lines = {}
+        if _mark:
+            lines = [item.name, _mark[0][0], header]
+            story_lines[1] = (236, 240, 255)
         from ui.item_kind import item_kind
         kind = item_kind(item)                           # "Leather Chest", "Two-Hand Axe"
         if kind:
@@ -1795,9 +1802,14 @@ class InventoryScreen(BaseScreen):
         # never drew it. Rare and better only: a green's line is a name tag, an epic's is the point.
         flavour_lines = set()
         _flav = (getattr(item, "flavor_text", "") or "").strip()
-        if _flav and item.rarity in ("rare", "epic", "legendary"):
+        if _flav and (_mark or item.rarity in ("rare", "epic", "legendary")):
             for wrapped in self.renderer.wrap_text(f'"{_flav}"', 300 - 20):
                 flavour_lines.add(len(lines))
+                lines.append(wrapped)
+
+        for text, _kind in _next:
+            for wrapped in self.renderer.wrap_text(text, 300 - 20):
+                story_lines[len(lines)] = (150, 164, 196)
                 lines.append(wrapped)
 
         # IF YOU EQUIP THIS (Kyle, 8 Dec 2026: "fix it up so it looks professional"): what changes against what's worn,
@@ -1840,7 +1852,7 @@ class InventoryScreen(BaseScreen):
 
         # The card grows to its widest line (up to a limit) instead of letting a long line run out
         # through the border. Kyle, 14 Nov: "Ensure text is in the box."
-        widest = max([self.renderer.font_normal.size(t)[0] for t in lines + [sell_line, heading] if t] or [0])
+        widest = max([self.renderer.font_normal.size(t)[0] for t in lines + [sell_line, heading] if t] + [self.renderer.bold(15).size(item.name)[0]])
         box_w = min(460, max(300, widest + 22))
         box_h = 20 * (len(lines) + (1 if sell_line else 0) + (1 if heading else 0)) + 16
         if below is not None:
@@ -1859,8 +1871,7 @@ class InventoryScreen(BaseScreen):
             y = min(mouse_pos[1] + 16, SCREEN_HEIGHT - box_h - 10)
         rect = pygame.Rect(x, y, box_w, box_h)
 
-        self.renderer.draw_rect(screen, rect, (15, 15, 20))
-        self.renderer.draw_rect(screen, rect, item.get_rarity_color(), fill=False)
+        kit.card(screen, rect, item.get_rarity_color())
 
         ty = y + 8
         if heading:
@@ -1878,14 +1889,19 @@ class InventoryScreen(BaseScreen):
                 color = socket_colors[i]
             elif i in flavour_lines:
                 color = (255, 209, 0)
+            elif i in story_lines:
+                color = story_lines[i]
             elif i in delta_colors:
                 color = delta_colors[i]
             elif i >= first_warning:
                 kind = warning_lines[i - first_warning][0]
                 color = (220, 70, 70) if kind == "blocked" else (220, 180, 70)
             else:
-                color = COLOR_WHITE
-            self.renderer.draw_text(screen, line, (x + 10, ty), color=color)
+                color = (168, 172, 190) if line == header else COLOR_WHITE
+            if i == 0:
+                self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=color)
+            else:
+                self.renderer.draw_text(screen, line, (x + 10, ty), color=color)
             ty += 20
         if sell_line:
             self.renderer.draw_text(screen, sell_line, (x + 10, ty), color=COLOR_GOLD)

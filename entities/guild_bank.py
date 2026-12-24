@@ -108,7 +108,7 @@ class GuildBank:
 
     # ---------------------------------------------------------------- moves
     def _deposit(self, item, index=None):
-        if item is None:
+        if item is None or getattr(item, "storied", None):          # a Storied thing is one character's own (world/storied.py)
             return False
         if index is None:
             index = self.first_free()

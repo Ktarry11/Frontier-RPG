@@ -754,6 +754,27 @@ class TilemapRenderer:
             cache[key] = got
         return got
 
+    def _glint(self, screen, sid, x, y):
+        import math
+        import zlib
+        h = zlib.crc32(sid.encode())
+        every = 3200 + h % 1700
+        t = (pygame.time.get_ticks() + h % every) % every
+        if t > 900:
+            return
+        art = self.__dict__.setdefault("_glints", {})
+        n = 1 + h % 11
+        if n not in art:
+            path = f"assets/effects/find_sparkle_{n}.png"
+            art[n] = pygame.image.load(path).convert_alpha() if os.path.exists(path) else None
+        if art[n] is None:
+            return
+        k = math.sin(math.pi * t / 900)
+        side = max(6, int(self.tile_size * (.55 + .55 * k)))
+        pic = pygame.transform.smoothscale(art[n], (side, side))
+        pic.set_alpha(int(235 * k))
+        screen.blit(pic, pic.get_rect(center=(int(x + (h >> 5) % 9 - 4), int(y - 4 - (h >> 9) % 7))))
+
     def render_tilemap(self, screen, tilemap, player_pos=None, camera=None, viewport_rect=None,
                         vendors=None, recruits=None, ambient_npcs=None, cave_spawns=None,
                         gathering_nodes=None,
@@ -1273,6 +1294,16 @@ class TilemapRenderer:
                 cy += viewport_rect.y
                 screen.blit(csprite, (cx + (self.tile_size - csprite.get_width()) // 2,
                                       cy + self.tile_size - csprite.get_height() + 4))
+
+        # STORIED THINGS (world/storied.py): nothing but a small white glint now and then, where one's lying (Kyle, 24 Dec 2026: "a
+        # small little white sparkle. Something subtle"). Each keeps its own time, so two never blink together.
+        if player is not None:
+            from world import storied as _storied
+            for sid, x, y in _storied.lying(tilemap.name, player):
+                if not (tile_left <= x < tile_right and tile_top <= y < tile_bottom) or not _secrets.shows(tilemap.name, x, y, player_pos):
+                    continue
+                cx, cy = camera.world_to_screen(x, y, self.tile_size)
+                self._glint(screen, sid, cx + viewport_rect.x + self.tile_size // 2, cy + viewport_rect.y + self.tile_size // 2)
 
         # Draw player position
         if player_pos:

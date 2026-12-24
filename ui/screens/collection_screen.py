@@ -26,6 +26,9 @@ CARD_W, CARD_H, CARD_GAP = 586, 80, 7
 COLS = 2
 FILTERS = (("all", "All"), ("learned", "Learned"), ("missing", "Missing"))
 LEFT = 42
+#: every character shares the rest; the first page is each character's own (Kyle, 24 Dec 2026: "a solo collection tab (so per character)")
+from world.collection import TABS as _SHARED  # noqa: E402
+TABS = (("storied", "Storied"),) + tuple(_SHARED)
 #: the case it's all kept in
 CASE = pygame.Rect(6, 122, SCREEN_WIDTH - 12, SCREEN_HEIGHT - 128)
 GREY, DIM, GREEN, RED, GOLD = (214, 198, 172), (150, 134, 116), (140, 220, 160), (240, 160, 140), (230, 200, 120)
@@ -88,8 +91,42 @@ class CollectionScreen(BaseScreen):
     def _say(self, ok, msg):
         self.message, self.message_ok = msg, ok
 
+    # ------------------------------------------------------------ the Storied pages: this character's own (world/storied.py)
+    def _bank(self):
+        return getattr(self.state_manager.get_party(), "bank", None)
+
+    def _storied_rows(self):
+        from world import storied as S
+        sm = self.state_manager
+        rows = [dict(id="storied:" + r["id"], kind="storied", name=r["name"], blurb=S.everything()[r["id"]]["flavor_text"], rarity=r["item"].rarity,
+                     icon_id=r["item"].icon_id, effect={}, item=r["item"], row=r)
+                for r in S.page(sm.player, sm.get_party(), self._bank())]
+        if self.filter != "all":
+            rows = [e for e in rows if e["row"]["have"] == (self.filter == "learned")]
+        if self.search:
+            rows = [e for e in rows if self.search.lower() in (e["name"] + e["blurb"] + e["row"]["zone"]).lower()]
+        return rows
+
+    def _storied_status(self, e):
+        from entities.coins import coins
+        from world import storied as S
+        r, sm = e["row"], self.state_manager
+        if not r["have"]:
+            return f"Chapter {r['chapter']}, from {r['zone']}. You let it go.", GOLD, [(f"Buy back {coins(r['price'])}", "storied_back")]
+        ask = S.next_chapter(sm.player, r["item"])
+        here = f"Chapter {r['chapter']}, item level {r['item'].item_level}."
+        if ask is None:
+            return f"{here} That's all of its story so far.", GREEN, []
+        if not ask["met"]:
+            return f"{here} Chapter {ask['chapter']} ({ask['item_level']}): {ask['needs'][0].lower() + ask['needs'][1:]}.", GREY, []
+        if ask["have"] < ask["cost"]:
+            return f"{here} Chapter {ask['chapter']} ({ask['item_level']}) takes {ask['cost']} Waymarks. You have {ask['have']}.", GOLD, []
+        return here, GREEN, [(f"Chapter {ask['chapter']}: {ask['cost']} Waymarks", "storied_write")]
+
     def _rows(self):
         from world import collection as C
+        if self.tab == "storied":
+            return self._storied_rows()
         rows = C.by_tab(self.tab)
         if self.filter == "learned":
             rows = [e for e in rows if C.learned(e["id"])]
@@ -122,6 +159,8 @@ class CollectionScreen(BaseScreen):
         """(line, colour, [(label, action)]) for one card."""
         from world import collection as C
         cid, kind = e["id"], e["kind"]
+        if kind == "storied":
+            return self._storied_status(e)
         if kind == "achievement":
             return self._ach_status(e)
         if kind == "keepsake" and e["effect"].get("cutscene"):
@@ -215,6 +254,14 @@ class CollectionScreen(BaseScreen):
 
     def _do(self, cid, action):
         from world import collection as C
+        if action.startswith("storied_"):
+            from world import storied as S
+            sm, sid = self.state_manager, cid.split(":", 1)[1]
+            if action == "storied_back":
+                item, words = S.buy_back(sm.player, sm.get_party(), sid, self._bank())
+                return self._say(item is not None, words)
+            held = S.still_have(sm.player, sm.get_party(), self._bank()).get(sid)
+            return self._say(*(S.write_chapter(sm.player, held) if held is not None else (False, "You don't have it with you.")))
         e = C.get_entry(cid)
         tm = self._travel()
         sm = self.state_manager
@@ -410,6 +457,8 @@ class CollectionScreen(BaseScreen):
             for tab, _label in C.TABS:
                 rows = C.by_tab(tab)
                 counts[tab] = (sum(1 for e in rows if C.learned(e["id"])), len(rows))
+            from world import storied as S
+            counts["storied"] = (len(S.found(self.state_manager.player)), len(S.everything()))
             everything = C.entries()
             score = None
             if self.tab == "achievement":
@@ -431,13 +480,20 @@ class CollectionScreen(BaseScreen):
             from world import achievements as A
             got, of = memo["score"] or A.score()
             said, ink = f"Shared by every character on this install.  Achievement score: {got:,} of {of:,}.", kit.GILT
+        elif self.tab == "storied":
+            from world import storied as S
+            sm = self.state_manager
+            zm = sm._live_zone_manager() if hasattr(sm, "_live_zone_manager") else None
+            here = getattr(getattr(zm, "current_zone", None), "name", None)
+            a, b = S.counts(sm.player).get(here, (0, 0))
+            said, ink = (f"{sm.player.name}'s own. Things with a story, found lying in the world. " + (f"{here}: {a} of {b} found." if b else "")), kit.GILT
         else:
             said, ink = f"Shared by every character on this install.  {have} of {n_all} learned.", kit.CREAM_DIM
         self.renderer.draw_text(screen, said, (r.right + 24, 29), color=ink)
         mouse, font = pygame.mouse.get_pos(), self.renderer.bold(13)
         self.filter_rects = []
         fx = LEFT
-        for key, label in FILTERS:
+        for key, label in (FILTERS if self.tab != "storied" else (("all", "All"), ("learned", "With you"), ("missing", "Let go"))):
             r = pygame.Rect(fx, 152, 92, 28)
             on = key == self.filter
             kit.button(screen, r, "lea_on" if on else "lea_hot" if r.collidepoint(mouse) else "lea")
@@ -454,8 +510,8 @@ class CollectionScreen(BaseScreen):
 
         self.tab_rects = []
         x = 20
-        tab_w = (SCREEN_WIDTH - 40) // len(C.TABS) - 4
-        for tab, label in C.TABS:
+        tab_w = (SCREEN_WIDTH - 40) // len(TABS) - 4
+        for tab, label in TABS:
             n, total = memo["counts"][tab]
             on = tab == self.tab
             rect = pygame.Rect(x, 74, tab_w, 56)
@@ -501,6 +557,10 @@ class CollectionScreen(BaseScreen):
             rect = pygame.Rect(LEFT + c * (CARD_W + CARD_GAP), top + r * (CARD_H + CARD_GAP), CARD_W - GUTTER // 2,
                                CARD_H)
             self._card(screen, rect, e)
+        if self.tab == "storied" and not rows:
+            for i, text in enumerate(("Nothing here yet. Some things in the world are lying where somebody left them, and now and then one catches the light.",
+                                      "Whatever you find is written down on this page. If you sell it or lose it, you can buy it back here for what it sold for.")):
+                self.renderer.draw_text(screen, text, (SCREEN_WIDTH // 2, top + 110 + 30 * i), color=GREY, center=True)
         self._hover_text(screen)
 
         if self.message:
@@ -516,6 +576,11 @@ class CollectionScreen(BaseScreen):
         for rect, e in self.cards:
             if not rect.collidepoint(pos):
                 continue
+            if e["kind"] == "storied":
+                inv = self.state_manager.states.get(GameState.INVENTORY)
+                if inv is not None and not any(b.collidepoint(pos) for b, _c, _a in self.buttons):          # the whole card
+                    inv._draw_item_tooltip(screen, e["item"], pos)
+                return
             if e["kind"] == "keepsake" and not C.learned(e["id"]):
                 return
             text = e.get("blurb") or ""
@@ -535,7 +600,7 @@ class CollectionScreen(BaseScreen):
 
     def _card(self, screen, rect, e):
         from world import collection as C
-        known = C.learned(e["id"])
+        known = e["kind"] == "storied" or C.learned(e["id"])
         line, colour, actions = self._status(e)
         plate = self._plates.get((rect.size, known))
         if plate is None:
