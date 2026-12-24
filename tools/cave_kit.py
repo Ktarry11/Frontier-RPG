@@ -84,7 +84,7 @@ SHINES = {
              "sk_stone_lantern", "campfire_ring", "fe_ogre_bonfire", "dw_iron_lamp", "sn_campfire", "den_torch", "sm_candelabra", "candelabra", "ql_lantern_post", "dg_chandelier", "dg_wall_torch", "ps_stone_hearth",
              "ps_elven_lamp_post", "rf_brazier", "vot_fire_pit", "bbc_candelabra", "sm_altar", "den_campfire_ashes", "si_tea_fire",
              "strat_ziggurat_brazier", "di_brazier", "kh_brazier", "na_barrel_brazier", "gs_brazier", "ip_brazier", "orc_brazier", "di_blast_furnace", "di_smeltery", "di_forge_anvil", "kh_forge", "kh_ancestor_shrine"),
-    "blue": ("dh_spirit_lantern", "dh_wardstone_lit", "az_leyline_node", "az_mana_tower", "az_glow_shrooms", "grotto_shell_altar", "az_tide_altar",
+    "blue": ("sun_shell_brazier", "sun_summoning_pylon", "bs_lamp_post", "dh_spirit_lantern", "dh_wardstone_lit", "az_leyline_node", "az_mana_tower", "az_glow_shrooms", "grotto_shell_altar", "az_tide_altar",
              "cs_lamp_sign", "cs_cut_crystal_lantern", "cs_rope_rail_lantern", "sk_lightning_breach", "vy_lightning_spire", "vy_rune_pillar_lit", "ab_scroll_brazier", "ae_candelabra", "ab_storm_pillar",
              "wt_glow_crystals", "wt_glow_ferns", "wt_light_seed", "sk_crystal_blue", "ff_last_crystal", "sk_rune_circle_storm", "lk_updraft",
              "ab_quench_tank", "ab_glow_fan", "ab_sea_pen", "ab_glass_sponge", "ab_deep_clam", "sea_glow_clam", "dc_pillar_coral", "dc_giant_clam",
