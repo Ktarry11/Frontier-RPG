@@ -5,6 +5,7 @@ Shows hex grid, tier requirements, spendable points, and tooltips.
 import pygame
 from enum import Enum
 from math import sqrt, cos, sin, pi
+from ui import kit
 from ui import backdrops as _bd
 
 
@@ -57,6 +58,8 @@ class TalentTreeScreen:
         self.font_medium = pygame.font.Font(theme.FONT_REGULAR, 17)
         self.font_large = pygame.font.Font(theme.FONT_BOLD, 20)
         
+        from ui.renderer import Renderer
+        self.renderer = Renderer()
         # UI state
         self.current_tree_id = None  # Which tree we're viewing (e.g., "warrior_arms")
         self.selected_node = None  # Last clicked node
@@ -77,7 +80,7 @@ class TalentTreeScreen:
 
         # Layout margins for the fitted tree
         self.top_margin = 150     # room for title, points, tier reqs, tabs
-        self.bottom_margin = 45   # room for the footer hint line
+        self.bottom_margin = 40   # room for the footer hint line
 
         # Spec tabs (one per tree the character owns) and Back button.
         self.tab_rects = []       # [(tree_id, rect), ...] rebuilt each render
@@ -87,12 +90,12 @@ class TalentTreeScreen:
         # Transient "this tree is locked" notice.
         self.lock_message = None
         self.lock_message_timer = 0.0
-        self.back_button = pygame.Rect(screen_width - 110, 12, 95, 30)
+        self.back_button = pygame.Rect(screen_width - 124, 12, 104, 36)
         # FREE FOR NOW, deliberately. Kyle: "We can start this as free so it's
         # easy to test combinations." When it stops being free this is where
         # the cost goes - the reset itself is already one call, so pricing it
         # later is a guard in _reset_all_talents and nothing else.
-        self.reset_button = pygame.Rect(screen_width - 250, 12, 130, 30)
+        self.reset_button = pygame.Rect(screen_width - 290, 12, 156, 36)
         
         # Colors
         self.color_bg = (20, 20, 30)
@@ -173,7 +176,7 @@ class TalentTreeScreen:
         span_x = (max(xs) - min(xs)) or 1
         span_y = (max(ys) - min(ys)) or 1
 
-        avail_w = self.screen_width - 340   # leave room for the tooltip panel
+        avail_w = self.screen_width - 120
         avail_h = self.screen_height - self.top_margin - self.bottom_margin
 
         # Horizontal and vertical spacing are fitted INDEPENDENTLY. Using a
@@ -196,7 +199,7 @@ class TalentTreeScreen:
         # symmetric around zero.
         mid_x = (max(xs) + min(xs)) / 2
         mid_y = (max(ys) + min(ys)) / 2
-        self.center_x = (self.screen_width - 320) // 2 - int(mid_x * self.hex_spacing_x)
+        self.center_x = self.screen_width // 2 - int(mid_x * self.hex_spacing_x)
         self.center_y = (self.top_margin + (self.screen_height - self.bottom_margin)) // 2 \
             - int(mid_y * self.hex_spacing_y * 0.866)
 
@@ -247,9 +250,13 @@ class TalentTreeScreen:
         """Draw a talent's square (the name is kept for every caller)."""
         half = self._node_half()
         rect = pygame.Rect(int(center_x - half), int(center_y - half), half * 2, half * 2)
-        pygame.draw.rect(surface, color, rect, border_radius=5)
-        pygame.draw.rect(surface, border_color, rect, border_width, border_radius=5)
-    
+        kit.slot(surface, rect.inflate(8, 8), "velvet" if color != self.color_hex_locked else "steel")
+        if color == self.color_hex_available:
+            glow = pygame.Surface(rect.inflate(20, 20).size, pygame.SRCALPHA)
+            for i, a in enumerate((26, 44, 70)):
+                pygame.draw.rect(glow, (120, 180, 255, a), glow.get_rect().inflate(-4 * i, -4 * i), 3, border_radius=8)
+            surface.blit(glow, rect.inflate(20, 20))
+
     def _get_node_color(self, node, tree, available_points):
         """Determine hex color based on node state."""
         total_spent = tree.total_points_spent()
@@ -449,40 +456,34 @@ class TalentTreeScreen:
         title_text = f"{tree.spec_label} Talent Tree"
         if getattr(self.character, "locked_spec", None):
             title_text = f"{self.character.name} - {title_text}"
-        title = self.font_large.render(title_text, True, self.color_text)
-        surface.blit(title, (20, 10))
+        PANEL = pygame.Rect(8, 110, self.screen_width - 16, self.screen_height - 118)
+        kit.panel(surface, PANEL, "stone", 0.5)
+        kit.heading(self.renderer, surface, title_text, (22, 8), 25, wide=self.screen_width - 330)
 
-        # Back button
-        pygame.draw.rect(surface, (60, 40, 40), self.reset_button)
-        pygame.draw.rect(surface, (190, 130, 120), self.reset_button, 2)
-        reset_text = self.font_medium.render("Reset Talents", True, (250, 220, 210))
-        surface.blit(reset_text, reset_text.get_rect(center=self.reset_button.center))
+        draw = self.renderer
+        draw.draw_button(surface, self.reset_button, "Reset Talents", color=(200, 60, 50))
+        draw.draw_button(surface, self.back_button, "Back")
 
-        pygame.draw.rect(surface, (70, 60, 40), self.back_button)
-        pygame.draw.rect(surface, (200, 180, 120), self.back_button, 2)
-        back_text = self.font_medium.render("Back", True, (255, 240, 200))
-        surface.blit(back_text, back_text.get_rect(center=self.back_button.center))
-        
         # Draw available points counter
         points_text = self.font_medium.render(
             f"Points Available: {self.character.talent_points_available} / {self.character.level - 4}",
             True, self.color_text_cost
         )
-        surface.blit(points_text, (20, 40))
+        surface.blit(points_text, (24, 45))
         
         # Draw tier requirements
         tier_text = "Tier Requirements: " + " | ".join(
             f"T{t}:{r}" for t, r in sorted(tree.tier_requirements.items())
         )
         tier_surface = self.font_small.render(tier_text, True, (180, 180, 180))
-        surface.blit(tier_surface, (20, 65))
+        surface.blit(tier_surface, (points_text.get_width() + 50, 47))
 
         # Locked-tree notice, and the transient "can't spend here" message.
         if self.is_tree_locked(self.current_tree_id):
             note = self.font_small.render(
                 f"Locked to {self._locked_spec_label()}. You can look but not spend.",
                 True, (220, 160, 160))
-            surface.blit(note, (320, 42))
+            surface.blit(note, (self.screen_width - 24 - note.get_width(), 84))
         if self.lock_message:
             msg = self.font_medium.render(self.lock_message, True, (230, 120, 120))
             surface.blit(msg, (20, self.screen_height - 40))
@@ -490,33 +491,19 @@ class TalentTreeScreen:
         # Spec tabs - one per tree this character owns, showing points spent
         # in each so the player can see their build split at a glance.
         self.tab_rects = []
-        tab_x = 20
-        tab_y = 92
-        tab_h = 32
+        tab_x = 34
+        tab_y = 70
+        tab_h = 48
         for tree_id, t in self.character.talent_trees.items():
-            label = f"{t.spec_label} ({t.total_points_spent()})"
-            label_surface = self.font_medium.render(label, True, self.color_text)
-            tab_w = label_surface.get_width() + 24
-            rect = pygame.Rect(tab_x, tab_y, tab_w, tab_h)
-
-            active = (tree_id == self.current_tree_id)
-            locked = self.is_tree_locked(tree_id)
-            # Locked trees stay VIEWABLE (you should be able to read what a
-            # companion gave up) but are visibly greyed so it's obvious why
-            # clicking a talent does nothing.
-            if locked:
-                label = f"{t.spec_label} (locked)"
-                label_surface = self.font_medium.render(label, True, (130, 130, 140))
-                rect.width = label_surface.get_width() + 24
-                fill = (55, 45, 45) if active else (32, 30, 34)
-                border = (120, 100, 100) if active else (70, 65, 70)
-            else:
-                fill = (60, 90, 130) if active else (40, 40, 55)
-                border = (160, 200, 240) if active else (90, 90, 110)
-            pygame.draw.rect(surface, fill, rect)
-            pygame.draw.rect(surface, border, rect, 2)
-            surface.blit(label_surface, label_surface.get_rect(center=rect.center))
-
+            active, locked = tree_id == self.current_tree_id, self.is_tree_locked(tree_id)
+            # Locked trees stay VIEWABLE (you should be able to read what a companion gave up) but are visibly greyed, so
+            # it's obvious why clicking a talent does nothing.
+            label = f"{t.spec_label} (locked)" if locked else f"{t.spec_label} ({t.total_points_spent()})"
+            font = self.renderer.bold(14)
+            rect = pygame.Rect(tab_x, tab_y, font.size(label)[0] + 64, tab_h)
+            kit.tab(surface, rect, "leather", active)
+            self.renderer.draw_text_shadow(surface, label, (rect.centerx, rect.y + 28), font, center=True,
+                                           color=(150, 146, 146) if locked else (255, 244, 214) if active else kit.CREAM_DIM)
             self.tab_rects.append((tree_id, rect))
             # Advance by the rect's ACTUAL width - the locked label is longer
             # than the one tab_w was measured from, so using tab_w here would
@@ -530,7 +517,9 @@ class TalentTreeScreen:
                 connected = tree.get_node(connected_id)
                 if connected:
                     conn_x, conn_y = self._hex_to_screen(connected.hex_x, connected.hex_y)
-                    pygame.draw.line(surface, self.color_connection, (screen_x, screen_y), (conn_x, conn_y), 2)
+                    lit = node.points_spent > 0 and connected.points_spent > 0
+                    pygame.draw.line(surface, (10, 12, 22), (screen_x, screen_y + 1), (conn_x, conn_y + 1), 6)
+                    pygame.draw.line(surface, (240, 204, 120) if lit else (126, 112, 80), (screen_x, screen_y), (conn_x, conn_y), 2)
         
         # Draw hexes and talents
         icon_helper = getattr(self.state_manager, "icon_ui_helper", None) if self.state_manager else None
@@ -558,7 +547,10 @@ class TalentTreeScreen:
                     size=icon_size,
                 )
                 if icon_surface:
-                    icon_rect = icon_surface.get_rect(center=(screen_x, screen_y - 3))
+                    if hex_color == self.color_hex_locked and not node.points_spent:
+                        icon_surface = icon_surface.copy()
+                        icon_surface.fill((96, 96, 108, 255), special_flags=pygame.BLEND_RGBA_MULT)
+                    icon_rect = icon_surface.get_rect(center=(screen_x, screen_y))
                     surface.blit(icon_surface, icon_rect)
                     icon_drawn = True
 
@@ -572,10 +564,15 @@ class TalentTreeScreen:
                 surface.blit(name_text, name_rect)
             
             # Draw rank counter
-            rank_text = self.font_small.render(f"{node.points_spent}/{node.max_points}", True, self.color_text_cost)
-            rank_rect = rank_text.get_rect(center=(screen_x, screen_y + 8))
-            surface.blit(rank_text, rank_rect)
-        
+            words = f"{node.points_spent}/{node.max_points}"
+            ink = (255, 214, 110) if node.points_spent >= node.max_points else (150, 230, 140) if node.points_spent else (226, 220, 206)
+            font = self.renderer.bold(11)
+            chip = pygame.Rect(0, 0, font.size(words)[0] + 10, 16)
+            chip.center = (screen_x + self._node_half() - 8, screen_y + self._node_half())
+            pygame.draw.rect(surface, (10, 12, 24), chip, border_radius=4)
+            pygame.draw.rect(surface, ink if node.points_spent else (104, 90, 62), chip, 1, border_radius=4)
+            self.renderer.draw_text_shadow(surface, words, chip.center, font, color=ink, center=True)
+
         # Draw tooltip for selected node
         # Prefer the node under the cursor, falling back to the last clicked
         # one. Previously the tooltip only appeared after clicking, which
@@ -588,7 +585,7 @@ class TalentTreeScreen:
         footer = ("Left-Click: Spend Point | Right-Click: Refund | "
                   "Click a spec tab to switch trees | ESC or Back: Close")
         footer_text = self.font_small.render(footer, True, (150, 150, 150))
-        surface.blit(footer_text, (20, self.screen_height - 30))
+        surface.blit(footer_text, (self.screen_width - 24 - footer_text.get_width(), 88))
     
     def _wrap(self, text, max_width):
         """Word-wrap against this screen's own font_small, measured not guessed.
@@ -611,76 +608,30 @@ class TalentTreeScreen:
             lines.append(cur)
         return lines or [""]
 
-    #: A stored effect below this is a fraction (0.02 == 2%); at or above it
-    #: the value is already in display units (a crit effect of 5.0 is 5%).
-    #: Both conventions are live in data/talents/ and neither is going away,
-    #: so the tooltip has to read them rather than assume one.
-    _FRACTION_CEILING = 1.0
-
-    @staticmethod
-    def _effect_magnitudes(node):
-        """Distinct magnitudes among a node's numeric effects, in display
-        units. A talent that boosts five abilities by the same amount
-        (Shaman's Concussion) has ONE magnitude, not five."""
-        seen = set()
-        for value in (node.effects or {}).values():
-            if not isinstance(value, (int, float)) or not value:
+    def _row_of(self, line, ink, node):
+        """A line of the description. In 5/10/15% the rank you have is gold, and what you'd get next is as bright as the rest."""
+        from combat.talent_text import SLASHED
+        bits, at = [], 0
+        for m in SLASHED.finditer(line):
+            steps = m[0].rstrip("%").split("/")
+            if len(steps) != node.max_points:
                 continue
-            magnitude = abs(value)
-            if magnitude < TalentTreeScreen._FRACTION_CEILING:
-                magnitude *= 100
-            seen.add(round(magnitude, 2))
-        return sorted(seen)
-
-    def _rank_value_line(self, node):
-        """"Per rank: +2%   At 5/5: +10%" - computed from effects.
-
-        WHY THIS EXISTS. Kyle, 6 Nov, with a screenshot of Pyromancer's
-        Searing Flames showing "Ranks: 0/3" and "Increases the damage of
-        Lava Shard by 30%": "pyromancer is far from innocent lol".
-
-        The data was fine - 0.1 across 3 ranks, a 30% total. The WORDING was
-        the bug. 695 of the 1242 multi-rank talents that quote a percentage
-        state the FULL-RANK TOTAL as a bare number, and 514 state the
-        PER-RANK value and say "per rank". The split is perfect by heritage:
-        every vanilla class says "per rank", no CoA class does. A player who
-        learned the Shaman phrasing reads 30% on a 0/3 node as 30/60/90,
-        which is exactly what happened.
-
-        Rewriting 695 strings would fix it once and let it drift again. A
-        computed line is right for all 1242 and cannot go stale, so the
-        descriptions become flavour and this becomes the number.
-
-        Deliberately silent when it cannot be certain: a node with several
-        different magnitudes (a talent granting +5% damage AND +10% crit)
-        has no single honest "per rank" figure, and a single-rank node has
-        no per-rank distinction worth the line. Saying nothing beats saying
-        something averaged.
-        """
-        if (node.max_points or 1) < 2:
-            return ""
-        magnitudes = self._effect_magnitudes(node)
-        unit = "%"
-        if len(magnitudes) != 1:
-            # A PROC TALENT HAS NO EFFECT NUMBER TO READ (Lightning Overload's 11% lives in its proc), so the sentence's
-            # own "N% ... per rank" is used when it quotes exactly one (Kyle, 3 Dec 2026: "should state max rank % for
-            # some of these").
-            import re as _re
-            found = _re.findall(r"(\d+(?:\.\d+)?)(%?)(?:\s+\w+){0,3}?\s+per rank", node.description or "")
-            if len(found) != 1:
-                return ""
-            magnitudes, unit = [float(found[0][0])], found[0][1]
-
-        per_rank = magnitudes[0]
-        at_max = per_rank * node.max_points
-
-        def fmt(value):
-            return f"{round(value, 1):g}{unit}"
-
-        line = f"Per rank: {fmt(per_rank)}   At {node.max_points}/{node.max_points}: {fmt(at_max)}"
-        if node.points_spent:
-            line += f"   Now: {fmt(per_rank * node.points_spent)}"
-        return line
+            bits.append((line[at:m.start()], ink))
+            for i, one in enumerate(steps):
+                bits.append((one, kit.GILT if i == node.points_spent - 1 else (150, 156, 176) if node.points_spent and i < node.points_spent else ink))
+                if i < len(steps) - 1:
+                    bits.append(("/", (150, 156, 176)))
+            at = m.end() - (1 if m[0].endswith("%") else 0)
+        bits.append((line[at:], ink))
+        drawn = [self.font_small.render(t, True, c) for t, c in bits if t] or [self.font_small.render(" ", True, ink)]
+        if len(drawn) == 1:
+            return drawn[0]
+        out = pygame.Surface((sum(d.get_width() for d in drawn), drawn[0].get_height()), pygame.SRCALPHA)
+        x = 0
+        for d in drawn:
+            out.blit(d, (x, 0))
+            x += d.get_width()
+        return out
 
     def _taught_ability(self, node):
         """The skill this node teaches, at the rank this character would have it, or None for an ordinary talent."""
@@ -695,16 +646,11 @@ class TalentTreeScreen:
 
     def _draw_tooltip(self, surface, node, tree):
         """Draw a tooltip for the selected node."""
-        TOOLTIP_BODY_W = 420
-        tooltip_lines = [
-            f"{node.name}",
-            f"Tier {node.tier} | Ranks: {node.points_spent}/{node.max_points}",
-            f"Cost: {node.cost_per_point} point per rank",
-            "",
-        ]
-        # The description is the player-facing sentence and it is the ONLY place
-        # the talent's numbers belong. Wrapped against the real font rather than
-        # left as one line, same reason as every other tooltip in the game.
+        TOOLTIP_BODY_W = 360
+        ranks = f"Rank {node.points_spent} of {node.max_points}"
+        if (node.cost_per_point or 1) > 1:
+            ranks += f", {node.cost_per_point} points each"
+        tooltip_lines = [node.name, ranks]
         taught = self._taught_ability(node)
         if taught is not None:
             # THE SKILL ITSELF, with its cost, cooldown and numbers for this character (Kyle, 23 Dec 2026: "Also values. Like what % increase?").
@@ -713,49 +659,32 @@ class TalentTreeScreen:
             for line in taught.get_tooltip_lines(self.character)[1:]:
                 tooltip_lines.extend(self._wrap(line, TOOLTIP_BODY_W))
         else:
-            tooltip_lines.extend(self._wrap(node.description or "", TOOLTIP_BODY_W))
+            # said once, with every rank's number in it (combat/talent_text.py; Kyle, 24 Dec 2026, on Blood Craze giving its chance
+            # four times: "How can we deal with this redundancy")
+            from combat.talent_text import lines as talent_says
+            for line in talent_says(node, self.character):
+                tooltip_lines.extend(self._wrap(line, TOOLTIP_BODY_W))
+        required, current = tree.tier_requirements.get(node.tier, 0), tree.total_points_spent()
+        locked = current < required
+        if locked:
+            tooltip_lines.append(f"Needs {required} points in {tree.spec_label} ({current} spent)")
 
-        # ...and then the arithmetic, computed, because the sentence above
-        # cannot be trusted to say which number it is quoting. See
-        # _rank_value_line.
-        rank_line = self._rank_value_line(node)
-        if rank_line:
-            tooltip_lines.append(rank_line)
-        from combat.proc_text import talent_lines
-        for line in talent_lines(node, self.character):
-            tooltip_lines.extend(self._wrap(line, TOOLTIP_BODY_W))
-
-        # Add tier requirement info
-        required = tree.tier_requirements.get(node.tier, 0)
-        current = tree.total_points_spent()
-        if current < required:
-            tooltip_lines.append(f"[LOCKED] Requires {required} points in tree ({current}/{required})")
-        
-        # NO RAW EFFECT KEYS. Kyle, 2026-10-31: "for all of the talents we dont
-        # need the note portions of them visible to players... we dont need all
-        # the dev notes visible!" This used to dump node.effects straight into
-        # the tooltip, so Convection read "Reduces the Mana cost of your Shock
-        # spells by 6 per rank." and then repeated itself three times as
-        # "ability_shaman_earth_shock_cost: +6", which is an internal ability id
-        # and a sign convention (+6 meaning a 6-point REDUCTION) that means
-        # nothing to a player and contradicts the sentence above it. The
-        # description is the player-facing text and the effects dict is the
-        # implementation; only one of them belongs on screen.
-
-        # Render tooltip box
-        tooltip_texts = [self.font_small.render(line, True, self.color_text) for line in tooltip_lines]
-        max_width = max(t.get_width() for t in tooltip_texts) + 20
-        total_height = sum(t.get_height() for t in tooltip_texts) + 20
-        
-        tooltip_x = min(self.screen_width - max_width - 10, 400)
-        tooltip_y = 100
-        
-        # Draw background box
-        pygame.draw.rect(surface, (40, 40, 60), (tooltip_x, tooltip_y, max_width, total_height))
-        pygame.draw.rect(surface, self.color_hex_border, (tooltip_x, tooltip_y, max_width, total_height), 2)
-        
-        # Draw text
-        y = tooltip_y + 10
-        for text_surface in tooltip_texts:
-            surface.blit(text_surface, (tooltip_x + 10, y))
+        # beside the talent it's about, on whichever side has room, so the tree stays in view (24 Dec 2026: it used to lie across
+        # the middle of the tree wherever you pointed)
+        title = self.renderer.bold(16)
+        texts = [title.render(tooltip_lines[0], True, kit.GILT)]
+        rows = tooltip_lines[1:]
+        texts += [self._row_of(line, kit.WARN if locked and n == len(rows) - 1 else kit.CREAM_DIM if n == 0 else kit.CREAM, node)
+                  for n, line in enumerate(rows)]
+        box = pygame.Rect(0, 0, max(t.get_width() for t in texts) + 26, sum(t.get_height() for t in texts) + 22)
+        x, y = self._hex_to_screen(node.hex_x, node.hex_y)
+        gap = self._node_half() + 14
+        box.topleft = (x + gap, y - 30)
+        if box.right > self.screen_width - 12:
+            box.right = x - gap
+        box.clamp_ip(pygame.Rect(12, 12, self.screen_width - 24, self.screen_height - 24))
+        kit.tip(self.renderer, surface, box)
+        y = box.y + 10
+        for text_surface in texts:
+            surface.blit(text_surface, (box.x + 13, y))
             y += text_surface.get_height()

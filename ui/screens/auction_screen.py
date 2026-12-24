@@ -14,7 +14,7 @@ import pygame
 
 from config import SCREEN_HEIGHT, SCREEN_WIDTH
 from core.game_states import GameState
-from ui import theme
+from ui import kit, theme
 from ui.market_widgets import (RARITY_COLOUR, Button, CheckBox, Dropdown, MoneyBox, TextBox, draw_coins,
                                draw_icon, draw_tooltip, good_lines, ui_icon)
 from ui.screens.base_screen import BaseScreen
@@ -226,7 +226,7 @@ class AuctionScreen(BaseScreen):
         out = []
         x = WIN.x + 20
         for key, label in (("browse", "Browse"), ("bids", "Bids"), ("auctions", "Auctions")):
-            out.append((key, label, pygame.Rect(x, WIN.bottom + 2, 120, 32)))
+            out.append((key, label, pygame.Rect(x, WIN.bottom + 18, 130, 34)))
             x += 126
         return out
 
@@ -527,19 +527,14 @@ class AuctionScreen(BaseScreen):
                 bg.fill(theme.SCREEN_BG)
             self._bg[key] = bg
         screen.blit(bg, (0, 0))
-        veil = pygame.Surface((WIN.width, WIN.height), pygame.SRCALPHA)
-        veil.fill((14, 12, 18, 218))
-        screen.blit(veil, WIN.topleft)
-        pygame.draw.rect(screen, theme.FRAME, WIN, 2)
-        pygame.draw.rect(screen, theme.FRAME_INNER, WIN.inflate(-6, -6), 1)
+        kit.panel(screen, WIN.inflate(40, 28), "counter", 0.44)
 
     def render(self, screen):
         self._hover = None
         self._background(screen)
         m = self.market
         title = MARKETS[self.market_id]["name"]
-        self.renderer.draw_text(screen, title, (WIN.centerx, WIN.y + 8), size="large", color=theme.TEXT_HEADING,
-                                center=True)
+        kit.heading(self.renderer, screen, title, (WIN.x + 56, WIN.y + 9), 25)
         screen.blit(ui_icon("gavel", 34), (WIN.x + 14, WIN.y + 8))
         news = [n for n in m.news if n["market"] == self.market_id]
         who = getattr(self.auctioneer, "name", None)
@@ -550,16 +545,13 @@ class AuctionScreen(BaseScreen):
                                 (WIN.centerx, WIN.y + 44), size="small", color=theme.TEXT_DIM, center=True)
         for key, label, r in self._tab_rects():
             on = key == self.tab
-            self.renderer.draw_vgradient(screen, r, (60, 52, 40) if on else theme.BTN_TOP, theme.BTN_BOTTOM)
-            pygame.draw.rect(screen, theme.FRAME_SELECTED if on else theme.FRAME, r, 2)
             n = ""
             if key == "bids":
                 n = f" ({len(m.bids(self.market_id))})" if m.bids(self.market_id) else ""
             if key == "auctions":
                 k = len(m.my_auctions(self.market_id))
                 n = f" ({k})" if k else ""
-            self.renderer.draw_text(screen, label + n, (r.centerx, r.y + 7), color=theme.TEXT if on else
-                                    theme.TEXT_DIM, center=True)
+            kit.leather(self.renderer, screen, r, label + n, on, size=14)
         if self.tab == "browse":
             self._render_browse(screen)
         elif self.tab == "bids":
@@ -638,7 +630,7 @@ class AuctionScreen(BaseScreen):
             on = (cat == "__fav__" and self.favs.checked) or (cat == self.cat and sub == self.sub)
             hover = rr.collidepoint(pygame.mouse.get_pos())
             if on or hover:
-                pygame.draw.rect(screen, (70, 58, 34) if on else (40, 37, 46), rr)
+                pygame.draw.rect(screen, (56, 66, 100) if on else (34, 42, 66), rr, border_radius=4)
             x = tr.x + 10 + depth * 16
             if cat == "__fav__":
                 screen.blit(ui_icon("star", 16), (x, y + 3))
@@ -672,10 +664,11 @@ class AuctionScreen(BaseScreen):
             rr = self._row_rect(i)
             sel = (a.id == self.selected) if self.tab != "auctions" else (a.id == self.mine_selected)
             if sel:
-                pygame.draw.rect(screen, (74, 60, 30), rr)
-                pygame.draw.rect(screen, theme.FRAME_SELECTED, rr, 1)
+                kit.row(screen, rr, True)
             elif rr.collidepoint(mouse):
-                pygame.draw.rect(screen, (36, 33, 42), rr)
+                kit.row(screen, rr, hot=True)
+            elif i % 2:
+                pygame.draw.rect(screen, (22, 28, 47), rr.inflate(-6, 0))
             if a.fat or a.mine or (a.seller_id or "").startswith("recruit:"):
                 pass
             for k, _l, x, w in cols:
@@ -753,8 +746,7 @@ class AuctionScreen(BaseScreen):
         for i in range(28):
             j = i + self.bag_scroll * 7
             rr = self._bag_rect(i)
-            pygame.draw.rect(screen, (16, 15, 20), rr)
-            pygame.draw.rect(screen, theme.FRAME_INNER, rr, 1)
+            kit.slot(screen, rr, "leather")
             if j < len(goods):
                 obj = goods[j]
                 rar = C.rarity_of(G.pack(obj))
@@ -804,10 +796,7 @@ class AuctionScreen(BaseScreen):
         r.draw_text(screen, "Duration", (sx, sy + 401), size="small", color=theme.TEXT_DIM)
         for d, rr in self._duration_rects():
             on = d == self.duration
-            pygame.draw.rect(screen, (70, 58, 34) if on else (20, 19, 24), rr)
-            pygame.draw.rect(screen, theme.FRAME_SELECTED if on else theme.FRAME_INNER, rr, 1)
-            r.draw_text(screen, f"{d} hours", (rr.centerx, rr.y + 5), size="small", center=True,
-                        color=theme.TEXT if on else theme.TEXT_DIM)
+            kit.leather(r, screen, rr, f"{d} hours", on)
         r.draw_text(screen, "Deposit", (sx, sy + 430), size="small", color=theme.TEXT_DIM)
         if nums:
             draw_coins(r, screen, nums[3], (sx + 96, sy + 430))

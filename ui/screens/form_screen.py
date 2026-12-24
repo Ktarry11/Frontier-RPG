@@ -11,6 +11,7 @@ nothing elsewhere in the engine calls revert_form() automatically.
 import pygame
 from ui.screens.base_screen import BaseScreen
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD, COLOR_GREEN, COLOR_RED, COLOR_DARK_GRAY
+from ui import kit
 from ui import backdrops as _bd
 
 
@@ -46,12 +47,13 @@ class FormScreen(BaseScreen):
 
     def render(self, screen):
         _bd.fill(screen, "wilds", (15, 15, 20))
+        kit.panel(screen, pygame.Rect(8, 8, SCREEN_WIDTH - 16, SCREEN_HEIGHT - 16), "case", 0.5, clasp=False, sheer=60)
         char = self.character or getattr(self.state_manager, "player", None)
 
-        self.renderer.draw_text(screen, "Shapeshift Forms", (40, 30), size="large", color=COLOR_GOLD)
+        kit.heading(self.renderer, screen, "Shapeshift Forms", (40, 28))
         self.renderer.draw_text(
             screen, "Esc to go back. A form stays on across fights until you change it.",
-            (40, 65), font_size=14, color=COLOR_DARK_GRAY)
+            (40, 65), font_size=14, color=kit.CREAM_DIM)
 
         if char is None:
             self.renderer.draw_text(screen, "No character selected.", (40, 100), color=COLOR_RED)
@@ -74,8 +76,7 @@ class FormScreen(BaseScreen):
         base_rect = pygame.Rect(40, y, SCREEN_WIDTH - 80, 50)
         is_base = char.current_form is None
         bg, border = ((60, 50, 20), COLOR_GOLD) if is_base else ((28, 28, 36), COLOR_WHITE)
-        pygame.draw.rect(screen, bg, base_rect)
-        pygame.draw.rect(screen, border, base_rect, 2 if is_base else 1)
+        kit.plate(screen, base_rect, bg, border, 2 if is_base else 1)
         self.renderer.draw_text(screen, "Normal Form (Mana)", (base_rect.x + 15, base_rect.y + 8),
                                 color=COLOR_WHITE, font_size=16)
         if is_base:
@@ -99,14 +100,13 @@ class FormScreen(BaseScreen):
             else:
                 bg, border = (18, 18, 18), (50, 50, 50)
 
-            pygame.draw.rect(screen, bg, rect)
-            pygame.draw.rect(screen, border, rect, 2 if is_current else 1)
+            kit.plate(screen, rect, bg, border, 2 if is_current else 1)
 
             name_color = COLOR_WHITE if unlocked else (100, 100, 100)
             self.renderer.draw_text(screen, form["name"], (rect.x + 15, rect.y + 8),
                                     color=name_color, font_size=16)
             self.renderer.draw_text(screen, form["description"], (rect.x + 15, rect.y + 32),
-                                    color=COLOR_DARK_GRAY, font_size=12)
+                                    color=kit.CREAM_DIM, font_size=12)
 
             if not unlocked:
                 self.renderer.draw_text(screen, f"Requires level {form['level_req']}",

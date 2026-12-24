@@ -9,7 +9,7 @@ import pygame
 
 from config import SCREEN_HEIGHT, SCREEN_WIDTH
 from core.game_states import GameState
-from ui import theme
+from ui import kit, theme
 from ui.market_widgets import (RARITY_COLOUR, Button, Dropdown, TextBox, draw_coins, draw_icon, draw_tooltip,
                                good_lines, ui_icon)
 from ui.screens.auction_screen import _qty
@@ -40,7 +40,7 @@ class MailScreen(BaseScreen):
         self.return_btn = Button((WIN.right - 142, WIN.bottom - 52, 126, 34), "Return")
         self.prev_btn = Button((WIN.x + 16, WIN.bottom - 52, 90, 34), "Prev")
         self.next_btn = Button((WIN.x + 346, WIN.bottom - 52, 90, 34), "Next")
-        self.close_btn = Button((WIN.right - 110, WIN.y + 10, 94, 30), "Close")
+        self.close_btn = Button((WIN.right - 46, WIN.y + 4, 44, 46), "Close")
         # send
         sx, sy = WIN.x + 20, WIN.y + 90
         self.to = Dropdown((sx + 80, sy, 260, 26), [("Nobody to send to", None, None)])
@@ -131,9 +131,9 @@ class MailScreen(BaseScreen):
         return pygame.Rect(WIN.x + 470 + c * 58, WIN.y + 430 + r * 58, 52, 52)
 
     def _tab_rects(self):
-        return [("inbox", "Inbox", pygame.Rect(WIN.x + 20, WIN.bottom + 2, 120, 32)),
-                ("send", "Send Mail", pygame.Rect(WIN.x + 146, WIN.bottom + 2, 120, 32)),
-                ("friends", "Friends", pygame.Rect(WIN.x + 272, WIN.bottom + 2, 120, 32))]
+        return [("inbox", "Inbox", pygame.Rect(WIN.x + 20, WIN.bottom + 18, 122, 34)),
+                ("send", "Send Mail", pygame.Rect(WIN.x + 146, WIN.bottom + 18, 122, 34)),
+                ("friends", "Friends", pygame.Rect(WIN.x + 272, WIN.bottom + 18, 122, 34))]
 
     def _bag_rect(self, i):
         c, r = i % 8, i // 8
@@ -332,25 +332,17 @@ class MailScreen(BaseScreen):
                 self._bg = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT))
                 self._bg.fill(theme.SCREEN_BG)
         screen.blit(self._bg, (0, 0))
-        veil = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
-        veil.fill((10, 9, 13, 150))
-        screen.blit(veil, (0, 0))
-        panel = pygame.Surface(WIN.size, pygame.SRCALPHA)
-        panel.fill((16, 14, 20, 232))
-        screen.blit(panel, WIN.topleft)
-        pygame.draw.rect(screen, theme.FRAME, WIN, 2)
+        kit.panel(screen, WIN.inflate(44, 32), "case", 0.6)
         r = self.renderer
         screen.blit(ui_icon("mail_flag_up" if self.box.unread(self.now) else "mail_flag_down", 34),
                     (WIN.x + 14, WIN.y + 8))
-        r.draw_text(screen, "Mailbox", (WIN.x + 56, WIN.y + 10), size="large", color=theme.TEXT_HEADING)
-        self.close_btn.draw(r, screen)
+        kit.heading(r, screen, "Mailbox", (WIN.x + 58, WIN.y + 9), 26)
+        if not kit.seal(screen, self.close_btn.rect):
+            self.close_btn.draw(r, screen)
         for key, label, rr in self._tab_rects():
             on = key == self.tab
-            r.draw_vgradient(screen, rr, (60, 52, 40) if on else theme.BTN_TOP, theme.BTN_BOTTOM)
-            pygame.draw.rect(screen, theme.FRAME_SELECTED if on else theme.FRAME, rr, 2)
             n = self.box.unread(self.now) if key == "inbox" else 0
-            r.draw_text(screen, label + (f" ({n})" if n else ""), (rr.centerx, rr.y + 7), center=True,
-                        color=theme.TEXT if on else theme.TEXT_DIM)
+            kit.leather(r, screen, rr, label + (f" ({n})" if n else ""), on, size=14)
         if self.tab == "inbox":
             self._render_inbox(screen)
         elif self.tab == "friends":
@@ -376,9 +368,7 @@ class MailScreen(BaseScreen):
         for i, x in enumerate(shown):
             rr = self._row_rect(i)
             sel = x.id == self.open_id
-            r.draw_panel(screen, rr, selected=sel, inset=not sel, studs=False)
-            if rr.collidepoint(mouse) and not sel:
-                pygame.draw.rect(screen, theme.FRAME_SELECTED, rr, 1)
+            kit.row(screen, rr, sel, rr.collidepoint(mouse))
             screen.blit(ui_icon(x.icon, 46), (rr.x + 8, rr.y + 9))
             col = theme.TEXT if not x.read else theme.TEXT_DIM
             r.draw_text(screen, r.truncate(str(x.sender), 230, size="normal"), (rr.x + 64, rr.y + 8),
@@ -411,14 +401,19 @@ class MailScreen(BaseScreen):
         r.draw_text(screen, "Subject", (lx, WIN.y + 90), size="small", color=theme.TEXT_DIM)
         r.draw_text(screen, r.truncate(cur.subject, WIN.right - lx - 90, size="normal"), (lx + 64, WIN.y + 88))
         page = pygame.Rect(lx, WIN.y + 120, WIN.right - 16 - lx, 240)
-        r.draw_vgradient(screen, page, (64, 54, 38), (44, 37, 27))
-        pygame.draw.rect(screen, theme.FRAME_INNER, page, 1)
-        y = page.y + 12
-        for para in str(cur.body or "").split("\n"):
-            for line in r.wrap_text(para, page.width - 28):
-                r.draw_text(screen, line, (page.x + 14, y), color=(236, 224, 196))
-                y += 20
-            y += 4
+        from ui import book
+        sheet = self._sheet = getattr(self, "_sheet", None) or book.paper(page.size, 2)
+        screen.blit(sheet, page)
+        for size, step in ((14, 20), (13, 18), (12, 16), (11, 14), (10, 13)):          # a long letter's written smaller
+            laid = []
+            for para in str(cur.body or "").split("\n"):
+                laid += [(line, step) for line in r.wrap_text(para, page.width - 44, font_size=size)] if para.strip() else [("", step // 2)]
+            if sum(h for _t, h in laid) <= page.height - 28:
+                break
+        y = page.y + 16
+        for line, h in laid:
+            r.draw_text(screen, line, (page.x + 22, y), color=book.INK, font_size=size)
+            y += h
         # money
         if cur.cod and cur.goods:
             r.draw_text(screen, "Cash on delivery", (lx, WIN.y + 384), color=theme.WARN)
@@ -467,8 +462,7 @@ class MailScreen(BaseScreen):
                     color=theme.TEXT_DIM)
         for i in range(MAX_ATTACH):
             rr = self._attach_rect(i)
-            pygame.draw.rect(screen, (16, 15, 20), rr)
-            pygame.draw.rect(screen, theme.FRAME_INNER, rr, 1)
+            kit.slot(screen, rr, "leather")
             if i < len(self.attach):
                 g = self.attach[i]
                 draw_icon(screen, self.icons, (g["kind"], g["data"].get("icon_id") or "",
@@ -501,8 +495,7 @@ class MailScreen(BaseScreen):
             rr = self._bag_rect(i)
             if rr.bottom > WIN.bottom - 60:
                 break
-            pygame.draw.rect(screen, (16, 15, 20), rr)
-            pygame.draw.rect(screen, theme.FRAME_INNER, rr, 1)
+            kit.slot(screen, rr, "leather")
             if j < len(goods):
                 obj = goods[j]
                 good = G.pack(obj)
@@ -607,9 +600,7 @@ class MailScreen(BaseScreen):
         for i, (b, rec) in enumerate(shown):
             rr = self._friend_row(i)
             sel = b.rid == self.friend_id
-            r.draw_panel(screen, rr, selected=sel, inset=not sel, studs=False)
-            if rr.collidepoint(mouse) and not sel:
-                pygame.draw.rect(screen, theme.FRAME_SELECTED, rr, 1)
+            kit.row(screen, rr, sel, rr.collidepoint(mouse))
             try:
                 from ui.recruit_portrait import get_recruit_portrait
                 pic = get_recruit_portrait(rec.recruit_id, 52)

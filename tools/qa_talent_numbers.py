@@ -40,6 +40,7 @@ def walk(o, where, bad, name=""):
 def main():
     from entities.character import Character
     from combat.proc_text import talent_lines
+    from combat.talent_text import lines as says
     bad, n, said = [], 0, 0
     for path in sorted((ROOT / "data").rglob("*.json")):
         text = path.read_text(encoding="utf-8")
@@ -50,6 +51,11 @@ def main():
         c = Character("Hero", cls, 60)
         for tid, tree in c.talent_trees.items():
             for node in (tree.nodes.values() if hasattr(tree.nodes, "values") else tree.nodes):
+                # said once (Kyle, 24 Dec 2026, on Blood Craze: "How can we deal with this redundancy"): never "per rank" beside the
+                # ladder of ranks, and never the same chance twice
+                told = " ".join(says(node, c))
+                if re.search(r"per rank", told) or len(re.findall(r"% chance", told)) > 1:
+                    bad.append(f"{tid} {node.name} says it twice: {told}")
                 if not isinstance(node.proc, dict):
                     continue
                 n += 1

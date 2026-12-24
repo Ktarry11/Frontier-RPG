@@ -19,14 +19,17 @@ from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.scrollbar import ScrollBar, GUTTER
 from ui import backdrops as _bd
+from ui import kit
 
-TOP = 190
-CARD_W, CARD_H, CARD_GAP = 590, 80, 8
+TOP = 192
+CARD_W, CARD_H, CARD_GAP = 586, 80, 7
 COLS = 2
 FILTERS = (("all", "All"), ("learned", "Learned"), ("missing", "Missing"))
-LEFT = 30
-GREY, DIM, GREEN, RED, GOLD = (170, 170, 180), (95, 95, 105), (140, 220, 160), (240, 160, 140), (230, 200, 120)
-RARITY = {"legendary": (255, 128, 0), "common": (235, 235, 235), "uncommon": (30, 255, 0), "rare": (0, 112, 221), "epic": (163, 53, 238)}
+LEFT = 42
+#: the case it's all kept in
+CASE = pygame.Rect(6, 122, SCREEN_WIDTH - 12, SCREEN_HEIGHT - 128)
+GREY, DIM, GREEN, RED, GOLD = (214, 198, 172), (150, 134, 116), (140, 220, 160), (240, 160, 140), (230, 200, 120)
+RARITY = {"legendary": (255, 128, 0), "common": (235, 235, 235), "uncommon": (30, 255, 0), "rare": (80, 160, 255), "epic": (198, 110, 255)}
 
 
 def _hours(h):
@@ -48,7 +51,8 @@ class CollectionScreen(BaseScreen):
         self.scroll = 0
         self.bar = ScrollBar()
         self.message, self.message_ok = "", True
-        self.close_rect = pygame.Rect(SCREEN_WIDTH - 130, 20, 110, 46)
+        self.close_rect = pygame.Rect(SCREEN_WIDTH - 60, 10, 46, 48)
+        self._plates = {}
         self.tab_rects = []
         self.filter_rects = []
         self.filter = "all"
@@ -421,43 +425,48 @@ class CollectionScreen(BaseScreen):
         _bd.fill(screen, "menu_archive", (10, 10, 16))
         memo = self._summary()
         have, n_all = memo["have"], memo["everything"]
-        self.renderer.draw_text(screen, "COLLECTION", (LEFT, 20), size="large", color=COLOR_GOLD)
+        kit.panel(screen, CASE, "case")
+        r = kit.heading(self.renderer, screen, "Collection", (22, 18))
         if self.tab == "achievement":
             from world import achievements as A
             got, of = memo["score"] or A.score()
-            self.renderer.draw_text(screen, f"Shared by every character on this install.  Achievement score: {got:,} "
-                                            f"of {of:,}.", (LEFT, 66), color=GOLD)
+            said, ink = f"Shared by every character on this install.  Achievement score: {got:,} of {of:,}.", kit.GILT
         else:
-            self.renderer.draw_text(screen, f"Shared by every character on this install.  {have} of {n_all} "
-                                            f"learned.", (LEFT, 66),
-                                    color=GREY)
+            said, ink = f"Shared by every character on this install.  {have} of {n_all} learned.", kit.CREAM_DIM
+        self.renderer.draw_text(screen, said, (r.right + 24, 29), color=ink)
+        mouse, font = pygame.mouse.get_pos(), self.renderer.bold(13)
         self.filter_rects = []
         fx = LEFT
         for key, label in FILTERS:
-            r = pygame.Rect(fx, 146, 110, 32)
-            self.renderer.draw_button(screen, r, label, color=(70, 90, 130) if key == self.filter else (36, 40, 56))
+            r = pygame.Rect(fx, 152, 92, 28)
+            on = key == self.filter
+            kit.button(screen, r, "lea_on" if on else "lea_hot" if r.collidepoint(mouse) else "lea")
+            self.renderer.draw_text_shadow(screen, label, (r.centerx, r.centery - 1), font, color=(255, 246, 220) if on else kit.CREAM, center=True)
             self.filter_rects.append((r, key))
-            fx += 118
-        box = pygame.Rect(fx + 12, 146, 360, 32)
-        self.renderer.draw_rect(screen, box, (22, 22, 30))
-        self.renderer.draw_rect(screen, box, (90, 90, 110), fill=False)
+            fx += 98
+        box = pygame.Rect(fx + 12, 152, 360, 28)
+        pygame.draw.rect(screen, (22, 13, 12), box, border_radius=4)
+        pygame.draw.rect(screen, (150, 112, 62), box, 1, border_radius=4)
         self.renderer.draw_text(screen, (self.search + "_") if self.search else "Type to search...",
-                                (box.x + 10, box.y + 6), color=COLOR_WHITE if self.search else DIM)
-        self.renderer.draw_button(screen, self.close_rect, "Close (U)")
+                                (box.x + 10, box.y + 4), color=COLOR_WHITE if self.search else kit.CREAM_DIM)
+        if not kit.seal(screen, self.close_rect):
+            self.renderer.draw_button(screen, self.close_rect, "X")
 
         self.tab_rects = []
-        x = LEFT
-        tab_w = min(186, (SCREEN_WIDTH - 2 * LEFT) // len(C.TABS) - 6)
+        x = 20
+        tab_w = (SCREEN_WIDTH - 40) // len(C.TABS) - 4
         for tab, label in C.TABS:
             n, total = memo["counts"][tab]
-            rect = pygame.Rect(x, 98, tab_w, 38)
+            on = tab == self.tab
+            rect = pygame.Rect(x, 74, tab_w, 56)
+            kit.tab(screen, rect, "leather", on)
             text = f"{label} {n}/{total}"
-            if self.renderer.font_normal.size(text)[0] > tab_w - 6:
+            if font.size(text)[0] > tab_w - 20:
                 text = f"{label} {n}"       # "Achievements 274/1248" ran past its tab; the header has the score
-            self.renderer.draw_button(screen, rect, text,
-                                      color=(70, 90, 130) if tab == self.tab else (36, 40, 56))
+            self.renderer.draw_text_shadow(screen, text, (rect.centerx, rect.y + 27), font,
+                                           color=(255, 244, 214) if on or rect.collidepoint(mouse) else kit.CREAM_DIM, center=True)
             self.tab_rects.append((rect, tab))
-            x += tab_w + 6
+            x += tab_w + 4
 
         top = TOP
         self.cat_rects = []
@@ -467,16 +476,18 @@ class CollectionScreen(BaseScreen):
             # two rows when they don't fit on one, so no category runs off the screen
             cx, cy = LEFT, TOP - 2
             for cat in ["All"] + A.CATS:
-                w = self.renderer._get_font(font_size=14).size(cat)[0] + 22
+                w = self.renderer.bold(12).size(cat)[0] + 22
                 if cx + w > SCREEN_WIDTH - LEFT:
-                    cx, cy = LEFT, cy + 30
+                    cx, cy = LEFT, cy + 28
                 r = pygame.Rect(cx, cy, w, 26)
-                self.renderer.draw_button(screen, r, cat, color=(70, 90, 130) if cat == self.cat else (30, 34, 46))
+                kit.button(screen, r, "lea_on" if cat == self.cat else "lea_hot" if r.collidepoint(mouse) else "lea")
+                self.renderer.draw_text_shadow(screen, cat, (r.centerx, r.centery - 1), self.renderer.bold(12),
+                                               color=(255, 246, 220) if cat == self.cat else kit.CREAM, center=True)
                 self.cat_rects.append((r, cat))
-                cx += w + 6
-            top = cy + 34
+                cx += w + 3
+            top = cy + 31
         rows = memo["rows"]
-        per_page = ((SCREEN_HEIGHT - 60 - top) // (CARD_H + CARD_GAP)) * COLS
+        per_page = ((SCREEN_HEIGHT - 44 - top) // (CARD_H + CARD_GAP)) * COLS
         lines = (len(rows) + COLS - 1) // COLS
         visible_lines = per_page // COLS
         self.scroll = max(0, min(self.scroll, max(0, lines - visible_lines)))
@@ -493,8 +504,8 @@ class CollectionScreen(BaseScreen):
         self._hover_text(screen)
 
         if self.message:
-            for i, line in enumerate(self.renderer.wrap_text(self.message, SCREEN_WIDTH - 60)[:2]):
-                self.renderer.draw_text(screen, line, (LEFT, SCREEN_HEIGHT - 46 + i * 20),
+            for i, line in enumerate(self.renderer.wrap_text(self.message, SCREEN_WIDTH - 60)[:1]):
+                self.renderer.draw_text(screen, line, (LEFT + 20, 52 + i * 20),
                                         color=GREEN if self.message_ok else RED)
 
     def _hover_text(self, screen):
@@ -526,15 +537,20 @@ class CollectionScreen(BaseScreen):
         from world import collection as C
         known = C.learned(e["id"])
         line, colour, actions = self._status(e)
-        self.renderer.draw_rect(screen, rect, (28, 30, 40) if known else (18, 18, 24))
-        self.renderer.draw_rect(screen, rect, RARITY.get(e["rarity"], COLOR_WHITE) if known else (50, 50, 60),
-                                fill=False)
+        plate = self._plates.get((rect.size, known))
+        if plate is None:
+            plate = self._plates[(rect.size, known)] = pygame.Surface(rect.size, pygame.SRCALPHA)
+            pygame.draw.rect(plate, (16, 21, 40, 220) if known else (8, 10, 20, 170), plate.get_rect(), border_radius=6)
+            pygame.draw.rect(plate, (172, 138, 76, 255) if known else (84, 76, 60, 150), plate.get_rect(), 1, border_radius=6)
+        screen.blit(plate, rect.topleft)
+        if known:
+            pygame.draw.rect(screen, RARITY.get(e["rarity"], COLOR_WHITE), rect.inflate(-6, -6), 1, border_radius=4)
         icon = self._icon(e, 64)
         tx = rect.x + 12
         if icon is not None:
             if not known:
                 icon = icon.copy()
-                icon.fill((90, 90, 90, 255), special_flags=pygame.BLEND_RGBA_MULT)
+                icon.fill((120, 112, 108, 255), special_flags=pygame.BLEND_RGBA_MULT)
             screen.blit(icon, (rect.x + 12 + (64 - icon.get_width()) // 2, rect.y + (rect.height - icon.get_height()) // 2))
             tx = rect.x + 88
         bw = 0

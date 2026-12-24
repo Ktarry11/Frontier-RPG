@@ -33,6 +33,7 @@ from ui.coin_format import format_coins
 from config import SCREEN_WIDTH, SCREEN_HEIGHT
 from config import COLOR_WHITE, COLOR_GOLD, COLOR_GREEN, COLOR_RED, COLOR_DARK_GRAY
 from ui import backdrops as _bd
+from ui import kit
 
 
 class VendorScreen(BaseScreen):
@@ -115,7 +116,7 @@ class VendorScreen(BaseScreen):
         self.message_timer = 0.0
         self._plain_armed = False
 
-        self.PANEL_Y = 130
+        self.PANEL_Y = 158
         self.PANEL_HEIGHT = self.ITEM_ROW_HEIGHT * self.VISIBLE_ROWS
         self.VENDOR_PANEL_X = 40
         self.PANEL_WIDTH = 540
@@ -355,17 +356,10 @@ class VendorScreen(BaseScreen):
             return
         box, sort = self._controls_rects()
         on = self.usable_only
-        pygame.draw.rect(screen, (28, 28, 36), box)
-        pygame.draw.rect(screen, COLOR_GOLD if on else (150, 150, 160), box, 2)
-        if on:
-            pygame.draw.line(screen, COLOR_GOLD, (box.x + 4, box.centery), (box.x + 9, box.bottom - 5), 3)
-            pygame.draw.line(screen, COLOR_GOLD, (box.x + 9, box.bottom - 5), (box.right - 4, box.y + 4), 3)
+        kit.tick(screen, box, on)
         self.renderer.draw_text(screen, "Party can use", (box.right + 10, box.y - 1), size="small",
-                                color=COLOR_GOLD if on else (170, 170, 180))
-        pygame.draw.rect(screen, (26, 26, 33), sort, border_radius=14)
-        pygame.draw.rect(screen, (110, 100, 70), sort, 1, border_radius=14)
-        self.renderer.draw_text(screen, f"Sort: {'price' if self.sort_by == 'price' else 'level'}",
-                                (sort.x + 14, sort.y + 5), size="small", color=(210, 200, 170))
+                                color=kit.GILT if on else kit.CREAM_DIM)
+        kit.leather(self.renderer, screen, sort, f"Sort: {'price' if self.sort_by == 'price' else 'level'}")
 
     def _line_rects(self):
         """key -> rect for a lined shelf's switch, under the vendor panel."""
@@ -383,10 +377,7 @@ class VendorScreen(BaseScreen):
     def _draw_line_switch(self, screen):
         for key, (rect, text) in self._line_rects().items():
             active = key == getattr(self, "line", None)
-            pygame.draw.rect(screen, (70, 58, 24) if active else (26, 26, 33), rect, border_radius=15)
-            pygame.draw.rect(screen, COLOR_GOLD if active else (80, 80, 95), rect, 2 if active else 1, border_radius=15)
-            col = COLOR_GOLD if active else (175, 175, 185)
-            self.renderer.draw_text(screen, text, (rect.x + 14, rect.y + 6), size="small", color=col)
+            kit.leather(self.renderer, screen, rect, text, active)
 
     def _record_sale(self, item, qty=1):
         """Put what was just sold on the buyback list. Gear goes on as itself; a stack goes on as a
@@ -507,7 +498,7 @@ class VendorScreen(BaseScreen):
         rects = {}
         x = self.PLAYER_PANEL_X + 112  # clear of the "Your Items" header on the same line
         for key, label in self.SELL_FILTERS:
-            w = 10 + 8 * len(label) + 10
+            w = self.renderer.bold(12).size(label)[0] + 42
             rects[key] = pygame.Rect(x, self.PANEL_Y - self.TAB_HEIGHT - 4, w, self.TAB_HEIGHT)
             x += w + 4
         return rects
@@ -882,7 +873,7 @@ class VendorScreen(BaseScreen):
                            f"{format_coins(total)}.", COLOR_GREEN)
 
     def _get_plain_button_rect(self):
-        return pygame.Rect(SCREEN_WIDTH // 2 + 380, SCREEN_HEIGHT - 70, 230, 44)
+        return pygame.Rect(1000, 658, 240, 44)
 
     def _show_message(self, text, color):
         self.message = text
@@ -1081,44 +1072,46 @@ class VendorScreen(BaseScreen):
     def render(self, screen):
         self._want_cache = {}
         _bd.fill(screen, self._backdrop_key(), (18, 18, 26))
-        self._draw_type_badge(screen)
-
-        self.renderer.draw_text(screen, self.vendor.name, (SCREEN_WIDTH // 2 - 100, 20),
-                                size="large", color=COLOR_GOLD)
+        head = kit.heading(self.renderer, screen, self.vendor.name, (22, 8), 25, wide=560)
+        self._draw_type_badge(screen, head.right + 18)
         # the town's reputation discount, already in every price below (world/faction_manager.rep_price)
         if not self._barter():
             from world.faction_manager import discount_note
             note = discount_note()
             if note:
-                self.renderer.draw_text(screen, note, (SCREEN_WIDTH - 300, 50), size="small", color=(140, 220, 140))
+                self.renderer.draw_text(screen, note, (SCREEN_WIDTH - 260, 30), size="small", color=(140, 220, 140))
         from world.vendor_rotation import rotates, hours_left, clock_for
         if rotates(self.vendor):
             # Kyle, 17 Nov 2026: rotating stock "rewards returning to them", so say when to come back
             left = max(1, int(round(hours_left(clock_for(self.state_manager)))))
             self.renderer.draw_text(screen, f"New stock in {left} hour{'s' if left != 1 else ''}",
-                                    (SCREEN_WIDTH - 300, 28), size="small", color=(170, 150, 220))
+                                    (SCREEN_WIDTH - 260, 12), size="small", color=(170, 150, 220))
         if hasattr(self.vendor, "greeting") and self.vendor.greeting:
             # Wrapped, and the paragraph breaks joined. It was one draw_text call, so a greeting
             # with two paragraphs ran off the right of the screen with the newlines drawn as
             # boxes in the middle of it (seen 14 Nov 2026 on every shop rewritten in two parts).
             flat = " ".join(p.strip() for p in str(self.vendor.greeting).split("\n") if p.strip())
-            lines = self.renderer.wrap_text(f'"{flat}"', SCREEN_WIDTH - 100, size="small")
+            lines = self.renderer.wrap_text(f'"{flat}"', SCREEN_WIDTH - 110, size="small")
             if len(lines) > 2:
                 lines = lines[:2]
                 lines[1] = lines[1].rstrip(' "') + '..."'
             for n, line in enumerate(lines):
-                self.renderer.draw_text(screen, line, (50, 56 + n * 19), size="small",
-                                        color=(180, 180, 160))
+                self.renderer.draw_text(screen, line, (24, 44 + n * 18), size="small",
+                                        color=kit.CREAM_DIM)
+        for x in (self.VENDOR_PANEL_X, self.PLAYER_PANEL_X):
+            kit.panel(screen, pygame.Rect(x - 34, 82, self.PANEL_WIDTH + 68, 568), "counter", 0.62)
         currency_str = self.state_manager.get_party().get_currency_string()
         # bottom left, ABOVE the button row: the middle of the header row is where the shop's tabs go, and the button
         # row's left end is the quantity buttons whenever something that stacks is picked (they used to cover it)
-        self.renderer.draw_text(screen, f"Party gold: {currency_str}",
-                                (self.VENDOR_PANEL_X, SCREEN_HEIGHT - 108), color=COLOR_WHITE)
+        pic = kit.piece("purse", (22, 25))
+        if pic is not None:
+            screen.blit(pic, (self.VENDOR_PANEL_X + 296, 592))
+        self.renderer.draw_text_shadow(screen, currency_str, (self.VENDOR_PANEL_X + 326, 595), self.renderer.bold(15), color=kit.GILT)
         b = self._barter()
         if b and b.get("icon"):
             # what you're carrying of what they trade for, beside its picture
             art = self._ui_icon(b["icon"], 26)
-            y = SCREEN_HEIGHT - 138
+            y = 595
             if art is not None:
                 screen.blit(art, (self.VENDOR_PANEL_X, y - 4))
             self.renderer.draw_text(screen, f"{self._held_currency()} {b.get('name', b['currency'])}",
@@ -1142,7 +1135,7 @@ class VendorScreen(BaseScreen):
         if not shown:
             self.renderer.draw_text(screen, "Nothing sold here yet this session." if row_mode == "buyback"
                                     else "Nothing of this kind.", (self.VENDOR_PANEL_X + 14, self.PANEL_Y + 14),
-                                    size="small", color=(120, 120, 130))
+                                    size="small", color=kit.CREAM_DIM)
         self._draw_scrollbar(screen, self.VENDOR_PANEL_X, len(shown), self.scroll_vendor)
 
         self._draw_panel_header(screen, self.PLAYER_PANEL_X, "Your Items")
@@ -1154,85 +1147,52 @@ class VendorScreen(BaseScreen):
         if not player_stock:
             self.renderer.draw_text(screen, "Nothing here.",
                                     (self.PLAYER_PANEL_X + 14, self.PANEL_Y + 14),
-                                    size="small", color=(120, 120, 130))
+                                    size="small", color=kit.CREAM_DIM)
         self._draw_scrollbar(screen, self.PLAYER_PANEL_X, len(player_stock), self.scroll_player)
 
         buy_rect = self._get_buy_button_rect()
         sell_rect = self._get_sell_button_rect()
         close_rect = self._get_close_button_rect()
-
+        off = (90, 90, 90)
         buy_enabled = self.selected_vendor_item is not None
         sell_enabled = self.selected_player_item is not None
-
-        pygame.draw.rect(screen, (40, 70, 40) if buy_enabled else (30, 30, 30), buy_rect)
-        pygame.draw.rect(screen, COLOR_GREEN if buy_enabled else COLOR_DARK_GRAY, buy_rect, 2)
         # buyback takes the whole stack back at once, so it has no quantity buttons
         stackable = self._stackable(self.selected_vendor_item) and self.buy_filter != "buyback"
         buy_label = ("Buy back" if self.buy_filter == "buyback"
                      else f"Buy x{self.buy_qty}" if (stackable and self.buy_qty > 1) else "Buy")
-        self.renderer.draw_text(screen, buy_label, (buy_rect.x + 20, buy_rect.y + 10),
-                                color=COLOR_GREEN if buy_enabled else COLOR_DARK_GRAY)
+        self.renderer.draw_button(screen, buy_rect, buy_label, color=(60, 110, 60) if buy_enabled else off)
 
         # Quantity controls - only for something that stacks. Gear is always one.
         if stackable:
             q = self._qty_rects()
             for key, text in (("minus20", "-20"), ("minus5", "-5"), ("minus", "-"), ("plus", "+"),
                               ("plus5", "+5"), ("plus20", "+20")):
-                r = q[key]
-                pygame.draw.rect(screen, (40, 50, 60), r)
-                pygame.draw.rect(screen, (120, 140, 160), r, 2)
-                tw = self.renderer.font_normal.size(text)[0]
-                self.renderer.draw_text(screen, text, (r.centerx - tw // 2, r.y + 12),
-                                        color=(210, 220, 230))
+                kit.leather(self.renderer, screen, q[key], text, size=13)
             r = q["count"]
-            pygame.draw.rect(screen, (20, 20, 26), r)
-            pygame.draw.rect(screen, COLOR_GOLD, r, 1)
-            count = str(self.buy_qty)
-            tw = self.renderer.font_normal.size(count)[0]
-            self.renderer.draw_text(screen, count, (r.centerx - tw // 2, r.y + 12), color=COLOR_GOLD)
+            kit.field(screen, r, True)
+            self.renderer.draw_text_shadow(screen, str(self.buy_qty), r.center, self.renderer.bold(15), color=kit.GILT, center=True)
             total = self._unit_price(self.selected_vendor_item) * self.buy_qty
             afford = self.state_manager.get_party().copper >= total
             self.renderer.draw_text(screen, self._fmt(total), (q["total_x"], r.y + 12),
-                                    size="small", color=COLOR_GOLD if afford else COLOR_RED)
+                                    size="small", color=kit.GILT if afford else kit.WARN)
 
-        pygame.draw.rect(screen, (70, 40, 40) if sell_enabled else (30, 30, 30), sell_rect)
-        pygame.draw.rect(screen, COLOR_RED if sell_enabled else COLOR_DARK_GRAY, sell_rect, 2)
-        self.renderer.draw_text(screen, "Sell", (sell_rect.x + 20, sell_rect.y + 10),
-                                color=COLOR_RED if sell_enabled else COLOR_DARK_GRAY)
-
-        junk_rect = self._get_junk_button_rect()
-        has_junk = bool(self._junk_stacks()) and self.vendor.buys_from_player
-        pygame.draw.rect(screen, (60, 60, 60) if has_junk else (30, 30, 30), junk_rect)
-        pygame.draw.rect(screen, (180, 180, 180) if has_junk else COLOR_DARK_GRAY, junk_rect, 2)
-        self.renderer.draw_text(screen, "Sell Junk", (junk_rect.x + 18, junk_rect.y + 10),
-                                color=(200, 200, 200) if has_junk else COLOR_DARK_GRAY)
-
-        plain_rect = self._get_plain_button_rect()
-        has_plain = bool(self._plain_gear_stacks()) and self.vendor.buys_from_player
-        pygame.draw.rect(screen, (60, 60, 60) if has_plain else (30, 30, 30), plain_rect)
-        pygame.draw.rect(screen, (200, 200, 200) if has_plain else COLOR_DARK_GRAY, plain_rect, 2)
-        self.renderer.draw_text(screen, "Sell Greys & Whites", (plain_rect.x + 14, plain_rect.y + 10),
-                                color=(220, 220, 220) if has_plain else COLOR_DARK_GRAY)
+        self.renderer.draw_button(screen, sell_rect, "Sell", color=None if sell_enabled else off)
+        buys = self.vendor.buys_from_player
+        self.renderer.draw_button(screen, self._get_junk_button_rect(), "Sell Junk", color=None if buys and self._junk_stacks() else off)
+        self.renderer.draw_button(screen, self._get_plain_button_rect(), "Sell Greys & Whites",
+                                  color=None if buys and self._plain_gear_stacks() else off)
 
         box = self._auto_box_rect()
         on = getattr(self.state_manager.player, "auto_sell_junk", False)
-        pygame.draw.rect(screen, (28, 28, 36), box)
-        pygame.draw.rect(screen, COLOR_GOLD if on else (150, 150, 160), box, 2)
-        if on:
-            pygame.draw.line(screen, COLOR_GOLD, (box.x + 4, box.centery), (box.x + 9, box.bottom - 5), 3)
-            pygame.draw.line(screen, COLOR_GOLD, (box.x + 9, box.bottom - 5), (box.right - 4, box.y + 4), 3)
+        kit.tick(screen, box, on)
         self.renderer.draw_text(screen, "Auto-sell junk on open", (box.right + 10, box.y - 1),
-                                size="small", color=COLOR_GOLD if on else (170, 170, 180))
-
-        pygame.draw.rect(screen, (40, 40, 45), close_rect)
-        pygame.draw.rect(screen, COLOR_WHITE, close_rect, 2)
-        self.renderer.draw_text(screen, "Close (Esc)", (close_rect.x + 12, close_rect.y + 10),
-                                size="small", color=COLOR_WHITE)
+                                size="small", color=kit.GILT if on else kit.CREAM_DIM)
+        if not kit.seal(screen, close_rect):
+            self.renderer.draw_button(screen, close_rect, "X")
 
         if self.message:
-            self.renderer.draw_text(screen, self.message,
-                                    (SCREEN_WIDTH // 2 - 150, close_rect.y - 40),
-                                    color=self.message_color)
+            self.renderer.draw_text(screen, self.renderer.truncate(self.message, self.PANEL_WIDTH),
+                                    (self.PLAYER_PANEL_X, 595), color=self.message_color)
 
         if self.selected_vendor_item:
             self._render_tooltip(screen, self.selected_vendor_item,
@@ -1249,7 +1209,7 @@ class VendorScreen(BaseScreen):
                    "pedlar": (215, 175, 120), "apothecary": (130, 200, 140), "provisioner": (215, 180, 120),
                    "innkeeper": (215, 170, 110), "trade": (180, 175, 150), "general": (175, 175, 185)}
 
-    def _draw_type_badge(self, screen):
+    def _draw_type_badge(self, screen, x):
         """What kind of shop this is, a chip at the top left, and today's own piece when it's in."""
         from world import shops as _shops
         label = _shops.label(self.vendor) if hasattr(_shops, "label") else None
@@ -1258,7 +1218,7 @@ class VendorScreen(BaseScreen):
         col = self.TYPE_COLOUR.get(self.shop_type, (175, 175, 185))
         font = self.renderer._get_font("small")
         w = font.size(label)[0] + 24
-        chip = pygame.Rect(self.VENDOR_PANEL_X, 18, w, 24)
+        chip = pygame.Rect(x, 13, w, 24)
         pygame.draw.rect(screen, (22, 20, 18), chip, border_radius=12)
         pygame.draw.rect(screen, col, chip, 1, border_radius=12)
         self.renderer.draw_text(screen, label, (chip.x + 12, chip.y + 3), size="small", color=col)
@@ -1266,15 +1226,12 @@ class VendorScreen(BaseScreen):
                         and self._stock_left(i) != 0), None)
         if special is not None:
             text = f"In today: {special.name}"
-            if chip.right + 12 + font.size(text)[0] < SCREEN_WIDTH // 2 - 110:
+            if chip.right + 12 + font.size(text)[0] < SCREEN_WIDTH - 280:
                 self.renderer.draw_text(screen, text, (chip.right + 12, chip.y + 3), size="small",
                                         color=(110, 160, 235))
 
     def _draw_panel_header(self, screen, x, label):
-        panel_rect = pygame.Rect(x, self.PANEL_Y, self.PANEL_WIDTH, self.PANEL_HEIGHT)
-        pygame.draw.rect(screen, (28, 28, 36), panel_rect)
-        pygame.draw.rect(screen, (70, 70, 85), panel_rect, 2)
-        self.renderer.draw_text(screen, label, (x, self.PANEL_Y - 26), color=COLOR_GOLD)
+        self.renderer.draw_text_shadow(screen, label, (x, self.PANEL_Y - 25), self.renderer.bold(15), color=kit.GILT)
 
     def _ui_icon(self, name, size):
         from ui.sprite_loader import get_icon_sprite
@@ -1286,28 +1243,25 @@ class VendorScreen(BaseScreen):
         for key, label in self.BUY_FILTERS:
             rect = self._buy_tab_rects()[key]
             active = key == self.buy_filter
-            pygame.draw.rect(screen, (58, 50, 26) if active else (26, 26, 33), rect, border_radius=4)
+            kit.slot(screen, rect, "brass" if active else "oak", active)
             # the All tab wears the shelf's own currency (the Frontier Mark, or a Waymark at a Callboard Quartermaster)
             all_icon = (self._barter() or {}).get("icon") or "frontier_mark"
-            art = self._ui_icon(all_icon if key == "all" else f"vendor_tab_{key}", rect.width - 6)
+            art = self._ui_icon(all_icon if key == "all" else f"vendor_tab_{key}", rect.width - 10)
             if art is not None:
                 if not active:
                     art = art.copy()
                     art.set_alpha(150)
-                screen.blit(art, (rect.x + 3, rect.y + 3))
+                screen.blit(art, (rect.x + 5, rect.y + 5))
             else:
                 self.renderer.draw_text(screen, label[:2], (rect.x + 6, rect.y + 9), size="small",
                                         color=COLOR_GOLD if active else (170, 170, 180))
-            pygame.draw.rect(screen, COLOR_GOLD if active else (70, 70, 85), rect, 2 if active else 1,
-                             border_radius=4)
             if rect.collidepoint(mouse):
                 hover = (label, rect)
         if hover:
             label, rect = hover
             w = self.renderer._get_font("small").size(label)[0] + 12
             tip = pygame.Rect(rect.centerx - w // 2, rect.bottom + 4, w, 20)
-            pygame.draw.rect(screen, (12, 12, 18), tip, border_radius=3)
-            pygame.draw.rect(screen, COLOR_GOLD, tip, 1, border_radius=3)
+            kit.tip(self.renderer, screen, tip)
             self.renderer.draw_text(screen, label, (tip.x + 6, tip.y + 2), size="small", color=COLOR_WHITE)
 
     def _draw_buy_tabs(self, screen):
@@ -1321,15 +1275,7 @@ class VendorScreen(BaseScreen):
         for key, label in self.BUY_FILTERS:
             rect = self._buy_tab_rects()[key]
             n = counts.get(key, 0)
-            if key == self.buy_filter:
-                pygame.draw.rect(screen, (60, 55, 30), rect)
-                pygame.draw.rect(screen, COLOR_GOLD, rect, 2)
-                color = COLOR_GOLD
-            else:
-                pygame.draw.rect(screen, (26, 26, 33), rect)
-                pygame.draw.rect(screen, (70, 70, 85), rect, 1)
-                color = (170, 170, 180) if n else (95, 95, 105)
-            self.renderer.draw_text(screen, label, (rect.x + 7, rect.y + 4), size="small", color=color)
+            kit.leather(self.renderer, screen, rect, label, key == self.buy_filter, not n)
 
     def _draw_filter_tabs(self, screen):
         counts = {}
@@ -1343,16 +1289,7 @@ class VendorScreen(BaseScreen):
             n = total if key == "all" else counts.get(key, 0)
             # An empty tab is drawn greyed rather than hidden, so the row does not
             # reflow under the cursor as the player sells their way through it.
-            if active:
-                pygame.draw.rect(screen, (60, 55, 30), rect)
-                pygame.draw.rect(screen, COLOR_GOLD, rect, 2)
-                color = COLOR_GOLD
-            else:
-                pygame.draw.rect(screen, (26, 26, 33), rect)
-                pygame.draw.rect(screen, (70, 70, 85), rect, 1)
-                color = (170, 170, 180) if n else (95, 95, 105)
-            self.renderer.draw_text(screen, f"{label} {n}", (rect.x + 7, rect.y + 4),
-                                    size="small", color=color)
+            kit.leather(self.renderer, screen, rect, f"{label} {n}" if n else label, active, not n)
 
     def _draw_scrollbar(self, screen, panel_x, total, scroll):
         """The panel's scrollbar (ui/scrollbar.py), in the gutter the rows leave clear on the
@@ -1374,11 +1311,7 @@ class VendorScreen(BaseScreen):
         is_gear = self._is_gear(item)
         is_mat = self._is_material(item)
 
-        if selected:
-            pygame.draw.rect(screen, (60, 55, 30), rect)
-            pygame.draw.rect(screen, COLOR_GOLD, rect, 2)
-        else:
-            pygame.draw.rect(screen, (24, 24, 30), rect)
+        kit.row(screen, rect, selected, rect.collidepoint(pygame.mouse.get_pos()))
 
         is_trash = getattr(item, "category", None) == "trash"
         if is_gear or is_trash or not getattr(item, "is_sellable", True):
@@ -1389,7 +1322,7 @@ class VendorScreen(BaseScreen):
             name_color = COLOR_WHITE
 
         text_x = rect.x + 10
-        if mode == "buy" and (is_gear or is_mat or getattr(item, "icon_id", None)):
+        if is_gear or is_mat or getattr(item, "icon_id", None):
             # the piece's own picture at the left of the row, in its rarity's colour (and every other thing's on a
             # shelf that tabs more than gear: the Waymark shelf's goods, kits and the Codex, 3 Dec 2026)
             box = pygame.Rect(rect.x + 4, rect.y + 3, rect.height - 6, rect.height - 6)
@@ -1464,8 +1397,8 @@ class VendorScreen(BaseScreen):
             price_text = f"x{qty}  Quest" if qty is not None else "Quest"
         else:
             qty = getattr(item, "quantity", None)
-            price_text = (f"x{qty}  ->{format_coins(item.sell_price)}" if qty is not None
-                          else f"->{format_coins(item.sell_price)}")
+            price_text = (f"x{qty}   {format_coins(item.sell_price)}" if qty is not None
+                          else format_coins(item.sell_price))
 
         b = self._barter() if mode == "buy" else None
         if b and b.get("icon"):
@@ -1484,7 +1417,7 @@ class VendorScreen(BaseScreen):
                 from world import shops as _shops
                 word = _shops.drift_word(self.vendor, item)
                 pcol = (150, 215, 120) if word == "cheap today" else (230, 140, 90) if word == "dear today" else COLOR_GOLD
-            self.renderer.draw_text(screen, price_text, (rect.right - 140, rect.y + 6),
+            self.renderer.draw_text(screen, price_text, (rect.right - 12 - self.renderer._get_font("small").size(price_text)[0], rect.y + 6),
                                     size="small", color=pcol)
         if mode == "buy" and getattr(self, "gear_controls", False) and self._is_shelf_gear(item):
             users, ups = self._who_wants(item)
@@ -1665,24 +1598,23 @@ class VendorScreen(BaseScreen):
         tooltip_x = min(mouse_pos[0] + 12, SCREEN_WIDTH - box_width - 10)
         tooltip_y = min(mouse_pos[1] + 12, SCREEN_HEIGHT - box_height - 10)
 
-        pygame.draw.rect(screen, (26, 26, 34), (tooltip_x, tooltip_y, box_width, box_height))
-        pygame.draw.rect(screen, (90, 90, 110), (tooltip_x, tooltip_y, box_width, box_height), 1)
+        kit.tip(self.renderer, screen, pygame.Rect(tooltip_x, tooltip_y, box_width, box_height))
 
         for i, (line, colour) in enumerate(lines):
             self.renderer.draw_text(screen, line, (tooltip_x + 8, tooltip_y + 6 + i * line_height),
                                     size="small", color=colour)
 
     def _get_buy_button_rect(self):
-        return pygame.Rect(SCREEN_WIDTH // 2 - 220, SCREEN_HEIGHT - 70, 140, 44)
+        return pygame.Rect(460, 658, 150, 44)
 
     def _get_sell_button_rect(self):
-        return pygame.Rect(SCREEN_WIDTH // 2 - 70, SCREEN_HEIGHT - 70, 140, 44)
+        return pygame.Rect(700, 658, 140, 44)
 
     def _get_close_button_rect(self):
-        return pygame.Rect(SCREEN_WIDTH // 2 + 80, SCREEN_HEIGHT - 70, 140, 44)
+        return pygame.Rect(SCREEN_WIDTH - 52, 6, 42, 44)
 
     def _get_junk_button_rect(self):
-        return pygame.Rect(SCREEN_WIDTH // 2 + 230, SCREEN_HEIGHT - 70, 140, 44)
+        return pygame.Rect(850, 658, 140, 44)
 
     def _auto_box_rect(self):
         return pygame.Rect(self.PLAYER_PANEL_X, self.PANEL_Y + self.PANEL_HEIGHT + 12, 20, 20)

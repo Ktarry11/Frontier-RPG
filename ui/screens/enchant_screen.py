@@ -14,6 +14,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.scrollbar import ScrollBar, GUTTER
+from ui import kit
 from ui import backdrops as _bd
 
 LIST_X, LIST_Y, LIST_W, ROW_H = 20, 100, 430, 56
@@ -189,7 +190,8 @@ class EnchantScreen(BaseScreen):
     def render(self, screen):
         from world import enchanting as E
         _bd.fill(screen, "craft_arcane", (12, 12, 18))
-        self.renderer.draw_text(screen, "ENCHANTING", (20, 20), size="large", color=COLOR_GOLD)
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=64)
+        kit.heading(self.renderer, screen, "ENCHANTING", (34, 18))
         for mode, rect in self.tab_rects.items():
             self._pill(screen, rect, mode.capitalize(), mode == self.mode)
         hint = ("Pick a piece of gear, then click an enchantment scroll that fits it." if self.mode == "enchant"
@@ -254,12 +256,7 @@ class EnchantScreen(BaseScreen):
         screen.blit(surf, rect.topleft)
 
     def _pill(self, screen, rect, text, on, colour=None):
-        self._soft(screen, rect, (70, 58, 32) if on else (24, 24, 30), alpha=235 if on else 190,
-                   border=COLOR_GOLD if on else (58, 58, 66), radius=rect.h // 2)
-        font = self.renderer._get_font("small")
-        tw, th = font.size(text)
-        self.renderer.draw_text(screen, text, (rect.centerx - tw // 2, rect.centery - th // 2), size="small",
-                                color=colour or (COLOR_GOLD if on else (175, 175, 182)))
+        kit.leather(self.renderer, screen, rect, text, on, size=13)
 
     def _item_icon(self, item, size=40):
         helper = getattr(self.state_manager, "icon_ui_helper", None)

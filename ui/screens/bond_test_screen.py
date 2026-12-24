@@ -21,6 +21,7 @@ import pygame
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD, COLOR_DARK_GRAY
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
+from ui import kit
 from ui import backdrops as _bd
 
 EVENTS = [
@@ -335,8 +336,7 @@ class BondTestScreen(BaseScreen):
             cx = 30 + i * col_w
             cy = y
             panel = pygame.Rect(cx, cy, col_w - 10, panel_h)
-            self.renderer.draw_rect(screen, panel, (24, 24, 32))
-            self.renderer.draw_rect(screen, panel, (80, 80, 95), fill=False)
+            kit.plate(screen, panel, (24, 24, 32), (80, 80, 95))
             self.renderer.draw_text(screen, bm.name_of(rid), (cx + 8, cy + 6), font_size=15, color=COLOR_GOLD)
             nxt = THRESHOLDS[b.stage + 1] if b.stage + 1 < len(STAGES) else None
             where = ("with you" if self._member(rid) is not None else

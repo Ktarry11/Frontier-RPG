@@ -21,30 +21,27 @@ from ui.sprite_loader import get_tile_sprite
 from world.gathering_manager import MATERIAL_TYPE_FOLDERS
 from ui import backdrops as _bd
 from ui import theme as _bd_theme
+from ui import figure, kit
 
 
+#: THE ARMOUR STAND (24 Dec 2026, Kyle's UI1 to UI4): gear hangs down both sides of it and the weapons along its foot, the way
+#: WoW's character window has always had it. (slot_key, display_label, side, place)
 SLOT_LAYOUT = [
-    # (slot_key, display_label, col, row)
-    ("head", "Head", 0, 0),
-    ("neck", "Neck", 0, 1),
-    ("shoulder", "Shoulder", 0, 2),
-    ("back", "Back", 0, 3),
-    ("chest", "Chest", 0, 4),
-    ("wrist", "Wrist", 0, 5),
-    ("hands", "Hands", 1, 0),
-    ("waist", "Waist", 1, 1),
-    ("legs", "Legs", 1, 2),
-    ("feet", "Feet", 1, 3),
-    ("ring1", "Ring 1", 1, 4),
-    ("ring2", "Ring 2", 1, 5),
-    ("trinket1", "Trinket 1", 2, 0),
-    ("trinket2", "Trinket 2", 2, 1),
-    ("main_hand", "Main Hand", 2, 2),
-    ("off_hand", "Off Hand", 2, 3),
-    ("ranged", "Ranged", 2, 4),
+    ("head", "Head", "left", 0), ("neck", "Neck", "left", 1), ("shoulder", "Shoulder", "left", 2), ("back", "Back", "left", 3),
+    ("chest", "Chest", "left", 4), ("wrist", "Wrist", "left", 5),
     # a faction's tabard: no stats, it says who your heroic dungeon kills earn rep for (world/tabards.py)
-    ("tabard", "Tabard", 2, 5),
+    ("tabard", "Tabard", "left", 6),
+    ("hands", "Hands", "right", 0), ("waist", "Waist", "right", 1), ("legs", "Legs", "right", 2), ("feet", "Feet", "right", 3),
+    ("ring1", "Ring 1", "right", 4), ("ring2", "Ring 2", "right", 5), ("trinket1", "Trinket 1", "right", 6),
+    ("main_hand", "Main Hand", "foot", 0), ("off_hand", "Off Hand", "foot", 1), ("ranged", "Ranged", "foot", 2),
+    ("trinket2", "Trinket 2", "foot", 3),
 ]
+STAND_PANEL = pygame.Rect(14, 66, 540, 644)
+BAG_PANEL = pygame.Rect(566, 66, 700, 644)
+WIDE_PANEL = pygame.Rect(14, 66, 1252, 644)
+GEAR_SLOT = 60
+#: words over leather and velvet
+from ui.kit import CREAM, CREAM_DIM, GILT  # noqa: E402
 
 # Bag slots get their own small row rather than living in SLOT_LAYOUT's grid
 # - they're conceptually different (containers, not gear) and Kyle's spec
@@ -53,32 +50,26 @@ SLOT_LAYOUT = [
 BAG_SLOT_LAYOUT = [
     ("bag1", "Bag 1"), ("bag2", "Bag 2"), ("bag3", "Bag 3"), ("bag4", "Bag 4"),
 ]
-BAG_SLOT_SIZE = 56
+BAG_SLOT_SIZE = 50
 BAG_SLOT_GAP = 8
 
-SLOT_BOX_W = 170
-SLOT_BOX_H = 44
-SLOT_COL_SPACING = 180
-SLOT_ROW_SPACING = 50
-SLOT_START_X = 20
-SLOT_START_Y = 60
-
-INV_GRID_COLS = 6
-INV_SLOT_SIZE = 90
-INV_SLOT_SPACING = 8
-INV_START_X = 600
-INV_START_Y = 130  # below the bag row + capacity readout, and the gear sub-tab row (GEAR_SUBTAB_Y)
-GEAR_SUBTAB_Y = 100
+INV_GRID_COLS = 7
+INV_SLOT_SIZE = 78
+INV_SLOT_SPACING = 6
+INV_START_X = 614
+INV_START_Y = 156       # under the sub-tabs
+INV_BOTTOM = 604        # the bags and the purse are under this
+GEAR_SUBTAB_Y = 118
 
 # Materials tab grid (Gathering Phase 1). Separate constants from the gear
 # backpack grid above - the materials tab has the full screen to itself
 # (no gear panel sharing the view), so it uses more columns and starts
 # further left/higher for a roomier layout.
-MATERIALS_GRID_COLS = 10
-MATERIALS_SLOT_SIZE = 72
-MATERIALS_SLOT_SPACING = 10
-MATERIALS_START_X = 40
-MATERIALS_START_Y = 110
+MATERIALS_GRID_COLS = 14
+MATERIALS_SLOT_SIZE = 74
+MATERIALS_SLOT_SPACING = 7
+MATERIALS_START_X = 66
+MATERIALS_START_Y = 144
 
 # MATERIALS SUBTABS. Kyle, 14 Nov 2026: "At some point we might need subtabs for materials lmao."
 # Enchanting alone added 24 materials, 5 rods and 164 scrolls to one grid already holding ore,
@@ -97,8 +88,9 @@ MATERIAL_SUBTABS = [
     ("other", "Other", None),
 ]
 #: the subtab row sits under the skill line; the materials grid starts below it
-MATERIAL_SUBTAB_Y = 84
+MATERIAL_SUBTAB_Y = 134
 MATERIALS_GRID_Y = MATERIALS_START_Y + 26
+MATERIALS_BOTTOM = 652
 
 
 #: GEAR SUB-TABS (Kyle, 14 Nov: "Lets make sorting tabs for almost everything bro"). A row above
@@ -177,7 +169,7 @@ class InventoryScreen(BaseScreen):
     def __init__(self, state_manager, icon_ui_helper=None):
         super().__init__(state_manager)
         self.icon_ui_helper = icon_ui_helper  # For future icon integration
-        self.close_button = pygame.Rect(SCREEN_WIDTH - 120, 20, 100, 50)
+        self.close_button = pygame.Rect(SCREEN_WIDTH - 60, 10, 46, 48)
         self.slot_rects = {}  # slot_key -> pygame.Rect
         self.inventory_rects = []  # list of pygame.Rect, index-aligned to player.inventory
         self.selected_item = None  # Item currently shown in detail panel (hover/click)
@@ -217,7 +209,7 @@ class InventoryScreen(BaseScreen):
         #: item in the bag uniformly, and nothing needs to know what type it is.
         #: It clears itself after a single discard so it cannot be left armed.
         self.discard_mode = False
-        self.discard_button = pygame.Rect(INV_START_X, 62, 150, 30)
+        self.discard_button = pygame.Rect(1096, 654, 124, 30)
 
         # Gear/Materials tab toggle (Gathering Phase 1). Materials get
         # their own tab rather than sharing the gear backpack grid -
@@ -229,13 +221,13 @@ class InventoryScreen(BaseScreen):
         self.active_tab = "gear"
         # Three tabs now, shifted left so the row still clears the Close button
         # at SCREEN_WIDTH-120.
-        self.gear_tab_button = pygame.Rect(SCREEN_WIDTH - 560, 20, 100, 36)
-        self.materials_tab_button = pygame.Rect(SCREEN_WIDTH - 450, 20, 130, 36)
-        self.consumables_tab_button = pygame.Rect(SCREEN_WIDTH - 310, 20, 140, 36)
+        self.gear_tab_button = pygame.Rect(566, 20, 128, 50)
+        self.materials_tab_button = pygame.Rect(700, 20, 128, 50)
+        self.consumables_tab_button = pygame.Rect(834, 20, 144, 50)
         # Socket gems into gear (ui/screens/socket_screen.py, world/jewelcrafting.py)
-        self.sockets_button = pygame.Rect(SCREEN_WIDTH - 670, 20, 100, 36)
+        self.sockets_button = pygame.Rect(1102, 24, 104, 34)
         # Enchant gear and disenchant it (ui/screens/enchant_screen.py, world/enchanting.py)
-        self.enchant_button = pygame.Rect(SCREEN_WIDTH - 780, 20, 100, 36)
+        self.enchant_button = pygame.Rect(990, 24, 104, 34)
         self.materials_rects = []  # list of pygame.Rect, index-aligned to the open subtab's materials
         self.material_subtab = "all"     # MATERIAL_SUBTABS key
         self.gear_subtab = "all"         # GEAR_SUBTABS key
@@ -400,28 +392,21 @@ class InventoryScreen(BaseScreen):
         return moved
 
     def _build_slot_rects(self):
-        for slot_key, label, col, row in SLOT_LAYOUT:
-            x = SLOT_START_X + col * SLOT_COL_SPACING
-            y = SLOT_START_Y + row * SLOT_ROW_SPACING
-            self.slot_rects[slot_key] = pygame.Rect(x, y, SLOT_BOX_W, SLOT_BOX_H)
-
-        # Bag row - sits just under the 6-row gear column (ends at
-        # SLOT_START_Y + 6*SLOT_ROW_SPACING = 360), its own small square
-        # slots rather than the wide label-boxes gear uses, since a bag
-        # icon needs no label text next to it the way "Main Hand" does.
-        # Merged into the SAME self.slot_rects dict as gear, not a separate
-        # one - so the existing equip/unequip click loop in handle_event()
-        # (which already iterates self.slot_rects generically) handles bag
-        # clicks with zero extra code.
-        bag_row_y = SLOT_START_Y + 6 * SLOT_ROW_SPACING
+        P, size = STAND_PANEL, GEAR_SLOT
+        for slot_key, label, side, i in SLOT_LAYOUT:
+            if side == "foot":
+                self.slot_rects[slot_key] = pygame.Rect(P.centerx - 2 * (size + 8) + 4 + i * (size + 8), P.y + 500, size, size)
+            else:
+                x = P.x + 44 if side == "left" else P.right - 44 - size
+                self.slot_rects[slot_key] = pygame.Rect(x, P.y + 48 + i * (size + 4), size, size)
+        # the four bags, under the backpack they make bigger, in the same dict, so the equip clicks take them too
         for i, (slot_key, label) in enumerate(BAG_SLOT_LAYOUT):
-            x = SLOT_START_X + i * (BAG_SLOT_SIZE + BAG_SLOT_GAP)
-            self.slot_rects[slot_key] = pygame.Rect(x, bag_row_y, BAG_SLOT_SIZE, BAG_SLOT_SIZE)
+            self.slot_rects[slot_key] = pygame.Rect(INV_START_X + i * (BAG_SLOT_SIZE + BAG_SLOT_GAP), 624, BAG_SLOT_SIZE, BAG_SLOT_SIZE)
 
     #: Where a slot scrolled out of view is parked: it draws nowhere and no click reaches it.
     OFF_SCREEN = -4000
 
-    def _grid(self, count, cols, size, gap, x0, y0):
+    def _grid(self, count, cols, size, gap, x0, y0, bottom=SCREEN_HEIGHT - 8):
         """Slot rects for a grid of `count`, scrolled by self.grid_scroll rows.
 
         THE BAG SCROLLS. The grid was laid straight down the screen with nothing to move it,
@@ -430,7 +415,7 @@ class InventoryScreen(BaseScreen):
         below that"). Mouse wheel or Page Up / Page Down; rows out of view are parked off
         screen rather than dropped, so every rect still lines up with its item by index."""
         step = size + gap
-        fit = max(1, (SCREEN_HEIGHT - 8 - y0 + gap) // step)
+        fit = max(1, (bottom - y0 + gap) // step)
         rows = (count + cols - 1) // cols
         self.grid_rows_hidden = max(0, rows - fit)
         self.grid_rows_fit = fit
@@ -442,19 +427,19 @@ class InventoryScreen(BaseScreen):
             rects.append(pygame.Rect(x0 + (i % cols) * step, y, size, size))
         return rects
 
-    def _draw_scroll_hint(self, screen, x0, y0, width):
+    def _draw_scroll_hint(self, screen, x0, y0, width, bottom=SCREEN_HEIGHT - 8):
         """The grid's scrollbar, right of the grid and only when there is more than fits. It drags
         and takes clicks (ui/scrollbar.py); it used to be a picture."""
         from ui.scrollbar import ScrollBar, WIDTH
         if not hasattr(self, "grid_bar"):
             self.grid_bar = ScrollBar()
-        track = pygame.Rect(x0 + width + 4, y0, WIDTH, SCREEN_HEIGHT - 8 - y0)
+        track = pygame.Rect(x0 + width + 4, y0, WIDTH, bottom - y0)
         self.grid_bar.draw(screen, track, getattr(self, "grid_scroll", 0),
                            getattr(self, "grid_rows_hidden", 0), getattr(self, "grid_rows_fit", 1))
 
     def _build_inventory_rects(self, count):
         self.inventory_rects = self._grid(count, INV_GRID_COLS, INV_SLOT_SIZE, INV_SLOT_SPACING,
-                                          INV_START_X, INV_START_Y)
+                                          INV_START_X, INV_START_Y, INV_BOTTOM)
 
     def _shown_inventory(self, bag):
         """Bag positions in the open gear sub-tab, in bag order: the grid draws these, and a click or
@@ -469,7 +454,7 @@ class InventoryScreen(BaseScreen):
         - the materials tab has the WHOLE screen to itself, no gear grid
         sharing the view, so it gets more breathing room."""
         self.materials_rects = self._grid(count, MATERIALS_GRID_COLS, MATERIALS_SLOT_SIZE,
-                                          MATERIALS_SLOT_SPACING, MATERIALS_START_X, MATERIALS_GRID_Y)
+                                          MATERIALS_SLOT_SPACING, MATERIALS_START_X, MATERIALS_GRID_Y, MATERIALS_BOTTOM)
 
     def _shown_materials(self, subject):
         """The materials in the open subtab, in bag order."""
@@ -492,7 +477,7 @@ class InventoryScreen(BaseScreen):
         sizes would be two layouts for one job and the tabs would jump under
         the cursor as you switched between them."""
         self.consumables_rects = self._grid(count, MATERIALS_GRID_COLS, MATERIALS_SLOT_SIZE,
-                                            MATERIALS_SLOT_SPACING, MATERIALS_START_X, MATERIALS_GRID_Y)
+                                            MATERIALS_SLOT_SPACING, MATERIALS_START_X, MATERIALS_GRID_Y, MATERIALS_BOTTOM)
 
     def _use_consumable(self, subject, consumable):
         """Click-to-use from the bag. Mirrors what the combat hotbar does with
@@ -955,7 +940,7 @@ class InventoryScreen(BaseScreen):
         # frame and could never be scrolled. It also drew the gear grid's bar on those tabs.
         if self.active_tab == "gear":
             self._build_inventory_rects(len(self._shown_inventory(bag)))
-            self._draw_scroll_hint(screen, INV_START_X, INV_START_Y, INV_GRID_COLS * (INV_SLOT_SIZE + INV_SLOT_SPACING))
+            
         else:
             self.inventory_rects = []
 
@@ -975,29 +960,27 @@ class InventoryScreen(BaseScreen):
             title = (f"{subject.name.upper()}  -  Lv {subject.level} {subject.char_class}"
                      if self.active_tab == "gear" else
                      f"{subject.name.upper()} - " + ("CONSUMABLES" if self.active_tab == "consumables" else "MATERIALS"))
-        # Hard-truncated to stop short of the backpack column whatever the name, because a long
-        # name is a thing players make and a fixed layout is a thing we chose.
-        # The tab row starts left of the backpack column (Kyle, 21 Nov 2026: "party member names clipping into
-        # tabs"; "KOUROSH BEHZADI - Lv 36 Mage" ran under Enchant). So the room is up to the first tab, and a
-        # title too long for the large font steps down a size before anything is cut off.
-        room = min(INV_START_X - 40, self.enchant_button.x - 24)
-        if self.renderer._get_font("large").size(title)[0] <= room:
-            self.renderer.draw_text(screen, title, (20, 20), size="large", color=COLOR_GOLD)
-        else:
-            title = self.renderer.truncate(title, room, font_size=26)
-            self.renderer.draw_text(screen, title, (20, 26), font_size=26, color=COLOR_GOLD)
+        kit.heading(self.renderer, screen, title, (22, 24), wide=STAND_PANEL.right - 20)
 
-        # ---- Tab buttons - always visible regardless of active tab ----
-        # ONE LOOK FOR ALL FIVE (Kyle, 16 Nov 2026: "not wild how some of these are greyed out and others have
-        # colours"). Enchant and Sockets were lilac and blue and the three tabs went dark grey when they weren't
-        # open, which read as switched off. Now every button is the same readable plate, and the open tab is
-        # the one in gold.
-        for rect, label, active in (() if self.view_only else ((self.enchant_button, "Enchant", False),
-                                                                (self.sockets_button, "Sockets", False))) + (
-                                    (self.gear_tab_button, "Gear", self.active_tab == "gear"),
-                                    (self.materials_tab_button, "Materials", self.active_tab == "materials"),
-                                    (self.consumables_tab_button, "Consumables", self.active_tab == "consumables")):
-            self._draw_top_button(screen, rect, label, active)
+        if not self.view_only:
+            self.renderer.draw_button(screen, self.enchant_button, "Enchant")
+            self.renderer.draw_button(screen, self.sockets_button, "Sockets")
+        # the open tab stands in front of the satchel, the others behind it
+        tabs = ((self.gear_tab_button, "Gear", "gear"), (self.materials_tab_button, "Materials", "materials"),
+                (self.consumables_tab_button, "Consumables", "consumables"))
+        for rect, label, key in tabs:
+            if key != self.active_tab:
+                self._draw_top_tab(screen, rect, label, False)
+        if self.active_tab == "gear":
+            kit.panel(screen, STAND_PANEL, "case")
+            kit.panel(screen, BAG_PANEL, "satchel")
+        else:
+            kit.panel(screen, WIDE_PANEL, "satchel")
+        for rect, label, key in tabs:
+            if key == self.active_tab:
+                self._draw_top_tab(screen, rect, label, True)
+        if not kit.seal(screen, self.close_button):
+            self.renderer.draw_button(screen, self.close_button, "X")
 
         if self.active_tab == "consumables":
             self._render_consumables_tab(screen, subject)
@@ -1005,192 +988,102 @@ class InventoryScreen(BaseScreen):
 
         if self.active_tab == "materials":
             self._render_materials_tab(screen, subject)
-            self.renderer.draw_button(screen, self.close_button, "Close")
             return
 
-        # ---- Equipped slots panel ----
-        for slot_key, label, col, row in SLOT_LAYOUT:
+        # ---- whoever this is, with what they're wearing round them
+        figure.stand(screen, subject, (STAND_PANEL.centerx, STAND_PANEL.y + 436), 330)
+        plaque = self.renderer.bold(13)
+        name = str(subject.name)
+        while plaque.size(name)[0] > 84 and len(name) > 3:
+            name = name[:-1].rstrip()
+        self.renderer.draw_text(screen, name, (STAND_PANEL.centerx, STAND_PANEL.y + 9), font_size=13, color=(66, 40, 10), center=True)
+        mouse = pygame.mouse.get_pos()
+        for slot_key, label, _side, _i in SLOT_LAYOUT:
             rect = self.slot_rects[slot_key]
             item = subject.equipment.get_equipped(slot_key)
+            self._draw_slot(screen, rect, item, "brass", rect.collidepoint(mouse))
+            if item is None:
+                ghost = kit.gear(slot_key.rstrip("12") if slot_key[-1] in "12" else slot_key, rect.width - 16, 96)
+                if ghost is not None:
+                    screen.blit(ghost, (rect.x + 8, rect.y + 8))
+                if rect.collidepoint(mouse) and self.pending_destroy_item is None:
+                    self._slot_label(screen, rect, label)
 
-            if item:
-                color = item.get_rarity_color()
-                self.renderer.draw_rect(screen, rect, (40, 40, 45))
-                self.renderer.draw_rect(screen, rect, color, fill=False)
-                icon_drawn = self._draw_item_icon(
-                    screen, item, pygame.Rect(rect.x + 2, rect.y + 18, 24, 24))
-                text_x = rect.x + (32 if icon_drawn else 6)
-                self.renderer.draw_text(screen, label, (rect.x + 6, rect.y + 2), color=COLOR_LIGHT_GRAY)
-                # Fit to whatever width is left in the slot box after the
-                # icon, measured rather than guessed - a long name used to
-                # run straight out of the box and over the next column.
-                name = self.renderer.truncate(item.name, rect.right - text_x - 6)
-                self.renderer.draw_text(screen, name, (text_x, rect.y + 20), color=color)
-            else:
-                self.renderer.draw_rect(screen, rect, (25, 25, 28))
-                self.renderer.draw_rect(screen, rect, (70, 70, 70), fill=False)
-                self.renderer.draw_text(screen, label, (rect.x + 6, rect.y + 12), color=(120, 120, 120))
-
-        # ---- Bag row (WoW-style: 4 equippable bag slots that expand
-        # capacity) - drawn separately from the gear grid above since these
-        # are small square icon slots, not labeled gear rows. Always the
-        # SUBJECT's own bag slots (bag capacity belongs to whoever wears
-        # the bags), even though the backpack grid below may be showing
-        # the player's items when gearing a companion.
+        # ---- the bags, under the backpack they make bigger. Always the SUBJECT's own, even when the grid above is showing
+        # the player's things for gearing a companion.
         for slot_key, label in BAG_SLOT_LAYOUT:
             rect = self.slot_rects[slot_key]
             item = subject.equipment.get_equipped(slot_key)
-            if item:
-                color = item.get_rarity_color()
-                self.renderer.draw_rect(screen, rect, (40, 40, 45))
-                self.renderer.draw_rect(screen, rect, color, fill=False)
-                icon_drawn = self._draw_item_icon(screen, item, rect, size=rect.width - 8)
-                if not icon_drawn:
-                    self.renderer.draw_text(screen, self.renderer.truncate(item.name, rect.width - 8, size="small"),
-                                            (rect.x + 4, rect.y + 4),
-                                            size="small", color=color)
-                self.renderer.draw_text(screen, f"+{item.bag_capacity}",
-                                        (rect.x + 4, rect.bottom - 16),
-                                        size="small", color=COLOR_WHITE)
+            self._draw_slot(screen, rect, item, "leather", rect.collidepoint(mouse))
+            if item is None:
+                ghost = kit.gear("bag", rect.width - 14, 90)
+                if ghost is not None:
+                    screen.blit(ghost, (rect.x + 7, rect.y + 7))
             else:
-                self.renderer.draw_rect(screen, rect, (25, 25, 28))
-                self.renderer.draw_rect(screen, rect, (70, 70, 70), fill=False)
-                self.renderer.draw_text(screen, label, (rect.x + 4, rect.y + 4),
-                                        size="small", color=(120, 120, 120))
+                self.renderer.draw_text_shadow(screen, f"+{item.bag_capacity}", (rect.x + 5, rect.bottom - 18), self.renderer.bold(12), color=CREAM)
 
-        # ---- Unequipped inventory grid ---- sourced from _bag_source:
-        # your own bag normally, the PLAYER's bag when gearing a companion
-        # (see _bag_source's docstring). Labeled so it's never ambiguous
-        # whose items are on screen.
-        used = len(bag.inventory)
-        capacity = bag.inventory_capacity
-        cap_color = (220, 120, 90) if used >= capacity else COLOR_GOLD
-        bag_label = "Backpack" if bag is subject else f"{bag.name}'s Backpack"
-        # Truncated to the gap before the Gear tab. Gearing a companion makes
-        # this label carry the owner's NAME, and the longer string ran straight
-        # under the tab button - "Hero's Backpack (6/24)" already overlapped,
-        # and recruits with real names ("Codex-Master Ilarien Duskwaking") are
-        # far longer than that. Measured against the tab's actual left edge
-        # rather than a guessed width, so moving the tabs cannot re-break it.
-        # Sits on the Discard row, not above it. At y=30 there are only ~110px
-        # before the Gear tab, which fits "Backpack (6/24)" and nothing longer
-        # - and truncating to fit ate the "(6/24)", which is the one number
-        # that matters when the bag is filling up mid-dungeon. Beside the
-        # Discard button there is three times the room, so the count survives
-        # even for a recruit with a long name.
-        bag_text = f"{bag_label} ({used}/{capacity})"
-        bag_x = self.discard_button.right + 14
-        bag_text = self.renderer.truncate(bag_text, max(80, SCREEN_WIDTH - 200 - bag_x))
-        self.renderer.draw_text(screen, bag_text, (bag_x, self.discard_button.y + 6),
-                                color=cap_color)
-
-        # Discard toggle. Red and obviously armed when active, because the
-        # next bag click destroys something and the player must be able to
-        # tell at a glance that the bag is in that state.
-        if self.view_only:
-            pass
-        elif self.discard_mode:
-            btn_bg, btn_border, btn_fg = (90, 30, 30), (230, 110, 110), (255, 220, 220)
-            btn_label = "Click an item"
-        else:
-            btn_bg, btn_border, btn_fg = (40, 30, 30), (140, 100, 100), (210, 170, 170)
-            btn_label = "Discard"
-        if not self.view_only:
-            pygame.draw.rect(screen, btn_bg, self.discard_button)
-            pygame.draw.rect(screen, btn_border, self.discard_button, 2 if self.discard_mode else 1)
-            lw = self.renderer._get_font(font_size=16).size(btn_label)[0]
-            self.renderer.draw_text(screen, btn_label,
-                                    (self.discard_button.centerx - lw // 2,
-                                     self.discard_button.y + 7),
-                                    color=btn_fg, font_size=16)
-
-        # MONEY LIVES HERE TOO, NOT ONLY AT A VENDOR. Kyle, 2 Nov: "we need to
-        # be able to see our copper, silver, and gold in our inventory
-        # (currently its only seen in vendors)." Knowing what you can afford is
-        # a thing you want while looking at your bags and deciding what to keep,
-        # which is the one place it was not shown.
-        #
-        # The purse is Party.copper - ONE shared pool, not a wallet per
-        # character - so this reads the same number whoever's bag is on screen.
-        # Showing a companion's own total here would invent a second wallet
-        # that does not exist.
-        #
-        # format_coins is the UI's shared g/s/c formatter, the one the vendor
-        # panel uses. This screen must not grow its own: two formatters is how
-        # 300c comes to print as "300c" in one place and "3s" in another.
+        # ---- the backpack: whose it is (never ambiguous when gearing a companion), and how full
+        used, capacity = len(bag.inventory), bag.inventory_capacity
+        x = INV_START_X + 4 * (BAG_SLOT_SIZE + BAG_SLOT_GAP) + 8
+        whose = "Backpack" if bag is subject else f"{bag.name}'s Backpack"
+        count = f"{used}/{capacity}"
+        cw = self.renderer.bold(15).size(count)[0]
+        whose = self.renderer.truncate(whose, self.discard_button.x - x - cw - 24, font_size=15)
+        r = self.renderer.draw_text_shadow(screen, whose, (x, 628), self.renderer.bold(15), color=CREAM)
+        self.renderer.draw_text_shadow(screen, count, (r.right + 8, 628), self.renderer.bold(15),
+                                       color=(255, 150, 110) if used >= capacity else GILT)
+        # THE PURSE (Kyle, 2 Nov: "we need to be able to see our copper, silver, and gold in our inventory"). It's the
+        # party's, one shared pool, so it reads the same whoever's bag is open.
         from ui.coin_format import format_coins
         party = getattr(self.state_manager, "get_party", lambda: None)()
         purse = getattr(party, "copper", None)
         if purse is None:
             purse = getattr(self.state_manager.player, "copper", 0) or 0
-        text = format_coins(purse)
-        tw = self.renderer._get_font(font_size=16).size(text)[0]
-        # BELOW the tab row, not beside it. The three tabs span y=20..56 from
-        # x=SCREEN_WIDTH-560 to -170 and the Close button takes -120 onward, so
-        # the whole of that line is already spoken for - drawing the purse at
-        # y=30 put "12g 34s 56c" straight through the Consumables tab. The band
-        # between the tabs and the item grid (INV_START_Y=100) is empty.
-        self.renderer.draw_text(screen, text, (SCREEN_WIDTH - 30 - tw, 66),
-                                font_size=16, color=COLOR_GOLD)
+        pic = kit.piece("purse", (24, 27))
+        if pic is not None:
+            screen.blit(pic, (x, 650))
+        self.renderer.draw_text_shadow(screen, format_coins(purse), (x + 32, 654), self.renderer.bold(16), color=GILT)
+        # Discard: red when it's armed, because the next click on the bag destroys something
+        if not self.view_only:
+            self.renderer.draw_button(screen, self.discard_button, "Click an item" if self.discard_mode else "Discard",
+                                      color=(200, 60, 50) if self.discard_mode else None)
 
-        # the gear sub-tabs, down the right of the grid, each with how many it holds
+        # the gear sub-tabs, over the grid, each with how many it holds
         counts = {"all": len(bag.inventory)}
         for it in bag.inventory:
             k = gear_subtab(it)
             counts[k] = counts.get(k, 0) + 1
-        self.gear_subtab_rects = {}
-        gx = INV_START_X
-        for key, label in GEAR_SUBTABS:
-            n = counts.get(key, 0)
-            on = key == self.gear_subtab
-            text = f"{label} {n}" if n else label
-            w = self.renderer._get_font("small").size(text)[0] + 14
-            r = pygame.Rect(gx, GEAR_SUBTAB_Y, w, 22)
-            colour = COLOR_GOLD if on else ((170, 170, 180) if n else (85, 85, 92))
-            self.renderer.draw_rect(screen, r, (45, 40, 30) if on else (28, 28, 34))
-            self.renderer.draw_rect(screen, r, colour if on else (70, 70, 80), fill=False)
-            self.renderer.draw_text(screen, text, (r.x + 7, r.y + 3), size="small", color=colour)
-            self.gear_subtab_rects[key] = r
-            gx += w + 5
+        self.gear_subtab_rects = kit.subtabs(self.renderer, screen, GEAR_SUBTABS, counts, self.gear_subtab, INV_START_X, GEAR_SUBTAB_Y)
         shown = self._shown_inventory(bag)
+        # every place in the bag is a pocket, full or not: how much room is left is something to see
+        step = INV_SLOT_SIZE + INV_SLOT_SPACING
+        rows = getattr(self, "grid_rows_fit", 5)
+        places = max(len(shown), capacity) if self.gear_subtab == "all" else len(shown)
+        first = getattr(self, "grid_scroll", 0) * INV_GRID_COLS
+        for n in range(first, min(places, first + rows * INV_GRID_COLS)):
+            if n >= len(shown):
+                row = n // INV_GRID_COLS - getattr(self, "grid_scroll", 0)
+                kit.slot(screen, pygame.Rect(INV_START_X + (n % INV_GRID_COLS) * step, INV_START_Y + row * step, INV_SLOT_SIZE, INV_SLOT_SIZE),
+                         "leather")
+        self._draw_scroll_hint(screen, INV_START_X, INV_START_Y, INV_GRID_COLS * step, INV_BOTTOM)
         if not bag.inventory:
-            self.renderer.draw_text(screen, "No items yet. Creatures drop loot when you beat them.", (INV_START_X, INV_START_Y), color=(150, 150, 150))
+            self._say_over(screen, "No items yet. Creatures drop loot when you beat them.", BAG_PANEL)
         elif not shown:
-            self.renderer.draw_text(screen, "Nothing of this kind in your bags.", (INV_START_X, INV_START_Y),
-                                    color=(150, 150, 150))
-        else:
-            for i, item in ((n, bag.inventory[j]) for n, j in enumerate(shown)):
-                rect = self.inventory_rects[i]
-                color = item.get_rarity_color()
-                self.renderer.draw_rect(screen, rect, (35, 35, 40))
-                self.renderer.draw_rect(screen, rect, color, fill=False)
-
-                icon_drawn = self._draw_item_icon(screen, item, rect, size=rect.width - 10)
-                # QuestItem has no item_level - shows its stack quantity
-                # in that corner instead, which is the more useful readout
-                # for a stackable non-gear item anyway.
-                corner_text = (f"x{getattr(item, 'quantity', 1)}" if not getattr(item, "is_gear", True)
-                               else f"ilvl {item.item_level}")
-                if not icon_drawn:
-                    # Text fallback for anything without real icon art yet
-                    # (procedural gear gear_icons.py couldn't match, or an
-                    # older save item generated before this system).
-                    display_name = self.renderer.truncate(item.name, rect.width - 8)
-                    self.renderer.draw_text(screen, display_name, (rect.x + 4, rect.y + 4), color=color)
-                    self.renderer.draw_text(screen, corner_text, (rect.x + 4, rect.y + rect.height - 20), color=(180, 180, 180))
-                    if getattr(item, "starts_quest_id", None):
-                        from ui.quest_mark import stamp
-                        stamp(screen, rect)
-                else:
-                    # Icon art shown - ilvl (or quantity) still worth a
-                    # small corner readout so browsing doesn't require
-                    # hovering every single item.
-                    corner_short = (f"x{getattr(item, 'quantity', 1)}" if not getattr(item, "is_gear", True)
-                                    else str(item.item_level))
-                    self.renderer.draw_text(screen, corner_short,
-                                            (rect.x + 3, rect.bottom - 16),
-                                            size="small", color=(220, 220, 220))
-
+            self._say_over(screen, "Nothing of this kind in your bags.", BAG_PANEL)
+        for i, item in ((n, bag.inventory[j]) for n, j in enumerate(shown)):
+            rect = self.inventory_rects[i]
+            if rect.y < 0:
+                continue
+            drawn = self._draw_slot(screen, rect, item, "leather", rect.collidepoint(mouse))
+            # a stack says how many; gear says its item level
+            corner = (f"x{getattr(item, 'quantity', 1)}" if not getattr(item, "is_gear", True) else str(item.item_level))
+            if not drawn:
+                name = self.renderer.truncate(item.name, rect.width - 16, size="small")
+                self.renderer.draw_text(screen, name, (rect.x + 8, rect.y + 8), size="small", color=item.get_rarity_color())
+                if getattr(item, "starts_quest_id", None):
+                    from ui.quest_mark import stamp
+                    stamp(screen, rect)
+            self.renderer.draw_text_shadow(screen, corner, (rect.x + 9, rect.bottom - 23), self.renderer.bold(12), color=CREAM)
 
         # ---- Stat comparison / detail panel (hover-based, simple version) ----
         mouse_pos = pygame.mouse.get_pos()
@@ -1200,28 +1093,22 @@ class InventoryScreen(BaseScreen):
         # was then painted over the top, so hovering a piece of equipped gear gave a card with
         # the character's stats written through it. Kyle, 10 Nov: item cards must be opaque.
 
-        # ---- Current effective stats summary ----
-        # Below the bag row now (SLOT_START_Y + 6*SLOT_ROW_SPACING +
-        # BAG_SLOT_SIZE), not just below the 6-row gear grid - the bag row
-        # sits between them and would otherwise get overdrawn.
-        summary_y = SLOT_START_Y + 6 * SLOT_ROW_SPACING + BAG_SLOT_SIZE + 20
-        self.renderer.draw_text(screen, "EFFECTIVE STATS", (20, summary_y), color=COLOR_GOLD)
-        summary_y += 30
-        self.renderer.draw_text(screen, f"STR {int(subject.effective_strength)}  STA {int(subject.effective_stamina)}  INT {int(subject.effective_intellect)}  SPI {int(subject.effective_spirit)}  AGI {int(subject.effective_agility)}", (20, summary_y))
-        summary_y += 25
-        # Healing Power has its own line beside Spell Power (Kyle, 16 Nov 2026: "effective stats without
-        # healingpower?"); Armor moved down with health to make the room.
-        self.renderer.draw_text(screen, f"Attack Power: {int(subject.attack_power)}   Spell Power: {int(subject.spell_power)}   "
-                                        f"Healing Power: {int(getattr(subject, 'healing_power', 0) or 0)}", (20, summary_y))
-        summary_y += 25
-        self.renderer.draw_text(screen, f"HP: {subject.display_health}/{round(subject.health)}   Mana: {subject.display_mana}/{round(subject.mana)}   "
-                                        f"Armor: {int(subject.armor)}", (20, summary_y))
-
+        # ---- what it all adds up to, at the foot of the stand. Healing Power has a place beside Spell Power (Kyle, 16 Nov
+        # 2026: "effective stats without healingpower?")
+        P, y = STAND_PANEL, STAND_PANEL.y + 568
+        cells = (("STR", int(subject.effective_strength)), ("STA", int(subject.effective_stamina)), ("INT", int(subject.effective_intellect)),
+                 ("SPI", int(subject.effective_spirit)), ("AGI", int(subject.effective_agility)), ("Armor", int(subject.armor)))
+        wide = (P.width - 84) // len(cells)
+        for i, (word, n) in enumerate(cells):
+            cx = P.x + 42 + wide * i + wide // 2
+            self.renderer.draw_text_shadow(screen, str(n), (cx, y + 4), self.renderer.bold(16), color=CREAM, center=True)
+            self.renderer.draw_text_shadow(screen, word, (cx, y + 20), self.renderer._get_font(None, 11), color=GILT, center=True)
+        line = (f"Attack Power {int(subject.attack_power)}     Spell Power {int(subject.spell_power)}     "
+                f"Healing Power {int(getattr(subject, 'healing_power', 0) or 0)}")
         if self.equip_error:
-            self.renderer.draw_text(screen, self.equip_error,
-                                    (20, summary_y + 30), color=(230, 110, 110))
-
-        self.renderer.draw_button(screen, self.close_button, "Close")
+            line = self.renderer.truncate(self.equip_error, P.width - 90, font_size=13)
+        self.renderer.draw_text_shadow(screen, line, (P.centerx, y + 37), self.renderer._get_font(None, 13),
+                                       color=(255, 150, 130) if self.equip_error else CREAM, center=True)
 
         drag = getattr(self, "_drag", None)
         if drag is not None and drag.get("moved"):
@@ -1272,7 +1159,7 @@ class InventoryScreen(BaseScreen):
         read as a broken item.
         """
         self._build_consumables_rects(len(self._shown_consumables(subject)))
-        self._draw_scroll_hint(screen, MATERIALS_START_X, MATERIALS_GRID_Y, MATERIALS_GRID_COLS * (MATERIALS_SLOT_SIZE + MATERIALS_SLOT_SPACING))
+        self._draw_scroll_hint(screen, MATERIALS_START_X, MATERIALS_GRID_Y, MATERIALS_GRID_COLS * (MATERIALS_SLOT_SIZE + MATERIALS_SLOT_SPACING), MATERIALS_BOTTOM)
 
         # What is already running, in the same place the materials tab puts the
         # profession line - these four slots are what can_use() checks against.
@@ -1292,8 +1179,8 @@ class InventoryScreen(BaseScreen):
             _t = -(-cd // 1)
             active.append(f"Potion cooldown: {_t:.0f} turn{'s' if _t != 1 else ''}")
         self.renderer.draw_text(screen,
-                                "   ".join(active) if active else "No consumable buffs active.",
-                                (20, 60), color=COLOR_LIGHT_GRAY)
+                                self.renderer.truncate("   ".join(active) if active else "No consumable buffs active.", WIDE_PANEL.width - 110),
+                                (MATERIALS_START_X, 110), color=CREAM_DIM)
 
         # the sub-tabs, as on the materials tab: the open one gold, an empty kind dim
         everything = list(self._consumable_source(subject).consumables)
@@ -1301,50 +1188,33 @@ class InventoryScreen(BaseScreen):
         for c in everything:
             k = consumable_subtab(c)
             counts[k] = counts.get(k, 0) + 1
-        self.consumable_subtab_rects = {}
-        x = MATERIALS_START_X
-        for key, label in CONSUMABLE_SUBTABS:
-            n = counts.get(key, 0)
-            text = f"{label} ({n})" if n else label
-            w = self.renderer._get_font("small").size(text)[0] + 18
-            rect = pygame.Rect(x, MATERIAL_SUBTAB_Y, w, 22)
-            on = key == self.consumable_subtab
-            colour = COLOR_GOLD if on else ((170, 170, 180) if n else (85, 85, 92))
-            self.renderer.draw_rect(screen, rect, (45, 40, 30) if on else (28, 28, 34))
-            self.renderer.draw_rect(screen, rect, colour if on else (70, 70, 80), fill=False)
-            self.renderer.draw_text(screen, text, (rect.x + 9, rect.y + 3), size="small", color=colour)
-            self.consumable_subtab_rects[key] = rect
-            x += w + 6
+        self.consumable_subtab_rects = kit.subtabs(self.renderer, screen, [(t[0], t[1]) for t in CONSUMABLE_SUBTABS], counts, self.consumable_subtab, MATERIALS_START_X, MATERIAL_SUBTAB_Y)
         pool = self._shown_consumables(subject)
         if not everything:
-            self.renderer.draw_text(
-                screen, "No consumables yet. Vendors sell food, drink and potions.",
-                (MATERIALS_START_X, MATERIALS_GRID_Y), color=(150, 150, 150))
+            self._say_over(screen, "No consumables yet. Vendors sell food, drink and potions.", WIDE_PANEL)
         elif not pool:
-            self.renderer.draw_text(screen, "Nothing of this kind in your bags.",
-                                    (MATERIALS_START_X, MATERIALS_GRID_Y), color=(150, 150, 150))
+            self._say_over(screen, "Nothing of this kind in your bags.", WIDE_PANEL)
         else:
             for i, cons in enumerate(pool):
                 rect = self.consumables_rects[i]
                 usable = cons.required_level <= subject.level and cons.can_use(subject)
-                self.renderer.draw_rect(screen, rect, (35, 35, 40))
-                # Border carries usability, so an unusable stack reads as greyed
-                # rather than as a thing that ignores clicks for no reason.
-                self.renderer.draw_rect(screen, rect,
-                                        (210, 200, 140) if usable else (80, 80, 85),
-                                        fill=False)
-
-                if not self._draw_consumable_icon(screen, cons, rect, size=rect.width - 12):
+                if rect.y < 0:
+                    continue
+                kit.slot(screen, rect, "leather", usable and rect.collidepoint(pygame.mouse.get_pos()))
+                drawn = self._draw_consumable_icon(screen, cons, rect, size=rect.width - 24)
+                if not usable:                           # greyed, rather than a thing that ignores clicks for no reason
+                    veil = pygame.Surface((rect.width - 14, rect.height - 14), pygame.SRCALPHA)
+                    veil.fill((24, 16, 12, 150))
+                    screen.blit(veil, (rect.x + 7, rect.y + 7))
+                if not drawn:
                     display_name = self.renderer.truncate(cons.name, rect.width - 8, size="small")
                     self.renderer.draw_text(screen, display_name, (rect.x + 4, rect.y + 4),
                                             size="small", color=COLOR_LIGHT_GRAY)
 
-                self.renderer.draw_text(screen, f"x{cons.quantity}",
-                                        (rect.x + 4, rect.bottom - 16),
-                                        size="small", color=(220, 220, 220))
+                self.renderer.draw_text_shadow(screen, f"x{cons.quantity}", (rect.x + 9, rect.bottom - 23), self.renderer.bold(12), color=CREAM)
 
         self.renderer.draw_text(screen, "Click a consumable to use it.",
-                                (MATERIALS_START_X, SCREEN_HEIGHT - 60), color=(140, 140, 150))
+                                (MATERIALS_START_X, 662), color=CREAM_DIM)
 
         # The gear tab draws this and then returns before reaching here, so the
         # message has to be repeated for this view or every refusal from
@@ -1352,8 +1222,7 @@ class InventoryScreen(BaseScreen):
         # whole tab exists to fix.
         if self.equip_error:
             self.renderer.draw_text(screen, self.equip_error,
-                                    (MATERIALS_START_X, SCREEN_HEIGHT - 34),
-                                    color=COLOR_GOLD)
+                                    (MATERIALS_START_X + 260, 662), color=GILT)
 
         mouse_pos = pygame.mouse.get_pos()
         for i, rect in enumerate(self.consumables_rects):
@@ -1449,15 +1318,34 @@ class InventoryScreen(BaseScreen):
                                     size="small", color=color)
 
     #: the top row's plates: the open tab gold, everything else the same light grey on dark
-    TOP_FILL, TOP_FILL_ACTIVE = (38, 38, 44), (54, 46, 30)
-    TOP_EDGE, TOP_TEXT = (125, 125, 138), (205, 205, 215)
+    def _draw_top_tab(self, screen, rect, label, on):
+        """One of the three leather tabs on the satchel. The open one's a little taller and bright."""
+        r = rect if on else pygame.Rect(rect.x, rect.y + 5, rect.w, rect.h)
+        kit.tab(screen, r, "leather", on)
+        hot = rect.collidepoint(pygame.mouse.get_pos())
+        self.renderer.draw_text_shadow(screen, label, (r.centerx, r.y + 28), self.renderer.bold(15),
+                                       color=(255, 244, 214) if on else CREAM if hot else CREAM_DIM, center=True)
 
-    def _draw_top_button(self, screen, rect, label, active):
-        self.renderer.draw_rect(screen, rect, self.TOP_FILL_ACTIVE if active else self.TOP_FILL)
-        self.renderer.draw_rect(screen, rect, COLOR_GOLD if active else self.TOP_EDGE, fill=False)
-        h = self.renderer._get_font("normal", None).get_height()
-        self.renderer.draw_text(screen, label, (rect.centerx, rect.y + (rect.h - h) // 2),
-                                color=COLOR_GOLD if active else self.TOP_TEXT, center=True)
+    def _draw_slot(self, screen, rect, item, look, hot=False):
+        """A pocket and what's in it. -> True when its picture was drawn."""
+        kit.slot(screen, rect, look, hot)
+        if item is None:
+            return False
+        inner = round(rect.width * .78)
+        drawn = self._draw_item_icon(screen, item, rect, size=inner)
+        kit.rarity_edge(screen, rect, item.get_rarity_color())
+        return drawn
+
+    def _slot_label(self, screen, rect, text):
+        font = self.renderer.bold(13)
+        w = font.size(text)[0] + 22
+        x = rect.right + 6 if rect.centerx < STAND_PANEL.centerx else rect.x - 6 - w
+        r = pygame.Rect(x, rect.centery - 13, w, 26)
+        kit.button(screen, r, "paper_btn")
+        self.renderer.draw_text(screen, text, (r.centerx, r.y + 4), font_size=13, color=(60, 38, 22), center=True)
+
+    def _say_over(self, screen, text, panel):
+        self.renderer.draw_text_shadow(screen, text, (panel.centerx, panel.centery - 30), self.renderer._get_font(None, 16), color=CREAM, center=True)
 
     def _render_materials_tab(self, screen, subject):
         """Materials grid + profession skill readout. Kept as its own
@@ -1467,63 +1355,45 @@ class InventoryScreen(BaseScreen):
         doesn't interleave them."""
         shown = self._shown_materials(subject)
         self._build_materials_rects(len(shown))
-        self._draw_scroll_hint(screen, MATERIALS_START_X, MATERIALS_GRID_Y, MATERIALS_GRID_COLS * (MATERIALS_SLOT_SIZE + MATERIALS_SLOT_SPACING))
+        self._draw_scroll_hint(screen, MATERIALS_START_X, MATERIALS_GRID_Y, MATERIALS_GRID_COLS * (MATERIALS_SLOT_SIZE + MATERIALS_SLOT_SPACING), MATERIALS_BOTTOM)
 
         # Profession skill line, so gaining skill from gathering shows here as well as in the professions panel.
         # Small type and cut to the screen: with every trade learned it ran under the Close button.
         skills = subject.profession_skills or {}
         skill_parts = [f"{prof.title()}: {level}" for prof, level in skills.items()]
         skill_line = "  ".join(skill_parts) if skill_parts else "No gathering professions learned yet."
-        skill_line = self.renderer.truncate(skill_line, SCREEN_WIDTH - 40, size="small")
-        self.renderer.draw_text(screen, skill_line, (20, 62), size="small", color=COLOR_LIGHT_GRAY)
+        skill_line = self.renderer.truncate(skill_line, WIDE_PANEL.width - 110, size="small")
+        self.renderer.draw_text(screen, skill_line, (MATERIALS_START_X, 112), size="small", color=CREAM_DIM)
 
         # the subtabs: the open one gold, an empty one dim, each with how many stacks it holds
         counts = {"all": len(subject.materials or [])}
         for m in subject.materials or []:
             k = material_subtab(m)
             counts[k] = counts.get(k, 0) + 1
-        self.material_subtab_rects = {}
-        x = MATERIALS_START_X
-        current = getattr(self, "material_subtab", "all")
-        for key, label, _types in MATERIAL_SUBTABS:
-            n = counts.get(key, 0)
-            text = f"{label} ({n})" if n else label
-            w = self.renderer._get_font("small").size(text)[0] + 18
-            rect = pygame.Rect(x, MATERIAL_SUBTAB_Y, w, 22)
-            on = key == current
-            colour = COLOR_GOLD if on else ((170, 170, 180) if n else (85, 85, 92))
-            self.renderer.draw_rect(screen, rect, (45, 40, 30) if on else (28, 28, 34))
-            self.renderer.draw_rect(screen, rect, colour if on else (70, 70, 80), fill=False)
-            self.renderer.draw_text(screen, text, (rect.x + 9, rect.y + 3), size="small", color=colour)
-            self.material_subtab_rects[key] = rect
-            x += w + 6
+        self.material_subtab_rects = kit.subtabs(self.renderer, screen, [(t[0], t[1]) for t in MATERIAL_SUBTABS], counts, self.material_subtab, MATERIALS_START_X, MATERIAL_SUBTAB_Y)
 
         if not subject.materials:
-            self.renderer.draw_text(screen, "No materials yet. Gather herbs and ore out in the world.",
-                                    (MATERIALS_START_X, MATERIALS_GRID_Y), color=(150, 150, 150))
+            self._say_over(screen, "No materials yet. Gather herbs and ore out in the world.", WIDE_PANEL)
             return
         if not shown:
-            self.renderer.draw_text(screen, "Nothing of this kind in your bags.",
-                                    (MATERIALS_START_X, MATERIALS_GRID_Y), color=(150, 150, 150))
+            self._say_over(screen, "Nothing of this kind in your bags.", WIDE_PANEL)
             return
 
         for i, material in enumerate(shown):
             rect = self.materials_rects[i]
-            self.renderer.draw_rect(screen, rect, (35, 35, 40))
+            if rect.y < 0:
+                continue
             from entities.material import _rarity_of
-            frame = material.get_rarity_color() if _rarity_of(getattr(material, "material_id", None)) \
-                else (150, 150, 150)
-            self.renderer.draw_rect(screen, rect, frame, fill=False)
-
-            icon_drawn = self._draw_material_icon(screen, material, rect, size=rect.width - 12)
+            kit.slot(screen, rect, "leather", rect.collidepoint(pygame.mouse.get_pos()))
+            icon_drawn = self._draw_material_icon(screen, material, rect, size=rect.width - 24)
+            if _rarity_of(getattr(material, "material_id", None)):
+                kit.rarity_edge(screen, rect, material.get_rarity_color())
             if not icon_drawn:
                 display_name = self.renderer.truncate(material.name, rect.width - 8, size="small")
                 self.renderer.draw_text(screen, display_name, (rect.x + 4, rect.y + 4),
                                         size="small", color=COLOR_LIGHT_GRAY)
 
-            self.renderer.draw_text(screen, f"x{material.quantity}",
-                                    (rect.x + 4, rect.bottom - 16),
-                                    size="small", color=(220, 220, 220))
+            self.renderer.draw_text_shadow(screen, f"x{material.quantity}", (rect.x + 9, rect.bottom - 23), self.renderer.bold(12), color=CREAM)
 
         # Hover tooltip - name, profession/tier, flavor text. Reuses the
         # same mouse-position pattern as the gear tab's item tooltip, just
@@ -1604,8 +1474,8 @@ class InventoryScreen(BaseScreen):
 
         box_w, box_h = 420, 200
         box = pygame.Rect((SCREEN_WIDTH - box_w) // 2, (SCREEN_HEIGHT - box_h) // 2 - 20, box_w, box_h)
-        self.renderer.draw_rect(screen, box, (25, 25, 30))
-        self.renderer.draw_rect(screen, box, item.get_rarity_color(), fill=False)
+        if not kit.panel(screen, box.inflate(76, 76), "satchel"):
+            self.renderer.draw_rect(screen, box, (25, 25, 30))
 
         self.renderer.draw_text(screen, "Destroy Item?", (box.x + 20, box.y + 16),
                                 color=COLOR_GOLD, size="large")
@@ -1628,7 +1498,7 @@ class InventoryScreen(BaseScreen):
             self.renderer.draw_text(screen, "It's a quest item, so you may need to find another.",
                                     (box.x + 20, box.y + 112), color=COLOR_GOLD, size="small")
 
-        self.renderer.draw_button(screen, self.destroy_yes_button, "Destroy")
+        self.renderer.draw_button(screen, self.destroy_yes_button, "Destroy", color=(200, 60, 50))
         self.renderer.draw_button(screen, self.destroy_no_button, "Cancel")
 
     def _get_hovered_item(self, mouse_pos, subject, bag=None):

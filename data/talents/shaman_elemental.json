@@ -84,9 +84,9 @@
       "hex_x": -3,
       "hex_y": -4,
       "effects": {
-        "ability_shaman_earth_shock_cooldown": 1,
-        "ability_shaman_flame_shock_cooldown": 1,
-        "ability_shaman_frost_shock_cooldown": 1
+        "ability_shaman_earth_shock_cooldown": 0.2,
+        "ability_shaman_flame_shock_cooldown": 0.2,
+        "ability_shaman_frost_shock_cooldown": 0.2
       },
       "_source": "WotLK row 1: 'Reduces the cooldown of your Shock and Wind Shear spells by 0.2-1 sec.' Built as 1 turn flat across all three Shocks - ability_<id>_cooldown is FLAT turns and talented_cooldown clamps at 1, so five ranks cannot drive a Shock to zero. Wind Shear does not exist.",
       "connected_to": [

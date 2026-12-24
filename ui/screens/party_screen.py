@@ -34,6 +34,7 @@ from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.recruit_portrait import get_recruit_portrait, get_recruit_face
 from entities.party import FRONT_ROW, BACK_ROW, MAX_PARTY_SIZE, BENCH_XP_RATIO, MAX_BENCH
+from ui import kit
 from ui import backdrops as _bd
 from ui import theme as _bd_theme
 
@@ -107,16 +108,14 @@ def _ornate_frame(screen, rect, corner=58):
 
 def _card(screen, rect, fill, edge):
     """A soft rounded card: the restyled character screen's building block (Kyle, 18 Dec 2026)."""
-    pygame.draw.rect(screen, fill, rect, border_radius=8)
-    pygame.draw.rect(screen, edge, rect, 1, border_radius=8)
+    kit.plate(screen, rect, fill, edge, 1)
 
 
 def _chip(renderer, screen, text, x, y, col):
     """A small rounded label; returns its right edge."""
     w = renderer._get_font(font_size=13).size(text)[0] + 20
     r = pygame.Rect(x, y, w, 24)
-    pygame.draw.rect(screen, col, r, border_radius=12)
-    pygame.draw.rect(screen, tuple(min(255, c + 50) for c in col), r, 1, border_radius=12)
+    kit.plate(screen, r, col, tuple(min(255, c + 50) for c in col), 1)
     renderer.draw_text(screen, text, (x + 10, y + 4), font_size=13, color=(240, 236, 225))
     return r.right
 
@@ -500,6 +499,8 @@ class PartyScreen(BaseScreen):
                                 size="large", color=COLOR_GOLD)
         # the friendship test lives in the test menu's Friendship tab now (Kyle, 18 Dec 2026)
         for rect, label in ((self.close_button, "Close"),):
+            if kit.seal(screen, pygame.Rect(rect.right - 48, rect.y, 48, 50)):
+                continue
             if _plate(screen, "button", rect, edge=16):
                 bf = self.renderer._get_font(font_size=16)
                 self.renderer.draw_text_shadow(screen, label, (rect.centerx - bf.size(label)[0] // 2,
@@ -578,11 +579,7 @@ class PartyScreen(BaseScreen):
         face_px = min(FACE, row_h - 12)
         rect = pygame.Rect(ROSTER_X, y, ROSTER_W, row_h - 6)
         selected = member is self.selected
-        self.renderer.draw_rect(screen, rect,
-                                COLOR_PANEL_SEL if selected else COLOR_PANEL)
-        self.renderer.draw_rect(screen, rect,
-                                COLOR_GOLD if selected else (70, 70, 80),
-                                fill=False)
+        kit.row(screen, rect, selected, rect.collidepoint(pygame.mouse.get_pos()))
 
         # Portrait slot: the recruit's face, or an empty frame for the hero (no portrait yet).
         frame = pygame.Rect(rect.x + 4, rect.y + (rect.height - face_px) // 2, face_px, face_px)
@@ -726,8 +723,7 @@ class PartyScreen(BaseScreen):
 
         panel = pygame.Rect(DETAIL_X, DETAIL_Y,
                             SCREEN_WIDTH - DETAIL_X - 20, SCREEN_HEIGHT - DETAIL_Y - 60)
-        self.renderer.draw_rect(screen, panel, COLOR_PANEL)
-        self.renderer.draw_rect(screen, panel, (80, 80, 90), fill=False)
+        kit.plate(screen, panel, COLOR_PANEL, (80, 80, 90))
         _ornate_frame(screen, panel)
 
         top = self._render_tabs(screen, panel)
@@ -1063,8 +1059,7 @@ class PartyScreen(BaseScreen):
         x = min(pos[0] + 18, SCREEN_WIDTH - w - 8)
         y = min(pos[1] + 14, SCREEN_HEIGHT - h - 8)
         box = pygame.Rect(x, y, w, h)
-        pygame.draw.rect(screen, (16, 16, 22), box)
-        pygame.draw.rect(screen, (196, 158, 74), box, 1)
+        kit.plate(screen, box, (16, 16, 22), (196, 158, 74), 1)
         for i, (t, kind) in enumerate(wrapped):
             self.renderer.draw_text(screen, t, (x + 10, y + 7 + i * 19), size="small", color=colours.get(kind))
 

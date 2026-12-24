@@ -7,6 +7,7 @@ from config import COLOR_WHITE, COLOR_DARK_GRAY, COLOR_GOLD
 from core.game_states import GameState
 from core.save_system import SaveSystem
 from entities.character import Character
+from ui import kit
 from ui.screens.base_screen import BaseScreen
 from ui.sprite_loader import get_npc_sprite
 from world.race_registry import get_available_races, get_gender, sprite_base_path
@@ -592,10 +593,7 @@ class CharacterCreationScreen(BaseScreen):
         text is drawn once into a tall page and shown through the panel, which scrolls with the mouse wheel."""
         from ui.class_blurbs import info
         rect = self.INFO_RECT
-        shade = pygame.Surface(rect.size, pygame.SRCALPHA)
-        shade.fill((12, 13, 22, 225))
-        screen.blit(shade, rect.topleft)
-        pygame.draw.rect(screen, (150, 125, 75), rect, 2, border_radius=4)
+        kit.panel(screen, rect.inflate(18, 18), "case", 0.36, clasp=False)
         if getattr(self, "_info_for", None) != class_name:
             self._info_for = class_name
             self.info_scroll = 0
@@ -677,7 +675,7 @@ class CharacterCreationScreen(BaseScreen):
         # Title
         self.renderer.draw_text(
             screen, "Create Character", (412 - self.renderer.font_large.size("Create Character")[0] // 2, 34),
-            color=COLOR_WHITE, size="large"
+            color=kit.GILT, size="large"
         )
         
         # Class selection
@@ -705,8 +703,7 @@ class CharacterCreationScreen(BaseScreen):
         self.renderer.draw_button(screen, self.variant_prev_button, "<")
         self.renderer.draw_button(screen, self.variant_next_button, ">")
 
-        pygame.draw.rect(screen, (30, 30, 35), self.preview_rect)
-        pygame.draw.rect(screen, (90, 90, 100), self.preview_rect, 2)
+        kit.plate(screen, self.preview_rect, (30, 30, 35), (90, 90, 100), 2)
         if gender_option and gender_option.variants:
             base_path = sprite_base_path(self._current_race().race_id, gender_option.gender_id, self.selected_variant)
             # by height, so the taller new looks (docs/archive/player_sprite_prompts.md) fit the box instead of spilling out of it

@@ -17,6 +17,7 @@ import pygame
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
+from ui import kit
 from ui import backdrops as _bd
 
 LIST_X, LIST_Y, LIST_W, ROW_H = 20, 90, 430, 50
@@ -164,8 +165,9 @@ class SocketScreen(BaseScreen):
     def render(self, screen):
         from world import jewelcrafting as J
         _bd.fill(screen, "craft_arcane", (12, 12, 18))
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=64)
         title = "SOCKET GEMS" if self.mode == "socket" else "REMOVE GEMS"
-        self.renderer.draw_text(screen, title, (20, 20), size="large", color=COLOR_GOLD)
+        kit.heading(self.renderer, screen, title, (34, 18))
         hint = ("Pick an item, pick a gem, then click a socket." if self.mode == "socket" else
                 "Pick an item, then click a gem to have it taken out. The jeweller charges for each one.")
         self.renderer.draw_text(screen, hint, (20, 58), color=(170, 170, 180))
@@ -188,8 +190,7 @@ class SocketScreen(BaseScreen):
         for owner, it, where in gear[self.scroll:self.scroll + visible]:
             rect = pygame.Rect(LIST_X, y, LIST_W - GUTTER, ROW_H - 4)
             chosen = it is self.selected_item
-            self.renderer.draw_rect(screen, rect, (40, 40, 52) if chosen else (26, 26, 32))
-            self.renderer.draw_rect(screen, rect, it.get_rarity_color() if chosen else (70, 70, 80), fill=False)
+            kit.plate(screen, rect, (40, 40, 52) if chosen else (26, 26, 32), it.get_rarity_color() if chosen else (70, 70, 80))
             filled = sum(1 for s in J.sockets(it) if s.get("gem"))
             self.renderer.draw_text(screen, self.renderer.truncate(it.name, rect.width - 16), (rect.x + 8, rect.y + 3), color=it.get_rarity_color())
             self.renderer.draw_text(screen, f"{where}, {filled} of {len(J.sockets(it))} sockets filled",
@@ -207,8 +208,7 @@ class SocketScreen(BaseScreen):
                 rect = pygame.Rect(PANEL_X, py, 520, 40)
                 colour = J.SOCKET_COLOURS.get(s["color"], (150, 150, 150))
                 armed = self.armed_socket == i
-                self.renderer.draw_rect(screen, rect, (34, 30, 30) if armed else (26, 26, 32))
-                self.renderer.draw_rect(screen, rect, colour, fill=False)
+                kit.plate(screen, rect, (34, 30, 30) if armed else (26, 26, 32), colour)
                 pygame.draw.circle(screen, colour, (rect.x + 20, rect.centery), 11)
                 name, stats, fits = J.describe_socket(s)
                 if stats:
@@ -266,8 +266,7 @@ class SocketScreen(BaseScreen):
                 rect = pygame.Rect(PANEL_X, gy, 560 - GUTTER, 30)
                 chosen = cid == self.selected_gem
                 colour = J.SOCKET_COLOURS.get(g["color"], (200, 200, 200))
-                self.renderer.draw_rect(screen, rect, (40, 40, 52) if chosen else (24, 24, 30))
-                self.renderer.draw_rect(screen, rect, colour if chosen else (60, 60, 70), fill=False)
+                kit.plate(screen, rect, (40, 40, 52) if chosen else (24, 24, 30), colour if chosen else (60, 60, 70))
                 fits = "any" if g["color"] == "prismatic" else " or ".join(sorted(J.FITS[g["color"]]))
                 stats = J.stat_text(g["stats"])
                 ic = self._icons.get(cid)

@@ -11,6 +11,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.scrollbar import ScrollBar, GUTTER
+from ui import kit
 from ui import backdrops as _bd
 
 SLOT_X, SLOT_Y, SLOT_W, SLOT_H = 20, 110, 560, 96
@@ -118,7 +119,8 @@ class SoulScreen(BaseScreen):
         from world import runes as R
         who = self._who()
         _bd.fill(screen, "menu_camp", (10, 10, 16))
-        self.renderer.draw_text(screen, f"{who.name.upper()}'S SOUL", (20, 20), size="large", color=COLOR_GOLD)
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=64)
+        kit.heading(self.renderer, screen, f"{who.name.upper()}'S SOUL", (34, 18))
         self.renderer.draw_text(screen, "Three runes and one Capstone. Pick a slot, then a rune from your bags. "
                                         "Imprinting over a rune destroys it.", (20, 66), color=(170, 170, 180))
         self.renderer.draw_button(screen, self.close_button, "Close")
@@ -130,8 +132,7 @@ class SoulScreen(BaseScreen):
             cap = i == R.CAPSTONE_SLOT
             chosen = i == self.slot
             edge = CAPSTONE_COLOUR if cap else (150, 140, 200)
-            self.renderer.draw_rect(screen, rect, (40, 36, 52) if chosen else (24, 24, 32))
-            self.renderer.draw_rect(screen, rect, edge if chosen else (70, 70, 85), fill=False)
+            kit.plate(screen, rect, (40, 36, 52) if chosen else (24, 24, 32), edge if chosen else (70, 70, 85))
             rn = R.rune(soul[i])
             label = "Capstone" if cap else f"Rune {i + 1}"
             tx = rect.x + 12
@@ -192,8 +193,7 @@ class SoulScreen(BaseScreen):
             fits, _why = R.can_imprint(who, self.slot, rid)
             armed = rid == self.armed
             colour = CAPSTONE_COLOUR if rn["capstone"] else ROLE_COLOURS.get(rn.get("role", "any"), COLOR_WHITE)
-            self.renderer.draw_rect(screen, rect, (44, 36, 30) if armed else ((30, 32, 38) if fits else (22, 22, 26)))
-            self.renderer.draw_rect(screen, rect, colour if fits else (60, 60, 70), fill=False)
+            kit.plate(screen, rect, (44, 36, 30) if armed else ((30, 32, 38) if fits else (22, 22, 26)), colour if fits else (60, 60, 70))
             icon = self._icon(rid, ROW_H - 10)
             tx = rect.x + 10
             if icon is not None:
