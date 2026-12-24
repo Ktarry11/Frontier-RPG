@@ -423,6 +423,9 @@ class HostFight:
         fighters.update({pid: self.called.get(pid, "Friend") for pid, got in self.chars.items()
                          if got and pid in self.co.peers})
         if len(fighters) < 2:
+            for enemy, it in getattr(eng, "coop_overflow", None) or []:      # nobody left to roll against
+                eng.post_drop(enemy, it)
+            eng.coop_overflow = []
             return
         player = screen.state_manager.player
         try:
@@ -523,6 +526,8 @@ def _held_gear(player, eng):
         if _gear(it) and it in player.inventory:
             player.inventory.remove(it)
             out.append(it)
+    out += [it for _enemy, it in getattr(eng, "coop_overflow", None) or []]       # what didn't fit in their bags
+    eng.coop_overflow = []
     return out
 
 

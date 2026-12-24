@@ -15,10 +15,8 @@ How this file works:
 ---
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
-- **Asked for on 24 Dec 2026** (Kyle: "ensuring that everything being built is seamlessly integrated, like crafting, drops, even sprite drops,
-  auction house updates, collection tab updates", "with new factions we need new tabbards and new mounts. We should have raid only mounts"):
-  an audit of every zone, dungeon and raid for all of that; a tabard and a mount for every faction without; mounts that only raids drop; then
-  "the whole multi-player aspected", tested with a host and friends in separate games.
+- **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,
+  dungeons, raids, loot, trading, and dropping out in the middle of a fight, with everything that's been built since.
 - **Asked for on 23 Dec 2026:** "look over smoke tests, class balance, skills etc." Done on 23 and 24 Dec, and one thing's left to watch:
   the Tideweaver healer reads about 30% high at level 40 only. Worth a look once Kyle has healed with one.
 

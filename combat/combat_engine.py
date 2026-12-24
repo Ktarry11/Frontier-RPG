@@ -145,6 +145,8 @@ class CombatEngine:
         #: name three, and losing a boss weapon matters more than losing a
         #: Choice Demon Horn.
         self.loot_missed = []
+        #: names among them that went to the mailbox instead (_no_room): a boss's better things and every collectable
+        self.loot_posted = []
         # What each ally remembers about THIS fight only (how often they have used an ability,
         # who they hit last) - see Ability._cast_riders.
         for _ally in self.party.members:
@@ -1605,6 +1607,45 @@ class CombatEngine:
                 cls._loot_item_drop_table = {}
         return cls._loot_item_drop_table.get(creature_name, [])
 
+    def _no_room(self, enemy, item):
+        """A drop that didn't fit in the bags. A boss's rare and epic things, and every collectable (a mount, a charm),
+        go to the mailbox, because some bosses can only be fought once a week. Anything else is left behind."""
+        name = item.name
+        # CO-OP: gear is Need/Greed's, bags or no bags. In a friend's own payout it isn't theirs yet, and the fight host's
+        # goes into the roll with the rest (coop/fight._held_gear reads coop_overflow)
+        from coop.payout import _gear
+        if _gear(item):
+            if getattr(self, "_coop_guest", False):
+                return
+            if any(getattr(m, "_coop_owner", None) for m in getattr(self.party, "members", None) or []):
+                self.coop_overflow = getattr(self, "coop_overflow", []) + [(enemy, item)]
+                self.combat_log.append(f"{enemy.name} dropped: {name}!")
+                return
+        self.post_drop(enemy, item)
+
+    def post_drop(self, enemy, item):
+        """To the mailbox if it's worth the stamp, else left behind (see _no_room)."""
+        name = item.name
+        keep = str(getattr(item, "item_id", "")).startswith("collectable_") or getattr(item, "rarity", "") in ("epic", "legendary") \
+            or (getattr(enemy, "is_boss", False) and getattr(item, "rarity", "") == "rare")
+        if keep and self.party is not None:
+            try:
+                from world.mail import Letter
+                from world.market.goods import pack
+                from world.market.market import market_of
+                market = market_of(self.party)
+                self.party.mail.deliver(Letter(enemy.name, "Left behind: " + name, copper=0, goods=[pack(item)],
+                                               body="Your bags were full, so this came by post.", kind="parcel",
+                                               sent_at=market.clock))
+                self.combat_log.append(f"{enemy.name} dropped {name}. Your bags are full, so it's in your mailbox.")
+                self.loot_missed.insert(0, name)
+                self.loot_posted.append(name)
+                return
+            except Exception as exc:            # noqa: BLE001
+                print(f"WARNING: couldn't post {name}: {exc}")
+        self.combat_log.append(f"{enemy.name} dropped {name}, but your bags are full!")
+        self.loot_missed.insert(0, name)
+
     def _resolve_victory(self):
         """Award XP, loot and currency once every enemy is down."""
         self.is_active = False
@@ -1916,9 +1957,7 @@ class CombatEngine:
                     # below is unaffected, but the item itself never enters
                     # inventory. Silently eating the drop would just look
                     # like a missing-loot bug, so it's called out in the log.
-                    self.combat_log.append(
-                        f"{enemy.name} dropped {loot.name}, but your bags are full!")
-                    self.loot_missed.insert(0, loot.name)
+                    self._no_room(enemy, loot)
 
             # NAMED EPICS. Kyle, 2026-10-28: "occasional drops as epic after lvl 30 in Dungeons
             # and also for world drop after lvl 30." Rolled separately from the gear roll above
@@ -1933,9 +1972,7 @@ class CombatEngine:
                     self.loot_gained.append(epic)
                     self.combat_log.append(f"{enemy.name} dropped: {epic.name}!")
                 else:
-                    self.combat_log.append(
-                        f"{enemy.name} dropped {epic.name}, but your bags are full!")
-                    self.loot_missed.insert(0, epic.name)
+                    self._no_room(enemy, epic)
 
             # RECIPE SCROLLS. entities/recipe_drops.py decides; world/recipe_manager builds the
             # item; the inventory screen already knows how to learn from one on click. This call
@@ -1971,15 +2008,14 @@ class CombatEngine:
             # A WILD MOUNT, rarely, from the one open-world rare that fits it (sheets H9 and H10, 19 Nov 2026;
             # world/collection.rare_drop). It's a Collection item, so it can be learned, sold or mailed like any.
             from world.collection import rare_drop, make_item as _make_collectable
-            _mount_id = rare_drop(enemy.name) if getattr(enemy, "is_boss", False) else None
+            _mount_id = rare_drop(enemy.name, heroic=bool(self.heroic)) if getattr(enemy, "is_boss", False) else None
             _mount = _make_collectable(_mount_id) if _mount_id else None
             if _mount is not None:
                 if self.player.add_to_inventory(_mount):
                     self.loot_gained.append(_mount)
                     self.combat_log.append(f"{enemy.name} dropped: {_mount.name}!")
                 else:
-                    self.combat_log.append(f"{enemy.name} dropped {_mount.name}, but your bags are full!")
-                    self.loot_missed.insert(0, _mount.name)
+                    self._no_room(enemy, _mount)
 
             # ITS OWN LOOK, one kill in a thousand: the charm that lets you walk the map as this creature, a bag item
             # like any collectable, to learn or to sell (Kyle, 12 Dec 2026)
@@ -1991,8 +2027,7 @@ class CombatEngine:
                     self.loot_gained.append(_look)
                     self.combat_log.append(f"{enemy.name} dropped: {_look.name}!")
                 else:
-                    self.combat_log.append(f"{enemy.name} dropped {_look.name}, but your bags are full!")
-                    self.loot_missed.insert(0, _look.name)
+                    self._no_room(enemy, _look)
 
             # Per-creature LootItem drops (quest items, materials, trash)
             # - a real drop table, separate from the gear roll above.

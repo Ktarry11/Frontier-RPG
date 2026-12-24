@@ -995,6 +995,7 @@ class CombatScreen(BaseScreen):
         eng.copper_earned = getattr(paid, "copper_earned", 0) if paid is not None else 0
         eng.loot_gained = list(getattr(paid, "loot_gained", []) or []) if paid is not None else []
         eng.loot_missed = list(getattr(paid, "loot_missed", []) or []) if paid is not None else []
+        eng.loot_posted = list(getattr(paid, "loot_posted", []) or []) if paid is not None else []
         eng.trash_gained = getattr(paid, "trash_gained", 0) if paid is not None else 0
         eng.trash_value = getattr(paid, "trash_value", 0) if paid is not None else 0
         for text, _c in (g.payout or [])[1:]:
@@ -3201,12 +3202,17 @@ class CombatScreen(BaseScreen):
             warn = pygame.Rect(x0, y, inner_w, warn_h)
             self.renderer.draw_rect(screen, warn, (46, 22, 22))
             self.renderer.draw_rect(screen, warn, (235, 140, 90), fill=False)
-            head = ("YOUR BAGS ARE FULL - 1 drop left behind" if len(missed) == 1
-                    else f"YOUR BAGS ARE FULL - {len(missed)} drops left behind")
+            posted = list(getattr(eng, "loot_posted", None) or [])
+            gone = len(missed) - len(posted)
+            bits = ([f"{len(posted)} in your mailbox"] if posted else []) + \
+                   ([f"{gone} {'drop' if gone == 1 else 'drops'} left behind"] if gone else [])
+            head = "YOUR BAGS ARE FULL - " + ", ".join(bits)
             self.renderer.draw_text(screen, head, (warn.centerx - self.renderer.font_normal.size(head)[0] // 2,
                                                    warn.y + 8), color=(255, 170, 110))
             wy = warn.y + 34
             for nm in missed[:warn_rows]:
+                if nm in posted:
+                    nm = f"{nm} (in your mailbox)"
                 line = self.renderer.wrap_text(str(nm), warn.width - 24)[0]
                 self.renderer.draw_text(screen, line, (warn.centerx - self.renderer.font_normal.size(line)[0] // 2,
                                                        wy), color=(225, 190, 160))

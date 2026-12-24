@@ -357,6 +357,17 @@ MOUNT_LENGTH_TILES = {
     # the Collection's six (docs/archive/collection_art_prompts.md, Sheet C)
     "bone_white_kodo": 5.0, "steamwheedle_runabout": 3.4, "tidecaller_sea_turtle": 4.6, "dread_elk_of_felwood": 4.0,
     "sunreach_hawkstrider": 3.8, "ashen_nightmare": 4.1,
+    # the raids' (sheets RM1 and RM2, 24 Dec 2026): bigger than most, because of where they come from
+    "unhinged": 4.2, "shade_of_the_hush": 4.4, "caged_thunder": 4.6, "eclipse_kodo": 5.0, "least_coil": 3.7,
+    "red_glass_destrier": 4.0, "wolf_that_fell_upward": 4.5, "festival_fox": 4.1, "moon_drowned_moth": 4.3,
+    "freewater_oryx": 3.8, "unjoined_own_camel": 3.8, "long_hunt_smoke_stag": 4.1,
+}
+#: every other mount. It was 2.8, which left a hundred of them shorter than the people riding them (24 Dec 2026)
+MOUNT_LENGTH_DEFAULT = 3.5
+# A saddle that isn't in the middle: facing -> (how far across, how far up) as fractions of the picture.
+MOUNT_SADDLE = {
+    "least_coil": {"left": (0.66, 0.40), "right": (0.34, 0.40), "down": (0.72, 0.38), "up": (0.45, 0.42)},
+    "unjoined_own_camel": {"left": (0.62, 0.72), "right": (0.38, 0.72)},
 }
 # Where the saddle seat sits, as a fraction of the sprite's height up from its feet, per view.
 MOUNT_SEAT = {"down": 0.56, "up": 0.56, "left": 0.52, "right": 0.52}
@@ -390,7 +401,8 @@ def _mount_sheet(mount_id, direction):
 
 
 def get_mount_sprite(mount_id, direction, tile_size):
-    """Scaled mount sprite (assets/mounts/<id>_<dir>.png) or None.  Returns (surface, seat_fraction)."""
+    """Scaled mount sprite (assets/mounts/<id>_<dir>.png) or None.  Returns (surface, seat_fraction, across): how far
+    up and how far across the picture its saddle is."""
     if direction not in MOUNT_SEAT:
         return None
     cache_key = ("mount", mount_id, direction, tile_size)
@@ -405,10 +417,11 @@ def get_mount_sprite(mount_id, direction, tile_size):
             avg_w = sum(x.get_width() for x in sides) / len(sides)
             from world.collection_art import split_colourway
             base = (split_colourway(mount_id) or (None, mount_id))[1]
-            k = MOUNT_LENGTH_TILES.get(base, 2.8) * tile_size / avg_w
+            k = MOUNT_LENGTH_TILES.get(base, MOUNT_LENGTH_DEFAULT) * tile_size / avg_w
             scaled = pygame.transform.smoothscale(
                 sheet, (max(1, round(sheet.get_width() * k)), max(1, round(sheet.get_height() * k))))
-            result = (scaled, MOUNT_SEAT[direction])
+            across, seat = MOUNT_SADDLE.get(base, {}).get(direction, (0.5, MOUNT_SEAT[direction]))
+            result = (scaled, seat, across)
     except (pygame.error, ValueError, ZeroDivisionError):
         result = None
     _sprite_cache[cache_key] = result

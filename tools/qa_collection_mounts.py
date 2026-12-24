@@ -50,16 +50,19 @@ def main():
         src = eff.get("drops_from")
         if src:
             wild += 1
-            if not creatures.get(src, {}).get("is_boss"):
-                bad.append(f"{e['id']} drops from {src}, which isn't a rare")
+            for one in (src if isinstance(src, list) else [src]):
+                if not creatures.get(one, {}).get("is_boss"):
+                    bad.append(f"{e['id']} drops from {one}, which isn't a rare or a boss")
+                if C.rare_drop(one, _Always(), heroic=True) != e["id"]:
+                    bad.append(f"{e['id']}: the combat roll never hands it out off {one}")
+            if eff.get("heroic_only") and C.rare_drop(src[0], _Always()) == e["id"]:
+                bad.append(f"{e['id']} drops off heroic")
             if eff.get("dungeon_boss"):
                 pass        # a dungeon's last boss (tools/build_collection.py DUNGEON_MOUNTS): is_boss is the test
             elif src in hidden or not any(not is_hidden(z) for z in in_subzone.get(src, ())):
                 bad.append(f"{e['id']}'s rare stands in no open-world subzone")
             if not 0.01 <= float(eff.get("drop_chance", 0)) <= 0.10:
                 bad.append(f"{e['id']}'s drop chance {eff.get('drop_chance')} is outside 1-10%")
-            if C.rare_drop(src, _Always()) != e["id"]:
-                bad.append(f"{e['id']}: the combat roll never hands it out")
         if e.get("kind") == "mount" and (src or eff.get("exalted_mount_of")):
             stem = e["id"]
             for f in FACINGS:

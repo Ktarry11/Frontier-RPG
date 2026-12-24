@@ -620,6 +620,49 @@ for cid, name, boss, blurb in DUNGEON_MOUNTS:
         needs_art=True)
     ITEMS[-1].update(found_only=True, source=f"boss:{boss}")
 
+# ---------------------------------------------------------------- raid mounts (sheets RM1 and RM2, 24 Dec 2026)
+# Kyle: "We should have raid only mounts." One off the last boss of each raid, one that any of the seven leviathans can
+# carry, one off Morrigan's Champion, one off the other six under the Lodge, and two off the last boss of a level 60
+# dungeon on heroic. FOUND ONLY: no trader lists them. tools/qa_integration.py holds every raid to having one.
+_LEVIATHANS = ("Grandmother Coil", "The Pale Shark", "The Lure", "The Trench Ghost", "The Walking Hill",
+               "The Bell Mother", "The Boiling Fist")
+_UNDER_THE_LODGE = ("The First Animal", "The Last Wave", "Lord Aelthas of the Lanterns", "The Governor of Kalimdor",
+                    "The Farseer Who Noticed", "The Last Warchief")
+RAID_MOUNTS = (
+    # id, name, who drops it, the chance a kill, only on heroic, where it comes from, blurb
+    ("unhinged", "Unhinged", ("The Hinge",), 0.05, False, "The Hinge drops it in Gallery Zero, now and then.",
+     "The Hinge lost a few of its own when it came apart, and they've folded themselves into a horse."),
+    ("shade_of_the_hush", "Shade of the Hush", ("Shadow of Tethys",), 0.05, False,
+     "The Shadow of Tethys drops it in the Sunless Call, now and then.",
+     "It followed the shadow up out of the dark, and it's decided that it would rather follow you."),
+    ("caged_thunder", "Caged Thunder", ("Thrundvar, the Engine That Hungers",), 0.05, False,
+     "Thrundvar drops it in the Underforge of the First House, now and then.",
+     "The First House built a big cage for the storm, and then a small one for whatever fell off it."),
+    ("eclipse_kodo", "Kodo Under the Black Sun", ("Cairne Bloodhoof, Unmade",), 0.05, False,
+     "Cairne Bloodhoof drops it on the Fallen Bluff, now and then.",
+     "The last of the Bluff's own herd. The light between its horns doesn't warm anything."),
+    ("least_coil", "Least Coil", _LEVIATHANS, 0.02, False, "Any of the seven leviathans might be carrying it.",
+     "Grandmother Coil's youngest by about nine hundred years. It bites, and it's sorry afterwards."),
+    ("red_glass_destrier", "Red Glass Destrier", ("Morrigan's Champion",), 0.05, False,
+     "Morrigan's Champion drops it, now and then.",
+     "The Champion's own horse, from before he signed. It still turns its head when it hears a trumpet."),
+    ("wolf_that_fell_upward", "Wolf That Fell Upward", _UNDER_THE_LODGE, 0.02, False,
+     "Any of the Seven Under the Lodge might be carrying it, apart from Morrigan's Champion.",
+     "It's made of the sand that runs upward in the Caverns, and it runs the same way when you let it."),
+    ("festival_fox", "Festival Fox", ("The Guest Who Brought It",), 0.02, True,
+     "The Guest Who Brought It drops it in the Festival House on heroic, now and then.",
+     "It waited outside the Festival House for a master who went in to dance. The lanterns are still lit."),
+    ("moon_drowned_moth", "Moon-Drowned Moth", ("The Other Moon",), 0.02, True,
+     "The Other Moon drops it in the Drowned Moon on heroic, now and then.",
+     "It flew at the only light that it could see, and the light was at the bottom of the sea."),
+)
+for cid, name, bosses, chance, heroic, where, blurb in RAID_MOUNTS:
+    add(cid, f"Reins of the {name}", "mount", 750, "epic", blurb,
+        {"mount_id": cid, "mount_name": name, "tier": 1, "drops_from": list(bosses), "drop_chance": chance,
+         "dungeon_boss": True, "where": where, **({"heroic_only": True} if heroic else {})},
+        f"col_reins_{cid}", needs_art=False)
+    ITEMS[-1].update(found_only=True, source=f"boss:{bosses[0]}")
+
 # ---------------------------------------------------------------- achievement mounts (sheets AM1 and AM2, 12 Dec 2026)
 # Kyle: "unique mounts as rewards for the hardest achievements", then "give me art for 1 and 2". Each comes with its
 # achievement (world/achievements.MOUNTS) and nowhere else, so it's FOUND ONLY and never on the auction house.
@@ -702,6 +745,8 @@ EXALTED_MOUNTS = (
     # the Caverns of Time (23 Dec 2026): the stag that Aravel followed, the Lumen Stag's figure in smoke
     ("the_long_hunt", "long_hunt_smoke_stag", "Stag the Colour of Smoke",
      "Aravel Nightrunner followed it out of his own supper ten thousand years ago. It's stopped running, and it's standing by the door."),
+    ("the_unclaimed", "freewater_oryx", "Freewater Oryx",
+     "A pale desert oryx with two water skins behind the saddle and four clans' colours in its mane. It answers to none of them."),
     ("aetherians", "aetherian_lumen_stag", "Lumen Stag",
      "A tall white stag with crystal antlers that hold the light, in the scholar houses' white and gold."),
     # sheet SG3 (claude/ek_zones_art_prompts.md, 8 Dec 2026): the Brotherhood's, and the two factions that had none
@@ -886,7 +931,7 @@ UNIQUE_REINS = {
                 "thorium_war_ram": "jadehorn_elk", "everlook_snow_yak": "golden_dromedary",
                 "unbroken_war_kodo": "kodo", "petrified_raptor": "coinscale_raptor",
                 "seamborn_charger": "nightmare", "unchained_drake": "rose",
-                "nine_banners_steppe_horse": "golden_dromedary", "unjoined_own_camel": "golden_dromedary",
+                "nine_banners_steppe_horse": "golden_dromedary",
                 }
 SERVICE_ICON = {"bank": "col_satchel_bank", "peddler": "col_peddler_bell", "mail": "col_courier_horn",
                 "class_trainer": "col_book_master", "profession_trainer": "col_book_professions",
