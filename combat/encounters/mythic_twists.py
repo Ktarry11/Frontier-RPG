@@ -398,6 +398,52 @@ TWISTS = {
     "The Shoal, All Together": _reflect("Turns All at Once", first=5),
     "The First Drop": _slow("Straight Down Your Neck", dispel="magic", school="frost", first=5),
     "Old Mother Tarn, Who Wants It Back": _doom("It Was Hers First", dispel="curse", school="frost", first=6),
+    # ---------------------------------------------------------------- the Sleeping Cat
+    "The Flea Who Runs the Place": _spread("Has Everybody Scratching", dispel="disease", school="nature", first=4),
+    "The Bell She Lost": _slow("Ringing in Your Ears", dispel="magic", school="arcane", first=5),
+    "The Burr She Can't Reach": _stack("Barbs Under the Skin", school="nature", first=4),
+    "The Mouse She Dreams About": _steal("Was Never There", first=5),
+    # ---------------------------------------------------------------- the Dandelion
+    "What They Had Instead of a Pony": _hold("Sits on Your Lap", first=5),
+    "The Small Print": _vuln("Void Where Prohibited", first=4),
+    "The Wish to Be Left Alone": _reflect("Isn't Listening", first=5),
+    "The Wish With No Penny": _slow("Been Waiting a Long Time", dispel="magic", school="arcane", first=5),
+    "The Breath That Blew It": _row("Breathes Back In", school="nature", first=5),
+    # ---------------------------------------------------------------- the Big One
+    "The Shark at the Very Front": _remove("Has You by the Foot", school="physical", first=5),
+    "Captain Tull, One Arm Up": _doom("Struck Off the List", dispel="magic", school="shadow", first=5),
+    "The Undertow": _stack("Swallowed a Good Deal of It", school="frost", dispel="disease", first=4),
+    "The Big One, Listening": _row("All Along the Beach", school="frost", first=5),
+    "The Seventh Wave": _steal("Off Your Feet", first=5),
+    # ---------------------------------------------------------------- Gurbashi Arena
+    "Vek'tar the Unbeaten": _blow("Ninety and Nothing", first=5),
+    "Grateward Mok'tal": _stack("Soles of Your Feet", school="fire", dispel="magic", first=4),
+    "Rakjan the Ribcracker": _row("Runs the Length of the Pit", first=4),
+    "Zul'gar Hammerfall": _vuln("His Grandfather's Swing", first=4),
+    "Jen'shala, the House Favourite": _doom("Fixed by the House", dispel="curse", school="shadow", first=5),
+    # ---------------------------------------------------------------- the Bloodsail Raider
+    "Bosun Harl Greave": _row("Loose Cannon", school="fire", first=4),
+    "Topman Yanni Sear": _steal("Cuts the Rope That You're On", first=5),
+    "First Mate Oskar Vane": _blow("Prepare to Be Boarded", first=5),
+    "Captain Ruel Scuttler": _remove("Halfway Over the Side", school="physical", first=5),
+    # ---------------------------------------------------------------- Mazthoril
+    "Frostwarden Ylthas": _hold("Held at the Gate", school="frost", first=5),
+    "The Shardmother": _vuln("Splinters in the Shield Arm", first=4),
+    "Arcanist Neltheria": _reflect("Scales Under the Robe", first=5),
+    "Hoardkeeper Rimescale": _doom("Counted In With the Rest", dispel="magic", school="frost", first=5),
+    "Azurmaw, Eldest of Mazthoril": _soak("The Whole Weight of Her", school="frost", first=6),
+    # ---------------------------------------------------------------- Darkwhisper Gorge
+    "Gatewarden Zhaarok": _row("Kicks the Gate Off Its Hinges", first=5),
+    "The Whisperer": _doom("Said in Your Own Voice", dispel="curse", school="shadow", first=5),
+    "Grothak the Pit-Fed": _spread("Drool of the Pit", dispel="disease", school="nature", first=4),
+    "The Bound Watcher": _blow("The End of Her Chain", school="shadow", first=5),
+    "Lord Ixarath, Breaker of Seals": _drain("Breaks Another Seal", school="fire", first=6),
+    # ---------------------------------------------------------------- the Scarlet Graveyard
+    "Interrogator Maelis": _remove("Strapped In", school="physical", first=5),
+    "Ironspine": _blow("Every Bone He's Got", first=5),
+    "Azshir the Sleepless": _drain("If I Can't, You Can't", school="shadow", first=5),
+    "The Fallen Champion": _row("The Long Swing", first=4),
+    "Bloodmage Thalnos": _reflect("Turns the Skull to Face You", first=5),
 }
 
 

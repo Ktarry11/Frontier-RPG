@@ -8,7 +8,7 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 
 | | Heroic | Mythic 1 |
 |---|---|---|
-| Where | every dungeon | forty-eight: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse; then Stromgarde Keep, the Widow's Lair, the Plume's Throat, the Black Ordu, Stratholme (the Scarlet side), Ambermill Tower, Vorgrun Hall's Frozen Deep, Maraudon's Earth Song Falls; then the Lapidary, the Dead Letter Office, the Eldest Sequoia, the Foundations, the Scarlet Library, the Oubliette, Dire Maul's Capital Gardens, Khaz Varun; then the Drover's Boot, the Scarlet Armory, the Slipways, Maraudon's Wicked Grotto, the Cabinet of Stars, the Mother Vein, the Exclusion Zone, Hearthglen; then the House That Stayed, the Office of Tomorrow's Weather, the Clutch, Jaedenar, the Marrow Shaft, Stratholme (the Service Entrance), Grom's Rest, the First Cup |
+| Where | every dungeon | fifty-six: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse; then Stromgarde Keep, the Widow's Lair, the Plume's Throat, the Black Ordu, Stratholme (the Scarlet side), Ambermill Tower, Vorgrun Hall's Frozen Deep, Maraudon's Earth Song Falls; then the Lapidary, the Dead Letter Office, the Eldest Sequoia, the Foundations, the Scarlet Library, the Oubliette, Dire Maul's Capital Gardens, Khaz Varun; then the Drover's Boot, the Scarlet Armory, the Slipways, Maraudon's Wicked Grotto, the Cabinet of Stars, the Mother Vein, the Exclusion Zone, Hearthglen; then the House That Stayed, the Office of Tomorrow's Weather, the Clutch, Jaedenar, the Marrow Shaft, Stratholme (the Service Entrance), Grom's Rest, the First Cup; then the Sleeping Cat, the Dandelion, the Big One, Gurbashi Arena, the Bloodsail Raider, Mazthoril, Darkwhisper Gorge, the Scarlet Graveyard |
 | Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
 | How often | once a market day | once a market day, counted apart from the heroic |
 | Bosses drop | item level 66 to 69, blue | item level 73, all epic, and the card says **Mythic** in bold green |
@@ -72,6 +72,14 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | Stratholme: Service Entrance | a key under the mat | The Latchkey | The Lodger, Home Late; The Landlady of Stratholme |
 | Grom's Rest | the hole that the axe made | Where It Landed, an axe in the ground | The One Who Can't Lift It; The Blow That's Still Falling |
 | The First Cup | the lip of the cup | The Last Drop, and its ripple | The Toastmaster, Glass Raised; The Last Drop, Hanging On |
+| The Sleeping Cat | the tuft that she's been lying on | The Ball of Wool | The Kitten She Was; The Knot, Pulled Tight |
+| The Dandelion | a gap in the clover | The Fourth Leaf, a clover | The Ladybird, Counting Them; Your Luck, Running Out |
+| The Big One | a line that goes straight down | The Hook | The Angler, Who'll Tell You; The One He Nearly Had |
+| Gurbashi Arena | the gate that the winner goes out by | The Winner's Cup | The Bookmaker, Paying Out; Every Fight He Ever Won |
+| The Bloodsail Raider | the wheelhouse | The Wheel | The Cabin Boy, Eighty Now; The Wheel, Turning for Home |
+| Mazthoril | the bottom of the heap | The Crown | The Thief, Very Nearly Out; The King Who'd Like It Back |
+| Darkwhisper Gorge | the door with the seals on it | The Keyhole | The Locksmith, Under Protest; What's Been Looking Back |
+| Scarlet Monastery: Graveyard | the last grave | The Spade | The Sexton, Working Nights; The One They Buried Too Soon |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The

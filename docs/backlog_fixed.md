@@ -7,6 +7,12 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (the seventh eight mythics)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Forty-eight mythic dungeons | Fifty-six, each with a wing of its own (`tools/handbuilt_mythic_wings_7.py`), 24 more Storied items | `qa_mythic` |
+
 ## 25 Dec 2026 (walking between maps)
 
 | What was wrong | What fixed it | Guard |

@@ -17,8 +17,8 @@ How this file works:
 
 ## NEXT (Kyle, 24 Dec 2026)
 
-- More mythic dungeons, about eight to a batch: Kyle, 24 Dec 2026, "Alternate as you see fit bro. Eventually everything will be done". Sixteen are built, in two batches (`docs/mythic_design.md`), so it's a batch of these and then a levelling zone or two, turn about.
-- More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Built so far: the Underbed (9-14, Kalimdor), the Quiet Kingdom (12-16, Eastern Kingdoms), the Open Cage (14-18, Caelora) and the Undelivered (24-29, Eastern Kingdoms). Thinnest now: Caelora 42-46. Caelora is next, and nobody from the recruits has moved into the new ones yet.
+- More mythic dungeons, about eight to a batch: Kyle, 24 Dec 2026, "Alternate as you see fit bro. Eventually everything will be done". Fifty-six are built, in seven batches (`docs/mythic_design.md`). About fifty dungeons with a heroic don't have one yet
+- More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Eleven are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each). The thinnest levels left are 31 to 34 and 50 to 55, and Caelora's had the fewest
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,
