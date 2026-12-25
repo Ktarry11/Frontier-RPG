@@ -62,51 +62,51 @@ class TheOneThatGotAway(LastOne):
 
 
 # ================================================================ THE WINNER'S CUP
-@boss("The Bookmaker, Paying Out")
+@boss("The Pit-Master, Who Buried Them")
 class TheBookmaker(WingBoss):
-    MECHS = [_doom("Odds Against", school="shadow", dispel="magic", first=2), _again("Takes His Cut", first=5), _blow("Throws the Slate"), _spread("Sticky Small Change", school="nature", dispel="disease", first=4)]
+    MECHS = [_doom("Marked for the Vault", school="shadow", dispel="magic", first=2), _again("Robs the Dead", first=5), _blow("The Burial Hook"), _spread("Gangrene", school="nature", dispel="disease", first=4)]
 
 
 @boss("Every Fight He Ever Won")
 class EveryFight(LastOne):
-    PHASE_LINES = ("They're over the ropes. They've all got a very big hand.", "Somebody rings the bell. It's the last one.")
-    MECHS = [_vuln("Ninety Rounds"), _blow("The One They Talk About"), _remove("Up Against the Ropes", school="physical", first=4), _summon("Here Come the Crowd", "Fan With a Big Hand", phase=2), _wild("The Last Round")]
+    PHASE_LINES = ("The roof's shaking. It isn't the crowd up there any more. It's the one that's down here.", "The lids are off, all the way down the hall. They've all sat up to watch.")
+    MECHS = [_vuln("Ninety Rounds"), _blow("The One They Talk About"), _remove("Held Down in the Sand", school="physical", first=4), _summon("Here Come the Crowd", "Voice in the Crowd", phase=2), _wild("The Last Round")]
 
 
 # ================================================================ THE WHEEL
-@boss("The Cabin Boy, Eighty Now")
+@boss("The Boy Who Went Down With Her")
 class TheCabinBoy(WingBoss):
-    MECHS = [_row("Bucket and All", school="frost", first=4), _steal("Slips on the Wet Bit", first=6), _cast("All Hands on Deck", school="frost", first=5), _stack("Damp to the Bone", school="frost", dispel="magic", first=2)]
+    MECHS = [_row("Black Water Over the Side", school="frost", first=4), _steal("Has You by the Ankles", first=6), _cast("All Hands on Deck", school="frost", first=5), _stack("Damp to the Bone", school="frost", dispel="magic", first=2)]
 
 
-@boss("The Wheel, Turning for Home")
+@boss("Her First Captain, Still at the Helm")
 class TheShipsWheel(LastOne):
-    PHASE_LINES = ("She's leaning over. Everybody who was asleep below has come up to see why.", "There's a light, a very long way off. It's stopped going round, and it's pointing.")
-    MECHS = [_blow("Comes Right Round"), _remove("Caught in the Spokes", school="physical", first=4), _reflect("Against the Tide", first=6), _summon("All the Watch Below", "Deckhand, Still Seasick", phase=2), _wild("Dead Ahead")]
+    PHASE_LINES = ("She's leaning over, and there's water coming in, and they're coming in with it.", "There's a light, a very long way off, in a window. He's seen it too.")
+    MECHS = [_blow("Puts the Helm Over"), _remove("Lashed to the Helm", school="physical", first=4), _reflect("Against the Tide", first=6), _summon("All the Watch Below", "Deckhand Below the Waterline", phase=2), _wild("Dead Ahead")]
 
 
 # ================================================================ THE CROWN
-@boss("The Thief, Very Nearly Out")
+@boss("The Thief Who Came Back for More")
 class TheNearlyThief(WingBoss):
     MECHS = [_remove("In the Sack", school="physical", first=4), _blow("Swings a Candlestick"), _steal("Pockets Your Purse", first=6), _slow("Smoke Pellet", first=2)]
 
 
-@boss("The King Who'd Like It Back")
+@boss("The King Under the Hoard")
 class TheColdKing(LastOne):
-    PHASE_LINES = ("The whole court's got up off the floor. There's ice coming off them in sheets.", "He's got one hand on it. He's ever so careful.")
-    MECHS = [_soak("Everybody Kneels", school="frost"), _absorb("Frozen Out", school="frost", first=5), _doom("Off With It", school="frost", dispel="curse", first=2), _summon("The Court Will Rise", "Courtier on Ice", phase=2), _wild("One Hand on the Crown")]
+    PHASE_LINES = ("The whole court's got up off the floor. There's ice coming off them in sheets.", "He stands up. The ice comes off him in one piece, and it's the shape of a chair.")
+    MECHS = [_soak("Everybody Kneels", school="frost"), _absorb("Frozen Out", school="frost", first=5), _doom("Off With It", school="frost", dispel="curse", first=2), _summon("The Court Will Rise", "Frozen Courtier", phase=2), _wild("Stands Up")]
 
 
 # ================================================================ THE KEYHOLE
-@boss("The Locksmith, Under Protest")
+@boss("The Sealwright, Who Left a Gap")
 class TheLocksmith(WingBoss):
-    MECHS = [_blow("Drops the Toolbox on You"), _wall("Jammed Solid", first=6), _row("Sparks Off the Grinder", school="fire", first=5), _slow("Sucks His Teeth at You", dispel="curse", school="shadow", first=2)]
+    MECHS = [_blow("Brings the Hammer Down"), _wall("Back to the Door", first=6), _row("Sparks Off the Seal", school="fire", first=5), _slow("Words Off the Seal", dispel="curse", school="shadow", first=2)]
 
 
 @boss("What's Been Looking Back")
 class LookingBack(LastOne):
     PHASE_LINES = ("There's a lot of small feet on the other side. They've been told that there's a way through.", "It's stopped looking. It's put its shoulder to it.")
-    MECHS = [_blow("Looks Right at You", school="shadow"), _hold("Can't Look Away", school="shadow", first=4), _reflect("Saw It Coming", first=5), _summon("Through the Gap With You", "Imp Who Went for Help", phase=2), _wild("Shoulder to the Door")]
+    MECHS = [_blow("Looks Right at You", school="shadow"), _hold("Can't Look Away", school="shadow", first=4), _reflect("Saw It Coming", first=5), _summon("Through the Gap With You", "Imp of the Far Side", phase=2), _wild("Shoulder to the Door")]
 
 
 # ================================================================ THE SPADE

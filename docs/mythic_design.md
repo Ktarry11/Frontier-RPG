@@ -44,8 +44,8 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Widow's Lair | a silk curtain | The Wedding, a ring with a stone in it | The Best Man, Who's Next; The First Husband |
 | The Plume's Throat | the rock pops | The Hiccup, five bubbles and each one's bigger | Old Reliable, Who's Late; The Next Eruption |
 | The Black Ordu | a burnt gate, kicked down from the inside | The Burned Herd, a horseshoe | The Grey Mare, Still Smoking; The One They Were All Following |
-| Stratholme | the shop door | The Toy Shop, a jack-in-the-box | The Doll Nobody Collected; Jack, Wound Too Tight |
-| Ambermill Tower | the hat falls off the shelf | The Hat | The Rabbit, Who Remembers; What's at the Bottom of It |
+| Stratholme | the shop door | The Toy Shop, a jack-in-the-box | The Doll Nobody Collected; The Toymaker's Masterpiece |
+| Ambermill Tower | the hat falls off the shelf | The Hat | The Archmage's Familiar; What Was Reaching Back |
 | Vorgrun Hall: The Frozen Deep | a small door, for giants | The First Snowflake | The Snowman, Nine Thousand Years Old; The First Winter |
 | Maraudon: Earth Song Falls | a slab with a hand-print on it | The Broken Heart, in two halves | The Flower That Grew Anyway; Grief, Wearing Her Face |
 | The Lapidary | the wall splits along the grain | The Flawed Stone, the side of a cut gem with a crack in it | The Apprentice's First Cut; The Flaw, Which Spread |
@@ -54,7 +54,7 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Foundations | a watertight door | The Other Light, a lighthouse that points down | The Keeper of the Other Light; What It Was a Signal For |
 | Scarlet Monastery: Library | a grille with its lock off | The Banned Shelf, a padlock undone | The Censor; The Book That Reads You |
 | The Oubliette | a door you'd forgotten | The Tip of the Tongue, a question mark | The One Whose Name You've Lost; The Word for It |
-| Dire Maul: The Capital Gardens | a gap in the hedge | The Topiary, a swan | The Gardener, Who Kept Clipping; The Hedge That's Tired of Being a Swan |
+| Dire Maul: The Capital Gardens | a gap in the hedge | The Topiary, a swan | The Gardener, Who Kept Clipping; What the Garden Wanted to Be |
 | Khaz Varun | the back wall of the mountain | The Cradle | The Lullaby, Third Verse; What They Were Singing To |
 | The Drover's Boot | a plug of wool | The Other Sock | The Needle, Who Gave Up; The Smell, All Grown Up |
 | Scarlet Monastery: Armory | the door to the top shelf | The Empty Helm, a great helm from the front | The Squire, Still Polishing; The Armor That Fits Everybody |
@@ -75,10 +75,10 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Sleeping Cat | the tuft that she's been lying on | The Ball of Wool | The Kitten She Was; The Knot, Pulled Tight |
 | The Dandelion | a gap in the clover | The Fourth Leaf, a clover | The Ladybird, Counting Them; Your Luck, Running Out |
 | The Big One | a line that goes straight down | The Hook | The Angler, Who'll Tell You; The One He Nearly Had |
-| Gurbashi Arena | the gate that the winner goes out by | The Winner's Cup | The Bookmaker, Paying Out; Every Fight He Ever Won |
-| The Bloodsail Raider | the wheelhouse | The Wheel | The Cabin Boy, Eighty Now; The Wheel, Turning for Home |
-| Mazthoril | the bottom of the heap | The Crown | The Thief, Very Nearly Out; The King Who'd Like It Back |
-| Darkwhisper Gorge | the door with the seals on it | The Keyhole | The Locksmith, Under Protest; What's Been Looking Back |
+| Gurbashi Arena | the gate that the winner goes out by | The Winner's Cup | The Pit-Master, Who Buried Them; Every Fight He Ever Won |
+| The Bloodsail Raider | the wheelhouse | The Wheel | The Boy Who Went Down With Her; Her First Captain, Still at the Helm |
+| Mazthoril | the bottom of the heap | The Crown | The Thief Who Came Back for More; The King Under the Hoard |
+| Darkwhisper Gorge | the door with the seals on it | The Keyhole | The Sealwright, Who Left a Gap; What's Been Looking Back |
 | Scarlet Monastery: Graveyard | the last grave | The Spade | The Sexton, Working Nights; The One They Buried Too Soon |
 
 ## Affixes

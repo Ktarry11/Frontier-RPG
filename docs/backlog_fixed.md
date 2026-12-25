@@ -22,6 +22,12 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (eight old mythic wings redrawn as places)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| The first eight of the gag maps: a cup, a ship's wheel, a crown, a keyhole, a spade, a hat, a jack-in-the-box and a swan | Redrawn and rewritten as a burial vault, a flooded hold, a frozen court, the far side of a seal, a plague pit, a sealed study, a workshop and a garden gone wild (`docs/place_standard.md`) | qa_mythic |
+
 ## 25 Dec 2026 (the eighth eight mythics, and no more gag maps)
 
 | What was wrong | What fixed it | Guard |

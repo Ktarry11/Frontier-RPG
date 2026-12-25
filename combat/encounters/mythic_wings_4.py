@@ -103,10 +103,10 @@ class TheClipper(WingBoss):
     MECHS = [_blow("Off With That Bit"), _remove("Tied to a Cane", first=4), _spread("Greenfly in Your Collar", school="nature", dispel="disease"), _row("Along the Top", first=5)]
 
 
-@boss("The Hedge That's Tired of Being a Swan")
+@boss("What the Garden Wanted to Be")
 class TheHedge(LastOne):
     PHASE_LINES = ("The cygnets have turned their heads round.", "It's let itself go. It's all thorns, and it isn't a swan any more.")
-    MECHS = [_soak("Falls On You, All of It"), _wall("Thorns It Wasn't Allowed to Have", first=4), _slow("Roots Round Your Wrists", dispel="disease", school="nature", first=5), _summon("Cygnets", "Cygnet, Two Years' Growth", phase=2), _wild("Lets Itself Go Entirely")]
+    MECHS = [_soak("Falls On You, All of It"), _wall("Thorns It Wasn't Allowed to Have", first=4), _slow("Roots Round Your Wrists", dispel="disease", school="nature", first=5), _summon("Cygnets", "Unclipped Topiary", phase=2), _wild("Lets Itself Go Entirely")]
 
 
 # ================================================================ THE CRADLE

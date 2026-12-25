@@ -23,7 +23,7 @@ import math
 from tools.cave_kit import lobes, poly, rect, room
 
 GEM, POST, ACORN, LAMP = "The Lapidary: The Flawed Stone", "The Dead Letter Office: Return to Sender", "The Eldest Sequoia: The Acorn", "The Foundations: The Other Light"
-SHELF, WORD, SWAN, CRADLE = "Scarlet Monastery: The Banned Shelf", "The Oubliette: The Tip of the Tongue", "Dire Maul: The Topiary", "Khaz Varun: The Cradle"
+SHELF, WORD, SWAN, CRADLE = "Scarlet Monastery: The Banned Shelf", "The Oubliette: The Tip of the Tongue", "Dire Maul: The Overgrown Terrace", "Khaz Varun: The Cradle"
 FLOORS = (GEM, POST, ACORN, LAMP, SHELF, WORD, SWAN, CRADLE)
 OUTSIDE = {
     "The Lapidary": ("The Lapidary", (129, 47), (129, 52)),
@@ -36,9 +36,9 @@ OUTSIDE = {
     "Khaz Varun, the Black Hollow": ("Khaz Varun, the Black Hollow", (92, 4), (92, 9)),
 }
 SLUG = {GEM: "gem", POST: "post", ACORN: "acorn", LAMP: "lamp", SHELF: "shelf", WORD: "word", SWAN: "swan", CRADLE: "cradle"}
-SIZE = {GEM: (168, 164), POST: (176, 150), ACORN: (150, 176), LAMP: (150, 182), SHELF: (156, 172), WORD: (150, 178), SWAN: (176, 166), CRADLE: (176, 160)}
-DOOR = {GEM: (84, 163), POST: (88, 149), ACORN: (75, 175), LAMP: (75, 181), SHELF: (78, 171), WORD: (70, 177), SWAN: (70, 165), CRADLE: (88, 159)}
-START = {GEM: (84, 155), POST: (88, 141), ACORN: (75, 167), LAMP: (75, 173), SHELF: (78, 163), WORD: (70, 169), SWAN: (70, 157), CRADLE: (88, 151)}
+SIZE = {GEM: (168, 164), POST: (176, 150), ACORN: (150, 176), LAMP: (150, 182), SHELF: (156, 172), WORD: (150, 178), SWAN: (170, 172), CRADLE: (176, 160)}
+DOOR = {GEM: (84, 163), POST: (88, 149), ACORN: (75, 175), LAMP: (75, 181), SHELF: (78, 171), WORD: (70, 177), SWAN: (85, 171), CRADLE: (88, 159)}
+START = {GEM: (84, 155), POST: (88, 141), ACORN: (75, 167), LAMP: (75, 173), SHELF: (78, 163), WORD: (70, 169), SWAN: (85, 163), CRADLE: (88, 151)}
 DESC = {
     GEM: "It's so bright that you've got to look at your feet. There's one of you in every wall, and they've all got their hands up as well. About halfway up there's a line, no thicker than a hair, and none of them are standing near it.",
     POST: "It smells of glue and warm paper. There's writing all along the wall, as tall as a house, and you know the handwriting, because it's yours.",
@@ -46,7 +46,7 @@ DESC = {
     LAMP: "The stairs go the wrong way. You climb them, and you get lower down. There's a big lamp turning at the end of it, and when it comes round it shines straight down into the rock, and then it waits, as if it's giving somebody a chance to answer.",
     SHELF: "There's a chain on every book. A few of them are breathing. The nearest one opens by itself, about an inch, and says, 'Oh, thank goodness. Have you read me?'",
     WORD: "You came in here for something. It'll come back to you if you don't think about it. There's a chair, and there's a thing next to the chair, you know, with the, for putting your feet on.",
-    SWAN: "The hedges have been cut so close that you could shave on them. It's all swans. They've all got their heads turned to look at you, and there isn't any wind.",
+    SWAN: "It was a very fine garden. The box is still square, and the gravel's still raked, and there isn't a leaf on the path. It's only when you look past the pool that you can see the rest of it. It's over the wall, and it's as high as a house, and it's leaning in.",
     CRADLE: "It creaks, and it goes a little way over, and it comes a little way back, and the whole mountain goes with it. Somebody's humming, a long way down, and they've lost their place, and they've gone back to the beginning.",
 }
 MG, DW, PL, CS, SK, UF, NA = "moonglade/ground/mg_", "deadwind/ground/dw_", "plaguelands/ground/pl_", "caelora/ground/cs_", "sky/ground/", "underforge/ground/uf_", "mulgore/ground/"
@@ -158,15 +158,12 @@ def build(ring, grid, each):
     he = [("mg_flower_hedge", 3), ("dh_hedge", 3), ("mg_flower_hedge", 3)]
     P[SWAN] = dict(
         seed=1747,
-        rooms={
-            "The Pond's Edge": room(rect(56, 142, 84, 162, 4), "path", edge=he), "The Body": room(poly((16, 100), (34, 84), (70, 82), (104, 92), (122, 110), (112, 134), (84, 146), (48, 146), (22, 128)), "lawn", edge=he), "The Tail": room(poly((26, 104), (2, 78), (12, 74), (22, 82), (22, 68), (36, 80), (44, 96)), "lawn", edge=he),
-            "The Head": room(lobes((112, 26, 19, 15)), "lawn", edge=he), "The Beak": room(poly((126, 18), (170, 34), (126, 38)), "path", **_bare), "_wing": room(poly((36, 98), (78, 94), (102, 106), (92, 126), (56, 130), (36, 118)), "flower", **_bare),
-        },
-        links=[([(112, 112), (128, 100), (140, 80), (128, 62), (108, 50), (106, 34)], 15, "lawn"), ([(112, 112), (128, 100), (140, 80), (128, 62), (108, 50), (108, 34)], 5, "path"), ([(70, 146), (72, 124)], 11, "path")],
-        pools=[(112, 22, 3, 2, 0)], water=(DW + "black_pond", .5, DW + "black_pond", .4), solid_pools=0.8,
-        floors={"lawn": (FE + "lush_grass", 1.0), "path": (PL + "sorrow_gravel", 1.0), "flower": (FE + "dream_flowers", .95)}, walls={"wall": (FE + "fern_floor", .5)}, glows=[("flower", (240, 255, 190), 3.0, .12)],
-        bosses=[(138, 78, "The Gardener, Who Kept Clipping"), (112, 32, "The Hedge That's Tired of Being a Swan")], final="The Hedge That's Tired of Being a Swan",
-        dressing=[*each(5, ("dm_fountain_w", 70, 112)), *each(3, *[("dh_hedge", x, y) for x, y in ((50, 104), (60, 124), (84, 122), (90, 106))]), *each(4, ("ip_statue", 40, 136), ("ip_statue", 100, 134))], bits=[], chests=[(10, 80), (164, 33), (116, 126)],
+        rooms={"The Gate Walk": room(rect(70, 150, 100, 164, 3), "path", edge=[]), "The Box Garden": room(rect(56, 100, 114, 130, 4), "lawn", edge=[]), "The West Border": room(poly((14, 92), (40, 86), (46, 128), (20, 134)), "flower", edge=[]), "The Potting Yard": room(rect(128, 98, 152, 128, 3), "path", edge=[]), "The Long Pool": room(rect(62, 60, 108, 84, 3), "path", edge=[]), "The Wild End": room(lobes((85, 28, 36, 19), (56, 34, 14, 12), (116, 34, 14, 12)), "lawn", edge=[]), "_heart": room(lobes((85, 28, 15, 9)), "flower", **_bare)},
+        links=[([(85, 156), (85, 166)], 13, "path"), ([(85, 154), (85, 124)], 13, "path"), ([(38, 112), (62, 114)], 9, "path"), ([(108, 114), (132, 114)], 9, "path"), ([(68, 104), (68, 80)], 9, "path"), ([(102, 104), (102, 80)], 9, "path"), ([(66, 66), (68, 44)], 9, "lawn"), ([(104, 66), (102, 44)], 9, "lawn")],
+        pools=[(85, 72, 13, 6, 0)], water=(DW + "black_pond", .5, DW + "black_pond", .4), solid_pools=0.8,
+        floors={"lawn": (FE + "lush_grass", .85), "path": (PL + "sorrow_gravel", .95), "flower": (FE + "dream_flowers", .85)}, walls={"wall": (FE + "fern_floor", .42)}, glows=[("flower", (240, 255, 190), 3.0, .12)],
+        bosses=[(85, 141, "The Gardener, Who Kept Clipping"), (85, 30, "What the Garden Wanted to Be")], final="What the Garden Wanted to Be",
+        dressing=[*each(3, *[("dh_hedge", x, y) for x, y in ((62, 106), (74, 106), (96, 106), (108, 106), (62, 124), (74, 124), (96, 124), (108, 124))]), *each(4, ("ip_statue", 74, 153), ("ip_statue", 96, 153), ("ip_statue", 56, 28), ("cs_overturned_cart", 142, 104)), *each(5, ("dm_column_w", 65, 64), ("dm_column_w", 105, 64)), *each(3, ("ip_crates", 146, 122))], bits=[], chests=[(26, 122), (146, 112), (116, 38)],
     )
     # ============================================================================================ THE CRADLE
     cr = [("orc_brazier", 4), ("ip_crates", 3), ("dw_bone_heap", 3)]
@@ -190,7 +187,7 @@ NT, WV, LF = "Nut With Something In It", "Weevil, Well Fed", "Leaf Off the Wrong
 FA, DO, MO = "Fish That Came to Look", "Drowned Oilman", "Moth From Further Down"
 CB, PG, FN = "Chained Book", "Page They Tore Out", "Finger of the Index"
 WD, TH, SM = "What's-Its-Name", "The Thing for the Doings", "Somebody You Went to School With"
-CY, SH_, TW = "Cygnet, Two Years' Growth", "Pair of Shears", "Twig That Answers Back"
+CY, SH_, TW = "Unclipped Topiary", "Gardener's Construct", "Whipping Briar"
 NU, RT, CO = "Nursemaid of the First House", "Rattle, One Ton", "Coal That Won't Settle"
 TRASH = {
     GEM: [(84, 144, (GD, GD, LS, GD)), (66, 112, (LS, FC, GD, LS)), (102, 112, (FC, LS, FC, GD)), (34, 80, (LS, LS, GD, FC)), (134, 80, (FC, FC, LS, GD)), (40, 26, (FC, LS, GD, LS)), (128, 28, (LS, FC, FC, GD, LS))],
@@ -199,7 +196,7 @@ TRASH = {
     LAMP: [(56, 160, (DO, FA, FA, DO)), (94, 160, (FA, DO, MO, FA)), (75, 118, (DO, DO, MO, FA)), (75, 94, (MO, FA, DO, MO)), (54, 64, (FA, FA, DO, MO)), (96, 64, (DO, MO, MO, FA)), (24, 34, (MO, MO, FA, DO)), (124, 34, (FA, MO, DO, MO, FA))],
     SHELF: [(78, 146, (CB, PG, PG, FN)), (110, 100, (FN, CB, PG, CB)), (106, 126, (PG, PG, FN, CB)), (34, 114, (CB, CB, FN, PG)), (44, 28, (PG, FN, CB, PG)), (78, 14, (FN, FN, CB, PG)), (108, 24, (CB, PG, FN, CB, PG))],
     WORD: [(70, 156, (WD, TH, WD, SM)), (74, 106, (TH, TH, SM, WD)), (104, 80, (SM, WD, TH, WD)), (114, 48, (WD, WD, SM, TH)), (96, 22, (TH, SM, WD, SM)), (58, 18, (SM, SM, TH, WD, TH))],
-    SWAN: [(70, 146, (TW, SH_, TW, CY)), (40, 112, (CY, TW, SH_, TW)), (90, 130, (SH_, SH_, TW, CY)), (26, 90, (CY, CY, TW, SH_)), (66, 92, (TW, TW, CY, SH_)), (108, 104, (SH_, CY, SH_, TW)), (118, 56, (CY, CY, SH_, TW, TW))],
+    SWAN: [(85, 158, (TW, SH_, TW, CY)), (85, 116, (CY, TW, SH_, TW)), (32, 108, (SH_, SH_, TW, CY)), (140, 114, (CY, SH_, TW, SH_)), (68, 88, (TW, TW, CY, SH_)), (102, 88, (SH_, CY, SH_, TW)), (58, 38, (CY, CY, SH_, TW, TW))],
     CRADLE: [(64, 138, (CO, CO, RT, NU)), (34, 128, (NU, CO, RT, CO)), (114, 140, (RT, CO, NU, CO)), (56, 88, (NU, NU, CO, RT)), (40, 62, (CO, RT, CO, NU)), (86, 62, (RT, RT, NU, CO)), (112, 84, (NU, CO, CO, RT, NU))],
 }
 SHADES = {GEM: .06, POST: .1, ACORN: .14, LAMP: .16, SHELF: .2, WORD: .14, SWAN: .06, CRADLE: .2}

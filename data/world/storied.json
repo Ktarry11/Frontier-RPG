@@ -254,9 +254,9 @@
    ],
    "how": "prop"
   },
-  "trousers_with_a_dove_in": {
-   "name": "Trousers With a Dove In",
-   "slot": "legs",
+  "dressing_gown_with_one_sleeve_gone": {
+   "name": "Dressing Gown With One Sleeve Gone",
+   "slot": "chest",
    "item_level": 60,
    "rarity": "rare",
    "armor_type": "cloth",
@@ -271,9 +271,9 @@
    "armor_value": 98,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "It isn't always the same dove.",
+   "flavor_text": "It's been cut off very cleanly at the shoulder.",
    "identity": "caster",
-   "icon_id": "gear_inv_pants_01",
+   "icon_id": "gear_inv_shirt_guildtabard_01",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -282,46 +282,46 @@
    },
    "does": [
     "cast:stat",
-    "Stop Wriggling",
+    "He'd Only Leaned In for a Second",
     "haste"
    ],
-   "zone": "Ambermill Tower: The Hat",
-   "place": "The Brim",
-   "x": 22,
-   "y": 136,
-   "scene": "They're in a trunk with a false bottom, and that's got a false bottom. You put them on, and somebody says, 'Coo.'",
+   "zone": "Ambermill Tower: The Sealed Study",
+   "place": "The Bedchamber",
+   "x": 17,
+   "y": 113,
+   "scene": "It's laid out on the bed, for the morning.",
    "asked": [
-    "The Brim",
-    "wardrobe~drawers~cage~trunk",
+    "The Bedchamber",
+    "wardrobe~washstand~trunk",
     "rare"
    ],
    "how": "prop"
   },
-  "five_of_hearts": {
-   "name": "Five of Hearts",
-   "slot": "ranged",
+  "mirror_for_looking_through_first": {
+   "name": "Mirror for Looking Through First",
+   "slot": "off_hand",
    "item_level": 60,
    "rarity": "rare",
    "armor_type": null,
-   "weapon_type": "thrown",
+   "weapon_type": "shield",
    "stat_template": "agi_physical",
    "primary_stats": {
-    "agility": 12,
-    "stamina": 7
+    "stamina": 20,
+    "strength": 8
    },
    "secondary_stats": {
-    "attack_power": 29
+    "block_value": 19
    },
-   "armor_value": 0,
+   "armor_value": 612,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "You were thinking of it before you came in.",
-   "identity": "agility",
-   "icon_id": "gear_inv_throwingknife_01",
-   "weapon_damage_min": 88,
-   "weapon_damage_max": 120,
-   "attack_speed": 1.8,
-   "block_value": 0,
+   "flavor_text": "It shows you the other side of whatever you hold it against.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 71,
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -330,17 +330,17 @@
    },
    "does": [
     "swing:mark",
-    "That's the One",
+    "He Never Used It",
     null
    ],
-   "zone": "Ambermill Tower: The Hat",
-   "place": "The Crease",
-   "x": 104,
-   "y": 62,
-   "scene": "It's stuck to the inside of the hat, face down. You don't need to turn it over, and you do anyway, and you wish that you hadn't.",
+   "zone": "Ambermill Tower: The Sealed Study",
+   "place": "The Workshop",
+   "x": 133,
+   "y": 97,
+   "scene": "It's face down on the workbench. There's a note pinned to the back of it, in a different hand. It says 'please'.",
    "asked": [
-    "The Crease",
-    "orrery~wardrobe~books",
+    "The Workshop",
+    "desk~birdcage",
     "rare"
    ],
    "how": "prop"
@@ -362,7 +362,7 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 19800,
-   "flavor_text": "He'd dropped it, and he only leaned in for a second.",
+   "flavor_text": "He'd dropped it through, and he only wanted it back.",
    "identity": "caster",
    "icon_id": "gear_epic_staff_of_the_long_count",
    "weapon_damage_min": 74,
@@ -380,14 +380,14 @@
     "Just a Little Further",
     "arcane"
    ],
-   "zone": "Ambermill Tower: The Hat",
-   "place": "The Point",
-   "x": 135,
-   "y": 22,
-   "scene": "It's in the very tip. There's a sleeve next to it, with a good button on the cuff, and there's nobody in the sleeve.",
+   "zone": "Ambermill Tower: The Sealed Study",
+   "place": "The Observatory",
+   "x": 55,
+   "y": 35,
+   "scene": "It's standing up in the hole in the middle of the circle. Something's holding the other end of it, and it lets go when you pull.",
    "asked": [
-    "The Point",
-    "orrery~books",
+    "The Observatory",
+    "orrery~candelabra",
     "epic"
    ],
    "how": "prop"
@@ -4709,8 +4709,8 @@
    ],
    "how": "prop"
   },
-  "key_to_something_else": {
-   "name": "Key to Something Else",
+  "key_he_didnt_trust": {
+   "name": "Key He Didn't Trust",
    "slot": "neck",
    "item_level": 60,
    "rarity": "rare",
@@ -4727,7 +4727,7 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "You've had it for years, and you don't dare to throw it out.",
+   "flavor_text": "It fits nothing on this side of the door.",
    "identity": "hunter",
    "icon_id": "gear_inv_jewelry_necklace_10",
    "mix": {
@@ -4739,23 +4739,23 @@
    },
    "does": [
     "swing:sunder",
-    "It'll Turn Up",
+    "He Never Told Them About It",
     null
    ],
-   "zone": "Darkwhisper Gorge: The Keyhole",
-   "place": "The Slot",
-   "x": 101,
-   "y": 127,
-   "scene": "It's stuck in the slot, sideways. Somebody thought that it was worth a try.",
+   "zone": "Darkwhisper Gorge: The Far Side",
+   "place": "The Seal Room",
+   "x": 65,
+   "y": 125,
+   "scene": "It's on a nail behind the last pillar, where he'd be able to find it with his eyes shut.",
    "asked": [
-    "The Slot",
-    "candelabra~chain",
+    "The Seal Room",
+    "rune~pillar",
     "rare"
    ],
-   "how": "place"
+   "how": "prop"
   },
-  "invoice_for_one_door": {
-   "name": "Invoice for One Door",
+  "letters_to_the_village": {
+   "name": "Letters to the Village",
    "slot": "off_hand",
    "item_level": 60,
    "rarity": "rare",
@@ -4771,9 +4771,9 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "'To making good: one hole. As advised against.'",
+   "flavor_text": "There are forty of them, and they all say that he'll be home soon.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_5",
+   "icon_id": "gear_inv_tome_8",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -4786,23 +4786,23 @@
    },
    "does": [
     "spell:weaken",
-    "Seventy Years Overdue",
+    "Nobody Came for the Post",
     null
    ],
-   "zone": "Darkwhisper Gorge: The Keyhole",
-   "place": "The Round",
-   "x": 110,
-   "y": 38,
-   "scene": "It's been posted through from this side, and it's been posted back from that one. It's been a good few times.",
+   "zone": "Darkwhisper Gorge: The Far Side",
+   "place": "The Listening Post",
+   "x": 23,
+   "y": 111,
+   "scene": "They're in a drawer, tied up with string. The last few are only the one word.",
    "asked": [
-    "The Round",
-    "candelabra~chain",
+    "The Listening Post",
+    "desk~candelabra",
     "rare"
    ],
-   "how": "place"
+   "how": "prop"
   },
-  "somebodys_glass_eye": {
-   "name": "Somebody's Glass Eye",
+  "eye_it_left_open": {
+   "name": "Eye It Left Open",
    "slot": "trinket",
    "item_level": 60,
    "rarity": "epic",
@@ -4818,7 +4818,7 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 19800,
-   "flavor_text": "He'd left it to keep a lookout. It's very good at it.",
+   "flavor_text": "It's glass, or it's gone like glass.",
    "identity": "caster",
    "icon_id": "gear_epic_trinket_4",
    "mix": {
@@ -4832,17 +4832,17 @@
     "It Follows You Round the Room",
     "shadow"
    ],
-   "zone": "Darkwhisper Gorge: The Keyhole",
-   "place": "The Dark",
-   "x": 100,
-   "y": 26,
+   "zone": "Darkwhisper Gorge: The Far Side",
+   "place": "The Far Side",
+   "x": 54,
+   "y": 31,
    "scene": "It rolls out of the dark, and it stops at your foot, and it turns over, and it's got a look at you.",
    "asked": [
-    "The Dark",
-    "candelabra~chain",
+    "The Far Side",
+    "chain~altar",
     "epic"
    ],
-   "how": "place"
+   "how": "prop"
   },
   "lock_with_an_eye_in_the_keyhole": {
    "name": "Lock With an Eye in the Keyhole",
@@ -6073,8 +6073,8 @@
    ],
    "how": "place"
   },
-  "clippings_ten_thousand_years_worth": {
-   "name": "Clippings, Ten Thousand Years' Worth",
+  "cloak_of_ten_thousand_years_clippings": {
+   "name": "Cloak of Ten Thousand Years' Clippings",
    "slot": "back",
    "item_level": 60,
    "rarity": "rare",
@@ -6088,10 +6088,10 @@
    "secondary_stats": {
     "dodge_rating": 8
    },
-   "armor_value": 60,
+   "armor_value": 119,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "He's never thrown any of it away. It's got quite warm in the middle.",
+   "flavor_text": "It's still green, right down the middle.",
    "identity": "bear",
    "icon_id": "gear_inv_misc_cape_11",
    "mix": {
@@ -6102,23 +6102,23 @@
    },
    "does": [
     "hit:ward",
-    "Waste Not",
+    "Nothing Wasted",
     null
    ],
-   "zone": "Dire Maul: The Topiary",
-   "place": "The Body",
-   "x": 98,
-   "y": 139,
-   "scene": "It's in the compost, behind the wing. It's grown itself a clasp.",
+   "zone": "Dire Maul: The Overgrown Terrace",
+   "place": "The Box Garden",
+   "x": 61,
+   "y": 123,
+   "scene": "It's on top of the heap behind the hedge, where he sits to have his lunch.",
    "asked": [
-    "The Body",
-    "hedge~statue~fountain",
+    "The Box Garden",
+    "hedge~statue",
     "rare"
    ],
    "how": "prop"
   },
-  "swans_egg_privet": {
-   "name": "Swan's Egg, Privet",
+  "seed_that_wasnt_on_the_list": {
+   "name": "Seed That Wasn't on the List",
    "slot": "off_hand",
    "item_level": 60,
    "rarity": "rare",
@@ -6131,12 +6131,12 @@
    "secondary_stats": {
     "spell_power": 42
    },
-   "armor_value": 46,
+   "armor_value": 0,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "Nobody clipped this one. The hedge did it by itself.",
+   "flavor_text": "It's an acorn. He ought to have burned it.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_8",
+   "icon_id": "gear_inv_tome_4",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -6145,23 +6145,23 @@
    },
    "does": [
     "spell:stat",
-    "It Got Carried Away",
+    "It Came In on the Wind",
     "intellect"
    ],
-   "zone": "Dire Maul: The Topiary",
-   "place": "The Tail",
-   "x": 29,
-   "y": 74,
-   "scene": "It's in a sort of a nest at the end of the tail. You tap it, and something in there taps back, and it's very leafy.",
+   "zone": "Dire Maul: The Overgrown Terrace",
+   "place": "The West Border",
+   "x": 22,
+   "y": 132,
+   "scene": "It's in a pot behind the border, where nobody'd see it. It's been watered.",
    "asked": [
-    "The Tail",
-    "hedge",
+    "The West Border",
+    "hedge~crates~statue~column",
     "rare"
    ],
-   "how": "prop"
+   "how": "place"
   },
-  "sketch_of_a_bear": {
-   "name": "Sketch of a Bear",
+  "branch_from_before_the_city": {
+   "name": "Branch From Before the City",
    "slot": "main_hand",
    "item_level": 60,
    "rarity": "epic",
@@ -6177,12 +6177,12 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 19800,
-   "flavor_text": "It's been drawing it on the gravel at night, with a twig, and rubbing it out before he comes.",
+   "flavor_text": "There's still a bird's nest in the fork.",
    "identity": "caster",
-   "icon_id": "gear_epic_staff_2",
+   "icon_id": "gear_epic_staff_1",
    "weapon_damage_min": 74,
    "weapon_damage_max": 100,
-   "attack_speed": 3.4,
+   "attack_speed": 3.0,
    "block_value": 0,
    "mix": {
     "intellect": 0.3,
@@ -6192,17 +6192,17 @@
    },
    "does": [
     "crit:burn",
-    "One Day",
+    "It Was Here First",
     "nature"
    ],
-   "zone": "Dire Maul: The Topiary",
-   "place": "The Beak",
-   "x": 126,
-   "y": 29,
-   "scene": "The twig's lying at the very tip of the beak. The drawing's still there this time. It's got enormous claws, and it's smiling.",
+   "zone": "Dire Maul: The Overgrown Terrace",
+   "place": "The Wild End",
+   "x": 56,
+   "y": 28,
+   "scene": "It's grown right through the last of the statues, and it's lifted it a foot off the ground. It comes away in your hand as if it'd been waiting for you.",
    "asked": [
-    "The Beak",
-    "hedge",
+    "The Wild End",
+    "statue",
     "epic"
    ],
    "how": "prop"
@@ -9564,8 +9564,8 @@
    ],
    "how": "prop"
   },
-  "betting_slip_from_a_better_day": {
-   "name": "Betting Slip From a Better Day",
+  "coins_for_a_champions_eyes": {
+   "name": "Coins for a Champion's Eyes",
    "slot": "off_hand",
    "item_level": 60,
    "rarity": "rare",
@@ -9581,9 +9581,9 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "It came in. He never went back for it.",
+   "flavor_text": "They're two different coins. He'd only had the one of each.",
    "identity": "caster",
-   "icon_id": "gear_inv_tome_5",
+   "icon_id": "gear_inv_tome_8",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
@@ -9596,65 +9596,68 @@
    },
    "does": [
     "spell:stat",
-    "A Hundred to One",
+    "Paid in Full",
     "intellect"
    ],
-   "zone": "Gurbashi Arena: The Winner's Cup",
-   "place": "The Plinth",
-   "x": 112,
-   "y": 144,
-   "scene": "It's been slid in under the edge of the plinth, where he could find it again. There's a name on it, and he'd been so sure.",
+   "zone": "Gurbashi Arena: The Champions' Vault",
+   "place": "The Stair Foot",
+   "x": 69,
+   "y": 159,
+   "scene": "They're on the bottom step, side by side, where he'd put them down to get a better grip on the board.",
    "asked": [
-    "The Plinth",
-    "skull~brazier~post",
+    "The Stair Foot",
+    "sarcophagus~brazier",
     "rare"
    ],
-   "how": "place"
+   "how": "prop"
   },
-  "corner_mans_bucket": {
-   "name": "Corner Man's Bucket",
-   "slot": "head",
+  "board_he_carries_them_on": {
+   "name": "Board He Carries Them On",
+   "slot": "off_hand",
    "item_level": 60,
    "rarity": "rare",
-   "armor_type": "mail",
-   "weapon_type": null,
-   "stat_template": "agi_physical",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
    "primary_stats": {
-    "agility": 14,
-    "intellect": 11
+    "stamina": 20,
+    "strength": 8
    },
    "secondary_stats": {
-    "attack_power": 41
+    "block_value": 19
    },
-   "armor_value": 266,
+   "armor_value": 612,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "You're not to ask what's been in it. It's a very good fit.",
-   "identity": "hunter",
-   "icon_id": "gear_inv_helmet_19",
+   "flavor_text": "It's ironwood, and it's been scrubbed white.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 71,
    "mix": {
-    "agility": 0.3,
-    "intellect": 0.167,
-    "stamina": 0.15,
-    "attack_power": 0.217,
-    "crit_chance_physical": 0.167
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
    },
    "does": [
-    "kill:mend",
-    "Spit in It",
+    "block:mend",
+    "He's Never Dropped One",
     null
    ],
-   "zone": "Gurbashi Arena: The Winner's Cup",
-   "place": "The Collar",
-   "x": 68,
-   "y": 113,
-   "scene": "It's standing on the ledge with a sponge in it. You'd forgotten how much you wanted a sponge.",
+   "zone": "Gurbashi Arena: The Champions' Vault",
+   "place": "The Long Vault",
+   "x": 69,
+   "y": 67,
+   "scene": "It's leaned up in an alcove with a wet cloth hung over the end of it. It's exactly as wide as a troll.",
    "asked": [
-    "The Collar",
-    "skull~brazier~post",
+    "The Long Vault",
+    "sarcophagus~brazier",
     "rare"
    ],
-   "how": "place"
+   "how": "prop"
   },
   "gloves_he_hung_up": {
    "name": "Gloves He Hung Up",
@@ -9688,17 +9691,17 @@
     "On a Nail, by the Door",
     null
    ],
-   "zone": "Gurbashi Arena: The Winner's Cup",
-   "place": "The Bowl",
-   "x": 42,
-   "y": 72,
-   "scene": "They're on the rim, tied together by the laces. They're still warm, and they've still got a bit of fight in them.",
+   "zone": "Gurbashi Arena: The Champions' Vault",
+   "place": "The Unbeaten's Hall",
+   "x": 105,
+   "y": 27,
+   "scene": "They're on the lid of the biggest box in the hall, tied together by the laces. They're still warm.",
    "asked": [
-    "The Bowl",
-    "skull~brazier~post",
+    "The Unbeaten's Hall",
+    "rack~brazier~column",
     "epic"
    ],
-   "how": "place"
+   "how": "prop"
   },
   "meditation_bell_for_the_impatient": {
    "name": "Meditation Bell for the Impatient",
@@ -14433,17 +14436,17 @@
     "He Only Wanted the Set",
     "frost"
    ],
-   "zone": "Mazthoril: The Crown",
-   "place": "The Band",
-   "x": 138,
-   "y": 116,
-   "scene": "It's a yard from the way out, all by itself, and it's shining. You can see just how it happened.",
+   "zone": "Mazthoril: The Buried Court",
+   "place": "The Antehall",
+   "x": 104,
+   "y": 127,
+   "scene": "It's lying in the middle of the floor, all by itself, with the sack-cloth frozen down round it.",
    "asked": [
-    "The Band",
-    "gold~crystal",
+    "The Antehall",
+    "bench~eggs~pillar",
     "rare"
    ],
-   "how": "place"
+   "how": "prop"
   },
   "cloak_for_standing_behind_a_king_in": {
    "name": "Cloak for Standing Behind a King In",
@@ -14463,7 +14466,7 @@
    "armor_value": 60,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "You walk out backward, bowing, and you try not to fall over the dog.",
+   "flavor_text": "It was made for walking out backward in.",
    "identity": "bear",
    "icon_id": "gear_inv_misc_cape_20",
    "mix": {
@@ -14477,20 +14480,20 @@
     "And Don't Turn Your Back",
     null
    ],
-   "zone": "Mazthoril: The Crown",
-   "place": "The Band",
-   "x": 26,
-   "y": 105,
-   "scene": "It's frozen to the gold in the shape of somebody bending over. It comes away with a crack.",
+   "zone": "Mazthoril: The Buried Court",
+   "place": "The West Benches",
+   "x": 28,
+   "y": 89,
+   "scene": "It's round the shoulders of a man on the end of the row. He'd been the only one who was looking at the door.",
    "asked": [
-    "The Band",
-    "gold~crystal",
+    "The West Benches",
+    "bench",
     "rare"
    ],
-   "how": "place"
+   "how": "prop"
   },
-  "velvet_it_sat_on": {
-   "name": "Velvet It Sat On",
+  "velvet_under_his_hand": {
+   "name": "Velvet Under His Hand",
    "slot": "shoulder",
    "item_level": 60,
    "rarity": "epic",
@@ -14507,7 +14510,7 @@
    "armor_value": 107,
    "required_level": 57,
    "sell_price": 19800,
-   "flavor_text": "It's got a dent in the middle, and it's the size of a kingdom.",
+   "flavor_text": "There's a dent in it from the one finger, tapping.",
    "identity": "healer",
    "icon_id": "gear_epic_shoulder_cloth_1",
    "mix": {
@@ -14521,17 +14524,17 @@
     "It Never Touched the Ground",
     null
    ],
-   "zone": "Mazthoril: The Crown",
-   "place": "The Great Stone",
-   "x": 74,
-   "y": 50,
-   "scene": "It's under the stone, and it's the only thing here that isn't cold. You could put your face in it.",
+   "zone": "Mazthoril: The Buried Court",
+   "place": "The Dais",
+   "x": 68,
+   "y": 26,
+   "scene": "It's on the arm of the throne, and it's the only thing in the hall that isn't cold.",
    "asked": [
-    "The Great Stone",
-    "gold~crystal",
+    "The Dais",
+    "throne~candelabra",
     "epic"
    ],
-   "how": "place"
+   "how": "prop"
   },
   "coin_the_dragon_would_notice": {
    "name": "Coin the Dragon Would Notice",
@@ -17503,8 +17506,8 @@
    ],
    "how": "place"
   },
-  "tea_can_on_a_bit_of_wire": {
-   "name": "Tea Can on a Bit of Wire",
+  "bottle_from_the_lime_shed": {
+   "name": "Bottle From the Lime Shed",
    "slot": "off_hand",
    "item_level": 60,
    "rarity": "rare",
@@ -17521,7 +17524,7 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "It's black, and it's got four sugars, and it's stewed since the spring.",
+   "flavor_text": "It's a cordial, and it's against the fever. It never worked.",
    "identity": "healer",
    "icon_id": "gear_inv_tome_8",
    "mix": {
@@ -17532,23 +17535,23 @@
    },
    "does": [
     "heal:mana",
-    "Best Drunk Off a Headstone",
+    "Two Fingers, Every Evening",
     null
    ],
-   "zone": "Scarlet Graveyard: The Spade",
-   "place": "The Grip",
-   "x": 58,
-   "y": 167,
-   "scene": "It's hanging off the grip, and it's still got a curl of steam. He won't be a minute.",
+   "zone": "Scarlet Graveyard: The Fever Pit",
+   "place": "The Lime Shed",
+   "x": 119,
+   "y": 141,
+   "scene": "It's on the shelf behind the coffins, with a cup over the neck of it. There are three more cups, and nobody's used them for years.",
    "asked": [
-    "The Grip",
-    "bone~pile",
+    "The Lime Shed",
+    "coffin~barrel",
     "rare"
    ],
-   "how": "place"
+   "how": "prop"
   },
-  "doctors_good_ear": {
-   "name": "Doctor's Good Ear",
+  "doctors_mask": {
+   "name": "Doctor's Mask",
    "slot": "head",
    "item_level": 60,
    "rarity": "rare",
@@ -17565,7 +17568,7 @@
    "armor_value": 166,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "It's a brass trumpet. He'd had it in the wrong way round.",
+   "flavor_text": "The beak's still full of dried flowers.",
    "identity": "agility",
    "icon_id": "gear_inv_helmet_25",
    "mix": {
@@ -17576,23 +17579,23 @@
    },
    "does": [
     "crit:burn",
-    "Dead as a Doornail",
+    "He'd Listened for a Heartbeat",
     "shadow"
    ],
-   "zone": "Scarlet Graveyard: The Spade",
-   "place": "The Blade",
-   "x": 64,
-   "y": 33,
-   "scene": "It was dropped on the blade by somebody who was running. You put it to your ear, and you can hear knocking.",
+   "zone": "Scarlet Graveyard: The Fever Pit",
+   "place": "The Short Rows",
+   "x": 27,
+   "y": 93,
+   "scene": "It's been thrown down between two graves by somebody who was running. The lenses are steamed up, on the inside.",
    "asked": [
-    "The Blade",
-    "bone~pile",
+    "The Short Rows",
+    "sarcophagus",
     "rare"
    ],
    "how": "prop"
   },
-  "flowers_sent_back": {
-   "name": "Flowers, Sent Back",
+  "flowers_from_his_wife": {
+   "name": "Flowers From His Wife",
    "slot": "main_hand",
    "item_level": 60,
    "rarity": "epic",
@@ -17609,12 +17612,12 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 19800,
-   "flavor_text": "There's a card. 'I'M FINE. PLEASE GIVE THESE TO SOMEBODY WHO ISN'T.'",
+   "flavor_text": "She'd told them that he wasn't dead.",
    "identity": "healer",
    "icon_id": "gear_epic_staff_of_the_noise_that_isnt_there",
    "weapon_damage_min": 74,
    "weapon_damage_max": 100,
-   "attack_speed": 2.9,
+   "attack_speed": 3.0,
    "block_value": 0,
    "mix": {
     "intellect": 0.25,
@@ -17624,17 +17627,17 @@
    },
    "does": [
     "heal:linger",
-    "With Thanks",
+    "She Knew",
     null
    ],
-   "zone": "Scarlet Graveyard: The Spade",
-   "place": "The Last One",
-   "x": 84,
-   "y": 33,
-   "scene": "They're on the edge of the hole, in a jug. They're lilies, and they're as fresh as anything, and they've been watered.",
+   "zone": "Scarlet Graveyard: The Fever Pit",
+   "place": "The Fever Pit",
+   "x": 98,
+   "y": 39,
+   "scene": "They're lilies, and they're on the edge of the pit, and they're fresh. There's a new bunch every morning, and she'd be a hundred and four.",
    "asked": [
-    "The Last One",
-    "bone~pile",
+    "The Fever Pit",
+    "bone",
     "epic"
    ],
    "how": "prop"
@@ -21509,7 +21512,7 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "You turn it over, and it growls, and then everything on the shelf goes quiet.",
+   "flavor_text": "He'd made it from a real one.",
    "identity": "bear",
    "icon_id": "gear_inv_jewelry_talisman_05",
    "mix": {
@@ -21523,20 +21526,20 @@
     "Tip Him Forward",
     "stamina"
    ],
-   "zone": "Stratholme: The Toy Shop",
-   "place": "The Counter",
-   "x": 105,
-   "y": 170,
-   "scene": "It's in the drawer marked 'Growls'. The drawer next to it says 'Eyes', and it's open, and it's watching.",
+   "zone": "Stratholme: The Toymaker's Workshop",
+   "place": "The Shop Front",
+   "x": 61,
+   "y": 151,
+   "scene": "It's on the counter with a ticket on it. You turn it over, and it growls, and then everything on the shelf goes quiet.",
    "asked": [
-    "The Counter",
-    "bookcase~doll~drawers~counter",
+    "The Shop Front",
+    "bookcase~counter",
     "rare"
    ],
    "how": "prop"
   },
-  "punchline": {
-   "name": "Punchline",
+  "hand_he_wasnt_happy_with": {
+   "name": "Hand He Wasn't Happy With",
    "slot": "main_hand",
    "item_level": 60,
    "rarity": "rare",
@@ -21553,7 +21556,7 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "It's a boxing glove on a stick. It's still a very good joke.",
+   "flavor_text": "It's got all of the lines on the palm.",
    "identity": "agility",
    "icon_id": "gear_inv_weapon_shortblade_03",
    "weapon_damage_min": 104,
@@ -21567,23 +21570,23 @@
    },
    "does": [
     "crit:again",
-    "You Had to Be There",
+    "He Made Nine of Them",
     null
    ],
-   "zone": "Stratholme: The Toy Shop",
-   "place": "Jack",
-   "x": 39,
-   "y": 50,
-   "scene": "It comes out of the wall at you when you step on the board. You duck, and it stops, and it looks rather disappointed.",
+   "zone": "Stratholme: The Toymaker's Workshop",
+   "place": "The Long Bench",
+   "x": 123,
+   "y": 73,
+   "scene": "It's on the bench in a row of eight others, and each one's a little better than the last. This one closes round your finger.",
    "asked": [
-    "Jack",
-    "gear~dummy~music",
+    "The Long Bench",
+    "desk",
     "rare"
    ],
    "how": "prop"
   },
-  "paper_bird_that_went_round_the_world": {
-   "name": "Paper Bird That Went Round the World",
+  "paper_bird_hed_folded_for_him": {
+   "name": "Paper Bird He'd Folded for Him",
    "slot": "off_hand",
    "item_level": 60,
    "rarity": "epic",
@@ -21600,9 +21603,9 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 19800,
-   "flavor_text": "He folded it for his little boy, and the wind took it, on the day before.",
+   "flavor_text": "The wind took it, on the day before.",
    "identity": "healer",
-   "icon_id": "gear_inv_tome_4",
+   "icon_id": "gear_inv_idol_1",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -21614,14 +21617,14 @@
     "It Came Back",
     null
    ],
-   "zone": "Stratholme: The Toy Shop",
-   "place": "The Jester's Hat",
-   "x": 108,
-   "y": 19,
-   "scene": "It's come in through the skylight. There's a lot of small writing on its wings, in a lot of languages, and all of it says the same thing.",
+   "zone": "Stratholme: The Toymaker's Workshop",
+   "place": "The Clockwork Room",
+   "x": 117,
+   "y": 23,
+   "scene": "It's on the pillow. It's been out in all weathers, and it's found its own way in.",
    "asked": [
-    "The Jester's Hat",
-    "bird~candelabra",
+    "The Clockwork Room",
+    "gear~candelabra",
     "epic"
    ],
    "how": "prop"
@@ -25902,20 +25905,20 @@
     "Four On, Four Off",
     null
    ],
-   "zone": "The Bloodsail Raider: The Wheel",
-   "place": "The South Spoke",
-   "x": 80,
-   "y": 160,
-   "scene": "It's slung between two pegs at the bottom of the wheel, and there's a cup of something hot in it, and it hasn't spilled.",
+   "zone": "The Bloodsail Raider: The Flooded Hold",
+   "place": "The Larboard Berths",
+   "x": 29,
+   "y": 117,
+   "scene": "It's slung between two pegs, just clear of the water. There's a name sewn on it, in a mother's stitching.",
    "asked": [
-    "The South Spoke",
-    "barrel~crates",
+    "The Larboard Berths",
+    "bench~trunk",
     "rare"
    ],
-   "how": "place"
+   "how": "prop"
   },
-  "belaying_pin_with_a_face_on": {
-   "name": "Belaying Pin With a Face On",
+  "belaying_pin_worn_smooth": {
+   "name": "Belaying Pin, Worn Smooth",
    "slot": "main_hand",
    "item_level": 60,
    "rarity": "rare",
@@ -25932,12 +25935,12 @@
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "He's called it Morris. It's been a good listener.",
+   "flavor_text": "There are three generations of hands on it.",
    "identity": "strength",
    "icon_id": "gear_inv_mace_08",
    "weapon_damage_min": 104,
    "weapon_damage_max": 141,
-   "attack_speed": 2.5,
+   "attack_speed": 2.6,
    "block_value": 0,
    "mix": {
     "strength": 0.42,
@@ -25946,23 +25949,23 @@
    },
    "does": [
     "hit:slow",
-    "He Talks to It",
+    "Hold Fast",
     null
    ],
-   "zone": "The Bloodsail Raider: The Wheel",
-   "place": "The South Spoke",
-   "x": 96,
-   "y": 160,
-   "scene": "It's in the rack with all of the others, but it's the only one that somebody's knitted a hat for.",
+   "zone": "The Bloodsail Raider: The Flooded Hold",
+   "place": "The Starboard Stores",
+   "x": 120,
+   "y": 131,
+   "scene": "It's in the rack with all of the others. The rest of them have rotted through.",
    "asked": [
-    "The South Spoke",
+    "The Starboard Stores",
     "barrel~crates",
     "rare"
    ],
-   "how": "place"
+   "how": "prop"
   },
-  "chart_with_the_white_house_on_it": {
-   "name": "Chart With the White House on It",
+  "chart_with_a_white_house_on_it": {
+   "name": "Chart With a White House on It",
    "slot": "trinket",
    "item_level": 60,
    "rarity": "epic",
@@ -25980,7 +25983,7 @@
    "sell_price": 19800,
    "flavor_text": "There's a cross on it, and it isn't treasure.",
    "identity": "caster",
-   "icon_id": "gear_epic_trinket_1",
+   "icon_id": "gear_epic_trinket_4",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -25992,17 +25995,17 @@
     "He Never Showed Anybody",
     "haste"
    ],
-   "zone": "The Bloodsail Raider: The Wheel",
-   "place": "The Hub",
-   "x": 74,
-   "y": 65,
-   "scene": "It's tucked in behind the brass, folded small. It's been taken out so often that the corners have gone.",
+   "zone": "The Bloodsail Raider: The Flooded Hold",
+   "place": "The Stern",
+   "x": 59,
+   "y": 21,
+   "scene": "It's in the desk, folded small. It's been taken out so often that the corners have gone.",
    "asked": [
-    "The Hub",
-    "barrel~crates",
+    "The Stern",
+    "desk~candelabra",
     "epic"
    ],
-   "how": "place"
+   "how": "prop"
   },
   "abacus_with_one_bead_too_many": {
    "name": "Abacus With One Bead Too Many",
