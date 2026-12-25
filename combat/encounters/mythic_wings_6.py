@@ -76,7 +76,7 @@ class TheOneInstead(LastOne):
 # ================================================================ THE WISHBONE
 @boss("The Gnawer Who Won't Let Go")
 class TheHolder(WingBoss):
-    MECHS = [_remove("Won't Let Go of You, Either", school="physical", first=4), _blow("Shakes Its Head"), _vuln("Bitten to the Bone"), _steal("Buries You for Later", first=6)]
+    MECHS = [_remove("Won't Let Go of You, Either", school="physical", first=4), _blow("Shakes Its Head"), _vuln("Bitten to the Bone"), _steal("Carries You Into the Dark", first=6)]
 
 
 @boss("The Wish, Nearly Yours")

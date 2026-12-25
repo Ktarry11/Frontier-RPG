@@ -2354,17 +2354,17 @@
     },
     {
       "id": "form_ad_crusader",
-      "name": "Charm of The Squire, Still Polishing",
+      "name": "Charm of The Squire of the Vault",
       "kind": "form",
       "price": 3600000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Squire, Still Polishing, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Squire of the Vault, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_ad_crusader",
-        "form_name": "The Squire, Still Polishing",
+        "form_name": "The Squire of the Vault",
         "sprite": "assets/creatures/ad_crusader.png",
         "worn_by": [
-          "The Squire, Still Polishing"
+          "The Squire of the Vault"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -5258,7 +5258,7 @@
           "Searing Blade Scout",
           "Searing Blade Warlock",
           "Thane Morrun the Unmade",
-          "The Armor That Fits Everybody"
+          "The Armor That Wears Them"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -6304,11 +6304,11 @@
         "form_name": "Loose Bookswarm",
         "sprite": "assets/creatures/cs_bookswarm.png",
         "worn_by": [
-          "Homework, Unmarked",
           "Line Through a Name",
           "Loose Bookswarm",
           "Loose Leaf",
           "Page They Tore Out",
+          "Swarm of Papers",
           "Unreturned Volumes"
         ]
       },
@@ -6462,7 +6462,7 @@
         "sprite": "assets/creatures/cs_boss_dean_vey.png",
         "worn_by": [
           "Dean Aurelian Vey",
-          "The Supply Teacher"
+          "The Invigilator"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -6878,7 +6878,8 @@
         "sprite": "assets/creatures/cs_canopy_owl.png",
         "worn_by": [
           "Egg-Thief Owl",
-          "Great Canopy Owl"
+          "Great Canopy Owl",
+          "The Hollow's Owl"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -6898,8 +6899,7 @@
         "sprite": "assets/creatures/cs_canopy_squirrel.png",
         "worn_by": [
           "Giant Canopy Squirrel",
-          "Squirrel With a Grudge",
-          "The Squirrel, Who's Forgotten Where"
+          "Squirrel With a Grudge"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -7177,8 +7177,8 @@
         "form_name": "Crated Specimen",
         "sprite": "assets/creatures/cs_crated_specimen.png",
         "worn_by": [
-          "Chair With Opinions",
           "Crated Specimen",
+          "Failed Candidate",
           "Parcel That Bites"
         ]
       },
@@ -7328,7 +7328,7 @@
           "Drop Shade",
           "Founder's Shade",
           "Something in the Dark With a Lamp",
-          "What's-Its-Name"
+          "Struck-Out Name"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -7769,7 +7769,7 @@
         "sprite": "assets/creatures/cs_gold_sapling.png",
         "worn_by": [
           "Gold Sapling",
-          "Leaf Off the Wrong Tree"
+          "Golden Sapling"
         ]
       },
       "icon_id": "col_charm_plant",
@@ -8293,7 +8293,7 @@
           "Lamp-Smoke",
           "Mirror-Walker",
           "Old Campfire Smoke",
-          "The One Whose Name You've Lost"
+          "The One Whose Name They Took"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -10238,7 +10238,7 @@
         "sprite": "assets/creatures/cs_wandering_orrery.png",
         "worn_by": [
           "Loose Clockwork",
-          "The Thing for the Doings",
+          "Records Engine",
           "Wandering Orrery"
         ]
       },
@@ -10951,7 +10951,7 @@
         "sprite": "assets/creatures/cv_clock_gull.png",
         "worn_by": [
           "Clockwing Gull",
-          "Sea-Gull, Confused",
+          "Clockwork Gull",
           "Turr by the Thousand"
         ]
       },
@@ -13688,7 +13688,7 @@
         "form_name": "Warden Isilien",
         "sprite": "assets/creatures/dh_warden_isilien.png",
         "worn_by": [
-          "The Deckhand on the End of It",
+          "The Shipwright Who Struck Her Off",
           "Warden Isilien"
         ]
       },
@@ -16169,8 +16169,8 @@
         "form_name": "Cinderjaw Skitterling",
         "sprite": "assets/creatures/elemental_fire_2.png",
         "worn_by": [
-          "Bubble, Just Popped",
           "Burning Grass Elemental",
+          "Burst of Flame",
           "Cinderfang",
           "Cinderjaw Skitterling",
           "Detention Flame",
@@ -16233,6 +16233,7 @@
         "worn_by": [
           "Blazerunner",
           "Cinder Salamander",
+          "Ember From Below",
           "Flame Oracle",
           "Gutterflame",
           "Karrath the Ventlord",
@@ -16243,8 +16244,7 @@
           "Smokeveil",
           "Smoldar",
           "The Last Bonfire",
-          "The Night It Burned",
-          "Warm-Up Act"
+          "The Night It Burned"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -16916,10 +16916,10 @@
         "form_name": "Grabbing Hand",
         "sprite": "assets/creatures/fb_obj_hand.png",
         "worn_by": [
-          "Gauntlet, on Its Own",
           "Grabbing Hand",
           "One of His Arms",
-          "Reaching Hand"
+          "Reaching Hand",
+          "Severed Gauntlet"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -18976,9 +18976,9 @@
         "form_name": "Seepage Ooze",
         "sprite": "assets/creatures/fw_toxic_ooze.png",
         "worn_by": [
+          "Blood-Rust",
           "Gutter Ooze",
           "Runaway Glaze",
-          "Rust, Creeping",
           "Seepage Ooze",
           "Seepwater Ooze",
           "The Bloodvenom Rot",
@@ -19383,9 +19383,9 @@
           "Ambermill Warden",
           "Failed Experiment",
           "Glasswall Warden",
-          "Hot Rock With Somewhere to Be",
           "Keeper's Stoneward",
           "Riftward Aberration",
+          "Rising Slag",
           "Rotcap Walker",
           "Stepstone Sentinel",
           "Taragaman the Hungerer",
@@ -21829,7 +21829,7 @@
         "sprite": "assets/creatures/kh_bound_storm.png",
         "worn_by": [
           "Hearth-Bound Storm",
-          "Old Reliable, Who's Late",
+          "The Geyser Under the Ridge",
           "Unbound Storm"
         ]
       },
@@ -24808,7 +24808,7 @@
         "sprite": "assets/creatures/md_drowned_novice.png",
         "worn_by": [
           "Drowned Novice",
-          "Somebody You Went to School With"
+          "Prisoner Nobody Remembers"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -25094,8 +25094,8 @@
         "form_name": "The Grindstone",
         "sprite": "assets/creatures/ms_boss_grindstone.png",
         "worn_by": [
-          "The Grindstone",
-          "The Stone That Does the Edge"
+          "Keeper of the Edge",
+          "The Grindstone"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -27506,7 +27506,7 @@
         "worn_by": [
           "First-Camp Shade",
           "Hearthsinger Forresten",
-          "Orc Who Tried to Lift It",
+          "Orc Who Died Lifting It",
           "The Bound Herald",
           "Unarrived Builder"
         ]
@@ -29199,7 +29199,7 @@
           "Hollow Echo",
           "Purr That's Got Loose",
           "The Other You",
-          "The Word for It",
+          "What Kept the Names",
           "Whisper Through the Gap"
         ]
       },
@@ -30508,9 +30508,9 @@
         "form_name": "Thornroot Sapling",
         "sprite": "assets/creatures/sapling_thorn.png",
         "worn_by": [
+          "Blind Seedling",
           "Dryad Sentinel",
           "Hollow Rootling",
-          "Nut With Something In It",
           "Thornroot Sapling"
         ]
       },
@@ -32394,11 +32394,11 @@
         "form_name": "Scarlet Picket",
         "sprite": "assets/creatures/scarlet_crusader.png",
         "worn_by": [
+          "Hollow Crusader",
           "Scarlet Convert",
           "Scarlet Initiate",
           "Scarlet Picket",
-          "Scarlet Torchbearer",
-          "Spare Helmet"
+          "Scarlet Torchbearer"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -32651,9 +32651,9 @@
         "sprite": "assets/creatures/scholo_ghost_servant.png",
         "worn_by": [
           "Lorebound Shade",
+          "Proctor's Shade",
           "Servant Who Stayed On",
           "Spectral Tutor",
-          "Substitute's Substitute",
           "The Welcoming Party",
           "Tide-Clerk",
           "Wrong Address"
@@ -36655,18 +36655,18 @@
     },
     {
       "id": "form_sr_anchor_shard",
-      "name": "Charm of the Anchor-Heart Shard",
+      "name": "Charm of the Loose Hull Plate",
       "kind": "form",
       "price": 3460000,
       "rarity": "rare",
-      "blurb": "Walk the map as an Anchor-Heart Shard.",
+      "blurb": "Walk the map as a Loose Hull Plate.",
       "effect": {
         "form_id": "form_sr_anchor_shard",
-        "form_name": "Anchor-Heart Shard",
+        "form_name": "Loose Hull Plate",
         "sprite": "assets/creatures/sr_anchor_shard.png",
         "worn_by": [
           "Anchor-Heart Shard",
-          "Rivet That Got Away"
+          "Loose Hull Plate"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -36961,18 +36961,18 @@
     },
     {
       "id": "form_sr_shock_trooper",
-      "name": "Charm of the Ascendancy Shock-Trooper",
+      "name": "Charm of the Pressed Shipwright",
       "kind": "form",
       "price": 3450000,
       "rarity": "rare",
-      "blurb": "Walk the map as an Ascendancy Shock-Trooper.",
+      "blurb": "Walk the map as a Pressed Shipwright.",
       "effect": {
         "form_id": "form_sr_shock_trooper",
-        "form_name": "Ascendancy Shock-Trooper",
+        "form_name": "Pressed Shipwright",
         "sprite": "assets/creatures/sr_shock_trooper.png",
         "worn_by": [
           "Ascendancy Shock-Trooper",
-          "Balloonist, Not by Choice"
+          "Pressed Shipwright"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -37333,8 +37333,8 @@
           "Coal-Mire Crawler",
           "Flea, On the Hop",
           "Heartrot Borer",
-          "Old Weevil, Who's Nearly Through",
-          "Weevil, Well Fed"
+          "Heartrot Grub",
+          "Old Weevil, Who's Nearly Through"
         ]
       },
       "icon_id": "col_charm_insect",
@@ -38247,7 +38247,7 @@
         "sprite": "assets/creatures/strat_boss_lich.png",
         "worn_by": [
           "Maleki the Pallid",
-          "The Inspector of Schools"
+          "The Last Examiner"
         ]
       },
       "icon_id": "col_charm_wolf",

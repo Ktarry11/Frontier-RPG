@@ -22,6 +22,12 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (eight more of the old ones)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| An axe, an apple, a question mark, a helmet, an anchor, a pick, an acorn and a row of bubbles | A barrow, an examination hall, the unnamed cells, a relic vault, a condemned slip, a far heading in a mine, the hollow of the Eldest and a magma chamber (`docs/place_standard.md`) | qa_mythic |
+
 ## 25 Dec 2026 (eight old mythic wings redrawn as places)
 
 | What was wrong | What fixed it | Guard |

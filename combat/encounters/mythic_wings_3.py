@@ -52,15 +52,15 @@ class TheFirstHusband(LastOne):
 
 
 # ================================================================ THE HICCUP
-@boss("Old Reliable, Who's Late")
+@boss("The Geyser Under the Ridge")
 class OldReliable(WingBoss):
-    MECHS = [_soak("Overdue by an Hour", school="frost"), _stack("Steamed Up", school="frost"), _absorb("Under Pressure", school="frost", first=5), _race("About to Go")]
+    MECHS = [_soak("All Sixty Thousand Years", school="frost"), _stack("Steamed Up", school="frost"), _absorb("Under Pressure", school="frost", first=5), _race("About to Go")]
 
 
 @boss("The Next Eruption")
 class TheNextEruption(LastOne):
-    PHASE_LINES = ("Every little bubble in the wall goes off at once.", "It's going to. It's really going to.")
-    MECHS = [_row("Hic!", first=2, school="fire"), _doom("Swallowed a Spark", school="fire", dispel="magic"), _vuln("Heartburn", first=4), _summon("The Little Ones Pop", "Bubble, Just Popped", phase=2), _wild("It's Really Going To")]
+    PHASE_LINES = ("The walls split, all the way round, and there's fire in every crack.", "The floor lifts. It doesn't go down again.")
+    MECHS = [_row("The Floor Splits", first=2, school="fire"), _doom("Swallowed a Spark", school="fire", dispel="magic"), _vuln("Heartburn", first=4), _summon("Out of the Walls", "Burst of Flame", phase=2), _wild("The Floor Doesn't Go Down")]
 
 
 # ================================================================ THE BURNED HERD
@@ -90,7 +90,7 @@ class Jack(LastOne):
 # ================================================================ THE HAT
 @boss("The Archmage's Familiar")
 class TheRabbit(WingBoss):
-    MECHS = [_row("Both Back Feet", first=2), _steal("Gone Again", first=5), _reflect("Slips Between", first=4), _vuln("Mind the Teeth")]
+    MECHS = [_row("Both Back Feet", first=2), _steal("What Were You Called", first=5), _reflect("Slips Between", first=4), _vuln("Mind the Teeth")]
 
 
 @boss("What Was Reaching Back")

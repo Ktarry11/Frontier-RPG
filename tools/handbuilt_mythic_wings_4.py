@@ -22,8 +22,8 @@ import math
 
 from tools.cave_kit import lobes, poly, rect, room
 
-GEM, POST, ACORN, LAMP = "The Lapidary: The Flawed Stone", "The Dead Letter Office: Return to Sender", "The Eldest Sequoia: The Acorn", "The Foundations: The Other Light"
-SHELF, WORD, SWAN, CRADLE = "Scarlet Monastery: The Banned Shelf", "The Oubliette: The Tip of the Tongue", "Dire Maul: The Overgrown Terrace", "Khaz Varun: The Cradle"
+GEM, POST, ACORN, LAMP = "The Lapidary: The Flawed Stone", "The Dead Letter Office: Return to Sender", "The Eldest Sequoia: The Heartwood Hollow", "The Foundations: The Other Light"
+SHELF, WORD, SWAN, CRADLE = "Scarlet Monastery: The Banned Shelf", "The Oubliette: The Unnamed Cells", "Dire Maul: The Overgrown Terrace", "Khaz Varun: The Cradle"
 FLOORS = (GEM, POST, ACORN, LAMP, SHELF, WORD, SWAN, CRADLE)
 OUTSIDE = {
     "The Lapidary": ("The Lapidary", (129, 47), (129, 52)),
@@ -36,16 +36,16 @@ OUTSIDE = {
     "Khaz Varun, the Black Hollow": ("Khaz Varun, the Black Hollow", (92, 4), (92, 9)),
 }
 SLUG = {GEM: "gem", POST: "post", ACORN: "acorn", LAMP: "lamp", SHELF: "shelf", WORD: "word", SWAN: "swan", CRADLE: "cradle"}
-SIZE = {GEM: (168, 164), POST: (176, 150), ACORN: (150, 176), LAMP: (150, 182), SHELF: (156, 172), WORD: (150, 178), SWAN: (170, 172), CRADLE: (176, 160)}
-DOOR = {GEM: (84, 163), POST: (88, 149), ACORN: (75, 175), LAMP: (75, 181), SHELF: (78, 171), WORD: (70, 177), SWAN: (85, 171), CRADLE: (88, 159)}
-START = {GEM: (84, 155), POST: (88, 141), ACORN: (75, 167), LAMP: (75, 173), SHELF: (78, 163), WORD: (70, 169), SWAN: (85, 163), CRADLE: (88, 151)}
+SIZE = {GEM: (168, 164), POST: (176, 150), ACORN: (156, 176), LAMP: (150, 182), SHELF: (156, 172), WORD: (160, 176), SWAN: (170, 172), CRADLE: (176, 160)}
+DOOR = {GEM: (84, 163), POST: (88, 149), ACORN: (78, 175), LAMP: (75, 181), SHELF: (78, 171), WORD: (80, 175), SWAN: (85, 171), CRADLE: (88, 159)}
+START = {GEM: (84, 155), POST: (88, 141), ACORN: (78, 167), LAMP: (75, 173), SHELF: (78, 163), WORD: (80, 167), SWAN: (85, 163), CRADLE: (88, 151)}
 DESC = {
     GEM: "It's so bright that you've got to look at your feet. There's one of you in every wall, and they've all got their hands up as well. About halfway up there's a line, no thicker than a hair, and none of them are standing near it.",
     POST: "It smells of glue and warm paper. There's writing all along the wall, as tall as a house, and you know the handwriting, because it's yours.",
-    ACORN: "It's snug in here, and it's brown, and it's perfectly dry. Somebody small has been hiding things for a very long time. There are nuts up to the ceiling on one side, and on the other side there's a list, and it says 'Nuts?'",
+    ACORN: "You're inside the tree, right in the middle of it, where it ought to be solid. It's dry, and it's so quiet that you can hear the sap going up. There are small bones on the floor. A long way in there's a patch of green, no wider than a table, with a little light coming off it.",
     LAMP: "The stairs go the wrong way. You climb them, and you get lower down. There's a big lamp turning at the end of it, and when it comes round it shines straight down into the rock, and then it waits, as if it's giving somebody a chance to answer.",
     SHELF: "There's a chain on every book. A few of them are breathing. The nearest one opens by itself, about an inch, and says, 'Oh, thank goodness. Have you read me?'",
-    WORD: "You came in here for something. It'll come back to you if you don't think about it. There's a chair, and there's a thing next to the chair, you know, with the, for putting your feet on.",
+    WORD: "It's the lowest ring of the gaol, and there aren't any numbers on the doors. There's a brass holder on each of them for a card, and all of the cards are blank. You can hear somebody saying something, over and over, and stopping just before the end of it. The shaft goes on down.",
     SWAN: "It was a very fine garden. The box is still square, and the gravel's still raked, and there isn't a leaf on the path. It's only when you look past the pool that you can see the rest of it. It's over the wall, and it's as high as a house, and it's leaning in.",
     CRADLE: "It creaks, and it goes a little way over, and it comes a little way back, and the whole mountain goes with it. Somebody's humming, a long way down, and they've lost their place, and they've gone back to the beginning.",
 }
@@ -105,15 +105,11 @@ def build(ring, grid, each):
     ac = [("wt_root_arch", 6), ("fe_reeds", 3), ("ps_bog_oak_stump", 4)]
     P[ACORN] = dict(
         seed=1743,
-        rooms={
-            "The Stalk": room(rect(65, 140, 85, 172, 4), "bark", edge=[("ps_bog_oak_stump", 4)]), "The Cup": room(poly((24, 98), (126, 98), (130, 116), (112, 138), (90, 148), (60, 148), (38, 138), (20, 116)), "scale", edge=ac),
-            "The Nut": room(poly((30, 84), (120, 84), (122, 58), (108, 30), (84, 12), (75, 4), (66, 12), (42, 30), (28, 58)), "shell", edge=[("ps_bog_oak_stump", 4), ("mg_reed_bed", 3), ("ip_barrel_stack", 3)]), "_heart": room(lobes((75, 44, 22, 18)), "green", **_bare),
-            "_c1": room(lobes((10, 62, 7, 6)), "shell", **_bare), "_c2": room(lobes((140, 62, 7, 6)), "shell", **_bare),
-        },
-        links=[([(75, 104), (75, 78)], 13, "bark"), ([(34, 62), (12, 62)], 5, "shell"), ([(116, 62), (138, 62)], 5, "shell")],
-        pools=[], floors={"bark": (FE + "redwood_duff", .9), "scale": (FE + "loam_roots", 1.0), "shell": (CS + "library_wood", .9), "green": (FE + "dream_grass", .95)}, walls={"wall": (FE + "loam_roots", .4)}, glows=[("green", (170, 240, 150), 5.0, .26)],
-        bosses=[(75, 91, "The Squirrel, Who's Forgotten Where"), (75, 42, "The Tree It Would've Been")], final="The Tree It Would've Been",
-        dressing=[*each(3, *[("ip_barrel_stack", x, y) for x, y in ((44, 112), (52, 124), (98, 124), (106, 112))]), *ring("mg_silver_birch", 5, 75, 46, 30, 25, (200, 340, 150, 30))], bits=[], chests=[(10, 62), (140, 62), (75, 14)],
+        rooms={"The Knothole": room(lobes((78, 160, 9, 9)), "wood", edge=[]), "The Hoard": room(lobes((40, 118, 15, 12), (30, 106, 10, 10)), "leaf", edge=[]), "The Bored Gallery": room(lobes((122, 112, 14, 12), (130, 98, 10, 10)), "wood", edge=[]), "The Heartwood": room(lobes((78, 52, 40, 32), (52, 66, 14, 12), (104, 64, 14, 12)), "moss", edge=[]), "_soil": room(lobes((78, 50, 20, 14)), "soil", **_bare), "_light": room(lobes((78, 50, 7, 5)), "light", **_bare)},
+        links=[([(78, 160), (78, 170)], 11, "wood"), ([(78, 158), (74, 140), (80, 124), (76, 104), (78, 80)], 11, "wood"), ([(74, 128), (48, 120)], 9, "wood"), ([(82, 122), (112, 114)], 9, "wood"), ([(28, 100), (34, 80), (48, 68)], 7, "wood"), ([(130, 92), (124, 76), (108, 66)], 7, "wood")],
+        pools=[], floors={"wood": (CS + "library_wood", .6), "leaf": (FE + "leaf_litter", .8), "moss": (FE + "moss", .72), "soil": (FE + "loam_roots", .8), "light": (FE + "dream_flowers", 1.0)}, walls={"wall": (FE + "redwood_duff", .4)}, glows=[("light", (230, 255, 180), 7.0, .4), ("moss", (180, 230, 160), 1.6, .06)],
+        bosses=[(75, 142, "The Hollow's Owl"), (78, 48, "The Tree It Would've Been")], final="The Tree It Would've Been",
+        dressing=[*each(5, ("cs_root_arch", 56, 38), ("cs_root_arch", 102, 38), ("cs_root_knot", 48, 58), ("cs_root_knot", 110, 58)), *each(4, ("cs_bird_nest", 28, 104), ("fe_shelf_stump", 128, 108), ("cs_gnawed_root", 118, 118), ("cs_gnawed_root", 132, 96), ("fe_shelf_stump", 44, 124)), *each(3, ("fe_bone_pile", 38, 114), ("ip_crates", 124, 100))], bits=[], chests=[(28, 112), (134, 102), (104, 48)],
     )
     # ============================================================================================ THE OTHER LIGHT
     li = [("ps_bog_lantern_post", 5), ("stv_barrel_stack", 3), ("stv_anchor", 4)]
@@ -147,13 +143,13 @@ def build(ring, grid, each):
     wo = [("ip_chair", 3), ("ip_coat_rack", 4), ("ip_globe", 3), ("ip_music_box", 2)]
     P[WORD] = dict(
         seed=1746,
-        rooms={"The Dot": room(lobes((70, 158, 20, 15)), "fog", edge=wo), "The Hook": room(lobes((66, 40, 14, 12)), "plain", **_bare), "The Tip": room(lobes((22, 58, 16, 14)), "fog", edge=wo), "_c1": room(lobes((132, 96, 7, 6)), "fog", **_bare)},
-        links=[([(70, 148), (70, 128)], 11, "fog"), ([(70, 130), (70, 112), (76, 100), (94, 88)], 24, "plain"), (_arc(70, 52, 46, 36, 50, -180, 30), 24, "plain"), (_arc(70, 52, 46, 36, 50, -180, 30), 6, "fog"), ([(70, 130), (70, 112), (76, 100), (94, 88), (100, 80)], 6, "fog"), ([(24, 52), (22, 58)], 24, "plain"), ([(104, 90), (130, 96)], 5, "fog")],
-        pools=[], floors={"fog": (CS + "carpet_silver", .72), "plain": (DW + "aged_dust", .95)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("fog", (220, 220, 255), 2.6, .2)],
-        bosses=[(70, 128, "The One Whose Name You've Lost"), (22, 56, "The Word for It")], final="The Word for It",
-        dressing=[*each(4, ("ip_coat_rack", 112, 58), ("ip_wardrobe", 104, 26), ("ip_coat_rack", 40, 24)), *each(3, ("ip_chair", 74, 14), ("ip_globe", 60, 20), ("ip_chair", 118, 44), ("ip_trunk", 86, 100))], bits=[], chests=[(132, 96), (54, 158)],
+        rooms={"The Turnkey's Lodge": room(rect(66, 152, 94, 168, 3), "stone", edge=[]), "The Shaft Walk": room(lobes((80, 84, 42, 36)), "stone", edge=[]), "_shaft": room(lobes((80, 84, 25, 20)), "dark", **_bare), **{f"_c{i}": room(rect(x - 6, y - 5, x + 6, y + 5, 2), "cell", **_bare) for i, (x, y) in enumerate(((22, 106), (18, 84), (22, 62), (138, 106), (142, 84), (138, 62)))}, "The Name Room": room(rect(52, 14, 108, 36, 4), "paper", edge=[])},
+        links=[([(80, 160), (80, 170)], 13, "stone"), ([(80, 156), (80, 118)], 11, "stone"), *[([(x, y), (80 + (28 if x > 80 else -28), 84 + (y - 84) * .5)], 7, "cell") for x, y in ((22, 106), (18, 84), (22, 62), (138, 106), (142, 84), (138, 62))], ([(80, 54), (80, 28)], 13, "paper")],
+        pools=[(80, 84, 21, 16, 0)], water=(DW + "black_glass", .3, DW + "black_glass", .2), solid_pools=1.0,
+        floors={"stone": (CS + "marble_grid", .5), "dark": (DW + "black_rock", .5), "cell": (DW + "black_rock", .95), "paper": (CS + "library_wood", .6)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("paper", (255, 220, 160), 2.2, .14), ("dark", (120, 130, 200), 2.0, .12)],
+        bosses=[(80, 136, "The One Whose Name They Took"), (80, 26, "What Kept the Names")], final="What Kept the Names",
+        dressing=[*grid("ip_bookcase", 4, (56, 66, 94, 104), (17,)), *each(4, ("uc_cage_cell", 18, 104), ("uc_cage_cell", 14, 82), ("uc_cage_cell", 18, 60), ("uc_cage_cell", 142, 104), ("uc_cage_cell", 146, 82), ("uc_cage_cell", 142, 60)), *each(3, ("ip_desk", 72, 156), ("ab_chain_coil", 56, 110), ("ab_chain_coil", 104, 58), ("ip_desk", 60, 32), ("cs_scroll_crate", 100, 32))], bits=[], chests=[(24, 86), (136, 84), (102, 22)],
     )
-    P[WORD]["rooms"].pop("The Hook")
     # ============================================================================================ THE TOPIARY
     he = [("mg_flower_hedge", 3), ("dh_hedge", 3), ("mg_flower_hedge", 3)]
     P[SWAN] = dict(
@@ -183,19 +179,19 @@ def build(ring, grid, each):
 
 LS, FC, GD = "Left Over From the Cut", "Reflection of Somebody Else", "Grinding Dust"
 PS, SO, IB = "Postage Stamp, Peeling", "Sorry, in Ink", "Blot With Your Initials"
-NT, WV, LF = "Nut With Something In It", "Weevil, Well Fed", "Leaf Off the Wrong Tree"
+NT, WV, LF = "Blind Seedling", "Heartrot Grub", "Golden Sapling"
 FA, DO, MO = "Fish That Came to Look", "Drowned Oilman", "Moth From Further Down"
 CB, PG, FN = "Chained Book", "Page They Tore Out", "Finger of the Index"
-WD, TH, SM = "What's-Its-Name", "The Thing for the Doings", "Somebody You Went to School With"
+WD, TH, SM = "Struck-Out Name", "Records Engine", "Prisoner Nobody Remembers"
 CY, SH_, TW = "Unclipped Topiary", "Gardener's Construct", "Whipping Briar"
 NU, RT, CO = "Nursemaid of the First House", "Rattle, One Ton", "Coal That Won't Settle"
 TRASH = {
     GEM: [(84, 144, (GD, GD, LS, GD)), (66, 112, (LS, FC, GD, LS)), (102, 112, (FC, LS, FC, GD)), (34, 80, (LS, LS, GD, FC)), (134, 80, (FC, FC, LS, GD)), (40, 26, (FC, LS, GD, LS)), (128, 28, (LS, FC, FC, GD, LS))],
     POST: [(88, 132, (PS, PS, IB, SO)), (52, 98, (IB, SO, IB, PS)), (128, 96, (SO, SO, PS, IB)), (32, 52, (PS, IB, SO, PS)), (124, 40, (SO, PS, IB, IB)), (56, 34, (IB, IB, SO, PS)), (90, 30, (SO, SO, IB, PS, SO))],
-    ACORN: [(75, 152, (WV, WV, LF, WV)), (46, 118, (NT, WV, NT, LF)), (104, 118, (LF, NT, WV, WV)), (44, 72, (NT, NT, LF, WV)), (106, 72, (WV, LF, NT, NT)), (46, 40, (LF, LF, NT, WV)), (104, 40, (NT, WV, LF, NT, LF))],
+    ACORN: [(78, 162, (WV, LF, WV, NT)), (76, 118, (LF, WV, NT, WV)), (38, 114, (NT, WV, LF, WV)), (122, 108, (WV, WV, LF, NT)), (78, 92, (LF, NT, LF, WV)), (54, 64, (NT, LF, WV, LF)), (104, 60, (LF, WV, NT, WV, LF))],
     LAMP: [(56, 160, (DO, FA, FA, DO)), (94, 160, (FA, DO, MO, FA)), (75, 118, (DO, DO, MO, FA)), (75, 94, (MO, FA, DO, MO)), (54, 64, (FA, FA, DO, MO)), (96, 64, (DO, MO, MO, FA)), (24, 34, (MO, MO, FA, DO)), (124, 34, (FA, MO, DO, MO, FA))],
     SHELF: [(78, 146, (CB, PG, PG, FN)), (110, 100, (FN, CB, PG, CB)), (106, 126, (PG, PG, FN, CB)), (34, 114, (CB, CB, FN, PG)), (44, 28, (PG, FN, CB, PG)), (78, 14, (FN, FN, CB, PG)), (108, 24, (CB, PG, FN, CB, PG))],
-    WORD: [(70, 156, (WD, TH, WD, SM)), (74, 106, (TH, TH, SM, WD)), (104, 80, (SM, WD, TH, WD)), (114, 48, (WD, WD, SM, TH)), (96, 22, (TH, SM, WD, SM)), (58, 18, (SM, SM, TH, WD, TH))],
+    WORD: [(80, 162, (SM, WD, SM, TH)), (80, 116, (WD, SM, TH, WD)), (46, 100, (TH, SM, WD, SM)), (114, 100, (SM, SM, WD, TH)), (44, 70, (WD, TH, WD, SM)), (116, 70, (TH, WD, SM, WD)), (80, 46, (WD, SM, TH, SM, WD))],
     SWAN: [(85, 158, (TW, SH_, TW, CY)), (85, 116, (CY, TW, SH_, TW)), (32, 108, (SH_, SH_, TW, CY)), (140, 114, (CY, SH_, TW, SH_)), (68, 88, (TW, TW, CY, SH_)), (102, 88, (SH_, CY, SH_, TW)), (58, 38, (CY, CY, SH_, TW, TW))],
     CRADLE: [(64, 138, (CO, CO, RT, NU)), (34, 128, (NU, CO, RT, CO)), (114, 140, (RT, CO, NU, CO)), (56, 88, (NU, NU, CO, RT)), (40, 62, (CO, RT, CO, NU)), (86, 62, (RT, RT, NU, CO)), (112, 84, (NU, CO, CO, RT, NU))],
 }

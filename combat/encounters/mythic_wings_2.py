@@ -13,8 +13,8 @@ The second eight mythic wings' sixteen bosses (tools/handbuilt_mythic_wings_2.py
   The Grindstone              Down the Haft (all brace); Worn Thin, a healing absorb (heal them free); Grit slows the healer (disease); Put to the Wheel (a race)
   The Axe                     What It Was Made For (brace); Split Down the Middle, a doom (curse); from 65%, the sharp side: every blow's answered (stop hitting it); from 30%, it swings itself.
                               Off the Handle takes a next turn (be braced)
-  The Supply Teacher          Register (interrupt him); Detention: somebody's held (dispel the magic); Pop Quiz sends spells back (hold them); Lines, stacks on the back row (dispel the magic)
-  The Inspector of Schools    Must Try Harder, a doom (curse); Unannounced Visit takes a next turn (be braced); from 65%, the marking comes in (kill it); from 30%, he's closing the school. Red Ink: whoever's lowest (heal)
+  The Invigilator          Register (interrupt him); Detention: somebody's held (dispel the magic); Pop Quiz sends spells back (hold them); Lines, stacks on the back row (dispel the magic)
+  The Last Examiner    Must Try Harder, a doom (curse); Unannounced Visit takes a next turn (be braced); from 65%, the marking comes in (kill it); from 30%, he's closing the school. Red Ink: whoever's lowest (heal)
   The First Mistake           Doesn't Add Up (brace); Crossed Lines, jumping (magic); Rubbed Out (burst them free); Try That Again gives it its health back (interrupt it)
   The Ring Nobody Built       Falls Into Place, a row (brace); Load Test (all brace); from 65%, it takes the stone from you: a healing absorb (heal them free); from 30%, it's going up. Small Print slows the healer (curse)
   The Undertaker              Sized Up, stacks on the tank (cover them); In You Go (burst them free); Six Foot Down, a doom (curse); Shovels It In, a row (brace)
@@ -65,7 +65,7 @@ class TheRunt(LastOne):
 
 
 # ================================================================ THE AXE
-@boss("The Stone That Does the Edge")
+@boss("Keeper of the Edge")
 class TheGrindstone(WingBoss):
     MECHS = [_soak("Down the Haft"), _absorb("Worn Thin", school="physical", first=4), _slow("Grit", dispel="disease"), _race("Put to the Wheel")]
 
@@ -77,15 +77,15 @@ class TheAxe(LastOne):
 
 
 # ================================================================ THE STAFF ROOM
-@boss("The Supply Teacher")
+@boss("The Invigilator")
 class TheSupplyTeacher(WingBoss):
-    MECHS = [_cast("Register", school="arcane"), _hold("Detention", first=4), _reflect("Pop Quiz", first=5), _stack("Lines")]
+    MECHS = [_cast("Time's Up", school="arcane"), _hold("Stay in Your Seat", first=4), _reflect("Turn Over Your Papers", first=5), _stack("Ink in the Cut")]
 
 
-@boss("The Inspector of Schools")
+@boss("The Last Examiner")
 class TheInspector(LastOne):
-    PHASE_LINES = ("He opens the cupboard, and the marking falls out.", "He's closing the school.")
-    MECHS = [_doom("Must Try Harder"), _steal("Unannounced Visit"), _drain("Red Ink"), _summon("The Marking", "Homework, Unmarked", phase=2, count=(3, 3)), _wild("Closing the School")]
+    PHASE_LINES = ("He opens the door at the back, and everybody who didn't pass comes out of it.", "He's put down the pen. He's picked up the saw.")
+    MECHS = [_doom("Insufficient"), _steal("Straps You Down"), _drain("Bleeds You"), _summon("The Unsuccessful", "Failed Candidate", phase=2, count=(3, 3)), _wild("The Practical")]
 
 
 # ================================================================ THE NINTH RING

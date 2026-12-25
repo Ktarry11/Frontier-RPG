@@ -22,7 +22,7 @@ import math
 
 from tools.cave_kit import lobes, poly, rect, room
 
-FIST, WEDDING, HICCUP, HERD = "Stromgarde Keep: The Raised Hand", "Widow's Lair: The Wedding", "The Plume's Throat: The Hiccup", "The Black Ordu: The Burned Herd"
+FIST, WEDDING, HICCUP, HERD = "Stromgarde Keep: The Raised Hand", "Widow's Lair: The Wedding", "The Plume's Throat: The Rising Chamber", "The Black Ordu: The Burned Herd"
 TOYS, HAT, FLAKE, HEART = "Stratholme: The Toymaker's Workshop", "Ambermill Tower: The Sealed Study", "Vorgrun Hall: The First Snowflake", "Maraudon: The Broken Heart"
 FLOORS = (FIST, WEDDING, HICCUP, HERD, TOYS, HAT, FLAKE, HEART)
 OUTSIDE = {
@@ -36,13 +36,13 @@ OUTSIDE = {
     "Maraudon: Earth Song Falls": ("Maraudon: Earth Song Falls", (119, 15), (119, 20)),
 }
 SLUG = {FIST: "fist", WEDDING: "wedding", HICCUP: "hiccup", HERD: "herd", TOYS: "toys", HAT: "hat", FLAKE: "flake", HEART: "heart"}
-SIZE = {FIST: (150, 164), WEDDING: (160, 166), HICCUP: (140, 172), HERD: (164, 160), TOYS: (156, 170), HAT: (160, 170), FLAKE: (164, 166), HEART: (164, 160)}
-DOOR = {FIST: (78, 163), WEDDING: (80, 165), HICCUP: (40, 171), HERD: (30, 159), TOYS: (48, 169), HAT: (80, 169), FLAKE: (82, 165), HEART: (82, 159)}
-START = {FIST: (78, 155), WEDDING: (80, 157), HICCUP: (40, 163), HERD: (30, 151), TOYS: (48, 161), HAT: (80, 161), FLAKE: (82, 157), HEART: (82, 151)}
+SIZE = {FIST: (150, 164), WEDDING: (160, 166), HICCUP: (156, 172), HERD: (164, 160), TOYS: (156, 170), HAT: (160, 170), FLAKE: (164, 166), HEART: (164, 160)}
+DOOR = {FIST: (78, 163), WEDDING: (80, 165), HICCUP: (130, 171), HERD: (30, 159), TOYS: (48, 169), HAT: (80, 169), FLAKE: (82, 165), HEART: (82, 159)}
+START = {FIST: (78, 155), WEDDING: (80, 157), HICCUP: (130, 163), HERD: (30, 151), TOYS: (48, 161), HAT: (80, 161), FLAKE: (82, 157), HEART: (82, 151)}
 DESC = {
     FIST: "There's a barricade made of beds. On the wall behind it somebody's written, 'HOLD UNTIL RELIEVED.' Under that he's written the date, and he's done that every day, and it goes all the way round the room.",
     WEDDING: "There's white silk over everything, and there's music. Somebody comes scuttling up with a list. \"Is it bride's side or groom's?\" She looks up at the ceiling, where the guests are hanging. \"There's more room on the groom's.\"",
-    HICCUP: "The rock's gone round and smooth, like the inside of an egg. The floor jumps. It waits a bit, as if it's embarrassed, and then it does it again.",
+    HICCUP: "It's the inside of the ridge, and it's the part that the fire hasn't got to yet. The walls are glass where it's been before. The floor lifts, about an inch, and it holds there, and then it goes down again. It's happening a bit more often than it was when you came in.",
     HERD: "You can smell smoke and wet grass. There's a sound that you think is thunder, and it isn't stopping. It's coming round again.",
     TOYS: "There's a bell over the door, and it rings. The shelves are all full, and it takes you a moment to see that every one of them's been turned to face the street. There's a card on the counter that says, 'Back in five minutes.' It's in a child's writing.",
     HAT: "It's the study that isn't on the plan of the tower. There's a fire laid, and there's a book open, and it's ten years' worth of dusty. A white dove goes over your head without making any noise. In the room at the end there's a circle on the floor, and the middle of it's missing.",
@@ -97,16 +97,12 @@ def build(ring, grid, each):
     hi = [("rf_steam_vent", 4), ("st_pumice_pile", 3), ("rf_lava_stalagmite", 4), ("rf_steam_vent", 4)]
     P[HICCUP] = dict(
         seed=1733,
-        rooms={
-            "The Little One": room(lobes((40, 156, 14, 11)), "ash", edge=hi), "The Second": room(lobes((78, 142, 17, 13)), "ash", edge=hi), "The Third": room(lobes((36, 112, 21, 17)), "hot", edge=hi),
-            "The Fourth": room(lobes((96, 98, 27, 21)), "hot", edge=hi), "The Big One": room(lobes((64, 42, 48, 34)), "ember", edge=hi), "_c1": room(lobes((124, 138, 7, 6)), "ash", **_bare), "_c2": room(lobes((14, 82, 6, 5)), "hot", **_bare), "_mid": room(lobes((64, 40, 20, 13)), "crust", **_bare),
-        },
-        links=[([(48, 152), (70, 146)], 11, "ash"), ([(66, 134), (46, 120)], 11, "ash"), ([(52, 108), (78, 102)], 11, "hot"), ([(92, 82), (84, 66)], 12, "hot"), ([(92, 142), (120, 138)], 5, "ash"), ([(28, 100), (15, 84)], 5, "hot")],
-        pools=[(36, 112, 7, 4, 0), (30, 36, 8, 5, 0), (98, 36, 8, 5, 0), (64, 64, 7, 3, 0)], solid_pools=0.85, water=(UF + "molten_crust", 1.0, UF + "hot_iron", .9),
-        floors={"ash": (DW + "ash_floor", .85), "hot": (DM + "ogre_ash", .9), "ember": (DM + "ogre_ash", .72), "crust": (UF + "soot_stone", .9)}, walls={"wall": (DW + "black_rock", .5)}, glows=[("pool", (255, 130, 50), 5.0, .42), ("ember", (255, 120, 60), 2.0, .1)],
-        bosses=[(94, 88, "Old Reliable, Who's Late"), (64, 38, "The Next Eruption")], final="The Next Eruption",
-        dressing=[*ring("rf_steam_vent", 4, 64, 42, 34, 23, (20, 70, 110, 160, 200, 250, 290, 340)), *each(4, ("rf_lava_stalagmite", 84, 104), ("rf_lava_stalagmite", 110, 106))],
-        bits=[], chests=[(124, 138), (14, 82), (20, 52)],
+        rooms={"The Vent": room(lobes((130, 154, 10, 10)), "ash", edge=[]), "The Glass Gallery": room(poly((60, 112), (110, 104), (116, 124), (66, 134)), "glass", edge=[]), "The Blind Flue": room(lobes((26, 118, 13, 11), (20, 104, 9, 10)), "ash", edge=[]), "The Cinder Shelf": room(lobes((136, 74, 11, 13)), "ash", edge=[]), "The Chamber": room(lobes((72, 44, 42, 29), (44, 56, 15, 13), (102, 54, 15, 13)), "ash", edge=[]), "_crust": room(lobes((72, 42, 24, 15)), "hot", **_bare)},
+        links=[([(130, 154), (130, 166)], 11, "ash"), ([(130, 150), (126, 136), (108, 118)], 11, "ash"), ([(68, 122), (36, 120)], 9, "ash"), ([(108, 110), (128, 96), (136, 80)], 9, "ash"), ([(82, 110), (80, 90), (74, 68)], 13, "ash"), ([(20, 100), (26, 78), (42, 62)], 7, "ash"), ([(132, 66), (118, 56)], 9, "ash")],
+        pools=[(98, 32, 7, 5, 0), (48, 34, 6, 4, 0), (72, 42, 6, 4, 0)], water=(UF + "molten_crust", 1.0, UF + "hot_iron", .9), solid_pools=True,
+        floors={"ash": (DW + "black_rock", 1.0), "glass": (DW + "black_glass", .9), "hot": (DW + "black_rock", .7)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("hot", (255, 120, 50), 6.0, .4), ("glass", (255, 170, 110), 1.8, .1)],
+        bosses=[(127, 139, "The Geyser Under the Ridge"), (72, 54, "The Next Eruption")], final="The Next Eruption",
+        dressing=[*each(4, ("rf_lava_stalagmite", 52, 66), ("rf_lava_stalagmite", 96, 62), ("rf_steam_vent", 74, 120), ("rf_steam_vent", 98, 114), ("rf_steam_vent", 24, 112), ("rf_lava_stalagmite", 138, 66)), *each(3, ("bbc_rubble", 124, 160), ("rf_fallen_pillar", 30, 124))], bits=[], chests=[(20, 100), (140, 78), (108, 48)],
     )
     # ============================================================================================ THE BURNED HERD
     he = [("dw_horse_skeleton", 4), ("nb_nine_banners", 5), ("bh_burnt_yurt", 5), ("orc_brazier", 4)]
@@ -187,7 +183,7 @@ def build(ring, grid, each):
 
 SW, OE, OH = "Soldier Who Never Heard", "Orders, Eleven Years Old", "Hound at the Foot of the Bed"
 GB, UW_, FG = "Guest on the Bride's Side", "Usher With a List", "Bridesmaid, Eight Legs"
-BJ, AS, HRK = "Bubble, Just Popped", "Warm-Up Act", "Hot Rock With Somewhere to Be"
+BJ, AS, HRK = "Burst of Flame", "Ember From Below", "Rising Slag"
 HS, HBY, HF = "Horse Made of Smoke", "Herder Who Went Back for Them", "Horsefly the Size of a Dog"
 WS, SB, ST = "Wind-Up Soldier", "Unfinished Bear", "Loose Clockwork"
 DV, CA, GA = "White Dove, Hollow-Eyed", "Torn Page", "Echo of an Apprentice"
@@ -196,7 +192,7 @@ SL, LN, VW = "Stone That Was Fond of Him", "Little Light With No Keeper", "Vine 
 TRASH = {
     FIST: [(78, 142, (SW, SW, OE, SW)), (44, 88, (SW, OE, OH, SW)), (106, 88, (OH, SW, OH, OE)), (40, 40, (SW, SW, OE, OH)), (63, 34, (OE, OE, SW, SW)), (86, 34, (OH, SW, SW, OE)), (108, 40, (SW, OE, SW, OH, SW))],
     WEDDING: [(80, 144, (UW_, GB, GB, FG)), (36, 120, (GB, FG, GB, UW_)), (124, 120, (FG, FG, GB, UW_)), (28, 94, (GB, UW_, GB, FG)), (132, 94, (UW_, FG, GB, GB)), (46, 66, (FG, GB, FG, UW_)), (114, 66, (GB, GB, UW_, FG, FG))],
-    HICCUP: [(76, 142, (BJ, BJ, AS, BJ)), (44, 104, (HRK, BJ, AS, BJ)), (102, 104, (AS, HRK, BJ, AS)), (82, 64, (HRK, HRK, BJ, AS)), (34, 48, (AS, BJ, AS, HRK)), (94, 48, (BJ, HRK, AS, BJ, HRK))],
+    HICCUP: [(130, 156, (BJ, AS, BJ, HRK)), (98, 118, (AS, BJ, HRK, AS)), (72, 122, (HRK, BJ, AS, BJ)), (26, 114, (BJ, BJ, HRK, AS)), (136, 76, (AS, HRK, AS, BJ)), (80, 86, (HRK, AS, BJ, AS)), (44, 56, (BJ, AS, HRK, BJ, AS))],
     HERD: [(28, 134, (HBY, HS, HF, HF)), (22, 104, (HS, HS, HBY, HS)), (24, 66, (HF, HS, HF, HBY)), (52, 32, (HS, HBY, HS, HS)), (112, 32, (HS, HF, HS, HBY)), (142, 66, (HBY, HBY, HS, HF)), (144, 100, (HS, HS, HF, HBY, HS))],
     TOYS: [(56, 152, (WS, WS, SB, ST)), (32, 102, (ST, WS, WS, SB)), (44, 82, (SB, ST, WS, WS)), (104, 124, (ST, ST, WS, SB)), (78, 82, (WS, ST, SB, WS)), (122, 82, (SB, WS, ST, WS)), (92, 60, (ST, SB, WS, ST, WS))],
     HAT: [(80, 158, (DV, CA, DV, GA)), (68, 112, (CA, CA, DV, GA)), (96, 110, (DV, GA, DV, CA)), (26, 106, (GA, CA, GA, DV)), (134, 106, (CA, DV, CA, GA)), (80, 78, (GA, DV, CA, DV)), (60, 40, (CA, GA, CA, DV, GA))],
