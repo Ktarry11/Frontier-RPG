@@ -16785,6 +16785,184 @@
           }
         }
       }
+    },
+    "The Low Sky": {
+      "name": "The Low Sky",
+      "open_zone": {
+        "name": "The Low Sky",
+        "creatures": {
+          "Lamp Eel": 4,
+          "Causeway Owl": 3,
+          "Blackwater Clinger": 3
+        }
+      },
+      "subzones": {
+        "Lampblack": {
+          "name": "Lampblack",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Landing": {
+          "name": "The Landing",
+          "creatures": {
+            "Causeway Owl": 5,
+            "Blackwater Clinger": 3
+          }
+        },
+        "The Good Spoon": {
+          "name": "The Good Spoon",
+          "creatures": {
+            "Blackwater Clinger": 5,
+            "Lamp Eel": 3
+          }
+        },
+        "The Kettle": {
+          "name": "The Kettle",
+          "creatures": {
+            "Roof-Dropper": 5,
+            "Causeway Owl": 3
+          }
+        },
+        "Old Nan": {
+          "name": "Old Nan",
+          "creatures": {
+            "Causeway Owl": 5,
+            "Lamp Eel": 3
+          }
+        },
+        "The Plough": {
+          "name": "The Plough",
+          "creatures": {
+            "Dripstone Walker": 5,
+            "Lamp Eel": 3,
+            "The Bird They Named It After": 0
+          }
+        },
+        "The Hook": {
+          "name": "The Hook",
+          "creatures": {
+            "Wick-Snatcher": 6,
+            "Dripstone Walker": 2
+          }
+        },
+        "The Far Light": {
+          "name": "The Far Light",
+          "creatures": {
+            "Wick-Snatcher": 5,
+            "Roof-Dropper": 3
+          }
+        },
+        "The Two Boots": {
+          "name": "The Two Boots",
+          "creatures": {
+            "Lamp Eel": 5,
+            "Blackwater Clinger": 3,
+            "Old Light-in-the-Mouth": 0
+          }
+        }
+      },
+      "caves": {
+        "The Flue": {
+          "name": "The Flue",
+          "creatures": {
+            "Chimney Crawler": 4,
+            "Soot Bat": 4,
+            "Whoever Put the Cork In": 0
+          }
+        }
+      }
+    },
+    "The Dark Quarter": {
+      "name": "The Dark Quarter",
+      "open_zone": {
+        "name": "The Dark Quarter",
+        "creatures": {
+          "Dust Moth": 4,
+          "Dry-Lake Digger": 3,
+          "Silk-Mite": 3
+        }
+      },
+      "subzones": {
+        "Counting House Yard": {
+          "name": "Counting House Yard",
+          "creatures": {
+            "Bailiff of the Count": 5,
+            "Star-Taker": 4
+          }
+        },
+        "The Nursery": {
+          "name": "The Nursery",
+          "creatures": {
+            "Silk-Mite": 5,
+            "Star-Taker": 3,
+            "Bailiff of the Count": 2
+          }
+        },
+        "The Last Water": {
+          "name": "The Last Water",
+          "creatures": {
+            "Dry-Lake Digger": 5,
+            "Patch of Dark": 3,
+            "The Last Fish": 0
+          }
+        },
+        "The Drifts": {
+          "name": "The Drifts",
+          "creatures": {
+            "Silk-Mite": 5,
+            "Dust Moth": 4
+          }
+        },
+        "The First Shore": {
+          "name": "The First Shore",
+          "creatures": {
+            "Dust Moth": 5,
+            "Dry-Lake Digger": 3
+          }
+        },
+        "The Far Rim": {
+          "name": "The Far Rim",
+          "creatures": {
+            "Patch of Dark": 5,
+            "Dust Moth": 3
+          }
+        },
+        "The Low Shelf": {
+          "name": "The Low Shelf",
+          "creatures": {
+            "Bailiff of the Count": 4,
+            "Patch of Dark": 3,
+            "Bailiff Morrow, With the Big Net": 0
+          }
+        }
+      },
+      "caves": {
+        "The Cabinet of Stars": {
+          "name": "The Cabinet of Stars",
+          "creatures": {
+            "Assistant Counter": 4,
+            "Case Moth": 4,
+            "Glass-Case Guard": 4,
+            "Night Ledger": 4,
+            "Pinned Thing": 4,
+            "Under-Porter": 4,
+            "Miss Pinn, Who Does the Labels": 0,
+            "The Astronomer Royal, Still Counting": 0,
+            "The First Star": 0,
+            "The Jar That Was Left Open": 0,
+            "The Night Porter": 0,
+            "The One That Wouldn't Keep Still": 0
+          }
+        },
+        "The Spinning Room": {
+          "name": "The Spinning Room",
+          "creatures": {
+            "Nursery Grub": 4,
+            "Something Half Done": 4,
+            "Auntie, Who's Nearly Done": 0
+          }
+        }
+      }
     }
   }
 }

@@ -7,6 +7,12 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 24 Dec 2026 (the Low Sky)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| One way through 43-50 for most people, and no home-made zone up there | The Low Sky: two open maps, a town, a five-boss dungeon with a sixth on heroic, two caves, 39 quests, 24 Storied items (`docs/low_sky_brief.md`) | `tools/levelling_zone.py low_sky` |
+
 ## 24 Dec 2026 (the third eight mythics, and a leak)
 
 | What was wrong | What fixed it | Guard |

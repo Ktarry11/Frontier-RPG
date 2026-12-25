@@ -653,6 +653,8 @@ HEROIC_ONLY = {
                                    "It had about four seconds, and it made very good use of them.", "gear_epic_cloak_of_the_one_that_jumped"),
     "The Postmaster General": ("hb_hat_with_nobody_in_it", "Hat With Nobody in It", "head", "armor", "leather", "healer",
                                "It's very well looked after. It nods, sometimes, when you're not wearing it.", "gear_epic_hat_with_nobody_in_it"),
+    "The Astronomer Royal, Still Counting": ("hb_pointer_he_counted_them_with", "Pointer He Counted Them With", "main_hand", "weapon", "staff", "haste_caster",
+                                             "The end's worn down to nothing. If you hold it up at night then it goes to the first one all by itself.", "gear_epic_staff_of_the_long_count"),
     "The Harbormaster, Still Signing Them In": ("hb_piece_of_the_drowned_bell", "Piece of the Drowned Bell", "off_hand", "weapon", "shield", "tank",
                                   "It's the piece that says who it was made for. If you're hit hard enough then the whole harbor hears about it.", "gear_epic_shield_off_the_drowned_bell"),
     # the ten dungeons whose last boss had no piece (20 Dec 2026), each on its own HX1 icon (tools/slice_heroic_only_hx1.py)

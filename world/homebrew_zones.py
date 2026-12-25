@@ -42,6 +42,13 @@ ZONES = {
                ("Where Theramore Was", (64, 206), (64, 195), "", (1, 1), "The Wyrmbog", (64, 13))],
         biome="swamp", backgrounds={"The Drowned Road": "wl_bayou", "Where Theramore Was": "cb_wrack_shore", "The Wyrmbog": "bs_burn_line", "Brackenwall Village": "wl_bayou", "The Foundations": "cb_undercroft",
                      "The Foundations: The Lock-Up": "cb_levy_vaults", "The Foundations: The Deep Moorings": "cb_cistern_grotto", "The Hag's Larder": "wl_bayou", "The Emberden": "bs_egg_cave"}, effects="DUSTWALLOW"),
+    # a lake with the roof's stars in it, and the quarter of it where they've gone out (docs/low_sky_brief.md)
+    "The Low Sky": dict(
+        open={"The Low Sky": "handbuilt_home_low_sky", "The Dark Quarter": "handbuilt_home_dark_quarter"}, deeps="handbuilt_home_low_sky_deeps", dungeon=("The Cabinet of Stars",),
+        doors=[("Badlands South", (52, 142), (52, 145), "cave_entrances/ent_sinkhole_stairs", (7, 6), "The Low Sky", (11, 120)),
+               ("The Gorge Rim", (38, 94), (38, 97), "cave_entrances/ent_sinkhole_stairs", (7, 6), "The Dark Quarter", (209, 129)),
+               ("The Low Sky", (228, 121), (221, 122), "", (1, 1), "The Dark Quarter", (112, 11))],
+        biome="mythical_forest", backgrounds={"The Low Sky": "dm_evening_before", "The Dark Quarter": "dw_depths", "The Cabinet of Stars": "cb_athenaeum_sealed_wing", "The Flue": "dw_gorge", "The Spinning Room": "cb_strangled_sanctuary"}, effects="LOW_SKY"),
 }
 
 

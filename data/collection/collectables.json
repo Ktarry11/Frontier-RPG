@@ -4030,7 +4030,8 @@
           "Deep Elem Digger",
           "Kundaraz Vinecutter",
           "Oggleflint",
-          "Thurman Agamand"
+          "Thurman Agamand",
+          "Wick-Snatcher"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -4887,7 +4888,8 @@
         "form_name": "Bayou Heron",
         "sprite": "assets/creatures/bog_heron_stalker.png",
         "worn_by": [
-          "Bayou Heron"
+          "Bayou Heron",
+          "The Bird They Named It After"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -5633,6 +5635,7 @@
         "sprite": "assets/creatures/crawler_shell_3.png",
         "worn_by": [
           "Carapace Crusher",
+          "Chimney Crawler",
           "Dry Wash Pincer",
           "Pan-Crawler Drone",
           "Thawbone Crawler",
@@ -5909,6 +5912,7 @@
         "sprite": "assets/creatures/cs_animated_ledger.png",
         "worn_by": [
           "Animated Ledger",
+          "Night Ledger",
           "Orders, Eleven Years Old"
         ]
       },
@@ -6147,6 +6151,7 @@
         "form_name": "Blight Grub",
         "sprite": "assets/creatures/cs_blight_grub.png",
         "worn_by": [
+          "Auntie, Who's Nearly Done",
           "Blight Grub",
           "Olgoi Wormling"
         ]
@@ -6482,6 +6487,7 @@
         "sprite": "assets/creatures/cs_boss_lanternjaw.png",
         "worn_by": [
           "Lanternjaw",
+          "Old Light-in-the-Mouth",
           "The First Thing Caught"
         ]
       },
@@ -6914,7 +6920,8 @@
         "sprite": "assets/creatures/cs_cloud_crawler.png",
         "worn_by": [
           "Cloud Crawler",
-          "Coil Crawler"
+          "Coil Crawler",
+          "Silk-Mite"
         ]
       },
       "icon_id": "col_charm_insect",
@@ -7394,7 +7401,8 @@
         "form_name": "Glass-Skinned Specimen",
         "sprite": "assets/creatures/cs_glass_skinned_specimen.png",
         "worn_by": [
-          "Glass-Skinned Specimen"
+          "Glass-Skinned Specimen",
+          "Something Half Done"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -7773,6 +7781,7 @@
         "sprite": "assets/creatures/cs_hollow_shade.png",
         "worn_by": [
           "Lost Guest",
+          "Patch of Dark",
           "Runny Blot",
           "Small Lie"
         ]
@@ -7879,7 +7888,8 @@
           "Hoist-Lantern Moth",
           "Lantern Moth",
           "Mourning-Moth",
-          "Red Lamp-Moth"
+          "Red Lamp-Moth",
+          "The One That Wouldn't Keep Still"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -7903,6 +7913,25 @@
       },
       "icon_id": "col_charm_spirit",
       "art": "col_form_cs_lecture_phantom",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_lens_blind",
+      "name": "Charm of the Assistant Counter",
+      "kind": "form",
+      "price": 2160000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Assistant Counter.",
+      "effect": {
+        "form_id": "form_cs_lens_blind",
+        "form_name": "Assistant Counter",
+        "sprite": "assets/creatures/cs_lens_blind.png",
+        "worn_by": [
+          "Assistant Counter"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_lens_blind",
       "needs_art": false
     },
     {
@@ -7956,6 +7985,7 @@
         "form_name": "Stray Lens",
         "sprite": "assets/creatures/cs_loose_lens.png",
         "worn_by": [
+          "Glass-Case Guard",
           "Stray Lens"
         ]
       },
@@ -9242,6 +9272,7 @@
         "form_name": "Sealed Specimen",
         "sprite": "assets/creatures/cs_sealed_specimen.png",
         "worn_by": [
+          "Pinned Thing",
           "Sealed Specimen"
         ]
       },
@@ -9466,25 +9497,24 @@
     },
     {
       "id": "form_cs_star_wisp",
-      "name": "Charm of the Bluelight Wisp",
+      "name": "Charm of The First Star",
       "kind": "form",
-      "price": 110000,
-      "rarity": "common",
-      "blurb": "Walk the map as Bluelight Wisp. Nobody sells this one.",
+      "price": 1360000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a The First Star.",
       "effect": {
         "form_id": "form_cs_star_wisp",
-        "form_name": "Bluelight Wisp",
+        "form_name": "The First Star",
         "sprite": "assets/creatures/cs_star_wisp.png",
         "worn_by": [
           "Bluelight Wisp",
-          "Fallen Spark"
+          "Fallen Spark",
+          "The First Star"
         ]
       },
-      "icon_id": "col_charm_spirit",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_cs_star_wisp",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_cs_starchart_spectre",
@@ -9499,6 +9529,7 @@
         "sprite": "assets/creatures/cs_starchart_spectre.png",
         "worn_by": [
           "Paper Cut",
+          "Star-Taker",
           "Starchart Spectre"
         ]
       },
@@ -9804,6 +9835,7 @@
         "sprite": "assets/creatures/cs_underhang_crawler.png",
         "worn_by": [
           "Pen Crawler",
+          "Roof-Dropper",
           "Underhang Crawler",
           "Underside Skitter"
         ]
@@ -10045,6 +10077,8 @@
         "form_name": "Wither Moth",
         "sprite": "assets/creatures/cs_wither_moth.png",
         "worn_by": [
+          "Case Moth",
+          "Dust Moth",
           "Gallery Moth",
           "Mat Moth",
           "Wither Moth"
@@ -11260,16 +11294,17 @@
     },
     {
       "id": "form_cv_schoolmistress",
-      "name": "Charm of The Headmistress",
+      "name": "Charm of Miss Pinn, Who Does the Labels",
       "kind": "form",
-      "price": 6810000,
+      "price": 6050000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Headmistress, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as Miss Pinn, Who Does the Labels, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_cv_schoolmistress",
-        "form_name": "The Headmistress",
+        "form_name": "Miss Pinn, Who Does the Labels",
         "sprite": "assets/creatures/cv_schoolmistress.png",
         "worn_by": [
+          "Miss Pinn, Who Does the Labels",
           "The Headmistress"
         ]
       },
@@ -11298,17 +11333,18 @@
     },
     {
       "id": "form_cv_steward",
-      "name": "Charm of the Silver-Fingered Steward",
+      "name": "Charm of the Under-Porter",
       "kind": "form",
-      "price": 3310000,
+      "price": 2050000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Silver-Fingered Steward.",
+      "blurb": "Walk the map as an Under-Porter.",
       "effect": {
         "form_id": "form_cv_steward",
-        "form_name": "Silver-Fingered Steward",
+        "form_name": "Under-Porter",
         "sprite": "assets/creatures/cv_steward.png",
         "worn_by": [
-          "Silver-Fingered Steward"
+          "Silver-Fingered Steward",
+          "Under-Porter"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11908,7 +11944,8 @@
           "Foreman Grisk",
           "Forge-Lord Darrok",
           "Molten Thane",
-          "Thane Grakkus the Squatter"
+          "Thane Grakkus the Squatter",
+          "Whoever Put the Cork In"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -13613,17 +13650,18 @@
     },
     {
       "id": "form_dm_boss_ilthalas",
-      "name": "Charm of Starwright Ilthalas",
+      "name": "Charm of The Astronomer Royal, Still Counting",
       "kind": "form",
-      "price": 6980000,
+      "price": 6310000,
       "rarity": "epic",
-      "blurb": "Walk the map as Starwright Ilthalas, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Astronomer Royal, Still Counting, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_dm_boss_ilthalas",
-        "form_name": "Starwright Ilthalas",
+        "form_name": "The Astronomer Royal, Still Counting",
         "sprite": "assets/creatures/dm_boss_ilthalas.png",
         "worn_by": [
-          "Starwright Ilthalas"
+          "Starwright Ilthalas",
+          "The Astronomer Royal, Still Counting"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -14260,7 +14298,8 @@
         "form_name": "Lamplighter",
         "sprite": "assets/creatures/dm_lamplighter.png",
         "worn_by": [
-          "Lamplighter"
+          "Lamplighter",
+          "The Night Porter"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -14904,18 +14943,19 @@
     },
     {
       "id": "form_dw_cave_burrower",
-      "name": "Charm of the Cocoon Burrower",
+      "name": "Charm of the Dry-Lake Digger",
       "kind": "form",
-      "price": 2460000,
+      "price": 1400000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Cocoon Burrower.",
+      "blurb": "Walk the map as a Dry-Lake Digger.",
       "effect": {
         "form_id": "form_dw_cave_burrower",
-        "form_name": "Cocoon Burrower",
+        "form_name": "Dry-Lake Digger",
         "sprite": "assets/creatures/dw_cave_burrower.png",
         "worn_by": [
           "Brood Burrower",
-          "Cocoon Burrower"
+          "Cocoon Burrower",
+          "Dry-Lake Digger"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -15591,6 +15631,7 @@
         "sprite": "assets/creatures/eel_electric_2.png",
         "worn_by": [
           "Bilge Eel",
+          "Lamp Eel",
           "Terrace Eel"
         ]
       },
@@ -18570,7 +18611,8 @@
           "Runaway Glaze",
           "Seepage Ooze",
           "Seepwater Ooze",
-          "The Bloodvenom Rot"
+          "The Bloodvenom Rot",
+          "The Jar That Was Left Open"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -18923,6 +18965,7 @@
           "Basalt Guardian",
           "Basalt Guardian Vok",
           "Dig-Site Golem",
+          "Dripstone Walker",
           "Granite Elemental",
           "Iron Golem",
           "Keeper's Stone Sentry",
@@ -21039,6 +21082,7 @@
         "form_name": "Holdfast Crawler",
         "sprite": "assets/creatures/kelp_holdfast_crawler.png",
         "worn_by": [
+          "Blackwater Clinger",
           "Holdfast Crawler"
         ]
       },
@@ -21805,6 +21849,7 @@
           "Foreman Grubb Deepdelver",
           "Grubbis Tallow",
           "Maggot Eye",
+          "Nursery Grub",
           "Rock Borer",
           "Rootgrubber Boar"
         ]
@@ -22636,7 +22681,8 @@
         "sprite": "assets/creatures/md_blind_eel.png",
         "worn_by": [
           "Blind Cave Eel",
-          "Blind Drop-Eel"
+          "Blind Drop-Eel",
+          "The Last Fish"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -26215,16 +26261,17 @@
     },
     {
       "id": "form_ps_fen_owl",
-      "name": "Charm of the Winterspring Screecher",
+      "name": "Charm of the Causeway Owl",
       "kind": "form",
-      "price": 3050000,
+      "price": 1850000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Winterspring Screecher.",
+      "blurb": "Walk the map as a Causeway Owl.",
       "effect": {
         "form_id": "form_ps_fen_owl",
-        "form_name": "Winterspring Screecher",
+        "form_name": "Causeway Owl",
         "sprite": "assets/creatures/ps_fen_owl.png",
         "worn_by": [
+          "Causeway Owl",
           "Fenwatch Owl",
           "Hushwing",
           "Owl Wing Screecher",
@@ -26232,7 +26279,7 @@
           "Winterspring Screecher"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_bird",
       "art": "col_form_ps_fen_owl",
       "needs_art": false
     },
@@ -27458,7 +27505,8 @@
         "form_name": "Link Bat",
         "sprite": "assets/creatures/rd_link_bat.png",
         "worn_by": [
-          "Link Bat"
+          "Link Bat",
+          "Soot Bat"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -29804,6 +29852,7 @@
         "form_name": "Scarlet Defender",
         "sprite": "assets/creatures/sc_judicator.png",
         "worn_by": [
+          "Bailiff of the Count",
           "Mardenholde Battle Priest",
           "Scarlet Defender"
         ]
@@ -30337,6 +30386,7 @@
         "form_name": "Scarlet Champion",
         "sprite": "assets/creatures/sc_tp_champion.png",
         "worn_by": [
+          "Bailiff Morrow, With the Big Net",
           "Mardenholde Knight",
           "Scarlet Champion"
         ]

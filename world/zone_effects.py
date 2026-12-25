@@ -620,6 +620,11 @@ DUSTWALLOW = {
     "weather": [{"layer": "atm_ground_fog", "strength": 0.15, "floor": 0.05, "tile": 18, "speed": (3, 1), "parallax": 1.0}],
     "glows": {"strength": 0.9},
 }
+#: the Low Sky: nothing moves but the lights (24 Dec 2026)
+LOW_SKY = {
+    "weather": [{"layer": "atm_fireflies", "strength": 0.2, "floor": 0.1, "tile": 18, "speed": (1, -2)}],
+    "glows": {"strength": 1.0},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:

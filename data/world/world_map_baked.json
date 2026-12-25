@@ -3447,6 +3447,12 @@
        "continent": "eastern_kingdoms"
       },
       {
+       "to": "The Low Sky",
+       "x": 52,
+       "y": 142,
+       "continent": "eastern_kingdoms"
+      },
+      {
        "to": "Badlands North",
        "x": 2,
        "y": 60,
@@ -3478,6 +3484,12 @@
       }
      ],
      "next": [
+      {
+       "to": "The Dark Quarter",
+       "x": 38,
+       "y": 94,
+       "continent": "eastern_kingdoms"
+      },
       {
        "to": "Badlands South",
        "x": 198,
@@ -3635,6 +3647,74 @@
        "y": 2,
        "continent": "eastern_kingdoms",
        "via": "Flame Crest"
+      }
+     ]
+    },
+    "The Low Sky": {
+     "w": 232,
+     "h": 188,
+     "levels": [
+      43,
+      46
+     ],
+     "thumb": "the_low_sky.png",
+     "ways": [
+      {
+       "to": "The Flue",
+       "x": 28,
+       "y": 30,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Badlands South",
+       "x": 4,
+       "y": 119,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Dark Quarter",
+       "x": 228,
+       "y": 121,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Dark Quarter": {
+     "w": 220,
+     "h": 188,
+     "levels": [
+      45,
+      48
+     ],
+     "thumb": "the_dark_quarter.png",
+     "ways": [
+      {
+       "to": "The Cabinet of Stars",
+       "x": 24,
+       "y": 146,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Spinning Room",
+       "x": 180,
+       "y": 40,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Low Sky",
+       "x": 112,
+       "y": 4,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Gorge Rim",
+       "x": 216,
+       "y": 128,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -6002,6 +6082,18 @@
    "y": 62,
    "continent": "eastern_kingdoms"
   },
+  "The Cabinet of Stars": {
+   "zone": "The Dark Quarter",
+   "x": 24,
+   "y": 146,
+   "continent": "eastern_kingdoms"
+  },
+  "The Spinning Room": {
+   "zone": "The Dark Quarter",
+   "x": 180,
+   "y": 40,
+   "continent": "eastern_kingdoms"
+  },
   "Tin Tamat": {
    "zone": "The Drowned Dunes",
    "x": 58,
@@ -6193,6 +6285,12 @@
    "x": 142,
    "y": 10,
    "continent": "caverns"
+  },
+  "The Flue": {
+   "zone": "The Low Sky",
+   "x": 28,
+   "y": 30,
+   "continent": "eastern_kingdoms"
   },
   "The Knothollow": {
    "zone": "The Lower Boughs",

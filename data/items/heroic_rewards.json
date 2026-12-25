@@ -7,6 +7,7 @@
     "The Stand-In": "hb_paper_crown_of_the_stand_in",
     "The Cuckoo, Who's Been Fed": "hb_wing_it_grew_on_the_way_down",
     "The Postmaster General": "hb_hat_with_nobody_in_it",
+    "The Astronomer Royal, Still Counting": "hb_pointer_he_counted_them_with",
     "The Harbormaster, Still Signing Them In": "hb_piece_of_the_drowned_bell",
     "The Marrowmaw": "hb_marrow_gnawed_bracers",
     "Hrimthal, the Bound Winter": "hb_bindings_of_the_bound_winter",
@@ -6987,6 +6988,34 @@
       "heroic_only": "The Postmaster General",
       "bound": true
     },
+    "hb_pointer_he_counted_them_with": {
+      "name": "Pointer He Counted Them With",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 64
+      },
+      "secondary_stats": {
+        "spell_power": 89,
+        "haste": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 28561,
+      "flavor_text": "The end's worn down to nothing. If you hold it up at night then it goes to the first one all by itself.",
+      "identity": "haste_caster",
+      "icon_id": "gear_epic_staff_of_the_long_count",
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 3.1,
+      "block_value": 0,
+      "heroic_only": "The Astronomer Royal, Still Counting",
+      "bound": true
+    },
     "hb_piece_of_the_drowned_bell": {
       "name": "Piece of the Drowned Bell",
       "slot": "off_hand",
@@ -8445,7 +8474,7 @@
       "sell_price": 28561,
       "flavor_text": "A limb the Eldest let fall when it was done fighting. It still puts out leaves in the spring.",
       "identity": "healer",
-      "icon_id": "gear_inv_staff_02",
+      "icon_id": "gear_inv_staff_18",
       "weapon_damage_min": 79,
       "weapon_damage_max": 107,
       "attack_speed": 3.1,
