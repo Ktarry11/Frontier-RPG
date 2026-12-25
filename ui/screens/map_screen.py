@@ -277,6 +277,13 @@ class MapScreen(BaseScreen):
             elif world:
                 self._world().handle_click(event.pos)
                 self._dragging = True
+            elif getattr(self, "_ping_area", None) and self._ping_area[1].collidepoint(event.pos):
+                # your own pin (ui/quest_tracker.py): a click puts it there, and a click on it takes it out
+                from ui.quest_tracker import toggle_pin
+                from world.quest_manager import get_quest_manager
+                tilemap, rect = self._ping_area
+                toggle_pin(get_quest_manager(), tilemap.name, int((event.pos[0] - rect.x) / rect.w * tilemap.width), int((event.pos[1] - rect.y) / rect.h * tilemap.height),
+                           near=max(3, tilemap.width * 9 // rect.w))
         elif event.type == pygame.MOUSEBUTTONDOWN and event.button == 3:
             # CO-OP: right-click pings the spot for friends (coop/pings.py)
             note = self._world().ping_at(event.pos) if world else self._zone_ping(event.pos)
@@ -1035,6 +1042,11 @@ class MapScreen(BaseScreen):
 
         # CO-OP: friends in this zone and pings (ui/coop_maps.py); right-click pings (handle_event)
         self._ping_area = (tilemap, rect)
+        from ui.quest_tracker import draw_flag
+        from world.quest_manager import get_quest_manager
+        pin = getattr(get_quest_manager(), "map_pin", None)
+        if pin and pin["zone"] == tilemap.name:
+            draw_flag(screen, *self._tile_to_screen(tilemap, rect, pin["x"], pin["y"]))
         try:
             from ui import coop_maps
             coop_maps.draw_zone(screen, self.renderer, tilemap.name,
@@ -1042,7 +1054,7 @@ class MapScreen(BaseScreen):
         except Exception as exc:                      # noqa: BLE001 - co-op never takes the map down
             print(f"co-op zone map: {exc}")
         self._coop_footer(screen)
-        footer = "Click an arrow: next zone   M or ESC: close map"
+        footer = "Click an arrow: next zone   Click the map: leave a pin   M or ESC: close map"
         if getattr(tilemap, "is_unmapped", False):
             footer = "M or ESC: close map"
         fw = self.renderer.font_normal.size(footer)[0]

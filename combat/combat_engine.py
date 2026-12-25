@@ -152,6 +152,10 @@ class CombatEngine:
         self.loot_missed = []
         #: names among them that went to the mailbox instead (_no_room): a boss's better things and every collectable
         self.loot_posted = []
+        #: THE VICTORY WINDOW (ui/victory_window.py) turns `loot_window` on, for a fight with somebody there to look at it. What there's no room for,
+        #: and what the player's own rules leave (world/loot_rules.py), then waits in `loot_left` until it shuts. A co-op fight rolls for its loot, so it never does.
+        self.loot_window = False
+        self.loot_left = []
         # What each ally remembers about THIS fight only (how often they have used an ability,
         # who they hit last) - see Ability._cast_riders.
         for _ally in self.party.members:
@@ -170,6 +174,7 @@ class CombatEngine:
         self.copper_earned = 0     # coin dropped this fight (humanoids only), for the victory screen
         self.trash_gained = 0      # vendor trash items picked up this fight
         self.trash_value = 0       # their total sell value in copper
+        self.trash_names = []      # [(name, price)] of each, for the card on that line of the victory window
         self.victory = False
         #: Set by execute_flee. Distinct from `victory` being False, which
         #: otherwise means a wipe - the result screen has to tell "you ran"
@@ -1626,7 +1631,33 @@ class CombatEngine:
                 self.coop_overflow = getattr(self, "coop_overflow", []) + [(enemy, item)]
                 self.combat_log.append(f"{enemy.name} dropped: {name}!")
                 return
+        if self._windowed():
+            from world.loot_rules import Left
+            self.combat_log.append(f"{enemy.name} dropped {name}, but your bags are full!")
+            self.loot_missed.insert(0, name)
+            self.loot_left.append(Left(item, enemy.name, "full"))
+            return
         self.post_drop(enemy, item)
+
+    def _windowed(self):
+        """Somebody's there to pick things up off the ground, and it's theirs to pick up."""
+        return self.loot_window and not getattr(self, "_coop_guest", False) and not any(
+            getattr(m, "_coop_owner", None) for m in getattr(self.party, "members", None) or [])
+
+    def _sort_the_loot(self):
+        """The player's own rules, last of all: gear that they don't pick up without being asked goes back on the ground (world/loot_rules.py)."""
+        if not self._windowed():
+            return
+        from world import loot_rules as LR
+        auto = LR.rules_of(self.player)["auto"]
+        for item in list(self.loot_gained):
+            if not any(i is item for i in self.player.inventory) or not LR.answers_to_the_floor(item):
+                continue
+            if auto and LR.passes(self.player, item):
+                continue
+            self.player.inventory[:] = [i for i in self.player.inventory if i is not item]
+            self.loot_gained = [i for i in self.loot_gained if i is not item]
+            self.loot_left.append(LR.Left(item, "Left on the ground", "wait" if LR.passes(self.player, item) else "rule"))
 
     def post_drop(self, enemy, item):
         """To the mailbox if it's worth the stamp, else left behind (see _no_room)."""
@@ -2010,9 +2041,7 @@ class CombatEngine:
                         self.loot_gained.append(scroll)
                         self.combat_log.append(f"{enemy.name} dropped: {scroll.name}!")
                     else:
-                        self.combat_log.append(
-                            f"{enemy.name} dropped {scroll.name}, but your bags are full!")
-                        self.loot_missed.insert(0, scroll.name)
+                        self._no_room(enemy, scroll)
 
             # A WILD MOUNT, rarely, from the one open-world rare that fits it (sheets H9 and H10, 19 Nov 2026;
             # world/collection.rare_drop). It's a Collection item, so it can be learned, sold or mailed like any.
@@ -2078,6 +2107,10 @@ class CombatEngine:
                         self.combat_log.append(f"{enemy.name} dropped: {_mat.name}!")
                         continue
                 from entities.loot_item import LootItem, add_loot_item
+
+                def _held(_id=item_id):
+                    return sum(i.quantity for i in self.player.inventory if isinstance(i, LootItem) and i.item_id == _id)
+                _had = _held()
                 fit = add_loot_item(
                     self.player, item_id, drop_def["name"],
                     category=drop_def.get("category", "quest"),
@@ -2111,6 +2144,12 @@ class CombatEngine:
                     self.combat_log.append(
                         f"{enemy.name} dropped {drop_def['name']}, but your bags are full!")
                     self.loot_missed.append(drop_def['name'])
+                    if self._windowed():
+                        from world.loot_rules import left_loot_item, put_down
+                        put_down(self.loot_left, left_loot_item(self.player, enemy.name, dict(
+                            item_id=item_id, name=drop_def["name"], category=drop_def.get("category", "quest"), amount=drop_def.get("amount", 1) - (_held() - _had),
+                            description=drop_def.get("description", ""), icon_id=drop_def.get("icon_id"), sell_price=drop_def.get("sell_price", 0),
+                            rarity=drop_def.get("rarity"), starts_quest_id=drop_def.get("starts_quest") or drop_def.get("starts_quest_id"))))
 
         # THE DUNGEON ATLAS: a boss's drop counts once it has dropped, taken or not (Kyle: "Drops count when they drop
         # only"). Attributed by name: a boss's list in world/atlas.possible_drops holds only that boss's own items.
@@ -2171,6 +2210,9 @@ class CombatEngine:
                 enemy.level = min(int(enemy.level), int(getattr(self.player, "level", enemy.level) or enemy.level))
         #: a chain, a stolen hide, a drum: a fight put it up, and there's nothing on it to find
         real = [e for e in self.enemies if getattr(e, "_enc_role", None) != "short"]
+        from world.loot_rules import left_loot_item, put_down, rules_of
+        _rules = rules_of(self.player)
+        leave_trash = ("rule" if not _rules["trash"] else "wait" if not _rules["auto"] else "") if self._windowed() else ""
         total_copper = 0
         trash_count = 0
         trash_value = 0
@@ -2180,15 +2222,24 @@ class CombatEngine:
                 drop = dict(drop, items=[])
             total_copper += drop["copper"]
             for it in drop["items"]:
+                if leave_trash:                     # your own rule (world/loot_rules.py): it's on the ground if you change your mind
+                    put_down(self.loot_left, left_loot_item(self.player, enemy.name, dict(
+                        item_id=it["item_id"], name=it["name"], category="trash", amount=1, description=it["description"], icon_id=it["icon_id"], sell_price=it["price"]),
+                        why=leave_trash))
+                    continue
                 fit = add_loot_item(self.player, it["item_id"], it["name"], category="trash", amount=1,
                                     description=it["description"], icon_id=it["icon_id"], sell_price=it["price"])
                 if fit:
                     trash_count += 1
                     trash_value += it["price"]
+                    self.trash_names.append((it["name"], it["price"]))
                     self.combat_log.append(f"{enemy.name} dropped: {it['name']}.")
                 else:
                     self.combat_log.append(f"{enemy.name} dropped {it['name']}, but your bags are full!")
                     self.loot_missed.append(it['name'])
+                    if self._windowed():
+                        put_down(self.loot_left, left_loot_item(self.player, enemy.name, dict(
+                            item_id=it["item_id"], name=it["name"], category="trash", amount=1, description=it["description"], icon_id=it["icon_id"], sell_price=it["price"])))
         # Cloth for Tailoring (entities/cloth_drops.py): humanoids only. Materials stack without a bag cap.
         try:
             from entities.cloth_drops import roll_cloth
@@ -2306,6 +2357,7 @@ class CombatEngine:
         for enemy in self.enemies:                 # the Unmapped's enemies get their own level back
             if id(enemy) in _um_levels:
                 enemy.level = _um_levels[id(enemy)]
+        self._sort_the_loot()
         self.trash_gained = trash_count
         self.trash_value = trash_value
         total_copper = int(round(total_copper * self.coin_find_multiplier()))

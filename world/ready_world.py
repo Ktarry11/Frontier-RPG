@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache"
-VERSION = 1
+VERSION = 2
 DEPS = CACHE / "ready_deps.json"
 
 #: where each pass is expected to live; a pass found anywhere else has been swapped out
@@ -107,6 +107,8 @@ def load(k):
     if not path.exists():
         return None
     import gc
+    from world import packed_layers
+    packed_layers.install()
     # Unpickling makes millions of objects, and the collector kept stopping to look through them all: about half the
     # load. Paused while it runs, then the whole world is frozen out of the collector's sight for good. It lives for
     # the whole session, so nothing is lost, and nothing later stalls to walk it.
@@ -132,6 +134,8 @@ def save(world_key, payload, opened):
         CACHE.mkdir(exist_ok=True)
         DEPS.write_text(json.dumps({"version": VERSION, "files": sorted(opened)}, indent=0), encoding="utf-8")
         k = key(world_key)
+        from world import packed_layers
+        packed_layers.install()
         tmp = CACHE / f"ready_{k}.tmp"
         tmp.write_bytes(zlib.compress(pickle.dumps(payload, protocol=5), 1))
         for old in CACHE.glob("ready_*.pkl.z"):

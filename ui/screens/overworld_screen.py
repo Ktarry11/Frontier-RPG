@@ -655,6 +655,8 @@ class OverworldScreen(BaseScreen):
             if self.ask_chip is not None and self.ask_chip.collidepoint(mouse_pos):
                 self._open_argument()
                 return
+            if getattr(event, "button", 1) == 1 and self._tracker_click(event.pos):
+                return
             for rect, rid in self.talk_rects:
                 if rect.collidepoint(mouse_pos):
                     self._open_talk(rid)
@@ -2330,6 +2332,41 @@ class OverworldScreen(BaseScreen):
                 pygame.draw.circle(screen, (60, 50, 40), (bubble.x + 6 + k * 5, bubble.centery), 1)
             self.talk_rects.append((r, rid))
 
+    def _render_quest_tracker(self, screen, area):
+        """What you're in the middle of, in the room under the party (ui/quest_tracker.py)."""
+        from ui.quest_tracker import QuestTracker
+        from world.quest_manager import get_quest_manager
+        if getattr(self, "quest_tracker", None) is None:
+            self.quest_tracker = QuestTracker(self.renderer)
+        zone = getattr(getattr(self.zone_manager, "current_zone", None), "name", None)
+        self.quest_tracker.draw(screen, get_quest_manager(), self.state_manager.player, zone, area, self.state_manager.states[GameState.QUEST_JOURNAL])
+
+    def _tracker_click(self, pos):
+        tracker = getattr(self, "quest_tracker", None)
+        what = tracker.click(pos) if tracker is not None else False
+        if what is False:
+            return False
+        if what is None:
+            from world.quest_manager import get_quest_manager
+            qm = get_quest_manager()
+            qm.tracker_folded = not getattr(qm, "tracker_folded", False)
+            return True
+        self._release_movement_keys()
+        self.state_manager.transition_to(GameState.QUEST_JOURNAL)
+        if what:
+            journal, quest = self.state_manager.states[GameState.QUEST_JOURNAL], None
+            from world.quest_manager import get_quest_manager
+            quest = get_quest_manager().quests.get(what)
+            journal._turn_to("dailies" if getattr(quest, "callboard", None) else "active")
+            journal._pick("quest", what)
+        return True
+
+    def _render_pin(self, screen, zone):
+        from ui.quest_tracker import draw_pin
+        from world.quest_manager import get_quest_manager
+        draw_pin(screen, self.renderer, get_quest_manager(), getattr(zone, "name", None), self.zone_manager.player_x, self.zone_manager.player_y,
+                 self.camera, self.tilemap_renderer.tile_size, self.viewport_rect)
+
     def _open_talk(self, rid):
         from world.conversations import get_conversations
         conv = get_conversations().open(rid)
@@ -2803,6 +2840,7 @@ class OverworldScreen(BaseScreen):
                     _bind_live(party=self.state_manager.get_party())       # the Pathfinder's Lantern looks in the whole party's bags
                     self.tilemap_renderer.render_tilemap(screen, zone, player_pos, camera=self.camera, viewport_rect=self.viewport_rect, vendors=vendors_in_zone, recruits=recruits_in_zone, ambient_npcs=ambient_npcs_in_zone, cave_spawns=cave_spawn_positions, gathering_nodes=gathering_node_positions, creature_manager=self.zone_manager.creature_manager, player=player, player_facing=self.zone_manager.player_facing, quest_indicators=quest_indicators, player_draw_pos=self._slide_pos(), roamers=self._roamers_here(zone))
                     self._render_tracking(screen)
+                    self._render_pin(screen, zone)
                     self._render_cast(screen)
         finally:
             screen.set_clip(_old_clip)
@@ -2933,6 +2971,9 @@ class OverworldScreen(BaseScreen):
             print(f"co-op group frames: {exc}")
 
         self._render_talk_faces(screen, info_x, info_y)
+        if self.talk_rects:
+            info_y += 82
+        self._render_quest_tracker(screen, pygame.Rect(info_x, info_y, panel_w, 656 - info_y))
 
         # NO TILE-COLOUR LEGEND HERE ANY MORE. Grass/Water/Stone/NPC/Portal/Boss swatches were a
         # key to the placeholder colours from before the world had art. Kyle, 10 Nov: "I think

@@ -460,6 +460,10 @@ class Player(Monkey):
                         a.get_tooltip_lines(p)
                     except Exception:                            # noqa: BLE001
                         self.caught(f"{cls} {lv} {tid} uses {a.ability_id}")
+        from entities.character import Character
+        was, now = self.bare_health(p), self.bare_health(Character.from_dict(p.to_dict()))
+        if was != now:
+            self.note("wrong", "a save changed max health", f"{cls} {lv}: {was} -> {now}")
         t._reset_all_talents() if hasattr(t, "_reset_all_talents") else None
         self.frame()
         self.sm.transition_to(self.GS.OVERWORLD)

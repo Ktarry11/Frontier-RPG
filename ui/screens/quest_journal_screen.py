@@ -55,6 +55,8 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
         self.abandon_confirm_pending = False
         #: CO-OP: share the quest with your group (coop/quests.py), beside Abandon, only while you're in a group
         self.share_button = pygame.Rect(0, 0, 0, 0)
+        #: puts the quest on the overworld's tracker, or takes it off (ui/quest_tracker.py)
+        self.track_button = pygame.Rect(0, 0, 0, 0)
         self.notice = ""
         self._book_drawn = None
 
@@ -155,6 +157,10 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
                 if self._can_share(quest) and self.share_button.collidepoint(pos):
                     from coop.quests import get_shares
                     self.notice = get_shares().share(quest)
+                    return
+                if self.track_button.collidepoint(pos):
+                    off = self.quest_mgr.untracked = set(getattr(self.quest_mgr, "untracked", None) or ())
+                    off.symmetric_difference_update({quest.quest_id})
                     return
                 if self.abandon_button.collidepoint(pos):
                     self.abandon_confirm_pending = True
@@ -516,13 +522,15 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
             return
         self.abandon_button = pygame.Rect(R.right - 130, y, 126, 34)
         self._ink_button(screen, self.abandon_button, "Abandon Quest", INK_RED, size=13)
-        room = R.width - 146
+        self.track_button = pygame.Rect(R.x + 4, y, 116, 34)
+        self._ink_button(screen, self.track_button, "Track" if quest.quest_id in (getattr(self.quest_mgr, "untracked", None) or ()) else "Stop Tracking", INK_GREEN, size=13)
+        room = R.width - 146 - 126
         if self._can_share(quest):
             self.share_button = pygame.Rect(R.right - 254, y, 116, 34)
             self._ink_button(screen, self.share_button, "Share Quest", INK_BLUE, size=13)
             room -= 124
         if self.notice:
-            self._pen(screen, self.notice, (R.x + 4, y + 9), size=13, colour=INK_BLUE, wide=room)
+            self._pen(screen, self.notice, (R.x + 130, y + 9), size=13, colour=INK_BLUE, wide=room)
 
     @staticmethod
     def _hand_in(quest):

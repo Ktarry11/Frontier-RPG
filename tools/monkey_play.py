@@ -368,6 +368,18 @@ class Monkey:
         if self.sm.current_state != self.GS.OVERWORLD:
             self.sm.transition_to(self.GS.OVERWORLD)
 
+    @staticmethod
+    def bare_health(p):
+        """Max health with no buffs on: a skill's buff goes at a save on purpose, and Fortitude or Mark of the Wild going isn't a bug (24 Dec 2026)."""
+        fx = p._effects()
+        kept = list(fx)
+        fx[:] = []
+        p._on_status_effects_changed()
+        n = p.health
+        fx[:] = kept
+        p._on_status_effects_changed()
+        return n
+
     def facts(self):
         p, party = self.sm.player, self.sm.get_party()
         eq = getattr(p, "equipment", None)
@@ -381,7 +393,7 @@ class Monkey:
             "consumables": sorted((c.name, c.quantity) for c in p.consumables),
             # no "effects": a skill's buff lasts until you log out, on purpose (Kyle, 23 Dec 2026)
             "talents": str(getattr(p, "talents_learned", None) or getattr(p, "talent_points_spent", None)),
-            "max health": p.health, "abilities": sorted(getattr(a, "name", str(a)) for a in getattr(p.ability_book, "abilities", {}).values())
+            "max health": self.bare_health(p), "abilities": sorted(getattr(a, "name", str(a)) for a in getattr(p.ability_book, "abilities", {}).values())
             if isinstance(getattr(getattr(p, "ability_book", None), "abilities", None), dict) else None,
             "worn": str(sorted((k, getattr(v, "name", None)) for k, v in dict(getattr(eq, "slots", {}) or {}).items())),
             "zone": self.zm.current_zone.name, "spot": (self.zm.player_x, self.zm.player_y),

@@ -32,6 +32,7 @@ to full, potency updated to the new value) rather than adding a second copy.
 This matches WoW and prevents the degenerate "spam Corruption 8 times" case.
 Effects from different abilities have different ids and stack normally.
 """
+from combat import fight_meter as _fight_meter
 
 
 
@@ -2155,7 +2156,11 @@ class StatusEffectMixin:
                     healed = int(healed * (1.0 + (getattr(effect, "idle_bonus_pct", 0) or 0) / 100.0))
                 if effect.duration <= 1 and getattr(effect, "final_burst_mult", 0):
                     healed = int(healed * (1.0 + effect.final_burst_mult))
+                if _fight_meter.LIVE is not None:
+                    _fight_meter.LIVE.source = getattr(effect, "source_caster", None)
                 self.heal(healed)
+                if _fight_meter.LIVE is not None:
+                    _fight_meter.LIVE.source = None
                 # THE TICK FEEDS ITS HEALER'S PROCS, the way a DoT's tick feeds its caster's (above): only a proc
                 # that says include_ticks or ticks_only listens, so no "when you heal" proc fires twice as often.
                 _hsrc = getattr(effect, "source_caster", None)

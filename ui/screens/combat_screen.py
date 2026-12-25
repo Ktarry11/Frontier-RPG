@@ -461,6 +461,9 @@ class CombatScreen(BaseScreen):
                 print(f"co-op fight: couldn't add the group: {exc}")
         self.combat_engine = CombatEngine(player, enemy, party=party,
                                           enemies=enemies, zone=combat_zone_key)  # loot_dropped resets to None here
+        self.combat_engine.loot_window = _h is None     # and to pick up what dropped (ui/victory_window.py)
+        from combat import fight_meter
+        fight_meter.start(self.combat_engine)       # who did what, for the window at the end
         self.combat_engine.asks_player = True       # there's a player here to answer a boss's question (_render_choice)
         if _h is not None and _h.engine is None:
             _h.engine = self.combat_engine
@@ -648,14 +651,25 @@ class CombatScreen(BaseScreen):
                 return
             if event.type == pygame.MOUSEBUTTONDOWN and event.button in (4, 5):
                 return          # a wheel turn is not "continue"
+            window = self._victory_window()
+            window.open(self.combat_engine)
+            said = window.handle_event(event) if _g is None else None
+            if said == "log":
+                self._toggle_result_log()
+                return
+            if said == "used":
+                return
+            shut = said == "close"
         if not self.combat_engine.is_active:
             # Combat over - click or Space to return. Space is the natural
             # "continue" key (same finger players are already using for
             # interactions everywhere else), so requiring a mouse click here
             # specifically broke the keyboard-only flow.
-            if event.type == pygame.MOUSEBUTTONDOWN or (
+            if shut or event.type == pygame.MOUSEBUTTONDOWN or (
                 event.type == pygame.KEYDOWN and event.key == pygame.K_SPACE
             ):
+                if shut:
+                    self._victory_window().finish()
                 if _g is not None:
                     self._coop_mirror_close(_g)
                     return
@@ -3110,143 +3124,18 @@ class CombatScreen(BaseScreen):
         # CO-OP: a group fight's Need/Greed rolls sit over everything, the result panel included
         self._render_coop_rolls(screen)
 
+    def _victory_window(self):
+        if getattr(self, "_victory_win", None) is None:
+            from ui.victory_window import VictoryWindow
+            self._victory_win = VictoryWindow(self.renderer, self.state_manager)
+        return self._victory_win
+
     def _render_result_panel(self, screen, result, color):
-        """The result of a fight, laid out from measured blocks so nothing can sit on anything else.
-
-        Kyle, 16 Nov 2026, with a victory where "YOUR BAGS ARE FULL" covered the item it was about: "We should expand
-        out the victory screen". The old panel was sized from guessed constants and the bags-full plate was drawn
-        shorter than its own text. Now every block (title, the EXP and coin card, the loot list in one or two columns,
-        the bags-full plate, the trash line, what death cost, the prompt) is measured, stacked top to bottom, and the
-        panel is drawn round the lot.
-        """
-        eng = self.combat_engine
-        victory = bool(eng.victory)
-        exp_earned = getattr(eng, "exp_earned", 0)
-        coin = getattr(eng, "copper_earned", 0) if victory else 0
-        trash_n = getattr(eng, "trash_gained", 0) if victory else 0
-        loot = getattr(eng, "loot_dropped", None)
-        loots = list(getattr(eng, "loot_gained", None) or ([loot] if loot else []))
-        missed = list(getattr(eng, "loot_missed", None) or [])
-        note = self._death_note()
-        ROW = 22
-        panel_w = 820
-        inner_w = panel_w - 60
-        x0 = SCREEN_WIDTH // 2 - inner_w // 2
-
-        # ---- measure
-        card_w = 250
-        loot_w = inner_w - card_w - 20 if victory else inner_w
-        two_cols = len(loots) > 6
-        col_w = (loot_w - 36) // 2 if two_cols else loot_w - 24
-        per_col = (len(loots) + 1) // 2 if two_cols else len(loots)
-        shown_rows = min(8, per_col)
-        loot_h = (40 + ROW * shown_rows + (ROW if per_col > shown_rows else 0)) if loots else 0
-        card_h = 112 if coin else 84
-        top_h = max(card_h if victory else 0, loot_h)
-        warn_rows = min(4, len(missed))
-        warn_h = (38 + ROW * warn_rows + (ROW if len(missed) > warn_rows else 0)) if missed else 0
-        foot = [t for t in (f"Vendor trash: {trash_n}" if trash_n else "",) if t]
-        title_h = 56
-        h = 26 + title_h + top_h + (14 + warn_h if missed else 0) + 16 + ROW * (len(foot) + bool(note)) + 40 + 18
-        top = max(20, SCREEN_HEIGHT // 2 - h // 2)
-        panel = pygame.Rect(SCREEN_WIDTH // 2 - panel_w // 2, top, panel_w, h)
-        self.renderer.draw_rect(screen, panel, (18, 18, 24))
-        self.renderer.draw_rect(screen, panel, color, fill=False)
-
-        # ---- title
-        y = top + 26
-        rw = self.renderer.font_large.size(result)[0]
-        self.renderer.draw_text(screen, result, (SCREEN_WIDTH // 2 - rw // 2, y), size="large", color=color)
-        y += title_h
-
-        # ---- the EXP and coin card, the loot list beside it
-        lx = x0
-        if victory:
-            card = pygame.Rect(x0, y, card_w, card_h)
-            self.renderer.draw_rect(screen, card, (30, 30, 40))
-            self.renderer.draw_rect(screen, card, COLOR_GOLD, fill=False)
-            et = f"+{exp_earned} EXP"
-            self.renderer.draw_text(screen, et, (card.centerx - self.renderer.font_large.size(et)[0] // 2,
-                                                 card.y + 22), size="large", color=COLOR_GOLD)
-            if coin:
-                ct = format_coins(coin)
-                self.renderer.draw_text(screen, ct, (card.centerx - self.renderer.font_normal.size(ct)[0] // 2,
-                                                     card.y + 72), color=(225, 205, 140))
-            lx = x0 + card_w + 20
-        if loots:
-            box = pygame.Rect(lx, y, loot_w, loot_h)
-            best = max(loots, key=lambda it: ["poor", "common", "uncommon", "rare", "epic", "legendary"].index(
-                getattr(it, "rarity", "common")) if getattr(it, "rarity", "common") in
-                ["poor", "common", "uncommon", "rare", "epic", "legendary"] else 1)
-            self.renderer.draw_rect(screen, box, (30, 30, 40))
-            self.renderer.draw_rect(screen, box, best.get_rarity_color(), fill=False)
-            self.renderer.draw_text(screen, "Loot:" if len(loots) == 1 else f"Loot ({len(loots)}):",
-                                    (box.x + 12, box.y + 10), color=(180, 180, 180))
-            cols = [loots[:per_col], loots[per_col:]] if two_cols else [loots]
-            hovered = None                                    # a drop's own card while the mouse is on its name
-            for ci, col in enumerate(cols):
-                cx = box.x + 12 + ci * (col_w + 12)
-                ly = box.y + 36
-                for it in col[:shown_rows]:
-                    qty = getattr(it, "quantity", 1) or 1
-                    name = it.name + (f" x{qty}" if qty > 1 and not getattr(it, "is_gear", False) else "")
-                    line = self.renderer.wrap_text(name, col_w)[0] if name else ""
-                    self.renderer.draw_text(screen, line, (cx, ly), color=it.get_rarity_color())
-                    if pygame.Rect(cx - 4, ly - 2, col_w, ROW).collidepoint(pygame.mouse.get_pos()):
-                        hovered = it
-                    ly += ROW
-                if len(col) > shown_rows:
-                    self.renderer.draw_text(screen, f"+{len(col) - shown_rows} more (see log)", (cx, ly),
-                                            color=(150, 150, 150))
-        y += top_h
-
-        # ---- bags full: its own plate, as tall as what it says
-        if missed:
-            y += 14
-            warn = pygame.Rect(x0, y, inner_w, warn_h)
-            self.renderer.draw_rect(screen, warn, (46, 22, 22))
-            self.renderer.draw_rect(screen, warn, (235, 140, 90), fill=False)
-            posted = list(getattr(eng, "loot_posted", None) or [])
-            gone = len(missed) - len(posted)
-            bits = ([f"{len(posted)} in your mailbox"] if posted else []) + \
-                   ([f"{gone} {'drop' if gone == 1 else 'drops'} left behind"] if gone else [])
-            head = "YOUR BAGS ARE FULL - " + ", ".join(bits)
-            self.renderer.draw_text(screen, head, (warn.centerx - self.renderer.font_normal.size(head)[0] // 2,
-                                                   warn.y + 8), color=(255, 170, 110))
-            wy = warn.y + 34
-            for nm in missed[:warn_rows]:
-                if nm in posted:
-                    nm = f"{nm} (in your mailbox)"
-                line = self.renderer.wrap_text(str(nm), warn.width - 24)[0]
-                self.renderer.draw_text(screen, line, (warn.centerx - self.renderer.font_normal.size(line)[0] // 2,
-                                                       wy), color=(225, 190, 160))
-                wy += ROW
-            if len(missed) > warn_rows:
-                extra = f"+{len(missed) - warn_rows} more"
-                self.renderer.draw_text(screen, extra, (warn.centerx - self.renderer.font_normal.size(extra)[0] // 2,
-                                                        wy), color=(190, 160, 140))
-            y += warn_h
-
-        # ---- the lines under it all
-        y += 16
-        for t in foot:
-            self.renderer.draw_text(screen, t, (SCREEN_WIDTH // 2 - self.renderer.font_normal.size(t)[0] // 2, y),
-                                    color=(190, 190, 150))
-            y += ROW
-        if note:
-            self.renderer.draw_text(screen, note, (SCREEN_WIDTH // 2 - self.renderer.font_normal.size(note)[0] // 2,
-                                                   y), color=(225, 120, 110))
-            y += ROW
-        y += 14
-        prompt = "Click to return to overworld"
-        self.renderer.draw_text(screen, prompt, (SCREEN_WIDTH // 2 - self.renderer.font_normal.size(prompt)[0] // 2, y))
-        self._result_panel_rect = panel
-        # read the fight back: puts the panel away and shows the log, which scrolls
-        self._result_log_button = pygame.Rect(panel.right - 168, panel.bottom - 42, 150, 30)
-        self.renderer.draw_button(screen, self._result_log_button, "Combat log (L)")
-        if loots and hovered is not None:
-            from ui.loot_window import show_card
-            show_card(self.state_manager, screen, hovered, pygame.mouse.get_pos())
+        """The end of a fight (ui/victory_window.py): what it paid, what dropped, and what's still on the ground."""
+        window = self._victory_window()
+        window.render(screen, self.combat_engine, result, color, self._death_note())
+        self._result_panel_rect = window.box
+        self._result_log_button = window.rects.get("log")
 
     def _death_note(self):
         """One line for the result screen about who is down and what it cost, or ''."""

@@ -7,6 +7,20 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 24 Dec 2026 (the loot screen, and easier living)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kyle: "should we have a loot screen upon combat victory?", with auto loot, rules for what's picked up, and a way to make room | The window at the end of a fight (`ui/victory_window.py`, `world/loot_rules.py`): what it paid, what dropped with a card on every line, your own rules, and "Make room" with full bags. Your rules save with the character | `tools/qa_victory_window.py` |
+| Nothing said how a fight went | Who did what: damage, healing and damage taken for each of the party, in the same window (`combat/fight_meter.py`). Only a fight with a player watching keeps count | `tools/qa_tracker_and_meter.py` |
+| You had to open the journal to see what you were doing | The quest tracker under the party (`ui/quest_tracker.py`). A click opens the quest, the heading folds it, and the journal can take one off. There's no arrow to a quest, on purpose | `tools/qa_tracker_and_meter.py` |
+| No way to mark a spot | A click on the zone map leaves a pin, with an arrow and a distance to it | `tools/qa_tracker_and_meter.py` |
+| The auction house froze for 4 to 12 seconds the first time (the monkeys) | The first fill is about twice as fast, and more of it's done while you walk over | `tools/qa_auction_house.py` |
+| Launch unpacked 530 maps, about 340 MB and half the load | A map's layers stay packed until somebody walks in (`world/packed_layers.py`): launch 6.6 s to 2.9 s here, 990 MB to 650 MB | none yet |
+| "A save changed max health" (the monkeys) | A false alarm: a skill's buff goes at a save on purpose. They compare health without buffs now, and the student saves every class | `tools/monkey_ways.py student` |
+
+Looked at and left out: a lock on items and a mark on new ones. Buyback, the question before you destroy something and the loot screen cover both.
+
 ## 24 Dec 2026 (better quests, and eight more mythic wings)
 
 | What was wrong | What fixed it | Guard |
