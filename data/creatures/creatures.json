@@ -48808,7 +48808,7 @@
     "Something He Crossed Out": {
       "template": "elemental_caster",
       "level_range": [
-        25,
+        26,
         28
       ],
       "is_boss": false,
@@ -48817,7 +48817,7 @@
     "Runny Blot": {
       "template": "elemental_bruiser",
       "level_range": [
-        25,
+        26,
         28
       ],
       "is_boss": false,
@@ -48826,8 +48826,8 @@
     "Junk Mailer": {
       "template": "humanoid_rogue",
       "level_range": [
-        26,
-        28
+        27,
+        29
       ],
       "is_boss": false,
       "ability_kit": "junk_mailer"
@@ -48835,8 +48835,8 @@
     "Parcel That Bites": {
       "template": "beast_large",
       "level_range": [
-        26,
-        29
+        25,
+        27
       ],
       "is_boss": false,
       "ability_kit": "parcel_that_bites"
@@ -49023,6 +49023,24 @@
       "is_boss": true,
       "ability_kit": "the_last_drop",
       "boss_multiplier": 2.4
+    },
+    "Chalk Hare": {
+      "template": "beast_fast",
+      "level_range": [
+        26,
+        28
+      ],
+      "is_boss": false,
+      "ability_kit": "chalk_hare"
+    },
+    "Ink-Fishing Heron": {
+      "template": "beast_fast",
+      "level_range": [
+        27,
+        29
+      ],
+      "is_boss": false,
+      "ability_kit": "ink_fishing_heron"
     }
   }
 }

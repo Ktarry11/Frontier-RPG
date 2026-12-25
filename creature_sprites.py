@@ -407,6 +407,8 @@ _RULES = [
     (r"^Junk\ Mailer$", "goblin_overseer"),
     (r"^Parcel\ That\ Bites$", "cs_crated_specimen"),
     (r"^Wrong\ Address$", "scholo_ghost_servant"),
+    (r"^Chalk\ Hare$", "cs_meadow_hare"),
+    (r"^Ink\-Fishing\ Heron$", "ps_reed_heron"),
     (r"^Rex,\ Who's\ Had\ Nine\ Postmen$", "sdb_kennel_hound"),
     (r"^The\ Smudge$", "cs_ruin_shade"),
     (r"^First\ Edition$", "hb_appendix"),

@@ -31714,6 +31714,187 @@
    ],
    "how": "prop"
   },
+  "pen_that_wrote_the_address": {
+   "name": "Pen That Wrote the Address",
+   "slot": "main_hand",
+   "item_level": 32,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "agi_int_hybrid",
+   "primary_stats": {
+    "agility": 10,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "attack_power": 27
+   },
+   "armor_value": 0,
+   "required_level": 29,
+   "sell_price": 5632,
+   "flavor_text": "It's fourteen feet long, and it's been chewed at the end by somebody who was thinking.",
+   "identity": "hunter",
+   "icon_id": "gear_epic_polearm_3",
+   "weapon_damage_min": 105,
+   "weapon_damage_max": 142,
+   "attack_speed": 3.6,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.36,
+    "intellect": 0.2,
+    "stamina": 0.18,
+    "attack_power": 0.26
+   },
+   "does": [
+    "hit:stat",
+    "To Whoever's Got This Far",
+    "agility"
+   ],
+   "zone": "The Long Address",
+   "place": "The Address",
+   "x": 65,
+   "y": 109,
+   "scene": "It's lying at the end of the last line, right by your feet, where they put it down.",
+   "asked": [
+    "The Address",
+    "desk~sack~crate",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "ring_with_ink_on_it": {
+   "name": "Ring With Ink on It",
+   "slot": "ring",
+   "item_level": 30,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "spell_power": 15
+   },
+   "armor_value": 0,
+   "required_level": 27,
+   "sell_price": 2880,
+   "flavor_text": "There's a thumb-mark on the inside. It's the left.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "spell:stat",
+    "It Was in a Hurry",
+    "intellect"
+   ],
+   "zone": "The Long Address",
+   "place": "The Address",
+   "x": 115,
+   "y": 109,
+   "scene": "It's on the desk, on top of a note that says, 'Back in a minute.'",
+   "asked": [
+    "The Address",
+    "desk~lantern",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "neds_second_best_mop": {
+   "name": "Ned's Second-Best Mop",
+   "slot": "main_hand",
+   "item_level": 30,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 10,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "healing_power": 46
+   },
+   "armor_value": 0,
+   "required_level": 27,
+   "sell_price": 2880,
+   "flavor_text": "It's blue all the way through as well. They've got a lot in common.",
+   "identity": "healer",
+   "icon_id": "gear_inv_staff_21",
+   "weapon_damage_min": 31,
+   "weapon_damage_max": 42,
+   "attack_speed": 3.1,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:mana",
+    "And the Bucket",
+    null
+   ],
+   "zone": "The Long Address",
+   "place": "The Blot",
+   "x": 56,
+   "y": 153,
+   "scene": "It's leaning on the lectern at the edge. When you pick it up there's a dry patch under it, and it's the shape of a mop.",
+   "asked": [
+    "The Blot",
+    "candle~bone~lectern~chair",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "alberts_good_white_gloves": {
+   "name": "Albert's Good White Gloves",
+   "slot": "hands",
+   "item_level": 30,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 9,
+    "strength": 4
+   },
+   "secondary_stats": {
+    "defense_rating": 8
+   },
+   "armor_value": 182,
+   "required_level": 27,
+   "sell_price": 2880,
+   "flavor_text": "He's held that door for everybody who's ever been through it, and that's two people.",
+   "identity": "tank",
+   "icon_id": "gear_inv_gauntlets_30",
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "parry:mend",
+    "Mind How You Go, Sir",
+    null
+   ],
+   "zone": "The Long Address",
+   "place": "The Stamp",
+   "x": 208,
+   "y": 48,
+   "scene": "They're folded on the bottom step, and there's a cup of tea next to them that's still hot.",
+   "asked": [
+    "The Stamp",
+    "statue~rope~brazier",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "imps_gold_star": {
    "name": "Imp's Gold Star",
    "slot": "neck",
@@ -41627,21 +41808,21 @@
   "winifreds_hat": {
    "name": "Winifred's Hat",
    "slot": "head",
-   "item_level": 30,
+   "item_level": 28,
    "rarity": "rare",
    "armor_type": "leather",
    "weapon_type": null,
    "stat_template": "agi_physical",
    "primary_stats": {
     "agility": 8,
-    "stamina": 5
+    "stamina": 4
    },
    "secondary_stats": {
-    "attack_power": 20
+    "attack_power": 19
    },
-   "armor_value": 83,
-   "required_level": 27,
-   "sell_price": 2880,
+   "armor_value": 77,
+   "required_level": 25,
+   "sell_price": 2508,
    "flavor_text": "It's got a false bottom, and it's delivered more letters than the whole post office.",
    "identity": "agility",
    "icon_id": "gear_inv_helmet_25",
@@ -41670,28 +41851,28 @@
   "seat_of_arthurs_bench": {
    "name": "Seat of Arthur's Bench",
    "slot": "off_hand",
-   "item_level": 30,
+   "item_level": 28,
    "rarity": "rare",
    "armor_type": null,
    "weapon_type": "shield",
    "stat_template": "str_physical",
    "primary_stats": {
-    "stamina": 10,
+    "stamina": 9,
     "strength": 4
    },
    "secondary_stats": {
     "block_value": 9
    },
-   "armor_value": 306,
-   "required_level": 27,
-   "sell_price": 2880,
+   "armor_value": 285,
+   "required_level": 25,
+   "sell_price": 2508,
    "flavor_text": "Thirty-one years of one man sitting quite still have made it as hard as iron.",
    "identity": "shield_tank",
    "icon_id": "gear_inv_shield_10",
    "weapon_damage_min": 0,
    "weapon_damage_max": 0,
    "attack_speed": 0.0,
-   "block_value": 35,
+   "block_value": 33,
    "mix": {
     "stamina": 0.417,
     "strength": 0.233,
@@ -41718,21 +41899,20 @@
   "boots_that_are_still_out_there": {
    "name": "Boots That Are Still Out There",
    "slot": "feet",
-   "item_level": 27,
+   "item_level": 26,
    "rarity": "uncommon",
    "armor_type": "plate",
    "weapon_type": null,
    "stat_template": "str_physical",
    "primary_stats": {
-    "strength": 5,
-    "stamina": 3
+    "strength": 4
    },
    "secondary_stats": {
-    "attack_power": 10
+    "attack_power": 17
    },
-   "armor_value": 112,
-   "required_level": 24,
-   "sell_price": 1385,
+   "armor_value": 108,
+   "required_level": 23,
+   "sell_price": 1284,
    "flavor_text": "Somebody walked out of them. You can see where he went on in his socks.",
    "identity": "strength",
    "icon_id": "gear_inv_boots_plate_01",
@@ -41749,7 +41929,7 @@
    "zone": "The Undelivered",
    "place": "The Flap",
    "x": 89,
-   "y": 33,
+   "y": 34,
    "scene": "They're standing in the gum, one in front of the other, in the middle of a step.",
    "asked": [
     "The Flap",
@@ -41761,7 +41941,7 @@
   "tongue_tip_tome": {
    "name": "Tongue-Tip Tome",
    "slot": "off_hand",
-   "item_level": 30,
+   "item_level": 28,
    "rarity": "rare",
    "armor_type": null,
    "weapon_type": "tome",
@@ -41771,11 +41951,11 @@
     "intellect": 4
    },
    "secondary_stats": {
-    "healing_power": 23
+    "healing_power": 21
    },
    "armor_value": 0,
-   "required_level": 27,
-   "sell_price": 2880,
+   "required_level": 25,
+   "sell_price": 2508,
    "flavor_text": "All the kisses off the bottoms of all the letters got stuck in the gum, and somebody's pressed them.",
    "identity": "healer",
    "icon_id": "gear_inv_tome_8",
@@ -41795,8 +41975,8 @@
    ],
    "zone": "The Undelivered",
    "place": "The Flap",
-   "x": 83,
-   "y": 23,
+   "x": 153,
+   "y": 25,
    "scene": "It's open on the flap. There's a whole page of them, and they're all different sizes.",
    "asked": [
     "The Flap",
@@ -41808,7 +41988,7 @@
   "magnifying_glass_very_heavy": {
    "name": "Magnifying Glass, Very Heavy",
    "slot": "main_hand",
-   "item_level": 30,
+   "item_level": 28,
    "rarity": "rare",
    "armor_type": null,
    "weapon_type": "mace_1h",
@@ -41817,16 +41997,16 @@
     "intellect": 9
    },
    "secondary_stats": {
-    "spell_power": 21
+    "spell_power": 19
    },
    "armor_value": 0,
-   "required_level": 27,
-   "sell_price": 2880,
+   "required_level": 25,
+   "sell_price": 2508,
    "flavor_text": "He's read three lines with it. He's also set fire to his hat with it.",
    "identity": "caster",
    "icon_id": "gear_inv_mace_08",
-   "weapon_damage_min": 56,
-   "weapon_damage_max": 77,
+   "weapon_damage_min": 53,
+   "weapon_damage_max": 72,
    "attack_speed": 2.8,
    "block_value": 0,
    "mix": {
@@ -41854,19 +42034,19 @@
   "clause_ten": {
    "name": "Clause Ten",
    "slot": "back",
-   "item_level": 27,
+   "item_level": 26,
    "rarity": "uncommon",
    "armor_type": "cloth",
    "weapon_type": null,
    "stat_template": "agi_physical",
    "primary_stats": {
-    "stamina": 9,
+    "stamina": 8,
     "agility": 3
    },
    "secondary_stats": {},
-   "armor_value": 40,
-   "required_level": 24,
-   "sell_price": 1385,
+   "armor_value": 39,
+   "required_level": 23,
+   "sell_price": 1284,
    "flavor_text": "Nobody ever got as far as Clause Ten. It says that you may keep the cloak.",
    "identity": "bear",
    "icon_id": "gear_inv_misc_cape_11",
@@ -41892,167 +42072,29 @@
    ],
    "how": "prop"
   },
-  "pen_that_wrote_the_address": {
-   "name": "Pen That Wrote the Address",
-   "slot": "main_hand",
-   "item_level": 32,
-   "rarity": "epic",
-   "armor_type": null,
-   "weapon_type": "polearm",
-   "stat_template": "agi_int_hybrid",
-   "primary_stats": {
-    "agility": 10,
-    "intellect": 8
-   },
-   "secondary_stats": {
-    "attack_power": 27
-   },
-   "armor_value": 0,
-   "required_level": 29,
-   "sell_price": 5632,
-   "flavor_text": "It's fourteen feet long, and it's been chewed at the end by somebody who was thinking.",
-   "identity": "hunter",
-   "icon_id": "gear_epic_polearm_3",
-   "weapon_damage_min": 105,
-   "weapon_damage_max": 142,
-   "attack_speed": 3.6,
-   "block_value": 0,
-   "mix": {
-    "agility": 0.36,
-    "intellect": 0.2,
-    "stamina": 0.18,
-    "attack_power": 0.26
-   },
-   "does": [
-    "hit:stat",
-    "To Whoever's Got This Far",
-    "agility"
-   ],
-   "zone": "The Undelivered",
-   "place": "The Address",
-   "x": 146,
-   "y": 152,
-   "scene": "It's lying at the end of the last line, right by your feet, where they put it down.",
-   "asked": [
-    "The Address",
-    "desk~sack~crate",
-    "epic"
-   ],
-   "how": "prop"
-  },
-  "ring_with_ink_on_it": {
-   "name": "Ring With Ink on It",
-   "slot": "ring",
-   "item_level": 30,
-   "rarity": "rare",
-   "armor_type": "accessory",
-   "weapon_type": null,
-   "stat_template": "int_caster",
-   "primary_stats": {
-    "intellect": 7
-   },
-   "secondary_stats": {
-    "spell_power": 15
-   },
-   "armor_value": 0,
-   "required_level": 27,
-   "sell_price": 2880,
-   "flavor_text": "There's a thumb-mark on the inside. It's the left.",
-   "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_26",
-   "mix": {
-    "intellect": 0.3,
-    "stamina": 0.2,
-    "spell_power": 0.3,
-    "crit_chance_spell": 0.2
-   },
-   "does": [
-    "spell:stat",
-    "It Was in a Hurry",
-    "intellect"
-   ],
-   "zone": "The Undelivered",
-   "place": "The Address",
-   "x": 83,
-   "y": 151,
-   "scene": "It's on the desk, on top of a note that says, 'Back in a minute.'",
-   "asked": [
-    "The Address",
-    "desk~lantern",
-    "rare"
-   ],
-   "how": "prop"
-  },
-  "neds_second_best_mop": {
-   "name": "Ned's Second-Best Mop",
-   "slot": "main_hand",
-   "item_level": 30,
-   "rarity": "rare",
-   "armor_type": null,
-   "weapon_type": "staff",
-   "stat_template": "spi_healer",
-   "primary_stats": {
-    "spirit": 10,
-    "intellect": 8
-   },
-   "secondary_stats": {
-    "healing_power": 46
-   },
-   "armor_value": 0,
-   "required_level": 27,
-   "sell_price": 2880,
-   "flavor_text": "It's blue all the way through as well. They've got a lot in common.",
-   "identity": "healer",
-   "icon_id": "gear_inv_staff_21",
-   "weapon_damage_min": 31,
-   "weapon_damage_max": 42,
-   "attack_speed": 3.1,
-   "block_value": 0,
-   "mix": {
-    "intellect": 0.25,
-    "spirit": 0.25,
-    "healing_power": 0.5
-   },
-   "does": [
-    "heal:mana",
-    "And the Bucket",
-    null
-   ],
-   "zone": "The Undelivered",
-   "place": "The Blot",
-   "x": 58,
-   "y": 153,
-   "scene": "It's leaning on the lectern at the edge. When you pick it up there's a dry patch under it, and it's the shape of a mop.",
-   "asked": [
-    "The Blot",
-    "candle~bone~lectern~chair",
-    "rare"
-   ],
-   "how": "prop"
-  },
   "suitcase_with_a_good_handle": {
    "name": "Suitcase With a Good Handle",
    "slot": "main_hand",
-   "item_level": 30,
+   "item_level": 28,
    "rarity": "rare",
    "armor_type": null,
    "weapon_type": "mace_1h",
    "stat_template": "str_int_hybrid",
    "primary_stats": {
     "strength": 8,
-    "stamina": 5
+    "stamina": 4
    },
    "secondary_stats": {
-    "attack_power": 20
+    "attack_power": 19
    },
    "armor_value": 0,
-   "required_level": 27,
-   "sell_price": 2880,
+   "required_level": 25,
+   "sell_price": 2508,
    "flavor_text": "It's got labels on it from nineteen towns, and it wasn't ever let in at any of them.",
    "identity": "strength",
    "icon_id": "gear_inv_mace_08",
-   "weapon_damage_min": 56,
-   "weapon_damage_max": 77,
+   "weapon_damage_min": 53,
+   "weapon_damage_max": 72,
    "attack_speed": 2.8,
    "block_value": 0,
    "mix": {
@@ -42081,21 +42123,21 @@
   "jumper_from_somebodys_nan": {
    "name": "Jumper From Somebody's Nan",
    "slot": "chest",
-   "item_level": 30,
+   "item_level": 28,
    "rarity": "rare",
    "armor_type": "cloth",
    "weapon_type": null,
    "stat_template": "spi_healer",
    "primary_stats": {
-    "spirit": 7,
+    "spirit": 6,
     "intellect": 5
    },
    "secondary_stats": {
-    "healing_power": 30
+    "healing_power": 28
    },
-   "armor_value": 49,
-   "required_level": 27,
-   "sell_price": 2880,
+   "armor_value": 45,
+   "required_level": 25,
+   "sell_price": 2508,
    "flavor_text": "She guessed. She guessed very big, and she put a sixpence in the pocket.",
    "identity": "healer",
    "icon_id": "gear_inv_shirt_guildtabard_01",
@@ -42118,49 +42160,6 @@
    "asked": [
     "Return to Sender",
     "cart~crates~mailbox",
-    "rare"
-   ],
-   "how": "prop"
-  },
-  "alberts_good_white_gloves": {
-   "name": "Albert's Good White Gloves",
-   "slot": "hands",
-   "item_level": 30,
-   "rarity": "rare",
-   "armor_type": "plate",
-   "weapon_type": null,
-   "stat_template": "str_physical",
-   "primary_stats": {
-    "stamina": 9,
-    "strength": 4
-   },
-   "secondary_stats": {
-    "defense_rating": 8
-   },
-   "armor_value": 182,
-   "required_level": 27,
-   "sell_price": 2880,
-   "flavor_text": "He's held that door for everybody who's ever been through it, and that's two people.",
-   "identity": "tank",
-   "icon_id": "gear_inv_gauntlets_30",
-   "mix": {
-    "stamina": 0.5,
-    "strength": 0.28,
-    "defense_rating": 0.22
-   },
-   "does": [
-    "parry:mend",
-    "Mind How You Go, Sir",
-    null
-   ],
-   "zone": "The Undelivered",
-   "place": "The Stamp",
-   "x": 174,
-   "y": 48,
-   "scene": "They're folded on the bottom step, and there's a cup of tea next to them that's still hot.",
-   "asked": [
-    "The Stamp",
-    "statue~rope~brazier",
     "rare"
    ],
    "how": "prop"

@@ -2491,7 +2491,7 @@
        "continent": "eastern_kingdoms"
       },
       {
-       "to": "The Undelivered",
+       "to": "The Long Address",
        "x": 100,
        "y": 48,
        "continent": "eastern_kingdoms"
@@ -3599,9 +3599,33 @@
      "h": 168,
      "levels": [
       24,
-      29
+      27
      ],
      "thumb": "the_undelivered.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "Eastern Hillsbrad",
+       "x": 4,
+       "y": 84,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Long Address",
+       "x": 112,
+       "y": 144,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Long Address": {
+     "w": 224,
+     "h": 168,
+     "levels": [
+      26,
+      29
+     ],
+     "thumb": "the_long_address.png",
      "ways": [
       {
        "to": "The Inkwell",
@@ -3618,7 +3642,7 @@
      ],
      "next": [
       {
-       "to": "Eastern Hillsbrad",
+       "to": "The Undelivered",
        "x": 4,
        "y": 84,
        "continent": "eastern_kingdoms"
@@ -6029,6 +6053,18 @@
    "y": 200,
    "continent": "caelora"
   },
+  "The Inkwell": {
+   "zone": "The Long Address",
+   "x": 30,
+   "y": 128,
+   "continent": "eastern_kingdoms"
+  },
+  "The Dead Letter Office": {
+   "zone": "The Long Address",
+   "x": 190,
+   "y": 28,
+   "continent": "eastern_kingdoms"
+  },
   "The Ninth Generation": {
    "zone": "The Long Burning",
    "x": 142,
@@ -6304,18 +6340,6 @@
    "x": 196,
    "y": 176,
    "continent": "caelora"
-  },
-  "The Inkwell": {
-   "zone": "The Undelivered",
-   "x": 30,
-   "y": 128,
-   "continent": "eastern_kingdoms"
-  },
-  "The Dead Letter Office": {
-   "zone": "The Undelivered",
-   "x": 190,
-   "y": 28,
-   "continent": "eastern_kingdoms"
   },
   "The Pumphouse": {
    "zone": "The Underbed",

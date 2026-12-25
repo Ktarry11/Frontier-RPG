@@ -7987,6 +7987,25 @@
       "needs_art": false
     },
     {
+      "id": "form_cs_meadow_hare",
+      "name": "Charm of the Chalk Hare",
+      "kind": "form",
+      "price": 580000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Chalk Hare.",
+      "effect": {
+        "form_id": "form_cs_meadow_hare",
+        "form_name": "Chalk Hare",
+        "sprite": "assets/creatures/cs_meadow_hare.png",
+        "worn_by": [
+          "Chalk Hare"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_meadow_hare",
+      "needs_art": false
+    },
+    {
       "id": "form_cs_meadow_strider",
       "name": "Charm of the Meadow Strider",
       "kind": "form",
@@ -26225,24 +26244,23 @@
     },
     {
       "id": "form_ps_reed_heron",
-      "name": "Charm of the Stilt-Leg Heron",
+      "name": "Charm of the Ink-Fishing Heron",
       "kind": "form",
-      "price": 1830000,
-      "rarity": "rare",
-      "blurb": "Walk the map as Stilt-Leg Heron. Nobody sells this one.",
+      "price": 470000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as an Ink-Fishing Heron.",
       "effect": {
         "form_id": "form_ps_reed_heron",
-        "form_name": "Stilt-Leg Heron",
+        "form_name": "Ink-Fishing Heron",
         "sprite": "assets/creatures/ps_reed_heron.png",
         "worn_by": [
+          "Ink-Fishing Heron",
           "Stilt-Leg Heron"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_ps_reed_heron",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_ps_scourge_necromancer",
