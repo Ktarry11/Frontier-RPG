@@ -4952,9 +4952,71 @@
      ],
      "next": [
       {
+       "to": "The White Fold",
+       "x": 40,
+       "y": 222,
+       "continent": "eastern_kingdoms"
+      },
+      {
        "to": "The Tallows",
        "x": 200,
        "y": 60,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The White Fold": {
+     "w": 220,
+     "h": 204,
+     "levels": [
+      40,
+      42
+     ],
+     "thumb": "the_white_fold.png",
+     "ways": [
+      {
+       "to": "The Moonmilk",
+       "x": 182,
+       "y": 158,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Far Bells",
+       "x": 8,
+       "y": 152,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Long Gutter",
+       "x": 206,
+       "y": 24,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Far Bells": {
+     "w": 224,
+     "h": 212,
+     "levels": [
+      42,
+      44
+     ],
+     "thumb": "the_far_bells.png",
+     "ways": [
+      {
+       "to": "The Last Lamp",
+       "x": 40,
+       "y": 40,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The White Fold",
+       "x": 216,
+       "y": 96,
        "continent": "eastern_kingdoms"
       }
      ]
@@ -7449,6 +7511,12 @@
    "y": 104,
    "continent": "kalimdor"
   },
+  "The Last Lamp": {
+   "zone": "The Far Bells",
+   "x": 40,
+   "y": 40,
+   "continent": "eastern_kingdoms"
+  },
   "Feathermoon Stronghold": {
    "zone": "The Forgotten Coast",
    "x": 62,
@@ -8042,6 +8110,12 @@
    "x": 112,
    "y": 52,
    "continent": "caelora"
+  },
+  "The Moonmilk": {
+   "zone": "The White Fold",
+   "x": 182,
+   "y": 158,
+   "continent": "eastern_kingdoms"
   },
   "The Nest": {
    "zone": "The Winter Ground",
@@ -8923,6 +8997,12 @@
    "zone": "The Standing Sea",
    "x": 150,
    "y": 26,
+   "continent": "eastern_kingdoms"
+  },
+  "The Last Lamp: Under the Oil": {
+   "zone": "The Far Bells",
+   "x": 40,
+   "y": 40,
    "continent": "eastern_kingdoms"
   },
   "The Foundations: The Deep Moorings": {

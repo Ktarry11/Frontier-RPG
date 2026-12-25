@@ -32052,6 +32052,59 @@
       ],
       "source": "vendor",
       "faction": "the_kept_flame"
+    },
+    "rep_fld_bell_metal_legguards": {
+      "name": "Bell-Metal Legguards",
+      "inputs": {
+        "bar_sylvanite": 12,
+        "bar_frostforged_silver": 4,
+        "flux_strong": 2,
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "str_physical",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "It's four parts to one, and you listen to it while it cools. If it goes flat, then you start again.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Bell-Metal Legguards",
+          "slot": "legs",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 25
+          },
+          "secondary_stats": {
+            "attack_power": 64,
+            "crit_chance_physical": 25
+          },
+          "armor_value": 974,
+          "required_level": 60,
+          "sell_price": 42167,
+          "flavor_text": "It's four parts to one, and you listen to it while it cools. If it goes flat, then you start again.",
+          "identity": "strength_crit",
+          "icon_id": "gear_epic_fld_bell_metal_legs"
+        }
+      },
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "vendor",
+      "faction": "the_fold"
     }
   }
 }

@@ -401,11 +401,11 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "stamina": 21
+        "stamina": 26
       },
       "secondary_stats": {
-        "defense_rating": 13,
-        "dodge_rating": 9
+        "defense_rating": 14,
+        "parry_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 370,
@@ -811,11 +811,12 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "intellect": 9,
+        "spirit": 9
       },
       "secondary_stats": {
-        "healing_power": 18
+        "healing_power": 15,
+        "haste": 6
       },
       "stat_template": "spi_healer",
       "item_id": "dwm_seal_of_the_port"

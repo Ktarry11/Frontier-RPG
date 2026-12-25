@@ -1,0 +1,2705 @@
+{
+  "quests": [
+    {
+      "quest_id": "hsh_put_that_out",
+      "title": "Put That Out",
+      "giver_npc_id": "hsh_ailsa",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "Whatever that is, would you put it out? It's making the front of my head go funny. It's warm, and it's sort of loud, only it isn't making any noise. That's a lot better. You've come in by the crack, haven't you? You smell of tallow. I'm Ailsa, I've got the sheep on this side. Give me your hand. No, the other one, that one's got a sword in it. You can't walk about here on your own, you'll be in the river. There's a rope, and there's a post every so often, and every post's got a bell on it. They've all got a different note. You go from the one to the next. If you've rung it, then we know where you are, and if you stop ringing then somebody'll come. Go along it for me, and ring all three. Then you'll be in Coldbyre, and you can have some cheese.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "white_fold",
+          "label": "Go along the rope, and ring the bell on each of the three posts between Ailsa's hill and Coldbyre",
+          "spots": [
+            {
+              "x": 182,
+              "y": 50,
+              "text": "You put your hand on the post, and you find the bell. It's got a high note, like a cup. A long way off, somebody rings one back.",
+              "r": 3
+            },
+            {
+              "x": 166,
+              "y": 72,
+              "text": "It's lower, this one. The rope goes on, and there's a knot in it for every ten steps, and you catch yourself counting.",
+              "r": 3
+            },
+            {
+              "x": 146,
+              "y": 96,
+              "text": "It's a big soft bell, and you can feel it in the post. There's a dog barking somewhere, and a door, and you can smell bread.",
+              "r": 3
+            }
+          ],
+          "wrong": "It's one rope, and it only goes the one way. Ailsa said to start at the post nearest to her hill."
+        }
+      ],
+      "accept_text": "Don't let go of it. I don't care how well you think you're doing.",
+      "turn_in_text": "I heard three come out, and I counted you in! You've got a good heavy tread, I'd know you anywhere now.\\n\\nYou stopped, though, after the second one. There wasn't a bell for a good long while. What were you doing?\\n\\nLooking at it. At what?\\n\\nYou're a funny one. Go in and sit down with Grandmother Hesper, she's by the fire. She likes a funny one.",
+      "next_quest_id": "hsh_what_is_it_youre_doing",
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Rope-Walker's Mantle",
+          "slot": "shoulder",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 45,
+          "required_level": 40,
+          "sell_price": 4956,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Rope-Walker's Legplates",
+          "slot": "legs",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 7
+          },
+          "armor_value": 258,
+          "required_level": 40,
+          "sell_price": 6195,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Rope-Walker's Wristguards",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 119,
+          "required_level": 40,
+          "sell_price": 3097,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_what_is_it_youre_doing",
+      "title": "What Is It You're Doing?",
+      "giver_npc_id": "hsh_elder",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "Come and sit here, where it's warm. Mind the cat. There now, you did it again! You stepped right over her, and she hadn't made a sound. I've been listening to you ever since you came in through that door, and I'll tell you what I've heard. You knew that the stool was there. You knew that I'd got something in my hand. I'm a hundred and one, and I've had this chair since I was sixty, and there's nobody in Coldbyre who can cross this room without a hand out. You walk about as if somebody's telling you. So there's something that you do, and we don't, and you're too well brought up to mention it. I'd like to know what it is. What is it that you're doing with your face?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "seeing"
+          ]
+        }
+      ],
+      "accept_text": "You won't upset me. I've buried two husbands, and I've eaten Brona's first cheese.",
+      "turn_in_text": "So that's what they're for.\\n\\nWe came down here to dig, you know, a hundred and forty years ago. There were three hundred of us, and we'd got lamps, and that's all that anybody was ever told. Then there weren't any lamps. They had babies, and the babies learned to walk along the wall, and it didn't seem worth bringing up.\\n\\nWe're not broken, then. There's nothing the matter with us. We've only never had anything to do it with.\\n\\nI don't know if I'm pleased. I'd like to sit here for a bit.",
+      "next_quest_id": "hsh_things_that_come_for_it",
+      "requires_quests": [
+        "hsh_put_that_out"
+      ],
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Listener's Bracers",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 74,
+          "required_level": 40,
+          "sell_price": 3097,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Listener's Vambraces",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "armor_value": 179,
+          "required_level": 40,
+          "sell_price": 3097,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Listener's Sash",
+          "slot": "waist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "frost_spell_power": 20
+          },
+          "armor_value": 37,
+          "required_level": 40,
+          "sell_price": 3407,
+          "identity": "frost",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_things_that_come_for_it",
+      "title": "The Ones With the Ears",
+      "giver_npc_id": "hsh_ringer",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "She's told me. I ring the big bell, so she tells me everything. I'm not a clever man. But I've got to ask you, that warm thing you came in with, the one that Ailsa had you put out. Did you have it lit all the way down the crack? Because the hounds came in last night, right up to the wall, and they've not done that since I was a lad. They've got ears like barn doors. They don't bother with us, mostly. We're quiet, and we smell of sheep. They'd heard something, though. There's something that's got them stirred up, and I think it's been going on since that crack came open. I need them turned back, before they get in with the lambs. You can hear them breathe, if you stand still.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Listening Hound",
+          "count": 8,
+          "zone": "white_fold"
+        }
+      ],
+      "accept_text": "If one of them stops moving, then it's heard your heart. You've got about a second.",
+      "turn_in_text": "That's eight fewer. I've rung it out, so that the hill farms know.\\n\\nThey'd all got their heads turned the same way, had they? Which way?\\n\\nWest. That's the Far Bells. Nobody's been out past the Last Post since my father's time.\\n\\nI'll tell you what he told me. He said that it isn't the hounds that you've got to worry about. He said that the hounds are only running away.",
+      "next_quest_id": "hsh_what_color_is_it",
+      "requires_quests": [
+        "hsh_what_is_it_youre_doing"
+      ],
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Bell-Ringer's Spear",
+          "slot": "main_hand",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 42,
+            "hit_rating": 11
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 7743,
+          "identity": "physical",
+          "icon_id": "gear_inv_spear_02",
+          "weapon_damage_min": 80,
+          "weapon_damage_max": 108,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Bell-Ringer's Jerkin",
+          "slot": "chest",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 7
+          },
+          "armor_value": 107,
+          "required_level": 40,
+          "sell_price": 6195,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Bell-Ringer's Leggings",
+          "slot": "legs",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 53,
+          "required_level": 40,
+          "sell_price": 6195,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_what_color_is_it",
+      "title": "What Color Is It?",
+      "giver_npc_id": "hsh_painter",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "Close the door. Is it closed? Have you got a candle? I know that you have, I can smell it. Don't light it! Only let me hold it for a minute. My name's Yusuf. I had a studio in Uskudar, on the third floor, with a north window. I painted the ferries. I painted them for thirty years, and I was never any good at the white. You know, where the water breaks. Then one morning I'm here, and it's black, and somebody takes my arm, and she says, 'Mind the step.' They've been so kind to me. I found some of that rock that glows a little, in my second week, and I held it up. I sat down on the floor. I've never told them. You've got eyes, you walked in here with a light. I've got to hear somebody say it. What color is it?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "tell",
+            "ask"
+          ]
+        }
+      ],
+      "accept_text": "Say it slowly, if you don't mind.",
+      "turn_in_text": "I've got a hundred and eleven paintings in the cheese store. They're all of here. I do them by that little stone, under a blanket. Brona thinks that I'm ill.\\n\\nNobody's ever going to see them. There isn't one person in this town who could. I've thought about it, and I think that it's the most ridiculous thing that's ever happened to a painter.\\n\\nThere's a cave, though. It's got a door that you can shut. If a person wanted to light something, and she didn't want anybody to know, then she could do it in there.",
+      "next_quest_id": "hsh_ailsas_sheep",
+      "requires_quests": [
+        "hsh_things_that_come_for_it"
+      ],
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Painter's Hauberk",
+          "slot": "chest",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 172,
+          "required_level": 40,
+          "sell_price": 6195,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_chain_06"
+        },
+        {
+          "name": "Painter's Breastplate",
+          "slot": "chest",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 258,
+          "required_level": 40,
+          "sell_price": 6195,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_chest_plate05"
+        },
+        {
+          "name": "Painter's Cloak",
+          "slot": "back",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 18
+          },
+          "armor_value": 33,
+          "required_level": 40,
+          "sell_price": 3407,
+          "identity": "arcane",
+          "icon_id": "gear_inv_misc_cape_20"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_ailsas_sheep",
+      "title": "Ailsa's Sheep",
+      "giver_npc_id": "hsh_painter",
+      "zone": "white_fold",
+      "level_min": 41,
+      "level_max": 43,
+      "description": "I asked Ailsa. I said, 'If you could find out what's on the front of your face, and it might hurt, would you want to?' She thought about it for the whole of a milking, and then she said, 'Would the sheep be there?' So I'm going to do it. It's called the Moonmilk. It's where they keep the cheese in summer. It isn't empty. There's always been a drip in there, and it sets, and it's soft, like curd. It's been setting for a very long time, and now there's a lot of it, and some of it's got up. It doesn't mind the dark. I don't know what it'll do about a candle. Would you go in first, and get rid of the milk that walks? Then I'll bring her, and she'll bring her favorite one, and we'll shut the door.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Milk That Got Up",
+          "count": 1,
+          "zone": "moonmilk"
+        }
+      ],
+      "accept_text": "Go in on the left side. If you hear it stop dripping, then it's standing up.",
+      "turn_in_text": "We did it. I lit it. I held it down low, behind my hand, and I let it up a bit at a time.\\n\\nShe'd got hold of my sleeve. She didn't say anything for so long that I thought I'd hurt her. Then she put her hand out, and she stopped it, just before it touched, and she *looked at it*. She'd never missed a sheep by an inch in her life.\\n\\nShe said, 'Is that what it's been doing? All this time? It's just been stood there being like *that*?'\\n\\nI've got to go and lie down. She's still in there. She's got four of them now, and she's telling them apart.",
+      "next_quest_id": "hsh_past_the_last_post",
+      "requires_quests": [
+        "hsh_what_color_is_it"
+      ],
+      "reward_exp": 3380,
+      "reward_gold": 13455,
+      "unique_item_defs": [
+        {
+          "name": "Cave-Lighter's Cuffs",
+          "slot": "wrist",
+          "item_level": 45,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "nature_spell_power": 27
+          },
+          "armor_value": 51,
+          "required_level": 41,
+          "sell_price": 5111,
+          "identity": "nature",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Cave-Lighter's Gauntlets",
+          "slot": "hands",
+          "item_level": 45,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 163,
+          "required_level": 41,
+          "sell_price": 6645,
+          "identity": "hunter",
+          "icon_id": "gear_inv_gauntlets_21"
+        },
+        {
+          "name": "Cave-Lighter's Grips",
+          "slot": "hands",
+          "item_level": 45,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 102,
+          "required_level": 41,
+          "sell_price": 6645,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hsh_past_the_last_post",
+      "title": "Past the Last Post",
+      "giver_npc_id": "hsh_elder",
+      "zone": "white_fold",
+      "level_min": 41,
+      "level_max": 43,
+      "description": "She came and told me. She held my face in both of her hands the whole time. She's twenty-six, and she said to me, 'Gran, there's so much of it.' I'm not a fool, I know what comes next. They'll all want it. And if it was a thing that we could've had, then why did nobody ever go and get it? There was a lampwright. That's all that my grandmother would say about him. His name was Orrin, and he'd got the last one. Whatever he did with it, it's out past the Far Bells. There are three things out there that she told me to keep away from. There's a hill with no bell on it, and there's a meadow of bones, and there's a place with thirty stones. I kept away from them for a hundred years. I'd like you to go and find out what they are.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "far_bells",
+          "label": "Go to the hill with no bell, then the meadow of bones, then the thirty stones",
+          "spots": [
+            {
+              "x": 150,
+              "y": 48,
+              "text": "There was a bell here, on the top. There's the post, and there's the hook. Somebody's taken it down, and they've wrapped it up in wool and buried it, so that it couldn't ring.",
+              "r": 3
+            },
+            {
+              "x": 70,
+              "y": 172,
+              "text": "It's all ribs. You can walk about inside of them. Whatever these were, there was a whole herd, and they were as big as houses, and they've all been bitten through in one go.",
+              "r": 3
+            },
+            {
+              "x": 156,
+              "y": 182,
+              "text": "It's thirty black stones, about as high as you are. Every one of them's been touched so often, in the same place, that there's a hole worn right through it.",
+              "r": 3
+            }
+          ],
+          "wrong": "Hesper gave you them in the order that her grandmother did: the hill first, and then the bones, and then the stones."
+        }
+      ],
+      "accept_text": "Go quietly, and I'm not saying that to be nice.",
+      "turn_in_text": "So they took the bell down themselves. They were hiding from something.\\n\\nThirty stones, and a hole in every one? I know what that is. My grandmother had a place on the doorpost that she'd always put her thumb. I never asked her who it was for.\\n\\nThirty people. And we've been told all our lives that the lamps ran out.\\n\\nThey didn't run out. Somebody *put them* out.",
+      "next_quest_id": "hsh_the_bronze_door",
+      "requires_quests": [
+        "hsh_ailsas_sheep"
+      ],
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Lamp-Seeker's Handguards",
+          "slot": "hands",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 183,
+          "required_level": 41,
+          "sell_price": 4226,
+          "identity": "strength",
+          "icon_id": "gear_inv_gauntlets_06"
+        },
+        {
+          "name": "Lamp-Seeker's Staff",
+          "slot": "main_hand",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 14
+          },
+          "secondary_stats": {
+            "attack_power": 37,
+            "hit_rating": 14
+          },
+          "armor_value": 0,
+          "required_level": 41,
+          "sell_price": 8126,
+          "identity": "assassin",
+          "icon_id": "gear_inv_staff_25",
+          "weapon_damage_min": 33,
+          "weapon_damage_max": 45,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Lamp-Seeker's Robe",
+          "slot": "chest",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "fire_spell_power": 29
+          },
+          "armor_value": 55,
+          "required_level": 41,
+          "sell_price": 6501,
+          "identity": "fire",
+          "icon_id": "gear_inv_chest_cloth_22"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_the_bronze_door",
+      "title": "Ring Before You Swing",
+      "giver_npc_id": "hsh_gate",
+      "zone": "far_bells",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "I've kept this road for thirty years, and it doesn't go anywhere. That's what my wife says. It goes to a door. I do a bit of sweeping, and I put my hand on it, and I go home again. It's bronze, and it's warm. It's only a wee bit, but it's always been warm. You'd not think anything of it unless you'd got cold hands. It was shut from the inside. There's a warden on it, and he's dead, I know that he's dead, but he still rings before he hits you. It's in the regulations. His name was Baird, and he was my great-great-uncle. And there's a big stone thing behind him that they called the Watch. It was built to carry a lamp up and down. It hasn't got one, and it still goes up and down. You'd have to get by the both of them.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Door-Warden Baird",
+          "count": 1,
+          "zone": "last_lamp"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Unlit Watch",
+          "count": 1,
+          "zone": "last_lamp"
+        }
+      ],
+      "accept_text": "If you hear the bell, then get your shield up. He'll never hit you without it, he was very well trained.",
+      "turn_in_text": "That's his bell. It's got my name on it. It's the family one.\\n\\nThe door was warm because there's something burning in there, isn't there? I've had my hand on it every day for thirty years. I told my wife, and she said that it was friction.\\n\\nThere's oil, as well. I can smell it on you. How much is there?\\n\\n*How many barrels?*",
+      "next_quest_id": "hsh_nine_hundred_barrels",
+      "requires_quests": [
+        "hsh_past_the_last_post"
+      ],
+      "reward_exp": 3458,
+      "reward_gold": 13780,
+      "unique_item_defs": [
+        {
+          "name": "Door-Warden's Cap",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 13,
+            "agility": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 12,
+            "dodge_rating": 7
+          },
+          "armor_value": 127,
+          "required_level": 42,
+          "sell_price": 8564,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_17"
+        },
+        {
+          "name": "Door-Warden's Pendant",
+          "slot": "neck",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 6423,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        },
+        {
+          "name": "Door-Warden's Coif",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 29,
+            "haste": 8
+          },
+          "armor_value": 204,
+          "required_level": 42,
+          "sell_price": 8564,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_helmet_18"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hsh_nine_hundred_barrels",
+      "title": "Nine Hundred Barrels",
+      "giver_npc_id": "hsh_elder",
+      "zone": "white_fold",
+      "level_min": 43,
+      "level_max": 44,
+      "description": "It's nine hundred. Dougal's told me that three times, and I've made him go outside and come back in and tell me again. We had nine hundred barrels, and one lamp still lit, and my grandmother grew up feeling her way along a wall. She fell in the river when she was six. She'd a scar that you could put your finger in. He's still in there. That's what it means, isn't it, if it's burning? Somebody's got to trim it. He'll be two hundred years old, and he's sat down there with the only light in the world, and he's let us think that there wasn't one. There's something in there with him, too, that Dougal says calls out your own name to you from around the corner. You go in to Orrin, and you ask him why. I'd like to hear it. Then you can do as you please.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "What Learned Its Name",
+          "count": 1,
+          "zone": "last_lamp:_under_the_oil"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Lampwright Orrin, Who Kept It",
+          "count": 1,
+          "zone": "last_lamp:_under_the_oil"
+        }
+      ],
+      "accept_text": "If somebody calls you, and you know that they're not there, then don't answer. That's good advice anywhere.",
+      "turn_in_text": "He said what?\\n\\n*'It follows the light. It came up out of the black, and it had thirty of them in the time that it took me to find the door. So I put them all out. I ran up and down in the dark, and I broke every lamp that I could find. I told them that there wasn't any oil. I couldn't do the last one. I couldn't do it. I only wanted to have the one.'*\\n\\nOh, you stupid man. You poor stupid man.\\n\\nHe could've told us. We'd have been frightened, and we'd have been quiet, and we'd have *known*.\\n\\nA hundred and forty years. He could've come up, any day of it, and said that he was sorry.",
+      "next_quest_id": "hsh_the_mouth",
+      "requires_quests": [
+        "hsh_the_bronze_door"
+      ],
+      "reward_exp": 3458,
+      "reward_gold": 13780,
+      "unique_item_defs": [
+        {
+          "name": "Oil-Finder's Gloves",
+          "slot": "hands",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 43,
+          "sell_price": 6959,
+          "identity": "shadow",
+          "icon_id": "gear_inv_gauntlets_06"
+        },
+        {
+          "name": "Oil-Finder's Helm",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "strength": 12
+          },
+          "secondary_stats": {
+            "parry_rating": 8
+          },
+          "armor_value": 306,
+          "required_level": 43,
+          "sell_price": 8564,
+          "identity": "warden",
+          "icon_id": "gear_inv_helmet_43"
+        },
+        {
+          "name": "Oil-Finder's Greaves",
+          "slot": "feet",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 167,
+          "required_level": 43,
+          "sell_price": 6959,
+          "identity": "crusader",
+          "icon_id": "gear_inv_boots_plate_06"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hsh_the_mouth",
+      "title": "The Mouth",
+      "giver_npc_id": "hsh_elder",
+      "zone": "white_fold",
+      "level_min": 43,
+      "level_max": 44,
+      "description": "So it's true, then, what Alasdair's father said. There is something, and the hounds are only running away from it. It's got no eyes, and it's got a light of its own, on a stalk, hung out in front of it. Isn't that a horrible thing? That's what they'd have walked up to, in the dark. They'd have thought that it was somebody's lamp. It's asleep under the oil. It's been asleep since he shut that door. It heard your candle, though, or whatever it does down there, and it's turned over. You'll have to go down to the bottom, and you'll have to go in with a light, or it won't come to you. I'm asking you to be bait. I know what I'm asking. We'll all be up on the road with our hands on the rope, and I'll be ringing, so that you'll know which way's home.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Mouth",
+          "count": 1,
+          "zone": "last_lamp:_under_the_oil"
+        }
+      ],
+      "accept_text": "When its light goes out, that's when it's got its mouth open. Don't be in front of it.",
+      "turn_in_text": "I heard it shut. I was up on the road, and I felt it in the rope.\\n\\nThirty people. I went over and I told the stones. I put my thumb in every one, and I said, 'It's dead. You can go to bed.'\\n\\nSo there's nothing out there. There's nine hundred barrels, and there's a great glass house with a lamp in it as big as a cow, and there's no reason that we shouldn't.\\n\\nI've never been so frightened in all of my life.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hsh_nine_hundred_barrels"
+      ],
+      "reward_exp": 3458,
+      "reward_gold": 13780,
+      "unique_item_defs": [
+        {
+          "name": "Mouth-Shutter's Boots",
+          "slot": "feet",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 23,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 104,
+          "required_level": 43,
+          "sell_price": 6959,
+          "identity": "mender",
+          "icon_id": "gear_inv_boots_plate_09"
+        },
+        {
+          "name": "Mouth-Shutter's Sabatons",
+          "slot": "feet",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 250,
+          "required_level": 43,
+          "sell_price": 6959,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_boots_02"
+        },
+        {
+          "name": "Mouth-Shutter's Hood",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 28,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 63,
+          "required_level": 43,
+          "sell_price": 8564,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_helmet_42"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hsh_light_the_house",
+      "title": "Light the House",
+      "giver_npc_id": "hsh_painter",
+      "zone": "white_fold",
+      "level_min": 43,
+      "level_max": 44,
+      "description": "There was a meeting. It went on for two days. Half of them want it, and they want it tonight! They want the big one, the glass house by the Lamp Gate, that'd light the whole of the Hush from the one wall to the other. Everybody at once, and nobody left out. Ailsa's told them about the sheep. She told it so well that Hilda dropped a hammer. I've done what I can. I've told them to keep their eyes shut and to count to ten, and to do it a bit at a time. I've told them that it's going to be too much. Then I'll tell them that they've got to do it anyway, because I've got a hundred and eleven pictures in the cheese store. It's going to bring in everything that's out there, the once, before they learn that it's nothing to be afraid of. Would you stand on the step?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "hsh_light_the_house",
+          "count": 1,
+          "label": "Stand on the step of the lamp-house while they light it, by the Lamp Gate in the Far Bells"
+        }
+      ],
+      "accept_text": "It's this, or it's Hesper's way, and it can't be both. Once they've seen it, they've seen it.",
+      "turn_in_text": "They wouldn't go home. They sat on the grass until it was morning, or whatever we're going to call it. They kept on touching things and then looking at them, to check.\\n\\nThey've found out that Alasdair's got red hair. *Nobody knew.* He's got no idea what to do about it.\\n\\nI brought the pictures up. I stood them along the wall. They went down the line with their hands out, and then they remembered, and they put their hands behind their backs.\\n\\nBrona stopped at the one of the river. She said, 'That's just exactly how it sounds.'",
+      "next_quest_id": "hsh_the_long_roll",
+      "requires_quests": [
+        "hsh_the_mouth"
+      ],
+      "excludes_quests": [
+        "hsh_whoever_wants_to"
+      ],
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Lamp-Lighter's Greatsword",
+          "slot": "main_hand",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 30
+          },
+          "secondary_stats": {
+            "attack_power": 27,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 0,
+          "required_level": 43,
+          "sell_price": 8519,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_sword_25",
+          "weapon_damage_min": 83,
+          "weapon_damage_max": 112,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Lamp-Lighter's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "dodge_rating": 5
+          },
+          "armor_value": 95,
+          "required_level": 43,
+          "sell_price": 5452,
+          "identity": "physical",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Lamp-Lighter's Slippers",
+          "slot": "feet",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 39,
+          "required_level": 43,
+          "sell_price": 4430,
+          "identity": "healer",
+          "icon_id": "gear_inv_boots_07"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_whoever_wants_to",
+      "title": "Whoever Wants To",
+      "giver_npc_id": "hsh_elder",
+      "zone": "white_fold",
+      "level_min": 43,
+      "level_max": 44,
+      "description": "There was a meeting. They all shouted, and nobody listened, and I've never heard that in Coldbyre before. Half of them want it all lit up tonight. The other half have gone home and shut their doors, and Una's one of them. She's sixty, and she's the best weaver that there's ever been, and she does it with her thumbs. She said to me, 'What if it's ugly?' So I don't want the big one. You couldn't get away from it. I want it kept to the Moonmilk, with a good thick door. If you'd like to go and find out, then you go, and somebody'll hold your hand. If you wouldn't, then you needn't, and nobody's to say a word to you about it. The crawlers have got back into it, though, and there are hounds all down the bank. Would you clear me the way, so that an old woman could walk to it?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Milk-Pale Crawler",
+          "count": 6,
+          "zone": "moonmilk"
+        },
+        {
+          "type": "kill",
+          "target": "Listening Hound",
+          "count": 4,
+          "zone": "white_fold"
+        }
+      ],
+      "accept_text": "It's this, or it's the great lamp, and it can't be both. You can open a door later, but you can't shut a sunrise.",
+      "turn_in_text": "I went first. I thought that I'd better.\\n\\nYusuf held the candle. I had my lids shut for the longest time, and he didn't hurry me. Then I opened them, and there was this great pale *creased* thing, all over lines, and it moved when I moved. I said, 'What's that?'\\n\\nHe said, 'That's your hand, Grandmother.'\\n\\nI've had it for a hundred and one years.\\n\\nThere were nine who went in today, and Una wasn't one of them. She's sent up a cloth, though, to go over the door, to stop the draft. She wants to know if it's a nice one. I've told her that it is.",
+      "next_quest_id": "hsh_the_long_roll",
+      "requires_quests": [
+        "hsh_the_mouth"
+      ],
+      "excludes_quests": [
+        "hsh_light_the_house"
+      ],
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Door-Keeper's Spaulders",
+          "slot": "shoulder",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "hit_rating": 6
+          },
+          "armor_value": 152,
+          "required_level": 43,
+          "sell_price": 5452,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Door-Keeper's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 229,
+          "required_level": 43,
+          "sell_price": 5452,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_shoulder_07"
+        },
+        {
+          "name": "Door-Keeper's Band",
+          "slot": "ring",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 43,
+          "sell_price": 4089,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_ring_16"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_the_long_roll",
+      "title": "Three Hundred Names",
+      "giver_npc_id": "hsh_painter",
+      "zone": "white_fold",
+      "level_min": 43,
+      "level_max": 44,
+      "description": "Hesper's got one more thing to ask, and she's asked me to do it, because I'm the one who can read. Orrin had a book. I've been reading it out to them in the evenings. It's everybody who came down. It's three hundred names, and where they were from, and who they'd left behind. They'd told people that they'd be back by the spring. A hundred and forty years ago, and nobody up there was ever told a thing. We asked that nice kobold girl who sits on the other side of the crack, and she's asked the one who runs, and it turns out that there's a man. He's a clerk, in a big wet place called Booty Bay, and his name's Coldbyre. Take it to him, would you? Hesper says that she doesn't want anything. She'd only like somebody up there to know that they didn't go off and leave anyone. She says to say that they only got held up.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "hshq_roll",
+          "count": 1,
+          "label": "Take the roll of three hundred names to Barnaby Coldbyre, the shipping clerk in Booty Bay"
+        }
+      ],
+      "accept_text": "He'll be in an office. They've always been very tidy, on that side.",
+      "turn_in_text": "Coldbyre, that's right. Is it about the manifest?\\n\\n'Expedition to the deeps below Alterac. Lampwright, one, by the name of Coldbyre.'\\n\\nThat's my great-great-grandfather. We've got a chair for him. No, I mean that we've *still* got it, we take it with us when we move. My gran used to say, 'He'll be back by the spring.' Every winter she'd say it. It was a sort of a joke, by the end.\\n\\nThere are people alive? *How* many?\\n\\nWhat do you mean, they've only just found out what a sheep looks like?\\n\\nI'm going to need a bigger boat. No, I'm not. What am I going to need? What do you *take* them?",
+      "next_quest_id": null,
+      "turn_in_npc_id": "hsh_clerk",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "hshq_roll",
+            "name": "Roll of Three Hundred Names",
+            "description": "The ink's gone brown. Somebody's been through it, and put a dot beside thirty of them.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "hsh_light_the_house",
+        "hsh_whoever_wants_to"
+      ],
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Roll-Carrier's Mantle",
+          "slot": "shoulder",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "frost_spell_power": 25
+          },
+          "armor_value": 47,
+          "required_level": 43,
+          "sell_price": 5452,
+          "identity": "frost",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Roll-Carrier's Girdle",
+          "slot": "waist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "haste": 5,
+            "hit_rating": 5
+          },
+          "armor_value": 125,
+          "required_level": 43,
+          "sell_price": 3748,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_28"
+        },
+        {
+          "name": "Roll-Carrier's Belt",
+          "slot": "waist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 78,
+          "required_level": 43,
+          "sell_price": 3748,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_belt_18"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_strays",
+      "title": "Every One of Them Has a Note",
+      "giver_npc_id": "hsh_counter",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "A hundred and eighty-eight, and hush, a hundred and eighty-nine. I do the counting. You stand here on the wall, and they come in by the gate, and every one of them's got a bell with a different note, so you know who's who. That one's Margaret, and that's Margaret's mother. Now, there's a gap. You hear it? There should be a sort of a *tonk*. There's a whole lot of the rams that have gone off up to the Nine Folds, and they've got rid of their bells. They've rubbed them off on the walls! They've gone strange. They'll have your legs out from under you. I need them knocked down and brought to their senses, and I'll have some wool off them while they're lying there, for Una's short.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Strayed Ram",
+          "count": 7,
+          "zone": "white_fold"
+        },
+        {
+          "type": "fetch",
+          "target": "hshq_wool",
+          "count": 4
+        }
+      ],
+      "accept_text": "They put their heads down first, and you'll hear the grass go. Step to the side.",
+      "turn_in_text": "That's lovely wool. You wouldn't think that it came off something so stupid.\\n\\nThey're coming in, listen. *Tonk.* There he is! That's a hundred and ninety. I can go to bed.\\n\\nIt's very hard, counting sheep. I don't know if you've ever tried it. The trouble is that you nod off.",
+      "next_quest_id": "hsh_thunderfoot",
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Counter's Waistguard",
+          "slot": "waist",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 175,
+          "required_level": 40,
+          "sell_price": 3243,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_belt_20"
+        },
+        {
+          "name": "Counter's Staff",
+          "slot": "main_hand",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 15,
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 7370,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_staff_23",
+          "weapon_damage_min": 31,
+          "weapon_damage_max": 43,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Counter's Sash",
+          "slot": "waist",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 13,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 36,
+          "required_level": 40,
+          "sell_price": 3243,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_belt_17"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_thunderfoot",
+      "title": "Doesn't Follow Bells",
+      "giver_npc_id": "hsh_counter",
+      "zone": "white_fold",
+      "level_min": 41,
+      "level_max": 42,
+      "description": "It's a hundred and ninety, and there should be a hundred and ninety-one. I've been putting it off, because it's Thunderfoot. He was the bellwether, he was the one that the rest of them followed, and he had the big low bell, and you'd feel it in your boots. One night he stopped dead in the gate, and he took it off, and he put it down. He's up in the top fold. He's twice the size that he was, and he's the one who's been calling the others up. You can't have two bells for the one flock. Alasdair says that he's only an animal. I say that he's thought about it. He didn't like being told where to go. I don't blame him, but he's broken two of my ribs, and I'm not having Thunderfoot break the third one.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Thunderfoot",
+          "count": 1,
+          "zone": "white_fold"
+        }
+      ],
+      "accept_text": "He'll wait until you've stopped moving. So don't stop.",
+      "turn_in_text": "He's down, is he? Where did he fall?\\n\\nFacing the wall. He always wanted to know what was over it.\\n\\nI went up there with his bell, and I hung it on the gatepost. The rest of them came in behind it, as good as gold. I had a listen over that wall, while I was up there. It's just more grass.\\n\\nHe might have been pleased about that. You never know.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hsh_strays"
+      ],
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Flock-Leader's Breeches",
+          "slot": "legs",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 107,
+          "required_level": 41,
+          "sell_price": 6195,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Flock-Leader's Cloak",
+          "slot": "back",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 18
+          },
+          "armor_value": 33,
+          "required_level": 41,
+          "sell_price": 3407,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_misc_cape_20"
+        },
+        {
+          "name": "Flock-Leader's Legguards",
+          "slot": "legs",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 172,
+          "required_level": 41,
+          "sell_price": 6195,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_feelers",
+      "title": "They Go for the Seams",
+      "giver_npc_id": "hsh_hide",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "Come here and give me your hand. Put it flat. That's a hill, there. That's the river, and those are the bells, all along the rope, and that's my mother, with her hair down. It's all in the thread. You read it from the left, with your thumb. It takes me about a year to do a big one, and there's a story in it, and then I let people come and stand and hold on to it. Those great long-legged things have been at my drying line. They're called feelers. They've got a beak as long as your leg, and they run it along the seams, and they unpick it! I don't know if they're looking for grubs, or if they're reading. I've lost the whole of my uncle's wedding. Would you clear them away from the Combings? And I'd like the quills. You can do a very fine line with a quill.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Long-Billed Feeler",
+          "count": 7,
+          "zone": "white_fold"
+        },
+        {
+          "type": "fetch",
+          "target": "hshq_quill",
+          "count": 4
+        }
+      ],
+      "accept_text": "They're deaf as a post in front, and sharp as a tack behind. Come at them from the beak end.",
+      "turn_in_text": "These are just right. You could stitch a whisper with that.\\n\\nThey tell me that you've got something extra. Hesper told me. She said that you could be on the other side of the room, and you'd still know what was on my wall. You wouldn't have to touch it at all.\\n\\nI don't know what I think about that. I made it to be *held*.",
+      "next_quest_id": null,
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Weaver's Leggings",
+          "slot": "legs",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 11
+          },
+          "secondary_stats": {
+            "nature_spell_power": 28
+          },
+          "armor_value": 53,
+          "required_level": 40,
+          "sell_price": 6195,
+          "identity": "nature",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Weaver's Legplates",
+          "slot": "legs",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 258,
+          "required_level": 40,
+          "sell_price": 6195,
+          "identity": "tank",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Weaver's Wristguards",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "nature_spell_power": 17,
+            "haste": 5
+          },
+          "armor_value": 119,
+          "required_level": 40,
+          "sell_price": 3097,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_molehills",
+      "title": "Something in the Turnips",
+      "giver_npc_id": "hsh_cook",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "Have you had any of the blue? You've not had any of the blue! Sit down here by me. I don't know why it's called that, it's only what my gran called it. It bites you back. Now, you can't make cheese without milk, and you can't have milk without sheep, and you can't have sheep if they've all fallen down a hole. It's moles, and they're as big as a cow, and they come up under the pasture along the river, and they leave you a great soft place, and you don't know that it's there until you're in it. I've lost two ewes and a wheelbarrow. If you were to go along the Milk, and put a few of the moles off, then I'd be able to get the herd down to drink. I'll have some of the skin, too. It's the only thing that'll hold a rennet bag.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pale Mole",
+          "count": 6,
+          "zone": "white_fold"
+        },
+        {
+          "type": "fetch",
+          "target": "hshq_moleskin",
+          "count": 3
+        }
+      ],
+      "accept_text": "If the ground hums, then don't stand there and wonder about it.",
+      "turn_in_text": "That's lovely and soft. That'll last me ten years.\\n\\nYusuf was in the cheese store again. He was under a blanket. I didn't say anything. I went back out, and I banged the door, and I came in again.\\n\\nHe's not right, that poor man. He cries at grass. I give him the end of the blue, and he eats it all up, and he says, 'It *is* blue,' and then he's off again.",
+      "next_quest_id": null,
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Cheesewife's Bracers",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 74,
+          "required_level": 40,
+          "sell_price": 3097,
+          "identity": "feral",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Cheesewife's Vambraces",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 179,
+          "required_level": 40,
+          "sell_price": 3097,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Cheesewife's Cuffs",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 37,
+          "required_level": 40,
+          "sell_price": 3097,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_a_flat_e",
+      "title": "A Flat E",
+      "giver_npc_id": "hsh_tuner",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "There, did you hear that? The third post, on the north side. It's a flat E. It's been flat for a week, and nobody will do anything about it. My name's Anneliese Vogt, and I tuned pianos in Vienna for forty-one years. I was born blind, so when the sky fell in, and everybody else on the tram was screaming that they couldn't see, I asked them to please get off my foot. I like it here very much. Nobody's ever grabbed my elbow. They've got a hundred and forty bells on two miles of rope, and it's the largest instrument in the world, and they've let the damp get into it. I'd like you to go around to three of them for me and give them a good hard tap, and tell me what you hear. I can do the rest from here, if I know which ones have cracked.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "white_fold",
+          "label": "Tap the bell at the Nine Folds, then the one by the river, then the one at the Last Post",
+          "spots": [
+            {
+              "x": 56,
+              "y": 74,
+              "text": "It's by the Nine Folds. You tap it. It goes *dunk*, and that's all. There's a crack in it that you could put a coin in.",
+              "r": 3
+            },
+            {
+              "x": 84,
+              "y": 146,
+              "text": "It's down by the river, and it's got moss inside of it. It rings underneath the moss, very low, like somebody humming in another room.",
+              "r": 3
+            },
+            {
+              "x": 30,
+              "y": 146,
+              "text": "It's at the Last Post. It rings beautifully, and it goes on for longer than it ought to. It's a moment before you work out that there's another one, a long way out to the west, ringing back.",
+              "r": 3
+            }
+          ],
+          "wrong": "Anneliese wants them in order, north to south and then out to the west. The Nine Folds is first."
+        }
+      ],
+      "accept_text": "Tap it with a knuckle, please, not with a sword. I've got to live with these people.",
+      "turn_in_text": "One cracked, one mossy, and the last one's perfect. Good, I can work with that.\\n\\nRinging *back*? There isn't a bell out there. Alasdair told me. They took it down.\\n\\nWas it the same note? *Exactly* the same? And how long after?\\n\\nThen that's not an echo. I know what an echo is. That's somebody learning a tune.",
+      "next_quest_id": "hsh_the_one_who_answers",
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Piano-Tuner's Hatchet",
+          "slot": "main_hand",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "haste": 6
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 5885,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_throwingaxe_05",
+          "weapon_damage_min": 59,
+          "weapon_damage_max": 80,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Piano-Tuner's Jerkin",
+          "slot": "chest",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 107,
+          "required_level": 40,
+          "sell_price": 6195,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_chest_leather_07"
+        },
+        {
+          "name": "Piano-Tuner's Robe",
+          "slot": "chest",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 28
+          },
+          "armor_value": 53,
+          "required_level": 40,
+          "sell_price": 6195,
+          "identity": "shadow",
+          "icon_id": "gear_inv_chest_cloth_22"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_the_one_who_answers",
+      "title": "The One Who Answers",
+      "giver_npc_id": "hsh_tuner",
+      "zone": "white_fold",
+      "level_min": 41,
+      "level_max": 43,
+      "description": "I've sat out by the Last Post for four nights, with a hot bottle, and I've listened to it. It's getting better. The first night, it was only the one bell. Then it did the whole of the evening call, all five notes, and it got the last one a bit sharp. Last night it did Fergus's cough. I had a pupil like that. He could play back anything, and he never had the least idea what it was. There's a shepherd who went out to it on Tuesday. He'd heard his wife. She was in bed, next to him! They found him in time. So there's something out there, and it answers, and I don't think that it's lonely. It'll be in the rough grass around the post. I'd be grateful if you'd close the lid on it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The One Who Answers",
+          "count": 1,
+          "zone": "white_fold"
+        }
+      ],
+      "accept_text": "It'll use my voice, I should think. I'd never say 'please help'. I'd say 'excuse me'.",
+      "turn_in_text": "Good, it's stopped. I had it doing the *Moonlight* by the end, and I'm sorry to say that it was better than some.\\n\\nWhat did it say to you?\\n\\nNo, you needn't tell me. I heard mine, on the third night. It was my mother, telling me to come in and wash my hands.\\n\\nI stayed where I was. But I washed my hands.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hsh_a_flat_e"
+      ],
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Perfect-Pitched Hauberk",
+          "slot": "chest",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "hit_rating": 7
+          },
+          "armor_value": 176,
+          "required_level": 41,
+          "sell_price": 6501,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_chest_chain_05"
+        },
+        {
+          "name": "Perfect-Pitched Breastplate",
+          "slot": "chest",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 7
+          },
+          "armor_value": 265,
+          "required_level": 41,
+          "sell_price": 6501,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Perfect-Pitched Pendant",
+          "slot": "neck",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "spell_power": 10,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 0,
+          "required_level": 41,
+          "sell_price": 3901,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_what_grows",
+      "title": "Smells of Something Else",
+      "giver_npc_id": "hsh_herbs",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "Hold it under my nose. No, not so close. That's you, that is, that's leather, and a bit of candle, and you had the blue for your lunch. I can do anybody. I've got no use for my hands, they've gone all knuckle. But I can smell you a fever before you've got it. There's a thing that grows down along the river bank, with a flower on it. It smells of the top of a baby's head. I need it for the chests. It's been coming up all along there since that crack opened, and it never did before, I think that it must like the draft. My niece fetches it, but she's having a baby herself, and she says that they're all starting to smell the same. It's a khadgar's something. You'd know it better than I would.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_khadgar",
+          "count": 5
+        }
+      ],
+      "accept_text": "If it smells of feet, then it's the wrong one. Bring me that as well, though, I'm out of it.",
+      "turn_in_text": "That's the stuff. There's a good four winters in that.\\n\\nI'll tell you a thing. When you came in, there was a smell on you that I've not had since I was a boy. My granddad kept a wee tin, with a wick in it, and he'd never let on what it was for. He'd take off the lid, and he'd have a sniff, and he'd put it away.\\n\\nIt's lamp oil, isn't it? So he *knew* what it was.",
+      "next_quest_id": null,
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Herb-Smeller's Gloves",
+          "slot": "hands",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 17,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 37,
+          "required_level": 40,
+          "sell_price": 4026,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_gauntlets_21"
+        },
+        {
+          "name": "Herb-Smeller's Gauntlets",
+          "slot": "hands",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 15,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 119,
+          "required_level": 40,
+          "sell_price": 4026,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Herb-Smeller's Grips",
+          "slot": "hands",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "agility": 6
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 74,
+          "required_level": 40,
+          "sell_price": 4026,
+          "identity": "bear",
+          "icon_id": "gear_inv_gauntlets_20"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_a_new_clapper",
+      "title": "A New Clapper",
+      "giver_npc_id": "hsh_smith",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "You feel the edge of that. Go on, run your nail around it. It's as even as a plate. I cast that on a Tuesday, in the pit, with my sleeves up, and I never burned myself, because you can feel the hot coming a yard off. I don't know how your lot manage it. They tell me that you do it with a big bright fire, and that you all stand about *staring* at it. I've got a cracked one to do for the Nine Folds. I've got the bronze, I've melted down a gate. I've got nothing for the clapper, though. It wants something with a bit of spite in it. There's truesilver in the rock on the Far Bells side, if you've got a good pick. My father always said that you could hear it. You put your ear to the wall, and it sounds like it's thinking about something.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "ore_truesilver",
+          "count": 4
+        }
+      ],
+      "accept_text": "Knock on it first. If it goes *tock*, then leave it, it's no good. You want the one that goes *ting*.",
+      "turn_in_text": "Oh, that's got a voice on it. You hold that by the end, and I'll...\\n\\n*There.* Did you get that right down your legs?\\n\\nThat'll go two miles. That'll go to the Far Bells and back. There's not been a bell with a clapper like that since they hung the big one.\\n\\nI'm going to put your name on the inside. Nobody'll ever find it, unless they've got very small hands.",
+      "next_quest_id": null,
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Bell-Founder's Handguards",
+          "slot": "hands",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 12,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "parry_rating": 8
+          },
+          "armor_value": 179,
+          "required_level": 40,
+          "sell_price": 4026,
+          "identity": "warden",
+          "icon_id": "gear_inv_gauntlets_02"
+        },
+        {
+          "name": "Bell-Founder's Maul",
+          "slot": "main_hand",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 14
+          },
+          "secondary_stats": {
+            "attack_power": 35,
+            "crit_chance_physical": 14
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 7743,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_hammer_14",
+          "weapon_damage_min": 80,
+          "weapon_damage_max": 108,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Bell-Founder's Hood",
+          "slot": "head",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 45,
+          "required_level": 40,
+          "sell_price": 4956,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_helmet_47"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_rorys_map",
+      "title": "Rory's Map",
+      "giver_npc_id": "hsh_rory",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "I'm going to make a map. Una does them in wool, but you can't fold those, and they're all about people's weddings. I want one that just tells you where everything *is*. I'm doing it on a bit of slate. You scratch it, and then you put your finger in the scratch. I've done the whole of the river. I can't do the Combings, though. That's the wood. It's got threads hanging down in it, off of the trees, and I get all turned around. My mum says that I'm not to go. If you went, and you told me how many steps it was from one side to the other, and if there's anything in the middle, then I could put it in! I'd put 'Discovered by' and I'd do your name. You'd have to tell me how it's spelled. I don't know how it's spelled. I don't know what spelling is.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "white_fold",
+          "label": "Walk through the Combings for Rory, from the west side to the middle to the far bank",
+          "spots": [
+            {
+              "x": 160,
+              "y": 90,
+              "text": "You go in on the west side. It's forty steps to the first big tree, and the threads brush your face, and they're as soft as hair.",
+              "r": 3
+            },
+            {
+              "x": 180,
+              "y": 104,
+              "text": "You're in the middle. Somebody's been here before you. There's a flat stone, and there's a name cut in it, and it's been cut by feel, and it says 'RORYS MUM AGE 9'.",
+              "r": 3
+            },
+            {
+              "x": 198,
+              "y": 123,
+              "text": "It's a hundred and thirty steps, all told. You come out on the bank, and there's a soft wind, and you can hear Coldbyre from here.",
+              "r": 3
+            }
+          ],
+          "wrong": "You've got to go through it in one line, or the steps won't add up. Start on the west side."
+        }
+      ],
+      "accept_text": "Count out loud. Then if you get lost, somebody'll hear you being lost.",
+      "turn_in_text": "A hundred and thirty! I'd have said two hundred. I must've been going around.\\n\\nWhat was in the middle?\\n\\n*Rory's mum?*\\n\\nShe said that she'd never been in there! She said that nobody had. She said that there were *bears*.\\n\\nI'm going to put it in. I'm going to put it in, and I'm going to leave it on the table, and I'm not going to say a word.",
+      "next_quest_id": null,
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Map-Maker's Cap",
+          "slot": "head",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 21,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 91,
+          "required_level": 40,
+          "sell_price": 4956,
+          "identity": "mender",
+          "icon_id": "gear_inv_helmet_55"
+        },
+        {
+          "name": "Map-Maker's Band",
+          "slot": "ring",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 12,
+            "spell_hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 3717,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_jewelry_ring_33"
+        },
+        {
+          "name": "Map-Maker's Coif",
+          "slot": "head",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 146,
+          "required_level": 40,
+          "sell_price": 4956,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_helmet_26"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_lost_property",
+      "title": "Left on the Hook",
+      "giver_npc_id": "hsh_innkeeper",
+      "zone": "white_fold",
+      "level_min": 40,
+      "level_max": 42,
+      "description": "You can hang it on the hook. It's four steps from the door, at shoulder height, they all are. I've never had a coat go missing in thirty years. Everybody knows their own. I've got one here, though, that's not anybody's. It's been on the end hook since Thursday week. It's oilskin, and it smells of salt, and there's a bottle in the pocket. I think that it's his at the Last Post. That'd be Fergus, and he comes in on a Thursday, and he has his one pint, and he sits with his back to the wall, and he doesn't say anything, and he goes. He didn't come last week. It's a long way out there, and there's nobody within a mile of him. I don't like to make a fuss. Would you take it out to him? You could just say that you were passing.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "hshq_coat",
+          "count": 1,
+          "label": "Take the oilskin coat to Fergus at the Last Post"
+        }
+      ],
+      "accept_text": "He'll say that he's all right. You listen to how he says it.",
+      "turn_in_text": "I'm all right.\\n\\nThat's my coat. I'd wondered.\\n\\nMorwen sent you, did she? She'd never say so. She puts mine in the thick mug, because of my hands. I've never said anything about it. I ought to have done.\\n\\nI can't come in, you see. Not at the moment. There's things out there in the long grass that weren't there in the spring. If I leave the post, then there's nobody to ring. I've been ringing it every hour for eleven days.\\n\\nYou could sit down. If you're passing.",
+      "next_quest_id": "hsh_fergus_sleeps",
+      "turn_in_npc_id": "hsh_post",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "hshq_coat",
+            "name": "Oilskin Off the End Hook",
+            "description": "It smells of salt. There's half a bottle in the pocket, and there's a clean handkerchief.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Innkeeper's Slippers",
+          "slot": "feet",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "frost_spell_power": 20
+          },
+          "armor_value": 37,
+          "required_level": 40,
+          "sell_price": 4026,
+          "identity": "frost",
+          "icon_id": "gear_inv_boots_09"
+        },
+        {
+          "name": "Innkeeper's Helm",
+          "slot": "head",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 7
+          },
+          "armor_value": 219,
+          "required_level": 40,
+          "sell_price": 4956,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_helmet_26"
+        },
+        {
+          "name": "Innkeeper's Greaves",
+          "slot": "feet",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 119,
+          "required_level": 40,
+          "sell_price": 4026,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_boots_07"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_fergus_sleeps",
+      "title": "Eleven Days",
+      "giver_npc_id": "hsh_post",
+      "zone": "white_fold",
+      "level_min": 41,
+      "level_max": 43,
+      "description": "It's the quiet ones. That's what I call them. You'll be stood there, and you'll hear the grass, and you'll hear the river, and then there's a piece missing. There's a place where there ought to be a noise, and it's about as wide as a man, and it's coming toward you. Hounds don't bother me. You can hear a hound. They're all up the road, on the Far Bells side, just past the gate. They don't like the bell, so I ring it. It's only that I've got to be awake to do that. I'd give you my right arm for three hours. If you'd go through there and break up a few of those quiet things, then I could put my head down on this wall, just here, and I'd not even take my boots off.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Quiet One",
+          "count": 7,
+          "zone": "far_bells"
+        }
+      ],
+      "accept_text": "You'll not hear them. So listen for where you can't hear anything else.",
+      "turn_in_text": "...\\n\\n...Hm? I wasn't asleep.\\n\\nWhat's this? There's a blanket on me. There's a *pie*.\\n\\nShe's been out here. She's walked the whole of the rope, with her knees, in the middle of the night, and she never woke me.\\n\\nIt's Thursday, isn't it? Would you ring that for me, just for an hour? I've got to go and say something to somebody.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hsh_lost_property"
+      ],
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Post-Keeper's Boots",
+          "slot": "feet",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "hit_rating": 5
+          },
+          "armor_value": 76,
+          "required_level": 41,
+          "sell_price": 4226,
+          "identity": "assassin",
+          "icon_id": "gear_inv_boots_07"
+        },
+        {
+          "name": "Post-Keeper's Sabatons",
+          "slot": "feet",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 5,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 183,
+          "required_level": 41,
+          "sell_price": 4226,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Post-Keeper's Mantle",
+          "slot": "shoulder",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 46,
+          "required_level": 41,
+          "sell_price": 5201,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_11"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_whiskers",
+      "title": "Longer Than Your Arm",
+      "giver_npc_id": "hsh_shop",
+      "zone": "white_fold",
+      "level_min": 41,
+      "level_max": 43,
+      "description": "Everything's got its own hook. That's rope, that's twine, and that's good twine. You can put your hand straight on it. What I've not got is whiskers. You stitch one into the brim of a hat, on each side, and you'll never walk into a wall again. Everybody wants them. I had two, and I sold them both to Alasdair, for he's got such a big head. They're off the bears. There's none this side of the Last Post, so you'd have to go through to the Far Bells. They're great slow things, and they don't mean any harm, but they'll not hand them over. They feel you coming from about here to the inn. I'll take as many as you can carry. You'd be doing it for the old folk, really. It's no joke, a doorframe, when you're ninety.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Whisker Bear",
+          "count": 6,
+          "zone": "far_bells"
+        },
+        {
+          "type": "fetch",
+          "target": "hshq_whisker",
+          "count": 4
+        }
+      ],
+      "accept_text": "Keep the wind on your front. If a whisker twitches, then it's too late, and he knows how tall you are.",
+      "turn_in_text": "Feel the spring in that! That's a two-winter whisker, that is.\\n\\nI'll do Hesper's first, and I'll not tell her that it's for her age. I'll say that it's the fashion.\\n\\nThere's a pair here for you, too. I know you don't need them. I've heard about your, your... what is it? *Eyes.* All the same, you might want to walk home one night without bothering them.",
+      "next_quest_id": null,
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Peddler's Knife",
+          "slot": "main_hand",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 13,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 0,
+          "required_level": 41,
+          "sell_price": 6176,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_weapon_shortblade_15",
+          "weapon_damage_min": 60,
+          "weapon_damage_max": 81,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Peddler's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 93,
+          "required_level": 41,
+          "sell_price": 5201,
+          "identity": "physical",
+          "icon_id": "gear_inv_shoulder_08"
+        },
+        {
+          "name": "Peddler's Sash",
+          "slot": "waist",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "nature_spell_power": 21
+          },
+          "armor_value": 38,
+          "required_level": 41,
+          "sell_price": 3576,
+          "identity": "nature",
+          "icon_id": "gear_inv_belt_08"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_thirty",
+      "title": "Thirty",
+      "giver_npc_id": "hsh_stones",
+      "zone": "far_bells",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "Give me that. It's a tally stick. Twenty-seven, twenty-eight, twenty-nine, and then it's snapped. He'd started on another one. That'll be Ruaridh, then. He was doing the count, on the night that it happened, and we've always had the thirty stones, and we've only ever had twenty-nine names. I come out here on my own. I do them all, every day, with my thumb. I get to the last one, and I say, 'And you, pet.' So he was the thirtieth. He was counting them, and he didn't know to count himself. The poor lad's still at it. They all are, down in the old hall, behind the bronze door. They're the ones that Orrin wouldn't let back out. They go up and down with their lamps held up, and there's nothing in them. Would you let some of those miners lie down? I'd do it, but I'd know their voices.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Miner With No Light",
+          "count": 8,
+          "zone": "last_lamp"
+        }
+      ],
+      "accept_text": "Tell them that the shift's over. It's what they'll be waiting to hear.",
+      "turn_in_text": "Did you say it? Did they stop?\\n\\nI've done his stone. I had Hilda come out and cut it in, nice and deep. *Ruaridh.* There you are, pet. I've been talking to you for forty years, and I never knew what to call you.\\n\\nThere's a dip in it already. I must've had my thumb there the whole time.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Stone-Toucher's Spaulders",
+          "slot": "shoulder",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 152,
+          "required_level": 42,
+          "sell_price": 5452,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Stone-Toucher's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 229,
+          "required_level": 42,
+          "sell_price": 5452,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_shoulder_21"
+        },
+        {
+          "name": "Stone-Toucher's Cloak",
+          "slot": "back",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 13,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 34,
+          "required_level": 42,
+          "sell_price": 3748,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_misc_cape_11"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_the_shore",
+      "title": "It Goes Down Forever",
+      "giver_npc_id": "hsh_stones",
+      "zone": "far_bells",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "You don't want to go too near the edge. That's the Black. There's no far side to it, that anybody's found, and my father let down four hundred fathoms of rope, once, and he never felt a bump. He pulled it up, and it'd been tied in a knot. That's where it came from, the thing that did for the thirty. It's the crabs that I mind, though. They've come right up around the stones. They don't make a sound. They stand there with their two front legs up, listening to you, and they get a bit closer whenever you're talking. I like to talk, when I'm out here! I've got a lot to tell them. Would you clear the crabs back to the water? I've got as far as my cousin's wedding, and I'd like to finish it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Shore Listener",
+          "count": 7,
+          "zone": "far_bells"
+        }
+      ],
+      "accept_text": "Don't say anything while you're at it. That's what they're coming for.",
+      "turn_in_text": "That's much better. I can hear myself think.\\n\\nWhere was I? So he's stood there, in front of everybody, and he's got the ring, and he says, 'I will,' and he puts it on the wrong woman's finger. It was her *mother*!\\n\\nThey liked that one. I can always tell.\\n\\nYou can stay for the next bit, if you want to. There's a goat in it.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Shore-Walker's Leggings",
+          "slot": "legs",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 56,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Shore-Walker's Girdle",
+          "slot": "waist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 125,
+          "required_level": 42,
+          "sell_price": 3748,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_16"
+        },
+        {
+          "name": "Shore-Walker's Belt",
+          "slot": "waist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 78,
+          "required_level": 42,
+          "sell_price": 3748,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_belt_27"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_ninth_hound",
+      "title": "The Ninth One",
+      "giver_npc_id": "hsh_post",
+      "zone": "far_bells",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "There's nine of them in a pack. There's always nine. You'll hear eight, and you'll think that you've got them all, and you'll turn around to go home. It's the ninth one that you've got to think about. I've known four people who'd tell you so, if they could. There's one that's been about since I was a boy. It'll follow a flock for a week, and it'll never put a foot wrong, and it only ever takes the last one. I've left the gate open for it. I've stood there with a hammer in my hand. All that I've ever heard is the gate shut, behind me, nice and gently. It lies up on the hill in the Far Bells where there isn't a bell. If you got the ninth, then I believe that the other eight would just go and be dogs.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Ninth Hound",
+          "count": 1,
+          "zone": "far_bells"
+        }
+      ],
+      "accept_text": "Count them as they go by. When you've got to eight, duck.",
+      "turn_in_text": "You ducked, then.\\n\\nIt'd be about sixty. It'd be the same age as me. I used to think about that, on a cold night. I used to think, 'Well, there's the two of us still up.'\\n\\nI'll have to find somebody else to be frightened of. I'll have a word with Morwen.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Hound-Counter's Waistguard",
+          "slot": "waist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "dodge_rating": 5
+          },
+          "armor_value": 187,
+          "required_level": 42,
+          "sell_price": 3748,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Hound-Counter's Mace",
+          "slot": "main_hand",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "hit_rating": 6
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 6474,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_mace_11",
+          "weapon_damage_min": 61,
+          "weapon_damage_max": 83,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Hound-Counter's Cuffs",
+          "slot": "wrist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 39,
+          "required_level": 42,
+          "sell_price": 3408,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hsh_feel_your_way",
+      "title": "Dead Lamps",
+      "giver_npc_id": "hsh_gate",
+      "zone": "far_bells",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "There's a pile of lamps by the gate, as high as my chest. There'd be three hundred of them. They've all been smashed. I used to think that they'd been thrown away because they were empty. You go and put your hand in, though, and it's the glass that's broken. It's every one. Somebody stood there in the dark and hit them with a hammer, one after another, and he must've been crying, for he's missed a good few and hit the wall. I've got twelve that'd mend. I can do glass, I can do it by the ring of it. I'd want some purple lotus to boil up for the flux, and there's a wet place over by the bones where it's come through. You needn't tell the others what it's for. I'd just like to have them ready. I'd like there to be twelve, on a shelf, that work.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_purple_lotus",
+          "count": 4
+        }
+      ],
+      "accept_text": "Don't put your bare hand in that pile. I've done it for you.",
+      "turn_in_text": "That'll do me. It smells like a wedding in here now.\\n\\n*Ting.* You hear that? That one's whole. That's as good as the day that it was blown. Whoever had this one, he'd wound a bit of red wool around the handle, so that he'd know it was his.\\n\\nHow did he know that it was red?\\n\\nOh, aye. Of course he did.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Lamp-Sorter's Breeches",
+          "slot": "legs",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 112,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Lamp-Sorter's Pendant",
+          "slot": "neck",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 4089,
+          "identity": "assassin",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        },
+        {
+          "name": "Lamp-Sorter's Legguards",
+          "slot": "legs",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "nature_spell_power": 25,
+            "haste": 8
+          },
+          "armor_value": 180,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

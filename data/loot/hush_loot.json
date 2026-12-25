@@ -1,0 +1,816 @@
+{
+  "_notes": "The Far Bells's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/hush_data.py.",
+  "Thunderfoot": [
+    {
+      "name": "Bellwether's Yoke",
+      "slot": "shoulder",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 299,
+      "stat_template": "str_physical",
+      "item_id": "hsh_bellwethers_yoke"
+    },
+    {
+      "name": "Horn-Tip Knuckles",
+      "slot": "main_hand",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 16,
+        "agility": 16
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 80,
+      "weapon_damage_max": 109,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "hsh_horn_tip_knuckles"
+    },
+    {
+      "name": "Fleece That Wouldn't Be Led",
+      "slot": "back",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 20,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 45,
+      "stat_template": "spi_healer",
+      "item_id": "hsh_fleece_that_wouldnt_be_led"
+    },
+    {
+      "name": "Gate-Breaker Boots",
+      "slot": "feet",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 245,
+      "stat_template": "str_physical",
+      "item_id": "hsh_gate_breaker_boots"
+    }
+  ],
+  "The One Who Answers": [
+    {
+      "name": "Throat-Lozenge Charm",
+      "slot": "neck",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "stat_template": "int_caster",
+      "item_id": "hsh_throat_lozenge_charm"
+    },
+    {
+      "name": "Hood of the Second Voice",
+      "slot": "head",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 62,
+      "stat_template": "int_caster",
+      "item_id": "hsh_hood_of_the_second_voice"
+    },
+    {
+      "name": "Echo-Strung Bow",
+      "slot": "ranged",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 92,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "hsh_echo_strung_bow"
+    },
+    {
+      "name": "Mitts With Clean Hands In",
+      "slot": "hands",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "cloth",
+      "armor_value": 51,
+      "stat_template": "spi_healer",
+      "item_id": "hsh_mitts_with_clean_hands_in"
+    }
+  ],
+  "The Ninth Hound": [
+    {
+      "name": "Ninth Hound's Pelt",
+      "slot": "back",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "spirit": 5,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 47,
+      "stat_template": "spi_healer",
+      "item_id": "hsh_ninth_hounds_pelt",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Collar for the Last in Line",
+      "slot": "neck",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "agility": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "attack_power": 14
+      },
+      "stat_template": "agi_physical",
+      "item_id": "hsh_collar_for_the_last_in_line"
+    },
+    {
+      "name": "Soft-Shut Leggings",
+      "slot": "legs",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 154,
+      "stat_template": "agi_physical",
+      "item_id": "hsh_soft_shut_leggings"
+    },
+    {
+      "name": "Gate-Latch Bracers",
+      "slot": "wrist",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 256,
+      "stat_template": "str_physical",
+      "item_id": "hsh_gate_latch_bracers"
+    }
+  ],
+  "Table for Eight": [
+    {
+      "name": "Table-Top Shield",
+      "slot": "off_hand",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 18
+      },
+      "armor_value": 479,
+      "block_value": 55,
+      "stat_template": "str_physical",
+      "item_id": "hsh_table_top_shield",
+      "secondary_stats": {
+        "defense_rating": 9,
+        "parry_rating": 6
+      }
+    },
+    {
+      "name": "Second-Course Claw",
+      "slot": "main_hand",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 113,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "hsh_second_course_claw"
+    },
+    {
+      "name": "Napkin-White Hauberk",
+      "slot": "chest",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 246,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hsh_napkin_white_hauberk"
+    },
+    {
+      "name": "Place-Setting Band",
+      "slot": "ring",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hsh_place_setting_band"
+    }
+  ],
+  "Door-Warden Baird": [
+    {
+      "name": "Baird's Second Bell",
+      "slot": "main_hand",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 7
+      },
+      "weapon_damage_min": 80,
+      "weapon_damage_max": 109,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "hsh_bairds_second_bell"
+    },
+    {
+      "name": "Helm With No Need of Holes",
+      "slot": "head",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 299,
+      "stat_template": "str_physical",
+      "item_id": "hsh_helm_with_no_need_of_holes"
+    },
+    {
+      "name": "Regulation Gauntlets",
+      "slot": "hands",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "armor_type": "mail",
+      "armor_value": 163,
+      "stat_template": "agi_physical",
+      "item_id": "hsh_regulation_gauntlets"
+    },
+    {
+      "name": "Doorstep Loop",
+      "slot": "ring",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 20,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hsh_doorstep_loop"
+    }
+  ],
+  "The Unlit Watch": [
+    {
+      "name": "Lens Nobody Lit",
+      "slot": "off_hand",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "hsh_lens_nobody_lit"
+    },
+    {
+      "name": "Greaves of the Same Corridor",
+      "slot": "legs",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 362,
+      "stat_template": "str_physical",
+      "item_id": "hsh_greaves_of_the_same_corridor"
+    },
+    {
+      "name": "Round-Walker's Girdle",
+      "slot": "waist",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 24,
+        "mp5": 1
+      },
+      "armor_type": "mail",
+      "armor_value": 167,
+      "stat_template": "spi_healer",
+      "item_id": "hsh_round_walkers_girdle",
+      "identity": "tide_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Half a Mile of Stone",
+      "slot": "two_hand",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 28,
+        "stamina": 35
+      },
+      "secondary_stats": {
+        "defense_rating": 21
+      },
+      "weapon_damage_min": 111,
+      "weapon_damage_max": 150,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hsh_half_a_mile_of_stone"
+    }
+  ],
+  "What Learned Its Name": [
+    {
+      "name": "Mantle That Says It Back",
+      "slot": "shoulder",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 63,
+      "stat_template": "int_caster",
+      "item_id": "hsh_mantle_that_says_it_back"
+    },
+    {
+      "name": "Knife From Around the Corner",
+      "slot": "main_hand",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 16,
+        "agility": 16
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 82,
+      "weapon_damage_max": 111,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hsh_knife_from_around_the_corner"
+    },
+    {
+      "name": "Hush-Soled Slippers",
+      "slot": "feet",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "agility": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 104,
+      "stat_template": "agi_physical",
+      "item_id": "hsh_hush_soled_slippers"
+    },
+    {
+      "name": "Name-Tag, Yours",
+      "slot": "neck",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hsh_name_tag,_yours"
+    }
+  ],
+  "Lampwright Orrin, Who Kept It": [
+    {
+      "name": "Lampwright's Scorched Robe",
+      "slot": "chest",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 77,
+      "stat_template": "int_caster",
+      "item_id": "hsh_lampwrights_scorched_robe"
+    },
+    {
+      "name": "Lamp-Smashing Hammer",
+      "slot": "main_hand",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 113,
+      "attack_speed": 2.6,
+      "stat_template": "str_int_hybrid",
+      "item_id": "hsh_lamp_smashing_hammer"
+    },
+    {
+      "name": "Beard-Clasp of the Last Watch",
+      "slot": "ring",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "hsh_beard_clasp_of_the_last_watch",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Cuffs Singed at the Edge",
+      "slot": "wrist",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 53,
+      "stat_template": "spi_healer",
+      "item_id": "hsh_cuffs_singed_at_the_edge"
+    }
+  ],
+  "The Mouth": [
+    {
+      "name": "Stalk With the Light Still On",
+      "slot": "two_hand",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 31,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "spell_power": 25
+      },
+      "weapon_damage_min": 46,
+      "weapon_damage_max": 62,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "hsh_stalk_with_the_light_still_on"
+    },
+    {
+      "name": "Jawbone Pauldrons",
+      "slot": "shoulder",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 313,
+      "stat_template": "str_physical",
+      "item_id": "hsh_jawbone_pauldrons"
+    },
+    {
+      "name": "Throat-Hide Jerkin",
+      "slot": "chest",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "agility": 13,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "armor_type": "leather",
+      "armor_value": 154,
+      "stat_template": "agi_physical",
+      "item_id": "hsh_throat_hide_jerkin"
+    },
+    {
+      "name": "Tooth It Kept Thirty Behind",
+      "slot": "two_hand",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 22,
+        "agility": 22
+      },
+      "secondary_stats": {
+        "attack_power": 40,
+        "crit_chance_physical": 12
+      },
+      "weapon_damage_min": 113,
+      "weapon_damage_max": 153,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "hsh_tooth_it_kept_thirty_behind"
+    }
+  ],
+  "The Last Lamp, Still Lit": [
+    {
+      "name": "Halo of a Hundred and Forty Years",
+      "slot": "head",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 65,
+      "stat_template": "spi_healer",
+      "item_id": "hsh_halo_of_a_hundred_and_forty_years"
+    },
+    {
+      "name": "Straight-Up Flame",
+      "slot": "ranged",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "wand",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 22,
+        "mp5": 2
+      },
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 1.9,
+      "stat_template": "spi_healer",
+      "item_id": "hsh_straight_up_flame"
+    },
+    {
+      "name": "Breastplate That Lights the Way",
+      "slot": "chest",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "defense_rating": 13,
+        "dodge_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 370,
+      "stat_template": "str_physical",
+      "item_id": "hsh_breastplate_that_lights_the_way"
+    },
+    {
+      "name": "Edge of the First Morning Here",
+      "slot": "main_hand",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 11,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 19
+      },
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 113,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "hsh_edge_of_the_first_morning_here"
+    }
+  ],
+  "The Milk That Got Up": [
+    {
+      "name": "Curd-Set Cuirass",
+      "slot": "chest",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 362,
+      "stat_template": "str_physical",
+      "item_id": "hsh_curd_set_cuirass"
+    },
+    {
+      "name": "Skimmer's Wand",
+      "slot": "ranged",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 17,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 70,
+      "weapon_damage_max": 94,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "hsh_skimmers_wand"
+    },
+    {
+      "name": "Drip-Drip Sash",
+      "slot": "waist",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 24,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 52,
+      "stat_template": "spi_healer",
+      "item_id": "hsh_drip_drip_sash"
+    },
+    {
+      "name": "Boots From the Cheese Shelf",
+      "slot": "feet",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "armor_type": "mail",
+      "armor_value": 167,
+      "stat_template": "agi_physical",
+      "item_id": "hsh_boots_from_the_cheese_shelf"
+    }
+  ]
+}

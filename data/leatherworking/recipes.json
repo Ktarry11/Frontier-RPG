@@ -31776,6 +31776,110 @@
       ],
       "source": "vendor",
       "faction": "the_kept_flame"
+    },
+    "rep_fld_fleece_hauberk": {
+      "name": "Fleece-Backed Hauberk",
+      "inputs": {
+        "leather_chimera": 12,
+        "leather_manticore": 4,
+        "thread_silken": 2,
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "wildheart",
+        "flavor": "You put the wool on the inside. Everybody gets that wrong the first time, and then they've got to walk about like that.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Fleece-Backed Hauberk",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 33,
+            "intellect": 29
+          },
+          "secondary_stats": {
+            "attack_power": 66
+          },
+          "armor_value": 649,
+          "required_level": 60,
+          "sell_price": 42167,
+          "flavor_text": "You put the wool on the inside. Everybody gets that wrong the first time, and then they've got to walk about like that.",
+          "identity": "wildheart",
+          "icon_id": "gear_epic_fld_fleece_hauberk"
+        }
+      },
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "vendor",
+      "faction": "the_fold"
+    },
+    "rep_fld_moleskin_belt": {
+      "name": "Moleskin Belt",
+      "inputs": {
+        "leather_manticore": 5,
+        "thread_silken": 1
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "assassin",
+        "flavor": "It's got no nap to it, so you can't tell which way it's been put on, and nor can anybody else.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Moleskin Belt",
+          "slot": "waist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 33,
+            "hit_rating": 12
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 12567,
+          "flavor_text": "It's got no nap to it, so you can't tell which way it's been put on, and nor can anybody else.",
+          "identity": "assassin",
+          "icon_id": "gear_epic_waist_leather_1"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "vendor",
+      "faction": "the_fold"
     }
   }
 }

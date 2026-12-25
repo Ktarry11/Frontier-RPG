@@ -24375,6 +24375,57 @@
           ],
           "source": "vendor",
           "faction": "the_kept_flame"
+        },
+        "rep_fld_knotwork_cuffs": {
+          "name": "Knotwork Cuffs",
+          "inputs": {
+            "bolt_dreamsilk": 3,
+            "thread_silken": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "armor",
+            "slot": "wrist",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "arcane_crit",
+            "flavor": "There's a joke knitted into the left one. You'll need cold fingers to get it.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Knotwork Cuffs",
+              "slot": "wrist",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 10
+              },
+              "secondary_stats": {
+                "arcane_spell_power": 42,
+                "crit_chance_spell": 14
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 11424,
+              "flavor_text": "There's a joke knitted into the left one. You'll need cold fingers to get it.",
+              "identity": "arcane_crit",
+              "icon_id": "gear_epic_wrist_cloth_1"
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "vendor",
+          "faction": "the_fold"
         }
       }
     },

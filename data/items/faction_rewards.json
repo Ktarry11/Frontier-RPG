@@ -7925,24 +7925,24 @@
       "item_level": 68,
       "rarity": "epic",
       "armor_type": null,
-      "weapon_type": "staff",
-      "stat_template": "spi_healer",
+      "weapon_type": "mace_2h",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "intellect": 43
+        "agility": 96,
+        "stamina": 78
       },
       "secondary_stats": {
-        "healing_power": 169,
-        "crit_chance_spell": 43
+        "dodge_rating": 16
       },
-      "armor_value": 0,
+      "armor_value": 142,
       "required_level": 60,
       "sell_price": 375000,
       "flavor_text": "Eighteen of them were left on the beach. One was carried back up the hill by somebody who'd changed her mind, and it was put down very quietly outside a door.",
-      "identity": "mender",
-      "icon_id": "gear_epic_staff_of_the_long_count",
-      "weapon_damage_min": 114,
-      "weapon_damage_max": 155,
-      "attack_speed": 3.2,
+      "identity": "bear_weapon",
+      "icon_id": "gear_epic_mace_2h_3",
+      "weapon_damage_min": 281,
+      "weapon_damage_max": 381,
+      "attack_speed": 3.6,
       "block_value": 0,
       "price": 3000000,
       "faction": "the_revantusk"
@@ -7982,25 +7982,25 @@
       "item_level": 68,
       "rarity": "epic",
       "armor_type": null,
-      "weapon_type": "shield",
-      "stat_template": "int_caster",
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 20
+        "spirit": 22,
+        "intellect": 22
       },
       "secondary_stats": {
-        "spell_power": 55,
-        "crit_chance_spell": 10
+        "healing_power": 58
       },
-      "armor_value": 757,
+      "armor_value": 0,
       "required_level": 60,
       "sell_price": 362500,
       "flavor_text": "It's off the one that's upside down behind the inn. They've left the eye on it, and it's been painted this spring.",
-      "identity": "mail_caster",
-      "icon_id": "gear_epic_shield_1",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_tome_1",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 88,
+      "block_value": 0,
       "price": 2900000,
       "faction": "the_revantusk"
     },
@@ -8510,6 +8510,257 @@
       "block_value": 88,
       "price": 2850000,
       "faction": "the_kept_flame"
+    },
+    "fld_your_own_bell": {
+      "name": "Bell With Your Note",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 42500,
+      "flavor_text": "Hilda had you say hello, and then she went away and filed it a bit. That's you. That's what you sound like.",
+      "identity": "shadow_sturdy",
+      "icon_id": "gear_inv_jewelry_necklace_10",
+      "price": 340000,
+      "faction": "the_fold"
+    },
+    "fld_whisker_brimmed_hat": {
+      "name": "Whisker-Brimmed Hat",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 43,
+        "hit_rating": 9
+      },
+      "armor_value": 236,
+      "required_level": 60,
+      "sell_price": 70000,
+      "flavor_text": "There's a bear's whisker on each side. You'll never walk into a door again, and you'll always know who's behind you.",
+      "identity": "skirmisher",
+      "icon_id": "gear_inv_helmet_25",
+      "price": 560000,
+      "faction": "the_fold"
+    },
+    "fld_rope_walkers_mitts": {
+      "name": "Rope-Walker's Mitts",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 35,
+        "crit_chance_spell": 14
+      },
+      "armor_value": 96,
+      "required_level": 60,
+      "sell_price": 60000,
+      "flavor_text": "There's a groove worn across both palms. It's the width of the rope, and it fits your hand already.",
+      "identity": "caster_crit",
+      "icon_id": "gear_inv_gauntlets_19",
+      "price": 480000,
+      "faction": "the_fold"
+    },
+    "fld_shepherds_long_coat": {
+      "name": "Shepherd's Long Coat",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "hit_rating": 18
+      },
+      "armor_value": 279,
+      "required_level": 60,
+      "sell_price": 72500,
+      "flavor_text": "It's got a pocket on the inside for a lamb. There's some hay in it, and a bit of cheese.",
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_chest_leather_02",
+      "price": 580000,
+      "faction": "the_fold"
+    },
+    "fld_wall_builders_girdle": {
+      "name": "Drystone Girdle",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "defense_rating": 18,
+        "dodge_rating": 12
+      },
+      "armor_value": 464,
+      "required_level": 60,
+      "sell_price": 62500,
+      "flavor_text": "There's no mortar in it. Every piece has been put where it wanted to go, and it won't be shifted.",
+      "identity": "tank_any",
+      "icon_id": "gear_inv_belt_22",
+      "price": 500000,
+      "faction": "the_fold"
+    },
+    "fld_quiet_boots": {
+      "name": "Boots That Don't Upset the Sheep",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 13,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 39
+      },
+      "armor_value": 309,
+      "required_level": 60,
+      "sell_price": 62500,
+      "flavor_text": "They're soled with felt. You could walk right through a flock at midnight, and they'd only shuffle up.",
+      "identity": "hunter",
+      "icon_id": "gear_inv_boots_plate_01",
+      "price": 500000,
+      "faction": "the_fold"
+    },
+    "fld_cloth_of_the_last_year": {
+      "name": "Una's Cloth of Last Year",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 61
+      },
+      "armor_value": 118,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "You're in it. You've got to know where to put your thumb. You're the big step, just after the bridge.",
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_shoulder_28",
+      "price": 520000,
+      "faction": "the_fold"
+    },
+    "fld_himself_in_little": {
+      "name": "Himself, in Little",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "attack_power": 63
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "It's the great bell of Coldbyre, only smaller, and on a stick. She says that you've got to mean it.",
+      "identity": "earthen",
+      "icon_id": "gear_epic_mace_1h_1",
+      "weapon_damage_min": 208,
+      "weapon_damage_max": 282,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "the_fold"
+    },
+    "fld_bow_strung_with_harp": {
+      "name": "Wind-Harp Bow",
+      "slot": "ranged",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "bow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 21
+      },
+      "secondary_stats": {
+        "attack_power": 55,
+        "haste": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "It's strung off the harp, and it sings a third when you let go. Anneliese has checked it. She says that it's a proper third.",
+      "identity": "marksman",
+      "icon_id": "gear_epic_bow_3",
+      "weapon_damage_min": 177,
+      "weapon_damage_max": 239,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "the_fold"
+    },
+    "fld_the_first_thing_hesper_saw": {
+      "name": "The First Thing That Hesper Saw",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "spell_power": 54,
+        "spell_hit_rating": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 356250,
+      "flavor_text": "It's a small drawing of an old woman's hand, and it's turned over. Yusuf did it in four minutes, and he's never done a better one.",
+      "identity": "precise_caster",
+      "icon_id": "gear_epic_tome_2",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "price": 2850000,
+      "faction": "the_fold"
     }
   }
 }

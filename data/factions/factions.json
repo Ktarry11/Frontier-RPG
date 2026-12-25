@@ -7894,6 +7894,154 @@
         ],
         "quests": {}
       }
+    },
+    "the_fold": {
+      "name": "The Fold",
+      "description": "The dwarves of Coldbyre, who keep white sheep in the dark, and find their way home by the sound of it.",
+      "home_zone": "white_fold",
+      "home_name": "Coldbyre, in the Hush",
+      "leader": {
+        "title": "Grandmother",
+        "name": "Hesper",
+        "npc_id": "hsh_elder",
+        "location": "By the fire in Coldbyre, the White Fold",
+        "line": "You come in, and you say who you are, and you say it loud enough to get to the back. That's all of the ceremony that we've got."
+      },
+      "_lore_note": "Kyle, 25 Dec 2026: 'Don't forget you can build new factions too.' docs/hush_brief.md.",
+      "lore": [
+        "There's a rope that goes from one end of the Hush to the other, and there's a post every so often, and every post's got a bell on it. If you're out on the hill, you ring as you go by. Somebody at home will be listening. They'll know which bell it was, and how you were walking, and they'll put your supper on.",
+        "Three hundred dwarves came down here a hundred and forty years ago, to dig. They'd brought lamps. The lamps ran out, and they didn't have a map, and by the time that anybody had stopped being frightened there were babies. So they stayed. They'd found some sheep.",
+        "They cast bells, and they weave cloth that you read with your thumb, and they make three sorts of cheese, and one of them's dangerous. They can tell you what you had for breakfast from the other side of the room. They think that visitors are very noisy, and that they stand about a lot, facing things.",
+        "They'll tell you that it's a beautiful place. They mean the way that it sounds. There's grass, and there's a slow river, and when the evening bell goes out there's nothing for it to bump into for miles."
+      ],
+      "lore_revered": [
+        "Nobody gets lost in the Hush for more than an hour. If your bell stops, then the next one along starts ringing, and it doesn't leave off until you've answered it. There was a boy who fell in the river when he was seven, and there were sixty people holding hands across it before he'd got to the bend.",
+        "Una's cloths are kept in the long barn. There's one for every year since they came. You can walk down the whole row with your hand out, and you'll feel the houses getting built, and the flock getting bigger. There's a night near the start that's only knots.",
+        "They don't have a word for strangers. It used to be 'the ones who haven't rung yet'. It got shortened, and now it just sounds like 'not yet', and it's what they say to you when you come in at the door.",
+        "The bells have all got names. The big one in the tower's called Himself. The one at the Last Post is called Patience, after the woman who stood there for the first eleven years, and it's got her note. They tuned it to the way she used to say hello."
+      ],
+      "lore_exalted": [
+        "Hesper can remember her grandmother's hands. They were always up in front of her face, a little way off, and they'd turn over, and turn back. Nobody ever asked her what she was doing. Hesper used to think that she was cold.",
+        "There's a corner of the churchyard where they bury the lambs that didn't do. It's got a very small bell. They ring it the once, and it's too quiet to hear from the road, and everybody stops anyway.",
+        "Gudrun counts them in at night. She's got a number for the sheep, and she's got another one that she does under her breath, and it's for people. It was two hundred and six for a long time. She's started to count it one higher, and she hasn't told you why.",
+        "They've hung a bell for you. It's on the rope, between the river and the inn, and nobody else is to ring it. You're not to think that you've got to come. They'd only like to know that it's you."
+      ],
+      "quest_rep": {
+        "default": 225,
+        "boss": 250,
+        "capstones": {},
+        "zones": [],
+        "_comment": "Per quest, paid by giver (tools/hush_data.py).",
+        "also": [
+          "hsh_put_that_out",
+          "hsh_what_is_it_youre_doing",
+          "hsh_things_that_come_for_it",
+          "hsh_what_color_is_it",
+          "hsh_ailsas_sheep",
+          "hsh_past_the_last_post",
+          "hsh_the_bronze_door",
+          "hsh_nine_hundred_barrels",
+          "hsh_the_mouth",
+          "hsh_light_the_house",
+          "hsh_whoever_wants_to",
+          "hsh_the_long_roll",
+          "hsh_strays",
+          "hsh_thunderfoot",
+          "hsh_feelers",
+          "hsh_molehills",
+          "hsh_a_flat_e",
+          "hsh_the_one_who_answers",
+          "hsh_what_grows",
+          "hsh_a_new_clapper",
+          "hsh_rorys_map",
+          "hsh_lost_property",
+          "hsh_fergus_sleeps",
+          "hsh_whiskers",
+          "hsh_thirty",
+          "hsh_the_shore",
+          "hsh_ninth_hound",
+          "hsh_feel_your_way"
+        ]
+      },
+      "dungeon_rep": {
+        "per_boss": 75,
+        "dungeons": [
+          "The Last Lamp",
+          "The Last Lamp: Under the Oil"
+        ],
+        "_comment": "Everybody in Coldbyre had somebody down there. A boss kill pays 75."
+      },
+      "kill_rep": {
+        "_comment": [
+          "What comes over the wall. 10 a kill, to the standing named."
+        ],
+        "creatures": {
+          "Listening Hound": [
+            10,
+            "honored"
+          ],
+          "Pale Mole": [
+            10,
+            "honored"
+          ],
+          "Quiet One": [
+            10,
+            "revered"
+          ],
+          "Far Hound": [
+            10,
+            "revered"
+          ],
+          "Shore Listener": [
+            10,
+            "revered"
+          ]
+        }
+      },
+      "rewards": {
+        "vendor_stock": {
+          "hsh_shop": {
+            "friendly": [
+              "unique:tabard_the_fold",
+              "fld_the_blue"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:fld_your_own_bell",
+              "rep_fld_knotwork_cuffs"
+            ],
+            "revered": [
+              "unique:fld_whisker_brimmed_hat",
+              "unique:fld_rope_walkers_mitts",
+              "unique:fld_shepherds_long_coat",
+              "unique:fld_wall_builders_girdle",
+              "unique:fld_quiet_boots",
+              "unique:fld_cloth_of_the_last_year",
+              "rep_fld_moleskin_belt",
+              "inscription_the_fold_long_rope",
+              "inscription_the_fold_listening",
+              "legwrap_the_fold_bellwether",
+              "legwrap_the_fold_first_look"
+            ],
+            "exalted": [
+              "unique:fld_himself_in_little",
+              "unique:fld_bow_strung_with_harp",
+              "unique:fld_the_first_thing_hesper_saw",
+              "rep_fld_fleece_hauberk",
+              "rep_fld_bell_metal_legguards",
+              "inscription_the_fold_long_rope_greater",
+              "inscription_the_fold_listening_greater",
+              "legwrap_the_fold_bellwether_greater",
+              "legwrap_the_fold_first_look_greater"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "The usual shelf (tools/build_town_factions.py, 25 Dec 2026)."
+        ],
+        "quests": {}
+      }
     }
   }
 }

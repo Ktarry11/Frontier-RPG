@@ -4998,6 +4998,25 @@
       "stat_bonuses": {
         "spell_power": 30
       }
+    },
+    {
+      "consumable_id": "fld_the_blue",
+      "name": "Wedge of the Blue",
+      "consumable_type": "elixir",
+      "description": "Nobody in Coldbyre knows why it's called that. +20 Agility and +10 Stamina for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 42,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 6720,
+      "sell_price": 60,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "agility": 20,
+        "stamina": 10
+      }
     }
   ],
   "food": [

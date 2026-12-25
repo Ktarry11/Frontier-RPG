@@ -22,6 +22,12 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (the Hush)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| The second of the two zones that Kyle asked for off the Underdark | The Hush, 40-44: two open maps, Coldbyre, a dungeon on two floors with a sixth boss on heroic, a cave, 28 quests, 18 Storied items and the Fold, a fourth new faction (`docs/hush_brief.md`) | `tools/levelling_zone.py hush` |
+
 ## 25 Dec 2026 (the Tallows, and three factions)
 
 | What was wrong | What fixed it | Guard |

@@ -120,6 +120,12 @@ ZONES = {
         doors=[("The Crystalline Underdark", (10, 152), (15, 153), "cave_entrances/ent_gate_crystal_arch", (7, 6), "The Tallows", (208, 122)),
                ("The Tallows", (8, 134), (16, 134), "", (1, 1), "The Long Gutter", (192, 60))],
         biome="crystal", backgrounds={"The Tallows": "sg_cauldron", "The Long Gutter": "sg_cauldron", "The Dipping House": "fire_dungeon", "The Cold Stubs": "dark_dungeon"}, effects="TALLOWS"),
+    # white sheep, white grass, and nobody there knows (docs/hush_brief.md)
+    "The Hush": dict(
+        open={"The White Fold": "handbuilt_home_white_fold", "The Far Bells": "handbuilt_home_far_bells"}, deeps="handbuilt_home_hush_deeps", dungeon=("The Last Lamp", "The Last Lamp: Under the Oil"),
+        doors=[("The Long Gutter", (40, 222), (42, 214), "", (1, 1), "The White Fold", (198, 30)),
+               ("The White Fold", (8, 152), (16, 152), "", (1, 1), "The Far Bells", (208, 96))],
+        biome="crystal", backgrounds={"The White Fold": "deadwind_west", "The Far Bells": "deadwind_west", "The Last Lamp": "dw_depths", "The Last Lamp: Under the Oil": "dw_depths", "The Moonmilk": "glittervein"}, effects="HUSH"),
 }
 
 

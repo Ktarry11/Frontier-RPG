@@ -258,6 +258,12 @@ DESIGNS = {
         ("legs", "the Seven Flames", ("healer",), "hp2 haste1 scrit1", "spi"),
         ("legs", "the Poured Guard", ("str_tank",), "armor2 def1 str1", "sta"),
     ]),
+    "the_fold": ("It's all in raised stitches. Shut your eyes, and start from the left.", [
+        ("shoulder", "the Long Rope", ("healer",), "hp1 int1 spi1 mp5 1", "haste"),
+        ("shoulder", "the Listening", ("agi_tank", "agi_melee"), "agi1 sta1 hit2", "dodge"),
+        ("legs", "the Bellwether", ("str_tank", "str_melee"), "str1 sta2 crit1", "parry"),
+        ("legs", "the First Look", ("caster", "int_melee"), "sp1 spi1 scrit2", "int"),
+    ]),
     "the_unclaimed": ("Stitched at Freewater, with no clan's mark anywhere on it.", [
         ("shoulder", "the Deserter's Ride", ("agi_melee", "agi_ranged"), "ap1 agi2 haste1", "crit"),
         ("shoulder", "the Water Carrier", ("healer",), "hp2 int1 mp5 2", "sta"),
