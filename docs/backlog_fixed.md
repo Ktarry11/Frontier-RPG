@@ -7,6 +7,13 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (the Wishing Well, and the sixth eight mythics)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Not much to do in Kalimdor at 20 to 25 but Ashenvale and the Southern Barrens | The Penny and the Falling Star: two open maps, a town, a four-boss dungeon with a fifth on heroic, two caves, 32 quests, 19 Storied items (`docs/wishing_well_brief.md`) | `tools/levelling_zone.py wishing_well` |
+| Forty mythic dungeons | Forty-eight, each with a wing of its own (`tools/handbuilt_mythic_wings_6.py`) | `qa_mythic` |
+
 ## 25 Dec 2026 (the Standing Sea)
 
 | What was wrong | What fixed it | Guard |

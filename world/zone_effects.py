@@ -651,6 +651,12 @@ STANDING_SEA = {
     "weather": [{"layer": "wx_sea_spray", "strength": 0.12, "floor": 0.1, "tile": 14, "speed": (-3, 1)}],
     "glows": {"strength": 0.8},
 }
+#: the Wishing Well: a light from a long way up, and gold dust that never lands (25 Dec 2026)
+WISHING_WELL = {
+    "shade": {"layer": "shade_canopy_dapple", "strength": 0.1, "tile": 12, "drift": (0.6, 0.2)},
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.34, "floor": 0.2, "tile": 16, "speed": (1, -3)}],
+    "glows": {"strength": 0.9},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:

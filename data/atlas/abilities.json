@@ -262,6 +262,12 @@
      "name": "The Corruption Spreads",
      "text": "Magic. In the Satyr Warlord's fight, every 5 boss turns, fel corruption seeps into a party member: 180 Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to 3 carriers."
     }
+   ],
+   "mythic": [
+    {
+     "name": "The Corruption Spreads",
+     "text": "Magic. In the Satyr Warlord's fight, every 5 boss turns, fel corruption seeps into a party member: 180 Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to 3 carriers."
+    }
    ]
   },
   "The Marrow Shaft": {
@@ -272,6 +278,12 @@
     }
    ],
    "heroic": [
+    {
+     "name": "The Heart Pulses",
+     "text": "Every 4 boss turns, after a 1-turn warning, the crystal heart pulses: for 2 turns everyone in the fight deals 30% more damage."
+    }
+   ],
+   "mythic": [
     {
      "name": "The Heart Pulses",
      "text": "Every 4 boss turns, after a 1-turn warning, the crystal heart pulses: for 2 turns everyone in the fight deals 30% more damage."
@@ -3481,6 +3493,36 @@
     "name": "More of It",
     "text": "Summons 2 Ivy Indoorses."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Has the Good Chair",
+    "text": "Deals 3,029 Physical damage to one party member."
+   },
+   {
+    "name": "Through the Window",
+    "text": "Deals 11,684 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Has Your Other Arm",
+    "text": "Deals 1,784 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Goes Up the Wall",
+    "text": "Increases attack power by 27 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Has Hold of You",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Ivy, Making Itself at Home takes 25,703 damage. Deals 2,033 Nature damage to them every turn while held."
+   },
+   {
+    "name": "More of It",
+    "text": "Summons 2 Ivy Indoorses."
+   },
+   {
+    "name": "In at Every Joint",
+    "text": "Each use adds a stack to the tank: 14% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Ivy, Making Itself at Home deals 10% more damage for the rest of the fight."
+   }
   ]
  },
  "The Draft Under the Door": {
@@ -3530,6 +3572,36 @@
    {
     "name": "Out Goes the Lamp",
     "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,519 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Whistles",
+    "text": "Deals 2,666 Physical damage to one party member."
+   },
+   {
+    "name": "Slams Every Door in the House",
+    "text": "Deals 10,281 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Gets in at Your Neck",
+    "text": "Deals 1,570 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Puts the Fire Out",
+    "text": "Increases attack power by 27 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Round and Round",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,423 Frost damage to each party member in it."
+   },
+   {
+    "name": "Out Goes the Lamp",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,519 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "Blows Your Page Over",
+    "text": "Magic. Slows the healer: Haste reduced by 55 for 5 turns."
    }
   ]
  },
@@ -3593,6 +3665,40 @@
     "name": "Snaps",
     "text": "Marks the tank and strikes 2 turns later for 9,942 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Flowers on the Window",
+    "text": "Deals 2,934 Physical damage to one party member."
+   },
+   {
+    "name": "Hard Overnight",
+    "text": "Deals 11,290 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Knocks Once",
+    "text": "Deals 1,743 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Comes Down the Chimney",
+    "text": "Increases attack power by 28 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Hard Overnight Freeze",
+    "text": "After 2 turns, deals 8,134 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "Chilblains",
+    "text": "Magic. Stacks on a party member in the back row: deals 723 Frost damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Snaps",
+    "text": "Marks the tank and strikes 2 turns later for 9,942 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Frozen to the Step",
+    "text": "Magic. Stuns 1 party member for 1 turn."
+   }
   ]
  },
  "The Front Tree, Holding On": {
@@ -3650,6 +3756,148 @@
    {
     "name": "Behind the Bark",
     "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 55% of what's left strikes the whole party as Nature damage."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Shuts the Door",
+    "text": "Deals 3,316 Physical damage to one party member."
+   },
+   {
+    "name": "Brings a Big Branch Down",
+    "text": "Deals 12,763 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Puts an Arm Round the House",
+    "text": "Deals 1,971 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Shakes the Snow Off",
+    "text": "Increases attack power by 28 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Leans His Whole Weight",
+    "text": "Marks the tank and strikes 2 turns later for 10,394 Physical damage. If the target isn't braced, 40% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Holds On Tighter",
+    "text": "From 35% health: Damage dealt increases by 7% every turn, up to 42%."
+   },
+   {
+    "name": "Behind the Bark",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 55% of what's left strikes the whole party as Nature damage."
+   },
+   {
+    "name": "Whole Branch, All the Way Along",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,423 Nature damage to each party member in it."
+   }
+  ]
+ },
+ "The Hob, On All Winter": {
+  "mythic": [
+   {
+    "name": "Low",
+    "text": "Deals 1,886 Physical damage to one party member."
+   },
+   {
+    "name": "Medium",
+    "text": "Deals 4,980 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Forgets You're There",
+    "text": "Deals 7,352 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Catches Your Sleeve",
+    "text": "Deals 2,306 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Rings the Kettle, Hard",
+    "text": "Deals 3,959 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Turns Itself Up",
+    "text": "Deals 4,073 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Rings the Kettle",
+    "text": "Deals 11,312 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "She'll Be Back in a Minute",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Full Flame",
+    "text": "Marks the tank and strikes 2 turns later for 8,514 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, the Hob, On All Winter deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Singed",
+    "text": "Magic. Stacks on a party member in the back row: deals 638 Fire damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Caught by the Handle",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Hob, On All Winter takes 29,986 damage. Deals 2,128 Fire damage to them every turn while held."
+   },
+   {
+    "name": "Boils Over the Side",
+    "text": "Marks one row and strikes it 2 turns later, dealing 4,257 Fire damage to each party member in it."
+   }
+  ]
+ },
+ "The Whistle, Building Up to It": {
+  "mythic": [
+   {
+    "name": "Hum",
+    "text": "Deals 3,108 Physical damage to one party member."
+   },
+   {
+    "name": "Louder Hum",
+    "text": "Deals 8,207 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Rattles the Lid",
+    "text": "Deals 12,117 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Finds the Pitch",
+    "text": "Deals 3,801 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Steams Up Your Eyes, Hard",
+    "text": "Deals 6,526 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Goes Through Your Teeth",
+    "text": "Deals 7,270 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Steams Up Your Eyes",
+    "text": "Deals 18,644 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Nobody's Coming to Take It Off",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "The First Note",
+    "text": "After 2 turns, deals 14,122 Fire damage shared evenly across the party."
+   },
+   {
+    "name": "Steamed Up",
+    "text": "Magic. Slows the healer: Haste reduced by 55 for 5 turns."
+   },
+   {
+    "name": "Jams the Lid On",
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   },
+   {
+    "name": "Spits Over the Side",
+    "text": "From 65% health: Summons 2 Scald That Got Outs."
+   },
+   {
+    "name": "Going Off",
+    "text": "From 30% health: Damage dealt increases by 9% every turn, up to 54%."
    }
   ]
  },
@@ -4325,6 +4573,36 @@
     "name": "Shiny",
     "text": "Magic. Deals 2,033 Arcane damage every turn. Each turn it moves to another party member."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Pecks You Over",
+    "text": "Deals 2,551 Physical damage to one party member."
+   },
+   {
+    "name": "Sharp Word",
+    "text": "Deals 9,818 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "What's That You've Got",
+    "text": "Deals 1,516 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Knows What It's Worth",
+    "text": "Increases attack power by 28 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "I'll Have That",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   },
+   {
+    "name": "Shiny",
+    "text": "Magic. Deals 2,033 Arcane damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Shows You the Shiny Side",
+    "text": "For 2 turns, every offensive spell cast at Auntie Magpie deals 3,615 Arcane damage back to its caster."
+   }
   ]
  },
  "Somebody Else's Egg": {
@@ -4374,6 +4652,36 @@
    {
     "name": "Says the Word",
     "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,519 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Somebody Else's Egg deals 10% more damage for the rest of the fight."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Rocks at You",
+    "text": "Deals 2,551 Physical damage to one party member."
+   },
+   {
+    "name": "Right Over You",
+    "text": "Deals 9,818 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Comes Back Round",
+    "text": "Deals 1,516 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Gathers Speed",
+    "text": "Increases attack power by 28 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Downhill",
+    "text": "Marks the tank and strikes 2 turns later for 10,394 Physical damage. If the target isn't braced, 40% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Says the Word",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,519 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Somebody Else's Egg deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Runs Out Over Everybody",
+    "text": "Disease. Deals 1,898 Nature damage every turn. Each turn it moves to another party member."
    }
   ]
  },
@@ -4437,6 +4745,44 @@
     "name": "Feed Me",
     "text": "Casts for 2 turns, then deals 4,067 Nature damage to every party member. Each time it lands unanswered, the Cuckoo, Who's Been Fed deals 10% more damage for the rest of the fight."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Great Big Beak",
+    "text": "Deals 2,811 Physical damage to one party member."
+   },
+   {
+    "name": "Open Wide",
+    "text": "Deals 10,775 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Shoves You to the Edge",
+    "text": "Deals 1,692 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Wants Its Dinner",
+    "text": "Increases attack power by 31 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Over the Side",
+    "text": "Marks the tank and strikes 2 turns later for 10,394 Physical damage. If the target isn't braced, 40% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Wants Its Dinner Now",
+    "text": "From 35% health: Damage dealt increases by 9% every turn, up to 54%."
+   },
+   {
+    "name": "More Mouths",
+    "text": "Summons 2 Fledgling With a Big Mouths."
+   },
+   {
+    "name": "Feed Me",
+    "text": "Casts for 2 turns, then deals 4,067 Nature damage to every party member. Each time it lands unanswered, the Cuckoo, Who's Been Fed deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Pushes You Out",
+    "text": "Each use adds a stack to the tank: 14% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Cuckoo, Who's Been Fed deals 10% more damage for the rest of the fight."
+   }
   ]
  },
  "The One That Jumped": {
@@ -4499,6 +4845,40 @@
     "name": "Nobody Came",
     "text": "Casts for 2 turns, then returns to the health it had 3 turns earlier. Each time it lands unanswered, the One That Jumped deals 6% more damage for the rest of the fight."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Down It Comes",
+    "text": "Deals 488 Nature damage to one party member."
+   },
+   {
+    "name": "Both Feet",
+    "text": "Deals 1,872 Nature damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Wind Under Both Wings",
+    "text": "Poison. Deals 294 Nature damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Gone Again",
+    "text": "Increases attack power by 31 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Six Ways Down",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,423 Nature damage to each party member in it."
+   },
+   {
+    "name": "Slipstream",
+    "text": "Each use adds a stack to the tank: 12% more damage taken per stack. At 4 stacks it strikes the tank for 4,971 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the One That Jumped deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Nobody Came",
+    "text": "Casts for 2 turns, then returns to the health it had 3 turns earlier. Each time it lands unanswered, the One That Jumped deals 6% more damage for the rest of the fight."
+   },
+   {
+    "name": "Nearly Flew",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 28% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, the One That Jumped deals 10% more damage for the rest of the fight."
+   }
   ]
  },
  "The Weaver, Who Never Finishes": {
@@ -4549,6 +4929,36 @@
     "name": "Sewn In",
     "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Weaver, Who Never Finishes takes 11,980 damage. Deals 2,259 Physical damage to them every turn while held."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Pulls It Tight",
+    "text": "Deals 2,423 Physical damage to one party member."
+   },
+   {
+    "name": "Needle the Size of You",
+    "text": "Deals 9,347 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Unpicks That Bit",
+    "text": "Deals 1,427 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Starts Again",
+    "text": "Increases attack power by 27 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Pulled Thread",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,423 Physical damage to each party member in it."
+   },
+   {
+    "name": "Sewn In",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Weaver, Who Never Finishes takes 15,574 damage. Deals 2,259 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Dropped a Stitch",
+    "text": "Curse. Slows the healer: Haste reduced by 55 for 5 turns."
+   }
   ]
  },
  "What Was Going to Be a Bird": {
@@ -4598,6 +5008,144 @@
    {
     "name": "Setting",
     "text": "Seals a party member other than the tank or healer inside a healing absorb worth 28% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Nature damage."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Yellow Hand",
+    "text": "Deals 1,798 Nature damage to one party member."
+   },
+   {
+    "name": "Slaps Down",
+    "text": "Deals 6,893 Nature damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Hasn't Set",
+    "text": "Poison. Deals 1,075 Nature damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Remembers a Wing",
+    "text": "Increases attack power by 29 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Won't Come Off",
+    "text": "Magic. Stacks on a party member in the back row: deals 903 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Setting",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 28% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Nature damage."
+   },
+   {
+    "name": "Comes Down All at Once",
+    "text": "After 2 turns, deals 11,298 Physical damage shared evenly across the party."
+   }
+  ]
+ },
+ "The Short-Order Cook": {
+  "mythic": [
+   {
+    "name": "Flips You",
+    "text": "Deals 2,477 Physical damage to one party member."
+   },
+   {
+    "name": "Other Side",
+    "text": "Deals 6,541 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Shouts a Number",
+    "text": "Deals 9,657 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Slaps It on the Counter",
+    "text": "Deals 3,029 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Cracks You on the Edge, Hard",
+    "text": "Deals 5,201 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Salts You",
+    "text": "Deals 5,350 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Cracks You on the Edge",
+    "text": "Deals 14,859 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "There's a Queue",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Cracked on the Edge",
+    "text": "Marks the tank and strikes 2 turns later for 11,182 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, the Short-Order Cook deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Salt in It",
+    "text": "Each use adds a stack to the tank: 14% more damage taken per stack. At 4 stacks it strikes the tank for 6,057 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Short-Order Cook deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Order Up",
+    "text": "Casts for 2 turns, then returns to the health it had 3 turns earlier. Each time it lands unanswered, the Short-Order Cook deals 6% more damage for the rest of the fight."
+   },
+   {
+    "name": "All Six at Once",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,591 Fire damage to each party member in it."
+   }
+  ]
+ },
+ "What Would Have Been the Fifth": {
+  "mythic": [
+   {
+    "name": "Wet Wing",
+    "text": "Deals 2,214 Physical damage to one party member."
+   },
+   {
+    "name": "Falls Over Onto You",
+    "text": "Deals 5,846 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Opens Its Mouth",
+    "text": "Deals 8,631 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Opens It Wider",
+    "text": "Deals 2,707 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Runs All Over, Hard",
+    "text": "Deals 4,648 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Wants Its Mother",
+    "text": "Deals 5,178 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Runs All Over",
+    "text": "Deals 13,280 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "It Never Got to Be Anything",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Falls Over on Everybody",
+    "text": "After 2 turns, deals 10,405 Fire damage shared evenly across the party."
+   },
+   {
+    "name": "Runny",
+    "text": "Disease. Stacks on a party member in the back row: deals 748 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Ever So Hungry",
+    "text": "Deals 3,329 Shadow damage to the most wounded party member and heals What Would Have Been the Fifth for the damage dealt."
+   },
+   {
+    "name": "Calls Up the Soldiers",
+    "text": "From 65% health: Summons 2 Soldier Mades of Toast."
+   },
+   {
+    "name": "All Over the Pan",
+    "text": "From 30% health: Damage dealt increases by 9% every turn, up to 54%."
    }
   ]
  },
@@ -9761,6 +10309,40 @@
     "name": "No Quarter",
     "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Captain's Cutlass",
+    "text": "Deals 2,423 Shadow damage to one party member."
+   },
+   {
+    "name": "Runs You Through",
+    "text": "Deals 9,318 Shadow damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Salute",
+    "text": "Curse. Deals 1,435 Shadow damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Steady as She Goes",
+    "text": "Increases attack power by 38 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Abandon Ship",
+    "text": "After 2 turns, deals 9,490 Shadow damage shared evenly across the party."
+   },
+   {
+    "name": "Down With Me",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,519 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "No Quarter",
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   },
+   {
+    "name": "Down With the Ship",
+    "text": "Deals 3,615 Frost damage to the most wounded party member and heals Captain Oakes, Still Going Down for the damage dealt."
+   }
   ]
  },
  "Mags Rustbucket, in the Big Suit": {
@@ -9818,6 +10400,40 @@
    {
     "name": "Finders, Keepers",
     "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Lead Boot",
+    "text": "Deals 3,316 Physical damage to one party member."
+   },
+   {
+    "name": "Falls Over on You",
+    "text": "Deals 12,718 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Diver's Knife",
+    "text": "Deals 1,987 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Knocks on the Glass",
+    "text": "Increases attack power by 36 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Lead Boot Coming Down",
+    "text": "Marks the tank and strikes 2 turns later for 10,394 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Bagged",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Mags Rustbucket, in the Big Suit takes 21,806 damage. Deals 2,033 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Finders, Keepers",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   },
+   {
+    "name": "Valve Goes",
+    "text": "After 2 turns, deals 11,298 Fire damage shared evenly across the party."
    }
   ]
  },
@@ -9893,6 +10509,48 @@
     "name": "Mine",
     "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 55% of what's left strikes the whole party as Frost damage."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Cold Slap",
+    "text": "Deals 998 Frost damage to one party member."
+   },
+   {
+    "name": "Pulls You Under",
+    "text": "Deals 3,833 Frost damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Wrings Out Her Hair",
+    "text": "Magic. Deals 594 Frost damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Looks at the Cup",
+    "text": "Increases attack power by 39 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Come Here",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Old Mother Tarn, Who Wants It Back takes 18,399 damage. Deals 2,033 Frost damage to them every turn while held."
+   },
+   {
+    "name": "Cold Water",
+    "text": "Casts for 2 turns, then deals 3,841 Frost damage to every party member. Each time it lands unanswered, Old Mother Tarn, Who Wants It Back deals 9% more damage for the rest of the fight."
+   },
+   {
+    "name": "The River Comes In",
+    "text": "From 40% health: Summons 2 Homeward Drops."
+   },
+   {
+    "name": "Rising",
+    "text": "From 40% health: Damage dealt increases by 7% every turn, up to 42%."
+   },
+   {
+    "name": "Mine",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 55% of what's left strikes the whole party as Frost damage."
+   },
+   {
+    "name": "It Was Hers First",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,971 Frost damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Old Mother Tarn, Who Wants It Back deals 10% more damage for the rest of the fight."
+   }
   ]
  },
  "The First Drop": {
@@ -9955,6 +10613,40 @@
     "name": "Round the World",
     "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,519 Frost damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Nine Thousand Years Old",
+    "text": "Deals 2,745 Frost damage to one party member."
+   },
+   {
+    "name": "Lands on You",
+    "text": "Deals 10,541 Frost damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Very Cold Shoulder",
+    "text": "Magic. Deals 1,633 Frost damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Splash",
+    "text": "Increases attack power by 39 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "All the Way Down",
+    "text": "Marks the tank and strikes 2 turns later for 9,942 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Runs Together",
+    "text": "Magic. Stacks on a party member in the back row: deals 723 Frost damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Round the World",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,519 Frost damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "Straight Down Your Neck",
+    "text": "Magic. Slows the healer: Haste reduced by 55 for 5 turns."
+   }
   ]
  },
  "The Shoal, All Together": {
@@ -10013,6 +10705,144 @@
     "name": "More of Them",
     "text": "Summons 2 Hill Herrings."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Silver Side",
+    "text": "Deals 1,307 Frost damage to one party member."
+   },
+   {
+    "name": "All of Them",
+    "text": "Deals 5,027 Frost damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Ten Thousand Tails",
+    "text": "Magic. Deals 774 Frost damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Swims Through You",
+    "text": "Increases attack power by 38 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Scales in Your Eyes",
+    "text": "Magic. Deals 1,807 Frost damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "More of Them",
+    "text": "Summons 2 Hill Herrings."
+   },
+   {
+    "name": "Turns All at Once",
+    "text": "For 2 turns, every offensive spell cast at The Shoal, All Together deals 3,615 Arcane damage back to its caster."
+   }
+  ]
+ },
+ "The Toastmaster, Glass Raised": {
+  "mythic": [
+   {
+    "name": "Taps His Glass",
+    "text": "Deals 3,011 Physical damage to one party member."
+   },
+   {
+    "name": "Unaccustomed as He Is",
+    "text": "Deals 7,950 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Tells That Story",
+    "text": "Deals 11,738 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Has Everybody on Their Feet",
+    "text": "Deals 3,682 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Loses His Place Mends",
+    "text": "Heals an ally for 431. Cooldown: 6 turns."
+   },
+   {
+    "name": "Raises It Higher",
+    "text": "Deals 6,503 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Loses His Place",
+    "text": "Deals 18,060 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "He's Been Meaning to Finish",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "To Absent Friends",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 6,213 Arcane damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the Toastmaster, Glass Raised deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Do Sit Down",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   },
+   {
+    "name": "On, and On, and On",
+    "text": "Casts for 2 turns, then deals 5,083 Arcane damage to every party member. Each time it lands unanswered, the Toastmaster, Glass Raised deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Bubbles Up Your Nose",
+    "text": "Magic. Stacks on a party member in the back row: deals 1,016 Frost damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   }
+  ]
+ },
+ "The Last Drop, Hanging On": {
+  "mythic": [
+   {
+    "name": "Trembles",
+    "text": "Deals 1,572 Physical damage to one party member."
+   },
+   {
+    "name": "Lets Go With One Hand",
+    "text": "Deals 4,151 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Heavier Than It Looks",
+    "text": "Deals 6,129 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Swings Over You",
+    "text": "Deals 1,922 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Hangs On, Hard",
+    "text": "Deals 3,301 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Catches the Light",
+    "text": "Deals 3,677 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Hangs On",
+    "text": "Deals 9,430 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "It's a Long Way Down When You're Small",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Swings Right Over You",
+    "text": "After 2 turns, deals 7,388 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "Drawn In",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 28% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Frost damage. Each time it lands unanswered, the Last Drop, Hanging On deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Weight of It",
+    "text": "Marks the tank and strikes 2 turns later for 7,093 Frost damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, the Last Drop, Hanging On deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Rings on the Water",
+    "text": "From 65% health: Summons 2 Ripples, Going In."
+   },
+   {
+    "name": "Letting Go",
+    "text": "From 30% health: Damage dealt increases by 9% every turn, up to 54%."
+   }
   ]
  },
  "Vel'dran the Unwaking": {
@@ -10066,6 +10896,308 @@
    {
     "name": "Wake Screaming",
     "text": "Deals 1,146 Magic damage to one party member. Cooldown: 4 turns."
+   }
+  ]
+ },
+ "The Breath That Blew It": {
+  "normal": [
+   {
+    "name": "Fills Its Cheeks",
+    "text": "Deals 274 Nature damage to one party member."
+   },
+   {
+    "name": "Blows",
+    "text": "Deals 1,054 Nature damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "One O'Clock",
+    "text": "Poison. Deals 164 Nature damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Two O'Clock",
+    "text": "Increases attack power by 41 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "One Big Puff",
+    "text": "After 2 turns, deals 3,186 Nature damage shared evenly across the party."
+   },
+   {
+    "name": "What's the Time",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 1,737 Nature damage to them, and 30% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "Fluff in Your Eyes",
+    "text": "Poison. Slows the healer: Haste reduced by 35 for 3 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Fills Its Cheeks",
+    "text": "Deals 1,905 Nature damage to one party member."
+   },
+   {
+    "name": "Blows",
+    "text": "Deals 7,326 Nature damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "One O'Clock",
+    "text": "Poison. Deals 1,140 Nature damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Two O'Clock",
+    "text": "Increases attack power by 41 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "One Big Puff",
+    "text": "After 2 turns, deals 7,682 Nature damage shared evenly across the party."
+   },
+   {
+    "name": "What's the Time",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,519 Nature damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "Fluff in Your Eyes",
+    "text": "Poison. Slows the healer: Haste reduced by 50 for 4 turns."
+   }
+  ]
+ },
+ "The Small Print": {
+  "normal": [
+   {
+    "name": "Subject to Availability",
+    "text": "Deals 259 Shadow damage to one party member."
+   },
+   {
+    "name": "Clause Nineteen",
+    "text": "Deals 996 Shadow damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "See Overleaf",
+    "text": "Curse. Deals 153 Shadow damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "You Did Sign It",
+    "text": "Increases attack power by 39 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Read It Out in Full",
+    "text": "Casts for 2 turns, then deals 828 Shadow damage to every party member. Each time it lands unanswered, the Small Print deals 2% more damage for the rest of the fight."
+   },
+   {
+    "name": "Signed and Dated",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 1,104 Shadow damage to them, and 15% of that to everyone else in their row. Halved if they're braced."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Subject to Availability",
+    "text": "Deals 2,032 Shadow damage to one party member."
+   },
+   {
+    "name": "Clause Nineteen",
+    "text": "Deals 7,803 Shadow damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "See Overleaf",
+    "text": "Curse. Deals 1,209 Shadow damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "You Did Sign It",
+    "text": "Increases attack power by 39 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Read It Out in Full",
+    "text": "Casts for 2 turns, then deals 3,841 Shadow damage to every party member. Each time it lands unanswered, the Small Print deals 9% more damage for the rest of the fight."
+   },
+   {
+    "name": "Signed and Dated",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,519 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "Null and Void",
+    "text": "For 2 turns, every offensive spell cast at The Small Print deals 1,807 Arcane damage back to its caster."
+   }
+  ]
+ },
+ "The Wish With No Penny": {
+  "normal": [
+   {
+    "name": "Whose Are You",
+    "text": "Deals 251 Arcane damage to one party member."
+   },
+   {
+    "name": "Comes Down on You",
+    "text": "Deals 968 Arcane damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Holds Its Breath",
+    "text": "Magic. Deals 150 Arcane damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Everybody's Voice at Once",
+    "text": "Increases attack power by 41 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Asks Whose It Is",
+    "text": "Casts for 2 turns, then deals 868 Arcane damage to every party member. Each time it lands unanswered, the Wish With No Penny deals 2% more damage for the rest of the fight."
+   },
+   {
+    "name": "Everybody at Once",
+    "text": "After 2 turns, deals 1,737 Arcane damage shared evenly across the party."
+   },
+   {
+    "name": "Gets Halfway Through",
+    "text": "From 45% health: Summons a Half a Wish."
+   },
+   {
+    "name": "Heavier and Heavier",
+    "text": "From 45% health: Damage dealt increases by 2% every turn, up to 8%."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Whose Are You",
+    "text": "Deals 1,905 Arcane damage to one party member."
+   },
+   {
+    "name": "Comes Down on You",
+    "text": "Deals 7,326 Arcane damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Holds Its Breath",
+    "text": "Magic. Deals 1,140 Arcane damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Everybody's Voice at Once",
+    "text": "Increases attack power by 41 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Asks Whose It Is",
+    "text": "Casts for 2 turns, then deals 3,841 Arcane damage to every party member. Each time it lands unanswered, the Wish With No Penny deals 9% more damage for the rest of the fight."
+   },
+   {
+    "name": "Everybody at Once",
+    "text": "After 2 turns, deals 7,682 Arcane damage shared evenly across the party."
+   },
+   {
+    "name": "Gets Halfway Through",
+    "text": "From 45% health: Summons a Half a Wish."
+   },
+   {
+    "name": "Heavier and Heavier",
+    "text": "From 45% health: Damage dealt increases by 5% every turn, up to 25%."
+   },
+   {
+    "name": "Nobody Would Say",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 42% of what's left strikes the whole party as Arcane damage."
+   }
+  ]
+ },
+ "The Wish to Be Left Alone": {
+  "normal": [
+   {
+    "name": "Pulls the Covers Up",
+    "text": "Deals 268 Physical damage to one party member."
+   },
+   {
+    "name": "Slams the Lid",
+    "text": "Deals 1,031 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "And Shut the Door",
+    "text": "Increases attack power by 39 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Go Away",
+    "text": "After 2 turns, deals 1,657 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "Shuts You In With It",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Wish to Be Left Alone takes 1,142 damage. Deals 386 Shadow damage to them every turn while held."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Pulls the Covers Up",
+    "text": "Deals 2,090 Physical damage to one party member."
+   },
+   {
+    "name": "Slams the Lid",
+    "text": "Deals 8,026 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "And Shut the Door",
+    "text": "Increases attack power by 39 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Go Away",
+    "text": "After 2 turns, deals 7,682 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "Shuts You In With It",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Wish to Be Left Alone takes 17,794 damage. Deals 1,898 Shadow damage to them every turn while held."
+   },
+   {
+    "name": "Under the Covers",
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   }
+  ]
+ },
+ "What They Had Instead of a Pony": {
+  "normal": [
+   {
+    "name": "Wants His Oats",
+    "text": "Deals 258 Physical damage to one party member."
+   },
+   {
+    "name": "Thinks He's a Lap Dog",
+    "text": "Deals 996 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Sits in the Flower Bed",
+    "text": "Deals 153 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Nuzzles",
+    "text": "Increases attack power by 38 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Wants to Be Picked Up",
+    "text": "Marks the tank and strikes 2 turns later for 2,100 Physical damage. If the target isn't braced, 10% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Sees a Butterfly",
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,050 Physical damage to each party member in it."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Wants His Oats",
+    "text": "Deals 2,050 Physical damage to one party member."
+   },
+   {
+    "name": "Thinks He's a Lap Dog",
+    "text": "Deals 7,884 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Sits in the Flower Bed",
+    "text": "Deals 1,214 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Nuzzles",
+    "text": "Increases attack power by 38 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Wants to Be Picked Up",
+    "text": "Marks the tank and strikes 2 turns later for 9,942 Physical damage. If the target isn't braced, 40% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Sees a Butterfly",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,197 Physical damage to each party member in it."
+   },
+   {
+    "name": "Sits on Somebody",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until What They Had Instead of a Pony takes 20,493 damage. Deals 1,898 Physical damage to them every turn while held."
    }
   ]
  },
@@ -12797,6 +13929,44 @@
     "name": "Warlord's Roar",
     "text": "Each rampage opens with a roar: every party member takes 40% more damage while it lasts."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Warlord's Cleave",
+    "text": "Deals 21,463 Physical damage to one party member."
+   },
+   {
+    "name": "Rend Flesh",
+    "text": "Deals 12,902 Physical damage to one party member every turn for 5 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Crushing Blow",
+    "text": "Deals 84,110 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Enrage",
+    "text": "Increases attack power by 28 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Satyr's Curse",
+    "text": "Curse. Deals 23,614 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Skull Crack",
+    "text": "Deals 115,880 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Fel Rampage",
+    "text": "Every 4 turns, rampages for 2 turns: each turn hits a random party member for 2,485 Physical damage. A taunt drags him back."
+   },
+   {
+    "name": "Warlord's Roar",
+    "text": "Each rampage opens with a roar: every party member takes 40% more damage while it lasts."
+   },
+   {
+    "name": "Laughs, and Isn't There",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   }
   ]
  },
  "Void Handmaiden": {
@@ -12855,6 +14025,40 @@
     "name": "Veil of the Void",
     "text": "Each Siphon Hope also veils her in a shield of 13,653 for 3 turns."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Void Lance",
+    "text": "Deals 1,802 Shadow damage to one party member."
+   },
+   {
+    "name": "Enveloping Dark",
+    "text": "Deals 1,085 Shadow damage to one party member every turn for 5 turns. Cooldown: 3 turns."
+   },
+   {
+    "name": "Hollowing Touch",
+    "text": "Deals 7,006 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Void Hunger",
+    "text": "Increases attack power by 29 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Wave of Dread",
+    "text": "Deals 3,075 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Siphon Hope",
+    "text": "Every 4 turns, a 2-turn cast. Deals 1,355 Shadow damage to every party member and heals Void Handmaiden for the damage dealt."
+   },
+   {
+    "name": "Veil of the Void",
+    "text": "Each Siphon Hope also veils her in a shield of 17,749 for 3 turns."
+   },
+   {
+    "name": "Holds the Door for You",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,971 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Void Handmaiden deals 10% more damage for the rest of the fight."
+   }
   ]
  },
  "Doomguard Sentinel": {
@@ -12904,6 +14108,36 @@
    {
     "name": "Infernal Plating",
     "text": "Every 6 turns, plates himself in a shield of 19,008. While it holds, Doomguard Sentinel deals 60% more damage."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Doom Cleave",
+    "text": "Deals 3,015 Fire damage to one party member."
+   },
+   {
+    "name": "Crushing Stomp",
+    "text": "Deals 5,852 Physical damage to one party member. Also reduces the target's agility by 30 for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Searing Blast",
+    "text": "Deals 11,721 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 4 turns."
+   },
+   {
+    "name": "Inferno Surge",
+    "text": "Increases attack power by 29 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Burning Ground",
+    "text": "Every 4 turns, drives his blade into the ground under a row. 1 turn later it burns: 1,129 Fire damage every turn for 2 turns."
+   },
+   {
+    "name": "Infernal Plating",
+    "text": "Every 6 turns, plates himself in a shield of 24,710. While it holds, Doomguard Sentinel deals 60% more damage."
+   },
+   {
+    "name": "Down on One Knee",
+    "text": "Marks the tank and strikes 2 turns later for 10,846 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, Doomguard Sentinel deals 10% more damage for the rest of the fight."
    }
   ]
  },
@@ -12970,6 +14204,44 @@
    {
     "name": "Bark of Ages",
     "text": "While anyone is rooted, Corrupted Ancient heals 4,816 every turn."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Rotting Slam",
+    "text": "Deals 1,499 Physical damage to one party member."
+   },
+   {
+    "name": "Fel Blight",
+    "text": "Deals 902 Nature damage to one party member every turn for 5 turns. Cooldown: 3 turns."
+   },
+   {
+    "name": "Thorned Lash",
+    "text": "Deals 5,844 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Wild Surge",
+    "text": "Increases attack power by 30 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Corrupted's Ward",
+    "text": "Deals 3,824 Physical damage to one party member. Shields Corrupted Ancient for 390 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Thorn Burst",
+    "text": "Deals 2,560 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Choking Roots",
+    "text": "Magic. Every 4 turns, roots a party member other than the tank: stunned for 3 turns."
+   },
+   {
+    "name": "Bark of Ages",
+    "text": "While anyone is rooted, Corrupted Ancient heals 6,261 every turn."
+   },
+   {
+    "name": "Roots Up Your Leg",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Corrupted Ancient takes 20,871 damage. Deals 2,711 Nature damage to them every turn while held."
    }
   ]
  },
@@ -13045,6 +14317,48 @@
     "name": "Overseeing",
     "text": "Each Corrupted Treant alive increases the damage Felguard Overseer deals by 20%."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Overseer's Blade",
+    "text": "Deals 1,813 Physical damage to one party member."
+   },
+   {
+    "name": "Demoralizing Roar",
+    "text": "Deals 3,553 Shadow damage to one party member. Also reduces the target's strength by 30 for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Fel Frenzy",
+    "text": "Deals 4,387 Shadow damage to one party member. Also increases Felguard Overseer's attack power by 42 for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Fel Lash",
+    "text": "Deals 7,135 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Overseer's Wrath",
+    "text": "Increases attack power by 31 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Felguard's Ward",
+    "text": "Absorbs 398 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Call the Treants",
+    "text": "Summons 2 Corrupted Treants, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Mortal Rend",
+    "text": "Every 4 turns, swings at the tank 1 turn later: 2,711 Physical damage and healing taken reduced by 60% for 3 turns. Half damage and no wound if they brace."
+   },
+   {
+    "name": "Overseeing",
+    "text": "Each Corrupted Treant alive increases the damage Felguard Overseer deals by 20%."
+   },
+   {
+    "name": "Same Place Again",
+    "text": "Each use adds a stack to the tank: 14% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Felguard Overseer deals 10% more damage for the rest of the fight."
+   }
   ]
  },
  "Lord Nightmare": {
@@ -13110,6 +14424,152 @@
    {
     "name": "Consuming Dread",
     "text": "Below 25% health, every 3 turns: a 2-turn cast. Deals 3,163 Shadow damage to every party member."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Nightmare Bolt",
+    "text": "Deals 2,404 Shadow damage to one party member."
+   },
+   {
+    "name": "Unmaking",
+    "text": "Deals 9,365 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "The Dream Turns",
+    "text": "Increases attack power by 32 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Nightmare's Ward",
+    "text": "Deals 6,107 Physical damage to one party member. Shields Lord Nightmare for 398 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Call the Revenants",
+    "text": "Summons 2 Buried Revenants, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Eldritch Horror",
+    "text": "Magic. Every 5 turns, a party member other than the tank sees something in his face: stunned for 2 turns."
+   },
+   {
+    "name": "Void Corruption",
+    "text": "Below 60% health, every 3 turns: 271 Shadow damage to every party member every turn for 4 turns."
+   },
+   {
+    "name": "Consuming Dread",
+    "text": "Below 25% health, every 3 turns: a 2-turn cast. Deals 3,163 Shadow damage to every party member."
+   },
+   {
+    "name": "Wakes Everybody Up",
+    "text": "After 2 turns, deals 11,298 Shadow damage shared evenly across the party."
+   }
+  ]
+ },
+ "The One Who Can't Lift It": {
+  "mythic": [
+   {
+    "name": "Spits on His Hands",
+    "text": "Deals 2,477 Physical damage to one party member."
+   },
+   {
+    "name": "Heaves",
+    "text": "Deals 6,541 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Falls Over Backward",
+    "text": "Deals 9,657 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Swings You Instead",
+    "text": "Deals 3,029 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Something Goes in His Back, Hard",
+    "text": "Deals 5,201 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Has Another Go",
+    "text": "Deals 5,350 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Something Goes in His Back",
+    "text": "Deals 14,859 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "His Father Could've Done It",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Drops It on His Foot",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,591 Physical damage to each party member in it."
+   },
+   {
+    "name": "Swings You Round Instead",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The One Who Can't Lift It takes 25,441 damage. Deals 2,795 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Dust in the Eyes",
+    "text": "Poison. Slows the healer: Haste reduced by 55 for 5 turns."
+   },
+   {
+    "name": "Puts His Back Into It",
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   }
+  ]
+ },
+ "The Blow That's Still Falling": {
+  "mythic": [
+   {
+    "name": "Still Coming",
+    "text": "Deals 3,628 Physical damage to one party member."
+   },
+   {
+    "name": "Anger",
+    "text": "Deals 9,579 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "The Whole of the Canyon",
+    "text": "Deals 14,141 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Splits the Ground Again",
+    "text": "Deals 4,436 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "For All of Them, Hard",
+    "text": "Deals 7,617 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Goes Through Mannoroth and Out the Other Side",
+    "text": "Deals 8,484 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "For All of Them",
+    "text": "Deals 21,758 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "He Never Saw It Land",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Still Falling",
+    "text": "Marks the tank and strikes 2 turns later for 13,557 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, the Blow That's Still Falling deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Split to the Haft",
+    "text": "Each use adds a stack to the tank: 14% more damage taken per stack. At 4 stacks it strikes the tank for 7,343 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Blow That's Still Falling deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Other Side of It",
+    "text": "After 2 turns, deals 14,122 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "The Whole Warband",
+    "text": "From 65% health: Summons 2 Shout That Never Landeds."
+   },
+   {
+    "name": "Nearly Down",
+    "text": "From 30% health: Damage dealt increases by 9% every turn, up to 54%."
    }
   ]
  },
@@ -13849,6 +15309,36 @@
     "name": "Drive the Borers",
     "text": "Each Shaft Borer alive increases the damage Tunnelmaster Krrik deals by 15%."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Bore Through",
+    "text": "Deals 9,920 Physical damage to one party member."
+   },
+   {
+    "name": "Tailings Slide",
+    "text": "Deals 6,183 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Bore-Grit",
+    "text": "Deals 3,512 Physical damage to one party member every turn for 3 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Dig Deeper",
+    "text": "Increases attack power by 21 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Into the Bore",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Tunnelmaster Krrik takes 57,814 damage. Deals 5,875 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Drive the Borers",
+    "text": "Each Shaft Borer alive increases the damage Tunnelmaster Krrik deals by 15%."
+   },
+   {
+    "name": "Brings the Roof Along",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,423 Physical damage to each party member in it."
+   }
   ]
  },
  "The Grindstone": {
@@ -13906,6 +15396,40 @@
    {
     "name": "Grinding Plates",
     "text": "Reduces damage taken by 60% for 2 turns."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Millstone Fist",
+    "text": "Deals 9,789 Physical damage to one party member."
+   },
+   {
+    "name": "Grind",
+    "text": "Deals 36,573 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Chaff Burst",
+    "text": "Deals 6,101 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Ground Fine",
+    "text": "Deals 3,465 Physical damage to one party member every turn for 3 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "The Wheel Spins Faster",
+    "text": "Increases attack power by 21 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "The Millrace",
+    "text": "After 2 turns, deals 20,789 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "Grinding Plates",
+    "text": "Reduces damage taken by 60% for 2 turns."
+   },
+   {
+    "name": "Bone Dust",
+    "text": "Disease. Stacks on a party member in the back row: deals 813 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    }
   ]
  },
@@ -13965,6 +15489,40 @@
     "name": "Acid Bath",
     "text": "Poison. Deals 2,033 Nature damage every turn. Each turn it moves to another party member."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Matron's Bite",
+    "text": "Deals 2,336 Nature damage to one party member."
+   },
+   {
+    "name": "Hatch",
+    "text": "Summons a Broodling, up to 3 at once. Cooldown: 5 turns."
+   },
+   {
+    "name": "Ichor Spray",
+    "text": "Deals 1,469 Nature damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Mother's Venom",
+    "text": "Deals 834 Nature damage to one party member every turn for 3 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Matron's Fury",
+    "text": "Increases attack power by 22 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Every Egg Hatches",
+    "text": "Summons 4 Broodlings."
+   },
+   {
+    "name": "Acid Bath",
+    "text": "Poison. Deals 2,033 Nature damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Wrapped for the Little Ones",
+    "text": "Magic. Stuns 1 party member for 1 turn."
+   }
   ]
  },
  "Warden-Captain Orrin Vale, Broodbound": {
@@ -14022,6 +15580,40 @@
    {
     "name": "He Remembers",
     "text": "Marks the tank and strikes 2 turns later for 5,423 Physical damage."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Captain's Blade",
+    "text": "Deals 3,087 Physical damage to one party member."
+   },
+   {
+    "name": "Hold the Line",
+    "text": "Deals 11,563 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Sweep of the Halberd",
+    "text": "Deals 1,930 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Brood-Rot",
+    "text": "Deals 1,068 Nature damage to one party member every turn for 3 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Last of the Watch",
+    "text": "Increases attack power by 23 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Held",
+    "text": "Magic. Stuns 2 party members for 2 turns. Deals 1,355 Physical damage to that row."
+   },
+   {
+    "name": "He Remembers",
+    "text": "Marks the tank and strikes 2 turns later for 5,423 Physical damage."
+   },
+   {
+    "name": "Something in His Voice",
+    "text": "Disease. Slows the healer: Haste reduced by 55 for 5 turns."
    }
   ]
  },
@@ -14097,6 +15689,48 @@
     "name": "Crystal Spray",
     "text": "After 2 turns, deals 16,269 Physical damage shared evenly across the party."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Marrow-Crusted Maw",
+    "text": "Deals 8,681 Physical damage to one party member."
+   },
+   {
+    "name": "Grinding Jaws",
+    "text": "Deals 32,581 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Marrow Spray",
+    "text": "Deals 5,474 Nature damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Crushing Gullet",
+    "text": "Deals 3,029 Physical damage to one party member every turn for 3 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Bottomless Hunger",
+    "text": "Increases attack power by 24 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Swallow Whole",
+    "text": "Marks the tank and strikes 2 turns later for 7,682 Physical damage."
+   },
+   {
+    "name": "Drink the Marrow",
+    "text": "From 60% health: Casts for 2 turns, then heals The Marrowmaw for 28,717."
+   },
+   {
+    "name": "Bite the Marrow",
+    "text": "From 25% health: Damage dealt increases by 14% every turn, up to 98%."
+   },
+   {
+    "name": "Crystal Spray",
+    "text": "After 2 turns, deals 16,269 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "Halfway Down",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Marrowmaw takes 23,930 damage. Deals 2,711 Physical damage to them every turn while held."
+   }
   ]
  },
  "Elder Skrrath, Half-Moulted": {
@@ -14134,6 +15768,136 @@
    {
     "name": "Hard New Shell",
     "text": "For 2 turns, every offensive spell cast at Elder Skrrath, Half-Moulted deals 3,615 Arcane damage back to its caster."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Old Chitin Rake",
+    "text": "Deals 9,477 Physical damage to one party member."
+   },
+   {
+    "name": "Half-Shed Slam",
+    "text": "Deals 36,395 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Shed the Shell",
+    "text": "Marks one row and strikes it 2 turns later, dealing 4,971 Physical damage to each party member in it."
+   },
+   {
+    "name": "Hard New Shell",
+    "text": "For 2 turns, every offensive spell cast at Elder Skrrath, Half-Moulted deals 3,615 Arcane damage back to its caster."
+   },
+   {
+    "name": "The Half That's Still On",
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   }
+  ]
+ },
+ "The Gnawer Who Won't Let Go": {
+  "mythic": [
+   {
+    "name": "Gnaws",
+    "text": "Deals 2,098 Physical damage to one party member."
+   },
+   {
+    "name": "Tugs",
+    "text": "Deals 5,541 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Tugs Harder",
+    "text": "Deals 8,181 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Has You by the Boot",
+    "text": "Deals 2,566 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Wraps Both Arms Round It, Hard",
+    "text": "Deals 4,406 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Growls With Its Mouth Full",
+    "text": "Deals 4,533 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Wraps Both Arms Round It",
+    "text": "Deals 12,588 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "It Was Here First",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Won't Let Go of You, Either",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Gnawer Who Won't Let Go takes 34,532 damage. Deals 2,366 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Shakes Its Head",
+    "text": "Marks the tank and strikes 2 turns later for 9,468 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, the Gnawer Who Won't Let Go deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Bitten to the Bone",
+    "text": "Each use adds a stack to the tank: 14% more damage taken per stack. At 4 stacks it strikes the tank for 5,128 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Gnawer Who Won't Let Go deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Buries You for Later",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   }
+  ]
+ },
+ "The Wish, Nearly Yours": {
+  "mythic": [
+   {
+    "name": "Just as You Said It",
+    "text": "Deals 3,483 Physical damage to one party member."
+   },
+   {
+    "name": "What You Meant",
+    "text": "Deals 9,198 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Not Like That",
+    "text": "Deals 13,579 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Everybody Gets One",
+    "text": "Deals 4,260 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Takes It Back, Hard",
+    "text": "Deals 7,314 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Comes True",
+    "text": "Deals 8,147 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Takes It Back",
+    "text": "Deals 20,893 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "You Should've Been More Careful",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "What You Asked For",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 6,213 Holy damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the Wish, Nearly Yours deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Be Careful",
+    "text": "For 2 turns, every offensive spell cast at The Wish, Nearly Yours deals 4,518 Arcane damage back to its caster."
+   },
+   {
+    "name": "It Came True",
+    "text": "After 2 turns, deals 14,122 Holy damage shared evenly across the party."
+   },
+   {
+    "name": "Everybody Wants One",
+    "text": "From 65% health: Summons 2 Gnawer With a Wishes."
+   },
+   {
+    "name": "Every One of Them",
+    "text": "From 30% health: Damage dealt increases by 9% every turn, up to 54%."
    }
   ]
  },
@@ -25679,6 +27443,52 @@
     "name": "Nobody's Unhappy Here",
     "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 42% of what's left strikes the whole party as Holy damage."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Lovely Warm Hand",
+    "text": "Deals 760 Holy damage to one party member."
+   },
+   {
+    "name": "Not Another Word About It",
+    "text": "Deals 2,919 Holy damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Now, Now",
+    "text": "Magic. Deals 456 Holy damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Let's Look on the Bright Side",
+    "text": "Increases attack power by 70 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Isn't It Lovely",
+    "text": "Casts for 2 turns, then deals 3,841 Holy damage to every party member. Each time it lands unanswered, Director Fayre, Who Only Does Fine deals 9% more damage for the rest of the fight."
+   },
+   {
+    "name": "Sunstroke",
+    "text": "Magic. Stacks on a party member in the back row: deals 768 Fire damage every turn per stack, up to 3 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Holds Both Your Hands",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Director Fayre, Who Only Does Fine takes 16,559 damage. Deals 1,626 Holy damage to them every turn while held."
+   },
+   {
+    "name": "More Sunshine",
+    "text": "From 45% health: Summons 2 Sunbeams, On Duty."
+   },
+   {
+    "name": "Hotter Tomorrow",
+    "text": "From 45% health: Damage dealt increases by 5% every turn, up to 25%."
+   },
+   {
+    "name": "Nobody's Unhappy Here",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 42% of what's left strikes the whole party as Holy damage."
+   },
+   {
+    "name": "Drowsy Afternoon",
+    "text": "Magic. Slows the healer: Haste reduced by 55 for 5 turns."
+   }
   ]
  },
  "Red Sky in the Morning": {
@@ -25740,6 +27550,40 @@
    {
     "name": "Take Warning",
     "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,519 Fire damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "First Light",
+    "text": "Deals 2,706 Fire damage to one party member."
+   },
+   {
+    "name": "Sets Light to the Horizon",
+    "text": "Deals 10,391 Fire damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Shepherd's Warning",
+    "text": "Magic. Deals 1,626 Fire damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "All the Way Across",
+    "text": "Increases attack power by 70 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Right Across the Sky",
+    "text": "After 2 turns, deals 7,682 Fire damage shared evenly across the party."
+   },
+   {
+    "name": "Caught the Sun",
+    "text": "Each use adds a stack to the tank: 11% more damage taken per stack. At 4 stacks it strikes the tank for 5,423 Physical damage, 45% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Red Sky in the Morning deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Take Warning",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,519 Fire damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "Dries You Out",
+    "text": "Deals 3,615 Fire damage to the most wounded party member and heals Red Sky in the Morning for the damage dealt."
    }
   ]
  },
@@ -25807,6 +27651,44 @@
     "name": "Sets In for the Weekend",
     "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 40% of what's left strikes the whole party as Frost damage."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Here",
+    "text": "Deals 1,131 Frost damage to one party member."
+   },
+   {
+    "name": "Heavy at Times",
+    "text": "Deals 4,345 Frost damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "And Over There",
+    "text": "Magic. Deals 676 Frost damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Not Where You Were Looking",
+    "text": "Increases attack power by 67 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Heavy Rain",
+    "text": "Marks one row and strikes it 2 turns later, dealing 4,293 Frost damage to each party member in it."
+   },
+   {
+    "name": "Soaked Through",
+    "text": "Magic. Stacks on a party member in the back row: deals 632 Frost damage every turn per stack, up to 3 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Over There Now",
+    "text": "Summons a Bit of Drizzle."
+   },
+   {
+    "name": "Sets In for the Weekend",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 40% of what's left strikes the whole party as Frost damage."
+   },
+   {
+    "name": "Outlook Poor",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,971 Frost damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Scattered Showers deals 10% more damage for the rest of the fight."
+   }
   ]
  },
  "The Cold Front": {
@@ -25873,6 +27755,44 @@
     "name": "Still Got His Coat On",
     "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Shoulder, Very Cold",
+    "text": "Deals 6,216 Physical damage to one party member."
+   },
+   {
+    "name": "Sits Down on the Whole Valley",
+    "text": "Deals 23,875 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Moves In From the West",
+    "text": "Deals 3,724 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Doesn't Take His Coat Off",
+    "text": "Increases attack power by 69 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Moves In",
+    "text": "Marks the tank and strikes 2 turns later for 9,490 Physical damage. If the target isn't braced, 40% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Chilled to the Bone",
+    "text": "Magic. Slows the healer: Haste reduced by 50 for 4 turns."
+   },
+   {
+    "name": "Wind Chill",
+    "text": "After 2 turns, deals 8,134 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "Still Got His Coat On",
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   },
+   {
+    "name": "Chapped",
+    "text": "Magic. Stacks on a party member in the back row: deals 813 Frost damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   }
   ]
  },
  "The Man Who Said It Wouldn't Rain": {
@@ -25938,6 +27858,152 @@
    {
     "name": "As I Said",
     "text": "For 2 turns, every offensive spell cast at The Man Who Said It Wouldn't Rain deals 1,807 Arcane damage back to its caster."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Pointer",
+    "text": "Deals 3,660 Holy damage to one party member."
+   },
+   {
+    "name": "Turns Over the Chart",
+    "text": "Deals 14,059 Holy damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "As You Can See Here",
+    "text": "Magic. Deals 2,193 Holy damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Taps the Map",
+    "text": "Increases attack power by 69 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "It Won't Rain",
+    "text": "Casts for 2 turns, then deals 3,841 Holy damage to every party member. Each time it lands unanswered, the Man Who Said It Wouldn't Rain deals 9% more damage for the rest of the fight."
+   },
+   {
+    "name": "I'm Never Wrong",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,519 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "Look at the Map",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   },
+   {
+    "name": "As I Said",
+    "text": "For 2 turns, every offensive spell cast at The Man Who Said It Wouldn't Rain deals 1,807 Arcane damage back to its caster."
+   },
+   {
+    "name": "Sweeps the Map Off the Table",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,423 Physical damage to each party member in it."
+   }
+  ]
+ },
+ "The Doorman, Dripping": {
+  "mythic": [
+   {
+    "name": "Takes Your Coat",
+    "text": "Deals 2,257 Physical damage to one party member."
+   },
+   {
+    "name": "Takes Your Hat",
+    "text": "Deals 5,960 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Takes Your Arm",
+    "text": "Deals 8,800 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Shakes It Out Over You",
+    "text": "Deals 2,760 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Opens It Indoors, Hard",
+    "text": "Deals 4,739 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Point of the Umbrella",
+    "text": "Deals 4,875 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Opens It Indoors",
+    "text": "Deals 13,539 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Is Anybody Expecting You",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Point First",
+    "text": "Marks the tank and strikes 2 turns later for 10,184 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, the Doorman, Dripping deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Checks You In",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   },
+   {
+    "name": "Wet Right Through",
+    "text": "Disease. Deals 1,782 Frost damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Have You Wiped Your Feet",
+    "text": "Casts for 2 turns, then deals 3,818 Frost damage to every party member. Each time it lands unanswered, the Doorman, Dripping deals 10% more damage for the rest of the fight."
+   }
+  ]
+ },
+ "The Storm They Filed Away": {
+  "mythic": [
+   {
+    "name": "Filed Under S",
+    "text": "Deals 3,992 Physical damage to one party member."
+   },
+   {
+    "name": "Forked",
+    "text": "Deals 10,540 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Sheet",
+    "text": "Deals 15,561 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "All Nine Years of It",
+    "text": "Deals 4,882 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Gets Under the Canopy, Hard",
+    "text": "Deals 8,381 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Turns You Inside Out",
+    "text": "Deals 9,336 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Gets Under the Canopy",
+    "text": "Deals 23,943 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "It Was Only Ever Going to Pass Over",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Struck Twice",
+    "text": "Marks the tank and strikes 2 turns later for 13,557 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, the Storm They Filed Away deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Under the Wrong Tree",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 6,213 Nature damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the Storm They Filed Away deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Blown Inside Out",
+    "text": "For 2 turns, every offensive spell cast at The Storm They Filed Away deals 4,518 Arcane damage back to its caster."
+   },
+   {
+    "name": "Lets Some of It Out",
+    "text": "From 65% health: Summons 2 Rain Going the Wrong Ways."
+   },
+   {
+    "name": "All Nine Years at Once",
+    "text": "From 30% health: Damage dealt increases by 9% every turn, up to 54%."
    }
   ]
  },
@@ -32861,6 +34927,40 @@
     "name": "Sweep the Watch",
     "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Physical damage to each party member in it."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Turncloak's Glaive",
+    "text": "Deals 3,144 Physical damage to one party member."
+   },
+   {
+    "name": "Fel Oath Kept",
+    "text": "Increases attack power by 110 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Crushing Blow",
+    "text": "Deals 16,977 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Rending Wounds",
+    "text": "Deals 1,233 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Mortal Sweep",
+    "text": "Deals 2,821 Physical damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Hilt to the Jaw",
+    "text": "Marks the tank and strikes 1 turn later for 3,615 Physical damage. Stuns the target for 1 turn."
+   },
+   {
+    "name": "Sweep the Watch",
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Physical damage to each party member in it."
+   },
+   {
+    "name": "Changes Sides Again",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   }
   ]
  },
  "Hold-Warden Gorvash": {
@@ -32931,6 +35031,44 @@
     "name": "Sentence at the Gate",
     "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,779 Shadow damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Hold-Warden Gorvash deals 15% more damage for the rest of the fight."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Warden's Glaive",
+    "text": "Deals 5,154 Physical damage to one party member."
+   },
+   {
+    "name": "Hold the Line",
+    "text": "Deals 13,581 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Sweep the Yard",
+    "text": "Deals 6,292 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Plant the Banner",
+    "text": "Deals 9,277 Physical damage to one party member. Also reduces Hold-Warden Gorvash's physical damage taken by 30% and magic damage taken by 15% for 4 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "The Hold Does Not Fall",
+    "text": "Increases attack power by 132 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Rending Wounds",
+    "text": "Deals 2,027 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Rally to the Banner",
+    "text": "Each Jaedenar Felguard alive reduces the damage Hold-Warden Gorvash takes by 20%."
+   },
+   {
+    "name": "Sentence at the Gate",
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,779 Shadow damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Hold-Warden Gorvash deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "Puts You in the Hold",
+    "text": "Magic. Stuns 1 party member for 1 turn."
+   }
   ]
  },
  "Inquisitor Xel'thas": {
@@ -33000,6 +35138,44 @@
    {
     "name": "Question the Weak",
     "text": "Magic. Stuns 2 party members for 1 turn."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Mind Spike",
+    "text": "Deals 1,208 Shadow damage to one party member. Reflects 12% of shadow damage back at the attacker."
+   },
+   {
+    "name": "Whispers in the Hall",
+    "text": "Deals 1,296 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Ward of the Inquisitor",
+    "text": "Deals 3,074 Physical damage to one party member. Shields Inquisitor Xel'thas for 330 damage. Turns 60% of magic damage taken into a shield. Cooldown: 6 turns."
+   },
+   {
+    "name": "Nothing Left to Hide",
+    "text": "Increases attack power by 132 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Penitent Burst",
+    "text": "Deals 6,523 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Shadow Nova",
+    "text": "Deals 1,844 Shadow damage to every party member. Cooldown: 7 turns."
+   },
+   {
+    "name": "Confession",
+    "text": "Casts at a party member other than the tank for 2 turns, then deals 3,615 Shadow damage. Each time it lands unanswered, Inquisitor Xel'thas deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "Question the Weak",
+    "text": "Magic. Stuns 2 party members for 1 turn."
+   },
+   {
+    "name": "Already Confessed",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,971 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Inquisitor Xel'thas deals 10% more damage for the rest of the fight."
    }
   ]
  },
@@ -33079,6 +35255,48 @@
     "name": "Rain of Shadow",
     "text": "After 2 turns, deals 9,942 Shadow damage shared evenly across the party."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Twin Shadow Bolts",
+    "text": "Deals 1,364 Shadow damage to one party member."
+   },
+   {
+    "name": "Sister's Curse",
+    "text": "Deals 3,602 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Soul Fire",
+    "text": "Deals 5,323 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Drink of the Sister",
+    "text": "Heals an ally for 366. Cooldown: 4 turns."
+   },
+   {
+    "name": "Whispered Agony",
+    "text": "Curse. Deals 1,385 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Bound by Blood",
+    "text": "Increases attack power by 136 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Twin Burst",
+    "text": "Deals 7,372 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Creeping Dread",
+    "text": "Curse. Deals 533 Shadow damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+   },
+   {
+    "name": "Rain of Shadow",
+    "text": "After 2 turns, deals 9,942 Shadow damage shared evenly across the party."
+   },
+   {
+    "name": "Both Talking at Once",
+    "text": "Curse. Slows the healer: Haste reduced by 55 for 5 turns."
+   }
   ]
  },
  "Zeth'rak the Pactbound": {
@@ -33148,6 +35366,44 @@
    {
     "name": "Fel Nova",
     "text": "Marks one row and strikes it 2 turns later, dealing 2,033 Fire damage to each party member in it."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Eredar Blade",
+    "text": "Deals 540 Fire damage to one party member. Reflects 15% of fire melee damage back at the attacker."
+   },
+   {
+    "name": "Felflame",
+    "text": "Deals 1,427 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "The Pact Is Kept",
+    "text": "Deals 2,109 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Pact of Fury",
+    "text": "Increases attack power by 136 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Pactfire",
+    "text": "Deals 2,921 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Lingering Embers",
+    "text": "Magic. Deals 211 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Seize",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Fire damage. Each time it lands unanswered, Zeth'rak the Pactbound deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "Fel Nova",
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,033 Fire damage to each party member in it."
+   },
+   {
+    "name": "Small Print",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,971 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Zeth'rak the Pactbound deals 10% more damage for the rest of the fight."
    }
   ]
  },
@@ -33219,6 +35475,44 @@
     "name": "The Gate Stands Open",
     "text": "For 2 turns, every offensive spell cast at Master Summoner Kaz'reth deals 2,033 Arcane damage back to its caster."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Fel Flame",
+    "text": "Deals 1,590 Fire damage to one party member."
+   },
+   {
+    "name": "Open the Way",
+    "text": "Deals 4,197 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Hellfire Bolt",
+    "text": "Deals 6,203 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Summoning Fire",
+    "text": "Deals 1,945 Fire damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Bind a Voidwalker",
+    "text": "Summons a Bound Voidwalker, up to 1 at once. Cooldown: 6 turns."
+   },
+   {
+    "name": "Lingering Embers",
+    "text": "Magic. Deals 621 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Open a Portal",
+    "text": "Each Jaedenar Imp or Bound Voidwalker alive increases the damage Master Summoner Kaz'reth deals by 12%."
+   },
+   {
+    "name": "The Gate Stands Open",
+    "text": "For 2 turns, every offensive spell cast at Master Summoner Kaz'reth deals 2,033 Arcane damage back to its caster."
+   },
+   {
+    "name": "Calls It by Your Name",
+    "text": "Casts for 2 turns, then deals 4,067 Shadow damage to every party member. Each time it lands unanswered, Master Summoner Kaz'reth deals 10% more damage for the rest of the fight."
+   }
   ]
  },
  "The Entropic Horror": {
@@ -33289,6 +35583,44 @@
     "name": "Unmaking Gaze",
     "text": "Marks a party member other than the tank and strikes 1 turn later for 3,163 Shadow damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, the Entropic Horror deals 12% more damage for the rest of the fight."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Lashing Tendril",
+    "text": "Deals 1,337 Shadow damage to one party member."
+   },
+   {
+    "name": "The Eye Opens",
+    "text": "Deals 5,216 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Entropy",
+    "text": "Deals 1,441 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Everything Comes Apart",
+    "text": "Increases attack power by 136 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Wave of Unmaking",
+    "text": "Deals 2,286 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Creeping Dread",
+    "text": "Curse. Deals 522 Shadow damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+   },
+   {
+    "name": "Unravel",
+    "text": "Magic. Stacks on the tank: each stack increases damage taken by 8%, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Unmaking Gaze",
+    "text": "Marks a party member other than the tank and strikes 1 turn later for 3,163 Shadow damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, the Entropic Horror deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "Unmakes a Bit of You",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 28% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, the Entropic Horror deals 10% more damage for the rest of the fight."
+   }
   ]
  },
  "Doomlord Kazrak": {
@@ -33358,6 +35690,44 @@
    {
     "name": "Fel Firestorm",
     "text": "Marks one row and strikes it 2 turns later, dealing 2,033 Fire damage to each party member in it."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Doom Edge",
+    "text": "Deals 1,409 Fire damage to one party member."
+   },
+   {
+    "name": "Burning Cleave",
+    "text": "Deals 3,719 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Execution of the Legion",
+    "text": "Deals 5,494 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Legion Plate",
+    "text": "Deals 2,535 Physical damage to one party member. Also increases Doomlord Kazrak's armour by 900 for 4 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Doom Comes",
+    "text": "Increases attack power by 140 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Legion Fire",
+    "text": "Deals 2,406 Fire damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Lingering Embers",
+    "text": "Magic. Deals 556 Fire damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+   },
+   {
+    "name": "Fel Firestorm",
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,033 Fire damage to each party member in it."
+   },
+   {
+    "name": "Doom, and Then More Doom",
+    "text": "Each use adds a stack to the tank: 14% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Doomlord Kazrak deals 10% more damage for the rest of the fight."
    }
   ]
  },
@@ -33437,6 +35807,48 @@
     "name": "Drink the Fel",
     "text": "Casts for 2 turns, then heals Grimbark the Chained for 16,734. Each time it lands unanswered, Grimbark the Chained deals 12% more damage for the rest of the fight."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Rotting Bough",
+    "text": "Deals 1,813 Nature damage to one party member. Below 30% health, protects itself."
+   },
+   {
+    "name": "Chain Lash",
+    "text": "Deals 4,785 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Uproot",
+    "text": "Deals 7,069 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "The Chains Break",
+    "text": "Increases attack power by 140 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Fel Sap",
+    "text": "Deals 9,792 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Thunderclap",
+    "text": "Deals 2,769 Nature damage to every party member. Cooldown: 7 turns."
+   },
+   {
+    "name": "Poison Cloud",
+    "text": "Poison. Deals 716 Nature damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+   },
+   {
+    "name": "Fel Spores",
+    "text": "Poison. Stacks on a party member other than the tank: deals 203 Nature damage every turn per stack, up to 3 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Drink the Fel",
+    "text": "Casts for 2 turns, then heals Grimbark the Chained for 21,754. Each time it lands unanswered, Grimbark the Chained deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "Whole Length of the Chain",
+    "text": "Marks one row and strikes it 2 turns later, dealing 5,423 Physical damage to each party member in it."
+   }
   ]
  },
  "Zar'gothrax the Unbound": {
@@ -33507,6 +35919,44 @@
     "name": "Fel Immolation",
     "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Fire damage to each party member in it."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Claws of the Unbound",
+    "text": "Deals 1,243 Fire damage to one party member. Zar'gothrax the Unbound survives the next killing blow."
+   },
+   {
+    "name": "Fel Lash",
+    "text": "Deals 3,282 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Ruin",
+    "text": "Deals 4,848 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Burning Legion",
+    "text": "Deals 1,520 Fire damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Grip of the Nether",
+    "text": "Casts at the healer for 2 turns, then deals 3,163 Shadow damage."
+   },
+   {
+    "name": "Call the Legion",
+    "text": "From 60% health: Each Jaedenar Doomguard alive increases the damage Zar'gothrax the Unbound deals by 25%."
+   },
+   {
+    "name": "Unbound",
+    "text": "From 25% health: Damage dealt increases by 9% every turn, up to 54%."
+   },
+   {
+    "name": "Fel Immolation",
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Fire damage to each party member in it."
+   },
+   {
+    "name": "Never Bound by That, Either",
+    "text": "For 2 turns, every offensive spell cast at Zar'gothrax the Unbound deals 3,615 Arcane damage back to its caster."
+   }
   ]
  },
  "Mor'vash the Gatekeeper": {
@@ -33544,6 +35994,136 @@
    {
     "name": "The Summoning's Mark",
     "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 2,711 Shadow damage to them, and 40% of that to everyone else in their row. Halved if they're braced."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Gatekeeper's Glaive",
+    "text": "Deals 9,031 Physical damage to one party member."
+   },
+   {
+    "name": "Black Gate Slam",
+    "text": "Deals 34,732 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Pact Shield",
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   },
+   {
+    "name": "The Summoning's Mark",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 2,711 Shadow damage to them, and 40% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "Not Tonight",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   }
+  ]
+ },
+ "The Apprentice Who Drew It": {
+  "mythic": [
+   {
+    "name": "Chalk in the Eye",
+    "text": "Deals 2,823 Physical damage to one party member."
+   },
+   {
+    "name": "Looks It Up",
+    "text": "Deals 7,455 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Wrong Page",
+    "text": "Deals 11,007 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Reads It Out Anyway",
+    "text": "Deals 3,453 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Drops the Candle Mends",
+    "text": "Heals an ally for 431. Cooldown: 6 turns."
+   },
+   {
+    "name": "Blames You",
+    "text": "Deals 6,098 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Drops the Candle",
+    "text": "Deals 16,935 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "He's Nearly Sure That It's Five",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Reads It Out",
+    "text": "Casts for 2 turns, then deals 4,774 Shadow damage to every party member. Each time it lands unanswered, the Apprentice Who Drew It deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Rubbed Out",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 5,835 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the Apprentice Who Drew It deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Holds Up the Book",
+    "text": "For 2 turns, every offensive spell cast at The Apprentice Who Drew It deals 4,244 Arcane damage back to its caster."
+   },
+   {
+    "name": "Candle Goes Over",
+    "text": "Marks one row and strikes it 2 turns later, dealing 6,366 Fire damage to each party member in it."
+   }
+  ]
+ },
+ "The One Who Came Instead": {
+  "mythic": [
+   {
+    "name": "Says Your Name Wrong",
+    "text": "Deals 4,580 Physical damage to one party member."
+   },
+   {
+    "name": "Has a Look at You",
+    "text": "Deals 12,092 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Sits Down on It",
+    "text": "Deals 17,853 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Isn't a Demon",
+    "text": "Deals 5,601 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Asks Where the Kitchen Is, Hard",
+    "text": "Deals 9,615 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Doesn't Know What It Is",
+    "text": "Deals 10,711 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Asks Where the Kitchen Is",
+    "text": "Deals 27,469 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Somebody Did Call",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Has a Closer Look",
+    "text": "Marks the tank and strikes 2 turns later for 13,557 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, the One Who Came Instead deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Sits on You",
+    "text": "Magic. Stuns 1 party member for 1 turn."
+   },
+   {
+    "name": "Got Your Name Wrong",
+    "text": "Curse. Slows the healer: Haste reduced by 55 for 5 turns."
+   },
+   {
+    "name": "The Ones They Wanted",
+    "text": "From 65% health: Summons 2 Halfs of an Imp."
+   },
+   {
+    "name": "Wants to Go Home",
+    "text": "From 30% health: Damage dealt increases by 9% every turn, up to 54%."
    }
   ]
  },
@@ -46697,6 +49277,36 @@
     "name": "The Court Is Adjourned",
     "text": "After 10 turns, damage dealt increases by 8% every turn, up to 5 times."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Crowd Pummel",
+    "text": "Deals 5,470 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Furious Anger",
+    "text": "Deals 2,533 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Draining Blow",
+    "text": "Deals 5,598 Shadow damage to one party member. Also reduces the target's stamina by 40 for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Creeping Dread",
+    "text": "Curse. Deals 815 Shadow damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Mighty Blow",
+    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, Magistrate Barthilas deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Court Is Adjourned",
+    "text": "After 10 turns, damage dealt increases by 8% every turn, up to 5 times."
+   },
+   {
+    "name": "Order in Court",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   }
   ]
  },
  "Stonespine": {
@@ -46771,6 +49381,48 @@
     "name": "Crushing Dive",
     "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Physical damage to each party member in it."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Stone Claw",
+    "text": "Deals 7,923 Physical damage to one party member."
+   },
+   {
+    "name": "Stone Skin",
+    "text": "Deals 30,899 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Wing Buffet",
+    "text": "Deals 9,678 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Stone Turns to Fury",
+    "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Rending Wounds",
+    "text": "Deals 3,115 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+   },
+   {
+    "name": "Mortal Sweep",
+    "text": "Deals 7,124 Physical damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
+   },
+   {
+    "name": "Stoneskin",
+    "text": "Reduces damage taken by 70% for 2 turns."
+   },
+   {
+    "name": "Rend",
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,779 Physical damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Stonespine deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "Crushing Dive",
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Physical damage to each party member in it."
+   },
+   {
+    "name": "Comes Down Off the Roof",
+    "text": "After 2 turns, deals 11,298 Physical damage shared evenly across the party."
+   }
   ]
  },
  "Nerub'enkan": {
@@ -46837,6 +49489,44 @@
     "name": "Locust Swarm",
     "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Nature damage to each party member in it."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Crypt Scarabs",
+    "text": "Summons an Undead Scarab, up to 2 at once. Cooldown: 4 turns."
+   },
+   {
+    "name": "Impale",
+    "text": "Deals 9,358 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "The Crypt Lord Burrows",
+    "text": "Increases attack power by 156 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Poison Cloud",
+    "text": "Poison. Deals 612 Nature damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+   },
+   {
+    "name": "Venom Spray",
+    "text": "Deals 1,403 Nature damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
+   },
+   {
+    "name": "The Scarabs Swarm",
+    "text": "Marks the healer and strikes 1 turn later for 4,067 Physical damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, Nerub'enkan deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "Encasing Webs",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Nerub'enkan deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "Locust Swarm",
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Nature damage to each party member in it."
+   },
+   {
+    "name": "Webbed Up to the Elbows",
+    "text": "Poison. Slows the healer: Haste reduced by 55 for 5 turns."
+   }
   ]
  },
  "Baroness Anastari": {
@@ -46902,6 +49592,44 @@
    {
     "name": "Wail of the Lost",
     "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Banshee Wail",
+    "text": "Deals 1,722 Shadow damage to one party member."
+   },
+   {
+    "name": "Silence",
+    "text": "Deals 6,720 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Wail of the Banshee",
+    "text": "Deals 2,107 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "The Baroness Screams",
+    "text": "Increases attack power by 156 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Withering Shriek",
+    "text": "Deals 1,550 Shadow damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
+   },
+   {
+    "name": "Possess",
+    "text": "Magic. Stuns 1 party member for 2 turns."
+   },
+   {
+    "name": "Banshee Curse",
+    "text": "Curse. Stacks on a party member other than the tank: deals 203 Shadow damage every turn per stack, up to 3 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Wail of the Lost",
+    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+   },
+   {
+    "name": "Wears You for a Minute",
+    "text": "Deals 3,615 Shadow damage to the most wounded party member and heals Baroness Anastari for the damage dealt."
    }
   ]
  },
@@ -46993,6 +49721,56 @@
     "name": "Frostbite",
     "text": "Magic. Deals 316 Frost damage every turn. Each turn it moves to another party member."
    }
+  ],
+  "mythic": [
+   {
+    "name": "Frostbolt",
+    "text": "Deals 1,406 Frost damage to one party member."
+   },
+   {
+    "name": "Frost Nova",
+    "text": "Deals 1,721 Frost damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Ice Tomb",
+    "text": "Deals 2,533 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Drain Life",
+    "text": "Deals 4,644 Shadow damage to one party member. Heals Maleki the Pallid for 100% of the damage dealt. Cooldown: 6 turns."
+   },
+   {
+    "name": "Pallid Fury",
+    "text": "Increases attack power by 156 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Shatter",
+    "text": "Deals 7,598 Frost damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Bitter Chill",
+    "text": "Magic. Deals 552 Frost damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+   },
+   {
+    "name": "Shattering Cold",
+    "text": "Deals 1,266 Frost damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
+   },
+   {
+    "name": "Drain Mana",
+    "text": "Casts for 2 turns, then drains 30% of every spellcaster's mana. Each time it lands unanswered, Maleki the Pallid deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "Frostbolt Barrage",
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Frost damage to each party member in it."
+   },
+   {
+    "name": "Frostbite",
+    "text": "Magic. Deals 316 Frost damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Cold All the Way In",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,971 Frost damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Maleki the Pallid deals 10% more damage for the rest of the fight."
+   }
   ]
  },
  "Ramstein the Gorger": {
@@ -47050,6 +49828,40 @@
    {
     "name": "Still Hungry",
     "text": "After 12 turns, damage dealt increases by 8% every turn, up to 5 times."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Trample",
+    "text": "Deals 6,707 Physical damage to one party member."
+   },
+   {
+    "name": "Gorge",
+    "text": "Deals 26,145 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Stomp",
+    "text": "Deals 8,202 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Festering Plague",
+    "text": "Disease. Deals 2,658 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Knockout",
+    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage. Stuns the target for 1 turn."
+   },
+   {
+    "name": "Gorging Trample",
+    "text": "After 2 turns, deals 6,959 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "Still Hungry",
+    "text": "After 12 turns, damage dealt increases by 8% every turn, up to 5 times."
+   },
+   {
+    "name": "Another Mouthful",
+    "text": "Each use adds a stack to the tank: 14% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Ramstein the Gorger deals 10% more damage for the rest of the fight."
    }
   ]
  },
@@ -47116,6 +49928,152 @@
    {
     "name": "The Baron's Last Charge",
     "text": "After 2 turns, deals 7,592 Physical damage shared evenly across the party."
+   }
+  ],
+  "mythic": [
+   {
+    "name": "Runeblade Strike",
+    "text": "Deals 1,650 Shadow damage to one party member."
+   },
+   {
+    "name": "Shadow Bolt",
+    "text": "Deals 2,017 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Unholy Aura",
+    "text": "Deals 891 Shadow damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Mortal Strike",
+    "text": "Marks the tank and strikes 1 turn later for 3,841 Physical damage. The target takes 30% more damage for 3 turns."
+   },
+   {
+    "name": "Raise the Dead",
+    "text": "Each Mindless Undead alive increases the damage Baron Rivendare deals by 12%."
+   },
+   {
+    "name": "Death Pact",
+    "text": "From 60% health: Casts for 2 turns, then heals Baron Rivendare for 26,605."
+   },
+   {
+    "name": "Rivendare's Fury",
+    "text": "From 25% health: Damage dealt increases by 9% every turn, up to 54%."
+   },
+   {
+    "name": "The Baron's Last Charge",
+    "text": "After 2 turns, deals 7,592 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "Turns the Runeblade Flat",
+    "text": "For 2 turns, every offensive spell cast at Baron Rivendare deals 3,615 Arcane damage back to its caster."
+   }
+  ]
+ },
+ "The Lodger, Home Late": {
+  "mythic": [
+   {
+    "name": "Fumbles It",
+    "text": "Deals 2,041 Physical damage to one party member."
+   },
+   {
+    "name": "Falls Up the Step",
+    "text": "Deals 5,389 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Puts a Hand Over Your Mouth",
+    "text": "Deals 7,956 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Shoes in the Other Hand",
+    "text": "Deals 2,496 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Knocks the Vase Off, Hard",
+    "text": "Deals 4,285 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Leans on You",
+    "text": "Deals 4,408 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Knocks the Vase Off",
+    "text": "Deals 12,242 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "She'll Hear You",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Falls Down the Stairs on You",
+    "text": "Marks the tank and strikes 2 turns later for 9,208 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, the Lodger, Home Late deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Finger to His Lips",
+    "text": "Curse. Slows the healer: Haste reduced by 55 for 5 turns."
+   },
+   {
+    "name": "One for the Road",
+    "text": "Casts for 2 turns, then returns to the health it had 3 turns earlier. Each time it lands unanswered, the Lodger, Home Late deals 6% more damage for the rest of the fight."
+   },
+   {
+    "name": "Cabbage and Beer",
+    "text": "Disease. Deals 1,611 Nature damage every turn. Each turn it moves to another party member."
+   }
+  ]
+ },
+ "The Landlady of Stratholme": {
+  "mythic": [
+   {
+    "name": "What Time Do You Call This",
+    "text": "Deals 3,011 Physical damage to one party member."
+   },
+   {
+    "name": "Rent's Due",
+    "text": "Deals 7,950 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Candle in Your Face",
+    "text": "Deals 11,738 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "No Visitors",
+    "text": "Deals 3,682 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Counts the Spoons Mends",
+    "text": "Heals an ally for 431. Cooldown: 6 turns."
+   },
+   {
+    "name": "House Rules",
+    "text": "Deals 7,042 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Counts the Spoons",
+    "text": "Deals 18,060 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "She's Kept Your Dinner",
+    "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Out You Go",
+    "text": "Marks the tank and strikes 2 turns later for 13,557 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, the Landlady of Stratholme deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Rent's Due Friday",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 6,213 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the Landlady of Stratholme deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Sent to Your Room",
+    "text": "Magic. Stuns 1 party member for 1 turn."
+   },
+   {
+    "name": "Everybody Up",
+    "text": "From 65% health: Summons 2 Tenants, Three Months Behind."
+   },
+   {
+    "name": "Lights Out",
+    "text": "From 30% health: Damage dealt increases by 9% every turn, up to 54%."
    }
   ]
  },

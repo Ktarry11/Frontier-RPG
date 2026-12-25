@@ -9,6 +9,7 @@
     "The Postmaster General": "hb_hat_with_nobody_in_it",
     "Old Mother Tarn, Who Wants It Back": "hb_cup_on_a_chain",
     "The Big One, Listening": "hb_second_to_last_note",
+    "The Wish With No Penny": "hb_a_penny_of_your_own",
     "The Front Tree, Holding On": "hb_branch_hed_have_given_you",
     "The Long Shadow, Getting Up": "hb_needle_for_a_very_large_coat",
     "Director Fayre, Who Only Does Fine": "hb_pen_she_wouldnt_put_down",
@@ -7048,6 +7049,34 @@
       "attack_speed": 2.0,
       "block_value": 0,
       "heroic_only": "The Big One, Listening",
+      "bound": true
+    },
+    "hb_a_penny_of_your_own": {
+      "name": "A Penny of Your Own",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 56
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 21706,
+      "flavor_text": "It grants wishes. You do have to hit somebody with it quite hard.",
+      "identity": "high_healer",
+      "icon_id": "gear_epic_a_penny_of_your_own",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "heroic_only": "The Wish With No Penny",
       "bound": true
     },
     "hb_branch_hed_have_given_you": {

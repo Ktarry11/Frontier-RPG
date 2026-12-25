@@ -177,6 +177,12 @@
        "continent": "kalimdor"
       },
       {
+       "to": "The Falling Star",
+       "x": 102,
+       "y": 132,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Northern Barrens",
        "x": 110,
        "y": 195,
@@ -892,6 +898,12 @@
       }
      ],
      "next": [
+      {
+       "to": "The Penny",
+       "x": 94,
+       "y": 58,
+       "continent": "kalimdor"
+      },
       {
        "to": "The Aspen Wilderness",
        "x": 140,
@@ -2074,6 +2086,74 @@
       }
      ],
      "next": []
+    },
+    "The Penny": {
+     "w": 220,
+     "h": 212,
+     "levels": [
+      20,
+      23
+     ],
+     "thumb": "the_penny.png",
+     "ways": [
+      {
+       "to": "The Bucket",
+       "x": 176,
+       "y": 66,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Falling Star",
+       "x": 110,
+       "y": 12,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Southern Barrens",
+       "x": 110,
+       "y": 200,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "The Falling Star": {
+     "w": 224,
+     "h": 212,
+     "levels": [
+      22,
+      25
+     ],
+     "thumb": "the_falling_star.png",
+     "ways": [
+      {
+       "to": "The Dandelion",
+       "x": 72,
+       "y": 96,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Birthday",
+       "x": 204,
+       "y": 104,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Ashenvale East",
+       "x": 36,
+       "y": 184,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Penny",
+       "x": 204,
+       "y": 20,
+       "continent": "kalimdor"
+      }
+     ]
     }
    }
   },
@@ -6578,6 +6658,18 @@
    "y": 50,
    "continent": "caelora"
   },
+  "The Dandelion": {
+   "zone": "The Falling Star",
+   "x": 72,
+   "y": 96,
+   "continent": "kalimdor"
+  },
+  "The Birthday": {
+   "zone": "The Falling Star",
+   "x": 204,
+   "y": 104,
+   "continent": "kalimdor"
+  },
   "Feathermoon Stronghold": {
    "zone": "The Forgotten Coast",
    "x": 62,
@@ -6787,6 +6879,12 @@
    "x": 152,
    "y": 68,
    "continent": "caelora"
+  },
+  "The Bucket": {
+   "zone": "The Penny",
+   "x": 176,
+   "y": 66,
+   "continent": "kalimdor"
   },
   "The Paupers' Vault": {
    "zone": "The Quiet Kingdom",
@@ -7598,6 +7696,12 @@
    "y": 66,
    "continent": "caelora"
   },
+  "The Marrow Shaft: The Wishbone": {
+   "zone": "The Rootdark",
+   "x": 108,
+   "y": 12,
+   "continent": "caelora"
+  },
   "The Lapidary: The Flawed Stone": {
    "zone": "The South Shardcut",
    "x": 110,
@@ -7615,6 +7719,18 @@
    "x": 100,
    "y": 200,
    "continent": "caelora"
+  },
+  "Jaedenar: The One They Got Wrong": {
+   "zone": "North Felwood",
+   "x": 19,
+   "y": 106,
+   "continent": "kalimdor"
+  },
+  "Grom's Rest: Where It Landed": {
+   "zone": "Ashenvale East",
+   "x": 165,
+   "y": 175,
+   "continent": "kalimdor"
   },
   "The Hour That Stuck: Half Past": {
    "zone": "The Stopped Sea",
@@ -7940,6 +8056,12 @@
    "y": 5,
    "continent": "eastern_kingdoms"
   },
+  "Stratholme: The Latchkey": {
+   "zone": "Eastern Plaguelands West",
+   "x": 88,
+   "y": 5,
+   "continent": "eastern_kingdoms"
+  },
   "Hearthglen: Mardenholde Keep": {
    "zone": "Western Plaguelands North",
    "x": 100,
@@ -7992,6 +8114,30 @@
    "zone": "The Dark Quarter",
    "x": 24,
    "y": 146,
+   "continent": "eastern_kingdoms"
+  },
+  "The House That Stayed: The Good Kettle": {
+   "zone": "The Winter Ground",
+   "x": 104,
+   "y": 24,
+   "continent": "eastern_kingdoms"
+  },
+  "The Office of Tomorrow's Weather: The Umbrella Stand": {
+   "zone": "The Thunderhead",
+   "x": 108,
+   "y": 18,
+   "continent": "caelora"
+  },
+  "The Clutch: Sunny Side": {
+   "zone": "The Open Cage",
+   "x": 104,
+   "y": 68,
+   "continent": "caelora"
+  },
+  "The First Cup: The Last Drop": {
+   "zone": "The Headwaters",
+   "x": 112,
+   "y": 12,
    "continent": "eastern_kingdoms"
   },
   "The Foundations: The Deep Moorings": {

@@ -224,7 +224,7 @@ QUESTS = [
       "There's a man at the well who'd want to help. I'm too proud to ask. Would you carry him down there? Mind the wind. I know that there isn't any. You'd better mind it anyway.",
       [deliver("slkq_bernard", "Carry Bernard down to Well-Keeper Adair Moss, in Slackwater")],
       "He likes to be under your chin. He'll go to sleep.",
-      "Is that a sheep? It's a very small one, and it's got a look of... that's never Bernard! I rode on him at the fair!\n\nIt's not a man, by the way. She always says that. She's never once looked up when she's been in, she's too shy. Give him here. He can have the drips off the bucket. There's always a few drips. I can't very well write those down.",
+      "Is that a sheep? It's a very small one, and it's got a look of... that's never Bernard! I rode on him at the fair!\n\nIt's not a man, by the way. She always says that. She's never looked up when she's been in, she's too shy. Give him here. He can have the drips off the bucket. There's always a few drips. I can't very well write those down.",
       T, turn_in_npc_id=ADAIR, grant_items=carry("slkq_bernard", "Bernard", "He's about as big as a loaf. He's trying to knock you over.")),
     Q("slk_ring_them_in", "Ring Them In", TACITUS, "Fog-Bell", 42, 45,
       "I've got six bells, and I ring each of them on the hour. That's the rule. If you can't see the land, then you've got to be able to hear it. There were four boats out when it went. They'll have gone down with it. They're all right, I should think, it's soft, but they'll be sitting on the bottom of the sky somewhere with no idea which way is up. I've been ringing for nine days. "

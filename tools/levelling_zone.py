@@ -179,6 +179,10 @@ def people(D):
     taken = {r["name"] for r in vd if r["vendor_id"] not in everybody} | {r["name"] for r in ad if r["npc_id"] not in everybody}
     bad += [f"{v[0]} is already somebody" for v in everybody.values() if v[0] in taken]
     bad += [f"two people are called {n}" for n, c in Counter(v[0] for v in everybody.values()).items() if c > 1]
+    # an id that somebody in another town has already got would quietly take over their record (25 Dec 2026: Steamwheedle's innkeeper, smith and doctor)
+    homes = {k: zone_key(T["map"].NAME) for T in towns for k in {**T["vendors"], **T["people"]}}
+    homes.update({k: v[0] for k, v in D.ELSEWHERE.items()})
+    bad += [f"{i} is {r['name']}'s id in {r['zone']}" for r, i in [(r, r["vendor_id"]) for r in vd] + [(r, r["npc_id"]) for r in ad] if i in homes and r["zone"] != homes[i]]
     goods = {c.get("consumable_id") for v in BS.load("data/consumables/consumable_types.json").values() if isinstance(v, list) for c in v}
     sold = {s for v in vd if v["vendor_id"] not in everybody for s in v.get("sells") or []}
     bad += [f"{k} sells {s}, which nobody else does" for T in towns for k, v in T["vendors"].items() for s in v[7] if s not in goods and s not in sold]

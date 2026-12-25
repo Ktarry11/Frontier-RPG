@@ -107,7 +107,8 @@ DUNGEONS = [
     "Stratholme: The Toy Shop", "Ambermill Tower: The Hat", "Vorgrun Hall: The First Snowflake", "Maraudon: The Broken Heart",
     "The Lapidary: The Flawed Stone", "The Dead Letter Office: Return to Sender", "The Eldest Sequoia: The Acorn", "The Foundations: The Other Light",
     "Scarlet Monastery: The Banned Shelf", "The Oubliette: The Tip of the Tongue", "Dire Maul: The Topiary", "Khaz Varun: The Cradle", "The Drover's Boot: The Other Sock", "Scarlet Monastery: The Empty Helm", "The Admiralty Yards: The Anchor That Went Up", "Maraudon: The Last Vintage",
-    "The Cabinet of Stars: The Night Off", "The Mother Vein: The Other Miner", "The Exclusion Zone: The Fourth Reactor", "Hearthglen: The Vigil",
+    "The Cabinet of Stars: The Night Off", "The Mother Vein: The Other Miner", "The Exclusion Zone: The Fourth Reactor", "Hearthglen: The Vigil", "The House That Stayed: The Good Kettle", "The Office of Tomorrow's Weather: The Umbrella Stand", "The Clutch: Sunny Side", "Jaedenar: The One They Got Wrong",
+    "The Marrow Shaft: The Wishbone", "Stratholme: The Latchkey", "Grom's Rest: Where It Landed", "The First Cup: The Last Drop",
     # the Unwound Hours' five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
     "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Hour That Stuck", "The Makers' Yard",
     "The Festival House", "The Ninth Generation", "The Old Drag: The First Camp", "The Old Drag",

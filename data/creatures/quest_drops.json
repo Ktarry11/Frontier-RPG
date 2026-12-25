@@ -13514,7 +13514,7 @@
     ],
     "Hush-Boy Wrecker": [
       {
-        "item_id": "stwq_plug",
+        "item_id": "wavq_plug",
         "name": "Pair of Nibs's Earplugs",
         "category": "quest",
         "description": "They've got a little gold 'N' stamped on the ends.",
@@ -13523,7 +13523,7 @@
     ],
     "Hush-Boy Diver": [
       {
-        "item_id": "stwq_wire",
+        "item_id": "wavq_wire",
         "name": "Pair of Wire Cutters",
         "category": "quest",
         "description": "They're far too small for wire. They're about right for a string.",
@@ -13532,7 +13532,7 @@
     ],
     "Tide-Hound Off the Lead": [
       {
-        "item_id": "stwq_collar",
+        "item_id": "wavq_collar",
         "name": "Gold Collar With a Wave on It",
         "category": "quest",
         "description": "It's got a ring on it for a lead, and the ring's been bitten through.",
@@ -13541,19 +13541,63 @@
     ],
     "Sailor With His Foot on the Rail": [
       {
-        "item_id": "stwq_button",
+        "item_id": "wavq_button",
         "name": "Brass Button, Still Shiny",
         "category": "quest",
         "description": "It hasn't had the time to go green.",
         "chance": 0.75
       },
       {
-        "item_id": "stwq_seat",
+        "item_id": "wavq_seat",
         "name": "Place Card for a Wedding",
         "category": "quest",
         "description": "It says 'Mr. Orrin's Side'. It's been in somebody's top pocket for sixty years, and it's still got a crease down the middle.",
         "chance": 0.25,
-        "starts_quest_id": "stw_his_side"
+        "starts_quest_id": "wav_his_side"
+      }
+    ],
+    "Wants His Penny Back": [
+      {
+        "item_id": "wshq_sack",
+        "name": "Sack of Other People's Pennies",
+        "category": "quest",
+        "description": "They've all been wished on. You can feel them, all pulling in different directions.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "wshq_iou",
+        "name": "Very Old Penny, With a Hole in It",
+        "category": "quest",
+        "description": "Somebody's made the hole with a nail. There's a bit of blue wool still through it.",
+        "chance": 0.25,
+        "starts_quest_id": "wsh_blue_wool"
+      }
+    ],
+    "Nearly a Pony": [
+      {
+        "item_id": "wshq_ribbon",
+        "name": "Ribbon Meant for a Pony",
+        "category": "quest",
+        "description": "It's pink, and it's been tied in the best bow that anybody could manage.",
+        "chance": 0.75
+      }
+    ],
+    "Hired to Fetch It Back": [
+      {
+        "item_id": "wshq_bill",
+        "name": "Bill for One Wish, Returned",
+        "category": "quest",
+        "description": "It's got a stamp on it, and the stamp says 'UNSATISFACTORY'.",
+        "chance": 0.75
+      }
+    ],
+    "Said It in Anger": [
+      {
+        "item_id": "wshq_word",
+        "name": "Word That Somebody Didn't Mean",
+        "category": "quest",
+        "description": "It's still hot. You'd better not read it out.",
+        "chance": 0.75
       }
     ],
     "Haldarr Felsworn": [

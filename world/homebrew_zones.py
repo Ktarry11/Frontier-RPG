@@ -84,6 +84,13 @@ ZONES = {
                ("Arathi East", (86, 24), (86, 27), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Standing Sea", (212, 161)),
                ("Under the Wave", (110, 6), (110, 13), "", (1, 1), "The Standing Sea", (17, 169))],
         biome="coastal", backgrounds={"Under the Wave": "coast", "The Standing Sea": "cv_stopped_sea", "The Big One": "cv_stopped_sea", "The Big Drum": "cb_cistern_grotto", "The Squeezebox": "drowned_seep"}, effects="STANDING_SEA"),
+    # the bottom of every well (docs/wishing_well_brief.md)
+    "The Wishing Well": dict(
+        open={"The Penny": "handbuilt_home_the_penny", "The Falling Star": "handbuilt_home_falling_star"}, deeps="handbuilt_home_wishing_well_deeps", dungeon=("The Dandelion",),
+        doors=[("Southern Barrens", (94, 58), (94, 61), "cave_entrances/ent_exit_wishing_well", (6, 6), "The Penny", (110, 192)),
+               ("Ashenvale East", (102, 132), (102, 135), "cave_entrances/ent_exit_wishing_well", (6, 6), "The Falling Star", (43, 180)),
+               ("The Penny", (110, 12), (110, 19), "", (1, 1), "The Falling Star", (203, 28))],
+        biome="mythical_forest", backgrounds={"The Penny": "mossy_forest", "The Falling Star": "mg_the_full", "The Dandelion": "mg_empty_glade", "The Bucket": "cb_cistern_grotto", "The Birthday": "cb_lenswold"}, effects="WISHING_WELL"),
 }
 
 

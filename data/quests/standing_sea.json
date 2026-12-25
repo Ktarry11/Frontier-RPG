@@ -1,9 +1,9 @@
 {
   "quests": [
     {
-      "quest_id": "stw_dont_stop",
+      "quest_id": "wav_dont_stop",
       "title": "Don't Stop",
-      "giver_npc_id": "stw_gate",
+      "giver_npc_id": "wav_gate",
       "zone": "under_the_wave",
       "level_min": 34,
       "level_max": 36,
@@ -11,19 +11,19 @@
       "objectives": [
         {
           "type": "deliver",
-          "target": "stwq_rosin",
+          "target": "wavq_rosin",
           "count": 1,
           "label": "Take the rosin to Elspeth Rook, in Friday"
         }
       ],
       "accept_text": "It's straight on up the road. Don't whistle anything else, it's got very good ears.",
       "turn_in_text": "Put it on the bench there, love, I can't stop. No, I can do this and talk. I can do it and sleep.\n\nThat's much better, that's got some bite in it. Did you see its face, just then? You wouldn't have. You get to know them.\n\nI'm glad that somebody's come. I didn't want to say anything in front of the others.",
-      "next_quest_id": "stw_ninety_minutes",
-      "turn_in_npc_id": "stw_fiddle",
+      "next_quest_id": "wav_ninety_minutes",
+      "turn_in_npc_id": "wav_fiddle",
       "grant_items": {
         "on_accept": [
           {
-            "item_id": "stwq_rosin",
+            "item_id": "wavq_rosin",
             "name": "Tin of Rosin",
             "description": "It smells of pine. It says 'For Weddings' on the lid.",
             "count": 1
@@ -101,9 +101,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_ninety_minutes",
+      "quest_id": "wav_ninety_minutes",
       "title": "Ninety Minutes",
-      "giver_npc_id": "stw_fiddle",
+      "giver_npc_id": "wav_fiddle",
       "zone": "under_the_wave",
       "level_min": 34,
       "level_max": 36,
@@ -124,9 +124,9 @@
       ],
       "accept_text": "If you catch yourself humming it then don't worry. You'll do that for the rest of your life.",
       "turn_in_text": "Oh, that's lovely. I could hear the back row.\n\nCome here, and don't look up. Look at my feet. There's a drip.\n\nThere's never been a drip. It landed right there on the Tuesday, and there was another one on the Wednesday. I've kept my foot on it. Would you ask Ignatz to go and measure it? Don't let the Mayor hear you.",
-      "next_quest_id": "stw_an_inch",
+      "next_quest_id": "wav_an_inch",
       "requires_quests": [
-        "stw_dont_stop"
+        "wav_dont_stop"
       ],
       "reward_exp": 2180,
       "reward_gold": 8600,
@@ -203,9 +203,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_an_inch",
+      "quest_id": "wav_an_inch",
       "title": "About an Inch",
-      "giver_npc_id": "stw_clock",
+      "giver_npc_id": "wav_clock",
       "zone": "under_the_wave",
       "level_min": 34,
       "level_max": 37,
@@ -246,9 +246,9 @@
       ],
       "accept_text": "Take my hat. It won't help at all, but I'd feel better.",
       "turn_in_text": "The chair was in the shade?\n\nI chose that spot for the sun. That's not an inch, then. That's more like four feet.\n\nIt's leaning in. It's been as still as a church for sixty years, and it's leaning in. You mustn't tell anybody! No, that's wrong, you must tell somebody. Tell Barnaby, he plays the squeezebox. He'll know if it's something that we've done.",
-      "next_quest_id": "stw_the_bit_you_leave_out",
+      "next_quest_id": "wav_the_bit_you_leave_out",
       "requires_quests": [
-        "stw_ninety_minutes"
+        "wav_ninety_minutes"
       ],
       "reward_exp": 2240,
       "reward_gold": 8850,
@@ -320,9 +320,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_the_bit_you_leave_out",
+      "quest_id": "wav_the_bit_you_leave_out",
       "title": "The Bit You Leave Out",
-      "giver_npc_id": "stw_squeeze",
+      "giver_npc_id": "wav_squeeze",
       "zone": "under_the_wave",
       "level_min": 34,
       "level_max": 37,
@@ -337,9 +337,9 @@
       ],
       "accept_text": "Take as long as you want. You can't say that we'll run out of it.",
       "turn_in_text": "I shouldn't have told you that. We don't talk about the end. There was a lad who whistled it, in my dad's time, he'd found the sheet, and they put him on a boat.\n\nBut it'd make sense. You'd lean in, wouldn't you? If somebody'd been telling you a story for sixty years, and they kept on stopping at 'And then'?\n\nYou'd best not say it to Elspeth yet. Let's find out for certain. There's folk who live up there on it, and they'd know if it's got a temper.",
-      "next_quest_id": "stw_up_the_side",
+      "next_quest_id": "wav_up_the_side",
       "requires_quests": [
-        "stw_an_inch"
+        "wav_an_inch"
       ],
       "reward_exp": 2240,
       "reward_gold": 8850,
@@ -411,9 +411,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_up_the_side",
+      "quest_id": "wav_up_the_side",
       "title": "Up the Side",
-      "giver_npc_id": "stw_squeeze",
+      "giver_npc_id": "wav_squeeze",
       "zone": "under_the_wave",
       "level_min": 35,
       "level_max": 38,
@@ -421,19 +421,19 @@
       "objectives": [
         {
           "type": "deliver",
-          "target": "stwq_part",
+          "target": "wavq_part",
           "count": 1,
           "label": "Take the squeezebox part up to Britta Holm, at Dry Dock on the Standing Sea"
         }
       ],
       "accept_text": "It gives a bit when you walk on it. You'll feel sick, and then you'll feel marvelous.",
       "turn_in_text": "That's Barnaby's writing. He's put 'Not too fast' on it. He always does.\n\nWhat have I seen? I've seen it breathe. I was sat right here with a cup of tea, and the whole deck went up about an inch, and it came down again. I thought it was me.\n\nIt isn't the only thing that's woken up, either. You see those sharks? They've been stuck in there since before I was born, and I used to hang my washing on one.",
-      "next_quest_id": "stw_washing_line",
-      "turn_in_npc_id": "stw_salvor",
+      "next_quest_id": "wav_washing_line",
+      "turn_in_npc_id": "wav_salvor",
       "grant_items": {
         "on_accept": [
           {
-            "item_id": "stwq_part",
+            "item_id": "wavq_part",
             "name": "Squeezebox Part",
             "description": "It says 'Repeat' at the bottom of the page. Somebody's gone over it in ink a good many times.",
             "count": 1
@@ -441,7 +441,7 @@
         ]
       },
       "requires_quests": [
-        "stw_the_bit_you_leave_out"
+        "wav_the_bit_you_leave_out"
       ],
       "reward_exp": 2300,
       "reward_gold": 9100,
@@ -514,9 +514,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_washing_line",
+      "quest_id": "wav_washing_line",
       "title": "Somewhere to Hang the Washing",
-      "giver_npc_id": "stw_salvor",
+      "giver_npc_id": "wav_salvor",
       "zone": "standing_sea",
       "level_min": 36,
       "level_max": 38,
@@ -537,9 +537,9 @@
       ],
       "accept_text": "Stay on their right. They're not used to it.",
       "turn_in_text": "Good, that's good. I've got my line back up. I've had to use an anchor.\n\nThere's something that I didn't tell you, because you'd only just got here. We aren't the only people on this wave. There's another lot, and they came up from the other side, and they've all got wax in their ears.\n\nI couldn't think why you'd want wax in your ears. Then I could.",
-      "next_quest_id": "stw_wire_cutters",
+      "next_quest_id": "wav_wire_cutters",
       "requires_quests": [
-        "stw_up_the_side"
+        "wav_up_the_side"
       ],
       "reward_exp": 2300,
       "reward_gold": 9100,
@@ -616,9 +616,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_wire_cutters",
+      "quest_id": "wav_wire_cutters",
       "title": "Too Small for Wire",
-      "giver_npc_id": "stw_salvor",
+      "giver_npc_id": "wav_salvor",
       "zone": "standing_sea",
       "level_min": 36,
       "level_max": 38,
@@ -632,15 +632,15 @@
         },
         {
           "type": "fetch",
-          "target": "stwq_wire",
+          "target": "wavq_wire",
           "count": 4
         }
       ],
       "accept_text": "You can say what you like behind them. They can't hear you. It's quite relaxing.",
       "turn_in_text": "They've all got them. That's what it is, then. They're going to cut her strings, on some dark night, and then stand well back.\n\nThey can't do it if there's nothing to come down. I've been thinking about it. We've been at the edges, all of us, picking at it. Nobody's ever gone right in and looked it in the eye.\n\nThere's a door, up near the top. It isn't a wreck. It just opened. My carpenter's been to the front step, and he came back white.",
-      "next_quest_id": "stw_one_arm_up",
+      "next_quest_id": "wav_one_arm_up",
       "requires_quests": [
-        "stw_washing_line"
+        "wav_washing_line"
       ],
       "reward_exp": 2300,
       "reward_gold": 9100,
@@ -712,9 +712,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_one_arm_up",
+      "quest_id": "wav_one_arm_up",
       "title": "One Arm Up",
-      "giver_npc_id": "stw_carpenter",
+      "giver_npc_id": "wav_carpenter",
       "zone": "standing_sea",
       "level_min": 37,
       "level_max": 39,
@@ -741,9 +741,9 @@
       ],
       "accept_text": "He'll fight you for it. You'd want to, wouldn't you, after all that?",
       "turn_in_text": "He put it down? You saw it come down?\n\nMy grandad was on deck with him. He'd gone below for a biscuit, and he'd got one foot in a lifeboat, and he's the only one who was ever washed up. He could never bear to see anybody put their hand up. Not in a school, not anywhere.\n\nI'll make him a box. I'll make it wide, so that he can have his elbows out.",
-      "next_quest_id": "stw_right_inside",
+      "next_quest_id": "wav_right_inside",
       "requires_quests": [
-        "stw_wire_cutters"
+        "wav_wire_cutters"
       ],
       "reward_exp": 3068,
       "reward_gold": 12155,
@@ -815,9 +815,9 @@
       "gear_reward_rarity": "rare"
     },
     {
-      "quest_id": "stw_right_inside",
+      "quest_id": "wav_right_inside",
       "title": "Look It in the Eye",
-      "giver_npc_id": "stw_salvor",
+      "giver_npc_id": "wav_salvor",
       "zone": "standing_sea",
       "level_min": 37,
       "level_max": 39,
@@ -838,9 +838,9 @@
       ],
       "accept_text": "Don't shout in there. I mean it. I'd hate to think what it'd be like if you shouted.",
       "turn_in_text": "It stopped the moment you did? It just hung there and waited?\n\nIt could've drowned you. It's got the whole sea in it. That was only a flap of the hand, like you'd do if somebody was talking through the good bit.\n\nIt's an ear. I'll say it now. We've been living on the outside of an ear. I think that somebody had better go and tell that old woman who she's been playing to.",
-      "next_quest_id": "stw_what_it_wants",
+      "next_quest_id": "wav_what_it_wants",
       "requires_quests": [
-        "stw_one_arm_up"
+        "wav_one_arm_up"
       ],
       "reward_exp": 3068,
       "reward_gold": 12155,
@@ -916,9 +916,9 @@
       "gear_reward_rarity": "rare"
     },
     {
-      "quest_id": "stw_what_it_wants",
+      "quest_id": "wav_what_it_wants",
       "title": "What It Wants",
-      "giver_npc_id": "stw_fiddle",
+      "giver_npc_id": "wav_fiddle",
       "zone": "under_the_wave",
       "level_min": 37,
       "level_max": 39,
@@ -935,7 +935,7 @@
       "turn_in_text": "All of this time, and it's only a wave who likes music.\n\nI've got the last page here. It was in the tin, with Mother's rings. It's eleven bars. I've never played it out loud, but I run through it every night with my fingers, on the blanket.\n\nBarnaby's got another idea. He says that there's more than the one way to not leave somebody hanging. You'd better hear the two of us, and then you'd better help, because one of us is going to want an arm to lean on.",
       "next_quest_id": null,
       "requires_quests": [
-        "stw_right_inside"
+        "wav_right_inside"
       ],
       "reward_exp": 2360,
       "reward_gold": 9350,
@@ -1007,9 +1007,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_play_the_end",
+      "quest_id": "wav_play_the_end",
       "title": "Eleven Bars",
-      "giver_npc_id": "stw_fiddle",
+      "giver_npc_id": "wav_fiddle",
       "zone": "under_the_wave",
       "level_min": 37,
       "level_max": 39,
@@ -1017,19 +1017,19 @@
       "objectives": [
         {
           "type": "fight",
-          "target": "stw_the_end",
+          "target": "wav_the_end",
           "count": 1,
           "label": "Stand by Elspeth at the High Bout while she plays the end of the tune"
         }
       ],
       "accept_text": "It's this or Barnaby's way, and there's no taking it back. Once it's heard the end, then it's heard it.",
       "turn_in_text": "Listen to that!\n\nNo, have a proper listen. There isn't anything. I've not heard nothing since I was nineteen! There's a bird. There's somebody's shutters.\n\nIt went right round my feet, before it left. It was as warm as a bath. I said, 'You're very welcome.'\n\nAll of those ships are just sitting there on the sand. There's a rowboat, a little one, and there's a boy getting out of it. He's got flowers. Oh, somebody go and fetch my sister.",
-      "next_quest_id": "stw_late",
+      "next_quest_id": "wav_late",
       "requires_quests": [
-        "stw_what_it_wants"
+        "wav_what_it_wants"
       ],
       "excludes_quests": [
-        "stw_give_it_a_part"
+        "wav_give_it_a_part"
       ],
       "reward_exp": 2360,
       "reward_gold": 9350,
@@ -1102,9 +1102,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_give_it_a_part",
+      "quest_id": "wav_give_it_a_part",
       "title": "Give It a Part",
-      "giver_npc_id": "stw_squeeze",
+      "giver_npc_id": "wav_squeeze",
       "zone": "under_the_wave",
       "level_min": 37,
       "level_max": 39,
@@ -1124,12 +1124,12 @@
       ],
       "accept_text": "It's this or Elspeth's way, and there's no doing the both. If it's in the band then it's in the band.",
       "turn_in_text": "Did you feel that? It came up through your boots! That was the sea, that was! It came in on the four!\n\nIt's flat, mind you. It's a good bit flat. I'm not going to be the one who tells it.\n\nElspeth's put her fiddle down. She's put it right down, in the case, and she's shut the lid, and the tune's still going. She looked at it for a while, and then she went and lay down on the grass, and she's snoring.\n\nIt's gone and put one of the boats down on the sand, look. It did it ever so gently. There's a boy getting out of it.",
-      "next_quest_id": "stw_late",
+      "next_quest_id": "wav_late",
       "requires_quests": [
-        "stw_what_it_wants"
+        "wav_what_it_wants"
       ],
       "excludes_quests": [
-        "stw_play_the_end"
+        "wav_play_the_end"
       ],
       "reward_exp": 2360,
       "reward_gold": 9350,
@@ -1202,9 +1202,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_late",
+      "quest_id": "wav_late",
       "title": "Late",
-      "giver_npc_id": "stw_bride",
+      "giver_npc_id": "wav_bride",
       "zone": "under_the_wave",
       "level_min": 37,
       "level_max": 39,
@@ -1219,10 +1219,10 @@
       ],
       "accept_text": "You'll have to be quick. He's stopped to put his boots on. He's always been so slow with his boots.",
       "turn_in_text": "He only laughed! He stood there on my step, and he'd got his mouth open, and I had my hands on my hips, and I said, 'You're late.' And he laughed until he had to hold on to the door.\n\nThen he looked at me properly. He didn't say anything about it. He held out the flowers. They were still wet.\n\nWe're not daft. He's a boy, and he's got his whole life. But we've told Elspeth to get that fiddle out again. I've got one good hip, and I was promised a dance.",
-      "next_quest_id": "stw_five_beats",
+      "next_quest_id": "wav_five_beats",
       "requires_quests": [
-        "stw_play_the_end",
-        "stw_give_it_a_part"
+        "wav_play_the_end",
+        "wav_give_it_a_part"
       ],
       "reward_exp": 2360,
       "reward_gold": 9350,
@@ -1298,9 +1298,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_five_beats",
+      "quest_id": "wav_five_beats",
       "title": "Three Beats for a Month",
-      "giver_npc_id": "stw_tikk",
+      "giver_npc_id": "wav_tikk",
       "zone": "under_the_wave",
       "level_min": 37,
       "level_max": 39,
@@ -1308,7 +1308,7 @@
       "objectives": [
         {
           "type": "deliver",
-          "target": "stwq_drum_part",
+          "target": "wavq_drum_part",
           "count": 1,
           "label": "Take the drum part to Drummer Krug, in Hammerfall"
         }
@@ -1320,7 +1320,7 @@
       "grant_items": {
         "on_accept": [
           {
-            "item_id": "stwq_drum_part",
+            "item_id": "wavq_drum_part",
             "name": "Drum Part, With an End",
             "description": "It's four pages, and the last one's got a double line at the bottom of it.",
             "count": 1
@@ -1328,7 +1328,7 @@
         ]
       },
       "requires_quests": [
-        "stw_late"
+        "wav_late"
       ],
       "reward_exp": 2360,
       "reward_gold": 9350,
@@ -1401,9 +1401,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_cover_for_me",
+      "quest_id": "wav_cover_for_me",
       "title": "Cover for Me",
-      "giver_npc_id": "stw_tikk",
+      "giver_npc_id": "wav_tikk",
       "zone": "under_the_wave",
       "level_min": 34,
       "level_max": 37,
@@ -1516,9 +1516,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_green_windows",
+      "quest_id": "wav_green_windows",
       "title": "All the Windows Are Green",
-      "giver_npc_id": "stw_window",
+      "giver_npc_id": "wav_window",
       "zone": "under_the_wave",
       "level_min": 34,
       "level_max": 37,
@@ -1608,9 +1608,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_off_the_lead",
+      "quest_id": "wav_off_the_lead",
       "title": "Off the Lead",
-      "giver_npc_id": "stw_mayor",
+      "giver_npc_id": "wav_mayor",
       "zone": "under_the_wave",
       "level_min": 35,
       "level_max": 37,
@@ -1624,7 +1624,7 @@
         },
         {
           "type": "fetch",
-          "target": "stwq_collar",
+          "target": "wavq_collar",
           "count": 4
         }
       ],
@@ -1702,9 +1702,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_sixty_years_of_soup",
+      "quest_id": "wav_sixty_years_of_soup",
       "title": "Something With a Bit of Green",
-      "giver_npc_id": "stw_cook",
+      "giver_npc_id": "wav_cook",
       "zone": "under_the_wave",
       "level_min": 34,
       "level_max": 37,
@@ -1789,9 +1789,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_plugs",
+      "quest_id": "wav_plugs",
       "title": "I Didn't Ask What They Were For",
-      "giver_npc_id": "stw_shop",
+      "giver_npc_id": "wav_shop",
       "zone": "under_the_wave",
       "level_min": 35,
       "level_max": 37,
@@ -1805,13 +1805,13 @@
         },
         {
           "type": "fetch",
-          "target": "stwq_plug",
+          "target": "wavq_plug",
           "count": 4
         }
       ],
       "accept_text": "They've got a little 'N' on. I was so proud of that.",
       "turn_in_text": "Those are mine. I made them by hand, with real wax. They're the best that I ever did.\n\nI'm going to melt them all down. I'm going to make candles, and there'll be one in every window. I'll do it for nothing. You can tell that I'm upset.\n\nI went and stood outside, last night. I took my own pair out. I've had them in since I got here. I'd never heard it, you know. It's really pretty.",
-      "next_quest_id": "stw_quiet_jack",
+      "next_quest_id": "wav_quiet_jack",
       "reward_exp": 2240,
       "reward_gold": 8850,
       "unique_item_defs": [
@@ -1883,9 +1883,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_quiet_jack",
+      "quest_id": "wav_quiet_jack",
       "title": "Quiet Jack",
-      "giver_npc_id": "stw_pier",
+      "giver_npc_id": "wav_pier",
       "zone": "under_the_wave",
       "level_min": 36,
       "level_max": 37,
@@ -1908,7 +1908,7 @@
       "turn_in_text": "Did he say anything, at the end? No, I don't suppose so. It isn't his way.\n\nI'll tell you what I keep on thinking about. He'd taken his plugs out. He'd come down here without them in, that night, and he stood here for a good twenty minutes. I thought, 'He's working something out.' But he was tapping his foot.\n\nYou'd think that it'd be enough, wouldn't you? You'd think that you'd only have to hear it.",
       "next_quest_id": null,
       "requires_quests": [
-        "stw_plugs"
+        "wav_plugs"
       ],
       "reward_exp": 2240,
       "reward_gold": 8850,
@@ -1984,9 +1984,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_old_thump",
+      "quest_id": "wav_old_thump",
       "title": "In Four",
-      "giver_npc_id": "stw_tikk",
+      "giver_npc_id": "wav_tikk",
       "zone": "under_the_wave",
       "level_min": 34,
       "level_max": 36,
@@ -2079,9 +2079,9 @@
       "gear_reward_rarity": "rare"
     },
     {
-      "quest_id": "stw_front_row",
+      "quest_id": "wav_front_row",
       "title": "The Front Row",
-      "giver_npc_id": "stw_diver",
+      "giver_npc_id": "wav_diver",
       "zone": "under_the_wave",
       "level_min": 35,
       "level_max": 37,
@@ -2174,9 +2174,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_ask_it_nicely",
+      "quest_id": "wav_ask_it_nicely",
       "title": "Has Anybody Asked It?",
-      "giver_npc_id": "stw_priest",
+      "giver_npc_id": "wav_priest",
       "zone": "under_the_wave",
       "level_min": 35,
       "level_max": 38,
@@ -2184,7 +2184,7 @@
       "objectives": [
         {
           "type": "deliver",
-          "target": "stwq_letter",
+          "target": "wavq_letter",
           "count": 1,
           "label": "Take the letter to Dr. Amara Diallo, on the Shoulder of the Standing Sea"
         }
@@ -2192,11 +2192,11 @@
       "accept_text": "It isn't sealed. You can look, if you want to. It's nothing that I'm ashamed of.",
       "turn_in_text": "Someone's written it a letter? I've been here for eight months, and I've measured its salt, and I've measured its temperature, and I never thought to introduce myself.\n\nIt says, 'Dear friend, are you all right?' That's all that it says.\n\nI'll put it through the hydrophone. It'll go out very low, so you won't hear it. It'll take about an hour to say.\n\nI've been doing this job for twenty years. I think that's the best question I've ever been handed.",
       "next_quest_id": null,
-      "turn_in_npc_id": "stw_doctor",
+      "turn_in_npc_id": "wav_doctor",
       "grant_items": {
         "on_accept": [
           {
-            "item_id": "stwq_letter",
+            "item_id": "wavq_letter",
             "name": "Letter to a Wave",
             "description": "It's got a small cross at the bottom of it, and a drawing of a fish.",
             "count": 1
@@ -2277,9 +2277,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_looking_back",
+      "quest_id": "wav_looking_back",
       "title": "Looking Over His Shoulder",
-      "giver_npc_id": "stw_bride",
+      "giver_npc_id": "wav_bride",
       "zone": "under_the_wave",
       "level_min": 35,
       "level_max": 38,
@@ -2386,9 +2386,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_through_the_glass",
+      "quest_id": "wav_through_the_glass",
       "title": "Through the Big Glass",
-      "giver_npc_id": "stw_lens",
+      "giver_npc_id": "wav_lens",
       "zone": "under_the_wave",
       "level_min": 34,
       "level_max": 37,
@@ -2396,7 +2396,7 @@
       "objectives": [
         {
           "type": "deliver",
-          "target": "stwq_ledger",
+          "target": "wavq_ledger",
           "count": 1,
           "label": "Take the herring ledger up to Britta Holm, at Dry Dock on the Standing Sea"
         }
@@ -2404,11 +2404,11 @@
       "accept_text": "Don't get it wet. I know what I've just said, but try.",
       "turn_in_text": "Did she say row nineteen? That'd be about here. I've got a barrel standing on row nineteen.\n\nAh, well, now you mention it. There was a herring, on Wednesday, and he was lying on my deck, flapping. I thought that he'd been dropped by a gull. I had him for my breakfast.\n\nI'll have to write to her, won't I? 'Dear Cecily, it's nine hundred and three.' I feel terrible.\n\nHe was very fresh, for sixty years old.",
       "next_quest_id": null,
-      "turn_in_npc_id": "stw_salvor",
+      "turn_in_npc_id": "wav_salvor",
       "grant_items": {
         "on_accept": [
           {
-            "item_id": "stwq_ledger",
+            "item_id": "wavq_ledger",
             "name": "Ledger of Everything in It",
             "description": "There's a tick next to every herring. She's given the most of them names.",
             "count": 1
@@ -2486,9 +2486,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_wood_that_floats",
+      "quest_id": "wav_wood_that_floats",
       "title": "Wood That's Been Somewhere",
-      "giver_npc_id": "stw_smith",
+      "giver_npc_id": "wav_smith",
       "zone": "under_the_wave",
       "level_min": 34,
       "level_max": 37,
@@ -2573,9 +2573,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_turning_left",
+      "quest_id": "wav_turning_left",
       "title": "What Woke Up First",
-      "giver_npc_id": "stw_doctor",
+      "giver_npc_id": "wav_doctor",
       "zone": "standing_sea",
       "level_min": 37,
       "level_max": 39,
@@ -2666,9 +2666,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_got_a_tune_in_him",
+      "quest_id": "wav_got_a_tune_in_him",
       "title": "Got a Tune in Him",
-      "giver_npc_id": "stw_carpenter",
+      "giver_npc_id": "wav_carpenter",
       "zone": "standing_sea",
       "level_min": 36,
       "level_max": 38,
@@ -2761,9 +2761,9 @@
       "gear_reward_rarity": "rare"
     },
     {
-      "quest_id": "stw_best_one",
+      "quest_id": "wav_best_one",
       "title": "The Best One There's Ever Been",
-      "giver_npc_id": "stw_surfer",
+      "giver_npc_id": "wav_surfer",
       "zone": "standing_sea",
       "level_min": 36,
       "level_max": 39,
@@ -2875,9 +2875,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_nearly_out",
+      "quest_id": "wav_nearly_out",
       "title": "Nearly Out",
-      "giver_npc_id": "stw_angler",
+      "giver_npc_id": "wav_angler",
       "zone": "standing_sea",
       "level_min": 38,
       "level_max": 39,
@@ -2974,9 +2974,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_only_a_swell",
+      "quest_id": "wav_only_a_swell",
       "title": "It's Only a Swell",
-      "giver_npc_id": "stw_carpenter",
+      "giver_npc_id": "wav_carpenter",
       "zone": "standing_sea",
       "level_min": 37,
       "level_max": 39,
@@ -2996,7 +2996,7 @@
         },
         {
           "type": "fetch",
-          "target": "stwq_button",
+          "target": "wavq_button",
           "count": 4
         }
       ],
@@ -3074,9 +3074,9 @@
       "gear_reward_rarity": "uncommon"
     },
     {
-      "quest_id": "stw_his_side",
+      "quest_id": "wav_his_side",
       "title": "Mr. Orrin's Side",
-      "giver_npc_id": "item:stwq_seat",
+      "giver_npc_id": "item:wavq_seat",
       "zone": "standing_sea",
       "level_min": 36,
       "level_max": 39,
@@ -3084,7 +3084,7 @@
       "objectives": [
         {
           "type": "deliver",
-          "target": "stwq_seat",
+          "target": "wavq_seat",
           "count": 1,
           "label": "Take the place card to Isla Rook, at the High Bout under the wave"
         }
@@ -3092,7 +3092,7 @@
       "accept_text": "You put it in your own top pocket. It's still a bit damp.",
       "turn_in_text": "That's my writing! I did forty of those. I did them at that table, and I got ink on the cat.\n\nI thought that nobody'd come from his side. I'd looked down the aisle, before I went to put my dress on, and there were twenty empty chairs. I was so cross with him. I thought, 'He's not told them.'\n\nThey were coming. They were all on the boat. Of course they were, he'd have gone round every one of them and knocked.\n\nI'll put this back where it goes. I kept the chairs.",
       "next_quest_id": null,
-      "turn_in_npc_id": "stw_bride",
+      "turn_in_npc_id": "wav_bride",
       "reward_exp": 2360,
       "reward_gold": 9350,
       "unique_item_defs": [

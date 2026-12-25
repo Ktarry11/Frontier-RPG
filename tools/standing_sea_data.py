@@ -9,7 +9,7 @@ moved. They think that it's going to fall on them. It's leaning in. It only want
 """
 from tools import handbuilt_home_under_the_wave as TW
 
-KEY, PREFIX = "standing_sea", "stw"
+KEY, PREFIX = "standing_sea", "wav"
 UNDER, SEA = "Under the Wave", "The Standing Sea"
 BIG, DRUM, BOX = "The Big One", "The Big Drum", "The Squeezebox"
 PARENT, DEEPS = SEA, "handbuilt_home_standing_sea_deeps"
@@ -107,43 +107,43 @@ LORE = {
     "The Big One, Listening": "It was only passing. It'd come from the other side of the world, with forty ships in its pockets, and it was going to go by a mile out. Then it heard a fiddle. It's been bending down ever since, so as not to miss the end.",
     "The Seventh Wave": "Any sailor'll tell you that they come in sevens, and that it's the last one that gets you. This one's been stuck in the queue for sixty years. It hasn't got an ear for music, and it'd like to get by.",
     "Old Thump, Who Keeps Time": "He's kept the band together on more bad nights than they know about. He's got a beat in him as slow as a tide. Then he felt the big one lean, and it went up, and he can't get it down again.",
-    "The Eel With a Tune in Him": "It was lying on the bottom, and it was red, and it was wriggling. He's never once made a sound in his life, and now he can't breathe in without a polka.",
+    "The Eel With a Tune in Him": "It was lying on the bottom, and it was red, and it was wriggling. He's never made a sound in his life, and now he can't breathe in without a polka.",
 }
 TOWN = dict(
-    map=TW, inn="stw_innkeeper", trainers={"stw_cook": ["cooking", "fishing"], "stw_clock": ["engineering"]},
-    box=("mailbox_stw_innkeeper", (101, 103), "assets/tiles/market/props/mailbox_orc.png", "This is the mailbox. There's a drip going into it. All of the letters are in jars."),
+    map=TW, inn="wav_innkeeper", trainers={"wav_cook": ["cooking", "fishing"], "wav_clock": ["engineering"]},
+    box=("mailbox_wav_innkeeper", (101, 103), "assets/tiles/market/props/mailbox_orc.png", "This is the mailbox. There's a drip going into it. All of the letters are in jars."),
     vendors={
-        "stw_innkeeper": ("Innkeeper Dorrit Salt", "human", "female", 43, "down", 36, False, ["meal_spiced_haunch", "drink_honeyed_mead", "spiced_stew", "cook_flour", "cook_cheese", "cook_honey", "cook_water", "salt"],
+        "wav_innkeeper": ("Innkeeper Dorrit Salt", "human", "female", 43, "down", 36, False, ["meal_spiced_haunch", "drink_honeyed_mead", "spiced_stew", "cook_flour", "cook_cheese", "cook_honey", "cook_water", "salt"],
                           "You'll get used to it. Everybody says that they won't, and then they wake up in the night because somebody's sneezed. I can bind your hearth here. I always say to people that they should think about it, and then I point upward."),
-        "stw_shop": ("Nibs Fathom", "goblin", "female", 9, "down", 36, False, ["healing_potion_major", "mana_potion_major", "heavy_arrows", "heavy_bolts", "beast_lure", "parchment", "vial_empty"],
+        "wav_shop": ("Nibs Fathom", "goblin", "female", 9, "down", 36, False, ["healing_potion_major", "mana_potion_major", "heavy_arrows", "heavy_bolts", "beast_lure", "parchment", "vial_empty"],
                      "What do you need? I've got potions, and I've got arrows. I had earplugs. I've stopped doing the earplugs. I don't want to talk about it, and you'd have to shout."),
-        "stw_smith": ("Netsmith Angus Kell", "dwarf", "male", 3, "left", 36, True, ["whetstone", "flux_weak", "coal"],
+        "wav_smith": ("Netsmith Angus Kell", "dwarf", "male", 3, "left", 36, True, ["whetstone", "flux_weak", "coal"],
                       "I came to mend the nets, and there's been no tide for sixty years, so there's been no nets. I do the fiddles. It's the same job when you come down to it. It's mostly holes, and it's how you tie them together."),
     },
     people={
-        "stw_fiddle": ("Elspeth Rook", "human", "female", 27, "down", "I can't stop, love, so you'll have to excuse my elbow. I was nineteen, and I'd just had my hair done. I'm on until four, and then it's Barnaby. It goes round. You'll have it in your head by the time you leave, and you'll have it in your head when you're ninety."),
-        "stw_squeeze": ("Barnaby Wick", "human", "male", 11, "right", "I'm the squeezebox. I do four until half past five. I was born under this. My mother said that I came out on the beat, and that I cried in the right key. I don't know any other tunes. I heard one once, off a sailor, and I had to go and sit down."),
-        "stw_tikk": ("Tikk on the Spoons", "goblin", "male", 7, "up", "Boom, ticka, tock, and hello! I can't talk while I'm doing the knock-knock! You'll have to come back after! There isn't an after! Boom, ticka, tock, knock-knock!"),
-        "stw_mayor": ("Mayor Hortense Dray", "human", "female", 47, "right", "Welcome to Friday. It was a Friday, you see, and nobody's felt that they could say that it was over. We don't have a great many rules. You mustn't whistle, and you mustn't say 'the end', and we do like people to use the bins."),
-        "stw_cook": ("Wilhelmina Bass", "human", "female", 32, "left", "There's a pot on. There's always a pot on. My mother did sixty dinners a day out of it, and I do the same, and I've never seen the bottom. I think that there's a spoon down there. It'd be a very good spoon, for its time."),
-        "stw_window": ("Alfie Tidd, Windows", "human", "male", 23, "right", "I'd steer clear of the ladder. I do the inside, and I do the outside, and then I look up at that, and I think, 'Who does yours, then?' It'd take you a week. You'd want a very long pole."),
-        "stw_clock": ("Ignatz Fuhr, Clocks", "gnome", "male", 4, "down", "Every clock in Friday says four minutes to twelve. I could mend them. They aren't broken! It's only that they'd all agreed, and I didn't like to be the one to say different. I've a very good one at home that goes. I keep it in a sock."),
-        "stw_priest": ("Sister Maren Tolliver", "human", "female", 8, "up", "I was sent to say whether it's a miracle. There's a form. It's got a box for 'Yes', and it's got a box for 'No', and I've been here for eleven years. I look up at it every morning, and I put the pen back in my pocket."),
+        "wav_fiddle": ("Elspeth Rook", "human", "female", 27, "down", "I can't stop, love, so you'll have to excuse my elbow. I was nineteen, and I'd just had my hair done. I'm on until four, and then it's Barnaby. It goes round. You'll have it in your head by the time you leave, and you'll have it in your head when you're ninety."),
+        "wav_squeeze": ("Barnaby Wick", "human", "male", 11, "right", "I'm the squeezebox. I do four until half past five. I was born under this. My mother said that I came out on the beat, and that I cried in the right key. I don't know any other tunes. I heard one once, off a sailor, and I had to go and sit down."),
+        "wav_tikk": ("Tikk on the Spoons", "goblin", "male", 7, "up", "Boom, ticka, tock, and hello! I can't talk while I'm doing the knock-knock! You'll have to come back after! There isn't an after! Boom, ticka, tock, knock-knock!"),
+        "wav_mayor": ("Mayor Hortense Dray", "human", "female", 47, "right", "Welcome to Friday. It was a Friday, you see, and nobody's felt that they could say that it was over. We don't have a great many rules. You mustn't whistle, and you mustn't say 'the end', and we do like people to use the bins."),
+        "wav_cook": ("Wilhelmina Bass", "human", "female", 32, "left", "There's a pot on. There's always a pot on. My mother did sixty dinners a day out of it, and I do the same, and I've never seen the bottom. I think that there's a spoon down there. It'd be a very good spoon, for its time."),
+        "wav_window": ("Alfie Tidd, Windows", "human", "male", 23, "right", "I'd steer clear of the ladder. I do the inside, and I do the outside, and then I look up at that, and I think, 'Who does yours, then?' It'd take you a week. You'd want a very long pole."),
+        "wav_clock": ("Ignatz Fuhr, Clocks", "gnome", "male", 4, "down", "Every clock in Friday says four minutes to twelve. I could mend them. They aren't broken! It's only that they'd all agreed, and I didn't like to be the one to say different. I've a very good one at home that goes. I keep it in a sock."),
+        "wav_priest": ("Sister Maren Tolliver", "human", "female", 8, "up", "I was sent to say whether it's a miracle. There's a form. It's got a box for 'Yes', and it's got a box for 'No', and I've been here for eleven years. I look up at it every morning, and I put the pen back in my pocket."),
     })
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
-HUB_GIVERS = COUNSEL | {"stw_salvor", "stw_carpenter"}
+HUB_GIVERS = COUNSEL | {"wav_salvor", "wav_carpenter"}
 ELSEWHERE = {
-    "stw_gate": ("under_the_wave", (116, 174), ("Nessa Rill at the Button", "human", "female", 52, "left", "There's a toll. It's a penny, and it goes on strings. Keep your voice down, and don't look up until I say. All right, you can look up now. Yes, I know. Everybody says that word.")),
-    "stw_pier": ("under_the_wave", (107, 54), ("Pier-Master Odo Crane", "human", "male", 47, "right", "It's the longest pier on the coast, and nobody's tied up to it since before I was born. I paint it every year. You never know, do you? I'd feel terrible if they all came in at once and it wanted a coat.")),
-    "stw_lens": ("under_the_wave", (95, 25), ("Cecily Thrupp, Lenses", "human", "female", 30, "left", "Nine hundred and one, nine hundred and two. Don't talk to me. Nine hundred and three. Oh, no. No, I'll go again. I must have missed out Gerald.")),
-    "stw_diver": ("under_the_wave", (140, 146), ("Kit Larkin, Clams", "human", "male", 41, "down", "You can still hear it when you're under. It's better, if you ask me. It comes at you from all sides, and it gets in at your ribs. I've had clams open up for the slow bit. I didn't have the heart.")),
-    "stw_bride": ("under_the_wave", (94, 78), ("Isla Rook, Nearly Married", "human", "female", 55, "up", "I took this house because of the window. People say that it's dark up here, and that I ought to move down to the sunny end. I've got a very nice view, thank you. You've got to know where to look.")),
-    "stw_salvor": ("standing_sea", (57, 170), ("Britta Holm, Salvor", "human", "female", 31, "right", "Watch where you put your feet, there's a cod. It's my ship, this. I didn't buy it. It was going down, and it stopped, and there wasn't anybody using it. She's dead level. I've had a marble on that table for nine years.")),
-    "stw_carpenter": ("standing_sea", (66, 171), ("Ned Oakum, Shipwright", "human", "male", 62, "down", "There's forty ships in here, and I could float every one of them by the summer, if somebody'd only give me something to float them on. That's a joke. It's the only one I've got. You try and think of another one, up here.")),
-    "stw_doctor": ("standing_sea", (176, 60), ("Dr. Amara Diallo", "human", "female", 26, "left", "Would you mind not stamping? Thank you. I've got a microphone on a long cable, and you're coming through as a very large shrimp. I had a class of forty students, in Dakar. I keep on turning round to show them something.")),
-    "stw_surfer": ("standing_sea", (134, 36), ("Kaleo Nakoa", "human", "male", 41, "left", "Man, you smell that? It's clean. I've got nowhere to be. I've been looking down that line for five months, and every day I think that I've got it figured, and then the sun goes behind it, and I see a bit that I'd missed.")),
-    "stw_angler": ("standing_sea", (206, 154), ("Morag Sill, Not a Nibble", "human", "female", 42, "down", "Shh. There's nine hundred of them in there. I can see their wee faces. I've tried a worm, and I've tried bread, and I've tried a fly that I tied myself. There's one down there who's had his mouth open since Monday, and he'll not shut it.")),
-    "stw_dancer": ("hammerfall", (63, 71), ("Grunt Varga Loosefoot", "orc", "female", 5, "up", "I stand here, and I look as if I'm on guard. I'm listening to the drum. My foot's been going since the morning, and I've told it, and it won't be told. There's nothing in the rules about feet. I've checked.")),
+    "wav_gate": ("under_the_wave", (116, 174), ("Nessa Rill at the Button", "human", "female", 52, "left", "There's a toll. It's a penny, and it goes on strings. Keep your voice down, and don't look up until I say. All right, you can look up now. Yes, I know. Everybody says that word.")),
+    "wav_pier": ("under_the_wave", (107, 54), ("Pier-Master Odo Crane", "human", "male", 47, "right", "It's the longest pier on the coast, and nobody's tied up to it since before I was born. I paint it every year. You never know, do you? I'd feel terrible if they all came in at once and it wanted a coat.")),
+    "wav_lens": ("under_the_wave", (95, 25), ("Cecily Thrupp, Lenses", "human", "female", 30, "left", "Nine hundred and one, nine hundred and two. Don't talk to me. Nine hundred and three. Oh, no. No, I'll go again. I must have missed out Gerald.")),
+    "wav_diver": ("under_the_wave", (140, 146), ("Kit Larkin, Clams", "human", "male", 41, "down", "You can still hear it when you're under. It's better, if you ask me. It comes at you from all sides, and it gets in at your ribs. I've had clams open up for the slow bit. I didn't have the heart.")),
+    "wav_bride": ("under_the_wave", (94, 78), ("Isla Rook, Nearly Married", "human", "female", 55, "up", "I took this house because of the window. People say that it's dark up here, and that I ought to move down to the sunny end. I've got a very nice view, thank you. You've got to know where to look.")),
+    "wav_salvor": ("standing_sea", (57, 170), ("Britta Holm, Salvor", "human", "female", 31, "right", "Watch where you put your feet, there's a cod. It's my ship, this. I didn't buy it. It was going down, and it stopped, and there wasn't anybody using it. She's dead level. I've had a marble on that table for nine years.")),
+    "wav_carpenter": ("standing_sea", (66, 171), ("Ned Oakum, Shipwright", "human", "male", 62, "down", "There's forty ships in here, and I could float every one of them by the summer, if somebody'd only give me something to float them on. That's a joke. It's the only one I've got. You try and think of another one, up here.")),
+    "wav_doctor": ("standing_sea", (176, 60), ("Dr. Amara Diallo", "human", "female", 26, "left", "Would you mind not stamping? Thank you. I've got a microphone on a long cable, and you're coming through as a very large shrimp. I had a class of forty students, in Dakar. I keep on turning round to show them something.")),
+    "wav_surfer": ("standing_sea", (134, 36), ("Kaleo Nakoa", "human", "male", 41, "left", "Man, you smell that? It's clean. I've got nowhere to be. I've been looking down that line for five months, and every day I think that I've got it figured, and then the sun goes behind it, and I see a bit that I'd missed.")),
+    "wav_angler": ("standing_sea", (206, 154), ("Morag Sill, Not a Nibble", "human", "female", 42, "down", "Shh. There's nine hundred of them in there. I can see their wee faces. I've tried a worm, and I've tried bread, and I've tried a fly that I tied myself. There's one down there who's had his mouth open since Monday, and he'll not shut it.")),
+    "wav_dancer": ("hammerfall", (63, 71), ("Grunt Varga Loosefoot", "orc", "female", 5, "up", "I stand here, and I look as if I'm on guard. I'm listening to the drum. My foot's been going since the morning, and I've told it, and it won't be told. There's nothing in the rules about feet. I've checked.")),
 }
 FACTIONS = {}
 DEFAULT_FACTION = "orgrimmar"

@@ -1556,9 +1556,11 @@
         "form_name": "Ooze",
         "sprite": "assets/creatures/ooze_acid_1.png",
         "worn_by": [
+          "Bit of Gristle",
           "Dribble of Yolk",
           "Marsh Ooze",
           "Puddle That Glows",
+          "Rust on the Hoop",
           "Seep Ooze",
           "Thelgen Ooze"
         ]
@@ -3923,6 +3925,7 @@
         "form_name": "Drifting Sporecloud",
         "sprite": "assets/creatures/az_spore_cloud.png",
         "worn_by": [
+          "Cabbage Smell, Standing Up",
           "Drifting Sporecloud"
         ]
       },
@@ -4053,6 +4056,7 @@
           "Gatewarden Brannic",
           "Haunted Servitor",
           "Hexed Thrall",
+          "Hired to Fetch It Back",
           "Hunt-King Valorin",
           "Jen'shala, the House Favourite",
           "Overlord Ramtusk",
@@ -5015,6 +5019,7 @@
           "Burning Blade Felsworn",
           "Burning Blade Reaver",
           "Stronghold Grunt",
+          "The One Who Can't Lift It",
           "Warcamp Grunt"
         ]
       },
@@ -6637,6 +6642,7 @@
         "sprite": "assets/creatures/cs_boss_root_gnawer.png",
         "worn_by": [
           "Rustjaw",
+          "The Gnawer Who Won't Let Go",
           "The Root-Gnawer"
         ]
       },
@@ -7090,7 +7096,8 @@
         "sprite": "assets/creatures/cs_cloudborn_shade.png",
         "worn_by": [
           "Bit of an Echo",
-          "Cloudborn Shade"
+          "Cloudborn Shade",
+          "Wish That Nobody Heard"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -7128,6 +7135,7 @@
         "form_name": "Cracked Rune Golem",
         "sprite": "assets/creatures/cs_cracked_rune_golem.png",
         "worn_by": [
+          "Chalk That Won't Rub Out",
           "Cracked Rune Golem",
           "The Ninth Stone"
         ]
@@ -7274,7 +7282,8 @@
         "sprite": "assets/creatures/cs_downward_wisp.png",
         "worn_by": [
           "Downward Wisp",
-          "Plumb Wisp"
+          "Plumb Wisp",
+          "Ripple, Going In"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -7687,6 +7696,7 @@
           "Gnawer Cart-Robber",
           "Gnawer Lumber-Thief",
           "Gnawer Scout",
+          "Gnawer With a Wish",
           "Mat Gnawer",
           "Rim Gnawer Scout"
         ]
@@ -7867,19 +7877,20 @@
     },
     {
       "id": "form_cs_hollow_shade",
-      "name": "Charm of the Runny Blot",
+      "name": "Charm of the Second Thought",
       "kind": "form",
       "price": 380000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Runny Blot.",
+      "blurb": "Walk the map as a Second Thought.",
       "effect": {
         "form_id": "form_cs_hollow_shade",
-        "form_name": "Runny Blot",
+        "form_name": "Second Thought",
         "sprite": "assets/creatures/cs_hollow_shade.png",
         "worn_by": [
           "Lost Guest",
           "Patch of Dark",
           "Runny Blot",
+          "Second Thought",
           "Small Lie"
         ]
       },
@@ -7988,6 +7999,7 @@
           "Hoist-Lantern Moth",
           "Lantern Moth",
           "Moth From Further Down",
+          "Moth, Following a Star",
           "Mourning-Moth",
           "Red Lamp-Moth",
           "The One That Wouldn't Keep Still"
@@ -8166,7 +8178,8 @@
         "form_name": "Meadow Strider",
         "sprite": "assets/creatures/cs_meadow_strider.png",
         "worn_by": [
-          "Meadow Strider"
+          "Meadow Strider",
+          "Nearly a Pony"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -8411,6 +8424,7 @@
           "Any Card at All",
           "Blot With Your Initials",
           "Fine Collector",
+          "Soldier Made of Toast",
           "Waking Page Golem",
           "What Nobody Came Back For"
         ]
@@ -9017,7 +9031,8 @@
         "sprite": "assets/creatures/cs_roc_chick.png",
         "worn_by": [
           "Galewing Fledgling",
-          "Storm Roc Chick"
+          "Storm Roc Chick",
+          "What Would Have Been the Fifth"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -9208,19 +9223,20 @@
     },
     {
       "id": "form_cs_salvage_bandit",
-      "name": "Charm of the Breakyard Salvager",
+      "name": "Charm of the Wants His Penny Back",
       "kind": "form",
-      "price": 1590000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Breakyard Salvager.",
+      "price": 390000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Wants His Penny Back.",
       "effect": {
         "form_id": "form_cs_salvage_bandit",
-        "form_name": "Breakyard Salvager",
+        "form_name": "Wants His Penny Back",
         "sprite": "assets/creatures/cs_salvage_bandit.png",
         "worn_by": [
           "Breakyard Salvager",
           "Hold Cutthroat",
-          "Tide-Line Scavenger"
+          "Tide-Line Scavenger",
+          "Wants His Penny Back"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -9301,6 +9317,7 @@
         "worn_by": [
           "Fat Beetle Grub",
           "Hollow Sap-Leech",
+          "Marrow-Sucker",
           "Run Leech",
           "Sap Leech"
         ]
@@ -9415,24 +9432,23 @@
     },
     {
       "id": "form_cs_seedpod_swarm",
-      "name": "Charm of the Gardenseed Swarm",
+      "name": "Charm of the Greenfly in a Hurry",
       "kind": "form",
       "price": 410000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as Gardenseed Swarm. Nobody sells this one.",
+      "blurb": "Walk the map as a Greenfly in a Hurry.",
       "effect": {
         "form_id": "form_cs_seedpod_swarm",
-        "form_name": "Gardenseed Swarm",
+        "form_name": "Greenfly in a Hurry",
         "sprite": "assets/creatures/cs_seedpod_swarm.png",
         "worn_by": [
-          "Gardenseed Swarm"
+          "Gardenseed Swarm",
+          "Greenfly in a Hurry"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_cs_seedpod_swarm",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_cs_shard_elemental_dim",
@@ -9543,6 +9559,7 @@
         "form_name": "Spark Imp",
         "sprite": "assets/creatures/cs_spark_imp.png",
         "worn_by": [
+          "Said It in Anger",
           "Spark Imp"
         ]
       },
@@ -10184,7 +10201,8 @@
           "Homeward Drop",
           "Overflow",
           "Runaway Puddle",
-          "Scattered Showers"
+          "Scattered Showers",
+          "The Last Drop, Hanging On"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -10204,7 +10222,8 @@
         "sprite": "assets/creatures/cs_wind_sprite.png",
         "worn_by": [
           "Gust Sprite",
-          "Gust in a Hurry"
+          "Gust in a Hurry",
+          "Rain Going the Wrong Way"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -10228,6 +10247,7 @@
           "Gallery Moth",
           "Lining Moth",
           "Mat Moth",
+          "Moth From the Good Coat",
           "Moth Who's Nearly There",
           "Wither Moth"
         ]
@@ -10454,7 +10474,8 @@
           "Mam'toth the Hexweaver",
           "Old Gillrot",
           "Plaguemaster Orvyn",
-          "Searing Blade Cultist"
+          "Searing Blade Cultist",
+          "The Apprentice Who Drew It"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -10921,7 +10942,8 @@
         "sprite": "assets/creatures/cv_demon_clerk.png",
         "worn_by": [
           "Employee of the Age",
-          "Red-Ink Man"
+          "Red-Ink Man",
+          "The Small Print"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -10969,17 +10991,18 @@
     },
     {
       "id": "form_cv_festival_cook",
-      "name": "Charm of The Cook Who Tasted Everything",
+      "name": "Charm of The Doorman, Dripping",
       "kind": "form",
       "price": 6260000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Cook Who Tasted Everything, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Doorman, Dripping, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_cv_festival_cook",
-        "form_name": "The Cook Who Tasted Everything",
+        "form_name": "The Doorman, Dripping",
         "sprite": "assets/creatures/cv_festival_cook.png",
         "worn_by": [
-          "The Cook Who Tasted Everything"
+          "The Cook Who Tasted Everything",
+          "The Doorman, Dripping"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11037,7 +11060,8 @@
         "sprite": "assets/creatures/cv_fever_noble.png",
         "worn_by": [
           "Fever-Bright Guest",
-          "Seconder of Motions"
+          "Seconder of Motions",
+          "The Toastmaster, Glass Raised"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11191,7 +11215,8 @@
         "sprite": "assets/creatures/cv_last_wind.png",
         "worn_by": [
           "Gust Left Over",
-          "Perfectly Calm"
+          "Perfectly Calm",
+          "The Breath That Blew It"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12591,6 +12616,25 @@
       "needs_art": false
     },
     {
+      "id": "form_demon_brute_2",
+      "name": "Charm of the Knee of Something Bigger",
+      "kind": "form",
+      "price": 2830000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Knee of Something Bigger.",
+      "effect": {
+        "form_id": "form_demon_brute_2",
+        "form_name": "Knee of Something Bigger",
+        "sprite": "assets/creatures/demon_brute_2.png",
+        "worn_by": [
+          "Knee of Something Bigger"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_demon_brute_2",
+      "needs_art": false
+    },
+    {
       "id": "form_dg_admiral_grey",
       "name": "Charm of The Harbormaster, Still Signing Them In",
       "kind": "form",
@@ -13589,7 +13633,8 @@
         "worn_by": [
           "Brother Ashveil",
           "Flamekeeper Priest",
-          "Seam Cultist"
+          "Seam Cultist",
+          "The Candle That Won't Go Out"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -14522,6 +14567,7 @@
         "sprite": "assets/creatures/dm_noble_host.png",
         "worn_by": [
           "Fever-Bright Footman",
+          "Guest Who Won't Sit Down",
           "The Herald of Nobody in Particular",
           "The Host at Supper",
           "Tray-Bearer"
@@ -14717,6 +14763,7 @@
         "form_name": "Whip Lasher",
         "sprite": "assets/creatures/dm_whip_lasher.png",
         "worn_by": [
+          "Tea-Leaf That Knows Something",
           "Vine With a Thirst",
           "Whip Lasher"
         ]
@@ -15984,7 +16031,9 @@
           "Plume Cinder",
           "Seam Elemental",
           "Slag Elemental",
+          "Spit of Hot Fat",
           "The Furnace Heart",
+          "The Hob, On All Winter",
           "Throat Cinder",
           "Ventborn Flame Spirit"
         ]
@@ -16389,16 +16438,17 @@
     },
     {
       "id": "form_er_ward_lamp",
-      "name": "Charm of the Ward-Lamp Drone",
+      "name": "Charm of the Candle, Sulking",
       "kind": "form",
-      "price": 3430000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Ward-Lamp Drone.",
+      "price": 580000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Candle, Sulking.",
       "effect": {
         "form_id": "form_er_ward_lamp",
-        "form_name": "Ward-Lamp Drone",
+        "form_name": "Candle, Sulking",
         "sprite": "assets/creatures/er_ward_lamp.png",
         "worn_by": [
+          "Candle, Sulking",
           "Ward-Lamp Drone"
         ]
       },
@@ -18605,6 +18655,7 @@
           "Crater Imp",
           "Felwood Imp",
           "Forlorn Imp",
+          "Half of an Imp",
           "Jadefire Imp",
           "Jaedenar Imp"
         ]
@@ -19613,6 +19664,7 @@
         "form_name": "Unfinished Thing",
         "sprite": "assets/creatures/gz_unfinished_thing.png",
         "worn_by": [
+          "The One Who Came Instead",
           "Unfinished Thing"
         ]
       },
@@ -20902,24 +20954,23 @@
     },
     {
       "id": "form_hz_mar_ancestor",
-      "name": "Charm of the Kraal Ancestor",
+      "name": "Charm of The Blow That's Still Falling",
       "kind": "form",
       "price": 3430000,
       "rarity": "rare",
-      "blurb": "Walk the map as Kraal Ancestor. Nobody sells this one.",
+      "blurb": "Walk the map as a The Blow That's Still Falling.",
       "effect": {
         "form_id": "form_hz_mar_ancestor",
-        "form_name": "Kraal Ancestor",
+        "form_name": "The Blow That's Still Falling",
         "sprite": "assets/creatures/hz_mar_ancestor.png",
         "worn_by": [
-          "Kraal Ancestor"
+          "Kraal Ancestor",
+          "The Blow That's Still Falling"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_hz_mar_ancestor",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_hz_mar_boss_first_spear",
@@ -22678,7 +22729,8 @@
         "form_name": "Gizlock's Digger",
         "sprite": "assets/creatures/mar_gizlock_digger.png",
         "worn_by": [
-          "Gizlock's Digger"
+          "Gizlock's Digger",
+          "Longshanks Grubb"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -22746,20 +22798,21 @@
     },
     {
       "id": "form_mar_mire_toad",
-      "name": "Charm of the Bloated Mire Toad",
+      "name": "Charm of the Tadpole With Prospects",
       "kind": "form",
-      "price": 1330000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Bloated Mire Toad.",
+      "price": 100000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Tadpole With Prospects.",
       "effect": {
         "form_id": "form_mar_mire_toad",
-        "form_name": "Bloated Mire Toad",
+        "form_name": "Tadpole With Prospects",
         "sprite": "assets/creatures/mar_mire_toad.png",
         "worn_by": [
-          "Bloated Mire Toad"
+          "Bloated Mire Toad",
+          "Tadpole With Prospects"
         ]
       },
-      "icon_id": "col_charm_beast",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_mar_mire_toad",
       "needs_art": false
     },
@@ -22852,6 +22905,7 @@
         "form_name": "Rot Beetle",
         "sprite": "assets/creatures/mar_rot_beetle.png",
         "worn_by": [
+          "Galosh, Unpaired",
           "Red Mite, Full",
           "Rot Beetle"
         ]
@@ -23232,21 +23286,22 @@
     },
     {
       "id": "form_md_boss_moondream",
-      "name": "Charm of The Moon's Dream of Itself",
+      "name": "Charm of The Wish With No Penny",
       "kind": "form",
-      "price": 4230000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Moon's Dream of Itself, which most people only ever see at the end of a dungeon.",
+      "price": 1670000,
+      "rarity": "rare",
+      "blurb": "Walk the map as The Wish With No Penny, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_md_boss_moondream",
-        "form_name": "The Moon's Dream of Itself",
+        "form_name": "The Wish With No Penny",
         "sprite": "assets/creatures/md_boss_moondream.png",
         "worn_by": [
           "The Dream With Nobody In It",
-          "The Moon's Dream of Itself"
+          "The Moon's Dream of Itself",
+          "The Wish With No Penny"
         ]
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_md_boss_moondream",
       "needs_art": false
     },
@@ -25136,7 +25191,8 @@
         "form_name": "Silence-Keeper",
         "sprite": "assets/creatures/ob_silence_keeper.png",
         "worn_by": [
-          "Silence-Keeper"
+          "Silence-Keeper",
+          "The Wish That Everybody'd Be Quiet"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -25280,7 +25336,8 @@
         "form_name": "Field Deserter",
         "sprite": "assets/creatures/orc_deserter.png",
         "worn_by": [
-          "Field Deserter"
+          "Field Deserter",
+          "Peon Who's Come to Look"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -26845,6 +26902,7 @@
         "sprite": "assets/creatures/ps_woolly_mammoth.png",
         "worn_by": [
           "Thawed Woolly Mammoth",
+          "What They Had Instead of a Pony",
           "Woolly Mammoth"
         ]
       },
@@ -27876,7 +27934,8 @@
         "form_name": "Keeper's Echo",
         "sprite": "assets/creatures/rd_keepers_echo.png",
         "worn_by": [
-          "Keeper's Echo"
+          "Keeper's Echo",
+          "Shout That Never Landed"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -28417,7 +28476,8 @@
         "sprite": "assets/creatures/rl_gilded_golem.png",
         "worn_by": [
           "Something for You to Sign For",
-          "The Gilded Golem"
+          "The Gilded Golem",
+          "The Wish for a Million Gold"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -30204,6 +30264,7 @@
           "Dust That Coughs",
           "Flash-Flood Dust Devil",
           "Heap Dust Devil",
+          "Red Dust, Shaking",
           "Salt Devil",
           "Singing Dune Whirl",
           "Wash Dust Devil",
@@ -30529,6 +30590,7 @@
         "sprite": "assets/creatures/sc_saw_construct.png",
         "worn_by": [
           "Abandoned Saw Construct",
+          "Egg-Slice, Swinging",
           "The Franking Machine"
         ]
       },
@@ -31000,6 +31062,7 @@
           "Clockwork Sentry",
           "Gaunt the Scarecrow-King",
           "Hollow Scarecrow",
+          "Left-Behind Mackintosh",
           "Old Bramley",
           "Old Marris",
           "Orchard Scarecrow",
@@ -32915,7 +32978,8 @@
         "form_name": "Coal Thief Firestarter",
         "sprite": "assets/creatures/sf_coal_firestarter.png",
         "worn_by": [
-          "Coal Thief Firestarter"
+          "Coal Thief Firestarter",
+          "Scald That Got Out"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -33871,7 +33935,8 @@
           "Cloud Jelly",
           "Hull Jelly",
           "Smoke Jelly",
-          "The Ash-Mother"
+          "The Ash-Mother",
+          "Wish That It'd Stop Raining"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -33902,16 +33967,17 @@
     },
     {
       "id": "form_sk_cloud_sheep",
-      "name": "Charm of the Cloud Sheep, Shrinking",
+      "name": "Charm of the Bit of Fluff With Opinions",
       "kind": "form",
-      "price": 1430000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Cloud Sheep, Shrinking.",
+      "price": 330000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Bit of Fluff With Opinions.",
       "effect": {
         "form_id": "form_sk_cloud_sheep",
-        "form_name": "Cloud Sheep, Shrinking",
+        "form_name": "Bit of Fluff With Opinions",
         "sprite": "assets/creatures/sk_cloud_sheep.png",
         "worn_by": [
+          "Bit of Fluff With Opinions",
           "Cloud Sheep, Shrinking",
           "Cloudfleece Ram",
           "Sheep, Already Counted",
@@ -34029,6 +34095,7 @@
           "Cinder-Script Wisp",
           "Fading Wisp",
           "Forge-Ash Wisp",
+          "Half a Wish",
           "Last Wisp of the Tide",
           "Unmade Wisp",
           "Ward-Spark"
@@ -34040,17 +34107,18 @@
     },
     {
       "id": "form_sk_falling_star",
-      "name": "Charm of the Starfall, the Burning Shard",
+      "name": "Charm of the Spark Off the Tail",
       "kind": "form",
-      "price": 2840000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Starfall, the Burning Shard.",
+      "price": 420000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Spark Off the Tail.",
       "effect": {
         "form_id": "form_sk_falling_star",
-        "form_name": "Starfall, the Burning Shard",
+        "form_name": "Spark Off the Tail",
         "sprite": "assets/creatures/sk_falling_star.png",
         "worn_by": [
           "Falling Star",
+          "Spark Off the Tail",
           "Starfall, the Burning Shard",
           "The Star That Wouldn't Set"
         ]
@@ -34119,7 +34187,8 @@
         "worn_by": [
           "Anchorlight Wisp",
           "Gold Wisp",
-          "Le Grand Feu Follet"
+          "Le Grand Feu Follet",
+          "The Wish, Nearly Yours"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -34184,6 +34253,7 @@
         "worn_by": [
           "Hollow Storm",
           "The Hollow Storm",
+          "The Storm They Filed Away",
           "The Unmade",
           "The Unmoored",
           "Thunder, Filed"
@@ -36331,22 +36401,24 @@
     },
     {
       "id": "form_st_pumice_golem",
-      "name": "Charm of the Pumice Shard",
+      "name": "Charm of the Crumb, Getting Ideas",
       "kind": "form",
       "price": 330000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Pumice Shard.",
+      "blurb": "Walk the map as a Crumb, Getting Ideas.",
       "effect": {
         "form_id": "form_st_pumice_golem",
-        "form_name": "Pumice Shard",
+        "form_name": "Crumb, Getting Ideas",
         "sprite": "assets/creatures/st_pumice_golem.png",
         "worn_by": [
+          "Crumb, Getting Ideas",
           "Pumice Golem",
           "Pumice Shard",
+          "Sugar Lump, Damp",
           "Waking Earthen"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_giant",
       "art": "col_form_st_pumice_golem",
       "needs_art": false
     },
@@ -36423,6 +36495,7 @@
         "form_name": "Sap Ooze",
         "sprite": "assets/creatures/st_sap_ooze.png",
         "worn_by": [
+          "Green on the Copper",
           "Living Sap",
           "Sap Ooze",
           "What Was Going to Be a Bird"
@@ -36472,6 +36545,7 @@
           "Scaldling",
           "Scaldwater Elemental",
           "Steam Spirit",
+          "The Whistle, Building Up to It",
           "Vent Steamling"
         ]
       },
@@ -36734,7 +36808,8 @@
         "form_name": "Baroness Anastari",
         "sprite": "assets/creatures/strat_boss_baroness.png",
         "worn_by": [
-          "Baroness Anastari"
+          "Baroness Anastari",
+          "The Landlady of Stratholme"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -37417,6 +37492,7 @@
         "worn_by": [
           "Bayou Mosquito Swarm",
           "Fen Mosquito Swarm",
+          "Fly in the Cup",
           "Fruit Fly, Enormous",
           "Lantern Midges"
         ]
@@ -37965,7 +38041,8 @@
         "form_name": "Bolted Scarecrow",
         "sprite": "assets/creatures/tf_bolted_scarecrow.png",
         "worn_by": [
-          "Bolted Scarecrow"
+          "Bolted Scarecrow",
+          "Wish to Be a Bit Taller"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -38426,6 +38503,7 @@
         "form_name": "Sprouted Seedling",
         "sprite": "assets/creatures/tf_sprouted_seedling.png",
         "worn_by": [
+          "Seed That Wants to Go",
           "Sprouted Seedling"
         ]
       },
@@ -38648,6 +38726,7 @@
           "Grandmother Croak",
           "Muskeg Toad",
           "Scale-Tree Toad",
+          "The Frog, Not a Prince",
           "Trailwater Toad"
         ]
       },
@@ -40317,7 +40396,8 @@
         "sprite": "assets/creatures/um_hollow_chest.png",
         "worn_by": [
           "Hollow Chest",
-          "Hungry Trunk"
+          "Hungry Trunk",
+          "The Wish to Be Left Alone"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -40480,6 +40560,7 @@
         "form_name": "The Sun That Came Through",
         "sprite": "assets/creatures/um_sun_that_came_through.png",
         "worn_by": [
+          "The First Star Tonight",
           "The Sun That Came Through"
         ]
       },
@@ -43180,6 +43261,7 @@
           "Plague Picker",
           "Risen Husk",
           "Skeletal Groundskeeper",
+          "Tenant, Three Months Behind",
           "The Turnkey"
         ]
       },
@@ -43238,6 +43320,7 @@
           "Rotting Dead",
           "Tenant in Arrears",
           "The Blackwood Drowner",
+          "The Lodger, Home Late",
           "The Scriptor",
           "Unstable Corpse"
         ]
