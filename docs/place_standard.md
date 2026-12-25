@@ -94,6 +94,7 @@ it's what's already there made to mean something. It isn't more quests, more peo
 ## Not too tacky (Kyle, 24 Dec 2026: "Also don't make the zones *TOO* tacky.")
 
 - **A place first, a picture second.** It's a real landscape, with trees and grass and weather that you'd believe, and the drawing is something that you work out from the map. If the drawing's the first thing that you see at eye level, then it's too loud.
+- **He's said it twice** (25 Dec 2026, after the Penny, the Snow Globe and the Mantelpiece: "Remember not too tacky bro. Lots of good zones though"). Those three are as far as it goes. The next zones are country first: hills, coast, forest, ruins, with one strange thing in them, and the map isn't an object.
 - **One strange thing to a zone.** Everything else in it is ordinary, and takes that one thing seriously.
 - **Quiet colours.** Nothing at full brightness over a big area: no pure red, no blazing gold, no ink-blue stripes. Lay it darker and duller than the texture was drawn.
 - **People aren't there to be funny.** They've got jobs and troubles, and some of them happen to be funny about it. No jokes about droppings and the like. About one creature name in three can be a wink, and the rest are what you'd call the thing if it lived there.
