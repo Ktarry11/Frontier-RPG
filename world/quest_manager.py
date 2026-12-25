@@ -966,8 +966,13 @@ class QuestManager:
         return "grey_exclaim"
 
     def get_active_quests(self):
-        return [q for q in self.quests.values()
-                if q.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN)]
+        """What's in your log. The tracker asks on every frame, and there are over six thousand quests, so the answer's kept
+        until a quest anywhere changes its status (Quest.STATUS_VERSION); a new list each time, so nobody can spoil it."""
+        now = (Quest.STATUS_VERSION, id(self.quests), len(self.quests))
+        if getattr(self, "_active_at", None) != now:
+            self._active = [q for q in self.quests.values() if q.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN)]
+            self._active_at = now
+        return list(self._active)
 
     def get_completed_quests(self):
         return [q for q in self.quests.values() if q.status == QuestStatus.COMPLETED]

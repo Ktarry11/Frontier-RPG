@@ -64,12 +64,14 @@ def findings():
     from world import achievements
     hero = Character(name="Tester", char_class="warrior", level=60)
     achievements.progress(achievements.all_achievements()[0], hero, None)
-    for turn in range(2):            # the first pass reads the lists it counts from files, once a session
+    best = 1e9
+    for turn in range(6):            # the first pass reads the lists it counts from files, once a session; the best of the rest, so a busy machine isn't the game's fault
         t = time.perf_counter()
         for a in achievements.all_achievements():
             if not achievements.done(a["id"]):
                 achievements.progress(a, hero, None)
-    ms = (time.perf_counter() - t) * 1000
+        best = min(best, time.perf_counter() - t)
+    ms = best * 1000
     if ms > ACH_LIMIT_MS:
         bad.append(f"working out every achievement's progress takes {ms:.0f} ms (limit {ACH_LIMIT_MS}): the "
                    f"overworld does it every four seconds, so the game will hitch that often")

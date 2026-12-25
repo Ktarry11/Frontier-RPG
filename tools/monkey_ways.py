@@ -346,6 +346,8 @@ class Player(Monkey):
         lv = max(1, min(60, d["item_level"]))
         for cls in self.rng.sample(list(self.classes), len(self.classes)):
             p = self.hero(cls, level=lv)
+            if d.get("use") or d.get("slots"):          # a flask, a bag, a toy: it's not for wearing
+                break
             try_on = S.make(sid, 1)
             p.inventory.append(try_on)
             ok = p.equip_item(try_on)
