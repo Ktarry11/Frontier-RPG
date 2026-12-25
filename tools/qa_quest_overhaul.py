@@ -272,6 +272,7 @@ def main():
     from qa_stat_conversions import findings as conversion_findings
     bad += [f"stat conversions: {x}" for x in conversion_findings()]
     # The compact tile lookups, which keep the world's memory near 1 GB instead of 5 (tools/qa_chunk_grid.py)
+    # The compact tile lookups, which keep the world's memory near 1 GB instead of 5 (tools/qa_ground_once.py)
     import subprocess as _sp
     _cg = _sp.run([sys.executable, "tools/qa_chunk_grid.py"], capture_output=True, text=True)
     if _cg.returncode:

@@ -7,6 +7,15 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (walking between maps)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Every zone change made a soft-edged copy of every piece of ground that was never drawn, and held three copies of the floor | Each piece is loaded once, held once, and kept as a solid picture when it is one: zone changes took about half as long, and a map holds a third as much ground (`ui/sprite_loader.py`) | `qa_ground_once` |
+| The tracker read all six thousand quests on every frame | The log is kept until a quest changes (`world/quest_manager.py`) | `qa_ground_once` |
+| Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
+| Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
+
 ## 25 Dec 2026 (the Snow Globe)
 
 | What was wrong | What fixed it | Guard |

@@ -505,14 +505,41 @@ def prewarm_chunk_sprites(tilemap, tile_size, feather_px=48):
     work.
     """
     drop_other_zones_chunks(tilemap)
-    for chunks in (getattr(tilemap, "ground_chunks", []),
+    ground = getattr(tilemap, "ground_chunks", [])
+    for chunks in (ground,
                    getattr(tilemap, "water_chunks", []),
                    getattr(tilemap, "obstacle_chunks", [])):
         for chunk in chunks:
             px_w = chunk["width_tiles"] * tile_size
             px_h = chunk["height_tiles"] * tile_size
-            get_landmark_sprite(chunk["sprite_key"], px_w, px_h)
-            get_feathered_chunk_sprite(chunk["sprite_key"], px_w, px_h, feather_px=feather_px)
+            _warm_ground(chunk["sprite_key"], px_w, px_h)
+            # only what the renderer draws (ui/tilemap_renderer.py _draw_chunk_layer): a painted map's chunks are "exact" and never get
+            # the feathered pass, nor do water and rock, and the rest are drawn oversized by the feather. Until 25 Dec 2026 this made a feathered
+            # copy of every chunk at a size that nothing ever asked for, a third of a zone change and of its memory
+            if chunks is ground and not chunk.get("exact") and chunk.get("only") is None:
+                get_feathered_chunk_sprite(chunk["sprite_key"], px_w + 2 * feather_px, px_h + 2 * feather_px, feather_px=feather_px)
+
+
+def _warm_ground(path, w, h):
+    """One piece of painted ground, held once. It's drawn at the size that it's painted, so the scaled copy would be the
+    same picture again; and ground with no see-through in it is kept as a solid picture, which draws several times faster."""
+    key = (path, w, h)
+    if key in _sprite_cache:
+        return
+    known = path in _sheet_cache
+    if known or not isinstance(path, str) or path.endswith("#mirror") or not os.path.isfile(path):
+        get_landmark_sprite(path, w, h)
+        return
+    try:
+        surf = pygame.image.load(path)
+        solid = not surf.get_masks()[3] and surf.get_colorkey() is None
+        if pygame.display.get_surface() is not None:
+            surf = surf.convert() if solid else surf.convert_alpha()
+        if surf.get_size() != (w, h):
+            surf = pygame.transform.smoothscale(surf, (w, h))
+    except (pygame.error, ValueError):
+        surf = None
+    _sprite_cache[key] = surf
 
 
 def drop_other_zones_chunks(tilemap):

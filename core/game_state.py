@@ -668,11 +668,14 @@ class GameStateManager:
         # book's listings) is freed rather than kept for the session; that one costs the full walk, inside a zone
         # change's own pause
         self._gc_zones = getattr(self, "_gc_zones", 0) + 1
-        if fresh or self._gc_zones % 8 == 0 or gc.get_freeze_count() > getattr(self, "_gc_kept", 0) + 400_000:
+        # (counting what's frozen walks all of it, 60 to 125 ms, so it's asked every other zone, and after a thaw)
+        thaw = fresh or self._gc_zones % 8 == 0 or (self._gc_zones % 2 == 0 and gc.get_freeze_count() > getattr(self, "_gc_kept", 0) + 400_000)
+        if thaw:
             gc.unfreeze()
         gc.collect()
         gc.freeze()
-        self._gc_kept = gc.get_freeze_count()
+        if thaw:
+            self._gc_kept = gc.get_freeze_count()
 
     def _auctioneer_here(self):
         """Is there an auctioneer on this map? Worked out once a map: the auction house's book is filled a few
