@@ -1,0 +1,3067 @@
+{
+  "quests": [
+    {
+      "quest_id": "dsh_off_the_boat",
+      "title": "Off the Boat",
+      "giver_npc_id": "dsh_boat",
+      "zone": "auberdine",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "Mind the gap! There's always a gap! Welcome to Auberdine, it's a lovely town, and you'll have to take my word for it, since I've only ever seen the first nine feet. I've got a crate of tea here for the inn. They get through more tea on the south side of this harbor than the whole of Kalimdor. I'd run it up myself, but I've got to turn her around before the horn goes, or I'll lose my place. Could you take it to Mona Careen for me? She's got the big wooden house with its feet in the water.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "dsq_tea",
+          "count": 1,
+          "label": "Take the crate of tea to Innkeeper Mona Careen, in Little Mercy"
+        }
+      ],
+      "accept_text": "It's straight up the pier, and then it's to your right. If you get wet, you've gone too far.",
+      "turn_in_text": "Oh, you darling. That's the good stuff, too. Get in here by the stove, I'll not have you dripping on the step.\n\nSo you'll be wondering. We're from Newfoundland, all of us on this side. We went to our beds there on the Monday, and we got up here on the Tuesday, houses and wharf and all, in the same fog that we'd gone to bed in. The elves came across to see what we were. My mother gave them a scone.\n\nThat's three years ago. It hasn't lifted since. If you want something to do, then go and see Leander, out on the pier. He's got it into his head that something answered him.",
+      "next_quest_id": "dsh_the_horn",
+      "turn_in_npc_id": "dsh_innkeeper",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "dsq_tea",
+            "name": "Crate of Tea",
+            "description": "It says 'THIS WAY UP' on the bottom.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Ratchet-Run Bracers",
+          "slot": "wrist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 27,
+          "required_level": 13,
+          "sell_price": 388,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Ratchet-Run Vambraces",
+          "slot": "wrist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 66,
+          "required_level": 13,
+          "sell_price": 388,
+          "identity": "crusader",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Ratchet-Run Sash",
+          "slot": "waist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 427,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_33"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_the_horn",
+      "title": "Leander's Horn",
+      "giver_npc_id": "dsh_horn",
+      "zone": "auberdine",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I sound her every four minutes. I've done it for three years, me and the two boys turn about, day and night. We had three dories out on the water the morning that it happened, that's nine men, and the elves had their ferry out. So you keep a horn going. You don't stop because you're tired. My trouble is that the crawlers have got in under the pier. They go for the pipe, they like the hum of it, and last night they'd bitten it through, and I was eleven minutes mending it. That's eleven minutes when somebody was listening, and there was nothing. If you'd go up the Long Strand and thin them out, then I'd sleep. I'd stand here and I'd sleep.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Shingle Crawler",
+          "count": 6,
+          "zone": "darkshore_north"
+        }
+      ],
+      "accept_text": "Go out by the north gate and keep left until your feet get wet. They'll come up out of the stones at you, so watch where you're standing.",
+      "turn_in_text": "That's quieter already. I can hear myself think, and I'm not sure that I care for it.\n\nI'll tell you what I told Mona. It was about a month back, at the bottom of the night. I gave her the one long pull, and I let go, and I was reaching for my tea. And it came back over the water, from a long way out. It was three short ones.\n\nI thought that it was the cold. But I've heard it on nine nights since. I've written them down.",
+      "next_quest_id": "dsh_three_short",
+      "requires_quests": [
+        "dsh_off_the_boat"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Horn-Keeper's Handguards",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 66,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "strength",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Horn-Keeper's Wand",
+          "slot": "ranged",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "caster",
+          "icon_id": "gear_inv_wand_02",
+          "weapon_damage_min": 22,
+          "weapon_damage_max": 30,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Horn-Keeper's Robe",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 4,
+            "spell_hit_rating": 5
+          },
+          "armor_value": 20,
+          "required_level": 13,
+          "sell_price": 777,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shirt_12"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_three_short",
+      "title": "Three Short",
+      "giver_npc_id": "dsh_horn",
+      "zone": "auberdine",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I can't tell where it's coming from. That's fog for you, it puts a sound down wherever it likes. My father used to do it with four men and a chart. You stand one at each end of the bay, and you all point at what you heard, and you draw the lines, and where they cross, that's your boat. I haven't got four men. I've got you, and you've got legs. Would you go down the coast for me, from the north to the south? Stop at the headland at Mist's Edge, and at the Long Strand, and out on Keeper's Point, and down at Drowned Bay. Take them in that order, since she's moving. I'll be sounding. You listen for what comes after.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "darkshore_north",
+          "label": "Listen for the answer, down the coast from the north to the south",
+          "spots": [
+            {
+              "x": 54,
+              "y": 26,
+              "text": "The horn goes, a long way south of you. You hold your breath. There it is. It's three short notes, very faint, and it's off to the south and west.",
+              "r": 3
+            },
+            {
+              "x": 60,
+              "y": 60,
+              "text": "It's a bit louder here. It's nearly due west of you. Something out there's got a slow creak in it as well, like a door.",
+              "r": 3
+            },
+            {
+              "x": 34,
+              "y": 107,
+              "text": "It's so close now that you find that you've put your hand up to wave. It's gone by you, and it's going south.",
+              "r": 3
+            },
+            {
+              "x": 64,
+              "y": 187,
+              "text": "The horn sounds. You count to twenty before you get your answer, and it's very faint, and it's away to the south. They've missed the harbor again.",
+              "r": 3
+            }
+          ],
+          "wrong": "You've taken them out of order, and she's moved. Leander said to go from the north to the south."
+        }
+      ],
+      "accept_text": "Leave your hood down, and don't stamp about. You'll want to cough, because everybody does.",
+      "turn_in_text": "West, and south, and gone by us, and gone. Give me that pencil.\n\nLook at that. She isn't drifting. You see how straight that is? She's going up and down, up and down, like a man looking for his keys. There's somebody at the wheel of that.\n\nTake that up to Shaldra. She's the harbormistress, she's there at the top of the pier with the book. I'd go myself, but I think that I might sit down.",
+      "next_quest_id": "dsh_who_answers",
+      "requires_quests": [
+        "dsh_the_horn"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Listener's Gloves",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "holy_spell_power": 8
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "holy",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Listener's Helm",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 4,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 81,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "tank",
+          "icon_id": "gear_inv_helmet_22"
+        },
+        {
+          "name": "Listener's Greaves",
+          "slot": "feet",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 44,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "earthen",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_who_answers",
+      "title": "Who Answers?",
+      "giver_npc_id": "dsh_harbor",
+      "zone": "auberdine",
+      "level_min": 13,
+      "level_max": 16,
+      "description": "Leander has sent you to me with a line on a piece of paper. He's a good man, and he's very tired, and I've told him for a month that it's the wind. I would like it to be the wind. If it's the wind, then I needn't do anything, and nothing's changed, and I can rule another line in the book. You've stood in four places and you've listened to it. You've got no reason to be kind to me. So you tell me what you think that it is, and I'll tell you if you're wrong. Who is it that's answering our horn?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "ferry"
+          ]
+        }
+      ],
+      "accept_text": "Think about what it said, and how often. A horn's like a hand. People only wave it in so many ways.",
+      "turn_in_text": "I'll write it down. No, I'll write it in ink.\n\nThere's a light on Keeper's Point, north of here. It's the oldest on this coast. It hasn't been lit since the first winter, because the great lens was broken, and nobody thought that there was anyone to light it for.\n\nNaelin Duskwatch still lives out there. He hasn't come into town for two years. Go and tell him that I said three short. He'll know what it means. He was in my class.",
+      "next_quest_id": "dsh_dark_lamp",
+      "requires_quests": [
+        "dsh_three_short"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Harbor Ledger Crossbow",
+          "slot": "ranged",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "crossbow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 706,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_crossbow_06",
+          "weapon_damage_min": 23,
+          "weapon_damage_max": 31,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Harbor Ledger Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 36,
+          "required_level": 13,
+          "sell_price": 706,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Harbor Ledger Slippers",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 14,
+          "required_level": 13,
+          "sell_price": 574,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_boots_09"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_dark_lamp",
+      "title": "The Dark Lamp",
+      "giver_npc_id": "dsh_light",
+      "zone": "darkshore_north",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "She told you three short, and she's certain of it? I beg your pardon, I'll have to put this down. I've had the lamp trimmed every night for three years. I don't know why. I couldn't light it, there's no lens, it'd be a candle in a bucket. There are robed people up at Bashal'Aran, they call themselves the Dark Strand. They came in the first winter, those cultists, and they broke it out of its frame, and they carried it off. They want it for looking into, I think. They pray to whatever they see. I've got the frame still, and I've got the lead to set it. If you could get me back four good pieces, then I could make a light. It wouldn't be as pretty as it was.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dark Strand Cultist",
+          "count": 5,
+          "zone": "darkshore_north"
+        },
+        {
+          "type": "fetch",
+          "target": "dsq_lens",
+          "count": 4
+        }
+      ],
+      "accept_text": "It's up the road and to the east, under the mountain. Wrap the pieces up in something, they'll take your fingers off.",
+      "turn_in_text": "That's the rim, and that's the bull's-eye. That's the bull's-eye! It isn't even scratched!\n\nHold the frame for me. A little higher than that. That's got it, I think.\n\nNow I'll tell you the bad news, because you've been honest with me. I can light it, and it'll be the brightest thing in Kalimdor, and it won't get as far as the end of the point. You can't shine a light through this. I've stood out here for three years, and I've watched it, and it doesn't come in off the sea like a fog ought to. It comes from behind me. It comes off the land.",
+      "next_quest_id": "dsh_off_the_land",
+      "requires_quests": [
+        "dsh_who_answers"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Lightkeeper's Spaulders",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 57,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Lightkeeper's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 86,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_shoulder_23"
+        },
+        {
+          "name": "Lightkeeper's Pendant",
+          "slot": "neck",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_off_the_land",
+      "title": "Off the Land",
+      "giver_npc_id": "dsh_light",
+      "zone": "darkshore_south",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "I've got a string here with knots in it. I hang it off the gallery with a feather on the end, and it tells me which way the fog's going, and I write it down. I've got three years of it. It comes up from the south, every hour of every day. It comes up the road, past the town and past my door, and it goes out over the water, and it stops there. That isn't weather. Weather changes its mind. There's a druid called Thaelan who camps in the Grove, below the Wildbend. If there's something wrong with the land down there, then he'll have felt it in his feet. Would you take him the book? Tell him that I'd like it back.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "dsq_logbook",
+          "count": 1,
+          "label": "Take Naelin's logbook to Thaelan Rootspeaker, at the Grove in Darkshore South"
+        }
+      ],
+      "accept_text": "You'll go through Auberdine and out by the south gate. Keep to the road once you're past the ruins, and if anybody wishes you good evening, then it's only manners to say it back.",
+      "turn_in_text": "This is Naelin's book, isn't it? He's drawn the feather, look, every single time. He always was a careful boy.\n\nNorth, and north, and north. And it's strongest at dusk. That's when I feel it, too. The old tree here shudders, as if somebody'd opened a door on it.\n\nI haven't wanted to say this aloud. There's only one thing south of the town that ever breathed. It's Ameth'Aran, and it's been under the ground for ten thousand years.",
+      "next_quest_id": "dsh_out_of_the_ground",
+      "turn_in_npc_id": "dsh_grove",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "dsq_logbook",
+            "name": "Naelin's Logbook",
+            "description": "There are three years in it, and there's a small neat feather on every page.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "dsh_dark_lamp"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Fogbound Mantle",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 18,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Fogbound Girdle",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 47,
+          "required_level": 14,
+          "sell_price": 485,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Fogbound Belt",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 29,
+          "required_level": 14,
+          "sell_price": 485,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_07"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_out_of_the_ground",
+      "title": "Out of the Ground",
+      "giver_npc_id": "dsh_grove",
+      "zone": "darkshore_south",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "I went up there, in the spring, to see for myself. I'm not a brave man. There are shades walking about on the terraces, and most of them won't trouble you, they've got somewhere to be. But there are some who've forgotten everything except that it hurt. They took hold of my arm, and it's still cold. Then there are the things in the road. I've been calling them stalkers. They aren't anybody. It's only the fog, when it's been left to itself for too long. I can't put my hands on the ground there and listen with all of that going on. Would you clear me a bit of quiet, up at Ameth'Aran?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Highborne Shade",
+          "count": 5,
+          "zone": "darkshore_south"
+        },
+        {
+          "type": "kill",
+          "target": "Fog Stalker",
+          "count": 3,
+          "zone": "darkshore_south"
+        }
+      ],
+      "accept_text": "If one of them speaks to you nicely, then leave that one be. It's the ones who don't speak that you'll need to watch.",
+      "turn_in_text": "I felt that. It was like a held note stopping.\n\nI put my ear to the ground, while you were gone. I heard water. It's a long way down, and it's round, and there's something in it that goes in, and out, and in. It's a moonwell. There's a moonwell under there, and it's breathing.\n\nThe Highborne never dug a well without writing on the stones around it. If it's down there, then it'll say so, up on the terraces.",
+      "next_quest_id": "dsh_written_on_the_stones",
+      "requires_quests": [
+        "dsh_off_the_land"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Rootspeaker's Breeches",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 45,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Rootspeaker's Band",
+          "slot": "ring",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 597,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        },
+        {
+          "name": "Rootspeaker's Legguards",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 72,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_pants_11"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_written_on_the_stones",
+      "title": "Written on the Stones",
+      "giver_npc_id": "dsh_grove",
+      "zone": "darkshore_south",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "They were a proud people, and they couldn't leave a wall alone. There'll be four stones on the terraces, at the four quarters. You'd read them the way that you'd walk around a well, in the direction that the moon goes. So you'd begin in the east, and you'd go to the south, and then the west, and you'd finish in the north. I'd go myself, but I'd stop at every word, and I'd argue with the grammar. Read them in the proper order, and then come and tell me what they say. I've got an idea that I won't like it.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "darkshore_south",
+          "label": "Read the four stones of Ameth'Aran, from the east, the way that the moon goes",
+          "spots": [
+            {
+              "x": 146,
+              "y": 70,
+              "text": "It's in the east. The letters are as sharp as if they'd been cut this morning. 'THIS WELL WAS SUNK FOR THE GREAT HOUSE, THAT ITS LAMPS SHOULD NEVER WANT.'",
+              "r": 3
+            },
+            {
+              "x": 126,
+              "y": 86,
+              "text": "It's in the south, and it's lying on its face. You've got to lift the edge. 'LET NO ONE GO DOWN TO IT EXCEPT BY THE LADY'S LEAVE.'",
+              "r": 3
+            },
+            {
+              "x": 104,
+              "y": 70,
+              "text": "This one's in the west, by the water. 'WHAT IS SAID OVER THE WELL, THE WELL WILL KEEP.'",
+              "r": 3
+            },
+            {
+              "x": 120,
+              "y": 58,
+              "text": "It's in the north. Somebody's scratched it, in a great hurry, with something that wasn't a chisel. 'IT KEPT IT. IT KEPT ALL OF IT. WE BREATHED IN'",
+              "r": 3
+            }
+          ],
+          "wrong": "That's out of order, and it doesn't make sense. Thaelan said to begin in the east, then the south, the west and the north."
+        }
+      ],
+      "accept_text": "If a word looks like 'lamp', then it's 'lamp'. If it looks like 'wife', then it's also 'lamp'. It was a difficult language.",
+      "turn_in_text": "'What is said over the well, the well will keep.'\n\nThey were all standing over it. The ground opened, and four hundred people breathed in at the same moment, and nobody ever breathed out.\n\nIt's kept it, all this time. And then a village came up out of nowhere, in the middle of a fog, and something down there thought, 'Oh. So that's how you do it.'\n\nThere's a lady by the statue who isn't like the others. I saw her in the spring, and I lost my nerve. Go and talk to her, will you? You've got an honest sort of face.",
+      "next_quest_id": "dsh_good_evening",
+      "requires_quests": [
+        "dsh_out_of_the_ground"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Stone-Reader's Leggings",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "fire_spell_power": 12
+          },
+          "armor_value": 22,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "fire",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Stone-Reader's Legplates",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 108,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "crusader",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Stone-Reader's Wristguards",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 10
+          },
+          "armor_value": 50,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_good_evening",
+      "title": "Good Evening",
+      "giver_npc_id": "dsh_anaya",
+      "zone": "darkshore_south",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "Good evening to you, I'm Anaya. You'll be the one who's been reading the walls. I'm glad that somebody has, my uncle was up a ladder for a year. I'm sorry about the others. They weren't always like that. They used to be such good company, and then one of them remembers the ceiling. You've got a question, and you're being very well brought up about it. You've come to ask me why we don't go. I'd like to hear you tell me, though. I've got into the habit of thinking about it by myself, and I'd like to know how it looks from the outside.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "stand"
+          ]
+        }
+      ],
+      "accept_text": "You needn't be careful of my feelings. I've found that they're a good deal tougher than my hands.",
+      "turn_in_text": "He was a druid, and I was a very silly girl in a very nice house. I'd told him that I'd come down to the harbor to see him, in the evening, when the lamps were lit. I was ten thousand years late.\n\nHe was there. He was sitting on a bench. He'd gone gray.\n\nWell, there are sixty people on the water, and it won't do.\n\nThe house won't listen to me. My mother's still giving a dinner. I'll have the front door opened for you. You'll have to go in there and tell them that the party's over.",
+      "next_quest_id": "dsh_the_party",
+      "requires_quests": [
+        "dsh_written_on_the_stones"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Dawnrunner's Bracers",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 31,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "feral",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Dawnrunner's Vambraces",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 75,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Dawnrunner's Cuffs",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 9
+          },
+          "armor_value": 15,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "shadow",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_the_party",
+      "title": "Dinner Is Served",
+      "giver_npc_id": "dsh_anaya",
+      "zone": "darkshore_south",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "You go in by the front, and there's a long hall. The dining room's on your left. Ysille has the run of it. She was our housekeeper, and she brought me up, and she'll come at you with a carving knife because of your boots. I'd ask you to be quick with her. She was always good to me. The music room's on the other side. There's a choir. They were singing when it happened, and they've held on to the last note ever since, and it's that, you see, it's that which won't let anybody in the house sit down. While they're still singing it, it's still that night. If they stopped, then I think that people would start to look at one another.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Housekeeper Ysille",
+          "count": 1,
+          "zone": "lamplit_house"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Evening Choir",
+          "count": 1,
+          "zone": "lamplit_house"
+        }
+      ],
+      "accept_text": "Wipe your feet, and then wipe them again. It won't make any difference, but she'll have seen you do it.",
+      "turn_in_text": "They've stopped singing. Do you hear that? I'd forgotten that you could hear the sea from here.\n\nDid Ysille say anything, at the end?\n\n'Tell Miss Anaya that her supper's in the oven.'\n\nYes, that's her all over. Give me a moment. I don't have to breathe, and I find that I keep doing it.",
+      "next_quest_id": "dsh_the_held_breath",
+      "requires_quests": [
+        "dsh_good_evening"
+      ],
+      "reward_exp": 1430,
+      "reward_gold": 5330,
+      "unique_item_defs": [
+        {
+          "name": "Dinner Guest's Longbow",
+          "slot": "ranged",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 1490,
+          "identity": "physical",
+          "icon_id": "gear_inv_weapon_bow_06",
+          "weapon_damage_min": 34,
+          "weapon_damage_max": 47,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Dinner Guest's Jerkin",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 65,
+          "required_level": 16,
+          "sell_price": 1862,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Dinner Guest's Robe",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "holy_spell_power": 17
+          },
+          "armor_value": 32,
+          "required_level": 16,
+          "sell_price": 1862,
+          "identity": "holy",
+          "icon_id": "gear_inv_shirt_green_01"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsh_the_held_breath",
+      "title": "The Held Breath",
+      "giver_npc_id": "dsh_anaya",
+      "zone": "darkshore_south",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "There's a stair at the end of the hall, and there's a man standing at the top of it. That's Theladris, who was captain of our watch, and my father told him that nobody was to go down to the well. Nobody ever told him that he could stop. You won't talk him around. I tried it with tears, once, when I was nine. Then there's the well. It isn't a person, what's in there. It's the breath that we all took. It's been let out by the spoonful, for three years, so as to keep us on our feet. If you break it, then there won't be any more. What's on the coast already will hang about for a while. But it'll be only fog, and it'll do what fog does.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Watch-Captain Theladris",
+          "count": 1,
+          "zone": "lamplit_house"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Held Breath",
+          "count": 1,
+          "zone": "lamplit_house"
+        }
+      ],
+      "accept_text": "It'll try to get into your chest. Let it all out before you go down the stair, and take small sips.",
+      "turn_in_text": "I felt it go. It was like putting down something that I'd been carrying up a hill.\n\nI'm still here, look. You can nearly see the statue through me. There's a little of it left, lying about in the low places. It'd keep the house going for a month, or it'd keep one person for a good deal longer than that.\n\nI said that to Cerellean, and I wish that I hadn't. He's gone and spoken to that nice man with the horn, and now there's an argument. Shaldra wants all of it burned off tonight. They're both quite right. You'd better go and hear them, since it's you that'll have to do it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dsh_the_party"
+      ],
+      "reward_exp": 1430,
+      "reward_gold": 5330,
+      "unique_item_defs": [
+        {
+          "name": "Last Breath's Hauberk",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "armor_value": 105,
+          "required_level": 16,
+          "sell_price": 1862,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_chest_chain"
+        },
+        {
+          "name": "Last Breath's Breastplate",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "haste": 5
+          },
+          "armor_value": 157,
+          "required_level": 16,
+          "sell_price": 1862,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_chest_plate05"
+        },
+        {
+          "name": "Last Breath's Cloak",
+          "slot": "back",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 20,
+          "required_level": 16,
+          "sell_price": 1024,
+          "identity": "tank",
+          "icon_id": "gear_inv_misc_cape_02"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsh_let_it_lift",
+      "title": "Let It Lift",
+      "giver_npc_id": "dsh_harbor",
+      "zone": "auberdine",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "I've known Cerellean for six thousand years, and I've never seen him happy until this spring. So I know what I'm asking of him. But I've got sixty-one names in this book, and nine more from across the harbor, and they've been out there for three years. There are children on that ship who've never seen the sun. I won't bring them in by inches. Naelin says that if he lights the great lamp tonight, while it's thin, then it'll burn off every scrap from here to Ashenvale. What's left of Ameth'Aran won't like that, and neither will those people in the robes. Will you go out to Keeper's Point and stand with him while he does it?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "dsh_burn_it_off",
+          "count": 1,
+          "label": "Stand at the foot of the light on Keeper's Point while Naelin burns the fog off"
+        }
+      ],
+      "accept_text": "It's this, or it's Cerellean's way, and it can't be both. Once it's gone, then it's gone.",
+      "turn_in_text": "She came in at dawn. I've never seen a ship so badly kept. They'd been living on fish, and rain, and on my sister's temper. Seventy, I counted. I'd lost nobody. I'd lost nobody at all.\n\nI asked the captain about the Tree. He looked at me, and he said, 'We never found it, Shaldra. And we never found that it wasn't there. It's a very big sea.'\n\nAnd you can see the sky. Uncle Ambrose has been standing in the road with his mouth open since six o'clock.\n\nCerellean was on his bench, when the light came around. She was sitting next to him. He says that she'd got as far as asking him what he'd like to do tomorrow. He told me to thank you. I think that he meant it. I think that it'll be a while.",
+      "next_quest_id": "dsh_a_letter_for_declan",
+      "requires_quests": [
+        "dsh_the_held_breath"
+      ],
+      "excludes_quests": [
+        "dsh_leave_a_little"
+      ],
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Clear Night's Gloves",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 8
+          },
+          "armor_value": 16,
+          "required_level": 16,
+          "sell_price": 724,
+          "identity": "void",
+          "icon_id": "gear_inv_gauntlets_17"
+        },
+        {
+          "name": "Clear Night's Gauntlets",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 52,
+          "required_level": 16,
+          "sell_price": 724,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_gauntlets_13"
+        },
+        {
+          "name": "Clear Night's Grips",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 33,
+          "required_level": 16,
+          "sell_price": 724,
+          "identity": "bear",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_leave_a_little",
+      "title": "Leave a Little",
+      "giver_npc_id": "dsh_druid",
+      "zone": "auberdine",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "I've no right to ask it. I'll say that first. Leander's a sailor, and he says that you needn't burn off a whole sky to bring in the one ship. He'd go out to meet her. He's got a long rope, and his two boys, and a dory. He'd have the horn on the pier and a bell in the boat, and he'd bring her down the line between them by ear. It'd take a week, and it'd be hard, and it'd be done by people who know what they're about. It'd leave a little. It'd be a mist, no more than that, down by the harbor, in the evenings. I'd need the road kept clear of the stalkers, so that what's left lies quiet, and I'd need some mageroyal to plant along the pier. It likes to grow where it's damp, and it holds the mist. I've waited for ten thousand years. I'd be glad of an hour a day.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fog Stalker",
+          "count": 5,
+          "zone": "darkshore_south"
+        },
+        {
+          "type": "gather",
+          "target": "herb_mageroyal",
+          "count": 3
+        }
+      ],
+      "accept_text": "It's this, or it's Shaldra's way. I'll abide by it, whichever you choose. I've had some practice.",
+      "turn_in_text": "They brought her in on the sixth night. I was on the pier. You couldn't see a thing. You could hear the horn, and the bell, and the horn, and then you could hear somebody on the water say, 'Is that Mona's kitchen? Is that toast?'\n\nThere were seventy of them. Shaldra's had her hand over her mouth since Thursday. She's asked them about the Tree, and they never found it, and they never found that it wasn't there. She's written that down.\n\nIt's still gray in the mornings. There's a bit of sun by noon, and Uncle Ambrose goes about telling everybody that he'd said so.\n\nAnd it comes in at dusk, about as high as your knee. I've planted it all the way along. She says that it's very pretty. She says that I might have done it a little sooner.",
+      "next_quest_id": "dsh_a_letter_for_declan",
+      "requires_quests": [
+        "dsh_the_held_breath"
+      ],
+      "excludes_quests": [
+        "dsh_let_it_lift"
+      ],
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Evening Walk's Handguards",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 3,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 79,
+          "required_level": 16,
+          "sell_price": 724,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_14"
+        },
+        {
+          "name": "Evening Walk's Staff",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 1393,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_goldfeathered_01",
+          "weapon_damage_min": 16,
+          "weapon_damage_max": 22,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Evening Walk's Hood",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 5,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 20,
+          "required_level": 16,
+          "sell_price": 892,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_helmet_35"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_a_letter_for_declan",
+      "title": "Letter for Declan",
+      "giver_npc_id": "dsh_horn",
+      "zone": "auberdine",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "They're home, and I've had a sleep. I had nineteen hours of it, and Mona had to hold a mirror to me. There's the one thing that I haven't mended. I've got a brother. Declan was here with the rest of us that first morning. He'd a wife in one of those dories, that's Siobhan, and by the end of the year he'd stopped going out on the pier with me. He said that I was a fool with a boiler. I hit him, God forgive me. He got on the Ratchet boat, and somebody told Fizzek that he's cooking for the orcs, in Orgrimmar. She's down there in my kitchen. She's as thin as a rail, and she's asked me where he is. I've written it all out. Would you put it in his hand?",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "dsq_letter",
+          "count": 1,
+          "label": "Take Leander's letter to his brother Declan Pike, in Orgrimmar"
+        }
+      ],
+      "accept_text": "He's got my nose, and he's got a ladle. If he won't read it, then you read it out.",
+      "turn_in_text": "I don't want it. You can tell him that I'm doing fine.\n\nIs that his writing? He always presses too hard. Look at that, he's gone through the page.\n\n'She's home, Dec. She's home, and she's asking for you, and I'm sorry about your tooth.'\n\nYou'll have to take this. Take the ladle. Somebody'll have to stir that, it catches.\n\nWhen's the next boat? No, it doesn't matter, I'll run it. I'll run it, and I'll swim the last bit. Is she really *home*?",
+      "next_quest_id": null,
+      "turn_in_npc_id": "dsh_declan",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "dsq_letter",
+            "name": "Leander's Letter",
+            "description": "He's pressed so hard that you could read it with your thumb.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "dsh_let_it_lift",
+        "dsh_leave_a_little"
+      ],
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Brother's Cap",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 40,
+          "required_level": 16,
+          "sell_price": 892,
+          "identity": "mender",
+          "icon_id": "gear_inv_helmet_21"
+        },
+        {
+          "name": "Brother's Pendant",
+          "slot": "neck",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 669,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        },
+        {
+          "name": "Brother's Coif",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 64,
+          "required_level": 16,
+          "sell_price": 892,
+          "identity": "earthen",
+          "icon_id": "gear_inv_helmet_07"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_fish_and_brewis",
+      "title": "Fish and Brewis",
+      "giver_npc_id": "dsh_nan",
+      "zone": "auberdine",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "Now, you can't make a proper fish and brewis without a bit of fish, and there's been no cod on this shore since we got here. I've tried it with everything. I tried it with a thing that had two heads. But those big crawlers, up on the Strand, there's a grand bit of meat in the leg, if you've got a hammer. I've the whole of the south side to feed, and the elves have started coming to the back door with a plate. They think that I don't see them. Would you ever get me some legs, duckie? Four would do it. Six would do it with some left over for the cat.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dsq_leg",
+          "count": 5
+        }
+      ],
+      "accept_text": "You'll want to twist, and then pull. If it's still got the crab on the other end, then twist again.",
+      "turn_in_text": "Look at the size of that! That's a leg and a half!\n\nThat goes in the pot, and that goes in, and there's your hard bread, and there's a few scrunchions. You sit there until it's done. I'll have no arguments.\n\nThat's the elf one's plate, on the end. The tall girl who does the lamps. She never says a word. She washed it up after herself, the last time, and she'd put a flower on it. I had to go and look at the sea for a minute.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Nan's Kitchen Blade",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 738,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_17",
+          "weapon_damage_min": 26,
+          "weapon_damage_max": 35,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Nan's Kitchen Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 33,
+          "required_level": 13,
+          "sell_price": 622,
+          "identity": "agility",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Nan's Kitchen Sash",
+          "slot": "waist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "fire_spell_power": 8
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 427,
+          "identity": "fire",
+          "icon_id": "gear_inv_belt_29"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_cats_in_the_fog",
+      "title": "Cats in the Fog",
+      "giver_npc_id": "dsh_sentinel",
+      "zone": "auberdine",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I've stood at this gate since the town was built, and there've always been moonstalkers in those woods. We used to have an understanding. They'd see me, and I'd see them, and they'd go around. Now neither of us can see a thing, and they've worked out that it suits them better. They came as far as the lamps, last night. They took a goat. I liked that goat. It belonged to the people across the harbor, and it used to come and stand with me. I'd go after them, but there's only one of me, and if I leave the gate then it's just a hole in a wall. Would you see to some of the moonstalkers on the north road?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Moonstalker Prowler",
+          "count": 6,
+          "zone": "darkshore_north"
+        }
+      ],
+      "accept_text": "Don't look for the cat, you won't see it. Look for the bit of fog that isn't moving.",
+      "turn_in_text": "I heard the last one from here. That'll give them something to think about.\n\nThey've sent me another goat. The man with the accordion walked it across. He said that it was a loan. It's got a ribbon on.\n\nI told him that a Sentinel doesn't keep pets. He said, 'No, my love, of course you don't,' and he left it here anyway. It's eating my cloak. I haven't got the heart to move.",
+      "next_quest_id": "dsh_the_pale_one",
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Gate-Warden's Waistguard",
+          "slot": "waist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 66,
+          "required_level": 13,
+          "sell_price": 427,
+          "identity": "crusader",
+          "icon_id": "gear_inv_belt_08"
+        },
+        {
+          "name": "Gate-Warden's Knife",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 738,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_15",
+          "weapon_damage_min": 26,
+          "weapon_damage_max": 35,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Gate-Warden's Cuffs",
+          "slot": "wrist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 8
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 388,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_bracer_04"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_the_pale_one",
+      "title": "The Pale One",
+      "giver_npc_id": "dsh_sentinel",
+      "zone": "auberdine",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "There's one that I didn't tell you about, because I didn't want to send you after it green. It's as white as milk. My mother used to talk about it. She called it the pale moonstalker, and she'd say that it only came down off the mountain when something was very wrong. I took it for a story. Then I saw it, on Tuesday, and it saw me. It's up at Mist's Edge. The other moonstalkers follow it. They do what it does, and it's got a taste for people now, so they will too. I don't like to say this of anything so old. But I've got children on both sides of that harbor, and they're learning to walk.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Pale Moonstalker",
+          "count": 1,
+          "zone": "darkshore_north"
+        },
+        {
+          "type": "kill",
+          "target": "Moonstalker Prowler",
+          "count": 3,
+          "zone": "darkshore_north"
+        }
+      ],
+      "accept_text": "It'll let you see it, just the once. That's when you need to look behind you.",
+      "turn_in_text": "So it's done. I'm sorry for it. I'd have liked it to be a story.\n\nMy mother was a Sentinel. She was on the Silverwake, she'd gone out to the Tree to see her sister. I don't tell people that. I tell them that I'm watching the road.\n\nIf you're ever out on the pier, late, and Leander's asleep on his feet, then you give that horn a pull for me. I'd do it myself. I'm on duty.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dsh_cats_in_the_fog"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "White Hunter's Breeches",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 42,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "White Hunter's Cloak",
+          "slot": "back",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 1
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 14,
+          "sell_price": 485,
+          "identity": "healer",
+          "icon_id": "gear_inv_misc_cape_22"
+        },
+        {
+          "name": "White Hunter's Legguards",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 13
+          },
+          "armor_value": 68,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_kettles_and_glaives",
+      "title": "Kettles and Glaives",
+      "giver_npc_id": "dsh_smith",
+      "zone": "auberdine",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I need charcoal, and I need the wood for it. It used to come down the coast in a cart, from people whom I'd known for a thousand years. They've stopped coming. I expect that they got as far as the gate, and they looked at it, and they went home. I've got nineteen kettles here, and I've got a leg for a stove, and somebody's false teeth. I was offered a commission by the temple once, for a blade to be carried in front of the moon. It took me sixty years. I'd rather have done the teeth. Would you cut me some ash? There's good standing timber on both sides of the town.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "wood_ashwood",
+          "count": 4
+        }
+      ],
+      "accept_text": "Take it from the ones that've come down already, if you can. The rest have had a hard enough time.",
+      "turn_in_text": "That'll burn clean. Thank you.\n\nDo you see this? It's the first kettle that I mended for them. I'd never seen one. I put silver in the seam, and I chased a vine down the spout. She said, 'My love, it's for boiling water.' She keeps it on a shelf, and she's never boiled a thing in it.\n\nI've learned to do them plain. But I sign them, underneath, very small. I don't think that anybody's noticed.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Nightforge Robe",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 11
+          },
+          "armor_value": 20,
+          "required_level": 13,
+          "sell_price": 777,
+          "identity": "void",
+          "icon_id": "gear_inv_shirt_orange_01"
+        },
+        {
+          "name": "Nightforge Legplates",
+          "slot": "legs",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 96,
+          "required_level": 13,
+          "sell_price": 777,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Nightforge Wristguards",
+          "slot": "wrist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 44,
+          "required_level": 13,
+          "sell_price": 388,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_things_that_love_the_dark",
+      "title": "Things That Love the Dark",
+      "giver_npc_id": "dsh_herbs",
+      "zone": "auberdine",
+      "level_min": 13,
+      "level_max": 15,
+      "description": "I've grown herbs on this coast since before there was a town, and I've been wrong about all of them. I'd always written that briarthorn wants the sun. I'd written it in four books. It's had no sun for three years, and it's taller than I am, and it's in flower! I've never been so delighted to be such a fool. I want to know if it's the same everywhere, or if I've only got a clever one. If you're going out on the road, would you bring me a few sprigs of whatever you find? I'd like some that's grown up in the north, where it's thickest. I'll do the rest. I'll be up all night. I've bought a new notebook.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_briarthorn",
+          "count": 4
+        }
+      ],
+      "accept_text": "It'll scratch you, and you mustn't scratch it back. Take it just above the second leaf.",
+      "turn_in_text": "Oh, look at that. Look at the back of the leaf! It's gone silver! It's been drinking the fog!\n\nDo you know, there's a boy across the harbor who wanted to be a botanist. He's called Fergus, he's nineteen. He'd read about photosynthesis. He sat on that wall and he explained it to me, and I'd known it for four thousand years, and I'd never thought about it from the leaf's side.\n\nI've put his name on the notebook, next to mine.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Fernsong's Bracers",
+          "slot": "wrist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 27,
+          "required_level": 13,
+          "sell_price": 388,
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Fernsong's Vambraces",
+          "slot": "wrist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "strength": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 66,
+          "required_level": 13,
+          "sell_price": 388,
+          "identity": "warden",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Fernsong's Gloves",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 505,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_gauntlets_08"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_what_do_you_say",
+      "title": "What Do You Say?",
+      "giver_npc_id": "dsh_priest",
+      "zone": "auberdine",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "You've been south? You've met them? I don't mean the ones who scream. I mean the others, the ones who wish you good evening. I've been a priestess for three thousand years, and I've buried a great many people, and I've always known exactly what to tell them, because they've never been able to say anything back. There's one who comes up the road at dusk. She stands at the south gate, and she looks at our lamps, and then she goes away again. I ought to speak to her. I've got it all prepared, and then I see her, and I go and polish something. What would you say to somebody who's been dead for ten thousand years?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "name"
+          ]
+        }
+      ],
+      "accept_text": "Tell me honestly. I've already thought of all of the holy things, and they sounded dreadful.",
+      "turn_in_text": "She's called Tishaeli. She was a kitchen maid. She was sixteen, and she'd been sent out for ice, and she was on the step when it happened. She's been trying to think what she did with the bucket.\n\nI've got forty-one names now. I do an hour every evening, and they queue up for it.\n\nIt's going to be a very long prayer, next year. I think that I'll have to bring some chairs.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Moonlight's Mace",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 838,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_11",
+          "weapon_damage_min": 27,
+          "weapon_damage_max": 37,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Moonlight's Jerkin",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 42,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Moonlight's Hood",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 18,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_38"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_bears_behaving_badly",
+      "title": "Bears Behaving Badly",
+      "giver_npc_id": "dsh_ranger",
+      "zone": "darkshore_north",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "The bears here eat thistles. That's all that they've ever done. You could walk past one with a fish in your hand, and it'd look at the thistle. Then it went dark, and the thistles went, and I've got four hundred hungry bears who've only just found out what their teeth are for. They don't enjoy it. You can see it in their faces. I've lost two rangers off the Mistwood road. I'm not angry with the bears. But I can't bring the sun back, and I can't feed them, and I've got to get people up and down this coast alive. I need you to bring the numbers down, and I'd be grateful if you'd do it quickly and not make a sport of it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Thistle Bear",
+          "count": 6,
+          "zone": "darkshore_north"
+        }
+      ],
+      "accept_text": "They'll stand up first. That's when they're making up their minds, so don't you wait for the answer.",
+      "turn_in_text": "Thank you. I heard two of our own go by on the road just now, and they were *talking*. Nobody's talked on that road since the autumn.\n\nI've been putting thistle seed down. I do it on my rounds, a pinch here and there, wherever there's a gap in the trees. Alanndra gave me a sack of it. She says that it might have learned something.\n\nThere was a cub at my fire last night. It'd found one, and it had carried it all of the way there to eat it in the warm. It's only got the one ear. I haven't named it. I'm not going to name it.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Swiftbow's Hauberk",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 68,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_chest_chain_03"
+        },
+        {
+          "name": "Swiftbow's Breastplate",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 102,
+          "required_level": 14,
+          "sell_price": 882,
+          "identity": "tank",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Swiftbow's Pendant",
+          "slot": "neck",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 529,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_the_ones_who_came_here",
+      "title": "The Ones Who Came Here",
+      "giver_npc_id": "dsh_bones",
+      "zone": "darkshore_north",
+      "level_min": 13,
+      "level_max": 16,
+      "description": "They come here to die. It's always been this beach. My grandmother walked up from Mulgore to see them, and her grandmother did, and they'd each give them a song, because nobody should lie down in a strange place without one. I came to do the same. Then the fog came, and I couldn't see the way home, and I thought, 'Well, Uda. You've got a lot of songs.' I've lost my voice this week, with the damp. There are three who haven't had theirs. I can teach it to you, it's only the one line. You'd start with the one nearest the sea, since she got the least far, and then you'd go to the one in the middle, and then you'd go to the great one, up by the grass. She nearly made it.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "darkshore_north",
+          "label": "Sing to the three great beasts on the Long Strand, from the sea up to the grass",
+          "spots": [
+            {
+              "x": 59,
+              "y": 73,
+              "text": "She's right at the edge. The tide's got most of her. You hum it, and you feel a bit of a fool, and then a wave comes in and it's in time with you.",
+              "r": 3
+            },
+            {
+              "x": 71,
+              "y": 64,
+              "text": "This one's lying on his side, as if he'd got comfortable. You sing it a little bit louder. There's a bird sitting on him, and it doesn't fly away.",
+              "r": 3
+            },
+            {
+              "x": 62,
+              "y": 56,
+              "text": "She's as long as a street. She'd got her chin up on the grass. You put your hand on the bone, and you sing her the whole of it, and nobody's there to hear, and you find that you've taken your hat off.",
+              "r": 3
+            }
+          ],
+          "wrong": "Uda said to start with the one nearest the sea, and work your way up to the grass."
+        }
+      ],
+      "accept_text": "It doesn't matter if you can't sing. They haven't got anything to compare it to.",
+      "turn_in_text": "I heard you. The whole beach heard you. You went flat on the last one, and I think that she'd have liked that.\n\nI've sat here for three years, wondering why they come. I had thought that it must be holy. I think now that it's just that somebody went first, and the next one didn't want to be alone.\n\nThere's an old man from the village who brings me soup. He sits there, and he doesn't talk, and then he goes. I asked him why, and he said, 'Well, you were by yourself, maid.' There you are, you see. It's the same thing.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Stillwater's Cap",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 36,
+          "required_level": 13,
+          "sell_price": 706,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_helmet_52"
+        },
+        {
+          "name": "Stillwater's Band",
+          "slot": "ring",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 529,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_22"
+        },
+        {
+          "name": "Stillwater's Coif",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 57,
+          "required_level": 13,
+          "sell_price": 706,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_helmet_35"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_half_a_river",
+      "title": "Half a River",
+      "giver_npc_id": "dsh_gauge",
+      "zone": "darkshore_north",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "Half of it's gone! It's a scandal! I've got a stick, and I've got a graph. The Cliffspring was up to the fourth notch for the whole of the first year, and then it went down to the second notch, and it did it in a *week*. Rivers don't do that. You've got to have either a drought, and I've been damp for three years, or you've got to have somebody with a wall. I went up to look, and there are naga all along the bank, with spears, and they're fishing out what's left. I counted eleven of them, and then one of them counted me. If you'd clear the fishers off, then I could get up as far as the falls, and I could prove it. I do so want to prove it!",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cliffspring Fisher",
+          "count": 6,
+          "zone": "darkshore_north"
+        }
+      ],
+      "accept_text": "They don't like being splashed, which you'd think they'd have thought about.",
+      "turn_in_text": "Thank you! I got all of the way to the pool! I got a reading! It's going *in* at the top at the fifth notch, and it's coming *out* at the second!\n\nThat's three notches of river, and it's inside the hill. There's a cave behind the waterfall. I put my head in, and somebody hissed at it.\n\nI'm an engineer. I know a dam when I can't see one. You'll have to go in there and tell her that it isn't hers.",
+      "next_quest_id": "dsh_the_weir",
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "River-Gauge Sash",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 8
+          },
+          "armor_value": 14,
+          "required_level": 14,
+          "sell_price": 485,
+          "identity": "shadow",
+          "icon_id": "gear_inv_belt_35"
+        },
+        {
+          "name": "River-Gauge Helm",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 86,
+          "required_level": 14,
+          "sell_price": 706,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_helmet_63"
+        },
+        {
+          "name": "River-Gauge Greaves",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 47,
+          "required_level": 14,
+          "sell_price": 574,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_the_weir",
+      "title": "The Weir",
+      "giver_npc_id": "dsh_gauge",
+      "zone": "darkshore_north",
+      "level_min": 14,
+      "level_max": 16,
+      "description": "She's called Lady Vesthra, she shouts it a good deal. I've been listening at the back of the falls with a tin cup. She's built a weir in there, right across the hill, and she's sitting on top of it. She isn't even using the water! She's only got it. I've met people like that. I used to work for one. It's the town's river. They've got two hundred people drinking out of it, and they've had to put a rope around the well. I've done the sums, and if you take her off the top of it, then the weight of the water ought to do the rest. You'd want to be standing to one side at that point. I can't say so strongly enough.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Lady Vesthra of the Weir",
+          "count": 1,
+          "zone": "cliffspring_falls"
+        }
+      ],
+      "accept_text": "You go in through the water itself. It's very cold, and you'll say a word. I said it too, and I'm a member of a society.",
+      "turn_in_text": "It's at the FOURTH NOTCH! It's at the FOURTH NOTCH! I was standing right here, and it took my stick!\n\nI don't care. I've got another stick.\n\nThey rang the bell, down in the harbor. The lady from the inn sent me up a whole pie, and it's got 'NOTCH 4' on the top of it in pastry. I'm going to have to write to somebody. I don't know who. I'm going to write to *everybody*.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dsh_half_a_river"
+      ],
+      "reward_exp": 1274,
+      "reward_gold": 4680,
+      "unique_item_defs": [
+        {
+          "name": "Weir-Breaker's Spear",
+          "slot": "main_hand",
+          "item_level": 18,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 1866,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_halberd_09",
+          "weapon_damage_min": 51,
+          "weapon_damage_max": 69,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Weir-Breaker's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 18,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 49,
+          "required_level": 14,
+          "sell_price": 1194,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Weir-Breaker's Cuffs",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 20,
+          "required_level": 14,
+          "sell_price": 746,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsh_look_at_the_seats",
+      "title": "Look at the Seats",
+      "giver_npc_id": "dsh_salvage",
+      "zone": "darkshore_north",
+      "level_min": 13,
+      "level_max": 16,
+      "description": "I go through what comes ashore. Somebody's got to. There's plenty of it that's only wood. But when there's a boat, you've got to go and look, because it might be one of ours, and somebody up there's got a light in the window for it. You look at the seats. If they're worn, then somebody sat there. If there's a name cut in one, then you've got to go up and knock on a door. I've done it twice. I can't face these three. They came in on Sunday, and I've been standing here with my hands in my pockets. Would you do it for me? You'd start with the big wreck to the north, then there's the rowboat, and there's a skiff to the south of that.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "darkshore_north",
+          "label": "Look at the seats of the three boats in Drowned Bay, from the north to the south",
+          "spots": [
+            {
+              "x": 62,
+              "y": 180,
+              "text": "It's a big one, and it's been under the sea for a hundred years. There's coral on the seats. Nobody's waiting for this one anymore.",
+              "r": 3
+            },
+            {
+              "x": 70,
+              "y": 191,
+              "text": "It's only a rowboat. The seats have never been sat on. There's a price on it, in chalk. It's fallen off somebody's deck.",
+              "r": 3
+            },
+            {
+              "x": 66,
+              "y": 200,
+              "text": "It's a skiff, and it's one of theirs. You can tell from the paint. The seats are worn as smooth as glass. There's a name cut into the middle one, and it says 'SIOBHAN'. The rope on the front of it hasn't snapped. It's been untied.",
+              "r": 3
+            }
+          ],
+          "wrong": "Wince said to start with the big wreck, and then it's the rowboat, and then it's the skiff to the south."
+        }
+      ],
+      "accept_text": "If it's bad, then you tell me straight. I've had it both ways, and it's better quick.",
+      "turn_in_text": "It said 'Siobhan'? That's Declan Pike's missus. That was her own boat, she built it. I'll have to go up and tell Leander.\n\nWhat do you mean, it was untied?\n\nYou don't untie yourself from a sinking boat. You'd cut it. You'd only sit there and pick out a knot if you'd got the time, and if you'd got something else to get into. You'd only do that if you were alongside of a *ship*.\n\nI'm not going to say anything. I'm not going to say one word to anybody until I'm sure. But I'm going to go and stand up there for a bit, where I can see the water.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Beachcomber's Spaulders",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 57,
+          "required_level": 13,
+          "sell_price": 706,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Beachcomber's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 86,
+          "required_level": 13,
+          "sell_price": 706,
+          "identity": "crusader",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Beachcomber's Cloak",
+          "slot": "back",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 485,
+          "identity": "strength",
+          "icon_id": "gear_inv_misc_cape_22"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_nobody_sleeps",
+      "title": "Nobody Sleeps",
+      "giver_npc_id": "dsh_bear",
+      "zone": "darkshore_south",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "Blackwood sleep in winter. All of us, in the hill, in the leaves. It gets dark, and we sleep. It gets light, and we wake up. That's how you know. Now it's a bit dark all the time, and it's never dark, and it's never light. So we lie down, and we don't sleep, and we get up. That's three winters now. Moss-Ear went for a walk, so his head is better. The others aren't better. The warriors hit the trees. They hit the deer, and the elves on the road, and then they cry. The shaman say that it's spirits. Moss-Ear says that they're very, very tired. You hit them, please, so that they lie down. Do it hard. They'll wake up sore, and they'll say thank you.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Blackwood Warrior",
+          "count": 4,
+          "zone": "darkshore_south"
+        },
+        {
+          "type": "kill",
+          "target": "Blackwood Shaman",
+          "count": 3,
+          "zone": "darkshore_south"
+        }
+      ],
+      "accept_text": "Hit on the top of the head. It's the thickest bit. Moss-Ear knows this from his cousin.",
+      "turn_in_text": "You hear that snoring? That's Korg, he snores like a tree falling! Moss-Ear hasn't heard Korg for three years!\n\nAh, it's a good noise. Moss-Ear is going to sit here and listen to it.\n\nBut there are forty cubs, and they are in the hill, with Urshka. She is Den-Mother. She has carried them to bed every night, and they get up, and she carries them back. She is the strongest of us, and she is the most tired. She won't let anybody in.",
+      "next_quest_id": "dsh_den_mother",
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Moss-Ear's Robe",
+          "slot": "chest",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 7,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 22,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_chest_cloth_37"
+        },
+        {
+          "name": "Moss-Ear's Girdle",
+          "slot": "waist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 10
+          },
+          "armor_value": 50,
+          "required_level": 15,
+          "sell_price": 547,
+          "identity": "storm",
+          "icon_id": "gear_inv_belt_20"
+        },
+        {
+          "name": "Moss-Ear's Belt",
+          "slot": "waist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 31,
+          "required_level": 15,
+          "sell_price": 547,
+          "identity": "feral",
+          "icon_id": "gear_inv_belt_07"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_den_mother",
+      "title": "Den-Mother",
+      "giver_npc_id": "dsh_bear",
+      "zone": "darkshore_south",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "Urshka isn't bad. You must know this first. When Moss-Ear was small, he fell in the river, and she came in after him, and she was already old. But she thinks that everyone who comes to the den has come to wake the cubs. She broke Moss-Ear's arm. She didn't know that it was him. He saw her face, after, when she knew. She won't lie down while there's somebody standing up. So somebody must go in there, and must make her lie down. It's a hard thing to ask of you. Thaelan has made a drink for her, with herbs, and Moss-Ear will bring it when it's safe. Then she will sleep, and the cubs will see her sleeping, and they will sleep. They only want to do what she does.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Den-Mother Urshka",
+          "count": 1,
+          "zone": "blackwood_den"
+        }
+      ],
+      "accept_text": "Go quiet past the shelves. If a cub looks at you, then don't talk. Put your finger on your mouth, like this.",
+      "turn_in_text": "She drank it, and she said Moss-Ear's name, and she said, 'Did you wash?' and she was asleep.\n\nThen the little one came and got under her arm. Then there was another one. Then there were so many that you couldn't see her.\n\nThere's forty of them. Moss-Ear counted them twice. They are all asleep.\n\nMoss-Ear is going to go in there and lie down, too. You will watch the road? You don't need to do it for long. It's only until the spring.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dsh_nobody_sleeps"
+      ],
+      "reward_exp": 1352,
+      "reward_gold": 5005,
+      "unique_item_defs": [
+        {
+          "name": "Den-Mother's Waistguard",
+          "slot": "waist",
+          "item_level": 19,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 103,
+          "required_level": 15,
+          "sell_price": 920,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_belt_03"
+        },
+        {
+          "name": "Den-Mother's Staff",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 2090,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_11",
+          "weapon_damage_min": 21,
+          "weapon_damage_max": 29,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Den-Mother's Gloves",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 21,
+          "required_level": 15,
+          "sell_price": 1087,
+          "identity": "caster",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsh_nine_days_of_nothing",
+      "title": "Nine Days of Nothing",
+      "giver_npc_id": "dsh_scout",
+      "zone": "darkshore_south",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "They told me, 'Rakha, go north, and find out what the elves are hiding.' So I came up here, and I sat on a rock, and I've got a full report. It says, 'Fog.' It's got a second page. That says, 'More fog.' I could go home tomorrow. I've got a commander who never stops talking, and I've got a bunk under a man who sings. I don't want to go home. I need a reason to stay on, that's all. There's grizzlies on the river, and they've got a real grudge about something. If they were to come down on Ashenvale, that'd be a military matter. So I'd need somebody to look into it. You could look into it quite hard, with an axe.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Raging Grizzly",
+          "count": 6,
+          "zone": "darkshore_south"
+        }
+      ],
+      "accept_text": "I'd come with you, but I'm observing. I'm doing it now, look.",
+      "turn_in_text": "Six of them! That's an incident! I can get another three weeks out of an incident!\n\nHere's page three. 'There are grizzlies, they're large, and the situation's developing.'\n\nThere's an old human on the spit who catches flatfish. He walked over on the fourth day, and he gave me one. He'd cooked it. He didn't ask me what I was doing here, and he didn't look at my axe. We just had a bit of fish, and we looked at where the sea was.\n\nI'm not putting him in the report. He's nobody's business.",
+      "next_quest_id": "dsh_a_situation",
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Splitlip's Breeches",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 45,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Splitlip's Pendant",
+          "slot": "neck",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 597,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        },
+        {
+          "name": "Splitlip's Legguards",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 72,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_a_situation",
+      "title": "Developing Situation",
+      "giver_npc_id": "dsh_scout",
+      "zone": "darkshore_south",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "I've had a letter from my commander. He says, 'What do you mean, developing?' So it's got to develop. I've had a look about, and I think that I've got just the thing. There are crawlers all over the Long Spit. They've had the old man's nets, and they've had his lunch, and on Friday they had him up a post for two hours. He told me that he'd been admiring the view. That's an attack on a neutral party. I looked it up. That's an act of war, near enough, if you count crabs. I'd clear them off by myself, but I want to be able to write that I sent for help. It looks better. You clear me some crawlers off the spit, and I'll do the spelling.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Reef Crawler",
+          "count": 6,
+          "zone": "darkshore_south"
+        }
+      ],
+      "accept_text": "Watch the big one with the teeth, if you see him. He isn't a crab. I've left him out so far. I'm saving him for the spring.",
+      "turn_in_text": "It says here, 'The spit's secured, and the local population's grateful.' He's the population. He's sent you this.\n\nI had an answer to page three, as well. It's five words long. 'Good work, and stay there.'\n\nHe wants me to stay there! I've read it so many times that it's come apart!\n\nI'm going to build a bit of a roof. The old man's got some nails. He says that the sun used to go down right there, in the gap, and it'd go the whole way along the water to your feet. I'd like to see that. I'll put it in for the summer.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dsh_nine_days_of_nothing"
+      ],
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Long Spit Hood",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 20,
+          "required_level": 16,
+          "sell_price": 892,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_62"
+        },
+        {
+          "name": "Long Spit Legplates",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "parry_rating": 8
+          },
+          "armor_value": 114,
+          "required_level": 16,
+          "sell_price": 1115,
+          "identity": "warden",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Long Spit Wristguards",
+          "slot": "wrist",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 52,
+          "required_level": 16,
+          "sell_price": 557,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_the_good_silver",
+      "title": "The Good Silver",
+      "giver_npc_id": "dsh_scholar",
+      "zone": "darkshore_south",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "I'm an archaeologist. I trained for it in Lisbon. I've dug up spoons before, and you get one, and it's black, and it's bent, and you write forty pages about it, and you put it in a drawer. There are people walking around on those terraces with the whole canteen! I saw a shade polishing one. She was using her sleeve. I nearly died of it. I've asked them. Some of them are perfectly lovely, and they've promised to look one out for me, and then they forget. But the angry shades have got them too, and they aren't using them. They're holding on to them, that's all, because it was the last thing in their hands. Would you bring me a few of the spoons? I'll be so careful with them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Highborne Shade",
+          "count": 4,
+          "zone": "darkshore_south"
+        },
+        {
+          "type": "fetch",
+          "target": "dsq_spoon",
+          "count": 4
+        }
+      ],
+      "accept_text": "If one of them asks for it back, then for heaven's sake give it to her. I'll write that up instead.",
+      "turn_in_text": "It's got teeth marks, do you see? It's got tiny little teeth marks, there, on the bowl of it. That's a baby's.\n\nDo you know, I'd have been so happy with that? Three years ago? I'd have got a paper out of it. 'Evidence of Infant Weaning in Highborne Households'.\n\nI know whose it is. She's called Lyssirae. I met her on the steps. She was seven months old, and her mother's still carrying her.\n\nI'm going to take it back. I'm going to take them all back. I don't think that I'm an archaeologist anymore. I think that I might be a neighbor.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Field Notes Bracers",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 31,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "assassin",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Field Notes Vambraces",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 75,
+          "required_level": 15,
+          "sell_price": 497,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Field Notes Slippers",
+          "slot": "feet",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "fire_spell_power": 9
+          },
+          "armor_value": 15,
+          "required_level": 15,
+          "sell_price": 647,
+          "identity": "fire",
+          "icon_id": "gear_inv_boots_09"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_the_lady_with_the_lamp",
+      "title": "The Lady With the Lamp",
+      "giver_npc_id": "dsh_scholar",
+      "zone": "darkshore_south",
+      "level_min": 16,
+      "level_max": 18,
+      "description": "I've lost a student. She isn't dead, thank God, she's in Auberdine with a broken ankle. She'd been walking back in the dusk, and there was a lady on the path with a lamp. She was beautifully dressed. She said, 'This way, my dear, it's quicker.' And she walked her straight off the edge of the quay. She does it to everybody. I've got nine accounts of it. I asked the shades about her, up on the terraces, and they all looked at their feet. Somebody said that there'd been a fire on the night of the lamps, before the ground went, and that she'd led the guests out by the wrong door. I think that she's still trying to get it right. I don't think that she can.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Lady With the Lamp",
+          "count": 1,
+          "zone": "darkshore_south"
+        },
+        {
+          "type": "kill",
+          "target": "Highborne Shade",
+          "count": 3,
+          "zone": "darkshore_south"
+        }
+      ],
+      "accept_text": "You'll see the light first. Whatever she says to you, look at the ground, and not at the lamp.",
+      "turn_in_text": "It's gone out, hasn't it? I saw it go, from here. It was just gone, like that, between one step and the next one.\n\nDid she say anything?\n\n'Is that everybody?'\n\nOh, the poor woman. And what did you say to her?\n\nThat was the right thing to say. I hope that you'd have said it even if it wasn't true. I'm going to write her down as having got them all out. I'm the only one who's keeping a record, so I don't see who's going to stop me.",
+      "next_quest_id": null,
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Lamplight's Greatsword",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 1393,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_38",
+          "weapon_damage_min": 40,
+          "weapon_damage_max": 55,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Lamplight's Jerkin",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 47,
+          "required_level": 16,
+          "sell_price": 1115,
+          "identity": "mender",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Lamplight's Mantle",
+          "slot": "shoulder",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 11
+          },
+          "armor_value": 20,
+          "required_level": 16,
+          "sell_price": 892,
+          "identity": "shadow",
+          "icon_id": "gear_inv_shoulder_12"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsh_the_pleasure_of_your_company",
+      "title": "The Pleasure of Your Company",
+      "giver_npc_id": "item:dsq_invitation",
+      "zone": "auberdine",
+      "level_min": 15,
+      "level_max": 17,
+      "description": "It's an invitation, on good stiff paper, and the ink's run. It says, 'The Lady of the House requests the pleasure of the company of Master Cerellean Whiteclaw, at the lighting of the lamps.' Somebody's written on the back of it, in a much quicker hand, and they've underlined it twice. 'DO come, Mother says that you may. She's sitting you next to me.' It never got sent. It must have been in somebody's hand when the ground went. There's a druid of that name in Auberdine. He's usually on the last bench on the pier, in the evenings, and he always sits at the one end of it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "dsq_invitation",
+          "count": 1,
+          "label": "Take the invitation to Cerellean Whiteclaw, on the pier in Auberdine"
+        }
+      ],
+      "accept_text": "You might let him sit down first. It's come a long way, and it won't spoil if you wait a minute more.",
+      "turn_in_text": "I thought that they hadn't asked me.\n\nI was nobody. I'd got mud on my feet, and I'd no family. I stood at the bottom of the hill that night, and I could see all of the windows. I thought, 'Well, she's changed her mind.' I'd turned around. I was going home. That's the only reason that I wasn't on the hill.\n\nI've had that for ten thousand years. 'She'd changed her mind.'\n\n'Mother says that you may.'\n\nWould you excuse me? It's nearly dusk. I've got to go and put on a clean shirt.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "dsh_druid",
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Late Guest's Hauberk",
+          "slot": "chest",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 72,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "earthen",
+          "icon_id": "gear_inv_chest_chain_09"
+        },
+        {
+          "name": "Late Guest's Breastplate",
+          "slot": "chest",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 108,
+          "required_level": 15,
+          "sell_price": 995,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate09"
+        },
+        {
+          "name": "Late Guest's Band",
+          "slot": "ring",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 597,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_ring_15"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

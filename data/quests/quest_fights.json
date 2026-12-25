@@ -8650,6 +8650,41 @@
       "won": "It strikes twelve. It goes right through you, and it goes right through the house, and there are twelve of them, and they take their time.\n\nThen there's a creak, from a very long way up, and it's a chair. Somebody enormous clears his throat. \"Is it really?\" says a voice. \"Good heavens, so it is.\"",
       "objective": "sgl_strike_twelve"
     },
+    "dsh_burn_it_off": {
+      "zone": "Darkshore North",
+      "at": [
+        38,
+        108
+      ],
+      "radius": 5,
+      "level": 17,
+      "waves": [
+        [
+          "Highborne Shade",
+          "Highborne Shade",
+          "Fog Stalker"
+        ],
+        [
+          "Dark Strand Cultist",
+          "Dark Strand Cultist",
+          "Fog Stalker"
+        ],
+        [
+          "Highborne Shade",
+          "Highborne Shade",
+          "Fog Stalker",
+          "Fog Stalker"
+        ]
+      ],
+      "where": "the foot of the light on Keeper's Point",
+      "intro": "Naelin puts the flame to the wick, and he stands back. It catches, and it's so bright that you can see the bones in your own hand. All along the point the fog pulls away from it, and there are people standing in it, and they don't want to go.",
+      "between": [
+        "The light goes around, and you can see fifty yards of open water. You haven't seen fifty yards of anything since you got here. Something's coming up the path behind you, and it's chanting.",
+        "There's a star. There's only the one, straight up, and Naelin says a word under his breath that they don't teach at the temple. The last of the fog's coming in off the land, all at once."
+      ],
+      "won": "It goes out like a tide. It slides down off the point, and it goes over the shingle, and it's gone, and there's the sea. There's miles and miles of it.\n\nThere's a ship on it. She's a mile out, with her sails in rags, and she's got three small boats tied on behind her. Somebody on the deck's holding a tin horn, and he's looking straight at the light, and he's forgotten to blow it.",
+      "objective": "dsh_burn_it_off"
+    },
     "cb_wa_point_raid": {
       "zone": "West Azshara",
       "at": [

@@ -115,6 +115,12 @@
      ],
      "next": [
       {
+       "to": "Darkshore South",
+       "x": 66,
+       "y": 12,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Stonetalon East",
        "x": 68,
        "y": 196,
@@ -832,6 +838,13 @@
        "y": 296,
        "continent": "kalimdor",
        "via": "Camp Taurajo"
+      },
+      {
+       "to": "Auberdine",
+       "x": 285,
+       "y": 270,
+       "continent": "kalimdor",
+       "via": "Ratchet"
       },
       {
        "to": "Southern Stranglethorn",
@@ -1954,6 +1967,113 @@
        "to": "The Salt Road",
        "x": 197,
        "y": 96,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Darkshore North": {
+     "w": 184,
+     "h": 230,
+     "levels": [
+      13,
+      16
+     ],
+     "thumb": "darkshore_north.png",
+     "ways": [
+      {
+       "to": "Cliffspring Falls",
+       "x": 146,
+       "y": 56,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Auberdine",
+       "x": 106,
+       "y": 222,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Auberdine": {
+     "w": 134,
+     "h": 116,
+     "levels": [
+      13,
+      16
+     ],
+     "thumb": "auberdine.png",
+     "ways": [
+      {
+       "to": "Ratchet",
+       "x": 14,
+       "y": 60,
+       "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Darkshore North",
+       "x": 102,
+       "y": 10,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Darkshore South",
+       "x": 104,
+       "y": 106,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Central Barrens",
+       "x": 14,
+       "y": 60,
+       "continent": "kalimdor",
+       "via": "Ratchet"
+      },
+      {
+       "to": "Southern Stranglethorn",
+       "x": 14,
+       "y": 60,
+       "continent": "eastern_kingdoms",
+       "via": "Ratchet"
+      }
+     ]
+    },
+    "Darkshore South": {
+     "w": 192,
+     "h": 236,
+     "levels": [
+      15,
+      18
+     ],
+     "thumb": "darkshore_south.png",
+     "ways": [
+      {
+       "to": "The Lamplit House",
+       "x": 128,
+       "y": 54,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Blackwood Den",
+       "x": 166,
+       "y": 178,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Auberdine",
+       "x": 104,
+       "y": 10,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Ashenvale West",
+       "x": 112,
+       "y": 228,
        "continent": "kalimdor"
       }
      ]
@@ -3533,6 +3653,13 @@
        "x": 60,
        "y": 80,
        "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Auberdine",
+       "x": 24,
+       "y": 50,
+       "continent": "kalimdor",
+       "via": "Ratchet"
       },
       {
        "to": "Central Barrens",
@@ -5952,6 +6079,12 @@
    "y": 160,
    "continent": "kalimdor"
   },
+  "Ratchet": {
+   "zone": "Auberdine",
+   "x": 14,
+   "y": 60,
+   "continent": "kalimdor"
+  },
   "The Eighth Ring": {
    "zone": "Aurelion",
    "x": 35,
@@ -6018,12 +6151,6 @@
    "y": 296,
    "continent": "kalimdor"
   },
-  "Ratchet": {
-   "zone": "Central Barrens",
-   "x": 285,
-   "y": 270,
-   "continent": "kalimdor"
-  },
   "Veilfall Cave": {
    "zone": "Central Stranglethorn",
    "x": 40,
@@ -6035,6 +6162,24 @@
    "x": 150,
    "y": 100,
    "continent": "eastern_kingdoms"
+  },
+  "Cliffspring Falls": {
+   "zone": "Darkshore North",
+   "x": 146,
+   "y": 56,
+   "continent": "kalimdor"
+  },
+  "The Lamplit House": {
+   "zone": "Darkshore South",
+   "x": 128,
+   "y": 54,
+   "continent": "kalimdor"
+  },
+  "Blackwood Den": {
+   "zone": "Darkshore South",
+   "x": 166,
+   "y": 178,
+   "continent": "kalimdor"
   },
   "The Drowned Seep": {
    "zone": "Deadwind East",
@@ -7590,6 +7735,12 @@
    "y": 175,
    "continent": "kalimdor"
   },
+  "Gurbashi Arena: The Winner's Cup": {
+   "zone": "Central Stranglethorn",
+   "x": 150,
+   "y": 100,
+   "continent": "eastern_kingdoms"
+  },
   "Pearlwatch": {
    "zone": "Southern Stranglethorn",
    "x": 36,
@@ -7746,6 +7897,12 @@
    "y": 32,
    "continent": "eastern_kingdoms"
   },
+  "The Bloodsail Raider: The Wheel": {
+   "zone": "The Crossing",
+   "x": 58,
+   "y": 32,
+   "continent": "eastern_kingdoms"
+  },
   "The Galleon's Hold": {
    "zone": "The Bloodsail Anchorage",
    "x": 48,
@@ -7890,6 +8047,12 @@
    "y": 70,
    "continent": "kalimdor"
   },
+  "Scarlet Graveyard: The Spade": {
+   "zone": "Scarlet Monastery Grounds",
+   "x": 12,
+   "y": 34,
+   "continent": "eastern_kingdoms"
+  },
   "Scarlet Monastery: The Banned Shelf": {
    "zone": "Scarlet Monastery Grounds",
    "x": 14,
@@ -7926,7 +8089,19 @@
    "y": 92,
    "continent": "kalimdor"
   },
+  "Mazthoril: The Crown": {
+   "zone": "Winterspring South",
+   "x": 42,
+   "y": 92,
+   "continent": "kalimdor"
+  },
   "Darkwhisper Gorge: The Rift": {
+   "zone": "Winterspring South",
+   "x": 124,
+   "y": 158,
+   "continent": "kalimdor"
+  },
+  "Darkwhisper Gorge: The Keyhole": {
    "zone": "Winterspring South",
    "x": 124,
    "y": 158,
@@ -8236,6 +8411,24 @@
    "zone": "The Headwaters",
    "x": 112,
    "y": 12,
+   "continent": "eastern_kingdoms"
+  },
+  "The Sleeping Cat: The Ball of Wool": {
+   "zone": "The Mantelpiece",
+   "x": 112,
+   "y": 176,
+   "continent": "kalimdor"
+  },
+  "The Dandelion: The Fourth Leaf": {
+   "zone": "The Falling Star",
+   "x": 72,
+   "y": 96,
+   "continent": "kalimdor"
+  },
+  "The Big One: The Hook": {
+   "zone": "The Standing Sea",
+   "x": 150,
+   "y": 26,
    "continent": "eastern_kingdoms"
   },
   "The Foundations: The Deep Moorings": {

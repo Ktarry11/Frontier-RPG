@@ -1,0 +1,794 @@
+{
+  "_notes": "Darkshore South's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/darkshore_data.py.",
+  "The Pale Moonstalker": [
+    {
+      "name": "White Cat's Mantle",
+      "slot": "back",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 19,
+      "stat_template": "str_physical",
+      "item_id": "dsh_white_cats_mantle",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Claw Out of the Fog",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "dsh_claw_out_of_the_fog"
+    },
+    {
+      "name": "Moonstalker-Hide Gloves",
+      "slot": "hands",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "spirit": 2,
+        "intellect": 2
+      },
+      "secondary_stats": {
+        "healing_power": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 43,
+      "stat_template": "spi_healer",
+      "item_id": "dsh_moonstalker_hide_gloves",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Eye That Saw You First",
+      "slot": "neck",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "stat_template": "agi_physical",
+      "item_id": "dsh_eye_that_saw_you_first"
+    }
+  ],
+  "Old Limpet-Back": [
+    {
+      "name": "Barnacled Shell Shield",
+      "slot": "off_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 193,
+      "block_value": 22,
+      "stat_template": "str_physical",
+      "item_id": "dsh_barnacled_shell_shield"
+    },
+    {
+      "name": "Shellback Girdle",
+      "slot": "waist",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 69,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dsh_shellback_girdle"
+    },
+    {
+      "name": "Beak-Nipped Boots",
+      "slot": "feet",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 103,
+      "stat_template": "str_physical",
+      "item_id": "dsh_beak_nipped_boots"
+    },
+    {
+      "name": "Grey Pearl of the Strand",
+      "slot": "ring",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dsh_grey_pearl_of_the_strand"
+    }
+  ],
+  "The Lady With the Lamp": [
+    {
+      "name": "Lamp She Carried",
+      "slot": "off_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 11
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dsh_lamp_she_carried"
+    },
+    {
+      "name": "Gown of a Very Old Fashion",
+      "slot": "chest",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 34,
+      "stat_template": "int_caster",
+      "item_id": "dsh_gown_of_a_very_old_fashion"
+    },
+    {
+      "name": "Night-Glass Wand",
+      "slot": "ranged",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "weapon_damage_min": 36,
+      "weapon_damage_max": 49,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "dsh_night_glass_wand"
+    },
+    {
+      "name": "Slippers That Leave No Print",
+      "slot": "feet",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 11,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 23,
+      "stat_template": "spi_healer",
+      "item_id": "dsh_slippers_that_leave_no_print"
+    }
+  ],
+  "Longtooth of the Spit": [
+    {
+      "name": "Longtooth's Longer Tooth",
+      "slot": "main_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      },
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 57,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "dsh_longtooths_longer_tooth"
+    },
+    {
+      "name": "Salt-Matted Pelt",
+      "slot": "shoulder",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "spirit": 3,
+        "intellect": 2
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "armor_type": "leather",
+      "armor_value": 58,
+      "stat_template": "spi_healer",
+      "item_id": "dsh_salt_matted_pelt",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Sand-Scoured Greaves",
+      "slot": "legs",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 165,
+      "stat_template": "str_physical",
+      "item_id": "dsh_sand_scoured_greaves"
+    },
+    {
+      "name": "King of the Beach",
+      "slot": "ring",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "stat_template": "str_physical",
+      "item_id": "dsh_king_of_the_beach"
+    }
+  ],
+  "Housekeeper Ysille": [
+    {
+      "name": "Apron With the Keys Still On",
+      "slot": "waist",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 10,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 21,
+      "stat_template": "spi_healer",
+      "item_id": "dsh_apron_with_the_keys_still_on"
+    },
+    {
+      "name": "Carving Knife of the Great House",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "dsh_carving_knife_of_the_great_house"
+    },
+    {
+      "name": "Tray for the Good Glasses",
+      "slot": "off_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 193,
+      "block_value": 22,
+      "stat_template": "str_int_hybrid",
+      "item_id": "dsh_tray_for_the_good_glasses"
+    },
+    {
+      "name": "White Cotton Gloves",
+      "slot": "hands",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 21,
+      "stat_template": "int_caster",
+      "item_id": "dsh_white_cotton_gloves"
+    }
+  ],
+  "The Evening Choir": [
+    {
+      "name": "Hood of the Second Row",
+      "slot": "head",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 27,
+      "stat_template": "spi_healer",
+      "item_id": "dsh_hood_of_the_second_row"
+    },
+    {
+      "name": "Conductor's Baton",
+      "slot": "ranged",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 7,
+        "crit_chance_spell": 2
+      },
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 47,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "dsh_conductors_baton"
+    },
+    {
+      "name": "Folded Song, Never Finished",
+      "slot": "neck",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "dodge_rating": 6
+      },
+      "stat_template": "str_physical",
+      "item_id": "dsh_folded_song,_never_finished",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Choir-Stall Leggings",
+      "slot": "legs",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 105,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dsh_choir_stall_leggings"
+    }
+  ],
+  "Watch-Captain Theladris": [
+    {
+      "name": "Theladris's Moon Glaive",
+      "slot": "two_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "dsh_theladriss_moon_glaive"
+    },
+    {
+      "name": "Breastplate of the Last Watch",
+      "slot": "chest",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 13,
+        "mp5": 1
+      },
+      "armor_type": "plate",
+      "armor_value": 157,
+      "stat_template": "spi_healer",
+      "item_id": "dsh_breastplate_of_the_last_watch",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Watchman's Spaulders",
+      "slot": "shoulder",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 88,
+      "stat_template": "agi_physical",
+      "item_id": "dsh_watchmans_spaulders"
+    },
+    {
+      "name": "Doorkeeper's Boots",
+      "slot": "feet",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "strength": 6,
+        "agility": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 45,
+      "stat_template": "agi_physical",
+      "item_id": "dsh_doorkeepers_boots"
+    }
+  ],
+  "The Held Breath": [
+    {
+      "name": "Staff of the Drawn Breath",
+      "slot": "two_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 30,
+        "mp5": 3
+      },
+      "weapon_damage_min": 23,
+      "weapon_damage_max": 31,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "dsh_staff_of_the_drawn_breath"
+    },
+    {
+      "name": "Moonwell-Soaked Bracers",
+      "slot": "wrist",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 76,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dsh_moonwell_soaked_bracers"
+    },
+    {
+      "name": "Cold Iron of Ameth'Aran",
+      "slot": "main_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 57,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "dsh_cold_iron_of_ametharan"
+    },
+    {
+      "name": "Fog in a Ring of Glass",
+      "slot": "ring",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "dsh_fog_in_a_ring_of_glass"
+    }
+  ],
+  "Star-Reader Velanor": [
+    {
+      "name": "Chart of a Sky That's Gone",
+      "slot": "off_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "dsh_chart_of_a_sky_thats_gone"
+    },
+    {
+      "name": "Star-Reader's Long Coat",
+      "slot": "chest",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 68,
+      "stat_template": "agi_physical",
+      "item_id": "dsh_star_readers_long_coat"
+    },
+    {
+      "name": "Lens-Grinder's Bow",
+      "slot": "ranged",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "weapon_damage_min": 36,
+      "weapon_damage_max": 49,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "dsh_lens_grinders_bow"
+    },
+    {
+      "name": "Observatory Key",
+      "slot": "neck",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 8
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dsh_observatory_key"
+    }
+  ],
+  "Lady Vesthra of the Weir": [
+    {
+      "name": "Coral Crook of the Weir",
+      "slot": "two_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "spell_power": 17,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 21,
+      "weapon_damage_max": 29,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "dsh_coral_crook_of_the_weir"
+    },
+    {
+      "name": "Fishscale Wraps",
+      "slot": "wrist",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "strength": 5,
+        "agility": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 43,
+      "stat_template": "agi_physical",
+      "item_id": "dsh_fishscale_wraps"
+    },
+    {
+      "name": "Weir-Stake",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "dsh_weir_stake"
+    },
+    {
+      "name": "Vesthra's Tide-Beads",
+      "slot": "neck",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dsh_vesthras_tide_beads"
+    }
+  ],
+  "Den-Mother Urshka": [
+    {
+      "name": "Urshka's Bone Totem",
+      "slot": "off_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 19,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dsh_urshkas_bone_totem"
+    },
+    {
+      "name": "Leaf-Lined Leggings",
+      "slot": "legs",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 65,
+      "stat_template": "agi_physical",
+      "item_id": "dsh_leaf_lined_leggings"
+    },
+    {
+      "name": "Den-Mother's Heavy Paw",
+      "slot": "two_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "dsh_den_mothers_heavy_paw"
+    },
+    {
+      "name": "Winter Pelt of the Blackwood",
+      "slot": "back",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 4,
+        "dodge_rating": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 20,
+      "stat_template": "str_physical",
+      "item_id": "dsh_winter_pelt_of_the_blackwood"
+    }
+  ]
+}

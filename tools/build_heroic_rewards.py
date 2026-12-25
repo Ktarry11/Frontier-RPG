@@ -657,6 +657,8 @@ HEROIC_ONLY = {
                                            "Anybody can have a drink from it. You've only got to put a bit back.", "gear_epic_cup_on_a_chain"),
     "The Big One, Listening": ("hb_second_to_last_note", "Second to Last Note", "ranged", "weapon", "wand", "frost",
                                "You point it, and everybody leans in.", "gear_epic_second_to_last_note"),
+    "The Held Breath": ("ds_the_last_thing_they_all_said", "The Last Thing They All Said", "neck", "armor", None, "spirit_healer",
+                        "It's a small round bottle on a chain, with the cork in. It fogs up when you hold it. If you put it to your ear, somebody's just about to speak.", "gear_epic_the_last_thing_they_all_said"),
     "The Burr She Can't Reach": ("hb_collar_with_your_name_on_it", "Collar With Your Name on It", "neck", "armor", None, "feral",
                                  "It's got a bell on it, and the bell doesn't ring. She's seen to that.", "gear_epic_collar_with_your_name_on_it"),
     "The Wish With No Penny": ("hb_a_penny_of_your_own", "A Penny of Your Own", "main_hand", "weapon", "mace_1h", "high_healer",

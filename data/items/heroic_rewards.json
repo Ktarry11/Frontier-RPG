@@ -9,6 +9,7 @@
     "The Postmaster General": "hb_hat_with_nobody_in_it",
     "Old Mother Tarn, Who Wants It Back": "hb_cup_on_a_chain",
     "The Big One, Listening": "hb_second_to_last_note",
+    "The Held Breath": "ds_the_last_thing_they_all_said",
     "The Burr She Can't Reach": "hb_collar_with_your_name_on_it",
     "The Wish With No Penny": "hb_a_penny_of_your_own",
     "The Front Tree, Holding On": "hb_branch_hed_have_given_you",
@@ -7050,6 +7051,30 @@
       "attack_speed": 2.0,
       "block_value": 0,
       "heroic_only": "The Big One, Listening",
+      "bound": true
+    },
+    "ds_the_last_thing_they_all_said": {
+      "name": "The Last Thing They All Said",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 34
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It's a small round bottle on a chain, with the cork in. It fogs up when you hold it. If you put it to your ear, somebody's just about to speak.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_the_last_thing_they_all_said",
+      "heroic_only": "The Held Breath",
       "bound": true
     },
     "hb_collar_with_your_name_on_it": {

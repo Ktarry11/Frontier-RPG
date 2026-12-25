@@ -18668,6 +18668,196 @@
           }
         }
       }
+    },
+    "Darkshore North": {
+      "name": "Darkshore North",
+      "open_zone": {
+        "name": "Darkshore North",
+        "creatures": {
+          "Moonstalker Prowler": 4,
+          "Thistle Bear": 3
+        }
+      },
+      "subzones": {
+        "Mist's Edge": {
+          "name": "Mist's Edge",
+          "creatures": {
+            "Moonstalker Prowler": 6,
+            "Thistle Bear": 3,
+            "The Pale Moonstalker": 0
+          }
+        },
+        "Bashal'Aran": {
+          "name": "Bashal'Aran",
+          "creatures": {
+            "Dark Strand Cultist": 8
+          }
+        },
+        "The Long Strand": {
+          "name": "The Long Strand",
+          "creatures": {
+            "Shingle Crawler": 8,
+            "Old Limpet-Back": 0
+          }
+        },
+        "Cliffspring River": {
+          "name": "Cliffspring River",
+          "creatures": {
+            "Cliffspring Fisher": 6,
+            "Moonstalker Prowler": 3
+          }
+        },
+        "Keeper's Point": {
+          "name": "Keeper's Point",
+          "creatures": {
+            "Shingle Crawler": 5
+          }
+        },
+        "The Mistwood": {
+          "name": "The Mistwood",
+          "creatures": {
+            "Thistle Bear": 6,
+            "Moonstalker Prowler": 4
+          }
+        },
+        "Drowned Bay": {
+          "name": "Drowned Bay",
+          "creatures": {
+            "Shingle Crawler": 7
+          }
+        }
+      },
+      "caves": {
+        "Cliffspring Falls": {
+          "name": "Cliffspring Falls",
+          "creatures": {
+            "Cliffspring Diver": 4,
+            "Weir-Builder": 4,
+            "Lady Vesthra of the Weir": 0
+          }
+        }
+      }
+    },
+    "Darkshore South": {
+      "name": "Darkshore South",
+      "open_zone": {
+        "name": "Darkshore South",
+        "creatures": {
+          "Raging Grizzly": 4,
+          "Fog Stalker": 3
+        }
+      },
+      "subzones": {
+        "The Causeway": {
+          "name": "The Causeway",
+          "creatures": {
+            "Fog Stalker": 5,
+            "Raging Grizzly": 4
+          }
+        },
+        "Ameth'Aran": {
+          "name": "Ameth'Aran",
+          "creatures": {
+            "Highborne Shade": 8,
+            "Fog Stalker": 2,
+            "The Lady With the Lamp": 0
+          }
+        },
+        "The Drowned Quay": {
+          "name": "The Drowned Quay",
+          "creatures": {
+            "Reef Crawler": 5,
+            "Highborne Shade": 3
+          }
+        },
+        "Wildbend River": {
+          "name": "Wildbend River",
+          "creatures": {
+            "Raging Grizzly": 6,
+            "Fog Stalker": 2
+          }
+        },
+        "The Grove": {
+          "name": "The Grove",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Long Spit": {
+          "name": "The Long Spit",
+          "creatures": {
+            "Reef Crawler": 8,
+            "Longtooth of the Spit": 0
+          }
+        },
+        "Blackwood Hollow": {
+          "name": "Blackwood Hollow",
+          "creatures": {
+            "Blackwood Warrior": 5,
+            "Blackwood Shaman": 4
+          }
+        },
+        "Twilight Shore": {
+          "name": "Twilight Shore",
+          "creatures": {
+            "Reef Crawler": 5,
+            "Raging Grizzly": 3
+          }
+        }
+      },
+      "caves": {
+        "The Lamplit House": {
+          "name": "The Lamplit House",
+          "creatures": {
+            "Guest, Late for Dinner": 4,
+            "Hound of the House": 4,
+            "Lamp-Mist": 4,
+            "Servant Who Stayed On": 4,
+            "Watchman of Ameth'Aran": 4,
+            "Housekeeper Ysille": 0,
+            "Star-Reader Velanor": 0,
+            "The Evening Choir": 0,
+            "The Held Breath": 0,
+            "Watch-Captain Theladris": 0
+          }
+        },
+        "Blackwood Den": {
+          "name": "Blackwood Den",
+          "creatures": {
+            "Blackwood Den-Guard": 4,
+            "Sleepless Pathfinder": 4,
+            "Den-Mother Urshka": 0
+          }
+        }
+      }
+    },
+    "Auberdine": {
+      "name": "Auberdine",
+      "open_zone": {
+        "name": "Auberdine",
+        "creatures": {}
+      },
+      "subzones": {
+        "The Long Pier": {
+          "name": "The Long Pier",
+          "safe": true,
+          "creatures": {}
+        },
+        "Lampside": {
+          "name": "Lampside",
+          "safe": true,
+          "creatures": {}
+        },
+        "Little Mercy": {
+          "name": "Little Mercy",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Square": {
+          "name": "The Square",
+          "safe": true,
+          "creatures": {}
+        }
+      }
     }
   }
 }

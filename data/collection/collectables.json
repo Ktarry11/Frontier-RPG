@@ -3392,6 +3392,7 @@
           "Reader at the Back of the Queue",
           "Rider-Captain Aelthir",
           "Sorting Clerk, Night Shift",
+          "Star-Reader Velanor",
           "The Bound Magister",
           "Withered Magister"
         ]
@@ -3420,7 +3421,8 @@
           "Shadowsong Sentinel",
           "Stall-Keeper's Shade",
           "Unarrived Watchman",
-          "Unresting Guardian"
+          "Unresting Guardian",
+          "Watchman of Ameth'Aran"
         ]
       },
       "icon_id": "col_charm_undead",
@@ -3440,6 +3442,7 @@
         "sprite": "assets/creatures/az_ghost_handmaiden.png",
         "worn_by": [
           "Bound Highborne Servant",
+          "Housekeeper Ysille",
           "Lingering Highborne",
           "Promenade Handmaiden",
           "Queen's Handmaiden",
@@ -3453,22 +3456,23 @@
     },
     {
       "id": "form_az_ghost_hound",
-      "name": "Charm of the Drowned Hound",
+      "name": "Charm of the Hound of the House",
       "kind": "form",
-      "price": 3380000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Drowned Hound.",
+      "price": 230000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Hound of the House.",
       "effect": {
         "form_id": "form_az_ghost_hound",
-        "form_name": "Drowned Hound",
+        "form_name": "Hound of the House",
         "sprite": "assets/creatures/az_ghost_hound.png",
         "worn_by": [
           "Drowned Hound",
+          "Hound of the House",
           "Somebody's Dog",
           "Vault Hound"
         ]
       },
-      "icon_id": "col_charm_drowned",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_az_ghost_hound",
       "needs_art": false
     },
@@ -3491,7 +3495,8 @@
           "Red-Thread Courier",
           "The Choirmaster",
           "The Conductor",
-          "The Thrice-Drowned"
+          "The Thrice-Drowned",
+          "Watch-Captain Theladris"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -3513,6 +3518,7 @@
           "Court Tormented",
           "Eldarath Shade",
           "Forlorn Spirit",
+          "Highborne Shade",
           "Tormented Courtier"
         ]
       },
@@ -3905,6 +3911,7 @@
           "Barnacled Shorecrab",
           "Dry-Dock Crab",
           "Mere Mudclaw",
+          "Reef Crawler",
           "Reef Shorecrab",
           "Southridge Shorecrab",
           "Tideshell Crab"
@@ -4340,6 +4347,7 @@
           "Old-Growth Grizzly",
           "Skum",
           "Snowmaw",
+          "Thistle Bear",
           "Thornback Sow",
           "Ursal the Mauler"
         ]
@@ -4374,14 +4382,14 @@
     },
     {
       "id": "form_bear_4",
-      "name": "Charm of the Glacier Bear",
+      "name": "Charm of the Raging Grizzly",
       "kind": "form",
-      "price": 570000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Glacier Bear.",
+      "price": 240000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Raging Grizzly.",
       "effect": {
         "form_id": "form_bear_4",
-        "form_name": "Glacier Bear",
+        "form_name": "Raging Grizzly",
         "sprite": "assets/creatures/bear_4.png",
         "worn_by": [
           "Ancient Curse-Beast",
@@ -4394,13 +4402,14 @@
           "Mutanus the Devourer",
           "Old Icehide",
           "Old Spruceback",
+          "Raging Grizzly",
           "Saltgorge",
           "Snapjaw Leechswarm",
           "The Leavings",
           "Yearmaw"
         ]
       },
-      "icon_id": "col_charm_beast",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_bear_4",
       "needs_art": false
     },
@@ -8252,6 +8261,7 @@
         "form_name": "Mist Lurker",
         "sprite": "assets/creatures/cs_mist_lurker.png",
         "worn_by": [
+          "Fog Stalker",
           "Mist Lurker"
         ]
       },
@@ -8272,7 +8282,8 @@
         "sprite": "assets/creatures/cs_mist_prowler.png",
         "worn_by": [
           "Mist Prowler",
-          "Moonlighter"
+          "Moonlighter",
+          "The Pale Moonstalker"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -10536,6 +10547,7 @@
           "Aggem Thorncurse",
           "Blighted Courtier",
           "Burning Blade Cultist",
+          "Dark Strand Cultist",
           "Death Speaker Jargba",
           "Dreadmist Cultist",
           "Drownbell Powdermonkey",
@@ -15246,23 +15258,24 @@
     },
     {
       "id": "form_dw_dancing_ghost",
-      "name": "Charm of the Ballroom Phantom",
+      "name": "Charm of the Guest, Late for Dinner",
       "kind": "form",
-      "price": 2760000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Ballroom Phantom.",
+      "price": 150000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Guest, Late for Dinner.",
       "effect": {
         "form_id": "form_dw_dancing_ghost",
-        "form_name": "Ballroom Phantom",
+        "form_name": "Guest, Late for Dinner",
         "sprite": "assets/creatures/dw_dancing_ghost.png",
         "worn_by": [
           "Ballroom Phantom",
+          "Guest, Late for Dinner",
           "Somebody's Footsteps",
           "Unarrived Traveller",
           "Waltzing Pair"
         ]
       },
-      "icon_id": "col_charm_spirit",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_dw_dancing_ghost",
       "needs_art": false
     },
@@ -17446,6 +17459,7 @@
           "Brinecoil Priestess",
           "Hatecrest Tide Priestess",
           "Lady Szaressa",
+          "Lady Vesthra of the Weir",
           "Ravenwind Sea Witch",
           "Saltspine Tidecaller",
           "Tidelord Ssaravel"
@@ -17457,21 +17471,22 @@
     },
     {
       "id": "form_fe_naga_raider",
-      "name": "Charm of the Hatecrest Raider",
+      "name": "Charm of the Cliffspring Fisher",
       "kind": "form",
-      "price": 2120000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Hatecrest Raider.",
+      "price": 240000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Cliffspring Fisher.",
       "effect": {
         "form_id": "form_fe_naga_raider",
-        "form_name": "Hatecrest Raider",
+        "form_name": "Cliffspring Fisher",
         "sprite": "assets/creatures/fe_naga_raider.png",
         "worn_by": [
+          "Cliffspring Fisher",
           "Hatecrest Raider",
           "Ravenwind Raider"
         ]
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_fe_naga_raider",
       "needs_art": false
     },
@@ -18405,20 +18420,21 @@
     },
     {
       "id": "form_fw_deadwood_alpha",
-      "name": "Charm of Chieftain Grimpelt",
+      "name": "Charm of Den-Mother Urshka",
       "kind": "form",
-      "price": 3770000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Chieftain Grimpelt, which most people only ever see at the end of a dungeon.",
+      "price": 1580000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Den-Mother Urshka, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_fw_deadwood_alpha",
-        "form_name": "Chieftain Grimpelt",
+        "form_name": "Den-Mother Urshka",
         "sprite": "assets/creatures/fw_deadwood_alpha.png",
         "worn_by": [
-          "Chieftain Grimpelt"
+          "Chieftain Grimpelt",
+          "Den-Mother Urshka"
         ]
       },
-      "icon_id": "col_charm_demon",
+      "icon_id": "col_charm_bird",
       "art": "col_form_fw_deadwood_alpha",
       "needs_art": false
     },
@@ -18454,7 +18470,8 @@
         "form_name": "Deadwood Pathfinder",
         "sprite": "assets/creatures/fw_deadwood_pathfinder.png",
         "worn_by": [
-          "Deadwood Pathfinder"
+          "Deadwood Pathfinder",
+          "Sleepless Pathfinder"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -18473,6 +18490,7 @@
         "form_name": "Deadwood Shaman",
         "sprite": "assets/creatures/fw_deadwood_shaman.png",
         "worn_by": [
+          "Blackwood Shaman",
           "Deadwood Shaman",
           "Grumbar the Rot-Speaker"
         ]
@@ -18493,6 +18511,7 @@
         "form_name": "Deadwood Warrior",
         "sprite": "assets/creatures/fw_deadwood_warrior.png",
         "worn_by": [
+          "Blackwood Warrior",
           "Deadwood Warrior"
         ]
       },
@@ -18502,20 +18521,21 @@
     },
     {
       "id": "form_fw_deadwood_watcher",
-      "name": "Charm of the Deadwood Den Watcher",
+      "name": "Charm of the Blackwood Den-Guard",
       "kind": "form",
-      "price": 2390000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Deadwood Den Watcher.",
+      "price": 100000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Blackwood Den-Guard.",
       "effect": {
         "form_id": "form_fw_deadwood_watcher",
-        "form_name": "Deadwood Den Watcher",
+        "form_name": "Blackwood Den-Guard",
         "sprite": "assets/creatures/fw_deadwood_watcher.png",
         "worn_by": [
+          "Blackwood Den-Guard",
           "Deadwood Den Watcher"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_humanoid",
       "art": "col_form_fw_deadwood_watcher",
       "needs_art": false
     },
@@ -23704,6 +23724,7 @@
           "Tank Drip",
           "The Drizzle That Never Got Its Chance",
           "The First Drop",
+          "The Held Breath",
           "The River, That Night",
           "Wet Clay Hand"
         ]
@@ -24720,7 +24741,8 @@
           "Naga Myrmidon",
           "Naga Warrior",
           "Saltspine Warrior",
-          "Ves'thalla the Shrinekeeper"
+          "Ves'thalla the Shrinekeeper",
+          "Weir-Builder"
         ]
       },
       "icon_id": "col_charm_serpent",
@@ -24762,6 +24784,7 @@
         "sprite": "assets/creatures/naga_warrior.png",
         "worn_by": [
           "Brinecoil Raider",
+          "Cliffspring Diver",
           "Naga Coralspeaker",
           "Naga Tidecaller",
           "Ssaren the Salvage-Taker",
@@ -25470,7 +25493,8 @@
           "Cat That Got In",
           "Durotar Prowler",
           "Frostward Prowler",
-          "Mangrove Stiltstalker"
+          "Mangrove Stiltstalker",
+          "Moonstalker Prowler"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -26337,7 +26361,8 @@
         "sprite": "assets/creatures/pl_wailing_spirit.png",
         "worn_by": [
           "Spectral Researcher",
-          "Terrordale Spirit"
+          "Terrordale Spirit",
+          "The Evening Choir"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -26824,23 +26849,24 @@
     },
     {
       "id": "form_ps_mere_wisp",
-      "name": "Charm of the Rime Wisp",
+      "name": "Charm of the Lamp-Mist",
       "kind": "form",
-      "price": 510000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Rime Wisp.",
+      "price": 200000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Lamp-Mist.",
       "effect": {
         "form_id": "form_ps_mere_wisp",
-        "form_name": "Rime Wisp",
+        "form_name": "Lamp-Mist",
         "sprite": "assets/creatures/ps_mere_wisp.png",
         "worn_by": [
           "Feu Follet",
+          "Lamp-Mist",
           "Lus Wisp",
           "Mere Wisp",
           "Rime Wisp"
         ]
       },
-      "icon_id": "col_charm_spirit",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_ps_mere_wisp",
       "needs_art": false
     },
@@ -29240,6 +29266,7 @@
           "Frostsaber Stalker",
           "Garden Saber",
           "Goldwood Lynx",
+          "Longtooth of the Spit",
           "Pale Queen Ishaara",
           "Rift Sabertooth",
           "Rosewalk Saber",
@@ -31284,6 +31311,7 @@
           "Miss Ondine Fell, the Late Desk",
           "Mourner You've Never Met",
           "The Lady Who Wore the Same Red",
+          "The Lady With the Lamp",
           "The Weeping Committee"
         ]
       },
@@ -31407,6 +31435,7 @@
         "sprite": "assets/creatures/scholo_ghost_servant.png",
         "worn_by": [
           "Lorebound Shade",
+          "Servant Who Stayed On",
           "Spectral Tutor",
           "Substitute's Substitute",
           "The Welcoming Party",
@@ -32013,7 +32042,8 @@
         "sprite": "assets/creatures/sea_clambed_crab.png",
         "worn_by": [
           "Clambed Crab",
-          "Crab in Three-Four Time"
+          "Crab in Three-Four Time",
+          "Shingle Crawler"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -38980,6 +39010,7 @@
           "Mossback Snapper",
           "Old Darrowjaw",
           "Old Flat-Bottom",
+          "Old Limpet-Back",
           "Old Mossback",
           "Old Thondroril",
           "Riverbank Snapper",

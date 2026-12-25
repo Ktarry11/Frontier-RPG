@@ -18,7 +18,9 @@ How this file works:
 ## NEXT (Kyle, 24 Dec 2026)
 
 - More mythic dungeons, about eight to a batch: Kyle, 24 Dec 2026, "Alternate as you see fit bro. Eventually everything will be done". Fifty-six are built, in seven batches (`docs/mythic_design.md`). About fifty dungeons with a heroic don't have one yet
-- More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Eleven are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each). The thinnest levels left are 31 to 34 and 50 to 55, and Caelora's had the fewest
+- **The next few zones are WoW originals with a Frontier twist** (Kyle, 25 Dec 2026), and not too tacky: country first, one strange thing. Counted that morning, the thin levels are Kalimdor 13 to 18, the Eastern Kingdoms 49 to 51, and Caelora 22 to 24 and 34 to 36. Darkshore first (13 to 18), then the Hinterlands (48 to 51)
+- **Skull zones, frontier zones and their dungeons for the new zones** (Kyle, 25 Dec 2026: "you're not forgetting skull and frontier zones and Dungeons I hope"). The game has 36 skull and 11 frontier. Only two have gone in since the homebrew zones started. Names and counts only, never where
+- More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Twelve are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each)
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,
