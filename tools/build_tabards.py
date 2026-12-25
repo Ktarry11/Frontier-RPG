@@ -48,6 +48,9 @@ COLOURS = {
     "highbough_tribes": ((30, 120, 120), (200, 70, 40)),
     "aetherians": ((235, 235, 245), (205, 160, 50)),
     "the_long_hunt": ((92, 62, 40), (214, 156, 72)),
+    "the_kept_flame": ((214, 160, 30), (84, 54, 34)),
+    "the_long_table": ((116, 34, 44), (238, 232, 214)),
+    "the_revantusk": ((24, 104, 112), (236, 220, 180)),
     "the_unjoined": ((232, 226, 210), (58, 74, 150)),
     "the_unclaimed": ((176, 166, 146), (58, 112, 160)),
     "everlook": ((70, 120, 175), (225, 230, 240)),           # Everlook's frost blue with snow-white trim

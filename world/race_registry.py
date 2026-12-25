@@ -124,6 +124,7 @@ _OAREN_VARIANTS = [f"oaren_{i}" for i in range(1, 25)] + [f"oaren_w{i}" for i in
 # sheet: Grull the Younger, the ogre fused with the child he was, and the Bridge Echo, a liquidator caught mid-stride
 # on the broken bridge. NPC-only, one each, single-facing like the furbolgs.
 # Brackenwall's people (24 Dec 2026, Kyle's DW1, docs/dustwallow_art_prompts.md): 24 of them, front-only, and then Grull at the end.
+_KOBOLD_VARIANTS = [f"kobold_{i}" for i in range(1, 25)]      # sheet KW1, 25 Dec 2026: every one of them's got a candle on
 _OGRE_VARIANTS = [f"ogre_b{i}" for i in range(1, 25)] + ["ogre_1"]
 _ECHO_VARIANTS = ["echo_1"]
 
@@ -250,6 +251,14 @@ RACE_OPTIONS = [
         genders=[GenderOption("male", "Male", "", _OGRE_VARIANTS),
                  GenderOption("female", "Female", "", _OGRE_VARIANTS)],
         available=False,      # NPC-only: Brackenwall Village, and Grull the Younger in Deadwind Pass
+    ),
+    RaceOption(
+        race_id="kobold",
+        label="Kobold",
+        race_folder="kobold",
+        genders=[GenderOption("male", "Male", "", _KOBOLD_VARIANTS),
+                 GenderOption("female", "Female", "", _KOBOLD_VARIANTS)],
+        available=False,      # NPC-only: Wick End, in the Tallows
     ),
     RaceOption(
         race_id="echo",

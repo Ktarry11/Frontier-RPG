@@ -28184,6 +28184,50 @@
    ],
    "how": "prop"
   },
+  "flame_that_came_in_with_them": {
+   "name": "Flame That Came In With Them",
+   "slot": "trinket",
+   "item_level": 43,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 34
+   },
+   "armor_value": 0,
+   "required_level": 40,
+   "sell_price": 10169,
+   "flavor_text": "It's in a jar. It's no bigger than a lentil, and it's never been out.",
+   "identity": "healer",
+   "icon_id": "gear_epic_trinket_1",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:mend",
+    "Out of the Rain",
+    null
+   ],
+   "zone": "The Cold Stubs",
+   "place": "The First Saucer",
+   "x": 93,
+   "y": 29,
+   "scene": "It's on the oldest shelf, and it's behind the others, and you'd take it for a reflection.",
+   "asked": [
+    "The First Saucer",
+    "shelf~stumps",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "garden_tenders_tiny_rake": {
    "name": "Garden-Tender's Tiny Rake",
    "slot": "main_hand",
@@ -29791,6 +29835,93 @@
     "The Nursery",
     "egg~nest~web",
     "rare"
+   ],
+   "how": "prop"
+  },
+  "majestys_discarded_crown": {
+   "name": "Majesty's Discarded Crown",
+   "slot": "head",
+   "item_level": 44,
+   "rarity": "epic",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 20,
+    "agility": 13
+   },
+   "secondary_stats": {
+    "dodge_rating": 10
+   },
+   "armor_value": 158,
+   "required_level": 41,
+   "sell_price": 10648,
+   "flavor_text": "It's a ring of moth-down, with six little false eyes on it. They look at you.",
+   "identity": "bear",
+   "icon_id": "gear_epic_head_leather_1",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "dodge:stat",
+    "She Outgrew It",
+    "agility"
+   ],
+   "zone": "The Dipping House",
+   "place": "The Drying Hall",
+   "x": 139,
+   "y": 74,
+   "scene": "It's hung up on one of the drying racks, high up, where it'd be out of the way.",
+   "asked": [
+    "The Drying Hall",
+    "rack~mould",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "real_hands": {
+   "name": "Real Hands",
+   "slot": "hands",
+   "item_level": 44,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 14
+   },
+   "secondary_stats": {
+    "spell_power": 32
+   },
+   "armor_value": 64,
+   "required_level": 41,
+   "sell_price": 10648,
+   "flavor_text": "They're a pair of plain gloves, and they've been folded together as if they're holding on.",
+   "identity": "caster",
+   "icon_id": "gear_epic_hands_cloth_1",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:ward",
+    "She'd Got Two of Them All Along",
+    null
+   ],
+   "zone": "The Dipping House",
+   "place": "The Long Room",
+   "x": 159,
+   "y": 38,
+   "scene": "They're under the bench in the long room, wrapped up in a clean apron.",
+   "asked": [
+    "The Long Room",
+    "mould~rack",
+    "epic"
    ],
    "how": "prop"
   },
@@ -42247,6 +42378,238 @@
    "asked": [
     "The Barb",
     "mushroom~boulder~bones",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "tax_receipt": {
+   "name": "Tax Receipt",
+   "slot": "ring",
+   "item_level": 42,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 8,
+    "stamina": 5
+   },
+   "secondary_stats": {
+    "attack_power": 21
+   },
+   "armor_value": 0,
+   "required_level": 39,
+   "sell_price": 5644,
+   "flavor_text": "It's rolled up small and pushed through a ring. Somebody meant to ask for it back.",
+   "identity": "agility",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "crit:stat",
+    "One Candle, Received",
+    "attack_power"
+   ],
+   "zone": "The Long Gutter",
+   "place": "The Counting Gate",
+   "x": 159,
+   "y": 77,
+   "scene": "It's hooked on the bars of the cage, on the inside.",
+   "asked": [
+    "The Counting Gate",
+    "cage~fence~crates~stand",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "osrics_mallet": {
+   "name": "Osric's Mallet",
+   "slot": "main_hand",
+   "item_level": 42,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 11,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 30
+   },
+   "armor_value": 0,
+   "required_level": 39,
+   "sell_price": 5644,
+   "flavor_text": "It's been cleaned, and it's been oiled, and it's got a name on it.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 76,
+   "weapon_damage_max": 102,
+   "attack_speed": 2.6,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "hit:mark",
+    "Put Away in the Right Place",
+    null
+   ],
+   "zone": "The Long Gutter",
+   "place": "The Unlit Rows",
+   "x": 124,
+   "y": 98,
+   "scene": "It's leaning on the fence that he was mending, and there's a nail in it, half in.",
+   "asked": [
+    "The Unlit Rows",
+    "shelf~mound~fence~boulder",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "kind_thought_set": {
+   "name": "Kind Thought, Set",
+   "slot": "off_hand",
+   "item_level": 44,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 10,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "healing_power": 44
+   },
+   "armor_value": 0,
+   "required_level": 41,
+   "sell_price": 10648,
+   "flavor_text": "It's a lump of plain wax the size of an egg. It's always a bit warm.",
+   "identity": "healer",
+   "icon_id": "gear_epic_tome_2",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "stamina": 0.2
+   },
+   "does": [
+    "heal:stat",
+    "She'd Thought of Something Nice",
+    "haste"
+   ],
+   "zone": "The Long Gutter",
+   "place": "The Dipping Yard",
+   "x": 56,
+   "y": 60,
+   "scene": "It's in the yard, in the bottom of a mold that nobody's opened in two years.",
+   "asked": [
+    "The Dipping Yard",
+    "vat~rack~cart~mould~crates",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "gloves_for_holding_it": {
+   "name": "Gloves for Holding It",
+   "slot": "hands",
+   "item_level": 42,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 13,
+    "strength": 5
+   },
+   "secondary_stats": {
+    "defense_rating": 11
+   },
+   "armor_value": 229,
+   "required_level": 39,
+   "sell_price": 5644,
+   "flavor_text": "The palms are burned right through. The candle's still out.",
+   "identity": "tank",
+   "icon_id": "gear_inv_gauntlets_30",
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "parry_rating": 0.167
+   },
+   "does": [
+    "parry:stat",
+    "Somebody Tried to Relight It",
+    "block_value"
+   ],
+   "zone": "The Long Gutter",
+   "place": "The Snuffed Flame",
+   "x": 178,
+   "y": 155,
+   "scene": "They're lying at the foot of the dead candle, side by side, palms up.",
+   "asked": [
+    "The Snuffed Flame",
+    "mound~boulder~stumps",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "stick_squeak_brought": {
+   "name": "Stick Squeak Brought",
+   "slot": "main_hand",
+   "item_level": 44,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "sword_2h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 15,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 39
+   },
+   "armor_value": 0,
+   "required_level": 41,
+   "sell_price": 10648,
+   "flavor_text": "It's a very big stick. Somebody's hammered a good blade into it, and it's never been used.",
+   "identity": "strength",
+   "icon_id": "gear_epic_sword_2h_2",
+   "weapon_damage_min": 138,
+   "weapon_damage_max": 187,
+   "attack_speed": 3.4,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:mend",
+    "For the Monster",
+    null
+   ],
+   "zone": "The Long Gutter",
+   "place": "The Draft",
+   "x": 59,
+   "y": 211,
+   "scene": "It's lying by the draft, where she put it down when she heard the bell.",
+   "asked": [
+    "The Draft",
+    "door~boulder~stumps",
     "epic"
    ],
    "how": "prop"
@@ -55111,6 +55474,371 @@
     "rare"
    ],
    "how": "place"
+  },
+  "crooked_candle_taller_than_you": {
+   "name": "Crooked Candle, Taller Than You",
+   "slot": "main_hand",
+   "item_level": 40,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 22
+   },
+   "secondary_stats": {
+    "spell_power": 50
+   },
+   "armor_value": 0,
+   "required_level": 37,
+   "sell_price": 5120,
+   "flavor_text": "You can tell which day it was dipped on. It leans.",
+   "identity": "caster",
+   "icon_id": "gear_inv_staff_28",
+   "weapon_damage_min": 40,
+   "weapon_damage_max": 54,
+   "attack_speed": 3.4,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:mend",
+    "A Monday's Work",
+    null
+   ],
+   "zone": "The Tallows",
+   "place": "Wick End",
+   "x": 133,
+   "y": 117,
+   "scene": "It's standing with the others, and it's the only one that somebody's propped up with a brick.",
+   "asked": [
+    "Wick End",
+    "tower~stall~crates~lamp",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "hatpin_of_the_first_nineteen": {
+   "name": "Hatpin of the First Nineteen",
+   "slot": "neck",
+   "item_level": 40,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 6,
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "healing_power": 25
+   },
+   "armor_value": 0,
+   "required_level": 37,
+   "sell_price": 5120,
+   "flavor_text": "There weren't any holders in those days. You pinned it on, and you hoped.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "So It Wouldn't Fall Off",
+    null
+   ],
+   "zone": "The Tallows",
+   "place": "The First Flame",
+   "x": 119,
+   "y": 85,
+   "scene": "It's on the shelf, in a saucer that hasn't got any wax in it.",
+   "asked": [
+    "The First Flame",
+    "shelf~mound",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "splinter_of_a_tree_that_was_a_hat": {
+   "name": "Splinter of a Tree That Was a Hat",
+   "slot": "ranged",
+   "item_level": 40,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "bow",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 8,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 37,
+   "sell_price": 5120,
+   "flavor_text": "Somebody left their hat on the ground here, a thousand years ago, and it was raining wax.",
+   "identity": "agility",
+   "icon_id": "gear_inv_weapon_bow_07",
+   "weapon_damage_min": 61,
+   "weapon_damage_max": 83,
+   "attack_speed": 2.7,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:mark",
+    "It Grew",
+    null
+   ],
+   "zone": "The Tallows",
+   "place": "The Wickwood",
+   "x": 167,
+   "y": 56,
+   "scene": "It's bent around the back of one of the tallow trees, and it's a different brown.",
+   "asked": [
+    "The Wickwood",
+    "tree~pillar~stumps",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "amber_with_a_boot_in_it": {
+   "name": "Amber With a Boot in It",
+   "slot": "trinket",
+   "item_level": 40,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 8,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 37,
+   "sell_price": 5120,
+   "flavor_text": "The boot's laced up. There's a sock in it.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_talisman_01",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:stat",
+    "He Got Out of the Other One",
+    "armor"
+   ],
+   "zone": "The Tallows",
+   "place": "The Slow Fall",
+   "x": 43,
+   "y": 61,
+   "scene": "It's in under the falls, where it's gone clear, and you can see the laces.",
+   "asked": [
+    "The Slow Fall",
+    "boulder~falls",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "oar_with_a_small_paw_worn_in": {
+   "name": "Oar With a Small Paw Worn In",
+   "slot": "main_hand",
+   "item_level": 40,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 9,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "attack_power": 28
+   },
+   "armor_value": 0,
+   "required_level": 37,
+   "sell_price": 5120,
+   "flavor_text": "There's a place worn in the handle, about the size of a small paw.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_spear_01",
+   "weapon_damage_min": 98,
+   "weapon_damage_max": 133,
+   "attack_speed": 3.5,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "crit:stat",
+    "He's Got the One With Him",
+    "haste"
+   ],
+   "zone": "The Tallows",
+   "place": "The Saucers",
+   "x": 62,
+   "y": 101,
+   "scene": "It's in the reeds, and it's been put down flat, so that it wouldn't get stepped on.",
+   "asked": [
+    "The Saucers",
+    "reeds~arch~boulder~mushroom",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "bee_veil_slightly_chewed": {
+   "name": "Bee-Veil, Slightly Chewed",
+   "slot": "head",
+   "item_level": 40,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 12
+   },
+   "secondary_stats": {
+    "spell_power": 28
+   },
+   "armor_value": 55,
+   "required_level": 37,
+   "sell_price": 5120,
+   "flavor_text": "It's got one hole in it, and it's just the size of one bee.",
+   "identity": "caster",
+   "icon_id": "gear_inv_helmet_02",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "Hum Anyway",
+    "haste"
+   ],
+   "zone": "The Tallows",
+   "place": "The Honey Hill",
+   "x": 103,
+   "y": 171,
+   "scene": "It's hung on the back of the biggest hive, and there's something humming inside of it.",
+   "asked": [
+    "The Honey Hill",
+    "hive~mushroom",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "sunday_duster": {
+   "name": "Sunday Duster",
+   "slot": "off_hand",
+   "item_level": 40,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 7,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 30
+   },
+   "armor_value": 0,
+   "required_level": 37,
+   "sell_price": 5120,
+   "flavor_text": "It's a book of who's on which shelf. There's a cloth folded up in it.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:mana",
+    "Four Rows Before Dinner",
+    null
+   ],
+   "zone": "The Tallows",
+   "place": "Saucer Lane",
+   "x": 179,
+   "y": 167,
+   "scene": "It's tucked in behind the shelf at the top of the lane, for whoever comes next.",
+   "asked": [
+    "Saucer Lane",
+    "fence~shelf~lamp",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "doormat": {
+   "name": "Doormat",
+   "slot": "back",
+   "item_level": 40,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 8,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 20
+   },
+   "armor_value": 40,
+   "required_level": 37,
+   "sell_price": 5120,
+   "flavor_text": "Everybody's wiped their feet on it for three hundred years, and it hasn't complained yet.",
+   "identity": "strength",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:stat",
+    "Please Do",
+    "armor"
+   ],
+   "zone": "The Tallows",
+   "place": "The Dark Door",
+   "x": 201,
+   "y": 119,
+   "scene": "It's rolled up by the side of the door, and it's a good deal heavier than it looks.",
+   "asked": [
+    "The Dark Door",
+    "lamp~pillar",
+    "rare"
+   ],
+   "how": "prop"
   },
   "kojiras_unlucky_coconut": {
    "name": "Koji'ra's Unlucky Coconut",

@@ -240,6 +240,24 @@ DESIGNS = {
         ("legs", "the Doorwarden", ("str_tank",), "sta2 def1 block1", "str"),
         ("legs", "the Second Look", ("caster", "int_melee"), "sp2 int1 scrit1", "haste"),
     ]),
+    "the_revantusk": ("Knotted into a bit of net at Revantusk. You read it with your thumb.", [
+        ("shoulder", "the Nineteen", ("healer",), "hp1 spi2 mp5 1", "sta"),
+        ("shoulder", "the Cliff Path", ("agi_tank",), "agi1 dodge2 hit1", "sta"),
+        ("legs", "the Bean Rows", ("caster", "int_melee"), "sp1 int2 scrit1", "spi"),
+        ("legs", "the Boat-Bearer", ("str_melee", "str_tank"), "str2 sta1 hit1", "ap"),
+    ]),
+    "the_long_table": ("It's a dinner invitation, and there's an enchantment on the back.", [
+        ("shoulder", "the First Course", ("str_melee",), "ap1 str2 crit1", "hit"),
+        ("shoulder", "the Second Helping", ("pet_phys", "pet_hybrid"), "ap1 pet2 sta1", "agi"),
+        ("legs", "the Clean Napkin", ("healer",), "hp1 int2 scrit1", "haste"),
+        ("legs", "the Kept Seat", ("str_int_tank", "str_tank"), "sta1 parry2 block1", "def"),
+    ]),
+    "the_kept_flame": ("Written on candle paper. Hold it up to a light, and then don't hold it any closer.", [
+        ("shoulder", "the Long Wick", ("caster",), "fire2 int1 haste1", "scrit"),
+        ("shoulder", "the Forty Pockets", ("agi_int_ranged", "agi_int_melee"), "ap1 int2 hit1", "agi"),
+        ("legs", "the Seven Flames", ("healer",), "hp2 haste1 scrit1", "spi"),
+        ("legs", "the Poured Guard", ("str_tank",), "armor2 def1 str1", "sta"),
+    ]),
     "the_unclaimed": ("Stitched at Freewater, with no clan's mark anywhere on it.", [
         ("shoulder", "the Deserter's Ride", ("agi_melee", "agi_ranged"), "ap1 agi2 haste1", "crit"),
         ("shoulder", "the Water Carrier", ("healer",), "hp2 int1 mp5 2", "sta"),

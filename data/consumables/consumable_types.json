@@ -4942,6 +4942,62 @@
         "stamina": 45,
         "armor": 240
       }
+    },
+    {
+      "consumable_id": "rvt_big_othas_stock",
+      "name": "Big Otha's Stock",
+      "consumable_type": "elixir",
+      "description": "It's fish stew that's been boiled right down to a spoonful, and there's some turtle in it. +18 Stamina and +6 Health per 5 seconds for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 45,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 7200,
+      "sell_price": 60,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 18,
+        "hp5": 6
+      }
+    },
+    {
+      "consumable_id": "lgt_olgs_gravy",
+      "name": "Olg's Good Gravy",
+      "consumable_type": "elixir",
+      "description": "It comes in a bottle with a cork in, and there's a note on it that says to shake it and to say thank you. +14 Strength and +14 Agility for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 45,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 7200,
+      "sell_price": 60,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "strength": 14,
+        "agility": 14
+      }
+    },
+    {
+      "consumable_id": "kpt_dark_honey",
+      "name": "Jar of Dark Honey",
+      "consumable_type": "elixir",
+      "description": "It's off the bad hives. It won't hurt you, and it hums a bit going down. +30 Spell Power for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 40,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 6400,
+      "sell_price": 60,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "spell_power": 30
+      }
     }
   ],
   "food": [

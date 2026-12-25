@@ -103,7 +103,8 @@
         "also": [
           "hbe_fissure_north",
           "hbe_route_card",
-          "uc_dalaran_question"
+          "uc_dalaran_question",
+          "tal_a_number_and_a_column"
         ]
       },
       "kill_rep": {
@@ -509,56 +510,6 @@
           "ub_for_the_captains_log",
           "ub_a_days_holiday",
           "ub_a_good_view",
-          "dwm_his_good_leg",
-          "dwm_forty_clubs",
-          "dwm_how_do_you_do",
-          "dwm_the_fish_knife",
-          "dwm_forty_places",
-          "dwm_you_are_invited",
-          "dwm_nobody_on_the_menu",
-          "dwm_second_line",
-          "dwm_waistcoats",
-          "dwm_forty_napkins",
-          "dwm_quaggs_list",
-          "dwm_an_iron_lace",
-          "dwm_after_you",
-          "dwm_the_quiet_line",
-          "dwm_a_name_on_the_jar",
-          "dwm_none_of_hobs_business",
-          "dwm_nineteen",
-          "dwm_who_burned_blackhoof",
-          "dwm_a_kettle_at_four",
-          "dwm_relieved_on_the_tuesday",
-          "dwm_the_end_of_the_road",
-          "dwm_a_copper_and_a_goat",
-          "dwm_eight_corners",
-          "dwm_the_list",
-          "dwm_salvage_rights",
-          "dwm_is_it_this_street",
-          "dwm_a_tray_in_the_oven",
-          "dwm_the_flats",
-          "dwm_the_bar",
-          "dwm_forty_feet_down",
-          "dwm_three_and_a_stop",
-          "dwm_whats_the_motion",
-          "dwm_the_wrong_side",
-          "dwm_signing_them_in",
-          "dwm_the_other_list",
-          "dwm_one_at_a_time",
-          "dwm_ring_it",
-          "dwm_bruised_oranges",
-          "dwm_exact_to_the_inch",
-          "dwm_nine_hammocks",
-          "dwm_only_landing",
-          "dwm_a_place_at_the_table",
-          "dwm_four_seconds",
-          "dwm_what_do_they_eat",
-          "dwm_off_my_eggs",
-          "dwm_eleven_years",
-          "dwm_dont_knock",
-          "dwm_under_the_peat",
-          "dwm_smoke_in_your_eyes",
-          "dwm_a_red_feather",
           "lsk_eyes_like_plates",
           "lsk_lids_on_q",
           "lsk_the_heron",
@@ -742,40 +693,9 @@
           "dsh_the_good_silver",
           "dsh_the_lady_with_the_lamp",
           "dsh_the_pleasure_of_your_company",
-          "hin_one_more",
-          "hin_nobodys_flying",
-          "hin_a_bit_that_landed",
-          "hin_the_same_hand",
-          "hin_cousins",
-          "hin_what_they_were_promised",
-          "hin_nine_thousand",
-          "hin_the_shut_door",
-          "hin_somebodys_turn",
-          "hin_doing_beans",
-          "hin_the_top_step",
-          "hin_the_long_way_up",
-          "hin_take_out_the_first_one",
-          "hin_somebody_waved",
-          "hin_feathers",
-          "hin_one_barrel",
-          "hin_the_ravine",
-          "hin_forty_rangers",
-          "hin_who_signs_you_in",
-          "hin_isnt_she_wonderful",
-          "hin_the_last_daughter",
-          "hin_the_good_bit",
-          "hin_off_the_beat",
-          "hin_dust_on_their_hands",
-          "hin_where_they_landed",
-          "hin_who_did_the_pushing",
-          "hin_still_falling",
           "hin_no_sails",
-          "hin_let_them_sleep",
-          "hin_boot_of_theseus",
-          "hin_the_slow_green",
-          "hin_the_other_purple_ones",
-          "hin_something_to_finish",
-          "hin_white_out"
+          "dwm_forty_clubs",
+          "dwm_a_copper_and_a_goat"
         ],
         "_rate_note": "Kyle, 14 Dec 2026: \"reduce rep gain for main factions\". Lowered so Exalted comes about 70% of the way through the faction's quests, not 40-50% (qa_factions)."
       },
@@ -1398,7 +1318,10 @@
           "ub_nine_hundred_spoons",
           "ub_things_you_dropped",
           "ub_finders",
-          "ub_marta_and_edwin"
+          "ub_marta_and_edwin",
+          "dwm_four_seconds",
+          "dwm_what_do_they_eat",
+          "dwm_smoke_in_your_eyes"
         ]
       },
       "kill_rep": {
@@ -7509,6 +7432,465 @@
         "_comment": [
           "Gates, not a displayed ladder (the faction panel stays information only).",
           "TBC-style shelf (tools/build_long_hunt_shelf.py, 23 Dec 2026): friendly a ladle of the stew, honored a neck piece and a pattern, revered six blues and a pattern, exalted twelve epics at 76 and two recipes."
+        ],
+        "quests": {}
+      }
+    },
+    "the_revantusk": {
+      "name": "The Revantusk",
+      "description": "Trolls who walked down off Jintha'Alor in the night with their boats on their heads, four generations ago, and have lived on the beach at the bottom of it ever since.",
+      "home_zone": "hinterlands_east",
+      "home_name": "Revantusk, on the Hinterlands' shore",
+      "leader": {
+        "title": "Elder",
+        "name": "Torntusk",
+        "npc_id": "hin_elder",
+        "location": "Revantusk, Hinterlands East",
+        "line": "We're the ones who came down. If you've got sand in your boots, then you're one of us, near enough."
+      },
+      "_lore_note": "Kyle, 25 Dec 2026: 'Don't forget you can build new factions too.' docs/hinterlands_brief.md.",
+      "lore": [
+        "There's a mountain in the Hinterlands with a city going up the side of it, and all of the trolls who live up there are looking at the top. There were nineteen who looked down instead. They saw the sea. One night, when the drums were loud enough to cover it, they put their boats on their heads and they walked down to have a closer look.",
+        "That was four generations ago, and there's a village now. It's got an inn and a smith and a cook, and there's a jetty that's been mended so often that nobody's sure which bit is the first one. They fish, and they mend nets, and they grow beans in the sand, which everybody will tell you can't be done.",
+        "They haven't got any priests. Jin'zaro keeps the beat, and Zuka's got her jars, and Mishta sits on the cliff path and looks at people's hands. If you ask any of them who's in charge then they'll point at somebody else. It's usually the Elder, and he'll point at the soup.",
+        "They're friendly with the Horde, because Grom'gol buys their fish. They don't fly a flag. Somebody did make them one, and it was a good thick bit of cloth, and it's on the inn's second bed."
+      ],
+      "lore_revered": [
+        "When the nineteen went, a few people stayed behind so that somebody would be there in the morning to say that they'd gone fishing. It got them a day's start. The Revantusk know every one of those names. They say them when they push a new boat out, one for each oar.",
+        "Smith Vol'taro used to make chisels, up on the third landing. He was good at it and he was proud of it, and he never asked what they were for. He came down with the rest of them, and he's asked everybody what they want a thing for ever since. He once took a whole afternoon over a spoon.",
+        "They've still got cousins up there. On a quiet night they can hear them, and they're a little bit off the beat. Nobody in the village has ever thrown a stone back up that path. There are some who'd like to, and the Elder's told them that they'd only be throwing it at their aunt.",
+        "Their boats have eyes painted on them, so that they can see where they're going. The very first boat that came down that hill is upside down behind the inn. It leaks, and it's no use for anything, and somebody paints its eyes again every spring."
+      ],
+      "lore_exalted": [
+        "The oldest net in the village has got nineteen knots in it that don't do anything. A net-maker will tell you that they're a mistake. Every child in Revantusk gets shown them once, and is told which one's theirs, and which one belongs to somebody who didn't come.",
+        "The Vilebranch used to send people down to the beach to fetch them home. It'd be one every year or so, and he'd come with an axe and a speech. The Revantusk would give him some soup, and ask how his mother was. There are eleven families in the village who started that way.",
+        "The Elder has never told anybody that he counts the steps. He does it every morning before it's properly light, and he goes in and has his breakfast, and he doesn't say what he got to. His wife knows. She's been counting them too, and she thought that he didn't know.",
+        "They don't give out medals. If they've decided that you're one of them, then somebody will hand you the end of a net one morning, and go on talking about something else, and it'll be an hour before you notice that you've been mending it."
+      ],
+      "quest_rep": {
+        "default": 200,
+        "boss": 250,
+        "capstones": {},
+        "zones": [],
+        "_comment": "Per quest, paid by giver (tools/hinterlands_data.py).",
+        "also": [
+          "hin_one_more",
+          "hin_nobodys_flying",
+          "hin_a_bit_that_landed",
+          "hin_the_same_hand",
+          "hin_cousins",
+          "hin_what_they_were_promised",
+          "hin_nine_thousand",
+          "hin_the_shut_door",
+          "hin_somebodys_turn",
+          "hin_doing_beans",
+          "hin_the_top_step",
+          "hin_the_long_way_up",
+          "hin_take_out_the_first_one",
+          "hin_somebody_waved",
+          "hin_feathers",
+          "hin_one_barrel",
+          "hin_the_ravine",
+          "hin_forty_rangers",
+          "hin_who_signs_you_in",
+          "hin_isnt_she_wonderful",
+          "hin_the_last_daughter",
+          "hin_the_good_bit",
+          "hin_off_the_beat",
+          "hin_dust_on_their_hands",
+          "hin_where_they_landed",
+          "hin_who_did_the_pushing",
+          "hin_still_falling",
+          "hin_let_them_sleep",
+          "hin_boot_of_theseus",
+          "hin_the_slow_green",
+          "hin_the_other_purple_ones",
+          "hin_something_to_finish",
+          "hin_white_out"
+        ]
+      },
+      "dungeon_rep": {
+        "per_boss": 75,
+        "dungeons": [
+          "Jintha'Alor",
+          "The Stair Under the Stair"
+        ],
+        "_comment": "A boss kill on the stair, and under it, pays 75."
+      },
+      "kill_rep": {
+        "_comment": [
+          "The Vilebranch who'd have them back. 10 a kill, to the standing named."
+        ],
+        "creatures": {
+          "Vilebranch Scout": [
+            10,
+            "honored"
+          ],
+          "Vilebranch Headhunter": [
+            10,
+            "honored"
+          ],
+          "Vilebranch Soul-Drummer": [
+            10,
+            "revered"
+          ],
+          "Vilebranch Kennel Dog": [
+            10,
+            "revered"
+          ]
+        }
+      },
+      "rewards": {
+        "vendor_stock": {
+          "hin_shop": {
+            "friendly": [
+              "unique:tabard_the_revantusk",
+              "rvt_big_othas_stock"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:rvt_boat_eye_pendant",
+              "rep_rvt_sailcloth_wraps"
+            ],
+            "revered": [
+              "unique:rvt_net_menders_gloves",
+              "unique:rvt_cliff_path_boots",
+              "unique:rvt_snapjaw_shell_breastplate",
+              "unique:rvt_low_tide_hauberk",
+              "unique:rvt_off_the_beat_girdle",
+              "unique:rvt_beanfield_leggings",
+              "rep_rvt_hook_link_spaulders",
+              "inscription_the_revantusk_nineteen",
+              "inscription_the_revantusk_cliff_path",
+              "legwrap_the_revantusk_bean_rows",
+              "legwrap_the_revantusk_boat_bearer"
+            ],
+            "exalted": [
+              "unique:rvt_nineteenth_oar",
+              "unique:rvt_harpoon_that_asks",
+              "unique:rvt_first_boats_plank",
+              "rep_rvt_driftglass_band",
+              "rep_rvt_snapjaw_legguards",
+              "inscription_the_revantusk_nineteen_greater",
+              "inscription_the_revantusk_cliff_path_greater",
+              "legwrap_the_revantusk_bean_rows_greater",
+              "legwrap_the_revantusk_boat_bearer_greater"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "The usual shelf (tools/build_town_factions.py, 25 Dec 2026)."
+        ],
+        "quests": {}
+      }
+    },
+    "the_long_table": {
+      "name": "The Long Table",
+      "description": "The ogres of Brackenwall Village, who found a book of table manners on a barrel and have been doing their best with it.",
+      "home_zone": "brackenwall_village",
+      "home_name": "Brackenwall Village, in Dustwallow Marsh",
+      "leader": {
+        "title": "Chief",
+        "name": "Morok Twice-Washed",
+        "npc_id": "dwm_chief",
+        "location": "The long hut, Brackenwall Village",
+        "line": "There's a chair for you. It's got a cushion on it. Morok sat on the cushion first, to see if it was all right."
+      },
+      "_lore_note": "Kyle, 25 Dec 2026: 'Don't forget you can build new factions too.' docs/dustwallow_brief.md.",
+      "lore": [
+        "Brackenwall was a village that you went around. It had a gate with an ogre on it who shouted 'WHO' at people, and then he'd hit them, whatever they said. Then a barrel came in on the tide, and there was a book on it. It's called 'The Young Officer at Table'.",
+        "Professor Dunt could read a bit. He read it out loud on the first night, and nobody hit anybody for an hour, because they all wanted to know how it ended. It ends with cheese. They've been trying to do what it says for three years, and they've worn out two copies that Dunt made by hand.",
+        "It isn't a joke to them. There's a long table in the big hut, and there are rules about it. You wash first. You ask who's hungry, and you serve them before you serve yourself. You don't put anybody on the menu if you've been introduced. When it's all been eaten, everybody helps to clear.",
+        "The Horde's sent them an envoy to ask for forty clubs. The Longshore folk have sent them a jar of pickles. The ogres have put the two of them next to each other at dinner, and they've been watching to see which one passes the salt."
+      ],
+      "lore_revered": [
+        "Chief Morok beat every ogre in the swamp to be chief. Then he read page four, which is about apologizing. He's been going around them one at a time. He's done more than half, and two of them hit him, and he said thank you to both.",
+        "Bim and Bom have got two heads and one waistcoat, and they've read that you should let the other fellow go first. They once stood in a doorway from breakfast until it was dark. Somebody's cut the door wider for them now, and they say that it isn't the same.",
+        "Old Mother Quagg says that the book didn't change anybody. She says that they'd all been wanting to be asked how they were for years, and hadn't known that you were allowed to. The book only gave them permission. She says that's what most books are for.",
+        "There's a page that's missing. It's twenty-six, and it's in the index as 'Conversation, how to end'. It explains a great deal about dinner at Brackenwall, which usually goes on until everybody's asleep."
+      ],
+      "lore_exalted": [
+        "Dunt has a secret, and he told it to Hum, and Hum told it to the gate. There's a name written inside of the cover, in a small boy's hand, and he's crossed out 'Officer' and he's put 'Baker'. They'd like to give the book back, one day, if they knew who to give it to. They've been keeping it dry.",
+        "The first guest who ever came to dinner was a tinker who'd got lost in the fog. He was so frightened that he couldn't hold his spoon. Olg cut up his meat for him, and nobody said a word about it, because that's on page eleven. He comes back every year, and he brings his own spoon now.",
+        "There've been ogres who've left. The table wasn't for them, and they went off to be ordinary somewhere. There's a place laid for each of them every night, and it's cleared away again after, and Tolla washes the napkins with the rest.",
+        "They've started writing a book of their own. It's got one line on each page, because of the size of the handwriting. The first page says, 'If somebody comes to the gate, find out if they have had their dinner.' They couldn't think of a second rule that wasn't in the first one."
+      ],
+      "quest_rep": {
+        "default": 225,
+        "boss": 250,
+        "capstones": {},
+        "zones": [],
+        "_comment": "Per quest, paid by giver (tools/dustwallow_data.py).",
+        "also": [
+          "dwm_his_good_leg",
+          "dwm_how_do_you_do",
+          "dwm_the_fish_knife",
+          "dwm_forty_places",
+          "dwm_you_are_invited",
+          "dwm_nobody_on_the_menu",
+          "dwm_second_line",
+          "dwm_waistcoats",
+          "dwm_forty_napkins",
+          "dwm_quaggs_list",
+          "dwm_an_iron_lace",
+          "dwm_after_you",
+          "dwm_the_quiet_line",
+          "dwm_a_name_on_the_jar",
+          "dwm_none_of_hobs_business",
+          "dwm_nineteen",
+          "dwm_who_burned_blackhoof",
+          "dwm_a_kettle_at_four",
+          "dwm_relieved_on_the_tuesday",
+          "dwm_the_end_of_the_road",
+          "dwm_eight_corners",
+          "dwm_the_list",
+          "dwm_salvage_rights",
+          "dwm_is_it_this_street",
+          "dwm_a_tray_in_the_oven",
+          "dwm_the_flats",
+          "dwm_the_bar",
+          "dwm_forty_feet_down",
+          "dwm_three_and_a_stop",
+          "dwm_whats_the_motion",
+          "dwm_the_wrong_side",
+          "dwm_signing_them_in",
+          "dwm_the_other_list",
+          "dwm_one_at_a_time",
+          "dwm_ring_it",
+          "dwm_bruised_oranges",
+          "dwm_exact_to_the_inch",
+          "dwm_nine_hammocks",
+          "dwm_only_landing",
+          "dwm_a_place_at_the_table",
+          "dwm_off_my_eggs",
+          "dwm_eleven_years",
+          "dwm_dont_knock",
+          "dwm_under_the_peat",
+          "dwm_a_red_feather"
+        ]
+      },
+      "dungeon_rep": {
+        "per_boss": 75,
+        "dungeons": [
+          "The Foundations",
+          "The Foundations: The Lock-Up",
+          "The Foundations: The Deep Moorings"
+        ],
+        "_comment": "Everybody in the marsh had somebody under there. A boss kill pays 75."
+      },
+      "kill_rep": {
+        "_comment": [
+          "What's in the marsh between the gate and the dinner guests. 10 a kill, to the standing named."
+        ],
+        "creatures": {
+          "Causeway Crocolisk": [
+            10,
+            "honored"
+          ],
+          "Withervine Choker": [
+            10,
+            "honored"
+          ],
+          "Stonemaul Straggler": [
+            10,
+            "honored"
+          ],
+          "Rake-Born Drakonid": [
+            10,
+            "revered"
+          ],
+          "Burnt Bog Lord": [
+            10,
+            "revered"
+          ]
+        }
+      },
+      "rewards": {
+        "vendor_stock": {
+          "dwm_shop": {
+            "friendly": [
+              "unique:tabard_the_long_table",
+              "lgt_olgs_gravy"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:lgt_napkin_ring_choker",
+              "rep_lgt_napkin_silk_sash"
+            ],
+            "revered": [
+              "unique:lgt_waistcoat_of_a_whole_crocolisk",
+              "unique:lgt_iron_lace_cuffs",
+              "unique:lgt_hostess_bonnet",
+              "unique:lgt_gatekeepers_bow_tie_gorget",
+              "unique:lgt_butlers_white_gloves",
+              "unique:lgt_ring_of_the_second_helping",
+              "rep_lgt_dancing_boots",
+              "inscription_the_long_table_first_course",
+              "inscription_the_long_table_second_helping",
+              "legwrap_the_long_table_clean_napkin",
+              "legwrap_the_long_table_kept_seat"
+            ],
+            "exalted": [
+              "unique:lgt_carving_knife_of_state",
+              "unique:lgt_page_nineteen",
+              "unique:lgt_ladle_of_the_first_course",
+              "rep_lgt_tailcoat",
+              "rep_lgt_soup_plate_helm",
+              "inscription_the_long_table_first_course_greater",
+              "inscription_the_long_table_second_helping_greater",
+              "legwrap_the_long_table_clean_napkin_greater",
+              "legwrap_the_long_table_kept_seat_greater"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "The usual shelf (tools/build_town_factions.py, 25 Dec 2026)."
+        ],
+        "quests": {}
+      }
+    },
+    "the_kept_flame": {
+      "name": "The Kept Flame",
+      "description": "The kobolds of Wick End, who live in hills made of their own old candle wax, and who'd like you to wipe your feet.",
+      "home_zone": "tallows",
+      "home_name": "Wick End, in the Tallows",
+      "leader": {
+        "title": "Mother",
+        "name": "Snub",
+        "npc_id": "tal_priest",
+        "location": "The temple in Wick End, the Tallows",
+        "line": "I don't lead anybody, dear. I light them, and then I watch where they go."
+      },
+      "_lore_note": "Kyle, 25 Dec 2026: 'Don't forget you can build new factions too.' docs/tallows_brief.md.",
+      "lore": [
+        "Past the last of the Codex's lamps, in the Crystalline Underdark, there's a place where the light stops. If you keep on walking with your hand on the wall then it starts again, and it's a different color. It's warm, and it's low down, and there are hundreds of them, and they're bobbing.",
+        "Kobolds have lived in the Tallows for three thousand years. Everybody's got a candle, and they wear it on their head, and it drips. It's run down off of so many hats for so long that it's set into hills. There are cliffs of it, and there are trees. The town's built out of planks and tin, and it's mostly wax by now.",
+        "They're four feet tall and they worry. They worry about drafts. They're also very kind, and they'll feed you, and they'll tell you how sorry they are about your candle. It takes most visitors about a day to work out what they mean by that.",
+        "The ones who live up in the mines on the surface are their cousins. They went up to dig, a long time ago, and they send word now and then. It's usually not good news. Nobody in Wick End has ever understood why people up there are so angry."
+      ],
+      "lore_revered": [
+        "When a baby's born, somebody goes across to the Dipping House, and they stand there while the candle's made. They're supposed to say what they hope for. Most people say 'long'. Crimp dipped candles for forty years, and she says that the best one she ever heard was 'funny'.",
+        "There's a candle on the hill that nobody lit. It was burning when they got here. It's the one that every other flame in the Tallows was lit from, if you go back far enough, and it hasn't got any shorter. The children are told not to measure it, and they all do.",
+        "Stitch has been making the same coat for thirty years. It's got a bit of everybody's old one in it. If somebody's going on a long journey then he'll let them wear it for an evening, so that they can say goodbye to the whole town at once.",
+        "When a candle's burned right down, they keep what's left. It goes in a saucer, on a shelf, and somebody comes to dust it. There are some on the lowest rows with no name left on them, and those are the ones that get dusted first."
+      ],
+      "lore_exalted": [
+        "Mother Snub says that people think they're a town of four hundred candles, and that they've got it the wrong way around. She says that it's one flame, and it's been handed along for three thousand years by people who were frightened of dropping it.",
+        "The children have got a game. You shut your eyes, and somebody leads you by the tail all the way through the town, and you've got to say whose light that is, and that one, and that one, by how warm it is on your nose. The old people are very good at it. They don't remember when they stopped playing.",
+        "Derek Plumb has written a book of rules for them. There were two hundred and thirteen of them to begin with, and he's got it down to one. It says, 'If somebody's hat's on fire, tell them.' He's very proud of it. There hasn't been an incident since.",
+        "They've given you a place on the shelf. There isn't anything in it. It's only a clean saucer with your name scratched on the bottom, on the fourth row, where it gets a bit of light. They'd like you to be a very long time about it."
+      ],
+      "quest_rep": {
+        "default": 225,
+        "boss": 250,
+        "capstones": {},
+        "zones": [],
+        "_comment": "Per quest, paid by giver (tools/tallows_data.py).",
+        "also": [
+          "tal_no_candle",
+          "tal_you_no_take",
+          "tal_who_goes_out",
+          "tal_the_kings_share",
+          "tal_nibs_egg",
+          "tal_which_way_it_leans",
+          "tal_the_door_of_the_dipping_house",
+          "tal_eight_more_arms",
+          "tal_the_twentieth",
+          "tal_tell_them",
+          "tal_light_them_again",
+          "tal_the_other_half",
+          "tal_open_flames",
+          "tal_means_of_escape",
+          "tal_no_seconds",
+          "tal_hum_first",
+          "tal_whos_in_charge",
+          "tal_what_the_diggers_found",
+          "tal_what_soot_wants",
+          "tal_the_smoke_that_stayed",
+          "tal_burning_question",
+          "tal_hat_garden",
+          "tal_cook_with_it",
+          "tal_a_candle_for_somebody",
+          "tal_two_candles",
+          "tal_tansy",
+          "tal_forty_winks",
+          "tal_what_it_brings",
+          "tal_smells_of_grass"
+        ]
+      },
+      "dungeon_rep": {
+        "per_boss": 75,
+        "dungeons": [
+          "The Dipping House"
+        ],
+        "_comment": "It was everybody's house once. A boss kill pays 75."
+      },
+      "kill_rep": {
+        "_comment": [
+          "The King's people, and what the draft's blown in. 10 a kill, to the standing named."
+        ],
+        "creatures": {
+          "King's Snuffer": [
+            10,
+            "revered"
+          ],
+          "Draft-Soot": [
+            10,
+            "honored"
+          ],
+          "Cold Runoff": [
+            10,
+            "honored"
+          ],
+          "Poured Guard": [
+            10,
+            "revered"
+          ]
+        }
+      },
+      "rewards": {
+        "vendor_stock": {
+          "tal_shop": {
+            "friendly": [
+              "unique:tabard_the_kept_flame",
+              "kpt_dark_honey"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:kpt_drip_catcher",
+              "rep_kpt_moth_proof_mitts"
+            ],
+            "revered": [
+              "unique:kpt_stitchs_spare_sleeve",
+              "unique:kpt_forty_pocket_vest",
+              "unique:kpt_wax_plate_greaves",
+              "unique:kpt_seven_flame_collar",
+              "unique:kpt_felt_running_shoes",
+              "unique:kpt_hinge_smiths_grips",
+              "rep_kpt_dippers_apron_belt",
+              "inscription_the_kept_flame_long_wick",
+              "inscription_the_kept_flame_forty_pockets",
+              "legwrap_the_kept_flame_seven_flames",
+              "legwrap_the_kept_flame_poured_guard"
+            ],
+            "exalted": [
+              "unique:kpt_snuffer_turned_around",
+              "unique:kpt_the_first_hinge",
+              "unique:kpt_nibs_frying_pan",
+              "rep_kpt_poured_crown",
+              "rep_kpt_wick_silk_robe",
+              "inscription_the_kept_flame_long_wick_greater",
+              "inscription_the_kept_flame_forty_pockets_greater",
+              "legwrap_the_kept_flame_seven_flames_greater",
+              "legwrap_the_kept_flame_poured_guard_greater"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "The usual shelf (tools/build_town_factions.py, 25 Dec 2026)."
         ],
         "quests": {}
       }

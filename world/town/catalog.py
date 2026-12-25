@@ -165,6 +165,10 @@ BANNERS["the_unclaimed"] = "assets/buildings/fb_the_unclaimed.png"
 BANNERS["the_unjoined"] = "assets/buildings/fb_the_unjoined.png"
 # the Long Hunt (23 Dec 2026): the same, in the lodge's firelight
 BANNERS["the_long_hunt"] = "assets/buildings/fb_the_long_hunt.png"
+# the homebrew towns' own factions (25 Dec 2026, tools/build_town_factions.py): off sheet FA4
+BANNERS["the_revantusk"] = "assets/buildings/fb_the_revantusk.png"
+BANNERS["the_long_table"] = "assets/buildings/fb_the_long_table.png"
+BANNERS["the_kept_flame"] = "assets/buildings/fb_the_kept_flame.png"
 BANNER_HEIGHT = 3.2
 
 

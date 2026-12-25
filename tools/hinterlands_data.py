@@ -175,8 +175,8 @@ ELSEWHERE = {
     "hin_altar": ("hinterlands_east", (48, 125), ("Zalani, Who Left the Altar", "troll", "female", 5, "left", "I was going to be a priestess. I'd learned all of the words. Then one night I was sweeping up there, and I thought, 'Who are we saying them to?' It's a terrible thing to think when you've got a broom in your hand. I'd come down by the morning.")),
     "hin_stone": ("orgrimmar", (53, 73), ("Zun'jari the Net-Mender", "troll", "male", 4, "down", "My mother stayed. We took the boat, and she stood there on the landing, and she waved. She said that she'd something to finish. I've mended nets in this city for forty years, and I've never found out what it was.")),
 }
-FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+FACTIONS = {"hin_look": "orgrimmar", "hin_stone": "orgrimmar"}
+DEFAULT_FACTION = "the_revantusk"
 CACHES = {WEST: (4, 49), EAST: (4, 50)}
 FOUND = {
     "glade": ["Somebody's built a very small stair here, out of pebbles. It's got four steps, and there's a snail on the top of it.", "There's a ring of flat grass, and there's one enormous feather standing up in the middle of it.", "It's out of the way of everything here. Somebody's hung a kettle on a branch, and they've left a note that says 'help yourself'."],

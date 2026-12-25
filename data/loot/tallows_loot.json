@@ -1,0 +1,804 @@
+{
+  "_notes": "The Long Gutter's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/tallows_data.py.",
+  "Old Drizzle": [
+    {
+      "name": "Drizzle's Sixtieth Wick",
+      "slot": "ranged",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "weapon_damage_min": 64,
+      "weapon_damage_max": 87,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "tal_drizzles_sixtieth_wick"
+    },
+    {
+      "name": "Slow-Going Sabatons",
+      "slot": "feet",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 229,
+      "stat_template": "str_physical",
+      "item_id": "tal_slow_going_sabatons"
+    },
+    {
+      "name": "Trail-Slick Leggings",
+      "slot": "legs",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "agility": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "haste": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 137,
+      "stat_template": "agi_physical",
+      "item_id": "tal_trail_slick_leggings"
+    },
+    {
+      "name": "Ring He Rolled Over",
+      "slot": "ring",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "stat_template": "spi_healer",
+      "item_id": "tal_ring_he_rolled_over"
+    }
+  ],
+  "The Bee Who's in Charge": [
+    {
+      "name": "Sting of Authority",
+      "slot": "main_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 102,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "tal_sting_of_authority"
+    },
+    {
+      "name": "Sash of Somebody's Orders",
+      "slot": "waist",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 22,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 47,
+      "stat_template": "spi_healer",
+      "item_id": "tal_sash_of_somebodys_orders"
+    },
+    {
+      "name": "Amber-Hinged Shoulders",
+      "slot": "shoulder",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 186,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "tal_amber_hinged_shoulders"
+    },
+    {
+      "name": "The Cold Note, Bottled",
+      "slot": "neck",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 15,
+        "crit_chance_spell": 4
+      },
+      "stat_template": "int_caster",
+      "item_id": "tal_the_cold_note,_bottled"
+    }
+  ],
+  "Captain Pinch": [
+    {
+      "name": "Pinch's Two-Finger Gloves",
+      "slot": "hands",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 99,
+      "stat_template": "agi_physical",
+      "item_id": "tal_pinchs_two_finger_gloves"
+    },
+    {
+      "name": "Pinch's Own Long Pole",
+      "slot": "two_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 24,
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "attack_power": 42
+      },
+      "weapon_damage_min": 106,
+      "weapon_damage_max": 144,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "tal_pinchs_own_long_pole"
+    },
+    {
+      "name": "Captain's Measuring Belt",
+      "slot": "waist",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 239,
+      "stat_template": "str_physical",
+      "item_id": "tal_captains_measuring_belt"
+    },
+    {
+      "name": "Reading-Light Circlet",
+      "slot": "head",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 61,
+      "stat_template": "int_caster",
+      "item_id": "tal_reading_light_circlet"
+    }
+  ],
+  "Forty Winks": [
+    {
+      "name": "Blanket Somebody Put Over Him",
+      "slot": "back",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "str_physical",
+      "item_id": "tal_blanket_somebody_put_over_him"
+    },
+    {
+      "name": "Barn-Door Shield",
+      "slot": "off_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 20
+      },
+      "armor_value": 448,
+      "block_value": 52,
+      "stat_template": "str_physical",
+      "item_id": "tal_barn_door_shield"
+    },
+    {
+      "name": "Bad-Dream Grips",
+      "slot": "hands",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "agility": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "attack_power": 14
+      },
+      "armor_type": "mail",
+      "armor_value": 159,
+      "stat_template": "agi_physical",
+      "item_id": "tal_bad_dream_grips"
+    },
+    {
+      "name": "Slippers for a Long Lie-Down",
+      "slot": "feet",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 23,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 49,
+      "stat_template": "spi_healer",
+      "item_id": "tal_slippers_for_a_long_lie_down"
+    }
+  ],
+  "Sir Sconce, Who Has the Door": [
+    {
+      "name": "Sconce's Good Candelabrum",
+      "slot": "main_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 102,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "tal_sconces_good_candelabrum"
+    },
+    {
+      "name": "Doorman's Poured Breastplate",
+      "slot": "chest",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 330,
+      "stat_template": "str_physical",
+      "item_id": "tal_doormans_poured_breastplate"
+    },
+    {
+      "name": "Bow Kept Behind the Coats",
+      "slot": "ranged",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "weapon_damage_min": 64,
+      "weapon_damage_max": 87,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "tal_bow_kept_behind_the_coats"
+    },
+    {
+      "name": "White Gloves of the Front Step",
+      "slot": "hands",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 22,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 47,
+      "stat_template": "spi_healer",
+      "item_id": "tal_white_gloves_of_the_front_step"
+    }
+  ],
+  "The Batch That Went Wrong": [
+    {
+      "name": "Fortieth Candle on the Rack",
+      "slot": "off_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "stat_template": "int_caster",
+      "item_id": "tal_fortieth_candle_on_the_rack"
+    },
+    {
+      "name": "Set-in-Place Greaves",
+      "slot": "legs",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 338,
+      "stat_template": "str_physical",
+      "item_id": "tal_set_in_place_greaves"
+    },
+    {
+      "name": "Hauberk You've Got to Peel Off",
+      "slot": "chest",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 31,
+        "mp5": 2
+      },
+      "armor_type": "mail",
+      "armor_value": 225,
+      "stat_template": "spi_healer",
+      "item_id": "tal_hauberk_youve_got_to_peel_off",
+      "identity": "tide_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Rack-Iron",
+      "slot": "two_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 26,
+        "stamina": 33
+      },
+      "secondary_stats": {
+        "defense_rating": 19
+      },
+      "weapon_damage_min": 104,
+      "weapon_damage_max": 141,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "tal_rack_iron"
+    }
+  ],
+  "Her Dusty Majesty": [
+    {
+      "name": "Mantle of False Flames",
+      "slot": "shoulder",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 22,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 59,
+      "stat_template": "int_caster",
+      "item_id": "tal_mantle_of_false_flames"
+    },
+    {
+      "name": "Majesty's Moth-Silk Hood",
+      "slot": "head",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "agility": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 119,
+      "stat_template": "agi_physical",
+      "item_id": "tal_majestys_moth_silk_hood"
+    },
+    {
+      "name": "Rafter-Dust Cloak",
+      "slot": "back",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 43,
+      "stat_template": "spi_healer",
+      "item_id": "tal_rafter_dust_cloak"
+    },
+    {
+      "name": "Feeler-Blade",
+      "slot": "main_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "weapon_damage_min": 77,
+      "weapon_damage_max": 104,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "tal_feeler_blade"
+    }
+  ],
+  "Mother Dip, Who Makes Them All": [
+    {
+      "name": "Dipper's Wire Bracers",
+      "slot": "wrist",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 99,
+      "stat_template": "agi_physical",
+      "item_id": "tal_dippers_wire_bracers"
+    },
+    {
+      "name": "Mother's Waxed Apron",
+      "slot": "chest",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 34,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 72,
+      "stat_template": "spi_healer",
+      "item_id": "tal_mothers_waxed_apron"
+    },
+    {
+      "name": "Ladle of the Long Room",
+      "slot": "main_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 2.6,
+      "stat_template": "str_int_hybrid",
+      "item_id": "tal_ladle_of_the_long_room"
+    },
+    {
+      "name": "Ninth Hand's Ring",
+      "slot": "ring",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "stat_template": "int_caster",
+      "item_id": "tal_ninth_hands_ring"
+    }
+  ],
+  "King Guttering the Twentieth": [
+    {
+      "name": "Crown With One Left",
+      "slot": "head",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 24
+      },
+      "armor_type": "mail",
+      "armor_value": 195,
+      "stat_template": "spi_healer",
+      "item_id": "tal_crown_with_one_left"
+    },
+    {
+      "name": "Staff of the King's Share",
+      "slot": "two_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "spell_power": 24
+      },
+      "weapon_damage_min": 43,
+      "weapon_damage_max": 58,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "tal_staff_of_the_kings_share"
+    },
+    {
+      "name": "Wax-Blind Helm",
+      "slot": "head",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 293,
+      "stat_template": "str_physical",
+      "item_id": "tal_wax_blind_helm"
+    },
+    {
+      "name": "Twentieth Breeches",
+      "slot": "legs",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "agility": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 21
+      },
+      "armor_type": "leather",
+      "armor_value": 144,
+      "stat_template": "agi_physical",
+      "item_id": "tal_twentieth_breeches"
+    }
+  ],
+  "The Last Inch": [
+    {
+      "name": "What's Left of the Light",
+      "slot": "neck",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "tal_whats_left_of_the_light"
+    },
+    {
+      "name": "Inch-Long Dagger",
+      "slot": "main_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "tal_inch_long_dagger"
+    },
+    {
+      "name": "Smoke-Edged Greatsword",
+      "slot": "two_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 26,
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "defense_rating": 20
+      },
+      "weapon_damage_min": 106,
+      "weapon_damage_max": 144,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "tal_smoke_edged_greatsword"
+    },
+    {
+      "name": "Bracers of One More Night",
+      "slot": "wrist",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "agility": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "attack_power": 14
+      },
+      "armor_type": "mail",
+      "armor_value": 159,
+      "stat_template": "agi_physical",
+      "item_id": "tal_bracers_of_one_more_night"
+    }
+  ],
+  "The Smoke That Stayed": [
+    {
+      "name": "Shroud Off the Oldest Shelf",
+      "slot": "back",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 16,
+        "crit_chance_spell": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 43,
+      "stat_template": "int_caster",
+      "item_id": "tal_shroud_off_the_oldest_shelf"
+    },
+    {
+      "name": "Saucer-Bottom Buckler",
+      "slot": "off_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 16
+      },
+      "armor_value": 438,
+      "block_value": 51,
+      "stat_template": "str_int_hybrid",
+      "item_id": "tal_saucer_bottom_buckler",
+      "secondary_stats": {
+        "dodge_rating": 7,
+        "parry_rating": 5
+      }
+    },
+    {
+      "name": "Boots With No Smell to Them",
+      "slot": "feet",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "agility": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 97,
+      "stat_template": "agi_physical",
+      "item_id": "tal_boots_with_no_smell_to_them"
+    },
+    {
+      "name": "Breath-Held Band",
+      "slot": "ring",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "tal_breath_held_band"
+    }
+  ]
+}

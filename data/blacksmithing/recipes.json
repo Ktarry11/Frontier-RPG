@@ -31894,6 +31894,164 @@
       ],
       "source": "trainer",
       "sea": true
+    },
+    "rep_rvt_hook_link_spaulders": {
+      "name": "Hook-Link Spaulders",
+      "inputs": {
+        "bar_frostforged_silver": 7,
+        "flux_strong": 1
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "mail_caster",
+        "flavor": "Vol'taro makes three hundred hooks a week. These are the ones that came out bent.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Hook-Link Spaulders",
+          "slot": "shoulder",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "spell_power": 48,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 378,
+          "required_level": 60,
+          "sell_price": 18279,
+          "flavor_text": "Vol'taro makes three hundred hooks a week. These are the ones that came out bent.",
+          "identity": "mail_caster",
+          "icon_id": "gear_epic_shoulder_mail_1"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "vendor",
+      "faction": "the_revantusk"
+    },
+    "rep_lgt_soup_plate_helm": {
+      "name": "Soup-Plate Helm",
+      "inputs": {
+        "bar_sylvanite": 10,
+        "bar_frostforged_silver": 3,
+        "flux_strong": 2,
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "str_int_hybrid",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "crusader_crit",
+        "flavor": "It's worn on the head, and it's rinsed before dinner. The rim keeps the rain off.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Soup-Plate Helm",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 23,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 56,
+            "crit_chance_physical": 16
+          },
+          "armor_value": 824,
+          "required_level": 60,
+          "sell_price": 33733,
+          "flavor_text": "It's worn on the head, and it's rinsed before dinner. The rim keeps the rain off.",
+          "identity": "crusader_crit",
+          "icon_id": "gear_wow_head_99"
+        }
+      },
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "vendor",
+      "faction": "the_long_table"
+    },
+    "rep_kpt_poured_crown": {
+      "name": "Poured-Gold Circlet",
+      "inputs": {
+        "bar_sylvanite": 10,
+        "bar_frostforged_silver": 3,
+        "flux_strong": 2,
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "int_caster",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "mail_caster",
+        "flavor": "You pour it, and you don't touch it. That's the whole of the pattern, and there's a drip on the page.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Poured-Gold Circlet",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "spell_power": 68,
+            "crit_chance_spell": 12
+          },
+          "armor_value": 549,
+          "required_level": 60,
+          "sell_price": 33733,
+          "flavor_text": "You pour it, and you don't touch it. That's the whole of the pattern, and there's a drip on the page.",
+          "identity": "mail_caster",
+          "icon_id": "gear_epic_kpt_poured_circlet"
+        }
+      },
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "vendor",
+      "faction": "the_kept_flame"
     }
   }
 }

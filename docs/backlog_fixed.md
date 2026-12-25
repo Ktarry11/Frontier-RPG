@@ -22,6 +22,14 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (the Tallows, and three factions)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| There was nothing past the place in the Crystalline Underdark where the light stops, and Kyle asked for two zones off it | The Tallows, 37-41: two open maps, Wick End, a five-boss dungeon with a sixth on heroic, a cave, 30 quests, 16 Storied items, off Kyle's sheets KW1 to KW6 (`docs/tallows_brief.md`). Kobolds are people now (`world/race_registry.py`) | `tools/levelling_zone.py tallows` |
+| Every quest in the homebrew zones paid Orgrimmar, so the ogres and the beach trolls had no standing of their own (Kyle: "Don't forget you can build new factions too") | The Revantusk, the Long Table and the Kept Flame: a card background, a tabard, a banner, a mount, a shelf, a title and enchants each, and dungeons that pay their rep (`tools/build_town_factions.py`) | `tools/qa_faction_rewards.py`, `tools/qa_integration.py` |
+| Four older factions had no card background | The Unbroken Horn, the Unclaimed, the Unjoined and the Long Hunt have theirs (sheet FA2) | none |
+
 ## 25 Dec 2026 (the Hinterlands)
 
 | What was wrong | What fixed it | Guard |

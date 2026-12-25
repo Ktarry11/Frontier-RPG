@@ -1,0 +1,2909 @@
+{
+  "quests": [
+    {
+      "quest_id": "tal_no_candle",
+      "title": "You've Come With No Candle",
+      "giver_npc_id": "tal_gate",
+      "zone": "tallows",
+      "level_min": 37,
+      "level_max": 39,
+      "description": "Oh dear, you poor thing. You haven't got a candle on! I didn't like to say so in front of the others. You're taking it very well. When did it happen? You'll be a bit confused, I expect. You're dead, you see. It goes out, and then you're dead, and you wander about. We get a lot of them through here, but they don't usually talk. You feel warm, though, which is funny. Look, I'm not a priest, I only do the door, but I'd say that there's been some sort of mistake in the paperwork. You want a new one, and they won't sell you one in town without the tallow. Fetch me some off the slugs, they're all over the hill out here, and I'll get it dipped for you. Then nobody needs to know.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "talq_tallow",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Tallow Slug",
+          "count": 4,
+          "zone": "tallows"
+        }
+      ],
+      "accept_text": "The slugs are lit as well, but that doesn't count, they've got lots. If anybody stops you, then say that you've just popped out.",
+      "turn_in_text": "That's lovely clean tallow, that is. I'll do you a tall one! You've got years.\n\nThere, now it's on. It's a bit crooked. You look ever so much better, there's some color in you.\n\nYou'd better go in and see Mother Snub, up at the temple. She does the new ones. She's got to teach you the words, and she'll want a look at your ears.",
+      "next_quest_id": "tal_you_no_take",
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Doorkeeper's Boots",
+          "slot": "feet",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 69,
+          "required_level": 37,
+          "sell_price": 3459,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_boots_plate_07"
+        },
+        {
+          "name": "Doorkeeper's Sabatons",
+          "slot": "feet",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "armor_value": 166,
+          "required_level": 37,
+          "sell_price": 3459,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Doorkeeper's Mantle",
+          "slot": "shoulder",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "holy_spell_power": 23
+          },
+          "armor_value": 42,
+          "required_level": 37,
+          "sell_price": 4257,
+          "identity": "holy",
+          "icon_id": "gear_inv_shoulder_10"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_you_no_take",
+      "title": "The Words at the Door",
+      "giver_npc_id": "tal_priest",
+      "zone": "tallows",
+      "level_min": 37,
+      "level_max": 39,
+      "description": "Did Dibble send you in? And that's your first candle, is it, at your age? We won't talk about it. You come and stand here by me. When we get a new one, I hold them up to the First Flame, and I light them, and I teach them the words. They're usually about so big, and they usually cry. You'll have heard the words already, I think. Our cousins in your country say them all the time, I'm told. They say, 'You no take candle.' I've had travelers in here who did me an impression of it. They thought that it was very funny. I've been wanting to ask one of you for years. What is it that you think we're saying?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "promise"
+          ]
+        }
+      ],
+      "accept_text": "You can't get it wrong, dear. You can only not have thought about it yet.",
+      "turn_in_text": "So nobody did. I thought not. I'd always hoped.\n\nBut you know it now, and that's one. Say it with me, and we'll do it properly.\n\n'You don't take my candle.'\n\n*And I won't take yours.*\n\nThat's you done! You're ours, now, whatever you've got on your feet. Get yourself something to eat. And if you see anybody out there with a grey face who doesn't answer when you say it, then don't be cross with them. They've gone out. They can't hear us anymore.",
+      "next_quest_id": "tal_who_goes_out",
+      "requires_quests": [
+        "tal_no_candle"
+      ],
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Seven-Flamed Staff",
+          "slot": "main_hand",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 26
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 6652,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_staff_05",
+          "weapon_damage_min": 30,
+          "weapon_damage_max": 41,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Seven-Flamed Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 5
+          },
+          "armor_value": 84,
+          "required_level": 37,
+          "sell_price": 4257,
+          "identity": "physical",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Seven-Flamed Sash",
+          "slot": "waist",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 17
+          },
+          "armor_value": 34,
+          "required_level": 37,
+          "sell_price": 2927,
+          "identity": "void",
+          "icon_id": "gear_inv_belt_04"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_who_goes_out",
+      "title": "Who's Gone Out",
+      "giver_npc_id": "tal_watch",
+      "zone": "tallows",
+      "level_min": 37,
+      "level_max": 39,
+      "description": "I count the lights. I go up on the inn roof last thing, and I count every flame in Wick End, and I write it down, and then I go to bed. It was four hundred and eleven in the spring. It was three hundred and sixty last night, and nobody was ill. They were all young. They'd got inches left. I want you to look at some of them for me. There are three who still come back and stand where they used to stand, and I can't do it, I know them too well. There's Pip, over by the honey hill. There's my sister's boy, he's under the tall wickwood. And there's one by the Saucers who used to run the ferry. Hold your light up to them. Look at the wicks. I've got to know if they burned out, or if somebody's done it.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "tallows",
+          "label": "Hold your light up to Pip by the honey hill, then the boy in the Wickwood, then the ferryman at the Saucers",
+          "spots": [
+            {
+              "x": 112,
+              "y": 150,
+              "text": "It's a girl, and she's got honey on her sleeve. She's looking straight at you, and she isn't seeing anything. The wick's still white at the bottom. There's a pinch mark on it, like two fingers.",
+              "r": 3
+            },
+            {
+              "x": 170,
+              "y": 66,
+              "text": "He's standing with one paw on the tree, as if he'd just stopped for a breath. His candle's as tall as your arm. The wick's been pinched flat.",
+              "r": 3
+            },
+            {
+              "x": 74,
+              "y": 112,
+              "text": "He's got an oar in his hand. There's wind coming from somewhere, and it's blown right through him, and the wax has run all down the one side. Nobody's touched this one.",
+              "r": 3
+            }
+          ],
+          "wrong": "Luma gave you them in order: Pip first, by the honey hill, and then the boy in the Wickwood, and then the ferryman."
+        }
+      ],
+      "accept_text": "They won't hurt you, those three. You can talk to them, I always do.",
+      "turn_in_text": "Two of them were pinched, and one of them was blown?\n\nThen it isn't an illness. It's two different things.\n\nI know who pinches. I just didn't think that he'd do it to a *girl*. It used to be thieves. It used to be a punishment.\n\nThat's the King's people, that is. They've got a pole for it.",
+      "next_quest_id": "tal_the_kings_share",
+      "requires_quests": [
+        "tal_you_no_take"
+      ],
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Night-Watch Spaulders",
+          "slot": "shoulder",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 135,
+          "required_level": 37,
+          "sell_price": 4257,
+          "identity": "hunter",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Night-Watch Pauldrons",
+          "slot": "shoulder",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 203,
+          "required_level": 37,
+          "sell_price": 4257,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_23"
+        },
+        {
+          "name": "Night-Watch Pendant",
+          "slot": "neck",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 3193,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_the_kings_share",
+      "title": "The King's Share",
+      "giver_npc_id": "tal_watch",
+      "zone": "tallows",
+      "level_min": 38,
+      "level_max": 40,
+      "description": "We've got a king. He's called Guttering, and he's the twentieth one, and he lives over in the Long Gutter, in the Dipping House. He's quite an old man. He should've gone out years ago. The story is that he took a second candle, when his own got low, off somebody who'd died. Then he took another one. He's got a crown of them now. They call it the King's share. The snuffers come around, and they pinch you out, and they take what's left to him, and he burns it. They used to only do it over there, on the other side of the gate. Go through, and thin the snuffers out for me, and bring me back anything that they've taken. There'll be a name on it somewhere. There's always a name.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "King's Snuffer",
+          "count": 7,
+          "zone": "long_gutter"
+        },
+        {
+          "type": "fetch",
+          "target": "talq_taken",
+          "count": 4
+        }
+      ],
+      "accept_text": "They'll go for your candle first. You hold on to your hat.",
+      "turn_in_text": "Oh, that's Marl's. And that one's little Dabney, he'd only just been measured for boots.\n\nThey're no use to anybody now. You can't light them again. You get the one, and it's lit once, and that's all that there is. That's what they teach you.\n\nI'll take them around to the families.\n\nYou might go and sit with old Nib, at the inn. He's eighty-one, and he's got about half an inch left, and he's always so cheerful. I don't know how he does it. It'd do you good.",
+      "next_quest_id": "tal_nibs_egg",
+      "requires_quests": [
+        "tal_who_goes_out"
+      ],
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Tax-Dodger's Leggings",
+          "slot": "legs",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 22
+          },
+          "armor_value": 51,
+          "required_level": 38,
+          "sell_price": 5605,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Tax-Dodger's Girdle",
+          "slot": "waist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 113,
+          "required_level": 38,
+          "sell_price": 3083,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_04"
+        },
+        {
+          "name": "Tax-Dodger's Belt",
+          "slot": "waist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 71,
+          "required_level": 38,
+          "sell_price": 3083,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_30"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_nibs_egg",
+      "title": "Nib's Egg",
+      "giver_npc_id": "tal_nib",
+      "zone": "tallows",
+      "level_min": 37,
+      "level_max": 40,
+      "description": "Sit down, sit down, you're letting the draft in. My name's Nib. I'm eighty-one, and I'm on my last half an inch, and I've been on it for a good while now. People come and they hold my hand. It's very nice. I get a lot of cake. You've got sharp eyes on you, though. You've been looking at my candle ever since you came in, and you've been too well brought up to say anything about it. Nobody here ever would. They all look at the floor, because it's so short, you see, and it upsets them. So you're the first one who's had a proper look. Go on, then. What do you think of it?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "paint"
+          ]
+        }
+      ],
+      "accept_text": "I won't be offended. I'm past all that.",
+      "turn_in_text": "So that's my secret, and it's a very stupid one. I've been dead for forty years, and I've had eleven grandchildren.\n\nI ought to have told them. I was going to do it that same night. But I thought, 'What if it's only me? What if I say it doesn't matter, and some young fool goes and blows his out, and he drops down dead?' I couldn't have that on me. So I got out my paints.\n\nBut they're not dead, are they, those ones out there? They felt it go, and they'd been told what comes next. So they went and did it.\n\nNobody's stopping them. They've just got no egg.",
+      "next_quest_id": "tal_which_way_it_leans",
+      "requires_quests": [
+        "tal_the_kings_share"
+      ],
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Egg-Fryer's Waistguard",
+          "slot": "waist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "haste": 5
+          },
+          "armor_value": 170,
+          "required_level": 37,
+          "sell_price": 3083,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Egg-Fryer's Greatsword",
+          "slot": "main_hand",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17
+          },
+          "secondary_stats": {
+            "attack_power": 43,
+            "haste": 14
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 7006,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_sword_10",
+          "weapon_damage_min": 76,
+          "weapon_damage_max": 103,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Egg-Fryer's Cuffs",
+          "slot": "wrist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 17,
+            "haste": 6
+          },
+          "armor_value": 35,
+          "required_level": 37,
+          "sell_price": 2802,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_bracer_10"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_which_way_it_leans",
+      "title": "Which Way It Leans",
+      "giver_npc_id": "tal_nib",
+      "zone": "tallows",
+      "level_min": 39,
+      "level_max": 41,
+      "description": "It was a draft that did me. It came right through the town, and there'd never been one before, not in three thousand years. There's a roof on the world here. There's nowhere for a wind to come from! And now there's one every day, and it's getting stronger, and it took that ferryman. The King does the pinching, but he doesn't do that. So who's left the door open? I'm too old to go and look. You've got a nice tall candle, though. Take it through into the Long Gutter, and hold it up, and see which way the flame leans. If you do it in three places, then you'll have three lines, and where they cross, there's your door. I was a surveyor, you know, before I was dead.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "long_gutter",
+          "label": "Hold up your candle by the Counting Gate, then in the bend of the Gutter, then above the Draft",
+          "spots": [
+            {
+              "x": 150,
+              "y": 74,
+              "text": "You hold still, and you wait for it. The flame lies right over, and it's pointing back at the way you came in. So it's coming from the south and west.",
+              "r": 3
+            },
+            {
+              "x": 128,
+              "y": 128,
+              "text": "It's stronger here, and it's cold. The flame goes blue at the bottom. It's coming straight up the gutter from the south.",
+              "r": 3
+            },
+            {
+              "x": 76,
+              "y": 186,
+              "text": "You've got to put your hand around it. All of the dust on the ground's been combed one way. There's a black gap in the rock down there, and it's breathing.",
+              "r": 3
+            }
+          ],
+          "wrong": "It has to be done going down the Gutter, or the lines won't cross: the Counting Gate, then the bend, and then above the Draft."
+        }
+      ],
+      "accept_text": "Don't let it go out. I know what I said. All the same, I'd rather that you didn't, it upsets people.",
+      "turn_in_text": "It's a gap in the rock, and it's *breathing*? Well, I never did.\n\nThat's the Shut Side. There's a door there. My grandfather showed me it when I was small. It was as thick as a house, and it was sealed all around with wax, and he said that there's nothing on the other side but dark, and that it goes on forever.\n\nSomebody's gone and opened that. You'd need a key for it. There's only the one key, and it hangs in the Dipping House.\n\nNow, what would a man with twenty candles want with the dark?",
+      "next_quest_id": "tal_the_door_of_the_dipping_house",
+      "requires_quests": [
+        "tal_nibs_egg"
+      ],
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Draft-Finder's Breeches",
+          "slot": "legs",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 39,
+          "sell_price": 5896,
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Draft-Finder's Band",
+          "slot": "ring",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 39,
+          "sell_price": 3538,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_ring_13"
+        },
+        {
+          "name": "Draft-Finder's Legguards",
+          "slot": "legs",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "nature_spell_power": 29,
+            "haste": 8
+          },
+          "armor_value": 168,
+          "required_level": 39,
+          "sell_price": 5896,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_the_door_of_the_dipping_house",
+      "title": "Sir Sconce",
+      "giver_npc_id": "tal_dipper",
+      "zone": "tallows",
+      "level_min": 39,
+      "level_max": 41,
+      "description": "I worked there. I was forty years in the Dipping House, and my mother before me. Every candle that's ever been on anybody's head came out of those vats. You'd get a message that there was a baby coming, and you'd dip one, and you'd think about it while you did it. You'd think of something kind. That's all that goes into it, really. It's tallow, and a bit of string, and that. He stopped us making them. There hasn't been a baby's candle dipped in two years. He's got them all pouring guards now. There's Sir Sconce on the door, and he used to be such a gentleman, he held my umbrella. And on the floor of the first room there's something that I'm ashamed of. It's a batch that went wrong. I was on shift. Would you see to them both? I'd like to go back in there, and I can't get past.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Sir Sconce, Who Has the Door",
+          "count": 1,
+          "zone": "dipping_house"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Batch That Went Wrong",
+          "count": 1,
+          "zone": "dipping_house"
+        }
+      ],
+      "accept_text": "If the batch gets hold of you, then get your friends to pull you out before it's set.",
+      "turn_in_text": "You got through! Is the big vat still standing? Is the blue one?\n\nI'll tell you what I did. I was dipping, and they came in and they told me about my husband. I didn't stop. I ought to have stopped, and I'd got forty on the rack, and I just went on. You mustn't ever dip when you feel like that. It got up off the rack, and it was all of them, all in one.\n\nSo that's gone. I can stop thinking about it.\n\nIt's Mother Dip that you'll have to watch for. She's in the long room. She taught me everything that I know.",
+      "next_quest_id": "tal_eight_more_arms",
+      "requires_quests": [
+        "tal_which_way_it_leans"
+      ],
+      "reward_exp": 3224,
+      "reward_gold": 12805,
+      "unique_item_defs": [
+        {
+          "name": "Dipper's Robe",
+          "slot": "chest",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 14
+          },
+          "secondary_stats": {
+            "nature_spell_power": 36
+          },
+          "armor_value": 70,
+          "required_level": 39,
+          "sell_price": 9292,
+          "identity": "nature",
+          "icon_id": "gear_inv_shirt_black_01"
+        },
+        {
+          "name": "Dipper's Legplates",
+          "slot": "legs",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "block_value": 13,
+            "defense_rating": 7
+          },
+          "armor_value": 338,
+          "required_level": 39,
+          "sell_price": 9292,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Dipper's Wristguards",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 156,
+          "required_level": 39,
+          "sell_price": 4646,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "tal_eight_more_arms",
+      "title": "Eight More Arms",
+      "giver_npc_id": "tal_dipper",
+      "zone": "tallows",
+      "level_min": 39,
+      "level_max": 41,
+      "description": "She was the best there's ever been. She could dip ten at a time, and think of something different for every one. She got old, and her hands went, so she made herself some more hands. She made them out of wire and wick. It was two of them, and then it was four. And the King said that he wanted guards, and she'd got all of those arms, and she'd stopped thinking of anything at all. There's something up in the rafters over her, as well. It came for the light, and it's got fat on wicks, and all of her moths call it Majesty. You can't get to the Mother without it coming down on your head. I don't want her hurt. I don't suppose that there's a way to do it without. Would you just make her put them down?",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Her Dusty Majesty",
+          "count": 1,
+          "zone": "dipping_house"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Mother Dip, Who Makes Them All",
+          "count": 1,
+          "zone": "dipping_house"
+        }
+      ],
+      "accept_text": "She'll have one on the go when you get there. She's always got one on the go. Don't let her finish it.",
+      "turn_in_text": "Did she put all eight of them down?\n\nAnd then what did she do?\n\nShe looked at her own two. Oh, my poor Mother.\n\nHere, she'd got this in her apron, had she? That's a baby's candle. It's a lovely one. It hasn't got a name on it yet. She'd been making it on the quiet, under the bench, with her real hands.\n\nI'm going to go in there tonight and light the vats.",
+      "next_quest_id": "tal_the_twentieth",
+      "requires_quests": [
+        "tal_the_door_of_the_dipping_house"
+      ],
+      "reward_exp": 3224,
+      "reward_gold": 12805,
+      "unique_item_defs": [
+        {
+          "name": "Wick-Twister's Bracers",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "hit_rating": 6
+          },
+          "armor_value": 97,
+          "required_level": 39,
+          "sell_price": 4646,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Wick-Twister's Vambraces",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 234,
+          "required_level": 39,
+          "sell_price": 4646,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_bracer_06"
+        },
+        {
+          "name": "Wick-Twister's Gloves",
+          "slot": "hands",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 48,
+          "required_level": 39,
+          "sell_price": 6040,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_gauntlets_26"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "tal_the_twentieth",
+      "title": "The Twentieth",
+      "giver_npc_id": "tal_watch",
+      "zone": "tallows",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "I did the count again. It was three hundred and forty-four. I've been thinking about it, and I've been trying to be fair. I'd be frightened too, if I were him. He's a hundred and nineteen, and every night he's got to sit there and watch twenty of them burn down, and think about where he's going to get the next one. But that's Marl on his head, and that's Dabney. I've got a paper here from Mother Snub that says he isn't the king. I don't know if it works like that. You'd have to go in and show it to him, and I think that he'd set fire to it. So you'd better take your friends. He's in the last room, on that great melted chair, and he can't see you very well, because of all the wax. Go and tell the King that it's time.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "King Guttering the Twentieth",
+          "count": 1,
+          "zone": "dipping_house"
+        }
+      ],
+      "accept_text": "He'll light one off the other, if you give him the chance. You've got to keep putting them out. I know how that sounds.",
+      "turn_in_text": "I saw it from the roof. There were twenty of them in that top window, and then there were nineteen, and it went right down to one. That'd be his own. He'd still got it. It was hardly the size of a pea.\n\nWhat did he say?\n\n*'Is that all it was?'*\n\nWhat did he mean by that? What was all it was?\n\nIt went out, and he was still talking to you.\n\nI think that I'd better sit down. I think that you and Nib had better tell me about something.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tal_eight_more_arms"
+      ],
+      "reward_exp": 3224,
+      "reward_gold": 12805,
+      "unique_item_defs": [
+        {
+          "name": "Kingless Staff",
+          "slot": "main_hand",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 15,
+            "spirit": 12
+          },
+          "secondary_stats": {
+            "healing_power": 65
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 11615,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_staff_02",
+          "weapon_damage_min": 42,
+          "weapon_damage_max": 57,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Kingless Jerkin",
+          "slot": "chest",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 17,
+            "agility": 12
+          },
+          "secondary_stats": {
+            "dodge_rating": 9
+          },
+          "armor_value": 141,
+          "required_level": 40,
+          "sell_price": 9292,
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Kingless Hood",
+          "slot": "head",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "armor_value": 59,
+          "required_level": 40,
+          "sell_price": 7433,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_helmet_35"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "tal_tell_them",
+      "title": "Tell Them",
+      "giver_npc_id": "tal_nib",
+      "zone": "tallows",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "Well, she knows. She came in here, and she looked at my bit of tin, and she shouted at me for an hour, and then she had some cake. She wants it told. She wants everybody up at the First Flame, and she wants me on a crate, with my hat off. I'm eighty-one, and I've got a good thing going. She's right, though. There are fifty of them standing out there in the dust, waiting to be dead, and it's because of a thing that somebody told them. If I'd said so forty years ago then they'd be having their tea. So I'll do it. I've only got to say it out loud. The King's snuffers won't like it, they've got no job after this. Would you stand in front of the crate?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "tal_tell_them",
+          "count": 1,
+          "label": "Stand by the crate at the First Flame while Nib tells them about the egg"
+        }
+      ],
+      "accept_text": "It's this, or it's what Mother Snub wants, and it can't be both. Once it's been said, you can't put it back in the box.",
+      "turn_in_text": "I was on that crate for two hours. They wanted to know about the egg. They wanted to know *everything* about the egg.\n\nDo you know what they did? They went out into the Gutter, all of them, in the dark, holding on to each other's tails. They went to every one of those poor souls, and they said, 'It's all right, it doesn't count. Do you want some supper?'\n\nThere's a few that didn't hear it. They'll try them again tomorrow.\n\nMother Snub's not talking to me. She'll come around. She's still got hers lit. A lot of them have. They say that it's only that they like it.",
+      "next_quest_id": "tal_the_other_half",
+      "requires_quests": [
+        "tal_the_twentieth"
+      ],
+      "excludes_quests": [
+        "tal_light_them_again"
+      ],
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Plain-Speaker's Hauberk",
+          "slot": "chest",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 168,
+          "required_level": 40,
+          "sell_price": 5896,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_chest_chain_08"
+        },
+        {
+          "name": "Plain-Speaker's Breastplate",
+          "slot": "chest",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 252,
+          "required_level": 40,
+          "sell_price": 5896,
+          "identity": "crusader",
+          "icon_id": "gear_inv_chest_plate01"
+        },
+        {
+          "name": "Plain-Speaker's Cloak",
+          "slot": "back",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 17
+          },
+          "armor_value": 32,
+          "required_level": 40,
+          "sell_price": 3243,
+          "identity": "arcane",
+          "icon_id": "gear_inv_misc_cape_11"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_light_them_again",
+      "title": "Light Them Again",
+      "giver_npc_id": "tal_priest",
+      "zone": "tallows",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "Nib's told me. I've known about it for years, dear. You don't stand next to a man at every funeral and not notice that he's wearing a bit of tin. He wants to tell them all that it doesn't matter. And he's right, it doesn't, and I'm asking you not to let him. You've seen what they're like with each other. They're so careful. They walk around each other on the stairs. You put out four hundred candles, and what have you got? You've got four hundred people in a cave. So I'll tell them something else. I'll tell them that you can be lit again, by a friend, off of theirs, and that it's always been so, and I've only just found the page. I'll write the page. The Gone-Outs in the Unlit Rows won't come quietly, they've forgotten how. Knock the cold out of some of them, and get me clean tallow, and I'll do the rest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gone-Out",
+          "count": 6,
+          "zone": "long_gutter"
+        },
+        {
+          "type": "fetch",
+          "target": "talq_tallow",
+          "count": 5
+        }
+      ],
+      "accept_text": "It's this, or it's Nib on a crate. You can't un-tell a thing, dear, but you can always tell it later.",
+      "turn_in_text": "I lit the first one off my own collar. It was that girl, Pip. I said, 'You don't take my candle.' And she looked at me, and she said, 'And I won't take yours.' Then she asked me what day it was!\n\nThey've got it into a line, now. Each one lights the next. There's never been such a noise in here.\n\nThen Nib came, and he'd brought his real one. He'd kept it in a drawer. I lit it for him, and he said, 'You wicked old woman,' and he's been crying into his whiskers ever since.\n\nIs it a lie? I don't know. I said that you could be lit again. And look at them.",
+      "next_quest_id": "tal_the_other_half",
+      "requires_quests": [
+        "tal_the_twentieth"
+      ],
+      "excludes_quests": [
+        "tal_tell_them"
+      ],
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Wick-Lighter's Slippers",
+          "slot": "feet",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "holy_spell_power": 19
+          },
+          "armor_value": 36,
+          "required_level": 40,
+          "sell_price": 3832,
+          "identity": "holy",
+          "icon_id": "gear_inv_boots_plate_06"
+        },
+        {
+          "name": "Wick-Lighter's Gauntlets",
+          "slot": "hands",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 116,
+          "required_level": 40,
+          "sell_price": 3832,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_32"
+        },
+        {
+          "name": "Wick-Lighter's Grips",
+          "slot": "hands",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 16,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 72,
+          "required_level": 40,
+          "sell_price": 3832,
+          "identity": "mender",
+          "icon_id": "gear_inv_gauntlets_32"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_the_other_half",
+      "title": "The Other Half",
+      "giver_npc_id": "tal_priest",
+      "zone": "tallows",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "There's one more thing, and it's a long way, and I wouldn't ask it. I keep on thinking about our cousins, up there in your mines, saying half of a promise to people with swords. How many years has it been? I've had it written out. It's got both of the halves on it, and there's a bit of wax on the bottom where I've put my paw. You're the only one of ours who can go up there and not get chased. I want it to go to somebody who's heard it. I don't want a lord, he'd only put it in a drawer. I want somebody who's been down a mine, and who's heard us say it, and didn't know. Luma says that you've got a big red city with a lot of old soldiers in it. There must be one of them who can't sleep.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "talq_words",
+          "count": 1,
+          "label": "Take the words to Old Sergeant Hroth, who guards the ore wagons in Orgrimmar"
+        }
+      ],
+      "accept_text": "Don't read it at him. Just put it in his hand, and sit down next to him.",
+      "turn_in_text": "I can't read this without my... give it here.\n\n*You don't take my candle, and I won't take yours.*\n\nI was twenty-six years on mine clearance. We did Durotar, and we did the Barrens, and I was up at Hillsbrad. They all said it. Every single one of them said it, and they'd hold their paws up, like that. We used to say it back at them, in a funny voice.\n\nThey were waiting for me to say the rest of it.\n\nThere was a little one, at the back of Dustwind Cave. He said it to me three times. He kept on saying it slower, as if I hadn't understood him.\n\nLeave me the paper. Go on, now. There are kobolds in the pit under the south wall this very week, and I've got the order here on my desk, and I think that I'm going to go down there by myself.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "tal_sergeant",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "talq_words",
+            "name": "The Words, Both Halves",
+            "description": "It's written out in very careful Orcish, and there's a paw print at the bottom, in wax.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "tal_tell_them",
+        "tal_light_them_again"
+      ],
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Promise-Keeper's Handguards",
+          "slot": "hands",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "haste": 5
+          },
+          "armor_value": 175,
+          "required_level": 40,
+          "sell_price": 3832,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_gauntlets_23"
+        },
+        {
+          "name": "Promise-Keeper's Hatchet",
+          "slot": "main_hand",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "hit_rating": 6
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 5601,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_throwingaxe_01",
+          "weapon_damage_min": 58,
+          "weapon_damage_max": 78,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Promise-Keeper's Mantle",
+          "slot": "shoulder",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 23
+          },
+          "armor_value": 44,
+          "required_level": 40,
+          "sell_price": 4717,
+          "identity": "void",
+          "icon_id": "gear_inv_shoulder_15"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_open_flames",
+      "title": "Four Hundred Open Flames",
+      "giver_npc_id": "tal_fire",
+      "zone": "tallows",
+      "level_min": 37,
+      "level_max": 39,
+      "description": "I'm Derek Plumb. I did twenty-two years with West Yorkshire Fire and Rescue, and then I did eight as an inspector, and I've seen some things. I closed down a nightclub that was made of straw bales. Do you know what this town's built out of? It's built out of *wax*. The walls are wax, and the street's wax. There's a naked flame on every single person in it, and they've never heard of a door that opens outward. I haven't slept since I got here. I've drawn up a list. I'm not going to get them to put the candles out, I'm not daft. But I can get rid of the runoffs. It's when a big lump goes soft, and it gets up, and it walks off down the hill, still alight. There were three in the high street last week. You get rid of those, and I might shut my eyes for an hour.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Runoff",
+          "count": 7,
+          "zone": "tallows"
+        }
+      ],
+      "accept_text": "Don't use water on them! It's a fat fire. That's how you lose your eyebrows.",
+      "turn_in_text": "That's seven off the list. There are two hundred and six left, but I've had worse Mondays.\n\nI said to the innkeeper, 'What do you do if there's a fire?' She thought about it. She said, 'We've got one, thank you, dear, it's in the kitchen.'\n\nThey've made me a hat. It's got a candle on it. I'm the fire inspector!\n\nI've been wearing it. It'd be rude not to.",
+      "next_quest_id": "tal_means_of_escape",
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Inspector's Cap",
+          "slot": "head",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 84,
+          "required_level": 37,
+          "sell_price": 4257,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_helmet_18"
+        },
+        {
+          "name": "Inspector's Pendant",
+          "slot": "neck",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 3193,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        },
+        {
+          "name": "Inspector's Coif",
+          "slot": "head",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 6
+          },
+          "armor_value": 135,
+          "required_level": 37,
+          "sell_price": 4257,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_helmet_21"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_means_of_escape",
+      "title": "Means of Escape",
+      "giver_npc_id": "tal_fire",
+      "zone": "tallows",
+      "level_min": 38,
+      "level_max": 40,
+      "description": "Right, item two on the list is means of escape. If that lot goes up, then where does everybody go? You've got to have an assembly point. You want three of them, and they want to be a long way from anything that drips. I've marked them on a plan, but I did it from the roof, with a telescope, and I don't trust it. Would you walk it for me? You'd start on the flat bit by the south road, and then you'd go to the edge of the Saucers, and then right up to the hard ground under the amber falls. You stand there, and you look up, and you think, 'If I was four feet tall and in a panic, would I be all right here?' It's a very useful thing to think. I've thought it everywhere that I've ever been.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "tallows",
+          "label": "Walk Derek's assembly points: the south road, then the Saucers, then the hard ground under the falls",
+          "spots": [
+            {
+              "x": 146,
+              "y": 160,
+              "text": "It's flat, and it's open, and there's nothing over you but roof. There's a small family having a picnic on it. They offer you a bun.",
+              "r": 3
+            },
+            {
+              "x": 82,
+              "y": 120,
+              "text": "It's cooler down here by the pools. You'd have room for a hundred. There's a sign already, and it says 'Mind the Edge', so somebody's thought about it.",
+              "r": 3
+            },
+            {
+              "x": 64,
+              "y": 56,
+              "text": "It's hard as brick underfoot, and there's a good echo. You look up at the falls. It's a hundred feet of old wax, right over your head, and you can hear it ticking.",
+              "r": 3
+            }
+          ],
+          "wrong": "Derek's numbered them. It's the south road first, then the Saucers, and then the falls."
+        }
+      ],
+      "accept_text": "Take your time, and don't run. That's rule one. Nobody ever does rule one.",
+      "turn_in_text": "Not the falls, then. I'll cross that off. I knew it, I had a feeling in my knees.\n\nThat's two, though! That's two more than they had. We're having a drill on Thursday. I've got a bell.\n\nI had a card that I used to give to people. It said, 'Get out, stay out, call us out.' I tried it on them, and Mother Snub said, 'Out *where*, dear?'\n\nI hadn't got an answer for that. I've been thinking about it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tal_open_flames"
+      ],
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Fire-Warden's Sash",
+          "slot": "waist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 16,
+            "haste": 6
+          },
+          "armor_value": 35,
+          "required_level": 38,
+          "sell_price": 3083,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_belt_07"
+        },
+        {
+          "name": "Fire-Warden's Helm",
+          "slot": "head",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 12,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 10
+          },
+          "armor_value": 208,
+          "required_level": 38,
+          "sell_price": 4484,
+          "identity": "tank",
+          "icon_id": "gear_inv_helmet_06"
+        },
+        {
+          "name": "Fire-Warden's Greaves",
+          "slot": "feet",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "armor_value": 113,
+          "required_level": 38,
+          "sell_price": 3643,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_no_seconds",
+      "title": "No Seconds",
+      "giver_npc_id": "tal_innkeeper",
+      "zone": "tallows",
+      "level_min": 37,
+      "level_max": 39,
+      "description": "They've been at the curtains. They've been at the tablecloths, and yesterday one of them sat down on Mr. Nib's own head. It's the moths! They come in off the Wickwood when the lamps go up, and they'll eat anything with a wick in it. They used to just bump about a bit. I never minded that. But they've started to come in a crowd. I had a full house on Friday, and by nine o'clock there were four guests sat there in the dark, with their hats chewed, not knowing whether to order. It's no way to run an inn. Would you go up there and cut the moths down for me? And if they've left any of the wicks, then bring them home. I can plait them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Singed Moth",
+          "count": 8,
+          "zone": "tallows"
+        },
+        {
+          "type": "fetch",
+          "target": "talq_wick",
+          "count": 4
+        }
+      ],
+      "accept_text": "They'll come straight at your light. So you needn't bother looking for them.",
+      "turn_in_text": "Oh, that's a weight off. Look at this one, there's two inches of good wick on that.\n\nI'll do you a pie. You're not from the King, are you? You'd have said. Only there's a gentleman upstairs who's paid for a week, and he's never lit his lamp, and he asked me how tall everybody was.\n\nI told him that we don't measure.",
+      "next_quest_id": null,
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Innkeeper's Boots",
+          "slot": "feet",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 69,
+          "required_level": 37,
+          "sell_price": 3459,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_boots_02"
+        },
+        {
+          "name": "Innkeeper's Sabatons",
+          "slot": "feet",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 166,
+          "required_level": 37,
+          "sell_price": 3459,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_boots_plate_05"
+        },
+        {
+          "name": "Innkeeper's Leggings",
+          "slot": "legs",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 22
+          },
+          "armor_value": 50,
+          "required_level": 37,
+          "sell_price": 5322,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_hum_first",
+      "title": "You Hum First",
+      "giver_npc_id": "tal_bees",
+      "zone": "tallows",
+      "level_min": 37,
+      "level_max": 39,
+      "description": "You didn't hum. You've got to hum! You can't just walk up on them like that, how would you like it? You go 'mmm', like that, down in your nose, and they know that it's you. I've had these hives since I was nine, and I've been stung the once, and that was the day that I'd got a cold. They won't have it, though, this lot by the big arch. They've gone sour. They're twice the size that they should be, and I hum at them, and they hum something back that I don't like. It's the drones who are doing it. They're supposed to sit about! I need them driven off, before they turn the others, and I need their comb out of there, for it'll be as black as boots.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Amber Drone",
+          "count": 7,
+          "zone": "tallows"
+        },
+        {
+          "type": "fetch",
+          "target": "talq_comb",
+          "count": 4
+        }
+      ],
+      "accept_text": "You'd better hum anyway. It won't stop them, but it's good manners.",
+      "turn_in_text": "Ooh, that's dark. That's gone right over. You couldn't put that on toast, it'd take the toast.\n\nDo you know what they're feeding on? It's all soot, and it's coming in on the draft, and it settles on the flowers. Well, we've no flowers. It settles on the mushrooms.\n\nThere was one sat in the middle of them, wasn't there? She was big, and quite calm about it all, as if she was in charge. That's who's doing the humming.",
+      "next_quest_id": "tal_whos_in_charge",
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Honey-Hummer's Maul",
+          "slot": "main_hand",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12
+          },
+          "secondary_stats": {
+            "attack_power": 32,
+            "crit_chance_physical": 12
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 6652,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_hammer_02",
+          "weapon_damage_min": 75,
+          "weapon_damage_max": 101,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Honey-Hummer's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 84,
+          "required_level": 37,
+          "sell_price": 4257,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shoulder_15"
+        },
+        {
+          "name": "Honey-Hummer's Cuffs",
+          "slot": "wrist",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 34,
+          "required_level": 37,
+          "sell_price": 2661,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_10"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_whos_in_charge",
+      "title": "Who's in Charge",
+      "giver_npc_id": "tal_bees",
+      "zone": "tallows",
+      "level_min": 38,
+      "level_max": 39,
+      "description": "She isn't the queen. That's what's bothering me. I know the queen, I've known her for years, and she's a very retiring sort of person. This one's just turned up. She's sat down in the middle, and she's told everybody that she's in charge, and they've believed her! It happens with people as well. I went up last night, and I listened. She's got them all humming the same note, and it's a cold one, it's got no middle in it. It isn't one of ours. I think she's heard it through that gap, from whoever's on the other side, and she's learned it off them. You'll have to have it out with her. I can't, I'd only try to see her side of it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Bee Who's in Charge",
+          "count": 1,
+          "zone": "tallows"
+        }
+      ],
+      "accept_text": "Go for her, and not for the rest of them. They'll stop when they've got nobody to ask.",
+      "turn_in_text": "They've gone quiet. That's just the ordinary quiet.\n\nI had a look at them, and they were all sat about, looking at each other. It was a bit embarrassing for everybody. So I hummed, and one of the old ones hummed back.\n\nI've been trying to get that other note out of my head. It goes down at the end. It isn't angry. It's more like somebody calling a sheep in.\n\nHere, have a jar. It's off the good hill.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tal_hum_first"
+      ],
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Queenless Spaulders",
+          "slot": "shoulder",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 135,
+          "required_level": 38,
+          "sell_price": 4257,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Queenless Pauldrons",
+          "slot": "shoulder",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 5
+          },
+          "armor_value": 203,
+          "required_level": 38,
+          "sell_price": 4257,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Queenless Band",
+          "slot": "ring",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 38,
+          "sell_price": 3193,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_ring_19"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_what_the_diggers_found",
+      "title": "What the Diggers Shed",
+      "giver_npc_id": "tal_hide",
+      "zone": "tallows",
+      "level_min": 37,
+      "level_max": 39,
+      "description": "I make a coat. It's just the one, really. I've been making it for thirty years, and people buy it before it's done, and I start again. You take a bit of everybody's old one, and you put it in. It's a good warm coat, and it's got half the town in it. But it isn't proof against a draft. We never needed one that was! So I've been looking at the diggers, down by the Saucers. They go right through a hill of cold wax, and they come out the other side with a coat on like a dinner plate. They shed it, when they've grown. If I had some of that, then I could sew it into the lining. They're awful bad-tempered about it, mind. I'd say that you'll have to put a few of the diggers down first.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crusted Digger",
+          "count": 6,
+          "zone": "tallows"
+        },
+        {
+          "type": "fetch",
+          "target": "talq_plate",
+          "count": 4
+        }
+      ],
+      "accept_text": "They come up under your feet. If the floor gets warm, then that's one of them, and you'd better hop.",
+      "turn_in_text": "Will you look at that? It's as light as a biscuit. I could get four in each side.\n\nYou give me your sleeve. No, just the corner of it, you won't miss it. You're in the coat now.\n\nI had an outsider ask me what it's *for*, if I never finish it. I said that I didn't know what he meant. He's in it too. He's under the left arm.",
+      "next_quest_id": null,
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Coat-Maker's Robe",
+          "slot": "chest",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "armor_value": 50,
+          "required_level": 37,
+          "sell_price": 5322,
+          "identity": "healer",
+          "icon_id": "gear_inv_chest_cloth_04"
+        },
+        {
+          "name": "Coat-Maker's Girdle",
+          "slot": "waist",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "nature_spell_power": 17,
+            "haste": 8
+          },
+          "armor_value": 111,
+          "required_level": 37,
+          "sell_price": 2927,
+          "identity": "storm",
+          "icon_id": "gear_inv_belt_30"
+        },
+        {
+          "name": "Coat-Maker's Belt",
+          "slot": "waist",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 69,
+          "required_level": 37,
+          "sell_price": 2927,
+          "identity": "feral",
+          "icon_id": "gear_inv_belt_14"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_what_soot_wants",
+      "title": "What the Soot Wants",
+      "giver_npc_id": "tal_school",
+      "zone": "tallows",
+      "level_min": 38,
+      "level_max": 40,
+      "description": "I've got nineteen in my class, and they've all stopped doing their sums, and it's because of the soot. It comes in under the door. It curls up in the corner, and it's got two little red eyes, and it writes on the board when I've got my back turned. It isn't rude. It's only ever the one word. It writes 'more'. We've always had a bit of soot. You get it on the ceiling, and you wipe it off. It's what's left when a thing's burned, that's all, and it never wanted anything before. But there's been so much burned over in the Gutter, so many at once, that it's started to get ideas. Would you clear it out from the Wickwood, for me? They walk to school through there.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Soot Curl",
+          "count": 7,
+          "zone": "tallows"
+        }
+      ],
+      "accept_text": "Shut your mouth when it comes at you. It'll go for the inside.",
+      "turn_in_text": "They came in this morning with clean faces. I nearly didn't know them.\n\nI asked them what the soot was. It was for a composition. I thought that they'd say it was a monster.\n\nOne of them put, 'It's people's candles that didn't get to finish.' She's only six.\n\nI've given her a star. I went and stood in the cupboard for a bit, afterward.",
+      "next_quest_id": "tal_the_smoke_that_stayed",
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Schoolteacher's Waistguard",
+          "slot": "waist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "block_value": 7,
+            "defense_rating": 5
+          },
+          "armor_value": 170,
+          "required_level": 38,
+          "sell_price": 3083,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_belt_35"
+        },
+        {
+          "name": "Schoolteacher's Knife",
+          "slot": "main_hand",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "spell_power": 12,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 0,
+          "required_level": 38,
+          "sell_price": 5325,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_weapon_shortblade_15",
+          "weapon_damage_min": 56,
+          "weapon_damage_max": 76,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Schoolteacher's Gloves",
+          "slot": "hands",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 35,
+          "required_level": 38,
+          "sell_price": 3643,
+          "identity": "caster",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_the_smoke_that_stayed",
+      "title": "The Smoke That Stayed",
+      "giver_npc_id": "tal_school",
+      "zone": "tallows",
+      "level_min": 38,
+      "level_max": 40,
+      "description": "There's a cave on the south side called the Cold Stubs. It's a graveyard. When you've gone out, properly gone, when you were old and it was time, they take what's left of your candle there, and they put it in a saucer, and it's got a little shelf. I've got my mother there, and I've got both of my gran's. There are thousands. You can go in and say good morning. You can't now, though. There's something in there that's come up off the oldest ones. It's smoke, and it stayed. It's lying on the shelves like a cat, and it's breathing all of them in. Some of the stubs have got up, and they're walking about, and they're bumping into the walls. That's somebody's gran! I can't take the children in there to see that. Would you put the stubs back to sleep, and clear the air?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cold Stub",
+          "count": 5,
+          "zone": "cold_stubs"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Smoke That Stayed",
+          "count": 1,
+          "zone": "cold_stubs"
+        }
+      ],
+      "accept_text": "Say good morning when you go in. It's only polite, and it can't do any harm.",
+      "turn_in_text": "I took them this afternoon, two by two. They'd all brought a cloth. We did the first four shelves.\n\nThe little one, the one with the star, she found one with no name on it. She asked me whose it was, and I didn't know. So she's put her own name on it. She says that they can share.\n\nI don't know what I'm supposed to be teaching these children. I've only got long division.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tal_what_soot_wants"
+      ],
+      "reward_exp": 3146,
+      "reward_gold": 12480,
+      "unique_item_defs": [
+        {
+          "name": "Cold-Stub's Breeches",
+          "slot": "legs",
+          "item_level": 42,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "hit_rating": 9
+          },
+          "armor_value": 137,
+          "required_level": 38,
+          "sell_price": 8844,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Cold-Stub's Cloak",
+          "slot": "back",
+          "item_level": 42,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 20
+          },
+          "armor_value": 42,
+          "required_level": 38,
+          "sell_price": 4864,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_misc_cape_16"
+        },
+        {
+          "name": "Cold-Stub's Legguards",
+          "slot": "legs",
+          "item_level": 42,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 220,
+          "required_level": 38,
+          "sell_price": 8844,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "tal_burning_question",
+      "title": "It Burns Better Down Here",
+      "giver_npc_id": "tal_smith",
+      "zone": "tallows",
+      "level_min": 38,
+      "level_max": 40,
+      "description": "I can't get it hot enough. I've got tallow, and I've got wax, and I've got more tallow! It's a lovely light, and it'd cook you an egg, but it won't so much as blush a bit of mithril. My father only ever made spoons. I want to make a *hinge*. That Derek's asked me for a door that opens the other way, and I've been lying awake with it. There's good ore in the wall of the Gutter, and nobody's ever touched it, because what would you do with it? But there's a new wind coming up through there, isn't there? You can lose a hat in it. So I've made a pair of bellows out of a door that isn't being used. You bring me the ore, and I'll stand it in the draft, and we'll see what happens.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "ore_mithril",
+          "count": 5
+        }
+      ],
+      "accept_text": "Look for it where the wax has worn thin. It's got a sort of a blue look to it.",
+      "turn_in_text": "No, stand further back than that!\n\nIt went *white*. Did you see it? It went white, and it sang!\n\nThat's the first hinge that's ever been made in Wick End. Listen to that. It doesn't even squeak.\n\nIt's a terrible thing, that draft, I know that it is. It's put out I don't know how many. It's only that if you stand in just the right place, and you've got something heavy to hold on to, then it's the best fire that there's ever been.",
+      "next_quest_id": null,
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Bellows-Man's Hood",
+          "slot": "head",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "holy_spell_power": 23
+          },
+          "armor_value": 43,
+          "required_level": 38,
+          "sell_price": 4484,
+          "identity": "holy",
+          "icon_id": "gear_inv_helmet_10"
+        },
+        {
+          "name": "Bellows-Man's Legplates",
+          "slot": "legs",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 246,
+          "required_level": 38,
+          "sell_price": 5605,
+          "identity": "crusader",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Bellows-Man's Wristguards",
+          "slot": "wrist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "hit_rating": 5
+          },
+          "armor_value": 113,
+          "required_level": 38,
+          "sell_price": 2802,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_hat_garden",
+      "title": "The Hat Garden",
+      "giver_npc_id": "tal_herbs",
+      "zone": "tallows",
+      "level_min": 37,
+      "level_max": 39,
+      "description": "Don't pull at that, it's growing. I keep them on my hat, because it's warm up there, by the flame, and I always know where they are. That one's for coughs. That one's for if you can't stop thinking. This big one isn't for anything, he just lives there. I've run out of the leaf that goes with them, though. It's fadeleaf, and it used to come down the hole from your side on somebody's boots, and it's taken to the Tallows like a duck to water. You'll find it out by the hills, wherever there's a bit of dirt showing. If you've got the eye for herbs, then would you fetch me some? There's a lot of coughing at the school. It's that soot.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_fadeleaf",
+          "count": 5
+        }
+      ],
+      "accept_text": "Take the outside ones, and leave the middle. Then it'll be there for the next person, and that might be you.",
+      "turn_in_text": "Oh, that's lovely, that is. You've left the roots on, look, you've been taught.\n\nHold still a minute. You've got one starting, just there behind your candle. It's only a little brown one. It must've come in on the leaf.\n\nI wouldn't pick it. I'd give it a week, and see what it says.",
+      "next_quest_id": null,
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Hat-Gardener's Bracers",
+          "slot": "wrist",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "armor_value": 69,
+          "required_level": 37,
+          "sell_price": 2661,
+          "identity": "physical",
+          "icon_id": "gear_inv_bracer_12"
+        },
+        {
+          "name": "Hat-Gardener's Vambraces",
+          "slot": "wrist",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "haste": 5
+          },
+          "armor_value": 166,
+          "required_level": 37,
+          "sell_price": 2661,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_bracer_12"
+        },
+        {
+          "name": "Hat-Gardener's Slippers",
+          "slot": "feet",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 17
+          },
+          "armor_value": 34,
+          "required_level": 37,
+          "sell_price": 3459,
+          "identity": "void",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_cook_with_it",
+      "title": "You Can Cook With It",
+      "giver_npc_id": "tal_cook",
+      "zone": "tallows",
+      "level_min": 38,
+      "level_max": 40,
+      "description": "You can fry in it, and you can bake with it, and you can seal a jar. I've done a pudding that's nothing else. You can have too much of a good thing, though. I'd give my back teeth for a bit of fish that didn't taste of candle. There used to be some in the Saucers. They were little blind ones, and they'd come up to the light, and you could have them with a bit of vinegar. There's a thing in there now that's eaten the lot. He's called Drizzle, he's a slug, and he's the size of a cart, and he's older than the inn. He's got about sixty flames on him. He's quite pretty, from up the hill. Go and shift old Drizzle for me, and I'll do you the first plate.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Old Drizzle",
+          "count": 1,
+          "zone": "tallows"
+        }
+      ],
+      "accept_text": "Don't stand downhill of him. When he goes over, he goes over.",
+      "turn_in_text": "Is he really gone? I could kiss you, only I'd set you alight.\n\nThere's one there, look, it's come right up to the edge. There's a whole family of them. They must've been living in the mud, and waiting for him to die.\n\nI'm not going to eat those. Not the first ones. We'll let them get their breath back.\n\nWould you like some pudding?",
+      "next_quest_id": null,
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Pie-Maker's Mace",
+          "slot": "main_hand",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 38,
+          "sell_price": 5325,
+          "identity": "strength",
+          "icon_id": "gear_inv_mace_05",
+          "weapon_damage_min": 56,
+          "weapon_damage_max": 76,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Pie-Maker's Jerkin",
+          "slot": "chest",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 23,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 102,
+          "required_level": 38,
+          "sell_price": 5605,
+          "identity": "mender",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Pie-Maker's Mantle",
+          "slot": "shoulder",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 16,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 43,
+          "required_level": 38,
+          "sell_price": 4484,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_shoulder_25"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_a_candle_for_somebody",
+      "title": "A Candle for Somebody",
+      "giver_npc_id": "tal_vendor_cora",
+      "zone": "tallows",
+      "level_min": 37,
+      "level_max": 39,
+      "description": "Kandila, very cheap! You want one for love, or for exams? My name's Corazon, and I had my table outside Quiapo church for thirty-four years, right by the door. There's red for love, and green for money, and white is for somebody who's died. Black, I don't sell you, you go home and think about it. I went to sleep behind my table on a Friday, and I woke up here. I thought, 'Well, Lord, that's very funny.' Nobody buys from me here, they've all got one already! So I give them away. I give one to everybody who comes in by that door, because nobody walks this far in the dark for nothing. Come, sit down here. You don't have to pay me. You've only got to tell me what color, and who it's for, and I'll light it, and I'll keep an eye on it for you.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "white",
+            "red",
+            "yellow"
+          ]
+        }
+      ],
+      "accept_text": "You don't have to tell me the name out loud. You can only think it. He's got good ears.",
+      "turn_in_text": "You see how it's gone straight up? That's a good sign. That, or the draft's stopped.\n\nI light one every night for my husband. Before, I'm thinking that he's looking for me, in Manila, he's going to every hospital. Now I'm thinking, maybe he only came home, and he saw my table was gone, and he said, 'Ay, she sold everything.'\n\nThat's the one I pray for. It's not less true, no? Nobody's come to tell me.",
+      "next_quest_id": null,
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Quiapo Hauberk",
+          "slot": "chest",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 160,
+          "required_level": 37,
+          "sell_price": 5322,
+          "identity": "crusader",
+          "icon_id": "gear_inv_chest_chain_13"
+        },
+        {
+          "name": "Quiapo Breastplate",
+          "slot": "chest",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 240,
+          "required_level": 37,
+          "sell_price": 5322,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_chest_plate11"
+        },
+        {
+          "name": "Quiapo Pendant",
+          "slot": "neck",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 3193,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_two_candles",
+      "title": "Two Candles",
+      "giver_npc_id": "tal_widow",
+      "zone": "long_gutter",
+      "level_min": 39,
+      "level_max": 41,
+      "description": "He's called Osric. We were married for nineteen years. He went over by the Unlit Rows to mend a fence, and the draft came through, and he felt it go. He came home. He put his tools away in the right place, and he sat down in his chair, and he looked at me as if I was a wall. In the morning he'd gone out to stand with the rest of them. I've got his candle. He'd left it on the hook. There are eight inches on it! He's out there somewhere, and there are so many of them, and I can't look every one of them in the face, though I've tried. He had a gray coat on, and he'd one button that I'd sewn on in blue. Would you take your light down the rows? You'd start at the top end, by the fence, and go along to the middle, and then down to the bottom.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "long_gutter",
+          "label": "Carry your light down the Unlit Rows, from the fence to the middle to the bottom end",
+          "spots": [
+            {
+              "x": 104,
+              "y": 88,
+              "text": "There are eleven of them by the fence, in a line, as if they're waiting for a bus. None of them has got a gray coat.",
+              "r": 3
+            },
+            {
+              "x": 114,
+              "y": 96,
+              "text": "They turn to look at your light. They all do it together, and it's very quiet. There's a gray coat, but the buttons are all black, and she's somebody's mother.",
+              "r": 3
+            },
+            {
+              "x": 120,
+              "y": 102,
+              "text": "He's standing by a post that's come loose, with one paw flat on the top of it, holding it up. It's a gray coat. The third button's blue.",
+              "r": 3
+            }
+          ],
+          "wrong": "Marta said to start at the fence, and go along to the middle, and then down to the bottom end."
+        }
+      ],
+      "accept_text": "They won't hurt you if you go slowly. They only want to see what's shining.",
+      "turn_in_text": "He was holding up a post? That's my Osric. That's the fence that he went out to mend.\n\nI went down there, and I took hold of his sleeve, and I said the words, and he didn't say them back. But he looked at the candle, and he looked at me, and then he reached out and he straightened my collar. He always did that. He did it every single morning, and it used to drive me up the wall.\n\nHe's *in* there.\n\nWhy would a dead man care about my collar?",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Widow's Sash",
+          "slot": "waist",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 36,
+          "required_level": 39,
+          "sell_price": 3243,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Widow's Gauntlets",
+          "slot": "hands",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 116,
+          "required_level": 39,
+          "sell_price": 3832,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Widow's Grips",
+          "slot": "hands",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "armor_value": 72,
+          "required_level": 39,
+          "sell_price": 3832,
+          "identity": "assassin",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_tansy",
+      "title": "Tansy",
+      "giver_npc_id": "tal_widow",
+      "zone": "long_gutter",
+      "level_min": 39,
+      "level_max": 41,
+      "description": "You found that on one of the snuffers? Let me see it. That's Tansy, that is. She was the ferryman's girl. I didn't know that they'd got her as well. She was going to be married in the spring, and she'd made that ribbon herself. There's a captain. They bring them all to him, and he measures them, and he writes it in a book, and he only sends the long ones to the King. He keeps the short ones for himself, to read by. He's called Pinch, and I don't know what he was called before that. He stands about up by the Counting Gate, with that pole. I'd like there not to be a Captain Pinch. I'm not a violent woman. I'd just like it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Captain Pinch",
+          "count": 1,
+          "zone": "long_gutter"
+        }
+      ],
+      "accept_text": "He'll go for your light, and he's quick. Keep a friend close by, with another one.",
+      "turn_in_text": "Is that the book?\n\nThere's hundreds in here. He's put how long they were, and what they were wearing. He's got such neat writing. He's put 'Osric, fence-mender, eight inches, not collected.'\n\nI'm going to keep this. Somebody's going to have to go down those rows, one day, and call out all of the names, and I'd like it if they'd got them right.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Name-Reader's Handguards",
+          "slot": "hands",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "defense_rating": 7,
+            "dodge_rating": 5
+          },
+          "armor_value": 175,
+          "required_level": 39,
+          "sell_price": 3832,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_gauntlets_03"
+        },
+        {
+          "name": "Name-Reader's Blade",
+          "slot": "main_hand",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 39,
+          "sell_price": 5601,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_sword_03",
+          "weapon_damage_min": 58,
+          "weapon_damage_max": 78,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Name-Reader's Leggings",
+          "slot": "legs",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 39,
+          "sell_price": 5896,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_14"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_a_number_and_a_column",
+      "title": "One Candle, Cream, Lit",
+      "giver_npc_id": "tal_codex",
+      "zone": "long_gutter",
+      "level_min": 39,
+      "level_max": 41,
+      "description": "I'm with the Crimson Codex. We've had a camp under Alterac for three years, and we've catalogued eleven thousand objects, and I was told that there wasn't anything past the place where the light stops. I walked for two days in the dark with my hand on the wall. Then I came around a corner, and there was a man selling pies. I've filled four books! I've got one entry that won't sit right, though. It's the guards. They're poured, from the same mold, and they come out of that House forty at a time. I've measured nine of them, and every one's got something pressed into its chest, on the inside, where nobody'd see it. I need a few more to be sure. You'd find the guards in the Dipping House, and I'm afraid that they'll object.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Poured Guard",
+          "count": 8,
+          "zone": "dipping_house"
+        }
+      ],
+      "accept_text": "Do try to break them neatly. If it's possible, I'd like the fronts.",
+      "turn_in_text": "It's a thumbprint, in every one of them, and it's always the same thumb. She's pressed it in while it was warm. It's what you'd do with a pie.\n\nI believe it's Mother Dip. She was told to make soldiers, and she did as she was told, and she put that in where he wouldn't find it.\n\nMy form's got a column for 'Purpose'. I've been looking at it for an hour. I think that I'm going to write 'Loved', and see if anybody at the Bastion sends it back.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Cataloguer's Cap",
+          "slot": "head",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 89,
+          "required_level": 39,
+          "sell_price": 4717,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_helmet_16"
+        },
+        {
+          "name": "Cataloguer's Band",
+          "slot": "ring",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 39,
+          "sell_price": 3538,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_jewelry_ring_33"
+        },
+        {
+          "name": "Cataloguer's Coif",
+          "slot": "head",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 142,
+          "required_level": 39,
+          "sell_price": 4717,
+          "identity": "hunter",
+          "icon_id": "gear_inv_helmet_51"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_forty_winks",
+      "title": "A Letter for the Third Row",
+      "giver_npc_id": "tal_runner",
+      "zone": "long_gutter",
+      "level_min": 39,
+      "level_max": 41,
+      "description": "I carry the post, and it's from Wick End down to the Dipping House, and I've done it in under an hour. I'm the fastest there is! You've got to be, or the flame doesn't keep up. I've got one letter that I can't deliver, though. I've been carrying it for a month, and I've gone right past the place four times. It's for Osric. He's gone out, you see. He's stood in the third row, and he won't know what it is. I've looked, and there isn't a rule about it. The post's got to go to who it's for. It's from his sister, and she's in the mines, up on your side, and she doesn't know. Would you take it to his wife? She's over by the Rows, with the two candles. I've stood behind a rock and watched her, and I couldn't do it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "talq_letter",
+          "count": 1,
+          "label": "Take Osric's letter to Marta, by the Unlit Rows in the Long Gutter"
+        }
+      ],
+      "accept_text": "If she asks why it's late, then it's my fault. Say that I had a stone in my shoe.",
+      "turn_in_text": "It's from Bettany. She writes such a big hand, look, you can read it from here.\n\n'Dear Os, it's all go here. We've got a new seam, and a man with a sword comes on Thursdays. I hope that your knee's better. Mine went out last week in the wet, and I was so frightened, and then nothing happened. I haven't told the others. I lit it again off the lamp. Do you think that I'm in trouble?'\n\n...\n\nI've got to read that again.\n\nThat's what she's put, look. She's put that *nothing happened*.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "tal_widow",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "talq_letter",
+            "name": "Letter for Osric",
+            "description": "It's come a long way, and it's been carried about for a month. It's addressed in very big writing.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Runner's Cuffs",
+          "slot": "wrist",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "fire_spell_power": 19
+          },
+          "armor_value": 36,
+          "required_level": 39,
+          "sell_price": 2948,
+          "identity": "fire",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Runner's Helm",
+          "slot": "head",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 214,
+          "required_level": 39,
+          "sell_price": 4717,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_helmet_25"
+        },
+        {
+          "name": "Runner's Greaves",
+          "slot": "feet",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 116,
+          "required_level": 39,
+          "sell_price": 3832,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_boots_09"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_what_it_brings",
+      "title": "What It Brings With It",
+      "giver_npc_id": "tal_draft",
+      "zone": "long_gutter",
+      "level_min": 39,
+      "level_max": 41,
+      "description": "Shh, you sit down low, here, behind the rock, and keep your paw around it. I come every day. They all think I'm cracked. That's the Draft, down there. It put my dad out, he had the ferry. I was going to be angry at it. I came down here with a big stick. Only it's got things in it. There, did you hear that? That's a bell. There's somebody in there, and they've got a bell, and it's always at the same time of day. I can't get all of the tune from here, because the rock's in the way. You'd hear a bit of it from up on the bend, and a bit from the wall on the west side, and then you'd get the end of it right down by the gap. I'm not allowed to go that close. I promised my mum.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "long_gutter",
+          "label": "Listen to the Draft from the bend, then from the west wall, then right down by the gap",
+          "spots": [
+            {
+              "x": 70,
+              "y": 188,
+              "text": "It's faint up here. It goes *dum, dum*, and then there's nothing for so long that you think you've made it up.",
+              "r": 3
+            },
+            {
+              "x": 56,
+              "y": 193,
+              "text": "It's clearer by the wall. There's a long note, and it hangs there. You can smell something, and it takes you a minute, because it's grass.",
+              "r": 3
+            },
+            {
+              "x": 44,
+              "y": 210,
+              "text": "It's right in your face, and it's cold. The last note goes down at the end, like somebody calling a sheep in for the night. And then, a very long way off, something says *baa*.",
+              "r": 3
+            }
+          ],
+          "wrong": "You've got to get the tune in order, or it isn't a tune. It's the bend first, then the west wall, and then the gap."
+        }
+      ],
+      "accept_text": "If you hear the bell, then stop still. It's rude to stamp about while somebody's playing.",
+      "turn_in_text": "*Dum, dum*, and then there's a long one, and then it goes down at the end. I've got it! I've got the whole thing!\n\nIt's not for us, is it? I don't think that they know we're here. It's just somebody calling somebody in for their tea.\n\nI thought that it was going to be a monster. I'd have liked it better, I think. I don't know what to do with my stick.\n\nIt's all dark in there. They must have got awfully good at the bells.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Draft-Sitter's Boots",
+          "slot": "feet",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 72,
+          "required_level": 39,
+          "sell_price": 3832,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Draft-Sitter's Sabatons",
+          "slot": "feet",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "haste": 5
+          },
+          "armor_value": 175,
+          "required_level": 39,
+          "sell_price": 3832,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Draft-Sitter's Robe",
+          "slot": "chest",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 25,
+            "haste": 6
+          },
+          "armor_value": 52,
+          "required_level": 39,
+          "sell_price": 5896,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_chest_cloth_41"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tal_smells_of_grass",
+      "title": "Something That Smells of Grass",
+      "giver_npc_id": "tal_vendor_cora",
+      "zone": "tallows",
+      "level_min": 38,
+      "level_max": 40,
+      "description": "You know what they never had, these people? They never had flowers. I tell them, 'At my table there was sampaguita, there was jasmine, you'd smell it from the bus.' They look at me like I'm talking about the moon. They don't know about the moon also. I'd like to do one candle with a real smell in it, for that girl who sits by the Draft, whose father's gone. She's always asking me what's grass. There's purple lotus growing down there in the Gutter, where the wet comes through. It's not jasmine. But I put it in the wax, and I close my eyes, and it's not so far. You get me some, ha? You pick it nicely.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_purple_lotus",
+          "count": 4
+        }
+      ],
+      "accept_text": "Smell it first, before you pick. If it smells like nothing, then leave it, it's not ready.",
+      "turn_in_text": "Ay, that's good. That's very good. Wait, I'm putting it in now.\n\nSmell it now. No, close your eyes.\n\nIt's six in the morning, and it rained, and the lady with the garlands is just sitting down. There's a jeepney, he's got the radio on.\n\nI'm going to give the girl this one. I'm going to tell her, 'This is grass, and this is flowers, and this is Manila.' She'll have to work out by herself which one is which.",
+      "next_quest_id": null,
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Peddler's Spear",
+          "slot": "main_hand",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13
+          },
+          "secondary_stats": {
+            "attack_power": 34,
+            "hit_rating": 13
+          },
+          "armor_value": 0,
+          "required_level": 38,
+          "sell_price": 7006,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_spear_01",
+          "weapon_damage_min": 76,
+          "weapon_damage_max": 103,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Peddler's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 87,
+          "required_level": 38,
+          "sell_price": 4484,
+          "identity": "feral",
+          "icon_id": "gear_inv_shoulder_08"
+        },
+        {
+          "name": "Peddler's Gloves",
+          "slot": "hands",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "holy_spell_power": 19
+          },
+          "armor_value": 35,
+          "required_level": 38,
+          "sell_price": 3643,
+          "identity": "holy",
+          "icon_id": "gear_inv_gauntlets_13"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

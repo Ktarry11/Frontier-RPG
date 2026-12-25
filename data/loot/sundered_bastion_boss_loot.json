@@ -225,12 +225,16 @@
       "required_level": 41,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 20
+        "stamina": 15
       },
       "armor_value": 448,
       "block_value": 52,
       "stat_template": "str_physical",
-      "item_id": "sdb_brevards_bastion_shield"
+      "item_id": "sdb_brevards_bastion_shield",
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      }
     },
     {
       "name": "Sealed Orders of the South Bastion",

@@ -3,6 +3,7 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "King Guttering the Twentieth": "tl_is_that_all_it_was",
     "Chief Engineer Grix Fullbore": "hb_fullbores_pressure_gauge",
     "The Stand-In": "hb_paper_crown_of_the_stand_in",
     "The Cuckoo, Who's Been Fed": "hb_wing_it_grew_on_the_way_down",
@@ -6907,6 +6908,29 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "tl_is_that_all_it_was": {
+      "name": "Is That All It Was",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "fire_spell_power": 44
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It's what was left of his own one, and it's no bigger than a pea. It was enough. It had always been enough.",
+      "identity": "fire",
+      "icon_id": "gear_epic_is_that_all_it_was",
+      "heroic_only": "King Guttering the Twentieth",
+      "bound": true
     },
     "hb_fullbores_pressure_gauge": {
       "name": "Fullbore's Pressure Gauge",

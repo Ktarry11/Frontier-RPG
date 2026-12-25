@@ -31621,6 +31621,161 @@
       ],
       "source": "trainer",
       "sea": true
+    },
+    "rep_rvt_snapjaw_legguards": {
+      "name": "Snapjaw Legguards",
+      "inputs": {
+        "leather_chimera": 12,
+        "leather_manticore": 4,
+        "thread_silken": 2,
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "You soak it for a week, and you hit it with a rock, and then you ask it nicely. The last bit's the pattern.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Snapjaw Legguards",
+          "slot": "legs",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 51,
+            "agility": 34
+          },
+          "secondary_stats": {
+            "dodge_rating": 25
+          },
+          "armor_value": 406,
+          "required_level": 60,
+          "sell_price": 42167,
+          "flavor_text": "You soak it for a week, and you hit it with a rock, and then you ask it nicely. The last bit's the pattern.",
+          "identity": "bear",
+          "icon_id": "gear_epic_rvt_snapjaw_legs"
+        }
+      },
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "vendor",
+      "faction": "the_revantusk"
+    },
+    "rep_lgt_dancing_boots": {
+      "name": "Ogre Dancing Boots",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "rogue_crit",
+        "flavor": "They were made for somebody very large who was trying hard not to tread on somebody very small.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Ogre Dancing Boots",
+          "slot": "feet",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 32,
+            "crit_chance_physical": 12
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "They were made for somebody very large who was trying hard not to tread on somebody very small.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_epic_feet_leather_1"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "vendor",
+      "faction": "the_long_table"
+    },
+    "rep_kpt_dippers_apron_belt": {
+      "name": "Dipper's Apron-Strings",
+      "inputs": {
+        "leather_manticore": 5,
+        "thread_silken": 1
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "feral",
+        "flavor": "It goes around you twice, and it ties at the front, so that you can do it with your elbows.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Dipper's Apron-Strings",
+          "slot": "waist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 12567,
+          "flavor_text": "It goes around you twice, and it ties at the front, so that you can do it with your elbows.",
+          "identity": "feral",
+          "icon_id": "gear_epic_waist_leather_1"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "vendor",
+      "faction": "the_kept_flame"
     }
   }
 }

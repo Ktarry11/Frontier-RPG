@@ -644,6 +644,8 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "King Guttering the Twentieth": ("tl_is_that_all_it_was", "Is That All It Was", "ring", "armor", None, "fire",
+                                     "It's what was left of his own one, and it's no bigger than a pea. It was enough. It had always been enough.", "gear_epic_is_that_all_it_was"),
     # the homebrew levelling zones' dungeons (world/homebrew_zones.py, 24 Dec 2026)
     "Chief Engineer Grix Fullbore": ("hb_fullbores_pressure_gauge", "Fullbore's Pressure Gauge", "neck", "armor", None, "vanguard",
                                      "The needle's been in the red for so long that it's forgotten there's anywhere else to be.", "gear_epic_fullbores_pressure_gauge"),
