@@ -133,7 +133,7 @@ TOWN = dict(
         "bkw_herbs": ("Herbwife Isolde Fenn", "night_elf", "female", 8, "right", "The willows have started to lean the other way. That's what frightened me. A river can be wrong for a year and get over it. A tree doesn't change its mind unless it thinks that you mean it."),
         "bkw_teacher": ("Schoolmistress Tabitha Lorne", "human", "female", 29, "left", "I taught them that water runs downhill. I had a diagram. I've got nineteen children in there, and there's a window, and they can all see out of it. I've moved on to spelling."),
         "bkw_fisher": ("Old Gideon Saltmarsh", "human", "male", 60, "right", "I was thirty years at sea, and I came up here to get away from it. I bought a cottage with no view. I woke up last spring, and there was a mackerel on the step. It's found me."),
-        "bkw_old": ("Granny Una Thistlewood", "human", "female", 51, "down", "I'm ninety-four, and I'm the only one here who's not surprised. There's a rhyme for it. There's always a rhyme for it. Nobody's asked me, so I haven't said."),
+        "bkw_old": ("Granny Una Thistlewood", "human", "female", 39, "down", "I'm ninety-four, and I'm the only one here who's not surprised. There's a rhyme for it. There's always a rhyme for it. Nobody's asked me, so I haven't said."),
     })
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"bkw_keeper", "bkw_scout", "bkw_smuggler", "bkw_captain", "bkw_harbor", "tarren_mill_miller", "hbw_purgation_castaway", "sepulcher_mourner"}

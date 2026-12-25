@@ -16,7 +16,7 @@ PEOPLE = {
     # ---- the Stopped Sea
     "cvt_door_hunter": (ST, "Tracker Selwen Ash", "dwarf", F, 22, "right",
                         "It's quite safe to walk on. I didn't believe it either, I had a rope round me for the first week. Just don't stand still for too long, because after a bit you start to forget that you were going anywhere."),
-    "cvt_beachcomber": (ST, "Old Tamsin Reeve", "human", F, 60, "right",
+    "cvt_beachcomber": (ST, "Old Tamsin Reeve", "human", F, 15, "right",
                         "I come down every evening for what the tide leaves. It hasn't gone out yet, today. I've been waiting for it. I've had the same sandwich in my pocket the whole time, and it's still fresh."),
     "cvt_captain": (ST, "Captain Idris Fallow", "human", M, 60, "down",
                     "We're at an angle, but we're holding. I've told the lads that we'll be in by supper. They've been playing the same hand of cards since I said it, and I think that somebody's about to win."),

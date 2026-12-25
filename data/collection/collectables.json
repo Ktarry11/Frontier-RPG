@@ -1558,6 +1558,7 @@
         "worn_by": [
           "Dribble of Yolk",
           "Marsh Ooze",
+          "Puddle That Glows",
           "Seep Ooze",
           "Thelgen Ooze"
         ]
@@ -2345,6 +2346,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_abyss_whisperspawn",
+      "needs_art": false
+    },
+    {
+      "id": "form_ad_crusader",
+      "name": "Charm of The Squire, Still Polishing",
+      "kind": "form",
+      "price": 3600000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Squire, Still Polishing, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ad_crusader",
+        "form_name": "The Squire, Still Polishing",
+        "sprite": "assets/creatures/ad_crusader.png",
+        "worn_by": [
+          "The Squire, Still Polishing"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ad_crusader",
       "needs_art": false
     },
     {
@@ -4245,18 +4265,19 @@
     },
     {
       "id": "form_bayou_bull_gator",
-      "name": "Charm of Old Bonnie",
+      "name": "Charm of the Old Bonnie",
       "kind": "form",
-      "price": 3640000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Old Bonnie, which most people only ever see at the end of a dungeon.",
+      "price": 740000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as an Old Bonnie.",
       "effect": {
         "form_id": "form_bayou_bull_gator",
         "form_name": "Old Bonnie",
         "sprite": "assets/creatures/bayou_bull_gator.png",
         "worn_by": [
           "Old Bonnie",
-          "Old Nine-Eggs"
+          "Old Nine-Eggs",
+          "What Got the Other Calves"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -5215,7 +5236,8 @@
           "Searing Blade Raider",
           "Searing Blade Scout",
           "Searing Blade Warlock",
-          "Thane Morrun the Unmade"
+          "Thane Morrun the Unmade",
+          "The Armor That Fits Everybody"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -6195,6 +6217,7 @@
         "worn_by": [
           "Auntie, Who's Nearly Done",
           "Blight Grub",
+          "Lump of Lint",
           "Olgoi Wormling"
         ]
       },
@@ -7312,6 +7335,7 @@
         "sprite": "assets/creatures/cs_fallen_starlight.png",
         "worn_by": [
           "Fallen Starlight",
+          "Star on Its Break",
           "Sunbeam, On Duty"
         ]
       },
@@ -8080,7 +8104,8 @@
         "sprite": "assets/creatures/cs_maintenance_orb.png",
         "worn_by": [
           "Tending Orb",
-          "Terrace Sweeper Orb"
+          "Terrace Sweeper Orb",
+          "Ticking Box"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -8203,7 +8228,8 @@
         "form_name": "Mist Prowler",
         "sprite": "assets/creatures/cs_mist_prowler.png",
         "worn_by": [
-          "Mist Prowler"
+          "Mist Prowler",
+          "Moonlighter"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -8384,7 +8410,8 @@
         "sprite": "assets/creatures/cs_plumb_line_wisp.png",
         "worn_by": [
           "Off by an Inch",
-          "Plumb-Line Wisp"
+          "Plumb-Line Wisp",
+          "The Needle, Who Gave Up"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -9594,7 +9621,8 @@
         "worn_by": [
           "Bluelight Wisp",
           "Fallen Spark",
-          "The First Star"
+          "The First Star",
+          "The Understudy Moon"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -9849,20 +9877,21 @@
     },
     {
       "id": "form_cs_thornback_hedgehog",
-      "name": "Charm of the Maze Hedgehog",
+      "name": "Charm of the Bulb Thief",
       "kind": "form",
-      "price": 500000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as Maze Hedgehog. Nobody sells this one.",
+      "price": 200000,
+      "rarity": "common",
+      "blurb": "Walk the map as Bulb Thief. Nobody sells this one.",
       "effect": {
         "form_id": "form_cs_thornback_hedgehog",
-        "form_name": "Maze Hedgehog",
+        "form_name": "Bulb Thief",
         "sprite": "assets/creatures/cs_thornback_hedgehog.png",
         "worn_by": [
+          "Bulb Thief",
           "Maze Hedgehog"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_humanoid",
       "art": "col_form_cs_thornback_hedgehog",
       "needs_art": false,
       "found_only": true,
@@ -10175,6 +10204,7 @@
           "Gallery Moth",
           "Lining Moth",
           "Mat Moth",
+          "Moth Who's Nearly There",
           "Wither Moth"
         ]
       },
@@ -10620,17 +10650,18 @@
     },
     {
       "id": "form_cv_boss_lanterns",
-      "name": "Charm of Lord Aelthas of the Lanterns",
+      "name": "Charm of The Light They Left On",
       "kind": "form",
       "price": 5010000,
       "rarity": "epic",
-      "blurb": "Walk the map as Lord Aelthas of the Lanterns, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Light They Left On, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_cv_boss_lanterns",
-        "form_name": "Lord Aelthas of the Lanterns",
+        "form_name": "The Light They Left On",
         "sprite": "assets/creatures/cv_boss_lanterns.png",
         "worn_by": [
-          "Lord Aelthas of the Lanterns"
+          "Lord Aelthas of the Lanterns",
+          "The Light They Left On"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -10784,7 +10815,8 @@
         "form_name": "Clockwing Gull",
         "sprite": "assets/creatures/cv_clock_gull.png",
         "worn_by": [
-          "Clockwing Gull"
+          "Clockwing Gull",
+          "Sea-Gull, Confused"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11635,6 +11667,7 @@
         "form_name": "Honeyguard Wasp",
         "sprite": "assets/creatures/cw_honeyguard_wasp.png",
         "worn_by": [
+          "Bee With a Great Deal On",
           "Honeyguard Wasp"
         ]
       },
@@ -13487,6 +13520,7 @@
         "form_name": "Warden Isilien",
         "sprite": "assets/creatures/dh_warden_isilien.png",
         "worn_by": [
+          "The Deckhand on the End of It",
           "Warden Isilien"
         ]
       },
@@ -14657,6 +14691,7 @@
         "form_name": "Whip Lasher",
         "sprite": "assets/creatures/dm_whip_lasher.png",
         "worn_by": [
+          "Vine With a Thirst",
           "Whip Lasher"
         ]
       },
@@ -15720,6 +15755,7 @@
           "Breakwater Eel",
           "Brinefang Eel",
           "Flooded-Shaft Eel",
+          "Pike in the Shallows",
           "Uphill Eel"
         ]
       },
@@ -15888,6 +15924,7 @@
         "sprite": "assets/creatures/elemental_earth_2.png",
         "worn_by": [
           "Amberheart, the Sap-Mother",
+          "Bank That's Giving Way",
           "Cavern Rock Elemental",
           "Crag Earth Elemental",
           "Earth Elemental",
@@ -16041,6 +16078,7 @@
           "Snowdrift With Eyes",
           "Spraywater Elemental",
           "Steam Wisp",
+          "Sudden Shower",
           "The Clockwork",
           "The Glacier's Hymn",
           "The Scalding Spring",
@@ -16681,6 +16719,7 @@
         "form_name": "Grabbing Hand",
         "sprite": "assets/creatures/fb_obj_hand.png",
         "worn_by": [
+          "Gauntlet, on Its Own",
           "Grabbing Hand",
           "One of His Arms",
           "Reaching Hand"
@@ -18730,10 +18769,12 @@
         "worn_by": [
           "Gutter Ooze",
           "Runaway Glaze",
+          "Rust, Creeping",
           "Seepage Ooze",
           "Seepwater Ooze",
           "The Bloodvenom Rot",
-          "The Jar That Was Left Open"
+          "The Jar That Was Left Open",
+          "What the Wine Remembers"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -18792,6 +18833,7 @@
         "form_name": "The Glow-Eater",
         "sprite": "assets/creatures/fz_boss_glow_eater.png",
         "worn_by": [
+          "Half a Life",
           "The Glow-Eater"
         ]
       },
@@ -19465,7 +19507,8 @@
         "form_name": "The Open Door",
         "sprite": "assets/creatures/gz_open_door.png",
         "worn_by": [
-          "The Open Door"
+          "The Open Door",
+          "The Side That Nobody Sees"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -21540,7 +21583,8 @@
         "form_name": "Golem-Wright Sleeper",
         "sprite": "assets/creatures/kh_mason.png",
         "worn_by": [
-          "Golem-Wright Sleeper"
+          "Golem-Wright Sleeper",
+          "Knocker in the Wall"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -22641,7 +22685,8 @@
         "form_name": "Grotto Satyr",
         "sprite": "assets/creatures/mar_grotto_satyr.png",
         "worn_by": [
-          "Grotto Satyr"
+          "Grotto Satyr",
+          "Satyr Who Won't Go Home"
         ]
       },
       "icon_id": "col_charm_demon",
@@ -22660,7 +22705,8 @@
         "form_name": "Grotto Trickster",
         "sprite": "assets/creatures/mar_grotto_trickster.png",
         "worn_by": [
-          "Grotto Trickster"
+          "Grotto Trickster",
+          "The Treader, Purple to the Knees"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -22717,7 +22763,8 @@
         "form_name": "Noxxion's Spawn",
         "sprite": "assets/creatures/mar_noxxion_spawn.png",
         "worn_by": [
-          "Noxxion's Spawn"
+          "Noxxion's Spawn",
+          "The Smell, All Grown Up"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -23537,6 +23584,7 @@
           "Tank Drip",
           "The Drizzle That Never Got Its Chance",
           "The First Drop",
+          "The River, That Night",
           "Wet Clay Hand"
         ]
       },
@@ -25326,6 +25374,25 @@
       "needs_art": false
     },
     {
+      "id": "form_pf_chaplain",
+      "name": "Charm of The Verger, Who Snuffs Them",
+      "kind": "form",
+      "price": 5130000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Verger, Who Snuffs Them, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pf_chaplain",
+        "form_name": "The Verger, Who Snuffs Them",
+        "sprite": "assets/creatures/pf_chaplain.png",
+        "worn_by": [
+          "The Verger, Who Snuffs Them"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pf_chaplain",
+      "needs_art": false
+    },
+    {
       "id": "form_pirate_bosun",
       "name": "Charm of the Wrackline Bosun",
       "kind": "form",
@@ -25834,7 +25901,8 @@
         "sprite": "assets/creatures/pl_flesh_golem.png",
         "worn_by": [
           "Crossing Abomination",
-          "Risen Construct"
+          "Risen Construct",
+          "Wax That Remembers a Face"
         ]
       },
       "icon_id": "col_charm_undead",
@@ -26545,6 +26613,25 @@
       "needs_art": false
     },
     {
+      "id": "form_ps_finnish_scientist",
+      "name": "Charm of The Night Shift, Clocking On",
+      "kind": "form",
+      "price": 5810000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Night Shift, Clocking On, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ps_finnish_scientist",
+        "form_name": "The Night Shift, Clocking On",
+        "sprite": "assets/creatures/ps_finnish_scientist.png",
+        "worn_by": [
+          "The Night Shift, Clocking On"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ps_finnish_scientist",
+      "needs_art": false
+    },
+    {
       "id": "form_ps_gaunt_ghoul",
       "name": "Charm of The Sexton",
       "kind": "form",
@@ -26742,6 +26829,7 @@
         "form_name": "Woolly Rhinoceros",
         "sprite": "assets/creatures/ps_woolly_rhino.png",
         "worn_by": [
+          "The Calf, All Grown Up",
           "Woolly Rhinoceros"
         ]
       },
@@ -29751,6 +29839,7 @@
         "worn_by": [
           "Adit Shift-Boss",
           "Foreman Grisholt",
+          "Man in the Yellow Suit",
           "Press Yard Overseer",
           "Yard Bosun Harrow Quaile"
         ]
@@ -29872,6 +29961,7 @@
         "sprite": "assets/creatures/sc_brightvein_burrower.png",
         "worn_by": [
           "Brightvein Burrower",
+          "The One Digging the Other Way",
           "Tunnel-Mother Krick"
         ]
       },
@@ -30075,6 +30165,7 @@
         "sprite": "assets/creatures/sc_heap_dust_devil.png",
         "worn_by": [
           "Breaks Dust Devil",
+          "Dust That Coughs",
           "Flash-Flood Dust Devil",
           "Heap Dust Devil",
           "Salt Devil",
@@ -30164,6 +30255,7 @@
         "form_name": "Splitstone Lamp-Man",
         "sprite": "assets/creatures/sc_lamp_man.png",
         "worn_by": [
+          "Lamp-Helmet, Nobody Under It",
           "Splitstone Lamp-Man"
         ]
       },
@@ -30224,6 +30316,7 @@
         "sprite": "assets/creatures/sc_monk.png",
         "worn_by": [
           "Crimson Monk",
+          "Nodding Watchman",
           "Scarlet Monk"
         ]
       },
@@ -30918,7 +31011,8 @@
           "Scarlet Convert",
           "Scarlet Initiate",
           "Scarlet Picket",
-          "Scarlet Torchbearer"
+          "Scarlet Torchbearer",
+          "Spare Helmet"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -32838,7 +32932,8 @@
         "worn_by": [
           "Breath-Hardened Hulk",
           "Channel Hulk",
-          "Glacier Hulk"
+          "Glacier Hulk",
+          "The Last Bit of Snow"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -33581,6 +33676,7 @@
         "form_name": "Post Wasp",
         "sprite": "assets/creatures/si_wasp.png",
         "worn_by": [
+          "Fly the Size of a Dog",
           "Hive Wasp",
           "Post Wasp",
           "The Loud One",
@@ -33956,7 +34052,8 @@
           "Dusk Kestrel",
           "Felling Gale-Hawk",
           "Gale Hawk",
-          "Smoke-Gale Hawk"
+          "Smoke-Gale Hawk",
+          "The Canary, Still Singing"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -34257,7 +34354,8 @@
         "sprite": "assets/creatures/sk_sky_hare.png",
         "worn_by": [
           "Downy Skyhare",
-          "Shelfrunner Hare"
+          "Shelfrunner Hare",
+          "The Hare Who's Madder Than March"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -35136,7 +35234,8 @@
         "form_name": "Anchor-Heart Shard",
         "sprite": "assets/creatures/sr_anchor_shard.png",
         "worn_by": [
-          "Anchor-Heart Shard"
+          "Anchor-Heart Shard",
+          "Rivet That Got Away"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -35250,6 +35349,7 @@
         "form_name": "The Stone Hand",
         "sprite": "assets/creatures/sr_boss_stone_hand.png",
         "worn_by": [
+          "The Ship They Never Launched",
           "The Stone Hand"
         ]
       },
@@ -35440,7 +35540,8 @@
         "form_name": "Ascendancy Shock-Trooper",
         "sprite": "assets/creatures/sr_shock_trooper.png",
         "worn_by": [
-          "Ascendancy Shock-Trooper"
+          "Ascendancy Shock-Trooper",
+          "Balloonist, Not by Choice"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -37268,6 +37369,7 @@
         "worn_by": [
           "Bayou Mosquito Swarm",
           "Fen Mosquito Swarm",
+          "Fruit Fly, Enormous",
           "Lantern Midges"
         ]
       },
@@ -37948,7 +38050,8 @@
         "form_name": "Fairground Goat",
         "sprite": "assets/creatures/tf_fair_goat.png",
         "worn_by": [
-          "Fairground Goat"
+          "Fairground Goat",
+          "Lamb, Sprung"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -40780,6 +40883,7 @@
         "worn_by": [
           "Dreamrot Lasher",
           "Lily Strangler",
+          "Thread, Coming Loose",
           "Withervine Choker"
         ]
       },
@@ -40821,6 +40925,7 @@
         "sprite": "assets/creatures/voidwalker_1.png",
         "worn_by": [
           "Arugal's Voidwalker",
+          "Bit of the Dark",
           "Blade-Bound Voidwalker",
           "Corrupted Void Construct",
           "Scrap of Shadow",
@@ -42504,7 +42609,8 @@
           "Glimmerwing Moth",
           "Lamp-Drunk Moth",
           "Leafwing Moth",
-          "Lichenwing Moth"
+          "Lichenwing Moth",
+          "Woolly Moth, Very Full"
         ]
       },
       "icon_id": "col_charm_bird",

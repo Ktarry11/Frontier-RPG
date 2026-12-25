@@ -141,4 +141,9 @@ HIDDEN_HEROIC_ONLY = {
     # ---- the sea's frontier (69)
     "The Bloop": ("hh_hush_of_the_hadal_deep", "Hush of the Hadal Deep", "chest", "armor", "cloth", "frost",
                   "Cold enough to hold a sound in, and now and then it lets one out.", "frontier"),
+    # ---- the homebrew zones' (68)
+    "The Calf, All Grown Up": ("hh_hat_washed_up", "Hat, Washed Up", "head", "armor", "plate", "tank",
+                               "It came in on the bank a week after. It's a good hat, and it fits nobody, and nobody's ever thrown it out.", "skull"),
+    "The Last Bit of Snow": ("hh_first_one_she_ever_saw", "First One She Ever Saw", "off_hand", "weapon", "tome", "spirit_healer",
+                             "It's a daffodil. There are nine thousand others, and this is the one that she cried at.", "skull"),
 }

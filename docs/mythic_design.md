@@ -8,7 +8,7 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 
 | | Heroic | Mythic 1 |
 |---|---|---|
-| Where | every dungeon | thirty-two: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse; then Stromgarde Keep, the Widow's Lair, the Plume's Throat, the Black Ordu, Stratholme (the Scarlet side), Ambermill Tower, Vorgrun Hall's Frozen Deep, Maraudon's Earth Song Falls; then the Lapidary, the Dead Letter Office, the Eldest Sequoia, the Foundations, the Scarlet Library, the Oubliette, Dire Maul's Capital Gardens, Khaz Varun |
+| Where | every dungeon | forty: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse; then Stromgarde Keep, the Widow's Lair, the Plume's Throat, the Black Ordu, Stratholme (the Scarlet side), Ambermill Tower, Vorgrun Hall's Frozen Deep, Maraudon's Earth Song Falls; then the Lapidary, the Dead Letter Office, the Eldest Sequoia, the Foundations, the Scarlet Library, the Oubliette, Dire Maul's Capital Gardens, Khaz Varun; then the Drover's Boot, the Scarlet Armory, the Slipways, Maraudon's Wicked Grotto, the Cabinet of Stars, the Mother Vein, the Exclusion Zone, Hearthglen |
 | Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
 | How often | once a market day | once a market day, counted apart from the heroic |
 | Bosses drop | item level 66 to 69, blue | item level 73, all epic, and the card says **Mythic** in bold green |
@@ -56,13 +56,21 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Oubliette | a door you'd forgotten | The Tip of the Tongue, a question mark | The One Whose Name You've Lost; The Word for It |
 | Dire Maul: The Capital Gardens | a gap in the hedge | The Topiary, a swan | The Gardener, Who Kept Clipping; The Hedge That's Tired of Being a Swan |
 | Khaz Varun | the back wall of the mountain | The Cradle | The Lullaby, Third Verse; What They Were Singing To |
+| The Drover's Boot | a plug of wool | The Other Sock | The Needle, Who Gave Up; The Smell, All Grown Up |
+| Scarlet Monastery: Armory | the door to the top shelf | The Empty Helm, a great helm from the front | The Squire, Still Polishing; The Armor That Fits Everybody |
+| The Slipways | a plate in the deck | The Anchor That Went Up | The Deckhand on the End of It; The Ship They Never Launched |
+| Maraudon: The Wicked Grotto | the end of a barrel | The Last Vintage, a bunch of grapes | The Treader, Purple to the Knees; What the Wine Remembers |
+| The Cabinet of Stars | the moon's drawer | The Night Off, a crescent with a star in its arms | The Understudy Moon; The Side That Nobody Sees |
+| The Mother Vein | a wall that says 'Don't Knock' | The Other Miner, a pick | The Canary, Still Singing; The One Digging the Other Way |
+| The Exclusion Zone | a door that isn't on the plans | The Fourth Reactor, the sign on its own door | The Night Shift, Clocking On; Half a Life |
+| Hearthglen | a chapel gate on the latch | The Vigil, a candle | The Verger, Who Snuffs Them; The Light They Left On |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The
 dungeon door, the Atlas and the top of the map all say which ones are on.
 
 ## New abilities
-`combat/encounters/mythic_twists.py`: one a boss, 236 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
+`combat/encounters/mythic_twists.py`: one a boss, 284 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
 
 ## The shelf
 The Frontier Quartermasters have a third line, Mythic, that takes Frontier Crowns: every drop of every mythic boss, as it drops. A chest's 50 Crowns, a ring's 30, a trinket's 60, a two-hander's 100. A full
