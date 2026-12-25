@@ -82,6 +82,15 @@ it's what's already there made to mean something. It isn't more quests, more peo
   Nobody tells Kyle which is which.
 - **The order** comes from an audit like the one for interiors, worst first.
 
+## How many maps a zone gets (Kyle, 24 Dec 2026: "anything with more than a 4 to 5 level range should hopefully be split")
+
+- A zone for level 20 or higher gets two maps or more, and so does any zone that runs over more than 4 or 5 levels. It's a general rule, not a hard one.
+- Each map is a place of its own, with its own shape, its own name and its own creatures. It isn't one drawing cut in half.
+- Somebody who's the right level for the way in never meets the zone's highest creatures. The levels climb from the way in to the far side, and from the first map to the last.
+- It matters less from about 50 on, when everybody has a full party and good gear.
+- `tools/levelling_zone.py` refuses a map that runs over more than 5 levels (4 from level 20 to 50), and a creature that's outside its map's levels.
+- The first one done this way is The Undelivered (24 to 27) and The Long Address (26 to 29), the back and the front of one envelope.
+
 ## Not too tacky (Kyle, 24 Dec 2026: "Also don't make the zones *TOO* tacky.")
 
 - **A place first, a picture second.** It's a real landscape, with trees and grass and weather that you'd believe, and the drawing is something that you work out from the map. If the drawing's the first thing that you see at eye level, then it's too loud.

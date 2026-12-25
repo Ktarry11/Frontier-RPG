@@ -79,6 +79,12 @@ def content(D):
     if set(D.POOLS) != bossy:
         bad.append(f"loot pools and rares/bosses differ: {sorted(set(D.POOLS) ^ bossy)}")
     named = set()
+    for z in D.OPEN:                                            # Kyle, 24 Dec 2026: "a lower level in the zone isn't hitting max level monsters"
+        lo, hi = D.ZONE_LEVELS[z]
+        if hi - lo > 5 or (hi - lo > 4 and 20 <= lo and hi < 50):
+            bad.append(f"{z} runs from {lo} to {hi}: split it over more maps (docs/place_standard.md)")
+        for tb in [D.TABLES[z]["open_zone"], *D.TABLES[z]["subzones"].values()]:
+            bad += [f"{n} ({D.ROSTER[n][1]}-{D.ROSTER[n][2]}) is outside {z}'s {lo}-{hi}" for n, w in (tb or {}).items() if w and not (lo <= D.ROSTER[n][1] and D.ROSTER[n][2] <= hi)]
     for z, m in D.OPEN.items():
         t, declared = D.TABLES[z], {s[0] for s in importlib.import_module("tools." + m).SUBZONES}
         if set(t["subzones"]) != declared:

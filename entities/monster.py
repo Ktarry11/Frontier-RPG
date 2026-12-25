@@ -39,6 +39,7 @@ import json
 import random
 from pathlib import Path
 
+from combat import fight_meter as _fight_meter
 from combat.status_effects import StatusEffect, EffectType, StatusEffectMixin
 
 
@@ -1403,6 +1404,8 @@ class Monster(StatusEffectMixin):
         self._arm_damage_hot(actual)
 
         actual = self._phase_cap(actual)
+        if _fight_meter.LIVE is not None:
+            _fight_meter.LIVE.dealt(attacker, min(actual, self.current_health))
         self.current_health = max(0, self.current_health - actual)
         if getattr(self, "_phase_due", False):
             self._enter_phase()

@@ -1,6 +1,7 @@
 """
 Character class with full stat system, abilities, resources, leveling, and prestige.
 """
+from combat import fight_meter as _fight_meter
 from combat.abilities import get_class_abilities
 from entities.equipment import Equipment, BASE_INVENTORY_CAPACITY
 
@@ -4466,6 +4467,8 @@ class Character(StatusEffectMixin):
         # the floor doing work the guardian already did.
         actual = self._prevent_death(actual)
 
+        if _fight_meter.LIVE is not None:
+            _fight_meter.LIVE.taken(self, min(actual, max(0, self.current_health)))
         self.current_health -= actual
 
         self._convert_damage_to_shield(actual, damage_type)
@@ -4548,6 +4551,8 @@ class Character(StatusEffectMixin):
                 e.heal_absorb = left - eat
                 landed -= eat
         spare = self.current_health + landed - self.health
+        if _fight_meter.LIVE is not None:
+            _fight_meter.LIVE.healed(self, min(landed, self.health - self.current_health))
         self.current_health = min(self.health, self.current_health + landed)
         # overheal_to_shield (Hana Tamihana, Never Turn Your Back On It: "any healing beyond
         # full health becomes a shield instead of being wasted"). The shield tops up rather
@@ -4794,6 +4799,7 @@ class Character(StatusEffectMixin):
             from world.timewalking import save_dict
             return save_dict(self)
         return {
+            **({"loot_rules": dict(self.loot_rules)} if getattr(self, "loot_rules", None) else {}),    # what this one picks up (world/loot_rules.py)
             "name": self.name,
             "class": self.char_class,
             "level": self.level,
@@ -4927,6 +4933,8 @@ class Character(StatusEffectMixin):
         from entities.item import Item
         from entities.consumable import Consumable
         char = cls(data["name"], data["class"], data["level"])
+        if isinstance(data.get("loot_rules"), dict):
+            char.loot_rules = dict(data["loot_rules"])
         # Pets. Older saves have no "pets" key at all and simply come back
         # petless, which is what they did before this existed.
         for entry in data.get("pets") or []:

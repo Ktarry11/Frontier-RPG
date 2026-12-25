@@ -418,6 +418,8 @@ class QuestManager:
                 self.last_error = "Your bag is full - make room for the quest item first."
                 return False
         quest.status = QuestStatus.ACTIVE
+        if getattr(self, "untracked", None):
+            self.untracked.discard(quest_id)
         # TESTING (world/testing.py, Kyle 20 Nov 2026): every objective filled on accept, to walk a chain.
         from world import testing as _testing
         if _testing.on("auto_quests"):
@@ -980,7 +982,11 @@ class QuestManager:
                                   if q.status != QuestStatus.NOT_STARTED],
                 "journal_sections": {tab: dict(v) for tab, v in getattr(self, "journal_sections", {}).items()},
                 "daily_done": {k: list(v) for k, v in (getattr(self, "daily_done", {}) or {}).items()},
-                "commendations_week": list(getattr(self, "commendations_week", None) or [])}
+                "commendations_week": list(getattr(self, "commendations_week", None) or []),
+                # the tracker and your own pin (ui/quest_tracker.py)
+                "untracked": sorted(q for q in getattr(self, "untracked", None) or () if self.quests.get(q) and self.quests[q].status != QuestStatus.COMPLETED),
+                "tracker_folded": bool(getattr(self, "tracker_folded", False)),
+                "map_pin": getattr(self, "map_pin", None)}
 
     def load_from_dict(self, data):
         # which zone sections of the journal you opened or closed, per tab (ui/screens/quest_journal_screen.py)
@@ -990,6 +996,10 @@ class QuestManager:
                            if isinstance(v, (list, tuple)) and len(v) == 2}
         cw = data.get("commendations_week")
         self.commendations_week = list(cw) if isinstance(cw, (list, tuple)) and len(cw) == 2 else None
+        self.untracked = {q for q in data.get("untracked") or () if q in self.quests}
+        self.tracker_folded = bool(data.get("tracker_folded"))
+        pin = data.get("map_pin")
+        self.map_pin = pin if isinstance(pin, dict) and {"zone", "x", "y"} <= set(pin) else None
         for q_state in data.get("quest_states", []):
             quest = self.quests.get(q_state["quest_id"])
             if quest:

@@ -367,11 +367,21 @@ _IN_PARTY = set()
 
 def pick_trader(market, habit, rng, exclude=()):
     roster(market)
-    skip = set(exclude) | _IN_PARTY
-    pool = [t for t in _ROSTER[market + ":by_habit"].get(habit, []) if t.name not in skip]
-    if not pool:
-        pool = [t for t in roster(market) if t.name not in skip]
+    # the same list for as long as the party's the same: it was built again for each of the 33,000 listings of a first fill
+    key = (market, habit, tuple(exclude), frozenset(_IN_PARTY))
+    pool = _POOL_OF.get(key)
+    if pool is None:
+        skip = set(exclude) | _IN_PARTY
+        pool = [t for t in _ROSTER[market + ":by_habit"].get(habit, []) if t.name not in skip]
+        if not pool:
+            pool = [t for t in roster(market) if t.name not in skip]
+        if len(_POOL_OF) > 64:                                  # (an `exclude` is one seller's name, so they'd pile up)
+            _POOL_OF.clear()
+        _POOL_OF[key] = pool
     return rng.choice(pool)
+
+
+_POOL_OF = {}
 
 
 # ================================================================== the market
@@ -662,9 +672,12 @@ class Market:
         if what in ("bag", "recipe"):
             # a small pool: by weight across all of it (a band with one bag in it shouldn't flood the book with
             # that bag), and the rarer the bag the rarer the listing
-            es = [e for b in bands.values() for e in b]
-            w = [max(0.01, e.weight) * {"epic": 0.08, "rare": 0.4}.get(e.rarity, 1.0) for e in es]
-            return self.rng.choices(es, weights=w, k=1)[0]
+            if (what, None) not in Market._CUM:
+                es = [e for b in bands.values() for e in b]
+                Market._CUM[(what, None)] = (es, list(itertools.accumulate(
+                    max(0.01, e.weight) * {"epic": 0.08, "rare": 0.4}.get(e.rarity, 1.0) for e in es)))
+            es, cum = Market._CUM[(what, None)]
+            return self.rng.choices(es, cum_weights=cum, k=1)[0]
         band = self.rng.choice(list(bands))           # a wide spread of levels, every band as likely
         es = bands[band]
         return self.rng.choices(es, cum_weights=Market._CUM[(what, band)], k=1)[0]
@@ -864,6 +877,7 @@ class Market:
     def _fill(self):
         while not C.warm():
             yield
+        listed = set()
         for market, conf in MARKETS.items():
             for _ in range(conf["target"]):
                 yield
@@ -872,7 +886,7 @@ class Market:
                                        duration=dur)
             for _ in range(COLLECTION_TARGET[market]):
                 yield
-                self._list_collectable(market, force=True)
+                self._list_collectable(market, force=True, listed=listed)
         self.started = True
         # thousands of new listings: freeze them out of the garbage collector's full passes (core/game_state
         # _settle_memory), or the next one stalls on them
@@ -969,7 +983,7 @@ class Market:
         if self.started:
             self.pump()
         elif near:
-            self.warm()
+            self.warm(budget=0.006)
         return n
 
     def on_event(self, kind):
@@ -1328,11 +1342,14 @@ class Market:
             self._list_collectable(market)
         return n
 
-    def _list_collectable(self, market, force=False):
+    def _list_collectable(self, market, force=False, listed=None):
         """One collectable listed by a trader at their own price, picked by rarity from the ones not already listed
         in either house."""
         from world import collection as CL
-        listed = {a.mkey for m in MARKETS for a in self.collection_listings(m)}
+        if not listed:                                          # a first fill hands the same set round and keeps it up to date
+            now = {a.mkey for m in MARKETS for a in self.collection_listings(m)}
+            listed = now if listed is None else listed
+            listed.update(now)
         # a found-only collectable (the fishing mounts and titles, world/harvest_finds.py) is caught or earned, never
         # put up by a trader; one a player caught and lists themselves is still theirs to sell
         pool = [e for e in CL.entries() if f"g:collectable_{e['id']}" not in listed and not e.get("found_only")]
@@ -1340,6 +1357,7 @@ class Market:
             return None
         weights = [CL.rarity_weight(e["rarity"]) for e in pool]
         e = self.rng.choices(pool, weights=weights)[0]
+        listed.add(f"g:collectable_{e['id']}")
         item = CL.make_item(e["id"])
         good = G.pack(item)
         g = self.going(good)
