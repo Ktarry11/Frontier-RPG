@@ -56,7 +56,7 @@ def findings():
     pool = T.pool()
     # the upper bound is only a sanity check: Kyle wants every run 52 and under in it ("eventually all them"),
     # and the pool grows with each new dungeon (43 once Maraudon's three wings joined, 20 Dec 2026)
-    if not 25 <= len(pool) <= 60 or max(pool.values()) > T.POOL_MAX_LEVEL:
+    if not 25 <= len(pool) <= 90 or max(pool.values()) > T.POOL_MAX_LEVEL:
         bad.append(f"the pool is {len(pool)} runs, top {max(pool.values()) if pool else None}")
     if "The Mother Vein" not in pool:
         bad.append("the Mother Vein (52) isn't in the pool")

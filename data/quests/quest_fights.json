@@ -8720,6 +8720,76 @@
       "won": "The last of them gets up on one knee, and he looks past you, and he sees her. He knows her. You can tell by the way that he drops the axe.\n\nShe's sat down. It's about halfway, and she's found a good flat step. The dead are sitting down on either side of her, as far as you can see, up and down. There must be thousands.\n\nYou can't hear what she's telling them. You can see her hands going, though. She's showing them how you do beans.",
       "objective": "hin_the_long_way_up"
     },
+    "tal_tell_them": {
+      "zone": "The Tallows",
+      "at": [
+        108,
+        84
+      ],
+      "radius": 5,
+      "level": 41,
+      "waves": [
+        [
+          "King's Snuffer",
+          "King's Snuffer",
+          "Soot Curl"
+        ],
+        [
+          "King's Snuffer",
+          "Runoff",
+          "Soot Curl"
+        ],
+        [
+          "King's Snuffer",
+          "King's Snuffer",
+          "King's Snuffer",
+          "Runoff"
+        ]
+      ],
+      "where": "the foot of the First Flame",
+      "intro": "The whole town's come. They're standing on the wax with their candles on, hundreds of them, and Nib's got up on a crate, and he's taken off his hat. There isn't anything lit under it. There hasn't been for forty years. Nobody's making a sound. Some of the King's snuffers are pushing in at the back, and they've got their poles out.",
+      "between": [
+        "\"I went out on a Thursday,\" Nib says. \"I was frying an egg. I thought that I'd better finish the egg.\" Somebody laughs, and then puts a paw over their mouth.",
+        "There's a girl near the front with a very tall candle. She reaches up, and she takes hold of the flame between two fingers, and it goes out. She stands there. She looks at her own paws. \"I'm still here,\" she says."
+      ],
+      "won": "The last snuffer's down, and when you turn around, it's dark. It's nearly dark. There's the First Flame, and there's one small lantern, and there are hundreds and hundreds of faces.\n\nThey've all put them out.\n\nNobody's fallen over. There's a thread of smoke going up from every one of them, and somebody at the back's started to giggle, and now it's going around.",
+      "objective": "tal_tell_them"
+    },
+    "hsh_light_the_house": {
+      "zone": "The Far Bells",
+      "at": [
+        64,
+        52
+      ],
+      "radius": 5,
+      "level": 44,
+      "waves": [
+        [
+          "Quiet One",
+          "Quiet One",
+          "Far Hound"
+        ],
+        [
+          "Far Hound",
+          "Far Hound",
+          "Quiet One"
+        ],
+        [
+          "Quiet One",
+          "Quiet One",
+          "Quiet One",
+          "Whisker Bear"
+        ]
+      ],
+      "where": "the lamp-house by the Lamp Gate, in the Far Bells",
+      "intro": "They've all come up the rope, the whole of Coldbyre, with one hand on the shoulder in front. Dougal's got the oil in. Yusuf's got the flint, and he's shaking so hard that he's dropped it twice. \"Somebody ought to say something first,\" says Hilda. Out in the grass, something's heard them all come.",
+      "between": [
+        "\"It's going to hurt a bit,\" Yusuf's telling them. \"It'll feel as if somebody's pushed you. You mustn't be frightened. Keep your lids down, and count ten.\" They're all counting. They're not counting together.",
+        "The flint catches. There's a crackle, and a smell of hot dust, and then the big glass starts to hum. You can feel the warm of it come over your shoulder. Nobody behind you is making any noise at all."
+      ],
+      "won": "It goes out across the whole of the Hush. The grass is white. It's white all the way to the wall, and it's moving, and the sheep are white, and there's a river in the middle of it like a long piece of string.\n\nThere's not one of them who's said a word. They're all holding on to each other.\n\nThen old Hesper puts up her hand, and she turns it over, and she turns it back. \"Is that me?\" she wants to know. \"Is that *all* me?\"",
+      "objective": "hsh_light_the_house"
+    },
     "cb_wa_point_raid": {
       "zone": "West Azshara",
       "at": [
@@ -8827,41 +8897,6 @@
       "objective": "cb_de_rupture_fence",
       "where": "the fence at the Rupture",
       "callboard": true
-    },
-    "tal_tell_them": {
-      "zone": "The Tallows",
-      "at": [
-        108,
-        84
-      ],
-      "radius": 5,
-      "level": 41,
-      "waves": [
-        [
-          "King's Snuffer",
-          "King's Snuffer",
-          "Soot Curl"
-        ],
-        [
-          "King's Snuffer",
-          "Runoff",
-          "Soot Curl"
-        ],
-        [
-          "King's Snuffer",
-          "King's Snuffer",
-          "King's Snuffer",
-          "Runoff"
-        ]
-      ],
-      "where": "the foot of the First Flame",
-      "intro": "The whole town's come. They're standing on the wax with their candles on, hundreds of them, and Nib's got up on a crate, and he's taken off his hat. There isn't anything lit under it. There hasn't been for forty years. Nobody's making a sound. Some of the King's snuffers are pushing in at the back, and they've got their poles out.",
-      "between": [
-        "\"I went out on a Thursday,\" Nib says. \"I was frying an egg. I thought that I'd better finish the egg.\" Somebody laughs, and then puts a paw over their mouth.",
-        "There's a girl near the front with a very tall candle. She reaches up, and she takes hold of the flame between two fingers, and it goes out. She stands there. She looks at her own paws. \"I'm still here,\" she says."
-      ],
-      "won": "The last snuffer's down, and when you turn around, it's dark. It's nearly dark. There's the First Flame, and there's one small lantern, and there are hundreds and hundreds of faces.\n\nThey've all put them out.\n\nNobody's fallen over. There's a thread of smoke going up from every one of them, and somebody at the back's started to giggle, and now it's going around.",
-      "objective": "tal_tell_them"
     }
   }
 }

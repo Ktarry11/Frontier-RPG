@@ -1,6 +1,26 @@
 {
   "_notes": "Written by tools/build_item_effects.py; read by entities/item.py. An item of this name and slot with no proc or on-use of its own gets this.",
   "effects": {
+    "What Thirty People Walked Toward": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_pretty_light",
+          "name": "Pretty Light",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 53
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 53 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
     "Ancient's Heartwood Charm": {
       "use": {
         "is_instant": true,

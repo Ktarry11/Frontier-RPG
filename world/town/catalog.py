@@ -169,6 +169,7 @@ BANNERS["the_long_hunt"] = "assets/buildings/fb_the_long_hunt.png"
 BANNERS["the_revantusk"] = "assets/buildings/fb_the_revantusk.png"
 BANNERS["the_long_table"] = "assets/buildings/fb_the_long_table.png"
 BANNERS["the_kept_flame"] = "assets/buildings/fb_the_kept_flame.png"
+BANNERS["the_fold"] = "assets/buildings/fb_the_fold.png"
 BANNER_HEIGHT = 3.2
 
 

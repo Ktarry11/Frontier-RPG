@@ -19494,6 +19494,151 @@
           }
         }
       }
+    },
+    "The White Fold": {
+      "name": "The White Fold",
+      "open_zone": {
+        "name": "The White Fold",
+        "creatures": {
+          "Strayed Ram": 3,
+          "Listening Hound": 4,
+          "Pale Mole": 2
+        }
+      },
+      "subzones": {
+        "Coldbyre": {
+          "name": "Coldbyre",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Draft Side": {
+          "name": "The Draft Side",
+          "creatures": {
+            "Strayed Ram": 4,
+            "Listening Hound": 3
+          }
+        },
+        "The Combings": {
+          "name": "The Combings",
+          "creatures": {
+            "Long-Billed Feeler": 9
+          }
+        },
+        "The Nine Folds": {
+          "name": "The Nine Folds",
+          "creatures": {
+            "Strayed Ram": 8,
+            "Thunderfoot": 0
+          }
+        },
+        "The Milk": {
+          "name": "The Milk",
+          "creatures": {
+            "Pale Mole": 8
+          }
+        },
+        "The Last Post": {
+          "name": "The Last Post",
+          "creatures": {
+            "Listening Hound": 7,
+            "The One Who Answers": 0
+          }
+        },
+        "Moonmilk Bank": {
+          "name": "Moonmilk Bank",
+          "creatures": {
+            "Listening Hound": 5,
+            "Pale Mole": 3
+          }
+        }
+      },
+      "caves": {
+        "The Moonmilk": {
+          "name": "The Moonmilk",
+          "creatures": {
+            "Curdled Drip": 4,
+            "Milk-Pale Crawler": 4,
+            "The Milk That Got Up": 0
+          }
+        }
+      }
+    },
+    "The Far Bells": {
+      "name": "The Far Bells",
+      "open_zone": {
+        "name": "The Far Bells",
+        "creatures": {
+          "Whisker Bear": 4,
+          "Far Hound": 3,
+          "Quiet One": 2
+        }
+      },
+      "subzones": {
+        "The Far Post": {
+          "name": "The Far Post",
+          "creatures": {
+            "Quiet One": 8
+          }
+        },
+        "The Hill With No Bell": {
+          "name": "The Hill With No Bell",
+          "creatures": {
+            "Far Hound": 8,
+            "The Ninth Hound": 0
+          }
+        },
+        "The Lamp Gate": {
+          "name": "The Lamp Gate",
+          "creatures": {
+            "Quiet One": 5,
+            "Far Hound": 3
+          }
+        },
+        "The Blackshore": {
+          "name": "The Blackshore",
+          "creatures": {
+            "Shore Listener": 9,
+            "Table for Eight": 0
+          }
+        },
+        "The Bone Meadow": {
+          "name": "The Bone Meadow",
+          "creatures": {
+            "Whisker Bear": 8
+          }
+        },
+        "The Thirty": {
+          "name": "The Thirty",
+          "creatures": {
+            "Shore Listener": 5,
+            "Quiet One": 3
+          }
+        }
+      },
+      "caves": {
+        "The Last Lamp": {
+          "name": "The Last Lamp",
+          "creatures": {
+            "Door Hound": 4,
+            "Lamp Golem": 4,
+            "Miner With No Light": 4,
+            "Door-Warden Baird": 0,
+            "The Unlit Watch": 0
+          }
+        },
+        "The Last Lamp: Under the Oil": {
+          "name": "The Last Lamp: Under the Oil",
+          "creatures": {
+            "Barrel Crab": 4,
+            "Oil-Soaked Miner": 4,
+            "Something in Your Voice": 4,
+            "Lampwright Orrin, Who Kept It": 0,
+            "The Last Lamp, Still Lit": 0,
+            "The Mouth": 0,
+            "What Learned Its Name": 0
+          }
+        }
+      }
     }
   }
 }

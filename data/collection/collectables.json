@@ -22199,6 +22199,25 @@
       "needs_art": false
     },
     {
+      "id": "form_kw_barrel_crab",
+      "name": "Charm of the Barrel Crab",
+      "kind": "form",
+      "price": 1880000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Barrel Crab.",
+      "effect": {
+        "form_id": "form_kw_barrel_crab",
+        "form_name": "Barrel Crab",
+        "sprite": "assets/creatures/kw_barrel_crab.png",
+        "worn_by": [
+          "Barrel Crab"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_kw_barrel_crab",
+      "needs_art": false
+    },
+    {
       "id": "form_kw_batch_wax",
       "name": "Charm of the Batch-Wax",
       "kind": "form",
@@ -22234,6 +22253,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_kw_bee_in_charge",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_bell_knight",
+      "name": "Charm of Door-Warden Baird",
+      "kind": "form",
+      "price": 4680000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Door-Warden Baird, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_bell_knight",
+        "form_name": "Door-Warden Baird",
+        "sprite": "assets/creatures/kw_bell_knight.png",
+        "worn_by": [
+          "Door-Warden Baird"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_bell_knight",
       "needs_art": false
     },
     {
@@ -22332,6 +22370,25 @@
       "needs_art": false
     },
     {
+      "id": "form_kw_curdled_drip",
+      "name": "Charm of the Curdled Drip",
+      "kind": "form",
+      "price": 1360000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Curdled Drip.",
+      "effect": {
+        "form_id": "form_kw_curdled_drip",
+        "form_name": "Curdled Drip",
+        "sprite": "assets/creatures/kw_curdled_drip.png",
+        "worn_by": [
+          "Curdled Drip"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_curdled_drip",
+      "needs_art": false
+    },
+    {
       "id": "form_kw_dipping_mother",
       "name": "Charm of Mother Dip, Who Makes Them All",
       "kind": "form",
@@ -22367,6 +22424,44 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_kw_draft_soot",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_far_hound",
+      "name": "Charm of the Far Hound",
+      "kind": "form",
+      "price": 1530000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Far Hound.",
+      "effect": {
+        "form_id": "form_kw_far_hound",
+        "form_name": "Far Hound",
+        "sprite": "assets/creatures/kw_far_hound.png",
+        "worn_by": [
+          "Far Hound"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_far_hound",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_feeler_bird",
+      "name": "Charm of the Long-Billed Feeler",
+      "kind": "form",
+      "price": 980000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Long-Billed Feeler.",
+      "effect": {
+        "form_id": "form_kw_feeler_bird",
+        "form_name": "Long-Billed Feeler",
+        "sprite": "assets/creatures/kw_feeler_bird.png",
+        "worn_by": [
+          "Long-Billed Feeler"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_feeler_bird",
       "needs_art": false
     },
     {
@@ -22408,6 +22503,63 @@
       "needs_art": false
     },
     {
+      "id": "form_kw_lamp_golem",
+      "name": "Charm of the Lamp Golem",
+      "kind": "form",
+      "price": 1370000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Lamp Golem.",
+      "effect": {
+        "form_id": "form_kw_lamp_golem",
+        "form_name": "Lamp Golem",
+        "sprite": "assets/creatures/kw_lamp_golem.png",
+        "worn_by": [
+          "Lamp Golem"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_kw_lamp_golem",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_lamp_keeper",
+      "name": "Charm of Lampwright Orrin, Who Kept It",
+      "kind": "form",
+      "price": 3430000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Lampwright Orrin, Who Kept It, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_lamp_keeper",
+        "form_name": "Lampwright Orrin, Who Kept It",
+        "sprite": "assets/creatures/kw_lamp_keeper.png",
+        "worn_by": [
+          "Lampwright Orrin, Who Kept It"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_lamp_keeper",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_lamp_miner",
+      "name": "Charm of the Miner With No Light",
+      "kind": "form",
+      "price": 2090000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Miner With No Light.",
+      "effect": {
+        "form_id": "form_kw_lamp_miner",
+        "form_name": "Miner With No Light",
+        "sprite": "assets/creatures/kw_lamp_miner.png",
+        "worn_by": [
+          "Miner With No Light"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_kw_lamp_miner",
+      "needs_art": false
+    },
+    {
       "id": "form_kw_last_inch",
       "name": "Charm of The Last Inch",
       "kind": "form",
@@ -22424,6 +22576,141 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_kw_last_inch",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_last_lamp",
+      "name": "Charm of The Last Lamp, Still Lit",
+      "kind": "form",
+      "price": 6220000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Last Lamp, Still Lit, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_last_lamp",
+        "form_name": "The Last Lamp, Still Lit",
+        "sprite": "assets/creatures/kw_last_lamp.png",
+        "worn_by": [
+          "The Last Lamp, Still Lit"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_last_lamp",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_learned_its_name",
+      "name": "Charm of What Learned Its Name",
+      "kind": "form",
+      "price": 3230000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What Learned Its Name, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_learned_its_name",
+        "form_name": "What Learned Its Name",
+        "sprite": "assets/creatures/kw_learned_its_name.png",
+        "worn_by": [
+          "What Learned Its Name"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_learned_its_name",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_listener",
+      "name": "Charm of the Quiet One",
+      "kind": "form",
+      "price": 1560000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Quiet One.",
+      "effect": {
+        "form_id": "form_kw_listener",
+        "form_name": "Quiet One",
+        "sprite": "assets/creatures/kw_listener.png",
+        "worn_by": [
+          "Quiet One",
+          "Something in Your Voice"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_listener",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_listening_crab",
+      "name": "Charm of the Shore Listener",
+      "kind": "form",
+      "price": 1280000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Shore Listener.",
+      "effect": {
+        "form_id": "form_kw_listening_crab",
+        "form_name": "Shore Listener",
+        "sprite": "assets/creatures/kw_listening_crab.png",
+        "worn_by": [
+          "Shore Listener"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_listening_crab",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_listening_hound",
+      "name": "Charm of the Listening Hound",
+      "kind": "form",
+      "price": 970000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Listening Hound.",
+      "effect": {
+        "form_id": "form_kw_listening_hound",
+        "form_name": "Listening Hound",
+        "sprite": "assets/creatures/kw_listening_hound.png",
+        "worn_by": [
+          "Door Hound",
+          "Listening Hound"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_listening_hound",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_milk_crawler",
+      "name": "Charm of the Milk-Pale Crawler",
+      "kind": "form",
+      "price": 2060000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Milk-Pale Crawler.",
+      "effect": {
+        "form_id": "form_kw_milk_crawler",
+        "form_name": "Milk-Pale Crawler",
+        "sprite": "assets/creatures/kw_milk_crawler.png",
+        "worn_by": [
+          "Milk-Pale Crawler"
+        ]
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_kw_milk_crawler",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_milk_got_up",
+      "name": "Charm of The Milk That Got Up",
+      "kind": "form",
+      "price": 3630000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Milk That Got Up, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_milk_got_up",
+        "form_name": "The Milk That Got Up",
+        "sprite": "assets/creatures/kw_milk_got_up.png",
+        "worn_by": [
+          "The Milk That Got Up"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_milk_got_up",
       "needs_art": false
     },
     {
@@ -22446,6 +22733,63 @@
       "needs_art": false
     },
     {
+      "id": "form_kw_mouth",
+      "name": "Charm of The Mouth",
+      "kind": "form",
+      "price": 3530000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Mouth, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_mouth",
+        "form_name": "The Mouth",
+        "sprite": "assets/creatures/kw_mouth.png",
+        "worn_by": [
+          "The Mouth"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_mouth",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_ninth_hound",
+      "name": "Charm of The Ninth Hound",
+      "kind": "form",
+      "price": 4850000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Ninth Hound, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_ninth_hound",
+        "form_name": "The Ninth Hound",
+        "sprite": "assets/creatures/kw_ninth_hound.png",
+        "worn_by": [
+          "The Ninth Hound"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_ninth_hound",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_oil_miner",
+      "name": "Charm of the Oil-Soaked Miner",
+      "kind": "form",
+      "price": 2060000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Oil-Soaked Miner.",
+      "effect": {
+        "form_id": "form_kw_oil_miner",
+        "form_name": "Oil-Soaked Miner",
+        "sprite": "assets/creatures/kw_oil_miner.png",
+        "worn_by": [
+          "Oil-Soaked Miner"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_kw_oil_miner",
+      "needs_art": false
+    },
+    {
       "id": "form_kw_old_drizzle",
       "name": "Charm of Old Drizzle",
       "kind": "form",
@@ -22462,6 +22806,44 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_kw_old_drizzle",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_one_who_answers",
+      "name": "Charm of The One Who Answers",
+      "kind": "form",
+      "price": 5050000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The One Who Answers, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_one_who_answers",
+        "form_name": "The One Who Answers",
+        "sprite": "assets/creatures/kw_one_who_answers.png",
+        "worn_by": [
+          "The One Who Answers"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_one_who_answers",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_pale_mole",
+      "name": "Charm of the Pale Mole",
+      "kind": "form",
+      "price": 990000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Pale Mole.",
+      "effect": {
+        "form_id": "form_kw_pale_mole",
+        "form_name": "Pale Mole",
+        "sprite": "assets/creatures/kw_pale_mole.png",
+        "worn_by": [
+          "Pale Mole"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_pale_mole",
       "needs_art": false
     },
     {
@@ -22579,6 +22961,25 @@
       "needs_art": false
     },
     {
+      "id": "form_kw_table_for_eight",
+      "name": "Charm of Table for Eight",
+      "kind": "form",
+      "price": 5390000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Table for Eight, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_table_for_eight",
+        "form_name": "Table for Eight",
+        "sprite": "assets/creatures/kw_table_for_eight.png",
+        "worn_by": [
+          "Table for Eight"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_table_for_eight",
+      "needs_art": false
+    },
+    {
       "id": "form_kw_tallow_slug",
       "name": "Charm of the Tallow Slug",
       "kind": "form",
@@ -22595,6 +22996,44 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_kw_tallow_slug",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_thunderfoot",
+      "name": "Charm of Thunderfoot",
+      "kind": "form",
+      "price": 4700000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Thunderfoot, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_thunderfoot",
+        "form_name": "Thunderfoot",
+        "sprite": "assets/creatures/kw_thunderfoot.png",
+        "worn_by": [
+          "Thunderfoot"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_kw_thunderfoot",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_unlit_watch",
+      "name": "Charm of The Unlit Watch",
+      "kind": "form",
+      "price": 5640000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Unlit Watch, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_unlit_watch",
+        "form_name": "The Unlit Watch",
+        "sprite": "assets/creatures/kw_unlit_watch.png",
+        "worn_by": [
+          "The Unlit Watch"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_unlit_watch",
       "needs_art": false
     },
     {
@@ -22652,6 +23091,44 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_kw_wax_knight",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_whisker_bear",
+      "name": "Charm of the Whisker Bear",
+      "kind": "form",
+      "price": 2200000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Whisker Bear.",
+      "effect": {
+        "form_id": "form_kw_whisker_bear",
+        "form_name": "Whisker Bear",
+        "sprite": "assets/creatures/kw_whisker_bear.png",
+        "worn_by": [
+          "Whisker Bear"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_kw_whisker_bear",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_white_ram",
+      "name": "Charm of the Strayed Ram",
+      "kind": "form",
+      "price": 880000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Strayed Ram.",
+      "effect": {
+        "form_id": "form_kw_white_ram",
+        "form_name": "Strayed Ram",
+        "sprite": "assets/creatures/kw_white_ram.png",
+        "worn_by": [
+          "Strayed Ram"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_kw_white_ram",
       "needs_art": false
     },
     {
@@ -50453,6 +50930,22 @@
       "source": "exalted:the_kept_flame"
     },
     {
+      "id": "title_exalted_the_fold",
+      "name": "Title: Counted In",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Counted In. Earned at Exalted with The Fold.",
+      "effect": {
+        "title": "{name}, Counted In"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_exalted_the_fold",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_fold"
+    },
+    {
       "id": "title_wc_the_long_count",
       "name": "Title: of the Long Count",
       "kind": "title",
@@ -52064,6 +52557,25 @@
       "needs_art": false,
       "found_only": true,
       "source": "exalted:the_kept_flame"
+    },
+    {
+      "id": "fold_bellwether",
+      "name": "Reins of the Bellwether",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A ram the size of a horse, with a bell that you can feel in your boots. He's never looked where he's going, and he's never been wrong. Sold at Exalted with The Fold.",
+      "effect": {
+        "mount_id": "fold_bellwether",
+        "mount_name": "Bellwether",
+        "tier": 1,
+        "exalted_mount_of": "the_fold"
+      },
+      "icon_id": "col_reins_fold_bellwether",
+      "art": "col_fold_bellwether",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_fold"
     },
     {
       "id": "freewater_oryx",

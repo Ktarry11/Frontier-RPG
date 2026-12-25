@@ -545,6 +545,7 @@ EXALTED_TITLES = {
     "the_revantusk": "{name}, Who Came Down",
     "the_long_table": "{name}, Who May Be Excused",
     "the_kept_flame": "{name}, With Inches Left",
+    "the_fold": "{name}, Counted In",
 }
 _FACTIONS = json.loads((ROOT / "data/factions/factions.json").read_text(encoding="utf-8"))["factions"]
 for _fid, _fmt in EXALTED_TITLES.items():
@@ -755,6 +756,8 @@ EXALTED_MOUNTS = (
      "He was invited to dinner once, and it was a misunderstanding, and nobody's mentioned it since. He's got the run of the village now."),
     ("the_kept_flame", "kept_flame_candle_badger", "Candle Badger",
      "A digger as big as a pony, with a coat of old wax and a lit candle on the front of the saddle. He'd rather that you hummed."),
+    ("the_fold", "fold_bellwether", "Bellwether",
+     "A ram the size of a horse, with a bell that you can feel in your boots. He's never looked where he's going, and he's never been wrong."),
     ("the_unclaimed", "freewater_oryx", "Freewater Oryx",
      "A pale desert oryx with two water skins behind the saddle and four clans' colours in its mane. It answers to none of them."),
     ("aetherians", "aetherian_lumen_stag", "Lumen Stag",
