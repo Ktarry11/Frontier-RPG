@@ -64,7 +64,7 @@ PLANS[MOUTH] = dict(
     },
     links=[([(76, 96), (76, 82)], 13, "sand"), ([(50, 42), (34, 36)], 10, "sand"), ([(102, 42), (118, 36)], 10, "sand"), ([(42, 60), (18, 62)], 6, "sand"), ([(46, 72), (20, 81)], 6, "sand"), ([(110, 60), (134, 62)], 6, "sand"), ([(106, 72), (132, 81)], 6, "sand")],
     pools=[(54, 64, 6, 4, 0), (98, 64, 6, 4, 0), (76, 74, 7, 3, 0)], water=(FE + "sea_shallow", .9, FE + "sea_mid", .9), solid_pools=0.8,
-    floors={"sand": (FE + "deep_sand", .72), "shingle": (FE + "shingle", .85), "rock": (FE + "tide_rock", .95)}, walls={"wall": (FE + "sea_cliff", .42)}, glows=[("rock", (190, 230, 255), 3.0, .12)],
+    floors={"sand": (FE + "deep_sand", 1.3), "shingle": ("backwater/shingle_even", .85), "rock": ("backwater/tide_rock_even", .9)}, walls={"wall": (FE + "sea_cliff", .42)}, glows=[("rock", (190, 230, 255), 3.0, .12)],
     bosses=[(76, 48, "The Landlord of the Low Tide")], final="The Landlord of the Low Tide", fixed_spawns=False, dressing=[*each(4, ("ek_signpost", 58, 56), ("ek_signpost", 94, 56), ("ek_signpost", 70, 90))], bits=[], chests=[(16, 62), (134, 82)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))

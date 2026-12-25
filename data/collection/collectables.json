@@ -2213,6 +2213,7 @@
         "form_name": "The Hollow Diver",
         "sprite": "assets/creatures/abyss_the_hollow_diver.png",
         "worn_by": [
+          "Mags Rustbucket, in the Big Suit",
           "The Hollow Diver"
         ]
       },
@@ -3962,6 +3963,7 @@
         "form_name": "Vile Fin Puddlejumper",
         "sprite": "assets/creatures/bandit_human_2.png",
         "worn_by": [
+          "Barrel Rustler",
           "Berard the Forgotten",
           "Cult Fanatic",
           "Feral Packmaster",
@@ -4838,6 +4840,7 @@
         "worn_by": [
           "Ancient Mottled Boar",
           "Bristleback Battleboar",
+          "Cider-Drunk Boar",
           "Dreadfang",
           "Moss-Tusk Boar",
           "Old Tusk",
@@ -5555,19 +5558,20 @@
     },
     {
       "id": "form_crab_giant_2",
-      "name": "Charm of the Shadowprey Shore Crab",
+      "name": "Charm of the Homesick Crab",
       "kind": "form",
-      "price": 960000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Shadowprey Shore Crab.",
+      "price": 180000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Homesick Crab.",
       "effect": {
         "form_id": "form_crab_giant_2",
-        "form_name": "Shadowprey Shore Crab",
+        "form_name": "Homesick Crab",
         "sprite": "assets/creatures/crab_giant_2.png",
         "worn_by": [
           "Bargebreaker Crab",
           "Blind Water Crab",
           "Gull-Eater Crab",
+          "Homesick Crab",
           "Old Greyshell",
           "Puddle Crab",
           "Scald-Shell Crab",
@@ -8185,6 +8189,7 @@
         "form_name": "Moss Golem",
         "sprite": "assets/creatures/cs_moss_golem.png",
         "worn_by": [
+          "Bank-Side Stone",
           "Moss Golem"
         ]
       },
@@ -8364,7 +8369,8 @@
         "form_name": "Pool Crayfish",
         "sprite": "assets/creatures/cs_pool_crayfish.png",
         "worn_by": [
-          "Pool Crayfish"
+          "Pool Crayfish",
+          "Wall-Climbing Crayfish"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -9632,6 +9638,7 @@
           "Dove, Overworked",
           "Salt-Blown Gull",
           "Stormcrest Gull",
+          "The Gull That Owns the Bridge",
           "Timberyard Gull"
         ]
       },
@@ -10038,6 +10045,7 @@
         "sprite": "assets/creatures/cs_water_wisp.png",
         "worn_by": [
           "Cistern Wisp",
+          "Homeward Drop",
           "Overflow",
           "Runaway Puddle"
         ]
@@ -11372,20 +11380,21 @@
     },
     {
       "id": "form_cv_tunnel_goblin",
-      "name": "Charm of the Lamp Thief",
+      "name": "Charm of the Salvage Hand",
       "kind": "form",
-      "price": 2440000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Lamp Thief.",
+      "price": 320000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Salvage Hand.",
       "effect": {
         "form_id": "form_cv_tunnel_goblin",
-        "form_name": "Lamp Thief",
+        "form_name": "Salvage Hand",
         "sprite": "assets/creatures/cv_tunnel_goblin.png",
         "worn_by": [
-          "Lamp Thief"
+          "Lamp Thief",
+          "Salvage Hand"
         ]
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_cv_tunnel_goblin",
       "needs_art": false
     },
@@ -13291,7 +13300,8 @@
         "form_name": "Old Barnacle",
         "sprite": "assets/creatures/dh_old_barnacle.png",
         "worn_by": [
-          "Old Barnacle"
+          "Old Barnacle",
+          "The Landlord of the Low Tide"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -14371,16 +14381,17 @@
     },
     {
       "id": "form_dm_noble_lady",
-      "name": "Charm of The Lady at Supper",
+      "name": "Charm of the Painted Lady",
       "kind": "form",
-      "price": 2760000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a The Lady at Supper.",
+      "price": 400000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Painted Lady.",
       "effect": {
         "form_id": "form_dm_noble_lady",
-        "form_name": "The Lady at Supper",
+        "form_name": "Painted Lady",
         "sprite": "assets/creatures/dm_noble_lady.png",
         "worn_by": [
+          "Painted Lady",
           "The Lady at Supper"
         ]
       },
@@ -14693,6 +14704,7 @@
         "form_name": "Drowned Wretch",
         "sprite": "assets/creatures/drowned_sailor_1.png",
         "worn_by": [
+          "Captain's Man",
           "Drowned Castaway",
           "Drowned Levy",
           "Drowned Pilgrim",
@@ -14726,6 +14738,7 @@
           "Drowned Harpooner",
           "Gaharrz the Drowned",
           "Moj'bashi the Drowned",
+          "Old Rowan, Still Rowing",
           "The Pilot, Bringing Her In",
           "Zul'Marosh Drowned"
         ]
@@ -14747,6 +14760,7 @@
         "sprite": "assets/creatures/drowned_sailor_3.png",
         "worn_by": [
           "Cave Drowned",
+          "Deckhand Who Stayed On",
           "Drowned Miner",
           "Drowned Stevedore",
           "Grimewick the Drowned",
@@ -15599,19 +15613,20 @@
     },
     {
       "id": "form_eel_electric_1",
-      "name": "Charm of the Breakwater Eel",
+      "name": "Charm of the Uphill Eel",
       "kind": "form",
-      "price": 520000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Breakwater Eel.",
+      "price": 210000,
+      "rarity": "common",
+      "blurb": "Walk the map as an Uphill Eel.",
       "effect": {
         "form_id": "form_eel_electric_1",
-        "form_name": "Breakwater Eel",
+        "form_name": "Uphill Eel",
         "sprite": "assets/creatures/eel_electric_1.png",
         "worn_by": [
           "Breakwater Eel",
           "Brinefang Eel",
-          "Flooded-Shaft Eel"
+          "Flooded-Shaft Eel",
+          "Uphill Eel"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -15930,7 +15945,8 @@
           "The Scalding Spring",
           "Thrass, the Geyser Spirit",
           "Water Elemental",
-          "Water on the Stairs"
+          "Water on the Stairs",
+          "Wayward Wave"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -16234,6 +16250,7 @@
         "form_name": "Wreck-Wild Ram",
         "sprite": "assets/creatures/er_wreck_ram.png",
         "worn_by": [
+          "The Ram at the Top",
           "Wreck-Wild Ram"
         ]
       },
@@ -18867,6 +18884,7 @@
         "worn_by": [
           "Bickersnatch Repossessor",
           "Gearjaw",
+          "Haulage Ganger",
           "Junk Mailer",
           "Old Two-Lamps",
           "Venture Co. Overseer",
@@ -18890,6 +18908,7 @@
         "sprite": "assets/creatures/goblin_sapper_1.png",
         "worn_by": [
           "Bickersnatch Bailiff",
+          "Haulage Toll-Man",
           "Venture Co. Miner",
           "Venture Co. Oil Driller",
           "Venture Co. Tinkerer"
@@ -18901,42 +18920,45 @@
     },
     {
       "id": "form_goblin_sapper_2",
-      "name": "Charm of the Stormpike Sapper",
+      "name": "Charm of the Pump Fitter",
       "kind": "form",
       "price": 250000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Stormpike Sapper.",
+      "blurb": "Walk the map as a Pump Fitter.",
       "effect": {
         "form_id": "form_goblin_sapper_2",
-        "form_name": "Stormpike Sapper",
+        "form_name": "Pump Fitter",
         "sprite": "assets/creatures/goblin_sapper_2.png",
         "worn_by": [
           "Dustwheel Boilerman",
           "Dustwheel Scrapper",
           "Dustwheel Wheelman",
           "Fizwick Drams, Who Tastes It",
+          "Ganger Brakk, Paid by the Ton",
           "Powderkeg Nix",
+          "Pump Fitter",
           "Stormpike Sapper"
         ]
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_goblin_sapper_2",
       "needs_art": false
     },
     {
       "id": "form_golem_stone_1",
-      "name": "Charm of the Awakened Stone Sentry",
+      "name": "Charm of the Grit in the Works",
       "kind": "form",
-      "price": 1080000,
+      "price": 530000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as an Awakened Stone Sentry.",
+      "blurb": "Walk the map as a Grit in the Works.",
       "effect": {
         "form_id": "form_golem_stone_1",
-        "form_name": "Awakened Stone Sentry",
+        "form_name": "Grit in the Works",
         "sprite": "assets/creatures/golem_stone_1.png",
         "worn_by": [
           "Awakened Stone Sentry",
           "Banded Stone Walker",
+          "Grit in the Works",
           "Heartgrown",
           "Shardmaw",
           "Stone Golem",
@@ -18946,7 +18968,7 @@
           "The Thousandth Shard"
         ]
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_golem_stone_1",
       "needs_art": false
     },
@@ -23048,6 +23070,7 @@
         "form_name": "The Tide Engine",
         "sprite": "assets/creatures/md_boss_tide_engine.png",
         "worn_by": [
+          "The Convenience",
           "The Tide Engine"
         ]
       },
@@ -23281,6 +23304,7 @@
         "worn_by": [
           "Living Moonwater",
           "Tank Drip",
+          "The First Drop",
           "Wet Clay Hand"
         ]
       },
@@ -23301,7 +23325,8 @@
         "sprite": "assets/creatures/md_pale_crayfish.png",
         "worn_by": [
           "Hoarding Crayfish",
-          "Pale Crayfish"
+          "Pale Crayfish",
+          "Pool Shrimp"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -23634,6 +23659,7 @@
         "form_name": "Murloc Tidehunter",
         "sprite": "assets/creatures/murloc_2.png",
         "worn_by": [
+          "Mudflat Murloc",
           "Murloc Flesheater",
           "Murloc Spearfisher",
           "Murloc Tidehunter",
@@ -27105,18 +27131,19 @@
     },
     {
       "id": "form_ram",
-      "name": "Charm of the Highland Ram",
+      "name": "Charm of the Crag Ram",
       "kind": "form",
-      "price": 490000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Highland Ram.",
+      "price": 190000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Crag Ram.",
       "effect": {
         "form_id": "form_ram",
-        "form_name": "Highland Ram",
+        "form_name": "Crag Ram",
         "sprite": "assets/creatures/ram.png",
         "worn_by": [
           "Argali Ram",
           "Cliff-Backed Ram",
+          "Crag Ram",
           "Glacier Ram",
           "Highland Ram",
           "Moss-Hide Ram",
@@ -30605,6 +30632,7 @@
           "Old Bramley",
           "Old Marris",
           "Orchard Scarecrow",
+          "Salted Scarecrow",
           "Steam Automaton",
           "The Chaff-King",
           "The Harvestman"
@@ -31637,7 +31665,8 @@
         "form_name": "Captain Abernathy Cole",
         "sprite": "assets/creatures/sea_rare_captain_abernathy_cole.png",
         "worn_by": [
-          "Captain Abernathy Cole"
+          "Captain Abernathy Cole",
+          "Captain Oakes, Still Going Down"
         ]
       },
       "icon_id": "col_charm_humanoid",
@@ -36664,7 +36693,9 @@
         "form_name": "Glassfin Shoal",
         "sprite": "assets/creatures/sun_glassfin_shoal.png",
         "worn_by": [
-          "Glassfin Shoal"
+          "Glassfin Shoal",
+          "Hill Herring",
+          "The Shoal, All Together"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -39924,7 +39955,8 @@
         "form_name": "Mother Undertow",
         "sprite": "assets/creatures/um_mother_undertow.png",
         "worn_by": [
-          "Mother Undertow"
+          "Mother Undertow",
+          "Old Mother Tarn, Who Wants It Back"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -42272,6 +42304,7 @@
         "sprite": "assets/creatures/wt_reef_crab.png",
         "worn_by": [
           "Grotto Crab",
+          "Paying Tenant",
           "Reef Shellcrusher"
         ]
       },

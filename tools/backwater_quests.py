@@ -9,7 +9,7 @@ V, U, C, P, M = "backwater", "headwaters", "first_cup", "pump_house", "old_mouth
 (NELL, QUIMBY, GRETA, CRANK, ABSALOM, REEVE, DORRIT, ISOLDE, TABITHA, GIDEON, UNA) = ("bkw_innkeeper", "bkw_shop", "bkw_smith", "bkw_miller", "bkw_ferry", "bkw_mayor", "bkw_cook", "bkw_herbs", "bkw_teacher", "bkw_fisher", "bkw_old")
 STOOK, MARTHA, EDWIN, ROSAMUND, SILAS, JORY = "bkw_road", "bkw_bank", "bkw_harbor", "bkw_cider", "bkw_salt", "bkw_falls"
 ALDITH, IFEOMA, SKIZZ, ANGUS, VOSS, MIRABEL, LUNN = "bkw_keeper", "bkw_scout", "bkw_smuggler", "bkw_shepherd", "bkw_captain", "bkw_engineer", "bkw_hillsroad"
-REED, ILSA, ADA = "tarren_mill_miller", "hbw_purgation_castaway", "sep_tf_well_keeper"
+REED, ILSA, MOURNER = "tarren_mill_miller", "hbw_purgation_castaway", "sepulcher_mourner"
 
 STARTER_DROPS = {"Barrel Rustler": [("bkwq_bottle", "Bottle Going the Wrong Way", "There's a letter in it. It was thrown into the sea off Southshore, and it's addressed to 'Whoever's Downstream'.", 0.25)]}
 STARTER_IDS = {"bkwq_bottle": "bkw_message_in_a_bottle"}
@@ -22,41 +22,41 @@ FETCH_DROPS = {
     "Deckhand Who Stayed On": [("bkwq_button", "Company Button", "It's got three stars on it, and it's still got a bit of thread.")],
     "Mudflat Murloc": [("bkwq_cleat", "Brass Cleat", "It's been polished, and then somebody's worn it as a hat.")],
 }
-CALLED = {"Homesick Crab": "crabs", "Uphill Eel": "eels", "Barrel Rustler": "rustlers", "Mudflat Murloc": "murlocs", "Salted Scarecrow": "scarecrows", "Cider-Drunk Boar": "boars", "Wayward Wave": "waves", "Crag Ram": "rams", "Haulage Toll-Man": "toll-men", "Haulage Ganger": "gangers",
-          "Bank-Side Stone": "bank-side stones", "Deckhand Who Stayed On": "deckhands", "Pump Fitter": "fitters", "Grit in the Works": "grit", "Paying Tenant": "tenants", "Pool Shrimp": "shrimp", "Mags Rustbucket, in the Big Suit": "Mags Rustbucket", "The Shoal, All Together": "the Shoal", "Captain Oakes, Still Going Down": "Captain Oakes",
-          "Old Mother Tarn, Who Wants It Back": "Old Mother Tarn", "The Landlord of the Low Tide": "Landlord", "The Gull That Owns the Bridge": "gull", "The Convenience": "Convenience", "Hill Herring": "herring"}
+CALLED = {"Homesick Crab": "crabs", "Uphill Eel": "eels", "Barrel Rustler": "rustlers", "Mudflat Murloc": "murlocs", "Salted Scarecrow": "scarecrows", "Cider-Drunk Boar": "boars", "Wayward Wave": "waves", "Crag Ram": "rams", "Haulage Toll-Man": "goblins", "Haulage Ganger": "gangers",
+          "Bank-Side Stone": "stones", "Deckhand Who Stayed On": "deckhands", "Pump Fitter": "goblins", "Grit in the Works": "grit", "Paying Tenant": "tenants", "Pool Shrimp": "shrimp", "Mags Rustbucket, in the Big Suit": "diving suit", "The Shoal, All Together": "shoal", "Captain Oakes, Still Going Down": "captain",
+          "Old Mother Tarn, Who Wants It Back": "Old Mother Tarn", "The Landlord of the Low Tide": "Landlord", "The Gull That Owns the Bridge": "gull", "The Convenience": "Convenience", "Ganger Brakk, Paid by the Ton": "Brakk", "The Ram at the Top": "ram", "Hill Herring": "fish"}
 
 FIGHTS = {
     "bkw_hold_the_net": dict(zone=VALLEY, at=[92, 60], radius=5, level=20, waves=[["Barrel Rustler", "Barrel Rustler"], ["Barrel Rustler", "Barrel Rustler", "Uphill Eel"], ["Barrel Rustler", "Barrel Rustler", "Barrel Rustler"]], where="the west bank under the Up-Falls",
-                             intro="The net's across, and the first barrel's already in it. Up in the trees, somebody whistles.", between=["\"That's ours!\" shouts one of them. \"We've been stealing that for months!\"", "There's a grand piano coming round the bend. Everybody stops to look at it."],
+                             intro="The net's across, and the first barrel's already in it. Up in the trees, somebody whistles.", between=["\"That's our barrel, we've been stealing those for months!\" shouts one of them.", "There's a grand piano coming round the bend. Everybody stops to look at it."],
                              won="They've gone, and they've left their boathooks. There are eleven barrels in the net, and a rocking horse, and a very surprised duck."),
     "bkw_hold_the_fork": dict(zone=HEAD, at=[122, 172], radius=5, level=23, waves=[["Haulage Toll-Man", "Haulage Toll-Man"], ["Haulage Ganger", "Haulage Toll-Man", "Haulage Toll-Man"], ["Haulage Ganger", "Haulage Ganger", "Haulage Toll-Man"]], where="the bank of the Fork, by Cup's Rest",
-                              intro="They've brought a new pump. It's on a cart, and it's twice as big, and it's still got the ribbon on. \"Nobody's angry,\" says the one at the front. \"It's only business.\"", between=["\"It's her water!\" shouts Aldith. \"It's a free river!\" somebody shouts back. \"That's what I like about it!\"", "The cart's stopped at the edge of the water. The river's come up over the bank to have a look at it."],
+                              intro="They've brought a new pump. It's on a cart, and it's twice as big, and it's still got the ribbon on. \"Nobody's angry,\" says the one at the front. \"It's only business.\"", between=["Aldith's shouting that it's her water. Somebody shouts back that it's a free river, and that's what he likes about it.", "The cart's stopped at the edge of the water. The river's come up over the bank to have a look at it."],
                               won="The river's got hold of the cart. It takes it gently, the way that you'd take a knife off a child, and it carries it up the hill, and round the corner, and that's the last that anybody sees of it."),
     "bkw_the_step": dict(zone=VALLEY, at=[42, 156], radius=5, level=19, waves=[["Uphill Eel", "Uphill Eel"], ["Homesick Crab", "Homesick Crab", "Uphill Eel"]], where="the bank below Old Gideon's cottage",
-                         intro="It's five in the morning, and there's a noise at the door. It's knocking. It's knocking low down.", between=["\"Every day!\" shouts Gideon from the window. He's got a pan. \"Every single day!\""],
+                         intro="It's five in the morning, and there's a noise at the door, and it's a knock, and it's coming from low down.", between=["\"It's every single day!\" shouts Gideon from the window. He's got a pan."],
                          won="There's one left. It's a very small crab, and it isn't fighting. It's got something in its claw, and it puts it down on the step, and it goes and sits next to it."),
 }
 TOPICS = {
-    "bkw_the_rhyme": {
+    "bkw_the_rhyme_q": {
         "king": ("\"Is it about a king?\"", "It's never about a king, dear. Nobody up here's ever met one."),
         "curse": ("\"Is it a curse?\"", "It's a skipping rhyme. I suppose that it could be both, if you were bad at skipping."),
         "cup": ("\"The last line's about a cup. What was the cup for?\"", "Now you're listening.\n\nWe took it up to her. It was the first of the year, and it'd be bitter cold, and the whole street went, and we'd each dip a cup in the river down here, and we'd carry it all the way to the top. You weren't to spill it. Then we tipped it in the spring, and we said, 'Thank you for the loan.' And then there was cake.\n\nI was thirty-four when the pump came. I thought, 'Well, that's saved my knees.' None of us have been up since."),
         "teach": ("\"Can you teach it to me?\"", "I'll teach you the clapping, but you'll want somebody with younger wrists."),
     },
-    "bkw_why_uphill": {
+    "bkw_why_uphill_q": {
         "magnet": ("\"There's something at the top pulling it.\"", "I had that down on the first day. But what? There isn't a thing that pulls only on water. I tried it on my tea, and it stayed where it was."),
         "tilt": ("\"The hill's tilted.\"", "I'd love that. I've got a level, and I've got a marble, and the marble went down the hill, and I had to go and get it."),
         "taken": ("\"It isn't being pulled. It's going home.\"", "Say that again.\n\nThe springs have all turned. All six of them, on the same day. They're not sucking, I put my hand in, it's as gentle as anything. It's as if somebody's standing at the top of a playground, calling them in.\n\nI can't put that in a report. I've got nobody to send a report to. I'm going to write it down anyway, and I'm going to underline it."),
         "goblins": ("\"The goblins did it, for the haulage.\"", "They'd have sent a bill."),
     },
-    "bkw_eyes_shut": {
+    "bkw_eyes_shut_q": {
         "lie": ("\"Tell him that he's at the bottom of the sea.\"", "I did think of it. He'd be so pleased. But he'd want to know why he could smell sheep."),
         "order": ("\"Give him an order.\"", "You can't. He's the captain. That's the whole trouble with captains."),
         "relieve": ("\"Relieve him. You're the first mate, so take the watch.\"", "Take the watch.\n\nOf course. You don't tell him to stop. You go up beside him, and you say, 'I have the ship, sir.' And then he's got to say, 'You have the ship.' It's the rule. It's the only thing that'd ever let him put it down.\n\nI was standing on that bank for a year, and I was thinking about how to save him. I never thought that I could just go and take my turn."),
         "leave": ("\"Leave him there. He's happy.\"", "He's got his eyes shut so tight that he's crying. I don't think that it's happy."),
     },
-    "bkw_a_new_lesson": {
+    "bkw_a_lesson": {
         "magic": ("\"It's magic, and that's the end of it.\"", "That's what little Tom said, and then he wanted to know if his homework could be magic as well."),
         "wrong": ("\"The book was wrong.\"", "The book's right, though! It's right everywhere else. I can't tell them that a thing's wrong only because it's got an exception living at the bottom of the garden."),
         "stop": ("\"Go back to spelling.\"", "They can't spell 'inexplicable'. I've been using it a lot."),
@@ -70,7 +70,7 @@ QUESTS = [
       "I've got a form here that says 'Upstream or Downstream', and I've got to tick one. Then there's a different price. It's a year since I've known which to tick! I've had people stood here arguing, and they've both been right. I said to my wife, 'I'll get a stranger to do it, and then nobody can say that I took sides.' "
       "Take a stick, and throw it in at the first bridge, and see where it goes. Then do it at the neck, and then up at the Falls, so that we're sure. Then you'd better tell the Reeve, because I don't want it to have been me.",
       [steps([(46, 100, "You throw your stick in off the bridge. It bobs about for a bit, and then it sets off, quite briskly, towards the hills."), (96, 172, "It's come all the way round the town, and it's still going. It goes under your feet, and you've got to trot to keep up."),
-              (124, 52, "It gets to the bottom of the falls, and it waits for a moment. Then it goes up them. You don't know what you'd expected. You wave.")],
+              (124, 52, "It gets to the bottom of the falls, and it waits for a moment. Then it goes up them. You find that you're waving at it.")],
              "Follow a stick from the first bridge, to the neck, and then to the Up-Falls", V, wrong="That isn't your stick. Yours will be back at the first bridge.")],
       "Pick a good one. I've had some that sank, and then it's no help to anybody.",
       "So it's up, then. All the way, and up the falls, and it waved? No, you waved.\n\nI've been hoping for a year that somebody would come in here and tell me that I'd imagined it. Sit down, will you? I'm Reeve of this valley, and I've been filing a miracle under 'Roads'. I think that I'd better start to do my job.",
@@ -115,17 +115,17 @@ QUESTS = [
       "Go up by the Head of the Road, and there's a camp where the river splits. Would you give it to her, and say that it's from Jory?",
       [deliver("bkwq_book", "Take Jory's book up to Ifeoma Okonjo, at the Fork in the Headwaters")],
       "I've left some room at the back, in case she wants to put anything in.",
-      "He's timed them. Look at this, he's timed every single barrel. He's barely twenty! I've worked with men who had a van and a grant, and they couldn't do this.\n\nI'm going to write to him tonight, and I'm going to call him a colleague. Now, then. If you've got legs, I've got some questions.",
+      "He's timed them. Look at this, he's timed every single barrel. He's barely twenty! I've worked with men who had a van and a grant, and they couldn't do this.\n\nI'm going to write to him tonight, and I'm going to call him a colleague. So if you've got legs, then I've got some questions.",
       V, turn_in_npc_id=IFEOMA, nxt="bkw_six_springs", grant_items=carry("bkwq_book", "Jory's Book", "The piano's got a page to itself.")),
     # ================================================================ up the hill
     Q("bkw_six_springs", "Six Springs", IFEOMA, "Spring-Reader's", 20, 22,
       "I've got one river, and I've got six springs, and they ought to be six taps. Water comes out of the ground, and it goes down the hill, and it meets up with the rest, and it goes to the sea. It's the first thing that you learn. I went and stood by the big one last night, and there was a whole river going into it, and there wasn't a sound. "
       "I need somebody to look at the others for me. Start with Cold Spring in the west, and then go to Lamb's, and then go right over to Bridie's. Put your hand in, and tell me what you feel. Don't tell me what you think. We'll do that after.",
       [steps([(42, 104, "It's a round pool, and it's very clear, and it's full of sea. You put your hand in. It doesn't pull at you. It goes by between your fingers like people going home from work."), (70, 38, "There's a sheep on the other side, watching you do it. The water's going down into the dark in the middle, slowly, all together, and it isn't in any hurry."),
-              (160, 44, "There's a wreath here that somebody's thrown in, and it's gone round and round, and it's got to the middle. It stops. Then it dips under, the way that you'd go in at a low door.")],
+              (160, 44, "There's a wreath here that somebody's thrown in, and it's gone round and round, and it's got to the middle, and there it stops. Then it dips under, the way that you'd go in at a low door.")],
              "Feel the water at Cold Spring, then at Lamb's Spring, then at Bridie's Spring", U, wrong="You've lost track of which is which. She'll want them in order, so you'd better go back to Cold Spring.")],
       "Take your glove off. I know that it's cold. It's got to be your hand.",
-      "It isn't sucking? You're sure? I'd bet my boots on a void. I've been drawing voids for a month.\n\nYou'd feel that. You'd feel it in your shoulder. So it's not a hole, and it's not a pump, and it's not a leak. Sit down here. I've had a thought, and I'd like you to talk me out of it.",
+      "It isn't sucking, and you're sure? I'd bet my boots on a void. I've been drawing voids for a month.\n\nYou'd feel that. You'd feel it in your shoulder. So it's not a hole, and it's not a pump, and it's not a leak. Sit down here. I've had a thought, and I'd like you to talk me out of it.",
       U, nxt="bkw_why_uphill_q"),
     Q("bkw_why_uphill_q", "Going Home", IFEOMA, "Underlined", 20, 22,
       "My mother had a bakery, and at six o'clock she'd go out on the step and she'd say our names. She didn't shout. It was all of us, one after another, and we'd just come, from all over, wherever we'd got to. Nobody ever pulled us. That's what I keep on thinking about, and it isn't science, and it won't go away. "
@@ -139,17 +139,17 @@ QUESTS = [
       "I only want to sweep the path. Clear me a way through, would you?",
       [kill("Wayward Wave", 6, zone=U), kill("Bank-Side Stone", 4, zone=U)],
       "You'll get wet. I've got a towel, and I've got the one clock.",
-      "I've been up. The house has gone, and the wall's gone, but the post's still there, and there's a foot of chain on it.\n\nThere's no cup. Somebody's unscrewed it, and they've done it carefully, and they've hung a little brass sign there instead. It says, 'No Longer Required. See Pump.' I didn't know that. I thought that it'd just worn out.",
+      "I've been up. The house has gone, and the wall's gone, but the post's still there, and there's a foot of chain on it.\n\nThere's no cup. Somebody's unscrewed it, and they've done it carefully, and they've hung a little brass sign there instead. It says, 'No Longer Required, See Pump'. I didn't know that. I thought that it'd just worn out.",
       U, nxt="bkw_see_pump"),
     Q("bkw_see_pump", "See Pump", MIRABEL, "Cogwright", 21, 23,
       "You've come from the lady with the clock. We gave them that clock. My grandfather chose it! He put the pump in for nothing, you know. He'd seen the old people going up that hill in the snow with their cups, slipping about, and he cried, and he went home and he drew it. He called it the Convenience. He was so proud. It's been going for sixty years, and it won't stop now, I've written to it. It's pulling down as hard as it can, and she's pulling up. "
-      "It's going to crack this hill in half. The goblins have moved into the pump house for the warmth. Get in there and stop it. You can break it. I'll tell my mother.",
+      "It's going to crack this hill in half. The goblins have moved into the pump house for the warmth, and it's been running so long that the grit in it has got up and started to walk about. Get in there and stop it. You can break it. I'll tell my mother.",
       [boss("The Convenience", P), kill("Pump Fitter", 4, zone=P), kill("Grit in the Works", 4, zone=P)],
       "The red one's the stop, and it's been stuck since before I was born.",
       "It's gone quiet. I don't think that I've ever heard this hill without it.\n\nHe wasn't a bad man. He saw people doing something hard, and he fixed it, and he never asked them what it was for. I'm an engineer. I've done that. I've done it twice this year.",
       U, nxt="bkw_the_rhyme_q"),
     Q("bkw_the_rhyme_q", "The Rhyme", UNA, "Ninety-Four-Year-Old", 20, 22,
-      "They tell me that you've broken the pump. Good. I never liked the noise. Well, you've been to the top, and you've been to the bottom, and you've talked to everybody but me, and I'm sat here by the door. I've got a rhyme. We skipped to it. It's got the hill in it, and the snow, and the cake, and I've known it for ninety years, and I never thought about what it said until the river went by my window backwards. "
+      "They tell me that you've broken the pump. I'm glad, I never liked the noise. Well, you've been to the top, and you've been to the bottom, and you've talked to everybody but me, and I'm sat here by the door. I've got a rhyme. We skipped to it. It's got the hill in it, and the snow, and the cake, and I've known it for ninety years, and I never thought about what it said until the river went by my window backwards. "
       "Go on, then. You're allowed to ask me about it.",
       [ask("cup")],
       "I'm not in a hurry. I'm ninety-four, so I'm either in a very great hurry, or I'm not.",
@@ -159,7 +159,7 @@ QUESTS = [
       "There's a way in under Tarn's Head, behind the fall. I went in as far as I dared. It's a jug. I'm quite serious, it's got a handle. It's got everything in it that the sea ever lost, and there's a goblin in a diving suit who's going through it with a sack. She was sent to find out what's wrong with the river, and I think that she knows, and I think that she's not going to tell anybody until she's finished. "
       "Past her it's all fish. There's one shoal in there that must be ten thousand strong, and it's stopped being a lot of fish. It's started being one thing. You won't get through to the neck with that in the way.",
       [boss("Mags Rustbucket, in the Big Suit", C), boss("The Shoal, All Together", C), kill("Hill Herring", 6, zone=C)],
-      "Go round the blue bits if you can. Somebody painted those.",
+      "Don't scuff the blue bits, if you can help it. Somebody painted those.",
       "I've got her report. It says 'Still Looking', and it's got a list of prices on the back.\n\nI felt bad about the fish. They only stuck together because they were frightened. There's a lady by the ship on the east side who'd like a word before you go any further. She's got a friend in there.",
       U, nxt="bkw_eyes_shut_q"),
     Q("bkw_eyes_shut_q", "Eyes Shut", VOSS, "First Mate's", 21, 24,
@@ -167,34 +167,34 @@ QUESTS = [
       "He's the best man that I ever sailed with. I can't fight him, and I can't leave him. If it was you, what would you say to him?",
       [ask("relieve")],
       "Take your time. He isn't going anywhere. That's rather the point.",
-      "I have the ship, sir. I've been practicing.\n\nHis men won't let me by, and I don't think that he'll hear me until there's been a proper fight. He's that sort. Will you go in with me? You give him his fight. Then I'll go up beside him, and I'll say it.",
+      "I've been practicing how I'll say it. I did it to a sheep.\n\nHis men won't let me by, and I don't think that he'll hear me until there's been a proper fight. He's that sort. Will you go in with me? You give him his fight. Then I'll go up beside him, and I'll say it.",
       U, nxt="bkw_i_have_the_ship"),
     Q("bkw_i_have_the_ship", "I Have the Ship", VOSS, "Watch-Relief", 22, 24,
-      "He's round by the handle, where it's steep. That'd suit him, it's like a deck in a gale. He'll draw on you, because you're coming up the side without permission. Let him. He's been waiting a year for something to happen to him. His men are with him, the ones that I'd have trusted with anything, and they'll go where he goes. They always did. "
+      "The captain's round by the handle, where it's steep. That'd suit him, it's like a deck in a gale. He'll draw on you, because you're coming up the side without permission, and I'd let him. He's been waiting a year for something to happen to him. His men are with him, the ones that I'd have trusted with anything, and they'll go where he goes. They always did. "
       "I'll be right behind you. I'll wait until he's down on one knee, and then I'm going to go and do my job.",
       [boss("Captain Oakes, Still Going Down", C)],
       "If he salutes, then salute him back. I'd take it as a kindness.",
-      "He opened his eyes. He looked at me, and he looked at the painted wall, and he said, 'Voss, are we in a jug?'\n\nI said, 'Yes, sir. I have the ship, sir.' He thought about it. He said, 'You have the ship.' And he sat down, and he let go of all of it, and then it was only a coat.\n\nI've got the ship. I'm going to see about some oxen.",
+      "He opened his eyes. He looked at me, and he looked at the painted wall, and he said, 'Voss, are we in a jug?'\n\nI said that we were, and then I said it, the way it's written, and I didn't get a word wrong. He thought about it for a bit, and he gave me the ship. And he sat down, and he let go of all of it, and then it was only a coat.\n\nI've got the ship. I'm going to see about some oxen.",
       U, nxt="bkw_old_mother_tarn"),
     Q("bkw_old_mother_tarn", "Old Mother Tarn", ALDITH, "Tarn-Keeper's", 22, 24,
       "There's only her left. You'd think I'd know what to tell you, wouldn't you? I've got her in my name. My grandmother used to talk to her while she swept. She said that Tarn never asked for anything, and that you wanted to watch people like that, because one day they'd stop. She's called in every drop that she ever gave. The whole sea came with it. She can't hold that. She'll split this hill, and it'll all go down at once, and there's a town at the bottom. "
       "You'll have to make her let go. She won't hear anybody until she does. Go up to the lip, and don't be kind too early.",
       [boss("Old Mother Tarn, Who Wants It Back", C)],
       "Come back and tell me what she looks like. We've only ever had the one side of the conversation.",
-      "She's put it down, then. She's just sat there? What did she say?\n\n'Is it the first of the year?'\n\nOh. Oh, you poor old thing. Give me a minute. Then we've got to decide what we're going to do, and there's two of us up here with very different ideas, and I'm afraid it's you who she's met.",
+      "She's put it down, then. She's just sat there? What did she say?\n\n'Is it the first of the year?'\n\nOh, you poor old thing. Give me a minute, would you? Then we've got to decide what we're going to do, and there's two of us up here with very different ideas, and I'm afraid it's you who she's met.",
       U),
     # ================================================================ the choice
     Q("bkw_thank_you_for_the_loan", "Thank You for the Loan", ALDITH, "Cup-Bearer's", 22, 24,
       "I want to do it properly. I want a cup from everybody. She gave it to the whole valley, so it ought to be the whole valley that says it. If she knows that somebody's coming, then I think that she'd let it run down again. She never wanted it. She wanted the visit! But it'll be every year. It'll be in the snow, for ever, and we'd have to mean it, and I'm fifty, and I've got a bad hip. "
       "Take the cup round for me. Start from Millward, and then do Cider Neck, and then the harbor, and then the poor souls on the Wrong Bank. Then bring it up here, and don't spill it.",
-      [steps([(62, 146, "They're queuing at the well. Granny Una's at the front, in her good hat. She dips a thimble in, and she tips it into the cup, and she says it, and everybody else moves up."), (176, 100, "Rosamund puts in a drop, and then she looks round, and she puts in a drop of cider. \"She'll be cold,\" she says."),
+      [steps([(62, 151, "They're queuing at the well. Granny Una's at the front, in her good hat. She dips a thimble in, and she tips it into the cup, and she says it, and everybody else moves up."), (176, 100, "Rosamund puts in a drop, and then she looks round, and she puts in a drop of cider. \"She'll be cold,\" she says."),
               (134, 196, "Edwin Cold hasn't got any water. He looks in the book. Then he goes out over the mud, a very long way, and he comes back with one spoonful, and he hasn't spilled it."), (60, 90, "Martha's got a jug. Across the river her husband's got one as well, and he pours it in on his side, and she catches it on hers.")],
              "Carry the cup to Millward, then to Cider Neck, then to Low Harbor, and then to the Wrong Bank", V, wrong="It's slopped over the side. You'd better go back to the well at Millward, and start again.")],
       "If you carry it round, then that's what we're doing. I won't let you go back on it, and nor will Una.",
       "It's heavy, isn't it? It's only a cup.\n\nWe all went up together. I tipped it in, and nobody knew what to do, and then Una said it, and she's got a voice like a gate. The water went still. It's still now. Go and look at it! You throw a stick in, and it just sits there, turning round, as if it's thinking. Ifeoma says that it'll be a year or two before it makes its mind up. We've got time. There was cake.",
       U, requires_quests=["bkw_old_mother_tarn"], excludes_quests=["bkw_let_her_have_it"], nxt="bkw_ask_a_mill"),
     Q("bkw_let_her_have_it", "Let Her Have It", IFEOMA, "Riverkeeper's", 22, 24,
-      "I'm going to say something, and Aldith's going to be cross with me. Why does she have to give it back? She did it for nine thousand years. She's tired! She could keep the river. It could go up for a change. It isn't hurting anybody now that she's let the sea go, it's only the wrong way round, and people have got used to it. The mill still turns. Everybody wants to put it right, and nobody's asked her if she'd like a rest. "
+      "I'm going to say something, and Aldith's going to be cross with me. Why does she have to give it back? She did it for nine thousand years, and she's tired! She could keep the river. It could go up for a change. It isn't hurting anybody now that she's let the sea go, it's only the wrong way round, and people have got used to it. The mill still turns. Everybody wants to put it right, and nobody's asked her if she'd like a rest. "
       "The Haulage lot don't want it right either, they want it faster. They're bringing up a pump of their own tonight. If you think that she ought to be let alone, then stand at the Fork with me, and tell them so.",
       [stand("bkw_hold_the_fork", "Stand at the Fork, and don't let the new pump past")],
       "Once you've stood there you've picked. I'd rather say it now than after.",
@@ -213,21 +213,21 @@ QUESTS = [
       "Get me half a dozen from the bank. You'll want to hold it behind the head, and the head's at whichever end is biting you.",
       [fetch("bkwq_eel", 6)],
       "I've got onions, and I've got butter, and I've got no patience.",
-      "Lovely. Look at that, it goes round to the left.\n\nI'll do them slowly. Tell Gideon that he's having some, and tell him that it isn't fish. He'll know that I'm lying, and he'll eat it, and neither of us will say a word.",
+      "Isn't that lovely? Look at that, it goes round to the left.\n\nI'll do them slowly. Tell Gideon that he's having some, and tell him that it isn't fish. He'll know that I'm lying, and he'll eat it, and neither of us will say a word.",
       V, nxt="bkw_the_mackerel"),
     Q("bkw_the_mackerel", "It's Found Me", GIDEON, "Landlocked", 18, 20,
       "Dorrit sent you? Is it eel? Leave it there. I'm going to tell you something, and I'd thank you not to spread it. I was thirty years on the boats, and I lost a brother to it, and I said, 'That's the last that you'll have off me.' I moved here because it's got no view. And every morning, there's a knock. There's something on that step. It isn't always a mackerel. It's found me, and it wants the other one. "
-      "I sit up with a pan. I'm sixty. I'm not ready. Would you stand out there tomorrow, when it comes?",
+      "I sit up with a pan. I'm sixty, and I'm still not ready. Would you stand out there tomorrow, when it comes?",
       [stand("bkw_the_step", "Stand on the bank by Gideon's cottage at five in the morning")],
       "It knocks low down. You'll know it when you hear it.",
-      "It brought me what?\n\nThat's a clasp knife. That's got 'E.S.' on it. I gave him that. He was nineteen.\n\nIt's been trying to give it back. It's come thirty miles up a hill, every day for a year, with whatever it could carry, until it found the right one, and I was hitting it with a pan.",
+      "It brought me what?\n\nThat's a clasp knife, and it's got two letters on it, and I cut them. I gave him that when he was nineteen.\n\nIt's been trying to give it back. It's come thirty miles up a hill, every day for a year, with whatever it could carry, until it found the right one, and I was hitting it with a pan.",
       V, nxt="bkw_no_view"),
     Q("bkw_no_view", "A Room With a View", GIDEON, "Homeward", 18, 21,
       "I've had a think. That little crab's still sat on the step, and I've given it a saucer. I'd like to go down to the harbor. I'd only stay for a day. I'd like to stand there, and say his name, and there ought to be some water when I do it, even if it's a long way out. Edwin Cold was his friend. He was alive then. I don't suppose that he'll know me. "
       "I can't just turn up, not after thirty years. Would you take him the knife, and see what he does?",
       [deliver("bkwq_knife", "Take the clasp knife to Harbormaster Edwin Cold, in Low Harbor")],
-      "If he's not sure, then tell him that Gideon still can't swim. He'll know.",
-      "E.S. That's Eddie Saltmarsh. We had the same name, near enough, and they called us the two Neds.\n\nHe's up there? He's been thirty miles up the road for all this time, and I've been here ringing a bell? Tell him that there's a chair. Tell him that high water's at ten past six, and there won't be any, and I ring it just the same.",
+      "If he's not sure, then you can tell him that Gideon still can't swim.",
+      "It's Eddie Saltmarsh's knife. We had the same name, near enough, and they called us the two Neds.\n\nHe's up there? He's been thirty miles up the road for all this time, and I've been here ringing a bell? Tell him that there's a chair. Tell him that high water's at ten past six, and there won't be any, and I ring it just the same.",
       V, turn_in_npc_id=EDWIN, grant_items=carry("bkwq_knife", "Eddie's Clasp Knife", "It's been in the sea for thirty years, and somebody's kept it oiled.")),
     Q("bkw_carriage_paid", "Carriage Paid", QUIMBY, "Halfsack's", 18, 20,
       "I had a perfect system. I'd write 'Halfsack, Millward' on a barrel, and I'd have it dropped in at the harbor, and it'd come to my door. It was the finest thing that's ever happened to a shopkeeper! And now there's a pack of rustlers at the Falls with hooks. They pull my barrels out, and they sell them back to me, and yesterday they'd put the price up. I paid it. I was so ashamed. "
@@ -237,12 +237,12 @@ QUESTS = [
       "This one's nails, and this one's lamp oil, and this one's...\n\nThis one's not mine. It's somebody's whole kitchen. There's a rolling pin, and a tin with a birthday cake in it. I've had things like this turn up all year. I've got a shed full. I've been telling myself that I'd look into it.",
       V, nxt="bkw_somebody_elses"),
     Q("bkw_somebody_elses", "Somebody Else's", QUIMBY, "Lost-Post", 18, 21,
-      "It's been on my conscience. I've got a shed full of things that weren't for me, and I've put them in rows. There's a wedding dress. I thought, 'Well, they'll come and ask.' But how would they know to? They'd look out to sea. I've found a name in one of them, and I looked it up, and there's a woman in the Sepulcher called Ada Thorne. It's a box of letters. They're all from the same man, and they're tied up in blue. "
+      "It's been on my conscience. I've got a shed full of things that weren't for me, and I've put them in rows. There's a wedding dress. I thought, 'Well, they'll come and ask.' But how would they know to? They'd look out to sea. There's one that I can't stop thinking about. It's a box of letters, and they're all from the same man, and they're tied up in blue, and he's drawn her on the back of the top one. I know her! She stands by the tombs in the Sepulcher, and she cries, and nobody knows who it's for. She doesn't know either. I've sold her a candle. "
       "I'm a gnome who sells string. I can't be the one who's got this. Would you take it to her?",
-      [deliver("bkwq_letters", "Take the box of letters to Ada Thorne, in the Sepulcher")],
-      "I haven't read them. I read the top one. I'm sorry.",
-      "Those were in my mother's house. It was on the coast, at the end of the row. It went into the sea in the second winter, and I'd only gone to fetch bread.\n\nI know them all by heart. I'd got one word wrong, though. All this time I've been saying 'dearest', and it's 'dear'. I like that better. He never was one to fuss.",
-      V, turn_in_npc_id=ADA, grant_items=carry("bkwq_letters", "Box Tied Up in Blue", "The ink's run a bit on the top one. You can still read it.")),
+      [deliver("bkwq_letters", "Take the box of letters to The Mourner, at the Sepulcher")],
+      "I haven't read them. I did read the top one, and I'm sorry.",
+      "I don't know this writing. I don't think that I do.\n\nIt says 'Dear Nora' at the top. Is that me? He says that it's raining, and he says that the cat's had her kittens in his hat, and he's going to have to go to church in the other one.\n\nIt's Will that I've been crying for. All this time I'd got the crying, and I'd lost the rest of him. I'm not going to stop, I don't think. But I know who it's for now, and it isn't half as heavy.",
+      V, turn_in_npc_id=MOURNER, grant_items=carry("bkwq_letters", "Box Tied Up in Blue", "The ink's run a bit on the top one. You can still read it.")),
     Q("bkw_a_lesson", "A New Lesson", TABITHA, "Schoolroom", 18, 21,
       "I've got a diagram. It's got a cloud, and a mountain, and an arrow. I've taught it to every child in this valley, and I taught it to some of their parents, and in the middle of it last spring a very small girl put her hand up and said, 'Miss, it isn't.' I looked out of the window, and it wasn't. I pulled the blind down. I've not raised it since. "
       "We've done nothing but spelling for a year. They know that I'm hiding from it. What would you tell them?",
@@ -274,20 +274,20 @@ QUESTS = [
     # ================================================================ round about
     Q("bkw_waving", "Waving", MARTHA, "Ferriby", 18, 20,
       "It was a ford when I came over. You could do it in clogs. I fed the hens, and I turned round, and there was a river in it. That was in the spring. He's over there, that's him, on the step. We wave in the mornings, and we wave at night, and he holds things up to show me. He held up a cake last week. It hadn't risen. I can't swim, and he can't row, and there's a bridge now but it's a mile round and I've not been able to leave the hens, not with those crabs. "
-      "It's stupid. I know that it's stupid. Get rid of the crabs, and I'll go home.",
+      "I know that it's stupid. Get rid of the crabs, and I'll go home.",
       [kill("Homesick Crab", 8, zone=V)],
       "There's one that's got a hen's bonnet on. That one started it.",
       "Will you watch the hens for ten minutes? I've got my good coat on. I don't know why I'm frightened, he's only my husband.\n\nI've got so used to him being small.",
       V, nxt="bkw_the_cake"),
     Q("bkw_the_cake", "The Cake", MARTHA, "Homecoming", 18, 20,
-      "I went! I went over the bridge, and I got as far as the gate, and he'd gone. He'd set off round the other way, to come and find me. He'd been building up to it as well! We'd passed each other, on the two sides of the same river, and we'd both got our good coats on. I ran all the way back, and here I am, and there he is, on my step. He's waving. "
+      "I went over the bridge, and I got as far as the gate, and he'd gone. He'd set off round the other way, to come and find me. He'd been building up to it as well! We'd passed each other, on the two sides of the same river, and we'd both got our good coats on. I ran all the way back, and here I am, and there he is, on my step, and he's waving. "
       "I'm not moving. I'm going to stand right here. Take him this, he's by the inn in Millward, or he will be when he works it out. Nell will know what to do. Tell her to tie him to something.",
       [deliver("bkwq_scarf", "Take Martha's scarf to Innkeeper Nell Tunbridge, in Millward")],
       "It's a very recognizable scarf. I knitted it.",
       "He's in the kitchen. I've given him a job. If I give him potatoes to do then he'll not wander off.\n\nHe's got a cake with him, in a tin. He's been carrying it about since the morning. I'll walk him over to her myself, on my arm, and I'll not let go of him until she's got hold of the other one.",
       V, turn_in_npc_id=NELL, grant_items=carry("bkwq_scarf", "Martha's Scarf", "It's orange, and it's about nine feet long, and you could see it from the moon.")),
     Q("bkw_the_best_cider", "The Best Cider", ROSAMUND, "Pike's", 18, 21,
-      "I ought to be ruined. There's sea in the roots, and it's right up in the apples, and you'd think it'd taste like a boot. It's the best thing I've ever made. It's sharp, and it's a bit wild, and there's something at the back of it like standing on a cliff. I sold eleven barrels to the Undercity, and they can't taste anything, and they asked for more. But there's a gull. It thinks that the bridge is its own. It's had my hat, and it's had my lunch, and it won't let the carts across. "
+      "I ought to be ruined. There's sea in the roots, and it's right up in the apples, and you'd think it'd taste like a boot. It's the best thing I've ever made. It's sharp, and it's a bit wild, and there's something at the back of it like standing on a cliff. I sold eleven barrels to the Undercity, and they can't taste anything, and they asked for more. But there's a gull. It thinks that the bridge is its own. It's had my hat, and it's had my lunch, and it won't let the carts across. And while the barrels are standing there the boars get into them. "
       "I've got a load that's due out on Thursday. I'd like my bridge back. The hat's up to you.",
       [kill("The Gull That Owns the Bridge", 1, zone=V), kill("Cider-Drunk Boar", 4, zone=V)],
       "Don't take any food up there. Don't even think about any.",
@@ -312,24 +312,24 @@ QUESTS = [
       "It went into the sea, and it came up a river. The Patience did the same thing. There's a first mate up in the Headwaters who'd want to see this.",
       [deliver("bkwq_bottle", "Take the letter to First Mate Perpetua Voss, by the ship in the Headwaters")],
       "You put the cork back in. It's come a long way, and it's nearly there.",
-      "Ilsa's alive? She was the bosun on the Grace. We used to signal to each other across the water at supper time, with a lamp, just rude words.\n\nShe thinks that we're drowned. She's sat on a beach and she's been thinking that for a year, and I'm on a hill with two hundred and eighty tin baths. I've got to sit down. Have you got a pen?",
+      "Is Ilsa really alive? She was the bosun on the Grace. We used to signal to each other across the water at supper time, with a lamp, just rude words.\n\nShe thinks that we're drowned. She's sat on a beach and she's been thinking that for a year, and I'm on a hill with two hundred and eighty tin baths. I've got to sit down. Have you got a pen?",
       V, turn_in_npc_id=VOSS, nxt="bkw_rude_words"),
     Q("bkw_rude_words", "Rude Words", VOSS, "Lamp-Signal", 20, 24,
       "I've written it four times. I keep putting 'I hope that this finds you well', and she was a bosun, she'd throw it in the fire. So I've done it the old way. It's all in dots. It's the rudest thing that I know, and she taught it to me. And you'd better take her a button. I'd like her to have a few of them, from the lads who stayed on. She knew them all by name, and they'd like it better than being shouted at by me. "
       "Get what you can off the deck, and go down to Purgation Shore. It's in Hillsbrad, right out on the point.",
       [fetch("bkwq_button", 4), deliver("bkwq_signal", "Take Voss's signal to Castaway Ilsa Roane, on Purgation Shore in Western Hillsbrad")],
       "Don't let anybody else read it. There's a priest at Southshore who can do lamp code.",
-      "Is that dots? Who in the world still...\n\nPerpetua Voss, you absolute...\n\nShe's alive. Well, she's not, but she wasn't before! Give me that. I've been looking at that water for so long that I can see it with my eyes shut. And they're up a hill? They went up a hill?\n\nThis one's Tom's. He always had one hanging off. I'm going to need a coat, and I'm going to need you to point.",
+      "Is that dots? Who in the world still...\n\nPerpetua Voss, you absolute...\n\nSo she's alive! Well, she's not, but she wasn't before. Give me that. I've been looking at that water for so long that I can see it with my eyes shut. And they're up a hill? They went up a hill?\n\nThis one's Tom's. He always had one hanging off. I'm going to need a coat, and I'm going to need you to point.",
       U, turn_in_npc_id=ILSA, grant_items=carry("bkwq_signal", "Page of Dots", "You don't know lamp code. You can still tell that it's very, very rude.")),
     Q("bkw_free_haulage", "Free Haulage", LUNN, "Wayfarer's", 20, 22,
       "I've walked nine rivers from the bottom to the top. It's what I do. I've got a stick with a notch in it for each. You see all sorts of people by a river, and I've never had to pay one for it before. There's a gang of goblins on the Gap, and they want a silver for the path, and it's a silver to look at the water. They gave me a receipt! The Upriver Haulage Company. They've not built anything. They've just stood next to it. "
       "I can't abide it. Knock some of them down, and bring me the receipts, and I'll post them to somebody important.",
       [kill("Haulage Toll-Man", 7, zone=U), fetch("bkwq_receipt", 5)],
       "I'd do it myself, but I'm supposed to be on holiday.",
-      "A smile. Do you see that? In the box where the cost goes. That's somebody who thinks that he's got something for nothing.\n\nI've walked nine of them, and I'll tell you what I know. There's always somebody at the top who's paying for it.",
+      "Do you see that smile? It's in the box where the cost goes. That's somebody who thinks that he's got something for nothing.\n\nI've walked nine of them, and I'll tell you what I know. There's always somebody at the top who's paying for it.",
       U),
     Q("bkw_paid_by_the_ton", "Paid by the Ton", SKIZZ, "Skizz's", 21, 23,
-      "Before you say it, I know. I know what they think of me. But I'm not Haulage any more! I was. I started it. It was me, and a raft, and a good idea. Then I took on a ganger, and he took on some more, and they had a meeting, and I wasn't asked. That's Brakk. He gets paid by the ton, and he doesn't care what of. He's cutting down the top of the hill to have something to send. I only wanted to move a few baths! "
+      "Before you say it, I know. I know what they think of me. But I'm not Haulage any more! I started it. It was only me, and a raft, and a good idea. Then I took on a ganger, and he took on some more, and they had a meeting, and I wasn't asked. The ganger's called Brakk, and he gets paid by the ton, and he doesn't care what of. He's cutting down the top of the hill to have something to send. I only wanted to move a few baths! "
       "They've got my raft. Get the gangers out of there, and get Brakk, and I'll go straight. I mean it. I've bought a tie.",
       [kill("Haulage Ganger", 6, zone=U), kill("Ganger Brakk, Paid by the Ton", 1, zone=U)],
       "He's very strong. I hired him for it. I've thought about that a lot.",
@@ -340,7 +340,7 @@ QUESTS = [
       "They're a bad influence. Drive them off, and bring me back some of the wool, and then at least I'll have something to show for it.",
       [kill("Crag Ram", 7, zone=U), fetch("bkwq_wool", 5)],
       "They'll come at you downhill. So don't be down the hill.",
-      "That's good stuff, that. That'd keep the rain off a church.\n\nI had a thought while you were gone. It's not that they're afraid of it. When there's somebody poorly in the house, you don't go in and help yourself out of the larder, do you? You knock. I think they're waiting to be asked.",
+      "That's good stuff, that. That'd keep the rain off a church.\n\nI had a thought while you were gone. It's not that they're afraid of it. When there's somebody poorly in the house, you don't go in and help yourself out of the larder, do you? You'd knock first. I think they're waiting to be asked.",
       U, nxt="bkw_the_top_one"),
     Q("bkw_the_top_one", "The One at the Top", ANGUS, "Summit", 21, 23,
       "There's one ram up there that I've never got near. He was old when I came. He stands above Lamb's Spring, and he looks down on the whole of it, and he's been stood there since the day that it turned, and he hasn't let a living thing go past him to the water. He put my dog in a tree. I thought that he was only being a ram. But he's thin. He's not been eating. I think that he's guarding it, and I think that it's killing him. "

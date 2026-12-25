@@ -13167,6 +13167,70 @@
         "starts_quest_id": "dwm_relieved_on_the_tuesday"
       }
     ],
+    "Lamp Eel": [
+      {
+        "item_id": "lskq_eel",
+        "name": "Cross Eel",
+        "category": "quest",
+        "description": "It's still lit. It's very cross.",
+        "chance": 0.75
+      }
+    ],
+    "Causeway Owl": [
+      {
+        "item_id": "lskq_quill",
+        "name": "Silent Feather",
+        "category": "quest",
+        "description": "You drop it on the table, and it doesn't make a sound. You do it again, to make sure.",
+        "chance": 0.75
+      }
+    ],
+    "Dust Moth": [
+      {
+        "item_id": "lskq_dust",
+        "name": "Pinch of Wing Dust",
+        "category": "quest",
+        "description": "It's blue, if you hold it up in the dark.",
+        "chance": 0.75
+      }
+    ],
+    "Silk-Mite": [
+      {
+        "item_id": "lskq_silk",
+        "name": "Hank of Roof Silk",
+        "category": "quest",
+        "description": "It's as light as breath, and it's warm.",
+        "chance": 0.75
+      }
+    ],
+    "Assistant Counter": [
+      {
+        "item_id": "lskq_key",
+        "name": "Case Key",
+        "category": "quest",
+        "description": "It's a very small key. There must be a very great many very small locks.",
+        "chance": 0.75
+      }
+    ],
+    "Roof-Dropper": [
+      {
+        "item_id": "lskq_hook",
+        "name": "Climbing Claw",
+        "category": "quest",
+        "description": "It'd hold your weight, and it held theirs.",
+        "chance": 0.75
+      }
+    ],
+    "Star-Taker": [
+      {
+        "item_id": "lskq_label",
+        "name": "Label With Nothing Tied to It",
+        "category": "quest",
+        "description": "It says '40,012' in beautiful writing. The number's been crossed out, and then it's been written in again.",
+        "chance": 0.25,
+        "starts_quest_id": "lsk_forty_thousand_and_twelve"
+      }
+    ],
     "Haldarr Felsworn": [
       {
         "item_id": "cb_wa_brand",
@@ -14688,68 +14752,75 @@
         "callboard": true
       }
     ],
-    "Lamp Eel": [
+    "Uphill Eel": [
       {
-        "item_id": "lskq_eel",
-        "name": "Cross Eel",
+        "item_id": "bkwq_eel",
+        "name": "Uphill Eel, Coiled",
         "category": "quest",
-        "description": "It's still lit. It's very cross.",
+        "description": "It's coiled the other way to the ones that you're used to.",
         "chance": 0.75
       }
     ],
-    "Causeway Owl": [
+    "Barrel Rustler": [
       {
-        "item_id": "lskq_quill",
-        "name": "Silent Feather",
+        "item_id": "bkwq_barrel",
+        "name": "Barrel With a Name on It",
         "category": "quest",
-        "description": "You drop it on the table, and it doesn't make a sound. You do it again, to make sure.",
+        "description": "It says 'Halfsack, Millward, This Way Up'.",
         "chance": 0.75
-      }
-    ],
-    "Dust Moth": [
+      },
       {
-        "item_id": "lskq_dust",
-        "name": "Pinch of Wing Dust",
+        "item_id": "bkwq_bottle",
+        "name": "Bottle Going the Wrong Way",
         "category": "quest",
-        "description": "It's blue, if you hold it up in the dark.",
-        "chance": 0.75
-      }
-    ],
-    "Silk-Mite": [
-      {
-        "item_id": "lskq_silk",
-        "name": "Hank of Roof Silk",
-        "category": "quest",
-        "description": "It's as light as breath, and it's warm.",
-        "chance": 0.75
-      }
-    ],
-    "Assistant Counter": [
-      {
-        "item_id": "lskq_key",
-        "name": "Case Key",
-        "category": "quest",
-        "description": "It's a very small key. There must be a very great many very small locks.",
-        "chance": 0.75
-      }
-    ],
-    "Roof-Dropper": [
-      {
-        "item_id": "lskq_hook",
-        "name": "Climbing Claw",
-        "category": "quest",
-        "description": "It'd hold your weight, and it held theirs.",
-        "chance": 0.75
-      }
-    ],
-    "Star-Taker": [
-      {
-        "item_id": "lskq_label",
-        "name": "Label With Nothing Tied to It",
-        "category": "quest",
-        "description": "It says '40,012' in beautiful writing. The number's been crossed out, and then it's been written in again.",
+        "description": "There's a letter in it. It was thrown into the sea off Southshore, and it's addressed to 'Whoever's Downstream'.",
         "chance": 0.25,
-        "starts_quest_id": "lsk_forty_thousand_and_twelve"
+        "starts_quest_id": "bkw_message_in_a_bottle"
+      }
+    ],
+    "Salted Scarecrow": [
+      {
+        "item_id": "bkwq_straw",
+        "name": "Salt-Stiff Straw",
+        "category": "quest",
+        "description": "It rings a bit, if you flick it.",
+        "chance": 0.75
+      }
+    ],
+    "Crag Ram": [
+      {
+        "item_id": "bkwq_wool",
+        "name": "Tuft of Crag Wool",
+        "category": "quest",
+        "description": "It's caught on the horn. It smells of ram, and a bit of thyme.",
+        "chance": 0.75
+      }
+    ],
+    "Haulage Toll-Man": [
+      {
+        "item_id": "bkwq_receipt",
+        "name": "Haulage Receipt",
+        "category": "quest",
+        "description": "It's for a hundred weight of iron. In the box for 'Cost', somebody's drawn a smile.",
+        "chance": 0.75
+      }
+    ],
+    "Deckhand Who Stayed On": [
+      {
+        "item_id": "bkwq_button",
+        "name": "Company Button",
+        "category": "quest",
+        "description": "It's got three stars on it, and it's still got a bit of thread.",
+        "chance": 0.75
+      }
+    ],
+    "Mudflat Murloc": [
+      {
+        "item_id": "bkwq_cleat",
+        "name": "Brass Cleat",
+        "category": "quest",
+        "description": "It's been polished, and then somebody's worn it as a hat.",
+        "chance": 0.75
       }
     ]
   }

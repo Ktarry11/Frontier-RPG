@@ -16963,6 +16963,188 @@
           }
         }
       }
+    },
+    "The Backwater": {
+      "name": "The Backwater",
+      "open_zone": {
+        "name": "The Backwater",
+        "creatures": {
+          "Homesick Crab": 4,
+          "Uphill Eel": 3,
+          "Barrel Rustler": 3
+        }
+      },
+      "subzones": {
+        "Millward": {
+          "name": "Millward",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Wrong Bank": {
+          "name": "The Wrong Bank",
+          "creatures": {
+            "Homesick Crab": 5,
+            "Uphill Eel": 4
+          }
+        },
+        "The Up-Falls": {
+          "name": "The Up-Falls",
+          "creatures": {
+            "Barrel Rustler": 6,
+            "Uphill Eel": 3
+          }
+        },
+        "Cider Neck": {
+          "name": "Cider Neck",
+          "creatures": {
+            "Cider-Drunk Boar": 7,
+            "Homesick Crab": 2,
+            "The Gull That Owns the Bridge": 0
+          }
+        },
+        "The Salt Meadow": {
+          "name": "The Salt Meadow",
+          "creatures": {
+            "Salted Scarecrow": 6,
+            "Homesick Crab": 3
+          }
+        },
+        "Low Harbor": {
+          "name": "Low Harbor",
+          "creatures": {
+            "Mudflat Murloc": 6,
+            "Homesick Crab": 3
+          }
+        },
+        "The Dry Strand": {
+          "name": "The Dry Strand",
+          "creatures": {
+            "Mudflat Murloc": 5,
+            "Homesick Crab": 4,
+            "Old Rowan, Still Rowing": 0
+          }
+        },
+        "The Head of the Road": {
+          "name": "The Head of the Road",
+          "creatures": {
+            "Barrel Rustler": 6,
+            "Uphill Eel": 2
+          }
+        }
+      },
+      "caves": {
+        "The Old Mouth": {
+          "name": "The Old Mouth",
+          "creatures": {
+            "Paying Tenant": 4,
+            "Pool Shrimp": 4,
+            "The Landlord of the Low Tide": 0
+          }
+        }
+      }
+    },
+    "The Headwaters": {
+      "name": "The Headwaters",
+      "open_zone": {
+        "name": "The Headwaters",
+        "creatures": {
+          "Crag Ram": 4,
+          "Wayward Wave": 4,
+          "Bank-Side Stone": 2
+        }
+      },
+      "subzones": {
+        "The Fork": {
+          "name": "The Fork",
+          "creatures": {
+            "Wayward Wave": 5,
+            "Crag Ram": 3
+          }
+        },
+        "Cold Spring": {
+          "name": "Cold Spring",
+          "creatures": {
+            "Wayward Wave": 5,
+            "Bank-Side Stone": 4
+          }
+        },
+        "Lamb's Spring": {
+          "name": "Lamb's Spring",
+          "creatures": {
+            "Crag Ram": 6,
+            "Wayward Wave": 3,
+            "The Ram at the Top": 0
+          }
+        },
+        "Old Pump Hill": {
+          "name": "Old Pump Hill",
+          "creatures": {
+            "Haulage Ganger": 5,
+            "Haulage Toll-Man": 4,
+            "Ganger Brakk, Paid by the Ton": 0
+          }
+        },
+        "Tarn's Head": {
+          "name": "Tarn's Head",
+          "creatures": {
+            "Wayward Wave": 5,
+            "Bank-Side Stone": 4
+          }
+        },
+        "Bridie's Spring": {
+          "name": "Bridie's Spring",
+          "creatures": {
+            "Crag Ram": 4,
+            "Bank-Side Stone": 4
+          }
+        },
+        "The Ship": {
+          "name": "The Ship",
+          "creatures": {
+            "Deckhand Who Stayed On": 7,
+            "Wayward Wave": 2
+          }
+        },
+        "The Gap": {
+          "name": "The Gap",
+          "creatures": {
+            "Haulage Toll-Man": 6,
+            "Crag Ram": 3
+          }
+        },
+        "Sheepfold": {
+          "name": "Sheepfold",
+          "creatures": {
+            "Crag Ram": 7
+          }
+        }
+      },
+      "caves": {
+        "The First Cup": {
+          "name": "The First Cup",
+          "creatures": {
+            "Captain's Man": 4,
+            "Hill Herring": 4,
+            "Homeward Drop": 4,
+            "Painted Lady": 4,
+            "Salvage Hand": 4,
+            "Wall-Climbing Crayfish": 4,
+            "Captain Oakes, Still Going Down": 0,
+            "Mags Rustbucket, in the Big Suit": 0,
+            "Old Mother Tarn, Who Wants It Back": 0,
+            "The First Drop": 0,
+            "The Shoal, All Together": 0
+          }
+        },
+        "The Pump House": {
+          "name": "The Pump House",
+          "creatures": {
+            "Grit in the Works": 4,
+            "Pump Fitter": 4,
+            "The Convenience": 0
+          }
+        }
+      }
     }
   }
 }
