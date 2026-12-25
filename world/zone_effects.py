@@ -625,6 +625,11 @@ LOW_SKY = {
     "weather": [{"layer": "atm_fireflies", "strength": 0.2, "floor": 0.1, "tile": 18, "speed": (1, -2)}],
     "glows": {"strength": 1.0},
 }
+#: the Backwater: an ordinary bright day (24 Dec 2026)
+BACKWATER = {
+    "shade": {"layer": "shade_cloud_shadows", "strength": 0.12, "tile": 20, "drift": (1.6, 0.4)},
+    "glows": {"strength": 0.9},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:

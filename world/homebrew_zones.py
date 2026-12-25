@@ -49,6 +49,13 @@ ZONES = {
                ("The Gorge Rim", (38, 94), (38, 97), "cave_entrances/ent_sinkhole_stairs", (7, 6), "The Dark Quarter", (209, 129)),
                ("The Low Sky", (228, 121), (221, 122), "", (1, 1), "The Dark Quarter", (112, 11))],
         biome="mythical_forest", backgrounds={"The Low Sky": "dm_evening_before", "The Dark Quarter": "dw_depths", "The Cabinet of Stars": "cb_athenaeum_sealed_wing", "The Flue": "dw_gorge", "The Spinning Room": "cb_strangled_sanctuary"}, effects="LOW_SKY"),
+    # a river that turned round (docs/backwater_brief.md)
+    "The Backwater": dict(
+        open={"The Backwater": "handbuilt_home_backwater", "The Headwaters": "handbuilt_home_headwaters"}, deeps="handbuilt_home_backwater_deeps", dungeon=("The First Cup",),
+        doors=[("Silverpine South", (140, 130), (140, 133), "cave_entrances/ent_gate_tollgate", (7, 7), "The Backwater", (11, 79)),
+               ("Western Hillsbrad", (130, 20), (130, 23), "cave_entrances/ent_gate_logs", (7, 7), "The Headwaters", (213, 151)),
+               ("The Backwater", (158, 10), (158, 17), "", (1, 1), "The Headwaters", (84, 196))],
+        biome="mythical_forest", backgrounds={"The Backwater": "mossy_forest", "The Headwaters": "mossy_forest", "The First Cup": "cb_cistern_grotto", "The Pump House": "cb_undercroft", "The Old Mouth": "coast"}, effects="BACKWATER"),
 }
 
 

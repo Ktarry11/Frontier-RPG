@@ -52,8 +52,7 @@ CLEARINGS = [(11, 79, 10, 8), (158, 18, 9, 8), (34, 202, 9, 7), (62, 142, 20, 13
 BLUEBELL_PATCHES = [(26, 98, 8, 6), (112, 92, 9, 7), (184, 80, 8, 5), (76, 78, 8, 4), (134, 60, 8, 5)]
 TRODDEN = [(62, 142, 12, 7), (128, 196, 10, 5)]
 LIFT, TINT = (1.08, 1.2), (1.02, 1.0, 0.95)
-NPC_POSITIONS = {"bkw_innkeeper": (56, 134), "bkw_shop": (72, 138), "bkw_smith": (50, 144), "bkw_miller": (78, 148), "bkw_ferry": (92, 154), "bkw_mayor": (62, 140), "bkw_cook": (54, 150), "bkw_herbs": (44, 136), "bkw_teacher": (68, 150), "bkw_fisher": (40, 152), "bkw_old": (64, 132),
-                 "bkw_road": (22, 84), "bkw_bank": (58, 86), "bkw_harbor": (140, 196), "bkw_cider": (176, 94), "bkw_salt": (188, 172), "bkw_falls": (134, 46)}
+NPC_POSITIONS = {"bkw_innkeeper": (56, 134), "bkw_shop": (72, 138), "bkw_smith": (50, 144), "bkw_miller": (78, 148), "bkw_ferry": (92, 154), "bkw_mayor": (62, 140), "bkw_cook": (54, 150), "bkw_herbs": (44, 136), "bkw_teacher": (68, 150), "bkw_fisher": (40, 152), "bkw_old": (64, 132)}
 SUBZONES = [("Millward", 26, 118, 76, 48, None), ("The Wrong Bank", 8, 60, 92, 42, None), ("The Up-Falls", 84, 14, 62, 50, None), ("Cider Neck", 128, 74, 76, 50, None), ("The Salt Meadow", 156, 144, 72, 52, None), ("Low Harbor", 86, 184, 84, 28, None), ("The Dry Strand", 8, 188, 76, 24, None), ("The Head of the Road", 140, 8, 60, 46, None)]
 NO_TREES = [(11, 79, 13, 10), (158, 16, 11, 12), (34, 200, 11, 9), (62, 142, 24, 15), (128, 198, 30, 9)]
 CHEST_SPOTS = [(26, 52), (92, 84), (214, 160), (222, 120), (188, 34), (70, 196), (108, 106), (40, 160), (208, 190)]

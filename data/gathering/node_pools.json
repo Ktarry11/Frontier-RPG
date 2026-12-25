@@ -4242,6 +4242,50 @@
         "ore_gold": 1,
         "ore_coal": 2
       }
+    },
+    "backwater": {
+      "slots": 22,
+      "active_percent": 0.45,
+      "table": {
+        "ore_tin": 4,
+        "ore_silver": 1,
+        "ore_iron": 2,
+        "herb_mageroyal": 3,
+        "herb_briarthorn": 3,
+        "herb_bruiseweed": 3,
+        "wood_ashwood": 2
+      },
+      "fishing": {
+        "slots": 8,
+        "active_percent": 0.6,
+        "table": {
+          "fish_loch_frenzy": 3,
+          "fish_sagefish": 4
+        }
+      }
+    },
+    "headwaters": {
+      "slots": 24,
+      "active_percent": 0.45,
+      "table": {
+        "ore_tin": 4,
+        "ore_silver": 1,
+        "ore_iron": 4,
+        "herb_mageroyal": 3,
+        "herb_briarthorn": 3,
+        "herb_bruiseweed": 3,
+        "wood_ashwood": 2,
+        "herb_wild_steelbloom": 3,
+        "herb_kingsblood": 2
+      },
+      "fishing": {
+        "slots": 8,
+        "active_percent": 0.6,
+        "table": {
+          "fish_loch_frenzy": 3,
+          "fish_sagefish": 4
+        }
+      }
     }
   },
   "_notes": ""

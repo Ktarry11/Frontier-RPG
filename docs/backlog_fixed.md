@@ -7,6 +7,12 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 24 Dec 2026 (the Backwater)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Few dungeons under 25, and nothing between Silverpine and Hillsbrad but a road | The Backwater and the Headwaters: two open maps, a town, a four-boss dungeon with a fifth on heroic, two caves, 39 quests, 24 Storied items (`docs/backwater_brief.md`) | `tools/levelling_zone.py backwater` |
+
 ## 24 Dec 2026 (the Low Sky)
 
 | What was wrong | What fixed it | Guard |

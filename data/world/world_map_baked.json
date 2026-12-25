@@ -2448,6 +2448,12 @@
        "continent": "eastern_kingdoms"
       },
       {
+       "to": "The Backwater",
+       "x": 140,
+       "y": 130,
+       "continent": "eastern_kingdoms"
+      },
+      {
        "to": "Fenris Isle",
        "x": 151,
        "y": 44,
@@ -2513,6 +2519,12 @@
        "to": "Silverpine South",
        "x": 40,
        "y": 5,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Headwaters",
+       "x": 130,
+       "y": 20,
        "continent": "eastern_kingdoms"
       },
       {
@@ -3647,6 +3659,74 @@
        "y": 2,
        "continent": "eastern_kingdoms",
        "via": "Flame Crest"
+      }
+     ]
+    },
+    "The Backwater": {
+     "w": 232,
+     "h": 216,
+     "levels": [
+      18,
+      21
+     ],
+     "thumb": "the_backwater.png",
+     "ways": [
+      {
+       "to": "The Old Mouth",
+       "x": 34,
+       "y": 194,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Silverpine South",
+       "x": 4,
+       "y": 78,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Headwaters",
+       "x": 158,
+       "y": 10,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Headwaters": {
+     "w": 224,
+     "h": 208,
+     "levels": [
+      20,
+      24
+     ],
+     "thumb": "the_headwaters.png",
+     "ways": [
+      {
+       "to": "The Pump House",
+       "x": 22,
+       "y": 60,
+       "kind": "cave"
+      },
+      {
+       "to": "The First Cup",
+       "x": 112,
+       "y": 12,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Backwater",
+       "x": 84,
+       "y": 203,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Western Hillsbrad",
+       "x": 220,
+       "y": 150,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -5980,6 +6060,12 @@
    "y": 48,
    "continent": "kalimdor"
   },
+  "The Old Mouth": {
+   "zone": "The Backwater",
+   "x": 34,
+   "y": 194,
+   "continent": "eastern_kingdoms"
+  },
   "Onyxhollow": {
    "zone": "The Black Strand",
    "x": 84,
@@ -6207,6 +6293,18 @@
    "x": 44,
    "y": 146,
    "continent": "caverns"
+  },
+  "The Pump House": {
+   "zone": "The Headwaters",
+   "x": 22,
+   "y": 60,
+   "continent": "eastern_kingdoms"
+  },
+  "The First Cup": {
+   "zone": "The Headwaters",
+   "x": 112,
+   "y": 12,
+   "continent": "eastern_kingdoms"
   },
   "Camp Mojache": {
    "zone": "The High Wilderness",

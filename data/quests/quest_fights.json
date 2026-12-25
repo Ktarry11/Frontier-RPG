@@ -8165,6 +8165,104 @@
       "won": "The sack's come open. It's all front-door numbers, and spoons.",
       "objective": "dwm_salvage_rights"
     },
+    "lsk_lids_on": {
+      "zone": "The Low Sky",
+      "at": [
+        134,
+        100
+      ],
+      "radius": 5,
+      "level": 45,
+      "waves": [
+        [
+          "Wick-Snatcher",
+          "Wick-Snatcher"
+        ],
+        [
+          "Wick-Snatcher",
+          "Wick-Snatcher",
+          "Causeway Owl"
+        ],
+        [
+          "Wick-Snatcher",
+          "Wick-Snatcher",
+          "Wick-Snatcher"
+        ]
+      ],
+      "where": "the east side of Lampblack, by the winch",
+      "intro": "Osk takes the lid off the big lamp. After all this time in the dark it's like being shouted at. Out on the causeway, somebody says, 'Would you look at that.'",
+      "between": [
+        "\"There's more on the planks,\" says Osk. \"They can't help it. They're like moths.\"",
+        "Somebody shouts at him out of the dark. \"You'd light it for them, and not for us?\""
+      ],
+      "won": "Osk puts the lid back on. It takes a minute, and then the stars come out again, a few at a time. He counts them. He doesn't say what he got.",
+      "objective": "lsk_lids_on"
+    },
+    "lsk_first_flight": {
+      "zone": "The Dark Quarter",
+      "at": [
+        168,
+        52
+      ],
+      "radius": 5,
+      "level": 47,
+      "waves": [
+        [
+          "Star-Taker",
+          "Star-Taker"
+        ],
+        [
+          "Bailiff of the Count",
+          "Star-Taker",
+          "Star-Taker"
+        ],
+        [
+          "Bailiff of the Count",
+          "Bailiff of the Count",
+          "Star-Taker"
+        ]
+      ],
+      "where": "the Nursery, in the Dark Quarter",
+      "intro": "The bundle on the ground has started to split down one side. There's a light coming out of it. Behind you a man in a tall hat says, 'That's Company property.'",
+      "between": [
+        "There's a wing out. It's wet, and it's creased like a letter, and it's shaking.",
+        "\"Hold it down!\" shouts the bailiff. \"It'll hurt itself!\" You think that he means it."
+      ],
+      "won": "It sits there, and it dries. It's as big as a door, and it's blue, and it's got a star on each wing. Then it goes straight up. You hear it hit the roof. You hear it try again, a bit further along.",
+      "objective": "lsk_first_flight"
+    },
+    "lsk_cork_out": {
+      "zone": "The Low Sky",
+      "at": [
+        30,
+        42
+      ],
+      "radius": 5,
+      "level": 46,
+      "waves": [
+        [
+          "Causeway Owl",
+          "Roof-Dropper"
+        ],
+        [
+          "Bailiff of the Count",
+          "Bailiff of the Count"
+        ],
+        [
+          "Bailiff of the Count",
+          "Bailiff of the Count",
+          "Star-Taker"
+        ]
+      ],
+      "where": "the mouth of the Flue, on the Kettle",
+      "intro": "Luka's got a rope round the cork, and he's singing something to pull to. On the causeway there's a line of tall hats, and they're coming at a run.",
+      "between": [
+        "\"It's definitely moving!\" shouts Luka from the end of the rope. \"No, that's only me!\"",
+        "The wind's started. It's only small, and it's got sage in it. One of the bailiffs has stopped, and he's taken off his hat."
+      ],
+      "won": "There's a noise like the biggest bottle in the world. Then there's the wind. Then they go over your head, one, and ten, and then more than anybody could count, and they all go up the Flue like sparks up a chimney.",
+      "objective": "lsk_cork_out"
+    },
     "cb_wa_point_raid": {
       "zone": "West Azshara",
       "at": [
@@ -8273,103 +8371,98 @@
       "where": "the fence at the Rupture",
       "callboard": true
     },
-    "lsk_lids_on": {
-      "zone": "The Low Sky",
+    "bkw_hold_the_net": {
+      "zone": "The Backwater",
       "at": [
-        134,
-        100
+        92,
+        60
       ],
       "radius": 5,
-      "level": 45,
+      "level": 20,
       "waves": [
         [
-          "Wick-Snatcher",
-          "Wick-Snatcher"
+          "Barrel Rustler",
+          "Barrel Rustler"
         ],
         [
-          "Wick-Snatcher",
-          "Wick-Snatcher",
-          "Causeway Owl"
+          "Barrel Rustler",
+          "Barrel Rustler",
+          "Uphill Eel"
         ],
         [
-          "Wick-Snatcher",
-          "Wick-Snatcher",
-          "Wick-Snatcher"
+          "Barrel Rustler",
+          "Barrel Rustler",
+          "Barrel Rustler"
         ]
       ],
-      "where": "the east side of Lampblack, by the winch",
-      "intro": "Osk takes the lid off the big lamp. After all this time in the dark it's like being shouted at. Out on the causeway, somebody says, 'Would you look at that.'",
+      "where": "the west bank under the Up-Falls",
+      "intro": "The net's across, and the first barrel's already in it. Up in the trees, somebody whistles.",
       "between": [
-        "\"There's more on the planks,\" says Osk. \"They can't help it. They're like moths.\"",
-        "Somebody shouts at him out of the dark. \"You'd light it for them, and not for us?\""
+        "\"That's our barrel, we've been stealing those for months!\" shouts one of them.",
+        "There's a grand piano coming round the bend. Everybody stops to look at it."
       ],
-      "won": "Osk puts the lid back on. It takes a minute, and then the stars come out again, a few at a time. He counts them. He doesn't say what he got.",
-      "objective": "lsk_lids_on"
+      "won": "They've gone, and they've left their boathooks. There are eleven barrels in the net, and a rocking horse, and a very surprised duck.",
+      "objective": "bkw_hold_the_net"
     },
-    "lsk_first_flight": {
-      "zone": "The Dark Quarter",
+    "bkw_hold_the_fork": {
+      "zone": "The Headwaters",
       "at": [
-        168,
-        52
+        122,
+        172
       ],
       "radius": 5,
-      "level": 47,
+      "level": 23,
       "waves": [
         [
-          "Star-Taker",
-          "Star-Taker"
+          "Haulage Toll-Man",
+          "Haulage Toll-Man"
         ],
         [
-          "Bailiff of the Count",
-          "Star-Taker",
-          "Star-Taker"
+          "Haulage Ganger",
+          "Haulage Toll-Man",
+          "Haulage Toll-Man"
         ],
         [
-          "Bailiff of the Count",
-          "Bailiff of the Count",
-          "Star-Taker"
+          "Haulage Ganger",
+          "Haulage Ganger",
+          "Haulage Toll-Man"
         ]
       ],
-      "where": "the Nursery, in the Dark Quarter",
-      "intro": "The bundle on the ground has started to split down one side. There's a light coming out of it. Behind you a man in a tall hat says, 'That's Company property.'",
+      "where": "the bank of the Fork, by Cup's Rest",
+      "intro": "They've brought a new pump. It's on a cart, and it's twice as big, and it's still got the ribbon on. \"Nobody's angry,\" says the one at the front. \"It's only business.\"",
       "between": [
-        "There's a wing out. It's wet, and it's creased like a letter, and it's shaking.",
-        "\"Hold it down!\" shouts the bailiff. \"It'll hurt itself!\" You think that he means it."
+        "Aldith's shouting that it's her water. Somebody shouts back that it's a free river, and that's what he likes about it.",
+        "The cart's stopped at the edge of the water. The river's come up over the bank to have a look at it."
       ],
-      "won": "It sits there, and it dries. It's as big as a door, and it's blue, and it's got a star on each wing. Then it goes straight up. You hear it hit the roof. You hear it try again, a bit further along.",
-      "objective": "lsk_first_flight"
+      "won": "The river's got hold of the cart. It takes it gently, the way that you'd take a knife off a child, and it carries it up the hill, and round the corner, and that's the last that anybody sees of it.",
+      "objective": "bkw_hold_the_fork"
     },
-    "lsk_cork_out": {
-      "zone": "The Low Sky",
+    "bkw_the_step": {
+      "zone": "The Backwater",
       "at": [
-        30,
-        42
+        42,
+        156
       ],
       "radius": 5,
-      "level": 46,
+      "level": 19,
       "waves": [
         [
-          "Causeway Owl",
-          "Roof-Dropper"
+          "Uphill Eel",
+          "Uphill Eel"
         ],
         [
-          "Bailiff of the Count",
-          "Bailiff of the Count"
-        ],
-        [
-          "Bailiff of the Count",
-          "Bailiff of the Count",
-          "Star-Taker"
+          "Homesick Crab",
+          "Homesick Crab",
+          "Uphill Eel"
         ]
       ],
-      "where": "the mouth of the Flue, on the Kettle",
-      "intro": "Luka's got a rope round the cork, and he's singing something to pull to. On the causeway there's a line of tall hats, and they're coming at a run.",
+      "where": "the bank below Old Gideon's cottage",
+      "intro": "It's five in the morning, and there's a noise at the door, and it's a knock, and it's coming from low down.",
       "between": [
-        "\"It's definitely moving!\" shouts Luka from the end of the rope. \"No, that's only me!\"",
-        "The wind's started. It's only small, and it's got sage in it. One of the bailiffs has stopped, and he's taken off his hat."
+        "\"It's every single day!\" shouts Gideon from the window. He's got a pan."
       ],
-      "won": "There's a noise like the biggest bottle in the world. Then there's the wind. Then they go over your head, one, and ten, and then more than anybody could count, and they all go up the Flue like sparks up a chimney.",
-      "objective": "lsk_cork_out"
+      "won": "There's one left. It's a very small crab, and it isn't fighting. It's got something in its claw, and it puts it down on the step, and it goes and sits next to it.",
+      "objective": "bkw_the_step"
     }
   }
 }
