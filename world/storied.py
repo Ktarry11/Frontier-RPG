@@ -28,7 +28,7 @@ PATH = ROOT / "data/world/storied.json"
 
 #: the word on the card and on the page
 WORD = "Storied"
-#: the Far Shores: the sea and the Caverns of Time together, the two places past the map (Kyle, 24 Dec 2026: "a better name... More us")
+#: the Far Shores: the sea and the Unwound Hours together, the two places past the map (Kyle, 24 Dec 2026: "a better name... More us")
 WAYMARK = "callboard_mark"
 #: Kyle, 24 Dec 2026: "an upgrade from chapter 1 to chapter 3 is 120. But chapter 2 to 3 is 40", "Ch1 to ch5 is 200, but ch4 to ch5 is 40": the first
 #: awakening is 80 and each after it 40, and several can be woken at once for the sum.

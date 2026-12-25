@@ -1,5 +1,5 @@
 """
-The Caverns of Time's seven raid-like bosses, one an age (tools/build_caverns_bosses.py, docs/caverns_of_time_brief.md).
+The Unwound Hours' seven raid-like bosses, one an age (tools/build_caverns_bosses.py, docs/caverns_of_time_brief.md).
 
 Kyle, 23 Dec 2026: "raid-like ilvl 75 bosses", and "Morrigan champion can be the hardest boss. When you kill it she's
 disappointed but won't waste good blood." Each is somebody or something that met one of the two gods and didn't come off well.

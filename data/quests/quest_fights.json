@@ -8152,6 +8152,126 @@
       "objective": "cb_de_rupture_fence",
       "where": "the fence at the Rupture",
       "callboard": true
+    },
+    "dwm_dinner": {
+      "zone": "The Drowned Road",
+      "at": [
+        46,
+        146
+      ],
+      "radius": 5,
+      "level": 38,
+      "waves": [
+        [
+          "Withervine Choker",
+          "Causeway Crocolisk"
+        ],
+        [
+          "Causeway Crocolisk",
+          "Causeway Crocolisk",
+          "Withervine Choker"
+        ],
+        [
+          "Drowned Levy",
+          "Drowned Levy",
+          "Drowned Levy"
+        ]
+      ],
+      "where": "the Ogre Gate, outside Brackenwall",
+      "intro": "You can hear the forks from out here. Something in the reeds can smell the gravy.",
+      "between": [
+        "\"More coming,\" says Hum, and he straightens his collar. \"They haven't been asked.\"",
+        "The last lot are in uniform, and they're dripping. \"Have you got an invitation?\" says Hum, and he waits for them to answer."
+      ],
+      "won": "It goes quiet out in the reeds. From inside there's a noise like a landslide, and it takes you a moment to work out that it's forty ogres clapping.",
+      "objective": "dwm_dinner"
+    },
+    "dwm_hold_the_end": {
+      "zone": "The Drowned Road",
+      "at": [
+        214,
+        122
+      ],
+      "radius": 5,
+      "level": 38,
+      "waves": [
+        [
+          "Drowned Levy",
+          "Drowned Levy"
+        ],
+        [
+          "Drowned Levy",
+          "Drowned Levy",
+          "Causeway Crocolisk"
+        ],
+        [
+          "Drowned Levy",
+          "Drowned Levy",
+          "Drowned Levy"
+        ]
+      ],
+      "where": "the end of the road, by the Last Watch",
+      "intro": "They come up out of the water in step. The one on the left's got a drum, and there's a crab in it.",
+      "between": [
+        "\"That's Corporal Hobb,\" says Wyll. \"He owed me money.\" He hits him with a pike.",
+        "\"Stand,\" says Wyll, and his voice goes. \"Stand, damn you, it's only the lads.\""
+      ],
+      "won": "The last of them stops, with his foot in the air. He looks at Wyll's stripes, and he salutes. Then he lies down in the road like a man who's come off shift.",
+      "objective": "dwm_hold_the_end"
+    },
+    "dwm_wake_the_nest": {
+      "zone": "The Wyrmbog",
+      "at": [
+        36,
+        84
+      ],
+      "radius": 5,
+      "level": 42,
+      "waves": [
+        [
+          "Cinderfen Whelp",
+          "Cinderfen Whelp"
+        ],
+        [
+          "Cinderfen Whelp",
+          "Cinderfen Whelp",
+          "Rake-Born Drakonid"
+        ]
+      ],
+      "where": "the eggs on the Emberfoot",
+      "intro": "Vizzik was right about the four seconds. He was wrong about what happens in them.",
+      "between": [
+        "\"That's the babysitter,\" shouts Vizzik, from a very long way away."
+      ],
+      "won": "There's one egg that hasn't gone off. It's warm, and somebody inside it's tapping.",
+      "objective": "dwm_wake_the_nest"
+    },
+    "dwm_salvage_rights": {
+      "zone": "Where Theramore Was",
+      "at": [
+        42,
+        48
+      ],
+      "radius": 5,
+      "level": 41,
+      "waves": [
+        [
+          "Salvage Cutthroat",
+          "Salvage Cutthroat"
+        ],
+        [
+          "Salvage Cutthroat",
+          "Salvage Cutthroat",
+          "Salvage Cutthroat"
+        ]
+      ],
+      "where": "the wrecks on the Dreadmurk",
+      "intro": "\"It's nobody's,\" says the man with the sack. There's a child's shoe sticking out of the top. \"There isn't anybody for it to be.\"",
+      "between": [
+        "\"That was my brother,\" says somebody behind him. You're not sure if he means the man on the ground or the shoe."
+      ],
+      "won": "The sack's come open. It's all front-door numbers, and spoons.",
+      "objective": "dwm_salvage_rights"
     }
   }
 }

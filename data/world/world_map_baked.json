@@ -893,6 +893,12 @@
        "continent": "kalimdor"
       },
       {
+       "to": "The Drowned Road",
+       "x": 238,
+       "y": 156,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Central Barrens",
        "x": 130,
        "y": 2,
@@ -905,6 +911,117 @@
        "y": 2,
        "continent": "kalimdor",
        "via": "Camp Taurajo"
+      }
+     ]
+    },
+    "The Drowned Road": {
+     "w": 232,
+     "h": 184,
+     "levels": [
+      36,
+      39
+     ],
+     "thumb": "the_drowned_road.png",
+     "ways": [
+      {
+       "to": "The Hag's Larder",
+       "x": 178,
+       "y": 24,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Southern Barrens",
+       "x": 4,
+       "y": 91,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Brackenwall Village",
+       "x": 44,
+       "y": 168,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Where Theramore Was",
+       "x": 228,
+       "y": 119,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Where Theramore Was": {
+     "w": 232,
+     "h": 212,
+     "levels": [
+      39,
+      42
+     ],
+     "thumb": "where_theramore_was.png",
+     "ways": [
+      {
+       "to": "The Foundations",
+       "x": 128,
+       "y": 150,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Drowned Road",
+       "x": 4,
+       "y": 99,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Wyrmbog",
+       "x": 64,
+       "y": 206,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "The Wyrmbog": {
+     "w": 232,
+     "h": 180,
+     "levels": [
+      41,
+      44
+     ],
+     "thumb": "the_wyrmbog.png",
+     "ways": [
+      {
+       "to": "The Emberden",
+       "x": 18,
+       "y": 78,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Where Theramore Was",
+       "x": 64,
+       "y": 6,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Brackenwall Village": {
+     "w": 140,
+     "h": 124,
+     "levels": [
+      36,
+      39
+     ],
+     "thumb": "brackenwall_village.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Drowned Road",
+       "x": 70,
+       "y": 8,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -5891,6 +6008,12 @@
    "y": 122,
    "continent": "kalimdor"
   },
+  "The Hag's Larder": {
+   "zone": "The Drowned Road",
+   "x": 178,
+   "y": 24,
+   "continent": "kalimdor"
+  },
   "The Hollow Bole": {
    "zone": "The Drydock Reach",
    "x": 14,
@@ -6443,6 +6566,12 @@
    "y": 52,
    "continent": "caelora"
   },
+  "The Emberden": {
+   "zone": "The Wyrmbog",
+   "x": 18,
+   "y": 78,
+   "continent": "kalimdor"
+  },
   "The Old Drag": {
    "zone": "Under the Drag",
    "x": 86,
@@ -6538,6 +6667,12 @@
    "x": 168,
    "y": 70,
    "continent": "eastern_kingdoms"
+  },
+  "The Foundations": {
+   "zone": "Where Theramore Was",
+   "x": 128,
+   "y": 150,
+   "continent": "kalimdor"
   },
   "Everlook": {
    "zone": "Winterspring East",
@@ -7143,6 +7278,18 @@
    "zone": "The Underbed",
    "x": 30,
    "y": 16,
+   "continent": "kalimdor"
+  },
+  "The Foundations: The Lock-Up": {
+   "zone": "Where Theramore Was",
+   "x": 128,
+   "y": 150,
+   "continent": "kalimdor"
+  },
+  "The Foundations: The Deep Moorings": {
+   "zone": "Where Theramore Was",
+   "x": 128,
+   "y": 150,
    "continent": "kalimdor"
   }
  }

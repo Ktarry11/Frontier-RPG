@@ -313,9 +313,9 @@ def raid_runs():
         lev = [n for n, d in cre.items() if d.get("raid_boss") and d.get("is_boss") and not d.get("raid") and not d.get("raid_page")]
         _RAIDS.append({"run": LEVIATHANS, "parts": [LEVIATHANS], "parent": "Under the sea", "levels": [60, 60],
                        "bosses": lev, "hidden": False, "kind": "raid"})
-        # a page of bosses who stand out in the open somewhere else: "raid_page" on the creature (the Caverns of Time's seven)
+        # a page of bosses who stand out in the open somewhere else: "raid_page" on the creature (the Unwound Hours' seven)
         for page in sorted({d["raid_page"] for d in cre.values() if d.get("raid_page")}):
-            _RAIDS.append({"run": page, "parts": [page], "parent": "The Caverns of Time", "levels": [60, 60],
+            _RAIDS.append({"run": page, "parts": [page], "parent": "The Unwound Hours", "levels": [60, 60],
                            "bosses": [n for n, d in cre.items() if d.get("raid_page") == page], "hidden": False, "kind": "raid"})
     return _RAIDS
 

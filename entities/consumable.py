@@ -65,7 +65,7 @@ def potion_description(c):
 
 
 def well_fed_seconds(consumable_id):
-    """How long a meal's buff lasts: half an hour, or what the meal itself says ("buff_duration": the Caverns of Time's last an hour)."""
+    """How long a meal's buff lasts: half an hour, or what the meal itself says ("buff_duration": the Unwound Hours' last an hour)."""
     from entities.consumable_manager import get_consumable_manager
     return (get_consumable_manager().consumables_db.get(consumable_id) or {}).get("buff_duration") or WELL_FED_SECONDS
 

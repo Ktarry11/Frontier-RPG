@@ -43,7 +43,7 @@ TOWN_REGION = {
     "flame_crest": "The East Steppes",
     "west_steppes": "The West Steppes",
     "coffer_ring": "The Coffer Ring",
-    # 24 Dec 2026: Silithus's and the Caverns of Time's, where everything outside the door is 55 to 60
+    # 24 Dec 2026: Silithus's and the Unwound Hours', where everything outside the door is 55 to 60
     "drowned_dunes": "The Red Court", "grown-over_city": "The Red Court", "last_open_shop": "The Red Court",
     "long_lodge": "The Red Court", "first_fire": "The Red Court",
     # A capital outfits people heading INTO the country around it, not people farming its own

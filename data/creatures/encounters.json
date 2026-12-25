@@ -16415,6 +16415,256 @@
           }
         }
       }
+    },
+    "The Drowned Road": {
+      "name": "The Drowned Road",
+      "open_zone": {
+        "name": "The Drowned Road",
+        "creatures": {
+          "Causeway Crocolisk": 4,
+          "Lantern Midges": 3,
+          "Withervine Choker": 3
+        }
+      },
+      "subzones": {
+        "The First Arch": {
+          "name": "The First Arch",
+          "creatures": {
+            "Causeway Crocolisk": 4,
+            "Lantern Midges": 4,
+            "The Toll Collector": 0
+          }
+        },
+        "Darkmist": {
+          "name": "Darkmist",
+          "creatures": {
+            "Darkmist Weaver": 6,
+            "Withervine Choker": 3
+          }
+        },
+        "The Bluefen": {
+          "name": "The Bluefen",
+          "creatures": {
+            "Bluefen Fisher": 5,
+            "Bluefen Tide-Talker": 3,
+            "Old Nine-Eggs": 0
+          }
+        },
+        "Witch Hill": {
+          "name": "Witch Hill",
+          "creatures": {
+            "Withervine Choker": 5,
+            "Lantern Midges": 3
+          }
+        },
+        "The Last Watch": {
+          "name": "The Last Watch",
+          "creatures": {
+            "Drowned Levy": 6,
+            "Causeway Crocolisk": 2
+          }
+        },
+        "Blackhoof Stand": {
+          "name": "Blackhoof Stand",
+          "creatures": {
+            "Drowned Levy": 4,
+            "Causeway Crocolisk": 3
+          }
+        },
+        "The Ogre Gate": {
+          "name": "The Ogre Gate",
+          "creatures": {
+            "Withervine Choker": 4,
+            "Causeway Crocolisk": 3
+          }
+        }
+      },
+      "caves": {
+        "The Hag's Larder": {
+          "name": "The Hag's Larder",
+          "creatures": {
+            "Pantry Spider": 4,
+            "Something in a Jar": 4,
+            "Grandmother Sedge": 0
+          }
+        }
+      }
+    },
+    "Where Theramore Was": {
+      "name": "Where Theramore Was",
+      "open_zone": {
+        "name": "Where Theramore Was",
+        "creatures": {
+          "Rimwater Makrura": 4,
+          "Gull-Eater Crab": 3,
+          "Rim Eel": 3
+        }
+      },
+      "subzones": {
+        "Evenwatch": {
+          "name": "Evenwatch",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Dreadmurk": {
+          "name": "The Dreadmurk",
+          "creatures": {
+            "Salvage Cutthroat": 5,
+            "Rim Eel": 3
+          }
+        },
+        "The Causeway's End": {
+          "name": "The Causeway's End",
+          "creatures": {
+            "Rimwater Makrura": 4,
+            "Rim Eel": 3
+          }
+        },
+        "The Rim": {
+          "name": "The Rim",
+          "creatures": {
+            "Somebody's Neighbor": 6,
+            "Rimwater Makrura": 2,
+            "Widow Current": 0
+          }
+        },
+        "Tidefury Flats": {
+          "name": "Tidefury Flats",
+          "creatures": {
+            "Tidefury Hydra": 5,
+            "Gull-Eater Crab": 3,
+            "The Pilot, Bringing Her In": 0
+          }
+        },
+        "Gull Rock": {
+          "name": "Gull Rock",
+          "creatures": {
+            "Gull-Eater Crab": 5
+          }
+        }
+      },
+      "caves": {
+        "The Foundations": {
+          "name": "The Foundations",
+          "creatures": {
+            "Cask Rat": 4,
+            "Cellar Militia": 4,
+            "Rat-Keeper": 4,
+            "Seconder of Motions": 4,
+            "Cooper Hask, Who Drinks With His Work": 0,
+            "Madam Speaker, Who Has the Floor": 0
+          }
+        },
+        "The Foundations: The Lock-Up": {
+          "name": "The Foundations: The Lock-Up",
+          "creatures": {
+            "Lifer": 4,
+            "Lock-Up Hound": 4,
+            "Trusty With a Club": 4,
+            "Warder on the Wrong Side": 4,
+            "Good Dog": 0,
+            "Prisoner Eleven": 0
+          }
+        },
+        "The Foundations: The Deep Moorings": {
+          "name": "The Foundations: The Deep Moorings",
+          "creatures": {
+            "Bilge Lurker": 4,
+            "Drowned Stevedore": 4,
+            "Mooring Crab": 4,
+            "Tide-Clerk": 4,
+            "The Bell Under the Harbor": 0,
+            "The Harbormaster, Still Signing Them In": 0,
+            "What Came Up the Chain": 0
+          }
+        }
+      }
+    },
+    "The Wyrmbog": {
+      "name": "The Wyrmbog",
+      "open_zone": {
+        "name": "The Wyrmbog",
+        "creatures": {
+          "Peat-Fire": 4,
+          "Ashfen Raptor": 3,
+          "Cinderfen Whelp": 3
+        }
+      },
+      "subzones": {
+        "The Singe": {
+          "name": "The Singe",
+          "creatures": {
+            "Cinderfen Whelp": 4,
+            "Peat-Fire": 4
+          }
+        },
+        "The Rake": {
+          "name": "The Rake",
+          "creatures": {
+            "Peat-Fire": 5,
+            "Rake-Born Drakonid": 3
+          }
+        },
+        "Stonemaul Hold": {
+          "name": "Stonemaul Hold",
+          "creatures": {
+            "Stonemaul Straggler": 6,
+            "Burnt Bog Lord": 2
+          }
+        },
+        "The Emberfoot": {
+          "name": "The Emberfoot",
+          "creatures": {
+            "Cinderfen Whelp": 6,
+            "Rake-Born Drakonid": 2
+          }
+        },
+        "The Ashfen": {
+          "name": "The Ashfen",
+          "creatures": {
+            "Ashfen Raptor": 6,
+            "Burnt Bog Lord": 2,
+            "The Thing Under the Peat": 0
+          }
+        },
+        "The Shut Den": {
+          "name": "The Shut Den",
+          "creatures": {
+            "Rake-Born Drakonid": 5,
+            "Burnt Bog Lord": 3,
+            "Smoulder, Who Never Grew": 0
+          }
+        }
+      },
+      "caves": {
+        "The Emberden": {
+          "name": "The Emberden",
+          "creatures": {
+            "Emberden Hatchling": 4,
+            "Nest-Warmer": 4,
+            "The Broody One": 0
+          }
+        }
+      }
+    },
+    "Brackenwall Village": {
+      "name": "Brackenwall Village",
+      "open_zone": {
+        "name": "Brackenwall Village",
+        "creatures": {}
+      },
+      "subzones": {
+        "The Gate": {
+          "name": "The Gate",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Long Table": {
+          "name": "The Long Table",
+          "safe": true,
+          "creatures": {}
+        }
+      }
     }
   }
 }

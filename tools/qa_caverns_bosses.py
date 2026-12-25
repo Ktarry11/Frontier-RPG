@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Caverns of Time's seven bosses (tools/build_caverns_bosses.py).
+"""The Unwound Hours' seven bosses (tools/build_caverns_bosses.py).
 
     SDL_VIDEODRIVER=dummy PYTHONPATH=. python3 tools/qa_caverns_bosses.py
 

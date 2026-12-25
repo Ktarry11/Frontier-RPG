@@ -31,7 +31,7 @@ ZONE_MIN_LEVEL = {
     "Tidelight": 60,
     "Lastglow": 60,
     'The White Reef': 60,
-    # the Caverns of Time (docs/caverns_of_time_brief.md)
+    # the Unwound Hours (docs/caverns_of_time_brief.md)
     "The Long Lodge": 60, "The Unnamed Shore": 60, "The Unfinished Hills": 60, "The Lantern Provinces": 60, "The Moon Road": 60, "The Quiet Azeroth": 60,
     "First Fire": 60, "Lanternwake": 60, "The Last Open Shop": 60, "The Stopped Sea": 60, "The Long Burning": 60, "The Grown-Over City": 60, "Under the Drag": 60, "The Red Court": 60,
     "The Makers' Yard": 60, "The Hour That Stuck": 60, "The Hour That Stuck: Half Past": 60, "The Hour That Stuck: One Minute To": 60, "The Festival House": 60,

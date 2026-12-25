@@ -44,7 +44,7 @@ _RISE, _HIGH = (72, 0.6, 18, 2.6), (75, 0.6, 18, 3.0)
 GOALS = {"The Lift-Warden": (69, 0.65, 17, 2.4), "Nahari, the Huntress Who Rises": (72, 0.5, 20, 2.6), "The Mourning Mother": (72, 0.5, 20, 2.6),
          "Neyani Gloomwalker, the Unbloomed": (72, 0.5, 20, 2.6), "Ixaveth, Mother of Hooks": (75, 0.55, 20, 3.0),
          "Cairne Bloodhoof, Unmade": (75, 0.5, 28, 3.0),
-         # the Caverns of Time's hardest (Kyle, 23 Dec 2026: "Morrigan champion can be the hardest boss")
+         # the Unwound Hours' hardest (Kyle, 23 Dec 2026: "Morrigan champion can be the hardest boss")
          "Morrigan's Champion": (75, 0.5, 24, 3.0),
          **{n: _RISE for n in ("The Hungering Pack", "Skorrag the Tanner", "Oroken, the Strung Shaman", "The Vision-Drinker", "The Choir of Elders",
                                "The Ancestor-Engine")},

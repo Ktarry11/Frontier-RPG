@@ -1,5 +1,5 @@
 """
-Callboard dailies, batch M: the far ages of the Caverns of Time (tools/callboard_content.py has the rules;
+Callboard dailies, batch M: the far ages of the Unwound Hours (tools/callboard_content.py has the rules;
 docs/caverns_of_time_brief.md). The Stopped Sea, the Long Burning, Old Orgrimmar (two maps on one page) and the Red Court.
 
 Who writes them is as in batch L. The Red Court's notices are written by people who are careful what they put on paper, so

@@ -1,5 +1,5 @@
 """
-Callboard dailies, batch L: the first three ages of the Caverns of Time (tools/callboard_content.py has the rules;
+Callboard dailies, batch L: the first three ages of the Unwound Hours (tools/callboard_content.py has the rules;
 docs/caverns_of_time_brief.md). An age is one page on the board, even where it's two maps deep.
 
 The posters are the Long Lodge's hunters, the towns' people, and folk from inside the ages who've handed a note to somebody

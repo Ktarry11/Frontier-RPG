@@ -65,7 +65,7 @@ PORTALS = {(60, 2): "Northern Tanaris", (176, 96): "Glittervein",
            # FOURTH PEG is a town of its own now (tools/handbuilt_fourth_peg.py; Kyle, 16 Nov 2026: "Lets make
            # Fourth Peg an ACTUAL town"). Its gate stands where the camp was, on the northeast flat.
            (140, 22): "Fourth Peg",
-           (26, 138): "The Long Lodge",               # the Stair down to the Caverns of Time (23 Dec 2026)
+           (26, 138): "The Long Lodge",               # the Stair down to the Unwound Hours (23 Dec 2026)
            (46, 157): "The Lakkari Basin"}      # down into Un'Goro Crater (21 Dec 2026)
 ARRIVALS = [(60, 8), (170, 96), (46, 153), (140, 24), (26, 143)]
 START = (60, 8)

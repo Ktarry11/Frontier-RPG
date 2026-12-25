@@ -7,6 +7,7 @@
     "The Stand-In": "hb_paper_crown_of_the_stand_in",
     "The Cuckoo, Who's Been Fed": "hb_wing_it_grew_on_the_way_down",
     "The Postmaster General": "hb_hat_with_nobody_in_it",
+    "The Harbormaster, Still Signing Them In": "hb_piece_of_the_drowned_bell",
     "The Marrowmaw": "hb_marrow_gnawed_bracers",
     "Hrimthal, the Bound Winter": "hb_bindings_of_the_bound_winter",
     "The Thunderwell's Heart": "hb_thunderwell_mantle",
@@ -6986,6 +6987,34 @@
       "heroic_only": "The Postmaster General",
       "bound": true
     },
+    "hb_piece_of_the_drowned_bell": {
+      "name": "Piece of the Drowned Bell",
+      "slot": "off_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 27,
+        "strength": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 21
+      },
+      "armor_value": 868,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "It's the piece that says who it was made for. If you're hit hard enough then the whole harbor hears about it.",
+      "identity": "tank",
+      "icon_id": "gear_epic_shield_off_the_drowned_bell",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 101,
+      "heroic_only": "The Harbormaster, Still Signing Them In",
+      "bound": true
+    },
     "hb_marrow_gnawed_bracers": {
       "name": "Marrow-Gnawed Bracers",
       "slot": "wrist",
@@ -8444,7 +8473,7 @@
       "sell_price": 18279,
       "flavor_text": "Durnholde's gate shield. The Baron's guard held the door with it for nine years.",
       "identity": "shield_tank",
-      "icon_id": "gear_inv_shield_02",
+      "icon_id": "gear_inv_shield_10",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,

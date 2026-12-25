@@ -280,7 +280,7 @@ MOONGLADE = {       # Moonglade: always twilight, fireflies, moonlight, and a sh
                {"layer": "sky_falling_star", "every": (60, 120), "dur": 2.2, "strength": 0.5}],
     "light": {"layer": "light_moonlight", "strength": 0.26, "breathe": 0.12},
 }
-LONG_LODGE = {      # the Caverns of Time's hub: a dark cavern lit by its own sand, and the bright grains go up, not down
+LONG_LODGE = {      # the Unwound Hours' hub: a dark cavern lit by its own sand, and the bright grains go up, not down
     "shade": {"layer": "shade_cave_vignette", "strength": 0.24},
     "weather": [{"layer": "atm_fireflies", "strength": 0.5, "floor": 0.3, "tile": 14, "speed": (1, -26)}],
     "glows": {"strength": 0.9},
@@ -613,6 +613,12 @@ UNDELIVERED = {
     "shade": {"layer": "shade_cloud_shadows", "strength": 0.16, "tile": 18, "drift": (4.0, 1.0)},
     "weather": [{"layer": "atm_ground_fog", "strength": 0.12, "floor": 0.05, "tile": 18, "speed": (9, 1), "parallax": 1.0}],
     "glows": {"strength": 0.7},
+}
+#: Dustwallow Marsh: low cloud, and mist off the water (24 Dec 2026)
+DUSTWALLOW = {
+    "shade": {"layer": "shade_cloud_shadows", "strength": 0.14, "tile": 20, "drift": (1.4, 0.5)},
+    "weather": [{"layer": "atm_ground_fog", "strength": 0.15, "floor": 0.05, "tile": 18, "speed": (3, 1), "parallax": 1.0}],
+    "glows": {"strength": 0.9},
 }
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():

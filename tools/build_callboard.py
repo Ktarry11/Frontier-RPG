@@ -75,7 +75,7 @@ BOARD_TOWNS = {
     "Marshal's Refuge": "rfg_innkeeper",
     # Silithus's hub (22 Dec 2026)
     "Cenarion Hold": "chd_innkeeper",
-    # the Caverns of Time (24 Dec 2026): the Long Lodge and the three towns on the way down
+    # the Unwound Hours (24 Dec 2026): the Long Lodge and the three towns on the way down
     "The Long Lodge": "cvl_innkeeper", "First Fire": "cft_innkeeper", "Lanternwake": "cln_innkeeper",
     "The Last Open Shop": "cos_innkeeper",
 }
@@ -226,7 +226,7 @@ ITEM_ICONS = {
     # Un'Goro Crater (tools/callboard_zones_j.py)
     "cb_fp_clean_slag": "forge_slag", "cb_fp_ash_ribs": "ash_pouch", "cb_fp_wasp_wing": "phantom_lace",
     "cb_us_bright_moss": "living_seed", "cb_us_name_plate": "brass_fitting", "cb_us_fresh_resin": "resin_sac",
-    # the Caverns of Time (tools/callboard_zones_l.py, callboard_zones_m.py)
+    # the Unwound Hours (tools/callboard_zones_l.py, callboard_zones_m.py)
     "cb_fm_smooth_clay": "resin_sac", "cb_fm_peach_dust": "vial_dust", "cb_fm_claw_bowl": "scale_red",
     "cb_nb_moth_fringe": "silk_spool", "cb_nb_lamp_oil": "sealed_jar", "cb_nb_blue_offcut": "cut_crystal",
     "cb_qa_crab_meat": "scale_pale", "cb_qa_safe_letter": "order_slips", "cb_qa_longtail_gland": "resin_sac",

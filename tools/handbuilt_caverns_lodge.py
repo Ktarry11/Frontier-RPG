@@ -1,5 +1,5 @@
 """
-Hand-built The Long Lodge (150x130), level 60: the hub of the Caverns of Time and the home of the Long Hunt
+Hand-built The Long Lodge (150x130), level 60: the hub of the Unwound Hours and the home of the Long Hunt
 (docs/caverns_of_time_brief.md, 23 Dec 2026).
 
 THE HALL AND THE SAND. A hunting hall as long as a street, with no roof on it, because there's nothing in here to keep out.

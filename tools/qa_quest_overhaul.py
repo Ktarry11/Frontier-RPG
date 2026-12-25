@@ -71,7 +71,7 @@ def main():
     early += [f"sea factions: {x}" for x in _in_own_process("qa_sea_factions")]
     # the leviathans, raid level, and the sea's extra rares (tools/qa_leviathans.py)
     early += [f"leviathans: {x}" for x in _in_own_process("qa_leviathans")]
-    # the Caverns of Time's seven, the same way (tools/qa_caverns_bosses.py)
+    # the Unwound Hours' seven, the same way (tools/qa_caverns_bosses.py)
     early += [f"caverns bosses: {x}" for x in _in_own_process("qa_caverns_bosses")]
     # a body type nobody's written crashes the fight as it starts (24 Dec 2026: eight demons in the Long Burning)
     from entities.monster import get_templates as _gt

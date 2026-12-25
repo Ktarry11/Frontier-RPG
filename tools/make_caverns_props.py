@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Caverns of Time's props made out of ours: the Red Court's houses, trees and fountains in its own colours (Kyle: tinting old
+"""The Unwound Hours' props made out of ours: the Red Court's houses, trees and fountains in its own colours (Kyle: tinting old
 art is fine). Kyle's sheets CP3 and CB1 take their places when they're cut. Writes assets/tiles/caverns/props/cv_*.png.
 
     PYTHONPATH=. python3 tools/make_caverns_props.py

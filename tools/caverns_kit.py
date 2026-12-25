@@ -1,5 +1,5 @@
 """
-What the Caverns of Time's outside maps share (docs/caverns_of_time_brief.md, 23 Dec 2026): each age's trees and ground,
+What the Unwound Hours' outside maps share (docs/caverns_of_time_brief.md, 23 Dec 2026): each age's trees and ground,
 the clutter on it, and the layout steps, which are Un'Goro's (tools/ungoro_kit.build).
 
 ART: old art first, and Kyle's sheets CT1-CX2 (docs/caverns_art_prompts.md) go in over it as they come. `have(name)` says
@@ -11,7 +11,7 @@ from tools import ungoro_kit as K
 
 ROOT = Path(__file__).resolve().parent.parent
 T = K.T
-REGION = "The Caverns of Time"
+REGION = "The Unwound Hours"
 CV = T + "caverns/props/"                 # sheets CP1-CP3, when they're cut
 MG = T + "moonglade/props/"
 MU = T + "mulgore/props/"

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Long Hunt: the Caverns of Time's faction, Oryon's hunters in the Long Lodge, with its quartermaster, shelf, supply,
+"""The Long Hunt: the Unwound Hours' faction, Oryon's hunters in the Long Lodge, with its quartermaster, shelf, supply,
 tabard and dailies. Idempotent.
 
     PYTHONPATH=. python3 tools/build_long_hunt_shelf.py          # then tools/build_sea_exalted.py, for the 76 epics

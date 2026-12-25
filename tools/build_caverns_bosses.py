@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Caverns of Time's seven raid-like bosses: item level 75, one an age, once a week each. Idempotent.
+"""The Unwound Hours' seven raid-like bosses: item level 75, one an age, once a week each. Idempotent.
 
     SDL_VIDEODRIVER=dummy PYTHONPATH=. python3 tools/build_caverns_bosses.py
 
@@ -154,7 +154,7 @@ def build_loot():
     import tools.build_sea_exalted  # noqa: F401  (its lines for jewellery)
     from tools.reward_icons import own_icon
     ta, tw = GZ._templates()
-    out = {"_notes": "The Caverns of Time's seven bosses (tools/build_caverns_bosses.py, tools/caverns_boss_loot.py): three of eleven a kill, every piece epic at "
+    out = {"_notes": "The Unwound Hours' seven bosses (tools/build_caverns_bosses.py, tools/caverns_boss_loot.py): three of eleven a kill, every piece epic at "
                      "item level 75 and made by hand."}
     from tools.build_fallen_bluff_loot import LINES
     taken = {_stats(i): i["name"] for p in (ROOT / "data/loot").glob("*.json") if p != OUT
@@ -226,7 +226,7 @@ def main():
         quests.append({"quest_id": qid, "title": title, "giver_npc_id": giver, "turn_in_npc_id": giver, "zone": zone_key(zone), "level_min": 60, "level_max": 60, "description": desc,
                        "objectives": [{"type": "fight", "target": fid, "count": 1, "label": f"Face {b} at {where}"}], "accept_text": acc, "turn_in_text": done, "requires_quests": [after],
                        "repeatable": True, "reward_gold": 30 * G, "reward_exp": 0, "elite": True, "faction_daily": {"faction": FACTION, "giver": giver, "kind": "age", "weekly": True}})
-    save(QUESTS, {"_about": "The Caverns of Time's seven weekly fights (tools/build_caverns_bosses.py).", "quests": quests})
+    save(QUESTS, {"_about": "The Unwound Hours' seven weekly fights (tools/build_caverns_bosses.py).", "quests": quests})
     fac = load(ROOT / "data/factions/factions.json")
     for qid in WEEKLIES:
         fac["factions"][FACTION]["quest_rep"].setdefault("capstones", {})[qid] = REP

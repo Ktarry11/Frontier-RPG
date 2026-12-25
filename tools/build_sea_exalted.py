@@ -89,7 +89,7 @@ NEW = {
                 "Your damaging spells have a 16% chance to send the Little Light after the enemy for 4 turns of Arcane damage. Can't happen again for "
                 "4 turns."))),
     ],
-    # the Caverns of Time (23 Dec 2026): everything here belonged to a hunter out of some year or other
+    # the Unwound Hours (23 Dec 2026): everything here belonged to a hunter out of some year or other
     "the_long_hunt": [
         ("lhx_wrong_year_choker", "lh_late_camp", 260, ("Choker From the Wrong Year", "neck", "accessory", "any_apcrit",
             "Rekka traded it for a spoon. She says that everybody'll be wearing them.", N)),

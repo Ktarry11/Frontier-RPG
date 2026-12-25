@@ -32,6 +32,16 @@ ZONES = {
                ("Arathi West", (100, 48), (100, 51), "cave_entrances/ent_gate_tollgate", (7, 7), "The Long Address", (214, 93)),
                ("The Undelivered", (112, 144), (112, 147), "cave_entrances/ent_gate_tollgate", (7, 7), "The Long Address", (10, 85))],
         biome="mythical_forest", backgrounds={"The Undelivered": "cb_orrery_gardens", "The Long Address": "cb_orrery_gardens", "The Dead Letter Office": "cb_athenaeum_sealed_wing", "The Inkwell": "dw_depths"}, effects="UNDELIVERED"),
+    # a real place, for once, and the only one of these that isn't homebrew from top to bottom (docs/dustwallow_brief.md)
+    "Dustwallow Marsh": dict(
+        open={"The Drowned Road": "handbuilt_home_dustwallow_road", "Where Theramore Was": "handbuilt_home_dustwallow_rim", "The Wyrmbog": "handbuilt_home_dustwallow_wyrmbog", "Brackenwall Village": "handbuilt_home_brackenwall"},
+        deeps="handbuilt_home_dustwallow_deeps", dungeon=("The Foundations", "The Foundations: The Lock-Up", "The Foundations: The Deep Moorings"),
+        doors=[("Southern Barrens", (238, 156), (238, 159), "cave_entrances/ent_town_tauren_totems", (7, 7), "The Drowned Road", (11, 92)),
+               ("The Drowned Road", (44, 168), (44, 158), "", (1, 1), "Brackenwall Village", (70, 15)),
+               ("The Drowned Road", (228, 119), (221, 120), "", (1, 1), "Where Theramore Was", (11, 100)),
+               ("Where Theramore Was", (64, 206), (64, 195), "", (1, 1), "The Wyrmbog", (64, 13))],
+        biome="swamp", backgrounds={"The Drowned Road": "wl_bayou", "Where Theramore Was": "cb_wrack_shore", "The Wyrmbog": "bs_burn_line", "Brackenwall Village": "wl_bayou", "The Foundations": "cb_undercroft",
+                     "The Foundations: The Lock-Up": "cb_levy_vaults", "The Foundations: The Deep Moorings": "cb_cistern_grotto", "The Hag's Larder": "wl_bayou", "The Emberden": "bs_egg_cave"}, effects="DUSTWALLOW"),
 }
 
 
@@ -68,11 +78,27 @@ def links():
                     out += [(mod.NAME, x, y, to, d[2][0], d[2][1] - 2), (to, *d[1], mod.NAME, *d[6])]
         d = deeps(z)
         for f in d.FLOORS if d else ():
+            if f in getattr(d, "BELOW", {}):                    # a floor under a floor: its way in is a hole in the one above
+                up, (hx, hy), (lx, ly) = d.BELOW[f]
+                out += [(up, hx, hy, f, d.START[f][0], d.START[f][1] - 2), (f, *d.DOOR[f], up, lx, ly - 2)]
+                for ex in d.PLANS[f].get("more_doors") or ():
+                    if ex not in [b[1] for b in d.BELOW.values() if b[0] == f]:
+                        out.append((f, *ex, d.REGION[f], *_way_out(z, d, f)))
+                continue
             door, back = d.OUTSIDE[f], _mod(z["open"][d.REGION[f]]).DOORS[d.OUTSIDE[f]][1]
             out += [(d.REGION[f], *door, f, d.START[f][0], d.START[f][1] - 2), (f, *d.DOOR[f], d.REGION[f], back[0], back[1] - 2)]
             for ex in d.PLANS[f].get("more_doors") or ():
-                out.append((f, *ex, d.REGION[f], back[0], back[1] - 2))
+                if ex not in [b[1] for b in getattr(d, "BELOW", {}).values() if b[0] == f]:
+                    out.append((f, *ex, d.REGION[f], back[0], back[1] - 2))
     return out
+
+
+def _way_out(z, d, f):
+    """Where the fast way out of a deep floor puts you: in front of the dungeon's own door."""
+    while f in d.BELOW:
+        f = d.BELOW[f][0]
+    x, y = _mod(z["open"][d.REGION[f]]).DOORS[d.OUTSIDE[f]][1]
+    return x, y - 2
 
 
 def install_doors(zones):
@@ -81,6 +107,8 @@ def install_doors(zones):
         for old, (x, y), _land, art, (w, h), new, _to in z["doors"]:
             tm = zones.get(old)
             if tm is None or any(lm.get("homebrew") == new for lm in tm.landmarks):
+                continue
+            if not art:                                         # both maps are ours, and this one's drawn its own way out
                 continue
             tm.set_tile(x, y, "portal", "interaction")
             tm.collision_layer[y][x] = None
@@ -96,4 +124,4 @@ def backgrounds():
 
 
 def dungeons():
-    return {n for z in ZONES.values() for n in z["dungeon"]}
+    return [n for z in ZONES.values() for n in z["dungeon"]]          # a dungeon's floors in the order you go down them

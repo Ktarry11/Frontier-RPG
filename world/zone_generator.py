@@ -977,7 +977,7 @@ def _build_all_zones():
         zones[_floor] = _map(_floor, lambda: dmyth.generate_floor(_floor))
     from world.homebrew_zones import maps as _homebrew        # the homebrew levelling zones, their dungeons and caves (24 Dec 2026)
     zones.update(_homebrew(_map))
-    from tools import handbuilt_caverns_deeps as dcvd        # the Caverns of Time's five dungeons, heroic only, item level 69 (24 Dec 2026)
+    from tools import handbuilt_caverns_deeps as dcvd        # the Unwound Hours' five dungeons, heroic only, item level 69 (24 Dec 2026)
     for _floor in dcvd.FLOORS:
         zones[_floor] = _map(_floor, lambda: dcvd.generate_floor(_floor))
     from tools import handbuilt_sea_dungeons as dseadg       # the sea's five dungeons, heroic only, item level 69

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Caverns of Time's people: the Long Lodge, and everybody standing about in the ages behind its doors. Idempotent.
+"""The Unwound Hours' people: the Long Lodge, and everybody standing about in the ages behind its doors. Idempotent.
 
     PYTHONPATH=. python3 tools/build_long_lodge.py
 

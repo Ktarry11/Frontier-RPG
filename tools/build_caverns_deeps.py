@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Caverns of Time's five heroic-only dungeons: creatures, kits, encounter tables, levels, loot and the Atlas's lore. Idempotent.
+"""The Unwound Hours' five heroic-only dungeons: creatures, kits, encounter tables, levels, loot and the Atlas's lore. Idempotent.
 
     PYTHONPATH=. python3 tools/build_caverns_deeps.py
 
@@ -124,7 +124,7 @@ def main():
     from tools import build_silithus_content as SI
     SI.SPRITE_HEAD, SI.SPRITE_FOOT = HEAD, FOOT
     SI.write_sprite_rules({n: (None,) * 4 + (r[2],) for n, r in ros.items()})
-    S.LOOT.write_text(json.dumps({"_notes": "Boss loot for the Caverns of Time's five heroic-only dungeons: two of a boss's four a kill, item level 69 (tools/build_caverns_deeps.py).", **loot},
+    S.LOOT.write_text(json.dumps({"_notes": "Boss loot for the Unwound Hours' five heroic-only dungeons: two of a boss's four a kill, item level 69 (tools/build_caverns_deeps.py).", **loot},
                                  indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     S.write_lore()
     import subprocess

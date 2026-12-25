@@ -36,7 +36,7 @@ SPECIAL_ITEM_LEVEL = {"skull": 68, "frontier": 69}
 #: back the same market day picks its run up again rather than being turned away.
 HEROIC_ONLY = {"The Drowned Fleet": 69, "The Tide-Spire": 69, "The Coral Throne": 69, "The Black Chimneys": 69,
                "The Drowned Lantern": 69,
-               # the Caverns of Time's five (Kyle, 23 Dec 2026: "Ilvl 69 Dungeons")
+               # the Unwound Hours' five (Kyle, 23 Dec 2026: "Ilvl 69 Dungeons")
                "The Makers' Yard": 69, "The Hour That Stuck": 69, "The Hour That Stuck: Half Past": 69, "The Hour That Stuck: One Minute To": 69,
                "The Festival House": 69, "The Ninth Generation": 69, "The Old Drag": 69, "The Old Drag: The First Camp": 69,
                # the Hollow Below, under Desolace's Bone Fields: three layers, one dungeon (20 Dec 2026)

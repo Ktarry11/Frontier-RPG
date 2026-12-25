@@ -1,5 +1,5 @@
 """
-Hand-built: the Caverns of Time's five dungeons (docs/caverns_of_time_brief.md). Level 60, heroic only, item level 69, seven bosses each.
+Hand-built: the Unwound Hours' five dungeons (docs/caverns_of_time_brief.md). Level 60, heroic only, item level 69, seven bosses each.
 
 THE MAKERS' YARD (220x200), in the Unfinished Hills. Whoever made the animals has gone home for the day. The place is one hand pressed into the clay: a
 wrist, a palm and five fingers, and every fingertip is a bench where somebody was trying something. There are two ways round at the tips.

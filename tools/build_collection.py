@@ -742,7 +742,7 @@ EXALTED_MOUNTS = (
     # Silithus (22 Dec 2026), off sheet SI1
     ("the_unjoined", "unjoined_own_camel", "Somebody's Own Camel",
      "A white-blanketed road camel. One of the Unjoined bought it with its own money, and then found out about presents."),
-    # the Caverns of Time (23 Dec 2026): the stag that Aravel followed, the Lumen Stag's figure in smoke
+    # the Unwound Hours (23 Dec 2026): the stag that Aravel followed, the Lumen Stag's figure in smoke
     ("the_long_hunt", "long_hunt_smoke_stag", "Stag the Colour of Smoke",
      "Aravel Nightrunner followed it out of his own supper ten thousand years ago. It's stopped running, and it's standing by the door."),
     ("the_unclaimed", "freewater_oryx", "Freewater Oryx",
