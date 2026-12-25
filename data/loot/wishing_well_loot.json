@@ -1,0 +1,813 @@
+{
+  "_notes": "The Falling Star's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/wishing_well_data.py.",
+  "The Wish for a Million Gold": [
+    {
+      "name": "Front Door of the Big House",
+      "slot": "chest",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 204,
+      "stat_template": "str_physical",
+      "item_id": "wsh_front_door_of_the_big_house"
+    },
+    {
+      "name": "Brick With Money In It",
+      "slot": "main_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "parry_rating": 5
+      },
+      "weapon_damage_min": 50,
+      "weapon_damage_max": 68,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "wsh_brick_with_money_in_it"
+    },
+    {
+      "name": "Money Belt, Bulging",
+      "slot": "waist",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 59,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_money_belt,_bulging"
+    },
+    {
+      "name": "Gold Piece in the Middle",
+      "slot": "ring",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "wsh_gold_piece_in_the_middle"
+    }
+  ],
+  "Longshanks Grubb": [
+    {
+      "name": "Bottom Rung",
+      "slot": "two_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "attack_power": 24
+      },
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 92,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_bottom_rung"
+    },
+    {
+      "name": "Boots for Going Up Things",
+      "slot": "feet",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 59,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_boots_for_going_up_things"
+    },
+    {
+      "name": "Grubb's Wide Hat",
+      "slot": "head",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 115,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wsh_grubbs_wide_hat"
+    },
+    {
+      "name": "Hope in a Bottle, Stoppered",
+      "slot": "neck",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 11,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "wsh_hope_in_a_bottle,_stoppered"
+    }
+  ],
+  "The Wish That Everybody'd Be Quiet": [
+    {
+      "name": "Iron Gloves of the Wet Weekend",
+      "slot": "hands",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 152,
+      "stat_template": "str_physical",
+      "item_id": "wsh_iron_gloves_of_the_wet_weekend"
+    },
+    {
+      "name": "Hood That Shuts It Out",
+      "slot": "head",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 38,
+      "stat_template": "int_caster",
+      "item_id": "wsh_hood_that_shuts_it_out"
+    },
+    {
+      "name": "Shush, Two-Handed",
+      "slot": "two_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "defense_rating": 17,
+        "dodge_rating": 11
+      },
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "wsh_shush,_two_handed"
+    },
+    {
+      "name": "Ten Minutes to Yourself",
+      "slot": "ring",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 11
+      },
+      "stat_template": "spi_healer",
+      "item_id": "wsh_ten_minutes_to_yourself"
+    }
+  ],
+  "The First Star Tonight": [
+    {
+      "name": "First One Out Tonight",
+      "slot": "ranged",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "weapon_damage_min": 45,
+      "weapon_damage_max": 61,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "wsh_first_one_out_tonight"
+    },
+    {
+      "name": "Evening Shawl of the First One Out",
+      "slot": "back",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 12,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 28,
+      "stat_template": "spi_healer",
+      "item_id": "wsh_evening_shawl_of_the_first_one_out"
+    },
+    {
+      "name": "Star-Lit Hauberk",
+      "slot": "chest",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 6,
+        "haste": 5
+      },
+      "armor_type": "mail",
+      "armor_value": 147,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_star_lit_hauberk"
+    },
+    {
+      "name": "Seen It First",
+      "slot": "neck",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "stat_template": "str_physical",
+      "item_id": "wsh_seen_it_first"
+    }
+  ],
+  "What They Had Instead of a Pony": [
+    {
+      "name": "Very Big Pink Ribbon",
+      "slot": "waist",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 29,
+      "stat_template": "spi_healer",
+      "item_id": "wsh_very_big_pink_ribbon"
+    },
+    {
+      "name": "Tusk, Never Asked For",
+      "slot": "main_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "parry_rating": 5
+      },
+      "weapon_damage_min": 50,
+      "weapon_damage_max": 68,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "wsh_tusk,_never_asked_for"
+    },
+    {
+      "name": "Woolly Shoulders",
+      "slot": "shoulder",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 72,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_woolly_shoulders"
+    },
+    {
+      "name": "Garden Gate Greaves",
+      "slot": "legs",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 204,
+      "stat_template": "str_physical",
+      "item_id": "wsh_garden_gate_greaves"
+    }
+  ],
+  "The Small Print": [
+    {
+      "name": "Clause Nineteen, Rolled Up Tight",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 3
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "wsh_clause_nineteen,_rolled_up_tight"
+    },
+    {
+      "name": "Robe of Subject to Change",
+      "slot": "chest",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "int_caster",
+      "item_id": "wsh_robe_of_subject_to_change"
+    },
+    {
+      "name": "Clerk's Sharp Cuffs",
+      "slot": "wrist",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 98,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_clerks_sharp_cuffs"
+    },
+    {
+      "name": "Ink-Black Leggings",
+      "slot": "legs",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 11,
+        "agility": 7
+      },
+      "secondary_stats": {
+        "dodge_rating": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 88,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_ink_black_leggings",
+      "identity": "bear",
+      "spread_role": "tank"
+    }
+  ],
+  "The Wish to Be Left Alone": [
+    {
+      "name": "Lid, From the Inside",
+      "slot": "off_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 275,
+      "block_value": 32,
+      "stat_template": "str_physical",
+      "item_id": "wsh_lid,_from_the_inside",
+      "secondary_stats": {
+        "dodge_rating": 6
+      }
+    },
+    {
+      "name": "Covers, Pulled Up",
+      "slot": "back",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 27,
+      "stat_template": "spi_healer",
+      "item_id": "wsh_covers,_pulled_up"
+    },
+    {
+      "name": "Do Not Disturb",
+      "slot": "head",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 179,
+      "stat_template": "str_physical",
+      "item_id": "wsh_do_not_disturb"
+    },
+    {
+      "name": "Bolt Off the Bedroom Door",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_bolt_off_the_bedroom_door"
+    }
+  ],
+  "The Wish With No Penny": [
+    {
+      "name": "Whose Turn It Is",
+      "slot": "two_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 41,
+        "mp5": 3
+      },
+      "weapon_damage_min": 29,
+      "weapon_damage_max": 39,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "wsh_whose_turn_it_is"
+    },
+    {
+      "name": "Four Hundred People's Breastplate",
+      "slot": "chest",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 220,
+      "stat_template": "str_physical",
+      "item_id": "wsh_four_hundred_peoples_breastplate"
+    },
+    {
+      "name": "Mantle of Nobody in Particular",
+      "slot": "shoulder",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 124,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wsh_mantle_of_nobody_in_particular"
+    },
+    {
+      "name": "Bow That Never Let Go",
+      "slot": "ranged",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "weapon_damage_min": 45,
+      "weapon_damage_max": 61,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_bow_that_never_let_go"
+    }
+  ],
+  "The Breath That Blew It": [
+    {
+      "name": "One Long Puff",
+      "slot": "two_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 29,
+        "crit_chance_spell": 8
+      },
+      "weapon_damage_min": 29,
+      "weapon_damage_max": 39,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "wsh_one_long_puff"
+    },
+    {
+      "name": "Cheeks, Filled",
+      "slot": "head",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 77,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_cheeks,_filled"
+    },
+    {
+      "name": "Slippers of Seven O'Clock",
+      "slot": "feet",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 31,
+      "stat_template": "spi_healer",
+      "item_id": "wsh_slippers_of_seven_oclock"
+    },
+    {
+      "name": "Stalk-Green Greaves",
+      "slot": "legs",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 220,
+      "stat_template": "str_physical",
+      "item_id": "wsh_stalk_green_greaves"
+    }
+  ],
+  "The Frog, Not a Prince": [
+    {
+      "name": "Coronet of the Bucket",
+      "slot": "head",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 16,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 34,
+      "stat_template": "spi_healer",
+      "item_id": "wsh_coronet_of_the_bucket"
+    },
+    {
+      "name": "Webbed Gauntlets",
+      "slot": "hands",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 90,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_webbed_gauntlets"
+    },
+    {
+      "name": "Royal Lily Pad",
+      "slot": "off_hand",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 255,
+      "block_value": 29,
+      "stat_template": "str_int_hybrid",
+      "item_id": "wsh_royal_lily_pad",
+      "secondary_stats": {
+        "defense_rating": 7
+      }
+    },
+    {
+      "name": "Ring for Whoever Kisses Him",
+      "slot": "ring",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "agility": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "stat_template": "agi_physical",
+      "item_id": "wsh_ring_for_whoever_kisses_him"
+    }
+  ],
+  "The Candle That Won't Go Out": [
+    {
+      "name": "Hundred-Year Wick",
+      "slot": "ranged",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 3
+      },
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 59,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "wsh_hundred_year_wick"
+    },
+    {
+      "name": "Icing-Stiff Boots",
+      "slot": "feet",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 147,
+      "stat_template": "str_physical",
+      "item_id": "wsh_icing_stiff_boots"
+    },
+    {
+      "name": "Cake Knife, Used Once",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "wsh_cake_knife,_used_once"
+    },
+    {
+      "name": "Sash That Says It's Your Birthday",
+      "slot": "waist",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 30,
+      "stat_template": "spi_healer",
+      "item_id": "wsh_sash_that_says_its_your_birthday"
+    }
+  ]
+}

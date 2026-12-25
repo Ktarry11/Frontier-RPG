@@ -8,7 +8,7 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 
 | | Heroic | Mythic 1 |
 |---|---|---|
-| Where | every dungeon | forty: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse; then Stromgarde Keep, the Widow's Lair, the Plume's Throat, the Black Ordu, Stratholme (the Scarlet side), Ambermill Tower, Vorgrun Hall's Frozen Deep, Maraudon's Earth Song Falls; then the Lapidary, the Dead Letter Office, the Eldest Sequoia, the Foundations, the Scarlet Library, the Oubliette, Dire Maul's Capital Gardens, Khaz Varun; then the Drover's Boot, the Scarlet Armory, the Slipways, Maraudon's Wicked Grotto, the Cabinet of Stars, the Mother Vein, the Exclusion Zone, Hearthglen |
+| Where | every dungeon | forty-eight: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse; then Stromgarde Keep, the Widow's Lair, the Plume's Throat, the Black Ordu, Stratholme (the Scarlet side), Ambermill Tower, Vorgrun Hall's Frozen Deep, Maraudon's Earth Song Falls; then the Lapidary, the Dead Letter Office, the Eldest Sequoia, the Foundations, the Scarlet Library, the Oubliette, Dire Maul's Capital Gardens, Khaz Varun; then the Drover's Boot, the Scarlet Armory, the Slipways, Maraudon's Wicked Grotto, the Cabinet of Stars, the Mother Vein, the Exclusion Zone, Hearthglen; then the House That Stayed, the Office of Tomorrow's Weather, the Clutch, Jaedenar, the Marrow Shaft, Stratholme (the Service Entrance), Grom's Rest, the First Cup |
 | Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
 | How often | once a market day | once a market day, counted apart from the heroic |
 | Bosses drop | item level 66 to 69, blue | item level 73, all epic, and the card says **Mythic** in bold green |
@@ -64,6 +64,14 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Mother Vein | a wall that says 'Don't Knock' | The Other Miner, a pick | The Canary, Still Singing; The One Digging the Other Way |
 | The Exclusion Zone | a door that isn't on the plans | The Fourth Reactor, the sign on its own door | The Night Shift, Clocking On; Half a Life |
 | Hearthglen | a chapel gate on the latch | The Vigil, a candle | The Verger, Who Snuffs Them; The Light They Left On |
+| The House That Stayed | the kettle's been moved off the hob | The Good Kettle | The Hob, On All Winter; The Whistle, Building Up to It |
+| The Office of Tomorrow's Weather | somebody's opened one indoors | The Umbrella Stand | The Doorman, Dripping; The Storm They Filed Away |
+| The Clutch | the sixth egg | Sunny Side, a frying pan | The Short-Order Cook; What Would Have Been the Fifth |
+| Jaedenar | a circle in red | The One They Got Wrong, a summoning star with six points | The Apprentice Who Drew It; The One Who Came Instead |
+| The Marrow Shaft | a bone that's been picked clean | The Wishbone | The Gnawer Who Won't Let Go; The Wish, Nearly Yours |
+| Stratholme: Service Entrance | a key under the mat | The Latchkey | The Lodger, Home Late; The Landlady of Stratholme |
+| Grom's Rest | the hole that the axe made | Where It Landed, an axe in the ground | The One Who Can't Lift It; The Blow That's Still Falling |
+| The First Cup | the lip of the cup | The Last Drop, and its ripple | The Toastmaster, Glass Raised; The Last Drop, Hanging On |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The

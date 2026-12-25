@@ -88,12 +88,14 @@ def _load():
     from combat.encounters import long_shadow  # noqa: F401  (the Drover's Boot, the Dropped Crook and the Cowbell)
     from combat.encounters import wandering_wood  # noqa: F401  (the House That Stayed, the Hollow Log and the Nest)
     from combat.encounters import standing_sea  # noqa: F401  (the Big One, the Big Drum and the Squeezebox)
+    from combat.encounters import wishing_well  # noqa: F401  (the Dandelion, the Bucket and the Birthday)
     from combat.encounters import underbed  # noqa: F401  (the Pumphouse and the Long Drop)
     from combat.encounters import mythic_wings  # noqa: F401  (the eight wings that only open on a mythic run)
     from combat.encounters import mythic_wings_2  # noqa: F401  (and the second eight)
     from combat.encounters import mythic_wings_3  # noqa: F401  (and the third)
     from combat.encounters import mythic_wings_4  # noqa: F401  (and the fourth)
     from combat.encounters import mythic_wings_5  # noqa: F401  (and the fifth)
+    from combat.encounters import mythic_wings_6  # noqa: F401  (and the sixth)
 
 
 def scripted(name):

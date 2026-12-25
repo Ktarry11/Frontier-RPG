@@ -5599,7 +5599,7 @@
       "facing": "down"
     },
     {
-      "npc_id": "stw_doctor",
+      "npc_id": "wav_doctor",
       "name": "Dr. Amara Diallo",
       "zone": "standing_sea",
       "x": 176,
@@ -9080,8 +9080,8 @@
       "npc_id": "mailbox_stw_innkeeper",
       "name": "Mailbox",
       "zone": "steamwheedle_port",
-      "x": 101,
-      "y": 103,
+      "x": 62,
+      "y": 46,
       "greeting": "The inn's mailbox. Innkeeper Mirabel Sump sorts the letters, parcels and whatever the auction house owes you.",
       "facing": "down",
       "race": "goblin",
@@ -49503,7 +49503,7 @@
       "appearance_variant": 52
     },
     {
-      "npc_id": "stw_fiddle",
+      "npc_id": "wav_fiddle",
       "name": "Elspeth Rook",
       "zone": "under_the_wave",
       "x": 108,
@@ -49515,7 +49515,7 @@
       "facing": "down"
     },
     {
-      "npc_id": "stw_squeeze",
+      "npc_id": "wav_squeeze",
       "name": "Barnaby Wick",
       "zone": "under_the_wave",
       "x": 97,
@@ -49527,7 +49527,7 @@
       "facing": "right"
     },
     {
-      "npc_id": "stw_tikk",
+      "npc_id": "wav_tikk",
       "name": "Tikk on the Spoons",
       "zone": "under_the_wave",
       "x": 114,
@@ -49539,7 +49539,7 @@
       "facing": "up"
     },
     {
-      "npc_id": "stw_mayor",
+      "npc_id": "wav_mayor",
       "name": "Mayor Hortense Dray",
       "zone": "under_the_wave",
       "x": 101,
@@ -49551,7 +49551,7 @@
       "facing": "right"
     },
     {
-      "npc_id": "stw_cook",
+      "npc_id": "wav_cook",
       "name": "Wilhelmina Bass",
       "zone": "under_the_wave",
       "x": 120,
@@ -49563,7 +49563,7 @@
       "facing": "left"
     },
     {
-      "npc_id": "stw_window",
+      "npc_id": "wav_window",
       "name": "Alfie Tidd, Windows",
       "zone": "under_the_wave",
       "x": 94,
@@ -49575,7 +49575,7 @@
       "facing": "right"
     },
     {
-      "npc_id": "stw_clock",
+      "npc_id": "wav_clock",
       "name": "Ignatz Fuhr, Clocks",
       "zone": "under_the_wave",
       "x": 113,
@@ -49587,7 +49587,7 @@
       "facing": "down"
     },
     {
-      "npc_id": "stw_priest",
+      "npc_id": "wav_priest",
       "name": "Sister Maren Tolliver",
       "zone": "under_the_wave",
       "x": 106,
@@ -49599,7 +49599,7 @@
       "facing": "up"
     },
     {
-      "npc_id": "stw_gate",
+      "npc_id": "wav_gate",
       "name": "Nessa Rill at the Button",
       "zone": "under_the_wave",
       "x": 116,
@@ -49611,7 +49611,7 @@
       "facing": "left"
     },
     {
-      "npc_id": "stw_pier",
+      "npc_id": "wav_pier",
       "name": "Pier-Master Odo Crane",
       "zone": "under_the_wave",
       "x": 107,
@@ -49623,7 +49623,7 @@
       "facing": "right"
     },
     {
-      "npc_id": "stw_lens",
+      "npc_id": "wav_lens",
       "name": "Cecily Thrupp, Lenses",
       "zone": "under_the_wave",
       "x": 95,
@@ -49635,7 +49635,7 @@
       "facing": "left"
     },
     {
-      "npc_id": "stw_diver",
+      "npc_id": "wav_diver",
       "name": "Kit Larkin, Clams",
       "zone": "under_the_wave",
       "x": 140,
@@ -49647,7 +49647,7 @@
       "facing": "down"
     },
     {
-      "npc_id": "stw_bride",
+      "npc_id": "wav_bride",
       "name": "Isla Rook, Nearly Married",
       "zone": "under_the_wave",
       "x": 94,
@@ -49659,7 +49659,7 @@
       "facing": "up"
     },
     {
-      "npc_id": "stw_salvor",
+      "npc_id": "wav_salvor",
       "name": "Britta Holm, Salvor",
       "zone": "standing_sea",
       "x": 57,
@@ -49671,7 +49671,7 @@
       "facing": "right"
     },
     {
-      "npc_id": "stw_carpenter",
+      "npc_id": "wav_carpenter",
       "name": "Ned Oakum, Shipwright",
       "zone": "standing_sea",
       "x": 66,
@@ -49683,7 +49683,7 @@
       "facing": "down"
     },
     {
-      "npc_id": "stw_surfer",
+      "npc_id": "wav_surfer",
       "name": "Kaleo Nakoa",
       "zone": "standing_sea",
       "x": 134,
@@ -49695,7 +49695,7 @@
       "facing": "left"
     },
     {
-      "npc_id": "stw_angler",
+      "npc_id": "wav_angler",
       "name": "Morag Sill, Not a Nibble",
       "zone": "standing_sea",
       "x": 206,
@@ -49707,7 +49707,7 @@
       "facing": "down"
     },
     {
-      "npc_id": "stw_dancer",
+      "npc_id": "wav_dancer",
       "name": "Grunt Varga Loosefoot",
       "zone": "hammerfall",
       "x": 63,
@@ -49717,6 +49717,260 @@
       "race": "orc",
       "appearance_variant": 5,
       "facing": "up"
+    },
+    {
+      "npc_id": "wsh_warden",
+      "name": "Wishwarden Philippa Groat",
+      "zone": "penny",
+      "x": 120,
+      "y": 101,
+      "greeting": "Mind the ponies. You're not a wish, are you? You've got too much mud on you. I've had four hundred and six this morning, and I've nowhere to put them, and somebody's wished for snow, and it's in my office.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 39,
+      "facing": "down"
+    },
+    {
+      "npc_id": "wsh_clerk",
+      "name": "Bertram Tuppen, Small Wishes",
+      "zone": "penny",
+      "x": 108,
+      "y": 104,
+      "greeting": "I had one yesterday from a man who wished that his toast would land the right way up. You don't get many like that. I've done him the whole week. I like to think of his face on about the Wednesday.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 24,
+      "facing": "right"
+    },
+    {
+      "npc_id": "wsh_sorter",
+      "name": "Wilmot Groatsby, Sorter",
+      "zone": "penny",
+      "x": 124,
+      "y": 110,
+      "greeting": "Is it about money, or love, or weather, or hair? If it's hair then it goes in the big bin. You'd be amazed. There's kings in there.",
+      "gender": "male",
+      "race": "gnome",
+      "appearance_variant": 1,
+      "facing": "left"
+    },
+    {
+      "npc_id": "wsh_young",
+      "name": "Posy Threepenny",
+      "zone": "penny",
+      "x": 113,
+      "y": 111,
+      "greeting": "It's only my first year! I did one all by myself last week. It was a lady who wished that she could find her glasses. They were on her head. I just made her sneeze. I was so happy that I cried on the form.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 46,
+      "facing": "up"
+    },
+    {
+      "npc_id": "wsh_cook",
+      "name": "Flora Florin, Cakes",
+      "zone": "penny",
+      "x": 131,
+      "y": 112,
+      "greeting": "It's for a boy who's four, and it's for a lady who's a hundred, and this one's for a dog. I don't ask. You can lick that spoon, if nobody's looking. I'm always looking, but you go on.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 48,
+      "facing": "left"
+    },
+    {
+      "npc_id": "wsh_small",
+      "name": "Mr. Crumb, Ponies",
+      "zone": "penny",
+      "x": 106,
+      "y": 110,
+      "greeting": "They want a white one, or they want a black one, or they want one that can fly. I had a lad once who wanted one that'd listen. I kept that one back for a week, so as to get him right.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 30,
+      "facing": "right"
+    },
+    {
+      "npc_id": "wsh_bell",
+      "name": "Dot Shilling, Listener",
+      "zone": "penny",
+      "x": 121,
+      "y": 93,
+      "greeting": "Hush, did you hear that? It's a farthing. It's somebody in Desolace. He's holding on to it. He's still holding on to it. Go on, love, let go. There, I've got one!",
+      "gender": "female",
+      "race": "goblin",
+      "appearance_variant": 4,
+      "facing": "down"
+    },
+    {
+      "npc_id": "wsh_no",
+      "name": "Auntie No",
+      "zone": "penny",
+      "x": 116,
+      "y": 114,
+      "greeting": "Yes, I know what they call me. I've got it on a mug. Somebody's got to write back and say so, and it might as well be somebody who can spell. Have you wiped your feet? That's a no as well.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 55,
+      "facing": "left"
+    },
+    {
+      "npc_id": "mailbox_wsh_innkeeper",
+      "name": "Mailbox",
+      "zone": "penny",
+      "x": 109,
+      "y": 98,
+      "greeting": "This is the mailbox. There's a sign on it that says 'LETTERS ONLY, NO WISHES'. Somebody's put a wish in it. You can hear it knocking.",
+      "facing": "down",
+      "race": "human",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/tiles/market/props/mailbox_orc.png"
+    },
+    {
+      "npc_id": "wsh_rope",
+      "name": "Jem Tackle on the Rope",
+      "zone": "penny",
+      "x": 115,
+      "y": 187,
+      "greeting": "You came down lovely. They mostly scream. That blue bit up there's the sky, and it's about as big as a sixpence. When it goes dark, that's not the night. It's only somebody leaning over.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 25,
+      "facing": "left"
+    },
+    {
+      "npc_id": "wsh_nose",
+      "name": "Ada Buff, Noses",
+      "zone": "penny",
+      "x": 74,
+      "y": 100,
+      "greeting": "It's for luck. They all give it a rub on the way past, and it's gone a different color from the rest of her. I've got a special cloth. She's ticklish. You'd not think it, but you do it right there, and the whole ground goes.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 52,
+      "facing": "left"
+    },
+    {
+      "npc_id": "wsh_date",
+      "name": "Professor Numis Tolland",
+      "zone": "penny",
+      "x": 60,
+      "y": 162,
+      "greeting": "Do you see that? That's either a nought, or it's a six that's had a very hard life. I've written two papers on it. The second one was to say that I was sorry about the first.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 20,
+      "facing": "down"
+    },
+    {
+      "npc_id": "wsh_crown",
+      "name": "Linus Broom, Crown-Sweeper",
+      "zone": "penny",
+      "x": 118,
+      "y": 66,
+      "greeting": "I do the five points, and by the time I've done the last one, the first one's all over gold again. My wife asks me what I've done all day. I say, 'I've been sweeping up money.' It's stopped being funny.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 34,
+      "facing": "right"
+    },
+    {
+      "npc_id": "wsh_letters",
+      "name": "Mabel Serif, Letters",
+      "zone": "penny",
+      "x": 172,
+      "y": 104,
+      "greeting": "I've done from that 'M' to that 'G', and it's taken me nine years. You mustn't hurry an 'S'. You've got to breathe out all of the way round it. Mind where you're standing. You're on the comma.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 23,
+      "facing": "right"
+    },
+    {
+      "npc_id": "wsh_keeper",
+      "name": "Keeper Josiah Lull",
+      "zone": "falling_star",
+      "x": 73,
+      "y": 148,
+      "greeting": "You've come in at a good bit. The bear's just got home. Sit down there, and don't mind if one of them gets in your lap. They're only what didn't happen. They're no trouble at all.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 44,
+      "facing": "down"
+    },
+    {
+      "npc_id": "wsh_nurse",
+      "name": "Nurse Harriet Balm",
+      "zone": "falling_star",
+      "x": 82,
+      "y": 150,
+      "greeting": "There, now. 'I wish I'd said goodbye.' That's what it is, isn't it? There, you've got some color in you already. Oh, hello. I didn't see you there. You're not one of mine, are you? You've got a bit of a look.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 21,
+      "facing": "left"
+    },
+    {
+      "npc_id": "wsh_sorry",
+      "name": "Dominic Sorrel",
+      "zone": "falling_star",
+      "x": 150,
+      "y": 121,
+      "greeting": "I'm not one of them. I've put the sack down, look. I just need a minute. It's a long way to come for a penny.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 31,
+      "facing": "right"
+    },
+    {
+      "npc_id": "wsh_astro",
+      "name": "Dr. Kwabena Asante",
+      "zone": "falling_star",
+      "x": 112,
+      "y": 74,
+      "greeting": "It's a chondrite. It's nickel, and it's iron, and it's got a light in it, and it hums when you're sad. I'm writing that down exactly as I see it. I've been doing this for twenty years, and I've got no box to put that in.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 26,
+      "facing": "left"
+    },
+    {
+      "npc_id": "wsh_cake",
+      "name": "Enid Plum, Cake-Watcher",
+      "zone": "falling_star",
+      "x": 196,
+      "y": 112,
+      "greeting": "I'm only stopping until it's finished. I said that to my husband. It's a sponge, and it's got jam in it, and I've known it for forty years. You feel that you'd like to see a thing through.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 56,
+      "facing": "right"
+    },
+    {
+      "npc_id": "stw_doctor",
+      "name": "Surgeon Wick Ambrose",
+      "zone": "steamwheedle_port",
+      "x": 44,
+      "y": 58,
+      "greeting": "Crush injuries, mostly. A dock does that to people - a rope goes, or a load swings, or somebody puts a hand where a hand has no business being.\n\nI have treated more of the yard crowd than the quay crowd and it is not because they are careless. It is because they are the ones doing the lifting, and if anybody tells you different send them to me.",
+      "gender": "male",
+      "race": "goblin",
+      "appearance_variant": 12,
+      "facing": "down"
+    },
+    {
+      "npc_id": "mailbox_wav_innkeeper",
+      "name": "Mailbox",
+      "zone": "under_the_wave",
+      "x": 101,
+      "y": 103,
+      "greeting": "This is the mailbox. There's a drip going into it. All of the letters are in jars.",
+      "facing": "down",
+      "race": "human",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/tiles/market/props/mailbox_orc.png"
     },
     {
       "npc_id": "callboard_orgrimmar",

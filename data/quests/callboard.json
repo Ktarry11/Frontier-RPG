@@ -38701,14 +38701,43 @@
       }
     },
     {
+      "quest_id": "cbd_dandelion",
+      "title": "Heroic: The Dandelion",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "dandelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A war-council notice with a capital's seal: What They Had Instead of a Pony has been seen at the heart of The Dandelion again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "What They Had Instead of a Pony",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat What They Had Instead of a Pony on a heroic run of The Dandelion"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Dandelion. Only a heroic run counts, and only What They Had Instead of a Pony, at the end of it.",
+      "turn_in_text": "The councils' scouts confirm it: What They Had Instead of a Pony is down, on a heroic run. Well fought. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 26100,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Dandelion",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_blackfathom_deeps",
-      "title": "Heroic: Blackfathom Deeps",
+      "title": "The Heart of Blackfathom Deeps",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "blackfathom_deeps",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Aku'mai has been seen at the heart of Blackfathom Deeps again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Blackfathom Deeps has filled up again. They want Aku'mai brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -38719,7 +38748,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Blackfathom Deeps. Only a heroic run counts, and only Aku'mai, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Aku'mai is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Aku'mai is dead again, and Blackfathom Deeps is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -38847,13 +38876,13 @@
     },
     {
       "quest_id": "cbd_marrow_shaft",
-      "title": "The Heart of The Marrow Shaft",
+      "title": "Heroic: The Marrow Shaft",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "marrow_shaft",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Marrow Shaft has filled up again. They want The Marrowmaw brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Marrowmaw has been seen at the heart of The Marrow Shaft again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -38864,7 +38893,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Marrow Shaft. Only a heroic run counts, and only The Marrowmaw, at the end of it.",
-      "turn_in_text": "The Marrowmaw is dead again, and The Marrow Shaft is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Marrowmaw is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -38876,13 +38905,13 @@
     },
     {
       "quest_id": "cbd_scarlet_monastery:_graveyard",
-      "title": "Heroic: Scarlet Monastery: Graveyard",
+      "title": "The Heart of Scarlet Monastery: Graveyard",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "scarlet_monastery:_graveyard",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Bloodmage Thalnos has been seen at the heart of Scarlet Monastery: Graveyard again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Scarlet Monastery: Graveyard has filled up again. They want Bloodmage Thalnos brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -38893,7 +38922,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Scarlet Monastery: Graveyard. Only a heroic run counts, and only Bloodmage Thalnos, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Bloodmage Thalnos is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Bloodmage Thalnos is dead again, and Scarlet Monastery: Graveyard is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -38905,13 +38934,13 @@
     },
     {
       "quest_id": "cbd_drovers_boot",
-      "title": "The Heart of The Drover's Boot",
+      "title": "Heroic: The Drover's Boot",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "drovers_boot",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Drover's Boot has filled up again. They want The Tongue, Which Won't Stop brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Tongue, Which Won't Stop has been seen at the heart of The Drover's Boot again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -38922,7 +38951,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Drover's Boot. Only a heroic run counts, and only The Tongue, Which Won't Stop, at the end of it.",
-      "turn_in_text": "The Tongue, Which Won't Stop is dead again, and The Drover's Boot is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Tongue, Which Won't Stop is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -38934,13 +38963,13 @@
     },
     {
       "quest_id": "cbd_plague_depths",
-      "title": "Heroic: Plague Depths",
+      "title": "The Heart of Plague Depths",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "plague_depths",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Dark Sorcerer Zul'keth has been seen at the heart of Plague Depths again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Plague Depths has filled up again. They want Dark Sorcerer Zul'keth brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -38951,7 +38980,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Plague Depths. Only a heroic run counts, and only Dark Sorcerer Zul'keth, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Dark Sorcerer Zul'keth is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Dark Sorcerer Zul'keth is dead again, and Plague Depths is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39021,13 +39050,13 @@
     },
     {
       "quest_id": "cbd_stromgarde_keep",
-      "title": "The Heart of Stromgarde Keep",
+      "title": "Heroic: Stromgarde Keep",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "stromgarde_keep",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Stromgarde Keep has filled up again. They want The Vault-Thing brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Vault-Thing has been seen at the heart of Stromgarde Keep again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39038,7 +39067,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Stromgarde Keep. Only a heroic run counts, and only The Vault-Thing, at the end of it.",
-      "turn_in_text": "The Vault-Thing is dead again, and Stromgarde Keep is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Vault-Thing is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39050,13 +39079,13 @@
     },
     {
       "quest_id": "cbd_scarlet_monastery:_library",
-      "title": "Heroic: Scarlet Monastery: Library",
+      "title": "The Heart of Scarlet Monastery: Library",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "scarlet_monastery:_library",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Arcanist Doan has been seen at the heart of Scarlet Monastery: Library again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Scarlet Monastery: Library has filled up again. They want Arcanist Doan brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39067,7 +39096,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Scarlet Monastery: Library. Only a heroic run counts, and only Arcanist Doan, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Arcanist Doan is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Arcanist Doan is dead again, and Scarlet Monastery: Library is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39079,13 +39108,13 @@
     },
     {
       "quest_id": "cbd_thunder_axe_fortress",
-      "title": "The Heart of Thunder Axe Fortress",
+      "title": "Heroic: Thunder Axe Fortress",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "thunder_axe_fortress",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Thunder Axe Fortress has filled up again. They want Warlord Kazhrok brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Warlord Kazhrok has been seen at the heart of Thunder Axe Fortress again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39096,7 +39125,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Thunder Axe Fortress. Only a heroic run counts, and only Warlord Kazhrok, at the end of it.",
-      "turn_in_text": "Warlord Kazhrok is dead again, and Thunder Axe Fortress is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Warlord Kazhrok is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39108,13 +39137,13 @@
     },
     {
       "quest_id": "cbd_vorgrun_hall:_the_upper_hall",
-      "title": "Heroic: Vorgrun Hall: The Upper Hall",
+      "title": "The Heart of Vorgrun Hall: The Upper Hall",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "vorgrun_hall:_the_upper_hall",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Queen Asvra the Frostcrowned has been seen at the heart of Vorgrun Hall: The Upper Hall again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Vorgrun Hall: The Upper Hall has filled up again. They want Queen Asvra the Frostcrowned brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39125,7 +39154,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Vorgrun Hall: The Upper Hall. Only a heroic run counts, and only Queen Asvra the Frostcrowned, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Queen Asvra the Frostcrowned is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Queen Asvra the Frostcrowned is dead again, and Vorgrun Hall: The Upper Hall is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39224,13 +39253,13 @@
     },
     {
       "quest_id": "cbd_big_one",
-      "title": "The Heart of The Big One",
+      "title": "Heroic: The Big One",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "big_one",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Big One has filled up again. They want The Undertow brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Undertow has been seen at the heart of The Big One again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39241,7 +39270,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Big One. Only a heroic run counts, and only The Undertow, at the end of it.",
-      "turn_in_text": "The Undertow is dead again, and The Big One is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Undertow is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39253,13 +39282,13 @@
     },
     {
       "quest_id": "cbd_vorgrun_hall:_the_frozen_deep",
-      "title": "Heroic: Vorgrun Hall: The Frozen Deep",
+      "title": "The Heart of Vorgrun Hall: The Frozen Deep",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "vorgrun_hall:_the_frozen_deep",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Hrimthal, the Bound Winter has been seen at the heart of Vorgrun Hall: The Frozen Deep again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Vorgrun Hall: The Frozen Deep has filled up again. They want Hrimthal, the Bound Winter brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39270,7 +39299,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Vorgrun Hall: The Frozen Deep. Only a heroic run counts, and only Hrimthal, the Bound Winter, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Hrimthal, the Bound Winter is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Hrimthal, the Bound Winter is dead again, and Vorgrun Hall: The Frozen Deep is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39311,13 +39340,13 @@
     },
     {
       "quest_id": "cbd_bloodsail_raider",
-      "title": "The Heart of The Bloodsail Raider",
+      "title": "Heroic: The Bloodsail Raider",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "bloodsail_raider",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Bloodsail Raider has filled up again. They want Captain Ruel Scuttler brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Captain Ruel Scuttler has been seen at the heart of The Bloodsail Raider again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39328,7 +39357,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Bloodsail Raider. Only a heroic run counts, and only Captain Ruel Scuttler, at the end of it.",
-      "turn_in_text": "Captain Ruel Scuttler is dead again, and The Bloodsail Raider is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Captain Ruel Scuttler is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39340,13 +39369,13 @@
     },
     {
       "quest_id": "cbd_sundered_bastion:_the_keep",
-      "title": "Heroic: The Sundered Bastion: The Keep",
+      "title": "The Heart of The Sundered Bastion: The Keep",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "sundered_bastion:_the_keep",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Castellan Odo Brevard has been seen at the heart of The Sundered Bastion: The Keep again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Sundered Bastion: The Keep has filled up again. They want Castellan Odo Brevard brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39357,7 +39386,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Sundered Bastion: The Keep. Only a heroic run counts, and only Castellan Odo Brevard, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Castellan Odo Brevard is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Castellan Odo Brevard is dead again, and The Sundered Bastion: The Keep is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39514,13 +39543,13 @@
     },
     {
       "quest_id": "cbd_maraudon:_the_wicked_grotto",
-      "title": "The Heart of Maraudon: The Wicked Grotto",
+      "title": "Heroic: Maraudon: The Wicked Grotto",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "maraudon:_the_wicked_grotto",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Maraudon: The Wicked Grotto has filled up again. They want Celebras the Cursed brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Celebras the Cursed has been seen at the heart of Maraudon: The Wicked Grotto again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39531,7 +39560,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Maraudon: The Wicked Grotto. Only a heroic run counts, and only Celebras the Cursed, at the end of it.",
-      "turn_in_text": "Celebras the Cursed is dead again, and Maraudon: The Wicked Grotto is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Celebras the Cursed is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39659,13 +39688,13 @@
     },
     {
       "quest_id": "cbd_mother_vein",
-      "title": "Heroic: The Mother Vein",
+      "title": "The Heart of The Mother Vein",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "mother_vein",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Thirst has been seen at the heart of The Mother Vein again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Mother Vein has filled up again. They want The Thirst brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39676,7 +39705,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Mother Vein. Only a heroic run counts, and only The Thirst, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Thirst is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Thirst is dead again, and The Mother Vein is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39717,13 +39746,13 @@
     },
     {
       "quest_id": "cbd_maraudon:_earth_song_falls",
-      "title": "The Heart of Maraudon: Earth Song Falls",
+      "title": "Heroic: Maraudon: Earth Song Falls",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "maraudon:_earth_song_falls",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Maraudon: Earth Song Falls has filled up again. They want Princess Theradras brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Princess Theradras has been seen at the heart of Maraudon: Earth Song Falls again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39734,7 +39763,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Maraudon: Earth Song Falls. Only a heroic run counts, and only Princess Theradras, at the end of it.",
-      "turn_in_text": "Princess Theradras is dead again, and Maraudon: Earth Song Falls is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Princess Theradras is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39746,13 +39775,13 @@
     },
     {
       "quest_id": "cbd_eighth_ring",
-      "title": "Heroic: The Eighth Ring",
+      "title": "The Heart of The Eighth Ring",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "eighth_ring",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Eighth Anchor has been seen at the heart of The Eighth Ring again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Eighth Ring has filled up again. They want The Eighth Anchor brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39763,7 +39792,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Eighth Ring. Only a heroic run counts, and only The Eighth Anchor, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Eighth Anchor is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Eighth Anchor is dead again, and The Eighth Ring is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39775,13 +39804,13 @@
     },
     {
       "quest_id": "cbd_khaz_varun,_the_black_hollow",
-      "title": "The Heart of Khaz Varun, the Black Hollow",
+      "title": "Heroic: Khaz Varun, the Black Hollow",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "khaz_varun,_the_black_hollow",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Khaz Varun, the Black Hollow has filled up again. They want Thane Morrun the Unmade brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Thane Morrun the Unmade has been seen at the heart of Khaz Varun, the Black Hollow again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39792,7 +39821,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Khaz Varun, the Black Hollow. Only a heroic run counts, and only Thane Morrun the Unmade, at the end of it.",
-      "turn_in_text": "Thane Morrun the Unmade is dead again, and Khaz Varun, the Black Hollow is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Thane Morrun the Unmade is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -39833,13 +39862,13 @@
     },
     {
       "quest_id": "cbd_plumes_throat",
-      "title": "Heroic: The Plume's Throat",
+      "title": "The Heart of The Plume's Throat",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "plumes_throat",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Plume has been seen at the heart of The Plume's Throat again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Plume's Throat has filled up again. They want The Plume brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -39850,7 +39879,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Plume's Throat. Only a heroic run counts, and only The Plume, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Plume is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Plume is dead again, and The Plume's Throat is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40065,13 +40094,13 @@
     },
     {
       "quest_id": "cbd_scholomance",
-      "title": "The Heart of Scholomance",
+      "title": "Heroic: Scholomance",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "scholomance",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Scholomance has filled up again. They want Darkmaster Gandling brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Darkmaster Gandling has been seen at the heart of Scholomance again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40082,7 +40111,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Scholomance. Only a heroic run counts, and only Darkmaster Gandling, at the end of it.",
-      "turn_in_text": "Darkmaster Gandling is dead again, and Scholomance is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Darkmaster Gandling is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40094,13 +40123,13 @@
     },
     {
       "quest_id": "cbd_stratholme",
-      "title": "Heroic: Stratholme",
+      "title": "The Heart of Stratholme",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "stratholme",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Grand Crusader Dathrohan has been seen at the heart of Stratholme again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Stratholme has filled up again. They want Grand Crusader Dathrohan brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40111,7 +40140,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Stratholme. Only a heroic run counts, and only Grand Crusader Dathrohan, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Grand Crusader Dathrohan is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Grand Crusader Dathrohan is dead again, and Stratholme is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40152,13 +40181,13 @@
     },
     {
       "quest_id": "cbd_dire_maul:_the_capital_gardens",
-      "title": "The Heart of Dire Maul: The Capital Gardens",
+      "title": "Heroic: Dire Maul: The Capital Gardens",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "dire_maul:_the_capital_gardens",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Dire Maul: The Capital Gardens has filled up again. They want Prince Tortheldrin brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Prince Tortheldrin has been seen at the heart of Dire Maul: The Capital Gardens again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40169,7 +40198,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Dire Maul: The Capital Gardens. Only a heroic run counts, and only Prince Tortheldrin, at the end of it.",
-      "turn_in_text": "Prince Tortheldrin is dead again, and Dire Maul: The Capital Gardens is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Prince Tortheldrin is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40239,13 +40268,13 @@
     },
     {
       "quest_id": "cbd_hearthglen",
-      "title": "Heroic: Hearthglen",
+      "title": "The Heart of Hearthglen",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "hearthglen",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Grand Crusader Victor Hale has been seen at the heart of Hearthglen again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Hearthglen has filled up again. They want Grand Crusader Victor Hale brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40256,7 +40285,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Hearthglen. Only a heroic run counts, and only Grand Crusader Victor Hale, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Grand Crusader Victor Hale is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Grand Crusader Victor Hale is dead again, and Hearthglen is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40326,13 +40355,13 @@
     },
     {
       "quest_id": "cbd_barrow_dens",
-      "title": "The Heart of The Barrow Dens",
+      "title": "Heroic: The Barrow Dens",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "barrow_dens",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Barrow Dens has filled up again. They want The Door brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Door has been seen at the heart of The Barrow Dens again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40343,7 +40372,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Barrow Dens. Only a heroic run counts, and only The Door, at the end of it.",
-      "turn_in_text": "The Door is dead again, and The Barrow Dens is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Door is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40355,13 +40384,13 @@
     },
     {
       "quest_id": "cbd_empty_glade",
-      "title": "Heroic: The Empty Glade",
+      "title": "The Heart of The Empty Glade",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "empty_glade",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Moon's Dream of Itself has been seen at the heart of The Empty Glade again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Empty Glade has filled up again. They want The Moon's Dream of Itself brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40372,7 +40401,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Empty Glade. Only a heroic run counts, and only The Moon's Dream of Itself, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Moon's Dream of Itself is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Moon's Dream of Itself is dead again, and The Empty Glade is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40500,13 +40529,13 @@
     },
     {
       "quest_id": "cbd_ascendant_spire",
-      "title": "The Heart of The Ascendant Spire",
+      "title": "Heroic: The Ascendant Spire",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "ascendant_spire",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Ascendant Spire has filled up again. They want Exarch Lucan Thessaly brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Exarch Lucan Thessaly has been seen at the heart of The Ascendant Spire again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40517,7 +40546,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Ascendant Spire. Only a heroic run counts, and only Exarch Lucan Thessaly, at the end of it.",
-      "turn_in_text": "Exarch Lucan Thessaly is dead again, and The Ascendant Spire is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Exarch Lucan Thessaly is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40529,13 +40558,13 @@
     },
     {
       "quest_id": "cbd_black_chimneys",
-      "title": "Heroic: The Black Chimneys",
+      "title": "The Heart of The Black Chimneys",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "black_chimneys",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Kettleheart, the Vent's Core has been seen at the heart of The Black Chimneys again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Black Chimneys has filled up again. They want Kettleheart, the Vent's Core brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40546,7 +40575,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Black Chimneys. Only a heroic run counts, and only Kettleheart, the Vent's Core, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Kettleheart, the Vent's Core is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Kettleheart, the Vent's Core is dead again, and The Black Chimneys is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40616,13 +40645,13 @@
     },
     {
       "quest_id": "cbd_drowned_lantern",
-      "title": "The Heart of The Drowned Lantern",
+      "title": "Heroic: The Drowned Lantern",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "drowned_lantern",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Drowned Lantern has filled up again. They want The First Lantern brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The First Lantern has been seen at the heart of The Drowned Lantern again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40633,7 +40662,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Drowned Lantern. Only a heroic run counts, and only The First Lantern, at the end of it.",
-      "turn_in_text": "The First Lantern is dead again, and The Drowned Lantern is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The First Lantern is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40645,13 +40674,13 @@
     },
     {
       "quest_id": "cbd_drowned_moon",
-      "title": "Heroic: The Drowned Moon",
+      "title": "The Heart of The Drowned Moon",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "drowned_moon",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Other Moon has been seen at the heart of The Drowned Moon again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Drowned Moon has filled up again. They want The Other Moon brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40662,7 +40691,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Drowned Moon. Only a heroic run counts, and only The Other Moon, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Other Moon is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Other Moon is dead again, and The Drowned Moon is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40732,13 +40761,13 @@
     },
     {
       "quest_id": "cbd_hollow_below:_the_ancient_burial_grounds",
-      "title": "The Heart of The Hollow Below: The Ancient Burial Grounds",
+      "title": "Heroic: The Hollow Below: The Ancient Burial Grounds",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "hollow_below:_the_ancient_burial_grounds",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Hollow Below: The Ancient Burial Grounds has filled up again. They want The Heart Below brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Heart Below has been seen at the heart of The Hollow Below: The Ancient Burial Grounds again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40749,7 +40778,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Hollow Below: The Ancient Burial Grounds. Only a heroic run counts, and only The Heart Below, at the end of it.",
-      "turn_in_text": "The Heart Below is dead again, and The Hollow Below: The Ancient Burial Grounds is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Heart Below is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40761,13 +40790,13 @@
     },
     {
       "quest_id": "cbd_hour_that_stuck",
-      "title": "Heroic: The Hour That Stuck",
+      "title": "The Heart of The Hour That Stuck",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "hour_that_stuck",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Keeper of the Stuck Hour has been seen at the heart of The Hour That Stuck again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Hour That Stuck has filled up again. They want The Keeper of the Stuck Hour brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40778,7 +40807,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Hour That Stuck. Only a heroic run counts, and only The Keeper of the Stuck Hour, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Keeper of the Stuck Hour is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Keeper of the Stuck Hour is dead again, and The Hour That Stuck is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40819,13 +40848,13 @@
     },
     {
       "quest_id": "cbd_ninth_generation",
-      "title": "The Heart of The Ninth Generation",
+      "title": "Heroic: The Ninth Generation",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "ninth_generation",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Ninth Generation has filled up again. They want The Valedictorian brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Valedictorian has been seen at the heart of The Ninth Generation again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40836,7 +40865,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Ninth Generation. Only a heroic run counts, and only The Valedictorian, at the end of it.",
-      "turn_in_text": "The Valedictorian is dead again, and The Ninth Generation is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Valedictorian is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -40848,13 +40877,13 @@
     },
     {
       "quest_id": "cbd_old_drag",
-      "title": "Heroic: The Old Drag",
+      "title": "The Heart of The Old Drag",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "old_drag",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: What the City Sat On has been seen at the heart of The Old Drag again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Old Drag has filled up again. They want What the City Sat On brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -40865,7 +40894,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Old Drag. Only a heroic run counts, and only What the City Sat On, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: What the City Sat On is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "What the City Sat On is dead again, and The Old Drag is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -41714,6 +41743,36 @@
       }
     },
     {
+      "quest_id": "cbt_dandelion",
+      "title": "The Old Road to What They Had Instead of a Pony",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "dandelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: The Dandelion is on today's timewalking, and the board wants it run at level 25, the way it was built to be. Choose Timewalking at the door. Bringing down What They Had Instead of a Pony at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "What They Had Instead of a Pony",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat What They Had Instead of a Pony on a timewalking run of The Dandelion"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Dandelion. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "What They Had Instead of a Pony again, after all this time, and at level 25. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 26100,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Dandelion",
+        "level": 25,
+        "marks": 8
+      }
+    },
+    {
       "quest_id": "cbt_dead_letter_office",
       "title": "The Old Road to The Postmaster General",
       "giver_npc_id": "callboard",
@@ -41745,13 +41804,13 @@
     },
     {
       "quest_id": "cbt_deep_bloom",
-      "title": "The Old Road to The Deep Bloom",
+      "title": "Timewalking: The Deep Bloom",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "deep_bloom",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned under a sketch of the dungeon's door: The Deep Bloom is on today's timewalking, and the board wants it run at level 39, the way it was built to be. Choose Timewalking at the door. Bringing down The Deep Bloom at the end is the proof the board wants, and the Waymarks are waiting.",
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Deep Bloom wants walking the way it was, at level 39, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring The Deep Bloom down and come back to any board. Every boss on the way pays Waymarks too.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -41762,7 +41821,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Deep Bloom. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "The Deep Bloom again, after all this time, and at level 39. The board pays for that. Your marks are in the box.",
+      "turn_in_text": "The Deep Bloom is down, the old way, and The Deep Bloom remembers you for it. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -41775,13 +41834,13 @@
     },
     {
       "quest_id": "cbt_drovers_boot",
-      "title": "Timewalking: The Drover's Boot",
+      "title": "Back Through The Drover's Boot",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "drovers_boot",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Drover's Boot wants walking the way it was, at level 31, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring The Tongue, Which Won't Stop down and come back to any board. Every boss on the way pays Waymarks too.",
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Drover's Boot could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 31 for the run. Clear it to The Tongue, Which Won't Stop and report to any board.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -41792,7 +41851,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Drover's Boot. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "The Tongue, Which Won't Stop is down, the old way, and The Drover's Boot remembers you for it. Your marks are under the board.",
+      "turn_in_text": "Cleared to The Tongue, Which Won't Stop at level 31, and nobody had to carry anybody. The pouch under the board is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -41805,13 +41864,13 @@
     },
     {
       "quest_id": "cbt_eighth_ring",
-      "title": "Back Through The Eighth Ring",
+      "title": "Timewalking: The Eighth Ring",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "eighth_ring",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Eighth Ring could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 52 for the run. Clear it to The Eighth Anchor and report to any board.",
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Eighth Ring wants walking the way it was, at level 52, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring The Eighth Anchor down and come back to any board. Every boss on the way pays Waymarks too.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -41822,7 +41881,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Eighth Ring. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Cleared to The Eighth Anchor at level 52, and nobody had to carry anybody. The pouch under the board is yours.",
+      "turn_in_text": "The Eighth Anchor is down, the old way, and The Eighth Ring remembers you for it. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -41835,13 +41894,13 @@
     },
     {
       "quest_id": "cbt_eldest_sequoia",
-      "title": "Timewalking: The Eldest Sequoia",
+      "title": "Back Through The Eldest Sequoia",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "eldest_sequoia",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Eldest Sequoia wants walking the way it was, at level 33, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring The Eldest down and come back to any board. Every boss on the way pays Waymarks too.",
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Eldest Sequoia could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 33 for the run. Clear it to The Eldest and report to any board.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -41852,7 +41911,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Eldest Sequoia. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "The Eldest is down, the old way, and The Eldest Sequoia remembers you for it. Your marks are under the board.",
+      "turn_in_text": "Cleared to The Eldest at level 33, and nobody had to carry anybody. The pouch under the board is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -41925,13 +41984,13 @@
     },
     {
       "quest_id": "cbt_founders_deep",
-      "title": "Back Through The Founders' Deep",
+      "title": "Timewalking: The Founders' Deep",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "founders_deep",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Founders' Deep could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 25 for the run. Clear it to Founder Casimir Ardenne and report to any board.",
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Founders' Deep wants walking the way it was, at level 25, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Founder Casimir Ardenne down and come back to any board. Every boss on the way pays Waymarks too.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -41942,7 +42001,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Founders' Deep. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Cleared to Founder Casimir Ardenne at level 25, and nobody had to carry anybody. The pouch under the board is yours.",
+      "turn_in_text": "Founder Casimir Ardenne is down, the old way, and The Founders' Deep remembers you for it. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -41955,13 +42014,13 @@
     },
     {
       "quest_id": "cbt_galleons_weather_deck",
-      "title": "Timewalking: The Galleon's Weather Deck",
+      "title": "The Old Road to Fleet-Captain Orin Dace",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "galleons_weather_deck",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Galleon's Weather Deck wants walking the way it was, at level 51, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Fleet-Captain Orin Dace down and come back to any board. Every boss on the way pays Waymarks too.",
+      "description": "Pinned under a sketch of the dungeon's door: The Galleon's Weather Deck is on today's timewalking, and the board wants it run at level 51, the way it was built to be. Choose Timewalking at the door. Bringing down Fleet-Captain Orin Dace at the end is the proof the board wants, and the Waymarks are waiting.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -41972,7 +42031,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Galleon's Weather Deck. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Fleet-Captain Orin Dace is down, the old way, and The Galleon's Weather Deck remembers you for it. Your marks are under the board.",
+      "turn_in_text": "Fleet-Captain Orin Dace again, after all this time, and at level 51. The board pays for that. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -41985,13 +42044,13 @@
     },
     {
       "quest_id": "cbt_hanging_deep",
-      "title": "The Old Road to The Underjaw",
+      "title": "Timewalking: The Hanging Deep",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "hanging_deep",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned under a sketch of the dungeon's door: The Hanging Deep is on today's timewalking, and the board wants it run at level 12, the way it was built to be. Choose Timewalking at the door. Bringing down The Underjaw at the end is the proof the board wants, and the Waymarks are waiting.",
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Hanging Deep wants walking the way it was, at level 12, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring The Underjaw down and come back to any board. Every boss on the way pays Waymarks too.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -42002,7 +42061,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Hanging Deep. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "The Underjaw again, after all this time, and at level 12. The board pays for that. Your marks are in the box.",
+      "turn_in_text": "The Underjaw is down, the old way, and The Hanging Deep remembers you for it. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -42075,13 +42134,13 @@
     },
     {
       "quest_id": "cbt_lapidary",
-      "title": "Timewalking: The Lapidary",
+      "title": "The Old Road to Crew-Boss Maud Varrow",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "lapidary",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Lapidary wants walking the way it was, at level 16, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Crew-Boss Maud Varrow down and come back to any board. Every boss on the way pays Waymarks too.",
+      "description": "Pinned under a sketch of the dungeon's door: The Lapidary is on today's timewalking, and the board wants it run at level 16, the way it was built to be. Choose Timewalking at the door. Bringing down Crew-Boss Maud Varrow at the end is the proof the board wants, and the Waymarks are waiting.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -42092,7 +42151,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Lapidary. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Crew-Boss Maud Varrow is down, the old way, and The Lapidary remembers you for it. Your marks are under the board.",
+      "turn_in_text": "Crew-Boss Maud Varrow again, after all this time, and at level 16. The board pays for that. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -42105,13 +42164,13 @@
     },
     {
       "quest_id": "cbt_lashings",
-      "title": "The Old Road to Captain Ardessa Rake",
+      "title": "Back Through The Lashings",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "lashings",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned under a sketch of the dungeon's door: The Lashings is on today's timewalking, and the board wants it run at level 48, the way it was built to be. Choose Timewalking at the door. Bringing down Captain Ardessa Rake at the end is the proof the board wants, and the Waymarks are waiting.",
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Lashings could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 48 for the run. Clear it to Captain Ardessa Rake and report to any board.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -42122,7 +42181,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Lashings. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Captain Ardessa Rake again, after all this time, and at level 48. The board pays for that. Your marks are in the box.",
+      "turn_in_text": "Cleared to Captain Ardessa Rake at level 48, and nobody had to carry anybody. The pouch under the board is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -42135,13 +42194,13 @@
     },
     {
       "quest_id": "cbt_marrow_shaft",
-      "title": "Back Through The Marrow Shaft",
+      "title": "Timewalking: The Marrow Shaft",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "marrow_shaft",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Marrow Shaft could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 30 for the run. Clear it to The Marrowmaw and report to any board.",
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Marrow Shaft wants walking the way it was, at level 30, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring The Marrowmaw down and come back to any board. Every boss on the way pays Waymarks too.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -42152,7 +42211,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Marrow Shaft. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Cleared to The Marrowmaw at level 30, and nobody had to carry anybody. The pouch under the board is yours.",
+      "turn_in_text": "The Marrowmaw is down, the old way, and The Marrow Shaft remembers you for it. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -42165,13 +42224,13 @@
     },
     {
       "quest_id": "cbt_meridian_athenaeum",
-      "title": "Timewalking: The Meridian Athenaeum",
+      "title": "Back Through The Meridian Athenaeum",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "meridian_athenaeum",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Meridian Athenaeum wants walking the way it was, at level 23, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Archmagister Solenne down and come back to any board. Every boss on the way pays Waymarks too.",
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Meridian Athenaeum could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 23 for the run. Clear it to Archmagister Solenne and report to any board.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -42182,7 +42241,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Meridian Athenaeum. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Archmagister Solenne is down, the old way, and The Meridian Athenaeum remembers you for it. Your marks are under the board.",
+      "turn_in_text": "Cleared to Archmagister Solenne at level 23, and nobody had to carry anybody. The pouch under the board is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -42195,13 +42254,13 @@
     },
     {
       "quest_id": "cbt_mother_vein",
-      "title": "Back Through The Mother Vein",
+      "title": "The Old Road to The Thirst",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "mother_vein",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Mother Vein could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 52 for the run. Clear it to The Thirst and report to any board.",
+      "description": "Pinned under a sketch of the dungeon's door: The Mother Vein is on today's timewalking, and the board wants it run at level 52, the way it was built to be. Choose Timewalking at the door. Bringing down The Thirst at the end is the proof the board wants, and the Waymarks are waiting.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -42212,7 +42271,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of The Mother Vein. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Cleared to The Thirst at level 52, and nobody had to carry anybody. The pouch under the board is yours.",
+      "turn_in_text": "The Thirst again, after all this time, and at level 52. The board pays for that. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -42375,13 +42434,13 @@
     },
     {
       "quest_id": "cbt_thunder_axe_fortress",
-      "title": "The Old Road to Warlord Kazhrok",
+      "title": "Back Through Thunder Axe Fortress",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "thunder_axe_fortress",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned under a sketch of the dungeon's door: Thunder Axe Fortress is on today's timewalking, and the board wants it run at level 38, the way it was built to be. Choose Timewalking at the door. Bringing down Warlord Kazhrok at the end is the proof the board wants, and the Waymarks are waiting.",
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Thunder Axe Fortress could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 38 for the run. Clear it to Warlord Kazhrok and report to any board.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -42392,7 +42451,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of Thunder Axe Fortress. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Warlord Kazhrok again, after all this time, and at level 38. The board pays for that. Your marks are in the box.",
+      "turn_in_text": "Cleared to Warlord Kazhrok at level 38, and nobody had to carry anybody. The pouch under the board is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -42405,13 +42464,13 @@
     },
     {
       "quest_id": "cbt_uldaman",
-      "title": "Back Through Uldaman",
+      "title": "The Old Road to Archaedas",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "uldaman",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Uldaman could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 45 for the run. Clear it to Archaedas and report to any board.",
+      "description": "Pinned under a sketch of the dungeon's door: Uldaman is on today's timewalking, and the board wants it run at level 45, the way it was built to be. Choose Timewalking at the door. Bringing down Archaedas at the end is the proof the board wants, and the Waymarks are waiting.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -42422,7 +42481,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of Uldaman. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Cleared to Archaedas at level 45, and nobody had to carry anybody. The pouch under the board is yours.",
+      "turn_in_text": "Archaedas again, after all this time, and at level 45. The board pays for that. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -42435,13 +42494,13 @@
     },
     {
       "quest_id": "cbt_vorgrun_hall:_the_frozen_deep",
-      "title": "The Old Road to Hrimthal, the Bound Winter",
+      "title": "Back Through Vorgrun Hall: The Frozen Deep",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "vorgrun_hall:_the_frozen_deep",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned under a sketch of the dungeon's door: Vorgrun Hall: The Frozen Deep is on today's timewalking, and the board wants it run at level 39, the way it was built to be. Choose Timewalking at the door. Bringing down Hrimthal, the Bound Winter at the end is the proof the board wants, and the Waymarks are waiting.",
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Vorgrun Hall: The Frozen Deep could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 39 for the run. Clear it to Hrimthal, the Bound Winter and report to any board.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -42452,7 +42511,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of Vorgrun Hall: The Frozen Deep. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Hrimthal, the Bound Winter again, after all this time, and at level 39. The board pays for that. Your marks are in the box.",
+      "turn_in_text": "Cleared to Hrimthal, the Bound Winter at level 39, and nobody had to carry anybody. The pouch under the board is yours.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,
@@ -42525,13 +42584,13 @@
     },
     {
       "quest_id": "cbt_widows_lair",
-      "title": "Back Through Widow's Lair",
+      "title": "Timewalking: Widow's Lair",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "widows_lair",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Widow's Lair could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 19 for the run. Clear it to Matriarch Velaxis and report to any board.",
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: Widow's Lair wants walking the way it was, at level 19, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Matriarch Velaxis down and come back to any board. Every boss on the way pays Waymarks too.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -42542,7 +42601,7 @@
         }
       ],
       "accept_text": "Choose Timewalking at the door of Widow's Lair. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Cleared to Matriarch Velaxis at level 19, and nobody had to carry anybody. The pouch under the board is yours.",
+      "turn_in_text": "Matriarch Velaxis is down, the old way, and Widow's Lair remembers you for it. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 26100,
       "reward_exp": 0,

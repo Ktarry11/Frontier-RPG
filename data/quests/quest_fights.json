@@ -8549,7 +8549,7 @@
       "won": "She pats the snow flat. It isn't much to look at. Then one very long branch comes down over your head, and it's slow, and it's as careful as anything, and it puts one red leaf on the top.",
       "objective": "wwd_dig_her_in"
     },
-    "stw_the_end": {
+    "wav_the_end": {
       "zone": "Under the Wave",
       "at": [
         110,
@@ -8582,7 +8582,40 @@
         "It's a bit that you've never heard, and nobody else has, either. It goes up, and it goes on going up, and the whole sea's leaning down to hear it."
       ],
       "won": "It's only one note. It's quite a small one, and she holds it, and she holds it, and she takes her bow away.\n\nThe whole beach holds its breath. Then all that water lets go of its own breath. It comes down like somebody sitting on the end of your bed. It goes round your ankles, and it's warm, and it goes back out, and it's a flat sea with the sun on it.",
-      "objective": "stw_the_end"
+      "objective": "wav_the_end"
+    },
+    "wsh_a_turn_each": {
+      "zone": "The Penny",
+      "at": [
+        120,
+        112
+      ],
+      "radius": 5,
+      "level": 24,
+      "waves": [
+        [
+          "Wants His Penny Back",
+          "Wants His Penny Back"
+        ],
+        [
+          "Wants His Penny Back",
+          "Wish to Be a Bit Taller",
+          "Wish to Be a Bit Taller"
+        ],
+        [
+          "Wants His Penny Back",
+          "Wants His Penny Back",
+          "Longshanks Grubb"
+        ]
+      ],
+      "where": "the middle of Ha'penny",
+      "intro": "They've made a line. It goes twice round the well. They're all holding a penny, and most of them have never held one that was theirs. There are ladders coming down out of the dark behind them.",
+      "between": [
+        "Philippa's gone first, because nobody else would. She shuts her eyes. There's a plink. \"Who's next, then?\" she says, and her voice goes.",
+        "It's Bertram, and he's got it written down. He looks at it, and he folds it up, and he says something else. There's a man coming over the rim with a sack."
+      ],
+      "won": "The last one in the line's Auntie No. She stands there for so long that somebody goes to get her a chair. She holds the penny up to her mouth, and she whispers something to it, and she lets go.\n\nThere's a plink. She looks at all of them. \"Well,\" she says. \"I've said yes.\"",
+      "objective": "wsh_a_turn_each"
     },
     "cb_wa_point_raid": {
       "zone": "West Azshara",
