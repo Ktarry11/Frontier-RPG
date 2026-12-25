@@ -23,8 +23,8 @@ import math
 from tools.cave_kit import lobes, poly, rect, room
 from tools.handbuilt_mythic_wings_4 import _arc, _line
 
-SOCK, HELM, ANCHOR, GRAPE = "The Drover's Boot: The Other Sock", "Scarlet Monastery: The Empty Helm", "The Admiralty Yards: The Anchor That Went Up", "Maraudon: The Last Vintage"
-MOON, PICK, FOURTH, VIGIL = "The Cabinet of Stars: The Night Off", "The Mother Vein: The Other Miner", "The Exclusion Zone: The Fourth Reactor", "Hearthglen: The Vigil"
+SOCK, HELM, ANCHOR, GRAPE = "The Drover's Boot: The Other Sock", "Scarlet Monastery: The Relic Vault", "The Admiralty Yards: The Condemned Slip", "Maraudon: The Last Vintage"
+MOON, PICK, FOURTH, VIGIL = "The Cabinet of Stars: The Night Off", "The Mother Vein: The Far Workings", "The Exclusion Zone: The Fourth Reactor", "Hearthglen: The Vigil"
 FLOORS = (SOCK, HELM, ANCHOR, GRAPE, MOON, PICK, FOURTH, VIGIL)
 OUTSIDE = {
     "The Drover's Boot": ("The Drover's Boot", (124, 14), (124, 19)),
@@ -37,13 +37,13 @@ OUTSIDE = {
     "Hearthglen": ("Hearthglen", (118, 6), (118, 11)),
 }
 SLUG = {SOCK: "sock", HELM: "helm", ANCHOR: "anchor", GRAPE: "grape", MOON: "moon", PICK: "pick", FOURTH: "fourth", VIGIL: "vigil"}
-SIZE = {SOCK: (150, 176), HELM: (156, 172), ANCHOR: (164, 176), GRAPE: (150, 176), MOON: (170, 166), PICK: (164, 170), FOURTH: (166, 166), VIGIL: (140, 178)}
-DOOR = {SOCK: (104, 3), HELM: (78, 171), ANCHOR: (82, 175), GRAPE: (75, 175), MOON: (112, 165), PICK: (82, 169), FOURTH: (83, 165), VIGIL: (70, 177)}
-START = {SOCK: (104, 11), HELM: (78, 163), ANCHOR: (82, 167), GRAPE: (75, 167), MOON: (112, 157), PICK: (82, 161), FOURTH: (83, 157), VIGIL: (70, 169)}
+SIZE = {SOCK: (150, 176), HELM: (156, 174), ANCHOR: (156, 178), GRAPE: (150, 176), MOON: (170, 166), PICK: (168, 172), FOURTH: (166, 166), VIGIL: (140, 178)}
+DOOR = {SOCK: (104, 3), HELM: (78, 173), ANCHOR: (30, 177), GRAPE: (75, 175), MOON: (112, 165), PICK: (26, 171), FOURTH: (83, 165), VIGIL: (70, 177)}
+START = {SOCK: (104, 11), HELM: (78, 165), ANCHOR: (30, 169), GRAPE: (75, 167), MOON: (112, 157), PICK: (26, 163), FOURTH: (83, 157), VIGIL: (70, 169)}
 DESC = {
     SOCK: "It's wool, and it's warm, and it's grey, and it goes down a long way. Every stitch is as wide as a road. About halfway along, somebody's started mending a hole in blue, and then they've stopped, and the needle's still in it.",
-    HELM: "There's a slot of light a long way up, as wide as a street, and you're looking out of it. It takes you a moment. You're behind somebody's eyes, and there isn't anybody here to be behind.",
-    ANCHOR: "The chain goes up. It goes up through the roof, and it's tight, and it creaks, and there's sky at the top of it. You've got an idea that you'd better not let go of anything.",
+    HELM: "It's a vault under the Armory, with a red carpet down the middle. There's a suit of plate on a stand on either side of you, and there's another one, and another. They've all got a small brass plate with a man's name on it. The last stand's empty, and the plate's been left blank.",
+    ANCHOR: "It's the fourth slip, and it isn't on the Admiralty's plan. There's a ship on it. She's very nearly finished, and she's beautiful, and she's got forty years of dust on her. There's bunting still up along the rail. The chocks have been knocked out, and she hasn't moved.",
     GRAPE: "It's sweet, and it's purple, and it's much too warm. The walls are round, and they give when you lean on them. You feel very well all of a sudden. You think that you'll have a sit-down.",
     MOON: "It's silver on this side of the line, and on the other side there's nothing at all. There's a stool, and there's a mirror with bulbs round it, and there's a card propped up on it that says, 'You'll be fine! Just hang there.'",
     PICK: "You tap on the wall, for a joke, with one knuckle. You do it three times. There's a pause, and then it comes back, three times, and it's a good deal closer than you'd like.",
@@ -85,29 +85,21 @@ def build(ring, grid, each):
     he = [("ab_chain_coil", 4), ("ip_candelabra", 4)]
     P[HELM] = dict(
         seed=1752,
-        rooms={
-            "The Way In": room(rect(66, 152, 90, 168, 3), "iron", edge=he), "The Gorget": room(poly((44, 134), (112, 134), (104, 154), (52, 154)), "steel", edge=he),
-            "The Breaths": room(poly((26, 74), (130, 74), (118, 132), (78, 144), (38, 132)), "iron", edge=he), "The Visor": room(rect(18, 52, 138, 66, 3), "light", **_bare), "The Crest": room(poly((24, 46), (30, 26), (52, 12), (78, 8), (104, 12), (126, 26), (132, 46)), "steel", edge=he),
-            "_ridge": room(rect(74, 66, 82, 138, 0), "steel", **_bare), "_top": room(rect(74, 10, 82, 46, 0), "red", **_bare),
-        },
-        links=[([(78, 158), (78, 136)], 13, "iron"), ([(78, 80), (78, 60)], 13, "steel"), ([(78, 60), (78, 40)], 13, "steel")],
-        pools=[(48, 92, 3, 5, 0), (60, 100, 3, 5, 0), (48, 114, 3, 5, 0), (96, 100, 3, 5, 0), (108, 92, 3, 5, 0), (108, 114, 3, 5, 0)], water=(DW + "stopped_water", .3, DW + "stopped_water", .2), solid_pools=0.8,
-        floors={"iron": (SK + "ab_iron_plates", .78), "steel": (CS + "blue_silver_paving", .62), "light": ("lowsky/glow_ground", .92), "red": (PL + "cathedral_runner", .85)}, walls={"wall": (SK + "ab_iron_plates", .28)}, glows=[("light", (255, 236, 200), 6.0, .34)],
-        bosses=[(78, 72, "The Squire, Still Polishing"), (78, 26, "The Armor That Fits Everybody")], final="The Armor That Fits Everybody",
-        dressing=[*each(4, ("ab_chain_coil", 36, 84), ("ab_chain_coil", 120, 84), ("ip_candelabra", 60, 38), ("ip_candelabra", 96, 38))], bits=[], chests=[(24, 58), (132, 58), (38, 40)],
+        rooms={"The Vault Door": room(rect(64, 152, 92, 166, 3), "stone", edge=[]), "The Hall of Stands": room(rect(48, 82, 108, 128, 3), "stone", edge=[]), "_red": room(rect(73, 66, 83, 164, 0), "red", **_bare), "The Forge Room": room(rect(12, 88, 36, 116, 3), "iron", edge=[]), "The Chaplain's Cell": room(rect(120, 88, 144, 116, 3), "stone", edge=[]), "The Reliquary": room(poly((44, 24), (60, 14), (96, 14), (112, 24), (112, 50), (96, 60), (60, 60), (44, 50)), "red", edge=[]), "_step": room(poly((60, 28), (96, 28), (96, 46), (60, 46)), "stone", **_bare)},
+        links=[([(78, 158), (78, 168)], 13, "stone"), ([(78, 156), (78, 122)], 11, "stone"), ([(54, 102), (30, 102)], 9, "stone"), ([(102, 102), (126, 102)], 9, "stone"), ([(78, 90), (78, 48)], 13, "red")],
+        pools=[], floors={"stone": (CS + "marble_grid", .5), "red": (PL + "cathedral_runner", .72), "iron": (SK + "ab_iron_plates", .6)}, walls={"wall": (DW + "rock_wall", .32)}, glows=[("red", (255, 170, 120), 2.0, .12)],
+        bosses=[(78, 140, "The Squire of the Vault"), (78, 36, "The Armor That Wears Them")], final="The Armor That Wears Them",
+        dressing=[*grid("ab_armour_rack", 4, (54, 64, 92, 102), (88, 104, 120)), *each(4, ("uf_shield_rack", 18, 92), ("uf_ingot_rack", 30, 92), ("ab_furnace", 18, 110), ("sarcophagus", 132, 94), ("ip_desk", 138, 112), ("bbc_candelabra", 52, 30), ("bbc_candelabra", 104, 30), ("bbc_candelabra", 52, 46), ("bbc_candelabra", 104, 46)), *each(5, ("ab_knight_statue", 66, 154), ("ab_knight_statue", 90, 154))], bits=[], chests=[(16, 102), (126, 112), (100, 38)],
     )
     # ============================================================================================ THE ANCHOR THAT WENT UP
     an = [("stv_barrel_stack", 3), ("sn_rope_coil", 3), ("ab_chain_coil", 4)]
     P[ANCHOR] = dict(
         seed=1753,
-        rooms={
-            "The Crown": room(lobes((82, 146, 22, 17)), "iron", edge=an), "The West Fluke": room(poly((8, 88), (32, 104), (26, 126), (6, 122)), "iron", edge=an), "The East Fluke": room(poly((156, 88), (132, 104), (138, 126), (158, 122)), "iron", edge=an),
-            "The Stock": room(rect(38, 52, 126, 66, 4), "deck", edge=an), "The Ring": room(lobes((82, 26, 22, 19)), "deck", edge=[("ab_chain_coil", 4)]),
-        },
-        links=[([(82, 158), (82, 170)], 13, "iron"), (_arc(82, 104, 62, 46, 172, 8, 30), 15, "iron"), ([(82, 140), (82, 34)], 15, "iron"), ([(82, 40), (82, 30)], 13, "deck")],
-        pools=[], floors={"iron": (SK + "ab_iron_plates", .74), "deck": (SK + "sk_deck_pale", .74)}, walls={"wall": (DW + "rock_wall", .4)}, glows=[("deck", (190, 220, 255), 3.0, .14)],
-        bosses=[(82, 122, "The Deckhand on the End of It"), (82, 24, "The Ship They Never Launched")], final="The Ship They Never Launched",
-        dressing=[*each(4, ("stv_anchor", 50, 60), ("stv_anchor", 114, 60)), *ring("ab_chain_coil", 4, 82, 26, 16, 13, (0, 180, 230, 310))], bits=[], chests=[(16, 104), (148, 104), (42, 58)],
+        rooms={"The Gate Shed": room(rect(18, 154, 44, 170, 3), "wood", edge=[]), "The Mould Loft": room(rect(16, 98, 46, 128, 3), "wood", edge=[]), "The Slip": room(poly((66, 144), (118, 144), (124, 60), (92, 20), (60, 60)), "stone", edge=[]), "_hull": room(poly((78, 134), (106, 134), (110, 66), (92, 34), (74, 66)), "keel", **_bare), "The Rigging Store": room(rect(130, 104, 148, 130, 2), "wood", edge=[])},
+        links=[([(30, 162), (30, 172)], 13, "wood"), ([(30, 158), (30, 122)], 11, "wood"), ([(38, 112), (56, 108), (72, 116)], 11, "stone"), ([(116, 118), (136, 118)], 9, "stone")],
+        pools=[], floors={"wood": (CS + "library_wood", .62), "stone": (SK + "ab_iron_plates", .62), "keel": (CS + "library_wood", .85)}, walls={"wall": (SK + "sk_storm_rock", .34)}, glows=[("keel", (190, 215, 255), 2.4, .14)],
+        bosses=[(30, 144, "The Shipwright Who Struck Her Off"), (92, 78, "The Ship They Never Launched")], final="The Ship They Never Launched",
+        dressing=[*each(6, ("ab_ship_ribs", 78, 122), ("ab_ship_ribs", 106, 122), ("sn_scaffold", 66, 92), ("sn_scaffold", 118, 92)), *each(4, ("ab_chain_coil", 72, 138), ("ab_chain_coil", 112, 138), ("ip_desk", 24, 104), ("cs_scroll_crate", 40, 104), ("crate_stack", 134, 108), ("ip_barrel_stack", 144, 124)), *each(3, ("sn_rope_coil", 136, 124), ("uf_blueprint_lectern", 24, 122), ("ip_bench", 38, 158))], bits=[], chests=[(20, 114), (142, 114), (92, 44)],
     )
     # ============================================================================================ THE LAST VINTAGE
     gr = [("ip_barrel_stack", 3), ("ip_barrel_stack", 3), ("fe_giant_mushrooms", 4)]
@@ -136,15 +128,12 @@ def build(ring, grid, each):
     pi = [("sn_scaffold", 5), ("ip_crates", 3), ("sn_plank_stack", 3)]
     P[PICK] = dict(
         seed=1756,
-        rooms={
-            "The Haft": room(rect(71, 70, 93, 164, 3), "wood", edge=[("sn_plank_stack", 3)]), "The Eye": room(rect(62, 34, 102, 70, 5), "iron", edge=pi), "_grip": room(rect(71, 138, 93, 142, 0), "band", **_bare), "_grip2": room(rect(71, 146, 93, 150, 0), "band", **_bare),
-            "The West Point": room(poly((66, 34), (66, 58), (40, 64), (22, 76), (6, 98), (10, 74), (22, 54), (42, 40)), "iron", edge=pi), "The East Point": room(poly((98, 34), (98, 58), (124, 64), (142, 76), (158, 98), (154, 74), (142, 54), (122, 40)), "iron", edge=pi),
-            "The Knocking": room(lobes((82, 16, 18, 11)), "dark", edge=[("sn_boulder_red", 3)]),
-        },
-        links=[([(82, 80), (82, 60)], 13, "wood"), ([(82, 44), (82, 20)], 13, "dark"), ([(60, 47), (72, 48)], 17, "iron"), ([(104, 47), (92, 48)], 17, "iron")],
-        pools=[], floors={"wood": (CS + "library_wood", .8), "iron": (SK + "ab_iron_plates", .74), "band": (NA + "mu_hide_matted", .8), "dark": (DW + "black_rock", .85)}, walls={"wall": (DW + "rock_wall", .4)}, glows=[("dark", (255, 200, 130), 2.0, .1)],
-        bosses=[(82, 104, "The Canary, Still Singing"), (82, 38, "The One Digging the Other Way")], final="The One Digging the Other Way",
-        dressing=[*each(4, ("sn_scaffold", 70, 60), ("sn_scaffold", 94, 60)), *each(3, ("ip_crates", 34, 58), ("ip_crates", 130, 58))], bits=[], chests=[(12, 80), (152, 80), (82, 12)],
+        rooms={"The Broken Face": room(lobes((26, 156, 11, 9)), "rock", edge=[]), "The Old Stope": room(lobes((62, 112, 18, 12), (48, 122, 11, 9)), "rock", edge=[]), "The Flooded Heading": room(lobes((26, 72, 13, 11), (20, 60, 9, 8)), "rock", edge=[]), "The Lamp Station": room(lobes((130, 122, 14, 11), (140, 112, 10, 9)), "rock", edge=[]), "The Other Face": room(lobes((110, 40, 31, 22), (90, 30, 14, 12), (132, 50, 14, 12)), "ore", edge=[]), "_dug": room(lobes((110, 40, 15, 10)), "rock", **_bare)},
+        links=[([(26, 156), (26, 166)], 11, "rock"), ([(28, 154), (34, 138), (48, 124)], 11, "rock"), ([(54, 108), (38, 92), (28, 76)], 9, "rock"), ([(74, 114), (98, 126), (122, 124)], 9, "rock"), ([(68, 106), (84, 84), (80, 66), (98, 50)], 11, "rock"), ([(138, 108), (146, 84), (134, 58)], 9, "rock"), ([(24, 56), (44, 36), (84, 30)], 7, "rock")],
+        pools=[(18, 70, 5, 4, 0)], water=(DW + "black_pond", .5, DW + "black_pond", .4), solid_pools=0.7,
+        floors={"rock": (DW + "black_rock", 1.05), "ore": (DW + "black_glass", .9)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("ore", (190, 170, 255), 2.4, .14)],
+        bosses=[(36, 134, "The Canary, Still Singing"), (110, 42, "The One Digging the Other Way")], final="The One Digging the Other Way",
+        dressing=[*each(4, ("rf_ore_cart", 56, 116), ("rf_ore_cart", 126, 118), ("sn_scaffold", 68, 104), ("sn_scaffold", 96, 36), ("ip_crates", 138, 124), ("ip_barrel_stack", 144, 112)), *each(3, ("bbc_rubble", 30, 160), ("bbc_rubble", 32, 78), ("bbc_rubble", 124, 48), ("stv_dock_lantern", 122, 126), ("sn_rope_coil", 46, 126))], bits=[], chests=[(20, 58), (146, 118), (88, 26)],
     )
     # ============================================================================================ THE FOURTH REACTOR
     fo = [("ab_storm_pillar", 5), ("ip_crates", 3)]
@@ -174,8 +163,8 @@ def build(ring, grid, each):
 
 
 TR, LI, WM = "Thread, Coming Loose", "Lump of Lint", "Woolly Moth, Very Full"
-GA, RU, ST = "Gauntlet, on Its Own", "Rust, Creeping", "Spare Helmet"
-RI, SG, BA = "Rivet That Got Away", "Sea-Gull, Confused", "Balloonist, Not by Choice"
+GA, RU, ST = "Severed Gauntlet", "Blood-Rust", "Hollow Crusader"
+RI, SG, BA = "Loose Hull Plate", "Clockwork Gull", "Pressed Shipwright"
 FF, VI, CK = "Fruit Fly, Enormous", "Vine With a Thirst", "Satyr Who Won't Go Home"
 ML, DK, SB = "Moonlighter", "Bit of the Dark", "Star on Its Break"
 KN, DU, HE = "Knocker in the Wall", "Dust That Coughs", "Lamp-Helmet, Nobody Under It"
@@ -183,11 +172,11 @@ HZ, GE, CO = "Man in the Yellow Suit", "Ticking Box", "Puddle That Glows"
 WX, MT, SN_ = "Wax That Remembers a Face", "Moth Who's Nearly There", "Nodding Watchman"
 TRASH = {
     SOCK: [(104, 24, (LI, TR, LI, WM)), (104, 86, (TR, WM, TR, LI)), (98, 104, (WM, WM, LI, TR)), (104, 116, (LI, LI, TR, WM)), (92, 134, (TR, LI, WM, TR)), (62, 126, (WM, TR, LI, TR)), (58, 148, (LI, WM, WM, TR, LI))],
-    HELM: [(78, 150, (RU, GA, RU, ST)), (54, 124, (GA, GA, ST, RU)), (102, 124, (ST, GA, RU, RU)), (38, 80, (RU, ST, GA, GA)), (118, 80, (GA, RU, ST, ST)), (34, 58, (ST, ST, GA, RU)), (122, 58, (GA, ST, GA, RU, ST))],
-    ANCHOR: [(82, 148, (RI, RI, BA, SG)), (46, 138, (SG, SG, RI, BA)), (118, 138, (BA, RI, SG, RI)), (22, 114, (SG, BA, RI, SG)), (142, 114, (RI, SG, BA, SG)), (82, 88, (BA, BA, RI, SG)), (54, 58, (RI, BA, SG, RI)), (110, 58, (SG, RI, BA, BA, RI))],
+    HELM: [(78, 160, (GA, ST, GA, RU)), (64, 114, (ST, GA, RU, GA)), (94, 112, (RU, RU, ST, GA)), (24, 102, (RU, GA, RU, ST)), (132, 102, (ST, ST, GA, RU)), (78, 78, (GA, RU, ST, GA)), (56, 40, (ST, GA, RU, ST, GA))],
+    ANCHOR: [(30, 160, (BA, RI, BA, SG)), (30, 114, (RI, BA, SG, BA)), (76, 114, (SG, RI, BA, RI)), (108, 116, (BA, BA, RI, SG)), (138, 116, (RI, SG, RI, BA)), (74, 74, (SG, BA, RI, BA)), (108, 66, (BA, RI, SG, RI, BA))],
     GRAPE: [(75, 154, (FF, FF, VI, FF)), (43, 104, (VI, CK, FF, FF)), (107, 104, (CK, VI, FF, VI)), (75, 94, (CK, CK, FF, VI)), (30, 78, (VI, VI, FF, CK)), (120, 78, (FF, CK, VI, FF)), (75, 62, (CK, VI, CK, FF, VI))],
     MOON: [(104, 142, (ML, SB, ML, DK)), (76, 140, (DK, ML, SB, ML)), (50, 122, (SB, SB, DK, ML)), (40, 50, (DK, DK, ML, SB)), (72, 28, (ML, SB, DK, SB)), (104, 24, (SB, ML, DK, DK)), (28, 66, (DK, DK, SB, ML, DK))],
-    PICK: [(82, 150, (DU, HE, DU, KN)), (82, 128, (KN, DU, HE, DU)), (82, 80, (HE, HE, KN, DU)), (48, 50, (KN, KN, DU, HE)), (24, 68, (DU, KN, HE, KN)), (116, 50, (HE, DU, KN, DU)), (140, 68, (KN, HE, HE, DU, KN))],
+    PICK: [(28, 158, (DU, HE, DU, KN)), (62, 112, (KN, DU, HE, DU)), (28, 74, (HE, HE, KN, DU)), (98, 124, (KN, KN, DU, HE)), (134, 118, (DU, KN, HE, KN)), (82, 74, (HE, DU, KN, DU)), (132, 54, (KN, HE, HE, DU, KN))],
     FOURTH: [(83, 148, (GE, HZ, CO, GE)), (66, 132, (HZ, HZ, GE, CO)), (100, 132, (CO, CO, HZ, GE)), (44, 54, (GE, CO, HZ, GE)), (34, 44, (HZ, GE, CO, HZ)), (122, 54, (CO, HZ, GE, CO)), (132, 44, (GE, HZ, HZ, CO, GE))],
     VIGIL: [(40, 156, (SN_, MT, WX, MT)), (100, 156, (MT, MT, SN_, WX)), (70, 132, (WX, SN_, MT, WX)), (60, 90, (SN_, SN_, WX, MT)), (80, 80, (MT, WX, MT, SN_)), (66, 112, (WX, MT, SN_, MT, WX))],
 }

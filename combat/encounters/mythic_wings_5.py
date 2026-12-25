@@ -38,27 +38,27 @@ class TheSmell(LastOne):
 
 
 # ================================================================ THE EMPTY HELM
-@boss("The Squire, Still Polishing")
+@boss("The Squire of the Vault")
 class TheSquire(WingBoss):
-    MECHS = [_blow("Elbow Grease"), _vuln("Takes the Shine Off"), _steal("Puts You Back on the Shelf", first=6), _again("Breathes on the Good One", first=5)]
+    MECHS = [_blow("Swings the Greatshield"), _vuln("Finds the Gap in the Plate"), _steal("Stands You With the Others", first=6), _again("Prays Over It", first=5)]
 
 
-@boss("The Armor That Fits Everybody")
+@boss("The Armor That Wears Them")
 class TheArmor(LastOne):
-    PHASE_LINES = ("All along the shelf, the visors go down.", "It undoes one buckle, and it holds itself open, and it's looking straight at you.")
-    MECHS = [_blow("Every Buckle at Once"), _hold("Try It On", school="shadow", first=4), _reflect("Mirror Finish", first=5), _summon("Spares", "Spare Helmet", phase=2), _wild("Found Its Next One")]
+    PHASE_LINES = ("All the way down the hall, the visors close.", "It undoes one buckle, and it holds itself open, and it's looking straight at you.")
+    MECHS = [_blow("Every Buckle at Once"), _hold("Try It On", school="shadow", first=4), _reflect("Mirror Finish", first=5), _summon("Spares", "Hollow Crusader", phase=2), _wild("Found Its Next One")]
 
 
 # ================================================================ THE ANCHOR THAT WENT UP
-@boss("The Deckhand on the End of It")
+@boss("The Shipwright Who Struck Her Off")
 class TheDeckhand(WingBoss):
-    MECHS = [_remove("Grabs You as He Goes By", school="physical"), _blow("Dead Weight", first=2), _slow("Look Down", dispel="curse", first=4), _row("Pulls the Chain", first=5)]
+    MECHS = [_remove("Pins You to the Keel", school="physical"), _blow("Dead Weight", first=2), _slow("Pitch in Your Eyes", dispel="curse", first=4), _row("Lets Go the Drag Chains", first=5)]
 
 
 @boss("The Ship They Never Launched")
 class TheShip(LastOne):
-    PHASE_LINES = ("Her rivets are going, and every one of them's going somewhere.", "She lifts. You feel it in your stomach. She's away.")
-    MECHS = [_soak("Broadside"), _stack("Splinters", school="arcane", dispel="magic", first=2), _wall("Shifts Her Ballast", first=6), _summon("Pops a Row of Rivets", "Rivet That Got Away", phase=2), _wild("Under Way")]
+    PHASE_LINES = ("Her plates are going. She's tearing herself off the slip.", "She moves. It's only an inch, and every timber in her screams.")
+    MECHS = [_soak("Broadside"), _stack("Splinters", school="arcane", dispel="magic", first=2), _wall("Shifts Her Ballast", first=6), _summon("Throws a Strake", "Loose Hull Plate", phase=2), _wild("Under Way")]
 
 
 # ================================================================ THE LAST VINTAGE

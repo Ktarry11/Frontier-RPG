@@ -13,7 +13,7 @@ only ever met on a mythic run, four mechanics on a wing's first and three phases
   The Censor                  Blacked Out, stacks on the back row (magic); Struck From the Page takes a next turn (be braced); Read It Again gives him his health back (interrupt him); For Your Own Good: every blow's answered (stop)
   The Book                    Shuts (brace); Skips to the End, a doom (curse); from 65%, pages (kill them); from 30%, it's on your last chapter. Lost in It: somebody's held (magic)
   Whose Name You've Lost      It's Me!, a cast (interrupt him); You Look Well, whoever's lowest (heal through it); You Don't Remember, stacks on the tank (cover them); We Must Do Lunch takes a next turn (be braced)
-  The Word for It             Nearly, all brace; Gone Again slows the healer (curse); from 65%, it's all the other words (kill them); from 30%, it's coming to you. On the Tip of It, a healing absorb (heal them free)
+  What Kept the Names             Nearly, all brace; Gone Again slows the healer (curse); from 65%, it's all the other words (kill them); from 30%, it's coming to you. On the Tip of It, a healing absorb (heal them free)
   The Gardener                Off With It (brace); Stand Still (burst them free); Greenfly, jumping (disease); Snips a Row (brace)
   The Hedge                   Falls On You (all brace); Thorns: every blow's answered (stop); from 65%, cygnets (kill them); from 30%, it's let itself go. Rooted slows the healer (disease)
   The Lullaby                 Hush: somebody's held (magic); The Bit About the Wolf, a doom (curse); Hum, stacks on the back row (magic); From the Top gives it its health back (interrupt it)
@@ -50,15 +50,15 @@ class TheUnsentLetter(LastOne):
 
 
 # ================================================================ THE ACORN
-@boss("The Squirrel, Who's Forgotten Where")
+@boss("The Hollow's Owl")
 class TheSquirrel(WingBoss):
-    MECHS = [_blow("Lands on Your Hat"), _vuln("Bites the Hand"), _remove("Buries You for Later", school="nature", first=5), _again("Eats One He's Found", first=4)]
+    MECHS = [_blow("Drops on You Without a Sound"), _vuln("Talons Through the Mail"), _remove("Carries You Into the Dark", school="nature", first=5), _again("Feeds on Something Small", first=4)]
 
 
 @boss("The Tree It Would've Been")
 class TheTree(LastOne):
     PHASE_LINES = ("It's putting out shoots, and they've all got teeth.", "It's growing. You can feel the roof start to go.")
-    MECHS = [_soak("Drops a Bough"), _stack("Sap in Everything", school="nature", dispel="disease", answer="cure it (disease)"), _absorb("Standing in Its Shade", school="nature", first=5), _summon("Puts Out Shoots", "Nut With Something In It", phase=2), _wild("Its Turn")]
+    MECHS = [_soak("Drops a Bough"), _stack("Sap in Everything", school="nature", dispel="disease", answer="cure it (disease)"), _absorb("Standing in Its Shade", school="nature", first=5), _summon("Puts Out Shoots", "Blind Seedling", phase=2), _wild("Its Turn")]
 
 
 # ================================================================ THE OTHER LIGHT
@@ -86,15 +86,15 @@ class TheReader(LastOne):
 
 
 # ================================================================ THE TIP OF THE TONGUE
-@boss("The One Whose Name You've Lost")
+@boss("The One Whose Name They Took")
 class TheOldFriend(WingBoss):
-    MECHS = [_cast("It's Me!"), _drain("You Look Tired", first=2), _vuln("You Don't Remember", first=4), _steal("We Must Do Lunch", first=5)]
+    MECHS = [_cast("Tries to Say It"), _drain("You Look Tired", first=2), _vuln("You Don't Remember", first=4), _steal("You Were Friends", first=5)]
 
 
-@boss("The Word for It")
+@boss("What Kept the Names")
 class TheWord(LastOne):
-    PHASE_LINES = ("It's every other word instead, and they've all come at once.", "It's coming to you. It's nearly there.")
-    MECHS = [_soak("Nearly Had It"), _slow("Gone Again", dispel="curse", first=4), _absorb("On the Tip of It", school="arcane", first=5), _summon("All the Other Words", "What's-Its-Name", phase=2), _wild("It's Coming to You")]
+    PHASE_LINES = ("It's taken the whole shelf down, and they've all come out of it at once.", "It's stopped asking. It's looking at you, and it's got your face.")
+    MECHS = [_soak("Nine Hundred Voices"), _slow("What Were You Called", dispel="curse", first=4), _absorb("Forgotten", school="arcane", first=5), _summon("Off the Shelf", "Struck-Out Name", phase=2), _wild("Answers to Yours")]
 
 
 # ================================================================ THE TOPIARY

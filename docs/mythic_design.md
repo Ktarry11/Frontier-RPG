@@ -35,14 +35,14 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | Razorfen Kraul | the thorns pull back | The Listening Ear | Old Wax, Who Blocks the Way; What the Boar God Heard |
 | Durnholde Keep | a way under the fighting pit | The Betting Floor, terraces round a ring that's still in use | The Bookmaker, Taking All Bets; The Undefeated |
 | The Thunderwell | up, to where the weather's kept while it's small | The Storm Nursery | Matron Volta, Who Raises Them; The Runt of the Storm |
-| Thunder Axe Fortress | the ground under the name | The Axe, haft and head | The Stone That Does the Edge; The Axe That Was Here First |
-| Scholomance | the door that says no pupils | The Staff Room, an apple | The Supply Teacher; The Inspector of Schools |
+| Thunder Axe Fortress | the ground under the name | The Axe, haft and head | Keeper of the Edge; The Axe That Was Here First |
+| Scholomance | the door that says no pupils | The Staff Room, an apple | The Invigilator; The Last Examiner |
 | The Eighth Ring | the drawing of the next one | The Ninth Ring, not built yet | The Draughtsman's First Mistake; The Ring Nobody Built |
 | The King's Second Funeral | an open grave with no name on | The Third Funeral, an hourglass, and it's yours | The Undertaker, Measuring You; Your Own Good Self |
 | The Pumphouse | the hatch on the tank that nobody opens | Tank Nine | The Last Man Sent to Look; Nine, Up to the Brim |
 | Stromgarde Keep | a barred gate, and somebody saying "Halt" | The Raised Hand | The Garrison of One; The Hand That Held |
 | The Widow's Lair | a silk curtain | The Wedding, a ring with a stone in it | The Best Man, Who's Next; The First Husband |
-| The Plume's Throat | the rock pops | The Hiccup, five bubbles and each one's bigger | Old Reliable, Who's Late; The Next Eruption |
+| The Plume's Throat | the rock pops | The Hiccup, five bubbles and each one's bigger | The Geyser Under the Ridge; The Next Eruption |
 | The Black Ordu | a burnt gate, kicked down from the inside | The Burned Herd, a horseshoe | The Grey Mare, Still Smoking; The One They Were All Following |
 | Stratholme | the shop door | The Toy Shop, a jack-in-the-box | The Doll Nobody Collected; The Toymaker's Masterpiece |
 | Ambermill Tower | the hat falls off the shelf | The Hat | The Archmage's Familiar; What Was Reaching Back |
@@ -50,15 +50,15 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | Maraudon: Earth Song Falls | a slab with a hand-print on it | The Broken Heart, in two halves | The Flower That Grew Anyway; Grief, Wearing Her Face |
 | The Lapidary | the wall splits along the grain | The Flawed Stone, the side of a cut gem with a crack in it | The Apprentice's First Cut; The Flaw, Which Spread |
 | The Dead Letter Office | the slot in the wall is big enough now | Return to Sender, a sealed envelope | The Man Who Licks the Stamps; The Letter You Didn't Send |
-| The Eldest Sequoia | a knot falls out | The Acorn | The Squirrel, Who's Forgotten Where; The Tree It Would've Been |
+| The Eldest Sequoia | a knot falls out | The Acorn | The Hollow's Owl; The Tree It Would've Been |
 | The Foundations | a watertight door | The Other Light, a lighthouse that points down | The Keeper of the Other Light; What It Was a Signal For |
 | Scarlet Monastery: Library | a grille with its lock off | The Banned Shelf, a padlock undone | The Censor; The Book That Reads You |
-| The Oubliette | a door you'd forgotten | The Tip of the Tongue, a question mark | The One Whose Name You've Lost; The Word for It |
+| The Oubliette | a door you'd forgotten | The Tip of the Tongue, a question mark | The One Whose Name They Took; What Kept the Names |
 | Dire Maul: The Capital Gardens | a gap in the hedge | The Topiary, a swan | The Gardener, Who Kept Clipping; What the Garden Wanted to Be |
 | Khaz Varun | the back wall of the mountain | The Cradle | The Lullaby, Third Verse; What They Were Singing To |
 | The Drover's Boot | a plug of wool | The Other Sock | The Needle, Who Gave Up; The Smell, All Grown Up |
-| Scarlet Monastery: Armory | the door to the top shelf | The Empty Helm, a great helm from the front | The Squire, Still Polishing; The Armor That Fits Everybody |
-| The Slipways | a plate in the deck | The Anchor That Went Up | The Deckhand on the End of It; The Ship They Never Launched |
+| Scarlet Monastery: Armory | the door to the top shelf | The Empty Helm, a great helm from the front | The Squire of the Vault; The Armor That Wears Them |
+| The Slipways | a plate in the deck | The Anchor That Went Up | The Shipwright Who Struck Her Off; The Ship They Never Launched |
 | Maraudon: The Wicked Grotto | the end of a barrel | The Last Vintage, a bunch of grapes | The Treader, Purple to the Knees; What the Wine Remembers |
 | The Cabinet of Stars | the moon's drawer | The Night Off, a crescent with a star in its arms | The Understudy Moon; The Side That Nobody Sees |
 | The Mother Vein | a wall that says 'Don't Knock' | The Other Miner, a pick | The Canary, Still Singing; The One Digging the Other Way |

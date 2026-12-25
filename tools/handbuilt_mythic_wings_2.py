@@ -22,8 +22,8 @@ import math
 
 from tools.cave_kit import lobes, poly, rect, room
 
-EAR, BETS, NURSERY, AXE = "Razorfen Kraul: The Listening Ear", "Durnholde Keep: The Betting Floor", "The Thunderwell: The Storm Nursery", "Thunder Axe Fortress: The Axe"
-STAFF, NINTH, THIRD, TANK = "Scholomance: The Staff Room", "The Eighth Ring: The Ninth Ring", "The King's Second Funeral: The Third Funeral", "The Pumphouse: Tank Nine"
+EAR, BETS, NURSERY, AXE = "Razorfen Kraul: The Listening Ear", "Durnholde Keep: The Betting Floor", "The Thunderwell: The Storm Nursery", "Thunder Axe Fortress: The Axe Barrow"
+STAFF, NINTH, THIRD, TANK = "Scholomance: The Examination Hall", "The Eighth Ring: The Ninth Ring", "The King's Second Funeral: The Third Funeral", "The Pumphouse: Tank Nine"
 FLOORS = (EAR, BETS, NURSERY, AXE, STAFF, NINTH, THIRD, TANK)
 OUTSIDE = {
     "Razorfen Kraul": ("Razorfen Kraul", (166, 36), (166, 41)),
@@ -36,15 +36,15 @@ OUTSIDE = {
     "The Pumphouse": ("The Pumphouse", (80, 13), (80, 18)),
 }
 SLUG = {EAR: "ear", BETS: "bets", NURSERY: "nursery", AXE: "axe", STAFF: "staff", NINTH: "ninth", THIRD: "third", TANK: "tank"}
-SIZE = {EAR: (160, 150), BETS: (156, 150), NURSERY: (150, 166), AXE: (150, 170), STAFF: (150, 140), NINTH: (160, 160), THIRD: (140, 166), TANK: (120, 170)}
-DOOR = {EAR: (58, 149), BETS: (78, 149), NURSERY: (48, 165), AXE: (75, 169), STAFF: (75, 139), NINTH: (80, 159), THIRD: (70, 165), TANK: (60, 3)}
-START = {EAR: (58, 141), BETS: (78, 141), NURSERY: (48, 157), AXE: (75, 161), STAFF: (75, 131), NINTH: (80, 151), THIRD: (70, 157), TANK: (60, 11)}
+SIZE = {EAR: (160, 150), BETS: (156, 150), NURSERY: (150, 166), AXE: (160, 176), STAFF: (156, 172), NINTH: (160, 160), THIRD: (140, 166), TANK: (120, 170)}
+DOOR = {EAR: (58, 149), BETS: (78, 149), NURSERY: (48, 165), AXE: (80, 175), STAFF: (36, 171), NINTH: (80, 159), THIRD: (70, 165), TANK: (60, 3)}
+START = {EAR: (58, 141), BETS: (78, 141), NURSERY: (48, 157), AXE: (80, 167), STAFF: (36, 163), NINTH: (80, 151), THIRD: (70, 157), TANK: (60, 11)}
 DESC = {
     EAR: "It's warm in here, and the thorns have flowered. Somebody's whispering, a long way in. You say 'Hello?' and the whole cave leans towards you.",
     BETS: "There's a roar when you come down the steps, and there's nobody here. A slate on the wall has your name on it, and the odds have just got worse.",
     NURSERY: "There's a row of little cots, and in every one there's a small dark cloud with its thumb in. One of them rumbles in its sleep, and somebody says, 'Shhh.'",
-    AXE: "You thought that it was a corridor. It's got a grain to it, like wood. A very long way up, where the ceiling ought to be, something catches the light, and it's got an edge.",
-    STAFF: "It smells of chalk and old coffee, and there are some very good armchairs. There's a list on the door of everybody who's in detention. It's all of you.",
+    AXE: "It's a barrow, cut down into the ridge, and it's older than the fortress. There are handprints on both of the walls, hundreds of them, all at the height that an orc would put his hand to steady himself. There's a stone block at the far end, and there's an axe in it. The air's got an edge.",
+    STAFF: "It's a long cold room with rows of small desks, and there's a sheet of paper on each one, face down. There's a clock, and it's got no hands. Somebody's walking up and down between the rows, very slowly, and there's a desk at the front with your name on it.",
     NINTH: "The floor's blue, and the walls are a white line, and if you look at your hand then somebody's written its measurements next to it.",
     THIRD: "There's a black-edged card on the door, and it's got tomorrow's date on it. You turn it over. They've spelt your name right.",
     TANK: "You climb in through the hatch, and it's dark, and it's dripping. There's a ladder on the far side with a lamp at the bottom. The lamp's still lit. It's moving about.",
@@ -112,34 +112,21 @@ def build(ring, grid, each):
     ax = [("orc_brazier", 4), ("war_banner", 4), ("horde_spike_banner", 4), ("stv_arena_weapon_rack", 3)]
     P[AXE] = dict(
         seed=1724,
-        rooms={
-            "The Pommel": room(lobes((75, 148, 22, 14)), "iron", edge=ax), "The Haft": room(rect(65, 70, 85, 146, 3), "wood", edge=[("orc_brazier", 4), ("horde_spike_banner", 4)]),
-            "The Blade": room(poly((68, 74), (68, 20), (38, 8), (14, 26), (6, 50), (14, 76), (38, 92)), "steel", edge=[("orc_brazier", 4), ("war_banner", 4), ("dw_bone_heap", 3)]),
-            "The Back Spike": room(poly((82, 36), (82, 66), (140, 51)), "iron", edge=[("orc_brazier", 4), ("ip_anvil", 3)]), "The Eye of It": room(rect(62, 14, 88, 74, 4), "iron", edge=[("orc_brazier", 4)]),
-            "_edge": room(poly((26, 14), (12, 30), (8, 50), (14, 72), (30, 88), (20, 70), (16, 50), (20, 32)), "bright", **_bare), "_c1": room(lobes((108, 118, 7, 6)), "iron", **_bare), "_c2": room(lobes((40, 118, 7, 6)), "iron", **_bare),
-        },
-        links=[([(75, 140), (75, 130)], 13, "iron"), ([(82, 116), (106, 118)], 5, "iron"), ([(68, 116), (42, 118)], 5, "iron")],
-        pools=[], floors={"iron": (SK + "ab_iron_plates", .8), "wood": (CS + "heartwood_boards", .72), "steel": (UF + "storm_scorch", .8), "bright": (AZ + "wet_marble", .95)},
-        walls={"wall": (DW + "black_rock", .5)}, glows=[("bright", (210, 230, 255), 2.6, .3)],
-        bosses=[(75, 92, "The Stone That Does the Edge"), (40, 50, "The Axe That Was Here First")], final="The Axe That Was Here First",
-        dressing=[*grid(("orc_brazier",), 4, (68, 82), (82, 102, 122)), *each(4, ("ip_grindstone", 70, 146), ("ip_grindstone", 82, 150), ("orc_war_forge", 110, 50), ("ip_anvil", 100, 56), ("dw_bone_heap", 34, 32), ("dw_bone_heap", 34, 70), ("dw_bone_heap", 52, 28))],
-        bits=[("dw_bone_heap", 1)], chests=[(108, 118), (40, 118), (128, 51)],
+        rooms={"The Barrow Door": room(rect(68, 154, 92, 168, 2), "stone", edge=[]), "The Hall of Hands": room(rect(56, 96, 104, 130, 4), "stone", edge=[]), "The West Cairns": room(lobes((26, 108, 13, 12), (20, 92, 10, 10)), "earth", edge=[]), "The East Cairns": room(lobes((134, 108, 13, 12), (140, 92, 10, 10)), "earth", edge=[]), "The Block": room(lobes((80, 42, 38, 28)), "stone", edge=[]), "_worn": room(lobes((80, 42, 22, 15)), "pale", **_bare)},
+        links=[([(80, 160), (80, 170)], 13, "stone"), ([(80, 158), (80, 124)], 11, "stone"), ([(62, 112), (34, 108)], 9, "earth"), ([(98, 112), (126, 108)], 9, "earth"), ([(80, 102), (80, 62)], 13, "stone"), ([(22, 86), (30, 64), (50, 50)], 7, "earth"), ([(138, 86), (130, 64), (110, 50)], 7, "earth")],
+        pools=[], floors={"stone": (DW + "black_rock", 1.1), "earth": (NA + "mu_red_mud", .5), "pale": (SK + "ab_iron_plates", .7)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("pale", (200, 220, 255), 3.0, .18)],
+        bosses=[(80, 142, "Keeper of the Edge"), (80, 42, "The Axe That Was Here First")], final="The Axe That Was Here First",
+        dressing=[*each(4, ("mu_rr_cairn_pulled", 22, 104), ("mu_rr_cairn_pulled", 32, 114), ("mu_rr_cairn_pulled", 16, 90), ("mu_rr_cairn_pulled", 138, 104), ("mu_rr_cairn_pulled", 128, 114), ("mu_rr_cairn_pulled", 144, 90), ("orc_brazier", 62, 100), ("orc_brazier", 98, 100), ("orc_brazier", 62, 126), ("orc_brazier", 98, 126)), *each(4, ("stv_axe_rack", 56, 32), ("stv_axe_rack", 104, 32)), *each(5, ("nb_nine_banners", 80, 22)), *each(3, ("fe_bone_pile", 62, 54), ("fe_bone_pile", 100, 56))], bits=[], chests=[(20, 98), (140, 98), (108, 44)],
     )
     # ============================================================================================ THE STAFF ROOM
     sr = [("ip_bookcase", 4), ("ip_armchair", 3), ("ip_drawers", 3), ("ip_candelabra", 4)]
     P[STAFF] = dict(
         seed=1725,
-        rooms={
-            "The Corridor": room(rect(64, 116, 86, 136, 3), "flag", edge=[("ip_school_desk", 3), ("dw_iron_lamp", 5)]),
-            "The Good Chairs": room(lobes((46, 78, 36, 34), (62, 92, 26, 24)), "carpet", edge=sr), "The Marking": room(lobes((106, 74, 34, 36), (88, 90, 24, 24)), "wood", edge=[("ip_bookcase", 4), ("ip_desk", 3), ("ip_bookcase", 4), ("ip_ledger", 3)]),
-            "_core": room(lobes((75, 74, 12, 20)), "blood", **_bare), "The Stalk Cupboard": room(lobes((84, 22, 11, 9)), "flag", edge=[("ip_jar_shelf", 4), ("ip_jar_shelf", 4)]), "_c1": room(lobes((10, 122, 7, 6)), "flag", **_bare),
-        },
-        links=[([(75, 118), (75, 100)], 13, "flag"), ([(80, 44), (84, 28)], 8, "wood"), ([(24, 100), (12, 120)], 5, "flag")],
-        pools=[], floors={"flag": (PL + "keep_floor", .8), "carpet": (PL + "cathedral_runner", .72), "wood": (CS + "inn_planks", .62), "blood": (PL + "scarlet_flag", .7)},
-        walls={"wall": (DW + "black_rock", .5)}, glows=[("carpet", (255, 170, 110), 1.8, .1), ("blood", (180, 255, 140), 2.4, .16)],
-        bosses=[(74, 104, "The Supply Teacher"), (110, 72, "The Inspector of Schools")], final="The Inspector of Schools",
-        dressing=[*each(3, ("ip_armchair", 32, 64), ("ip_armchair", 50, 62), ("ip_settee", 40, 96), ("ip_tea_table", 40, 86), ("ip_fireplace", 40, 50)), *grid(("ip_school_desk",), 3, (92, 101, 119, 128), (58, 88, 98)), *each(4, ("ip_globe", 124, 46), ("ip_notice_board", 75, 126), ("ip_chandelier", 75, 74))],
-        bits=[], chests=[(84, 20), (10, 122), (24, 58)],
+        rooms={"The Waiting Room": room(rect(22, 146, 50, 164, 3), "wood", edge=[]), "The Examination Hall": room(rect(60, 86, 132, 134, 4), "wood", edge=[]), "The Marking Room": room(rect(14, 84, 40, 108, 3), "runner", edge=[]), "The Dissecting Theater": room(lobes((92, 36, 34, 24)), "tile", edge=[]), "_floor": room(lobes((92, 36, 17, 11)), "stain", **_bare)},
+        links=[([(36, 156), (36, 166)], 13, "wood"), ([(36, 152), (38, 130), (52, 116), (70, 112)], 11, "wood"), ([(34, 128), (26, 114), (26, 100)], 9, "wood"), ([(26, 90), (30, 66), (50, 48), (66, 42)], 9, "tile"), ([(100, 92), (94, 54)], 13, "tile")],
+        pools=[], floors={"wood": (CS + "library_wood", .55), "runner": (PL + "cathedral_runner", .5), "tile": (CS + "marble_grid", .55), "stain": (PL + "cathedral_runner", .34)}, walls={"wall": (DW + "rock_wall", .34)}, glows=[("stain", (170, 230, 170), 2.6, .14)],
+        bosses=[(40, 126, "The Invigilator"), (92, 36, "The Last Examiner")], final="The Last Examiner",
+        dressing=[*grid("ip_desk", 3, (70, 84, 98, 112, 126), (94, 106, 126)), *each(4, ("ip_bookcase", 18, 87), ("ip_bookcase", 28, 87), ("ip_bookcase", 36, 87), ("cv_burn_blackboard", 92, 17), ("uc_jar_shelf", 68, 28), ("uc_jar_shelf", 116, 28), ("ip_candelabra", 78, 46), ("ip_candelabra", 106, 46)), *each(3, ("ip_bench", 28, 150), ("ip_bench", 44, 150), ("ip_desk", 20, 102))], bits=[], chests=[(34, 104), (126, 116), (112, 46)],
     )
     # ============================================================================================ THE NINTH RING
     nr = [("cs_storm_rod", 5), ("cs_lens_telescope", 5), ("na_drafting_table", 3), ("cs_orrery", 6)]
@@ -196,8 +183,8 @@ def build(ring, grid, each):
 WQ, QT, EM = "Whisper With Tusks", "Quilboar at Prayer", "Ear-Mite"
 AC, PI, HB = "Voice From the Cheap Seats", "Pit Hound, Retired Undefeated", "Man With a Hot Tip"
 LC, NN, TT = "Little Cloud, Up Past Its Bedtime", "Night Nurse, Third Shift", "Tantrum"
-WP, OA, SP_ = "Whetted Shade", "Orc Who Tried to Lift It", "Spark Off the Edge"
-SU, HM2, CD = "Substitute's Substitute", "Homework, Unmarked", "Chair With Opinions"
+WP, OA, SP_ = "Whetted Shade", "Orc Who Died Lifting It", "Spark Off the Edge"
+SU, HM2, CD = "Proctor's Shade", "Swarm of Papers", "Failed Candidate"
 AN, SC, EB = "Annotation", "Scale Figure", "Rubbed-Out Wall"
 FW, MR, YB = "Mourner You've Never Met", "Wreath in the Shape of You", "Sexton With a Tape Measure"
 SR, OD, RT = "Search Party", "Overflow", "Something in the Dark With a Lamp"
@@ -205,8 +192,8 @@ TRASH = {
     EAR: [(58, 124, (WQ, QT, WQ, EM)), (40, 92, (EM, EM, QT, EM)), (84, 74, (QT, WQ, QT, WQ)), (118, 100, (EM, WQ, EM, QT)), (120, 66, (WQ, WQ, QT, EM)), (104, 42, (QT, EM, QT, WQ, WQ))],
     BETS: [(78, 126, (AC, HB, AC, AC)), (30, 90, (HB, AC, HB, PI)), (78, 82, (PI, AC, PI, AC)), (42, 60, (AC, AC, HB, PI)), (114, 60, (PI, PI, AC, HB)), (130, 100, (HB, AC, AC, HB)), (78, 24, (PI, AC, HB, AC, PI))],
     NURSERY: [(48, 142, (NN, LC, LC, NN)), (38, 116, (LC, LC, TT, NN)), (78, 104, (TT, NN, LC, LC)), (84, 74, (TT, TT, NN, LC)), (62, 62, (NN, TT, LC, TT)), (108, 26, (TT, LC, TT, NN, LC))],
-    AXE: [(75, 146, (OA, OA, WP, OA)), (75, 118, (WP, SP_, OA, WP)), (75, 58, (SP_, WP, SP_, OA)), (106, 50, (OA, WP, OA, SP_)), (54, 76, (WP, SP_, WP, OA)), (54, 26, (SP_, OA, WP, SP_, WP))],
-    STAFF: [(75, 122, (HM2, SU, HM2, HM2)), (62, 104, (CD, SU, CD, HM2)), (26, 92, (CD, CD, SU, HM2)), (92, 104, (HM2, SU, HM2, CD)), (122, 92, (SU, HM2, SU, CD)), (84, 48, (SU, CD, HM2, SU, HM2))],
+    AXE: [(80, 162, (OA, WP, OA, SP_)), (72, 114, (WP, OA, SP_, WP)), (92, 106, (SP_, OA, WP, OA)), (26, 106, (OA, OA, WP, SP_)), (134, 106, (WP, SP_, WP, OA)), (80, 82, (SP_, WP, OA, WP)), (52, 44, (WP, OA, SP_, WP, OA))],
+    STAFF: [(36, 158, (SU, CD, HM2, CD)), (78, 114, (CD, HM2, CD, SU)), (106, 114, (HM2, HM2, CD, SU)), (120, 98, (CD, SU, HM2, CD)), (26, 98, (SU, HM2, HM2, CD)), (40, 62, (CD, CD, SU, HM2)), (96, 66, (HM2, SU, CD, HM2, CD))],
     NINTH: [(80, 104, (AN, SC, AN, SC)), (36, 104, (SC, EB, AN, AN)), (124, 104, (EB, AN, SC, AN)), (24, 70, (EB, SC, EB, AN)), (136, 70, (SC, SC, AN, EB)), (52, 40, (AN, EB, AN, SC)), (108, 40, (EB, SC, AN, EB, AN))],
     THIRD: [(70, 146, (FW, FW, MR, YB)), (40, 134, (MR, FW, MR, FW)), (100, 134, (YB, FW, FW, MR)), (70, 118, (YB, YB, MR, FW)), (70, 62, (MR, FW, YB, FW)), (38, 22, (FW, MR, FW, YB)), (102, 22, (MR, YB, FW, MR, FW))],
     TANK: [(60, 26, (SR, OD, SR, RT)), (34, 84, (OD, OD, SR, RT)), (86, 84, (RT, SR, OD, OD)), (60, 100, (RT, RT, OD, SR)), (28, 128, (OD, SR, RT, OD)), (92, 128, (SR, RT, SR, OD)), (60, 152, (RT, OD, RT, OD, SR))],
