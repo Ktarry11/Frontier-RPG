@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Caverns of Time's builders in the one order that works, start to finish (as tools/build_silithus_all.py).
+"""The Unwound Hours' builders in the one order that works, start to finish (as tools/build_silithus_all.py).
 
     PYTHONPATH=. python3 tools/build_caverns_all.py
 """

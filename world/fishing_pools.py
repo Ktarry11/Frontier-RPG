@@ -124,7 +124,7 @@ ZONE_POOLS = {
     "holdfasts": ("pool_whirlpool",), "reef_wall": ("pool_whirlpool", "pool_brine"),
     "coral_gardens": ("pool_whirlpool", "pool_brine"), "brine_marches": ("pool_whirlpool",),
     "glow_plains": ("pool_glowing",), "lantern_trench": ("pool_glowing",),
-    # the Caverns of Time (24 Dec 2026): each age's own water
+    # the Unwound Hours (24 Dec 2026): each age's own water
     "unnamed_shore": ("pool_coast", "pool_fresh"), "unfinished_hills": ("pool_river", "pool_fresh"),
     "lantern_provinces": ("pool_moonlit", "pool_river"), "moon_road": ("pool_moonlit",),
     "quiet_azeroth": ("pool_river", "pool_oasis"), "stopped_sea": ("pool_brine", "pool_coast"),

@@ -2251,6 +2251,7 @@
         "form_name": "Trench Hagfish",
         "sprite": "assets/creatures/abyss_trench_hagfish.png",
         "worn_by": [
+          "Bilge Lurker",
           "Fall Hagfish",
           "Glowless Hagfish",
           "Trench Hagfish"
@@ -3228,7 +3229,8 @@
         "worn_by": [
           "Azure Whelp",
           "Clutch Whelp",
-          "Mazthoril Whelp"
+          "Mazthoril Whelp",
+          "Smoulder, Who Never Grew"
         ]
       },
       "icon_id": "col_charm_dragonkin",
@@ -4000,6 +4002,7 @@
           "Hunt-King Valorin",
           "Jen'shala, the House Favourite",
           "Overlord Ramtusk",
+          "Rat-Keeper",
           "Saltback",
           "Tenth Banner Bowman",
           "Thane Korrin Stonewatch",
@@ -4052,6 +4055,7 @@
           "Peril Packmaster",
           "Pitboss Grebble Vask",
           "Ravenclaw Drudger",
+          "Trusty With a Club",
           "Vek'tar the Unbeaten",
           "Wailing Guardsman",
           "Wall-Watcher Teague"
@@ -4078,6 +4082,7 @@
           "Cursed Noble",
           "Gorrek Passkeeper",
           "Grevan the Gatekeeper",
+          "Prisoner Eleven",
           "Roogug",
           "Sergeant Ironvein",
           "Sergeant-at-Arms Varth",
@@ -4213,7 +4218,8 @@
         "form_name": "Old Bonnie",
         "sprite": "assets/creatures/bayou_bull_gator.png",
         "worn_by": [
-          "Old Bonnie"
+          "Old Bonnie",
+          "Old Nine-Eggs"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -4422,14 +4428,14 @@
     },
     {
       "id": "form_black_dragonspawn",
-      "name": "Charm of the Scar Dragonspawn",
+      "name": "Charm of the Rake-Born Drakonid",
       "kind": "form",
       "price": 1770000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Scar Dragonspawn.",
+      "blurb": "Walk the map as a Rake-Born Drakonid.",
       "effect": {
         "form_id": "form_black_dragonspawn",
-        "form_name": "Scar Dragonspawn",
+        "form_name": "Rake-Born Drakonid",
         "sprite": "assets/creatures/black_dragonspawn.png",
         "worn_by": [
           "Black Dragonspawn Burner",
@@ -4437,6 +4443,7 @@
           "Dragonspawn Hunter",
           "Hollow Dragonspawn",
           "Kiln Dragonspawn",
+          "Rake-Born Drakonid",
           "Scar Dragonspawn"
         ]
       },
@@ -4461,7 +4468,8 @@
           "Clutch Drake",
           "Scar Brood-Drake",
           "Scar Drake",
-          "Scorch Drake"
+          "Scorch Drake",
+          "The Broody One"
         ]
       },
       "icon_id": "col_charm_dragonkin",
@@ -4493,20 +4501,21 @@
     },
     {
       "id": "form_black_whelp",
-      "name": "Charm of the Scar Whelp",
+      "name": "Charm of the Cinderfen Whelp",
       "kind": "form",
       "price": 1810000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Scar Whelp.",
+      "blurb": "Walk the map as a Cinderfen Whelp.",
       "effect": {
         "form_id": "form_black_whelp",
-        "form_name": "Scar Whelp",
+        "form_name": "Cinderfen Whelp",
         "sprite": "assets/creatures/black_whelp.png",
         "worn_by": [
           "Brood Whelp",
           "Brood-Cell Whelp",
           "Burn Line Whelp",
           "Camp-Raiding Whelp",
+          "Cinderfen Whelp",
           "Hollow Whelp",
           "Kiln Whelp",
           "Scar Whelp"
@@ -4921,6 +4930,7 @@
         "sprite": "assets/creatures/bog_lord_2.png",
         "worn_by": [
           "Bog Creature",
+          "Burnt Bog Lord",
           "Cypress Bog Lord"
         ]
       },
@@ -5526,6 +5536,7 @@
           "Grey Shore Strider",
           "Hollow Crab",
           "Isle Coconut Crab",
+          "Mooring Crab",
           "Old Ironshell",
           "Quiet Coast Crawler",
           "Saltcrust Crab",
@@ -5554,6 +5565,7 @@
         "worn_by": [
           "Bargebreaker Crab",
           "Blind Water Crab",
+          "Gull-Eater Crab",
           "Old Greyshell",
           "Puddle Crab",
           "Scald-Shell Crab",
@@ -5698,6 +5710,7 @@
         "sprite": "assets/creatures/crocolisk_2.png",
         "worn_by": [
           "Black-Water Gulper",
+          "Causeway Crocolisk",
           "Fenwater Crocolisk",
           "Interrogator Vishas",
           "Lagoon Crocolisk",
@@ -10816,17 +10829,18 @@
     },
     {
       "id": "form_cv_fever_noble",
-      "name": "Charm of the Fever-Bright Guest",
+      "name": "Charm of the Seconder of Motions",
       "kind": "form",
-      "price": 3360000,
+      "price": 2090000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Fever-Bright Guest.",
+      "blurb": "Walk the map as a Seconder of Motions.",
       "effect": {
         "form_id": "form_cv_fever_noble",
-        "form_name": "Fever-Bright Guest",
+        "form_name": "Seconder of Motions",
         "sprite": "assets/creatures/cv_fever_noble.png",
         "worn_by": [
-          "Fever-Bright Guest"
+          "Fever-Bright Guest",
+          "Seconder of Motions"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -12371,17 +12385,18 @@
     },
     {
       "id": "form_dg_admiral_grey",
-      "name": "Charm of Admiral Halloway Grey",
+      "name": "Charm of The Harbormaster, Still Signing Them In",
       "kind": "form",
-      "price": 7220000,
+      "price": 6100000,
       "rarity": "epic",
-      "blurb": "Walk the map as Admiral Halloway Grey, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Harbormaster, Still Signing Them In, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_dg_admiral_grey",
-        "form_name": "Admiral Halloway Grey",
+        "form_name": "The Harbormaster, Still Signing Them In",
         "sprite": "assets/creatures/dg_admiral_grey.png",
         "worn_by": [
-          "Admiral Halloway Grey"
+          "Admiral Halloway Grey",
+          "The Harbormaster, Still Signing Them In"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -14586,6 +14601,7 @@
         "sprite": "assets/creatures/dragon_whelp.png",
         "worn_by": [
           "Ashwing Whelp",
+          "Emberden Hatchling",
           "Razorjaw Whelp",
           "Sootwing"
         ]
@@ -14627,6 +14643,7 @@
         "sprite": "assets/creatures/drowned_sailor_1.png",
         "worn_by": [
           "Drowned Castaway",
+          "Drowned Levy",
           "Drowned Pilgrim",
           "Drowned Troll",
           "Drowned Wretch",
@@ -14658,6 +14675,7 @@
           "Drowned Harpooner",
           "Gaharrz the Drowned",
           "Moj'bashi the Drowned",
+          "The Pilot, Bringing Her In",
           "Zul'Marosh Drowned"
         ]
       },
@@ -14679,6 +14697,7 @@
         "worn_by": [
           "Cave Drowned",
           "Drowned Miner",
+          "Drowned Stevedore",
           "Grimewick the Drowned",
           "Sodden Digger",
           "Sunken Court Drowned",
@@ -15759,6 +15778,7 @@
           "Molten Brute",
           "Molten Elemental",
           "Old Scoria",
+          "Peat-Fire",
           "Throat Slagguard",
           "Tube Molten Fiend"
         ]
@@ -16788,18 +16808,19 @@
     },
     {
       "id": "form_fe_coast_hydra",
-      "name": "Charm of the Sardor Hydra",
+      "name": "Charm of the Tidefury Hydra",
       "kind": "form",
-      "price": 1270000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Sardor Hydra.",
+      "price": 640000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Tidefury Hydra.",
       "effect": {
         "form_id": "form_fe_coast_hydra",
-        "form_name": "Sardor Hydra",
+        "form_name": "Tidefury Hydra",
         "sprite": "assets/creatures/fe_coast_hydra.png",
         "worn_by": [
           "Ravenwind Hydra",
-          "Sardor Hydra"
+          "Sardor Hydra",
+          "Tidefury Hydra"
         ]
       },
       "icon_id": "col_charm_serpent",
@@ -16917,7 +16938,8 @@
         "form_name": "Gordunni Mauler",
         "sprite": "assets/creatures/fe_gordunni_mauler.png",
         "worn_by": [
-          "Gordunni Mauler"
+          "Gordunni Mauler",
+          "Stonemaul Straggler"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -17029,17 +17051,18 @@
     },
     {
       "id": "form_fe_makrura",
-      "name": "Charm of the Hatecrest Makrura",
+      "name": "Charm of the Rimwater Makrura",
       "kind": "form",
-      "price": 1980000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Hatecrest Makrura.",
+      "price": 1070000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Rimwater Makrura.",
       "effect": {
         "form_id": "form_fe_makrura",
-        "form_name": "Hatecrest Makrura",
+        "form_name": "Rimwater Makrura",
         "sprite": "assets/creatures/fe_makrura.png",
         "worn_by": [
-          "Hatecrest Makrura"
+          "Hatecrest Makrura",
+          "Rimwater Makrura"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -20490,6 +20513,7 @@
         "worn_by": [
           "Ashbury's Footman",
           "Burned Farmhand",
+          "Cellar Militia",
           "Durnholde Watchman",
           "Hillsbrad Farmhand",
           "Hillsbrad Militiaman",
@@ -23543,6 +23567,7 @@
         "form_name": "Coastal Murloc",
         "sprite": "assets/creatures/murloc_3.png",
         "worn_by": [
+          "Bluefen Fisher",
           "Bluegill Tidehunter",
           "Coastal Murloc",
           "Daggerspine Murloc"
@@ -23588,6 +23613,7 @@
         "form_name": "Murloc Oracle",
         "sprite": "assets/creatures/murloc_oracle.png",
         "worn_by": [
+          "Bluefen Tide-Talker",
           "Bluegill Oracle",
           "Murloc Oracle",
           "Vile Fin Minor Oracle"
@@ -24583,7 +24609,8 @@
         "form_name": "Forgotten Prisoner",
         "sprite": "assets/creatures/ob_forgotten_prisoner.png",
         "worn_by": [
-          "Forgotten Prisoner"
+          "Forgotten Prisoner",
+          "Lifer"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -24777,7 +24804,8 @@
           "Mosh'Ogg Brute",
           "Mosh'Ogg Rockthrower",
           "Nethander Ogre",
-          "Ogre Maul-Hand"
+          "Ogre Maul-Hand",
+          "The Toll Collector"
         ]
       },
       "icon_id": "col_charm_giant",
@@ -24962,6 +24990,7 @@
           "Bosun Grell Tarpot",
           "Bosun Harl Greave",
           "Bosun Harlow",
+          "Cooper Hask, Who Drinks With His Work",
           "Drownbell Bosun",
           "Gaffer Thorne",
           "Southsea Swabbie",
@@ -25048,6 +25077,7 @@
         "sprite": "assets/creatures/pirate_cutthroat_2.png",
         "worn_by": [
           "Bloodsail Cannoneer",
+          "Salvage Cutthroat",
           "Southsea Brigand",
           "Southsea Cannoneer",
           "Southsea Powdermonkey"
@@ -25376,25 +25406,26 @@
     },
     {
       "id": "form_pl_darrowshire_ghost",
-      "name": "Charm of the Ghostly Citizen",
+      "name": "Charm of the Somebody's Neighbor",
       "kind": "form",
-      "price": 3490000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Ghostly Citizen.",
+      "price": 1190000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Somebody's Neighbor.",
       "effect": {
         "form_id": "form_pl_darrowshire_ghost",
-        "form_name": "Ghostly Citizen",
+        "form_name": "Somebody's Neighbor",
         "sprite": "assets/creatures/pl_darrowshire_ghost.png",
         "worn_by": [
           "Darrowshire Spirit",
           "Ghostly Citizen",
           "Oilskin With Nobody In It",
           "Purser Glint, Still Collecting",
+          "Somebody's Neighbor",
           "The Dalson Ghost",
           "The Man With the List"
         ]
       },
-      "icon_id": "col_charm_spirit",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_pl_darrowshire_ghost",
       "needs_art": false
     },
@@ -25839,6 +25870,7 @@
         "sprite": "assets/creatures/ps_bog_eel.png",
         "worn_by": [
           "Raincatch Eel",
+          "Rim Eel",
           "Stranded Eel"
         ]
       },
@@ -25848,24 +25880,23 @@
     },
     {
       "id": "form_ps_bog_hulk",
-      "name": "Charm of the Bog Hulk",
+      "name": "Charm of The Thing Under the Peat",
       "kind": "form",
-      "price": 3330000,
+      "price": 2070000,
       "rarity": "rare",
-      "blurb": "Walk the map as Bog Hulk. Nobody sells this one.",
+      "blurb": "Walk the map as a The Thing Under the Peat.",
       "effect": {
         "form_id": "form_ps_bog_hulk",
-        "form_name": "Bog Hulk",
+        "form_name": "The Thing Under the Peat",
         "sprite": "assets/creatures/ps_bog_hulk.png",
         "worn_by": [
-          "Bog Hulk"
+          "Bog Hulk",
+          "The Thing Under the Peat"
         ]
       },
-      "icon_id": "col_charm_plant",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_ps_bog_hulk",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_ps_bog_lurker",
@@ -25891,25 +25922,24 @@
     },
     {
       "id": "form_ps_boss_bog_hag",
-      "name": "Charm of Gryla",
+      "name": "Charm of Grandmother Sedge",
       "kind": "form",
-      "price": 5020000,
+      "price": 4650000,
       "rarity": "epic",
-      "blurb": "Walk the map as Gryla. Nobody sells this one.",
+      "blurb": "Walk the map as Grandmother Sedge, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_ps_boss_bog_hag",
-        "form_name": "Gryla",
+        "form_name": "Grandmother Sedge",
         "sprite": "assets/creatures/ps_boss_bog_hag.png",
         "worn_by": [
+          "Grandmother Sedge",
           "Gryla",
           "Old Mother Sedge"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_bird",
       "art": "col_form_ps_boss_bog_hag",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_ps_boss_breach_gnawer",
@@ -27062,6 +27092,7 @@
         "form_name": "Bloodvine Raptor",
         "sprite": "assets/creatures/raptor_3.png",
         "worn_by": [
+          "Ashfen Raptor",
           "Bloodvine Raptor",
           "Dunecrest Raptor",
           "Greenbelt Raptor",
@@ -27109,6 +27140,7 @@
         "sprite": "assets/creatures/rat_plague_1.png",
         "worn_by": [
           "Bilge Rat",
+          "Cask Rat",
           "Crypt Rat Swarm",
           "Drag Rat",
           "Grave Rat",
@@ -27628,6 +27660,7 @@
         "form_name": "Red Dragonspawn Renegade",
         "sprite": "assets/creatures/red_dragonspawn.png",
         "worn_by": [
+          "Nest-Warmer",
           "Red Dragonspawn Renegade"
         ]
       },
@@ -30720,6 +30753,7 @@
           "Aunt Drusilla, Who Was Left Nothing",
           "Aunt Lavinia, Who Only Writes for Money",
           "Lady Illucia Barov",
+          "Madam Speaker, Who Has the Floor",
           "The Best Dancer"
         ]
       },
@@ -30764,6 +30798,7 @@
           "Spectral Tutor",
           "Substitute's Substitute",
           "The Welcoming Party",
+          "Tide-Clerk",
           "Wrong Address"
         ]
       },
@@ -31206,6 +31241,7 @@
         "form_name": "Kennel Hound",
         "sprite": "assets/creatures/sdb_kennel_hound.png",
         "worn_by": [
+          "Good Dog",
           "Kennel Hound",
           "Rex, Who's Had Nine Postmen"
         ]
@@ -31245,7 +31281,8 @@
         "form_name": "Hungry War-Hound",
         "sprite": "assets/creatures/sdb_war_hound.png",
         "worn_by": [
-          "Hungry War-Hound"
+          "Hungry War-Hound",
+          "Lock-Up Hound"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -31942,7 +31979,8 @@
           "Causeway Siren",
           "Daggerspine Siren",
           "Naga Siren",
-          "Saltscale Siren"
+          "Saltscale Siren",
+          "Widow Current"
         ]
       },
       "icon_id": "col_charm_serpent",
@@ -34136,7 +34174,8 @@
         "sprite": "assets/creatures/slime_green_2.png",
         "worn_by": [
           "Deepmuck",
-          "Sludge Elemental"
+          "Sludge Elemental",
+          "Something in a Jar"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -34260,17 +34299,18 @@
     },
     {
       "id": "form_sm_boss_interrogator",
-      "name": "Charm of Interrogator Maelis",
+      "name": "Charm of the Warder on the Wrong Side",
       "kind": "form",
-      "price": 3010000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Interrogator Maelis, which most people only ever see at the end of a dungeon.",
+      "price": 1210000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Warder on the Wrong Side.",
       "effect": {
         "form_id": "form_sm_boss_interrogator",
-        "form_name": "Interrogator Maelis",
+        "form_name": "Warder on the Wrong Side",
         "sprite": "assets/creatures/sm_boss_interrogator.png",
         "worn_by": [
-          "Interrogator Maelis"
+          "Interrogator Maelis",
+          "Warder on the Wrong Side"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -34373,6 +34413,7 @@
           "Longleg the Stalker",
           "Mother Amberwing",
           "Night Web Matriarch",
+          "Pantry Spider",
           "Saltcrust Skitterer",
           "Searing Lava Spider",
           "The Pale Weaver"
@@ -34431,6 +34472,7 @@
         "worn_by": [
           "Brood Tunnel-Guard",
           "Cauldron Lava Spider",
+          "Darkmist Weaver",
           "Gloom Spider",
           "Nest Guardian",
           "Plagued Crypt Crawler",
@@ -36827,7 +36869,8 @@
         "sprite": "assets/creatures/swamp_mosquito_swarm.png",
         "worn_by": [
           "Bayou Mosquito Swarm",
-          "Fen Mosquito Swarm"
+          "Fen Mosquito Swarm",
+          "Lantern Midges"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -37333,7 +37376,8 @@
         "sprite": "assets/creatures/tentacle_horror_2.png",
         "worn_by": [
           "Deepwater Horror",
-          "Ul'gotha, Mother of the Deep"
+          "Ul'gotha, Mother of the Deep",
+          "What Came Up the Chain"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -39918,6 +39962,7 @@
         "form_name": "The Tolling Bell",
         "sprite": "assets/creatures/um_tolling_bell.png",
         "worn_by": [
+          "The Bell Under the Harbor",
           "The Clapper",
           "The Tolling Bell"
         ]
@@ -40315,25 +40360,24 @@
     },
     {
       "id": "form_vine_strangler_2",
-      "name": "Charm of the Dreamrot Lasher",
+      "name": "Charm of the Withervine Choker",
       "kind": "form",
-      "price": 440000,
+      "price": 930000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as Dreamrot Lasher. Nobody sells this one.",
+      "blurb": "Walk the map as a Withervine Choker.",
       "effect": {
         "form_id": "form_vine_strangler_2",
-        "form_name": "Dreamrot Lasher",
+        "form_name": "Withervine Choker",
         "sprite": "assets/creatures/vine_strangler_2.png",
         "worn_by": [
           "Dreamrot Lasher",
-          "Lily Strangler"
+          "Lily Strangler",
+          "Withervine Choker"
         ]
       },
       "icon_id": "col_charm_plant",
       "art": "col_form_vine_strangler_2",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_vine_strangler_3",

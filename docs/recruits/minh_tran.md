@@ -127,7 +127,7 @@ strike it to hear it any more.
 - **Kept:** 23 years of air traffic control at Tân Sơn Nhất, forty futures, the one where nobody dies, the calmest person
   in the room by conditioning, never letting his voice carry his pulse, the daughter in Melbourne, two hubs and two
   continents, the survivable set, the handover, appointing himself, the rota of one, and one hour since 2003.
-- **Moved to match the game:** his recruit text says the Caverns of Time, which aren't in the game. The game places him in
+- **Moved to match the game:** his recruit text says the Unwound Hours, which aren't in the game. The game places him in
   the Northern Barrens, so he keeps watch over a dry riverbed there where time slips. That riverbed is new; tell me if
   you'd rather not add it.
 

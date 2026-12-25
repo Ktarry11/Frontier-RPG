@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Caverns of Time's three towns: First Fire, Lanternwake and the Last Open Shop, and everybody who lives in them. Idempotent.
+"""The Unwound Hours' three towns: First Fire, Lanternwake and the Last Open Shop, and everybody who lives in them. Idempotent.
 
     PYTHONPATH=. python3 tools/build_caverns_towns.py
 

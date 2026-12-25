@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fit the Caverns of Time's 35 dungeon bosses to a careful party in heroic gear -> data/balance/caverns_deeps.json.
+"""Fit the Unwound Hours' 35 dungeon bosses to a careful party in heroic gear -> data/balance/caverns_deeps.json.
 
     PYTHONPATH=. python3 tools/fit_caverns_deeps.py [--part 0/2] [--only NAME] [--report] [--fights 6]
 

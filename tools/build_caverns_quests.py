@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-The Caverns of Time's quests (60): the letter, the Long Lodge and the first three ages. Idempotent.
+The Unwound Hours' quests (60): the letter, the Long Lodge and the first three ages. Idempotent.
 
     PYTHONPATH=. python3 tools/build_caverns_quests.py
 

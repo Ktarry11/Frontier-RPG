@@ -1,4 +1,4 @@
-"""The Caverns of Time's five dungeons: who's in them, what they do, what they drop and what the Atlas says. Read by
+"""The Unwound Hours' five dungeons: who's in them, what they do, what they drop and what the Atlas says. Read by
 tools/build_caverns_deeps.py. The maps are tools/handbuilt_caverns_deeps.py and the bosses' scripts combat/encounters/caverns_deeps.py.
 
 BOSSES  name -> (template, picture until there's a sheet, None, school, (swing, second, heavy, spread, big area, big hit, last stand), is it an area, health)

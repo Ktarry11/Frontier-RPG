@@ -551,7 +551,7 @@ class PortalManager:
                 (60, 2): ("Northern Tanaris", 60, 108),
                 (176, 96): ("Glittervein", 6, 96),
                 (46, 157): ("The Lakkari Basin", 184, 19),   # the south gate: down into Un'Goro
-                (26, 138): ("The Long Lodge", 75, 121),      # the Stair down to the Caverns of Time
+                (26, 138): ("The Long Lodge", 75, 121),      # the Stair down to the Unwound Hours
                 (140, 22): ("Fourth Peg", 48, 69),      # the town's south gate (tools/handbuilt_fourth_peg.py)
                 # SIX SINKHOLES, ONE UNDERGROUND. Kyle, 13 Nov 2026: "another underground layer
                 # entered by each sinkhole that links up underground." Each pit's centre goes down

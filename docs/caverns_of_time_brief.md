@@ -1,5 +1,7 @@
 # The Caverns of Time: the second big level-60 zone
 
+> Renamed **The Unwound Hours** on 24 Dec 2026 (Kyle). The old name below is history.
+
 **Status (24 Dec 2026): built. The hub and ten maps, 115 quests, the Long Hunt, the hidden places, the seven bosses (`tools/build_caverns_bosses.py`), the five dungeons (`tools/build_caverns_deeps.py`) and the crafting (`tools/build_caverns_crafting.py`) and the three towns (`tools/build_caverns_towns.py`) are in; `tools/build_caverns_all.py` rebuilds the lot in order. The pictures are borrowed until Kyle's sheets come.**
 
 ## Decided by Kyle (23 Dec 2026)

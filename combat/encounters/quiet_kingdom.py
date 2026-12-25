@@ -28,7 +28,6 @@ class MotherSuet(Patterned):
 
 @boss("Old Bell-Rope")
 class OldBellRope(Patterned):
-    NORMAL = {"kit_damage": 0.9}
     HEROIC = {}
     MECHS = [M("row", "One for Every Year", every=(5, 4), first=2, turns=2, power=(0.24, 1.2), school="arcane"),
              M("slow", "Deafened", heroic=True, at="healer", every=(0, 4), first=3, power=(0, 50), turns=(0, 4), dispel="curse", school="shadow")]

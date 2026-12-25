@@ -232,7 +232,7 @@ SETS = {
                    again("crit", 14, 4)),
     "ds_sr_vault": ("Keepers of the Oldest Vault", "spires_root", ("Oldest Vault's Mantle", "Palm-Worn Wraps", "Grand Artificer's Robes"), HP,
                     ward("Vaulted", 14, 5, 3, 7)),
-    # ---- the Caverns of Time's five (24 Dec 2026)
+    # ---- the Unwound Hours' five (24 Dec 2026)
     "ds_cv_rejects": ("The Reject Shelf", "caverns_deeps", ("Thrown-Clay Breastplate", "Hands It Practised On", "Left Boot of Eleven"), STR,
                       buff("Nearly Right", "crit", 16, 5, 3, damage_dealt_pct=6)),
     "ds_cv_scraps": ("Swept Into the Corner", "caverns_deeps", ("Mane With Scales In It", "Bag of Bits", "Thumb-Smoothed Cuirass"), AGI,

@@ -1,5 +1,5 @@
 """
-The Caverns of Time's quests (level 60): the letter, the Long Lodge and the first three ages (docs/caverns_of_time_brief.md).
+The Unwound Hours' quests (level 60): the letter, the Long Lodge and the first three ages (docs/caverns_of_time_brief.md).
 Read by tools/build_caverns_quests.py.
 
 THE STORY. Time's cracked, and nobody down here did it. Oryon's people, the Long Hunt, live in the lodge under it, and he's

@@ -1,5 +1,5 @@
 """
-The Caverns of Time's quests in the ages underneath and the Red Court (docs/caverns_of_time_brief.md). Read by
+The Unwound Hours' quests in the ages underneath and the Red Court (docs/caverns_of_time_brief.md). Read by
 tools/caverns_quests.py, whose rules and helpers these use.
 
 THE STORY. Oryon's told you her name, and the cracks go further down. Under each of the three ages there's what came of it: the last

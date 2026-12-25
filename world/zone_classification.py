@@ -103,7 +103,7 @@ DUNGEONS = [
     "The Meridian Athenaeum: Late Returns", "Scarlet Monastery: The Confessional", "Uldaman: The Empty Cell", "The Gravity Foundry: The Upside Floor",
     "Razorfen Kraul: The Listening Ear", "Durnholde Keep: The Betting Floor", "The Thunderwell: The Storm Nursery", "Thunder Axe Fortress: The Axe",
     "Scholomance: The Staff Room", "The Eighth Ring: The Ninth Ring", "The King's Second Funeral: The Third Funeral", "The Pumphouse: Tank Nine",
-    # the Caverns of Time's five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
+    # the Unwound Hours' five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
     "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Hour That Stuck", "The Makers' Yard",
     "The Festival House", "The Ninth Generation", "The Old Drag: The First Camp", "The Old Drag",
     # the sea's five, heroic only at item level 69 (tools/build_sea_dungeons.py, world/heroic.HEROIC_ONLY; 10 Dec 2026)
@@ -152,7 +152,7 @@ DUNGEONS = [
                                      # three wings off one mouth, counted separately like Scarlet Monastery (20 Dec 2026)
 ]
 from world.homebrew_zones import dungeons as _homebrew  # noqa: E402  (the homebrew levelling zones' dungeons, 24 Dec 2026)
-DUNGEONS += sorted(_homebrew())
+DUNGEONS += _homebrew()
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode
 # Mine it stays off this list and keeps its ore.
 

@@ -69,6 +69,9 @@ _MARKERS = {"landmark", "npc", "chest", "boss_marker", "gathering_node", "water"
             "shallow_water", "link"}
 _ROCK = {"cliff", "wall", "rock"}
 
+#: how much bigger than a person some peoples stand
+BIG_FOLK = {"ogre": 1.35}
+
 class TilemapRenderer:
     """Renders tilemaps as textured (or flat-color fallback) grids with camera viewport."""
 
@@ -1442,7 +1445,7 @@ class TilemapRenderer:
                 elif os.path.exists(f"{own}/down.png"):
                     sprite = get_npc_sprite(own, "down", tile_height=int(self.tile_size * self.npc_sprite_scale))
                 if sprite is None and base_path:
-                    sprite = get_npc_sprite(base_path, getattr(vendor, "facing", "down"), tile_height=int(self.tile_size * self.npc_sprite_scale))
+                    sprite = get_npc_sprite(base_path, getattr(vendor, "facing", "down"), tile_height=int(self.tile_size * self.npc_sprite_scale * BIG_FOLK.get(getattr(vendor, "race", None), 1.0)))
                 if sprite is not None:
                     sx = screen_x + (self.tile_size - sprite.get_width()) // 2
                     sy = screen_y + self.tile_size - sprite.get_height()
@@ -1525,7 +1528,7 @@ class TilemapRenderer:
                 # bottom-aligned below, so a bigger one grows upward and his feet stay on his
                 # tile.
                 tile_h = int(self.tile_size * self.npc_sprite_scale
-                             * float(getattr(npc, "sprite_scale", 1.0) or 1.0))
+                             * float(getattr(npc, "sprite_scale", 1.0) or 1.0) * BIG_FOLK.get(getattr(npc, "race", None), 1.0))
                 sprite = None
                 if getattr(npc, "invisible", False):
                     continue        # your town's board: the board you built is the picture

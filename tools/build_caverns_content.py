@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Caverns of Time's creatures, first three ages: the outside maps' animals and people, their rares and rare loot, the
+"""The Unwound Hours' creatures, first three ages: the outside maps' animals and people, their rares and rare loot, the
 encounter tables, zone levels and gathering. Idempotent.
 
     PYTHONPATH=. python3 tools/build_caverns_content.py          # then tools/build_caverns_all.py
@@ -298,7 +298,7 @@ def main():
     nd = json.loads(p.read_text(encoding="utf-8"))
     nd["zones"].update({k: dict(v) for k, v in NODES.items()})
     p.write_text(json.dumps(nd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    out = {"_notes": "The Caverns of Time's open-world rares (60). ONE item per kill from the rare's four; item level 67. Hand-authored in tools/build_caverns_content.py."}
+    out = {"_notes": "The Unwound Hours' open-world rares (60). ONE item per kill from the rare's four; item level 67. Hand-authored in tools/build_caverns_content.py."}
     out.update(rare_loot)
     RARE_LOOT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     env = {**os.environ, "PYTHONPATH": str(ROOT)}

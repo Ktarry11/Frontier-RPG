@@ -690,7 +690,7 @@ BLURBS.update({
         "summary": "Chronomancers wear cloth and bend time with arcane magic. They can fight with a wand and strange "
                    "devices, let decay work on a target across many turns, or heal by undoing wounds rather than "
                    "closing them.",
-        "lore": "Chronomancers learned their art from the bronze dragons of the Caverns of Time, or claim they did. "
+        "lore": "Chronomancers learned their art from the bronze dragons of the Unwound Hours, or claim they did. "
                 "They talk about the past as if it were somewhere they'd recently visited, and some of them are "
                 "probably telling the truth.",
         "specs": [

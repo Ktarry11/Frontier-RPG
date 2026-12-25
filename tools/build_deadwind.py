@@ -117,7 +117,7 @@ AMBIENT = {
                  "The Dark Lady wants eyes on the middle of the pass, and the living don't last out here. I don't "
                  "have that problem. The things out there are older and younger than they should be, sometimes both "
                  "at once."),
-    "dw_grull": ("Grull the Younger", "ogre", M, 1, "right",
+    "dw_grull": ("Grull the Younger", "ogre", M, 24, "right",
                  "The little one in me remembers when the clan used to sing. The big one remembers what the clan did "
                  "after the singing stopped. Both of us want it finished."),
     "dw_ariden": ("Ariden", "human", M, 5, "right",

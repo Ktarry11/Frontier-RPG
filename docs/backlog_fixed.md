@@ -7,6 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 24 Dec 2026 (Dustwallow Marsh)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Nothing between the Barrens and the sea, and few zones at 36-45 | Dustwallow Marsh: three open maps, an ogre town, a dungeon on three floors, two caves, 50 quests, 38 Storied items (`docs/dustwallow_brief.md`) | `tools/levelling_zone.py dustwallow` |
+| No ogre townspeople art (Kyle: "we don't have ogre npc sprites") | His DW1 sheet, 24 of them, and ogres stand a third taller than everybody else | `qa_npc_appearance` |
+| "Caverns of Time" was somebody else's name | The Unwound Hours, everywhere in the game (Kyle, 24 Dec) | none |
+
 ## 24 Dec 2026 (the loot screen, and easier living)
 
 | What was wrong | What fixed it | Guard |

@@ -1,5 +1,5 @@
 """
-The Caverns of Time's five dungeons: two quests each, and Oryon's at the end of all five. Read by tools/caverns_quests.py, whose rules and
+The Unwound Hours' five dungeons: two quests each, and Oryon's at the end of all five. Read by tools/caverns_quests.py, whose rules and
 helpers these use. The dungeons are tools/handbuilt_caverns_deeps.py.
 
 The first of a pair sends you in for somebody or something, and the second's the last boss. The second pays a pick of four at item level 69,

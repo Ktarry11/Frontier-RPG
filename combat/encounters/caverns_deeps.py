@@ -1,5 +1,5 @@
 """
-The Caverns of Time's five dungeons (tools/handbuilt_caverns_deeps.py, tools/build_caverns_deeps.py; docs/caverns_of_time_brief.md).
+The Unwound Hours' five dungeons (tools/handbuilt_caverns_deeps.py, tools/build_caverns_deeps.py; docs/caverns_of_time_brief.md).
 Heroic only, so every mechanic below always runs. Three a boss, and inside a dungeon no two bosses ask for the same pair of things. Each
 dungeon's last boss has three phases.
 

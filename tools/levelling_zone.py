@@ -149,7 +149,7 @@ def content(D):
         e.update(name=z, open_zone={"name": z, "creatures": dict(t["open_zone"])},
                  subzones={s: ({"name": s, "safe": True, "creatures": {}} if c is None else {"name": s, "creatures": dict(c)}) for s, c in t["subzones"].items()})
     for f, c in caves.items():
-        enc["zones"][D.PARENT].setdefault("caves", {})[f] = {"name": f, "creatures": c}
+        enc["zones"][getattr(D, "PARENTS", {}).get(f, D.PARENT)].setdefault("caves", {})[f] = {"name": f, "creatures": c}
     _dump(ENCOUNTERS, enc, raw)
     p = ROOT / "data/zones/zone_levels.json"
     raw = p.read_text(encoding="utf-8")
@@ -173,28 +173,36 @@ def content(D):
 
 def people(D):
     from tools import build_shadowprey as BS
-    T, bad = D.TOWN, []
+    towns, bad = [D.TOWN, *getattr(D, "MORE_TOWNS", [])], []
     vd, ad = BS.load("data/npcs/vendors.json")["vendors"], BS.load("data/npcs/ambient_npcs.json")["npcs"]
-    ids = {*T["vendors"], *T["people"]}
-    taken = {r["name"] for r in vd if r["vendor_id"] not in ids} | {r["name"] for r in ad if r["npc_id"] not in ids}
-    everybody = {**T["vendors"], **T["people"]}
+    everybody = {k: v for T in towns for k, v in {**T["vendors"], **T["people"]}.items()}
+    taken = {r["name"] for r in vd if r["vendor_id"] not in everybody} | {r["name"] for r in ad if r["npc_id"] not in everybody}
     bad += [f"{v[0]} is already somebody" for v in everybody.values() if v[0] in taken]
     bad += [f"two people are called {n}" for n, c in Counter(v[0] for v in everybody.values()).items() if c > 1]
     goods = {c.get("consumable_id") for v in BS.load("data/consumables/consumable_types.json").values() if isinstance(v, list) for c in v}
-    sold = {s for v in vd if v["vendor_id"] not in ids for s in v.get("sells") or []}
-    bad += [f"{k} sells {s}, which nobody else does" for k, v in T["vendors"].items() for s in v[7] if s not in goods and s not in sold]
-    BS.SP, BS.HOME = T["map"], zone_key(T["map"].NAME)
-    BS.SERVICES, BS.FLIGHT_NODES, BS.CLASS_TRAINER, BS.TRAINERS, BS.BANKER = {T["inn"]: ["inn"]}, [], "ct_razorhill", T.get("trainers") or {}, None
-    BS.MAILBOX, BS.VENDORS, BS.AMBIENT = T["box"], T["vendors"], T["people"]
-    BS.people(bad)
+    sold = {s for v in vd if v["vendor_id"] not in everybody for s in v.get("sells") or []}
+    bad += [f"{k} sells {s}, which nobody else does" for T in towns for k, v in T["vendors"].items() for s in v[7] if s not in goods and s not in sold]
+
+    def set_up(T):
+        BS.SP, BS.HOME = T["map"], zone_key(T["map"].NAME)
+        BS.SERVICES, BS.FLIGHT_NODES, BS.CLASS_TRAINER, BS.TRAINERS, BS.BANKER = {T["inn"]: ["inn"]}, T.get("flight") or [], "ct_razorhill", T.get("trainers") or {}, None
+        BS.MAILBOX, BS.VENDORS, BS.AMBIENT = T["box"], T["vendors"], T["people"]
+    for T in towns:
+        set_up(T)
+        BS.people(bad)
     if bad:
         return bad
-    made, moved = BS.write_people()
+    made = moved = 0
+    for T in towns:
+        set_up(T)
+        a, b = BS.write_people()
+        made, moved = made + a, moved + b
     path = ROOT / "data/npcs/vendors.json"                      # write_people only stocks a new shop's shelves: the data module has the say here every time
     doc = json.loads(path.read_text(encoding="utf-8"))
+    shelves = {k: list(v[7]) for T in towns for k, v in T["vendors"].items()}
     for v in doc["vendors"]:
-        if v["vendor_id"] in T["vendors"]:
-            v["sells"] = list(T["vendors"][v["vendor_id"]][7])
+        if v["vendor_id"] in shelves:
+            v["sells"] = shelves[v["vendor_id"]]
     BS.save("data/npcs/vendors.json", doc)
     n = elsewhere(D)
     print(f"people: {made} created, {moved} moved, {n} standing in other places")
@@ -311,7 +319,7 @@ def quests(D):
     B.XP, B.GOLD, B.MAX_PER_GIVER, B.CAVES, B.HUB_SHARE = (lambda lv: 60 * lv + 20), (lambda lv: max(60, 250 * lv - 400)), 5, set(), 0.4
     B.MAPS = {zone_key(z): ("tools." + m, "START", (z,)) for z, m in D.OPEN.items()}
     if D.DEEPS:
-        B.MAPS.update({zone_key(f): (None, None, (D.PARENT, f)) for f in importlib.import_module("tools." + D.DEEPS).FLOORS})
+        B.MAPS.update({zone_key(f): (None, None, (getattr(D, "PARENTS", {}).get(f, D.PARENT), f)) for f in importlib.import_module("tools." + D.DEEPS).FLOORS})
     B.MAPS.update(D.QUEST_MAPS)
     raw = B.DROPS.read_text(encoding="utf-8")               # what this zone's creatures used to carry for quests that have changed since
     dd = json.loads(raw)
@@ -322,7 +330,7 @@ def quests(D):
     rc = B.main()
     if rc:
         return ["the quests above"]
-    for args in (["curve_pass.py"], ["pass_leveling_variety.py", "--only", f"data/quests/{D.KEY}.json"]):
+    for args in (["vary_clones.py", "--write"], ["curve_pass.py"], ["pass_leveling_variety.py", "--only", f"data/quests/{D.KEY}.json"]):
         subprocess.run([sys.executable, str(ROOT / "tools" / args[0])] + args[1:], check=True, stdout=subprocess.DEVNULL, cwd=ROOT)
     return []
 

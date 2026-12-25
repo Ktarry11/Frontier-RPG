@@ -1,5 +1,7 @@
 # The art batch for 24 December 2026
 
+> Renamed **The Unwound Hours** on 24 Dec 2026 (Kyle). The old name below is history.
+
 Kyle, 23 Dec 2026: "Tomorrow before I drive out, let ke know of any art you need. Then I'll do it in one batch." Everything the Caverns of Time needs, Dire Maul's five backdrops, and the bosses for Moonglade's three dungeons. 18 prompts. Old art covers the rest: Durotar for the Quiet Azeroth, Un'Goro's plants, Dire Maul's elves, Orgrimmar's own buildings.
 
 Each prompt stands by itself. Attach the one reference picture named with it: A creatures, B people, C buildings and props, D ground, E icons, F backdrops.

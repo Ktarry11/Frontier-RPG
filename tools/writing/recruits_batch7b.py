@@ -313,7 +313,7 @@ BATCH = {
         "In the meantime he keeps the gate, because nobody else will, which is precisely the "
         "reasoning that got him here."),
     now=(
-        "The Caverns of Time approach, where the sequence of events is negotiable and almost "
+        "The Unwound Hours approach, where the sequence of events is negotiable and almost "
         "nobody understands how dangerous that is.\n\n"
         "He has appointed himself to the approach. No one asked him to. He has made a rota of "
         "one."),

@@ -361,7 +361,7 @@ ZONE_BACKGROUND = {
     "Tin Tamat": "tn_gadgetzan_ruins",
     "The Hive's Throat": "hive",
     "The Hive's Throat: The Hundred Mouths": "hive",
-    # --- the Caverns of Time (docs/caverns_of_time_brief.md): Kyle's sheets CG-A to CG-C, 24 Dec 2026
+    # --- the Unwound Hours (docs/caverns_of_time_brief.md): Kyle's sheets CG-A to CG-C, 24 Dec 2026
     "The Long Lodge": "cv_lodge", "The Unnamed Shore": "cv_first_morning", "The Unfinished Hills": "cv_first_morning",
     "First Fire": "cv_first_morning", "Lanternwake": "cv_night_before", "The Last Open Shop": "cv_old_orgrimmar", "The Makers' Yard": "cv_first_morning", "The Hour That Stuck": "cb_athenaeum_sealed_wing", "The Hour That Stuck: Half Past": "cb_athenaeum_sealed_wing",
     "The Hour That Stuck: One Minute To": "coast", "The Festival House": "dm_evening_before", "The Ninth Generation": "cv_long_burning",

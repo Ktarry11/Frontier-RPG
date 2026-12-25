@@ -88,7 +88,7 @@ LORE = {
     "Cairne Bloodhoof, Unmade": "The army came to bring the chieftain home, and here he is. He's on his feet, and he's chatting away. He thinks that it's the spring, and he "
                                 "thinks that you're somebody else. There isn't anything left in him to bring back down. He'll be up there again next week, and he'll tell you "
                                 "the same story.",
-    # ------------------------------------------------------------------ the Caverns of Time's seven (tools/build_caverns_bosses.py)
+    # ------------------------------------------------------------------ the Unwound Hours' seven (tools/build_caverns_bosses.py)
     "The Seven Under the Lodge": "There's one in every age. Each of them met one of two people, a long time ago, and hasn't been right since. The hunters at the Long Lodge know where all seven are, and "
                                  "they walk round. If you put one down then it'll be a week before it's up again, and there's always somebody who'll be glad of the week.",
     "The First Animal": "Nobody'd worked out what an animal was yet, so it had a go at all of them. It's been a bear and a whale and something like a horse. Oryon's hunted everything that ever lived, and he's never "

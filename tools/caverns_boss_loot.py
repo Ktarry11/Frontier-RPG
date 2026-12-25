@@ -1,4 +1,4 @@
-"""The seven bosses' loot in the Caverns of Time: eleven epics each at item level 75, three a kill, all made by hand. Read by
+"""The seven bosses' loot in the Unwound Hours: eleven epics each at item level 75, three a kill, all made by hand. Read by
 tools/build_caverns_bosses.py. A row's stat line is one of tools/build_fallen_bluff_loot.py's LINES. Every boss has something for a
 tank, two for healers, two or more for casters and three or more for fighters (tools/qa_caverns_bosses.py)."""
 from tools.build_underforge_loot import dot, hot, pct, proc

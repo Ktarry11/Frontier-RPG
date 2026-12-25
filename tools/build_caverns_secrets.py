@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Caverns of Time's hidden caches and hidden people, on its five open maps. Idempotent; replaces its own entries in
+"""The Unwound Hours' hidden caches and hidden people, on its five open maps. Idempotent; replaces its own entries in
 data/world/secrets.json (tagged "caverns") and never touches anyone else's. The rules and the choosing are Desolace's
 (tools/build_desolace_secrets.py), the way Silithus's builder uses them: a spot the eye goes to, placed blind, clear of every
 road and person. This prints counts only. Kyle is never told where.

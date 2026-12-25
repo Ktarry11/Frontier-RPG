@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Crafting 300-325 in the Caverns of Time (docs/caverns_of_time_brief.md): its own materials, gear, enchantments, brews and meals. Idempotent.
+"""Crafting 300-325 in the Unwound Hours (docs/caverns_of_time_brief.md): its own materials, gear, enchantments, brews and meals. Idempotent.
 
     PYTHONPATH=. python3 tools/build_caverns_crafting.py
 

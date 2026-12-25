@@ -30,7 +30,6 @@ class FrankingMachine(Patterned):
 
 @boss("A Strongly Worded Letter")
 class StronglyWorded(Patterned):
-    NORMAL = {"kit_damage": 0.82}          # magic goes through a tank's armour
     HEROIC = {}
     MECHS = [M("cast", "And Another Thing", every=(5, 4), first=3, window=2, power=(0.3, 0.9), school="arcane", punish=(3, 10)),
              M("row", "Shouted Down", every=(6, 4), first=2, turns=2, power=(0.4, 1.2), school="arcane"),

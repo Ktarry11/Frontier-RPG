@@ -1,4 +1,4 @@
-"""The Caverns of Time's creatures and rares in the ages underneath and the Red Court (docs/caverns_of_time_brief.md). Read by
+"""The Unwound Hours' creatures and rares in the ages underneath and the Red Court (docs/caverns_of_time_brief.md). Read by
 tools/build_caverns_content.py, which has the first three ages in it and all of the rules. Everything's level 60. Borrowed pictures
 until Kyle's sheets CC1 and CC2 are cut."""
 SEA, BURN, GROWN, UNDER, COURT = "The Stopped Sea", "The Long Burning", "The Grown-Over City", "Under the Drag", "The Red Court"

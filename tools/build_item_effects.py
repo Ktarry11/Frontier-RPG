@@ -161,7 +161,7 @@ TABLE = {
     "Lens Ground From the Moon": ("sp_proc", "Burning Glass", None),
     "Governor Weight": ("tank_use", "Held Level", None),
     "Sliver of the Other Moon": ("mana_crit", "Second Moonrise", None),
-    # the Caverns of Time (23 Dec 2026)
+    # the Unwound Hours (23 Dec 2026)
     "Patience of Small Things": ("hp_proc", "All of Them at Once", None),
     "The Better Idea": ("sp_use", "Start Again", None),
     "Smelling Salts": ("hp_use", "Sat Bolt Upright", None),
@@ -245,7 +245,7 @@ TABLE = {
     "Lens Ground From the Moon": ("sp_splash", "Moonbeam", "arcane"),
     "Governor Weight": ("dodge_hit", "Balance", None),
     "Sliver of the Other Moon": ("sp_dot", "Other Moonlight", "arcane"),
-    # the Caverns of Time, whose theme's a turn given back
+    # the Unwound Hours, whose theme's a turn given back
     "Patience of Small Things": ("heal_hot", "Patience", None),
     "The Better Idea": ("sp_haste", "Better Idea", None),
     "Smelling Salts": ("heal_haste", "Wide Awake", None),
