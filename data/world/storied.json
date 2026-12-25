@@ -34095,6 +34095,48 @@
    ],
    "how": "prop"
   },
+  "chewed_bit_of_four_hundred_years": {
+   "name": "Chewed Bit of Four Hundred Years",
+   "slot": "trinket",
+   "item_level": 12,
+   "rarity": "uncommon",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 2
+   },
+   "secondary_stats": {
+    "attack_power": 6
+   },
+   "armor_value": 0,
+   "required_level": 9,
+   "sell_price": 273,
+   "flavor_text": "There's a ring for every winter, and there's a tooth-mark in every ring.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_talisman_07",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:ward",
+    "Nearly Through",
+    null
+   ],
+   "zone": "The Hollow Log",
+   "place": "The Log",
+   "x": 82,
+   "y": 39,
+   "scene": "It's lying in the dust, at the one end, where he started. He must've been about as big as a pin.",
+   "asked": [
+    "The Log",
+    "mushroom~log",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
   "matriarchs_broken_eggshell_cup": {
    "name": "Matriarch's Broken Eggshell Cup",
    "slot": "trinket",
@@ -34402,6 +34444,195 @@
     "epic"
    ],
    "how": "place"
+  },
+  "good_scissors": {
+   "name": "Good Scissors",
+   "slot": "main_hand",
+   "item_level": 17,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "sword_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 5,
+    "stamina": 3
+   },
+   "secondary_stats": {
+    "attack_power": 10
+   },
+   "armor_value": 0,
+   "required_level": 14,
+   "sell_price": 924,
+   "flavor_text": "They're for cloth, and if you use them on paper then she'll know.",
+   "identity": "strength",
+   "icon_id": "gear_inv_sword_01",
+   "weapon_damage_min": 36,
+   "weapon_damage_max": 49,
+   "attack_speed": 2.5,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:sunder",
+    "You're Not Allowed",
+    null
+   ],
+   "zone": "The House That Stayed",
+   "place": "The Front Room",
+   "x": 33,
+   "y": 144,
+   "scene": "They're in the drawer, under a note that says 'NO, CORIN'. The paper's gone yellow. You look over your shoulder.",
+   "asked": [
+    "The Front Room",
+    "chair~table~bench~drawers",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "tea_cozy_or_possibly_a_helmet": {
+   "name": "Tea Cozy, or Possibly a Helmet",
+   "slot": "head",
+   "item_level": 17,
+   "rarity": "rare",
+   "armor_type": "mail",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 4,
+    "intellect": 3
+   },
+   "secondary_stats": {
+    "attack_power": 12
+   },
+   "armor_value": 98,
+   "required_level": 14,
+   "sell_price": 924,
+   "flavor_text": "She knitted it for a very large pot.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_helmet_19",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "kill:mend",
+    "Two Holes for the Ears",
+    null
+   ],
+   "zone": "The House That Stayed",
+   "place": "The Kitchen",
+   "x": 94,
+   "y": 144,
+   "scene": "It's on the pot. The pot's as big as a bath, and it's hot, and nobody's filled it. You leave a bit of a towel round it instead.",
+   "asked": [
+    "The Kitchen",
+    "barrel~drawers~table~stump",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "third_stair": {
+   "name": "Third Stair",
+   "slot": "off_hand",
+   "item_level": 17,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 6,
+    "strength": 2
+   },
+   "secondary_stats": {
+    "block_value": 5
+   },
+   "armor_value": 173,
+   "required_level": 14,
+   "sell_price": 924,
+   "flavor_text": "You step on it, and you know that somebody's home.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 20,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:stat",
+    "She Likes It to Squeak",
+    "armor"
+   ],
+   "zone": "The House That Stayed",
+   "place": "The Landing",
+   "x": 101,
+   "y": 98,
+   "scene": "It's come up, and it's leaning by the drawers. It squeaks when you pick it up. It squeaks when you put it on your arm.",
+   "asked": [
+    "The Landing",
+    "chair~drawers",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "branch_he_rocked_her_with": {
+   "name": "Branch He Rocked Her With",
+   "slot": "main_hand",
+   "item_level": 19,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 0,
+   "required_level": 16,
+   "sell_price": 1985,
+   "flavor_text": "It's worn smooth in the middle, just where you'd put your hand if you were very small.",
+   "identity": "healer",
+   "icon_id": "gear_epic_staff_of_the_kept_light",
+   "weapon_damage_min": 28,
+   "weapon_damage_max": 37,
+   "attack_speed": 3.2,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "Seventy-One Winters",
+    null
+   ],
+   "zone": "The House That Stayed",
+   "place": "The Loft",
+   "x": 108,
+   "y": 23,
+   "scene": "It's come in at the window, and it's got a bit of blue ribbon on it. It lets go of the frame when you ask. It takes it a while.",
+   "asked": [
+    "The Loft",
+    "drawers~crates~log~stump",
+    "epic"
+   ],
+   "how": "prop"
   },
   "morays_overbite": {
    "name": "Moray's Overbite",
@@ -38947,6 +39178,50 @@
     "",
     "pool~scrap~condenser",
     "uncommon"
+   ],
+   "how": "prop"
+  },
+  "feather_of_the_first_one_down": {
+   "name": "Feather of the First One Down",
+   "slot": "back",
+   "item_level": 16,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 2,
+    "intellect": 2
+   },
+   "secondary_stats": {
+    "healing_power": 10
+   },
+   "armor_value": 16,
+   "required_level": 13,
+   "sell_price": 819,
+   "flavor_text": "She pulls them out herself, to line it with.",
+   "identity": "healer",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:share",
+    "A Week Before the Wood",
+    null
+   ],
+   "zone": "The Nest",
+   "place": "The Nest",
+   "x": 18,
+   "y": 46,
+   "scene": "It's laid across the top of the sticks, and it's as long as your arm. She's looking right at you. She pushes it a bit closer with her foot.",
+   "asked": [
+    "The Nest",
+    "pile~driftwood",
+    "rare"
    ],
    "how": "prop"
   },
@@ -50878,6 +51153,305 @@
    ],
    "how": "prop"
   },
+  "cup_with_a_strap_on_it": {
+   "name": "Cup With a Strap on It",
+   "slot": "off_hand",
+   "item_level": 12,
+   "rarity": "uncommon",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 2
+   },
+   "secondary_stats": {
+    "healing_power": 10
+   },
+   "armor_value": 0,
+   "required_level": 9,
+   "sell_price": 273,
+   "flavor_text": "It's got a ring of old glue round the bottom, and it's got her name on.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:mana",
+    "It's Been South and Back",
+    null
+   ],
+   "zone": "The Wandering Wood",
+   "place": "Tanglefoot",
+   "x": 115,
+   "y": 103,
+   "scene": "It's on the step of a cart, and somebody's having a rest from it. It's still warm.",
+   "asked": [
+    "Tanglefoot",
+    "cart~cottage~wheelbarrow~crates~post",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "boot_that_a_tree_stepped_on": {
+   "name": "Boot That a Tree Stepped On",
+   "slot": "feet",
+   "item_level": 12,
+   "rarity": "uncommon",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 4,
+    "agility": 2
+   },
+   "secondary_stats": {},
+   "armor_value": 20,
+   "required_level": 9,
+   "sell_price": 273,
+   "flavor_text": "It was there when they went off in October, and it was there when they came back.",
+   "identity": "bear",
+   "icon_id": "gear_inv_boots_08",
+   "mix": {
+    "stamina": 0.68,
+    "agility": 0.32
+   },
+   "does": [
+    "hit:mend",
+    "It's Very Flat",
+    null
+   ],
+   "zone": "The Wandering Wood",
+   "place": "The Stalk",
+   "x": 105,
+   "y": 169,
+   "scene": "It's at the bottom of a hole that a root came out of. It's been pressed as neat as a flower.",
+   "asked": [
+    "The Stalk",
+    "mound~tree~aspen",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "brush_thats_gone_hard": {
+   "name": "Brush That's Gone Hard",
+   "slot": "main_hand",
+   "item_level": 12,
+   "rarity": "uncommon",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 2
+   },
+   "secondary_stats": {
+    "attack_power": 10
+   },
+   "armor_value": 0,
+   "required_level": 9,
+   "sell_price": 273,
+   "flavor_text": "It's white right up to the handle. You could knock a door in with it.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 21,
+   "weapon_damage_max": 29,
+   "attack_speed": 2.9,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.34
+   },
+   "does": [
+    "hit:slow",
+    "X",
+    null
+   ],
+   "zone": "The Wandering Wood",
+   "place": "The High Lobes",
+   "x": 73,
+   "y": 67,
+   "scene": "It's stuck to the top of a stump by its own paint. The stump's got a cross on it, and so has the brush.",
+   "asked": [
+    "The High Lobes",
+    "stump~woodpile~plank~lodge~dam",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "slingshot_for_acorns": {
+   "name": "Slingshot for Acorns",
+   "slot": "ranged",
+   "item_level": 12,
+   "rarity": "uncommon",
+   "armor_type": null,
+   "weapon_type": "thrown",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 2
+   },
+   "secondary_stats": {
+    "attack_power": 6
+   },
+   "armor_value": 0,
+   "required_level": 9,
+   "sell_price": 273,
+   "flavor_text": "Tuppence made it to keep the pigs off her lunch. She's a very good shot.",
+   "identity": "agility",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 18,
+   "weapon_damage_max": 24,
+   "attack_speed": 1.6,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "swing:strike",
+    "Right on the Snout",
+    "nature"
+   ],
+   "zone": "The Wandering Wood",
+   "place": "The East Lobe",
+   "x": 166,
+   "y": 103,
+   "scene": "It's hidden in the haystack, with a bag of acorns, and there's half of a sandwich next to it.",
+   "asked": [
+    "The East Lobe",
+    "bed~haystack~fence",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "hat_that_wasnt_claimed": {
+   "name": "Hat That Wasn't Claimed",
+   "slot": "head",
+   "item_level": 14,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "spell_power": 10
+   },
+   "armor_value": 46,
+   "required_level": 11,
+   "sell_price": 627,
+   "flavor_text": "There's a feather in it, and there's a train ticket. Nobody here knows what it's for.",
+   "identity": "caster",
+   "icon_id": "gear_inv_helmet_02",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.5
+   },
+   "does": [
+    "cast:mana",
+    "Thirty Years in the Cart",
+    null
+   ],
+   "zone": "The Wandering Wood",
+   "place": "The West Lobe",
+   "x": 69,
+   "y": 97,
+   "scene": "It's hanging on a mushroom that's exactly the right height. It's been brushed.",
+   "asked": [
+    "The West Lobe",
+    "mushroom~stump~log",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "lantern_for_walking_behind": {
+   "name": "Lantern for Walking Behind",
+   "slot": "trinket",
+   "item_level": 14,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 2,
+    "intellect": 2
+   },
+   "secondary_stats": {
+    "healing_power": 8
+   },
+   "armor_value": 0,
+   "required_level": 11,
+   "sell_price": 627,
+   "flavor_text": "The last one in the line carries it, so that anybody who drops back can see where they all are.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_01",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:ward",
+    "Nobody Gets Left",
+    null
+   ],
+   "zone": "The Wandering Wood",
+   "place": "The Near Lobes",
+   "x": 77,
+   "y": 147,
+   "scene": "It's by the ashes, and it's lit, and there isn't anybody with it. It goes out when you pick it up. Then it has a think, and it comes on again.",
+   "asked": [
+    "The Near Lobes",
+    "egg~tree~tent~fire~log",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "one_red_leaf": {
+   "name": "One Red Leaf",
+   "slot": "back",
+   "item_level": 14,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 6,
+    "agility": 2
+   },
+   "secondary_stats": {},
+   "armor_value": 14,
+   "required_level": 11,
+   "sell_price": 627,
+   "flavor_text": "It's as big as a cloak, and it hasn't dried out, and it's warm.",
+   "identity": "bear",
+   "icon_id": "gear_inv_misc_cape_15",
+   "mix": {
+    "stamina": 0.68,
+    "agility": 0.32
+   },
+   "does": [
+    "dodge:mend",
+    "He Dropped It on Purpose",
+    null
+   ],
+   "zone": "The Wandering Wood",
+   "place": "The Tip",
+   "x": 99,
+   "y": 29,
+   "scene": "It's floating at the very edge, with the stalk toward you. There's another one, a bit further out. Then there's another.",
+   "asked": [
+    "The Tip",
+    "tree~lantern~cairn",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "wardens_oath_the_short_version": {
    "name": "Warden's Oath, the Short Version",
    "slot": "off_hand",
@@ -51793,6 +52367,228 @@
    "asked": [
     "The Sheet",
     "curtain~wagon~lamp",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "mitten_off_a_smaller_hand": {
+   "name": "Mitten Off a Smaller Hand",
+   "slot": "hands",
+   "item_level": 17,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "spell_power": 10
+   },
+   "armor_value": 19,
+   "required_level": 14,
+   "sell_price": 924,
+   "flavor_text": "It's knitted, and it's red, and it's got a star on the back.",
+   "identity": "caster",
+   "icon_id": "gear_inv_gauntlets_02",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "spell:slow",
+    "There Ought to Be Two",
+    null
+   ],
+   "zone": "The Winter Ground",
+   "place": "The Cuff",
+   "x": 55,
+   "y": 167,
+   "scene": "It's on the top of the signpost, where you'd put it if you'd found it and hoped that they'd come back. It's got snow in the thumb.",
+   "asked": [
+    "The Cuff",
+    "cairn~signpost~aspen~boulder~skull",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "megs_first_blister": {
+   "name": "Meg's First Blister",
+   "slot": "ring",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 2
+   },
+   "secondary_stats": {
+    "attack_power": 9
+   },
+   "armor_value": 0,
+   "required_level": 12,
+   "sell_price": 427,
+   "flavor_text": "She's had a bit of the plaster set in tin. She's very proud of it.",
+   "identity": "agility",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "swing:stat",
+    "Four Miles",
+    "haste"
+   ],
+   "zone": "The Winter Ground",
+   "place": "Halfway",
+   "x": 73,
+   "y": 128,
+   "scene": "It's on a string by the fire, and the other eight have all signed the string.",
+   "asked": [
+    "Halfway",
+    "tent~cart~fire~crates~lantern~coil",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "skate_with_a_name_on_it": {
+   "name": "Skate With a Name on It",
+   "slot": "main_hand",
+   "item_level": 17,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 4,
+    "stamina": 2
+   },
+   "secondary_stats": {
+    "attack_power": 10
+   },
+   "armor_value": 0,
+   "required_level": 14,
+   "sell_price": 924,
+   "flavor_text": "He's sharpened it every night for six weeks. It'd cut a thought in half.",
+   "identity": "agility",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 36,
+   "weapon_damage_max": 49,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:strike",
+    "Leeuwarden",
+    "frost"
+   ],
+   "zone": "The Winter Ground",
+   "place": "The Palm",
+   "x": 88,
+   "y": 89,
+   "scene": "It's standing up in the ice, all by itself, a long way from anybody. It's still humming.",
+   "asked": [
+    "The Palm",
+    "boulder~lodge~skull",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "clean_white_collar": {
+   "name": "Clean White Collar",
+   "slot": "neck",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 3
+   },
+   "secondary_stats": {
+    "spell_power": 5
+   },
+   "armor_value": 0,
+   "required_level": 12,
+   "sell_price": 427,
+   "flavor_text": "He took it off, and he looked at it, and he hung it on a nail.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.5
+   },
+   "does": [
+    "cast:stat",
+    "Hallow and Sons",
+    "intellect"
+   ],
+   "zone": "The Winter Ground",
+   "place": "The Thumb",
+   "x": 177,
+   "y": 87,
+   "scene": "It's on a nail, on the side of the sawpit. There's a very small leaf been pinned to it, about where you'd put a flower.",
+   "asked": [
+    "The Thumb",
+    "stump~stack~scaffold~crates~cart",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "watering_can_frozen": {
+   "name": "Watering Can, Frozen",
+   "slot": "off_hand",
+   "item_level": 17,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 6,
+    "strength": 2
+   },
+   "secondary_stats": {
+    "block_value": 5
+   },
+   "armor_value": 173,
+   "required_level": 14,
+   "sell_price": 924,
+   "flavor_text": "She'd got it out ready. She's always been one to be ready.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 20,
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "block:strike",
+    "For the Daffodils",
+    "frost"
+   ],
+   "zone": "The Winter Ground",
+   "place": "The Fingers",
+   "x": 96,
+   "y": 42,
+   "scene": "It's by the wall of the garden, with a solid lump in it that's just the shape of a watering can. You can't get it out, so you take the both.",
+   "asked": [
+    "The Fingers",
+    "boulder~talus~cairn~snag~oak~bench~lantern",
     "rare"
    ],
    "how": "prop"

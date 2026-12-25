@@ -1,0 +1,719 @@
+{
+  "_notes": "The Winter Ground's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/wandering_wood_data.py.",
+  "The Stag With a Town on His Mind": [
+    {
+      "name": "Antler He'd Finished With",
+      "slot": "two_hand",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 24,
+        "mp5": 2
+      },
+      "weapon_damage_min": 19,
+      "weapon_damage_max": 25,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "wwd_antler_hed_finished_with"
+    },
+    {
+      "name": "Leaf-Mould Mantle",
+      "slot": "back",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 16,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_leaf_mould_mantle"
+    },
+    {
+      "name": "Hoof-Print Bracers",
+      "slot": "wrist",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 5
+      },
+      "armor_type": "mail",
+      "armor_value": 58,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_hoof_print_bracers"
+    },
+    {
+      "name": "Oak-Gall Ring",
+      "slot": "ring",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 2
+      },
+      "secondary_stats": {
+        "spell_power": 6,
+        "crit_chance_spell": 2
+      },
+      "stat_template": "int_caster",
+      "item_id": "wwd_oak_gall_ring"
+    }
+  ],
+  "Whitewash Pete": [
+    {
+      "name": "Pete's Bucket",
+      "slot": "head",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 4,
+        "dodge_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 106,
+      "stat_template": "str_physical",
+      "item_id": "wwd_petes_bucket"
+    },
+    {
+      "name": "Wide Bristle Brush",
+      "slot": "main_hand",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 46,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "wwd_wide_bristle_brush"
+    },
+    {
+      "name": "Paint-Stiff Trousers",
+      "slot": "legs",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "strength": 6,
+        "agility": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 52,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_paint_stiff_trousers"
+    },
+    {
+      "name": "Apron With an X on It",
+      "slot": "chest",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 26,
+      "stat_template": "int_caster",
+      "item_id": "wwd_apron_with_an_x_on_it"
+    }
+  ],
+  "Foreman Crosscut Bill": [
+    {
+      "name": "Half of a Two-Man Saw",
+      "slot": "two_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 53,
+      "weapon_damage_max": 72,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "wwd_half_of_a_two_man_saw"
+    },
+    {
+      "name": "Bill's Loud Check Shirt",
+      "slot": "chest",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "armor_type": "mail",
+      "armor_value": 99,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_bills_loud_check_shirt"
+    },
+    {
+      "name": "Pencil From Behind His Ear",
+      "slot": "off_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 10
+      },
+      "stat_template": "spi_healer",
+      "item_id": "wwd_pencil_from_behind_his_ear"
+    },
+    {
+      "name": "Steel-Toed Boots",
+      "slot": "feet",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 4,
+        "dodge_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 103,
+      "stat_template": "str_physical",
+      "item_id": "wwd_steel_toed_boots"
+    }
+  ],
+  "The Big Drift": [
+    {
+      "name": "Shoulders Up to Here",
+      "slot": "shoulder",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 126,
+      "stat_template": "str_physical",
+      "item_id": "wwd_shoulders_up_to_here"
+    },
+    {
+      "name": "Snowed-In Shawl",
+      "slot": "back",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 19,
+      "stat_template": "spi_healer",
+      "item_id": "wwd_snowed_in_shawl"
+    },
+    {
+      "name": "Lost Glove of the Drift",
+      "slot": "hands",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 43,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_lost_glove_of_the_drift"
+    },
+    {
+      "name": "Icicle Out of the Gutter",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 8,
+        "crit_chance_spell": 2
+      },
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "wwd_icicle_out_of_the_gutter"
+    }
+  ],
+  "The Draft Under the Door": [
+    {
+      "name": "Long Sausage for the Door",
+      "slot": "waist",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 20,
+      "stat_template": "spi_healer",
+      "item_id": "wwd_long_sausage_for_the_door"
+    },
+    {
+      "name": "Hood With a Whistle in It",
+      "slot": "head",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "strength": 6,
+        "agility": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 49,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_hood_with_a_whistle_in_it"
+    },
+    {
+      "name": "Latch That Won't Stay Shut",
+      "slot": "neck",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "wwd_latch_that_wont_stay_shut"
+    },
+    {
+      "name": "Gauntlets for Cold Handles",
+      "slot": "hands",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 4,
+        "dodge_rating": 2
+      },
+      "armor_type": "plate",
+      "armor_value": 98,
+      "stat_template": "str_physical",
+      "item_id": "wwd_gauntlets_for_cold_handles"
+    }
+  ],
+  "Ivy, Making Itself at Home": [
+    {
+      "name": "Trellis Shield",
+      "slot": "off_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 8
+      },
+      "armor_value": 183,
+      "block_value": 21,
+      "stat_template": "str_int_hybrid",
+      "item_id": "wwd_trellis_shield"
+    },
+    {
+      "name": "Ivy-Cutter on a Long Pole",
+      "slot": "two_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "weapon_damage_min": 51,
+      "weapon_damage_max": 69,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_ivy_cutter_on_a_long_pole"
+    },
+    {
+      "name": "Ivy-Wound Leggings",
+      "slot": "legs",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 29,
+      "stat_template": "int_caster",
+      "item_id": "wwd_ivy_wound_leggings"
+    },
+    {
+      "name": "Tendril Band",
+      "slot": "ring",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 2
+      },
+      "stat_template": "str_physical",
+      "item_id": "wwd_tendril_band"
+    }
+  ],
+  "The Front Tree, Holding On": [
+    {
+      "name": "Knot From His Elbow",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "wwd_knot_from_his_elbow"
+    },
+    {
+      "name": "Bark of the One in Front",
+      "slot": "chest",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 149,
+      "stat_template": "str_physical",
+      "item_id": "wwd_bark_of_the_one_in_front"
+    },
+    {
+      "name": "Last Red Leaf",
+      "slot": "neck",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "wwd_last_red_leaf"
+    },
+    {
+      "name": "Bow of a Bent Branch",
+      "slot": "ranged",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 45,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_bow_of_a_bent_branch"
+    }
+  ],
+  "The First Frost": [
+    {
+      "name": "Window-Flower Wand",
+      "slot": "ranged",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 4
+      },
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 45,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "wwd_window_flower_wand"
+    },
+    {
+      "name": "Milk-Bottle Lid Buckler",
+      "slot": "off_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 193,
+      "block_value": 22,
+      "stat_template": "str_physical",
+      "item_id": "wwd_milk_bottle_lid_buckler"
+    },
+    {
+      "name": "Crunchy Boots",
+      "slot": "feet",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 69,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_crunchy_boots"
+    },
+    {
+      "name": "Rimed Shoulderguards",
+      "slot": "shoulder",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 52,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_rimed_shoulderguards"
+    }
+  ],
+  "Old Weevil, Who's Nearly Through": [
+    {
+      "name": "Wood-Dust Gloves",
+      "slot": "hands",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 2
+      },
+      "secondary_stats": {
+        "spell_power": 6,
+        "crit_chance_spell": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 17,
+      "stat_template": "int_caster",
+      "item_id": "wwd_wood_dust_gloves"
+    },
+    {
+      "name": "Wing-Case Pauldrons",
+      "slot": "shoulder",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 66,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wwd_wing_case_pauldrons"
+    },
+    {
+      "name": "Mandible Off the Old One",
+      "slot": "main_hand",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 5,
+        "agility": 6
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 44,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_mandible_off_the_old_one"
+    },
+    {
+      "name": "Ring With a Hole in It",
+      "slot": "ring",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "wwd_ring_with_a_hole_in_it"
+    }
+  ],
+  "The Heron Who Lost Them": [
+    {
+      "name": "Grey Wader's Boots",
+      "slot": "feet",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 20,
+      "stat_template": "spi_healer",
+      "item_id": "wwd_grey_waders_boots"
+    },
+    {
+      "name": "Beak-Sharp Sword",
+      "slot": "main_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 51,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "wwd_beak_sharp_sword"
+    },
+    {
+      "name": "Eggshell Helm",
+      "slot": "head",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 119,
+      "stat_template": "str_physical",
+      "item_id": "wwd_eggshell_helm"
+    },
+    {
+      "name": "Down-Lined Jerkin",
+      "slot": "chest",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 59,
+      "stat_template": "agi_physical",
+      "item_id": "wwd_down_lined_jerkin"
+    }
+  ]
+}

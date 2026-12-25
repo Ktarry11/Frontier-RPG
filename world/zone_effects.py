@@ -638,10 +638,18 @@ SLACK_TIDE = {
 LONG_SHADOW = {
     "glows": {"strength": 0.8},
 }
+#: the Wandering Wood: leaves coming down, and then snow (25 Dec 2026)
+WANDERING_WOOD = {
+    "shade": {"layer": "shade_canopy_dapple", "strength": 0.18, "tile": 11, "drift": (1.2, 0.3)},
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.3, "floor": 0.15, "tile": 16, "speed": (-2, -1)}],
+    "glows": {"strength": 0.8},
+    "light": {"layer": "light_autumn_rays", "strength": 0.28, "breathe": 0.12},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:
         ZONES[_n] = globals()[_z["effects"]]
+ZONES["The Winter Ground"] = {k: v for k, v in WINTERSPRING.items() if k != "events"}
 
 KEYS = ("shade", "weather", "glows", "particles", "life", "events", "light")
 

@@ -3193,7 +3193,8 @@
         "worn_by": [
           "Amberwood Wanderer",
           "Autumn Treant",
-          "Hyjal Border Sentry"
+          "Hyjal Border Sentry",
+          "The Front Tree, Holding On"
         ]
       },
       "icon_id": "col_charm_plant",
@@ -3972,7 +3973,8 @@
           "Keelwarden Orso Brann",
           "Lorgus Jett",
           "Rethilgore",
-          "Rifle-Sergeant Dunmar"
+          "Rifle-Sergeant Dunmar",
+          "Whitewash Pete"
         ]
       },
       "icon_id": "col_charm_humanoid",
@@ -3995,6 +3997,7 @@
           "Berard the Forgotten",
           "Cult Fanatic",
           "Feral Packmaster",
+          "Foreman Crosscut Bill",
           "Goodman Solliden",
           "Grulgash the Pitbreaker",
           "Hollowcrust",
@@ -4045,26 +4048,27 @@
     },
     {
       "id": "form_bandit_human_4",
-      "name": "Charm of the Deep Elem Digger",
+      "name": "Charm of the Hallow Axeman",
       "kind": "form",
       "price": 120000,
       "rarity": "common",
-      "blurb": "Walk the map as a Deep Elem Digger.",
+      "blurb": "Walk the map as a Hallow Axeman.",
       "effect": {
         "form_id": "form_bandit_human_4",
-        "form_name": "Deep Elem Digger",
+        "form_name": "Hallow Axeman",
         "sprite": "assets/creatures/bandit_human_4.png",
         "worn_by": [
           "Bristlehide the Wintered",
           "Crusader Brennic",
           "Deep Elem Digger",
+          "Hallow Axeman",
           "Kundaraz Vinecutter",
           "Oggleflint",
           "Thurman Agamand",
           "Wick-Snatcher"
         ]
       },
-      "icon_id": "col_charm_drowned",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_bandit_human_4",
       "needs_art": false
     },
@@ -4082,6 +4086,7 @@
         "worn_by": [
           "Balnir Stableboy",
           "First Mate Oskar Vane",
+          "Hallow Tree-Marker",
           "Meven Korgal",
           "Peril Packmaster",
           "Pitboss Grebble Vask",
@@ -4113,6 +4118,7 @@
           "Cursed Noble",
           "Gorrek Passkeeper",
           "Grevan the Gatekeeper",
+          "Hallow Sawyer",
           "Prisoner Eleven",
           "Roogug",
           "Sergeant Ironvein",
@@ -6820,6 +6826,7 @@
         "form_name": "Great Canopy Owl",
         "sprite": "assets/creatures/cs_canopy_owl.png",
         "worn_by": [
+          "Egg-Thief Owl",
           "Great Canopy Owl"
         ]
       },
@@ -7711,16 +7718,17 @@
     },
     {
       "id": "form_cs_goldcrest_boar",
-      "name": "Charm of the Gold-Crest Boar",
+      "name": "Charm of the Acorn-Fed Boar",
       "kind": "form",
       "price": 20000,
       "rarity": "common",
-      "blurb": "Walk the map as a Gold-Crest Boar.",
+      "blurb": "Walk the map as an Acorn-Fed Boar.",
       "effect": {
         "form_id": "form_cs_goldcrest_boar",
-        "form_name": "Gold-Crest Boar",
+        "form_name": "Acorn-Fed Boar",
         "sprite": "assets/creatures/cs_goldcrest_boar.png",
         "worn_by": [
+          "Acorn-Fed Boar",
           "Gold-Crest Boar"
         ]
       },
@@ -7908,7 +7916,8 @@
         "form_name": "Ivy Lurker",
         "sprite": "assets/creatures/cs_ivy_lurker.png",
         "worn_by": [
-          "Ivy Lurker"
+          "Ivy Lurker",
+          "Ivy, Making Itself at Home"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -9241,6 +9250,7 @@
         "form_name": "Sap Leech",
         "sprite": "assets/creatures/cs_sap_leech.png",
         "worn_by": [
+          "Fat Beetle Grub",
           "Hollow Sap-Leech",
           "Run Leech",
           "Sap Leech"
@@ -11142,7 +11152,8 @@
         "form_name": "Mossback Wander",
         "sprite": "assets/creatures/cv_leaf_stag.png",
         "worn_by": [
-          "Mossback Wander"
+          "Mossback Wander",
+          "The Stag With a Town on His Mind"
         ]
       },
       "icon_id": "col_charm_plant",
@@ -15754,6 +15765,7 @@
           "Shard Diviner",
           "Shatterlight",
           "Steam Elemental",
+          "The Draft Under the Door",
           "The Half-Written",
           "Unfiled Squall"
         ]
@@ -15802,6 +15814,7 @@
         "form_name": "Dust Devil",
         "sprite": "assets/creatures/elemental_air_3.png",
         "worn_by": [
+          "Bit of a Draft",
           "Deep Seep",
           "Dust Devil",
           "Lake Naiad",
@@ -16025,6 +16038,7 @@
           "Meltwater Elemental",
           "Meltwater Spirit",
           "Rime Elemental",
+          "Snowdrift With Eyes",
           "Spraywater Elemental",
           "Steam Wisp",
           "The Clockwork",
@@ -26614,16 +26628,17 @@
     },
     {
       "id": "form_ps_reed_heron",
-      "name": "Charm of the Ink-Fishing Heron",
+      "name": "Charm of the Heron on One Leg",
       "kind": "form",
-      "price": 470000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as an Ink-Fishing Heron.",
+      "price": 190000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Heron on One Leg.",
       "effect": {
         "form_id": "form_ps_reed_heron",
-        "form_name": "Ink-Fishing Heron",
+        "form_name": "Heron on One Leg",
         "sprite": "assets/creatures/ps_reed_heron.png",
         "worn_by": [
+          "Heron on One Leg",
           "Ink-Fishing Heron",
           "Stilt-Leg Heron"
         ]
@@ -27487,6 +27502,7 @@
           "Drag Rat",
           "Grave Rat",
           "Grotto Rat",
+          "Mouse of the House",
           "Plagued Rat",
           "Queen Thistlewing",
           "Sand Skitterling",
@@ -32845,7 +32861,8 @@
           "Deep Stalker",
           "Doorwatch Stalker",
           "Hoarfrost Stalker",
-          "Step Stalker"
+          "Step Stalker",
+          "The First Frost"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -33042,7 +33059,8 @@
         "form_name": "Snowdrift Lynx",
         "sprite": "assets/creatures/sf_snowdrift_lynx.png",
         "worn_by": [
-          "Snowdrift Lynx"
+          "Snowdrift Lynx",
+          "Thin Winter Lynx"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -34781,6 +34799,7 @@
           "Goliath Birdeater",
           "Gum-Stuck Spider",
           "Hive Weaver",
+          "Leaf-Pile Spider",
           "Leafweaver Spider",
           "Longleg the Stalker",
           "Mother Amberwing",
@@ -34851,6 +34870,7 @@
           "Redrock Matriarch",
           "Rot Hide Slitherer",
           "Salt-Crusted Drone",
+          "Spider Behind the Dresser",
           "Undercrust Swarmer",
           "Vicious Night Web Spider"
         ]
@@ -35779,6 +35799,7 @@
           "Cinder Beetle",
           "Coal-Mire Crawler",
           "Heartrot Borer",
+          "Old Weevil, Who's Nearly Through",
           "Weevil, Well Fed"
         ]
       },
@@ -35997,14 +36018,14 @@
     },
     {
       "id": "form_st_canopy_owl",
-      "name": "Charm of the Nest-Weaver",
+      "name": "Charm of the Owl, Up Too Early",
       "kind": "form",
-      "price": 90000,
+      "price": 20000,
       "rarity": "common",
-      "blurb": "Walk the map as a Nest-Weaver.",
+      "blurb": "Walk the map as an Owl, Up Too Early.",
       "effect": {
         "form_id": "form_st_canopy_owl",
-        "form_name": "Nest-Weaver",
+        "form_name": "Owl, Up Too Early",
         "sprite": "assets/creatures/st_canopy_owl.png",
         "worn_by": [
           "Crown Owl",
@@ -36012,10 +36033,11 @@
           "Mistwood Owl",
           "Nest-Weaver",
           "Old Moonfeather",
-          "Owl Wing Great Owl"
+          "Owl Wing Great Owl",
+          "Owl, Up Too Early"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_bird",
       "art": "col_form_st_canopy_owl",
       "needs_art": false
     },
@@ -37965,7 +37987,8 @@
         "sprite": "assets/creatures/tf_grain_weevil.png",
         "worn_by": [
           "Grain Weevil",
-          "Husk Weevil"
+          "Husk Weevil",
+          "Weevil, Eating"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -38310,6 +38333,7 @@
         "form_name": "Upturned Root",
         "sprite": "assets/creatures/tf_upturned_root.png",
         "worn_by": [
+          "Root in the Floorboards",
           "Upturned Root"
         ]
       },
@@ -38482,14 +38506,14 @@
     },
     {
       "id": "form_treant_2",
-      "name": "Charm of the Corrupted Treant",
+      "name": "Charm of the Twig That Got Left Behind",
       "kind": "form",
       "price": 160000,
       "rarity": "common",
-      "blurb": "Walk the map as a Corrupted Treant.",
+      "blurb": "Walk the map as a Twig That Got Left Behind.",
       "effect": {
         "form_id": "form_treant_2",
-        "form_name": "Corrupted Treant",
+        "form_name": "Twig That Got Left Behind",
         "sprite": "assets/creatures/treant_2.png",
         "worn_by": [
           "Ancient Protector",
@@ -38503,10 +38527,11 @@
           "Rootbound Guardian",
           "The Green Before",
           "Timberling",
+          "Twig That Got Left Behind",
           "Vel'dran the Unwaking"
         ]
       },
-      "icon_id": "col_charm_plant",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_treant_2",
       "needs_art": false
     },
@@ -40119,6 +40144,7 @@
         "form_name": "The Heron of Seven Necks",
         "sprite": "assets/creatures/um_heron_of_seven_necks.png",
         "worn_by": [
+          "The Heron Who Lost Them",
           "The Heron of Seven Necks"
         ]
       },
@@ -40732,6 +40758,7 @@
           "Fenrot Creeper",
           "Grave Moss Creeper",
           "Hollow Rotlasher",
+          "Ivy Indoors",
           "Sun-Pitcher"
         ]
       },
@@ -40828,14 +40855,14 @@
     },
     {
       "id": "form_vulture_1",
-      "name": "Charm of the Ash Vulture",
+      "name": "Charm of the Jackdaw With a Blanket",
       "kind": "form",
-      "price": 320000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as an Ash Vulture.",
+      "price": 120000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Jackdaw With a Blanket.",
       "effect": {
         "form_id": "form_vulture_1",
-        "form_name": "Ash Vulture",
+        "form_name": "Jackdaw With a Blanket",
         "sprite": "assets/creatures/vulture_1.png",
         "worn_by": [
           "Ash Vulture",
@@ -40843,11 +40870,12 @@
           "Carrion Vulture of Tanaris",
           "Desolace Vulture",
           "Gravegull",
+          "Jackdaw With a Blanket",
           "Thermal Vulture",
           "Trail Vulture"
         ]
       },
-      "icon_id": "col_charm_bird",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_vulture_1",
       "needs_art": false
     },
@@ -41587,7 +41615,8 @@
         "form_name": "High Chieftain Snowmaw",
         "sprite": "assets/creatures/wd_high_chieftain_snowmaw.png",
         "worn_by": [
-          "High Chieftain Snowmaw"
+          "High Chieftain Snowmaw",
+          "The Big Drift"
         ]
       },
       "icon_id": "col_charm_wolf",

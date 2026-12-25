@@ -8516,6 +8516,39 @@
       "won": "She bites off the thread, and she stands up. She's four feet and a bit. She takes a step to the left. All the way across the basin, for as far as you can see, the shade takes a step to the left as well.",
       "objective": "lsh_stitch_in_time"
     },
+    "wwd_dig_her_in": {
+      "zone": "The Winter Ground",
+      "at": [
+        104,
+        46
+      ],
+      "radius": 5,
+      "level": 15,
+      "waves": [
+        [
+          "Snowdrift With Eyes",
+          "Snowdrift With Eyes"
+        ],
+        [
+          "Thin Winter Lynx",
+          "Thin Winter Lynx",
+          "Thin Winter Lynx"
+        ],
+        [
+          "Snowdrift With Eyes",
+          "Snowdrift With Eyes",
+          "Thin Winter Lynx"
+        ]
+      ],
+      "where": "the front garden of the House That Stayed",
+      "intro": "Nan gets down on her knees in the snow, and it takes her a while. She's got an acorn in one hand and a spoon in the other. The snow at the end of the garden sits up.",
+      "between": [
+        "\"It wants to go down deep,\" she says. \"I'm not to be hurried.\" There's something thin coming over the wall.",
+        "She's talking to it. She's telling it about the bluebells. The wind's got up, and it's got eyes in it."
+      ],
+      "won": "She pats the snow flat. It isn't much to look at. Then one very long branch comes down over your head, and it's slow, and it's as careful as anything, and it puts one red leaf on the top.",
+      "objective": "wwd_dig_her_in"
+    },
     "cb_wa_point_raid": {
       "zone": "West Azshara",
       "at": [

@@ -7,7 +7,7 @@ PLANKS = (WT + "wt_lashed_planks.png", 0.92, 0.8, (1.04, 1.0, 0.94))
 
 
 def autumn(**over):
-    s = dict(forest_floor=(AS + "asp_grass_duff.png", 1.08, 0.9, (1.04, 1.0, 0.92)), forest_grass=(AS + "asp_duff_gold.png", 1.05, 0.9, (1.04, 1.0, 0.92)), fern_floor=(CL + "cl_fallen_leaves.png", 1.05, 0.9, (1.0, 1.0, 0.96)),
+    s = dict(canopy=(CL + "cl_fallen_leaves.png", 0.62, 0.9, (1.0, 0.98, 0.9)), forest_floor=(AS + "asp_grass_duff.png", 1.08, 0.9, (1.04, 1.0, 0.92)), forest_grass=(AS + "asp_duff_gold.png", 1.05, 0.9, (1.04, 1.0, 0.92)), fern_floor=(CL + "cl_fallen_leaves.png", 1.05, 0.9, (1.0, 1.0, 0.96)),
              root_earth=(AS + "asp_duff_brown.png", 1.15, 0.9, (1.04, 1.0, 0.94)), needle_mulch=(FE + "fe_leaf_litter.png", 1.1, 0.9, (1.04, 1.0, 0.94)), bluebell=(CL + "cl_golden_meadow.png", 1.0, 0.9, (1.0, 1.0, 0.98)),
              road_centre=(AS + "asp_dirt_path.png", 1.15, 0.85, (1.02, 1.0, 0.95)), road_edge=(AS + "asp_shade_dirt.png", 1.25, 0.85, (1.02, 1.0, 0.95)),
              lake_shallow=(AS + "asp_pond_shallow.png", 1.1, 0.95, (0.94, 1.0, 1.08)), lake_deep=(CL + "cl_mere_deep.png", 1.5, 0.9, (0.92, 1.0, 1.05)), stream_bed=AS + "asp_creek_gravel.png",
@@ -18,7 +18,7 @@ def autumn(**over):
 
 
 def winter(**over):
-    s = dict(forest_floor=(CL + "cl_snow_steppe.png", 0.96, 0.8, (1.0, 1.0, 1.02)), forest_grass=(CL + "cl_snow_wind.png", 0.96, 0.8, (1.0, 1.0, 1.02)), fern_floor=(AS + "asp_snow_packed.png", 0.96, 0.8, (1.0, 1.0, 1.02)),
+    s = dict(canopy=(CL + "cl_snow_steppe.png", 0.68, 0.7, (0.94, 1.0, 1.1)), lake_mud=(CL + "cl_scree_snow.png", 0.95, 0.7, (1.0, 1.0, 1.04)), forest_floor=(CL + "cl_snow_steppe.png", 0.96, 0.8, (1.0, 1.0, 1.02)), forest_grass=(CL + "cl_snow_wind.png", 0.96, 0.8, (1.0, 1.0, 1.02)), fern_floor=(AS + "asp_snow_packed.png", 0.96, 0.8, (1.0, 1.0, 1.02)),
              root_earth=(AS + "asp_snow_patch.png", 0.98, 0.8, (1.0, 1.0, 1.02)), needle_mulch=(CL + "cl_scree_snow.png", 0.95, 0.8, (1.0, 1.0, 1.02)), bluebell=(CL + "cl_silver_grass.png", 1.1, 0.8, (1.0, 1.0, 1.02)),
              road_centre=(CL + "cl_snow_trampled.png", 0.9, 0.75, (1.02, 1.0, 0.98)), road_edge=(CL + "cl_snow_trampled.png", 0.95, 0.75, (1.0, 1.0, 1.0)),
              lake_shallow=(CL + "cl_river_ice.png", 1.1, 0.8, (0.98, 1.0, 1.04)), lake_deep=(AS + "asp_pond_ice.png", 1.05, 0.9, (0.98, 1.0, 1.04)), stream_bed=CL + "cl_river_ice.png",

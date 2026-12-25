@@ -70,6 +70,13 @@ ZONES = {
                ("Desolace North", (182, 93), (182, 96), "cave_entrances/ent_gate_kodo_tusks", (7, 7), "The Old Herd", (17, 23)),
                ("The Long Shadow", (6, 74), (13, 75), "", (1, 1), "The Old Herd", (215, 23))],
         biome="savanna", backgrounds={"The Long Shadow": "savanna", "The Old Herd": "bd_slot_canyons", "The Drover's Boot": "cb_severed_vein", "The Dropped Crook": "bd_slot_canyons", "The Cowbell": "cb_severed_vein"}, effects="LONG_SHADOW"),
+    # a wood that walks (docs/wandering_wood_brief.md)
+    "The Wandering Wood": dict(
+        open={"The Wandering Wood": "handbuilt_home_wandering_wood", "The Winter Ground": "handbuilt_home_winter_ground"}, deeps="handbuilt_home_wandering_wood_deeps", dungeon=("The House That Stayed",),
+        doors=[("Eastern Tirisfal", (32, 24), (32, 27), "cave_entrances/ent_gate_logs", (7, 7), "The Wandering Wood", (108, 192)),
+               ("Silverpine North", (74, 92), (74, 95), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Winter Ground", (186, 67)),
+               ("The Wandering Wood", (108, 10), (108, 17), "", (1, 1), "The Winter Ground", (104, 192))],
+        biome="mythical_forest", backgrounds={"The Wandering Wood": "aw_aspen_wilderness", "The Winter Ground": "ws_spruce_snowfield", "The House That Stayed": "cb_loftwood", "The Hollow Log": "cb_rootward", "The Nest": "cb_rootmothers_hollow"}, effects="WANDERING_WOOD"),
 }
 
 
