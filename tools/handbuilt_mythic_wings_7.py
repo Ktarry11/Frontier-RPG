@@ -41,7 +41,7 @@ SIZE = {WOOL: (170, 178), LEAF: (172, 178), HOOK: (168, 176), CUP: (164, 178), W
 DOOR = {WOOL: (36, 177), LEAF: (84, 177), HOOK: (118, 3), CUP: (82, 177), WHEEL: (88, 179), CROWN: (88, 173), KEYHOLE: (75, 175), SPADE: (75, 177)}
 START = {WOOL: (36, 169), LEAF: (84, 169), HOOK: (118, 11), CUP: (82, 169), WHEEL: (88, 171), CROWN: (88, 165), KEYHOLE: (75, 167), SPADE: (75, 169)}
 DESC = {
-    WOOL: "It's red, and it's round, and it's as big as a hill. There's a thread coming off it as wide as a street, and it goes off across the floor in a great big loop. Something small and quick has just gone round the back of it.",
+    WOOL: "It's blue, and it's round, and it's as big as a hill. There's a thread coming off it as wide as a street, and it goes off across the floor in a great big loop. Something small and quick has just gone round the back of it.",
     LEAF: "It's green underfoot, and it's soft, and there's dew on it. There are three great leaves, all the same. You look over to the right, and there's another one, and it isn't green, it's gold.",
     HOOK: "It's come down from a very long way up, on a line that you can't see the end of. It's steel, and it's cold, and it's got a bend in it like a bay. There's a worm. It looks as though it'd like a word with you.",
     CUP: "It's a cup, and it's solid gold, and it's got two handles like a pair of ears. There's a plate on the front for the name. You bend down, and you give it a rub with your sleeve. There isn't one.",
