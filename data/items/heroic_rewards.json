@@ -8,6 +8,7 @@
     "The Cuckoo, Who's Been Fed": "hb_wing_it_grew_on_the_way_down",
     "The Postmaster General": "hb_hat_with_nobody_in_it",
     "Old Mother Tarn, Who Wants It Back": "hb_cup_on_a_chain",
+    "The Big One, Listening": "hb_second_to_last_note",
     "The Front Tree, Holding On": "hb_branch_hed_have_given_you",
     "The Long Shadow, Getting Up": "hb_needle_for_a_very_large_coat",
     "Director Fayre, Who Only Does Fine": "hb_pen_she_wouldnt_put_down",
@@ -7020,6 +7021,33 @@
       "attack_speed": 0.0,
       "block_value": 0,
       "heroic_only": "Old Mother Tarn, Who Wants It Back",
+      "bound": true
+    },
+    "hb_second_to_last_note": {
+      "name": "Second to Last Note",
+      "slot": "ranged",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "frost_spell_power": 44
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "You point it, and everybody leans in.",
+      "identity": "frost",
+      "icon_id": "gear_epic_second_to_last_note",
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.0,
+      "block_value": 0,
+      "heroic_only": "The Big One, Listening",
       "bound": true
     },
     "hb_branch_hed_have_given_you": {

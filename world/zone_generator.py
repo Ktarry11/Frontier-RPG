@@ -250,6 +250,8 @@ def current_key():
 def create_all_zones():
     """Every map in the game: the saved copy when nothing that builds it has changed, otherwise built fresh and
     saved (see the note above)."""
+    from world import packed_layers
+    packed_layers.install()                 # any saved copy below can have its layers packed
     if _os.environ.get("FRONTIER_NO_ZONE_CACHE"):
         return _build_all_zones()
     key = _deps_key() or _world_key()

@@ -2088,7 +2088,8 @@
         "worn_by": [
           "Abyssal Lanternfish",
           "Fish That Came to Look",
-          "Hadal Snailfish"
+          "Hadal Snailfish",
+          "Lantern-Fish That Got Lost"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -5492,7 +5493,8 @@
         "form_name": "Old Hammerhead",
         "sprite": "assets/creatures/coral_old_hammerhead.png",
         "worn_by": [
-          "Old Hammerhead"
+          "Old Hammerhead",
+          "The Hammerhead Who Was Nearly Out"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -5535,6 +5537,7 @@
           "Bleached Reef Shark",
           "Isonade Pup",
           "Reef Shark",
+          "Shark, Turning Left",
           "Stopped Swordfish",
           "The Shark That Got Bigger"
         ]
@@ -6954,6 +6957,25 @@
       },
       "icon_id": "col_charm_bird",
       "art": "col_form_cs_chewed_rock_elemental",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_cistern_eel",
+      "name": "Charm of the Small Flat Note",
+      "kind": "form",
+      "price": 770000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Small Flat Note.",
+      "effect": {
+        "form_id": "form_cs_cistern_eel",
+        "form_name": "Small Flat Note",
+        "sprite": "assets/creatures/cs_cistern_eel.png",
+        "worn_by": [
+          "Small Flat Note"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_cistern_eel",
       "needs_art": false
     },
     {
@@ -9744,6 +9766,7 @@
           "Breakwater Gull",
           "Dove, Overworked",
           "Dry-Throated Gull",
+          "Gull Who Can't Stand the Tune",
           "Salt-Blown Gull",
           "Stormcrest Gull",
           "The Gull That Owns the Bridge",
@@ -10157,6 +10180,7 @@
         "worn_by": [
           "Bit of Drizzle",
           "Cistern Wisp",
+          "Drip Off the Wave",
           "Homeward Drop",
           "Overflow",
           "Runaway Puddle",
@@ -10680,6 +10704,7 @@
         "form_name": "The Last Wave",
         "sprite": "assets/creatures/cv_boss_last_wave.png",
         "worn_by": [
+          "The Big One, Listening",
           "The Last Wave"
         ]
       },
@@ -11040,16 +11065,17 @@
     },
     {
       "id": "form_cv_foam_crab",
-      "name": "Charm of the Foam-Shell Crab",
+      "name": "Charm of the Crab on the Off-Beat",
       "kind": "form",
-      "price": 2890000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Foam-Shell Crab.",
+      "price": 920000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Crab on the Off-Beat.",
       "effect": {
         "form_id": "form_cv_foam_crab",
-        "form_name": "Foam-Shell Crab",
+        "form_name": "Crab on the Off-Beat",
         "sprite": "assets/creatures/cv_foam_crab.png",
         "worn_by": [
+          "Crab on the Off-Beat",
           "Foam-Shell Crab"
         ]
       },
@@ -14838,6 +14864,7 @@
           "Drowned Troll",
           "Drowned Wretch",
           "Hap'ka the Drowned",
+          "Sailor With His Foot on the Rail",
           "The Drowned Hermit",
           "Waterlogged Gunner"
         ]
@@ -14866,6 +14893,7 @@
           "Gaharrz the Drowned",
           "Moj'bashi the Drowned",
           "Old Rowan, Still Rowing",
+          "Sailor, Still Bailing",
           "The Pilot, Bringing Her In",
           "Zul'Marosh Drowned"
         ]
@@ -14894,6 +14922,7 @@
           "Sodden Digger",
           "Sunken Court Drowned",
           "The Drowned Purser",
+          "The Lookout Who Said It Was a Swell",
           "The Wrack-Drowned",
           "Waterlogged Wretch"
         ]
@@ -21101,7 +21130,8 @@
         "sprite": "assets/creatures/kelp_bladder_jelly.png",
         "worn_by": [
           "Bladder Drifter",
-          "Bladder Jelly"
+          "Bladder Jelly",
+          "Jelly With a Wheeze"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -21932,17 +21962,18 @@
     },
     {
       "id": "form_lev_ghost_shark",
-      "name": "Charm of The Pale Shark",
+      "name": "Charm of The Shark at the Very Front",
       "kind": "form",
-      "price": 7480000,
+      "price": 5840000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Pale Shark, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Shark at the Very Front, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_lev_ghost_shark",
-        "form_name": "The Pale Shark",
+        "form_name": "The Shark at the Very Front",
         "sprite": "assets/creatures/lev_ghost_shark.png",
         "worn_by": [
-          "The Pale Shark"
+          "The Pale Shark",
+          "The Shark at the Very Front"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -23581,6 +23612,7 @@
         "sprite": "assets/creatures/md_moonwater.png",
         "worn_by": [
           "Living Moonwater",
+          "Pocket of Cold Water",
           "Tank Drip",
           "The Drizzle That Never Got Its Chance",
           "The First Drop",
@@ -25394,14 +25426,14 @@
     },
     {
       "id": "form_pirate_bosun",
-      "name": "Charm of the Wrackline Bosun",
+      "name": "Charm of the Hush-Boy Wrecker",
       "kind": "form",
       "price": 870000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Wrackline Bosun.",
+      "blurb": "Walk the map as a Hush-Boy Wrecker.",
       "effect": {
         "form_id": "form_pirate_bosun",
-        "form_name": "Wrackline Bosun",
+        "form_name": "Hush-Boy Wrecker",
         "sprite": "assets/creatures/pirate_bosun.png",
         "worn_by": [
           "Bloodsail Bosun",
@@ -25411,6 +25443,7 @@
           "Cooper Hask, Who Drinks With His Work",
           "Drownbell Bosun",
           "Gaffer Thorne",
+          "Hush-Boy Wrecker",
           "Southsea Swabbie",
           "Wrackline Bosun"
         ]
@@ -25447,6 +25480,7 @@
           "Captain Vaile Drownbell",
           "Deathsworn Captain",
           "Fleet-Captain Orin Dace",
+          "Quiet Jack Tarry",
           "Salvage-Master Idris Kade",
           "Scout-Captain Vrek"
         ]
@@ -25474,6 +25508,7 @@
           "Bloodsail Stormcaller",
           "Bloodsail Swab",
           "Drownbell Cutthroat",
+          "Hush-Boy Diver",
           "Southsea Netcaster",
           "Southsea Rigger"
         ]
@@ -27819,6 +27854,7 @@
         "form_name": "Hollow Echo",
         "sprite": "assets/creatures/rd_hollow_echo.png",
         "worn_by": [
+          "Boom That Came Back",
           "Hollow Echo",
           "The Other You",
           "The Word for It"
@@ -31810,6 +31846,7 @@
         "sprite": "assets/creatures/sea_blue_hole_moray.png",
         "worn_by": [
           "Blue Hole Moray",
+          "Eel in the Deep Part",
           "Hole Moray"
         ]
       },
@@ -31867,7 +31904,8 @@
         "form_name": "Clambed Crab",
         "sprite": "assets/creatures/sea_clambed_crab.png",
         "worn_by": [
-          "Clambed Crab"
+          "Clambed Crab",
+          "Crab in Three-Four Time"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -31886,7 +31924,8 @@
         "form_name": "Ironjaw",
         "sprite": "assets/creatures/sea_ironjaw.png",
         "worn_by": [
-          "Ironjaw"
+          "Ironjaw",
+          "The Eel With a Tune in Him"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -31905,6 +31944,7 @@
         "form_name": "Lagoon Jelly",
         "sprite": "assets/creatures/sea_lagoon_jelly.png",
         "worn_by": [
+          "Jelly Going Nowhere",
           "Lagoon Jelly"
         ]
       },
@@ -32003,7 +32043,8 @@
         "sprite": "assets/creatures/sea_rare_captain_abernathy_cole.png",
         "worn_by": [
           "Captain Abernathy Cole",
-          "Captain Oakes, Still Going Down"
+          "Captain Oakes, Still Going Down",
+          "Captain Tull, One Arm Up"
         ]
       },
       "icon_id": "col_charm_humanoid",
@@ -32098,7 +32139,8 @@
         "form_name": "Hymnback",
         "sprite": "assets/creatures/sea_rare_hymnback.png",
         "worn_by": [
-          "Hymnback"
+          "Hymnback",
+          "Old Thump, Who Keeps Time"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -32136,7 +32178,8 @@
         "form_name": "Old Goldenwing",
         "sprite": "assets/creatures/sea_rare_old_goldenwing.png",
         "worn_by": [
-          "Old Goldenwing"
+          "Old Goldenwing",
+          "The Ray Who Came to Listen"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -32469,6 +32512,7 @@
         "form_name": "Wreck Lurker",
         "sprite": "assets/creatures/sea_wreck_lurker.png",
         "worn_by": [
+          "Crab in the Captain's Hat",
           "Hold Lurker",
           "The Last Man Sent to Look",
           "Wreck Lurker"
@@ -32689,16 +32733,17 @@
     },
     {
       "id": "form_seacave_what_ate_the_whale",
-      "name": "Charm of What Ate the Whale",
+      "name": "Charm of The Undertow",
       "kind": "form",
-      "price": 5710000,
+      "price": 4760000,
       "rarity": "epic",
-      "blurb": "Walk the map as What Ate the Whale, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Undertow, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_seacave_what_ate_the_whale",
-        "form_name": "What Ate the Whale",
+        "form_name": "The Undertow",
         "sprite": "assets/creatures/seacave_what_ate_the_whale.png",
         "worn_by": [
+          "The Undertow",
           "What Ate the Whale"
         ]
       },
@@ -37018,7 +37063,8 @@
         "form_name": "The Drowning Hand",
         "sprite": "assets/creatures/sun_drowning_hand.png",
         "worn_by": [
-          "The Drowning Hand"
+          "The Drowning Hand",
+          "The Seventh Wave"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -37270,7 +37316,8 @@
         "form_name": "Tide Hound",
         "sprite": "assets/creatures/sun_tide_hound.png",
         "worn_by": [
-          "Tide Hound"
+          "Tide Hound",
+          "Tide-Hound Off the Lead"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -37279,16 +37326,17 @@
     },
     {
       "id": "form_sun_wavecaller",
-      "name": "Charm of the Sunless Wavecaller",
+      "name": "Charm of the Siren Who's Forgotten Hers",
       "kind": "form",
-      "price": 3110000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Sunless Wavecaller.",
+      "price": 1020000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Siren Who's Forgotten Hers.",
       "effect": {
         "form_id": "form_sun_wavecaller",
-        "form_name": "Sunless Wavecaller",
+        "form_name": "Siren Who's Forgotten Hers",
         "sprite": "assets/creatures/sun_wavecaller.png",
         "worn_by": [
+          "Siren Who's Forgotten Hers",
           "Sunless Wavecaller"
         ]
       },

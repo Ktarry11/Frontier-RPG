@@ -7,6 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (the Standing Sea)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| The Eastern Kingdoms had Stranglethorn or Arathi for the mid 30s, and not much else | Under the Wave and the Standing Sea: two open maps, a town, a four-boss dungeon with a fifth on heroic, two caves, 32 quests, 21 Storied items (`docs/standing_sea_brief.md`) | `tools/levelling_zone.py standing_sea` |
+| The game could stop at launch after an update, with "Tilemap has no attribute 'interaction_layer'" | A map's own saved copy can have its layers packed, and the reader hadn't always been told how to open them (`ZoneManager` tells it now, before it reads any of them) | `tools/bake_zone_maps.py` on a tree with some maps rebuilt; `qa_map_cache` |
+| Rebuilding the hidden places' content took the Unwound Hours' own herbs and ore off twelve maps | `build_hidden_content.write_node_pools` only fills in a hidden place that hasn't got any, and it can't touch another map | `qa_town` (materials that nothing grows) |
+
 ## 25 Dec 2026 (the fifth eight mythics)
 
 | What was wrong | What fixed it | Guard |

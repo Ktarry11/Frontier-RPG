@@ -2816,6 +2816,12 @@
        "continent": "eastern_kingdoms"
       },
       {
+       "to": "The Standing Sea",
+       "x": 86,
+       "y": 24,
+       "continent": "eastern_kingdoms"
+      },
+      {
        "to": "Tempest Shallows",
        "x": 50,
        "y": 96,
@@ -2990,6 +2996,12 @@
       }
      ],
      "next": [
+      {
+       "to": "Under the Wave",
+       "x": 28,
+       "y": 126,
+       "continent": "eastern_kingdoms"
+      },
       {
        "to": "Central Stranglethorn",
        "x": 100,
@@ -4088,6 +4100,74 @@
        "to": "Arathi West",
        "x": 220,
        "y": 92,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "Under the Wave": {
+     "w": 220,
+     "h": 196,
+     "levels": [
+      34,
+      37
+     ],
+     "thumb": "under_the_wave.png",
+     "ways": [
+      {
+       "to": "The Big Drum",
+       "x": 72,
+       "y": 146,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Standing Sea",
+       "x": 110,
+       "y": 6,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Northern Stranglethorn",
+       "x": 110,
+       "y": 188,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Standing Sea": {
+     "w": 228,
+     "h": 200,
+     "levels": [
+      36,
+      39
+     ],
+     "thumb": "the_standing_sea.png",
+     "ways": [
+      {
+       "to": "The Big One",
+       "x": 150,
+       "y": 26,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Squeezebox",
+       "x": 200,
+       "y": 74,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Under the Wave",
+       "x": 10,
+       "y": 168,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Arathi East",
+       "x": 220,
+       "y": 160,
        "continent": "eastern_kingdoms"
       }
      ]
@@ -6816,6 +6896,18 @@
    "y": 96,
    "continent": "caelora"
   },
+  "The Big One": {
+   "zone": "The Standing Sea",
+   "x": 150,
+   "y": 26,
+   "continent": "eastern_kingdoms"
+  },
+  "The Squeezebox": {
+   "zone": "The Standing Sea",
+   "x": 200,
+   "y": 74,
+   "continent": "eastern_kingdoms"
+  },
   "Vorgrun Hall: The Frozen Deep": {
    "zone": "The Stonefallen",
    "x": 26,
@@ -7067,6 +7159,12 @@
    "x": 86,
    "y": 134,
    "continent": "caverns"
+  },
+  "The Big Drum": {
+   "zone": "Under the Wave",
+   "x": 72,
+   "y": 146,
+   "continent": "eastern_kingdoms"
   },
   "The Den": {
    "zone": "Valley of Trials",

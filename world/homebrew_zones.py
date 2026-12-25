@@ -77,6 +77,13 @@ ZONES = {
                ("Silverpine North", (74, 92), (74, 95), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Winter Ground", (186, 67)),
                ("The Wandering Wood", (108, 10), (108, 17), "", (1, 1), "The Winter Ground", (104, 192))],
         biome="mythical_forest", backgrounds={"The Wandering Wood": "aw_aspen_wilderness", "The Winter Ground": "ws_spruce_snowfield", "The House That Stayed": "cb_loftwood", "The Hollow Log": "cb_rootward", "The Nest": "cb_rootmothers_hollow"}, effects="WANDERING_WOOD"),
+    # a wave that stopped to listen (docs/standing_sea_brief.md)
+    "The Standing Sea": dict(
+        open={"Under the Wave": "handbuilt_home_under_the_wave", "The Standing Sea": "handbuilt_home_standing_sea"}, deeps="handbuilt_home_standing_sea_deeps", dungeon=("The Big One",),
+        doors=[("Northern Stranglethorn", (28, 126), (28, 129), "cave_entrances/ent_gate_tollgate", (7, 7), "Under the Wave", (110, 180)),
+               ("Arathi East", (86, 24), (86, 27), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Standing Sea", (212, 161)),
+               ("Under the Wave", (110, 6), (110, 13), "", (1, 1), "The Standing Sea", (17, 169))],
+        biome="coastal", backgrounds={"Under the Wave": "coast", "The Standing Sea": "cv_stopped_sea", "The Big One": "cv_stopped_sea", "The Big Drum": "cb_cistern_grotto", "The Squeezebox": "drowned_seep"}, effects="STANDING_SEA"),
 }
 
 

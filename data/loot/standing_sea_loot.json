@@ -1,0 +1,789 @@
+{
+  "_notes": "The Standing Sea's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/standing_sea_data.py.",
+  "Quiet Jack Tarry": [
+    {
+      "name": "Soft-Soled Boots of a Wrecker",
+      "slot": "feet",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 90,
+      "stat_template": "agi_physical",
+      "item_id": "stw_soft_soled_boots_of_a_wrecker"
+    },
+    {
+      "name": "False Light on a Stick",
+      "slot": "ranged",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "stw_false_light_on_a_stick"
+    },
+    {
+      "name": "Jack's Velvet Collar",
+      "slot": "neck",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "stw_jacks_velvet_collar"
+    },
+    {
+      "name": "Sack for Other People's Things",
+      "slot": "back",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 40,
+      "stat_template": "str_physical",
+      "item_id": "stw_sack_for_other_peoples_things"
+    }
+  ],
+  "The Ray Who Came to Listen": [
+    {
+      "name": "Gold Wing Mantle",
+      "slot": "shoulder",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 26,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "spi_healer",
+      "item_id": "stw_gold_wing_mantle"
+    },
+    {
+      "name": "Front-Row Hauberk",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 210,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stw_front_row_hauberk"
+    },
+    {
+      "name": "Tail-Spine Knife",
+      "slot": "main_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 11,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 14
+      },
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "stw_tail_spine_knife"
+    },
+    {
+      "name": "Smooth Patch of Sand, Set in a Ring",
+      "slot": "ring",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stw_smooth_patch_of_sand,_set_in_a_ring"
+    }
+  ],
+  "The Hammerhead Who Was Nearly Out": [
+    {
+      "name": "Head and Shoulders",
+      "slot": "head",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "healing_power": 23,
+        "mp5": 1
+      },
+      "armor_type": "plate",
+      "armor_value": 279,
+      "stat_template": "spi_healer",
+      "item_id": "stw_head_and_shoulders",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "What's Left of the Stool",
+      "slot": "main_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 102,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "stw_whats_left_of_the_stool"
+    },
+    {
+      "name": "Sharkskin Bracers of the Last Flick",
+      "slot": "wrist",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 95,
+      "stat_template": "agi_physical",
+      "item_id": "stw_sharkskin_bracers_of_the_last_flick"
+    },
+    {
+      "name": "Somebody Else's Hook",
+      "slot": "neck",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "stat_template": "agi_physical",
+      "item_id": "stw_somebody_elses_hook"
+    }
+  ],
+  "The Lookout Who Said It Was a Swell": [
+    {
+      "name": "Crow's Nest Coat",
+      "slot": "chest",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "agility": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 220,
+      "stat_template": "agi_physical",
+      "item_id": "stw_crows_nest_coat"
+    },
+    {
+      "name": "Glass With a Crack Across It",
+      "slot": "off_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "stw_glass_with_a_crack_across_it"
+    },
+    {
+      "name": "Mast-Climber's Leggings",
+      "slot": "legs",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 137,
+      "stat_template": "agi_physical",
+      "item_id": "stw_mast_climbers_leggings"
+    },
+    {
+      "name": "Halyard Belt",
+      "slot": "waist",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 229,
+      "stat_template": "str_physical",
+      "item_id": "stw_halyard_belt"
+    }
+  ],
+  "The Shark at the Very Front": [
+    {
+      "name": "Tooth From the Second Row",
+      "slot": "main_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "weapon_damage_min": 74,
+      "weapon_damage_max": 100,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "stw_tooth_from_the_second_row"
+    },
+    {
+      "name": "Grey Fin Cloak",
+      "slot": "back",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 41,
+      "stat_template": "agi_physical",
+      "item_id": "stw_grey_fin_cloak"
+    },
+    {
+      "name": "Gill-Slit Helm",
+      "slot": "head",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 182,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stw_gill_slit_helm"
+    },
+    {
+      "name": "Rough-Hide Gloves",
+      "slot": "hands",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 93,
+      "stat_template": "agi_physical",
+      "item_id": "stw_rough_hide_gloves"
+    }
+  ],
+  "Captain Tull, One Arm Up": [
+    {
+      "name": "Long Glove for a Raised Arm",
+      "slot": "hands",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 223,
+      "stat_template": "str_physical",
+      "item_id": "stw_long_glove_for_a_raised_arm"
+    },
+    {
+      "name": "Tull's Speaking Trumpet",
+      "slot": "off_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 22
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stw_tulls_speaking_trumpet"
+    },
+    {
+      "name": "Captain's Blue Greatcoat",
+      "slot": "chest",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "armor_type": "cloth",
+      "armor_value": 67,
+      "stat_template": "int_caster",
+      "item_id": "stw_captains_blue_greatcoat"
+    },
+    {
+      "name": "Flintlock That Kept Its Powder Dry",
+      "slot": "ranged",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "gun",
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "weapon_damage_min": 63,
+      "weapon_damage_max": 85,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "stw_flintlock_that_kept_its_powder_dry"
+    }
+  ],
+  "The Undertow": [
+    {
+      "name": "Boots That Were Nearly Kept",
+      "slot": "feet",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 229,
+      "stat_template": "str_physical",
+      "item_id": "stw_boots_that_were_nearly_kept"
+    },
+    {
+      "name": "Drag-Line Whip of a Spear",
+      "slot": "two_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "attack_power": 39
+      },
+      "weapon_damage_min": 102,
+      "weapon_damage_max": 138,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "stw_drag_line_whip_of_a_spear"
+    },
+    {
+      "name": "Cold Water Kilt",
+      "slot": "legs",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 220,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stw_cold_water_kilt"
+    },
+    {
+      "name": "Breath, Held",
+      "slot": "neck",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stw_breath,_held"
+    }
+  ],
+  "The Big One, Listening": [
+    {
+      "name": "Mast of the Merry Widow",
+      "slot": "two_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 61,
+        "mp5": 5
+      },
+      "weapon_damage_min": 41,
+      "weapon_damage_max": 56,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "stw_mast_of_the_merry_widow"
+    },
+    {
+      "name": "Breakwater of Friday",
+      "slot": "off_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 19
+      },
+      "armor_value": 428,
+      "block_value": 49,
+      "stat_template": "str_physical",
+      "item_id": "stw_breakwater_of_friday"
+    },
+    {
+      "name": "Crest and Shoulders of It",
+      "slot": "shoulder",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 279,
+      "stat_template": "str_physical",
+      "item_id": "stw_crest_and_shoulders_of_it"
+    },
+    {
+      "name": "Curl-Top Hood",
+      "slot": "head",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 58,
+      "stat_template": "int_caster",
+      "item_id": "stw_curl_top_hood"
+    }
+  ],
+  "The Seventh Wave": [
+    {
+      "name": "Six and Then This",
+      "slot": "two_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 25,
+        "stamina": 32
+      },
+      "secondary_stats": {
+        "defense_rating": 19
+      },
+      "weapon_damage_min": 102,
+      "weapon_damage_max": 138,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "stw_six_and_then_this"
+    },
+    {
+      "name": "Storm-Drain Robe",
+      "slot": "chest",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 27
+      },
+      "armor_type": "cloth",
+      "armor_value": 68,
+      "stat_template": "spi_healer",
+      "item_id": "stw_storm_drain_robe"
+    },
+    {
+      "name": "Wrist-Deep Wraps",
+      "slot": "wrist",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "strength": 8,
+        "agility": 8
+      },
+      "secondary_stats": {
+        "attack_power": 15,
+        "haste": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 95,
+      "stat_template": "agi_physical",
+      "item_id": "stw_wrist_deep_wraps"
+    },
+    {
+      "name": "Seventh Ring",
+      "slot": "ring",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "stat_template": "int_caster",
+      "item_id": "stw_seventh_ring"
+    }
+  ],
+  "Old Thump, Who Keeps Time": [
+    {
+      "name": "Drum-Skin Buckler",
+      "slot": "off_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 18
+      },
+      "armor_value": 397,
+      "block_value": 46,
+      "stat_template": "str_int_hybrid",
+      "item_id": "stw_drum_skin_buckler"
+    },
+    {
+      "name": "Claw That Counts to Four",
+      "slot": "main_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 14,
+        "agility": 14
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "stw_claw_that_counts_to_four"
+    },
+    {
+      "name": "Purple Shell Pauldrons",
+      "slot": "shoulder",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 259,
+      "stat_template": "str_physical",
+      "item_id": "stw_purple_shell_pauldrons"
+    },
+    {
+      "name": "Metronome on a Chain",
+      "slot": "neck",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 14,
+        "crit_chance_spell": 4
+      },
+      "stat_template": "int_caster",
+      "item_id": "stw_metronome_on_a_chain"
+    }
+  ],
+  "The Eel With a Tune in Him": [
+    {
+      "name": "Bellows-Fold Sash",
+      "slot": "waist",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 46,
+      "stat_template": "spi_healer",
+      "item_id": "stw_bellows_fold_sash"
+    },
+    {
+      "name": "Pearl Button Ring",
+      "slot": "ring",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "stw_pearl_button_ring"
+    },
+    {
+      "name": "Scaled Leggings of the Bass Side",
+      "slot": "legs",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "agility": 11,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 19
+      },
+      "armor_type": "mail",
+      "armor_value": 215,
+      "stat_template": "agi_physical",
+      "item_id": "stw_scaled_leggings_of_the_bass_side"
+    },
+    {
+      "name": "Reed Knife",
+      "slot": "main_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 11
+      },
+      "weapon_damage_min": 74,
+      "weapon_damage_max": 100,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "stw_reed_knife"
+    }
+  ]
+}
