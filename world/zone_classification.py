@@ -103,6 +103,8 @@ DUNGEONS = [
     "The Meridian Athenaeum: Late Returns", "Scarlet Monastery: The Confessional", "Uldaman: The Empty Cell", "The Gravity Foundry: The Upside Floor",
     "Razorfen Kraul: The Listening Ear", "Durnholde Keep: The Betting Floor", "The Thunderwell: The Storm Nursery", "Thunder Axe Fortress: The Axe",
     "Scholomance: The Staff Room", "The Eighth Ring: The Ninth Ring", "The King's Second Funeral: The Third Funeral", "The Pumphouse: Tank Nine",
+    "Stromgarde Keep: The Raised Hand", "Widow's Lair: The Wedding", "The Plume's Throat: The Hiccup", "The Black Ordu: The Burned Herd",
+    "Stratholme: The Toy Shop", "Ambermill Tower: The Hat", "Vorgrun Hall: The First Snowflake", "Maraudon: The Broken Heart",
     # the Unwound Hours' five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
     "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Hour That Stuck", "The Makers' Yard",
     "The Festival House", "The Ninth Generation", "The Old Drag: The First Camp", "The Old Drag",

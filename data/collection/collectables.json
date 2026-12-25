@@ -5806,6 +5806,7 @@
           "Geode Tender",
           "Glass Crawler",
           "Grotto Shardling",
+          "Ice With a Grudge",
           "Quartz Shardling",
           "Rift Crystalback"
         ]
@@ -5907,7 +5908,8 @@
         "form_name": "Animated Ledger",
         "sprite": "assets/creatures/cs_animated_ledger.png",
         "worn_by": [
-          "Animated Ledger"
+          "Animated Ledger",
+          "Orders, Eleven Years Old"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -7792,6 +7794,7 @@
         "sprite": "assets/creatures/cs_honeywing_wasp.png",
         "worn_by": [
           "Honeywing Wasp",
+          "Horsefly the Size of a Dog",
           "Pipe Stinger"
         ]
       },
@@ -8011,7 +8014,8 @@
         "form_name": "Chalk Hare",
         "sprite": "assets/creatures/cs_meadow_hare.png",
         "worn_by": [
-          "Chalk Hare"
+          "Chalk Hare",
+          "The Rabbit, Who Remembers"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -8268,6 +8272,7 @@
         "sprite": "assets/creatures/cs_page_golem.png",
         "worn_by": [
           "A Strongly Worded Letter",
+          "Any Card at All",
           "Fine Collector",
           "Waking Page Golem",
           "What Nobody Came Back For"
@@ -8309,6 +8314,7 @@
         "form_name": "Pollen Wisp",
         "sprite": "assets/creatures/cs_pollen_wisp.png",
         "worn_by": [
+          "Little Light With No Keeper",
           "Pollen Wisp"
         ]
       },
@@ -8451,24 +8457,23 @@
     },
     {
       "id": "form_cs_rare_golden_weaver",
-      "name": "Charm of The Golden Spinner",
+      "name": "Charm of The First Husband",
       "kind": "form",
-      "price": 1550000,
-      "rarity": "rare",
-      "blurb": "Walk the map as The Golden Spinner. Nobody sells this one.",
+      "price": 3590000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The First Husband, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_cs_rare_golden_weaver",
-        "form_name": "The Golden Spinner",
+        "form_name": "The First Husband",
         "sprite": "assets/creatures/cs_rare_golden_weaver.png",
         "worn_by": [
+          "The First Husband",
           "The Golden Spinner"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_cs_rare_golden_weaver",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_cs_rare_goldenhorn",
@@ -9593,6 +9598,7 @@
         "sprite": "assets/creatures/cs_stormcrest_gull.png",
         "worn_by": [
           "Breakwater Gull",
+          "Dove, Overworked",
           "Salt-Blown Gull",
           "Stormcrest Gull",
           "Timberyard Gull"
@@ -9958,6 +9964,7 @@
         "form_name": "Wandering Orrery",
         "sprite": "assets/creatures/cs_wandering_orrery.png",
         "worn_by": [
+          "Spinning Top",
           "Wandering Orrery"
         ]
       },
@@ -10686,6 +10693,7 @@
         "form_name": "Lady-in-Waiting",
         "sprite": "assets/creatures/cv_court_lady.png",
         "worn_by": [
+          "Assistant, Both Halves",
           "Lady-in-Waiting"
         ]
       },
@@ -10705,7 +10713,8 @@
         "form_name": "Oxblood Courtier",
         "sprite": "assets/creatures/cv_courtier.png",
         "worn_by": [
-          "Oxblood Courtier"
+          "Oxblood Courtier",
+          "Usher With a List"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11394,7 +11403,8 @@
         "form_name": "Checkpoint Construct",
         "sprite": "assets/creatures/cw_checkpoint_construct.png",
         "worn_by": [
-          "Checkpoint Construct"
+          "Checkpoint Construct",
+          "Wind-Up Soldier"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -11547,6 +11557,7 @@
         "form_name": "Marble Hound",
         "sprite": "assets/creatures/cw_marble_hound.png",
         "worn_by": [
+          "Hound at the Foot of the Bed",
           "Marble Hound"
         ]
       },
@@ -12786,17 +12797,18 @@
     },
     {
       "id": "form_dg_kettleheart",
-      "name": "Charm of Kettleheart, the Vent's Core",
+      "name": "Charm of The Next Eruption",
       "kind": "form",
       "price": 3210000,
       "rarity": "epic",
-      "blurb": "Walk the map as Kettleheart, the Vent's Core, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Next Eruption, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_dg_kettleheart",
-        "form_name": "Kettleheart, the Vent's Core",
+        "form_name": "The Next Eruption",
         "sprite": "assets/creatures/dg_kettleheart.png",
         "worn_by": [
-          "Kettleheart, the Vent's Core"
+          "Kettleheart, the Vent's Core",
+          "The Next Eruption"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -15062,7 +15074,8 @@
         "form_name": "Many-Armed Thing",
         "sprite": "assets/creatures/dw_many_arms.png",
         "worn_by": [
-          "Many-Armed Thing"
+          "Many-Armed Thing",
+          "What's at the Bottom of It"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -15508,6 +15521,7 @@
         "sprite": "assets/creatures/dw_widow_hatchlings.png",
         "worn_by": [
           "Brood Hatchling Swarm",
+          "Guest on the Bride's Side",
           "Nest Hatchlings",
           "Widow Hatchlings"
         ]
@@ -15622,6 +15636,7 @@
         "worn_by": [
           "Bethor Iceshard",
           "Crag Stormling",
+          "Draught From Under the Door",
           "Errata",
           "Hoodoo Dust Devil",
           "Ridge Stormbinder",
@@ -15768,6 +15783,7 @@
         "form_name": "Cinderjaw Skitterling",
         "sprite": "assets/creatures/elemental_fire_2.png",
         "worn_by": [
+          "Bubble, Just Popped",
           "Burning Grass Elemental",
           "Cinderfang",
           "Cinderjaw Skitterling",
@@ -15839,7 +15855,8 @@
           "Slagborn Elemental",
           "Smokeveil",
           "Smoldar",
-          "The Last Bonfire"
+          "The Last Bonfire",
+          "Warm-Up Act"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -18940,6 +18957,7 @@
           "Ambermill Warden",
           "Failed Experiment",
           "Glasswall Warden",
+          "Hot Rock With Somewhere to Be",
           "Keeper's Stoneward",
           "Riftward Aberration",
           "Rotcap Walker",
@@ -20214,6 +20232,7 @@
         "form_name": "Unburied Rider",
         "sprite": "assets/creatures/hb_unburied_rider.png",
         "worn_by": [
+          "Herder Who Went Back for Them",
           "Unburied Rider"
         ]
       },
@@ -20385,7 +20404,8 @@
         "form_name": "High General Abbendis",
         "sprite": "assets/creatures/hg_boss_lady_marden.png",
         "worn_by": [
-          "High General Abbendis"
+          "High General Abbendis",
+          "The Doll Nobody Collected"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -20447,6 +20467,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_hg_boss_volkov",
+      "needs_art": false
+    },
+    {
+      "id": "form_hg_scarlet_charger",
+      "name": "Charm of The Grey Mare, Still Smoking",
+      "kind": "form",
+      "price": 5880000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Grey Mare, Still Smoking, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hg_scarlet_charger",
+        "form_name": "The Grey Mare, Still Smoking",
+        "sprite": "assets/creatures/hg_scarlet_charger.png",
+        "worn_by": [
+          "The Grey Mare, Still Smoking"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hg_scarlet_charger",
       "needs_art": false
     },
     {
@@ -21181,6 +21220,7 @@
         "sprite": "assets/creatures/kh_ancestral_spirit.png",
         "worn_by": [
           "Ancestral Smith",
+          "Kharad Who Sat Down for a Minute",
           "Restless Herdwalker",
           "The Seedbed Warden"
         ]
@@ -21202,6 +21242,7 @@
         "sprite": "assets/creatures/kh_bound_storm.png",
         "worn_by": [
           "Hearth-Bound Storm",
+          "Old Reliable, Who's Late",
           "Unbound Storm"
         ]
       },
@@ -21470,6 +21511,7 @@
         "form_name": "Waking Guardian",
         "sprite": "assets/creatures/kh_waking_guardian.png",
         "worn_by": [
+          "The Hand That Held",
           "The Warden of an Empty Room",
           "Waking Forge-Guardian",
           "Waking Guardian"
@@ -22053,6 +22095,7 @@
         "form_name": "Princess Theradras",
         "sprite": "assets/creatures/mar_boss_theradras.png",
         "worn_by": [
+          "Grief, Wearing Her Face",
           "Princess Theradras"
         ]
       },
@@ -22148,7 +22191,8 @@
         "form_name": "Constrictor Vine",
         "sprite": "assets/creatures/mar_constrictor_vine.png",
         "worn_by": [
-          "Constrictor Vine"
+          "Constrictor Vine",
+          "Vine That Won't Let Go"
         ]
       },
       "icon_id": "col_charm_plant",
@@ -22167,7 +22211,8 @@
         "form_name": "Deepstone Behemoth",
         "sprite": "assets/creatures/mar_deepstone_behemoth.png",
         "worn_by": [
-          "Deepstone Behemoth"
+          "Deepstone Behemoth",
+          "Stone That Was Fond of Him"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -23504,6 +23549,7 @@
         "form_name": "Broodling",
         "sprite": "assets/creatures/ms_broodling.png",
         "worn_by": [
+          "Bridesmaid, Eight Legs",
           "Broodling"
         ]
       },
@@ -25767,7 +25813,8 @@
         "worn_by": [
           "Barrow Horseman",
           "Blighted Warhorse",
-          "Hearse Horse"
+          "Hearse Horse",
+          "Horse Made of Smoke"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -26046,24 +26093,23 @@
     },
     {
       "id": "form_ps_boss_walking_glacier",
-      "name": "Charm of The Advancing Ice",
+      "name": "Charm of The Snowman, Nine Thousand Years Old",
       "kind": "form",
-      "price": 7370000,
+      "price": 7440000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Advancing Ice. Nobody sells this one.",
+      "blurb": "Walk the map as The Snowman, Nine Thousand Years Old, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_ps_boss_walking_glacier",
-        "form_name": "The Advancing Ice",
+        "form_name": "The Snowman, Nine Thousand Years Old",
         "sprite": "assets/creatures/ps_boss_walking_glacier.png",
         "worn_by": [
-          "The Advancing Ice"
+          "The Advancing Ice",
+          "The Snowman, Nine Thousand Years Old"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_elemental",
       "art": "col_form_ps_boss_walking_glacier",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_ps_cave_bear",
@@ -27200,7 +27246,8 @@
         "form_name": "Black Bloom Horror",
         "sprite": "assets/creatures/rd_black_bloom.png",
         "worn_by": [
-          "Black Bloom Horror"
+          "Black Bloom Horror",
+          "The Flower That Grew Anyway"
         ]
       },
       "icon_id": "col_charm_plant",
@@ -27750,6 +27797,7 @@
           "Grave Wight",
           "Keep Revenant",
           "Kurgan Wight",
+          "Soldier Who Never Heard",
           "The Fallen Champion"
         ]
       },
@@ -27785,16 +27833,17 @@
     },
     {
       "id": "form_rl_borrowed_bear",
-      "name": "Charm of The Borrowed Bear",
+      "name": "Charm of the Bear, Restuffed",
       "kind": "form",
-      "price": 1930000,
+      "price": 3090000,
       "rarity": "rare",
-      "blurb": "Walk the map as The Borrowed Bear, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as a Bear, Restuffed.",
       "effect": {
         "form_id": "form_rl_borrowed_bear",
-        "form_name": "The Borrowed Bear",
+        "form_name": "Bear, Restuffed",
         "sprite": "assets/creatures/rl_borrowed_bear.png",
         "worn_by": [
+          "Bear, Restuffed",
           "The Borrowed Bear"
         ]
       },
@@ -27871,7 +27920,8 @@
         "form_name": "The Empty Helm",
         "sprite": "assets/creatures/rl_empty_helm.png",
         "worn_by": [
-          "The Empty Helm"
+          "The Empty Helm",
+          "The Garrison of One"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -28082,6 +28132,7 @@
         "form_name": "The King of No Kingdom",
         "sprite": "assets/creatures/rl_king_of_no_kingdom.png",
         "worn_by": [
+          "Jack, Wound Too Tight",
           "The King of No Kingdom"
         ]
       },
@@ -28348,6 +28399,7 @@
         "form_name": "The Rime King",
         "sprite": "assets/creatures/rl_rime_king.png",
         "worn_by": [
+          "The First Winter",
           "The Rime King"
         ]
       },
@@ -28754,7 +28806,8 @@
         "form_name": "The Horse Queen",
         "sprite": "assets/creatures/sb3_horse_queen.png",
         "worn_by": [
-          "The Horse Queen"
+          "The Horse Queen",
+          "The One They Were All Following"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -30775,7 +30828,8 @@
         "worn_by": [
           "Founder Casimir Ardenne",
           "Lord Alexei Barov",
-          "Lord Verrin, Who Feels Marvellous"
+          "Lord Verrin, Who Feels Marvellous",
+          "The Best Man, Who's Next"
         ]
       },
       "icon_id": "col_charm_wolf",

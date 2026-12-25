@@ -155,6 +155,66 @@ TWISTS = {
     "Fizwick Drams, Who Tastes It": _row("Shakes the Bottle First", first=4, **_F),
     "Chief Engineer Grix Fullbore": _remove("Caught in the Works", first=5),
     "What's in the Tank": _drain("Takes It Out of You Slowly", first=4),
+    # ================================================================ the third eight (24 Dec 2026)
+    # ---------------------------------------------------------------- Stromgarde Keep
+    "Grevan the Gatekeeper": _blow("Drops the Bar on You", first=5),
+    "Sister Mollis": _absorb("Bandaged Too Tight", first=4),
+    "Lord Falconcrest": _doom("Named in the Claim", first=4),
+    "The Vault-Thing": _remove("Locked In With It", first=5),
+    "Ambrose Vell, the Writ-Forger": _reflect("Signs It in Your Name", first=5),
+    # ---------------------------------------------------------------- the Widow's Lair
+    "Broodmother Silka": _spread("Eggs Under the Skin", dispel="disease", school="nature", first=4),
+    "Weaver Skitter": _slow("Sewn Shut", dispel="magic", school="nature", first=4),
+    "Matriarch Velaxis": _drain("Kisses You Goodnight", school="physical", first=4),
+    # ---------------------------------------------------------------- the Plume's Throat
+    "Cindershriek": _slow("Ears Ringing", dispel="magic", first=4, **_F),
+    "Blazerunner": _steal("Laps You", first=4),
+    "Magmaplate": _wall("Cools and Sets", first=5),
+    "Smotherpitch": _absorb("Up to Your Chin in It", first=5, **_F),
+    "Hivebreaker Kryzz": _vuln("Finds the Joint", first=4),
+    "The Plume": _soak("Clears Its Throat", first=5, **_F),
+    "The Last Eruption": _doom("One More for the Road", first=4, **_F),
+    # ---------------------------------------------------------------- the Black Ordu
+    "Ongar the Herd-Burner": _row("Fire Down the Line", first=4, **_F),
+    "Mother Saran, the Felt-Presser": _absorb("Rolled in Wet Felt", school="physical", first=4),
+    "Arslan the Black Bow": _doom("The Arrow He's Saving", school="physical", first=5),
+    "Burnfeather": _steal("Out of the Sun", first=4),
+    "Tulga the Black Drum": _soak("The Big Drum", first=5),
+    "Khan Temir of the Tenth Banner": _vuln("Rides You Round", first=4),
+    "Smokewing, Keeper of the Bargain": _reflect("Reads You the Terms", first=5),
+    "Pyrestoker Vaegrim": _stack("Coal Dust", first=4, **_F),
+    "Ashmaw the Broodguard": _remove("Carried to the Nest", first=5),
+    "The Remade": _drain("Needs a Part", school="physical", first=4),
+    "Altani, the Dragon's Voice": _hold("Speaks With Its Tongue", first=5),
+    "Ghazrath the Patient": _doom("He Can Wait", first=5),
+    # ---------------------------------------------------------------- Stratholme
+    "Skul": _spread("Marrow Chill", school="frost", dispel="magic", first=4),
+    "Hearthsinger Forresten": _slow("Stuck in Your Head", dispel="curse", first=4),
+    "The Unforgiven": _doom("Won't Hear You Say Sorry", first=4),
+    "Timmy the Cruel": _steal("Pulls Your Chair Out", first=4),
+    "Cannon Master Willey": _soak("Loads the Lot", first=5, **_F),
+    "Archivist Galford": _stack("Hot Ash", first=4, **_F),
+    "Grand Crusader Dathrohan": _absorb("Somebody Else Under the Skin", first=5),
+    "Bellringer Aldous": _row("Swings the Clapper", first=4),
+    # ---------------------------------------------------------------- Ambermill Tower
+    "Magister Hawren": _reflect("Marked Return to Sender", first=5),
+    "Apothecary Helbrim": _stack("Tries It on You", school="nature", dispel="poison", answer="cure it (poison)", first=4),
+    "Archmage Atiesh": _remove("Put Up on the Shelf", school="arcane", first=5),
+    # ---------------------------------------------------------------- Vorgrun Hall's Frozen Deep
+    "Skaldi the Unthawed": _hold("Stands You in the Ice", school="frost", first=5),
+    "Fenrok": _vuln("Worries at the Shield", first=4),
+    "The Shiver-Wyrm": _row("Comes Up Under the Floor", school="frost", first=4),
+    "Ulvgrim the First Thrall": _doom("Shares His Chain", first=5),
+    "Hrimthal, the Bound Winter": _soak("Pulls at the Chains", school="frost", first=5),
+    "The Titan's Breath": _slow("Frost in the Lungs", dispel="magic", school="frost", first=4),
+    # ---------------------------------------------------------------- Maraudon's Earth Song Falls
+    "Tinkerer Gizlock": _row("Steps on His Own Mine", first=4, **_F),
+    "Glimmerback": _wall("Pulls His Head In", first=5),
+    "Landslide": _soak("The Rest of the Hill", first=5),
+    "Meliora, Daughter of the Falls": _spread("Water on the Chest", school="frost", dispel="magic", first=4),
+    "Rotgrip": _remove("Takes You to the Bottom", first=5),
+    "Princess Theradras": _absorb("Turns You to Stone, Slowly", school="nature", first=5),
+    "The Echo of Zaetar": _drain("Needs It More Than You", school="nature", first=4),
 }
 
 

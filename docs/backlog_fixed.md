@@ -7,6 +7,13 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 24 Dec 2026 (the third eight mythics, and a leak)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Two monkeys grew past 3 GB: every save loaded left the old game's auction house in memory, frozen out of the garbage collector's sight, and loading in the same zone never cleaned up at all | A new player object, or a lot frozen since the last time, thaws first (`core/game_state._settle_memory`). 43 loads: 1.9 GB and level, where it was 3 GB and climbing | none yet |
+| Sixteen mythic dungeons | Twenty-four, each with a wing of its own (`docs/mythic_design.md`, `tools/handbuilt_mythic_wings_3.py`) | `qa_mythic` |
+
 ## 24 Dec 2026 (Dustwallow Marsh)
 
 | What was wrong | What fixed it | Guard |
