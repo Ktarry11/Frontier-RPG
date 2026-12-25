@@ -26,27 +26,27 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
 # ================================================================ THE FLAWED STONE
-@boss("The Apprentice's First Cut")
+@boss("The Apprentice's Work")
 class TheFirstCut(WingBoss):
     MECHS = [_blow("Swings the Mallet"), _row("Chips Everywhere", first=2), _hold("Hold It Steady", school="arcane", first=4), _again("Starts Over", first=5)]
 
 
-@boss("The Flaw, Which Spread")
+@boss("The Flaw in the Great Stone")
 class TheFlaw(LastOne):
     PHASE_LINES = ("Bits are coming off it, and they're getting up.", "It's going right through. You can see out of the other side.")
-    MECHS = [_soak("Splits the Floor"), _vuln("Cracks in You"), _reflect("Refracted", first=5), _summon("Bits Come Off", "Left Over From the Cut", phase=2), _wild("Right Through")]
+    MECHS = [_soak("Splits the Floor"), _vuln("Cracks in You"), _reflect("Refracted", first=5), _summon("Bits Come Off", "Shard of the Great Stone", phase=2), _wild("Right Through")]
 
 
 # ================================================================ RETURN TO SENDER
-@boss("The Man Who Licks the Stamps")
+@boss("The Night Sorter")
 class TheStampMan(WingBoss):
-    MECHS = [_remove("Stuck Down", school="nature"), _slow("Taste of Glue", dispel="poison", school="nature", first=4), _doom("Postmarked", school="arcane", dispel="magic", first=5), _steal("Special Delivery", first=6)]
+    MECHS = [_remove("Tied in a Bundle", school="nature"), _slow("Ink on the Tongue", dispel="poison", school="nature", first=4), _doom("Return Unopened", school="arcane", dispel="magic", first=5), _steal("Files You Out of Turn", first=6)]
 
 
 @boss("The Letter You Didn't Send")
 class TheUnsentLetter(LastOne):
     PHASE_LINES = ("Everything that you said instead comes crawling out of the margins.", "It's going to say it. It's going to say it out loud.")
-    MECHS = [_blow("Crossed Out"), _spread("Regret", dispel="curse", first=2), _doom("And Another Thing You Never Said", first=5), _summon("Everything You Did Say", "Sorry, in Ink", phase=2), _wild("Out Loud")]
+    MECHS = [_blow("Crossed Out"), _spread("Regret", dispel="curse", first=2), _doom("And Another Thing You Never Said", first=5), _summon("Everything You Did Say", "Words in Ink", phase=2), _wild("Out Loud")]
 
 
 # ================================================================ THE ACORN
@@ -70,7 +70,7 @@ class TheOtherKeeper(WingBoss):
 @boss("What It Was a Signal For")
 class TheSignal(LastOne):
     PHASE_LINES = ("There are smaller lights behind it, and they're all coming this way.", "The lamp's going out.")
-    MECHS = [_remove("Into Its Mouth", school="frost"), _soak("Comes Up Under the Floor", first=2), _doom("The Dark Gets In", school="shadow", dispel="magic", first=5), _summon("What Follows It About", "Fish That Came to Look", phase=2), _wild("The Lamp Goes Out")]
+    MECHS = [_remove("Into Its Mouth", school="frost"), _soak("Comes Up Under the Floor", first=2), _doom("The Dark Gets In", school="shadow", dispel="magic", first=5), _summon("What Follows It About", "Lantern-Fish From Below", phase=2), _wild("The Lamp Goes Out")]
 
 
 # ================================================================ THE BANNED SHELF
@@ -82,7 +82,7 @@ class TheCensor(WingBoss):
 @boss("The Book That Reads You")
 class TheReader(LastOne):
     PHASE_LINES = ("It's shaking out its loose pages.", "It's on your last chapter.")
-    MECHS = [_blow("Snaps Shut"), _doom("Skips Ahead", first=4), _hold("Lost in It", school="arcane", first=5), _summon("Loose Pages", "Page They Tore Out", phase=2), _wild("Your Last Chapter")]
+    MECHS = [_blow("Snaps Shut"), _doom("Skips Ahead", first=4), _hold("Lost in It", school="arcane", first=5), _summon("Loose Pages", "Torn-Out Pages", phase=2), _wild("Your Last Chapter")]
 
 
 # ================================================================ THE TIP OF THE TONGUE
@@ -110,12 +110,12 @@ class TheHedge(LastOne):
 
 
 # ================================================================ THE CRADLE
-@boss("The Lullaby, Third Verse")
+@boss("The Last of the Singing")
 class TheLullaby(WingBoss):
-    MECHS = [_hold("Close Your Eyes", school="arcane"), _doom("The Wolf in the Second Line", first=4), _stack("Stuck in Your Head", school="arcane"), _again("From the Top", first=5)]
+    MECHS = [_hold("Close Your Eyes", school="arcane"), _doom("The Verse That's Never Sung", first=4), _stack("Under Your Breath", school="arcane"), _again("Back to the First Verse", first=5)]
 
 
 @boss("What They Were Singing To")
 class TheSleeper(LastOne):
-    PHASE_LINES = ("It kicks, and the coals go everywhere.", "It's awake.")
-    MECHS = [_blow("Very Big Hands"), _stack("Too Hot to Hold", school="fire"), _absorb("Holds You Close", school="fire", first=4), _summon("Coals All Over the Floor", "Coal That Won't Settle", phase=2), _wild("Wide Awake Now")]
+    PHASE_LINES = ("It rolls over, and the coals go everywhere.", "It's awake.")
+    MECHS = [_blow("Very Big Hands"), _stack("Too Hot to Hold", school="fire"), _absorb("Holds You Close", school="fire", first=4), _summon("Coals All Over the Floor", "Restless Coal", phase=2), _wild("Wide Awake Now")]

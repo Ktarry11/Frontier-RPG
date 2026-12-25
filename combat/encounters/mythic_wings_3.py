@@ -100,15 +100,15 @@ class TheBottomOfIt(LastOne):
 
 
 # ================================================================ THE FIRST SNOWFLAKE
-@boss("The Snowman, Nine Thousand Years Old")
+@boss("The Watcher in the Snow")
 class TheSnowman(WingBoss):
-    MECHS = [_soak("Rolls Down the Hill", school="frost"), _spread("Frostnip", school="frost", dispel="magic"), _again("Pats Himself Back Together", first=5), _absorb("Lends You His Scarf", school="frost", first=4)]
+    MECHS = [_soak("Brings the Drift Down", school="frost"), _spread("Frostnip", school="frost", dispel="magic"), _again("Packs Himself Back Together", first=5), _absorb("Snow in Your Lungs", school="frost", first=4)]
 
 
 @boss("The First Winter")
 class TheFirstWinter(LastOne):
-    PHASE_LINES = ("There's a draught, and it's got people in it.", "It's getting dark, and it's going to be a long one.")
-    MECHS = [_row("Whiteout", first=2, school="frost"), _slow("Can't Feel Your Hands", dispel="magic", school="frost"), _blow("One Big Icicle", first=5), _summon("Something's Let the Draught In", "Draught From Under the Door", phase=2), _wild("The Longest Night")]
+    PHASE_LINES = ("There's a wind getting up, and there are people in it.", "It's getting dark, and it's going to be a long one.")
+    MECHS = [_row("Whiteout", first=2, school="frost"), _slow("Can't Feel Your Hands", dispel="magic", school="frost"), _blow("One Clean Spike of Ice", first=5), _summon("The Wind Gets Up", "Breath of the First Winter", phase=2), _wild("The Longest Night")]
 
 
 # ================================================================ THE BROKEN HEART

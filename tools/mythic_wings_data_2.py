@@ -19,8 +19,8 @@ BOSSES = {
     "The Last Examiner": (C, "strat_boss_lich", None, "shadow", ("Bone Saw", "Marks You Down", "Not Good Enough", "Opens You Up", "Turns Up the Lamp", "Shows His Working", "He's Seen All He Needs to See"), True, 2.8),
     "The Draughtsman's First Mistake": (B, "cs_boss_meridian_engine", None, "arcane", ("Wrong Angle", "Other Wrong Angle", "Doesn't Meet in the Middle", "Lines Everywhere", "Crossed Out", "Out of Scale", "It Looked All Right on Paper"), True, 2.8),
     "The Ring Nobody Built": (B, "cs_boss_downward_lens", None, "arcane", ("Half a Bridge", "The Other Half", "Load-Bearing", "Falls Into Place", "Whole District at Once", "Drawn Round You", "It Would've Been the Best One"), True, 3.2),
-    "The Undertaker, Measuring You": (UW, "ps_boss_lamplighter", None, "shadow", ("Tape Measure", "Lid", "Six Foot, Near Enough", "Shovelful", "Fits Everybody", "Arms by Your Sides", "He's Never Been Wrong"), True, 2.8),
-    "Your Own Good Self": (C, "md_boss_mirror", None, "physical", ("Your Best Side", "Your Other Side", "What You'd Have Done", "All of Your Friends Say So", "The Speech You'd Have Liked", "Takes You by the Shoulders", "Wasn't Ready"), True, 3.0),
+    "The Undertaker Below": (UW, "ps_boss_lamplighter", None, "shadow", ('Spade', 'Coffin Lid', 'Six Foot, Near Enough', 'Shovelful', 'Folds Your Hands', 'Closes Your Eyes', "He's Never Been Wrong About a Size"), True, 2.8),
+    "The One in Your Place": (C, "md_boss_mirror", None, "physical", ('Your Own Sword Hand', 'Your Own Back Foot', "What You'd Have Done", 'Knows Where It Hurts', 'Says It in Your Voice', 'Takes You by the Shoulders', "It Isn't Ready Either"), True, 3.0),
     "The Last Man Sent to Look": (H, "sea_wreck_lurker", None, "physical", ("Wrench", "Cold Hand", "Lamp in Your Eyes", "Kicks the Pipes", "Bangs on the Hatch", "Don't Leave Me", "They Said They'd Send Somebody"), True, 2.8),
     "Nine, Up to the Brim": (B, "md_boss_lake", None, "frost", ("Drop", "Another Drop", "The Weight of It", "Up to Your Neck", "Fills to the Top", "Under", "Somebody's Looking Out of It"), True, 3.2),
 }
@@ -44,7 +44,7 @@ TRASH_ROWS = {
     W.SC: (HR, "cs_measuring_construct", (NINTH,), "Exactly Six Feet", "physical", "Stands Next to You", "stun"),
     W.EB: (B, "sc_fallen_anchor_stone", (NINTH,), "Smudge", "arcane", "Wasn't There a Second Ago", "stun"),
     W.FW: (UC, "scholo_boss_ghost_lady", (THIRD,), "Pats Your Hand", "shadow", "You Looked So Peaceful", "dot"),
-    W.MR: (B, "cs_overgrown_topiary", (THIRD,), "Wire", "nature", "Lilies", "dot"),
+    W.MR: (B, "cs_overgrown_topiary", (THIRD,), "Wire", "nature", "Winds Round Your Throat", "dot"),
     W.YB: (UW, "dw_spectral_stablehand", (THIRD,), "Tape", "physical", "Writes It Down", "debuff"),
     W.SR: (UW, "zombie_6", (TANK,), "Boathook", "physical", "Found You", "stun"),
     W.OD: (B, "cs_water_wisp", (TANK,), "Slosh", "frost", "Runs Back Together", "heal"),
@@ -64,8 +64,8 @@ LOOT = {
     "The Last Examiner": [("Lancet of the Last Examiner", "ranged", P, "wand", "shadow"), ("Register of the Unsuccessful", "off_hand", P, "shield", "shield_tank"), ("Spectacles That Have Seen It All", "head", A, "mail", "hunter_precise"), ("Inspector's Long Gloves", "hands", A, "cloth", "void")],
     "The Draughtsman's First Mistake": [("Compass With One Leg Short", "main_hand", P, "polearm", "strength_hit"), ("Rolled-Up Plans", "off_hand", P, "tome", "arcane_crit"), ("Ink-Stained Handguards", "hands", A, "mail", "mail_caster"), ("Pauldrons Drawn From Memory", "shoulder", A, "plate", "plate_healer")],
     "The Ring Nobody Built": [("Keystone of the Ninth", "ring", A, None, "arcane"), ("Legplates to Scale", "legs", A, "plate", "strength_crit"), ("Longbow Drawn in White Ink", "ranged", P, "bow", "hunter"), ("Robe With the Measurements On", "chest", A, "cloth", "arcane")],
-    "The Undertaker, Measuring You": [("Spade for a Good Deep One", "main_hand", P, "mace_2h", "strength_haste"), ("Undertaker's Tall Hat", "head", A, "cloth", "spirit_healer"), ("Tape-Measure Belt", "waist", A, "plate", "tank"), ("Box That's Your Size", "back", A, None, "tank_any")],
-    "Your Own Good Self": [("Your Own Sword, but Better", "main_hand", P, "sword_2h", "strength_haste"), ("Mirror You Look Well In", "off_hand", P, "tome", "holy"), ("The Outfit You'd Have Chosen", "chest", A, "leather", "skirmisher"), ("Flowers From Everybody", "neck", A, None, "healer")],
+    "The Undertaker Below": [("Spade for a Good Deep One", "main_hand", P, "mace_2h", "strength_haste"), ("Undertaker's Black Hat", "head", A, "cloth", "spirit_healer"), ("Tape-Measure Belt", "waist", A, "plate", "tank"), ("Coffin Lid, Your Size", "back", A, None, "tank_any")],
+    "The One in Your Place": [("Your Own Sword, Unbroken", "main_hand", P, "sword_2h", "strength_haste"), ("Death Mask of Your Own Face", "off_hand", P, "tome", "holy"), ("Robe You'd Have Been Buried In", "chest", A, "leather", "skirmisher"), ("Flowers From Everybody", "neck", A, None, "healer")],
     "The Last Man Sent to Look": [("Lamp That Stayed Lit", "off_hand", P, "tome", "battlemage"), ("Dive-Boots Full of Tank", "feet", A, "plate", "strength_hit"), ("Rope With Nobody On the End", "waist", A, "leather", "agility"), ("Wrench They Sent Him With", "main_hand", P, "mace_1h", "strength")],
     "Nine, Up to the Brim": [("Glove That Came Up From the Bottom", "hands", A, "leather", "feral"), ("Hatch-Wheel Shield", "off_hand", P, "shield", "haste_caster"), ("Black-Water Robe", "chest", A, "cloth", "frost"), ("Greatstaff Off the Tank Floor", "main_hand", P, "staff", "frost")],
 }
@@ -82,7 +82,7 @@ TRINKETS = {
                                  pct("on_damage_cast", 14, 5, "my2_star", "Well Done", 4, {"spell_power": 125}, "Your damaging spells have a 14% chance to earn a gold star: 125 Spell Power for 4 turns. Can't happen again for 5 turns.")),
     "The Ring Nobody Built": ("Plan of Somewhere Better", "c_crit", "There's a little tree drawn in the corner of it, and a bench.",
                               pct("on_crit", 16, 4, "my2_plan", "As Drawn", 3, {"spell_power": 150}, "Your critical strikes have a 16% chance to go exactly to plan: 150 Spell Power for 3 turns. Can't happen again for 4 turns.")),
-    "Your Own Good Self": ("Kind Word at Your Own Funeral", "w_crit", "You weren't supposed to hear it. It's nice to know.",
+    "The One in Your Place": ("Kind Word at Your Own Funeral", "w_crit", "You weren't supposed to hear it. It's nice to know.",
                            hot("on_heal_cast", 16, 5, "my2_kindword", "Kind Word", 5, 1.85, "Your heals have a 16% chance to pass on a Kind Word, healing the ally again over 5 turns. Can't happen again for 5 turns.")),
     "Nine, Up to the Brim": ("Plug for Number Nine", "t_block", "Whatever you do, put it back.",
                     pct("on_damage_taken", 12, 5, "my2_plug", "Watertight", 4, {"armor_pct": 13}, "When you're struck you have a 12% chance to be Watertight: 13% more armour for 4 turns. Can't happen again for 5 turns.")),
@@ -94,7 +94,7 @@ LORE = {
     AXE: "The orcs named the fortress after an axe, and it wasn't one of theirs. It was here when they came, standing in a block of stone at the bottom of a hole in the hill. Every warchief's son who's come through Desolace has been brought down to try it. They've built a cairn for each of them.",
     STAFF: "There's only the one examination at Scholomance, and you sit it at the end. If you pass, then they give you a black robe, and you go out and do it to somebody else. If you don't pass, you're still of use to the school. There's a door at the back of the hall for it.",
     NINTH: "The Aetherians built eight rings, and they drew nine. The money ran out, or the sky did. The drawings were very good, and there's somebody who still comes in every day and works on them.",
-    THIRD: "There's a funeral booked for after the king's, and they've done it beautifully. They've got your flowers right. They've got your friends. They've even got somebody to be you.",
+    THIRD: "The people who bury the king are hired by the day, and they've never been told that they can stop. When they'd finished with him they dug another, so as to be ready. They've been waiting for somebody to come up that road for three hundred years. They took your name down at the gate.",
     TANK: "Nine pumps were put in, and nine tanks. Number Nine was full before anybody'd connected it. They sent a man down to look, and then they sent a man to look for him, and then they welded it shut and took it off the plan.",
 }
 BOSS_LORE = {
@@ -112,8 +112,8 @@ BOSS_LORE = {
     "The Draughtsman's First Mistake": "It was meant to be a bridge. He'd held the ruler wrong. He rubbed it out, and he started again, and it's never forgiven him. It's all corners.",
     "The Ring Nobody Built": "It would've been the best of the nine. There was going to be a park. It's seen the other eight go up without it, and it's seen one of them come down, and it's decided that it's going to be built after all, and "
                              "it needs the stone.",
-    "The Undertaker, Measuring You": "He can tell your size from across a room. He's written it down already. He's never had to do a box twice, and he's not going to start with you.",
-    "Your Own Good Self": "It's you, as they'll say you were. It's braver than you, and it's a good deal kinder, and it's never been late for anything. It's read the speeches. It doesn't see why you should have it back.",
+    "The Undertaker Below": "He's done one king, and he's been sorry ever since that it was such a small affair. He can tell your size from across a room. He's very gentle, and he closes the door behind you so that you won't feel the draft.",
+    "The One in Your Place": "They had an empty bier, and they couldn't have that. So they made somebody to lie on it. It's got your face, and it's got the scar on your hand, and it's heard everybody say how much they'll miss it. It doesn't see why it should be the one to go in the ground.",
     "The Last Man Sent to Look": "They gave him a lamp and a wrench, and they told him to bang on the hatch when he was done. He's been banging on it. He thinks that you've come to let him out, and he's not going to let go of you until you do.",
     "Nine, Up to the Brim": "It isn't the river. They never found out what it is. It was in the tank when they opened it, right up to the brim, and it was perfectly still, and it had somebody's face in it. It's got several now.",
 }

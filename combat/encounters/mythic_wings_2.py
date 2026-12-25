@@ -18,7 +18,7 @@ The second eight mythic wings' sixteen bosses (tools/handbuilt_mythic_wings_2.py
   The First Mistake           Doesn't Add Up (brace); Crossed Lines, jumping (magic); Rubbed Out (burst them free); Try That Again gives it its health back (interrupt it)
   The Ring Nobody Built       Falls Into Place, a row (brace); Load Test (all brace); from 65%, it takes the stone from you: a healing absorb (heal them free); from 30%, it's going up. Small Print slows the healer (curse)
   The Undertaker              Sized Up, stacks on the tank (cover them); In You Go (burst them free); Six Foot Down, a doom (curse); Shovels It In, a row (brace)
-  Your Own Good Self          What You'd Have Done sends spells back (hold them); Takes Your Turn (be braced); from 65%, everybody's come (kill them); from 30%, it isn't ready to go. Better at It, a healing absorb (heal them free)
+  The One in Your Place          What You'd Have Done sends spells back (hold them); Takes Your Turn (be braced); from 65%, everybody's come (kill them); from 30%, it isn't ready to go. Better at It, a healing absorb (heal them free)
   The Last Man Sent to Look   Bangs on the Hatch (interrupt him); Won't Let Go (burst them free); Tank Lung, jumping (disease); Drops the Lamp (brace)
   Number Nine                 To the Brim (all brace); Black Water, stacks on the back row (dispel the magic); from 65%, the ones it's got (kill them); from 30%, it's coming over the top. Face in the Water, a doom (curse)
 """
@@ -101,15 +101,15 @@ class TheRingNobodyBuilt(LastOne):
 
 
 # ================================================================ THE THIRD FUNERAL
-@boss("The Undertaker, Measuring You")
+@boss("The Undertaker Below")
 class TheUndertaker(WingBoss):
     MECHS = [_vuln("Sized Up"), _remove("In You Go", school="shadow", first=4), _doom("Six Foot Down", first=5), _row("Shovels It In", first=3, school="shadow")]
 
 
-@boss("Your Own Good Self")
+@boss("The One in Your Place")
 class YourOwnGoodSelf(LastOne):
-    PHASE_LINES = ("Everybody you've ever met has come. They all look very sorry.", "It isn't ready to go. Neither are you.")
-    MECHS = [_reflect("Whatever You'd Have Done", power=(0.3, 0.55)), _steal("Takes Your Turn", first=5), _absorb("Better at It", school="holy", first=4, fill=(0.18, 0.22), burst=(0.25, 0.4)), _summon("Everybody's Come", "Mourner You've Never Met", phase=2), _wild("Not Ready to Go")]
+    PHASE_LINES = ("The mourners have put their hats back on. They've started to close in.", "It looks at the hole in the floor, and it looks at you.")
+    MECHS = [_reflect("Whatever You'd Have Done", power=(0.3, 0.55)), _steal("Takes Your Turn", first=5), _absorb("Better at It", school="holy", first=4, fill=(0.18, 0.22), burst=(0.25, 0.4)), _summon("Everybody's Come", "Black-Veiled Mourner", phase=2), _wild("Not Ready to Go")]
 
 
 # ================================================================ TANK NINE
