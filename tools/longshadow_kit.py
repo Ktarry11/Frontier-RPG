@@ -10,7 +10,7 @@ SPRING = (SN + "sn_spring_grass.png", 1.1, 0.9, (1.0, 1.0, 1.0))
 
 
 def dry(**over):
-    s = dict(forest_floor=(SN + "sn_grass_dirt_mix.png", 1.08, 0.8, (1.04, 1.0, 0.86)), forest_grass=(SN + "sn_dry_grass.png", 1.1, 0.78, (1.06, 1.02, 0.86)), fern_floor=(SN + "sn_desert_scrub.png", 1.06, 0.8, (1.04, 1.0, 0.9)),
+    s = dict(canopy=(SN + "sn_needle_sand.png", 0.72, 0.8, (1.04, 1.0, 0.92)), forest_floor=(SN + "sn_grass_dirt_mix.png", 1.08, 0.8, (1.04, 1.0, 0.86)), forest_grass=(SN + "sn_dry_grass.png", 1.1, 0.78, (1.06, 1.02, 0.86)), fern_floor=(SN + "sn_desert_scrub.png", 1.06, 0.8, (1.04, 1.0, 0.9)),
              root_earth=(SN + "sn_dust_pebbles.png", 1.05, 0.78, (1.04, 1.0, 0.9)), needle_mulch=(SN + "sn_hardpan.png", 1.05, 0.78, (1.04, 1.0, 0.9)), bluebell=(DS + "ds_bloom_gold.png", 1.0, 0.9, (1.0, 1.0, 1.0)),
              road_centre=(SN + "sn_packed_path.png", 1.18, 0.7, (1.04, 1.0, 0.9)), road_edge=(SN + "sn_camp_dirt.png", 1.12, 0.75, (1.04, 1.0, 0.92)),
              lake_shallow=(SN + "sn_pool_shallow.png", 1.15, 0.9, (0.96, 1.0, 1.06)), lake_deep=(SN + "sn_pool_deep.png", 1.1, 0.95, (0.92, 1.0, 1.1)), stream_bed=SN + "sn_wash_gravel.png",

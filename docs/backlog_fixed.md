@@ -7,6 +7,12 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (the Wandering Wood)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Hardly any dungeons under 20 in the Eastern Kingdoms | The Wandering Wood and the Winter Ground: two open maps, a town, a three-boss dungeon with a fourth on heroic, two caves, 32 quests, 18 Storied items (`docs/wandering_wood_brief.md`) | `tools/levelling_zone.py wandering_wood` |
+
 ## 25 Dec 2026 (the Long Shadow)
 
 | What was wrong | What fixed it | Guard |

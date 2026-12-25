@@ -17599,6 +17599,149 @@
           }
         }
       }
+    },
+    "The Wandering Wood": {
+      "name": "The Wandering Wood",
+      "open_zone": {
+        "name": "The Wandering Wood",
+        "creatures": {
+          "Acorn-Fed Boar": 4,
+          "Leaf-Pile Spider": 3,
+          "Owl, Up Too Early": 3
+        }
+      },
+      "subzones": {
+        "Tanglefoot": {
+          "name": "Tanglefoot",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Stalk": {
+          "name": "The Stalk",
+          "creatures": {
+            "Acorn-Fed Boar": 5,
+            "Twig That Got Left Behind": 5
+          }
+        },
+        "The Tip": {
+          "name": "The Tip",
+          "creatures": {
+            "Twig That Got Left Behind": 5,
+            "Owl, Up Too Early": 3,
+            "The Stag With a Town on His Mind": 0
+          }
+        },
+        "The High Lobes": {
+          "name": "The High Lobes",
+          "creatures": {
+            "Hallow Tree-Marker": 7,
+            "Owl, Up Too Early": 3,
+            "Whitewash Pete": 0
+          }
+        },
+        "The East Lobe": {
+          "name": "The East Lobe",
+          "creatures": {
+            "Acorn-Fed Boar": 6,
+            "Leaf-Pile Spider": 3
+          }
+        },
+        "The West Lobe": {
+          "name": "The West Lobe",
+          "creatures": {
+            "Leaf-Pile Spider": 6,
+            "Twig That Got Left Behind": 3
+          }
+        },
+        "The Near Lobes": {
+          "name": "The Near Lobes",
+          "creatures": {
+            "Leaf-Pile Spider": 4,
+            "Owl, Up Too Early": 5
+          }
+        }
+      },
+      "caves": {
+        "The Hollow Log": {
+          "name": "The Hollow Log",
+          "creatures": {
+            "Fat Beetle Grub": 4,
+            "Weevil, Eating": 4,
+            "Old Weevil, Who's Nearly Through": 0
+          }
+        }
+      }
+    },
+    "The Winter Ground": {
+      "name": "The Winter Ground",
+      "open_zone": {
+        "name": "The Winter Ground",
+        "creatures": {
+          "Thin Winter Lynx": 4,
+          "Snowdrift With Eyes": 4
+        }
+      },
+      "subzones": {
+        "The Cuff": {
+          "name": "The Cuff",
+          "creatures": {
+            "Thin Winter Lynx": 5,
+            "Snowdrift With Eyes": 4
+          }
+        },
+        "Halfway": {
+          "name": "Halfway",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Palm": {
+          "name": "The Palm",
+          "creatures": {
+            "Heron on One Leg": 6,
+            "Thin Winter Lynx": 3
+          }
+        },
+        "The Thumb": {
+          "name": "The Thumb",
+          "creatures": {
+            "Hallow Axeman": 5,
+            "Hallow Sawyer": 4,
+            "Foreman Crosscut Bill": 0
+          }
+        },
+        "The Fingers": {
+          "name": "The Fingers",
+          "creatures": {
+            "Snowdrift With Eyes": 5,
+            "Thin Winter Lynx": 3,
+            "The Big Drift": 0
+          }
+        }
+      },
+      "caves": {
+        "The House That Stayed": {
+          "name": "The House That Stayed",
+          "creatures": {
+            "Bit of a Draft": 4,
+            "Ivy Indoors": 4,
+            "Mouse of the House": 4,
+            "Root in the Floorboards": 4,
+            "Spider Behind the Dresser": 4,
+            "Ivy, Making Itself at Home": 0,
+            "The Draft Under the Door": 0,
+            "The First Frost": 0,
+            "The Front Tree, Holding On": 0
+          }
+        },
+        "The Nest": {
+          "name": "The Nest",
+          "creatures": {
+            "Egg-Thief Owl": 4,
+            "Jackdaw With a Blanket": 4,
+            "The Heron Who Lost Them": 0
+          }
+        }
+      }
     }
   }
 }

@@ -2195,6 +2195,12 @@
        "continent": "eastern_kingdoms"
       },
       {
+       "to": "The Wandering Wood",
+       "x": 32,
+       "y": 24,
+       "continent": "eastern_kingdoms"
+      },
+      {
        "to": "Scarlet Monastery Grounds",
        "x": 70,
        "y": 29,
@@ -2472,6 +2478,12 @@
       }
      ],
      "next": [
+      {
+       "to": "The Winter Ground",
+       "x": 74,
+       "y": 92,
+       "continent": "eastern_kingdoms"
+      },
       {
        "to": "The Quiet Kingdom",
        "x": 78,
@@ -3874,6 +3886,74 @@
        "to": "The Gorge Rim",
        "x": 216,
        "y": 128,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Wandering Wood": {
+     "w": 216,
+     "h": 208,
+     "levels": [
+      10,
+      13
+     ],
+     "thumb": "the_wandering_wood.png",
+     "ways": [
+      {
+       "to": "The Hollow Log",
+       "x": 46,
+       "y": 92,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Winter Ground",
+       "x": 108,
+       "y": 10,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Eastern Tirisfal",
+       "x": 108,
+       "y": 200,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Winter Ground": {
+     "w": 212,
+     "h": 208,
+     "levels": [
+      13,
+      16
+     ],
+     "thumb": "the_winter_ground.png",
+     "ways": [
+      {
+       "to": "The Nest",
+       "x": 62,
+       "y": 78,
+       "kind": "cave"
+      },
+      {
+       "to": "The House That Stayed",
+       "x": 104,
+       "y": 24,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Wandering Wood",
+       "x": 104,
+       "y": 200,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Silverpine North",
+       "x": 186,
+       "y": 60,
        "continent": "eastern_kingdoms"
       }
      ]
@@ -6928,6 +7008,12 @@
    "y": 188,
    "continent": "caelora"
   },
+  "The Hollow Log": {
+   "zone": "The Wandering Wood",
+   "x": 46,
+   "y": 92,
+   "continent": "eastern_kingdoms"
+  },
   "The Kurgan": {
    "zone": "The West Steppes",
    "x": 22,
@@ -6957,6 +7043,18 @@
    "x": 112,
    "y": 52,
    "continent": "caelora"
+  },
+  "The Nest": {
+   "zone": "The Winter Ground",
+   "x": 62,
+   "y": 78,
+   "continent": "eastern_kingdoms"
+  },
+  "The House That Stayed": {
+   "zone": "The Winter Ground",
+   "x": 104,
+   "y": 24,
+   "continent": "eastern_kingdoms"
   },
   "The Emberden": {
    "zone": "The Wyrmbog",
