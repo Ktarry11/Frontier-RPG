@@ -74,14 +74,14 @@ class TheWine(LastOne):
 
 
 # ================================================================ THE NIGHT OFF
-@boss("The Understudy Moon")
+@boss("The Star That Went Wrong")
 class TheUnderstudy(WingBoss):
-    MECHS = [_soak("Falls Off Her Hook", school="arcane"), _hold("Stage Fright", school="arcane", first=4), _slow("Wrong Tide", dispel="magic", school="frost", first=2), _cast("Forgets Her Line", school="arcane", first=5)]
+    MECHS = [_soak("Falls In on Itself", school="arcane"), _hold("Can't Look Away From It", school="arcane", first=4), _slow("Drags at Your Feet", dispel="magic", school="frost", first=2), _cast("Swallows the Light", school="arcane", first=5)]
 
 
 @boss("The Side That Nobody Sees")
 class TheFarSide(LastOne):
-    PHASE_LINES = ("Something steps out from behind her, and there's more behind that.", "She's turned all of the way round. She looks at you, and nobody's ever been looked at like that.")
+    PHASE_LINES = ("Something steps out from behind it, and there's more behind that.", "It's turned all of the way round. It looks at you, and it knows your name.")
     MECHS = [_blow("Turns Her Back on You"), _doom("Told in Confidence", dispel="curse", first=2), _absorb("The Cold Side", school="frost", first=5), _summon("Lets the Dark Out", "Bit of the Dark", phase=2), _wild("All the Way Round")]
 
 
@@ -106,7 +106,7 @@ class TheNightShift(WingBoss):
 @boss("Half a Life")
 class HalfALife(LastOne):
     PHASE_LINES = ("It's come in two, and the bit that's fallen off is getting up.", "It's ticking so fast that it's only the one long note.")
-    MECHS = [_blow("Halves You"), _stack("Dose", school="nature", dispel="magic", first=2), _absorb("Not All of You's Here", school="nature", first=5), _summon("Leaves Some Behind", "Puddle That Glows", phase=2), _wild("Critical")]
+    MECHS = [_blow("Halves You"), _stack("Dose", school="nature", dispel="magic", first=2), _absorb("Not All of You's Here", school="nature", first=5), _summon("Leaves Some Behind", "Glowing Runoff", phase=2), _wild("Critical")]
 
 
 # ================================================================ THE VIGIL
@@ -118,4 +118,4 @@ class TheVerger(WingBoss):
 @boss("The Light They Left On")
 class TheLightLeftOn(LastOne):
     PHASE_LINES = ("There's a tapping at all of the windows, and it's only the moths. It's hundreds of moths.", "It's burning at both ends. It can see somebody on the road. It's sure that it can.")
-    MECHS = [_soak("Burns Up", school="fire"), _vuln("Dripped On"), _doom("Are You Him?", school="fire", dispel="curse", first=5), _summon("Moths at the Glass", "Moth Who's Nearly There", phase=2), _wild("Both Ends")]
+    MECHS = [_soak("Burns Up", school="fire"), _vuln("Dripped On"), _doom("Are You Him?", school="fire", dispel="curse", first=5), _summon("Moths at the Glass", "Candle Moth", phase=2), _wild("Both Ends")]

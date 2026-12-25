@@ -14,7 +14,7 @@ THE STAFF ROOM (150x140), Scholomance. The one door that the students were never
 THE NINTH RING (160x160), the Eighth Ring. There were only ever plans for a ninth. This is the plans. The floor's paper, and so is the drop.
     The Title Block    The First Draft (1 the Draughtsman's First Mistake)    The Final Version (2 the Ring Nobody Built)
 THE THIRD FUNERAL (140x166), the King's Second Funeral. There's another booking after the king's. It's yours. The place is an hourglass, and it's running.
-    The Bottom Half    The Neck (1 the Undertaker, Measuring You)    The Top Half (2 Your Own Good Self)
+    The Bottom Half    The Neck (1 the Undertaker, Measuring You)    The Top Half (2 The One in Your Place)
 TANK NINE (120x170), the Pumphouse. It was full before they'd finished connecting it. From above it's a bottle, and there's no label.
     The Hatch    The Shoulders (1 the Last Man Sent to Look)    The Bottom (2 Number Nine)
 """
@@ -23,7 +23,7 @@ import math
 from tools.cave_kit import lobes, poly, rect, room
 
 EAR, BETS, NURSERY, AXE = "Razorfen Kraul: The God's Hollow", "Durnholde Keep: The Fighting Pit", "The Thunderwell: The Breaking Cages", "Thunder Axe Fortress: The Axe Barrow"
-STAFF, NINTH, THIRD, TANK = "Scholomance: The Examination Hall", "The Eighth Ring: The Ninth Ring", "The King's Second Funeral: The Third Funeral", "The Pumphouse: The Ninth Tank"
+STAFF, NINTH, THIRD, TANK = "Scholomance: The Examination Hall", "The Eighth Ring: The Ninth Ring", "The King's Second Funeral: The Waiting Crypt", "The Pumphouse: The Ninth Tank"
 FLOORS = (EAR, BETS, NURSERY, AXE, STAFF, NINTH, THIRD, TANK)
 OUTSIDE = {
     "Razorfen Kraul": ("Razorfen Kraul", (166, 36), (166, 41)),
@@ -36,9 +36,9 @@ OUTSIDE = {
     "The Pumphouse": ("The Pumphouse", (80, 13), (80, 18)),
 }
 SLUG = {EAR: "ear", BETS: "bets", NURSERY: "breakingcages", AXE: "axe", STAFF: "staff", NINTH: "ninth", THIRD: "third", TANK: "tank"}
-SIZE = {EAR: (174, 166), BETS: (170, 170), NURSERY: (180, 150), AXE: (160, 176), STAFF: (156, 172), NINTH: (160, 160), THIRD: (140, 166), TANK: (150, 170)}
-DOOR = {EAR: (30, 165), BETS: (26, 169), NURSERY: (24, 149), AXE: (80, 175), STAFF: (36, 171), NINTH: (80, 159), THIRD: (70, 165), TANK: (28, 169)}
-START = {EAR: (30, 157), BETS: (26, 161), NURSERY: (24, 141), AXE: (80, 167), STAFF: (36, 163), NINTH: (80, 151), THIRD: (70, 157), TANK: (28, 161)}
+SIZE = {EAR: (174, 166), BETS: (170, 170), NURSERY: (180, 150), AXE: (160, 176), STAFF: (156, 172), NINTH: (160, 160), THIRD: (150, 172), TANK: (150, 170)}
+DOOR = {EAR: (30, 165), BETS: (26, 169), NURSERY: (24, 149), AXE: (80, 175), STAFF: (36, 171), NINTH: (80, 159), THIRD: (75, 171), TANK: (28, 169)}
+START = {EAR: (30, 157), BETS: (26, 161), NURSERY: (24, 141), AXE: (80, 167), STAFF: (36, 163), NINTH: (80, 151), THIRD: (75, 163), TANK: (28, 161)}
 DESC = {
     EAR: "The thorns are older in here, and they're as thick as trees, and they've all grown leaning the one way. There are little stones on every ledge, thousands of them, and each one's got a mark scratched on it. The ground's warm. There's somebody whispering, a long way in, and it's a great many people.",
     BETS: "It's the pit, the one that they bricked up. There are benches going up all round it, and there's sand in the bottom, and it's been raked. The cells are on the way in. Somebody's cut a row of notches in the back of one of the doors, low down, where a boy could reach.",
@@ -46,7 +46,7 @@ DESC = {
     AXE: "It's a barrow, cut down into the ridge, and it's older than the fortress. There are handprints on both of the walls, hundreds of them, all at the height that an orc would put his hand to steady himself. There's a stone block at the far end, and there's an axe in it. The air's got an edge.",
     STAFF: "It's a long cold room with rows of small desks, and there's a sheet of paper on each one, face down. There's a clock, and it's got no hands. Somebody's walking up and down between the rows, very slowly, and there's a desk at the front with your name on it.",
     NINTH: "The floor's blue, and the walls are a white line, and if you look at your hand then somebody's written its measurements next to it.",
-    THIRD: "There's a black-edged card on the door, and it's got tomorrow's date on it. You turn it over. They've spelt your name right.",
+    THIRD: "It's a crypt, and it's new. The mortar's still damp. There's a black cloth down the middle, and there are candles, and there are people standing along both of the walls with their hats off. They turn round when you come in. There's a name on the bier, and it's yours.",
     TANK: "You climb in through the hatch, and it's dark, and it's dripping. There's a ladder on the far side with a lamp at the bottom. The lamp's still lit. It's moving about.",
 }
 MG, DW, PL, CS, SK, UF, AZ, NA = "moonglade/ground/mg_", "deadwind/ground/dw_", "plaguelands/ground/pl_", "caelora/ground/cs_", "sky/ground/", "underforge/ground/uf_", "azshara/ground/az_", "mulgore/ground/"
@@ -127,16 +127,11 @@ def build(ring, grid, each):
     tf = [("uc_coffin_stack", 4), ("spirit_brazier", 4), ("ek_angel_statue", 5), ("mg_flower_hedge", 3)]
     P[THIRD] = dict(
         seed=1727,
-        rooms={
-            "The Bottom Half": room(poly((14, 158), (126, 158), (108, 118), (78, 92), (62, 92), (32, 118)), "sand", edge=tf), "The Top Half": room(poly((14, 10), (126, 10), (108, 48), (78, 76), (62, 76), (32, 48)), "marble", edge=tf),
-            "The Neck": room(rect(56, 72, 84, 98, 5), "flag", **_bare), "_heap": room(lobes((70, 140, 24, 12)), "gold", **_bare), "_bier": room(lobes((70, 30, 18, 10)), "bier", **_bare), "_c1": room(lobes((126, 84, 7, 6)), "flag", **_bare), "_c2": room(lobes((14, 84, 7, 6)), "flag", **_bare),
-        },
-        links=[([(82, 86), (122, 84)], 5, "flag"), ([(58, 86), (18, 84)], 5, "flag"), ([(70, 78), (70, 60)], 11, "flag")],
-        pools=[], floors={"sand": (AZ + "dig_sand", .8), "gold": (CS + "gold_sand", .6), "marble": (PL + "uther_marble", .62), "flag": (PL + "mossy_flag", .8), "bier": (MG + "petal_carpet", .9)},
-        walls={"wall": (DW + "rock_wall", .42)}, glows=[("gold", (255, 220, 130), 2.4, .22), ("bier", (180, 200, 255), 3.0, .3)],
-        bosses=[(70, 104, "The Undertaker, Measuring You"), (70, 32, "Your Own Good Self")], final="Your Own Good Self",
-        dressing=[*grid(("ip_bench",), 2, (44, 52, 88, 96), (46, 52)), *grid(("ip_bench",), 2, (34, 42, 98, 106), (30, 38)), *each(5, ("ek_angel_statue", 54, 18), ("ek_angel_statue", 86, 18), ("dw_open_grave", 70, 20)), *each(4, ("uc_coffin_stack", 50, 126), ("uc_coffin_stack", 90, 126), ("ip_tailor_dummy", 60, 88), ("ip_tailor_dummy", 80, 88))],
-        bits=[], chests=[(126, 84), (14, 84), (112, 18)],
+        rooms={"The Grave Stair": room(rect(65, 148, 85, 164, 2), "earth", edge=[]), "The Preparing Room": room(rect(18, 110, 48, 136, 2), "stone", edge=[]), "The Flower Store": room(rect(102, 110, 132, 136, 2), "stone", edge=[]), "The Procession": room(rect(64, 62, 86, 136, 2), "stone", edge=[]), "_run": room(rect(71, 44, 79, 138, 0), "black", **_bare), "The Waiting Crypt": room(poly((44, 22), (60, 12), (90, 12), (106, 22), (106, 46), (90, 56), (60, 56), (44, 46)), "stone", edge=[]), "_bier": room(rect(62, 24, 88, 40, 2), "black", **_bare)},
+        links=[([(75, 156), (75, 166)], 13, "earth"), ([(75, 154), (75, 130)], 11, "stone"), ([(68, 122), (42, 122)], 9, "stone"), ([(82, 122), (108, 122)], 9, "stone"), ([(75, 68), (75, 48)], 13, "stone")],
+        pools=[], floors={"earth": (PL + "sorrow_gravel", .7), "stone": (CS + "marble_grid", .52), "black": (CS + "violet_flagstones", .4)}, walls={"wall": (DW + "rock_wall", .32)}, glows=[("black", (220, 210, 255), 2.4, .12)],
+        bosses=[(75, 142, "The Undertaker Below"), (75, 34, "The One in Your Place")], final="The One in Your Place",
+        dressing=[*grid("sarcophagus", 3, (68, 82), (74, 90, 106)), *each(4, ("uc_coffin_stack", 24, 114), ("uc_coffin_stack", 24, 130), ("ip_desk", 40, 114), ("ip_statue", 52, 28), ("ip_statue", 98, 28), ("bbc_candelabra", 60, 44), ("bbc_candelabra", 90, 44)), *each(3, ("dh_hedge", 108, 116), ("dh_hedge", 120, 116), ("ip_bench", 60, 50), ("ip_bench", 90, 50))], bits=[], chests=[(42, 132), (126, 130), (98, 18)],
     )
     # ============================================================================================ TANK NINE
     tn = [("uc_pipe_cluster", 5), ("sg_wellhead", 6), ("uc_pipe_cluster", 5)]
@@ -158,7 +153,7 @@ LC, NN, TT = "Caged Squall", "Cage Attendant", "Half-Grown Thunderhead"
 WP, OA, SP_ = "Whetted Shade", "Orc Who Died Lifting It", "Spark Off the Edge"
 SU, HM2, CD = "Proctor's Shade", "Swarm of Papers", "Failed Candidate"
 AN, SC, EB = "Annotation", "Scale Figure", "Rubbed-Out Wall"
-FW, MR, YB = "Mourner You've Never Met", "Wreath in the Shape of You", "Sexton With a Tape Measure"
+FW, MR, YB = "Black-Veiled Mourner", "Grave Wreath", "Gravedigger's Shade"
 SR, OD, RT = "Search Party", "Black Water", "Something in the Dark With a Lamp"
 TRASH = {
     EAR: [(30, 148, (WQ, QT, WQ, EM)), (38, 86, (EM, EM, QT, EM)), (28, 70, (QT, WQ, QT, WQ)), (64, 28, (EM, WQ, EM, QT)), (78, 80, (WQ, WQ, QT, EM)), (110, 132, (WQ, EM, WQ, QT)), (138, 98, (QT, EM, QT, WQ, WQ))],
@@ -167,7 +162,7 @@ TRASH = {
     AXE: [(80, 162, (OA, WP, OA, SP_)), (72, 114, (WP, OA, SP_, WP)), (92, 106, (SP_, OA, WP, OA)), (26, 106, (OA, OA, WP, SP_)), (134, 106, (WP, SP_, WP, OA)), (80, 82, (SP_, WP, OA, WP)), (52, 44, (WP, OA, SP_, WP, OA))],
     STAFF: [(36, 158, (SU, CD, HM2, CD)), (78, 114, (CD, HM2, CD, SU)), (106, 114, (HM2, HM2, CD, SU)), (120, 98, (CD, SU, HM2, CD)), (26, 98, (SU, HM2, HM2, CD)), (40, 62, (CD, CD, SU, HM2)), (96, 66, (HM2, SU, CD, HM2, CD))],
     NINTH: [(80, 104, (AN, SC, AN, SC)), (36, 104, (SC, EB, AN, AN)), (124, 104, (EB, AN, SC, AN)), (24, 70, (EB, SC, EB, AN)), (136, 70, (SC, SC, AN, EB)), (52, 40, (AN, EB, AN, SC)), (108, 40, (EB, SC, AN, EB, AN))],
-    THIRD: [(70, 146, (FW, FW, MR, YB)), (40, 134, (MR, FW, MR, FW)), (100, 134, (YB, FW, FW, MR)), (70, 118, (YB, YB, MR, FW)), (70, 62, (MR, FW, YB, FW)), (38, 22, (FW, MR, FW, YB)), (102, 22, (MR, YB, FW, MR, FW))],
+    THIRD: [(75, 156, (FW, MR, FW, YB)), (34, 122, (MR, FW, YB, MR)), (116, 122, (YB, FW, MR, FW)), (75, 112, (MR, MR, FW, YB)), (75, 84, (FW, YB, MR, YB)), (75, 66, (YB, MR, YB, FW)), (56, 40, (FW, MR, YB, FW, MR))],
     TANK: [(28, 154, (SR, OD, SR, RT)), (40, 104, (OD, OD, SR, RT)), (28, 74, (RT, SR, OD, OD)), (78, 26, (RT, RT, OD, SR)), (128, 62, (OD, SR, RT, OD)), (108, 146, (SR, RT, SR, OD)), (80, 100, (RT, OD, RT, OD, SR))],
 }
 SHADES = {EAR: .2, BETS: .2, NURSERY: .16, AXE: .22, STAFF: .2, NINTH: .06, THIRD: .16, TANK: .3}

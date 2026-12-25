@@ -14,7 +14,7 @@ only ever met on a mythic run, four mechanics on a wing's first and three phases
   The Wish                    What You Asked For, a doom (curse); Be Careful, spells come back (hold them); from 65%, gnawers (kill them); from 30%, everybody's wishing. It Came True (all brace)
   The Lodger                  Falls on You (brace); Shhh slows the healer (curse); One for the Road gives him his health back (interrupt him); Cabbage and Beer, jumping (disease)
   The Landlady                Out You Go (brace); Rent's Due, a doom (magic); from 65%, tenants (kill them); from 30%, she's put the lamp out. Sent to Your Room: somebody's held (magic)
-  The One Who Can't Lift It   Drops It on His Foot, a row (brace); Swings You Round: somebody's held (burst them free); Dust in the Eyes slows the healer (poison); Puts His Back Into It, a wall (stop hitting so hard)
+  The Pilgrim Who Stayed   Drops It on His Foot, a row (brace); Swings You Round: somebody's held (burst them free); Dust in the Eyes slows the healer (poison); Puts His Back Into It, a wall (stop hitting so hard)
   The Blow                    Still Falling (brace); Split, stacks on the tank (cover them); from 65%, shouts (kill them); from 30%, it's nearly down. The Other Side of It (all brace)
   The Toastmaster             To Absent Friends, a doom (magic); Do Sit Down takes a next turn (be braced); On and On, a cast (interrupt him); Bubbles Up Your Nose, stacks on the back row (magic)
   The Last Drop               Swings Over You (all brace); Drawn In, a healing absorb (heal them free); from 65%, ripples (kill them); from 30%, it's letting go. The Weight of It (brace)
@@ -74,15 +74,15 @@ class TheOneInstead(LastOne):
 
 
 # ================================================================ THE WISHBONE
-@boss("The Gnawer Who Won't Let Go")
+@boss("The Eldest of the Gnawers")
 class TheHolder(WingBoss):
-    MECHS = [_remove("Won't Let Go of You, Either", school="physical", first=4), _blow("Shakes Its Head"), _vuln("Bitten to the Bone"), _steal("Carries You Into the Dark", first=6)]
+    MECHS = [_remove("Won't Let You Near It", school="physical", first=4), _blow("Shakes Its Head"), _vuln("Bitten to the Bone"), _steal("Carries You Into the Dark", first=6)]
 
 
-@boss("The Wish, Nearly Yours")
+@boss("The Light in the Marrow")
 class TheWish(LastOne):
-    PHASE_LINES = ("They've all come running. They've all got a hand out.", "Everybody's wishing at once, and it's doing its best.")
-    MECHS = [_doom("What You Asked For", school="holy", dispel="curse", first=2), _reflect("Be Careful", first=5), _soak("It Came True", school="holy"), _summon("Everybody Wants One", "Gnawer With a Wish", phase=2), _wild("Every One of Them")]
+    PHASE_LINES = ("There's a scratching, all the way down the shaft. They've smelled it.", "The bones have started to move. It's trying to stand up.")
+    MECHS = [_doom("Only a Taste", school="holy", dispel="curse", first=2), _reflect("Turns Your Own Hand", first=5), _soak("All of It at Once", school="holy"), _summon("They Smell It", "Marrow-Mad Gnawer", phase=2), _wild("Tries to Stand Up")]
 
 
 # ================================================================ THE LATCHKEY
@@ -98,15 +98,15 @@ class TheLandlady(LastOne):
 
 
 # ================================================================ WHERE IT LANDED
-@boss("The One Who Can't Lift It")
+@boss("The Pilgrim Who Stayed")
 class TheLifter(WingBoss):
-    MECHS = [_row("Drops It on His Foot"), _remove("Swings You Round Instead", school="physical", first=4), _slow("Dust in the Eyes", first=2), _wall("Puts His Back Into It", first=6)]
+    MECHS = [_row("Brings Down the Side of the Cut"), _remove("Throws You Against the Glass", school="physical", first=4), _slow("Dust in the Eyes", first=2), _wall("Stands His Ground at Last", first=6)]
 
 
 @boss("The Blow That's Still Falling")
 class TheBlow(LastOne):
     PHASE_LINES = ("Somebody shouted, a very long time ago, and it's got here.", "It's nearly down. You can feel the whole of the canyon get out of the way.")
-    MECHS = [_blow("Still Falling"), _vuln("Split to the Haft"), _soak("The Other Side of It", first=5), _summon("The Whole Warband", "Shout That Never Landed", phase=2), _wild("Nearly Down")]
+    MECHS = [_blow("Still Falling"), _vuln("Split to the Haft"), _soak("The Other Side of It", first=5), _summon("The Whole Warband", "Echo of the Charge", phase=2), _wild("Nearly Down")]
 
 
 # ================================================================ THE LAST DROP

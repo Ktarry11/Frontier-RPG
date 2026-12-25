@@ -22,6 +22,12 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (fourteen more)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| An hourglass, a horseshoe, a snowflake, a heart, a diamond, an envelope, a lighthouse, a padlock, a cradle, a moon, a warning sign, a candle, a wishbone and an axe | A waiting crypt, a burned camp, a hall with a sky in it, a grave, a cutting hall, a sorting office, a lamp at the bottom of a shaft, sealed stacks, a singers' hall, an unlit dome, a reactor hall, a gate chapel, a rib walk and a cut in the ground (`docs/place_standard.md`) | qa_mythic |
+
 ## 25 Dec 2026 (and eight more)
 
 | What was wrong | What fixed it | Guard |
