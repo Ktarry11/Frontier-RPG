@@ -16,7 +16,7 @@ are written, and he's only ever a voice and a pair of slippers.
 | Shared sheet | `tools/snowglobe_kit.py`; maps `tools/handbuilt_home_snow_globe.py`, `handbuilt_home_mantelpiece.py`; the deeps in `handbuilt_home_snow_globe_deeps.py` |
 | Ways in | A snowy gate in Durotar, and one in Western Tirisfal |
 | Town | Little Flurry, and a camp at Quarter To |
-| Dungeon | The Sleeping Cat, 9-11: it's a cat, asleep, and you're walking about on her. The Flea Who Runs the Place, the Bell She Lost, the Burr She Can't Reach, and on heroic the Mouse She Dreams About. Nobody hurts the cat |
+| Dungeon | The Great Cat's Den, 9-11: it's a cat, asleep, and you're walking about on her. The Old Flea, the Bell She Lost, the Burr She Can't Reach, and on heroic the Mouse She Dreams About. Nobody hurts the cat |
 | Caves | The Walnut, 6-8, half a walnut (the Nutcracker, Off Duty). The Cracker, 8-10, a cracker (the Joke That Nobody Got) |
 | Quests | 28, and about half of them have something to kill or gather in them. The last one goes to Wilf Tansley in Orgrimmar, who's from the Underbed, and who really does ask if it's always this hot |
 | Storied items | 18 |

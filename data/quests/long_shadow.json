@@ -527,7 +527,7 @@
         }
       ],
       "accept_text": "There's tea, so take your time. You're allowed to be wrong, I've been wrong twice.",
-      "turn_in_text": "There's a canyon past his heels, and all of his cattle are in it. There's a boot down there as well. I saw it once. I thought that it was a hill.\n\nI want you to go to a man called Nodin Greathoof. He counts them. My family gave his family the job. Give him this from me, and tell him that I said it's time.",
+      "turn_in_text": "There's a canyon past his heels, and all of his cattle are in it. There's a cave down there as well, and it's where he slept. I saw it once. I thought that it was a quarry.\n\nI want you to go to a man called Nodin Greathoof. He counts them. My family gave his family the job. Give him this from me, and tell him that I said it's time.",
       "next_quest_id": "lsh_its_time",
       "requires_quests": [
         "lsh_good_dogs"
@@ -905,28 +905,28 @@
     },
     {
       "quest_id": "lsh_left_boot",
-      "title": "The Left Boot",
+      "title": "Where He Slept",
       "giver_npc_id": "lsh_nodin",
       "zone": "old_herd",
       "level_min": 29,
       "level_max": 31,
-      "description": "Two hundred and eleven! I'm going to have it put on my gravestone. So that's the herd seen to, and that leaves him. He's fastened to that boot. It's the only thing of his that's left, and a shadow's got to be fastened to something. There's a hole in the heel that you can get in by. I'd want to know what state it's in, and there are kobolds in there. They've got a boss called Cobb. And if he took it off for a reason, then the reason's still going to be in there. You look for a stone. It's always a stone.",
+      "description": "Two hundred and eleven! I'm going to have it put on my gravestone. So that's the herd seen to, and that leaves him. His shadow comes out of a cave, up at the top of the canyon. It's where he camped, and it's the last place that he stood, and a shadow's got to be fastened to something. I'd want to know what state it's in, and there are kobolds in there. They've got a boss called Cobb. My grandfather always said that he'd stopped there to get something out of his boot. If he did, then it's still going to be in there. You look for a stone. It's always a stone.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "Cobb, Who Lives in the Toe",
+          "target": "Cobb, Who's Mending the Harness",
           "count": 1,
-          "zone": "drovers_boot"
+          "zone": "drovers_rest"
         },
         {
           "type": "kill_boss",
-          "target": "The Stone in the Shoe",
+          "target": "The Stone From His Boot",
           "count": 1,
-          "zone": "drovers_boot"
+          "zone": "drovers_rest"
         }
       ],
-      "accept_text": "Mind the smell. It's been said that you get used to it, and that's not true.",
-      "turn_in_text": "It was as big as a house, and he'd walked on that for nine hundred miles?\n\nHe sat down to get it out. That's all that it was. He'd got his boot off, and he had his foot in his hand, and he'd have been swearing. And something made him get up again, and he went off with one boot on.\n\nThere's somebody who'd know. It'd have been looking right at him.",
+      "accept_text": "Mind the ropes. They aren't all ropes.",
+      "turn_in_text": "It was as big as a house, and he'd walked on that for nine hundred miles?\n\nHe sat down to get it out. That's all that it was. He'd got his boot off, and he had his foot in his hand, and he'd have been swearing. And something made him get up again, and he went off with one boot on.\n\nThere's something that'd know. It'd have heard every word.",
       "next_quest_id": "lsh_the_whole_story",
       "requires_quests": [
         "lsh_over_the_next_hill"
@@ -935,7 +935,7 @@
       "reward_gold": 9555,
       "unique_item_defs": [
         {
-          "name": "Boot-Finder's Leggings",
+          "name": "Camp-Finder's Leggings",
           "slot": "legs",
           "item_level": 33,
           "rarity": "rare",
@@ -952,10 +952,10 @@
           "required_level": 29,
           "sell_price": 5330,
           "identity": "fire",
-          "icon_id": "gear_inv_pants_07"
+          "icon_id": "gear_inv_pants_wolf"
         },
         {
-          "name": "Boot-Finder's Girdle",
+          "name": "Camp-Finder's Girdle",
           "slot": "waist",
           "item_level": 33,
           "rarity": "rare",
@@ -963,20 +963,20 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 3
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 14,
-            "crit_chance_spell": 5
+            "nature_spell_power": 20,
+            "haste": 6
           },
           "armor_value": 119,
           "required_level": 29,
           "sell_price": 2931,
-          "identity": "caster_crit",
-          "icon_id": "gear_inv_belt_30"
+          "identity": "storm",
+          "icon_id": "gear_inv_belt_33"
         },
         {
-          "name": "Boot-Finder's Belt",
+          "name": "Camp-Finder's Belt",
           "slot": "waist",
           "item_level": 33,
           "rarity": "rare",
@@ -1007,22 +1007,22 @@
       "zone": "old_herd",
       "level_min": 29,
       "level_max": 31,
-      "description": "Boots have tongues. I know how that sounds. My grandfather went in there with a lamp when he was a young man, and he came out two days later, and he'd got a beard. He said that it'd started telling him something and he hadn't liked to walk off. He never found out the end of it. He used to lie awake. It saw what happened. It'll tell you, but you're going to have to be quite sharp with it. It gets excited, and it's as big as a barn, and it's got adders all round it that used to be laces.",
+      "description": "There's an echo in that cave, at the back of it, and it's a very old one. My grandfather went in there with a lamp when he was a young man, and he shouted, and what came back wasn't what he'd shouted. It was a man's voice, and it was talking to somebody. He stayed for two days. He never got to hear the end of it. He used to lie awake. It's kept all of it. It'll tell you, but you're going to have to be quite sharp with it. It gets louder, and it brings the roof down, and it's got adders all round it that've been sleeping in his ropes.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Tongue, Which Won't Stop",
+          "target": "The Echo, Which Won't Stop",
           "count": 1,
-          "zone": "drovers_boot"
+          "zone": "drovers_rest"
         },
         {
           "type": "kill",
-          "target": "Lace Adder",
+          "target": "Rope Adder",
           "count": 5,
-          "zone": "drovers_boot"
+          "zone": "drovers_rest"
         }
       ],
-      "accept_text": "If it says 'to cut a long story short' then you should sit down. It doesn't mean it.",
+      "accept_text": "Don't shout back. It only starts it off again.",
       "turn_in_text": "He'd got it off, and he was shaking it out. And there was a calf that had gone down to the river, and it was in trouble. He could hear it. So he said to his shadow, 'Wait here, I won't be a minute,' and he went.\n\nSo that's all that it was?\n\nIt'd be a big river, for him to not come back from. I suppose that the calf would have been the size of a town.\n\nI hope that he got it out.",
       "next_quest_id": "lsh_getting_up",
       "requires_quests": [
@@ -1108,19 +1108,19 @@
       "zone": "long_shadow",
       "level_min": 30,
       "level_max": 31,
-      "description": "Nodin sent word. So he'd only gone back for a calf. Well, you would. I'd have gone. I'm glad that somebody's told me. Now here's the trouble. It's fastened on by one stitch, up at the top of the boot, and it's been picking at it. It wants to go and look for him. I don't blame it. But that's two hundred paces of dark with nothing to hold on to, and it's coming off in scraps already, and it'd go over Brim, and the Crossroads, and it'd go right on into the sea. It can't see us. It can't hear anybody who isn't him. You'll have to make the shadow sit down, and be as gentle as you can, and I know that it won't be very gentle.",
+      "description": "Nodin sent word. So he'd only gone back for a calf. Well, you would. I'd have gone. I'm glad that somebody's told me. Now here's the trouble. It's fastened on by one stitch, up at the mouth of that cave, and it's been picking at it. It wants to go and look for him. I don't blame it. But that's two hundred paces of dark with nothing to hold on to, and it's coming off in scraps already, and it'd go over Brim, and the Crossroads, and it'd go right on into the sea. It can't see us. It can't hear anybody who isn't him. You'll have to make the shadow sit down, and be as gentle as you can, and I know that it won't be very gentle.",
       "objectives": [
         {
           "type": "kill_boss",
           "target": "The Long Shadow, Getting Up",
           "count": 1,
-          "zone": "drovers_boot"
+          "zone": "drovers_rest"
         },
         {
           "type": "kill",
           "target": "Scrap of Shadow",
           "count": 4,
-          "zone": "drovers_boot"
+          "zone": "drovers_rest"
         }
       ],
       "accept_text": "Stand on your own shadow if you can. It'll try to take it with it.",
@@ -1421,7 +1421,7 @@
       "zone": "old_herd",
       "level_min": 30,
       "level_max": 31,
-      "description": "This was in the top of the boot, all wrapped up. It's the little one. He'd have used it for a toothpick, but it's about right for one of us. I've got two hundred and eleven head, and they've got a bellwether, and they've got a mind to travel, now that they've been told. They don't need me with a lamp. They need somebody who'll walk next to them and not hurry. There's a man at the Crossroads who's called Kele Plainstrider. He says that you don't drive them, you only walk beside them. I heard him say it once, and I've thought about it for years. I'd like him to have this. Tell him that they'll be along on Thursday. Tell him to listen for the bell.",
+      "description": "This was by the ring of his fire, all wrapped up. It's the little one. He'd have used it for a toothpick, but it's about right for one of us. I've got two hundred and eleven head, and they've got a bellwether, and they've got a mind to travel, now that they've been told. They don't need me with a lamp. They need somebody who'll walk next to them and not hurry. There's a man at the Crossroads who's called Kele Plainstrider. He says that you don't drive them, you only walk beside them. I heard him say it once, and I've thought about it for years. I'd like him to have this. Tell him that they'll be along on Thursday. Tell him to listen for the bell.",
       "objectives": [
         {
           "type": "deliver",
@@ -3189,7 +3189,7 @@
             {
               "x": 98,
               "y": 50,
-              "text": "This one's right next to the boot. Somebody's put a very big stone at the bottom of it, a very long time ago. It'd take forty people to lift. You put a small one on the top.",
+              "text": "This one's right next to the cave. Somebody's put a very big stone at the bottom of it, a very long time ago. It'd take forty people to lift. You put a small one on the top.",
               "r": 3
             },
             {
@@ -3288,13 +3288,13 @@
       "zone": "old_herd",
       "level_min": 29,
       "level_max": 31,
-      "description": "It's wool that does it. That's the secret, it's what the boot's lined with. You take moths that've been brought up on nothing but the very finest wool, for about six hundred generations, and you get a wing on them like a church window. I went in there with my net. They took the net. They ate my waistcoat off me while I was wearing it. I don't need the whole animal. I'm not a monster. I'd just like a few of the wings, for my book. And the kobolds have got a very good brown polish that I could use on the box.",
+      "description": "It's wool that does it. That's the secret, it's what he had for blankets. You take moths that've been brought up on nothing but the very finest wool, for about six hundred generations, and you get a wing on them like a church window. I went in there with my net. They took the net. They ate my waistcoat off me while I was wearing it. I don't need the whole animal. I'm not a monster. I'd just like a few of the wings, for my book. And the kobolds have got a very good brown polish that I could use on the box.",
       "objectives": [
         {
           "type": "kill",
-          "target": "Lining Moth",
+          "target": "Blanket Moth",
           "count": 6,
-          "zone": "drovers_boot"
+          "zone": "drovers_rest"
         },
         {
           "type": "fetch",

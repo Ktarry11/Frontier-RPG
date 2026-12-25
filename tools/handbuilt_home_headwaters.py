@@ -10,7 +10,7 @@ pool where a spring used to come out. They're all going in now. Between the bran
     Bridie's Spring ...... the north-east (172,46)   The Ship ........... the east (186,100): a ship
 
 HARD CONTRACTS (world/homebrew_zones.py)
-  (84, 203) <-> The Backwater   (220, 150) <-> Western Hillsbrad   (112, 12) <-> The First Cup   (22, 60) <-> The Pump House
+  (84, 203) <-> The Backwater   (220, 150) <-> Western Hillsbrad   (112, 12) <-> The First Spring   (22, 60) <-> The Pump House
 """
 from tools import backwater_kit as D
 from tools.backwater_kit import K
@@ -19,7 +19,7 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/backwater/baked_head"
 NAME, REGION = "The Headwaters", D.REGION
 W, H = 224, 208
-VALLEY, CUP, PUMP = "The Backwater", "The First Cup", "The Pump House"
+VALLEY, CUP, PUMP = "The Backwater", "The First Spring", "The Pump House"
 DOORS = {(84, 203): (VALLEY, (84, 196)), (220, 150): ("Western Hillsbrad", (213, 151)), (112, 12): (CUP, (112, 19)), (22, 60): (PUMP, (22, 67))}
 CAVES = {(84, 203): ("ent_gate_pass_cairns", 8, 8), (220, 150): ("ent_gate_logs", 8, 8), (112, 12): ("ent_jungle_waterfall_cave", 11, 10), (22, 60): ("ent_collapsed_mine", 9, 8)}
 START = (84, 196)

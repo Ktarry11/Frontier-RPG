@@ -667,7 +667,7 @@ HEROIC_ONLY = {
                                    "It's a belt with a stone set in it, and there's a fish on the stone. He never thought that it would. She did.", "gear_epic_fish_cut_stone"),
     "The Held Breath": ("ds_the_last_thing_they_all_said", "The Last Thing They All Said", "neck", "armor", None, "spirit_healer",
                         "It's a small round bottle on a chain, with the cork in. It fogs up when you hold it. If you put it to your ear, somebody's just about to speak.", "gear_epic_the_last_thing_they_all_said"),
-    "The Burr She Can't Reach": ("hb_collar_with_your_name_on_it", "Collar With Your Name on It", "neck", "armor", None, "feral",
+    "The Burr in Her Side": ("hb_collar_with_your_name_on_it", "Collar With Your Name on It", "neck", "armor", None, "feral",
                                  "It's got a bell on it, and the bell doesn't ring. She's seen to that.", "gear_epic_collar_with_your_name_on_it"),
     "The Wish With No Penny": ("hb_a_penny_of_your_own", "A Penny of Your Own", "main_hand", "weapon", "mace_1h", "high_healer",
                                "It grants wishes. You do have to hit somebody with it quite hard.", "gear_epic_a_penny_of_your_own"),

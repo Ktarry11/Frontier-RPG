@@ -5,7 +5,7 @@ Each map is the shape of what it is:
 THE DRAINED LAKE (150x140), Ragefire Chasm. Somebody's let the lava out, like a bath. You walk down the marks it left to a hole in the middle.
     The Old Shore, south    The Lake Bed, the middle    The Overflow, west (1 Old Scald, Who Kept It Warm)    The Deep End, north-east (2)
 THE WAKING SIDE (164x146), Wailing Caverns. An eye, open. Everybody who ever fell asleep upstairs is down here having the day that they dreamt.
-    The Lower Lid    The Meadow    The Tear, east (1 The Thousandth Sheep)    The Brow, north (2 The Dream With Nobody In It)
+    The Lower Lid    The Meadow    The Tear, east (1 The Stag Naralex Dreamed)    The Brow, north (2 The Dream With Nobody In It)
 THE HOWLING CELLAR (156x132), Shadowfang Keep. A bottle on its side. There's a howl in every bottle on the racks, and a table laid for thirteen.
     The Cork    The Neck (1 The Cellarman, Who Only Sniffs)    The Label (2 The Thirteenth Guest)    The Dregs, east
 THE DRY SIDE (160x140), Blackfathom Deeps. A fan of five aisles that meet at one well. The sea's gone out of it, and something's holding it out.
@@ -27,7 +27,7 @@ import math
 
 from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
-LAKE, WAKING, CELLAR, DRYSIDE = "Ragefire Chasm: The Drained Lake", "Wailing Caverns: The Waking Side", "Shadowfang Keep: The Howling Cellar", "Blackfathom Deeps: The Dry Side"
+LAKE, WAKING, CELLAR, DRYSIDE = "Ragefire Chasm: The Drained Lake", "Wailing Caverns: The Dreamers' Meadow", "Shadowfang Keep: The Howling Cellar", "Blackfathom Deeps: The Dry Side"
 RETURNS, CONFESS, CELL, UPSIDE = "The Meridian Athenaeum: Late Returns", "Scarlet Monastery: The Confessional", "Uldaman: The Empty Cell", "The Gravity Foundry: The Upside Floor"
 from tools import handbuilt_mythic_wings_2 as W2  # noqa: E402  (the second eight)
 from tools import handbuilt_mythic_wings_3 as W3  # noqa: E402  (and the third)
@@ -54,16 +54,16 @@ OUTSIDE = {
 RUN = dict(zip(FLOORS, OUTSIDE))
 REGION = {f: OUTSIDE[RUN[f]][0] for f in FLOORS}
 SLUG = {LAKE: "lake", WAKING: "waking", CELLAR: "cellar", DRYSIDE: "dryside", RETURNS: "returns", CONFESS: "confess", CELL: "cell", UPSIDE: "upside", **W2.SLUG, **W3.SLUG, **W4.SLUG, **W5.SLUG, **W6.SLUG, **W7.SLUG, **W8.SLUG}
-SIZE = {LAKE: (150, 140), WAKING: (164, 146), CELLAR: (156, 132), DRYSIDE: (160, 140), RETURNS: (160, 122), CONFESS: (130, 152), CELL: (164, 164), UPSIDE: (164, 144), **W2.SIZE, **W3.SIZE, **W4.SIZE, **W5.SIZE, **W6.SIZE, **W7.SIZE, **W8.SIZE}
-DOOR = {LAKE: (75, 139), WAKING: (82, 145), CELLAR: (3, 66), DRYSIDE: (80, 3), RETURNS: (36, 121), CONFESS: (65, 151), CELL: (82, 163), UPSIDE: (82, 143), **W2.DOOR, **W3.DOOR, **W4.DOOR, **W5.DOOR, **W6.DOOR, **W7.DOOR, **W8.DOOR}
-START = {LAKE: (75, 131), WAKING: (82, 137), CELLAR: (11, 66), DRYSIDE: (80, 11), RETURNS: (36, 113), CONFESS: (65, 143), CELL: (82, 155), UPSIDE: (82, 135), **W2.START, **W3.START, **W4.START, **W5.START, **W6.START, **W7.START, **W8.START}
+SIZE = {LAKE: (150, 140), WAKING: (164, 160), CELLAR: (156, 132), DRYSIDE: (160, 140), RETURNS: (160, 122), CONFESS: (130, 152), CELL: (164, 164), UPSIDE: (164, 144), **W2.SIZE, **W3.SIZE, **W4.SIZE, **W5.SIZE, **W6.SIZE, **W7.SIZE, **W8.SIZE}
+DOOR = {LAKE: (75, 139), WAKING: (82, 159), CELLAR: (3, 66), DRYSIDE: (80, 3), RETURNS: (36, 121), CONFESS: (65, 151), CELL: (82, 163), UPSIDE: (82, 143), **W2.DOOR, **W3.DOOR, **W4.DOOR, **W5.DOOR, **W6.DOOR, **W7.DOOR, **W8.DOOR}
+START = {LAKE: (75, 131), WAKING: (82, 151), CELLAR: (11, 66), DRYSIDE: (80, 11), RETURNS: (36, 113), CONFESS: (65, 143), CELL: (82, 155), UPSIDE: (82, 135), **W2.START, **W3.START, **W4.START, **W5.START, **W6.START, **W7.START, **W8.START}
 DESC = {
     LAKE: "There used to be a lake of fire here. It's gone, and it's left a ring for every inch that it went down. The floor's still warm, and there's a hole in the middle of it, and "
           "something's stood up on the bottom and is looking about for its blanket.",
-    WAKING: "It's a lovely morning. There's grass, and there's a light coming from somewhere, and a man goes past in his nightshirt, running late. \"You're new,\" he says. \"Who fell asleep?\"",
+    WAKING: "It's a lovely morning, and you're half a mile under the ground. There's grass, and there's dew on it, and there are beds. Somebody's asleep in every one of them. They're night elves, mostly, and they're very thin, and they're all smiling.",
     CELLAR: "It's a wine cellar. Every bottle's got a year on it and a name. You pick one up, and you can feel it howling through the glass.",
     DRYSIDE: "There are fish on the floor. They look as surprised as you are. The water's standing up at the far end of the room, all by itself, and it's shaking a little.",
-    RETURNS: "A small sign says, 'Please Have Your Excuse Ready.' There's a queue. It's a very long one, and nobody in it's been alive for some time.",
+    RETURNS: "There's a long dark room behind the shelves, and there's a queue in it. It goes back a very long way, and nobody in it's been alive for some time. They're all holding a book. There's one lamp on, up at the desk.",
     CONFESS: "You can hear whispering, and it's coming up out of the floor. You catch a word of it. It's something that you did once, and you've never told anybody.",
     CELL: "Every lamp in here points the same way. So does every face. They're all looking at one little room in the middle with the door open, and now, one after another, they're looking at you.",
     UPSIDE: "You climb up through the hatch, and then you're lying on your back. That's the ceiling. It's covered in dropped spanners. A long way up, which is down, somebody shouts, \"Mind out!\"",
@@ -118,24 +118,21 @@ _BEDS = [("mg_silver_mushrooms", 3), ("md_bed_left", 4), ("mg_dream_motes", 3), 
 PLANS[WAKING] = dict(
     seed=1702,
     rooms={
-        "The Lower Lid": room(lobes((82, 128, 24, 12)), "litter", edge=[("mg_twisted_tree", 5), ("mg_glow_mushroom_ring", 3), ("mg_fern", 3)]),
-        "The Meadow": room(lobes((82, 84, 64, 20), (82, 84, 50, 27), (82, 84, 36, 32)), "meadow", edge=_BEDS),
-        "The Tear": room(lobes((146, 58, 13, 17)), "dew", edge=[("mg_moon_crystals", 4), ("mg_lily_cluster", 3), ("mg_cup_boulder", 4)]),
-        "The Brow": room(lobes((82, 22, 48, 14), (50, 28, 20, 11), (114, 26, 22, 12)), "petals", edge=[("mg_blossom_tree", 5), ("mg_moonstone", 4), ("mg_violet_tree", 5), ("mg_flower_hedge", 3)]),
-        "_iris": room(lobes((82, 84, 25, 23)), "iris", **_bare), "_iris2": room(lobes((82, 84, 17, 15)), "deep", **_bare),
-        "_lash1": room(lobes((22, 50, 6, 6)), "petals", **_bare), "_lash2": room(lobes((28, 122, 7, 6)), "petals", **_bare), "_lash3": room(lobes((136, 124, 7, 6)), "petals", **_bare),
+        "Where the Roots Let Go": room(lobes((82, 138, 18, 12)), "litter", edge=[("mg_twisted_tree", 5), ("mg_glow_mushroom_ring", 3), ("mg_fern", 3)]),
+        "The Meadow": room(lobes((58, 90, 34, 22), (88, 100, 24, 17), (40, 78, 18, 14)), "meadow", edge=_BEDS),
+        "The Dew Pond": room(lobes((134, 104, 18, 17), (144, 90, 11, 10)), "dew", edge=[("mg_moon_crystals", 4), ("mg_lily_cluster", 3), ("mg_cup_boulder", 4)]),
+        "The Blossom Wood": room(poly((24, 30), (52, 14), (112, 14), (138, 28), (130, 48), (98, 56), (56, 54), (28, 48)), "petals", edge=[("mg_blossom_tree", 5), ("mg_moonstone", 4), ("mg_violet_tree", 5), ("mg_flower_hedge", 3)]),
+        "_clear": room(lobes((84, 34, 20, 12)), "flowers", **_bare),
     },
-    links=[([(82, 126), (82, 110)], 13, "litter"), ([(136, 78), (144, 66)], 11, "meadow"), ([(146, 46), (138, 34), (124, 28)], 10, "dew"),
-           ([(34, 72), (24, 52)], 5, "meadow"), ([(42, 100), (30, 120)], 5, "meadow"), ([(122, 100), (134, 122)], 5, "meadow")],
-    pools=[(82, 84, 9, 8, 0), (150, 52, 4, 3, 0)], water=(MG + "lake_moonstone", 1.0, MG + "lake_deep", .9), solid_pools=0.85,
-    floors={"litter": (MG + "dew_litter", .9), "meadow": (MG + "dream_grass", 1.0), "iris": (MG + "dream_flowers", 1.0), "deep": (MG + "star_flowers", .95), "dew": (MG + "clover", .95), "petals": (MG + "petal_carpet", 1.0)},
+    links=[([(82, 140), (82, 154)], 13, "litter"), ([(80, 132), (76, 112)], 13, "litter"), ([(102, 102), (120, 104)], 11, "meadow"), ([(142, 84), (138, 64), (124, 44)], 11, "dew"), ([(42, 68), (40, 56), (46, 46)], 9, "meadow")],
+    pools=[(136, 106, 7, 6, 0)], water=(MG + "lake_moonstone", 1.0, MG + "lake_deep", .9), solid_pools=0.85,
+    floors={"litter": (MG + "dew_litter", .9), "meadow": (MG + "dream_grass", 1.0), "flowers": (MG + "dream_flowers", 1.0), "dew": (MG + "clover", .95), "petals": (MG + "petal_carpet", 1.0)},
     walls={"wall": (MG + "root_floor", .5)},
-    glows=[("iris", (170, 220, 255), 3.0, .22), ("pool", (190, 230, 255), 4.0, .35), ("petals", (255, 200, 240), 1.8, .1)],
-    bosses=[(146, 58, "The Thousandth Sheep"), (82, 22, "The Dream With Nobody In It")], final="The Dream With Nobody In It",
-    dressing=[*ring(("md_bed_askew", "md_bed_left"), 4, 82, 84, 40, 25, (25, 60, 120, 155, 205, 240, 300, 335)), *each(5, ("md_bed_pile", 34, 84), ("mg_ancient_oak", 52, 98), ("mg_ancient_oak", 118, 70)),
-              *each(3, ("mg_white_rabbits", 70, 58), ("mg_white_rabbits", 96, 108), ("mg_white_rabbits", 40, 28)), *each(4, ("md_bed_askew", 22, 48), ("md_bed_left", 28, 122), ("md_bed_askew", 136, 126), ("mg_owl_stump", 100, 30), ("mg_owl_stump", 60, 24)),
-              *each(5, ("md_bed_door", 82, 11), ("mg_silver_birch", 128, 20), ("mg_silver_birch", 40, 20))],
-    bits=[("mg_star_flowers", 1), ("mg_gold_flowers", 1)], chests=[(24, 54), (31, 119), (133, 121)],
+    glows=[("flowers", (170, 220, 255), 3.0, .18), ("pool", (190, 230, 255), 4.0, .35), ("petals", (255, 200, 240), 1.8, .1)],
+    bosses=[(78, 114, "The Stag Naralex Dreamed"), (84, 32, "The Dream With Nobody In It")], final="The Dream With Nobody In It",
+    dressing=[*each(4, ("md_bed_askew", 34, 84), ("md_bed_left", 62, 80), ("md_bed_askew", 78, 104), ("md_bed_left", 46, 102)), *each(5, ("mg_ancient_oak", 58, 96), ("mg_ancient_oak", 98, 92)),
+              *each(3, ("mg_white_rabbits", 70, 86), ("mg_white_rabbits", 40, 74)), *each(4, ("mg_owl_stump", 104, 24), ("mg_owl_stump", 60, 24)), *each(5, ("md_bed_door", 84, 20), ("mg_silver_birch", 118, 26), ("mg_silver_birch", 38, 34))],
+    bits=[("mg_star_flowers", 1), ("mg_gold_flowers", 1)], chests=[(30, 74), (148, 100), (122, 40)],
 )
 
 # ================================================================================================ THE HOWLING CELLAR
@@ -189,21 +186,20 @@ _SHELF = ("cs_scroll_crate", "dm_bookcase", "dm_bookcase", "sm_bookshelf")
 PLANS[RETURNS] = dict(
     seed=1705,
     rooms={
-        "The Left-Hand Page": room(rect(8, 12, 64, 108, 5), "page", edge=[("dm_bookcase", 4), ("dm_bookcase", 4), ("ae_candelabra", 4)]),
-        "The Fold": room(lobes((80, 60, 15, 17)), "fold", edge=[("dm_candelabrum", 3), ("dm_stopped_clock", 5)]),
-        "The Right-Hand Page": room(rect(96, 12, 152, 108, 5), "page", edge=[("dm_bookcase", 4), ("dm_bookcase", 4), ("ae_candelabra", 4)]),
-        "_queue": room(rect(32, 24, 40, 116), "runner", **_bare), "_queue2": room(rect(32, 56, 70, 64), "runner", **_bare), "_blot": room(lobes((126, 60, 19, 17)), "ink", **_bare),
-        "_c1": room(rect(74, 12, 86, 22), "fold", **_bare), "_c2": room(rect(74, 96, 86, 106), "fold", **_bare),
+        "The Long Queue": room(rect(24, 72, 48, 112, 3), "wood", edge=[("dm_bookcase", 4), ("ae_candelabra", 4)]),
+        "The Late Desk": room(rect(14, 26, 60, 58, 3), "mosaic", edge=[("dm_candelabrum", 3), ("dm_stopped_clock", 5)]),
+        "The Uncollected Shelves": room(rect(76, 70, 142, 102, 3), "wood", edge=[("dm_bookcase", 4), ("dm_bookcase", 4)]),
+        "The Reader's Corner": room(poly((92, 14), (134, 14), (150, 28), (146, 48), (122, 56), (94, 52), (84, 32)), "wood", edge=[("sm_bookshelf", 4), ("ae_candelabra", 4)]),
+        "_queue": room(rect(32, 40, 40, 116), "runner", **_bare), "_lamp": room(lobes((118, 34, 17, 12)), "night", **_bare),
     },
-    links=[([(60, 60), (72, 60)], 11, "fold"), ([(88, 60), (102, 60)], 11, "fold"), ([(60, 17), (76, 17)], 5, "fold"), ([(100, 101), (84, 101)], 5, "fold")],
-    floors={"page": (CS + "library_wood", .85), "fold": (CS + "library_mosaic", .85), "runner": (CS + "carpet_sky", .8), "ink": (SK + "ae_night_floor", .75)},
+    links=[([(36, 106), (36, 117)], 11, "runner"), ([(36, 78), (36, 50)], 13, "wood"), ([(44, 90), (62, 88), (82, 86)], 9, "wood"), ([(56, 40), (72, 36), (90, 34)], 11, "mosaic"), ([(118, 74), (118, 50)], 11, "wood")],
+    floors={"wood": (CS + "library_wood", .8), "mosaic": (CS + "library_mosaic", .8), "runner": (CS + "carpet_sky", .8), "night": (SK + "ae_night_floor", .7)},
     walls={"wall": (CS + "wall_bookshelves", .62)},
-    glows=[("fold", (255, 214, 140), 2.4, .16), ("ink", (110, 130, 255), 2.6, .2)],
-    bosses=[(80, 60, "Miss Ondine Fell, the Late Desk"), (126, 60, "The Longest Overdue")], final="The Longest Overdue",
-    dressing=[*grid(("dm_bookcase", "dm_bookcase", "sm_bookshelf"), 4, (16, 23, 50, 57), (28, 42, 78, 92)), *grid(("dm_bookcase", "sm_bookshelf", "dm_bookcase"), 4, (104, 111, 118, 134, 141), (28, 92)), *grid("dm_bookcase", 4, (104, 146), (42, 78)),
-              *each(4, ("ab_lectern", 26, 60), ("dm_reading_desk", 54, 50), ("dm_reading_desk", 20, 54), ("cs_glowing_book", 126, 40), ("cs_glowing_book", 126, 82), ("cs_floating_books", 108, 60), ("cs_floating_books", 144, 60), ("cs_floating_books", 48, 70)),
-              *each(4, ("cs_scroll_crate", 78, 15), ("cs_scroll_crate", 82, 104), ("cs_notetaking_desk", 74, 54))],
-    bits=[], chests=[(82, 18), (77, 100), (146, 20)],
+    glows=[("mosaic", (255, 214, 140), 2.4, .14), ("night", (110, 130, 255), 2.6, .18)],
+    bosses=[(36, 94, "Miss Ondine Fell, the Late Desk"), (118, 34, "The Longest Overdue")], final="The Longest Overdue",
+    dressing=[*grid(("dm_bookcase", "dm_bookcase", "sm_bookshelf"), 4, (88, 98, 108, 128), (80, 92)), *each(4, ("dm_reading_desk", 22, 34), ("cs_notetaking_desk", 48, 34), ("dm_reading_desk", 104, 24), ("cs_glowing_book", 118, 22), ("cs_floating_books", 136, 34), ("ab_lectern", 54, 52)),
+              *each(4, ("cs_scroll_crate", 136, 76), ("cs_scroll_crate", 82, 96))],
+    bits=[], chests=[(20, 52), (138, 96), (92, 44)],
 )
 
 # ================================================================================================ THE CONFESSIONAL
@@ -283,7 +279,7 @@ PLANS[UPSIDE] = dict(
 # ------------------------------------------------------------------------------------------------ who's in them
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 CW, CI, TB = "Crust-Walker", "Bathwater Cinder", "Trogg With a Bucket"
-SW, SG, PM, CS_ = "Sleepwalker, Late for Work", "Stag Full of Meaning", "Pillow Moth", "Sheep, Already Counted"
+SW, SG, PM, CS_ = "Sleepwalker, Long Lost", "Doe With No Shadow", "Drowse-Moth", "Ram That Isn't Real"
 DG, UT, WP, SV = "Dinner Guest, Seated", "Worg From Under the Table", "Shade With the Good Bottle", "Spilled Vintage"
 NS, SS, PC, LW = "Stranded Naga", "Sentinel Who Didn't Notice", "Puddle Crab", "Leftover Water"
 UV, FC, RL, QP = "Unreturned Volumes", "Fine Collector", "Reader at the Back of the Queue", "Shushing Sentinel"
@@ -292,10 +288,10 @@ WF, SKY, LI, HD = "Sentinel Facing In", "Keeper of the Spare Key", "Lamp That Lo
 DW_, DC, FS, CG = "Drone, Wrong Way Up", "Dropped Construct", "Falling Stock", "Loose Gear"
 TRASH = {
     LAKE: [(75, 108, (TB, CI, TB, TB)), (50, 84, (CW, CI, CW, CI)), (100, 78, (CW, CW, TB, CI)), (46, 66, (CI, CI, CW, TB, CI)), (54, 16, (CW, CI, CW, CW)), (92, 24, (CI, CW, CI, CW, CI))],
-    WAKING: [(82, 116, (SW, PM, SW, PM)), (50, 80, (SG, PM, SG, CS_)), (112, 96, (SW, SW, CS_, PM)), (82, 62, (PM, SG, PM, SW)), (124, 80, (CS_, CS_, SG, CS_, CS_)), (132, 32, (SG, SW, PM, SG)), (112, 24, (SW, SG, SW, PM, CS_))],
+    WAKING: [(82, 136, (SW, PM, SW, PM)), (70, 100, (SG, PM, SG, CS_)), (42, 82, (SW, SW, CS_, PM)), (122, 108, (CS_, CS_, SG, PM)), (138, 70, (PM, SG, PM, SW)), (44, 54, (SG, SW, PM, SG)), (106, 40, (SW, SG, SW, PM, CS_))],
     CELLAR: [(22, 66, (WP, SV, WP, UT)), (68, 66, (UT, UT, DG, UT)), (76, 42, (DG, WP, DG, SV)), (122, 36, (SV, SV, WP, DG)), (76, 92, (UT, DG, UT, UT)), (124, 94, (DG, DG, WP, UT, SV))],
     DRYSIDE: [(80, 24, (NS, PC, NS, PC)), (34, 28, (PC, PC, LW, PC)), (126, 28, (SS, NS, SS, LW)), (56, 54, (NS, LW, NS, SS)), (104, 54, (SS, PC, SS, NS)), (80, 56, (LW, LW, NS, LW, PC)), (80, 94, (SS, LW, NS, SS))],
-    RETURNS: [(36, 98, (RL, RL, UV, RL)), (36, 70, (QP, RL, FC, RL)), (52, 34, (UV, UV, FC, UV)), (18, 34, (FC, QP, UV, UV)), (58, 60, (QP, FC, QP, RL)), (104, 60, (FC, UV, FC, QP)), (126, 88, (UV, RL, UV, QP, FC)), (126, 32, (FC, FC, UV, RL))],
+    RETURNS: [(36, 102, (RL, RL, UV, RL)), (36, 76, (QP, RL, FC, RL)), (24, 42, (UV, FC, UV, QP)), (48, 46, (FC, UV, UV)), (96, 86, (UV, RL, FC, UV)), (120, 88, (QP, FC, QP, UV, RL)), (134, 44, (FC, FC, UV, RL))],
     CONFESS: [(65, 130, (PL_, SL, PL_, CC)), (40, 127, (SL, SL, PL_, SL)), (90, 127, (CC, SL, PL_, SL)), (65, 108, (CC, PL_, LL, PL_)), (65, 72, (LL, SL, LL, CC)), (40, 50, (LL, SL, SL, LL, SL)), (92, 30, (SL, LL, PL_, LL))],
     CELL: [(82, 142, (WF, LI, WF, HD)), (30, 112, (WF, HD, SKY, HD)), (134, 112, (SKY, LI, WF, HD)), (24, 72, (LI, WF, LI, HD)), (140, 72, (WF, WF, HD, SKY)), (52, 32, (SKY, HD, WF, LI)), (112, 32, (WF, LI, SKY, HD)), (82, 50, (SKY, WF, LI, WF, HD))],
     UPSIDE: [(84, 120, (DW_, CG, DW_, CG)), (44, 106, (DC, CG, DC, FS)), (28, 94, (FS, FS, DW_, DC)), (32, 66, (CG, DW_, CG, DC)), (92, 32, (DC, FS, DC, DW_)), (126, 44, (FS, DC, CG, DC, DW_))],

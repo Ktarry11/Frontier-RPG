@@ -23,32 +23,32 @@ import math
 from tools.cave_kit import lobes, poly, rect, room
 from tools.handbuilt_mythic_wings_4 import _arc, _line
 
-KETTLE, BROLLY, YOLK, WRONG = "The House That Stayed: The Good Kettle", "The Office of Tomorrow's Weather: The Umbrella Stand", "The Clutch: Sunny Side", "Jaedenar: The One They Got Wrong"
-WISH, LATCH, AXE, DROP = "The Marrow Shaft: The Old Bones", "Stratholme: The Carters' Rest", "Grom's Rest: The Deep Cut", "The First Cup: The Last Drop"
+KETTLE, BROLLY, YOLK, WRONG = "The House That Stayed: The Root Cellar", "The Weather House: The Storm Vault", "The Clutch: Where They Fell", "Jaedenar: The One They Got Wrong"
+WISH, LATCH, AXE, DROP = "The Marrow Shaft: The Old Bones", "Stratholme: The Carters' Rest", "Grom's Rest: The Deep Cut", "The First Spring: The Dry Font"
 FLOORS = (KETTLE, BROLLY, YOLK, WRONG, WISH, LATCH, AXE, DROP)
 OUTSIDE = {
-    "The House That Stayed": ("The House That Stayed", (63, 78), (63, 83)),
-    "The Office of Tomorrow's Weather": ("The Office of Tomorrow's Weather", (140, 56), (140, 61)),
-    "The Clutch": ("The Clutch", (121, 56), (121, 61)),
+    "The House That Stayed": ("The House That Stayed", (101, 109), (101, 114)),
+    "The Weather House": ("The Weather House", (87, 79), (87, 84)),
+    "The Clutch": ("The Clutch", (31, 20), (31, 25)),
     "Jaedenar": ("Jaedenar", (78, 3), (78, 8)),
     "The Marrow Shaft": ("The Marrow Shaft", (88, 33), (88, 38)),
     "Stratholme: Service Entrance": ("Stratholme: Service Entrance", (33, 28), (33, 33)),
     "Grom's Rest": ("Grom's Rest", (120, 9), (120, 14)),
-    "The First Cup": ("The First Cup", (81, 8), (81, 13)),
+    "The First Spring": ("The First Spring", (119, 21), (119, 26)),
 }
 SLUG = {KETTLE: "kettle", BROLLY: "brolly", YOLK: "yolk", WRONG: "wrongstar", WISH: "wishbone", LATCH: "latchkey", AXE: "axeblow", DROP: "lastdrop"}
-SIZE = {KETTLE: (164, 172), BROLLY: (166, 176), YOLK: (176, 172), WRONG: (168, 172), WISH: (172, 166), LATCH: (140, 176), AXE: (150, 176), DROP: (150, 176)}
-DOOR = {KETTLE: (76, 171), BROLLY: (69, 175), YOLK: (84, 171), WRONG: (84, 171), WISH: (30, 165), LATCH: (70, 175), AXE: (122, 175), DROP: (75, 175)}
-START = {KETTLE: (76, 163), BROLLY: (69, 167), YOLK: (84, 163), WRONG: (84, 163), WISH: (30, 157), LATCH: (70, 167), AXE: (122, 167), DROP: (75, 167)}
+SIZE = {KETTLE: (150, 164), BROLLY: (160, 170), YOLK: (168, 162), WRONG: (168, 172), WISH: (172, 166), LATCH: (140, 176), AXE: (150, 176), DROP: (156, 166)}
+DOOR = {KETTLE: (118, 163), BROLLY: (80, 169), YOLK: (28, 161), WRONG: (84, 171), WISH: (30, 165), LATCH: (70, 175), AXE: (122, 175), DROP: (34, 165)}
+START = {KETTLE: (118, 155), BROLLY: (80, 161), YOLK: (28, 153), WRONG: (84, 163), WISH: (30, 157), LATCH: (70, 167), AXE: (122, 167), DROP: (34, 157)}
 DESC = {
-    KETTLE: "It's the kettle that you moved to get the door open, and you're in it. It's copper, all the way up, and you can see yourself in it a hundred times, a bit wide. It's only warm. There's a sort of a tick in it, though, as if it's thinking about something.",
-    BROLLY: "Somebody's opened an umbrella indoors. You know that you're not meant to. It's as wide as a field, and it's black and it's blue, and there's rain going past the edge of it, and all of the rain's going up.",
-    YOLK: "It's hot underfoot, and it spits. There's a great white field with a frill round the edge of it. There's something gold in the middle, as round as a hill, and it wobbles when you breathe.",
+    KETTLE: "It's an old stone cellar, and it's got four walls of jam in it. The steps are warm. There's a red light from the coal hole, and past that there aren't any walls, there's only earth, and it's been pushed up from underneath. It's still moving.",
+    BROLLY: "The walls are iron down here, and they're wet, and they're humming. There are shelves of drawers, and there's a year on each shelf. There's a round door at the end, and it's been barred, and there's a light going on and off behind it. It's raining in here, and it's raining upward.",
+    YOLK: "It's a long way down, and it's where things end up. There's moss on everything, and there's a piece of shell as big as a door. There's another piece, further on. Something's been licking it. It's very quiet, and you can hear the nest creaking, right up above you.",
     WRONG: "They've drawn it on the floor in red. It's got a circle round it, and it's got five points, as they do. You count them again, to be sure. Somebody's rubbed a bit out with his sleeve, over in the corner, and then he's hoped for the best.",
     WISH: "It's a hole, and it's been chewed. Then there are ribs. They go up on both sides of you, as high as a church, and they've got tooth marks on them as far as anything could reach. There's a light in the biggest of the bones. It's gold, and it's warm, and you'd very much like to get closer to it.",
     LATCH: "It's a boarding house. There's a hall with a row of pegs, and there's a stair, and there's a lamp burning in the room at the top. The windows have been boarded from the inside. There are marks on the back of the front door, and they go all the way down to the floor.",
     AXE: "The ground's been cut open. It's one stroke, as long as a street and as straight as a rule, and the sides of it are glass. You're walking along the bottom. It's red down here, and it's shaking a little. It's been years, and there's still dust coming down.",
-    DROP: "It's hanging there, right over you, out of the lip of the cup. It's as big as a house. It's been about to fall since the hill was a field. There are rings on the water underneath, and they're going in, and not out.",
+    DROP: "It's the lower temple, and it's dry. It's so dry that your lips crack. There's a font down here as well, as big as the one upstairs, and there's nothing in it but dust. There are people sitting along the walls with cups in their hands, and they've been sitting there for a very long time.",
 }
 DW, PL, CS, SK, UF, NA = "deadwind/ground/dw_", "plaguelands/ground/pl_", "caelora/ground/cs_", "sky/ground/", "underforge/ground/uf_", "mulgore/ground/"
 FE, SN, CL, WT, MG = "feralas/ground/fe_", "southern_needles/materials/", "cold_lands/ground/cl_", "worldtree/ground/", "moonglade/ground/"
@@ -70,41 +70,34 @@ def build(ring, grid, each):
     # ============================================================================================ THE GOOD KETTLE
     ke = [("ip_barrel_stack", 3), ("ip_drawers", 3)]
     P[KETTLE] = dict(
-        seed=1851,
-        rooms={
-            "The Hob": room(rect(46, 144, 106, 166, 3), "iron", edge=ke), "The Belly": room(lobes((76, 104, 42, 31)), "copper", edge=[("ip_candelabra", 4)]), "The Lid": room(lobes((76, 66, 25, 9)), "copper", **_bare), "_knob": room(lobes((76, 54, 7, 6)), "iron", **_bare),
-            "_shine": room(poly((48, 92), (56, 84), (60, 86), (52, 98), (50, 112), (46, 110)), "shine", **_bare), "The Steam": room(lobes((138, 38, 18, 15), (124, 26, 12, 9), (148, 26, 12, 10)), "steam", edge=[]),
-        },
-        links=[([(76, 158), (76, 168)], 13, "iron"), ([(76, 152), (76, 126)], 13, "iron"), ([(76, 84), (76, 64)], 9, "copper"), ([(106, 106), (124, 86), (130, 64), (138, 46)], 11, "copper"), (_arc(76, 82, 41, 62, 180, 360, 30), 7, "iron")],
-        pools=[], floors={"iron": (SK + "ab_iron_plates", .66), "copper": (SK + "ae_bronze_floor", .72), "shine": ("lowsky/glow_ground", .7), "steam": (CL + "snow_wind", .95)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("steam", (235, 245, 255), 7.0, .3), ("copper", (255, 170, 90), 2.4, .12)],
-        bosses=[(76, 144, "The Hob, On All Winter"), (138, 36, "The Whistle, Building Up to It")], final="The Whistle, Building Up to It",
-        dressing=[*each(3, ("ip_barrel_stack", 54, 150), ("ip_crates", 98, 150))], bits=[], chests=[(76, 20), (62, 66), (102, 122)],
+        seed=1761,
+        rooms={"The Cellar Steps": room(rect(106, 140, 130, 158, 2), "stone", edge=[]), "The Preserves": room(rect(44, 122, 90, 144, 2), "stone", edge=[("ip_barrel_stack", 3), ("ip_crates", 3)]), "The Coal Hole": room(rect(100, 82, 136, 114, 2), "coal", edge=[]),
+               "The Old Well-Head": room(lobes((30, 88, 17, 16)), "stone", edge=[]), "Under the Floor": room(poly((34, 34), (52, 20), (92, 18), (112, 34), (106, 58), (80, 68), (48, 62)), "earth", edge=[("fe_nurse_log", 4)]), "_root": room(lobes((74, 42, 20, 13)), "root", **_bare)},
+        links=[([(118, 148), (118, 158)], 13, "stone"), ([(118, 146), (118, 106)], 11, "stone"), ([(106, 104), (94, 114), (84, 126)], 9, "stone"), ([(50, 126), (38, 114), (32, 98)], 9, "stone"), ([(104, 90), (92, 74), (82, 58)], 13, "earth"), ([(34, 78), (42, 64), (54, 52)], 9, "earth")],
+        pools=[(28, 90, 6, 5, 0)], water=(FE + "river_deep", .6, DW + "black_pond", .8), solid_pools=0.8,
+        floors={"stone": (DW + "black_rock", 1.1), "coal": (DW + "black_rock", .6), "earth": (FE + "loam_roots", .62), "root": (WT + "wt_root_bark", .7)}, walls={"wall": (WT + "wt_root_bark", .26)}, glows=[("coal", (255, 140, 70), 3.0, .2)],
+        bosses=[(118, 109, "The Fire She Left Lit"), (74, 42, "What's Come Up Under the House")], final="What's Come Up Under the House",
+        dressing=[*each(4, ("ip_barrel_stack", 52, 128), ("ip_barrel_stack", 82, 128), ("fe_nurse_log", 48, 32), ("fe_nurse_log", 96, 52)), *each(3, ("ip_drawers", 66, 126), ("ip_drawers", 74, 126), ("fe_woodpile", 130, 88), ("fe_woodpile", 106, 108))], bits=[], chests=[(48, 138), (18, 96), (100, 30)],
     )
     # ============================================================================================ THE UMBRELLA STAND
     P[BROLLY] = dict(
-        seed=1852,
-        rooms={
-            "The Hook": room(lobes((69, 160, 9, 7)), "wood", **_bare),
-            **{n: room(_wedge(83, 86, 72, 180 + i * 30, 210 + i * 30), "black" if i % 2 else "blue", **_bare) for i, n in enumerate(("The West Rib", "The Low West Panel", "The High West Panel", "The High East Panel", "The Low East Panel", "The East Rib"))},
-            "The Canopy": room(lobes((83, 58, 13, 10)), "brass", **_bare), **{f"_rib{i}": room(poly((82, 85), (84, 85), (83 + 70 * math.cos(math.radians(a)) + 1, 86 + 70 * math.sin(math.radians(a))), (83 + 70 * math.cos(math.radians(a)) - 1, 86 + 70 * math.sin(math.radians(a)))), "brass", **_bare) for i, a in enumerate((210, 240, 270, 300, 330))}, "_spike": room(poly((80, 16), (83, 2), (86, 16)), "brass", **_bare), "The Coat Hook": room(lobes((52, 146, 9, 8)), "wood", edge=[("ip_drawers", 3)]),
-        },
-        links=[([(83, 80), (83, 148)], 13, "wood"), (_arc(68, 148, 15, 14, 0, 180, 20), 13, "wood"), ([(69, 160), (69, 170)], 13, "wood")],
-        pools=[(30, 76, 4, 3, 0), (136, 76, 4, 3, 0), (60, 34, 4, 3, 0), (106, 34, 4, 3, 0)], water=(PL + "black_pond", .7, PL + "black_pond", .55), solid_pools=0.8,
-        floors={"blue": (SK + "ab_blue_carpet", .8), "black": (DW + "black_rock", .9), "wood": (CS + "library_wood", .8), "brass": (SK + "ae_gold_floor", .9)}, walls={"wall": (DW + "rock_wall", .34)}, glows=[("blue", (150, 190, 255), 3.0, .14)],
-        bosses=[(83, 118, "The Doorman, Dripping"), (83, 42, "The Storm They Filed Away")], final="The Storm They Filed Away",
-        dressing=[], bits=[], chests=[(22, 80), (144, 80), (50, 144)],
+        seed=1762,
+        rooms={"The Wet Stair": room(rect(68, 148, 92, 164, 2), "stone", edge=[]), "The Lock Room": room(rect(52, 108, 108, 132, 3), "iron", edge=[("ab_storm_pillar", 5)]), "Nine Years, First Shelf": room(rect(14, 64, 38, 112, 2), "iron", edge=[("ip_drawers", 3)]), "Nine Years, Last Shelf": room(rect(122, 64, 146, 112, 2), "iron", edge=[("ip_drawers", 3)]),
+               "The Storm Vault": room(poly((54, 24), (106, 24), (118, 40), (112, 68), (96, 78), (64, 78), (48, 68), (42, 40)), "stone", edge=[("ab_storm_pillar", 5)]), "_eye": room(lobes((80, 50, 22, 17)), "storm", **_bare)},
+        links=[([(80, 156), (80, 164)], 13, "stone"), ([(80, 154), (80, 126)], 11, "stone"), ([(56, 120), (42, 112), (30, 104)], 9, "iron"), ([(104, 120), (118, 112), (130, 104)], 9, "iron"), ([(80, 112), (80, 70)], 13, "stone"), ([(26, 72), (34, 58), (50, 52)], 9, "stone"), ([(134, 72), (126, 58), (110, 52)], 9, "stone")],
+        pools=[], floors={"stone": (CS + "marble_grid", .42), "iron": (SK + "ab_iron_plates", .56), "storm": (SK + "sk_storm_rock", .7)}, walls={"wall": (SK + "sk_storm_rock", .26)}, glows=[("storm", (150, 190, 255), 4.0, .24)],
+        bosses=[(80, 120, "The Keeper of the Vault"), (80, 50, "The Storm They Locked Up")], final="The Storm They Locked Up",
+        dressing=[*each(5, ("ab_storm_pillar", 60, 34), ("ab_storm_pillar", 100, 34)), *each(4, ("ip_drawers", 20, 76), ("ip_drawers", 20, 90), ("ip_drawers", 140, 76), ("ip_drawers", 140, 90), ("ab_chain_coil", 58, 126), ("cs_valve_wheel", 102, 114))], bits=[], chests=[(32, 108), (128, 108), (104, 66)],
     )
     # ============================================================================================ SUNNY SIDE
     P[YOLK] = dict(
-        seed=1853,
-        rooms={
-            "The Pan": room(lobes((84, 64, 62, 56)), "iron", edge=[]), "The White": room(lobes((84, 62, 40, 32), (58, 74, 22, 18), (112, 50, 22, 19), (104, 82, 22, 15), (66, 42, 20, 14)), "white", **_bare), "The Yolk": room(lobes((86, 60, 19, 17)), "yolk", **_bare), "_gleam": room(lobes((79, 53, 4, 3)), "gleam", **_bare),
-            "The Handle": room(rect(75, 116, 93, 166, 4), "wood", edge=[]), "_band": room(rect(74, 114, 94, 124, 1), "iron", **_bare),
-        },
-        links=[([(84, 156), (84, 168)], 13, "wood"), ([(84, 128), (84, 108)], 15, "iron")],
-        pools=[], floors={"iron": (SK + "ab_iron_plates", .5), "white": (CL + "snow_wind", .96), "yolk": (SK + "ae_gold_floor", .95), "gleam": ("lowsky/glow_ground", 1.0), "wood": (CS + "library_wood", .8)}, walls={"wall": (DW + "black_rock", .6)}, glows=[("yolk", (255, 200, 80), 6.0, .4), ("white", (255, 250, 235), 2.0, .1)],
-        bosses=[(84, 134, "The Short-Order Cook"), (86, 58, "What Would Have Been the Fifth")], final="What Would Have Been the Fifth",
-        dressing=[], bits=[], chests=[(32, 56), (136, 68), (84, 14)],
+        seed=1763,
+        rooms={"The Bottom of the Drop": room(lobes((28, 144, 12, 10)), "rock", edge=[]), "The First Shell": room(lobes((54, 112, 17, 12)), "moss", edge=[("den_eggshell_pile", 3)]), "The Crow Trees": room(poly((96, 118), (138, 110), (150, 126), (138, 144), (104, 144)), "moss", edge=[("den_eggshell_pile", 3), ("fe_bone_pile", 3)]),
+               "The Third and the Fourth": room(lobes((30, 64, 16, 14)), "moss", edge=[("den_eggshell_pile", 3)]), "The Soft Ground": room(lobes((104, 50, 36, 26), (128, 62, 15, 13)), "moss", edge=[("fe_bone_pile", 4)]), "_pale": room(lobes((104, 50, 19, 13)), "shell", **_bare)},
+        links=[([(28, 144), (28, 156)], 11, "rock"), ([(32, 138), (46, 122)], 11, "rock"), ([(68, 116), (84, 126), (102, 130)], 9, "moss"), ([(44, 104), (32, 90), (30, 76)], 9, "moss"), ([(66, 104), (78, 84), (90, 68)], 13, "moss"), ([(42, 58), (58, 46), (74, 46)], 9, "moss"), ([(130, 114), (134, 92), (126, 72)], 9, "moss")],
+        pools=[], floors={"rock": (DW + "black_rock", 1.0), "moss": (FE + "moss", .62), "shell": (SK + "sk_white_stone", .7)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("shell", (255, 236, 200), 3.0, .12)],
+        bosses=[(50, 110, "The Egg-Eater"), (104, 50, "What Would Have Been the Fifth")], final="What Would Have Been the Fifth",
+        dressing=[*each(5, ("den_eggshell_pile", 60, 106), ("den_eggshell_pile", 26, 58), ("den_eggshell_pile", 90, 40)), *each(4, ("fe_bone_pile", 116, 120), ("cs_bird_nest", 132, 136), ("sf_egg_cluster", 40, 68))], bits=[], chests=[(144, 128), (20, 70), (134, 56)],
     )
     # ============================================================================================ THE ONE THEY GOT WRONG
     pts = _points(84, 78, 60)
@@ -149,31 +142,32 @@ def build(ring, grid, each):
     # ============================================================================================ THE LAST DROP
     P[DROP] = dict(
         seed=1858,
-        rooms={"The Inside Ring": room(lobes((75, 136, 25, 10)), "ring", edge=[]), "The Last Drop": room(poly((75, 6), (82, 24), (94, 42), (106, 60), (110, 78), (105, 90), (92, 100), (75, 104), (58, 100), (45, 90), (40, 78), (44, 60), (56, 42), (68, 24)), "water", edge=[]), "_light": room(poly((58, 66), (62, 58), (66, 60), (60, 74), (60, 86), (55, 84)), "white", **_bare)},
-        links=[([(75, 158), (75, 172)], 13, "ring"), (_arc(75, 138, 60, 19, 0, 360, 50), 9, "ring"), ([(75, 138), (75, 162)], 9, "ring"), ([(75, 136), (75, 100)], 11, "water")],
-        pools=[], floors={"ring": (WT + "wt_sea", .8), "water": (FE + "sea_deep", .95), "white": ("lowsky/glow_ground", .9)}, walls={"wall": (FE + "sea_deep", .34)}, glows=[("water", (130, 200, 255), 6.0, .3), ("white", (240, 250, 255), 2.0, .3)],
-        bosses=[(75, 122, "The Toastmaster, Glass Raised"), (75, 74, "The Last Drop, Hanging On")], final="The Last Drop, Hanging On",
-        dressing=[], bits=[], chests=[(16, 136), (134, 136), (75, 22)],
+        rooms={"The Lower Stair": room(rect(22, 144, 46, 160, 2), "stone", edge=[]), "The Robing Room": room(rect(14, 88, 40, 120, 2), "tile", edge=[("ip_vase", 2)]), "The Pilgrims' Hall": room(rect(66, 104, 134, 130, 3), "stone", edge=[("ip_vase", 2), ("gz_bronze_urn", 3)]),
+               "The Dry Font": room(poly((62, 26), (80, 14), (112, 14), (130, 26), (136, 50), (122, 72), (70, 72), (56, 50)), "tile", edge=[("gz_bronze_urn", 4)]), "_bed": room(lobes((96, 44, 23, 17)), "dust", **_bare), "_crack": room(lobes((96, 44, 11, 7)), "black", **_bare)},
+        links=[([(34, 152), (34, 162)], 13, "stone"), ([(72, 110), (56, 106), (36, 104)], 9, "stone"), ([(36, 138), (56, 126), (74, 118)], 11, "stone"), ([(96, 108), (96, 66)], 13, "stone"), ([(28, 94), (36, 72), (62, 54)], 9, "stone")],
+        pools=[], floors={"stone": (CS + "marble_grid", .48), "tile": (CS + "blue_silver_paving", .5), "dust": (PL + "sorrow_gravel", .8), "black": (DW + "black_rock", .5)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("tile", (190, 215, 255), 1.6, .06)],
+        bosses=[(76, 118, "The Last Priest of the Pouring"), (96, 44, "The Thirst Under the Hill")], final="The Thirst Under the Hill",
+        dressing=[*each(5, ("sm_stone_column", 76, 110), ("sm_stone_column", 120, 110), ("sm_stone_column", 72, 32), ("sm_stone_column", 120, 32), ("sm_stone_column", 74, 62), ("sm_stone_column", 118, 62)), *each(3, ("ip_bench", 82, 124), ("ip_bench", 112, 124), ("ip_wardrobe", 20, 92)), *each(4, ("bbc_candelabra", 66, 48), ("bbc_candelabra", 126, 48))], bits=[], chests=[(18, 114), (128, 124), (112, 20)],
     )
     return P
 
 
-TL, SU, SC = "Tea-Leaf That Knows Something", "Sugar Lump, Damp", "Scald That Got Out"
-UP, GL, LM = "Rain Going the Wrong Way", "Galosh, Unpaired", "Left-Behind Mackintosh"
-SP, TO, EG = "Spit of Hot Fat", "Soldier Made of Toast", "Egg-Slice, Swinging"
+TL, SU, SC = "Pale Root", "Cellar Stone, Shifting", "Coal Out of the Grate"
+UP, GL, LM = "Rain That Never Fell", "Hailstone Beetle", "Vault Guard, Soaked Through"
+SP, TO, EG = "Rot Out of a Broken Shell", "Bone-Picker Crow", "Shell-Backed Crab"
 CH, HF, KB = "Chalk That Won't Rub Out", "Half of an Imp", "Knee of Something Bigger"
 WG, SX, BG = "Marrow-Mad Gnawer", "Marrow-Sucker", "Living Gristle"
 CT, MO, RT = "Fever Damp", "Corpse Moth", "Lodger Who Never Left"
 RD, SH, TF = "Blood-Red Dust", "Echo of the Charge", "Lost Pilgrim"
-RP, FL, GU = "Ripple, Going In", "Fly in the Cup", "Guest Who Won't Sit Down"
+RP, FL, GU = "Dust Where Water Was", "Dry-Mouthed Locust", "Pilgrim Who Drank Too Late"
 TRASH = {
-    KETTLE: [(58, 156, (SU, TL, SU, SC)), (96, 156, (TL, SC, SU, TL)), (58, 112, (SC, TL, TL, SU)), (96, 104, (SU, SU, SC, TL)), (76, 90, (TL, TL, SC, SC)), (76, 66, (SC, SU, TL, SC)), (128, 74, (SC, SC, TL, SU, SC))],
-    BROLLY: [(58, 156, (GL, UP, LM, GL)), (83, 92, (LM, UP, GL, UP)), (42, 74, (UP, UP, LM, GL)), (124, 74, (GL, LM, UP, LM)), (52, 48, (LM, GL, UP, UP)), (114, 48, (UP, LM, LM, GL)), (83, 72, (GL, GL, UP, LM, UP))],
-    YOLK: [(84, 154, (EG, TO, SP, SP)), (84, 106, (SP, SP, TO, EG)), (40, 84, (TO, TO, SP, EG)), (128, 84, (EG, SP, TO, SP)), (44, 40, (SP, EG, TO, TO)), (122, 36, (TO, SP, EG, SP)), (84, 88, (TO, EG, TO, SP, SP))],
+    KETTLE: [(118, 150, (SU, TL, SU, SC)), (66, 132, (TL, SU, SC, TL)), (110, 110, (SC, SU, TL, SU)), (32, 100, (TL, TL, SU, SC)), (88, 72, (SU, SC, TL, SC)), (46, 50, (SC, TL, SC, SU)), (96, 36, (SU, TL, SC, SU, TL))],
+    BROLLY: [(80, 154, (UP, GL, UP, LM)), (62, 118, (GL, UP, LM, GL)), (98, 122, (LM, UP, GL, UP)), (26, 88, (GL, GL, UP, LM)), (134, 88, (UP, LM, GL, LM)), (80, 92, (LM, GL, LM, UP)), (60, 62, (UP, GL, LM, UP, GL))],
+    YOLK: [(28, 146, (EG, TO, EG, SP)), (44, 116, (TO, EG, SP, TO)), (120, 128, (SP, EG, TO, EG)), (30, 66, (TO, TO, EG, SP)), (80, 82, (EG, SP, TO, SP)), (133, 94, (SP, TO, SP, EG)), (88, 58, (EG, TO, SP, EG, TO))],
     WRONG: [(84, 134, (HF, CH, HF, CH)), (32, 104, (CH, KB, HF, HF)), (136, 104, (HF, HF, CH, KB)), (26, 62, (KB, CH, CH, HF)), (142, 62, (CH, HF, KB, HF)), (62, 24, (HF, KB, CH, CH)), (106, 100, (KB, HF, CH, HF, CH))],
     WISH: [(30, 148, (WG, SX, WG, BG)), (34, 92, (SX, WG, BG, SX)), (32, 72, (BG, WG, SX, WG)), (76, 30, (SX, SX, WG, BG)), (72, 82, (WG, BG, SX, BG)), (110, 132, (BG, SX, BG, WG)), (136, 102, (WG, SX, BG, WG, SX))],
     LATCH: [(70, 156, (CT, MO, CT, RT)), (30, 142, (RT, CT, RT, MO)), (110, 142, (MO, CT, RT, CT)), (40, 73, (RT, RT, MO, CT)), (100, 73, (CT, RT, CT, MO)), (28, 46, (MO, RT, MO, RT)), (70, 62, (RT, CT, MO, RT, CT))],
     AXE: [(122, 160, (TF, RD, TF, SH)), (100, 118, (RD, TF, SH, RD)), (34, 132, (SH, TF, RD, TF)), (82, 86, (RD, RD, TF, SH)), (114, 52, (TF, SH, RD, SH)), (30, 90, (SH, RD, SH, TF)), (60, 58, (TF, RD, SH, TF, RD))],
-    DROP: [(75, 161, (RP, FL, RP, GU)), (30, 150, (FL, GU, RP, FL)), (120, 150, (GU, RP, FL, RP)), (28, 122, (RP, RP, GU, FL)), (122, 122, (FL, FL, RP, GU)), (75, 98, (GU, RP, GU, RP)), (60, 82, (RP, GU, FL, RP, GU))],
+    DROP: [(34, 150, (GU, RP, GU, FL)), (28, 104, (RP, GU, FL, RP)), (76, 120, (FL, GU, RP, GU)), (122, 118, (RP, RP, GU, FL)), (96, 86, (GU, FL, RP, FL)), (44, 66, (FL, RP, FL, GU)), (74, 42, (GU, RP, FL, GU, RP))],
 }
 SHADES = {KETTLE: .14, BROLLY: .14, YOLK: .1, WRONG: .2, WISH: .16, LATCH: .16, AXE: .16, DROP: .14}

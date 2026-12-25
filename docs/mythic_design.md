@@ -25,7 +25,7 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | Dungeon | What opens | The wing | Its two bosses |
 |---|---|---|---|
 | Ragefire Chasm | a rockslide's been pushed out from the other side | The Drained Lake, a lake of fire that's been let out like a bath | Old Scald, Who Kept It Warm; What Was Asleep on the Bottom |
-| Wailing Caverns | the roots let go | The Waking Side, an open eye where everybody's having the day that they dreamt | The Thousandth Sheep; The Dream With Nobody In It |
+| Wailing Caverns | the roots let go | The Waking Side, an open eye where everybody's having the day that they dreamt | The Stag Naralex Dreamed; The Dream With Nobody In It |
 | Shadowfang Keep | the cellar door | The Howling Cellar, a bottle on its side with a table laid for thirteen | The Cellarman, Who Only Sniffs; The Thirteenth Guest |
 | Blackfathom Deeps | the water goes out of a stair | The Dry Side, five aisles that meet at a well | The Last of the Tide; The One Holding Its Breath |
 | The Meridian Athenaeum | a bookcase swings | Late Returns, an open book | Miss Ondine Fell, the Late Desk; The Longest Overdue |
@@ -56,7 +56,7 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Oubliette | a door you'd forgotten | The Tip of the Tongue, a question mark | The One Whose Name They Took; What Kept the Names |
 | Dire Maul: The Capital Gardens | a gap in the hedge | The Topiary, a swan | The Gardener, Who Kept Clipping; What the Garden Wanted to Be |
 | Khaz Varun | the back wall of the mountain | The Cradle | The Last of the Singing; What They Were Singing To |
-| The Drover's Boot | a plug of wool | The Other Sock | The Needle, Who Gave Up; The Smell, All Grown Up |
+| The Drover's Rest | a plug of wool | The Other Sock | The Last Dog He Had; What Was Calling Like a Calf |
 | Scarlet Monastery: Armory | the door to the top shelf | The Empty Helm, a great helm from the front | The Squire of the Vault; The Armor That Wears Them |
 | The Slipways | a plate in the deck | The Anchor That Went Up | The Shipwright Who Struck Her Off; The Ship They Never Launched |
 | Maraudon: The Wicked Grotto | the end of a barrel | The Last Vintage, a bunch of grapes | The Keeper of the Cellar; What the Wine Remembers |
@@ -64,17 +64,17 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Mother Vein | a wall that says 'Don't Knock' | The Other Miner, a pick | The Canary, Still Singing; The One Digging the Other Way |
 | The Exclusion Zone | a door that isn't on the plans | The Fourth Reactor, the sign on its own door | The Night Shift, Clocking On; Half a Life |
 | Hearthglen | a chapel gate on the latch | The Vigil, a candle | The Verger, Who Snuffs Them; The Light They Left On |
-| The House That Stayed | the kettle's been moved off the hob | The Good Kettle | The Hob, On All Winter; The Whistle, Building Up to It |
-| The Office of Tomorrow's Weather | somebody's opened one indoors | The Umbrella Stand | The Doorman, Dripping; The Storm They Filed Away |
-| The Clutch | the sixth egg | Sunny Side, a frying pan | The Short-Order Cook; What Would Have Been the Fifth |
+| The House That Stayed | the kettle's been moved off the hob | The Good Kettle | The Fire She Left Lit; What's Come Up Under the House |
+| The Weather House | somebody's opened one indoors | The Umbrella Stand | The Keeper of the Vault; The Storm They Locked Up |
+| The Clutch | the sixth egg | Sunny Side, a frying pan | The Egg-Eater; What Would Have Been the Fifth |
 | Jaedenar | a circle in red | The One They Got Wrong, a summoning star with six points | The Apprentice Who Drew It; The One Who Came Instead |
 | The Marrow Shaft | a bone that's been picked clean | The Wishbone | The Eldest of the Gnawers; The Light in the Marrow |
 | Stratholme: Service Entrance | a key under the mat | The Latchkey | The Lodger on the Stair; The Landlady of Stratholme |
 | Grom's Rest | the hole that the axe made | Where It Landed, an axe in the ground | The Pilgrim Who Stayed; The Blow That's Still Falling |
-| The First Cup | the lip of the cup | The Last Drop, and its ripple | The Toastmaster, Glass Raised; The Last Drop, Hanging On |
-| The Sleeping Cat | the tuft that she's been lying on | The Ball of Wool | The Kitten She Was; The Knot, Pulled Tight |
-| The Dandelion | a gap in the clover | The Fourth Leaf, a clover | The Ladybird, Counting Them; Your Luck, Running Out |
-| The Big One | a line that goes straight down | The Hook | The Angler, Who'll Tell You; The One He Nearly Had |
+| The First Spring | the lip of the cup | The Last Drop, and its ripple | The Last Priest of the Pouring; The Thirst Under the Hill |
+| The Great Cat's Den | the tuft that she's been lying on | The Ball of Wool | The Wildcat in the Wall; The Rat King, Tied by the Tails |
+| The Unanswered | a gap in the clover | The Fourth Leaf, a clover | The Lamplighter Who Went Down; The First Thing Anybody Wanted |
+| The Big One | a line that goes straight down | The Hook | The Wrecker With the Lamp; What the Fleet Was Running From |
 | Gurbashi Arena | the gate that the winner goes out by | The Winner's Cup | The Pit-Master, Who Buried Them; Every Fight He Ever Won |
 | The Bloodsail Raider | the wheelhouse | The Wheel | The Boy Who Went Down With Her; Her First Captain, Still at the Helm |
 | Mazthoril | the bottom of the heap | The Crown | The Thief Who Came Back for More; The King Under the Hoard |

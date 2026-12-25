@@ -25,7 +25,7 @@ START = {CLUTCH: (75, 177), BELL: (60, 119)}
 OUTSIDE = {CLUTCH: (104, 68), BELL: (152, 68)}
 FAST = (75, 2)
 DESC = {
-    CLUTCH: "It's warm in here, and the light comes through the walls, all gold. Something very big is asking for its dinner.",
+    CLUTCH: "It's a nest, and somebody's been building it for eleven years. There are walls to it now, and halls, and it's all been woven out of branches as thick as your leg. It's warm in here. Something very big is asking for its dinner.",
     BELL: "It's one long note, and it's so low that you feel it in your teeth. The rope goes up, and there's something sitting on the end of it.",
 }
 CS, SK, DW = "caelora/ground/cs_", "sky/ground/", "deadwind/ground/dw_"
@@ -35,21 +35,19 @@ PLANS = {}
 PLANS[CLUTCH] = dict(
     seed=1911,
     rooms={
-        "The Bottom of the Egg": room(poly((52, 178), (98, 178), (122, 152), (130, 118), (128, 96), (112, 86), (98, 96), (84, 85), (66, 96), (52, 86), (38, 96), (22, 90), (20, 118), (28, 152)), "shell", edge=_NEST),
-        "The Top of the Egg": room(poly((24, 74), (38, 82), (52, 70), (66, 82), (84, 69), (98, 82), (112, 70), (126, 78), (116, 42), (96, 16), (75, 9), (54, 16), (34, 42)), "shell", edge=_NEST),
-        "The Way Over": room(rect(70, 60, 80, 104, 2), "plank", **_bare), "The Larder": room(lobes((14, 156, 12, 13)), "straw", edge=[("ip_grain_sacks", 3), ("ip_crates_sacks", 3), ("wt_seed_pod", 4)]),
-        "The Rolling Room": room(lobes((136, 156, 12, 13)), "straw", edge=[("den_eggshell_pile", 3), ("sf_egg_cluster", 3)]), "_yolk": room(lobes((75, 122, 30, 21)), "yolk", **_bare), "_nest": room(lobes((75, 34, 24, 16)), "nest", **_bare),
-        "_c1": room(lobes((10, 60, 7, 7)), "straw", **_bare), "_c2": room(lobes((140, 60, 7, 7)), "straw", **_bare),
+        "The Woven Gate": room(lobes((75, 164, 22, 14)), "straw", edge=_NEST), "The Larder": room(lobes((22, 142, 16, 14)), "straw", edge=[("ip_grain_sacks", 3), ("ip_crates_sacks", 3), ("wt_seed_pod", 4)]), "The Rolling Room": room(poly((110, 124), (136, 118), (146, 134), (138, 160), (116, 158), (106, 142)), "plank", edge=[("den_eggshell_pile", 3), ("sf_egg_cluster", 3)]),
+        "The Cold Nest": room(lobes((58, 100, 32, 21)), "nest", edge=_NEST), "_cold": room(lobes((58, 102, 18, 11)), "shell", **_bare), "The Ledge": room(poly((100, 62), (130, 48), (146, 58), (142, 82), (116, 92), (98, 82)), "plank", edge=[("cs_bird_nest", 4)]),
+        "The High Nest": room(poly((28, 22), (52, 10), (94, 10), (112, 26), (102, 48), (66, 56), (34, 46)), "nest", edge=_NEST), "_warm": room(lobes((70, 32, 22, 13)), "straw", **_bare),
     },
-    links=[([(30, 152), (16, 156)], 8, "straw"), ([(120, 152), (134, 156)], 8, "straw"), ([(34, 58), (12, 60)], 5, "straw"), ([(116, 58), (138, 60)], 5, "straw"), ([(75, 14), (75, 2)], 6, "shell")],
-    pools=[(54, 112, 5, 3, 0), (96, 134, 5, 3, 0)], water=(SK + "sk_gold_sap", .8, SK + "sk_gold_sap", 1.0), solid_pools=0.75, more_doors=[FAST],
-    floors={"shell": (SK + "sk_white_stone", .92), "yolk": ("worldtree/ground/wt_sap_pool", .62), "straw": (CS + "roost_straw", .8), "plank": (CS + "platform_planks", .85), "nest": (SK + "vy_nest_floor", .95)},
-    walls={"wall": (SK + "sk_gold_sandstone", .5)}, glows=[("yolk", (255, 200, 90), 5.0, .26), ("nest", (255, 220, 160), 3.0, .1)],
-    bosses=[(75, 156, "The Weaver, Who Never Finishes"), (14, 156, "Auntie Magpie"), (136, 156, "Somebody Else's Egg"), (75, 116, "What Was Going to Be a Bird"), (75, 34, "The Cuckoo, Who's Been Fed")],
-    heroic_bosses=[(100, 56, "The One That Jumped")], final="The Cuckoo, Who's Been Fed",
-    dressing=[*each(6, ("wt_wyvern_nest", 40, 128), ("wt_wyvern_nest", 110, 112)), *each(5, ("sf_egg_cluster", 34, 106), ("st_harpy_nest", 116, 134), ("den_eggshell_pile", 44, 100), ("den_eggshell_pile", 102, 102)), *ring(("ip_grain_sacks", "ip_crates_sacks", "wt_seed_pod"), 4, 75, 34, 27, 19, (0, 40, 140, 180, 220, 320)),
-              *each(4, ("den_eggshell_pile", 60, 62), ("den_eggshell_pile", 92, 60), ("gs_lantern_post", 66, 100), ("gs_lantern_post", 84, 100), ("cs_bird_nest", 46, 160), ("cs_bird_nest", 104, 162)), *each(3, ("ip_trunk", 8, 150), ("ip_chest_small", 18, 148), ("ip_music_box", 8, 162))],
-    bits=[], chests=[(8, 60), (142, 60), (4, 158), (146, 160)],
+    links=[([(75, 168), (75, 181)], 13, "straw"), ([(62, 160), (42, 152), (30, 146)], 11, "straw"), ([(90, 158), (104, 148), (118, 142)], 11, "plank"), ([(26, 132), (34, 118), (44, 108)], 11, "straw"), ([(116, 128), (102, 112), (82, 104)], 11, "straw"), ([(84, 92), (98, 84), (112, 76)], 11, "plank"), ([(114, 58), (106, 48), (92, 38)], 13, "plank"), ([(75, 16), (75, 2)], 6, "straw")],
+    pools=[], more_doors=[FAST],
+    floors={"shell": (SK + "sk_white_stone", .74), "straw": (CS + "roost_straw", .8), "plank": (CS + "platform_planks", .8), "nest": (SK + "vy_nest_floor", .86)},
+    walls={"wall": (SK + "vy_nest_floor", .34)}, glows=[("shell", (255, 236, 200), 3.0, .12)],
+    bosses=[(75, 158, "The Weaver, Who Never Finishes"), (22, 140, "Auntie Magpie"), (126, 138, "Somebody Else's Egg"), (58, 98, "What Was Going to Be a Bird"), (68, 30, "The Cuckoo, Who's Been Fed")],
+    heroic_bosses=[(124, 70, "The One That Jumped")], final="The Cuckoo, Who's Been Fed",
+    dressing=[*each(6, ("wt_wyvern_nest", 40, 92), ("wt_wyvern_nest", 78, 112)), *each(5, ("sf_egg_cluster", 34, 104), ("st_harpy_nest", 92, 168), ("den_eggshell_pile", 72, 88)), *ring(("ip_grain_sacks", "ip_crates_sacks", "wt_seed_pod"), 4, 70, 32, 26, 16, (20, 160, 200, 240, 300, 340)),
+              *each(4, ("den_eggshell_pile", 134, 58), ("den_eggshell_pile", 112, 84), ("gs_lantern_post", 62, 170), ("gs_lantern_post", 88, 170)), *each(3, ("ip_trunk", 14, 136), ("ip_chest_small", 28, 132), ("ip_music_box", 14, 148))],
+    bits=[], chests=[(138, 54), (34, 28), (14, 142), (138, 154)],
 )
 PLANS[BELL] = dict(
     seed=1912,
@@ -65,8 +63,7 @@ PLANS[BELL] = dict(
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 FB, NW, ET, YD, GA = "Fledgling With a Big Mouth", "Nest-Weaver", "Egg-Tipper", "Dribble of Yolk", "Magpie on Commission"
-TRASH = {CLUTCH: [(62, 168, 15, (NW, NW, FB, ET)), (92, 166, 15, (FB, ET, NW, FB)), (42, 146, 15, (ET, NW, ET, FB)), (108, 146, 15, (ET, ET, NW, FB)), (26, 154, 16, (GA, GA, GA, ET)), (124, 154, 16, (ET, NW, ET, ET)), (36, 116, 16, (YD, YD, FB, NW)),
-                  (114, 122, 16, (YD, FB, YD, ET)), (75, 98, 17, (YD, YD, NW, FB)), (75, 66, 17, (FB, FB, GA, ET)), (46, 56, 17, (FB, GA, FB, NW)), (104, 40, 18, (FB, FB, ET, FB)), (48, 32, 18, (FB, NW, FB, GA))]}
+TRASH = {CLUTCH: [(66, 168, 15, (NW, NW, FB, ET)), (86, 160, 15, (FB, ET, NW, FB)), (36, 146, 15, (ET, NW, ET, FB)), (108, 146, 15, (ET, ET, NW, FB)), (18, 150, 16, (GA, GA, GA, ET)), (130, 152, 16, (ET, NW, ET, ET)), (36, 110, 16, (YD, YD, FB, NW)), (80, 104, 16, (YD, FB, YD, ET)), (58, 86, 17, (YD, YD, NW, FB)), (108, 78, 17, (FB, FB, GA, ET)), (134, 74, 17, (FB, GA, FB, NW)), (104, 46, 18, (FB, FB, ET, FB)), (48, 36, 18, (FB, NW, FB, GA))]}
 
 
 def packs(name):

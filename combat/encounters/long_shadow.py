@@ -3,7 +3,7 @@ The Long Shadow's bosses: the Drover's Boot (29-31), the Dropped Crook and the C
 
 (ordinary, heroic) pairs. What each asks of a group:
   Cobb                  Nails You Down, a blow for the tank (defend); Blacking, a slow on the healer (dispel the magic). Heroic: One More Pair of Hands, kobolds
-  The Stone in the Shoe Rolls Underfoot, a row (brace); Rubbed Raw, stacks on the back row (dispel the poison). Heroic: Won't Budge, a wall
+  The Stone From His Boot Rolls Underfoot, a row (brace); Rubbed Raw, stacks on the back row (dispel the poison). Heroic: Won't Budge, a wall
   The Tongue            And Another Thing Entirely, a cast (interrupt it); Talked to a Standstill, somebody's held (burst them free). Heroic: Puts Words in Your Mouth, steals a buff
   The Long Shadow       One Hand Comes Down, a soak (share it); Stands on Yours, somebody's held by their own shadow (burst them free); below 45% scraps of shadow (kill them) and it's
                         nearly on its feet. Heroic: Out Like a Light, a curse that goes off (dispel it)
@@ -15,7 +15,7 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("Cobb, Who Lives in the Toe")
+@boss("Cobb, Who's Mending the Harness")
 class Cobb(Patterned):
     KIT = (1.0, 1.2)
     MECHS = [M("blow", "Nails You Down", at="tank", every=(5, 4), first=3, turns=2, power=(0.8, 2.2), spill=(0.2, 0.45)),
@@ -23,7 +23,7 @@ class Cobb(Patterned):
              M("summon", "One More Pair of Hands", heroic=True, every=(0, 7), first=4, creature="Kobold With a Tack", count=(0, 2), hp=(0, 0.05), damage=(0, 0.5))]
 
 
-@boss("The Stone in the Shoe")
+@boss("The Stone From His Boot")
 class StoneInTheShoe(Patterned):
     KIT = (0.9, 0.95)
     MECHS = [M("row", "Rolls Underfoot", every=(5, 4), first=2, turns=2, power=(0.36, 1.1), school="physical"),
@@ -31,7 +31,7 @@ class StoneInTheShoe(Patterned):
              M("wall", "Won't Budge", heroic=True, every=(0, 6), first=5, power=(0, -0.6), turns=2, thorns=(0, 0.25))]
 
 
-@boss("The Tongue, Which Won't Stop")
+@boss("The Echo, Which Won't Stop")
 class Tongue(Patterned):
     KIT = (0.9, 0.95)
     MECHS = [M("cast", "And Another Thing Entirely", every=(6, 4), first=2, window=2, power=(0.24, 0.85), school="shadow", punish=(2, 9)),

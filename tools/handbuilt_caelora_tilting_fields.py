@@ -227,7 +227,7 @@ CROPS = {
     "poppy":      "frontier_town/roads/cover_poppies",
     "marigold":   "frontier_town/roads/cover_marigolds",
     "cornflower": "frontier_town/roads/cover_cornflowers",
-    "dandelion":  "frontier_town/roads/cover_dandelions",
+    "unanswered":  "frontier_town/roads/cover_dandelions",
     "lavender":   "caelora/ground/cs_lavender_heather",
     "wheat":      "caelora/ground/cs_gold_grassland",
     "stubble":    "plaguelands/ground/pl_wheat_stubble",

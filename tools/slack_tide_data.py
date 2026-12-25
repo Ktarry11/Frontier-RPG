@@ -11,7 +11,7 @@ from tools import handbuilt_home_slack_tide as TW
 
 KEY, PREFIX = "slack_tide", "slk"
 TIDE, HEAD = "The Slack Tide", "The Thunderhead"
-OFFICE, PUDDLE, STILL = "The Office of Tomorrow's Weather", "The Puddle", "The Still Middle"
+OFFICE, PUDDLE, STILL = "The Weather House", "The Puddle", "The Still Middle"
 PARENT, DEEPS = HEAD, "handbuilt_home_slack_tide_deeps"
 PARENTS = {PUDDLE: TIDE}
 OPEN = {TIDE: "handbuilt_home_slack_tide", HEAD: "handbuilt_home_thunderhead"}
@@ -52,9 +52,9 @@ ROSTER = {
     "Apology Slip": _m("beast_fast", 44, 46, "cs_quillwing", "beast", "physical", ["Paper Edge", "We Regret", "Flutters in Your Face"], OFFICE),
     "Scattered Showers": _m("elemental_caster", 44, 44, "cs_water_wisp", "boss", "frost", ["Here", "And Over There", "Not Where You Were Looking"], OFFICE, 2.4),
     "The Cold Front": _m("humanoid_warrior", 45, 45, "rl_rime_king", "boss", "physical", ["Shoulder, Very Cold", "Moves In From the West", "Doesn't Take His Coat Off"], OFFICE, 2.5),
-    "The Man Who Said It Wouldn't Rain": _m("humanoid_caster", 45, 45, "ae_sage", "boss", "holy", ["Pointer", "As You Can See Here", "Taps the Map"], OFFICE, 2.5),
+    "The Forecaster, Who's Never Wrong": _m("humanoid_caster", 45, 45, "ae_sage", "boss", "holy", ["Pointer", "As You Can See Here", "Taps the Map"], OFFICE, 2.5),
     "Director Fayre, Who Only Does Fine": _m("humanoid_caster", 46, 46, "cs_ring_matron", "boss", "holy", ["Lovely Warm Hand", "Now, Now", "Let's Look on the Bright Side"], OFFICE, 2.7),
-    "Red Sky in the Morning": _m("elemental_bruiser", 46, 46, "di_firesworn_guard", "boss", "fire", ["First Light", "Shepherd's Warning", "All the Way Across"], OFFICE, 2.6),
+    "Red Sky in the Morning": _m("elemental_bruiser", 46, 46, "di_firesworn_guard", "boss", "fire", ["First Light", "Red All Over", "All the Way Across"], OFFICE, 2.6),
     # ---------------------------------------------------------------- the caves
     "Puddle-Jumper": _m("beast_fast", 42, 43, "cs_glow_toad", "beast", "nature", ["Splash", "Lands on Your Foot", "Splash Again"], PUDDLE),
     "Last Wisp of the Tide": _m("elemental_caster", 42, 44, "sk_fading_wisp", "caster", "frost", ["Damp Hand", "Thins Out", "Hangs On to You"], PUDDLE),
@@ -63,7 +63,7 @@ ROSTER = {
     "Outer Wind": _m("elemental_bruiser", 44, 46, "elemental_air_2", "bruiser", "nature", ["Whole Roof Tile", "Leans on You", "Never Lets Up"], STILL),
     "Perfectly Calm": _m("elemental_caster", 46, 46, "cv_last_wind", "boss", "nature", ["Breathes Out", "Not a Leaf Stirs", "Tidies Your Hair"], STILL, 2.5),
 }
-HEAVY = {"Scattered Showers": "Heavy at Times", "The Cold Front": "Sits Down on the Whole Valley", "The Man Who Said It Wouldn't Rain": "Turns Over the Chart", "Director Fayre, Who Only Does Fine": "Not Another Word About It", "Red Sky in the Morning": "Sets Light to the Horizon",
+HEAVY = {"Scattered Showers": "Heavy at Times", "The Cold Front": "Sits Down on the Whole Valley", "The Forecaster, Who's Never Wrong": "Turns Over the Chart", "Director Fayre, Who Only Does Fine": "Not Another Word About It", "Red Sky in the Morning": "Sets Light to the Horizon",
          "The Last Bit of the Tide": "Comes In All at Once", "Perfectly Calm": "And Then It Isn't"}
 HEROIC_ONLY = ("Red Sky in the Morning",)
 TABLES = {
@@ -94,19 +94,19 @@ POOLS = {
     "Warden-Captain Solace Bright": [("Solace's Shining Breastplate", "chest", "of the Champion", _a("plate"), S), ("Regulation Parasol", "two_hand", "of the Tiger", _w("polearm"), A), ("Dress Whites, Dazzling", "legs", "of the Defender", _a("plate"), S), ("Tinted Eyeglass", "neck", "of the Monkey", None, A)],
     "Scattered Showers": [("Umbrella Stand Shield", "off_hand", "of the Eagle", _w("shield"), X), ("Squelching Slippers", "feet", "of the Invoker", _a("cloth"), I), ("Drip-Catcher's Gloves", "hands", "of the Hunt", _a("mail"), A), ("Puddle in a Ring", "ring", "of the Restorer", None, H)],
     "The Cold Front": [("Icicle Off the North Side", "main_hand", "of the Champion", _w("sword_1h"), S), ("Greatcoat of the First Frost", "back", "of the Defender", _a("cloth"), S), ("Cold-Shoulder Plates", "shoulder", "of the Champion", _a("plate"), S), ("Mittens of the West Wind", "hands", "of the Monkey", _a("leather"), A)],
-    "The Man Who Said It Wouldn't Rain": [("Pointer of Total Confidence", "ranged", "of the Sorcerer", _w("wand"), I), ("Map of Somewhere Sunny", "off_hand", "of the Invoker", _w("tome"), I), ("Hat He Didn't Think He'd Need", "head", "of the Prophet", _a("cloth"), H), ("Wet Trousers of the Expert", "legs", "of the Hunt", _a("mail"), A)],
+    "The Forecaster, Who's Never Wrong": [("Pointer of Total Confidence", "ranged", "of the Sorcerer", _w("wand"), I), ("Map of Somewhere Sunny", "off_hand", "of the Invoker", _w("tome"), I), ("Hat He Didn't Think He'd Need", "head", "of the Prophet", _a("cloth"), H), ("Wet Trousers of the Expert", "legs", "of the Hunt", _a("mail"), A)],
     "Director Fayre, Who Only Does Fine": [("Fayre's Sunday Gown", "chest", "of the Sorcerer", _a("cloth"), I), ("Lovely Day Mace", "main_hand", "of the Restorer", _w("mace_1h"), H), ("Smile That Won't Come Off", "head", "of the Tiger", _a("leather"), A), ("Director's Gilt Greaves", "legs", "of the Eagle", _a("plate"), X)],
     "Red Sky in the Morning": [("Shepherd's Warning", "two_hand", "of the Champion", _w("axe_2h"), S), ("Horizon, Folded", "back", "of the Invoker", _a("cloth"), I), ("Dawn-Struck Hauberk", "chest", "of the Hunt", _a("mail"), A), ("Ember of the Early Shift", "neck", "of the Prophet", None, H)],
     "The Last Bit of the Tide": [("Cloud You Can Wear", "chest", "of the Restorer", _a("cloth"), H), ("Something It Found on the Beach", "ring", "of the Champion", None, S), ("Wading Boots of the Ebb", "feet", "of the Defender", _a("plate"), S), ("Longshore Bow", "ranged", "of the Tiger", _w("bow"), A)],
     "Perfectly Calm": [("Quiet Blade", "main_hand", "of the Monkey", _w("sword_1h"), A), ("Unruffled Cowl", "head", "of the Sorcerer", _a("cloth"), I), ("Deckchair, Collapsed", "off_hand", "of the Defender", _w("shield"), S), ("Bracers With Not a Hair Out of Place", "wrist", "of the Eagle", _a("mail"), Y)],
 }
 LORE = {
-    OFFICE: "People think that it's a forecast, but it's an order. Somebody up here writes 'Tomorrow: Rain' on a card, and hangs it out of the window, and the sky does what it's told. It's worked that way since before there was anybody to get wet.",
+    OFFICE: "People think that it's a forecast, but it's an order. The giants built this house, up in the cloud, before there was anybody to get wet. Somebody writes 'Tomorrow: Rain' on a card, and hangs it out of the window, and the sky does what it's told. It's always worked that way.",
     PUDDLE: "When the tide went out, one bit of it didn't get away in time. It ran in here, and it's got its back to the wall. It's been here for nine days, and it's getting smaller, and it thinks that everybody's come to drink it.",
     STILL: "A storm's got to have a middle, and nothing's allowed to happen in it. The rest of the wind goes round and round the outside and never gets a rest. They've put a chair in. Nobody's ever been brave enough to sit down.",
     "Scattered Showers": "They aren't one thing. They're about nine things, and none of them can agree where to be. They were told to wait in this room until they were wanted. They've been over every inch of it, one corner at a time.",
     "The Cold Front": "He was due on the Tuesday, and he'd packed. He's sat out here in his coat with his bag on his knees for nine days, and every morning a nice young woman comes and tells him that it won't be today. He's started to take it personally.",
-    "The Man Who Said It Wouldn't Rain": "He's never been wrong. He used to be wrong about a third of the time, and he was good at it, and people brought him cakes. Now whatever he says is what happens. He's got no idea any more what the weather would've done if he'd left it alone.",
+    "The Forecaster, Who's Never Wrong": "He's never been wrong. He used to be wrong about a third of the time, and he was good at it, and people brought him cakes. Now whatever he says is what happens. He's got no idea any more what the weather would've done if he'd left it alone.",
     "Director Fayre, Who Only Does Fine": "On her first day she opened the letters. There was one from a girl whose wedding got rained on. She cried for an hour, and then she got out her pen, and she promised herself that nobody would ever have to write a letter like that again.",
     "Red Sky in the Morning": "There's one card that they keep in a glass box, and it only ever says the one thing. It's to go up when it's already too late. It's been trying to get somebody's attention for a week.",
     "The Last Bit of the Tide": "It's got a boot, and two oars, and a bell, and a very small shoe. It was going to put them all on the beach, the way that it always does. Then the rest of it went away. It's kept hold of them. It doesn't know what else to do.",

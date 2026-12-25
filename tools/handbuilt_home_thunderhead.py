@@ -9,7 +9,7 @@ bottom. You're walking about on it. There's nine days of bad weather in here, an
     The Long Shelf ....... the top left (44,38)       The Forecourt ........ the top middle (108,36): the Office of Tomorrow's Weather       The Leading Edge ..... the top right (180,38): out to the Drydock Reach
 
 HARD CONTRACTS (world/homebrew_zones.py)
-  (14, 164) <-> The Slack Tide   (212, 34) <-> The Drydock Reach   (108, 18) <-> The Office of Tomorrow's Weather   (108, 92) <-> The Still Middle
+  (14, 164) <-> The Slack Tide   (212, 34) <-> The Drydock Reach   (108, 18) <-> The Weather House   (108, 92) <-> The Still Middle
 """
 from tools import slacktide_kit as D
 from tools.slacktide_kit import K
@@ -18,7 +18,7 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/slack_tide/baked_storm"
 NAME, REGION = "The Thunderhead", D.REGION
 W, H = 224, 208
-TIDE, OFFICE, STILL = "The Slack Tide", "The Office of Tomorrow's Weather", "The Still Middle"
+TIDE, OFFICE, STILL = "The Slack Tide", "The Weather House", "The Still Middle"
 DOORS = {(14, 164): (TIDE, (21, 165)), (212, 34): ("The Drydock Reach", (205, 35)), (108, 18): (OFFICE, (108, 25)), (108, 92): (STILL, (108, 99))}
 CAVES = {(14, 164): ("ent_gate_rope_bridge", 7, 7), (212, 34): ("ent_gate_rope_bridge", 7, 7), (108, 18): ("ent_gate_ae_marble_arch", 10, 10), (108, 92): ("ent_gate_basalt_storm", 9, 9)}
 START = (21, 165)

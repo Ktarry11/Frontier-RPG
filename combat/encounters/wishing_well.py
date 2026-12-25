@@ -15,7 +15,7 @@ from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
 
 
-@boss("What They Had Instead of a Pony")
+@boss("The Pony That Got Too Big")
 class InsteadOfAPony(Patterned):
     KIT = (0.9, 1.1)
     MECHS = [M("blow", "Wants to Be Picked Up", at="tank", every=(6, 4), first=3, turns=2, power=(0.8, 2.2), spill=(0.1, 0.4)),
@@ -51,7 +51,7 @@ class NoPenny(Patterned):
              M("absorb", "Nobody Would Say", heroic=True, every=(0, 7), first=5, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.42), school="arcane")]
 
 
-@boss("The Breath That Blew It")
+@boss("The Last Breath Somebody Wished On")
 class TheBreath(Patterned):
     KIT = (0.85, 0.95)
     MECHS = [M("soak", "One Big Puff", every=(6, 5), first=2, turns=2, power=(1.1, 1.7), school="nature"),

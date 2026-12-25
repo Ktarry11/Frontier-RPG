@@ -566,7 +566,7 @@
           "icon_id": "gear_inv_weapon_bow_02",
           "weapon_damage_min": 46,
           "weapon_damage_max": 62,
-          "attack_speed": 2.8,
+          "attack_speed": 2.6,
           "block_value": 0
         },
         {
@@ -821,7 +821,7 @@
       "zone": "standing_sea",
       "level_min": 37,
       "level_max": 39,
-      "description": "I've been drawing it, while you were in there. I walked all round the outside, and I marked where it's hollow. It goes in, and there's a bowl, and there's a long bend that goes right up and over. I've drawn it three times, because I thought I'd got it wrong. I'm not going to tell you what it looks like. I'll only say that if you stood in the middle of it and whispered, then I think you'd be heard. There's an Undertow. It's the bit that only wants to pull you under. All seas have got one, and you'll have to get past it. And then there's the Big One, right in the middle, and I don't know what you do about that. Get its attention, I suppose.",
+      "description": "I've been drawing it, while you were in there. I walked all round the outside, and I marked where it's hollow. It goes in, and there's a deck, and there's a long bend that goes right up and over, and it comes down again in the middle. There's no sound in the middle. I put my hand flat on the outside of it, and I could feel it paying attention. I think that if you stood in there and whispered, then you'd be heard. There's an Undertow. It's the bit that only wants to pull you under. All seas have got one, and you'll have to get past it. And then there's the Big One, right in the middle, and I don't know what you do about that. Get its attention, I suppose.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -837,7 +837,7 @@
         }
       ],
       "accept_text": "Don't shout in there. I mean it. I'd hate to think what it'd be like if you shouted.",
-      "turn_in_text": "It stopped the moment you did? It just hung there and waited?\n\nIt could've drowned you. It's got the whole sea in it. That was only a flap of the hand, like you'd do if somebody was talking through the good bit.\n\nIt's an ear. I'll say it now. We've been living on the outside of an ear. I think that somebody had better go and tell that old woman who she's been playing to.",
+      "turn_in_text": "It stopped the moment you did? It just hung there and waited?\n\nIt could've drowned you. It's got the whole sea in it. That was only a flap of the hand, like you'd do if somebody was talking through the good bit.\n\nIt's been listening. I'll say it now. It's not been waiting to fall on us at all, it's been *listening*. I think that somebody had better go and tell that old woman who she's been playing to.",
       "next_quest_id": "wav_what_it_wants",
       "requires_quests": [
         "wav_one_arm_up"
@@ -846,7 +846,7 @@
       "reward_gold": 12155,
       "unique_item_defs": [
         {
-          "name": "Ear-Finder's Handguards",
+          "name": "Deep-Looker's Handguards",
           "slot": "hands",
           "item_level": 41,
           "rarity": "rare",
@@ -854,37 +854,37 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6
+            "strength": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 15,
-            "crit_chance_physical": 6
+            "attack_power": 19
           },
           "armor_value": 223,
           "required_level": 37,
           "sell_price": 5465,
-          "identity": "strength_crit",
-          "icon_id": "gear_inv_gauntlets_05"
+          "identity": "strength",
+          "icon_id": "gear_inv_gauntlets_02"
         },
         {
-          "name": "Ear-Finder's Rifle",
+          "name": "Deep-Looker's Rifle",
           "slot": "ranged",
           "item_level": 41,
           "rarity": "rare",
           "armor_type": null,
           "weapon_type": "gun",
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 5
+            "agility": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 14,
-            "hit_rating": 5
+            "attack_power": 16
           },
           "armor_value": 0,
           "required_level": 37,
           "sell_price": 6726,
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_weapon_rifle_07",
           "weapon_damage_min": 63,
           "weapon_damage_max": 85,
@@ -892,7 +892,7 @@
           "block_value": 0
         },
         {
-          "name": "Ear-Finder's Hood",
+          "name": "Deep-Looker's Hood",
           "slot": "head",
           "item_level": 41,
           "rarity": "rare",
@@ -909,7 +909,7 @@
           "required_level": 37,
           "sell_price": 6726,
           "identity": "shadow",
-          "icon_id": "gear_inv_helmet_06"
+          "icon_id": "gear_inv_helmet_37"
         }
       ],
       "gear_reward_gear_level": 41,
@@ -1249,7 +1249,7 @@
           "icon_id": "gear_inv_wand_06",
           "weapon_damage_min": 47,
           "weapon_damage_max": 64,
-          "attack_speed": 1.7,
+          "attack_speed": 1.6,
           "block_value": 0
         },
         {
@@ -1580,7 +1580,7 @@
           "icon_id": "gear_inv_weapon_crossbow_02",
           "weapon_damage_min": 45,
           "weapon_damage_max": 61,
-          "attack_speed": 2.8,
+          "attack_speed": 3.1,
           "block_value": 0
         },
         {
@@ -1934,7 +1934,7 @@
           "icon_id": "gear_inv_wand_05",
           "weapon_damage_min": 45,
           "weapon_damage_max": 61,
-          "attack_speed": 1.9,
+          "attack_speed": 1.6,
           "block_value": 0
         },
         {
@@ -2249,7 +2249,7 @@
           "icon_id": "gear_inv_weapon_bow_06",
           "weapon_damage_min": 46,
           "weapon_damage_max": 62,
-          "attack_speed": 2.8,
+          "attack_speed": 3.0,
           "block_value": 0
         },
         {
@@ -2616,7 +2616,7 @@
           "icon_id": "gear_inv_staff_04",
           "weapon_damage_min": 30,
           "weapon_damage_max": 41,
-          "attack_speed": 3.2,
+          "attack_speed": 3.0,
           "block_value": 0
         },
         {
@@ -2945,7 +2945,7 @@
           "icon_id": "gear_inv_sword_31",
           "weapon_damage_min": 55,
           "weapon_damage_max": 75,
-          "attack_speed": 2.7,
+          "attack_speed": 2.5,
           "block_value": 0
         },
         {

@@ -4,7 +4,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss, carry, deliver, gather
 
-T, U, O, C, B = "long_shadow", "old_herd", "drovers_boot", "dropped_crook", "cowbell"
+T, U, O, C, B = "long_shadow", "old_herd", "drovers_rest", "dropped_crook", "cowbell"
 (MAHALA, PAX, OSKA, INES, ZIZZLE, TOHANU, BERTIL, RUKHA, ODILE, EMEKA, AYASHA) = ("lsh_innkeeper", "lsh_shop", "lsh_smith", "lsh_hatter", "lsh_shadeseller", "lsh_keeper", "lsh_cook", "lsh_tanner", "lsh_painter", "lsh_doctor", "lsh_noon")
 WENONA, PRIYA, SARN, LEW, LIDO, BOKKA = "lsh_gate", "lsh_surveyor", "lsh_lookout", "lsh_pocket", "lsh_button", "lsh_heel"
 NODIN, CHENOA, VESH, KURUK, FITCH = "lsh_nodin", "lsh_chenoa", "lsh_vesh", "lsh_kuruk", "lsh_fitch"
@@ -17,12 +17,12 @@ FETCH_DROPS = {
     "Shade-Cutter": [("lshq_yard", "Yard of Shade", "It's rolled up and tied with string. It's cold, and it doesn't weigh anything, and it doesn't want to be rolled up.")],
     "Noon Vulture": [("lshq_lens", "Brass Eyepiece", "It's off something expensive, and it's got a beak-mark on it.")],
     "Horn-Ridge Harpy": [("lshq_plume", "Horn-Ridge Plume", "It's long, and it's grey, and there's a bit of somebody's hat stuck to it.")],
-    "Lining Moth": [("lshq_wing", "Lining Moth's Wing", "It's as big as a tea tray, and it comes off on your fingers.")],
-    "Bootblack Kobold": [("lshq_polish", "Tin of Brown Polish", "It says 'Best' on it. There's a thumb-mark in it.")],
+    "Blanket Moth": [("lshq_wing", "Blanket Moth's Wing", "It's as big as a tea tray, and it comes off on your fingers.")],
+    "Harness-Black Kobold": [("lshq_polish", "Tin of Brown Polish", "It says 'Best' on it. There's a thumb-mark in it.")],
 }
 CALLED = {"Glare Lizard": "lizards", "Noon Vulture": "vultures", "Sunstruck Hyena": "hyenas", "Scorpion on the Line": "scorpions", "Shade-Cutter": "cutters", "One of His Dogs": "dogs", "Big Noon": "Big Noon", "Snip, Who Moves the Line": "Snip", "Cow That Isn't There": "cows", "Bull That Isn't There": "bulls",
-          "Horn-Ridge Harpy": "harpies", "Herd-Thief Outrider": "herd-thieves", "Walking Cairn": "cairns", "The Bull With No Brand": "no brand", "Auntie Cutbank": "Auntie", "Bootblack Kobold": "kobolds", "Kobold With a Tack": "kobolds", "Lining Moth": "moths", "Lace Adder": "adders", "Bit of Grit": "grit", "Scrap of Shadow": "scraps",
-          "Cobb, Who Lives in the Toe": "Cobb", "The Stone in the Shoe": "stone", "The Tongue, Which Won't Stop": "tongue", "The Long Shadow, Getting Up": "shadow", "Runt of the Pack": "pack", "Grey Follower": "pack", "The Wolf He Never Caught": "wolf", "Bit of an Echo": "echoes", "Straggler": "sheep", "The Bellwether": "bellwether"}
+          "Horn-Ridge Harpy": "harpies", "Herd-Thief Outrider": "herd-thieves", "Walking Cairn": "cairns", "The Bull With No Brand": "no brand", "Auntie Cutbank": "Auntie", "Harness-Black Kobold": "kobolds", "Kobold With a Tack": "kobolds", "Blanket Moth": "moths", "Rope Adder": "adders", "Bit of Grit": "grit", "Scrap of Shadow": "scraps",
+          "Cobb, Who's Mending the Harness": "Cobb", "The Stone From His Boot": "stone", "The Echo, Which Won't Stop": "echo", "The Long Shadow, Getting Up": "shadow", "Runt of the Pack": "pack", "Grey Follower": "pack", "The Wolf He Never Caught": "wolf", "Bit of an Echo": "echoes", "Straggler": "sheep", "The Bellwether": "bellwether"}
 
 FIGHTS = {
     "lsh_round_them_up": dict(zone="The Old Herd", at=[184, 98], radius=5, level=29, waves=[["Herd-Thief Outrider", "Herd-Thief Outrider"], ["Herd-Thief Outrider", "Herd-Thief Outrider", "Herd-Thief Outrider"], ["Herd-Thief Outrider", "Herd-Thief Outrider", "Herd-Thief Outrider"]], where="the thieves' pens in the Right Ear",
@@ -92,7 +92,7 @@ QUESTS = [
       "And now he's sitting up, and he's got his hand over his eyes, and he's looking down the road. So what does he want?",
       [ask("told")],
       "There's tea, so take your time. You're allowed to be wrong, I've been wrong twice.",
-      "There's a canyon past his heels, and all of his cattle are in it. There's a boot down there as well. I saw it once. I thought that it was a hill.\n\nI want you to go to a man called Nodin Greathoof. He counts them. My family gave his family the job. Give him this from me, and tell him that I said it's time.",
+      "There's a canyon past his heels, and all of his cattle are in it. There's a cave down there as well, and it's where he slept. I saw it once. I thought that it was a quarry.\n\nI want you to go to a man called Nodin Greathoof. He counts them. My family gave his family the job. Give him this from me, and tell him that I said it's time.",
       T, nxt="lsh_its_time"),
     Q("lsh_its_time", "It's Time", AYASHA, "Longhorn", 27, 30,
       "It's a counting-stick. There's a notch on it for each of them, and there are two hundred and eleven. When my grandmother gave the herd over, she broke it down the middle, and she kept this half, and she said that we'd send it if he ever got up. I don't think that she thought we'd have to. "
@@ -115,22 +115,22 @@ QUESTS = [
       "Take some cotton for your ears. It's very loud when you're close. I've always wanted to know what it's like when you're close.",
       "He walked right past me. He's real, and he's got a cold nose! He went to the front, and he had a look round, and he shook himself. And all of them got up.\n\nCan you hear that? It's just here. It isn't over the next hill at all.\n\nNodin's crying, and he'll say that it's dust.",
       U, nxt="lsh_left_boot"),
-    Q("lsh_left_boot", "The Left Boot", NODIN, "Boot-Finder's", 29, 31,
-      "Two hundred and eleven! I'm going to have it put on my gravestone. So that's the herd seen to, and that leaves him. He's fastened to that boot. It's the only thing of his that's left, and a shadow's got to be fastened to something. There's a hole in the heel that you can get in by. I'd want to know what state it's in, and there are kobolds in there. They've got a boss called Cobb. "
-      "And if he took it off for a reason, then the reason's still going to be in there. You look for a stone. It's always a stone.",
-      [boss("Cobb, Who Lives in the Toe", O), boss("The Stone in the Shoe", O)],
-      "Mind the smell. It's been said that you get used to it, and that's not true.",
-      "It was as big as a house, and he'd walked on that for nine hundred miles?\n\nHe sat down to get it out. That's all that it was. He'd got his boot off, and he had his foot in his hand, and he'd have been swearing. And something made him get up again, and he went off with one boot on.\n\nThere's somebody who'd know. It'd have been looking right at him.",
+    Q("lsh_left_boot", "Where He Slept", NODIN, "Camp-Finder's", 29, 31,
+      "Two hundred and eleven! I'm going to have it put on my gravestone. So that's the herd seen to, and that leaves him. His shadow comes out of a cave, up at the top of the canyon. It's where he camped, and it's the last place that he stood, and a shadow's got to be fastened to something. I'd want to know what state it's in, and there are kobolds in there. They've got a boss called Cobb. "
+      "My grandfather always said that he'd stopped there to get something out of his boot. If he did, then it's still going to be in there. You look for a stone. It's always a stone.",
+      [boss("Cobb, Who's Mending the Harness", O), boss("The Stone From His Boot", O)],
+      "Mind the ropes. They aren't all ropes.",
+      "It was as big as a house, and he'd walked on that for nine hundred miles?\n\nHe sat down to get it out. That's all that it was. He'd got his boot off, and he had his foot in his hand, and he'd have been swearing. And something made him get up again, and he went off with one boot on.\n\nThere's something that'd know. It'd have heard every word.",
       U, nxt="lsh_the_whole_story"),
     Q("lsh_the_whole_story", "The Whole Story", NODIN, "Long-Listener's", 29, 31,
-      "Boots have tongues. I know how that sounds. My grandfather went in there with a lamp when he was a young man, and he came out two days later, and he'd got a beard. He said that it'd started telling him something and he hadn't liked to walk off. He never found out the end of it. He used to lie awake. "
-      "It saw what happened. It'll tell you, but you're going to have to be quite sharp with it. It gets excited, and it's as big as a barn, and it's got adders all round it that used to be laces.",
-      [boss("The Tongue, Which Won't Stop", O), kill("Lace Adder", 5, zone=O)],
-      "If it says 'to cut a long story short' then you should sit down. It doesn't mean it.",
+      "There's an echo in that cave, at the back of it, and it's a very old one. My grandfather went in there with a lamp when he was a young man, and he shouted, and what came back wasn't what he'd shouted. It was a man's voice, and it was talking to somebody. He stayed for two days. He never got to hear the end of it. He used to lie awake. "
+      "It's kept all of it. It'll tell you, but you're going to have to be quite sharp with it. It gets louder, and it brings the roof down, and it's got adders all round it that've been sleeping in his ropes.",
+      [boss("The Echo, Which Won't Stop", O), kill("Rope Adder", 5, zone=O)],
+      "Don't shout back. It only starts it off again.",
       "He'd got it off, and he was shaking it out. And there was a calf that had gone down to the river, and it was in trouble. He could hear it. So he said to his shadow, 'Wait here, I won't be a minute,' and he went.\n\nSo that's all that it was?\n\nIt'd be a big river, for him to not come back from. I suppose that the calf would have been the size of a town.\n\nI hope that he got it out.",
       U, nxt="lsh_getting_up"),
     Q("lsh_getting_up", "Getting Up", AYASHA, "One-Stitch", 30, 31,
-      "Nodin sent word. So he'd only gone back for a calf. Well, you would. I'd have gone. I'm glad that somebody's told me. Now here's the trouble. It's fastened on by one stitch, up at the top of the boot, and it's been picking at it. It wants to go and look for him. I don't blame it. But that's two hundred paces of dark with nothing to hold on to, and it's coming off in scraps already, and it'd go over Brim, and the Crossroads, and it'd go right on into the sea. "
+      "Nodin sent word. So he'd only gone back for a calf. Well, you would. I'd have gone. I'm glad that somebody's told me. Now here's the trouble. It's fastened on by one stitch, up at the mouth of that cave, and it's been picking at it. It wants to go and look for him. I don't blame it. But that's two hundred paces of dark with nothing to hold on to, and it's coming off in scraps already, and it'd go over Brim, and the Crossroads, and it'd go right on into the sea. "
       "It can't see us. It can't hear anybody who isn't him. You'll have to make the shadow sit down, and be as gentle as you can, and I know that it won't be very gentle.",
       [boss("The Long Shadow, Getting Up", O), kill("Scrap of Shadow", 4, zone=O)],
       "Stand on your own shadow if you can. It'll try to take it with it.",
@@ -153,7 +153,7 @@ QUESTS = [
       "Oh, it's heavy! It's like having somebody's coat put round you.\n\nLook, there's my hand. And there's its hand, and we're waving.\n\nI'm four feet and a bit, and I've got the biggest shadow in the world! I'm going to have to be very careful how I sit down. I'll do the mornings out by the Buttons, and I'll have it over the town by noon. Would you whistle for those dogs? I've got teeth missing.",
       T, requires_quests=["lsh_getting_up"], excludes_quests=["lsh_thatll_do"], nxt="lsh_the_good_crook"),
     Q("lsh_the_good_crook", "The Good Crook", NODIN, "Drover's Friend's", 30, 31,
-      "This was in the top of the boot, all wrapped up. It's the little one. He'd have used it for a toothpick, but it's about right for one of us. I've got two hundred and eleven head, and they've got a bellwether, and they've got a mind to travel, now that they've been told. They don't need me with a lamp. They need somebody who'll walk next to them and not hurry. "
+      "This was by the ring of his fire, all wrapped up. It's the little one. He'd have used it for a toothpick, but it's about right for one of us. I've got two hundred and eleven head, and they've got a bellwether, and they've got a mind to travel, now that they've been told. They don't need me with a lamp. They need somebody who'll walk next to them and not hurry. "
       "There's a man at the Crossroads who's called Kele Plainstrider. He says that you don't drive them, you only walk beside them. I heard him say it once, and I've thought about it for years. I'd like him to have this. Tell him that they'll be along on Thursday. Tell him to listen for the bell.",
       [deliver("lshq_crook", "Take the good crook to Drover Kele Plainstrider, at the Crossroads")],
       "He might not believe you. Just give it to him to hold, and he'll know.",
@@ -284,15 +284,15 @@ QUESTS = [
     Q("lsh_stones_on_stones", "Stones on Stones", KURUK, "Cairn-Stacker's", 28, 30,
       "When you walk past a cairn, then you put a stone on it. That's all it's for. It means, 'Somebody came this way, and they were all right.' There were nineteen of them along here, and people had been putting stones on for a thousand years. I suppose that if you tell a thing often enough that it's here, then it starts to believe you. Most of them have got up and gone for a walk. "
       "There are four that haven't. They're still sitting where they were put, and I think that they're waiting to see if anybody's coming. I can't get up there with my hip. Would you go round and put a stone on each?",
-      [steps([(74, 58, "It's a small one, all tucked in under the wall. You find a flat stone, and you put it on the top. You hear it settle, like a hen."), (98, 50, "This one's right next to the boot. Somebody's put a very big stone at the bottom of it, a very long time ago. It'd take forty people to lift. You put a small one on the top."), (126, 62, "There's a nice bit of white quartz by your foot. The cairn leans over a bit, as if it's having a look."), (170, 56, "The last one's nearly fallen down. You build it up again, and it takes you a while. You put your stone on. You feel that you ought to say something, so you say that you're all right.")],
+      [steps([(74, 58, "It's a small one, all tucked in under the wall. You find a flat stone, and you put it on the top. You hear it settle, like a hen."), (98, 50, "This one's right next to the cave. Somebody's put a very big stone at the bottom of it, a very long time ago. It'd take forty people to lift. You put a small one on the top."), (126, 62, "There's a nice bit of white quartz by your foot. The cairn leans over a bit, as if it's having a look."), (170, 56, "The last one's nearly fallen down. You build it up again, and it takes you a while. You put your stone on. You feel that you ought to say something, so you say that you're all right.")],
              "Go along the canyon from the Left Horn to the Right, and put a stone on each of the four cairns", U, wrong="You've missed one, and it's seen you go by. Start again from the Left Horn.")],
       "It wants to be a stone that you like the look of. They'll be able to tell.",
       "That's four of them, and you put one on every time. I was watching. You went back at the last one, because your first stone was a bit plain.\n\nThat's just right. That's all that anybody's ever wanted to know. Somebody came this way, and they were all right.",
       U),
     Q("lsh_good_class_of_moth", "A Good Class of Moth", FITCH, "Moth-Boxer's", 29, 31,
-      "It's wool that does it. That's the secret, it's what the boot's lined with. You take moths that've been brought up on nothing but the very finest wool, for about six hundred generations, and you get a wing on them like a church window. I went in there with my net. They took the net. They ate my waistcoat off me while I was wearing it. "
+      "It's wool that does it. That's the secret, it's what he had for blankets. You take moths that've been brought up on nothing but the very finest wool, for about six hundred generations, and you get a wing on them like a church window. I went in there with my net. They took the net. They ate my waistcoat off me while I was wearing it. "
       "I don't need the whole animal. I'm not a monster. I'd just like a few of the wings, for my book. And the kobolds have got a very good brown polish that I could use on the box.",
-      [kill("Lining Moth", 6, zone=O), fetch("lshq_wing", 4), fetch("lshq_polish", 3)],
+      [kill("Blanket Moth", 6, zone=O), fetch("lshq_wing", 4), fetch("lshq_polish", 3)],
       "I wouldn't wear anything woolen. I wouldn't wear anything that you're fond of.",
       "Would you look at that? It's got a border on it, and that's herringbone! It's turned into what it's been eating!\n\nI've been doing this for forty years, and I've always had them down as pests. I never thought to wonder if they liked it. That one's been to the best tailor in the world, every day of its life, for lunch.",
       U),

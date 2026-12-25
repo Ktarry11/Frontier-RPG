@@ -98,7 +98,7 @@ POOLS = {
     "The Eel With a Tune in Him": [("Bellows-Fold Sash", "waist", "of the Restorer", _a("cloth"), H), ("Pearl Button Ring", "ring", "of the Monkey", None, A), ("Scaled Leggings of the Bass Side", "legs", "of the Hunt", _a("mail"), A), ("Reed Knife", "main_hand", "of the Sorcerer", _w("dagger"), I)],
 }
 LORE = {
-    BIG: "They've thought for sixty years that it was a mouth. Britta Holm's walked all the way round the outside of it with a bit of chalk, and she's drawn it three times. It isn't a mouth.",
+    BIG: "They'd thought for sixty years that it was only water. Britta Holm's walked all the way round the outside of it with a bit of chalk, and she's marked where it's hollow. There are forty ships in there, and there's a way in, and there's a place right in the middle where it goes quiet.",
     DRUM: "It's as round as a plate, and the floor's stretched, and there are two sticks lying across it that are each as long as a boat. The crabs have always kept time in here. Nobody's ever liked to ask who used to.",
     BOX: "The folds of it go in and out, about once a minute. There's a row of pearl at the one end, and there's a row of buttons at the other. An eel lives in it, and he's got his own squeezebox stuck halfway down.",
     "The Shark at the Very Front": "He was ahead of it all. There was nothing in front of him but beach. He'd have been the first thing that anybody in Friday ever saw of it, and he's never got over it.",

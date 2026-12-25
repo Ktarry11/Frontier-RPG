@@ -24,7 +24,7 @@ START = {HOUSE: (72, 163), LOG: (66, 87), NEST: (56, 103)}
 OUTSIDE = {HOUSE: (104, 24), LOG: (46, 92), NEST: (62, 78)}
 FAST = (72, 25)
 DESC = {
-    HOUSE: "It's a very small house, and it's a good deal bigger on the inside than it was. There are roots coming up through the boards, and there's a branch in through the window, and somebody's hung a cup on it. It's warm. There's a kettle on.",
+    HOUSE: "It's an old wooden house, and there's a tree got hold of it. There are roots coming up through the boards, and there's a branch in through the window, as thick as a man, and somebody's hung a cup on it. The whole place creaks. It's like being held in a very big hand.",
     LOG: "It's dark, and it's round, and it smells of mushrooms. You can hear chewing. It isn't loud, but there's a great deal of it, and it stops when you do.",
     NEST: "It's sticks, all the way round and up over your head, and it's lined with somebody's good blanket. There are three eggs in it. They're each about as big as you are.",
 }
@@ -33,26 +33,19 @@ _bare = dict(edge=[], bits=[])
 _HOME = [("ip_drawers", 3), ("ip_chair", 3), ("ip_barrel_stack", 3)]
 
 
-def _win(x0, y0):
-    """A window: four panes, and the light coming in at them."""
-    return {f"_w{x0}_{y0}_{i}": room(rect(x0 + dx, y0 + dy, x0 + dx + 5, y0 + dy + 5, 0), "pane", **_bare) for i, (dx, dy) in enumerate(((0, 0), (6, 0), (0, 6), (6, 6)))}
-
-
 PLANS = {}
 PLANS[HOUSE] = dict(
     seed=3601,
     rooms={
-        "The Doorstep": room(rect(62, 142, 82, 162, 2), "path", edge=[("fe_woodpile", 3)]), "The Front Room": room(rect(18, 108, 64, 144, 2), "boards", edge=_HOME), "The Kitchen": room(rect(80, 108, 126, 144, 2), "boards", edge=[("ip_barrel_stack", 3), ("ip_drawers", 3)]),
-        "The Landing": room(rect(18, 78, 126, 98, 2), "boards", edge=_HOME), "The Loft": room(poly((72, 18), (138, 74), (6, 74)), "loft", edge=[]),
-        "Up the Chimney": room(rect(108, 12, 124, 40, 1), "frost", edge=[]), "_smoke1": room(lobes((128, 10, 8, 6)), "frost", **_bare), "_smoke2": room(lobes((140, 18, 7, 6)), "frost", **_bare),
-        "_rug": room(lobes((41, 126, 12, 9)), "rug", **_bare), "_mat": room(rect(66, 144, 78, 149, 0), "rug", **_bare), "_hall": room(rect(64, 108, 80, 144, 0), "boards", **_bare),
-        **_win(24, 82), **_win(109, 82), **_win(24, 112), **_win(109, 112),
+        "The Doorstep": room(rect(60, 142, 84, 162, 2), "path", edge=[("fe_woodpile", 3)]), "The Front Room": room(rect(50, 110, 94, 136, 2), "boards", edge=_HOME), "The Kitchen": room(rect(104, 98, 138, 128, 2), "boards", edge=[("ip_barrel_stack", 3), ("ip_drawers", 3)]),
+        "The Landing": room(rect(14, 78, 44, 112, 2), "boards", edge=_HOME), "The Loft": room(poly((40, 32), (58, 18), (98, 18), (112, 34), (108, 62), (88, 74), (56, 72), (40, 58)), "loft", edge=[]),
+        "Up the Chimney": room(rect(122, 30, 140, 62, 1), "frost", edge=[]), "_rug": room(lobes((72, 122, 12, 8)), "rug", **_bare), "_r1": room(poly((56, 60), (62, 44), (70, 60), (68, 74), (58, 74)), "root", **_bare), "_r2": room(lobes((84, 40, 13, 10)), "root", **_bare),
     },
-    links=[([(72, 156), (72, 166)], 13, "path"), ([(72, 112), (72, 92)], 13, "boards"), ([(72, 84), (72, 66)], 13, "loft"), ([(116, 36), (116, 62)], 9, "frost")], more_doors=[FAST],
-    pools=[], floors={"path": (AS + "asp_snow_patch", .85), "boards": (WT + "wt_heartwood_floor", .74), "loft": (WT + "wt_carved_bark", .8), "rug": ("caelora/ground/cs_patchwork_rugs", .8), "pane": (CL + "cl_golden_meadow", 1.0), "frost": (CL + "cl_glacier_ice", .8)},
-    walls={"wall": (WT + "wt_root_bark", .42)}, glows=[("pane", (255, 226, 150), 3.0, .34), ("rug", (255, 200, 140), 3.0, .14), ("frost", (190, 226, 255), 3.0, .16)],
-    bosses=[(40, 126, "The Draft Under the Door"), (104, 126, "Ivy, Making Itself at Home"), (72, 48, "The Front Tree, Holding On")], heroic_bosses=[(116, 22, "The First Frost")], final="The Front Tree, Holding On",
-    dressing=[*each(3, ("ip_chair", 30, 134), ("ip_tea_table", 34, 137), ("ip_bench", 54, 136)), *each(4, ("ip_map_table", 98, 134), ("fe_shelf_stump", 118, 136)), *each(4, ("ip_drawers", 44, 84), ("ip_drawers", 98, 84)), *each(5, ("fe_nurse_log", 40, 66), ("asp_aspen_stump", 100, 68)), *each(3, ("ip_drawers", 56, 68), ("ip_crates", 88, 68), ("ip_crates", 28, 70))], bits=[], chests=[(22, 140), (122, 140), (24, 70)],
+    links=[([(72, 156), (72, 166)], 13, "path"), ([(72, 150), (72, 130)], 13, "path"), ([(90, 118), (110, 114)], 11, "boards"), ([(54, 118), (38, 104)], 11, "boards"), ([(30, 84), (36, 70), (50, 58)], 11, "loft"), ([(126, 102), (132, 82), (131, 56)], 9, "frost"), ([(126, 42), (102, 44)], 9, "frost")], more_doors=[FAST],
+    pools=[], floors={"path": (AS + "asp_snow_patch", .85), "boards": (WT + "wt_heartwood_floor", .74), "loft": (WT + "wt_heartwood_floor", .6), "root": (WT + "wt_root_bark", .8), "rug": ("caelora/ground/cs_patchwork_rugs", .8), "frost": (CL + "cl_glacier_ice", .8)},
+    walls={"wall": (WT + "wt_root_bark", .42)}, glows=[("rug", (255, 200, 140), 3.0, .16), ("frost", (190, 226, 255), 3.0, .14)],
+    bosses=[(72, 122, "The Draft Under the Door"), (120, 112, "Ivy, Making Itself at Home"), (76, 44, "The Front Tree, Holding On")], heroic_bosses=[(131, 46, "The First Frost")], final="The Front Tree, Holding On",
+    dressing=[*each(3, ("ip_chair", 56, 128), ("ip_tea_table", 60, 131), ("ip_bench", 86, 114)), *each(4, ("ip_map_table", 128, 122), ("fe_shelf_stump", 134, 104)), *each(4, ("ip_drawers", 20, 84), ("ip_drawers", 20, 106)), *each(5, ("fe_nurse_log", 50, 42), ("asp_aspen_stump", 100, 60)), *each(3, ("ip_drawers", 66, 24), ("ip_crates", 92, 24), ("ip_crates", 98, 68))], bits=[], chests=[(18, 94), (134, 118), (106, 36)],
 )
 PLANS[LOG] = dict(
     seed=3602,
@@ -70,7 +63,7 @@ PLANS[NEST] = dict(
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 MO, IV, DR, RT, SP = "Mouse of the House", "Ivy Indoors", "Bit of a Draft", "Root in the Floorboards", "Spider Behind the Dresser"
-TRASH = {HOUSE: [(72, 150, 14, (MO, MO, MO)), (56, 116, 14, (DR, DR, MO)), (88, 116, 14, (IV, IV, SP)), (104, 138, 14, (IV, MO, MO)), (72, 92, 15, (RT, RT, DR)), (38, 90, 15, (SP, SP, MO)), (106, 92, 15, (IV, RT, IV)), (56, 66, 16, (RT, RT, DR))]}
+TRASH = {HOUSE: [(72, 148, 14, (MO, MO, MO)), (60, 116, 14, (DR, DR, MO)), (98, 116, 14, (IV, IV, SP)), (112, 124, 14, (IV, MO, MO)), (32, 104, 15, (RT, RT, DR)), (26, 86, 15, (SP, SP, MO)), (132, 88, 15, (IV, RT, IV)), (52, 62, 16, (RT, RT, DR))]}
 
 
 def packs(name):

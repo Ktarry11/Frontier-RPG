@@ -4,7 +4,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss, carry, deliver, gather
 
-T, U, C, N, R = "snow_globe", "mantelpiece", "sleeping_cat", "walnut", "cracker"
+T, U, C, N, R = "snow_globe", "mantelpiece", "great_cats_den", "walnut", "cracker"
 (MERRY, TINSEL, FERRIS, DRIFT, NUTMEG, TOBY, ANSELM, IVY, WENDELL, NOELLA) = ("sgl_innkeeper", "sgl_shop", "sgl_smith", "sgl_mayor", "sgl_baker", "sgl_broom", "sgl_toys", "sgl_post", "sgl_glass", "sgl_choir")
 YULIA, OLAF, GRETA, SILAS = "sgl_gate", "sgl_fisher", "sgl_sledge", "sgl_plate"
 HALBERD, TOCK, WICKS, COLE, BESS = "sgl_tin", "sgl_clock", "sgl_candle", "sgl_ash", "sgl_china"
@@ -19,7 +19,7 @@ FETCH_DROPS = {
 }
 CALLED = {"Loose Snowflake": "snowflakes", "Snowman With Ideas": "snowmen", "Robin Off a Card": "robins", "Squirrel With a Grudge": "squirrels", "Draft Through the Crack": "drafts", "The Snowman Who Ate the Carrot": "Carrot", "The Fairy Off the Top of the Tree": "fairy",
           "Dust Bunny": "bunnies", "Tin Soldier, Wound Up": "tin soldiers", "Ember That Hopped Out": "embers", "Moth at the Candle": "moths", "Mouse With a List": "mice", "The Spider in the Clock": "spider", "The Cuckoo Who's Never Been Let Out": "cuckoo",
-          "Flea, On the Hop": "fleas", "Hairball, Nearly Up": "hairballs", "Mouse, Only Dreamed": "mice", "Purr That's Got Loose": "purrs", "The Flea Who Runs the Place": "flea", "The Bell She Lost": "bell", "The Burr She Can't Reach": "burr",
+          "Cat Flea": "fleas", "Hooked Burr": "burrs", "Wall Rat": "rats", "Cold Draft": "drafts", "The Old Flea": "flea", "The Bell She Lost": "bell", "The Burr in Her Side": "burr",
           "Weevil in Residence": "weevils", "Bit of Shell": "shell", "The Nutcracker, Off Duty": "Nutcracker", "Paper Hat, Torn": "hats", "Snap That Didn't Go Off": "snaps", "The Joke That Nobody Got": "joke"}
 
 FIGHTS = {
@@ -103,16 +103,16 @@ QUESTS = [
       "That's my big one, and that's my little one, and that's the one for the cuckoo. I'd got a dent in this one. I'm so pleased to see that dent.\n\nIt'll go, now. It'd strike, if I were to wind it. But I can't do it while she's hitting things. She had the whole clock over, on Tuesday, I was in it.\n\nShe isn't only bored. I've been watching her. She's got something the matter with her, up between the shoulders. She keeps on trying to get at it.",
       U, nxt="sgl_dont_wake_her"),
     Q("sgl_dont_wake_her", "Don't Wake Her", BESS, "Tiptoe", 9, 11,
-      "Shh, she's gone off! I'm Bess, I'm a shepherdess, I'm china, I've got a sheep somewhere. I've been down here on the rug for a fortnight, because she knocked me off the shelf. I landed on her. That's the only reason that I'm in one piece. So I feel that I owe her something. There's fleas on her, there's a whole town of them, and there's one who runs it, and he's been charging rent. "
-      "And she's lost her bell. It came off, and it went down in the fur by her neck, and it rings every time that she nods off, and she wakes up and hits something. I'm no good at climbing, I'd chip. You'll have to go up there yourself.",
-      [boss("The Flea Who Runs the Place", C), boss("The Bell She Lost", C), kill("Flea, On the Hop", 5, zone=C)],
-      "You'll go in by the tail. Take your boots off, if you can bear to. And don't, whatever you do, step on a whisker.",
+      "Shh, she's gone off! I'm Bess, I'm a shepherdess, I'm china, I've got a sheep somewhere. I've been down here on the rug for a fortnight, because she knocked me off the shelf. I landed on her. That's the only reason that I'm in one piece. So I feel that I owe her something. There's fleas on her, and they're as big as your boot, and there's an old one that's as big as a dog. "
+      "And she's lost her bell. It came off, and it rolled in with the scraps at the back, and it rings every time that she nods off, and she wakes up and hits something. I'm no good at climbing, I'd chip. You'll have to go up there yourself.",
+      [boss("The Old Flea", C), boss("The Bell She Lost", C), kill("Cat Flea", 5, zone=C)],
+      "You'll go in by the cat's door, next to the woodpile. Take your boots off, if you can bear to. And don't, whatever you do, step on her tail.",
       "She's stopped twitching. Did you see that? She put her chin down, and it stayed down.\n\nIs that her bell? It's got a face. It's cross with me.\n\nThere's still the one thing. It's right between her shoulders, where you can't get at it, however you try. I've seen her roll on it, and I've seen her rub it on the chair, and then she goes and looks at him. He'd have got it out for her. He's got very good hands.",
       U, nxt="sgl_cant_reach"),
     Q("sgl_cant_reach", "The Bit She Can't Reach", BESS, "Back-Scratcher's", 9, 11,
       "It's a burr. I had a proper look at it with my crook. She'll have been out in the garden, before the snow came, and it's got its hooks in, and it's grown. It's taken root, if you want to know. It thinks that she's a lawn. It's been digging in a little bit further every night for three weeks, and she's never made a fuss about it. She only hits things. "
       "I think that if somebody had only got that out, on the first night, then there wouldn't have been any trouble at all. It'll fight you. It's very happy where it is. You go and get that burr off my cat.",
-      [boss("The Burr She Can't Reach", C)],
+      [boss("The Burr in Her Side", C)],
       "When it's out, give her a scratch there. You'll need both arms. You might have to run up and down.",
       "Did you feel that? The whole rug went! That's a purr! I've not heard that since the summer!\n\nShe's had a stretch! She's put all four of her feet out, and she's turned over, and she's got her tummy up. You won't get her to hit anything now. She'd have to get up.\n\nSo that's the cat. There's still him, though. He's still sat there. There's Tock got an idea, and there's Anselm got an idea, up in the globe, he's the toymaker. I think you ought to hear the two of them.",
       U),

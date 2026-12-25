@@ -4,7 +4,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss, carry, deliver, gather
 
-T, U, DN, BK, CK = "penny", "falling_star", "dandelion", "bucket", "birthday"
+T, U, DN, BK, CK = "penny", "falling_star", "unanswered", "bucket", "birthday"
 (SILAS, HAGGLE, GRUFF, PHILIPPA, BERTRAM, WILMOT, POSY, FLORA, CRUMB, DOT, NORA) = ("wsh_innkeeper", "wsh_shop", "wsh_smith", "wsh_warden", "wsh_clerk", "wsh_sorter", "wsh_young", "wsh_cook", "wsh_small", "wsh_bell", "wsh_no")
 JEM, ADA, NUMIS, LINUS, MABEL = "wsh_rope", "wsh_nose", "wsh_date", "wsh_crown", "wsh_letters"
 LULL, HARRIET, DOMINIC, KWABENA, ENID = "wsh_keeper", "wsh_nurse", "wsh_sorry", "wsh_astro", "wsh_cake"
@@ -19,7 +19,7 @@ FETCH_DROPS = {
 }
 CALLED = {"Nearly a Pony": "ponies", "Wish That It'd Stop Raining": "rain", "Wish to Be a Bit Taller": "tall ones", "Wants His Penny Back": "take-backs", "Green on the Copper": "green", "The Wish for a Million Gold": "Million", "Longshanks Grubb": "Grubb",
           "Said It in Anger": "angry ones", "Wish That Nobody Heard": "quiet ones", "Spark Off the Tail": "sparks", "Moth, Following a Star": "moths", "Hired to Fetch It Back": "fetchers", "The Wish That Everybody'd Be Quiet": "Quiet", "The First Star Tonight": "First Star",
-          "Greenfly in a Hurry": "greenfly", "Bit of Fluff With Opinions": "fluff", "Half a Wish": "half", "Second Thought": "second thoughts", "Seed That Wants to Go": "seeds", "What They Had Instead of a Pony": "pony", "The Small Print": "Small Print", "The Wish to Be Left Alone": "Left Alone",
+          "Lamp-Moth": "moths", "Dust of an Old Wish": "dust", "Half a Wish": "half", "Second Thought": "second thoughts", "Wish That Wants to Go": "wishes", "The Pony That Got Too Big": "pony", "The Small Print": "Small Print", "The Wish to Be Left Alone": "Left Alone",
           "The Wish With No Penny": "no penny", "Tadpole With Prospects": "tadpoles", "Rust on the Hoop": "rust", "The Frog, Not a Prince": "frog", "Crumb, Getting Ideas": "crumbs", "Candle, Sulking": "candles", "The Candle That Won't Go Out": "candle"}
 
 FIGHTS = {
@@ -99,17 +99,17 @@ QUESTS = [
       "They go along the Low Tail, and they put the quiet ones in, and there's a machine up at the top that turns them back into pennies. They cry when you shake the sack. I can hear it from here.",
       [kill("Hired to Fetch It Back", 7, zone=U), fetch("wshq_bill", 4)],
       "You can hit those as hard as you like. I've had a think about it, and I don't mind at all.",
-      "You've let them out. They've all come back, and they've got under my coat, the lot of them. Feel how warm that is!\n\nThey're saying something. They've been up there, by the big one, before they were taken. They say that it's got into the dandelion. It's sat down right in the middle of it, and it's pulled all of the fluff in round itself.\n\nIt isn't a monster. It's only hiding. It thinks that it's done something wrong.",
+      "You've let them out. They've all come back, and they've got under my coat, the lot of them. Feel how warm that is!\n\nThey're saying something. They've been up there, by the big one, before they were taken. They say that it's got into the Unanswered. It's sat down right in the middle of it, and it's pulled all of the lamps in round itself.\n\nIt isn't a monster. It's only hiding. It thinks that it's done something wrong.",
       U, nxt="wsh_blown"),
-    Q("wsh_blown", "A Dandelion, Once", LULL, "Clock-Blower's", 23, 25,
-      "It's up at the top point of the star. It's a dandelion clock. Somebody blew on it once, and they wished, and it was such a good wish that the whole of the clock came down with it. It's been empty for years, and it was a nice place to sit. There's all sorts moved in since the big one did. There's what we sent somebody instead of a pony, and that was a mistake, and we've still got him. "
+    Q("wsh_blown", "The Unanswered", LULL, "Lamp-Reader's", 23, 25,
+      "It's up at the top point of the star. It's where we put the ones that can't be granted. It's a big stone hall, and there's a lamp for every one of them, and I used to go up and read them out. I can't get in now. There's things got loose since the big one did. There's a pony that we sent to somebody, and that was a mistake, and we've still got him. "
       "And there's the Small Print. That's a nasty piece of work. It got into a wish for a long life, and it's never been got out of it. There's one more, and it only wants to be Left Alone. It's put itself across the way up. I'd be obliged if you could manage all three.",
-      [boss("What They Had Instead of a Pony", DN), boss("The Small Print", DN), boss("The Wish to Be Left Alone", DN)],
+      [boss("The Pony That Got Too Big", DN), boss("The Small Print", DN), boss("The Wish to Be Left Alone", DN)],
       "You'll have to go carefully with the pony. He's got no idea how big he is.",
       "You got him to lie down? I've been trying to do that since I was a young man. There's a bow on him still. She'd have been so pleased, if he'd fitted in the garden.\n\nIt's quiet over there. I think that it knows you're coming. I think it's holding its breath.\n\nI can't tell you to be kind to it. I don't know if it'll let you. But I'd like it if you were the one who went, and not somebody with a sack.",
       U, nxt="wsh_the_middle"),
-    Q("wsh_the_middle", "Right in the Middle", LULL, "Fluff-Parter's", 23, 25,
-      "It's in the very middle, with the fluff all pulled in. That's four hundred people, that is, all wanting the one thing, on the one night, and not one of them brave enough to say it. It's got no penny, so it's never been let fall properly. It doesn't weigh anything, and it's the heaviest thing in the well. Nothing's ever going to get past it until it's been got out of there. "
+    Q("wsh_the_middle", "Right in the Middle", LULL, "Lamp-Parter's", 23, 25,
+      "It's in the very middle, with the lamps all pulled in. That's four hundred people, that is, all wanting the one thing, on the one night, and not one of them brave enough to say it. It's got no penny, so it's never been let fall properly. It doesn't weigh anything, and it's the heaviest thing in the well. Nothing's ever going to get past it until it's been got out of there. "
       "It'll fight you. You would, if you'd been told since before you were born that there wasn't to be one of you. You get it to come out. I'll put the kettle on for the both of you.",
       [boss("The Wish With No Penny", DN)],
       "If you get the chance, then say 'It's all right.' I don't know if it helps. It's what I say.",

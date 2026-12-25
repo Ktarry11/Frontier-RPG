@@ -23,11 +23,11 @@ import math
 from tools.cave_kit import lobes, poly, rect, room
 from tools.handbuilt_mythic_wings_4 import _arc, _line
 
-SOCK, HELM, ANCHOR, GRAPE = "The Drover's Boot: The Other Sock", "Scarlet Monastery: The Relic Vault", "The Admiralty Yards: The Condemned Slip", "Maraudon: The Satyr Cellars"
+SOCK, HELM, ANCHOR, GRAPE = "The Drover's Rest: The Blind Canyon", "Scarlet Monastery: The Relic Vault", "The Admiralty Yards: The Condemned Slip", "Maraudon: The Satyr Cellars"
 MOON, PICK, FOURTH, VIGIL = "The Cabinet of Stars: The Dark Room", "The Mother Vein: The Far Workings", "The Exclusion Zone: The Fourth Reactor", "Hearthglen: The Vigil"
 FLOORS = (SOCK, HELM, ANCHOR, GRAPE, MOON, PICK, FOURTH, VIGIL)
 OUTSIDE = {
-    "The Drover's Boot": ("The Drover's Boot", (124, 14), (124, 19)),
+    "The Drover's Rest": ("The Drover's Rest", (59, 34), (59, 39)),
     "Scarlet Monastery: Armory": ("Scarlet Monastery: Armory", (121, 5), (121, 10)),
     "The Admiralty Yards: The Slipways": ("The Admiralty Yards: The Slipways", (20, 104), (20, 109)),
     "Maraudon: The Wicked Grotto": ("Maraudon: The Wicked Grotto", (104, 17), (104, 22)),
@@ -37,11 +37,11 @@ OUTSIDE = {
     "Hearthglen": ("Hearthglen", (118, 6), (118, 11)),
 }
 SLUG = {SOCK: "sock", HELM: "helm", ANCHOR: "anchor", GRAPE: "grape", MOON: "moon", PICK: "pick", FOURTH: "fourth", VIGIL: "vigil"}
-SIZE = {SOCK: (150, 176), HELM: (156, 174), ANCHOR: (156, 178), GRAPE: (170, 168), MOON: (160, 168), PICK: (168, 172), FOURTH: (172, 150), VIGIL: (144, 176)}
+SIZE = {SOCK: (160, 172), HELM: (156, 174), ANCHOR: (156, 178), GRAPE: (170, 168), MOON: (160, 168), PICK: (168, 172), FOURTH: (172, 150), VIGIL: (144, 176)}
 DOOR = {SOCK: (104, 3), HELM: (78, 173), ANCHOR: (30, 177), GRAPE: (28, 167), MOON: (26, 167), PICK: (26, 171), FOURTH: (148, 149), VIGIL: (28, 175)}
 START = {SOCK: (104, 11), HELM: (78, 165), ANCHOR: (30, 169), GRAPE: (28, 159), MOON: (26, 159), PICK: (26, 163), FOURTH: (148, 141), VIGIL: (28, 167)}
 DESC = {
-    SOCK: "It's wool, and it's warm, and it's grey, and it goes down a long way. Every stitch is as wide as a road. About halfway along, somebody's started mending a hole in blue, and then they've stopped, and the needle's still in it.",
+    SOCK: "It's a canyon with one way in, and it's dark, and the walls lean over. There are footprints down the middle of it. They're a giant's, and they're a long way apart, because he was running. Somewhere up ahead there's a calf crying.",
     HELM: "It's a vault under the Armory, with a red carpet down the middle. There's a suit of plate on a stand on either side of you, and there's another one, and another. They've all got a small brass plate with a man's name on it. The last stand's empty, and the plate's been left blank.",
     ANCHOR: "It's the fourth slip, and it isn't on the Admiralty's plan. There's a ship on it. She's very nearly finished, and she's beautiful, and she's got forty years of dust on her. There's bunting still up along the rail. The chocks have been knocked out, and she hasn't moved.",
     GRAPE: "It's a cellar, and it goes a long way back. There are three long vaults with casks up to the roof on both sides, and the casks are breathing. It smells very sweet. You can hear your own name being said, quite low, from the inside of one of them, in a voice that you know.",
@@ -72,15 +72,12 @@ def build(ring, grid, each):
     # ============================================================================================ THE OTHER SOCK
     P[SOCK] = dict(
         seed=1751,
-        rooms={
-            "The Rib": room(rect(82, 8, 126, 34, 3), "rib", edge=[("sn_rope_coil", 3)]), "The Leg": room(poly((88, 34), (120, 34), (118, 66), (124, 98), (130, 128), (112, 146), (82, 146), (82, 98), (90, 66)), "wool", edge=[("sn_rope_coil", 3)]),
-            "The Heel": room(lobes((116, 128, 20, 19)), "blue", **_bare), "The Foot": room(poly((14, 112), (84, 100), (112, 146), (84, 162), (30, 162), (12, 148)), "wool", edge=[("sn_rope_coil", 3)]), "The Toe": room(lobes((30, 137, 23, 24)), "blue", edge=[("sn_rope_coil", 3)]),
-            **{f"_s{i}": room(rect(90, y, 118, y + 3, 0), "blue", **_bare) for i, y in enumerate((46, 58))}, **_line("darn", [(92, 74), (108, 92), (94, 92), (110, 74)], 2.4, "blue"),
-        },
-        links=[([(104, 8), (104, 44)], 15, "rib")],
-        pools=[], floors={"rib": (SN + "sn_rope_matting", .72), "wool": ("frontier_town/interiors/floor_fur_carpet", .72), "blue": (SK + "ab_blue_carpet", .74)}, walls={"wall": (DW + "rock_wall", .34)}, glows=[("blue", (170, 190, 255), 3.0, .1)],
-        bosses=[(104, 60, "The Needle, Who Gave Up"), (28, 136, "The Smell, All Grown Up")], final="The Smell, All Grown Up",
-        dressing=[*each(4, ("sn_rope_coil", 92, 100), ("sn_rope_coil", 118, 104), ("sn_plank_stack", 56, 120))], bits=[], chests=[(128, 134), (20, 156), (88, 14)],
+        rooms={"The Way He Ran": room(rect(94, 6, 114, 22, 2), "sand", edge=[]), "The Broken Ground": room(poly((84, 30), (122, 34), (130, 58), (110, 76), (82, 66), (74, 46)), "sand", edge=[("sn_boulder_red", 3), ("sn_kodo_skull", 4)]), "The Boneyard": room(lobes((36, 76, 22, 17), (52, 88, 13, 11)), "bone", edge=[("sn_rib_bones", 3), ("sn_kodo_skull", 3)]),
+               "The Dry Fall": room(lobes((134, 110, 15, 17)), "rock", edge=[("sn_boulder_red", 3)]), "The Far End": room(poly((40, 132), (62, 118), (100, 120), (112, 136), (100, 158), (60, 162), (40, 152)), "sand", edge=[("sn_boulder_red", 3), ("sn_rib_bones", 3)]), "_pit": room(lobes((76, 140, 17, 11)), "dark", **_bare)},
+        links=[([(104, 8), (104, 44)], 13, "sand"), ([(82, 58), (62, 68), (48, 76)], 11, "sand"), ([(122, 54), (136, 76), (134, 100)], 9, "rock"), ([(50, 94), (56, 108), (66, 126)], 11, "sand"), ([(126, 118), (114, 130), (100, 138)], 9, "rock")],
+        pools=[], floors={"sand": (SN + "sn_packed_path", .66), "bone": (PL + "bone_dirt", .72), "rock": (SN + "sn_polished_shelf", .6), "dark": (DW + "black_rock", .9)}, walls={"wall": (SN + "sn_layered_stone", .3)}, glows=[("dark", (150, 170, 220), 2.4, .1)],
+        bosses=[(104, 34, "The Last Dog He Had"), (76, 140, "What Was Calling Like a Calf")], final="What Was Calling Like a Calf",
+        dressing=[*each(5, ("ashx_demon_ribcage", 34, 72), ("ashx_demon_ribcage", 92, 126)), *each(4, ("sn_kodo_skull", 50, 84), ("sn_toppled_column", 138, 104), ("sn_split_stone", 112, 66))], bits=[], chests=[(28, 84), (138, 118), (50, 150)],
     )
     # ============================================================================================ THE EMPTY HELM
     he = [("ab_chain_coil", 4), ("ip_candelabra", 4)]
@@ -158,7 +155,7 @@ def build(ring, grid, each):
     return P
 
 
-TR, LI, WM = "Thread, Coming Loose", "Lump of Lint", "Woolly Moth, Very Full"
+TR, LI, WM = "Buzzard That Waited", "Pack Runt, Starving", "Bone-Fed Hyena"
 GA, RU, ST = "Severed Gauntlet", "Blood-Rust", "Hollow Crusader"
 RI, SG, BA = "Loose Hull Plate", "Clockwork Gull", "Pressed Shipwright"
 FF, VI, CK = "Cellar Fly", "Strangling Vine", "Wine-Mad Satyr"
@@ -167,7 +164,7 @@ KN, DU, HE = "Knocker in the Wall", "Dust That Coughs", "Lamp-Helmet, Nobody Und
 HZ, GE, CO = "Liquidator", "Ticking Counter", "Glowing Runoff"
 WX, MT, SN_ = "Wax Effigy", "Candle Moth", "Nodding Watchman"
 TRASH = {
-    SOCK: [(104, 24, (LI, TR, LI, WM)), (104, 86, (TR, WM, TR, LI)), (98, 104, (WM, WM, LI, TR)), (104, 116, (LI, LI, TR, WM)), (92, 134, (TR, LI, WM, TR)), (62, 126, (WM, TR, LI, TR)), (58, 148, (LI, WM, WM, TR, LI))],
+    SOCK: [(104, 20, (TR, LI, TR, WM)), (90, 46, (LI, TR, WM, LI)), (118, 50, (WM, TR, LI, TR)), (40, 78, (LI, LI, TR, WM)), (134, 108, (TR, WM, LI, WM)), (58, 108, (WM, LI, WM, TR)), (94, 132, (TR, LI, WM, TR, LI))],
     HELM: [(78, 160, (GA, ST, GA, RU)), (64, 114, (ST, GA, RU, GA)), (94, 112, (RU, RU, ST, GA)), (24, 102, (RU, GA, RU, ST)), (132, 102, (ST, ST, GA, RU)), (78, 78, (GA, RU, ST, GA)), (56, 40, (ST, GA, RU, ST, GA))],
     ANCHOR: [(30, 160, (BA, RI, BA, SG)), (30, 114, (RI, BA, SG, BA)), (76, 114, (SG, RI, BA, RI)), (108, 116, (BA, BA, RI, SG)), (138, 116, (RI, SG, RI, BA)), (74, 74, (SG, BA, RI, BA)), (108, 66, (BA, RI, SG, RI, BA))],
     GRAPE: [(28, 150, (FF, FF, VI, FF)), (28, 92, (VI, CK, FF, FF)), (28, 54, (CK, VI, FF, VI)), (72, 62, (CK, CK, FF, VI)), (74, 108, (VI, VI, FF, CK)), (117, 96, (FF, CK, VI, FF)), (117, 58, (CK, VI, CK, FF, VI))],
