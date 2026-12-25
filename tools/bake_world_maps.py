@@ -146,6 +146,8 @@ def main():
                     elif kind(far) in ("town", "open"):
                         step.append(far)
             frontier = step
+    # open country that nobody's put on a map. Four of Mulgore's went missing like this for three weeks, and it was Kyle who saw it (25 Dec 2026)
+    out["not_placed"] = sorted({z for (z, _x, _y) in pm._lookup if z not in placed and z not in hidden and kind(z) == "open" and not getattr(tm_of(z), "underwater", False) and tm_of(z).width * tm_of(z).height >= 15000})
     # deeper places (a dungeon's second wing, a cave inside a cave) take the entrance of the place they open off
     nbrs = {}
     for (z, _x, _y), (dest, _a, _b) in pm._lookup.items():

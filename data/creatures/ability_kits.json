@@ -224851,6 +224851,1387 @@
           "attack_power": 29
         }
       }
+    ],
+    "hidden_crab_with_a_tan": [
+      {
+        "name": "Pinch",
+        "kind": "damage",
+        "amount": 60,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Flicks Hot Sand",
+        "kind": "damage",
+        "amount": 84,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Digs a Hole",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 45
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_heat_off_the_stones": [
+      {
+        "name": "Shimmer",
+        "kind": "damage",
+        "amount": 60,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Sunburn",
+        "kind": "dot",
+        "amount": 24,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      },
+      {
+        "name": "Too Hot to Think",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -10,
+          "spirit": -10
+        }
+      }
+    ],
+    "hidden_shadow_that_shrank": [
+      {
+        "name": "Nips Your Heels",
+        "kind": "damage",
+        "amount": 67,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Gets Under You",
+        "kind": "damage",
+        "amount": 100,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Trips You Up",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -12
+        }
+      }
+    ],
+    "hidden_gull_that_wants_your_lunch": [
+      {
+        "name": "Peck",
+        "kind": "damage",
+        "amount": 64,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Has Your Sandwich",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "strength": -12
+        }
+      },
+      {
+        "name": "Straight Down",
+        "kind": "damage",
+        "amount": 100,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_long_lunch": [
+      {
+        "name": "Rolls Over on You",
+        "kind": "damage",
+        "amount": 173,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Belly Flop",
+        "kind": "damage",
+        "amount": 294,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Five More Minutes",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80,
+          "magic_resistance": 50
+        },
+        "self_only": true
+      },
+      {
+        "name": "Yawns, and So Do You",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16,
+          "intellect": -16
+        }
+      },
+      {
+        "name": "Snaps at a Fly",
+        "kind": "damage",
+        "amount": 208,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_eleven_hundred_noons": [
+      {
+        "name": "Straight Overhead",
+        "kind": "damage",
+        "amount": 173,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "All of Them at Once",
+        "kind": "damage",
+        "amount": 311,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "No Shade Anywhere",
+        "kind": "dot",
+        "amount": 86,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 4
+      },
+      {
+        "name": "Squint",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      },
+      {
+        "name": "Off the Water",
+        "kind": "damage",
+        "amount": 225,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "hidden_harbor_ice": [
+      {
+        "name": "Grinds Up Against You",
+        "kind": "damage",
+        "amount": 72,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Two Pans Come Together",
+        "kind": "damage",
+        "amount": 108,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Freezes Solid",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 60
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_white_bear_off_the_pack": [
+      {
+        "name": "Paw",
+        "kind": "damage",
+        "amount": 86,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Comes Up Through the Hole",
+        "kind": "damage",
+        "amount": 131,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Has Your Sleeve",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      }
+    ],
+    "hidden_newfoundland_wolf": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 72,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hangs On",
+        "kind": "dot",
+        "amount": 29,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "One Long Howl",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 16
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_turr_by_the_thousand": [
+      {
+        "name": "Beaks",
+        "kind": "damage",
+        "amount": 68,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "You Can't Hear Yourself",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -12,
+          "spirit": -12
+        }
+      },
+      {
+        "name": "Off the Cliff All Together",
+        "kind": "damage",
+        "amount": 108,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_woodland_caribou": [
+      {
+        "name": "Antlers",
+        "kind": "damage",
+        "amount": 86,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Down Off the Barrens",
+        "kind": "damage",
+        "amount": 123,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Winter Coat",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 55
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_berg_that_grounded": [
+      {
+        "name": "Growlers",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Rolls Over",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "The Cold Comes Off It",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -20,
+          "strength": -20
+        }
+      },
+      {
+        "name": "Ten Thousand Years of Melt",
+        "kind": "dot",
+        "amount": 108,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4
+      },
+      {
+        "name": "Calves",
+        "kind": "damage",
+        "amount": 374,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "hidden_the_old_hag": [
+      {
+        "name": "Sits on Your Chest",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "You Can't Call Out",
+        "kind": "damage",
+        "amount": 355,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Can't Move Your Arms",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "strength": -22
+        }
+      },
+      {
+        "name": "Three in the Morning",
+        "kind": "dot",
+        "amount": 108,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4
+      },
+      {
+        "name": "Leans Down Close",
+        "kind": "damage",
+        "amount": 256,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "hidden_guest_who_never_checked_out": [
+      {
+        "name": "Rings the Bell",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Smoke in the Lungs",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3
+      },
+      {
+        "name": "Asks for Another Pillow",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -18,
+          "spirit": -18
+        }
+      }
+    ],
+    "hidden_cinder_that_got_away": [
+      {
+        "name": "Spits",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Catches Your Sleeve",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      },
+      {
+        "name": "Up the Curtains",
+        "kind": "damage",
+        "amount": 243,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "hidden_croc_in_the_cellar": [
+      {
+        "name": "Jaws",
+        "kind": "damage",
+        "amount": 184,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Up Through the Boards",
+        "kind": "damage",
+        "amount": 281,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Death Roll",
+        "kind": "dot",
+        "amount": 74,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hidden_rafter_spider": [
+      {
+        "name": "Fangs",
+        "kind": "damage",
+        "amount": 176,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Web in Your Face",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      },
+      {
+        "name": "Marsh Venom",
+        "kind": "dot",
+        "amount": 74,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      }
+    ],
+    "hidden_the_man_in_the_corner": [
+      {
+        "name": "Knife Under the Table",
+        "kind": "damage",
+        "amount": 373,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Puts Out the Candle",
+        "kind": "damage",
+        "amount": 671,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "You Didn't See Me",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -24,
+          "spirit": -24
+        }
+      },
+      {
+        "name": "Something in Your Drink",
+        "kind": "dot",
+        "amount": 186,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 4
+      },
+      {
+        "name": "Pays in Full",
+        "kind": "damage",
+        "amount": 485,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_night_it_burned": [
+      {
+        "name": "Through the Kitchen",
+        "kind": "damage",
+        "amount": 373,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "The Roof Comes In",
+        "kind": "damage",
+        "amount": 709,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Every Room at Once",
+        "kind": "dot",
+        "amount": 205,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 4
+      },
+      {
+        "name": "Can't See the Door",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24
+        }
+      },
+      {
+        "name": "Up the Stairs",
+        "kind": "damage",
+        "amount": 485,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "hidden_stranded_trout": [
+      {
+        "name": "Slap",
+        "kind": "damage",
+        "amount": 82,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "One Good Jump",
+        "kind": "damage",
+        "amount": 123,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Slippery",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      }
+    ],
+    "hidden_stone_that_misses_it": [
+      {
+        "name": "Rolls at You",
+        "kind": "damage",
+        "amount": 86,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Smooth All Over",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 65
+        },
+        "self_only": true
+      },
+      {
+        "name": "Downhill",
+        "kind": "damage",
+        "amount": 123,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_heron_whos_still_waiting": [
+      {
+        "name": "Stabs",
+        "kind": "damage",
+        "amount": 96,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Very, Very Fast",
+        "kind": "damage",
+        "amount": 154,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stands on One Leg",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "agility": 14
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_bridge_troll_out_of_work": [
+      {
+        "name": "Toll",
+        "kind": "damage",
+        "amount": 96,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "No Change Given",
+        "kind": "damage",
+        "amount": 145,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Who's That Trip-Trapping",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "spirit": -14,
+          "intellect": -14
+        }
+      }
+    ],
+    "hidden_the_mill_that_wont_stop": [
+      {
+        "name": "Paddle",
+        "kind": "damage",
+        "amount": 221,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Round It Comes",
+        "kind": "damage",
+        "amount": 376,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Under the Stone",
+        "kind": "dot",
+        "amount": 111,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Nothing in the Hopper",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      },
+      {
+        "name": "Throws a Cog",
+        "kind": "damage",
+        "amount": 288,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_last_deep_pool": [
+      {
+        "name": "Cold at the Bottom",
+        "kind": "damage",
+        "amount": 221,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "It's Deeper Than It Looks",
+        "kind": "damage",
+        "amount": 399,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Clings to You",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18,
+          "strength": -18
+        }
+      },
+      {
+        "name": "Won't Let You Go Too",
+        "kind": "dot",
+        "amount": 111,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4
+      },
+      {
+        "name": "Splash",
+        "kind": "damage",
+        "amount": 266,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "hidden_crab_carrying_a_church": [
+      {
+        "name": "Pincer",
+        "kind": "damage",
+        "amount": 167,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rings the Bell at You",
+        "kind": "damage",
+        "amount": 238,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Goes Inside",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 100
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_something_buried_breathing": [
+      {
+        "name": "Grabs an Ankle",
+        "kind": "damage",
+        "amount": 159,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Up to Your Knees",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      },
+      {
+        "name": "Pulls",
+        "kind": "dot",
+        "amount": 67,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hidden_gull_sixty_years_fat": [
+      {
+        "name": "Beak",
+        "kind": "damage",
+        "amount": 169,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Too Heavy to Fly",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shrieks",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -18,
+          "spirit": -18
+        }
+      }
+    ],
+    "hidden_salt_that_stood_up": [
+      {
+        "name": "Rasp",
+        "kind": "damage",
+        "amount": 169,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "In the Cut",
+        "kind": "dot",
+        "amount": 71,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Crusts Over",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_eel_in_the_bell_tower": [
+      {
+        "name": "Down the Rope",
+        "kind": "damage",
+        "amount": 369,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Every Bell at Once",
+        "kind": "damage",
+        "amount": 664,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Your Teeth Hum",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24,
+          "intellect": -24
+        }
+      },
+      {
+        "name": "Wraps Round the Spire",
+        "kind": "dot",
+        "amount": 184,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Out of the Louvers",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_what_the_sea_left_to_mind_the_place": [
+      {
+        "name": "Tidies You Up",
+        "kind": "damage",
+        "amount": 369,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Puts You Back Where You Were",
+        "kind": "damage",
+        "amount": 701,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "It Said It Wouldn't Be Long",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120,
+          "magic_resistance": 70
+        },
+        "self_only": true
+      },
+      {
+        "name": "You're Letting the Draft In",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "strength": -24,
+          "agility": -24
+        }
+      },
+      {
+        "name": "Shuts the Door",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_terrace_carabao": [
+      {
+        "name": "Horns",
+        "kind": "damage",
+        "amount": 184,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Up Out of the Mud",
+        "kind": "damage",
+        "amount": 281,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Caked",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 95
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_golden_apple_snail": [
+      {
+        "name": "Rasps",
+        "kind": "damage",
+        "amount": 176,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Eats Everything",
+        "kind": "dot",
+        "amount": 74,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Shuts the Lid",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 100
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_paddy_cobra": [
+      {
+        "name": "Strike",
+        "kind": "damage",
+        "amount": 189,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Spits in Your Eye",
+        "kind": "dot",
+        "amount": 85,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Can't See",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -20
+        }
+      }
+    ],
+    "hidden_cloud_rat": [
+      {
+        "name": "Teeth",
+        "kind": "damage",
+        "amount": 167,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Down Out of the Mist",
+        "kind": "damage",
+        "amount": 263,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Has the Seed Rice",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "spirit": -20
+        }
+      }
+    ],
+    "hidden_mud_that_slid": [
+      {
+        "name": "Slumps",
+        "kind": "damage",
+        "amount": 189,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Takes the Wall With It",
+        "kind": "damage",
+        "amount": 303,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Buried to the Waist",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22
+        }
+      }
+    ],
+    "hidden_the_amihan": [
+      {
+        "name": "Wind Off the Ridge",
+        "kind": "damage",
+        "amount": 381,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Flattens the Whole Crop",
+        "kind": "damage",
+        "amount": 381,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Cold Rain",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -26,
+          "strength": -26
+        }
+      },
+      {
+        "name": "Nine Days of It",
+        "kind": "dot",
+        "amount": 210,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 4
+      },
+      {
+        "name": "Finds the Weak Wall",
+        "kind": "damage",
+        "amount": 724,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "hidden_the_idaw": [
+      {
+        "name": "Counts Your Rice",
+        "kind": "damage",
+        "amount": 381,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "A Bad Year",
+        "kind": "damage",
+        "amount": 724,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "In the Granary",
+        "kind": "dot",
+        "amount": 210,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4
+      },
+      {
+        "name": "Bad Omen",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -26,
+          "spirit": -26
+        }
+      },
+      {
+        "name": "Crosses Your Path",
+        "kind": "damage",
+        "amount": 381,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
     ]
   }
 }

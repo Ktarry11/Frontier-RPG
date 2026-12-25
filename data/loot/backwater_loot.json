@@ -200,10 +200,12 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "agility": 5,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10
+      },
       "armor_type": "leather",
       "armor_value": 59,
       "stat_template": "agi_physical",
@@ -256,10 +258,12 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "strength": 7,
-        "agility": 7
+        "strength": 4,
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12
+      },
       "armor_type": "leather",
       "armor_value": 59,
       "stat_template": "agi_physical",
@@ -439,11 +443,12 @@
       "required_level": 23,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 9
+        "strength": 6,
+        "stamina": 8
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "dodge_rating": 6,
+        "parry_rating": 5
       },
       "weapon_damage_min": 50,
       "weapon_damage_max": 68,

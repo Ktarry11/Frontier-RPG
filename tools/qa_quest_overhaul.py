@@ -176,10 +176,19 @@ def main():
     import json as _json
     _places = _json.loads(Path(ROOT, "data/world/world_maps.json").read_text(encoding="utf-8"))["continents"]
     _baked = _json.loads(Path(ROOT, "data/world/world_map_baked.json").read_text(encoding="utf-8"))["continents"]
+    bad += [f"world map: {_z} is open country, and it isn't on any continent (place it in data/world/world_maps.json)" for _z in _json.loads(Path(ROOT, "data/world/world_map_baked.json").read_text(encoding="utf-8")).get("not_placed", ["(re-run tools/bake_world_maps.py)"])]
     for _cid, _c in _places.items():
         for _z in list(_c.get("zones", {})) + list(_c.get("below") or {}):
             if _z not in _baked.get(_cid, {}).get("zones", {}):
                 bad.append(f"world map: {_z} is placed on {_cid} but not baked (run tools/bake_world_maps.py)")
+        # ...and no two of them are drawn on top of each other, nor off the edge of the continent (25 Dec 2026: the homebrew zones were lying over the Barrens and Stranglethorn)
+        _at = {**{n: xy for n, xy in _c.get("zones", {}).items()}, **{n: i["at"] for n, i in (_c.get("below") or {}).items()}}
+        _r = [(n, x, y, _baked[_cid]["zones"][n]["w"], _baked[_cid]["zones"][n]["h"]) for n, (x, y) in _at.items() if n in _baked.get(_cid, {}).get("zones", {})]
+        for _i, (_n1, _x1, _y1, _w1, _h1) in enumerate(_r):
+            if _x1 < 0 or _y1 < 0 or _x1 + _w1 > _c["size"][0] or _y1 + _h1 > _c["size"][1]:
+                bad.append(f"world map: {_n1} runs off the edge of {_cid}")
+            bad += [f"world map: {_n1} and {_n2} are drawn over each other on {_cid}" for (_n2, _x2, _y2, _w2, _h2) in _r[_i + 1:]
+                    if min(_x1 + _w1, _x2 + _w2) - max(_x1, _x2) > 4 and min(_y1 + _h1, _y2 + _h2) - max(_y1, _y2) > 4]
     # Every zone's picture on the map screen is of the zone as it is now (tools/bake_zone_maps.py repaints what's changed)
     import subprocess as _sp
     _zm = _sp.run([sys.executable, "tools/bake_zone_maps.py", "--check"], capture_output=True, text=True, cwd=str(ROOT))
@@ -277,6 +286,11 @@ def main():
     _cg = _sp.run([sys.executable, "tools/qa_chunk_grid.py"], capture_output=True, text=True)
     if _cg.returncode:
         bad.append("chunk grid: " + _cg.stdout.strip()[-300:])
+    # The ground's loaded once, and nothing lives in a town (25 Dec 2026)
+    for _t in ("qa_ground_once", "qa_town_safe"):
+        _tr = _sp.run([sys.executable, f"tools/{_t}.py"], capture_output=True, text=True)
+        if _tr.returncode:
+            bad.append(f"{_t}: " + (_tr.stdout.strip() or _tr.stderr.strip())[-300:])
     # Dire Maul's class books and the Gordok's tribute, every trade made (tools/qa_class_books.py)
     from qa_class_books import findings as class_book_findings
     bad += [f"class books: {x}" for x in class_book_findings()]

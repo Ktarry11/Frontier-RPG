@@ -147,7 +147,13 @@
     "The Taniwha": "hh_taniwha_scale_legguards",
     "The Bloop": "hh_hush_of_the_hadal_deep",
     "The Calf, All Grown Up": "hh_hat_washed_up",
-    "The Last Bit of Snow": "hh_first_one_she_ever_saw"
+    "The Last Bit of Snow": "hh_first_one_she_ever_saw",
+    "Eleven Hundred Noons": "hh_shade_you_brought_with_you",
+    "The Night It Burned": "hh_last_one_out",
+    "The Last Deep Pool": "hh_willow_that_leaned_in",
+    "What the Sea Left to Mind the Place": "hh_back_in_a_minute",
+    "The Berg That Grounded": "hh_ninety_one_cups",
+    "The Idaw": "hh_call_on_your_right"
   },
   "sets": {
     "fq_starcrossed": {
@@ -10501,6 +10507,170 @@
       "attack_speed": 0.0,
       "block_value": 0,
       "heroic_only": "The Last Bit of Snow",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_shade_you_brought_with_you": {
+      "name": "Shade You Brought With You",
+      "slot": "back",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 16
+      },
+      "secondary_stats": {
+        "attack_power": 40,
+        "hit_rating": 16
+      },
+      "armor_value": 124,
+      "required_level": 60,
+      "sell_price": 23192,
+      "flavor_text": "It's cool in there, and it smells of trees, and it comes along behind you.",
+      "identity": "assassin",
+      "icon_id": "gear_epic_hh_shade_you_brought_with_you",
+      "heroic_only": "Eleven Hundred Noons",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_last_one_out": {
+      "name": "Last One Out",
+      "slot": "feet",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 17
+      },
+      "secondary_stats": {
+        "attack_power": 46,
+        "crit_chance_physical": 17
+      },
+      "armor_value": 449,
+      "required_level": 60,
+      "sell_price": 27408,
+      "flavor_text": "He'd gone back for the cat. She was already in the yard.",
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_hh_last_one_out",
+      "heroic_only": "The Night It Burned",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_willow_that_leaned_in": {
+      "name": "Willow That Leaned In",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 68
+      },
+      "secondary_stats": {
+        "frost_spell_power": 186
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 52708,
+      "flavor_text": "It's been listening to the same bend in the same river since it was a twig.",
+      "identity": "frost",
+      "icon_id": "gear_epic_hh_willow_that_leaned_in",
+      "weapon_damage_min": 114,
+      "weapon_damage_max": 155,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "heroic_only": "The Last Deep Pool",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_back_in_a_minute": {
+      "name": "Back in a Minute",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 56,
+        "strength": 22
+      },
+      "secondary_stats": {
+        "defense_rating": 45
+      },
+      "armor_value": 974,
+      "required_level": 60,
+      "sell_price": 42167,
+      "flavor_text": "It's a sign, and it hung on the door for sixty years, and it's the best steel that you've ever seen.",
+      "identity": "tank",
+      "icon_id": "gear_epic_hh_back_in_a_minute",
+      "heroic_only": "What the Sea Left to Mind the Place",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_ninety_one_cups": {
+      "name": "One of Ninety-One Cups",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 17,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 76
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "It's got a chip in the rim, and she knows whose it is.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_one_of_ninety_one_cups",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "heroic_only": "The Berg That Grounded",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_call_on_your_right": {
+      "name": "Call on Your Right",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 25,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 66,
+        "hit_rating": 12
+      },
+      "armor_value": 364,
+      "required_level": 60,
+      "sell_price": 34784,
+      "flavor_text": "It's the good side. You get up, and you go to work, and everything goes well.",
+      "identity": "skirmisher",
+      "icon_id": "gear_epic_hh_call_on_your_right",
+      "heroic_only": "The Idaw",
       "hidden_heroic": true,
       "bound": true,
       "never_on_shelf": true

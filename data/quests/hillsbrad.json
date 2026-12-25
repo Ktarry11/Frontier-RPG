@@ -2810,11 +2810,14 @@
           "required_level": 27,
           "weapon_type": "shield",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 10
           },
           "armor_value": 285,
           "block_value": 33,
-          "label": "Shield (Sta/Def/Dodge)"
+          "label": "Shield (Sta/Def/Dodge)",
+          "secondary_stats": {
+            "dodge_rating": 6
+          }
         },
         {
           "name": "Nethander Gloves",

@@ -3615,11 +3615,8 @@
         },
         "Refuge Pointe": {
           "name": "Refuge Pointe",
-          "creatures": {
-            "Carrion Kite": 3,
-            "Highland Stag": 2,
-            "Moor Adder": 2
-          }
+          "safe": true,
+          "creatures": {}
         },
         "The High Moor": {
           "name": "The High Moor",
@@ -18856,6 +18853,325 @@
           "name": "The Square",
           "safe": true,
           "creatures": {}
+        }
+      }
+    },
+    "Noon": {
+      "open_zone": {
+        "name": "Noon",
+        "creatures": {
+          "Crab With a Tan": 3,
+          "Heat Off the Stones": 2
+        }
+      },
+      "subzones": {
+        "Noon": {
+          "name": "Noon",
+          "creatures": {
+            "Crab With a Tan": 3,
+            "Heat Off the Stones": 2
+          }
+        },
+        "The Way Out of the Fog": {
+          "name": "The Way Out of the Fog",
+          "creatures": {
+            "Crab With a Tan": 3
+          }
+        },
+        "The Warm Shallows": {
+          "name": "The Warm Shallows",
+          "creatures": {
+            "Gull That Wants Your Lunch": 3,
+            "Crab With a Tan": 3
+          }
+        },
+        "The Driftwood": {
+          "name": "The Driftwood",
+          "creatures": {
+            "Shadow That Shrank": 4,
+            "Heat Off the Stones": 2
+          }
+        },
+        "The Hammock": {
+          "name": "The Hammock",
+          "creatures": {
+            "Gull That Wants Your Lunch": 3,
+            "The Long Lunch": 0
+          }
+        },
+        "The Last Bar": {
+          "name": "The Last Bar",
+          "creatures": {
+            "Heat Off the Stones": 4,
+            "Shadow That Shrank": 2,
+            "Eleven Hundred Noons": 0
+          }
+        }
+      }
+    },
+    "The Tickle": {
+      "open_zone": {
+        "name": "The Tickle",
+        "creatures": {
+          "Newfoundland Wolf": 3,
+          "Woodland Caribou": 2
+        }
+      },
+      "subzones": {
+        "The Tickle": {
+          "name": "The Tickle",
+          "creatures": {
+            "Newfoundland Wolf": 3,
+            "Woodland Caribou": 2
+          }
+        },
+        "The Landwash": {
+          "name": "The Landwash",
+          "creatures": {
+            "Harbor Ice": 3,
+            "Newfoundland Wolf": 2
+          }
+        },
+        "The Pack": {
+          "name": "The Pack",
+          "creatures": {
+            "Harbor Ice": 4,
+            "White Bear Off the Pack": 2,
+            "The Berg That Grounded": 0
+          }
+        },
+        "The Bird Cliffs": {
+          "name": "The Bird Cliffs",
+          "creatures": {
+            "Turr by the Thousand": 5
+          }
+        },
+        "The High Barrens": {
+          "name": "The High Barrens",
+          "creatures": {
+            "Woodland Caribou": 4,
+            "Newfoundland Wolf": 3
+          }
+        },
+        "Resettled": {
+          "name": "Resettled",
+          "creatures": {
+            "Newfoundland Wolf": 2,
+            "The Old Hag": 0
+          }
+        }
+      }
+    },
+    "The Shady Rest": {
+      "open_zone": {
+        "name": "The Shady Rest",
+        "creatures": {
+          "Cinder That Got Away": 2,
+          "Croc in the Cellar": 2
+        }
+      },
+      "subzones": {
+        "The Shady Rest": {
+          "name": "The Shady Rest",
+          "creatures": {
+            "Cinder That Got Away": 2,
+            "Croc in the Cellar": 2
+          }
+        },
+        "The Road In": {
+          "name": "The Road In",
+          "creatures": {
+            "Croc in the Cellar": 3
+          }
+        },
+        "The Yard": {
+          "name": "The Yard",
+          "creatures": {
+            "Cinder That Got Away": 4,
+            "Guest Who Never Checked Out": 2,
+            "The Night It Burned": 0
+          }
+        },
+        "The Stable Side": {
+          "name": "The Stable Side",
+          "creatures": {
+            "Guest Who Never Checked Out": 4,
+            "Rafter Spider": 2
+          }
+        },
+        "The Back Path": {
+          "name": "The Back Path",
+          "creatures": {
+            "Rafter Spider": 4,
+            "Croc in the Cellar": 2
+          }
+        },
+        "The Boathouse": {
+          "name": "The Boathouse",
+          "creatures": {
+            "Croc in the Cellar": 2,
+            "The Man in the Corner": 0
+          }
+        }
+      }
+    },
+    "The Old Bed": {
+      "open_zone": {
+        "name": "The Old Bed",
+        "creatures": {
+          "Stone That Misses It": 3,
+          "Heron Who's Still Waiting": 2
+        }
+      },
+      "subzones": {
+        "The Old Bed": {
+          "name": "The Old Bed",
+          "creatures": {
+            "Stone That Misses It": 3,
+            "Heron Who's Still Waiting": 2
+          }
+        },
+        "The Stepping Stones": {
+          "name": "The Stepping Stones",
+          "creatures": {
+            "Stone That Misses It": 4
+          }
+        },
+        "Under the Bridge": {
+          "name": "Under the Bridge",
+          "creatures": {
+            "Bridge Troll, Out of Work": 4,
+            "Stranded Trout": 2
+          }
+        },
+        "The Oxbow Pools": {
+          "name": "The Oxbow Pools",
+          "creatures": {
+            "Stranded Trout": 4,
+            "Heron Who's Still Waiting": 3
+          }
+        },
+        "The Mill Race": {
+          "name": "The Mill Race",
+          "creatures": {
+            "Stone That Misses It": 3,
+            "Bridge Troll, Out of Work": 2,
+            "The Mill That Won't Stop": 0
+          }
+        },
+        "The Deep Bend": {
+          "name": "The Deep Bend",
+          "creatures": {
+            "Stranded Trout": 3,
+            "Heron Who's Still Waiting": 2,
+            "The Last Deep Pool": 0
+          }
+        }
+      }
+    },
+    "Low Water": {
+      "open_zone": {
+        "name": "Low Water",
+        "creatures": {
+          "Crab, Carrying a Church": 2,
+          "Salt That Stood Up": 3
+        }
+      },
+      "subzones": {
+        "Low Water": {
+          "name": "Low Water",
+          "creatures": {
+            "Crab, Carrying a Church": 2,
+            "Salt That Stood Up": 3
+          }
+        },
+        "The Shelf": {
+          "name": "The Shelf",
+          "creatures": {
+            "Crab, Carrying a Church": 3
+          }
+        },
+        "The Weed Beds": {
+          "name": "The Weed Beds",
+          "creatures": {
+            "Something Buried, Breathing": 4,
+            "Gull, Sixty Years Fat": 2
+          }
+        },
+        "Church Street": {
+          "name": "Church Street",
+          "creatures": {
+            "Crab, Carrying a Church": 3,
+            "Gull, Sixty Years Fat": 2,
+            "The Eel in the Bell Tower": 0
+          }
+        },
+        "The Salt Pans": {
+          "name": "The Salt Pans",
+          "creatures": {
+            "Salt That Stood Up": 5
+          }
+        },
+        "The Trench": {
+          "name": "The Trench",
+          "creatures": {
+            "Something Buried, Breathing": 3,
+            "Salt That Stood Up": 2,
+            "What the Sea Left to Mind the Place": 0
+          }
+        }
+      }
+    },
+    "The Batad Terraces": {
+      "open_zone": {
+        "name": "The Batad Terraces",
+        "creatures": {
+          "Terrace Carabao": 2,
+          "Golden Apple Snail": 3
+        }
+      },
+      "subzones": {
+        "The Batad Terraces": {
+          "name": "The Batad Terraces",
+          "creatures": {
+            "Terrace Carabao": 2,
+            "Golden Apple Snail": 3
+          }
+        },
+        "The Low Paddies": {
+          "name": "The Low Paddies",
+          "creatures": {
+            "Golden Apple Snail": 4,
+            "Paddy Cobra": 2
+          }
+        },
+        "The Middle Steps": {
+          "name": "The Middle Steps",
+          "creatures": {
+            "Terrace Carabao": 3,
+            "Paddy Cobra": 3
+          }
+        },
+        "The Broken Wall": {
+          "name": "The Broken Wall",
+          "creatures": {
+            "Mud That Slid": 5,
+            "The Amihan": 0
+          }
+        },
+        "The Village": {
+          "name": "The Village",
+          "creatures": {
+            "Cloud Rat": 4
+          }
+        },
+        "The Cloud Forest": {
+          "name": "The Cloud Forest",
+          "creatures": {
+            "Cloud Rat": 4,
+            "Paddy Cobra": 2,
+            "The Idaw": 0
+          }
         }
       }
     }

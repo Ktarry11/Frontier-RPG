@@ -22,6 +22,15 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (the world map, and six hidden places)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| The world map had zones lying on top of each other, and the new ones were floating out in the ocean (Kyle: "Shouldn't we have the zones where they are?") | Every continent's laid out again, with each zone against the zones that its roads and doors go to. A place under the ground or down a well has a dotted line to its door | `tools/qa_quest_overhaul.py` fails on an overlap or a zone off the edge |
+| Mulgore was still marked "not built yet", so Narache, the Bloodhoof Approach, Western Mulgore and the Fallen Bluff Approach weren't on the world map (Kyle spotted it). Everlook, Moonglade, the Undercity, Menethil and the Understory weren't either | They're all placed, and the old "planned" boxes are gone. Zoomed in, every town says its name | `not_placed` in `data/world/world_map_baked.json` |
+| Refuge Pointe had an inn, twenty people and Moor Adders | It's safe, and so is every one of the 98 towns | `tools/qa_town_safe.py` |
+| The new zones had only two hidden places between them | Six more: four skull zones, and two frontier zones behind two of them, with six quest-givers, 20 quests, 12 bosses and six heroic-only epics. Kyle isn't told where | `tools/qa_hidden_zones.py` |
+
 ## 25 Dec 2026 (Darkshore)
 
 | What was wrong | What fixed it | Guard |
