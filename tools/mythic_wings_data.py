@@ -28,9 +28,11 @@ L, WK, CE, DY, RE, CO, EC, UP = D.FIRST
 from tools import mythic_wings_data_2 as DD2  # noqa: E402  (the second eight)
 from tools import mythic_wings_data_3 as DD3  # noqa: E402  (and the third)
 from tools import mythic_wings_data_4 as DD4  # noqa: E402  (and the fourth)
+from tools import mythic_wings_data_5 as DD5  # noqa: E402  (and the fifth)
 BOSSES.update(DD2.BOSSES)
 BOSSES.update(DD3.BOSSES)
 BOSSES.update(DD4.BOSSES)
+BOSSES.update(DD5.BOSSES)
 TRASH_ROWS = {
     "Crust-Walker": (B, "sg_slag_crawler", (L,), "Hot Claw", "fire", "Cracks Open", "dot"),
     "Bathwater Cinder": (B, "elemental_fire_3", (L,), "Lukewarm Slap", "fire", "Flares Up", "debuff"),
@@ -67,6 +69,7 @@ TRASH_ROWS = {
 TRASH_ROWS.update(DD2.TRASH_ROWS)
 TRASH_ROWS.update(DD3.TRASH_ROWS)
 TRASH_ROWS.update(DD4.TRASH_ROWS)
+TRASH_ROWS.update(DD5.TRASH_ROWS)
 TRASH = {f: {n: (r[0], r[1]) for n, r in TRASH_ROWS.items() if f in r[2]} for f in D.FLOORS}
 TRASH_KITS = {n: (r[3], r[4], r[5], r[6]) for n, r in TRASH_ROWS.items()}
 TRASH_ART, SUMMONS = {}, {}
@@ -160,5 +163,6 @@ BOSS_LORE = {
                                       "lately he's started to aim.",
 }
 for _mine, _theirs in ((LOOT, DD2.LOOT), (TRINKETS, DD2.TRINKETS), (LORE, DD2.LORE), (BOSS_LORE, DD2.BOSS_LORE), (LOOT, DD3.LOOT), (TRINKETS, DD3.TRINKETS), (LORE, DD3.LORE), (BOSS_LORE, DD3.BOSS_LORE),
-                      (LOOT, DD4.LOOT), (TRINKETS, DD4.TRINKETS), (LORE, DD4.LORE), (BOSS_LORE, DD4.BOSS_LORE)):
+                      (LOOT, DD4.LOOT), (TRINKETS, DD4.TRINKETS), (LORE, DD4.LORE), (BOSS_LORE, DD4.BOSS_LORE),
+                      (LOOT, DD5.LOOT), (TRINKETS, DD5.TRINKETS), (LORE, DD5.LORE), (BOSS_LORE, DD5.BOSS_LORE)):
     _mine.update(_theirs)

@@ -79,8 +79,9 @@ def main():
     def drawn(sprite):
         return sprite in CS.ALL_SPRITES or sprite in CS.VARIANTS
 
+    lent = {v for v in json.loads((ROOT / "data/raids/raid_sprites.json").read_text(encoding="utf-8")).values() if isinstance(v, str)}    # cut from a prop for a raid, and lent out by name
     for _, s, _only in CS.RULES:
-        if not drawn(s):
+        if not drawn(s) and not (s in lent and (ROOT / f"assets/creatures/{s}.png").exists()):
             bad.append(f"a name rule returns {s!r}, which no sheet draws")
     for t, s in CS.TEMPLATE_FALLBACK.items():
         if not drawn(s):

@@ -78,7 +78,7 @@ AMBIENT = {
     "rfg_halvard": ("Dr. Sverre Lien", "human", M, 52, "up",
                    "I count the herds every morning. Back home there's a thin line of clay in the rock, and above it "
                    "none of these animals ever turn up again. Out there they've got calves. I count the calves twice."),
-    "rfg_priddy": ("Clem Priddy", "human", M, 58, "right",
+    "rfg_priddy": ("Clem Priddy", "human", M, 20, "right",
                   "I'm the preparator, so I'm the one who scrapes the rock off and glues the bits together. I'm "
                   "sixty one and I've been waiting for somebody to ask me what colour they were. They're mostly brown."),
     "rfg_spraggle": ("Spraggle Frock", "gnome", M, 2, "down",

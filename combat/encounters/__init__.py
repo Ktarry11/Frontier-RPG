@@ -92,6 +92,7 @@ def _load():
     from combat.encounters import mythic_wings_2  # noqa: F401  (and the second eight)
     from combat.encounters import mythic_wings_3  # noqa: F401  (and the third)
     from combat.encounters import mythic_wings_4  # noqa: F401  (and the fourth)
+    from combat.encounters import mythic_wings_5  # noqa: F401  (and the fifth)
 
 
 def scripted(name):

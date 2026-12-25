@@ -67,7 +67,7 @@ AMBIENT = {
     "ws_burn_rider": (WS, "Rider Daulet", "human", M, 3, "left",
                       "I ride the burn line every day to see where it's gone. It moves like a herd, slow and then all "
                       "at once, and it always turns toward the grass we need."),
-    "ws_kurgan_keeper": (WS, "Grandmother Zhanar", "human", F, 6, "down",
+    "ws_kurgan_keeper": (WS, "Grandmother Zhanar", "human", F, 39, "down",
                          "The kurgans came through with the grass, and the old ones under them came too. We never "
                          "dug into them at home, because you don't. Something's dug out of them here."),
     # ---- the Scorch

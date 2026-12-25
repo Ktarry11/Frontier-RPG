@@ -2744,6 +2744,70 @@ SPECS["The Old Sky"] = dict(
     ],
 )
 
+# ============================================================================ THE LONG SHADOW AND THE WANDERING WOOD (25 Dec 2026)
+# THE FAR BANK. What came of the calf. A new topology, THE FOOTPRINTS: a big man went across here with one boot on, in a
+# hurry, and every step he took is a hollow as big as a yard. It goes sole, sock, sole, sock, down to a river, and there's
+# only the one more on the other side.
+FB_SN, FB_DS, FB_FE = "assets/tiles/southern_needles/props/", "assets/tiles/desolace/props/", "assets/tiles/feralas/props/"
+
+
+def _boot(x, y):
+    return [(x, y - 5, 9, 12, 0), (x, y + 12, 7.5, 6, 0)]
+
+
+def _bare(x, y):
+    return [(x, y, 8.5, 9.5, 0), (x, y + 13, 6.5, 6, 0)] + [(x - 11 + i * 5.2, y - 14 + abs(i - 1.2) * 1.7, 2.7, 3.2, 0) for i in range(5)]
+
+
+SPECS["The Far Bank"] = dict(
+    slug="far_bank", scatter_clear=True, W=112, H=150, region="The Old Herd", seed=1161,
+    desc="There's a hollow in the ground, and there's a smaller one behind it, and you're standing in the heel. There's another one, a long way on, "
+         "and it's got toes. Somebody very big came through here at a run, and he only had the one boot on. You can hear water.",
+    mode="canyon", shore_w=1.6, lakes=[], rivers=[([(2, 34), (30, 31), (56, 34), (84, 31), (110, 34)], 13)], flats=[(56, 33, 7, 10)],
+    open=[*_boot(74, 126), *_bare(38, 108), *_boot(76, 86), *_bare(38, 66), (56, 46, 46, 7, 0), (56, 32, 50, 9, 0), (56, 15, 30, 11, 0), (92, 16, 9, 7, 0)],
+    outline=[],
+    passes=[([(74, 148), (74, 134)], 9), ([(74, 120), (54, 116), (40, 112)], 6), ([(38, 98), (56, 94), (74, 92)], 6), ([(76, 80), (56, 74), (40, 70)], 6), ([(38, 58), (44, 48)], 8), ([(56, 48), (56, 18)], 9), ([(78, 18), (92, 16)], 6)],
+    rocks=[], roads=[],
+    portal=(74, 147),
+    giver=("hz_farbank_vet", (66, 122)),
+    subzones=[("The Far Bank", 0, 0, 112, 150), ("The First Step", 62, 108, 26, 40), ("The One With No Boot", 26, 90, 26, 34), ("The Longest Step", 64, 70, 26, 32), ("The Last Step on This Side", 26, 50, 26, 34), ("The River He Went Into", 8, 28, 96, 28), ("Where He Got It Out", 26, 4, 80, 24)],
+    materials={"land": ("southern_needles/materials/sn_grass_dirt_mix", "southern_needles/materials/sn_dust_pebbles"), "mud": ("southern_needles/materials/sn_wet_sand", None), "green": ("southern_needles/materials/sn_spring_grass", None),
+               "sand": ("southern_needles/materials/sn_wash_gravel", None), "water_s": ("southern_needles/materials/sn_pool_shallow", None), "water_d": ("southern_needles/materials/sn_pool_deep", None), "rock": ("southern_needles/materials/sn_layered_stone", None)},
+    regions={"mud": [(74, 122, 6, 7), (38, 108, 5, 7), (76, 82, 6, 7), (38, 66, 5, 7)], "green": [(56, 18, 24, 10), (56, 46, 40, 4)]},
+    tint=(1.04, 1.0, 0.94), dark=0.1,
+    scatter=[("sn_grass_tuft", FB_SN, 2, "core", 14, "edge", 1162, 5), ("fe_reeds", FB_FE, 3, "core", 9, "edge", 1163, 7), ("sn_boulder_red", FB_SN, 3, "core", 7, "edge", 1164, 9), ("sn_desert_sage", FB_SN, 3, "core", 8, "edge", 1165, 7)],
+    props=[("ds_unclaimed_tent", FB_DS, 81, 117, 5, "core"), ("sn_cook_fire", FB_SN, 70, 118, 3, "core"), ("sn_water_trough", FB_SN, 80, 128, 3, "core"), ("ds_kodo_ribcage", FB_DS, 16, 48, 5, "core"), ("sn_toppled_column", FB_SN, 94, 50, 4, "core"),
+           ("ds_horn_ring", FB_DS, 56, 11, 5, "core"), ("sn_cairn", FB_SN, 40, 14, 4, "core"), ("sn_cairn", FB_SN, 72, 14, 4, "core"), ("ds_spirit_cairn", FB_DS, 92, 13, 4, "core")],
+)
+# APRIL. Where the daffodils went. A new topology, THE DAFFODIL: a stalk, two leaves, six petals and a trumpet in the middle.
+AP_AS = "assets/tiles/aspen/props/"
+
+
+def _petals(cx, cy):
+    import math
+    return [(round(cx + 24 * math.cos(math.radians(a)), 1), round(cy + 22 * math.sin(math.radians(a)), 1), 11.5, 9.5, 0) for a in range(30, 390, 60)]
+
+
+SPECS["April"] = dict(
+    slug="april", scatter_clear=True, W=120, H=140, region="The Winter Ground", seed=1171,
+    desc="It's warm. There's grass, and it's wet, and there's a bee. It's the spring that nobody in the wood's ever been home for. There are daffodils up to your knees, "
+         "as far as you can see, and they've all got their backs to you, and then one of them turns round.",
+    mode="canyon", shore_w=1.0, lakes=[], rivers=[], flats=[],
+    open=[(60, 44, 14, 13, 0), *_petals(60, 44), (30, 104, 12, 6, 0.5), (92, 112, 12, 6, -0.5)],
+    outline=[],
+    passes=[([(60, 138), (62, 112), (60, 84), (60, 60)], 9), ([(61, 116), (44, 112), (24, 98), (16, 88)], 7), ([(61, 124), (78, 118), (98, 106), (106, 96)], 7)],
+    rocks=[], roads=[],
+    portal=(60, 137),
+    giver=("hz_april_wilf", (66, 128)),
+    subzones=[("April", 0, 0, 120, 140), ("The Stalk of It", 50, 72, 22, 66), ("The Long Leaf", 10, 82, 36, 30), ("The Short Leaf", 80, 90, 34, 30), ("The Six Petals", 22, 8, 78, 74), ("The Trumpet", 46, 31, 28, 27)],
+    materials={"land": ("moonglade/ground/mg_grass_long", "feralas/ground/fe_dream_grass"), "gold": ("desolace/ground/ds_bloom_gold", None), "petal": ("feralas/ground/fe_dream_flowers", None), "sand": ("moonglade/ground/mg_wildflowers", None),
+               "water_s": ("feralas/ground/fe_river_shallow", None), "water_d": ("feralas/ground/fe_river_deep", None), "rock": ("moonglade/ground/mg_mountain_rock", None)},
+    regions={"petal": [(x, y, 9, 7) for (x, y, _a, _b, _c) in _petals(60, 44)], "gold": [(60, 44, 13, 12)]},
+    tint=(1.04, 1.03, 0.92), dark=0.04,
+    scatter=[("ds_desert_gold", FB_DS, 2, "core", 26, "edge", 1172, 4), ("asp_wildflowers", AP_AS, 2, "core", 14, "edge", 1173, 6), ("fe_flower_shrub", FB_FE, 3, "core", 8, "edge", 1174, 8), ("asp_aspen_young", AP_AS, 5, "core", 7, "edge", 1175, 9)],
+    props=[("ds_desert_gold", FB_DS, 52, 40, 3, "core"), ("ds_desert_gold", FB_DS, 68, 40, 3, "core"), ("ds_desert_gold", FB_DS, 60, 52, 3, "core"), ("fe_garden_bed", FB_FE, 55, 126, 3, "core"), ("fe_garden_bed", FB_FE, 56, 120, 3, "core"), ("fe_woodpile", FB_FE, 66, 122, 3, "core")],
+)
+
 #: each map's portal tile (its way out, and where its secret door leads)
 PORTALS = {n: s["portal"] for n, s in SPECS.items()}
 

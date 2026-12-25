@@ -140,7 +140,7 @@ OUTSIDE = {
     "sis_caravan_leader": (SS, "Zeinabou walet Attaher", "human", F, 58, "down",
                           "You're welcome in my camp. We left Agadez with ninety people and two hundred camels, and we "
                           "arrived somewhere with two moons. I haven't lost one of my people yet, so sit where I can see you."),
-    "sis_salt_trader": (SS, "Old Akli ag Moussa", "human", M, 61, "left",
+    "sis_salt_trader": (SS, "Old Akli ag Moussa", "human", M, 44, "left",
                        "I've traded salt for sixty years, and I'll tell you the secret, which is that you're never in a "
                        "hurry. The hive sent one of its own to buy from me. It was in a hurry."),
     "sis_smith": (SS, "Mina the Silversmith", "human", F, 23, "right",

@@ -35,7 +35,7 @@ D.FOUND = {
 HIDDEN = {"Lost Property": "The Understory"}
 EGGS = {
     "The Lakkari Basin": ("egg_ug_hamish", dict(
-        name="Old Hamish Pell", race="human", gender="male", appearance_variant=0,
+        name="Old Hamish Pell", race="human", gender="male", appearance_variant=11,
         greeting=("Oh, good, you've found the tour! Do come in. I had it all planned, you know, with little cars, and a "
                   "restaurant, and a very good cook. Everything was going to run on a rail. My grandchildren would've loved "
                   "it. Then the fences went off. I still think that it was a lovely idea. Would you like some ice cream before "

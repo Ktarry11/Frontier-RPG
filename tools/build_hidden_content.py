@@ -1899,7 +1899,7 @@ def write_people():
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
              + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests() + gorge_hidden_quests()
              + steppes_hidden_quests() + sea_hidden_quests() + desolace_hidden_quests() + ungoro_hidden_quests()
-             + silithus_hidden_quests())
+             + silithus_hidden_quests() + homebrew_hidden_quests())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -3715,11 +3715,13 @@ def write_node_pools():
     p = DATA / "gathering/node_pools.json"
     doc = json.loads(p.read_text(encoding="utf-8"))
     z = doc["zones"]
+    new = False
     for zone, parent in NODE_PARENT.items():
         src = z.get(parent)
-        if not src:
-            continue
         key = zone_key(zone)
+        if not src or key in z:                 # one that's there already has had its table tuned since: leave it be
+            continue
+        new = True
         z.pop(zone.lower().replace(" ", "_").replace("'", ""), None)     # the old spelling
         pool = json.loads(json.dumps(src))
         pool["slots"] = int(round(pool.get("slots", 12) * 1.5))
@@ -3729,10 +3731,17 @@ def write_node_pools():
         z[key] = pool
         _fit_fish(pool, zone)
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if not new:
+        return
     # A skull zone sits a level or two off its parent, so a copied table can hold a herb or ore
     # that is too low to be worth picking there. The same retable every other zone goes through.
     import subprocess
+    before = json.loads(p.read_text(encoding="utf-8"))["zones"]
     subprocess.run([sys.executable, str(ROOT / "tools/retable_gathering_nodes.py"), "--apply"], check=True)
+    after = json.loads(p.read_text(encoding="utf-8"))        # and it only gets to change the hidden places: it took the Unwound Hours' own herbs off them on 25 Dec
+    ours = {zone_key(q) for q in NODE_PARENT}
+    after["zones"] = {k: (v if k in ours else before.get(k, v)) for k, v in after["zones"].items()}
+    p.write_text(json.dumps(after, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def _fit_fish(pool, zone):
@@ -5552,7 +5561,7 @@ ZONES["The Old Sky"] = dict(
         ],
     },
 )
-NPCS["hz_oldsky_storyteller"] = dict(name="Grandmother Fatoumata", zone="The Old Sky", race="human", gender="female", variant=6,
+NPCS["hz_oldsky_storyteller"] = dict(name="Grandmother Fatoumata", zone="The Old Sky", race="human", gender="female", variant=22,
                                      greeting="Lie down, there's room. No, on your back, or you'll miss it. Don't say anything for a "
                                               "minute. There. That one's the camel, and those are her feet.")
 DROPS["Fallen Spark"] = ("oldsky_spark", "Spark in a Jar", "A speck of light that's still trying to go up. The jar's quite light, too.", 0.75)
@@ -5625,6 +5634,175 @@ def silithus_hidden_quests():
     ]
 
 
+# ============================================================================ THE LONG SHADOW AND THE WANDERING WOOD (25 Dec 2026)
+# What came of the calf, and where the daffodils went. Placed blind (Kyle is never told where).
+_FB, _AP = (31, 33), (16, 18)
+
+ZONES["The Far Bank"] = dict(
+    kind="skull", parent="The Old Herd", levels=_FB,
+    creatures={
+        "Pike in the Shallows": _creature("beast_fast", 31, False, "eel_electric_1", DMG("Snap", 1.05), DOT("Long Teeth", 0.4, sch="physical"), DMG("Out of Nowhere", 1.5, 3)),
+        "Bank That's Giving Way": _creature("elemental_bruiser", 31, False, "elemental_earth_2", DMG("Slump"), DEB("Up to Your Ankles", agility=-14), BUF("Settles", armor=60)),
+        "What Got the Other Calves": _creature("beast_large", 32, False, "bayou_bull_gator", DMG("Roll", 1.05), DMG("Drags You In", 1.6, 3), DOT("Hangs On", 0.42, sch="physical")),
+        "Fly the Size of a Dog": _creature("beast_fast", 32, False, "si_wasp", DMG("Bite", 0.95), DOT("Itches", 0.35, sch="magic"), DEB("In Your Ear", intellect=-14, spirit=-14)),
+        "The River, That Night": _creature("elemental_bruiser", 33, True, "md_moonwater",
+            DMG("Comes Down All at Once", sch="frost"), DMG("A Whole Tree", 1.8, 3), DEB("Out of Your Depth", agility=-20, strength=-20), DOT("Cold", 0.5, sch="frost", d=4), DMG("Under", 1.3, 4, "frost")),
+        "The Calf, All Grown Up": _creature("beast_large", 33, True, "ps_woolly_rhino",
+            DMG("Leans on You"), DMG("Puts His Head Down", 1.8, 3), BUF("Not One Step Further", armor=100, magic_resistance=60), DEB("Stamps", agility=-20, intellect=-20), DMG("Bellows", 1.3, 4)),
+    },
+    encounters=_skull_table("The Far Bank", {"Bank That's Giving Way": 3, "Fly the Size of a Dog": 2}, {
+        "The Far Bank": {"Bank That's Giving Way": 3, "Fly the Size of a Dog": 2},
+        "The First Step": {"Fly the Size of a Dog": 3},
+        "The One With No Boot": {"Bank That's Giving Way": 3, "Fly the Size of a Dog": 3},
+        "The Longest Step": {"Bank That's Giving Way": 4, "What Got the Other Calves": 1},
+        "The Last Step on This Side": {"What Got the Other Calves": 3, "Fly the Size of a Dog": 2},
+        "The River He Went Into": {"Pike in the Shallows": 4, "What Got the Other Calves": 3, "The River, That Night": 0},
+        "Where He Got It Out": {"Pike in the Shallows": 2, "The Calf, All Grown Up": 0}}),
+    weights={},
+    loot={
+        "The River, That Night": [
+            ("Mantle of the High Water", "shoulder", "of the Prophet", "There's a line on it, and there's a date, and somebody's written 'never again'.", "cloth", None, "epic"),
+            ("Flood-Worn Greaves", "legs", "of the Champion", "It's rounded off all of the corners.", "plate", None),
+            ("Reed-Cutter", "main_hand", "of the Tiger", "It's been a long way, and it's still got an edge.", None, "dagger"),
+            ("Gauntlets Full of Silt", "hands", "of the Hunt", "You tip them out, and there's always some more.", "mail", None),
+            ("Smooth Round Pebble", "ring", "of the Sorcerer", "It took nine thousand years to get it like that.", None, None),
+        ],
+        "The Calf, All Grown Up": [
+            ("Halter He's Grown Out Of", "neck", "of the Bear", "It's got a tag on it. The tag's got a hat on.", None, None, "epic"),
+            ("Bull-Hide Jerkin", "chest", "of the Monkey", "He shed it one spring, and he went and got another.", "leather", None),
+            ("Boots of the Last Ford", "feet", "of the Prophet", "They're dry on the inside.", "cloth", None),
+            ("Horn-Tipped Maul", "main_hand", "of the Bear", "He'd broken it off on the gate.", None, "mace_2h"),
+            ("Girdle of Standing Still", "waist", "of the Defender", "He was told to wait there. It runs in the family.", "plate", None),
+        ],
+    },
+)
+ZONES["April"] = dict(
+    kind="skull", parent="The Winter Ground", levels=_AP,
+    creatures={
+        "Bee With a Great Deal On": _creature("beast_fast", 16, False, "cw_honeyguard_wasp", DMG("Bumps Into You", 0.95), DOT("Sting", 0.35, sch="magic"), DEB("Pollen", agility=-10)),
+        "Lamb, Sprung": _creature("beast_large", 16, False, "tf_fair_goat", DMG("All Four Feet"), DMG("Boing", 1.5, 3), BUF("Can't Be Told", armor=30)),
+        "Sudden Shower": _creature("elemental_caster", 17, False, "elemental_water", DMG("Down Your Neck", sch="frost"), DEB("Soaks You", intellect=-10, spirit=-10), DMG("With the Sun Still Out", 1.4, 3, "frost")),
+        "Bulb Thief": _creature("beast_fast", 17, False, "cs_thornback_hedgehog", DMG("Nips"), DOT("Digs", 0.35, sch="physical"), DMG("Rolls Up at You", 1.5, 3)),
+        "The Hare Who's Madder Than March": _creature("beast_fast", 18, True, "sk_sky_hare",
+            DMG("Boxes Your Ears"), DMG("Left, Right, Left", 1.7, 3), BUF("Runs Rings Round You", agility=14), DEB("What Day Is It", intellect=-14, spirit=-14), DMG("Kicks Off Your Hat", 1.2, 4)),
+        "The Last Bit of Snow": _creature("elemental_bruiser", 18, True, "sf_glacier_hulk",
+            DMG("Slides Off the Roof", sch="frost"), DMG("Everything That's Left", 1.7, 3, "frost"), BUF("In the Shade of the Wall", armor=70, magic_resistance=40), DEB("Drips on You", agility=-14, strength=-14), DMG("Won't Go", 1.2, 4, "frost")),
+    },
+    encounters=_skull_table("April", {"Bee With a Great Deal On": 3, "Lamb, Sprung": 2}, {
+        "April": {"Bee With a Great Deal On": 3, "Lamb, Sprung": 2},
+        "The Stalk of It": {"Lamb, Sprung": 3, "Bulb Thief": 2},
+        "The Long Leaf": {"Bulb Thief": 4, "Sudden Shower": 2, "The Hare Who's Madder Than March": 0},
+        "The Short Leaf": {"Lamb, Sprung": 3, "Sudden Shower": 2},
+        "The Six Petals": {"Bee With a Great Deal On": 4, "Sudden Shower": 2},
+        "The Trumpet": {"Bee With a Great Deal On": 3, "The Last Bit of Snow": 0}}),
+    weights={},
+    loot={
+        "The Hare Who's Madder Than March": [
+            ("Boxing Wraps", "hands", "of the Monkey", "They've got a carrot in each of them.", "leather", None),
+            ("Hop-Skip Boots", "feet", "of the Tiger", "It's very hard to walk in a straight line in them.", "leather", None),
+            ("Long-Eared Hood", "head", "of the Sorcerer", "You can hear the grass growing.", "cloth", None),
+            ("Form-Lined Vest", "chest", "of the Hunt", "It's what you call a hare's bed.", "mail", None),
+            ("Lucky Foot, Still Attached Once", "neck", "of the Champion", "He says that he wasn't using it.", None, None),
+        ],
+        "The Last Bit of Snow": [
+            ("Snowdrop Pendant", "neck", "of the Prophet", "It came up through the middle of it, and it didn't ask.", None, None),
+            ("Thaw-Bright Breastplate", "chest", "of the Defender", "It's been dripping since March.", "plate", None),
+            ("Meltwater Wand", "ranged", "of the Sorcerer", "It's down to about half of what it was.", None, "wand"),
+            ("Gutter-Ice Blade", "main_hand", "of the Champion", "It hung over the back door all winter.", None, "sword_1h"),
+            ("Muddy Leggings", "legs", "of the Bear", "They were white this morning.", "plate", None),
+        ],
+    },
+)
+NPCS["hz_farbank_vet"] = dict(name="Kendra Wojcik, Large Animals", zone="The Far Bank", race="human", gender="female", variant=31,
+                              greeting="I'm a vet. I did cattle, out past Red Deer, and I thought that I'd seen a big one. Watch where you're "
+                                       "standing, that's a heel.")
+NPCS["hz_april_wilf"] = dict(name="Wilf Appleyard, Retired", zone="April", race="human", gender="male", variant=52,
+                             greeting="Now then, mind the edges. I've just done those. I had an allotment in Barnsley for forty years, and I never had a "
+                                      "spring like this one. It's been going since I got here.")
+DROPS["What Got the Other Calves"] = ("farbank_tag", "Ear Tag With a Hat on It", "It's as big as a dinner plate, and it's been chewed. The mark on it's a hat.", 0.75)
+DROPS["Bulb Thief"] = ("april_bulb", "Daffodil Bulb", "It's got a very small label tied to it, and it says 'N. Marrow', and a year.", 0.75)
+NODE_PARENT.update({"The Far Bank": "old_herd", "April": "winter_ground"})
+HOMEBREW_LEVELS = {"The Far Bank": list(_FB), "April": list(_AP)}
+
+
+def homebrew_hidden_quests():
+    f, a = "the_far_bank", "april"
+    return [
+        Q("hz_farbank_tracks", "Follow the Feet", "hz_farbank_vet", f, _FB[0],
+          [{"type": "kill", "target": "Fly the Size of a Dog", "count": 6}, {"type": "kill", "target": "Bank That's Giving Way", "count": 5}],
+          "I followed a set of tracks in here. I do that, it's a habit, you see a hoof and you want to know who's on the end of it. I'd gone about a mile before I looked "
+          "behind me, and I saw that I'd been walking in a footprint. He was running, and he was heavy, and he'd only got the one boot on. Look, there's his toes. And there's "
+          "a calf that's gone through ahead of him, and she was in trouble. I've had a hundred calls like that, and it's always at night, and it's always raining. I want to get "
+          "down to the water, but the bank won't hold still, and the flies in here would carry off a dog. Clear me a way down, will you?",
+          "If the ground sits up, then you want to be standing on a different bit of it.",
+          "That's better, I can hear it now. That's a big river.\n\nHe didn't slow down, did you notice? They're further apart the closer you get. He'd have been able to hear it bawling.",
+          R(_FB[0], ("Tracker's Long Coat", "back", "of the Tiger", None, None, "Cloak (Agi/Crit)"), ("Calving Gloves", "hands", "of the Prophet", "cloth", None, "Cloth Gloves (Int/Spi/Healing)"),
+            ("Mud-Caked Sabatons", "feet", "of the Champion", "plate", None, "Plate Boots (Str/Sta)")), nxt="hz_farbank_tags"),
+        Q("hz_farbank_tags", "Who They Belonged To", "hz_farbank_vet", f, _FB[0] + 1,
+          [{"type": "fetch", "target": "farbank_tag", "count": 6}],
+          "There were others. I found an ear tag down by the last step, and it's as big as a plate, and it's got a hat stamped on it. That's somebody's mark. He knew every one of them, "
+          "I'd bet you anything, people like that do. There's a thing that lies in the shallows, and it's been taking calves out of this river for about as long as there's been a river, "
+          "and it's still got the tags in it. I know that it won't bring them back. When I lost one, I'd always take the tag off, and I'd give it to the farmer. I'd say that I was sorry. "
+          "They never knew what to do with it, and they always put it in their pocket.",
+          "You'll want to keep out of the water, as far as you can. They look just like a log until they don't.",
+          "That's six of them. I've washed them.\n\nI'm going to put them up on that far side, in a row, under the big tree. I'd like him to be able to see that somebody wrote it down.",
+          R(_FB[0] + 1, ("Tag on a Cord", "neck", "of the Monkey", None, None, "Necklace (Agi/Sta)"), ("Waders of the Far Side", "legs", "of the Hunt", "mail", None, "Mail Legs (Agi/Int/AP)"),
+            ("Herd-Keeper's Ring", "ring", "of the Prophet", None, None, "Ring (Int/Spi)")), nxt="hz_farbank_river"),
+        Q("hz_farbank_river", "The River, That Night", "hz_farbank_vet", f, _FB[1],
+          [{"type": "kill", "target": "The River, That Night", "count": 1}, {"type": "kill", "target": "Pike in the Shallows", "count": 5}],
+          "I've worked it out, from the bank. It wasn't this river. This one's quite a nice river. It'd rained in the hills for a week, and it came down all in the one night, like a wall, with "
+          "whole trees in it. It's happened to me. You stand there with a rope, and you know that if you go in then you won't be coming out, and the calf's looking at you. And you tell "
+          "yourself that you'll only go up to your waist. That night never went away. It's still in there, round the ford, going up and down. I can't get across while it's there, and I've "
+          "got to see the other side. I've got to know if he did it.",
+          "Don't let it get behind you. A river's only brave from the front, and that's the one thing that I know about them.",
+          "It's gone down. Look at it! You can see the stones.\n\nThere's one more on the other side. You can see it from here. It's just the one foot, right on the edge, and it's deep, as if he'd "
+          "had something very heavy on his shoulders. And then there isn't another one. There's only little ones, going off up the bank. There's four little feet.",
+          R(_FB[1], ("Rope That Held", "waist", "of the Bear", "plate", None, "Plate Belt (Str/Sta)"), ("Robe of the Quiet Ford", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)"),
+            ("Ford-Walker's Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)")), nxt="hz_farbank_calf", elite=True),
+        Q("hz_farbank_calf", "Good Lad", "hz_farbank_vet", f, _FB[1],
+          [{"type": "kill", "target": "The Calf, All Grown Up", "count": 1}],
+          "So he got it out. I'm not going to cry, I'm at work. He put it on the bank, and it took him. And it's still here! It's on the other side, and it's as big as a church, and it won't let "
+          "anybody near. I did try. I had a bucket. It put its head down, and it pawed a hole that you could've parked in. It's standing in the exact spot where he set it down. He'll have said, 'You stop there,' "
+          "and he'd have said that he wouldn't be a minute. I think that's just how he talked. I can't get close enough to look at its feet, and it's got a stone in one of them, and it's limping, and it "
+          "won't sit down. You'll have to wear it out for me. You go easy, and you call it a good lad.",
+          "It isn't wicked. It's a good animal that was told to stay.",
+          "Hold the lamp. There, that's it out. It wasn't a big one. It never is.\n\nI've told it. I said, 'He's not coming back, but he got you across, and you waited, and you've done ever so well.' It put its nose in my "
+          "neck, and it knocked me flat.\n\nYou can hear a bell, up over the top. There's a whole lot of them, somewhere. It's got its ears up. I've opened the gate.",
+          R(_FB[1], ("Good Lad", "main_hand", "of the Bear", None, "axe_2h", "Two-Hand Axe (Str/Sta)"), ("Gate-Opener's Staff", "two_hand", "of the Prophet", None, "staff", "Staff (Int/Spi)"),
+            ("Bell-Hearer's Shoulderguards", "shoulder", "of the Tiger", "leather", None, "Leather Shoulders (Agi/Crit)")), elite=True),
+        Q("hz_april_bulbs", "Somebody Planted These", "hz_april_wilf", a, _AP[0],
+          [{"type": "fetch", "target": "april_bulb", "count": 6}, {"type": "kill", "target": "Lamb, Sprung", "count": 5}],
+          "I thought that they were wild. You do, with daffs, they get everywhere. Then I dug one up, and there was a label on it, done in pencil. It says 'N. Marrow', and there's a year, and they've "
+          "all got them. There's one lot for every year, and there's seventy-one years. That's somebody who's put in a hundred or so bulbs every back-end, and she's never missed. That's what I call a gardener. And there's hedgehogs in "
+          "here digging them up! They stack them in the hedge. I'd have a go at them myself, but it's my back, and I keep on getting knocked over by lambs. Would you see about the lambs, and get me "
+          "those bulbs back, and I'll have them in again by tea?",
+          "Bring them back with the pointed end up. I'm only telling you because you'd be amazed.",
+          "That's all of them. I've put them in, and I've watered them, and I turned round, and they were up.\n\nI don't know where she's got to, this Marrow. I keep on looking for her. You'd think that she'd want to come and see.",
+          R(_AP[0], ("Allotment Cap", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)"), ("Dibber", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
+            ("Kneeling Greaves", "legs", "of the Champion", "plate", None, "Plate Legs (Str/Sta)")), nxt="hz_april_hare"),
+        Q("hz_april_hare", "Madder Than March", "hz_april_wilf", a, _AP[1],
+          [{"type": "kill", "target": "The Hare Who's Madder Than March", "count": 1}, {"type": "kill", "target": "Bee With a Great Deal On", "count": 5}],
+          "It's been the first fine day of the year since I got here. It's lovely, and I'd not change it. But it's never got to be the second one. I'd got my beans on the windowsill, and I "
+          "thought to myself, 'I'll put those out when it's warmed up a bit,' and it's never warmed up a bit. There's a hare down on the Long Leaf, and I blame him. He's supposed to go mad in March, "
+          "and then he's supposed to stop. He's not stopped. He's boxed my ears, and he's boxed the wheelbarrow. As long as he's at it, we can't get on. And mind out for the bees. They're not "
+          "nasty, they've just got a great deal on.",
+          "He leads with his left. I've had a look at it, close up.",
+          "He's having a lie-down. Bless him, he's worn out.\n\nI felt that. Did you feel it? The shadows have moved. They've gone about an inch. I've put my beans out.",
+          R(_AP[1], ("Second Fine Day", "ring", "of the Sorcerer", None, None, "Ring (Int/Sta)"), ("Bee-Proof Gauntlets", "hands", "of the Hunt", "mail", None, "Mail Gloves (Agi/Int/AP)"),
+            ("Ear-Boxer's Belt", "waist", "of the Monkey", "leather", None, "Leather Belt (Agi/Sta)")), nxt="hz_april_snow", elite=True),
+        Q("hz_april_snow", "The Last Bit of Snow", "hz_april_wilf", a, _AP[1],
+          [{"type": "kill", "target": "The Last Bit of Snow", "count": 1}, {"type": "kill", "target": "Sudden Shower", "count": 4}],
+          "You know that heap that you get? It's behind the shed, or it's at the bottom of a wall. It's been spring for a month, and there's crocuses, and it's still sat there, and it's gone grey. Well, there's one of those in here. "
+          "It's right in the middle, in the trumpet, and it won't go. It's all that's left of seventy-one winters. I went and I shouted at it. It's got nowhere else to be, I do see that. But there's a corner "
+          "under it that hasn't had any sun yet. There'll be a label in there with this year on it. I'd like to see that one come up before I put my tools away. Would you give it a shove?",
+          "It'll come down on you all in the one go. They do that. It's never when you're looking.",
+          "There it is! Would you look at that! That's this year's. It's only a little one, and it's got its head down, it's shy.\n\nI'll tell you what, you take one. You take that one there. If you ever run into this N. Marrow, then you give "
+          "it to her, and you tell her that they all came up. You tell her that there's nine thousand, and I counted, and they all came up.",
+          R(_AP[1], ("One of the Nine Thousand", "off_hand", "of the Prophet", None, "tome", "Off-Hand (Int/Spi)"), ("Snow-Shovel", "main_hand", "of the Bear", None, "mace_2h", "Two-Hand Mace (Str/Sta)"),
+            ("Shed-Door Shield", "off_hand", "of the Defender", None, "shield", "Shield (Sta/Def)")), elite=True),
+    ]
+
+
 def main():
     kits, creatures, loot, registry, enc = build()
     _check_names(creatures)
@@ -5668,6 +5846,7 @@ def main():
     lv["zones"].update(DESOLACE_LEVELS)
     lv["zones"].update(UNGORO_LEVELS)
     lv["zones"].update(SILITHUS_LEVELS)
+    lv["zones"].update(HOMEBREW_LEVELS)
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()

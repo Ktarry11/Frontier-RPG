@@ -7,6 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (the fifth eight mythics)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Thirty-two mythic dungeons | Forty, each with a wing of its own (`tools/handbuilt_mythic_wings_5.py`) | `qa_mythic` |
+| The homebrew levelling zones hadn't got one hidden place between them | Two new skull zones, with their own bosses, heroic-only epics and quests (`tools/build_home_hidden.py`). Counts only here | `qa_hidden_zones`, `qa_hidden_heroics` |
+| Twenty-five people who say that they're old, or whose name does, were drawn young: Nan Marrow is 91, and she had a girl's sprite | They've all got an old person's sprite now, in the data and in the tool that builds each of them | Look at the face sheet (`world/race_registry.sprite_base_path`) before giving somebody a number |
+
 ## 25 Dec 2026 (the Wandering Wood)
 
 | What was wrong | What fixed it | Guard |

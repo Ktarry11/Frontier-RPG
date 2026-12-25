@@ -13794,6 +13794,528 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_farbank_tracks",
+      "title": "Follow the Feet",
+      "giver_npc_id": "hz_farbank_vet",
+      "zone": "the_far_bank",
+      "level_min": 31,
+      "level_max": 33,
+      "elite": false,
+      "description": "I followed a set of tracks in here. I do that, it's a habit, you see a hoof and you want to know who's on the end of it. I'd gone about a mile before I looked behind me, and I saw that I'd been walking in a footprint. He was running, and he was heavy, and he'd only got the one boot on. Look, there's his toes. And there's a calf that's gone through ahead of him, and she was in trouble. I've had a hundred calls like that, and it's always at night, and it's always raining. I want to get down to the water, but the bank won't hold still, and the flies in here would carry off a dog. Clear me a way down, will you?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fly the Size of a Dog",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Bank That's Giving Way",
+          "count": 5
+        }
+      ],
+      "reward_exp": 3386,
+      "reward_gold": 12958,
+      "accept_text": "If the ground sits up, then you want to be standing on a different bit of it.",
+      "turn_in_text": "That's better, I can hear it now. That's a big river.\n\nHe didn't slow down, did you notice? They're further apart the closer you get. He'd have been able to hear it bawling.",
+      "unique_item_defs": [
+        {
+          "name": "Tracker's Long Coat",
+          "slot": "back",
+          "item_level": 35,
+          "rarity": "rare",
+          "required_level": 31,
+          "primary_stats": {
+            "strength": 8,
+            "agility": 8
+          },
+          "label": "Cloak (Agi/Crit)"
+        },
+        {
+          "name": "Calving Gloves",
+          "slot": "hands",
+          "item_level": 35,
+          "rarity": "rare",
+          "required_level": 31,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_type": "cloth",
+          "armor_value": 39,
+          "label": "Cloth Gloves (Int/Spi/Healing)"
+        },
+        {
+          "name": "Mud-Caked Sabatons",
+          "slot": "feet",
+          "item_level": 35,
+          "rarity": "rare",
+          "required_level": 31,
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_type": "plate",
+          "armor_value": 190,
+          "label": "Plate Boots (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_farbank_tags"
+    },
+    {
+      "quest_id": "hz_farbank_tags",
+      "title": "Who They Belonged To",
+      "giver_npc_id": "hz_farbank_vet",
+      "zone": "the_far_bank",
+      "level_min": 32,
+      "level_max": 34,
+      "elite": false,
+      "description": "There were others. I found an ear tag down by the last step, and it's as big as a plate, and it's got a hat stamped on it. That's somebody's mark. He knew every one of them, I'd bet you anything, people like that do. There's a thing that lies in the shallows, and it's been taking calves out of this river for about as long as there's been a river, and it's still got the tags in it. I know that it won't bring them back. When I lost one, I'd always take the tag off, and I'd give it to the farmer. I'd say that I was sorry. They never knew what to do with it, and they always put it in their pocket.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "farbank_tag",
+          "count": 6
+        }
+      ],
+      "reward_exp": 3495,
+      "reward_gold": 13376,
+      "accept_text": "You'll want to keep out of the water, as far as you can. They look just like a log until they don't.",
+      "turn_in_text": "That's six of them. I've washed them.\n\nI'm going to put them up on that far side, in a row, under the big tree. I'd like him to be able to see that somebody wrote it down.",
+      "unique_item_defs": [
+        {
+          "name": "Tag on a Cord",
+          "slot": "neck",
+          "item_level": 36,
+          "rarity": "rare",
+          "required_level": 32,
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 9
+          },
+          "label": "Necklace (Agi/Sta)"
+        },
+        {
+          "name": "Waders of the Far Side",
+          "slot": "legs",
+          "item_level": 36,
+          "rarity": "rare",
+          "required_level": 32,
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_type": "mail",
+          "armor_value": 189,
+          "label": "Mail Legs (Agi/Int/AP)"
+        },
+        {
+          "name": "Herd-Keeper's Ring",
+          "slot": "ring",
+          "item_level": 36,
+          "rarity": "rare",
+          "required_level": 32,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "label": "Ring (Int/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_farbank_river"
+    },
+    {
+      "quest_id": "hz_farbank_river",
+      "title": "The River, That Night (Elite)",
+      "giver_npc_id": "hz_farbank_vet",
+      "zone": "the_far_bank",
+      "level_min": 33,
+      "level_max": 35,
+      "elite": true,
+      "description": "I've worked it out, from the bank. It wasn't this river. This one's quite a nice river. It'd rained in the hills for a week, and it came down all in the one night, like a wall, with whole trees in it. It's happened to me. You stand there with a rope, and you know that if you go in then you won't be coming out, and the calf's looking at you. And you tell yourself that you'll only go up to your waist. That night never went away. It's still in there, round the ford, going up and down. I can't get across while it's there, and I've got to see the other side. I've got to know if he did it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The River, That Night",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Pike in the Shallows",
+          "count": 5
+        }
+      ],
+      "reward_exp": 6270,
+      "reward_gold": 25080,
+      "accept_text": "Don't let it get behind you. A river's only brave from the front, and that's the one thing that I know about them.",
+      "turn_in_text": "It's gone down. Look at it! You can see the stones.\n\nThere's one more on the other side. You can see it from here. It's just the one foot, right on the edge, and it's deep, as if he'd had something very heavy on his shoulders. And then there isn't another one. There's only little ones, going off up the bank. There's four little feet.",
+      "unique_item_defs": [
+        {
+          "name": "Rope That Held",
+          "slot": "waist",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 33,
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 10
+          },
+          "armor_type": "plate",
+          "armor_value": 201,
+          "label": "Plate Belt (Str/Sta)"
+        },
+        {
+          "name": "Robe of the Quiet Ford",
+          "slot": "chest",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 33,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_type": "cloth",
+          "armor_value": 60,
+          "label": "Cloth Chest (Int/Spi/Healing)"
+        },
+        {
+          "name": "Ford-Walker's Hauberk",
+          "slot": "chest",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 33,
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_type": "mail",
+          "armor_value": 194,
+          "label": "Mail Chest (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": "hz_farbank_calf"
+    },
+    {
+      "quest_id": "hz_farbank_calf",
+      "title": "Good Lad (Elite)",
+      "giver_npc_id": "hz_farbank_vet",
+      "zone": "the_far_bank",
+      "level_min": 33,
+      "level_max": 35,
+      "elite": true,
+      "description": "So he got it out. I'm not going to cry, I'm at work. He put it on the bank, and it took him. And it's still here! It's on the other side, and it's as big as a church, and it won't let anybody near. I did try. I had a bucket. It put its head down, and it pawed a hole that you could've parked in. It's standing in the exact spot where he set it down. He'll have said, 'You stop there,' and he'd have said that he wouldn't be a minute. I think that's just how he talked. I can't get close enough to look at its feet, and it's got a stone in one of them, and it's limping, and it won't sit down. You'll have to wear it out for me. You go easy, and you call it a good lad.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Calf, All Grown Up",
+          "count": 1
+        }
+      ],
+      "reward_exp": 6270,
+      "reward_gold": 25080,
+      "accept_text": "It isn't wicked. It's a good animal that was told to stay.",
+      "turn_in_text": "Hold the lamp. There, that's it out. It wasn't a big one. It never is.\n\nI've told it. I said, 'He's not coming back, but he got you across, and you waited, and you've done ever so well.' It put its nose in my neck, and it knocked me flat.\n\nYou can hear a bell, up over the top. There's a whole lot of them, somewhere. It's got its ears up. I've opened the gate.",
+      "unique_item_defs": [
+        {
+          "name": "Good Lad",
+          "slot": "main_hand",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 33,
+          "weapon_type": "axe_2h",
+          "primary_stats": {
+            "strength": 28,
+            "stamina": 28
+          },
+          "weapon_damage_min": 91,
+          "weapon_damage_max": 124,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Axe (Str/Sta)"
+        },
+        {
+          "name": "Gate-Opener's Staff",
+          "slot": "two_hand",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 33,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 20,
+            "spirit": 20
+          },
+          "secondary_stats": {
+            "healing_power": 36
+          },
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Spi)"
+        },
+        {
+          "name": "Bell-Hearer's Shoulderguards",
+          "slot": "shoulder",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 33,
+          "primary_stats": {
+            "strength": 12,
+            "agility": 12
+          },
+          "armor_type": "leather",
+          "armor_value": 102,
+          "label": "Leather Shoulders (Agi/Crit)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_april_bulbs",
+      "title": "Somebody Planted These",
+      "giver_npc_id": "hz_april_wilf",
+      "zone": "april",
+      "level_min": 16,
+      "level_max": 18,
+      "elite": false,
+      "description": "I thought that they were wild. You do, with daffs, they get everywhere. Then I dug one up, and there was a label on it, done in pencil. It says 'N. Marrow', and there's a year, and they've all got them. There's one lot for every year, and there's seventy-one years. That's somebody who's put in a hundred or so bulbs every back-end, and she's never missed. That's what I call a gardener. And there's hedgehogs in here digging them up! They stack them in the hedge. I'd have a go at them myself, but it's my back, and I keep on getting knocked over by lambs. Would you see about the lambs, and get me those bulbs back, and I'll have them in again by tea?",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "april_bulb",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Lamb, Sprung",
+          "count": 5
+        }
+      ],
+      "reward_exp": 1747,
+      "reward_gold": 6688,
+      "accept_text": "Bring them back with the pointed end up. I'm only telling you because you'd be amazed.",
+      "turn_in_text": "That's all of them. I've put them in, and I've watered them, and I turned round, and they were up.\n\nI don't know where she's got to, this Marrow. I keep on looking for her. You'd think that she'd want to come and see.",
+      "unique_item_defs": [
+        {
+          "name": "Allotment Cap",
+          "slot": "head",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_type": "cloth",
+          "armor_value": 27,
+          "label": "Cloth Helm (Int/Spi/Healing)"
+        },
+        {
+          "name": "Dibber",
+          "slot": "main_hand",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "weapon_type": "dagger",
+          "primary_stats": {
+            "strength": 7,
+            "agility": 7
+          },
+          "weapon_damage_min": 41,
+          "weapon_damage_max": 55,
+          "attack_speed": 1.7,
+          "label": "Dagger (Agi/Crit)"
+        },
+        {
+          "name": "Kneeling Greaves",
+          "slot": "legs",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 4
+          },
+          "armor_type": "plate",
+          "armor_value": 157,
+          "label": "Plate Legs (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_april_hare"
+    },
+    {
+      "quest_id": "hz_april_hare",
+      "title": "Madder Than March (Elite)",
+      "giver_npc_id": "hz_april_wilf",
+      "zone": "april",
+      "level_min": 18,
+      "level_max": 20,
+      "elite": true,
+      "description": "It's been the first fine day of the year since I got here. It's lovely, and I'd not change it. But it's never got to be the second one. I'd got my beans on the windowsill, and I thought to myself, 'I'll put those out when it's warmed up a bit,' and it's never warmed up a bit. There's a hare down on the Long Leaf, and I blame him. He's supposed to go mad in March, and then he's supposed to stop. He's not stopped. He's boxed my ears, and he's boxed the wheelbarrow. As long as he's at it, we can't get on. And mind out for the bees. They're not nasty, they've just got a great deal on.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Hare Who's Madder Than March",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Bee With a Great Deal On",
+          "count": 5
+        }
+      ],
+      "reward_exp": 3420,
+      "reward_gold": 13680,
+      "accept_text": "He leads with his left. I've had a look at it, close up.",
+      "turn_in_text": "He's having a lie-down. Bless him, he's worn out.\n\nI felt that. Did you feel it? The shadows have moved. They've gone about an inch. I've put my beans out.",
+      "unique_item_defs": [
+        {
+          "name": "Second Fine Day",
+          "slot": "ring",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "label": "Ring (Int/Sta)"
+        },
+        {
+          "name": "Bee-Proof Gauntlets",
+          "slot": "hands",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_type": "mail",
+          "armor_value": 79,
+          "label": "Mail Gloves (Agi/Int/AP)"
+        },
+        {
+          "name": "Ear-Boxer's Belt",
+          "slot": "waist",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 6
+          },
+          "armor_type": "leather",
+          "armor_value": 49,
+          "label": "Leather Belt (Agi/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_april_snow"
+    },
+    {
+      "quest_id": "hz_april_snow",
+      "title": "The Last Bit of Snow (Elite)",
+      "giver_npc_id": "hz_april_wilf",
+      "zone": "april",
+      "level_min": 18,
+      "level_max": 20,
+      "elite": true,
+      "description": "You know that heap that you get? It's behind the shed, or it's at the bottom of a wall. It's been spring for a month, and there's crocuses, and it's still sat there, and it's gone grey. Well, there's one of those in here. It's right in the middle, in the trumpet, and it won't go. It's all that's left of seventy-one winters. I went and I shouted at it. It's got nowhere else to be, I do see that. But there's a corner under it that hasn't had any sun yet. There'll be a label in there with this year on it. I'd like to see that one come up before I put my tools away. Would you give it a shove?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Last Bit of Snow",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Sudden Shower",
+          "count": 4
+        }
+      ],
+      "reward_exp": 3420,
+      "reward_gold": 13680,
+      "accept_text": "It'll come down on you all in the one go. They do that. It's never when you're looking.",
+      "turn_in_text": "There it is! Would you look at that! That's this year's. It's only a little one, and it's got its head down, it's shy.\n\nI'll tell you what, you take one. You take that one there. If you ever run into this N. Marrow, then you give it to her, and you tell her that they all came up. You tell her that there's nine thousand, and I counted, and they all came up.",
+      "unique_item_defs": [
+        {
+          "name": "One of the Nine Thousand",
+          "slot": "off_hand",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "weapon_type": "tome",
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "label": "Off-Hand (Int/Spi)"
+        },
+        {
+          "name": "Snow-Shovel",
+          "slot": "main_hand",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 17
+          },
+          "weapon_damage_min": 59,
+          "weapon_damage_max": 80,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Mace (Str/Sta)"
+        },
+        {
+          "name": "Shed-Door Shield",
+          "slot": "off_hand",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 10
+          },
+          "armor_value": 224,
+          "block_value": 26,
+          "label": "Shield (Sta/Def)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }
