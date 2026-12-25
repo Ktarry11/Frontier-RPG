@@ -1,6 +1,6 @@
 """
-The Undelivered (24-29), between Eastern Hillsbrad and Arathi: where every letter ends up that never got there. Read by tools/levelling_zone.py; the maps are
-tools/handbuilt_home_undelivered.py and _deeps.py, the fights are combat/encounters/undelivered.py, and the plan is docs/undelivered_brief.md.
+The Undelivered (24-27) and The Long Address (26-29), between Eastern Hillsbrad and Arathi, the back and the front of one envelope: where every letter ends up that never got there. Read by tools/levelling_zone.py; the maps are
+tools/handbuilt_home_undelivered.py, handbuilt_home_long_address.py and handbuilt_home_undelivered_deeps.py, the fights are combat/encounters/undelivered.py, and the plan is docs/undelivered_brief.md.
 
 THE STORY. Letters that go astray blow in here, and the posties of Postmark used to pick them up and take them on. Then the Postmaster General shut the doors, and nothing's
 gone out for years. A long time ago he took a black-edged letter to a woman and sat up all night with her, and it was the wrong house. Nobody had died. After that he said
@@ -13,11 +13,11 @@ from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import gather, boss, carry, deliver, explore as _explore
 
 KEY, PREFIX = "undelivered", "un"
-LAND, OFFICE, INKWELL = "The Undelivered", "The Dead Letter Office", "The Inkwell"
-U, O_, I_ = "undelivered", "dead_letter_office", "inkwell"
-PARENT, DEEPS = LAND, "handbuilt_home_undelivered_deeps"
-OPEN = {LAND: "handbuilt_home_undelivered"}
-ZONE_LEVELS = {LAND: [24, 29], OFFICE: [26, 30], INKWELL: [25, 28]}
+LAND, LONG, OFFICE, INKWELL = "The Undelivered", "The Long Address", "The Dead Letter Office", "The Inkwell"
+U, L_, O_, I_ = "undelivered", "long_address", "dead_letter_office", "inkwell"
+PARENT, DEEPS = LONG, "handbuilt_home_undelivered_deeps"
+OPEN = {LAND: "handbuilt_home_undelivered", LONG: "handbuilt_home_long_address"}
+ZONE_LEVELS = {LAND: [24, 27], LONG: [26, 29], OFFICE: [26, 30], INKWELL: [25, 28]}
 QUEST_MAPS = {}
 REWARD_START = 41
 
@@ -32,11 +32,13 @@ ROSTER = {
     "Gum-Stuck Spider": _m("beast_fast", 24, 26, "spider_2", "beast", "nature", ["Tacky Bite", "Glues Your Boots", "Stuck Fast"]),
     "Stamp-Moth": _m("beast_fast", 24, 26, "sk_sky_moth", "beast", "nature", ["Dusty Wing", "Licks You", "Perforated"]),
     "Small-Print Imp": _m("elemental_caster", 25, 27, "imp_1", "caster", "fire", ["Subject to Change", "Terms Apply", "Without Notice"]),
-    "Something He Crossed Out": _m("elemental_caster", 25, 28, "cs_ink_thrall", "caster", "shadow", ["Scribble", "Struck Through", "Blots You"]),
-    "Runny Blot": _m("elemental_bruiser", 25, 28, "cs_hollow_shade", "bruiser", "shadow", ["Spreads", "Gets on Everything", "Won't Come Out"]),
-    "Junk Mailer": _m("humanoid_rogue", 26, 28, "goblin_overseer", "warrior", "physical", ["Once-Only Offer", "Foot in the Door", "Act Now"]),
-    "Parcel That Bites": _m("beast_large", 26, 29, "cs_crated_specimen", "bruiser", "physical", ["This Way Up", "Handle With Care", "Contents Settled"]),
+    "Something He Crossed Out": _m("elemental_caster", 26, 28, "cs_ink_thrall", "caster", "shadow", ["Scribble", "Struck Through", "Blots You"]),
+    "Runny Blot": _m("elemental_bruiser", 26, 28, "cs_hollow_shade", "bruiser", "shadow", ["Spreads", "Gets on Everything", "Won't Come Out"]),
+    "Junk Mailer": _m("humanoid_rogue", 27, 29, "goblin_overseer", "warrior", "physical", ["Once-Only Offer", "Foot in the Door", "Act Now"]),
+    "Parcel That Bites": _m("beast_large", 25, 27, "cs_crated_specimen", "bruiser", "physical", ["This Way Up", "Handle With Care", "Contents Settled"]),
     "Wrong Address": _m("undead_caster", 26, 29, "scholo_ghost_servant", "caster", "frost", ["Try Next Door", "No Such Person", "Looks Right Through You"]),
+    "Chalk Hare": _m("beast_fast", 26, 28, "cs_meadow_hare", "beast", "physical", ["Both Back Feet", "Zigzag", "Boxes Your Ears"]),
+    "Ink-Fishing Heron": _m("beast_fast", 27, 29, "ps_reed_heron", "beast", "physical", ["Stands Very Still", "Got You", "Blue Beak"]),
     # ---------------------------------------------------------------- rares
     "Rex, Who's Had Nine Postmen": _m("beast_large", 27, 27, "sdb_kennel_hound", "rare", "physical", ["Hello, Ten", "Over the Gate", "Shaken About", "He's Got a Bag in There Already"], mult=1.7),
     "The Smudge": _m("elemental_bruiser", 28, 28, "cs_ruin_shade", "rare", "shadow", ["Thumbprint", "Rubs You Out a Bit", "Can't Read You", "Made It Worse"], mult=1.7),
@@ -62,12 +64,17 @@ ROSTER = {
 HEAVY = {"Something for You to Sign For": "Lands on Your Foot", "The Franking Machine": "FIRST CLASS", "A Strongly Worded Letter": "Yours Faithfully", "The Poison Pen": "Your Husband Knows", "The Postmaster General": "Both Doors",
          "The Chain Letter": "Seven Years' Bad Luck", "The Last Drop": "Full Stop"}
 HEROIC_ONLY = ("The Chain Letter",)
-TABLES = {LAND: {"open_zone": {"Loose Leaf": 4, "Postman's Dog": 3}, "subzones": {
-    "Postmark": None, "The Small Print": {"Small-Print Imp": 5, "Loose Leaf": 4, "First Edition": 0}, "The Flap": {"Gum-Stuck Spider": 5, "Stamp-Moth": 4}, "The Blot": {"Something He Crossed Out": 4, "Runny Blot": 4, "The Smudge": 0},
-    "The Address": {"Loose Leaf": 3, "Something He Crossed Out": 3, "Postman's Dog": 3}, "Return to Sender": {"Parcel That Bites": 4, "Wrong Address": 4, "Postman's Dog": 3, "Rex, Who's Had Nine Postmen": 0},
-    "The Stamp": {"Junk Mailer": 5, "Stamp-Moth": 2, "Aunt Lavinia, Who Only Writes for Money": 0}}},
+TABLES = {
+    LAND: {"open_zone": {"Loose Leaf": 4, "Postman's Dog": 3}, "subzones": {
+        "Postmark": None, "The Small Print": {"Small-Print Imp": 5, "Loose Leaf": 4, "First Edition": 0}, "The Flap": {"Gum-Stuck Spider": 5, "Stamp-Moth": 4},
+        "The Birch Fold": {"Loose Leaf": 4, "Stamp-Moth": 3, "Postman's Dog": 3}, "Return to Sender": {"Parcel That Bites": 5, "Postman's Dog": 3, "Rex, Who's Had Nine Postmen": 0}}},
+    LONG: {"open_zone": {"Chalk Hare": 4, "Wrong Address": 3}, "subzones": {
+        "The Address": {"Something He Crossed Out": 4, "Wrong Address": 3, "Chalk Hare": 2}, "The Blot": {"Runny Blot": 4, "Something He Crossed Out": 3, "Ink-Fishing Heron": 3, "The Smudge": 0},
+        "The Cancelled Ground": {"Wrong Address": 4, "Junk Mailer": 3}, "The Stamp": {"Junk Mailer": 5, "Ink-Fishing Heron": 2, "Aunt Lavinia, Who Only Writes for Money": 0},
+        "The Sender's Corner": {"Chalk Hare": 5, "Wrong Address": 2}, "The Lower Edge": {"Chalk Hare": 4, "Wrong Address": 4}}},
     INKWELL: {"open_zone": {"Bottled Ink": 5, "Pen-Chewer": 4}, "subzones": {}}}
-NODES = {"undelivered": {"slots": 20, "active_percent": 0.45, "table": {"ore_iron": 4, "ore_silver": 1, "ore_tin": 2, "herb_wild_steelbloom": 3, "herb_kingsblood": 3, "herb_liferoot": 2, "wood_oakheart_stump": 2}}}
+_NODES = {"slots": 20, "active_percent": 0.45, "table": {"ore_iron": 4, "ore_silver": 1, "ore_tin": 2, "herb_wild_steelbloom": 3, "herb_kingsblood": 3, "herb_liferoot": 2, "wood_oakheart_stump": 2}}
+NODES = {"undelivered": _NODES, "long_address": _NODES}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
@@ -104,7 +111,7 @@ LORE = {
     "The Last Drop": "It's what's left in the bottom. It wants to write one word, and it's never got enough of itself to finish it.",
 }
 TOWN = dict(
-    map=UN, inn="un_innkeeper", trainers={"un_reader": ["enchanting", "alchemy"], "un_blotter": ["herbalism"]},
+    map=UN, inn="un_innkeeper", trainers={"un_reader": ["enchanting", "alchemy"], "un_love": ["herbalism"]},
     box=("mailbox_un_innkeeper", (108, 85), "assets/tiles/market/props/mailbox_orc.png", "This is Postmark's mailbox. It works, and nobody's more surprised about that than Postmark."),
     vendors={
         "un_innkeeper": ("Innkeeper Rosalind Tuck", "human", "female", 37, "down", 26, False, ["meal_river_fish", "drink_spring_flask", "spiced_wine", "mushroom_broth", "cook_flour", "cook_cheese", "cook_honey", "cook_water", "salt"],
@@ -123,10 +130,7 @@ TOWN = dict(
         "un_gate_e": ("Postie Nan Quickly", "human", "female", 20, "right", "I got as far as this. I had my bag on, and I'd done my boots up, and I got right up to the gate, and I heard him say 'No'. He was three miles away. He didn't even shout."),
         "un_flap": ("Gum-Tapper Rolf Stickle", "troll", "male", 20, "right", "Don't stop walking, mon, or you'll be here for good. You keep on lifting your feet and it lets you go. I sat down for my dinner in the spring, and I'm in different trousers now."),
         "un_printer": ("Solicitor Cornelius Vetch", "gnome", "male", 16, "right", "I'm reading it. All of it! Nobody ever has. There's eleven lines out here, and each one's as long as a street, and I'm on the third. It's absolutely thrilling. It's mostly about hats."),
-        "un_hand": ("Mabel Strang, Who Knows Handwriting", "human", "female", 15, "up", "This is a good, kind hand. You can see it in the loops. They were in a hurry, and they were a bit upset, and they'd got a nice pen. I've been up and down it all year, and I still can't make out the name."),
-        "un_blotter": ("Blotter Ned Soames", "forsaken", "male", 16, "left", "I soak it up, and I wring it out, and there's always more. I was a big fellow when I came here, and I was pink. Now look at me. I'm blue all the way through."),
         "un_returns": ("Returns Officer Hilda Crane", "human", "female", 29, "left", "It's 'not known at this address', or it's 'gone away', or it's 'house fell down'. That's what they put on them, and then they send them back to me. I'm the only one in the whole post office who's still getting any mail."),
-        "un_doorman": ("Commissionaire Albert Stout", "human", "male", 45, "right", "You can't go in, because he's reading. He started at the beginning, and he's got as far as last Wednesday, and he doesn't like to lose his place."),
         "un_runner": ("Runner Kit Swift", "human", "male", 59, "right", "I can do a mile in four minutes with a full bag. I've never had one. I've got the job, and I've got the hat, and I've been here two years, and I've never been given a letter."),
         "un_love": ("Valentine Moss, Who Writes Them", "human", "male", 51, "down", "I write them for people who can't. It's a silver for a sonnet, and it's four for an apology. It's all been piling up in there, you know. There must be a hundred people who think that nobody answered."),
         "un_oldman": ("An Old Man With No Hat", "human", "male", 32, "up", "I sent myself back. It seemed like the thing to do. I used to walk a round, a long time ago, and I wasn't any good at it. Would you like to sit down? I haven't got another chair, but you could have mine."),
@@ -135,7 +139,10 @@ TOWN = dict(
 INN, SHOP, SMITH, WIN, IVOR, ESME, ARTHUR, JESS, NAN, ROLF, VETCH, MABEL, NED, HILDA, STOUT, KIT, MOSS, OLDMAN = (
     "un_innkeeper", "un_shop", "un_smith", "un_mistress", "un_chess", "un_reader", "un_waiting", "un_gate_w", "un_gate_e", "un_flap", "un_printer", "un_hand", "un_blotter", "un_returns", "un_doorman", "un_runner", "un_love", "un_oldman")
 CLARA, ASHE, CHASKA, AGATHA, GIZZLE = "tm_tf_chapel_widow", "ucf_tf_poet", "fwp_tf_yurt_elder", "tm_tf_burnt_cottage", "rt_tf_house_mother"
-ELSEWHERE = {"un_far_waiter": ("tarren_mill", (42, 30), ("Goodman Peter Aldous", "human", "male", 44, "down", "I come out at noon, for the post. There hasn't been any since the autumn before last, but it's a nice walk, and you never know. My son's in Kargath. He'd have written."))}
+ELSEWHERE = {"un_far_waiter": ("tarren_mill", (42, 30), ("Goodman Peter Aldous", "human", "male", 44, "down", "I come out at noon, for the post. There hasn't been any since the autumn before last, but it's a nice walk, and you never know. My son's in Kargath. He'd have written.")),
+             "un_hand": ("long_address", (100, 108), ("Mabel Strang, Who Knows Handwriting", "human", "female", 15, "up", "This is a good, kind hand. You can see it in the loops. They were in a hurry, and they were a bit upset, and they'd got a nice pen. I've been up and down it all year, and I still can't make out the name.")),
+             "un_blotter": ("long_address", (54, 128), ("Blotter Ned Soames", "forsaken", "male", 16, "left", "I soak it up, and I wring it out, and there's always more. I was a big fellow when I came here, and I was pink. Now look at me. I'm blue all the way through.")),
+             "un_doorman": ("long_address", (182, 42), ("Commissionaire Albert Stout", "human", "male", 45, "right", "You can't go in, because he's reading. He started at the beginning, and he's got as far as last Wednesday, and he doesn't like to lose his place.")),}
 HUB_GIVERS = {WIN, INN, SHOP, SMITH, IVOR, ESME, ARTHUR, KIT, MOSS, "hbe_mill_caravan_master", "hmf_tf_hall_scribe", CLARA, ASHE, CHASKA, AGATHA, GIZZLE}
 FACTIONS = {}
 DEFAULT_FACTION = "the_forsaken"
@@ -160,7 +167,7 @@ FIGHTS = {
     "un_final_reminder": dict(zone=LAND, at=[22, 88], radius=5, level=26, waves=[["Small-Print Imp", "Small-Print Imp"], ["Junk Mailer", "Small-Print Imp", "Junk Mailer"]], where="the west toll-gate",
                               intro="\"We've come about the toll,\" says a small red person with a very long piece of paper. \"It seems that you've been undercharging. Since the beginning.\"", between=["\"There's also the matter of interest,\" says somebody taller, and he puts his foot in the gate."],
                               won="The long piece of paper's still going, all by itself, off down the road. Jessamy treads on the end of it."),
-    "un_he_is_reading": dict(zone=LAND, at=[190, 48], radius=5, level=27, waves=[["Junk Mailer", "Junk Mailer"], ["Junk Mailer", "Stamp-Moth", "Junk Mailer"], ["Junk Mailer", "Junk Mailer", "Junk Mailer"]], where="the bottom of the Stamp",
+    "un_he_is_reading": dict(zone=LONG, at=[190, 48], radius=5, level=27, waves=[["Junk Mailer", "Junk Mailer"], ["Junk Mailer", "Ink-Fishing Heron", "Junk Mailer"], ["Junk Mailer", "Junk Mailer", "Junk Mailer"]], where="the bottom of the Stamp",
                              intro="They come up the steps with their arms full. \"Is the householder in?\" says the one at the front, and he's already got a foot past you.", between=["\"Perhaps we could interest you in a carpet,\" says the next lot.", "\"This is a courtesy call,\" say the last three, and there's nothing courteous about it."],
                              won="There are leaflets all the way down the steps. Albert's still standing in front of the door, and nobody's ever helped him with it before."),
 }
@@ -360,12 +367,12 @@ QUESTS = [
       "'By anybody who's prepared to carry it.' So that's the whole of the law on it?\n\nThen it's never been forbidden at all! It's only that nobody had read that far down. I'm going to go and tell Winifred, and I'm going to enjoy it more than anything I've done since I qualified.",
       U),
     Q("un_whose_name", "Who's It To?", MABEL, "Graphologist's", 25, 27,
-      "It's the loveliest hand that I ever saw. It's four lines of address, and it's forty feet high, and I can't read a word of it. I can tell you that they're left-handed. I can tell you that they'd been crying, but not for long. I can't tell you who it's to! I've looked at it from the bank, and I've looked at it from a ladder. You've got younger eyes than I have. "
+      "It's the loveliest hand that I ever saw. It's three lines of address, and it's forty feet high, and I can't read a word of it. I can tell you that they're left-handed. I can tell you that they'd been crying, but not for long. I can't tell you who it's to! I've looked at it from the bank, and I've looked at it from a ladder. You've got younger eyes than I have. "
       "Get right up close to it. Have a walk along the last line, from the one end to the other, and see if it says anything to you.",
-      [ex(70, 144, "Stand at the west end of the last line of the Address", 4), ex(146, 144, "Walk along it, to the east end", 4), ask("you")],
+      [ex(68, 121, "Stand at the west end of the last line of the Address", 4, L_), ex(158, 121, "Walk along it, to the east end", 4, L_), ask("you")],
       "Mind the full stops. They're deeper than they look.",
       "You do know what this means, don't you? It means that they knew that somebody'd come. They didn't know who, and they wrote to us anyway.\n\nI shan't open it. I've thought about it. I'm going to leave it on the mantelpiece, so to speak, and look forward to it.",
-      U),
+      L_),
     Q("un_unstuck", "Unstuck", ROLF, "Gum-Tapper's", 24, 26,
       "The gum be good money. You scrape it off, you boil it up, and it'll hold a boat together. But it's all full of things, mon. Everything that come over that flap and stopped to think about it. There's a trunk stuck out there that's been singing, and I want to know who's in it. You can't just pull. You got to do it in the right order, because it's all one big string. You go to the wagon first, up in the corner, and cut that. Then it's the crates. Then it's the trunk, over on the far side.",
       [steps([(64, 33, "You cut the gum off the wagon's wheel. It goes 'twang', a long way off to the east."), (90, 38, "That's loosened the crates. Something in the gum lets go, and it runs off down the string like a mouse."), (134, 38, "The trunk comes free, and the lid falls open. There's a very small music box in it, and it's halfway through a song, and it stops because it's embarrassed.")],
@@ -383,10 +390,10 @@ QUESTS = [
     Q("un_blue_all_through", "Blue All the Way Through", NED, "Blotter's", 25, 27,
       "I'd like to know how far it's got. You can't see it from in here. I mop, and I look up, and I'm in the middle of it again. Would you have a walk round the edge for me, and tell me if I'm winning? There's a chair on the north side where I used to have my dinner, and that was dry, in the spring. And there's a big old heap of bones over on the east side, by the bank, and that was dry too. "
       "I left my sandwiches there.",
-      [ex(46, 129, "See if Ned's chair's still dry, on the north side of the Blot", 4), ex(60, 150, "See if the bones are still dry, on the east side of the Blot", 4)],
+      [ex(46, 129, "See if Ned's chair's still dry, on the north side of the Blot", 4, L_), ex(60, 150, "See if the bones are still dry, on the east side of the Blot", 4, L_)],
       "If you go blue, it's only the first week that it stings.",
       "They're both dry? The chair as well?\n\nThen I'm winning! It isn't by much. But it's not got any bigger, and I'm the only one who's here, so that must've been me.\n\nI'm going to go and sit on that chair. I'm going to have a dry sit-down, and I'm going to look at it.",
-      U),
+      L_),
     Q("un_the_franking_machine", "Ker-Chunk", WIN, "Overtime", 26, 28,
       "You can hear it from here, on a still night. It goes 'ker-chunk'. There's a machine in there that used to stamp the date on, and nobody ever turned it off. There aren't any letters going through it. So I lie there, and I think, well, then what's it stamping? One of my lads went up to have a look. He came back, and he's got 'SECOND CLASS' right across his forehead, and it won't come off. "
       "While you're up there, would you stop The Franking Machine? I've got forty-one posties who'd like a night's sleep.",
@@ -410,8 +417,8 @@ def also(qid, objs, words):
 
 
 # ================================================================ half of the quests are kill or gather, and half of them aren't (Kyle, 24 Dec 2026)
-also("un_whose_name", [kill("Something He Crossed Out", 4, zone=U)], "You'll have to get past Something He Crossed Out, I'm afraid. There's always a few of them sitting on the line, and they'll tell you that there's nothing to see.")
-also("un_blue_all_through", [kill("Runny Blot", 5, zone=U)], "And if a Runny Blot comes at you, then hit it. That's what I'd do, if I'd still got the arms for it.")
+also("un_whose_name", [kill("Something He Crossed Out", 4, zone=L_)], "You'll have to get past Something He Crossed Out, I'm afraid. There's always a few of them sitting on the line, and they'll tell you that there's nothing to see.")
+also("un_blue_all_through", [kill("Runny Blot", 5, zone=L_)], "And if a Runny Blot comes at you, then hit it. That's what I'd do, if I'd still got the arms for it.")
 also("un_clause_nine", [kill("Small-Print Imp", 5, zone=U)], "There'll be a Small-Print Imp on every comma. They'll try to get you to agree to something. Don't agree to it, and be as rude as you like.")
 also("un_unstuck", [kill("Gum-Stuck Spider", 5, zone=U)], "And bash a few of them Gum-Stuck Spiders for me while you're at it. They stick to the string, and they come along with it, and then they're in the house.")
 also("un_the_franking_machine", [kill("Second-Class Porter", 5, zone=O_)], "And there's the porters, who keep on feeding it. A Second-Class Porter'll pick up anything that's standing still and put it on the belt, so see to some of those on the way in.")
@@ -449,10 +456,10 @@ QUESTS += [
     Q("un_no_circulars", "No Circulars", STOUT, "Letterbox", 26, 28,
       "We saw them off the steps, and they went all of fifty yards. I can see them from here. They're having a meeting, and one of them's got a chart. It'll be a new leaflet. There was one last month that told me I might already have won, and I'll be honest with you, I sat up. I sat up all night with it. I don't want anybody else to have that. "
       "I can't leave the door. Go down there and break it up. There's not a Junk Mailer born who'll stop because you've asked him, so I wouldn't ask.",
-      [kill("Junk Mailer", 8, zone=U)],
+      [kill("Junk Mailer", 8, zone=L_)],
       "If you might already have won, then you haven't. Hold on to that.",
       "They've dropped the chart. It's a drawing of me. They've put arrows on it, where the gaps are.\n\nIt's quite a good likeness. I've never had my picture done. I'll put it up inside, I think, next to the coat.",
-      U, requires_quests=["un_he_is_reading"]),
+      L_, requires_quests=["un_he_is_reading"]),
     Q("un_four_in_the_morning", "Four in the Morning", INN, "Early-Riser's", 24, 26,
       "They're up at four, all forty-one of them. They stand out there in the dark with their bags on, and nobody says anything, and then they come back in. I've been giving them toast. It's not enough, is it? I'd like to give them something that says that I've noticed. My mother used to do a broth with Liferoot, and it'd get you up a hill in the snow. She'd do it when there'd been bad news. "
       "There's some that grows along the bottom of the folds, out of the wind. Would you pull me four good ones?",
@@ -460,7 +467,7 @@ QUESTS += [
       "Get the whole root. It's the hairy end that's got the good in it.",
       "Have a smell of that. That's my mum's kitchen, that is.\n\nI put it out at ten to four, and I didn't say anything either. They had it standing up. And then Winnie washed all the bowls, and she put them back on the shelf in the right order, and I had to go and look for something in the cellar.",
       U),
-    Q("un_loose_ends", "Loose Ends", MABEL, "Page-Turner's", 24, 26,
+    Q("un_loose_ends", "Loose Ends", MOSS, "Page-Turner's", 24, 26,
       "It's page two that breaks your heart. I've got a hundred page ones, and I've got them all in a box, and every one of them stops in the middle. 'And so I went up to her, and I said'! What did he say? It's out there somewhere, flapping about, and it won't let you near it. They've gone wild. They'll have your eye out sooner than be read. There's a trick to it, though, and I'm too old to do it. You give a Loose Leaf a good hard smack, and it lies down flat, and then you can see what's on it. "
       "Do as many as you can find.",
       [kill("Loose Leaf", 6, zone=U)],
@@ -470,13 +477,13 @@ QUESTS += [
     Q("un_nobody_there", "Nobody There", ESME, "Next-Door", 26, 28,
       "I hear them at night. They go along the road, and they knock on things. There's no doors out there, so they knock on the crates. They were each on their way to somebody, you see, and there was a number wrong, or a street that had been pulled down. They got to where it said and there was nobody there, and they've been trying next door ever since. You can't tell them. They look right through you. "
       "But I think that they'd stop, if somebody stopped them. I'd call it a kindness, to put a Wrong Address out of the cold.",
-      [kill("Wrong Address", 6, zone=U)],
+      [kill("Wrong Address", 6, zone=L_)],
       "They'll ask you if you're Mrs Pettifer. Say that you're sorry, and say that you're not.",
       "It was quiet last night. I lay there, and I listened for them, and there was only the paper.\n\nThere was one knock, quite late on. It was on my door. I got up, and I said, 'Come in, love, it's the right house.' I don't know if that was true, but it was a lovely thing to say to somebody. I'd wanted to for years.",
       U),
 ]
 
-CACHES = {LAND: (4, 27)}
+CACHES = {LAND: (2, 26), LONG: (2, 28)}
 FOUND = {
     "glade": ["Somebody had a camp behind the bank here. The fire's out, and the letters round it are all to the same person.", "There's a dip in the paper that you'd only see from on top of it.", "Somebody's been keeping something back here, and they've drawn a little map of it, and they've got it upside down."],
     "behind": ["It's tucked in behind the fold, where the wind doesn't get.", "There's something here that somebody didn't want the clerks to see."],

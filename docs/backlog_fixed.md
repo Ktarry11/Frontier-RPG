@@ -17,6 +17,7 @@ Secrets stay counts and names only here too.
 | No way to mark a spot | A click on the zone map leaves a pin, with an arrow and a distance to it | `tools/qa_tracker_and_meter.py` |
 | The auction house froze for 4 to 12 seconds the first time (the monkeys) | The first fill is about twice as fast, and more of it's done while you walk over | `tools/qa_auction_house.py` |
 | Launch unpacked 530 maps, about 340 MB and half the load | A map's layers stay packed until somebody walks in (`world/packed_layers.py`): launch 6.6 s to 2.9 s here, 990 MB to 650 MB | none yet |
+| The Undelivered ran from 24 to 29 on one map (Kyle: "anything with more than a 4 to 5 level range should hopefully be split") | Two maps, both redone as chalk downland: The Undelivered (24-27) and The Long Address (26-29). The rules are in `docs/place_standard.md` | `tools/levelling_zone.py` refuses a map that runs too far, and a creature outside its map's levels |
 | "A save changed max health" (the monkeys) | A false alarm: a skill's buff goes at a save on purpose. They compare health without buffs now, and the student saves every class | `tools/monkey_ways.py student` |
 
 Looked at and left out: a lock on items and a mark on new ones. Buyback, the question before you destroy something and the loot screen cover both.

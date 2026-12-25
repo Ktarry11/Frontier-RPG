@@ -47758,8 +47758,8 @@
       "npc_id": "un_gate_e",
       "name": "Postie Nan Quickly",
       "zone": "undelivered",
-      "x": 206,
-      "y": 97,
+      "x": 121,
+      "y": 148,
       "greeting": "I got as far as this. I had my bag on, and I'd done my boots up, and I got right up to the gate, and I heard him say 'No'. He was three miles away. He didn't even shout.",
       "gender": "female",
       "race": "human",
@@ -47793,19 +47793,19 @@
     {
       "npc_id": "un_hand",
       "name": "Mabel Strang, Who Knows Handwriting",
-      "zone": "undelivered",
+      "zone": "long_address",
       "x": 100,
-      "y": 138,
+      "y": 108,
       "greeting": "This is a good, kind hand. You can see it in the loops. They were in a hurry, and they were a bit upset, and they'd got a nice pen. I've been up and down it all year, and I still can't make out the name.",
       "gender": "female",
       "race": "human",
-      "appearance_variant": 30,
+      "appearance_variant": 15,
       "facing": "up"
     },
     {
       "npc_id": "un_blotter",
       "name": "Blotter Ned Soames",
-      "zone": "undelivered",
+      "zone": "long_address",
       "x": 54,
       "y": 128,
       "greeting": "I soak it up, and I wring it out, and there's always more. I was a big fellow when I came here, and I was pink. Now look at me. I'm blue all the way through.",
@@ -47829,13 +47829,13 @@
     {
       "npc_id": "un_doorman",
       "name": "Commissionaire Albert Stout",
-      "zone": "undelivered",
+      "zone": "long_address",
       "x": 182,
       "y": 42,
       "greeting": "You can't go in, because he's reading. He started at the beginning, and he's got as far as last Wednesday, and he doesn't like to lose his place.",
       "gender": "male",
       "race": "human",
-      "appearance_variant": 31,
+      "appearance_variant": 45,
       "facing": "right"
     },
     {
@@ -47886,6 +47886,18 @@
       "appearance_variant": 0,
       "is_mailbox": true,
       "prop": "assets/tiles/market/props/mailbox_orc.png"
+    },
+    {
+      "npc_id": "un_far_waiter",
+      "name": "Goodman Peter Aldous",
+      "zone": "tarren_mill",
+      "x": 42,
+      "y": 30,
+      "greeting": "I come out at noon, for the post. There hasn't been any since the autumn before last, but it's a nice walk, and you never know. My son's in Kargath. He'd have written.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 44,
+      "facing": "down"
     },
     {
       "npc_id": "callboard_orgrimmar",
@@ -48222,18 +48234,6 @@
       "facing": "down",
       "is_callboard": true,
       "callboard": true
-    },
-    {
-      "npc_id": "un_far_waiter",
-      "name": "Goodman Peter Aldous",
-      "zone": "tarren_mill",
-      "x": 42,
-      "y": 30,
-      "greeting": "I come out at noon, for the post. There hasn't been any since the autumn before last, but it's a nice walk, and you never know. My son's in Kargath. He'd have written.",
-      "gender": "male",
-      "race": "human",
-      "appearance_variant": 44,
-      "facing": "down"
     }
   ]
 }

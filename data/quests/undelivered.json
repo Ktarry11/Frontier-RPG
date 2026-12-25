@@ -2184,24 +2184,24 @@
       "quest_id": "un_whose_name",
       "title": "Who's It To?",
       "giver_npc_id": "un_hand",
-      "zone": "undelivered",
+      "zone": "long_address",
       "level_min": 25,
       "level_max": 27,
-      "description": "It's the loveliest hand that I ever saw. It's four lines of address, and it's forty feet high, and I can't read a word of it. I can tell you that they're left-handed. I can tell you that they'd been crying, but not for long. I can't tell you who it's to! I've looked at it from the bank, and I've looked at it from a ladder. You've got younger eyes than I have. Get right up close to it. Have a walk along the last line, from the one end to the other, and see if it says anything to you. You'll have to get past Something He Crossed Out, I'm afraid. There's always a few of them sitting on the line, and they'll tell you that there's nothing to see.",
+      "description": "It's the loveliest hand that I ever saw. It's three lines of address, and it's forty feet high, and I can't read a word of it. I can tell you that they're left-handed. I can tell you that they'd been crying, but not for long. I can't tell you who it's to! I've looked at it from the bank, and I've looked at it from a ladder. You've got younger eyes than I have. Get right up close to it. Have a walk along the last line, from the one end to the other, and see if it says anything to you. You'll have to get past Something He Crossed Out, I'm afraid. There's always a few of them sitting on the line, and they'll tell you that there's nothing to see.",
       "objectives": [
         {
           "type": "explore",
-          "target": "undelivered",
-          "target_x": 70,
-          "target_y": 144,
+          "target": "long_address",
+          "target_x": 68,
+          "target_y": 121,
           "radius": 4,
           "label": "Stand at the west end of the last line of the Address"
         },
         {
           "type": "explore",
-          "target": "undelivered",
-          "target_x": 146,
-          "target_y": 144,
+          "target": "long_address",
+          "target_x": 158,
+          "target_y": 121,
           "radius": 4,
           "label": "Walk along it, to the east end"
         },
@@ -2215,7 +2215,7 @@
           "type": "kill",
           "target": "Something He Crossed Out",
           "count": 4,
-          "zone": "undelivered"
+          "zone": "long_address"
         }
       ],
       "accept_text": "Mind the full stops. They're deeper than they look.",
@@ -2498,14 +2498,14 @@
       "quest_id": "un_blue_all_through",
       "title": "Blue All the Way Through",
       "giver_npc_id": "un_blotter",
-      "zone": "undelivered",
+      "zone": "long_address",
       "level_min": 25,
       "level_max": 27,
       "description": "I'd like to know how far it's got. You can't see it from in here. I mop, and I look up, and I'm in the middle of it again. Would you have a walk round the edge for me, and tell me if I'm winning? There's a chair on the north side where I used to have my dinner, and that was dry, in the spring. And there's a big old heap of bones over on the east side, by the bank, and that was dry too. I left my sandwiches there. And if a Runny Blot comes at you, then hit it. That's what I'd do, if I'd still got the arms for it.",
       "objectives": [
         {
           "type": "explore",
-          "target": "undelivered",
+          "target": "long_address",
           "target_x": 46,
           "target_y": 129,
           "radius": 4,
@@ -2513,7 +2513,7 @@
         },
         {
           "type": "explore",
-          "target": "undelivered",
+          "target": "long_address",
           "target_x": 60,
           "target_y": 150,
           "radius": 4,
@@ -2523,7 +2523,7 @@
           "type": "kill",
           "target": "Runny Blot",
           "count": 5,
-          "zone": "undelivered"
+          "zone": "long_address"
         }
       ],
       "accept_text": "If you go blue, it's only the first week that it stings.",
@@ -3150,7 +3150,7 @@
       "quest_id": "un_no_circulars",
       "title": "No Circulars",
       "giver_npc_id": "un_doorman",
-      "zone": "undelivered",
+      "zone": "long_address",
       "level_min": 26,
       "level_max": 28,
       "description": "We saw them off the steps, and they went all of fifty yards. I can see them from here. They're having a meeting, and one of them's got a chart. It'll be a new leaflet. There was one last month that told me I might already have won, and I'll be honest with you, I sat up. I sat up all night with it. I don't want anybody else to have that. I can't leave the door. Go down there and break it up. There's not a Junk Mailer born who'll stop because you've asked him, so I wouldn't ask.",
@@ -3159,7 +3159,7 @@
           "type": "kill",
           "target": "Junk Mailer",
           "count": 8,
-          "zone": "undelivered"
+          "zone": "long_address"
         }
       ],
       "accept_text": "If you might already have won, then you haven't. Hold on to that.",
@@ -3327,7 +3327,7 @@
     {
       "quest_id": "un_loose_ends",
       "title": "Loose Ends",
-      "giver_npc_id": "un_hand",
+      "giver_npc_id": "un_love",
       "zone": "undelivered",
       "level_min": 24,
       "level_max": 26,
@@ -3426,7 +3426,7 @@
           "type": "kill",
           "target": "Wrong Address",
           "count": 6,
-          "zone": "undelivered"
+          "zone": "long_address"
         }
       ],
       "accept_text": "They'll ask you if you're Mrs Pettifer. Say that you're sorry, and say that you're not.",

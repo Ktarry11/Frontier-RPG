@@ -18,7 +18,7 @@ from tools.handbuilt_mythic_wings import each, grid, ring
 
 OFFICE, INKWELL = "The Dead Letter Office", "The Inkwell"
 FLOORS = (OFFICE, INKWELL)
-REGION = {f: "The Undelivered" for f in FLOORS}
+REGION = {f: "The Long Address" for f in FLOORS}
 SIZE = {OFFICE: (156, 196), INKWELL: (124, 132)}
 DOOR = {OFFICE: (78, 195), INKWELL: (62, 131)}
 START = {OFFICE: (78, 187), INKWELL: (62, 123)}

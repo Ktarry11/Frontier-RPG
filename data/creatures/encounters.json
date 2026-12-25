@@ -16303,37 +16303,89 @@
             "Stamp-Moth": 4
           }
         },
-        "The Blot": {
-          "name": "The Blot",
+        "The Birch Fold": {
+          "name": "The Birch Fold",
           "creatures": {
-            "Something He Crossed Out": 4,
-            "Runny Blot": 4,
-            "The Smudge": 0
-          }
-        },
-        "The Address": {
-          "name": "The Address",
-          "creatures": {
-            "Loose Leaf": 3,
-            "Something He Crossed Out": 3,
+            "Loose Leaf": 4,
+            "Stamp-Moth": 3,
             "Postman's Dog": 3
           }
         },
         "Return to Sender": {
           "name": "Return to Sender",
           "creatures": {
-            "Parcel That Bites": 4,
-            "Wrong Address": 4,
+            "Parcel That Bites": 5,
             "Postman's Dog": 3,
             "Rex, Who's Had Nine Postmen": 0
+          }
+        }
+      }
+    },
+    "The Inkwell": {
+      "name": "The Inkwell",
+      "open_zone": {
+        "name": "The Inkwell",
+        "creatures": {
+          "Bottled Ink": 5,
+          "Pen-Chewer": 4
+        }
+      },
+      "subzones": {}
+    },
+    "The Long Address": {
+      "name": "The Long Address",
+      "open_zone": {
+        "name": "The Long Address",
+        "creatures": {
+          "Chalk Hare": 4,
+          "Wrong Address": 3
+        }
+      },
+      "subzones": {
+        "The Address": {
+          "name": "The Address",
+          "creatures": {
+            "Something He Crossed Out": 4,
+            "Wrong Address": 3,
+            "Chalk Hare": 2
+          }
+        },
+        "The Blot": {
+          "name": "The Blot",
+          "creatures": {
+            "Runny Blot": 4,
+            "Something He Crossed Out": 3,
+            "Ink-Fishing Heron": 3,
+            "The Smudge": 0
+          }
+        },
+        "The Cancelled Ground": {
+          "name": "The Cancelled Ground",
+          "creatures": {
+            "Wrong Address": 4,
+            "Junk Mailer": 3
           }
         },
         "The Stamp": {
           "name": "The Stamp",
           "creatures": {
             "Junk Mailer": 5,
-            "Stamp-Moth": 2,
+            "Ink-Fishing Heron": 2,
             "Aunt Lavinia, Who Only Writes for Money": 0
+          }
+        },
+        "The Sender's Corner": {
+          "name": "The Sender's Corner",
+          "creatures": {
+            "Chalk Hare": 5,
+            "Wrong Address": 2
+          }
+        },
+        "The Lower Edge": {
+          "name": "The Lower Edge",
+          "creatures": {
+            "Chalk Hare": 4,
+            "Wrong Address": 4
           }
         }
       },
@@ -16363,17 +16415,6 @@
           }
         }
       }
-    },
-    "The Inkwell": {
-      "name": "The Inkwell",
-      "open_zone": {
-        "name": "The Inkwell",
-        "creatures": {
-          "Bottled Ink": 5,
-          "Pen-Chewer": 4
-        }
-      },
-      "subzones": {}
     }
   }
 }

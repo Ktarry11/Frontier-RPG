@@ -27,10 +27,11 @@ ZONES = {
                ("The Lenswold", (126, 12), (126, 15), "cave_entrances/ent_gate_ae_marble_arch", (7, 7), "The Open Cage", (104, 16))],
         biome="mythical_forest", backgrounds={"The Open Cage": "sky", "The Clutch": "bs_egg_cave", "Inside the Bell": "cb_bonded_stores"}, effects="OPEN_CAGE"),
     "The Undelivered": dict(
-        open={"The Undelivered": "handbuilt_home_undelivered"}, deeps="handbuilt_home_undelivered_deeps", dungeon=("The Dead Letter Office",),
+        open={"The Undelivered": "handbuilt_home_undelivered", "The Long Address": "handbuilt_home_long_address"}, deeps="handbuilt_home_undelivered_deeps", dungeon=("The Dead Letter Office",),
         doors=[("Eastern Hillsbrad", (70, 86), (70, 89), "cave_entrances/ent_gate_tollgate", (7, 7), "The Undelivered", (10, 85)),
-               ("Arathi West", (100, 48), (100, 51), "cave_entrances/ent_gate_tollgate", (7, 7), "The Undelivered", (214, 93))],
-        biome="mythical_forest", backgrounds={"The Undelivered": "cb_orrery_gardens", "The Dead Letter Office": "cb_athenaeum_sealed_wing", "The Inkwell": "dw_depths"}, effects="UNDELIVERED"),
+               ("Arathi West", (100, 48), (100, 51), "cave_entrances/ent_gate_tollgate", (7, 7), "The Long Address", (214, 93)),
+               ("The Undelivered", (112, 144), (112, 147), "cave_entrances/ent_gate_tollgate", (7, 7), "The Long Address", (10, 85))],
+        biome="mythical_forest", backgrounds={"The Undelivered": "cb_orrery_gardens", "The Long Address": "cb_orrery_gardens", "The Dead Letter Office": "cb_athenaeum_sealed_wing", "The Inkwell": "dw_depths"}, effects="UNDELIVERED"),
 }
 
 
