@@ -126,11 +126,10 @@
       "weapon_type": "tome",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 47
+        "intellect": 38
       },
       "secondary_stats": {
-        "spell_power": 60,
-        "crit_chance_spell": 17
+        "fire_spell_power": 103
       },
       "armor_value": 0,
       "required_level": 60,
@@ -3387,12 +3386,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 21,
-        "intellect": 18
+        "spirit": 23,
+        "intellect": 19
       },
       "secondary_stats": {
         "healing_power": 57,
-        "crit_chance_spell": 15
+        "mp5": 4
       },
       "armor_value": 0,
       "required_level": 60,
@@ -4682,9 +4681,9 @@
       "spread_role": "tank"
     }
   ],
-  "Jack, Wound Too Tight": [
+  "The Toymaker's Masterpiece": [
     {
-      "name": "The Handle",
+      "name": "Key for Winding Him",
       "slot": "main_hand",
       "item_level": 73,
       "rarity": "epic",
@@ -4705,12 +4704,12 @@
       "icon_id": "gear_epic_axe_1h_3",
       "weapon_damage_min": 275,
       "weapon_damage_max": 372,
-      "attack_speed": 2.9,
+      "attack_speed": 2.6,
       "block_value": 0,
-      "item_id": "sdg_the_handle"
+      "item_id": "sdg_key_for_winding_him"
     },
     {
-      "name": "Jester's Bells",
+      "name": "Mask, Painted From Life",
       "slot": "head",
       "item_level": 73,
       "rarity": "epic",
@@ -4729,10 +4728,10 @@
       "sell_price": 39153,
       "identity": "mail_caster",
       "icon_id": "gear_epic_head_mail_1",
-      "item_id": "sdg_jesters_bells"
+      "item_id": "sdg_mask,_painted_from_life"
     },
     {
-      "name": "Gloves on a Spring",
+      "name": "Gloves With the Joints Sewn In",
       "slot": "hands",
       "item_level": 73,
       "rarity": "epic",
@@ -4751,11 +4750,11 @@
       "sell_price": 31812,
       "identity": "bear",
       "icon_id": "gear_epic_hands_leather_1",
-      "item_id": "sdg_gloves_on_a_spring",
+      "item_id": "sdg_gloves_with_the_joints_sewn_in",
       "spread_role": "tank"
     },
     {
-      "name": "Leggings, Coiled",
+      "name": "Leggings of Watch-Spring Steel",
       "slot": "legs",
       "item_level": 73,
       "rarity": "epic",
@@ -4775,10 +4774,10 @@
       "sell_price": 48942,
       "identity": "crusader",
       "icon_id": "gear_epic_legs_plate_1",
-      "item_id": "sdg_leggings,_coiled"
+      "item_id": "sdg_leggings_of_watch_spring_steel"
     },
     {
-      "name": "Spring, Under Some Pressure",
+      "name": "Mainspring",
       "slot": "trinket",
       "item_level": 73,
       "rarity": "epic",
@@ -4795,7 +4794,7 @@
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 37230,
-      "flavor_text": "You'll want to hold it with both hands.",
+      "flavor_text": "It's wound as tight as it'll go. You can feel a heartbeat in it.",
       "identity": "a_ap",
       "proc": {
         "trigger": "on_weapon_swing",
@@ -4813,12 +4812,12 @@
         },
         "describe": "Your attacks have a 12% chance to wind you up: 235 Attack Power for 4 turns. Can't happen again for 5 turns."
       },
-      "icon_id": "gear_epic_spring_under_some_pressure"
+      "icon_id": "gear_epic_mainspring"
     }
   ],
-  "The Rabbit, Who Remembers": [
+  "The Archmage's Familiar": [
     {
-      "name": "Lucky Foot, Kept On",
+      "name": "Collar With the Archmage's Seal",
       "slot": "neck",
       "item_level": 73,
       "rarity": "epic",
@@ -4826,22 +4825,22 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 53
+        "stamina": 48
       },
       "secondary_stats": {
-        "defense_rating": 28,
-        "parry_rating": 17
+        "defense_rating": 26,
+        "dodge_rating": 16
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
       "identity": "tank_any",
-      "icon_id": "gear_epic_neck_2",
-      "item_id": "sdg_lucky_foot,_kept_on",
+      "icon_id": "gear_epic_neck_4",
+      "item_id": "sdg_collar_with_the_archmages_seal",
       "spread_role": "tank"
     },
     {
-      "name": "Sleeve With Something Up It",
+      "name": "Sleeve It Slept In",
       "slot": "wrist",
       "item_level": 73,
       "rarity": "epic",
@@ -4859,7 +4858,7 @@
       "sell_price": 24471,
       "identity": "arcane",
       "icon_id": "gear_epic_wrist_cloth_1",
-      "item_id": "sdg_sleeve_with_something_up_it"
+      "item_id": "sdg_sleeve_it_slept_in"
     },
     {
       "name": "Boots for a Quick Exit",
@@ -4885,7 +4884,7 @@
       "item_id": "sdg_boots_for_a_quick_exit"
     },
     {
-      "name": "Carrot, Sharpened",
+      "name": "Claw From Under the Door",
       "slot": "main_hand",
       "item_level": 73,
       "rarity": "epic",
@@ -4906,14 +4905,14 @@
       "icon_id": "gear_epic_fist_weapon_2",
       "weapon_damage_min": 275,
       "weapon_damage_max": 372,
-      "attack_speed": 2.0,
+      "attack_speed": 1.7,
       "block_value": 0,
-      "item_id": "sdg_carrot,_sharpened"
+      "item_id": "sdg_claw_from_under_the_door"
     }
   ],
-  "What's at the Bottom of It": [
+  "What Was Reaching Back": [
     {
-      "name": "Wand That Was Really a Wand",
+      "name": "Wand Left on the Desk",
       "slot": "ranged",
       "item_level": 73,
       "rarity": "epic",
@@ -4931,15 +4930,15 @@
       "required_level": 60,
       "sell_price": 39153,
       "identity": "arcane_crit",
-      "icon_id": "gear_epic_wand_1",
+      "icon_id": "gear_epic_wand_3",
       "weapon_damage_min": 233,
       "weapon_damage_max": 316,
-      "attack_speed": 1.9,
+      "attack_speed": 2.0,
       "block_value": 0,
-      "item_id": "sdg_wand_that_was_really_a_wand"
+      "item_id": "sdg_wand_left_on_the_desk"
     },
     {
-      "name": "Archmage's Second-Best Hat",
+      "name": "Hood of the Last Archmage",
       "slot": "head",
       "item_level": 73,
       "rarity": "epic",
@@ -4957,10 +4956,10 @@
       "sell_price": 39153,
       "identity": "caster",
       "icon_id": "gear_epic_head_cloth_1",
-      "item_id": "sdg_archmages_second_best_hat"
+      "item_id": "sdg_hood_of_the_last_archmage"
     },
     {
-      "name": "Handkerchief, Handkerchief, Handkerchief",
+      "name": "Girdle of the Outstretched Arm",
       "slot": "waist",
       "item_level": 73,
       "rarity": "epic",
@@ -4980,10 +4979,10 @@
       "sell_price": 26918,
       "identity": "warden",
       "icon_id": "gear_epic_waist_plate_1",
-      "item_id": "sdg_handkerchief,_handkerchief,_handkerchief"
+      "item_id": "sdg_girdle_of_the_outstretched_arm"
     },
     {
-      "name": "Cloak of Where Did He Go",
+      "name": "Cloak He Left Behind",
       "slot": "back",
       "item_level": 73,
       "rarity": "epic",
@@ -5002,10 +5001,10 @@
       "sell_price": 26918,
       "identity": "rogue_crit",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "sdg_cloak_of_where_did_he_go"
+      "item_id": "sdg_cloak_he_left_behind"
     },
     {
-      "name": "Coin From Behind Your Ear",
+      "name": "Coin From the Other Side",
       "slot": "trinket",
       "item_level": 73,
       "rarity": "epic",
@@ -5023,7 +5022,7 @@
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 37230,
-      "flavor_text": "It was there the whole time.",
+      "flavor_text": "It's got a face on it, and it isn't anybody's that you know.",
       "identity": "c_crit",
       "proc": {
         "trigger": "on_crit",
@@ -5041,7 +5040,7 @@
         },
         "describe": "Your critical strikes have a 16% chance to go exactly like you practiced: 150 Spell Power for 3 turns. Can't happen again for 4 turns."
       },
-      "icon_id": "gear_epic_coin_from_behind_your_ear"
+      "icon_id": "gear_epic_coin_from_the_other_side"
     }
   ],
   "The Snowman, Nine Thousand Years Old": [
@@ -6953,7 +6952,7 @@
       "item_id": "sdg_twine_bracers"
     },
     {
-      "name": "Straw Hat With a Swan On",
+      "name": "Helm Left in the Potting Shed",
       "slot": "head",
       "item_level": 73,
       "rarity": "epic",
@@ -6973,12 +6972,12 @@
       "sell_price": 39153,
       "identity": "vanguard",
       "icon_id": "gear_epic_head_plate_1",
-      "item_id": "sdg_straw_hat_with_a_swan_on"
+      "item_id": "sdg_helm_left_in_the_potting_shed"
     }
   ],
-  "The Hedge That's Tired of Being a Swan": [
+  "What the Garden Wanted to Be": [
     {
-      "name": "Beak It Never Asked For",
+      "name": "Bough It Was Never Allowed",
       "slot": "main_hand",
       "item_level": 73,
       "rarity": "epic",
@@ -6996,12 +6995,12 @@
       "required_level": 60,
       "sell_price": 61177,
       "identity": "strength",
-      "icon_id": "gear_epic_polearm_3",
+      "icon_id": "gear_epic_polearm_1",
       "weapon_damage_min": 371,
       "weapon_damage_max": 502,
-      "attack_speed": 3.3,
+      "attack_speed": 3.6,
       "block_value": 0,
-      "item_id": "sdg_beak_it_never_asked_for"
+      "item_id": "sdg_bough_it_was_never_allowed"
     },
     {
       "name": "Mantle of Letting Go",
@@ -7047,7 +7046,7 @@
       "item_id": "sdg_leaf_lined_hauberk"
     },
     {
-      "name": "Clipped Wing",
+      "name": "Cloak of the First Forest",
       "slot": "back",
       "item_level": 73,
       "rarity": "epic",
@@ -7058,7 +7057,7 @@
         "stamina": 53
       },
       "secondary_stats": {
-        "defense_rating": 28,
+        "dodge_rating": 21,
         "parry_rating": 17
       },
       "armor_value": 167,
@@ -7066,7 +7065,7 @@
       "sell_price": 26918,
       "identity": "tank_any",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "sdg_clipped_wing"
+      "item_id": "sdg_cloak_of_the_first_forest"
     },
     {
       "name": "Cutting From the Hedge",
@@ -7087,7 +7086,7 @@
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 37230,
-      "flavor_text": "It's supposed to be a duck. It's got other ideas.",
+      "flavor_text": "It's put out a root since you picked it up.",
       "identity": "t_block",
       "proc": {
         "trigger": "on_damage_taken",
@@ -7188,11 +7187,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 48
+        "stamina": 53
       },
       "secondary_stats": {
-        "defense_rating": 26,
-        "dodge_rating": 16
+        "defense_rating": 28,
+        "parry_rating": 17
       },
       "armor_value": 0,
       "required_level": 60,
@@ -7873,12 +7872,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 24,
-        "intellect": 20
+        "spirit": 21,
+        "intellect": 18
       },
       "secondary_stats": {
-        "healing_power": 65,
-        "haste": 15
+        "healing_power": 57,
+        "crit_chance_spell": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -8391,7 +8390,7 @@
         "stamina": 53
       },
       "secondary_stats": {
-        "dodge_rating": 21,
+        "defense_rating": 28,
         "parry_rating": 17
       },
       "armor_value": 167,
@@ -9689,11 +9688,11 @@
       "weapon_type": "tome",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 53
+        "intellect": 47
       },
       "secondary_stats": {
-        "spell_power": 66,
-        "haste": 17
+        "spell_power": 60,
+        "crit_chance_spell": 17
       },
       "armor_value": 0,
       "required_level": 60,
@@ -11711,9 +11710,9 @@
       "icon_id": "gear_epic_eye_of_the_one_he_nearly_had"
     }
   ],
-  "The Bookmaker, Paying Out": [
+  "The Pit-Master, Who Buried Them": [
     {
-      "name": "Visor of Long Odds",
+      "name": "Visor From the Weapon Rack",
       "slot": "head",
       "item_level": 73,
       "rarity": "epic",
@@ -11732,10 +11731,10 @@
       "sell_price": 39153,
       "identity": "hunter_precise",
       "icon_id": "gear_epic_head_mail_1",
-      "item_id": "sdg_visor_of_long_odds"
+      "item_id": "sdg_visor_from_the_weapon_rack"
     },
     {
-      "name": "Ledger That Doesn't Add Up",
+      "name": "Roll of the Fallen",
       "slot": "off_hand",
       "item_level": 73,
       "rarity": "epic",
@@ -11743,21 +11742,22 @@
       "weapon_type": "tome",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 38
+        "intellect": 53
       },
       "secondary_stats": {
-        "fire_spell_power": 103
+        "spell_power": 66,
+        "haste": 17
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
       "identity": "fire",
-      "icon_id": "gear_epic_tome_3",
+      "icon_id": "gear_epic_tome_1",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
       "block_value": 0,
-      "item_id": "sdg_ledger_that_doesnt_add_up"
+      "item_id": "sdg_roll_of_the_fallen"
     },
     {
       "name": "Ring Off a Bad Loser",
@@ -11783,7 +11783,7 @@
       "item_id": "sdg_ring_off_a_bad_loser"
     },
     {
-      "name": "Pinstripe Leggings of the House",
+      "name": "Leggings of the Burial Rite",
       "slot": "legs",
       "item_level": 73,
       "rarity": "epic",
@@ -11802,7 +11802,7 @@
       "sell_price": 48942,
       "identity": "battlemage",
       "icon_id": "gear_epic_legs_cloth_1",
-      "item_id": "sdg_pinstripe_leggings_of_the_house"
+      "item_id": "sdg_leggings_of_the_burial_rite"
     }
   ],
   "Every Fight He Ever Won": [
@@ -11904,7 +11904,7 @@
       "item_id": "sdg_axe_he_was_going_to_retire_with"
     },
     {
-      "name": "Name-Plate With No Name on It",
+      "name": "Lid-Plate With No Name on It",
       "slot": "trinket",
       "item_level": 73,
       "rarity": "epic",
@@ -11940,12 +11940,12 @@
         },
         "describe": "Your attacks have a 12% chance to go one more round: 160 Attack Power and 5% more haste for 4 turns. Can't happen again for 5 turns."
       },
-      "icon_id": "gear_epic_name_plate_with_no_name_on_it"
+      "icon_id": "gear_epic_lid_plate_with_no_name_on_it"
     }
   ],
-  "The Cabin Boy, Eighty Now": [
+  "The Boy Who Went Down With Her": [
     {
-      "name": "Mop Handle of Sixty Years",
+      "name": "Pump Handle of Sixty Years",
       "slot": "main_hand",
       "item_level": 73,
       "rarity": "epic",
@@ -11963,12 +11963,12 @@
       "required_level": 60,
       "sell_price": 61177,
       "identity": "strength_haste",
-      "icon_id": "gear_epic_polearm_1",
+      "icon_id": "gear_epic_polearm_2",
       "weapon_damage_min": 371,
       "weapon_damage_max": 502,
       "attack_speed": 3.2,
       "block_value": 0,
-      "item_id": "sdg_mop_handle_of_sixty_years"
+      "item_id": "sdg_pump_handle_of_sixty_years"
     },
     {
       "name": "Oilskin With His Name In",
@@ -12016,7 +12016,7 @@
       "item_id": "sdg_knee_patches,_patched"
     },
     {
-      "name": "Bosun's Whistle He Never Got",
+      "name": "Whistle He'd Been Promised",
       "slot": "neck",
       "item_level": 73,
       "rarity": "epic",
@@ -12024,22 +12024,22 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 23,
-        "intellect": 19
+        "spirit": 24,
+        "intellect": 20
       },
       "secondary_stats": {
-        "healing_power": 57,
-        "mp5": 4
+        "healing_power": 65,
+        "haste": 15
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
       "identity": "healer",
-      "icon_id": "gear_epic_neck_2",
-      "item_id": "sdg_bosuns_whistle_he_never_got"
+      "icon_id": "gear_epic_neck_4",
+      "item_id": "sdg_whistle_hed_been_promised"
     }
   ],
-  "The Wheel, Turning for Home": [
+  "Her First Captain, Still at the Helm": [
     {
       "name": "Spoke of the Helm",
       "slot": "main_hand",
@@ -12137,7 +12137,7 @@
       "item_id": "sdg_hood_of_the_middle_watch"
     },
     {
-      "name": "Handle Off the Wheel",
+      "name": "Lamp From the White House",
       "slot": "trinket",
       "item_level": 73,
       "rarity": "epic",
@@ -12155,7 +12155,7 @@
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 37230,
-      "flavor_text": "It pulls to the one side. It's always the same side.",
+      "flavor_text": "She never did let it go out.",
       "identity": "w_haste",
       "proc": {
         "trigger": "on_heal_cast",
@@ -12173,12 +12173,12 @@
           "on_target": false
         }
       },
-      "icon_id": "gear_epic_handle_off_the_wheel"
+      "icon_id": "gear_epic_lamp_from_the_white_house"
     }
   ],
-  "The Thief, Very Nearly Out": [
+  "The Thief Who Came Back for More": [
     {
-      "name": "Gloves With Somebody Else's Rings Under Them",
+      "name": "Gloves Lined With Other People's Rings",
       "slot": "hands",
       "item_level": 73,
       "rarity": "epic",
@@ -12197,7 +12197,7 @@
       "sell_price": 31812,
       "identity": "rogue_crit",
       "icon_id": "gear_epic_hands_leather_1",
-      "item_id": "sdg_gloves_with_somebody_elses_rings_under_them"
+      "item_id": "sdg_gloves_lined_with_other_peoples_rings"
     },
     {
       "name": "Candlestick, Thrown",
@@ -12270,9 +12270,9 @@
       "item_id": "sdg_mask_he_bought_for_it"
     }
   ],
-  "The King Who'd Like It Back": [
+  "The King Under the Hoard": [
     {
-      "name": "Ermine, a Bit Frozen",
+      "name": "Ermine, Frozen Stiff",
       "slot": "back",
       "item_level": 73,
       "rarity": "epic",
@@ -12291,7 +12291,7 @@
       "sell_price": 26918,
       "identity": "haste_caster",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "sdg_ermine,_a_bit_frozen"
+      "item_id": "sdg_ermine,_frozen_stiff"
     },
     {
       "name": "Sword of State",
@@ -12364,7 +12364,7 @@
       "item_id": "sdg_signet_nobodys_kissed"
     },
     {
-      "name": "Stone Out of the Middle",
+      "name": "Stone From the King's Crown",
       "slot": "trinket",
       "item_level": 73,
       "rarity": "epic",
@@ -12394,12 +12394,12 @@
           "max_targets": 2
         }
       },
-      "icon_id": "gear_epic_stone_out_of_the_middle"
+      "icon_id": "gear_epic_stone_from_the_kings_crown"
     }
   ],
-  "The Locksmith, Under Protest": [
+  "The Sealwright, Who Left a Gap": [
     {
-      "name": "Belt of a Hundred Keys",
+      "name": "Belt of the Sealwright",
       "slot": "waist",
       "item_level": 73,
       "rarity": "epic",
@@ -12418,7 +12418,7 @@
       "sell_price": 26918,
       "identity": "bear",
       "icon_id": "gear_epic_waist_leather_1",
-      "item_id": "sdg_belt_of_a_hundred_keys",
+      "item_id": "sdg_belt_of_the_sealwright",
       "spread_role": "tank"
     },
     {
@@ -12447,7 +12447,7 @@
       "item_id": "sdg_cold_chisel"
     },
     {
-      "name": "Bracers With Picks Down Them",
+      "name": "Bracers With Chisels Down Them",
       "slot": "wrist",
       "item_level": 73,
       "rarity": "epic",
@@ -12466,7 +12466,7 @@
       "sell_price": 24471,
       "identity": "storm",
       "icon_id": "gear_epic_wrist_mail_1",
-      "item_id": "sdg_bracers_with_picks_down_them"
+      "item_id": "sdg_bracers_with_chisels_down_them"
     },
     {
       "name": "Apron That's Seen Sparks",

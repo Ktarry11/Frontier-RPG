@@ -10,9 +10,9 @@ THE HICCUP (140x172), the Plume's Throat. A volcano doesn't go off all at once. 
 THE BURNED HERD (164x160), the Black Ordu. Ongar set fire to nine thousand horses, and they're still running. It's a horseshoe.
     The Near Heel    The Toe (1 the Grey Mare)    The Far Heel (2 the One They Were All Following)
 THE TOY SHOP (140x174), Stratholme. The toymaker locked up on the last night, and he forgot to let the spring down. It's a jack-in-the-box, and it's open.
-    The Box (1 the Doll Nobody Collected)    The Spring    Jack (2 Jack, Wound Too Tight)
+    The Box (1 the Doll Nobody Collected)    The Spring    Jack (2 The Toymaker's Masterpiece)
 THE HAT (164x150), Ambermill Tower. The archmage kept a hat on the top shelf, and he never said why. You're in it.
-    The Brim    The Band (1 the Rabbit)    The Point (2 What's at the Bottom of It)
+    The Brim    The Band (1 the Rabbit)    The Point (2 What Was Reaching Back)
 THE FIRST SNOWFLAKE (164x166), Vorgrun Hall. It fell before there was anybody to see it, and nobody's ever let it melt.
     six arms; The South Arm (1 the Snowman)    The Middle (2 the First Winter)
 THE BROKEN HEART (164x160), Maraudon. Theradras had one, once. It's got a crack all the way down.
@@ -23,7 +23,7 @@ import math
 from tools.cave_kit import lobes, poly, rect, room
 
 FIST, WEDDING, HICCUP, HERD = "Stromgarde Keep: The Raised Hand", "Widow's Lair: The Wedding", "The Plume's Throat: The Hiccup", "The Black Ordu: The Burned Herd"
-TOYS, HAT, FLAKE, HEART = "Stratholme: The Toy Shop", "Ambermill Tower: The Hat", "Vorgrun Hall: The First Snowflake", "Maraudon: The Broken Heart"
+TOYS, HAT, FLAKE, HEART = "Stratholme: The Toymaker's Workshop", "Ambermill Tower: The Sealed Study", "Vorgrun Hall: The First Snowflake", "Maraudon: The Broken Heart"
 FLOORS = (FIST, WEDDING, HICCUP, HERD, TOYS, HAT, FLAKE, HEART)
 OUTSIDE = {
     "Stromgarde Keep": ("Stromgarde Keep", (24, 110), (24, 115)),
@@ -36,16 +36,16 @@ OUTSIDE = {
     "Maraudon: Earth Song Falls": ("Maraudon: Earth Song Falls", (119, 15), (119, 20)),
 }
 SLUG = {FIST: "fist", WEDDING: "wedding", HICCUP: "hiccup", HERD: "herd", TOYS: "toys", HAT: "hat", FLAKE: "flake", HEART: "heart"}
-SIZE = {FIST: (150, 164), WEDDING: (160, 166), HICCUP: (140, 172), HERD: (164, 160), TOYS: (140, 174), HAT: (164, 150), FLAKE: (164, 166), HEART: (164, 160)}
-DOOR = {FIST: (78, 163), WEDDING: (80, 165), HICCUP: (40, 171), HERD: (30, 159), TOYS: (70, 173), HAT: (82, 149), FLAKE: (82, 165), HEART: (82, 159)}
-START = {FIST: (78, 155), WEDDING: (80, 157), HICCUP: (40, 163), HERD: (30, 151), TOYS: (70, 165), HAT: (82, 141), FLAKE: (82, 157), HEART: (82, 151)}
+SIZE = {FIST: (150, 164), WEDDING: (160, 166), HICCUP: (140, 172), HERD: (164, 160), TOYS: (156, 170), HAT: (160, 170), FLAKE: (164, 166), HEART: (164, 160)}
+DOOR = {FIST: (78, 163), WEDDING: (80, 165), HICCUP: (40, 171), HERD: (30, 159), TOYS: (48, 169), HAT: (80, 169), FLAKE: (82, 165), HEART: (82, 159)}
+START = {FIST: (78, 155), WEDDING: (80, 157), HICCUP: (40, 163), HERD: (30, 151), TOYS: (48, 161), HAT: (80, 161), FLAKE: (82, 157), HEART: (82, 151)}
 DESC = {
     FIST: "There's a barricade made of beds. On the wall behind it somebody's written, 'HOLD UNTIL RELIEVED.' Under that he's written the date, and he's done that every day, and it goes all the way round the room.",
     WEDDING: "There's white silk over everything, and there's music. Somebody comes scuttling up with a list. \"Is it bride's side or groom's?\" She looks up at the ceiling, where the guests are hanging. \"There's more room on the groom's.\"",
     HICCUP: "The rock's gone round and smooth, like the inside of an egg. The floor jumps. It waits a bit, as if it's embarrassed, and then it does it again.",
     HERD: "You can smell smoke and wet grass. There's a sound that you think is thunder, and it isn't stopping. It's coming round again.",
-    TOYS: "There's a bell over the door, and it rings. The shelves are all full, and every head on them turns round. There's a card on the counter that says, 'Back in Five Minutes.' There's ten years of dust on it.",
-    HAT: "It's dark, and it's lined with silk. There's a dove asleep on a pile of handkerchiefs. A long way up there's a round hole, and a very big hand comes down through it, and feels about, and goes away again.",
+    TOYS: "There's a bell over the door, and it rings. The shelves are all full, and it takes you a moment to see that every one of them's been turned to face the street. There's a card on the counter that says, 'Back in five minutes.' It's in a child's writing.",
+    HAT: "It's the study that isn't on the plan of the tower. There's a fire laid, and there's a book open, and it's ten years' worth of dusty. A white dove goes over your head without making any noise. In the room at the end there's a circle on the floor, and the middle of it's missing.",
     FLAKE: "It's so quiet that you can hear yourself blink. The floor's one piece of ice, and there's a pattern in it. You follow a line of it with your foot, and it goes on for a long way, and every bit of it's the same.",
     HEART: "The stone's warm, and it's beating. There are flowers growing here, and nobody's ever watered them. There's a crack down the middle, and somebody's tried to push the two sides together. You can see the marks of her hands.",
 }
@@ -128,32 +128,24 @@ def build(ring, grid, each):
     spring = [(70, 128), (70, 116), (96, 108), (44, 98), (96, 88), (44, 78), (70, 68)]
     P[TOYS] = dict(
         seed=1735,
-        rooms={
-            "The Counter": room(rect(16, 126, 124, 170, 4), "wood", edge=to), "The Lid": room(poly((118, 128), (138, 94), (132, 90), (110, 128)), "painted", edge=[("ff_toy_bird", 2)]),
-            "Jack": room(lobes((70, 42, 34, 26)), "painted", edge=[("ip_music_box", 2), ("sk_giant_gear", 4), ("vot_training_dummy", 3)]), "The Jester's Hat": room(poly((40, 30), (22, 8), (56, 16), (70, 4), (84, 16), (118, 8), (100, 30)), "red", edge=[("ff_toy_bird", 2), ("ip_candelabra", 4)]),
-            "_rug": room(rect(46, 132, 94, 158, 4), "rug", **_bare), "_nose": room(lobes((70, 44, 11, 8)), "red", **_bare), "_c1": room(lobes((8, 98, 6, 5)), "wood", **_bare), "_c2": room(lobes((124, 52, 6, 5)), "painted", **_bare),
-        },
-        links=[(spring, 11, "spring"), ([(24, 130), (10, 100)], 5, "wood"), ([(98, 48), (120, 52)], 5, "painted")],
-        pools=[], floors={"wood": (CS + "inn_planks", .72), "painted": (CS + "glazed_tiles", .72), "red": (NA + "mu_sacred_flags", .72), "rug": (CS + "patchwork_rugs", .52), "spring": (SK + "ab_iron_plates", .95)}, walls={"wall": (DW + "rock_wall", .45)},
-        glows=[("red", (255, 170, 120), 1.8, .12), ("spring", (190, 210, 255), 1.6, .12)],
-        bosses=[(70, 128, "The Doll Nobody Collected"), (70, 42, "Jack, Wound Too Tight")], final="Jack, Wound Too Tight",
-        dressing=[*grid(("ip_bookcase",), 4, (30, 40, 100, 110), (134, 150)), *each(3, ("ip_shop_counter", 56, 164), ("vot_training_dummy", 48, 52), ("vot_training_dummy", 92, 52)), *each(4, ("sk_giant_gear", 50, 32), ("sk_giant_gear", 90, 32))],
-        bits=[], chests=[(8, 98), (124, 52), (132, 98)],
+        rooms={"The Shop Front": room(rect(24, 140, 72, 162, 3), "wood", edge=[]), "The Doll Room": room(rect(18, 90, 50, 114, 3), "rug", edge=[]), "The Paint Shop": room(rect(88, 112, 122, 134, 3), "painted", edge=[]), "The Long Bench": room(rect(66, 70, 134, 92, 3), "wood", edge=[]), "The Clockwork Room": room(rect(60, 18, 124, 54, 4), "spring", edge=[]), "_rug": room(rect(36, 146, 60, 158, 3), "rug", **_bare), "_bed": room(rect(82, 28, 102, 42, 2), "red", **_bare)},
+        links=[([(48, 156), (48, 164)], 13, "wood"), ([(46, 146), (42, 126), (36, 108)], 11, "wood"), ([(34, 100), (36, 82), (58, 80), (76, 82)], 11, "wood"), ([(46, 104), (72, 110), (92, 122)], 9, "wood"), ([(108, 116), (108, 88)], 9, "wood"), ([(94, 76), (92, 50)], 13, "spring")],
+        pools=[], floors={"wood": (CS + "inn_planks", .62), "painted": (CS + "glazed_tiles", .55), "red": (CS + "patchwork_rugs", .6), "rug": (CS + "patchwork_rugs", .46), "spring": (SK + "ab_iron_plates", .8)}, walls={"wall": (DW + "rock_wall", .45)},
+        glows=[("red", (255, 200, 140), 2.4, .16), ("spring", (190, 210, 255), 1.6, .1)],
+        bosses=[(42, 126, "The Doll Nobody Collected"), (92, 34, "The Toymaker's Masterpiece")], final="The Toymaker's Masterpiece",
+        dressing=[*each(4, ("ip_bookcase", 30, 143), ("ip_bookcase", 66, 143), ("ip_bookcase", 24, 93), ("ip_bookcase", 34, 93), ("ip_bookcase", 44, 93), ("sk_giant_gear", 66, 24), ("sk_giant_gear", 118, 24), ("sk_giant_gear", 118, 48)), *each(3, ("ip_shop_counter", 62, 152), ("ip_desk", 76, 74), ("ip_desk", 92, 74), ("ip_desk", 124, 74), ("vot_training_dummy", 94, 116), ("vot_training_dummy", 116, 116), ("vot_training_dummy", 116, 130)), *each(2, ("ff_toy_bird", 100, 88), ("ip_music_box", 24, 110)), *each(4, ("ip_candelabra", 76, 26))],
+        bits=[], chests=[(26, 106), (116, 124), (68, 46)],
     )
     # ============================================================================================ THE HAT
     ha = [("ip_wardrobe", 4), ("ip_candelabra", 4), ("cs_floating_books", 3), ("ip_drawers", 3)]
     P[HAT] = dict(
         seed=1736,
-        rooms={
-            "The Brim": room(lobes((82, 127, 74, 17)), "silk", edge=ha), "The Band": room(rect(46, 88, 118, 104, 3), "band", edge=[("ip_candelabra", 4)]),
-            "The Crease": room(poly((50, 92), (114, 92), (108, 62), (64, 62)), "star", edge=ha), "The Point": room(poly((62, 64), (108, 64), (112, 40), (142, 18), (128, 8), (96, 12), (72, 34)), "star", edge=[("cs_orrery", 5), ("cs_floating_books", 3)]),
-            "_buckle": room(rect(74, 88, 90, 104, 2), "gold", **_bare), "_c1": room(lobes((16, 88, 7, 6)), "silk", **_bare), "_c2": room(lobes((148, 88, 7, 6)), "silk", **_bare),
-        },
-        links=[([(82, 116), (82, 98)], 13, "band"), ([(24, 118), (17, 90)], 5, "silk"), ([(140, 118), (147, 90)], 5, "silk")],
-        pools=[], floors={"silk": (CS + "violet_flagstones", .55), "band": (PL + "cathedral_runner", .7), "star": (CS + "star_tiles", .62), "gold": (CS + "gold_sand", .62)}, walls={"wall": (SK + "sk_storm_rock", .35)}, glows=[("star", (170, 170, 255), 2.4, .16), ("gold", (255, 215, 120), 2.4, .24)],
-        bosses=[(82, 106, "The Rabbit, Who Remembers"), (92, 46, "What's at the Bottom of It")], final="What's at the Bottom of It",
-        dressing=[*each(3, ("cs_crystal_birdcage", 60, 122), ("ip_card_table", 104, 124), ("ip_washstand", 36, 122), ("ip_trunk", 126, 118)), *each(5, ("cs_orrery", 74, 74), ("cs_orrery", 98, 74))],
-        bits=[], chests=[(16, 88), (148, 88), (130, 16)],
+        rooms={"The Landing": room(rect(68, 148, 92, 162, 2), "silk", edge=[]), "The Library": room(rect(48, 92, 112, 126, 3), "silk", edge=[]), "The Bedchamber": room(rect(14, 94, 38, 118, 3), "band", edge=[]), "The Workshop": room(rect(122, 94, 146, 118, 3), "silk", edge=[]), "The Observatory": room(lobes((80, 44, 36, 30)), "star", edge=[]), "_circle": room(lobes((80, 44, 15, 13)), "gold", **_bare), "_hole": room(lobes((80, 44, 7, 6)), "band", **_bare)},
+        links=[([(80, 154), (80, 164)], 13, "silk"), ([(80, 152), (80, 118)], 11, "silk"), ([(34, 106), (54, 106)], 9, "silk"), ([(106, 106), (126, 106)], 9, "silk"), ([(80, 100), (80, 62)], 13, "star"), ([(26, 98), (30, 76), (52, 58)], 7, "star"), ([(134, 98), (130, 76), (108, 58)], 7, "star")],
+        pools=[], floors={"silk": (CS + "violet_flagstones", .6), "band": (PL + "cathedral_runner", .6), "star": (CS + "star_tiles", .58), "gold": (CS + "star_tiles", .85)}, walls={"wall": (SK + "sk_storm_rock", .35)}, glows=[("star", (170, 170, 255), 2.4, .14), ("gold", (190, 190, 255), 3.0, .2)],
+        bosses=[(80, 137, "The Archmage's Familiar"), (80, 44, "What Was Reaching Back")], final="What Was Reaching Back",
+        dressing=[*grid("ip_bookcase", 4, (54, 64, 96, 106), (97,)), *each(5, ("cs_orrery", 56, 34), ("cs_orrery", 104, 34)), *each(3, ("cs_floating_books", 60, 118), ("cs_floating_books", 100, 118), ("ip_washstand", 20, 98), ("ip_trunk", 33, 98)), *each(4, ("ip_wardrobe", 18, 112), ("ip_desk", 134, 98), ("ip_candelabra", 72, 152), ("ip_candelabra", 88, 152), ("cs_crystal_birdcage", 140, 112)), *each(4, ("ip_candelabra", 62, 58), ("ip_candelabra", 98, 58))],
+        bits=[], chests=[(28, 112), (128, 112), (104, 46)],
     )
     # ============================================================================================ THE FIRST SNOWFLAKE
     sn = [("ashx_icicle_pillar", 5), ("ud_ice_stalagmites", 4), ("ps_snow_boulder", 3), ("ashx_ice_stalagmites", 4)]
@@ -197,8 +189,8 @@ SW, OE, OH = "Soldier Who Never Heard", "Orders, Eleven Years Old", "Hound at th
 GB, UW_, FG = "Guest on the Bride's Side", "Usher With a List", "Bridesmaid, Eight Legs"
 BJ, AS, HRK = "Bubble, Just Popped", "Warm-Up Act", "Hot Rock With Somewhere to Be"
 HS, HBY, HF = "Horse Made of Smoke", "Herder Who Went Back for Them", "Horsefly the Size of a Dog"
-WS, SB, ST = "Wind-Up Soldier", "Bear, Restuffed", "Spinning Top"
-DV, CA, GA = "Dove, Overworked", "Any Card at All", "Assistant, Both Halves"
+WS, SB, ST = "Wind-Up Soldier", "Unfinished Bear", "Loose Clockwork"
+DV, CA, GA = "White Dove, Hollow-Eyed", "Torn Page", "Echo of an Apprentice"
 KS, DR, IM = "Kharad Who Sat Down for a Minute", "Draught From Under the Door", "Ice With a Grudge"
 SL, LN, VW = "Stone That Was Fond of Him", "Little Light With No Keeper", "Vine That Won't Let Go"
 TRASH = {
@@ -206,8 +198,8 @@ TRASH = {
     WEDDING: [(80, 144, (UW_, GB, GB, FG)), (36, 120, (GB, FG, GB, UW_)), (124, 120, (FG, FG, GB, UW_)), (28, 94, (GB, UW_, GB, FG)), (132, 94, (UW_, FG, GB, GB)), (46, 66, (FG, GB, FG, UW_)), (114, 66, (GB, GB, UW_, FG, FG))],
     HICCUP: [(76, 142, (BJ, BJ, AS, BJ)), (44, 104, (HRK, BJ, AS, BJ)), (102, 104, (AS, HRK, BJ, AS)), (82, 64, (HRK, HRK, BJ, AS)), (34, 48, (AS, BJ, AS, HRK)), (94, 48, (BJ, HRK, AS, BJ, HRK))],
     HERD: [(28, 134, (HBY, HS, HF, HF)), (22, 104, (HS, HS, HBY, HS)), (24, 66, (HF, HS, HF, HBY)), (52, 32, (HS, HBY, HS, HS)), (112, 32, (HS, HF, HS, HBY)), (142, 66, (HBY, HBY, HS, HF)), (144, 100, (HS, HS, HF, HBY, HS))],
-    TOYS: [(70, 146, (WS, WS, SB, ST)), (34, 142, (ST, WS, WS, SB)), (106, 142, (SB, ST, WS, WS)), (70, 103, (ST, ST, WS, SB)), (70, 83, (WS, ST, SB, WS)), (44, 24, (SB, WS, ST, WS)), (96, 24, (ST, SB, WS, ST, WS))],
-    HAT: [(82, 126, (DV, CA, DV, GA)), (46, 122, (CA, CA, DV, GA)), (118, 122, (DV, GA, DV, CA)), (82, 78, (GA, CA, GA, DV)), (118, 24, (CA, GA, CA, DV, GA))],
+    TOYS: [(56, 152, (WS, WS, SB, ST)), (32, 102, (ST, WS, WS, SB)), (44, 82, (SB, ST, WS, WS)), (104, 124, (ST, ST, WS, SB)), (78, 82, (WS, ST, SB, WS)), (122, 82, (SB, WS, ST, WS)), (92, 60, (ST, SB, WS, ST, WS))],
+    HAT: [(80, 158, (DV, CA, DV, GA)), (68, 112, (CA, CA, DV, GA)), (96, 110, (DV, GA, DV, CA)), (26, 106, (GA, CA, GA, DV)), (134, 106, (CA, DV, CA, GA)), (80, 78, (GA, DV, CA, DV)), (60, 40, (CA, GA, CA, DV, GA))],
     FLAKE: [(82, 140, (IM, DR, IM, DR)), (112, 96, (DR, KS, IM, DR)), (52, 96, (KS, IM, DR, IM)), (128, 108, (IM, IM, KS, DR)), (36, 108, (DR, DR, IM, KS)), (128, 58, (KS, KS, IM, DR)), (36, 58, (IM, DR, KS, IM)), (82, 36, (KS, IM, KS, DR, IM))],
     HEART: [(56, 104, (VW, LN, VW, SL)), (34, 82, (LN, VW, LN, SL)), (30, 34, (SL, VW, LN, VW)), (72, 32, (SL, SL, VW, LN)), (134, 82, (SL, LN, SL, VW)), (108, 98, (LN, SL, VW, SL, LN))],
 }

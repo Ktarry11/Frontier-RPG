@@ -78,25 +78,25 @@ class TheLeader(LastOne):
 # ================================================================ THE TOY SHOP
 @boss("The Doll Nobody Collected")
 class TheDoll(WingBoss):
-    MECHS = [_hold("Tea Party"), _vuln("Puts the Pins In"), _cast("Play Nicely", first=4), _doom("Pulls a Loose Thread", first=5)]
+    MECHS = [_hold("Sit Still for Me"), _vuln("Puts the Pins In"), _cast("Mama", first=4), _doom("Pulls a Loose Thread", first=5)]
 
 
-@boss("Jack, Wound Too Tight")
+@boss("The Toymaker's Masterpiece")
 class Jack(LastOne):
-    PHASE_LINES = ("He's bouncing off the walls, and you can't tell which way he's going to come.", "The spring's gone. There's nothing holding him down.")
-    MECHS = [_blow("Out He Comes"), _remove("In the Box With Him", first=4), _slow("That Tune Again", dispel="curse", first=5), _wall("Bouncing", phase=2, first=2), _wild("The Spring's Gone")]
+    PHASE_LINES = ("He's stopped trying to move like a boy. He goes up the wall.", "The spring's gone. There's nothing holding him down.")
+    MECHS = [_blow("Straight Through the Bench"), _remove("Don't Leave", first=4), _slow("The Tune He Used to Hum", dispel="curse", first=5), _wall("Too Fast to Hit", phase=2, first=2), _wild("The Spring's Gone")]
 
 
 # ================================================================ THE HAT
-@boss("The Rabbit, Who Remembers")
+@boss("The Archmage's Familiar")
 class TheRabbit(WingBoss):
-    MECHS = [_row("Thump, Thump", first=2), _steal("Gone Again", first=5), _reflect("Presto", first=4), _vuln("Mind the Teeth")]
+    MECHS = [_row("Both Back Feet", first=2), _steal("Gone Again", first=5), _reflect("Slips Between", first=4), _vuln("Mind the Teeth")]
 
 
-@boss("What's at the Bottom of It")
+@boss("What Was Reaching Back")
 class TheBottomOfIt(LastOne):
-    PHASE_LINES = ("It starts passing things up.", "It's had enough of taking turns. It wants everything that you've got.")
-    MECHS = [_remove("Pulls You Through", school="arcane"), _doom("Vanishing Act", school="arcane", dispel="magic", first=4), _absorb("The Prestige", school="arcane", first=5), _summon("Passes Something Up", "Dove, Overworked", phase=2), _wild("Wants the Lot")]
+    PHASE_LINES = ("It's started passing things through. They were ours, once.", "The circle's getting wider. It's got its shoulder through.")
+    MECHS = [_remove("Pulls You Through", school="arcane"), _doom("Half of You's Gone Already", school="arcane", dispel="magic", first=4), _absorb("Out of Reach", school="arcane", first=5), _summon("Gives One Back", "White Dove, Hollow-Eyed", phase=2), _wild("Up to the Shoulder")]
 
 
 # ================================================================ THE FIRST SNOWFLAKE
