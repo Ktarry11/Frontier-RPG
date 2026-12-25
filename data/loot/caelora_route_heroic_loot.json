@@ -9,12 +9,15 @@
       "required_level": 30,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 15
+        "stamina": 11
       },
       "armor_value": 336,
       "block_value": 39,
       "stat_template": "str_physical",
-      "item_id": "crh_shed_shell_buckler"
+      "item_id": "crh_shed_shell_buckler",
+      "secondary_stats": {
+        "defense_rating": 9
+      }
     },
     {
       "name": "Moult-Soft Leggings",

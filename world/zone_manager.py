@@ -1123,10 +1123,13 @@ class ZoneManager:
         return label
 
     @staticmethod
-    def _find_nearest_walkable(zone, x, y, max_radius=15):
+    def _find_nearest_walkable(zone, x, y, max_radius=None):
         """Spiral outward from (x, y) and return the nearest walkable tile,
-        or None if nothing within max_radius is walkable (a genuinely
-        malformed map, at which point there's nothing safe left to do)."""
+        or None if nothing on the whole map is. It used to give up after fifteen
+        tiles, and the middle of a map that's a chasm or a harbor is further from land than
+        that, so you were left standing in the wall (the tourist monkey, 24 Dec 2026)."""
+        if max_radius is None:
+            max_radius = max(zone.width, zone.height)
         if zone.is_walkable(x, y):
             return (x, y)
         for radius in range(1, max_radius + 1):

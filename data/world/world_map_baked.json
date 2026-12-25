@@ -784,6 +784,12 @@
      ],
      "next": [
       {
+       "to": "The Long Shadow",
+       "x": 12,
+       "y": 95,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Northern Barrens",
        "x": 150,
        "y": 4,
@@ -1741,6 +1747,12 @@
        "continent": "kalimdor"
       },
       {
+       "to": "The Old Herd",
+       "x": 182,
+       "y": 93,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Stonetalon West",
        "x": 197,
        "y": 120,
@@ -1924,6 +1936,74 @@
        "to": "The Salt Road",
        "x": 197,
        "y": 96,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "The Long Shadow": {
+     "w": 226,
+     "h": 150,
+     "levels": [
+      25,
+      28
+     ],
+     "thumb": "the_long_shadow.png",
+     "ways": [
+      {
+       "to": "The Dropped Crook",
+       "x": 128,
+       "y": 12,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Old Herd",
+       "x": 6,
+       "y": 74,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Central Barrens",
+       "x": 218,
+       "y": 74,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "The Old Herd": {
+     "w": 232,
+     "h": 152,
+     "levels": [
+      28,
+      31
+     ],
+     "thumb": "the_old_herd.png",
+     "ways": [
+      {
+       "to": "The Cowbell",
+       "x": 44,
+       "y": 88,
+       "kind": "cave"
+      },
+      {
+       "to": "The Drover's Boot",
+       "x": 116,
+       "y": 40,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Desolace North",
+       "x": 10,
+       "y": 22,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Long Shadow",
+       "x": 222,
+       "y": 22,
        "continent": "kalimdor"
       }
      ]
@@ -6464,6 +6544,12 @@
    "y": 10,
    "continent": "caverns"
   },
+  "The Dropped Crook": {
+   "zone": "The Long Shadow",
+   "x": 128,
+   "y": 12,
+   "continent": "kalimdor"
+  },
   "The Flue": {
    "zone": "The Low Sky",
    "x": 28,
@@ -6517,6 +6603,18 @@
    "x": 75,
    "y": 198,
    "continent": "caelora"
+  },
+  "The Cowbell": {
+   "zone": "The Old Herd",
+   "x": 44,
+   "y": 88,
+   "continent": "kalimdor"
+  },
+  "The Drover's Boot": {
+   "zone": "The Old Herd",
+   "x": 116,
+   "y": 40,
+   "continent": "kalimdor"
   },
   "The Clutch": {
    "zone": "The Open Cage",
