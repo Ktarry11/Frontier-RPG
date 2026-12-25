@@ -26,7 +26,9 @@ BOSSES = {
 }
 L, WK, CE, DY, RE, CO, EC, UP = D.FIRST
 from tools import mythic_wings_data_2 as DD2  # noqa: E402  (the second eight)
+from tools import mythic_wings_data_3 as DD3  # noqa: E402  (and the third)
 BOSSES.update(DD2.BOSSES)
+BOSSES.update(DD3.BOSSES)
 TRASH_ROWS = {
     "Crust-Walker": (B, "sg_slag_crawler", (L,), "Hot Claw", "fire", "Cracks Open", "dot"),
     "Bathwater Cinder": (B, "elemental_fire_3", (L,), "Lukewarm Slap", "fire", "Flares Up", "debuff"),
@@ -61,6 +63,7 @@ TRASH_ROWS = {
     "Loose Gear": (HR, "wt_gear_drone", (UP,), "Teeth", "physical", "Spins Off", "bleed"),
 }
 TRASH_ROWS.update(DD2.TRASH_ROWS)
+TRASH_ROWS.update(DD3.TRASH_ROWS)
 TRASH = {f: {n: (r[0], r[1]) for n, r in TRASH_ROWS.items() if f in r[2]} for f in D.FLOORS}
 TRASH_KITS = {n: (r[3], r[4], r[5], r[6]) for n, r in TRASH_ROWS.items()}
 TRASH_ART, SUMMONS = {}, {}
@@ -153,5 +156,5 @@ BOSS_LORE = {
     "Inspector Vauss, Still Falling": "He leaned through the hatch to see how far it went. He's been falling for three years, and he comes past every couple of minutes. He's kept very good notes. He's stopped asking for help, and "
                                       "lately he's started to aim.",
 }
-for _mine, _theirs in ((LOOT, DD2.LOOT), (TRINKETS, DD2.TRINKETS), (LORE, DD2.LORE), (BOSS_LORE, DD2.BOSS_LORE)):
+for _mine, _theirs in ((LOOT, DD2.LOOT), (TRINKETS, DD2.TRINKETS), (LORE, DD2.LORE), (BOSS_LORE, DD2.BOSS_LORE), (LOOT, DD3.LOOT), (TRINKETS, DD3.TRINKETS), (LORE, DD3.LORE), (BOSS_LORE, DD3.BOSS_LORE)):
     _mine.update(_theirs)

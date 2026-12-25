@@ -8,7 +8,7 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 
 | | Heroic | Mythic 1 |
 |---|---|---|
-| Where | every dungeon | sixteen: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse |
+| Where | every dungeon | twenty-four: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse; then Stromgarde Keep, the Widow's Lair, the Plume's Throat, the Black Ordu, Stratholme (the Scarlet side), Ambermill Tower, Vorgrun Hall's Frozen Deep, Maraudon's Earth Song Falls |
 | Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
 | How often | once a market day | once a market day, counted apart from the heroic |
 | Bosses drop | item level 66 to 69, blue | item level 73, all epic, and the card says **Mythic** in bold green |
@@ -40,13 +40,21 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Eighth Ring | the drawing of the next one | The Ninth Ring, not built yet | The Draughtsman's First Mistake; The Ring Nobody Built |
 | The King's Second Funeral | an open grave with no name on | The Third Funeral, an hourglass, and it's yours | The Undertaker, Measuring You; Your Own Good Self |
 | The Pumphouse | the hatch on the tank that nobody opens | Tank Nine | The Last Man Sent to Look; Nine, Up to the Brim |
+| Stromgarde Keep | a barred gate, and somebody saying "Halt" | The Raised Hand | The Garrison of One; The Hand That Held |
+| The Widow's Lair | a silk curtain | The Wedding, a ring with a stone in it | The Best Man, Who's Next; The First Husband |
+| The Plume's Throat | the rock pops | The Hiccup, five bubbles and each one's bigger | Old Reliable, Who's Late; The Next Eruption |
+| The Black Ordu | a burnt gate, kicked down from the inside | The Burned Herd, a horseshoe | The Grey Mare, Still Smoking; The One They Were All Following |
+| Stratholme | the shop door | The Toy Shop, a jack-in-the-box | The Doll Nobody Collected; Jack, Wound Too Tight |
+| Ambermill Tower | the hat falls off the shelf | The Hat | The Rabbit, Who Remembers; What's at the Bottom of It |
+| Vorgrun Hall: The Frozen Deep | a small door, for giants | The First Snowflake | The Snowman, Nine Thousand Years Old; The First Winter |
+| Maraudon: Earth Song Falls | a slab with a hand-print on it | The Broken Heart, in two halves | The Flower That Grew Anyway; Grief, Wearing Her Face |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The
 dungeon door, the Atlas and the top of the map all say which ones are on.
 
 ## New abilities
-`combat/encounters/mythic_twists.py`: one a boss, 127 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
+`combat/encounters/mythic_twists.py`: one a boss, 178 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
 
 ## The shelf
 The Frontier Quartermasters have a third line, Mythic, that takes Frontier Crowns: every drop of every mythic boss, as it drops. A chest's 50 Crowns, a ring's 30, a trinket's 60, a two-hander's 100. A full

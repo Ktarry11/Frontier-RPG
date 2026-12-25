@@ -85,6 +85,7 @@ def _load():
     from combat.encounters import underbed  # noqa: F401  (the Pumphouse and the Long Drop)
     from combat.encounters import mythic_wings  # noqa: F401  (the eight wings that only open on a mythic run)
     from combat.encounters import mythic_wings_2  # noqa: F401  (and the second eight)
+    from combat.encounters import mythic_wings_3  # noqa: F401  (and the third)
 
 
 def scripted(name):

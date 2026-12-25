@@ -1,0 +1,123 @@
+"""
+The third eight mythic wings' sixteen bosses (tools/handbuilt_mythic_wings_3.py, tools/mythic_wings_data_3.py; docs/mythic_design.md). As the first sixteen
+(combat/encounters/mythic_wings.py): only ever met on a mythic run, four mechanics on a wing's first and three phases on its last, and no two in a wing ask for the same pair.
+
+  The Garrison of One         Who Goes There (interrupt him); Barricade, a row (brace); Password, a doom (curse); Changing of the Guard (kill them)
+  The Hand That Held          Comes Down Flat (all brace); Closes on You (burst them free); from 65%, it won't budge: every blow's answered (stop hitting it); from 30%, it's bringing the roof down.
+                              Pins and Needles slows the healer (disease)
+  The Best Man                One More Toast gives him his health back (interrupt him); Something in the Punch, stacks on the back row (cure the poison); Wrong Bride sends spells back (hold them);
+                              Trips Over the Train takes a next turn (be braced)
+  The First Husband           Kiss (brace); Tangled in the Veil (burst them free); from 65%, the guests are dancing (kill them); from 30%, he's running for the door. Bitten, jumping (poison)
+  Old Reliable                Overdue by an Hour (all brace); Steamed Up, stacks on the back row (magic); Pressure, a healing absorb (heal them free); About to Go (a race)
+  The Next Eruption           Hic!, a row (brace); Swallowed It Down, a doom (magic); from 65%, the little ones pop (kill them); from 30%, it's going to. Heartburn, stacks on the tank (cover them)
+  The Grey Mare               Kicks Out (brace); Went Back In: somebody's held (magic); Smoke in the Lungs slows the healer (disease); Is It You, whoever's lowest (heal through it)
+  The One They Followed       Stampede (all brace); Runs You Down takes a next turn (be braced); from 65%, the rest catch up (kill them); from 30%, they can see the river. On Fire Still, jumping (magic)
+  The Doll                    Tea Party: somebody's held (magic); Pins In, stacks on the tank (cover them); Play Nicely (interrupt her); Pulls a Thread, a doom (curse)
+  Jack                        Pop! (brace); In the Box With Him (burst them free); from 65%, he's bouncing: every blow's answered (stop hitting him); from 30%, the spring's gone. The Tune, slows the healer (curse)
+  The Rabbit                  Thump, a row (brace); Gone (takes a next turn, be braced); Presto sends spells back (hold them); Mind the Teeth, stacks on the tank (cover them)
+  What's at the Bottom        Pulls You Through (burst them free); Vanishing Act, a doom (magic); from 65%, it passes things up (kill them); from 30%, it wants everything. The Prestige, a healing absorb (heal them free)
+  The Snowman                 Rolls Downhill (all brace); Frostnip, jumping (magic); Rebuilds Himself (interrupt him); Lends You His Scarf, a healing absorb (heal them free)
+  The First Winter            Whiteout, a row (brace); Can't Feel Your Hands slows the healer (magic); from 65%, the draught gets in (kill it); from 30%, it's the longest night. Icicle (brace)
+  The Flower                  Hay Fever, stacks on the back row (disease); Rooted Under You (burst them free); Turns to the Light gives it its health back (interrupt it); Thorns: every blow's answered (stop hitting it)
+  Grief                       It Comes in Waves (all brace); Heavy Heart, a healing absorb (heal them free); from 65%, everything that loved him (kill it); from 30%, she won't let go. Should've Been Me, a doom (curse)
+"""
+from combat.encounters import boss
+from combat.encounters.caverns_deeps import _again, _drain, _hold, _race, _row, _wild
+from combat.encounters.moonglade_deeps import _absorb, _blow, _cast, _doom, _reflect, _remove, _slow, _soak, _spread, _stack, _steal, _summon, _vuln, _wall
+from combat.encounters.mythic_wings import LastOne, WingBoss
+
+
+# ================================================================ THE RAISED HAND
+@boss("The Garrison of One")
+class TheGarrison(WingBoss):
+    MECHS = [_cast("Who Goes There", school="physical"), _row("Tips the Barricade", first=2), _doom("What's the Password", first=5), _summon("Changing of the Guard", "Soldier Who Never Heard", first=4)]
+
+
+@boss("The Hand That Held")
+class TheHand(LastOne):
+    PHASE_LINES = ("It turns over, and it puts itself between you and the door.", "The ceiling's coming down, and it's letting it.")
+    MECHS = [_soak("Comes Down Flat"), _remove("Closes on You", first=4), _slow("Pins and Needles", dispel="disease", first=5), _wall("Won't Budge", phase=2, first=2), _wild("Bringing the Roof Down")]
+
+
+# ================================================================ THE WEDDING
+@boss("The Best Man, Who's Next")
+class TheBestMan(WingBoss):
+    MECHS = [_again("One More Toast", first=5), _stack("Something in the Punch", school="nature", dispel="poison", answer="cure it (poison)"), _reflect("Points at Somebody Else", first=4), _steal("Trips Over the Train")]
+
+
+@boss("The First Husband")
+class TheFirstHusband(LastOne):
+    PHASE_LINES = ("The band starts up again, and everybody gets down off the ceiling to dance.", "He's looking at the door.")
+    MECHS = [_blow("You May Now Kiss"), _remove("Tangled in the Veil", school="nature", first=4), _spread("Bitten", dispel="poison", first=5), _summon("Everybody Dance", "Bridesmaid, Eight Legs", phase=2), _wild("Running for the Door")]
+
+
+# ================================================================ THE HICCUP
+@boss("Old Reliable, Who's Late")
+class OldReliable(WingBoss):
+    MECHS = [_soak("Overdue by an Hour", school="frost"), _stack("Steamed Up", school="frost"), _absorb("Under Pressure", school="frost", first=5), _race("About to Go")]
+
+
+@boss("The Next Eruption")
+class TheNextEruption(LastOne):
+    PHASE_LINES = ("Every little bubble in the wall goes off at once.", "It's going to. It's really going to.")
+    MECHS = [_row("Hic!", first=2, school="fire"), _doom("Swallowed a Spark", school="fire", dispel="magic"), _vuln("Heartburn", first=4), _summon("The Little Ones Pop", "Bubble, Just Popped", phase=2), _wild("It's Really Going To")]
+
+
+# ================================================================ THE BURNED HERD
+@boss("The Grey Mare, Still Smoking")
+class TheGreyMare(WingBoss):
+    MECHS = [_blow("Kicks Out"), _hold("Went Back In for You", school="fire", first=4), _slow("Smoke in the Lungs", dispel="disease", school="fire"), _drain("Is It You", school="physical", first=5)]
+
+
+@boss("The One They Were All Following")
+class TheLeader(LastOne):
+    PHASE_LINES = ("You can hear the rest of them catching up.", "She can smell the river.")
+    MECHS = [_soak("Stampede"), _steal("Runs You Down"), _spread("On Fire Still", school="fire", dispel="magic", first=5), _summon("The Rest Catch Up", "Horse Made of Smoke", phase=2), _wild("Smells the River")]
+
+
+# ================================================================ THE TOY SHOP
+@boss("The Doll Nobody Collected")
+class TheDoll(WingBoss):
+    MECHS = [_hold("Tea Party"), _vuln("Puts the Pins In"), _cast("Play Nicely", first=4), _doom("Pulls a Loose Thread", first=5)]
+
+
+@boss("Jack, Wound Too Tight")
+class Jack(LastOne):
+    PHASE_LINES = ("He's bouncing off the walls, and you can't tell which way he's going to come.", "The spring's gone. There's nothing holding him down.")
+    MECHS = [_blow("Out He Comes"), _remove("In the Box With Him", first=4), _slow("That Tune Again", dispel="curse", first=5), _wall("Bouncing", phase=2, first=2), _wild("The Spring's Gone")]
+
+
+# ================================================================ THE HAT
+@boss("The Rabbit, Who Remembers")
+class TheRabbit(WingBoss):
+    MECHS = [_row("Thump, Thump", first=2), _steal("Gone Again", first=5), _reflect("Presto", first=4), _vuln("Mind the Teeth")]
+
+
+@boss("What's at the Bottom of It")
+class TheBottomOfIt(LastOne):
+    PHASE_LINES = ("It starts passing things up.", "It's had enough of taking turns. It wants everything that you've got.")
+    MECHS = [_remove("Pulls You Through", school="arcane"), _doom("Vanishing Act", school="arcane", dispel="magic", first=4), _absorb("The Prestige", school="arcane", first=5), _summon("Passes Something Up", "Dove, Overworked", phase=2), _wild("Wants the Lot")]
+
+
+# ================================================================ THE FIRST SNOWFLAKE
+@boss("The Snowman, Nine Thousand Years Old")
+class TheSnowman(WingBoss):
+    MECHS = [_soak("Rolls Down the Hill", school="frost"), _spread("Frostnip", school="frost", dispel="magic"), _again("Pats Himself Back Together", first=5), _absorb("Lends You His Scarf", school="frost", first=4)]
+
+
+@boss("The First Winter")
+class TheFirstWinter(LastOne):
+    PHASE_LINES = ("There's a draught, and it's got people in it.", "It's getting dark, and it's going to be a long one.")
+    MECHS = [_row("Whiteout", first=2, school="frost"), _slow("Can't Feel Your Hands", dispel="magic", school="frost"), _blow("One Big Icicle", first=5), _summon("Something's Let the Draught In", "Draught From Under the Door", phase=2), _wild("The Longest Night")]
+
+
+# ================================================================ THE BROKEN HEART
+@boss("The Flower That Grew Anyway")
+class TheFlower(WingBoss):
+    MECHS = [_stack("Hay Fever", school="nature", dispel="disease", answer="cure it (disease)"), _remove("Roots Come Up Under You", school="nature", first=4), _again("Turns to the Light", first=5), _wall("All Thorns", first=6)]
+
+
+@boss("Grief, Wearing Her Face")
+class Grief(LastOne):
+    PHASE_LINES = ("Everything that loved him gets up.", "She won't let go of you.")
+    MECHS = [_soak("It Comes in Waves"), _absorb("Heavy Heart", school="physical", first=4), _doom("Should've Been You", first=5), _summon("Everything That Loved Him", "Little Light With No Keeper", phase=2), _wild("Won't Let Go of It")]

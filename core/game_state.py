@@ -655,18 +655,24 @@ class GameStateManager:
             zone = getattr(getattr(zm, "current_zone", None), "name", None)
         except Exception:                                       # noqa: BLE001
             return
-        if zone is None or zone == getattr(self, "_gc_zone", None):
+        # another player object means that a save's been loaded, and everything from the old game is dead: one auction house
+        # is a million objects, and a save loaded in the same zone never came through here at all, so they stayed frozen for
+        # good. The monkeys' 3.8 GB, 24 Dec 2026
+        who = id(getattr(self, "player", None))
+        fresh = who != getattr(self, "_gc_who", None)
+        if zone is None or (zone == getattr(self, "_gc_zone", None) and not fresh):
             return
-        self._gc_zone = zone
+        self._gc_zone, self._gc_who = zone, who
         import gc
-        # every eighth zone, thaw first, so anything frozen that has since died (an old zone's creatures, a closed
+        # every eighth zone, and whenever a save's been loaded or a lot's been frozen since the last time, thaw first, so anything frozen that has since died (an old zone's creatures, a closed
         # book's listings) is freed rather than kept for the session; that one costs the full walk, inside a zone
         # change's own pause
         self._gc_zones = getattr(self, "_gc_zones", 0) + 1
-        if self._gc_zones % 8 == 0:
+        if fresh or self._gc_zones % 8 == 0 or gc.get_freeze_count() > getattr(self, "_gc_kept", 0) + 400_000:
             gc.unfreeze()
         gc.collect()
         gc.freeze()
+        self._gc_kept = gc.get_freeze_count()
 
     def _auctioneer_here(self):
         """Is there an auctioneer on this map? Worked out once a map: the auction house's book is filled a few
