@@ -645,6 +645,12 @@ WANDERING_WOOD = {
     "glows": {"strength": 0.8},
     "light": {"layer": "light_autumn_rays", "strength": 0.28, "breathe": 0.12},
 }
+#: Under the Wave and the Standing Sea: everything's a bit green, and there's a fine spray that hangs (25 Dec 2026)
+STANDING_SEA = {
+    "shade": {"layer": "shade_underwater", "strength": 0.12, "tile": 13, "drift": (1.5, 0.6)},
+    "weather": [{"layer": "wx_sea_spray", "strength": 0.12, "floor": 0.1, "tile": 14, "speed": (-3, 1)}],
+    "glows": {"strength": 0.8},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:

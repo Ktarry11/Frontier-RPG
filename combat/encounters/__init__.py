@@ -87,6 +87,7 @@ def _load():
     from combat.encounters import slack_tide  # noqa: F401  (the Office of Tomorrow's Weather, the Puddle and the Still Middle)
     from combat.encounters import long_shadow  # noqa: F401  (the Drover's Boot, the Dropped Crook and the Cowbell)
     from combat.encounters import wandering_wood  # noqa: F401  (the House That Stayed, the Hollow Log and the Nest)
+    from combat.encounters import standing_sea  # noqa: F401  (the Big One, the Big Drum and the Squeezebox)
     from combat.encounters import underbed  # noqa: F401  (the Pumphouse and the Long Drop)
     from combat.encounters import mythic_wings  # noqa: F401  (the eight wings that only open on a mythic run)
     from combat.encounters import mythic_wings_2  # noqa: F401  (and the second eight)

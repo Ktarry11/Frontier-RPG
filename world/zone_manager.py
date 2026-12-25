@@ -90,6 +90,9 @@ class ZoneManager:
         self.sawmill_manager = get_sawmill_manager()
         self.chest_manager = get_chest_manager()
         self.dungeon_entry = None   # (zone, x, y) the party walked into the current dungeon by
+        # every saved copy of a map can have its layers packed, whichever file it's read from, so say how to open them before any is
+        from world import packed_layers
+        packed_layers.install()
         self._initialize_zones()
     
     def _initialize_zones(self):

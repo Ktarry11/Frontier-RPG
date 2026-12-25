@@ -655,6 +655,8 @@ HEROIC_ONLY = {
                                "It's very well looked after. It nods, sometimes, when you're not wearing it.", "gear_epic_hat_with_nobody_in_it"),
     "Old Mother Tarn, Who Wants It Back": ("hb_cup_on_a_chain", "Cup on a Chain", "off_hand", "weapon", "tome", "healer",
                                            "Anybody can have a drink from it. You've only got to put a bit back.", "gear_epic_cup_on_a_chain"),
+    "The Big One, Listening": ("hb_second_to_last_note", "Second to Last Note", "ranged", "weapon", "wand", "frost",
+                               "You point it, and everybody leans in.", "gear_epic_second_to_last_note"),
     "The Front Tree, Holding On": ("hb_branch_hed_have_given_you", "Branch He'd Have Given You", "main_hand", "weapon", "staff", "caster_crit",
                                    "You only had to ask. It's got one bud on it, and it's thinking about it.", "gear_epic_branch_hed_have_given_you"),
     "The Long Shadow, Getting Up": ("hb_needle_for_a_very_large_coat", "Needle for a Very Large Coat", "main_hand", "weapon", "dagger", "agility",
