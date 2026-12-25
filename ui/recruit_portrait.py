@@ -4,8 +4,10 @@ Returns None for anyone without a portrait (the player, missing files) so caller
 import os
 import pygame
 
+from ui.sprite_loader import _Shelf
+
 _PORTRAIT_DIR = "assets/ui/portraits"
-_cache = {}
+_cache = _Shelf(60)
 
 
 def get_recruit_portrait(recruit_id, height=None):

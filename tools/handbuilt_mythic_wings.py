@@ -31,8 +31,9 @@ LAKE, WAKING, CELLAR, DRYSIDE = "Ragefire Chasm: The Drained Lake", "Wailing Cav
 RETURNS, CONFESS, CELL, UPSIDE = "The Meridian Athenaeum: Late Returns", "Scarlet Monastery: The Confessional", "Uldaman: The Empty Cell", "The Gravity Foundry: The Upside Floor"
 from tools import handbuilt_mythic_wings_2 as W2  # noqa: E402  (the second eight)
 from tools import handbuilt_mythic_wings_3 as W3  # noqa: E402  (and the third)
+from tools import handbuilt_mythic_wings_4 as W4  # noqa: E402  (and the fourth)
 FIRST = (LAKE, WAKING, CELLAR, DRYSIDE, RETURNS, CONFESS, CELL, UPSIDE)
-FLOORS = DUNGEONS = FIRST + W2.FLOORS + W3.FLOORS
+FLOORS = DUNGEONS = FIRST + W2.FLOORS + W3.FLOORS + W4.FLOORS
 WHOLE = {f: f for f in FLOORS}
 #: run -> (the old map the door's on, the door, and two tiles below where you stand when you come back out: the portal table takes two off)
 OUTSIDE = {
@@ -44,14 +45,14 @@ OUTSIDE = {
     "Scarlet Monastery: Cathedral": ("Scarlet Monastery: Cathedral", (65, 3), (65, 8)),
     "Uldaman": ("Uldaman: The Hall of Records", (131, 89), (131, 94)),
     "The Gravity Foundry": ("The Gravity Foundry: The Keelworks", (36, 122), (36, 127)),
-    **W2.OUTSIDE, **W3.OUTSIDE,
+    **W2.OUTSIDE, **W3.OUTSIDE, **W4.OUTSIDE,
 }
 RUN = dict(zip(FLOORS, OUTSIDE))
 REGION = {f: OUTSIDE[RUN[f]][0] for f in FLOORS}
-SLUG = {LAKE: "lake", WAKING: "waking", CELLAR: "cellar", DRYSIDE: "dryside", RETURNS: "returns", CONFESS: "confess", CELL: "cell", UPSIDE: "upside", **W2.SLUG, **W3.SLUG}
-SIZE = {LAKE: (150, 140), WAKING: (164, 146), CELLAR: (156, 132), DRYSIDE: (160, 140), RETURNS: (160, 122), CONFESS: (130, 152), CELL: (164, 164), UPSIDE: (164, 144), **W2.SIZE, **W3.SIZE}
-DOOR = {LAKE: (75, 139), WAKING: (82, 145), CELLAR: (3, 66), DRYSIDE: (80, 3), RETURNS: (36, 121), CONFESS: (65, 151), CELL: (82, 163), UPSIDE: (82, 143), **W2.DOOR, **W3.DOOR}
-START = {LAKE: (75, 131), WAKING: (82, 137), CELLAR: (11, 66), DRYSIDE: (80, 11), RETURNS: (36, 113), CONFESS: (65, 143), CELL: (82, 155), UPSIDE: (82, 135), **W2.START, **W3.START}
+SLUG = {LAKE: "lake", WAKING: "waking", CELLAR: "cellar", DRYSIDE: "dryside", RETURNS: "returns", CONFESS: "confess", CELL: "cell", UPSIDE: "upside", **W2.SLUG, **W3.SLUG, **W4.SLUG}
+SIZE = {LAKE: (150, 140), WAKING: (164, 146), CELLAR: (156, 132), DRYSIDE: (160, 140), RETURNS: (160, 122), CONFESS: (130, 152), CELL: (164, 164), UPSIDE: (164, 144), **W2.SIZE, **W3.SIZE, **W4.SIZE}
+DOOR = {LAKE: (75, 139), WAKING: (82, 145), CELLAR: (3, 66), DRYSIDE: (80, 3), RETURNS: (36, 121), CONFESS: (65, 151), CELL: (82, 163), UPSIDE: (82, 143), **W2.DOOR, **W3.DOOR, **W4.DOOR}
+START = {LAKE: (75, 131), WAKING: (82, 137), CELLAR: (11, 66), DRYSIDE: (80, 11), RETURNS: (36, 113), CONFESS: (65, 143), CELL: (82, 155), UPSIDE: (82, 135), **W2.START, **W3.START, **W4.START}
 DESC = {
     LAKE: "There used to be a lake of fire here. It's gone, and it's left a ring for every inch that it went down. The floor's still warm, and there's a hole in the middle of it, and "
           "something's stood up on the bottom and is looking about for its blanket.",
@@ -62,7 +63,7 @@ DESC = {
     CONFESS: "You can hear whispering, and it's coming up out of the floor. You catch a word of it. It's something that you did once, and you've never told anybody.",
     CELL: "Every lamp in here points the same way. So does every face. They're all looking at one little room in the middle with the door open, and now, one after another, they're looking at you.",
     UPSIDE: "You climb up through the hatch, and then you're lying on your back. That's the ceiling. It's covered in dropped spanners. A long way up, which is down, somebody shouts, \"Mind out!\"",
-    **W2.DESC, **W3.DESC,
+    **W2.DESC, **W3.DESC, **W4.DESC,
 }
 MG, FE, DM, AZ, WT, CS = "moonglade/ground/mg_", "feralas/ground/fe_", "dire_maul/ground/dm_", "azshara/ground/az_", "worldtree/ground/wt_", "caelora/ground/cs_"
 SK, UF, DW, PL = "sky/ground/", "underforge/ground/uf_", "deadwind/ground/dw_", "plaguelands/ground/pl_"
@@ -297,11 +298,13 @@ TRASH = {
 }
 PLANS.update(W2.build(ring, grid, each))
 PLANS.update(W3.build(ring, grid, each))
+PLANS.update(W4.build(ring, grid, each))
 TRASH.update(W2.TRASH)
 TRASH.update(W3.TRASH)
+TRASH.update(W4.TRASH)
 _DUST = {"sprites": ["p_mote_arcane"], "count": 8, "size": 0.35, "fall": -2, "wind": 1, "sway": 8, "spin": 0}
 EFFECTS = {f: dict(shade={"layer": "shade_cave_vignette", "strength": s}, particles=_DUST) for f, s in
-           ((LAKE, .24), (WAKING, .06), (CELLAR, .24), (DRYSIDE, .16), (RETURNS, .16), (CONFESS, .26), (CELL, .16), (UPSIDE, .12), *W2.SHADES.items(), *W3.SHADES.items())}
+           ((LAKE, .24), (WAKING, .06), (CELLAR, .24), (DRYSIDE, .16), (RETURNS, .16), (CONFESS, .26), (CELL, .16), (UPSIDE, .12), *W2.SHADES.items(), *W3.SHADES.items(), *W4.SHADES.items())}
 
 
 def packs(name):

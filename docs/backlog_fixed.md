@@ -7,6 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 24 Dec 2026 (the Slack Tide, the fourth eight mythics, and the pictures)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| The low forties had one road through Caelora | The Slack Tide and the Thunderhead: two open maps, a town, a four-boss dungeon with a fifth on heroic, two caves, 33 quests, 22 Storied items (`docs/slack_tide_brief.md`) | `tools/levelling_zone.py slack_tide` |
+| Twenty-four mythic dungeons | Thirty-two, each with a wing of its own (`tools/handbuilt_mythic_wings_4.py`) | `qa_mythic` |
+| Every fight background seen in a session stayed in memory, twice, and a long session reached 2.4 GB | The picture shelves let go of the oldest (`ui/combat_background_loader.py`, `ui/backdrops.py`, `ui/recruit_portrait.py`); the brawler monkey now stays level at 1.45 GB | the brawler monkey's memory line |
+
 ## 24 Dec 2026 (the Backwater)
 
 | What was wrong | What fixed it | Guard |

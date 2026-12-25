@@ -10,11 +10,11 @@
       "weapon_type": "mace_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 154
+        "strength": 132
       },
       "secondary_stats": {
-        "attack_power": 92,
-        "crit_chance_physical": 28
+        "attack_power": 119,
+        "crit_chance_physical": 36
       },
       "armor_value": 0,
       "required_level": 60,
@@ -79,12 +79,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 31,
-        "intellect": 26
+        "spirit": 21,
+        "intellect": 18
       },
       "secondary_stats": {
-        "healing_power": 50,
-        "haste": 12
+        "healing_power": 57,
+        "crit_chance_spell": 15
       },
       "armor_value": 167,
       "required_level": 60,
@@ -313,7 +313,7 @@
       "required_level": 60,
       "sell_price": 61177,
       "identity": "wildheart",
-      "icon_id": "gear_epic_staff_3",
+      "icon_id": "gear_epic_staff_of_the_noise_that_isnt_there",
       "weapon_damage_min": 151,
       "weapon_damage_max": 204,
       "attack_speed": 3.1,
@@ -401,11 +401,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 50
+        "stamina": 48
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "hit_rating": 14
+        "defense_rating": 26,
+        "dodge_rating": 16
       },
       "armor_value": 0,
       "required_level": 60,
@@ -459,11 +459,11 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 27
+        "agility": 59
       },
       "secondary_stats": {
-        "attack_power": 75,
-        "crit_chance_physical": 27
+        "attack_power": 53,
+        "crit_chance_physical": 16
       },
       "armor_value": 0,
       "required_level": 60,
@@ -485,12 +485,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 44,
-        "agility": 29
+        "stamina": 37,
+        "agility": 25
       },
       "secondary_stats": {
-        "defense_rating": 21,
-        "hit_rating": 14
+        "defense_rating": 34,
+        "dodge_rating": 20
       },
       "armor_value": 376,
       "required_level": 60,
@@ -946,11 +946,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 54
+        "stamina": 53
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "dodge_rating": 12
+        "dodge_rating": 21,
+        "parry_rating": 17
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1152,12 +1152,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 20,
-        "strength": 51
+        "stamina": 49,
+        "strength": 19
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "hit_rating": 14
+        "defense_rating": 37,
+        "parry_rating": 22
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -1246,11 +1246,11 @@
       "weapon_type": "wand",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 47
+        "intellect": 42
       },
       "secondary_stats": {
-        "spell_power": 37,
-        "crit_chance_spell": 10
+        "spell_power": 53,
+        "haste": 14
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1272,11 +1272,11 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 27
+        "intellect": 52
       },
       "secondary_stats": {
-        "healing_power": 98,
-        "mp5": 6
+        "healing_power": 72,
+        "mp5": 5
       },
       "armor_value": 735,
       "required_level": 60,
@@ -1316,12 +1316,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 36,
-        "stamina": 30
+        "agility": 29,
+        "stamina": 25
       },
       "secondary_stats": {
-        "attack_power": 39,
-        "crit_chance_physical": 12
+        "attack_power": 49,
+        "crit_chance_physical": 15
       },
       "armor_value": 376,
       "required_level": 60,
@@ -1380,11 +1380,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 54
+        "stamina": 53
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "dodge_rating": 12
+        "defense_rating": 28,
+        "parry_rating": 17
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1479,12 +1479,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 29,
-        "intellect": 23
+        "spirit": 23,
+        "intellect": 19
       },
       "secondary_stats": {
-        "healing_power": 46,
-        "crit_chance_spell": 12
+        "healing_power": 57,
+        "mp5": 4
       },
       "armor_value": 167,
       "required_level": 60,
@@ -1661,11 +1661,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 52
+        "intellect": 43
       },
       "secondary_stats": {
-        "spell_power": 42,
-        "crit_chance_spell": 12
+        "spell_power": 54,
+        "crit_chance_spell": 15
       },
       "armor_value": 188,
       "required_level": 60,
@@ -1843,11 +1843,12 @@
       "weapon_type": "tome",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 30,
-        "intellect": 30
+        "spirit": 26,
+        "intellect": 26
       },
       "secondary_stats": {
-        "healing_power": 77
+        "healing_power": 72,
+        "mp5": 5
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1891,11 +1892,10 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 57
+        "stamina": 48
       },
       "secondary_stats": {
-        "defense_rating": 21,
-        "parry_rating": 13
+        "defense_rating": 38
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1937,11 +1937,11 @@
       "weapon_type": "polearm",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 80
+        "strength": 146
       },
       "secondary_stats": {
-        "attack_power": 214,
-        "haste": 67
+        "attack_power": 132,
+        "haste": 42
       },
       "armor_value": 0,
       "required_level": 60,
@@ -2090,11 +2090,11 @@
       "weapon_type": "shield",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 55
+        "intellect": 41
       },
       "secondary_stats": {
-        "healing_power": 49,
-        "haste": 12
+        "healing_power": 59,
+        "crit_chance_spell": 15
       },
       "armor_value": 1013,
       "required_level": 60,
@@ -2138,11 +2138,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 50
+        "stamina": 53
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "hit_rating": 14
+        "defense_rating": 28,
+        "parry_rating": 17
       },
       "armor_value": 0,
       "required_level": 60,
@@ -2188,12 +2188,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 51,
-        "strength": 20
+        "stamina": 43,
+        "strength": 17
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "hit_rating": 14
+        "defense_rating": 33,
+        "dodge_rating": 20
       },
       "armor_value": 903,
       "required_level": 60,
@@ -2637,12 +2637,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 44,
-        "agility": 29
+        "stamina": 37,
+        "agility": 25
       },
       "secondary_stats": {
-        "defense_rating": 21,
-        "hit_rating": 14
+        "defense_rating": 34,
+        "dodge_rating": 20
       },
       "armor_value": 376,
       "required_level": 60,
@@ -2794,11 +2794,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 55
+        "stamina": 50
       },
       "secondary_stats": {
-        "defense_rating": 16,
-        "hit_rating": 10
+        "defense_rating": 20,
+        "hit_rating": 14
       },
       "armor_value": 0,
       "required_level": 60,
@@ -2841,10 +2841,11 @@
       "weapon_type": "wand",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 30
+        "intellect": 38
       },
       "secondary_stats": {
-        "shadow_spell_power": 82
+        "spell_power": 48,
+        "crit_chance_spell": 13
       },
       "armor_value": 0,
       "required_level": 60,
@@ -2866,12 +2867,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 51,
-        "strength": 20
+        "stamina": 44,
+        "strength": 17
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "hit_rating": 14
+        "defense_rating": 33,
+        "dodge_rating": 19
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -3236,11 +3237,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 32,
-        "intellect": 32
+        "spirit": 28,
+        "intellect": 28
       },
       "secondary_stats": {
-        "healing_power": 86
+        "healing_power": 79,
+        "mp5": 6
       },
       "armor_value": 229,
       "required_level": 60,
@@ -3280,11 +3282,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 50
+        "stamina": 48
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "hit_rating": 14
+        "defense_rating": 26,
+        "dodge_rating": 16
       },
       "armor_value": 167,
       "required_level": 60,
@@ -3304,11 +3306,11 @@
       "weapon_type": "sword_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 154
+        "strength": 146
       },
       "secondary_stats": {
-        "attack_power": 92,
-        "crit_chance_physical": 28
+        "attack_power": 132,
+        "haste": 42
       },
       "armor_value": 0,
       "required_level": 60,
@@ -3330,10 +3332,11 @@
       "weapon_type": "tome",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 38
+        "intellect": 47
       },
       "secondary_stats": {
-        "holy_spell_power": 103
+        "spell_power": 60,
+        "crit_chance_spell": 17
       },
       "armor_value": 0,
       "required_level": 60,
@@ -3675,11 +3678,11 @@
       "weapon_type": "polearm",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 154
+        "strength": 132
       },
       "secondary_stats": {
-        "attack_power": 92,
-        "crit_chance_physical": 28
+        "attack_power": 119,
+        "crit_chance_physical": 36
       },
       "armor_value": 0,
       "required_level": 60,
@@ -3770,11 +3773,11 @@
       "weapon_type": "mace_1h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 63
+        "stamina": 66
       },
       "secondary_stats": {
-        "hit_rating": 24,
-        "defense_rating": 29
+        "defense_rating": 36,
+        "dodge_rating": 21
       },
       "armor_value": 381,
       "required_level": 60,
@@ -4205,11 +4208,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 15
+        "intellect": 38
       },
       "secondary_stats": {
-        "spell_power": 58,
-        "crit_chance_spell": 24
+        "spell_power": 48,
+        "crit_chance_spell": 13
       },
       "armor_value": 0,
       "required_level": 60,
@@ -4378,11 +4381,11 @@
       "weapon_type": "shield",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 27
+        "intellect": 43
       },
       "secondary_stats": {
-        "spell_power": 74,
-        "crit_chance_spell": 14
+        "spell_power": 54,
+        "crit_chance_spell": 15
       },
       "armor_value": 1013,
       "required_level": 60,
@@ -4651,11 +4654,10 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 57
+        "stamina": 48
       },
       "secondary_stats": {
-        "dodge_rating": 16,
-        "parry_rating": 13
+        "dodge_rating": 28
       },
       "armor_value": 0,
       "required_level": 60,
@@ -4748,11 +4750,12 @@
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 37,
-        "intellect": 37
+        "strength": 39,
+        "intellect": 39
       },
       "secondary_stats": {
-        "attack_power": 98
+        "attack_power": 72,
+        "crit_chance_physical": 21
       },
       "armor_value": 1304,
       "required_level": 60,
@@ -4810,11 +4813,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 43
+        "stamina": 48
       },
       "secondary_stats": {
-        "defense_rating": 29,
-        "dodge_rating": 20
+        "defense_rating": 26,
+        "dodge_rating": 16
       },
       "armor_value": 0,
       "required_level": 60,
@@ -5062,11 +5065,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 54
+        "stamina": 53
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "dodge_rating": 12
+        "dodge_rating": 21,
+        "parry_rating": 17
       },
       "armor_value": 167,
       "required_level": 60,
@@ -5179,11 +5182,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 55,
-        "agility": 37
+        "stamina": 45,
+        "agility": 31
       },
       "secondary_stats": {
-        "dodge_rating": 28
+        "defense_rating": 41,
+        "dodge_rating": 24
       },
       "armor_value": 459,
       "required_level": 60,
@@ -5201,11 +5205,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 34
+        "agility": 70
       },
       "secondary_stats": {
-        "attack_power": 90,
-        "hit_rating": 34
+        "attack_power": 63,
+        "crit_chance_physical": 19
       },
       "armor_value": 869,
       "required_level": 60,
@@ -5264,10 +5268,11 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "spirit": 93
+        "spirit": 116
       },
       "secondary_stats": {
-        "nature_spell_power": 254
+        "spell_power": 147,
+        "crit_chance_spell": 41
       },
       "armor_value": 0,
       "required_level": 60,
@@ -5289,12 +5294,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 20,
-        "strength": 51
+        "stamina": 49,
+        "strength": 19
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "hit_rating": 14
+        "defense_rating": 37,
+        "parry_rating": 22
       },
       "armor_value": 903,
       "required_level": 60,
@@ -5359,11 +5364,11 @@
       "weapon_type": "shield",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 51
+        "intellect": 43
       },
       "secondary_stats": {
-        "healing_power": 46,
-        "crit_chance_spell": 12
+        "healing_power": 59,
+        "mp5": 4
       },
       "armor_value": 1013,
       "required_level": 60,
@@ -5480,6 +5485,1830 @@
         }
       },
       "icon_id": "gear_epic_flower_he_gave_her"
+    }
+  ],
+  "The Apprentice's First Cut": [
+    {
+      "name": "Chisel, Slipped",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 27
+      },
+      "secondary_stats": {
+        "attack_power": 75,
+        "crit_chance_physical": 27
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 46495,
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_dagger_2",
+      "weapon_damage_min": 275,
+      "weapon_damage_max": 372,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "item_id": "sdg_chisel,_slipped"
+    },
+    {
+      "name": "Apron With One Pocket Left",
+      "slot": "chest",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "spell_power": 107,
+        "crit_chance_spell": 20
+      },
+      "armor_value": 869,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "mail_caster",
+      "icon_id": "gear_epic_chest_mail_1",
+      "item_id": "sdg_apron_with_one_pocket_left"
+    },
+    {
+      "name": "Safety Gauntlets, Never Worn",
+      "slot": "hands",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 49,
+        "strength": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 39
+      },
+      "armor_value": 903,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "tank",
+      "icon_id": "gear_epic_hands_plate_1",
+      "item_id": "sdg_safety_gauntlets,_never_worn",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Ring With the Stone Out",
+      "slot": "ring",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 31,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "attack_power": 43,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 29365,
+      "identity": "agility",
+      "icon_id": "gear_epic_ring_of_the_bent_nail",
+      "item_id": "sdg_ring_with_the_stone_out"
+    }
+  ],
+  "The Flaw, Which Spread": [
+    {
+      "name": "Half of the Biggest Diamond",
+      "slot": "off_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 49,
+        "strength": 19
+      },
+      "secondary_stats": {
+        "dodge_rating": 27,
+        "parry_rating": 23
+      },
+      "armor_value": 1689,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_shield_2",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 197,
+      "item_id": "sdg_half_of_the_biggest_diamond"
+    },
+    {
+      "name": "Hairline Hood",
+      "slot": "head",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 27
+      },
+      "secondary_stats": {
+        "attack_power": 74,
+        "crit_chance_physical": 27
+      },
+      "armor_value": 459,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_head_leather_1",
+      "item_id": "sdg_hairline_hood"
+    },
+    {
+      "name": "Robe of the Eleventh Facet",
+      "slot": "chest",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 115,
+        "crit_chance_spell": 38
+      },
+      "armor_value": 271,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "arcane_crit",
+      "icon_id": "gear_epic_chest_cloth_1",
+      "item_id": "sdg_robe_of_the_eleventh_facet"
+    },
+    {
+      "name": "Splinter Longbow",
+      "slot": "ranged",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "bow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 26
+      },
+      "secondary_stats": {
+        "attack_power": 69,
+        "haste": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "marksman",
+      "icon_id": "gear_epic_bow_2",
+      "weapon_damage_min": 233,
+      "weapon_damage_max": 316,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "item_id": "sdg_splinter_longbow"
+    },
+    {
+      "name": "Hairline Crack",
+      "slot": "trinket",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 37,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 37230,
+      "flavor_text": "You can't feel it with your thumb. You can hear it, if you hold it up to your ear.",
+      "identity": "a_crit",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 16,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "my4_crack",
+          "name": "Along the Grain",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 265
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a 16% chance to find the grain: 265 Attack Power for 3 turns. Can't happen again for 4 turns."
+      },
+      "icon_id": "gear_epic_hairline_crack"
+    }
+  ],
+  "The Man Who Licks the Stamps": [
+    {
+      "name": "Gummed Gloves",
+      "slot": "hands",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 34
+      },
+      "secondary_stats": {
+        "nature_spell_power": 92
+      },
+      "armor_value": 188,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "nature",
+      "icon_id": "gear_epic_hands_cloth_1",
+      "item_id": "sdg_gummed_gloves"
+    },
+    {
+      "name": "Desk-Bound Trousers",
+      "slot": "legs",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 29,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "healing_power": 124
+      },
+      "armor_value": 543,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "healer",
+      "icon_id": "gear_epic_legs_leather_1",
+      "item_id": "sdg_desk_bound_trousers"
+    },
+    {
+      "name": "Hand Stamp of the Last Collection",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 24,
+        "spirit": 19
+      },
+      "secondary_stats": {
+        "healing_power": 105
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 46495,
+      "identity": "high_healer",
+      "icon_id": "gear_epic_mace_1h_3",
+      "weapon_damage_min": 275,
+      "weapon_damage_max": 372,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "item_id": "sdg_hand_stamp_of_the_last_collection"
+    },
+    {
+      "name": "Commemorative Issue",
+      "slot": "neck",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 21
+      },
+      "secondary_stats": {
+        "attack_power": 55,
+        "hit_rating": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 29365,
+      "identity": "strength_hit",
+      "icon_id": "gear_epic_neck_4",
+      "item_id": "sdg_commemorative_issue"
+    }
+  ],
+  "The Letter You Didn't Send": [
+    {
+      "name": "Pen That You Put Down",
+      "slot": "ranged",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 82
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "shadow",
+      "icon_id": "gear_epic_wand_1",
+      "weapon_damage_min": 233,
+      "weapon_damage_max": 316,
+      "attack_speed": 2.1,
+      "block_value": 0,
+      "item_id": "sdg_pen_that_you_put_down"
+    },
+    {
+      "name": "Cloak of All the Things You Said Instead",
+      "slot": "back",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "spell_power": 48,
+        "crit_chance_spell": 13
+      },
+      "armor_value": 167,
+      "required_level": 60,
+      "sell_price": 26918,
+      "identity": "caster",
+      "icon_id": "gear_epic_back_cloth_1",
+      "item_id": "sdg_cloak_of_all_the_things_you_said_instead"
+    },
+    {
+      "name": "Blotted Greaves",
+      "slot": "legs",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 37,
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "attack_power": 98
+      },
+      "armor_value": 1304,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "crusader",
+      "icon_id": "gear_epic_legs_plate_1",
+      "item_id": "sdg_blotted_greaves"
+    },
+    {
+      "name": "Sash of the Second Draft",
+      "slot": "waist",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "healing_power": 82,
+        "mp5": 4
+      },
+      "armor_value": 602,
+      "required_level": 60,
+      "sell_price": 26918,
+      "identity": "tide_healer",
+      "icon_id": "gear_epic_waist_mail_1",
+      "item_id": "sdg_sash_of_the_second_draft"
+    },
+    {
+      "name": "Envelope With Nothing On It",
+      "slot": "trinket",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 53,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 37230,
+      "flavor_text": "You know who it's for.",
+      "identity": "c_nafi",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 13,
+        "icd": 5,
+        "describe": "Your damaging spells have a 13% chance to send it: up to 2 other enemies take 42% as much Shadow damage. Can't happen again for 5 turns.",
+        "splash_damage": {
+          "pct": 0.42,
+          "school": "shadow",
+          "max_targets": 2
+        }
+      },
+      "icon_id": "gear_epic_envelope_with_nothing_on_it"
+    }
+  ],
+  "The Squirrel, Who's Forgotten Where": [
+    {
+      "name": "Tail, Fluffed",
+      "slot": "back",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "defense_rating": 38
+      },
+      "armor_value": 167,
+      "required_level": 60,
+      "sell_price": 26918,
+      "identity": "tank_any",
+      "icon_id": "gear_epic_back_cloth_1",
+      "item_id": "sdg_tail,_fluffed",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Cheek-Pouch Belt",
+      "slot": "waist",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 20,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 86
+      },
+      "armor_value": 376,
+      "required_level": 60,
+      "sell_price": 26918,
+      "identity": "healer",
+      "icon_id": "gear_epic_waist_leather_1",
+      "item_id": "sdg_cheek_pouch_belt",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Digging Claws",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 36,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "attack_power": 60,
+        "crit_chance_physical": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 46495,
+      "identity": "feral",
+      "icon_id": "gear_epic_fist_weapon_1",
+      "weapon_damage_min": 275,
+      "weapon_damage_max": 372,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "item_id": "sdg_digging_claws"
+    },
+    {
+      "name": "Hazelwood Bracers",
+      "slot": "wrist",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 24,
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "attack_power": 73
+      },
+      "armor_value": 602,
+      "required_level": 60,
+      "sell_price": 24471,
+      "identity": "hunter",
+      "icon_id": "gear_epic_wrist_mail_1",
+      "item_id": "sdg_hazelwood_bracers"
+    }
+  ],
+  "The Tree It Would've Been": [
+    {
+      "name": "Bough of Four Hundred Summers",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 93
+      },
+      "secondary_stats": {
+        "nature_spell_power": 254
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 61177,
+      "identity": "nature",
+      "icon_id": "gear_epic_staff_2",
+      "weapon_damage_min": 151,
+      "weapon_damage_max": 204,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "item_id": "sdg_bough_of_four_hundred_summers"
+    },
+    {
+      "name": "Breastplate of the Unlived Rings",
+      "slot": "chest",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 80,
+        "strength": 45
+      },
+      "secondary_stats": {
+        "parry_rating": 43
+      },
+      "armor_value": 1304,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "warden",
+      "icon_id": "gear_epic_chest_plate_1",
+      "item_id": "sdg_breastplate_of_the_unlived_rings"
+    },
+    {
+      "name": "Crown of Leaves That Never Fell",
+      "slot": "head",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "healing_power": 98,
+        "mp5": 6
+      },
+      "armor_value": 735,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "tide_healer",
+      "icon_id": "gear_epic_head_mail_1",
+      "item_id": "sdg_crown_of_leaves_that_never_fell"
+    },
+    {
+      "name": "Rootbound Treads",
+      "slot": "feet",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 45,
+        "agility": 30
+      },
+      "secondary_stats": {
+        "dodge_rating": 23
+      },
+      "armor_value": 376,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "bear",
+      "icon_id": "gear_epic_feet_leather_1",
+      "item_id": "sdg_rootbound_treads"
+    },
+    {
+      "name": "Acorn, Second Go",
+      "slot": "trinket",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 30,
+        "spirit": 30
+      },
+      "secondary_stats": {
+        "healing_power": 30,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 37230,
+      "flavor_text": "There's a bit of green showing.",
+      "identity": "w_crit",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 16,
+        "icd": 5,
+        "describe": "Your heals have a 16% chance to Take Root, healing the ally again over 5 turns. Can't happen again for 5 turns.",
+        "apply_effect": {
+          "effect_id": "my4_acorn",
+          "name": "Taking Root",
+          "effect_type": "hot",
+          "duration": 5,
+          "heal_total": 0,
+          "heal_power_coef": 1.85,
+          "on_healed": true,
+          "on_target": false
+        }
+      },
+      "icon_id": "gear_epic_acorn_second_go"
+    }
+  ],
+  "The Keeper of the Other Light": [
+    {
+      "name": "Boathook for the Undersides of Boats",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 80
+      },
+      "secondary_stats": {
+        "attack_power": 214,
+        "haste": 67
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 61177,
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_polearm_1",
+      "weapon_damage_min": 371,
+      "weapon_damage_max": 502,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "item_id": "sdg_boathook_for_the_undersides_of_boats"
+    },
+    {
+      "name": "Oilskin Hat, Worn Upside Down",
+      "slot": "head",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 32,
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "healing_power": 86
+      },
+      "armor_value": 229,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_head_cloth_1",
+      "item_id": "sdg_oilskin_hat,_worn_upside_down"
+    },
+    {
+      "name": "Wick-Trimmer's Cuffs",
+      "slot": "wrist",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "defense_rating": 33,
+        "dodge_rating": 23
+      },
+      "armor_value": 903,
+      "required_level": 60,
+      "sell_price": 24471,
+      "identity": "tank_any",
+      "icon_id": "gear_epic_wrist_plate_1",
+      "item_id": "sdg_wick_trimmers_cuffs"
+    },
+    {
+      "name": "Lamp-Oil Boots",
+      "slot": "feet",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 29
+      },
+      "secondary_stats": {
+        "nature_spell_power": 96,
+        "haste": 29
+      },
+      "armor_value": 602,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "storm",
+      "icon_id": "gear_epic_feet_mail_1",
+      "item_id": "sdg_lamp_oil_boots"
+    }
+  ],
+  "What It Was a Signal For": [
+    {
+      "name": "Lure, Still Lit",
+      "slot": "off_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "spell_power": 91,
+        "haste": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 29365,
+      "identity": "haste_caster",
+      "icon_id": "gear_epic_tome_2",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_lure,_still_lit"
+    },
+    {
+      "name": "Tooth as Long as Your Arm",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 25
+      },
+      "secondary_stats": {
+        "attack_power": 79,
+        "crit_chance_physical": 19,
+        "hit_rating": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 46495,
+      "identity": "warblade",
+      "icon_id": "gear_epic_sword_1h_3",
+      "weapon_damage_min": 275,
+      "weapon_damage_max": 372,
+      "attack_speed": 2.3,
+      "block_value": 0,
+      "item_id": "sdg_tooth_as_long_as_your_arm"
+    },
+    {
+      "name": "Deep-Hide Mantle",
+      "slot": "shoulder",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 55,
+        "agility": 37
+      },
+      "secondary_stats": {
+        "dodge_rating": 28
+      },
+      "armor_value": 459,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "bear",
+      "icon_id": "gear_epic_shoulder_leather_1",
+      "item_id": "sdg_deep_hide_mantle",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Barbel-Hung Leggings",
+      "slot": "legs",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 34
+      },
+      "secondary_stats": {
+        "attack_power": 90,
+        "hit_rating": 34
+      },
+      "armor_value": 869,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "hunter_precise",
+      "icon_id": "gear_epic_legs_mail_1",
+      "item_id": "sdg_barbel_hung_leggings"
+    },
+    {
+      "name": "Lens From the Wrong End",
+      "slot": "trinket",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 42,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "spell_hit_rating": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 37230,
+      "flavor_text": "You look through it, and there's something looking back, and it blinks first.",
+      "identity": "c_hit",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 14,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "my4_lens",
+          "name": "One Flash, Then Two",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "spell_power": 125
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a 14% chance to get an answer: 125 Spell Power for 4 turns. Can't happen again for 5 turns."
+      },
+      "icon_id": "gear_epic_lens_from_the_wrong_end"
+    }
+  ],
+  "The Censor": [
+    {
+      "name": "Bottle of Black Ink",
+      "slot": "off_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "holy_spell_power": 103
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 29365,
+      "identity": "holy",
+      "icon_id": "gear_epic_tome_1",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_bottle_of_black_ink"
+    },
+    {
+      "name": "Vestments With Bits Cut Out",
+      "slot": "chest",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 49
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 134
+      },
+      "armor_value": 271,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "shadow",
+      "icon_id": "gear_epic_chest_cloth_1",
+      "item_id": "sdg_vestments_with_bits_cut_out"
+    },
+    {
+      "name": "Paperweight in the Shape of a Fist",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "hit_rating": 24,
+        "defense_rating": 29
+      },
+      "armor_value": 381,
+      "required_level": 60,
+      "sell_price": 46495,
+      "identity": "tank_weapon",
+      "icon_id": "gear_epic_mace_1h_2",
+      "weapon_damage_min": 275,
+      "weapon_damage_max": 372,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "item_id": "sdg_paperweight_in_the_shape_of_a_fist"
+    },
+    {
+      "name": "Spectacles That Only See the Rude Bits",
+      "slot": "head",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 31,
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "healing_power": 78,
+        "mp5": 6
+      },
+      "armor_value": 459,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "healer",
+      "icon_id": "gear_epic_head_leather_1",
+      "item_id": "sdg_spectacles_that_only_see_the_rude_bits"
+    }
+  ],
+  "The Book That Reads You": [
+    {
+      "name": "Spine of the Last Reader",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 71,
+        "intellect": 35
+      },
+      "secondary_stats": {
+        "attack_power": 165,
+        "crit_chance_physical": 46
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 61177,
+      "identity": "crusader_crit",
+      "icon_id": "gear_epic_sword_2h_2",
+      "weapon_damage_min": 371,
+      "weapon_damage_max": 502,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "item_id": "sdg_spine_of_the_last_reader"
+    },
+    {
+      "name": "Bookmark, With Teeth",
+      "slot": "neck",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "crit_chance_spell": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 29365,
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_neck_2",
+      "item_id": "sdg_bookmark,_with_teeth"
+    },
+    {
+      "name": "Leather-Bound Gloves",
+      "slot": "hands",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 45,
+        "agility": 30
+      },
+      "secondary_stats": {
+        "dodge_rating": 23
+      },
+      "armor_value": 376,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "bear",
+      "icon_id": "gear_epic_hands_leather_1",
+      "item_id": "sdg_leather_bound_gloves",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Gilt-Edged Pauldrons",
+      "slot": "shoulder",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 59
+      },
+      "secondary_stats": {
+        "attack_power": 53,
+        "crit_chance_physical": 16
+      },
+      "armor_value": 1103,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "strength_hit",
+      "icon_id": "gear_epic_shoulder_plate_1",
+      "item_id": "sdg_gilt_edged_pauldrons"
+    },
+    {
+      "name": "Library Card, Permanently Revoked",
+      "slot": "trinket",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 43,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "crit_chance_spell": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 37230,
+      "flavor_text": "They let you keep the card.",
+      "identity": "c_crit",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 16,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "my4_card",
+          "name": "Couldn't Put You Down",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 150
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a 16% chance to turn the page: 150 Spell Power for 3 turns. Can't happen again for 4 turns."
+      },
+      "icon_id": "gear_epic_library_card_permanently_revoked"
+    }
+  ],
+  "The One Whose Name You've Lost": [
+    {
+      "name": "Name Tag, Smudged",
+      "slot": "ring",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 17,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 77
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 29365,
+      "identity": "healer",
+      "icon_id": "gear_epic_ring_of_the_kept_place",
+      "item_id": "sdg_name_tag,_smudged"
+    },
+    {
+      "name": "Coat You Lent Them",
+      "slot": "back",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 26
+      },
+      "secondary_stats": {
+        "attack_power": 69,
+        "haste": 22
+      },
+      "armor_value": 167,
+      "required_level": 60,
+      "sell_price": 26918,
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_back_cloth_1",
+      "item_id": "sdg_coat_you_lent_them"
+    },
+    {
+      "name": "Handshake That Went on Too Long",
+      "slot": "hands",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 23
+      },
+      "secondary_stats": {
+        "attack_power": 62,
+        "hit_rating": 23
+      },
+      "armor_value": 602,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "hunter_precise",
+      "icon_id": "gear_epic_hands_mail_1",
+      "item_id": "sdg_handshake_that_went_on_too_long"
+    },
+    {
+      "name": "Familiar Slippers",
+      "slot": "feet",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "spell_power": 82,
+        "haste": 23
+      },
+      "armor_value": 188,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "haste_caster",
+      "icon_id": "gear_epic_feet_cloth_1",
+      "item_id": "sdg_familiar_slippers"
+    }
+  ],
+  "The Word for It": [
+    {
+      "name": "Thingummy",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 59
+      },
+      "secondary_stats": {
+        "attack_power": 53,
+        "crit_chance_physical": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 46495,
+      "identity": "warblade",
+      "icon_id": "gear_epic_axe_1h_1",
+      "weapon_damage_min": 275,
+      "weapon_damage_max": 372,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "item_id": "sdg_thingummy"
+    },
+    {
+      "name": "Doodah",
+      "slot": "off_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "spell_power": 74,
+        "crit_chance_spell": 14
+      },
+      "armor_value": 1013,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "mail_caster",
+      "icon_id": "gear_epic_shield_3",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 118,
+      "item_id": "sdg_doodah"
+    },
+    {
+      "name": "Whatsit With a Hood",
+      "slot": "head",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "stamina": 33
+      },
+      "secondary_stats": {
+        "spell_power": 66,
+        "crit_chance_spell": 33
+      },
+      "armor_value": 229,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "battlemage",
+      "icon_id": "gear_epic_head_cloth_1",
+      "item_id": "sdg_whatsit_with_a_hood"
+    },
+    {
+      "name": "Oojamaflip of the Front Row",
+      "slot": "waist",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "block_value": 34,
+        "defense_rating": 19
+      },
+      "armor_value": 903,
+      "required_level": 60,
+      "sell_price": 26918,
+      "identity": "bulwark",
+      "icon_id": "gear_epic_waist_plate_1",
+      "item_id": "sdg_oojamaflip_of_the_front_row"
+    },
+    {
+      "name": "It'll Come to You",
+      "slot": "trinket",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "attack_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 37230,
+      "flavor_text": "You had it a minute ago.",
+      "identity": "a_ap",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "my4_word",
+          "name": "That's It",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "attack_power": 235
+          },
+          "on_target": false
+        },
+        "describe": "Your attacks have a 12% chance to bring it back to you: 235 Attack Power for 4 turns. Can't happen again for 5 turns."
+      },
+      "icon_id": "gear_epic_itll_come_to_you"
+    }
+  ],
+  "The Gardener, Who Kept Clipping": [
+    {
+      "name": "Shears of the Ten Thousandth Morning",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 132
+      },
+      "secondary_stats": {
+        "attack_power": 119,
+        "crit_chance_physical": 36
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 61177,
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_axe_2h_3",
+      "weapon_damage_min": 371,
+      "weapon_damage_max": 502,
+      "attack_speed": 3.7,
+      "block_value": 0,
+      "item_id": "sdg_shears_of_the_ten_thousandth_morning"
+    },
+    {
+      "name": "Kneeling Pads",
+      "slot": "legs",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 43
+      },
+      "secondary_stats": {
+        "nature_spell_power": 138,
+        "haste": 43
+      },
+      "armor_value": 869,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "storm",
+      "icon_id": "gear_epic_legs_mail_1",
+      "item_id": "sdg_kneeling_pads"
+    },
+    {
+      "name": "Twine Bracers",
+      "slot": "wrist",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 42,
+        "agility": 28
+      },
+      "secondary_stats": {
+        "defense_rating": 37,
+        "parry_rating": 23
+      },
+      "armor_value": 376,
+      "required_level": 60,
+      "sell_price": 24471,
+      "identity": "bear",
+      "icon_id": "gear_epic_wrist_leather_1",
+      "item_id": "sdg_twine_bracers"
+    },
+    {
+      "name": "Straw Hat With a Swan On",
+      "slot": "head",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 33,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "attack_power": 77,
+        "hit_rating": 16
+      },
+      "armor_value": 1103,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "vanguard",
+      "icon_id": "gear_epic_head_plate_1",
+      "item_id": "sdg_straw_hat_with_a_swan_on"
+    }
+  ],
+  "The Hedge That's Tired of Being a Swan": [
+    {
+      "name": "Beak It Never Asked For",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 76,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "attack_power": 201
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 61177,
+      "identity": "strength",
+      "icon_id": "gear_epic_polearm_3",
+      "weapon_damage_min": 371,
+      "weapon_damage_max": 502,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "item_id": "sdg_beak_it_never_asked_for"
+    },
+    {
+      "name": "Mantle of Letting Go",
+      "slot": "shoulder",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 42
+      },
+      "secondary_stats": {
+        "nature_spell_power": 113
+      },
+      "armor_value": 229,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "nature",
+      "icon_id": "gear_epic_shoulder_cloth_1",
+      "item_id": "sdg_mantle_of_letting_go"
+    },
+    {
+      "name": "Leaf-Lined Hauberk",
+      "slot": "chest",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 61
+      },
+      "secondary_stats": {
+        "healing_power": 85,
+        "mp5": 6
+      },
+      "armor_value": 869,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "tide_healer",
+      "icon_id": "gear_epic_chest_mail_1",
+      "item_id": "sdg_leaf_lined_hauberk"
+    },
+    {
+      "name": "Clipped Wing",
+      "slot": "back",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 53
+      },
+      "secondary_stats": {
+        "defense_rating": 28,
+        "parry_rating": 17
+      },
+      "armor_value": 167,
+      "required_level": 60,
+      "sell_price": 26918,
+      "identity": "tank_any",
+      "icon_id": "gear_epic_back_cloth_1",
+      "item_id": "sdg_clipped_wing"
+    },
+    {
+      "name": "Cutting From the Hedge",
+      "slot": "trinket",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 32,
+        "strength": 11
+      },
+      "secondary_stats": {
+        "block_value": 21,
+        "block_rating": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 37230,
+      "flavor_text": "It's supposed to be a duck. It's got other ideas.",
+      "identity": "t_block",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "my4_hedge",
+          "name": "Lets Itself Go",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "armor_pct": 13
+          },
+          "on_target": false
+        },
+        "describe": "When you're struck you have a 12% chance to be grown over: 13% more armour for 4 turns. Can't happen again for 5 turns."
+      },
+      "icon_id": "gear_epic_cutting_from_the_hedge"
+    }
+  ],
+  "The Lullaby, Third Verse": [
+    {
+      "name": "Bell From the End of the Tune",
+      "slot": "off_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 30,
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "healing_power": 77
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 29365,
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_tome_1",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_bell_from_the_end_of_the_tune"
+    },
+    {
+      "name": "Slippers for a Stone Floor",
+      "slot": "feet",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 25,
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "attack_power": 68
+      },
+      "armor_value": 903,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "crusader",
+      "icon_id": "gear_epic_feet_plate_1",
+      "item_id": "sdg_slippers_for_a_stone_floor"
+    },
+    {
+      "name": "Shawl of the Night Shift",
+      "slot": "shoulder",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 42
+      },
+      "secondary_stats": {
+        "holy_spell_power": 113
+      },
+      "armor_value": 229,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "holy",
+      "icon_id": "gear_epic_shoulder_cloth_1",
+      "item_id": "sdg_shawl_of_the_night_shift"
+    },
+    {
+      "name": "Hummed Chain",
+      "slot": "neck",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 29,
+        "dodge_rating": 20
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 29365,
+      "identity": "tank_any",
+      "icon_id": "gear_epic_neck_1",
+      "item_id": "sdg_hummed_chain"
+    }
+  ],
+  "What They Were Singing To": [
+    {
+      "name": "Poker for a Very Large Fire",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 132
+      },
+      "secondary_stats": {
+        "attack_power": 119,
+        "crit_chance_physical": 36
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 61177,
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_sword_2h_2",
+      "weapon_damage_min": 371,
+      "weapon_damage_max": 502,
+      "attack_speed": 3.5,
+      "block_value": 0,
+      "item_id": "sdg_poker_for_a_very_large_fire"
+    },
+    {
+      "name": "Blanket It Kicked Off",
+      "slot": "back",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "spell_power": 68
+      },
+      "armor_value": 167,
+      "required_level": 60,
+      "sell_price": 26918,
+      "identity": "caster",
+      "icon_id": "gear_epic_back_cloth_1",
+      "item_id": "sdg_blanket_it_kicked_off"
+    },
+    {
+      "name": "Ember-Eyed Helm",
+      "slot": "head",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 53,
+        "strength": 21
+      },
+      "secondary_stats": {
+        "defense_rating": 40,
+        "dodge_rating": 24
+      },
+      "armor_value": 1103,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "tank",
+      "icon_id": "gear_epic_head_plate_1",
+      "item_id": "sdg_ember_eyed_helm"
+    },
+    {
+      "name": "Belt of Banked Coals",
+      "slot": "waist",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "fire_spell_power": 92
+      },
+      "armor_value": 188,
+      "required_level": 60,
+      "sell_price": 26918,
+      "identity": "fire",
+      "icon_id": "gear_epic_waist_cloth_1",
+      "item_id": "sdg_belt_of_banked_coals"
+    },
+    {
+      "name": "One Star Off the Mobile",
+      "slot": "trinket",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 44,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 19
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 37230,
+      "flavor_text": "It's iron, and it's as big as your head, and it still turns if you breathe on it.",
+      "identity": "s_big",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 16,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "my4_mobile",
+          "name": "Wide Awake",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 150,
+            "haste": 60
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a 16% chance to wake you right up: 150 Attack Power and 6% more haste for 3 turns. Can't happen again for 4 turns."
+      },
+      "icon_id": "gear_epic_one_star_off_the_mobile"
     }
   ]
 }

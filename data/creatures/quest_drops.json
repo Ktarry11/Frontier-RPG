@@ -13231,6 +13231,150 @@
         "starts_quest_id": "lsk_forty_thousand_and_twelve"
       }
     ],
+    "Uphill Eel": [
+      {
+        "item_id": "bkwq_eel",
+        "name": "Uphill Eel, Coiled",
+        "category": "quest",
+        "description": "It's coiled the other way to the ones that you're used to.",
+        "chance": 0.75
+      }
+    ],
+    "Barrel Rustler": [
+      {
+        "item_id": "bkwq_barrel",
+        "name": "Barrel With a Name on It",
+        "category": "quest",
+        "description": "It says 'Halfsack, Millward, This Way Up'.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "bkwq_bottle",
+        "name": "Bottle Going the Wrong Way",
+        "category": "quest",
+        "description": "There's a letter in it. It was thrown into the sea off Southshore, and it's addressed to 'Whoever's Downstream'.",
+        "chance": 0.25,
+        "starts_quest_id": "bkw_message_in_a_bottle"
+      }
+    ],
+    "Salted Scarecrow": [
+      {
+        "item_id": "bkwq_straw",
+        "name": "Salt-Stiff Straw",
+        "category": "quest",
+        "description": "It rings a bit, if you flick it.",
+        "chance": 0.75
+      }
+    ],
+    "Crag Ram": [
+      {
+        "item_id": "bkwq_wool",
+        "name": "Tuft of Crag Wool",
+        "category": "quest",
+        "description": "It's caught on the horn. It smells of ram, and a bit of thyme.",
+        "chance": 0.75
+      }
+    ],
+    "Haulage Toll-Man": [
+      {
+        "item_id": "bkwq_receipt",
+        "name": "Haulage Receipt",
+        "category": "quest",
+        "description": "It's for a hundred weight of iron. In the box for 'Cost', somebody's drawn a smile.",
+        "chance": 0.75
+      }
+    ],
+    "Deckhand Who Stayed On": [
+      {
+        "item_id": "bkwq_button",
+        "name": "Company Button",
+        "category": "quest",
+        "description": "It's got three stars on it, and it's still got a bit of thread.",
+        "chance": 0.75
+      }
+    ],
+    "Mudflat Murloc": [
+      {
+        "item_id": "bkwq_cleat",
+        "name": "Brass Cleat",
+        "category": "quest",
+        "description": "It's been polished, and then somebody's worn it as a hat.",
+        "chance": 0.75
+      }
+    ],
+    "Stranded Sky Crab": [
+      {
+        "item_id": "slkq_crab",
+        "name": "Sky Crab Claw",
+        "category": "quest",
+        "description": "It's still got a bit of cloud in it. You can hear it, if you shake it.",
+        "chance": 0.75
+      }
+    ],
+    "Dry-Throated Gull": [
+      {
+        "item_id": "slkq_flask",
+        "name": "Somebody's Water Flask",
+        "category": "quest",
+        "description": "There's a beak-hole in the lid. It's still about half full.",
+        "chance": 0.75
+      }
+    ],
+    "Tide-Line Scavenger": [
+      {
+        "item_id": "slkq_line",
+        "name": "Coil of Mooring Line",
+        "category": "quest",
+        "description": "It's good line. Somebody's cut it, and they were in a hurry.",
+        "chance": 0.75
+      }
+    ],
+    "Billow Wolf": [
+      {
+        "item_id": "slkq_pelt",
+        "name": "Handful of Billow",
+        "category": "quest",
+        "description": "You can't really call it fur. It's cold, and it won't stay in your hand.",
+        "chance": 0.75
+      }
+    ],
+    "Hail, by the Sack": [
+      {
+        "item_id": "slkq_ice",
+        "name": "Hailstone, Fist-Sized",
+        "category": "quest",
+        "description": "It isn't melting. It's been told not to.",
+        "chance": 0.75
+      }
+    ],
+    "Fork, Looking for a Tree": [
+      {
+        "item_id": "slkq_spark",
+        "name": "Spark in a Jar",
+        "category": "quest",
+        "description": "It keeps looking at your hat.",
+        "chance": 0.75
+      }
+    ],
+    "Clerk With Good News": [
+      {
+        "item_id": "slkq_ink",
+        "name": "Bottle of Yellow Ink",
+        "category": "quest",
+        "description": "They've only got the one color.",
+        "chance": 0.75
+      }
+    ],
+    "Fair-Weather Warden": [
+      {
+        "item_id": "slkq_card",
+        "name": "Card, Half Burned",
+        "category": "quest",
+        "description": "You can still read the end of it. It says '...ight Spells, Turning to Rain Later'.",
+        "chance": 0.25,
+        "starts_quest_id": "slk_turning_to_rain"
+      }
+    ],
     "Haldarr Felsworn": [
       {
         "item_id": "cb_wa_brand",
@@ -14750,77 +14894,6 @@
         "description": "A long red tooth that rings like a wine glass if you tap it. It goes on ringing for a bit too long.",
         "chance": 0.75,
         "callboard": true
-      }
-    ],
-    "Uphill Eel": [
-      {
-        "item_id": "bkwq_eel",
-        "name": "Uphill Eel, Coiled",
-        "category": "quest",
-        "description": "It's coiled the other way to the ones that you're used to.",
-        "chance": 0.75
-      }
-    ],
-    "Barrel Rustler": [
-      {
-        "item_id": "bkwq_barrel",
-        "name": "Barrel With a Name on It",
-        "category": "quest",
-        "description": "It says 'Halfsack, Millward, This Way Up'.",
-        "chance": 0.75
-      },
-      {
-        "item_id": "bkwq_bottle",
-        "name": "Bottle Going the Wrong Way",
-        "category": "quest",
-        "description": "There's a letter in it. It was thrown into the sea off Southshore, and it's addressed to 'Whoever's Downstream'.",
-        "chance": 0.25,
-        "starts_quest_id": "bkw_message_in_a_bottle"
-      }
-    ],
-    "Salted Scarecrow": [
-      {
-        "item_id": "bkwq_straw",
-        "name": "Salt-Stiff Straw",
-        "category": "quest",
-        "description": "It rings a bit, if you flick it.",
-        "chance": 0.75
-      }
-    ],
-    "Crag Ram": [
-      {
-        "item_id": "bkwq_wool",
-        "name": "Tuft of Crag Wool",
-        "category": "quest",
-        "description": "It's caught on the horn. It smells of ram, and a bit of thyme.",
-        "chance": 0.75
-      }
-    ],
-    "Haulage Toll-Man": [
-      {
-        "item_id": "bkwq_receipt",
-        "name": "Haulage Receipt",
-        "category": "quest",
-        "description": "It's for a hundred weight of iron. In the box for 'Cost', somebody's drawn a smile.",
-        "chance": 0.75
-      }
-    ],
-    "Deckhand Who Stayed On": [
-      {
-        "item_id": "bkwq_button",
-        "name": "Company Button",
-        "category": "quest",
-        "description": "It's got three stars on it, and it's still got a bit of thread.",
-        "chance": 0.75
-      }
-    ],
-    "Mudflat Murloc": [
-      {
-        "item_id": "bkwq_cleat",
-        "name": "Brass Cleat",
-        "category": "quest",
-        "description": "It's been polished, and then somebody's worn it as a hat.",
-        "chance": 0.75
       }
     ]
   }

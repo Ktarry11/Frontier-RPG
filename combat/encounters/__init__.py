@@ -84,10 +84,12 @@ def _load():
     from combat.encounters import dustwallow  # noqa: F401  (the Foundations, the Hag's Larder and the Emberden)
     from combat.encounters import low_sky  # noqa: F401  (the Cabinet of Stars, the Flue and the Spinning Room)
     from combat.encounters import backwater  # noqa: F401  (the First Cup, the Pump House and the Old Mouth)
+    from combat.encounters import slack_tide  # noqa: F401  (the Office of Tomorrow's Weather, the Puddle and the Still Middle)
     from combat.encounters import underbed  # noqa: F401  (the Pumphouse and the Long Drop)
     from combat.encounters import mythic_wings  # noqa: F401  (the eight wings that only open on a mythic run)
     from combat.encounters import mythic_wings_2  # noqa: F401  (and the second eight)
     from combat.encounters import mythic_wings_3  # noqa: F401  (and the third)
+    from combat.encounters import mythic_wings_4  # noqa: F401  (and the fourth)
 
 
 def scripted(name):

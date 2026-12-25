@@ -630,6 +630,10 @@ BACKWATER = {
     "shade": {"layer": "shade_cloud_shadows", "strength": 0.12, "tile": 20, "drift": (1.6, 0.4)},
     "glows": {"strength": 0.9},
 }
+#: the Slack Tide: too bright, and nothing moving (25 Dec 2026)
+SLACK_TIDE = {
+    "glows": {"strength": 0.9},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:

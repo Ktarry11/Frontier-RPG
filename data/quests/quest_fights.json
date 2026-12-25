@@ -8263,6 +8263,192 @@
       "won": "There's a noise like the biggest bottle in the world. Then there's the wind. Then they go over your head, one, and ten, and then more than anybody could count, and they all go up the Flue like sparks up a chimney.",
       "objective": "lsk_cork_out"
     },
+    "bkw_hold_the_net": {
+      "zone": "The Backwater",
+      "at": [
+        92,
+        60
+      ],
+      "radius": 5,
+      "level": 20,
+      "waves": [
+        [
+          "Barrel Rustler",
+          "Barrel Rustler"
+        ],
+        [
+          "Barrel Rustler",
+          "Barrel Rustler",
+          "Uphill Eel"
+        ],
+        [
+          "Barrel Rustler",
+          "Barrel Rustler",
+          "Barrel Rustler"
+        ]
+      ],
+      "where": "the west bank under the Up-Falls",
+      "intro": "The net's across, and the first barrel's already in it. Up in the trees, somebody whistles.",
+      "between": [
+        "\"That's our barrel, we've been stealing those for months!\" shouts one of them.",
+        "There's a grand piano coming round the bend. Everybody stops to look at it."
+      ],
+      "won": "They've gone, and they've left their boathooks. There are eleven barrels in the net, and a rocking horse, and a very surprised duck.",
+      "objective": "bkw_hold_the_net"
+    },
+    "bkw_hold_the_fork": {
+      "zone": "The Headwaters",
+      "at": [
+        122,
+        172
+      ],
+      "radius": 5,
+      "level": 23,
+      "waves": [
+        [
+          "Haulage Toll-Man",
+          "Haulage Toll-Man"
+        ],
+        [
+          "Haulage Ganger",
+          "Haulage Toll-Man",
+          "Haulage Toll-Man"
+        ],
+        [
+          "Haulage Ganger",
+          "Haulage Ganger",
+          "Haulage Toll-Man"
+        ]
+      ],
+      "where": "the bank of the Fork, by Cup's Rest",
+      "intro": "They've brought a new pump. It's on a cart, and it's twice as big, and it's still got the ribbon on. \"Nobody's angry,\" says the one at the front. \"It's only business.\"",
+      "between": [
+        "Aldith's shouting that it's her water. Somebody shouts back that it's a free river, and that's what he likes about it.",
+        "The cart's stopped at the edge of the water. The river's come up over the bank to have a look at it."
+      ],
+      "won": "The river's got hold of the cart. It takes it gently, the way that you'd take a knife off a child, and it carries it up the hill, and round the corner, and that's the last that anybody sees of it.",
+      "objective": "bkw_hold_the_fork"
+    },
+    "bkw_the_step": {
+      "zone": "The Backwater",
+      "at": [
+        42,
+        156
+      ],
+      "radius": 5,
+      "level": 19,
+      "waves": [
+        [
+          "Uphill Eel",
+          "Uphill Eel"
+        ],
+        [
+          "Homesick Crab",
+          "Homesick Crab",
+          "Uphill Eel"
+        ]
+      ],
+      "where": "the bank below Old Gideon's cottage",
+      "intro": "It's five in the morning, and there's a noise at the door, and it's a knock, and it's coming from low down.",
+      "between": [
+        "\"It's every single day!\" shouts Gideon from the window. He's got a pan."
+      ],
+      "won": "There's one left. It's a very small crab, and it isn't fighting. It's got something in its claw, and it puts it down on the step, and it goes and sits next to it.",
+      "objective": "bkw_the_step"
+    },
+    "slk_ring_it_in": {
+      "zone": "The Slack Tide",
+      "at": [
+        126,
+        110
+      ],
+      "radius": 5,
+      "level": 43,
+      "waves": [
+        [
+          "Tide-Line Scavenger",
+          "Tide-Line Scavenger"
+        ],
+        [
+          "Tide-Line Scavenger",
+          "Tide-Line Scavenger",
+          "Dry-Throated Gull"
+        ],
+        [
+          "Tide-Line Scavenger",
+          "Tide-Line Scavenger",
+          "Tide-Line Scavenger"
+        ]
+      ],
+      "where": "the fog bells on the Bell Sands",
+      "intro": "Tacitus rings the first one. It goes right through you, and out over the edge, and you can hear it going for a long time. Along the beach, somebody drops a sack.",
+      "between": [
+        "\"They think that it's a boat coming in,\" shouts Tacitus. \"They want to be here first!\"",
+        "The next lot have brought a handcart. They look past you, at the sky, and they look so hopeful that you nearly feel sorry for them."
+      ],
+      "won": "He rings the last one. Everybody's stopped to listen, even the ones on the ground. There isn't a boat. But a very long way down, so far that you aren't sure, there's a bell, and it's ringing back.",
+      "objective": "slk_ring_it_in"
+    },
+    "slk_let_her_out": {
+      "zone": "The Thunderhead",
+      "at": [
+        166,
+        162
+      ],
+      "radius": 5,
+      "level": 45,
+      "waves": [
+        [
+          "Fair-Weather Warden",
+          "Fair-Weather Warden"
+        ],
+        [
+          "Fair-Weather Warden",
+          "Fair-Weather Warden",
+          "Fair-Weather Warden"
+        ]
+      ],
+      "where": "the edge of the Sulk",
+      "intro": "Tempest stands up. It gets dark, quite quickly. A man with a parasol comes round the corner and says, \"Now, what did we say about this?\"",
+      "between": [
+        "\"She's upset,\" says one of the wardens. \"She'll feel much better after a sit-down.\" His hat's just blown off."
+      ],
+      "won": "She's taller than she was. She looks at what's left of the parasols, and she starts to laugh, and it goes on for a good while, and it's coming from everywhere. \"Oh, that's better,\" she says.",
+      "objective": "slk_let_her_out"
+    },
+    "slk_pull_the_lever": {
+      "zone": "The Thunderhead",
+      "at": [
+        112,
+        172
+      ],
+      "radius": 5,
+      "level": 46,
+      "waves": [
+        [
+          "Fair-Weather Warden",
+          "Rumble"
+        ],
+        [
+          "Hail, by the Sack",
+          "Hail, by the Sack",
+          "Rumble"
+        ],
+        [
+          "Fork, Looking for a Tree",
+          "Fork, Looking for a Tree",
+          "Hail, by the Sack"
+        ]
+      ],
+      "where": "the drawers in the Filing",
+      "intro": "Auntie Gale spits on her hands. She takes hold of the big brass handle, and she says something to it that you wouldn't say in front of a Tide-Reeve.",
+      "between": [
+        "All of the drawers have started to rattle. The labels are peeling off.",
+        "\"It's stuck, no, it isn't, it's only shy!\" Gale's got both feet against the drawers. \"Come on, my love, out you get!\""
+      ],
+      "won": "It goes all at once, every drawer, the whole nine days of it. It goes over you, and round you, and it's gone out over the edge with a noise like everybody that you've ever met getting up to dance.",
+      "objective": "slk_pull_the_lever"
+    },
     "cb_wa_point_raid": {
       "zone": "West Azshara",
       "at": [
@@ -8370,99 +8556,6 @@
       "objective": "cb_de_rupture_fence",
       "where": "the fence at the Rupture",
       "callboard": true
-    },
-    "bkw_hold_the_net": {
-      "zone": "The Backwater",
-      "at": [
-        92,
-        60
-      ],
-      "radius": 5,
-      "level": 20,
-      "waves": [
-        [
-          "Barrel Rustler",
-          "Barrel Rustler"
-        ],
-        [
-          "Barrel Rustler",
-          "Barrel Rustler",
-          "Uphill Eel"
-        ],
-        [
-          "Barrel Rustler",
-          "Barrel Rustler",
-          "Barrel Rustler"
-        ]
-      ],
-      "where": "the west bank under the Up-Falls",
-      "intro": "The net's across, and the first barrel's already in it. Up in the trees, somebody whistles.",
-      "between": [
-        "\"That's our barrel, we've been stealing those for months!\" shouts one of them.",
-        "There's a grand piano coming round the bend. Everybody stops to look at it."
-      ],
-      "won": "They've gone, and they've left their boathooks. There are eleven barrels in the net, and a rocking horse, and a very surprised duck.",
-      "objective": "bkw_hold_the_net"
-    },
-    "bkw_hold_the_fork": {
-      "zone": "The Headwaters",
-      "at": [
-        122,
-        172
-      ],
-      "radius": 5,
-      "level": 23,
-      "waves": [
-        [
-          "Haulage Toll-Man",
-          "Haulage Toll-Man"
-        ],
-        [
-          "Haulage Ganger",
-          "Haulage Toll-Man",
-          "Haulage Toll-Man"
-        ],
-        [
-          "Haulage Ganger",
-          "Haulage Ganger",
-          "Haulage Toll-Man"
-        ]
-      ],
-      "where": "the bank of the Fork, by Cup's Rest",
-      "intro": "They've brought a new pump. It's on a cart, and it's twice as big, and it's still got the ribbon on. \"Nobody's angry,\" says the one at the front. \"It's only business.\"",
-      "between": [
-        "Aldith's shouting that it's her water. Somebody shouts back that it's a free river, and that's what he likes about it.",
-        "The cart's stopped at the edge of the water. The river's come up over the bank to have a look at it."
-      ],
-      "won": "The river's got hold of the cart. It takes it gently, the way that you'd take a knife off a child, and it carries it up the hill, and round the corner, and that's the last that anybody sees of it.",
-      "objective": "bkw_hold_the_fork"
-    },
-    "bkw_the_step": {
-      "zone": "The Backwater",
-      "at": [
-        42,
-        156
-      ],
-      "radius": 5,
-      "level": 19,
-      "waves": [
-        [
-          "Uphill Eel",
-          "Uphill Eel"
-        ],
-        [
-          "Homesick Crab",
-          "Homesick Crab",
-          "Uphill Eel"
-        ]
-      ],
-      "where": "the bank below Old Gideon's cottage",
-      "intro": "It's five in the morning, and there's a noise at the door, and it's a knock, and it's coming from low down.",
-      "between": [
-        "\"It's every single day!\" shouts Gideon from the window. He's got a pan."
-      ],
-      "won": "There's one left. It's a very small crab, and it isn't fighting. It's got something in its claw, and it puts it down on the step, and it goes and sits next to it.",
-      "objective": "bkw_the_step"
     }
   }
 }

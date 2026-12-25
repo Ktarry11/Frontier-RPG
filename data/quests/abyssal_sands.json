@@ -3562,11 +3562,15 @@
           "flavor_text": "Dropped down a hole on a line and brought back up on the same line.",
           "weapon_type": "shield",
           "primary_stats": {
-            "stamina": 22
+            "stamina": 17
           },
           "armor_value": 499,
           "block_value": 58,
-          "label": "Shield (Parry/Block/Dodge)"
+          "label": "Shield (Parry/Block/Dodge)",
+          "secondary_stats": {
+            "defense_rating": 9,
+            "dodge_rating": 5
+          }
         },
         {
           "name": "No-Bottom Cuffs",

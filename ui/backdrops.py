@@ -18,6 +18,8 @@ import os
 
 import pygame
 
+from ui.sprite_loader import _Shelf
+
 from config import SCREEN_HEIGHT, SCREEN_WIDTH
 
 DIR = os.path.join("assets", "ui", "backgrounds")
@@ -78,7 +80,7 @@ TOWN_SHOP = {
     "shop_wreck": ("dawnspear_wreck",),
 }
 _ZONE_SHOP = {z: k for k, zs in TOWN_SHOP.items() for z in zs}
-_CACHE = {}
+_CACHE = _Shelf(70)
 
 
 def shop_for(zone_key):
@@ -162,7 +164,7 @@ def _painting(key):
     return None
 
 
-_RAW = {}
+_RAW = _Shelf(40)
 
 
 def picture(key):

@@ -4901,6 +4901,12 @@
        "continent": "caelora"
       },
       {
+       "to": "The Slack Tide",
+       "x": 214,
+       "y": 140,
+       "continent": "caelora"
+      },
+      {
        "to": "The Stonefallen",
        "x": 231,
        "y": 44,
@@ -4968,6 +4974,12 @@
        "continent": "caelora"
       },
       {
+       "to": "The Thunderhead",
+       "x": 186,
+       "y": 28,
+       "continent": "caelora"
+      },
+      {
        "to": "The Celestial Expanse",
        "x": 225,
        "y": 96,
@@ -5008,6 +5020,74 @@
        "to": "The Gilded Canopy",
        "x": 199,
        "y": 141,
+       "continent": "caelora"
+      }
+     ]
+    },
+    "The Slack Tide": {
+     "w": 232,
+     "h": 208,
+     "levels": [
+      42,
+      44
+     ],
+     "thumb": "the_slack_tide.png",
+     "ways": [
+      {
+       "to": "The Puddle",
+       "x": 126,
+       "y": 44,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Veyrward March",
+       "x": 20,
+       "y": 82,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Thunderhead",
+       "x": 220,
+       "y": 132,
+       "continent": "caelora"
+      }
+     ]
+    },
+    "The Thunderhead": {
+     "w": 224,
+     "h": 208,
+     "levels": [
+      44,
+      46
+     ],
+     "thumb": "the_thunderhead.png",
+     "ways": [
+      {
+       "to": "The Office of Tomorrow's Weather",
+       "x": 108,
+       "y": 18,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Still Middle",
+       "x": 108,
+       "y": 92,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Slack Tide",
+       "x": 14,
+       "y": 164,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Drydock Reach",
+       "x": 212,
+       "y": 34,
        "continent": "caelora"
       }
      ]
@@ -6540,6 +6620,12 @@
    "y": 56,
    "continent": "kalimdor"
   },
+  "The Puddle": {
+   "zone": "The Slack Tide",
+   "x": 126,
+   "y": 44,
+   "continent": "caelora"
+  },
   "The Lapidary": {
    "zone": "The South Shardcut",
    "x": 110,
@@ -6635,6 +6721,18 @@
    "x": 120,
    "y": 10,
    "continent": "kalimdor"
+  },
+  "The Office of Tomorrow's Weather": {
+   "zone": "The Thunderhead",
+   "x": 108,
+   "y": 18,
+   "continent": "caelora"
+  },
+  "The Still Middle": {
+   "zone": "The Thunderhead",
+   "x": 108,
+   "y": 92,
+   "continent": "caelora"
   },
   "The Anchor Pit": {
    "zone": "The Tilting Fields",
@@ -7194,6 +7292,12 @@
    "y": 66,
    "continent": "caelora"
   },
+  "The Lapidary: The Flawed Stone": {
+   "zone": "The South Shardcut",
+   "x": 110,
+   "y": 56,
+   "continent": "caelora"
+  },
   "The Meridian Athenaeum: The Sealed Wing": {
    "zone": "The Lenswold",
    "x": 100,
@@ -7260,6 +7364,18 @@
    "y": 70,
    "continent": "kalimdor"
   },
+  "The Eldest Sequoia: The Acorn": {
+   "zone": "Stonetalon West",
+   "x": 96,
+   "y": 70,
+   "continent": "kalimdor"
+  },
+  "Scarlet Monastery: The Banned Shelf": {
+   "zone": "Scarlet Monastery Grounds",
+   "x": 14,
+   "y": 13,
+   "continent": "eastern_kingdoms"
+  },
   "Scarlet Monastery: The Confessional": {
    "zone": "Scarlet Monastery Grounds",
    "x": 50,
@@ -7321,6 +7437,12 @@
    "continent": "caelora"
   },
   "The Oubliette: The Forgetting": {
+   "zone": "Aurelion",
+   "x": 115,
+   "y": 62,
+   "continent": "caelora"
+  },
+  "The Oubliette: The Tip of the Tongue": {
    "zone": "Aurelion",
    "x": 115,
    "y": 62,
@@ -7440,6 +7562,12 @@
    "y": 8,
    "continent": "eastern_kingdoms"
   },
+  "Khaz Varun: The Cradle": {
+   "zone": "Tempest Shallows",
+   "x": 102,
+   "y": 76,
+   "continent": "eastern_kingdoms"
+  },
   "Stromgarde Keep: The Raised Hand": {
    "zone": "Arathi West",
    "x": 36,
@@ -7518,6 +7646,12 @@
    "y": 16,
    "continent": "kalimdor"
   },
+  "The Dead Letter Office: Return to Sender": {
+   "zone": "The Long Address",
+   "x": 190,
+   "y": 28,
+   "continent": "eastern_kingdoms"
+  },
   "The Foundations: The Lock-Up": {
    "zone": "Where Theramore Was",
    "x": 128,
@@ -7525,6 +7659,12 @@
    "continent": "kalimdor"
   },
   "The Foundations: The Deep Moorings": {
+   "zone": "Where Theramore Was",
+   "x": 128,
+   "y": 150,
+   "continent": "kalimdor"
+  },
+  "The Foundations: The Other Light": {
    "zone": "Where Theramore Was",
    "x": 128,
    "y": 150,
