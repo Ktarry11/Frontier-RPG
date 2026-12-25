@@ -22,6 +22,12 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (and eight more)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| A betting shop, a cot room, a hand, a wedding ring, a bunch of grapes, a key, a bottle and an ear | A fighting pit, the cages where storms are broken, a held gate, a gallery of husbands, a satyr cellar, a boarding house, the ninth tank and the hollow where a god fell (`docs/place_standard.md`) | qa_mythic |
+
 ## 25 Dec 2026 (eight more of the old ones)
 
 | What was wrong | What fixed it | Guard |

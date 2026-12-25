@@ -9,7 +9,7 @@ The second eight mythic wings' sixteen bosses (tools/handbuilt_mythic_wings_2.py
   The Undefeated              Finishing Move (brace); Reads You, stacks on the tank (cover them); from 65%, he plays for the crowd: every blow's answered (stop hitting him); from 30%, he might actually lose.
                               Crowd Pleaser, a healing absorb (heal them free)
   Matron Volta                Bedtime: somebody has to (dispel the magic); Hush, Now (interrupt her); Growing Pains, jumping (magic); They're Awake (kill them)
-  The Runt of the Storm       Wants Picking Up (burst them free); Big Feet, a row (brace); from 65%, the others come to see (kill them); from 30%, it's having a tantrum. Static, stacks on the tank (cover them)
+  The Storm That Wouldn't Break       Wants Picking Up (burst them free); Big Feet, a row (brace); from 65%, the others come to see (kill them); from 30%, it's having a tantrum. Static, stacks on the tank (cover them)
   The Grindstone              Down the Haft (all brace); Worn Thin, a healing absorb (heal them free); Grit slows the healer (disease); Put to the Wheel (a race)
   The Axe                     What It Was Made For (brace); Split Down the Middle, a doom (curse); from 65%, the sharp side: every blow's answered (stop hitting it); from 30%, it swings itself.
                               Off the Handle takes a next turn (be braced)
@@ -29,9 +29,9 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
 # ================================================================ THE LISTENING EAR
-@boss("Old Wax, Who Blocks the Way")
+@boss("The Stone They Prayed To")
 class OldWax(WingBoss):
-    MECHS = [_remove("Stuck In It", school="nature"), _stack("Drips", school="nature"), _slow("Can't Hear You", dispel="disease", first=4), _row("Gives Way", first=5, school="nature")]
+    MECHS = [_remove("Takes Hold of Your Hand", school="nature"), _stack("A Thousand Years of Asking", school="nature"), _slow("Heavy as Stone", dispel="disease", first=4), _row("Leans Over", first=5, school="nature")]
 
 
 @boss("What the Boar God Heard")
@@ -41,9 +41,9 @@ class WhatTheBoarGodHeard(LastOne):
 
 
 # ================================================================ THE BETTING FLOOR
-@boss("The Bookmaker, Taking All Bets")
+@boss("The Keeper of the Pit")
 class TheBookmaker(WingBoss):
-    MECHS = [_cast("All Bets Are Off"), _drain("Owes Him Money", school="physical"), _reflect("Fixed", first=5), _summon("Send In the Heavies", "Man With a Hot Tip", first=4), _fix("Has a Quiet Word", "Man With a Hot Tip", first=4)]
+    MECHS = [_cast("Opens the Cells"), _drain("Bleeds You for the Crowd", school="physical"), _reflect("Turns You on Each Other", first=5), _summon("Send In the Heavies", "Pit Enforcer", first=4), _fix("Binds Up a Cut", "Pit Enforcer", first=4)]
 
 
 @boss("The Undefeated")
@@ -53,15 +53,15 @@ class TheUndefeated(LastOne):
 
 
 # ================================================================ THE STORM NURSERY
-@boss("Matron Volta, Who Raises Them")
+@boss("Stormwright Volta")
 class MatronVolta(WingBoss):
-    MECHS = [_hold("Bedtime"), _cast("Hush, Now", school="nature", first=4), _spread("Growing Pains", dispel="magic"), _summon("Now They're Awake", "Little Cloud, Up Past Its Bedtime", first=5)]
+    MECHS = [_hold("On the Chain"), _cast("Turns Up the Coil", school="nature", first=4), _spread("Static Burn", dispel="magic"), _summon("Pulls the Lever", "Caged Squall", first=5)]
 
 
-@boss("The Runt of the Storm")
+@boss("The Storm That Wouldn't Break")
 class TheRunt(LastOne):
-    PHASE_LINES = ("The others have climbed out of their cots to see.", "It lies down on the floor and screams.")
-    MECHS = [_remove("Wants Picking Up", school="nature"), _row("Big Feet", first=2, school="nature"), _vuln("Static Shock", first=4, per=(0.08, 0.11), power=(0.7, 1.1)), _summon("Come to See", "Tantrum", phase=2), _wild("Having a Tantrum")]
+    PHASE_LINES = ("It's hit the bars so hard that the other cages have come open.", "The chain's gone. It fills the cage, and then it fills the room.")
+    MECHS = [_remove("Drags You Up With It", school="nature"), _row("Down the Whole Gantry", first=2, school="nature"), _vuln("Static Shock", first=4, per=(0.08, 0.11), power=(0.7, 1.1)), _summon("The Others Get Out", "Half-Grown Thunderhead", phase=2), _wild("Off the Chain")]
 
 
 # ================================================================ THE AXE

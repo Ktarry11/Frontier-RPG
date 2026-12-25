@@ -24,7 +24,7 @@ from tools.cave_kit import lobes, poly, rect, room
 from tools.handbuilt_mythic_wings_4 import _arc, _line
 
 KETTLE, BROLLY, YOLK, WRONG = "The House That Stayed: The Good Kettle", "The Office of Tomorrow's Weather: The Umbrella Stand", "The Clutch: Sunny Side", "Jaedenar: The One They Got Wrong"
-WISH, LATCH, AXE, DROP = "The Marrow Shaft: The Wishbone", "Stratholme: The Latchkey", "Grom's Rest: Where It Landed", "The First Cup: The Last Drop"
+WISH, LATCH, AXE, DROP = "The Marrow Shaft: The Wishbone", "Stratholme: The Carters' Rest", "Grom's Rest: Where It Landed", "The First Cup: The Last Drop"
 FLOORS = (KETTLE, BROLLY, YOLK, WRONG, WISH, LATCH, AXE, DROP)
 OUTSIDE = {
     "The House That Stayed": ("The House That Stayed", (63, 78), (63, 83)),
@@ -37,16 +37,16 @@ OUTSIDE = {
     "The First Cup": ("The First Cup", (81, 8), (81, 13)),
 }
 SLUG = {KETTLE: "kettle", BROLLY: "brolly", YOLK: "yolk", WRONG: "wrongstar", WISH: "wishbone", LATCH: "latchkey", AXE: "axeblow", DROP: "lastdrop"}
-SIZE = {KETTLE: (164, 172), BROLLY: (166, 176), YOLK: (176, 172), WRONG: (168, 172), WISH: (150, 176), LATCH: (140, 178), AXE: (174, 176), DROP: (150, 176)}
-DOOR = {KETTLE: (76, 171), BROLLY: (69, 175), YOLK: (84, 171), WRONG: (84, 171), WISH: (28, 175), LATCH: (70, 177), AXE: (74, 175), DROP: (75, 175)}
-START = {KETTLE: (76, 163), BROLLY: (69, 167), YOLK: (84, 163), WRONG: (84, 163), WISH: (28, 167), LATCH: (70, 169), AXE: (74, 167), DROP: (75, 167)}
+SIZE = {KETTLE: (164, 172), BROLLY: (166, 176), YOLK: (176, 172), WRONG: (168, 172), WISH: (150, 176), LATCH: (140, 176), AXE: (174, 176), DROP: (150, 176)}
+DOOR = {KETTLE: (76, 171), BROLLY: (69, 175), YOLK: (84, 171), WRONG: (84, 171), WISH: (28, 175), LATCH: (70, 175), AXE: (74, 175), DROP: (75, 175)}
+START = {KETTLE: (76, 163), BROLLY: (69, 167), YOLK: (84, 163), WRONG: (84, 163), WISH: (28, 167), LATCH: (70, 167), AXE: (74, 167), DROP: (75, 167)}
 DESC = {
     KETTLE: "It's the kettle that you moved to get the door open, and you're in it. It's copper, all the way up, and you can see yourself in it a hundred times, a bit wide. It's only warm. There's a sort of a tick in it, though, as if it's thinking about something.",
     BROLLY: "Somebody's opened an umbrella indoors. You know that you're not meant to. It's as wide as a field, and it's black and it's blue, and there's rain going past the edge of it, and all of the rain's going up.",
     YOLK: "It's hot underfoot, and it spits. There's a great white field with a frill round the edge of it. There's something gold in the middle, as round as a hill, and it wobbles when you breathe.",
     WRONG: "They've drawn it on the floor in red. It's got a circle round it, and it's got five points, as they do. You count them again, to be sure. Somebody's rubbed a bit out with his sleeve, over in the corner, and then he's hoped for the best.",
     WISH: "It's bone, and it's as smooth as a banister, and it goes up, and it goes over, and it comes down again on the other side. There are tooth marks all along the one half. There's a crack in the other. You find that you're wishing for something.",
-    LATCH: "It's brass, and it's worn, and it's got a tag on it with a number that's been licked and rubbed until you can't read it. There's a coat hanging up. It smells of cabbage, and of somebody waiting up for you.",
+    LATCH: "It's a boarding house. There's a hall with a row of pegs, and there's a stair, and there's a lamp burning in the room at the top. The windows have been boarded from the inside. There are marks on the back of the front door, and they go all the way down to the floor.",
     AXE: "It went in so hard that it's still going in. The ground's split away on both sides, and it's red, and it's shaking a little. You could walk up the haft of it four abreast. There's nobody holding the other end.",
     DROP: "It's hanging there, right over you, out of the lip of the cup. It's as big as a house. It's been about to fall since the hill was a field. There are rings on the water underneath, and they're going in, and not out.",
 }
@@ -131,12 +131,12 @@ def build(ring, grid, each):
     # ============================================================================================ THE LATCHKEY
     la = [("ip_drawers", 3), ("ip_chair", 3)]
     P[LATCH] = dict(
-        seed=1856,
-        rooms={"The Mat": room(rect(58, 156, 82, 172, 2), "mat", edge=[]), "The Long Tooth": room(rect(74, 130, 108, 144, 1), "brass", edge=la), "The Short Tooth": room(rect(74, 108, 98, 120, 1), "brass", edge=la), "The Collar": room(rect(54, 76, 86, 86, 2), "brass", **_bare), "The Bow": room(lobes((70, 26, 17, 12)), "brass", edge=[])},
-        links=[([(70, 162), (70, 174)], 13, "mat"), ([(70, 158), (70, 66)], 13, "brass"), (_arc(70, 44, 27, 25, 0, 360, 40), 15, "brass")],
-        pools=[], floors={"brass": (SK + "ae_bronze_floor", .76), "mat": (SN + "sn_rope_matting", .8)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("brass", (255, 220, 140), 2.4, .12)],
-        bosses=[(70, 98, "The Lodger, Home Late"), (70, 22, "The Landlady of Stratholme")], final="The Landlady of Stratholme",
-        dressing=[*each(3, ("ip_drawers", 40, 36), ("ip_chair", 100, 36))], bits=[], chests=[(104, 137), (94, 114), (96, 60)],
+        seed=1766,
+        rooms={"The Front Hall": room(rect(58, 100, 82, 166, 2), "tile", edge=[]), "The Parlor": room(rect(14, 126, 46, 156, 2), "rug", edge=[]), "The Kitchen": room(rect(94, 126, 126, 156, 2), "tile", edge=[]), "The Upper Landing": room(rect(18, 66, 122, 80, 2), "wood", edge=[]), **{f"_r{i}": room(rect(x, 36, x + 18, 56, 2), "wood", **_bare) for i, x in enumerate((18, 104))}, "The Room at the Top": room(rect(48, 14, 92, 48, 3), "rug", edge=[])},
+        links=[([(70, 160), (70, 170)], 13, "tile"), ([(62, 140), (40, 140)], 9, "tile"), ([(78, 140), (100, 140)], 9, "tile"), ([(70, 106), (70, 74)], 11, "runner"), ([(27, 70), (27, 50)], 7, "wood"), ([(113, 70), (113, 50)], 7, "wood"), ([(70, 72), (70, 40)], 11, "runner")],
+        pools=[], floors={"tile": (CS + "glazed_tiles", .46), "rug": (CS + "patchwork_rugs", .42), "wood": (CS + "inn_planks", .56), "runner": (PL + "cathedral_runner", .55)}, walls={"wall": (DW + "rock_wall", .42)}, glows=[("rug", (255, 200, 130), 2.4, .14)],
+        bosses=[(70, 116, "The Lodger on the Stair"), (70, 32, "The Landlady of Stratholme")], final="The Landlady of Stratholme",
+        dressing=[*each(3, ("ip_bench", 22, 130), ("ip_card_table", 32, 142), ("ip_washstand", 98, 130), ("ip_trunk", 24, 40), ("ip_trunk", 118, 40), ("ip_bench", 66, 152), ("ip_desk", 78, 124)), *each(4, ("ip_bookcase", 40, 129), ("ip_wardrobe", 122, 130), ("banquet_table", 110, 146), ("md_bed_left", 22, 50), ("md_bed_left", 108, 50), ("ip_wardrobe", 54, 18), ("ip_wardrobe", 86, 18), ("ip_candelabra", 52, 44), ("ip_candelabra", 88, 44), ("ip_candelabra", 62, 104)), *each(4, ("md_bed_left", 70, 19))], bits=[], chests=[(42, 152), (30, 46), (120, 136)],
     )
     # ============================================================================================ WHERE IT LANDED
     P[AXE] = dict(
@@ -168,7 +168,7 @@ UP, GL, LM = "Rain Going the Wrong Way", "Galosh, Unpaired", "Left-Behind Mackin
 SP, TO, EG = "Spit of Hot Fat", "Soldier Made of Toast", "Egg-Slice, Swinging"
 CH, HF, KB = "Chalk That Won't Rub Out", "Half of an Imp", "Knee of Something Bigger"
 WG, SX, BG = "Gnawer With a Wish", "Marrow-Sucker", "Bit of Gristle"
-CT, MO, RT = "Cabbage Smell, Standing Up", "Moth From the Good Coat", "Tenant, Three Months Behind"
+CT, MO, RT = "Fever Damp", "Corpse Moth", "Lodger Who Never Left"
 RD, SH, TF = "Red Dust, Shaking", "Shout That Never Landed", "Peon Who's Come to Look"
 RP, FL, GU = "Ripple, Going In", "Fly in the Cup", "Guest Who Won't Sit Down"
 TRASH = {
@@ -177,7 +177,7 @@ TRASH = {
     YOLK: [(84, 154, (EG, TO, SP, SP)), (84, 106, (SP, SP, TO, EG)), (40, 84, (TO, TO, SP, EG)), (128, 84, (EG, SP, TO, SP)), (44, 40, (SP, EG, TO, TO)), (122, 36, (TO, SP, EG, SP)), (84, 88, (TO, EG, TO, SP, SP))],
     WRONG: [(84, 134, (HF, CH, HF, CH)), (32, 104, (CH, KB, HF, HF)), (136, 104, (HF, HF, CH, KB)), (26, 62, (KB, CH, CH, HF)), (142, 62, (CH, HF, KB, HF)), (62, 24, (HF, KB, CH, CH)), (106, 100, (KB, HF, CH, HF, CH))],
     WISH: [(27, 146, (WG, BG, SX, WG)), (30, 94, (SX, SX, BG, WG)), (44, 62, (BG, WG, WG, SX)), (74, 24, (WG, SX, BG, BG)), (102, 56, (SX, BG, WG, SX)), (114, 80, (WG, WG, SX, BG)), (122, 108, (BG, SX, WG, WG, SX))],
-    LATCH: [(70, 148, (MO, CT, RT, MO)), (96, 137, (RT, CT, MO, CT)), (88, 114, (CT, MO, RT, RT)), (70, 78, (RT, RT, CT, MO)), (46, 52, (MO, RT, CT, CT)), (94, 48, (CT, RT, MO, RT)), (48, 32, (RT, MO, CT, RT, MO))],
+    LATCH: [(70, 156, (CT, MO, CT, RT)), (30, 142, (RT, CT, RT, MO)), (110, 142, (MO, CT, RT, CT)), (40, 73, (RT, RT, MO, CT)), (100, 73, (CT, RT, CT, MO)), (28, 46, (MO, RT, MO, RT)), (70, 62, (RT, CT, MO, RT, CT))],
     AXE: [(74, 152, (TF, RD, RD, TF)), (74, 94, (RD, SH, TF, RD)), (70, 46, (SH, SH, RD, TF)), (38, 54, (TF, TF, RD, SH)), (100, 34, (RD, SH, SH, TF)), (102, 76, (SH, TF, RD, RD)), (140, 90, (SH, RD, SH, TF, RD))],
     DROP: [(75, 161, (RP, FL, RP, GU)), (30, 150, (FL, GU, RP, FL)), (120, 150, (GU, RP, FL, RP)), (28, 122, (RP, RP, GU, FL)), (122, 122, (FL, FL, RP, GU)), (75, 98, (GU, RP, GU, RP)), (60, 82, (RP, GU, FL, RP, GU))],
 }

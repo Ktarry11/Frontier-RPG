@@ -7,12 +7,12 @@ H, C, HR, B, BL, BF = "humanoid_warrior", "humanoid_caster", "humanoid_rogue", "
 UW, UC = "undead_warrior", "undead_caster"
 EAR, BETS, NURSERY, AXE, STAFF, NINTH, THIRD, TANK = W.FLOORS
 BOSSES = {
-    "Old Wax, Who Blocks the Way": (B, "mar_boss_landslide", None, "nature", ("Soft Fist", "Sticks to You", "Great Slow Lump", "Drips on Everybody", "Fills the Whole Ear", "Up to the Elbows", "Nobody's Cleaned In Here"), True, 2.8),
-    "What the Boar God Heard": (BL, "qg_boss_hesk_thornmaw", None, "shadow", ("Tusk", "Other Tusk", "A Thousand Years of Asking", "Every Prayer at Once", "Louder Than That", "Pinned by the Ears", "He Heard You the First Time"), True, 3.2),
-    "The Bookmaker, Taking All Bets": (HR, "sc_rare_sefton_marrow", None, "physical", ("Slate, Edge On", "Purse on a String", "Calls In the Debt", "Handful of Coin", "Everybody Pays", "Come Here a Minute", "The House Always Wins"), True, 2.6),
+    "The Stone They Prayed To": (B, "mar_boss_landslide", None, "nature", ('Slow Fist', 'Other Slow Fist', 'Leans', 'Worn Smooth', 'Shakes the Thorns', 'Holds You There', "It's Only a Stone"), True, 2.8),
+    "What the Boar God Heard": (BL, "qg_boss_hesk_thornmaw", None, "shadow", ('Tusk', 'Other Tusk', 'Under the Ribs', 'Every Prayer at Once', 'Louder Than That', 'Pinned in the Thorns', 'He Heard You the First Time'), True, 3.2),
+    "The Keeper of the Pit": (HR, "sc_rare_sefton_marrow", None, "physical", ('Key Ring', 'Hook on a Pole', 'Calls the Next Name', 'Sand in Your Eyes', 'Shuts the Gate Behind You', 'Feels Your Arm', 'He Only Worked Here'), True, 2.6),
     "The Undefeated": (H, "cs_boss_gilded_commander", None, "physical", ("Short Sword", "Shield Rim", "The One They Came to See", "Round the Whole Ring", "Plays to the Crowd", "Sat Down Hard", "Never Lost, Never Left"), True, 3.0),
-    "Matron Volta, Who Raises Them": (C, "cs_boss_hadria_vence", None, "nature", ("Wooden Spoon", "Wipes Your Face", "Straight to Bed", "Lights Out", "What Did I Say About Running", "Held by the Ear", "She's Been Up All Night"), True, 2.8),
-    "The Runt of the Storm": (B, "sdb_boss_wind", None, "nature", ("Little Gust", "Bigger Gust", "Doesn't Know Its Own Strength", "Thunder, Its First", "Rains on Everybody", "Picked You Up", "It Wants Its Matron"), True, 3.2),
+    "Stormwright Volta": (C, "cs_boss_hadria_vence", None, "nature", ('Copper Rod', 'Turns the Wheel', 'Short Chain', 'Grounds You', 'Talks Low', 'Opens a Cage', "She's Never Lost One"), True, 2.8),
+    "The Storm That Wouldn't Break": (B, "sdb_boss_wind", None, "nature", ('Hits the Bars', 'Hits Them Again', 'Chain and All', 'Thunder Indoors', 'Rains Sideways', 'Has Hold of You', "It's Heard the Others Go"), True, 3.2),
     "Keeper of the Edge": (B, "ms_boss_grindstone", None, "physical", ("First Pass", "Second Pass", "Down to the Bone", "Sparks Off It", "Rolls the Length of the Haft", "Nose to It", "Round and Round"), True, 3.0),
     "The Axe That Was Here First": (H, "sea_rare_the_unbowed_sentinel", None, "physical", ("Edge", "Flat", "What It's For", "Swings Itself", "Splits the Room", "Wedged", "It's Older Than Hands"), True, 3.0),
     "The Invigilator": (C, "cs_boss_dean_vey", None, "arcane", ("Cane", "Across the Knuckles", "Eyes to the Front", "No Talking", "Locks the Doors", "Takes Your Paper", "He's Counted Every One"), True, 2.6),
@@ -28,12 +28,12 @@ TRASH_ROWS = {
     W.WQ: (UC, "wraith_2", (EAR,), "Mutter", "shadow", "Says Your Name", "debuff"),
     W.QT: (H, "quilboar_3", (EAR,), "Prayer Stick", "physical", "Asks Again, Louder", "buff"),
     W.EM: (BF, "ob_bone_sow_brood", (EAR,), "Nip", "nature", "Burrows", "dot"),
-    W.AC: (UC, "spectre_1", (BETS,), "Thrown Cushion", "shadow", "Boos You", "debuff"),
+    W.AC: (UC, "spectre_1", (BETS,), "Howls From the Benches", "shadow", "Calls for Blood", "debuff"),
     W.PI: (BF, "ae_construct_hound", (BETS,), "Old Teeth", "physical", "Still Got It", "bleed"),
-    W.HB: (HR, "scholo_boss_alchemist", (BETS,), "Elbow in the Ribs", "physical", "Can't Lose", "buff"),
-    W.LC: (B, "cs_vapour_wraith", (NURSERY,), "Damp Pat", "frost", "Bursts Into Tears", "dot"),
-    W.NN: (C, "md_boss_nurse", (NURSERY,), "Thermometer", "holy", "Tucks It Back In", "heal"),
-    W.TT: (B, "cs_squall_wraith", (NURSERY,), "Stamps", "nature", "Screams the Place Down", "stun"),
+    W.HB: (HR, "scholo_boss_alchemist", (BETS,), "Club in the Ribs", "physical", "Holds You for the Next One", "buff"),
+    W.LC: (B, "cs_vapour_wraith", (NURSERY,), "Lashes Out", "frost", "Flinches, and Cracks", "dot"),
+    W.NN: (C, "md_boss_nurse", (NURSERY,), "Copper Prod", "holy", "Shortens the Chain", "heal"),
+    W.TT: (B, "cs_squall_wraith", (NURSERY,), "Throws Itself at You", "nature", "Splits the Air", "stun"),
     W.WP: (UW, "cs_ruin_shade", (AXE,), "Thin Edge", "physical", "Cuts Both Ways", "bleed"),
     W.OA: (UW, "pl_silver_hand_ghost", (AXE,), "Bad Back", "physical", "One More Go", "buff"),
     W.SP_: (B, "elemental_fire_3", (AXE,), "Flick", "fire", "Jumps", "dot"),
@@ -52,12 +52,12 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "Old Wax, Who Blocks the Way": [("Candle Out of a God's Ear", "off_hand", P, "tome", "spirit_healer"), ("Waxed Greatboots", "feet", A, "plate", "bulwark"), ("Stopper of Old Wax", "neck", A, None, "tank_any"), ("Sticky-Fingered Grips", "hands", A, "leather", "assassin")],
+    "The Stone They Prayed To": [("Stone Worn by a Thousand Hands", "off_hand", P, "tome", "spirit_healer"), ("Greatboots of the Thorn Path", "feet", A, "plate", "bulwark"), ("Bulwark of Little Stones", "neck", A, None, "tank_any"), ("Grips of the Supplicant", "hands", A, "leather", "assassin")],
     "What the Boar God Heard": [("Thousand-Year Tusk", "main_hand", P, "polearm", "strength_haste"), ("Hood of the Whispered Name", "head", A, "cloth", "shadow"), ("Bristled Prayer-Mantle", "shoulder", A, "mail", "tide_healer"), ("Answered Prayer", "ring", A, None, "strength_crit")],
-    "The Bookmaker, Taking All Bets": [("Bookmaker's Long Purse", "waist", A, "leather", "rogue_crit"), ("Odds-On Slate", "off_hand", P, "shield", "tide_healer"), ("Chalk-Dust Cuffs", "wrist", A, "cloth", "precise_caster"), ("Marked Coin on a Chain", "neck", A, None, "tank_any")],
-    "The Undefeated": [("Blade With No Notches In It", "main_hand", P, "sword_1h", "strength_crit"), ("Champion's Sanded Sabatons", "feet", A, "plate", "crusader_crit"), ("Laurels Nobody Asked For", "head", A, "leather", "healer"), ("Hauberk of the Last Man Standing", "chest", A, "mail", "hunter_crit")],
-    "Matron Volta, Who Raises Them": [("Matron's Starched Apron", "chest", A, "cloth", "high_healer"), ("Spoon That Everybody's Afraid Of", "main_hand", P, "mace_1h", "healer"), ("Sensible Shoes", "feet", A, "mail", "tide_healer"), ("Keys to the Cot Room", "ring", A, None, "spirit_healer")],
-    "The Runt of the Storm": [("Its First Bolt", "ranged", P, "wand", "nature"), ("Blanket With Lightning On", "back", A, None, "haste_caster"), ("Thunder-Cuddled Vest", "chest", A, "leather", "feral"), ("Rained-On Girdle", "waist", A, "mail", "mail_caster")],
+    "The Keeper of the Pit": [("Jailer's Long Belt", "waist", A, "leather", "rogue_crit"), ("List of the Next Fight", "off_hand", P, "shield", "tide_healer"), ("Chalk-Dust Cuffs", "wrist", A, "cloth", "precise_caster"), ("Ninetieth Notch on a Chain", "neck", A, None, "tank_any")],
+    "The Undefeated": [("Blade With No Notches In It", "main_hand", P, "sword_1h", "strength_crit"), ("Champion's Sanded Sabatons", "feet", A, "plate", "crusader_crit"), ("Laurels of the Ninetieth Win", "head", A, "leather", "healer"), ("Hauberk of the Last Man Standing", "chest", A, "mail", "hunter_crit")],
+    "Stormwright Volta": [("Stormwright's Rubber Apron", "chest", A, "cloth", "high_healer"), ("Grounding Rod", "main_hand", P, "mace_1h", "healer"), ("Insulated Boots", "feet", A, "mail", "tide_healer"), ("Keys to the Cages", "ring", A, None, "spirit_healer")],
+    "The Storm That Wouldn't Break": [("Its First Bolt", "ranged", P, "wand", "nature"), ("Hood of the Six-Year Storm", "back", A, None, "haste_caster"), ("Thunder-Beaten Vest", "chest", A, "leather", "feral"), ("Rained-On Girdle", "waist", A, "mail", "mail_caster")],
     "Keeper of the Edge": [("Shoulders Ground Down to Fit", "shoulder", A, "plate", "tank_any"), ("Whetstone Knuckles", "main_hand", P, "fist_weapon", "rogue_crit"), ("Spark-Scorched Leggings", "legs", A, "cloth", "fire"), ("Band of the Last Pass", "ring", A, None, "strength_hit")],
     "The Axe That Was Here First": [("Chip Off the First Axe", "main_hand", P, "axe_2h", "strength_crit"), ("Handle-Leather Bracers", "wrist", A, "leather", "bear"), ("Helm With a Line Down the Middle", "head", A, "plate", "warden"), ("Splitting-Edge Quiver Strap", "waist", A, "mail", "hunter_precise")],
     "The Invigilator": [("Jacket With the Patches", "chest", A, "cloth", "caster_crit"), ("Chalk Holder of the Blind School", "main_hand", P, "dagger", "death"), ("Bell for the End of Time Allowed", "neck", A, None, "caster"), ("Shoes of the Long Aisle", "feet", A, "leather", "assassin")],
@@ -72,9 +72,9 @@ LOOT = {
 TRINKETS = {
     "What the Boar God Heard": ("Something You Asked For Once", "a_ap", "You'd forgotten. He hadn't.",
                                 pct("on_weapon_swing", 12, 5, "my2_asked", "Asked and Answered", 4, {"attack_power": 235}, "Your attacks have a 12% chance to be answered: 235 Attack Power for 4 turns. Can't happen again for 5 turns.")),
-    "The Undefeated": ("Betting Slip With Your Name On", "s_big", "Somebody put everything they had on you, and they never came back for it.",
+    "The Undefeated": ("Key He Never Got", "s_big", "It's for his own door. It was on the keeper's belt the whole time.",
                        pct("on_crit", 16, 4, "my2_odds", "Long Odds", 3, {"attack_power": 270}, "Your critical strikes have a 16% chance to pay out: 270 Attack Power for 3 turns. Can't happen again for 4 turns.")),
-    "The Runt of the Storm": ("Rattle With a Storm in It", "c_nafi", "It's very soothing, if you're a thundercloud.",
+    "The Storm That Wouldn't Break": ("Last Link of the Short Chain", "c_nafi", "It's been pulled out as thin as a needle.",
                               proc("on_damage_cast", 13, 5, "Your damaging spells have a 13% chance to set it off: up to 2 other enemies take 42% as much Nature damage. Can't happen again for 5 turns.", splash_damage={"pct": 0.42, "school": "nature", "max_targets": 2})),
     "The Axe That Was Here First": ("Whetstone Worn to a Pebble", "a_crit", "It's been down that edge every night since before there were nights.",
                                     pct("on_crit", 16, 4, "my2_whet", "Keen", 3, {"attack_power": 150, "haste": 60}, "Your critical strikes have a 16% chance to whet your edge: 150 Attack Power and 6% more haste for 3 turns. Can't happen again for 4 turns.")),
@@ -88,11 +88,9 @@ TRINKETS = {
                     pct("on_damage_taken", 12, 5, "my2_plug", "Watertight", 4, {"armor_pct": 13}, "When you're struck you have a 12% chance to be Watertight: 13% more armour for 4 turns. Can't happen again for 5 turns.")),
 }
 LORE = {
-    EAR: "The Kraul grew where a god's blood was spilled, and it grew into the shape of him. The quilboar found this part a thousand years ago. They come here to whisper what they want, and they've always wondered whether "
-         "anybody was in.",
-    BETS: "The lords of Durnholde made men fight for money, and the money was very good. The fights were stopped, and the lords went off, and the pit was bricked up with the crowd still in it. They've been waiting for the "
-          "next one to start.",
-    NURSERY: "Nobody could catch a storm as big as the one in the Thunderwell. It was brought up by hand. They start them off here, in cots, on warm air and a drop of salt water, and somebody's got to sit up with them.",
+    EAR: "Agamaggan died on this ground, and the thorns came up where his blood went in. The quilboar found the hollow a thousand years ago. It's where the wound was. They've been coming here ever since to whisper what they want, and they've left a stone for every time that they asked. None of them's ever had an answer.",
+    BETS: "The lords of Durnholde kept a pit, and they made slaves fight in it, and the best of them was an orc who got out. After that they stopped. They bricked up the stair with everybody still down there who'd seen it. There were some who hadn't had their last fight yet.",
+    NURSERY: "The Admiralty wants storms that'll do as they're told. You can't break a big one. So they take them young, off the edge of the great one in the well, and they bring them down here, and they start with the chain. It works on most of them. It's been four hundred so far, and they've all gone into the guns.",
     AXE: "The orcs named the fortress after an axe, and it wasn't one of theirs. It was here when they came, standing in a block of stone at the bottom of a hole in the hill. Every warchief's son who's come through Desolace has been brought down to try it. They've built a cairn for each of them.",
     STAFF: "There's only the one examination at Scholomance, and you sit it at the end. If you pass, then they give you a black robe, and you go out and do it to somebody else. If you don't pass, you're still of use to the school. There's a door at the back of the hall for it.",
     NINTH: "The Aetherians built eight rings, and they drew nine. The money ran out, or the sky did. The drawings were very good, and there's somebody who still comes in every day and works on them.",
@@ -100,13 +98,13 @@ LORE = {
     TANK: "Nine pumps were put in, and nine tanks. Number Nine was full before anybody'd connected it. They sent a man down to look, and then they sent a man to look for him, and then they welded it shut and took it off the plan.",
 }
 BOSS_LORE = {
-    "Old Wax, Who Blocks the Way": "Nobody's cleaned a god's ears since he died. It's built up. It isn't angry with you, but there's a great deal of it, and it's between you and where you're going.",
+    "The Stone They Prayed To": "There was a lump of rock at the way in, and somebody put his hand on it as he went by, for luck. Everybody's done it since. It's had a thousand years of being asked. It's only a stone. It's started to think that it ought to do something about it, though.",
     "What the Boar God Heard": "It's every prayer that was ever whispered in here. They went in, and there wasn't anybody to hear them, so they waited, and they leaned on each other, and after a while there was somebody. He's going to "
                                "answer them all now.",
-    "The Bookmaker, Taking All Bets": "He took bets on every fight that they ever had here, and he hasn't had to pay out on one. He's got you down at forty to one. He'd like to keep it that way.",
-    "The Undefeated": "He won every fight that he was ever put into. When it was over they told him he was free to go, and he asked them who he was fighting next. He's never been beaten, and he'd give anything to know what it's like.",
-    "Matron Volta, Who Raises Them": "She's brought up four hundred storms, and she's never lost one. She doesn't hold with visitors. If you wake them then you can be the one to get them off again.",
-    "The Runt of the Storm": "It was the smallest of the litter, and nobody thought that it would last the night. Matron kept it in her apron pocket. It's not small now, and it hasn't noticed, and it still wants to be carried.",
+    "The Keeper of the Pit": "He fed them, and he patched them up, and he picked who'd go out next. He always said that he only worked here. He's got the keys on his belt, and he's got the list in his hand, and he's looking you over to see who'd make a good match.",
+    "The Undefeated": "He won every fight that he was ever put into, and they'd promised him that he could go after ninety. That was the week that they bricked up the stair. He's been keeping his hand in. Somebody's got to beat him before it's over, and nobody's ever been able to.",
+    "Stormwright Volta": "She'd tell you that it doesn't hurt them. She's got burns up to the elbow, and she's got a way of talking to them, low down, while she turns the wheel. She's never lost one. She's stopped giving them names.",
+    "The Storm That Wouldn't Break": "It was the smallest of its year, and they'd meant to put it down. It was on the chain for six years, and it's never done what it was told. It isn't small now. It's heard every one of the others go.",
     "Keeper of the Edge": "Somebody's got to keep it sharp. It goes up and down the blade every night, and it did it before there was anybody to watch. It'll grind down whatever it's given, and nobody's ever come through that door who didn't give it something.",
     "The Axe That Was Here First": "Nobody made it. There was an axe, and it was a long time before there was anybody to hold one. It's been waiting for a hand that's big enough, and it's got tired of waiting. It gets up by itself now.",
     "The Invigilator": "He was a schoolmaster in Darrowshire, and they kept him on because he was good at it. He walks up and down. He's never helped one of them, and he's never told them what the door's for, and he's counted every one who's gone through it.",

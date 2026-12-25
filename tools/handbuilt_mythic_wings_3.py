@@ -22,7 +22,7 @@ import math
 
 from tools.cave_kit import lobes, poly, rect, room
 
-FIST, WEDDING, HICCUP, HERD = "Stromgarde Keep: The Raised Hand", "Widow's Lair: The Wedding", "The Plume's Throat: The Rising Chamber", "The Black Ordu: The Burned Herd"
+FIST, WEDDING, HICCUP, HERD = "Stromgarde Keep: The Held Gate", "Widow's Lair: The Husbands' Gallery", "The Plume's Throat: The Rising Chamber", "The Black Ordu: The Burned Herd"
 TOYS, HAT, FLAKE, HEART = "Stratholme: The Toymaker's Workshop", "Ambermill Tower: The Sealed Study", "Vorgrun Hall: The First Snowflake", "Maraudon: The Broken Heart"
 FLOORS = (FIST, WEDDING, HICCUP, HERD, TOYS, HAT, FLAKE, HEART)
 OUTSIDE = {
@@ -36,12 +36,12 @@ OUTSIDE = {
     "Maraudon: Earth Song Falls": ("Maraudon: Earth Song Falls", (119, 15), (119, 20)),
 }
 SLUG = {FIST: "fist", WEDDING: "wedding", HICCUP: "hiccup", HERD: "herd", TOYS: "toys", HAT: "hat", FLAKE: "flake", HEART: "heart"}
-SIZE = {FIST: (150, 164), WEDDING: (160, 166), HICCUP: (156, 172), HERD: (164, 160), TOYS: (156, 170), HAT: (160, 170), FLAKE: (164, 166), HEART: (164, 160)}
-DOOR = {FIST: (78, 163), WEDDING: (80, 165), HICCUP: (130, 171), HERD: (30, 159), TOYS: (48, 169), HAT: (80, 169), FLAKE: (82, 165), HEART: (82, 159)}
-START = {FIST: (78, 155), WEDDING: (80, 157), HICCUP: (130, 163), HERD: (30, 151), TOYS: (48, 161), HAT: (80, 161), FLAKE: (82, 157), HEART: (82, 151)}
+SIZE = {FIST: (150, 178), WEDDING: (176, 160), HICCUP: (156, 172), HERD: (164, 160), TOYS: (156, 170), HAT: (160, 170), FLAKE: (164, 166), HEART: (164, 160)}
+DOOR = {FIST: (120, 177), WEDDING: (24, 159), HICCUP: (130, 171), HERD: (30, 159), TOYS: (48, 169), HAT: (80, 169), FLAKE: (82, 165), HEART: (82, 159)}
+START = {FIST: (120, 169), WEDDING: (24, 151), HICCUP: (130, 163), HERD: (30, 151), TOYS: (48, 161), HAT: (80, 161), FLAKE: (82, 157), HEART: (82, 151)}
 DESC = {
-    FIST: "There's a barricade made of beds. On the wall behind it somebody's written, 'HOLD UNTIL RELIEVED.' Under that he's written the date, and he's done that every day, and it goes all the way round the room.",
-    WEDDING: "There's white silk over everything, and there's music. Somebody comes scuttling up with a list. \"Is it bride's side or groom's?\" She looks up at the ceiling, where the guests are hanging. \"There's more room on the groom's.\"",
+    FIST: "There's a guardroom, and it's been swept. There are twelve helmets on twelve pegs. On the wall somebody's written, 'HOLD UNTIL RELIEVED,' and he's put the date under it, every day, and it goes all the way round the room and out of the door. There's a step on the stair behind you.",
+    WEDDING: "It's a long gallery, curving away into the dark, and it's been hung with white silk from one end to the other. There's an alcove every few yards. There's a man in each of them, wrapped up to the chin, in his best coat. Somebody's combed their hair.",
     HICCUP: "It's the inside of the ridge, and it's the part that the fire hasn't got to yet. The walls are glass where it's been before. The floor lifts, about an inch, and it holds there, and then it goes down again. It's happening a bit more often than it was when you came in.",
     HERD: "You can smell smoke and wet grass. There's a sound that you think is thunder, and it isn't stopping. It's coming round again.",
     TOYS: "There's a bell over the door, and it rings. The shelves are all full, and it takes you a moment to see that every one of them's been turned to face the street. There's a card on the counter that says, 'Back in five minutes.' It's in a child's writing.",
@@ -66,32 +66,21 @@ def build(ring, grid, each):
     fi = [("stv_arena_weapon_rack", 4), ("ip_barrel_stack", 3), ("ip_crates", 3), ("ip_bed_bunk", 5)]
     P[FIST] = dict(
         seed=1731,
-        rooms={
-            "The Wrist": room(rect(56, 118, 100, 158, 4), "flag", edge=fi), "The Palm": room(rect(30, 52, 118, 112, 12), "stone", edge=[("stv_arena_weapon_rack", 4), ("pl_knight_statue", 5), ("ip_barrel_stack", 3)]),
-            "The First Knuckle": room(rect(30, 14, 50, 60, 8), "stone", edge=fi), "The Second Knuckle": room(rect(53, 8, 73, 60, 8), "stone", edge=fi), "The Third Knuckle": room(rect(76, 8, 96, 60, 8), "stone", edge=fi), "The Fourth Knuckle": room(rect(99, 14, 118, 60, 8), "stone", edge=fi),
-            "The Thumb": room(poly((112, 70), (138, 58), (144, 74), (134, 98), (112, 108)), "flag", edge=[("ip_crates", 3), ("ip_barrel_stack", 3)]), "_red": room(rect(60, 72, 90, 96, 6), "red", **_bare), "_c1": room(lobes((12, 92, 7, 6)), "flag", **_bare),
-        },
-        links=[([(78, 124), (78, 104)], 13, "flag"), ([(36, 90), (14, 92)], 5, "flag")],
-        pools=[], floors={"flag": (PL + "cobble_road", .8), "stone": (CS + "cellar_flags", .66), "red": (PL + "cathedral_runner", .7)}, walls={"wall": (DW + "rock_wall", .5)}, glows=[("red", (255, 180, 120), 2.4, .16)],
-        bosses=[(78, 116, "The Garrison of One"), (75, 82, "The Hand That Held")], final="The Hand That Held",
-        dressing=[*grid(("ip_bed_bunk",), 4, (64, 92), (128, 142)), *each(4, ("ip_crates", 68, 122), ("ip_crates", 88, 122), ("stv_war_banner", 46, 66), ("stv_war_banner", 102, 66), ("stv_war_banner", 46, 102), ("stv_war_banner", 102, 102), ("orc_brazier", 58, 70), ("orc_brazier", 92, 70)), *each(5, ("pl_knight_statue", 40, 30), ("pl_knight_statue", 108, 30))],
-        bits=[], chests=[(12, 92), (63, 16), (134, 72)],
+        rooms={"The Broken Stair": room(rect(106, 154, 132, 170, 2), "stone", edge=[]), "The Guardroom": room(rect(78, 112, 134, 136, 2), "stone", edge=[]), "The Bunk Room": room(rect(16, 116, 48, 140, 2), "wood", edge=[]), "The First Barricade": room(rect(36, 84, 112, 98, 2), "stone", edge=[]), "The Throne Undercroft": room(rect(26, 16, 124, 66, 4), "marble", edge=[]), "_dais": room(rect(54, 20, 96, 36, 2), "royal", **_bare)},
+        links=[([(120, 162), (120, 172)], 13, "stone"), ([(120, 158), (118, 130)], 11, "stone"), ([(84, 126), (42, 128)], 9, "wood"), ([(100, 118), (100, 92)], 11, "stone"), ([(48, 90), (48, 58)], 13, "marble")],
+        pools=[], floors={"stone": (CS + "sandstone_paving", .5), "wood": (CS + "library_wood", .56), "marble": (CS + "marble_grid", .55), "royal": (PL + "cathedral_runner", .62)}, walls={"wall": (DW + "rock_wall", .36)}, glows=[("royal", (255, 200, 140), 2.4, .14)],
+        bosses=[(120, 144, "The Garrison of One"), (76, 40, "The Stone King of Arathor")], final="The Stone King of Arathor",
+        dressing=[*each(3, ("md_bed_left", 22, 120), ("md_bed_left", 32, 120), ("md_bed_left", 42, 120), ("md_bed_left", 22, 134), ("md_bed_left", 32, 134), ("md_bed_pile", 66, 86), ("md_bed_pile", 78, 94), ("crate_stack", 60, 94), ("crate_stack", 84, 86)), *each(4, ("stv_arena_weapon_rack", 84, 116), ("stv_arena_weapon_rack", 128, 116), ("fe_statue_head", 106, 54), ("sk_toppled_statue", 40, 28), ("broken_column", 110, 28)), *each(6, ("sm_stone_column", 36, 56), ("sm_stone_column", 62, 56), ("sm_stone_column", 90, 56)), *each(5, ("dm_throne", 75, 23))], bits=[], chests=[(44, 134), (106, 92), (118, 22)],
     )
     # ============================================================================================ THE WEDDING
     we = [("dw_web_cocoon", 4), ("cs_flower_arch", 5), ("mg_flower_hedge", 3), ("web_tangle", 4), ("ip_candelabra", 4)]
     P[WEDDING] = dict(
         seed=1732,
-        rooms={
-            "The Door": room(rect(66, 138, 94, 160, 4), "silk", edge=[("ip_candelabra", 4), ("mg_flower_hedge", 3)]), "The Claw": room(poly((64, 60), (96, 60), (90, 34), (70, 34)), "silk", **_bare),
-            "The Stone": room(poly((58, 40), (102, 40), (122, 24), (110, 8), (50, 8), (38, 24)), "gem", edge=[("cs_crystal_burst", 4), ("ip_candelabra", 4), ("dw_web_cocoon", 4)]),
-            "The Groom's Side": room(lobes((25, 98, 17, 18)), "silk", edge=[("dw_web_cocoon", 4), ("dw_web_cocoon", 4), ("ip_bench", 2)]), "The Bride's Side": room(lobes((135, 98, 17, 18)), "silk", edge=[("ip_bench", 2), ("mg_flower_hedge", 3), ("dw_egg_sacs", 3)]),
-            "_cake": room(lobes((80, 24, 14, 8)), "runner", **_bare), "_c1": room(lobes((12, 142, 7, 6)), "silk", **_bare), "_c2": room(lobes((148, 142, 7, 6)), "silk", **_bare),
-        },
-        links=[(_arc(80, 98, 55, 44, 0, 360, 40), 17, "silk"), (_arc(80, 98, 55, 44, 0, 360, 40), 7, "runner"), ([(80, 60), (80, 50)], 13, "silk"), ([(80, 146), (80, 140)], 13, "silk"), ([(38, 130), (16, 141)], 5, "silk"), ([(122, 130), (144, 141)], 5, "silk")],
-        pools=[], floors={"silk": (DW + "web_floor", .95), "runner": (CS + "carpet_silver", .8), "gem": (CS + "amethyst_bed", .8)}, walls={"wall": (DW + "black_rock", .5)}, glows=[("gem", (210, 170, 255), 3.4, .28), ("runner", (235, 235, 255), 1.4, .08)],
-        bosses=[(80, 50, "The Best Man, Who's Next"), (80, 22, "The First Husband")], final="The First Husband",
-        dressing=[*ring("cs_flower_arch", 5, 80, 98, 55, 44, (60, 120, 200, 340)), *each(4, ("banquet_table", 62, 28), ("banquet_table", 98, 28)), *each(4, ("dw_web_cocoon", 22, 90), ("dw_web_cocoon", 30, 106), ("dw_web_cocoon", 18, 104))],
-        bits=[], chests=[(12, 142), (148, 142), (116, 22)],
+        rooms={"The Threshold": room(lobes((24, 142, 10, 10)), "rock", edge=[]), **{f"_n{i}": room(lobes((x, y, 7, 6)), "silk", **_bare) for i, (x, y) in enumerate(((20, 74), (34, 46), (62, 26), (96, 20), (128, 30), (152, 52), (156, 82)))}, "The Hanging Garden": room(lobes((96, 124, 20, 13), (112, 116, 12, 10)), "silk", edge=[]), "The Marriage Bed": room(lobes((92, 76, 24, 19), (78, 70, 12, 11), (106, 82, 12, 11)), "silk", edge=[]), "_old": room(lobes((92, 76, 11, 8)), "rock", **_bare)},
+        links=[([(24, 142), (24, 154)], 11, "rock"), ([(24, 140), (34, 122), (32, 104)], 11, "rock"), (_arc(92, 82, 60, 48, 168, 270, 16), 11, "rock"), (_arc(92, 82, 58, 48, 270, 378, 16), 11, "rock"), ([(20, 74), (32, 80)], 7, "silk"), ([(34, 46), (46, 56)], 7, "silk"), ([(62, 26), (68, 38)], 7, "silk"), ([(96, 20), (96, 34)], 7, "silk"), ([(128, 30), (122, 42)], 7, "silk"), ([(152, 52), (140, 60)], 7, "silk"), ([(156, 82), (148, 84)], 7, "silk"), ([(146, 98), (134, 114), (114, 120)], 11, "rock"), ([(94, 118), (92, 92)], 11, "silk")],
+        pools=[], floors={"rock": (DW + "black_rock", .95), "silk": ("tallows/ground/kw_silver_moss", .8)}, walls={"wall": (DW + "rock_wall", .28)}, glows=[("silk", (220, 230, 255), 2.4, .14)],
+        bosses=[(33, 114, "The Twelfth Suitor"), (92, 76, "The First Husband")], final="The First Husband",
+        dressing=[*each(4, ("dw_web_cocoon", 19, 72), ("dw_web_cocoon", 33, 43), ("dw_web_cocoon", 61, 23), ("dw_web_cocoon", 97, 17), ("dw_web_cocoon", 130, 27), ("dw_web_cocoon", 155, 49), ("dw_web_cocoon", 160, 82)), *each(5, ("dw_web_mass", 88, 128), ("dw_web_mass", 114, 112), ("dw_web_mass", 74, 66), ("dw_web_mass", 110, 86)), *each(3, ("dw_egg_sacs", 106, 126), ("ip_trunk", 30, 144), ("dw_egg_sacs", 82, 84))], bits=[], chests=[(62, 28), (150, 54), (84, 120)],
     )
     # ============================================================================================ THE HICCUP
     hi = [("rf_steam_vent", 4), ("st_pumice_pile", 3), ("rf_lava_stalagmite", 4), ("rf_steam_vent", 4)]
@@ -181,8 +170,8 @@ def build(ring, grid, each):
     return P
 
 
-SW, OE, OH = "Soldier Who Never Heard", "Orders, Eleven Years Old", "Hound at the Foot of the Bed"
-GB, UW_, FG = "Guest on the Bride's Side", "Usher With a List", "Bridesmaid, Eight Legs"
+SW, OE, OH = "Soldier Who Never Heard", "Standing Orders", "Hound at the Foot of the Bed"
+GB, UW_, FG = "Brood of the Widow", "Silk-Bound Suitor", "Veil-Spinner"
 BJ, AS, HRK = "Burst of Flame", "Ember From Below", "Rising Slag"
 HS, HBY, HF = "Horse Made of Smoke", "Herder Who Went Back for Them", "Horsefly the Size of a Dog"
 WS, SB, ST = "Wind-Up Soldier", "Unfinished Bear", "Loose Clockwork"
@@ -190,8 +179,8 @@ DV, CA, GA = "White Dove, Hollow-Eyed", "Torn Page", "Echo of an Apprentice"
 KS, DR, IM = "Kharad Who Sat Down for a Minute", "Draught From Under the Door", "Ice With a Grudge"
 SL, LN, VW = "Stone That Was Fond of Him", "Little Light With No Keeper", "Vine That Won't Let Go"
 TRASH = {
-    FIST: [(78, 142, (SW, SW, OE, SW)), (44, 88, (SW, OE, OH, SW)), (106, 88, (OH, SW, OH, OE)), (40, 40, (SW, SW, OE, OH)), (63, 34, (OE, OE, SW, SW)), (86, 34, (OH, SW, SW, OE)), (108, 40, (SW, OE, SW, OH, SW))],
-    WEDDING: [(80, 144, (UW_, GB, GB, FG)), (36, 120, (GB, FG, GB, UW_)), (124, 120, (FG, FG, GB, UW_)), (28, 94, (GB, UW_, GB, FG)), (132, 94, (UW_, FG, GB, GB)), (46, 66, (FG, GB, FG, UW_)), (114, 66, (GB, GB, UW_, FG, FG))],
+    FIST: [(120, 162, (SW, SW, OE, SW)), (104, 122, (SW, OE, OH, SW)), (32, 128, (OH, SW, OH, OE)), (86, 126, (SW, SW, OE, OH)), (94, 90, (OE, OE, SW, SW)), (50, 88, (OH, SW, SW, OE)), (46, 54, (SW, OE, SW, OH, SW))],
+    WEDDING: [(26, 144, (UW_, GB, GB, FG)), (36, 72, (GB, FG, GB, UW_)), (66, 42, (FG, FG, GB, UW_)), (106, 34, (GB, UW_, GB, FG)), (140, 60, (UW_, FG, GB, GB)), (138, 108, (FG, GB, FG, UW_)), (98, 124, (GB, GB, UW_, FG, FG))],
     HICCUP: [(130, 156, (BJ, AS, BJ, HRK)), (98, 118, (AS, BJ, HRK, AS)), (72, 122, (HRK, BJ, AS, BJ)), (26, 114, (BJ, BJ, HRK, AS)), (136, 76, (AS, HRK, AS, BJ)), (80, 86, (HRK, AS, BJ, AS)), (44, 56, (BJ, AS, HRK, BJ, AS))],
     HERD: [(28, 134, (HBY, HS, HF, HF)), (22, 104, (HS, HS, HBY, HS)), (24, 66, (HF, HS, HF, HBY)), (52, 32, (HS, HBY, HS, HS)), (112, 32, (HS, HF, HS, HBY)), (142, 66, (HBY, HBY, HS, HF)), (144, 100, (HS, HS, HF, HBY, HS))],
     TOYS: [(56, 152, (WS, WS, SB, ST)), (32, 102, (ST, WS, WS, SB)), (44, 82, (SB, ST, WS, WS)), (104, 124, (ST, ST, WS, SB)), (78, 82, (WS, ST, SB, WS)), (122, 82, (SB, WS, ST, WS)), (92, 60, (ST, SB, WS, ST, WS))],

@@ -62,15 +62,15 @@ class TheShip(LastOne):
 
 
 # ================================================================ THE LAST VINTAGE
-@boss("The Treader, Purple to the Knees")
+@boss("The Keeper of the Cellar")
 class TheTreader(WingBoss):
-    MECHS = [_blow("Comes Down With Both"), _row("Squelch", school="nature", first=2), _stack("Purple Right Up the Leg", school="nature", dispel="disease", first=4), _again("One More Go Round", first=5)]
+    MECHS = [_blow("Drops a Cask on You"), _row("Bursts a Row of Casks", school="nature", first=2), _stack("Lees in the Wound", school="nature", dispel="disease", first=4), _again("Tops Up the Cask", first=5)]
 
 
 @boss("What the Wine Remembers")
 class TheWine(LastOne):
-    PHASE_LINES = ("Somebody at the back shouts for another, and then a good many people do.", "It's all coming up, all of it, every word that anybody ever told it.")
-    MECHS = [_cast("What You Said Last Night", school="shadow", first=2), _doom("The Morning After", school="nature", dispel="poison", first=4), _drain("Drinks You In", school="shadow", first=5), _summon("Last Orders", "Satyr Who Won't Go Home", phase=2), _wild("In Vino")]
+    PHASE_LINES = ("The casks have started to talk, all of them, all the way down the vault.", "It's all coming up, all of it, every word that anybody ever told it.")
+    MECHS = [_cast("Says It in Front of Everybody", school="shadow", first=2), _doom("What You've Never Told Anyone", school="nature", dispel="poison", first=4), _drain("Drinks You In", school="shadow", first=5), _summon("Out of the Casks", "Wine-Mad Satyr", phase=2), _wild("All of It, Out Loud")]
 
 
 # ================================================================ THE NIGHT OFF

@@ -32,16 +32,16 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Scarlet Cathedral | the little door behind the altar | The Confessional, a keyhole | The Father Who Heard It All; Everything You Ever Said in There |
 | Uldaman | a Titan door with no handle | The Empty Cell, a ring of guards round nobody | The Warden of an Empty Room; The Escapee, Back for Its Blanket |
 | The Gravity Foundry | a hatch in the ceiling | The Upside Floor, everything that's ever been dropped | The Hauler That Let Go; Inspector Vauss, Still Falling |
-| Razorfen Kraul | the thorns pull back | The Listening Ear | Old Wax, Who Blocks the Way; What the Boar God Heard |
-| Durnholde Keep | a way under the fighting pit | The Betting Floor, terraces round a ring that's still in use | The Bookmaker, Taking All Bets; The Undefeated |
-| The Thunderwell | up, to where the weather's kept while it's small | The Storm Nursery | Matron Volta, Who Raises Them; The Runt of the Storm |
+| Razorfen Kraul | the thorns pull back | The Listening Ear | The Stone They Prayed To; What the Boar God Heard |
+| Durnholde Keep | a way under the fighting pit | The Betting Floor, terraces round a ring that's still in use | The Keeper of the Pit; The Undefeated |
+| The Thunderwell | up, to where the weather's kept while it's small | The Storm Nursery | Stormwright Volta; The Storm That Wouldn't Break |
 | Thunder Axe Fortress | the ground under the name | The Axe, haft and head | Keeper of the Edge; The Axe That Was Here First |
 | Scholomance | the door that says no pupils | The Staff Room, an apple | The Invigilator; The Last Examiner |
 | The Eighth Ring | the drawing of the next one | The Ninth Ring, not built yet | The Draughtsman's First Mistake; The Ring Nobody Built |
 | The King's Second Funeral | an open grave with no name on | The Third Funeral, an hourglass, and it's yours | The Undertaker, Measuring You; Your Own Good Self |
 | The Pumphouse | the hatch on the tank that nobody opens | Tank Nine | The Last Man Sent to Look; Nine, Up to the Brim |
-| Stromgarde Keep | a barred gate, and somebody saying "Halt" | The Raised Hand | The Garrison of One; The Hand That Held |
-| The Widow's Lair | a silk curtain | The Wedding, a ring with a stone in it | The Best Man, Who's Next; The First Husband |
+| Stromgarde Keep | a barred gate, and somebody saying "Halt" | The Raised Hand | The Garrison of One; The Stone King of Arathor |
+| The Widow's Lair | a silk curtain | The Wedding, a ring with a stone in it | The Twelfth Suitor; The First Husband |
 | The Plume's Throat | the rock pops | The Hiccup, five bubbles and each one's bigger | The Geyser Under the Ridge; The Next Eruption |
 | The Black Ordu | a burnt gate, kicked down from the inside | The Burned Herd, a horseshoe | The Grey Mare, Still Smoking; The One They Were All Following |
 | Stratholme | the shop door | The Toy Shop, a jack-in-the-box | The Doll Nobody Collected; The Toymaker's Masterpiece |
@@ -59,7 +59,7 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Drover's Boot | a plug of wool | The Other Sock | The Needle, Who Gave Up; The Smell, All Grown Up |
 | Scarlet Monastery: Armory | the door to the top shelf | The Empty Helm, a great helm from the front | The Squire of the Vault; The Armor That Wears Them |
 | The Slipways | a plate in the deck | The Anchor That Went Up | The Shipwright Who Struck Her Off; The Ship They Never Launched |
-| Maraudon: The Wicked Grotto | the end of a barrel | The Last Vintage, a bunch of grapes | The Treader, Purple to the Knees; What the Wine Remembers |
+| Maraudon: The Wicked Grotto | the end of a barrel | The Last Vintage, a bunch of grapes | The Keeper of the Cellar; What the Wine Remembers |
 | The Cabinet of Stars | the moon's drawer | The Night Off, a crescent with a star in its arms | The Understudy Moon; The Side That Nobody Sees |
 | The Mother Vein | a wall that says 'Don't Knock' | The Other Miner, a pick | The Canary, Still Singing; The One Digging the Other Way |
 | The Exclusion Zone | a door that isn't on the plans | The Fourth Reactor, the sign on its own door | The Night Shift, Clocking On; Half a Life |
@@ -69,7 +69,7 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Clutch | the sixth egg | Sunny Side, a frying pan | The Short-Order Cook; What Would Have Been the Fifth |
 | Jaedenar | a circle in red | The One They Got Wrong, a summoning star with six points | The Apprentice Who Drew It; The One Who Came Instead |
 | The Marrow Shaft | a bone that's been picked clean | The Wishbone | The Gnawer Who Won't Let Go; The Wish, Nearly Yours |
-| Stratholme: Service Entrance | a key under the mat | The Latchkey | The Lodger, Home Late; The Landlady of Stratholme |
+| Stratholme: Service Entrance | a key under the mat | The Latchkey | The Lodger on the Stair; The Landlady of Stratholme |
 | Grom's Rest | the hole that the axe made | Where It Landed, an axe in the ground | The One Who Can't Lift It; The Blow That's Still Falling |
 | The First Cup | the lip of the cup | The Last Drop, and its ripple | The Toastmaster, Glass Raised; The Last Drop, Hanging On |
 | The Sleeping Cat | the tuft that she's been lying on | The Ball of Wool | The Kitten She Was; The Knot, Pulled Tight |

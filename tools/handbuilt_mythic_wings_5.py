@@ -23,7 +23,7 @@ import math
 from tools.cave_kit import lobes, poly, rect, room
 from tools.handbuilt_mythic_wings_4 import _arc, _line
 
-SOCK, HELM, ANCHOR, GRAPE = "The Drover's Boot: The Other Sock", "Scarlet Monastery: The Relic Vault", "The Admiralty Yards: The Condemned Slip", "Maraudon: The Last Vintage"
+SOCK, HELM, ANCHOR, GRAPE = "The Drover's Boot: The Other Sock", "Scarlet Monastery: The Relic Vault", "The Admiralty Yards: The Condemned Slip", "Maraudon: The Satyr Cellars"
 MOON, PICK, FOURTH, VIGIL = "The Cabinet of Stars: The Night Off", "The Mother Vein: The Far Workings", "The Exclusion Zone: The Fourth Reactor", "Hearthglen: The Vigil"
 FLOORS = (SOCK, HELM, ANCHOR, GRAPE, MOON, PICK, FOURTH, VIGIL)
 OUTSIDE = {
@@ -37,14 +37,14 @@ OUTSIDE = {
     "Hearthglen": ("Hearthglen", (118, 6), (118, 11)),
 }
 SLUG = {SOCK: "sock", HELM: "helm", ANCHOR: "anchor", GRAPE: "grape", MOON: "moon", PICK: "pick", FOURTH: "fourth", VIGIL: "vigil"}
-SIZE = {SOCK: (150, 176), HELM: (156, 174), ANCHOR: (156, 178), GRAPE: (150, 176), MOON: (170, 166), PICK: (168, 172), FOURTH: (166, 166), VIGIL: (140, 178)}
-DOOR = {SOCK: (104, 3), HELM: (78, 173), ANCHOR: (30, 177), GRAPE: (75, 175), MOON: (112, 165), PICK: (26, 171), FOURTH: (83, 165), VIGIL: (70, 177)}
-START = {SOCK: (104, 11), HELM: (78, 165), ANCHOR: (30, 169), GRAPE: (75, 167), MOON: (112, 157), PICK: (26, 163), FOURTH: (83, 157), VIGIL: (70, 169)}
+SIZE = {SOCK: (150, 176), HELM: (156, 174), ANCHOR: (156, 178), GRAPE: (170, 168), MOON: (170, 166), PICK: (168, 172), FOURTH: (166, 166), VIGIL: (140, 178)}
+DOOR = {SOCK: (104, 3), HELM: (78, 173), ANCHOR: (30, 177), GRAPE: (28, 167), MOON: (112, 165), PICK: (26, 171), FOURTH: (83, 165), VIGIL: (70, 177)}
+START = {SOCK: (104, 11), HELM: (78, 165), ANCHOR: (30, 169), GRAPE: (28, 159), MOON: (112, 157), PICK: (26, 163), FOURTH: (83, 157), VIGIL: (70, 169)}
 DESC = {
     SOCK: "It's wool, and it's warm, and it's grey, and it goes down a long way. Every stitch is as wide as a road. About halfway along, somebody's started mending a hole in blue, and then they've stopped, and the needle's still in it.",
     HELM: "It's a vault under the Armory, with a red carpet down the middle. There's a suit of plate on a stand on either side of you, and there's another one, and another. They've all got a small brass plate with a man's name on it. The last stand's empty, and the plate's been left blank.",
     ANCHOR: "It's the fourth slip, and it isn't on the Admiralty's plan. There's a ship on it. She's very nearly finished, and she's beautiful, and she's got forty years of dust on her. There's bunting still up along the rail. The chocks have been knocked out, and she hasn't moved.",
-    GRAPE: "It's sweet, and it's purple, and it's much too warm. The walls are round, and they give when you lean on them. You feel very well all of a sudden. You think that you'll have a sit-down.",
+    GRAPE: "It's a cellar, and it goes a long way back. There are three long vaults with casks up to the roof on both sides, and the casks are breathing. It smells very sweet. You can hear your own name being said, quite low, from the inside of one of them, in a voice that you know.",
     MOON: "It's silver on this side of the line, and on the other side there's nothing at all. There's a stool, and there's a mirror with bulbs round it, and there's a card propped up on it that says, 'You'll be fine! Just hang there.'",
     PICK: "You tap on the wall, for a joke, with one knuckle. You do it three times. There's a pause, and then it comes back, three times, and it's a good deal closer than you'd like.",
     FOURTH: "It's humming, and so are your teeth. There's a sign on the wall that's got three on it, and somebody's put the '3' in a box, and they've written 'plus one' next to it, very small.",
@@ -106,13 +106,12 @@ def build(ring, grid, each):
     balls = {"The Dregs": (75, 154, 17, 14), "The Press": (75, 124, 19, 16), "The West Grape": (43, 108, 18, 16), "The East Grape": (107, 108, 18, 16), "The Middle Grape": (75, 92, 19, 16), "The Far West Grape": (30, 76, 17, 15), "The Far East Grape": (120, 76, 17, 15), "The Top Grape": (75, 60, 19, 16)}
     P[GRAPE] = dict(
         seed=1754,
-        rooms={**{n: room(lobes((x, y, rx, ry)), "grape", edge=gr) for n, (x, y, rx, ry) in balls.items()}, **{f"_shine{i}": room(lobes((x - 6, y - 5, 5, 4)), "shine", **_bare) for i, (x, y, _a, _b) in enumerate(balls.values())},
-               "The Leaf": room(poly((75, 40), (96, 44), (100, 34), (122, 34), (112, 22), (122, 8), (100, 12), (92, 4), (80, 16), (75, 6), (68, 18), (54, 8), (52, 20), (34, 20), (46, 32), (40, 42), (60, 40)), "leaf", edge=[("mg_reed_bed", 3)])},
-        links=[([(75, 158), (75, 170)], 13, "stem"), ([(75, 150), (75, 128)], 11, "stem"), ([(68, 118), (50, 110)], 11, "stem"), ([(82, 118), (100, 110)], 11, "stem"), ([(75, 112), (75, 96)], 9, "stem"), ([(48, 102), (66, 94)], 11, "stem"), ([(102, 102), (84, 94)], 11, "stem"), ([(40, 98), (32, 84)], 9, "stem"), ([(110, 98), (118, 84)], 9, "stem"), ([(75, 86), (75, 28)], 13, "stem")],
-        pools=[(43, 112, 6, 4, 0), (107, 112, 6, 4, 0)], water=(PL + "black_pond", .7, PL + "black_pond", .55), solid_pools=0.8,
-        floors={"grape": (NA + "mu_wine_grass", .62), "shine": (DM + "carpet_w", .72), "stem": (FE + "loam_roots", .9), "leaf": (FE + "lush_grass", .8)}, walls={"wall": (FE + "loam_roots", .34)}, glows=[("grape", (190, 110, 255), 2.4, .16), ("shine", (230, 190, 255), 2.0, .2)],
-        bosses=[(75, 139, "The Treader, Purple to the Knees"), (75, 28, "What the Wine Remembers")], final="What the Wine Remembers",
-        dressing=[*each(4, ("ip_barrel_stack", 62, 128), ("ip_barrel_stack", 88, 128), ("ip_barrel_stack", 62, 66))], bits=[], chests=[(24, 72), (126, 72), (48, 16)],
+        rooms={"The Sweating Door": room(lobes((28, 150, 11, 9)), "stone", edge=[]), "The First Vault": room(rect(18, 34, 40, 126, 4), "stone", edge=[]), "The Second Vault": room(rect(62, 34, 84, 140, 4), "stone", edge=[]), "The Third Vault": room(rect(106, 34, 128, 126, 4), "stone", edge=[]), "The Cistern": room(lobes((146, 84, 14, 22)), "lees", edge=[]), "The Deep Cask": room(lobes((117, 18, 26, 11), (96, 20, 12, 9)), "lees", edge=[])},
+        links=[([(28, 150), (28, 162)], 11, "stone"), ([(28, 148), (28, 120)], 9, "stone"), ([(32, 42), (70, 42)], 9, "stone"), ([(76, 132), (112, 118)], 9, "stone"), ([(122, 84), (140, 84)], 9, "lees"), ([(117, 44), (117, 22)], 13, "lees")],
+        pools=[(148, 84, 7, 11, 0)], water=(DW + "black_pond", .5, DW + "black_pond", .4), solid_pools=0.7,
+        floors={"stone": (FE + "marble_moss", .55), "lees": (CS + "violet_flagstones", .55)}, walls={"wall": (DW + "rock_wall", .34)}, glows=[("lees", (210, 130, 230), 2.6, .16)],
+        bosses=[(28, 134, "The Keeper of the Cellar"), (114, 22, "What the Wine Remembers")], final="What the Wine Remembers",
+        dressing=[*grid("ip_keg_rack", 4, (22, 36), (50, 66, 82, 98)), *grid("ip_barrel_stack", 4, (66, 80), (56, 74, 92, 110)), *grid("ip_keg_rack", 4, (110, 124), (52, 68, 100)), *each(4, ("satyr_throne", 118, 12), ("orc_brazier", 100, 16), ("orc_brazier", 136, 16)), *each(5, ("fe_vine_tangle", 72, 38), ("fe_vine_tangle", 140, 66))], bits=[], chests=[(24, 40), (72, 134), (148, 100)],
     )
     # ============================================================================================ THE NIGHT OFF
     mo = [("cs_lens_telescope", 4), ("ip_chair", 3), ("cs_crystal_lantern", 4)]
@@ -165,7 +164,7 @@ def build(ring, grid, each):
 TR, LI, WM = "Thread, Coming Loose", "Lump of Lint", "Woolly Moth, Very Full"
 GA, RU, ST = "Severed Gauntlet", "Blood-Rust", "Hollow Crusader"
 RI, SG, BA = "Loose Hull Plate", "Clockwork Gull", "Pressed Shipwright"
-FF, VI, CK = "Fruit Fly, Enormous", "Vine With a Thirst", "Satyr Who Won't Go Home"
+FF, VI, CK = "Cellar Fly", "Strangling Vine", "Wine-Mad Satyr"
 ML, DK, SB = "Moonlighter", "Bit of the Dark", "Star on Its Break"
 KN, DU, HE = "Knocker in the Wall", "Dust That Coughs", "Lamp-Helmet, Nobody Under It"
 HZ, GE, CO = "Man in the Yellow Suit", "Ticking Box", "Puddle That Glows"
@@ -174,7 +173,7 @@ TRASH = {
     SOCK: [(104, 24, (LI, TR, LI, WM)), (104, 86, (TR, WM, TR, LI)), (98, 104, (WM, WM, LI, TR)), (104, 116, (LI, LI, TR, WM)), (92, 134, (TR, LI, WM, TR)), (62, 126, (WM, TR, LI, TR)), (58, 148, (LI, WM, WM, TR, LI))],
     HELM: [(78, 160, (GA, ST, GA, RU)), (64, 114, (ST, GA, RU, GA)), (94, 112, (RU, RU, ST, GA)), (24, 102, (RU, GA, RU, ST)), (132, 102, (ST, ST, GA, RU)), (78, 78, (GA, RU, ST, GA)), (56, 40, (ST, GA, RU, ST, GA))],
     ANCHOR: [(30, 160, (BA, RI, BA, SG)), (30, 114, (RI, BA, SG, BA)), (76, 114, (SG, RI, BA, RI)), (108, 116, (BA, BA, RI, SG)), (138, 116, (RI, SG, RI, BA)), (74, 74, (SG, BA, RI, BA)), (108, 66, (BA, RI, SG, RI, BA))],
-    GRAPE: [(75, 154, (FF, FF, VI, FF)), (43, 104, (VI, CK, FF, FF)), (107, 104, (CK, VI, FF, VI)), (75, 94, (CK, CK, FF, VI)), (30, 78, (VI, VI, FF, CK)), (120, 78, (FF, CK, VI, FF)), (75, 62, (CK, VI, CK, FF, VI))],
+    GRAPE: [(28, 150, (FF, FF, VI, FF)), (28, 92, (VI, CK, FF, FF)), (28, 54, (CK, VI, FF, VI)), (72, 62, (CK, CK, FF, VI)), (74, 108, (VI, VI, FF, CK)), (117, 96, (FF, CK, VI, FF)), (117, 58, (CK, VI, CK, FF, VI))],
     MOON: [(104, 142, (ML, SB, ML, DK)), (76, 140, (DK, ML, SB, ML)), (50, 122, (SB, SB, DK, ML)), (40, 50, (DK, DK, ML, SB)), (72, 28, (ML, SB, DK, SB)), (104, 24, (SB, ML, DK, DK)), (28, 66, (DK, DK, SB, ML, DK))],
     PICK: [(28, 158, (DU, HE, DU, KN)), (62, 112, (KN, DU, HE, DU)), (28, 74, (HE, HE, KN, DU)), (98, 124, (KN, KN, DU, HE)), (134, 118, (DU, KN, HE, KN)), (82, 74, (HE, DU, KN, DU)), (132, 54, (KN, HE, HE, DU, KN))],
     FOURTH: [(83, 148, (GE, HZ, CO, GE)), (66, 132, (HZ, HZ, GE, CO)), (100, 132, (CO, CO, HZ, GE)), (44, 54, (GE, CO, HZ, GE)), (34, 44, (HZ, GE, CO, HZ)), (122, 54, (CO, HZ, GE, CO)), (132, 44, (GE, HZ, HZ, CO, GE))],

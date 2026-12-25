@@ -3,7 +3,7 @@ The third eight mythic wings' sixteen bosses (tools/handbuilt_mythic_wings_3.py,
 (combat/encounters/mythic_wings.py): only ever met on a mythic run, four mechanics on a wing's first and three phases on its last, and no two in a wing ask for the same pair.
 
   The Garrison of One         Who Goes There (interrupt him); Barricade, a row (brace); Password, a doom (curse); Changing of the Guard (kill them)
-  The Hand That Held          Comes Down Flat (all brace); Closes on You (burst them free); from 65%, it won't budge: every blow's answered (stop hitting it); from 30%, it's bringing the roof down.
+  The Stone King of Arathor          Comes Down Flat (all brace); Closes on You (burst them free); from 65%, it won't budge: every blow's answered (stop hitting it); from 30%, it's bringing the roof down.
                               Pins and Needles slows the healer (disease)
   The Best Man                One More Toast gives him his health back (interrupt him); Something in the Punch, stacks on the back row (cure the poison); Wrong Bride sends spells back (hold them);
                               Trips Over the Train takes a next turn (be braced)
@@ -33,22 +33,22 @@ class TheGarrison(WingBoss):
     MECHS = [_cast("Who Goes There", school="physical"), _row("Tips the Barricade", first=2), _doom("What's the Password", first=5), _summon("Changing of the Guard", "Soldier Who Never Heard", first=4)]
 
 
-@boss("The Hand That Held")
+@boss("The Stone King of Arathor")
 class TheHand(LastOne):
-    PHASE_LINES = ("It turns over, and it puts itself between you and the door.", "The ceiling's coming down, and it's letting it.")
-    MECHS = [_soak("Comes Down Flat"), _remove("Closes on You", first=4), _slow("Pins and Needles", dispel="disease", first=5), _wall("Won't Budge", phase=2, first=2), _wild("Bringing the Roof Down")]
+    PHASE_LINES = ("He gets up off one knee. He's between you and the way out.", "The ceiling's coming down, and it's letting it.")
+    MECHS = [_soak("Comes Down Flat"), _remove("Closes on You", first=4), _slow("Cold as the Undercroft", dispel="disease", first=5), _wall("Won't Budge", phase=2, first=2), _wild("Bringing the Roof Down")]
 
 
 # ================================================================ THE WEDDING
-@boss("The Best Man, Who's Next")
+@boss("The Twelfth Suitor")
 class TheBestMan(WingBoss):
-    MECHS = [_again("One More Toast", first=5), _stack("Something in the Punch", school="nature", dispel="poison", answer="cure it (poison)"), _reflect("Points at Somebody Else", first=4), _steal("Trips Over the Train")]
+    MECHS = [_again("Swears to Her Again", first=5), _stack("Drop of Her Venom", school="nature", dispel="poison", answer="cure it (poison)"), _reflect("Take Him Instead", first=4), _steal("Pushes You Into the Silk")]
 
 
 @boss("The First Husband")
 class TheFirstHusband(LastOne):
-    PHASE_LINES = ("The band starts up again, and everybody gets down off the ceiling to dance.", "He's looking at the door.")
-    MECHS = [_blow("You May Now Kiss"), _remove("Tangled in the Veil", school="nature", first=4), _spread("Bitten", dispel="poison", first=5), _summon("Everybody Dance", "Bridesmaid, Eight Legs", phase=2), _wild("Running for the Door")]
+    PHASE_LINES = ("There's a rustling, all the way along the gallery. They're coming down the walls.", "He's looking past you, at the way out. He's very nearly brave enough.")
+    MECHS = [_blow("Both Fangs"), _remove("Wound in Silk", school="nature", first=4), _spread("Bitten", dispel="poison", first=5), _summon("Down the Walls", "Veil-Spinner", phase=2), _wild("This Time He'll Go")]
 
 
 # ================================================================ THE HICCUP
