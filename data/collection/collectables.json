@@ -6868,21 +6868,22 @@
     },
     {
       "id": "form_cs_canopy_squirrel",
-      "name": "Charm of the Giant Canopy Squirrel",
+      "name": "Charm of the Squirrel With a Grudge",
       "kind": "form",
       "price": 60000,
       "rarity": "common",
-      "blurb": "Walk the map as a Giant Canopy Squirrel.",
+      "blurb": "Walk the map as a Squirrel With a Grudge.",
       "effect": {
         "form_id": "form_cs_canopy_squirrel",
-        "form_name": "Giant Canopy Squirrel",
+        "form_name": "Squirrel With a Grudge",
         "sprite": "assets/creatures/cs_canopy_squirrel.png",
         "worn_by": [
           "Giant Canopy Squirrel",
+          "Squirrel With a Grudge",
           "The Squirrel, Who's Forgotten Where"
         ]
       },
-      "icon_id": "col_charm_giant",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_cs_canopy_squirrel",
       "needs_art": false
     },
@@ -6996,7 +6997,8 @@
         "form_name": "Garden Clockwork Owl",
         "sprite": "assets/creatures/cs_clockwork_owl.png",
         "worn_by": [
-          "Garden Clockwork Owl"
+          "Garden Clockwork Owl",
+          "The Cuckoo Who's Never Been Let Out"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -7804,7 +7806,8 @@
         "form_name": "Goldleaf Sprite",
         "sprite": "assets/creatures/cs_goldleaf_sprite.png",
         "worn_by": [
-          "Goldleaf Sprite"
+          "Goldleaf Sprite",
+          "The Fairy Off the Top of the Tree"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -7868,7 +7871,8 @@
         "worn_by": [
           "Heartwood Beetle",
           "Resin Borer",
-          "Splinterqueen"
+          "Splinterqueen",
+          "Weevil in Residence"
         ]
       },
       "icon_id": "col_charm_insect",
@@ -8148,21 +8152,22 @@
     },
     {
       "id": "form_cs_meadow_hare",
-      "name": "Charm of the Chalk Hare",
+      "name": "Charm of the Dust Bunny",
       "kind": "form",
-      "price": 580000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Chalk Hare.",
+      "price": 80000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Dust Bunny.",
       "effect": {
         "form_id": "form_cs_meadow_hare",
-        "form_name": "Chalk Hare",
+        "form_name": "Dust Bunny",
         "sprite": "assets/creatures/cs_meadow_hare.png",
         "worn_by": [
           "Chalk Hare",
+          "Dust Bunny",
           "The Rabbit, Who Remembers"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_elemental",
       "art": "col_form_cs_meadow_hare",
       "needs_art": false
     },
@@ -8425,6 +8430,7 @@
           "Blot With Your Initials",
           "Fine Collector",
           "Soldier Made of Toast",
+          "The Joke That Nobody Got",
           "Waking Page Golem",
           "What Nobody Came Back For"
         ]
@@ -8534,21 +8540,22 @@
     },
     {
       "id": "form_cs_quillwing",
-      "name": "Charm of the Apology Slip",
+      "name": "Charm of the Paper Hat, Torn",
       "kind": "form",
-      "price": 1670000,
-      "rarity": "rare",
-      "blurb": "Walk the map as an Apology Slip.",
+      "price": 50000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Paper Hat, Torn.",
       "effect": {
         "form_id": "form_cs_quillwing",
-        "form_name": "Apology Slip",
+        "form_name": "Paper Hat, Torn",
         "sprite": "assets/creatures/cs_quillwing.png",
         "worn_by": [
           "Apology Slip",
+          "Paper Hat, Torn",
           "Postage Stamp, Peeling"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_beast",
       "art": "col_form_cs_quillwing",
       "needs_art": false
     },
@@ -9560,6 +9567,7 @@
         "sprite": "assets/creatures/cs_spark_imp.png",
         "worn_by": [
           "Said It in Anger",
+          "Snap That Didn't Go Off",
           "Spark Imp"
         ]
       },
@@ -9896,17 +9904,18 @@
     },
     {
       "id": "form_cs_thorn_bramble",
-      "name": "Charm of the Rose Wall",
+      "name": "Charm of the Hairball, Nearly Up",
       "kind": "form",
-      "price": 2850000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Rose Wall.",
+      "price": 50000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Hairball, Nearly Up.",
       "effect": {
         "form_id": "form_cs_thorn_bramble",
-        "form_name": "Rose Wall",
+        "form_name": "Hairball, Nearly Up",
         "sprite": "assets/creatures/cs_thorn_bramble.png",
         "worn_by": [
           "Conservatory Thorn",
+          "Hairball, Nearly Up",
           "Maze Bramble",
           "Rose Wall"
         ]
@@ -10249,6 +10258,7 @@
           "Mat Moth",
           "Moth From the Good Coat",
           "Moth Who's Nearly There",
+          "Moth at the Candle",
           "Wither Moth"
         ]
       },
@@ -14706,6 +14716,7 @@
         "form_name": "Warpwood Crusher",
         "sprite": "assets/creatures/dm_warpwood_crusher.png",
         "worn_by": [
+          "The Nutcracker, Off Duty",
           "Warpwood Crusher"
         ]
       },
@@ -16017,16 +16028,17 @@
     },
     {
       "id": "form_elemental_fire_1",
-      "name": "Charm of the Seam Elemental",
+      "name": "Charm of the Ember That Hopped Out",
       "kind": "form",
-      "price": 2080000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Seam Elemental.",
+      "price": 70000,
+      "rarity": "common",
+      "blurb": "Walk the map as an Ember That Hopped Out.",
       "effect": {
         "form_id": "form_elemental_fire_1",
-        "form_name": "Seam Elemental",
+        "form_name": "Ember That Hopped Out",
         "sprite": "assets/creatures/elemental_fire_1.png",
         "worn_by": [
+          "Ember That Hopped Out",
           "Grassfire Elemental",
           "Plume Cinder",
           "Seam Elemental",
@@ -16038,7 +16050,7 @@
           "Ventborn Flame Spirit"
         ]
       },
-      "icon_id": "col_charm_drowned",
+      "icon_id": "col_charm_elemental",
       "art": "col_form_elemental_fire_1",
       "needs_art": false
     },
@@ -21927,6 +21939,7 @@
           "Lattice Sentry",
           "Lattice-Grown",
           "Latticeborn",
+          "Loose Snowflake",
           "Stack-Grown Reader"
         ]
       },
@@ -24786,14 +24799,14 @@
     },
     {
       "id": "form_noble_armoured",
-      "name": "Charm of the Lady Anacondra",
+      "name": "Charm of the Tin Soldier, Wound Up",
       "kind": "form",
-      "price": 80000,
+      "price": 20000,
       "rarity": "common",
-      "blurb": "Walk the map as a Lady Anacondra.",
+      "blurb": "Walk the map as a Tin Soldier, Wound Up.",
       "effect": {
         "form_id": "form_noble_armoured",
-        "form_name": "Lady Anacondra",
+        "form_name": "Tin Soldier, Wound Up",
         "sprite": "assets/creatures/noble_armoured.png",
         "worn_by": [
           "Baron Aliden Perenolde",
@@ -24808,10 +24821,11 @@
           "Lord Nightmare",
           "Lord Pythas",
           "Lord Serpentis",
-          "The Man Who Was Late to Dinner"
+          "The Man Who Was Late to Dinner",
+          "Tin Soldier, Wound Up"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_humanoid",
       "art": "col_form_noble_armoured",
       "needs_art": false
     },
@@ -26467,7 +26481,8 @@
         "worn_by": [
           "Breach Hulk",
           "Gnashmother",
-          "The Breach-Gnawer"
+          "The Breach-Gnawer",
+          "The Mouse She Dreams About"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -27684,6 +27699,7 @@
           "Grave Rat",
           "Grotto Rat",
           "Mouse of the House",
+          "Mouse, Only Dreamed",
           "Plagued Rat",
           "Queen Thistlewing",
           "Sand Skitterling",
@@ -27716,6 +27732,7 @@
           "Grandfather Rat",
           "Hulk Rat",
           "Marsh Skimmer",
+          "Mouse With a List",
           "Old Mudfather",
           "Pen-Chewer",
           "Storm Petrel Swarm",
@@ -27914,6 +27931,7 @@
         "worn_by": [
           "Boom That Came Back",
           "Hollow Echo",
+          "Purr That's Got Loose",
           "The Other You",
           "The Word for It"
         ]
@@ -34220,17 +34238,18 @@
     },
     {
       "id": "form_sk_gust_sprite",
-      "name": "Charm of the Bellringer Sprite",
+      "name": "Charm of the Draft Through the Crack",
       "kind": "form",
-      "price": 1450000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Bellringer Sprite.",
+      "price": 30000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Draft Through the Crack.",
       "effect": {
         "form_id": "form_sk_gust_sprite",
-        "form_name": "Bellringer Sprite",
+        "form_name": "Draft Through the Crack",
         "sprite": "assets/creatures/sk_gust_sprite.png",
         "worn_by": [
           "Bellringer Sprite",
+          "Draft Through the Crack",
           "Gallery Wind-Spirit",
           "Greenwatch Sprite"
         ]
@@ -35053,6 +35072,7 @@
           "Redscrub Scavenger",
           "Summit Tarantula",
           "Tar-Web Spinner",
+          "The Spider in the Clock",
           "Venomfang Skitterer",
           "Vexa the Tunnel-Queen",
           "Weaver Skitter"
@@ -36014,6 +36034,7 @@
           "Bark Beetle",
           "Cinder Beetle",
           "Coal-Mire Crawler",
+          "Flea, On the Hop",
           "Heartrot Borer",
           "Old Weevil, Who's Nearly Through",
           "Weevil, Well Fed"
@@ -36065,6 +36086,7 @@
           "Gnawheart",
           "Grandmother Mite",
           "Heartrot Drone",
+          "The Flea Who Runs the Place",
           "The Thousand-Leg"
         ]
       },
@@ -36401,16 +36423,17 @@
     },
     {
       "id": "form_st_pumice_golem",
-      "name": "Charm of the Crumb, Getting Ideas",
+      "name": "Charm of the Bit of Shell",
       "kind": "form",
-      "price": 330000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Crumb, Getting Ideas.",
+      "price": 30000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Bit of Shell.",
       "effect": {
         "form_id": "form_st_pumice_golem",
-        "form_name": "Crumb, Getting Ideas",
+        "form_name": "Bit of Shell",
         "sprite": "assets/creatures/st_pumice_golem.png",
         "worn_by": [
+          "Bit of Shell",
           "Crumb, Getting Ideas",
           "Pumice Golem",
           "Pumice Shard",
@@ -36418,7 +36441,7 @@
           "Waking Earthen"
         ]
       },
-      "icon_id": "col_charm_giant",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_st_pumice_golem",
       "needs_art": false
     },
@@ -40478,7 +40501,8 @@
         "form_name": "Old Mother Thistle",
         "sprite": "assets/creatures/um_old_mother_thistle.png",
         "worn_by": [
-          "Old Mother Thistle"
+          "Old Mother Thistle",
+          "The Burr She Can't Reach"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -40601,6 +40625,7 @@
         "form_name": "The Tolling Bell",
         "sprite": "assets/creatures/um_tolling_bell.png",
         "worn_by": [
+          "The Bell She Lost",
           "The Bell Under the Harbor",
           "The Clapper",
           "The Tolling Bell"
@@ -41473,23 +41498,24 @@
     },
     {
       "id": "form_vy_war_bird",
-      "name": "Charm of the Runaway War-Bird",
+      "name": "Charm of the Robin Off a Card",
       "kind": "form",
-      "price": 820000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Runaway War-Bird.",
+      "price": 40000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Robin Off a Card.",
       "effect": {
         "form_id": "form_vy_war_bird",
-        "form_name": "Runaway War-Bird",
+        "form_name": "Robin Off a Card",
         "sprite": "assets/creatures/vy_war_bird.png",
         "worn_by": [
           "Brood War-Bird",
           "Camp War-Bird",
+          "Robin Off a Card",
           "Runaway War-Bird",
           "The Thunder-Mother"
         ]
       },
-      "icon_id": "col_charm_bird",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_vy_war_bird",
       "needs_art": false
     },
@@ -43143,14 +43169,14 @@
     },
     {
       "id": "form_yeti_1",
-      "name": "Charm of the Rimefist Yeti",
+      "name": "Charm of the Snowman With Ideas",
       "kind": "form",
-      "price": 370000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Rimefist Yeti.",
+      "price": 40000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Snowman With Ideas.",
       "effect": {
         "form_id": "form_yeti_1",
-        "form_name": "Rimefist Yeti",
+        "form_name": "Snowman With Ideas",
         "sprite": "assets/creatures/yeti_1.png",
         "worn_by": [
           "Glacier Yeti",
@@ -43158,10 +43184,11 @@
           "Ice Thistle Ravager",
           "Ice Thistle Yeti",
           "Icefall Yeti",
-          "Rimefist Yeti"
+          "Rimefist Yeti",
+          "Snowman With Ideas"
         ]
       },
-      "icon_id": "col_charm_giant",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_yeti_1",
       "needs_art": false
     },
@@ -43183,7 +43210,8 @@
           "Mountain Yeti",
           "Old Hrimhorn",
           "Old Meltmaw",
-          "Old Shatterhide"
+          "Old Shatterhide",
+          "The Snowman Who Ate the Carrot"
         ]
       },
       "icon_id": "col_charm_giant",

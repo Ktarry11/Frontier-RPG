@@ -91,6 +91,13 @@ ZONES = {
                ("Ashenvale East", (102, 132), (102, 135), "cave_entrances/ent_exit_wishing_well", (6, 6), "The Falling Star", (43, 180)),
                ("The Penny", (110, 12), (110, 19), "", (1, 1), "The Falling Star", (203, 28))],
         biome="mythical_forest", backgrounds={"The Penny": "mossy_forest", "The Falling Star": "mg_the_full", "The Dandelion": "mg_empty_glade", "The Bucket": "cb_cistern_grotto", "The Birthday": "cb_lenswold"}, effects="WISHING_WELL"),
+    # somebody's mantelpiece, at a quarter to twelve (docs/snow_globe_brief.md)
+    "The Snow Globe": dict(
+        open={"The Snow Globe": "handbuilt_home_snow_globe", "The Mantelpiece": "handbuilt_home_mantelpiece"}, deeps="handbuilt_home_snow_globe_deeps", dungeon=("The Sleeping Cat",),
+        doors=[("Durotar", (76, 64), (76, 67), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Snow Globe", (30, 95)),
+               ("Western Tirisfal", (66, 48), (66, 51), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Snow Globe", (178, 95)),
+               ("The Snow Globe", (104, 204), (104, 196), "", (1, 1), "The Mantelpiece", (64, 42))],
+        biome="mythical_forest", backgrounds={"The Snow Globe": "ws_spruce_snowfield", "The Mantelpiece": "cv_lodge", "The Sleeping Cat": "cv_lodge", "The Walnut": "st_heartwood", "The Cracker": "cb_athenaeum_academy"}, effects={"The Snow Globe": "SNOW_GLOBE", "The Mantelpiece": "MANTELPIECE"}),
 }
 
 

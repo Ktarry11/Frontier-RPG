@@ -8617,6 +8617,39 @@
       "won": "The last one in the line's Auntie No. She stands there for so long that somebody goes to get her a chair. She holds the penny up to her mouth, and she whispers something to it, and she lets go.\n\nThere's a plink. She looks at all of them. \"Well,\" she says. \"I've said yes.\"",
       "objective": "wsh_a_turn_each"
     },
+    "sgl_strike_twelve": {
+      "zone": "The Mantelpiece",
+      "at": [
+        112,
+        44
+      ],
+      "radius": 5,
+      "level": 10,
+      "waves": [
+        [
+          "Dust Bunny",
+          "Dust Bunny",
+          "Dust Bunny"
+        ],
+        [
+          "Tin Soldier, Wound Up",
+          "Tin Soldier, Wound Up"
+        ],
+        [
+          "Mouse With a List",
+          "Mouse With a List",
+          "Dust Bunny"
+        ]
+      ],
+      "where": "the foot of the clock",
+      "intro": "Tock gets both hands on the key. It's as long as she is. \"It'll make a bit of a noise,\" she says, \"and they won't like it.\" The clock gives a great big click, and all along the shelf, things look up.",
+      "between": [
+        "The long hand moves. You feel it in your feet. There's something small and grey coming out from behind the clock, and there's a lot of it.",
+        "She's hanging off the key. \"Two more minutes!\" You can hear marching."
+      ],
+      "won": "It strikes twelve. It goes right through you, and it goes right through the house, and there are twelve of them, and they take their time.\n\nThen there's a creak, from a very long way up, and it's a chair. Somebody enormous clears his throat. \"Is it really?\" says a voice. \"Good heavens, so it is.\"",
+      "objective": "sgl_strike_twelve"
+    },
     "cb_wa_point_raid": {
       "zone": "West Azshara",
       "at": [

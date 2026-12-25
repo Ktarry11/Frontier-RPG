@@ -657,6 +657,8 @@ HEROIC_ONLY = {
                                            "Anybody can have a drink from it. You've only got to put a bit back.", "gear_epic_cup_on_a_chain"),
     "The Big One, Listening": ("hb_second_to_last_note", "Second to Last Note", "ranged", "weapon", "wand", "frost",
                                "You point it, and everybody leans in.", "gear_epic_second_to_last_note"),
+    "The Burr She Can't Reach": ("hb_collar_with_your_name_on_it", "Collar With Your Name on It", "neck", "armor", None, "feral",
+                                 "It's got a bell on it, and the bell doesn't ring. She's seen to that.", "gear_epic_collar_with_your_name_on_it"),
     "The Wish With No Penny": ("hb_a_penny_of_your_own", "A Penny of Your Own", "main_hand", "weapon", "mace_1h", "high_healer",
                                "It grants wishes. You do have to hit somebody with it quite hard.", "gear_epic_a_penny_of_your_own"),
     "The Front Tree, Holding On": ("hb_branch_hed_have_given_you", "Branch He'd Have Given You", "main_hand", "weapon", "staff", "caster_crit",

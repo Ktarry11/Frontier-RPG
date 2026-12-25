@@ -25932,6 +25932,46 @@
    ],
    "how": "prop"
   },
+  "hat_youve_got_to_wear": {
+   "name": "Hat You've Got to Wear",
+   "slot": "head",
+   "item_level": 10,
+   "rarity": "uncommon",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 6
+   },
+   "secondary_stats": {},
+   "armor_value": 25,
+   "required_level": 7,
+   "sell_price": 190,
+   "flavor_text": "It doesn't suit anybody, and you can't take it off until after the pudding.",
+   "identity": "healer",
+   "icon_id": "gear_inv_helmet_02",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:mana",
+    "It's the Rules",
+    null
+   ],
+   "zone": "The Cracker",
+   "place": "The Middle of It",
+   "x": 121,
+   "y": 22,
+   "scene": "It's folded up flat, in the middle of the star, and it's your size. It's always your size.",
+   "asked": [
+    "The Middle of It",
+    "hat~star",
+    "uncommon"
+   ],
+   "how": "place"
+  },
   "plank_walkers_consolation_prize": {
    "name": "Plank Walker's Consolation Prize",
    "slot": "main_hand",
@@ -40851,6 +40891,307 @@
    ],
    "how": "place"
   },
+  "tin_helmet_one_dent": {
+   "name": "Tin Helmet, One Dent",
+   "slot": "head",
+   "item_level": 10,
+   "rarity": "uncommon",
+   "armor_type": "mail",
+   "weapon_type": null,
+   "stat_template": "agi_int_hybrid",
+   "primary_stats": {
+    "agility": 6
+   },
+   "secondary_stats": {},
+   "armor_value": 33,
+   "required_level": 7,
+   "sell_price": 190,
+   "flavor_text": "He's had a marble bounced off it. He never moved.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_helmet_19",
+   "mix": {
+    "agility": 0.36,
+    "intellect": 0.2,
+    "stamina": 0.18,
+    "attack_power": 0.26
+   },
+   "does": [
+    "kill:mend",
+    "Nobody's to Go Past the Clock",
+    null
+   ],
+   "zone": "The Mantelpiece",
+   "place": "Quarter To",
+   "x": 111,
+   "y": 51,
+   "scene": "It's on the bench, and it's been polished, and there's a duster folded up inside of it.",
+   "asked": [
+    "Quarter To",
+    "tent~drawers~candelabra~barrel~bench",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "second_hand": {
+   "name": "Second Hand",
+   "slot": "main_hand",
+   "item_level": 12,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "sword_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 3,
+    "stamina": 2
+   },
+   "secondary_stats": {
+    "attack_power": 8
+   },
+   "armor_value": 0,
+   "required_level": 9,
+   "sell_price": 460,
+   "flavor_text": "It's as long as you are, and it never quite stops.",
+   "identity": "strength",
+   "icon_id": "gear_inv_sword_01",
+   "weapon_damage_min": 28,
+   "weapon_damage_max": 38,
+   "attack_speed": 2.6,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.34
+   },
+   "does": [
+    "swing:strike",
+    "There You Are, My Lad",
+    "arcane"
+   ],
+   "zone": "The Mantelpiece",
+   "place": "The Clock",
+   "x": 96,
+   "y": 13,
+   "scene": "It's come off, and it's leaning by the bottom of the clock, still ticking round after nothing.",
+   "asked": [
+    "The Clock",
+    "drawers~chair",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "slipper_with_a_hole_in_it": {
+   "name": "Slipper With a Hole in It",
+   "slot": "feet",
+   "item_level": 10,
+   "rarity": "uncommon",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 5
+   },
+   "secondary_stats": {},
+   "armor_value": 8,
+   "required_level": 7,
+   "sell_price": 190,
+   "flavor_text": "She'd said that she'd darn it. It's got the needle in.",
+   "identity": "healer",
+   "icon_id": "gear_inv_boots_plate_04",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:mend",
+    "It's the Left One",
+    null
+   ],
+   "zone": "The Mantelpiece",
+   "place": "The West Pillar",
+   "x": 42,
+   "y": 110,
+   "scene": "It's as big as a boat. You take the small one, that was tucked in the toe, for luck.",
+   "asked": [
+    "The West Pillar",
+    "woodpile~crates~barrel",
+    "uncommon"
+   ],
+   "how": "place"
+  },
+  "key_in_the_middle_of_your_back": {
+   "name": "Key in the Middle of Your Back",
+   "slot": "trinket",
+   "item_level": 12,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 2
+   },
+   "secondary_stats": {
+    "attack_power": 9
+   },
+   "armor_value": 0,
+   "required_level": 9,
+   "sell_price": 460,
+   "flavor_text": "You didn't know that you'd got one, did you?",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_talisman_05",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:stat",
+    "Give It a Couple of Turns",
+    "strength"
+   ],
+   "zone": "The Mantelpiece",
+   "place": "The East Pillar",
+   "x": 170,
+   "y": 75,
+   "scene": "It's lying in a row, with eleven others, and it's the only one that's still going round.",
+   "asked": [
+    "The East Pillar",
+    "crates~candelabra",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "poker_childs_size": {
+   "name": "Poker, Child's Size",
+   "slot": "main_hand",
+   "item_level": 12,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "agi_int_hybrid",
+   "primary_stats": {
+    "agility": 3,
+    "intellect": 2
+   },
+   "secondary_stats": {
+    "attack_power": 8
+   },
+   "armor_value": 0,
+   "required_level": 9,
+   "sell_price": 460,
+   "flavor_text": "It's brass, and there's an owl on the end.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_spear_01",
+   "weapon_damage_min": 38,
+   "weapon_damage_max": 51,
+   "attack_speed": 3.2,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.36,
+    "intellect": 0.2,
+    "stamina": 0.18,
+    "attack_power": 0.26
+   },
+   "does": [
+    "swing:strike",
+    "Stand Well Back",
+    "fire"
+   ],
+   "zone": "The Mantelpiece",
+   "place": "The Hearth",
+   "x": 27,
+   "y": 153,
+   "scene": "It's in the ashes, next to a toasting fork. Somebody'd made the pair, and then there'd only been need of the one.",
+   "asked": [
+    "The Hearth",
+    "woodpile~candelabra~barrel~crates",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "ball_of_wool_mostly_unwound": {
+   "name": "Ball of Wool, Mostly Unwound",
+   "slot": "off_hand",
+   "item_level": 10,
+   "rarity": "uncommon",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 6
+   },
+   "secondary_stats": {},
+   "armor_value": 0,
+   "required_level": 7,
+   "sell_price": 190,
+   "flavor_text": "It goes under the chair, and round the leg of the table, and it comes back.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_4",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:share",
+    "It Was Going to Be a Jumper",
+    null
+   ],
+   "zone": "The Mantelpiece",
+   "place": "The Rug",
+   "x": 81,
+   "y": 179,
+   "scene": "It's between her paws. You pull, and it comes, and one of her eyes opens about an inch.",
+   "asked": [
+    "The Rug",
+    "coil~barrel",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "photograph_of_the_two_of_them": {
+   "name": "Photograph of the Two of Them",
+   "slot": "neck",
+   "item_level": 12,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 3
+   },
+   "secondary_stats": {
+    "spell_power": 6
+   },
+   "armor_value": 0,
+   "required_level": 9,
+   "sell_price": 460,
+   "flavor_text": "She's laughing at something, and he's looking at her.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.5
+   },
+   "does": [
+    "spell:stat",
+    "Outside the Church",
+    "intellect"
+   ],
+   "zone": "The Mantelpiece",
+   "place": "The Shelf",
+   "x": 158,
+   "y": 47,
+   "scene": "It's fallen down behind the crates. You stand it up again. Then you see that there's a very small one, on a chain, hung over the corner.",
+   "asked": [
+    "The Shelf",
+    "pine~drawers~crates~chair",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "organist_with_no_lungs": {
    "name": "Organist With No Lungs",
    "slot": "off_hand",
@@ -48863,6 +49204,90 @@
    ],
    "how": "place"
   },
+  "warm_patch": {
+   "name": "Warm Patch",
+   "slot": "chest",
+   "item_level": 12,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 8,
+    "agility": 3
+   },
+   "secondary_stats": {},
+   "armor_value": 58,
+   "required_level": 9,
+   "sell_price": 460,
+   "flavor_text": "It never goes cold.",
+   "identity": "bear",
+   "icon_id": "gear_inv_chest_leather_02",
+   "mix": {
+    "stamina": 0.68,
+    "agility": 0.32
+   },
+   "does": [
+    "hit:mend",
+    "Where They Used to Put Their Hands",
+    null
+   ],
+   "zone": "The Sleeping Cat",
+   "place": "The Back",
+   "x": 136,
+   "y": 120,
+   "scene": "It's right in the middle of her back. You lie down on it, only for a minute, and when you get up you've brought it with you.",
+   "asked": [
+    "The Back",
+    "fur",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "whisker_that_shed_finished_with": {
+   "name": "Whisker That She'd Finished With",
+   "slot": "ranged",
+   "item_level": 11,
+   "rarity": "uncommon",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 5
+   },
+   "secondary_stats": {},
+   "armor_value": 0,
+   "required_level": 8,
+   "sell_price": 229,
+   "flavor_text": "You mustn't ever pull one out. You've got to be given it.",
+   "identity": "caster",
+   "icon_id": "gear_inv_wand_03",
+   "weapon_damage_min": 17,
+   "weapon_damage_max": 23,
+   "attack_speed": 1.6,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.5
+   },
+   "does": [
+    "cast:strike",
+    "It's Lucky",
+    "nature"
+   ],
+   "zone": "The Sleeping Cat",
+   "place": "The Head",
+   "x": 54,
+   "y": 105,
+   "scene": "It's on the rug of her cheek, all by itself, and she's put her chin down so that you could reach.",
+   "asked": [
+    "The Head",
+    "fur",
+    "uncommon"
+   ],
+   "how": "place"
+  },
   "giants_alarm_clock": {
    "name": "Giant's Alarm Clock",
    "slot": "trinket",
@@ -48949,6 +49374,296 @@
    "asked": [
     "The Torn Anchor",
     "anchor~chain~coil",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "scarf_eleven_feet_long": {
+   "name": "Scarf, Eleven Feet Long",
+   "slot": "back",
+   "item_level": 8,
+   "rarity": "uncommon",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 3
+   },
+   "secondary_stats": {},
+   "armor_value": 6,
+   "required_level": 5,
+   "sell_price": 121,
+   "flavor_text": "Somebody's gran couldn't stop.",
+   "identity": "bear",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "stamina": 0.68,
+    "agility": 0.32
+   },
+   "does": [
+    "hit:mend",
+    "It Goes Round Twice",
+    null
+   ],
+   "zone": "The Snow Globe",
+   "place": "Little Flurry",
+   "x": 92,
+   "y": 105,
+   "scene": "It's been wound round the lamp post, to keep it warm.",
+   "asked": [
+    "Little Flurry",
+    "sledge~bench~post~barrel~cabin~fire",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "hatchet_for_a_very_small_tree": {
+   "name": "Hatchet for a Very Small Tree",
+   "slot": "main_hand",
+   "item_level": 8,
+   "rarity": "uncommon",
+   "armor_type": null,
+   "weapon_type": "axe_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 5
+   },
+   "secondary_stats": {},
+   "armor_value": 0,
+   "required_level": 5,
+   "sell_price": 121,
+   "flavor_text": "It's only ever been used on the one kind of tree.",
+   "identity": "strength",
+   "icon_id": "gear_inv_axe_02",
+   "weapon_damage_min": 16,
+   "weapon_damage_max": 22,
+   "attack_speed": 2.7,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.34
+   },
+   "does": [
+    "crit:strike",
+    "It Smells of the Day Before",
+    "frost"
+   ],
+   "zone": "The Snow Globe",
+   "place": "The Pines",
+   "x": 53,
+   "y": 78,
+   "scene": "It's stuck in a log, with a bit of red wool tied on, so that somebody could find it again.",
+   "asked": [
+    "The Pines",
+    "woodpile~pine~boulder",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "sledge_you_can_hold_in_front_of_you": {
+   "name": "Sledge You Can Hold in Front of You",
+   "slot": "off_hand",
+   "item_level": 10,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 6
+   },
+   "secondary_stats": {},
+   "armor_value": 102,
+   "required_level": 7,
+   "sell_price": 320,
+   "flavor_text": "You steer with your face.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 11,
+   "mix": {
+    "stamina": 0.72,
+    "strength": 0.28
+   },
+   "does": [
+    "block:strike",
+    "No Brakes",
+    "frost"
+   ],
+   "zone": "The Snow Globe",
+   "place": "The Hill",
+   "x": 143,
+   "y": 67,
+   "scene": "It's at the top of the hill, pointing down, and it's shaking a bit. It wants to go.",
+   "asked": [
+    "The Hill",
+    "sledge~cabin~boulder",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "two_mittens_on_a_string": {
+   "name": "Two Mittens on a String",
+   "slot": "hands",
+   "item_level": 8,
+   "rarity": "uncommon",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 4
+   },
+   "secondary_stats": {},
+   "armor_value": 6,
+   "required_level": 5,
+   "sell_price": 121,
+   "flavor_text": "It's so that you can't lose the one without the other.",
+   "identity": "caster",
+   "icon_id": "gear_inv_gauntlets_24",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.5
+   },
+   "does": [
+    "cast:mana",
+    "Through Both Sleeves",
+    null
+   ],
+   "zone": "The Snow Globe",
+   "place": "The Pond",
+   "x": 60,
+   "y": 124,
+   "scene": "They're frozen to the ice, palms down, side by side. Somebody'd been looking in.",
+   "asked": [
+    "The Pond",
+    "rowboat~hole~boulder~cabin",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "boot_from_the_bottom_of_the_drift": {
+   "name": "Boot From the Bottom of the Drift",
+   "slot": "feet",
+   "item_level": 8,
+   "rarity": "uncommon",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 4
+   },
+   "secondary_stats": {},
+   "armor_value": 13,
+   "required_level": 5,
+   "sell_price": 121,
+   "flavor_text": "There's nobody in it. You've checked, and you've checked twice.",
+   "identity": "agility",
+   "icon_id": "gear_inv_boots_plate_05",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "dodge:mend",
+    "Mind the Step",
+    null
+   ],
+   "zone": "The Snow Globe",
+   "place": "The Deep Drifts",
+   "x": 141,
+   "y": 123,
+   "scene": "It's the wrong way up, in the snow, and it's the only thing sticking out for a good way round.",
+   "asked": [
+    "The Deep Drifts",
+    "boulder~pine",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "penknife_with_two_names_on_it": {
+   "name": "Penknife With Two Names on It",
+   "slot": "main_hand",
+   "item_level": 10,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 7
+   },
+   "secondary_stats": {},
+   "armor_value": 0,
+   "required_level": 7,
+   "sell_price": 320,
+   "flavor_text": "It's worn thin, and it's had a new handle, and it could still cut you a church.",
+   "identity": "agility",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 25,
+   "weapon_damage_max": 34,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "swing:stat",
+    "For Edith",
+    "haste"
+   ],
+   "zone": "The Snow Globe",
+   "place": "The Stand",
+   "x": 40,
+   "y": 199,
+   "scene": "It's down the back of the brass plate. It must've been there since the day that he finished.",
+   "asked": [
+    "The Stand",
+    "signpost~plate~pine",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "star_they_put_up_instead": {
+   "name": "Star They Put Up Instead",
+   "slot": "trinket",
+   "item_level": 10,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 6
+   },
+   "secondary_stats": {},
+   "armor_value": 0,
+   "required_level": 7,
+   "sell_price": 320,
+   "flavor_text": "It's tin, and somebody's gone round every point of it with a file, so that it wouldn't catch.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_07",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:ward",
+    "A Star Doesn't Mind",
+    null
+   ],
+   "zone": "The Snow Globe",
+   "place": "The Top of the Glass",
+   "x": 83,
+   "y": 29,
+   "scene": "It's floating against the top of the glass, very gently, going 'tink'.",
+   "asked": [
+    "The Top of the Glass",
+    "boulder~signpost~pine",
     "rare"
    ],
    "how": "prop"
@@ -54745,6 +55460,46 @@
    "asked": [
     "The Fallen Bastion",
     "tower~bombard~banner",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "very_small_coat": {
+   "name": "Very Small Coat",
+   "slot": "shoulder",
+   "item_level": 8,
+   "rarity": "uncommon",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 5
+   },
+   "secondary_stats": {},
+   "armor_value": 8,
+   "required_level": 5,
+   "sell_price": 121,
+   "flavor_text": "There's a name in the collar, and it's only got the one letter. It's 'e'.",
+   "identity": "caster",
+   "icon_id": "gear_inv_shoulder_28",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.5
+   },
+   "does": [
+    "spell:slow",
+    "Third Peg Along",
+    null
+   ],
+   "zone": "The Walnut",
+   "place": "The Shell",
+   "x": 91,
+   "y": 39,
+   "scene": "It's hanging on a peg by itself. There's a note pinned to it, and it says 'GROWN OUT OF'.",
+   "asked": [
+    "The Shell",
+    "drawers~chair",
     "uncommon"
    ],
    "how": "prop"

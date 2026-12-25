@@ -9,6 +9,7 @@
     "The Postmaster General": "hb_hat_with_nobody_in_it",
     "Old Mother Tarn, Who Wants It Back": "hb_cup_on_a_chain",
     "The Big One, Listening": "hb_second_to_last_note",
+    "The Burr She Can't Reach": "hb_collar_with_your_name_on_it",
     "The Wish With No Penny": "hb_a_penny_of_your_own",
     "The Front Tree, Holding On": "hb_branch_hed_have_given_you",
     "The Long Shadow, Getting Up": "hb_needle_for_a_very_large_coat",
@@ -7049,6 +7050,30 @@
       "attack_speed": 2.0,
       "block_value": 0,
       "heroic_only": "The Big One, Listening",
+      "bound": true
+    },
+    "hb_collar_with_your_name_on_it": {
+      "name": "Collar With Your Name on It",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 11,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 35
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It's got a bell on it, and the bell doesn't ring. She's seen to that.",
+      "identity": "feral",
+      "icon_id": "gear_epic_collar_with_your_name_on_it",
+      "heroic_only": "The Burr She Can't Reach",
       "bound": true
     },
     "hb_a_penny_of_your_own": {

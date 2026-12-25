@@ -18396,6 +18396,158 @@
           }
         }
       }
+    },
+    "The Snow Globe": {
+      "name": "The Snow Globe",
+      "open_zone": {
+        "name": "The Snow Globe",
+        "creatures": {
+          "Loose Snowflake": 4,
+          "Robin Off a Card": 3,
+          "Squirrel With a Grudge": 3
+        }
+      },
+      "subzones": {
+        "Little Flurry": {
+          "name": "Little Flurry",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Stand": {
+          "name": "The Stand",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Pines": {
+          "name": "The Pines",
+          "creatures": {
+            "Robin Off a Card": 6,
+            "Squirrel With a Grudge": 4
+          }
+        },
+        "The Hill": {
+          "name": "The Hill",
+          "creatures": {
+            "Snowman With Ideas": 6,
+            "Loose Snowflake": 3,
+            "The Snowman Who Ate the Carrot": 0
+          }
+        },
+        "The Pond": {
+          "name": "The Pond",
+          "creatures": {
+            "Squirrel With a Grudge": 5,
+            "Loose Snowflake": 4
+          }
+        },
+        "The Deep Drifts": {
+          "name": "The Deep Drifts",
+          "creatures": {
+            "Draft Through the Crack": 7,
+            "Snowman With Ideas": 3
+          }
+        },
+        "The Top of the Glass": {
+          "name": "The Top of the Glass",
+          "creatures": {
+            "Loose Snowflake": 6,
+            "Robin Off a Card": 3,
+            "The Fairy Off the Top of the Tree": 0
+          }
+        }
+      },
+      "caves": {
+        "The Walnut": {
+          "name": "The Walnut",
+          "creatures": {
+            "Bit of Shell": 4,
+            "Weevil in Residence": 4,
+            "The Nutcracker, Off Duty": 0
+          }
+        }
+      }
+    },
+    "The Mantelpiece": {
+      "name": "The Mantelpiece",
+      "open_zone": {
+        "name": "The Mantelpiece",
+        "creatures": {
+          "Dust Bunny": 5,
+          "Moth at the Candle": 3
+        }
+      },
+      "subzones": {
+        "Quarter To": {
+          "name": "Quarter To",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Clock": {
+          "name": "The Clock",
+          "creatures": {
+            "Mouse With a List": 6,
+            "The Spider in the Clock": 0
+          }
+        },
+        "The West Pillar": {
+          "name": "The West Pillar",
+          "creatures": {
+            "Dust Bunny": 5,
+            "Mouse With a List": 4
+          }
+        },
+        "The East Pillar": {
+          "name": "The East Pillar",
+          "creatures": {
+            "Tin Soldier, Wound Up": 7,
+            "Dust Bunny": 2
+          }
+        },
+        "The Hearth": {
+          "name": "The Hearth",
+          "creatures": {
+            "Ember That Hopped Out": 8,
+            "Dust Bunny": 2
+          }
+        },
+        "The Rug": {
+          "name": "The Rug",
+          "creatures": {
+            "Dust Bunny": 5
+          }
+        },
+        "The Shelf": {
+          "name": "The Shelf",
+          "creatures": {
+            "Moth at the Candle": 6,
+            "Dust Bunny": 4,
+            "The Cuckoo Who's Never Been Let Out": 0
+          }
+        }
+      },
+      "caves": {
+        "The Sleeping Cat": {
+          "name": "The Sleeping Cat",
+          "creatures": {
+            "Flea, On the Hop": 4,
+            "Hairball, Nearly Up": 4,
+            "Mouse, Only Dreamed": 4,
+            "Purr That's Got Loose": 4,
+            "The Bell She Lost": 0,
+            "The Burr She Can't Reach": 0,
+            "The Flea Who Runs the Place": 0,
+            "The Mouse She Dreams About": 0
+          }
+        },
+        "The Cracker": {
+          "name": "The Cracker",
+          "creatures": {
+            "Paper Hat, Torn": 4,
+            "Snap That Didn't Go Off": 4,
+            "The Joke That Nobody Got": 0
+          }
+        }
+      }
     }
   }
 }
