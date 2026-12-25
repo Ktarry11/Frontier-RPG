@@ -1,0 +1,3235 @@
+{
+  "quests": [
+    {
+      "quest_id": "hin_one_more",
+      "title": "One More Than Yesterday",
+      "giver_npc_id": "hin_bothy",
+      "zone": "hinterlands_west",
+      "level_min": 48,
+      "level_max": 50,
+      "description": "You'll have seen it if you came over the top. It's off to the east, there's a mountain with a stair up the side of it. I'm a man who likes to keep a log, so I count the steps. I do it with the glasses, first thing, when it's clear. It was eight thousand, nine hundred and ninety-five yesterday. I've counted it three times this morning, and I've got one more than that, and I always have. It's every day. Nobody's ever seen anybody up there with a trowel. Now, I'm sixty-one, and my eyes water. Would you take the glasses, and count it for me from three places? You'd go to the lakeside, then the old ruin, and then the ridge over by the lodge road. If you get the same as me all three times, then I'm not going daft.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "hinterlands_west",
+          "label": "Count the steps from the lakeside, then the old ruin, then the lodge road",
+          "spots": [
+            {
+              "x": 74,
+              "y": 116,
+              "text": "You rest your elbows on a log, and you count. You lose your place at four thousand, and you start again. It's eight thousand, nine hundred and ninety-six.",
+              "r": 3
+            },
+            {
+              "x": 112,
+              "y": 98,
+              "text": "It's nearer from here. You can see that the bottom ones are green, and the top ones are nearly white. It's eight thousand, nine hundred and ninety-six.",
+              "r": 3
+            },
+            {
+              "x": 158,
+              "y": 66,
+              "text": "There's some cloud on it now, and you've got to wait. It's eight thousand, nine hundred and ninety-six. There's a bit of dust blowing off the last one, and there isn't any wind.",
+              "r": 3
+            }
+          ],
+          "wrong": "Angus wants it done in order: the lakeside, then the old ruin, then the ridge by the lodge road."
+        }
+      ],
+      "accept_text": "It's easiest if you do it in hundreds, and move a pebble from one pocket to the other. If you sneeze, you've got to go back to the start.",
+      "turn_in_text": "The same as me! Oh, thank God for that.\n\nNo, hold on. That's worse, isn't it?\n\nIt'll be nine thousand by the end of the week. I don't like a round number. There's a wee lass up at the dwarves' gate, Rhona, and she says that the wind stopped on the same night that it started. Go and have a word with her. Take her some soup.",
+      "next_quest_id": "hin_nobodys_flying",
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Bothy-Keeper's Slippers",
+          "slot": "feet",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 44,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "healer",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Bothy-Keeper's Gauntlets",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 141,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_02"
+        },
+        {
+          "name": "Bothy-Keeper's Grips",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 19,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 88,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "mender",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_nobodys_flying",
+      "title": "Nobody's Flying",
+      "giver_npc_id": "hin_gate",
+      "zone": "hinterlands_west",
+      "level_min": 48,
+      "level_max": 50,
+      "description": "He sent soup? He's a good old soul. Set it down there, and don't look at the birds. They're Wildhammer gryphons, they've carried us for two thousand years, and there's been no wind in this valley for three. It's just stopped. You throw up a handful of grass, and it comes straight down again. They can't get off the ground. The clan's shut the gate, for the shame of it. I said that I'd stay out with them. Most of them only want to be let alone, but there's a pack of silvermanes that's worked out what a gryphon is when it can't fly. It's a very big hen. They come up from the lake at night, and I've only got the one axe. Would you even it up for me?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Silvermane Howler",
+          "count": 7,
+          "zone": "hinterlands_west"
+        }
+      ],
+      "accept_text": "They'll come at you in a ring. Pick the one who isn't howling, he's the one who's thinking.",
+      "turn_in_text": "I counted seven of them! They'll have heard that at the lake. Look at them, they've all got their heads up. That's the most interested they've been in a year.\n\nI'll tell you what I saw. I was on the last flight in. We'd the wind behind us, and we came around that mountain, and it was as if somebody had shut a door. We dropped like a stone. I looked back, and there was a light, about four flights up, and it was going *in*.\n\nThere's a mason down in Revantusk who's been at the bottom of that stair with a magnifying glass. You'd better take this to him. It's a bit that landed on us.",
+      "next_quest_id": "hin_a_bit_that_landed",
+      "requires_quests": [
+        "hin_one_more"
+      ],
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Skybrace Handguards",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 212,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Skybrace Greataxe",
+          "slot": "main_hand",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 20,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 51
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 11080,
+          "identity": "strength",
+          "icon_id": "gear_inv_axe_21",
+          "weapon_damage_min": 93,
+          "weapon_damage_max": 126,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Skybrace Mantle",
+          "slot": "shoulder",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "fire_spell_power": 29
+          },
+          "armor_value": 54,
+          "required_level": 48,
+          "sell_price": 7091,
+          "identity": "fire",
+          "icon_id": "gear_inv_shoulder_12"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_a_bit_that_landed",
+      "title": "A Bit That Landed",
+      "giver_npc_id": "hin_gate",
+      "zone": "hinterlands_east",
+      "level_min": 48,
+      "level_max": 50,
+      "description": "I've kept it in my boot. It came down off the top of that stair, the day that we fell. It's got a good square edge on it, and it's as white as milk, and I'm a dwarf. I know stone. There's no stone like that in this mountain. That's from under the sea, that is. Somebody's carried it up. He's called Wilfredo. He's one of your lot that came in with the sky, or he's from the same place as Angus, I never know. He's staying with the trolls, on the beach, down the cliff path. They're the good ones. You take the east road, and you go over the bridge, and you keep going until you've run out of land.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "hinq_stone",
+          "count": 1,
+          "label": "Take the white stone to Wilfredo Quispe, in Revantusk"
+        }
+      ],
+      "accept_text": "Say to the lass on the cliff path that you've come from me. She'll look at your hands. Just let her.",
+      "turn_in_text": "Give it to me, give it to me. Oh, look at you, you beauty. This is reef. You see the little shell?\n\nSo that's where they're getting it. They go down at night into the water, and they bring up one stone.\n\nSit down, sit down. My name's Wilfredo, and I've been here for three years, and I've been so *happy*, and I'm ashamed of it. I've never seen such a wall. Do you want to know what's strange about it? I'll show you. I won't tell you. You tell me.",
+      "next_quest_id": "hin_the_same_hand",
+      "turn_in_npc_id": "hin_mason",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "hinq_stone",
+            "name": "White Stone, Squared",
+            "description": "It's got a very small shell in it, and it smells of somebody's boot.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "hin_nobodys_flying"
+      ],
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Stone-Carrier's Cap",
+          "slot": "head",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 6
+          },
+          "armor_value": 108,
+          "required_level": 48,
+          "sell_price": 7091,
+          "identity": "physical",
+          "icon_id": "gear_inv_helmet_50"
+        },
+        {
+          "name": "Stone-Carrier's Band",
+          "slot": "ring",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "haste": 6
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 5318,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        },
+        {
+          "name": "Stone-Carrier's Coif",
+          "slot": "head",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 173,
+          "required_level": 48,
+          "sell_price": 7091,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_helmet_17"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_the_same_hand",
+      "title": "The Same Hand",
+      "giver_npc_id": "hin_mason",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "I've got nine corners here, that I've knocked off nine steps. I shouldn't have, but they were loose. You pick them up, go on. You put your thumb where he put his thumb. Every mason's got a hand. My father could look at a wall across the street, and he'd say, 'That's Julio, and he'd had a fight with his wife.' So everybody asks me, 'Who's building it?' And the dwarves say that it's nobody, and the trolls won't talk about it, and the Scotsman thinks that it's ghosts. It isn't difficult. You've only got to look at the joints. You tell me. Who's cutting these steps?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "one"
+          ]
+        }
+      ],
+      "accept_text": "Don't look at how good they are. Look at how different they are.",
+      "turn_in_text": "It's one each. It's everybody in this valley who dies, and it's been going on for a thousand years, or it's nearly that. But it used to be slow. It used to be one of theirs, now and again.\n\nThen the sky broke, and there were a great many people. It's been one every night since.\n\nWhat I can't tell you is why. A stone won't tell you why. You go and ask the Elder, and you make him look at you when he says it.",
+      "next_quest_id": "hin_cousins",
+      "requires_quests": [
+        "hin_a_bit_that_landed"
+      ],
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Mason's Eye Sash",
+          "slot": "waist",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 24
+          },
+          "armor_value": 45,
+          "required_level": 49,
+          "sell_price": 5078,
+          "identity": "shadow",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Mason's Eye Helm",
+          "slot": "head",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 265,
+          "required_level": 49,
+          "sell_price": 7386,
+          "identity": "strength",
+          "icon_id": "gear_inv_helmet_39"
+        },
+        {
+          "name": "Mason's Eye Greaves",
+          "slot": "feet",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 144,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_boots_plate_06"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_cousins",
+      "title": "Cousins",
+      "giver_npc_id": "hin_elder",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "He told you. I asked him not to. We don't speak about it, down here, because some of it's ours. My grandfather's on that stair. I know which one he is, it's about a third of the way up, and it's crooked. He always cut crooked. We left so that we wouldn't have to do it. It turns out that when you die here, you do it anyway. The Vilebranch are pleased about it, and they dance every night. Their headhunters have been coming closer to the cliff, and I don't think that they're hunting heads. I think that they're short of steps. Go up there, and push them back from the path. If they're carrying any chips from the stair, then bring them home to me. That's somebody's, every one of them, and I'll see that they go in the sea.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Vilebranch Headhunter",
+          "count": 6,
+          "zone": "hinterlands_east"
+        },
+        {
+          "type": "fetch",
+          "target": "hinq_chip",
+          "count": 4
+        }
+      ],
+      "accept_text": "They're my cousins, some of them. I'm not asking you to be gentle. I'm only telling you.",
+      "turn_in_text": "That's four people. I'll walk them out at low tide.\n\nI'll tell you what my grandmother told me, and she had it from hers. There was somebody at the top, once. It wasn't a stair to nowhere. She'd a seat up there, and you'd go up, and you'd tell her about your troubles, and she'd listen.\n\nThen she went away. Nobody knows where. The priests said that we'd not climbed high enough.\n\nThere's a girl who used to sweep the altar, to the west of here. Her name's Zalani, and she'd learned the words before she ran. She'll know what they've been told.",
+      "next_quest_id": "hin_what_they_were_promised",
+      "requires_quests": [
+        "hin_the_same_hand"
+      ],
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Torntusk Boots",
+          "slot": "feet",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 90,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "agility",
+          "icon_id": "gear_inv_boots_plate_04"
+        },
+        {
+          "name": "Torntusk Sabatons",
+          "slot": "feet",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "block_value": 9,
+            "defense_rating": 5
+          },
+          "armor_value": 216,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_boots_plate_05"
+        },
+        {
+          "name": "Torntusk Leggings",
+          "slot": "legs",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 30,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 65,
+          "required_level": 49,
+          "sell_price": 9233,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_what_they_were_promised",
+      "title": "What They Were Promised",
+      "giver_npc_id": "hin_altar",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "I'd forgotten that anybody knew my name. I'll help you if I can. You mustn't laugh. When you die in this valley, there's a drum, and you go to it, and there's a priestess. She tells you four things, and you say them back. It's cut into the stones, here at the altar. I used to dust them. You've got to hear them in the right order, or it's only words. You'd begin with the head, and you'd go to the tall stone, and then to the one that's fallen over, and you'd end up in front of the altar. It'll sound very kind. That's what I couldn't stand, in the end. It sounds so kind.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "hinterlands_east",
+          "label": "Read the four stones, from the head to the tall stone to the fallen one to the altar",
+          "spots": [
+            {
+              "x": 36,
+              "y": 126,
+              "text": "It's the great stone head, and it's got its eyes shut. It says, 'SHE HAS TURNED HER FACE AWAY.'",
+              "r": 3
+            },
+            {
+              "x": 55,
+              "y": 124,
+              "text": "It's the tall stone, and it's covered in very small hands. It says, 'IT IS BECAUSE YOU ARE TOO FAR DOWN.'",
+              "r": 3
+            },
+            {
+              "x": 40,
+              "y": 131,
+              "text": "It's lying on its side in the ferns. You've got to pull the moss off it. It says, 'BRING ONE STONE, AND SET IT ON THE LAST.'",
+              "r": 3
+            },
+            {
+              "x": 45,
+              "y": 122,
+              "text": "It's in front of the altar, where your knees would go. There are two dips worn into it. It says, 'WHEN IT IS HIGH ENOUGH, SHE WILL LOOK AT YOU AGAIN.'",
+              "r": 3
+            }
+          ],
+          "wrong": "It only makes sense in order. Zalani said to begin with the head, then the tall stone, then the fallen one, and end at the altar."
+        }
+      ],
+      "accept_text": "If you hear a drum while you're reading, then you stop, and you count backward from ten. Then you can go on.",
+      "turn_in_text": "It's all right to cry. Everybody does, on the last one.\n\n'She'll look at you again.' That's all that they want! There are nine thousand people on that stair, and not one of them wants to hurt anybody. They only want somebody to look up from what she's doing.\n\nAnd Hexx tells them that it's a bit higher. She's always told them that it's just a bit higher.\n\nIt's seven landings up to where she stands. Somebody ought to go up there and tell her that it's enough.",
+      "next_quest_id": "hin_nine_thousand",
+      "requires_quests": [
+        "hin_cousins"
+      ],
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Altar-Sweeper's Spear",
+          "slot": "main_hand",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 52,
+            "hit_rating": 13
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 11541,
+          "identity": "physical",
+          "icon_id": "gear_inv_weapon_halberd_04",
+          "weapon_damage_min": 94,
+          "weapon_damage_max": 128,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Altar-Sweeper's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 110,
+          "required_level": 49,
+          "sell_price": 7386,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Altar-Sweeper's Cuffs",
+          "slot": "wrist",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 45,
+          "required_level": 49,
+          "sell_price": 4616,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_nine_thousand",
+      "title": "Nine Thousand Steps",
+      "giver_npc_id": "hin_elder",
+      "zone": "hinterlands_east",
+      "level_min": 50,
+      "level_max": 52,
+      "description": "It'll be nine thousand tonight. I've been counting them too, I just never said. If they get it finished, then I don't know what happens. I don't think that anybody does. But I know who's telling them to do it, and I know who lets them by. I've been an old man on a beach for long enough. There's a toll-keeper on the first landing, Mazj'in. He takes something off everybody who goes up. He had my mother's ring. Then it's past the kennels, and up two flights, and there's Hexx, with her drum. You stop those two, and it'll be the first quiet night on that mountain in a thousand years. I'd go with you. I'd get as far as the first landing, and I'd see my brother there, and I'd pick up a stone.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Toll-Keeper Mazj'in",
+          "count": 1,
+          "zone": "jinthaalor"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Vile Priestess Hexx",
+          "count": 1,
+          "zone": "jinthaalor"
+        }
+      ],
+      "accept_text": "The dead won't look at you, because they're busy. You go around them, and you say excuse me, and you don't take anything out of their hands.",
+      "turn_in_text": "I heard it stop. Jin'zaro heard it too, and he stopped, and there was just the sea. We all stood there. Tanji dropped a plate.\n\nThis is hers. This is the ring. I'd forgotten that it had a fish on it.\n\nThey haven't put the stones down, though, have they? I can see from here. They're still going up. They don't need her to tell them anymore.",
+      "next_quest_id": "hin_the_shut_door",
+      "requires_quests": [
+        "hin_what_they_were_promised"
+      ],
+      "reward_exp": 4082,
+      "reward_gold": 16380,
+      "unique_item_defs": [
+        {
+          "name": "Stair-Climber's Spaulders",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 36
+          },
+          "armor_value": 239,
+          "required_level": 50,
+          "sell_price": 11993,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Stair-Climber's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 359,
+          "required_level": 50,
+          "sell_price": 11993,
+          "identity": "crusader",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Stair-Climber's Cloak",
+          "slot": "back",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "haste": 8
+          },
+          "armor_value": 54,
+          "required_level": 50,
+          "sell_price": 8245,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_misc_cape_16"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hin_the_shut_door",
+      "title": "The Shut Door",
+      "giver_npc_id": "hin_mason",
+      "zone": "hinterlands_east",
+      "level_min": 50,
+      "level_max": 52,
+      "description": "I've been thinking about the mortar. I'm sorry, I know, everybody's upset, and I'm thinking about the mortar. But it's lime, and it wants a week to go off, and they lay another on top of it the next night! You can't do that, because it'd slide. You could only do it if there was no wind at all. There'd have to be not one breath of it. So they've put it somewhere! That's what I think. They've caught the wind, and they've shut it up under the fourth flight, behind the prayer landing, and that's the only thing that's holding that whole stair together. If you let it out then the dwarves will have their birds back. And I think that the top hundred steps are going to have to be very careful.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Wind Under the Stair",
+          "count": 1,
+          "zone": "jinthaalor"
+        }
+      ],
+      "accept_text": "When you open the door, don't be in front of the door.",
+      "turn_in_text": "Did you feel that? Where's my hat gone?\n\nLook at the boats! Look at the *flags*, they've got flags, I never knew that they'd got flags!\n\nLook up there. Over the trees. There's one, and there's two, and that's a whole... oh, look at them go. She'll be crying her eyes out, that girl.\n\nThe stair's still standing, though. I was so sure. I've gone over the numbers. There's something up at the top that's holding it, and it isn't lime.",
+      "next_quest_id": "hin_somebodys_turn",
+      "requires_quests": [
+        "hin_nine_thousand"
+      ],
+      "reward_exp": 4082,
+      "reward_gold": 16380,
+      "unique_item_defs": [
+        {
+          "name": "Wind-Letter's Robe",
+          "slot": "chest",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 41,
+            "haste": 11
+          },
+          "armor_value": 88,
+          "required_level": 50,
+          "sell_price": 14992,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shirt_white_01"
+        },
+        {
+          "name": "Wind-Letter's Girdle",
+          "slot": "waist",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 30,
+            "haste": 8
+          },
+          "armor_value": 196,
+          "required_level": 50,
+          "sell_price": 8245,
+          "identity": "storm",
+          "icon_id": "gear_inv_belt_14"
+        },
+        {
+          "name": "Wind-Letter's Belt",
+          "slot": "waist",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 122,
+          "required_level": 50,
+          "sell_price": 8245,
+          "identity": "feral",
+          "icon_id": "gear_inv_belt_32"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hin_somebodys_turn",
+      "title": "Somebody's Turn",
+      "giver_npc_id": "hin_soup",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "It's my turn for Granny's soup, and I can't go, I've got plate all over the floor and I've cut my foot. Would you take it? She's only over there, by the boats. She'll say that she isn't hungry. You just put it down by her and don't say anything, and she'll eat it. She'll give you some beans to do, and you'd better do them. I don't know how old she is. She was old when my grandmother was my age. She never comes to the dances. She sits with her back to the mountain, every single day, and if anybody ever talks about the stair, then she starts to hum.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "hinq_soup",
+          "count": 1,
+          "label": "Take the soup to Granny Nuhu, by the boats in Revantusk"
+        }
+      ],
+      "accept_text": "Don't let it slop. She'll know who slopped it.",
+      "turn_in_text": "That's Tanji's soup. She's cut her foot, hasn't she? You tell her to put it up on something.\n\nI'm not hungry. Set it down there.\n\nYou've been up that stair. You've got it on your boots. You got up four flights? That's further than most of them. Were they well? Did they look well to you?\n\nNever you mind why I'm asking. You take this bowl.",
+      "next_quest_id": "hin_doing_beans",
+      "turn_in_npc_id": "hin_granny",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "hinq_soup",
+            "name": "Bowl of Tanji's Soup",
+            "description": "It's hot, and it's full right up to the edge.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "hin_the_shut_door"
+      ],
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Soup-Carrier's Waistguard",
+          "slot": "waist",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 216,
+          "required_level": 49,
+          "sell_price": 5078,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Soup-Carrier's Staff",
+          "slot": "main_hand",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 25,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 35,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 11541,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_07",
+          "weapon_damage_min": 38,
+          "weapon_damage_max": 52,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Soup-Carrier's Gloves",
+          "slot": "hands",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "armor_value": 45,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "caster",
+          "icon_id": "gear_inv_gauntlets_13"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_doing_beans",
+      "title": "Doing Beans",
+      "giver_npc_id": "hin_granny",
+      "zone": "hinterlands_east",
+      "level_min": 50,
+      "level_max": 52,
+      "description": "You put your thumb in, and you push, and out they come. You don't have to talk. It's very restful, isn't it, somebody who doesn't talk? I've had a great deal of people talk at me. You've got a question, though. I can see it going around and around in there like a bee in a jar. You want to ask me who I am. Everybody on this beach has wondered about it for four generations, and they're all too well brought up to say so. You go on, then. You've carried my soup. You tell me who I am, and I'll tell you if you've got it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "loa"
+          ]
+        }
+      ],
+      "accept_text": "Take your time. There's a whole sack of them.",
+      "turn_in_text": "I never told these ones. They came down with their boats on their heads, those nineteen, and they were so frightened, and I thought, 'Well, there's some who looked where they were going.' So I sat down here with them. I've been so happy. I've got a stool.\n\nBut I hear them at night. I hear every stone go down. They're doing it for me, and I'm down here doing beans.\n\nThere's something up there in my chair, isn't there? I can feel it, in the back of my neck. If you look at an empty chair for long enough, then something'll come and sit in it.\n\nYou'd better go up and see to that last step. It isn't one of mine. It isn't anybody's.",
+      "next_quest_id": "hin_the_top_step",
+      "requires_quests": [
+        "hin_somebodys_turn"
+      ],
+      "reward_exp": 3140,
+      "reward_gold": 12600,
+      "unique_item_defs": [
+        {
+          "name": "Bean-Sheller's Breeches",
+          "slot": "legs",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12
+          },
+          "secondary_stats": {
+            "attack_power": 29,
+            "haste": 10
+          },
+          "armor_value": 133,
+          "required_level": 50,
+          "sell_price": 9610,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Bean-Sheller's Pendant",
+          "slot": "neck",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 50,
+          "sell_price": 5766,
+          "identity": "physical",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        },
+        {
+          "name": "Bean-Sheller's Legguards",
+          "slot": "legs",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 12,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 212,
+          "required_level": 50,
+          "sell_price": 9610,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_the_top_step",
+      "title": "Step Nine Thousand and One",
+      "giver_npc_id": "hin_granny",
+      "zone": "hinterlands_east",
+      "level_min": 50,
+      "level_max": 52,
+      "description": "It's been one each. It's a good rule, that, and it's fair. It's one stone, and it's yours, and you cut it as best you can. This one's different. It's everybody's hands at once, and nobody's in particular. It's what happens when you want a thing so much that you've forgotten what it was. It'll never let them stop, that one. It'll go on laying itself down in front of them until they've gone right out through the sky. You break that, and they'll have a minute. It'll only be a minute, when there's nothing in front of them to put a foot on. It's all that you need, really, for somebody to turn around.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Step Nine Thousand and One",
+          "count": 1,
+          "zone": "jinthaalor"
+        }
+      ],
+      "accept_text": "Mind the edge. I used to say that to everybody, and it's still good advice.",
+      "turn_in_text": "I felt that in my hip.\n\nThey've all stopped. They're just stood there on the stair, in the dark, with their stones in their arms. They don't know what to do.\n\nThat's my fault, that is. I ought to have said something on the way down. I said 'Good morning', but I ought to have stopped, and taken hold of somebody's face.\n\nNow, the mason's got an idea, and I've got one too, and they're not the same. You'd better hear the both of them.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hin_doing_beans"
+      ],
+      "reward_exp": 4082,
+      "reward_gold": 16380,
+      "unique_item_defs": [
+        {
+          "name": "Last Step's Hood",
+          "slot": "head",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 27,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 74,
+          "required_level": 50,
+          "sell_price": 11993,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_helmet_35"
+        },
+        {
+          "name": "Last Step's Legplates",
+          "slot": "legs",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 26,
+            "strength": 16
+          },
+          "secondary_stats": {
+            "parry_rating": 12
+          },
+          "armor_value": 425,
+          "required_level": 50,
+          "sell_price": 14992,
+          "identity": "warden",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Last Step's Wristguards",
+          "slot": "wrist",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "hit_rating": 9
+          },
+          "armor_value": 196,
+          "required_level": 50,
+          "sell_price": 7496,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hin_the_long_way_up",
+      "title": "The Long Way Up",
+      "giver_npc_id": "hin_granny",
+      "zone": "hinterlands_east",
+      "level_min": 50,
+      "level_max": 52,
+      "description": "I'm going to go back up. I'm not going to stay there, I've got soup on Thursday. But there are nine thousand people on that stair, and they were promised that somebody'd look at them, and I think that I'd better go and do it. I'll do one at a time. I'll do every one. It might take me a while, with my hip. You can leave the stair where it is. It's good and wide, and it gets the sun. You could grow beans on that. It's only that some of the living ones won't like it. Hexx's lot have been told all their lives what I look like, and it's not like this. Would you stand at the bottom for me, and see that nobody comes up behind me with an axe?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "hin_the_long_way_up",
+          "count": 1,
+          "label": "Stand at the foot of the stair at Jintha'Alor while Granny Nuhu goes up"
+        }
+      ],
+      "accept_text": "It's this, or it's Wilfredo's way, and it can't be both. You carry the bowl.",
+      "turn_in_text": "I got to the four hundredth before I had to come down for my supper. I'll do some more tomorrow.\n\nThere was a man there who'd been carrying the same stone for six hundred years, because he didn't think that it was good enough. I said, 'Let me see it.' It was a lovely stone. He'd put a fish on it.\n\nThey put them down when I've looked at them. Then they come and sit by me for a bit, and then they aren't there.\n\nThe Elder's brought me a better stool. He can't look at me. He keeps on calling me 'ma'am'. I've given him a bowl of beans to do.",
+      "next_quest_id": "hin_somebody_waved",
+      "requires_quests": [
+        "hin_the_top_step"
+      ],
+      "excludes_quests": [
+        "hin_take_out_the_first_one"
+      ],
+      "reward_exp": 3140,
+      "reward_gold": 12600,
+      "unique_item_defs": [
+        {
+          "name": "Long Way's Bracers",
+          "slot": "wrist",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 92,
+          "required_level": 50,
+          "sell_price": 4805,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Long Way's Vambraces",
+          "slot": "wrist",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 221,
+          "required_level": 50,
+          "sell_price": 4805,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_bracer_06"
+        },
+        {
+          "name": "Long Way's Slippers",
+          "slot": "feet",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "fire_spell_power": 25
+          },
+          "armor_value": 46,
+          "required_level": 50,
+          "sell_price": 6246,
+          "identity": "fire",
+          "icon_id": "gear_inv_boots_plate_04"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_take_out_the_first_one",
+      "title": "Take Out the First One",
+      "giver_npc_id": "hin_mason",
+      "zone": "hinterlands_east",
+      "level_min": 50,
+      "level_max": 52,
+      "description": "She's nine hundred years old, and she's got a bad hip! Nobody's sending her up nine thousand steps. I'm a mason. I know how you take down a wall. You don't knock it down, that's for idiots. You find the first stone that went in, and you take it out, and you say thank you to it. Then you take the next one. They came down here for the stone, so they can come down for this. Every one of them will come and get his own, and he'll bring it down to the beach, past her stool. She can look at him then, and she needn't get up. I've found it. I've found the first step! It's at the bottom, under four feet of moss. The Vilebranch have gone mad, though, they're all around the foot of it, with their headhunters and their drummers. Clear me a space, and I'll bring my crowbar.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Vilebranch Headhunter",
+          "count": 5,
+          "zone": "hinterlands_east"
+        },
+        {
+          "type": "kill",
+          "target": "Vilebranch Soul-Drummer",
+          "count": 3,
+          "zone": "hinterlands_east"
+        }
+      ],
+      "accept_text": "It's this, or it's Nuhu's way. We can't take it down if she's sat on it.",
+      "turn_in_text": "It came out like a tooth. It was perfect. Whoever he was, he was the best mason who's ever lived, and I've got to tell you, I kissed it.\n\nThey're coming down. There's a line of them, all the way up. Each one's got his own stone on his shoulder, and he walks down the path, and he goes past her, and she looks up from her beans, and she says his name. She knows all of their names.\n\nThen they walk on into the sea, and they put it back.\n\nIt'll take twenty-five years. I've done the sums. I'll be sixty-six. I can't think of anywhere that I'd rather be.",
+      "next_quest_id": "hin_somebody_waved",
+      "requires_quests": [
+        "hin_the_top_step"
+      ],
+      "excludes_quests": [
+        "hin_the_long_way_up"
+      ],
+      "reward_exp": 3140,
+      "reward_gold": 12600,
+      "unique_item_defs": [
+        {
+          "name": "First Stone's Greatsword",
+          "slot": "main_hand",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 21
+          },
+          "secondary_stats": {
+            "attack_power": 56,
+            "haste": 18
+          },
+          "armor_value": 0,
+          "required_level": 50,
+          "sell_price": 12012,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_sword_04",
+          "weapon_damage_min": 96,
+          "weapon_damage_max": 130,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "First Stone's Jerkin",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 30,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 133,
+          "required_level": 50,
+          "sell_price": 9610,
+          "identity": "mender",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "First Stone's Mantle",
+          "slot": "shoulder",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 30
+          },
+          "armor_value": 56,
+          "required_level": 50,
+          "sell_price": 7688,
+          "identity": "shadow",
+          "icon_id": "gear_inv_shoulder_15"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_somebody_waved",
+      "title": "Something to Finish",
+      "giver_npc_id": "hin_elder",
+      "zone": "hinterlands_east",
+      "level_min": 50,
+      "level_max": 52,
+      "description": "There's one of them who won't put hers down. I've sat with her. She's my aunt, or she's something like it. When we went, that night, with the boats, her husband and her boy came with us, and she stood there on the third landing, and she waved. She stayed behind so that somebody'd be there to say that we'd gone fishing. It got us a day's start. They caught her. She's been carrying that stone about ever since, because it's got a name on it, and it isn't hers. It's her boy's. She wants to know if he got away. He did, and he's an old man now, and he mends nets in Orgrimmar. He's called Zun'jari. He never knew what she'd stayed for. Would you take it to him? She's let me have it. She says that you've got a good face.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "hinq_boystone",
+          "count": 1,
+          "label": "Take the stone with his name on it to Zun'jari the Net-Mender, in Orgrimmar"
+        }
+      ],
+      "accept_text": "He's in the city somewhere, with a lot of string. Tell him that it was a Tuesday, and that the tide was right.",
+      "turn_in_text": "I don't want any nets today, I've got plenty of... Where did you get that?\n\nThat's my name on it.\n\nThat's my name as she used to spell it. She couldn't spell. She always put the tail on the wrong way around.\n\nShe stayed so that we'd... I've been angry with her for sixty years. I told my own children that she'd picked the stair over me.\n\nI'm going to shut the shop. No, leave the string. I'm going home, I'm going to go and stand where she can see me. Is she still stood on the landing? I'm going to *wave*.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "hin_stone",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "hinq_boystone",
+            "name": "Stone With a Boy's Name on It",
+            "description": "It's been carried for sixty years, and it's as smooth as an egg.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "hin_the_long_way_up",
+        "hin_take_out_the_first_one"
+      ],
+      "reward_exp": 3140,
+      "reward_gold": 12600,
+      "unique_item_defs": [
+        {
+          "name": "Net-Mender's Hauberk",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 9,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 212,
+          "required_level": 50,
+          "sell_price": 9610,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_chest_chain_09"
+        },
+        {
+          "name": "Net-Mender's Breastplate",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 319,
+          "required_level": 50,
+          "sell_price": 9610,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_plate07"
+        },
+        {
+          "name": "Net-Mender's Band",
+          "slot": "ring",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 6
+          },
+          "armor_value": 0,
+          "required_level": 50,
+          "sell_price": 5766,
+          "identity": "assassin",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_feathers",
+      "title": "Never Been Anywhere",
+      "giver_npc_id": "hin_gate",
+      "zone": "hinterlands_west",
+      "level_min": 48,
+      "level_max": 50,
+      "description": "There's a whole brood that hatched after the wind went. They're three years old, and they've never been off the grass. They don't know what the big feathers are for. They've started to pull them out, because they get in the way when they're running. It breaks your heart. And they've gone wild, the ones by the shut gate, they'll go for you if you look at them wrong. I want to keep the feathers. If the wind ever does come back, then I'll have to show them. I'll have to hold one up, and I'll say, 'This is you.' Would you get me some off the wild gryphons? They'll not hand them over. Try not to hurt them more than you've got to, but I'll warn you, they've got a kick like a mule.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "hinq_primary",
+          "count": 5
+        }
+      ],
+      "accept_text": "They run in a straight line, with their eyes shut. You step to the side, and you'll be fine.",
+      "turn_in_text": "Look at the length of that! There's not a barb out of place.\n\nI read to them, you know, of an evening. It's only an old flight log of my mother's. 'Up at dawn, wind from the west, saw the sea.' They all come and sit around. They don't know what any of it means, but they go very quiet at 'up'.\n\nI've put these in the rafters, where they can see them.",
+      "next_quest_id": null,
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Fledgling's Sash",
+          "slot": "waist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 22,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 44,
+          "required_level": 48,
+          "sell_price": 4875,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_belt_27"
+        },
+        {
+          "name": "Fledgling's Gauntlets",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "hit_rating": 6
+          },
+          "armor_value": 141,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_gauntlets_24"
+        },
+        {
+          "name": "Fledgling's Grips",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "hit_rating": 6
+          },
+          "armor_value": 88,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "assassin",
+          "icon_id": "gear_inv_gauntlets_09"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_one_barrel",
+      "title": "One Barrel Left",
+      "giver_npc_id": "hin_brewer",
+      "zone": "hinterlands_west",
+      "level_min": 48,
+      "level_max": 50,
+      "description": "It's for a wedding. It's a Wildhammer wedding, so it's a serious barrel. I've had it here by me for three years, and I've promised it that I won't, and I haven't. I've had the other thirty-nine. The thing is, a barrel's got a smell to it, and there's nothing that a bear likes better. They come down off the granite, and they sit there. They just sit there, at the edge of the light, and they look at it. I know how they feel! I've had to sleep on top of it. If you could move a few of those bears along for me, then I could get down and stretch my legs. The bride's still waiting, and so's the lad. They're on different sides of the gate.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Granite Bear",
+          "count": 6,
+          "zone": "hinterlands_west"
+        }
+      ],
+      "accept_text": "Don't let them get around behind the barrel. If one of them learns how to work the tap, then it's all over.",
+      "turn_in_text": "I've been down! I've walked all the way around it! I'd forgotten that I'd got a bad foot.\n\nI'll tell you a secret. I'm the bride's father. I never said, because folk get sentimental.\n\nShe passes notes under the gate. He's a Scotch lad, one of Angus's, and he fell off a mountain and landed in the middle of our supper. I've met worse. You'll come, won't you? When the gate's open? I'll save you a mug. It'll have to be a small one.",
+      "next_quest_id": null,
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Halfpint's Handguards",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 212,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "strength",
+          "icon_id": "gear_inv_gauntlets_05"
+        },
+        {
+          "name": "Halfpint's Staff",
+          "slot": "main_hand",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 13,
+            "spirit": 11
+          },
+          "secondary_stats": {
+            "healing_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 11080,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_staff_32",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 51,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Halfpint's Leggings",
+          "slot": "legs",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 63,
+          "required_level": 48,
+          "sell_price": 8864,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_the_ravine",
+      "title": "Shouting in the Ravine",
+      "giver_npc_id": "hin_bothy",
+      "zone": "hinterlands_west",
+      "level_min": 48,
+      "level_max": 50,
+      "description": "We've had a shout from the ravine, up in the north. There's somebody calling for help, we've all heard it, and it's been going on for two years. We've been in there nineteen times with the stretcher. There's nobody there. It's only the bats. It's these shriekers, and they've learned how to say it, you see, because so many folk have said it to them. That's how they get their supper. You go in after a voice, and they're all hanging there in the dark, saying 'over here'. I've got a lad who can't sleep for it. But I can't put it in the book as bats, and just leave it, because the one time that I don't go, it'll be somebody. If there were fewer of them, then I'd be able to tell.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ravine Shrieker",
+          "count": 7,
+          "zone": "hinterlands_west"
+        }
+      ],
+      "accept_text": "They've got my voice in there, now. If you hear me, it isn't me. I'm here, and I've got the soup on.",
+      "turn_in_text": "It's gone quiet. Do you know, I don't think I've heard that ravine quiet. You can hear the water.\n\nHush a minute, will you?\n\nThere's somebody saying hello down there, and that's not one of theirs. That's a wee girl's voice, or it's a very small... Never mind that now. Get the end of that stretcher. *We can hear you! You stay where you are, hen, we're coming to get you!*",
+      "next_quest_id": null,
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Rescue Team's Cap",
+          "slot": "head",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 7
+          },
+          "armor_value": 108,
+          "required_level": 48,
+          "sell_price": 7091,
+          "identity": "assassin",
+          "icon_id": "gear_inv_helmet_29"
+        },
+        {
+          "name": "Rescue Team's Cloak",
+          "slot": "back",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 39,
+          "required_level": 48,
+          "sell_price": 4875,
+          "identity": "agility",
+          "icon_id": "gear_inv_misc_cape_21"
+        },
+        {
+          "name": "Rescue Team's Coif",
+          "slot": "head",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 173,
+          "required_level": 48,
+          "sell_price": 7091,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_helmet_17"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_forty_rangers",
+      "title": "Forty Rangers",
+      "giver_npc_id": "hin_elf",
+      "zone": "hinterlands_west",
+      "level_min": 48,
+      "level_max": 50,
+      "description": "This was a hunting lodge, and then it was a watchtower, and then it was the only thing between the Vilebranch and Silvermoon. There were forty of us. When the world turned over, we were all out on the ridge but me, because I'd a cold. I had a *cold*. I've held the lodge by myself since then, and I've done it by lighting forty fires every night. They've begun to suspect. They've sent their scouts in, and there's a few in the ruin as well, and they sit there and count the smoke. If they find out that it's one woman with a tinderbox, then they'll be in here by the morning. I'd like there to be fewer of them who can count.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Vilebranch Scout",
+          "count": 7,
+          "zone": "hinterlands_west"
+        }
+      ],
+      "accept_text": "They'll run before they fight. If one gets away, then for pity's sake make it look as though there's more of you.",
+      "turn_in_text": "I'll put all seven in the book. I'll put, 'One went out on patrol, and one came back.' It's a long time since I've written that second part.\n\nI've been lighting the fires in a different order, do you see, so that it looks as though people are moving about. I give them names. I say, 'Maelis is cooking tonight.' She was a dreadful cook.\n\nI know how it sounds. Would you look at something for me, while you're here? It's the book.",
+      "next_quest_id": "hin_who_signs_you_in",
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Dawnrise's Cuffs",
+          "slot": "wrist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "frost_spell_power": 23
+          },
+          "armor_value": 44,
+          "required_level": 48,
+          "sell_price": 4432,
+          "identity": "frost",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Dawnrise's Helm",
+          "slot": "head",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "block_value": 11,
+            "defense_rating": 6
+          },
+          "armor_value": 259,
+          "required_level": 48,
+          "sell_price": 7091,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_helmet_14"
+        },
+        {
+          "name": "Dawnrise's Greaves",
+          "slot": "feet",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 141,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "healer",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_who_signs_you_in",
+      "title": "Who Signs You In?",
+      "giver_npc_id": "hin_elf",
+      "zone": "hinterlands_west",
+      "level_min": 48,
+      "level_max": 50,
+      "description": "It's a simple rule, and it's older than the lodge. You sign out when you leave, and you sign in when you come back, and it's got to be the ranger who does it. That way there's never anybody left on the mountain. If there's a line with only one name on it, then you go and look. There are thirty-nine lines in here with only the one name. I've been and looked. I looked for the first year, and I found some of them, and I buried them, and they've still not signed in. It's got to be the ranger, you see. I fill the pen every morning, and I leave it open at the page. I don't know what I ought to do with it. What would you do?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "sign"
+          ]
+        }
+      ],
+      "accept_text": "I'd like to hear it from somebody who didn't know them.",
+      "turn_in_text": "I've put the date on it, and I've blotted it.\n\nI only lit the one fire last night. I lit it for me. I sat right up close to it, and I had something hot, and I didn't cook for forty.\n\nI'm going to walk down to that bothy tomorrow. The old man comes up here every month and he leaves firewood on the step, and he's never knocked. I've watched him do it. I think that he can count, too.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hin_forty_rangers"
+      ],
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Lodge Book's Boots",
+          "slot": "feet",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 88,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Lodge Book's Sabatons",
+          "slot": "feet",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 212,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "crusader",
+          "icon_id": "gear_inv_boots_09"
+        },
+        {
+          "name": "Lodge Book's Robe",
+          "slot": "chest",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 30,
+            "haste": 9
+          },
+          "armor_value": 63,
+          "required_level": 48,
+          "sell_price": 8864,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shirt_08"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_isnt_she_wonderful",
+      "title": "Isn't She Wonderful?",
+      "giver_npc_id": "hin_spider",
+      "zone": "hinterlands_west",
+      "level_min": 48,
+      "level_max": 50,
+      "description": "I was at the university in Ibadan. I had one small room, and I had four hundred spiders, and the largest was the size of my hand. Then I woke up in a hollow full of ones as big as a *cow*. I didn't scream. I want that on record. I said, 'Oh, you beautiful thing,' and then I went up a tree. They're starving, the poor things. They used to be fed, here, there was a temple, and people brought them goats. Nobody's come in years. So they've got too many young, and nothing to give them, and they've started on each other. I hate to ask, I really do, but it'd be a kindness to thin the spiders out. And I need some of that silk. I've got a theory about it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Shadra's Broodling",
+          "count": 5,
+          "zone": "hinterlands_west"
+        },
+        {
+          "type": "fetch",
+          "target": "hinq_silk",
+          "count": 4
+        }
+      ],
+      "accept_text": "Walk between the threads, and don't touch them. If you hear a note, like a harp, then stop, because that was you.",
+      "turn_in_text": "Listen to this. I've got it pegged between two sticks. Put your ear to it.\n\nThat's somebody very big, and she's down in the Cut, and she's plucking. It's the same four notes. It goes out along every thread in the hollow, and then she waits, and then she does it again.\n\nIt isn't hunting. I've got recordings of hunting. I think that she's calling somebody.\n\nIt's been three years, and I've only just worked out what it says. It's what a baby spider does. It's 'I'm here, where are you?'",
+      "next_quest_id": "hin_the_last_daughter",
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Arachnologist's Hatchet",
+          "slot": "main_hand",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 8421,
+          "identity": "strength",
+          "icon_id": "gear_inv_axe_10",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Arachnologist's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 108,
+          "required_level": 48,
+          "sell_price": 7091,
+          "identity": "feral",
+          "icon_id": "gear_inv_shoulder_07"
+        },
+        {
+          "name": "Arachnologist's Gloves",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 44,
+          "required_level": 48,
+          "sell_price": 5762,
+          "identity": "healer",
+          "icon_id": "gear_inv_gauntlets_20"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_the_last_daughter",
+      "title": "The Last Daughter",
+      "giver_npc_id": "hin_spider",
+      "zone": "hinterlands_west",
+      "level_min": 48,
+      "level_max": 50,
+      "description": "There was a goddess in this hollow, with eight legs. I've talked to the trolls about it. She'd got daughters, and they were as big as houses, and she's dead, and nobody's told them. There's just the one left. She's so old that she's gone blind, and she's in agony, all of her joints have gone. She's still got a thread to every tree. I've thought about it for a month. I can't cure her. I can't move her. I went in there, and I sat down in front of her, and she put one foot on my hand, ever so lightly, to see who I was. And I wasn't. Would you go in? I'd do it, but I'd never forgive myself, and I don't know how. The broodmothers will come first, and the runners. Be quick, when you get to her.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Last of Shadra's Daughters",
+          "count": 1,
+          "zone": "weavers_cut"
+        }
+      ],
+      "accept_text": "Before you do it, would you put your hand on the thread? Just so that she'll think somebody came.",
+      "turn_in_text": "I felt it stop. I was holding the string.\n\nDid you do what I asked you?\n\nThank you. What did she do? She held on. Of course she did.\n\nI'm not writing that down. I've got a hundred and forty pages on that web, and I'm going to finish it, and it'll be the best thing that anybody's ever done on the subject. But I'm not going to put that part in. That part was hers.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hin_isnt_she_wonderful"
+      ],
+      "reward_exp": 3926,
+      "reward_gold": 15730,
+      "unique_item_defs": [
+        {
+          "name": "Weaver's Cut Spaulders",
+          "slot": "shoulder",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "nature_spell_power": 33,
+            "haste": 10
+          },
+          "armor_value": 231,
+          "required_level": 48,
+          "sell_price": 11079,
+          "identity": "storm",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Weaver's Cut Pauldrons",
+          "slot": "shoulder",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 346,
+          "required_level": 48,
+          "sell_price": 11079,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_13"
+        },
+        {
+          "name": "Weaver's Cut Pendant",
+          "slot": "neck",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 8310,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hin_the_good_bit",
+      "title": "The Good Bit",
+      "giver_npc_id": "hin_cook",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "You can't make stew without turtle. You *can*, but it's just fish, and people get sad. There's snapjaws all along the beach, north and south, and they've come in so close since the boats stopped going out that you can't put a foot in the water. They had Rix'tar's other boat. They had my good spoon. There's only the one good bit on a snapjaw. It's in behind the neck, on the left. My mother showed me, and she never would tell anybody who wasn't family, and now I've told you. So you'll have to come to dinner. Get me five of those, and mind your fingers, and mind your toes as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "hinq_snapmeat",
+          "count": 5
+        }
+      ],
+      "accept_text": "It'll shut its mouth, and it won't open it again until it hears thunder. So don't let it shut it on you.",
+      "turn_in_text": "That's the bit! Look at that, that's beautiful, you've got a gift.\n\nYou sit there. Don't tell me that you've eaten, I can see that you've eaten, that was hours ago.\n\nTanji, you take a bowl of this to Granny. Tell her that there's turtle in it, and tell her that I found the *spoon*!",
+      "next_quest_id": null,
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Stew-Pot Hood",
+          "slot": "head",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "fire_spell_power": 29
+          },
+          "armor_value": 55,
+          "required_level": 49,
+          "sell_price": 7386,
+          "identity": "fire",
+          "icon_id": "gear_inv_helmet_15"
+        },
+        {
+          "name": "Stew-Pot Girdle",
+          "slot": "waist",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 144,
+          "required_level": 49,
+          "sell_price": 5078,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_belt_20"
+        },
+        {
+          "name": "Stew-Pot Belt",
+          "slot": "waist",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "haste": 6
+          },
+          "armor_value": 90,
+          "required_level": 49,
+          "sell_price": 5078,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_belt_01"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_off_the_beat",
+      "title": "Off the Beat",
+      "giver_npc_id": "hin_drum",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "It's a slow drum that they've got. You don't hear it so much as you find yourself walking in time to it. We lost two last winter. They were just walking on the beach, and they started to go along with it, and we found their footprints. They were very even. They went right up the cliff path. So I play against it. I put my beat in between theirs, where they've left a gap, and it breaks it up. I've been doing it for eleven years, every night, and my hands aren't what they were. If there weren't so many of those drummers, then I'd be able to stop for a drink of water. They're up around the altar, in the west, and they're at the foot of the stair.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Vilebranch Soul-Drummer",
+          "count": 6,
+          "zone": "hinterlands_east"
+        }
+      ],
+      "accept_text": "Hum something while you're doing it. It can be anything. It's better if it's a bit silly.",
+      "turn_in_text": "I had a drink of water! I had it sitting down!\n\nDo you know what I noticed? I'd stopped, and they'd stopped, and there was somebody else. It's very quiet. It's over by the boats, and it's Granny. She's humming, and I think that she's always been humming, and it's *my* beat.\n\nI thought that I made that up. I was ten years old, and I couldn't sleep, and it just came to me. I've been so proud of it.",
+      "next_quest_id": null,
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Beat-Keeper's Waistguard",
+          "slot": "waist",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 9
+          },
+          "secondary_stats": {
+            "parry_rating": 6
+          },
+          "armor_value": 216,
+          "required_level": 49,
+          "sell_price": 5078,
+          "identity": "warden",
+          "icon_id": "gear_inv_belt_16"
+        },
+        {
+          "name": "Beat-Keeper's Maul",
+          "slot": "main_hand",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 16
+          },
+          "secondary_stats": {
+            "attack_power": 42,
+            "crit_chance_physical": 16
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 11541,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_hammer_03",
+          "weapon_damage_min": 94,
+          "weapon_damage_max": 128,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Beat-Keeper's Slippers",
+          "slot": "feet",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 24
+          },
+          "armor_value": 45,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "shadow",
+          "icon_id": "gear_inv_boots_plate_09"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_dust_on_their_hands",
+      "title": "Dust on Their Hands",
+      "giver_npc_id": "hin_guard",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "They come down the path, some nights. They'll look like somebody whom you know. They've got the dust on their hands, and they don't blink, and they walk straight through the village and down into the water, and they come out again with a stone. You don't stop them. You don't want to. It's what's behind them that I mind. There's one of them who never got as far as laying his. He went off the top. I don't know if he fell, or if somebody helped him, and he's been climbing back up it ever since, and he's angry. He takes hold of people. He's around the foot of the stair, with the headhunters. We all know him as the one who fell. Would you lay him down for me?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The One Who Fell Off",
+          "count": 1,
+          "zone": "hinterlands_east"
+        },
+        {
+          "type": "kill",
+          "target": "Vilebranch Headhunter",
+          "count": 4,
+          "zone": "hinterlands_east"
+        }
+      ],
+      "accept_text": "He'll come at you from above. I don't know how, there isn't any above. Look up anyway.",
+      "turn_in_text": "Is he lying down?\n\nHe'd got something in his hand, didn't he? He always had it shut. What was it?\n\nIt's a bit of a robe. It's a priestess's robe, it's got the hem on it.\n\nSo he didn't fall, then. I thought not. I'll take that up to the Elder. There was a boy in his family who went up there to be a priest, and they sent a very nice letter.",
+      "next_quest_id": null,
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Cliff-Path Breeches",
+          "slot": "legs",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 130,
+          "required_level": 49,
+          "sell_price": 9233,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Cliff-Path Band",
+          "slot": "ring",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 5540,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_ring_22"
+        },
+        {
+          "name": "Cliff-Path Legguards",
+          "slot": "legs",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 8
+          },
+          "armor_value": 208,
+          "required_level": 49,
+          "sell_price": 9233,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_where_they_landed",
+      "title": "Where They Landed",
+      "giver_npc_id": "hin_guard",
+      "zone": "hinterlands_east",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "There's a door at the foot of the stair. It's low down, and it's got moss on it, and we never go near it. They used to throw people off the top. You knew that? It was for three hundred years. Everybody down here will tell you about it, and they'll shake their heads, and nobody will ever say where they went. They landed right there, and the ground gave way after a while. I went and put my ear to the door. There's hammering in there. It's the same as up above, only it's going the other way. They're building it down! I think that they're looking for her too. There's one in there who went over first, and he's made himself the captain of it, and he takes hold of anybody who comes in. And there's Ix'wani, she was a witch doctor, she's got all of their shoes. You'd have to get by them both.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The First One Over",
+          "count": 1,
+          "zone": "stair_under_the_stair"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Ix'wani, Who Pairs the Sandals",
+          "count": 1,
+          "zone": "stair_under_the_stair"
+        }
+      ],
+      "accept_text": "Stay on the ledge, and don't look into the middle. If somebody goes by you, then don't try to catch him. He's too heavy, and he won't thank you.",
+      "turn_in_text": "He was the first? And she's got them all in pairs?\n\nI've been thinking about that all night. Somebody down there's been looking after their shoes.\n\nMy great-aunt went over. She'd red sandals, with a bead on the strap. I don't suppose that you... But of course you'd no time.\n\nDid you really? She's kept them *polished*?",
+      "next_quest_id": "hin_who_did_the_pushing",
+      "reward_exp": 4082,
+      "reward_gold": 16380,
+      "unique_item_defs": [
+        {
+          "name": "Under-Stair Mantle",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 34,
+            "crit_chance_spell": 11
+          },
+          "armor_value": 74,
+          "required_level": 51,
+          "sell_price": 11993,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Under-Stair Legplates",
+          "slot": "legs",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11
+          },
+          "secondary_stats": {
+            "attack_power": 30,
+            "crit_chance_physical": 11
+          },
+          "armor_value": 425,
+          "required_level": 51,
+          "sell_price": 14992,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Under-Stair Wristguards",
+          "slot": "wrist",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "nature_spell_power": 31,
+            "haste": 11
+          },
+          "armor_value": 196,
+          "required_level": 51,
+          "sell_price": 7496,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hin_who_did_the_pushing",
+      "title": "Who Did the Pushing",
+      "giver_npc_id": "hin_altar",
+      "zone": "hinterlands_east",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "His name's still up there on the altar. High Priest Mal'kiri. He's got a very handsome stone. It says that he was gentle. They taught us about him, when I was learning. He'd take you by the arm, and he'd walk you out to the edge, and he'd tell you that you were chosen, and you'd turn your face up. He'd got such a lovely voice. I used to practice it. I'd practice his voice, with the broom. I want you to go down there and find him, and I want it to be over with. He's in a temple that he's had them make for him, and he's past the place where they all come down. That's the worst of it. There's so many who landed that they've gone together into one. You'll have to go through them. Tell them that I'm sorry. I was only sweeping, but I'm sorry.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Everybody Who Landed",
+          "count": 1,
+          "zone": "stair_under_the_stair"
+        },
+        {
+          "type": "kill_boss",
+          "target": "High Priest Mal'kiri, Who Did the Pushing",
+          "count": 1,
+          "zone": "stair_under_the_stair"
+        }
+      ],
+      "accept_text": "He'll say something kind to you. Keep your back to a wall when he does it.",
+      "turn_in_text": "What did he say to you? No, don't tell me. I'd only hear it in his voice.\n\nI went back up to the altar this morning. I took a hammer. I've never hit a thing in my life, and I made a terrible mess of it, but you can't read the 'gentle' anymore.\n\nThen I swept up. I can't help it.",
+      "next_quest_id": "hin_still_falling",
+      "requires_quests": [
+        "hin_where_they_landed"
+      ],
+      "reward_exp": 4082,
+      "reward_gold": 16380,
+      "unique_item_defs": [
+        {
+          "name": "Kind Word's Bracers",
+          "slot": "wrist",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 122,
+          "required_level": 51,
+          "sell_price": 7496,
+          "identity": "bear",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Kind Word's Vambraces",
+          "slot": "wrist",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 9,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 294,
+          "required_level": 51,
+          "sell_price": 7496,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Kind Word's Sash",
+          "slot": "waist",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 61,
+          "required_level": 51,
+          "sell_price": 8245,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_29"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hin_still_falling",
+      "title": "Still Falling",
+      "giver_npc_id": "hin_drum",
+      "zone": "hinterlands_east",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "There's a gap in the beat. I've told people about it, and they think that it's me. It's about once in every four minutes, and there's a little rush of air, and then it's gone. I've been hearing it since I was a boy. Zalani came back from that place, and she sat down by me, and she heard it as well, and she went white. It's somebody going past. He never landed. He went off that stair nine hundred years ago, and there wasn't a bottom yet, or he missed it. He just goes around. Can you think what that's like? You've got your arms out, and your eyes shut, and you're waiting for it. All that he wants is to hit something. You go down there, to the last step that they've made, and you be the thing that he hits. I'll drum for you. I'll give him something to come down on.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Somebody Who's Still Falling",
+          "count": 1,
+          "zone": "stair_under_the_stair"
+        }
+      ],
+      "accept_text": "When it goes cold, that's him coming around. Get your feet apart, and don't step back.",
+      "turn_in_text": "I heard it! I was right on the beat, and I heard him land!\n\nThere was nothing after that. I counted out four minutes, and I counted out four more. There wasn't any rush of air. It's just the sea.\n\nI've played eleven years, and I've never had a rest that was really a rest. I'm going to sit here and I'm going to listen to it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hin_who_did_the_pushing"
+      ],
+      "reward_exp": 4082,
+      "reward_gold": 16380,
+      "unique_item_defs": [
+        {
+          "name": "Last Landing's Knife",
+          "slot": "main_hand",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 31
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 14242,
+          "identity": "caster",
+          "icon_id": "gear_inv_throwingknife_02",
+          "weapon_damage_min": 95,
+          "weapon_damage_max": 128,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Last Landing's Jerkin",
+          "slot": "chest",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 29,
+            "hit_rating": 12
+          },
+          "armor_value": 177,
+          "required_level": 51,
+          "sell_price": 14992,
+          "identity": "assassin",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Last Landing's Leggings",
+          "slot": "legs",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "frost_spell_power": 45
+          },
+          "armor_value": 88,
+          "required_level": 51,
+          "sell_price": 14992,
+          "identity": "frost",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hin_no_sails",
+      "title": "No Sails",
+      "giver_npc_id": "hin_look",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "I've got a letter that I've got to send every day. It says, 'Sails seen,' and then there's a space for the number. I've put nought in it eleven hundred times. So I thought that I'd better have something else to put. I've started on the gryphons. There's a colony of them along the cliff here, the wild sort, and they've learned how to jump. They can't fly, mind. They climb up to the top, and they jump off, and they land on whatever's at the bottom. It's been a fisherman, mostly. They've done it to me twice when I was having my dinner. If you'd thin out those gryphons for me, then I could put that in the letter. I could put, 'Gryphons, six.' They'd read that out at supper.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cliff Gryphon",
+          "count": 6,
+          "zone": "hinterlands_east"
+        }
+      ],
+      "accept_text": "Don't stand under the edge. It sounds obvious, but you'd be amazed where they'll put a fisherman's hut.",
+      "turn_in_text": "It says, 'Sails, nought, and gryphons, six.' I'll do them a drawing of it as well.\n\nI had an answer, last week. It's the only one that I've ever had. It says, 'Who is this? This post was closed two years ago.'\n\nI've thought about it. I've got a good spot, and there's a woman down there who does a very fine stew. And somebody ought to be looking.\n\nI've written back. I've put, 'Sails, nought, and the weather's lovely.'",
+      "next_quest_id": null,
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Lookout's Hauberk",
+          "slot": "chest",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 208,
+          "required_level": 49,
+          "sell_price": 9233,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_07"
+        },
+        {
+          "name": "Lookout's Breastplate",
+          "slot": "chest",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 8
+          },
+          "armor_value": 313,
+          "required_level": 49,
+          "sell_price": 9233,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_chest_plate13"
+        },
+        {
+          "name": "Lookout's Cloak",
+          "slot": "back",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 21
+          },
+          "armor_value": 40,
+          "required_level": 49,
+          "sell_price": 5078,
+          "identity": "arcane",
+          "icon_id": "gear_inv_misc_cape_13"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_let_them_sleep",
+      "title": "Let Them Sleep",
+      "giver_npc_id": "hin_dream",
+      "zone": "hinterlands_east",
+      "level_min": 50,
+      "level_max": 51,
+      "description": "There's a dream on the other side of these trees, and it's a very old one, and it's sick. I'm sorry, I don't mean to alarm you. It isn't catching, as long as you don't sit down. The ones who sleep in there have started to walk. They get up with their eyes shut, and they come through, and they don't know that they've done it. They were lovely, once. They'd be so upset. If you wake one up, then it's here, and it's frightened, and it can't get back in. But if you put it down hard enough, then it'll simply turn over, and it'll wake up on the right side in the morning. I've been told that you're good at putting things down. Would you do it for some of the sleepwalkers? I'll sing to them, which helps.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Seradane Sleepwalker",
+          "count": 6,
+          "zone": "hinterlands_east"
+        }
+      ],
+      "accept_text": "Their breath'll make you yawn. If you catch yourself thinking about your bed, then pinch something.",
+      "turn_in_text": "That's six of them, back in their beds. I tucked in the last one. He'd got his tail out.\n\nDo you know what they talk about, when they're walking? It's all in bits. But three of them said the same thing. They said, 'She's on the beach.' They said it as if it was the funniest thing that they'd ever heard.\n\nI've no idea what it means. I thought that you might.",
+      "next_quest_id": null,
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Dream-Warden's Cuffs",
+          "slot": "wrist",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 16,
+            "spell_hit_rating": 7
+          },
+          "armor_value": 45,
+          "required_level": 50,
+          "sell_price": 4616,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Dream-Warden's Gauntlets",
+          "slot": "hands",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "hit_rating": 6
+          },
+          "armor_value": 144,
+          "required_level": 50,
+          "sell_price": 6001,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_gauntlets_01"
+        },
+        {
+          "name": "Dream-Warden's Grips",
+          "slot": "hands",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 90,
+          "required_level": 50,
+          "sell_price": 6001,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_02"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_boot_of_theseus",
+      "title": "It Ate My Boot",
+      "giver_npc_id": "hin_hide",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "I make a good boot. I make the best one on this coast. I walked up to Skulk Rock in a new pair, to see if I could get some moss for the tanning, and I came home in my feet. It was oozes. They're green, and they're all over that hill, and they'd eaten the soles off me before I'd so much as sat down. I'm not angry about the boots. I'm only interested! It took the leather, and the thread, and it left the *snapjaw*. It couldn't touch it. So I've made some new ones, all out of snapjaw, and I want to know if they'll hold. You're about my size. You put these on, and go up there and kick some oozes. Then you come back and tell me about your feet.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Jade Ooze of the Rock",
+          "count": 7,
+          "zone": "hinterlands_east"
+        }
+      ],
+      "accept_text": "If your toes start to tingle, then that's a no, and you'll want to run.",
+      "turn_in_text": "Let me see! Lift it up! Look at that, there's not a mark on them, there's not even a bubble!\n\nI'm going to be rich. I'm going to make one for every person in this village, and then I'm going to run out of people.\n\nThere's a bigger one, isn't there? It's down in the crack. I could hear it the last time that I was there. It sounded like somebody getting out of a bath, only it never finished.",
+      "next_quest_id": "hin_the_slow_green",
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Two-Knots Handguards",
+          "slot": "hands",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "block_value": 9,
+            "defense_rating": 5
+          },
+          "armor_value": 216,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_gauntlets_06"
+        },
+        {
+          "name": "Two-Knots Mace",
+          "slot": "main_hand",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 8771,
+          "identity": "strength",
+          "icon_id": "gear_inv_mace_16",
+          "weapon_damage_min": 70,
+          "weapon_damage_max": 95,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Two-Knots Robe",
+          "slot": "chest",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 65,
+          "required_level": 49,
+          "sell_price": 9233,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_cloth_33"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_the_slow_green",
+      "title": "The Slow Green",
+      "giver_npc_id": "hin_smith",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "Marrok's told you about his boots, I suppose. I went and looked at the hill. I took a hammer to it. It's quite hollow. That thing down there's been eating it from the inside for three years, and it's about a foot from the river. When it gets in the river, it'll come down over the cliff, and it'll land in the village, and I don't think that it'll stop. I spent twenty years making chisels, and I didn't ask who they were for. I said that I wouldn't do that again, so I'm asking. I'm asking you to go down into that rock, and to put an end to it, before it's anybody's problem. I've made you something to hit it with. It's snapjaw, on a stick. It's not pretty, and I'm very proud of it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Slow Green",
+          "count": 1,
+          "zone": "skulk_rock"
+        }
+      ],
+      "accept_text": "It'll lean on you. Don't push back, because that's what it wants. Go around it.",
+      "turn_in_text": "You can hear that it's stopped. The hill's gone back to being a hill.\n\nDid the stick hold, then? Let me see. It's hardly even marked!\n\nI never made a thing in my life that stopped something bad from happening. I've made plenty that went the other way. I think that I'll keep this one. I'll put it over the door.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hin_boot_of_theseus"
+      ],
+      "reward_exp": 4004,
+      "reward_gold": 16055,
+      "unique_item_defs": [
+        {
+          "name": "Skulk Rock Cap",
+          "slot": "head",
+          "item_level": 53,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 147,
+          "required_level": 49,
+          "sell_price": 11532,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_helmet_49"
+        },
+        {
+          "name": "Skulk Rock Pendant",
+          "slot": "neck",
+          "item_level": 53,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 8649,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        },
+        {
+          "name": "Skulk Rock Coif",
+          "slot": "head",
+          "item_level": 53,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 38
+          },
+          "armor_value": 235,
+          "required_level": 49,
+          "sell_price": 11532,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_05"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hin_the_other_purple_ones",
+      "title": "The Other Purple Ones",
+      "giver_npc_id": "hin_herbs",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "I've made up my mind about the jar. I'm going to throw it out, and I'm going to start again with fresh ones, and this time I'm going to write it down. Nobody in this village ever taught me how to write. It was that nice Morag. She's got as far as 'P' with me. So I can write 'purple'. I need some purple lotus. It grows up in the forest, wherever there's an old stone, because it likes the company. The dark ones are for sleeping. I give them to the people who've had somebody walk through the village with dust on their hands. There's been a good many who couldn't sleep, this year. Four would do it. If it sings, that's the wrong one.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_purple_lotus",
+          "count": 4
+        }
+      ],
+      "accept_text": "Cut it low down, and thank it. It doesn't mind either way, but it's good for you.",
+      "turn_in_text": "These are the good ones! They haven't got a sound out of them.\n\nI've written it down. It says, 'PURPLE, SLEEP.' And on the other jar I'm going to put... how do you spell 'don't'?\n\nIt's a comma, but it's up in the air? Who decided that?",
+      "next_quest_id": null,
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Leaf-Reader's Gloves",
+          "slot": "hands",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "fire_spell_power": 24
+          },
+          "armor_value": 45,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "fire",
+          "icon_id": "gear_inv_gauntlets_31"
+        },
+        {
+          "name": "Leaf-Reader's Helm",
+          "slot": "head",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 265,
+          "required_level": 49,
+          "sell_price": 7386,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_helmet_35"
+        },
+        {
+          "name": "Leaf-Reader's Greaves",
+          "slot": "feet",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "nature_spell_power": 21,
+            "haste": 6
+          },
+          "armor_value": 144,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "storm",
+          "icon_id": "gear_inv_boots_05"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_something_to_finish",
+      "title": "A Woman, Waving",
+      "giver_npc_id": "item:hinq_token",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "It's a net-weight, off of a fishing net, and it was hung on a headhunter's belt with a lot of other things that weren't his. On the one side there's a boat with three people in it. On the other side there's a woman, and she's waving. It's not very well done. Somebody's done it with the point of a hook, and in a hurry, and they've had to do it in the dark. There are nets like that in Revantusk. The old troll who runs the place has got one hung on his wall, and there's a gap in the row of weights along the bottom of it. It'd be just about that size.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "hinq_token",
+          "count": 1,
+          "label": "Take the carved net-weight to Elder Torntusk, in Revantusk"
+        }
+      ],
+      "accept_text": "It's worn smooth on the side with the boat on. Somebody's held it a good deal.",
+      "turn_in_text": "Where did you get that?\n\nThat's off my uncle's net. He carved it for her in the boat, on the night that we came down, and he threw it back up to her. It's fourteen yards. He said that she caught it.\n\nI was five. I thought that I'd dreamed it.\n\nI'm going to put it back on the net. No, I'm not. I'm going to go up there, as far as the first landing. I've got something that I'd like to give somebody.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "hin_elder",
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Net-Weight Boots",
+          "slot": "feet",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 90,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "feral",
+          "icon_id": "gear_inv_boots_plate_05"
+        },
+        {
+          "name": "Net-Weight Sabatons",
+          "slot": "feet",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 216,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_boots_02"
+        },
+        {
+          "name": "Net-Weight Hood",
+          "slot": "head",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 29
+          },
+          "armor_value": 55,
+          "required_level": 49,
+          "sell_price": 7386,
+          "identity": "shadow",
+          "icon_id": "gear_inv_helmet_36"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hin_white_out",
+      "title": "White-Out",
+      "giver_npc_id": "hin_rescue",
+      "zone": "hinterlands_east",
+      "level_min": 49,
+      "level_max": 51,
+      "description": "I came down here to fetch some fish for the bothy, and that was two years ago. There's always somebody. I've set four legs this month. It's the turtles, and it's the cliff, and now it's these headhunters. I need splints, and there's nothing on this beach that's straight. It's all driftwood, it's like trying to set a leg with a pretzel. There's good straight timber up on top. It wants to be softpine, with no knots in it, or it'll snap. If you'd cut me a few lengths and bring them down, then I could stop using people's oars. Captain Jerza's not speaking to me. I did tell her that it was an emergency, and it was, but she'd only got the two.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "wood_softpine",
+          "count": 4
+        }
+      ],
+      "accept_text": "About as long as your leg, and as thick as your wrist. If you're not sure whose leg, then use the long one.",
+      "turn_in_text": "Those are perfect. That's a fibula, that's a fibula, that's a tibia, and that's a new oar for Jerza.\n\nYou know, we've got a saying on the team. You don't ask what they were doing up there. It's the first thing that everybody wants to know, and you never ask it. You just say, 'All right, pal, I've got you.'\n\nI've been thinking about that, looking at that stair.",
+      "next_quest_id": null,
+      "reward_exp": 3080,
+      "reward_gold": 12350,
+      "unique_item_defs": [
+        {
+          "name": "Stretcher-Bearer's Blade",
+          "slot": "main_hand",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 6
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 8771,
+          "identity": "physical",
+          "icon_id": "gear_inv_sword_38",
+          "weapon_damage_min": 70,
+          "weapon_damage_max": 95,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Stretcher-Bearer's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "haste": 8
+          },
+          "armor_value": 110,
+          "required_level": 49,
+          "sell_price": 7386,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Stretcher-Bearer's Slippers",
+          "slot": "feet",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 23,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 45,
+          "required_level": 49,
+          "sell_price": 6001,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

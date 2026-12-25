@@ -10352,6 +10352,689 @@
    ],
    "how": "place"
   },
+  "beans_done": {
+   "name": "Beans, Done",
+   "slot": "trinket",
+   "item_level": 52,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 7,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 32
+   },
+   "armor_value": 0,
+   "required_level": 49,
+   "sell_price": 8652,
+   "flavor_text": "There's a bag of them, and they're all the same size, and it's very restful to hold.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_12",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:stat",
+    "Good for the Knees",
+    "haste"
+   ],
+   "zone": "Hinterlands East",
+   "place": "Revantusk",
+   "x": 219,
+   "y": 125,
+   "scene": "It's on her stool. She's gone to see a man about a fish. There's a note, and it's just a drawing of you.",
+   "asked": [
+    "Revantusk",
+    "hut~platform~rack~outrigger~baskets~totem",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "pillow_with_a_scale_on_it": {
+   "name": "Pillow With a Scale on It",
+   "slot": "head",
+   "item_level": 54,
+   "rarity": "epic",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 16,
+    "intellect": 13
+   },
+   "secondary_stats": {
+    "attack_power": 49
+   },
+   "armor_value": 194,
+   "required_level": 51,
+   "sell_price": 16038,
+   "flavor_text": "It's still warm, and it's still got the dent in it.",
+   "identity": "hunter",
+   "icon_id": "gear_epic_head_leather_1",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "kill:mend",
+    "Do Not Disturb",
+    null
+   ],
+   "zone": "Hinterlands East",
+   "place": "Seradane",
+   "x": 79,
+   "y": 31,
+   "scene": "It's between the roots, and it's been plumped up.",
+   "asked": [
+    "Seradane",
+    "tree~sapling~flowers~stone",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "one_boot_no_sole": {
+   "name": "One Boot, No Sole",
+   "slot": "feet",
+   "item_level": 52,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 11,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 283,
+   "required_level": 49,
+   "sell_price": 8652,
+   "flavor_text": "It's a good upper. It's a very good upper.",
+   "identity": "strength",
+   "icon_id": "gear_inv_boots_plate_01",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:mend",
+    "It Left the Laces",
+    null
+   ],
+   "zone": "Hinterlands East",
+   "place": "Skulk Rock",
+   "x": 146,
+   "y": 97,
+   "scene": "It's standing by itself on the hill, exactly where he stepped out of it.",
+   "asked": [
+    "Skulk Rock",
+    "boulder~bone",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "broom_she_left_behind": {
+   "name": "Broom She Left Behind",
+   "slot": "main_hand",
+   "item_level": 52,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 29
+   },
+   "secondary_stats": {
+    "spell_power": 64
+   },
+   "armor_value": 0,
+   "required_level": 49,
+   "sell_price": 8652,
+   "flavor_text": "There's a dip in the handle where she stood and leaned on it, and thought.",
+   "identity": "caster",
+   "icon_id": "gear_inv_staff_02",
+   "weapon_damage_min": 50,
+   "weapon_damage_max": 68,
+   "attack_speed": 3.3,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "cast:mana",
+    "Who Are We Saying Them To?",
+    null
+   ],
+   "zone": "Hinterlands East",
+   "place": "The Altar of Zul",
+   "x": 37,
+   "y": 129,
+   "scene": "It's propped against the altar, and it's the only clean thing here.",
+   "asked": [
+    "The Altar of Zul",
+    "altar~head~obelisk~column~fence",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "grandfathers_a_bit_crooked": {
+   "name": "Grandfather's, a Bit Crooked",
+   "slot": "main_hand",
+   "item_level": 54,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 19,
+    "stamina": 11
+   },
+   "secondary_stats": {
+    "attack_power": 48
+   },
+   "armor_value": 0,
+   "required_level": 51,
+   "sell_price": 16038,
+   "flavor_text": "He always cut crooked. He knew. He said that it gave it some life.",
+   "identity": "strength",
+   "icon_id": "gear_epic_mace_1h_1",
+   "weapon_damage_min": 123,
+   "weapon_damage_max": 166,
+   "attack_speed": 2.9,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:strike",
+    "About a Third of the Way Up",
+    "nature"
+   ],
+   "zone": "Hinterlands East",
+   "place": "Jintha'Alor",
+   "x": 47,
+   "y": 210,
+   "scene": "You find the crooked one, and there's a gap beside it, and he's left his hammer in the gap.",
+   "asked": [
+    "Jintha'Alor",
+    "steps~brazier~column~block~drum~pile",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "eleven_hundred_noughts": {
+   "name": "Eleven Hundred Noughts",
+   "slot": "off_hand",
+   "item_level": 52,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 10,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "healing_power": 44
+   },
+   "armor_value": 0,
+   "required_level": 49,
+   "sell_price": 8652,
+   "flavor_text": "It's the whole book. He's drawn a very small gryphon in the corner of every page, and if you flick it, it jumps.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "Weather, Lovely",
+    null
+   ],
+   "zone": "Hinterlands East",
+   "place": "The Overlook",
+   "x": 154,
+   "y": 53,
+   "scene": "It's weighted down with a stone, at the best spot on the cliff.",
+   "asked": [
+    "The Overlook",
+    "outcrop~nest~cairn",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "snapjaws_bottom_lip": {
+   "name": "Snapjaw's Bottom Lip",
+   "slot": "off_hand",
+   "item_level": 52,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 18,
+    "strength": 7
+   },
+   "secondary_stats": {
+    "block_value": 16
+   },
+   "armor_value": 530,
+   "required_level": 49,
+   "sell_price": 8652,
+   "flavor_text": "It shut on something, and it's never been told that it can open.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 61,
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "block:strike",
+    "Until It Thunders",
+    "nature"
+   ],
+   "zone": "Hinterlands East",
+   "place": "The Long Beach",
+   "x": 207,
+   "y": 45,
+   "scene": "It's half in the sand, and it's got somebody's good spoon in it.",
+   "asked": [
+    "The Long Beach",
+    "wreck~shell~log",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "oar_used_as_a_leg": {
+   "name": "Oar, Used as a Leg",
+   "slot": "main_hand",
+   "item_level": 52,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_2h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 14,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 36
+   },
+   "armor_value": 0,
+   "required_level": 49,
+   "sell_price": 8652,
+   "flavor_text": "It's got a bandage on it still, and it's signed.",
+   "identity": "strength",
+   "icon_id": "gear_inv_hammer_18",
+   "weapon_damage_min": 124,
+   "weapon_damage_max": 167,
+   "attack_speed": 3.7,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:slow",
+    "She Did Say It Was an Emergency",
+    null
+   ],
+   "zone": "Hinterlands East",
+   "place": "The Low Strand",
+   "x": 210,
+   "y": 189,
+   "scene": "It's in under the wreck, with a card, and the card says 'THANK YOU, IT'S ALL BETTER'.",
+   "asked": [
+    "The Low Strand",
+    "hull~anchor~driftwood",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "whistle_six_blasts_a_minute": {
+   "name": "Whistle, Six Blasts a Minute",
+   "slot": "trinket",
+   "item_level": 51,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 7,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 31
+   },
+   "armor_value": 0,
+   "required_level": 48,
+   "sell_price": 8323,
+   "flavor_text": "It's the signal. You blow six, and you wait a minute, and you listen for three.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_02",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "Somebody's Coming",
+    null
+   ],
+   "zone": "Hinterlands West",
+   "place": "The Bothy",
+   "x": 52,
+   "y": 144,
+   "scene": "It's on a nail by the door, where it always is, with a new bit of string on it.",
+   "asked": [
+    "The Bothy",
+    "cabin~woodpile~bench~cairn~trunks",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "mothers_flight_log": {
+   "name": "Mother's Flight Log",
+   "slot": "off_hand",
+   "item_level": 51,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 14
+   },
+   "secondary_stats": {
+    "spell_power": 32
+   },
+   "armor_value": 0,
+   "required_level": 48,
+   "sell_price": 8323,
+   "flavor_text": "The last entry only says 'Up'.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "Up at Dawn, Saw the Sea",
+    "haste"
+   ],
+   "zone": "Hinterlands West",
+   "place": "Aerie Peak",
+   "x": 41,
+   "y": 53,
+   "scene": "It's under one of the nests, and there's a gryphon lying on it, and she's reading it, or she's pretending to.",
+   "asked": [
+    "Aerie Peak",
+    "nest~cairn~windsock~barrel",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "stretcher_pole": {
+   "name": "Stretcher Pole",
+   "slot": "main_hand",
+   "item_level": 51,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 14,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 48,
+   "sell_price": 8323,
+   "flavor_text": "There's a groove at each end of it, where somebody's hands go.",
+   "identity": "strength",
+   "icon_id": "gear_inv_spear_01",
+   "weapon_damage_min": 121,
+   "weapon_damage_max": 164,
+   "attack_speed": 3.1,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:mend",
+    "All Right, Pal, I've Got You",
+    null
+   ],
+   "zone": "Hinterlands West",
+   "place": "Plaguemist Ravine",
+   "x": 116,
+   "y": 21,
+   "scene": "It's at the bottom of the ravine, with the other one next to it, and they've been laid down side by side.",
+   "asked": [
+    "Plaguemist Ravine",
+    "bone~snag~mushroom",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "fortieth_quiver": {
+   "name": "Fortieth Quiver",
+   "slot": "ranged",
+   "item_level": 51,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "bow",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 10,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 25
+   },
+   "armor_value": 0,
+   "required_level": 48,
+   "sell_price": 8323,
+   "flavor_text": "It's hers. The other thirty-nine are on their hooks.",
+   "identity": "agility",
+   "icon_id": "gear_inv_weapon_bow_07",
+   "weapon_damage_min": 76,
+   "weapon_damage_max": 103,
+   "attack_speed": 2.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:mark",
+    "One for Each of Them",
+    null
+   ],
+   "zone": "Hinterlands West",
+   "place": "Quel'Danil Lodge",
+   "x": 176,
+   "y": 52,
+   "scene": "It's at the end of the row, and it's the only one that hasn't got any dust on it.",
+   "asked": [
+    "Quel'Danil Lodge",
+    "arch~column~lodge~lamp",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "kite_that_never_went_up": {
+   "name": "Kite That Never Went Up",
+   "slot": "back",
+   "item_level": 51,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 13,
+    "agility": 9
+   },
+   "secondary_stats": {
+    "dodge_rating": 6
+   },
+   "armor_value": 51,
+   "required_level": 48,
+   "sell_price": 8323,
+   "flavor_text": "It's got a name on it, and it's a dwarf's name, and it's in crayon.",
+   "identity": "bear",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "dodge:mend",
+    "Any Day Now",
+    null
+   ],
+   "zone": "Hinterlands West",
+   "place": "Valorwind Lake",
+   "x": 68,
+   "y": 82,
+   "scene": "It's lying on the shingle with its tail laid out straight behind it, all ready.",
+   "asked": [
+    "Valorwind Lake",
+    "boulder~falls~giant",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "pebble_from_the_other_pocket": {
+   "name": "Pebble From the Other Pocket",
+   "slot": "ring",
+   "item_level": 51,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 11
+   },
+   "secondary_stats": {
+    "spell_power": 26
+   },
+   "armor_value": 0,
+   "required_level": 48,
+   "sell_price": 8323,
+   "flavor_text": "You move one over for every hundred. He'd got a hole in that pocket.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:mana",
+    "Eight Thousand, Nine Hundred",
+    null
+   ],
+   "zone": "Hinterlands West",
+   "place": "The Creeping Ruin",
+   "x": 122,
+   "y": 87,
+   "scene": "There's a trail of them, a hundred steps apart, and this is the last one.",
+   "asked": [
+    "The Creeping Ruin",
+    "head~stair~column~boulder",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "goat_bell": {
+   "name": "Goat Bell",
+   "slot": "neck",
+   "item_level": 51,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 10,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 25
+   },
+   "armor_value": 0,
+   "required_level": 48,
+   "sell_price": 8323,
+   "flavor_text": "It'd ring, and they'd all come out to see.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:stat",
+    "She Knew What It Meant",
+    "armor"
+   ],
+   "zone": "Hinterlands West",
+   "place": "Shadra'Alor",
+   "x": 104,
+   "y": 160,
+   "scene": "It's hung on a thread over the altar. When you take it down, something a long way off goes still.",
+   "asked": [
+    "Shadra'Alor",
+    "altar~column~egg~curtain",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "khans_very_low_stool": {
    "name": "Khan's Very Low Stool",
    "slot": "off_hand",
@@ -10889,6 +11572,98 @@
    "asked": [
     "The Sixth Point",
     "candelabra",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "fish_ring_handed_in": {
+   "name": "Fish Ring, Handed In",
+   "slot": "ring",
+   "item_level": 53,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 7,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 33
+   },
+   "armor_value": 0,
+   "required_level": 50,
+   "sell_price": 8988,
+   "flavor_text": "There's a whole room of them. This one was at the top.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:mend",
+    "Everybody's Got to Leave Something",
+    null
+   ],
+   "zone": "Jintha'Alor",
+   "place": "The First Landing",
+   "x": 146,
+   "y": 189,
+   "scene": "It's in a bowl, on its own, as if somebody'd meant to give it back.",
+   "asked": [
+    "The First Landing",
+    "column~pile~drum",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "chisel_with_nine_thousand_hands_on_it": {
+   "name": "Chisel With Nine Thousand Hands On It",
+   "slot": "main_hand",
+   "item_level": 55,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 42
+   },
+   "armor_value": 0,
+   "required_level": 52,
+   "sell_price": 16637,
+   "flavor_text": "It's been sharpened so often that there's hardly any of it left.",
+   "identity": "agility",
+   "icon_id": "gear_epic_dagger_1",
+   "weapon_damage_min": 125,
+   "weapon_damage_max": 169,
+   "attack_speed": 1.7,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:again",
+    "One Each",
+    null
+   ],
+   "zone": "Jintha'Alor",
+   "place": "The Top Step",
+   "x": 126,
+   "y": 24,
+   "scene": "It's on the last step, laid down very carefully, with the handle toward you.",
+   "asked": [
+    "The Top Step",
+    "brazier~pile~chair",
     "epic"
    ],
    "how": "prop"
@@ -18727,6 +19502,54 @@
     "Bucklebree Farm",
     "crow~hall~fountain",
     "uncommon"
+   ],
+   "how": "prop"
+  },
+  "hammer_that_somebody_threw": {
+   "name": "Hammer That Somebody Threw",
+   "slot": "main_hand",
+   "item_level": 54,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "mace_2h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 19,
+    "stamina": 11
+   },
+   "secondary_stats": {
+    "attack_power": 48
+   },
+   "armor_value": 0,
+   "required_level": 51,
+   "sell_price": 16038,
+   "flavor_text": "It's as big as you are, and it's got a dwarf's name on it, and he's put 'IF FOUND'.",
+   "identity": "strength",
+   "icon_id": "gear_epic_mace_2h_2",
+   "weapon_damage_min": 166,
+   "weapon_damage_max": 224,
+   "attack_speed": 3.8,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:strike",
+    "It Was True, Then",
+    "nature"
+   ],
+   "zone": "Skulk Rock",
+   "place": "The Bottom",
+   "x": 106,
+   "y": 18,
+   "scene": "It's at the very bottom of the crack, and the crack's the same shape.",
+   "asked": [
+    "The Bottom",
+    "mushroom~boulder",
+    "epic"
    ],
    "how": "prop"
   },
@@ -52250,6 +53073,97 @@
    ],
    "how": "place"
   },
+  "red_sandals_with_a_bead": {
+   "name": "Red Sandals With a Bead",
+   "slot": "feet",
+   "item_level": 54,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 15,
+    "agility": 10
+   },
+   "secondary_stats": {
+    "dodge_rating": 8
+   },
+   "armor_value": 122,
+   "required_level": 51,
+   "sell_price": 9331,
+   "flavor_text": "They're somebody's great-aunt's. They fit.",
+   "identity": "bear",
+   "icon_id": "gear_inv_boots_08",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "crit:mend",
+    "She'd Kept Them Polished",
+    null
+   ],
+   "zone": "The Stair Under the Stair",
+   "place": "The Shelf of Sandals",
+   "x": 28,
+   "y": 151,
+   "scene": "They're on the end of the shelf, side by side, and they're the only ones that you can see your face in.",
+   "asked": [
+    "The Shelf of Sandals",
+    "drawers~baskets",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "something_to_hit": {
+   "name": "Something to Hit",
+   "slot": "off_hand",
+   "item_level": 55,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 25,
+    "strength": 9
+   },
+   "secondary_stats": {
+    "block_value": 22
+   },
+   "armor_value": 726,
+   "required_level": 52,
+   "sell_price": 16637,
+   "flavor_text": "He only wanted there to be a bottom.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_1",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 84,
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "block:strike",
+    "Get Your Feet Apart",
+    "frost"
+   ],
+   "zone": "The Stair Under the Stair",
+   "place": "The Bottom Step",
+   "x": 186,
+   "y": 22,
+   "scene": "It's lying flat on the last step, face up, and there's a dent in the middle of it.",
+   "asked": [
+    "The Bottom Step",
+    "head~steps",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "lead_line_still_going_down": {
    "name": "Lead Line, Still Going Down",
    "slot": "waist",
@@ -57907,6 +58821,53 @@
     "The Breach",
     "burrow~bone~rack",
     "uncommon"
+   ],
+   "how": "prop"
+  },
+  "harp_string_of_hers": {
+   "name": "Harp String of Hers",
+   "slot": "ranged",
+   "item_level": 51,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 11
+   },
+   "secondary_stats": {
+    "spell_power": 26
+   },
+   "armor_value": 0,
+   "required_level": 48,
+   "sell_price": 8323,
+   "flavor_text": "It only does the four notes.",
+   "identity": "caster",
+   "icon_id": "gear_inv_wand_03",
+   "weapon_damage_min": 76,
+   "weapon_damage_max": 103,
+   "attack_speed": 1.7,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "spell:mark",
+    "I'm Here, Where Are You?",
+    null
+   ],
+   "zone": "The Weaver's Cut",
+   "place": "The Loom",
+   "x": 110,
+   "y": 20,
+   "scene": "It's still tied to the wall at the one end, and the other end's just come down.",
+   "asked": [
+    "The Loom",
+    "egg",
+    "rare"
    ],
    "how": "prop"
   },

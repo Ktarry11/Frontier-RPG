@@ -2943,6 +2943,12 @@
        "continent": "eastern_kingdoms"
       },
       {
+       "to": "Hinterlands West",
+       "x": 172,
+       "y": 92,
+       "continent": "eastern_kingdoms"
+      },
+      {
        "to": "Eastern Tirisfal",
        "x": 3,
        "y": 84,
@@ -3249,6 +3255,12 @@
        "x": 136,
        "y": 148,
        "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Hinterlands West",
+       "x": 144,
+       "y": 18,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -3383,6 +3395,12 @@
        "to": "Arathi Central",
        "x": 4,
        "y": 92,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Hinterlands East",
+       "x": 81,
+       "y": 8,
        "continent": "eastern_kingdoms"
       },
       {
@@ -4665,6 +4683,86 @@
        "to": "Wetlands North",
        "x": 148,
        "y": 52,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "Hinterlands West": {
+     "w": 228,
+     "h": 200,
+     "levels": [
+      48,
+      50
+     ],
+     "thumb": "hinterlands_west.png",
+     "ways": [
+      {
+       "to": "The Weaver's Cut",
+       "x": 138,
+       "y": 146,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Eastern Hillsbrad",
+       "x": 8,
+       "y": 160,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Western Plaguelands South",
+       "x": 92,
+       "y": 10,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Hinterlands East",
+       "x": 218,
+       "y": 112,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "Hinterlands East": {
+     "w": 232,
+     "h": 228,
+     "levels": [
+      49,
+      51
+     ],
+     "thumb": "hinterlands_east.png",
+     "ways": [
+      {
+       "to": "Jintha'Alor",
+       "x": 28,
+       "y": 176,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Stair Under the Stair",
+       "x": 104,
+       "y": 176,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Skulk Rock",
+       "x": 138,
+       "y": 86,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Hinterlands West",
+       "x": 8,
+       "y": 112,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Arathi East",
+       "x": 208,
+       "y": 218,
        "continent": "eastern_kingdoms"
       }
      ]
@@ -6770,6 +6868,30 @@
    "zone": "Grom'gol Zeppelin Tower",
    "x": 32,
    "y": 58,
+   "continent": "eastern_kingdoms"
+  },
+  "Jintha'Alor": {
+   "zone": "Hinterlands East",
+   "x": 28,
+   "y": 176,
+   "continent": "eastern_kingdoms"
+  },
+  "The Stair Under the Stair": {
+   "zone": "Hinterlands East",
+   "x": 104,
+   "y": 176,
+   "continent": "eastern_kingdoms"
+  },
+  "Skulk Rock": {
+   "zone": "Hinterlands East",
+   "x": 138,
+   "y": 86,
+   "continent": "eastern_kingdoms"
+  },
+  "The Weaver's Cut": {
+   "zone": "Hinterlands West",
+   "x": 138,
+   "y": 146,
    "continent": "eastern_kingdoms"
   },
   "The Barrow Dens": {

@@ -22,6 +22,12 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (the Hinterlands)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| The Eastern Kingdoms were thin from 48 to 51, and Kyle put the Hinterlands next | Hinterlands West and Hinterlands East: two open maps, Revantusk, two dungeons one on top of the other (Jintha'Alor, and the undead under it that Kyle asked for), each with five bosses and a sixth on heroic, two caves, 34 quests, 21 Storied items (`docs/hinterlands_brief.md`) | `tools/levelling_zone.py hinterlands` |
+
 ## 25 Dec 2026 (the world map, and six hidden places)
 
 | What was wrong | What fixed it | Guard |

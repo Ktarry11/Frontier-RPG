@@ -673,6 +673,12 @@ DARKSHORE = {
     "weather": [{"layer": "atm_fog_bank", "strength": 0.5, "floor": 0.12, "tile": 22, "speed": (5, 1)}, {"layer": "atm_ground_fog", "strength": 0.3, "floor": 0.14, "tile": 13, "speed": (-3, 1)}],
     "glows": {"strength": 1.0},
 }
+#: the Hinterlands: leaf shadow that hardly moves, because there's no wind (25 Dec 2026)
+HINTERLANDS = {
+    "shade": {"layer": "shade_canopy_dapple", "strength": 0.16, "tile": 13, "drift": (0.3, 0.1)},
+    "weather": [{"layer": "atm_ground_fog", "strength": 0.14, "floor": 0.22, "tile": 18, "speed": (1, 0)}],
+    "glows": {"strength": 0.9},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:

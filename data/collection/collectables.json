@@ -3303,6 +3303,7 @@
         "sprite": "assets/creatures/az_cliff_hippogryph.png",
         "worn_by": [
           "Cliff Hippogryph",
+          "Queen of the Roost",
           "The Cuckoo, Who's Been Fed"
         ]
       },
@@ -7810,6 +7811,25 @@
       "needs_art": false
     },
     {
+      "id": "form_cs_golden_drakeling",
+      "name": "Charm of the Cliff Gryphon",
+      "kind": "form",
+      "price": 2120000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Cliff Gryphon.",
+      "effect": {
+        "form_id": "form_cs_golden_drakeling",
+        "form_name": "Cliff Gryphon",
+        "sprite": "assets/creatures/cs_golden_drakeling.png",
+        "worn_by": [
+          "Cliff Gryphon"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_cs_golden_drakeling",
+      "needs_art": false
+    },
+    {
       "id": "form_cs_goldleaf_sprite",
       "name": "Charm of the Goldleaf Sprite",
       "kind": "form",
@@ -7870,6 +7890,25 @@
       },
       "icon_id": "col_charm_elemental",
       "art": "col_form_cs_hauling_golem",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_heartland_griffon",
+      "name": "Charm of the Grounded Razorbeak",
+      "kind": "form",
+      "price": 1420000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Grounded Razorbeak.",
+      "effect": {
+        "form_id": "form_cs_heartland_griffon",
+        "form_name": "Grounded Razorbeak",
+        "sprite": "assets/creatures/cs_heartland_griffon.png",
+        "worn_by": [
+          "Grounded Razorbeak"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_heartland_griffon",
       "needs_art": false
     },
     {
@@ -9511,6 +9550,7 @@
         "sprite": "assets/creatures/cs_shardlight_bat.png",
         "worn_by": [
           "Loose Pair of Wings",
+          "Rock-Sick Bat",
           "Seam Bat"
         ]
       },
@@ -11255,7 +11295,8 @@
         "worn_by": [
           "Gust Left Over",
           "Perfectly Calm",
-          "The Breath That Blew It"
+          "The Breath That Blew It",
+          "The Wind Under the Stair"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11322,20 +11363,21 @@
     },
     {
       "id": "form_cv_moss_wolf",
-      "name": "Charm of the Moss-Back Wolf",
+      "name": "Charm of the Silvermane Howler",
       "kind": "form",
-      "price": 3420000,
+      "price": 2140000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Moss-Back Wolf.",
+      "blurb": "Walk the map as a Silvermane Howler.",
       "effect": {
         "form_id": "form_cv_moss_wolf",
-        "form_name": "Moss-Back Wolf",
+        "form_name": "Silvermane Howler",
         "sprite": "assets/creatures/cv_moss_wolf.png",
         "worn_by": [
-          "Moss-Back Wolf"
+          "Moss-Back Wolf",
+          "Silvermane Howler"
         ]
       },
-      "icon_id": "col_charm_plant",
+      "icon_id": "col_charm_bird",
       "art": "col_form_cv_moss_wolf",
       "needs_art": false
     },
@@ -15340,7 +15382,8 @@
         "form_name": "Fused Bat",
         "sprite": "assets/creatures/dw_fused_bat.png",
         "worn_by": [
-          "Fused Bat"
+          "Fused Bat",
+          "Ravine Shrieker"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -15728,6 +15771,7 @@
         "form_name": "Three-Age Wolf",
         "sprite": "assets/creatures/dw_three_age_wolf.png",
         "worn_by": [
+          "The Grey Who Walks Behind",
           "Three-Age Wolf"
         ]
       },
@@ -15952,6 +15996,7 @@
           "Crag Stormling",
           "Draught From Under the Door",
           "Errata",
+          "Gust That Can't Get Out",
           "Hoodoo Dust Devil",
           "Outer Wind",
           "Ridge Stormbinder",
@@ -17370,6 +17415,7 @@
         "sprite": "assets/creatures/fe_ironfur_bear.png",
         "worn_by": [
           "Fog Grove Ironfur",
+          "Granite Bear",
           "Ironfur Bear",
           "Old Grizzlegut"
         ]
@@ -19351,6 +19397,7 @@
           "Pulpwright",
           "Sheetfall",
           "Smolderhide",
+          "Step Nine Thousand and One",
           "The Barrow Warden",
           "The Glass Colossus",
           "The Ring Warden",
@@ -20853,6 +20900,158 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_hg_scarlet_charger",
+      "needs_art": false
+    },
+    {
+      "id": "form_hin_fallen_axe",
+      "name": "Charm of the Fallen Axe-Bearer",
+      "kind": "form",
+      "price": 3210000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fallen Axe-Bearer.",
+      "effect": {
+        "form_id": "form_hin_fallen_axe",
+        "form_name": "Fallen Axe-Bearer",
+        "sprite": "assets/creatures/hin_fallen_axe.png",
+        "worn_by": [
+          "Fallen Axe-Bearer"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_hin_fallen_axe",
+      "needs_art": false
+    },
+    {
+      "id": "form_hin_fallen_doctor",
+      "name": "Charm of the Fallen Witch Doctor",
+      "kind": "form",
+      "price": 2370000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fallen Witch Doctor.",
+      "effect": {
+        "form_id": "form_hin_fallen_doctor",
+        "form_name": "Fallen Witch Doctor",
+        "sprite": "assets/creatures/hin_fallen_doctor.png",
+        "worn_by": [
+          "Fallen Witch Doctor"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_hin_fallen_doctor",
+      "needs_art": false
+    },
+    {
+      "id": "form_hin_fallen_hunter",
+      "name": "Charm of the Fallen Headhunter",
+      "kind": "form",
+      "price": 3260000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fallen Headhunter.",
+      "effect": {
+        "form_id": "form_hin_fallen_hunter",
+        "form_name": "Fallen Headhunter",
+        "sprite": "assets/creatures/hin_fallen_hunter.png",
+        "worn_by": [
+          "Fallen Headhunter"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_hin_fallen_hunter",
+      "needs_art": false
+    },
+    {
+      "id": "form_hin_first_over",
+      "name": "Charm of The First One Over",
+      "kind": "form",
+      "price": 4570000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The First One Over, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hin_first_over",
+        "form_name": "The First One Over",
+        "sprite": "assets/creatures/hin_first_over.png",
+        "worn_by": [
+          "The First One Over"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hin_first_over",
+      "needs_art": false
+    },
+    {
+      "id": "form_hin_ixwani",
+      "name": "Charm of Ix'wani, Who Pairs the Sandals",
+      "kind": "form",
+      "price": 3370000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Ix'wani, Who Pairs the Sandals, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hin_ixwani",
+        "form_name": "Ix'wani, Who Pairs the Sandals",
+        "sprite": "assets/creatures/hin_ixwani.png",
+        "worn_by": [
+          "Ix'wani, Who Pairs the Sandals"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_hin_ixwani",
+      "needs_art": false
+    },
+    {
+      "id": "form_hin_landing_ghost",
+      "name": "Charm of the Landing Ghost",
+      "kind": "form",
+      "price": 3220000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Landing Ghost.",
+      "effect": {
+        "form_id": "form_hin_landing_ghost",
+        "form_name": "Landing Ghost",
+        "sprite": "assets/creatures/hin_landing_ghost.png",
+        "worn_by": [
+          "Landing Ghost"
+        ]
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_hin_landing_ghost",
+      "needs_art": false
+    },
+    {
+      "id": "form_hin_pusher",
+      "name": "Charm of High Priest Mal'kiri, Who Did the Pushing",
+      "kind": "form",
+      "price": 4920000,
+      "rarity": "epic",
+      "blurb": "Walk the map as High Priest Mal'kiri, Who Did the Pushing, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hin_pusher",
+        "form_name": "High Priest Mal'kiri, Who Did the Pushing",
+        "sprite": "assets/creatures/hin_pusher.png",
+        "worn_by": [
+          "High Priest Mal'kiri, Who Did the Pushing"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_hin_pusher",
+      "needs_art": false
+    },
+    {
+      "id": "form_hin_still_falling",
+      "name": "Charm of Somebody Who's Still Falling",
+      "kind": "form",
+      "price": 4570000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Somebody Who's Still Falling, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hin_still_falling",
+        "form_name": "Somebody Who's Still Falling",
+        "sprite": "assets/creatures/hin_still_falling.png",
+        "worn_by": [
+          "Somebody Who's Still Falling"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hin_still_falling",
       "needs_art": false
     },
     {
@@ -22898,7 +23097,8 @@
         "form_name": "Noxious Slime",
         "sprite": "assets/creatures/mar_noxious_slime.png",
         "worn_by": [
-          "Noxious Slime"
+          "Noxious Slime",
+          "The Slow Green"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -23663,7 +23863,8 @@
         "form_name": "Drowsing Drake",
         "sprite": "assets/creatures/md_drowsing_drake.png",
         "worn_by": [
-          "Drowsing Drake"
+          "Drowsing Drake",
+          "Seradane Sleepwalker"
         ]
       },
       "icon_id": "col_charm_dragonkin",
@@ -25392,6 +25593,7 @@
         "sprite": "assets/creatures/ooze_acid_2.png",
         "worn_by": [
           "Deviate Ooze",
+          "Green That Got In",
           "Hollowing Ooze",
           "Slag Ooze",
           "Sourwater Ooze",
@@ -26078,6 +26280,7 @@
         "sprite": "assets/creatures/pl_flesh_golem.png",
         "worn_by": [
           "Crossing Abomination",
+          "Everybody Who Landed",
           "Risen Construct",
           "Wax That Remembers a Face"
         ]
@@ -27269,6 +27472,7 @@
         "sprite": "assets/creatures/qg_palemane_howler.png",
         "worn_by": [
           "Kyle the Frenzied",
+          "Old Gnasher",
           "Palemane Howler"
         ]
       },
@@ -27431,20 +27635,21 @@
     },
     {
       "id": "form_qg_thornback_wolf",
-      "name": "Charm of the Thornback Prairie Wolf",
+      "name": "Charm of the Vilebranch Kennel Dog",
       "kind": "form",
-      "price": 2700000,
+      "price": 1580000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Thornback Prairie Wolf.",
+      "blurb": "Walk the map as a Vilebranch Kennel Dog.",
       "effect": {
         "form_id": "form_qg_thornback_wolf",
-        "form_name": "Thornback Prairie Wolf",
+        "form_name": "Vilebranch Kennel Dog",
         "sprite": "assets/creatures/qg_thornback_wolf.png",
         "worn_by": [
-          "Thornback Prairie Wolf"
+          "Thornback Prairie Wolf",
+          "Vilebranch Kennel Dog"
         ]
       },
-      "icon_id": "col_charm_plant",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_qg_thornback_wolf",
       "needs_art": false
     },
@@ -34850,6 +35055,7 @@
           "Scar Bone Construct",
           "Scourge Pit Guard",
           "Skeletal Guardian",
+          "Step-Layer, Long Dead",
           "Wandering Skeleton"
         ]
       },
@@ -34890,6 +35096,7 @@
         "sprite": "assets/creatures/slime_green_2.png",
         "worn_by": [
           "Deepmuck",
+          "Jade Ooze of the Rock",
           "Sludge Elemental",
           "Something in a Jar"
         ]
@@ -35076,6 +35283,7 @@
           "The Archmage's Shade",
           "The Bone Choir",
           "The Erased",
+          "The Hand in Your Back",
           "Unfettered Spirit",
           "Vengeful Phantom"
         ]
@@ -35198,6 +35406,7 @@
           "Redrock Matriarch",
           "Rot Hide Slitherer",
           "Salt-Crusted Drone",
+          "Shadra's Broodling",
           "Spider Behind the Dresser",
           "Undercrust Swarmer",
           "Vicious Night Web Spider"
@@ -35229,6 +35438,7 @@
           "Night Web Spider",
           "Silverpine Spider",
           "The Last Tenant",
+          "Thread-Runner",
           "Washline Scuttler"
         ]
       },
@@ -35238,20 +35448,21 @@
     },
     {
       "id": "form_spider_broodmother_1",
-      "name": "Charm of Broodmother Sarrix",
+      "name": "Charm of the Web-Hung Broodmother",
       "kind": "form",
       "price": 1540000,
       "rarity": "rare",
-      "blurb": "Walk the map as Broodmother Sarrix, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as a Web-Hung Broodmother.",
       "effect": {
         "form_id": "form_spider_broodmother_1",
-        "form_name": "Broodmother Sarrix",
+        "form_name": "Web-Hung Broodmother",
         "sprite": "assets/creatures/spider_broodmother_1.png",
         "worn_by": [
           "Broodmother Nesh'ka",
           "Broodmother Sarrix",
           "Broodmother Silka",
-          "The Silken Bride"
+          "The Silken Bride",
+          "Web-Hung Broodmother"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -35271,6 +35482,7 @@
         "sprite": "assets/creatures/spider_broodmother_2.png",
         "worn_by": [
           "Brood Tender",
+          "The Last of Shadra's Daughters",
           "Thunder Broodmother"
         ]
       },
@@ -37637,7 +37849,8 @@
         "sprite": "assets/creatures/swamp_snapping_turtle.png",
         "worn_by": [
           "Alligator Snapper",
-          "Bedwater Snapper"
+          "Bedwater Snapper",
+          "Saltwater Snapjaw"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -38936,6 +39149,7 @@
           "Pit-Bound Gladiator",
           "Sandfury Scavenger",
           "Thaka the Unburied",
+          "Toll-Keeper Mazj'in",
           "Voodoo Troll",
           "Witherbark Headhunter",
           "Zalazane Berserker",
@@ -38965,6 +39179,7 @@
           "Mossflayer Scout",
           "Sandfury Axethrower",
           "Veilspeaker Zul'Rath",
+          "Vilebranch Scout",
           "Witherbark Berserker",
           "Zalazane",
           "Zul'Marosh Vinespeaker",
@@ -38989,6 +39204,7 @@
         "worn_by": [
           "Gurbashi Drum-Caller",
           "Ja'kesh the Unchained",
+          "Vilebranch Headhunter",
           "Zalazane Fetish-Carver",
           "Zul'Rath Shrinekeeper",
           "Zul'gar Hammerfall"
@@ -39019,6 +39235,7 @@
           "Pit Bloodcaller",
           "Ragefire Shaman",
           "Sandfury Hexxer",
+          "Vilebranch Soul-Drummer",
           "Voodoo Adept",
           "Witherbark Shadowcaster",
           "Witherbark Venomweaver"
@@ -39042,6 +39259,7 @@
         "worn_by": [
           "Blackwood Snapjaw",
           "Darrowmere Snapjaw",
+          "Grandfather Snapjaw",
           "Iris Snapjaw",
           "Mossback Snapper",
           "Old Darrowjaw",
@@ -40503,7 +40721,8 @@
         "sprite": "assets/creatures/um_heron_of_seven_necks.png",
         "worn_by": [
           "The Heron Who Lost Them",
-          "The Heron of Seven Necks"
+          "The Heron of Seven Necks",
+          "What They Thought Was Up There"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -43339,6 +43558,7 @@
         "worn_by": [
           "Every Fight He Ever Won",
           "Mossflayer Warrior",
+          "Vile Priestess Hexx",
           "Zul'Mashar the Last"
         ]
       },
@@ -43484,7 +43704,8 @@
           "Riverbank Ghoul",
           "Saltbound Shambler",
           "Scourge Warrior",
-          "Sunken Drover"
+          "Sunken Drover",
+          "The One Who Fell Off"
         ]
       },
       "icon_id": "col_charm_wolf",

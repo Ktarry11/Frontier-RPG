@@ -106,6 +106,14 @@ ZONES = {
                ("Auberdine", (102, 10), (102, 17), "", (1, 1), "Darkshore North", (106, 214)),
                ("Auberdine", (104, 106), (104, 98), "", (1, 1), "Darkshore South", (104, 18))],
         biome="coastal", backgrounds={"Darkshore North": "fe_fog_groves", "Darkshore South": "fe_fog_groves", "Auberdine": "cb_wrack_shore", "The Lamplit House": "dm_evening_before", "Cliffspring Falls": "mg_drowned_moon", "Blackwood Den": "cb_rootmothers_hollow"}, effects="DARKSHORE"),
+    # the stair with one more step on it every morning (docs/hinterlands_brief.md)
+    "The Hinterlands": dict(
+        open={"Hinterlands West": "handbuilt_home_hinterlands_west", "Hinterlands East": "handbuilt_home_hinterlands_east"}, deeps="handbuilt_home_hinterlands_deeps", dungeon=("Jintha'Alor", "The Stair Under the Stair"),
+        doors=[("Eastern Hillsbrad", (144, 18), (144, 21), "cave_entrances/ent_gate_logs", (7, 6), "Hinterlands West", (16, 160)),
+               ("Western Plaguelands South", (172, 92), (172, 95), "cave_entrances/ent_gate_pass_cairns", (7, 6), "Hinterlands West", (92, 18)),
+               ("Arathi East", (81, 8), (81, 11), "cave_entrances/ent_gate_rope_bridge", (7, 6), "Hinterlands East", (208, 210)),
+               ("Hinterlands West", (218, 112), (210, 112), "", (1, 1), "Hinterlands East", (16, 112))],
+        biome="mythical_forest", backgrounds={"Hinterlands West": "fe_giant_forest", "Hinterlands East": "fe_giant_forest", "Jintha'Alor": "mountain", "The Stair Under the Stair": "dark_dungeon", "The Weaver's Cut": "bs_egg_cave", "Skulk Rock": "mossy_dungeon"}, effects="HINTERLANDS"),
 }
 
 
