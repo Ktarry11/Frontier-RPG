@@ -19,7 +19,14 @@ import build_secrets_pass3 as P3        # noqa: E402
 TAG = "home_hidden"
 #: hidden map -> (its parent, the parent's map module, what you see when you've found it)
 HIDDEN = {"The Far Bank": ("The Old Herd", "tools.handbuilt_home_old_herd", "There's a dent in the floor of this, as big as a bed, and it's got a heel."),
-          "April": ("The Winter Ground", "tools.handbuilt_home_winter_ground", "The snow's gone soft back here, and there's something green in it, and it's only the one leaf.")}
+          "April": ("The Winter Ground", "tools.handbuilt_home_winter_ground", "The snow's gone soft back here, and there's something green in it, and it's only the one leaf."),
+          "Noon": ("Darkshore South", "tools.handbuilt_home_darkshore_south", "It's warm in here. There's a bar of light on the ground, and it's got an edge to it, and there's sand in it."),
+          "The Shady Rest": ("The Drowned Road", "tools.handbuilt_home_dustwallow_road", "There's a flagstone, and it's black, and it's still hot. You can smell woodsmoke, and somebody's supper."),
+          "The Old Bed": ("The Headwaters", "tools.handbuilt_home_headwaters", "The ground's all round stones back here, and they're bone dry, and they go off downhill in a line."),
+          "Low Water": ("The Standing Sea", "tools.handbuilt_home_standing_sea", "There's a wet footprint, and it's going down, and there's another one in front of it."),
+          # the two that are behind one of those: the parent's a hidden map itself (tools/handbuilt_skull_zones.py)
+          "The Tickle": ("Noon", None, "There's a cold wind coming out of this, and there's snow in it, and it smells of frying bread."),
+          "The Batad Terraces": ("Low Water", None, "Somebody's cut a step here. It's green on the top, and there's another one above it.")}
 
 
 def main():
@@ -28,12 +35,12 @@ def main():
     keep = [s for s in doc["secrets"] if not s.get(TAG)]
     out = []
     for to, (parent, name, found) in HIDDEN.items():
-        mod = importlib.import_module(name)
+        mod = importlib.import_module(name or "tools.handbuilt_skull_zones")
         with contextlib.redirect_stdout(io.StringIO()):
-            tm = mod.generate()
+            tm = mod.generate() if name else mod.build_zone(parent)
         taken = P3.taken_tiles(keep + out, parent)
         cands = P3.glades(tm, taken) or P3.nooks(tm, taken)
-        cands = [c for c in cands if D._hinted(tm, mod, dict(c, kind="glade"), 11)] or cands
+        cands = [c for c in cands if name and D._hinted(tm, mod, dict(c, kind="glade"), 11)] or cands
         if not cands:
             print(f"FAILED: no room for the way into {to}")
             return 1

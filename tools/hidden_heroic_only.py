@@ -146,4 +146,17 @@ HIDDEN_HEROIC_ONLY = {
                                "It came in on the bank a week after. It's a good hat, and it fits nobody, and nobody's ever thrown it out.", "skull"),
     "The Last Bit of Snow": ("hh_first_one_she_ever_saw", "First One She Ever Saw", "off_hand", "weapon", "tome", "spirit_healer",
                              "It's a daffodil. There are nine thousand others, and this is the one that she cried at.", "skull"),
+    # ---- Darkshore, Dustwallow, the Headwaters and the Standing Sea (25 Dec 2026)
+    "Eleven Hundred Noons": ("hh_shade_you_brought_with_you", "Shade You Brought With You", "back", "armor", None, "assassin",
+                             "It's cool in there, and it smells of trees, and it comes along behind you.", "skull"),
+    "The Night It Burned": ("hh_last_one_out", "Last One Out", "feet", "armor", "mail", "hunter_crit",
+                            "He'd gone back for the cat. She was already in the yard.", "skull"),
+    "The Last Deep Pool": ("hh_willow_that_leaned_in", "Willow That Leaned In", "main_hand", "weapon", "staff", "frost",
+                           "It's been listening to the same bend in the same river since it was a twig.", "skull"),
+    "What the Sea Left to Mind the Place": ("hh_back_in_a_minute", "Back in a Minute", "chest", "armor", "plate", "tank",
+                                            "It's a sign, and it hung on the door for sixty years, and it's the best steel that you've ever seen.", "skull"),
+    "The Berg That Grounded": ("hh_ninety_one_cups", "One of Ninety-One Cups", "off_hand", "weapon", "tome", "healer",
+                               "It's got a chip in the rim, and she knows whose it is.", "frontier"),
+    "The Idaw": ("hh_call_on_your_right", "Call on Your Right", "head", "armor", "leather", "skirmisher",
+                 "It's the good side. You get up, and you go to work, and everything goes well.", "frontier"),
 }

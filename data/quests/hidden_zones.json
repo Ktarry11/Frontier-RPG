@@ -14316,6 +14316,1535 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_noon_shade",
+      "title": "A Bit of Shade",
+      "giver_npc_id": "hz_noon_stennis",
+      "zone": "noon",
+      "level_min": 19,
+      "level_max": 21,
+      "elite": false,
+      "description": "I was in the third dory. We went out for cod, the morning that it all happened, and I lost the other two in the fog, and I rowed for the bit that was brightest. So here I am. It's twelve o'clock. It's been twelve o'clock for three years. I'd a grand time for the first of them. I've not got a watch, but my stomach says that it's time for my lunch, and I eat my lunch, and it still says it. What I'd like is a sit-down in the shade, and there isn't any. It's straight overhead, and the shadows have all shrunk up to nothing, and they've gone wild. If you could catch me a few, I could sew them together. And see to those hot things on the rocks, or I'll never get near the driftwood.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "noon_shadow",
+          "count": 5
+        },
+        {
+          "type": "kill",
+          "target": "Heat Off the Stones",
+          "count": 5
+        }
+      ],
+      "reward_exp": 2075,
+      "reward_gold": 7942,
+      "accept_text": "They go for your heels. You've got to stamp, and then grab it while it's flat.",
+      "turn_in_text": "Hold that corner. Now that's what I call an awning!\n\nOh, that's lovely. That's the first time I've been able to open both eyes at once.\n\nYou've come from Auberdine? How are they all? Is it still foggy? It was only foggy for a bit, when I left.",
+      "unique_item_defs": [
+        {
+          "name": "Patchwork Shade",
+          "slot": "back",
+          "item_level": 23,
+          "rarity": "rare",
+          "required_level": 19,
+          "primary_stats": {
+            "intellect": 3,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Sand-Shoes",
+          "slot": "feet",
+          "item_level": 23,
+          "rarity": "rare",
+          "required_level": 19,
+          "primary_stats": {
+            "strength": 2,
+            "agility": 2
+          },
+          "armor_type": "leather",
+          "armor_value": 52,
+          "label": "Leather Boots (Agi/Crit)",
+          "secondary_stats": {
+            "attack_power": 13
+          }
+        },
+        {
+          "name": "Cod-Splitter's Bracers",
+          "slot": "wrist",
+          "item_level": 23,
+          "rarity": "rare",
+          "required_level": 19,
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 3
+          },
+          "armor_type": "plate",
+          "armor_value": 125,
+          "label": "Plate Bracers (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_noon_lunch"
+    },
+    {
+      "quest_id": "hz_noon_lunch",
+      "title": "The Long Lunch (Elite)",
+      "giver_npc_id": "hz_noon_stennis",
+      "zone": "noon",
+      "level_min": 21,
+      "level_max": 23,
+      "elite": true,
+      "description": "You're not having me on, it's really been three years? I'd have said it was a fortnight. I've got to get back, Mother'll have my dinner on, she'll have had it on for three years. I'd a boat. It's over on the big bar, under those trees, with the hammock. Well, I say it's a boat. There's a turtle on it. He came up for a doze on the first day, and there's never been an afternoon, so he's never got up. I've asked him. I've pushed him with an oar. He's about as big as a chapel, and he's not a bit pleased to be woken. And I can't put a sandwich down to have a think about it, because of those gulls.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Long Lunch",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Gull That Wants Your Lunch",
+          "count": 5
+        }
+      ],
+      "reward_exp": 3990,
+      "reward_gold": 15960,
+      "accept_text": "He always rolls to the left, so you'll want to be on the right.",
+      "turn_in_text": "He's in the water, and he's swimming! Look at the face on him, he's having the time of his life!\n\nAnd she's sound. She's as dry as a bone, but she'll take up. There's my jacket. I'd wondered where that was.\n\nNow all I need's a tide, and you don't get one of those until it's a quarter past.",
+      "unique_item_defs": [
+        {
+          "name": "Dory-Oar",
+          "slot": "two_hand",
+          "item_level": 25,
+          "rarity": "rare",
+          "required_level": 21,
+          "weapon_type": "polearm",
+          "primary_stats": {
+            "agility": 18,
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "weapon_damage_min": 66,
+          "weapon_damage_max": 89,
+          "attack_speed": 3.3,
+          "label": "Polearm (Agi/Int/AP)"
+        },
+        {
+          "name": "Jacket Off the Thwart",
+          "slot": "chest",
+          "item_level": 25,
+          "rarity": "rare",
+          "required_level": 21,
+          "primary_stats": {
+            "agility": 10,
+            "stamina": 10
+          },
+          "armor_type": "leather",
+          "armor_value": 82,
+          "label": "Leather Chest (Agi/Sta)"
+        },
+        {
+          "name": "Ring Off the Tiller",
+          "slot": "ring",
+          "item_level": 25,
+          "rarity": "rare",
+          "required_level": 21,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "label": "Ring (Int/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_noon_quarter_past"
+    },
+    {
+      "quest_id": "hz_noon_quarter_past",
+      "title": "A Quarter Past (Elite)",
+      "giver_npc_id": "hz_noon_stennis",
+      "zone": "noon",
+      "level_min": 21,
+      "level_max": 23,
+      "elite": true,
+      "description": "I've been working it out, under my awning. It's the fog, isn't it? You've got three years of it out there, and nobody's had a noon in all that time. But you can't stop a noon coming. It's got to go somewhere. So they've all come here, one on top of the other, and there's no room for them to get by. That's eleven hundred noons, in a heap, and the one at the bottom wants to be one o'clock, and it can't. They're all out on the last bar. You can't look at it. I'll bet that there's an old fellow back home who's been asking after them, too. If you could break that up for me, then I'd have an afternoon. I'd nearly forgotten that you got those.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Eleven Hundred Noons",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Crab With a Tan",
+          "count": 4
+        }
+      ],
+      "reward_exp": 3990,
+      "reward_gold": 15960,
+      "accept_text": "You'll want to go with your hat down, and look at its feet. It'll come at you all together, so let the first one go by.",
+      "turn_in_text": "Did you feel that? There's a breeze!\n\nLook at your shadow, look, it's over there! It's as long as your arm! What's that make it? That's a quarter past! It's a quarter past twelve!\n\nI'll take one of these home for Uncle Ambrose, in a jar. He'll say that he told us so. I'll be home for tea. I'm going to have *tea*.",
+      "unique_item_defs": [
+        {
+          "name": "Noon in a Jar",
+          "slot": "off_hand",
+          "item_level": 25,
+          "rarity": "rare",
+          "required_level": 21,
+          "weapon_type": "tome",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "label": "Off-Hand (Int/Spi)"
+        },
+        {
+          "name": "Afternoon Blade",
+          "slot": "main_hand",
+          "item_level": 25,
+          "rarity": "rare",
+          "required_level": 21,
+          "weapon_type": "sword_1h",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 4
+          },
+          "weapon_damage_min": 48,
+          "weapon_damage_max": 66,
+          "attack_speed": 2.4,
+          "label": "Sword (Str/Sta)"
+        },
+        {
+          "name": "Hat for the Row Home",
+          "slot": "head",
+          "item_level": 25,
+          "rarity": "rare",
+          "required_level": 21,
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_type": "mail",
+          "armor_value": 111,
+          "label": "Mail Helm (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_tickle_wolves",
+      "title": "Nobody Left to Mind",
+      "giver_npc_id": "hz_tickle_clarabel",
+      "zone": "the_tickle",
+      "level_min": 22,
+      "level_max": 24,
+      "elite": false,
+      "description": "They moved us, you know. The government did it. There were ninety-one of us in this cove, and they gave every man six hundred dollars, and we put the houses on rafts, and we floated them down the bay. I was nineteen. Then I'm eighty, and I'm sitting in a chair in a home with a window that looks at a car park, and there's a bang, and I'm here. It's all come back, the cliffs and the ice and the whole of it, and there's not a soul in it but me! And there's wolves. There's been no wolves on the island since my grandfather's day, and they've come back as well. I don't mind the company, but they've had the door off the hen house. And the harbor's full of ice, and it's grinding away at the stage.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Newfoundland Wolf",
+          "count": 5
+        },
+        {
+          "type": "kill",
+          "target": "Harbor Ice",
+          "count": 5
+        }
+      ],
+      "reward_exp": 2403,
+      "reward_gold": 9196,
+      "accept_text": "If the ice opens up, then jump. Don't stand there thinking about it. That's how you tell a Come-From-Away.",
+      "turn_in_text": "You'd have done well on the ice, you've got good knees.\n\nThere's a plate of toutons there. That's fried bread, with molasses. You'll eat it, and then you'll eat another one.\n\nThat was our house, there, on the end. It's a funny thing. It's got the same wallpaper.",
+      "unique_item_defs": [
+        {
+          "name": "Hen-House Hinge",
+          "slot": "main_hand",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 9
+          },
+          "weapon_damage_min": 50,
+          "weapon_damage_max": 68,
+          "attack_speed": 2.6,
+          "label": "Mace (Str/Sta)"
+        },
+        {
+          "name": "Ice-Jumper's Boots",
+          "slot": "feet",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_type": "mail",
+          "armor_value": 94,
+          "label": "Mail Boots (Agi/Int/AP)"
+        },
+        {
+          "name": "Molasses-Sticky Mitts",
+          "slot": "hands",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_type": "cloth",
+          "armor_value": 29,
+          "label": "Cloth Gloves (Int/Spi/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_tickle_letters"
+    },
+    {
+      "quest_id": "hz_tickle_letters",
+      "title": "Dear Mother",
+      "giver_npc_id": "hz_tickle_clarabel",
+      "zone": "the_tickle",
+      "level_min": 23,
+      "level_max": 25,
+      "elite": false,
+      "description": "I wrote to my mother every week, from the new place. She wouldn't go. There were four of them who wouldn't, old ones, and they stopped on, and there was no mail boat anymore. I'd give the letters to anybody who was going up the shore. I never heard back. I thought that she was cross with me. I've thought it for sixty years. And I was up at the bird cliffs yesterday, looking for eggs, and there's a turr sitting on her nest, and it's *paper*. It's my handwriting! They got here! They got as far as the cliff, and there was nobody to carry them down. Would you get me what you can of them? You'll have to go up by the barrens, and the caribou have got young, so they're not in a mood.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "tickle_letter",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Woodland Caribou",
+          "count": 4
+        }
+      ],
+      "reward_exp": 2512,
+      "reward_gold": 9614,
+      "accept_text": "They'll all go up together when you get close. You put your arms over your head, and you say sorry to them.",
+      "turn_in_text": "'Dear Mother, the new house has got a tap.' Listen to me. I was so pleased with that tap.\n\nShe never got one of them. Then she wasn't cross.\n\nI'm going to go up to the house, and I'm going to sit on the end of her bed, and I'm going to read them out. It's all right, I know that she's not there. I'll do it anyway.",
+      "unique_item_defs": [
+        {
+          "name": "Letter-Carrier's Satchel Strap",
+          "slot": "waist",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 7
+          },
+          "armor_type": "leather",
+          "armor_value": 61,
+          "label": "Leather Belt (Agi/Sta)"
+        },
+        {
+          "name": "Reading Glasses on a String",
+          "slot": "neck",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 7
+          },
+          "label": "Necklace (Int/Spi)"
+        },
+        {
+          "name": "Barrens-Walker's Greaves",
+          "slot": "legs",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_type": "plate",
+          "armor_value": 212,
+          "label": "Plate Legs (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_tickle_hag"
+    },
+    {
+      "quest_id": "hz_tickle_hag",
+      "title": "The Old Hag (Elite)",
+      "giver_npc_id": "hz_tickle_clarabel",
+      "zone": "the_tickle",
+      "level_min": 24,
+      "level_max": 26,
+      "elite": true,
+      "description": "I read her the first two, and I dropped off in the chair, and I woke up, and I couldn't move. There was somebody on my chest. We all knew about her, when I was small. She's called the Old Hag. You'd be lying on your back, and you'd be wide awake, and she'd be sitting there, and you couldn't call out. My father used to put a board on his front with the nails sticking up. She's in Mother's room. I don't know if she's been there the whole time, or if she came in when the house was empty, but it's *my* mother's room, and I've got nineteen more letters. I'm eighty, and I've been frightened of her since I was four. I've had enough of it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Old Hag",
+          "count": 1
+        }
+      ],
+      "reward_exp": 4560,
+      "reward_gold": 18240,
+      "accept_text": "If you find that you can't move, then try it with the one finger. If you can get the one finger to go, then the rest of you'll follow.",
+      "turn_in_text": "She's gone right out of the house?\n\nThen I'm going to open all of the windows.\n\nDo you know what was under the bed? It's a box, and it's full of letters. They're all to me, there's one for every week. She'd nobody to give them to either.\n\nYou'll have to excuse me, my love. I've got sixty years of post.",
+      "unique_item_defs": [
+        {
+          "name": "Box From Under the Bed",
+          "slot": "off_hand",
+          "item_level": 28,
+          "rarity": "rare",
+          "required_level": 24,
+          "weapon_type": "tome",
+          "primary_stats": {
+            "stamina": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "label": "Off-Hand (Int/Spi/Healing)"
+        },
+        {
+          "name": "One Finger, Then the Rest",
+          "slot": "main_hand",
+          "item_level": 28,
+          "rarity": "rare",
+          "required_level": 24,
+          "weapon_type": "fist_weapon",
+          "primary_stats": {
+            "strength": 10,
+            "agility": 10
+          },
+          "weapon_damage_min": 53,
+          "weapon_damage_max": 72,
+          "attack_speed": 1.8,
+          "label": "Fist (Str/Agi)"
+        },
+        {
+          "name": "Father's Nailed Cuffs",
+          "slot": "wrist",
+          "item_level": 28,
+          "rarity": "rare",
+          "required_level": 24,
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 6,
+            "dodge_rating": 4
+          },
+          "armor_type": "plate",
+          "armor_value": 152,
+          "label": "Plate Bracers (Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_tickle_berg"
+    },
+    {
+      "quest_id": "hz_tickle_berg",
+      "title": "Growler (Elite)",
+      "giver_npc_id": "hz_tickle_clarabel",
+      "zone": "the_tickle",
+      "level_min": 24,
+      "level_max": 26,
+      "elite": true,
+      "description": "There's one more thing, and then I'll let you alone. There's a berg in the mouth of the tickle. They come down every spring from the north, they're as big as a cathedral, and they go by, and you wave. This one's grounded. It's stuck fast on the bottom, and it's got the whole harbor stopped up behind it, and there's bears coming ashore off the ice. I've been thinking. If I'm here, then I can't be the only one. There were ninety-one of us. There'll be somebody else in a chair somewhere, looking at a car park. If they came home, they'd come by the water, wouldn't they? They'd come around that point. I'd like it to be open. I'd like to have the lamp lit.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Berg That Grounded",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "White Bear Off the Pack",
+          "count": 4
+        }
+      ],
+      "reward_exp": 4560,
+      "reward_gold": 18240,
+      "accept_text": "When it creaks, it's thinking about rolling. You don't want to be underneath it when it's made up its mind.",
+      "turn_in_text": "There she goes, she's away! Look at her, she's turning round, and she's as blue as anything!\n\nYou can see right out. I'd forgotten how far you could see.\n\nI've put the kettle on, and I've put out ninety-one cups. Well, I've put out eleven, that's all that there is. They can take it in turns.\n\n...Is that an engine? Hush a minute. Is that a boat?",
+      "unique_item_defs": [
+        {
+          "name": "Lamp in the Window",
+          "slot": "neck",
+          "item_level": 28,
+          "rarity": "rare",
+          "required_level": 24,
+          "primary_stats": {
+            "stamina": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "label": "Necklace (Int/Spi/Healing)"
+        },
+        {
+          "name": "Growler-Splitter",
+          "slot": "main_hand",
+          "item_level": 28,
+          "rarity": "rare",
+          "required_level": 24,
+          "weapon_type": "axe_2h",
+          "primary_stats": {
+            "strength": 22,
+            "stamina": 22
+          },
+          "weapon_damage_min": 72,
+          "weapon_damage_max": 98,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Axe (Str/Sta)"
+        },
+        {
+          "name": "Wharf-Watcher's Coat",
+          "slot": "chest",
+          "item_level": 28,
+          "rarity": "rare",
+          "required_level": 24,
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "haste": 6,
+            "hit_rating": 6
+          },
+          "armor_type": "mail",
+          "armor_value": 147,
+          "label": "Mail Chest (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_shady_tags",
+      "title": "Where It Was Hottest",
+      "giver_npc_id": "hz_shady_agnetha",
+      "zone": "the_shady_rest",
+      "level_min": 40,
+      "level_max": 42,
+      "elite": false,
+      "description": "You know the ruin, on the marsh road? It's an inn. It's called the Shady Rest, and it burned down years ago, and nobody's ever found out who did it. I must have heard ten people tell me about it in the first month. It was deserters, or it was orcs, or it was the innkeeper, for the money. Nobody had been to look at the floor. So I went to look at the floor, and I put my hand on the hearth, and I was standing here, and it was still burning! It's that night. It's always that night. I'm not a brave woman, but I'm a very thorough one. I'd like to know who was staying. There's guests out there in the yard, and they've still got their luggage tags. And there are bits of the fire running about loose, and I can't take a measurement with my skirt alight.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "shady_token",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Cinder That Got Away",
+          "count": 5
+        }
+      ],
+      "reward_exp": 4370,
+      "reward_gold": 16720,
+      "accept_text": "Don't tell them that it's on fire. They know, and they'd only like somebody to do something about it.",
+      "turn_in_text": "One, two, four, five, six, seven, eight, nine, and twelve. There are nine tags, and there are nine rooms. Now, that's interesting. Nobody's got number three.\n\nAnd every one of these has a line through it. That isn't soot, it's pencil. Somebody stood in the yard, and they counted them out.",
+      "unique_item_defs": [
+        {
+          "name": "Assessor's Long Coat",
+          "slot": "back",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 40,
+          "primary_stats": {
+            "intellect": 11,
+            "spirit": 11
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Porter's Gauntlets",
+          "slot": "hands",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 40,
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 12
+          },
+          "armor_type": "plate",
+          "armor_value": 239,
+          "label": "Plate Gloves (Str/Sta)"
+        },
+        {
+          "name": "Night-Bell Leggings",
+          "slot": "legs",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 40,
+          "primary_stats": {
+            "agility": 14
+          },
+          "secondary_stats": {
+            "hit_rating": 10,
+            "crit_chance_physical": 10
+          },
+          "armor_type": "leather",
+          "armor_value": 144,
+          "label": "Leather Legs (Agi/Hit/Crit)"
+        }
+      ],
+      "next_quest_id": "hz_shady_corner"
+    },
+    {
+      "quest_id": "hz_shady_corner",
+      "title": "The Man in the Corner (Elite)",
+      "giver_npc_id": "hz_shady_agnetha",
+      "zone": "the_shady_rest",
+      "level_min": 42,
+      "level_max": 44,
+      "elite": true,
+      "description": "There's always a man in the corner. I've done four hundred inns, and there's always somebody who paid in cash, and had his hood up, and wouldn't give a name. And everybody says that it was him! He's down at the boathouse, and he's trying to get a boat untied, and he's been trying for years, because it's still that night for him as well. That's my number three. I'll tell you what bothers me. If I'd set fire to a building, then I'd be a long way off by now. I'd not be stood there with wet boots and a burned hand. I'd like to ask him about the hand. He won't talk to me, he's pulled a knife. You'll have to sit on him until he's calmed down. Mind the back path, there's things in the trees.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Man in the Corner",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Rafter Spider",
+          "count": 5
+        }
+      ],
+      "reward_exp": 7980,
+      "reward_gold": 31920,
+      "accept_text": "He'll put the light out first. They always do, they think that it's clever.",
+      "turn_in_text": "He's told me. He'd not told anybody, he thought that they'd hang him for being a spy, and he *was* a spy.\n\nHe smelled it before anybody else did. He was sitting up, you see. He was the only one who was still awake. He went up those stairs nine times. That's how he got the hand.\n\nHe'd got a pencil on him. He'd been writing a report.",
+      "unique_item_defs": [
+        {
+          "name": "Spy's Pencil",
+          "slot": "main_hand",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "weapon_type": "dagger",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "hit_rating": 8,
+            "crit_chance_physical": 8
+          },
+          "weapon_damage_min": 82,
+          "weapon_damage_max": 111,
+          "attack_speed": 1.7,
+          "label": "Dagger (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Nine Trips Up the Stairs",
+          "slot": "feet",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_type": "plate",
+          "armor_value": 250,
+          "label": "Plate Boots (Str/Sta)"
+        },
+        {
+          "name": "Hood, Pushed Back",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "intellect": 13,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_type": "cloth",
+          "armor_value": 63,
+          "label": "Cloth Helm (Int/SP/Crit)"
+        }
+      ],
+      "next_quest_id": "hz_shady_night"
+    },
+    {
+      "quest_id": "hz_shady_night",
+      "title": "The Shady Rest (Elite)",
+      "giver_npc_id": "hz_shady_agnetha",
+      "zone": "the_shady_rest",
+      "level_min": 42,
+      "level_max": 44,
+      "elite": true,
+      "description": "It was hottest in the kitchen, low down, on the left-hand side of the stove. I'd have bet my pension on it. There's a flue there, and there's a bird's nest in it. That's all that it was. It was swallows. The cook had seen them in the spring, and she'd said, 'Leave them be, they're no trouble,' and she'd used the other stove. Then it was a cold night, and it was a full house, and somebody lit it to be helpful. Nobody did it. I get one of those about every other year, and it's the hardest letter to write, because people would so much rather have a villain. I can't close the file while it's still burning. Would you put it out? It's been a very long night for them, and there's a croc coming up through the cellar as well, and that's not even a part of it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Night It Burned",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Croc in the Cellar",
+          "count": 4
+        }
+      ],
+      "reward_exp": 7980,
+      "reward_gold": 31920,
+      "accept_text": "It'll go up before it comes at you. When you hear it draw, get away from the walls.",
+      "turn_in_text": "Listen to that. It's just frogs.\n\nThey're all standing in the yard, in their blankets. They're looking at the sky. It's getting light. I don't think that they've seen that before.\n\nI've written it up. 'The cause was swallows, there were nine guests, and none of them were lost.' I've put his name on it too, at the bottom, where it says who raised the alarm. He's asked me if he could have a copy.",
+      "unique_item_defs": [
+        {
+          "name": "File, Closed",
+          "slot": "off_hand",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "weapon_type": "tome",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "crit_chance_spell": 6
+          },
+          "label": "Off-Hand (Int/SP)"
+        },
+        {
+          "name": "Swallow's-Nest Pendant",
+          "slot": "neck",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 11
+          },
+          "label": "Necklace (Agi/Sta)"
+        },
+        {
+          "name": "Bucket-Carrier's Hauberk",
+          "slot": "chest",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "agility": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 6
+          },
+          "armor_type": "mail",
+          "armor_value": 241,
+          "label": "Mail Chest (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_oldbed_toll",
+      "title": "Toll, Paid in Full",
+      "giver_npc_id": "hz_oldbed_barnaby",
+      "zone": "the_old_bed",
+      "level_min": 24,
+      "level_max": 26,
+      "elite": false,
+      "description": "I've kept this bridge for thirty-one years. It went over the river, and the river ran down the hill, as they used to. Then there was a morning when I got up, and I put the kettle under the pump, and I looked out, and it'd gone. It'd turned around and gone up the hill, and it had left all of this. I'd never seen the bottom of it. It's got the nicest stones. I'd a fellow who lived underneath. There's a few of them now, they've come down from the other bridges, and they've got nothing to do. They've started taking the toll off *me*. They won't give it back, and they're upset, and they can't tell you why. And the stones are rolling about at night, looking for it. I know how they feel. Would you see about it? I'd not want them hurt more than you've got to.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "oldbed_toll",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Stone That Misses It",
+          "count": 5
+        }
+      ],
+      "reward_exp": 2622,
+      "reward_gold": 10032,
+      "accept_text": "If one asks you who's going over his bridge, then you tell him that it's a very small goat. He'll like that. He's not been asked in a long time.",
+      "turn_in_text": "That's my button. That's my good stone. I gave him that one on his birthday.\n\nI've had a talk with them. I've said that we'll go halves. He'll sit under it, and I'll sit on it, and if anybody ever comes along, then we'll both have a go at them.\n\nYou'll take half a biscuit? It's only been the once round.",
+      "unique_item_defs": [
+        {
+          "name": "Bridge-Keeper's Hat",
+          "slot": "head",
+          "item_level": 28,
+          "rarity": "rare",
+          "required_level": 24,
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 9
+          },
+          "armor_type": "plate",
+          "armor_value": 186,
+          "label": "Plate Helm (Str/Sta)"
+        },
+        {
+          "name": "Good Stone",
+          "slot": "ring",
+          "item_level": 28,
+          "rarity": "rare",
+          "required_level": 24,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "label": "Ring (Int/Spi)"
+        },
+        {
+          "name": "Very Small Goat's Boots",
+          "slot": "feet",
+          "item_level": 28,
+          "rarity": "rare",
+          "required_level": 24,
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 8
+          },
+          "armor_type": "leather",
+          "armor_value": 63,
+          "label": "Leather Boots (Agi/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_oldbed_mill"
+    },
+    {
+      "quest_id": "hz_oldbed_mill",
+      "title": "Nothing in the Hopper (Elite)",
+      "giver_npc_id": "hz_oldbed_barnaby",
+      "zone": "the_old_bed",
+      "level_min": 26,
+      "level_max": 28,
+      "elite": true,
+      "description": "You can hear it, can't you? It's that knocking. It's the mill, down on the race. It hasn't had any water for a year, and it hasn't got any corn, and it won't stop. It's going round and round on nothing at all, and it's shaking itself to bits. The miller went up the hill after the river, and he said that he'd be back when he'd had a word with it. I went and I stood in front of the wheel, and I told it that it could have a rest. It very nearly had my arm. Somebody's got to stop it who can hit a bit harder than I can. I'd do it kindly. There's a lot of us who've been going round on nothing. There's herons on the race as well, and they've not eaten in a year, and they'll take you for a fish.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Mill That Won't Stop",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Heron Who's Still Waiting",
+          "count": 4
+        }
+      ],
+      "reward_exp": 4940,
+      "reward_gold": 19760,
+      "accept_text": "It throws things when it's going well. When it's going badly, it throws bigger things.",
+      "turn_in_text": "Listen to how quiet that is. I'd forgotten that you could hear the lane from here.\n\nI've put the brake on, and I've swept it out. There was a mouse in the hopper, and she'd got six little ones, and they'd been going round with it the whole time. They can't walk straight.\n\nIf it ever comes back, she'll grind. There's nothing broken in there that I can't see to.",
+      "unique_item_defs": [
+        {
+          "name": "Miller's Brake",
+          "slot": "main_hand",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 26,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "dodge_rating": 5
+          },
+          "weapon_damage_min": 56,
+          "weapon_damage_max": 77,
+          "attack_speed": 2.6,
+          "label": "Mace (Str/Sta)"
+        },
+        {
+          "name": "Flour-Sack Robe",
+          "slot": "chest",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 26,
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_type": "cloth",
+          "armor_value": 49,
+          "label": "Cloth Chest (Int/Spi/Healing)"
+        },
+        {
+          "name": "Mouse-Nest Pauldrons",
+          "slot": "shoulder",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 26,
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_type": "mail",
+          "armor_value": 133,
+          "label": "Mail Shoulders (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": "hz_oldbed_pool"
+    },
+    {
+      "quest_id": "hz_oldbed_pool",
+      "title": "The Bit That Stayed (Elite)",
+      "giver_npc_id": "hz_oldbed_barnaby",
+      "zone": "the_old_bed",
+      "level_min": 26,
+      "level_max": 28,
+      "elite": true,
+      "description": "There's a bit of it left. I haven't told anybody. It's on the deep bend, under the willows, it's where the boys used to swim. It never went with the rest. I think that it liked it here. I go down there of an evening, and I tell it who's been over the bridge, and I've been making them up. Only it's gone bad. It's been on its own for too long, and it's got cold, and it's frightened that everybody's going to leave. It had hold of my foot on Tuesday, and it didn't want to let go. It'll drown somebody, and it'd be so sorry. If you could knock the cold out of it, and get those trout out of there, they're fighting over a puddle. I'd like it to be a nice place again. I don't need it to be a river.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Last Deep Pool",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Stranded Trout",
+          "count": 5
+        }
+      ],
+      "reward_exp": 4940,
+      "reward_gold": 19760,
+      "accept_text": "Don't dive in. It looks as though you could touch the bottom, and everybody who's said so was wrong.",
+      "turn_in_text": "There, you can see right down. There's my other boot.\n\nIt's warm at the edges. Put your hand in. I've dug it a bit of a channel, look, only a spade wide, and it's having a look at it. It's come out about a yard. It's gone under the bridge.\n\nI'm going to go and stand on it. I'd like to be there. It's a very good bridge, you know. It goes over something.",
+      "unique_item_defs": [
+        {
+          "name": "Spade a River Followed",
+          "slot": "two_hand",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 26,
+          "weapon_type": "polearm",
+          "primary_stats": {
+            "strength": 23,
+            "stamina": 23
+          },
+          "weapon_damage_min": 76,
+          "weapon_damage_max": 103,
+          "attack_speed": 3.3,
+          "label": "Polearm (Str/Sta)"
+        },
+        {
+          "name": "Willow-Shade Mantle",
+          "slot": "shoulder",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 26,
+          "primary_stats": {
+            "intellect": 10,
+            "spirit": 10
+          },
+          "armor_type": "cloth",
+          "armor_value": 41,
+          "label": "Cloth Shoulders (Int/Spi)"
+        },
+        {
+          "name": "Other Boot",
+          "slot": "feet",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 26,
+          "primary_stats": {
+            "strength": 8,
+            "agility": 8
+          },
+          "armor_type": "leather",
+          "armor_value": 68,
+          "label": "Leather Boots (Agi/Crit)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_lowwater_slates",
+      "title": "What's the Address?",
+      "giver_npc_id": "hz_lowwater_mairead",
+      "zone": "low_water",
+      "level_min": 39,
+      "level_max": 41,
+      "elite": false,
+      "description": "When the wave stood up, it had to get the water from somewhere. I'm the only one who thought of that, they were all looking at the wave. So I walked out the other way, past the point, and I kept on going, and my feet stayed dry. It's the bottom of the sea. It's been sat here with nothing on it for sixty years! And there's a street in it. She was right, my granny. There's a church, and there's a row of houses, and there's a wee shop. I want to put it all down on paper, but there's no telling which house is which. The slates have come off the doors. They've been dragged down into the sand by something that breathes, I don't care to think what. And there's crabs that have moved into the masonry.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "lowwater_slate",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Crab, Carrying a Church",
+          "count": 4
+        }
+      ],
+      "reward_exp": 4260,
+      "reward_gold": 16302,
+      "accept_text": "If the sand's going up and down, then go around it. If it stops, then run.",
+      "turn_in_text": "That's number one, that's number two, and that's the manse. Number five's got a name on it, and it's 'MacInnes'.\n\nThat's us, we're from here. That's how she knew. She wasn't telling a story, she was telling us where the house was.\n\nI said that it was the drink. I said it at her *funeral*.",
+      "unique_item_defs": [
+        {
+          "name": "Slate Off Number Five",
+          "slot": "off_hand",
+          "item_level": 43,
+          "rarity": "rare",
+          "required_level": 39,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 16
+          },
+          "armor_value": 438,
+          "block_value": 51,
+          "label": "Shield (Sta/Def)",
+          "secondary_stats": {
+            "defense_rating": 9,
+            "parry_rating": 5
+          }
+        },
+        {
+          "name": "Dry-Shod Boots",
+          "slot": "feet",
+          "item_level": 43,
+          "rarity": "rare",
+          "required_level": 39,
+          "primary_stats": {
+            "intellect": 12,
+            "spirit": 12
+          },
+          "armor_type": "cloth",
+          "armor_value": 48,
+          "label": "Cloth Boots (Int/Spi)"
+        },
+        {
+          "name": "Sand-Walker's Girdle",
+          "slot": "waist",
+          "item_level": 43,
+          "rarity": "rare",
+          "required_level": 39,
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_type": "plate",
+          "armor_value": 234,
+          "label": "Plate Belt (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_lowwater_bells"
+    },
+    {
+      "quest_id": "hz_lowwater_bells",
+      "title": "Granny's Bells (Elite)",
+      "giver_npc_id": "hz_lowwater_mairead",
+      "zone": "low_water",
+      "level_min": 41,
+      "level_max": 43,
+      "elite": true,
+      "description": "She used to stand on the step on a still night, with her head on one side, and she'd say, 'There, that's them now.' None of us could hear a thing. I've been in the church, and it's got a bell. It's got six of them, and they're as green as grass. I'd like to ring them. I'd like to ring them just the once, and I'd like it to be loud. There's an eel in the tower. It's as long as the street, and it's wound around and around the inside, and when it's in a temper it sets the whole lot humming, and my hair stands on end. It must have been that. It's been that, all the time. But I'm still not giving her bells to a fish. There's gulls all over the roof, too. They've never had to go and look for their dinner, and you'd not believe the size of them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Eel in the Bell Tower",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Gull, Sixty Years Fat",
+          "count": 5
+        }
+      ],
+      "reward_exp": 7790,
+      "reward_gold": 31160,
+      "accept_text": "Don't touch the rope while it's cross. I did, and I could taste pennies until Sunday.",
+      "turn_in_text": "Will you take the other rope? You pull, and you let it go up, and then you pull. You've got to trust it.\n\nThat was for her. They'll have heard that in Friday. They'll have heard it in *Booty Bay*.\n\nThere, that's them now, Granny.",
+      "unique_item_defs": [
+        {
+          "name": "Bell-Rope",
+          "slot": "waist",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "strength": 12,
+            "agility": 12
+          },
+          "armor_type": "leather",
+          "armor_value": 102,
+          "label": "Leather Belt (Agi/Crit)"
+        },
+        {
+          "name": "Verger's Staff",
+          "slot": "two_hand",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "stamina": 28,
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Spi/Healing)"
+        },
+        {
+          "name": "Ringer's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 15
+          },
+          "armor_type": "plate",
+          "armor_value": 299,
+          "label": "Plate Shoulders (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_lowwater_minder"
+    },
+    {
+      "quest_id": "hz_lowwater_minder",
+      "title": "Back in a Minute (Elite)",
+      "giver_npc_id": "hz_lowwater_mairead",
+      "zone": "low_water",
+      "level_min": 41,
+      "level_max": 43,
+      "elite": true,
+      "description": "There's somebody looking after it. I'd wondered why it's so tidy. There's no wrecks, and there's no rubbish, and somebody's been sweeping the street. It's a big stone thing, in the trench at the end, and I think that the sea left it here. It'll have said, 'I'm away up to listen to a tune, and I'll be back in a minute. Don't let anybody in.' And it's been sixty years. I've tried to tell it that I live here. I showed it the slate. It picked me up, and it put me back on the beach, and it wasn't rough about it, but it's got no idea of its own strength. I want to put flowers in number five. I'd like to sit in the front room for five minutes. You'll need to get past it for me. And there's salt walking about out there as well, and it's not on anybody's side.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "What the Sea Left to Mind the Place",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Salt That Stood Up",
+          "count": 5
+        }
+      ],
+      "reward_exp": 7790,
+      "reward_gold": 31160,
+      "accept_text": "It doesn't want to hurt you. It wants you to be somewhere else, and it's very sure about it.",
+      "turn_in_text": "It's let me by. It looked at the slate for a long time, and then it went and got its broom, and it did the step.\n\nI've put them on the windowsill. They're only thrift, it's what there was. There's a chair in there, and it's made of stone now, and there's a dip in it, and I sat down, and I *fitted*.\n\nThe sea'll be back some day. I've not minded it. We've always known where the house was.",
+      "unique_item_defs": [
+        {
+          "name": "Thrift for the Windowsill",
+          "slot": "neck",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "label": "Necklace (Int/Spi)"
+        },
+        {
+          "name": "Doorstep of Number Five",
+          "slot": "main_hand",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 34,
+            "stamina": 34
+          },
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 147,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Mace (Str/Sta)"
+        },
+        {
+          "name": "Sea-Minder's Leggings",
+          "slot": "legs",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "agility": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_type": "mail",
+          "armor_value": 236,
+          "label": "Mail Legs (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_batad_snails",
+      "title": "Two Thousand Years of Walls",
+      "giver_npc_id": "hz_batad_lola",
+      "zone": "the_batad_terraces",
+      "level_min": 42,
+      "level_max": 44,
+      "elite": false,
+      "description": "My grandmother built that piece, there. Her grandmother built the piece under it. It goes all the way down like that. People come, and they take a photograph, and they say, 'Who made it?' as though it was one man. It was everybody. You put back the stone that fell down in your own year, and that's all, and then it's two thousand years. We came here with the whole mountain. I was planting. I looked up, and there wasn't a road. The rice didn't mind. But there's snails now, the gold ones, they're as big as a pig, and they'll eat a paddy in one night. And the carabao have gone wild, and they walk through the walls. You've got two hands. I've got a bad hip. So you see how it's going to be.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Golden Apple Snail",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Terrace Carabao",
+          "count": 4
+        }
+      ],
+      "reward_exp": 4588,
+      "reward_gold": 17556,
+      "accept_text": "Walk on the wall, and never in the rice. If you step in the rice, I'll know, and I'll be so disappointed.",
+      "turn_in_text": "I saw that you only stepped in it the once. It's all right, everybody does it once.\n\nYou see how the water comes down? It does the top one, and it lets go, and it does the next one. Nobody's got a pump. It goes past eleven families before it gets to me, and nobody's ever taken too much.\n\nThat's the whole secret. I've told it to a lot of people. They write it down.",
+      "unique_item_defs": [
+        {
+          "name": "Mud-to-the-Knee Greaves",
+          "slot": "legs",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "defense_rating": 10
+          },
+          "armor_type": "plate",
+          "armor_value": 362,
+          "label": "Plate Legs (Str/Sta)"
+        },
+        {
+          "name": "Planting Hat",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "armor_type": "cloth",
+          "armor_value": 63,
+          "label": "Cloth Helm (Int/Spi/Healing)"
+        },
+        {
+          "name": "Snail-Pail",
+          "slot": "off_hand",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "weapon_type": "tome",
+          "primary_stats": {
+            "intellect": 14,
+            "spirit": 14
+          },
+          "label": "Off-Hand (Int/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_batad_seed"
+    },
+    {
+      "quest_id": "hz_batad_seed",
+      "title": "Tinawon",
+      "giver_npc_id": "hz_batad_lola",
+      "zone": "the_batad_terraces",
+      "level_min": 43,
+      "level_max": 45,
+      "elite": false,
+      "description": "It means 'once a year'. That's the rice. You've got other rice that'll give you two crops, or three, and a man came once from the government with a sack of it. It fell over in the wind. This one's ours. My mother picked the best heads out of the field with her own hand, and she hung them in the granary, and that was next year. And I did it, and I've got a granddaughter who does it. She's in Manila. She's studying to be an engineer. She was coming up for the harvest. I've kept hers back. And now the cloud rats have been in, and they've had all of it. If there's no seed, then it stops. It'd be me who let it stop. They're up in the village, under the houses. There's cobras on the steps, and you'll want to clap your hands as you go.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "batad_seed",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Paddy Cobra",
+          "count": 4
+        }
+      ],
+      "reward_exp": 4697,
+      "reward_gold": 17974,
+      "accept_text": "Six handfuls is enough. You could plant a mountain with six handfuls, if you'd got the time.",
+      "turn_in_text": "Have a smell of that. That's what it's meant to smell like.\n\nI'll put this one by for Lea. I know that there's no road. But I didn't know that there'd be a mountain here either, and there is.\n\nYou take a bit. Go on, put it in your pocket. That way it's in two places. That's what my mother would've done.",
+      "unique_item_defs": [
+        {
+          "name": "Granary Ladder",
+          "slot": "two_hand",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 43,
+          "weapon_type": "polearm",
+          "primary_stats": {
+            "agility": 33,
+            "intellect": 33
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "weapon_damage_min": 113,
+          "weapon_damage_max": 153,
+          "attack_speed": 3.3,
+          "label": "Polearm (Agi/Int/AP)"
+        },
+        {
+          "name": "Pocketful of Next Year",
+          "slot": "ring",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 43,
+          "primary_stats": {
+            "stamina": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "label": "Ring (Int/Spi/Healing)"
+        },
+        {
+          "name": "Rat-Catcher's Gloves",
+          "slot": "hands",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 43,
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "hit_rating": 8,
+            "crit_chance_physical": 8
+          },
+          "armor_type": "leather",
+          "armor_value": 106,
+          "label": "Leather Gloves (Agi/Hit/Crit)"
+        }
+      ],
+      "next_quest_id": "hz_batad_wall"
+    },
+    {
+      "quest_id": "hz_batad_wall",
+      "title": "The Wall That Fell (Elite)",
+      "giver_npc_id": "hz_batad_lola",
+      "zone": "the_batad_terraces",
+      "level_min": 44,
+      "level_max": 46,
+      "elite": true,
+      "description": "The amihan's the wind from the northeast. It brings the cool, and it's the time for planting, and we're glad of it. But it's come down here into the wrong place, the same as us, and it can't find the sea, and it can't find Luzon. So it goes around and around on the ridge. It's brought down the big wall, on the east side. That's nineteen terraces, and it's all gone in one go, and it's mud now. The mud gets up and walks about. I can put a wall back. I've put back forty walls. I can't do it in that. Somebody'll have to go up there and make it be quiet for a minute. Don't kill it, you can't kill a wind. You only have to make it listen.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Amihan",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Mud That Slid",
+          "count": 5
+        }
+      ],
+      "reward_exp": 8360,
+      "reward_gold": 33440,
+      "accept_text": "It'll go for whatever's weakest. So stand close together, and don't leave a gap.",
+      "turn_in_text": "It's dropped right down. That's the right wind now, that's just how it ought to feel. It's got the wet in it, and a bit of the pines.\n\nI've told it which way is out. It'll be back in October. They're always back.\n\nCome on, you take that end. We'll only do the bottom row today, and tomorrow we'll do another one. You'll be surprised.",
+      "unique_item_defs": [
+        {
+          "name": "Stone in Your Own Year",
+          "slot": "main_hand",
+          "item_level": 48,
+          "rarity": "rare",
+          "required_level": 44,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 37,
+            "stamina": 37
+          },
+          "weapon_damage_min": 115,
+          "weapon_damage_max": 156,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Mace (Str/Sta)"
+        },
+        {
+          "name": "Wall-Walker's Sandals",
+          "slot": "feet",
+          "item_level": 48,
+          "rarity": "rare",
+          "required_level": 44,
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 8
+          },
+          "armor_type": "leather",
+          "armor_value": 109,
+          "label": "Leather Boots (Agi/Sta)",
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 5
+          }
+        },
+        {
+          "name": "Pine-Ridge Robe",
+          "slot": "chest",
+          "item_level": 48,
+          "rarity": "rare",
+          "required_level": 44,
+          "primary_stats": {
+            "intellect": 16,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_type": "cloth",
+          "armor_value": 78,
+          "label": "Cloth Chest (Int/SP/Crit)"
+        }
+      ],
+      "next_quest_id": "hz_batad_omen"
+    },
+    {
+      "quest_id": "hz_batad_omen",
+      "title": "The Bird on the Roof (Elite)",
+      "giver_npc_id": "hz_batad_lola",
+      "zone": "the_batad_terraces",
+      "level_min": 44,
+      "level_max": 46,
+      "elite": true,
+      "description": "There's one more. I didn't want to say it, because you don't, it's bad luck. There's a bird in the cloud forest, and it's called the idaw. If it calls on your left, then you go home, and you don't do anything that day. It's only a bird. It's a small one. It's never been wrong. This one isn't small. It got in with the rest of us, and it's been sitting up there and it's been calling on *everybody's* left, for three years. So nobody's planted. There were eleven families on this mountain when it came down here, and they're all in their houses with the door shut, waiting for a good day. I'm too old to wait. I've been planting anyway, and I've been telling them that I'm deaf. You go and see to it. I'll beat the gong when it's done.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Idaw",
+          "count": 1
+        }
+      ],
+      "reward_exp": 8360,
+      "reward_gold": 33440,
+      "accept_text": "It's going to tell you something bad about yourself. You just say, 'Yes, I know,' and you keep on walking.",
+      "turn_in_text": "Did you hear that? That's my gong. Did you hear that one? That's Apo Dulnuan's! That's across the valley, that's his gong! And that's another one!\n\nThey're coming out. Look at them, they've all got their hats on.\n\nThat's eleven families. We'll have that wall up by Friday. You'll stay and eat. It's chicken, it's pinikpikan, and don't ask how it's made. And there's rice. There's always a bit more than there was.",
+      "unique_item_defs": [
+        {
+          "name": "Gong of Eleven Houses",
+          "slot": "off_hand",
+          "item_level": 48,
+          "rarity": "rare",
+          "required_level": 44,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 21
+          },
+          "armor_value": 489,
+          "block_value": 57,
+          "label": "Shield (Str/Sta)"
+        },
+        {
+          "name": "Yes, I Know",
+          "slot": "neck",
+          "item_level": 48,
+          "rarity": "rare",
+          "required_level": 44,
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "hit_rating": 7,
+            "crit_chance_physical": 7
+          },
+          "label": "Necklace (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Good-Day Spaulders",
+          "slot": "shoulder",
+          "item_level": 48,
+          "rarity": "rare",
+          "required_level": 44,
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_type": "mail",
+          "armor_value": 213,
+          "label": "Mail Shoulders (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

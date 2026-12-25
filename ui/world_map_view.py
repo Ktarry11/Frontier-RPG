@@ -235,6 +235,7 @@ class WorldMapView:
             if under:
                 pygame.draw.rect(screen, (200, 180, 230), r, 1)
         screen.blit(fog, (0, 0))
+        self._draw_threads(screen, rects, visited)
 
         icons = []
         for name, r, b, under in rects:
@@ -254,6 +255,21 @@ class WorldMapView:
         for name, r, b, under in sorted(rects, key=lambda q: -q[1].w * q[1].h):
             if name in visited:
                 self._label(screen, name, r, under)
+        if self.zoom.get(cid, 0) >= 2:                # zoomed in, every town says its name, once, wherever there's room for it (Kyle, 25 Dec 2026: "why do we have some towns and miss others")
+            said, font = set(), self.renderer.font_small
+            for box, w in icons:
+                if w["kind"] not in ("town", "crossing") or w["to"] in said:
+                    continue
+                wide = font.size(w["to"])[0]
+                for dy in (8, -24, 22, -38):
+                    at = pygame.Rect(box.centerx - wide // 2 - 2, box.centery + dy, wide + 4, 16)
+                    if at.collidelist(self._named) < 0:
+                        self._named.append(at)
+                        said.add(w["to"])
+                        for ox, oy in ((1, 1), (-1, 0), (1, 0), (0, -1)):
+                            screen.blit(font.render(w["to"], True, (12, 10, 8)), (at.x + 2 + ox, at.y + oy))
+                        screen.blit(font.render(w["to"], True, WAY_COLOURS["town"]), (at.x + 2, at.y))
+                        break
 
         self._draw_player(screen, zm, cid, rects)
         try:
@@ -288,6 +304,23 @@ class WorldMapView:
             screen.blit(t, t.get_rect(center=r.center))
             self.tabs[c] = r
             x += w + 8
+
+    def _draw_threads(self, screen, rects, visited):
+        """A place that's under the ground, or down a well, is drawn beside the land with a dotted line to the door that goes to it (Kyle, 25 Dec 2026: "Shouldn't we have the zones where they are?")."""
+        try:
+            from world.homebrew_zones import ZONES
+        except Exception:                             # noqa: BLE001
+            return
+        at = {n: (r, b, under) for n, r, b, under in rects if n in visited}
+        for z in ZONES.values():
+            for row in z.get("doors", ()):
+                a, b = at.get(row[0]), at.get(row[5])
+                if not a or not b or not (a[2] or b[2]):
+                    continue
+                (x0, y0), (x1, y1) = [(r.x + t[0] / w["w"] * r.w, r.y + t[1] / w["h"] * r.h) for (r, w, _u), t in ((a, row[1]), (b, row[6]))]
+                n = max(2, int(((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5 / 7))
+                for i in range(n + 1):
+                    pygame.draw.circle(screen, GOLD, (int(x0 + (x1 - x0) * i / n), int(y0 + (y1 - y0) * i / n)), 1)
 
     def _label(self, screen, name, r, under):
         font = self.renderer.font_small

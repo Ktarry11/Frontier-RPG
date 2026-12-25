@@ -33,6 +33,13 @@
        "continent": "kalimdor"
       },
       {
+       "to": "Moonglade",
+       "x": 94,
+       "y": 4,
+       "continent": "kalimdor",
+       "via": "Timbermaw Tunnel"
+      },
+      {
        "to": "Winterspring West",
        "x": 94,
        "y": 4,
@@ -248,6 +255,13 @@
        "x": 196,
        "y": 96,
        "continent": "kalimdor"
+      },
+      {
+       "to": "Moonglade",
+       "x": 62,
+       "y": 4,
+       "continent": "kalimdor",
+       "via": "Timbermaw Hold"
       },
       {
        "to": "North Felwood",
@@ -833,6 +847,13 @@
        "via": "Camp Taurajo"
       },
       {
+       "to": "The Bloodhoof Approach",
+       "x": 150,
+       "y": 296,
+       "continent": "kalimdor",
+       "via": "Camp Taurajo"
+      },
+      {
        "to": "The Quillboar Ground",
        "x": 150,
        "y": 296,
@@ -872,6 +893,19 @@
       }
      ],
      "next": [
+      {
+       "to": "Narache",
+       "x": 4,
+       "y": 118,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Bloodhoof Approach",
+       "x": 216,
+       "y": 80,
+       "continent": "kalimdor",
+       "via": "Eclipsed Taurajo"
+      },
       {
        "to": "Central Barrens",
        "x": 216,
@@ -937,6 +971,13 @@
       },
       {
        "to": "Central Barrens",
+       "x": 130,
+       "y": 2,
+       "continent": "kalimdor",
+       "via": "Camp Taurajo"
+      },
+      {
+       "to": "The Bloodhoof Approach",
        "x": 130,
        "y": 2,
        "continent": "kalimdor",
@@ -1490,12 +1531,6 @@
      "thumb": "winterspring_west.png",
      "ways": [
       {
-       "to": "Moonglade",
-       "x": 2,
-       "y": 40,
-       "kind": "town"
-      },
-      {
        "to": "Timbermaw Tunnel",
        "x": 20,
        "y": 177,
@@ -1506,15 +1541,15 @@
        "x": 130,
        "y": 152,
        "kind": "cave"
-      },
-      {
-       "to": "Everlook",
-       "x": 197,
-       "y": 92,
-       "kind": "town"
       }
      ],
      "next": [
+      {
+       "to": "Moonglade",
+       "x": 2,
+       "y": 40,
+       "continent": "kalimdor"
+      },
       {
        "to": "Winterspring North",
        "x": 176,
@@ -1528,25 +1563,24 @@
        "continent": "kalimdor"
       },
       {
+       "to": "Everlook",
+       "x": 197,
+       "y": 92,
+       "continent": "kalimdor"
+      },
+      {
        "to": "North Felwood",
-       "x": 2,
-       "y": 40,
+       "x": 20,
+       "y": 177,
        "continent": "kalimdor",
-       "via": "Moonglade"
+       "via": "Timbermaw Tunnel"
       },
       {
        "to": "West Azshara",
-       "x": 2,
-       "y": 40,
+       "x": 20,
+       "y": 177,
        "continent": "kalimdor",
-       "via": "Moonglade"
-      },
-      {
-       "to": "Winterspring East",
-       "x": 197,
-       "y": 92,
-       "continent": "kalimdor",
-       "via": "Everlook"
+       "via": "Timbermaw Tunnel"
       }
      ]
     },
@@ -1560,12 +1594,6 @@
      "thumb": "winterspring_east.png",
      "ways": [
       {
-       "to": "Everlook",
-       "x": 2,
-       "y": 92,
-       "kind": "town"
-      },
-      {
        "to": "The Ice Thistle Caves",
        "x": 170,
        "y": 140,
@@ -1573,6 +1601,12 @@
       }
      ],
      "next": [
+      {
+       "to": "Everlook",
+       "x": 2,
+       "y": 92,
+       "continent": "kalimdor"
+      },
       {
        "to": "Winterspring North",
        "x": 26,
@@ -1584,13 +1618,6 @@
        "x": 26,
        "y": 177,
        "continent": "kalimdor"
-      },
-      {
-       "to": "Winterspring West",
-       "x": 2,
-       "y": 92,
-       "continent": "kalimdor",
-       "via": "Everlook"
       }
      ]
     },
@@ -1692,6 +1719,12 @@
      ],
      "next": [
       {
+       "to": "The Understory",
+       "x": 8,
+       "y": 42,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Fire Plume Ridge",
        "x": 150,
        "y": 167,
@@ -1744,6 +1777,12 @@
        "to": "The Lakkari Basin",
        "x": 104,
        "y": 3,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Understory",
+       "x": 130,
+       "y": 150,
        "continent": "kalimdor"
       }
      ]
@@ -2146,6 +2185,226 @@
       }
      ]
     },
+    "Narache": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "narache.png",
+     "ways": [
+      {
+       "to": "The Survivors' Cave",
+       "x": 66,
+       "y": 166,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Bloodhoof Approach",
+       "x": 100,
+       "y": 18,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Quillboar Ground",
+       "x": 196,
+       "y": 140,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "The Bloodhoof Approach": {
+     "w": 160,
+     "h": 140,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_bloodhoof_approach.png",
+     "ways": [
+      {
+       "to": "Eclipsed Taurajo",
+       "x": 72,
+       "y": 62,
+       "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Western Mulgore",
+       "x": 2,
+       "y": 86,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Fallen Bluff Approach",
+       "x": 80,
+       "y": 2,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Narache",
+       "x": 80,
+       "y": 126,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Quillboar Ground",
+       "x": 72,
+       "y": 62,
+       "continent": "kalimdor",
+       "via": "Eclipsed Taurajo"
+      },
+      {
+       "to": "Central Barrens",
+       "x": 72,
+       "y": 62,
+       "continent": "kalimdor",
+       "via": "Eclipsed Taurajo"
+      },
+      {
+       "to": "Southern Barrens",
+       "x": 72,
+       "y": 62,
+       "continent": "kalimdor",
+       "via": "Eclipsed Taurajo"
+      }
+     ]
+    },
+    "The Fallen Bluff Approach": {
+     "w": 180,
+     "h": 200,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_fallen_bluff_approach.png",
+     "ways": [
+      {
+       "to": "The Fallen Bluff",
+       "x": 90,
+       "y": 43,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Bloodhoof Approach",
+       "x": 90,
+       "y": 197,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Western Mulgore": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "western_mulgore.png",
+     "ways": [
+      {
+       "to": "The Venture Co. Mine",
+       "x": 14,
+       "y": 78,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Bloodhoof Approach",
+       "x": 196,
+       "y": 92,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Everlook": {
+     "w": 160,
+     "h": 120,
+     "levels": [
+      55,
+      60
+     ],
+     "thumb": "everlook.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "Winterspring West",
+       "x": 1,
+       "y": 60,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Winterspring East",
+       "x": 158,
+       "y": 60,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Moonglade": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      55,
+      60
+     ],
+     "thumb": "moonglade.png",
+     "ways": [
+      {
+       "to": "The Barrow Dens",
+       "x": 30,
+       "y": 149,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Empty Glade",
+       "x": 100,
+       "y": 19,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Drowned Moon",
+       "x": 100,
+       "y": 93,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Timbermaw Tunnel",
+       "x": 156,
+       "y": 169,
+       "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Winterspring West",
+       "x": 190,
+       "y": 40,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "North Felwood",
+       "x": 156,
+       "y": 169,
+       "continent": "kalimdor",
+       "via": "Timbermaw Tunnel"
+      },
+      {
+       "to": "West Azshara",
+       "x": 156,
+       "y": 169,
+       "continent": "kalimdor",
+       "via": "Timbermaw Tunnel"
+      }
+     ]
+    },
     "The Underbed": {
      "w": 200,
      "h": 156,
@@ -2348,6 +2607,37 @@
        "continent": "kalimdor"
       }
      ]
+    },
+    "The Understory": {
+     "w": 170,
+     "h": 150,
+     "levels": [
+      53,
+      55
+     ],
+     "thumb": "the_understory.png",
+     "ways": [
+      {
+       "to": "The Hall of Sorting",
+       "x": 152,
+       "y": 16,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Terror Run",
+       "x": 10,
+       "y": 14,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Fire Plume Ridge",
+       "x": 154,
+       "y": 130,
+       "continent": "kalimdor"
+      }
+     ]
     }
    }
   },
@@ -2437,12 +2727,6 @@
        "kind": "town"
       },
       {
-       "to": "Undercity",
-       "x": 10,
-       "y": 112,
-       "kind": "town"
-      },
-      {
        "to": "Scourge Cave",
        "x": 52,
        "y": 112,
@@ -2460,6 +2744,12 @@
        "to": "Western Tirisfal",
        "x": 4,
        "y": 62,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Undercity",
+       "x": 10,
+       "y": 112,
        "continent": "eastern_kingdoms"
       },
       {
@@ -3712,12 +4002,6 @@
      "thumb": "wetlands_north.png",
      "ways": [
       {
-       "to": "Menethil Harbor",
-       "x": 2,
-       "y": 112,
-       "kind": "town"
-      },
-      {
        "to": "Thelgen Rock",
        "x": 96,
        "y": 44,
@@ -3725,6 +4009,12 @@
       }
      ],
      "next": [
+      {
+       "to": "Menethil Harbor",
+       "x": 2,
+       "y": 112,
+       "continent": "eastern_kingdoms"
+      },
       {
        "to": "Wetlands South",
        "x": 124,
@@ -3749,12 +4039,6 @@
      "thumb": "wetlands_south.png",
      "ways": [
       {
-       "to": "Menethil Harbor",
-       "x": 2,
-       "y": 30,
-       "kind": "town"
-      },
-      {
        "to": "The Drowned Pens",
        "x": 168,
        "y": 70,
@@ -3762,6 +4046,12 @@
       }
      ],
      "next": [
+      {
+       "to": "Menethil Harbor",
+       "x": 2,
+       "y": 30,
+       "continent": "eastern_kingdoms"
+      },
       {
        "to": "Wetlands North",
        "x": 124,
@@ -4121,74 +4411,6 @@
       }
      ]
     },
-    "The Low Sky": {
-     "w": 232,
-     "h": 188,
-     "levels": [
-      43,
-      46
-     ],
-     "thumb": "the_low_sky.png",
-     "ways": [
-      {
-       "to": "The Flue",
-       "x": 28,
-       "y": 30,
-       "kind": "cave"
-      }
-     ],
-     "next": [
-      {
-       "to": "Badlands South",
-       "x": 4,
-       "y": 119,
-       "continent": "eastern_kingdoms"
-      },
-      {
-       "to": "The Dark Quarter",
-       "x": 228,
-       "y": 121,
-       "continent": "eastern_kingdoms"
-      }
-     ]
-    },
-    "The Dark Quarter": {
-     "w": 220,
-     "h": 188,
-     "levels": [
-      45,
-      48
-     ],
-     "thumb": "the_dark_quarter.png",
-     "ways": [
-      {
-       "to": "The Cabinet of Stars",
-       "x": 24,
-       "y": 146,
-       "kind": "dungeon"
-      },
-      {
-       "to": "The Spinning Room",
-       "x": 180,
-       "y": 40,
-       "kind": "cave"
-      }
-     ],
-     "next": [
-      {
-       "to": "The Low Sky",
-       "x": 112,
-       "y": 4,
-       "continent": "eastern_kingdoms"
-      },
-      {
-       "to": "The Gorge Rim",
-       "x": 216,
-       "y": 128,
-       "continent": "eastern_kingdoms"
-      }
-     ]
-    },
     "The Wandering Wood": {
      "w": 216,
      "h": 208,
@@ -4293,42 +4515,6 @@
        "continent": "eastern_kingdoms"
       }
      ]
-    },
-    "The Crystalline Underdark": {
-     "w": 170,
-     "h": 170,
-     "levels": [
-      32,
-      37
-     ],
-     "thumb": "the_crystalline_underdark.png",
-     "ways": [
-      {
-       "to": "The Deep Bloom",
-       "x": 34,
-       "y": 142,
-       "kind": "dungeon"
-      },
-      {
-       "to": "Kael's Bastion",
-       "x": 72,
-       "y": 80,
-       "kind": "town"
-      },
-      {
-       "to": "The Frostward Descent",
-       "x": 85,
-       "y": 12,
-       "kind": "cave"
-      },
-      {
-       "to": "The Hollow Geode",
-       "x": 150,
-       "y": 62,
-       "kind": "cave"
-      }
-     ],
-     "next": []
     },
     "The Undelivered": {
      "w": 224,
@@ -4455,6 +4641,159 @@
        "to": "Arathi East",
        "x": 220,
        "y": 160,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "Menethil Harbor": {
+     "w": 150,
+     "h": 110,
+     "levels": [
+      30,
+      37
+     ],
+     "thumb": "menethil_harbor.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "Wetlands South",
+       "x": 112,
+       "y": 108,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Wetlands North",
+       "x": 148,
+       "y": 52,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Low Sky": {
+     "w": 232,
+     "h": 188,
+     "levels": [
+      43,
+      46
+     ],
+     "thumb": "the_low_sky.png",
+     "ways": [
+      {
+       "to": "The Flue",
+       "x": 28,
+       "y": 30,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Badlands South",
+       "x": 4,
+       "y": 119,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Dark Quarter",
+       "x": 228,
+       "y": 121,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Dark Quarter": {
+     "w": 220,
+     "h": 188,
+     "levels": [
+      45,
+      48
+     ],
+     "thumb": "the_dark_quarter.png",
+     "ways": [
+      {
+       "to": "The Cabinet of Stars",
+       "x": 24,
+       "y": 146,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Spinning Room",
+       "x": 180,
+       "y": 40,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Low Sky",
+       "x": 112,
+       "y": 4,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Gorge Rim",
+       "x": 216,
+       "y": 128,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Crystalline Underdark": {
+     "w": 170,
+     "h": 170,
+     "levels": [
+      32,
+      37
+     ],
+     "thumb": "the_crystalline_underdark.png",
+     "ways": [
+      {
+       "to": "The Deep Bloom",
+       "x": 34,
+       "y": 142,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Kael's Bastion",
+       "x": 72,
+       "y": 80,
+       "kind": "town"
+      },
+      {
+       "to": "The Frostward Descent",
+       "x": 85,
+       "y": 12,
+       "kind": "cave"
+      },
+      {
+       "to": "The Hollow Geode",
+       "x": 150,
+       "y": 62,
+       "kind": "cave"
+      }
+     ],
+     "next": []
+    },
+    "Undercity": {
+     "w": 200,
+     "h": 200,
+     "levels": [
+      7,
+      12
+     ],
+     "thumb": "undercity.png",
+     "ways": [
+      {
+       "to": "Plague Depths",
+       "x": 100,
+       "y": 185,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Eastern Tirisfal",
+       "x": 100,
+       "y": 11,
        "continent": "eastern_kingdoms"
       }
      ]
@@ -6373,12 +6712,6 @@
    "y": 86,
    "continent": "eastern_kingdoms"
   },
-  "Undercity": {
-   "zone": "Eastern Tirisfal",
-   "x": 10,
-   "y": 112,
-   "continent": "eastern_kingdoms"
-  },
   "Scourge Cave": {
    "zone": "Eastern Tirisfal",
    "x": 52,
@@ -6439,16 +6772,40 @@
    "y": 58,
    "continent": "eastern_kingdoms"
   },
+  "The Barrow Dens": {
+   "zone": "Moonglade",
+   "x": 30,
+   "y": 149,
+   "continent": "kalimdor"
+  },
+  "The Empty Glade": {
+   "zone": "Moonglade",
+   "x": 100,
+   "y": 19,
+   "continent": "kalimdor"
+  },
+  "The Drowned Moon": {
+   "zone": "Moonglade",
+   "x": 100,
+   "y": 93,
+   "continent": "kalimdor"
+  },
+  "Timbermaw Tunnel": {
+   "zone": "Moonglade",
+   "x": 156,
+   "y": 169,
+   "continent": "kalimdor"
+  },
+  "The Survivors' Cave": {
+   "zone": "Narache",
+   "x": 66,
+   "y": 166,
+   "continent": "kalimdor"
+  },
   "Jaedenar": {
    "zone": "North Felwood",
    "x": 19,
    "y": 106,
-   "continent": "kalimdor"
-  },
-  "Timbermaw Tunnel": {
-   "zone": "North Felwood",
-   "x": 94,
-   "y": 4,
    "continent": "kalimdor"
   },
   "Serena's Hollow": {
@@ -6703,6 +7060,12 @@
    "y": 115,
    "continent": "kalimdor"
   },
+  "Eclipsed Taurajo": {
+   "zone": "The Bloodhoof Approach",
+   "x": 72,
+   "y": 62,
+   "continent": "kalimdor"
+  },
   "The Galleon's Weather Deck": {
    "zone": "The Bloodsail Anchorage",
    "x": 48,
@@ -6882,6 +7245,12 @@
    "x": 244,
    "y": 50,
    "continent": "caelora"
+  },
+  "The Fallen Bluff": {
+   "zone": "The Fallen Bluff Approach",
+   "x": 90,
+   "y": 43,
+   "continent": "kalimdor"
   },
   "The Dandelion": {
    "zone": "The Falling Star",
@@ -7135,12 +7504,6 @@
    "y": 14,
    "continent": "eastern_kingdoms"
   },
-  "Eclipsed Taurajo": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
-   "continent": "kalimdor"
-  },
   "The Spore Gallery": {
    "zone": "The Rootdark",
    "x": 24,
@@ -7381,6 +7744,12 @@
    "y": 136,
    "continent": "kalimdor"
   },
+  "The Hall of Sorting": {
+   "zone": "The Understory",
+   "x": 152,
+   "y": 16,
+   "continent": "kalimdor"
+  },
   "The Makers' Yard": {
    "zone": "The Unfinished Hills",
    "x": 176,
@@ -7507,6 +7876,12 @@
    "y": 146,
    "continent": "eastern_kingdoms"
   },
+  "Plague Depths": {
+   "zone": "Undercity",
+   "x": 100,
+   "y": 185,
+   "continent": "eastern_kingdoms"
+  },
   "The Den": {
    "zone": "Valley of Trials",
    "x": 40,
@@ -7549,6 +7924,12 @@
    "y": 128,
    "continent": "eastern_kingdoms"
   },
+  "The Venture Co. Mine": {
+   "zone": "Western Mulgore",
+   "x": 14,
+   "y": 78,
+   "continent": "kalimdor"
+  },
   "The Pale Watch": {
    "zone": "Western Plaguelands North",
    "x": 80,
@@ -7579,12 +7960,6 @@
    "y": 128,
    "continent": "eastern_kingdoms"
   },
-  "Menethil Harbor": {
-   "zone": "Wetlands North",
-   "x": 2,
-   "y": 112,
-   "continent": "eastern_kingdoms"
-  },
   "Thelgen Rock": {
    "zone": "Wetlands North",
    "x": 96,
@@ -7601,12 +7976,6 @@
    "zone": "Where Theramore Was",
    "x": 128,
    "y": 150,
-   "continent": "kalimdor"
-  },
-  "Everlook": {
-   "zone": "Winterspring East",
-   "x": 2,
-   "y": 92,
    "continent": "kalimdor"
   },
   "The Ice Thistle Caves": {
@@ -7633,12 +8002,6 @@
    "y": 158,
    "continent": "kalimdor"
   },
-  "Moonglade": {
-   "zone": "Winterspring West",
-   "x": 2,
-   "y": 40,
-   "continent": "kalimdor"
-  },
   "The Frostfire Grotto": {
    "zone": "Winterspring West",
    "x": 130,
@@ -7657,76 +8020,34 @@
    "y": 223,
    "continent": "kalimdor"
   },
-  "The Bloodhoof Approach": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
-   "continent": "kalimdor"
-  },
-  "Narache": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
-   "continent": "kalimdor"
-  },
-  "The Survivors' Cave": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
-   "continent": "kalimdor"
-  },
-  "Western Mulgore": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
-   "continent": "kalimdor"
-  },
-  "The Fallen Bluff Approach": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
-   "continent": "kalimdor"
-  },
-  "The Fallen Bluff": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
-   "continent": "kalimdor"
-  },
   "The Fallen Bluff: The Hunter Rise": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
+   "zone": "The Fallen Bluff Approach",
+   "x": 90,
+   "y": 43,
    "continent": "kalimdor"
   },
   "The Fallen Bluff: The Spirit Rise": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
+   "zone": "The Fallen Bluff Approach",
+   "x": 90,
+   "y": 43,
    "continent": "kalimdor"
   },
   "The Fallen Bluff: The Elder Rise": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
+   "zone": "The Fallen Bluff Approach",
+   "x": 90,
+   "y": 43,
    "continent": "kalimdor"
   },
   "The Fallen Bluff: The High Rise": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
+   "zone": "The Fallen Bluff Approach",
+   "x": 90,
+   "y": 43,
    "continent": "kalimdor"
   },
   "The Fallen Bluff: The Black Sun": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
-   "continent": "kalimdor"
-  },
-  "The Venture Co. Mine": {
-   "zone": "The Quillboar Ground",
-   "x": 216,
-   "y": 80,
+   "zone": "The Fallen Bluff Approach",
+   "x": 90,
+   "y": 43,
    "continent": "kalimdor"
   },
   "Razorfen Kraul: The Listening Ear": {
@@ -8197,28 +8518,10 @@
    "y": 156,
    "continent": "caelora"
   },
-  "The Barrow Dens": {
-   "zone": "Winterspring West",
-   "x": 2,
-   "y": 40,
-   "continent": "kalimdor"
-  },
-  "The Empty Glade": {
-   "zone": "Winterspring West",
-   "x": 2,
-   "y": 40,
-   "continent": "kalimdor"
-  },
-  "The Drowned Moon": {
-   "zone": "Winterspring West",
-   "x": 2,
-   "y": 40,
-   "continent": "kalimdor"
-  },
   "The Drowned Moon: The Full": {
-   "zone": "Winterspring West",
-   "x": 2,
-   "y": 40,
+   "zone": "Moonglade",
+   "x": 100,
+   "y": 93,
    "continent": "kalimdor"
   },
   "The Black Ordu: The Kiln Below": {
@@ -8347,12 +8650,6 @@
    "y": 6,
    "continent": "eastern_kingdoms"
   },
-  "Plague Depths": {
-   "zone": "Eastern Tirisfal",
-   "x": 10,
-   "y": 112,
-   "continent": "eastern_kingdoms"
-  },
   "The King's Second Funeral: The Third Funeral": {
    "zone": "The Quiet Kingdom",
    "x": 104,
@@ -8443,5 +8740,6 @@
    "y": 150,
    "continent": "kalimdor"
   }
- }
+ },
+ "not_placed": []
 }

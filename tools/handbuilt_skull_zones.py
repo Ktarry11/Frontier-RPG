@@ -2809,6 +2809,155 @@ SPECS["April"] = dict(
 )
 
 #: each map's portal tile (its way out, and where its secret door leads)
+# ============================================================================ DARKSHORE, DUSTWALLOW, THE HEADWATERS AND THE STANDING SEA (25 Dec 2026)
+# Four skull zones, and two frontiers behind two of them. No two the same topology as anything already hidden.
+H2_CP, H2_SEA, H2_SHIP, H2_BLD = "assets/tiles/echo_isles/props/", "assets/tiles/sea/props/", "assets/tiles/ship_props/", "assets/buildings/"
+H2_PS, H2_HF, H2_TB, H2_DP = "assets/tiles/plaguelands_secrets/props/", "assets/tiles/haunted_forest/props/", "assets/tiles/burning_steppes/props/", "assets/tiles/dungeon_props/"
+H2_FE, H2_MG, H2_SN, H2_EK, H2_AS = "assets/tiles/feralas/props/", "assets/tiles/moonglade/props/", "assets/tiles/southern_needles/props/", "assets/tiles/eastern_kingdoms/props/", "assets/tiles/aspen/props/"
+H2_ASX, H2_CV, H2_CS, H2_CL = "assets/tiles/ashenvale/props/", "assets/tiles/caverns/props/", "assets/tiles/caelora/props/", "assets/tiles/cold_lands/ground/"
+
+
+def _bars(cx, cy, r, n=6, turn=38, start=100):
+    import math
+    return [(round(cx + r * math.cos(math.radians(a)), 1), round(cy + r * .86 * math.sin(math.radians(a)), 1), 15.5, 5.6, a + turn) for a in (start + i * 360 / n for i in range(n))]
+
+
+# NOON. Where the noons went. THE PINWHEEL: six long bars of white sand, swept round one shoal in the middle, and warm shallows between them that you can wade.
+SPECS["Noon"] = dict(
+    slug="noon", W=124, H=118, region="Darkshore South", seed=1181,
+    desc="It's hot. You come out of the fog with your collar up, and it's the middle of the day, and the sea's the color that you'd paint it. There are long white bars of sand going off all round. The sun's straight overhead, and you can't find your shadow.",
+    mode="islands", shore_w=2.6,
+    land=[(62, 58, 11, 9, 0), *_bars(62, 58, 34), (60, 108, 9, 6, 0)],
+    flats=[(62, 58, 27, 23), (56, 98, 8, 9), (26, 70, 8, 10), (28, 34, 9, 8), (62, 22, 10, 8), (98, 40, 8, 10), (96, 78, 9, 8), (42, 88, 8, 7), (20, 60, 15, 13), (104, 60, 14, 12)],
+    rocks=[(17, 57, 11, 9), (108, 58, 10, 8)], roads=[],
+    portal=(60, 111),
+    giver=("hz_noon_stennis", (56, 103)),
+    subzones=[("Noon", 0, 0, 124, 118), ("The Way Out of the Fog", 46, 94, 30, 24), ("The Warm Shallows", 42, 40, 42, 36), ("The Driftwood", 6, 58, 34, 34), ("The Hammock", 8, 14, 40, 34), ("The Last Bar", 70, 12, 46, 40)],
+    materials={"land": ("stranglethorn/materials/stv_beach", None), "palm": ("sea/ground/pw_beach_grass", None), "water_s": ("stranglethorn/materials/stv_sea_s", None), "water_d": ("stranglethorn/materials/stv_sea_d", None), "rock": ("feralas/ground/fe_granite", "feralas/ground/fe_tide_rock")},
+    regions={"palm": [(62, 58, 6, 5), (34, 36, 5, 3), (96, 34, 5, 3), (30, 78, 5, 3)]},
+    tint=(1.08, 1.05, 0.96), dark=0.0,
+    scatter=[("pw_palm", H2_SEA, 5, "core", 16, "land", 1182, 9), ("stv_shells", STV, 2, False, 14, "land", 1183, 7), ("sea_sea_stars", H2_SEA, 2, False, 10, "land", 1184, 8), ("stv_bleached_log", STV, 3, "core", 8, "land", 1185, 10)],
+    props=[("wt_hammock", "assets/tiles/worldtree/props/", 32, 32, 5, "core"), ("pw_palm_cluster", H2_SEA, 26, 30, 7, "core"), ("dh_rowboat", "assets/tiles/dawnhaven/props/", 40, 36, 4, "core"), ("stv_driftwood", STV, 28, 74, 4, "core"), ("stv_bleached_log", STV, 34, 80, 4, "core"), ("shipwreck_fragment", H2_CP, 22, 70, 5, "core"),
+           ("tide_pool", H2_CP, 62, 56, 4, "core"), ("pw_drying_net", H2_SEA, 50, 107, 3, "core"), ("stv_cookfire_orc", STV, 64, 104, 2, "core"), ("pw_palm_cluster", H2_SEA, 98, 32, 7, "core")],
+)
+# THE TICKLE. Clarabel's cove. THE STRAIT: two long ragged shores with a mile of cold water between them, and the ice jammed in it, so that you go across from pan to pan.
+SPECS["The Tickle"] = dict(
+    slug="tickle", W=112, H=136, region="Darkshore North", seed=1191,
+    desc="There's a cove, and there's a wharf on sticks, and there's a row of houses painted red and yellow and green with nobody in them. It smells of salt and woodsmoke. Out in the narrows the ice goes by with a noise like furniture being moved.",
+    mode="islands", shore_w=1.2,
+    land=[(54, 104, 9, 5, 8), (58, 88, 8, 5, -12), (50, 72, 10, 6, 5), (60, 56, 9, 6, -8), (52, 40, 9, 5, 12), (60, 24, 11, 7, 0), (44, 56, 4, 3, 0), (66, 74, 4, 3, 0), (44, 90, 4, 3, 0)],
+    land_poly=[[(2, 134), (2, 70), (6, 40), (2, 8), (18, 4), (30, 12), (26, 30), (36, 44), (28, 58), (36, 74), (30, 92), (38, 106), (32, 120), (40, 134)],
+               [(110, 4), (110, 134), (76, 134), (80, 118), (72, 104), (82, 90), (76, 74), (84, 60), (74, 46), (82, 30), (76, 14), (86, 4)]],
+    flats=[(42, 104, 7, 3), (56, 96, 4, 5), (54, 80, 4, 5), (55, 64, 4, 5), (56, 48, 4, 5), (56, 32, 4, 5), (70, 106, 9, 3), (40, 74, 7, 3), (70, 58, 7, 3), (40, 42, 6, 3), (72, 26, 7, 4)],
+    rocks=[(10, 22, 5, 4), (100, 20, 6, 5), (102, 70, 5, 7), (8, 60, 4, 6)], roads=[([(20, 134), (20, 112), (30, 104)], 2.6)],
+    portal=(20, 131),
+    giver=("hz_tickle_clarabel", (26, 116)),
+    subzones=[("The Tickle", 0, 0, 112, 136), ("Resettled", 2, 96, 40, 40), ("The Pack", 42, 16, 32, 94), ("The Bird Cliffs", 2, 4, 36, 50), ("The Landwash", 2, 56, 36, 38), ("The High Barrens", 76, 4, 34, 128)],
+    materials={"land": ("hillsbrad/materials/hb_rocky", "aspen/materials/asp_turf_grazed"), "moss": ("feralas/ground/fe_sorrel_moss", "feralas/ground/fe_highland_meadow"), "ice": ("cold_lands/ground/cl_snow_wind", "cold_lands/ground/cl_snow_trampled"),
+               "water_s": ("cold_lands/ground/cl_river_ice", None), "water_d": ("hillsbrad/materials/hb_sea_deep", None), "rock": ("cold_lands/ground/cl_stone_frost", None)},
+    regions={"ice": [(54, 104, 12, 8), (58, 88, 11, 8), (52, 72, 13, 9), (58, 56, 16, 9), (52, 40, 12, 8), (60, 24, 14, 10), (44, 90, 7, 6), (66, 74, 6, 6)], "moss": [(96, 40, 16, 30), (98, 100, 14, 30), (16, 118, 18, 16), (14, 80, 14, 16)]},
+    tint=(0.95, 0.99, 1.05), dark=0.05,
+    scatter=[("ps_snow_boulder", H2_PS, 3, "core", 9, (42, 16, 74, 110), 1192, 8), ("asp_boulder_lichen", H2_AS, 3, "core", 12, (76, 4, 110, 132), 1193, 9), ("asp_pine_young", H2_AS, 4, "core", 10, (2, 60, 36, 132), 1194, 9), ("stv_driftwood", STV, 3, False, 6, "edge", 1195, 10)],
+    props=[("cs_patched_cottage", H2_BLD, 14, 104, 7, "core"), ("cs_cottage_flowerbox", H2_BLD, 28, 127, 7, "core"), ("ek_cottage_small", H2_BLD, 10, 122, 6, "core"), ("ek_fishery_shed", H2_BLD, 33, 109, 6, "core"), ("stv_fish_rack", STV, 24, 108, 3, "core"), ("stv_lobster_pots", STV, 34, 116, 3, "core"),
+           ("ps_glacier_seracs", H2_PS, 60, 20, 8, "core"), ("ps_ice_hole", H2_PS, 52, 72, 4, "core"), ("sn_cairn", H2_SN, 92, 60, 4, "core"), ("sn_cairn", H2_SN, 94, 104, 4, "core"), ("stv_sea_stack", STV, 20, 26, 5, "core"), ("stv_sea_stack", STV, 28, 38, 4, "core"), ("stv_rowboat", STV, 30, 98, 4, "core")],
+)
+# THE SHADY REST. An inn on a marsh road, on the one night. THE FORK: three causeways through black water, and they all come to the same yard.
+SPECS["The Shady Rest"] = dict(
+    slug="shady_rest", W=126, H=112, region="The Drowned Road", seed=1201,
+    desc="It's dark, and there's an orange light through the trees. There's a sign on a post, and it says that there are rooms. You can hear people talking in the yard, quite quietly, the way that they do when there's nothing left to carry out.",
+    mode="islands", shore_w=1.6,
+    land=[(62, 52, 24, 17, 0), (20, 20, 11, 8, 10), (106, 22, 11, 8, -10), (62, 100, 12, 8, 0)],
+    land_poly=[[(57, 98), (54, 84), (58, 66), (67, 66), (64, 84), (68, 98)], [(20, 26), (26, 16), (42, 30), (54, 40), (46, 48), (34, 38)], [(104, 28), (98, 18), (84, 30), (70, 40), (78, 48), (92, 40)]],
+    flats=[(34, 66, 9, 6), (92, 66, 9, 6), (62, 26, 10, 6)],
+    rocks=[], roads=[([(62, 104), (59, 84), (62, 60)], 3.4), ([(22, 20), (38, 34), (54, 46)], 2.8), ([(104, 22), (88, 35), (70, 46)], 2.8)],
+    portal=(62, 105),
+    giver=("hz_shady_agnetha", (56, 98)),
+    subzones=[("The Shady Rest", 0, 0, 126, 112), ("The Road In", 50, 72, 24, 38), ("The Yard", 44, 44, 38, 28), ("The Stable Side", 36, 34, 52, 12), ("The Back Path", 82, 10, 40, 38), ("The Boathouse", 6, 8, 36, 30)],
+    materials={"land": ("tirisfal/materials/tf_marsh_moss", "feralas/ground/fe_marsh_grass"), "yard": ("hillsbrad/materials/hb_cobble", "tirisfal/materials/tf_burned_village"), "ash": ("tirisfal/materials/tf_ash_ground", None), "water_s": ("stranglethorn/materials/stv_swamp", None), "water_d": ("tirisfal/materials/tf_pond_deep", None),
+               "rock": ("silverpine/materials/sp_cliff_a", None), "road": ("tirisfal/materials/tf_old_cobble", None)},
+    regions={"yard": [(62, 58, 17, 9)], "ash": [(62, 42, 13, 7)]},
+    tint=(0.96, 0.86, 0.8), dark=0.2,
+    scatter=[("ek_willow", H2_EK, 8, "core", 14, "land", 1202, 10), ("ps_reed_clump", H2_PS, 3, False, 16, "land", 1203, 7), ("fe_dead_snag", H2_FE, 6, "core", 8, "land", 1204, 12)],
+    props=[("bd_burnt_house", H2_BLD, 62, 40, 13, "core"), ("dw_ember_ash", "assets/tiles/deadwind/props/", 54, 46, 4, False), ("dw_ember_ash", "assets/tiles/deadwind/props/", 71, 47, 4, False), ("tb_cart_charred", H2_TB, 48, 52, 5, "core"), ("bd_cart_shed", H2_BLD, 80, 48, 6, "core"), ("ps_bog_lantern_post", H2_PS, 55, 80, 4, "core"), ("ps_bog_lantern_post", H2_PS, 68, 90, 4, "core"),
+           ("fm_boathouse", H2_BLD, 16, 15, 8, "core"), ("fm_small_boat", H2_BLD, 28, 24, 4, "core"), ("ps_bog_lantern_post", H2_PS, 100, 24, 4, "core"), ("fe_sinking_tree", H2_FE, 110, 16, 7, "core"), ("stv_barrel_stack", STV, 74, 62, 3, "core"), ("sn_water_trough", H2_SN, 50, 62, 3, "core")],
+)
+# THE OLD BED. Where the river was. THE MEANDER: one long dry channel swinging from side to side down the map, with cut banks standing over it, and what's left of the water in the bends.
+_OB_LINE = [(20, 138), (22, 124), (44, 114), (70, 116), (84, 104), (72, 90), (44, 86), (24, 74), (32, 58), (60, 54), (84, 46), (86, 30), (64, 20), (40, 18), (28, 10)]
+SPECS["The Old Bed"] = dict(
+    slug="old_bed", W=108, H=140, region="The Headwaters", seed=1211,
+    desc="It's a river with no river in it. The banks are higher than your head, with the roots hanging out of them, and there are smooth round stones all the way down the middle. There's a bridge. There's a man on it, and he's looking over the side.",
+    mode="canyon", shore_w=1.2,
+    lakes=[(84, 108, 5, 4, 0), (22, 70, 5, 4, 0), (88, 38, 7, 6, 20), (36, 114, 3, 2, 0)], rivers=[], flats=[(78, 42, 3, 3)],
+    open=[(84, 40, 15, 13, 0), (84, 104, 11, 10, 0), (24, 70, 11, 11, 0), (30, 14, 14, 9, 0), (54, 100, 8, 6, 0)], outline=[],
+    passes=[(_OB_LINE, 15), ([(54, 114), (54, 100), (56, 88)], 7)],
+    rocks=[], roads=[],
+    portal=(20, 137),
+    giver=("hz_oldbed_barnaby", (29, 121)),
+    subzones=[("The Old Bed", 0, 0, 108, 140), ("The Stepping Stones", 10, 112, 40, 28), ("Under the Bridge", 52, 106, 24, 20), ("The Oxbow Pools", 70, 92, 30, 24), ("The Mill Race", 10, 54, 40, 36), ("The Deep Bend", 68, 24, 36, 30)],
+    materials={"land": ("feralas/ground/fe_river_gravel", "aspen/materials/asp_creek_gravel"), "silt": ("feralas/ground/fe_river_mud", None), "bank": ("backwater/wet_even" if False else "feralas/ground/fe_moss_stones", None), "water_s": ("feralas/ground/fe_river_shallow", None), "water_d": ("feralas/ground/fe_river_deep", None),
+               "rock": ("hillsbrad/materials/hb_forest", "hillsbrad/materials/hb_forest2")},
+    regions={"silt": [(84, 104, 9, 8), (24, 70, 8, 8), (84, 40, 12, 10), (56, 54, 10, 4)], "bank": [(30, 14, 11, 7), (54, 100, 7, 5)]},
+    tint=(1.0, 0.99, 0.94), dark=0.05,
+    scatter=[("asp_boulder_lichen", H2_AS, 3, "core", 16, "edge", 1212, 7), ("ek_willow", H2_EK, 8, "core", 8, "edge", 1213, 14), ("fe_reeds", H2_FE, 3, "core", 8, "edge", 1214, 9), ("stv_bleached_log", STV, 3, "core", 6, "land", 1215, 14)],
+    props=[("ash_footbridge", H2_ASX, 62, 117, 9, False), ("ek_millstone_shelter", H2_BLD, 34, 60, 6, "core"), ("ek_watermill", H2_BLD, 26, 60, 9, "core"), ("stv_rowboat", STV, 74, 98, 4, "core"), ("stv_fish_bones", STV, 48, 88, 3, False), ("stv_fish_bones", STV, 66, 54, 3, False), ("sn_cairn", H2_SN, 32, 12, 4, "core"), ("stv_wreck_bow", STV, 60, 22, 5, "core")],
+)
+# LOW WATER. The bottom of the sea, where the wave got its water from. THE SPILLWAY: a broad bare shelf that narrows, ledge under ledge, to one deep trench, with a street of houses across it.
+SPECS["Low Water"] = dict(
+    slug="low_water", W=132, H=128, region="The Standing Sea", seed=1221,
+    desc="Your feet ought to be wet. There are ripples in the sand, and there's weed lying down all one way, as though somebody's combed it. You can see for a mile. There's a church down there, and there's a row of houses, and there isn't a drop of water in any of it.",
+    mode="canyon", shore_w=1.0,
+    lakes=[(30, 88, 4, 3, 0), (104, 82, 5, 3, 0), (52, 104, 3, 2, 0), (86, 60, 3, 2, 0)], rivers=[], flats=[], open=[],
+    outline=[[(8, 122), (6, 98), (14, 80), (24, 70), (28, 52), (42, 42), (48, 24), (56, 8), (76, 8), (84, 24), (92, 40), (106, 52), (110, 70), (122, 82), (126, 100), (124, 122), (96, 125), (64, 122), (34, 125)]],
+    passes=[([(66, 126), (66, 116)], 9)],
+    rocks=[], rock_lines=[([(8, 92), (28, 88), (48, 92)], 2.6), ([(62, 94), (86, 90), (104, 95)], 2.6), ([(30, 66), (46, 62), (56, 64)], 2.4), ([(72, 63), (88, 61), (98, 64)], 2.4), ([(46, 38), (58, 35)], 2.2), ([(72, 36), (86, 38)], 2.2)],
+    roads=[([(66, 122), (56, 100), (55, 82), (64, 66), (65, 42), (66, 16)], 3.0), ([(28, 78), (55, 76), (100, 78)], 3.2)],
+    portal=(66, 123),
+    giver=("hz_lowwater_mairead", (58, 113)),
+    subzones=[("Low Water", 0, 0, 132, 128), ("The Shelf", 6, 94, 120, 32), ("Church Street", 22, 70, 84, 20), ("The Weed Beds", 104, 70, 24, 24), ("The Salt Pans", 26, 40, 80, 24), ("The Trench", 46, 6, 40, 32)],
+    materials={"land": ("echo_isles/materials/echo_wetsand", None), "weed": ("feralas/ground/fe_tide_rock", "feralas/ground/fe_mist_moss"), "salt": ("shimmering_flats/materials/sf_salt_polygon", None), "coral": ("feralas/ground/fe_shingle", None), "deep": ("feralas/ground/fe_shingle", None),
+               "water_s": ("feralas/ground/fe_sea_shallow", None), "water_d": ("feralas/ground/fe_sea_mid", None), "rock": ("feralas/ground/fe_tide_rock", None), "road": ("tirisfal/materials/tf_old_cobble", None)},
+    regions={"weed": [(114, 84, 11, 9), (18, 98, 9, 9)], "salt": [(66, 52, 26, 8)], "coral": [(90, 108, 14, 6), (40, 112, 10, 5)], "deep": [(66, 20, 16, 12)]},
+    tint=(0.96, 1.0, 1.04), dark=0.05,
+    scatter=[("sea_barnacle_rock", H2_SEA, 3, "core", 12, "edge", 1222, 9), ("sea_kelp_clump", H2_SEA, 3, "core", 12, (6, 70, 128, 124), 1223, 9), ("stv_shells", STV, 2, False, 14, "land", 1224, 9), ("sea_table_coral", H2_SEA, 4, "core", 7, "edge", 1225, 12)],
+    props=[("ek_village_chapel", H2_BLD, 75, 90, 10, "core"), ("bd_seized_chapel" if False else "ek_cottage_medium", H2_BLD, 40, 73, 7, "core"), ("ek_cottage_small", H2_BLD, 30, 74, 6, "core"), ("ek_cottage_medium", H2_BLD, 88, 74, 7, "core"), ("ek_cottage_small", H2_BLD, 98, 75, 6, "core"), ("ek_cottage_small", H2_BLD, 78, 74, 6, "core"), ("stv_wreck_hull", STV, 104, 106, 8, "core"), ("stv_anchor", STV, 82, 104, 3, "core"), ("sea_glow_clam", H2_SEA, 56, 18, 4, "core"), ("sea_glow_clam", H2_SEA, 78, 18, 4, "core"), ("whale" if False else "stv_brain_coral", STV, 30, 106, 4, "core")],
+)
+# THE BATAD TERRACES. The rice terraces of the Cordillera, the whole mountainside. THE AMPHITHEATER: step above step round the inside of a great bowl, with a stair through every wall and never in the same place twice, and the village at the bottom.
+def _terrace(cx, cy, r, gates, w=1.9, lo=190, hi=350, k=1.18):
+    import math
+    out, cur = [], []
+    for a in range(lo, hi + 1, 4):
+        if any(abs(a - g) * r * math.pi / 180 < 5.4 for g in gates):
+            if len(cur) > 1:
+                out.append((cur, w))
+            cur = []
+            continue
+        cur.append((round(cx + r * k * math.cos(math.radians(a)), 1), round(cy + r * math.sin(math.radians(a)), 1)))
+    if len(cur) > 1:
+        out.append((cur, w))
+    return out
+
+
+SPECS["The Batad Terraces"] = dict(
+    slug="batad_terraces", W=136, H=112, region="Under the Wave", seed=1231,
+    desc="It's green, all the way up. There's a wall as high as your chest, and a field on top of it with the sky in it, and then there's another wall. It goes on up into the cloud. Somebody built it, by hand, and somebody's up there now with a hat on, putting back a stone.",
+    mode="canyon", shore_w=1.2,
+    lakes=[], rivers=[], flats=[], open=[],
+    outline=[[(56, 110), (54, 100), (22, 102), (8, 90), (6, 64), (12, 40), (28, 20), (50, 8), (70, 5), (92, 9), (112, 22), (126, 42), (130, 66), (126, 92), (112, 102), (82, 100), (80, 110)]],
+    passes=[([(68, 111), (68, 102)], 9)],
+    rocks=[], rock_lines=[*_terrace(68, 94, 26, (225, 305)), *_terrace(68, 94, 40, (205, 262, 330)), *_terrace(68, 94, 54, (232, 292, 345)), *_terrace(68, 94, 68, (212, 268, 318)), *_terrace(68, 94, 80, (240, 300), lo=222, hi=318)],
+    roads=[],
+    portal=(68, 109),
+    giver=("hz_batad_lola", (60, 95)),
+    subzones=[("The Batad Terraces", 0, 0, 136, 112), ("The Village", 42, 74, 52, 36), ("The Low Paddies", 6, 60, 36, 42), ("The Broken Wall", 96, 58, 36, 42), ("The Middle Steps", 24, 36, 88, 24), ("The Cloud Forest", 28, 4, 82, 24)],
+    materials={"land": ("feralas/ground/fe_lush_grass", "feralas/ground/fe_marsh_grass"), "paddy": ("southern_needles/materials/sn_spring_grass", None), "young": ("feralas/ground/fe_marsh_grass", None), "mud": ("feralas/ground/fe_river_mud", None), "village": ("feralas/ground/fe_camp_earth", None), "cloud": ("feralas/ground/fe_mist_moss", None),
+               "water_s": ("feralas/ground/fe_river_shallow", None), "water_d": ("feralas/ground/fe_river_deep", None), "rock": ("feralas/ground/fe_moss_stones", "hillsbrad/materials/hb_moss_rock")},
+    regions={"village": [(68, 90, 20, 9)], "mud": [(118, 74, 10, 16)], "paddy": [(20, 80, 13, 11), (30, 62, 11, 8), (44, 48, 13, 7), (68, 47, 15, 5), (92, 48, 13, 7), (106, 62, 10, 8), (36, 36, 13, 5), (62, 32, 14, 5), (92, 32, 14, 5), (14, 58, 7, 9), (100, 88, 8, 8), (50, 66, 10, 5), (84, 66, 10, 5), (120, 50, 7, 9), (52, 20, 13, 4), (86, 20, 13, 4)], "young": [(60, 61, 14, 4), (30, 40, 8, 5), (106, 40, 8, 5), (36, 88, 7, 5), (68, 22, 16, 4)], "cloud": [(68, 11, 34, 5)]},
+    tint=(1.0, 1.04, 0.95), dark=0.03,
+    scatter=[("stv_tree_fern", STV, 4, "core", 12, (24, 4, 112, 26), 1232, 7), ("stv_bamboo", STV, 5, "core", 10, "edge", 1233, 11), ("fe_reeds", H2_FE, 3, False, 12, "land", 1234, 9)],
+    props=[("ev_home_stilts", H2_BLD, 50, 86, 7, "core"), ("ev_home_stilts", H2_BLD, 86, 86, 7, "core"), ("gs_hut_round", H2_BLD, 44, 97, 6, "core"), ("gs_hut_round", H2_BLD, 92, 97, 6, "core"), ("stv_troll_hut", STV, 68, 82, 6, "core"), ("stv_cookfire_orc", STV, 70, 92, 2, "core"), ("sn_stone_pile", H2_SN, 112, 70, 3, "core"), ("sn_stone_pile", H2_SN, 120, 80, 3, "core"), ("stv_troll_baskets", STV, 76, 94, 3, "core")],
+)
+
+
 PORTALS = {n: s["portal"] for n, s in SPECS.items()}
 
 #: hidden zones whose door is not a room in a wall but stands on a secret island

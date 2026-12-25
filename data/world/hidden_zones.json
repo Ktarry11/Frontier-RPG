@@ -911,6 +911,98 @@
       ],
       "multi_drop": 2,
       "epic_chance": 0.05
+    },
+    "Noon": {
+      "kind": "skull",
+      "parent": "Darkshore South",
+      "levels": [
+        19,
+        21
+      ],
+      "region": null,
+      "bosses": [
+        "The Long Lunch",
+        "Eleven Hundred Noons"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "The Tickle": {
+      "kind": "frontier",
+      "parent": "Noon",
+      "levels": [
+        22,
+        24
+      ],
+      "region": "Darkshore North",
+      "frontier_type": "open",
+      "bosses": [
+        "The Berg That Grounded",
+        "The Old Hag"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.08
+    },
+    "The Shady Rest": {
+      "kind": "skull",
+      "parent": "The Drowned Road",
+      "levels": [
+        40,
+        42
+      ],
+      "region": null,
+      "bosses": [
+        "The Man in the Corner",
+        "The Night It Burned"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "The Old Bed": {
+      "kind": "skull",
+      "parent": "The Headwaters",
+      "levels": [
+        24,
+        26
+      ],
+      "region": null,
+      "bosses": [
+        "The Mill That Won't Stop",
+        "The Last Deep Pool"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "Low Water": {
+      "kind": "skull",
+      "parent": "The Standing Sea",
+      "levels": [
+        39,
+        41
+      ],
+      "region": null,
+      "bosses": [
+        "The Eel in the Bell Tower",
+        "What the Sea Left to Mind the Place"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "The Batad Terraces": {
+      "kind": "frontier",
+      "parent": "Low Water",
+      "levels": [
+        42,
+        44
+      ],
+      "region": "Under the Wave",
+      "frontier_type": "open",
+      "bosses": [
+        "The Amihan",
+        "The Idaw"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.08
     }
   }
 }
