@@ -8827,6 +8827,41 @@
       "objective": "cb_de_rupture_fence",
       "where": "the fence at the Rupture",
       "callboard": true
+    },
+    "tal_tell_them": {
+      "zone": "The Tallows",
+      "at": [
+        108,
+        84
+      ],
+      "radius": 5,
+      "level": 41,
+      "waves": [
+        [
+          "King's Snuffer",
+          "King's Snuffer",
+          "Soot Curl"
+        ],
+        [
+          "King's Snuffer",
+          "Runoff",
+          "Soot Curl"
+        ],
+        [
+          "King's Snuffer",
+          "King's Snuffer",
+          "King's Snuffer",
+          "Runoff"
+        ]
+      ],
+      "where": "the foot of the First Flame",
+      "intro": "The whole town's come. They're standing on the wax with their candles on, hundreds of them, and Nib's got up on a crate, and he's taken off his hat. There isn't anything lit under it. There hasn't been for forty years. Nobody's making a sound. Some of the King's snuffers are pushing in at the back, and they've got their poles out.",
+      "between": [
+        "\"I went out on a Thursday,\" Nib says. \"I was frying an egg. I thought that I'd better finish the egg.\" Somebody laughs, and then puts a paw over their mouth.",
+        "There's a girl near the front with a very tall candle. She reaches up, and she takes hold of the flame between two fingers, and it goes out. She stands there. She looks at her own paws. \"I'm still here,\" she says."
+      ],
+      "won": "The last snuffer's down, and when you turn around, it's dark. It's nearly dark. There's the First Flame, and there's one small lantern, and there are hundreds and hundreds of faces.\n\nThey've all put them out.\n\nNobody's fallen over. There's a thread of smoke going up from every one of them, and somebody at the back's started to giggle, and now it's going around.",
+      "objective": "tal_tell_them"
     }
   }
 }

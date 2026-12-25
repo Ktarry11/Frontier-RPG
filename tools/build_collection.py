@@ -542,6 +542,9 @@ EXALTED_TITLES = {
     "the_unclaimed": "{name}, Claimed by No Khan",
     "the_unjoined": "{name}, a Different One",
     "the_long_hunt": "{name} of the Long Hunt",
+    "the_revantusk": "{name}, Who Came Down",
+    "the_long_table": "{name}, Who May Be Excused",
+    "the_kept_flame": "{name}, With Inches Left",
 }
 _FACTIONS = json.loads((ROOT / "data/factions/factions.json").read_text(encoding="utf-8"))["factions"]
 for _fid, _fmt in EXALTED_TITLES.items():
@@ -745,6 +748,13 @@ EXALTED_MOUNTS = (
     # the Unwound Hours (23 Dec 2026): the stag that Aravel followed, the Lumen Stag's figure in smoke
     ("the_long_hunt", "long_hunt_smoke_stag", "Stag the Colour of Smoke",
      "Aravel Nightrunner followed it out of his own supper ten thousand years ago. It's stopped running, and it's standing by the door."),
+    # the homebrew towns' own (25 Dec 2026, tools/build_town_factions.py), off sheets FA3 and FA4
+    ("the_revantusk", "revantusk_old_boat_back", "Old Boat-Back",
+     "A snapping turtle as wide as a rowing boat. Somebody's painted an eye on each side of his shell, so that he can see where he's going."),
+    ("the_long_table", "long_table_excused_boar", "Boar Who's Been Excused",
+     "He was invited to dinner once, and it was a misunderstanding, and nobody's mentioned it since. He's got the run of the village now."),
+    ("the_kept_flame", "kept_flame_candle_badger", "Candle Badger",
+     "A digger as big as a pony, with a coat of old wax and a lit candle on the front of the saddle. He'd rather that you hummed."),
     ("the_unclaimed", "freewater_oryx", "Freewater Oryx",
      "A pale desert oryx with two water skins behind the saddle and four clans' colours in its mane. It answers to none of them."),
     ("aetherians", "aetherian_lumen_stag", "Lumen Stag",

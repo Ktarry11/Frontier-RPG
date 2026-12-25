@@ -114,6 +114,12 @@ ZONES = {
                ("Arathi East", (81, 8), (81, 11), "cave_entrances/ent_gate_rope_bridge", (7, 6), "Hinterlands East", (208, 210)),
                ("Hinterlands West", (218, 112), (210, 112), "", (1, 1), "Hinterlands East", (16, 112))],
         biome="mythical_forest", backgrounds={"Hinterlands West": "fe_giant_forest", "Hinterlands East": "fe_giant_forest", "Jintha'Alor": "mountain", "The Stair Under the Stair": "dark_dungeon", "The Weaver's Cut": "bs_egg_cave", "Skulk Rock": "mossy_dungeon"}, effects="HINTERLANDS"),
+    # three thousand years of candle wax, past the place where the light stops (docs/tallows_brief.md)
+    "The Tallows": dict(
+        open={"The Tallows": "handbuilt_home_tallows", "The Long Gutter": "handbuilt_home_long_gutter"}, deeps="handbuilt_home_tallows_deeps", dungeon=("The Dipping House",),
+        doors=[("The Crystalline Underdark", (10, 152), (15, 153), "cave_entrances/ent_gate_crystal_arch", (7, 6), "The Tallows", (208, 122)),
+               ("The Tallows", (8, 134), (16, 134), "", (1, 1), "The Long Gutter", (192, 60))],
+        biome="crystal", backgrounds={"The Tallows": "sg_cauldron", "The Long Gutter": "sg_cauldron", "The Dipping House": "fire_dungeon", "The Cold Stubs": "dark_dungeon"}, effects="TALLOWS"),
 }
 
 

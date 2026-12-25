@@ -19347,6 +19347,153 @@
           }
         }
       }
+    },
+    "The Tallows": {
+      "name": "The Tallows",
+      "open_zone": {
+        "name": "The Tallows",
+        "creatures": {
+          "Tallow Slug": 4,
+          "Singed Moth": 3,
+          "Runoff": 2
+        }
+      },
+      "subzones": {
+        "Wick End": {
+          "name": "Wick End",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Dark Door": {
+          "name": "The Dark Door",
+          "creatures": {
+            "Tallow Slug": 7
+          }
+        },
+        "The Wickwood": {
+          "name": "The Wickwood",
+          "creatures": {
+            "Singed Moth": 5,
+            "Soot Curl": 4
+          }
+        },
+        "The First Flame": {
+          "name": "The First Flame",
+          "creatures": {
+            "Runoff": 5,
+            "Tallow Slug": 3
+          }
+        },
+        "The Slow Fall": {
+          "name": "The Slow Fall",
+          "creatures": {
+            "Runoff": 7
+          }
+        },
+        "The Saucers": {
+          "name": "The Saucers",
+          "creatures": {
+            "Crusted Digger": 6,
+            "Tallow Slug": 2,
+            "Old Drizzle": 0
+          }
+        },
+        "The Honey Hill": {
+          "name": "The Honey Hill",
+          "creatures": {
+            "Amber Drone": 8,
+            "The Bee Who's in Charge": 0
+          }
+        },
+        "Saucer Lane": {
+          "name": "Saucer Lane",
+          "creatures": {
+            "Crusted Digger": 4,
+            "Singed Moth": 3
+          }
+        }
+      },
+      "caves": {
+        "The Cold Stubs": {
+          "name": "The Cold Stubs",
+          "creatures": {
+            "Cold Stub": 4,
+            "Smoulder": 4,
+            "The Smoke That Stayed": 0
+          }
+        }
+      }
+    },
+    "The Long Gutter": {
+      "name": "The Long Gutter",
+      "open_zone": {
+        "name": "The Long Gutter",
+        "creatures": {
+          "King's Snuffer": 3,
+          "Draft-Soot": 3,
+          "Cold Runoff": 2
+        }
+      },
+      "subzones": {
+        "The Counting Gate": {
+          "name": "The Counting Gate",
+          "creatures": {
+            "King's Snuffer": 8,
+            "Captain Pinch": 0
+          }
+        },
+        "The Unlit Rows": {
+          "name": "The Unlit Rows",
+          "creatures": {
+            "Gone-Out": 9
+          }
+        },
+        "The Snuffed Flame": {
+          "name": "The Snuffed Flame",
+          "creatures": {
+            "Gone-Out": 3,
+            "Draft-Soot": 4
+          }
+        },
+        "The Bend": {
+          "name": "The Bend",
+          "creatures": {
+            "King's Snuffer": 3,
+            "Draft-Soot": 3,
+            "Forty Winks": 0
+          }
+        },
+        "The Dipping Yard": {
+          "name": "The Dipping Yard",
+          "creatures": {
+            "King's Snuffer": 5,
+            "Cold Runoff": 3
+          }
+        },
+        "The Draft": {
+          "name": "The Draft",
+          "creatures": {
+            "Draft-Soot": 8
+          }
+        }
+      },
+      "caves": {
+        "The Dipping House": {
+          "name": "The Dipping House",
+          "creatures": {
+            "Batch-Wax": 4,
+            "King's Snuffer": 4,
+            "Poured Guard": 4,
+            "Vat Hand": 4,
+            "Her Dusty Majesty": 0,
+            "King Guttering the Twentieth": 0,
+            "Mother Dip, Who Makes Them All": 0,
+            "Sir Sconce, Who Has the Door": 0,
+            "The Batch That Went Wrong": 0,
+            "The Last Inch": 0
+          }
+        }
+      }
     }
   }
 }

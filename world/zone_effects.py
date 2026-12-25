@@ -679,6 +679,12 @@ HINTERLANDS = {
     "weather": [{"layer": "atm_ground_fog", "strength": 0.14, "floor": 0.22, "tile": 18, "speed": (1, 0)}],
     "glows": {"strength": 0.9},
 }
+#: the Tallows: candlelight, and soot coming down very slowly (25 Dec 2026)
+TALLOWS = {
+    "shade": {"layer": "shade_night", "strength": 0.16},
+    "particles": {"sprites": ["p_mote_arcane"], "count": 10, "size": 0.35, "fall": -5, "wind": 1, "sway": 8, "spin": 0},
+    "glows": {"strength": 0.95, "kinds": [(("candle", "wax_tree", "temple", "tower", "inn", "stub_fence"), (255, 184, 96), 2.4, 0.3), (("vat", "smithy", "wax_pool"), (255, 140, 60), 2.0, 0.36)]},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:

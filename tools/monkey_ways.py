@@ -367,7 +367,7 @@ class Player(Monkey):
         if getattr(self.sm.states[self.GS.OVERWORLD], "loot_window", None) is not None:
             self.key(pygame.K_SPACE, " ")
             self.frame()
-        item = next((i for i in p.inventory if S.of(i)), None)
+        item = next((i for i in [*p.inventory, *(getattr(p, "consumables", None) or [])] if S.of(i)), None)      # a flask or a toy goes with the consumables
         if item is None:
             self.note("wrong", f"space doesn't pick it up: {d['name']}", f"{self.sm.current_state.value} {len(p.inventory)} bags {p.inventory_capacity}")
             return

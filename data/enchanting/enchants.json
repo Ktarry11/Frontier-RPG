@@ -10060,6 +10060,532 @@
         "smart_heal_pct": 25,
         "describe": "10% chance on each heal to put somebody back how they were a minute ago: your most wounded ally is healed for 25% as much. Can't happen again for 5 turns."
       }
+    },
+    "inscription_the_revantusk_nineteen": {
+      "name": "Inscription of the Nineteen",
+      "title": "Nineteen",
+      "group": "shoulder",
+      "family": "rep_the_revantusk_nineteen",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 7,
+        "spirit": 7,
+        "mp5": 1
+      },
+      "hybrid": false,
+      "faction": "the_revantusk",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ]
+    },
+    "inscription_the_revantusk_nineteen_greater": {
+      "name": "Greater Inscription of the Nineteen",
+      "title": "Nineteen",
+      "group": "shoulder",
+      "family": "rep_the_revantusk_nineteen",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 9,
+        "spirit": 8,
+        "mp5": 2,
+        "stamina": 4
+      },
+      "hybrid": false,
+      "faction": "the_revantusk",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ]
+    },
+    "inscription_the_revantusk_cliff_path": {
+      "name": "Inscription of the Cliff Path",
+      "title": "Cliff Path",
+      "group": "shoulder",
+      "family": "rep_the_revantusk_cliff_path",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 4,
+        "dodge_rating": 6,
+        "hit_rating": 4
+      },
+      "hybrid": false,
+      "faction": "the_revantusk",
+      "quality": "rare",
+      "for": [
+        "agi_tank"
+      ]
+    },
+    "inscription_the_revantusk_cliff_path_greater": {
+      "name": "Greater Inscription of the Cliff Path",
+      "title": "Cliff Path",
+      "group": "shoulder",
+      "family": "rep_the_revantusk_cliff_path",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 5,
+        "dodge_rating": 7,
+        "hit_rating": 5,
+        "stamina": 4
+      },
+      "hybrid": false,
+      "faction": "the_revantusk",
+      "quality": "epic",
+      "for": [
+        "agi_tank"
+      ]
+    },
+    "legwrap_the_revantusk_bean_rows": {
+      "name": "Runic Legwrap of the Bean Rows",
+      "title": "Bean Rows",
+      "group": "legs",
+      "family": "rep_the_revantusk_bean_rows",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 7,
+        "intellect": 9,
+        "crit_chance_spell": 5
+      },
+      "hybrid": false,
+      "faction": "the_revantusk",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ]
+    },
+    "legwrap_the_revantusk_bean_rows_greater": {
+      "name": "Greater Runic Legwrap of the Bean Rows",
+      "title": "Bean Rows",
+      "group": "legs",
+      "family": "rep_the_revantusk_bean_rows",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 9,
+        "intellect": 10,
+        "crit_chance_spell": 6,
+        "spirit": 5
+      },
+      "hybrid": false,
+      "faction": "the_revantusk",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ]
+    },
+    "legwrap_the_revantusk_boat_bearer": {
+      "name": "Runic Legwrap of the Boat-Bearer",
+      "title": "Boat-Bearer",
+      "group": "legs",
+      "family": "rep_the_revantusk_boat_bearer",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "strength": 9,
+        "stamina": 5,
+        "hit_rating": 5
+      },
+      "hybrid": false,
+      "faction": "the_revantusk",
+      "quality": "rare",
+      "for": [
+        "str_melee",
+        "str_tank"
+      ]
+    },
+    "legwrap_the_revantusk_boat_bearer_greater": {
+      "name": "Greater Runic Legwrap of the Boat-Bearer",
+      "title": "Boat-Bearer",
+      "group": "legs",
+      "family": "rep_the_revantusk_boat_bearer",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "strength": 10,
+        "stamina": 6,
+        "hit_rating": 6,
+        "attack_power": 10
+      },
+      "hybrid": false,
+      "faction": "the_revantusk",
+      "quality": "epic",
+      "for": [
+        "str_melee",
+        "str_tank"
+      ]
+    },
+    "inscription_the_long_table_first_course": {
+      "name": "Inscription of the First Course",
+      "title": "First Course",
+      "group": "shoulder",
+      "family": "rep_the_long_table_first_course",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 7,
+        "strength": 7,
+        "crit_chance_physical": 4
+      },
+      "hybrid": false,
+      "faction": "the_long_table",
+      "quality": "rare",
+      "for": [
+        "str_melee"
+      ]
+    },
+    "inscription_the_long_table_first_course_greater": {
+      "name": "Greater Inscription of the First Course",
+      "title": "First Course",
+      "group": "shoulder",
+      "family": "rep_the_long_table_first_course",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 9,
+        "strength": 8,
+        "crit_chance_physical": 5,
+        "hit_rating": 4
+      },
+      "hybrid": false,
+      "faction": "the_long_table",
+      "quality": "epic",
+      "for": [
+        "str_melee"
+      ]
+    },
+    "inscription_the_long_table_second_helping": {
+      "name": "Inscription of the Second Helping",
+      "title": "Second Helping",
+      "group": "shoulder",
+      "family": "rep_the_long_table_second_helping",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 7,
+        "pet_damage_pct": 7,
+        "stamina": 4
+      },
+      "hybrid": false,
+      "faction": "the_long_table",
+      "quality": "rare",
+      "for": [
+        "pet_phys",
+        "pet_hybrid"
+      ]
+    },
+    "inscription_the_long_table_second_helping_greater": {
+      "name": "Greater Inscription of the Second Helping",
+      "title": "Second Helping",
+      "group": "shoulder",
+      "family": "rep_the_long_table_second_helping",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 9,
+        "pet_damage_pct": 8,
+        "stamina": 5,
+        "agility": 4
+      },
+      "hybrid": false,
+      "faction": "the_long_table",
+      "quality": "epic",
+      "for": [
+        "pet_phys",
+        "pet_hybrid"
+      ]
+    },
+    "legwrap_the_long_table_clean_napkin": {
+      "name": "Runic Legwrap of the Clean Napkin",
+      "title": "Clean Napkin",
+      "group": "legs",
+      "family": "rep_the_long_table_clean_napkin",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 9,
+        "intellect": 9,
+        "crit_chance_spell": 5
+      },
+      "hybrid": false,
+      "faction": "the_long_table",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ]
+    },
+    "legwrap_the_long_table_clean_napkin_greater": {
+      "name": "Greater Runic Legwrap of the Clean Napkin",
+      "title": "Clean Napkin",
+      "group": "legs",
+      "family": "rep_the_long_table_clean_napkin",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 11,
+        "intellect": 11,
+        "crit_chance_spell": 6,
+        "haste": 4
+      },
+      "hybrid": false,
+      "faction": "the_long_table",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ]
+    },
+    "legwrap_the_long_table_kept_seat": {
+      "name": "Runic Legwrap of the Kept Seat",
+      "title": "Kept Seat",
+      "group": "legs",
+      "family": "rep_the_long_table_kept_seat",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 5,
+        "parry_rating": 7,
+        "block_value": 9
+      },
+      "hybrid": false,
+      "faction": "the_long_table",
+      "quality": "rare",
+      "for": [
+        "str_int_tank",
+        "str_tank"
+      ]
+    },
+    "legwrap_the_long_table_kept_seat_greater": {
+      "name": "Greater Runic Legwrap of the Kept Seat",
+      "title": "Kept Seat",
+      "group": "legs",
+      "family": "rep_the_long_table_kept_seat",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 6,
+        "parry_rating": 8,
+        "block_value": 11,
+        "defense_rating": 7
+      },
+      "hybrid": false,
+      "faction": "the_long_table",
+      "quality": "epic",
+      "for": [
+        "str_int_tank",
+        "str_tank"
+      ]
+    },
+    "inscription_the_kept_flame_long_wick": {
+      "name": "Inscription of the Long Wick",
+      "title": "Long Wick",
+      "group": "shoulder",
+      "family": "rep_the_kept_flame_long_wick",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "fire_spell_power": 13,
+        "intellect": 4,
+        "haste": 3
+      },
+      "hybrid": false,
+      "faction": "the_kept_flame",
+      "quality": "rare",
+      "for": [
+        "caster"
+      ]
+    },
+    "inscription_the_kept_flame_long_wick_greater": {
+      "name": "Greater Inscription of the Long Wick",
+      "title": "Long Wick",
+      "group": "shoulder",
+      "family": "rep_the_kept_flame_long_wick",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "fire_spell_power": 14,
+        "intellect": 5,
+        "haste": 4,
+        "crit_chance_spell": 4
+      },
+      "hybrid": false,
+      "faction": "the_kept_flame",
+      "quality": "epic",
+      "for": [
+        "caster"
+      ]
+    },
+    "inscription_the_kept_flame_forty_pockets": {
+      "name": "Inscription of the Forty Pockets",
+      "title": "Forty Pockets",
+      "group": "shoulder",
+      "family": "rep_the_kept_flame_forty_pockets",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 7,
+        "intellect": 7,
+        "hit_rating": 4
+      },
+      "hybrid": false,
+      "faction": "the_kept_flame",
+      "quality": "rare",
+      "for": [
+        "agi_int_ranged",
+        "agi_int_melee"
+      ]
+    },
+    "inscription_the_kept_flame_forty_pockets_greater": {
+      "name": "Greater Inscription of the Forty Pockets",
+      "title": "Forty Pockets",
+      "group": "shoulder",
+      "family": "rep_the_kept_flame_forty_pockets",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 9,
+        "intellect": 8,
+        "hit_rating": 5,
+        "agility": 4
+      },
+      "hybrid": false,
+      "faction": "the_kept_flame",
+      "quality": "epic",
+      "for": [
+        "agi_int_ranged",
+        "agi_int_melee"
+      ]
+    },
+    "legwrap_the_kept_flame_seven_flames": {
+      "name": "Runic Legwrap of the Seven Flames",
+      "title": "Seven Flames",
+      "group": "legs",
+      "family": "rep_the_kept_flame_seven_flames",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 18,
+        "haste": 4,
+        "crit_chance_spell": 5
+      },
+      "hybrid": false,
+      "faction": "the_kept_flame",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ]
+    },
+    "legwrap_the_kept_flame_seven_flames_greater": {
+      "name": "Greater Runic Legwrap of the Seven Flames",
+      "title": "Seven Flames",
+      "group": "legs",
+      "family": "rep_the_kept_flame_seven_flames",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 21,
+        "haste": 5,
+        "crit_chance_spell": 6,
+        "spirit": 5
+      },
+      "hybrid": false,
+      "faction": "the_kept_flame",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ]
+    },
+    "legwrap_the_kept_flame_poured_guard": {
+      "name": "Runic Legwrap of the Poured Guard",
+      "title": "Poured Guard",
+      "group": "legs",
+      "family": "rep_the_kept_flame_poured_guard",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "armor": 365,
+        "defense_rating": 6,
+        "strength": 5
+      },
+      "hybrid": false,
+      "faction": "the_kept_flame",
+      "quality": "rare",
+      "for": [
+        "str_tank"
+      ]
+    },
+    "legwrap_the_kept_flame_poured_guard_greater": {
+      "name": "Greater Runic Legwrap of the Poured Guard",
+      "title": "Poured Guard",
+      "group": "legs",
+      "family": "rep_the_kept_flame_poured_guard",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "armor": 435,
+        "defense_rating": 8,
+        "strength": 6,
+        "stamina": 5
+      },
+      "hybrid": false,
+      "faction": "the_kept_flame",
+      "quality": "epic",
+      "for": [
+        "str_tank"
+      ]
     }
   },
   "disenchant": [

@@ -24119,6 +24119,262 @@
           ],
           "source": "trainer",
           "sea": true
+        },
+        "rep_rvt_sailcloth_wraps": {
+          "name": "Sailcloth Wraps",
+          "inputs": {
+            "bolt_dreamsilk": 3,
+            "thread_silken": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "armor",
+            "slot": "wrist",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "precise_caster",
+            "flavor": "It's cut from a sail that's got no wind to be in. It's been folded for three years and there isn't a crease on it.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Sailcloth Wraps",
+              "slot": "wrist",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "spell_power": 35,
+                "spell_hit_rating": 14
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 11424,
+              "flavor_text": "It's cut from a sail that's got no wind to be in. It's been folded for three years and there isn't a crease on it.",
+              "identity": "precise_caster",
+              "icon_id": "gear_epic_wrist_cloth_1"
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "vendor",
+          "faction": "the_revantusk"
+        },
+        "rep_lgt_tailcoat": {
+          "name": "Tailcoat of the Long Table",
+          "inputs": {
+            "bolt_chronoweave": 10,
+            "bolt_dreamsilk": 4,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "blood",
+            "flavor": "It's an ogre's pattern, so you'll have some cloth left over. You'll have most of it left over.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Tailcoat of the Long Table",
+              "slot": "chest",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "stamina": 37
+              },
+              "secondary_stats": {
+                "spell_power": 83
+              },
+              "armor_value": 203,
+              "required_level": 60,
+              "sell_price": 42167,
+              "flavor_text": "It's an ogre's pattern, so you'll have some cloth left over. You'll have most of it left over.",
+              "identity": "blood",
+              "icon_id": "gear_wow_chest_cloth_10"
+            }
+          },
+          "skill_range": [
+            323,
+            328,
+            333,
+            338
+          ],
+          "source": "vendor",
+          "faction": "the_long_table"
+        },
+        "rep_lgt_napkin_silk_sash": {
+          "name": "Napkin-Silk Sash",
+          "inputs": {
+            "bolt_dreamsilk": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "sturdy_caster",
+            "flavor": "Tolla's own hem, double-stitched. It's held an ogre's dinner off his lap for a year.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Napkin-Silk Sash",
+              "slot": "waist",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 16,
+                "stamina": 16
+              },
+              "secondary_stats": {
+                "spell_power": 32
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 12567,
+              "flavor_text": "Tolla's own hem, double-stitched. It's held an ogre's dinner off his lap for a year.",
+              "identity": "sturdy_caster",
+              "icon_id": "gear_epic_waist_cloth_1"
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "vendor",
+          "faction": "the_long_table"
+        },
+        "rep_kpt_wick_silk_robe": {
+          "name": "Robe of Plaited Wick",
+          "inputs": {
+            "bolt_chronoweave": 10,
+            "bolt_dreamsilk": 4,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "spirit_caster",
+            "flavor": "It's four hundred wicks, and none of them have been lit. It's very important to know that before you put it on.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Robe of Plaited Wick",
+              "slot": "chest",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "spirit": 41
+              },
+              "secondary_stats": {
+                "spell_power": 77
+              },
+              "armor_value": 203,
+              "required_level": 60,
+              "sell_price": 42167,
+              "flavor_text": "It's four hundred wicks, and none of them have been lit. It's very important to know that before you put it on.",
+              "identity": "spirit_caster",
+              "icon_id": "gear_epic_kpt_wick_robe"
+            }
+          },
+          "skill_range": [
+            323,
+            328,
+            333,
+            338
+          ],
+          "source": "vendor",
+          "faction": "the_kept_flame"
+        },
+        "rep_kpt_moth_proof_mitts": {
+          "name": "Moth-Proof Mitts",
+          "inputs": {
+            "bolt_dreamsilk": 5,
+            "thread_silken": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "frost",
+            "flavor": "They've been chewed once, by a moth, and it was sorry.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Moth-Proof Mitts",
+              "slot": "hands",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 18
+              },
+              "secondary_stats": {
+                "frost_spell_power": 50
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 14852,
+              "flavor_text": "They've been chewed once, by a moth, and it was sorry.",
+              "identity": "frost",
+              "icon_id": "gear_epic_hands_cloth_1"
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "vendor",
+          "faction": "the_kept_flame"
         }
       }
     },

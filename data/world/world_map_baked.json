@@ -4869,7 +4869,14 @@
        "kind": "cave"
       }
      ],
-     "next": []
+     "next": [
+      {
+       "to": "The Tallows",
+       "x": 10,
+       "y": 152,
+       "continent": "eastern_kingdoms"
+      }
+     ]
     },
     "Undercity": {
      "w": 200,
@@ -4892,6 +4899,62 @@
        "to": "Eastern Tirisfal",
        "x": 100,
        "y": 11,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Tallows": {
+     "w": 224,
+     "h": 204,
+     "levels": [
+      37,
+      39
+     ],
+     "thumb": "the_tallows.png",
+     "ways": [
+      {
+       "to": "The Cold Stubs",
+       "x": 184,
+       "y": 172,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Long Gutter",
+       "x": 8,
+       "y": 134,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Crystalline Underdark",
+       "x": 216,
+       "y": 122,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Long Gutter": {
+     "w": 208,
+     "h": 236,
+     "levels": [
+      39,
+      41
+     ],
+     "thumb": "the_long_gutter.png",
+     "ways": [
+      {
+       "to": "The Dipping House",
+       "x": 62,
+       "y": 44,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Tallows",
+       "x": 200,
+       "y": 60,
        "continent": "eastern_kingdoms"
       }
      ]
@@ -7512,6 +7575,12 @@
    "y": 10,
    "continent": "caverns"
   },
+  "The Dipping House": {
+   "zone": "The Long Gutter",
+   "x": 62,
+   "y": 44,
+   "continent": "eastern_kingdoms"
+  },
   "The Dropped Crook": {
    "zone": "The Long Shadow",
    "x": 128,
@@ -7811,6 +7880,12 @@
    "x": 178,
    "y": 63,
    "continent": "caelora"
+  },
+  "The Cold Stubs": {
+   "zone": "The Tallows",
+   "x": 184,
+   "y": 172,
+   "continent": "eastern_kingdoms"
   },
   "The Steaming Hollow": {
    "zone": "The Terror Run",

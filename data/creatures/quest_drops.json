@@ -15299,6 +15299,59 @@
         "chance": 0.75,
         "callboard": true
       }
+    ],
+    "Tallow Slug": [
+      {
+        "item_id": "talq_tallow",
+        "name": "Lump of Clean Tallow",
+        "category": "quest",
+        "description": "It's soft, and it's warm, and it smells a bit of Sunday lunch.",
+        "chance": 0.75
+      }
+    ],
+    "Singed Moth": [
+      {
+        "item_id": "talq_wick",
+        "name": "Half-Eaten Wick",
+        "category": "quest",
+        "description": "There's a good two inches left on it, once you've cut off the chewed end.",
+        "chance": 0.75
+      }
+    ],
+    "King's Snuffer": [
+      {
+        "item_id": "talq_taken",
+        "name": "Taken Candle",
+        "category": "quest",
+        "description": "It isn't lit. There's a bit of ribbon around it that somebody tied on purpose.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "talq_stub",
+        "name": "Candle With a Name On It",
+        "category": "quest",
+        "description": "It's been put out with somebody's fingers. There's a name scratched down the side, in very small letters, and it says 'Tansy'.",
+        "chance": 0.12,
+        "starts_quest_id": "tal_tansy"
+      }
+    ],
+    "Amber Drone": [
+      {
+        "item_id": "talq_comb",
+        "name": "Wedge of Dark Comb",
+        "category": "quest",
+        "description": "It's so thick that it hasn't noticed it's been cut.",
+        "chance": 0.75
+      }
+    ],
+    "Crusted Digger": [
+      {
+        "item_id": "talq_plate",
+        "name": "Wax Plate, Shed",
+        "category": "quest",
+        "description": "It's as hard as a saucer, and it's got a digger's whisker stuck in it.",
+        "chance": 0.75
+      }
     ]
   }
 }

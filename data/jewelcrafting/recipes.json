@@ -12346,6 +12346,58 @@
       "source": "trainer",
       "sea": true,
       "tool": "jewelers_kit"
+    },
+    "rep_rvt_driftglass_band": {
+      "name": "Driftglass Signet of the Shore",
+      "inputs": {
+        "bar_sylvanite": 3,
+        "gem_sylvan_emerald": 2,
+        "gem_glacier_sapphire": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "int_caster",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "haste_caster",
+        "flavor": "The sea does most of the work. You've only got to know when to take it out.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Driftglass Signet of the Shore",
+          "slot": "ring",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "spell_power": 53,
+            "haste": 14
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25300,
+          "flavor_text": "The sea does most of the work. You've only got to know when to take it out.",
+          "identity": "haste_caster",
+          "icon_id": "gear_epic_rvt_driftglass"
+        }
+      },
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "vendor",
+      "faction": "the_revantusk"
     }
   }
 }

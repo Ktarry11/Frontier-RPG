@@ -1490,7 +1490,8 @@
           "Drywhisker Geomancer",
           "Drywhisker Tunneler",
           "Feral Rotting Kobold",
-          "Kobold Tunneler"
+          "Kobold Tunneler",
+          "Vat Hand"
         ]
       },
       "icon_id": "col_charm_humanoid",
@@ -22176,6 +22177,481 @@
       },
       "icon_id": "col_charm_beast",
       "art": "col_form_kodo_3",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_bad_batch",
+      "name": "Charm of The Batch That Went Wrong",
+      "kind": "form",
+      "price": 3090000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Batch That Went Wrong, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_bad_batch",
+        "form_name": "The Batch That Went Wrong",
+        "sprite": "assets/creatures/kw_bad_batch.png",
+        "worn_by": [
+          "The Batch That Went Wrong"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_kw_bad_batch",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_batch_wax",
+      "name": "Charm of the Batch-Wax",
+      "kind": "form",
+      "price": 650000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Batch-Wax.",
+      "effect": {
+        "form_id": "form_kw_batch_wax",
+        "form_name": "Batch-Wax",
+        "sprite": "assets/creatures/kw_batch_wax.png",
+        "worn_by": [
+          "Batch-Wax"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_kw_batch_wax",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_bee_in_charge",
+      "name": "Charm of The Bee Who's in Charge",
+      "kind": "form",
+      "price": 3230000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Bee Who's in Charge, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_bee_in_charge",
+        "form_name": "The Bee Who's in Charge",
+        "sprite": "assets/creatures/kw_bee_in_charge.png",
+        "worn_by": [
+          "The Bee Who's in Charge"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_bee_in_charge",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_candle_king",
+      "name": "Charm of King Guttering the Twentieth",
+      "kind": "form",
+      "price": 5880000,
+      "rarity": "epic",
+      "blurb": "Walk the map as King Guttering the Twentieth, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_candle_king",
+        "form_name": "King Guttering the Twentieth",
+        "sprite": "assets/creatures/kw_candle_king.png",
+        "worn_by": [
+          "King Guttering the Twentieth"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_candle_king",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_captain_pinch",
+      "name": "Charm of Captain Pinch",
+      "kind": "form",
+      "price": 4410000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Captain Pinch, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_captain_pinch",
+        "form_name": "Captain Pinch",
+        "sprite": "assets/creatures/kw_captain_pinch.png",
+        "worn_by": [
+          "Captain Pinch"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_kw_captain_pinch",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_cold_runoff",
+      "name": "Charm of the Cold Runoff",
+      "kind": "form",
+      "price": 1140000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Cold Runoff.",
+      "effect": {
+        "form_id": "form_kw_cold_runoff",
+        "form_name": "Cold Runoff",
+        "sprite": "assets/creatures/kw_cold_runoff.png",
+        "worn_by": [
+          "Cold Runoff"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_cold_runoff",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_cold_stub",
+      "name": "Charm of the Cold Stub",
+      "kind": "form",
+      "price": 940000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Cold Stub.",
+      "effect": {
+        "form_id": "form_kw_cold_stub",
+        "form_name": "Cold Stub",
+        "sprite": "assets/creatures/kw_cold_stub.png",
+        "worn_by": [
+          "Cold Stub"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_cold_stub",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_crust_badger",
+      "name": "Charm of the Crusted Digger",
+      "kind": "form",
+      "price": 850000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Crusted Digger.",
+      "effect": {
+        "form_id": "form_kw_crust_badger",
+        "form_name": "Crusted Digger",
+        "sprite": "assets/creatures/kw_crust_badger.png",
+        "worn_by": [
+          "Crusted Digger"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_crust_badger",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_dipping_mother",
+      "name": "Charm of Mother Dip, Who Makes Them All",
+      "kind": "form",
+      "price": 4850000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Mother Dip, Who Makes Them All, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_dipping_mother",
+        "form_name": "Mother Dip, Who Makes Them All",
+        "sprite": "assets/creatures/kw_dipping_mother.png",
+        "worn_by": [
+          "Mother Dip, Who Makes Them All"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_kw_dipping_mother",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_draft_soot",
+      "name": "Charm of the Draft-Soot",
+      "kind": "form",
+      "price": 1180000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Draft-Soot.",
+      "effect": {
+        "form_id": "form_kw_draft_soot",
+        "form_name": "Draft-Soot",
+        "sprite": "assets/creatures/kw_draft_soot.png",
+        "worn_by": [
+          "Draft-Soot"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_draft_soot",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_forty_winks",
+      "name": "Charm of Forty Winks",
+      "kind": "form",
+      "price": 3100000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Forty Winks, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_forty_winks",
+        "form_name": "Forty Winks",
+        "sprite": "assets/creatures/kw_forty_winks.png",
+        "worn_by": [
+          "Forty Winks"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_forty_winks",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_gone_out",
+      "name": "Charm of the Gone-Out",
+      "kind": "form",
+      "price": 950000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Gone-Out.",
+      "effect": {
+        "form_id": "form_kw_gone_out",
+        "form_name": "Gone-Out",
+        "sprite": "assets/creatures/kw_gone_out.png",
+        "worn_by": [
+          "Gone-Out"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_gone_out",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_last_inch",
+      "name": "Charm of The Last Inch",
+      "kind": "form",
+      "price": 4230000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Last Inch, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_last_inch",
+        "form_name": "The Last Inch",
+        "sprite": "assets/creatures/kw_last_inch.png",
+        "worn_by": [
+          "The Last Inch"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_last_inch",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_moth_queen",
+      "name": "Charm of Her Dusty Majesty",
+      "kind": "form",
+      "price": 5300000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Her Dusty Majesty, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_moth_queen",
+        "form_name": "Her Dusty Majesty",
+        "sprite": "assets/creatures/kw_moth_queen.png",
+        "worn_by": [
+          "Her Dusty Majesty"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_kw_moth_queen",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_old_drizzle",
+      "name": "Charm of Old Drizzle",
+      "kind": "form",
+      "price": 5140000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Drizzle, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_old_drizzle",
+        "form_name": "Old Drizzle",
+        "sprite": "assets/creatures/kw_old_drizzle.png",
+        "worn_by": [
+          "Old Drizzle"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_old_drizzle",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_poured_guard",
+      "name": "Charm of the Poured Guard",
+      "kind": "form",
+      "price": 1100000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Poured Guard.",
+      "effect": {
+        "form_id": "form_kw_poured_guard",
+        "form_name": "Poured Guard",
+        "sprite": "assets/creatures/kw_poured_guard.png",
+        "worn_by": [
+          "Poured Guard"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_kw_poured_guard",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_smoke_stayed",
+      "name": "Charm of The Smoke That Stayed",
+      "kind": "form",
+      "price": 5590000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Smoke That Stayed, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_smoke_stayed",
+        "form_name": "The Smoke That Stayed",
+        "sprite": "assets/creatures/kw_smoke_stayed.png",
+        "worn_by": [
+          "The Smoke That Stayed"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_smoke_stayed",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_smoulder",
+      "name": "Charm of the Smoulder",
+      "kind": "form",
+      "price": 1140000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Smoulder.",
+      "effect": {
+        "form_id": "form_kw_smoulder",
+        "form_name": "Smoulder",
+        "sprite": "assets/creatures/kw_smoulder.png",
+        "worn_by": [
+          "Smoulder"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_smoulder",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_snuffer",
+      "name": "Charm of the King's Snuffer",
+      "kind": "form",
+      "price": 1150000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a King's Snuffer.",
+      "effect": {
+        "form_id": "form_kw_snuffer",
+        "form_name": "King's Snuffer",
+        "sprite": "assets/creatures/kw_snuffer.png",
+        "worn_by": [
+          "King's Snuffer"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_snuffer",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_soot_curl",
+      "name": "Charm of the Soot Curl",
+      "kind": "form",
+      "price": 1160000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Soot Curl.",
+      "effect": {
+        "form_id": "form_kw_soot_curl",
+        "form_name": "Soot Curl",
+        "sprite": "assets/creatures/kw_soot_curl.png",
+        "worn_by": [
+          "Soot Curl"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_soot_curl",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_soot_moth",
+      "name": "Charm of the Singed Moth",
+      "kind": "form",
+      "price": 630000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Singed Moth.",
+      "effect": {
+        "form_id": "form_kw_soot_moth",
+        "form_name": "Singed Moth",
+        "sprite": "assets/creatures/kw_soot_moth.png",
+        "worn_by": [
+          "Singed Moth"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_kw_soot_moth",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_tallow_slug",
+      "name": "Charm of the Tallow Slug",
+      "kind": "form",
+      "price": 1050000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Tallow Slug.",
+      "effect": {
+        "form_id": "form_kw_tallow_slug",
+        "form_name": "Tallow Slug",
+        "sprite": "assets/creatures/kw_tallow_slug.png",
+        "worn_by": [
+          "Tallow Slug"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_tallow_slug",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_wax_bee",
+      "name": "Charm of the Amber Drone",
+      "kind": "form",
+      "price": 930000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as an Amber Drone.",
+      "effect": {
+        "form_id": "form_kw_wax_bee",
+        "form_name": "Amber Drone",
+        "sprite": "assets/creatures/kw_wax_bee.png",
+        "worn_by": [
+          "Amber Drone"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_wax_bee",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_wax_brute",
+      "name": "Charm of the Runoff",
+      "kind": "form",
+      "price": 810000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Runoff.",
+      "effect": {
+        "form_id": "form_kw_wax_brute",
+        "form_name": "Runoff",
+        "sprite": "assets/creatures/kw_wax_brute.png",
+        "worn_by": [
+          "Runoff"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_wax_brute",
+      "needs_art": false
+    },
+    {
+      "id": "form_kw_wax_knight",
+      "name": "Charm of Sir Sconce, Who Has the Door",
+      "kind": "form",
+      "price": 5580000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Sir Sconce, Who Has the Door, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kw_wax_knight",
+        "form_name": "Sir Sconce, Who Has the Door",
+        "sprite": "assets/creatures/kw_wax_knight.png",
+        "worn_by": [
+          "Sir Sconce, Who Has the Door"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kw_wax_knight",
       "needs_art": false
     },
     {
@@ -49929,6 +50405,54 @@
       "source": "exalted:the_long_hunt"
     },
     {
+      "id": "title_exalted_the_revantusk",
+      "name": "Title: Who Came Down",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Who Came Down. Earned at Exalted with The Revantusk.",
+      "effect": {
+        "title": "{name}, Who Came Down"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_exalted_the_revantusk",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_revantusk"
+    },
+    {
+      "id": "title_exalted_the_long_table",
+      "name": "Title: Who May Be Excused",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Who May Be Excused. Earned at Exalted with The Long Table.",
+      "effect": {
+        "title": "{name}, Who May Be Excused"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_exalted_the_long_table",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_long_table"
+    },
+    {
+      "id": "title_exalted_the_kept_flame",
+      "name": "Title: With Inches Left",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, With Inches Left. Earned at Exalted with The Kept Flame.",
+      "effect": {
+        "title": "{name}, With Inches Left"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_exalted_the_kept_flame",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_kept_flame"
+    },
+    {
       "id": "title_wc_the_long_count",
       "name": "Title: of the Long Count",
       "kind": "title",
@@ -51483,6 +52007,63 @@
       "needs_art": false,
       "found_only": true,
       "source": "exalted:the_long_hunt"
+    },
+    {
+      "id": "revantusk_old_boat_back",
+      "name": "Reins of the Old Boat-Back",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A snapping turtle as wide as a rowing boat. Somebody's painted an eye on each side of his shell, so that he can see where he's going. Sold at Exalted with The Revantusk.",
+      "effect": {
+        "mount_id": "revantusk_old_boat_back",
+        "mount_name": "Old Boat-Back",
+        "tier": 1,
+        "exalted_mount_of": "the_revantusk"
+      },
+      "icon_id": "col_reins_revantusk_old_boat_back",
+      "art": "col_revantusk_old_boat_back",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_revantusk"
+    },
+    {
+      "id": "long_table_excused_boar",
+      "name": "Reins of the Boar Who's Been Excused",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "He was invited to dinner once, and it was a misunderstanding, and nobody's mentioned it since. He's got the run of the village now. Sold at Exalted with The Long Table.",
+      "effect": {
+        "mount_id": "long_table_excused_boar",
+        "mount_name": "Boar Who's Been Excused",
+        "tier": 1,
+        "exalted_mount_of": "the_long_table"
+      },
+      "icon_id": "col_reins_long_table_excused_boar",
+      "art": "col_long_table_excused_boar",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_long_table"
+    },
+    {
+      "id": "kept_flame_candle_badger",
+      "name": "Reins of the Candle Badger",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A digger as big as a pony, with a coat of old wax and a lit candle on the front of the saddle. He'd rather that you hummed. Sold at Exalted with The Kept Flame.",
+      "effect": {
+        "mount_id": "kept_flame_candle_badger",
+        "mount_name": "Candle Badger",
+        "tier": 1,
+        "exalted_mount_of": "the_kept_flame"
+      },
+      "icon_id": "col_reins_kept_flame_candle_badger",
+      "art": "col_kept_flame_candle_badger",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_kept_flame"
     },
     {
       "id": "freewater_oryx",

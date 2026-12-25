@@ -203,8 +203,8 @@ ELSEWHERE = {
     "dwm_eggman": ("wyrmbog", (52, 34), ("Egg-Broker Vizzik", "goblin", "male", 5, "down", "They're a delicacy! You take the top off, and you've got about four seconds. I had two partners when I started. One of them's still got most of a hand.")),
     "dwm_doorwatch": ("wyrmbog", (184, 158), ("Ysolde Marn, Who Watches the Door", "human", "female", 41, "up", "I've been here for eleven years, and I've never seen it open. I've seen it shut, though. That's what worries me. You can only see a door shut if it's been open, and I only looked away to sneeze.")),
 }
-FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+FACTIONS = {"dwm_road_scout": "orgrimmar", "taurajo_elder": "orgrimmar", "dwm_eggman": "steamwheedle_cartel"}
+DEFAULT_FACTION = "the_long_table"
 CACHES = {ROAD: (3, 38), RIM: (2, 41), WYRM: (3, 43)}
 FOUND = {
     "glade": ["Somebody had a camp here, on the only dry bit for a mile. They've left their kettle.", "The reeds have been tied back with string, very neatly, by somebody who meant to come again.", "There's a flat stone here with a cup on it, and the cup's got a lid."],
