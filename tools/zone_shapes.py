@@ -352,7 +352,7 @@ class _Texture:
         return getattr(Path(self.__fspath__()), name)
 
 
-def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=(), glows=(), dark=0.80, deep_col=(10, 10, 16), haze=None, decals=()):
+def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=(), glows=(), dark=0.80, deep_col=(10, 10, 16), haze=None, decals=(), shades=()):
     """Give a zone module (its globals()) the baker's hooks.
 
     sunk    [(Shape, how deep)]         low ground, or high ground for a minus: only the light on its edges changes
@@ -360,6 +360,7 @@ def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=
     ground  [(key, texture, Shape, how strong[, feather in tiles[, True to go over the roads as well]])]    ground of the zone's own
     floor   [(key, texture, Shape)]     what's at the bottom of a chasm, or on top of rock (slime, lava, ice): it covers the rock
     glows   [(Shape, (r, g, b), reach in tiles, strength)]             light coming off a shape
+    shades  [(Shape, (r, g, b), feather in tiles)]                    a shadow lying on everything: each color's multiplied by this much inside it
     decals  [(picture under assets/tiles, x, y, w, h[, how much shadow])]     something lying flat on the ground, pressed into it with a shadow: you walk over it
     dark    how black the bottom of a chasm goes; deep_col what colour it goes to; haze (Shape, colour, amount) a mist lying on the land
     """
@@ -423,6 +424,9 @@ def dress_module(M, spec, *, rock_h=2.2, chasm_d=5.0, sunk=(), ground=(), floor=
             al = ndi.map_coordinates(a[..., 3], [py, px], order=1, mode="constant")[..., None] / 255.0
             pic = np.stack([ndi.map_coordinates(a[..., c], [py, px], order=1, mode="nearest") for c in range(3)], -1)
             rgb = rgb * (1 - al) + pic * al
+        for (sh, mul, fe) in shades:
+            k = smoothstep(-fe, fe * 0.4, at(sh, gx, gy))[..., None]
+            rgb = rgb * (1 - k + np.array(mul, np.float32) * k)
         for (sh, col, reach, amt) in glows:
             s = at(sh, gx, gy)
             k = np.where(s > 0, 1.0, np.clip(1 + s / reach, 0, 1) ** 2.0)[..., None] * amt

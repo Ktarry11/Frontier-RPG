@@ -56,6 +56,13 @@ ZONES = {
                ("Western Hillsbrad", (130, 20), (130, 23), "cave_entrances/ent_gate_logs", (7, 7), "The Headwaters", (213, 151)),
                ("The Backwater", (158, 10), (158, 17), "", (1, 1), "The Headwaters", (84, 196))],
         biome="mythical_forest", backgrounds={"The Backwater": "mossy_forest", "The Headwaters": "mossy_forest", "The First Cup": "cb_cistern_grotto", "The Pump House": "cb_undercroft", "The Old Mouth": "coast"}, effects="BACKWATER"),
+    # a beach in the sky, and the tide's gone out (docs/slack_tide_brief.md)
+    "The Slack Tide": dict(
+        open={"The Slack Tide": "handbuilt_home_slack_tide", "The Thunderhead": "handbuilt_home_thunderhead"}, deeps="handbuilt_home_slack_tide_deeps", dungeon=("The Office of Tomorrow's Weather",),
+        doors=[("The Veyrward March", (214, 140), (214, 143), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Slack Tide", (27, 83)),
+               ("The Drydock Reach", (186, 28), (186, 31), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Thunderhead", (205, 35)),
+               ("The Slack Tide", (220, 132), (213, 133), "", (1, 1), "The Thunderhead", (21, 165))],
+        biome="mythical_forest", backgrounds={"The Slack Tide": "sky", "The Thunderhead": "sky", "The Office of Tomorrow's Weather": "cb_athenaeum_sealed_wing", "The Puddle": "drowned_seep", "The Still Middle": "sky"}, effects="SLACK_TIDE"),
 }
 
 

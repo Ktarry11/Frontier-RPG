@@ -1,0 +1,3222 @@
+{
+  "quests": [
+    {
+      "quest_id": "slk_gone_out",
+      "title": "It's Gone Out",
+      "giver_npc_id": "slk_point",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "You haven't come to fix it, have you? You've got the look of somebody who's only just noticed. The tide up here's cloud. It comes in over that sand twice a day, white as milk, and the boats go up on it, and it leaves you a bit of rain on its way out. It went out nine days ago. We all stood on the beach and we waved to it. We thought that it was being dramatic. There's a man in town with his hand on a bell-rope, and he won't let go. Would you go and see him? He's my brother, and he's stopped listening to me.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "slkq_sandwich",
+          "count": 1,
+          "label": "Take a sandwich to Tide-Reeve Osric Vane, in Slackwater"
+        }
+      ],
+      "accept_text": "It's crab, and it's always crab now. You'd better not tell him what's in it.",
+      "turn_in_text": "Is that from Petra? It's crab, isn't it?\n\nI can't put this down, you'll have to hold it for me. I've rung this bell for the tide since I was sixteen, in and out, and in and out. I've done the 'out'. You see how it is. If I go home now, then it was the last one.",
+      "next_quest_id": "slk_down_the_beach",
+      "turn_in_npc_id": "slk_reeve",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "slkq_sandwich",
+            "name": "Crab Sandwich",
+            "description": "It's been cut into triangles. There's a note in it, and it says, 'Let go, you daft lump.'",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Bridgeward Bracers",
+          "slot": "wrist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "agility": 6
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 78,
+          "required_level": 42,
+          "sell_price": 3408,
+          "identity": "bear",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Bridgeward Vambraces",
+          "slot": "wrist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 187,
+          "required_level": 42,
+          "sell_price": 3408,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Bridgeward Sash",
+          "slot": "waist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 15,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 39,
+          "required_level": 42,
+          "sell_price": 3748,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_down_the_beach",
+      "title": "Down the Beach",
+      "giver_npc_id": "slk_reeve",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "I can see most of it from here. I've had time to look. It's everything that lives in the tide, and it all got left. The crabs came up first, and they've been trying to dig down to some water, and it's an island, so they'll come out of the bottom. And there are rays lying all along the Hem. They'll have your leg. They're only frightened, but it'll still be your leg. People have got to be able to walk on that beach. I can't go. I'm holding this. Would you clear me a way along it, down as far as the string?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Stranded Sky Crab",
+          "count": 7,
+          "zone": "slack_tide"
+        },
+        {
+          "type": "kill",
+          "target": "Beached Ray",
+          "count": 4,
+          "zone": "slack_tide"
+        }
+      ],
+      "accept_text": "If you see any white, anywhere, even if it's only a scrap of it, then you'll shout, won't you?",
+      "turn_in_text": "I saw you go all the way round. You looked over the edge at the bottom, and so does everybody.\n\nMy arm's gone to sleep. I've thought about it, and what I'd like is for somebody to tell me if it's coming back. There's one person on this island who's never been wrong about it. She's over there with her leg up. I've been afraid to ask her.",
+      "next_quest_id": "slk_sixty_years",
+      "requires_quests": [
+        "slk_gone_out"
+      ],
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Reeve's Blade",
+          "slot": "main_hand",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 6474,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_sword_25",
+          "weapon_damage_min": 61,
+          "weapon_damage_max": 83,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Reeve's Jerkin",
+          "slot": "chest",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "hit_rating": 10,
+            "attack_power": 16
+          },
+          "armor_value": 112,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "assassin",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Reeve's Leggings",
+          "slot": "legs",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 56,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_sixty_years",
+      "title": "Sixty Years",
+      "giver_npc_id": "slk_gale",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "It's not just rain, you know. It does fog, and it does sleet, and it did a hurricane when I was twenty, and I got everybody in off the beach with an hour to spare. They used to laugh at me, until that. I've had this ache for longer than I've had my teeth. It went off a week last Tuesday, like somebody shutting a door. I don't know what it means. I've got no practice at it not hurting. You've been about a bit. What do you think that it's telling me?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "made"
+          ]
+        }
+      ],
+      "accept_text": "You can prod it, if you like. Everybody else has, so I shan't mind.",
+      "turn_in_text": "Somebody's stopped it. Well, I'd like to know who, and I'd like a word with them.\n\nBefore we go off shouting at any clouds, there's a thing you could do for me. There's one bit of the tide that never left. I've heard it at night, up past the ponds. I thought that it was me, whimpering.",
+      "next_quest_id": "slk_what_it_left",
+      "requires_quests": [
+        "slk_down_the_beach"
+      ],
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Weather-Knee Hauberk",
+          "slot": "chest",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 180,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_15"
+        },
+        {
+          "name": "Weather-Knee Breastplate",
+          "slot": "chest",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "strength": 10
+          },
+          "secondary_stats": {
+            "parry_rating": 10
+          },
+          "armor_value": 271,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "warden",
+          "icon_id": "gear_inv_chest_plate05"
+        },
+        {
+          "name": "Weather-Knee Band",
+          "slot": "ring",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 4089,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_what_it_left",
+      "title": "What It Left Behind",
+      "giver_npc_id": "slk_gale",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "There's a cave past the ponds, and it goes in under the rock, and there's a piece of the tide in there. It must've been round the back when the rest of it went. It'll be scared out of its wits. It's got wisps coming off it, and there are toads in there drinking the edges. I wish that I could tell you to just open the door and call it. It'll fight you. It thinks that it's all that there is. You'll have to calm the last of the tide down the hard way, and then bring me whatever it's holding. It always brings you something.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Last Bit of the Tide",
+          "count": 1,
+          "zone": "puddle"
+        },
+        {
+          "type": "kill",
+          "target": "Last Wisp of the Tide",
+          "count": 4,
+          "zone": "puddle"
+        },
+        {
+          "type": "kill",
+          "target": "Puddle-Jumper",
+          "count": 4,
+          "zone": "puddle"
+        }
+      ],
+      "accept_text": "Go in slowly, and don't wear a hat. It doesn't like hats.",
+      "turn_in_text": "It had all this in its arms? There's a boot, and there's a bell, and that's Tam's good oar.\n\nIt was going to put them on the beach for us. That's what it does. It's been stuck in that hole for nine days, and it was still trying to do its job. You go and see Pippa Dunne on the Hem. She walks the string, and she's the only one of us who's ever looked at that cloud up close.",
+      "next_quest_id": "slk_four_bows",
+      "turn_in_npc_id": "slk_gale",
+      "requires_quests": [
+        "slk_sixty_years"
+      ],
+      "reward_exp": 3458,
+      "reward_gold": 13780,
+      "unique_item_defs": [
+        {
+          "name": "Puddle-Finder Cuffs",
+          "slot": "wrist",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 42,
+          "sell_price": 5353,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Puddle-Finder Gauntlets",
+          "slot": "hands",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 167,
+          "required_level": 42,
+          "sell_price": 6959,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Puddle-Finder Grips",
+          "slot": "hands",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 104,
+          "required_level": 42,
+          "sell_price": 6959,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_10"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "slk_four_bows",
+      "title": "Four Bows",
+      "giver_npc_id": "slk_hem",
+      "zone": "slack_tide",
+      "level_min": 43,
+      "level_max": 45,
+      "description": "I check the knots. There's four bows on the tail, and if one of them goes then the rest of it's off down to the Undercity. I've not been out there since it stopped, and I'll be honest with you, it's because of the cloud at the end. It used to go past. They do, that's what they're for. That one's come up to the end of the string, and it's sat down. Would you walk it for me? Start from the first bow, and give each knot a good pull. When you've got to the last one, look up, and tell me what it's doing.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "slack_tide",
+          "label": "Walk the string from the first bow to the last, and test each of the knots",
+          "spots": [
+            {
+              "x": 126,
+              "y": 180,
+              "text": "It's a big old knot, as thick as your waist, and it's bone dry. It creaks when you pull it. It's meant to be wet.",
+              "r": 3
+            },
+            {
+              "x": 158,
+              "y": 188,
+              "text": "The second one's sound. Somebody's left a lunchbox here. There's a pencil in it, and a very good drawing of a cloud.",
+              "r": 3
+            },
+            {
+              "x": 190,
+              "y": 174,
+              "text": "It's holding, but it's humming. You put your hand flat on it, and it's like touching the side of a cat.",
+              "r": 3
+            },
+            {
+              "x": 210,
+              "y": 148,
+              "text": "The last knot's tight. You look up. The cloud goes up, and up, and it's flat on the top, and it's as black as a boot in the middle. It isn't doing anything. It's holding its breath.",
+              "r": 3
+            }
+          ],
+          "wrong": "You've missed one. She'll ask, so you'd better go back to the first bow."
+        }
+      ],
+      "accept_text": "If your hair stands up, then lie down flat, and don't think about metal.",
+      "turn_in_text": "It's holding its breath? Oh, I don't like that. I've got two brothers who used to do that.\n\nThere's a rope bridge over from the last bow. I put it up myself, and I've never used it. If there's an office in there then somebody ought to go and knock. There's a deckhand of ours who went in with the tide, and he's not come home. He's called Rufus. He'll be the wet one.",
+      "next_quest_id": "slk_the_wet_one",
+      "requires_quests": [
+        "slk_what_it_left"
+      ],
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Knot-Checker's Handguards",
+          "slot": "hands",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 6
+          },
+          "armor_value": 191,
+          "required_level": 43,
+          "sell_price": 4639,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Knot-Checker's Knife",
+          "slot": "main_hand",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 0,
+          "required_level": 43,
+          "sell_price": 6780,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_throwingknife_05",
+          "weapon_damage_min": 62,
+          "weapon_damage_max": 85,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Knot-Checker's Robe",
+          "slot": "chest",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 57,
+          "required_level": 43,
+          "sell_price": 7137,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_24"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_the_wet_one",
+      "title": "The Wet One",
+      "giver_npc_id": "slk_soggy",
+      "zone": "thunderhead",
+      "level_min": 44,
+      "level_max": 46,
+      "description": "Did Pippa send you? Tell her that it was a lovely bridge. I went off the side of it. I've been up here for nine days, and I'll tell you what's in here: all of it! Everything that we haven't had. There are squalls walking about with nobody to rain on. And there are wolves made out of the stuff, and they've been following me, because I'm the only thing up here that drips. I can't get back over while they're about. If you'd see to them then I could sit down. I haven't sat down since the Tuesday.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Unfiled Squall",
+          "count": 6,
+          "zone": "thunderhead"
+        },
+        {
+          "type": "kill",
+          "target": "Billow Wolf",
+          "count": 5,
+          "zone": "thunderhead"
+        }
+      ],
+      "accept_text": "Don't stand still for too long. You sink a bit, and then they think that you're one of them.",
+      "turn_in_text": "I sat down! It went right up my back, and I didn't care.\n\nI know where it's coming from. There's a road, up the middle, and at the top there's a very smart front door with statues. I went and asked them for a towel. There was a young lad on the desk, and he said that it was a lovely day. He looked as if he was going to cry.",
+      "next_quest_id": "slk_isnt_it_lovely",
+      "requires_quests": [
+        "slk_four_bows"
+      ],
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Wrung-Out Cap",
+          "slot": "head",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 99,
+          "required_level": 44,
+          "sell_price": 5973,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_helmet_18"
+        },
+        {
+          "name": "Wrung-Out Cloak",
+          "slot": "back",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "armor_value": 36,
+          "required_level": 44,
+          "sell_price": 4107,
+          "identity": "assassin",
+          "icon_id": "gear_inv_misc_cape_17"
+        },
+        {
+          "name": "Wrung-Out Coif",
+          "slot": "head",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 159,
+          "required_level": 44,
+          "sell_price": 5973,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_10"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_isnt_it_lovely",
+      "title": "Isn't It Lovely",
+      "giver_npc_id": "slk_clerk",
+      "zone": "thunderhead",
+      "level_min": 44,
+      "level_max": 46,
+      "description": "Good morning, and isn't it... they're behind you, so would you smile? It's an office. We do the weather. We don't guess it, we do it! Whatever's on the card is what happens. The new Director came a fortnight ago, and she only does the one card. She won't hear of anything else. And all the rest of it still keeps coming up from downstairs, you see, it doesn't know, so we've been putting it in drawers. I can't talk with the wardens here. They're not bad people. They've just been told that everybody's got to have a nice time. Would you make them go away?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fair-Weather Warden",
+          "count": 8,
+          "zone": "thunderhead"
+        }
+      ],
+      "accept_text": "If one of them offers you a deckchair, then you mustn't sit in it. I'll explain later.",
+      "turn_in_text": "I can hear myself think. Thank you. It isn't a lovely morning. There, I've said it!\n\nThere's nine days of it in the Filing. It was only meant to hold one. The hail's got out, and the thunder's going off in the drawers at night. If it goes up all at once, then there won't be an island. I've told her that. I don't know how to make her listen.",
+      "next_quest_id": "slk_bad_news",
+      "requires_quests": [
+        "slk_the_wet_one"
+      ],
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Clerkly Gloves",
+          "slot": "hands",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 40,
+          "required_level": 44,
+          "sell_price": 4853,
+          "identity": "caster",
+          "icon_id": "gear_inv_gauntlets_22"
+        },
+        {
+          "name": "Clerkly Helm",
+          "slot": "head",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 239,
+          "required_level": 44,
+          "sell_price": 5973,
+          "identity": "crusader",
+          "icon_id": "gear_inv_helmet_10"
+        },
+        {
+          "name": "Clerkly Greaves",
+          "slot": "feet",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "nature_spell_power": 17,
+            "haste": 6
+          },
+          "armor_value": 130,
+          "required_level": 44,
+          "sell_price": 4853,
+          "identity": "storm",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_bad_news",
+      "title": "Bad News",
+      "giver_npc_id": "slk_clerk",
+      "zone": "thunderhead",
+      "level_min": 44,
+      "level_max": 46,
+      "description": "She isn't wicked, you know. I'd find it easier. She opened the complaints on her first day, all forty years of them, and there was one from a girl whose wedding had been rained off. She sat on the floor and she cried. Then she got up, and she said, 'Never again', and we all clapped, and so did I. I've had hold of that for a fortnight. If I just go in there and I tell her that she's wrong, then she'll give me a biscuit. What would make her see it?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "farmer"
+          ]
+        }
+      ],
+      "accept_text": "You can lean on the desk. Nobody's allowed to, but I think that we're past all that.",
+      "turn_in_text": "Letters from the other side. There can't ever have been one.\n\nYou've got to know a farmer, coming from down there. Get one out of him, a real one, and don't let him be polite. I'll go and find a nice clean envelope. She does like a nice envelope.",
+      "next_quest_id": "slk_dear_sir",
+      "requires_quests": [
+        "slk_isnt_it_lovely"
+      ],
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Honest Boots",
+          "slot": "feet",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 81,
+          "required_level": 44,
+          "sell_price": 4853,
+          "identity": "feral",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Honest Sabatons",
+          "slot": "feet",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 195,
+          "required_level": 44,
+          "sell_price": 4853,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Honest Hood",
+          "slot": "head",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "holy_spell_power": 28
+          },
+          "armor_value": 49,
+          "required_level": 44,
+          "sell_price": 5973,
+          "identity": "holy",
+          "icon_id": "gear_inv_helmet_36"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_dear_sir",
+      "title": "Dear Sir",
+      "giver_npc_id": "slk_farmer",
+      "zone": "slack_tide",
+      "level_min": 43,
+      "level_max": 46,
+      "description": "You want me to write to the weather? I've been writing to it. I've got a whole field that I've been writing to it in. I asked for this! I was down on my knees in the barley, and I said, 'Just give me a few dry days.' And I got them, and I thought, well, that's me in credit. Look at it, it's dust. It gets up in the afternoon and it walks about. I can't hold a pen with those things going round my ears. You get rid of the dust devils, and I'll write you a letter that'd make a stone cry.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Walking Topsoil",
+          "count": 7,
+          "zone": "slack_tide"
+        }
+      ],
+      "accept_text": "They're my topsoil, so if you could knock them down over the field then I'd be obliged.",
+      "turn_in_text": "That's it done, and I'm no hand at it. It says:\n\n'Dear Sir. It rained on my mother's funeral, and I was glad, because then nobody could see. It rained on the day that my boy was born, and I ran out in it. I never said thank you. I didn't know that there was anybody. Yours faithfully, Joss Kettering.'\n\nIs that all right? I've put in a bit of barley, so that she'll know what it's for.",
+      "next_quest_id": "slk_showers_and_fronts",
+      "requires_quests": [
+        "slk_bad_news"
+      ],
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Rain-Prayer Mace",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 43,
+          "sell_price": 7093,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_mace_12",
+          "weapon_damage_min": 64,
+          "weapon_damage_max": 86,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Rain-Prayer Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 99,
+          "required_level": 43,
+          "sell_price": 5973,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Rain-Prayer Slippers",
+          "slot": "feet",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 20
+          },
+          "armor_value": 40,
+          "required_level": 43,
+          "sell_price": 4853,
+          "identity": "void",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_showers_and_fronts",
+      "title": "Showers and Fronts",
+      "giver_npc_id": "slk_clerk",
+      "zone": "thunderhead",
+      "level_min": 44,
+      "level_max": 46,
+      "description": "This is beautiful. I've got something in my eye. Right, I'll need you to get me as far as her desk, and there's a good deal of weather in the way. There's a waiting room on each side of the front hall. The left-hand one's full of scattered showers. They were only meant to be in there for an hour, and they've gone off, like milk. And in the right one there's a cold front. He's got his coat on, and he's been told 'tomorrow' nine times. They won't let anybody by until they've been seen to. I don't think that either of them's going to be reasonable about it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Scattered Showers",
+          "count": 1,
+          "zone": "office_of_tomorrows_weather"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Cold Front",
+          "count": 1,
+          "zone": "office_of_tomorrows_weather"
+        },
+        {
+          "type": "fetch",
+          "target": "slkq_ink",
+          "count": 3
+        }
+      ],
+      "accept_text": "And bring me some of that yellow ink off the clerks, if you can. I'm going to pour it down the sink.",
+      "turn_in_text": "It's snowing on the stairs! It's only a little bit. Old Grice came out to look at it, and he had to sit down.\n\nThere's just the forecaster now, and then it's her. He used to be so good. He got it wrong all the time! He'd come in soaked, laughing, with his hat in his hand. I haven't seen him laugh since he started being right.",
+      "next_quest_id": "slk_never_wrong",
+      "requires_quests": [
+        "slk_dear_sir"
+      ],
+      "reward_exp": 3614,
+      "reward_gold": 14430,
+      "unique_item_defs": [
+        {
+          "name": "Filing-Room Spaulders",
+          "slot": "shoulder",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 213,
+          "required_level": 44,
+          "sell_price": 9365,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Filing-Room Pauldrons",
+          "slot": "shoulder",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 15
+          },
+          "armor_value": 319,
+          "required_level": 44,
+          "sell_price": 9365,
+          "identity": "tank",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Filing-Room Pendant",
+          "slot": "neck",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 9,
+            "dodge_rating": 6
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 7024,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 48,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "slk_never_wrong",
+      "title": "Never Wrong",
+      "giver_npc_id": "slk_porter",
+      "zone": "thunderhead",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "So somebody's going up there, then. I've known Alder Finch for thirty years. He's the one in the Forecast Room, with the pointer, the forecaster, the man who said that it wouldn't rain. He'd look at the sky, and he'd lick his finger, and he'd have a guess. It was a sort of conversation, he said, and the sky generally won. Then she told him that he could just say it, and it'd be so. You try that for a week. You try having nobody answer you back. He'll not let you past. He can't be wrong, so he can't be stopped, and he hates it. I'd like you to go in there and win an argument with him.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Man Who Said It Wouldn't Rain",
+          "count": 1,
+          "zone": "office_of_tomorrows_weather"
+        }
+      ],
+      "accept_text": "I've got his old hat here. He'd better have it back, after.",
+      "turn_in_text": "What did he do?\n\nHe looked up, did he? And there was a bit of wet coming in at the window, and it wasn't on the card, and it got him right in the eye. And he laughed.\n\nThat'll do me. I've been carrying cards for forty years, and I never knew that you could miss being wrong.",
+      "next_quest_id": "slk_only_fine",
+      "requires_quests": [
+        "slk_showers_and_fronts"
+      ],
+      "reward_exp": 3614,
+      "reward_gold": 14430,
+      "unique_item_defs": [
+        {
+          "name": "Card-Carrier's Mantle",
+          "slot": "shoulder",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 66,
+          "required_level": 45,
+          "sell_price": 9365,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Card-Carrier's Girdle",
+          "slot": "waist",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 174,
+          "required_level": 45,
+          "sell_price": 6439,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_belt_07"
+        },
+        {
+          "name": "Card-Carrier's Belt",
+          "slot": "waist",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 7
+          },
+          "armor_value": 109,
+          "required_level": 45,
+          "sell_price": 6439,
+          "identity": "assassin",
+          "icon_id": "gear_inv_belt_35"
+        }
+      ],
+      "gear_reward_gear_level": 48,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "slk_only_fine",
+      "title": "Only Fine",
+      "giver_npc_id": "slk_clerk",
+      "zone": "thunderhead",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "She's in the sun, at the end. It's not a figure of speech. I've got the envelope, and I've got the letter in it, and I've got as far as the door three times. I heard her in there. She's writing out tomorrow. She's got lovely handwriting. She won't look at it while she's got that pen in her hand, and she's holding on to it as if it was the side of a boat, and there's an awful lot of sunshine in there with her. You'll have to get the pen off the Director. I'm so sorry. I'll be right behind you with the letter, I promise.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Director Fayre, Who Only Does Fine",
+          "count": 1,
+          "zone": "office_of_tomorrows_weather"
+        }
+      ],
+      "accept_text": "Please don't be too hard on her. I know that you'll have to be.",
+      "turn_in_text": "She's read it. She read it twice. She's still got the bit of barley in her hand.\n\nShe said, 'I didn't know that there was anybody who wanted it.' Then she put her head down on the desk, and it rained. It was only on the desk. I think that it was her.\n\nSo there's no Director now, and somebody's got to do tomorrow. There are two ladies out by the statues, and they've come all the way up that rope bridge, and they're not agreeing.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "slk_never_wrong"
+      ],
+      "reward_exp": 3614,
+      "reward_gold": 14430,
+      "unique_item_defs": [
+        {
+          "name": "Letter-Bearer's Waistguard",
+          "slot": "waist",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 261,
+          "required_level": 45,
+          "sell_price": 6439,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_14"
+        },
+        {
+          "name": "Letter-Bearer's Greataxe",
+          "slot": "main_hand",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "axe_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24
+          },
+          "secondary_stats": {
+            "attack_power": 64,
+            "haste": 21
+          },
+          "armor_value": 0,
+          "required_level": 45,
+          "sell_price": 14633,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_axe_23",
+          "weapon_damage_min": 115,
+          "weapon_damage_max": 156,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Letter-Bearer's Sash",
+          "slot": "waist",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 19,
+            "spell_hit_rating": 8
+          },
+          "armor_value": 54,
+          "required_level": 45,
+          "sell_price": 6439,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_04"
+        }
+      ],
+      "gear_reward_gear_level": 48,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "slk_somebody_honest",
+      "title": "Somebody Honest",
+      "giver_npc_id": "slk_radio",
+      "zone": "thunderhead",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "I'll do it. I'll tell you why. There's got to be somebody who says it out loud, so that a fella can look at his boat and think, 'Not tonight.' That's all a forecast is. It isn't a promise. I read them out for eleven years, and I never once wished that it was better than it was, I only wanted them to have heard it. If it's going to blow, then I'll write 'blow'. And I'll put a bit of rain on Joss's barley every Thursday. Gale thinks that there shouldn't be a card at all. She might be right. But if you want me at that desk then I'll need some proper weather to put on it. There's hail loose all over the Filing, and the thunder's got into the drawers. Get it in order for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hail, by the Sack",
+          "count": 6,
+          "zone": "thunderhead"
+        },
+        {
+          "type": "kill",
+          "target": "Rumble",
+          "count": 6,
+          "zone": "thunderhead"
+        }
+      ],
+      "accept_text": "If you do that, then it's me, and it stays me. I'd want you to be sure.",
+      "turn_in_text": "That's a grand big desk, isn't it?\n\nHere is the forecast for Slackwater. The tide's coming in, with rain later. Good, and occasionally poor.\n\nWould you listen to that? You can hear them, all the way down the string. There's ninety people standing on a beach and cheering at the word 'poor'.",
+      "next_quest_id": "slk_the_other_bell",
+      "requires_quests": [
+        "slk_only_fine"
+      ],
+      "excludes_quests": [
+        "slk_nobodys_business"
+      ],
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Forecast-Reader's Breeches",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "dodge_rating": 7
+          },
+          "armor_value": 117,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Forecast-Reader's Band",
+          "slot": "ring",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 7,
+            "dodge_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 45,
+          "sell_price": 4480,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_ring_13"
+        },
+        {
+          "name": "Forecast-Reader's Legguards",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 24,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 188,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_nobodys_business",
+      "title": "Nobody's Business",
+      "giver_npc_id": "slk_gale",
+      "zone": "thunderhead",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "I like Siobhan. She'd make a lovely job of it. And then she'd get tired, and there'd be somebody after her, and he'd have a cousin who was getting married. It's not a job that wants doing better. It's a job that doesn't want doing! It ought to come over that hill when it feels like it, and I'll tell people by my knee, and I'll get it wrong now and then, and that's nobody's business but the sky's. There's a big brass handle in the Filing. It opens every drawer at once. I can't pull it by myself, and I don't suppose that they'll stand there and let me. Are you coming?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "slk_pull_the_lever",
+          "count": 1,
+          "label": "Hold the Filing while Auntie Gale opens all of the drawers"
+        }
+      ],
+      "accept_text": "If it opens, then it doesn't shut. So don't come if you're only being nice.",
+      "turn_in_text": "Oh, ow, it's my knee! Oh, that's wonderful. It's going right down into my foot!\n\nThere's fog coming. There's a bit of snow, that'll be Sunday. And there's something else, round the back, that I've never felt before. I don't know what that is. Isn't that marvellous? I haven't got the faintest idea.",
+      "next_quest_id": "slk_the_other_bell",
+      "requires_quests": [
+        "slk_only_fine"
+      ],
+      "excludes_quests": [
+        "slk_somebody_honest"
+      ],
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Drawer-Breaker's Leggings",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 58,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Drawer-Breaker's Legplates",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 283,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Drawer-Breaker's Wristguards",
+          "slot": "wrist",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 130,
+          "required_level": 45,
+          "sell_price": 3733,
+          "identity": "crusader",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_the_other_bell",
+      "title": "The Other Bell",
+      "giver_npc_id": "slk_reeve",
+      "zone": "slack_tide",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "I let go. I didn't decide to. I was looking at the sand, and there was a bit of white on it, about as big as a handkerchief, and then it was over my boots. I've still got the shape of the rope in my hand. It isn't all the way in, it'll be a week or two before it's got its nerve back. But I've rung it! I've rung it 'in'! It brought me something. It put it right down in front of me. It's a bell, and it's got a name on it, and it isn't one of ours. It says 'Ribhold'. That's a ship. They laid the keel of her forty years ago, over in the Drydock Reach, and she's never sailed. They live in her now. There's an old fella called Elias who built her. Would you take it to him, and tell him that it comes from the tide?",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "slkq_bell",
+          "count": 1,
+          "label": "Take the bell to Elias Mortlake, in Ribhold"
+        }
+      ],
+      "accept_text": "Carry it by the clapper, or it'll tell everybody where you are.",
+      "turn_in_text": "Where did you get this?\n\nI poured it myself. We'd hung it on the bow the night before, and there was a wind, and in the morning there was only the hook. They said that it was bad luck. They said that you don't launch a ship with no bell. That's when they stopped paying for her.\n\nForty years, and it's come back on the tide. I'm going to need a ladder. I'm going to need somebody to hold the ladder.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "rb_old_wright",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "slkq_bell",
+            "name": "Bell With a Name on It",
+            "description": "It's cold, and it's wet, and it's got a bit of cloud caught in the top of it.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "slk_somebody_honest",
+        "slk_nobodys_business"
+      ],
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Tide-Bell Bracers",
+          "slot": "wrist",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 17,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 81,
+          "required_level": 45,
+          "sell_price": 3733,
+          "identity": "mender",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Tide-Bell Vambraces",
+          "slot": "wrist",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "block_value": 8,
+            "defense_rating": 5
+          },
+          "armor_value": 195,
+          "required_level": 45,
+          "sell_price": 3733,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Tide-Bell Cuffs",
+          "slot": "wrist",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "fire_spell_power": 22
+          },
+          "armor_value": 40,
+          "required_level": 45,
+          "sell_price": 3733,
+          "identity": "fire",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_warnings_of_nothing",
+      "title": "Warnings of Nothing",
+      "giver_npc_id": "slk_radio",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "There are thirty-one sea areas at home, and I could say them in my sleep, and my husband says that I do. It isn't about the words. It's one in the morning, and you're on your own in a small boat, and there's a woman reading out the place where you are. That's all it's ever been. I do it here off the step. They bring a card over every night, and it says 'fine', and I read it. They've stopped looking at me when I do it. I don't know what to say to them tonight. What would you do?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "true"
+          ]
+        }
+      ],
+      "accept_text": "I go on at ten. You've time for a think, and I've time for a biscuit.",
+      "turn_in_text": "I read it. I said that it's gone, and that we don't know where, and we don't know for how long.\n\nNobody said a word. Then your man in the slippers said, 'Thank you, Siobhan,' and he went in. And they all did it, one after another. It was the first time that anybody's said good night to me in a week.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Sea-Area Spear",
+          "slot": "main_hand",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 45,
+            "hit_rating": 11
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 8519,
+          "identity": "physical",
+          "icon_id": "gear_inv_spear_05",
+          "weapon_damage_min": 83,
+          "weapon_damage_max": 112,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Sea-Area Jerkin",
+          "slot": "chest",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 8
+          },
+          "armor_value": 112,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "assassin",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Sea-Area Robe",
+          "slot": "chest",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "spell_hit_rating": 8
+          },
+          "armor_value": 56,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_chest_cloth_30"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_half_a_cup",
+      "title": "Half a Cup",
+      "giver_npc_id": "slk_well",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "I had it worked out. It's a cup each in the morning, and it's half a cup at night, and that gives us until the end of the month. Then the gulls found out. They're as dry as we are, poor things, but they've stopped asking. They'll have the flask right out of your hand. I had old Mr. Penhallow in here this morning with a peck on his nose, and he'd been carrying his wife's as well. I need those flasks back. Whatever's left in them, I'll put it down against the right name.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dry-Throated Gull",
+          "count": 7,
+          "zone": "slack_tide"
+        },
+        {
+          "type": "fetch",
+          "target": "slkq_flask",
+          "count": 5
+        }
+      ],
+      "accept_text": "I'd give you a drink for the walk, but I'd have to write it down.",
+      "turn_in_text": "That's Penhallow, and that's Mrs. Penhallow, and this one's got a bit of ribbon on it, that's the Orrel girl's. There's nearly a quart here!\n\nYou've gone a funny color. Sit down, and drink that. No, it isn't anybody's, it's mine. I've been saving it for something, and I couldn't think what.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Well-Keeper's Hauberk",
+          "slot": "chest",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "hit_rating": 8
+          },
+          "armor_value": 180,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_chest_chain_13"
+        },
+        {
+          "name": "Well-Keeper's Breastplate",
+          "slot": "chest",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 271,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_chest_plate11"
+        },
+        {
+          "name": "Well-Keeper's Cloak",
+          "slot": "back",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 6,
+            "dodge_rating": 5
+          },
+          "armor_value": 34,
+          "required_level": 42,
+          "sell_price": 3748,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_misc_cape_17"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_biscuits",
+      "title": "It's Biscuits",
+      "giver_npc_id": "slk_cook",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "I trained in Stormwind. I did a swan once, out of butter. I've got forty people out there, and I've got flour, and I've got no water to put in it, so it's biscuits, and I'd like you to know that I heard what you said about them. There's only one thing on this island with any juice in it, and it's walking about on the beach sideways. The claws have still got a bit of cloud in. You crack them over a pan, and you get about a spoonful of rain. If you got me six, then I could do a soup. I could do a soup!",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "slkq_crab",
+          "count": 6
+        }
+      ],
+      "accept_text": "Mind your fingers. I've been trying to get the smell of plaster out of this apron all week.",
+      "turn_in_text": "Listen to that. That's a simmer. I haven't heard a simmer in nine days.\n\nThe whole street's come in to stand round it. Nobody's even asked when it'll be ready. Osric won't leave his bell, so I'm sending him a bowl with a straw.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Radish Gloves",
+          "slot": "hands",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "holy_spell_power": 20
+          },
+          "armor_value": 39,
+          "required_level": 42,
+          "sell_price": 4430,
+          "identity": "holy",
+          "icon_id": "gear_inv_gauntlets_31"
+        },
+        {
+          "name": "Radish Gauntlets",
+          "slot": "hands",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 125,
+          "required_level": 42,
+          "sell_price": 4430,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_gauntlets_15"
+        },
+        {
+          "name": "Radish Grips",
+          "slot": "hands",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 78,
+          "required_level": 42,
+          "sell_price": 4430,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_gauntlets_14"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_forty_anchors",
+      "title": "Forty Anchors",
+      "giver_npc_id": "slk_smith",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "There's an anchor for each boat, and there's nine miles of rope on each anchor. It's supposed to go down into the cloud and catch. There's no cloud, so they just swing. You get forty of those swinging in the same direction, and you've got an island that's started to nod. Have you felt it? I've been winding them up, but the scavengers have been at the lines. They cut them, and they sell the rope, and there goes one of my anchors into somebody's roof. I need the line back, and I need some mithril to mend the cleats with. It's got to be mithril. I'm not having it said that Hadda Roan dropped an anchor on Orgrimmar.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "slkq_line",
+          "count": 5
+        },
+        {
+          "type": "gather",
+          "target": "ore_mithril",
+          "count": 4
+        }
+      ],
+      "accept_text": "If you hear a whistling noise from above, then it's one of mine, and I'm very sorry.",
+      "turn_in_text": "That's five of them back up, and they're lashed. She's stopped nodding. You'll notice it when you put your cup down.\n\nThere's two that I'll never see again. I've written to the Undercity to say sorry. They wrote back, and they said that it had killed a rat, and could they have another one.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Anchor-Forged Handguards",
+          "slot": "hands",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 5,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 187,
+          "required_level": 42,
+          "sell_price": 4430,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_gauntlets_32"
+        },
+        {
+          "name": "Anchor-Forged Staff",
+          "slot": "main_hand",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 14
+          },
+          "secondary_stats": {
+            "attack_power": 38,
+            "hit_rating": 14
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 8519,
+          "identity": "assassin",
+          "icon_id": "gear_inv_staff_19",
+          "weapon_damage_min": 33,
+          "weapon_damage_max": 45,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Anchor-Forged Hood",
+          "slot": "head",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 24
+          },
+          "armor_value": 47,
+          "required_level": 42,
+          "sell_price": 5452,
+          "identity": "void",
+          "icon_id": "gear_inv_helmet_38"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_curtains",
+      "title": "I've Started on the Curtains",
+      "giver_npc_id": "slk_net",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "My mother made this net, and her mother made that one. You can't see it, but if you put your hand through it you'll feel a bit of a chill. It takes a year. You spin it out of what the sheep leave on the fence. I've mended them all, and I've mended them again, and last night I unpicked one so that I'd have something to do this morning. I don't think that I can sit here with my hands empty. The kite-man's always wanted some net for that thing of his. Take him this one. It's my mother's. I want to see it go up.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "slkq_net",
+          "count": 1,
+          "label": "Take the cloud-net to Kite-Master Wen Halloran, in Slackwater"
+        }
+      ],
+      "accept_text": "You'll have to take my word for it that you're holding it.",
+      "turn_in_text": "Is this Isaura's? She's never let anybody touch one of these. I went to ask her once, when I was young, and I lost my nerve and I bought a scarf.\n\nI've been trying to make a kite that'd fly with no wind. I've had everything on it but the cat. If this catches cloud, then it might catch something else. You've got to come and hold the string.",
+      "next_quest_id": "slk_no_wind",
+      "turn_in_npc_id": "slk_kite",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "slkq_net",
+            "name": "Net You Can't See",
+            "description": "You're nearly sure that you've got it the right way up.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Fine-Mesh Cap",
+          "slot": "head",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 95,
+          "required_level": 42,
+          "sell_price": 5452,
+          "identity": "feral",
+          "icon_id": "gear_inv_helmet_56"
+        },
+        {
+          "name": "Fine-Mesh Pendant",
+          "slot": "neck",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 4089,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        },
+        {
+          "name": "Fine-Mesh Coif",
+          "slot": "head",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 20,
+            "haste": 7
+          },
+          "armor_value": 152,
+          "required_level": 42,
+          "sell_price": 5452,
+          "identity": "storm",
+          "icon_id": "gear_inv_helmet_60"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_no_wind",
+      "title": "No Wind",
+      "giver_npc_id": "slk_kite",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 45,
+      "description": "Here's what I think. The island's a kite. I've said it for years, and they give me a drink and they change the subject. If it's a kite then there's a string, and there's somebody on the end of it, and they've gone slack. I want to send something up to have a look. But you can't fly a kite in a dead calm. So I've borrowed some breath. You can still find a bit, if you know where to stand. I want you to run it down the beach for me. Start from the West Point, and go up over the top, and come round to the far corner, and don't let it touch the ground.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "slack_tide",
+          "label": "Run the kite from the West Point, over the top of the island, and round to the east corner",
+          "spots": [
+            {
+              "x": 32,
+              "y": 82,
+              "text": "You hold it up over your head, and you run. It only drags, and it bumps along behind you like a dog that doesn't want to go home.",
+              "r": 3
+            },
+            {
+              "x": 96,
+              "y": 22,
+              "text": "You get to the very top of the island, and you're out of breath, and you turn round. It isn't on the ground. It's hanging in the air behind you, about as high as your knee, and it's looking surprised.",
+              "r": 3
+            },
+            {
+              "x": 164,
+              "y": 82,
+              "text": "It goes past your ear with a snap. It goes straight up. The string runs out through your fingers, and it burns, and there's a pull on it, and it isn't you who's pulling.",
+              "r": 3
+            }
+          ],
+          "wrong": "It's come down in the sand, and it's got a crab on it. You'd better go back to the West Point."
+        }
+      ],
+      "accept_text": "If it pulls you off the edge, then let go. It's only a kite. I've got a cousin that I've had to say that to.",
+      "turn_in_text": "I saw it! It was up past the cloud. It was a dot.\n\nDid you feel it? Did it tug? It did, didn't it? It went one, two, three, and then it stopped. That's what you do, when there's a kid with you, and you want them to know that you're still there.\n\nI'm going to go and tell Isaura. I'm going to walk right up to the door this time.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "slk_curtains"
+      ],
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Kite-Flier's Slippers",
+          "slot": "feet",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 39,
+          "required_level": 42,
+          "sell_price": 4639,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_boots_plate_06"
+        },
+        {
+          "name": "Kite-Flier's Helm",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 234,
+          "required_level": 42,
+          "sell_price": 5710,
+          "identity": "strength",
+          "icon_id": "gear_inv_helmet_60"
+        },
+        {
+          "name": "Kite-Flier's Greaves",
+          "slot": "feet",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 127,
+          "required_level": 42,
+          "sell_price": 4639,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_tuesday",
+      "title": "Tuesday",
+      "giver_npc_id": "slk_teacher",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "I set them all to draw clouds. I thought that it'd keep them cheerful. They're quite good, but they've started to get it wrong, and it's only been nine days. That one's got legs. I can't correct it, because I've looked at it for so long that I'm not sure. There's one of the real thing left up in the Boat Meadow, after a fashion. The sheep are made of it. They're going savage with the thirst, though, and I can't take a class up there. Would you quieten a few of them down for me, so that we can go and stand near one?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cloud Sheep, Shrinking",
+          "count": 6,
+          "zone": "slack_tide"
+        }
+      ],
+      "accept_text": "Bring your own hat, if you're coming. We've a lot of trouble with hats.",
+      "turn_in_text": "They all sat round it in a ring. One of them put her hand in, right up to the shoulder, and she shut her eyes. She said, 'That's it. That's what it smelled like.'\n\nThe lad with the blank page did another one. It's still blank. But he's drawn a very small boat at the bottom.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Cloud-Drawn Boots",
+          "slot": "feet",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "armor_value": 78,
+          "required_level": 42,
+          "sell_price": 4430,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_boots_plate_05"
+        },
+        {
+          "name": "Cloud-Drawn Sabatons",
+          "slot": "feet",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_value": 187,
+          "required_level": 42,
+          "sell_price": 4430,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Cloud-Drawn Mantle",
+          "slot": "shoulder",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 19,
+            "spell_hit_rating": 7
+          },
+          "armor_value": 47,
+          "required_level": 42,
+          "sell_price": 5452,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shoulder_14"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_put_him_in_your_hat",
+      "title": "You Could Put Him in Your Hat",
+      "giver_npc_id": "slk_shepherd",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "This one's called Bernard. He was the biggest I ever had. You could've slept a family on him. They drink the tide, you see, it's what they're made of, and he's gone down to that. He still thinks he's huge. He keeps trying to push me over. I can keep him going for a bit if I wring out a wet cloth on him, but there isn't a wet cloth left on the island. There's a man at the well who'd want to help. I'm too proud to ask. Would you carry him down there? Mind the wind. I know that there isn't any. You'd better mind it anyway.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "slkq_bernard",
+          "count": 1,
+          "label": "Carry Bernard down to Well-Keeper Adair Moss, in Slackwater"
+        }
+      ],
+      "accept_text": "He likes to be under your chin. He'll go to sleep.",
+      "turn_in_text": "Is that a sheep? It's a very small one, and it's got a look of... that's never Bernard! I rode on him at the fair!\n\nIt's not a man, by the way. She always says that. She's never once looked up when she's been in, she's too shy. Give him here. He can have the drips off the bucket. There's always a few drips. I can't very well write those down.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "slk_well",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "slkq_bernard",
+            "name": "Bernard",
+            "description": "He's about as big as a loaf. He's trying to knock you over.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Farrow's Greatsword",
+          "slot": "main_hand",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 14
+          },
+          "secondary_stats": {
+            "attack_power": 38,
+            "hit_rating": 14
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 8519,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_sword_46",
+          "weapon_damage_min": 83,
+          "weapon_damage_max": 112,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Farrow's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 95,
+          "required_level": 42,
+          "sell_price": 5452,
+          "identity": "physical",
+          "icon_id": "gear_inv_shoulder_07"
+        },
+        {
+          "name": "Farrow's Sash",
+          "slot": "waist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 39,
+          "required_level": 42,
+          "sell_price": 3748,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_ring_them_in",
+      "title": "Ring Them In",
+      "giver_npc_id": "slk_bells",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 45,
+      "description": "I've got six bells, and I ring each of them on the hour. That's the rule. If you can't see the land, then you've got to be able to hear it. There were four boats out when it went. They'll have gone down with it. They're all right, I should think, it's soft, but they'll be sitting on the bottom of the sky somewhere with no idea which way is up. I've been ringing for nine days. And there's a pack of scavengers who come running whenever I do it. They think that it's cargo. I can't ring and hit them at the same time. I've tried it, and I hit the bell. Would you stand with me while I do the noon ones?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "slk_ring_it_in",
+          "count": 1,
+          "label": "Stand on the Bell Sands while Tacitus rings the fog bells"
+        }
+      ],
+      "accept_text": "You'll want to put something in your ears. I beg your pardon? You'll want to put something in your ears.",
+      "turn_in_text": "You heard it as well? You're not just saying that?\n\nThat was the Marigold. She's got a crack in hers, it goes 'donk'. They're down there, and they can hear me, and they know which way it is.\n\nI'm not going to bed tonight. I'll do it on the half-hour.",
+      "next_quest_id": null,
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Fog-Bell Spaulders",
+          "slot": "shoulder",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 156,
+          "required_level": 42,
+          "sell_price": 5710,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Fog-Bell Pauldrons",
+          "slot": "shoulder",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 234,
+          "required_level": 42,
+          "sell_price": 5710,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Fog-Bell Band",
+          "slot": "ring",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 4282,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_02"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_barnacle_back",
+      "title": "Barnacle-Back",
+      "giver_npc_id": "slk_boats",
+      "zone": "slack_tide",
+      "level_min": 43,
+      "level_max": 45,
+      "description": "I had one boat ready to go. She's the Second Helping, and she's the best thing I ever built, and I'd put her right down on the edge for when it came back. I wanted to be first out. There's a crab sat on her. It isn't one of the little ones. Folk call him Barnacle-Back. He's older than the town, and he's got another boat growing on him already, and he's decided that she's his. I shouted at him. He looked at me, and he put a claw round the mast like you'd put your arm round a girl. He's on the Bell Sands. I'd like my boat back, please.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Old Barnacle-Back",
+          "count": 1,
+          "zone": "slack_tide"
+        },
+        {
+          "type": "kill",
+          "target": "Tide-Line Scavenger",
+          "count": 5,
+          "zone": "slack_tide"
+        }
+      ],
+      "accept_text": "And if there's any scavengers with a saw, then you could see to them while you're there.",
+      "turn_in_text": "She's only got a bit of a dent. I'm going to leave it in.\n\nI went through what was stuck to him. There's an anchor off my grandad's boat on there. There's a bit of every boat that ever went out from here and didn't come home. He wasn't stealing them, was he? He was keeping them.",
+      "next_quest_id": null,
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Orrel's Leggings",
+          "slot": "legs",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "fire_spell_power": 30
+          },
+          "armor_value": 57,
+          "required_level": 43,
+          "sell_price": 7137,
+          "identity": "fire",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Orrel's Girdle",
+          "slot": "waist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 20,
+            "haste": 5
+          },
+          "armor_value": 127,
+          "required_level": 43,
+          "sell_price": 3925,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Orrel's Belt",
+          "slot": "waist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "agility": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 79,
+          "required_level": 43,
+          "sell_price": 3925,
+          "identity": "bear",
+          "icon_id": "gear_inv_belt_16"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_eleven_umbrellas",
+      "title": "Eleven Umbrellas",
+      "giver_npc_id": "slk_shop",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "I've sold him eleven. It's always the same man, and he always wants a black one. He takes it down to the beach, and he puts it up, and he stands there under it in the sunshine for an hour. Then he leaves it stuck in the sand and he goes home. I've been going down after dark, and I've been bringing them back in, and selling them to him again. I'm not proud of that. I've got eleven silver here that isn't mine. He sits by Corla's stove. She'll know who I mean. Would you give it to her, and say that it's for his slate?",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "slkq_silver",
+          "count": 1,
+          "label": "Take the eleven silver to Innkeeper Corla Venn, in Slackwater"
+        }
+      ],
+      "accept_text": "You could take him an umbrella as well. I've got one here somewhere.",
+      "turn_in_text": "That'll be Mr. Ashby. He's sat over there. No, don't stare.\n\nHe met his wife under an umbrella. It was coming down in sheets, and she'd got one, and he hadn't. She's been gone for three years. He goes out and he stands in it whenever it rains.\n\nHe's been trying to do it without. I'll put this on his slate. You can tell Barrett that he's a soft old fool, and that I said it nicely.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "slk_innkeeper",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "slkq_silver",
+            "name": "Eleven Silver",
+            "description": "It's in a sock, and the sock's got a small umbrella embroidered on it.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Umbrella-Seller's Waistguard",
+          "slot": "waist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 5
+          },
+          "armor_value": 187,
+          "required_level": 42,
+          "sell_price": 3748,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_belt_12"
+        },
+        {
+          "name": "Umbrella-Seller's Staff",
+          "slot": "main_hand",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 16,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "healing_power": 42
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 8519,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_staff_21",
+          "weapon_damage_min": 33,
+          "weapon_damage_max": 45,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Umbrella-Seller's Cuffs",
+          "slot": "wrist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 20
+          },
+          "armor_value": 39,
+          "required_level": 42,
+          "sell_price": 3408,
+          "identity": "shadow",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_no_bathing",
+      "title": "Please Don't Bathe",
+      "giver_npc_id": "slk_innkeeper",
+      "zone": "slack_tide",
+      "level_min": 42,
+      "level_max": 44,
+      "description": "I've a rule in this house, and it's boots off at the door. I've had sand in the beds for thirty years, and I never minded, because the rain would come through on a Thursday and it'd all go down the step. I've swept up eleven buckets today. And now that field's got up and started walking about, and it's coming in at the windows. I had a dust devil in the snug last night. It drank a pint and it knocked over the piano. They come from the farm. I'd be ever so grateful if there were fewer of them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Walking Topsoil",
+          "count": 6,
+          "zone": "slack_tide"
+        },
+        {
+          "type": "kill",
+          "target": "Dry-Throated Gull",
+          "count": 4,
+          "zone": "slack_tide"
+        }
+      ],
+      "accept_text": "And if there's any gulls on my roof, then you can have those with my compliments.",
+      "turn_in_text": "I've done the floors, and they've stayed done. I sat on the stairs, and I looked at them.\n\nIt's a funny thing. I've been cross about the wet for thirty years. I had a mop by the door, and I'd stand there and curse it. If it came in now, and it went right through the house, and it ruined the lot, I think that I'd kiss it.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Venn's Breeches",
+          "slot": "legs",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 25,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 112,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "mender",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Venn's Cloak",
+          "slot": "back",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 34,
+          "required_level": 42,
+          "sell_price": 3748,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Venn's Legguards",
+          "slot": "legs",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 9,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 180,
+          "required_level": 42,
+          "sell_price": 6815,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_excuse_me",
+      "title": "Excuse Me",
+      "giver_npc_id": "slk_rod",
+      "zone": "thunderhead",
+      "level_min": 44,
+      "level_max": 46,
+      "description": "It isn't a hobby. People ask me that. I just seem to be where it's going. The first time, I was on a church, and I woke up in a tree. And I'll tell you something, I've never felt so noticed in my life. There's a lot of lightning in here now, and it's got nowhere to land. It just wanders around with its hands in its pockets. Give it something tall, and it'd cry. I've got some jars. I had an idea that I could take a few of them home, and let them go somewhere with a good view. They'll put up a fight. It's kind of what they do.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fork, Looking for a Tree",
+          "count": 6,
+          "zone": "thunderhead"
+        },
+        {
+          "type": "fetch",
+          "target": "slkq_spark",
+          "count": 4
+        }
+      ],
+      "accept_text": "Take your watch off. And your belt. And I'd leave the sword, but I can see that you won't.",
+      "turn_in_text": "Look at them in there. They're all pointing at you.\n\nI'm going to walk them over to that island, and up to the top of it, and I'm going to take the lids off, and I'll stand well back. I might not stand all that far back.",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Four-Times-Struck Robe",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "holy_spell_power": 31
+          },
+          "armor_value": 58,
+          "required_level": 44,
+          "sell_price": 7467,
+          "identity": "holy",
+          "icon_id": "gear_inv_shirt_13"
+        },
+        {
+          "name": "Four-Times-Struck Legplates",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "block_value": 12,
+            "defense_rating": 6
+          },
+          "armor_value": 283,
+          "required_level": 44,
+          "sell_price": 7467,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Four-Times-Struck Wristguards",
+          "slot": "wrist",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "hit_rating": 6
+          },
+          "armor_value": 130,
+          "required_level": 44,
+          "sell_price": 3733,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_bracer_10"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_cheer_up",
+      "title": "When You've Cheered Up",
+      "giver_npc_id": "slk_sulk",
+      "zone": "thunderhead",
+      "level_min": 44,
+      "level_max": 46,
+      "description": "I'm perfectly fine, and everybody keeps asking me that. I'm supposed to be a storm. I came up over the edge, and I was so ready, and I'd got a noise all saved up. And this nice lady came out, and she held my hands, and she said, 'What's the matter?' Nothing's the matter! I'm meant to be like this! And they put me in here with a mirror, and I've got to stay until I can do a smile. I've done one. It cracked the mirror. If I walk out, then they'll only bring me back again. Unless there was somebody standing next to me who was also a bit cross.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "slk_let_her_out",
+          "count": 1,
+          "label": "Walk Tempest out of the Sulk, and see off the wardens"
+        }
+      ],
+      "accept_text": "I'm going to stand up now. You might want to hold on to your hat.",
+      "turn_in_text": "Did you see his face? Did you see the parasol?\n\nI feel enormous. I'm not even angry. I was never angry. I'm just loud.\n\nI'm going to go round the block a few times. I won't take any roofs. I might take one, if it's a really ugly one.",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Storm-Hearted Bracers",
+          "slot": "wrist",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 81,
+          "required_level": 44,
+          "sell_price": 3733,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Storm-Hearted Vambraces",
+          "slot": "wrist",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 6,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 195,
+          "required_level": 44,
+          "sell_price": 3733,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Storm-Hearted Gloves",
+          "slot": "hands",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 20
+          },
+          "armor_value": 40,
+          "required_level": 44,
+          "sell_price": 4853,
+          "identity": "void",
+          "icon_id": "gear_inv_gauntlets_21"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_solace_bright",
+      "title": "Solace Bright",
+      "giver_npc_id": "slk_pilot",
+      "zone": "thunderhead",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "I'd go home, and I'd take a few of those poor clerks with me. I've got the room. But it's a no-fly day. It's always a no-fly day! There's a Warden-Captain on the Leading Edge called Solace Bright, and he's got teeth like a piano, and he tells me that it's far too nice out to go anywhere. He took my keys. He gave me an ice cream. I've got a mother in Aurelion who thinks that I'm dead. Would you get me my keys? Solace won't be out there on his own. Those wardens go about in bunches.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Warden-Captain Solace Bright",
+          "count": 1,
+          "zone": "thunderhead"
+        },
+        {
+          "type": "kill",
+          "target": "Fair-Weather Warden",
+          "count": 5,
+          "zone": "thunderhead"
+        }
+      ],
+      "accept_text": "He'll put a hand on your shoulder. Don't let him steer you.",
+      "turn_in_text": "Those are mine. There's my mother's key, look, and there's my own front door.\n\nI had the first four of them on board, and I'd got the engine warm. Then it started to spit. It was only a drop. They all got off again, and they're standing there on the edge with their mouths open. I suppose that we could go tomorrow.",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Skiff-Pilot's Hatchet",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 45,
+          "sell_price": 7093,
+          "identity": "strength",
+          "icon_id": "gear_inv_axe_01",
+          "weapon_damage_min": 64,
+          "weapon_damage_max": 86,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Skiff-Pilot's Jerkin",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 117,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Skiff-Pilot's Hood",
+          "slot": "head",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "spell_hit_rating": 7
+          },
+          "armor_value": 49,
+          "required_level": 45,
+          "sell_price": 5973,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_helmet_47"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_long_shelf",
+      "title": "Hail and Wolves",
+      "giver_npc_id": "slk_soggy",
+      "zone": "thunderhead",
+      "level_min": 44,
+      "level_max": 46,
+      "description": "There's a way along the top, and you can see the whole of the Slack Tide from it. I go and I look at my house. My wife's hung a sheet out of the window, and she's painted 'IDIOT' on it, so I know that she's all right. But the hail's got out up there, and it comes down in sacks, and there are wolves on the Long Shelf that'd have the boots off you. I'd like to go and wave. She'll be cross that I haven't. Clear them off it for me, and bring me a bit of that wolf, and I'll wring it out. I've got used to being damp.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hail, by the Sack",
+          "count": 4,
+          "zone": "thunderhead"
+        },
+        {
+          "type": "kill",
+          "target": "Billow Wolf",
+          "count": 5,
+          "zone": "thunderhead"
+        },
+        {
+          "type": "fetch",
+          "target": "slkq_pelt",
+          "count": 4
+        }
+      ],
+      "accept_text": "If you get to the edge, then give her a wave from me. You'll want to use both arms.",
+      "turn_in_text": "She saw me! I jumped up and down for a quarter of an hour, and then she came out, and she stood there with her hands on her hips.\n\nShe went in, and she came out with another sheet. It's taken me a while to read it. It says, 'BRING MILK'.",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Oakum's Hauberk",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 188,
+          "required_level": 44,
+          "sell_price": 7467,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_chest_chain_04"
+        },
+        {
+          "name": "Oakum's Breastplate",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 9,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 283,
+          "required_level": 44,
+          "sell_price": 7467,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_chest_plate11"
+        },
+        {
+          "name": "Oakum's Pendant",
+          "slot": "neck",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 4480,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "slk_have_a_seat",
+      "title": "Have a Seat",
+      "giver_npc_id": "slk_rod",
+      "zone": "thunderhead",
+      "level_min": 44,
+      "level_max": 46,
+      "description": "You know how there's a middle? In a big storm? There was a twister went over my uncle's place, and he said it stopped, dead, and he stood in his own kitchen with no roof on and looked straight up at the stars. There's one of those in here. It's halfway up, and there's a gate. She's in there, sat in the calm with a cup of tea, and all of that wind goes round her on a string. And there are riders in it, and they won't stop whooping. I went and I looked in. She patted the chair. I've been hit by lightning four times, and I'll tell you, I ran.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Perfectly Calm",
+          "count": 1,
+          "zone": "still_middle"
+        },
+        {
+          "type": "kill",
+          "target": "Outer Wind",
+          "count": 4,
+          "zone": "still_middle"
+        },
+        {
+          "type": "kill",
+          "target": "Eyewall Rider",
+          "count": 4,
+          "zone": "still_middle"
+        }
+      ],
+      "accept_text": "Don't drink the tea. I'm not saying that there's anything wrong with it. I'm saying that you'd never leave.",
+      "turn_in_text": "You feel that? It's a breeze. That's just an ordinary little breeze, and it's got nowhere special to be.\n\nWhat did she say to you? Did she say to have a seat? I've been thinking about that chair. I think about it more than I think about the lightning. The lightning only ever wanted me for a second.",
+      "next_quest_id": null,
+      "reward_exp": 3614,
+      "reward_gold": 14430,
+      "unique_item_defs": [
+        {
+          "name": "Eye-Sitter's Slippers",
+          "slot": "feet",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "spell_power": 16,
+            "crit_chance_spell": 8
+          },
+          "armor_value": 54,
+          "required_level": 44,
+          "sell_price": 7609,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Eye-Sitter's Gauntlets",
+          "slot": "hands",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "nature_spell_power": 23,
+            "haste": 8
+          },
+          "armor_value": 174,
+          "required_level": 44,
+          "sell_price": 7609,
+          "identity": "storm",
+          "icon_id": "gear_inv_gauntlets_10"
+        },
+        {
+          "name": "Eye-Sitter's Grips",
+          "slot": "hands",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 109,
+          "required_level": 44,
+          "sell_price": 7609,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_08"
+        }
+      ],
+      "gear_reward_gear_level": 48,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "slk_turning_to_rain",
+      "title": "Turning to Rain Later",
+      "giver_npc_id": "item:slkq_card",
+      "zone": "thunderhead",
+      "level_min": 44,
+      "level_max": 46,
+      "description": "It's a card, about as big as a tea tray. It's been in a fire, and somebody's pulled it out again. You can read the last bit of it: '...ight Spells, Turning to Rain Later'. It's been written with a proper brush, in blue, and whoever did it had taken a lot of trouble over the 'R'. There's an old man in a porter's cap by the front of the Office, and he's carried up every card that they've ever hung. He'd want to know that there was one left.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "slkq_card",
+          "count": 1,
+          "label": "Take the half-burned card to Old Porter Grice, in the Forecourt"
+        }
+      ],
+      "accept_text": "You blow the ash off it. It's still a bit damp, and that's what saved it.",
+      "turn_in_text": "That's 'Bright Spells'. That's my one.\n\nI thought that she'd done the lot. I stood there and I watched them go up, and I held the bucket. It was 'Bright Spells' that I had on the day that I met Mrs. Grice. We'd gone out in the sun, and it turned, and we were under a tree for three hours.\n\nI'll put this in my locker. Somebody might want it. You never know. It might be tomorrow.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "slk_porter",
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Half-Burned Handguards",
+          "slot": "hands",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "haste": 6
+          },
+          "armor_value": 195,
+          "required_level": 44,
+          "sell_price": 4853,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_gauntlets_22"
+        },
+        {
+          "name": "Half-Burned Maul",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 18
+          },
+          "secondary_stats": {
+            "attack_power": 49,
+            "haste": 15
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 9333,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_hammer_17",
+          "weapon_damage_min": 86,
+          "weapon_damage_max": 117,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Half-Burned Mantle",
+          "slot": "shoulder",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 49,
+          "required_level": 44,
+          "sell_price": 5973,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_08"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

@@ -105,6 +105,8 @@ DUNGEONS = [
     "Scholomance: The Staff Room", "The Eighth Ring: The Ninth Ring", "The King's Second Funeral: The Third Funeral", "The Pumphouse: Tank Nine",
     "Stromgarde Keep: The Raised Hand", "Widow's Lair: The Wedding", "The Plume's Throat: The Hiccup", "The Black Ordu: The Burned Herd",
     "Stratholme: The Toy Shop", "Ambermill Tower: The Hat", "Vorgrun Hall: The First Snowflake", "Maraudon: The Broken Heart",
+    "The Lapidary: The Flawed Stone", "The Dead Letter Office: Return to Sender", "The Eldest Sequoia: The Acorn", "The Foundations: The Other Light",
+    "Scarlet Monastery: The Banned Shelf", "The Oubliette: The Tip of the Tongue", "Dire Maul: The Topiary", "Khaz Varun: The Cradle",
     # the Unwound Hours' five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
     "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Hour That Stuck", "The Makers' Yard",
     "The Festival House", "The Ninth Generation", "The Old Drag: The First Camp", "The Old Drag",

@@ -1,0 +1,121 @@
+"""The fourth eight mythic wings: who's in them, what they do, what they drop and what the Atlas says (docs/mythic_design.md). Read by tools/mythic_wings_data.py, which says how
+the rows read. The maps are tools/handbuilt_mythic_wings_4.py and the bosses' scripts combat/encounters/mythic_wings_4.py."""
+from tools import handbuilt_mythic_wings_4 as W
+from tools.build_underforge_loot import hot, pct, proc
+
+H, C, HR, B, BL, BF = "humanoid_warrior", "humanoid_caster", "humanoid_rogue", "elemental_bruiser", "beast_large", "beast_fast"
+UW, UC = "undead_warrior", "undead_caster"
+GEM, POST, ACORN, LAMP, SHELF, WORD, SWAN, CRADLE = W.FLOORS
+BOSSES = {
+    "The Apprentice's First Cut": (B, "ae_crystal_golem", None, "physical", ("Blunt Edge", "Slips", "Measures Once", "Cuts Twice", "Throws the Chisel", "Tries Again on You", "It Was Going So Well"), True, 2.8),
+    "The Flaw, Which Spread": (B, "dw_shard_wraith", None, "physical", ("Hairline", "Straight Down the Grain", "You Can Hear It", "Every Facet at Once", "Finds Your Weak Place", "Comes Apart in Your Hands", "It Was There All Along"), True, 3.2),
+    "The Man Who Licks the Stamps": (HR, "cv_courtier", None, "physical", ("Damp Slap", "Presses Down Hard", "Second Class", "Sticks You to the Desk", "Two More, for Luck", "Can't Feel His Tongue", "Six Million, So Far"), True, 2.6),
+    "The Letter You Didn't Send": (BL, "cs_inkwyrm", None, "physical", ("Dear", "What I Meant to Say", "Crosses It Out", "Crosses You Out", "Four Pages, Both Sides", "Reads It Aloud", "You Kept It in a Drawer"), True, 3.0),
+    "The Squirrel, Who's Forgotten Where": (BF, "cs_canopy_squirrel", None, "physical", ("Nip", "And Another Nip", "Was It You", "Checks Your Pockets", "Digs Here", "Digs Here As Well", "It Was Definitely Under Something"), True, 2.8),
+    "The Tree It Would've Been": (B, "md_dreamt_treant", None, "physical", ("First Branch", "Second Branch", "Four Hundred Rings", "Puts Its Roots Through You", "Blots Out the Sky", "Drops Something Heavy", "It Never Got Its Turn"), True, 3.2),
+    "The Keeper of the Other Light": (H, "cv_drowned_keeper", None, "physical", ("Boathook in the Dark", "Oil Can", "Mind the Step, It's Up", "Trims the Wick", "Swings the Lantern", "Turns It on You", "Somebody's Got to Watch This Side"), True, 2.8),
+    "What It Was a Signal For": (BL, "lev_abyssal_angler", None, "physical", ("Comes to the Light", "All of Its Teeth", "One Flash, Then Two", "Takes the Bottom Off the World", "Goes Dark on Purpose", "Swallows the Beam", "It's Been Answering for Years"), True, 3.2),
+    "The Censor": (C, "sc_judicator", None, "physical", ("Black Ink", "Strikes You Out", "Not in Front of the Congregation", "Tears Out the Middle", "Burns the Rest", "Has Read All of Them", "Twice, Some of Them"), True, 2.8),
+    "The Book That Reads You": (C, "dw_book_flock", None, "physical", ("Paper Cut", "Turns You Over", "Folds Your Corner Down", "Skips to the End", "Knows How You Finish", "Shuts on You", "It Couldn't Put You Down"), True, 3.0),
+    "The One Whose Name You've Lost": (UC, "cs_mirror_shade", None, "physical", ("Waves at You", "How's Your Mother", "You Really Don't Remember", "Walks Beside You", "Says Yours Perfectly", "Stops Smiling", "You Met Twice"), True, 2.8),
+    "The Word for It": (C, "rd_hollow_echo", None, "physical", ("It Begins With B", "Or It Might Be D", "Nearly", "Goes Out of Your Head", "Right on the Tip", "Comes to You at Four in the Morning", "It's a Very Ordinary Word"), True, 3.0),
+    "The Gardener, Who Kept Clipping": (H, "fw_deadwood_gardener", None, "physical", ("Long Shears", "Short Shears", "Stand Up Straight", "Takes a Bit Off the Top", "And a Bit More", "Ties You to a Cane", "He'll Know When It's Right"), True, 2.8),
+    "The Hedge That's Tired of Being a Swan": (B, "cs_overgrown_topiary", None, "physical", ("Beak, Sort Of", "Wing, Sort Of", "Ten Thousand Years of Sitting", "Lets Itself Go", "Grows Over You", "Thorns It Wasn't Allowed", "It Wanted to Be a Bear"), True, 3.2),
+    "The Lullaby, Third Verse": (C, "uf_choir_singer", None, "frost", ("Hush", "And Hush Again", "The Bit About the Wolf", "Hums It in Your Bones", "Loses the Tune", "Back to the First Line", "Nobody's Ever Stayed Awake for the Fourth"), True, 2.8),
+    "What They Were Singing To": (B, "cv_chained_fire", None, "physical", ("Turns Over", "Kicks the Blanket Off", "One Eye Open", "It's Too Hot in Here", "Reaches for Somebody", "Takes a Very Big Breath", "It Was Only Ever Resting"), True, 3.2),
+}
+TRASH_ROWS = {
+    W.LS: (B, "crystal_shardling_2", (GEM,), "Jagged Bit", "physical", "Gets In Your Boot", "bleed"),
+    W.FC: (C, "wt_crystal_sentinel", (GEM,), "Glint", "holy", "Does Whatever You Do", "debuff"),
+    W.GD: (B, "cs_shard_elemental_dim", (GEM,), "Handful of Grit", "arcane", "All in Your Eyes", "stun"),
+    W.PS: (BF, "cs_quillwing", (POST,), "Perforated Edge", "physical", "Sticks to Your Face", "stun"),
+    W.SO: (C, "cs_ink_thrall", (POST,), "Didn't Mean It", "shadow", "Says It Again, Smaller", "debuff"),
+    W.IB: (B, "cs_page_golem", (POST,), "Splotch", "arcane", "Spreads", "dot"),
+    W.NT: (B, "sapling_thorn", (ACORN,), "Hard Shell to the Head", "physical", "Rolls Under You", "stun"),
+    W.WV: (BF, "st_bark_beetle", (ACORN,), "Chews In", "nature", "Chews Out Again", "dot"),
+    W.LF: (C, "cs_gold_sapling", (ACORN,), "Papery Slap", "nature", "Turns a Funny Color", "buff"),
+    W.FA: (BF, "abyss_abyssal_lanternfish", (LAMP,), "Small Cold Bite", "frost", "Blinks", "debuff"),
+    W.DO: (UW, "abyss_drowned_thrall", (LAMP,), "Oil Drum", "physical", "Keeps the Flame Up", "buff"),
+    W.MO: (BF, "cs_lantern_moth", (LAMP,), "Bumps the Glass, and You", "physical", "Dust Off the Dark Side", "dot"),
+    W.CB: (B, "cs_animated_ledger", (SHELF,), "End of Its Chain", "physical", "Reads a Bit Out", "debuff"),
+    W.PG: (BF, "cs_bookswarm", (SHELF,), "Torn Edge", "physical", "The Good Bit", "buff"),
+    W.FN: (C, "cs_arcane_echo", (SHELF,), "Points at You", "holy", "See Under 'Sin'", "stun"),
+    W.WD: (UC, "cs_drop_shade", (WORD,), "Er", "shadow", "Mumbles Something", "debuff"),
+    W.TH: (B, "cs_wandering_orrery", (WORD,), "Goes Round", "arcane", "Does the Thing It Does", "stun"),
+    W.SM: (UW, "md_drowned_novice", (WORD,), "Slap on the Back", "physical", "You Haven't Changed", "heal"),
+    W.CY: (B, "cs_topiary_sentinel", (SWAN,), "Leafy Shove", "physical", "Hisses", "debuff"),
+    W.SH_: (HR, "cs_sawblade_construct", (SWAN,), "Snip", "physical", "Snip, Snip", "bleed"),
+    W.TW: (B, "treant_1", (SWAN,), "Whips Back", "nature", "Grows Where You Cut It", "heal"),
+    W.NU: (H, "kh_elder", (CRADLE,), "Enormous Pat", "physical", "There, There, There", "heal"),
+    W.RT: (B, "kh_sentinel_construct", (CRADLE,), "Shakes at You", "physical", "Is Dropped From a Height", "stun"),
+    W.CO: (B, "hb_firstborn_ember", (CRADLE,), "Spits", "fire", "Rolls Out of the Grate", "dot"),
+}
+A, P = "armor", "weapon"
+LOOT = {
+    "The Apprentice's First Cut": [("Chisel, Slipped", "main_hand", P, "dagger", "rogue_crit"), ("Apron With One Pocket Left", "chest", A, "mail", "mail_caster"), ("Safety Gauntlets, Never Worn", "hands", A, "plate", "strength_crit"), ("Ring With the Stone Out", "ring", A, None, "agility")],
+    "The Flaw, Which Spread": [("Half of the Biggest Diamond", "off_hand", P, "shield", "tank"), ("Hairline Hood", "head", A, "leather", "rogue_crit"), ("Robe of the Eleventh Facet", "chest", A, "cloth", "arcane_crit"), ("Splinter Longbow", "ranged", P, "bow", "marksman")],
+    "The Man Who Licks the Stamps": [("Gummed Gloves", "hands", A, "cloth", "nature"), ("Desk-Bound Trousers", "legs", A, "leather", "healer"), ("Hand Stamp of the Last Collection", "main_hand", P, "mace_1h", "high_healer"), ("Commemorative Issue", "neck", A, None, "strength_hit")],
+    "The Letter You Didn't Send": [("Pen That You Put Down", "ranged", P, "wand", "shadow"), ("Cloak of All the Things You Said Instead", "back", A, None, "caster"), ("Blotted Greaves", "legs", A, "plate", "crusader"), ("Sash of the Second Draft", "waist", A, "mail", "tide_healer")],
+    "The Squirrel, Who's Forgotten Where": [("Tail, Fluffed", "back", A, None, "agility"), ("Cheek-Pouch Belt", "waist", A, "leather", "skirmisher"), ("Digging Claws", "main_hand", P, "fist_weapon", "feral"), ("Hazelwood Bracers", "wrist", A, "mail", "hunter")],
+    "The Tree It Would've Been": [("Bough of Four Hundred Summers", "main_hand", P, "staff", "nature"), ("Breastplate of the Unlived Rings", "chest", A, "plate", "warden"), ("Crown of Leaves That Never Fell", "head", A, "mail", "tide_healer"), ("Rootbound Treads", "feet", A, "leather", "bear")],
+    "The Keeper of the Other Light": [("Boathook for the Undersides of Boats", "main_hand", P, "polearm", "strength_haste"), ("Oilskin Hat, Worn Upside Down", "head", A, "cloth", "spirit_healer"), ("Wick-Trimmer's Cuffs", "wrist", A, "plate", "tank_any"), ("Lamp-Oil Boots", "feet", A, "mail", "storm")],
+    "What It Was a Signal For": [("Lure, Still Lit", "off_hand", P, "tome", "haste_caster"), ("Tooth as Long as Your Arm", "main_hand", P, "sword_1h", "warblade"), ("Deep-Hide Mantle", "shoulder", A, "leather", "rogue_crit"), ("Barbel-Hung Leggings", "legs", A, "mail", "hunter_precise")],
+    "The Censor": [("Bottle of Black Ink", "off_hand", P, "tome", "holy"), ("Vestments With Bits Cut Out", "chest", A, "cloth", "shadow"), ("Paperweight in the Shape of a Fist", "main_hand", P, "mace_1h", "tank"), ("Spectacles That Only See the Rude Bits", "head", A, "leather", "healer")],
+    "The Book That Reads You": [("Spine of the Last Reader", "main_hand", P, "sword_2h", "crusader_crit"), ("Bookmark, With Teeth", "neck", A, None, "caster_crit"), ("Leather-Bound Gloves", "hands", A, "leather", "agility"), ("Gilt-Edged Pauldrons", "shoulder", A, "plate", "strength_hit")],
+    "The One Whose Name You've Lost": [("Name Tag, Smudged", "ring", A, None, "healer"), ("Coat You Lent Them", "back", A, None, "strength_haste"), ("Handshake That Went on Too Long", "hands", A, "mail", "hunter_precise"), ("Familiar Slippers", "feet", A, "cloth", "haste_caster")],
+    "The Word for It": [("Thingummy", "main_hand", P, "axe_1h", "warblade"), ("Doodah", "off_hand", P, "shield", "mail_caster"), ("Whatsit With a Hood", "head", A, "cloth", "battlemage"), ("Oojamaflip of the Front Row", "waist", A, "plate", "bulwark")],
+    "The Gardener, Who Kept Clipping": [("Shears of the Ten Thousandth Morning", "main_hand", P, "axe_2h", "strength_crit"), ("Kneeling Pads", "legs", A, "mail", "storm"), ("Twine Bracers", "wrist", A, "leather", "bear"), ("Straw Hat With a Swan On", "head", A, "plate", "vanguard")],
+    "The Hedge That's Tired of Being a Swan": [("Beak It Never Asked For", "main_hand", P, "polearm", "bear"), ("Mantle of Letting Go", "shoulder", A, "cloth", "nature"), ("Leaf-Lined Hauberk", "chest", A, "mail", "tide_healer"), ("Clipped Wing", "back", A, None, "tank_any")],
+    "The Lullaby, Third Verse": [("Bell From the End of the Tune", "off_hand", P, "tome", "spirit_healer"), ("Slippers for a Stone Floor", "feet", A, "plate", "crusader"), ("Shawl of the Night Shift", "shoulder", A, "cloth", "holy"), ("Hummed Chain", "neck", A, None, "tank_any")],
+    "What They Were Singing To": [("Poker for a Very Large Fire", "main_hand", P, "sword_2h", "strength_haste"), ("Blanket It Kicked Off", "back", A, None, "caster"), ("Ember-Eyed Helm", "head", A, "plate", "tank"), ("Belt of Banked Coals", "waist", A, "cloth", "fire")],
+}
+TRINKETS = {
+    "The Flaw, Which Spread": ("Hairline Crack", "a_crit", "You can't feel it with your thumb. You can hear it, if you hold it up to your ear.",
+                               pct("on_crit", 16, 4, "my4_crack", "Along the Grain", 3, {"attack_power": 265}, "Your critical strikes have a 16% chance to find the grain: 265 Attack Power for 3 turns. Can't happen again for 4 turns.")),
+    "The Letter You Didn't Send": ("Envelope With Nothing On It", "c_nafi", "You know who it's for.",
+                                   proc("on_damage_cast", 13, 5, "Your damaging spells have a 13% chance to send it: up to 2 other enemies take 42% as much Shadow damage. Can't happen again for 5 turns.", splash_damage={"pct": 0.42, "school": "shadow", "max_targets": 2})),
+    "The Tree It Would've Been": ("Acorn, Second Go", "w_crit", "There's a bit of green showing.",
+                                  hot("on_heal_cast", 16, 5, "my4_acorn", "Taking Root", 5, 1.85, "Your heals have a 16% chance to Take Root, healing the ally again over 5 turns. Can't happen again for 5 turns.")),
+    "What It Was a Signal For": ("Lens From the Wrong End", "c_hit", "You look through it, and there's something looking back, and it blinks first.",
+                                 pct("on_damage_cast", 14, 5, "my4_lens", "One Flash, Then Two", 4, {"spell_power": 125}, "Your damaging spells have a 14% chance to get an answer: 125 Spell Power for 4 turns. Can't happen again for 5 turns.")),
+    "The Book That Reads You": ("Library Card, Permanently Revoked", "c_crit", "They let you keep the card.",
+                                pct("on_crit", 16, 4, "my4_card", "Couldn't Put You Down", 3, {"spell_power": 150}, "Your critical strikes have a 16% chance to turn the page: 150 Spell Power for 3 turns. Can't happen again for 4 turns.")),
+    "The Word for It": ("It'll Come to You", "a_ap", "You had it a minute ago.",
+                        pct("on_weapon_swing", 12, 5, "my4_word", "That's It", 4, {"attack_power": 235}, "Your attacks have a 12% chance to bring it back to you: 235 Attack Power for 4 turns. Can't happen again for 5 turns.")),
+    "The Hedge That's Tired of Being a Swan": ("Cutting From the Hedge", "t_block", "It's supposed to be a duck. It's got other ideas.",
+                                               pct("on_damage_taken", 12, 5, "my4_hedge", "Lets Itself Go", 4, {"armor_pct": 13}, "When you're struck you have a 12% chance to be grown over: 13% more armour for 4 turns. Can't happen again for 5 turns.")),
+    "What They Were Singing To": ("One Star Off the Mobile", "s_big", "It's iron, and it's as big as your head, and it still turns if you breathe on it.",
+                                  pct("on_crit", 16, 4, "my4_mobile", "Wide Awake", 3, {"attack_power": 150, "haste": 60}, "Your critical strikes have a 16% chance to wake you right up: 150 Attack Power and 6% more haste for 3 turns. Can't happen again for 4 turns.")),
+}
+LORE = {
+    GEM: "The biggest stone that the Lapidary ever found is still down here. They looked at it for a year before anybody dared to touch it. Then they gave it to the apprentice for five minutes while they had their tea, and that's why there's "
+         "a door.",
+    POST: "Every letter has got to go somewhere, and that means the ones that you never sent. They come here. They're kept very neatly, and they're never opened, and nobody's ever come to ask for one back.",
+    ACORN: "The Eldest dropped one acorn when it was four hundred years old, and it fell down the inside of its own trunk. There wasn't any light, and there wasn't any soil. It's been waiting in the dark ever since for somebody to tell it "
+           "that it's spring.",
+    LAMP: "Everybody in Theramore could tell you about the lighthouse. There were only ever two people who knew about the other one. It was built at the same time, and it hangs underneath, and it points straight down. It's in the harbor accounts "
+          "every year, under 'Sundries'.",
+    SHELF: "The Crusade doesn't burn the really bad ones. It's tried. It chains them up behind a lock, and it sends one man in with a pot of ink, and he's been in there for so long that he's started to enjoy them.",
+    WORD: "The Oubliette's where they put the people that they'd like to forget. After a while other things started turning up in there as well: the word that you wanted, and why you came into the room, and that man, you know, with the hat.",
+    SWAN: "The prince wanted swans. He got them, and he looked at them once out of a window. The gardener's been out there with his shears every morning since. It's been ten thousand years, and nobody's told the hedge that it can stop.",
+    CRADLE: "The giants of Khaz Varun didn't dig this hollow for the iron. They dug it because there was something down here that wouldn't settle, and it kept the whole mountain awake. They built it a cradle, and they sang to it in shifts. The last shift "
+            "didn't get relieved.",
+}
+BOSS_LORE = {
+    "The Apprentice's First Cut": "He only wanted to show them that he could. It's all made out of the bits that came off, and it's still got the chisel, and it's sure that it can put it right if everybody would only stand back.",
+    "The Flaw, Which Spread": "It was no longer than an eyelash. It would've been all right if nobody had touched it. It's gone through the stone, and then it's gone through the wall, and it's started on the air.",
+    "The Man Who Licks the Stamps": "It was a machine's job, and the machine quit. He's done six million, and he can't taste anything now but the one flavor, and he hates it, and he dreams about it.",
+    "The Letter You Didn't Send": "You wrote it all in one go, and it was the truest thing that you'd ever put down, and you read it back, and you put it in a drawer. It's had a long time in there to think about what it'd say to you.",
+    "The Squirrel, Who's Forgotten Where": "He put it somewhere safe. He's looked everywhere that he'd look, and then he's looked everywhere that he wouldn't. It's been four thousand years. He's sitting in it.",
+    "The Tree It Would've Been": "This is all that it's got: how tall it was going to be, and the birds, and what the wind was going to sound like. It's worked the whole thing out in the dark. It'd like to have a go at it now, please.",
+    "The Keeper of the Other Light": "He was given a lamp and a bag of oil, and he was told to keep it burning and to never ask what for. He's never asked. He's noticed that it always flashes twice, though, and he only turns it once.",
+    "What It Was a Signal For": "Somebody made a bargain, when the harbor was built. As long as the light's burning, it stays where it is. The town's gone, and the money for the oil has stopped, and it's come up to see why the lamp's so dim.",
+    "The Censor": "He's read every wicked word that's ever been written, so that nobody else would have to. He's only going to take out the worst of it. He gets to the end, and he finds that he'd better read it again, to be on the safe side.",
+    "The Book That Reads You": "People used to open it, and then they'd go very quiet, and nobody ever saw them again. It's a wonderful reader. It gets to the bottom of you in about an hour. It's always so sorry when you're finished.",
+    "The One Whose Name You've Lost": "He came up to you, and he was so pleased, and he asked after everybody. You said, 'And how are you?' You've been hoping for years that you wouldn't run into him again. He could tell, straight away.",
+    "The Word for It": "Everybody who's ever lost it has come in here to look, and they've all gone out with something else. It's quite an ordinary word. It's never been wanted so much in its life, and it's beginning to think that it's important.",
+    "The Gardener, Who Kept Clipping": "He'd got the neck right by the second year. Then it was only the odd leaf. There's always the one leaf. He says that he'll put down his shears when it looks finished, and he steps back, and he tilts his head, and he sighs.",
+    "The Hedge That's Tired of Being a Swan": "It's been a swan since before there were trolls. It's held its neck up the whole time, and it aches. It never even liked water. It's had an idea about being something with claws.",
+    "The Lullaby, Third Verse": "There's nobody singing it now. They sang it for so long that it learned how to go by itself. It always gets to the end of the third verse, and it can't remember how the next one starts, and so it goes back.",
+    "What They Were Singing To": "It's the fire at the bottom of the mountain. It isn't wicked. It's only that when it's awake, it wants to be everywhere, and when it reaches for you it doesn't know how hot its hands are.",
+}

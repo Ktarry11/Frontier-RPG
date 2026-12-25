@@ -19,14 +19,14 @@ import os
 import random
 import pygame
 
+from ui.sprite_loader import _Shelf
 from world.combat_backgrounds import get_variant_options, resolve_place
 
 BACKGROUNDS_ROOT = "assets/backgrounds"
 
-# (folder, variant, size) -> scaled Surface
-_scaled_cache = {}
-# absolute file path -> raw loaded Surface (pre-scale)
-_raw_cache = {}
+# (path, size) -> scaled Surface: the last ten or so places that were fought in. A plain dict kept every one of them, and the full-size picture beside it, for
+# as long as the game ran: 2.5 GB if you'd fought everywhere (a monkey did, 24 Dec 2026).
+_scaled_cache = _Shelf(48)
 
 # zone_name -> chosen file path, so a given zone shows the SAME background
 # for the whole play session (picked once, remembered) rather than
@@ -104,14 +104,10 @@ def _pick(images, zone_name, place, folder_name, variant=None):
 
 
 def _load_raw(path):
-    if path in _raw_cache:
-        return _raw_cache[path]
     try:
-        surf = pygame.image.load(path).convert()
+        return pygame.image.load(path).convert()
     except (pygame.error, FileNotFoundError):
-        surf = None
-    _raw_cache[path] = surf
-    return surf
+        return None
 
 
 def get_background_for_zone(zone_name, is_cave=False, variant=None,

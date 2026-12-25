@@ -122,7 +122,7 @@ def solve(item, mix, lean):
     big = 0 if item.get("weapon_type") in TWO_HAND else 1
     for k, v in new["secondary_stats"].items():
         least = LEAST.get(k, 5)
-        most = max(least + 1, MOST[k][big] * min(1.25, item["item_level"] / 61.0))
+        most = max(least + 1, MOST[k][big] * (item["item_level"] / 61.0 if item["item_level"] <= 61 else min(2.5, (item["item_level"] / 61.0) ** 5)))   # raid and mythic pieces carry a good deal more
         if not least <= v <= most:
             return None
     if D.drips(new) or C.fit_stats(copy.deepcopy(new)) or _role(new) != _role(item):

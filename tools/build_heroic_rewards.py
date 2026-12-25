@@ -655,6 +655,8 @@ HEROIC_ONLY = {
                                "It's very well looked after. It nods, sometimes, when you're not wearing it.", "gear_epic_hat_with_nobody_in_it"),
     "Old Mother Tarn, Who Wants It Back": ("hb_cup_on_a_chain", "Cup on a Chain", "off_hand", "weapon", "tome", "healer",
                                            "Anybody can have a drink from it. You've only got to put a bit back.", "gear_epic_cup_on_a_chain"),
+    "Director Fayre, Who Only Does Fine": ("hb_pen_she_wouldnt_put_down", "Fayre's Gold Quills", "ranged", "weapon", "wand", "haste_caster",
+                                           "They only write the one word. If you lean on them a bit, then you can get them to do 'Fine, for Now'.", "gear_epic_pen_she_wouldnt_put_down"),
     "The Astronomer Royal, Still Counting": ("hb_pointer_he_counted_them_with", "Pointer He Counted Them With", "main_hand", "weapon", "staff", "haste_caster",
                                              "The end's worn down to nothing. If you hold it up at night then it goes to the first one all by itself.", "gear_epic_staff_of_the_long_count"),
     "The Harbormaster, Still Signing Them In": ("hb_piece_of_the_drowned_bell", "Piece of the Drowned Bell", "off_hand", "weapon", "shield", "tank",

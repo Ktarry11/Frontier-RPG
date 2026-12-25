@@ -8,7 +8,7 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 
 | | Heroic | Mythic 1 |
 |---|---|---|
-| Where | every dungeon | twenty-four: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse; then Stromgarde Keep, the Widow's Lair, the Plume's Throat, the Black Ordu, Stratholme (the Scarlet side), Ambermill Tower, Vorgrun Hall's Frozen Deep, Maraudon's Earth Song Falls |
+| Where | every dungeon | thirty-two: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse; then Stromgarde Keep, the Widow's Lair, the Plume's Throat, the Black Ordu, Stratholme (the Scarlet side), Ambermill Tower, Vorgrun Hall's Frozen Deep, Maraudon's Earth Song Falls; then the Lapidary, the Dead Letter Office, the Eldest Sequoia, the Foundations, the Scarlet Library, the Oubliette, Dire Maul's Capital Gardens, Khaz Varun |
 | Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
 | How often | once a market day | once a market day, counted apart from the heroic |
 | Bosses drop | item level 66 to 69, blue | item level 73, all epic, and the card says **Mythic** in bold green |
@@ -48,13 +48,21 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | Ambermill Tower | the hat falls off the shelf | The Hat | The Rabbit, Who Remembers; What's at the Bottom of It |
 | Vorgrun Hall: The Frozen Deep | a small door, for giants | The First Snowflake | The Snowman, Nine Thousand Years Old; The First Winter |
 | Maraudon: Earth Song Falls | a slab with a hand-print on it | The Broken Heart, in two halves | The Flower That Grew Anyway; Grief, Wearing Her Face |
+| The Lapidary | the wall splits along the grain | The Flawed Stone, the side of a cut gem with a crack in it | The Apprentice's First Cut; The Flaw, Which Spread |
+| The Dead Letter Office | the slot in the wall is big enough now | Return to Sender, a sealed envelope | The Man Who Licks the Stamps; The Letter You Didn't Send |
+| The Eldest Sequoia | a knot falls out | The Acorn | The Squirrel, Who's Forgotten Where; The Tree It Would've Been |
+| The Foundations | a watertight door | The Other Light, a lighthouse that points down | The Keeper of the Other Light; What It Was a Signal For |
+| Scarlet Monastery: Library | a grille with its lock off | The Banned Shelf, a padlock undone | The Censor; The Book That Reads You |
+| The Oubliette | a door you'd forgotten | The Tip of the Tongue, a question mark | The One Whose Name You've Lost; The Word for It |
+| Dire Maul: The Capital Gardens | a gap in the hedge | The Topiary, a swan | The Gardener, Who Kept Clipping; The Hedge That's Tired of Being a Swan |
+| Khaz Varun | the back wall of the mountain | The Cradle | The Lullaby, Third Verse; What They Were Singing To |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The
 dungeon door, the Atlas and the top of the map all say which ones are on.
 
 ## New abilities
-`combat/encounters/mythic_twists.py`: one a boss, 178 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
+`combat/encounters/mythic_twists.py`: one a boss, 236 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
 
 ## The shelf
 The Frontier Quartermasters have a third line, Mythic, that takes Frontier Crowns: every drop of every mythic boss, as it drops. A chest's 50 Crowns, a ring's 30, a trinket's 60, a two-hander's 100. A full
