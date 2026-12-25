@@ -8,7 +8,7 @@ they do with the wishes that they can't grant. Somebody had to put them somewher
     The High Tail ........ the north strip (130,46)     The Middle Tail ..... (150,84)     The Low Tail ......... the south strip (160,120)     The Far End ........ the north-east (196,36): the way back to the penny
 
 HARD CONTRACTS (world/homebrew_zones.py)
-  (204, 20) <-> The Penny   (36, 184) <-> Ashenvale East   (72, 96) <-> The Dandelion   (204, 104) <-> The Birthday
+  (204, 20) <-> The Penny   (36, 184) <-> Ashenvale East   (72, 96) <-> The Unanswered   (204, 104) <-> The Birthday
 """
 import math
 
@@ -19,7 +19,7 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/wishing_well/baked_star"
 NAME, REGION = "The Falling Star", D.REGION
 W, H = 224, 212
-PENNY, DANDY, CAKE = "The Penny", "The Dandelion", "The Birthday"
+PENNY, DANDY, CAKE = "The Penny", "The Unanswered", "The Birthday"
 DOORS = {(204, 20): (PENNY, (203, 28)), (36, 184): ("Ashenvale East", (43, 180)), (72, 96): (DANDY, (72, 104)), (204, 104): (CAKE, (202, 112))}
 CAVES = {(204, 20): ("ent_gate_crystal_arch", 7, 7), (36, 184): ("ent_exit_wellstone", 7, 7), (72, 96): ("ent_gate_ae_crystal_pylons", 8, 8), (204, 104): ("ent_door_wellstone", 7, 7)}
 START = (43, 180)

@@ -16,7 +16,7 @@ are written.
 | Shared sheet | `tools/wishingwell_kit.py`; maps `tools/handbuilt_home_the_penny.py`, `handbuilt_home_falling_star.py`; the deeps in `handbuilt_home_wishing_well_deeps.py` |
 | Ways in | A well in the Southern Barrens, and one in Ashenvale East |
 | Town | Ha'penny, and a camp at Last Resort |
-| Dungeon | The Dandelion, 23-25: a dandelion clock. What They Had Instead of a Pony, the Small Print, the Wish to Be Left Alone, the Wish With No Penny, and on heroic the Breath That Blew It |
+| Dungeon | The Unanswered, 23-25: a dandelion clock. The Pony That Got Too Big, the Small Print, the Wish to Be Left Alone, the Wish With No Penny, and on heroic the Breath That Blew It |
 | Caves | The Bucket, 20-22, a bucket (the Frog, Not a Prince). The Birthday, 22-24, a cake (the Candle That Won't Go Out) |
 | Quests | 32, and about half of them have something to kill or gather in them. Two of them leave the zone: a joke for Scout Mahri Dustwalker in the Northern Barrens, and a crate for Laborer Hask in Ratchet, who both really do say it |
 | Storied items | 19 |

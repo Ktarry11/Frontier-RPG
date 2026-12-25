@@ -3,7 +3,7 @@ Hand-built: the Slack Tide's dungeon and its two caves (docs/slack_tide_brief.md
 
 THE OFFICE OF TOMORROW'S WEATHER (184x164), level 44-46. This is where they decide it. It's the little picture that they'd put on the map: a sun with a cloud in front.
     The Front Desk (south, in the cloud)     Showers (the cloud's left)  1 Scattered Showers     Fronts (the cloud's right)  2 The Cold Front
-    The Forecast Room (the edge of the sun)  3 The Man Who Said It Wouldn't Rain     The Sun  4 Director Fayre, Who Only Does Fine     The Red Ray (heroic only, the west)  Red Sky in the Morning
+    The Forecast Room (the edge of the sun)  3 The Forecaster, Who's Never Wrong     The Sun  4 Director Fayre, Who Only Does Fine     The Red Ray (heroic only, the west)  Red Sky in the Morning
     eight rays, and every one of them's somebody's office
 THE PUDDLE (112x116), level 42-44 ........ a drop of rain, just about to land, and it's all the tide that's left
 THE STILL MIDDLE (140x132), level 44-46 .. a storm from straight above, with two arms going round, and nothing at all in the middle
@@ -17,7 +17,7 @@ from tools.cave_kit import CaveKit, lobes, poly, rect, room
 from tools.handbuilt_mythic_wings import each, ring
 from tools.handbuilt_mythic_wings_4 import _arc
 
-OFFICE, PUDDLE, STILL = "The Office of Tomorrow's Weather", "The Puddle", "The Still Middle"
+OFFICE, PUDDLE, STILL = "The Weather House", "The Puddle", "The Still Middle"
 FLOORS = (OFFICE, PUDDLE, STILL)
 TIDE, HEAD = "The Slack Tide", "The Thunderhead"
 REGION = {OFFICE: HEAD, PUDDLE: TIDE, STILL: HEAD}
@@ -27,7 +27,7 @@ START = {OFFICE: (72, 155), PUDDLE: (56, 107), STILL: (70, 123)}
 OUTSIDE = {OFFICE: (108, 18), PUDDLE: (126, 44), STILL: (108, 92)}
 FAST = (108, 33)
 DESC = {
-    OFFICE: "It's a big, bright, quiet room, and there's a woman at a desk with a smile on. There's a card in front of her. It says 'Tomorrow: Fine'. There's another one behind it, and you can see through it, and that says 'Tomorrow: Fine' as well.",
+    OFFICE: "It's a big, bright, quiet house, and all of the windows are open. There's a wall of drawers in the hall, and every one of them has got a kind of weather written on it. There's a woman at a desk with a smile on. There's a card in front of her, and it says 'Tomorrow: Fine'.",
     PUDDLE: "It's cool, and it's damp, and there's a noise that you haven't heard since you got here, and it takes you a second. It's dripping. There's a cloud in here. It's about as big as a barn, and it's gone right up against the back wall.",
     STILL: "It's roaring, and you can't hear yourself think, and you put your head down and you push. Then it stops. It doesn't fade. You've just walked out of the side of it. It's sunny, and there's a chair.",
 }
@@ -46,17 +46,16 @@ PLANS = {}
 PLANS[OFFICE] = dict(
     seed=3401,
     rooms={
-        "The Sun": room(lobes((108, 62, 31, 29)), "sun", edge=[("ae_orb_lantern", 4), ("ip_desk", 3), ("cs_lens_telescope", 4)]), **{f"_ray{i}": room(_ray(d), "ray", **_bare) for i, d in enumerate((270, 315, 0, 40, 225))},
-        "The Red Ray": room(lobes((36, 40, 14, 12)), "red", edge=[("ae_orb_lantern", 4), ("ip_drawers", 3)]),
-        "The Front Desk": room(lobes((72, 134, 27, 19)), "cloud", edge=_DESK), "Showers": room(lobes((30, 126, 23, 18)), "cloud", edge=[("ip_drawers", 3), ("sk_mist_fountain", 4)]), "Fronts": room(lobes((118, 130, 25, 18)), "cloud", edge=[("ip_drawers", 3), ("ab_storm_pillar", 5)]),
-        "The Forecast Room": room(lobes((64, 104, 25, 16)), "cloud", edge=_DESK), "_puff": room(lobes((98, 110, 16, 12)), "cloud", **_bare), "_disc": room(lobes((108, 60, 19, 17)), "gold", **_bare), "_carpet": room(rect(66, 122, 78, 160, 2), "carpet", **_bare),
+        "The Front Hall": room(rect(54, 126, 90, 156, 3), "marble", edge=_DESK), "The Rain Room": room(rect(12, 104, 46, 134, 3), "tile", edge=[("ip_drawers", 3), ("sk_mist_fountain", 4)]), "The Cold Store": room(rect(100, 108, 138, 138, 3), "tile", edge=[("ip_drawers", 3), ("ab_storm_pillar", 5)]),
+        "The Chart Room": room(rect(48, 80, 94, 108, 3), "marble", edge=_DESK), "The Director's Hall": room(poly((82, 42), (98, 26), (128, 26), (146, 42), (146, 66), (128, 82), (98, 82), (82, 66)), "bronze", edge=[("ae_orb_lantern", 4), ("ip_desk", 3), ("cs_lens_telescope", 4)]),
+        "The Glass Case": room(rect(24, 30, 50, 54, 2), "red", edge=[("ae_orb_lantern", 4), ("ip_drawers", 3)]), "_dais": room(lobes((114, 52, 17, 14)), "gold", **_bare), "_carpet": room(rect(66, 100, 78, 158, 2), "carpet", **_bare),
     },
-    links=[([(72, 146), (72, 158)], 13, "cloud"), ([(84, 104), (94, 84)], 13, "sun"), ([(84, 46), (48, 40)], 9, "red")], more_doors=[FAST],
-    pools=[(26, 134, 6, 4, 0), (38, 120, 5, 3, 0)], water=(SK + "vy_rain_pool", .9, SK + "sk_lake_deep", .8), solid_pools=0.8,
-    floors={"sun": (SK + "ae_marble_bronze", .82), "gold": (SK + "ae_gold_floor", .78), "ray": (SK + "ae_bronze_floor", .84), "cloud": (SK + "sk_cloud_solid", .8), "carpet": (SK + "ab_blue_carpet", .8), "red": (SK + "sk_cloud_dusk", .85)}, walls={"wall": (SK + "ab_wall_white_gold", .36)},
-    glows=[("gold", (255, 226, 140), 6.0, .34), ("ray", (255, 214, 120), 2.4, .16), ("red", (255, 130, 100), 4.0, .26)],
-    bosses=[(30, 128, "Scattered Showers"), (120, 130, "The Cold Front"), (64, 102, "The Man Who Said It Wouldn't Rain"), (108, 58, "Director Fayre, Who Only Does Fine")], heroic_bosses=[(36, 40, "Red Sky in the Morning")], final="Director Fayre, Who Only Does Fine",
-    dressing=[*each(3, ("ip_desk", 62, 140), ("ip_desk", 84, 140), ("ip_bench", 60, 132), ("ip_bench", 86, 132)), *ring("ae_orb_lantern", 4, 108, 60, 24, 22, (20, 70, 200, 250, 290, 340)), *each(4, ("cs_lens_telescope", 48, 102), ("ip_map_table", 76, 98))], bits=[], chests=[(108, 20), (150, 62), (77, 32)],
+    links=[([(72, 146), (72, 158)], 13, "marble"), ([(58, 126), (48, 122), (38, 120)], 11, "marble"), ([(86, 126), (98, 124), (108, 124)], 11, "marble"), ([(72, 130), (72, 100)], 13, "marble"), ([(88, 92), (100, 84), (106, 74)], 13, "bronze"), ([(86, 50), (68, 46), (44, 42)], 9, "red")], more_doors=[FAST],
+    pools=[(24, 112, 6, 4, 0), (32, 126, 5, 3, 0)], water=(SK + "vy_rain_pool", .9, SK + "sk_lake_deep", .8), solid_pools=0.8,
+    floors={"marble": (CS + "marble_grid", .66), "tile": (CS + "glazed_tiles", .6), "bronze": (SK + "ae_marble_bronze", .8), "gold": (SK + "ae_gold_floor", .74), "carpet": (SK + "ab_blue_carpet", .8), "red": (SK + "sk_cloud_dusk", .8)}, walls={"wall": (SK + "ab_wall_white_gold", .36)},
+    glows=[("gold", (255, 226, 140), 5.0, .26), ("red", (255, 130, 100), 4.0, .24)],
+    bosses=[(28, 120, "Scattered Showers"), (120, 122, "The Cold Front"), (72, 94, "The Forecaster, Who's Never Wrong"), (114, 50, "Director Fayre, Who Only Does Fine")], heroic_bosses=[(36, 42, "Red Sky in the Morning")], final="Director Fayre, Who Only Does Fine",
+    dressing=[*each(3, ("ip_desk", 62, 140), ("ip_desk", 84, 140), ("ip_bench", 60, 150), ("ip_bench", 84, 150)), *ring("ae_orb_lantern", 4, 114, 52, 25, 22, (20, 160, 200, 340)), *each(4, ("cs_lens_telescope", 54, 86), ("ip_map_table", 84, 98))], bits=[], chests=[(140, 52), (16, 130), (132, 134)],
 )
 PLANS[PUDDLE] = dict(
     seed=3402,
@@ -75,7 +74,7 @@ PLANS[STILL] = dict(
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 CL, DZ, GU, TH, SU, AP = "Clerk With Good News", "Bit of Drizzle", "Gust in a Hurry", "Thunder, Filed", "Sunbeam, On Duty", "Apology Slip"
-TRASH = {OFFICE: [(72, 142, 44, (CL, CL, AP)), (50, 130, 44, (DZ, DZ, CL, DZ)), (94, 132, 44, (GU, GU, CL, AP)), (78, 114, 45, (CL, AP, AP, SU)), (46, 106, 45, (DZ, GU, CL, CL)), (92, 88, 45, (SU, SU, CL, AP)), (128, 74, 46, (SU, TH, SU, CL)), (90, 56, 46, (TH, TH, SU, AP)), (108, 40, 46, (SU, SU, CL, TH)), (146, 62, 46, (AP, AP, SU, SU))]}
+TRASH = {OFFICE: [(72, 144, 44, (CL, CL, AP)), (40, 122, 44, (DZ, DZ, CL, DZ)), (104, 126, 44, (GU, GU, CL, AP)), (72, 116, 45, (CL, AP, AP, SU)), (56, 100, 45, (DZ, GU, CL, CL)), (90, 88, 45, (SU, SU, CL, AP)), (104, 72, 46, (SU, TH, SU, CL)), (136, 62, 46, (TH, TH, SU, AP)), (96, 40, 46, (SU, SU, CL, TH)), (58, 46, 46, (AP, AP, SU, SU))]}
 
 
 def packs(name):

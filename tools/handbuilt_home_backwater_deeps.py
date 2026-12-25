@@ -13,7 +13,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 from tools.cave_kit import CaveKit, lobes, poly, rect, room
 from tools.handbuilt_mythic_wings import each, ring
 
-CUP, PUMP, MOUTH = "The First Cup", "The Pump House", "The Old Mouth"
+CUP, PUMP, MOUTH = "The First Spring", "The Pump House", "The Old Mouth"
 FLOORS = (CUP, PUMP, MOUTH)
 VALLEY, HEAD = "The Backwater", "The Headwaters"
 REGION = {CUP: HEAD, PUMP: HEAD, MOUTH: VALLEY}
@@ -23,7 +23,7 @@ START = {CUP: (86, 147), PUMP: (56, 107), MOUTH: (76, 103)}
 OUTSIDE = {CUP: (112, 12), PUMP: (22, 60), MOUTH: (34, 194)}
 FAST = (86, 9)
 DESC = {
-    CUP: "It's all one piece, and it's brown, and somebody's painted blue bands round it with a brush the size of a tree. The water's going up the walls. It's a jug. You're standing in the bottom of a jug.",
+    CUP: "It's a temple, and it's very old, and nobody's swept it for sixty years. There are blue tiles, and there are pillars, and there's a stone font in the middle that you could sail a boat on. The water's coming in at the door behind you, and it's going up the walls.",
     PUMP: "There's a brass plate on the wall, and it says, 'This Pump Has Been Installed For Your Convenience.' Something in the next room goes clunk, and then it goes clunk again.",
     MOUTH: "It smells of low tide, and it's smelled of low tide for a year. There's weed hanging up where the water used to be, and it's gone crisp. All the little pools have got a notice next to them.",
 }
@@ -33,17 +33,16 @@ PLANS = {}
 PLANS[CUP] = dict(
     seed=3301,
     rooms={
-        "The Foot": room(poly((58, 134), (114, 134), (120, 150), (52, 150)), "clay", edge=[("gz_bronze_urn", 3), ("ip_vase", 2)]), "The Belly": room(lobes((86, 94, 48, 42)), "clay", edge=[("gz_bronze_urn", 3), ("stv_barrel_stack", 3), ("ip_vase", 2)]),
-        "The Jug's Neck": room(rect(68, 24, 104, 64, 5), "clay", edge=[("gz_bronze_urn", 3)]), "The Lip": room(poly((24, 6), (54, 8), (122, 8), (112, 30), (60, 30), (44, 20)), "clay", **_bare),
-        "The Drip Tray": room(lobes((20, 112, 16, 14)), "wet", edge=[("ip_crates", 3), ("stv_barrel_stack", 3), ("stv_cargo_net", 3)]), "The Dry Shelf": room(lobes((24, 64, 16, 13)), "wet", edge=[("ip_vase", 2), ("gz_bronze_urn", 3)]),
-        "The Handle": room(lobes((156, 58, 16, 17)), "clay", edge=[("shipwreck_fragment", 5), ("stv_anchor", 4)]),
-        "_b1": room(poly((41, 80), (131, 80), (133, 88), (39, 88)), "glaze", **_bare), "_b2": room(poly((41, 106), (131, 106), (127, 114), (45, 114)), "glaze", **_bare), "_b3": room(rect(68, 38, 104, 43, 0.4), "glaze", **_bare), "_b4": room(poly((57, 138), (115, 138), (117, 143), (55, 143)), "glaze", **_bare),
+        "The Flooded Porch": room(rect(68, 130, 104, 150, 3), "stone", edge=[("gz_bronze_urn", 3), ("ip_vase", 2)]), "The Great Font": room(poly((58, 72), (74, 62), (98, 62), (114, 72), (118, 94), (106, 110), (66, 110), (54, 94)), "stone", edge=[("gz_bronze_urn", 3), ("ip_vase", 2)]),
+        "The Drift": room(lobes((24, 108, 18, 15)), "wet", edge=[("ip_crates", 3), ("stv_barrel_stack", 3), ("stv_cargo_net", 3)]), "The Dry Shelf": room(lobes((24, 58, 16, 13)), "wet", edge=[("ip_vase", 2), ("gz_bronze_urn", 3)]),
+        "The Broken Colonnade": room(poly((138, 50), (158, 46), (166, 62), (162, 108), (144, 114), (134, 96)), "tile", edge=[("shipwreck_fragment", 5), ("stv_anchor", 4)]), "Tarn's Head": room(poly((56, 14), (72, 5), (102, 5), (118, 14), (112, 36), (62, 36)), "tile", edge=[("gz_bronze_urn", 3)]),
+        "_ring": room(lobes((86, 86, 23, 17)), "tile", **_bare),
     },
-    links=[([(86, 60), (86, 48)], 30, "clay"), ([(86, 130), (86, 138)], 30, "clay"), ([(104, 26), (134, 24), (152, 36), (157, 50)], 12, "clay"), ([(157, 68), (154, 90), (140, 104), (124, 106)], 12, "clay"), ([(44, 104), (30, 110)], 9, "wet"), ([(44, 82), (32, 70)], 9, "wet")],
-    pools=[(86, 98, 17, 12, 0), (62, 74, 6, 4, 0), (110, 74, 6, 4, 0)], water=(FE + "river_shallow", 1.0, FE + "river_deep", 1.0), solid_pools=0.8, more_doors=[FAST],
-    floors={"clay": (MU + "na_mesa_clay", .86), "glaze": (CS + "blue_silver_paving", .74), "wet": (FE + "river_gravel", .9)}, walls={"wall": (MU + "na_mesa_clay", .4)}, glows=[("glaze", (150, 205, 255), 3.0, .16)],
-    bosses=[(18, 112, "Mags Rustbucket, in the Big Suit"), (86, 72, "The Shoal, All Together"), (158, 58, "Captain Oakes, Still Going Down"), (86, 20, "Old Mother Tarn, Who Wants It Back")], heroic_bosses=[(22, 64, "The First Drop")], final="Old Mother Tarn, Who Wants It Back",
-    dressing=[*each(3, ("gz_bronze_urn", 72, 28), ("gz_bronze_urn", 100, 28), ("stv_buoy", 112, 120), ("stv_buoy", 58, 122)), *each(5, ("stv_boat_wreck", 118, 94), ("dh_wrecked_skiff", 52, 98))], bits=[], chests=[(30, 10), (166, 68), (118, 12)],
+    links=[([(86, 142), (86, 152)], 13, "stone"), ([(86, 138), (86, 104)], 13, "stone"), ([(62, 98), (44, 104), (32, 106)], 11, "wet"), ([(24, 98), (22, 80), (24, 64)], 9, "wet"), ([(110, 96), (126, 100), (140, 98)], 11, "stone"), ([(150, 54), (136, 36), (112, 24)], 11, "tile"), ([(86, 70), (86, 28)], 13, "stone")],
+    pools=[(86, 86, 14, 9, 0), (152, 78, 5, 8, 0), (104, 22, 7, 5, 0)], water=(FE + "river_shallow", 1.0, FE + "river_deep", 1.0), solid_pools=0.8, more_doors=[FAST],
+    floors={"stone": (CS + "marble_grid", .58), "tile": (CS + "blue_silver_paving", .66), "wet": (FE + "river_gravel", .9)}, walls={"wall": (DW + "rock_wall", .42)}, glows=[("tile", (150, 205, 255), 3.0, .14)],
+    bosses=[(22, 106, "Mags Rustbucket, in the Big Suit"), (86, 64, "The Shoal, All Together"), (148, 62, "Captain Oakes, Still Going Down"), (86, 18, "Old Mother Tarn, Who Wants It Back")], heroic_bosses=[(24, 56, "The First Drop")], final="Old Mother Tarn, Who Wants It Back",
+    dressing=[*each(5, ("sm_stone_column", 64, 76), ("sm_stone_column", 108, 76), ("sm_stone_column", 64, 98), ("sm_stone_column", 108, 98), ("sm_stone_column", 140, 104)), *each(3, ("gz_bronze_urn", 72, 134), ("gz_bronze_urn", 100, 134), ("stv_buoy", 96, 146)), *each(5, ("stv_boat_wreck", 154, 100), ("dh_wrecked_skiff", 34, 116))], bits=[], chests=[(14, 100), (160, 54), (66, 32)],
 )
 PLANS[PUMP] = dict(
     seed=3302,
@@ -68,8 +67,8 @@ PLANS[MOUTH] = dict(
     bosses=[(76, 48, "The Landlord of the Low Tide")], final="The Landlord of the Low Tide", fixed_spawns=False, dressing=[*each(4, ("ek_signpost", 58, 56), ("ek_signpost", 94, 56), ("ek_signpost", 70, 90))], bits=[], chests=[(16, 62), (134, 82)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-FL, HE, CR, SD, WC, PN = "Homeward Drop", "Hill Herring", "Captain's Man", "Salvage Hand", "Wall-Climbing Crayfish", "Painted Lady"
-TRASH = {CUP: [(86, 128, 22, (HE, HE, FL)), (58, 116, 22, (SD, SD, HE)), (34, 106, 23, (SD, SD, SD, FL)), (112, 118, 22, (WC, HE, HE)), (120, 92, 23, (WC, WC, HE)), (52, 88, 23, (HE, HE, HE, WC)), (142, 100, 23, (CR, CR, HE)), (155, 82, 23, (CR, CR, CR)), (86, 56, 24, (PN, WC, HE)), (80, 40, 24, (PN, PN, WC)), (128, 26, 24, (CR, PN, CR))]}
+FL, HE, CR, SD, WC, PN = "Homeward Drop", "Hill Herring", "Captain's Man", "Salvage Hand", "Wall-Climbing Crayfish", "Font Maiden"
+TRASH = {CUP: [(86, 134, 22, (HE, HE, FL)), (86, 116, 22, (SD, SD, HE)), (48, 104, 23, (SD, SD, SD, FL)), (68, 104, 22, (WC, HE, HE)), (112, 88, 23, (WC, WC, HE)), (22, 80, 23, (HE, HE, HE, WC)), (128, 100, 23, (CR, CR, HE)), (150, 104, 23, (CR, CR, CR)), (86, 48, 24, (PN, WC, HE)), (72, 30, 24, (PN, PN, WC)), (128, 34, 24, (CR, PN, CR))]}
 
 
 def packs(name):

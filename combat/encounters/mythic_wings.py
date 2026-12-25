@@ -7,7 +7,7 @@ bosses ask for the same pair of things.
                               Needs More Coal (kill them)
   What Was Asleep (last)      Rolls Onto You (all brace); Can't Get Comfortable, stacks on the tank (cover them); from 65%, the crust comes off it and walks (kill them); from 30%, it's
                               wide awake, harder every turn. Blanket of Fire, a healing absorb (heal them free)
-  The Thousandth Sheep        Counted: somebody nods off (dispel the magic); One More Over the Fence (brace); Ninety-Nine Behind It (kill them); Drowsy slows the healer (poison)
+  The Stag Naralex Dreamed        Counted: somebody nods off (dispel the magic); One More Over the Fence (brace); Ninety-Nine Behind It (kill them); Drowsy slows the healer (poison)
   The Dream (last)            You're Falling takes a next turn (be braced); Somebody You Miss (burst them free); from 65%, It's the Dream Again sends spells back (hold them); from 30%, it's nearly
                               morning, harder every turn. You've Forgotten Something, a doom (curse)
   The Cellarman               Breathe In (interrupt him); Corked: somebody's held (dispel the magic); The Year of the Plague, jumping (disease); Off the Top Shelf (brace)
@@ -75,9 +75,9 @@ class AsleepOnTheBottom(LastOne):
 
 
 # ================================================================ THE WAKING SIDE
-@boss("The Thousandth Sheep")
+@boss("The Stag Naralex Dreamed")
 class TheThousandthSheep(WingBoss):
-    MECHS = [_hold("Counted"), _blow("One More Over the Fence", first=2), _summon("Ninety-Nine Behind It", "Sheep, Already Counted", first=4), _slow("Drowsy")]
+    MECHS = [_hold("Rooted Where You Stand"), _blow("Puts His Head Down", first=2), _summon("Calls the Herd", "Ram That Isn't Real", first=4), _slow("Drowsy")]
 
 
 @boss("The Dream With Nobody In It")
@@ -102,7 +102,7 @@ class TheThirteenthGuest(LastOne):
 # ================================================================ THE DRY SIDE
 @boss("The Last of the Tide")
 class TheLastOfTheTide(WingBoss):
-    MECHS = [_soak("Comes In All at Once", school="frost"), _absorb("In Your Lungs", school="frost"), _steal("Riptide"), _stack("Salt in It", school="frost")]
+    MECHS = [_soak("Comes In All at Once", school="frost"), _absorb("In Your Lungs", school="frost"), _steal("Riptide"), _stack("Licked Raw", school="frost")]
 
 
 @boss("The One Holding Its Breath")
@@ -144,7 +144,7 @@ class TheWarden(WingBoss):
 @boss("The Escapee, Back for Its Blanket")
 class TheEscapee(LastOne):
     PHASE_LINES = ("It shakes itself, and the moths come out.", "It's overtired, and there's no talking to it.")
-    MECHS = [_blow("Where Is It?"), _absorb("Squashed", school="physical"), _spread("Fluff in the Throat"), _summon("Out Come the Moths", "Pillow Moth", phase=2, count=(3, 3)), _wild("Overtired")]
+    MECHS = [_blow("Where Is It?"), _absorb("Squashed", school="physical"), _spread("Fluff in the Throat"), _summon("Out Come the Moths", "Drowse-Moth", phase=2, count=(3, 3)), _wild("Overtired")]
 
 
 # ================================================================ THE UPSIDE FLOOR

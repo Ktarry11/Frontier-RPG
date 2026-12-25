@@ -8,7 +8,7 @@ There's a rug in front of it. There's a cat on the rug.
     The West Pillar ...... (36,110)          The East Pillar ...... (188,110)          The Hearth ........ the bottom (112,158)            The Rug ........... the south (112,184)
 
 HARD CONTRACTS (world/homebrew_zones.py)
-  (64, 34) <-> The Snow Globe   (112, 176) <-> The Sleeping Cat   (190, 142) <-> The Cracker
+  (64, 34) <-> The Snow Globe   (112, 176) <-> The Great Cat's Den   (190, 142) <-> The Cracker
 """
 from tools import snowglobe_kit as D
 from tools.snowglobe_kit import K
@@ -17,7 +17,7 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/snow_globe/baked_mantel"
 NAME, REGION = "The Mantelpiece", D.REGION
 W, H = 224, 196
-GLOBE, CAT, CRACKER = "The Snow Globe", "The Sleeping Cat", "The Cracker"
+GLOBE, CAT, CRACKER = "The Snow Globe", "The Great Cat's Den", "The Cracker"
 DOORS = {(64, 34): (GLOBE, (64, 42)), (112, 176): (CAT, (112, 183)), (190, 142): (CRACKER, (190, 149))}
 CAVES = {(64, 34): ("ent_gate_ae_crystal_pylons", 8, 8), (112, 176): ("ent_exit_tower_door", 7, 7), (190, 142): ("ent_door_stairs_down", 7, 7)}
 START = (64, 42)

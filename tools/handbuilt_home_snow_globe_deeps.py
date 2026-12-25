@@ -2,7 +2,7 @@
 Hand-built: the Snow Globe's dungeon and its two caves (docs/snow_globe_brief.md, Christmas Day 2026).
 
 THE SLEEPING CAT (184x168), level 9-11. It's a cat, curled up on the rug, and you're walking about on her. You mustn't wake her.
-    The Tail (the way in)  1 The Flea Who Runs the Place     The Back     The Neck  2 The Bell She Lost     The Stripes     Between Her Shoulders  3 The Burr     The Head (heroic only)  The Mouse She Dreams About
+    The Tail (the way in)  1 The Old Flea     The Back     The Neck  2 The Bell She Lost     The Stripes     Between Her Shoulders  3 The Burr     The Head (heroic only)  The Rat She Never Caught
 THE WALNUT (116x112), level 6-8 ......... half of a walnut, with the nut in it
 THE CRACKER (172x88), level 8-10 ........ a cracker, and nobody's pulled it
 
@@ -13,7 +13,7 @@ from tools.cave_kit import CaveKit, lobes, poly, rect, room
 from tools.handbuilt_mythic_wings import each
 from tools.handbuilt_mythic_wings_4 import _arc
 
-CAT, NUT, CRACKER = "The Sleeping Cat", "The Walnut", "The Cracker"
+CAT, NUT, CRACKER = "The Great Cat's Den", "The Walnut", "The Cracker"
 FLOORS = (CAT, NUT, CRACKER)
 GLOBE, SHELF = "The Snow Globe", "The Mantelpiece"
 REGION = {CAT: SHELF, NUT: GLOBE, CRACKER: SHELF}
@@ -23,7 +23,7 @@ START = {CAT: (150, 159), NUT: (58, 103), CRACKER: (86, 79)}
 OUTSIDE = {CAT: (112, 176), NUT: (152, 48), CRACKER: (190, 142)}
 FAST = (100, 60)
 DESC = {
-    CAT: "It's warm, and it's ginger, and it goes up and down. You're standing in it up to your knees. There's a noise like a mill a long way under you. It'd be a very good idea to tiptoe.",
+    CAT: "It's warm in here, and it's dark, and it smells of woodsmoke and cat. There's a blanket on the floor that's as big as a barn, and there's something lying on it, and it's breathing. She's as long as a longboat. It'd be a very good idea to tiptoe.",
     NUT: "It's a walnut, and it's as big as a church hall. It smells of the back of a cupboard. Somebody's been in here with a broom, and there's a row of little coats on a row of little pegs.",
     CRACKER: "It's cardboard, and it's round, and there's glitter on it. There's a strip of paper that runs the whole length of the floor, and it says 'DO NOT PULL', and it's been pulled about halfway.",
 }
@@ -33,15 +33,15 @@ PLANS = {}
 PLANS[CAT] = dict(
     seed=3901,
     rooms={
-        "The Tip of the Tail": room(lobes((150, 148, 12, 10)), "white", edge=[]), "The Back": room(lobes((108, 82, 58, 44)), "ginger", **_bare),
-        **{f"_s{i}": room(poly(*p), "stripe", **_bare) for i, p in enumerate((((92, 40), (99, 39), (96, 62), (91, 60)), ((112, 38), (119, 39), (117, 64), (111, 62)), ((134, 44), (140, 48), (132, 68), (127, 64)), ((152, 62), (157, 70), (140, 80), (138, 74))))},
-        "The Head": room(lobes((42, 106, 27, 23)), "ginger", **_bare), "_ear1": room(poly((20, 92), (22, 68), (40, 84)), "ginger", **_bare), "_ear2": room(poly((46, 84), (62, 68), (64, 94)), "ginger", **_bare), "_in1": room(poly((24, 88), (25, 76), (34, 84)), "pink", **_bare), "_in2": room(poly((51, 84), (59, 76), (60, 88)), "pink", **_bare),
-        "_eye1": room(rect(26, 104, 36, 106, 0), "stripe", **_bare), "_eye2": room(rect(46, 104, 56, 106, 0), "stripe", **_bare), "_nose": room(poly((38, 112), (45, 112), (41, 116)), "pink", **_bare),
+        "The Cat's Door": room(rect(136, 142, 162, 156, 2), "stone", edge=[("fe_woodpile", 3)]), "The Woodpile": room(poly((86, 126), (124, 122), (130, 138), (118, 150), (84, 150), (76, 138)), "boards", edge=[("fe_woodpile", 3), ("fe_woodpile", 3)]),
+        "The Scraps": room(lobes((36, 118, 20, 16)), "stone", edge=[("fe_bone_pile", 3)]), "Behind the Chimney": room(poly((28, 46), (60, 36), (112, 34), (134, 52), (130, 84), (104, 98), (56, 96), (34, 78)), "blanket", edge=[]),
+        "The Warm Bricks": room(rect(140, 58, 170, 92, 2), "brick", edge=[("fe_woodpile", 3)]), "_her": room(lobes((82, 66, 30, 19), (108, 58, 13, 11)), "fur", **_bare),
     },
-    links=[([(150, 150), (150, 164)], 11, "white"), (_arc(108, 92, 62, 52, 48, 128, 30), 13, "ginger"), ([(72, 130), (72, 104)], 13, "ginger"), ([(60, 104), (76, 98)], 13, "white")],
-    pools=[], floors={"ginger": (SK + "sk_gold_sandstone", .82), "stripe": ("deadwind/ground/dw_rock_wall", .6), "white": (CL + "cl_snow_wind", .95), "pink": (PL + "pl_cathedral_runner", 1.1)}, walls={"wall": (PL + "pl_cathedral_runner", .34)}, glows=[("ginger", (255, 190, 110), 3.0, .12)],
-    bosses=[(112, 145, "The Flea Who Runs the Place"), (72, 104, "The Bell She Lost"), (124, 56, "The Burr She Can't Reach"), (40, 122, "The Mouse She Dreams About")], final="The Burr She Can't Reach",
-    dressing=[], bits=[], chests=[(152, 96), (24, 78), (100, 108)],
+    links=[([(150, 148), (150, 164)], 13, "stone"), ([(142, 148), (120, 138)], 11, "boards"), ([(82, 136), (62, 128), (46, 122)], 11, "boards"), ([(38, 106), (42, 92), (50, 80)], 13, "stone"), ([(128, 66), (144, 72)], 11, "brick"), ([(154, 88), (154, 116), (150, 146)], 9, "brick")],
+    pools=[], floors={"stone": (CS + "cs_marble_grid", .5), "boards": (WT + "wt_heartwood_floor", .6), "blanket": (CS + "cs_patchwork_rugs", .55), "fur": ("frontier_town/interiors/floor_fur_carpet", .95), "brick": ("mulgore/ground/na_mesa_clay", .74)},
+    walls={"wall": ("deadwind/ground/dw_rock_wall", .4)}, glows=[("brick", (255, 170, 90), 4.0, .2), ("fur", (255, 210, 150), 2.4, .1)],
+    bosses=[(100, 136, "The Old Flea"), (38, 118, "The Bell She Lost"), (84, 64, "The Burr in Her Side"), (154, 74, "The Rat She Never Caught")], final="The Burr in Her Side",
+    dressing=[*each(5, ("fe_woodpile", 92, 126), ("fe_woodpile", 110, 126)), *each(3, ("ip_crates", 24, 124), ("ip_barrel_stack", 162, 62))], bits=[], chests=[(26, 112), (124, 88), (164, 86)],
 )
 PLANS[NUT] = dict(
     seed=3902,
@@ -57,8 +57,8 @@ PLANS[CRACKER] = dict(
     bosses=[(22, 41, "The Joke That Nobody Got")], final="The Joke That Nobody Got", fixed_spawns=False, dressing=[], bits=[], chests=[(150, 41), (116, 26)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-FL, HB, MD, PU = "Flea, On the Hop", "Hairball, Nearly Up", "Mouse, Only Dreamed", "Purr That's Got Loose"
-TRASH = {CAT: [(142, 142, 9, (FL, FL, FL)), (90, 140, 9, (FL, FL, HB)), (84, 92, 10, (HB, HB, PU)), (112, 104, 10, (PU, PU, FL)), (144, 92, 10, (HB, PU, FL)), (104, 66, 10, (PU, HB, PU)), (54, 98, 11, (MD, MD, MD))]}
+FL, HB, MD, PU = "Cat Flea", "Hooked Burr", "Wall Rat", "Cold Draft"
+TRASH = {CAT: [(146, 150, 9, (FL, FL, FL)), (118, 138, 9, (FL, FL, HB)), (88, 142, 9, (HB, FL, FL)), (56, 124, 10, (MD, MD, PU)), (44, 98, 10, (PU, PU, HB)), (52, 52, 10, (FL, FL, HB)), (110, 86, 10, (HB, HB, PU)), (140, 70, 11, (MD, MD, MD))]}
 
 
 def packs(name):

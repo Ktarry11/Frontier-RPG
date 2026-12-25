@@ -7,7 +7,7 @@ only ever met on a mythic run, four mechanics on a wing's first and three phases
   The Ladybird                Fly Away Home, a cast (interrupt it); One Too Many, a doom (curse); Shuts Her Case, a wall (stop hitting so hard); Lands on the Stalk (brace)
   Your Luck                   Luck Turns, spells come back (hold them); All of It at Once (all brace); from 65%, clovers (kill them); from 30%, it's running. Spent, a doom (magic)
   The Angler                  Reeled In: somebody's held (burst them free); Swings the Net, a row (brace); Goes On a Bit, a cast (interrupt him); Hook in the Shoulder, stacks on the tank (cover them)
-  The One He Nearly Had       Comes Right Up (brace); Swamps the Boat (all brace); from 65%, small fry (kill them); from 30%, it's got the line. Slippery, slows the healer (magic)
+  What the Fleet Was Running From       Comes Right Up (brace); Swamps the Boat (all brace); from 65%, small fry (kill them); from 30%, it's got the line. Slippery, slows the healer (magic)
   The Bookmaker               Odds Against, a doom (magic); Takes His Cut gives him his health back (interrupt him); Throws the Slate (brace); Small Change, jumping (disease)
   Every Fight He Ever Won     Ninety Rounds, stacks on the tank (cover them); The One They Talk About (brace); from 65%, fans (kill them); from 30%, it's the last round. Up Against the Ropes: somebody's held (burst them free)
   The Cabin Boy               Bucket and All, a row (brace); Slips on It takes a next turn (be braced); All Hands, a cast (interrupt him); Damp to the Bone, stacks on the back row (magic)
@@ -26,39 +26,39 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
 # ================================================================ THE BALL OF WOOL
-@boss("The Kitten She Was")
+@boss("The Wildcat in the Wall")
 class TheKitten(WingBoss):
-    MECHS = [_blow("Lands on You, All Feet"), _steal("Under the Rug", first=6), _row("Up the Curtains and Down Again", first=5), _stack("Little Teeth", school="nature", dispel="disease", first=2)]
+    MECHS = [_blow("Has You by the Throat"), _steal("Off Into the Wall", first=6), _row("Runs Along the Beam", first=5), _stack("Wildcat Bites", school="nature", dispel="disease", first=2)]
 
 
-@boss("The Knot, Pulled Tight")
+@boss("The Rat King, Tied by the Tails")
 class TheKnot(LastOne):
-    PHASE_LINES = ("Somebody's pulled the wrong end, and there's a good deal more of it than there was.", "It's gone down to the last loop, and it's as hard as a stone.")
-    MECHS = [_soak("All Pulled at Once"), _remove("Wound In", school="physical", first=4), _absorb("Too Tight", school="physical", first=6), _summon("Finds Another End", "Tangle, Getting Worse", phase=2), _wild("The Last Loop")]
+    PHASE_LINES = ("They've screamed, and the wall's answered. There are feet coming from every side.", "They've stopped pulling against each other. All eleven of them want the same thing.")
+    MECHS = [_soak("All Eleven Together"), _remove("Wound in Their Tails", school="physical", first=4), _absorb("Bunches Up", school="physical", first=6), _summon("Calls Them Out of the Wall", "Nest of Pinkies", phase=2), _wild("One Mind")]
 
 
 # ================================================================ THE FOURTH LEAF
-@boss("The Ladybird, Counting Them")
+@boss("The Lamplighter Who Went Down")
 class TheLadybird(WingBoss):
-    MECHS = [_cast("Fly Away Home", school="fire", first=4), _doom("One Too Many", school="nature", dispel="curse", first=2), _wall("Shuts Her Case", first=6), _blow("Lands on the Stalk")]
+    MECHS = [_cast("Throws the Whole Can", school="fire", first=4), _doom("Marks You for the Dark", school="nature", dispel="curse", first=2), _wall("Closes the Shutter", first=6), _blow("Brings the Hook Round")]
 
 
-@boss("Your Luck, Running Out")
+@boss("The First Thing Anybody Wanted")
 class YourLuck(LastOne):
-    PHASE_LINES = ("All of the others have come to see what's so special about it.", "It's turned round, and it's looked at you, and it's started to run.")
-    MECHS = [_reflect("Luck Turns", first=5), _soak("All of It at Once", school="holy"), _doom("Spent", school="holy", dispel="magic", first=2), _summon("What About Us", "Ordinary Clover, Jealous", phase=2), _wild("Running Out")]
+    PHASE_LINES = ("There are hands coming up through the floor. They've all been wanting it, too.", "The lamp's gone out. It's got both arms round you, and it's shaking.")
+    MECHS = [_reflect("Wants What You Want", first=5), _soak("Everybody It's Ever Held", school="holy"), _doom("Doesn't Want You to Go", school="holy", dispel="magic", first=2), _summon("More of Them Want It", "Hand Out of the Dark", phase=2), _wild("Before There Were Words")]
 
 
 # ================================================================ THE HOOK
-@boss("The Angler, Who'll Tell You")
+@boss("The Wrecker With the Lamp")
 class TheAngler(WingBoss):
-    MECHS = [_remove("Reeled In", school="physical", first=4), _row("Swings the Net Round", first=5), _cast("Goes On a Bit", school="nature", first=2), _vuln("Hook in the Shoulder")]
+    MECHS = [_remove("Netted", school="physical", first=4), _row("Sweeps the Rocks", first=5), _cast("Calls You In to Shore", school="nature", first=2), _vuln("Boathook in the Shoulder")]
 
 
-@boss("The One He Nearly Had")
+@boss("What the Fleet Was Running From")
 class TheOneThatGotAway(LastOne):
-    PHASE_LINES = ("The water's gone silver. It's brought the family.", "It's got the line in its teeth, and it's started to pull.")
-    MECHS = [_blow("Comes Right Up Under You"), _soak("Swamps the Boat", school="frost", first=5), _slow("Slippery", dispel="magic", school="frost", first=2), _summon("All the Little Ones", "Small Fry", phase=2), _wild("Has the Line")]
+    PHASE_LINES = ("There are lamps coming up through the hold. The wreck-pickers have been waiting for it to move.", "It's got its shoulders out of the ice. The whole fleet's started to turn.")
+    MECHS = [_blow("Comes Right Up Under You"), _soak("Takes the Deck Down", school="frost", first=5), _slow("Cold Off the Bottom", dispel="magic", school="frost", first=2), _summon("Wreck-Pickers Come Running", "Wreck-Picker Murloc", phase=2), _wild("Loose at Last")]
 
 
 # ================================================================ THE WINNER'S CUP

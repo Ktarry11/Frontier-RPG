@@ -15,7 +15,7 @@ is in a drawer, and the drawer won't shut. Nobody's wicked, and people are going
 | Shared sheet | `tools/slacktide_kit.py`; maps `tools/handbuilt_home_slack_tide.py`, `handbuilt_home_thunderhead.py`; the deeps in `handbuilt_home_slack_tide_deeps.py` |
 | Ways in | Rope bridges from the Veyrward March and the Drydock Reach |
 | Town | Slackwater |
-| Dungeon | The Office of Tomorrow's Weather, 44-46: a sun with a cloud in front of it. Scattered Showers, the Cold Front, the Man Who Said It Wouldn't Rain, Director Fayre, and on heroic Red Sky in the Morning |
+| Dungeon | The Weather House, 44-46: a sun with a cloud in front of it. Scattered Showers, the Cold Front, the Man Who Said It Wouldn't Rain, Director Fayre, and on heroic Red Sky in the Morning |
 | Caves | The Puddle, 42-44, a raindrop (the Last Bit of the Tide). The Still Middle, 44-46, a storm from above (Perfectly Calm) |
 | Quests | 33, and 19 of them have something to kill or gather in them. One chain goes out to Elias Mortlake in Ribhold |
 | Storied items | 22 |

@@ -1485,11 +1485,11 @@
         "sprite": "assets/creatures/kobold_1.png",
         "worn_by": [
           "Azurelode Kobold",
-          "Bootblack Kobold",
           "Drywhisker Digger",
           "Drywhisker Geomancer",
           "Drywhisker Tunneler",
           "Feral Rotting Kobold",
+          "Harness-Black Kobold",
           "Kobold Tunneler",
           "Vat Hand"
         ]
@@ -1561,6 +1561,7 @@
           "Glowing Runoff",
           "Living Gristle",
           "Marsh Ooze",
+          "Rot Out of a Broken Shell",
           "Rust on the Hoop",
           "Seep Ooze",
           "Thelgen Ooze"
@@ -1583,6 +1584,7 @@
         "sprite": "assets/creatures/pl_carrion_vulture.png",
         "worn_by": [
           "Bone Fields Vulture",
+          "Bone-Picker Crow",
           "Bone-Picker Vulture",
           "Carrion Vulture",
           "Fledgling With a Big Mouth",
@@ -2888,17 +2890,17 @@
     },
     {
       "id": "form_ae_sage",
-      "name": "Charm of The Man Who Said It Wouldn't Rain",
+      "name": "Charm of The Forecaster, Who's Never Wrong",
       "kind": "form",
       "price": 5640000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Man Who Said It Wouldn't Rain, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Forecaster, Who's Never Wrong, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_ae_sage",
-        "form_name": "The Man Who Said It Wouldn't Rain",
+        "form_name": "The Forecaster, Who's Never Wrong",
         "sprite": "assets/creatures/ae_sage.png",
         "worn_by": [
-          "The Man Who Said It Wouldn't Rain"
+          "The Forecaster, Who's Never Wrong"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -3917,6 +3919,7 @@
           "Mere Mudclaw",
           "Reef Crawler",
           "Reef Shorecrab",
+          "Shell-Backed Crab",
           "Southridge Shorecrab",
           "Tideshell Crab"
         ]
@@ -6243,7 +6246,6 @@
           "Auntie, Who's Nearly Done",
           "Blight Grub",
           "Golden Apple Snail",
-          "Lump of Lint",
           "Olgoi Wormling"
         ]
       },
@@ -7305,8 +7307,7 @@
         "sprite": "assets/creatures/cs_downward_wisp.png",
         "worn_by": [
           "Downward Wisp",
-          "Plumb Wisp",
-          "Ripple, Going In"
+          "Plumb Wisp"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -7388,6 +7389,7 @@
         "form_name": "Fallen Starlight",
         "sprite": "assets/creatures/cs_fallen_starlight.png",
         "worn_by": [
+          "Dust of an Old Wish",
           "Dying Star",
           "Fallen Starlight",
           "Sunbeam, On Duty"
@@ -8494,7 +8496,6 @@
           "A Strongly Worded Letter",
           "Fine Collector",
           "Sealed Parcel",
-          "Soldier Made of Toast",
           "The Joke That Nobody Got",
           "The Watch-Book of the Last Night",
           "Torn Page",
@@ -8519,8 +8520,7 @@
         "sprite": "assets/creatures/cs_plumb_line_wisp.png",
         "worn_by": [
           "Off by an Inch",
-          "Plumb-Line Wisp",
-          "The Needle, Who Gave Up"
+          "Plumb-Line Wisp"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -9168,8 +9168,7 @@
         "worn_by": [
           "Rootmat Spawn",
           "Rootward Spawn",
-          "Tangle Sprout",
-          "Tangle, Getting Worse"
+          "Tangle Sprout"
         ]
       },
       "icon_id": "col_charm_plant",
@@ -9188,6 +9187,7 @@
         "form_name": "Root Strangler",
         "sprite": "assets/creatures/cs_root_strangler.png",
         "worn_by": [
+          "Pale Root",
           "Root Strangler"
         ]
       },
@@ -9268,6 +9268,7 @@
           "First Kraal Shade",
           "Large Lie",
           "Ruin Shade",
+          "The First Thing Anybody Wanted",
           "The Smudge",
           "Whetted Shade"
         ]
@@ -9392,10 +9393,10 @@
         "worn_by": [
           "Fat Beetle Grub",
           "Hollow Sap-Leech",
+          "Hull Lamprey",
           "Marrow-Sucker",
           "Run Leech",
-          "Sap Leech",
-          "Worm Who'd Like a Word"
+          "Sap Leech"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -9508,23 +9509,24 @@
     },
     {
       "id": "form_cs_seedpod_swarm",
-      "name": "Charm of the Greenfly in a Hurry",
+      "name": "Charm of the Gardenseed Swarm",
       "kind": "form",
       "price": 410000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Greenfly in a Hurry.",
+      "blurb": "Walk the map as Gardenseed Swarm. Nobody sells this one.",
       "effect": {
         "form_id": "form_cs_seedpod_swarm",
-        "form_name": "Greenfly in a Hurry",
+        "form_name": "Gardenseed Swarm",
         "sprite": "assets/creatures/cs_seedpod_swarm.png",
         "worn_by": [
-          "Gardenseed Swarm",
-          "Greenfly in a Hurry"
+          "Gardenseed Swarm"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_cs_seedpod_swarm",
-      "needs_art": false
+      "needs_art": false,
+      "found_only": true,
+      "secret": true
     },
     {
       "id": "form_cs_shard_elemental_dim",
@@ -9727,20 +9729,21 @@
     },
     {
       "id": "form_cs_star_wisp",
-      "name": "Charm of The First Star",
+      "name": "Charm of the Wish That Wants to Go",
       "kind": "form",
-      "price": 1360000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a The First Star.",
+      "price": 310000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Wish That Wants to Go.",
       "effect": {
         "form_id": "form_cs_star_wisp",
-        "form_name": "The First Star",
+        "form_name": "Wish That Wants to Go",
         "sprite": "assets/creatures/cs_star_wisp.png",
         "worn_by": [
           "Bluelight Wisp",
           "Fallen Spark",
           "The First Star",
-          "The Star That Went Wrong"
+          "The Star That Went Wrong",
+          "Wish That Wants to Go"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -9977,19 +9980,19 @@
     },
     {
       "id": "form_cs_thorn_bramble",
-      "name": "Charm of the Hairball, Nearly Up",
+      "name": "Charm of the Hooked Burr",
       "kind": "form",
       "price": 50000,
       "rarity": "common",
-      "blurb": "Walk the map as a Hairball, Nearly Up.",
+      "blurb": "Walk the map as a Hooked Burr.",
       "effect": {
         "form_id": "form_cs_thorn_bramble",
-        "form_name": "Hairball, Nearly Up",
+        "form_name": "Hooked Burr",
         "sprite": "assets/creatures/cs_thorn_bramble.png",
         "worn_by": [
           "Conservatory Thorn",
           "Grave Bramble",
-          "Hairball, Nearly Up",
+          "Hooked Burr",
           "Maze Bramble",
           "Rose Wall"
         ]
@@ -10139,7 +10142,8 @@
         "sprite": "assets/creatures/cs_vault_warden.png",
         "worn_by": [
           "Containment Construct",
-          "Marble Sentinel"
+          "Marble Sentinel",
+          "The Keeper of the Vault"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -10217,7 +10221,6 @@
         "sprite": "assets/creatures/cs_vine_strangler.png",
         "worn_by": [
           "Hedge Strangler",
-          "The Knot, Pulled Tight",
           "Vine Strangler"
         ]
       },
@@ -10284,9 +10287,9 @@
           "Cistern Wisp",
           "Drip Off the Wave",
           "Homeward Drop",
+          "Rain That Never Fell",
           "Runaway Puddle",
-          "Scattered Showers",
-          "The Last Drop, Hanging On"
+          "Scattered Showers"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -10307,8 +10310,7 @@
         "worn_by": [
           "Gust Sprite",
           "Gust in a Hurry",
-          "Loose Wind",
-          "Rain Going the Wrong Way"
+          "Loose Wind"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -10327,16 +10329,17 @@
         "form_name": "Wither Moth",
         "sprite": "assets/creatures/cs_wither_moth.png",
         "worn_by": [
+          "Blanket Moth",
           "Candle Moth",
           "Case Moth",
           "Corpse Moth",
           "Drift of Feathers",
           "Dust Moth",
-          "Fluff With a Grudge",
           "Gallery Moth",
-          "Lining Moth",
+          "Lamp-Moth",
           "Mat Moth",
           "Moth at the Candle",
+          "Moth at the Last Lamp",
           "Wither Moth"
         ]
       },
@@ -11053,7 +11056,8 @@
         "sprite": "assets/creatures/cv_drowned_keeper.png",
         "worn_by": [
           "Drowned Lamplighter",
-          "The Keeper of the Other Light"
+          "The Keeper of the Other Light",
+          "The Last Priest of the Pouring"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -11081,18 +11085,17 @@
     },
     {
       "id": "form_cv_festival_cook",
-      "name": "Charm of The Doorman, Dripping",
+      "name": "Charm of The Cook Who Tasted Everything",
       "kind": "form",
       "price": 6260000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Doorman, Dripping, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Cook Who Tasted Everything, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_cv_festival_cook",
-        "form_name": "The Doorman, Dripping",
+        "form_name": "The Cook Who Tasted Everything",
         "sprite": "assets/creatures/cv_festival_cook.png",
         "worn_by": [
-          "The Cook Who Tasted Everything",
-          "The Doorman, Dripping"
+          "The Cook Who Tasted Everything"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11151,8 +11154,7 @@
         "sprite": "assets/creatures/cv_fever_noble.png",
         "worn_by": [
           "Fever-Bright Guest",
-          "Seconder of Motions",
-          "The Toastmaster, Glass Raised"
+          "Seconder of Motions"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11307,7 +11309,7 @@
         "worn_by": [
           "Gust Left Over",
           "Perfectly Calm",
-          "The Breath That Blew It",
+          "The Last Breath Somebody Wished On",
           "The Wind Under the Stair",
           "The Wind at the Top of It"
         ]
@@ -11600,8 +11602,7 @@
         "form_name": "Fold Cat",
         "sprite": "assets/creatures/cv_six_cat.png",
         "worn_by": [
-          "Fold Cat",
-          "The Kitten She Was"
+          "Fold Cat"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -13204,7 +13205,6 @@
         "sprite": "assets/creatures/dg_long_chain.png",
         "worn_by": [
           "Linkworm",
-          "Stitch That Was Dropped",
           "The Last Stroke",
           "The Long Chain"
         ]
@@ -14667,7 +14667,6 @@
         "sprite": "assets/creatures/dm_noble_host.png",
         "worn_by": [
           "Fever-Bright Footman",
-          "Guest Who Won't Sit Down",
           "The Herald of Nobody in Particular",
           "The Host at Supper",
           "Tray-Bearer"
@@ -14679,17 +14678,17 @@
     },
     {
       "id": "form_dm_noble_lady",
-      "name": "Charm of the Painted Lady",
+      "name": "Charm of the Font Maiden",
       "kind": "form",
       "price": 400000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Painted Lady.",
+      "blurb": "Walk the map as a Font Maiden.",
       "effect": {
         "form_id": "form_dm_noble_lady",
-        "form_name": "Painted Lady",
+        "form_name": "Font Maiden",
         "sprite": "assets/creatures/dm_noble_lady.png",
         "worn_by": [
-          "Painted Lady",
+          "Font Maiden",
           "The Lady at Supper"
         ]
       },
@@ -14865,7 +14864,6 @@
         "sprite": "assets/creatures/dm_whip_lasher.png",
         "worn_by": [
           "Strangling Vine",
-          "Tea-Leaf That Knows Something",
           "Whip Lasher"
         ]
       },
@@ -15016,6 +15014,8 @@
           "Her First Captain, Still at the Helm",
           "Sailor With His Foot on the Rail",
           "The Drowned Hermit",
+          "The Wrecker With the Lamp",
+          "Vault Guard, Soaked Through",
           "Waterlogged Gunner"
         ]
       },
@@ -15043,6 +15043,7 @@
           "Gaharrz the Drowned",
           "Moj'bashi the Drowned",
           "Old Rowan, Still Rowing",
+          "Pilgrim Who Drank Too Late",
           "Sailor, Still Bailing",
           "The Boy Who Went Down With Her",
           "The Pilot, Bringing Her In",
@@ -16039,12 +16040,14 @@
         "sprite": "assets/creatures/elemental_air_3.png",
         "worn_by": [
           "Bit of a Draft",
+          "Cold Draft",
           "Deep Seep",
           "Dust Devil",
           "Lake Naiad",
           "Moult-Wisp",
           "Mycelial Binder",
           "The Thirst",
+          "The Thirst Under the Hill",
           "The Unfinished",
           "Underlight",
           "Walking Topsoil"
@@ -16146,9 +16149,8 @@
           "Plume Cinder",
           "Seam Elemental",
           "Slag Elemental",
-          "Spit of Hot Fat",
+          "The Fire She Left Lit",
           "The Furnace Heart",
-          "The Hob, On All Winter",
           "Throat Cinder",
           "Ventborn Flame Spirit"
         ]
@@ -17409,6 +17411,7 @@
         "form_name": "Sunstruck Hyena",
         "sprite": "assets/creatures/fe_hyena.png",
         "worn_by": [
+          "Bone-Fed Hyena",
           "Den Hyena",
           "Ridge Huntress",
           "Sunstruck Hyena",
@@ -17456,6 +17459,7 @@
           "Longtooth Runner",
           "Moraine Wolf",
           "Muskeg Wolf",
+          "Pack Runt, Starving",
           "Postman's Dog",
           "Runt of the Pack"
         ]
@@ -19128,6 +19132,25 @@
       "needs_art": false
     },
     {
+      "id": "form_gc_rat_king",
+      "name": "Charm of The Rat King, Tied by the Tails",
+      "kind": "form",
+      "price": 6090000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Rat King, Tied by the Tails, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_gc_rat_king",
+        "form_name": "The Rat King, Tied by the Tails",
+        "sprite": "assets/creatures/gc_rat_king.png",
+        "worn_by": [
+          "The Rat King, Tied by the Tails"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_gc_rat_king",
+      "needs_art": false
+    },
+    {
       "id": "form_ghoul_1",
       "name": "Charm of the Scourge Ghoul",
       "kind": "form",
@@ -19239,7 +19262,7 @@
         "sprite": "assets/creatures/goblin_overseer.png",
         "worn_by": [
           "Bickersnatch Repossessor",
-          "Cobb, Who Lives in the Toe",
+          "Cobb, Who's Mending the Harness",
           "Gearjaw",
           "Haulage Ganger",
           "Junk Mailer",
@@ -19323,7 +19346,7 @@
           "Stone-Circle Warden",
           "The Deep Bloom",
           "The Saltquern",
-          "The Stone in the Shoe",
+          "The Stone From His Boot",
           "The Thousandth Shard"
         ]
       },
@@ -19346,6 +19369,7 @@
           "Basalt Guardian",
           "Basalt Guardian Vok",
           "Bit of Grit",
+          "Cellar Stone, Shifting",
           "Dig-Site Golem",
           "Dripstone Walker",
           "Granite Elemental",
@@ -20513,8 +20537,7 @@
         "form_name": "Deep Root Lasher",
         "sprite": "assets/creatures/hb_root_lasher.png",
         "worn_by": [
-          "Deep Root Lasher",
-          "Ordinary Clover, Jealous"
+          "Deep Root Lasher"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -23358,6 +23381,7 @@
           "Greater Plainstrider",
           "Hoodoo Lizard",
           "Plainstrider",
+          "The Egg-Eater",
           "Thunder Lizard"
         ]
       },
@@ -23440,25 +23464,6 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_ls_shadow_kodo",
-      "needs_art": false
-    },
-    {
-      "id": "form_ls_tongue",
-      "name": "Charm of The Tongue, Which Won't Stop",
-      "kind": "form",
-      "price": 4640000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Tongue, Which Won't Stop, which most people only ever see at the end of a dungeon.",
-      "effect": {
-        "form_id": "form_ls_tongue",
-        "form_name": "The Tongue, Which Won't Stop",
-        "sprite": "assets/creatures/ls_tongue.png",
-        "worn_by": [
-          "The Tongue, Which Won't Stop"
-        ]
-      },
-      "icon_id": "col_charm_wolf",
-      "art": "col_form_ls_tongue",
       "needs_art": false
     },
     {
@@ -24101,8 +24106,7 @@
         "form_name": "Noxxion's Spawn",
         "sprite": "assets/creatures/mar_noxxion_spawn.png",
         "worn_by": [
-          "Noxxion's Spawn",
-          "The Smell, All Grown Up"
+          "Noxxion's Spawn"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -24159,7 +24163,7 @@
         "form_name": "Rot Beetle",
         "sprite": "assets/creatures/mar_rot_beetle.png",
         "worn_by": [
-          "Galosh, Unpaired",
+          "Hailstone Beetle",
           "Red Mite, Full",
           "Rot Beetle"
         ]
@@ -24317,9 +24321,9 @@
         "form_name": "Blind Drop-Eel",
         "sprite": "assets/creatures/md_blind_eel.png",
         "worn_by": [
+          "Blind Bilge Eel",
           "Blind Cave Eel",
           "Blind Drop-Eel",
-          "Eel in a Hurry",
           "Stranded Trout",
           "The Last Fish"
         ]
@@ -24399,7 +24403,7 @@
         "worn_by": [
           "Grandfather Whisker",
           "The Fish That Listened",
-          "The One He Nearly Had"
+          "What the Fleet Was Running From"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -24767,8 +24771,9 @@
         "sprite": "assets/creatures/md_dreamt_stag.png",
         "worn_by": [
           "Clay Grazer",
+          "Doe With No Shadow",
           "Dreamt Stag",
-          "Stag Full of Meaning"
+          "The Stag Naralex Dreamed"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -25029,7 +25034,7 @@
         "form_name": "Sleepwalking Wakened",
         "sprite": "assets/creatures/md_sleepwalker_b.png",
         "worn_by": [
-          "Sleepwalker, Late for Work",
+          "Sleepwalker, Long Lost",
           "Sleepwalking Wakened"
         ]
       },
@@ -26769,7 +26774,6 @@
           "Gaffer Thorne",
           "Hush-Boy Wrecker",
           "Southsea Swabbie",
-          "The Angler, Who'll Tell You",
           "Wrackline Bosun"
         ]
       },
@@ -27740,8 +27744,7 @@
         "worn_by": [
           "Breach Hulk",
           "Gnashmother",
-          "The Breach-Gnawer",
-          "The Mouse She Dreams About"
+          "The Breach-Gnawer"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -27783,6 +27786,7 @@
         "sprite": "assets/creatures/ps_boss_lamplighter.png",
         "worn_by": [
           "The Lamplighter",
+          "The Lamplighter Who Went Down",
           "The Undertaker Below"
         ]
       },
@@ -28179,7 +28183,7 @@
         "sprite": "assets/creatures/ps_woolly_mammoth.png",
         "worn_by": [
           "Thawed Woolly Mammoth",
-          "What They Had Instead of a Pony",
+          "The Pony That Got Too Big",
           "Woolly Mammoth"
         ]
       },
@@ -28964,7 +28968,7 @@
           "Grave Rat",
           "Grotto Rat",
           "Mouse of the House",
-          "Mouse, Only Dreamed",
+          "Nest of Pinkies",
           "Plagued Rat",
           "Queen Thistlewing",
           "Sand Skitterling",
@@ -28972,6 +28976,7 @@
           "Sinkhole Burrower",
           "Slime-Fed Rat",
           "Tunnel Rat",
+          "Wall Rat",
           "Yard Rat"
         ]
       },
@@ -28997,12 +29002,15 @@
           "Gorged Larva",
           "Grandfather Rat",
           "Hulk Rat",
+          "Lame Old Rat",
           "Marsh Skimmer",
           "Mouse With a List",
           "Old Mudfather",
           "Pen-Chewer",
+          "Plague-Eyed Rat",
           "Storm Petrel Swarm",
           "The Pick-Mother",
+          "The Rat She Never Caught",
           "Trench Rat"
         ]
       },
@@ -29197,7 +29205,7 @@
         "worn_by": [
           "Boom That Came Back",
           "Hollow Echo",
-          "Purr That's Got Loose",
+          "The Echo, Which Won't Stop",
           "The Other You",
           "What Kept the Names",
           "Whisper Through the Gap"
@@ -29859,6 +29867,7 @@
         "sprite": "assets/creatures/rl_hollowmother.png",
         "worn_by": [
           "Hollowmother",
+          "The Last Dog He Had",
           "The Thirteenth Guest"
         ]
       },
@@ -31550,6 +31559,7 @@
           "Blood-Red Dust",
           "Breaks Dust Devil",
           "Dust That Coughs",
+          "Dust Where Water Was",
           "Flash-Flood Dust Devil",
           "Heap Dust Devil",
           "Salt Devil",
@@ -31877,7 +31887,6 @@
         "sprite": "assets/creatures/sc_saw_construct.png",
         "worn_by": [
           "Abandoned Saw Construct",
-          "Egg-Slice, Swinging",
           "The Franking Machine"
         ]
       },
@@ -32349,7 +32358,6 @@
           "Clockwork Sentry",
           "Gaunt the Scarecrow-King",
           "Hollow Scarecrow",
-          "Left-Behind Mackintosh",
           "Old Bramley",
           "Old Marris",
           "Orchard Scarecrow",
@@ -33360,7 +33368,7 @@
         "worn_by": [
           "Hum-Drunk Murloc",
           "Pearlthief Murloc",
-          "Small Fry"
+          "Wreck-Picker Murloc"
         ]
       },
       "icon_id": "col_charm_murloc",
@@ -34153,9 +34161,9 @@
           "Deviate Adder",
           "Greenwater Adder",
           "Hetaera",
-          "Lace Adder",
           "Molten Serpent",
-          "Moor Adder"
+          "Moor Adder",
+          "Rope Adder"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -34273,8 +34281,8 @@
         "form_name": "Coal Thief Firestarter",
         "sprite": "assets/creatures/sf_coal_firestarter.png",
         "worn_by": [
-          "Coal Thief Firestarter",
-          "Scald That Got Out"
+          "Coal Out of the Grate",
+          "Coal Thief Firestarter"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -34563,6 +34571,7 @@
         "sprite": "assets/creatures/sf_snowdrift_lynx.png",
         "worn_by": [
           "Snowdrift Lynx",
+          "The Wildcat in the Wall",
           "Thin Winter Lynx"
         ]
       },
@@ -35268,21 +35277,19 @@
     },
     {
       "id": "form_sk_cloud_sheep",
-      "name": "Charm of the Bit of Fluff With Opinions",
+      "name": "Charm of the Cloud Sheep, Shrinking",
       "kind": "form",
-      "price": 330000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Bit of Fluff With Opinions.",
+      "price": 1430000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Cloud Sheep, Shrinking.",
       "effect": {
         "form_id": "form_sk_cloud_sheep",
-        "form_name": "Bit of Fluff With Opinions",
+        "form_name": "Cloud Sheep, Shrinking",
         "sprite": "assets/creatures/sk_cloud_sheep.png",
         "worn_by": [
-          "Bit of Fluff With Opinions",
           "Cloud Sheep, Shrinking",
           "Cloudfleece Ram",
-          "Sheep, Already Counted",
-          "The Thousandth Sheep"
+          "Ram That Isn't Real"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -35513,8 +35520,7 @@
           "Pale Stag",
           "Sunhorn Stag",
           "Sunlit Stag",
-          "The Grey Hart",
-          "Your Luck, Running Out"
+          "The Grey Hart"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -35558,7 +35564,7 @@
         "worn_by": [
           "Hollow Storm",
           "The Hollow Storm",
-          "The Storm They Filed Away",
+          "The Storm They Locked Up",
           "The Unmade",
           "The Unmoored",
           "Thunder, Filed"
@@ -35816,10 +35822,10 @@
         "sprite": "assets/creatures/sk_sky_moth.png",
         "worn_by": [
           "Cliffside Moth",
+          "Drowse-Moth",
           "Gilded Moth",
           "Glasswing Moth",
           "Greyfall Moth",
-          "Pillow Moth",
           "Stamp-Moth",
           "Star Moth"
         ]
@@ -37328,10 +37334,10 @@
         "sprite": "assets/creatures/st_bark_beetle.png",
         "worn_by": [
           "Bark Beetle",
-          "Beetle in the Dew",
+          "Beetle With No Eyes",
+          "Cat Flea",
           "Cinder Beetle",
           "Coal-Mire Crawler",
-          "Flea, On the Hop",
           "Heartrot Borer",
           "Heartrot Grub",
           "Old Weevil, Who's Nearly Through"
@@ -37383,8 +37389,7 @@
           "Gnawheart",
           "Grandmother Mite",
           "Heartrot Drone",
-          "The Flea Who Runs the Place",
-          "The Ladybird, Counting Them",
+          "The Old Flea",
           "The Thousand-Leg"
         ]
       },
@@ -37735,7 +37740,6 @@
           "Crumb, Getting Ideas",
           "Pumice Golem",
           "Pumice Shard",
-          "Sugar Lump, Damp",
           "Waking Earthen"
         ]
       },
@@ -37866,7 +37870,6 @@
           "Scaldling",
           "Scaldwater Elemental",
           "Steam Spirit",
-          "The Whistle, Building Up to It",
           "Vent Steamling"
         ]
       },
@@ -38814,10 +38817,9 @@
         "sprite": "assets/creatures/swamp_mosquito_swarm.png",
         "worn_by": [
           "Bayou Mosquito Swarm",
-          "Bees, Extremely Busy",
           "Cellar Fly",
+          "Dry-Mouthed Locust",
           "Fen Mosquito Swarm",
-          "Fly in the Cup",
           "Lantern Midges"
         ]
       },
@@ -39830,7 +39832,6 @@
         "form_name": "Sprouted Seedling",
         "sprite": "assets/creatures/tf_sprouted_seedling.png",
         "worn_by": [
-          "Seed That Wants to Go",
           "Sprouted Seedling"
         ]
       },
@@ -39890,7 +39891,8 @@
         "sprite": "assets/creatures/tf_upturned_root.png",
         "worn_by": [
           "Root in the Floorboards",
-          "Upturned Root"
+          "Upturned Root",
+          "What's Come Up Under the House"
         ]
       },
       "icon_id": "col_charm_plant",
@@ -41286,6 +41288,7 @@
           "Hollow Stalker",
           "Lampless Stalker",
           "The One That Listens",
+          "What Was Calling Like a Calf",
           "Whitescald"
         ]
       },
@@ -41817,7 +41820,7 @@
         "sprite": "assets/creatures/um_old_mother_thistle.png",
         "worn_by": [
           "Old Mother Thistle",
-          "The Burr She Can't Reach"
+          "The Burr in Her Side"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -42355,7 +42358,6 @@
         "worn_by": [
           "Dreamrot Lasher",
           "Lily Strangler",
-          "Thread, Coming Loose",
           "Withervine Choker"
         ]
       },
@@ -42400,6 +42402,7 @@
           "Bit of the Dark",
           "Blade-Bound Voidwalker",
           "Corrupted Void Construct",
+          "Hand Out of the Dark",
           "Scrap of Shadow",
           "The Shadow of the Forge",
           "Voidwalker Minion",
@@ -42472,6 +42475,7 @@
           "Bonepicker Vulture",
           "Boneyard Vulture",
           "Butte Vulture",
+          "Buzzard That Waited",
           "Carrion Bird",
           "Cliff Lammergeier",
           "Gorge Buzzard",
@@ -44082,8 +44086,7 @@
           "Glimmerwing Moth",
           "Lamp-Drunk Moth",
           "Leafwing Moth",
-          "Lichenwing Moth",
-          "Woolly Moth, Very Full"
+          "Lichenwing Moth"
         ]
       },
       "icon_id": "col_charm_bird",

@@ -282,9 +282,9 @@ TWISTS = {
     "Thane Morrun the Unmade": _absorb("Pours Himself On You", school="fire", first=5),
     "The Mason Who Stayed": _slow("Mortar in Your Mouth", dispel="disease", first=5),
     # ---------------------------------------------------------------- the Drover's Boot
-    "Cobb, Who Lives in the Toe": _row("Upsets the Box of Tacks", first=5),
-    "The Stone in the Shoe": _hold("Right Under Your Heel", first=5),
-    "The Tongue, Which Won't Stop": _slow("Loses You Halfway Through", dispel="curse", first=5),
+    "Cobb, Who's Mending the Harness": _row("Upsets the Box of Tacks", first=5),
+    "The Stone From His Boot": _hold("Right Under Your Heel", first=5),
+    "The Echo, Which Won't Stop": _slow("Loses You Halfway Through", dispel="curse", first=5),
     "The Long Shadow, Getting Up": _row("Falls Across Everybody", school="shadow", first=5),
     "The Road, Which Goes On": _drain("Takes It Out of You", first=5),
     # ---------------------------------------------------------------- the Scarlet Armory
@@ -348,7 +348,7 @@ TWISTS = {
     # ---------------------------------------------------------------- the Office of Tomorrow's Weather
     "Scattered Showers": _doom("Outlook Poor", dispel="magic", school="frost", first=5),
     "The Cold Front": _stack("Chapped", school="frost", dispel="magic", first=4),
-    "The Man Who Said It Wouldn't Rain": _row("Sweeps the Map Off the Table", first=5),
+    "The Forecaster, Who's Never Wrong": _row("Sweeps the Map Off the Table", first=5),
     "Director Fayre, Who Only Does Fine": _slow("Drowsy Afternoon", dispel="magic", school="holy", first=6),
     "Red Sky in the Morning": _drain("Dries You Out", school="fire", first=5),
     # ---------------------------------------------------------------- the Clutch
@@ -399,16 +399,16 @@ TWISTS = {
     "The First Drop": _slow("Straight Down Your Neck", dispel="magic", school="frost", first=5),
     "Old Mother Tarn, Who Wants It Back": _doom("It Was Hers First", dispel="curse", school="frost", first=6),
     # ---------------------------------------------------------------- the Sleeping Cat
-    "The Flea Who Runs the Place": _spread("Has Everybody Scratching", dispel="disease", school="nature", first=4),
+    "The Old Flea": _spread("Has Everybody Scratching", dispel="disease", school="nature", first=4),
     "The Bell She Lost": _slow("Ringing in Your Ears", dispel="magic", school="arcane", first=5),
-    "The Burr She Can't Reach": _stack("Barbs Under the Skin", school="nature", first=4),
-    "The Mouse She Dreams About": _steal("Was Never There", first=5),
+    "The Burr in Her Side": _stack("Barbs Under the Skin", school="nature", first=4),
+    "The Rat She Never Caught": _steal("Was Never There", first=5),
     # ---------------------------------------------------------------- the Dandelion
-    "What They Had Instead of a Pony": _hold("Sits on Your Lap", first=5),
+    "The Pony That Got Too Big": _hold("Sits on Your Lap", first=5),
     "The Small Print": _vuln("Void Where Prohibited", first=4),
     "The Wish to Be Left Alone": _reflect("Isn't Listening", first=5),
     "The Wish With No Penny": _slow("Been Waiting a Long Time", dispel="magic", school="arcane", first=5),
-    "The Breath That Blew It": _row("Breathes Back In", school="nature", first=5),
+    "The Last Breath Somebody Wished On": _row("Breathes Back In", school="nature", first=5),
     # ---------------------------------------------------------------- the Big One
     "The Shark at the Very Front": _remove("Has You by the Foot", school="physical", first=5),
     "Captain Tull, One Arm Up": _doom("Struck Off the List", dispel="magic", school="shadow", first=5),

@@ -7,8 +7,8 @@ H, C, HR, B, BL, BF = "humanoid_warrior", "humanoid_caster", "humanoid_rogue", "
 UW, UC = "undead_warrior", "undead_caster"
 SOCK, HELM, ANCHOR, GRAPE, MOON, PICK, FOURTH, VIGIL = W.FLOORS
 BOSSES = {
-    "The Needle, Who Gave Up": (B, "cs_plumb_line_wisp", None, "physical", ("In", "Out", "Round the Back", "Straight Through Your Thumb", "Pulls It Tight", "Bites the Thread Off", "It'll Only Go Again"), True, 2.8),
-    "The Smell, All Grown Up": (B, "mar_noxxion_spawn", None, "physical", ("Hits You at the Door", "Gets Into Your Hair", "Nine Hundred Miles of It", "Has Its Own Opinions", "Lifts You Off the Floor", "Stays in the Room", "You've Stopped Noticing, and That's Worse"), True, 3.2),
+    "The Last Dog He Had": (B, "rl_hollowmother", None, "physical", ('Bites', 'Shakes You', 'Stands in the Way', 'Drags You Back by the Coat', 'Howls for the Others', "Doesn't Know You", 'She Told Him Not To'), True, 2.8),
+    "What Was Calling Like a Calf": (B, "ug_lampless_stalker", None, "physical", ('Long Hand', 'Longer Hand', 'Sounds Like Your Mother', 'Pulls You Under the Ledge', 'Opens Up', 'Holds Quite Still', "It's Behind You Now"), True, 3.2),
     "The Squire of the Vault": (H, "ad_crusader", None, "physical", ("Pommel to the Jaw", "Buckles You In", "Tightens a Strap", "Tightens It Again", "Measures Your Shoulders", "Won't Meet Your Eye", "He's Dressed All Eleven of Them"), True, 2.8),
     "The Armor That Wears Them": (UW, "champion_plate", None, "physical", ("Mailed Fist", "Salutes You", "Nobody's Sword Arm", "Comes Down Off Its Stand", "Turns to Look, Slowly", "All of Its Weight", "There's Always Room in There"), True, 3.2),
     "The Shipwright Who Struck Her Off": (H, "dh_warden_isilien", None, "physical", ("Adze", "Knocks Out a Chock", "Mallet to the Knee", "Measures Twice", "Puts His Name to It", "Drives the Wedge", "He Drew Every Line of Her"), True, 2.8),
@@ -25,9 +25,9 @@ BOSSES = {
     "The Light They Left On": (B, "cv_boss_lanterns", None, "physical", ("Leans Toward You", "Hot Wax", "Asks if You're Him", "Burns Up Tall", "Fills the Window", "Everything It's Got Left", "Somebody Said They'd Be Home"), True, 3.2),
 }
 TRASH_ROWS = {
-    W.TR: (B, "vine_strangler_2", (SOCK,), "Whips Loose", "physical", "Unravels You", "bleed"),
-    W.LI: (B, "cs_blight_grub", (SOCK,), "Soft Punch", "physical", "Up Your Nose", "stun"),
-    W.WM: (BF, "wt_leafwing_moth", (SOCK,), "Flaps in Your Mouth", "nature", "Lays Something in Your Collar", "dot"),
+    W.TR: (BF, "vulture_2", (SOCK,), "Drops Out of the Sky", "physical", "Opens You Up", "bleed"),
+    W.LI: (BF, "fe_longtooth_wolf", (SOCK,), "Snaps", "physical", "Has You by the Leg", "stun"),
+    W.WM: (BF, "fe_hyena", (SOCK,), "Crushes It", "nature", "Dirty Bite", "dot"),
     W.GA: (B, "fb_obj_hand", (HELM,), "Crushes Your Wrist", "physical", "Won't Let Go of Your Ankle", "stun"),
     W.RU: (B, "fw_toxic_ooze", (HELM,), "Flakes", "nature", "Gets Into the Joints", "debuff"),
     W.ST: (UW, "scarlet_crusader", (HELM,), "Butts You", "physical", "Calls You by Your Rank", "buff"),
@@ -52,8 +52,8 @@ TRASH_ROWS = {
 }
 A, P = "armor", "weapon"
 LOOT = {
-    "The Needle, Who Gave Up": [("Darning Needle, Full Size", "main_hand", P, "polearm", "strength_haste"), ("Thimble for Somebody Else's Thumb", "head", A, "plate", "bulwark"), ("Mended Elbow Wraps", "wrist", A, "cloth", "spirit_healer"), ("Eye of the Needle", "ring", A, None, "agility")],
-    "The Smell, All Grown Up": [("Clothes-Peg of the Brave", "off_hand", P, "tome", "nature"), ("Boots That Walk by Themselves", "feet", A, "leather", "skirmisher"), ("Ninth-Day Wrappings", "chest", A, "mail", "storm"), ("Cheese-Rind Pauldrons", "shoulder", A, "plate", "warden")],
+    "The Last Dog He Had": [("Goad With a Bite in the Handle", "main_hand", P, "polearm", "strength_haste"), ("Collar of a Very Big Dog", "head", A, "plate", "bulwark"), ("Wraps of the Night Watch", "wrist", A, "cloth", "spirit_healer"), ("Ring Off the Lead Rope", "ring", A, None, "agility")],
+    "What Was Calling Like a Calf": [("Charm Against Voices", "off_hand", P, "tome", "nature"), ("Boots He Ran In", "feet", A, "leather", "skirmisher"), ("Wrappings From the Boneyard", "chest", A, "mail", "storm"), ("Pauldrons of the Blind Canyon", "shoulder", A, "plate", "warden")],
     "The Squire of the Vault": [("Girdle of Eleven Buckles", "back", A, None, "strength_hit"), ("Buffed Greaves of the Second Best", "legs", A, "plate", "crusader"), ("Reliquary Oil", "off_hand", P, "tome", "holy"), ("Squire's Rolled Sleeves", "hands", A, "leather", "healer")],
     "The Armor That Wears Them": [("Breastplate With Nobody In It", "chest", A, "plate", "tank"), ("Sword It Held for Him", "main_hand", P, "sword_2h", "crusader_crit"), ("Coif of the Next in Line", "head", A, "mail", "mail_caster"), ("Buckle on the Last Hole", "waist", A, "leather", "bear")],
     "The Shipwright Who Struck Her Off": [("Shipwright's Gloves", "hands", A, "mail", "hunter_precise"), ("Marlinspike of the Fourth Slip", "main_hand", P, "dagger", "rogue_crit"), ("Leggings Stiff With Pitch", "legs", A, "leather", "agility"), ("Order to Strike Her Off", "neck", A, None, "healer")],
@@ -70,7 +70,7 @@ LOOT = {
     "The Light They Left On": [("Wick of the Last Candle", "main_hand", P, "sword_1h", "warblade"), ("Blanket Off the Empty Chair", "back", A, None, "healer"), ("Lamplit Crown", "head", A, "plate", "crusader"), ("Warm-Windowed Wristguards", "wrist", A, "mail", "hunter")],
 }
 TRINKETS = {
-    "The Smell, All Grown Up": ("Something He'd Left in There", "s_big", "You open the tin, and you shut the tin, and it's too late.",
+    "What Was Calling Like a Calf": ("Calf's Bell", "s_big", "There's never been a calf. It rings all the same.",
                                 pct("on_weapon_swing", 12, 5, "my5_smell", "Clears the Room", 4, {"attack_power": 160, "haste": 50}, "Your attacks have a 12% chance to clear some space: 160 Attack Power and 5% more haste for 4 turns. Can't happen again for 5 turns.")),
     "The Armor That Wears Them": ("Visor, Shut", "t_block", "You can hear breathing in it, if you hold it to your ear.",
                                       pct("on_damage_taken", 12, 5, "my5_visor", "Nobody Home", 4, {"armor_pct": 14}, "When you're struck you have a 12% chance to step inside it: 14% more armour for 4 turns. Can't happen again for 5 turns.")),
@@ -88,7 +88,7 @@ TRINKETS = {
                                pct("on_crit", 16, 4, "my5_stub", "Burns Up Tall", 3, {"spell_power": 152}, "Your critical strikes have a 16% chance to burn up tall: 152 Spell Power for 3 turns. Can't happen again for 4 turns.")),
 }
 LORE = {
-    SOCK: "He'd got both of them off by the time that he heard the calf. One of them went with him, on the wrong foot. The other one's in here, rolled up in the top of the boot, and it's nine hundred miles since anybody washed it.",
+    SOCK: "He'd heard a calf in trouble, and he went after it with a rope over his shoulder. He'd counted them that night, and he knew that they were all there. He went anyway. It'd got the sound exactly right. There are a good many other tracks going into this canyon, and some of them are two days old.",
     HELM: "The Crusade keeps the armor of its saints down here. It's the one suit, as it happens. It's been worn by eleven commanders, and every one of them won everything that he was sent to, and not one of them was ever himself again. They've put up a stand for each man. The suit moves along.",
     ANCHOR: "She was the finest thing that the Yards ever drew. She was built to go further out than anybody had been, and she was a day off launching when the war came. The Admiralty wanted plate, and it wanted guns, and it struck her off the list. They took her crew. Nobody had the heart to break her up, so they built a wall across the end of the slip.",
     GRAPE: "The satyrs of the Wicked Grotto have a wine that they make themselves, and they give a cup of it to anybody who'll take one. You tell it things. You can't help it. They put what's left back in the cask when you've gone, with everything that you said. They've ruined a good many people with what's down here.",
@@ -98,8 +98,8 @@ LORE = {
     VIGIL: "He'd gone out of the gate on the last night, to fetch the ones who were still on the road. They sat up for him. There was a hundred of them on the first night, and it was fifty on the second. There was somebody in one of these chairs every night for eleven years. Nobody's ever told the light that he isn't coming.",
 }
 BOSS_LORE = {
-    "The Needle, Who Gave Up": "It's mended that heel four hundred times. It got halfway through the four hundred and first, and it looked at it, and it stopped. It's been stuck there ever since, and it's got quite sharp about it.",
-    "The Smell, All Grown Up": "It was only little when he took his boot off. It's had the place to itself. It's been through school, more or less, and it's got views, and it'd like to see something of the world.",
+    "The Last Dog He Had": "She was the only one who wouldn't go in. She lay down at the narrow part, and she put her ears back, and she's been there ever since, keeping people out. She's only got the one way left of doing it.",
+    "What Was Calling Like a Calf": "It can do a calf, and it can do a child. It can do somebody that you used to know, and it takes that from you while you're coming up the canyon. It'd never had a giant before. It was full for a hundred years, and now it isn't.",
     "The Squire of the Vault": "He's dressed all eleven of them. He did up the straps, and he saw their faces when the visor came down, and he stopped asking them how it felt. He's got it ready. He's always got it ready. He's so very sorry, and he thinks that you're about the right size.",
     "The Armor That Wears Them": "It's never lost a fight, and it's never had the same man in it twice. It lets them do the walking about. It's very comfortable, and it's always so sorry when it's got to find another one.",
     "The Shipwright Who Struck Her Off": "He'd drawn every line of her himself, and they gave him the paper to sign. He signed it. He's come back every night since then to knock the chocks out, and every morning they're in again. He puts them in himself. He can't stand to see her go, and he can't stand to see her stay.",

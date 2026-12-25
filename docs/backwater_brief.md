@@ -14,7 +14,7 @@ Built 24 Dec 2026, the way `docs/underbed_brief.md` lays out. Homebrew, in the h
 | Shared sheet | `tools/backwater_kit.py`; maps `tools/handbuilt_home_backwater.py`, `handbuilt_home_headwaters.py`; the deeps in `handbuilt_home_backwater_deeps.py` |
 | Ways in | A toll gate in Silverpine South, and a log gate in Western Hillsbrad |
 | Town | Millward, and a camp at Cup's Rest |
-| Dungeon | The First Cup, 22-24: a painted jug, and you're in it. Mags Rustbucket, the Shoal, Captain Oakes, Old Mother Tarn, and on heroic the First Drop |
+| Dungeon | The First Spring, 22-24: a painted jug, and you're in it. Mags Rustbucket, the Shoal, Captain Oakes, Old Mother Tarn, and on heroic the First Drop |
 | Caves | The Old Mouth, 18-20, the shape of a crab (the Landlord of the Low Tide). The Pump House, 21-23 (the Convenience) |
 | Quests | 39, and 22 of them have something to kill or gather in them. Chains go out to Tarren Mill, the Sepulcher and Purgation Shore |
 | Storied items | 24 |

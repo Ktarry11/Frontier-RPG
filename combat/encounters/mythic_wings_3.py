@@ -54,7 +54,7 @@ class TheFirstHusband(LastOne):
 # ================================================================ THE HICCUP
 @boss("The Geyser Under the Ridge")
 class OldReliable(WingBoss):
-    MECHS = [_soak("All Sixty Thousand Years", school="frost"), _stack("Steamed Up", school="frost"), _absorb("Under Pressure", school="frost", first=5), _race("About to Go")]
+    MECHS = [_soak("All Sixty Thousand Years", school="frost"), _stack("Cold From Underneath", school="frost"), _absorb("Under Pressure", school="frost", first=5), _race("About to Go")]
 
 
 @boss("The Next Eruption")

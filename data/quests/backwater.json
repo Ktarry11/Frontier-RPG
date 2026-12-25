@@ -1195,28 +1195,28 @@
       "zone": "headwaters",
       "level_min": 21,
       "level_max": 24,
-      "description": "There's a way in under Tarn's Head, behind the fall. I went in as far as I dared. It's a jug. I'm quite serious, it's got a handle. It's got everything in it that the sea ever lost, and there's a goblin in a diving suit who's going through it with a sack. She was sent to find out what's wrong with the river, and I think that she knows, and I think that she's not going to tell anybody until she's finished. Past her it's all fish. There's one shoal in there that must be ten thousand strong, and it's stopped being a lot of fish. It's started being one thing. You won't get through to the neck with that in the way.",
+      "description": "There's a way in under Tarn's Head, behind the fall. I went in as far as I dared. It's a temple. I'm quite serious, it's got pillars. It's got everything in it that the sea ever lost, and there's a goblin in a diving suit who's going through it with a sack. She was sent to find out what's wrong with the river, and I think that she knows, and I think that she's not going to tell anybody until she's finished. Past her it's all fish. There's one shoal in there that must be ten thousand strong, and it's stopped being a lot of fish. It's started being one thing. You won't get past the font with that in the way.",
       "objectives": [
         {
           "type": "kill_boss",
           "target": "Mags Rustbucket, in the Big Suit",
           "count": 1,
-          "zone": "first_cup"
+          "zone": "first_spring"
         },
         {
           "type": "kill_boss",
           "target": "The Shoal, All Together",
           "count": 1,
-          "zone": "first_cup"
+          "zone": "first_spring"
         },
         {
           "type": "kill",
           "target": "Hill Herring",
           "count": 6,
-          "zone": "first_cup"
+          "zone": "first_spring"
         }
       ],
-      "accept_text": "Don't scuff the blue bits, if you can help it. Somebody painted those.",
+      "accept_text": "Don't chip the blue tiles, if you can help it. Somebody laid those.",
       "turn_in_text": "I've got her report. It says 'Still Looking', and it's got a list of prices on the back.\n\nI felt bad about the fish. They only stuck together because they were frightened. There's a lady by the ship on the east side who'd like a word before you go any further. She's got a friend in there.",
       "next_quest_id": "bkw_eyes_shut_q",
       "requires_quests": [
@@ -1226,7 +1226,7 @@
       "reward_gold": 7280,
       "unique_item_defs": [
         {
-          "name": "Jug-Diver's Handguards",
+          "name": "Font-Diver's Handguards",
           "slot": "hands",
           "item_level": 26,
           "rarity": "rare",
@@ -1244,10 +1244,10 @@
           "required_level": 21,
           "sell_price": 2100,
           "identity": "strength",
-          "icon_id": "gear_inv_gauntlets_26"
+          "icon_id": "gear_inv_gauntlets_12"
         },
         {
-          "name": "Jug-Diver's Knife",
+          "name": "Font-Diver's Knife",
           "slot": "main_hand",
           "item_level": 26,
           "rarity": "rare",
@@ -1255,24 +1255,24 @@
           "weapon_type": "dagger",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5
+            "agility": 6,
+            "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 13,
-            "crit_chance_physical": 5
+            "attack_power": 15
           },
           "armor_value": 0,
           "required_level": 21,
           "sell_price": 3069,
-          "identity": "rogue_crit",
-          "icon_id": "gear_inv_weapon_shortblade_07",
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_09",
           "weapon_damage_min": 50,
           "weapon_damage_max": 68,
           "attack_speed": 1.8,
           "block_value": 0
         },
         {
-          "name": "Jug-Diver's Robe",
+          "name": "Font-Diver's Robe",
           "slot": "chest",
           "item_level": 26,
           "rarity": "rare",
@@ -1280,16 +1280,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "spirit": 6,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 20
+            "healing_power": 17
           },
           "armor_value": 42,
           "required_level": 21,
           "sell_price": 3230,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_shirt_10"
         }
       ],
@@ -1392,17 +1392,17 @@
       "zone": "headwaters",
       "level_min": 22,
       "level_max": 24,
-      "description": "The captain's round by the handle, where it's steep. That'd suit him, it's like a deck in a gale. He'll draw on you, because you're coming up the side without permission, and I'd let him. He's been waiting a year for something to happen to him. His men are with him, the ones that I'd have trusted with anything, and they'll go where he goes. They always did. I'll be right behind you. I'll wait until he's down on one knee, and then I'm going to go and do my job.",
+      "description": "The captain's round on the east side, where the pillars have come down. The floor's all on a slant. That'd suit him, it's like a deck in a gale. He'll draw on you, because you're coming up the side without permission, and I'd let him. He's been waiting a year for something to happen to him. His men are with him, the ones that I'd have trusted with anything, and they'll go where he goes. They always did. I'll be right behind you. I'll wait until he's down on one knee, and then I'm going to go and do my job.",
       "objectives": [
         {
           "type": "kill_boss",
           "target": "Captain Oakes, Still Going Down",
           "count": 1,
-          "zone": "first_cup"
+          "zone": "first_spring"
         }
       ],
       "accept_text": "If he salutes, then salute him back. I'd take it as a kindness.",
-      "turn_in_text": "He opened his eyes. He looked at me, and he looked at the painted wall, and he said, 'Voss, are we in a jug?'\n\nI said that we were, and then I said it, the way it's written, and I didn't get a word wrong. He thought about it for a bit, and he gave me the ship. And he sat down, and he let go of all of it, and then it was only a coat.\n\nI've got the ship. I'm going to see about some oxen.",
+      "turn_in_text": "He opened his eyes. He looked at me, and he looked at the pillars, and he said, 'Voss, are we in a church?'\n\nI said that we were, and then I said it, the way it's written, and I didn't get a word wrong. He thought about it for a bit, and he gave me the ship. And he sat down, and he let go of all of it, and then it was only a coat.\n\nI've got the ship. I'm going to see about some oxen.",
       "next_quest_id": "bkw_old_mother_tarn",
       "requires_quests": [
         "bkw_eyes_shut_q"
@@ -1483,13 +1483,13 @@
       "zone": "headwaters",
       "level_min": 22,
       "level_max": 24,
-      "description": "There's only her left. You'd think I'd know what to tell you, wouldn't you? I've got her in my name. My grandmother used to talk to her while she swept. She said that Tarn never asked for anything, and that you wanted to watch people like that, because one day they'd stop. She's called in every drop that she ever gave. The whole sea came with it. She can't hold that. She'll split this hill, and it'll all go down at once, and there's a town at the bottom. You'll have to make her let go. She won't hear anybody until she does. Go up to the lip, and don't be kind too early.",
+      "description": "There's only her left. You'd think I'd know what to tell you, wouldn't you? I've got her in my name. My grandmother used to talk to her while she swept. She said that Tarn never asked for anything, and that you wanted to watch people like that, because one day they'd stop. She's called in every drop that she ever gave. The whole sea came with it. She can't hold that. She'll split this hill, and it'll all go down at once, and there's a town at the bottom. You'll have to make her let go. She won't hear anybody until she does. Go up to the top step, and don't be kind too early.",
       "objectives": [
         {
           "type": "kill_boss",
           "target": "Old Mother Tarn, Who Wants It Back",
           "count": 1,
-          "zone": "first_cup"
+          "zone": "first_spring"
         }
       ],
       "accept_text": "Come back and tell me what she looks like. We've only ever had the one side of the conversation.",

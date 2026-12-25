@@ -22,6 +22,12 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (eight dungeons and their wings)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Eight homebrew dungeons were drawn as things: a boot, a cat, a dandelion clock, an ear, an egg, a sun with a cloud, a child's drawing of a house, a jug. Their mythic wings were a sock, a ball of wool, a clover, a fish hook, a fried egg, an umbrella, a kettle and a drip | A giant's camp, the den behind his chimney, a hall of lamps, the inside of the wave, a woven nest, a weather house, a farmhouse in the arms of a tree and a drowned temple, each with a wing that belongs to it. The Waking Side and Late Returns were redrawn too (`docs/place_standard.md`) | qa_mythic |
+
 ## 25 Dec 2026 (fourteen more)
 
 | What was wrong | What fixed it | Guard |

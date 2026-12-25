@@ -2,8 +2,8 @@
 Hand-built: the Wishing Well's dungeon and its two caves (docs/wishing_well_brief.md, 25 Dec 2026).
 
 THE DANDELION (176x184), level 23-25. It's a dandelion clock. Somebody blew on it once, and wished, and there's one seed left.
-    The Root (the way in)     The Stem  1 What They Had Instead of a Pony     The Leaf     The Seed Head, all round     2 The Genie's Small Print  (west)    3 The Wish to Be Left Alone (east)     The Middle  4 The Wish With No Penny
-    The Last Seed (heroic only)  The Breath That Blew It
+    The Root (the way in)     The Stem  1 The Pony That Got Too Big     The Leaf     The Seed Head, all round     2 The Genie's Small Print  (west)    3 The Wish to Be Left Alone (east)     The Middle  4 The Wish With No Penny
+    The Last Seed (heroic only)  The Last Breath Somebody Wished On
 THE BUCKET (112x112), level 20-22 ....... a bucket, with its handle up and the rope still on
 THE BIRTHDAY (132x116), level 22-24 ..... a birthday cake, with five candles, and one of them's still lit
 
@@ -16,7 +16,7 @@ from tools.cave_kit import CaveKit, lobes, poly, rect, room
 from tools.handbuilt_mythic_wings import each
 from tools.handbuilt_mythic_wings_4 import _arc
 
-DANDY, BUCKET, CAKE = "The Dandelion", "The Bucket", "The Birthday"
+DANDY, BUCKET, CAKE = "The Unanswered", "The Bucket", "The Birthday"
 FLOORS = (DANDY, BUCKET, CAKE)
 PENNY, STAR = "The Penny", "The Falling Star"
 REGION = {DANDY: STAR, BUCKET: PENNY, CAKE: STAR}
@@ -26,7 +26,7 @@ START = {DANDY: (88, 175), BUCKET: (56, 103), CAKE: (66, 107)}
 OUTSIDE = {DANDY: (72, 96), BUCKET: (176, 66), CAKE: (204, 104)}
 FAST = (88, 76)
 DESC = {
-    DANDY: "It's a dandelion clock, and you're about as big as a greenfly. It's white, and it's soft, and it goes up a long way. There's somebody's breath still in here. It's warm, and it smells of apples.",
+    DANDY: "It's a round stone hall, and it's very quiet, and it's full of lamps. There's one for every wish that couldn't be granted. Some of them have gone out. Somebody's written on a card for each of them, and they've all got the same word on, and it's 'Sorry'.",
     BUCKET: "It's the bucket. It's wood, and there's a hoop round it, and it's hanging a little bit to the one side. Somebody's left it a third full. There's a pair of eyes in the water, and they're looking at you as if you might be royalty.",
     CAKE: "It's icing. It's up to your ankles. There are five candles, each of them as tall as a church, and four of them have been blown out. There's writing on it, in blue, and it says 'Happy Birth', and then it runs out of cake.",
 }
@@ -45,12 +45,13 @@ _puff = {f"_f{d}": room(lobes((round(88 + 58 * math.cos(math.radians(d))), round
 PLANS = {}
 PLANS[DANDY] = dict(
     seed=3801,
-    rooms={"The Root": room(lobes((88, 168, 14, 10)), "leaf", edge=_FL), "The Stem": room(rect(79, 122, 97, 164, 4), "stem", **_bare), "The Leaf": room(poly((92, 154), (112, 146), (120, 136), (134, 136), (140, 124), (150, 126), (158, 112), (152, 134), (140, 146), (118, 158), (94, 162)), "leaf", edge=_FL),
-           "The Middle": room(lobes((88, 70, 17, 16)), "down", edge=[]), **_puff},
-    links=[([(88, 168), (88, 180)], 13, "stem"), ([(88, 128), (88, 118)], 11, "stem"), (_arc(88, 70, 45, 42, 0, 360, 60), 11, "fluff"), *[(_ray(d, 45, 58), 7, "stem") for d in _RAYS], (_ray(270, 14, 42), 9, "stem")],
-    pools=[], floors={"stem": (FE + "fe_moss", .95), "leaf": (CS + "cs_emerald_moss", .8), "fluff": (CL + "cl_snow_wind", .92), "down": (SK + "sk_cloud_gold", .95)}, walls={"wall": (FE + "fe_moss_stones", .3)}, glows=[("down", (255, 240, 190), 6.0, .3), ("fluff", (250, 252, 255), 3.0, .16)],
-    bosses=[(88, 138, "What They Had Instead of a Pony"), (43, 74, "The Small Print"), (133, 74, "The Wish to Be Left Alone"), (88, 68, "The Wish With No Penny"), (30, 70, "The Breath That Blew It")], final="The Wish With No Penny",
-    dressing=[*each(3, ("mg_star_flowers", 82, 150), ("mg_star_flowers", 94, 128))], bits=[], chests=[(154, 120), (146, 70), (88, 16)],
+    rooms={"The Porch": room(rect(74, 162, 102, 178, 2), "stone", edge=[]), "The Stable They Made for Him": room(poly((60, 122), (114, 122), (122, 134), (114, 150), (62, 150), (54, 136)), "straw", edge=[]), "The Terms": room(rect(16, 82, 46, 110, 2), "wood", edge=[("ip_bookcase", 3)]),
+           "The Closed Room": room(rect(130, 82, 160, 110, 2), "wood", edge=[]), "The Hall of Lamps": room(lobes((88, 68, 34, 30)), "stone", edge=[("cs_crystal_lantern", 4)]), "The Quiet End": room(lobes((88, 20, 20, 12)), "stone", edge=[("cs_crystal_lantern", 4)]),
+           "The Draft": room(lobes((24, 38, 14, 13)), "dark", edge=[]), "_well": room(lobes((88, 68, 15, 13)), "light", **_bare)},
+    links=[([(88, 168), (88, 180)], 13, "stone"), ([(88, 166), (88, 138)], 13, "stone"), ([(62, 134), (44, 124), (34, 104)], 11, "stone"), ([(114, 134), (132, 124), (144, 104)], 11, "stone"), ([(40, 88), (54, 80), (66, 74)], 11, "stone"), ([(136, 88), (122, 80), (110, 74)], 11, "stone"), ([(88, 50), (88, 24)], 13, "stone"), ([(76, 20), (48, 24), (30, 34)], 9, "dark")],
+    pools=[], floors={"stone": (CS + "cs_marble_grid", .6), "straw": ("mulgore/ground/mu_den_straw", .86), "wood": (CS + "cs_library_wood", .54), "light": (SK + "ae_marble_bronze", .84), "dark": ("deadwind/ground/dw_black_rock", 1.0)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .42)}, glows=[("light", (255, 236, 180), 5.0, .26), ("stone", (255, 230, 180), 1.6, .06)],
+    bosses=[(88, 136, "The Pony That Got Too Big"), (31, 96, "The Small Print"), (145, 96, "The Wish to Be Left Alone"), (88, 64, "The Wish With No Penny"), (24, 38, "The Last Breath Somebody Wished On")], final="The Wish With No Penny",
+    dressing=[*each(3, ("ip_desk", 24, 88), ("ip_trunk", 138, 90), ("ip_barrel_stack", 64, 128)), *each(4, ("ip_bookcase", 20, 84), ("ip_wardrobe", 154, 88), ("cs_crystal_lantern", 68, 52), ("cs_crystal_lantern", 108, 52), ("cs_crystal_lantern", 66, 84), ("cs_crystal_lantern", 110, 84))], bits=[], chests=[(20, 106), (156, 106), (102, 18)],
 )
 PLANS[BUCKET] = dict(
     seed=3802,
@@ -68,8 +69,8 @@ PLANS[CAKE] = dict(
     bosses=[(66, 36, "The Candle That Won't Go Out")], final="The Candle That Won't Go Out", fixed_spawns=False, dressing=[], bits=[], chests=[(26, 28), (106, 28)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
-GF, FL, HW, AP, SE = "Greenfly in a Hurry", "Bit of Fluff With Opinions", "Half a Wish", "Second Thought", "Seed That Wants to Go"
-TRASH = {DANDY: [(88, 166, 23, (GF, GF, GF)), (118, 150, 23, (GF, GF, FL)), (88, 122, 23, (FL, FL, GF)), (62, 104, 24, (SE, FL, FL)), (114, 104, 24, (HW, HW, FL)), (48, 48, 24, (HW, AP, SE)), (128, 48, 24, (SE, SE, HW)), (74, 30, 25, (AP, AP, SE)), (102, 30, 25, (AP, HW, HW))]}
+GF, FL, HW, AP, SE = "Lamp-Moth", "Dust of an Old Wish", "Half a Wish", "Second Thought", "Wish That Wants to Go"
+TRASH = {DANDY: [(88, 168, 23, (GF, GF, GF)), (72, 140, 23, (GF, GF, FL)), (104, 144, 23, (FL, FL, GF)), (36, 116, 24, (SE, FL, FL)), (130, 130, 24, (HW, HW, FL)), (56, 78, 24, (HW, AP, SE)), (120, 78, 24, (SE, SE, HW)), (88, 42, 25, (AP, AP, SE)), (80, 22, 25, (AP, HW, HW))]}
 
 
 def packs(name):
@@ -77,7 +78,7 @@ def packs(name):
 
 
 _DUST = {"sprites": ["p_mote_arcane"], "count": 10, "size": 0.35, "fall": -2, "wind": 2, "sway": 9, "spin": 0}
-_SLUG = {DANDY: "dandelion", BUCKET: "bucket", CAKE: "cake"}
+_SLUG = {DANDY: "unanswered", BUCKET: "bucket", CAKE: "cake"}
 for _f, _p in PLANS.items():
     _s = _SLUG[_f]
     _p.update(size=SIZE[_f], door=DOOR[_f], start=START[_f], desc=DESC[_f], region=REGION[_f], slug="wishingwell_" + _s, baked=f"assets/tiles/wishing_well/baked_{_s}", packs=packs(_f), effects=dict(shade={"layer": "shade_cave_vignette", "strength": .12}, particles=_DUST))

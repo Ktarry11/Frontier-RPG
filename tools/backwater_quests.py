@@ -5,7 +5,7 @@ from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss, carry, deliver, gather
 
 VALLEY, HEAD = "The Backwater", "The Headwaters"
-V, U, C, P, M = "backwater", "headwaters", "first_cup", "pump_house", "old_mouth"
+V, U, C, P, M = "backwater", "headwaters", "first_spring", "pump_house", "old_mouth"
 (NELL, QUIMBY, GRETA, CRANK, ABSALOM, REEVE, DORRIT, ISOLDE, TABITHA, GIDEON, UNA) = ("bkw_innkeeper", "bkw_shop", "bkw_smith", "bkw_miller", "bkw_ferry", "bkw_mayor", "bkw_cook", "bkw_herbs", "bkw_teacher", "bkw_fisher", "bkw_old")
 STOOK, MARTHA, EDWIN, ROSAMUND, SILAS, JORY = "bkw_road", "bkw_bank", "bkw_harbor", "bkw_cider", "bkw_salt", "bkw_falls"
 ALDITH, IFEOMA, SKIZZ, ANGUS, VOSS, MIRABEL, LUNN = "bkw_keeper", "bkw_scout", "bkw_smuggler", "bkw_shepherd", "bkw_captain", "bkw_engineer", "bkw_hillsroad"
@@ -155,11 +155,11 @@ QUESTS = [
       "I'm not in a hurry. I'm ninety-four, so I'm either in a very great hurry, or I'm not.",
       "Sixty years, and not one of us thought to go and say that we'd stopped coming.\n\nYou'd have been cross as well. I don't think that she's cross. I think that she's sat up there with the kettle on, listening for the gate. You'd better go in and see her, and I'd wipe my feet.",
       V, nxt="bkw_the_big_suit"),
-    Q("bkw_the_big_suit", "The Big Suit", IFEOMA, "Jug-Diver's", 21, 24,
-      "There's a way in under Tarn's Head, behind the fall. I went in as far as I dared. It's a jug. I'm quite serious, it's got a handle. It's got everything in it that the sea ever lost, and there's a goblin in a diving suit who's going through it with a sack. She was sent to find out what's wrong with the river, and I think that she knows, and I think that she's not going to tell anybody until she's finished. "
-      "Past her it's all fish. There's one shoal in there that must be ten thousand strong, and it's stopped being a lot of fish. It's started being one thing. You won't get through to the neck with that in the way.",
+    Q("bkw_the_big_suit", "The Big Suit", IFEOMA, "Font-Diver's", 21, 24,
+      "There's a way in under Tarn's Head, behind the fall. I went in as far as I dared. It's a temple. I'm quite serious, it's got pillars. It's got everything in it that the sea ever lost, and there's a goblin in a diving suit who's going through it with a sack. She was sent to find out what's wrong with the river, and I think that she knows, and I think that she's not going to tell anybody until she's finished. "
+      "Past her it's all fish. There's one shoal in there that must be ten thousand strong, and it's stopped being a lot of fish. It's started being one thing. You won't get past the font with that in the way.",
       [boss("Mags Rustbucket, in the Big Suit", C), boss("The Shoal, All Together", C), kill("Hill Herring", 6, zone=C)],
-      "Don't scuff the blue bits, if you can help it. Somebody painted those.",
+      "Don't chip the blue tiles, if you can help it. Somebody laid those.",
       "I've got her report. It says 'Still Looking', and it's got a list of prices on the back.\n\nI felt bad about the fish. They only stuck together because they were frightened. There's a lady by the ship on the east side who'd like a word before you go any further. She's got a friend in there.",
       U, nxt="bkw_eyes_shut_q"),
     Q("bkw_eyes_shut_q", "Eyes Shut", VOSS, "First Mate's", 21, 24,
@@ -170,15 +170,15 @@ QUESTS = [
       "I've been practicing how I'll say it. I did it to a sheep.\n\nHis men won't let me by, and I don't think that he'll hear me until there's been a proper fight. He's that sort. Will you go in with me? You give him his fight. Then I'll go up beside him, and I'll say it.",
       U, nxt="bkw_i_have_the_ship"),
     Q("bkw_i_have_the_ship", "I Have the Ship", VOSS, "Watch-Relief", 22, 24,
-      "The captain's round by the handle, where it's steep. That'd suit him, it's like a deck in a gale. He'll draw on you, because you're coming up the side without permission, and I'd let him. He's been waiting a year for something to happen to him. His men are with him, the ones that I'd have trusted with anything, and they'll go where he goes. They always did. "
+      "The captain's round on the east side, where the pillars have come down. The floor's all on a slant. That'd suit him, it's like a deck in a gale. He'll draw on you, because you're coming up the side without permission, and I'd let him. He's been waiting a year for something to happen to him. His men are with him, the ones that I'd have trusted with anything, and they'll go where he goes. They always did. "
       "I'll be right behind you. I'll wait until he's down on one knee, and then I'm going to go and do my job.",
       [boss("Captain Oakes, Still Going Down", C)],
       "If he salutes, then salute him back. I'd take it as a kindness.",
-      "He opened his eyes. He looked at me, and he looked at the painted wall, and he said, 'Voss, are we in a jug?'\n\nI said that we were, and then I said it, the way it's written, and I didn't get a word wrong. He thought about it for a bit, and he gave me the ship. And he sat down, and he let go of all of it, and then it was only a coat.\n\nI've got the ship. I'm going to see about some oxen.",
+      "He opened his eyes. He looked at me, and he looked at the pillars, and he said, 'Voss, are we in a church?'\n\nI said that we were, and then I said it, the way it's written, and I didn't get a word wrong. He thought about it for a bit, and he gave me the ship. And he sat down, and he let go of all of it, and then it was only a coat.\n\nI've got the ship. I'm going to see about some oxen.",
       U, nxt="bkw_old_mother_tarn"),
     Q("bkw_old_mother_tarn", "Old Mother Tarn", ALDITH, "Tarn-Keeper's", 22, 24,
       "There's only her left. You'd think I'd know what to tell you, wouldn't you? I've got her in my name. My grandmother used to talk to her while she swept. She said that Tarn never asked for anything, and that you wanted to watch people like that, because one day they'd stop. She's called in every drop that she ever gave. The whole sea came with it. She can't hold that. She'll split this hill, and it'll all go down at once, and there's a town at the bottom. "
-      "You'll have to make her let go. She won't hear anybody until she does. Go up to the lip, and don't be kind too early.",
+      "You'll have to make her let go. She won't hear anybody until she does. Go up to the top step, and don't be kind too early.",
       [boss("Old Mother Tarn, Who Wants It Back", C)],
       "Come back and tell me what she looks like. We've only ever had the one side of the conversation.",
       "She's put it down, then. She's just sat there? What did she say?\n\n'Is it the first of the year?'\n\nOh, you poor old thing. Give me a minute, would you? Then we've got to decide what we're going to do, and there's two of us up here with very different ideas, and I'm afraid it's you who she's met.",

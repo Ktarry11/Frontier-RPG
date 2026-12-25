@@ -5,7 +5,7 @@ from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss, carry, deliver, gather
 
 TIDE, HEAD = "The Slack Tide", "The Thunderhead"
-T, U, O, P, M = "slack_tide", "thunderhead", "office_of_tomorrows_weather", "puddle", "still_middle"
+T, U, O, P, M = "slack_tide", "thunderhead", "weather_house", "puddle", "still_middle"
 (CORLA, BARRETT, HADDA, SIOBHAN, GALE, OSRIC, ISAURA, BRAM, TAM, WEN, ADAIR, LINUS) = ("slk_innkeeper", "slk_shop", "slk_smith", "slk_radio", "slk_gale", "slk_reeve", "slk_net", "slk_cook", "slk_boats", "slk_kite", "slk_well", "slk_teacher")
 PETRA, IONE, JOSS, TACITUS, PIPPA = "slk_point", "slk_shepherd", "slk_farmer", "slk_bells", "slk_hem"
 RUFUS, EZRA, TEMPEST, PIM, GRICE, REEL = "slk_soggy", "slk_rod", "slk_sulk", "slk_clerk", "slk_porter", "slk_pilot"
@@ -22,7 +22,7 @@ FETCH_DROPS = {
     "Clerk With Good News": [("slkq_ink", "Bottle of Yellow Ink", "They've only got the one color.")],
 }
 CALLED = {"Stranded Sky Crab": "crabs", "Dry-Throated Gull": "gulls", "Beached Ray": "rays", "Tide-Line Scavenger": "scavengers", "Cloud Sheep, Shrinking": "sheep", "Walking Topsoil": "dust devil", "Unfiled Squall": "squalls", "Rumble": "thunder", "Billow Wolf": "wolves", "Fork, Looking for a Tree": "lightning", "Fair-Weather Warden": "wardens",
-          "Hail, by the Sack": "hail", "Clerk With Good News": "clerks", "Puddle-Jumper": "toads", "Last Wisp of the Tide": "wisps", "The Last Bit of the Tide": "last of the tide", "Scattered Showers": "showers", "The Cold Front": "cold front", "The Man Who Said It Wouldn't Rain": "forecaster", "Director Fayre, Who Only Does Fine": "Director",
+          "Hail, by the Sack": "hail", "Clerk With Good News": "clerks", "Puddle-Jumper": "toads", "Last Wisp of the Tide": "wisps", "The Last Bit of the Tide": "last of the tide", "Scattered Showers": "showers", "The Cold Front": "cold front", "The Forecaster, Who's Never Wrong": "forecaster", "Director Fayre, Who Only Does Fine": "Director",
           "Eyewall Rider": "riders", "Outer Wind": "wind", "Perfectly Calm": "calm", "Old Barnacle-Back": "Barnacle-Back", "The Fish That Stayed Out": "fish", "The Drizzle That Never Got Its Chance": "drizzle", "Warden-Captain Solace Bright": "Solace", "Thunder, Filed": "thunder"}
 
 FIGHTS = {
@@ -132,14 +132,14 @@ QUESTS = [
       "It's snowing on the stairs! It's only a little bit. Old Grice came out to look at it, and he had to sit down.\n\nThere's just the forecaster now, and then it's her. He used to be so good. He got it wrong all the time! He'd come in soaked, laughing, with his hat in his hand. I haven't seen him laugh since he started being right.",
       U, nxt="slk_never_wrong"),
     Q("slk_never_wrong", "Never Wrong", GRICE, "Card-Carrier's", 45, 46,
-      "So somebody's going up there, then. I've known Alder Finch for thirty years. He's the one in the Forecast Room, with the pointer, the forecaster, the man who said that it wouldn't rain. He'd look at the sky, and he'd lick his finger, and he'd have a guess. It was a sort of conversation, he said, and the sky generally won. Then she told him that he could just say it, and it'd be so. You try that for a week. You try having nobody answer you back. "
+      "So somebody's going up there, then. I've known Alder Finch for thirty years. He's the one in the Chart Room, with the pointer. He's the forecaster. He'd look at the sky, and he'd lick his finger, and he'd have a guess. It was a sort of conversation, he said, and the sky generally won. Then she told him that he could just say it, and it'd be so. You try that for a week. You try having nobody answer you back. "
       "He'll not let you past. He can't be wrong, so he can't be stopped, and he hates it. I'd like you to go in there and win an argument with him.",
-      [boss("The Man Who Said It Wouldn't Rain", O)],
+      [boss("The Forecaster, Who's Never Wrong", O)],
       "I've got his old hat here. He'd better have it back, after.",
       "What did he do?\n\nHe looked up, did he? And there was a bit of wet coming in at the window, and it wasn't on the card, and it got him right in the eye. And he laughed.\n\nThat'll do me. I've been carrying cards for forty years, and I never knew that you could miss being wrong.",
       U, nxt="slk_only_fine"),
     Q("slk_only_fine", "Only Fine", PIM, "Letter-Bearer's", 45, 46,
-      "She's in the sun, at the end. It's not a figure of speech. I've got the envelope, and I've got the letter in it, and I've got as far as the door three times. I heard her in there. She's writing out tomorrow. She's got lovely handwriting. She won't look at it while she's got that pen in her hand, and she's holding on to it as if it was the side of a boat, and there's an awful lot of sunshine in there with her. "
+      "She's in the big hall, at the end. I've got the envelope, and I've got the letter in it, and I've got as far as the door three times. I heard her in there. She's writing out tomorrow. She's got lovely handwriting. She won't look at it while she's got that pen in her hand, and she's holding on to it as if it was the side of a boat, and there's an awful lot of sunshine in there with her. "
       "You'll have to get the pen off the Director. I'm so sorry. I'll be right behind you with the letter, I promise.",
       [boss("Director Fayre, Who Only Does Fine", O)],
       "Please don't be too hard on her. I know that you'll have to be.",

@@ -634,7 +634,7 @@
         }
       ],
       "accept_text": "You can hit those as hard as you like. I've had a think about it, and I don't mind at all.",
-      "turn_in_text": "You've let them out. They've all come back, and they've got under my coat, the lot of them. Feel how warm that is!\n\nThey're saying something. They've been up there, by the big one, before they were taken. They say that it's got into the dandelion. It's sat down right in the middle of it, and it's pulled all of the fluff in round itself.\n\nIt isn't a monster. It's only hiding. It thinks that it's done something wrong.",
+      "turn_in_text": "You've let them out. They've all come back, and they've got under my coat, the lot of them. Feel how warm that is!\n\nThey're saying something. They've been up there, by the big one, before they were taken. They say that it's got into the Unanswered. It's sat down right in the middle of it, and it's pulled all of the lamps in round itself.\n\nIt isn't a monster. It's only hiding. It thinks that it's done something wrong.",
       "next_quest_id": "wsh_blown",
       "requires_quests": [
         "wsh_said_in_anger"
@@ -709,30 +709,30 @@
     },
     {
       "quest_id": "wsh_blown",
-      "title": "A Dandelion, Once",
+      "title": "The Unanswered",
       "giver_npc_id": "wsh_keeper",
       "zone": "falling_star",
       "level_min": 23,
       "level_max": 25,
-      "description": "It's up at the top point of the star. It's a dandelion clock. Somebody blew on it once, and they wished, and it was such a good wish that the whole of the clock came down with it. It's been empty for years, and it was a nice place to sit. There's all sorts moved in since the big one did. There's what we sent somebody instead of a pony, and that was a mistake, and we've still got him. And there's the Small Print. That's a nasty piece of work. It got into a wish for a long life, and it's never been got out of it. There's one more, and it only wants to be Left Alone. It's put itself across the way up. I'd be obliged if you could manage all three.",
+      "description": "It's up at the top point of the star. It's where we put the ones that can't be granted. It's a big stone hall, and there's a lamp for every one of them, and I used to go up and read them out. I can't get in now. There's things got loose since the big one did. There's a pony that we sent to somebody, and that was a mistake, and we've still got him. And there's the Small Print. That's a nasty piece of work. It got into a wish for a long life, and it's never been got out of it. There's one more, and it only wants to be Left Alone. It's put itself across the way up. I'd be obliged if you could manage all three.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "What They Had Instead of a Pony",
+          "target": "The Pony That Got Too Big",
           "count": 1,
-          "zone": "dandelion"
+          "zone": "unanswered"
         },
         {
           "type": "kill_boss",
           "target": "The Small Print",
           "count": 1,
-          "zone": "dandelion"
+          "zone": "unanswered"
         },
         {
           "type": "kill_boss",
           "target": "The Wish to Be Left Alone",
           "count": 1,
-          "zone": "dandelion"
+          "zone": "unanswered"
         }
       ],
       "accept_text": "You'll have to go carefully with the pony. He's got no idea how big he is.",
@@ -745,7 +745,7 @@
       "reward_gold": 7605,
       "unique_item_defs": [
         {
-          "name": "Clock-Blower's Waistguard",
+          "name": "Lamp-Reader's Waistguard",
           "slot": "waist",
           "item_level": 27,
           "rarity": "rare",
@@ -754,20 +754,19 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 4,
-            "intellect": 3
+            "intellect": 4
           },
           "secondary_stats": {
-            "attack_power": 7,
-            "crit_chance_physical": 5
+            "attack_power": 13
           },
           "armor_value": 147,
           "required_level": 23,
           "sell_price": 1923,
-          "identity": "crusader_crit",
-          "icon_id": "gear_inv_belt_03"
+          "identity": "crusader",
+          "icon_id": "gear_inv_belt_30"
         },
         {
-          "name": "Clock-Blower's Spear",
+          "name": "Lamp-Reader's Spear",
           "slot": "main_hand",
           "item_level": 27,
           "rarity": "rare",
@@ -775,24 +774,24 @@
           "weapon_type": "polearm",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 9
+            "agility": 13,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 33,
-            "hit_rating": 9
+            "attack_power": 34
           },
           "armor_value": 0,
           "required_level": 23,
           "sell_price": 4371,
-          "identity": "physical",
-          "icon_id": "gear_inv_weapon_halberd_04",
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_halberd_09",
           "weapon_damage_min": 70,
           "weapon_damage_max": 95,
           "attack_speed": 3.1,
           "block_value": 0
         },
         {
-          "name": "Clock-Blower's Slippers",
+          "name": "Lamp-Reader's Slippers",
           "slot": "feet",
           "item_level": 27,
           "rarity": "rare",
@@ -800,17 +799,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 5,
-            "stamina": 5
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 11
+            "spell_power": 13
           },
           "armor_value": 30,
           "required_level": 23,
           "sell_price": 2273,
-          "identity": "sturdy_caster",
-          "icon_id": "gear_inv_boots_02"
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_wolf"
         }
       ],
       "gear_reward_gear_level": 27,
@@ -823,13 +821,13 @@
       "zone": "falling_star",
       "level_min": 23,
       "level_max": 25,
-      "description": "It's in the very middle, with the fluff all pulled in. That's four hundred people, that is, all wanting the one thing, on the one night, and not one of them brave enough to say it. It's got no penny, so it's never been let fall properly. It doesn't weigh anything, and it's the heaviest thing in the well. Nothing's ever going to get past it until it's been got out of there. It'll fight you. You would, if you'd been told since before you were born that there wasn't to be one of you. You get it to come out. I'll put the kettle on for the both of you.",
+      "description": "It's in the very middle, with the lamps all pulled in. That's four hundred people, that is, all wanting the one thing, on the one night, and not one of them brave enough to say it. It's got no penny, so it's never been let fall properly. It doesn't weigh anything, and it's the heaviest thing in the well. Nothing's ever going to get past it until it's been got out of there. It'll fight you. You would, if you'd been told since before you were born that there wasn't to be one of you. You get it to come out. I'll put the kettle on for the both of you.",
       "objectives": [
         {
           "type": "kill_boss",
           "target": "The Wish With No Penny",
           "count": 1,
-          "zone": "dandelion"
+          "zone": "unanswered"
         }
       ],
       "accept_text": "If you get the chance, then say 'It's all right.' I don't know if it helps. It's what I say.",
@@ -842,7 +840,7 @@
       "reward_gold": 7605,
       "unique_item_defs": [
         {
-          "name": "Fluff-Parter's Mantle",
+          "name": "Lamp-Parter's Mantle",
           "slot": "shoulder",
           "item_level": 27,
           "rarity": "rare",
@@ -859,10 +857,10 @@
           "required_level": 23,
           "sell_price": 2798,
           "identity": "nature",
-          "icon_id": "gear_inv_shoulder_05"
+          "icon_id": "gear_inv_shoulder_02"
         },
         {
-          "name": "Fluff-Parter's Legplates",
+          "name": "Lamp-Parter's Legplates",
           "slot": "legs",
           "item_level": 27,
           "rarity": "rare",
@@ -870,20 +868,20 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5
+            "strength": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 15,
-            "crit_chance_physical": 5
+            "attack_power": 17
           },
           "armor_value": 212,
           "required_level": 23,
           "sell_price": 3497,
-          "identity": "strength_crit",
+          "identity": "strength",
           "icon_id": "gear_inv_pants_12"
         },
         {
-          "name": "Fluff-Parter's Wristguards",
+          "name": "Lamp-Parter's Wristguards",
           "slot": "wrist",
           "item_level": 27,
           "rarity": "rare",
@@ -891,17 +889,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 3
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 12,
-            "crit_chance_spell": 5
+            "nature_spell_power": 17,
+            "haste": 6
           },
           "armor_value": 98,
           "required_level": 23,
           "sell_price": 1748,
-          "identity": "caster_crit",
-          "icon_id": "gear_inv_bracer_01"
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_08"
         }
       ],
       "gear_reward_gear_level": 27,

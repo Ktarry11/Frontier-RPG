@@ -4,7 +4,7 @@ Hand-built: the seventh eight mythic wings (docs/mythic_design.md, 25 Dec 2026).
 THE BALL OF WOOL (170x178), the Sleeping Cat. She's had it since she was a kitten, and she's never got to the middle.
     The Loose End    The Thread (1 the Kitten She Was)    The Ball    The Middle (2 the Knot)
 THE FOURTH LEAF (172x178), the Dandelion. Everybody's looked for it, and it was over here.
-    The Stalk (1 the Ladybird, Counting Them)    Three leaves    The Fourth Leaf (2 Your Luck, Running Out)
+    The Stalk (1 the Ladybird, Counting Them)    Three leaves    The Fourth Leaf (2 The First Thing Anybody Wanted)
 THE HOOK (168x176), the Big One. Somebody's been fishing from the shore, and he's got a very long line.
     The Eye    The Shank (1 the Angler)    The Bend (2 the One That Got Away)    The Barb
 THE WINNER'S CUP (164x178), Gurbashi Arena. It's never been given to anybody.
@@ -23,13 +23,13 @@ import math
 from tools.cave_kit import lobes, poly, rect, room
 from tools.handbuilt_mythic_wings_4 import _arc, _line
 
-WOOL, LEAF, HOOK, CUP = "The Sleeping Cat: The Ball of Wool", "The Dandelion: The Fourth Leaf", "The Big One: The Hook", "Gurbashi Arena: The Champions' Vault"
+WOOL, LEAF, HOOK, CUP = "The Great Cat's Den: Behind the Wall", "The Unanswered: The First Lamp", "The Big One: The Drowned Fleet", "Gurbashi Arena: The Champions' Vault"
 WHEEL, CROWN, KEYHOLE, SPADE = "The Bloodsail Raider: The Flooded Hold", "Mazthoril: The Buried Court", "Darkwhisper Gorge: The Far Side", "Scarlet Graveyard: The Fever Pit"
 FLOORS = (WOOL, LEAF, HOOK, CUP, WHEEL, CROWN, KEYHOLE, SPADE)
 OUTSIDE = {
-    "The Sleeping Cat": ("The Sleeping Cat", (156, 73), (156, 78)),
-    "The Dandelion": ("The Dandelion", (84, 14), (84, 19)),
-    "The Big One": ("The Big One", (53, 57), (53, 62)),
+    "The Great Cat's Den": ("The Great Cat's Den", (110, 34), (110, 39)),
+    "The Unanswered": ("The Unanswered", (97, 39), (97, 44)),
+    "The Big One": ("The Big One", (49, 77), (49, 82)),
     "Gurbashi Arena": ("Gurbashi Arena", (63, 78), (63, 83)),
     "The Bloodsail Raider": ("The Bloodsail Raider", (77, 24), (77, 29)),
     "Mazthoril": ("Mazthoril", (38, 9), (38, 14)),
@@ -37,13 +37,13 @@ OUTSIDE = {
     "Scarlet Monastery: Graveyard": ("Scarlet Monastery: Graveyard", (44, 9), (44, 14)),
 }
 SLUG = {WOOL: "wool", LEAF: "fourleaf", HOOK: "hook", CUP: "winnerscup", WHEEL: "shipwheel", CROWN: "crown", KEYHOLE: "keyhole", SPADE: "spade"}
-SIZE = {WOOL: (170, 178), LEAF: (172, 178), HOOK: (168, 176), CUP: (156, 176), WHEEL: (150, 178), CROWN: (170, 176), KEYHOLE: (164, 178), SPADE: (160, 176)}
-DOOR = {WOOL: (36, 177), LEAF: (84, 177), HOOK: (118, 3), CUP: (78, 175), WHEEL: (75, 177), CROWN: (85, 175), KEYHOLE: (82, 177), SPADE: (40, 175)}
-START = {WOOL: (36, 169), LEAF: (84, 169), HOOK: (118, 11), CUP: (78, 167), WHEEL: (75, 169), CROWN: (85, 167), KEYHOLE: (82, 169), SPADE: (40, 167)}
+SIZE = {WOOL: (160, 170), LEAF: (156, 176), HOOK: (172, 168), CUP: (156, 176), WHEEL: (150, 178), CROWN: (170, 176), KEYHOLE: (164, 178), SPADE: (160, 176)}
+DOOR = {WOOL: (80, 169), LEAF: (78, 175), HOOK: (86, 167), CUP: (78, 175), WHEEL: (75, 177), CROWN: (85, 175), KEYHOLE: (82, 177), SPADE: (40, 175)}
+START = {WOOL: (80, 161), LEAF: (78, 167), HOOK: (86, 159), CUP: (78, 167), WHEEL: (75, 169), CROWN: (85, 167), KEYHOLE: (82, 169), SPADE: (40, 167)}
 DESC = {
-    WOOL: "It's blue, and it's round, and it's as big as a hill. There's a thread coming off it as wide as a street, and it goes off across the floor in a great big loop. Something small and quick has just gone round the back of it.",
-    LEAF: "It's green underfoot, and it's soft, and there's dew on it. There are three great leaves, all the same. You look over to the right, and there's another one, and it isn't green, it's gold.",
-    HOOK: "It's come down from a very long way up, on a line that you can't see the end of. It's steel, and it's cold, and it's got a bend in it like a bay. There's a worm. It looks as though it'd like a word with you.",
+    WOOL: "You're inside the wall of a giant's house, and it's as wide as a street. It's all beams and dust, and there are teeth marks on everything. You can hear feet, and there are hundreds of them. They all stop at once when you stop.",
+    LEAF: "The stair goes down past the oldest of the lamps. They've all gone out, and they've got cards on that nobody can read any more. It's cold, and it's very dark. There's one more lamp at the bottom, a long way off, and it's the first one that was ever lit.",
+    HOOK: "There's a lamp burning on the rocks, down here where there aren't any rocks. Past it there are ships, and there are more behind those, all lying the same way, with every sail that they'd got still up. They weren't sailing to anywhere. They were getting away.",
     CUP: "There's a stair under the arena, and nobody who's won has ever been shown it until the day that he lost. It's cool down here. There's a stone box in every alcove with a troll's face carved on the lid, and the noise of the crowd comes down through the roof, very faint, all the time.",
     WHEEL: "It's a hold, and it isn't the one that you just climbed out of. The timbers are older, and there's weed on them, and the water's up to your knees and it's as cold as iron. They'd built the raider on top of another ship. They hadn't told anybody.",
     CROWN: "There's a hall under the hoard. It's black marble, and it's all frozen, and there are benches down both sides, and the benches are full. They're sitting up very straight. The dragons had only wanted somewhere dry to put the gold. They'd never looked to see what the floor was the roof of.",
@@ -79,33 +79,33 @@ def build(ring, grid, each):
     P = {}
     # ============================================================================================ THE BALL OF WOOL
     P[WOOL] = dict(
-        seed=1871,
-        rooms={"The Loose End": room(lobes((36, 160, 13, 9)), "wool", edge=[]), "The Ball": room(lobes((86, 64, 58, 50)), "wool", edge=[]), "The Middle": room(lobes((86, 64, 17, 15)), "light", **_bare),
-               **_wind("wa", 20, 104, (44, 56, 68, 80), -90, 6), **_wind("wb", 150, 8, (40, 52, 64), 84, 190)},
-        links=[([(36, 160), (36, 172)], 13, "wool"), ([(40, 158), (62, 150), (88, 146), (114, 148), (134, 144), (142, 130), (134, 116), (118, 102)], 9, "wool")],
-        pools=[], floors={"wool": (SK + "ae_royal_carpet", .9), "light": (SK + "ae_royal_carpet", 1.15), "dark": (SK + "ae_royal_carpet", .62)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("light", (255, 170, 150), 4.0, .2)],
-        bosses=[(88, 146, "The Kitten She Was"), (86, 62, "The Knot, Pulled Tight")], final="The Knot, Pulled Tight",
-        dressing=[], bits=[], chests=[(86, 22), (36, 64), (136, 70)],
+        seed=1771,
+        rooms={"The Gnawed Hole": room(lobes((80, 154, 10, 9)), "stone", edge=[]), "The Long Joist": room(rect(18, 112, 128, 130, 2), "wood", edge=[("fe_woodpile", 3)]), "The Lath and the Dust": room(poly((14, 60), (34, 54), (42, 92), (22, 98)), "wood", edge=[("fe_bone_pile", 3)]),
+               "The Stolen Things": room(lobes((130, 78, 18, 15)), "rag", edge=[("ip_crates", 3), ("ip_trunk", 3)]), "The Nest": room(poly((54, 26), (76, 14), (108, 18), (118, 40), (100, 60), (68, 62), (50, 46)), "rag", edge=[("fe_bone_pile", 3)]), "_knot": room(lobes((84, 38, 17, 12)), "straw", **_bare)},
+        links=[([(80, 154), (80, 164)], 11, "stone"), ([(80, 152), (78, 124)], 11, "stone"), ([(26, 118), (28, 92)], 9, "wood"), ([(120, 118), (128, 90)], 9, "wood"), ([(30, 62), (42, 48), (58, 42)], 9, "wood"), ([(124, 68), (116, 54), (104, 44)], 9, "rag")],
+        pools=[], floors={"stone": (DW + "black_rock", .9), "wood": (CS + "library_wood", .42), "rag": (CS + "patchwork_rugs", .44), "straw": (NA + "mu_den_straw", .8)}, walls={"wall": (DW + "rock_wall", .28)}, glows=[("straw", (255, 210, 150), 2.0, .08)],
+        bosses=[(78, 120, "The Wildcat in the Wall"), (84, 38, "The Rat King, Tied by the Tails")], final="The Rat King, Tied by the Tails",
+        dressing=[*each(3, ("ip_trunk", 138, 70), ("ip_crates", 122, 86), ("fe_bone_pile", 72, 26)), *each(4, ("ip_barrel_stack", 40, 116), ("ip_barrel_stack", 104, 126))], bits=[], chests=[(138, 84), (24, 66), (106, 28)],
     )
     # ============================================================================================ THE FOURTH LEAF
     P[LEAF] = dict(
-        seed=1872,
-        rooms={"The Stalk": room(lobes((84, 160, 8, 9)), "stem", edge=[]), "The Low West Leaf": room(_heart(86, 66, -1, 1), "leaf", edge=[]), "The High West Leaf": room(_heart(86, 66, -1, -1), "leaf", edge=[]), "The Low East Leaf": room(_heart(86, 66, 1, 1), "leaf", edge=[]), "The Fourth Leaf": room(_heart(86, 66, 1, -1), "gold", edge=[]), "_mid": room(lobes((86, 66, 9, 8)), "pale", **_bare),
-               **_line("va", [(82, 62), (54, 38)], 2.0, "pale"), **_line("vb", [(82, 70), (54, 94)], 2.0, "pale"), **_line("vc", [(90, 70), (118, 94)], 2.0, "pale"), **_line("vd", [(90, 62), (118, 38)], 2.0, "pale")},
-        links=[([(86, 66), (88, 104), (82, 130), (80, 150), (84, 172)], 13, "stem")],
-        pools=[(40, 88, 3, 3, 0), (118, 96, 3, 3, 0), (62, 24, 3, 3, 0)], water=(CS + "cyan_pool", .9, CS + "cyan_pool", .7), solid_pools=0.8,
-        floors={"stem": (FE + "moss", .95), "leaf": (CS + "emerald_moss", .85), "gold": (SK + "ae_gold_floor", .62), "pale": (FE + "moss", .85)}, walls={"wall": (FE + "moss_stones", .3)}, glows=[("gold", (255, 220, 110), 5.0, .3), ("leaf", (170, 255, 190), 1.6, .06)],
-        bosses=[(81, 138, "The Ladybird, Counting Them"), (112, 38, "Your Luck, Running Out")], final="Your Luck, Running Out",
-        dressing=[], bits=[], chests=[(46, 48), (68, 102), (126, 84)],
+        seed=1772,
+        rooms={"The Bottom Step": room(rect(66, 152, 90, 168, 2), "stone", edge=[]), "The Lamps That Went Out": room(poly((22, 104), (60, 96), (96, 98), (132, 108), (126, 126), (84, 130), (28, 124)), "stone", edge=[("bbc_candelabra", 4)]), "The Lamplighter's Store": room(rect(112, 58, 140, 82, 2), "wood", edge=[("ip_barrel_stack", 3)]),
+               "The Well's Own Floor": room(lobes((62, 44, 40, 28)), "rock", edge=[]), "_dark": room(lobes((62, 44, 26, 17)), "black", **_bare)},
+        links=[([(78, 160), (78, 170)], 13, "stone"), ([(78, 158), (78, 124)], 11, "stone"), ([(122, 112), (128, 96), (126, 78)], 9, "stone"), ([(46, 104), (44, 84), (52, 62)], 13, "rock"), ([(114, 66), (102, 58), (92, 50)], 9, "rock")],
+        pools=[], floors={"stone": (CS + "marble_grid", .4), "wood": (CS + "library_wood", .44), "rock": (DW + "black_rock", .8), "black": (DW + "black_glass", .42)}, walls={"wall": (DW + "rock_wall", .24)}, glows=[("stone", (255, 220, 160), 1.6, .06)],
+        bosses=[(78, 127, "The Lamplighter Who Went Down"), (62, 42, "The First Thing Anybody Wanted")], final="The First Thing Anybody Wanted",
+        dressing=[*each(4, ("bbc_candelabra", 48, 112), ("bbc_candelabra", 106, 116), ("bbc_candelabra", 62, 22)), *each(3, ("ip_barrel_stack", 120, 64), ("ip_desk", 132, 76), ("cs_crystal_lantern", 70, 156))], bits=[], chests=[(118, 78), (28, 116), (90, 30)],
     )
     # ============================================================================================ THE HOOK
     P[HOOK] = dict(
-        seed=1873,
-        rooms={"The Eye": room(lobes((118, 13, 8, 5)), "steel", edge=[]), "The Bend": room(lobes((78, 140, 26, 15)), "steel", edge=[]), "The Barb": room(poly((40, 62), (30, 92), (36, 104), (52, 98), (60, 88)), "edge", edge=[]), "_shine": room(poly((121, 52), (124, 52), (124, 104), (121, 100)), "edge", **_bare)},
-        links=[(_arc(118, 24, 15, 13, 0, 360, 24), 7, "steel"), ([(118, 13), (118, 6)], 9, "rope"), ([(118, 36), (118, 108)], 13, "steel"), (_arc(79, 108, 39, 34, 0, 180, 24), 15, "steel"), ([(40, 108), (42, 80)], 13, "steel")],
-        pools=[], floors={"steel": (SK + "ab_iron_plates", .74), "edge": (CS + "blue_silver_paving", .85), "rope": (SN + "sn_rope_matting", .8)}, walls={"wall": (FE + "sea_deep", .36)}, glows=[("steel", (170, 210, 255), 3.0, .14)],
-        bosses=[(118, 72, "The Angler, Who'll Tell You"), (78, 142, "The One He Nearly Had")], final="The One He Nearly Had",
-        dressing=[], bits=[], chests=[(42, 76), (38, 98), (132, 26)],
+        seed=1773,
+        rooms={"The Lamp on the Rocks": room(lobes((86, 148, 15, 11)), "sand", edge=[]), "The First Ship": room(poly((18, 104), (34, 92), (72, 92), (82, 104), (70, 118), (32, 118)), "deck", edge=[("stv_barrel_stack", 3)]), "The Second Ship": room(poly((104, 80), (118, 68), (152, 66), (162, 78), (150, 92), (116, 94)), "deck", edge=[("stv_barrel_stack", 3)]),
+               "The Flagship": room(poly((26, 36), (44, 22), (90, 20), (104, 36), (92, 56), (42, 56)), "deck", edge=[("stv_cargo_net", 3)]), "_hole": room(lobes((66, 38, 16, 11)), "deep", **_bare)},
+        links=[([(86, 148), (86, 160)], 13, "sand"), ([(82, 146), (66, 130), (54, 112)], 11, "sand"), ([(94, 142), (120, 118), (132, 90)], 11, "sea"), ([(74, 102), (92, 92), (112, 84)], 9, "sea"), ([(42, 96), (40, 76), (48, 54)], 11, "sea"), ([(126, 72), (118, 54), (98, 42)], 11, "sea")],
+        pools=[], floors={"sand": (CS + "gold_sand", .5), "deck": (WT + "wt_heartwood_floor", .46), "sea": (WT + "wt_sea", .6), "deep": (FE + "sea_deep", .8)}, walls={"wall": (FE + "sea_deep", .26)}, glows=[("deep", (120, 200, 255), 3.0, .16)],
+        bosses=[(86, 141, "The Wrecker With the Lamp"), (66, 38, "What the Fleet Was Running From")], final="What the Fleet Was Running From",
+        dressing=[*each(5, ("stv_boat_wreck", 34, 104), ("stv_boat_wreck", 146, 78)), *each(4, ("stv_ships_bell", 42, 28), ("stv_anchor", 92, 28), ("stv_rowboat", 98, 152), ("stv_dock_lantern", 74, 150)), *each(3, ("stv_buoy", 62, 98), ("sn_rope_coil", 118, 74))], bits=[], chests=[(26, 110), (154, 72), (36, 46)],
     )
     # ============================================================================================ THE WINNER'S CUP
     P[CUP] = dict(
@@ -158,18 +158,18 @@ def build(ring, grid, each):
     return P
 
 
-TG, ND, FZ = "Tangle, Getting Worse", "Stitch That Was Dropped", "Fluff With a Grudge"
-OL, BE, GR = "Ordinary Clover, Jealous", "Bees, Extremely Busy", "Beetle in the Dew"
-WM, FR, EE = "Worm Who'd Like a Word", "Small Fry", "Eel in a Hurry"
+TG, ND, FZ = "Nest of Pinkies", "Plague-Eyed Rat", "Lame Old Rat"
+OL, BE, GR = "Hand Out of the Dark", "Moth at the Last Lamp", "Beetle With No Eyes"
+WM, FR, EE = "Hull Lamprey", "Wreck-Picker Murloc", "Blind Bilge Eel"
 FN, LS, CH = "Voice in the Crowd", "Champion's Second", "Roar That Never Died Down"
 MK, WV, DS = "Powder Monkey, Drowned", "Hull Borer", "Deckhand Below the Waterline"
 WH, GM, CO = "Whelp on the Hoard", "Hoard Mite", "Frozen Courtier"
 WS, KW, IM = "Whisper Through the Gap", "Seal-Bound Warden", "Imp of the Far Side"
 GH, FO, EA = "Fever Ghoul", "Grave Bramble", "Earth That Won't Settle"
 TRASH = {
-    WOOL: [(36, 158, (TG, FZ, ND, FZ)), (126, 146, (ND, TG, FZ, TG)), (118, 98, (FZ, FZ, ND, TG)), (54, 88, (TG, ND, ND, FZ)), (46, 44, (ND, FZ, TG, FZ)), (120, 42, (FZ, TG, ND, ND)), (86, 88, (TG, FZ, ND, TG, FZ))],
-    LEAF: [(83, 158, (BE, GR, OL, BE)), (87, 102, (OL, OL, BE, GR)), (50, 84, (GR, OL, BE, OL)), (66, 98, (BE, BE, GR, OL)), (52, 48, (OL, GR, GR, BE)), (120, 88, (GR, BE, OL, GR)), (92, 50, (OL, BE, GR, OL, BE))],
-    HOOK: [(104, 26, (FR, EE, FR, WM)), (118, 48, (EE, WM, FR, FR)), (118, 98, (WM, FR, EE, FR)), (112, 128, (FR, FR, WM, EE)), (48, 126, (EE, EE, FR, WM)), (42, 104, (WM, WM, EE, FR)), (98, 138, (FR, EE, WM, FR, EE))],
+    WOOL: [(80, 152, (TG, ND, TG, FZ)), (40, 122, (ND, TG, FZ, ND)), (112, 122, (FZ, TG, ND, TG)), (28, 80, (ND, ND, TG, FZ)), (130, 80, (TG, FZ, ND, FZ)), (48, 48, (FZ, ND, FZ, TG)), (100, 50, (TG, ND, FZ, TG, ND))],
+    LEAF: [(78, 158, (GR, BE, GR, OL)), (40, 114, (BE, GR, OL, BE)), (116, 116, (OL, GR, BE, GR)), (128, 86, (BE, BE, GR, OL)), (46, 90, (GR, OL, BE, OL)), (100, 56, (OL, BE, OL, GR)), (56, 64, (GR, BE, OL, GR, BE))],
+    HOOK: [(86, 150, (FR, EE, FR, WM)), (50, 108, (EE, FR, WM, EE)), (110, 124, (WM, FR, EE, FR)), (134, 82, (EE, EE, FR, WM)), (42, 76, (FR, WM, EE, WM)), (112, 54, (WM, EE, WM, FR)), (88, 46, (FR, EE, WM, FR, EE))],
     CUP: [(72, 162, (FN, LS, FN, CH)), (78, 116, (CH, FN, LS, FN)), (46, 110, (LS, CH, FN, FN)), (110, 92, (FN, FN, CH, LS)), (78, 82, (CH, LS, FN, CH)), (56, 38, (LS, LS, CH, FN)), (100, 40, (FN, CH, LS, FN, CH))],
     WHEEL: [(70, 163, (DS, WV, MK, WV)), (75, 122, (MK, WV, DS, DS)), (32, 118, (WV, WV, MK, DS)), (118, 110, (DS, MK, WV, WV)), (54, 92, (MK, DS, DS, WV)), (96, 86, (WV, DS, MK, MK)), (75, 74, (DS, WV, MK, DS, WV))],
     CROWN: [(82, 160, (WH, GM, WH, CO)), (72, 122, (GM, CO, WH, GM)), (100, 120, (CO, WH, GM, WH)), (33, 84, (CO, WH, CO, GM)), (137, 84, (CO, GM, WH, CO)), (72, 72, (CO, CO, GM, WH)), (98, 72, (WH, CO, GM, WH, GM))],

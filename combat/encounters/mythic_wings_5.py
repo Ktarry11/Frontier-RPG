@@ -26,15 +26,15 @@ from combat.encounters.mythic_wings import LastOne, WingBoss
 
 
 # ================================================================ THE OTHER SOCK
-@boss("The Needle, Who Gave Up")
+@boss("The Last Dog He Had")
 class TheNeedle(WingBoss):
-    MECHS = [_blow("Stitch in Your Side"), _remove("Threaded", school="physical", first=4), _stack("Pinpricks", school="nature", dispel="poison", first=2), _row("Runs Along the Seam", first=5)]
+    MECHS = [_blow("Goes for the Throat"), _remove("Has Hold of Your Arm", school="physical", first=4), _stack("Old Teeth", school="nature", dispel="poison", first=2), _row("Drives You Back", first=5)]
 
 
-@boss("The Smell, All Grown Up")
+@boss("What Was Calling Like a Calf")
 class TheSmell(LastOne):
-    PHASE_LINES = ("It's got into the wool, and the wool's getting up.", "It opens its mouth. You didn't know that it had one. You wish that it didn't.")
-    MECHS = [_soak("Fills the Room", school="nature"), _spread("Gets Into Everything", school="nature", dispel="disease", first=2), _slow("Can't Taste Your Dinner", school="nature", dispel="disease", first=5), _summon("Fluff Comes Off", "Lump of Lint", phase=2), _wild("Breathes Out")]
+    PHASE_LINES = ("It's calling out in five voices now, and something's answered it.", "It's stopped crying. It stands up, and it's a great deal taller than the canyon.")
+    MECHS = [_soak("Comes Down Off the Wall", school="nature"), _spread("What It's Been Eating", school="nature", dispel="disease", first=2), _slow("You Stop to Listen", school="nature", dispel="disease", first=5), _summon("Calls In the Hungry Ones", "Pack Runt, Starving", phase=2), _wild("In All of Their Voices")]
 
 
 # ================================================================ THE EMPTY HELM

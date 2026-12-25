@@ -99,17 +99,17 @@ DUNGEONS = [
     "Uldaman", "Uldaman: The Hall of Records",                       # the Badlands', 40-45 (tools/build_uldaman_content.py)
     "The Black Ordu", "The Black Ordu: The Kiln Below",              # the Steppes' home brew, 55-58 (tools/build_black_ordu_content.py)
     # the wings that only open on a mythic run (tools/handbuilt_mythic_wings.py, world/mythic.py, 24 Dec 2026)
-    "Ragefire Chasm: The Drained Lake", "Wailing Caverns: The Waking Side", "Shadowfang Keep: The Howling Cellar", "Blackfathom Deeps: The Dry Side",
+    "Ragefire Chasm: The Drained Lake", "Wailing Caverns: The Dreamers' Meadow", "Shadowfang Keep: The Howling Cellar", "Blackfathom Deeps: The Dry Side",
     "The Meridian Athenaeum: Late Returns", "Scarlet Monastery: The Confessional", "Uldaman: The Empty Cell", "The Gravity Foundry: The Upside Floor",
     "Razorfen Kraul: The God's Hollow", "Durnholde Keep: The Fighting Pit", "The Thunderwell: The Breaking Cages", "Thunder Axe Fortress: The Axe Barrow",
     "Scholomance: The Examination Hall", "The Eighth Ring: The Ninth Ring", "The King's Second Funeral: The Waiting Crypt", "The Pumphouse: The Ninth Tank",
     "Stromgarde Keep: The Held Gate", "Widow's Lair: The Husbands' Gallery", "The Plume's Throat: The Rising Chamber", "The Black Ordu: The Burned Herd",
     "Stratholme: The Toymaker's Workshop", "Ambermill Tower: The Sealed Study", "Vorgrun Hall: Where Winter Started", "Maraudon: Zaetar's Grave",
     "The Lapidary: The Eleventh Hall", "The Dead Letter Office: The Unsent Room", "The Eldest Sequoia: The Heartwood Hollow", "The Foundations: The Other Light",
-    "Scarlet Monastery: The Sealed Stacks", "The Oubliette: The Unnamed Cells", "Dire Maul: The Overgrown Terrace", "Khaz Varun: The Singers' Hollow", "The Drover's Boot: The Other Sock", "Scarlet Monastery: The Relic Vault", "The Admiralty Yards: The Condemned Slip", "Maraudon: The Satyr Cellars",
-    "The Cabinet of Stars: The Dark Room", "The Mother Vein: The Far Workings", "The Exclusion Zone: The Fourth Reactor", "Hearthglen: The Vigil", "The House That Stayed: The Good Kettle", "The Office of Tomorrow's Weather: The Umbrella Stand", "The Clutch: Sunny Side", "Jaedenar: The One They Got Wrong",
-    "The Marrow Shaft: The Old Bones", "Stratholme: The Carters' Rest", "Grom's Rest: The Deep Cut", "The First Cup: The Last Drop",
-    "The Sleeping Cat: The Ball of Wool", "The Dandelion: The Fourth Leaf", "The Big One: The Hook", "Gurbashi Arena: The Champions' Vault",
+    "Scarlet Monastery: The Sealed Stacks", "The Oubliette: The Unnamed Cells", "Dire Maul: The Overgrown Terrace", "Khaz Varun: The Singers' Hollow", "The Drover's Rest: The Blind Canyon", "Scarlet Monastery: The Relic Vault", "The Admiralty Yards: The Condemned Slip", "Maraudon: The Satyr Cellars",
+    "The Cabinet of Stars: The Dark Room", "The Mother Vein: The Far Workings", "The Exclusion Zone: The Fourth Reactor", "Hearthglen: The Vigil", "The House That Stayed: The Root Cellar", "The Weather House: The Storm Vault", "The Clutch: Where They Fell", "Jaedenar: The One They Got Wrong",
+    "The Marrow Shaft: The Old Bones", "Stratholme: The Carters' Rest", "Grom's Rest: The Deep Cut", "The First Spring: The Dry Font",
+    "The Great Cat's Den: Behind the Wall", "The Unanswered: The First Lamp", "The Big One: The Drowned Fleet", "Gurbashi Arena: The Champions' Vault",
     "The Bloodsail Raider: The Flooded Hold", "Mazthoril: The Buried Court", "Darkwhisper Gorge: The Far Side", "Scarlet Graveyard: The Fever Pit",
     "Jintha'Alor: Above the Last Step", "The Stair Under the Stair: The White Roost", "The Dipping House: The Chapel of Stubs", "The Last Lamp: The Lower Store",
     "The Hall of Sorting: The Struck Gallery", "The Royal Hive: The Nursery", "The Founders' Deep: The Eighth Tomb", "Tin Tamat: The Caravanserai",

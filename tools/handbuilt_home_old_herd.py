@@ -5,11 +5,11 @@ THE DRAWING. It's a canyon in the shape of an ox's skull, looking straight at yo
 it. You can see every one of them, lying on the ground, and grazing. They're shadows. There aren't any cattle.
 
     The Right Horn ....... the east (200,36): the way in from the Long Shadow            The Left Horn ....... the west (30,36): the road to Desolace
-    The Brow ............. the middle (116,52): his boot, as big as a hill               The Blaze ........... down the nose (116,88)
+    The Brow ............. the middle (116,52): the red table, with his cave under it               The Blaze ........... down the nose (116,88)
     Spur ................. the camp between the nostrils (116,122)                       The Left Ear, The Right Ear ... two box canyons, off to the sides
 
 HARD CONTRACTS (world/homebrew_zones.py)
-  (222, 22) <-> The Long Shadow   (10, 22) <-> Desolace North   (116, 40) <-> The Drover's Boot   (44, 88) <-> The Cowbell
+  (222, 22) <-> The Long Shadow   (10, 22) <-> Desolace North   (116, 40) <-> The Drover's Rest   (44, 88) <-> The Cowbell
 """
 import math
 
@@ -20,7 +20,7 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/long_shadow/baked_skull"
 NAME, REGION = "The Old Herd", D.REGION
 W, H = 232, 152
-SHADOW, BOOT, BELL = "The Long Shadow", "The Drover's Boot", "The Cowbell"
+SHADOW, BOOT, BELL = "The Long Shadow", "The Drover's Rest", "The Cowbell"
 DOORS = {(222, 22): (SHADOW, (215, 23)), (10, 22): ("Desolace North", (17, 23)), (116, 40): (BOOT, (116, 48)), (44, 88): (BELL, (44, 95))}
 CAVES = {(222, 22): ("ent_gate_sandstone", 7, 7), (10, 22): ("ent_gate_kodo_tusks", 7, 7), (116, 40): ("ent_redrock_crack", 8, 8), (44, 88): ("ent_savanna_cave", 8, 7)}
 START = (215, 23)
@@ -38,7 +38,7 @@ EARS = _both(lambda f: S.stroke([(f(84), 70), (f(66), 80), (f(46), 96)], [8, 11,
 LAND = SKULL + HORNS + EARS + S.rect(0, 14, 20, 31, 0.4, 5) + S.rect(212, 14, 232, 31, 0.4, 6) + S.rect(36, 84, 52, 100, 0.4, 7)
 EYES = _both(lambda f: S.ell(f(97), 62, 8, 5.5, 0.35 if f(1) == 1 else -0.35, 0.7, 8))
 #: his boot, standing on its heel in the middle of the forehead
-BOOTROCK = S.poly([(106, 14), (124, 14), (125, 37), (126, 43), (106, 43), (92, 43), (90, 38), (96, 34), (105, 32)], 0.6, seed=9)
+BOOTROCK = S.poly([(98, 20), (112, 12), (130, 17), (138, 29), (130, 43), (104, 43), (92, 34)], 1.6, seed=9)
 ROCK = S.rect(-20, -20, W + 20, H + 20) - LAND + EYES + BOOTROCK - S.rect(111, 40, 122, 52, 0.3, 10)
 NOSTRILS = _both(lambda f: S.ell(f(102), 129, 6, 4.4, 0, 0.6, 11))
 YARD = S.ell(116, 121, 11, 8, 0, 1.0, 12)

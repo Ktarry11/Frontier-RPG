@@ -23,7 +23,7 @@ START = {BIG: (74, 183), DRUM: (60, 107), BOX: (78, 83)}
 OUTSIDE = {BIG: (150, 26), DRUM: (72, 146), BOX: (200, 74)}
 FAST = (84, 92)
 DESC = {
-    BIG: "It's quiet in here. It isn't an empty sort of quiet. It's the quiet that you get in a room when somebody's holding up one finger, and everybody's stopped to hear.",
+    BIG: "You're inside the wave. It's green, and it's cold, and there are ships hanging in it with their lamps still lit. It's very quiet. It's the quiet that you get in a room when somebody's holding up one finger, and everybody's stopped to hear.",
     DRUM: "It's round, and the floor gives. You put your foot down, and it says 'boom', a long way under you. Something in here says 'boom' back.",
     BOX: "It's all folds. The walls go in, and they go out, and there's a wind that goes up it and comes down it again. It's very nearly a tune.",
 }
@@ -36,16 +36,14 @@ PLANS = {}
 PLANS[BIG] = dict(
     seed=3701,
     rooms={
-        "The Lobe": room(lobes((74, 164, 26, 20)), "pale", edge=_REEF), "The Bowl": room(lobes((88, 124, 26, 20)), "blue", edge=_WRECK), "The Little Flap": room(lobes((48, 118, 13, 12)), "pale", edge=[("fe_clam_basin", 3)]),
-        "Round the Rim": room(poly((120, 132), (140, 104), (148, 72), (140, 42), (118, 24), (88, 18), (58, 26), (40, 48), (36, 74), (54, 76), (58, 56), (72, 42), (90, 36), (112, 40), (126, 56), (130, 76), (122, 98), (106, 116)), "blue", edge=_WRECK),
-        "The Inner Fold": room(lobes((92, 64, 15, 12)), "foam", edge=[]),
-        "The Way In to It": room(lobes((84, 89, 16, 9)), "deep", edge=[("fe_coral_brazier", 3)]),
-        "The One Behind It": room(lobes((164, 40, 13, 18)), "deep", edge=[]),
+        "The Green Step": room(poly((58, 162), (90, 162), (96, 176), (86, 186), (60, 186), (52, 176)), "pale", edge=_REEF), "The Patience's Deck": room(poly((100, 120), (152, 104), (168, 112), (152, 132), (108, 144), (94, 134)), "deck", edge=_WRECK),
+        "The Cold Pocket": room(lobes((30, 126, 18, 15)), "pale", edge=[("fe_clam_basin", 3)]), "The Long Bend": room(poly((146, 78), (128, 52), (100, 38), (66, 34), (40, 44), (28, 62), (42, 74), (58, 58), (92, 56), (116, 70), (134, 92)), "blue", edge=_WRECK),
+        "The Quiet": room(lobes((80, 90, 21, 14)), "deep", edge=[("fe_coral_brazier", 3)]), "The One Behind It": room(lobes((164, 40, 13, 18)), "deep", edge=[]),
     },
-    links=[([(76, 164), (84, 130)], 15, "pale"), ([(86, 120), (48, 118)], 11, "blue"), ([(94, 122), (122, 116)], 13, "blue"), ([(48, 66), (90, 64)], 11, "foam"), ([(90, 64), (86, 90)], 9, "foam"), ([(136, 52), (162, 42)], 9, "deep")],
-    pools=[], floors={"pale": ("cold_lands/ground/cl_river_ice", .92), "blue": (WT + "wt_sea", .8), "deep": (FE + "fe_sea_deep", .95), "foam": ("cold_lands/ground/cl_snow_wind", .8)}, walls={"wall": (FE + "fe_sea_deep", .34)}, glows=[("deep", (150, 220, 255), 3.0, .16), ("pale", (170, 255, 250), 3.0, .08)],
-    bosses=[(98, 122, "The Shark at the Very Front"), (138, 70, "Captain Tull, One Arm Up"), (62, 34, "The Undertow"), (84, 87, "The Big One, Listening"), (165, 38, "The Seventh Wave")], final="The Big One, Listening",
-    dressing=[*each(5, ("stv_boat_wreck", 124, 34), ("stv_boat_wreck", 142, 90)), *each(4, ("stv_ships_bell", 104, 30), ("stv_anchor", 44, 56), ("stv_rowboat", 60, 172), ("dh_rowboat", 102, 134)), *each(3, ("stv_buoy", 88, 168), ("sn_rope_coil", 132, 60))], bits=[], chests=[(42, 122), (94, 60), (58, 156)],
+    links=[([(74, 172), (74, 186)], 13, "pale"), ([(76, 166), (92, 148), (110, 134)], 13, "blue"), ([(64, 166), (44, 146), (34, 134)], 11, "blue"), ([(150, 110), (150, 94), (142, 80)], 13, "blue"), ([(34, 66), (44, 82), (64, 88)], 11, "blue"), ([(134, 58), (150, 48), (162, 42)], 9, "deep")],
+    pools=[], floors={"pale": ("cold_lands/ground/cl_river_ice", .74), "blue": (WT + "wt_sea", .8), "deep": (FE + "fe_sea_deep", .95), "deck": ("worldtree/ground/wt_heartwood_floor", .62)}, walls={"wall": (FE + "fe_sea_deep", .34)}, glows=[("deep", (150, 220, 255), 3.0, .16), ("pale", (170, 255, 250), 3.0, .08)],
+    bosses=[(86, 154, "The Shark at the Very Front"), (138, 118, "Captain Tull, One Arm Up"), (62, 46, "The Undertow"), (82, 88, "The Big One, Listening"), (165, 38, "The Seventh Wave")], final="The Big One, Listening",
+    dressing=[*each(5, ("stv_boat_wreck", 120, 58), ("stv_boat_wreck", 110, 126)), *each(4, ("stv_ships_bell", 150, 112), ("stv_anchor", 36, 54), ("stv_rowboat", 62, 176), ("dh_rowboat", 26, 118)), *each(3, ("stv_buoy", 86, 180), ("sn_rope_coil", 124, 136))], bits=[], chests=[(24, 132), (96, 94), (158, 116)],
 )
 PLANS[DRUM] = dict(
     seed=3702,
@@ -64,7 +62,7 @@ PLANS[BOX] = dict(
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 BA, LF, CW, SG, SK = "Sailor, Still Bailing", "Lantern-Fish That Got Lost", "Pocket of Cold Water", "Siren Who's Forgotten Hers", "Crab in the Captain's Hat"
-TRASH = {BIG: [(74, 160, 37, (CW, CW, LF)), (88, 134, 37, (SK, SK, BA)), (50, 118, 37, (LF, LF, LF)), (120, 118, 38, (BA, BA, SK)), (142, 92, 38, (BA, BA, BA)), (134, 44, 38, (SG, CW, CW)), (100, 28, 38, (LF, SG, LF)), (46, 52, 39, (CW, CW, SG)), (66, 66, 39, (SG, SG, CW))]}
+TRASH = {BIG: [(72, 174, 37, (CW, CW, LF)), (34, 128, 37, (LF, LF, LF)), (106, 136, 37, (CW, CW, BA)), (118, 128, 38, (BA, BA, CW)), (150, 106, 38, (BA, BA, BA)), (138, 80, 38, (SG, CW, CW)), (108, 50, 38, (LF, SG, LF)), (82, 44, 39, (CW, CW, SG)), (40, 72, 39, (SG, SG, CW))]}
 
 
 def packs(name):
@@ -72,7 +70,7 @@ def packs(name):
 
 
 _DUST = {"sprites": ["p_mote_arcane"], "count": 9, "size": 0.35, "fall": -3, "wind": 1, "sway": 6, "spin": 0}
-_SLUG = {BIG: "ear", DRUM: "drum", BOX: "box"}
+_SLUG = {BIG: "hollow", DRUM: "drum", BOX: "box"}
 for _f, _p in PLANS.items():
     _s = _SLUG[_f]
     _p.update(size=SIZE[_f], door=DOOR[_f], start=START[_f], desc=DESC[_f], region=REGION[_f], slug="standingsea_" + _s, baked=f"assets/tiles/standing_sea/baked_{_s}", packs=packs(_f), effects=dict(shade={"layer": "shade_cave_vignette", "strength": .12}, particles=_DUST))

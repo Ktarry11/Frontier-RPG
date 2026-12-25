@@ -11,7 +11,7 @@ from tools import handbuilt_home_snow_globe as TW
 
 KEY, PREFIX = "snow_globe", "sgl"
 GLOBE, SHELF = "The Snow Globe", "The Mantelpiece"
-CAT, NUT, CRACKER = "The Sleeping Cat", "The Walnut", "The Cracker"
+CAT, NUT, CRACKER = "The Great Cat's Den", "The Walnut", "The Cracker"
 PARENT, DEEPS = SHELF, "handbuilt_home_snow_globe_deeps"
 PARENTS = {NUT: GLOBE}
 OPEN = {GLOBE: "handbuilt_home_snow_globe", SHELF: "handbuilt_home_mantelpiece"}
@@ -42,14 +42,14 @@ ROSTER = {
     "The Spider in the Clock": _m("beast_large", 11, 11, "spider_3", "rare", "nature", ["Spins", "Grabs the Minute Hand", "Wraps You for Later", "All the Time in the World"], SHELF, 1.7),
     "The Cuckoo Who's Never Been Let Out": _m("beast_fast", 11, 11, "cs_clockwork_owl", "rare", "physical", ["Cuckoo", "Cuckoo, Again", "Bonk", "Thirteen O'Clock"], SHELF, 1.7),
     # ---------------------------------------------------------------- the Cat
-    "Flea, On the Hop": _m("beast_fast", 9, 10, "st_bark_beetle", "beast", "physical", ["Boing", "Has a Bite", "Boing, Again"], CAT),
-    "Hairball, Nearly Up": _m("elemental_bruiser", 9, 11, "cs_thorn_bramble", "bruiser", "nature", ["Hup", "Hup, Hup", "Better Out Than In"], CAT),
-    "Purr That's Got Loose": _m("elemental_caster", 10, 11, "rd_hollow_echo", "caster", "nature", ["Prr", "Rattles Your Knees", "Rather Nice, Really"], CAT),
-    "Mouse, Only Dreamed": _m("beast_fast", 11, 11, "rat_plague_1", "beast", "shadow", ["Runs Very Slowly", "Isn't There When You Hit It", "Lets Her Win"], CAT),
-    "The Flea Who Runs the Place": _m("beast_large", 9, 9, "st_beetle_mother", "boss", "physical", ["Rent's Due", "Jumps the Queue", "Has a Good Drink"], CAT, 2.2),
+    "Cat Flea": _m("beast_fast", 9, 10, "st_bark_beetle", "beast", "physical", ["Jumps", "Bites", "Jumps Again"], CAT),
+    "Hooked Burr": _m("elemental_bruiser", 9, 11, "cs_thorn_bramble", "bruiser", "nature", ["Hooks In", "Sticks", "Digs"], CAT),
+    "Cold Draft": _m("elemental_caster", 10, 11, "elemental_air_3", "caster", "nature", ["Gets Down Your Neck", "Whistles", "Blows the Lamp Out"], CAT),
+    "Wall Rat": _m("beast_fast", 11, 11, "rat_plague_1", "beast", "shadow", ["Bites Your Ankle", "Runs Up the Wall", "Drops on You"], CAT),
+    "The Old Flea": _m("beast_large", 9, 9, "st_beetle_mother", "boss", "physical", ["Jumps on You", "Bites Deep", "Has a Good Drink"], CAT, 2.2),
     "The Bell She Lost": _m("elemental_bruiser", 10, 10, "um_tolling_bell", "boss", "physical", ["Tinkle", "Rolls Off", "Gives You Away"], CAT, 2.3),
-    "The Burr She Can't Reach": _m("elemental_bruiser", 11, 11, "um_old_mother_thistle", "boss", "physical", ["Hooks In", "Digs a Bit Deeper", "Likes It Here"], CAT, 2.5),
-    "The Mouse She Dreams About": _m("beast_large", 11, 11, "ps_boss_breach_gnawer", "boss", "physical", ["Is Bigger Than You'd Think", "Gets Away", "Turns Round"], CAT, 2.5),
+    "The Burr in Her Side": _m("elemental_bruiser", 11, 11, "um_old_mother_thistle", "boss", "physical", ["Hooks In", "Digs a Bit Deeper", "Likes It Here"], CAT, 2.5),
+    "The Rat She Never Caught": _m("beast_large", 11, 11, "rat_plague_2", "boss", "physical", ["Is Bigger Than You'd Think", "Gets Away", "Turns Round"], CAT, 2.5),
     # ---------------------------------------------------------------- the caves
     "Weevil in Residence": _m("beast_fast", 6, 7, "cs_heartwood_beetle", "beast", "physical", ["Chews", "Has Paid Up to March", "Slams the Door"], NUT),
     "Bit of Shell": _m("elemental_bruiser", 6, 8, "st_pumice_golem", "bruiser", "physical", ["Sharp Side", "Curved Side", "Under Your Bare Foot"], NUT),
@@ -58,8 +58,8 @@ ROSTER = {
     "Snap That Didn't Go Off": _m("elemental_caster", 8, 10, "cs_spark_imp", "caster", "fire", ["Fizz", "Wait for It", "Snap"], CRACKER),
     "The Joke That Nobody Got": _m("elemental_bruiser", 10, 10, "cs_page_golem", "boss", "physical", ["Knock, Knock", "Explains Itself", "Tells It Again, Louder"], CRACKER, 2.2),
 }
-HEAVY = {"The Flea Who Runs the Place": "Lands on You From a Mile Up", "The Bell She Lost": "Dong", "The Burr She Can't Reach": "All of Its Hooks", "The Mouse She Dreams About": "It's Behind You", "The Nutcracker, Off Duty": "Shuts His Mouth", "The Joke That Nobody Got": "The Punchline"}
-HEROIC_ONLY = ("The Mouse She Dreams About",)
+HEAVY = {"The Old Flea": "Lands on You From the Rafters", "The Bell She Lost": "Dong", "The Burr in Her Side": "All of Its Hooks", "The Rat She Never Caught": "It's Behind You", "The Nutcracker, Off Duty": "Shuts His Mouth", "The Joke That Nobody Got": "The Punchline"}
+HEROIC_ONLY = ("The Rat She Never Caught",)
 TABLES = {
     GLOBE: {"open_zone": {"Loose Snowflake": 4, "Robin Off a Card": 3, "Squirrel With a Grudge": 3}, "subzones": {
         "Little Flurry": None, "The Stand": None, "The Pines": {"Robin Off a Card": 6, "Squirrel With a Grudge": 4}, "The Hill": {"Snowman With Ideas": 6, "Loose Snowflake": 3, "The Snowman Who Ate the Carrot": 0}, "The Pond": {"Squirrel With a Grudge": 5, "Loose Snowflake": 4},
@@ -86,21 +86,21 @@ POOLS = {
     "The Fairy Off the Top of the Tree": [("Wand With a Star on the End", "ranged", "of the Invoker", _w("wand"), I), ("Slightly Bent Wings", "back", "of the Restorer", _a("cloth"), H), ("Slippers of One Leg", "feet", "of the Prophet", _a("cloth"), H), ("Tinsel Belt", "waist", "of the Hunt", _a("mail"), A)],
     "The Spider in the Clock": [("Silk Off the Big Wheel", "legs", "of the Sorcerer", _a("cloth"), I), ("Minute Hand", "main_hand", "of the Champion", _w("sword_1h"), S), ("Eight Small Boots, Knotted", "feet", "of the Monkey", _a("leather"), A), ("Cogwheel Buckler", "off_hand", "of the Defender", _w("shield"), S)],
     "The Cuckoo Who's Never Been Let Out": [("Little Blue Door", "off_hand", "of the Eagle", _w("shield"), X), ("Spring-Loaded Jerkin", "chest", "of the Tiger", _a("leather"), A), ("Beak of the Thirteenth Hour", "main_hand", "of the Hunt", _w("dagger"), A), ("Chain Off the Weights", "neck", "of the Prophet", None, H)],
-    "The Flea Who Runs the Place": [("Rent Book", "off_hand", "of the Invoker", _w("tome"), I), ("Spring-Heeled Shoes", "feet", "of the Hunt", _a("mail"), A), ("Sharp Little Straw", "main_hand", "of the Tiger", _w("dagger"), A), ("Landlord's Waistcoat", "chest", "of the Champion", _a("mail"), S)],
+    "The Old Flea": [("Rent Book", "off_hand", "of the Invoker", _w("tome"), I), ("Spring-Heeled Shoes", "feet", "of the Hunt", _a("mail"), A), ("Sharp Little Straw", "main_hand", "of the Tiger", _w("dagger"), A), ("Landlord's Waistcoat", "chest", "of the Champion", _a("mail"), S)],
     "The Bell She Lost": [("Red Ribbon Collar", "neck", "of the Champion", None, S), ("Clapper, Muffled", "main_hand", "of the Defender", _w("mace_1h"), S), ("Hush-Lined Hood", "head", "of the Restorer", _a("cloth"), H), ("Gloves for Holding It Still", "hands", "of the Monkey", _a("leather"), A)],
-    "The Burr She Can't Reach": [("Back-Scratcher", "two_hand", "of the Champion", _w("polearm"), S), ("Burr-Hook Pauldrons", "shoulder", "of the Defender", _a("plate"), S), ("Ginger Fur Trews", "legs", "of the Tiger", _a("leather"), A), ("Root of the Trouble", "main_hand", "of the Prophet", _w("mace_1h"), H)],
-    "The Mouse She Dreams About": [("Cloak With a Tail on It", "back", "of the Monkey", _a("cloth"), A), ("Whisker, as Long as a Lance", "two_hand", "of the Hunt", _w("polearm"), A), ("Very Large Round Ears", "head", "of the Sorcerer", _a("cloth"), I), ("Cheese She Never Sees", "ring", "of the Restorer", None, H)],
+    "The Burr in Her Side": [("Back-Scratcher", "two_hand", "of the Champion", _w("polearm"), S), ("Burr-Hook Pauldrons", "shoulder", "of the Defender", _a("plate"), S), ("Ginger Fur Trews", "legs", "of the Tiger", _a("leather"), A), ("Root of the Trouble", "main_hand", "of the Prophet", _w("mace_1h"), H)],
+    "The Rat She Never Caught": [("Cloak With a Tail on It", "back", "of the Monkey", _a("cloth"), A), ("Whisker, as Long as a Lance", "two_hand", "of the Hunt", _w("polearm"), A), ("Very Large Round Ears", "head", "of the Sorcerer", _a("cloth"), I), ("Cheese She Never Sees", "ring", "of the Restorer", None, H)],
     "The Nutcracker, Off Duty": [("Lever Out of His Back", "main_hand", "of the Champion", _w("mace_1h"), S), ("Painted-On Jacket", "chest", "of the Defender", _a("plate"), S), ("Cotton-Wool Beard", "neck", "of the Invoker", None, I), ("Half a Walnut, Handled", "off_hand", "of the Eagle", _w("shield"), X)],
     "The Joke That Nobody Got": [("Punchline, Finally", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Paper Crown, Gold Side Out", "head", "of the Prophet", _a("cloth"), H), ("Tiny Set of Screwdrivers", "ring", "of the Monkey", None, A), ("Plastic Comb of Protection", "waist", "of the Eagle", _a("mail"), Y)],
 }
 LORE = {
-    CAT: "She's fourteen, and she's ginger, and she's got a name, but she's never told it to anybody. She'll let you walk on her if you're small enough. There's a warm patch, right in the middle of her back, where two people used to put their hands.",
+    CAT: "The old giant's got a hunting cat, and she's fourteen, and she's ginger. She used to bring him home a bear. She sleeps behind his chimney now, where the bricks stay warm, and she'll let you walk right by her if you're small enough. There's a worn place on her back, where two people used to put their hands.",
     NUT: "It rolled in when the globe was tipped. It's been on the sideboard since the year before last, because nobody's got the teeth for it. There's a family of mice living in the left half, and they've never told him that they're there.",
     CRACKER: "You need two people. He puts it out every midwinter, by the clock, and he looks at it, and he puts it away again. The cat's had a go at it. It's got a hat in it, and a snap, and a very small set of screwdrivers.",
-    "The Flea Who Runs the Place": "There are four hundred fleas on her, and he's got every one of them paying by the week. He's had cards printed. He'll tell you that it's a very desirable area, with central heating.",
-    "The Bell She Lost": "It's got one job, and it's to let the birds know. It came off, and it rolled down into the fur under her chin, and it's been ringing itself ever since, in case that anybody had stopped being warned.",
-    "The Burr She Can't Reach": "It only wanted a lift. It got its hooks in, by the back gate, and it had a look round, and it was warm. It's put down roots. She's very patient about it, for somebody who's got a burr the size of a house between her shoulders.",
-    "The Mouse She Dreams About": "She's never caught one. She'd be mortified if you told anybody. She dreams about this one most nights, and it's a good deal bigger than she is, and her feet go.",
+    "The Old Flea": "It's as big as a dog, because she's as big as a barn. It's been on her since she was a kitten, and it's had the best place for all of that time, and it's bitten every one of the others off it.",
+    "The Bell She Lost": "The giant hung it on her so that the birds would have a chance. It's bronze, and there's a rune in it. It came off in the scraps, and it's been ringing itself ever since, and it wakes her up every time that she nods off.",
+    "The Burr in Her Side": "It only wanted a lift. It got its hooks in, out in the garden, and it had a look round, and it was warm. It's put down roots. She's very patient about it, for somebody who's got a thorn bush growing between her shoulders.",
+    "The Rat She Never Caught": "There's always one. She's sat by that hole every night for fourteen years. It's got a notch in its ear from the only time that she got close. It's nearly as old as she is, and it'd miss her.",
     "The Nutcracker, Off Duty": "He's got one lever, and one job, and a very fine jacket. He was put next to the nuts, and then he was put on top of the nuts, and nobody ever told him if he was supposed to be guarding them.",
     "The Joke That Nobody Got": "It's been folded up in the dark for eleven years, waiting for somebody to say 'Go on, then, what does it say?' It's quite a good one. It's only that it's forgotten how to stop.",
 }

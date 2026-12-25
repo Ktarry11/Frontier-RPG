@@ -12,7 +12,7 @@ from tools import handbuilt_home_backwater as TW
 
 KEY, PREFIX = "backwater", "bkw"
 VALLEY, HEAD = "The Backwater", "The Headwaters"
-CUP, PUMP, MOUTH = "The First Cup", "The Pump House", "The Old Mouth"
+CUP, PUMP, MOUTH = "The First Spring", "The Pump House", "The Old Mouth"
 PARENT, DEEPS = HEAD, "handbuilt_home_backwater_deeps"
 PARENTS = {MOUTH: VALLEY}
 OPEN = {VALLEY: "handbuilt_home_backwater", HEAD: "handbuilt_home_headwaters"}
@@ -50,7 +50,7 @@ ROSTER = {
     "Salvage Hand": _m("humanoid_rogue", 22, 23, "cv_tunnel_goblin", "warrior", "physical", ["Prybar", "Was That Yours?", "Bag Over the Head"], CUP),
     "Wall-Climbing Crayfish": _m("beast_large", 22, 24, "cs_pool_crayfish", "bruiser", "physical", ["Big Claw", "Little Claw", "Drops In"], CUP),
     "Captain's Man": _m("humanoid_warrior", 23, 24, "drowned_sailor_1", "warrior", "shadow", ["Cutlass Drill", "Aye Aye", "Goes Down With You"], CUP),
-    "Painted Lady": _m("humanoid_caster", 23, 24, "dm_noble_lady", "caster", "frost", ["Pours", "Flat of Her Fan", "Steps Off the Wall"], CUP),
+    "Font Maiden": _m("humanoid_caster", 23, 24, "dm_noble_lady", "caster", "frost", ["Pours", "Cold Marble Hand", "Steps Off the Wall"], CUP),
     "Mags Rustbucket, in the Big Suit": _m("humanoid_warrior", 22, 22, "abyss_the_hollow_diver", "boss", "physical", ["Lead Boot", "Diver's Knife", "Knocks on the Glass"], CUP, 2.4),
     "The Shoal, All Together": _m("beast_large", 23, 23, "sun_glassfin_shoal", "boss", "frost", ["Silver Side", "Ten Thousand Tails", "Swims Through You"], CUP, 2.5),
     "Captain Oakes, Still Going Down": _m("humanoid_warrior", 23, 23, "sea_rare_captain_abernathy_cole", "boss", "shadow", ["Captain's Cutlass", "Salute", "Steady as She Goes"], CUP, 2.5),
@@ -103,7 +103,7 @@ POOLS = {
     "The Landlord of the Low Tide": [("Landlord's Knocking Claw", "main_hand", "of the Champion", _w("fist_weapon"), A), ("Rent-Book", "off_hand", "of the Restorer", _w("tome"), H), ("Barnacled Pauldrons", "shoulder", "of the Defender", _a("plate"), S), ("Sideways Slippers", "feet", "of the Invoker", _a("cloth"), I)],
 }
 LORE = {
-    CUP: "There's a spring at the top of the hill, and under it there's this. Somebody made it, a very long time ago, to pour the first of the water out with, and it was so big that the hill grew over it. The river came out of the lip of it for nine thousand years. It's going back in.",
+    CUP: "There's a spring at the top of the hill, and somebody built a temple round it, a very long time ago. People would climb up on the first day of the year with a cup of water, and they'd pour it back in and say thank you. The river came out under the door for nine thousand years. It's going back in.",
     PUMP: "It was put in by public subscription, so that nobody in Millward would have to walk up to the spring any more. There was a band. It's never broken down in sixty years, and nobody's ever been back up here to look at it.",
     MOUTH: "This used to be under the sea at high water. The sea went off up the valley last year, and it left the door open. There's one crab in here who's bought up all of the pools.",
     "Mags Rustbucket, in the Big Suit": "She was hired to find out why the river was running backwards. She found a room that everything in the sea washes up in, sooner or later, for nothing. She sent back a report that said, 'Still looking.'",

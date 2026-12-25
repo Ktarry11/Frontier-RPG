@@ -32,7 +32,7 @@ class ColdFront(Patterned):
              M("wall", "Still Got His Coat On", heroic=True, every=(0, 6), first=4, power=(0, -0.6), turns=2, thorns=(0, 0.25))]
 
 
-@boss("The Man Who Said It Wouldn't Rain")
+@boss("The Forecaster, Who's Never Wrong")
 class WouldntRain(Patterned):
     KIT = (0.7, 0.82)
     MECHS = [M("cast", "It Won't Rain", every=(6, 5), first=2, window=2, power=(0.32, 0.85), school="holy", punish=(3, 9)),

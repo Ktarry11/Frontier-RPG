@@ -9,7 +9,7 @@ UW, UC = "undead_warrior", "undead_caster"
 BOSSES = {
     "Old Scald, Who Kept It Warm": (B, "hz_mar_boss_stonefed", None, "fire", ("Hot Knuckle", "Ladle of Lava", "Bellows Breath", "Spits Cinders", "Tops It Up", "Held Under the Surface", "It's Gone Cold in Here"), True, 2.8),
     "What Was Asleep on the Bottom": (B, "hb_firstborn_ember", None, "fire", ("Heavy Arm", "Rolls Over", "Knee the Size of You", "Shakes Off the Crust", "Stretches", "Picks You Up to Look", "Wants to Go Back to Sleep"), True, 2.8),
-    "The Thousandth Sheep": (BL, "sk_cloud_sheep", None, "nature", ("Butt", "Hoof", "Over the Fence", "Wool Everywhere", "The Whole Flock Jumps", "Sat On", "Nobody's Ever Got This Far"), True, 2.5),
+    "The Stag Naralex Dreamed": (BL, "md_dreamt_stag", None, "nature", ('Antlers', 'Hooves', 'Runs You Down', 'Shakes Off the Dew', 'Bellows', 'Stands Over the Sleepers', "It's Got His Eyes"), True, 2.5),
     "The Dream With Nobody In It": (C, "md_boss_moondream", None, "arcane", ("Soft Hand", "Where You Left Your Keys", "Falling, Suddenly", "The Stairs Go On", "Everybody You Know Is Here", "Can't Run", "Don't Wake Up"), True, 2.8),
     "The Cellarman, Who Only Sniffs": (W, "strat_boss_magistrate", None, "shadow", ("Corkscrew", "Swirl", "Bottle Over the Head", "Uncorks a Good One", "The Whole Bottom Shelf", "Notes of Iron", "He's Had a Drop"), True, 2.4),
     "The Thirteenth Guest": (BL, "rl_hollowmother", None, "physical", ("Fish Knife", "Other Fish Knife", "Main Course", "Clears the Table", "Howls for the Bill", "Napkin Round Your Neck", "Hasn't Eaten Since the Funeral"), True, 3.2),
@@ -43,10 +43,10 @@ TRASH_ROWS = {
     "Crust-Walker": (B, "sg_slag_crawler", (L,), "Hot Claw", "fire", "Cracks Open", "dot"),
     "Bathwater Cinder": (B, "elemental_fire_3", (L,), "Lukewarm Slap", "fire", "Flares Up", "debuff"),
     "Trogg With a Bucket": (W, "trogg", (L,), "Bucket, Swung", "physical", "Bucket, Emptied", "stun"),
-    "Sleepwalker, Late for Work": (HR, "md_sleepwalker_b", (WK,), "Briefcase", "physical", "Pushes Past", "stun"),
-    "Stag Full of Meaning": (BL, "md_dreamt_stag", (WK,), "Antler", "nature", "Looks Right Through You", "debuff"),
-    "Pillow Moth": (BF, "sk_sky_moth", (WK,), "Soft Wing", "nature", "Drowsy Dust", "dot"),
-    "Sheep, Already Counted": (BL, "sk_cloud_sheep", (WK,), "Bump", "physical", "Doesn't Look Where It's Jumping", "stun"),
+    "Sleepwalker, Long Lost": (HR, "md_sleepwalker_b", (WK,), "Briefcase", "physical", "Pushes Past", "stun"),
+    "Doe With No Shadow": (BL, "md_dreamt_stag", (WK,), "Antler", "nature", "Looks Right Through You", "debuff"),
+    "Drowse-Moth": (BF, "sk_sky_moth", (WK,), "Soft Wing", "nature", "Drowsy Dust", "dot"),
+    "Ram That Isn't Real": (BL, "sk_cloud_sheep", (WK,), "Bump", "physical", "Doesn't Look Where It's Jumping", "stun"),
     "Dinner Guest, Seated": (W, "worgen_1", (CE,), "Fork", "physical", "Reaches Across", "bleed"),
     "Worg From Under the Table": (BF, "worg_5", (CE,), "Ankle Bite", "physical", "Begs, Horribly", "bleed"),
     "Shade With the Good Bottle": (UC, "dw_spectral_servant", (CE,), "Topped Up", "shadow", "More, Sir?", "heal"),
@@ -90,8 +90,8 @@ A, P = "armor", "weapon"
 LOOT = {
     "Old Scald, Who Kept It Warm": [("Lake-Skimmer's Long Ladle", "main_hand", P, "mace_2h", "strength_crit"), ("Gloves for Testing the Water", "hands", A, "cloth", "fire"), ("Tidemark Girdle", "waist", A, "plate", "tank_any"), ("Warm Side of the Rock", "back", A, None, "healer")],
     "What Was Asleep on the Bottom": [("Crust It Slept Under", "chest", A, "plate", "bulwark"), ("Molten Pillow", "off_hand", P, "tome", "fire"), ("The Lake's Own Plug", "main_hand", P, "fist_weapon", "agility"), ("Striders for a Dry Lake", "feet", A, "mail", "hunter_crit")],
-    "The Thousandth Sheep": [("Fleece Nobody Counted", "shoulder", A, "cloth", "high_healer"), ("Leap-Worn Hooves", "feet", A, "leather", "agility"), ("Bell of the Last in Line", "neck", A, None, "spirit_caster"), ("Fence-Topper's Crook", "main_hand", P, "staff", "wildheart")],
-    "The Dream With Nobody In It": [("Nightcap of Someone Else's Dream", "head", A, "cloth", "arcane_crit"), ("The Coat You Were Wearing", "chest", A, "leather", "healer"), ("Key You Couldn't Find", "main_hand", P, "dagger", "caster_crit"), ("Ring From the Good Dream", "ring", A, None, "tank_any")],
+    "The Stag Naralex Dreamed": [("Mantle of Dream-Moss", "shoulder", A, "cloth", "high_healer"), ("Hooves That Left No Print", "feet", A, "leather", "agility"), ("Bell From Another Morning", "neck", A, None, "spirit_caster"), ("Antler-Topped Crook", "main_hand", P, "staff", "wildheart")],
+    "The Dream With Nobody In It": [("Hood of Someone Else's Dream", "head", A, "cloth", "arcane_crit"), ("The Coat You Were Wearing", "chest", A, "leather", "healer"), ("Key You Couldn't Find", "main_hand", P, "dagger", "caster_crit"), ("Ring From the Good Dream", "ring", A, None, "tank_any")],
     "The Cellarman, Who Only Sniffs": [("Corkscrew of the Good Cellar", "main_hand", P, "dagger", "rogue_crit"), ("Cellarman's Leather Apron", "waist", A, "leather", "bear"), ("Sleeves Rolled to the Elbow", "wrist", A, "cloth", "shadow"), ("Cobwebbed Vintage Greaves", "legs", A, "plate", "strength_hit")],
     "The Thirteenth Guest": [("Chair at the Head of the Table", "off_hand", P, "shield", "tank_weapon"), ("Carving Knife for Thirteen", "main_hand", P, "sword_1h", "strength_haste"), ("Pelt of the Uninvited", "shoulder", A, "leather", "assassin"), ("Napkin Ring, Bitten", "ring", A, None, "agility")],
     "The Last of the Tide": [("Hauberk of the Held-Back Sea", "chest", A, "mail", "tide_healer"), ("Brine-Heavy Treads", "feet", A, "plate", "crusader"), ("A Good Handful of Sea", "off_hand", P, "tome", "healer"), ("Low-Water Bracers", "wrist", A, "leather", "assassin")],
@@ -128,8 +128,7 @@ TRINKETS = {
 LORE = {
     L: "There's always been a lake of fire under Orgrimmar. One night it went down, a hand's width at a time, and it left a ring on the rock for every hour. The troggs were delighted. Then they found "
        "out what had been lying on the bottom of it.",
-    WK: "The druids went to sleep in these caves, and they weren't the first who had. Everybody who ever nodded off down here has left a dream behind them, and the dreams have got to be somewhere. It's always "
-        "ten in the morning here.",
+    WK: "Naralex wasn't the first druid to lie down in these caves, and he had the sense to post a guard. There'd been a whole circle of them, before him, who hadn't. They wanted to see a morning with nobody's war in it. It's still going on. They've been asleep for so long that it'd kill them to be woken.",
     CE: "Arugal kept a good cellar. He didn't care for wine. Every time that somebody was changed he had the first howl drawn off and corked, with the name and the year, and he was very proud of how they were "
         "coming on.",
     DY: "The sea's been in this temple for ten thousand years. It isn't now. It's been pulled back from five aisles and a well, and it's stood up at the far end, shaking. Something's breathed in, and it can't "
@@ -146,10 +145,8 @@ BOSS_LORE = {
                                    "angry. He's very, very worried.",
     "What Was Asleep on the Bottom": "It lay down on the bottom of the lake when the world was hot all over, and it pulled the fire up over its head. It's never done anybody any harm. It's just had its covers taken off, though, and it's "
                                      "looking for whoever did it.",
-    "The Thousandth Sheep": "People who can't sleep count sheep, and they're always gone by three hundred. There's a thousandth one. It's been standing in the queue behind that fence for as long as anyone's been tired, and it's never "
-                            "had its turn.",
-    "The Dream With Nobody In It": "Somebody died in the middle of a dream, and the dream went on. It's got a house in it, and a summer, and somebody's mother calling from the kitchen. It only needs a person. It'll "
-                                   "be so good to you if you'll stay.",
+    "The Stag Naralex Dreamed": "He dreamed it to look after the others, and he made it out of the best of what he could remember. Then his own dream went wrong, and it felt it go. It's got his eyes. It's still guarding them, and it's guarding them from everybody.",
+    "The Dream With Nobody In It": "One of them died in the middle of it, and the dream went on without her. It's got a house in it, and a summer, and somebody calling from the kitchen. It only needs a person. It'll be so good to you if you'll stay.",
     "The Cellarman, Who Only Sniffs": "He was told never to drink the stock, and he never has. He pulls the cork, and he has a sniff, and he writes it down. He's been doing it for eleven years. He's got hair on the backs of his hands "
                                       "now, and he's put that down as well.",
     "The Thirteenth Guest": "Arugal had twelve to dinner the night that he changed them. The thirteenth place was for his son. Nobody was sitting there when the lights went out, and somebody was when they came back on, and she's "

@@ -96,7 +96,7 @@ POOLS = {
     "The Clapper": [("Jonas's Other Hammer", "two_hand", "of the Champion", _w("mace_2h"), S), ("Mitts That Slid All the Way Down", "hands", "of the Monkey", _a("leather"), A), ("Little Handbell", "off_hand", "of the Restorer", None, H), ("Bronze-Green Bracers", "wrist", "of the Eagle", _a("mail"), X)],
 }
 LORE = {
-    CLUTCH: "She laid six, and there's one left. It's as big as a town hall, and it's cracked straight across, and it's been warm in there for years. Whatever lives in there never stops being hungry, and everybody in Husk thinks that it's hers.",
+    CLUTCH: "She laid six, and there's one left that's warm. The nest was only as big as a cart when she went. They've kept on building it, because the thing in the middle of it keeps on growing, and it never stops being hungry, and everybody in Husk thinks that it's hers.",
     BELL: "It's only a little bell, for a bird to play with. It'd hold a church. It's meant to ring when she comes home, and somebody ought to go up and find out why it hasn't.",
     "The Weaver, Who Never Finishes": "He's been building that nest since the day that she left, and he's got it nearly right a hundred times. If you're standing in a line then he'll take it for a loose thread.",
     "Auntie Magpie": "She minds the eggs, and she minds your watch as well, and your spoons. She'll have the next thing that you were going to do, too, if you leave it lying about.",
@@ -387,7 +387,7 @@ QUESTS = [
       "Three of them, and we saw them off! I shouted 'Shoo'. Did you hear me? I shouted it twice.\n\nThe ginger one didn't move, did she? She only yawned. I think I'll do the west end for a bit.",
       U),
     Q("oc_christening_spoons", "Christening Spoons", INN, "Christening", 15, 18,
-      "When there's a baby born in Husk we have a spoon made for it, with a sunflower on. It's the one nice thing that anybody owns. They started going missing about when the chick came, and we all thought that it was each other. There were two families who stopped speaking! Then I was up there last week with the bread, and I saw something shine, right inside the egg. It's magpies that have got them. There's a whole firm in there with an old auntie running it. "
+      "When there's a baby born in Husk we have a spoon made for it, with a sunflower on. It's the one nice thing that anybody owns. They started going missing about when the chick came, and we all thought that it was each other. There were two families who stopped speaking! Then I was up there last week with the bread, and I saw something shine, right in the wall of the nest. It's magpies that have got them. There's a whole firm in there with an old auntie running it. "
       "Three of those spoons are the Pells' and the Loams'. Get them off any Magpie on Commission, and I might get them all to sit at one table.",
       [fetch("ocq_spoon", 3)],
       "You'd better count your buttons on the way out.",
