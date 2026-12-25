@@ -1,0 +1,721 @@
+{
+  "_notes": "The Mantelpiece's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/snow_globe_data.py.",
+  "The Snowman Who Ate the Carrot": [
+    {
+      "name": "Scarf That Held Him Together",
+      "slot": "back",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {
+        "strength": 2,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "defense_rating": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 12,
+      "stat_template": "str_physical",
+      "item_id": "sgl_scarf_that_held_him_together"
+    },
+    {
+      "name": "Twig Arm",
+      "slot": "two_hand",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "weapon_damage_min": 15,
+      "weapon_damage_max": 21,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "sgl_twig_arm"
+    },
+    {
+      "name": "Snow-Packed Mitts",
+      "slot": "hands",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "defense_rating": 2,
+        "dodge_rating": 2
+      },
+      "armor_type": "plate",
+      "armor_value": 65,
+      "stat_template": "str_physical",
+      "item_id": "sgl_snow_packed_mitts"
+    },
+    {
+      "name": "Second-Best Hat",
+      "slot": "head",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {
+        "strength": 4,
+        "agility": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 33,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_second_best_hat"
+    }
+  ],
+  "The Fairy Off the Top of the Tree": [
+    {
+      "name": "Wand With a Star on the End",
+      "slot": "ranged",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 2
+      },
+      "secondary_stats": {
+        "spell_power": 4,
+        "crit_chance_spell": 1
+      },
+      "weapon_damage_min": 24,
+      "weapon_damage_max": 32,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "sgl_wand_with_a_star_on_the_end"
+    },
+    {
+      "name": "Slightly Bent Wings",
+      "slot": "back",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 3,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 12,
+      "stat_template": "spi_healer",
+      "item_id": "sgl_slightly_bent_wings"
+    },
+    {
+      "name": "Slippers of One Leg",
+      "slot": "feet",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 13,
+      "stat_template": "spi_healer",
+      "item_id": "sgl_slippers_of_one_leg"
+    },
+    {
+      "name": "Tinsel Belt",
+      "slot": "waist",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {
+        "agility": 2,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 4
+      },
+      "armor_type": "mail",
+      "armor_value": 43,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_tinsel_belt"
+    }
+  ],
+  "The Spider in the Clock": [
+    {
+      "name": "Silk Off the Big Wheel",
+      "slot": "legs",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 22,
+      "stat_template": "int_caster",
+      "item_id": "sgl_silk_off_the_big_wheel"
+    },
+    {
+      "name": "Minute Hand",
+      "slot": "main_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "weapon_damage_min": 31,
+      "weapon_damage_max": 42,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "sgl_minute_hand"
+    },
+    {
+      "name": "Eight Small Boots, Knotted",
+      "slot": "feet",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 31,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_eight_small_boots,_knotted"
+    },
+    {
+      "name": "Cogwheel Buckler",
+      "slot": "off_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 6
+      },
+      "armor_value": 142,
+      "block_value": 16,
+      "stat_template": "str_physical",
+      "item_id": "sgl_cogwheel_buckler"
+    }
+  ],
+  "The Cuckoo Who's Never Been Let Out": [
+    {
+      "name": "Little Blue Door",
+      "slot": "off_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 6
+      },
+      "armor_value": 142,
+      "block_value": 16,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sgl_little_blue_door"
+    },
+    {
+      "name": "Spring-Loaded Jerkin",
+      "slot": "chest",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "strength": 6,
+        "agility": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 45,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_spring_loaded_jerkin"
+    },
+    {
+      "name": "Beak of the Thirteenth Hour",
+      "slot": "main_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 5
+      },
+      "weapon_damage_min": 31,
+      "weapon_damage_max": 42,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_beak_of_the_thirteenth_hour"
+    },
+    {
+      "name": "Chain Off the Weights",
+      "slot": "neck",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 5
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sgl_chain_off_the_weights"
+    }
+  ],
+  "The Flea Who Runs the Place": [
+    {
+      "name": "Rent Book",
+      "slot": "off_hand",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 2
+      },
+      "secondary_stats": {
+        "spell_power": 6,
+        "crit_chance_spell": 2
+      },
+      "stat_template": "int_caster",
+      "item_id": "sgl_rent_book"
+    },
+    {
+      "name": "Spring-Heeled Shoes",
+      "slot": "feet",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {
+        "agility": 2,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 4
+      },
+      "armor_type": "mail",
+      "armor_value": 43,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_spring_heeled_shoes"
+    },
+    {
+      "name": "Sharp Little Straw",
+      "slot": "main_hand",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 4,
+        "agility": 5
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 28,
+      "weapon_damage_max": 38,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_sharp_little_straw"
+    },
+    {
+      "name": "Landlord's Waistcoat",
+      "slot": "chest",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "armor_type": "mail",
+      "armor_value": 63,
+      "stat_template": "str_physical",
+      "item_id": "sgl_landlords_waistcoat"
+    }
+  ],
+  "The Bell She Lost": [
+    {
+      "name": "Red Ribbon Collar",
+      "slot": "neck",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "strength": 2,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "defense_rating": 2
+      },
+      "stat_template": "str_physical",
+      "item_id": "sgl_red_ribbon_collar"
+    },
+    {
+      "name": "Clapper, Muffled",
+      "slot": "main_hand",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3,
+        "dodge_rating": 2
+      },
+      "weapon_damage_min": 29,
+      "weapon_damage_max": 40,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "sgl_clapper,_muffled"
+    },
+    {
+      "name": "Hush-Lined Hood",
+      "slot": "head",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 8,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 18,
+      "stat_template": "spi_healer",
+      "item_id": "sgl_hush_lined_hood"
+    },
+    {
+      "name": "Gloves for Holding It Still",
+      "slot": "hands",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 29,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_gloves_for_holding_it_still"
+    }
+  ],
+  "The Burr She Can't Reach": [
+    {
+      "name": "Back-Scratcher",
+      "slot": "two_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 57,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "sgl_back_scratcher"
+    },
+    {
+      "name": "Burr-Hook Pauldrons",
+      "slot": "shoulder",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 3,
+        "dodge_rating": 2
+      },
+      "armor_type": "plate",
+      "armor_value": 93,
+      "stat_template": "str_physical",
+      "item_id": "sgl_burr_hook_pauldrons"
+    },
+    {
+      "name": "Ginger Fur Trews",
+      "slot": "legs",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "strength": 6,
+        "agility": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 45,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_ginger_fur_trews"
+    },
+    {
+      "name": "Root of the Trouble",
+      "slot": "main_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 8
+      },
+      "weapon_damage_min": 31,
+      "weapon_damage_max": 42,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "sgl_root_of_the_trouble"
+    }
+  ],
+  "The Mouse She Dreams About": [
+    {
+      "name": "Cloak With a Tail on It",
+      "slot": "back",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "agility": 3,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 14,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_cloak_with_a_tail_on_it"
+    },
+    {
+      "name": "Whisker, as Long as a Lance",
+      "slot": "two_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 14
+      },
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 57,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_whisker,_as_long_as_a_lance"
+    },
+    {
+      "name": "Very Large Round Ears",
+      "slot": "head",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 19,
+      "stat_template": "int_caster",
+      "item_id": "sgl_very_large_round_ears"
+    },
+    {
+      "name": "Cheese She Never Sees",
+      "slot": "ring",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 5,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sgl_cheese_she_never_sees"
+    }
+  ],
+  "The Nutcracker, Off Duty": [
+    {
+      "name": "Lever Out of His Back",
+      "slot": "main_hand",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 2,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 6
+      },
+      "weapon_damage_min": 26,
+      "weapon_damage_max": 36,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "sgl_lever_out_of_his_back",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Painted-On Jacket",
+      "slot": "chest",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "primary_stats": {
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3,
+        "dodge_rating": 2
+      },
+      "armor_type": "plate",
+      "armor_value": 86,
+      "stat_template": "str_physical",
+      "item_id": "sgl_painted_on_jacket"
+    },
+    {
+      "name": "Cotton-Wool Beard",
+      "slot": "neck",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "primary_stats": {
+        "intellect": 2
+      },
+      "secondary_stats": {
+        "spell_power": 4,
+        "crit_chance_spell": 1
+      },
+      "stat_template": "int_caster",
+      "item_id": "sgl_cotton_wool_beard"
+    },
+    {
+      "name": "Half a Walnut, Handled",
+      "slot": "off_hand",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 5
+      },
+      "armor_value": 112,
+      "block_value": 13,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sgl_half_a_walnut,_handled"
+    }
+  ],
+  "The Joke That Nobody Got": [
+    {
+      "name": "Punchline, Finally",
+      "slot": "main_hand",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 4,
+        "agility": 5
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 29,
+      "weapon_damage_max": 40,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "sgl_punchline,_finally"
+    },
+    {
+      "name": "Paper Crown, Gold Side Out",
+      "slot": "head",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 18,
+      "stat_template": "spi_healer",
+      "item_id": "sgl_paper_crown,_gold_side_out"
+    },
+    {
+      "name": "Tiny Set of Screwdrivers",
+      "slot": "ring",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "agility": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "sgl_tiny_set_of_screwdrivers"
+    },
+    {
+      "name": "Plastic Comb of Protection",
+      "slot": "waist",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 47,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sgl_plastic_comb_of_protection"
+    }
+  ]
+}

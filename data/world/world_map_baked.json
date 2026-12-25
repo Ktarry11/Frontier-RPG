@@ -547,6 +547,12 @@
        "continent": "kalimdor"
       },
       {
+       "to": "The Snow Globe",
+       "x": 76,
+       "y": 64,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Echo Isles",
        "x": 110,
        "y": 150,
@@ -2154,6 +2160,74 @@
        "continent": "kalimdor"
       }
      ]
+    },
+    "The Snow Globe": {
+     "w": 208,
+     "h": 216,
+     "levels": [
+      6,
+      9
+     ],
+     "thumb": "the_snow_globe.png",
+     "ways": [
+      {
+       "to": "The Walnut",
+       "x": 152,
+       "y": 48,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Durotar",
+       "x": 22,
+       "y": 94,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Mantelpiece",
+       "x": 104,
+       "y": 204,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Western Tirisfal",
+       "x": 186,
+       "y": 94,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Mantelpiece": {
+     "w": 224,
+     "h": 196,
+     "levels": [
+      8,
+      11
+     ],
+     "thumb": "the_mantelpiece.png",
+     "ways": [
+      {
+       "to": "The Sleeping Cat",
+       "x": 112,
+       "y": 176,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Cracker",
+       "x": 190,
+       "y": 142,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Snow Globe",
+       "x": 64,
+       "y": 34,
+       "continent": "kalimdor"
+      }
+     ]
     }
    }
   },
@@ -2212,6 +2286,12 @@
        "x": 60,
        "y": 106,
        "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Snow Globe",
+       "x": 66,
+       "y": 48,
+       "continent": "kalimdor"
       },
       {
        "to": "Eastern Tirisfal",
@@ -6826,6 +6906,18 @@
    "y": 16,
    "continent": "eastern_kingdoms"
   },
+  "The Sleeping Cat": {
+   "zone": "The Mantelpiece",
+   "x": 112,
+   "y": 176,
+   "continent": "kalimdor"
+  },
+  "The Cracker": {
+   "zone": "The Mantelpiece",
+   "x": 190,
+   "y": 142,
+   "continent": "kalimdor"
+  },
   "Shriekhollow": {
    "zone": "The Middle Boughs",
    "x": 16,
@@ -6981,6 +7073,12 @@
    "x": 126,
    "y": 44,
    "continent": "caelora"
+  },
+  "The Walnut": {
+   "zone": "The Snow Globe",
+   "x": 152,
+   "y": 48,
+   "continent": "kalimdor"
   },
   "The Lapidary": {
    "zone": "The South Shardcut",

@@ -7,6 +7,12 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (the Snow Globe)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Two ways to get from 6 to 11, and nothing for Christmas | The Snow Globe and the Mantelpiece: two open maps, a village, a three-boss dungeon with a fourth on heroic, two caves, 28 quests, 18 Storied items (`docs/snow_globe_brief.md`) | `tools/levelling_zone.py snow_globe` |
+
 ## 25 Dec 2026 (the Wishing Well, and the sixth eight mythics)
 
 | What was wrong | What fixed it | Guard |
