@@ -22,6 +22,12 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (Darkshore)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kalimdor was thin from 13 to 18, and Kyle asked for WoW originals with a Frontier twist | Darkshore North, Auberdine and Darkshore South: three open maps, a town, a four-boss dungeon with a fifth on heroic, two caves, 32 quests, 21 Storied items. Ratchet's boat docks at the town, and the town's the way between the two halves (`docs/darkshore_brief.md`) | `tools/levelling_zone.py darkshore` |
+
 ## 25 Dec 2026 (the Snow Globe)
 
 | What was wrong | What fixed it | Guard |

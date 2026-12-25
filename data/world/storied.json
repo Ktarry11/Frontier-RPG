@@ -1190,6 +1190,187 @@
    ],
    "how": "place"
   },
+  "horn_keepers_ear_muffs": {
+   "name": "Horn-Keeper's Ear Muffs",
+   "slot": "head",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 2,
+    "intellect": 2
+   },
+   "secondary_stats": {
+    "healing_power": 10
+   },
+   "armor_value": 15,
+   "required_level": 12,
+   "sell_price": 427,
+   "flavor_text": "They don't help at all. He wears them so that people will stop asking.",
+   "identity": "healer",
+   "icon_id": "gear_inv_helmet_02",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:mend",
+    "Every Four Minutes",
+    null
+   ],
+   "zone": "Auberdine",
+   "place": "The Long Pier",
+   "x": 58,
+   "y": 58,
+   "scene": "They're behind the barrels, on a nail, next to a tally of the hours that somebody gave up on.",
+   "asked": [
+    "The Long Pier",
+    "horn~boat~barrel~rope",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "thirty_second_lamp": {
+   "name": "Thirty-Second Lamp",
+   "slot": "off_hand",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "spell_power": 7
+   },
+   "armor_value": 0,
+   "required_level": 12,
+   "sell_price": 427,
+   "flavor_text": "She's counted them again, and it wasn't there.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.5
+   },
+   "does": [
+    "cast:strike",
+    "There Are Only Thirty-One",
+    "arcane"
+   ],
+   "zone": "Auberdine",
+   "place": "Lampside",
+   "x": 74,
+   "y": 42,
+   "scene": "It's lit, and it's sitting on the grass by itself, and it's waiting to be told where to go.",
+   "asked": [
+    "Lampside",
+    "lamp_post~forge~herb",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "gutting_knife_off_the_wharf": {
+   "name": "Gutting Knife Off the Wharf",
+   "slot": "main_hand",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "armor_type": null,
+   "weapon_type": "sword_1h",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 3,
+    "stamina": 2
+   },
+   "secondary_stats": {
+    "attack_power": 8
+   },
+   "armor_value": 0,
+   "required_level": 12,
+   "sell_price": 427,
+   "flavor_text": "It's done forty thousand cod, and it's never been thanked for one of them.",
+   "identity": "agility",
+   "icon_id": "gear_inv_sword_35",
+   "weapon_damage_min": 25,
+   "weapon_damage_max": 34,
+   "attack_speed": 2.5,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "crit:weaken",
+    "In, Up and Out",
+    null
+   ],
+   "zone": "Auberdine",
+   "place": "Little Mercy",
+   "x": 71,
+   "y": 87,
+   "scene": "It's stuck in the back wall of the shed, a bit higher than you'd think to look.",
+   "asked": [
+    "Little Mercy",
+    "shed~net~pots~rowboat~barrel",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "accordion_with_one_dead_key": {
+   "name": "Accordion With One Dead Key",
+   "slot": "main_hand",
+   "item_level": 17,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 6,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "healing_power": 25
+   },
+   "armor_value": 0,
+   "required_level": 14,
+   "sell_price": 924,
+   "flavor_text": "The elves think that it's meant to be like that. They leave a pause for it.",
+   "identity": "healer",
+   "icon_id": "gear_inv_staff_28",
+   "weapon_damage_min": 19,
+   "weapon_damage_max": 26,
+   "attack_speed": 3.1,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:stat",
+    "You Learn to Sing That One",
+    "haste"
+   ],
+   "zone": "Auberdine",
+   "place": "The Square",
+   "x": 97,
+   "y": 66,
+   "scene": "It's under the bench. It breathes out when you pick it up.",
+   "asked": [
+    "The Square",
+    "statue~bench~stall",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "auctioneer_dornes_raised_eyebrow": {
    "name": "Auctioneer Dorne's Raised Eyebrow",
    "slot": "ring",
@@ -1996,6 +2177,50 @@
     "epic"
    ],
    "how": "prop"
+  },
+  "blanket_of_forty_leaves": {
+   "name": "Blanket of Forty Leaves",
+   "slot": "chest",
+   "item_level": 18,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 6,
+    "agility": 5
+   },
+   "secondary_stats": {
+    "dodge_rating": 5
+   },
+   "armor_value": 59,
+   "required_level": 15,
+   "sell_price": 1036,
+   "flavor_text": "They've all put one in. The smallest's right over your heart.",
+   "identity": "bear",
+   "icon_id": "gear_inv_chest_leather_02",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "hit:ward",
+    "One Each",
+    null
+   ],
+   "zone": "Blackwood Den",
+   "place": "The Sleeping Shelves",
+   "x": 125,
+   "y": 71,
+   "scene": "It's been tucked in around nobody, on the lowest shelf, where you'd put it if you were hoping.",
+   "asked": [
+    "The Sleeping Shelves",
+    "mushroom~barrel~bonfire",
+    "rare"
+   ],
+   "how": "place"
   },
   "door_knocker_that_says_go_home": {
    "name": "Door Knocker That Says Go Home",
@@ -3693,6 +3918,51 @@
    ],
    "how": "place"
   },
+  "net_for_something_that_isnt_fish": {
+   "name": "Net for Something That Isn't Fish",
+   "slot": "hands",
+   "item_level": 16,
+   "rarity": "uncommon",
+   "armor_type": "mail",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 2,
+    "intellect": 2
+   },
+   "secondary_stats": {
+    "attack_power": 7
+   },
+   "armor_value": 44,
+   "required_level": 13,
+   "sell_price": 486,
+   "flavor_text": "You'd rather not have worked that out.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_gauntlets_30",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "crit:slow",
+    "The Holes Are Hand-Sized",
+    null
+   ],
+   "zone": "Cliffspring Falls",
+   "place": "The Drying Rocks",
+   "x": 26,
+   "y": 55,
+   "scene": "It's spread out flat on the rocks, and it's been mended a great many times from the inside.",
+   "asked": [
+    "The Drying Rocks",
+    "net~clam~driftwood",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
   "longest_joke_in_the_barrens": {
    "name": "Longest Joke in the Barrens",
    "slot": "main_hand",
@@ -3777,6 +4047,578 @@
     "The Well",
     "post~store~target",
     "uncommon"
+   ],
+   "how": "prop"
+  },
+  "cloak_she_folded_first": {
+   "name": "Cloak She Folded First",
+   "slot": "back",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 2
+   },
+   "secondary_stats": {
+    "attack_power": 9
+   },
+   "armor_value": 11,
+   "required_level": 12,
+   "sell_price": 427,
+   "flavor_text": "It's been folded the way that they teach you to on your first day.",
+   "identity": "agility",
+   "icon_id": "gear_inv_misc_cape_20",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "crit:stat",
+    "She Meant to Come Back",
+    "agility"
+   ],
+   "zone": "Darkshore North",
+   "place": "Mist's Edge",
+   "x": 90,
+   "y": 35,
+   "scene": "It's on the ground behind the tent, with a stone on it so that it wouldn't blow away.",
+   "asked": [
+    "Mist's Edge",
+    "tent~banner",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "eyepiece_of_the_great_lens": {
+   "name": "Eyepiece of the Great Lens",
+   "slot": "trinket",
+   "item_level": 17,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "spell_power": 8
+   },
+   "armor_value": 0,
+   "required_level": 14,
+   "sell_price": 924,
+   "flavor_text": "If you look through the other end then everything's a very long way off, and it's nearly bearable.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_talisman_12",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:mark",
+    "Bring It Up Close",
+    null
+   ],
+   "zone": "Darkshore North",
+   "place": "Bashal'Aran",
+   "x": 123,
+   "y": 35,
+   "scene": "It's rolled down between the steps. Nobody in a robe has thought to look down.",
+   "asked": [
+    "Bashal'Aran",
+    "steps~column~wall~head",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "whalebone_needle": {
+   "name": "Whalebone Needle",
+   "slot": "main_hand",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 3
+   },
+   "secondary_stats": {
+    "attack_power": 9
+   },
+   "armor_value": 0,
+   "required_level": 12,
+   "sell_price": 427,
+   "flavor_text": "Somebody sat on this beach and mended a whole ship with it.",
+   "identity": "agility",
+   "icon_id": "gear_inv_weapon_shortblade_05",
+   "weapon_damage_min": 25,
+   "weapon_damage_max": 34,
+   "attack_speed": 1.6,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "swing:again",
+    "Goes Through Sails",
+    null
+   ],
+   "zone": "Darkshore North",
+   "place": "The Long Strand",
+   "x": 66,
+   "y": 72,
+   "scene": "It's stuck upright in the shingle, inside of the ribs, with a yard of thread still on it.",
+   "asked": [
+    "The Long Strand",
+    "ribs~whale~bones",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "waders_one_leak": {
+   "name": "Waders, One Leak",
+   "slot": "legs",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 7,
+    "agility": 3
+   },
+   "secondary_stats": {},
+   "armor_value": 37,
+   "required_level": 12,
+   "sell_price": 427,
+   "flavor_text": "You find it every time.",
+   "identity": "bear",
+   "icon_id": "gear_inv_pants_09",
+   "mix": {
+    "stamina": 0.68,
+    "agility": 0.32
+   },
+   "does": [
+    "dodge:mend",
+    "It's Only a Small One",
+    null
+   ],
+   "zone": "Darkshore North",
+   "place": "Cliffspring River",
+   "x": 88,
+   "y": 96,
+   "scene": "They're hung over a branch to dry, and they've been hung there for three years, and they haven't.",
+   "asked": [
+    "Cliffspring River",
+    "lantern~log",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "wick_that_was_never_lit": {
+   "name": "Wick That Was Never Lit",
+   "slot": "off_hand",
+   "item_level": 17,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 3,
+    "intellect": 3
+   },
+   "secondary_stats": {
+    "healing_power": 14
+   },
+   "armor_value": 0,
+   "required_level": 14,
+   "sell_price": 924,
+   "flavor_text": "It's cut as square as the day that it was made. He's done that eleven hundred times.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "Trimmed Every Night",
+    null
+   ],
+   "zone": "Darkshore North",
+   "place": "Keeper's Point",
+   "x": 32,
+   "y": 105,
+   "scene": "It's in a tin at the foot of the light, and the lid's been worn shiny by a thumb.",
+   "asked": [
+    "Keeper's Point",
+    "tower~barrel~cottage",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "thistle_kept_dry": {
+   "name": "Thistle, Kept Dry",
+   "slot": "ring",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "agility": 2,
+    "intellect": 2
+   },
+   "secondary_stats": {
+    "attack_power": 5
+   },
+   "armor_value": 0,
+   "required_level": 12,
+   "sell_price": 427,
+   "flavor_text": "It's been carried a long way in somebody's cheek.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "spell_power": 0.167
+   },
+   "does": [
+    "kill:mend",
+    "For a Bear",
+    null
+   ],
+   "zone": "Darkshore North",
+   "place": "The Mistwood",
+   "x": 113,
+   "y": 115,
+   "scene": "It's lying on top of the stone, very carefully, like something on a plate.",
+   "asked": [
+    "The Mistwood",
+    "rune_stone~sigil_stone~mushroom",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "rope_that_was_untied": {
+   "name": "Rope That Was Untied",
+   "slot": "waist",
+   "item_level": 15,
+   "rarity": "uncommon",
+   "armor_type": "mail",
+   "weapon_type": null,
+   "stat_template": "agi_int_hybrid",
+   "primary_stats": {
+    "agility": 2,
+    "intellect": 2
+   },
+   "secondary_stats": {
+    "attack_power": 6
+   },
+   "armor_value": 41,
+   "required_level": 12,
+   "sell_price": 427,
+   "flavor_text": "There's still a kink in it, where the knot used to be.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_belt_22",
+   "mix": {
+    "agility": 0.36,
+    "intellect": 0.2,
+    "stamina": 0.18,
+    "attack_power": 0.26
+   },
+   "does": [
+    "swing:slow",
+    "There Was Time to Do It Properly",
+    null
+   ],
+   "zone": "Darkshore North",
+   "place": "Drowned Bay",
+   "x": 55,
+   "y": 195,
+   "scene": "It's coiled up in the bow of the skiff. Nobody coils a rope if they're drowning.",
+   "asked": [
+    "Drowned Bay",
+    "wreck~skiff~rowboat~anchor",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "dancing_shoes_ten_thousand_years_old": {
+   "name": "Dancing Shoes, Ten Thousand Years Old",
+   "slot": "feet",
+   "item_level": 19,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "spell_power": 11
+   },
+   "armor_value": 21,
+   "required_level": 16,
+   "sell_price": 1155,
+   "flavor_text": "She was saving them for later on.",
+   "identity": "caster",
+   "icon_id": "gear_inv_boots_plate_04",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "They've Hardly Been Worn",
+    "haste"
+   ],
+   "zone": "Darkshore South",
+   "place": "Ameth'Aran",
+   "x": 110,
+   "y": 83,
+   "scene": "They're side by side at the bottom of the steps. You'd take them off there, if you were going to run.",
+   "asked": [
+    "Ameth'Aran",
+    "arch~column~statue~wall",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "oar_bitten": {
+   "name": "Oar, Bitten",
+   "slot": "main_hand",
+   "item_level": 17,
+   "rarity": "uncommon",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 3,
+    "stamina": 2
+   },
+   "secondary_stats": {
+    "attack_power": 9
+   },
+   "armor_value": 0,
+   "required_level": 14,
+   "sell_price": 549,
+   "flavor_text": "Whoever was holding it kept on rowing.",
+   "identity": "strength",
+   "icon_id": "gear_inv_spear_01",
+   "weapon_damage_min": 37,
+   "weapon_damage_max": 50,
+   "attack_speed": 3.3,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:strike",
+    "It Only Got the End",
+    "frost"
+   ],
+   "zone": "Darkshore South",
+   "place": "The Drowned Quay",
+   "x": 85,
+   "y": 106,
+   "scene": "It's wedged in under the pier, and there's a tooth in it, and you'd have to say that it's quite a big tooth.",
+   "asked": [
+    "The Drowned Quay",
+    "pier~jetty~skiff",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "seed_the_old_tree_dropped": {
+   "name": "Seed the Old Tree Dropped",
+   "slot": "trinket",
+   "item_level": 19,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 3,
+    "intellect": 2
+   },
+   "secondary_stats": {
+    "healing_power": 12
+   },
+   "armor_value": 0,
+   "required_level": 16,
+   "sell_price": 1155,
+   "flavor_text": "It's warm, and if you hold it to your ear, then it's snoring.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_09",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "It Had a Bad Night",
+    null
+   ],
+   "zone": "Darkshore South",
+   "place": "The Grove",
+   "x": 120,
+   "y": 147,
+   "scene": "It's in the moss behind the altar. The tree's got one root lying across it, like an arm.",
+   "asked": [
+    "The Grove",
+    "altar~tent~trunks~rack",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "flatfish_on_a_string": {
+   "name": "Flatfish on a String",
+   "slot": "neck",
+   "item_level": 17,
+   "rarity": "uncommon",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 3
+   },
+   "secondary_stats": {
+    "attack_power": 8
+   },
+   "armor_value": 0,
+   "required_level": 14,
+   "sell_price": 549,
+   "flavor_text": "It's been smoked, and it'll outlive all of us.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:mend",
+    "He'd Cooked It",
+    null
+   ],
+   "zone": "Darkshore South",
+   "place": "The Long Spit",
+   "x": 52,
+   "y": 152,
+   "scene": "It's been hung up out of the reach of the crabs, and there's a bit of paper on it that says 'HELP YOURSELF'.",
+   "asked": [
+    "The Long Spit",
+    "ribs~driftwood~anchor",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "club_for_hitting_trees": {
+   "name": "Club for Hitting Trees",
+   "slot": "main_hand",
+   "item_level": 17,
+   "rarity": "uncommon",
+   "armor_type": null,
+   "weapon_type": "mace_2h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 3,
+    "stamina": 2
+   },
+   "secondary_stats": {
+    "attack_power": 9
+   },
+   "armor_value": 0,
+   "required_level": 14,
+   "sell_price": 549,
+   "flavor_text": "There's bark all the way up it, and there's a very tired sort of dent.",
+   "identity": "strength",
+   "icon_id": "gear_inv_hammer_18",
+   "weapon_damage_min": 37,
+   "weapon_damage_max": 50,
+   "attack_speed": 3.8,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:strike",
+    "The Tree Won",
+    "nature"
+   ],
+   "zone": "Darkshore South",
+   "place": "Blackwood Hollow",
+   "x": 160,
+   "y": 187,
+   "scene": "It's lying where somebody dropped it. You can see where they'd sat down next to it and put their head in their hands.",
+   "asked": [
+    "Blackwood Hollow",
+    "lodge~bonfire~log~skull",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "ferry_token_return_half": {
+   "name": "Ferry Token, Return Half",
+   "slot": "ring",
+   "item_level": 19,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 5,
+    "strength": 2
+   },
+   "secondary_stats": {
+    "defense_rating": 5
+   },
+   "armor_value": 0,
+   "required_level": 16,
+   "sell_price": 1155,
+   "flavor_text": "It's stamped with a tree. Nobody's going to ask you for it.",
+   "identity": "tank",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "block:mend",
+    "Good for One Crossing Home",
+    null
+   ],
+   "zone": "Darkshore South",
+   "place": "Twilight Shore",
+   "x": 67,
+   "y": 199,
+   "scene": "It's come up with the tide, and it's by itself on the sand, the right way up.",
+   "asked": [
+    "Twilight Shore",
+    "barrel~stump",
+    "rare"
    ],
    "how": "prop"
   },
@@ -39113,6 +39955,97 @@
     "uncommon"
    ],
    "how": "place"
+  },
+  "place_card_for_somebody_who_didnt_come": {
+   "name": "Place Card for Somebody Who Didn't Come",
+   "slot": "off_hand",
+   "item_level": 19,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "spell_power": 12
+   },
+   "armor_value": 0,
+   "required_level": 16,
+   "sell_price": 1155,
+   "flavor_text": "It's got his name on it, and there's a very small moon drawn over the 'i'.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:mana",
+    "Seated Next to Her",
+    null
+   ],
+   "zone": "The Lamplit House",
+   "place": "The Dining Room",
+   "x": 25,
+   "y": 135,
+   "scene": "It's on the only plate that nobody's touched.",
+   "asked": [
+    "The Dining Room",
+    "table~drawers~chair",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "last_page_of_the_song": {
+   "name": "Last Page of the Song",
+   "slot": "neck",
+   "item_level": 18,
+   "rarity": "uncommon",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 2,
+    "intellect": 2
+   },
+   "secondary_stats": {
+    "healing_power": 8
+   },
+   "armor_value": 0,
+   "required_level": 15,
+   "sell_price": 615,
+   "flavor_text": "It's only four bars. It goes up at the end.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:stat",
+    "They Never Got to It",
+    "spirit"
+   ],
+   "zone": "The Lamplit House",
+   "place": "The Music Room",
+   "x": 117,
+   "y": 135,
+   "scene": "It's slipped down behind the harp. They've been looking for it.",
+   "asked": [
+    "The Music Room",
+    "harp~chair",
+    "uncommon"
+   ],
+   "how": "prop"
   },
   "baker_silverloafs_moon_pie_bitten": {
    "name": "Baker Silverloaf's Moon Pie, Bitten",

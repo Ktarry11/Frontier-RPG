@@ -98,6 +98,14 @@ ZONES = {
                ("Western Tirisfal", (66, 48), (66, 51), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Snow Globe", (178, 95)),
                ("The Snow Globe", (104, 204), (104, 196), "", (1, 1), "The Mantelpiece", (64, 42))],
         biome="mythical_forest", backgrounds={"The Snow Globe": "ws_spruce_snowfield", "The Mantelpiece": "cv_lodge", "The Sleeping Cat": "cv_lodge", "The Walnut": "st_heartwood", "The Cracker": "cb_athenaeum_academy"}, effects={"The Snow Globe": "SNOW_GLOBE", "The Mantelpiece": "MANTELPIECE"}),
+    # the fog that came in with a fishing village in it (docs/darkshore_brief.md). Ratchet's boat puts in at the town, and the town's the way between the two halves (Kyle, 25 Dec 2026)
+    "Darkshore": dict(
+        open={"Darkshore North": "handbuilt_home_darkshore_north", "Darkshore South": "handbuilt_home_darkshore_south", "Auberdine": "handbuilt_home_auberdine"}, deeps="handbuilt_home_darkshore_deeps", dungeon=("The Lamplit House",),
+        doors=[("Ratchet", (58, 19), (55, 20), "cave_entrances/ent_dock_nightelf", (6, 5), "Auberdine", (22, 62)),
+               ("Ashenvale West", (66, 12), (66, 15), "cave_entrances/ent_moonlit_arch", (7, 6), "Darkshore South", (112, 220)),
+               ("Auberdine", (102, 10), (102, 17), "", (1, 1), "Darkshore North", (106, 214)),
+               ("Auberdine", (104, 106), (104, 98), "", (1, 1), "Darkshore South", (104, 18))],
+        biome="coastal", backgrounds={"Darkshore North": "fe_fog_groves", "Darkshore South": "fe_fog_groves", "Auberdine": "cb_wrack_shore", "The Lamplit House": "dm_evening_before", "Cliffspring Falls": "mg_drowned_moon", "Blackwood Den": "cb_rootmothers_hollow"}, effects="DARKSHORE"),
 }
 
 

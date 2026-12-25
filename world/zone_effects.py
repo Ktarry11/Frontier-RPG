@@ -667,6 +667,12 @@ MANTELPIECE = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.26, "floor": 0.14, "tile": 18, "speed": (2, -3)}],
     "glows": {"strength": 0.9},
 }
+#: Darkshore: a fog that hasn't lifted in three years, thin enough to play through (25 Dec 2026)
+DARKSHORE = {
+    "shade": {"layer": "shade_haunted", "strength": 0.12},
+    "weather": [{"layer": "atm_fog_bank", "strength": 0.5, "floor": 0.12, "tile": 22, "speed": (5, 1)}, {"layer": "atm_ground_fog", "strength": 0.3, "floor": 0.14, "tile": 13, "speed": (-3, 1)}],
+    "glows": {"strength": 1.0},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:
