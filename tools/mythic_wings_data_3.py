@@ -8,9 +8,9 @@ UW, UC = "undead_warrior", "undead_caster"
 FIST, WEDDING, HICCUP, HERD, TOYS, HAT, FLAKE, HEART = W.FLOORS
 BOSSES = {
     "The Garrison of One": (UW, "rl_empty_helm", None, "physical", ("Pike, Down the Stairs", "Shield, Then the Boot", "Halt and Be Recognized", "Fires From Every Window", "Changes the Guard", "Bars the Door on You", "Nobody's Relieved Him"), True, 2.8),
-    "The Hand That Held": (B, "kh_waking_guardian", None, "physical", ("Flat of It", "Edge of It", "One Finger at a Time", "Comes Down Like a Gate", "Shakes the Whole Keep", "Got You in Its Palm", "It Was Told to Hold"), True, 3.2),
-    "The Best Man, Who's Next": (HR, "scholo_boss_noble_lord", None, "shadow", ("Cane, With a Blade In It", "Elbow, With Apologies", "Forgets the Ring", "Tells the Story About the Goat", "Everybody Raise a Glass", "Hides Behind You", "He's Read the Small Print"), True, 2.6),
-    "The First Husband": (BL, "cs_rare_golden_weaver", None, "physical", ("Fang", "Other Fang", "Where He Was Bitten", "Ties the Knot", "Round and Round the Dance Floor", "Till Death", "He Got Away Once"), True, 3.0),
+    "The Stone King of Arathor": (B, "kh_waking_guardian", None, "physical", ('Flat of the Hand', 'Edge of the Hand', 'Half a Crown', 'Comes Down Like a Gate', 'Shakes the Whole Keep', 'Closes His Fist', 'He Was Set to Keep It'), True, 3.2),
+    "The Twelfth Suitor": (HR, "scholo_boss_noble_lord", None, "shadow", ('Sword Cane', 'Back of the Hand', "Won't Hear It", 'Shows You the Ring', 'Stands in the Way', 'Straightens His Collar', "It'll Be Different With Him"), True, 2.6),
+    "The First Husband": (BL, "cs_rare_golden_weaver", None, "physical", ('Fang', 'Other Fang', 'Where She Bit Him', 'Ties You Up', 'Out of the Dark', 'Drags You Along the Wall', 'He Looked Back'), True, 3.0),
     "The Geyser Under the Ridge": (B, "kh_bound_storm", None, "physical", ("Spits", "Spits Again", "Every Forty Minutes", "Hot Water, Straight Up", "Fills the Room With Steam", "Holds It In", "It's Never Been Late Before"), True, 2.8),
     "The Next Eruption": (B, "dg_kettleheart", None, "physical", ("Hot Knuckle", "Hotter Knuckle", "The Floor Lifts", "Holds It", "Throws the Floor at You", "Swallows You", "It's Nearly Time"), True, 3.2),
     "The Grey Mare, Still Smoking": (BL, "hg_scarlet_charger", None, "physical", ("Both Back Feet", "Teeth, for a Horse", "Rolls Her Eyes", "Straight Through the Fence", "Sparks Off Every Shoe", "Runs You Along the Wall", "She's Looking for Her Foal"), True, 2.8),
@@ -28,9 +28,9 @@ TRASH_ROWS = {
     W.SW: (UW, "revenant_1", (FIST,), "Old Pike", "physical", "Stands His Ground", "buff"),
     W.OE: (C, "cs_animated_ledger", (FIST,), "Paper Edge, in Triplicate", "arcane", "By Order Of", "debuff"),
     W.OH: (BF, "cw_marble_hound", (FIST,), "Loyal Bite", "physical", "Won't Leave Him", "bleed"),
-    W.GB: (BF, "dw_widow_hatchlings", (WEDDING,), "Nibbles", "nature", "Goes for the Cake", "dot"),
-    W.UW_: (UC, "cv_courtier", (WEDDING,), "Clipboard", "shadow", "You're Not on Here", "debuff"),
-    W.FG: (BF, "ms_broodling", (WEDDING,), "Bouquet", "nature", "Throws the Rice", "stun"),
+    W.GB: (BF, "dw_widow_hatchlings", (WEDDING,), "Nibbles", "nature", "All Over You", "dot"),
+    W.UW_: (UC, "cv_courtier", (WEDDING,), "Reaches Out of the Silk", "shadow", "Begs You", "debuff"),
+    W.FG: (BF, "ms_broodling", (WEDDING,), "Spins", "nature", "Covers Your Face", "stun"),
     W.BJ: (B, "elemental_fire_2", (HICCUP,), "Pop", "fire", "Catches", "dot"),
     W.AS: (B, "elemental_fire_4", (HICCUP,), "Glows White", "fire", "Calls Up the Rest", "buff"),
     W.HRK: (B, "golem_stone_3", (HICCUP,), "Rolls Over You", "physical", "Sets Where It Lands", "stun"),
@@ -53,9 +53,9 @@ TRASH_ROWS = {
 A, P = "armor", "weapon"
 LOOT = {
     "The Garrison of One": [("Pike of the Last Stair", "main_hand", P, "polearm", "strength_hit"), ("Boots That Never Left the Post", "feet", A, "plate", "tank_any"), ("Watchman's Night Cloak", "back", A, None, "agility"), ("Chain of the Unrelieved", "waist", A, "mail", "hunter")],
-    "The Hand That Held": [("Stone Finger, Carried Like a Club", "main_hand", P, "mace_1h", "tank"), ("Gauntlets Out of the Same Stone", "hands", A, "plate", "strength_haste"), ("Palm-Lined Hood", "head", A, "cloth", "high_healer"), ("Ring Off the Little Finger", "ring", A, None, "vanguard")],
-    "The Best Man, Who's Next": [("Speech He Never Got to Finish", "off_hand", P, "tome", "shadow"), ("Best Man's Waistcoat", "chest", A, "leather", "rogue_crit"), ("The Ring He Forgot", "ring", A, None, "precise_caster"), ("Cane With a Surprise In It", "main_hand", P, "dagger", "agility")],
-    "The First Husband": [("Fang That Said 'I Do'", "main_hand", P, "sword_1h", "rogue_crit"), ("Veil of the First Mrs.", "head", A, "cloth", "holy"), ("Garters Spun on the Night", "waist", A, "leather", "rogue_crit"), ("Shoulders of the One Who Ran", "shoulder", A, "mail", "hunter_precise")],
+    "The Stone King of Arathor": [("Finger of the First King", "main_hand", P, "mace_1h", "tank"), ("Gauntlets Out of the Same Stone", "hands", A, "plate", "strength_haste"), ("Palm-Lined Hood", "head", A, "cloth", "high_healer"), ("Ring Off the Little Finger", "ring", A, None, "vanguard")],
+    "The Twelfth Suitor": [("Letter He Didn't Leave", "off_hand", P, "tome", "shadow"), ("Twelfth Man's Good Coat", "chest", A, "leather", "rogue_crit"), ("The Ring in His Pocket", "ring", A, None, "precise_caster"), ("Suitor's Sword Cane", "main_hand", P, "dagger", "agility")],
+    "The First Husband": [("Fang of the First Husband", "main_hand", P, "sword_1h", "rogue_crit"), ("Veil of the First Mrs.", "head", A, "cloth", "holy"), ("Leggings of Bridal Silk", "waist", A, "leather", "rogue_crit"), ("Shoulders of the One Who Ran", "shoulder", A, "mail", "hunter_precise")],
     "The Geyser Under the Ridge": [("Steam-Lock Pistol", "ranged", P, "gun", "marksman"), ("Leggings of Boiled Hide", "legs", A, "cloth", "haste_caster"), ("Scald-Proof Mitts", "hands", A, "mail", "tide_healer"), ("Stone From the Geyser's Throat", "neck", A, None, "caster_crit")],
     "The Next Eruption": [("First Rock Out", "main_hand", P, "mace_2h", "strength_crit"), ("Robe of the Last Eruption", "chest", A, "cloth", "fire"), ("Bubble-Glass Pauldrons", "shoulder", A, "plate", "strength_hit"), ("Girdle of the Held Breath", "waist", A, "leather", "bear")],
     "The Grey Mare, Still Smoking": [("Bridle-Leather Bracers", "wrist", A, "leather", "agility"), ("Shield Made From a Stable Door", "off_hand", P, "shield", "mail_caster"), ("Grey Mare's Tail", "waist", A, "cloth", "haste_caster"), ("Horseshoe, Still Hot", "ring", A, None, "strength_haste")],
@@ -70,9 +70,9 @@ LOOT = {
     "Grief, Wearing Her Face": [("Half of a Stone Heart", "off_hand", P, "shield", "tide_healer"), ("Gravel-Tear Pendant", "neck", A, None, "bulwark"), ("Gloves She Held On With", "hands", A, "plate", "tank"), ("Gown of the Earth's Only Daughter", "chest", A, "cloth", "battlemage")],
 }
 TRINKETS = {
-    "The Hand That Held": ("Orders, Signed and Never Sent", "t_block", "'You may stand down.' It's got his name on it, and it's been in a drawer.",
+    "The Stone King of Arathor": ("Orders, Signed and Never Sent", "t_block", "'You may stand down.' It's got his name on it, and it's been in a drawer.",
                            pct("on_damage_taken", 12, 5, "my3_stand", "Stand Fast", 4, {"armor_pct": 13}, "When you're struck you have a 12% chance to Stand Fast: 13% more armour for 4 turns. Can't happen again for 5 turns.")),
-    "The First Husband": ("Slice of the First Cake", "a_crit", "It's very old, and it's mostly web. It's still got the little man on top.",
+    "The First Husband": ("Lock of Her Hair", "a_crit", "It's black, and it's as strong as wire, and it moves when you aren't looking at it.",
                           pct("on_crit", 16, 4, "my3_cake", "Cold Feet", 3, {"attack_power": 150, "haste": 60}, "Your critical strikes have a 16% chance to give you Cold Feet: 150 Attack Power and 6% more haste for 3 turns. Can't happen again for 4 turns.")),
     "The Next Eruption": ("Pebble That Won't Sit Still", "c_nafi", "It jumps, about once a minute. It's getting quicker.",
                           proc("on_damage_cast", 13, 5, "Your damaging spells have a 13% chance to set it off: up to 2 other enemies take 42% as much Fire damage. Can't happen again for 5 turns.", splash_damage={"pct": 0.42, "school": "fire", "max_targets": 2})),
@@ -88,10 +88,8 @@ TRINKETS = {
                                 hot("on_heal_cast", 16, 5, "my3_flower", "Kept Anyway", 5, 1.85, "Your heals have a 16% chance to be Kept, healing the ally again over 5 turns. Can't happen again for 5 turns.")),
 }
 LORE = {
-    FIST: "On the night that Stromgarde fell, a sergeant was sent down here with eleven men, and he was told to hold the room until he was relieved. The war went off somewhere else. Nobody told him. There's a stone hand at the "
-          "back, as big as a barn, that belonged to some king's statue, and it's been holding the ceiling up for him.",
-    WEDDING: "Matriarch Velaxis has been a widow eleven times, so she's been a bride eleven times, and she's always done it properly. This is where they have the party. It's still going on. Nobody's allowed to leave before the "
-             "bride does.",
+    FIST: "On the night that Stromgarde fell, a sergeant was sent down here with eleven men, and he was told to hold the room until he was relieved. The war went off somewhere else, and nobody told him. Behind him there's a hall that was old when the keep was built. The first kings are in there. He's never asked what he was guarding.",
+    WEDDING: "Matriarch Velaxis has been a widow eleven times. She takes a shape for it that a man would follow into a hole in a hill, and she's kind to them, for the one evening. She keeps them after. They're in the order that she had them, and she comes along in the small hours and tells them about her day.",
     HICCUP: "There's a chamber under the lake of fire, and it's been filling. The hive broke through into the top of it and ran. The Titans had built something here to let the weight off, a little at a time, and it worked for sixty thousand years. It's stopped.",
     HERD: "Ongar burned the Tenth Banner's horses, so that nobody could ride home. There were nine thousand of them. It was a long time ago, and it was a very big fire, and they haven't stopped running from it.",
     TOYS: "The toymaker's son had the fever, and there was grain in the city that nobody ought to have eaten. He shut the shop, and he put a card up, and he went to work. He'd always said that he could make anything. By the time that the prince came to the end of the street with his hammer, he'd very nearly finished.",
@@ -103,9 +101,9 @@ LORE = {
 BOSS_LORE = {
     "The Garrison of One": "There were twelve of them. He's kept the rota going, and he does everybody's turn, and he puts on their helmets when he does it. He'll ask you for the password. It was changed eleven years ago, and nobody "
                            "told him what to.",
-    "The Hand That Held": "It's from the statue of a king. The rest of him came down with the wall, and the hand didn't. It heard somebody say 'hold', and it's been doing it ever since. It doesn't know which side you're on.",
-    "The Best Man, Who's Next": "He caught the garter. He's told his funny story, and he's proposed all of the toasts, twice, and he's doing everything that he can think of to make the party go on for just a little bit longer.",
-    "The First Husband": "He's the only one who ever got out of it. He was very quick. He made it as far as the door, and he looked back, and she was laughing. He's come to every one of her weddings since, to see how it's done.",
+    "The Stone King of Arathor": "They carved him when there was only the one human kingdom, and they set him over the undercroft to keep it. He came down when the wall did. He's got one hand left, and he's got half of a face, and he heard somebody outside say 'hold'. It's the only word of theirs that he's ever understood.",
+    "The Twelfth Suitor": "He knows what she is. He's seen the gallery, and he's seen the alcove at the end with nobody in it. He's told himself that it'll be different with him. He's got a ring in his pocket, and he'd rather kill you than have you say it out loud.",
+    "The First Husband": "He was one of her own kind, and he was the only one who ever got away. He was quick. He got as far as the mouth of the cave, and he looked back. He's never gone further off than that, and he's never come any nearer, and he hates every man in that gallery.",
     "The Geyser Under the Ridge": "It went off every forty minutes for sixty thousand years. It was the only thing holding the mountain down, and it knew it. Something's blocked it from below. It's got all of that behind it now, and it'll go through whatever's in front.",
     "The Next Eruption": "The last one made the crater, and there were forests for a hundred miles, and then there weren't. This is the one that comes after it. It isn't angry. It's only that it's nearly time, and you're standing on it.",
     "The Grey Mare, Still Smoking": "She got out. She went back in for her foal, and she got out again, and she went back in. She can't remember any more which time this is.",

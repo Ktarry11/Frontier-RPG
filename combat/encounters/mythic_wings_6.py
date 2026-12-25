@@ -86,15 +86,15 @@ class TheWish(LastOne):
 
 
 # ================================================================ THE LATCHKEY
-@boss("The Lodger, Home Late")
+@boss("The Lodger on the Stair")
 class TheLodger(WingBoss):
-    MECHS = [_blow("Falls Down the Stairs on You"), _slow("Finger to His Lips", dispel="curse", school="shadow", first=2), _again("One for the Road", first=5), _spread("Cabbage and Beer", school="nature", dispel="disease", first=4)]
+    MECHS = [_blow("His Whole Weight, From the Top Step"), _slow("Don't Tell Her", dispel="curse", school="shadow", first=2), _again("Tries the Stairs Again", first=5), _spread("What Was in the Bread", school="nature", dispel="disease", first=4)]
 
 
 @boss("The Landlady of Stratholme")
 class TheLandlady(LastOne):
-    PHASE_LINES = ("There are doors opening all the way up the stairs, and they're all three months behind.", "She licks her finger and thumb, and she puts out the lamp. \"House rules,\" she says.")
-    MECHS = [_blow("Out You Go"), _doom("Rent's Due Friday", school="shadow", dispel="magic", first=2), _hold("Sent to Your Room", school="shadow", first=5), _summon("Everybody Up", "Tenant, Three Months Behind", phase=2), _wild("Lights Out")]
+    PHASE_LINES = ("There are doors opening, all the way along the landing. She doesn't look round.", "She licks her finger and thumb, and she puts out the lamp. \"Nobody's going out,\" she says.")
+    MECHS = [_blow("Back Inside"), _doom("You Had the Bread", school="shadow", dispel="magic", first=2), _hold("Locked In", school="shadow", first=5), _summon("All Eleven Doors", "Lodger Who Never Left", phase=2), _wild("Lights Out")]
 
 
 # ================================================================ WHERE IT LANDED

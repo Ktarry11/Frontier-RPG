@@ -52,6 +52,7 @@ def main():
     zm, tm = ZoneManager(), get_travel_manager()
     cat = {r["run"]: r for r in atlas.catalogue()}
     pics = []
+    check(len(set(D.SLUG.values())) == len(D.SLUG), f"two wings bake to the same folder: {sorted(s for s in set(D.SLUG.values()) if list(D.SLUG.values()).count(s) > 1)}")
     for run, w in M.WINGS.items():
         r = cat.get(run)
         if not check(r and len(r.get("mythic", [])) == 2, f"{run}: its wing has {len((r or {}).get('mythic', []))} bosses, not two"):
