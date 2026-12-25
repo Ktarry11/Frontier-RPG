@@ -11803,6 +11803,142 @@
    ],
    "how": "prop"
   },
+  "stone_he_finally_put_down": {
+   "name": "Stone He Finally Put Down",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 41
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It was meant for the next step.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_11",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 2.7,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:slow",
+    "It Was His Turn",
+    null
+   ],
+   "zone": "Jintha'Alor: Above the Last Step",
+   "place": "The Scree",
+   "x": 42,
+   "y": 142,
+   "scene": "It's sitting on the path with a strap round it, and the strap's been worn through by somebody's shoulder.",
+   "asked": [
+    "The Scree",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "rope_that_was_long_enough": {
+   "name": "Rope That Was Long Enough",
+   "slot": "waist",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 13,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 34
+   },
+   "armor_value": 136,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's a knot for every year.",
+   "identity": "agility",
+   "icon_id": "gear_inv_belt_06",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "dodge:stat",
+    "He'd Knotted It Himself",
+    "agility"
+   ],
+   "zone": "Jintha'Alor: Above the Last Step",
+   "place": "The East Ledge",
+   "x": 121,
+   "y": 96,
+   "scene": "It's tied to a spike in the rock, and the other end goes over the edge. It comes up light.",
+   "asked": [
+    "The East Ledge",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "view_from_the_top_of_it": {
+   "name": "View From the Top of It",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 47
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "You can see everywhere that you've ever been.",
+   "identity": "healer",
+   "icon_id": "gear_epic_trinket_2",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:share",
+    "You Can See Your House From Here",
+    null
+   ],
+   "zone": "Jintha'Alor: Above the Last Step",
+   "place": "The Ring of Stones",
+   "x": 132,
+   "y": 44,
+   "scene": "You only turned round to get your breath, and there it was. You find that you can keep it.",
+   "asked": [
+    "The Ring of Stones",
+    "plank",
+    "epic"
+   ],
+   "how": "place"
+  },
   "porter_dunhals_luggage_tag": {
    "name": "Porter Dunhal's Luggage Tag",
    "slot": "neck",
@@ -30060,6 +30196,141 @@
    ],
    "how": "prop"
   },
+  "taper_for_lighting_somebody_elses": {
+   "name": "Taper for Lighting Somebody Else's",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 10,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "healing_power": 43
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's the only thing in the chapel that isn't anybody's.",
+   "identity": "healer",
+   "icon_id": "gear_inv_weapon_shortblade_05",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "One Off the Other",
+    null
+   ],
+   "zone": "The Dipping House: The Chapel of Stubs",
+   "place": "The West Aisle",
+   "x": 54,
+   "y": 132,
+   "scene": "It's in a tin on the wall, where whoever's turn it is can find it. There's a dent in the wax from a very small thumb.",
+   "asked": [
+    "The West Aisle",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "kneeler_worn_in_two_places": {
+   "name": "Kneeler, Worn in Two Places",
+   "slot": "feet",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 18,
+    "strength": 8
+   },
+   "secondary_stats": {
+    "defense_rating": 15
+   },
+   "armor_value": 327,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's a hollow for each knee.",
+   "identity": "tank",
+   "icon_id": "gear_inv_boots_plate_01",
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "parry_rating": 0.167
+   },
+   "does": [
+    "parry:mend",
+    "Every Evening at Six",
+    null
+   ],
+   "zone": "The Dipping House: The Chapel of Stubs",
+   "place": "The Crossing",
+   "x": 27,
+   "y": 76,
+   "scene": "It's in front of a stub that's no bigger than a button. It's been moved a little to the one side, as if there were usually two of them.",
+   "asked": [
+    "The Crossing",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "candle_that_was_never_lit": {
+   "name": "Candle That Was Never Lit",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 17
+   },
+   "secondary_stats": {
+    "spell_power": 39
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "There's no name on it. There was only the one day.",
+   "identity": "caster",
+   "icon_id": "gear_epic_trinket_1",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:burn",
+    "It's Still Got All of It",
+    "fire"
+   ],
+   "zone": "The Dipping House: The Chapel of Stubs",
+   "place": "The Apse",
+   "x": 80,
+   "y": 9,
+   "scene": "It's right at the back, in the dark, and it's the only one in the place that's got its whole length. Somebody's tied a ribbon round it.",
+   "asked": [
+    "The Apse",
+    "plank",
+    "epic"
+   ],
+   "how": "place"
+  },
   "old_spits_secret_ingredient": {
    "name": "Old Spit's Secret Ingredient",
    "slot": "trinket",
@@ -36353,6 +36624,145 @@
    ],
    "how": "prop"
   },
+  "trowel_left_in_the_wall": {
+   "name": "Trowel Left in the Wall",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 14,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "He'd been told to be quick.",
+   "identity": "agility",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 1.6,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "swing:burn",
+    "He Wasn't Told What It Was For",
+    "shadow"
+   ],
+   "zone": "The Founders' Deep: The Eighth Tomb",
+   "place": "The Mason's Cut",
+   "x": 72,
+   "y": 165,
+   "scene": "It's stuck in the mortar up to the handle, where he'd stopped when he heard the knocking.",
+   "asked": [
+    "The Mason's Cut",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "coat_they_shared_on_the_crossing": {
+   "name": "Coat They Shared on the Crossing",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 12,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 60,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's salt in the hem.",
+   "identity": "strength",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:mend",
+    "It Was Big Enough for the Two of Them",
+    null
+   ],
+   "zone": "The Founders' Deep: The Eighth Tomb",
+   "place": "The Sons' Side",
+   "x": 137,
+   "y": 130,
+   "scene": "It's laid out flat across both of the slabs. He'd carried it with him the whole way from the coast.",
+   "asked": [
+    "The Sons' Side",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "eighth_chair": {
+   "name": "Eighth Chair",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 27,
+    "strength": 10
+   },
+   "secondary_stats": {
+    "block_value": 24
+   },
+   "armor_value": 792,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's only the back of it.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_off_the_drowned_bell",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 92,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "parry_rating": 0.167
+   },
+   "does": [
+    "block:strike",
+    "Somebody's Sitting There",
+    "physical"
+   ],
+   "zone": "The Founders' Deep: The Eighth Tomb",
+   "place": "The Vault",
+   "x": 80,
+   "y": 74,
+   "scene": "It's leaned up at the foot of the slab. There's a name carved along the top, and nobody's ever scraped that one off.",
+   "asked": [
+    "The Vault",
+    "plank",
+    "epic"
+   ],
+   "how": "place"
+  },
   "bearskin_rug_whos_just_tired": {
    "name": "Bearskin Rug Who's Just Tired",
    "slot": "back",
@@ -37923,6 +38333,146 @@
     "The Seat of Kinds",
     "mound~heap~cocoon",
     "uncommon"
+   ],
+   "how": "place"
+  },
+  "ruler_for_drawing_the_line": {
+   "name": "Ruler for Drawing the Line",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 41
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's never been used for measuring.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 2.8,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "hit:weaken",
+    "Quite Straight",
+    null
+   ],
+   "zone": "The Hall of Sorting: The Struck Gallery",
+   "place": "The Door",
+   "x": 86,
+   "y": 160,
+   "scene": "It's on a hook by the door, where it's always been kept. It's worn thin down the one side.",
+   "asked": [
+    "The Door",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "song_from_a_thing_with_wings": {
+   "name": "Song From a Thing With Wings",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's nobody left who'd know whether you'd got it right.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "It Only Knew the One",
+    null
+   ],
+   "zone": "The Hall of Sorting: The Struck Gallery",
+   "place": "The Ledger Room",
+   "x": 106,
+   "y": 28,
+   "scene": "It's in the ink, going round and round, and it's very faint. You put your hand in, and it comes and sits in it.",
+   "asked": [
+    "The Ledger Room",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "first_wheel_unfinished": {
+   "name": "First Wheel, Unfinished",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 27,
+    "strength": 10
+   },
+   "secondary_stats": {
+    "block_value": 24
+   },
+   "armor_value": 792,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's got a flat side. They'd have fixed that by the winter.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_2",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 92,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:mend",
+    "They'd Very Nearly Got It",
+    null
+   ],
+   "zone": "The Hall of Sorting: The Struck Gallery",
+   "place": "The Ledger Room",
+   "x": 41,
+   "y": 38,
+   "scene": "It's half under, and it's about as big as a plate. There are finger marks in it, from four small hands.",
+   "asked": [
+    "The Ledger Room",
+    "plank",
+    "epic"
    ],
    "how": "place"
   },
@@ -42039,6 +42589,141 @@
     "rare"
    ],
    "how": "prop"
+  },
+  "string_hed_have_mended_them_with": {
+   "name": "String He'd Have Mended Them With",
+   "slot": "wrist",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 17,
+    "agility": 11
+   },
+   "secondary_stats": {
+    "dodge_rating": 9
+   },
+   "armor_value": 136,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "The boy had thought of everything.",
+   "identity": "bear",
+   "icon_id": "gear_inv_bracer_17",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "hit:mend",
+    "Good as New",
+    null
+   ],
+   "zone": "The Last Lamp: The Lower Store",
+   "place": "The Rope Store",
+   "x": 8,
+   "y": 116,
+   "scene": "There's a neat coil of it on a nail, and there's a little pair of pliers. He'd got it all ready for when he found them.",
+   "asked": [
+    "The Rope Store",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "supper_kept_for_the_boy": {
+   "name": "Supper Kept for the Boy",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 12,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "Somebody'd put a plate over it.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "kill:mend",
+    "In Case He's Hungry",
+    null
+   ],
+   "zone": "The Last Lamp: The Lower Store",
+   "place": "The Cheese Store",
+   "x": 16,
+   "y": 72,
+   "scene": "It's on the shelf, with his name chalked by it. There was only one person who knew that he was down here.",
+   "asked": [
+    "The Cheese Store",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "lamp_room_door": {
+   "name": "Lamp-Room Door",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 27,
+    "strength": 10
+   },
+   "secondary_stats": {
+    "block_value": 24
+   },
+   "armor_value": 792,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "There are scratches down the one side of it. They're on the outside, where the boy was.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_2",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 92,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:mend",
+    "He'd Locked It From the Inside",
+    null
+   ],
+   "zone": "The Last Lamp: The Lower Store",
+   "place": "Orrin's Room",
+   "x": 90,
+   "y": 24,
+   "scene": "It's off its hinges, and it's been leaned up very carefully against the wall.",
+   "asked": [
+    "Orrin's Room",
+    "plank",
+    "epic"
+   ],
+   "how": "place"
   },
   "ledger_balanced_to_nothing": {
    "name": "Ledger, Balanced to Nothing",
@@ -51146,6 +51831,141 @@
    ],
    "how": "prop"
   },
+  "comb_from_the_first_queen": {
+   "name": "Comb From the First Queen",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 16
+   },
+   "secondary_stats": {
+    "spell_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's a hair in it, and it's gold.",
+   "identity": "caster",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 1.9,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:mana",
+    "She'd Sat Very Still",
+    null
+   ],
+   "zone": "The Royal Hive: The Nursery",
+   "place": "The Second Cell",
+   "x": 25,
+   "y": 90,
+   "scene": "It's laid out on a folded wing. There are eight others next to it, all in a line, and there's a space at the end.",
+   "asked": [
+    "The Second Cell",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "shell_boots_outgrown": {
+   "name": "Shell-Boots, Outgrown",
+   "slot": "feet",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 13,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 34
+   },
+   "armor_value": 327,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "They grow out of a set in a night.",
+   "identity": "strength",
+   "icon_id": "gear_inv_boots_plate_01",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:again",
+    "She'll Be Bigger by the Morning",
+    null
+   ],
+   "zone": "The Royal Hive: The Nursery",
+   "place": "The Fifth Cell",
+   "x": 110,
+   "y": 30,
+   "scene": "They're in a row along the wall, each pair bigger than the last. You take the one that nearly fits.",
+   "asked": [
+    "The Fifth Cell",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "lullaby_with_no_words": {
+   "name": "Lullaby With No Words",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 47
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "You feel it in your teeth before you hear it.",
+   "identity": "healer",
+   "icon_id": "gear_epic_trinket_3",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "She Hummed It to All Nine",
+    null
+   ],
+   "zone": "The Royal Hive: The Nursery",
+   "place": "The Middle One",
+   "x": 98,
+   "y": 53,
+   "scene": "It's in the wax. You put your hand flat on the wall of the cell, and it comes up your arm, and it stays there.",
+   "asked": [
+    "The Middle One",
+    "plank",
+    "epic"
+   ],
+   "how": "place"
+  },
   "bootprint_in_the_sky": {
    "name": "Bootprint in the Sky",
    "slot": "feet",
@@ -54119,6 +54939,137 @@
     "epic"
    ],
    "how": "prop"
+  },
+  "nest_lining_of_the_fallen": {
+   "name": "Nest-Lining of the Fallen",
+   "slot": "shoulder",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 51
+   },
+   "armor_value": 83,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's been woven out of forty different sleeves.",
+   "identity": "healer",
+   "icon_id": "gear_inv_shoulder_28",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "stamina": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "So That They Aren't Cold",
+    null
+   ],
+   "zone": "The Stair Under the Stair: The White Roost",
+   "place": "The Low Ledge",
+   "x": 49,
+   "y": 112,
+   "scene": "It's tucked round somebody, very neatly, right up to the chin. He won't miss it. You say sorry to him all the same.",
+   "asked": [
+    "The Low Ledge",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "shell_off_the_first_egg": {
+   "name": "Shell Off the First Egg",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 18
+   },
+   "secondary_stats": {
+    "spell_power": 42
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's as thin as paper, and it's never broken.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "spell:strike",
+    "Nine Hundred Springs Ago",
+    "nature"
+   ],
+   "zone": "The Stair Under the Stair: The White Roost",
+   "place": "The Broken Arch",
+   "x": 157,
+   "y": 64,
+   "scene": "It's in a crack in the arch with a wall of feathers built up round it. She'd kept it.",
+   "asked": [
+    "The Broken Arch",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "wing_for_somebody_whod_needed_one": {
+   "name": "Wing for Somebody Who'd Needed One",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 19,
+    "agility": 13
+   },
+   "secondary_stats": {
+    "dodge_rating": 10
+   },
+   "armor_value": 78,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It opens when you fall.",
+   "identity": "bear",
+   "icon_id": "gear_epic_back_cloth_1",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "dodge:mend",
+    "She's Been Practising",
+    null
+   ],
+   "zone": "The Stair Under the Stair: The White Roost",
+   "place": "The Nest",
+   "x": 116,
+   "y": 92,
+   "scene": "It's folded up in the middle of the nest. It isn't a bird's. It's been made, out of feathers, and it's the right size for a man.",
+   "asked": [
+    "The Nest",
+    "plank",
+    "epic"
+   ],
+   "how": "place"
   },
   "lead_line_still_going_down": {
    "name": "Lead Line, Still Going Down",
@@ -63079,6 +64030,142 @@
     "rare"
    ],
    "how": "prop"
+  },
+  "bell_off_the_lead_camel": {
+   "name": "Bell Off the Lead Camel",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 10,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "attack_power": 30
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "The children used to run out to it.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "hit:stat",
+    "You'd Hear It Before You Saw Them",
+    "haste"
+   ],
+   "zone": "Tin Tamat: The Caravanserai",
+   "place": "The West Arcade",
+   "x": 30,
+   "y": 124,
+   "scene": "It's hanging on a nail by a roped-up pack. You don't touch it, and it rings the once.",
+   "asked": [
+    "The West Arcade",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "cloak_shed_mended_by_lamplight": {
+   "name": "Cloak She'd Mended by Lamplight",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 60,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's a needle in it, with the thread still through.",
+   "identity": "healer",
+   "icon_id": "gear_inv_misc_cape_21",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "stamina": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "It'd Be Cold in the Pass",
+    null
+   ],
+   "zone": "Tin Tamat: The Caravanserai",
+   "place": "The North Arcade",
+   "x": 129,
+   "y": 22,
+   "scene": "It's folded on a bench under a lamp. She'd very nearly finished the hem.",
+   "asked": [
+    "The North Arcade",
+    "plank",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "letter_they_were_carrying": {
+   "name": "Letter They Were Carrying",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 22
+   },
+   "secondary_stats": {
+    "spell_power": 48
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It says that he's well, and that he'll be home by the new moon.",
+   "identity": "caster",
+   "icon_id": "gear_epic_tome_3",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "spell:strike",
+    "It Was Only Ever Going to Be Late",
+    "nature"
+   ],
+   "zone": "Tin Tamat: The Caravanserai",
+   "place": "The Court",
+   "x": 108,
+   "y": 46,
+   "scene": "It's standing up in the sand, dry as the day that it was written. There's an address on it, and you can't read the name of the town.",
+   "asked": [
+    "The Court",
+    "plank",
+    "epic"
+   ],
+   "how": "place"
   },
   "kul_tiran_boot_polish_barely_used": {
    "name": "Kul Tiran Boot Polish, Barely Used",

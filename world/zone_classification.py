@@ -111,6 +111,8 @@ DUNGEONS = [
     "The Marrow Shaft: The Wishbone", "Stratholme: The Latchkey", "Grom's Rest: Where It Landed", "The First Cup: The Last Drop",
     "The Sleeping Cat: The Ball of Wool", "The Dandelion: The Fourth Leaf", "The Big One: The Hook", "Gurbashi Arena: The Winner's Cup",
     "The Bloodsail Raider: The Wheel", "Mazthoril: The Crown", "Darkwhisper Gorge: The Keyhole", "Scarlet Graveyard: The Spade",
+    "Jintha'Alor: Above the Last Step", "The Stair Under the Stair: The White Roost", "The Dipping House: The Chapel of Stubs", "The Last Lamp: The Lower Store",
+    "The Hall of Sorting: The Struck Gallery", "The Royal Hive: The Nursery", "The Founders' Deep: The Eighth Tomb", "Tin Tamat: The Caravanserai",
     # the Unwound Hours' five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
     "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Hour That Stuck", "The Makers' Yard",
     "The Festival House", "The Ninth Generation", "The Old Drag: The First Camp", "The Old Drag",

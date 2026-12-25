@@ -22,6 +22,12 @@ Secrets stay counts and names only here too.
 | Twelve Storied items lay where nobody could get to them: walls, doors and people had been put there since (the magpie monkey found two) | All twelve have been laid down again, somewhere that you can walk to | `qa_storied.py --places` |
 | Counting what Python had put aside took 60 to 125 ms, twice a zone | It is counted every other zone (`core/game_state.py`) | |
 
+## 25 Dec 2026 (the eighth eight mythics, and no more gag maps)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Eight more dungeons had no mythic wing, and the first drawings of them were gags | Eight wings that are places: a summit, a roost, a chapel, a store, a gallery, a nursery, a tomb and an inn (`tools/handbuilt_mythic_wings_8.py`), and the rule's in `docs/place_standard.md` | qa_mythic |
+
 ## 25 Dec 2026 (the Hush)
 
 | What was wrong | What fixed it | Guard |

@@ -7,6 +7,13 @@ This is how a cave or a dungeon is built from now on, new ones and old ones both
 
 ## Caves and dungeons
 
+### A place, and never a gag
+Kyle, 25 Dec 2026: "Avoid gag maps. This is still a serious rpg", and "Subtle nods are fine. But these are real places bro."
+- A map is somewhere: a summit, a chapel, a store, a tomb, an inn. It's never drawn as the outline of an object (a kettle, a sock, a hat, a kite), and nobody's asked to walk about on a giant one.
+- The name says what the place is. The joke, if there's one at all, belongs to a person or to an item that you find there, and there's no more than one of them to a map.
+- A boss has a reason to be there that would hold up if you told it to somebody with a straight face.
+- The mythic wings up to the seventh batch were drawn as objects. They're being redrawn as places, eight at a time (`docs/backlog_nov17_onwards.md`).
+
 ### What every one of them has
 1. **One thing you'd tell a friend about.** It's a sentence, it's written down before the map's drawn, and it's about somebody having done
    something: "they've carried every fire in the mountain down to the frozen eggs, and none of it's working." It has to be there to see, stood on
