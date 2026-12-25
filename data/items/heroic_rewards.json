@@ -9,6 +9,8 @@
     "The Postmaster General": "hb_hat_with_nobody_in_it",
     "Old Mother Tarn, Who Wants It Back": "hb_cup_on_a_chain",
     "The Big One, Listening": "hb_second_to_last_note",
+    "Somebody Who's Still Falling": "hl_caught_him",
+    "Step Nine Thousand and One": "hl_fish_cut_stone",
     "The Held Breath": "ds_the_last_thing_they_all_said",
     "The Burr She Can't Reach": "hb_collar_with_your_name_on_it",
     "The Wish With No Penny": "hb_a_penny_of_your_own",
@@ -7057,6 +7059,54 @@
       "attack_speed": 2.0,
       "block_value": 0,
       "heroic_only": "The Big One, Listening",
+      "bound": true
+    },
+    "hl_caught_him": {
+      "name": "Caught Him",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 10,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 46
+      },
+      "armor_value": 96,
+      "required_level": 60,
+      "sell_price": 14852,
+      "flavor_text": "All that you had to do was put your arms out. In nine hundred years, nobody had.",
+      "identity": "healer",
+      "icon_id": "gear_epic_caught_him",
+      "heroic_only": "Somebody Who's Still Falling",
+      "bound": true
+    },
+    "hl_fish_cut_stone": {
+      "name": "Belt of the Fish-Cut Stone",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 12
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "hit_rating": 12
+      },
+      "armor_value": 464,
+      "required_level": 60,
+      "sell_price": 12567,
+      "flavor_text": "It's a belt with a stone set in it, and there's a fish on the stone. He never thought that it would. She did.",
+      "identity": "strength_hit",
+      "icon_id": "gear_epic_fish_cut_stone",
+      "heroic_only": "Step Nine Thousand and One",
       "bound": true
     },
     "ds_the_last_thing_they_all_said": {

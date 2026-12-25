@@ -91,6 +91,7 @@ def _load():
     from combat.encounters import wishing_well  # noqa: F401  (the Dandelion, the Bucket and the Birthday)
     from combat.encounters import snow_globe  # noqa: F401  (the Cat, the Walnut and the Cracker)
     from combat.encounters import darkshore  # noqa: F401  (the Lamplit House, Cliffspring Falls and Blackwood Den)
+    from combat.encounters import hinterlands  # noqa: F401  (Jintha'Alor, the Stair Under the Stair, the Weaver's Cut and Skulk Rock)
     from combat.encounters import underbed  # noqa: F401  (the Pumphouse and the Long Drop)
     from combat.encounters import mythic_wings  # noqa: F401  (the eight wings that only open on a mythic run)
     from combat.encounters import mythic_wings_2  # noqa: F401  (and the second eight)

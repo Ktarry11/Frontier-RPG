@@ -1,0 +1,1307 @@
+{
+  "_notes": "Hinterlands East's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/hinterlands_data.py.",
+  "Queen of the Roost": [
+    {
+      "name": "Queen's Moulted Mantle",
+      "slot": "shoulder",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "stamina": 18,
+        "agility": 12
+      },
+      "secondary_stats": {
+        "dodge_rating": 9
+      },
+      "armor_type": "leather",
+      "armor_value": 147,
+      "stat_template": "agi_physical",
+      "item_id": "hin_queens_moulted_mantle",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Roost-Ring",
+      "slot": "ring",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "stat_template": "agi_physical",
+      "item_id": "hin_roost_ring"
+    },
+    {
+      "name": "Highest-Branch Hood",
+      "slot": "head",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 73,
+      "stat_template": "int_caster",
+      "item_id": "hin_highest_branch_hood"
+    },
+    {
+      "name": "Perch-Splinter Spear",
+      "slot": "two_hand",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 41,
+        "agility": 41
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 126,
+      "weapon_damage_max": 170,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "hin_perch_splinter_spear"
+    }
+  ],
+  "The Grey Who Walks Behind": [
+    {
+      "name": "Pelt You Never Heard",
+      "slot": "back",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "strength": 13,
+        "agility": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 53,
+      "stat_template": "agi_physical",
+      "item_id": "hin_pelt_you_never_heard"
+    },
+    {
+      "name": "Straggler's Boots",
+      "slot": "feet",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 192,
+      "stat_template": "agi_physical",
+      "item_id": "hin_stragglers_boots"
+    },
+    {
+      "name": "Gauntlets of the Last in Line",
+      "slot": "hands",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 289,
+      "stat_template": "str_physical",
+      "item_id": "hin_gauntlets_of_the_last_in_line"
+    },
+    {
+      "name": "Grey Whisker Charm",
+      "slot": "neck",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hin_grey_whisker_charm"
+    }
+  ],
+  "Grandfather Snapjaw": [
+    {
+      "name": "Grandfather's Front Door",
+      "slot": "off_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 24
+      },
+      "armor_value": 550,
+      "block_value": 64,
+      "stat_template": "str_physical",
+      "item_id": "hin_grandfathers_front_door"
+    },
+    {
+      "name": "Snapjaw Greaves",
+      "slot": "legs",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "defense_rating": 11
+      },
+      "armor_type": "plate",
+      "armor_value": 425,
+      "stat_template": "str_physical",
+      "item_id": "hin_snapjaw_greaves"
+    },
+    {
+      "name": "Salt-Crusted Kilt",
+      "slot": "legs",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 283,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hin_salt_crusted_kilt"
+    },
+    {
+      "name": "Pearl From Under His Tongue",
+      "slot": "ring",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hin_pearl_from_under_his_tongue"
+    }
+  ],
+  "The One Who Fell Off": [
+    {
+      "name": "Handful of Somebody's Robe",
+      "slot": "hands",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 22,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 61,
+      "stat_template": "int_caster",
+      "item_id": "hin_handful_of_somebodys_robe"
+    },
+    {
+      "name": "Knife That Kept Falling",
+      "slot": "main_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 19,
+        "agility": 19
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 95,
+      "weapon_damage_max": 128,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hin_knife_that_kept_falling"
+    },
+    {
+      "name": "Belt That Didn't Hold",
+      "slot": "waist",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "agility": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 122,
+      "stat_template": "agi_physical",
+      "item_id": "hin_belt_that_didnt_hold"
+    },
+    {
+      "name": "Stone He Was Carrying",
+      "slot": "off_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 50,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hin_stone_he_was_carrying"
+    }
+  ],
+  "Toll-Keeper Mazj'in": [
+    {
+      "name": "Toll-Keeper's Heavy Hand",
+      "slot": "main_hand",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "hin_toll_keepers_heavy_hand"
+    },
+    {
+      "name": "Coin-Sewn Hauberk",
+      "slot": "chest",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "agility": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 25
+      },
+      "armor_type": "mail",
+      "armor_value": 278,
+      "stat_template": "agi_physical",
+      "item_id": "hin_coin_sewn_hauberk"
+    },
+    {
+      "name": "Bracers of the First Landing",
+      "slot": "wrist",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 289,
+      "stat_template": "str_physical",
+      "item_id": "hin_bracers_of_the_first_landing"
+    },
+    {
+      "name": "Ring Off the Next Finger",
+      "slot": "ring",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "crit_chance_spell": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "hin_ring_off_the_next_finger"
+    }
+  ],
+  "Old Gnasher": [
+    {
+      "name": "Gnasher's Collar",
+      "slot": "neck",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "spirit": 6,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hin_gnashers_collar",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Kennel-Hide Jerkin",
+      "slot": "chest",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "agility": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 173,
+      "stat_template": "agi_physical",
+      "item_id": "hin_kennel_hide_jerkin"
+    },
+    {
+      "name": "Chain With Nothing On It",
+      "slot": "waist",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 289,
+      "stat_template": "str_physical",
+      "item_id": "hin_chain_with_nothing_on_it"
+    },
+    {
+      "name": "Good Old Tooth",
+      "slot": "main_hand",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "hin_good_old_tooth"
+    }
+  ],
+  "Vile Priestess Hexx": [
+    {
+      "name": "Robe of Black Words",
+      "slot": "chest",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 88,
+      "stat_template": "int_caster",
+      "item_id": "hin_robe_of_black_words"
+    },
+    {
+      "name": "Hexx's Mourning Beads",
+      "slot": "neck",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "stat_template": "str_physical",
+      "item_id": "hin_hexxs_mourning_beads",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Higher-She-Says",
+      "slot": "two_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "spell_power": 49,
+        "crit_chance_spell": 13
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "hin_higher_she_says"
+    },
+    {
+      "name": "Priestess's Quiet Slippers",
+      "slot": "feet",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 27,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 61,
+      "stat_template": "spi_healer",
+      "item_id": "hin_priestesss_quiet_slippers"
+    }
+  ],
+  "The Wind Under the Stair": [
+    {
+      "name": "Bow Strung With a Draft",
+      "slot": "ranged",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "weapon_damage_min": 80,
+      "weapon_damage_max": 109,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "hin_bow_strung_with_a_draft"
+    },
+    {
+      "name": "Shoulders of the Shut Door",
+      "slot": "shoulder",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 18
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 239,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hin_shoulders_of_the_shut_door"
+    },
+    {
+      "name": "Cloak That Won't Hang Straight",
+      "slot": "back",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 26,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 54,
+      "stat_template": "spi_healer",
+      "item_id": "hin_cloak_that_wont_hang_straight"
+    },
+    {
+      "name": "Boots That Never Touch the Step",
+      "slot": "feet",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 122,
+      "stat_template": "agi_physical",
+      "item_id": "hin_boots_that_never_touch_the_step"
+    }
+  ],
+  "Step Nine Thousand and One": [
+    {
+      "name": "Capstone",
+      "slot": "two_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "weapon_damage_min": 130,
+      "weapon_damage_max": 176,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hin_capstone"
+    },
+    {
+      "name": "Breastplate, Square on the Corners",
+      "slot": "chest",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 11
+      },
+      "armor_type": "plate",
+      "armor_value": 433,
+      "stat_template": "str_physical",
+      "item_id": "hin_breastplate,_square_on_the_corners"
+    },
+    {
+      "name": "Mortar-Wet Gloves",
+      "slot": "hands",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 28,
+        "mp5": 3
+      },
+      "armor_type": "mail",
+      "armor_value": 199,
+      "stat_template": "spi_healer",
+      "item_id": "hin_mortar_wet_gloves"
+    },
+    {
+      "name": "Mason's Plumb Line",
+      "slot": "ranged",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "weapon_damage_min": 82,
+      "weapon_damage_max": 111,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "hin_masons_plumb_line"
+    }
+  ],
+  "What They Thought Was Up There": [
+    {
+      "name": "Crown of an Empty Seat",
+      "slot": "head",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {
+        "healing_power": 29
+      },
+      "armor_type": "cloth",
+      "armor_value": 76,
+      "stat_template": "spi_healer",
+      "item_id": "hin_crown_of_an_empty_seat"
+    },
+    {
+      "name": "Edge of All That Light",
+      "slot": "main_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "weapon_damage_min": 96,
+      "weapon_damage_max": 130,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "hin_edge_of_all_that_light"
+    },
+    {
+      "name": "Seven-Necked Mantle",
+      "slot": "shoulder",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 76,
+      "stat_template": "int_caster",
+      "item_id": "hin_seven_necked_mantle"
+    },
+    {
+      "name": "Leggings of the Long Look Down",
+      "slot": "legs",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "strength": 22,
+        "agility": 22
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 180,
+      "stat_template": "agi_physical",
+      "item_id": "hin_leggings_of_the_long_look_down"
+    }
+  ],
+  "The First One Over": [
+    {
+      "name": "Wrist-Grabber's Gauntlets",
+      "slot": "hands",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 294,
+      "stat_template": "str_physical",
+      "item_id": "hin_wrist_grabbers_gauntlets"
+    },
+    {
+      "name": "First Over's Broken Glaive",
+      "slot": "two_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 42,
+        "agility": 42
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 128,
+      "weapon_damage_max": 173,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "hin_first_overs_broken_glaive"
+    },
+    {
+      "name": "Grudge, Nearly Finished",
+      "slot": "neck",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 6
+      },
+      "stat_template": "str_physical",
+      "item_id": "hin_grudge,_nearly_finished"
+    },
+    {
+      "name": "Hauberk With No Back to It",
+      "slot": "chest",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 283,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hin_hauberk_with_no_back_to_it"
+    }
+  ],
+  "Ix'wani, Who Pairs the Sandals": [
+    {
+      "name": "The Only Matching Pair",
+      "slot": "feet",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 22,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 61,
+      "stat_template": "spi_healer",
+      "item_id": "hin_the_only_matching_pair"
+    },
+    {
+      "name": "Shoehorn of Black Bone",
+      "slot": "main_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "weapon_damage_min": 95,
+      "weapon_damage_max": 128,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "hin_shoehorn_of_black_bone"
+    },
+    {
+      "name": "Shelf-Dust Cowl",
+      "slot": "head",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 27,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 74,
+      "stat_template": "int_caster",
+      "item_id": "hin_shelf_dust_cowl"
+    },
+    {
+      "name": "Sandal-Strap Bracers",
+      "slot": "wrist",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "agility": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 122,
+      "stat_template": "agi_physical",
+      "item_id": "hin_sandal_strap_bracers"
+    }
+  ],
+  "Everybody Who Landed": [
+    {
+      "name": "Pauldrons of a Lot of Hands",
+      "slot": "shoulder",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "defense_rating": 13,
+        "dodge_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 366,
+      "stat_template": "str_physical",
+      "item_id": "hin_pauldrons_of_a_lot_of_hands"
+    },
+    {
+      "name": "Everybody's Elbow",
+      "slot": "main_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 14,
+        "dodge_rating": 9
+      },
+      "weapon_damage_min": 96,
+      "weapon_damage_max": 130,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "hin_everybodys_elbow"
+    },
+    {
+      "name": "Kilt From the Bottom of the Heap",
+      "slot": "legs",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "agility": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 26
+      },
+      "armor_type": "mail",
+      "armor_value": 288,
+      "stat_template": "agi_physical",
+      "item_id": "hin_kilt_from_the_bottom_of_the_heap"
+    },
+    {
+      "name": "Ring That Isn't Yours Either",
+      "slot": "ring",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hin_ring_that_isnt_yours_either"
+    }
+  ],
+  "High Priest Mal'kiri, Who Did the Pushing": [
+    {
+      "name": "Mal'kiri's Clean Gloves",
+      "slot": "hands",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 62,
+      "stat_template": "int_caster",
+      "item_id": "hin_malkiris_clean_gloves"
+    },
+    {
+      "name": "Staff of a Long Way Down",
+      "slot": "two_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 29,
+        "spirit": 29
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "weapon_damage_min": 53,
+      "weapon_damage_max": 71,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "hin_staff_of_a_long_way_down"
+    },
+    {
+      "name": "Leggings That Never Knelt",
+      "slot": "legs",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 33,
+        "crit_chance_spell": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 90,
+      "stat_template": "int_caster",
+      "item_id": "hin_leggings_that_never_knelt"
+    },
+    {
+      "name": "Edge-Walker's Belt",
+      "slot": "waist",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 124,
+      "stat_template": "agi_physical",
+      "item_id": "hin_edge_walkers_belt"
+    }
+  ],
+  "Somebody Who's Still Falling": [
+    {
+      "name": "Cloak Still Going Up",
+      "slot": "back",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "agi_physical",
+      "item_id": "hin_cloak_still_going_up"
+    },
+    {
+      "name": "Helm With the Wind in It",
+      "slot": "head",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 366,
+      "stat_template": "str_physical",
+      "item_id": "hin_helm_with_the_wind_in_it"
+    },
+    {
+      "name": "Breath He'd Been Holding",
+      "slot": "off_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 51,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hin_breath_hed_been_holding"
+    },
+    {
+      "name": "Knife Dropped on the Way",
+      "slot": "main_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 96,
+      "weapon_damage_max": 130,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hin_knife_dropped_on_the_way"
+    }
+  ],
+  "The Hand in Your Back": [
+    {
+      "name": "Mark Between the Shoulders",
+      "slot": "back",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "int_caster",
+      "item_id": "hin_mark_between_the_shoulders"
+    },
+    {
+      "name": "Handprint Breastplate",
+      "slot": "chest",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "defense_rating": 12
+      },
+      "armor_type": "plate",
+      "armor_value": 433,
+      "stat_template": "str_physical",
+      "item_id": "hin_handprint_breastplate"
+    },
+    {
+      "name": "Bow Drawn From Behind",
+      "slot": "ranged",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "strength": 13,
+        "agility": 13
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 82,
+      "weapon_damage_max": 111,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "hin_bow_drawn_from_behind"
+    },
+    {
+      "name": "Charm Against Being Next",
+      "slot": "neck",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 26,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hin_charm_against_being_next"
+    }
+  ],
+  "The Last of Shadra's Daughters": [
+    {
+      "name": "Daughter's Silk Wraps",
+      "slot": "wrist",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 60,
+      "stat_template": "int_caster",
+      "item_id": "hin_daughters_silk_wraps"
+    },
+    {
+      "name": "Eighth Knife",
+      "slot": "main_hand",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 18,
+        "agility": 18
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hin_eighth_knife"
+    },
+    {
+      "name": "Spinneret Wand",
+      "slot": "ranged",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "weapon_type": "wand",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 25,
+        "mp5": 2
+      },
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 1.9,
+      "stat_template": "spi_healer",
+      "item_id": "hin_spinneret_wand"
+    },
+    {
+      "name": "Web-Stiff Leggings",
+      "slot": "legs",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "agility": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 173,
+      "stat_template": "agi_physical",
+      "item_id": "hin_web_stiff_leggings"
+    }
+  ],
+  "The Slow Green": [
+    {
+      "name": "Girdle It Hadn't Finished",
+      "slot": "waist",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 27,
+        "mp5": 1
+      },
+      "armor_type": "mail",
+      "armor_value": 196,
+      "stat_template": "spi_healer",
+      "item_id": "hin_girdle_it_hadnt_finished",
+      "identity": "tide_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Etched Great-Axe",
+      "slot": "two_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 33,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "defense_rating": 24
+      },
+      "weapon_damage_min": 128,
+      "weapon_damage_max": 173,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hin_etched_great_axe"
+    },
+    {
+      "name": "Glow-Green Signet",
+      "slot": "ring",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "stat_template": "int_caster",
+      "item_id": "hin_glow_green_signet"
+    },
+    {
+      "name": "Shield With a Hole Eaten in It",
+      "slot": "off_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 19
+      },
+      "armor_value": 550,
+      "block_value": 64,
+      "stat_template": "str_int_hybrid",
+      "item_id": "hin_shield_with_a_hole_eaten_in_it",
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 6
+      }
+    }
+  ]
+}
