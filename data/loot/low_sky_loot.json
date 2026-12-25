@@ -1,0 +1,862 @@
+{
+  "_notes": "The Dark Quarter's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/low_sky_data.py.",
+  "The Bird They Named It After": [
+    {
+      "name": "Beak-Tipped Spear",
+      "slot": "two_hand",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 37,
+        "agility": 37
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 115,
+      "weapon_damage_max": 156,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_beak_tipped_spear"
+    },
+    {
+      "name": "One-Legged Stance",
+      "slot": "feet",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "agility": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 109,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_one_legged_stance"
+    },
+    {
+      "name": "Grey Plume",
+      "slot": "head",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "armor_type": "cloth",
+      "armor_value": 66,
+      "stat_template": "spi_healer",
+      "item_id": "lsk_grey_plume"
+    },
+    {
+      "name": "Fish It Dropped",
+      "slot": "neck",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "stat_template": "str_physical",
+      "item_id": "lsk_fish_it_dropped"
+    }
+  ],
+  "Old Light-in-the-Mouth": [
+    {
+      "name": "Lure on a Stalk",
+      "slot": "off_hand",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "stat_template": "int_caster",
+      "item_id": "lsk_lure_on_a_stalk"
+    },
+    {
+      "name": "Wide-Jawed Pauldrons",
+      "slot": "shoulder",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 326,
+      "stat_template": "str_physical",
+      "item_id": "lsk_wide_jawed_pauldrons"
+    },
+    {
+      "name": "Toadback Hauberk",
+      "slot": "chest",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "armor_type": "mail",
+      "armor_value": 257,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_toadback_hauberk"
+    },
+    {
+      "name": "Lamp It Swallowed",
+      "slot": "neck",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 23,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "lsk_lamp_it_swallowed"
+    }
+  ],
+  "The Last Fish": [
+    {
+      "name": "Dry-Scale Gauntlets",
+      "slot": "hands",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 181,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "lsk_dry_scale_gauntlets"
+    },
+    {
+      "name": "Belt of the Receding Shore",
+      "slot": "waist",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 22
+      },
+      "armor_type": "leather",
+      "armor_value": 113,
+      "stat_template": "spi_healer",
+      "item_id": "lsk_belt_of_the_receding_shore"
+    },
+    {
+      "name": "Spine Like a Saw",
+      "slot": "main_hand",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 88,
+      "weapon_damage_max": 120,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "lsk_spine_like_a_saw"
+    },
+    {
+      "name": "Ring Found in a Fish",
+      "slot": "ring",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "lsk_ring_found_in_a_fish"
+    }
+  ],
+  "Bailiff Morrow, With the Big Net": [
+    {
+      "name": "Morrow's Big Net",
+      "slot": "back",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "armor_type": "cloth",
+      "armor_value": 51,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_morrows_big_net"
+    },
+    {
+      "name": "Bailiff's Tall Boots",
+      "slot": "feet",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 278,
+      "stat_template": "str_physical",
+      "item_id": "lsk_bailiffs_tall_boots"
+    },
+    {
+      "name": "Writ of Removal",
+      "slot": "off_hand",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "lsk_writ_of_removal"
+    },
+    {
+      "name": "Knee-Worn Leggings",
+      "slot": "legs",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 167,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_knee_worn_leggings"
+    }
+  ],
+  "The Night Porter": [
+    {
+      "name": "Porter's Pole-Lamp",
+      "slot": "two_hand",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "stamina": 32,
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "healing_power": 37
+      },
+      "weapon_damage_min": 49,
+      "weapon_damage_max": 67,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "lsk_porters_pole_lamp"
+    },
+    {
+      "name": "Coat With Every Key",
+      "slot": "chest",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "strength": 20,
+        "agility": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 167,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_coat_with_every_key"
+    },
+    {
+      "name": "Doorstep Sabatons",
+      "slot": "feet",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 278,
+      "stat_template": "str_physical",
+      "item_id": "lsk_doorstep_sabatons"
+    },
+    {
+      "name": "'We're Shut' Sign",
+      "slot": "off_hand",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 23
+      },
+      "armor_value": 520,
+      "block_value": 60,
+      "stat_template": "str_physical",
+      "item_id": "lsk_were_shut_sign"
+    }
+  ],
+  "Miss Pinn, Who Does the Labels": [
+    {
+      "name": "Miss Pinn's Longest Pin",
+      "slot": "main_hand",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "weapon_damage_min": 90,
+      "weapon_damage_max": 122,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "lsk_miss_pinns_longest_pin"
+    },
+    {
+      "name": "Cuffs With No Ink on Them",
+      "slot": "wrist",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 57,
+      "stat_template": "int_caster",
+      "item_id": "lsk_cuffs_with_no_ink_on_them"
+    },
+    {
+      "name": "Reading Chain",
+      "slot": "neck",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 6
+      },
+      "stat_template": "str_physical",
+      "item_id": "lsk_reading_chain",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Gloves for Handling Wings",
+      "slot": "hands",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 28,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 57,
+      "stat_template": "spi_healer",
+      "item_id": "lsk_gloves_for_handling_wings"
+    }
+  ],
+  "The Jar That Was Left Open": [
+    {
+      "name": "Stopper",
+      "slot": "ring",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "primary_stats": {
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 6
+      },
+      "stat_template": "str_physical",
+      "item_id": "lsk_stopper"
+    },
+    {
+      "name": "Fume-Eaten Mantle",
+      "slot": "shoulder",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 72,
+      "stat_template": "int_caster",
+      "item_id": "lsk_fume_eaten_mantle"
+    },
+    {
+      "name": "Glass-Lidded Buckler",
+      "slot": "off_hand",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 20
+      },
+      "armor_value": 530,
+      "block_value": 61,
+      "stat_template": "str_int_hybrid",
+      "item_id": "lsk_glass_lidded_buckler",
+      "secondary_stats": {
+        "defense_rating": 11,
+        "parry_rating": 6
+      }
+    },
+    {
+      "name": "Mask Tied Behind",
+      "slot": "head",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 144,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_mask_tied_behind"
+    }
+  ],
+  "The One That Wouldn't Keep Still": [
+    {
+      "name": "Pin It Pulled Out Itself",
+      "slot": "two_hand",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 30,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "defense_rating": 23
+      },
+      "weapon_damage_min": 124,
+      "weapon_damage_max": 167,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "lsk_pin_it_pulled_out_itself"
+    },
+    {
+      "name": "Wing-Dust Drape",
+      "slot": "back",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 24,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 52,
+      "stat_template": "spi_healer",
+      "item_id": "lsk_wing_dust_drape"
+    },
+    {
+      "name": "Battered Eyespot Helm",
+      "slot": "head",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "primary_stats": {
+        "intellect": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 231,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "lsk_battered_eyespot_helm"
+    },
+    {
+      "name": "Flutter Bow",
+      "slot": "ranged",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "weapon_damage_min": 78,
+      "weapon_damage_max": 105,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_flutter_bow"
+    }
+  ],
+  "The Astronomer Royal, Still Counting": [
+    {
+      "name": "Robe With the Old Sky on It",
+      "slot": "chest",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 31,
+        "crit_chance_spell": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 86,
+      "stat_template": "int_caster",
+      "item_id": "lsk_robe_with_the_old_sky_on_it"
+    },
+    {
+      "name": "Dividers of the Royal Count",
+      "slot": "main_hand",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "lsk_dividers_of_the_royal_count"
+    },
+    {
+      "name": "The Count So Far",
+      "slot": "ring",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "stat_template": "spi_healer",
+      "item_id": "lsk_the_count_so_far"
+    },
+    {
+      "name": "Star-Counter's Greaves",
+      "slot": "legs",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 417,
+      "stat_template": "str_int_hybrid",
+      "item_id": "lsk_star_counters_greaves"
+    }
+  ],
+  "The First Star": [
+    {
+      "name": "Oldest Light There Is",
+      "slot": "ranged",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "lsk_oldest_light_there_is"
+    },
+    {
+      "name": "Crown of the First Night",
+      "slot": "head",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 13,
+        "dodge_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 353,
+      "stat_template": "str_physical",
+      "item_id": "lsk_crown_of_the_first_night"
+    },
+    {
+      "name": "Star-Hung Leggings",
+      "slot": "legs",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "agility": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 25
+      },
+      "armor_type": "mail",
+      "armor_value": 278,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_star_hung_leggings"
+    },
+    {
+      "name": "Cinder in a Cage",
+      "slot": "neck",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 25,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "lsk_cinder_in_a_cage"
+    }
+  ],
+  "Whoever Put the Cork In": [
+    {
+      "name": "Bung Hammer of the Flue",
+      "slot": "two_hand",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 28,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 22
+      },
+      "weapon_damage_min": 117,
+      "weapon_damage_max": 159,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "lsk_bung_hammer_of_the_flue"
+    },
+    {
+      "name": "Draft-Proof Jerkin",
+      "slot": "chest",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "strength": 19,
+        "agility": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 160,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_draft_proof_jerkin"
+    },
+    {
+      "name": "Muffler, Eleven Feet",
+      "slot": "neck",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "stat_template": "spi_healer",
+      "item_id": "lsk_muffler,_eleven_feet"
+    },
+    {
+      "name": "Corker's Gauntlets",
+      "slot": "hands",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 267,
+      "stat_template": "str_physical",
+      "item_id": "lsk_corkers_gauntlets"
+    }
+  ],
+  "Auntie, Who's Nearly Done": [
+    {
+      "name": "Auntie's Best Skein",
+      "slot": "waist",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 22
+      },
+      "armor_type": "cloth",
+      "armor_value": 57,
+      "stat_template": "spi_healer",
+      "item_id": "lsk_aunties_best_skein"
+    },
+    {
+      "name": "Silk So Fine You Can't See It",
+      "slot": "legs",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "intellect": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "spell_power": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 83,
+      "stat_template": "int_caster",
+      "item_id": "lsk_silk_so_fine_you_cant_see_it"
+    },
+    {
+      "name": "Spinneret Hook",
+      "slot": "main_hand",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 18,
+        "stamina": 18
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 90,
+      "weapon_damage_max": 122,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_spinneret_hook"
+    },
+    {
+      "name": "Twice-Round Bracers",
+      "slot": "wrist",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 185,
+      "stat_template": "agi_physical",
+      "item_id": "lsk_twice_round_bracers"
+    }
+  ]
+}

@@ -82,6 +82,7 @@ def _load():
     from combat.encounters import quiet_kingdom  # noqa: F401  (the King's Second Funeral and the Paupers' Vault)
     from combat.encounters import undelivered  # noqa: F401  (the Dead Letter Office and the Inkwell)
     from combat.encounters import dustwallow  # noqa: F401  (the Foundations, the Hag's Larder and the Emberden)
+    from combat.encounters import low_sky  # noqa: F401  (the Cabinet of Stars, the Flue and the Spinning Room)
     from combat.encounters import underbed  # noqa: F401  (the Pumphouse and the Long Drop)
     from combat.encounters import mythic_wings  # noqa: F401  (the eight wings that only open on a mythic run)
     from combat.encounters import mythic_wings_2  # noqa: F401  (and the second eight)
