@@ -55,12 +55,15 @@
       "required_level": 27,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 14
+        "stamina": 11
       },
       "armor_value": 306,
       "block_value": 35,
       "stat_template": "str_physical",
-      "item_id": "un_gate_that_he_came_through"
+      "item_id": "un_gate_that_he_came_through",
+      "secondary_stats": {
+        "defense_rating": 8
+      }
     }
   ],
   "The Smudge": [
@@ -709,11 +712,12 @@
       "rarity": "rare",
       "required_level": 30,
       "primary_stats": {
-        "agility": 9,
-        "intellect": 9
+        "agility": 8,
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 16
+        "attack_power": 15,
+        "crit_chance_physical": 5
       },
       "armor_type": "mail",
       "armor_value": 173,

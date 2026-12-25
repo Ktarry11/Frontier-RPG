@@ -634,6 +634,10 @@ BACKWATER = {
 SLACK_TIDE = {
     "glows": {"strength": 0.9},
 }
+#: the Long Shadow: heat, and dust in it (25 Dec 2026)
+LONG_SHADOW = {
+    "glows": {"strength": 0.8},
+}
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:

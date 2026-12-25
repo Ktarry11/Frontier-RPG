@@ -1,0 +1,789 @@
+{
+  "_notes": "The Old Herd's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/long_shadow_data.py.",
+  "Big Noon": [
+    {
+      "name": "Sun-Bleached Mantle",
+      "slot": "shoulder",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 86,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_sun_bleached_mantle"
+    },
+    {
+      "name": "Noonhide Belt",
+      "slot": "waist",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "armor_type": "mail",
+      "armor_value": 112,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_noonhide_belt"
+    },
+    {
+      "name": "Claw With the Heat Still in It",
+      "slot": "main_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "weapon_damage_min": 58,
+      "weapon_damage_max": 79,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_claw_with_the_heat_still_in_it"
+    },
+    {
+      "name": "Mane-Trimmed Cowl",
+      "slot": "head",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 43,
+      "stat_template": "spi_healer",
+      "item_id": "lsh_mane_trimmed_cowl"
+    }
+  ],
+  "Snip, Who Moves the Line": [
+    {
+      "name": "Half of a Very Large Pair of Scissors",
+      "slot": "main_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 5,
+        "haste": 5
+      },
+      "weapon_damage_min": 58,
+      "weapon_damage_max": 79,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_half_of_a_very_large_pair_of_scissors"
+    },
+    {
+      "name": "Offcut Cloak",
+      "slot": "back",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 31,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_offcut_cloak"
+    },
+    {
+      "name": "Tailor's Chalk Ring",
+      "slot": "ring",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 11,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "lsh_tailors_chalk_ring"
+    },
+    {
+      "name": "Measuring-Tape Sash",
+      "slot": "waist",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 16,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 35,
+      "stat_template": "spi_healer",
+      "item_id": "lsh_measuring_tape_sash"
+    }
+  ],
+  "The Bull With No Brand": [
+    {
+      "name": "Unbranded Hide Chestguard",
+      "slot": "chest",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "agility": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 111,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_unbranded_hide_chestguard"
+    },
+    {
+      "name": "Broken Gate Bar",
+      "slot": "two_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "defense_rating": 15
+      },
+      "weapon_damage_min": 85,
+      "weapon_damage_max": 115,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "lsh_broken_gate_bar"
+    },
+    {
+      "name": "Rib-Bone Bracers",
+      "slot": "wrist",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 123,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "lsh_rib_bone_bracers"
+    },
+    {
+      "name": "Loose Nose-Ring",
+      "slot": "ring",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 4
+      },
+      "stat_template": "str_physical",
+      "item_id": "lsh_loose_nose_ring"
+    }
+  ],
+  "Auntie Cutbank": [
+    {
+      "name": "Shawl of Many Nieces",
+      "slot": "back",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 34,
+      "stat_template": "int_caster",
+      "item_id": "lsh_shawl_of_many_nieces"
+    },
+    {
+      "name": "Auntie's Second-Best Rock",
+      "slot": "off_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "stat_template": "spi_healer",
+      "item_id": "lsh_aunties_second_best_rock"
+    },
+    {
+      "name": "Ledge-Dweller's Talons",
+      "slot": "hands",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "armor_type": "mail",
+      "armor_value": 123,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_ledge_dwellers_talons"
+    },
+    {
+      "name": "Cutbank Feather",
+      "slot": "neck",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "lsh_cutbank_feather"
+    }
+  ],
+  "Cobb, Who Lives in the Toe": [
+    {
+      "name": "Cobb's Hobnail Hammer",
+      "slot": "main_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "lsh_cobbs_hobnail_hammer"
+    },
+    {
+      "name": "Apron With Eleven Pockets",
+      "slot": "chest",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "armor_type": "mail",
+      "armor_value": 173,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_apron_with_eleven_pockets"
+    },
+    {
+      "name": "Shoes That Are Always Next Week",
+      "slot": "feet",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 37,
+      "stat_template": "int_caster",
+      "item_id": "lsh_shoes_that_are_always_next_week"
+    },
+    {
+      "name": "Thimble-Knuckled Gauntlets",
+      "slot": "hands",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 179,
+      "stat_template": "str_physical",
+      "item_id": "lsh_thimble_knuckled_gauntlets"
+    }
+  ],
+  "The Stone in the Shoe": [
+    {
+      "name": "Pebble He Never Found",
+      "slot": "neck",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "spirit": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "stat_template": "spi_healer",
+      "item_id": "lsh_pebble_he_never_found",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Limping Greaves",
+      "slot": "legs",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 259,
+      "stat_template": "str_physical",
+      "item_id": "lsh_limping_greaves"
+    },
+    {
+      "name": "Rubbed-Smooth Buckler",
+      "slot": "off_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 15
+      },
+      "armor_value": 336,
+      "block_value": 39,
+      "stat_template": "str_int_hybrid",
+      "item_id": "lsh_rubbed_smooth_buckler"
+    },
+    {
+      "name": "Blister-Guard Wraps",
+      "slot": "wrist",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 74,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_blister_guard_wraps"
+    }
+  ],
+  "The Tongue, Which Won't Stop": [
+    {
+      "name": "Staff of the Long Story",
+      "slot": "two_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 18,
+        "spirit": 18
+      },
+      "secondary_stats": {
+        "healing_power": 33
+      },
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 47,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "lsh_staff_of_the_long_story"
+    },
+    {
+      "name": "Ear-Bent Hood",
+      "slot": "head",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "agility": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 94,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_ear_bent_hood"
+    },
+    {
+      "name": "Last Word",
+      "slot": "main_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 14,
+        "crit_chance_spell": 4
+      },
+      "weapon_damage_min": 63,
+      "weapon_damage_max": 85,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "lsh_last_word"
+    },
+    {
+      "name": "Red Leather Spaulders",
+      "slot": "shoulder",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 151,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "lsh_red_leather_spaulders"
+    }
+  ],
+  "The Long Shadow, Getting Up": [
+    {
+      "name": "Drover's Long Crook",
+      "slot": "two_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 26,
+        "agility": 26
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 85,
+      "weapon_damage_max": 115,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_drovers_long_crook"
+    },
+    {
+      "name": "Hat Brim, Cut Down to Fit",
+      "slot": "head",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 226,
+      "stat_template": "str_physical",
+      "item_id": "lsh_hat_brim,_cut_down_to_fit"
+    },
+    {
+      "name": "Robe of the Cool Side",
+      "slot": "chest",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 26,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "spi_healer",
+      "item_id": "lsh_robe_of_the_cool_side"
+    },
+    {
+      "name": "Ring of 'I Won't Be a Minute'",
+      "slot": "ring",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "lsh_ring_of_i_wont_be_a_minute"
+    }
+  ],
+  "The Road, Which Goes On": [
+    {
+      "name": "Milestone",
+      "slot": "two_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 20,
+        "dodge_rating": 12
+      },
+      "weapon_damage_min": 85,
+      "weapon_damage_max": 115,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "lsh_milestone"
+    },
+    {
+      "name": "Mile-Eater Boots",
+      "slot": "feet",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "armor_type": "mail",
+      "armor_value": 123,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_mile_eater_boots"
+    },
+    {
+      "name": "Dust-Colored Mantle",
+      "slot": "shoulder",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 17,
+        "crit_chance_spell": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 47,
+      "stat_template": "int_caster",
+      "item_id": "lsh_dust_colored_mantle"
+    },
+    {
+      "name": "Signpost That Says 'Home'",
+      "slot": "neck",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "stat_template": "spi_healer",
+      "item_id": "lsh_signpost_that_says_home"
+    }
+  ],
+  "The Wolf He Never Caught": [
+    {
+      "name": "Crook-Dented Shield",
+      "slot": "off_hand",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 14
+      },
+      "armor_value": 306,
+      "block_value": 35,
+      "stat_template": "str_physical",
+      "item_id": "lsh_crook_dented_shield"
+    },
+    {
+      "name": "Grey Ruff",
+      "slot": "back",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 30,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_grey_ruff"
+    },
+    {
+      "name": "Paws That Never Left a Print",
+      "slot": "feet",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 68,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_paws_that_never_left_a_print"
+    },
+    {
+      "name": "Tooth He'd Have Liked to See",
+      "slot": "neck",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "lsh_tooth_hed_have_liked_to_see"
+    }
+  ],
+  "The Bellwether": [
+    {
+      "name": "Collar With a Bell On",
+      "slot": "neck",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "stat_template": "str_physical",
+      "item_id": "lsh_collar_with_a_bell_on"
+    },
+    {
+      "name": "Fleece-Lined Leggings",
+      "slot": "legs",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 54,
+      "stat_template": "spi_healer",
+      "item_id": "lsh_fleece_lined_leggings"
+    },
+    {
+      "name": "Ram's Horn Bow",
+      "slot": "ranged",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "lsh_rams_horn_bow"
+    },
+    {
+      "name": "Follow-Me Bracers",
+      "slot": "wrist",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 179,
+      "stat_template": "str_physical",
+      "item_id": "lsh_follow_me_bracers"
+    }
+  ]
+}

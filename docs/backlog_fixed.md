@@ -7,6 +7,13 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (the Long Shadow)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kalimdor had next to nothing from 25 to 30 | The Long Shadow and the Old Herd: two open maps, a town, a four-boss dungeon with a fifth on heroic, two caves, 35 quests, 20 Storied items (`docs/long_shadow_brief.md`) | `tools/levelling_zone.py long_shadow` |
+| Arriving in the middle of a map that's a chasm or a harbor left you standing in the wall (the Rootdark, Where Theramore Was) | The search for solid ground gave up after 15 tiles, and now it looks over the whole map (`world/zone_manager._find_nearest_walkable`) | the tourist monkey |
+
 ## 24 Dec 2026 (the Slack Tide, the fourth eight mythics, and the pictures)
 
 | What was wrong | What fixed it | Guard |

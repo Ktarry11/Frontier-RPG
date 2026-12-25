@@ -24356,6 +24356,53 @@
    ],
    "how": "prop"
   },
+  "tuning_fork_or_possibly_a_fork": {
+   "name": "Tuning Fork, or Possibly a Fork",
+   "slot": "main_hand",
+   "item_level": 31,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "spell_power": 18
+   },
+   "armor_value": 0,
+   "required_level": 28,
+   "sell_price": 3075,
+   "flavor_text": "You hit it on something, and then you hold it up, and then you say sorry.",
+   "identity": "caster",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 58,
+   "weapon_damage_max": 79,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "spell:again",
+    "Ng",
+    null
+   ],
+   "zone": "The Cowbell",
+   "place": "The Bell",
+   "x": 35,
+   "y": 44,
+   "scene": "It's standing up on its end, in the middle of the floor, and it's still going.",
+   "asked": [
+    "The Bell",
+    "skull~cairn",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "plank_walkers_consolation_prize": {
    "name": "Plank Walker's Consolation Prize",
    "slot": "main_hand",
@@ -25646,6 +25693,232 @@
    "asked": [
     "The Black Pool",
     "rib~bone~stalag",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "stick_he_threw": {
+   "name": "Stick He Threw",
+   "slot": "main_hand",
+   "item_level": 28,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 12,
+    "intellect": 10
+   },
+   "secondary_stats": {
+    "attack_power": 33
+   },
+   "armor_value": 0,
+   "required_level": 25,
+   "sell_price": 2508,
+   "flavor_text": "She's kept it all this time, and she's never put a tooth-mark in it.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_staff_17",
+   "weapon_damage_min": 29,
+   "weapon_damage_max": 39,
+   "attack_speed": 3.2,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "swing:splash",
+    "Fetch",
+    "nature"
+   ],
+   "zone": "The Dropped Crook",
+   "place": "The Den",
+   "x": 19,
+   "y": 69,
+   "scene": "It's right at the back, on a bed of straw, and it's been licked clean. You promise that you'll throw it.",
+   "asked": [
+    "The Den",
+    "ribs~boulder",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "penny_for_the_other_one": {
+   "name": "Penny for the Other One",
+   "slot": "trinket",
+   "item_level": 32,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "spell_power": 16
+   },
+   "armor_value": 0,
+   "required_level": 29,
+   "sell_price": 3276,
+   "flavor_text": "He'd put it in there for luck. It's as big as a cartwheel, and this is only the shaving off it.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_talisman_05",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spell_hit_rating": 0.2
+   },
+   "does": [
+    "spell:strike",
+    "It Fell In",
+    "arcane"
+   ],
+   "zone": "The Drover's Boot",
+   "place": "The Heel",
+   "x": 114,
+   "y": 158,
+   "scene": "It's stuck down in the lining, with a bit of fluff. It's still got a bit of a shine on one side, from his heel.",
+   "asked": [
+    "The Heel",
+    "crates~barrel~coil",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "cobbs_shoe_finished": {
+   "name": "Cobb's Shoe, Finished",
+   "slot": "feet",
+   "item_level": 34,
+   "rarity": "epic",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 10,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 23
+   },
+   "armor_value": 239,
+   "required_level": 31,
+   "sell_price": 6358,
+   "flavor_text": "It took him eleven years, and it's a size six, and it's perfect.",
+   "identity": "strength",
+   "icon_id": "gear_epic_feet_plate_1",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:sunder",
+    "It's Only the One",
+    null
+   ],
+   "zone": "The Drover's Boot",
+   "place": "The Toe",
+   "x": 14,
+   "y": 128,
+   "scene": "It's in a box, under the bench, with tissue paper round it. He's written 'Thursday' on the lid.",
+   "asked": [
+    "The Toe",
+    "crates~barrel~plank~fire~scaffold",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "end_of_a_very_long_lace": {
+   "name": "End of a Very Long Lace",
+   "slot": "waist",
+   "item_level": 32,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 7,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 18
+   },
+   "armor_value": 72,
+   "required_level": 29,
+   "sell_price": 3276,
+   "flavor_text": "There's nine hundred miles of it, and this is the bit with the tag on.",
+   "identity": "agility",
+   "icon_id": "gear_inv_belt_06",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "dodge:energy",
+    "Double Bow",
+    null
+   ],
+   "zone": "The Drover's Boot",
+   "place": "The Ankle",
+   "x": 141,
+   "y": 104,
+   "scene": "It's come through one of the eyelets, and it's swinging. You undo it from the rest, and you hear something a long way up go slack.",
+   "asked": [
+    "The Ankle",
+    "coil",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "bit_of_paper_hed_kept": {
+   "name": "Bit of Paper He'd Kept",
+   "slot": "off_hand",
+   "item_level": 32,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "spell_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 29,
+   "sell_price": 3276,
+   "flavor_text": "He couldn't write, so he'd drawn them. Every one of them's got a different face.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "Two Hundred and Eleven Names",
+    "intellect"
+   ],
+   "zone": "The Drover's Boot",
+   "place": "The Cuff",
+   "x": 96,
+   "y": 27,
+   "scene": "It's tucked down inside the top, folded very small. It's been taken out and put back a good many times.",
+   "asked": [
+    "The Cuff",
+    "post",
     "rare"
    ],
    "how": "prop"
@@ -36589,6 +36862,364 @@
    ],
    "how": "place"
   },
+  "line_keepers_first_post": {
+   "name": "Line-Keeper's First Post",
+   "slot": "main_hand",
+   "item_level": 29,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 8,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 26,
+   "sell_price": 2691,
+   "flavor_text": "It's the one that his grandmother put in. It's never been moved.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 55,
+   "weapon_damage_max": 74,
+   "attack_speed": 2.5,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "hit:stat",
+    "One Hundred and Twelve Years",
+    "strength"
+   ],
+   "zone": "The Long Shadow",
+   "place": "Brim",
+   "x": 172,
+   "y": 87,
+   "scene": "It's leaning up behind the water trough, with the earth still on it. There's a face carved in the top, very small, and it's smiling.",
+   "asked": [
+    "Brim",
+    "tent~trough~vessel~totem~frame",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "feather_out_of_his_hat": {
+   "name": "Feather Out of His Hat",
+   "slot": "off_hand",
+   "item_level": 29,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "spell_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 26,
+   "sell_price": 2691,
+   "flavor_text": "Ines says that every good hat wants one.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:mana",
+    "Jaunty",
+    null
+   ],
+   "zone": "The Long Shadow",
+   "place": "The Hatband",
+   "x": 143,
+   "y": 65,
+   "scene": "It's lying in the grass, just where a feather would go. It's a yard and a half long. You can only see it if you stand to one side.",
+   "asked": [
+    "The Hatband",
+    "post~reeds~cairn",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "lucky_copper_thrown_back": {
+   "name": "Lucky Copper, Thrown Back",
+   "slot": "trinket",
+   "item_level": 27,
+   "rarity": "uncommon",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 3
+   },
+   "secondary_stats": {
+    "healing_power": 17
+   },
+   "armor_value": 0,
+   "required_level": 24,
+   "sell_price": 1385,
+   "flavor_text": "Lido always throws one back in. He says that it keeps them coming.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_01",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "Somebody Else's Wish",
+    null
+   ],
+   "zone": "The Long Shadow",
+   "place": "The Buttons",
+   "x": 111,
+   "y": 67,
+   "scene": "It's at the edge of the spring, and it's as bright as new. You turn it over, and it's got the same side twice.",
+   "asked": [
+    "The Buttons",
+    "spring~reeds~fern~willow",
+    "uncommon"
+   ],
+   "how": "prop"
+  },
+  "glove_that_fits_his_thumb": {
+   "name": "Glove That Fits His Thumb",
+   "slot": "hands",
+   "item_level": 29,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 6,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 16
+   },
+   "armor_value": 65,
+   "required_level": 26,
+   "sell_price": 2691,
+   "flavor_text": "You could sleep in it. Sarn has.",
+   "identity": "agility",
+   "icon_id": "gear_inv_gauntlets_04",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:again",
+    "Room for One",
+    null
+   ],
+   "zone": "The Long Shadow",
+   "place": "The Long Arm",
+   "x": 61,
+   "y": 31,
+   "scene": "It's hanging off the lookout to dry. It's a sleeping bag, and then you see the stitching.",
+   "asked": [
+    "The Long Arm",
+    "lookout~arch~stack~spire",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "lews_very_honest_dice": {
+   "name": "Lew's Very Honest Dice",
+   "slot": "ring",
+   "item_level": 29,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 6,
+    "stamina": 3
+   },
+   "secondary_stats": {
+    "attack_power": 15
+   },
+   "armor_value": 0,
+   "required_level": 26,
+   "sell_price": 2691,
+   "flavor_text": "He's never thrown them. He only likes to know that he could.",
+   "identity": "agility",
+   "icon_id": "gear_inv_jewelry_ring_29",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "crit:stat",
+    "They Only Do Sixes",
+    "haste"
+   ],
+   "zone": "The Long Shadow",
+   "place": "The Pockets",
+   "x": 83,
+   "y": 109,
+   "scene": "They're in a sock, under the tent. One of them's been hollowed out, and it fits your finger.",
+   "asked": [
+    "The Pockets",
+    "cairn~fire~tent",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "water_bottle_full": {
+   "name": "Water Bottle, Full",
+   "slot": "waist",
+   "item_level": 29,
+   "rarity": "rare",
+   "armor_type": "mail",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 5,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "attack_power": 16
+   },
+   "armor_value": 105,
+   "required_level": 26,
+   "sell_price": 2691,
+   "flavor_text": "There's a line scratched on the side for every day. There are eleven of them, and it was never opened.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_belt_22",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "kill:mend",
+    "Don't Ask Whose",
+    null
+   ],
+   "zone": "The Long Shadow",
+   "place": "The Glare",
+   "x": 69,
+   "y": 131,
+   "scene": "It's in the bones, on the side away from the sun. Somebody was saving it. You drink to them.",
+   "asked": [
+    "The Glare",
+    "ribcage~skull~stone~column~mesquite",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "kneeling_stone": {
+   "name": "Kneeling-Stone",
+   "slot": "off_hand",
+   "item_level": 29,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 10,
+    "strength": 4
+   },
+   "secondary_stats": {
+    "block_value": 9
+   },
+   "armor_value": 295,
+   "required_level": 26,
+   "sell_price": 2691,
+   "flavor_text": "It's got two dents in it, and they're about the right distance apart.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_10",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 34,
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "block:mend",
+    "One Knee, Then the Other",
+    null
+   ],
+   "zone": "The Long Shadow",
+   "place": "The Knees",
+   "x": 58,
+   "y": 87,
+   "scene": "It's flat on the ground, and the grass has grown up round it. It comes up with a noise, and there's cool air under it.",
+   "asked": [
+    "The Knees",
+    "horn~cairn~stones",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "horn_thats_only_for_the_one_thing": {
+   "name": "Horn That's Only for the One Thing",
+   "slot": "trinket",
+   "item_level": 29,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 6,
+    "agility": 5
+   },
+   "secondary_stats": {
+    "dodge_rating": 5
+   },
+   "armor_value": 0,
+   "required_level": 26,
+   "sell_price": 2691,
+   "flavor_text": "Bokka's polished it every day, and he's never had it up to his mouth.",
+   "identity": "bear",
+   "icon_id": "gear_inv_jewelry_talisman_08",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "hit:ward",
+    "Sound in Case Of",
+    null
+   ],
+   "zone": "The Long Shadow",
+   "place": "The Heel",
+   "x": 24,
+   "y": 61,
+   "scene": "It's got a string round it, and there's a label. It says 'If he gets up'. Under that it says 'then what?'",
+   "asked": [
+    "The Heel",
+    "totem~stones~stack",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "hand_on_the_wall": {
    "name": "Hand on the Wall",
    "slot": "hands",
@@ -38850,6 +39481,274 @@
     "rare"
    ],
    "how": "place"
+  },
+  "halter_for_something_that_isnt_there": {
+   "name": "Halter for Something That Isn't There",
+   "slot": "neck",
+   "item_level": 32,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 9,
+    "strength": 4
+   },
+   "secondary_stats": {
+    "defense_rating": 7
+   },
+   "armor_value": 0,
+   "required_level": 29,
+   "sell_price": 3276,
+   "flavor_text": "It's got a buckle, and it's done up, and it moves.",
+   "identity": "tank",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:weaken",
+    "Good Boy",
+    null
+   ],
+   "zone": "The Old Herd",
+   "place": "The Right Horn",
+   "x": 207,
+   "y": 45,
+   "scene": "It's hanging in the air, about as high as your chest. It has a good look at you, and then it drops into your hand.",
+   "asked": [
+    "The Right Horn",
+    "arch~stack~marker~ribs",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "hat_three_times_stolen": {
+   "name": "Hat, Three Times Stolen",
+   "slot": "head",
+   "item_level": 32,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 6,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "healing_power": 27
+   },
+   "armor_value": 44,
+   "required_level": 29,
+   "sell_price": 3276,
+   "flavor_text": "The harpies have had it, and Kuruk's had it, and a goat's had it.",
+   "identity": "healer",
+   "icon_id": "gear_inv_helmet_02",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "stamina": 0.2
+   },
+   "does": [
+    "heal:stat",
+    "Not a Very Good Hat",
+    "spirit"
+   ],
+   "zone": "The Old Herd",
+   "place": "The Left Horn",
+   "x": 43,
+   "y": 46,
+   "scene": "It's on top of the watch post, with a rock on it, and there's a note. The note says 'MINE', and it's been signed by four different people.",
+   "asked": [
+    "The Left Horn",
+    "ribcage~stone~cairn~post~spire",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "his_other_sock": {
+   "name": "His Other Sock",
+   "slot": "back",
+   "item_level": 32,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 7,
+    "agility": 5
+   },
+   "secondary_stats": {
+    "dodge_rating": 5
+   },
+   "armor_value": 32,
+   "required_level": 29,
+   "sell_price": 3276,
+   "flavor_text": "It'd go round a wagon, and there's one small neat patch on the heel. Somebody loved him.",
+   "identity": "bear",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "hit:mend",
+    "It's Been Darned",
+    null
+   ],
+   "zone": "The Old Herd",
+   "place": "The Brow",
+   "x": 127,
+   "y": 59,
+   "scene": "It's stuck in behind the rock, and it's stiff with dust. You give it a shake, and a kobold falls out, and he apologizes.",
+   "asked": [
+    "The Brow",
+    "cairn~coil~skull~post",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "salt_lick_licked": {
+   "name": "Salt Lick, Licked",
+   "slot": "off_hand",
+   "item_level": 32,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 6,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "healing_power": 27
+   },
+   "armor_value": 0,
+   "required_level": 29,
+   "sell_price": 3276,
+   "flavor_text": "It's worn into a curve, and nothing's touched it for a thousand years, and it's wet.",
+   "identity": "healer",
+   "icon_id": "gear_inv_idol_2",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:splash",
+    "Tongue-Shaped",
+    "nature"
+   ],
+   "zone": "The Old Herd",
+   "place": "The Blaze",
+   "x": 102,
+   "y": 79,
+   "scene": "It's in between two stones, and it's getting smaller. You can hear it. You wait until it's finished.",
+   "asked": [
+    "The Blaze",
+    "stones~boulder~skull~mesquite",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "two_ropes_better_rope": {
+   "name": "Two-Rope's Better Rope",
+   "slot": "ranged",
+   "item_level": 32,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "thrown",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 6,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 16
+   },
+   "armor_value": 0,
+   "required_level": 29,
+   "sell_price": 3276,
+   "flavor_text": "She threw the other one down a well.",
+   "identity": "agility",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 51,
+   "weapon_damage_max": 69,
+   "attack_speed": 1.9,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:slow",
+    "The One She Kept",
+    null
+   ],
+   "zone": "The Old Herd",
+   "place": "The Right Ear",
+   "x": 190,
+   "y": 97,
+   "scene": "It's coiled up on the hitching post, as neat as a cat. When you pick it up there's something on the other end, and it's friendly.",
+   "asked": [
+    "The Right Ear",
+    "stakes~tent~fire~post",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "cowslip_pressed": {
+   "name": "Cowslip, Pressed",
+   "slot": "ring",
+   "item_level": 32,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 4,
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "healing_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 29,
+   "sell_price": 3276,
+   "flavor_text": "It's in a ring of plaited grass, and the grass is still green.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "He Loves Me",
+    null
+   ],
+   "zone": "The Old Herd",
+   "place": "The Left Ear",
+   "x": 38,
+   "y": 100,
+   "scene": "It's growing out of the bones, all by itself, in the one place where the sun gets in. It's got the shadow of a bee on it.",
+   "asked": [
+    "The Left Ear",
+    "column~boulder~spine",
+    "rare"
+   ],
+   "how": "prop"
   },
   "deposit_non_refundable": {
    "name": "Deposit, Non-Refundable",

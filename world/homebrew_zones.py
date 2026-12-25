@@ -63,6 +63,13 @@ ZONES = {
                ("The Drydock Reach", (186, 28), (186, 31), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Thunderhead", (205, 35)),
                ("The Slack Tide", (220, 132), (213, 133), "", (1, 1), "The Thunderhead", (21, 165))],
         biome="mythical_forest", backgrounds={"The Slack Tide": "sky", "The Thunderhead": "sky", "The Office of Tomorrow's Weather": "cb_athenaeum_sealed_wing", "The Puddle": "drowned_seep", "The Still Middle": "sky"}, effects="SLACK_TIDE"),
+    # a man's shadow, and there isn't a man (docs/long_shadow_brief.md)
+    "The Long Shadow": dict(
+        open={"The Long Shadow": "handbuilt_home_long_shadow", "The Old Herd": "handbuilt_home_old_herd"}, deeps="handbuilt_home_long_shadow_deeps", dungeon=("The Drover's Boot",),
+        doors=[("Central Barrens", (12, 95), (12, 98), "cave_entrances/ent_gate_sandstone", (7, 7), "The Long Shadow", (210, 75)),
+               ("Desolace North", (182, 93), (182, 96), "cave_entrances/ent_gate_kodo_tusks", (7, 7), "The Old Herd", (17, 23)),
+               ("The Long Shadow", (6, 74), (13, 75), "", (1, 1), "The Old Herd", (215, 23))],
+        biome="savanna", backgrounds={"The Long Shadow": "savanna", "The Old Herd": "bd_slot_canyons", "The Drover's Boot": "cb_severed_vein", "The Dropped Crook": "bd_slot_canyons", "The Cowbell": "cb_severed_vein"}, effects="LONG_SHADOW"),
 }
 
 

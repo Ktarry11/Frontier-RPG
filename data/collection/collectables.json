@@ -1485,6 +1485,7 @@
         "sprite": "assets/creatures/kobold_1.png",
         "worn_by": [
           "Azurelode Kobold",
+          "Bootblack Kobold",
           "Drywhisker Digger",
           "Drywhisker Geomancer",
           "Drywhisker Tunneler",
@@ -3929,18 +3930,19 @@
     },
     {
       "id": "form_az_timber_wolf",
-      "name": "Charm of the Autumn Timber Wolf",
+      "name": "Charm of the Grey Follower",
       "kind": "form",
-      "price": 2310000,
-      "rarity": "rare",
-      "blurb": "Walk the map as an Autumn Timber Wolf.",
+      "price": 280000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Grey Follower.",
       "effect": {
         "form_id": "form_az_timber_wolf",
-        "form_name": "Autumn Timber Wolf",
+        "form_name": "Grey Follower",
         "sprite": "assets/creatures/az_timber_wolf.png",
         "worn_by": [
           "Autumn Timber Wolf",
           "Glacial River Wolf",
+          "Grey Follower",
           "Hoarfrost Wolf",
           "Smoke-Grey Wolf",
           "Winterspring Snow Wolf"
@@ -5138,6 +5140,7 @@
         "worn_by": [
           "Bloodhoof the Lamed",
           "Galak Wrangler",
+          "Herd-Thief Outrider",
           "Khan Dez'hepah",
           "Kolkar Dervish",
           "Kolkar Hoofbreaker",
@@ -7034,6 +7037,7 @@
         "form_name": "Cloudborn Shade",
         "sprite": "assets/creatures/cs_cloudborn_shade.png",
         "worn_by": [
+          "Bit of an Echo",
           "Cloudborn Shade"
         ]
       },
@@ -10159,6 +10163,7 @@
           "Case Moth",
           "Dust Moth",
           "Gallery Moth",
+          "Lining Moth",
           "Mat Moth",
           "Wither Moth"
         ]
@@ -15849,7 +15854,8 @@
           "Mudpot Shambler",
           "Ore Sprite",
           "Rumbler",
-          "Sunstone Elemental"
+          "Sunstone Elemental",
+          "Walking Cairn"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -17143,18 +17149,19 @@
     },
     {
       "id": "form_fe_hyena",
-      "name": "Charm of the Den Hyena",
+      "name": "Charm of the Sunstruck Hyena",
       "kind": "form",
-      "price": 850000,
+      "price": 400000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Den Hyena.",
+      "blurb": "Walk the map as a Sunstruck Hyena.",
       "effect": {
         "form_id": "form_fe_hyena",
-        "form_name": "Den Hyena",
+        "form_name": "Sunstruck Hyena",
         "sprite": "assets/creatures/fe_hyena.png",
         "worn_by": [
           "Den Hyena",
           "Ridge Huntress",
+          "Sunstruck Hyena",
           "Woodpaw Hyena"
         ]
       },
@@ -17198,7 +17205,8 @@
           "Longtooth Runner",
           "Moraine Wolf",
           "Muskeg Wolf",
-          "Postman's Dog"
+          "Postman's Dog",
+          "Runt of the Pack"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -18965,6 +18973,7 @@
         "sprite": "assets/creatures/goblin_overseer.png",
         "worn_by": [
           "Bickersnatch Repossessor",
+          "Cobb, Who Lives in the Toe",
           "Gearjaw",
           "Haulage Ganger",
           "Junk Mailer",
@@ -19047,6 +19056,7 @@
           "Stone-Circle Warden",
           "The Deep Bloom",
           "The Saltquern",
+          "The Stone in the Shoe",
           "The Thousandth Shard"
         ]
       },
@@ -19068,6 +19078,7 @@
         "worn_by": [
           "Basalt Guardian",
           "Basalt Guardian Vok",
+          "Bit of Grit",
           "Dig-Site Golem",
           "Dripstone Walker",
           "Granite Elemental",
@@ -19566,6 +19577,7 @@
         "worn_by": [
           "Coastal Harpy",
           "Hollow Talon",
+          "Horn-Ridge Harpy",
           "Nest-Robber",
           "Sheerwing Harpy",
           "Stormcrag Harpy",
@@ -19612,6 +19624,7 @@
         "form_name": "Harpy Matriarch",
         "sprite": "assets/creatures/harpy_matriarch.png",
         "worn_by": [
+          "Auntie Cutbank",
           "Harpy Matriarch",
           "Matron Shrieka",
           "Matron Vyssa",
@@ -19750,7 +19763,8 @@
         "form_name": "Bone-Kept Kodo",
         "sprite": "assets/creatures/hb_bone_kept_kodo.png",
         "worn_by": [
-          "Bone-Kept Kodo"
+          "Bone-Kept Kodo",
+          "The Bull With No Brand"
         ]
       },
       "icon_id": "col_charm_undead",
@@ -21673,6 +21687,25 @@
       "needs_art": false
     },
     {
+      "id": "form_kobold_2",
+      "name": "Charm of the Kobold With a Tack",
+      "kind": "form",
+      "price": 280000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Kobold With a Tack.",
+      "effect": {
+        "form_id": "form_kobold_2",
+        "form_name": "Kobold With a Tack",
+        "sprite": "assets/creatures/kobold_2.png",
+        "worn_by": [
+          "Kobold With a Tack"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_kobold_2",
+      "needs_art": false
+    },
+    {
       "id": "form_kodo_1",
       "name": "Charm of the Barrens Kodo",
       "kind": "form",
@@ -21930,6 +21963,7 @@
           "Basalt Lizard",
           "Bloom Lizard",
           "Crag Lizard",
+          "Glare Lizard",
           "Greater Plainstrider",
           "Hoodoo Lizard",
           "Plainstrider",
@@ -21938,6 +21972,101 @@
       },
       "icon_id": "col_charm_serpent",
       "art": "col_form_lizard_rock",
+      "needs_art": false
+    },
+    {
+      "id": "form_ls_shadow_bull",
+      "name": "Charm of the Bull That Isn't There",
+      "kind": "form",
+      "price": 440000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Bull That Isn't There.",
+      "effect": {
+        "form_id": "form_ls_shadow_bull",
+        "form_name": "Bull That Isn't There",
+        "sprite": "assets/creatures/ls_shadow_bull.png",
+        "worn_by": [
+          "Bull That Isn't There"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ls_shadow_bull",
+      "needs_art": false
+    },
+    {
+      "id": "form_ls_shadow_dog",
+      "name": "Charm of the One of His Dogs",
+      "kind": "form",
+      "price": 360000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as an One of His Dogs.",
+      "effect": {
+        "form_id": "form_ls_shadow_dog",
+        "form_name": "One of His Dogs",
+        "sprite": "assets/creatures/ls_shadow_dog.png",
+        "worn_by": [
+          "One of His Dogs"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ls_shadow_dog",
+      "needs_art": false
+    },
+    {
+      "id": "form_ls_shadow_drover",
+      "name": "Charm of The Long Shadow, Getting Up",
+      "kind": "form",
+      "price": 3390000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Long Shadow, Getting Up, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ls_shadow_drover",
+        "form_name": "The Long Shadow, Getting Up",
+        "sprite": "assets/creatures/ls_shadow_drover.png",
+        "worn_by": [
+          "The Long Shadow, Getting Up"
+        ]
+      },
+      "icon_id": "col_charm_giant",
+      "art": "col_form_ls_shadow_drover",
+      "needs_art": false
+    },
+    {
+      "id": "form_ls_shadow_kodo",
+      "name": "Charm of the Cow That Isn't There",
+      "kind": "form",
+      "price": 570000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Cow That Isn't There.",
+      "effect": {
+        "form_id": "form_ls_shadow_kodo",
+        "form_name": "Cow That Isn't There",
+        "sprite": "assets/creatures/ls_shadow_kodo.png",
+        "worn_by": [
+          "Cow That Isn't There"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ls_shadow_kodo",
+      "needs_art": false
+    },
+    {
+      "id": "form_ls_tongue",
+      "name": "Charm of The Tongue, Which Won't Stop",
+      "kind": "form",
+      "price": 4640000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Tongue, Which Won't Stop, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ls_tongue",
+        "form_name": "The Tongue, Which Won't Stop",
+        "sprite": "assets/creatures/ls_tongue.png",
+        "worn_by": [
+          "The Tongue, Which Won't Stop"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ls_tongue",
       "needs_art": false
     },
     {
@@ -23536,7 +23665,8 @@
           "Anathemus",
           "Column Watcher",
           "Sandstone Colossus",
-          "The Leaning Watcher"
+          "The Leaning Watcher",
+          "The Road, Which Goes On"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -26182,6 +26312,7 @@
         "form_name": "Marmalade, Who's Been Watching",
         "sprite": "assets/creatures/ps_boss_cave_lion.png",
         "worn_by": [
+          "Big Noon",
           "Kaibab, the Last Lion",
           "Marmalade, Who's Been Watching",
           "The Lion of the Painted Cave"
@@ -26325,6 +26456,7 @@
         "sprite": "assets/creatures/ps_dire_wolf.png",
         "worn_by": [
           "Dire Wolf",
+          "The Wolf He Never Caught",
           "Thistle Cave Prowler"
         ]
       },
@@ -27236,6 +27368,7 @@
           "Glacier Ram",
           "Highland Ram",
           "Moss-Hide Ram",
+          "Straggler",
           "Thunderhide Ram"
         ]
       },
@@ -31062,6 +31195,7 @@
           "Sandbiter",
           "Sandscour Scorpid",
           "Scorpid Worker",
+          "Scorpion on the Line",
           "Stair Scorpid",
           "Thornback Scorpid",
           "Venomtail Scorpid",
@@ -32506,6 +32640,7 @@
           "Deviate Adder",
           "Greenwater Adder",
           "Hetaera",
+          "Lace Adder",
           "Molten Serpent",
           "Moor Adder"
         ]
@@ -37183,6 +37318,7 @@
           "Cartfall Scavenger",
           "Farm Poacher",
           "Road Bandit",
+          "Shade-Cutter",
           "Syndicate Prowler",
           "The Windsnapped"
         ]
@@ -37207,6 +37343,7 @@
           "Plagued Courier",
           "Quartermaster Nadd Kell",
           "Silas Quickfinger",
+          "Snip, Who Moves the Line",
           "Syndicate Bandit",
           "Syndicate Deepscout",
           "Syndicate Footpad",
@@ -38057,7 +38194,8 @@
         "sprite": "assets/creatures/tf_rime_ram.png",
         "worn_by": [
           "Rime-Matted Ram",
-          "Terrace Ram"
+          "Terrace Ram",
+          "The Bellwether"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -40658,6 +40796,7 @@
           "Arugal's Voidwalker",
           "Blade-Bound Voidwalker",
           "Corrupted Void Construct",
+          "Scrap of Shadow",
           "The Shadow of the Forge",
           "Voidwalker Minion",
           "Voidwalker Remnant"
@@ -40733,6 +40872,7 @@
           "Gorge Buzzard",
           "Gullmother Shrike",
           "King Vulture",
+          "Noon Vulture",
           "Pan Vulture",
           "Pink Cliff Condor",
           "Salt Vulture",
