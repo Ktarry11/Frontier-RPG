@@ -8,7 +8,7 @@ Rules every entry passes:
 - It works with the turn meter (combat/turn_meter.py). Nothing assumes a fixed turn order or positioning.
 - It has a real answer in the game: CC, interrupts, cleanses, healing reduction, wind-up warnings (combat/windup.py), or kill order.
 - It doesn't shut down a class, role or damage school.
-- Nothing is named after archives, records or catalogues, because those would hint at Theodoric before prestige.
+- Nothing is named after archives, records or catalogues.
 
 ---
 

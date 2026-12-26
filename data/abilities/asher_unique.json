@@ -1,5 +1,5 @@
 {
-  "_notes": "Asher Coleman's unique kit (Kyle, 2026-09-07). NOT loaded through the normal per-class ability pipeline (combat/abilities.py's get_class_abilities/_load_class_ability_data) - Asher is a fixed-level, unchangeable companion whose entire kit is exactly these two abilities, nothing else from the normal Paladin/Retribution list. See world/recruit_manager.py's build_character() override for how this file gets loaded directly into a standalone AbilityBook instead. Single rank each (rank 1 only) since he's permanently level 5 and never levels up or re-specs - there's no rank progression to author.",
+  "_notes": "Asher's unique kit (Kyle, 2026-09-07). NOT loaded through the normal per-class ability pipeline (combat/abilities.py's get_class_abilities/_load_class_ability_data) - Asher is a fixed-level, unchangeable companion whose entire kit is exactly these two abilities, nothing else from the normal Paladin/Retribution list. See world/recruit_manager.py's build_character() override for how this file gets loaded directly into a standalone AbilityBook instead. Single rank each (rank 1 only) since he's permanently level 5 and never levels up or re-specs - there's no rank progression to author.",
   "abilities": [
     {
       "ability_id": "asher_wrath",

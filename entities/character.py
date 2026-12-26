@@ -4973,7 +4973,7 @@ class Character(StatusEffectMixin):
             char.hotbar = list(char.hotbar) + [None] * (HOTBAR_SLOTS - len(char.hotbar))
         from combat.totems import clean_loadout
         char.totem_loadout = clean_loadout(data.get("totem_loadout"))
-        # Asher Coleman's ability_book must be rebuilt from his fixed kit
+        # Asher's ability_book must be rebuilt from his fixed kit
         # right after his hotbar is restored above - bug fix
         # (AttributeError: 'NoneType' object has no attribute
         # 'is_usable_by', on his combat turn after a save/load). The `cls`
@@ -5264,7 +5264,7 @@ class Character(StatusEffectMixin):
         if item not in self.inventory:
             return False
 
-        # Asher Coleman's gear is fixed and permanent - see
+        # Asher's gear is fixed and permanent - see
         # world/recruit_manager.py's _build_asher_kit and Kyle's explicit
         # spec ("You won't be able to change his equipment or his skills").
         # Hard-blocked here rather than just hidden in the UI, matching the

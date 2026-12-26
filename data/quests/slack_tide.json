@@ -323,7 +323,7 @@
         }
       ],
       "accept_text": "Go in slowly, and don't wear a hat. It doesn't like hats.",
-      "turn_in_text": "It had all this in its arms? There's a boot, and there's a bell, and that's Tam's good oar.\n\nIt was going to put them on the beach for us. That's what it does. It's been stuck in that hole for nine days, and it was still trying to do its job. You go and see Pippa Dunne on the Hem. She walks the string, and she's the only one of us who's ever looked at that cloud up close.",
+      "turn_in_text": "It had all this in its arms? There's a boot, and there's a bell, and that's Tam's good oar.\n\nIt was going to put them on the beach for us. That's what it does. It's been stuck in that hole for nine days, and it was still trying to do its job. You go and see Pippa Dunne on the Hem. She walks the Skerries, and she's the only one of us who's ever looked at that cloud up close.",
       "next_quest_id": "slk_four_bows",
       "turn_in_npc_id": "slk_gale",
       "requires_quests": [
@@ -401,17 +401,17 @@
     },
     {
       "quest_id": "slk_four_bows",
-      "title": "Four Bows",
+      "title": "Four Knots",
       "giver_npc_id": "slk_hem",
       "zone": "slack_tide",
       "level_min": 43,
       "level_max": 45,
-      "description": "I check the knots. There's four bows on the tail, and if one of them goes then the rest of it's off down to the Undercity. I've not been out there since it stopped, and I'll be honest with you, it's because of the cloud at the end. It used to go past. They do, that's what they're for. That one's come up to the end of the string, and it's sat down. Would you walk it for me? Start from the first bow, and give each knot a good pull. When you've got to the last one, look up, and tell me what it's doing.",
+      "description": "I check the knots. There's four of the little islands, all on the one rope, and if one of the knots goes then the rest of them are off down to the Undercity. I've not been out there since it stopped, and I'll be honest with you, it's because of the cloud at the end. It used to go past. They do, that's what they're for. That one's come up to the end of the rope, and it's sat down. Would you walk it for me? Start from the nearest, and give each knot a good pull. When you've got to the last one, look up, and tell me what it's doing.",
       "objectives": [
         {
           "type": "steps",
           "zone": "slack_tide",
-          "label": "Walk the string from the first bow to the last, and test each of the knots",
+          "label": "Walk the Skerries from the nearest to the farthest, and test each of the knots",
           "spots": [
             {
               "x": 126,
@@ -438,11 +438,11 @@
               "r": 3
             }
           ],
-          "wrong": "You've missed one. She'll ask, so you'd better go back to the first bow."
+          "wrong": "You've missed one. She'll ask, so you'd better go back to the first one."
         }
       ],
       "accept_text": "If your hair stands up, then lie down flat, and don't think about metal.",
-      "turn_in_text": "It's holding its breath? Oh, I don't like that. I've got two brothers who used to do that.\n\nThere's a rope bridge over from the last bow. I put it up myself, and I've never used it. If there's an office in there then somebody ought to go and knock. There's a deckhand of ours who went in with the tide, and he's not come home. He's called Rufus. He'll be the wet one.",
+      "turn_in_text": "It's holding its breath? Oh, I don't like that. I've got two brothers who used to do that.\n\nThere's a rope bridge over from the last of them. I put it up myself, and I've never used it. If there's an office in there then somebody ought to go and knock. There's a deckhand of ours who went in with the tide, and he's not come home. He's called Rufus. He'll be the wet one.",
       "next_quest_id": "slk_the_wet_one",
       "requires_quests": [
         "slk_what_it_left"
@@ -1962,7 +1962,7 @@
       "zone": "slack_tide",
       "level_min": 42,
       "level_max": 45,
-      "description": "Here's what I think. The island's a kite. I've said it for years, and they give me a drink and they change the subject. If it's a kite then there's a string, and there's somebody on the end of it, and they've gone slack. I want to send something up to have a look. But you can't fly a kite in a dead calm. So I've borrowed some breath. You can still find a bit, if you know where to stand. I want you to run it down the beach for me. Start from the West Point, and go up over the top, and come round to the far corner, and don't let it touch the ground.",
+      "description": "Here's what I think. The island's tethered. I've said it for years, and they give me a drink and they change the subject. If it's tethered then there's a rope, and there's somebody on the end of it, and they've gone slack. I want to send something up to have a look. But you can't fly a kite in a dead calm. So I've borrowed some breath. You can still find a bit, if you know where to stand. I want you to run it down the beach for me. Start from the West Point, and go up over the top, and come round to the far corner, and don't let it touch the ground.",
       "objectives": [
         {
           "type": "steps",

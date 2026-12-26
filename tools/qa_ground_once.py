@@ -21,7 +21,7 @@ from world.zone_manager import ZoneManager  # noqa: E402
 
 bad = []
 zm = ZoneManager()
-for name in ("Durotar", "Orgrimmar", "The Penny"):
+for name in ("Durotar", "Orgrimmar", "The Sunken Queen"):
     t = zm.get_zone_by_name(name)
     L.clear_cache()
     loads, real = [], pygame.image.load

@@ -244,7 +244,7 @@ def pick_armor_icon(slot, armor_type, seed=None, rarity=None):
 
     `seed` makes the pick DETERMINISTIC for callers whose item is supposed to be a fixed piece of
     authored kit rather than a roll - pass any stable string and that string always yields the
-    same icon. Added for Asher Coleman, whose loadout is documented as fixed and unalterable but
+    same icon. Added for Asher, whose loadout is documented as fixed and unalterable but
     whose armour icons re-rolled on every build, so his breastplate was plate11 one call and
     plate14 the next. Kyle had already asked for exactly this on his mace ("the icon should be
     equally fixed, not re-rolled"); the armour simply never got the same treatment. Seeded off a
@@ -274,7 +274,7 @@ def pick_weapon_icon(weapon_type, seed=None, rarity=None):
 
     `seed` does the same job it does in pick_armor_icon above: pass a stable
     string and that string always yields the same icon. Armour got this
-    treatment when Asher Coleman's breastplate kept re-rolling; weapons never
+    treatment when Asher's breastplate kept re-rolling; weapons never
     did, so every hand-authored boss weapon re-rolled its icon on each drop
     and one named sword could sit in the bag three times wearing three
     different pictures.

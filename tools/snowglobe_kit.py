@@ -1,9 +1,10 @@
-"""What the two maps of the Snow Globe share (docs/snow_globe_brief.md, Christmas Day 2026): a village in a snow globe, and the mantelpiece that it stands on. Old art, all of it."""
+"""What the two maps of the Glass Vale share (docs/snow_globe_brief.md, Christmas Day 2026): the valley under the glass, and the hall. Old art, all of it."""
 from tools import caverns_kit as K
 
 CL, AS, CS, SK, WT = "cold_lands/ground/", "aspen/materials/", "caelora/ground/", "sky/ground/", "worldtree/ground/"
-REGION = "Kalimdor - The Snow Globe"
+REGION = "Kalimdor - The Glass Vale"
 WOOD = (CS + "cs_library_wood.png", 0.98, 0.8, (1.08, 0.96, 0.86))
+STAIR = (SK + "sk_ancient_slabs.png", 0.95, 0.7, (1.0, 1.0, 1.04))
 GLASS = (CL + "cl_river_ice.png", 1.12, 0.9, (0.98, 1.0, 1.04))
 
 
@@ -19,9 +20,11 @@ def snow(**over):
 
 
 def shelf(**over):
-    """The mantelpiece: painted wood, and a bit of dust."""
+    """The hall: painted wood, and a bit of dust."""
     w = lambda k, t=(1.04, 0.98, 0.9): (CS + "cs_library_wood.png", k, 0.8, t)      # noqa: E731
-    s = dict(forest_floor=w(0.98), forest_grass=w(1.06), fern_floor=w(0.9), root_earth=w(0.94), needle_mulch=w(1.0), bluebell=w(1.08), canopy=w(0.8), road_centre=(SK + "sk_deck_pale.png", 0.92, 0.6, (1.04, 0.98, 0.9)), road_edge=w(1.02), cliff_a=w(0.6), cliff_b=w(0.5))
+    s = dict(forest_floor=w(0.98), forest_grass=w(1.06), fern_floor=w(0.9), root_earth=w(0.94), needle_mulch=w(1.0), bluebell=w(1.08), canopy=w(0.8), road_centre=(SK + "sk_deck_pale.png", 0.62, 0.6, (1.04, 0.96, 0.86)), road_edge=w(1.02), cliff_a=w(0.6), cliff_b=w(0.5))
+    for q in ("rocky_ground", "beach", "wet_sand", "lake_mud", "cliff_a", "cliff_b"):
+        s.setdefault(q, w(0.7))
     s.update(over)
     return snow(**s)
 

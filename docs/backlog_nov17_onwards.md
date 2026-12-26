@@ -15,9 +15,20 @@ How this file works:
 ---
 
 
+## THE LAST BUILD OF T1 (Kyle, 25 Dec 2026)
+
+Five things, his words in short. Questions first, then built in an order we agree on.
+
+- **Asher**, more of him from 1 to 60. The plan's in the Project and it stays there.
+- **The mail**, "closer to how real humans would act": gifts, drops with cash on delivery, recipes and materials, people asking you to make
+  them something and paying for it. Seldom, tasteful, and never a letter with no reason to exist.
+- **A dungeon finder** for dungeons you've already cleared: register your party, and it fills in whoever's missing.
+- **Recruits who play themselves**, for people who'd rather only play their own character. Off unless somebody turns it on, and easy to turn off.
+- **Prestige**, gated: a letter after your first heroic, a cave in Winterspring, and how deep into the constellations you can go depends on
+  what you've cleared (`docs/prestige_constellation.md`). The biggest build of the five.
+
 ## NEXT (Kyle, 24 Dec 2026)
 
-- **No gag maps** (Kyle, 25 Dec 2026: "Avoid gag maps. This is still a serious rpg.... might need to tone down others", "Subtle nods are fine. But these are real places bro"). The first fifty-six mythic wings were drawn as the outlines of objects. Redraw them as places, eight at a time, the silliest first, keeping the stories that hold up (all forty-eight done on 25 Dec, and the eight joke dungeons with them; the joke zones on top of those are still to do, and seven were already places, `docs/place_standard.md`). Then do the homebrew dungeons that are built on a joke, the whole dungeon and not only its wing.
 - **The next few zones are WoW originals with a Frontier twist** (Kyle, 25 Dec 2026), and not too tacky: country first, one strange thing. Counted that morning, the thin levels are Kalimdor 13 to 18, the Eastern Kingdoms 49 to 51, and Caelora 22 to 24 and 34 to 36. Darkshore is done. **The order Kyle set at 08:59 on 25 Dec: the hidden zones (done), the Hinterlands (48 to 51), two new zones off the Crystalline Underdark (37 to 41, and 40 to 44), then more mythic wings, with the monkeys going the whole time**
 - **Skull zones, frontier zones and their dungeons for the new zones** (Kyle, 25 Dec 2026). The game has 40 skull and 13 frontier now, and eight of them hang off the homebrew zones. The ones without: the Underbed (1 to 6, so none), the Quiet Kingdom, the Open Cage, the Undelivered, the Low Sky, the Slack Tide, the Wishing Well, the Snow Globe. Every new zone from here on gets its own as it is built. Names and counts only, never where
 - More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Twelve are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each)

@@ -59,11 +59,10 @@ PLANS[OFFICE] = dict(
 )
 PLANS[PUDDLE] = dict(
     seed=3402,
-    rooms={"The Way In": room(rect(47, 96, 65, 110, 3), "wet", edge=[("dw_bone_heap", 3)]), "The Drop": room(poly((56, 6), (64, 24), (80, 44), (92, 62), (92, 78), (80, 92), (56, 98), (32, 92), (20, 78), (20, 62), (32, 44), (48, 24)), "moss", edge=[("sk_mist_fountain", 4), ("stv_buoy", 3), ("ip_barrel_stack", 3)]),
-           "_shine": room(poly((34, 58), (42, 48), (46, 52), (38, 64), (36, 74), (30, 72)), "bright", **_bare)},
-    links=[([(56, 100), (56, 90)], 13, "wet")], pools=[(64, 74, 14, 8, 0), (44, 82, 6, 3, 0), (58, 40, 6, 4, 0)], water=(SK + "vy_rain_pool", .95, SK + "sk_lake_deep", .85), solid_pools=0.8,
-    floors={"wet": (SK + "sk_lake_sand", .7), "moss": (SK + "sk_cloud_moss", .85), "bright": (SK + "sk_cloud_solid", .72)}, walls={"wall": (SK + "sk_island_rock", .4)}, glows=[("bright", (220, 240, 255), 3.0, .1)],
-    bosses=[(56, 56, "The Last Bit of the Tide")], final="The Last Bit of the Tide", fixed_spawns=False, dressing=[*each(4, ("stv_rowboat", 34, 84), ("dh_wrecked_skiff", 80, 64))], bits=[], chests=[(56, 16), (84, 84)],
+    rooms={"The Way In": room(lobes((56, 102, 12, 9)), "wet", edge=[("dw_bone_heap", 3)]), "The Drop": room(lobes((56, 54, 34, 27), (32, 74, 16, 13)), "moss", edge=[("sk_mist_fountain", 4), ("stv_buoy", 3), ("ip_barrel_stack", 3)]), "The Back Wall": room(lobes((84, 18, 15, 10)), "wet", edge=[("sk_mist_fountain", 4)]), "_shine": room(lobes((56, 52, 18, 13)), "bright", **_bare)},
+    links=[([(56, 102), (56, 112)], 13, "wet"), ([(56, 98), (56, 80)], 13, "wet"), ([(72, 34), (80, 24)], 11, "wet")], pools=[(76, 66, 9, 6, 0), (34, 44, 7, 5, 0), (28, 80, 6, 4, 0)], water=(SK + "vy_rain_pool", .95, SK + "sk_lake_deep", .85), solid_pools=0.8,
+    floors={"wet": (SK + "sk_lake_sand", .7), "moss": (SK + "sk_cloud_moss", .85), "bright": (SK + "sk_cloud_solid", .8)}, walls={"wall": (SK + "sk_island_rock", .4)}, glows=[("bright", (220, 240, 255), 4.0, .16)],
+    bosses=[(56, 50, "The Last Bit of the Tide")], final="The Last Bit of the Tide", fixed_spawns=False, dressing=[*each(5, ("stv_rowboat", 40, 78), ("dh_wrecked_skiff", 78, 52)), *each(9, ("sk_mist_fountain", 56, 36))], bits=[], chests=[(90, 18), (24, 70)],
 )
 PLANS[STILL] = dict(
     seed=3403,

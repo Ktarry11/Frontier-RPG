@@ -52,6 +52,14 @@ Secrets stay counts and names only here too.
 |---|---|---|
 | The first eight of the gag maps: a cup, a ship's wheel, a crown, a keyhole, a spade, a hat, a jack-in-the-box and a swan | Redrawn and rewritten as a burial vault, a flooded hold, a frozen court, the far side of a seal, a plague pit, a sealed study, a workshop and a garden gone wild (`docs/place_standard.md`) | qa_mythic |
 
+## 25 Dec 2026 (the gag zones)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Eleven open maps were drawn as a snow globe, a fireplace, a penny, a shooting star, an ox's skull, a fiddle, a wave from the side, a kite, a birdcage, a leaf and a mitten (Kyle: "Avoid gag maps. This is still a serious rpg", and "Don't lose too much creativity") | They're a valley under glass, a giant's longhouse, an island with a fallen queen on it, a crater, canyon country, a fishing cove, a hill of water, an island in the sky, an aviary, a wood by a lake and a white valley. Their people, stories and quests are the same, and the words that gave the joke away have changed. The Long Shadow kept its shadow, because that's the wonder of the place | `tools/levelling_zone.py` |
+| Twelve small caves were a crook, a cowbell, a drum, an accordion, a raindrop, a bell, a crab, an ink bottle, a bucket, a cake, a cracker and a nut | They're a lambing cave, a cave that hums, a blowhole, a cave the sea breathes through, and so on | qa_cave_spots |
+| Ten of them have new names, and a save made in one would have dropped you at the start of the world | The old names are put right when a save loads (`world/zone_renames.py`) | |
+
 ## 25 Dec 2026 (the last twenty-nine mythics)
 
 | What was wrong | What fixed it | Guard |

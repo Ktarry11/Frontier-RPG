@@ -1,5 +1,5 @@
 """
-The Snow Globe's bosses: the Cat, Asleep (9-11), the Walnut (8) and the Cracker (10) (docs/snow_globe_brief.md, Christmas Day 2026). Under level 20, so each has one thing to deal with on normal, and the
+The Glass Vale's bosses: the Cat, Asleep (9-11), the Walnut (8) and the Cracker (10) (docs/snow_globe_brief.md, Christmas Day 2026). Under level 20, so each has one thing to deal with on normal, and the
 last of them has a small twist near the end.
 
 (ordinary, heroic) pairs. What each asks of a group:

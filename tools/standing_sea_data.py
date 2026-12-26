@@ -11,7 +11,7 @@ from tools import handbuilt_home_under_the_wave as TW
 
 KEY, PREFIX = "standing_sea", "wav"
 UNDER, SEA = "Under the Wave", "The Standing Sea"
-BIG, DRUM, BOX = "The Big One", "The Big Drum", "The Squeezebox"
+BIG, DRUM, BOX = "The Big One", "The Thunder Hole", "The Breathing Cave"
 PARENT, DEEPS = SEA, "handbuilt_home_standing_sea_deeps"
 PARENTS = {DRUM: UNDER}
 OPEN = {UNDER: "handbuilt_home_under_the_wave", SEA: "handbuilt_home_standing_sea"}
@@ -44,7 +44,7 @@ ROSTER = {
     # ---------------------------------------------------------------- the Big One
     "Sailor, Still Bailing": _m("humanoid_warrior", 37, 38, "drowned_sailor_2", "warrior", "frost", ["Bucketful", "Another Bucketful", "The Bucket"], BIG),
     "Lantern-Fish That Got Lost": _m("beast_fast", 37, 39, "abyss_abyssal_lanternfish", "beast", "nature", ["Shines It in Your Eyes", "Thought You Were Food", "Goes Out"], BIG),
-    "Pocket of Cold Water": _m("elemental_caster", 37, 39, "md_moonwater", "caster", "frost", ["Takes Your Breath Away", "Up to the Neck", "Doesn't Mean To"], BIG),
+    "Pocket of Cold Water": _m("elemental_caster", 37, 39, "md_moonwater", "caster", "frost", ["Takes Your Breath Away", "Up to the Long Pier", "Doesn't Mean To"], BIG),
     "Siren Who's Forgotten Hers": _m("humanoid_caster", 38, 39, "sun_wavecaller", "caster", "shadow", ["Hums a Bit of It", "It Goes Something Like", "Loses Her Place"], BIG),
     "Crab in the Captain's Hat": _m("beast_large", 37, 38, "sea_wreck_lurker", "bruiser", "physical", ["Gives an Order", "Pinches You for Cheek", "Goes Down With the Ship"], BIG),
     "The Shark at the Very Front": _m("beast_large", 38, 38, "lev_ghost_shark", "boss", "physical", ["Shows You All of Them", "Rolls Over", "Swims Straight at You"], BIG, 2.4),
@@ -58,17 +58,17 @@ ROSTER = {
     "Old Thump, Who Keeps Time": _m("beast_large", 36, 36, "sea_rare_hymnback", "boss", "physical", ["Both Claws", "Counts You In", "A Bit Quicker"], DRUM, 2.3),
     "Jelly With a Wheeze": _m("elemental_caster", 36, 37, "kelp_bladder_jelly", "caster", "nature", ["Breathes In", "Breathes Out", "Gets You in the Face"], BOX),
     "Small Flat Note": _m("beast_fast", 36, 38, "cs_cistern_eel", "beast", "physical", ["Sets Your Teeth on Edge", "Slides Down", "Bites on the Beat"], BOX),
-    "The Eel With a Tune in Him": _m("beast_large", 38, 38, "sea_ironjaw", "boss", "physical", ["All the Buttons at Once", "Rolls on the Bass Side", "Can't Get It Up or Down"], BOX, 2.3),
+    "The Eel With a Tune in Him": _m("beast_large", 38, 38, "sea_ironjaw", "boss", "physical", ["All the Landings at Once", "Rolls on the Bass Side", "Can't Get It Up or Down"], BOX, 2.3),
 }
 HEAVY = {"The Shark at the Very Front": "Comes Out of the Front of It", "Captain Tull, One Arm Up": "Brings the Arm Down", "The Undertow": "Has the Floor Away", "The Big One, Listening": "Forty Ships at Once", "The Seventh Wave": "All of It", "Old Thump, Who Keeps Time": "The Loud Bit", "The Eel With a Tune in Him": "Right Out, and Shut"}
 HEROIC_ONLY = ("The Seventh Wave",)
 TABLES = {
     UNDER: {"open_zone": {"Crab in Three-Four Time": 4, "Gull Who Can't Stand the Tune": 4}, "subzones": {
-        "Friday": None, "The Button": {"Crab in Three-Four Time": 5, "Gull Who Can't Stand the Tune": 3}, "The Low Bout": {"Hush-Boy Wrecker": 5, "Tide-Hound Off the Lead": 5, "Crab in Three-Four Time": 2, "Quiet Jack Tarry": 0, "The Ray Who Came to Listen": 0},
-        "The High Bout": {"Drip Off the Wave": 6, "Gull Who Can't Stand the Tune": 4}, "The Neck": None, "The Pegs": {"Gull Who Can't Stand the Tune": 5, "Drip Off the Wave": 2}}},
+        "Friday": None, "The Landing": {"Crab in Three-Four Time": 5, "Gull Who Can't Stand the Tune": 3}, "The Low Green": {"Hush-Boy Wrecker": 5, "Tide-Hound Off the Lead": 5, "Crab in Three-Four Time": 2, "Quiet Jack Tarry": 0, "The Ray Who Came to Listen": 0},
+        "The High Green": {"Drip Off the Wave": 6, "Gull Who Can't Stand the Tune": 4}, "The Long Pier": None, "The Jetties": {"Gull Who Can't Stand the Tune": 5, "Drip Off the Wave": 2}}},
     SEA: {"open_zone": {"Shark, Turning Left": 4, "Jelly Going Nowhere": 4}, "subzones": {
         "The Long Swell": {"Shark, Turning Left": 5, "Jelly Going Nowhere": 4}, "Dry Dock": None, "The Back of It": {"Sailor With His Foot on the Rail": 6, "Eel in the Deep Part": 3, "The Lookout Who Said It Was a Swell": 0},
-        "The Shoulder": {"Eel in the Deep Part": 6, "Hush-Boy Diver": 4, "The Hammerhead Who Was Nearly Out": 0}, "The Curl": {"Hush-Boy Diver": 6, "Jelly Going Nowhere": 3}, "The Fingers": {"Jelly Going Nowhere": 4, "Sailor With His Foot on the Rail": 3}}},
+        "The Shoulder": {"Eel in the Deep Part": 6, "Hush-Boy Diver": 4, "The Hammerhead Who Was Nearly Out": 0}, "The Hollow": {"Shark, Turning Left": 4, "Eel in the Deep Part": 4, "Jelly Going Nowhere": 4}, "The Curl": {"Hush-Boy Diver": 6, "Jelly Going Nowhere": 3}, "The Fingers": {"Jelly Going Nowhere": 4, "Sailor With His Foot on the Rail": 3}}},
 }
 _N = {"herb_stranglekelp": 5, "herb_goldthorn": 2, "herb_liferoot": 2, "ore_iron": 3, "ore_gold": 1, "ore_mithril": 2, "wood_driftwood_stump": 5}
 _FISH = {"slots": 8, "active_percent": 0.6, "table": {"fish_rockscale_cod": 3, "fish_firefin_snapper": 4, "fish_mithril_head_trout": 2}}
@@ -100,7 +100,7 @@ POOLS = {
 LORE = {
     BIG: "They'd thought for sixty years that it was only water. Britta Holm's walked all the way round the outside of it with a bit of chalk, and she's marked where it's hollow. There are forty ships in there, and there's a way in, and there's a place right in the middle where it goes quiet.",
     DRUM: "It's as round as a plate, and the floor's stretched, and there are two sticks lying across it that are each as long as a boat. The crabs have always kept time in here. Nobody's ever liked to ask who used to.",
-    BOX: "The folds of it go in and out, about once a minute. There's a row of pearl at the one end, and there's a row of buttons at the other. An eel lives in it, and he's got his own squeezebox stuck halfway down.",
+    BOX: "The sea goes in and out of it, about once a minute, and it takes a breath each time. It's got a low note at the one end, and a high one at the other. An eel lives in it, and he's got a squeezebox stuck halfway down.",
     "The Shark at the Very Front": "He was ahead of it all. There was nothing in front of him but beach. He'd have been the first thing that anybody in Friday ever saw of it, and he's never got over it.",
     "Captain Tull, One Arm Up": "He put up his arm, and he shouted 'Hold fast!' It was a good order, and they were a good crew. They've held fast for sixty years. He'd only meant until it had gone by.",
     "The Undertow": "Every sea's got a part of it that wants you to come and see the bottom. It isn't cruel. It's just never understood why people don't stay.",
@@ -133,7 +133,7 @@ TOWN = dict(
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"wav_salvor", "wav_carpenter"}
 ELSEWHERE = {
-    "wav_gate": ("under_the_wave", (116, 174), ("Nessa Rill at the Button", "human", "female", 52, "left", "There's a toll. It's a penny, and it goes on strings. Keep your voice down, and don't look up until I say. All right, you can look up now. Yes, I know. Everybody says that word.")),
+    "wav_gate": ("under_the_wave", (116, 174), ("Nessa Rill at the Landing", "human", "female", 52, "left", "There's a toll. It's a penny, and it goes on strings. Keep your voice down, and don't look up until I say. All right, you can look up now. Yes, I know. Everybody says that word.")),
     "wav_pier": ("under_the_wave", (107, 54), ("Pier-Master Odo Crane", "human", "male", 47, "right", "It's the longest pier on the coast, and nobody's tied up to it since before I was born. I paint it every year. You never know, do you? I'd feel terrible if they all came in at once and it wanted a coat.")),
     "wav_lens": ("under_the_wave", (95, 25), ("Cecily Thrupp, Lenses", "human", "female", 30, "left", "Nine hundred and one, nine hundred and two. Don't talk to me. Nine hundred and three. Oh, no. No, I'll go again. I must have missed out Gerald.")),
     "wav_diver": ("under_the_wave", (140, 146), ("Kit Larkin, Clams", "human", "male", 41, "down", "You can still hear it when you're under. It's better, if you ask me. It comes at you from all sides, and it gets in at your ribs. I've had clams open up for the slow bit. I didn't have the heart.")),

@@ -12,12 +12,12 @@ comes in, sixty years late, and his bride wants to know what to say to him.
 
 | | |
 |---|---|
-| Maps | Two open ones. Under the Wave, 34-37 (220x196): a fiddle, with a pier for a neck and four jetties for the pegs, and the top half's in the wave's shadow. The Standing Sea, 36-39 (228x200): the wave from the side, with its fingers out |
+| Maps | Two open ones. Under the Wave, 34-37 (220x196): a fishing cove with a long pier, and the top half's in the wave's shadow. The Standing Sea, 36-39 (228x200): the back of the wave, a hill of green water with the foam still standing along the crest |
 | Shared sheet | `tools/standingsea_kit.py`; maps `tools/handbuilt_home_under_the_wave.py`, `handbuilt_home_standing_sea.py`; the deeps in `handbuilt_home_standing_sea_deeps.py` |
 | Ways in | A toll gate on the beach of Northern Stranglethorn, and a rope bridge on the beach of Arathi East |
 | Town | Friday, and a camp at Dry Dock |
 | Dungeon | The Big One, 37-39: it's an ear. The Shark, Captain Tull, the Undertow, the Big One, and on heroic the Seventh Wave |
-| Caves | The Big Drum, 34-36, a drum with two sticks on it (Old Thump). The Squeezebox, 36-38, an accordion (the Eel With a Tune in Him) |
+| Caves | The Thunder Hole, 34-36, a drum with two sticks on it (Old Thump). The Breathing Cave, 36-38, an accordion (the Eel With a Tune in Him) |
 | Quests | 32, and about half of them have something to kill or gather in them. The last one goes to Drummer Krug in Hammerfall |
 | Storied items | 21 |
 | Hidden caches | 5 |

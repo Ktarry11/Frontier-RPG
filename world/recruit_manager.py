@@ -219,7 +219,7 @@ class RecruitNPC:
         unconditionally) - this hook exists specifically for his scripted
         join/leave window.
 
-        Asher Coleman (Kyle, 2026-09-09: "Asher needs to ONLY join when we
+        Asher (Kyle, 2026-09-09: "Asher needs to ONLY join when we
         have the quests to kill the demons, he needs to be inside the
         dungeon itself, not outside"): only appears once the player has
         actually accepted the first quest in the Burning Blade Coven demon
@@ -283,7 +283,7 @@ class RecruitNPC:
         char.background_sections = dict(self.background_sections)
         char.background_layers = background_layers_for(self.recruit_id)
 
-        # Asher Coleman (Kyle, 2026-09-07): a fixed, unchangeable companion,
+        # Asher (Kyle, 2026-09-07): a fixed, unchangeable companion,
         # not a normal recruit. He gets his OWN two-ability kit (not the
         # standard Paladin/Retribution list) and a fixed, hand-authored gear
         # loadout the player can never alter - see _build_asher_kit for the

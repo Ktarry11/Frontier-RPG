@@ -1,17 +1,17 @@
 """
-The Snow Globe (6-9) and the Mantelpiece (8-11), with the village of Little Flurry, the Cat and two caves. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_snow_globe.py,
+The Glass Vale (6-9) and the Giant's Hall (8-11), with the village of Little Flurry, the Cat and two caves. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_snow_globe.py,
 handbuilt_home_mantelpiece.py and handbuilt_home_snow_globe_deeps.py, the fights are combat/encounters/snow_globe.py, the quests are tools/snow_globe_quests.py, and the plan is
 docs/snow_globe_brief.md.
 
-THE STORY. It's a village in a snow globe, on somebody's mantelpiece. Once a year, at midnight at midwinter, he gets up out of his chair, and he winds the clock, and he gives the cat her fish, and he picks
-up the globe and gives it the one shake. This year the clock stopped at a quarter to twelve, so it's never got to be midnight, and he's still asleep. The cat knows what comes next, so she's been trying to
-do it herself. She's also got a burr between her shoulders, and she can't reach it. He's called Tom. He made it for Edith.
+THE STORY. An old giant called Torm built a valley, and he put a dome of rune-glass over it, and he carved forty people to live in it. It was for his wife, Eydis. It hangs on chains in his hall. Once a year, at midnight at
+midwinter, he gets up out of his chair, and he winds the clock, and he gives the cat her fish, and he takes hold of the chains and gives the valley the one gentle tip, so that it snows. This year the clock stopped at a quarter to
+twelve, so it's never got to be midnight, and he's still asleep. The cat knows what comes next, so she's been trying to do it herself. She's also got a burr between her shoulders, and she can't reach it.
 """
 from tools import handbuilt_home_snow_globe as TW
 
 KEY, PREFIX = "snow_globe", "sgl"
-GLOBE, SHELF = "The Snow Globe", "The Mantelpiece"
-CAT, NUT, CRACKER = "The Great Cat's Den", "The Walnut", "The Cracker"
+GLOBE, SHELF = "The Glass Vale", "The Giant's Hall"
+CAT, NUT, CRACKER = "The Great Cat's Den", "The Walnut", "The Midwinter Chest"
 PARENT, DEEPS = SHELF, "handbuilt_home_snow_globe_deeps"
 PARENTS = {NUT: GLOBE}
 OPEN = {GLOBE: "handbuilt_home_snow_globe", SHELF: "handbuilt_home_mantelpiece"}
@@ -25,7 +25,7 @@ def _m(template, lo, hi, sprite, shape, school, names, where=GLOBE, mult=None):
 
 
 ROSTER = {
-    # ---------------------------------------------------------------- the Snow Globe
+    # ---------------------------------------------------------------- the Glass Vale
     "Loose Snowflake": _m("elemental_caster", 6, 8, "lattice_grown_1", "caster", "frost", ["One Point", "Six Points", "Down Your Collar"]),
     "Snowman With Ideas": _m("elemental_bruiser", 7, 9, "yeti_1", "bruiser", "frost", ["Pats You Flat", "Rolls a Bit Bigger", "Borrows Your Hat"]),
     "Robin Off a Card": _m("beast_fast", 6, 8, "vy_war_bird", "beast", "physical", ["Puts His Chest Out", "Pecks", "Was Here First"]),
@@ -33,7 +33,7 @@ ROSTER = {
     "Draft Through the Crack": _m("elemental_caster", 7, 9, "sk_gust_sprite", "caster", "nature", ["Whistles", "Lifts You an Inch", "Smells of Dinner"]),
     "The Snowman Who Ate the Carrot": _m("elemental_bruiser", 9, 9, "yeti_2", "rare", "frost", ["Looks at Your Nose", "Has a Nibble", "Two Coal Eyes", "Wants Another"], mult=1.7),
     "The Fairy Off the Top of the Tree": _m("elemental_caster", 9, 9, "cs_goldleaf_sprite", "rare", "arcane", ["Glitters at You", "On One Leg for Fifty Years", "Pudding", "Still Smiling"], mult=1.7),
-    # ---------------------------------------------------------------- the Mantelpiece
+    # ---------------------------------------------------------------- the Giant's Hall
     "Dust Bunny": _m("beast_fast", 8, 10, "cs_meadow_hare", "beast", "physical", ["Up Your Nose", "Breeds", "Goes Under Something"], SHELF),
     "Tin Soldier, Wound Up": _m("humanoid_warrior", 9, 11, "noble_armoured", "warrior", "physical", ["Left", "Right", "About Turn, Into You"], SHELF),
     "Ember That Hopped Out": _m("elemental_caster", 8, 10, "elemental_fire_1", "caster", "fire", ["Pop", "On Your Sock", "Glows When You Blow on It"], SHELF),
@@ -62,14 +62,14 @@ HEAVY = {"The Old Flea": "Lands on You From the Rafters", "The Bell She Lost": "
 HEROIC_ONLY = ("The Rat She Never Caught",)
 TABLES = {
     GLOBE: {"open_zone": {"Loose Snowflake": 4, "Robin Off a Card": 3, "Squirrel With a Grudge": 3}, "subzones": {
-        "Little Flurry": None, "The Stand": None, "The Pines": {"Robin Off a Card": 6, "Squirrel With a Grudge": 4}, "The Hill": {"Snowman With Ideas": 6, "Loose Snowflake": 3, "The Snowman Who Ate the Carrot": 0}, "The Pond": {"Squirrel With a Grudge": 5, "Loose Snowflake": 4},
+        "Little Flurry": None, "The Giant's Stair": None, "The Pines": {"Robin Off a Card": 6, "Squirrel With a Grudge": 4}, "The Hill": {"Snowman With Ideas": 6, "Loose Snowflake": 3, "The Snowman Who Ate the Carrot": 0}, "The Pond": {"Squirrel With a Grudge": 5, "Loose Snowflake": 4},
         "The Deep Drifts": {"Draft Through the Crack": 7, "Snowman With Ideas": 3}, "The Top of the Glass": {"Loose Snowflake": 6, "Robin Off a Card": 3, "The Fairy Off the Top of the Tree": 0}}},
     SHELF: {"open_zone": {"Dust Bunny": 5, "Moth at the Candle": 3}, "subzones": {
-        "Quarter To": None, "The Clock": {"Mouse With a List": 6, "The Spider in the Clock": 0}, "The West Pillar": {"Dust Bunny": 5, "Mouse With a List": 4}, "The East Pillar": {"Tin Soldier, Wound Up": 7, "Dust Bunny": 2}, "The Hearth": {"Ember That Hopped Out": 8, "Dust Bunny": 2},
-        "The Rug": {"Dust Bunny": 5}, "The Shelf": {"Moth at the Candle": 6, "Dust Bunny": 4, "The Cuckoo Who's Never Been Let Out": 0}}},
+        "Quarter To": None, "The Clock": {"Mouse With a List": 6, "The Spider in the Clock": 0}, "The West Aisle": {"Dust Bunny": 5, "Mouse With a List": 4}, "The East Aisle": {"Tin Soldier, Wound Up": 7, "Dust Bunny": 2}, "The Hearth": {"Ember That Hopped Out": 8, "Dust Bunny": 2},
+        "The Furs": {"Dust Bunny": 5}, "The Long Shelf": {"Moth at the Candle": 6, "Dust Bunny": 4, "The Cuckoo Who's Never Been Let Out": 0}}},
 }
 _N = {"ore_copper": 5, "ore_tin": 1, "herb_peacebloom": 5, "herb_silverleaf": 3, "herb_earthroot": 2, "wood_ashwood": 4}
-NODES = {"snow_globe": {"slots": 22, "active_percent": 0.45, "table": _N}, "mantelpiece": {"slots": 18, "active_percent": 0.45, "table": {**_N, "wood_ashwood": 7, "ore_tin": 3}}}
+NODES = {"glass_vale": {"slots": 22, "active_percent": 0.45, "table": _N}, "giants_hall": {"slots": 18, "active_percent": 0.45, "table": {**_N, "wood_ashwood": 7, "ore_tin": 3}}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
@@ -95,7 +95,7 @@ POOLS = {
 }
 LORE = {
     CAT: "The old giant's got a hunting cat, and she's fourteen, and she's ginger. She used to bring him home a bear. She sleeps behind his chimney now, where the bricks stay warm, and she'll let you walk right by her if you're small enough. There's a worn place on her back, where two people used to put their hands.",
-    NUT: "It rolled in when the globe was tipped. It's been on the sideboard since the year before last, because nobody's got the teeth for it. There's a family of mice living in the left half, and they've never told him that they're there.",
+    NUT: "It rolled in when the valley was tipped. It's been on the sideboard since the year before last, because nobody's got the teeth for it. There's a family of mice living in the left half, and they've never told him that they're there.",
     CRACKER: "You need two people. He puts it out every midwinter, by the clock, and he looks at it, and he puts it away again. The cat's had a go at it. It's got a hat in it, and a snap, and a very small set of screwdrivers.",
     "The Old Flea": "It's as big as a dog, because she's as big as a barn. It's been on her since she was a kitten, and it's had the best place for all of that time, and it's bitten every one of the others off it.",
     "The Bell She Lost": "The giant hung it on her so that the birds would have a chance. It's bronze, and there's a rune in it. It came off in the scraps, and it's been ringing itself ever since, and it wakes her up every time that she nods off.",
@@ -127,15 +127,15 @@ TOWN = dict(
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"sgl_tin", "sgl_clock"}
 ELSEWHERE = {
-    "sgl_gate": ("snow_globe", (36, 98), ("Yulia Hearth, Door-Warden", "human", "female", 41, "left", "It isn't a door, by rights. It's where the glass has got a bit thin. You must've leaned on it. Wipe your feet. I know that it's snow. It's *clean* snow.")),
-    "sgl_fisher": ("snow_globe", (68, 128), ("Olaf Bream, Fishing", "human", "male", 21, "up", "Shh. I've got one looking at me. No, it's me. No, it isn't.")),
-    "sgl_sledge": ("snow_globe", (146, 72), ("Greta Slope, Sledges", "human", "female", 14, "down", "It's a penny a go, and there's no brakes. You steer with your face. There's a hedge at the bottom, and it's very understanding.")),
-    "sgl_plate": ("snow_globe", (78, 184), ("Silas Brass, Plate-Reader", "human", "male", 60, "right", "I like it down here. You can't see the snow, and it's a good solid bit of wood, and there's something to read. I've read it a great many times. I'm hoping that I've missed a bit.")),
-    "sgl_tin": ("mantelpiece", (118, 55), ("Captain Tin Halberd", "human", "male", 3, "down", "Nobody's to go past the clock! That's my orders. I've had them for thirty years, and there's been nobody who wanted to. I've got a bit of rust in the one knee. I'd be obliged if you didn't tell the men.")),
-    "sgl_clock": ("mantelpiece", (108, 40), ("Tock, Who Winds It", "gnome", "female", 9, "down", "It's forty turns on the big one, and it's twenty on the little one, and you've got to say 'There you are, my lad' when you've done it. I don't know if it helps. My mother said it, and it never stopped once.")),
-    "sgl_candle": ("mantelpiece", (34, 50), ("Phoebe Wicks, Candles", "human", "female", 25, "right", "I've been up and down that candle so often that I've got wax in my ears. It's a good candle, it's proper beeswax. She'd never have the other sort in the house. He still gets it from the same man.")),
-    "sgl_ash": ("mantelpiece", (52, 162), ("Cole Ash", "dwarf", "male", 3, "right", "Mind yourself, it's hot. It's hot over there as well. It's all hot, I'll be honest. I've not got any eyebrows. You get used to being surprised.")),
-    "sgl_china": ("mantelpiece", (96, 184), ("Bess, Who's China", "human", "female", 45, "right", "Do keep your voice down. If you jump, then I'll jump, and I've only the one jump in me. You haven't seen a sheep, have you? He's about so high. He's got a chip out of his ear, and he's a dreadful coward.")),
+    "sgl_gate": ("glass_vale", (36, 98), ("Yulia Hearth, Door-Warden", "human", "female", 41, "left", "It isn't a door, by rights. It's where the glass has got a bit thin. You must've leaned on it. Wipe your feet. I know that it's snow. It's *clean* snow.")),
+    "sgl_fisher": ("glass_vale", (68, 128), ("Olaf Bream, Fishing", "human", "male", 21, "up", "Shh. I've got one looking at me. No, it's me. No, it isn't.")),
+    "sgl_sledge": ("glass_vale", (146, 72), ("Greta Slope, Sledges", "human", "female", 14, "down", "It's a penny a go, and there's no brakes. You steer with your face. There's a hedge at the bottom, and it's very understanding.")),
+    "sgl_plate": ("glass_vale", (78, 184), ("Silas Brass, Plate-Reader", "human", "male", 60, "right", "I like it down here. You can't see the snow, and it's a good solid bit of stone, and there's something to read. I've read it a great many times. I'm hoping that I've missed a bit.")),
+    "sgl_tin": ("giants_hall", (118, 55), ("Captain Tin Halberd", "human", "male", 3, "down", "Nobody's to go past the clock! That's my orders. I've had them for thirty years, and there's been nobody who wanted to. I've got a bit of rust in the one knee. I'd be obliged if you didn't tell the men.")),
+    "sgl_clock": ("giants_hall", (108, 40), ("Tock, Who Winds It", "gnome", "female", 9, "down", "It's forty turns on the big one, and it's twenty on the little one, and you've got to say 'There you are, my lad' when you've done it. I don't know if it helps. My mother said it, and it never stopped once.")),
+    "sgl_candle": ("giants_hall", (34, 50), ("Phoebe Wicks, Candles", "human", "female", 25, "right", "I've been up and down that candle so often that I've got wax in my ears. It's a good candle, it's proper beeswax. She'd never have the other sort in the house. He still gets it from the same man.")),
+    "sgl_ash": ("giants_hall", (52, 162), ("Cole Ash", "dwarf", "male", 3, "right", "Mind yourself, it's hot. It's hot over there as well. It's all hot, I'll be honest. I've not got any eyebrows. You get used to being surprised.")),
+    "sgl_china": ("giants_hall", (96, 184), ("Bess, Who's China", "human", "female", 45, "right", "Do keep your voice down. If you jump, then I'll jump, and I've only the one jump in me. You haven't seen a sheep, have you? He's about so high. He's got a chip out of his ear, and he's a dreadful coward.")),
 }
 FACTIONS = {}
 DEFAULT_FACTION = "orgrimmar"

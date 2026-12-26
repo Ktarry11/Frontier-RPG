@@ -42,7 +42,7 @@ it changes in what's already written; and the calls for Kyle.
 Rules that hold for every profile: Earth transplants only; factionless; no two recruits knew each other before the
 Integration, though their pasts can overlap (Kyle, 19 Nov 2026: "Pasts can be somewhat overlapped"), so two from the
 same city can have crossed paths without meeting; outcomes vary, some better off and some worse; nothing that
-hints the player made the wish; plain speech, contractions, no one- or two-word sentences, no dashes in their lines.
+hints at why the Integration happened; plain speech, contractions, no one- or two-word sentences, no dashes in their lines.
 
 ## How their stories end
 

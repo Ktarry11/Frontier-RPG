@@ -18,8 +18,8 @@ Pyromancer, Witch Doctor, Barbarian, Felsworn, Guardian, Bloodmage, Necromancer,
 remaining six fill obvious spec holes in classes that already had somebody.
 
 EXCLUDED on Kyle's instruction: guardian_vanguard, druid_feral and druid_restoration. "do NOT touch
-guardian (tank) druid or resto druid yet." guardian_gladiator is a different spec and is in. Asher
-Coleman is untouched, as always.
+guardian (tank) druid or resto druid yet." guardian_gladiator is a different spec and is in.
+Asher is untouched, as always.
 
 GENDER: Kyle, same day - "i prefer men. So lets do 80% men and 20% females." 15 male, 4 female.
 

@@ -23,8 +23,7 @@ strewn on the ground in front of its head, and the blocks that flew off went ski
 The Thunder Road runs beside it the whole way. It's the wall of Torvah's Path, too: you go in through the break.
 
 A SPOT FOR ASHER (Kyle, 6 Dec 2026: "save a spot for Asher at the foot of the bluffs"): ASHER_SPOT is kept clear of
-props and people at the siege camp's east side. Nothing stands there yet. Asher Coleman's profile guardrails govern
-whatever goes there later.
+props and people at the siege camp's east side. Nothing stands there yet.
 
 REUSE FIRST: Mulgore's ground and scatter, the war camp's kit (MW1); Kyle's AP1 for the lifts and the old camp.
 

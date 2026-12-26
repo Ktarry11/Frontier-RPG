@@ -367,6 +367,11 @@ class GameStateManager:
         data = self._save_system().load_full_save(filename)
         if not data or not data.get("character"):
             return False
+        # places that have been given a better name since this was saved
+        from world.zone_renames import put_right
+        for part in ("travel", "world"):
+            if data.get(part):
+                data[part] = put_right(data[part])
         # This slot is the one a guild bank transaction will commit alongside,
         # and the cached guild bank is dropped so switching characters re-reads
         # it from disk - otherwise the shaman would still be looking at the

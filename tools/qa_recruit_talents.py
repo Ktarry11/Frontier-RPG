@@ -18,7 +18,7 @@ FIVE CLAIMS:
      into another tree would hand the player a build the game forbids them to make by hand.
   3. THE POINTS ACTUALLY DID SOMETHING. Points spent must equal points granted, and the tree's
      own total must agree - the accounting has to close, not just look empty-ish.
-  4. ASHER COLEMAN IS BYTE-IDENTICAL. He is fixed and hand-authored, through both doors:
+  4. ASHER IS BYTE-IDENTICAL. He is fixed and hand-authored, through both doors:
      a fresh build and a re-hire catch-up.
   5. A FREE RESET STILL REFUNDS THE LOT. The whole reason auto-spending is safe is that the
      player can undo it, so that has to be true rather than assumed.
@@ -136,7 +136,7 @@ def main():
             print("  -", b)
         return 1
     print("\nrecruit talents OK - every recruit joins fully built down their own locked spec, "
-          "the point accounting closes, a free reset gives all of it back, and Asher Coleman is "
+          "the point accounting closes, a free reset gives all of it back, and Asher is "
           "byte-identical through both a fresh build and a re-hire.")
     return 0
 

@@ -12,7 +12,7 @@
     "These live in the spellbook's CORE tab. Core is universals - the basic attack, Shoot, Wand -",
     "and a personal kit is exactly that for the person who has it: independent of class and spec.",
     "",
-    "ASHER COLEMAN GETS NO KIT. Kyle, 6 Nov: \"dont touch Asher, he is a going to be a raid boss and religious family annihilator. we can leave him as a treat later.\" His name, greeting and backstory are also hash-locked by tools/qa_asher_locked.py. Keying this file by recruit_id means it never touches those fields, but he stays out of it entirely regardless - 67 recruits get a kit, not 68.",
+    "ASHER GETS NO KIT. Kyle, 6 Nov: \"dont touch Asher.\" His name, greeting and backstory are also hash-locked by tools/qa_asher_locked.py. Keying this file by recruit_id means it never touches those fields, but he stays out of it entirely regardless - 67 recruits get a kit, not 68.",
     "hash-locked by tools/qa_asher_locked.py because he is a future raid boss whose text must",
     "hint at nothing. Keying personal kits by recruit_id in a separate file means authoring one",
     "for him later cannot disturb a byte of his frozen text. Asher deliberately has no entry",

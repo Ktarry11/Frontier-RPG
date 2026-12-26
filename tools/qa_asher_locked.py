@@ -1,23 +1,8 @@
 #!/usr/bin/env python3
-"""Asher Coleman's player-facing text is FROZEN. This fails if a byte moves.
+"""Asher's player-facing text is FROZEN. This fails if a byte moves.
 
-Kyle's standing rule has always been that Asher stays byte-identical. As of
-2026-10-31 there is a reason that outranks "it is already good":
-
-    Kyle: "Asher will be a raid later. He murdered his family right before the
-    integration." And immediately after: "No, NO ONE knows that yet. So no
-    hints of it in the lore until later."
-
-His current text is built for that reveal precisely BECAUSE it hints at nothing.
-Read cold it is warmth. Read again afterwards it is a man who cannot say one
-thing about himself: no adjustment year when every other transplant can name
-theirs, never a stated want in three years, tells you about the place and not
-himself, turns every question back on the asker, and will not go home.
-
-That only works if the text is left exactly alone. The risk is not malice, it
-is helpfulness - some future pass "enriching" his background, or a sweep like
-this session's own description rewrites catching him by accident. A hash is the
-cheapest thing that notices.
+He's hand-written and nothing generated may touch him. A sweep that rewrites recruit text could catch him by
+accident, and a hash is the cheapest thing that notices.
 
 If this check fails and the change was deliberate, update EXPECTED below in the
 same commit and say in the message what moved and why.

@@ -19,7 +19,7 @@ THE BAR, checked before anything is written:
     words, no stiff constructions;
   * a background tab is four to seven sentences and fits the tab's panel (760 characters; the screen has no scroll);
   * ASCII only;
-  * Asher Coleman is never touched (standing rule: "DONT TOUCH ASHER"), and the three endings still waiting on Kyle's
+  * Asher is never touched (standing rule: "DONT TOUCH ASHER"), and the three endings still waiting on Kyle's
     call (Neil's, Valentina's sun conclusion, Marisol's brother) aren't written here.
 """
 import importlib

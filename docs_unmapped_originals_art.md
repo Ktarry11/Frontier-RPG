@@ -6,7 +6,7 @@ Kyle: "Have them very unique bro." Twenty creatures that exist nowhere else in t
 
 The mix Kyle asked for:
 - **Lore**: the seams, the trench, the Integration stitching two worlds together badly.
-- **Sender**: these read as pure strangeness now. After prestige they can pick up the catalogue marks Kyle approved. Nothing in the art hints at an archive: no books, paper, ink, shelves, labels, insects or green eyes.
+- **Sender**: these read as pure strangeness, and nothing in the art explains them: no books, paper, ink, shelves, labels, insects or green eyes.
 - **Strange**: no explanation, ever.
 
 No two share a body plan: beasts, giants, constructs, elementals, a bird, a plant, a statue, a walking bell and a thing that's only a tear in the air.

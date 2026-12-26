@@ -15,7 +15,7 @@ from tools.cave_kit import CaveKit, lobes, poly, rect, room
 from tools.handbuilt_mythic_wings import each
 from tools.handbuilt_mythic_wings_4 import _arc
 
-BOOT, CROOK, BELL = "The Drover's Rest", "The Dropped Crook", "The Cowbell"
+BOOT, CROOK, BELL = "The Drover's Rest", "The Lambing Cave", "The Bell Cave"
 FLOORS = (BOOT, CROOK, BELL)
 SHADOW, HERD = "The Long Shadow", "The Old Herd"
 REGION = {BOOT: HERD, CROOK: SHADOW, BELL: HERD}
@@ -26,7 +26,7 @@ OUTSIDE = {BOOT: (116, 40), CROOK: (128, 12), BELL: (44, 88)}
 FAST = (136, 14)
 DESC = {
     BOOT: "It's a cave the size of a town square, and the roof of it's black with smoke. There was a fire here, and the ring of stones round it is as wide as a barn. There's a place in the sand where somebody sat down. The rope hanging off the wall is as thick as your waist.",
-    CROOK: "It's cold, and it goes straight up into the hill, and it's as round and as smooth as a pipe. Something long was lying here, and the rock grew over it. Then somebody pulled it out.",
+    CROOK: "It's cold in here, and it smells of straw and old wool. It's where he used to bring the ewes when it snowed. There's a trough cut in the rock that you could swim in. There's a hollow in the wall, long and thin, with a hook at the end of it, where he'd always hung his crook.",
     BELL: "Your footstep goes out, and it goes round, and it comes back to you a little bit lower. Everything in here's humming. There's something hanging up in the middle, and it's swinging, and it hasn't quite touched the side.",
 }
 LS, SN, MU, DS = "long_shadow/", "southern_needles/materials/", "mulgore/ground/", "desolace/ground/"
@@ -52,15 +52,17 @@ PLANS[BOOT] = dict(
 )
 PLANS[CROOK] = dict(
     seed=3502,
-    rooms={"The Way In": room(rect(67, 112, 85, 126, 3), "rock", edge=[("sn_boulder_red", 3)]), "The Den": room(lobes((31, 66, 15, 13)), "den", edge=[("sn_rib_bones", 3), ("sn_boulder_red", 3)]), "The Knot": room(lobes((78, 84, 10, 8)), "rock", edge=[("sn_boulder_red", 3)])},
-    links=[([(76, 118), (76, 84), (82, 46)], 13, "rock"), (_arc(56, 42, 26, 24, 350, 180, 24), 13, "rock"), ([(30, 42), (30, 64)], 13, "rock")], pools=[], floors={"rock": (SN + "sn_polished_shelf", .74), "den": (MU + "mu_den_straw", .9)}, walls={"wall": (SN + "sn_layered_stone", .36)}, glows=[("den", (255, 200, 140), 3.0, .1)],
-    bosses=[(31, 64, "The Wolf He Never Caught")], final="The Wolf He Never Caught", fixed_spawns=False, dressing=[], bits=[], chests=[(24, 74), (56, 17)],
+    rooms={"The Way In": room(lobes((76, 116, 12, 9)), "rock", edge=[("sn_boulder_red", 3)]), "The Lambing Floor": room(lobes((70, 78, 24, 16), (92, 70, 13, 11)), "den", edge=[("sn_rib_bones", 3), ("sn_boulder_red", 3)]), "The Den": room(lobes((36, 32, 22, 16), (54, 26, 12, 10)), "den", edge=[("sn_rib_bones", 3), ("sn_boulder_red", 3)]),
+           "The Drip": room(lobes((98, 26, 13, 11)), "rock", edge=[("sn_boulder_red", 3)])},
+    links=[([(76, 116), (76, 126)], 13, "rock"), ([(76, 110), (74, 90)], 13, "rock"), ([(56, 70), (44, 56), (40, 44)], 11, "rock"), ([(92, 64), (98, 46), (98, 34)], 9, "rock"), ([(88, 24), (64, 26)], 9, "rock")], pools=[(99, 22, 6, 4, 0)], water=("feralas/ground/fe_river_shallow", .9, "feralas/ground/fe_river_deep", .9), solid_pools=0.8,
+    floors={"rock": (SN + "sn_polished_shelf", .74), "den": (MU + "mu_den_straw", .86)}, walls={"wall": (SN + "sn_layered_stone", .36)}, glows=[("den", (255, 200, 140), 3.0, .12)],
+    bosses=[(36, 32, "The Wolf He Never Caught")], final="The Wolf He Never Caught", fixed_spawns=False, dressing=[*each(5, ("sn_rib_bones", 26, 24), ("ds_kodo_ribcage", 48, 22)), *each(4, ("sn_water_trough", 60, 72), ("sn_hide_frame", 84, 70))], bits=[], chests=[(24, 40), (104, 32)],
 )
 PLANS[BELL] = dict(
     seed=3503,
-    rooms={"The Lip": room(rect(14, 90, 110, 104, 3), "bronze", edge=[("sn_boulder_red", 3)]), "The Bell": room(poly((44, 26), (80, 26), (88, 40), (94, 66), (104, 96), (20, 96), (30, 66), (36, 40)), "bronze", edge=[("sn_kodo_skull", 3), ("sn_cairn", 3)]), "_clap": room(lobes((62, 78, 10, 9)), "iron", **_bare), "_rod": room(rect(60, 30, 64, 74, 1), "iron", **_bare), "The Strap": room(rect(50, 10, 74, 22, 3), "leather", edge=[])},
-    links=[([(62, 100), (62, 118)], 13, "bronze"), ([(62, 18), (62, 30)], 11, "leather")], pools=[], floors={"bronze": ("sky/ground/ae_bronze_floor", .74), "iron": (SN + "sn_iron_banded", .7), "leather": (LS + "leather", .86)}, walls={"wall": (SN + "sn_undercut", .5)}, glows=[("iron", (255, 210, 140), 3.0, .16)],
-    bosses=[(62, 46, "The Bellwether")], final="The Bellwether", fixed_spawns=False, dressing=[], bits=[], chests=[(56, 14), (22, 98)],
+    rooms={"The Lip": room(lobes((62, 104, 20, 9)), "sand", edge=[("sn_boulder_red", 3)]), "The Bell": room(lobes((62, 54, 36, 26), (86, 44, 16, 13)), "rock", edge=[("sn_kodo_skull", 3), ("sn_cairn", 3)]), "_ring": room(lobes((62, 52, 22, 15)), "bronze", **_bare), "The Strap": room(lobes((26, 20, 14, 10)), "sand", edge=[("sn_boulder_red", 3)])},
+    links=[([(62, 104), (62, 118)], 13, "sand"), ([(62, 100), (60, 78)], 13, "rock"), ([(40, 40), (32, 28)], 11, "sand")], pools=[], floors={"sand": (SN + "sn_packed_path", .84), "rock": (SN + "sn_polished_shelf", .7), "bronze": (SN + "sn_iron_banded", .74)}, walls={"wall": (SN + "sn_undercut", .5)}, glows=[("bronze", (255, 210, 140), 5.0, .22)],
+    bosses=[(62, 46, "The Bellwether")], final="The Bellwether", fixed_spawns=False, dressing=[*each(12, ("sk_temple_bell", 64, 40)), *each(5, ("sn_rock_spire", 40, 62), ("sn_rock_spire", 88, 62), ("sn_layered_stack", 94, 38))], bits=[], chests=[(20, 20), (96, 50)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 KB, KT, MO, LA, GR, SC = "Harness-Black Kobold", "Kobold With a Tack", "Blanket Moth", "Rope Adder", "Bit of Grit", "Scrap of Shadow"

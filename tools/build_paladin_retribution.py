@@ -11,7 +11,7 @@ Worksheet: data/reference/wotlk_worksheets/paladin.md.
 ROLE: melee Holy damage. Crusader Strike, Judgement on cooldown, Divine
 Storm, and crits feeding everything.
 
-ASHER COLEMAN IS A LEVEL-5 RETRIBUTION PALADIN, which makes this the one
+ASHER IS A LEVEL-5 RETRIBUTION PALADIN, which makes this the one
 tree in the project with a hash-locked companion downstream of it. He is
 safe for three independent reasons and all three were checked rather than
 assumed: his kit is two hand-authored abilities loaded DIRECTLY from

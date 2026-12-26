@@ -25,7 +25,7 @@ THREE RULES, IN ORDER OF AUTHORITY:
      their zone's encounter band, so meeting them is always level-appropriate. Capitals and
      other town zones have no band, so a recruit left in one keeps their authored level.
 
-WHAT THIS NEVER TOUCHES. Asher Coleman, who is hand-authored, fixed, and belongs in the Burning
+WHAT THIS NEVER TOUCHES. Asher, who is hand-authored, fixed, and belongs in the Burning
 Blade Coven by design. Nobody's class, spec, name, backstory or greeting - only zone, x, y and
 level, because who they are was written by hand and where they stand was not.
 

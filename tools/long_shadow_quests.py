@@ -4,7 +4,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss, carry, deliver, gather
 
-T, U, O, C, B = "long_shadow", "old_herd", "drovers_rest", "dropped_crook", "cowbell"
+T, U, O, C, B = "long_shadow", "old_herd", "drovers_rest", "lambing_cave", "bell_cave"
 (MAHALA, PAX, OSKA, INES, ZIZZLE, TOHANU, BERTIL, RUKHA, ODILE, EMEKA, AYASHA) = ("lsh_innkeeper", "lsh_shop", "lsh_smith", "lsh_hatter", "lsh_shadeseller", "lsh_keeper", "lsh_cook", "lsh_tanner", "lsh_painter", "lsh_doctor", "lsh_noon")
 WENONA, PRIYA, SARN, LEW, LIDO, BOKKA = "lsh_gate", "lsh_surveyor", "lsh_lookout", "lsh_pocket", "lsh_button", "lsh_heel"
 NODIN, CHENOA, VESH, KURUK, FITCH = "lsh_nodin", "lsh_chenoa", "lsh_vesh", "lsh_kuruk", "lsh_fitch"
@@ -25,7 +25,7 @@ CALLED = {"Glare Lizard": "lizards", "Noon Vulture": "vultures", "Sunstruck Hyen
           "Cobb, Who's Mending the Harness": "Cobb", "The Stone From His Boot": "stone", "The Echo, Which Won't Stop": "echo", "The Long Shadow, Getting Up": "shadow", "Runt of the Pack": "pack", "Grey Follower": "pack", "The Wolf He Never Caught": "wolf", "Bit of an Echo": "echoes", "Straggler": "sheep", "The Bellwether": "bellwether"}
 
 FIGHTS = {
-    "lsh_round_them_up": dict(zone="The Old Herd", at=[184, 98], radius=5, level=29, waves=[["Herd-Thief Outrider", "Herd-Thief Outrider"], ["Herd-Thief Outrider", "Herd-Thief Outrider", "Herd-Thief Outrider"], ["Herd-Thief Outrider", "Herd-Thief Outrider", "Herd-Thief Outrider"]], where="the thieves' pens in the Right Ear",
+    "lsh_round_them_up": dict(zone="The Old Herd", at=[184, 98], radius=5, level=29, waves=[["Herd-Thief Outrider", "Herd-Thief Outrider"], ["Herd-Thief Outrider", "Herd-Thief Outrider", "Herd-Thief Outrider"], ["Herd-Thief Outrider", "Herd-Thief Outrider", "Herd-Thief Outrider"]], where="the thieves' pens in the East Box",
                               intro="Vesh puts her shoulder under the bar of the gate, and she heaves. A lot of shadows go past your feet, very fast. Somebody's shouting that those are his.", between=["\"I used to be one of you!\" Vesh shouts at them. \"I used to be better than any of you!\" She's kicked over the second gate.", "The last of them have got their ropes out. One of the ropes goes tight, all by itself, and it takes the man on the end of it over the hill."],
                               won="It's quiet, and there's only the sound of something big having a good scratch on a post. Vesh is standing in the middle of the pen with her hand held out flat. You can see the shadow of a nose in it."),
     "lsh_stitch_in_time": dict(zone="The Long Shadow", at=[26, 72], radius=5, level=31, waves=[["One of His Dogs", "One of His Dogs", "Scorpion on the Line"], ["Shade-Cutter", "Shade-Cutter", "Shade-Cutter"], ["One of His Dogs", "One of His Dogs", "One of His Dogs"]], where="the Heel, where his boots are",
@@ -96,20 +96,20 @@ QUESTS = [
       T, nxt="lsh_its_time"),
     Q("lsh_its_time", "It's Time", AYASHA, "Longhorn", 27, 30,
       "It's a counting-stick. There's a notch on it for each of them, and there are two hundred and eleven. When my grandmother gave the herd over, she broke it down the middle, and she kept this half, and she said that we'd send it if he ever got up. I don't think that she thought we'd have to. "
-      "You go out past his heels, and it's down through the gate and along the horn. You'll hear them before you see them. You won't see them. You'll be all right if you keep your hand out flat.",
+      "You go out past his heels, and it's down through the gate and along the canyon. You'll hear them before you see them. You won't see them. You'll be all right if you keep your hand out flat.",
       [deliver("lshq_stick", "Take the counting-stick to Herder Nodin Greathoof, at Spur in the Old Herd")],
       "Don't run, because you never run near cattle.",
       "Where did you get that?\n\nI've got the other half. I thought that it was for stirring paint. My father hung it up over the door, and he said, 'If somebody comes with the rest of that, then you give them whatever they ask for, and you don't argue.'\n\nHold it up. Look, it fits. There's even a bit of the bark.",
       T, turn_in_npc_id=NODIN, nxt="lsh_head_count", grant_items=carry("lshq_stick", "Half a Counting-Stick", "It's been snapped down the middle, and it's worn very smooth. You count a hundred and five notches, and a half.")),
     Q("lsh_head_count", "Head Count", NODIN, "Head-Counter's", 28, 30,
       "I do it with a lamp. You hold it low, and they come out long, and you go along and you touch each one of them on the nose. Two hundred and eleven, every night, and it's the same two hundred and eleven. They've stopped standing still for it. They can feel him moving. I had the bulls come through camp last night, and there wasn't anything there, and there isn't any camp left on that side. "
-      "If they all go at once then they'll go down the horn and straight over Brim. I need the wild ones turned back. The cows'll follow each other. You'll have to be a good deal ruder to the bulls.",
+      "If they all go at once then they'll go down the canyon and straight over Brim. I need the wild ones turned back. The cows'll follow each other. You'll have to be a good deal ruder to the bulls.",
       [kill("Cow That Isn't There", 6, zone=U), kill("Bull That Isn't There", 4, zone=U)],
       "You go for the shadow, not for where you think that the bull is. I've seen a big man make that mistake.",
       "That's turned them. They've gone back to chewing.\n\nTwo hundred and ten. I've done it twice. I've always been one out, and so was my father, and we'd put it down to the light. It says two hundred and eleven on the stick.\n\nChenoa hears a bell. I've told her that it's the wind. I think I'd like you to go and ask her where.",
       U, nxt="lsh_over_the_next_hill"),
     Q("lsh_over_the_next_hill", "Over the Next Hill", CHENOA, "Bell-Hearer's", 28, 30,
-      "You believe me? You're not only being kind? It's in the Left Ear. That's what we call it, that canyon, and it's a good name for it. There's a cave at the end with a hum coming out of it. I've stood there. I've never gone in. I was afraid that I'd find out it was the wind. "
+      "You believe me? You're not only being kind? It's in the West Box. That's what we call it, that canyon, because there's only the one way out. There's a cave at the end with a hum coming out of it. I've stood there. I've never gone in. I was afraid that I'd find out it was the wind. "
       "It'll be the bellwether. There's one in every herd, he goes in front with a bell on, and all the rest of them walk behind him and they don't have to think. If he's been stuck in there for all this time, with nothing but echoes for company, then he'll be half mad. Fetch him out for me.",
       [boss("The Bellwether", B), kill("Bit of an Echo", 5, zone=B)],
       "Take some cotton for your ears. It's very loud when you're close. I've always wanted to know what it's like when you're close.",
@@ -232,7 +232,7 @@ QUESTS = [
       "He is, isn't he? In and out. I knew it. Thank you, and thank you for those, I've been behind this bush since Tuesday.\n\nI've been lying on my back in the grass at night, and I go up and down with it. I've not slept so well since I was a kid.\n\nI don't think that I'll pull on that again. I think that I'll just check that it's tight.",
       T),
     Q("lsh_throws_like_that", "Throws Like That", SARN, "Crook-Finder's", 25, 27,
-      "You've seen what he's got in his hand? It's a crook. It's a good one, and it's got a nice bit of a curl to it. My gran told me that he had two, and he threw the old one at a wolf, and he missed. I said, 'How do you know that he missed?' And she took me up to that hill in the north, and she showed me the hole. It goes in on one side, and it goes up, and it goes round. "
+      "You've seen what he's got in his hand? It's a crook. It's a good one, and it's got a nice bit of a curl to it. My gran told me that he had two, and he threw the old one at a wolf, and he missed. I said, 'How do you know that he missed?' And she took me up to that hill in the north, and she showed me the cave where he used to bring the ewes in. There's a place in the wall where he'd hung it. "
       "She's still in there. She's got a pack of her own now, and they've been coming down at night, and they sit on his arm, and they howl at him. I think that she wants him to throw something. You'd better go and be thrown at. I mean, you'd better go and see to her.",
       [boss("The Wolf He Never Caught", C), kill("Grey Follower", 4, zone=C), kill("Runt of the Pack", 4, zone=C)],
       "She'll be a good age. Don't you go feeling sorry for her until after.",
@@ -254,7 +254,7 @@ QUESTS = [
       T, turn_in_npc_id=ZIZZLE, nxt="lsh_by_the_yard", grant_items=carry("lshq_purse", "Mahala's Purse", "It's heavy, and it's got a note in it, and the note says, 'Where does it come from?', and it's been underlined.")),
     # ================================================================ the Old Herd
     Q("lsh_nieces", "All of Her Nieces", KURUK, "Ridge-Sitter's", 28, 30,
-      "I sit up here so that I can think, and I haven't had a thought all the way through since the spring. It's those harpies. They've got the whole of the left horn, and they throw rocks. They don't throw them at the herd, because there's nothing to hit. So they throw them at me. They've had my hat three times, and it's not a very good hat. "
+      "I sit up here so that I can think, and I haven't had a thought all the way through since the spring. It's those harpies. They've got the whole of the west canyon, and they throw rocks. They don't throw them at the herd, because there's nothing to hit. So they throw them at me. They've had my hat three times, and it's not a very good hat. "
       "I've asked them nicely, and I've got a lump. There are feathers in my soup. If you'd thin them out, then you can keep the hat.",
       [kill("Horn-Ridge Harpy", 7, zone=U), fetch("lshq_plume", 4)],
       "They always go for the hat first. You'd do well to wear a second one.",
@@ -262,13 +262,13 @@ QUESTS = [
       U, nxt="lsh_auntie"),
     Q("lsh_auntie", "Auntie", KURUK, "Lump-Bearer's", 30, 31,
       "I spoke too soon. They've got an aunt. She came down off the top ledge this morning, and she picked up a rock as big as I am, and she looked at it, and she put it down again and she got a bigger one. She's called Auntie Cutbank. I've heard them say it. They say it the way that you'd say 'weather'. "
-      "She's somewhere along the Left Horn, and there'll be harpies with her. I've not got a lot of hill left to sit on. I'd be grateful.",
+      "She's somewhere along the West Canyon, and there'll be harpies with her. I've not got a lot of hill left to sit on. I'd be grateful.",
       [kill("Auntie Cutbank", 1, zone=U), kill("Horn-Ridge Harpy", 4, zone=U)],
       "Don't answer her back. I did, and she clipped my ear, and I'm seventy-six.",
       "So she's gone. Well, I'm not going to say that I'll miss her.\n\nHalf of them have packed up. The other half came down, and they're sitting on that rock there, and they look a bit lost. One of them's given me my hat back.\n\nI've told them that they can stay if they sit quietly. I've told them that they've done very well. You should've seen their faces.",
       U),
     Q("lsh_the_last_rope", "The Last Rope", VESH, "Two-Rope", 28, 30,
-      "There's a gang in the Right Ear, and they've done what I couldn't. They've worked out that you can't put a rope on a shadow, but you can put a fence round one if you build it at noon, when they're small. They've got about thirty penned up in there. I know a buyer that they'll be going to. He makes ink. "
+      "There's a gang in the East Box, and they've done what I couldn't. They've worked out that you can't put a rope on a shadow, but you can put a fence round one if you build it at noon, when they're small. They've got about thirty penned up in there. I know a buyer that they'll be going to. He makes ink. "
       "I was a thief for thirty years, and I slept like a baby, and now I lie there and I can hear them walking round and round. I'm going to open those gates. I'd like somebody there who can still see their feet when they look down.",
       [stand("lsh_round_them_up", "Stand with Vesh while she opens the herd-thieves' pens")],
       "I've still got one rope. I'm going to use it to tie the gate open.",
@@ -276,7 +276,7 @@ QUESTS = [
       U),
     Q("lsh_got_away", "The One That Got Away", VESH, "Never-Branded", 30, 31,
       "Everybody who's ever done my job has got one of these. Mine's got no brand on him, and no notch on anybody's stick. He's not one of the two hundred and eleven. He was running wild in this canyon before the Drover ever got here, and he's all bones now, and he goes through fences. The other herd-thieves tell stories about him. He's put nine of them in the ground. "
-      "I'm not after him for money. He's been going for the calves. He'll be down the Blaze, about where the grass is worst. I had one go at him in my life, and I've got a bad knee, and I'm proud of it.",
+      "I'm not after him for money. He's been going for the calves. He'll be down the Draw, about where the grass is worst. I had one go at him in my life, and I've got a bad knee, and I'm proud of it.",
       [kill("The Bull With No Brand", 1, zone=U), kill("Herd-Thief Outrider", 5, zone=U)],
       "He'll let you get up close. That's how you know that you're in trouble.",
       "You got him.\n\nI thought I'd be pleased. I've had that bull in my head since I was twenty. I used to go to sleep working out how I'd do it.\n\nWell, I'll tell it that he got away. You don't mind, do you? It's a better story, and he'd like it more. I'll say that somebody very good came close.",
@@ -284,8 +284,8 @@ QUESTS = [
     Q("lsh_stones_on_stones", "Stones on Stones", KURUK, "Cairn-Stacker's", 28, 30,
       "When you walk past a cairn, then you put a stone on it. That's all it's for. It means, 'Somebody came this way, and they were all right.' There were nineteen of them along here, and people had been putting stones on for a thousand years. I suppose that if you tell a thing often enough that it's here, then it starts to believe you. Most of them have got up and gone for a walk. "
       "There are four that haven't. They're still sitting where they were put, and I think that they're waiting to see if anybody's coming. I can't get up there with my hip. Would you go round and put a stone on each?",
-      [steps([(74, 58, "It's a small one, all tucked in under the wall. You find a flat stone, and you put it on the top. You hear it settle, like a hen."), (98, 50, "This one's right next to the cave. Somebody's put a very big stone at the bottom of it, a very long time ago. It'd take forty people to lift. You put a small one on the top."), (126, 62, "There's a nice bit of white quartz by your foot. The cairn leans over a bit, as if it's having a look."), (170, 56, "The last one's nearly fallen down. You build it up again, and it takes you a while. You put your stone on. You feel that you ought to say something, so you say that you're all right.")],
-             "Go along the canyon from the Left Horn to the Right, and put a stone on each of the four cairns", U, wrong="You've missed one, and it's seen you go by. Start again from the Left Horn.")],
+      [steps([(74, 58, "It's a small one, all tucked in under the wall. You find a flat stone, and you put it on the top. You hear it settle, like a hen."), (98, 50, "This one's right next to the cave. Somebody's put a very big stone at the bottom of it, a very long time ago. It'd take forty people to lift. You put a small one on the top."), (126, 62, "There's a nice bit of white quartz by your foot. The cairn leans over a bit, as if it's having a look."), (168, 55, "The last one's nearly fallen down. You build it up again, and it takes you a while. You put your stone on. You feel that you ought to say something, so you say that you're all right.")],
+             "Go along from the West Canyon to the East Canyon, and put a stone on each of the four cairns", U, wrong="You've missed one, and it's seen you go by. Start again from the West Canyon.")],
       "It wants to be a stone that you like the look of. They'll be able to tell.",
       "That's four of them, and you put one on every time. I was watching. You went back at the last one, because your first stone was a bit plain.\n\nThat's just right. That's all that anybody's ever wanted to know. Somebody came this way, and they were all right.",
       U),

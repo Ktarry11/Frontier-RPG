@@ -51,15 +51,13 @@ PLANS[CLUTCH] = dict(
 )
 PLANS[BELL] = dict(
     seed=1912,
-    rooms={"The Mouth of the Bell": room(poly((6, 122), (114, 122), (104, 104), (96, 92), (24, 92), (16, 104)), "bronze", edge=[("sn_rope_coil", 3), ("gs_lantern_post", 5), ("stv_rope_coil", 3), ("wt_rope_hooks", 4)]),
-           "The Waist": room(poly((24, 96), (96, 96), (90, 56), (80, 36), (40, 36), (30, 56)), "bronze", edge=[("wt_rope_hooks", 4), ("gs_lantern_post", 5), ("sn_rope_coil", 3)]),
-           "The Crown": room(lobes((60, 30, 26, 18)), "plate", edge=[("sun_silenced_bell", 5), ("spirit_brazier", 4)]), "_rope": room(rect(56, 30, 64, 122), "rope", **_bare), "_r1": room(rect(22, 90, 98, 94), "plate", **_bare), "_r2": room(rect(33, 56, 87, 60), "plate", **_bare),
-           "_c1": room(lobes((108, 70, 7, 7)), "plate", **_bare), "_c2": room(lobes((12, 70, 7, 7)), "plate", **_bare)},
-    links=[([(88, 72), (108, 70)], 5, "bronze"), ([(32, 72), (12, 70)], 5, "bronze")], pools=[],
-    floors={"bronze": (SK + "ae_bronze_floor", .62), "plate": (SK + "ae_engine_plates", .85), "rope": (CS + "rope_net", .9)}, walls={"wall": (SK + "ae_bronze_floor", .28)}, glows=[("plate", (255, 200, 110), 2.4, .12)],
-    bosses=[(60, 28, "The Clapper")], final="The Clapper", fixed_spawns=False,
-    dressing=[*each(6, ("sk_temple_bell", 24, 112), ("sk_temple_bell", 96, 112), ("sk_ancient_bell", 74, 78)), *each(5, ("sk_ancient_bell", 44, 68), ("stv_ships_bell", 44, 104), ("stv_ships_bell", 76, 104))],
-    bits=[], chests=[(108, 68), (12, 68), (10, 118), (110, 118)],
+    rooms={"The Mouth of the Bell": room(rect(34, 96, 86, 120, 3), "stone", edge=[("sn_rope_coil", 3), ("gs_lantern_post", 5), ("stv_rope_coil", 3), ("wt_rope_hooks", 4)]), "The Waist": room(poly((22, 52), (34, 42), (84, 42), (98, 52), (98, 78), (86, 88), (34, 88), (22, 78)), "bronze", edge=[("wt_rope_hooks", 4), ("gs_lantern_post", 5), ("sn_rope_coil", 3)]),
+           "The Crown": room(lobes((60, 20, 27, 13)), "plate", edge=[("sun_silenced_bell", 5), ("spirit_brazier", 4)]), "The Ringer's Loft": room(rect(4, 100, 24, 118, 1), "wood", edge=[("stv_rope_coil", 3)]), "The Tuning Loft": room(rect(98, 100, 116, 118, 1), "wood", edge=[("sn_rope_coil", 3)]), "_round": room(lobes((60, 65, 22, 15)), "plate", **_bare)},
+    links=[([(60, 112), (60, 124)], 13, "stone"), ([(60, 100), (60, 82)], 13, "stone"), ([(38, 108), (18, 108)], 7, "stone"), ([(82, 108), (104, 108)], 7, "stone"), ([(60, 46), (60, 26)], 13, "bronze")], pools=[],
+    floors={"stone": (SK + "ae_marble_cobbles", .72), "bronze": (SK + "ae_bronze_floor", .66), "plate": (SK + "ae_engine_plates", .85), "wood": (CS + "platform_planks", .74)}, walls={"wall": (SK + "ae_bronze_floor", .28)}, glows=[("plate", (255, 200, 110), 3.4, .18)],
+    bosses=[(60, 20, "The Clapper")], final="The Clapper", fixed_spawns=False,
+    dressing=[*each(13, ("sk_ancient_bell", 60, 62)), *each(6, ("sk_temple_bell", 32, 50), ("sk_temple_bell", 88, 50)), *each(5, ("stv_ships_bell", 32, 82), ("stv_ships_bell", 88, 82), ("sk_ancient_bell", 14, 106))],
+    bits=[], chests=[(108, 104), (10, 112), (28, 66), (92, 66)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 FB, NW, ET, YD, GA = "Fledgling With a Big Mouth", "Nest-Weaver", "Egg-Tipper", "Dribble of Yolk", "Magpie on Commission"

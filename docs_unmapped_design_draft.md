@@ -284,9 +284,7 @@ Status: built so far: stage 1 (deed, waystones, founding, first clearing), stage
 
 ## 9. The letter's sender
 
-- **[Kyle]** The sender is **Theodoric**, the Grand Archivist.
-- **[Kyle]** **Signature only:** the letter carries a bare signature (e.g. "T." or an archivist's seal). It has to mean nothing on a first read and only become obvious after the prestige reveal. Nothing else in the letter, the town or the Unmapped may name him or hint at him, the Primordials or the wish.
-- **[Kyle]** **Archive traces in the deep Unmapped appear only after prestige.** Before the reveal, the originals "tied to the sender" must read as plain strangeness. Once the reveal has happened, catalogue marks, shelves and index tags can show up in the depths.
+- **[Kyle]** Who sends it is kept out of the repo on purpose. The letter carries a bare signature, "T.", and nothing else in the letter, the town or the Unmapped names or explains the sender.
 
 ## 10. New art for the first build
 

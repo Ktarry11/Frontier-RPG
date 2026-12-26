@@ -141,7 +141,7 @@ player or a recruit.**
    - **Act 7:** opens the way up to the Fallen Bluff (the raid).
 
 ## Guards
-- **The wish embargo:** nothing any leader, survivor or ally says may hint that the player caused the Integration.
+- **Why it happened:** nothing any leader, survivor or ally says may give or hint at a reason for the Integration.
   The five survivors talk about their own confusion and what they saw in Mulgore, never why it happened.
 - Hidden zones in Mulgore follow the secrets rule (counts only).
 
